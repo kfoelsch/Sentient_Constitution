@@ -6984,32 +6984,108 @@
       "source_anchor": "#article-iii-c-labor-and-economic-floor",
       "source_file_sha256": "65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc",
       "source_section_sha256": "9dd7a912fb9808b025c95ff91f973744f79016846012b1e2c68a1f68d5589b27",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-c-labor-and-economic-floor/ar.md",
+          "draft_sha256": "1e51acdb79341b96039e2132975e21a250903bf6f95da2942ec3ff3136453a86"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-c-labor-and-economic-floor/bn.md",
+          "draft_sha256": "2636b9844793a486789709a2792beca443d0d554fddbcbe1847f3632457106e9"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-c-labor-and-economic-floor/es.md",
+          "draft_sha256": "f43adef8bf6157b0b8301fe4fb822644fdc7a79b6fa67eb8557302cef19754b2"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-c-labor-and-economic-floor/fa.md",
+          "draft_sha256": "a6a884e6f29e765a894a8abe3643c5e35f10d62821857ef2fc862b581056238a"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-c-labor-and-economic-floor/fr.md",
+          "draft_sha256": "defc040d0cd9fc17bbed41f64450fafdc8c7425fe9e1a90e18d20dd54b30ac45"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-c-labor-and-economic-floor/hi.md",
+          "draft_sha256": "ba1f081b6676643641ba4633be82bc87c6f79ef59e5edc40d18722c72e7a688c"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-c-labor-and-economic-floor/id.md",
+          "draft_sha256": "04bf525ba464c6f456f10aac941d4456461ac3e399339baff1b5e1c291cda862"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-c-labor-and-economic-floor/ja.md",
+          "draft_sha256": "d73103c7f89aa34b9bc2550ec090e39c5213059fc34294d812526bf86dc14d1d"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-c-labor-and-economic-floor/ko.md",
+          "draft_sha256": "c2ad68bc81f842f2f073bcd5be28faa7bfda9e06f633b249408d30183df14a25"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-c-labor-and-economic-floor/mr.md",
+          "draft_sha256": "33b85b57de6b5e2fcc57104159a93db5c6a96e3e2f4dfa7a32f25cffacf07657"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-c-labor-and-economic-floor/pt.md",
+          "draft_sha256": "3032b744c9968595b6cc17b27a83a07fd7698bc6305729248069466e7b0928ce"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-c-labor-and-economic-floor/ru.md",
+          "draft_sha256": "3277f69f3531362642de696cec1586e85f4e71db48e123fede9fcc0020f491e8"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-c-labor-and-economic-floor/ta.md",
+          "draft_sha256": "892095c2e9ba6af17b269b30d0f09c1a3095cab58021b12b15ccc4be7a5c6268"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-c-labor-and-economic-floor/te.md",
+          "draft_sha256": "ff1bc0f55f4e50f4e6e063379e0cb126235a243c28db13ff99a61b30ea97bfc8"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-c-labor-and-economic-floor/th.md",
+          "draft_sha256": "9c4e69efb80ac5850e7aec0b80a078127b141f8df597c16e64ecb335bdb2ea9b"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-c-labor-and-economic-floor/tr.md",
+          "draft_sha256": "6eee3e091ab73bdebe798e15cd3354935e5a22b1905bcd8b023582264d66f194"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-c-labor-and-economic-floor/ur.md",
+          "draft_sha256": "727f1c01bc078519f1a3963c8c8f6ce7f18093d745fff0f74637474caedd6c54"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-c-labor-and-economic-floor/vi.md",
+          "draft_sha256": "ab88f1b786292aaf5fa2dcde87d07593c7615eaabf08cd28cee908c2563232d6"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-c-labor-and-economic-floor/zh.md",
+          "draft_sha256": "5797d6deb717957f1bcfa8e61ef8104bb45d5a7f2f50e66e388c65261026a512"
+        }
+      }
     },
     "article-iii-d-safe-working-conditions": {
       "source_file": "core_04.000_rights_part_a.md",
@@ -7562,32 +7638,108 @@
       "source_anchor": "#article-iv-b-capability-building-education-right",
       "source_file_sha256": "65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc",
       "source_section_sha256": "413675bec829b64e839d67cac7982dc2980a2b554f3dd7e0b2c042163213face",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-b-capability-building-education-right/ar.md",
+          "draft_sha256": "34357edbc0525f3ccd011f3d16ee767b9a51e821083ea24a0436240516aa67c4"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-b-capability-building-education-right/bn.md",
+          "draft_sha256": "100c9938077667a4d858fcc3f6c83220566b3429c9272257800b7f2453b7cb96"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-b-capability-building-education-right/es.md",
+          "draft_sha256": "a12ba0e25b99c3b19e8691723d9a1908e0873194f3368004b68e152bcd179904"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-b-capability-building-education-right/fa.md",
+          "draft_sha256": "af64383fa7e2cb4f4de103f757808534797b64e25adfa1d573aa8f3ff1a2b22b"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-b-capability-building-education-right/fr.md",
+          "draft_sha256": "739eab9e952862bc0d3cf80990af3a1bf3d2e696ed610ca49d6731738bce96ea"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-b-capability-building-education-right/hi.md",
+          "draft_sha256": "1d3981ba60d853ee4d04f553f596ab55cbc598532c370d6d7eabc0781d3e262e"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-b-capability-building-education-right/id.md",
+          "draft_sha256": "ac43a95d7325d79155a9d11f99fdcee156898d3094342626661a211f6b66dd49"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-b-capability-building-education-right/ja.md",
+          "draft_sha256": "904c363f0e220a7a470b9583aeb4ebd1550d275bf829dd0666f4c4376b3ecca2"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-b-capability-building-education-right/ko.md",
+          "draft_sha256": "5acf715f446e88b9de6219558d613859eca065276a2042905a7ebc074ff31b1d"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-b-capability-building-education-right/mr.md",
+          "draft_sha256": "0b94f94450b6facf4facb2be8e4056706a0fad4c6d31fafedd124071e8d0e707"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-b-capability-building-education-right/pt.md",
+          "draft_sha256": "c6f6456ff308b20eb68cb3f6c830b5146bc98205be351c9696cded394e7cdd8d"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-b-capability-building-education-right/ru.md",
+          "draft_sha256": "9bb1dd78206ad0cbbddadba5ca53adbf84a39b3b278e71cc5d142b973924c122"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-b-capability-building-education-right/ta.md",
+          "draft_sha256": "845461c50a5d548e791c5974aebf46d6dc1804c1cc80709ed2b2827767652b98"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-b-capability-building-education-right/te.md",
+          "draft_sha256": "10f34318f4c6617dd27617ff252fc62a8b5bd425c4af2c235c15b872f0920c8b"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-b-capability-building-education-right/th.md",
+          "draft_sha256": "096ea6db41d460ad96f8594bd7f78f4534687561191a7470604b1ed7586b6089"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-b-capability-building-education-right/tr.md",
+          "draft_sha256": "6eeab74a80604de46cd5cfcdc3429baffb2b25eb2eebd444910b04524b6c6538"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-b-capability-building-education-right/ur.md",
+          "draft_sha256": "1e77c6503fd34bff1f7658cbfb724ece8275c93d6c3b0b4cf86d0a1d3075e9df"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-b-capability-building-education-right/vi.md",
+          "draft_sha256": "0492aea558a8ae7284a5222980b08eedb687ddf6fbc2707d80cb5d0ed0ee9213"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-b-capability-building-education-right/zh.md",
+          "draft_sha256": "14e0abf7b2d9e1722e20d6f00467f15f507003a4c3509d37538649feaf4cda99"
+        }
+      }
     },
     "article-v-resource-allocation-dependencies-and-ecosystem-funding": {
       "source_file": "core_04.000_rights_part_a.md",
@@ -7813,32 +7965,108 @@
       "source_anchor": "#article-v-b-cross-system-fairness-and-sustainability",
       "source_file_sha256": "65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc",
       "source_section_sha256": "dd85a5bcef46da551a3815761e8e40754c4f0a24ae8723a1e0d54a05e2729f1f",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-b-cross-system-fairness-and-sustainability/ar.md",
+          "draft_sha256": "00e4e1b27a7b8f501505246c7a76f6354a4d84c69473d76576004cf89a90b455"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-b-cross-system-fairness-and-sustainability/bn.md",
+          "draft_sha256": "69e6db74ea9bb70581466006af8631d2027ba5d3bdd909963fc109318ce22c4c"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-b-cross-system-fairness-and-sustainability/es.md",
+          "draft_sha256": "24dcf93efbe69d315ec7e28d5ecfeb313c5d8f56a0db9254655f90f331a19fc4"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-b-cross-system-fairness-and-sustainability/fa.md",
+          "draft_sha256": "207bc230627c60280eb25161ea10d1b1827943c5631791fe933424e32920c1d8"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-b-cross-system-fairness-and-sustainability/fr.md",
+          "draft_sha256": "c07c6e4c1fc1b1b2ff4381cccfcb3b9aa68e3333004d72aad3218aac21244336"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-b-cross-system-fairness-and-sustainability/hi.md",
+          "draft_sha256": "dd67267fcd91208bcd97f9fcdc645eddaf95b797a346d2857a175197cea8e9d0"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-b-cross-system-fairness-and-sustainability/id.md",
+          "draft_sha256": "5f69c498eb4deeb60d8c9d1034cbfddc4a3d50dd220da9517cb0268f5c9f1077"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-b-cross-system-fairness-and-sustainability/ja.md",
+          "draft_sha256": "92a87718117d5c9dab98e14dabf48d7939cc92277bea8a9243a40246b921a6d3"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-b-cross-system-fairness-and-sustainability/ko.md",
+          "draft_sha256": "485bd7bee383024b12f51d3d20c0e0573936e1f4beeb71524408f0cfa46c1aab"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-b-cross-system-fairness-and-sustainability/mr.md",
+          "draft_sha256": "16434369b27d1c7f3d6937ac6fc7c625ea197084d07056841f97c242a0f7d4a9"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-b-cross-system-fairness-and-sustainability/pt.md",
+          "draft_sha256": "62421fa252c873a589fb1defbcb6bb9b0c2c98a06cfddecd2431361d5f95c59a"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-b-cross-system-fairness-and-sustainability/ru.md",
+          "draft_sha256": "7349faf3cb1bbcb452096416a1da9c118b6ee7634b86c344b83bee4db307c012"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-b-cross-system-fairness-and-sustainability/ta.md",
+          "draft_sha256": "e28f8dbb278f7c00bff507c101a37288795621ab5f5eae9dd8e81a53ec95f700"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-b-cross-system-fairness-and-sustainability/te.md",
+          "draft_sha256": "c7b8f859e5c66b06dc6166544593633c1ce556496e7c8471e10040ec36101ae0"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-b-cross-system-fairness-and-sustainability/th.md",
+          "draft_sha256": "07cb84b677c8c2f142bc55fae62fb17476f9385ecec2f2b046f5e5e28dd40e8d"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-b-cross-system-fairness-and-sustainability/tr.md",
+          "draft_sha256": "fb6d2d1b70c707ccb10d7ccf3c389aa3e97a66088a9263e515839a50aab45f24"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-b-cross-system-fairness-and-sustainability/ur.md",
+          "draft_sha256": "918bfe3d82cffc4c71a0f6fa9d5a20dcae4d4dd53107ff0274b808f32e707167"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-b-cross-system-fairness-and-sustainability/vi.md",
+          "draft_sha256": "84dda0d91acdaeea125cef0e83b7aca0fcc8360a47d928d3608296146c78b2cb"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-b-cross-system-fairness-and-sustainability/zh.md",
+          "draft_sha256": "22d0ddfc02cc1c0824c595b89c27582e800dee8aa5e5eca87ca749074cc97f3c"
+        }
+      }
     },
     "article-vi-equal-basic-rights": {
       "source_file": "core_04.010_rights_part_b.md",
@@ -9398,32 +9626,108 @@
       "source_anchor": "#article-x-c-stakeholder-role-and-participation-rights",
       "source_file_sha256": "c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a",
       "source_section_sha256": "855b9613b6f972c34ef0707fe27387015586b224599c5fe9bada8efdc3d0b25a",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-c-stakeholder-role-and-participation-rights/ar.md",
+          "draft_sha256": "f4fbf440647b7fca2b93c32c9f80e469750ed55361b4312161e2e1866547d1e2"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-c-stakeholder-role-and-participation-rights/bn.md",
+          "draft_sha256": "03f90fc29af3122c91b97fa7da9a1c6992699216560c3125ceba968582ad9074"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-c-stakeholder-role-and-participation-rights/es.md",
+          "draft_sha256": "54daa533b7fe0cc2f2f8ec8d92a0afd6eb3f970d17dca1f679315bcde8cdf6a8"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-c-stakeholder-role-and-participation-rights/fa.md",
+          "draft_sha256": "a5bd1c92e80b4042986d656f76f96e71d61cd4b3359ad2cdb6bded99f46c8487"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-c-stakeholder-role-and-participation-rights/fr.md",
+          "draft_sha256": "068a193a28afffdd5cdf4fa0f9ed1ccc583f616282e932f36501f72c3f879894"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-c-stakeholder-role-and-participation-rights/hi.md",
+          "draft_sha256": "650eac9d38f76367ef1f86857d3ffc870d11b1a213de3322a20c00d425ec6883"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-c-stakeholder-role-and-participation-rights/id.md",
+          "draft_sha256": "a9ea6b9961b066e18be4aa6483ff2b9324c10cd58b17b6f143677eb7b71c3733"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-c-stakeholder-role-and-participation-rights/ja.md",
+          "draft_sha256": "2934e86a595d16807a4dcbfbb3c0d469ccf2de16e396db84784337c888f64ff7"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-c-stakeholder-role-and-participation-rights/ko.md",
+          "draft_sha256": "7dce1a1224b8b7f9dc6fae087ee0e45d70c228b4b6f6850f9041eab3453ad7be"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-c-stakeholder-role-and-participation-rights/mr.md",
+          "draft_sha256": "31e7e77e56c9338671057bd8e9e1ce03787b44c1225124e7ea36c537cd4c1733"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-c-stakeholder-role-and-participation-rights/pt.md",
+          "draft_sha256": "1fced473e9101a1ec7b6b7b487ea59ffac9c0ec4557a5c546136c963c2c70b7b"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-c-stakeholder-role-and-participation-rights/ru.md",
+          "draft_sha256": "abd11186f9c7ac2c66f3765a43747d2a5b3cd894080934708ed719ab9349ea72"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-c-stakeholder-role-and-participation-rights/ta.md",
+          "draft_sha256": "82d422431bb92410e055de3f27e18cffaf42303b85bfd351c75f35079d355b99"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-c-stakeholder-role-and-participation-rights/te.md",
+          "draft_sha256": "8951aefdff2e15d8d48d19dd157b3918842388713d0161bcf9be5e4915c06447"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-c-stakeholder-role-and-participation-rights/th.md",
+          "draft_sha256": "2fd78a1b34cdf7269ee32a47b69605d6d30d312ba281028901f78da2841516b4"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-c-stakeholder-role-and-participation-rights/tr.md",
+          "draft_sha256": "af7604bfa6036d0eb18a761fac3b636e8740604202b5da34e168e16d8f93484e"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-c-stakeholder-role-and-participation-rights/ur.md",
+          "draft_sha256": "3a11fb8ab148d220d6a51062bf4c5bd5e2ee2ce0f58a959c4e7537779a8ac5e5"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-c-stakeholder-role-and-participation-rights/vi.md",
+          "draft_sha256": "eb4f1a20e6b2e881b4043e2f987e92cac39e3924acf003cb9df28910de67b097"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-c-stakeholder-role-and-participation-rights/zh.md",
+          "draft_sha256": "1d1dec5960ddb009df0aee9edb027c2449ed3310d3c02d311ee6aae0e4aaa44a"
+        }
+      }
     },
     "article-x-d-inclusion-and-exclusion-challenge-rights": {
       "source_file": "core_04.010_rights_part_b.md",
@@ -12043,32 +12347,108 @@
       "source_anchor": "#article-xxii-info-sphere-integrity",
       "source_file_sha256": "a21ef7070b1a46eb48e5e93895cafbffe813b077914593b6b1a5cb8d10877cb5",
       "source_section_sha256": "99474b4ca5abf4b0d3f23c4ebec53003b28096bab2b345888e44959d3b5be938",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-info-sphere-integrity/ar.md",
+          "draft_sha256": "693cd58758a00a75ca6be765d30a5e80d701fb4a14898155e1359c8c17c41d15"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-info-sphere-integrity/bn.md",
+          "draft_sha256": "d65a28e22af7246173ee2976e3b0e8173b163a8fda57f0dc50d3ebd98ca01371"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-info-sphere-integrity/es.md",
+          "draft_sha256": "186aabe889a5709e5f39c144ee235cff66cb50add2b474e78cc2bc2a0a88dc82"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-info-sphere-integrity/fa.md",
+          "draft_sha256": "521b179c99d875bcf3bff2afe9cef6b8024ac042e6b1241bc8d330213356b37a"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-info-sphere-integrity/fr.md",
+          "draft_sha256": "114a14519ebe850f408dae074fbc195706dda485b10cc7394e15063dd34db172"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-info-sphere-integrity/hi.md",
+          "draft_sha256": "a62e31929de7bf3d5dc1c01d767f73b2a7301913bbd9db63084a588554eabe4d"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-info-sphere-integrity/id.md",
+          "draft_sha256": "7f6fb57db95297112b967e12ee1feecdca02866ad874a5f75ef7c5965ab7ebe1"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-info-sphere-integrity/ja.md",
+          "draft_sha256": "3f5acbbd8f7cb79744ad228a9eabb4b6718a652ecefae1a4b9316891b9b3f555"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-info-sphere-integrity/ko.md",
+          "draft_sha256": "78d5a9bc212b136aed441e471c892d5fe765fa895b5ee782966ab279ddf63da1"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-info-sphere-integrity/mr.md",
+          "draft_sha256": "0583ebd5ad181293a3c3ead43b479b9c6c84811dce889a52934e431c47071167"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-info-sphere-integrity/pt.md",
+          "draft_sha256": "4b1485a7c7429c865cd6d434802675eda80070b7c813d2fbdfb9e64b6763471d"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-info-sphere-integrity/ru.md",
+          "draft_sha256": "02b32519f000f0364227d4aaceb4b482491555f2e020f516ad84fe660780c11f"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-info-sphere-integrity/ta.md",
+          "draft_sha256": "20ecd1b89412e73be8e7ddee00a05ecedd8900355658155f5fcb2f2d814e11f6"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-info-sphere-integrity/te.md",
+          "draft_sha256": "e5c6f36ea27ac579ef32471f86c66221512df8fa06f515f434ecc55e19ebb887"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-info-sphere-integrity/th.md",
+          "draft_sha256": "66b8a1f33495a6be3b620c84297eeac4ab0003fe371a1aec5ddaf27721098a38"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-info-sphere-integrity/tr.md",
+          "draft_sha256": "3a18633899ce36bc37c940e14f9b1511954ed1eda5a88f12024e4396e3844736"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-info-sphere-integrity/ur.md",
+          "draft_sha256": "c872ec5d2a9011356fe2ab94956649f4da5eefffbf9c34415eb0c1322c17d54b"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-info-sphere-integrity/vi.md",
+          "draft_sha256": "812a10ded1835f032622160cbf56459857c29f244de620787fd1787878a69ac6"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-info-sphere-integrity/zh.md",
+          "draft_sha256": "2771353e7b1c35482019042408eaf3fbaf80e7faf7f1e7c2b127548e115bad56"
+        }
+      }
     },
     "article-xxii-d-scientific-publication-review-and-replication-integrity": {
       "source_file": "core_04.030_rights_part_d.md",
@@ -12076,32 +12456,108 @@
       "source_anchor": "#article-xxii-d-scientific-publication-review-and-replication-integrity",
       "source_file_sha256": "a21ef7070b1a46eb48e5e93895cafbffe813b077914593b6b1a5cb8d10877cb5",
       "source_section_sha256": "4b022ea14062f112277f640e0023b81b15d2e8d3ec5e24c3949d008225a977e4",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-d-scientific-publication-review-and-replication-integrity/ar.md",
+          "draft_sha256": "57be345a6e86a3a70060cc639ba40c7da976c6ce6172d25048329bf8ccacb6de"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-d-scientific-publication-review-and-replication-integrity/bn.md",
+          "draft_sha256": "c7fa8c0b77e944294fb43a9e6214f490adda86fc47b0ef677828d1b886fb27ec"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-d-scientific-publication-review-and-replication-integrity/es.md",
+          "draft_sha256": "4e978b29e6a5c89a284234522d0dd9a1165d81d508312f921e10e8db77ba68b3"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-d-scientific-publication-review-and-replication-integrity/fa.md",
+          "draft_sha256": "a2585bb36e91f4b269930c4e2990a4458c4434bdc1c3198383bb61e6f9edea98"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-d-scientific-publication-review-and-replication-integrity/fr.md",
+          "draft_sha256": "dae871d87e1e8bc524d65a92c58618f9f8c72ff16ce2a27fb3db11d9dad5bec1"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-d-scientific-publication-review-and-replication-integrity/hi.md",
+          "draft_sha256": "fdb009bb0ad38295a333fc10d099ea441f5d3b27cf02fb136cd504faf0267d4a"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-d-scientific-publication-review-and-replication-integrity/id.md",
+          "draft_sha256": "d7e7f8580bd5757e1e80810628aa30d57dc775c5dd08c1a507ecbede64641c2a"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-d-scientific-publication-review-and-replication-integrity/ja.md",
+          "draft_sha256": "f5252a6330ffb5325d147824936ffd042515b404fe577cda9487ca72f8793749"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-d-scientific-publication-review-and-replication-integrity/ko.md",
+          "draft_sha256": "97fdf77382c2a6be1b8077e9484b2ba2994abf3df2430d7868ab01e8d3a707d4"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-d-scientific-publication-review-and-replication-integrity/mr.md",
+          "draft_sha256": "cef2bd4abc04a0aa5b1fd4308eab4879b7c48429efbce22e2a5f37d144288c07"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-d-scientific-publication-review-and-replication-integrity/pt.md",
+          "draft_sha256": "aa0de5994e4b3ed961849db1c99b64aa57ca0973896ca9ba22572874107921aa"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-d-scientific-publication-review-and-replication-integrity/ru.md",
+          "draft_sha256": "33337acbe59fc8ce69d16d4cee68543205cd7e12be2bd0abbd1e814d5ccc6248"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-d-scientific-publication-review-and-replication-integrity/ta.md",
+          "draft_sha256": "807e7d4c1c294a09b5ef9fb60b24fe9f69c2628c4aba9ca08820a31a8e0708de"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-d-scientific-publication-review-and-replication-integrity/te.md",
+          "draft_sha256": "488d0ea066db71f98fb0c42e57e4de5cb0b91dc379ac81cb1f3aebba2a9724a9"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-d-scientific-publication-review-and-replication-integrity/th.md",
+          "draft_sha256": "9dd83a9de9207b24899d8ec95b1d1662a4e066c5de14deeec916ba1dbe1c23ca"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-d-scientific-publication-review-and-replication-integrity/tr.md",
+          "draft_sha256": "d84d87902eef43efd3e2406cddd3a75d6aeaba7ef2aa90a2e47cd39da3f36551"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-d-scientific-publication-review-and-replication-integrity/ur.md",
+          "draft_sha256": "cf0614ed6e32016733ab65aeab774a92bbc347fe21d7842b961a02a6155ed15f"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-d-scientific-publication-review-and-replication-integrity/vi.md",
+          "draft_sha256": "7ae48a98806a2591809ad704dd205f14f16bab03410156ffcae260cbd5486f5b"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxii-d-scientific-publication-review-and-replication-integrity/zh.md",
+          "draft_sha256": "c2f0ae452d18f93d3721ff851a2ee1647683f4a5c0b2fee6f6c16256f7d27532"
+        }
+      }
     },
     "article-xxiii-innovation-experimentation-and-creative-freedom": {
       "source_file": "core_04.030_rights_part_d.md",

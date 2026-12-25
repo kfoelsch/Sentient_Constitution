@@ -109,15 +109,18 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article IV-A: Equal Educational Access](core_04.000_rights_part_a.md#article-iv-a-equal-educational-access) | 19/19 | drafted_unreviewed |
 | [Article VIII-B: Reproductive and Lineage Autonomy](core_04.010_rights_part_b.md#article-viii-b-reproductive-and-lineage-autonomy) | 19/19 | drafted_unreviewed |
 | [Article XXI: Root Cause Analysis and Adaptive Response](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) | 19/19 | drafted_unreviewed |
+| [Article III-C: Labor and Economic Floor](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) | 19/19 | drafted_unreviewed |
+| [Article IV-B: Capability-Building Education Right](core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) | 19/19 | drafted_unreviewed |
+| [Article V-B: Cross-System Fairness and Sustainability](core_04.000_rights_part_a.md#article-v-b-cross-system-fairness-and-sustainability) | 19/19 | drafted_unreviewed |
+| [Article X-C: Stakeholder Role and Participation Rights](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) | 19/19 | drafted_unreviewed |
+| [Article XXII: Info-Sphere Integrity](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) | 19/19 | drafted_unreviewed |
+| [Article XXII-D: Scientific Publication, Review, and Replication Integrity](core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
 | Source section | Coverage | Status |
 | --- | ---: | --- |
 | [Article III-B: Bodily-Maintenance and Healthcare Access](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) | 0/19 | needs_comparison |
-| [Article III-C: Labor and Economic Floor](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) | 0/19 | needs_comparison |
-| [Article IV-B: Capability-Building Education Right](core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) | 0/19 | needs_comparison |
-| [Article V-B: Cross-System Fairness and Sustainability](core_04.000_rights_part_a.md#article-v-b-cross-system-fairness-and-sustainability) | 0/19 | needs_comparison |
 | [Article VII-C: Health Crisis and Involuntary-Intervention Floor](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) | 0/19 | needs_comparison |
 | [Article VII-E: Adult Consensual Commercial Sexual Services and Sexual Exploitation](core_04.010_rights_part_b.md#article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation) | 0/19 | needs_comparison |
 | [Article VIII-A: Family and Care Relationships](core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships) | 0/19 | needs_comparison |
@@ -132,7 +135,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article IX-D: Creative Work, Training-Data Use, and Anti-Displacement](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) | 0/19 | needs_comparison |
 | [Article X-A: Agency and Freedom from Manipulation](core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) | 0/19 | needs_comparison |
 | [Article X-B: Governance Participation and Voting Entitlement](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) | 0/19 | needs_comparison |
-| [Article X-C: Stakeholder Role and Participation Rights](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) | 0/19 | needs_comparison |
 | [Article X-D: Inclusion and Exclusion Challenge Rights](core_04.010_rights_part_b.md#article-x-d-inclusion-and-exclusion-challenge-rights) | 0/19 | needs_comparison |
 | [Article XI-B: Ordinary Expression](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) | 0/19 | needs_comparison |
 | [Article XI-C: Hard Content](core_04.020_rights_part_c.md#article-xi-c-hard-content) | 0/19 | needs_comparison |
@@ -156,8 +158,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XVIII-C: Verification Accessibility](core_04.030_rights_part_d.md#article-xviii-c-verification-accessibility) | 0/19 | needs_comparison |
 | [Article XIX: System Lifecycle, Environments, and Reversibility](core_04.030_rights_part_d.md#article-xix-system-lifecycle-environments-and-reversibility) | 0/19 | needs_comparison |
 | [Article XX: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship) | 0/19 | needs_comparison |
-| [Article XXII: Info-Sphere Integrity](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) | 0/19 | needs_comparison |
-| [Article XXII-D: Scientific Publication, Review, and Replication Integrity](core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) | 0/19 | needs_comparison |
 | [Article XXIII: Innovation, Experimentation, and Creative Freedom](core_04.030_rights_part_d.md#article-xxiii-innovation-experimentation-and-creative-freedom) | 0/19 | needs_comparison |
 | [Article XXIII-D: Innovation Reward, Disclosure, and Anti-Enclosure](core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) | 0/19 | needs_comparison |
 | [Article XXIII-E: Creative and Expressive Works](core_04.030_rights_part_d.md#article-xxiii-e-creative-and-expressive-works) | 0/19 | needs_comparison |

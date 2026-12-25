@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2217–2302
+# Archived doc_architecture move history: moves 2217–2303
 
 Archived on 2026-12-24 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -208,3 +208,9 @@ Whether a maker or seller also counts what its products release in use is left o
 - **Anchors:** the numbered anchors of the five types were replaced, and links were updated.
 
 No definition or rule changed.
+
+**Two thousand three hundred and third move (Widen Dep-C to broad dependency, custodian, chosen on a decision card, 2026-12-24).** [Subcore 8-A §5.3 Class C](../subcore_08.010_system_classification.md#53-class-c-wide-impact-non-critical-systems) has a route for reliance that is broad, durable, and hard to replace, but no dependency type described that reliance unless the system also coordinated others. The custodian chose to widen Dep-C:
+
+- **Definition:** Dep-C is now *Broad dependency*, in place of *Coordination dependency*. It covers systems that shape coordination, as before, and broad and durable reliance on any other system, where dependents can keep their core function without it.
+- **Effect:** a component that others rely on this way does not qualify for lighter duties under CS-8.305, which allows them only at Dep-L or Dep-P.
+- **Labels:** four places glossed Class C as *coordination dependency*, which is a dependency type and not a system class. They now say *wide-impact, non-critical*, the title of Class C since move 2297. CF-16.405 §8 glossed Class A and Class B the same way, and now uses their titles too.
