@@ -9537,32 +9537,108 @@
       "source_anchor": "#article-ix-c-truthful-publication-and-high-impact-publication-limits",
       "source_file_sha256": "c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a",
       "source_section_sha256": "d5cfde52f38b965dcc8b763d05e7907dd09dc92eaa504c60d3e7956205a5f41f",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-c-truthful-publication-and-high-impact-publication-limits/ar.md",
+          "draft_sha256": "0b6721242aefc03cd639fbcef054980a611b7bb3d54f1f6527ccf775a1b9b904"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-c-truthful-publication-and-high-impact-publication-limits/bn.md",
+          "draft_sha256": "79f29bcd9907ab71e2206a0e3d10ef7e7a143b882be047c51e9b65811d702fa1"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-c-truthful-publication-and-high-impact-publication-limits/es.md",
+          "draft_sha256": "97fc80be5b2f1a82f3ac85f5a179b0a323962c7d2b8ba1c4c69fc934ee0382b0"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-c-truthful-publication-and-high-impact-publication-limits/fa.md",
+          "draft_sha256": "a21e3ddbbd0383f4651377a09460eaea88688672b841d5d7c2234e5b77f394b6"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-c-truthful-publication-and-high-impact-publication-limits/fr.md",
+          "draft_sha256": "25bf2ffdcf6caf641adfcedefa9765b13efdd141e3b036d3a52af83dea6760e4"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-c-truthful-publication-and-high-impact-publication-limits/hi.md",
+          "draft_sha256": "74b70237c5d585dae47dcd9a4561960fe32bfb9d3e76edbb366dc20ffc2fbc3a"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-c-truthful-publication-and-high-impact-publication-limits/id.md",
+          "draft_sha256": "be05e93783a13eb994d1239b90a1dfbae4f9bba3641f58cb56385939094fb957"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-c-truthful-publication-and-high-impact-publication-limits/ja.md",
+          "draft_sha256": "d612a95f6ade0a5110da15455624bbf48b3e1ffb2080c4f5131ed5fe7afa3bf1"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-c-truthful-publication-and-high-impact-publication-limits/ko.md",
+          "draft_sha256": "9834bc8f7ea0fb81d984cd720823afa44292a7d50e8f9512ecc0685a8249b1c6"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-c-truthful-publication-and-high-impact-publication-limits/mr.md",
+          "draft_sha256": "25b32dbccc7d5efe6bc279ff70e1a12d55b80cdbd6fca05a8887f194671b4c5b"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-c-truthful-publication-and-high-impact-publication-limits/pt.md",
+          "draft_sha256": "7e882c46be1ef418f2d31e35b0f93a8e716b3a2d968c2aa9c0dd33dfbb79c594"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-c-truthful-publication-and-high-impact-publication-limits/ru.md",
+          "draft_sha256": "7ea36fdf3667b4829f281bd8de680d11fb4c9befabb097b46872cbcc0a8db98a"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-c-truthful-publication-and-high-impact-publication-limits/ta.md",
+          "draft_sha256": "ec6c2000c17e514246e8dda689e6b39f50fb265b59b4a016deb2b02860d36d0b"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-c-truthful-publication-and-high-impact-publication-limits/te.md",
+          "draft_sha256": "cd6f3a8be89a41be654f6b0cd67769db67fb70669c560007256befe0b1503c9d"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-c-truthful-publication-and-high-impact-publication-limits/th.md",
+          "draft_sha256": "11d3a1ae49aae2b586bccae67f8e707b37be7f0148c585d8b508052f589c5dca"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-c-truthful-publication-and-high-impact-publication-limits/tr.md",
+          "draft_sha256": "4f00b7afa6bb70ca229368e385517a7001966df88ecb7b346a0d716f1dea0579"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-c-truthful-publication-and-high-impact-publication-limits/ur.md",
+          "draft_sha256": "9c758cfb482c5feb3cb7255fa3ef72ac36e74650f3d16ce65fd41417fd9e5542"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-c-truthful-publication-and-high-impact-publication-limits/vi.md",
+          "draft_sha256": "3bb678f663261b0ccb4786ad36e11a9be73fb4c77f66132b269745e37655c939"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-c-truthful-publication-and-high-impact-publication-limits/zh.md",
+          "draft_sha256": "cd513e8fac4cd596fe47093fb2975d09db489e59412383b15d554aae7d56c92f"
+        }
+      }
     },
     "article-ix-d-creative-work-training-data-use-and-anti-displacement": {
       "source_file": "core_04.010_rights_part_b.md",
@@ -10039,32 +10115,108 @@
       "source_anchor": "#article-x-d-inclusion-and-exclusion-challenge-rights",
       "source_file_sha256": "c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a",
       "source_section_sha256": "4251b191bb085d7c09f9cc19584002833cb5af9c106522bb438792a28d900d40",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-d-inclusion-and-exclusion-challenge-rights/ar.md",
+          "draft_sha256": "00826b9161a3453bf0bd760ef4e4efe74a3e8d1f7e0a145318265caaec5176c7"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-d-inclusion-and-exclusion-challenge-rights/bn.md",
+          "draft_sha256": "a9bb0e51aac3504c4a75357b473e8a360c6eda1cb0f55bccb36985e845e45154"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-d-inclusion-and-exclusion-challenge-rights/es.md",
+          "draft_sha256": "22b15c349b1b5253e95d4760ed1279c44d319d95c4bd5c0cda47c367da8d02f4"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-d-inclusion-and-exclusion-challenge-rights/fa.md",
+          "draft_sha256": "6715b2927d077785674996327b24aa4827641a0d4261ab3a0c5f61ef14d808fe"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-d-inclusion-and-exclusion-challenge-rights/fr.md",
+          "draft_sha256": "19ba031e0fe6d962147317c590d9a70693fdbee2257e815671175cbdd879d59e"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-d-inclusion-and-exclusion-challenge-rights/hi.md",
+          "draft_sha256": "87a8596d3bb4d8e953449e2583ab4d08a036060fb19e4b303df5d9572cbac16e"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-d-inclusion-and-exclusion-challenge-rights/id.md",
+          "draft_sha256": "00a0425863f102e26011f5e39f546b90d1748e97c0de882ec97fa8f055621cd2"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-d-inclusion-and-exclusion-challenge-rights/ja.md",
+          "draft_sha256": "69a55a874f5b1ed152115785d0bcc494811418b93bb5616c57ff12c7cdb87fc2"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-d-inclusion-and-exclusion-challenge-rights/ko.md",
+          "draft_sha256": "761b3f494ef478a22cac2efb21d8b9accec10186edce2282de5822f4f391c550"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-d-inclusion-and-exclusion-challenge-rights/mr.md",
+          "draft_sha256": "a5b21a91cae1f70522c2b0ca1acfa203aac0bab132459f5a9dd1a7faaf305545"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-d-inclusion-and-exclusion-challenge-rights/pt.md",
+          "draft_sha256": "fc329dee54ce5beeb4615ccd26dbc8f621fac87725ba9a7f521ad442cf1433db"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-d-inclusion-and-exclusion-challenge-rights/ru.md",
+          "draft_sha256": "cf70184888be1809024919fdcda94b996c07b9248b6731c8b237bf17dfa60014"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-d-inclusion-and-exclusion-challenge-rights/ta.md",
+          "draft_sha256": "7cdf8340587942509a3462a799e8b93575f2512353cb821dd551beacd1427776"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-d-inclusion-and-exclusion-challenge-rights/te.md",
+          "draft_sha256": "f4175ad3325d2a87ef0936b3e7a2e57e5f0e4991d7f5c71834ddc9f14aa740af"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-d-inclusion-and-exclusion-challenge-rights/th.md",
+          "draft_sha256": "ee336dff7d850da5e1e91b7e2956d6ea2fd5c5ccdc9d8c5752fd6d55791a6fc2"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-d-inclusion-and-exclusion-challenge-rights/tr.md",
+          "draft_sha256": "20ad20821870531b845e780a460dd438c59065f6114fd46eeb165791ffe05dba"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-d-inclusion-and-exclusion-challenge-rights/ur.md",
+          "draft_sha256": "eb95555db6cb53a288f1c5332ebca454dfdd54795d74cd17a33c1e4dc21d8989"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-d-inclusion-and-exclusion-challenge-rights/vi.md",
+          "draft_sha256": "bca91683dd47dfd57f0371a5637a099f0a8303f4a0ac054b6fdc0ef2b116d15d"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-d-inclusion-and-exclusion-challenge-rights/zh.md",
+          "draft_sha256": "8cb590ceac6c23505ef5ec75062d4324a05377c7a8eafba1b20271fd0a38a79a"
+        }
+      }
     },
     "article-xi-conscience-expression-silence-and-press": {
       "source_file": "core_04.020_rights_part_c.md",
@@ -13955,32 +14107,108 @@
       "source_anchor": "#article-xxix-b-restriction-floors",
       "source_file_sha256": "8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5",
       "source_section_sha256": "a564850574999669cae180f0f5bb1eb72c15ddc123651b6064f8fefac9d1cadc",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-b-restriction-floors/ar.md",
+          "draft_sha256": "537d87a97c579b7bdcab769473771568d32fef70c46a235222588992bc5c84d9"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-b-restriction-floors/bn.md",
+          "draft_sha256": "14ca8e06e8ed49881c979fb237edf46040fdc491d2b0ac54dc47cde12c934cdf"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-b-restriction-floors/es.md",
+          "draft_sha256": "c6c2451dc94ab89165f5ebf3b3f617ac19bd49e63ee5f4c169f73a6f981a8c1d"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-b-restriction-floors/fa.md",
+          "draft_sha256": "65fdf35b9e63ee794b23ed80a46a558af2bfcc1d1f846a374cd38e764625a8fc"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-b-restriction-floors/fr.md",
+          "draft_sha256": "ec3641c68eaf095cb64890555a4110cc52976be918fda5f97602658cb469eebd"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-b-restriction-floors/hi.md",
+          "draft_sha256": "af558368dc0e253dc1d61e4d65ea94ed88de0371234bf2a99be4f73dd595001d"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-b-restriction-floors/id.md",
+          "draft_sha256": "f11b6efef356f73198336d6c23067fad5b18a6f5d91c720abd276a0d3331d09f"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-b-restriction-floors/ja.md",
+          "draft_sha256": "07aebbf1b2e1574acbda764a6d9ade1bfee24f3b928e3d78fbcc05b53981a01c"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-b-restriction-floors/ko.md",
+          "draft_sha256": "58162f2dbae2e484e026a05b0344506db9cc03ade9e04fa90dd607591ebdcab2"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-b-restriction-floors/mr.md",
+          "draft_sha256": "d049a26244fda84a482cdfbd268d3c9c057427c323680f747f3c287dd6f528be"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-b-restriction-floors/pt.md",
+          "draft_sha256": "0c1b8dd17c1df4464b18df7686dba04682c878873972263e27a23b199fe4ed7f"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-b-restriction-floors/ru.md",
+          "draft_sha256": "7668e8757729bfed7215ee3c4ea0df3bcc5bc8b302bdc6b96e76f9be92ac71ab"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-b-restriction-floors/ta.md",
+          "draft_sha256": "f4aab182494da55cd6e0bc4b919c2b06f1c8f42c306fd3f35e8ab7c8b1e4e9de"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-b-restriction-floors/te.md",
+          "draft_sha256": "c59fd299df95f43c796a2a80da7fe163b73e945da4f8631355db045ddb6d024e"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-b-restriction-floors/th.md",
+          "draft_sha256": "e5d688565de59a3e352f776c519beb953661b444676e0e9a49ddf3a577ddd7db"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-b-restriction-floors/tr.md",
+          "draft_sha256": "eb3f3b2e77939c78ecbccfd1b835dcdcf357bedbd0076145a139c9c8d1945b50"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-b-restriction-floors/ur.md",
+          "draft_sha256": "98ecc59d5ad68dfbc742910e21aefddeb9b1e03fb058f06011f1d2a4859b8148"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-b-restriction-floors/vi.md",
+          "draft_sha256": "306bb5249d732d8e364600744051a22aeba1bf7e4eb2d33ea17b867d312b36db"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-b-restriction-floors/zh.md",
+          "draft_sha256": "79d334529cbe8ee07283319a2b3e40e4ba1391d46d82cafaebde03336b7d3c36"
+        }
+      }
     },
     "article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment": {
       "source_file": "core_04.050_rights_part_f.md",

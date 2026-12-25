@@ -124,6 +124,9 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XXX: Timely Retrospective Review and Restorative Alignment](core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment) | 19/19 | drafted_unreviewed |
 | [Article XXIX: Justice After Verified Violation](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation) | 19/19 | drafted_unreviewed |
 | [Article XXIII-E: Creative and Expressive Works](core_04.030_rights_part_d.md#article-xxiii-e-creative-and-expressive-works) | 19/19 | drafted_unreviewed |
+| [Article IX-C: Truthful Publication and High-Impact Publication Limits](core_04.010_rights_part_b.md#article-ix-c-truthful-publication-and-high-impact-publication-limits) | 19/19 | drafted_unreviewed |
+| [Article X-D: Inclusion and Exclusion Challenge Rights](core_04.010_rights_part_b.md#article-x-d-inclusion-and-exclusion-challenge-rights) | 19/19 | drafted_unreviewed |
+| [Article XXIX-B: Restriction Floors](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
@@ -138,9 +141,7 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article VIII-F: Developing Sentients, Best-Interest, and Graduated Capability](core_04.010_rights_part_b.md#article-viii-f-developing-sentients-best-interest-and-graduated-capability) | 0/19 | needs_comparison |
 | [Article VIII-G: Non-Separation](core_04.010_rights_part_b.md#article-viii-g-non-separation) | 0/19 | needs_comparison |
 | [Article IX-A: Self-Ownership of Likeness and Reputation](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) | 0/19 | needs_comparison |
-| [Article IX-C: Truthful Publication and High-Impact Publication Limits](core_04.010_rights_part_b.md#article-ix-c-truthful-publication-and-high-impact-publication-limits) | 0/19 | needs_comparison |
 | [Article IX-D: Creative Work, Training-Data Use, and Anti-Displacement](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) | 0/19 | needs_comparison |
-| [Article X-D: Inclusion and Exclusion Challenge Rights](core_04.010_rights_part_b.md#article-x-d-inclusion-and-exclusion-challenge-rights) | 0/19 | needs_comparison |
 | [Article XI-B: Ordinary Expression](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) | 0/19 | needs_comparison |
 | [Article XI-C: Hard Content](core_04.020_rights_part_c.md#article-xi-c-hard-content) | 0/19 | needs_comparison |
 | [Article XI-D: Right of Silence](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) | 0/19 | needs_comparison |
@@ -186,7 +187,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XXVIII-E: Contribution, Competency Bars, and Gated-Pathway Eligibility](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) | 0/19 | needs_comparison |
 | [Article XXVIII-F: Violations and Standing Locks](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) | 0/19 | needs_comparison |
 | [Article XXVIII-G: Voting and Special Locks](core_04.050_rights_part_f.md#article-xxviii-g-voting-and-special-locks) | 0/19 | needs_comparison |
-| [Article XXIX-B: Restriction Floors](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) | 0/19 | needs_comparison |
 | [Article XXIX-C: Restraint of Movement, House Arrest, and Imprisonment](core_04.050_rights_part_f.md#article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment) | 0/19 | needs_comparison |
 | [Article XXIX-E: Suspension](core_04.050_rights_part_f.md#article-xxix-e-suspension) | 0/19 | needs_comparison |
 | [Article XXXIII: Adoption Transition Governance, Continuity, and Re-Baselining](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) | 0/19 | needs_comparison |
