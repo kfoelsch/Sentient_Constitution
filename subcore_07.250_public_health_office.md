@@ -44,8 +44,8 @@ Subcore 7-Y is the constitutional owner of **population health monitoring and ea
 
 - **Its watch and advice:**
   - watches population health and warns early (§4 *Watching Population Health*);
-  - publishes the preventive measures schedule, and sets and certifies the thresholds that start and end a public health emergency (§5 *Emergency Thresholds*); and
-  - publishes health guidance and advises in emergencies (§9 *Guidance and Emergency Advice*);
+  - publishes the preventive measures schedule, and sets and certifies the thresholds that start and end a public health emergency, and advises while one lasts (§5 *Emergency Thresholds*); and
+  - publishes everyday health guidance (§9 *Public Guidance*);
 - **Its services:**
   - buys, stores, and distributes vaccines and other medical countermeasures (§6 *Vaccines and Countermeasures*);
   - keeps essential medicines affordable and in supply (§7 *Affordable Medicines*); and
@@ -216,7 +216,9 @@ The office handles health data about sentients on these terms:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies) (18.000 §8).
-- Read with: [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
+- Read with:
+  - [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office); and
+  - [CJS-3.125 §12](corpus_joint_structure/cjs_03.125_accountability_operations.md#collective-health-and-emergency-support-bundle-minimum) (*Collective-health and emergency support-bundle minimum*).
 
 </details>
 
@@ -224,14 +226,14 @@ The office handles health data about sentients on these terms:
 
 *In plain terms: the office decides ahead of time, in public, what counts as a health emergency and what happens when one starts. When the numbers cross the line, the emergency starts, and when they fall far enough, it ends. No one gets to look away, and no one gets to drag it out.*
 
-A threshold is a published level of danger that starts or ends a public health emergency. The office publishes what happens at each threshold, sets the thresholds, and certifies when one is crossed, under the four subsections below.
+A threshold is a published level of danger that starts or ends a public health emergency. The office publishes what happens at each threshold, sets the thresholds, certifies when one is crossed, and advises throughout, under the five subsections below.
 
 <a id="51-the-preventive-measures-schedule"></a>
 #### 5.1 The Preventive Measures Schedule
 
 The office publishes in advance what happens when a threshold is crossed:
 
-- **Measures tied to thresholds:** for each class of threat it publishes which of the preventive measures listed in [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies) apply at each threshold, choosing the least restrictive that its evidence shows will work;
+- **Measures tied to thresholds:** for each class of threat it publishes which of the preventive measures listed in [Chapter Eighteen §8.4 Automatic Health Measures](core_18.000_assemblies.md#84-automatic-health-measures) apply at each threshold, choosing the least restrictive that its evidence shows will work;
 - **Who is a case or a contact:** it publishes the criteria by which the health services decide who is a case, a suspected case, or an exposed contact, and the incubation period that bounds quarantine. For a threat that does not spread, it publishes who counts as exposed and what level is safe;
 - **Support set in advance:** it publishes the support that comes with each measure, so that no sentient must choose between staying isolated and eating, earning, or caring for a dependent; and
 - **Ended only on evidence:** a measure ends early only when the office certifies, on data the Public Audit Office verifies, that it no longer helps. Anyone may submit such data, and the office answers each submission in public.
@@ -241,7 +243,7 @@ The office publishes in advance what happens when a threshold is crossed:
 
 Each threshold is set before it is needed, on evidence anyone can check:
 
-- **Published in advance:** for each class of health threat it publishes the thresholds that start an emergency under *Automatic health emergencies* in [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies), with the evidence behind each, rated by the Public Research Evaluation Office and open to public comment before they take effect;
+- **Published in advance:** for each class of health threat it publishes the thresholds that start an emergency under *Automatic health emergencies* in [Chapter Eighteen §8.3 Emergencies That Start Automatically](core_18.000_assemblies.md#83-emergencies-that-start-automatically), with the evidence behind each, rated by the Public Research Evaluation Office and open to public comment before they take effect;
 - **What they measure for an illness that spreads:** the thresholds combine at least the rate of spread, confirmed and suspected cases for the size of the population, how severe the illness is in hospital admissions and deaths, and the strain on health services, using where it can signals that do not wait for sentients to seek care, such as wastewater testing;
 - **What they measure for other threats:** the thresholds combine at least the measured or forecast level of the exposure, how many sentients it reaches, and how severe the harm is or is likely to be; and
 - **Exit thresholds:** each threshold has a matching, lower exit threshold, so that an emergency ends when the threat has truly receded rather than at the first dip.
@@ -270,6 +272,14 @@ Waiting for certainty costs lives, so these threats cross a threshold early:
   - **Contaminated food, water, air, or medicine:** it crosses at the first cluster of illness traced to a shared source, or when a test finds a dangerous level, even if no one is sick yet; and
   - **Heat, smoke, radiation, and other exposures:** it crosses when a reading or a forecast reaches the level that evidence links to serious harm, so that help arrives before the peak; and
 - **Harm that builds slowly:** chronic disease, overdoses, and similar harm are answered by early warning (§4.2 *Early Warning*) and prevention (§8 *Preventive Care and Mental Health*), not by an emergency. A sudden jump, such as overdoses from a poisoned drug supply, crosses a threshold like any other cluster.
+
+<a id="55-advice-during-an-emergency"></a>
+#### 5.5 Advice During an Emergency
+
+While an emergency lasts, the office tells the assembly and the public what would help and what no longer does:
+
+- **Emergency advice:** as soon as a public health emergency starts, and before any restrictive measure under it is confirmed or renewed, the office publishes its assessment of the threat, the measures likely to help, the least restrictive ones that would work, and the support each restriction needs; and
+- **When to stop:** it tells the assembly and the public as soon as its evidence shows that a measure is no longer needed.
 
 <a id="6-vaccines-and-countermeasures"></a>
 ### 6. Vaccines and Countermeasures
@@ -430,27 +440,25 @@ The office treats mental health as part of health on these terms:
   - **Suicide prevention:** it keeps a published suicide prevention plan, built on evidence, that covers follow-up care after a crisis, safer access to the means of self-harm, and responsible public reporting; and
   - **Peer support:** it funds peer-support programs led by sentients with lived experience of mental illness, delivered through providers and community associations under §8.3 (*Community Programs*).
 
-<a id="9-guidance-and-emergency-advice"></a>
-### 9. Guidance and Emergency Advice
+<a id="9-public-guidance"></a>
+### 9. Public Guidance
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies) (18.000 §8).
-- Read with: [CJS-3.125 §12](corpus_joint_structure/cjs_03.125_accountability_operations.md#collective-health-and-emergency-support-bundle-minimum) (*Collective-health and emergency support-bundle minimum*).
+- Upstream: [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) (2.000 §5.1).
+- Read with: [§5.5 Advice During an Emergency](#55-advice-during-an-emergency).
 
 </details>
 
 <br>
 
-*In plain terms: the office tells everyone what it knows about staying healthy and how sure it is. In an emergency it tells the assembly what would help, what support must come with any restriction, and when a measure is no longer needed.*
+*In plain terms: the office tells everyone what it knows about staying healthy and how sure it is.*
 
-The office guides and advises on these terms:
+The office gives everyday health guidance on these terms:
 
 - **Public guidance:** it publishes health guidance in plain language and in the languages its population uses, with its evidence and confidence, and corrects it in public as evidence changes;
-- **Care first:** its guidance on substance use and addiction favors care, stabilization, and harm reduction over punishment, as [CI-4.235](corpus_institutions/ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md#ci-4235-collective-public-health-epidemic-response-and-addiction-informed-care) (*Collective public health, epidemic response, and addiction-informed care*) requires;
-- **Emergency advice:** as soon as a public health emergency starts, and before any restrictive measure under it is confirmed or renewed, the office publishes its assessment of the threat, the measures likely to help, the least restrictive ones that would work, and the support each restriction needs;
-- **When to stop:** it tells the assembly and the public as soon as its evidence shows that a measure is no longer needed; and
+- **Care first:** its guidance on substance use and addiction favors care, stabilization, and harm reduction over punishment, as [CI-4.235](corpus_institutions/ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md#ci-4235-collective-public-health-epidemic-response-and-addiction-informed-care) (*Collective public health, epidemic response, and addiction-informed care*) requires; and
 - **No stigma:** its guidance never blames a group for a disease, and it publishes a correction when others do so in the name of public health.
 
 <a id="10-limits-on-its-power"></a>

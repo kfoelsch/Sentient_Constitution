@@ -321,7 +321,6 @@ Any use of [Temporary Continuity Authority](definitions/safety_resilience_emerge
 
 - **No lasting power:** using temporary continuity authority to concentrate power for the long term or permanently redesign this Constitution or any institution is non-compliant.
 - **Assemblies and elections protected:** under [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies), temporary continuity authority may never suspend an uncompromised assembly, extend any assembly or executive term, change the draw for sitting members, or postpone an election without Electoral Office certification under [Subcore 7-A §6 Emergencies](subcore_07.010_electoral_office.md#6-emergencies).
-- **Retrospective review and restoration:** retrospective review and disclosure follow [Article XXX-A](core_04.050_rights_part_f.md#article-xxx-a-retrospective-review-and-disclosure) (*Retrospective Review and Disclosure*), and response ends and normal governance is restored as [CS-4.355 §8](corpus_systems/cs_04.355_subversion_response_replacement_reconstitution.md#cs-4355-8-exit-restoration-and-post-incident-revalidation) (*Exit, Restoration, and Post-Incident Revalidation*) sets out.
 
 #### 6.2 When Landscape Response May Start
 
@@ -347,7 +346,7 @@ If the regular governance bodies are partly compromised or unavailable, a tempor
   - **Bounded authority:** its authority covers only containment, continuity, and restoration decisions needed to keep constitutional floors, and any restriction it imposes must meet [Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*);
   - **No permanent redesign:** it has no power to redesign the Constitution or any institution permanently;
   - **Seats stay separate:** seat ownership and class-scaled separation stay in force under [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action), including the ban on merging the four seats for Class A, verifying its own continuation, holding a conflicted record, or hearing a challenge to its own act; and
-- **Review, challenge, and sunset:**
+- **Review and challenge:**
   - **Prompt independent review:** independent secondary review must begin inside the **prompt-review window** ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*)), conducted by:
     - **Default reviewer:** an uncompromised **Integrity Forum** ([Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums)) outside the [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) of both the compromised governance body and the steward of last resort; or
     - **Backup forum:** where the local Integrity Forum is itself compromised, conflicted, or unavailable, the next uncompromised step under [Chapter Sixteen §6.3 Cross-Forum Anti-Self-Judging Rule](core_16.000_forum.md#63-cross-forum-anti-self-judging-rule) and [Chapter Seventeen §7 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) (an Integrity Forum serving another or wider area, or the designated backup forum family); or
@@ -356,9 +355,8 @@ If the regular governance bodies are partly compromised or unavailable, a tempor
     - **Confirmation:** the activation must be reported to and confirmed by the uncompromised assembly of the affected tier within that section's confirmation window;
     - **Revocation:** that assembly may revoke the activation, or any single power used under it, at any time by majority vote;
     - **Compromised or unavailable assembly:** if that tier's assembly is itself compromised or unable to meet, confirmation and revocation move to the next uncompromised assembly tier up; and
-    - **No assembly tier able to act:** if no assembly tier can lawfully act, the independent forum review chain above holds the confirmation and review authority until an assembly can meet;
-  - **Functions stay active unless compromised:** every regular governance body, office, and process stays active unless there is credible evidence that it is compromised or unavailable, and any suspension is scoped strictly to the affected unit or function. If a local challenge pathway or protected reporting channel is itself compromised, it routes immediately to an uncompromised backup or forum and never closes; and
-  - **Sunset and continuation burden:** the steward of last resort's activation has a set sunset, and continuing past default expiry or the restore-challenge window carries the **Continuation discipline** burden of [Chapter Seventeen §6 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (continuing necessity, proportionality, and absence of less-restrictive feasible alternatives).
+    - **No assembly tier able to act:** if no assembly tier can lawfully act, the independent forum review chain above holds the confirmation and review authority until an assembly can meet; and
+  - **Functions stay active unless compromised:** every regular governance body, office, and process stays active unless there is credible evidence that it is compromised or unavailable, and any suspension is scoped strictly to the affected unit or function. If a local challenge pathway or protected reporting channel is itself compromised, it routes immediately to an uncompromised backup or forum and never closes.
 
 #### 6.4 Quorum and Exclusion of Compromised Nodes
 
@@ -375,6 +373,14 @@ The steward of last resort acts only through a quorum, and a compromised node is
 
 This is a system-level continuity safeguard and does not itself impose a standing effect on a sentient. Where the facts concern a named sentient's exercise of a named authority, any interim restriction follows [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
 
+
+<a id="65-ending-the-response-and-restoring-governance"></a>
+#### 6.5 Ending the Response and Restoring Governance
+
+The response ends on a set date unless its continuation is proved, and ordinary governance then returns:
+
+- **Sunset and continuation burden:** the steward of last resort's activation has a set sunset, and continuing past default expiry or the restore-challenge window carries the **Continuation discipline** burden of [Chapter Seventeen §6 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (continuing necessity, proportionality, and absence of less-restrictive feasible alternatives).
+- **Retrospective review and restoration:** retrospective review and disclosure follow [Article XXX-A](core_04.050_rights_part_f.md#article-xxx-a-retrospective-review-and-disclosure) (*Retrospective Review and Disclosure*), and response ends and normal governance is restored as [CS-4.355 §8](corpus_systems/cs_04.355_subversion_response_replacement_reconstitution.md#cs-4355-8-exit-restoration-and-post-incident-revalidation) (*Exit, Restoration, and Post-Incident Revalidation*) sets out.
 
 <a id="7-seat-catalog--process-role-archetypes-and-operational-boundaries"></a>
 ### 7. Seat Catalog — Process-Role Archetypes and Operational Boundaries

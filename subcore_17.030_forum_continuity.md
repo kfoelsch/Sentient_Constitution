@@ -105,7 +105,7 @@ Adopting systems may define temporary reduced-size or provisional panels only if
 
 Temporary quorum rules must not be used to concentrate durable control or to bypass anti-capture constraints.
 
-An emergency panel formed when no backup in a matter's escalation chain has capacity sits under these rules and gives only preliminary rulings, capped at the emergency's urgency tier, as [Chapter Seventeen §7.3 Emergency Panels](core_17.000_forum_families_escalation_timeliness_support.md#73-emergency-panels) provides. The predeclared temporary quorum is its minimum size, and a larger panel is preferred.
+An emergency panel formed when no backup in a matter's escalation chain has capacity sits under these rules and gives only preliminary rulings, capped at the emergency's urgency tier, as [Chapter Seventeen §7.4 Emergency Panels](core_17.000_forum_families_escalation_timeliness_support.md#74-emergency-panels) provides. The predeclared temporary quorum is its minimum size, and a larger panel is preferred.
 
 ### 7. Capture-Sensitive Fallback Operation
 
@@ -185,7 +185,7 @@ Continuation beyond the published window requires reasoned reauthorization.
 When the triggering condition subsides, the system must enter a restoration mode that includes:
 
 - return to ordinary panel-formation and routing rules;
-- review of emergency orders that materially affected rights or structure, and a final ruling on each preliminary ruling of an emergency panel within the matter's own tier window, counted from restoration, under [Chapter Seventeen §7.3 Emergency Panels](core_17.000_forum_families_escalation_timeliness_support.md#73-emergency-panels);
+- review of emergency orders that materially affected rights or structure, and a final ruling on each preliminary ruling of an emergency panel within the matter's own tier window, counted from restoration, under [Chapter Seventeen §7.4 Emergency Panels](core_17.000_forum_families_escalation_timeliness_support.md#74-emergency-panels);
 - publication or reconstruction of delayed records;
 - correction of continuity-period docket inaccuracies;
 - remediation for continuity failures that materially harmed parties;

@@ -3,7 +3,7 @@
   "effective_date": "2026-11-25",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
-  "heading_count": 862,
+  "heading_count": 869,
   "glossed_count": 537,
   "files": [
     {
@@ -909,7 +909,7 @@
     {
       "file": "core_17.000_forum_families_escalation_timeliness_support.md",
       "title": "CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT",
-      "heading_count": 41,
+      "heading_count": 42,
       "glossed_count": 8,
       "sections": [
         {"file":"core_17.000_forum_families_escalation_timeliness_support.md","level":1,"title":"CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT","anchor":"chapter-seventeen-forum-families-escalation-timely-resolution-and-support","line":1,"gloss":null,"gloss_line":null},
@@ -946,19 +946,20 @@
         {"file":"core_17.000_forum_families_escalation_timeliness_support.md","level":3,"title":"7. Escalation Chain, Capacity, and Emergency Succession","anchor":"7-escalation-chain-capacity-and-emergency-succession","line":969,"gloss":"when a body misses its window, the matter moves along a chain of backups, published in advance, until someone rules. It skips any backup that is already overloaded and goes to the next one that can take it. If none can, an emergency is declared, and an emergency panel gives preliminary rulings until ordinary capacity returns and the matter is finally decided. The emergency is graded by the most urgent tier whose windows were missed, and the panel can act only up to that tier. The emergency also releases reserve funds, trains new reserve seat holders, and allows faster promotion of those who show the competence. Every deciding seat has a named line of successors, so someone can always rule.","gloss_line":981},
         {"file":"core_17.000_forum_families_escalation_timeliness_support.md","level":4,"title":"7.1 The Escalation Chain","anchor":"71-the-escalation-chain","line":986,"gloss":null,"gloss_line":null},
         {"file":"core_17.000_forum_families_escalation_timeliness_support.md","level":4,"title":"7.2 Capacity","anchor":"72-capacity","line":1004,"gloss":null,"gloss_line":null},
-        {"file":"core_17.000_forum_families_escalation_timeliness_support.md","level":4,"title":"7.3 Emergency Panels","anchor":"73-emergency-panels","line":1027,"gloss":null,"gloss_line":null},
-        {"file":"core_17.000_forum_families_escalation_timeliness_support.md","level":4,"title":"7.4 What an Institutional Emergency Also Unlocks","anchor":"74-what-an-institutional-emergency-also-unlocks","line":1042,"gloss":null,"gloss_line":null},
-        {"file":"core_17.000_forum_families_escalation_timeliness_support.md","level":4,"title":"7.5 Emergency Succession","anchor":"75-emergency-succession","line":1057,"gloss":null,"gloss_line":null},
-        {"file":"core_17.000_forum_families_escalation_timeliness_support.md","level":3,"title":"8. Forum Support Before, during, and After Review — Oversight Architecture","anchor":"8-forum-support-before-during-and-after-review--oversight-architecture","line":1077,"gloss":"forums need help before a case exists, while deciding, and after — inspectors and forensics build an explainable record; they do not become a second merits forum.","gloss_line":1106},
-        {"file":"core_17.000_forum_families_escalation_timeliness_support.md","level":4,"title":"8.1 Before Review","anchor":"81-before-review","line":1111,"gloss":null,"gloss_line":null},
-        {"file":"core_17.000_forum_families_escalation_timeliness_support.md","level":4,"title":"8.2 During Review","anchor":"82-during-review","line":1121,"gloss":null,"gloss_line":null},
-        {"file":"core_17.000_forum_families_escalation_timeliness_support.md","level":4,"title":"8.3 After Review","anchor":"83-after-review","line":1129,"gloss":null,"gloss_line":null}
+        {"file":"core_17.000_forum_families_escalation_timeliness_support.md","level":4,"title":"7.3 Starting and Ending a Capacity Emergency","anchor":"73-starting-and-ending-a-capacity-emergency","line":1017,"gloss":null,"gloss_line":null},
+        {"file":"core_17.000_forum_families_escalation_timeliness_support.md","level":4,"title":"7.4 Emergency Panels","anchor":"74-emergency-panels","line":1035,"gloss":null,"gloss_line":null},
+        {"file":"core_17.000_forum_families_escalation_timeliness_support.md","level":4,"title":"7.5 What an Institutional Emergency Also Unlocks","anchor":"75-what-an-institutional-emergency-also-unlocks","line":1050,"gloss":null,"gloss_line":null},
+        {"file":"core_17.000_forum_families_escalation_timeliness_support.md","level":4,"title":"7.6 Emergency Succession","anchor":"76-emergency-succession","line":1065,"gloss":null,"gloss_line":null},
+        {"file":"core_17.000_forum_families_escalation_timeliness_support.md","level":3,"title":"8. Forum Support Before, during, and After Review — Oversight Architecture","anchor":"8-forum-support-before-during-and-after-review--oversight-architecture","line":1085,"gloss":"forums need help before a case exists, while deciding, and after — inspectors and forensics build an explainable record; they do not become a second merits forum.","gloss_line":1114},
+        {"file":"core_17.000_forum_families_escalation_timeliness_support.md","level":4,"title":"8.1 Before Review","anchor":"81-before-review","line":1119,"gloss":null,"gloss_line":null},
+        {"file":"core_17.000_forum_families_escalation_timeliness_support.md","level":4,"title":"8.2 During Review","anchor":"82-during-review","line":1129,"gloss":null,"gloss_line":null},
+        {"file":"core_17.000_forum_families_escalation_timeliness_support.md","level":4,"title":"8.3 After Review","anchor":"83-after-review","line":1137,"gloss":null,"gloss_line":null}
       ]
     },
     {
       "file": "core_18.000_assemblies.md",
       "title": "CHAPTER EIGHTEEN: ASSEMBLIES",
-      "heading_count": 20,
+      "heading_count": 26,
       "glossed_count": 12,
       "sections": [
         {"file":"core_18.000_assemblies.md","level":1,"title":"CHAPTER EIGHTEEN: ASSEMBLIES","anchor":"chapter-twenty-three-assemblies","line":2,"gloss":null,"gloss_line":null},
@@ -969,18 +970,24 @@
         {"file":"core_18.000_assemblies.md","level":3,"title":"5. How Assemblies Decide","anchor":"5-how-assemblies-decide","line":118,"gloss":"assemblies meet in public, vote in the open, and need bigger majorities for bigger things.","gloss_line":120},
         {"file":"core_18.000_assemblies.md","level":3,"title":"6. Executives","anchor":"6-executives","line":138,"gloss":"each assembly picks its own executive, and can remove it.","gloss_line":140},
         {"file":"core_18.000_assemblies.md","level":3,"title":"7. Community Referendums","anchor":"7-community-referendums","line":151,"gloss":"if 2% of a community asks, a question goes on the ballot, once a forum confirms it fits the Constitution.","gloss_line":153},
-        {"file":"core_18.000_assemblies.md","level":3,"title":"8. Emergencies","anchor":"8-emergencies","line":165,"gloss":"an emergency must be one of the named types. Each type unlocks only its own powers, the assembly must confirm it quickly, can end it at any time, and some things are never allowed.","gloss_line":167},
-        {"file":"core_18.000_assemblies.md","level":3,"title":"9. Limits on Every Assembly","anchor":"9-limits-on-every-assembly","line":228,"gloss":"no assembly can vote away rights, keep itself in power, or pay itself more this term.","gloss_line":230},
-        {"file":"core_18.000_assemblies.md","level":3,"title":"10. Members' Pay","anchor":"10-members-pay","line":240,"gloss":"assembly members are paid well, so that a bribe is less tempting. Half of their pay comes in public bonds they must hold for years after they leave, so they lose if they let debt or inflation run away. A small part depends on whether ordinary incomes rose while they served. All together, pay is meant to sit near twice the average wage, in line with democracies where corruption is low.","gloss_line":242},
-        {"file":"core_18.000_assemblies.md","level":4,"title":"10.1 The Three Parts","anchor":"101-the-three-parts","line":251,"gloss":null,"gloss_line":null},
-        {"file":"core_18.000_assemblies.md","level":4,"title":"10.2 The Bond Part","anchor":"102-the-bond-part","line":262,"gloss":null,"gloss_line":null},
-        {"file":"core_18.000_assemblies.md","level":4,"title":"10.3 The Outcome Part","anchor":"103-the-outcome-part","line":273,"gloss":null,"gloss_line":null},
-        {"file":"core_18.000_assemblies.md","level":4,"title":"10.4 Balancing the Stake","anchor":"104-balancing-the-stake","line":281,"gloss":null,"gloss_line":null},
-        {"file":"core_18.000_assemblies.md","level":3,"title":"11. Foreign Affairs, Treaties, and Diplomatic Service","anchor":"11-foreign-affairs-treaties-and-diplomatic-service","line":290,"gloss":"foreign policy and diplomatic negotiation stay with the national executive and national assembly, so the polity speaks with one accountable voice. Ambassadors and diplomats are chosen on competence rather than donations, no treaty can be kept secret, every binding agreement is evaluated and ratified by the assembly, and consular protection plus the public treaty register are insulated from executive pressure through an independent office.","gloss_line":303},
-        {"file":"core_18.000_assemblies.md","level":4,"title":"11.1 Conduct of Foreign Policy and Diplomatic Service","anchor":"111-conduct-of-foreign-policy-and-diplomatic-service","line":308,"gloss":null,"gloss_line":null},
-        {"file":"core_18.000_assemblies.md","level":4,"title":"11.2 Treaties and International Agreements","anchor":"112-treaties-and-international-agreements","line":320,"gloss":null,"gloss_line":null},
-        {"file":"core_18.000_assemblies.md","level":4,"title":"11.3 Consular Protection Abroad","anchor":"113-consular-protection-abroad","line":331,"gloss":null,"gloss_line":null},
-        {"file":"core_18.000_assemblies.md","level":3,"title":"12. Statistical Process Control in Assemblies","anchor":"12-statistical-process-control-in-assemblies","line":339,"gloss":"each assembly tracks over time whether it does what this Constitution requires of it on time, without ranking its members.","gloss_line":350}
+        {"file":"core_18.000_assemblies.md","level":3,"title":"8. Emergencies","anchor":"8-emergencies","line":165,"gloss":"an emergency must be one of the named types, and each type unlocks only its own powers. The assembly must confirm it quickly and can end it at any time, except for two kinds that start and end by measured thresholds. Some things are never allowed.","gloss_line":167},
+        {"file":"core_18.000_assemblies.md","level":4,"title":"8.1 Emergency Types and Their Powers","anchor":"81-emergency-types-and-their-powers","line":172,"gloss":null,"gloss_line":null},
+        {"file":"core_18.000_assemblies.md","level":4,"title":"8.2 Declaring and Confirming","anchor":"82-declaring-and-confirming","line":192,"gloss":null,"gloss_line":null},
+        {"file":"core_18.000_assemblies.md","level":4,"title":"8.3 Emergencies That Start Automatically","anchor":"83-emergencies-that-start-automatically","line":201,"gloss":null,"gloss_line":null},
+        {"file":"core_18.000_assemblies.md","level":4,"title":"8.4 Automatic Health Measures","anchor":"84-automatic-health-measures","line":211,"gloss":null,"gloss_line":null},
+        {"file":"core_18.000_assemblies.md","level":4,"title":"8.5 What Is Never Allowed","anchor":"85-what-is-never-allowed","line":231,"gloss":null,"gloss_line":null},
+        {"file":"core_18.000_assemblies.md","level":4,"title":"8.6 Ending, Challenge, and Afterward","anchor":"86-ending-challenge-and-afterward","line":249,"gloss":null,"gloss_line":null},
+        {"file":"core_18.000_assemblies.md","level":3,"title":"9. Limits on Every Assembly","anchor":"9-limits-on-every-assembly","line":258,"gloss":"no assembly can vote away rights, keep itself in power, or pay itself more this term.","gloss_line":260},
+        {"file":"core_18.000_assemblies.md","level":3,"title":"10. Members' Pay","anchor":"10-members-pay","line":270,"gloss":"assembly members are paid well, so that a bribe is less tempting. Half of their pay comes in public bonds they must hold for years after they leave, so they lose if they let debt or inflation run away. A small part depends on whether ordinary incomes rose while they served. All together, pay is meant to sit near twice the average wage, in line with democracies where corruption is low.","gloss_line":272},
+        {"file":"core_18.000_assemblies.md","level":4,"title":"10.1 The Three Parts","anchor":"101-the-three-parts","line":281,"gloss":null,"gloss_line":null},
+        {"file":"core_18.000_assemblies.md","level":4,"title":"10.2 The Bond Part","anchor":"102-the-bond-part","line":292,"gloss":null,"gloss_line":null},
+        {"file":"core_18.000_assemblies.md","level":4,"title":"10.3 The Outcome Part","anchor":"103-the-outcome-part","line":303,"gloss":null,"gloss_line":null},
+        {"file":"core_18.000_assemblies.md","level":4,"title":"10.4 Balancing the Stake","anchor":"104-balancing-the-stake","line":311,"gloss":null,"gloss_line":null},
+        {"file":"core_18.000_assemblies.md","level":3,"title":"11. Foreign Affairs, Treaties, and Diplomatic Service","anchor":"11-foreign-affairs-treaties-and-diplomatic-service","line":320,"gloss":"foreign policy and diplomatic negotiation stay with the national executive and national assembly, so the polity speaks with one accountable voice. Ambassadors and diplomats are chosen on competence rather than donations, no treaty can be kept secret, every binding agreement is evaluated and ratified by the assembly, and consular protection plus the public treaty register are insulated from executive pressure through an independent office.","gloss_line":333},
+        {"file":"core_18.000_assemblies.md","level":4,"title":"11.1 Conduct of Foreign Policy and Diplomatic Service","anchor":"111-conduct-of-foreign-policy-and-diplomatic-service","line":338,"gloss":null,"gloss_line":null},
+        {"file":"core_18.000_assemblies.md","level":4,"title":"11.2 Treaties and International Agreements","anchor":"112-treaties-and-international-agreements","line":350,"gloss":null,"gloss_line":null},
+        {"file":"core_18.000_assemblies.md","level":4,"title":"11.3 Consular Protection Abroad","anchor":"113-consular-protection-abroad","line":361,"gloss":null,"gloss_line":null},
+        {"file":"core_18.000_assemblies.md","level":3,"title":"12. Statistical Process Control in Assemblies","anchor":"12-statistical-process-control-in-assemblies","line":369,"gloss":"each assembly tracks over time whether it does what this Constitution requires of it on time, without ranking its members.","gloss_line":380}
       ]
     },
     {

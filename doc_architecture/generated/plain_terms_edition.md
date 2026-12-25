@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Twenty-Three](../../core_23.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **537** of **862** headings carry a gloss (62%).
+Coverage: **537** of **869** headings carry a gloss (62%).
 
 ## Contents
 
@@ -37,8 +37,8 @@ Coverage: **537** of **862** headings carry a gloss (62%).
 - [CHAPTER THIRTEEN: FINAL STANDING EFFECT, RESTORATION, AND ENFORCEMENT](#chapter-thirteen-final-standing-effect-restoration-and-enforcement) — `core_13.000_final_effect_restoration_enforcement.md` (12/18 glossed)
 - [CHAPTER FOURTEEN: ANTI-CONSTITUTIONAL MISCONDUCT DESIGNATION](#chapter-fourteen-anti-constitutional-misconduct-designation) — `core_14.000_misconduct_designation.md` (10/18 glossed)
 - [CHAPTER SIXTEEN: STANDARDS, ROUTING, AND FORUM CASES](#chapter-sixteen-standards-routing-and-forum-cases) — `core_16.000_forum.md` (6/34 glossed)
-- [CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT](#chapter-seventeen-forum-families-escalation-timely-resolution-and-support) — `core_17.000_forum_families_escalation_timeliness_support.md` (8/41 glossed)
-- [CHAPTER EIGHTEEN: ASSEMBLIES](#chapter-eighteen-assemblies) — `core_18.000_assemblies.md` (12/20 glossed)
+- [CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT](#chapter-seventeen-forum-families-escalation-timely-resolution-and-support) — `core_17.000_forum_families_escalation_timeliness_support.md` (8/42 glossed)
+- [CHAPTER EIGHTEEN: ASSEMBLIES](#chapter-eighteen-assemblies) — `core_18.000_assemblies.md` (12/26 glossed)
 - [CHAPTER NINETEEN: ENFORCEMENT](#chapter-nineteen-enforcement) — `core_19.000_enforcement.md` (9/13 glossed)
 - [CHAPTER TWENTY: CONSTITUTIONAL CONTRACT, LEGITIMACY, AUTHORIZATION, AND STEWARDSHIP](#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) — `core_20.000_governance.md` (16/33 glossed)
 - [CHAPTER TWENTY-ONE: NON-REGRESSION AND SUBSTANTIVE AMENDMENT VALIDITY](#chapter-twenty-one-non-regression-and-substantive-amendment-validity) — `core_21.000_non_regression.md` (7/8 glossed)
@@ -4098,7 +4098,7 @@ when many **affected** **parties** share the same underlying harm pattern, forum
 
 ## CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT
 
-Source file: [`core_17.000_forum_families_escalation_timeliness_support.md`](../../core_17.000_forum_families_escalation_timeliness_support.md) · 8/41 headings glossed
+Source file: [`core_17.000_forum_families_escalation_timeliness_support.md`](../../core_17.000_forum_families_escalation_timeliness_support.md) · 8/42 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -4298,23 +4298,29 @@ when a body misses its window, the matter moves along a chain of backups, publis
 
 [Source](../../core_17.000_forum_families_escalation_timeliness_support.md#72-capacity)
 
-##### 7.3 Emergency Panels
+##### 7.3 Starting and Ending a Capacity Emergency
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#73-emergency-panels)
+[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#73-starting-and-ending-a-capacity-emergency)
 
-##### 7.4 What an Institutional Emergency Also Unlocks
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#74-what-an-institutional-emergency-also-unlocks)
-
-##### 7.5 Emergency Succession
+##### 7.4 Emergency Panels
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#75-emergency-succession)
+[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#74-emergency-panels)
+
+##### 7.5 What an Institutional Emergency Also Unlocks
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#75-what-an-institutional-emergency-also-unlocks)
+
+##### 7.6 Emergency Succession
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#76-emergency-succession)
 
 #### 8. Forum Support Before, during, and After Review — Oversight Architecture
 
@@ -4342,7 +4348,7 @@ forums need help before a case exists, while deciding, and after — inspectors 
 
 ## CHAPTER EIGHTEEN: ASSEMBLIES
 
-Source file: [`core_18.000_assemblies.md`](../../core_18.000_assemblies.md) · 12/20 headings glossed
+Source file: [`core_18.000_assemblies.md`](../../core_18.000_assemblies.md) · 12/26 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -4388,9 +4394,45 @@ if 2% of a community asks, a question goes on the ballot, once a forum confirms 
 
 #### 8. Emergencies
 
-an emergency must be one of the named types. Each type unlocks only its own powers, the assembly must confirm it quickly, can end it at any time, and some things are never allowed.
+an emergency must be one of the named types, and each type unlocks only its own powers. The assembly must confirm it quickly and can end it at any time, except for two kinds that start and end by measured thresholds. Some things are never allowed.
 
 [Source](../../core_18.000_assemblies.md#8-emergencies)
+
+##### 8.1 Emergency Types and Their Powers
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_18.000_assemblies.md#81-emergency-types-and-their-powers)
+
+##### 8.2 Declaring and Confirming
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_18.000_assemblies.md#82-declaring-and-confirming)
+
+##### 8.3 Emergencies That Start Automatically
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_18.000_assemblies.md#83-emergencies-that-start-automatically)
+
+##### 8.4 Automatic Health Measures
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_18.000_assemblies.md#84-automatic-health-measures)
+
+##### 8.5 What Is Never Allowed
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_18.000_assemblies.md#85-what-is-never-allowed)
+
+##### 8.6 Ending, Challenge, and Afterward
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_18.000_assemblies.md#86-ending-challenge-and-afterward)
 
 #### 9. Limits on Every Assembly
 
