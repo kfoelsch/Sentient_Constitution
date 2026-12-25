@@ -8,7 +8,7 @@
 > - **Constitutional owner:** the separation-of-duties requirement for materially binding acts, met through distinct seats; the universal minimum contents of each [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record); independence from the actor and the actor's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line); published seat and role placement; conflict, vacancy, substitution, and wrong-seat routing; proportionate merged hosting; attributable handoffs; the minimum independence conditions that every later constitutional process must apply. The standard requirements for a body named as an Independent Body moved to Chapter Seven on 2026-11-20.
 > - **Principle-layer source:** [Chapter Two §17.3](core_02.050_governance_incentive_application.md#173-separation-of-duties) requires governance to preserve functional independence and routes the operative seat architecture here.
 > - **Seats and functional separation:** [Subcore 6-A Seats and Functional Separation](subcore_06.010_constitutional_lanes.md#subcore-6-a-seats-and-functional-separation), attached to this chapter, states institutional seat placement on the Charter Role Map, seat staffing floors, the nine seat types, delegated body composition, and investigation separations.
-> - **Implementation owner:** [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*Functional Separation and Seat Placement*), and [Subcore 6-A §6 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries) place and operationalize the seats. They may be stricter and may add bounded special-authority seat types; they may not narrow this chapter.
+> - **Implementation owner:** [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*Functional Separation and Seat Placement*), and [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries) place and operationalize the seats. They may be stricter and may add bounded special-authority seat types; they may not narrow this chapter.
 > - **Process-specific application remains downstream:** Chapter Eight applies this requirement to system alignment certification and to institutional alignment certification; [Subcore 10-B §7.1](subcore_10.020_standing_assessment.md#71-separation-of-duties) applies it to Standing Records; Chapter Sixteen and [corpus_forum.md](corpus_forum.md) apply it to forum process. Those chapters may add safeguards required by their subject matter; they may not create a weaker substitute.
 >
 > Reading order: §1 purpose and scope → §2 why the jobs are separated → §3 Four-Seat Requirement → §4 independence and conflicts → §5 wrong-seat routing → §6 published placement, substitutes, and delegation → §7 proportional scaling → §8 emergencies → §9 Act Records and handoffs → §10 downstream application.
@@ -163,7 +163,7 @@ This subsection explains the reasons for the number four. It is non-operative: t
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [§1](#1-purpose-role-and-scope); [Chapter Two §17.3](core_02.050_governance_incentive_application.md#173-separation-of-duties) (2.050 §17.3); [Chapter Two §16.1](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard) (2.040 §16.1).
-- Downstream: [§4](#4-independence-conflict-and-control-lines) through [§10](#10-relationship-to-later-processes); [Subcore 6-A §6 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries).
+- Downstream: [§4](#4-independence-conflict-and-control-lines) through [§10](#10-relationship-to-later-processes); [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries).
 - Read with: [§7](#7-proportional-scaling-and-merged-hosting) for the only permitted merged-hosting path.
 </details>
 
@@ -515,14 +515,14 @@ The more harm that could follow and the more others depend on the work, the hard
 - Upstream:
   - [§3](#3-four-seat-constitutional-requirement);
   - [§7](#7-proportional-scaling-and-merged-hosting);
-  - [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)
+  - [Chapter Seventeen §6 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6)
   - [default interim posture](core_02.020_interaction_interpretation.md#default-interim-posture).
 - Downstream: incident, containment, release, continuation, and post-event review processes in designated implementation text.
 - Read with:
   - [Timeliness](definitions/apex_timeliness_leg.md#timeliness-constitutional);
   - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation);
   - [Temporary Continuity Authority](definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
-  - [Subcore 6-A §5 Governance Continuity When Governance Bodies Are Compromised](subcore_06.010_constitutional_lanes.md#5-governance-continuity-when-governance-bodies-are-compromised) (*landscape-scale compromise and steward of last resort*); and
+  - [Subcore 6-A §6 Governance Continuity When Governance Bodies Are Compromised](subcore_06.010_constitutional_lanes.md#6-governance-continuity-when-governance-bodies-are-compromised) (*landscape-scale compromise and steward of last resort*); and
   - [Subcore 6-A §6 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#ci-46-seat-containment).
 </details>
 

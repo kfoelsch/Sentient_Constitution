@@ -529,7 +529,7 @@ This principle binds human and AI stewards alike under [§16.1 Shared Stewardshi
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **oversight** leg (no one sits on both sides of an oversight relationship); **participation** leg (public power spread across more sentients);
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Continuity** aim (no quiet concentration of public power);
   - [§15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster);
-  - [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) (17.000 §5.2).
+  - [Chapter Seventeen §7 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) (17.000 §7).
 - Downstream:
   - [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3) (*No dual roles*);
   - [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*), whose reviewer may not include decision-makers from the reviewed body's recent panels;
@@ -555,7 +555,7 @@ This principle binds human and AI stewards alike under [§16.1 Shared Stewardshi
 
 **Exceptions:**
 
-- **Emergency service:** emergency succession under [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession), service on an emergency panel, and a call from an emergency reserve roster under §15.8 (*Emergency Reserve Roster*) may add a second Primary Role for as long as the emergency lasts, and no longer.
+- **Emergency service:** emergency succession under [Chapter Seventeen §7 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), service on an emergency panel, and a call from an emergency reserve roster under §15.8 (*Emergency Reserve Roster*) may add a second Primary Role for as long as the emergency lasts, and no longer.
 - **Small adopters:** an adopter too small to fill every public Primary Role from different sentients may allow a second one by a published exception that gives its reasons, names the roles, and ends at a stated time. It is renewed only with fresh reasons.
 - **Joint roles this Constitution requires:** none at present. A seat that this Constitution or adopted implementation text assigns as part of another Primary Role is part of that role.
 

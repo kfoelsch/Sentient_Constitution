@@ -356,7 +356,7 @@ See **Anti-Segmentation Principle**.
 
     - re-introduction framings that route the prohibited measure through:
       - Subcore 10-D impact slots or Chapter Fourteen designation ("final slot 8 / slot 9" predicates);
-      - **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*) emergency measures;
+      - **Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*) emergency measures;
       - **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) Adoption Transition or re-baselining governance;
       - adopter-document custody; or
       - comparable mechanisms;
@@ -461,7 +461,7 @@ See **Anti-Segmentation Principle**.
     - protected-characteristic-based targeting; or
     - substrate-class compulsion into combatant status.
   - **Tertiary failure:**
-    - emergency-dressed normalization through indefinite extension or routinized reauthorization without substantive review (**Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*) and this entry); or
+    - emergency-dressed normalization through indefinite extension or routinized reauthorization without substantive review (**Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*) and this entry); or
     - reading this entry as a predicate for, or alignment with, irreversible involuntary deprivation outside combat — such measures are categorically prohibited under **Article XXIX-B** (*Restriction Floors*) as revised and are governed with [Irreversible Deprivation Measure](force_and_coercion.md#defa44-irreversible-deprivation-measure).
 
 ---

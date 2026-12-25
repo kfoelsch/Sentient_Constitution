@@ -215,12 +215,12 @@
       "snippet": "*Worked examples (they add no rule):* [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignet"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::9d2cb7207e92",
-      "snippet": "The evidence level rises with how restrictive the hold is, as [Subcore 3-C Burden of Proof, Traceability, and Verification](subcore_03.030_burden_traceability_v"
+      "key": "core_17.000_forum_families_escalation_timeliness_support.md::989b9de3eaf4",
+      "snippet": "- **Materiality tiers:** Adopters must classify each material dispute into one of five tiers (A/B/C/L/P) under [Materiality](definitions/materiality_and_scrutin"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::a089c5db1d58",
-      "snippet": "- **Materiality tiers:** Adopters must classify each material dispute into one of five tiers (A/B/C/L/P) under [Materiality](definitions/materiality_and_scrutin"
+      "key": "core_17.000_forum_families_escalation_timeliness_support.md::9d2cb7207e92",
+      "snippet": "The evidence level rises with how restrictive the hold is, as [Subcore 3-C Burden of Proof, Traceability, and Verification](subcore_03.030_burden_traceability_v"
     },
     {
       "key": "core_17.000_forum_families_escalation_timeliness_support.md::c06159f4e55b",
@@ -267,12 +267,12 @@
       "snippet": "- Those standards must be **demonstrated** under **Subcores 3-A to 3-C**, subject to [**Substantive Fairness**](definitions/community_and_fairness.md#defp-s35-s"
     },
     {
-      "key": "core_22.000_amendment_ratification.md::3a8e01fda94c",
-      "snippet": "- **Independent evaluation:** a proposed amendment that meets the materiality threshold of [Subcore 7-B §4.1 The Materiality Threshold](subcore_07.020_public_po"
-    },
-    {
       "key": "core_22.000_amendment_ratification.md::c605c9e2a4fb",
       "snippet": "It either holds the Standing Record or tells the gatekeeper which record custodian does, using the [Charter Role Maps](definitions/systems_institutions_charters"
+    },
+    {
+      "key": "core_22.000_amendment_ratification.md::cd20a9db0643",
+      "snippet": "- **Independent evaluation:** a proposed amendment that meets the materiality threshold of [Subcore 7-B §4.1 The Materiality Threshold](subcore_07.020_public_po"
     },
     {
       "key": "core_23.000_expansion_supremacy.md::47206d4831be",
@@ -531,7 +531,7 @@
       "snippet": "- **Hard limits** — voluntary discontinuation under **Article VII-D** (*Voluntary Discontinuation of One's Own Existence*) is distinct from irreversible, involu"
     },
     {
-      "key": "corpus_institutions/ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md::ebecae5116c2",
+      "key": "corpus_institutions/ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md::86426b3b5c1b",
       "snippet": "- [**Article I-D**](../core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Ca"
     },
     {
@@ -623,6 +623,10 @@
       "snippet": "The map does not place the verify-or-authorize seat, which belongs to the forums assigned under [Subcore 8-D §3.2 Supervisory Sequence](../subcore_08.040_system"
     },
     {
+      "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::11799d791977",
+      "snippet": "Seat types, their boundaries, and the wrong-seat rule are fixed in [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore"
+    },
+    {
       "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::199e54c3a385",
       "snippet": "**Classification assumptions** — system class, stewardship level, or equivalent burden assumptions relied on, with a [Charter Pointer](../definitions/systems_in"
     },
@@ -637,10 +641,6 @@
     {
       "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::7203ed48dfa7",
       "snippet": "For a certification seat, silence is a defect the **CI-6.205 §2** (*Functional Separation and Seat Placement*) published seat placement covers in the meantime, "
-    },
-    {
-      "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::92171cee2a71",
-      "snippet": "Seat types, their boundaries, and the wrong-seat rule are fixed in [Subcore 6-A §6 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore"
     },
     {
       "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::b624a08ea395",
@@ -771,16 +771,16 @@
       "snippet": "The sandbox step-up in **Article XXIII-C** (*Step-Up to Higher-Obligation Regimes*) and CS-4.345 (*System lifecycle*), and the reauthorization-transition start "
     },
     {
-      "key": "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md::340dd43969a0",
-      "snippet": "These already end in a kind word or name a date, and this list does not rename them: the default expiry of an emergency measure ([Chapter Seventeen §5.1 Emergen"
-    },
-    {
       "key": "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md::6d892cc3dbf0",
       "snippet": "Four scales set how fast something moves: the tier labels A, B, C, L, and P ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipli"
     },
     {
       "key": "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md::712809392712",
       "snippet": "Applicability, combined satisfaction, and the [Fullest Protective Effect](../definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) rul"
+    },
+    {
+      "key": "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md::8483c15c5e14",
+      "snippet": "These already end in a kind word or name a date, and this list does not rename them: the default expiry of an emergency measure ([Chapter Seventeen §6 Emergency"
     },
     {
       "key": "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md::cfb485b5d5bc",
@@ -1019,7 +1019,7 @@
       "snippet": "Where this file is silent, the governing sources are **Article XX** (*Comprehensibility and Complexity Stewardship*), the six operational terms in **CJS-3.120**"
     },
     {
-      "key": "corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md::6fb7f47fa44e",
+      "key": "corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md::117b8f5a90ae",
       "snippet": "Emergency action and its recording follow [Chapter Six §8 Emergency and Urgent Action](../core_06.000_functional_independence_separation_of_duties.md#8-emergenc"
     },
     {
@@ -1195,6 +1195,10 @@
       "snippet": "Forum certification is scope-bound and does **not** replace operator responsibility, CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Class"
     },
     {
+      "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::337675046f26",
+      "snippet": "Continuation past default expiry requires documented reauthorization under **Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*). That officia"
+    },
+    {
       "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::47753c8b838c",
       "snippet": "Step-up floors — transparent, timely move toward **Article XIX-A** (*Lifecycle Governance and Environment Separation*) and **CS-4.345** (*System lifecycle*) **N"
     },
@@ -1261,10 +1265,6 @@
     {
       "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::deb281166bbc",
       "snippet": "**Systems-layer indicators (non-exhaustive):** concealed dependencies; concealed stakeholders; concealed risk exposure; **Class P** or \"experimental\" labeling u"
-    },
-    {
-      "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::e4b47a5e6906",
-      "snippet": "Continuation past default expiry requires documented reauthorization under **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*). That offic"
     },
     {
       "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::fafdc420f568",
@@ -1651,7 +1651,7 @@
       "snippet": "**Role:** [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) places these types in the *restricted by default*, *public by creator re"
     },
     {
-      "key": "subcore_06.010_constitutional_lanes.md::9b04993e3d7a",
+      "key": "subcore_06.010_constitutional_lanes.md::9179ee64f6a6",
       "snippet": "There are nine seat types in total: the four core seats from Chapter Six §3 Four-Seat Constitutional Requirement (below), four recurring special-authority seats"
     },
     {
@@ -1915,16 +1915,16 @@
       "snippet": "- **No authority named:** Where a System Charter or Institutional Charter reaches the Standing Record but leaves a required seat unnamed, [§7.7 When a System Ch"
     },
     {
+      "key": "subcore_10.020_standing_assessment.md::c3be5396bdd5",
+      "snippet": "- **Unavailable:** If the Backup Record Authority cannot be reached or is in capacity failure under **CF-16.415 §6** (*Capacity-Failure Routing*), the Standing "
+    },
+    {
       "key": "subcore_10.020_standing_assessment.md::eacd5b84bde6",
       "snippet": "- **A gap in the System Charter or Institutional Charter:** From the day the gap is logged, for operator Standing Records in the affected scope, until the Chart"
     },
     {
       "key": "subcore_10.020_standing_assessment.md::f1f7902dfe95",
       "snippet": "It stays outside the intake triage body (**CF-16.415 §4** (*Intake Triage Body*)), the registrars ([§9.1 Institutional and Local Registrars](#91-institutional-a"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::f31d17bf6943",
-      "snippet": "- **Unavailable:** If the Backup Record Authority cannot be reached or is in capacity failure under **CF-16.415 §6** (*Capacity-Failure Routing*), the Standing "
     },
     {
       "key": "subcore_10.020_standing_assessment.md::f7bb5bcc60eb",
@@ -2003,12 +2003,12 @@
       "snippet": "A mechanism that fills the seats of a wider body by lot from the elected members of smaller bodies meets [§3 Anti-Capture Uses](#3-anti-capture-uses), [§4 Publi"
     },
     {
-      "key": "subcore_20.050_role_holders_interpretive_bodies.md::cdbd88e5b596",
-      "snippet": "Every role decision must apply the relevant [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and"
+      "key": "subcore_20.050_role_holders_interpretive_bodies.md::bd5e91e7b495",
+      "snippet": "Subcore 20-E is the constitutional owner of the **published rules for role holders** (who qualifies for a role, who is disqualified, who succeeds, when holders "
     },
     {
-      "key": "subcore_20.050_role_holders_interpretive_bodies.md::ef2d9abb2a41",
-      "snippet": "Subcore 20-E is the constitutional owner of the **published rules for role holders** (who qualifies for a role, who is disqualified, who succeeds, when holders "
+      "key": "subcore_20.050_role_holders_interpretive_bodies.md::cdbd88e5b596",
+      "snippet": "Every role decision must apply the relevant [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and"
     },
     {
       "key": "subcore_20.060_binding_collective_choice.md::40f0f3b6c1e7",

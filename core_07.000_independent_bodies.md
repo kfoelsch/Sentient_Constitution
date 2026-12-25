@@ -179,7 +179,7 @@ An Independent Body's decision-makers are chosen by lot from the sentients who p
     The conflict screen is open to challenge.
 - **Running the draw:**
   - **The draw:** a public draw that anyone can check:
-    - **Who runs it:** the Electoral Office runs the draw from the pool the body certifies, under [Subcore 7-A §7 Public Draws](subcore_07.010_electoral_office.md#7-public-draws), and may not change the pool;
+    - **Who runs it:** the Electoral Office runs the draw from the pool the body certifies, under [Subcore 7-A §8 Public Draws](subcore_07.010_electoral_office.md#8-public-draws), and may not change the pool;
     - **Other draws:** the Electoral Office's own draw, and any draw that a designating text gives to another body, is run as Subcore 7-A §3 *Independence and Placement* or that text says;
     - **Integrity:** the draw meets the sortition integrity requirement of [Chapter Twenty §3.1 Mechanism Families, Auditability, and Pluralism](core_20.000_governance.md#31-mechanism-families-auditability-and-pluralism);
     - **Method published first:** its method and random source are published before the pool closes;
@@ -409,7 +409,7 @@ A surge adds qualified staff quickly without lowering the bar or packing the bod
   - **No shortcut to decision seats:** temporary promotions never bypass sortition for decision seats and may not be used to pack the body;
   - **After the surge:** a temporary promotion stands only if confirmed by the ordinary route within one funding cycle. Otherwise the sentient returns to the prior seat without penalty, and acts done in good faith stand;
   - **Surge experience counts:** time served in a temporary promotion, and the competence shown in it, is recorded under Chapter Eleven §3.2 (*Competency Bars and Clearances*) and counts toward the ordinary route. Among candidates who meet the same published bar for that role, a sentient whose surge service in it met the published standard is considered first for the next opening. This priority never applies to a decision seat, which is filled only by the body's own draw; and
-- **Forum-specific additions:** for forum families, [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) adds emergency panels and preliminary rulings on top of this floor.
+- **Forum-specific additions:** for forum families, [Chapter Seventeen §7 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) adds emergency panels and preliminary rulings on top of this floor.
 
 <a id="55-persistent-surge"></a>
 #### 5.5 Persistent Surge

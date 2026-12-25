@@ -300,7 +300,7 @@ Urgent protection does not wait for the sequence. A stay, interim protection, or
 - [§4 Certification Outcomes](#4-certification-outcomes);
 - [§3.3 Contestability Chain](#33-contestability-chain);
 - Chapter Seventeen [Interim Protection](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection); and
-- [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden).
+- [Chapter Seventeen §6 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
 
 The sequence still runs, and the measure is entered on the System Certification Record.
 

@@ -144,7 +144,7 @@ Replace party rows with the named packet’s parties. The rows below are the S01
 
 ## 6. Next step from your seat
 
-**Seat I hold on this act (Subcore 6-A §6 seat type), and the seat the next step belongs to if not mine:**
+**Seat I hold on this act (Subcore 6-A §7 seat type), and the seat the next step belongs to if not mine:**
 
 **What I do in this seat:**
 

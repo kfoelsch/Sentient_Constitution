@@ -111,7 +111,7 @@ This file is the constitutional owner of definitions on **capture and resistance
     - disagreement with this Constitution or with authority acting under it;
     - peaceful, lawful advocacy to amend this Constitution or to change who holds authority;
     - dissent, peaceful protest, and civil disobedience protected by **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*); and
-    - [Necessity](harm_and_proportionality.md#defa-i6-necessity)-bounded emergency measures justified under **Chapter Two** and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).
+    - [Necessity](harm_and_proportionality.md#defa-i6-necessity)-bounded emergency measures justified under **Chapter Two** and **Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*).
 <a id="subversion-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — checks whether constitutional process and remedies stay usable and answerable.

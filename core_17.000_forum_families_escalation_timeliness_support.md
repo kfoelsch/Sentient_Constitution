@@ -2,11 +2,11 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Seventeen**: its purpose, role, and scope (§1), forum family definitions (§3), escalation and questions for ruling (§4), timely resolution and anti-delay discipline (§5), and forum support before, during, and after review, including forensic support (§6). [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) carries forum supervision and standards; default venue, primary-stakes routing, and intake triage; forum cases; and transfer, consolidation, and anti-self-judging. Forums **supervise** dispute handling under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) **participation**, **oversight**, and **timeliness** legs, scaled to [material stake](core_00.000_preamble.md#material-stake). Use [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) for pipeline navigation. Operational forum mechanics remain in designated implementation files. Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Seventeen**: its purpose, role, and scope (§1), forum family definitions (§3), escalation and questions for ruling (§4), timely resolution and anti-delay discipline (§5), emergency measures (§6), the escalation chain, capacity, and emergency succession (§7), and forum support before, during, and after review, including forensic support (§8). [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) carries forum supervision and standards; default venue, primary-stakes routing, and intake triage; forum cases; and transfer, consolidation, and anti-self-judging. Forums **supervise** dispute handling under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) **participation**, **oversight**, and **timeliness** legs, scaled to [material stake](core_00.000_preamble.md#material-stake). Use [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) for pipeline navigation. Operational forum mechanics remain in designated implementation files. Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
 >
 > **Upstream:** [core_16.000_forum.md](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (Chapter Sixteen)
 > **Next:** [core_18.000_assemblies.md](core_18.000_assemblies.md)<br>
-> **Reading arc:** §1 purpose, role, and scope → §3 forum family definitions → §4 escalation and questions for ruling → §5 timely resolution → **§6 forum support** (chapter close).
+> **Reading arc:** §1 purpose, role, and scope → §3 forum family definitions → §4 escalation and questions for ruling → §5 timely resolution → §6 emergency measures → §7 escalation chain and emergency succession → **§8 forum support** (chapter close).
 
 </details>
 
@@ -34,9 +34,9 @@
 - Upstream:
   - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*§§1–6: purpose, role, and scope; supervision and standards; default venue and primary stakes; forum cases; transfer, consolidation, and anti-self-judging*);
   - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*Question 1 records and Question 2 measurement that supply disputes this chapter routes*);
-  - [Subcore 10-D §6](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (S10-D §6) (*standing-slot grammar*);
+  - [Subcore 10-D §6](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (S10-D §8) (*standing-slot grammar*);
   - [Subcore 10-D §8 unified scale](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (S10-D §8) (*shared five-times LEQU bands and separate axis records*);
-  - [Subcore 10-D §§5.1–5.2](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) (S10-D §5.1) (*cross-axis normalized descriptor catalog, including Contribution Axis and Violation Axis descriptors that do not move slots*);
+  - [Subcore 10-D §§5.1–5.2](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) (S10-D §6) (*cross-axis normalized descriptor catalog, including Contribution Axis and Violation Axis descriptors that do not move slots*);
   - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000)(*corresponding anti-constitutional-misconduct designation for qualifying Subcore 10-D slots 7–9*);
   - [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) (*record, verification, and tracing expectations*);
   - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) (*foundational definitions*);
@@ -48,13 +48,13 @@
   - [§3](#3-forum-family-definitions--accountability-through-adjudication);
   - [§4](#4-escalation-and-questions-for-ruling);
   - [§5](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline);
-  - [§6](#6-forum-support-before-during-and-after-review--oversight-architecture).
+  - [§8](#8-forum-support-before-during-and-after-review--oversight-architecture).
 - Read with: [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2).
 - Downstream:
   - [CF-16.405](corpus_forum/cf_16.405_forum_formation_chamber_structure.md#cf-16405-forum-formation-forum-structure-mapping-and-chamber-structure) (*Forum Formation, Forum-Structure Mapping, and Chamber Structure*), [CF-16.415](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*Routing Operations, Transfer, Questions for Ruling, and Representative Treatment*), and [CF-16.420](corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, Secondary Review, and Exhaustion Pathways*) for operational forum doctrine;
   - [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000)where governance legitimacy interacts with adjudication role;
   - [Chapter Twenty-Four](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000)(*incorporation discipline* for adopted procedure layers).
-- Read with: [Subcore 10-D §6](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (S10-D §6) (*standing-slot grammar*); [Subcore 10-D §§5.1–5.2](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) (S10-D §5.1) (*cross-axis normalized Contribution Axis and Violation Axis descriptors*).
+- Read with: [Subcore 10-D §6](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (S10-D §8) (*standing-slot grammar*); [Subcore 10-D §§5.1–5.2](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) (S10-D §6) (*cross-axis normalized Contribution Axis and Violation Axis descriptors*).
 - Read also with: [Subcore 10-F §5 Descriptor Integration and Attachment Normalization](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization) (S10-F §5), together with its section 3 routing by primary stakes; [README.md](README.md) (*reading order and how the corpus is organized*); [doc_architecture.md](doc_architecture.md) (*editorial maps that do not bind unless adopted*).
 - Worked examples (they add no rule): [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): forum routing and tier windows run through every full vignette, for example [CJS-14.105 §5 Pipeline Overrun and Tetrad-Hollow Forums](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums) and [CJS-14.105 §6 Non-Compliant Deployment with a Credible Sentience Indicator (Tier A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-6-non-compliant-deployment-with-a-credible-sentience-indicator-tier-a).
 </details>
@@ -76,10 +76,15 @@ Chapter Seventeen is the constitutional owner of **forum family definitions, esc
 - How [binding orders](definitions/accountability_and_redress.md#defa-s14-binding-order) are carried out is in [Chapter Nineteen Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement).
 
 **Chapter scope:** The chapter covers:
-- forum family definitions, internal chambers, shared standards, and provisional operational law (**section 3**);
-- escalation, questions for ruling, interim protection, and sentience-status adjudication (**section 4**);
-- timely resolution, materiality tiers, and anti-delay discipline (**section 5**); and
-- forum support before, during, and after review (**section 6**).
+
+- **Ordinary work of the forums:**
+  - forum family definitions, internal chambers, shared standards, and provisional operational law (**section 3**);
+  - escalation, questions for ruling, interim protection, and sentience-status adjudication (**section 4**);
+  - timely resolution, materiality tiers, and anti-delay discipline (**section 5**); and
+  - forum support before, during, and after review (**section 8**); and
+- **Emergencies and missed windows:**
+  - emergency measures and the burden of continuing them (**section 6**); and
+  - the escalation chain, capacity, and emergency succession (**section 7**).
 
 <a id="2-why-forum-families-escalation-and-clocks-exist"></a>
 ### 2. Why Forum Families, Escalation, and Clocks Exist
@@ -116,7 +121,7 @@ Different disputes need different expertise, and some questions are too large fo
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Sixteen §1](core_16.000_forum.md#1-purpose-role-and-scope) (16.000 §1) (*purpose, role, and chapter scope*); [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) (*default venue table, primary-stakes test, intake triage, mixed stakes, and contestable threshold access*); [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (16.000 §6) (*transfer, consolidation, and anti-self-judging*).
-- Downstream: [§4](#4-escalation-and-questions-for-ruling) (*family-to-family escalation; certification when operational and constitutional stakes merge; alignment rulings and general doctrine*); [§5](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*materiality tiers and anti-delay discipline*); [§6](#6-forum-support-before-during-and-after-review--oversight-architecture) (*forum support before, during, and after review*).
+- Downstream: [§4](#4-escalation-and-questions-for-ruling) (*family-to-family escalation; certification when operational and constitutional stakes merge; alignment rulings and general doctrine*); [§5](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*materiality tiers and anti-delay discipline*); [§8](#8-forum-support-before-during-and-after-review--oversight-architecture) (*forum support before, during, and after review*).
 - Read with:
   - [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*) and [CI-16.205](corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md#ci-16205-procedure-integrity-contestability-and-secondary-review) (*Procedure integrity, contestability, and secondary review*) for the internal integrity process that may precede integrity forums where safeguards meet expectations;
   - [Preamble §3.1](core_00.000_preamble.md#31-using-measurements-in-governance) (*measurement standards custody and governance bridge*);
@@ -424,7 +429,7 @@ Where **necessary** to resolve a matter within jurisdiction, the forum may issue
   - [Subcore 10-D §8 unified scale](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (S10-D §8) (*numeric impact-slot assignment*);
   - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000)(*corresponding anti-constitutional-misconduct designation for qualifying slots 7–9*);
   - [Chapter Two](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) (*Safety and Truth hooks in constitutional questions for ruling*).
-- Downstream: [§5](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*materiality tiers and anti-delay discipline*); [§6](#6-forum-support-before-during-and-after-review--oversight-architecture) (*contestable forum support for escalation and questions for ruling*); [Chapter Twenty-Four](core_24.000_incorporation.md) (24.000)(*implementation routing for **Article VI-B** (*Sentience-Status Adjudication Floor*) implementation design*).
+- Downstream: [§5](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*materiality tiers and anti-delay discipline*); [§8](#8-forum-support-before-during-and-after-review--oversight-architecture) (*contestable forum support for escalation and questions for ruling*); [Chapter Twenty-Four](core_24.000_incorporation.md) (24.000)(*implementation routing for **Article VI-B** (*Sentience-Status Adjudication Floor*) implementation design*).
 - Within §4: [Ways a Matter Moves Between Forums](#ways-a-matter-moves-between-forums) (*the five moves between forums*); [Interim Protection](#interim-protection) (*status-quo pending merits and multi-forum interim-order conflict coordination*); [Interim Hold on a Named Sentient's Pathway](#interim-hold-on-a-named-sentients-pathway) (*specific verified facts, narrow, time-bound, no standing effect*).
 - Read with:
   - [Article VI-B: Sentience-Status Adjudication Floor](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor);
@@ -574,7 +579,7 @@ This subsection sets out the [Interim Hold](definitions/accountability_and_redre
 
 **How long it lasts, and how it is contested:**
 
-- **Duration:** A hold lapses at the outer bound of the tier window in [§5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) for the merits matter it supports, counted from the day the hold issues. This subsection adds no second clock table. For a matter at the Emergency setting the bound is the Tier A outer bound (7 days), not the 3-day protective bound. The hold may be extended once, only on the continuation burden in [§5.1 Emergency Measures and Continuation Burden](#51-emergency-measures-and-continuation-burden). It ends earlier when the facts are cleared, when a narrower safeguard is in place, or when the merits matter is decided. If no merits matter is opened inside the bound, the hold lapses with no violation finding.
+- **Duration:** A hold lapses at the outer bound of the tier window in [§5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) for the merits matter it supports, counted from the day the hold issues. This subsection adds no second clock table. For a matter at the Emergency setting the bound is the Tier A outer bound (7 days), not the 3-day protective bound. The hold may be extended once, only on the continuation burden in [§6 Emergency Measures and Continuation Burden](#6-emergency-measures-and-continuation-burden). It ends earlier when the facts are cleared, when a narrower safeguard is in place, or when the merits matter is decided. If no merits matter is opened inside the bound, the hold lapses with no violation finding.
 - **Contest and review:** The sentient sees the Interim Hold grounds and the facts, may answer them, and may contest the hold. A forum outside the subject's control line and outside the issuing panel begins review inside the **prompt-review window** of [§5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](#prompt-review) (*Prompt review*) and decides it before the hold lapses.
 
 **What a hold does not do:**
@@ -724,13 +729,13 @@ This subsection sets out how Chapter Ten designation relates to independent revi
   - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*challenge and redress access*);
   - [§4](#4-escalation-and-questions-for-ruling) (*escalation and questions for ruling clocks interact with*).
 - Downstream:
-  - [§6](#6-forum-support-before-during-and-after-review--oversight-architecture) (*inspection, forensic, and follow-through support*);
-  - [Chapter Sixteen §6 Interim Protection](#interim-protection);
+  - [§8](#8-forum-support-before-during-and-after-review--oversight-architecture) (*inspection, forensic, and follow-through support*);
+  - [Interim Protection](#interim-protection) in §4 (*Escalation and Questions for Ruling*);
   - [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds);
   - **[CI-4.205](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways)** (*accessible challenge and service pathways*);
   - [Chapters Ten – Sixteen application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes);
-  - [§5.1 Emergency Measures and Continuation Burden](#51-emergency-measures-and-continuation-burden) (*same outer bounds as default restore-challenge windows*);
-  - [§5.2 Escalation Chain, Capacity, and Emergency Succession](#52-escalation-chain-capacity-and-emergency-succession) (*the chain a missed window follows until a ruling*).
+  - [§6 Emergency Measures and Continuation Burden](#6-emergency-measures-and-continuation-burden) (*same outer bounds as default restore-challenge windows*);
+  - [§7 Escalation Chain, Capacity, and Emergency Succession](#7-escalation-chain-capacity-and-emergency-succession) (*the chain a missed window follows until a ruling*).
 - Tetrad leg(s): **timeliness** (cross-cutting enforcement); **participation** and **oversight** (accessible intake and published milestones). Primary aim(s): **Flourishing** and **Continuity**.
 - Read with: Timeliness measurement family (*Timely Resolution and anti-delay and resolution-pathway discipline*);
   - [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality);
@@ -756,9 +761,12 @@ This subsection sets out how Chapter Ten designation relates to independent revi
 
 This section implements **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*) for forum supervision of the **Chapters Ten through Sixteen** standing pipeline.
 
-**Tiers and time scale:**
+<a id="51-tiers-and-time-scale"></a>
+#### 5.1 Tiers and Time Scale
 
-- **Materiality tiers:** Adopters must classify each material dispute into one of five tiers (A/B/C/L/P) under [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality), mirroring the system classification alphabet in **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*), and apply the default windows below unless a narrower window is required by **Rights-Floor** urgency or a documented extension is authorized under [§5.1 Emergency Measures and Continuation Burden](#51-emergency-measures-and-continuation-burden) (*Continuation discipline*):
+Each dispute gets an urgency tier and a time scale before its clocks start:
+
+- **Materiality tiers:** Adopters must classify each material dispute into one of five tiers (A/B/C/L/P) under [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality), mirroring the system classification alphabet in **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*), and apply the default windows below unless a narrower window is required by **Rights-Floor** urgency or a documented extension is authorized under [§6 Emergency Measures and Continuation Burden](#6-emergency-measures-and-continuation-burden) (*Continuation discipline*):
   - **Tier A — imminent or dependency-vulnerable ongoing harm, or final high-impact review**
     - Scope of harm:
       - acute or ongoing injury where delay itself compounds damage;
@@ -784,7 +792,7 @@ This section implements **Article XXX-C** (*Timely Resolution and Anti-Delay Flo
       - multi-system coordination disputes without imminent or material-rights-now injury;
       - cross-border jurisdiction coordination whose own stakes are not yet A or B;
       - multi-party standing matters requiring consolidated review where no higher-urgency harm is independently present.
-    - Expectation: extension is permitted only under [§5.1 Emergency Measures and Continuation Burden](#51-emergency-measures-and-continuation-burden) continuation discipline; integrated remedy commencement, lawful supersession, or documented final disposition must not remain indefinitely pending.
+    - Expectation: extension is permitted only under [§6 Emergency Measures and Continuation Burden](#6-emergency-measures-and-continuation-burden) continuation discipline; integrated remedy commencement, lawful supersession, or documented final disposition must not remain indefinitely pending.
   - **Tier L — bounded constitutional significance**
     - Scope of harm:
       - limited external dependency or impact;
@@ -808,7 +816,7 @@ This section implements **Article XXX-C** (*Timely Resolution and Anti-Delay Flo
   - A new [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) determination is required before the urgency label itself changes — typically **up** to **Tier A** when harm becomes imminent or when a final Chapter Ten **Violation Axis slot 7, 8, or 9** review or corresponding **Chapter Fourteen** designation is the stake.
 <a id="time-scale-settings"></a>
 - **Time-scale settings:** A matter's time scale is set once, at routing, by the routing body and not by the panel that will hear the matter, and published with its windows. A party may ask for review of it at routing. It is the tier's own column unless one of the settings below applies. The setting never changes the urgency label, the tier's certification class, or any time given to a party to respond. A challenge to a tier, a setting, or a class never pauses a clock, and the more urgent reading governs until it is decided.
-  - **Slower for complexity (Tier A and Tier B only):** a matter that needs multi-party, cross-border, or consolidated fact development may take the next slower column for its later stages. A matter that needs two or more of those, or specialist forensics, may take the column two steps slower. Each step needs the **Continuation discipline** showing in [§5.1 Emergency Measures and Continuation Burden](#51-emergency-measures-and-continuation-burden), and the second step needs it renewed. Complexity made by the party seeking more time, or by the forum's own delay, earns no extension. The setting goes back down when the need ends.
+  - **Slower for complexity (Tier A and Tier B only):** a matter that needs multi-party, cross-border, or consolidated fact development may take the next slower column for its later stages. A matter that needs two or more of those, or specialist forensics, may take the column two steps slower. Each step needs the **Continuation discipline** showing in [§6 Emergency Measures and Continuation Burden](#6-emergency-measures-and-continuation-burden), and the second step needs it renewed. Complexity made by the party seeking more time, or by the forum's own delay, earns no extension. The setting goes back down when the need ends.
   - **Faster for emergency (Tier A only):** the **Emergency setting** applies where loss of life, serious injury, or irreversible rights loss is imminent, is verified or credibly alleged, and was not created by the party or forum relying on it.
     - The protective steps are containment screening, the interim protection decision, the start of independent review of the measure, and the restoration of notice and challenge after a deferral. They must finish within **3 days** of the start of the measure or of the deferral, whichever is earlier.
     - Independent review of the measure must begin sooner, inside the **prompt-review window** of 24 hours (see **Prompt review** below).
@@ -816,7 +824,10 @@ This section implements **Article XXX-C** (*Timely Resolution and Anti-Delay Flo
     - The Emergency setting never combines with a slower setting, and the matter returns to its Tier A column when the emergency ends.
   - **Restricted evidence:** it is not a ground for any slower setting. See **Anti-delay floor** below.
 
-**Stages and outer bounds:**
+<a id="52-stages-and-outer-bounds"></a>
+#### 5.2 Stages and Outer Bounds
+
+Every stage has a published target, and every matter has a hard limit:
 
 - **Stage targets:** For disputes routed through **Chapters Fourteen through Twenty-One**, adopters must publish sentient-accessible default windows for each stage, scaled to tier. The numeric target tables in the implementation text listed for this section must add up to this section’s outer bounds. A stage that runs past its target is not itself non-compliant; the outer bound is the compliance line:
   1. forum access and intake;
@@ -826,7 +837,7 @@ This section implements **Article XXX-C** (*Timely Resolution and Anti-Delay Flo
   5. **Question 3** integration under **Chapter Ten**;
   6. remedy commencement under **Article XXIX-B** (*Restriction Floors*) and applicable redress rules.
 - **Overrun review:** If a matter blows past its tier window without a written, tier-appropriate extension, escalation, or interim relief, that overrun must be reviewed. It is non-compliant when the delay foreseeably lets ongoing harm continue or makes redress useless. Where the overrun has no independent extension, interim protection continues without a new order, and the claimant may move the matter to the backup forum under [Backup Routing under the Anti-Self-Judging Rule](#backup-routing-under-the-anti-self-judging-rule).
-- **Tier outer bound:** Adopted documents must publish a hard outer bound for finishing integrated resolution in each tier. Those bounds must stay close to ordinary sentient time — not bureaucratic time. Unless a narrower Rights-Floor window applies, or a documented extension is authorized under [§5.1 Emergency Measures and Continuation Burden](#51-emergency-measures-and-continuation-burden), the outer bounds are:
+- **Tier outer bound:** Adopted documents must publish a hard outer bound for finishing integrated resolution in each tier. Those bounds must stay close to ordinary sentient time — not bureaucratic time. Unless a narrower Rights-Floor window applies, or a documented extension is authorized under [§6 Emergency Measures and Continuation Burden](#6-emergency-measures-and-continuation-burden), the outer bounds are:
   - **Tier A:** at most **7 days** (1 week);
   - **Tier B:** at most **14 days** (2 weeks);
   - **Tier C:** at most **30 days** (one month);
@@ -834,15 +845,18 @@ This section implements **Article XXX-C** (*Timely Resolution and Anti-Delay Flo
   - **Tier P:** at most **90 days** (three months).
   Going past a tier’s outer bound without that documented extension is non-compliant. Indefinite deferral is non-compliant wherever constitutional interests remain unresolved. A tier’s stage targets and its outer bound together are its **tier window**.
 
-**Windows for particular steps:**
+<a id="53-windows-for-particular-steps"></a>
+#### 5.3 Windows for Particular Steps
+
+Some steps carry their own windows, and a step without one takes a default:
 
 - **Default window:** A required step that states no window of its own takes the default window under [Chapter Two §15.6 Default Window](core_02.040_stewardship_capacity_principles.md#156-default-window). In this chapter's terms, that is the Tier C window above for a step not directly about a System or an Institution.
 - **Missed window:** a missed window never ends a protection or grants an approval by default. It is escalated, published, and answered for under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate), and the **Overrun review** above and [Backup Routing under the Anti-Self-Judging Rule](#backup-routing-under-the-anti-self-judging-rule) carry it out.
-- **Restore-challenge after emergency containment:** The same outer bounds are the default windows for restoring notice and challenge after an emergency measure under [§5.1 Emergency Measures and Continuation Burden](#51-emergency-measures-and-continuation-burden) that deferred them.
+- **Restore-challenge after emergency containment:** The same outer bounds are the default windows for restoring notice and challenge after an emergency measure under [§6 Emergency Measures and Continuation Burden](#6-emergency-measures-and-continuation-burden) that deferred them.
   - The window runs from the start of the measure, or from when notice or challenge was deferred, whichever is earlier.
   - Emergency deferral of notice or challenge is **Tier A** unless a documented lower-urgency showing is recorded and accepted by the independent reviewer inside the prompt-review window; without that acceptance the Tier A window applies, and a continuation is likewise decided by that reviewer.
   - At the **Emergency setting** (see **Time-scale settings** above) the window is **3 days**, not 7.
-  - Continuation past the bound is the **Continuation discipline** showing in [§5.1 Emergency Measures and Continuation Burden](#51-emergency-measures-and-continuation-burden), not a new window.
+  - Continuation past the bound is the **Continuation discipline** showing in [§6 Emergency Measures and Continuation Burden](#6-emergency-measures-and-continuation-burden), not a new window.
 <a id="prompt-review"></a>
 - **Prompt review:** Where this Constitution requires a measure, [binding order](definitions/accountability_and_redress.md#defa-s14-binding-order), interim hold, freeze, or interim decision to be reviewed promptly, or a request to freeze or limit reliance to be acted on promptly, a reviewer or deciding authority outside the control line of the body whose measure, binding order, or record is in question must **begin** the review, or act, no later than the **intake target** of the matching tier in [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds): 24 hours for Tier A, and 2, 4, 8, and 12 calendar days for Tiers B, C, L, and P. That span is the **prompt-review window**. It runs from the day the measure takes effect.
   - Unlike a stage target, it is a compliance line, because the measure is already in force against someone.
@@ -861,7 +875,10 @@ This section implements **Article XXX-C** (*Timely Resolution and Anti-Delay Flo
   - **More specific rules:** a rule elsewhere in this Constitution that sets its own window for a particular breakdown governs that breakdown, and a shorter window required by Rights-Floor urgency governs over this one. Otherwise this window applies.
   - **If it is missed:** a breakdown not fixed inside the resolution part is a defect that anyone may take to the forum with jurisdiction, and it is reviewed as delay under this section.
 
-**Review cadence and delay:**
+<a id="54-review-cadence-and-delay"></a>
+#### 5.4 Review Cadence and Delay
+
+These rules set how often review recurs and what counts as delay:
 
 <a id="review-cadence"></a>
 - **Review cadence:** A Class A, B, C, L, or P system or Institution is checked on a calendar interval set by its class. The **Integrity Forum** that holds its certification under [§3.5 Integrity Forums](#35-integrity-forums) enforces two checks, evenly spaced by default:
@@ -890,9 +907,9 @@ This section implements **Article XXX-C** (*Timely Resolution and Anti-Delay Flo
     - offer a fix that does not fit the harm; or
     - cut off challenge and appeal.
 
-<a id="51-emergency-measures-and-continuation-burden"></a>
+<a id="6-emergency-measures-and-continuation-burden"></a>
 
-#### 5.1 Emergency Measures and Continuation Burden
+### 6. Emergency Measures and Continuation Burden
 
 <details>
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
@@ -905,7 +922,16 @@ This section implements **Article XXX-C** (*Timely Resolution and Anti-Delay Flo
 
 *In plain terms: emergencies can justify temporary measures, but they must have a real clock, real review, and cannot become a permanent workaround around ordinary rights — including when someone invokes existential risk. Contain now; restore notice and challenge on the same stake-scaled clocks already used for forum resolution — not whenever someone later calls it “feasible.”*
 
-This subsection sets the requirements and the operating rules for emergency measures. Retrospective review of an emergency measure is governed by [**Article XXX-A** (*Retrospective Review and Disclosure*)](core_04.050_rights_part_f.md#article-xxx-a-retrospective-review-and-disclosure). Any restriction an emergency measure imposes must also meet [**Article XXIX-B** (*Restriction Floors*)](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors). It reuses the tier outer bounds and the **Restore-challenge after emergency containment** rule above. It adds no second table of windows beyond the Emergency setting's 3-day protective-step bound in [§5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](#time-scale-settings) (*Time-scale settings*). Where coordinated compromise reaches multiple systems or the governance bodies themselves, [Subcore 6-A §5 Governance Continuity When Governance Bodies Are Compromised](subcore_06.010_constitutional_lanes.md#5-governance-continuity-when-governance-bodies-are-compromised) governs landscape-scale response and [Temporary Continuity Authority](definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority) under these same clocks, continuation burdens, and review floors.
+This section sets the requirements and the operating rules for emergency measures. Retrospective review of an emergency measure is governed by [**Article XXX-A** (*Retrospective Review and Disclosure*)](core_04.050_rights_part_f.md#article-xxx-a-retrospective-review-and-disclosure). Any restriction an emergency measure imposes must also meet [**Article XXIX-B** (*Restriction Floors*)](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors).
+
+This section reuses the tier outer bounds and the **Restore-challenge after emergency containment** rule of §5 (*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*). It adds no second table of windows beyond the Emergency setting's 3-day protective-step bound in [§5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](#time-scale-settings) (*Time-scale settings*).
+
+Where coordinated compromise reaches multiple systems or the governance bodies themselves, [Subcore 6-A §6 Governance Continuity When Governance Bodies Are Compromised](subcore_06.010_constitutional_lanes.md#6-governance-continuity-when-governance-bodies-are-compromised) governs landscape-scale response and [Temporary Continuity Authority](definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority) under these same clocks, continuation burdens, and review floors.
+
+<a id="61-what-every-measure-must-carry"></a>
+#### 6.1 What Every Measure Must Carry
+
+An emergency measure is lawful only while it is limited, documented, and honest about why it exists:
 
 - **Emergency application of the constraint principle:** Emergency measures apply the [**Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) under imminent-harm conditions. Temporary measures to prevent imminent harm must be:
   - time-limited;
@@ -923,30 +949,49 @@ This subsection sets the requirements and the operating rules for emergency meas
   - existential-risk claims used to bypass **Truth**, auditability, contestability, or time-limited review.
 
   The only exception is the narrow extent strictly necessary to prevent imminent irreversible harm. Any such temporary restriction must be attributable, justified, and reviewable inside the **prompt-review window** of [§5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](#prompt-review) (*Prompt review*).
+
+<a id="62-review-continuation-and-ending"></a>
+#### 6.2 Review, Continuation, and Ending
+
+A measure is reviewed quickly, ends by default, and continues only on proof:
+
 - **Continuation discipline:** Continuation beyond default expiry, or past the restore-challenge window, is non-compliant unless reauthorized through a documented burden showing:
   - continuing necessity;
   - proportionality;
   - absence of less-restrictive feasible alternatives.
-- **Review and notice:** Contain now; restore notice and challenge later; never skip participation permanently. “As soon as feasible” is not the clock. The restore-challenge windows are the tier outer bounds in **Restore-challenge after emergency containment** above (3 days at the Emergency setting). Operators may restore earlier. They may not stretch past the tier default except through **Continuation discipline**. Full independent review of the measure must begin inside the **prompt-review window** of [§5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](#prompt-review) (*Prompt review*), which is never longer than the restore-challenge window. Stage tables in [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) must not slow these defaults.
+- **Review and notice:** Contain now; restore notice and challenge later; never skip participation permanently. “As soon as feasible” is not the clock. The restore-challenge windows are the tier outer bounds in **Restore-challenge after emergency containment** in §5 (*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*) (3 days at the Emergency setting). Operators may restore earlier. They may not stretch past the tier default except through **Continuation discipline**. Full independent review of the measure must begin inside the **prompt-review window** of [§5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](#prompt-review) (*Prompt review*), which is never longer than the restore-challenge window. Stage tables in [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) must not slow these defaults.
 - **No normalization:** Emergency measures must not normalize into permanent governance without:
   - **Chapter Two**-consistent justification (**Necessity** and **Proportionality**);
   - **documented independent reauthorization**;
   - [Chapter Twenty-Two](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) amendment procedure where permanence would amend this Constitution, and [Chapter Twenty-Four](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) incorporation where it would newly bind implementation text in the adopted corpus.
 
-<a id="52-escalation-chain-capacity-and-emergency-succession"></a>
-#### 5.2 Escalation Chain, Capacity, and Emergency Succession
+<a id="7-escalation-chain-capacity-and-emergency-succession"></a>
+### 7. Escalation Chain, Capacity, and Emergency Succession
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) (2.040 §15.7).
+- Read with: [Subcore 17-C Forum Continuity](subcore_17.030_forum_continuity.md#subcore-17-c-forum-continuity) and [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies) (18.000 §8).
+
+</details>
+
+<br>
 
 *In plain terms: when a body misses its window, the matter moves along a chain of backups, published in advance, until someone rules. It skips any backup that is already overloaded and goes to the next one that can take it. If none can, an emergency is declared, and an emergency panel gives preliminary rulings until ordinary capacity returns and the matter is finally decided. The emergency is graded by the most urgent tier whose windows were missed, and the panel can act only up to that tier. The emergency also releases reserve funds, trains new reserve seat holders, and allows faster promotion of those who show the competence. Every deciding seat has a named line of successors, so someone can always rule.*
 
-This subsection carries out [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate). It does not lengthen any window, and it does not change who decides a matter on its merits when no window is missed.
+This section carries out [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate). It does not lengthen any window, and it does not change who decides a matter on its merits when no window is missed.
 
-**The escalation chain:** a matter whose window is missed moves along these steps, in order, until a final ruling is made:
+<a id="71-the-escalation-chain"></a>
+#### 7.1 The Escalation Chain
+
+A matter whose window is missed moves along these steps, in order, until a final ruling is made:
 
 1. **The named backup:** the backup that the rule governing the matter names.
 2. **A forum with jurisdiction:** where the late body is not a forum and no backup is named, the forum with jurisdiction over the matter's primary stakes under [Chapter Sixteen §4 Default Venue and Primary Stakes](core_16.000_forum.md#4-default-venue-and-primary-stakes). It decides the matter itself where it may, or orders the late body to finish by a new date, or has another body that holds that power do it, as [Chapter Nineteen §5 Time Limits and Missed Deadlines](core_19.000_enforcement.md#5-time-limits-and-missed-deadlines) provides.
 3. **Another forum of the same family:** a forum of the same family that is outside the late forum's control line, serving the same area or a wider one.
 4. **The backup families:** the first and then the second backup family in the pairs of [Chapter Sixteen §6.3 Cross-Forum Anti-Self-Judging Rule](core_16.000_forum.md#63-cross-forum-anti-self-judging-rule), or the backup the family named in advance under **CF-16.455 §4** (*Fallback Venues and Backup Forums*).
-5. **The emergency panel:** a panel formed under the *Institutional breakdown* emergency of [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies), as *Emergency panels* below provides. It must give a preliminary ruling and may not decline. If it misses its window, a new panel is drawn at once, and so on until a preliminary ruling is made. The matter then goes back to the ordinary chain for its final ruling.
+5. **The emergency panel:** a panel formed under the *Institutional breakdown* emergency of [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies), as §7.3 (*Emergency Panels*) provides. It must give a preliminary ruling and may not decline. If it misses its window, a new panel is drawn at once, and so on until a preliminary ruling is made. The matter then goes back to the ordinary chain for its final ruling.
 
 **How each step runs:**
 
@@ -955,12 +1000,15 @@ This subsection carries out [Chapter Two §15.7 Missed Windows Escalate](core_02
 - **Final ruling:** a final ruling by a body in steps 1 to 4 ends the chain. It is open to the ordinary appeal and challenge routes, which keep their own windows. A preliminary ruling of an emergency panel does not end the chain.
 - **Every miss counts:** each missed step is published as a defect of the body that missed it, and each carries the consequences in Chapter Two §15.7 (*Missed Windows Escalate*), heavier for the second and later misses on the same matter.
 
-**Capacity:** a matter goes only to a backup that has the capacity to rule on it in time:
+<a id="72-capacity"></a>
+#### 7.2 Capacity
+
+A matter goes only to a backup that has the capacity to rule on it in time:
 
 - **Published measure:** a backup has capacity when its published figures are below its serious backlog threshold under **CF-16.445 §6** (*Performance Thresholds and Alerts*), or for a body that is not a forum, below the matching threshold its own capacity rules publish under **CI-19.210 §4** (*Durability, Backlog, and Publication*), and it can begin within the intake target.
 - **Room for the overflow:** a backup has capacity for a matter only if it would stay below that threshold after taking the matter and the rest of the overflow headed to it. Backups that share a reserve roster, staff pool, or funding source with the late body, or with each other, are counted as one body for this test, so that overload does not cascade from one to the next.
 - **Declared before it spreads:** where the overflow would push two or more steps of the chain over their thresholds, the capacity emergency below is declared at once, without waiting for each step to fail in turn.
-- **Verified figures:** figures that skip a backup, or that start, grade, or end a capacity emergency, count only once the [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) has verified them. Until then, the body's published figures are used, and the office checks them within the Tier A outer bound; a figure it cannot verify is read as its §6 (*Figures It Cannot Verify*) provides.
+- **Verified figures:** figures that skip a backup, or that start, grade, or end a capacity emergency, count only once the [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) has verified them. Until then, the body's published figures are used, and the office checks them within the Tier A outer bound; a figure it cannot verify is read as its §8 (*Figures It Cannot Verify*) provides.
 - **Skip to the next with capacity:** a backup without capacity is skipped, and the matter goes to the next step in the chain that has it, never to a lower or less independent one.
 - **By the rule, not by choice:** routing follows the published chain and the published figures. No party, and not the late body, chooses the backup, and each skip is entered on the Forum Case Record with the figures read.
 - **Overload is a defect:** a body that is skipped for overload, or that is over its threshold for longer than its class repair window, is a capacity failure heard outside it under [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body), and draws reserve and surge capacity under [Subcore 17-C §13 Reserve, Substitute, and Surge Capacity](subcore_17.030_forum_continuity.md#13-reserve-substitute-and-surge-capacity).
@@ -972,22 +1020,28 @@ This subsection carries out [Chapter Two §15.7 Missed Windows Escalate](core_02
   - **Not blocked:** the assembly may not end or block it while the trigger holds. It receives a public report on the emergency at each review under [Subcore 17-C §10 Independent Review during Emergency Mode](subcore_17.030_forum_continuity.md#10-independent-review-during-emergency-mode), and may add resources.
   - **Challenge:** any sentient or body may challenge whether the trigger was met, or still is, before an Integrity Forum serving another area, under [§3.5 Integrity Forums](#35-integrity-forums), on a Tier A window.
   - **Manipulation is misconduct:** misstating backlog or capacity figures to start or prolong a capacity emergency, or to gain its funds, promotions, or powers, is a violation with standing consequences, and may be anti-constitutional misconduct under [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation).
-  - **Limited powers:** it unlocks only what this subsection lists, limited to restoring and growing capacity, and it is recorded and reviewed under [Subcore 17-C §10 Independent Review during Emergency Mode](subcore_17.030_forum_continuity.md#10-independent-review-during-emergency-mode).
+  - **Limited powers:** it unlocks only what §7 (*Escalation Chain, Capacity, and Emergency Succession*) lists, limited to restoring and growing capacity, and it is recorded and reviewed under [Subcore 17-C §10 Independent Review during Emergency Mode](subcore_17.030_forum_continuity.md#10-independent-review-during-emergency-mode).
   - **Too long:** a capacity emergency that continues past three consecutive reviews under [Subcore 17-C §10 Independent Review during Emergency Mode](subcore_17.030_forum_continuity.md#10-independent-review-during-emergency-mode) is a capacity failure of the body that funds the chain, heard outside it under [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body). The forum that hears it orders the funding body to fund permanent capacity sufficient to end the emergency, by a date it sets. From then on, each preliminary ruling older than its matter's tier window is given its final ruling by a forum of the same family serving another area that has capacity.
 
-**Emergency panels:** an emergency panel bridges a gap in capacity. It gives preliminary rulings, and ordinary bodies give the final ones:
+<a id="73-emergency-panels"></a>
+#### 7.3 Emergency Panels
+
+An emergency panel bridges a gap in capacity. It gives preliminary rulings, and ordinary bodies give the final ones:
 
 - **Grade of the emergency:** the emergency is graded by the most urgent tier, under *Materiality tiers* in §5 (*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*), whose windows the backlog has missed. A Tier C emergency means Tier C matters are missing their windows; a Tier A emergency, in which matters of imminent or irreversible harm are missing theirs, is the gravest grade.
 - **Urgent work first:** an emergency panel is staffed only from seat holders not needed for matters of a more urgent tier. No one is drawn from Tier A or Tier B work to sit on a panel of a less urgent tier while that work is short of seats.
 - **Fewer, larger proceedings:** during a capacity emergency, panels and ordinary forums use [Chapter Sixteen §6.1 Scope Expansion and Representative Treatment](core_16.000_forum.md#61-scope-expansion-and-representative-treatment) and consolidation for matters that share a practice, decision rule, or system, and may use a simplified procedure, published in advance, for Tier L and Tier P matters. Neither takes away a sentient's right to be heard, to see the reasons for the ruling, or to challenge it.
 - **Integrity Forums first:** during a capacity emergency, Integrity Forums are staffed first from the reserve rosters, because second escalations, trigger challenges, and capacity-failure claims go to them. Where an Integrity Forum has no capacity, those matters go to its backup families under [Chapter Sixteen §6.3 Cross-Forum Anti-Self-Judging Rule](core_16.000_forum.md#63-cross-forum-anti-self-judging-rule).
-- **Who sits:** the panel draws as many qualified seat holders as can be found, in the order of *Emergency succession* below, reserve and emergency reserve rosters first. It is never smaller than the temporary quorum the family predeclared under [Subcore 17-C §6 Temporary Quorum and Provisional Authority](subcore_17.030_forum_continuity.md#6-temporary-quorum-and-provisional-authority), and a larger panel is preferred. It sits in as many parallel divisions as the backlog needs, and each division must meet the panel-formation, competence, independence, recusal, and conflict rules of **CF-16.410** (*Panel formation, disclosure, recusal, and lawful bench constitution*). No one from a chain in which capture is credibly alleged sits.
+- **Who sits:** the panel draws as many qualified seat holders as can be found, in the order of §7.5 (*Emergency Succession*), reserve and emergency reserve rosters first. It is never smaller than the temporary quorum the family predeclared under [Subcore 17-C §6 Temporary Quorum and Provisional Authority](subcore_17.030_forum_continuity.md#6-temporary-quorum-and-provisional-authority), and a larger panel is preferred. It sits in as many parallel divisions as the backlog needs, and each division must meet the panel-formation, competence, independence, recusal, and conflict rules of **CF-16.410** (*Panel formation, disclosure, recusal, and lawful bench constitution*). No one from a chain in which capture is credibly alleged sits.
 - **What it may hear:** once formed, the panel gives preliminary rulings on the matter that triggered it and on any other matter in the backlog whose window has been missed, of the emergency's tier or a less urgent one. A Tier C panel may hear Tier C, L, and P matters; only a Tier A panel may hear all of them. A more urgent matter needs a declaration at its own tier. The panel takes matters in the order of [Subcore 17-C §9 Emergency Triage Hierarchy](subcore_17.030_forum_continuity.md#9-emergency-triage-hierarchy).
 - **What a preliminary ruling does:** it takes effect at once and binds until a final ruling replaces it. It is open to challenge, and any party may ask for an earlier review. It does not order a step that cannot be undone, except where a sentient's life or safety is at stake, at any tier; otherwise it keeps every option open for the final ruling. Tier routing should make such cases rare, because a matter of life or safety is ordinarily a Tier A matter. It is never entered as a final violation finding on anyone's Standing Record, and what it records stays marked preliminary until the final ruling.
 - **Final ruling:** when capacity returns, the body that would ordinarily decide the matter gives the final ruling within the matter's own tier window, counted from restoration under [Subcore 17-C §11 Restoration and Reconciliation](subcore_17.030_forum_continuity.md#11-restoration-and-reconciliation), taking it ahead of new filings. The final ruling may confirm, condition, narrow, or reverse the preliminary one from then on. What anyone did in good faith on the preliminary ruling meanwhile is never a violation.
 - **Missed final ruling:** a preliminary ruling whose final ruling is late stays in force, and the late final ruling escalates under Chapter Two §15.7 (*Missed Windows Escalate*) like any other missed window.
 
-**What an institutional emergency also unlocks:** a declared *Institutional breakdown* emergency grows capacity, and does not only borrow it. Forum families inherit the emergency capacity and surge floor of [Chapter Seven §5 Emergency Capacity and Surge](core_07.000_independent_bodies.md#5-emergency-capacity-and-surge) and apply it to extra panels, divisions, and forum rosters within these limits:
+<a id="74-what-an-institutional-emergency-also-unlocks"></a>
+#### 7.4 What an Institutional Emergency Also Unlocks
+
+A declared *Institutional breakdown* emergency grows capacity, and does not only borrow it. Forum families inherit the emergency capacity and surge floor of [Chapter Seven §5 Emergency Capacity and Surge](core_07.000_independent_bodies.md#5-emergency-capacity-and-surge) and apply it to extra panels, divisions, and forum rosters within these limits:
 
 - **Reserve funds:** each body that decides matters holds a published emergency capacity reserve, scaled to its class and held and protected like the reserve under [Chapter Seven §4.2 The Reserve](core_07.000_independent_bodies.md#42-the-reserve). An Independent Body uses its own reserve under that subsection, down to its minimum. The emergency unlocks it to pay for extra panels and divisions, called-in roster members, and trainees in reserve training. It is used for nothing else, every draw is recorded and published, its use is audited after the emergency, and it is restored on a published schedule before any increase above the body's funding floor.
 - **Reserve spent:** when a body's emergency capacity reserve is spent while the emergency continues, the governing authority that funds the body must fund the capacity the emergency needs within the Tier A outer bound, and must restore the reserve on its published schedule; the Public Tax Office pays this funding first under [Subcore 7-H §6 Protected Commitments Paid First](subcore_07.080_public_tax_office.md#6-protected-commitments-paid-first). Failing to fund is a missed window, escalated and answered for under Chapter Two §15.7 (*Missed Windows Escalate*).
@@ -999,7 +1053,10 @@ This subsection carries out [Chapter Two §15.7 Missed Windows Escalate](core_02
   - no promotion may be used to pack a body or to advance anyone from a chain in which capture is credibly alleged; and
   - after the emergency, a promotion stands only if the ordinary route confirms it within one funding cycle. Otherwise the sentient returns to the earlier seat without penalty, and what they did in good faith in the higher seat stands.
 
-**Emergency succession:** every body that decides matters publishes, in advance, an ordered line of successors for each deciding seat, so that a named seat holder can always rule when the usual one is unavailable, recused, overloaded, or captured:
+<a id="75-emergency-succession"></a>
+#### 7.5 Emergency Succession
+
+Every body that decides matters publishes, in advance, an ordered line of successors for each deciding seat, so that a named seat holder can always rule when the usual one is unavailable, recused, overloaded, or captured:
 
 1. the substitutes its System Charter, Institutional Charter, or governing rule names, including an emergency substitution under [Chapter Five §6.7.3 If Events Remove the Last Qualified Substitute](core_05.000_charters.md#673-if-events-remove-the-last-qualified-substitute);
 2. its reserve roster under [Subcore 17-C §13 Reserve, Substitute, and Surge Capacity](subcore_17.030_forum_continuity.md#13-reserve-substitute-and-surge-capacity), or for a body that is not a forum, the reserve its own rules keep, including its emergency reserve roster of former members under [Chapter Two §15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster);
@@ -1015,9 +1072,9 @@ This subsection carries out [Chapter Two §15.7 Missed Windows Escalate](core_02
 - **Recorded and reviewable:** each succession is entered on the record of the matter, with the reason, and is open to challenge and review like the seat it fills.
 - **Competent:** a successor meets the competency and recency the seat requires, or serves under the supervision those rules allow.
 
-<a id="6-forum-support-before-during-and-after-review--oversight-architecture"></a>
+<a id="8-forum-support-before-during-and-after-review--oversight-architecture"></a>
 
-### 6. Forum Support Before, during, and After Review — Oversight Architecture
+### 8. Forum Support Before, during, and After Review — Oversight Architecture
 <a id="7-forensic-and-analytical-support"></a>
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -1050,17 +1107,31 @@ This subsection carries out [Chapter Two §15.7 Missed Windows Escalate](core_02
 
 Forum families must maintain or obtain access to **independent** support across the review lifecycle. Support roles may gather, preserve, reconstruct, test, and explain evidence. Their work must remain **contestable**. They must **not** themselves exercise **binding** **merits** authority, assign Subcore 10-D standing slots, or substitute for a lawfully constituted merits panel.
 
-- **Before review:**
-  - Capacity: Forum families must be able to obtain independent **inspection** or **inquiry** capacity for material risk, harm patterns, or precondition failure **without waiting for a filed case**.
-  - Example: monitoring ecosystem health near an industrial area when credible indicators warrant inquiry.
-  - Downstream effects: that work may trigger evidence preservation, referral to intake under **Chapter Sixteen section 4**, interim protection under **section 4**, or opening of a case.
-  - Boundary: it does **not** itself decide merits or open, update, or correct Standing Records.
-- **During review:**
-  - Trigger: where **material** **uncertainty**, **technical** **opacity**, **restricted** **evidence**, or **causal** **complexity** would otherwise prevent reliable adjudication.
-  - Capacity: forum families must have access to independent **forensic** or **analytical** capacity consistent with **Subcores 3-A to 3-C**, **Article XVII-B** (*Right to Redress and Remedy*), and **Article XVIII** (*Audit, Transparency, and Independent Verification*).
-- **After review:**
-  - Capacity: where material, forum families must be able to obtain support for remedy verification, pattern follow-through, and reopening inputs.
-  - Boundary: that support must **not** substitute for Chapter Ten standing measurement or Chapter Ten integration.
+<a id="81-before-review"></a>
+#### 8.1 Before Review
+
+Support is available before any case is filed:
+
+- **Capacity:** Forum families must be able to obtain independent **inspection** or **inquiry** capacity for material risk, harm patterns, or precondition failure **without waiting for a filed case**.
+- **Example:** monitoring ecosystem health near an industrial area when credible indicators warrant inquiry.
+- **Downstream effects:** that work may trigger evidence preservation, referral to intake under **Chapter Sixteen section 4**, interim protection under **section 4**, or opening of a case.
+- **Boundary:** it does **not** itself decide merits or open, update, or correct Standing Records.
+
+<a id="82-during-review"></a>
+#### 8.2 During Review
+
+Support helps a forum decide a case that turns on hard evidence:
+
+- **Trigger:** where **material** **uncertainty**, **technical** **opacity**, **restricted** **evidence**, or **causal** **complexity** would otherwise prevent reliable adjudication.
+- **Capacity:** forum families must have access to independent **forensic** or **analytical** capacity consistent with **Subcores 3-A to 3-C**, **Article XVII-B** (*Right to Redress and Remedy*), and **Article XVIII** (*Audit, Transparency, and Independent Verification*).
+
+<a id="83-after-review"></a>
+#### 8.3 After Review
+
+Support helps a forum check that its ruling was carried out:
+
+- **Capacity:** where material, forum families must be able to obtain support for remedy verification, pattern follow-through, and reopening inputs.
+- **Boundary:** that support must **not** substitute for Chapter Ten standing measurement or Chapter Ten integration.
 
 ---
 

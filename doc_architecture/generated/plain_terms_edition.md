@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Twenty-Three](../../core_23.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **537** of **848** headings carry a gloss (63%).
+Coverage: **537** of **862** headings carry a gloss (62%).
 
 ## Contents
 
@@ -37,7 +37,7 @@ Coverage: **537** of **848** headings carry a gloss (63%).
 - [CHAPTER THIRTEEN: FINAL STANDING EFFECT, RESTORATION, AND ENFORCEMENT](#chapter-thirteen-final-standing-effect-restoration-and-enforcement) — `core_13.000_final_effect_restoration_enforcement.md` (12/18 glossed)
 - [CHAPTER FOURTEEN: ANTI-CONSTITUTIONAL MISCONDUCT DESIGNATION](#chapter-fourteen-anti-constitutional-misconduct-designation) — `core_14.000_misconduct_designation.md` (10/18 glossed)
 - [CHAPTER SIXTEEN: STANDARDS, ROUTING, AND FORUM CASES](#chapter-sixteen-standards-routing-and-forum-cases) — `core_16.000_forum.md` (6/34 glossed)
-- [CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT](#chapter-seventeen-forum-families-escalation-timely-resolution-and-support) — `core_17.000_forum_families_escalation_timeliness_support.md` (8/27 glossed)
+- [CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT](#chapter-seventeen-forum-families-escalation-timely-resolution-and-support) — `core_17.000_forum_families_escalation_timeliness_support.md` (8/41 glossed)
 - [CHAPTER EIGHTEEN: ASSEMBLIES](#chapter-eighteen-assemblies) — `core_18.000_assemblies.md` (12/20 glossed)
 - [CHAPTER NINETEEN: ENFORCEMENT](#chapter-nineteen-enforcement) — `core_19.000_enforcement.md` (9/13 glossed)
 - [CHAPTER TWENTY: CONSTITUTIONAL CONTRACT, LEGITIMACY, AUTHORIZATION, AND STEWARDSHIP](#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) — `core_20.000_governance.md` (16/33 glossed)
@@ -2262,7 +2262,7 @@ the standing system may assemble an internal integration record so it can work o
 
 #### Article XXIX: Justice After Verified Violation
 
-**Article XXIX** (*Justice After Verified Violation*) is the justice Rights Floor. Once a violation is verified, the answer is not revenge or cruelty. It is a fair process of **violation**, **correction**, and **prevention** — stopping harm, repairing damage, and reducing recurrence — scaled to how much is at stake. Serious restrictions are held to floors of their own: a proven safety need, a clock and a way back, and never killing. Disputes, escalation, review, and timely resolution are in **Article XXX** (*Timely Retrospective Review and Restorative Alignment*). Emergency measures are in **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).
+**Article XXIX** (*Justice After Verified Violation*) is the justice Rights Floor. Once a violation is verified, the answer is not revenge or cruelty. It is a fair process of **violation**, **correction**, and **prevention** — stopping harm, repairing damage, and reducing recurrence — scaled to how much is at stake. Serious restrictions are held to floors of their own: a proven safety need, a clock and a way back, and never killing. Disputes, escalation, review, and timely resolution are in **Article XXX** (*Timely Retrospective Review and Restorative Alignment*). Emergency measures are in **Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*).
 
 [Source](../../core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation)
 
@@ -4098,7 +4098,7 @@ when many **affected** **parties** share the same underlying harm pattern, forum
 
 ## CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT
 
-Source file: [`core_17.000_forum_families_escalation_timeliness_support.md`](../../core_17.000_forum_families_escalation_timeliness_support.md) · 8/27 headings glossed
+Source file: [`core_17.000_forum_families_escalation_timeliness_support.md`](../../core_17.000_forum_families_escalation_timeliness_support.md) · 8/41 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -4238,23 +4238,107 @@ forum families must keep material disputes moving on published clocks that ordin
 
 [Source](../../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)
 
-##### 5.1 Emergency Measures and Continuation Burden
+##### 5.1 Tiers and Time Scale
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#51-tiers-and-time-scale)
+
+##### 5.2 Stages and Outer Bounds
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#52-stages-and-outer-bounds)
+
+##### 5.3 Windows for Particular Steps
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#53-windows-for-particular-steps)
+
+##### 5.4 Review Cadence and Delay
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#54-review-cadence-and-delay)
+
+#### 6. Emergency Measures and Continuation Burden
 
 emergencies can justify temporary measures, but they must have a real clock, real review, and cannot become a permanent workaround around ordinary rights — including when someone invokes existential risk. Contain now; restore notice and challenge on the same stake-scaled clocks already used for forum resolution — not whenever someone later calls it “feasible.”
 
-[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)
+[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)
 
-##### 5.2 Escalation Chain, Capacity, and Emergency Succession
+##### 6.1 What Every Measure Must Carry
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#61-what-every-measure-must-carry)
+
+##### 6.2 Review, Continuation, and Ending
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#62-review-continuation-and-ending)
+
+#### 7. Escalation Chain, Capacity, and Emergency Succession
 
 when a body misses its window, the matter moves along a chain of backups, published in advance, until someone rules. It skips any backup that is already overloaded and goes to the next one that can take it. If none can, an emergency is declared, and an emergency panel gives preliminary rulings until ordinary capacity returns and the matter is finally decided. The emergency is graded by the most urgent tier whose windows were missed, and the panel can act only up to that tier. The emergency also releases reserve funds, trains new reserve seat holders, and allows faster promotion of those who show the competence. Every deciding seat has a named line of successors, so someone can always rule.
 
-[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession)
+[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession)
 
-#### 6. Forum Support Before, during, and After Review — Oversight Architecture
+##### 7.1 The Escalation Chain
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#71-the-escalation-chain)
+
+##### 7.2 Capacity
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#72-capacity)
+
+##### 7.3 Emergency Panels
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#73-emergency-panels)
+
+##### 7.4 What an Institutional Emergency Also Unlocks
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#74-what-an-institutional-emergency-also-unlocks)
+
+##### 7.5 Emergency Succession
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#75-emergency-succession)
+
+#### 8. Forum Support Before, during, and After Review — Oversight Architecture
 
 forums need help before a case exists, while deciding, and after — inspectors and forensics build an explainable record; they do not become a second merits forum.
 
-[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#6-forum-support-before-during-and-after-review--oversight-architecture)
+[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#8-forum-support-before-during-and-after-review--oversight-architecture)
+
+##### 8.1 Before Review
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#81-before-review)
+
+##### 8.2 During Review
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#82-during-review)
+
+##### 8.3 After Review
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#83-after-review)
 
 ## CHAPTER EIGHTEEN: ASSEMBLIES
 

@@ -88,7 +88,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - [Chapter Six §4 Independence, conflict, and control lines](../core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) (6.000 §4);
   - [Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7);
   - [Chapter Sixteen Forums and Jurisdiction](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000); and
-  - [Subcore 6-A §6 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries).
+  - [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Read with:
   - [Initiating Seat](governance_architecture.md#defa-s32-initiating-seat),
@@ -139,7 +139,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - [Chapter Six §3 Four-Seat Constitutional Requirement](../core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) (*operative separation and incompatibility rules*);
   - [Chapter Six §4 Independence, conflict, and control lines](../core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) (6.000 §4);
   - [Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7); and
-  - [Subcore 6-A §6 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries).
+  - [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Read with:
   - [Material Control Line](governance_architecture.md#defa-s48-material-control-line),
@@ -191,7 +191,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - [Chapter Two §17.3 Separation of Duties](../core_02.050_governance_incentive_application.md#173-separation-of-duties) (2.050 §17.3);
   - [Chapter Six §1 Purpose, Role, and Scope](../core_06.000_functional_independence_separation_of_duties.md#1-purpose-role-and-scope) (6.000 §1) (*application list*) through
   - [§10 Relationship to Later Processes](../core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes); Chapters Eight through Twenty process-specific acts; and
-  - [Subcore 6-A §6 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries).
+  - [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Read with:
   - [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality),
@@ -248,7 +248,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - [Chapter Six §3 Four-Seat Constitutional Requirement](../core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) and
   - [§5 Wrong-Seat Routing](../core_06.000_functional_independence_separation_of_duties.md#5-wrong-seat-routing) and
   - [§9 Act Records and Attributable Handoffs](../core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) (*universal minimum contents and routing requirements*); Chapters Eight through Twenty process-specific records;
-  - [Subcore 6-A §6 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries); and
+  - [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries); and
   - [`materially_binding_act_record.schema.json`](../implementation/schemas/materially_binding_act_record.schema.json) (*base machine-checkable form; process support, not a second definition*).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Read with:
@@ -425,7 +425,7 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
   - [Chapter Six §3 Four-Seat Constitutional Requirement](../core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) (*operative separation and incompatibility rules*);
   - [Chapter Six §4 Independence, conflict, and control lines](../core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) (6.000 §4);
   - [Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7); and
-  - [Subcore 6-A §6 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries).
+  - [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Read with:
   - [Initiating Seat](governance_architecture.md#defa-s32-initiating-seat),
@@ -542,7 +542,7 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
   - [Chapter Six §3 Four-Seat Constitutional Requirement](../core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) (*operative separation and incompatibility rules*);
   - [Chapter Six §4 Independence, conflict, and control lines](../core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) (6.000 §4);
   - [Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7); and
-  - [Subcore 6-A §6 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries).
+  - [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Read with:
   - [Initiating Seat](governance_architecture.md#defa-s32-initiating-seat),
@@ -784,7 +784,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - [Chapter Six §4 Independence, Conflict, and Control Lines](../core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) (6.000 §4);
   - [Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7); Chapter Sixteen forum anti-self-judging;
   - **CI-6.205 §2** (*Functional Separation and Seat Placement*);
-  - [Subcore 6-A §6 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries);
+  - [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries);
   - **CI-6.210** (*Conflict, integrity, anti-capture, and anti-corruption*); and
   - **CF-16.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
@@ -1013,7 +1013,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - [Chapter Six §4 Independence, Conflict, and Control Lines](../core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) (6.000 §4);
   - [Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7); Chapter Sixteen forum anti-self-judging;
   - **CI-6.205 §2** (*Functional Separation and Seat Placement*);
-  - [Subcore 6-A §6 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries);
+  - [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries);
   - **CI-6.210** (*Conflict, integrity, anti-capture, and anti-corruption*); and
   - **CF-16.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).

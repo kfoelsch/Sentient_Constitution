@@ -88,7 +88,7 @@ Standard enforcement and Standing Record rules assume two parties who can safely
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*).
-- Read with: [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden).
+- Read with: [Chapter Seventeen §6 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6).
 
 </details>
 
@@ -109,7 +109,7 @@ Any sentient who believes they face violence may request immediate, voluntary he
 
 From the moment a credible risk of violence is reported, these safety floors govern:
 
-- **Safety before final merits:** Where credible evidence indicates an imminent or escalating risk of violence, forums and enforcers must provide timely interim protection — including separation orders, emergency shelter or relocation support, and temporary access restrictions — without waiting for final merits adjudication, subject to prompt review under **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).
+- **Safety before final merits:** Where credible evidence indicates an imminent or escalating risk of violence, forums and enforcers must provide timely interim protection — including separation orders, emergency shelter or relocation support, and temporary access restrictions — without waiting for final merits adjudication, subject to prompt review under **Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*).
 - **Participation:** the safeguards against forced confrontation and mediation in [Subcore 19-E §3 Trauma-Informed Treatment and Participation](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#3-trauma-informed-treatment-and-participation) apply from first contact.
 - **Anti-retaliation and non-penalization:** Seeking protection, reporting violence, or missing ordinary administrative deadlines because of flight or safety disruption must never be treated as an adverse fact or result in loss of survival essentials, standing, or housing.
 

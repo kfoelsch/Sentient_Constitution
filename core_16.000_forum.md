@@ -86,7 +86,7 @@ Chapter Sixteen is the constitutional owner of **forum supervision and standards
   - [Chapter Seventeen §3.3](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (17.000 §3.3) (*Internal process boundary as Institutional-family application of Dispute sequencing*);
   - [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) (*escalation, certification, and interim protection*);
   - [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*materiality tiers, pipeline milestones, and anti-delay discipline*);
-  - [Chapter Seventeen §6](core_17.000_forum_families_escalation_timeliness_support.md#6-forum-support-before-during-and-after-review--oversight-architecture) (17.000 §6) (*forum support before, during, and after review*).
+  - [Chapter Seventeen §8](core_17.000_forum_families_escalation_timeliness_support.md#8-forum-support-before-during-and-after-review--oversight-architecture) (17.000 §8) (*forum support before, during, and after review*).
 - Tetrad leg(s): **participation**, **oversight**, **accountability**, **timeliness** (standing findings may open, update, or correct Standing Records; **CF-16.445** (*Forum Performance, Backlog Requirements, Publication Timeliness, and Accessibility*) implements tier windows). Primary aim(s): **Flourishing** and **Continuity**. [material stake](core_00.000_preamble.md#material-stake) scaling applies to routing and access burden.
 - Read with:
   - [Chapter One §5](core_01.000_constitutional_map.md#5-key-governance-processes) (1.000 §5) and
@@ -170,7 +170,7 @@ A right that cannot be brought before someone independent is only a hope. Disput
   - [Chapter Seventeen §3](core_17.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication) (17.000 §3) (*forum family definitions read with default table*);
   - [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) (*escalation from default venue; Interim protection*);
   - [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*materiality tiers and anti-delay discipline*);
-  - [Chapter Seventeen §6](core_17.000_forum_families_escalation_timeliness_support.md#6-forum-support-before-during-and-after-review--oversight-architecture) (17.000 §6) (*forum support before, during, and after review*).
+  - [Chapter Seventeen §8](core_17.000_forum_families_escalation_timeliness_support.md#8-forum-support-before-during-and-after-review--oversight-architecture) (17.000 §8) (*forum support before, during, and after review*).
 - Within §3: [§3.1](#31-what-forum-families-supervise) (*what forum families supervise*); [§3.2](#32-standards-every-forum-family-meets) (*independence, contestability, and tracing; incentives and non-substitution; relation to implementation files*).
 - Read with:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **participation**, **oversight**, and **timeliness** legs;
@@ -288,7 +288,7 @@ Two limits keep that work in its place:
   - [Chapter Seventeen §3](core_17.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication) (17.000 §3) (*forum family definitions read with default table*);
   - [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) (*escalation from default venue; Interim protection*);
   - [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*materiality tiers and anti-delay discipline*);
-  - [Chapter Seventeen §6](core_17.000_forum_families_escalation_timeliness_support.md#6-forum-support-before-during-and-after-review--oversight-architecture) (17.000 §6) (*forum support before, during, and after review*).
+  - [Chapter Seventeen §8](core_17.000_forum_families_escalation_timeliness_support.md#8-forum-support-before-during-and-after-review--oversight-architecture) (17.000 §8) (*forum support before, during, and after review*).
 - Within §4:
   - [§4.1](#41-dispute-sequencing) (*dispute sequencing*);
   - [§4.2](#42-primary-stakes-routing-and-intake) (*primary-stakes test, intake triage body, good-faith characterization, and initial access*);

@@ -38,21 +38,22 @@ Subcore 7-Y is the constitutional owner of **population health monitoring and ea
 
 - **The rights:** [Article III-B](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*) and [Article VII-C](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*) set what care every sentient is owed and the limits on care without consent. The office serves those rights and does not narrow them.
 - **The providers:** hospitals, clinics, pharmacies, and other providers give care. The office buys and distributes countermeasures and keeps medicines affordable; it does not run hospitals or give individual treatment.
-- **Emergencies:** a public health emergency starts automatically when the office certifies that a published threshold is crossed (§4.4 *Emergency Thresholds*), and an assembly may also declare one under [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies). The preventive measures on its published schedule then apply at once, while closures still need an act of the executive that the assembly confirms; the office certifies, publishes the schedule, and advises, and orders nothing itself.
+- **Emergencies:** a public health emergency starts automatically when the office certifies that a published threshold is crossed (§5 *Emergency Thresholds*), and an assembly may also declare one under [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies). The preventive measures on its published schedule then apply at once, while closures still need an act of the executive that the assembly confirms; the office certifies, publishes the schedule, and advises, and orders nothing itself.
 
 **Subcore scope:** The office:
 
 - **Its watch and advice:**
-  - watches population health, warns early, and certifies emergency thresholds (§4 *Watching Population Health*); and
-  - publishes health guidance and advises in emergencies (§8 *Guidance and Emergency Advice*);
+  - watches population health and warns early (§4 *Watching Population Health*);
+  - sets and certifies the thresholds that start and end a public health emergency (§5 *Emergency Thresholds*); and
+  - publishes health guidance and advises in emergencies (§9 *Guidance and Emergency Advice*);
 - **Its services:**
-  - buys, stores, and distributes vaccines and other medical countermeasures (§5 *Vaccines and Countermeasures*);
-  - keeps essential medicines affordable and in supply (§6 *Affordable Medicines*); and
-  - puts preventive care first, removes barriers to it, runs community health programs, and gives mental health equal footing (§7 *Preventive Care and Mental Health*);
+  - buys, stores, and distributes vaccines and other medical countermeasures (§6 *Vaccines and Countermeasures*);
+  - keeps essential medicines affordable and in supply (§7 *Affordable Medicines*); and
+  - puts preventive care first, removes barriers to it, runs community health programs, and gives mental health equal footing (§8 *Preventive Care and Mental Health*);
 - **Its bounds:**
-  - works within firm limits on its power (§9 *Limits on Its Power*);
-  - works with other bodies as an equal (§10 *Working with Other Bodies*); and
-  - keeps a public trail and can be audited and challenged (§11 *Records, Audit, and Challenge*).
+  - works within firm limits on its power (§10 *Limits on Its Power*);
+  - works with other bodies as an equal (§11 *Working with Other Bodies*); and
+  - keeps a public trail and can be audited and challenged (§12 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office does not:
 
@@ -163,7 +164,7 @@ These rules are special to this office:
 
 *In plain terms: the office tracks disease and health across the population, warns everyone automatically as soon as something changes, and keeps the health information it holds away from anyone who could use it against a sentient.*
 
-The office watches population health under the four subsections below.
+The office watches population health under the three subsections below.
 
 <a id="41-what-it-watches"></a>
 #### 4.1 What It Watches
@@ -208,19 +209,37 @@ The office handles health data about sentients on these terms:
 - **Contact tracing:** where contact tracing is used, it rests on consent where possible, uses data only for tracing, and deletes it when the published period ends; and
 - **Never to enforcement:** no health data the office holds reaches enforcement, intelligence, immigration, an employer, or an insurer, and no exceptional-powers body may require it.
 
-<a id="44-emergency-thresholds"></a>
-#### 4.4 Emergency Thresholds
+<a id="5-emergency-thresholds"></a>
+### 5. Emergency Thresholds
 
-The office sets and certifies the thresholds that start a public health emergency on these terms:
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-**The thresholds:**
+- Upstream: [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies) (18.000 §8).
+- Read with: [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
+
+</details>
+
+<br>
+
+*In plain terms: the office decides ahead of time, in public, what counts as a health emergency and what happens when one starts. When the numbers cross the line, the emergency starts, and when they fall far enough, it ends. No one gets to look away, and no one gets to drag it out.*
+
+The office sets the thresholds that start and end a public health emergency, and certifies when one is crossed, under the four subsections below.
+
+<a id="51-the-thresholds"></a>
+#### 5.1 The Thresholds
+
+Each threshold is set before it is needed, on evidence anyone can check:
 
 - **Published in advance:** for each class of health threat it publishes the thresholds that start an emergency under *Automatic health emergencies* in [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies), with the evidence behind each, rated by the Public Research Evaluation Office and open to public comment before they take effect;
 - **What they measure for an illness that spreads:** the thresholds combine at least the rate of spread, confirmed and suspected cases for the size of the population, how severe the illness is in hospital admissions and deaths, and the strain on health services, using where it can signals that do not wait for sentients to seek care, such as wastewater testing;
 - **What they measure for other threats:** the thresholds combine at least the measured or forecast level of the exposure, how many sentients it reaches, and how severe the harm is or is likely to be; and
 - **Exit thresholds:** each threshold has a matching, lower exit threshold, so that an emergency ends when the threat has truly receded rather than at the first dip.
 
-**Starting early:**
+<a id="52-starting-early"></a>
+#### 5.2 Starting Early
+
+Waiting for certainty costs lives, so these threats cross a threshold early:
 
 - **Any threat with no known cause:** a cluster of severe illness or deaths with no known cause crosses a threshold while tests are pending, so that a negative test for a familiar strain does not delay the start;
 - **An illness that spreads between sentients:**
@@ -230,24 +249,30 @@ The office sets and certifies the thresholds that start a public health emergenc
 - **A threat that does not spread between sentients:**
   - **Contaminated food, water, air, or medicine:** it crosses at the first cluster of illness traced to a shared source, or when a test finds a dangerous level, even if no one is sick yet; and
   - **Heat, smoke, radiation, and other exposures:** it crosses when a reading or a forecast reaches the level that evidence links to serious harm, so that help arrives before the peak; and
-- **Harm that builds slowly:** chronic disease, overdoses, and similar harm are answered by early warning (§4.2 *Early Warning*) and prevention (§7 *Preventive Care and Mental Health*), not by an emergency. A sudden jump, such as overdoses from a poisoned drug supply, crosses a threshold like any other cluster.
+- **Harm that builds slowly:** chronic disease, overdoses, and similar harm are answered by early warning (§4.2 *Early Warning*) and prevention (§8 *Preventive Care and Mental Health*), not by an emergency. A sudden jump, such as overdoses from a poisoned drug supply, crosses a threshold like any other cluster.
 
-**The preventive measures schedule:**
+<a id="53-the-preventive-measures-schedule"></a>
+#### 5.3 The Preventive Measures Schedule
+
+The office publishes in advance what happens when a threshold is crossed:
 
 - **Measures tied to thresholds:** for each class of threat it publishes which of the preventive measures listed in Chapter Eighteen §8 (*Emergencies*) apply at each threshold, choosing the least restrictive that its evidence shows will work;
 - **Who is a case or a contact:** it publishes the criteria by which the health services decide who is a case, a suspected case, or an exposed contact, and the incubation period that bounds quarantine. For a threat that does not spread, it publishes who counts as exposed and what level is safe;
 - **Support set in advance:** it publishes the support that comes with each measure, so that no sentient must choose between staying isolated and eating, earning, or caring for a dependent; and
 - **Ended only on evidence:** a measure ends early only when the office certifies, on data the Public Audit Office verifies, that it no longer helps. Anyone may submit such data, and the office answers each submission in public.
 
-**Certifying a crossing:**
+<a id="54-certifying-a-crossing"></a>
+#### 5.4 Certifying a Crossing
+
+The office certifies the start and the end of an emergency from its data, and others check it:
 
 - **Certified at once:** when its data show a threshold crossed for an area, the office certifies it at once, publishes the data and the method, and tells the assembly and the executive of the tier matching the spread or the affected area;
 - **Certified end:** it certifies at once, in the same way, when the exit threshold is met;
 - **Fixed while in force:** no threshold may change while an emergency it governs is in force, except to correct a published error that the Public Audit Office verifies; and
 - **Open to challenge:** the Public Audit Office verifies the data behind each certification, and anyone affected may challenge a certification in a forum.
 
-<a id="5-vaccines-and-countermeasures"></a>
-### 5. Vaccines and Countermeasures
+<a id="6-vaccines-and-countermeasures"></a>
+### 6. Vaccines and Countermeasures
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -263,8 +288,8 @@ The office sets and certifies the thresholds that start a public health emergenc
 
 The office handles vaccines and countermeasures under the three subsections below.
 
-<a id="51-buying-and-stockpiles"></a>
-#### 5.1 Buying and Stockpiles
+<a id="61-buying-and-stockpiles"></a>
+#### 6.1 Buying and Stockpiles
 
 The office buys and holds countermeasures on these terms:
 
@@ -273,8 +298,8 @@ The office buys and holds countermeasures on these terms:
 - **Ready stocks:** it keeps published reserve stocks for the threats its watch shows most likely, rotates them before they expire, and publishes how much it holds; and
 - **Ready supply:** it keeps standby agreements so that supply can grow quickly in an emergency without new contracts.
 
-<a id="52-allocation-and-distribution"></a>
-#### 5.2 Allocation and Distribution
+<a id="62-allocation-and-distribution"></a>
+#### 6.2 Allocation and Distribution
 
 The office gives out countermeasures on these terms:
 
@@ -283,8 +308,8 @@ The office gives out countermeasures on these terms:
 - **Reaching everyone:** it delivers through providers, pharmacies, and mobile and community sites so that distance, disability, language, or work hours do not keep a sentient from access; and
 - **Across borders:** it may share surplus countermeasures with other adopters once its published reserve is met.
 
-<a id="53-safety-watch-and-free-choice"></a>
-#### 5.3 Safety Watch and Free Choice
+<a id="63-safety-watch-and-free-choice"></a>
+#### 6.3 Safety Watch and Free Choice
 
 The office watches safety and respects choice on these terms:
 
@@ -293,8 +318,8 @@ The office watches safety and respects choice on these terms:
 - **Free choice and its limits:** taking a countermeasure is the sentient's own choice, except where a requirement that protects others, such as a vaccination requirement to prevent a measles outbreak, meets the conditions of [Article VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*, *Public-health requirements*), or where [Article VII-C](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*) allows care without consent. The office never imposes a requirement by its own act; and
 - **Harm cared for:** a sentient harmed by a countermeasure the office supplied gets care and compensation without having to prove fault, once a licensed medical professional documents the harm and its likely link to the countermeasure.
 
-<a id="6-affordable-medicines"></a>
-### 6. Affordable Medicines
+<a id="7-affordable-medicines"></a>
+### 7. Affordable Medicines
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -310,8 +335,8 @@ The office watches safety and respects choice on these terms:
 
 The office keeps medicines affordable under the three subsections below.
 
-<a id="61-the-essential-medicines-list"></a>
-#### 6.1 The Essential Medicines List
+<a id="71-the-essential-medicines-list"></a>
+#### 7.1 The Essential Medicines List
 
 The office keeps an essential medicines list on these terms:
 
@@ -319,8 +344,8 @@ The office keeps an essential medicines list on these terms:
 - **Revised in public:** each draft change is published for comment, with a reasoned answer; and
 - **No influence for sale:** no maker may pay for, sponsor, or lobby privately for a listing, and every contact about the list is recorded in the Public Disclosure Office's register.
 
-<a id="62-prices-and-purchasing"></a>
-#### 6.2 Prices and Purchasing
+<a id="72-prices-and-purchasing"></a>
+#### 7.2 Prices and Purchasing
 
 The office keeps listed medicines affordable on these terms:
 
@@ -329,18 +354,18 @@ The office keeps listed medicines affordable on these terms:
 - **Prices public:** every price it pays or sets, and the method behind it, is published; and
 - **Affordable to the sentient:** what a sentient pays out of pocket for a listed medicine stays within a published share of the survival floor, or is nothing.
 
-<a id="63-shortages-and-supply-of-last-resort"></a>
-#### 6.3 Shortages and Supply of Last Resort
+<a id="73-shortages-and-supply-of-last-resort"></a>
+#### 7.3 Shortages and Supply of Last Resort
 
 When a listed medicine runs short or is priced out of reach, the office acts on these terms:
 
 - **Watch and warn:** it publishes each shortage at once, with its cause and expected length;
 - **More makers:** it asks the Public Creation and Invention Office to make any functional-work exclusion on the medicine available to other makers at its published open-licensing fee, and invites other makers to supply;
 - **Public supply of last resort:** where no maker will supply at the published price, the office may contract for supply or for public manufacture through the Public Contracting Office; and
-- **No hoarding:** it allocates scarce stock by the same published rule of §5.2 (*Allocation and Distribution*).
+- **No hoarding:** it allocates scarce stock by the same published rule of §6.2 (*Allocation and Distribution*).
 
-<a id="7-preventive-care-and-mental-health"></a>
-### 7. Preventive Care and Mental Health
+<a id="8-preventive-care-and-mental-health"></a>
+### 8. Preventive Care and Mental Health
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -356,17 +381,17 @@ When a listed medicine runs short or is priced out of reach, the office acts on 
 
 The office puts prevention first, and treats mental health as part of health, under the four subsections below.
 
-<a id="71-prevention-first"></a>
-#### 7.1 Prevention First
+<a id="81-prevention-first"></a>
+#### 8.1 Prevention First
 
 The office gives prevention priority on these terms:
 
 - **Priority in planning:** in its plans and budget requests it gives priority to preventive care, such as vaccination, screening, early detection, and support for healthy living, wherever published evidence shows that it prevents more harm for its cost than later treatment;
-- **The preventive services list:** it keeps a published list of preventive services, chosen and revised in public on evidence rated by the Public Research Evaluation Office, in the same way as the essential medicines list of §6.1 (*The Essential Medicines List*); and
+- **The preventive services list:** it keeps a published list of preventive services, chosen and revised in public on evidence rated by the Public Research Evaluation Office, in the same way as the essential medicines list of §7.1 (*The Essential Medicines List*); and
 - **Costs avoided shown:** with each budget request it publishes what its prevention work cost, the illness and treatment costs it estimates were avoided, and the method and confidence behind each estimate.
 
-<a id="72-removing-barriers"></a>
-#### 7.2 Removing Barriers
+<a id="82-removing-barriers"></a>
+#### 8.2 Removing Barriers
 
 The office removes barriers to preventive care on these terms:
 
@@ -375,8 +400,8 @@ The office removes barriers to preventive care on these terms:
 - **Every language and ability:** listed services and the information about them are offered in the languages its population uses and in forms that sentients with disabilities can use; and
 - **Reaching those missed:** it publishes coverage of each listed service by group and place, and acts first where coverage falls behind.
 
-<a id="73-community-programs"></a>
-#### 7.3 Community Programs
+<a id="83-community-programs"></a>
+#### 8.3 Community Programs
 
 The office deploys community health programs on these terms:
 
@@ -388,14 +413,14 @@ The office deploys community health programs on these terms:
   - **Measured:** each program has published goals and results, and the office changes or ends any program that its evidence shows is not working; and
   - **Voluntary:** taking part is voluntary, and no benefit, service, or right depends on taking part.
 
-<a id="74-mental-health"></a>
-#### 7.4 Mental Health
+<a id="84-mental-health"></a>
+#### 8.4 Mental Health
 
 The office treats mental health as part of health on these terms:
 
 - **Equal footing:**
   - **On the lists:** mental-health services sit on the preventive services list, and mental-health medicines on the essential medicines list, chosen by the same evidence rules as physical care;
-  - **In price:** what a sentient pays for mental-health care is held to the same out-of-pocket cap as physical care under §6.2 (*Prices and Purchasing*); and
+  - **In price:** what a sentient pays for mental-health care is held to the same out-of-pocket cap as physical care under §7.2 (*Prices and Purchasing*); and
   - **In its watch:** it watches mental health, suicide, and self-harm across the population as it watches disease under §4.1 (*What It Watches*);
 - **Crisis help:**
   - **Crisis line:** it funds providers to run a free crisis line that any sentient can reach at any hour, in the languages its population uses;
@@ -403,10 +428,10 @@ The office treats mental health as part of health on these terms:
   - **No detention by the office:** neither the office nor the responders it funds may detain or treat a sentient without consent, except under [Article VII-C](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*) and its review;
 - **Prevention and support:**
   - **Suicide prevention:** it keeps a published suicide prevention plan, built on evidence, that covers follow-up care after a crisis, safer access to the means of self-harm, and responsible public reporting; and
-  - **Peer support:** it funds peer-support programs led by sentients with lived experience of mental illness, delivered through providers and community associations under §7.3 (*Community Programs*).
+  - **Peer support:** it funds peer-support programs led by sentients with lived experience of mental illness, delivered through providers and community associations under §8.3 (*Community Programs*).
 
-<a id="8-guidance-and-emergency-advice"></a>
-### 8. Guidance and Emergency Advice
+<a id="9-guidance-and-emergency-advice"></a>
+### 9. Guidance and Emergency Advice
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -428,8 +453,8 @@ The office guides and advises on these terms:
 - **When to stop:** it tells the assembly and the public as soon as its evidence shows that a measure is no longer needed; and
 - **No stigma:** its guidance never blames a group for a disease, and it publishes a correction when others do so in the name of public health.
 
-<a id="9-limits-on-its-power"></a>
-### 9. Limits on Its Power
+<a id="10-limits-on-its-power"></a>
+### 10. Limits on Its Power
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -448,10 +473,10 @@ The office's power is limited as follows:
 - **No restrictions:** it orders no isolation, quarantine, closure, travel limit, or other restriction on any sentient or place;
 - **No compelled treatment:** it compels no sentient to take any vaccine, test, or treatment;
 - **No sanctions:** it fines, licenses, and punishes no one, and refers suspected wrongdoing to the forums and the bodies that can act; and
-- **No market power for itself:** it sells nothing for profit, and it may manufacture only as a supplier of last resort under §6.3 (*Shortages and Supply of Last Resort*).
+- **No market power for itself:** it sells nothing for profit, and it may manufacture only as a supplier of last resort under §7.3 (*Shortages and Supply of Last Resort*).
 
-<a id="10-working-with-other-bodies"></a>
-### 10. Working with Other Bodies
+<a id="11-working-with-other-bodies"></a>
+### 11. Working with Other Bodies
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -481,8 +506,8 @@ It supplies and shares with these:
 - **Learning:** [Subcore 7-V Public Education Office](subcore_07.220_public_education_office.md#subcore-7-v-public-education-office) may carry its health guidance into learning frameworks.
 - **Other adopters:** adopters may share one office under [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies), and offices may pool purchasing and share warnings.
 
-<a id="11-records-audit-and-challenge"></a>
-### 11. Records, Audit, and Challenge
+<a id="12-records-audit-and-challenge"></a>
+### 12. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -507,8 +532,8 @@ For this office:
 - **Public trail:** warnings and their outcomes; every purchase, price, and allocation rule; reserve stock levels; the essential medicines list and its changes; shortages and what was done; and every recorded request to change a finding, an allocation, or a price.
 - **Challenge:** a sentient, provider, maker, or any sentient affected by the office's acts, including an allocation or a price, may challenge them before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), or before a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the challenge is to the evidence.
 
-<a id="12-statistical-process-control"></a>
-### 12. Statistical Process Control
+<a id="13-statistical-process-control"></a>
+### 13. Statistical Process Control
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 

@@ -6,8 +6,8 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seventeen Forum Families, Escalation, Timely Resolution, and Support](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 17-C**. It was added on 2026-12-15. Until then its §3 to §5 were §3, §5 and §6 of **CF-16.450** (*Forum continuity*), its §6 to §8 were §3, §5 and §6 of **CF-16.455** (*Fallback operation*), its §9 to §12 were §3, §4, §5 and §7 of **CF-16.460** (*Emergency adjudication*), and its §13 was §4 of **CF-16.470** (*Forum staffing, reserve capacity, shared administration, structural review, and structural records*).
 >
-> **Upstream:** [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession).
-> **Read with:** [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden).
+> **Upstream:** [Chapter Seventeen §7 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession).
+> **Read with:** [Chapter Seventeen §6 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
 > **Downstream:** [CF-16.450](corpus_forum/cf_16.450_forum_continuity.md#cf-16450-forum-continuity) (*Forum continuity*), for continuity modes, record custody, communication, coordination, and exercises.
 
 </details>
@@ -22,7 +22,7 @@
 
 **Role:** These floors are the same for every adopter. The continuity modes an adopter publishes, record custody, communication, coordination, and exercises stay in **CF-16.450** (*Forum continuity*). Advance naming of fallback venues and backup forums stays in **CF-16.455** (*Fallback operation*). Post-incident findings stay in **CF-16.460** (*Emergency adjudication*).
 
-**Out of scope:** This file does not govern emergency measures against a party, which stay under [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden).
+**Out of scope:** This file does not govern emergency measures against a party, which stay under [Chapter Seventeen §6 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
 
 ### 2. Why Forum Continuity Needs Floors
 
@@ -105,7 +105,7 @@ Adopting systems may define temporary reduced-size or provisional panels only if
 
 Temporary quorum rules must not be used to concentrate durable control or to bypass anti-capture constraints.
 
-An emergency panel formed when no backup in a matter's escalation chain has capacity sits under these rules and gives only preliminary rulings, capped at the emergency's urgency tier, as *Emergency panels* in [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) provides. The predeclared temporary quorum is its minimum size, and a larger panel is preferred.
+An emergency panel formed when no backup in a matter's escalation chain has capacity sits under these rules and gives only preliminary rulings, capped at the emergency's urgency tier, as [Chapter Seventeen §7.3 Emergency Panels](core_17.000_forum_families_escalation_timeliness_support.md#73-emergency-panels) provides. The predeclared temporary quorum is its minimum size, and a larger panel is preferred.
 
 ### 7. Capture-Sensitive Fallback Operation
 
@@ -185,7 +185,7 @@ Continuation beyond the published window requires reasoned reauthorization.
 When the triggering condition subsides, the system must enter a restoration mode that includes:
 
 - return to ordinary panel-formation and routing rules;
-- review of emergency orders that materially affected rights or structure, and a final ruling on each preliminary ruling of an emergency panel within the matter's own tier window, counted from restoration, under *Emergency panels* in [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession);
+- review of emergency orders that materially affected rights or structure, and a final ruling on each preliminary ruling of an emergency panel within the matter's own tier window, counted from restoration, under [Chapter Seventeen §7.3 Emergency Panels](core_17.000_forum_families_escalation_timeliness_support.md#73-emergency-panels);
 - publication or reconstruction of delayed records;
 - correction of continuity-period docket inaccuracies;
 - remediation for continuity failures that materially harmed parties;

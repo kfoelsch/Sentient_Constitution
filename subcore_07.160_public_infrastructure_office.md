@@ -22,7 +22,7 @@ Subcore 7-P is the constitutional owner of the **public asset-condition register
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
-- Read with: [Subcore 7-H §7.6 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#76-pause-in-an-emergency-or-recession).
+- Read with: [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession).
 
 </details>
 
@@ -37,7 +37,7 @@ Subcore 7-P is the constitutional owner of the **public asset-condition register
 - **The duties it serves:**
   - [Chapter Two §9.1 Productive Capacity](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good) preserves durable shared infrastructure as an instrumental good;
   - [Subcore 7-C §4 Long-Term Outlook](subcore_07.030_public_stewardship_office.md#4-long-term-outlook) tracks maintenance left undone as an obligation passed to future generations; and
-  - [Subcore 7-H §7.6 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#76-pause-in-an-emergency-or-recession) preserves fiscal headroom for downturns.
+  - [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession) preserves fiscal headroom for downturns.
 - **What stays elsewhere:**
   - deciding strategic infrastructure priorities, approving the ranked project pipeline, and enacting the baseline funding formula belong to assemblies at the lowest capable tier under [Chapter Eighteen §4 Dividing Work Between Tiers](core_18.000_assemblies.md#4-dividing-work-between-tiers);
   - evaluating the material effects of major project proposals belongs to the Public Policy Office ([Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do));
@@ -175,7 +175,7 @@ Beyond that steady maintenance and planning baseline, how fast the office starts
 - **Verified economic-slack triggers:** the throttle responds smoothly to verified slack indicators (unemployment and underemployment, real median-income gap, and output gap):
   - published by the Public Information Office ([Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office));
   - verified by the Public Audit Office ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)); and
-  - read together with the median-sentient recession test of [Subcore 7-H §7.6 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#76-pause-in-an-emergency-or-recession).
+  - read together with the median-sentient recession test of [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession).
 - **Boom restraint:** when the economy runs at or above trend with tight labor markets, the office limits outlays to the steady baseline floor and finishes already-started projects; surplus formula inflows accumulate automatically in the reserve under §5.3 (*Countercyclical Infrastructure Reserve and Borrowing*).
 - **Slowdown and recession release:** as verified slack widens, the office automatically releases projects from the shovel-ready shelf in the ranked order assemblies approved, scaling disbursements up smoothly with slack depth and dialing new starts back down smoothly as slack closes.
 - **No mid-build abandonment:** an economic recovery never halts an already-started project mid-construction. Projects underway are funded through completion; the throttle governs the rate of *new starts*.
@@ -188,7 +188,7 @@ The office holds a dedicated **Countercyclical Infrastructure Reserve**, kept se
 
 - **Steady formula inflow:** assemblies enact a published baseline funding formula (such as a fixed share of public capital revenue or trend output) that flows into the office's program account each funding cycle.
 - **Unraidable in booms:** unspent capital inflows during booms accumulate in the reserve up to a published target cap and may never be diverted, lent, pledged, or swept back into general spending.
-- **Draw order:** during a verified slowdown or recession, the office draws on its reserve first. Only when the reserve is exhausted while a verified recession continues under the fiscal-brake pause of [Subcore 7-H §7.6 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#76-pause-in-an-emergency-or-recession) may pre-authorized countercyclical borrowing proceed, strictly within the polity's debt ceiling and debt-path rules and published with its purpose.
+- **Draw order:** during a verified slowdown or recession, the office draws on its reserve first. Only when the reserve is exhausted while a verified recession continues under the fiscal-brake pause of [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession) may pre-authorized countercyclical borrowing proceed, strictly within the polity's debt ceiling and debt-path rules and published with its purpose.
 - **Restored in recovery:** once verified slack closes, surplus inflows refill the reserve before any discretionary capital expansion above the baseline floor.
 
 <a id="6-assembly-priorities-and-anti-capture-procurement"></a>

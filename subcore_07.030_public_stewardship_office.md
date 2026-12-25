@@ -295,7 +295,7 @@ With the guidance, the office publishes the strategic-development list: the tech
 
 #### 6.3 Recession Test
 
-The office sets and publishes the **recession test** that decides when the economy is in recession, which pauses the fiscal brake under [Subcore 7-H §7.6 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#76-pause-in-an-emergency-or-recession):
+The office sets and publishes the **recession test** that decides when the economy is in recession, which pauses the fiscal brake under [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession):
 
 - **What it measures:**
   - **More than output:** the test looks at how sentients are actually faring, not at output alone. It combines measures such as employment and lost work, real median income, and hardship and access to the survival floor, drawn from the Public Information Office's statistics;
@@ -719,7 +719,7 @@ Ratings shape later funding in this order:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article I-C](core_04.000_rights_part_a.md#article-i-c-intergenerational-responsibility) (*Intergenerational Responsibility*).
-- Read with: [Subcore 7-B §5.1 Contents](subcore_07.020_public_policy_office.md#51-contents).
+- Read with: [Subcore 7-B §6.1 Contents](subcore_07.020_public_policy_office.md#61-contents).
 
 </details>
 
@@ -787,7 +787,7 @@ The office coordinates with other bodies but directs none of them:
   - An incentive is an offer, never a duty. No one is penalized for declining one, and no public body may make an incentive a condition of any right or service.
   - Its guidance is advice. No rule, contract, or funding decision may treat it as a command. There are two exceptions:
       - **The strategic-development list:** it limits what a tax incentive may support under [Subcore 18-A §4.6 Tax Incentives](subcore_18.010_taxation.md#46-tax-incentives), and requires no one to offer an incentive; and
-      - **The recession test:** it decides when the fiscal brake pauses under Subcore 7-H §7.6 (*Pause in an Emergency or Recession*), and requires no one to act.
+      - **The recession test:** it decides when the fiscal brake pauses under Subcore 7-H §8 (*Pause in an Emergency or Recession*), and requires no one to act.
   - More than one long-term strategy can be legitimate. The office's guidance never limits the pluralism protected by [Chapter Twenty §3.1.4 Contestation, Correction, and Pluralism](core_20.000_governance.md#314-contestation-correction-and-pluralism).
 
 <a id="14-records-audit-and-challenge"></a>
@@ -825,7 +825,7 @@ For this office:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
-- Read with: [Subcore 7-B §11 Proportional Scaling](subcore_07.020_public_policy_office.md#11-proportional-scaling).
+- Read with: [Subcore 7-B §12 Proportional Scaling](subcore_07.020_public_policy_office.md#12-proportional-scaling).
 
 </details>
 

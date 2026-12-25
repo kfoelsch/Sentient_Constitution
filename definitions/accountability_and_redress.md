@@ -276,7 +276,7 @@ This file is the constitutional owner of definitions on **accountability and red
         - a final standing effect ([Chapter Thirteen §3 Final Standing Effect](../core_13.000_final_effect_restoration_enforcement.md#3-final-standing-effect));
         - a remedy or correction order ([Chapter Twelve §3.1 Remedy and Correction](../core_12.000_violation_consequences.md#31-remedy-and-correction)); or
         - a standing lock or special lock ([Chapter Twelve §4 Lock Design and Enforcement](../core_12.000_violation_consequences.md#4-lock-design-and-enforcement)); and
-      - **Forum and certification directives:** a forum order — including an interim or emergency measure ([Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)) — or a certification outcome that requires a system or institution to act.
+      - **Forum and certification directives:** a forum order — including an interim or emergency measure ([Chapter Seventeen §6 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)) — or a certification outcome that requires a system or institution to act.
     - **Rule:** Every binding order must name the specific sentient, system, or institution bound by it, the enforcement body responsible for carrying it out or verifying compliance, and its time limit under [Chapter Nineteen Enforcement](../core_19.000_enforcement.md#chapter-nineteen-enforcement), and takes effect from its stated or final date unless paused by a [Freeze](accountability_and_redress.md#defa-s112-freeze).
     - **Not a defense:** Filing a challenge, appeal, or secondary review does not suspend a binding order without a forum-ordered [Freeze](accountability_and_redress.md#defa-s112-freeze), and a missing enforcement-body assignment does not excuse compliance in the meantime.
   - **Out of scope:** advisory opinions, non-binding recommendations, informal requests, or purely internal case-management notes that do not direct a sentient, system, or institution to act or stop acting.
@@ -603,8 +603,8 @@ This file is the constitutional owner of definitions on **accountability and red
 - Downstream: Principles:
   - [12. Constitutional Collision Resolution Process](../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (emergency / rights-collision read-with, including
   - [**Article XXX** (*Timely Retrospective Review and Restorative Alignment*)](../core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment) and
-  - [**Chapter seventeen §5.1**](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1) (*Emergency Measures and Continuation Burden*));
-  - [12.1 Core Tradeoff Principles](../core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (**Proportionality**, **Necessity**, bounded emergency carve-outs read with **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*)).
+  - [**Chapter seventeen §6**](../core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6) (*Emergency Measures and Continuation Burden*));
+  - [12.1 Core Tradeoff Principles](../core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (**Proportionality**, **Necessity**, bounded emergency carve-outs read with **Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*)).
 - Read with: the
   - [Accountability, Contestability, Adjudication and Dispute Resolution, Collective Accountability Failure, and Force Majeure cluster](apex_accountability_leg.md#accountability),
   - [Emergency and Contingency](safety_resilience_emergency.md#defc-s52-emergency-and-contingency),
@@ -640,7 +640,7 @@ This file is the constitutional owner of definitions on **accountability and red
     - [Contestability](accountability_and_redress.md#defa-s17-contestability); and
     - later audit.
 
-    Procedural emergency controls remain in [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden), and owner-layer governance implementation. Implementation-layer contracts may add detail but cannot narrow [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) or [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint).
+    Procedural emergency controls remain in [Chapter Seventeen §6 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden), and owner-layer governance implementation. Implementation-layer contracts may add detail but cannot narrow [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) or [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint).
 <a id="force-majeure-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
@@ -1041,7 +1041,7 @@ This file is the constitutional owner of definitions on **accountability and red
 
 - Downstream:
   - [Chapter Twenty-Two §6 Procedural Test 2](../core_22.000_amendment_ratification.md#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) (22.000 §6) (*a proposed amendment*) and [§3.2 Proposal, Hearing, and Comment Window](../core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (29.000 §3.2);
-  - [Subcore 7-B §6 Timing, Response, and No Veto](../subcore_07.020_public_policy_office.md#6-timing-response-and-no-veto) (*an evaluation published before the decision*); and
+  - [Subcore 7-B §7 Timing, Response, and No Veto](../subcore_07.020_public_policy_office.md#7-timing-response-and-no-veto) (*an evaluation published before the decision*); and
   - any other process that decides a proposed [materially binding act](governance_architecture.md#defa-s33-materially-binding-act) after a public response.
 - Read with:
   - [Record Integrity](accountability_and_redress.md#defa-s118-record-integrity) (*the official record after the decision*),
@@ -1073,7 +1073,7 @@ This file is the constitutional owner of definitions on **accountability and red
   - **Care scales** with the materiality of the act. A low-materiality matter may use a short notice and a short window. No scale removes the exact text, the recorded changes, or the route to respond for an act that is materially binding.
   - **Out of scope:**
     - **Merits and deciding authority:** whether the proposal is right on the merits, who may decide it, and how responses are weighed — those stay with the owning process;
-    - **Initial emergency measures:** emergency measures follow their own rules ([Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)), though Proposal Publication Integrity applies in full to any decision to continue them or make them permanent; and
+    - **Initial emergency measures:** emergency measures follow their own rules ([Chapter Seventeen §6 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)), though Proposal Publication Integrity applies in full to any decision to continue them or make them permanent; and
     - **Protected withheld material:** material withheld under privacy, safety, or security rules is described rather than shown, as [Record Integrity](accountability_and_redress.md#defa-s118-record-integrity) provides for the view of an official record.
 <a id="proposal-publication-integrity-constitutional-a"></a>
 - **How to measure and assess**

@@ -849,7 +849,7 @@ To be covered by [§5.2 Unlawful or Unconstitutional Command Conduct](#52-unlawf
 - it had one of the material effects listed in [§5.2 Unlawful or Unconstitutional Command Conduct](#52-unlawful-or-unconstitutional-command-conduct) above; and
 - the Standing Record supports holding a specific sentient, role, or system component responsible.
 
-Real emergency powers are different. They are limited to what is truly necessary and stay under **Chapter Two** and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*). No one may use them as a pretext for an unconstitutional order.
+Real emergency powers are different. They are limited to what is truly necessary and stay under **Chapter Two** and **Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*). No one may use them as a pretext for an unconstitutional order.
 
 <a id="525-criteria-routing"></a>
 
