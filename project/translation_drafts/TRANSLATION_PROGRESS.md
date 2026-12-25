@@ -7,7 +7,7 @@ evidence and remaining work. Drafts retain source hashes and locale labels.
 At most two English source files may be active across all agents. Release a
 slot after recording the completed scope and gaps. AI-assisted drafts remain
 unreviewed until independent fluent review is recorded through the established
-process. Subcore 9-A is fully drafted in [the institution class batch](2026-12-25/ch09a_institution_class/README.md). Subcore 9-B is fully drafted in [the institutional evaluation batch](2026-12-25/ch09b_institutional_evaluation/README.md). Subcore 9-C is fully drafted in [the forum seats batch](2026-12-25/ch09c_seats_sequence_readiness/README.md). Subcores 9-D through 9-F remain pending. Chapter Nine draft passes are tracked in [the current institutional alignment batch](2026-12-25/ch09_institutional_alignment/README.md). Chapter Eight draft passes are tracked in [the current system alignment batch](2026-12-25/ch08_system_alignment/README.md). Chapter Seven draft passes are tracked in [the current independent bodies batch](2026-12-25/ch07_independent_bodies/README.md). Chapter Six draft passes are tracked in [the current independence batch](2026-12-25/ch06_independence/README.md). Chapter Five draft passes are tracked in [the current charter batch](2026-12-25/ch05_charters/README.md). Chapter Three draft passes resumed on 2026-12-15 after the custodian
+process. Subcore 9-A is fully drafted in [the institution class batch](2026-12-25/ch09a_institution_class/README.md). Subcore 9-B is fully drafted in [the institutional evaluation batch](2026-12-25/ch09b_institutional_evaluation/README.md). Subcore 9-C is fully drafted in [the forum seats batch](2026-12-25/ch09c_seats_sequence_readiness/README.md). Subcore 9-D is fully drafted in [the forum process batch](2026-12-25/ch09d_forum_process_outcomes/README.md). Subcores 9-E and 9-F remain pending. Chapter Nine draft passes are tracked in [the current institutional alignment batch](2026-12-25/ch09_institutional_alignment/README.md). Chapter Eight draft passes are tracked in [the current system alignment batch](2026-12-25/ch08_system_alignment/README.md). Chapter Seven draft passes are tracked in [the current independent bodies batch](2026-12-25/ch07_independent_bodies/README.md). Chapter Six draft passes are tracked in [the current independence batch](2026-12-25/ch06_independence/README.md). Chapter Five draft passes are tracked in [the current charter batch](2026-12-25/ch05_charters/README.md). Chapter Three draft passes resumed on 2026-12-15 after the custodian
 asked to continue with subagents. Drafts remain unreviewed and unpublished.
 
 ## Chapter Nine current overview pass (2026-12-25)
@@ -82,6 +82,38 @@ baseline, including markup and moved passages. New structure and
 references require review. Selectively reuse aligned historical passages,
 retarget citations, and draft changed text. This is estimated to take less
 work than a wholly fresh draft. Drafts remain unreviewed and unpublished.
+
+## Chapter Nine Subcore 9-D pass (2026-12-25)
+
+Source: `subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md`,
+SHA-256 `3a256a1039d7152d7e9a5b13341424b4338407bf67b32913c839dfc6b5ac737f`.
+This 4,377-word file reorganizes the older Chapter Ten forum process and
+outcomes. Twelve locales pin revision `247e2180509e5e029c1106878cf225067339e010`
+(English SHA-256 `a163a782114e584d09e295db66fe8b1b10a005b0f00116c8360396a0535ff221`).
+Seven record working-tree SHA `08e166f5f098d01317c1f57ae3501abde31dd10f3c9b43b54d1a2aea1da4200f`,
+matching revision `070bb1f106e0c03de7ccfebcb46092e881eedb2a` with the
+earlier revision as baseline. The old file has about 20,400–20,550 words.
+A line comparison finds 136 of 369 current lines matching the older
+baseline, including markup and moved passages. Selectively reuse aligned
+passages, retarget citations, and draft changed text. This is estimated to
+take less work than a wholly fresh draft. Drafts remain unreviewed and
+unpublished.
+
+## Chapter Nine Subcore 9-E pass (2026-12-25)
+
+Source: `subcore_09.050_new_material_authority_system_reopening.md`,
+SHA-256 `752adfdc5c59d5019faa8cae5bc001a823ae8dfdfd65b9c96366a39ccf5dfa8e`.
+The historical Chapter Ten source is 20,408–20,553 words. Twelve locales pin
+revision `247e2180509e5e029c1106878cf225067339e010` (English SHA-256
+`a163a782114e584d09e295db66fe8b1b10a005b0f00116c8360396a0535ff221`).
+Seven record working-tree SHA `08e166f5f098d01317c1f57ae3501abde31dd10f3c9b43b54d1a2aea1da4200f`,
+matching revision `070bb1f106e0c03de7ccfebcb46092e881eedb2a` with the
+earlier revision as baseline. A line comparison finds 150 of 426 current
+lines matching the older baseline, including markup and moved passages.
+New organization, wording and citations need alignment and repair. Selectively
+reuse aligned historical passages and draft changed text. This is estimated
+to take less work than wholly fresh drafting. Drafts remain unreviewed and
+unpublished.
 
 ## Required evaluation for each source
 

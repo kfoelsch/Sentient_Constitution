@@ -1,0 +1,42 @@
+<!-- locale: ko -->
+<!-- source-file-sha256: 3a256a1039d7152d7e9a5b13341424b4338407bf67b32913c839dfc6b5ac737f -->
+<!-- canonical-section-sha256: 6df02bcad80327f0718113ff4892bcc648dd6e8de9df7e3cbcb06323402aa177 -->
+<!-- source-title: 3. Forum Process -->
+<!-- source-anchor: #3-forum-process -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="3-forum-process"></a>
+
+### 3. 심의 절차
+
+<details>
+<summary><strong><span style="color: #2563eb;">참조 경로</span></strong></summary>
+
+- 상위 참조:
+  - **절차와 좌석:**
+    - [Subcore 8-D §3 Forum Process](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#3-forum-process) (S8-D §3);
+    - [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3), [§6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution), [§7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting), and [§10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes);
+  - **심의기구 규칙:**
+    - [Chapter Seventeen §3.3 Institutional Forums](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (17.000 §3.3);
+    - [Chapter Sixteen §6 Transfer, consolidation, and anti-self-judging](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (21.000 §6) (*심의기구 간 자기판단 방지 규칙*);
+  - **행위 기록:**
+    - [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record).
+- 하위 참조:
+  - [§4](#4-certification-outcomes);
+  - [Subcore 9-F §3](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record);
+  - [Subcore 9-F §4](subcore_09.060_institutional_alignment_certification_records_recertification.md#4-recertification-and-reopening);
+  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000).
+- 함께 읽기:
+  - [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map);
+  - **CF-16.415** (*경로 지정, 이송, 결정 요청 및 대표자 처리*);
+  - **CF-16.425** (*무결성 보호, 포획 방지 운영 및 자기판단 방지 지원*);
+  - [Subcore 6-A §8 No Self-Investigation](subcore_06.010_constitutional_lanes.md#8-no-self-investigation).
+
+</details>
+
+<br>
+
+*쉽게 말해 같은 독립 심의기구가 같은 순서로 기관을 심사하며 기관은 자신의 심사자를 선택하지 않는다.*
+
+이 절은 기관의 **제III단계, 심사**다.
+
