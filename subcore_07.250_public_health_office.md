@@ -49,7 +49,7 @@ Subcore 7-Y is the constitutional owner of **population health monitoring and ea
 - **Its services:**
   - buys, stores, and distributes vaccines and other medical countermeasures (§6 *Vaccines and Countermeasures*);
   - keeps essential medicines affordable and in supply (§7 *Affordable Medicines*); and
-  - puts preventive care first, removes barriers to it, runs community health programs, and gives mental health equal footing (§8 *Preventive Care and Mental Health*);
+  - puts preventive care first, removes barriers to it, runs community health programs, gives mental health equal footing, and teaches everyone about it (§8 *Preventive Care and Mental Health*);
 - **Its bounds:**
   - works within firm limits on its power (§10 *Limits on Its Power*);
   - works with other bodies as an equal (§11 *Working with Other Bodies*); and
@@ -226,7 +226,7 @@ The office handles health data about sentients on these terms:
 
 *In plain terms: the office decides ahead of time, in public, what counts as a health emergency and what happens when one starts. When the numbers cross the line, the emergency starts, and when they fall far enough, it ends. No one gets to look away, and no one gets to drag it out.*
 
-A threshold is a published level of danger that starts or ends a public health emergency. The office publishes what happens at each threshold, sets the thresholds, certifies when one is crossed, and advises throughout, under the five subsections below.
+A threshold is a published level of danger that starts or ends a public health emergency. The office publishes what happens at each threshold, sets the thresholds, certifies when one is crossed, and advises throughout, under the six subsections below.
 
 <a id="51-the-preventive-measures-schedule"></a>
 #### 5.1 The Preventive Measures Schedule
@@ -273,8 +273,18 @@ Waiting for certainty costs lives, so these threats cross a threshold early:
   - **Heat, smoke, radiation, and other exposures:** it crosses when a reading or a forecast reaches the level that evidence links to serious harm, so that help arrives before the peak; and
 - **Harm that builds slowly:** chronic disease, overdoses, and similar harm are answered by early warning (§4.2 *Early Warning*) and prevention (§8 *Preventive Care and Mental Health*), not by an emergency. A sudden jump, such as overdoses from a poisoned drug supply, crosses a threshold like any other cluster.
 
-<a id="55-advice-during-an-emergency"></a>
-#### 5.5 Advice During an Emergency
+<a id="55-unlocking-reserve-funding"></a>
+#### 5.5 Unlocking Reserve Funding
+
+Certifying a crossing also releases the money to respond, so that no measure waits for a budget vote:
+
+- **Unlocked at once:** an automatic health emergency unlocks the tier's emergency response reserve under [Chapter Eighteen §8.6 Unlocking Reserve Funding](core_18.000_assemblies.md#86-unlocking-reserve-funding). It pays for the scheduled measures, the support that comes with them, medical supplies, and free testing and treatment;
+- **Costed in advance:** the preventive measures schedule publishes what each measure and its support would cost, so that the reserve can be sized to pay for them;
+- **The office's own work:** where the emergency pushes the office past its capacity threshold, its own reserve pays for its surge under [Chapter Seven §5.3 Paying for a Surge](core_07.000_independent_bodies.md#53-paying-for-a-surge); and
+- **Cost never delays a finding:** the office never delays or withholds a certification because of what the response will cost.
+
+<a id="56-advice-during-an-emergency"></a>
+#### 5.6 Advice During an Emergency
 
 While an emergency lasts, the office tells the assembly and the public what would help and what no longer does:
 
@@ -323,7 +333,11 @@ The office gives out countermeasures on these terms:
 
 The office watches safety and respects choice on these terms:
 
-- **Safety watch:** it watches for adverse effects with the Public Safety Office, publishes what it finds, and stops or changes distribution as soon as a real safety signal appears;
+- **Safety watch:** it watches for adverse effects with the Public Safety Office, publishes what it finds, and answers in step with the evidence:
+  - **What counts as a safety signal:** harm that appears more often, or more severely, among sentients who received the countermeasure than among similar sentients who did not, found by a published method. A single report or a rumor starts an investigation, not a halt;
+  - **The narrowest change that protects:** it warns, changes the dose, sets aside a batch, or offers another product to the group at risk before it stops distribution for everyone;
+  - **Weighed against going without:** it stops distribution to a group only where the evidence shows that the likely harm to that group outweighs the protection, counting the illness and deaths that stopping would cause; and
+  - **Short pause for grave harm:** where grave and unexpected harm is credibly reported, it may pause the batch or product while it checks. The pause ends at the Tier A outer bound unless the evidence supports keeping it, and the office publishes its reasons either way;
 - **Honest information:** it publishes what each countermeasure does, how well it works, its known risks, and what is not yet known, as [Article III-F](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) requires;
 - **Free choice and its limits:** taking a countermeasure is the sentient's own choice, except where a requirement that protects others, such as a vaccination requirement to prevent a measles outbreak, meets the conditions of [Article VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*, *Public-health requirements*), or where [Article VII-C](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*) allows care without consent. The office never imposes a requirement by its own act; and
 - **Harm cared for:** a sentient harmed by a countermeasure the office supplied gets care and compensation without having to prove fault, once a licensed medical professional documents the harm and its likely link to the countermeasure.
@@ -341,9 +355,9 @@ The office watches safety and respects choice on these terms:
 
 <br>
 
-*In plain terms: the office keeps a list of medicines every sentient must be able to get, sets fair prices for them by a published method, and steps in when supply runs short.*
+*In plain terms: the office keeps a list of medicines every sentient must be able to get, sets fair prices for them by a published method, and steps in when supply runs short. In an emergency, makers can be told to produce what is needed, at a fair price.*
 
-The office keeps medicines affordable under the three subsections below.
+The office keeps medicines affordable, and in supply, under the four subsections below.
 
 <a id="71-the-essential-medicines-list"></a>
 #### 7.1 The Essential Medicines List
@@ -374,6 +388,16 @@ When a listed medicine runs short or is priced out of reach, the office acts on 
 - **Public supply of last resort:** where no maker will supply at the published price, the office may contract for supply or for public manufacture through the Public Contracting Office; and
 - **No hoarding:** it allocates scarce stock by the same published rule of §6.2 (*Allocation and Distribution*).
 
+<a id="74-emergency-production"></a>
+#### 7.4 Emergency Production
+
+Where the steps in §7.3 (*Shortages and Supply of Last Resort*) will not end a dangerous shortage in time, production can be ordered:
+
+- **Certified need:** the office certifies the shortage of a medicine, a countermeasure, or a medical supply, and publishes how much is needed, by when, and who could make it safely;
+- **Ordered by the executive:** in a declared or automatic emergency, the executive may then issue production orders under [Chapter Eighteen §8.5 Emergency Production Orders](core_18.000_assemblies.md#85-emergency-production-orders). The office itself orders no one;
+- **Safe and fairly shared:** the goods meet the ordinary safety rules, and the office allocates them by the rule of §6.2 (*Allocation and Distribution*); and
+- **Ready before it is needed:** the office publishes which makers could turn to which goods, and keeps standby agreements with them under §6.1 (*Buying and Stockpiles*), so that an order is rarely needed.
+
 <a id="8-preventive-care-and-mental-health"></a>
 ### 8. Preventive Care and Mental Health
 
@@ -387,9 +411,9 @@ When a listed medicine runs short or is priced out of reach, the office acts on 
 
 <br>
 
-*In plain terms: keeping sentients well costs less, and spares more suffering, than treating them once they are sick. So the office puts prevention first, makes preventive care free and easy to reach, and funds programs in communities that help sentients stay healthy. Mental health counts as health: it gets the same footing as physical health, and a sentient in crisis is met by trained health responders.*
+*In plain terms: keeping sentients well costs less, and spares more suffering, than treating them once they are sick. So the office puts prevention first, makes preventive care free and easy to reach, and funds programs in communities that help sentients stay healthy. Mental health counts as health: it gets the same footing as physical health, and a sentient in crisis is met by trained health responders. Everyone gets the chance to learn the signs of common mental-health conditions, and how to tell a healthy relationship or place from a harmful one.*
 
-The office puts prevention first, and treats mental health as part of health, under the four subsections below.
+The office puts prevention first, and treats mental health as part of health, under the five subsections below.
 
 <a id="81-prevention-first"></a>
 #### 8.1 Prevention First
@@ -440,6 +464,29 @@ The office treats mental health as part of health on these terms:
   - **Suicide prevention:** it keeps a published suicide prevention plan, built on evidence, that covers follow-up care after a crisis, safer access to the means of self-harm, and responsible public reporting; and
   - **Peer support:** it funds peer-support programs led by sentients with lived experience of mental illness, delivered through providers and community associations under §8.3 (*Community Programs*).
 
+<a id="85-mental-health-education"></a>
+#### 8.5 Mental Health Education
+
+Knowing one's own mind, and what helps or harms it, is a foundation for every life and every society. The office makes sure that every sentient can learn what follows, as part of [Article IV-B](core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*):
+
+- **The mind and the body:**
+  - **Common conditions:** the signs of traumatic stress, anxiety, depression, addiction, and other common disorders, how they differ from ordinary distress, and that help works;
+  - **How minds shield themselves:** how denial, avoidance, and numbing protect against pain, and how they can keep a sentient from seeing harm or seeking help;
+  - **Conditioning:** how repeated reward, punishment, fear, or pain teaches the mind and the body to react before thinking, and how that shapes daily life. A sentient shamed for its mistakes may come to dread learning or freeze at a hard problem, while one whose effort was met with patience may come to enjoy both. What was learned this way can be relearned; and
+  - **After assault and sexual assault:** the common effects on mind and body, such as freezing during the assault, broken memories, shame, numbness, fear, pain, trouble with trust or closeness, and telling no one for a long time. These are ordinary reactions, not proof that nothing happened, and the fault is never with the sentient who was harmed.
+- **Relationships and places:**
+  - **Relationships:** what marks a healthy one, such as respect, honesty, consent, and room to disagree, and what marks an unhealthy one, such as control, isolation, manipulation, fear, and violence;
+  - **Environments:** how homes, places of learning, workplaces, communities, and online spaces help or harm the mind, such as safety, rest, and fair treatment on one side, and constant threat, humiliation, or exhaustion on the other; and
+  - **What to do:** how to care for oneself, support someone else, including after an assault, reach care and help, and leave a harmful relationship or place safely, including through [Subcore 19-C §4 Emergency Protection, Separation Locks, and Safe Exit](subcore_19.030_domestic_violence_and_coercive_control.md#4-emergency-protection-separation-locks-and-safe-exit).
+- **How it reaches everyone:**
+  - **One open framework:** the office and the Public Education Office publish it together under [Subcore 7-V §4.1 Open Frameworks](subcore_07.220_public_education_office.md#41-open-frameworks), with stages for every age and for every kind of sentient;
+  - **All through life:** the office funds free teaching through places of learning, providers, workplaces, and community programs, with more at times of strain, such as becoming a parent, losing someone, or living through a disaster; and
+  - **Measured:** it publishes how many sentients were offered the teaching, what they learned, and whether more of them found help early, and it changes what does not work.
+- **How it stays safe:**
+  - **Learning, not diagnosis:** no one is diagnosed, labeled, or ranked through it, and no one is pressed to share their own story. What a learner does share stays private, except where someone is in immediate danger;
+  - **Never a weapon:** no one may use it to dismiss a disagreement, belief, or complaint as denial or illness; and
+  - **Taught with care:** those who teach it are trained to do so without causing new distress, fit it to the age of the learner, give notice before hard subjects such as assault, and know where to send a learner who needs help.
+
 <a id="9-public-guidance"></a>
 ### 9. Public Guidance
 
@@ -447,7 +494,7 @@ The office treats mental health as part of health on these terms:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) (2.000 §5.1).
-- Read with: [§5.5 Advice During an Emergency](#55-advice-during-an-emergency).
+- Read with: [§5.6 Advice During an Emergency](#56-advice-during-an-emergency).
 
 </details>
 
@@ -478,7 +525,7 @@ The office gives everyday health guidance on these terms:
 
 The office's power is limited as follows:
 
-- **No restrictions:** it orders no isolation, quarantine, closure, travel limit, or other restriction on any sentient or place;
+- **No restrictions:** it orders no isolation, quarantine, closure, travel limit, or other restriction on any sentient or place, and orders no maker to produce anything (§7.4 *Emergency Production*);
 - **No compelled treatment:** it compels no sentient to take any vaccine, test, or treatment;
 - **No sanctions:** it fines, licenses, and punishes no one, and refers suspected wrongdoing to the forums and the bodies that can act; and
 - **No market power for itself:** it sells nothing for profit, and it may manufacture only as a supplier of last resort under §7.3 (*Shortages and Supply of Last Resort*).
@@ -511,7 +558,7 @@ The office draws on these bodies:
 It supplies and shares with these:
 
 - **Risk:** [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) takes its warnings into the Public Risk Register.
-- **Learning:** [Subcore 7-V Public Education Office](subcore_07.220_public_education_office.md#subcore-7-v-public-education-office) may carry its health guidance into learning frameworks.
+- **Learning:** [Subcore 7-V Public Education Office](subcore_07.220_public_education_office.md#subcore-7-v-public-education-office) may carry its health guidance into learning frameworks, and builds the mental-health learning framework with it under §8.5 (*Mental Health Education*).
 - **Other adopters:** adopters may share one office under [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies), and offices may pool purchasing and share warnings.
 
 <a id="12-records-audit-and-challenge"></a>

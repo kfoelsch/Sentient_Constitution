@@ -13,7 +13,7 @@
 
 <br>
 
-Subcore 7-U is the constitutional owner of the **custody of every Independent Body's reserve**, the **receipt and tracking of reserve contributions**, and the **release of reserve funds by rule**.
+Subcore 7-U is the constitutional owner of the **custody of every Independent Body's reserve** and of each tier's **emergency response reserve**, the **receipt and tracking of reserve contributions**, and the **release of reserve funds by rule**.
 
 ---
 
@@ -44,6 +44,7 @@ Subcore 7-U is the constitutional owner of the **custody of every Independent Bo
 
 - **Its work:**
   - holds each body's reserves in its own account within one pool (§4 *Holding the Reserves*);
+  - holds each tier's emergency response reserve under [Chapter Eighteen §8.6 Unlocking Reserve Funding](core_18.000_assemblies.md#86-unlocking-reserve-funding), on the same terms as a body's reserve, with the tier in the place of the body;
   - receives and tracks each scheduled contribution (§5 *Receiving Contributions*); and
   - releases reserve funds to a body by rule (§6 *Releasing Funds*);
 - **Its bounds:**
@@ -209,7 +210,8 @@ The office releases reserve funds on these terms:
 - **What it checks:** on a body's request, the office checks only that:
   - the draw is of a kind that Chapter Seven §4 (*Protected Funding*) allows, shown by a published shortfall or a late budget, or by the body's published surge figures for a draw that leaves the reserve at or above its minimum; and
   - the account holds enough.
-- **How fast:** it pays by the payment date the body names, and never later than the Tier A outer bound of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). A surge draw is paid on the body's published figures and is not held back while the Public Audit Office verifies them.
+- **Emergency response reserves:** on a tier's request, the office checks only that a declaration is in force, that the draw is of a kind [Chapter Eighteen §8.6 Unlocking Reserve Funding](core_18.000_assemblies.md#86-unlocking-reserve-funding) allows, and that the account holds enough. It pays on the day it is asked, and does not hold the payment back while the Public Audit Office verifies it.
+- **How fast:** for every other draw, it pays by the payment date the body names, and never later than the Tier A outer bound of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). A surge draw is paid on the body's published figures and is not held back while the Public Audit Office verifies them.
 - **No conditions:** it may not refuse, delay, reduce, or attach any condition to a release that meets these terms, and may not ask about or weigh the body's decisions or work.
 - **Wrongful draws:** where verified figures later show that a draw was not of an allowed kind, the office publishes the finding and the body restores the amount on a published schedule. Misstated figures are dealt with under *Challenge and anti-manipulation* in [Chapter Seven §5.2 Starting and Ending a Surge](core_07.000_independent_bodies.md#52-starting-and-ending-a-surge).
 - **When a body ends:** where a body is dissolved or merged, its accounts pass to the body that takes over its duties, or, where none does, return to whoever paid them, by a rule published in advance.

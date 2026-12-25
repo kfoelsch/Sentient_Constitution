@@ -197,7 +197,10 @@ The office pays revenue into the governing authority's accounts under the enacte
 
 1. **Survival:** payments that keep sentients at the [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) floor.
 2. **Protected floors:** the protected funding floors of Independent Bodies, and the scheduled contributions and refills of their reserves, under [Chapter Seven §4 Protected Funding](core_07.000_independent_bodies.md#4-protected-funding), and the funding of forums.
-3. **Emergency capacity:** the surge funding that [Chapter Seven §5 Emergency Capacity and Surge](core_07.000_independent_bodies.md#5-emergency-capacity-and-surge) calls for once a body's reserve is at its minimum, and the reserves of [Chapter Seventeen §7 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), including the funding a spent reserve calls for (*Reserve spent*).
+3. **Emergency capacity:** these three commitments:
+   - the surge funding that [Chapter Seven §5 Emergency Capacity and Surge](core_07.000_independent_bodies.md#5-emergency-capacity-and-surge) calls for once a body's reserve is at its minimum;
+   - the reserves of [Chapter Seventeen §7 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), including the funding a spent reserve calls for (*Reserve spent*); and
+   - the scheduled contributions to and refills of each tier's emergency response reserve under [Chapter Eighteen §8.6 Unlocking Reserve Funding](core_18.000_assemblies.md#86-unlocking-reserve-funding).
 4. **Debt service:** interest and repayment due on public debt.
 5. **Everything else,** reduced in equal proportion unless the assembly enacts another order.
 
@@ -327,6 +330,7 @@ The fiscal brake of §7 (*The Debt Ceiling and the Fiscal Brake*) pauses, and no
 
 During a pause:
 
+- **Reserve before borrowing:** in a declared emergency, the costs of the response are paid first from the emergency response reserve under [Chapter Eighteen §8.6 Unlocking Reserve Funding](core_18.000_assemblies.md#86-unlocking-reserve-funding), and borrowing covers what is left.
 - **Borrowing published:** the office publishes the debt taken on during the pause and its purpose.
 - **Path back:** at the first certification after the pause ends, if debt is still above the ceiling, the steps switch on under §7.5 (*Switching On and Off*), unless the assembly has already enacted measures that replace them.
 - **Floors still first:** the order of §6 (*Protected Commitments Paid First*) still applies.

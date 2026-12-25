@@ -1404,6 +1404,7 @@ This Article sets out the right to capability-building education:
   - problem-solving capacity;
   - risk minimization, which means recognizing foreseeable harm to oneself and others, weighing it, preventing and containing it, and taking responsibility for risks placed on others;
   - reading variation over time, which means telling the ordinary ups and downs of a process from a real change in it, as statistical process control does, so that a sentient can improve their own work and judge the measures used about them;
+  - mental-health and relationship literacy, which means recognizing the signs of common mental-health conditions in oneself and others, telling healthy relationships and environments from harmful ones, and knowing how to find help;
   - epistemic discernment;
   - cooperative reasoning; and
   - system literacy.

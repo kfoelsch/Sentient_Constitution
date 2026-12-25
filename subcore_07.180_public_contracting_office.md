@@ -142,6 +142,7 @@ The office runs one open public bidding platform serving all public institutions
   - **Routine small purchases:** below a published materiality threshold, buying bodies purchase directly off open standard catalogs and price benchmarks, with automatic public logging and random audit;
   - **Material contracts:** above the threshold, contracts run through full open bidding under this section; and
   - **Declared emergencies:** for emergencies under [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies), the office maintains **pre-competed emergency standby contracts** (competed in calm times and activated rapidly in a crisis), with every emergency award entered in the Act Record and audited afterward by the Public Audit Office ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)).
+    Standby contracts include reserve production capacity for goods an emergency may call for, so that an order under [Chapter Eighteen §8.5 Emergency Production Orders](core_18.000_assemblies.md#85-emergency-production-orders) is rarely needed.
 - **Vendor-concentration caps:** the office monitors market share across public contracts and enforces per-contractor concentration limits consistent with [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) so no single supplier captures essential public supply.
 
 <a id="5-past-performance-ledger-and-new-entrant-fairness"></a>

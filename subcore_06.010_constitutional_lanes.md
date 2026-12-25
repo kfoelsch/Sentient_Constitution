@@ -344,6 +344,7 @@ If the regular governance bodies are partly compromised or unavailable, a tempor
 
 - **Scope and separation:**
   - **Bounded authority:** its authority covers only containment, continuity, and restoration decisions needed to keep constitutional floors, and any restriction it imposes must meet [Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*);
+  - **Emergency funds:** it may draw on the affected tier's emergency response reserve under [Chapter Eighteen §8.6 Unlocking Reserve Funding](core_18.000_assemblies.md#86-unlocking-reserve-funding), only for containment, continuity, and restoration, and before confirmation only for what cannot wait. Its quorum approves each draw, and each is published as it is made;
   - **No permanent redesign:** it has no power to redesign the Constitution or any institution permanently;
   - **Seats stay separate:** seat ownership and class-scaled separation stay in force under [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action), including the ban on merging the four seats for Class A, verifying its own continuation, holding a conflicted record, or hearing a challenge to its own act; and
 - **Review and challenge:**

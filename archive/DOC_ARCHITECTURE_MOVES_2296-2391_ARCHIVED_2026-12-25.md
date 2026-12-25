@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2389
+# Archived doc_architecture move history: moves 2296–2391
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -223,3 +223,7 @@ No rule changed.
 - **Links:** every link follows.
 
 No rule changed.
+
+**Two thousand three hundred and ninetieth move (Link project/MANIFESTO_DRAFT.md in README.md, custodian, asked in session, 2026-12-24, wording only).** Linked [project/MANIFESTO_DRAFT.md](../project/MANIFESTO_DRAFT.md) (*A Manifesto for Accountable Systems*) in [README.md](../README.md) under *Quick Find* and *Get Involved*. No rule changed.
+
+**Two thousand three hundred and ninety-first move (Split the answer deadline bullet in Subcore 8-A §9.2, custodian, asked in session, 2026-12-24, wording only).** In [Subcore 8-A §9.2 The Operating Party Answers First](../subcore_08.010_system_classification.md#92-the-operating-party-answers-first), the bullet on when the answer is due now has sub-bullets for how long the window is and for the Tier C case. No rule changed.

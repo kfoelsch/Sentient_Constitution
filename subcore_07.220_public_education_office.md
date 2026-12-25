@@ -147,7 +147,7 @@ The office publishes guidance under the three subsections below.
 
 The office publishes learning frameworks that every guide and test builds on:
 
-- **What they cover:** what a learner should be able to do, stage by stage, for the core capabilities of [Article IV-B](core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*) and for any other field the office's published plan takes up;
+- **What they cover:** what a learner should be able to do, stage by stage, for the core capabilities of [Article IV-B](core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*) and for any other field the office's published plan takes up. One framework, built with the Public Health Office, covers mental health, relationships, and environments under [Subcore 7-Y §8.5 Mental Health Education](subcore_07.250_public_health_office.md#85-mental-health-education);
 - **Evidence and confidence:** each framework and method it recommends states its evidence and how sure the office is, using the ratings of the Public Research Evaluation Office where they exist;
 - **Open to all:** every framework, guide, and practice material is free and open for anyone to use, adapt, translate, and share; and
 - **Revised in public:** a draft change is published for comment before it takes effect, with a reasoned answer to the comments.
@@ -278,6 +278,7 @@ The office's power is limited as follows:
 The office works with other bodies as follows:
 
 - **Evidence on methods:** [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) rates the evidence for the teaching and testing methods the office relies on.
+- **Mental health:** [Subcore 7-Y Public Health Office](subcore_07.250_public_health_office.md#subcore-7-y-public-health-office) supplies the health evidence for the mental-health framework and funds its teaching.
 - **Accessibility:** [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office) sets the accessibility standards its materials and tests meet.
 - **Statistics:** [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) publishes learning-outcome statistics from the office's combined results.
 - **The long term:** [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) may publish its education on the long term through the office's open library, and the office takes account of the skills the Long-Term Outlook says will be needed.
