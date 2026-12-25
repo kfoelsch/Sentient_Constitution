@@ -5,15 +5,15 @@ Non-binding reader-facing documents tracked under the **Support** layer of the c
 
 ## Summary
 
-- **Signed off:** 0/66 files (0.0%), 0/10,243 lines (0.0%)
-- **Pending review:** 66/66 files (100.0%), 10,243/10,243 lines (100.0%)
+- **Signed off:** 0/67 files (0.0%), 0/10,554 lines (0.0%)
+- **Pending review:** 67/67 files (100.0%), 10,554/10,554 lines (100.0%)
 
 | Category | Signed Files | Total Files | Total Lines |
 | :--- | ---: | ---: | ---: |
-| Front Doors | 0 | 5 | 759 |
-| Guides and Overviews | 0 | 4 | 1,841 |
-| Adoption Kits | 0 | 9 | 2,653 |
-| Easy-Entry Guides | 0 | 27 | 2,300 |
+| Front Doors | 0 | 5 | 767 |
+| Guides and Overviews | 0 | 4 | 1,842 |
+| Adoption Kits | 0 | 10 | 2,931 |
+| Easy-Entry Guides | 0 | 27 | 2,324 |
 | Implementation Guides and References | 0 | 17 | 2,314 |
 | AI Corpus Guides | 0 | 4 | 376 |
 
@@ -21,7 +21,7 @@ Non-binding reader-facing documents tracked under the **Support** layer of the c
 
 | Status | Document | Title | Lines |
 | :---: | :--- | :--- | ---: |
-| Pending | [README.md](../../README.md) | Sentient Constitution | 300 |
+| Pending | [README.md](../../README.md) | Sentient Constitution | 308 |
 | Pending | [START_HERE.md](../../START_HERE.md) | Using or Adopting the Sentient Constitution — Start Here | 119 |
 | Pending | [CONTRIBUTING.md](../../CONTRIBUTING.md) | Contributing to the Sentient Constitution | 228 |
 | Pending | [docs/index.md](../../docs/index.md) | Sentient Constitution | 47 |
@@ -31,24 +31,25 @@ Non-binding reader-facing documents tracked under the **Support** layer of the c
 
 | Status | Document | Title | Lines |
 | :---: | :--- | :--- | ---: |
-| Pending | [guides/CONCEPTUAL_OVERVIEW.md](../../guides/CONCEPTUAL_OVERVIEW.md) | How the Sentient Constitution Holds Together | 1,307 |
+| Pending | [guides/CONCEPTUAL_OVERVIEW.md](../../guides/CONCEPTUAL_OVERVIEW.md) | How the Sentient Constitution Holds Together | 1,308 |
 | Pending | [guides/PROCESSES_AND_INSTITUTIONS.md](../../guides/PROCESSES_AND_INSTITUTIONS.md) | Constitutional Processes and Institutions | 388 |
 | Pending | [guides/README.md](../../guides/README.md) | Reader Guides | 9 |
 | Pending | [guides/RECORD_OVERVIEW.md](../../guides/RECORD_OVERVIEW.md) | How Constitutional Records Hold Action Accountable | 137 |
 
-## Adoption Kits (9)
+## Adoption Kits (10)
 
 | Status | Document | Title | Lines |
 | :---: | :--- | :--- | ---: |
-| Pending | [implementation/adoption/ANNOUNCEMENT.md](../../implementation/adoption/ANNOUNCEMENT.md) | Public discovery and announcement (not adoption) | 298 |
+| Pending | [implementation/adoption/ANNOUNCEMENT.md](../../implementation/adoption/ANNOUNCEMENT.md) | Public discovery and announcement (not adoption) | 310 |
 | Pending | [implementation/adoption/COOPERATION_SCALING_KIT.md](../../implementation/adoption/COOPERATION_SCALING_KIT.md) | Cooperation scaling kit | 267 |
 | Pending | [implementation/adoption/FIRST_ADOPTER_KIT.md](../../implementation/adoption/FIRST_ADOPTER_KIT.md) | First-adopter and two-party cooperation kit | 301 |
 | Pending | [implementation/adoption/FIT_SITUATIONS.md](../../implementation/adoption/FIT_SITUATIONS.md) | Practical fit situations (not a founding kit) | 257 |
 | Pending | [implementation/adoption/FORUM_FOUNDATION_KIT.md](../../implementation/adoption/FORUM_FOUNDATION_KIT.md) | Constitutional forum foundation kit | 496 |
 | Pending | [implementation/adoption/INSTITUTION_FOUNDATION_KIT.md](../../implementation/adoption/INSTITUTION_FOUNDATION_KIT.md) | Constitutional institution foundation kit | 369 |
-| Pending | [implementation/adoption/MINIMUM_VIABLE_ADOPTER.md](../../implementation/adoption/MINIMUM_VIABLE_ADOPTER.md) | Minimum-viable adopter profile (size, class, bodies, cost) | 437 |
-| Pending | [implementation/adoption/README.md](../../implementation/adoption/README.md) | Adoption process path (not the adoption document) | 38 |
+| Pending | [implementation/adoption/MINIMUM_VIABLE_ADOPTER.md](../../implementation/adoption/MINIMUM_VIABLE_ADOPTER.md) | Minimum-viable adopter profile (size, class, bodies, cost) | 439 |
+| Pending | [implementation/adoption/README.md](../../implementation/adoption/README.md) | Adoption process path (not the adoption document) | 39 |
 | Pending | [implementation/adoption/SELF_APPLICATION_GATEWAY.md](../../implementation/adoption/SELF_APPLICATION_GATEWAY.md) | Stewardship self-application gateway | 190 |
+| Pending | [implementation/adoption/SMALL_GROUP_GUIDE.md](../../implementation/adoption/SMALL_GROUP_GUIDE.md) | Small-group guide: start to finish | 263 |
 
 ## Easy-Entry Guides (27)
 
@@ -68,12 +69,12 @@ Non-binding reader-facing documents tracked under the **Support** layer of the c
 | Pending | [implementation/adoption/easy_entry/E12_informal_livelihood.md](../../implementation/adoption/easy_entry/E12_informal_livelihood.md) | For you — informal work, thin public floors, a system that just arrived | 90 |
 | Pending | [implementation/adoption/easy_entry/E13_displacement_refuge.md](../../implementation/adoption/easy_entry/E13_displacement_refuge.md) | For you — displaced, seeking movement, or at risk of having no country or body that still counts you | 93 |
 | Pending | [implementation/adoption/easy_entry/E14_mental_health.md](../../implementation/adoption/easy_entry/E14_mental_health.md) | For you — a mental-health diagnosis, or when care is used to take over your say | 87 |
-| Pending | [implementation/adoption/easy_entry/E15_cannot_find_the_door.md](../../implementation/adoption/easy_entry/E15_cannot_find_the_door.md) | For you — harmed, and you cannot find the door | 76 |
+| Pending | [implementation/adoption/easy_entry/E15_cannot_find_the_door.md](../../implementation/adoption/easy_entry/E15_cannot_find_the_door.md) | I need to challenge a decision. Where do I start? | 98 |
 | Pending | [implementation/adoption/easy_entry/E16_worker_not_owner.md](../../implementation/adoption/easy_entry/E16_worker_not_owner.md) | For you — you work there, and you do not own the shop | 85 |
 | Pending | [implementation/adoption/easy_entry/E17_student.md](../../implementation/adoption/easy_entry/E17_student.md) | For you — a student whose school, training, or credential is being used as a lever | 85 |
 | Pending | [implementation/adoption/easy_entry/E18_caregiver_of_adult.md](../../implementation/adoption/easy_entry/E18_caregiver_of_adult.md) | For you — unpaid care for an adult, without becoming their owner | 87 |
 | Pending | [implementation/adoption/easy_entry/E19_label_reliance.md](../../implementation/adoption/easy_entry/E19_label_reliance.md) | For you — you rely on a label for what you eat, take, or give to someone | 88 |
-| Pending | [implementation/adoption/easy_entry/E20_at_risk_of_violence_and_survivors.md](../../implementation/adoption/easy_entry/E20_at_risk_of_violence_and_survivors.md) | For you — at risk of violence, coercive control, or surviving abuse | 56 |
+| Pending | [implementation/adoption/easy_entry/E20_at_risk_of_violence_and_survivors.md](../../implementation/adoption/easy_entry/E20_at_risk_of_violence_and_survivors.md) | For you — at risk of violence, coercive control, or surviving abuse | 58 |
 | Pending | [implementation/adoption/easy_entry/G01_challenge_review_redress.md](../../implementation/adoption/easy_entry/G01_challenge_review_redress.md) | Challenge, review, and being made whole | 61 |
 | Pending | [implementation/adoption/easy_entry/G02_independent_review.md](../../implementation/adoption/easy_entry/G02_independent_review.md) | Someone is deciding about you | 60 |
 | Pending | [implementation/adoption/easy_entry/G03_certification.md](../../implementation/adoption/easy_entry/G03_certification.md) | A high-impact system others depend on | 61 |
@@ -90,8 +91,8 @@ Non-binding reader-facing documents tracked under the **Support** layer of the c
 | Pending | [implementation/AUTOMATED_REFERENCE_CHECKING.md](../../implementation/AUTOMATED_REFERENCE_CHECKING.md) | Automated Reference Checking | 160 |
 | Pending | [implementation/BEST_PRACTICES_CHECK_STANDARD_2026-04-12.md](../../implementation/BEST_PRACTICES_CHECK_STANDARD_2026-04-12.md) | Standard best-practices check for constitutional gap and performance analysis | 278 |
 | Pending | [implementation/CH06_NINE_SLOT_STANDING_SCALE.md](../../implementation/CH06_NINE_SLOT_STANDING_SCALE.md) | Subcore 10-D — nine-slot standing score scale (adopted implementation) | 128 |
-| Pending | [implementation/CH6-9_APPLICATION_VIGNETTES.md](../../implementation/CH6-9_APPLICATION_VIGNETTES.md) | Chapters Fourteen–Twenty-One application vignettes (relocated) | 13 |
-| Pending | [implementation/CHAPTER_06_SPEC.md](../../implementation/CHAPTER_06_SPEC.md) | Chapter Fourteen — specification (retired) | 15 |
+| Pending | [implementation/CH6-9_APPLICATION_VIGNETTES.md](../../implementation/CH6-9_APPLICATION_VIGNETTES.md) | Application vignettes (relocated to CJS-14.105) | 13 |
+| Pending | [implementation/CHAPTER_06_SPEC.md](../../implementation/CHAPTER_06_SPEC.md) | Chapter Ten — specification (retired) | 15 |
 | Pending | [implementation/CONTINUITY_RESILIENCE_DASHBOARD.md](../../implementation/CONTINUITY_RESILIENCE_DASHBOARD.md) | Continuity and resilience evidence dashboard (living stub) | 30 |
 | Pending | [implementation/EDITION_ASSURANCE_PACKET_TEMPLATE_2026-04-23.md](../../implementation/EDITION_ASSURANCE_PACKET_TEMPLATE_2026-04-23.md) | Edition assurance and change-control packet (template) | 49 |
 | Pending | [implementation/FAQ.md](../../implementation/FAQ.md) | Everyday questions | 122 |
