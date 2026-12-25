@@ -47,16 +47,20 @@ Subcore 7-V is the constitutional owner of **public learning guidance**, **publi
   - designs and gives competency tests open to every learner, by any path (§5 *Competency Testing*); and
   - keeps each learner's record of competencies shown, under the learner's control (§6 *The Learner's Record*);
 - **Its bounds:**
-  - works within firm limits on its power (§7 *Limits on Its Power*);
-  - works with other bodies as an equal (§8 *Working with Other Bodies*); and
-  - keeps a public trail and can be audited and challenged (§9 *Records, Audit, and Challenge*).
+  - stays within the limits listed below;
+  - works with other bodies as an equal (§7 *Working with Other Bodies*); and
+  - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
-**Out of scope:** The office does not:
+**Out of scope:** The office offers guidance and tests. It does not:
 
 - **Run schools:** run, own, fund, or accredit schools or training programs, or employ their teachers;
-- **Compel:** require any sentient to study, attend, or sit a test, or require any provider to adopt its guidance;
-- **Set gates:** set a competency bar, grant a practice license or practice clearance, or decide who may hold a role; or
-- **Judge:** decide any dispute about a learner, teacher, or provider, which belongs to a forum.
+- **Compel:**
+  - **Learners and providers:** require any sentient to study, attend, or sit a test, or order or sanction any school, teacher, provider, or learner; or
+  - **Guidance:** require anyone to adopt its guidance, which binds no one. An assembly or provider may adopt it, in whole or in part, by its own act;
+- **Set gates:** set a competency bar, grant a practice license or practice clearance, or decide who may hold a role. Where a body accepts the office's test for a competency bar, it must also accept other routes that meet the bar under [Subcore 11-A §4.2 Guarding against Gatekeeping](subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping); or
+- **Judge:**
+  - **Disputes:** decide any dispute about a learner, teacher, or provider, which belongs to a forum; or
+  - **Beliefs:** address a learner's beliefs or loyalties. Its guidance and tests address competencies only.
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
@@ -238,30 +242,8 @@ The office keeps each learner's record on these terms:
 - **Portable:** the record of competencies is in an open format that any employer, school, or body may check without a fee; and
 - **No use against the learner:** a failed attempt is shown only to the learner and is never used to rank, exclude, or penalize it.
 
-<a id="7-limits-on-its-power"></a>
-### 7. Limits on Its Power
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
-- Read with: [Chapter Seven §3.2 Independence from Control](core_07.000_independent_bodies.md#32-independence-from-control) (7.000 §3.2).
-
-</details>
-
-<br>
-
-*In plain terms: the office offers guidance and tests. It cannot make anyone use them, and a test it gives cannot become a gate that only its route opens.*
-
-The office's power is limited as follows:
-
-- **Guidance, not mandate:** its guidance binds no one. An assembly or provider may adopt it, in whole or in part, by its own act;
-- **No monopoly:** where a body accepts the office's test for a competency bar, it must also accept other routes that meet the bar under [Subcore 11-A §4.2 Guarding against Gatekeeping](subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping);
-- **No orders or sanctions:** it orders no school, teacher, provider, or learner to do anything, and imposes no sanction; and
-- **No choice of beliefs:** its guidance and tests address competencies, never a learner's beliefs or loyalties.
-
-<a id="8-working-with-other-bodies"></a>
-### 8. Working with Other Bodies
+<a id="7-working-with-other-bodies"></a>
+### 7. Working with Other Bodies
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -285,8 +267,8 @@ The office works with other bodies as follows:
 - **Training for public roles:** [Subcore 7-M Public Backup Office](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office) may use the office's frameworks and tests in its cross-training where they measure its entry bar.
 - **Other adopters:** adopters may share one Public Education Office under [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies), and offices may recognize one another's tests where they meet the same standard.
 
-<a id="9-records-audit-and-challenge"></a>
-### 9. Records, Audit, and Challenge
+<a id="8-records-audit-and-challenge"></a>
+### 8. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -312,8 +294,8 @@ For this office:
 - **Review of a result:** a learner may ask for its result to be reviewed, free, and gets a reasoned answer within a published time.
 - **Challenge:** a learner, provider, or any sentient affected by the office's acts may challenge them before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), or before a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the challenge is to whether a test measures what it claims.
 
-<a id="10-statistical-process-control"></a>
-### 10. Statistical Process Control
+<a id="9-statistical-process-control"></a>
+### 9. Statistical Process Control
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 

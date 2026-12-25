@@ -47,15 +47,16 @@ Subcore 7-W is the constitutional owner of the **independent review of how every
   - investigates with full access and preserved evidence (§5 *How It Investigates*); and
   - reports findings, refers them, and publishes them (§6 *Findings and Referral*);
 - **Its bounds:**
-  - works within firm limits on its power (§7 *Limits on Its Power*);
-  - works with other bodies as an equal (§8 *Working with Other Bodies*); and
-  - keeps a public trail and can be audited and challenged (§9 *Records, Audit, and Challenge*).
+  - stays within the limits listed below;
+  - works with other bodies as an equal (§7 *Working with Other Bodies*); and
+  - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
-**Out of scope:** The office does not:
+**Out of scope:** The office finds facts. It does not:
 
-- **Decide or punish:** decide whether a violation occurred, impose a sanction, or bring a charge;
-- **Command:** direct, approve, or halt any operation of a covered body; or
-- **Authorize:** approve any covert or intrusive measure, which belongs to a forum under [Subcore 19-F §6 Authorization in Advance](subcore_19.060_exceptional_powers_oversight.md#6-authorization-in-advance).
+- **Decide or punish:** decide whether a violation occurred or any other case, impose a sanction, or bring a charge;
+- **Command:** direct, approve, start, stop, or change any operation of a covered body. It may report an urgent risk to the forum and the commanding authority at once;
+- **Authorize:** approve any covert or intrusive measure, which belongs to a forum under [Subcore 19-F §6 Authorization in Advance](subcore_19.060_exceptional_powers_oversight.md#6-authorization-in-advance); or
+- **Turn witnesses' words against them:** let what a member of a covered body tells the office as a witness be used against that member, except as the forum's rules on evidence allow.
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
@@ -212,29 +213,8 @@ The office reports its findings on these terms:
 - **To the public:** it publishes each finding with privacy protections, withholding only details that [Subcore 19-F §8 Act Records and Expiring Secrecy](subcore_19.060_exceptional_powers_oversight.md#8-act-records-and-expiring-secrecy) allows to be withheld; and
 - **Recurring failures:** it refers recurring failures to the Public Root-Cause Evaluation Office.
 
-<a id="7-limits-on-its-power"></a>
-### 7. Limits on Its Power
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
-- Read with: [Chapter Seven §3.2 Independence from Control](core_07.000_independent_bodies.md#32-independence-from-control) (7.000 §3.2).
-
-</details>
-
-<br>
-
-*In plain terms: the office finds facts. Others decide and act on them.*
-
-The office's power is limited as follows:
-
-- **No decisions:** it decides no case, imposes no sanction, and brings no charge;
-- **No command:** it orders no covered body to start, stop, or change an operation, though it may report an urgent risk to the forum and the commanding authority at once; and
-- **No use of findings against witnesses:** what a member of a covered body tells the office as a witness is not used against that member except as the forum's rules on evidence allow.
-
-<a id="8-working-with-other-bodies"></a>
-### 8. Working with Other Bodies
+<a id="7-working-with-other-bodies"></a>
+### 7. Working with Other Bodies
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -256,8 +236,8 @@ The office works with other bodies as follows:
 - **Lessons:** [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office) leads the analysis of recurring failures the office refers.
 - **Other adopters:** adopters may share one office under [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies), and it meets the same safeguards for each of them.
 
-<a id="9-records-audit-and-challenge"></a>
-### 9. Records, Audit, and Challenge
+<a id="8-records-audit-and-challenge"></a>
+### 8. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -282,8 +262,8 @@ For this office:
 - **Public trail:** the number of reviews, investigations, and complaints by covered body and kind; time to finish each; findings and referrals; and what the forums did with them.
 - **Challenge:** a complainant, a family, a covered body, or any sentient affected by the office's acts may challenge them before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
 
-<a id="10-statistical-process-control"></a>
-### 10. Statistical Process Control
+<a id="9-statistical-process-control"></a>
+### 9. Statistical Process Control
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 

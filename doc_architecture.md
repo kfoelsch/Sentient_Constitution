@@ -1750,8 +1750,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
 
-**Two thousand four hundred and twenty-second move (Vaccination requirements in the Public Health Office, custodian, asked in session, 2026-12-25, correction to match Article VII-A).** The custodian said the guarantee that taking a vaccine stays the sentient's own choice was not correct, because it left out the vaccination requirements this Constitution already allows, and asked for a reference to them. In [Subcore 7-Y §1](subcore_07.250_public_health_office.md#1-purpose-role-and-scope) (*Compel* and the guarantees) and [§6.3](subcore_07.250_public_health_office.md#63-safety-watch-and-free-choice) (*Free choice and its limits*), the text now names the exception for a requirement that protects others under [Article VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Public-health requirements*), with a measles outbreak as the example, and care without consent under Article VII-C. The earlier text cited only Article III-B, which points to those Articles. The conditions in Article VII-A are unchanged, and the office still imposes no requirement itself. No new power or duty.
-
 **Two thousand four hundred and twenty-third move (Draft Chapter Eight system alignment certification, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts of the [Chapter Eight opening and sections](project/translation_drafts/2026-12-25/ch08_system_alignment/README.md) in all 19 locales. The tracker records source and draft hashes, the historical comparison, and coverage. The diagram and link destinations are preserved. Published translations and rules remain unchanged. Committed.
 
 **Two thousand four hundred and twenty-fourth move (Group the Public Health Office guarantees, custodian, asked in session, 2026-12-25, layout only).** The custodian found the list of guarantees in [Subcore 7-Y §1](subcore_07.250_public_health_office.md#1-purpose-role-and-scope) too long and asked for categories with sub-bullets. The seven guarantees now sit under *Care within reach*, *Choice and privacy*, and *Honest advice*, and the two exceptions to free choice are listed separately. No rule changed.
@@ -1905,5 +1903,17 @@ Committed.
 **Two thousand four hundred and seventieth move (Migrate strongest passages from removed MANIFESTO_REVISED.md into project/MANIFESTO_DRAFT.md, custodian, asked in session, 2026-12-25, project draft only).** Folded four selected elements from the removed `project/MANIFESTO_REVISED.md` into [project/MANIFESTO_DRAFT.md](project/MANIFESTO_DRAFT.md): the supervisor/defect *Systems teach* example and plain-English framing of *sentient* in Section 1, the "Monday morning" home-care walkthrough and brief positive *That choice is the point* vignette in Section 4, and a compact *Foundations* constitutional-sources block at the bottom. No rule changed.
 
 **Two thousand four hundred and seventy-first move (Repair Subcore 10-B translation fidelity, custodian, asked in session, 2026-12-25, translation drafts only).** Compared the standing-record drafts against the current English source and replaced passages left in English in the affected locales. Localized matching citation captions where current translated headings were available, corrected two Arabic and Bengali display labels, and refreshed the draft hashes. Published translations and rules remain unchanged. Committed.
+
+**Two thousand four hundred and seventy-second move (Limits merged into scope in nineteen offices, custodian, asked in session, 2026-12-25, layout and wording).** In Subcores 7-F to 7-X, *Limits on Its Power* repeated much of *Out of scope*. As in Subcore 7-Y (move 2465), each office's limits are now stated once, under *Out of scope* in its §1 (*Purpose, Role, and Scope*), and the later sections move up by one.
+
+- **Duties, not limits:** these moved to the sections they govern:
+  - **7-F, 7-G:** *Proportion* and *No reward* sit in §3 (*Independence and Placement*);
+  - **7-H:** *Same for all* and *Proportion* sit in §4 (*Revenue Administration*);
+  - **7-I:** the power to require a filing sits in §4 (*What It Collects*), and *No reward from flags* in §6 (*Reconciliation and Pattern Flags*); and
+  - **7-J:** referral of suspected misconduct sits in §4 (*Evaluating Research Claims*).
+- **Cites:** cites to renumbered sections follow, and two regression scenarios that cited a section removed from 7-E in move 2176 now cite its §3.3.
+- **Sign-off:** Subcores 7-N to 7-R were already signed off and changed here, so they need a renewed sign-off.
+
+No limit was dropped. Committed.
 
 **Next file:** [README.md](README.md)

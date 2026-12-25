@@ -51,15 +51,17 @@ Subcore 7-P is the constitutional owner of the **public asset-condition register
   - runs the steady maintenance floor, the graduated countercyclical throttle, and the ring-fenced reserve (§5 *Countercyclical Spending Throttle and Reserve*); and
   - carries out assembly-approved priorities through open, anti-capture procurement (§6 *Assembly Priorities and Anti-Capture Procurement*);
 - **Its bounds:**
-  - works within firm limits on its power (§7 *Limits on Its Power*);
-  - works with other bodies as an equal (§8 *Working with Other Bodies*); and
-  - keeps a public trail and can be audited and challenged (§9 *Records, Audit, and Challenge*).
+  - stays within the limits listed below;
+  - works with other bodies as an equal (§7 *Working with Other Bodies*); and
+  - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
-**Out of scope:** The office does not:
+**Out of scope:** The office runs the readiness shelf and the countercyclical throttle. It does not:
 
-- **Choose political priorities:** invent or substitute its own capital priorities for the pipeline enacted by assemblies;
-- **Tax or borrow unilaterally:** set tax rates, raise revenue, or borrow outside pre-authorized debt-headroom rules; or
-- **Decide cases or enforce regulations:** adjudicate land-use disputes, exercise eminent domain on its own say-so, or impose sanctions.
+- **Choose political priorities:** invent its own capital priorities, or fund a capital project outside the pipeline enacted by assemblies, except:
+  - urgent safety-critical maintenance under §5.1 (*Steady Baseline Floor*); or
+  - [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies): emergency restoration under a declared critical-infrastructure emergency;
+- **Tax or borrow unilaterally:** set tax rates, raise revenue, or borrow outside pre-authorized countercyclical headroom verified by the Public Tax Office ([Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office)); or
+- **Decide cases or enforce regulations:** decide procurement or land-use disputes, exercise eminent domain on its own say-so, or impose sanctions or penalties. It refers suspected bid-rigging or misconduct to an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
@@ -213,29 +215,8 @@ The office separates democratic priority-setting from execution integrity:
 - **Fair labor floor:** every project funded by the office meets the Fair Compensation and Safe Working Conditions floors of [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*) and [Article III-D](core_04.000_rights_part_a.md#article-iii-d-safe-working-conditions) (*Safe Working Conditions*).
 - **No permanent builder monopoly:** the office funds and contracts public works rather than building a permanent monopoly workforce that crowds out local capacity or cannot scale down during booms.
 
-<a id="7-limits-on-its-power"></a>
-### 7. Limits on Its Power
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
-- Read with: [Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide).
-
-</details>
-
-<br>
-
-*In plain terms: the office runs the readiness shelf and the countercyclical throttle; it never writes laws, overrides assembly priorities, or taxes sentients.*
-
-The office's power is limited as follows:
-
-- **No unapproved projects:** it may not fund a capital project outside an assembly-approved pipeline, except urgent safety-critical maintenance under §5.1 (*Steady Baseline Floor*) or emergency restoration under a declared critical-infrastructure emergency ([Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies)).
-- **No taxing or discretionary borrowing:** it sets no tax and cannot borrow outside pre-authorized countercyclical headroom verified by the Public Tax Office ([Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office)).
-- **No adjudication or sanctions:** it decides no procurement or land-use dispute and imposes no penalties; suspected bid-rigging or misconduct is referred to an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
-
-<a id="8-working-with-other-bodies"></a>
-### 8. Working with Other Bodies
+<a id="7-working-with-other-bodies"></a>
+### 7. Working with Other Bodies
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -258,8 +239,8 @@ The office works with other bodies as follows:
 - **The Public Contracting Office:** material construction and engineering contracts are competed, scored, and tracked through [Subcore 7-R Public Contracting Office](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office).
 - **The Public Standards Office:** shelf project designs are verified against open civil-engineering standards and reference designs maintained by [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office).
 
-<a id="9-records-audit-and-challenge"></a>
-### 9. Records, Audit, and Challenge
+<a id="8-records-audit-and-challenge"></a>
+### 8. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -289,8 +270,8 @@ For this office:
 - **Challenge:** an assembly, a bidder, a community, or any affected sentient may challenge a throttle trigger, a shelf exclusion, a procurement act, or a reserve draw.
 - **Scaling:** a small adopter may also pool its countercyclical reserve with other adopters, keeping each adopter's project pipeline and reserve accounting separate.
 
-<a id="10-statistical-process-control"></a>
-### 10. Statistical Process Control
+<a id="9-statistical-process-control"></a>
+### 9. Statistical Process Control
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -315,7 +296,7 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 
 **Security incidents:** the office also watches these incidents, counting near misses beside incidents:
 
-- **Control systems:** intrusions into the control systems of public assets, changes to them made outside an assigned task, and control-system weaknesses found, under §9 (*Records, Audit, and Challenge*);
+- **Control systems:** intrusions into the control systems of public assets, changes to them made outside an assigned task, and control-system weaknesses found, under §8 (*Records, Audit, and Challenge*);
 - **Physical security:** sabotage, theft, and unauthorized entry at public assets; and
 - **Asset register:** condition data changed outside the office's recorded process, under §4 (*Public Asset Inventory and Shovel-Ready Shelf*).
 

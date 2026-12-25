@@ -99,7 +99,7 @@ See: [Chapter Fourteen §5.5](../core_14.000_misconduct_designation.md#55-dissen
 
 No one checks their own work. Every binding act is split across four separate jobs: acting, checking, keeping the official record, and hearing the challenge. Whoever acted, or runs the system under review, cannot be the reviewer. No single body, public or private, may corner oversight, so several independent reviewers must be able to find and fix a failure. The independent bodies are checked too. For example, the Public Audit Office is audited by a panel drawn by lot that it does not choose, and anyone its work affects can challenge it.
 
-See: [Chapter Six](../core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement); [Article XVIII-B](../core_04.030_rights_part_d.md#article-xviii-b-distributed-oversight-and-anti-monopoly-review); [Chapter Seven §3](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent); [Subcore 7-G §10](../subcore_07.070_public_audit_office.md#10-records-audit-and-challenge).
+See: [Chapter Six](../core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement); [Article XVIII-B](../core_04.030_rights_part_d.md#article-xviii-b-distributed-oversight-and-anti-monopoly-review); [Chapter Seven §3](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent); [Subcore 7-G §9](../subcore_07.070_public_audit_office.md#9-records-audit-and-challenge).
 
 ### 16. Won't all this create a lot of bureaucracy?
 

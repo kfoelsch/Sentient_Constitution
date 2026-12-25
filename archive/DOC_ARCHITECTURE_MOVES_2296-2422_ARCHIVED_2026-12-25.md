@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2421
+# Archived doc_architecture move history: moves 2296–2422
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -301,3 +301,5 @@ The same move refreshed the Chapter Seven §2 grounding labels and the §3.3, §
 **Two thousand four hundred and twentieth move (Simplify the home care example, custodian, asked in session, 2026-12-25, wording only).** Shortened the sentence about when the agency's work begins in the revised manifesto (`project/MANIFESTO_REVISED.md`). The adoption condition remains. No rule changed.
 
 **Two thousand four hundred and twenty-first move (Custodian sign-off on the revised manifesto, custodian, stated in session, 2026-12-25).** Recorded sign-off on the revised manifesto (`project/MANIFESTO_REVISED.md`) as of `96b447df6`. The sign-off tool now includes project manifestos in the supporting documents inventory. The original draft remains pending. No constitutional rule changed.
+
+**Two thousand four hundred and twenty-second move (Vaccination requirements in the Public Health Office, custodian, asked in session, 2026-12-25, correction to match Article VII-A).** The custodian said the guarantee that taking a vaccine stays the sentient's own choice was not correct, because it left out the vaccination requirements this Constitution already allows, and asked for a reference to them. In [Subcore 7-Y §1](../subcore_07.250_public_health_office.md#1-purpose-role-and-scope) (*Compel* and the guarantees) and [§6.3](../subcore_07.250_public_health_office.md#63-safety-watch-and-free-choice) (*Free choice and its limits*), the text now names the exception for a requirement that protects others under [Article VII-A](../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Public-health requirements*), with a measles outbreak as the example, and care without consent under Article VII-C. The earlier text cited only Article III-B, which points to those Articles. The conditions in Article VII-A are unchanged, and the office still imposes no requirement itself. No new power or duty.

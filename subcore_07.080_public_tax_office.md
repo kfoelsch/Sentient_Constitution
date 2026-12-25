@@ -48,15 +48,15 @@ Subcore 7-H is the constitutional owner of **revenue administration**, **fiscal 
   - pays protected commitments first when revenue falls short (§6 *Protected Commitments Paid First*);
   - runs the fiscal brake (§7 *The Debt Ceiling and the Fiscal Brake*), and pauses it in an emergency or a recession (§8 *Pause in an Emergency or Recession*);
 - **Limits and checks:**
-  - works within firm limits on its power (§9 *Limits on Its Power*);
-  - works with the other offices without being under any of them (§10 *Working with the Other Offices*); and
-  - keeps its methods public and can be challenged (§11 *Records, Audit, and Challenge*).
+  - stays within the limits listed below;
+  - works with the other offices without being under any of them (§9 *Working with the Other Offices*); and
+  - keeps its methods public and can be challenged (§10 *Records, Audit, and Challenge*).
 
-**Out of scope:** The office does not:
+**Out of scope:** The office collects, forecasts, and pays in order. It does not:
 
-- **Tax:** set rates, bases, tax breaks, or who pays;
-- **Spend:** adopt budgets, borrow, or choose spending; or
-- **Judge:** decide tax appeals, which go to a forum under Subcore 18-A §7.5 (*Separate Seats*).
+- **Tax:** set any rate, base, tax break, or threshold, or who pays. It switches on only steps the assembly enacted, in the order enacted;
+- **Spend:** adopt or amend budgets, borrow, or choose spending; or
+- **Judge:** decide whether a violation took place, or decide tax appeals, which go to a forum under Subcore 18-A §7.5 (*Separate Seats*).
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
@@ -149,8 +149,10 @@ The office assesses and collects every tax an assembly enacts, under [Subcore 18
 - **Applying the rules:**
   - **By the rule only:** it applies the enacted rule as written, and publishes every ruling it gives one taxpayer under Subcore 18-A §5.1 *Never Allowed* (*Make secret deals*).
   - **Even enforcement:** it enforces under Subcore 18-A §7 (*Enforcement*), including the graduated response and the limits on collection.
+  - **Same for all:** it may not use collection, audit, or forecasts to favor or pursue any sentient, party, or viewpoint.
 - **Serving taxpayers:**
   - **Taxpayer rights:** it publishes and keeps the rights of Subcore 18-A §9 (*Taxpayer Rights*). The taxpayer advocate stays independent of the office, and appeals go to a forum.
+  - **Proportion:** it obtains only the taxpayer information a tax rule requires, and keeps it under Subcore 18-A §9 (*To privacy*) and [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy).
   - **Ease of use:** it meets the duties of Subcore 18-A §6 (*Ease of Use*).
   - **Every tier:** where more than one tier taxes the same base, it collects for each through one channel where feasible, under Subcore 18-A §8 (*Coordinated tiers*), and passes each tier its share of the revenue.
 
@@ -335,42 +337,8 @@ During a pause:
 - **Path back:** at the first certification after the pause ends, if debt is still above the ceiling, the steps switch on under §7.5 (*Switching On and Off*), unless the assembly has already enacted measures that replace them.
 - **Floors still first:** the order of §6 (*Protected Commitments Paid First*) still applies.
 
-<a id="9-limits-on-its-power"></a>
-### 9. Limits on Its Power
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
-- Read with: [Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide).
-
-</details>
-
-<br>
-
-*In plain terms: the office collects, forecasts, and pays in order. It does not decide what is taxed or spent.*
-
-The office works within the limits in the two subsections below.
-
-<a id="91-what-it-cannot-do"></a>
-#### 9.1 What It Cannot Do
-
-These powers belong to others:
-
-- **No taxing power:** it sets no rate, base, tax break, threshold, or taxpayer. It switches on only steps the assembly enacted, in the order enacted.
-- **No spending power:** it does not adopt or amend a budget, choose spending, or borrow.
-- **No cases:** it does not decide tax appeals or whether a violation took place.
-
-<a id="92-how-it-must-work"></a>
-#### 9.2 How It Must Work
-
-The powers it does hold come with two limits:
-
-- **Proportion:** it obtains only the taxpayer information a tax rule requires, and keeps it under Subcore 18-A §9 (*To privacy*) and [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy).
-- **Same for all:** it may not use collection, audit, or forecasts to favor or pursue any sentient, party, or viewpoint.
-
-<a id="10-working-with-the-other-offices"></a>
-### 10. Working with the Other Offices
+<a id="9-working-with-the-other-offices"></a>
+### 9. Working with the Other Offices
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -393,8 +361,8 @@ The office works with the other bodies as follows:
 - **The Public Ecology Office:** routes the dedicated harm-tax share into the Countercyclical Ecology Reserve and coordinates recession-pause borrowing headroom with [Subcore 7-Q Public Ecology Office](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office).
 - **Assemblies and governing authorities:** the office pays assembly members' pay, including the bond part, under [Chapter Eighteen §10 Members' Pay](core_18.000_assemblies.md#10-members-pay). It answers an assembly's questions on revenue, forecasts, and the brake, and takes no direction from them on any of those.
 
-<a id="11-records-audit-and-challenge"></a>
-### 11. Records, Audit, and Challenge
+<a id="10-records-audit-and-challenge"></a>
+### 10. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -422,8 +390,8 @@ For this office:
 - **Challenge:** an assembly, a governing authority, a taxpayer, or any sentient affected by a certified figure, an early warning, a ceiling notice, or a step switched on may challenge it. A step stays in effect during the challenge unless the forum orders otherwise.
 - **Scaling:** a shared office keeps each adopter's ceiling, schedule, and taxpayer rights separate.
 
-<a id="12-statistical-process-control"></a>
-### 12. Statistical Process Control
+<a id="11-statistical-process-control"></a>
+### 11. Statistical Process Control
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -451,7 +419,7 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 
 - **Taxpayer records:** access to a taxpayer's records outside an assigned task, and release of them outside a published rule;
 - **Payments and refunds:** refunds and protected payments sent to the wrong account, false refund claims paid, and payments made on altered records; and
-- **Records altered:** assessments and ledgers changed outside the office's recorded process, under §11 (*Records, Audit, and Challenge*).
+- **Records altered:** assessments and ledgers changed outside the office's recorded process, under §10 (*Records, Audit, and Challenge*).
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
 

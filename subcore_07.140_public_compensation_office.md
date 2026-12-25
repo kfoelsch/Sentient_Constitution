@@ -48,18 +48,18 @@ Subcore 7-N is the constitutional owner of the **public pay schedule**, the **ou
   - designs outcome rewards and checks them for gaming (§5 *Outcome Rewards*); and
   - holds deferred rewards until outcomes are known (§6 *Deferred Rewards*);
 - **Its bounds:**
-  - works within firm limits on its power (§7 *Limits on Its Power*);
-  - works with other bodies as an equal (§8 *Working with Other Bodies*); and
-  - keeps a public trail and can be audited and challenged (§9 *Records, Audit, and Challenge*).
+  - stays within the limits listed below;
+  - works with other bodies as an equal (§7 *Working with Other Bodies*); and
+  - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Who it covers:** every decision seat and staff role of a public institution, as [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover) defines public institution, including members of the Public Backup Office's reserve corps when they answer a call.
 
-**Out of scope:** The office does not:
+**Out of scope:** The office sets pay by published formula and holds deferred rewards. It does not:
 
-- **Private pay:** set private pay. It may publish model incentive designs that private bodies are free to adopt or ignore;
-- **Cases:** decide any case, find a violation, or order forfeiture;
-- **Funding:** set any body's funding floor; or
-- **Direction:** direct any institution's work.
+- **Single anyone out:** decide the pay of a named sentient. It sets pay only by published formula and schedule;
+- **Set others' money:** set private pay, or any body's funding floor. It may publish model incentive designs, which bind no one and which private bodies are free to adopt or ignore;
+- **Judge:** decide any case, find a violation, order forfeiture, or assess individual conduct outside the published measures; or
+- **Direct:** direct any institution's work, findings, or decisions. No measure it designs may require a particular finding.
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
@@ -214,30 +214,8 @@ Outcome rewards are deferred and held as follows:
 - **Adjusted by rule:** where an outcome turns out worse than first measured, the unpaid reward is reduced by the published rule for that measure. Nothing already paid is taken back by this office.
 - **Misconduct stays with forums:** forfeiture or clawback for misconduct is ordered only by a forum under [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards), and the office carries out that order.
 
-<a id="7-limits-on-its-power"></a>
-### 7. Limits on Its Power
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
-- Read with: [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards).
-
-</details>
-
-<br>
-
-*In plain terms: the office sets pay by published formula and holds deferred rewards. It never judges anyone's conduct and never uses pay to steer any body.*
-
-The office's power is limited as follows:
-
-- **Formula only:** the office sets pay only by published formula and schedule, never by deciding the pay of a named sentient.
-- **No direction:** it gives no instruction to any institution about its work, findings, or decisions, and no measure it designs may require a particular finding.
-- **No judgment of conduct:** it does not decide whether anyone did wrong, and does not assess individual conduct outside the published measures.
-- **Private pay:** it sets no private pay. Its model incentive designs bind no one.
-
-<a id="8-working-with-other-bodies"></a>
-### 8. Working with Other Bodies
+<a id="7-working-with-other-bodies"></a>
+### 7. Working with Other Bodies
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -258,8 +236,8 @@ The office works with other bodies as follows:
 - **Accuracy rewards:** the accuracy rewards of the Public Risk Office ([Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office)) and the Public Stewardship Office ([Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here)) are scored and held under this Subcore.
 - **The reserve corps:** the published scale on which the Public Backup Office ([Subcore 7-M](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office)) pays members who answer a call is part of the public pay schedule.
 
-<a id="9-records-audit-and-challenge"></a>
-### 9. Records, Audit, and Challenge
+<a id="8-records-audit-and-challenge"></a>
+### 8. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -285,8 +263,8 @@ For this office:
 - **Yearly report:** the current public pay schedule, every outcome measure added, reviewed, or retired for proxy divergence, and totals of deferred rewards held, adjusted, and paid.
 - **Challenge:** a role holder, a body, or any sentient affected by a schedule, measure, or score may challenge it.
 
-<a id="10-statistical-process-control"></a>
-### 10. Statistical Process Control
+<a id="9-statistical-process-control"></a>
+### 9. Statistical Process Control
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 

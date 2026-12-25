@@ -47,14 +47,16 @@ Subcore 7-X is the constitutional owner of **open-source intelligence assessment
   - sets vetting standards and gives security advice to public bodies (§5 *Protective Security*); and
   - protects the adopter's own sentients from its own reach (§6 *Protecting Sentients from Its Reach*);
 - **Its bounds:**
-  - works within firm limits on its power (§7 *Limits on Its Power*);
-  - works with other bodies as an equal (§8 *Working with Other Bodies*); and
-  - keeps a public trail and can be audited and challenged (§9 *Records, Audit, and Challenge*).
+  - stays within the limits listed below;
+  - works with other bodies as an equal (§7 *Working with Other Bodies*); and
+  - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
-**Out of scope:** The office does not:
+**Out of scope:** The office informs and advises. It does not:
 
-- **Collect in secret:** intercept, infiltrate, run sources, or use any other covert measure;
-- **Investigate or enforce:** investigate suspected espionage, arrest, detain, or sanction anyone;
+- **Collect in secret:** intercept, infiltrate, run sources, or use any other covert measure. No designating text may give it a covert power, and a grant that tries to is void;
+- **Act against anyone:**
+  - **Investigate or enforce:** investigate suspected espionage, arrest, detain, search, or sanction anyone, or order any body to act; or
+  - **Authorize others to act:** let an assessment by itself authorize force, a covert measure, or a sanction against anyone. Those follow only the procedures of Subcore 19-F (*Exceptional Powers Oversight*) and **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*);
 - **Set policy:** decide foreign or defense policy, or recommend a political choice; or
 - **Watch the adopter's own sentients:** assess the lawful activity of the adopter's own sentients.
 
@@ -215,29 +217,8 @@ The office keeps its work away from the adopter's own sentients:
 - **Incidental information:** information about one of the adopter's own sentients that the office meets by chance is not kept, searched, or shared, unless it shows an imminent threat to life, in which case it goes at once to the body that can act and is recorded; and
 - **No population analysis:** the office does not run pattern analysis over the adopter's population, under the ban on generalized surveillance in **Article XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*)-A (*Security, Intelligence, and Covert-Power Limits*).
 
-<a id="7-limits-on-its-power"></a>
-### 7. Limits on Its Power
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
-- Read with: [Chapter Seven §3.2 Independence from Control](core_07.000_independent_bodies.md#32-independence-from-control) (7.000 §3.2).
-
-</details>
-
-<br>
-
-*In plain terms: the office informs and advises. It cannot act against anyone.*
-
-The office's power is limited as follows:
-
-- **No enforcement:** it arrests, detains, searches, and sanctions no one, and orders no body to act;
-- **No covert powers:** no designating text may give it a covert power, and a grant that tries to is void; and
-- **Not a step to a decision:** an assessment never by itself authorizes force, a covert measure, or a sanction against anyone. Those follow only the procedures of Subcore 19-F (*Exceptional Powers Oversight*) and **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*).
-
-<a id="8-working-with-other-bodies"></a>
-### 8. Working with Other Bodies
+<a id="7-working-with-other-bodies"></a>
+### 7. Working with Other Bodies
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -260,8 +241,8 @@ The office works with other bodies as follows:
 - **Review:** [Subcore 7-W Exceptional Powers Review Office](subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office) reviews its protective-security work.
 - **Other adopters:** adopters may share one office under [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies), and may exchange assessments openly.
 
-<a id="9-records-audit-and-challenge"></a>
-### 9. Records, Audit, and Challenge
+<a id="8-records-audit-and-challenge"></a>
+### 8. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -286,8 +267,8 @@ For this office:
 - **Public trail:** assessments and their scores; withheld details and their release dates; vetting standards and outcomes by kind; and every recorded request to reach a particular finding.
 - **Challenge:** a sentient refused clearance, a body, or any sentient affected by the office's acts may challenge them before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
 
-<a id="10-statistical-process-control"></a>
-### 10. Statistical Process Control
+<a id="9-statistical-process-control"></a>
+### 9. Statistical Process Control
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 

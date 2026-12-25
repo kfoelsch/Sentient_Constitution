@@ -51,15 +51,16 @@ Subcore 7-S is the constitutional owner of **proactive public technical standard
   - operates nine core mandatory technical divisions, each with its own firewalled sortition panel (§5 *Nine Core Technical Divisions*); and
   - lets adopters open additional technical divisions under the same constitutional safeguards without amendment (§6 *Extensible Technical Divisions*);
 - **Its bounds:**
-  - works within firm limits on its power (§7 *Limits on Its Power*);
-  - works with other bodies as an equal (§8 *Working with Other Bodies*); and
-  - keeps a public trail and can be audited and challenged (§9 *Records, Audit, and Challenge*).
+  - stays within the limits listed below;
+  - works with other bodies as an equal (§7 *Working with Other Bodies*); and
+  - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
-**Out of scope:** The office does not:
+**Out of scope:** The office writes open technical standards and verifies technical data. It does not:
 
-- **Enact private mandates or bans:** issue market bans, seize goods, impose fines, or unilaterally restrict private conduct;
-- **License practitioners or inspect facilities:** issue practice licenses or exercise police inspection powers; or
-- **Adjudicate disputes:** decide infringement, liability, or certification cases.
+- **Enact private mandates or bans:** ban a product, shut down a facility, seize goods, impose fines, or restrict private conduct or impose a private legal mandate on its own authority;
+- **License practitioners or inspect facilities:** issue practice licenses or exercise police inspection powers;
+- **Judge disputes:** decide infringement, liability, certification, or any other legal or technical dispute, or displace the adjudicative standards custody of [Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains); or
+- **Suppress dissent:** stop independent researchers, engineers, or affected sentients from freely publishing critiques, counter-tests, and equivalency submissions. Material technical objections are published alongside each standard.
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
@@ -207,29 +208,8 @@ These three divisions set open technical baselines for biological safety, medica
 
 An adopter's assembly (or the office on a published risk-backed proposal approved by the assembly) may establish additional technical divisions — such as aviation, maritime transport, or robotics — in adopted implementation text without constitutional amendment. Every added division automatically carries every safeguard of §3 (*Independence and Placement*) and §4 (*Universal Standards Rules*), including public-only funding, a firewalled sortition panel, open-access publication, and an equivalency pathway.
 
-<a id="7-limits-on-its-power"></a>
-### 7. Limits on Its Power
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
-- Read with: [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
-
-</details>
-
-<br>
-
-*In plain terms: this office writes open technical standards and verifies technical data; it never acts as a regulator, police inspector, or forum judge.*
-
-The office's power is limited as follows:
-
-- **No unilateral bans or fines:** it cannot ban a product, shut down a facility, fine an actor, or impose a private legal mandate on its own authority.
-- **No adjudication:** it decides no legal or technical dispute and does not displace the adjudicative standards custody of [Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
-- **No suppression of dissent:** independent researchers, engineers, and affected sentients may publish critiques, counter-tests, and equivalency submissions freely, and material technical objections are published alongside each standard.
-
-<a id="8-working-with-other-bodies"></a>
-### 8. Working with Other Bodies
+<a id="7-working-with-other-bodies"></a>
+### 7. Working with Other Bodies
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -250,8 +230,8 @@ The office works with other bodies as follows:
 - **The Public Risk Office and Public Safety Office:** receives real-world incident and failure trends from [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) to update standards, and refers uncovered systemic hazards to [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office).
 - **The Public Research Evaluation Office:** coordinates empirical evidence grading on pharmaceutical and chemical claims using the confidence ladder of [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office).
 
-<a id="9-records-audit-and-challenge"></a>
-### 9. Records, Audit, and Challenge
+<a id="8-records-audit-and-challenge"></a>
+### 8. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -282,8 +262,8 @@ For this office:
 - **Challenge:** any sentient, innovator, builder, community, or public body may challenge a standard or equivalency refusal as captured, non-neutral, or scientifically unsound before a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), an [Environment Forum](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums) (for ecological merits), or an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) (for capture or procedural failure).
 - **Scaling:** small adopters may also share specialist division panels, or adopt published standards and open reference designs from another compliant adopter's office, without reducing open access or neutrality.
 
-<a id="10-statistical-process-control"></a>
-### 10. Statistical Process Control
+<a id="9-statistical-process-control"></a>
+### 9. Statistical Process Control
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
