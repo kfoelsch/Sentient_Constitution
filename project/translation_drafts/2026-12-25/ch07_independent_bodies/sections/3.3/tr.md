@@ -7,7 +7,9 @@
 
 #### 3.3 Kura ile Atama
 
-*Bağımsız organın karar vericileri yeterlik eşiğini geçen duyarlı varlıklar arasından kurayla seçilir. Organı yönlendirmek isteyen kimse üyeleri seçemesin diye seçim veya yetkili tercihi kullanılmaz.*
+*Basitçe, üyeler yayımlanmış yeterlik testini geçenler arasından kurayla seçilir, böylece organı yönlendirmek isteyen onları seçemez.*
+
+Bağımsız organın karar vericileri yeterlik eşiğini geçen duyarlı varlıklar arasından kurayla seçilir. Organı yönlendirmek isteyen kimse üyeleri seçemesin diye seçim veya yetkili tercihi kullanılmaz.
 
 - **Havuza giriş:**
   - **Yeterlik eşiği:** organ her karar koltuğu için [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) uyarınca rol ölçütlerini ve yeterlik standartlarını yayımlar

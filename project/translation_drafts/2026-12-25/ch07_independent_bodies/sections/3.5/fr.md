@@ -7,6 +7,8 @@
 
 #### 3.5 Séparation des autres organismes indépendants
 
+*Les organismes indépendants ne partagent ni décideurs ni fonds, ne se dirigent pas mutuellement et ne transmettent pas les données personnelles recueillies pour les statistiques, mais peuvent utiliser les travaux publiés.*
+
 Chaque organisme indépendant est séparé de tous les autres pour empêcher toute influence sur leur travail. Le texte désignateur n’a pas à les énumérer.
 
 - **Sièges propres :** chacun a son propre test de compétence, vivier et tirage. L’interdiction des doubles rôles de [§3.4 Révocation, sièges et doubles rôles](#34-removal-seats-and-dual-roles) empêche de détenir un siège décisionnel dans l’un et un rôle principal dans l’autre.

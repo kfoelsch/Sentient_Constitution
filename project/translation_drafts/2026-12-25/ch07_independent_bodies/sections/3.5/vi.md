@@ -7,6 +7,8 @@
 
 #### 3.5 Tách khỏi các cơ quan độc lập khác
 
+*Các cơ quan độc lập không dùng chung người quyết định hay tiền, không chỉ đạo nhau hoặc chuyển dữ liệu cá nhân thu cho thống kê, nhưng có thể dùng công việc đã công bố.*
+
 Mỗi cơ quan độc lập tách khỏi mọi cơ quan khác để không ai chỉ đạo công việc của nhau. Văn bản chỉ định không cần liệt kê chúng.
 
 - **Ghế riêng:** mỗi cơ quan có kiểm tra năng lực, nhóm và rút thăm riêng. Cấm kiêm nhiệm trong [§3.4 Bãi nhiệm, vị trí và vai trò kép](#34-removal-seats-and-dual-roles) ngăn việc giữ ghế quyết định ở một nơi và vai trò chính ở nơi khác.

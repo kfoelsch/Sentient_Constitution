@@ -18,4 +18,4 @@
 
 <br>
 
-*Alguns órgãos verificam, financiam, medem ou julgam outros e só funcionam sem pressão. Esta seção e §§4–6 fixam as proteções comuns, e o capítulo criador acrescenta apenas o que é específico.*
+*Em termos simples, alguns órgãos existem para verificar, financiar, medir ou julgar outros e só funcionam se ninguém puder pressioná-los. Esta seção, §4 Financiamento Protegido, §5 Capacidade de Emergência e Aumento, e §6 Informação, Abertura e Responsabilização estabelecem as proteções comuns: financiamento com reserva que uma disputa orçamentária não pode interromper, membros sorteados entre os aprovados em teste publicado, poder de exigir informações necessárias ao trabalho, ausência de compartilhamento de decisores ou dinheiro, privacidade dos dados pessoais vistos, decisões abertas e correção pública de erros, auditoria e contestação externas, e proibição de ordens mesmo em emergência. O capítulo que cria tal órgão cita esta seção e acrescenta apenas o que lhe é específico.*

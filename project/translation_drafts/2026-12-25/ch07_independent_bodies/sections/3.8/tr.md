@@ -7,8 +7,8 @@
 
 #### 3.8 Ölçek ve Ortak Organlar
 
-Küçük topluluk tüm korumaları sürdürerek organı paylaşabilir veya kullanabilir.
+*Basitçe, küçük bir topluluk böyle bir organı paylaşabilir veya ödünç alabilir, hiçbir koruma azalmaz.*
 
-[6 §7](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) uygulanır. Küçük benimseyen koltukları daha az kişiye verebilir, bina, personel ve sistemleri paylaşabilir, başka benimseyenlerle organı paylaşabilir veya yayımlanmış anlaşmayla standartları karşılayan diğerinin organını ya da yayımlanmış işini kullanabilir. Ortak barındırmada da aşağıdaki kurallar geçerlidir.
+[6 §7 Orantılı ölçekleme ve birleşik barındırma](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) uygulanır. Küçük benimseyen koltukları daha az kişiye verebilir, bina, personel ve sistemleri paylaşabilir, başka benimseyenlerle organı paylaşabilir veya yayımlanmış anlaşmayla standartları karşılayan diğerinin organını ya da yayımlanmış işini kullanabilir. Ortak barındırmada da aşağıdaki kurallar geçerlidir.
 
-Personel azsa Kamu Yedek Ofisi önce [7-M §6.2](subcore_07.130_public_backup_office.md#62-watching-staffing) uyarınca eğitimli personel ödünç verir. Kapasite veya adillik korunamazsa iş [20 §8](core_20.000_governance.md#8-continuity-of-public-functions-and-handover) uyarınca devredilir. Buradaki paylaşım sürekli düzenlemedir, devir değildir.
+Personel azsa Kamu Yedek Ofisi önce [7-M §6.2 Personelin izlenmesi](subcore_07.130_public_backup_office.md#62-watching-staffing) uyarınca eğitimli personel ödünç verir. Kapasite veya adillik korunamazsa iş [20 §8 Kamu işlevlerinin sürekliliği ve devir](core_20.000_governance.md#8-continuity-of-public-functions-and-handover) uyarınca devredilir. Buradaki paylaşım sürekli düzenlemedir, devir değildir.

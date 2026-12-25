@@ -7,8 +7,8 @@
 
 #### 3.8 Escala e Órgãos Compartilhados
 
-Uma comunidade pequena pode compartilhar ou usar um órgão sem reduzir proteção alguma.
+*Em termos simples, uma comunidade pequena pode compartilhar ou tomar emprestado tal órgão sem reduzir nenhuma dessas proteções.*
 
-[6 §7](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) se aplica. Um pequeno adotante pode pôr os assentos em menos mãos, compartilhar prédios, pessoal e sistemas, compartilhar um órgão com outros ou usar por acordo publicado o órgão ou trabalho publicado de outro que cumpra os requisitos. As regras abaixo valem também na hospedagem compartilhada.
+[6 §7 Escala proporcional e hospedagem integrada](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) se aplica. Um pequeno adotante pode pôr os assentos em menos mãos, compartilhar prédios, pessoal e sistemas, compartilhar um órgão com outros ou usar por acordo publicado o órgão ou trabalho publicado de outro que cumpra os requisitos. As regras abaixo valem também na hospedagem compartilhada.
 
-Se faltar pessoal, o Escritório Público de Reserva primeiro empresta pessoal treinado segundo [7-M §6.2](subcore_07.130_public_backup_office.md#62-watching-staffing). Se isso não mantiver a capacidade ou a imparcialidade, o trabalho é entregue segundo [20 §8](core_20.000_governance.md#8-continuity-of-public-functions-and-handover). Compartilhar ou usar aqui é um arranjo permanente, sem transferência.
+Se faltar pessoal, o Escritório Público de Reserva primeiro empresta pessoal treinado segundo [7-M §6.2 Monitoramento de pessoal](subcore_07.130_public_backup_office.md#62-watching-staffing). Se isso não mantiver a capacidade ou a imparcialidade, o trabalho é entregue segundo [20 §8 Continuidade das funções públicas e transferência](core_20.000_governance.md#8-continuity-of-public-functions-and-handover). Compartilhar ou usar aqui é um arranjo permanente, sem transferência.

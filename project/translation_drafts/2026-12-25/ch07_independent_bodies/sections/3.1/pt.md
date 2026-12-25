@@ -7,6 +7,8 @@
 
 #### 3.1 Nomeação de um Órgão
 
+*Em termos simples, um órgão conta como independente quando a Constituição assim o nomeia e então deve cumprir todos os requisitos abaixo.*
+
 Um órgão é independente quando esta Constituição ou texto de implementação designado o nomeia assim citando esta seção. O texto indica suas funções. Pode acrescentar requisitos mais rigorosos e não pode restringir os padrões.
 
 **Requisitos padrão e diferenças de aplicação:**

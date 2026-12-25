@@ -7,6 +7,7 @@
 
 #### 3.7 Keluarga Forum
 
+*Singkatnya, jika badan merupakan keluarga forum yang mengadili perkara, putusannya ditinjau lewat banding, bukan gugatan. Setiap panel dibentuk dari anggota hasil undian dan tidak pernah dipilih pihak perkara. Setiap putusan diterbitkan dengan alasan dan suara tiap anggota. Badan tidak membahas perkara yang sedang berjalan atau membela putusan di luar alasan terbitannya. Gugatan atau banding atas tindakan Forum Integritas sendiri masuk ke forum cadangan independen.*
 Jika keluarga forum merupakan badan independen, ia mengadili perkara dan persyaratan berlaku sebagai berikut.
 
 - **Putusan ditinjau lewat banding:** peninjauan mengikuti [CF-16.420](corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways), bukan gugatan dalam [§6.4](#64-audit-and-challenge). Gugatan meliputi tindakan mengikat lain seperti penolakan masuk kelompok, undian, peta kursi dan belanja.

@@ -16,6 +16,6 @@
 
 **利益相反、贈答、冷却期間：** 決定者と職員は次の最低基準も守る。
 
-- **利害保有の禁止：** 決定者や上級職員は、独立機関が奉仕、資金供給、検査、測定または判断を行う機関や当事者に [material stake](core_00.000_preamble.md#material-stake) を保有したり、そこで働いたり、助言したりできない。
-- **退任後：** [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits)（*利益相反、贈答および便益*）の冷却期間は、任期中にその者の業務が奉仕、資金供給、検査、測定または判断を行ったすべての機関や当事者に適用される。
-- **贈答と外観上の利益相反：** 決定者と職員は [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits)（*利益相反、贈答および便益*）の贈答・便益と外観上の利益相反の最低基準に従う。
+- **利害保有の禁止：** 決定者や上級職員は、独立機関が奉仕、資金供給、検査、測定または判断を行う機関や当事者に [重大な利害](core_00.000_preamble.md#material-stake) を保有したり、そこで働いたり、助言したりできない。
+- **退任後：** [第XVI-B条](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits)（*利益相反、贈答および便益*）の冷却期間は、任期中にその者の業務が奉仕、資金供給、検査、測定または判断を行ったすべての機関や当事者に適用される。
+- **贈答と外観上の利益相反：** 決定者と職員は [第XVI-B条](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits)（*利益相反、贈答および便益*）の贈答・便益と外観上の利益相反の最低基準に従う。

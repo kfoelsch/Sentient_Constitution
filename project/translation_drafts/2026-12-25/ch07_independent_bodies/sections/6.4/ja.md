@@ -9,4 +9,4 @@
 
 *平たく言えば、外部監査人が帳簿と業務を検査し、被害を受けた者は関与していない法廷に異議を申し立てられます。*
 
-[Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification)（*監査、透明性および独立検証*）に基づき、外部者が独立機関の業務を検査し、被害を受けた者は以下の三小節に従い争える。
+[第XVIII条](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification)（*監査、透明性および独立検証*）に基づき、外部者が独立機関の業務を検査し、被害を受けた者は以下の三小節に従い争える。

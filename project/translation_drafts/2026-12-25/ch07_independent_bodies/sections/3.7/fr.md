@@ -7,6 +7,7 @@
 
 #### 3.7 Familles de forums
 
+*En termes simples, si l'organisme est une famille de forums qui juge des affaires, ses décisions sont revues en appel plutôt que par contestation. Chaque formation est constituée parmi ses membres tirés au sort et jamais choisie par une partie. Chaque décision est publiée avec ses motifs et le vote de chaque membre. L'organisme ne discute pas des affaires pendantes et ne défend pas une décision au-delà de ses motifs publiés. La contestation ou l'appel concernant un acte propre d'un Forum d'intégrité va à un forum de secours indépendant.*
 Lorsqu’une famille de forums est un organisme indépendant, elle juge des affaires et les exigences s’appliquent ainsi.
 
 - **Les décisions sont revues en appel :** la révision suit [CF-16.420](corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) et non la contestation de [§6.4](#64-audit-and-challenge). Celle-ci couvre les autres actes contraignants, comme le refus d’entrée, le tirage, le plan des sièges et les dépenses.

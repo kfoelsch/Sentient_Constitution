@@ -7,8 +7,8 @@
 
 #### 3.8 Skala dan Badan Bersama
 
-Komunitas kecil dapat berbagi atau memakai badan tanpa mengurangi perlindungan.
+*Singkatnya, komunitas kecil dapat berbagi atau meminjam badan semacam itu tanpa mengurangi perlindungan apa pun.*
 
-[6 §7](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) berlaku. Pengadopsi kecil dapat menempatkan kursi pada lebih sedikit orang, berbagi gedung, staf dan sistem, berbagi badan dengan pengadopsi lain, atau memakai badan yang memenuhi standar atau kerja terbitannya melalui perjanjian terbitan. Aturan berikut tetap berlaku pada penempatan bersama.
+[6 §7 Penskalaan proporsional dan pengelolaan gabungan](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) berlaku. Pengadopsi kecil dapat menempatkan kursi pada lebih sedikit orang, berbagi gedung, staf dan sistem, berbagi badan dengan pengadopsi lain, atau memakai badan yang memenuhi standar atau kerja terbitannya melalui perjanjian terbitan. Aturan berikut tetap berlaku pada penempatan bersama.
 
-Jika staf kurang, Kantor Cadangan Publik terlebih dahulu meminjamkan staf terlatih menurut [7-M §6.2](subcore_07.130_public_backup_office.md#62-watching-staffing). Bila kapasitas atau keadilan tidak dapat dijaga, pekerjaan diserahkan menurut [20 §8](core_20.000_governance.md#8-continuity-of-public-functions-and-handover). Berbagi di sini adalah pengaturan tetap, bukan serah terima.
+Jika staf kurang, Kantor Cadangan Publik terlebih dahulu meminjamkan staf terlatih menurut [7-M §6.2 Pemantauan kepegawaian](subcore_07.130_public_backup_office.md#62-watching-staffing). Bila kapasitas atau keadilan tidak dapat dijaga, pekerjaan diserahkan menurut [20 §8 Kelangsungan fungsi publik dan serah terima](core_20.000_governance.md#8-continuity-of-public-functions-and-handover). Berbagi di sini adalah pengaturan tetap, bukan serah terima.

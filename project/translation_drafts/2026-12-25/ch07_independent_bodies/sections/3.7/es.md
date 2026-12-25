@@ -7,6 +7,7 @@
 
 #### 3.7 Familias de foros
 
+*En términos sencillos, si el órgano es una familia de foros que juzga casos, sus resoluciones se revisan por apelación, no por impugnación. Cada panel se forma con sus miembros sorteados y nunca lo elige una parte. Cada resolución se publica con sus razones y el voto de cada miembro. El órgano no debate casos pendientes ni defiende una resolución más allá de sus razones publicadas. La impugnación o apelación de un acto propio de un Foro de Integridad va a un foro de respaldo independiente.*
 Cuando una familia de foros es un órgano independiente, juzga casos y los requisitos se aplican así.
 
 - **Las resoluciones se revisan en apelación:** la revisión sigue [CF-16.420](corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) y no la impugnación de [§6.4](#64-audit-and-challenge). Esta cubre otros actos vinculantes, como negar la entrada al grupo, el sorteo, el mapa de puestos y el gasto.

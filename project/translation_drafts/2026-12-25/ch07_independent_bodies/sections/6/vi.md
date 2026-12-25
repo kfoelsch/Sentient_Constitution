@@ -9,4 +9,4 @@
 
 *Nói đơn giản, Cơ quan Độc lập bảo vệ dữ liệu cá nhân mà mình thấy, có thể yêu cầu các sự kiện cần cho công việc, làm việc và quyết định công khai, sửa sai công khai và chịu trách nhiệm trước kiểm toán viên bên ngoài cùng mọi người bị mình gây hại.*
 
-Mỗi Cơ quan Độc lập được nêu trong [§3 Điều gì làm một Cơ quan Độc lập](#3-what-makes-a-body-independent) đáp ứng mọi tiểu mục dưới đây bên cạnh các yêu cầu tiêu chuẩn còn lại.
+Mỗi Cơ quan Độc lập được nêu trong [§3 Điều gì làm một cơ quan độc lập](#3-what-makes-a-body-independent) đáp ứng mọi tiểu mục dưới đây bên cạnh các yêu cầu tiêu chuẩn còn lại.

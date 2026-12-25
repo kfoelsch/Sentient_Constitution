@@ -22,7 +22,7 @@
 - **公共情報局** ([サブコア 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office)): 憲法上の結果を測定し、国勢調査を含む公式統計を作成する。 *連携先:* 選挙局, 公共政策局, 公共スチュワードシップ局, 公共リスク局, 公共安全局, 公共開示局, 公共研究評価局, 公共補償局, 公共インフラ局, 公共教育局.
 - **公共開示局** ([サブコア 7-I](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office)): 他者のために決定する機関への働きかけを行う者の公開登録簿を一元管理し、申告を記録と照合する。 *連携先:* 選挙局, 公共情報局, 公共領事・条約局, 公共契約局.
 - **公共安全局** ([サブコア 7-F](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office)): 事故、負傷、危うく事故となった事例および結果のデータを収集、公表し、公開事故報告経路を運営する。 *連携先:* 公共スチュワードシップ局, 公共情報局, 公共リスク局, 公共研究評価局, 公共救済・回復局, 公共基準局, 公共根本原因評価局.
-- **公共情報分析局** ([サブコア 7-X](subcore_07.240_public_intelligence_office.md#subcore-7-x-public-intelligence-office)): 公開情報のみで採用主体外からの脅威を評価し、審査基準を定め、公共機関に保安助言を行う。 *連携先:* 公共リスク局, 公共領事・条約局, 公共開示局, 例外権限審査局, and the defense forces.
+- **公共情報分析局** ([サブコア 7-X](subcore_07.240_public_intelligence_office.md#subcore-7-x-public-intelligence-office)): 公開情報のみで採用主体外からの脅威を評価し、審査基準を定め、公共機関に保安助言を行う。 *連携先:* 公共リスク局, 公共領事・条約局, 公共開示局, 例外権限審査局, 防衛部隊.
 
 **統治と監督：**
 

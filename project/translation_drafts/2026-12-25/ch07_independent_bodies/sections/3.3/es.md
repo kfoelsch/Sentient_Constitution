@@ -7,7 +7,9 @@
 
 #### 3.3 Nombramiento por sorteo
 
-*Los responsables de decidir en un órgano independiente se sortean entre quienes superan el umbral de competencia, sin elección ni selección por funcionarios, para que nadie que quiera dirigirlo elija sus miembros.*
+*En términos simples, los miembros se sortean entre quienes superan una prueba de competencia publicada, de modo que quien quiera dirigir el órgano no pueda elegirlos.*
+
+Los responsables de decidir en un órgano independiente se sortean entre quienes superan el umbral de competencia, sin elección ni selección por funcionarios, para que nadie que quiera dirigirlo elija sus miembros.
 
 - **Entrada al grupo:**
   - **Umbral de competencia:** para cada puesto decisorio se publican criterios del papel y estándares de cualificación según [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways)

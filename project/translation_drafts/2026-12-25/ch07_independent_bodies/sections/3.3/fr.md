@@ -7,7 +7,9 @@
 
 #### 3.3 Nomination par tirage au sort
 
-*Les décideurs d’un organisme indépendant sont tirés au sort parmi les êtres qui franchissent le seuil de compétence, sans élection ni choix d’un responsable, pour empêcher quiconque veut le diriger de choisir ses membres.*
+*En bref, les membres sont tirés parmi ceux qui réussissent un test de compétence publié, empêchant ceux qui veulent diriger l’organisme de les choisir.*
+
+Les décideurs d’un organisme indépendant sont tirés au sort parmi les êtres qui franchissent le seuil de compétence, sans élection ni choix d’un responsable, pour empêcher quiconque veut le diriger de choisir ses membres.
 
 - **Entrée dans le vivier:**
   - **Seuil de compétence :** pour chaque siège décisionnel, l’organisme publie critères du rôle et normes de qualification selon [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways)

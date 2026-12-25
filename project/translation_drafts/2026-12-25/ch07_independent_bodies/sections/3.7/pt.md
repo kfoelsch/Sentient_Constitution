@@ -7,6 +7,7 @@
 
 #### 3.7 Famílias de Fóruns
 
+*Em termos simples, se o órgão é uma família de foros que julga casos, suas decisões são revistas por recurso, não por contestação. Cada painel é formado pelos membros sorteados e nunca escolhido por uma parte. Cada decisão é publicada com razões e o voto de cada membro. O órgão não discute casos pendentes nem defende uma decisão além das razões publicadas. A contestação ou recurso de ato próprio de Foro de Integridade vai a foro de respaldo independente.*
 Quando uma família de foros é um órgão independente, julga casos e os requisitos se aplicam assim.
 
 - **Decisões são revistas em recurso:** a revisão segue [CF-16.420](corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways), sem a contestação de [§6.4](#64-audit-and-challenge). Esta cobre outros atos vinculantes, como recusa de entrada, sorteio, mapa de assentos e despesas.

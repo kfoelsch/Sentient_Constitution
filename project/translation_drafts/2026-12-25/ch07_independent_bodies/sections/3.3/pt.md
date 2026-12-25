@@ -7,7 +7,9 @@
 
 #### 3.3 Designação por Sorteio
 
-*Os decisores de um órgão independente são sorteados entre os seres que passam pelo requisito de competência, sem eleição ou escolha de autoridade, para que ninguém que queira dirigir o órgão escolha seus membros.*
+*Em termos simples, os membros são sorteados entre quem passa pelo teste de competência publicado, impedindo que quem queira dirigir o órgão os escolha.*
+
+Os decisores de um órgão independente são sorteados entre os seres que passam pelo requisito de competência, sem eleição ou escolha de autoridade, para que ninguém que queira dirigir o órgão escolha seus membros.
 
 - **Entrada no grupo:**
   - **Requisito de competência:** para cada assento decisório o órgão publica critérios do papel e padrões de qualificação segundo [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways)

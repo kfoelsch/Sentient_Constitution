@@ -7,7 +7,9 @@
 
 #### 3.3 Bổ nhiệm bằng bốc thăm
 
-*Người ra quyết định của cơ quan độc lập được rút thăm trong số những người qua ngưỡng năng lực, không qua bầu cử hay lựa chọn của quan chức, để người muốn điều khiển cơ quan không chọn được thành viên.*
+*Nói đơn giản, thành viên được rút thăm trong số người qua bài kiểm tra năng lực công bố, nên người muốn chi phối cơ quan không thể chọn họ.*
+
+Người ra quyết định của cơ quan độc lập được rút thăm trong số những người qua ngưỡng năng lực, không qua bầu cử hay lựa chọn của quan chức, để người muốn điều khiển cơ quan không chọn được thành viên.
 
 - **Vào nhóm:**
   - **Ngưỡng năng lực:** với mỗi ghế quyết định, cơ quan công bố tiêu chí vai trò và chuẩn trình độ theo [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways)

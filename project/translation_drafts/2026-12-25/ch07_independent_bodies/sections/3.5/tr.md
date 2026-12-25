@@ -7,6 +7,8 @@
 
 #### 3.5 Diğer Bağımsız Organlardan Ayrılık
 
+*Bağımsız organlar karar vericileri veya parayı paylaşmaz, birbirlerini yönetmez ve istatistik için toplanan kişisel verileri aktarmaz, ancak yayımlanmış işi kullanabilir.*
+
 Her bağımsız organ diğerlerinden ayrıdır, böylece hiçbiri ötekinin işini yönlendiremez. Belirleyen metnin bunları sıralaması gerekmez.
 
 - **Kendi koltukları:** her birinin kendi yeterlik sınaması, havuzu ve kurası vardır. [§3.4 Görevden Alma, Koltuklar ve Çifte Roller](#34-removal-seats-and-dual-roles) içindeki çift rol yasağı birinde karar koltuğu ile diğerinde birincil rolü engeller.

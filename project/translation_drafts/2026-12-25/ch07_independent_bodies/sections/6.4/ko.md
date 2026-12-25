@@ -9,4 +9,4 @@
 
 *쉽게 말해, 외부 감사인이 기관의 장부와 업무를 점검하며 피해를 받은 이는 관련되지 않은 포럼에 이의를 제기할 수 있습니다.*
 
-[Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification)(*감사, 투명성 및 독립 검증*)에 따라 외부인이 독립기관의 업무를 점검하고 피해를 입은 이는 아래 세 하위 절에 따라 다툴 수 있다.
+[제XVIII조](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification)(*감사, 투명성 및 독립 검증*)에 따라 외부인이 독립기관의 업무를 점검하고 피해를 입은 이는 아래 세 하위 절에 따라 다툴 수 있다.

@@ -19,7 +19,7 @@ Theo [Quy tắc Thống kê Một chiều](definitions/transparency_and_audit.md
 - **Có thể dùng kết quả thống kê cho:**
   - **Sự phù hợp hiến pháp:** đo mức công việc công phục vụ [Hai Mục tiêu Hiến pháp](core_00.000_preamble.md#two-constitutional-aims), đáp ứng bốn nhiệm vụ của [Bộ Tứ Hiến pháp](core_00.000_preamble.md#constitutional-tetrad), theo các nguyên tắc của Hiến pháp và giữ mọi chủ thể ở mức Sàn Quyền hoặc cao hơn;
   - **Chính sách và ngân sách:** đặt và đánh giá chính sách, ngân sách, công thức tài trợ và tiêu chuẩn đã công bố;
-  - **Năng lực:** dự báo nhu cầu và xác định quy mô nhân sự, năng lực, gồm số liệu và ngưỡng năng lực của [§5.1 Số liệu và Ngưỡng Năng lực](#51-capacity-figures-and-thresholds);
+  - **Năng lực:** dự báo nhu cầu và xác định quy mô nhân sự, năng lực, gồm số liệu và ngưỡng năng lực của [§5.1 Số liệu và ngưỡng năng lực](#51-capacity-figures-and-thresholds);
   - **Giám sát quy trình:** lập biểu đồ theo [Tiểu lõi 2-A — Giám sát Quy trình và Kiểm soát Quy trình Thống kê](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control), và tín hiệu có thể khiến cơ quan điều tra quy trình của chính mình;
   - **Rủi ro và kết quả:** cung cấp dữ liệu cho kết luận và dự báo của các văn phòng đánh giá rủi ro, an toàn và kết quả hiến pháp, cùng việc đánh giá chính sách và chương trình; và
   - **Về cơ quan được nêu tên:** kết quả về một cơ quan công hay Bên Vận hành được nêu tên, như chỉ số, xu hướng và tín hiệu quy trình, có thể công bố cùng tên và được xử lý theo các đường thông thường của cơ quan đó, gồm tự sửa, kiểm toán, xem xét chứng nhận hoặc diễn đàn.

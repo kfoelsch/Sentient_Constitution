@@ -18,4 +18,4 @@
 
 <br>
 
-*Algunos órganos comprueban, financian, miden o juzgan a otros y solo funcionan sin presiones. Esta sección y §§4–6 fijan las protecciones comunes, y el capítulo creador añade solo lo específico.*
+*En términos sencillos, algunos órganos existen para comprobar, financiar, medir o juzgar a otros, y solo funcionan si nadie puede presionarlos. Esta sección, §4 Financiación protegida, §5 Capacidad de emergencia y aumento, y §6 Información, apertura y rendición de cuentas establecen para todos las protecciones necesarias: financiación con una reserva que una disputa presupuestaria no pueda cortar, miembros sorteados entre quienes superan una prueba publicada, facultad de exigir la información necesaria para su trabajo, ausencia de decisores o fondos compartidos entre ellos, privacidad de los datos personales que ven, decisiones abiertas y corrección pública de errores, auditoría e impugnación externas, y que nadie pueda darles órdenes ni siquiera en una emergencia. El capítulo que crea uno de estos órganos cita esta sección y añade solo lo específico de ese órgano.*

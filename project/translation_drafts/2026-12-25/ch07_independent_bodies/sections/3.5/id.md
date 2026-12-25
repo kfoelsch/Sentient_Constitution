@@ -7,6 +7,8 @@
 
 #### 3.5 Pemisahan dari Badan Independen Lain
 
+*Badan independen tidak berbagi pengambil keputusan atau uang, tidak mengarahkan satu sama lain dan tidak meneruskan data pribadi yang dikumpulkan untuk statistik, tetapi boleh memakai kerja terbitan.*
+
 Setiap badan independen terpisah dari yang lain agar tidak ada yang mengarahkan pekerjaan badan lain. Teks penetapan tidak perlu mendaftarnya.
 
 - **Kursi sendiri:** masing-masing memiliki uji kompetensi, kelompok dan undian sendiri. Larangan peran ganda dalam [§3.4 Pemberhentian, Kursi, dan Peran Ganda](#34-removal-seats-and-dual-roles) melarang kursi keputusan di satu badan dan peran utama di badan lain.

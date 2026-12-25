@@ -9,6 +9,6 @@
 
 影響を受けた者は、関与していない法廷に機関の行為を申し立てられる。
 
-- **申立資格：** 重要な拘束力を持つ行為、拒否または遅延の影響を受けた感覚主体は [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) に、純粋に技術的な争いなら [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) に申し立てられる。指定文書は機関固有の申立理由を列挙し追加できるが、この経路を狭められない。
-- **自己審査の禁止：** 申立てを扱う法廷が争われる行為の主体であるか、その行為に要求され、資金供給され、検査または測定される場合、[Ways a Matter Moves Between Forums](core_17.000_forum_families_escalation_timeliness_support.md#ways-a-matter-moves-between-forums) に従い独立した代替法廷に回す。
+- **申立資格：** 重要な拘束力を持つ行為、拒否または遅延の影響を受けた感覚主体は [公正性法廷](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) に、純粋に技術的な争いなら [技術法廷の分野](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) に申し立てられる。指定文書は機関固有の申立理由を列挙し追加できるが、この経路を狭められない。
+- **自己審査の禁止：** 申立てを扱う法廷が争われる行為の主体であるか、その行為に要求され、資金供給され、検査または測定される場合、[法廷間の移送経路](core_17.000_forum_families_escalation_timeliness_support.md#ways-a-matter-moves-between-forums) に従い独立した代替法廷に回す。
 - **暫定救済：** 申立て中、行為が継続中の害を放置すると予見できる場合や救済を無意味にする場合、法廷は行為を停止し、奪われたものを戻せる。

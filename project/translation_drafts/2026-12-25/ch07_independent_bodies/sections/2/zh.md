@@ -14,10 +14,10 @@
 **依据:**
 
 - 序言:
-  - [宪法四元](core_00.000_preamble.md#constitutional-tetrad):
+  - [宪法四元](core_00.000_preamble.md#constitutional-tetrad) — 本章涉及的要素:
     - [问责](definitions/apex_accountability_leg.md#accountability): 独立机构官员仍须对职权使用负责;
     - [监督](definitions/apex_oversight_leg.md#oversight): 不受压力的机构能够检查掌权者;
-  - [两项宪法宗旨](core_00.000_preamble.md#two-constitutional-aims):
+  - [两项宪法宗旨](core_00.000_preamble.md#two-constitutional-aims) — 本章服务的两项目标:
     - [繁盛](core_00.000_preamble.md#flourishing): 有感知存在获得可依赖的诚实结论和健全货币;
     - [延续](core_00.000_preamble.md#continuity): 独立性使公共职能在权力更替时持续;
 - 第二章原则:
@@ -26,7 +26,7 @@
   - [§19 激励协调与系统俘获](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
   - [§19.3 错位检测](core_02.050_governance_incentive_application.md#193-misalignment-detection);
 - 第四章条款:
-  - [XV-A条](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure);
-  - [XVI-B条](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits);
-  - [条 XVI-C 资金诚信](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity);
-  - [XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification);
+  - [第XV-A条](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*防止俘获的结构*);
+  - [第XVI-B条](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*利益冲突、礼物与利益*);
+  - [第XVI-C条](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*经费廉正*);
+  - [第XVIII条](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*审计、透明与独立核实*);

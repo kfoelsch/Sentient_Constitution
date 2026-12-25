@@ -14,7 +14,7 @@
 - **日程：** 若按固定周期决策，须提前公布并遵守决策日程，任何偏离均连同理由公布。
 - **投票与理由：** 每项具有实质约束力的决定作出时，须公布其理由、每位决策者的投票及附理由的异议。
 - **纪要：** 每次决策会议的纪要须在规定期限内（默认三周）公布。
-- **逐字记录：** 在记录延迟期结束时（默认五年），依 [§6.1 Information Handling and Privacy](#61-information-handling-and-privacy) 删除个人数据后公布逐字记录。
+- **逐字记录：** 在记录延迟期结束时（默认五年），依 [§6.1 信息处理与隐私](#61-information-handling-and-privacy) 删除个人数据后公布逐字记录。
 - **报告与听证：** 每个报告年度公布工作、账目和履职报告，并至少一次出席治理机关的公开会议，解释决定并回答问题。
 
 **安全例外：** 若公布决定、理由、纪要或逐字记录的部分内容有助于利用安全弱点或绕过安全控制，依 [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) 的*安全弱点*，仅该部分可延迟。

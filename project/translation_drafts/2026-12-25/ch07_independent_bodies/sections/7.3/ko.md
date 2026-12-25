@@ -22,7 +22,7 @@
 - **공공정보청** ([하위 핵심 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office)): 헌법상 결과를 측정하고 인구조사를 포함한 공식 통계를 작성한다. *협력 기관:* 선거청, 공공정책청, 공공수탁관리청, 공공위험청, 공공안전청, 공공공시청, 공공연구평가청, 공공보상청, 공공기반시설청, 공공교육청.
 - **공공공시청** ([하위 핵심 7-I](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office)): 타인을 위해 결정하는 기관에 영향력을 행사하려는 이들의 단일 공개 등록부를 관리하고 신고를 기록과 대조한다. *협력 기관:* 선거청, 공공정보청, 공공영사조약청, 공공계약청.
 - **공공안전청** ([하위 핵심 7-F](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office)): 사건, 부상, 아차 사고 및 결과 데이터를 수집·공개하고 공개 사고 신고 경로를 운영한다. *협력 기관:* 공공수탁관리청, 공공정보청, 공공위험청, 공공연구평가청, 공공구제복원청, 공공표준청, 공공근본원인평가청.
-- **공공정보분석청** ([하위 핵심 7-X](subcore_07.240_public_intelligence_office.md#subcore-7-x-public-intelligence-office)): 공개 자료만으로 채택 주체 외부의 위협을 평가하고 심사 기준을 정하며 공공기관에 보안 자문을 제공한다. *협력 기관:* 공공위험청, 공공영사조약청, 공공공시청, 예외권한심사청, and the defense forces.
+- **공공정보분석청** ([하위 핵심 7-X](subcore_07.240_public_intelligence_office.md#subcore-7-x-public-intelligence-office)): 공개 자료만으로 채택 주체 외부의 위협을 평가하고 심사 기준을 정하며 공공기관에 보안 자문을 제공한다. *협력 기관:* 공공위험청, 공공영사조약청, 공공공시청, 예외권한심사청, 방위군.
 
 **거버넌스 및 감독:**
 

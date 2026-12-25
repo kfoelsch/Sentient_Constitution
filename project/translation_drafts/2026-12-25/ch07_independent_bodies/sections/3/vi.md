@@ -18,4 +18,4 @@
 
 <br>
 
-*Một số cơ quan kiểm tra, tài trợ, đo lường hay xét xử nơi khác và chỉ hoạt động khi không bị áp lực. Mục này và §§4–6 đặt ra bảo vệ chung, chương thành lập chỉ thêm điều riêng.*
+*Nói đơn giản, một số cơ quan tồn tại để kiểm tra, tài trợ, đo lường hay phán xét nơi khác và chỉ hoạt động khi không ai gây áp lực được. Mục này, §4 Tài trợ được bảo vệ, §5 Năng lực khẩn cấp và tăng đột biến, và §6 Thông tin, Mở và Trách nhiệm giải trình đặt ra bảo vệ chung. Chúng gồm tài trợ có quỹ dự trữ không thể bị tranh chấp ngân sách cắt, thành viên rút thăm từ người qua bài kiểm tra công bố, quyền đòi thông tin cần thiết, không dùng chung người quyết định hay tiền, riêng tư cho dữ liệu cá nhân được xem, quyết định công khai và sửa lỗi công khai, kiểm toán và khiếu kiện bên ngoài, và không ai được ra lệnh ngay cả khi khẩn cấp. Chương lập cơ quan như vậy dẫn mục này và chỉ thêm điều riêng của cơ quan đó.*

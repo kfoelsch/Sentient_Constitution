@@ -9,8 +9,8 @@
 
 拒绝、迟复或中断的信息流均须公布，并可采取措施解决。
 
-- **拒绝或延迟：** 拒绝、逾期、停止或削弱信息流的持有者须书面说明原因。机构在年度报告中公布每次拒绝和延迟及持有者的理由，并可按 [§6.4 Audit and Challenge](#64-audit-and-challenge) 提交论坛，论坛可命令提供信息。
-- **视为干预：** 被机构检查或评估其行为的当事方拒绝或延迟，依 [§3.2 Independence from Control](#32-independence-from-control) 的*模式证据*构成干预证据，除非其证明有合法且公布的理由。个人依 [Article XI-D](core_04.020_rights_part_c.md#article-xi-d-right-of-silence)（*沉默权*）行使沉默权即属此种理由，绝非干预；记录、日志和必须披露的内容仍可取得。
+- **拒绝或延迟：** 拒绝、逾期、停止或削弱信息流的持有者须书面说明原因。机构在年度报告中公布每次拒绝和延迟及持有者的理由，并可按 [§6.4 审计与质疑](#64-audit-and-challenge) 提交论坛，论坛可命令提供信息。
+- **视为干预：** 被机构检查或评估其行为的当事方拒绝或延迟，依 [§3.2 独立于控制](#32-independence-from-control) 的*模式证据*构成干预证据，除非其证明有合法且公布的理由。个人依 [Article XI-D](core_04.020_rights_part_c.md#article-xi-d-right-of-silence)（*沉默权*）行使沉默权即属此种理由，绝非干预；记录、日志和必须披露的内容仍可取得。
 - **阻碍：** 故意扣留、篡改、销毁或延迟机构有权取得的信息，或中断信息流以阻止机构看到信息，属于 [obstruction](definitions/accountability_and_redress.md#defa-s116-obstruction)，责任人承担既定后果。
 - **违宪失当：** 明知而阻碍机构检查，或作为蒙蔽独立机构的行为模式之一部分，依 [Subcore 14-A §8 Obstruction of Accountability: Criteria Interaction](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction) 可能构成违宪失当，按第十四章（*违宪失当认定*）的标准判断。
 

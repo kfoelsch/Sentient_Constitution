@@ -12,7 +12,7 @@
 其他人可核查独立机构的工作，其错误须公开纠正，适用 [Subcore 20-A §3.2 Public Institutions: Open Basis, Public Reply, and Track Record](subcore_20.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record) 的公共机构底线。
 
 - **依据、答复与历史表现：**
-  - **连同依据公布：** 每项结果、认定、评级或发布均须连同其证据、数据、方法、假设和不确定性公布，受 [§6.1 Information Handling and Privacy](#61-information-handling-and-privacy) 约束。无法公开的内容适用 [§6.1 Information Handling and Privacy](#61-information-handling-and-privacy) 的*暂不公开但仍可核查*。
+  - **连同依据公布：** 每项结果、认定、评级或发布均须连同其证据、数据、方法、假设和不确定性公布，受 [§6.1 信息处理与隐私](#61-information-handling-and-privacy) 约束。无法公开的内容适用 [§6.1 信息处理与隐私](#61-information-handling-and-privacy) 的*暂不公开但仍可核查*。
   - **具名时公开答复：** 独立机构在不利认定、评级或警告中点名机构或主体时，向其提供草案及公布的答复期；紧急警告无法等待时邀请同时答复，并将答复与认定一同公布。
   - **历史表现：** 年报展示机构过去工作的表现。作预测、警告、评级或估计的机构按公布的方法，将工作与后来发生的情况对照评分，包括两个方向的错误。每个机构均报告其具有实质约束力的行为在审计或挑战中被纠正的次数及因此作出的改变。
 - **纠错与错误报告：**

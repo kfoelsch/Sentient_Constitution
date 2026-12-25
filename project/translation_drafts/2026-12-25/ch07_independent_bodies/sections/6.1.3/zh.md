@@ -19,7 +19,7 @@
 - **统计产出的允许用途：**
   - **宪法一致性：** 衡量公共工作对 [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) 的服务程度、对 [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) 四项职责的履行、对本宪法原则的遵循，以及是否使每个主体达到或超过权利底线。
   - **政策与预算：** 用于制定和评估政策、预算、资助公式及公布的标准。
-  - **能力：** 用于预测需求、确定人员与能力规模，包括 [§5.1 Capacity Figures and Thresholds](#51-capacity-figures-and-thresholds) 的能力数字和阈值。
+  - **能力：** 用于预测需求、确定人员与能力规模，包括 [§5.1 能力指标与阈值](#51-capacity-figures-and-thresholds) 的能力数字和阈值。
   - **过程监测：** 可依 [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) 绘图，信号可促使机构调查自身过程。
   - **风险与结果：** 可用于风险、安全和宪法结果评估部门的风险认定与展望，以及政策和项目评价。
   - **具名机构：** 关于具名公共机构或运营方的指标、趋势和过程信号可连同名称公布，并通过该机构通常的自我纠正、审计、认证复核或论坛途径处理。

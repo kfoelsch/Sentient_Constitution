@@ -7,6 +7,8 @@
 
 #### 3.5 Separación de otros órganos independientes
 
+*Los órganos independientes no comparten decisores ni dinero, no se dirigen entre sí ni transfieren datos personales recogidos para estadísticas, aunque pueden usar el trabajo publicado.*
+
 Cada órgano independiente está separado de todos los demás para que ninguno pueda desviar el trabajo de otro. El texto que lo designa no necesita enumerarlos.
 
 - **Puestos propios:** cada uno tiene su prueba de competencia, grupo y sorteo. La prohibición de funciones dobles de [§3.4 Destitución, puestos y funciones dobles](#34-removal-seats-and-dual-roles) impide ocupar un puesto decisorio en uno y un papel principal en otro.

@@ -7,7 +7,9 @@
 
 #### 3.3 Pengangkatan melalui Undian
 
-*Pengambil keputusan badan independen dipilih lewat undian dari makhluk yang lolos uji kompetensi, tanpa pemilihan atau pilihan pejabat, agar pihak yang ingin mengarahkan badan tidak dapat memilih anggotanya.*
+*Singkatnya, anggota diundi dari mereka yang lulus uji kompetensi terbitan, sehingga pihak yang ingin mengarahkan badan tidak dapat memilih mereka.*
+
+Pengambil keputusan badan independen dipilih lewat undian dari makhluk yang lolos uji kompetensi, tanpa pemilihan atau pilihan pejabat, agar pihak yang ingin mengarahkan badan tidak dapat memilih anggotanya.
 
 - **Masuk kelompok:**
   - **Uji kompetensi:** untuk setiap kursi keputusan badan menerbitkan kriteria peran dan standar kualifikasi menurut [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways)

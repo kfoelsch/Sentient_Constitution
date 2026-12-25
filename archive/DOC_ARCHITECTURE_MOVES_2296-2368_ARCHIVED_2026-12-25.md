@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2367
+# Archived doc_architecture move history: moves 2296–2368
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -147,3 +147,5 @@ No duty changed.
 - **Matching text:** CS-8.305 and Subcore 8-B follow the new numbers.
 
 No duty changed.
+
+**Two thousand three hundred and sixty-eighth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article XXVI-C: Conscription, Emergency-Force Normalization, and Force Accountability](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_040_rights_part_e/article-xxvi-c-conscription-emergency-force-normalization-and-force-accountability/ar.md), [Article XVI: Influence and Anti-Corruption Safeguards](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_020_rights_part_c/article-xvi-influence-and-anti-corruption-safeguards/ar.md), [Article VIII-C: Creating New Sentients](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_010_rights_part_b/article-viii-c-creating-new-sentients/ar.md), [Article XXIX-E: Suspension](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_050_rights_part_f/article-xxix-e-suspension/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.

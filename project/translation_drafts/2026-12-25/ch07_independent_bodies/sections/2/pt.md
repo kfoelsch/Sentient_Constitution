@@ -14,10 +14,10 @@ Se uma ligação pode anular a decisão de um funcionário, o público recebe a 
 **Fundamentação:**
 
 - Preâmbulo:
-  - [Tetrad](core_00.000_preamble.md#constitutional-tetrad):
+  - [Tétrade Constitucional](core_00.000_preamble.md#constitutional-tetrad) — Os aspectos tratados neste capítulo:
     - [Responsabilização](definitions/apex_accountability_leg.md#accountability): Os responsáveis por um órgão independente respondem pelo uso do cargo;
     - [Supervisão](definitions/apex_oversight_leg.md#oversight): Órgãos livres de pressão podem examinar quem detém poder;
-  - [Aims](core_00.000_preamble.md#two-constitutional-aims):
+  - [Dois Fins Constitucionais](core_00.000_preamble.md#two-constitutional-aims) — Os dois fins a que este capítulo serve:
     - [Florescimento](core_00.000_preamble.md#flourishing): Seres sencientes recebem conclusões honestas e moeda sólida em que confiar;
     - [Continuidade](core_00.000_preamble.md#continuity): A independência mantém funções públicas nas mudanças de poder;
 - Princípios do Capítulo Dois:
@@ -26,7 +26,7 @@ Se uma ligação pode anular a decisão de um funcionário, o público recebe a 
   - [§19 Alinhamento de Incentivos e Captura do Sistema](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
   - [§19.3 Detecção de Desalinhamento](core_02.050_governance_incentive_application.md#193-misalignment-detection);
 - Artigos do Capítulo Quatro:
-  - [Artigo XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure);
-  - [Artigo XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits);
-  - [Artigo XVI-C Integridade do Financiamento](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity);
-  - [XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification);
+  - [Artigo XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Estrutura contra a captura*);
+  - [Artigo XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflitos de interesses, presentes e benefícios*);
+  - [Artigo XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Integridade do financiamento*);
+  - [Artigo XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Auditoria, transparência e verificação independente*);

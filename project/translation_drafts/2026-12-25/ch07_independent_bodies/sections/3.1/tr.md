@@ -7,6 +7,8 @@
 
 #### 3.1 Organın Adlandırılması
 
+*Basitçe, Anayasa bir organı bağımsız olarak adlandırdığında o organ bağımsız sayılır ve aşağıdaki bütün koşulları karşılamalıdır.*
+
 Bir organ, bu Anayasa veya belirlenmiş uygulama metni bu bölüme atıfla onu böyle adlandırdığında Bağımsız Organdır. Metin görevini belirtir. Daha sıkı koşullar ekleyebilir, standart koşulları daraltamaz.
 
 **Standart koşullar ve uygulama farkları:**

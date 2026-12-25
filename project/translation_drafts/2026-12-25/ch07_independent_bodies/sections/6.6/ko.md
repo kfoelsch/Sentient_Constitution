@@ -16,6 +16,6 @@
 
 **이해 충돌, 선물 및 냉각 기간:** 결정자와 직원은 다음 이해 충돌 최소 기준도 지킨다.
 
-- **이해관계 보유 금지:** 결정자나 고위 직원은 독립기관이 봉사하거나 지원하거나 점검하거나 측정하거나 그에 관해 결정하는 기관 또는 당사자에 [material stake](core_00.000_preamble.md#material-stake)을 보유하거나 그들을 위해 일하거나 자문하지 않는다.
-- **퇴임 후:** [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits)(*이해 충돌, 선물 및 혜택*)의 냉각 기간은 임기 중 독립기관에서의 업무가 봉사, 지원, 점검, 측정하거나 그에 관해 결정한 모든 기관 또는 당사자에 적용된다.
-- **선물과 외관상 이해 충돌:** 결정자와 직원은 [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits)(*이해 충돌, 선물 및 혜택*)의 선물·혜택 및 외관상 이해 충돌 최소 기준을 따른다.
+- **이해관계 보유 금지:** 결정자나 고위 직원은 독립기관이 봉사하거나 지원하거나 점검하거나 측정하거나 그에 관해 결정하는 기관 또는 당사자에 [실질적 이해관계](core_00.000_preamble.md#material-stake)을 보유하거나 그들을 위해 일하거나 자문하지 않는다.
+- **퇴임 후:** [제XVI-B조](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits)(*이해 충돌, 선물 및 혜택*)의 냉각 기간은 임기 중 독립기관에서의 업무가 봉사, 지원, 점검, 측정하거나 그에 관해 결정한 모든 기관 또는 당사자에 적용된다.
+- **선물과 외관상 이해 충돌:** 결정자와 직원은 [제XVI-B조](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits)(*이해 충돌, 선물 및 혜택*)의 선물·혜택 및 외관상 이해 충돌 최소 기준을 따른다.

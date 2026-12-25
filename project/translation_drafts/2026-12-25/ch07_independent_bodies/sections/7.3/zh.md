@@ -22,7 +22,7 @@
 - **公共信息办公室** ([子核心 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office)): 衡量宪法结果，编制包括人口普查在内的官方统计。 *协作对象:* 选举办公室, 公共政策办公室, 公共长远照护办公室, 公共风险办公室, 公共安全办公室, 公共披露办公室, 公共研究评估办公室, 公共薪酬补偿办公室, 公共基础设施办公室, 公共教育办公室.
 - **公共披露办公室** ([子核心 7-I](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office)): 维护试图影响为他人作决定的机构者的统一公开登记册，并对照记录核查申报。 *协作对象:* 选举办公室, 公共信息办公室, 公共领事与条约办公室, 公共采购合同办公室.
 - **公共安全办公室** ([子核心 7-F](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office)): 收集并公布事故、伤害、险情及结果数据，运行公共事件报告渠道。 *协作对象:* 公共长远照护办公室, 公共信息办公室, 公共风险办公室, 公共研究评估办公室, 公共救济与恢复办公室, 公共标准办公室, 公共根本原因评估办公室.
-- **公共情报办公室** ([子核心 7-X](subcore_07.240_public_intelligence_office.md#subcore-7-x-public-intelligence-office)): 仅用公开来源评估采纳者外部的威胁，制定审查标准并向公共机构提供安全建议。 *协作对象:* 公共风险办公室, 公共领事与条约办公室, 公共披露办公室, 特别权力审查办公室, and the defense forces.
+- **公共情报办公室** ([子核心 7-X](subcore_07.240_public_intelligence_office.md#subcore-7-x-public-intelligence-office)): 仅用公开来源评估采纳者外部的威胁，制定审查标准并向公共机构提供安全建议。 *协作对象:* 公共风险办公室, 公共领事与条约办公室, 公共披露办公室, 特别权力审查办公室, 国防力量.
 
 **治理与监督：**
 

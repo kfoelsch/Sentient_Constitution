@@ -9,4 +9,4 @@
 
 *Yalın anlatımla: Bağımsız Organ gördüğü kişisel verileri korur, görevi için gereken olguları talep edebilir, açık çalışır ve karar verir, hatalarını kamu önünde düzeltir ve dış denetçilere ve zarar verdiği herkese hesap verir.*
 
-[§3 Bir Organı Bağımsız Kılan](#3-what-makes-a-body-independent) kapsamında adı geçen her Bağımsız Organ, diğer standart gerekliliklerin yanı sıra aşağıdaki her alt bölümü karşılar.
+[§3 Bir Organı Bağımsız Kılan Nedir](#3-what-makes-a-body-independent) kapsamında adı geçen her Bağımsız Organ, diğer standart gerekliliklerin yanı sıra aşağıdaki her alt bölümü karşılar.

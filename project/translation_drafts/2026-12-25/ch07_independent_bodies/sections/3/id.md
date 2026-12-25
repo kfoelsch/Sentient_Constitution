@@ -18,4 +18,4 @@
 
 <br>
 
-*Beberapa badan memeriksa, mendanai, mengukur atau mengadili badan lain dan hanya bekerja tanpa tekanan. Bagian ini dan §§4–6 menetapkan perlindungan bersama, dan bab pembentuk hanya menambah hal khusus.*
+*Singkatnya, beberapa badan ada untuk memeriksa, mendanai, mengukur, atau mengadili yang lain, sehingga hanya berfungsi bila tak seorang pun dapat menekan mereka. Bagian ini, §4 Pendanaan yang Dilindungi, §5 Kapasitas Darurat dan Lonjakan, dan §6 Informasi, Keterbukaan, dan Akuntabilitas menetapkan perlindungan bersama: pendanaan dengan cadangan yang tak dapat dihentikan oleh sengketa anggaran, anggota yang diundi dari mereka yang lulus tes terbitan, wewenang meminta informasi yang diperlukan, tidak berbagi pengambil keputusan atau uang, privasi data pribadi yang dilihat, keputusan terbuka dan koreksi kesalahan di muka umum, audit serta gugatan dari luar, dan tiada yang boleh memerintah mereka bahkan saat darurat. Bab yang membentuk badan semacam itu mengutip bagian ini dan hanya menambah hal yang khusus bagi badan tersebut.*

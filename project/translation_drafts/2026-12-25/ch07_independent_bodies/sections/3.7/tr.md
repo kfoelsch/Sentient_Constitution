@@ -7,6 +7,7 @@
 
 #### 3.7 Forum Aileleri
 
+*Basitçe, organ davaları yargılayan bir forum ailesiyse kararları itirazla değil temyizle incelenir. Her heyet kurayla seçilen üyelerden oluşur ve hiçbir taraf onu seçemez. Her karar gerekçeleri ve her üyenin oyuyla yayımlanır. Organ bekleyen davayı tartışmaz veya kararı yayımlanan gerekçelerin ötesinde savunmaz. Dürüstlük Forumunun kendi işlemi hakkındaki itiraz veya temyiz bağımsız yedek foruma gider.*
 Forum ailesi bağımsız organ olduğunda davaları karara bağlar ve gerekler şöyle uygulanır.
 
 - **Kararlar temyizde incelenir:** inceleme [CF-16.420](corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) uyarınca yapılır, [§6.4](#64-audit-and-challenge) kapsamındaki itirazla değil. İtiraz, havuza girişin reddi, kura, koltuk haritası ve harcamalar gibi diğer bağlayıcı işlemleri kapsar.

@@ -19,7 +19,7 @@
 - **İstatistik çıktılarının kullanılabileceği alanlar:**
   - **Anayasal uyum:** kamu işinin [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims) amaçlarına ne kadar hizmet ettiğini, [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad) kapsamındaki dört görevi karşıladığını, bu Anayasanın ilkelerini izlediğini ve her duyarlı varlığı Haklar Tabanında veya üstünde tuttuğunu ölçmek;
   - **Politika ve bütçeler:** politika, bütçe, finansman formülleri ve yayımlanmış standartları belirlemek ve değerlendirmek;
-  - **Kapasite:** [§5.1 Kapasite Göstergeleri ve Eşikleri](#51-capacity-figures-and-thresholds) kapsamındaki kapasite göstergeleri ve eşikleri dahil talebi öngörmek, personel ve kapasiteyi boyutlandırmak;
+  - **Kapasite:** [§5.1 Kapasite sayıları ve eşikleri](#51-capacity-figures-and-thresholds) kapsamındaki kapasite göstergeleri ve eşikleri dahil talebi öngörmek, personel ve kapasiteyi boyutlandırmak;
   - **Süreç izleme:** [Alt çekirdek 2-A — Süreç İzleme ve İstatistiksel Süreç Kontrolü](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) uyarınca grafiğe dökmek ve bir sinyalle organın kendi sürecini incelemesini başlatmak;
   - **Risk ve sonuçlar:** risk, güvenlik ve anayasal sonuçları değerlendiren ofislerin bulgularına ve öngörülerine, politika ve program değerlendirmelerine katkı sağlamak; ve
   - **Adı belirtilen organ:** adı belirtilen bir kamu organı veya İşletici Taraf hakkındaki ölçütler, eğilimler ve süreç sinyalleri adıyla yayımlanabilir ve organın kendi düzeltmesi, denetim, belgelendirme incelemesi veya forum yoluyla işleme alınabilir.

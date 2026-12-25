@@ -14,10 +14,10 @@
 **根拠:**
 
 - 前文:
-  - [憲法四元](core_00.000_preamble.md#constitutional-tetrad):
+  - [憲法の四要素](core_00.000_preamble.md#constitutional-tetrad) — 本章が扱う側面:
     - [説明責任](definitions/apex_accountability_leg.md#accountability): 独立機関の職員も職務の使い方に責任を負う;
     - [監督](definitions/apex_oversight_leg.md#oversight): 圧力を受けない機関は権力者を検査できる;
-  - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims):
+  - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims) — 本章が資する二つの目的:
     - [繁栄](core_00.000_preamble.md#flourishing): 感覚ある存在は信頼できる誠実な結果と健全な通貨を得る;
     - [継続](core_00.000_preamble.md#continuity): 独立は権力交代時にも公共機能を保つ;
 - 第二章の原則:
@@ -26,7 +26,7 @@
   - [§19 インセンティブの整合とシステムの支配](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
   - [§19.3 不整合の検出](core_02.050_governance_incentive_application.md#193-misalignment-detection);
 - 第四章の条項:
-  - [XV-A条](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure);
-  - [XVI-B条](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits);
-  - [条 XVI-C 資金の健全性](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity);
-  - [XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification);
+  - [第XV-A条](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*支配防止の構造*);
+  - [第XVI-B条](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*利益相反、贈与および利益*);
+  - [第XVI-C条](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*資金提供の健全性*);
+  - [第XVIII条](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*監査、透明性および独立検証*);

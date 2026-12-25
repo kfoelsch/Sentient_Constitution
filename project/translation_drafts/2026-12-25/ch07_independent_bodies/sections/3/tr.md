@@ -18,4 +18,4 @@
 
 <br>
 
-*Bazı organlar diğerlerini denetler, finanse eder, ölçer veya yargılar ve baskı olmadığında çalışır. Bu bölüm ve §§4–6 ortak korumaları belirler, kurucu bölüm yalnızca özel unsurları ekler.*
+*Basitçe, bazı organlar başkalarını denetlemek, finanse etmek, ölçmek veya haklarında karar vermek için vardır ve ancak kimse onlara baskı yapamazsa çalışırlar. Bu bölüm, §4 Korunan Finansman, §5 Acil Kapasite ve Artış ile §6 Bilgi, Açıklık ve Hesap Verebilirlik ortak korumaları belirler. Bunlar bütçe kavgasıyla kesilemeyen rezervli finansman, yayımlanmış testi geçenlerden kurayla üyeler, gerekli bilgiyi isteme yetkisi, karar vericileri veya parayı paylaşmama, görülen kişisel verilerin mahremiyeti, açık kararlar ve hataların kamu önünde düzeltilmesi, dış denetim ve itiraz ile acil durumda bile kimsenin emir verememesidir. Böyle bir organı kuran bölüm bu bölüme atıf yapar ve yalnız o organa özgü hususları ekler.*

@@ -7,6 +7,7 @@
 
 #### 3.7 Các họ diễn đàn
 
+*Nói đơn giản, nếu cơ quan là họ diễn đàn xét xử vụ việc, phán quyết được xét qua kháng cáo thay vì khiếu kiện. Mỗi hội đồng gồm thành viên được rút thăm và không bên nào được chọn. Mỗi phán quyết công bố cùng lý do và phiếu của từng thành viên. Cơ quan không bàn vụ đang chờ hay bảo vệ phán quyết ngoài lý do đã công bố. Khiếu kiện hoặc kháng cáo về hành vi của chính Diễn đàn Liêm chính đến diễn đàn dự phòng độc lập.*
 Khi một họ diễn đàn là cơ quan độc lập, nó xét xử vụ việc và yêu cầu áp dụng như sau.
 
 - **Quyết định được xét qua kháng cáo:** việc xét theo [CF-16.420](corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways), không theo khiếu kiện trong [§6.4](#64-audit-and-challenge). Khiếu kiện áp dụng cho hành vi ràng buộc khác như từ chối vào nhóm, rút thăm, sơ đồ ghế và chi tiêu.

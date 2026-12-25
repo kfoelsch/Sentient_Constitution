@@ -7,6 +7,8 @@
 
 #### 3.5 Separação de Outros Órgãos Independentes
 
+*Órgãos independentes não compartilham decisores ou dinheiro, não dirigem uns aos outros nem transferem dados pessoais coletados para estatísticas, mas podem usar o trabalho publicado.*
+
 Cada órgão independente fica separado dos demais para que nenhum possa desviar o trabalho de outro. O texto designador não precisa enumerá-los.
 
 - **Assentos próprios:** cada um tem seu teste de competência, grupo e sorteio. A proibição de funções duplas em [§3.4 Remoção, Assentos e Papéis Duplos](#34-removal-seats-and-dual-roles) impede ter assento decisório em um e papel principal em outro.
