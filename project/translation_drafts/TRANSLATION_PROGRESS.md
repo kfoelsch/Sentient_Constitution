@@ -7,7 +7,7 @@ evidence and remaining work. Drafts retain source hashes and locale labels.
 At most two English source files may be active across all agents. Release a
 slot after recording the completed scope and gaps. AI-assisted drafts remain
 unreviewed until independent fluent review is recorded through the established
-process. Chapter Nine draft passes are tracked in [the current institutional alignment batch](2026-12-25/ch09_institutional_alignment/README.md). Chapter Eight draft passes are tracked in [the current system alignment batch](2026-12-25/ch08_system_alignment/README.md). Chapter Seven draft passes are tracked in [the current independent bodies batch](2026-12-25/ch07_independent_bodies/README.md). Chapter Six draft passes are tracked in [the current independence batch](2026-12-25/ch06_independence/README.md). Chapter Five draft passes are tracked in [the current charter batch](2026-12-25/ch05_charters/README.md). Chapter Three draft passes resumed on 2026-12-15 after the custodian
+process. Subcore 9-A is fully drafted in [the institution class batch](2026-12-25/ch09a_institution_class/README.md). Subcores 9-B through 9-F remain pending. Chapter Nine draft passes are tracked in [the current institutional alignment batch](2026-12-25/ch09_institutional_alignment/README.md). Chapter Eight draft passes are tracked in [the current system alignment batch](2026-12-25/ch08_system_alignment/README.md). Chapter Seven draft passes are tracked in [the current independent bodies batch](2026-12-25/ch07_independent_bodies/README.md). Chapter Six draft passes are tracked in [the current independence batch](2026-12-25/ch06_independence/README.md). Chapter Five draft passes are tracked in [the current charter batch](2026-12-25/ch05_charters/README.md). Chapter Three draft passes resumed on 2026-12-15 after the custodian
 asked to continue with subagents. Drafts remain unreviewed and unpublished.
 
 ## Chapter Nine current overview pass (2026-12-25)
@@ -30,6 +30,24 @@ file, checking its coverage, and repairing links would exceed the estimated
 work of translating and reviewing the short current overview. Old terminology
 can inform drafting. The separate subcores require their own evaluation.
 Drafts remain unreviewed and unpublished.
+
+## Chapter Nine Subcore 9-A pass (2026-12-25)
+
+Source: `subcore_09.010_institution_class_evaluation_items.md`, SHA-256
+`0001dd51af3c357b0519d7ab8810c05abf9dd7ea2016bd9f60feb22237e1f736`.
+The 4,971-word file consolidates material from the older Chapter Ten
+(20,408 words, revision and hash recorded in the overview evaluation above)
+and later subcore reorganizations. The historical published files cover the
+older chapter, with twelve source pins and seven missing pins. A line
+comparison finds 147 matching lines out of 411 current lines, including
+markup. This is a rough measure and includes moved text. The current
+placement, cross-references, section structure and scope require review.
+
+For the file placement and §§1–9, fresh drafting and selective reuse with terminology informed
+by the historical translations is estimated to require less work than
+aligning and repairing the older translations. Matching historical passages can be reused after verifying their scope and retargeting links. No published translation is changed. Drafts are unreviewed.
+
+Subcore 9-A drafts and coverage are tracked in [the current institution class batch](2026-12-25/ch09a_institution_class/README.md).
 
 ## Required evaluation for each source
 
