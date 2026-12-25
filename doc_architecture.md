@@ -1749,15 +1749,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
 
-**Two thousand three hundred and fourth move (Split the Subcore 8-A §7.1 duties table into one plain section per system class, custodian, asked in session, 2026-12-24, wording only).** The custodian said that the tables in Subcore 8-A §7 were not readable. [Subcore 8-A §7.1](subcore_08.010_system_classification.md#71-duties-by-system-class) is now *Duties by System Class*, in place of *Scaled-Duties Intensity*:
-
-- **Summary table:** the same duties and system classes, with a few words in each cell. The sections govern.
-- **One section per system class:** §7.1.1 to §7.1.5 state every duty of the old table in plain sentences, under the same four headings: overall standard, openness, checks and stepping in, and failure and recovery.
-- **Said once:** sources that apply to every system class are listed once after the summary.
-- **Matching text:** links to the old title were updated, and CS-8.305 now speaks of the duties of a system class and not of a table column.
-
-No duty changed.
-
 **Two thousand three hundred and fifth move (Name System Alignment Certification among the duties in Subcore 8-A §7.1, custodian, asked in session, 2026-12-24, wording only).** [Subcore 8-A §7.1](subcore_08.010_system_classification.md#71-duties-by-system-class) now has a certification row in its summary table and a certification entry for each system class. They restate the depth in Subcore 8-A §8.2 and the intervals in Chapter Seventeen §5 (*Review cadence*), which stay the owners. The sources for each duty are grouped in one list. No duty changed.
 
 **Two thousand three hundred and sixth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article I-C: Intergenerational Responsibility](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/ar.md), [Article XXXIII-C: Rights-Floor Attainment Path, Priorities, and Measurement](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
@@ -1859,5 +1850,14 @@ No duty changed.
 **Two thousand three hundred and fifty-second move (Repair Chapter Four draft citations, custodian, asked in session, 2026-12-25, translation drafts only).** Corrected definition filenames and restored source links in unreviewed drafts for Articles VI-B, XXVII-F, and XXXI-C. Updated draft hashes in the tracker. No rule changed. Committed.
 
 **Two thousand three hundred and fifty-third move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article III-C: Labor and Economic Floor](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iii-c-labor-and-economic-floor/ar.md), [Article IV-B: Capability-Building Education Right](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iv-b-capability-building-education-right/ar.md), [Article V-B: Cross-System Fairness and Sustainability](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-v-b-cross-system-fairness-and-sustainability/ar.md), [Article X-C: Stakeholder Role and Participation Rights](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_010_rights_part_b/article-x-c-stakeholder-role-and-participation-rights/ar.md), [Article XXII: Info-Sphere Integrity](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-info-sphere-integrity/ar.md), [Article XXII-D: Scientific Publication, Review, and Replication Integrity](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxii-d-scientific-publication-review-and-replication-integrity/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
+
+**Two thousand three hundred and fifty-fourth move (Group the duties in Subcore 8-A §7.1 into categories, custodian, asked in session, 2026-12-24).** The custodian asked for the term *intervention* in place of *stepping in*, for categories in the duties table, and for internal and external, and passive and active, auditing to be told apart. In [Subcore 8-A §7.1](subcore_08.010_system_classification.md#71-duties-by-system-class):
+
+- **Categories:** the table and the five class sections now group the duties under governance, openness, auditing, and failure and recovery. Intervention sits under governance, and process monitoring under auditing.
+- **Kinds of auditing:** a second table separates internal from external auditing, and passive (automatic) from active (carried out by sentients). Process monitoring, Automated Constitutional Auditing (CS-4.345 §7), independent audits, and System Alignment Certification already existed and are placed in it.
+- **New duty:** internal audits, from continuous audits by separate staff at Class A to a simple self-review at Class L. They never take the place of an audit that must be independent.
+- **Matching text:** [Subcore 8-B §4.5](subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class) uses the same categories and the term *intervention*.
+
+No other duty changed.
 
 **Next file:** [README.md](README.md)
