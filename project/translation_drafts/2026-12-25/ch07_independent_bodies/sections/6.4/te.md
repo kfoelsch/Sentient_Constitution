@@ -1,0 +1,12 @@
+<!-- locale: te -->
+<!-- source-file-sha256: 9afd6b9242c04da1b47bbc495a89a8182bc279127cc66e6f36f213d09c10ed8d -->
+<!-- canonical-section-sha256: 8a32bea0156edbb8e0b2e54534282ea39a76eb3890ae50b279436e89685c2028 -->
+<!-- source-title: 6.4 Audit and Challenge -->
+<!-- source-anchor: #64-audit-and-challenge -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+#### 6.4 తనిఖీ మరియు సవాలు
+
+*సరళంగా చెప్పాలంటే: బయటి తనిఖీదారులు సంస్థ లెక్కలు, పనిని పరిశీలిస్తారు, హాని పొందిన ఎవరైనా తానే ప్రభావితం కాని వేదికలో సవాలు చేయవచ్చు.*
+
+బయటివారు స్వతంత్ర సంస్థ పనిని తనిఖీ చేస్తారు, హాని పొందిన ఎవరైనా [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*తనిఖీ, పారదర్శకత, స్వతంత్ర ధృవీకరణ*) మరియు కింది మూడు ఉపవిభాగాల ప్రకారం సవాలు చేయవచ్చు.
