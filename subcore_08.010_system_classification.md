@@ -553,7 +553,7 @@ Every system class has the same kinds of duties, and the system class decides ho
 
 - **How it is run and seen:** the core duty, governance, and openness.
 - **How it is examined and protected:** auditing and security.
-- **How it copes:** failure and recovery, and the rules for shared capacity.
+- **How it copes:** failure, recovery, and continuity, and the rules for shared capacity.
 
 <a id="8-reclassification"></a>
 ### 8. Reclassification
