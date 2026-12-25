@@ -41,7 +41,7 @@ Subcore 7-G is the constitutional owner of **verified figures** and of the **aud
 **Scope:** The office:
 
 - **Checking:**
-  - verifies the figures listed in §4 (*What It Verifies*), receives audit information automatically, and audits the disclosures of members and panelists, and of other role holders where it is auditor of last resort;
+  - verifies the figures listed in §4 (*What It Verifies*), receives audit information automatically, and audits the disclosures of members and panelists, and of other role holders where it is auditor of last resort, and audits integrity control maps and integrity trigger logs;
   - audits as auditor of last resort (§5 *Audit of Last Resort*);
   - deals with figures it cannot verify (§6 *Figures It Cannot Verify*);
 - **Reporting:**
@@ -63,7 +63,7 @@ Subcore 7-G is the constitutional owner of **verified figures** and of the **aud
 - no body can start, end, or avoid a duty, or gain funds, promotions, or powers, on a figure the office has not verified or has flagged;
 - a figure that cannot be verified is read in the way that better protects those whose matters depend on it;
 - a required audit happens even where every other qualified auditor is conflicted or captured;
-- the disclosures of members and panelists are audited at random and on a stated basis, and an Integrity Forum decides what follows;
+- the disclosures of members and panelists, and the integrity control maps and integrity trigger logs of institutions, are audited at random and on a stated basis, and an Integrity Forum decides what follows;
 - no one who works for the office may hold or trade a financial interest in what it audits;
 - the office is itself audited by an auditor it does not choose; and
 - the office cannot order, sanction, or decide anything, and it is paid by none of the bodies whose figures it checks.
@@ -174,8 +174,9 @@ The office verifies these figures:
   - **The pay office's own pay:** the office places the roles of the Public Compensation Office in the pay categories of [Subcore 7-N §4 Public Pay Schedule](subcore_07.140_public_compensation_office.md#4-public-pay-schedule), by the same published rule that places every other role, and verifies their pay, so that the Public Compensation Office never sets its own pay. It places no other role;
 - **Certification and disclosures:**
   - **Certification and readiness figures,** where a forum or an affected sentient challenges them;
-  - **Process monitoring:** the statistical method of each Class B process, and the method and figures of each Class A process, under [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires); and
-  - **Disclosures:** the affiliations, dependencies, holdings, and conflicts that members and panelists of covered bodies disclose under [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), by random and pinpointed audit under [Subcore 4-F §8 Disclosure Audits](subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits). It refers an undisclosed conflict to an **Integrity** forum, which decides recusal and its consequences.
+  - **Process monitoring:** the statistical method of each Class B process, and the method and figures of each Class A process, under [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires);
+  - **Disclosures:** the affiliations, dependencies, holdings, and conflicts that members and panelists of covered bodies disclose under [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), by random and pinpointed audit under [Subcore 4-F §8 Disclosure Audits](subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits). It refers an undisclosed conflict to an **Integrity** forum, which decides recusal and its consequences; and
+  - **Integrity maps and trigger logs:** the integrity control map and integrity trigger log of each institution of Class L or higher and each covered body, by random and pinpointed audit under [Subcore 4-F §3.6 Outside Checks](subcore_04.060_integrity_triggers_enforcement.md#36-outside-checks). The office sees every log in full at any time. It does not investigate the triggers.
 
 Implementation text may add figures to the list. It may not remove one.
 
@@ -320,7 +321,7 @@ For this office:
 
 - **Public trail:** its methods, verification calendar, findings, flags, corrections, and referrals.
 - **Yearly report:** the figures it verified, the flags it raised, the corrections made, the referrals and their outcomes, and the audits of last resort it carried out.
-- **Audit of the auditor:** within each method-review interval, the office's methods and findings, and the disclosures of its own decision-makers and staff, are audited by a panel drawn by lot from every sentient who holds a [competency clearance](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) for auditing. The office does not choose its auditors. These sentients are left out of the draw:
+- **Audit of the auditor:** within each method-review interval, the office's methods and findings, its own integrity control map and integrity trigger log, and the disclosures of its own decision-makers and staff are audited by a panel drawn by lot from every sentient who holds a [competency clearance](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) for auditing. The office does not choose its auditors. These sentients are left out of the draw:
   - anyone with a conflict of interest in the office or its findings;
   - the office's decision-makers and staff, during their term and the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*); and
   - anyone who works for, or holds a material stake in, a body whose figures the office has verified or audited within the interval, or is verifying or auditing now.

@@ -26,7 +26,7 @@
 
 <br>
 
-*In plain terms: this file names the kinds of corruption and capture every institution must watch for, sets the control map and training each one keeps, says what happens when one is reported (who investigates, what fair process it gets, what may be done before anything is proven, and what can follow), and says when it becomes a misconduct case. It also keeps the gift register and funding-change log that make the gift and funding rules checkable, and says where recusal failures, outside reviews, and disclosure audits go. These are the same for every adopter.*
+*In plain terms: this file names the kinds of corruption and capture every institution must watch for, sets the control map, training, and trigger log each one keeps and who checks them from outside, says what happens when one is reported (who investigates, what fair process it gets, what may be done before anything is proven, and what can follow), and says when it becomes a misconduct case. It also keeps the gift register and funding-change log that make the gift and funding rules checkable, and says where recusal failures, outside reviews, and disclosure audits go. These are the same for every adopter.*
 
 **Purpose:** **Subcore 4-F** makes corruption, capture, and hidden influence recognized, investigated, and answered for in the same way everywhere.
 
@@ -34,9 +34,11 @@ Subcore 4-F is the constitutional owner of:
 
 - **Triggers and what follows:**
   - the **integrity trigger categories** every institution uses, each with the floor it carries;
-  - the **integrity control map** and **integrity training** that institutions of Class L or higher and covered bodies keep, each in one standard form;
   - **what a trigger sets off**: the investigating seat, the process floors (including the one statement of the no-self-judging floor for integrity matters), the limit on measures before a verified finding, and the outcomes;
   - the **bridge to misconduct designation**: when a verified trigger finding is referred under [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), and which [Subcore 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) pattern each trigger category maps to;
+- **Standing controls and outside checks:**
+  - the **integrity control map** and **integrity training** that institutions of Class L or higher and covered bodies keep, each in one standard form;
+  - the **integrity trigger log** those institutions and covered bodies keep, and the **outside checks** on their maps and logs;
 - **Gifts, funding, recusal, and audits:**
   - the **gift register, gift threshold, apparent-conflict clearance, and funding-change log** that carry [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) and [Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*);
   - the **routing of recusal failures and of external review** that carries [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*) and [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*); and
@@ -95,7 +97,8 @@ Capture rarely announces itself. It arrives as a gift, a funding cut after an un
   - [Integrity Trigger](definitions/governance_architecture.md#defa-s45-integrity-trigger); and
   - [Interested Party](definitions/governance_architecture.md#defa-s46-interested-party).
 - Downstream:
-  - [Chapter Five §5.3 What an Institutional Charter Adds](core_05.000_charters.md#53-what-an-institutional-charter-adds) (5.000 §5.3); and
+  - [Chapter Five §5.3 What an Institutional Charter Adds](core_05.000_charters.md#53-what-an-institutional-charter-adds) (5.000 §5.3);
+  - [Subcore 7-G §4.1 Figures It Verifies](subcore_07.070_public_audit_office.md#41-figures-it-verifies); and
   - [Subcore 7-I §6 Reconciliation and Pattern Flags](subcore_07.090_public_disclosure_office.md#6-reconciliation-and-pattern-flags).
 
 </details>
@@ -245,6 +248,41 @@ Every institution of Class L or higher, and every covered body of any class, tra
 - **Fairness:** a trigger is not a finding, and those accused keep the process floors of [§4 What a Trigger Sets Off](#4-what-a-trigger-sets-off).
 
 Its depth scales with the role and with material stake. Missing or poor training is the institution's failure. It does not excuse a violation, and it is never a reason to refuse a report.
+
+<a id="35-integrity-trigger-log"></a>
+
+#### 3.5 Integrity Trigger Log
+
+*In plain terms: each institution writes down every trigger raised there and what came of it. The log is not public, but the Public Audit Office can see all of it at any time, so a report cannot quietly disappear.*
+
+Every institution that keeps an integrity control map also keeps an **integrity trigger log**. Its integrity seat enters each integrity trigger when it is received, whoever raises it and wherever it is investigated:
+
+- **What an entry says:** the category, a short basis, the date received, the seat or forum that investigates, any delay of notice and the reasons for it, and the outcome with its date. An entry is corrected by a dated addition, never by deleting or overwriting it.
+- **Names:** an entry leaves out anything that would identify a reporter. It names no one accused, and points to the case file by number.
+- **Who can see it:** the log is not public. The Public Audit Office sees the whole log at any time, through a standing feed under [Chapter Seven §6.2.1 Feeds, Requests, and Response Times](core_07.000_independent_bodies.md#621-feeds-requests-and-response-times) that the institution cannot edit, delay, or filter. An Integrity Forum sees the entries that bear on a matter before it.
+- **Receipt:** a reporter who can be reached is given the number and date of the entry, and may ask the Public Audit Office to check that it was made.
+
+<a id="36-outside-checks"></a>
+
+#### 3.6 Outside Checks
+
+*In plain terms: some public offices spot certain triggers through their own work. The Public Audit Office checks that each institution's map is real and that no report was buried. It does not investigate the triggers or judge anyone.*
+
+These offices look for some of the categories from outside, and refer what they find:
+
+- [Subcore 7-I §6 Reconciliation and Pattern Flags](subcore_07.090_public_disclosure_office.md#6-reconciliation-and-pattern-flags): influence-contact concealment, and disclosure mismatch or pattern;
+- [Subcore 7-A §7 Selection-Funding Register](subcore_07.010_electoral_office.md#7-selection-funding-register): selection-funding circumvention;
+- [Subcore 7-R Public Contracting Office](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office): procurement capture; and
+- [§8 Disclosure Audits](#8-disclosure-audits): conflict concealment.
+
+For every category, the Public Audit Office audits integrity control maps and integrity trigger logs under [Subcore 7-G §4.1 Figures It Verifies](subcore_07.070_public_audit_office.md#41-figures-it-verifies):
+
+- **How audits are chosen:** some by lot each year, at a published rate that rises with the institution's class and material stake, and others only on a stated basis, such as a reporter who says a trigger was not logged.
+- **What is checked:** whether the map covers every category and its safeguards work in practice, whether every trigger was logged, and whether each one went to an independent seat and reached an outcome.
+- **What follows:** the office publishes each result, without anything that would expose a reporter, someone accused, or a way around a safeguard. It refers a missing or false map, a trigger left out of the log, and a trigger left without investigation to an **Integrity** forum, or to the backup forum of [§7 Recusal Failures and Review Routing](#7-recusal-failures-and-review-routing) where that applies.
+- **The office's own map and log:** they are audited by the panel of [Subcore 7-G §9 Records, Audit, and Challenge](subcore_07.070_public_audit_office.md#9-records-audit-and-challenge), which sees them in full, never by the office itself.
+
+Leaving a trigger out of the log, or altering an entry, to hide it is itself an integrity trigger. Outside audits change nothing in [§4 What a Trigger Sets Off](#4-what-a-trigger-sets-off): the same seat or forum still investigates and decides.
 
 <a id="4-what-a-trigger-sets-off"></a>
 
