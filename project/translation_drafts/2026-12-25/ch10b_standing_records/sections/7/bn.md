@@ -35,7 +35,7 @@
     - [Subcore 6-A — **Subcore 6-A §3** *Seat Placement and Functional Separation*](subcore_06.010_constitutional_lanes.md#3-seat-placement-and-functional-separation) (*ভূমিকা মানচিত্রে আবশ্যিক আসন স্থাপন ও কর্তব্য পৃথকীকরণ*);
     - **CI-6.205 §2** (*কার্যকরী পৃথকীকরণ ও প্রাতিষ্ঠানিক আসন স্থাপন*);
     - **CI-6.205 §3** (*কর্তৃত্বের ধারা ও অর্পণ নিয়ন্ত্রণ*);
-    - [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries) — ভুল আসনের নিয়মসহ চারটি নথি আসন, الأنواع 1–4;
+    - [উপখণ্ড 6-A §7 আসনের তালিকা — প্রক্রিয়াগত ভূমিকার ধরন ও কার্যকরী সীমানা](subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries) — ভুল আসনের নিয়মসহ চারটি নথি আসন, ধরন 1–4;
   - **তদন্ত ও ব্যাকআপ:**
     - [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation) ও
     - **CF-16.435 §9** (*নথি, প্রেরণ ও ব্যাকআপ পথ*) যাচাইকৃত ফল হস্তান্তরের জন্য;
