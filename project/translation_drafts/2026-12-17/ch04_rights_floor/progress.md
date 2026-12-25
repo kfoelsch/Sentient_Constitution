@@ -76,6 +76,7 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article I: Environmental Survival](core_04.000_rights_part_a.md#article-i-environmental-survival) | 19/19 | drafted_unreviewed |
 | [Article II-C: Designed Obsolescence and Incentive Discipline](core_04.000_rights_part_a.md#article-ii-c-designed-obsolescence-and-incentive-discipline) | 19/19 | drafted_unreviewed |
 | [Article XII-B: Non-Imposition and Consent in Association](core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) | 19/19 | drafted_unreviewed |
+| [Article II-D: Post-Sale Access and Subscription Integrity](core_04.000_rights_part_a.md#article-ii-d-post-sale-access-and-subscription-integrity) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
@@ -83,7 +84,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | --- | ---: | --- |
 | [Article I-B: Ecological Footprint and Transparency](core_04.000_rights_part_a.md#article-i-b-ecological-footprint-and-transparency) | 0/19 | needs_comparison |
 | [Article II: Material Stewardship and Durable-Use Integrity](core_04.000_rights_part_a.md#article-ii-material-stewardship-and-durable-use-integrity) | 0/19 | needs_comparison |
-| [Article II-D: Post-Sale Access and Subscription Integrity](core_04.000_rights_part_a.md#article-ii-d-post-sale-access-and-subscription-integrity) | 0/19 | needs_comparison |
 | [Article III: Survival and Essential Access](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) | 0/19 | needs_comparison |
 | [Article III-A: Survival](core_04.000_rights_part_a.md#article-iii-a-survival) | 0/19 | needs_comparison |
 | [Article III-B: Bodily-Maintenance and Healthcare Access](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) | 0/19 | needs_comparison |

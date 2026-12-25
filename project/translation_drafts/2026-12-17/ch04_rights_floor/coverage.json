@@ -6362,33 +6362,109 @@
       "source_title": "Article II-D: Post-Sale Access and Subscription Integrity",
       "source_anchor": "#article-ii-d-post-sale-access-and-subscription-integrity",
       "source_file_sha256": "65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc",
-      "source_section_sha256": "e2331d409b8669d564b4476416300db82bea16dd3c492d458e47b3a83850d1c4",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "source_section_sha256": "3e9265cdd3d5ff8b23efeef836951d4e768a84455298fbf531b1ffa68885f59f",
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-d-post-sale-access-and-subscription-integrity/ar.md",
+          "draft_sha256": "8335add5e204d3bf7435dd09889d9f6124ac9a50948763ce38011a8518797dcc"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-d-post-sale-access-and-subscription-integrity/bn.md",
+          "draft_sha256": "c75da8b0396961570384beec1d5504c92dadabbb4e61ee7a5a1509abd5732f7e"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-d-post-sale-access-and-subscription-integrity/es.md",
+          "draft_sha256": "bc53130f3beacda86b12c72613845591c65c881432225aefb102640ec070039f"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-d-post-sale-access-and-subscription-integrity/fa.md",
+          "draft_sha256": "35193ba63e92e55f0dda214ccfc30ce9e3110c847eb3600d3b35c574cdb7477f"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-d-post-sale-access-and-subscription-integrity/fr.md",
+          "draft_sha256": "93e1a2ae6249b3d1350ec798f824650d6c703ab1edd114d7e3db92d65811d2a7"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-d-post-sale-access-and-subscription-integrity/hi.md",
+          "draft_sha256": "46d2a34c0226b70f528fc0a4eea7bafb0c10ea0b4a8b61bf293577abaef881ed"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-d-post-sale-access-and-subscription-integrity/id.md",
+          "draft_sha256": "54d6b4d66095d7a9ce7a87f6e254650826151a3fda04b38a35ef87200eec1e72"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-d-post-sale-access-and-subscription-integrity/ja.md",
+          "draft_sha256": "8530a6cf78706843f4a8e9e78cf7abe2b8f61dc83939127ac336dbd00d2cb466"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-d-post-sale-access-and-subscription-integrity/ko.md",
+          "draft_sha256": "a14765834caee32bb65e1aa2b0ce894aba5964754c95e943e8ea117702ecf34c"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-d-post-sale-access-and-subscription-integrity/mr.md",
+          "draft_sha256": "53f52d274449c7c10265bec6e7bd9b8b4496ce705b14eaa6a0472d3b77c1bda9"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-d-post-sale-access-and-subscription-integrity/pt.md",
+          "draft_sha256": "b604d06ae222e7a5f6c6da1ac79012305e9aa7ea70649c892ae463c0bbaffc0a"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-d-post-sale-access-and-subscription-integrity/ru.md",
+          "draft_sha256": "50a89572a75109b0971edf46192ec871410e75d08ff012e6be9e2417e5649ab3"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-d-post-sale-access-and-subscription-integrity/ta.md",
+          "draft_sha256": "2ef6414e9f1fc4953f0d86ca65244aabfdb146ac3c3292d49850b8adba3b713e"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-d-post-sale-access-and-subscription-integrity/te.md",
+          "draft_sha256": "0e915f7ad42e3011a5b48e92da1b3d2fe0fafa42ef3df97a7ee2d129c0c8178b"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-d-post-sale-access-and-subscription-integrity/th.md",
+          "draft_sha256": "e05f3140d8a5be0b103c174facecb3acc6e9e673bd1c8d50a6cb377206f44e5d"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-d-post-sale-access-and-subscription-integrity/tr.md",
+          "draft_sha256": "03c3018046129bd932023023ba7b5baa7b49e2602bf7112f6b7469d6c8475bd5"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-d-post-sale-access-and-subscription-integrity/ur.md",
+          "draft_sha256": "bad80fbf7cda34c8f57c40e8dcafbd2ae30df1d3f5e3573f85dab03e9c6e976e"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-d-post-sale-access-and-subscription-integrity/vi.md",
+          "draft_sha256": "16a624b5714f40de855a8953649bf238a29fb1d6a97b4023b2a2b84ad97ec3e0"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-d-post-sale-access-and-subscription-integrity/zh.md",
+          "draft_sha256": "4c2e9e98eb20cede16b2927b4ea17ef9eb6f972b2094b88ced1bdab27fb9c829"
+        }
+      }
     },
     "article-ii-e-data-handling-and-network-dependency": {
       "source_file": "core_04.000_rights_part_a.md",
