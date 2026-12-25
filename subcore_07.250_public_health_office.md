@@ -411,7 +411,7 @@ Where the steps in §7.3 (*Shortages and Supply of Last Resort*) will not end a 
 
 <br>
 
-*In plain terms: keeping sentients well costs less, and spares more suffering, than treating them once they are sick. So the office puts prevention first, makes preventive care free and easy to reach, and funds programs in communities that help sentients stay healthy. Mental health counts as health: it gets the same footing as physical health, and a sentient in crisis is met by trained health responders. Everyone gets the chance to learn the signs of common mental-health conditions, and how to tell a healthy relationship or place from a harmful one.*
+*In plain terms: keeping sentients well costs less, and spares more suffering, than treating them once they are sick. So the office puts prevention first, counts education as preventive care, makes preventive care free and easy to reach, and funds programs in communities that help sentients stay healthy. Mental health counts as health: it gets the same footing as physical health, and a sentient in crisis is met by trained health responders. Everyone gets the chance to learn the signs of common mental-health conditions, and how to tell a healthy relationship or place from a harmful one.*
 
 The office puts prevention first, and treats mental health as part of health, under the five subsections below.
 
@@ -420,7 +420,10 @@ The office puts prevention first, and treats mental health as part of health, un
 
 The office gives prevention priority on these terms:
 
-- **Priority in planning:** in its plans and budget requests it gives priority to preventive care, such as vaccination, screening, early detection, and support for healthy living, wherever published evidence shows that it prevents more harm for its cost than later treatment;
+- **Priority in planning:** in its plans and budget requests it gives priority to preventive care for the body and the mind alike, wherever published evidence shows that it prevents more harm for its cost than later treatment:
+  - **For the body:** such as vaccination, screening, early detection, and support for healthy living;
+  - **For the mind:** such as screening for traumatic stress, anxiety, depression, and other common conditions, counseling before a problem becomes a crisis, and early support after assault, loss, or disaster; and
+  - **Education is preventive care:** teaching sentients to care for body and mind, including mental health education under §8.5 (*Mental Health Education*), has the same priority and is on the preventive services list;
 - **The preventive services list:** it keeps a published list of preventive services, chosen and revised in public on evidence rated by the Public Research Evaluation Office, in the same way as the essential medicines list of §7.1 (*The Essential Medicines List*); and
 - **Costs avoided shown:** with each budget request it publishes what its prevention work cost, the illness and treatment costs it estimates were avoided, and the method and confidence behind each estimate.
 

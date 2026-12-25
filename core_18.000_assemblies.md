@@ -256,9 +256,10 @@ Where an emergency leaves sentients short of goods they need for survival, healt
 Every tier that may declare an emergency keeps an **emergency response reserve**, so that help never waits for a budget vote:
 
 - **Building the reserve:**
-  - **Held apart:** the [Subcore 7-U Public Reserve Office](subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office) holds it in the tier's name, under the safeguards of *Keeping it safe* in [Chapter Seven §4.2 The Reserve](core_07.000_independent_bodies.md#42-the-reserve);
-  - **Sized by evidence:** its target and its monthly contributions follow a published method based on what past emergencies cost and what likely ones would cost, verified by the Public Audit Office; and
-  - **Never raided:** in calm times it is not lent, pledged, or spent on anything else.
+  - **Held apart and never raided:** the [Subcore 7-U Public Reserve Office](subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office) holds it in the tier's name, under the safeguards of *Keeping it safe* in [Chapter Seven §4.2 The Reserve](core_07.000_independent_bodies.md#42-the-reserve). Outside an emergency it is not lent, pledged, or spent;
+  - **Two-year minimum:** it holds at least the **emergency reserve minimum**, which is two years of the tier's expected response costs. The tier may set a higher target, never a lower one;
+  - **Sized by evidence:** expected costs follow a published method based on what past emergencies cost and what likely ones would cost, counting rare and severe ones, and verified by the Public Audit Office; and
+  - **Built month by month:** it reaches the minimum by equal monthly contributions, on the schedule *Building up* in [Chapter Seven §4.2 The Reserve](core_07.000_independent_bodies.md#42-the-reserve) sets for a body's reserve.
 - **Unlocking it:**
   - **Automatic emergencies:** an automatic health emergency unlocks it at once, with no vote;
   - **Declared emergencies:** a declaration unlocks what the response needs until the assembly must confirm it, and confirmation unlocks the rest. If the declaration lapses or is revoked, no new draw is made, and costs already owed are still paid; and
@@ -266,7 +267,7 @@ Every tier that may declare an emergency keeps an **emergency response reserve**
 - **Spending it:**
   - **On the response only:** it pays for the type's powers and for what they owe to sentients, such as rescue, shelter, supplies, care, support during isolation, production orders, and compensation for what is requisitioned;
   - **In the open:** each draw is published as it is made, with its amount, purpose, and payee, and the Public Audit Office audits them all afterward; and
-  - **Restored:** it is refilled on a published schedule once the emergency ends.
+  - **Restored:** an emergency may draw it below the minimum. Once the emergency ends, it is refilled to the minimum by monthly contributions on a published schedule.
 - **When it runs out:** the response continues. The tier funds the rest at once, and may borrow under [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession). A higher tier helps from its own reserve where the lower tier cannot pay.
 
 <a id="87-what-is-never-allowed"></a>

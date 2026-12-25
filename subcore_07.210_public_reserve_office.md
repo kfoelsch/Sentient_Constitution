@@ -45,7 +45,7 @@ Subcore 7-U is the constitutional owner of the **custody of every Independent Bo
 - **Its work:**
   - holds each body's reserves in its own account within one pool (§4 *Holding the Reserves*);
   - holds each tier's emergency response reserve under [Chapter Eighteen §8.6 Unlocking Reserve Funding](core_18.000_assemblies.md#86-unlocking-reserve-funding), on the same terms as a body's reserve, with the tier in the place of the body;
-  - receives and tracks each scheduled contribution (§5 *Receiving Contributions*); and
+  - receives and tracks each scheduled contribution, and watches whether each tier's emergency money is ready (§5 *Receiving Contributions*); and
   - releases reserve funds to a body by rule (§6 *Releasing Funds*);
 - **Its bounds:**
   - works within firm limits on its power (§7 *Limits on Its Power*);
@@ -181,7 +181,12 @@ The pool is invested for safety, not for gain:
 
 <br>
 
-*In plain terms: the office watches every monthly payment into every reserve, says at once in public when one is missed or short, and tells the Public Tax Office when an account reaches its target, so that no more is collected for it.*
+*In plain terms: the office watches every monthly payment into every reserve, says at once in public when one is missed or short, and tells the Public Tax Office when an account reaches its target, so that no more is collected for it. It also warns early when a community's emergency money is running low.*
+
+The office tracks contributions, and watches whether each tier's emergency money is ready, under the two subsections below.
+
+<a id="51-tracking-contributions"></a>
+#### 5.1 Tracking Contributions
 
 The office tracks each contribution on these terms:
 
@@ -189,6 +194,16 @@ The office tracks each contribution on these terms:
 - **Missed or short:** where a scheduled contribution does not arrive in full by its due date, the office publishes the shortfall at once and notifies the body, the Public Tax Office, and the Public Audit Office. The shortfall is a missed window under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate);
 - **No lump sums in place of months:** a later lump sum is credited, but the office still reports the months it replaced as missed; and
 - **At target:** it tells the Public Tax Office at once when an account reaches its target, so that scheduled contributions stop, and when a draw or a rise in the floor puts it back below target, so that they resume.
+
+<a id="52-watching-emergency-funding"></a>
+#### 5.2 Watching Emergency Funding
+
+The office watches whether each tier could pay for an emergency today, on these terms:
+
+- **Years covered:** it publishes, and keeps current, how long each emergency response reserve would last at the tier's expected response costs, beside the emergency reserve minimum of [Chapter Eighteen §8.6 Unlocking Reserve Funding](core_18.000_assemblies.md#86-unlocking-reserve-funding);
+- **Early warning:** when a reserve is below its minimum, or is on course to fall below it, the office publishes a warning at once and notifies the tier's assembly, the Public Tax Office, the Public Audit Office, and the Public Risk Office;
+- **Payment tested:** it tests in each [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) that it can pay a draw on the day it is asked, publishes the result, and fixes what fails; and
+- **Money only:** it does not judge a tier's plans, stocks, or staff, so that the office holding the money never gains a lever over how the money is used.
 
 <a id="6-releasing-funds"></a>
 ### 6. Releasing Funds
@@ -283,6 +298,7 @@ These apply in full:
 
 For this office:
 
+- **Emergency funding:** how long each emergency response reserve would last, and the result of each payment test.
 - **Public trail:** each account's balance, minimum, target, and schedule; each contribution, missed month, and release; the investment policy and what the pool holds; the pool's returns; and the office's costs.
 - **Challenge:** a body whose reserve the office holds, a payer, or any sentient affected by the office's acts, including a refusal or delay to release funds, may challenge them before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) on a Tier A window.
 

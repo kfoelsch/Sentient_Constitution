@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-25T15:57:18+00:00",
+  "generated_at": "2026-12-25T16:04:14+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -871,9 +871,9 @@
       ]
     },
     "core_18.000_assemblies.md": {
-      "total_lines": 444,
+      "total_lines": 445,
       "sections": [
-        {"header":"CHAPTER EIGHTEEN: ASSEMBLIES","level":1,"line_start":2,"line_end":444,"anchor":"#chapter-twenty-three-assemblies"},
+        {"header":"CHAPTER EIGHTEEN: ASSEMBLIES","level":1,"line_start":2,"line_end":445,"anchor":"#chapter-twenty-three-assemblies"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":40,"line_end":60,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Assemblies Exist","level":3,"line_start":61,"line_end":84,"anchor":"#2-why-assemblies-exist"},
         {"header":"3. What Assemblies Decide","level":3,"line_start":85,"line_end":104,"anchor":"#3-what-assemblies-decide"},
@@ -881,26 +881,26 @@
         {"header":"5. How Assemblies Decide","level":3,"line_start":118,"line_end":137,"anchor":"#5-how-assemblies-decide"},
         {"header":"6. Executives","level":3,"line_start":138,"line_end":150,"anchor":"#6-executives"},
         {"header":"7. Community Referendums","level":3,"line_start":151,"line_end":164,"anchor":"#7-community-referendums"},
-        {"header":"8. Emergencies","level":3,"line_start":165,"line_end":299,"anchor":"#8-emergencies"},
+        {"header":"8. Emergencies","level":3,"line_start":165,"line_end":300,"anchor":"#8-emergencies"},
         {"header":"8.1 Emergency Types and Their Powers","level":4,"line_start":172,"line_end":191,"anchor":"#81-emergency-types-and-their-powers"},
         {"header":"8.2 Declaring and Confirming","level":4,"line_start":192,"line_end":200,"anchor":"#82-declaring-and-confirming"},
         {"header":"8.3 Emergencies That Start Automatically","level":4,"line_start":201,"line_end":210,"anchor":"#83-emergencies-that-start-automatically"},
         {"header":"8.4 Automatic Health Measures","level":4,"line_start":211,"line_end":230,"anchor":"#84-automatic-health-measures"},
         {"header":"8.5 Emergency Production Orders","level":4,"line_start":231,"line_end":253,"anchor":"#85-emergency-production-orders"},
-        {"header":"8.6 Unlocking Reserve Funding","level":4,"line_start":254,"line_end":272,"anchor":"#86-unlocking-reserve-funding"},
-        {"header":"8.7 What Is Never Allowed","level":4,"line_start":273,"line_end":290,"anchor":"#87-what-is-never-allowed"},
-        {"header":"8.8 Ending, Challenge, and Afterward","level":4,"line_start":291,"line_end":299,"anchor":"#88-ending-challenge-and-afterward"},
-        {"header":"9. Limits on Every Assembly","level":3,"line_start":300,"line_end":311,"anchor":"#9-limits-on-every-assembly"},
-        {"header":"10. Members' Pay","level":3,"line_start":312,"line_end":361,"anchor":"#10-members-pay"},
-        {"header":"10.1 The Three Parts","level":4,"line_start":323,"line_end":333,"anchor":"#101-the-three-parts"},
-        {"header":"10.2 The Bond Part","level":4,"line_start":334,"line_end":344,"anchor":"#102-the-bond-part"},
-        {"header":"10.3 The Outcome Part","level":4,"line_start":345,"line_end":352,"anchor":"#103-the-outcome-part"},
-        {"header":"10.4 Balancing the Stake","level":4,"line_start":353,"line_end":361,"anchor":"#104-balancing-the-stake"},
-        {"header":"11. Foreign Affairs, Treaties, and Diplomatic Service","level":3,"line_start":362,"line_end":410,"anchor":"#11-foreign-affairs-treaties-and-diplomatic-service"},
-        {"header":"11.1 Conduct of Foreign Policy and Diplomatic Service","level":4,"line_start":380,"line_end":391,"anchor":"#111-conduct-of-foreign-policy-and-diplomatic-service"},
-        {"header":"11.2 Treaties and International Agreements","level":4,"line_start":392,"line_end":402,"anchor":"#112-treaties-and-international-agreements"},
-        {"header":"11.3 Consular Protection Abroad","level":4,"line_start":403,"line_end":410,"anchor":"#113-consular-protection-abroad"},
-        {"header":"12. Statistical Process Control in Assemblies","level":3,"line_start":411,"line_end":444,"anchor":"#12-statistical-process-control-in-assemblies"}
+        {"header":"8.6 Unlocking Reserve Funding","level":4,"line_start":254,"line_end":273,"anchor":"#86-unlocking-reserve-funding"},
+        {"header":"8.7 What Is Never Allowed","level":4,"line_start":274,"line_end":291,"anchor":"#87-what-is-never-allowed"},
+        {"header":"8.8 Ending, Challenge, and Afterward","level":4,"line_start":292,"line_end":300,"anchor":"#88-ending-challenge-and-afterward"},
+        {"header":"9. Limits on Every Assembly","level":3,"line_start":301,"line_end":312,"anchor":"#9-limits-on-every-assembly"},
+        {"header":"10. Members' Pay","level":3,"line_start":313,"line_end":362,"anchor":"#10-members-pay"},
+        {"header":"10.1 The Three Parts","level":4,"line_start":324,"line_end":334,"anchor":"#101-the-three-parts"},
+        {"header":"10.2 The Bond Part","level":4,"line_start":335,"line_end":345,"anchor":"#102-the-bond-part"},
+        {"header":"10.3 The Outcome Part","level":4,"line_start":346,"line_end":353,"anchor":"#103-the-outcome-part"},
+        {"header":"10.4 Balancing the Stake","level":4,"line_start":354,"line_end":362,"anchor":"#104-balancing-the-stake"},
+        {"header":"11. Foreign Affairs, Treaties, and Diplomatic Service","level":3,"line_start":363,"line_end":411,"anchor":"#11-foreign-affairs-treaties-and-diplomatic-service"},
+        {"header":"11.1 Conduct of Foreign Policy and Diplomatic Service","level":4,"line_start":381,"line_end":392,"anchor":"#111-conduct-of-foreign-policy-and-diplomatic-service"},
+        {"header":"11.2 Treaties and International Agreements","level":4,"line_start":393,"line_end":403,"anchor":"#112-treaties-and-international-agreements"},
+        {"header":"11.3 Consular Protection Abroad","level":4,"line_start":404,"line_end":411,"anchor":"#113-consular-protection-abroad"},
+        {"header":"12. Statistical Process Control in Assemblies","level":3,"line_start":412,"line_end":445,"anchor":"#12-statistical-process-control-in-assemblies"}
       ]
     },
     "core_19.000_enforcement.md": {
@@ -1826,9 +1826,9 @@
       ]
     },
     "subcore_07.210_public_reserve_office.md": {
-      "total_lines": 323,
+      "total_lines": 339,
       "sections": [
-        {"header":"SUBCORE 7-U: PUBLIC RESERVE OFFICE","level":1,"line_start":2,"line_end":323,"anchor":"#subcore-7-u-public-reserve-office"},
+        {"header":"SUBCORE 7-U: PUBLIC RESERVE OFFICE","level":1,"line_start":2,"line_end":339,"anchor":"#subcore-7-u-public-reserve-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":70,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Reserve Office Exists","level":3,"line_start":71,"line_end":93,"anchor":"#2-why-the-public-reserve-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":94,"line_end":128,"anchor":"#3-independence-and-placement"},
@@ -1838,12 +1838,14 @@
         {"header":"4.1 Who Owns What","level":4,"line_start":146,"line_end":154,"anchor":"#41-who-owns-what"},
         {"header":"4.2 Out of the Payer's Reach","level":4,"line_start":155,"line_end":162,"anchor":"#42-out-of-the-payers-reach"},
         {"header":"4.3 How It Is Invested","level":4,"line_start":163,"line_end":171,"anchor":"#43-how-it-is-invested"},
-        {"header":"5. Receiving Contributions","level":3,"line_start":172,"line_end":193,"anchor":"#5-receiving-contributions"},
-        {"header":"6. Releasing Funds","level":3,"line_start":194,"line_end":219,"anchor":"#6-releasing-funds"},
-        {"header":"7. Limits on Its Power","level":3,"line_start":220,"line_end":241,"anchor":"#7-limits-on-its-power"},
-        {"header":"8. Working with Other Bodies","level":3,"line_start":242,"line_end":263,"anchor":"#8-working-with-other-bodies"},
-        {"header":"9. Records, Audit, and Challenge","level":3,"line_start":264,"line_end":289,"anchor":"#9-records-audit-and-challenge"},
-        {"header":"10. Statistical Process Control","level":3,"line_start":290,"line_end":323,"anchor":"#10-statistical-process-control"}
+        {"header":"5. Receiving Contributions","level":3,"line_start":172,"line_end":208,"anchor":"#5-receiving-contributions"},
+        {"header":"5.1 Tracking Contributions","level":4,"line_start":189,"line_end":198,"anchor":"#51-tracking-contributions"},
+        {"header":"5.2 Watching Emergency Funding","level":4,"line_start":199,"line_end":208,"anchor":"#52-watching-emergency-funding"},
+        {"header":"6. Releasing Funds","level":3,"line_start":209,"line_end":234,"anchor":"#6-releasing-funds"},
+        {"header":"7. Limits on Its Power","level":3,"line_start":235,"line_end":256,"anchor":"#7-limits-on-its-power"},
+        {"header":"8. Working with Other Bodies","level":3,"line_start":257,"line_end":278,"anchor":"#8-working-with-other-bodies"},
+        {"header":"9. Records, Audit, and Challenge","level":3,"line_start":279,"line_end":305,"anchor":"#9-records-audit-and-challenge"},
+        {"header":"10. Statistical Process Control","level":3,"line_start":306,"line_end":339,"anchor":"#10-statistical-process-control"}
       ]
     },
     "subcore_07.220_public_education_office.md": {
@@ -1913,9 +1915,9 @@
       ]
     },
     "subcore_07.250_public_health_office.md": {
-      "total_lines": 632,
+      "total_lines": 635,
       "sections": [
-        {"header":"SUBCORE 7-Y: PUBLIC HEALTH OFFICE","level":1,"line_start":2,"line_end":632,"anchor":"#subcore-7-y-public-health-office"},
+        {"header":"SUBCORE 7-Y: PUBLIC HEALTH OFFICE","level":1,"line_start":2,"line_end":635,"anchor":"#subcore-7-y-public-health-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":82,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Health Office Exists","level":3,"line_start":83,"line_end":117,"anchor":"#2-why-the-public-health-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":118,"line_end":152,"anchor":"#3-independence-and-placement"},
@@ -1941,17 +1943,17 @@
         {"header":"7.2 Prices and Purchasing","level":4,"line_start":372,"line_end":381,"anchor":"#72-prices-and-purchasing"},
         {"header":"7.3 Shortages and Supply of Last Resort","level":4,"line_start":382,"line_end":391,"anchor":"#73-shortages-and-supply-of-last-resort"},
         {"header":"7.4 Emergency Production","level":4,"line_start":392,"line_end":401,"anchor":"#74-emergency-production"},
-        {"header":"8. Preventive Care and Mental Health","level":3,"line_start":402,"line_end":490,"anchor":"#8-preventive-care-and-mental-health"},
-        {"header":"8.1 Prevention First","level":4,"line_start":419,"line_end":427,"anchor":"#81-prevention-first"},
-        {"header":"8.2 Removing Barriers","level":4,"line_start":428,"line_end":437,"anchor":"#82-removing-barriers"},
-        {"header":"8.3 Community Programs","level":4,"line_start":438,"line_end":450,"anchor":"#83-community-programs"},
-        {"header":"8.4 Mental Health","level":4,"line_start":451,"line_end":467,"anchor":"#84-mental-health"},
-        {"header":"8.5 Mental Health Education","level":4,"line_start":468,"line_end":490,"anchor":"#85-mental-health-education"},
-        {"header":"9. Public Guidance","level":3,"line_start":491,"line_end":511,"anchor":"#9-public-guidance"},
-        {"header":"10. Limits on Its Power","level":3,"line_start":512,"line_end":533,"anchor":"#10-limits-on-its-power"},
-        {"header":"11. Working with Other Bodies","level":3,"line_start":534,"line_end":564,"anchor":"#11-working-with-other-bodies"},
-        {"header":"12. Records, Audit, and Challenge","level":3,"line_start":565,"line_end":590,"anchor":"#12-records-audit-and-challenge"},
-        {"header":"13. Statistical Process Control","level":3,"line_start":591,"line_end":632,"anchor":"#13-statistical-process-control"}
+        {"header":"8. Preventive Care and Mental Health","level":3,"line_start":402,"line_end":493,"anchor":"#8-preventive-care-and-mental-health"},
+        {"header":"8.1 Prevention First","level":4,"line_start":419,"line_end":430,"anchor":"#81-prevention-first"},
+        {"header":"8.2 Removing Barriers","level":4,"line_start":431,"line_end":440,"anchor":"#82-removing-barriers"},
+        {"header":"8.3 Community Programs","level":4,"line_start":441,"line_end":453,"anchor":"#83-community-programs"},
+        {"header":"8.4 Mental Health","level":4,"line_start":454,"line_end":470,"anchor":"#84-mental-health"},
+        {"header":"8.5 Mental Health Education","level":4,"line_start":471,"line_end":493,"anchor":"#85-mental-health-education"},
+        {"header":"9. Public Guidance","level":3,"line_start":494,"line_end":514,"anchor":"#9-public-guidance"},
+        {"header":"10. Limits on Its Power","level":3,"line_start":515,"line_end":536,"anchor":"#10-limits-on-its-power"},
+        {"header":"11. Working with Other Bodies","level":3,"line_start":537,"line_end":567,"anchor":"#11-working-with-other-bodies"},
+        {"header":"12. Records, Audit, and Challenge","level":3,"line_start":568,"line_end":593,"anchor":"#12-records-audit-and-challenge"},
+        {"header":"13. Statistical Process Control","level":3,"line_start":594,"line_end":635,"anchor":"#13-statistical-process-control"}
       ]
     },
     "subcore_08.010_system_classification.md": {
