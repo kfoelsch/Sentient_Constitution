@@ -18,7 +18,7 @@
 
 <br>
 
-*En términos sencillos: cambiar el nombre del puesto no crea independencia. Quien verifica o revisa no es independiente si el senciente o cargo que busca el resultado puede dirigirle, destituirle, recompensarle, castigarle o revocarle en silencio la decisión sobre ese acto.*
+*En términos sencillos: cambiar el nombre del puesto no crea independencia. Una autoridad verificadora o una persona revisora no es independiente si la entidad sintiente o la oficina que busca el resultado puede dirigirla, destituirla, recompensarla, castigarla o revocar discretamente su decisión sobre ese acto.*
 
 La independencia funcional se determina por la autoridad y el control reales, no por las etiquetas. Para un mismo acto:
 
@@ -27,6 +27,6 @@ La independencia funcional se determina por la autoridad y el control reales, no
 - quien esté en conflicto como titular del registro debe transferirlo, con todo su historial de auditoría, al sustituto publicado; no debe decidir el conflicto ni abandonar la custodia; y
 - la recusación elimina la autoridad sobre el acto; no transfiere el puesto a quien lo solicitó, a la línea de reporte de esa persona ni a quien esté más cerca.
 
-Traza la [Línea de Control Material](definitions/governance_architecture.md#defa-s48-material-control-line) para el acto concreto. La infraestructura compartida, el apoyo administrativo o los antecedentes de nombramiento no establecen por sí solos esa línea, pero tales arreglos no deben impedir en la práctica el juicio independiente.
+Trace la [Línea de Control Material](definitions/governance_architecture.md#defa-s48-material-control-line) correspondiente al acto en cuestión. La infraestructura compartida, el apoyo administrativo o el historial de nombramientos no establecen por sí solos esa línea, pero esos acuerdos no deben menoscabar el juicio independiente en la práctica.
 
-No basta para satisfacer la independencia una segunda firma, un comité nominal, una etiqueta interna o una certificación generada por una herramienta si la supuesta comprobación carece de autoridad, acceso a las pruebas, libertad frente al control material o capacidad real para denegar y remitir.
+La independencia no se satisface con una segunda firma, un comité nominal, una etiqueta interna ni una certificación generada por una herramienta si la instancia supuestamente verificadora carece de autoridad, acceso a las pruebas, libertad frente al control material o capacidad real para rechazar y remitir el asunto.

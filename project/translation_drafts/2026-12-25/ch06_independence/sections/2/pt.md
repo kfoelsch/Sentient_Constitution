@@ -15,7 +15,7 @@ Várias áreas chegaram independentemente à mesma ideia.
 
 - **Contabilidade e controle interno:** Empresas e auditores dividem a autorização de uma transação, seu registro, a guarda dos ativos e a conciliação das contas para que um funcionário não possa tomar dinheiro e ocultá-lo. Estruturas como COSO incluem a separação de funções nos controles básicos.
 - **Separação de poderes no governo:** Montesquieu argumentou em O Espírito das Leis (1748) que a liberdade corre perigo quando um só órgão cria, executa e julga as leis. James Madison defendeu no Federalista nº 51 (1788) um desenho em que cada ramo pode resistir aos demais. Muitas constituições dividiram o poder de modo semelhante.
-- **O que ocorre sem separação:** Em 1995, no Barings Bank, Nick Leeson dirigia a mesa de operações de Singapura e o escritório que liquidava e registrava suas operações. Ocultou perdas numa conta secreta. Uma auditoria interna de 1994 apontara a função dupla como grande risco, mas a direção a manteve. O banco desabou em fevereiro de 1995 com perdas de cerca de 2,2 bilhões de dólares de Singapura e foi vendido ao ING.
+- **O que ocorre sem separação:** Em 1995, no Barings Bank, Nick Leeson dirigia a mesa de operações de Singapura e o escritório que liquidava e registrava suas operações. Ocultou perdas numa conta secreta. Uma auditoria interna de 1994 apontara a função dupla como grande risco, mas a direção a manteve. O banco desabou em fevereiro de 1995 com perdas de cerca de 2,2 bilhões de dólares de Singapura e foi vendido ao ING. O banco tinha então mais de dois séculos.
 
 Os exemplos não provam que algum sistema seja perfeito. Mostram que a ideia é antiga e difundida e que a falta de separação causa falhas recorrentes. São razões, sem força de autoridade.
 

@@ -18,7 +18,7 @@
 
 <br>
 
-*Sade bir ifadeyle: bir adım sizin göreviniz değilse sessizce üstlenmeyin ve yalnızca çekip gitmeyin. Eksikliği kayda geçirin ve konuyu doğru yere aktarın.*
+*Basitçe söylemek gerekirse: bir adım sizin göreviniz değilse, onu sessizce üstlenmeyin ve öylece çekip gitmeyin. Açığı kayda geçirin ve konuyu doğru yere yönlendirin. Daha da iyisi, kimsenin sorunu fark etmesine gerek kalmadan her adımın doğru yere ulaştığı bir süreç tasarlayın.*
 
 Bir emanetçiden kendi koltuğunun dışındaki bir adımı atması istendiğinde emanetçi şunları yapmalıdır:
 

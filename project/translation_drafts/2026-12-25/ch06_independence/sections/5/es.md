@@ -18,7 +18,7 @@
 
 <br>
 
-*En términos sencillos: cuando un paso no te corresponde, no lo asumas en silencio ni te limites a marcharte. Registra la carencia y remite el asunto al lugar correcto.*
+*En términos sencillos: si un paso no te corresponde, no lo asumas en silencio ni te marches sin más. Registra la brecha y remite el asunto al lugar adecuado. Mejor aún, diseña el proceso para que cada paso llegue a su lugar correcto sin que nadie tenga que advertir el problema.*
 
 Cuando se le pida realizar un paso fuera de su puesto, un custodio debe:
 

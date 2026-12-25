@@ -90,7 +90,7 @@ Aynı eylem bakımından aşağıdaki görev birleşimleri yasaktır:
 - başlatan koltuk, kendi eylemini doğrulamamalı veya yetkilendirmemelidir;
 - doğrulama veya yetkilendirme koltuğu, kayıt koltuğunu üstlenmemelidir;
 - doğrulama veya yetkilendirme koltuğu, itiraz koltuğunu üstlenmemelidir; ve
-- bir sistemin işletmecisi, o sistemle ilgili bir eylemi doğrulamamalı veya yetkilendirmemelidir (veya bir kurumun yönetim yetkisi)
+- Bir sistemin işletmecisi o sistemle ilgili bir eylemi doğrulamamalı veya yetkilendirmemeli, bir kurumun yönetim yetkisi de o kurumla ilgili bir eylemi doğrulamamalı veya yetkilendirmemelidir.
 
 Sonraki bölümler veya dâhil edilen uygulama metinleri, belirli bir süreç için başka görev eşleşmelerini de yasaklayabilir. Ancak burada yasaklanan bir eşleşmeye izin veremezler.
 

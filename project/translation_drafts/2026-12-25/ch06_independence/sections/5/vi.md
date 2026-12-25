@@ -18,7 +18,7 @@
 
 <br>
 
-*Nói đơn giản: khi một bước không thuộc vị trí của bạn, đừng âm thầm làm thay và cũng đừng chỉ bỏ đi. Ghi nhận thiếu sót và chuyển vụ việc đến đúng nơi.*
+*Nói đơn giản: nếu một bước không thuộc về bạn, đừng âm thầm nhận làm và cũng đừng chỉ bỏ đi. Ghi nhận khoảng trống rồi chuyển vụ việc đến đúng nơi. Tốt hơn nữa, hãy thiết kế quy trình để mỗi bước tự đến đúng nơi mà không cần ai phải phát hiện vấn đề.*
 
 Quản trị viên được yêu cầu thực hiện bước nằm ngoài vị trí của mình phải:
 

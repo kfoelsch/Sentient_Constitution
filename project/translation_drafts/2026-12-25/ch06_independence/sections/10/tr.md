@@ -30,7 +30,7 @@ Daha sonraki her anayasal süreç, dört koltuğun tümünü nasıl atadığın�
 - Resmî kayıt yolu eksiksiz ve izlenebilir kaldığında ayrı bir kopya kayıt gerekmez.
 - Sürece başka bir ad vermek, onu [§5 Yanlış Koltuğa Yönlendirme](#5-wrong-seat-routing) veya [§9 Eylem Kayıtları ve Atfedilebilir Devirler](#9-act-records-and-attributable-handoffs) hükümlerinden, bunların devir ve yanlış koltuk kuralları dâhil, muaf tutmaz.
 
-Sonraki bir bölüm daha yüksek veya farklı risk nedeniyle bağımsızlık, çekilme, ayrılık, muhafaza, kurul veya inceleme için daha sıkı koşullar ekleyebilir. Bu bölümün koşullarını daraltamaz ve §6.3 uyarınca yerleştirilmemiş koltuk faile geçmez. [§6.3](#63-a-seat-the-map-leaves-unplaced-or-a-holder-who-cannot-serve).
+Sonraki bir bölüm daha yüksek veya farklı risk nedeniyle bağımsızlık, çekilme, ayrılık, muhafaza, kurul veya inceleme için daha sıkı koşullar ekleyebilir. Bu bölümün koşullarını daraltamaz ve §6.3 uyarınca yerleştirilmemiş koltuk faile geçmez. [§6.3 Haritanın yerleştirmediği koltuk veya görev yapamayan kişi](#63-a-seat-the-map-leaves-unplaced-or-a-holder-who-cannot-serve).
 
 ---
 

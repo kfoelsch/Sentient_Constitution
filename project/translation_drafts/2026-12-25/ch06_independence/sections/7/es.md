@@ -10,12 +10,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Guía del lector (no operativa)</span></strong></summary>
 
-- [§7.1 Cómo se gradúa la separación](#71-how-separation-scales)
-- [§7.2 Fusión de dos puestos en una oficina](#72-merging-two-seats-in-one-office)
-- [§7.3 Puestos compartidos](#73-seats-held-in-common)
-- [§7.4 Ejercicio profesional conjunto](#74-joint-professional-practice)
-- [§7.5 Trabajo informal y comunitario](#75-informal-and-community-work)
-- [§7.6 Interés, clase y lo que no justifica una fusión](#76-stake-class-and-what-does-not-justify-a-merger)
+- [§7.1 Cómo se gradúa la separación](#71-how-separation-scales) — La intensidad, personal, redundancia y formalidad varían según el interés, la clase, la dependencia y el daño previsto; los cuatro puestos siguen separados.
+- [§7.2 Fusión de dos puestos en una oficina](#72-merging-two-seats-in-one-office) — Enumera las condiciones para que un adoptante pequeño o informal reúna dos puestos y las combinaciones prohibidas.
+- [§7.3 Puestos compartidos](#73-seats-held-in-common) — Explica cómo una empresa pequeña comparte puestos con una cooperativa, asociación u otro órgano independiente y las reglas aplicables.
+- [§7.4 Ejercicio profesional conjunto](#74-joint-professional-practice) — Explica cómo una práctica de Clase L o superior puede adoptar los documentos de un anfitrión para todo trabajo y las exigencias adicionales de licencia o autorización.
+- [§7.5 Trabajo informal y comunitario](#75-informal-and-community-work) — Permite una verificación mediante un órgano independiente con autoridad publicada para el trabajo informal y comunitario.
+- [§7.6 Interés, clase y lo que no justifica una fusión](#76-stake-class-and-what-does-not-justify-a-merger) — Los mayores riesgos refuerzan la separación de oficinas; el personal escaso, la rapidez o la conveniencia no justifican por sí solos la fusión.
 
 </details>
 
@@ -23,8 +23,8 @@
 <summary><strong><span style="color: #2563eb;">Rastro</span></strong></summary>
 
 - Antecedentes: [§3](#3-four-seat-constitutional-requirement); [enjuego material](core_00.000_preamble.md#material-stake); [Necesidad](definitions/harm_and_proportionality.md#defa-i6-necessity); [Proporcionalidad](definitions/harm_and_proportionality.md#defa-i7-proportionality).
-- Posteriores: [S10-B §7.9](subcore_10.020_standing_assessment.md#79-informal-and-small-scope-records); [CJS-24.110 §4](corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md#cjs-24110-4-class-scaled-seat-staffing-and-competency-redundancy); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement).
-- Leer con: [Carga evitable](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden); [§3.3](core_02.000_values_principles.md#33-anti-degrading-process).
+- Posteriores: [S10-B §7.9](subcore_10.020_standing_assessment.md#79-informal-and-small-scope-records); [CJS-24.110 §4](corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md#cjs-24110-4-class-scaled-seat-staffing-and-competency-redundancy) (*Dotación de puestos y redundancia de competencias por clase*); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*Separación funcional y asignación de puestos*).
+- Leer con: [Carga evitable](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden); [§3.3](core_02.000_values_principles.md#33-anti-degrading-process) (*Proceso antidegradante*).
 
 </details>
 

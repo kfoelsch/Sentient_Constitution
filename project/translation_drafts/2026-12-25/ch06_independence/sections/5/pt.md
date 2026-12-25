@@ -18,7 +18,7 @@
 
 <br>
 
-*Em termos simples: quando uma etapa não lhe cabe, não a assuma silenciosamente nem simplesmente vá embora. Registre a lacuna e encaminhe a questão ao local adequado.*
+*Em termos simples: se uma etapa não é sua, não a assuma silenciosamente nem simplesmente se afaste. Registre a lacuna e encaminhe o assunto ao lugar certo. Melhor ainda, projete o processo para que cada etapa chegue ao lugar correto sem que alguém precise perceber o problema.*
 
 O guardião solicitado a executar uma etapa fora de seu assento deve:
 

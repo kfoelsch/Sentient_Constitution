@@ -18,7 +18,7 @@
 
 <br>
 
-*Sade bir ifadeyle: masadaki unvanı değiştirmek bağımsızlık yaratmaz. Sonucu elde etmeye çalışan algılayan ya da makam, belirli bir eylem bakımından denetçiyi yönlendirebiliyor, görevden alabiliyor, ödüllendirebiliyor, cezalandırabiliyor veya sessizce kararını geçersiz kılabiliyorsa, doğrulayıcı ya da incelemeci bağımsız değildir.*
+*Basitçe söylemek gerekirse: masadaki unvanı değiştirmek bağımsızlık yaratmaz. Sonucu isteyen duyarlı varlık veya makam, söz konusu eylem hakkında doğrulama makamına ya da inceleyene talimat verebiliyor, görevden alabiliyor, ödüllendirebiliyor, cezalandırabiliyor veya kararını sessizce geçersiz kılabiliyorsa, bunlar bağımsız değildir.*
 
 İşlevsel bağımsızlık etiketlere göre değil, fiilî yetki ve kontrole göre değerlendirilir. Aynı eylem bakımından:
 
@@ -27,6 +27,6 @@
 - çıkar çatışması bulunan kayıt sorumlusu, çatışmaya karar vermek veya kaydı bırakmak yerine tam denetim iziyle birlikte kaydı yayımlanmış yedek sorumluya devretmelidir; ve
 - çekilme, eylem üzerindeki yetkiyi kaldırır; koltuğu talep edene, talep edenin raporlama hattına veya en yakındaki kişiye devretmez.
 
-Belirli eylem için [Maddi Kontrol Hattını](definitions/governance_architecture.md#defa-s48-material-control-line) izleyin. Ortak altyapı, idari destek veya atama geçmişi tek başına bu hattı oluşturmaz; ancak bu düzenlemeler uygulamada bağımsız karar vermeyi engellememelidir.
+İlgili eylem için [Maddi Kontrol Hattını](definitions/governance_architecture.md#defa-s48-material-control-line) izini sürün. Paylaşılan altyapı, idari destek veya atama geçmişi tek başına bu hattı oluşturmaz; ancak bu düzenlemeler uygulamada bağımsız muhakemeyi zedelememelidir.
 
-Varsayılan denetçi yeterli yetkiye, kanıtlara erişime, maddi kontrolden bağımsızlığa veya reddedip yönlendirme imkânına sahip değilse; ikinci bir imza, göstermelik bir komite, kurum içi bir unvan ya da araç tarafından oluşturulmuş tasdik bağımsızlık sağlamaz.
+İkinci bir imza, göstermelik bir komite, kurum içi bir etiket veya araç tarafından oluşturulan bir tasdik; sözde denetleyenin yetkisi, kanıtlara erişimi, maddi kontrolden bağımsızlığı ya da gerçekten reddedip yönlendirme imkânı yoksa bağımsızlığı sağlamaz.

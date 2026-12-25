@@ -30,7 +30,7 @@ Setiap proses konstitusional berikutnya harus menjelaskan cara menetapkan dan me
 - Duplikat Catatan Tindakan terpisah tidak diwajibkan jika jalur catatan resmi tetap lengkap dan dapat ditelusuri.
 - Memberi nama berbeda pada suatu proses tidak membebaskannya dari [§5 Pengalihan ke Kursi yang Keliru](#5-wrong-seat-routing) atau [§9 Catatan Tindakan dan Serah Terima yang Dapat Diatribusikan](#9-act-records-and-attributable-handoffs), termasuk aturan serah terima dan kursi yang keliru.
 
-Bab berikutnya dapat menambah persyaratan independensi, pengunduran diri, pemisahan, kustodi, panel, atau peninjauan yang lebih ketat karena risiko yang lebih tinggi atau berbeda. Bab itu tidak boleh mempersempit persyaratan bab ini, dan kursi yang belum ditempatkan tidak beralih kepada pelaku menurut §6.3. [§6.3](#63-a-seat-the-map-leaves-unplaced-or-a-holder-who-cannot-serve).
+Bab berikutnya dapat menambah persyaratan independensi, pengunduran diri, pemisahan, kustodi, panel, atau peninjauan yang lebih ketat karena risiko yang lebih tinggi atau berbeda. Bab itu tidak boleh mempersempit persyaratan bab ini, dan kursi yang belum ditempatkan tidak beralih kepada pelaku menurut §6.3. [§6.3 Kursi yang tidak ditempatkan oleh peta atau pemegang yang tidak dapat bertugas](#63-a-seat-the-map-leaves-unplaced-or-a-holder-who-cannot-serve).
 
 ---
 

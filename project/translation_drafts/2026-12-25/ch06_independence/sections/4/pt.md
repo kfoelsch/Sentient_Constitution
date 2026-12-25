@@ -18,7 +18,7 @@
 
 <br>
 
-*Em termos simples: mudar o nome na porta não cria independência. Um verificador ou revisor não é independente se o ser senciente ou cargo que busca o resultado puder direcioná-lo, removê-lo, recompensá-lo, puni-lo ou anulá-lo discretamente em relação àquele ato.*
+*Em termos simples: mudar o nome na mesa não cria independência. Uma autoridade de verificação ou pessoa revisora não é independente se a entidade senciente ou o escritório que busca o resultado puder dirigi-la, removê-la, recompensá-la, puni-la ou contornar discretamente sua decisão sobre aquele ato.*
 
 A independência funcional é julgada pela autoridade e pelo controle reais, não pelos rótulos. No mesmo ato:
 
@@ -27,6 +27,6 @@ A independência funcional é julgada pela autoridade e pelo controle reais, nã
 - um titular de registro em conflito deve transferir esse registro, com todo o seu histórico de auditoria, ao substituto publicado, em vez de decidir o conflito ou abandonar a custódia; e
 - a recusa elimina a autoridade sobre o ato; ela não transfere o assento ao solicitante, à linha de reporte do solicitante ou a quem estiver mais próximo.
 
-Rastreie a [Linha de Controle Material](definitions/governance_architecture.md#defa-s48-material-control-line) para o ato específico. Infraestrutura compartilhada, apoio administrativo ou histórico de nomeação não estabelecem por si sós essa linha, mas esses arranjos não devem impedir o julgamento independente na prática.
+Rastreie a [Linha de Controle Material](definitions/governance_architecture.md#defa-s48-material-control-line) para o ato em questão. Infraestrutura compartilhada, apoio administrativo ou histórico de nomeações, por si só, não estabelecem essa linha, mas esses arranjos não devem prejudicar o julgamento independente na prática.
 
-Uma segunda assinatura, um comitê nominal, um rótulo interno ou uma atestação gerada por ferramenta não satisfaz a independência quando a suposta verificação carece de autoridade, acesso às evidências, liberdade em relação ao controle material ou capacidade real de recusar e encaminhar.
+Uma segunda assinatura, um comitê nominal, um rótulo interno ou uma atestação gerada por ferramenta não satisfaz a independência quando a instância que supostamente verifica não tem autoridade, acesso às evidências, liberdade de controle material ou capacidade real de recusar e encaminhar.

@@ -30,7 +30,7 @@ Chaque processus constitutionnel ultérieur doit expliquer comment il attribue e
 - Un double d’enregistrement distinct n’est pas requis lorsque le chemin d’accès officiel reste complet et traçable.
 - Donner un nom différent à un processus ne le dispense pas de [§5 Acheminement au mauvais siège](#5-wrong-seat-routing) ou [§9 Enregistrements d'actes et transferts attribuables](#9-act-records-and-attributable-handoffs), y compris leurs règles de transfert et de mauvais siège.
 
-Un chapitre ultérieur peut ajouter des exigences plus strictes d’indépendance, de récusation, de séparation, de garde, de composition des panels ou de révision en raison d’un risque plus élevé ou différent. Il ne peut réduire les exigences de ce chapitre, et un siège non attribué ne revient pas à l’acteur selon le §6.3. [§6.3](#63-a-seat-the-map-leaves-unplaced-or-a-holder-who-cannot-serve).
+Un chapitre ultérieur peut ajouter des exigences plus strictes d’indépendance, de récusation, de séparation, de garde, de composition des panels ou de révision en raison d’un risque plus élevé ou différent. Il ne peut réduire les exigences de ce chapitre, et un siège non attribué ne revient pas à l’acteur selon le §6.3. [§6.3 Siège laissé sans titulaire par la carte ou titulaire incapable de servir](#63-a-seat-the-map-leaves-unplaced-or-a-holder-who-cannot-serve).
 
 ---
 

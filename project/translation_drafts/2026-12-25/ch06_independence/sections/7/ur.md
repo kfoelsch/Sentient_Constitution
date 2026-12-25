@@ -10,12 +10,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">قاری کی رہنمائی (غیر عملیاتی)</span></strong></summary>
 
-- [§7.1 علیحدگی کا پیمانہ کیسے طے ہوتا ہے](#71-how-separation-scales)
-- [§7.2 ایک دفتر میں دو نشستوں کا انضمام](#72-merging-two-seats-in-one-office)
-- [§7.3 مشترک نشستیں](#73-seats-held-in-common)
-- [§7.4 مشترک پیشہ ورانہ عمل](#74-joint-professional-practice)
-- [§7.5 غیر رسمی اور اجتماعی کام](#75-informal-and-community-work)
-- [§7.6 مفاد، کلاس اور انضمام کو جائز نہ ٹھہرانے والے عوامل](#76-stake-class-and-what-does-not-justify-a-merger)
+- [§7.1 علیحدگی کا پیمانہ کیسے طے ہوتا ہے](#71-how-separation-scales) — طاقت، عملہ، اضافی صلاحیت اور رسمیت مفاد، طبقے، انحصار اور متوقع نقصان کے مطابق بدلتے ہیں، چار نشستیں الگ رہتی ہیں۔
+- [§7.2 ایک دفتر میں دو نشستوں کا انضمام](#72-merging-two-seats-in-one-office) — چھوٹے یا غیر رسمی اپنانے والے کے دو نشستیں ملانے کی شرائط اور ممنوع جوڑ بتاتا ہے۔
+- [§7.3 مشترک نشستیں](#73-seats-held-in-common) — بتاتا ہے کہ چھوٹا کاروبار کوآپریٹو، انجمن یا آزاد ادارے کے ساتھ نشست کیسے بانٹے اور کون سے قواعد لاگو ہوں۔
+- [§7.4 مشترک پیشہ ورانہ عمل](#74-joint-professional-practice) — بتاتا ہے کہ طبقہ L یا اوپر کا پیشہ تمام کاموں کے لیے میزبان کی دستاویز کیسے اپنائے اور لائسنس یا اجازت کی اضافی شرائط کیا ہیں۔
+- [§7.5 غیر رسمی اور اجتماعی کام](#75-informal-and-community-work) — غیر رسمی اور اجتماعی کام کی جانچ شائع شدہ اختیار والے آزاد ادارے سے کرنے دیتا ہے۔
+- [§7.6 مفاد، کلاس اور انضمام کو جائز نہ ٹھہرانے والے عوامل](#76-stake-class-and-what-does-not-justify-a-merger) — بڑے داؤ الگ دفاتر کی توقع بڑھاتے ہیں، عملے کی کمی، رفتار یا سہولت تنہا انضمام کا جواز نہیں۔
 
 </details>
 
@@ -23,8 +23,8 @@
 <summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
 
 - بالادست: [§3](#3-four-seat-constitutional-requirement); [مادی داؤ](core_00.000_preamble.md#material-stake); [ضرورت](definitions/harm_and_proportionality.md#defa-i6-necessity); [تناسب](definitions/harm_and_proportionality.md#defa-i7-proportionality).
-- زیردست: [S10-B §7.9](subcore_10.020_standing_assessment.md#79-informal-and-small-scope-records); [CJS-24.110 §4](corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md#cjs-24110-4-class-scaled-seat-staffing-and-competency-redundancy); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement).
-- ساتھ پڑھیں: [قابل گریز بوجھ](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden); [§3.3](core_02.000_values_principles.md#33-anti-degrading-process).
+- زیردست: [S10-B §7.9](subcore_10.020_standing_assessment.md#79-informal-and-small-scope-records); [CJS-24.110 §4](corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md#cjs-24110-4-class-scaled-seat-staffing-and-competency-redundancy) (*طبقے کے مطابق نشست کی افرادی قوت اور اہلیت کی اضافی دستیابی*); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*فعلی علیحدگی اور نشست کی تعیناتی*).
+- ساتھ پڑھیں: [قابل گریز بوجھ](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden); [§3.3](core_02.000_values_principles.md#33-anti-degrading-process) (*تنزلی روکنے کا عمل*).
 
 </details>
 

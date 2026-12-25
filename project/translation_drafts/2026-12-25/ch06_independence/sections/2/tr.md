@@ -15,7 +15,7 @@ Birçok alan aynı düşünceye bağımsız olarak ulaştı.
 
 - **Muhasebe ve iç kontrol:** Şirketler ve denetçiler işlemin onayını, kaydını, varlıkların gözetimini ve hesapların mutabakatını ayırır. Böylece tek çalışan parayı alıp gizleyemez. COSO gibi çerçeveler görev ayrılığını temel kontrol sayar.
 - **Yönetimde güçler ayrılığı:** Montesquieu Kanunların Ruhu'nda (1748) tek organ kanunları yapıp uygulayıp yargıladığında özgürlüğün tehlikeye girdiğini savundu. James Madison Federalist No. 51'de (1788) her dalın diğerlerine direnebilmesini sağlayan düzeni savundu. Birçok anayasa gücü benzer biçimde bölmüştür.
-- **Ayrılık olmazsa:** 1995'te Barings Bank'ta Nick Leeson hem Singapur işlem masasını hem işlemleri sonuçlandırıp kaydeden büroyu yönetiyordu. Kayıpları gizli hesapta sakladı. 1994 iç denetimi çift rolü büyük risk saydı, yönetim ise korudu. Banka yaklaşık 2,2 milyar Singapur doları kayıpla Şubat 1995'te çöktü ve ING'ye satıldı.
+- **Ayrılık olmazsa:** 1995'te Barings Bank'ta Nick Leeson hem Singapur işlem masasını hem işlemleri sonuçlandırıp kaydeden büroyu yönetiyordu. Kayıpları gizli hesapta sakladı. 1994 iç denetimi çift rolü büyük risk saydı, yönetim ise korudu. Banka yaklaşık 2,2 milyar Singapur doları kayıpla Şubat 1995'te çöktü ve ING'ye satıldı. Banka o sırada iki yüzyıldan daha eskiydi.
 
 Bu örnekler hiçbir sistemin kusursuzluğunu kanıtlamaz. Fikrin eski ve yaygın olduğunu, ayrılık eksikliğinin tekrar tekrar başarısızlığa yol açtığını gösterir. Bunlar gerekçedir, yetki değildir.
 

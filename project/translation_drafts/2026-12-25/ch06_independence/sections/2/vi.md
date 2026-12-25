@@ -15,7 +15,7 @@ Nhiều lĩnh vực độc lập đi đến cùng ý tưởng.
 
 - **Kế toán và kiểm soát nội bộ:** Doanh nghiệp và kiểm toán viên tách việc phê duyệt giao dịch, ghi chép, giữ tài sản và đối chiếu sổ sách để một nhân viên không thể lấy tiền rồi che giấu. Các khung như COSO coi phân tách nhiệm vụ là kiểm soát cơ bản.
 - **Phân quyền trong chính phủ:** Trong Tinh thần pháp luật (1748), Montesquieu cho rằng tự do lâm nguy khi một cơ quan làm luật, thi hành và xét xử. Trong Federalist số 51 (1788), James Madison bảo vệ thiết kế cho mỗi nhánh phương tiện chống lại các nhánh khác. Nhiều hiến pháp đã chia quyền tương tự.
-- **Điều xảy ra khi không phân tách:** Năm 1995 tại Barings Bank, Nick Leeson điều hành cả bàn giao dịch Singapore và văn phòng thanh toán, ghi chép giao dịch. Ông giấu thua lỗ trong tài khoản bí mật. Kiểm toán nội bộ năm 1994 đã cảnh báo vai trò kép là rủi ro lớn, nhưng ban quản lý vẫn giữ. Ngân hàng sụp đổ tháng 2 năm 1995 với thiệt hại khoảng 2,2 tỷ đô la Singapore và được bán cho ING.
+- **Điều xảy ra khi không phân tách:** Năm 1995 tại Barings Bank, Nick Leeson điều hành cả bàn giao dịch Singapore và văn phòng thanh toán, ghi chép giao dịch. Ông giấu thua lỗ trong tài khoản bí mật. Kiểm toán nội bộ năm 1994 đã cảnh báo vai trò kép là rủi ro lớn, nhưng ban quản lý vẫn giữ. Ngân hàng sụp đổ tháng 2 năm 1995 với thiệt hại khoảng 2,2 tỷ đô la Singapore và được bán cho ING. Khi đó ngân hàng đã hơn hai thế kỷ tuổi.
 
 Các ví dụ không chứng minh hệ thống nào hoàn hảo. Chúng cho thấy ý tưởng lâu đời, phổ biến và thiếu phân tách thường gây thất bại. Đây là lý do, không phải thẩm quyền.
 

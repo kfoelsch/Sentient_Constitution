@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2354
+# Archived doc_architecture move history: moves 2296–2355
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -99,3 +99,5 @@ No duty changed.
 - **Matching text:** [Subcore 8-B §4.5](../subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class) uses the same categories and the term *intervention*.
 
 No other duty changed.
+
+**Two thousand three hundred and fifty-fifth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article III-B: Bodily-Maintenance and Healthcare Access](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iii-b-bodily-maintenance-and-healthcare-access/ar.md), [Article X-A: Agency and Freedom from Manipulation](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_010_rights_part_b/article-x-a-agency-and-freedom-from-manipulation/ar.md), [Article X-B: Governance Participation and Voting Entitlement](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_010_rights_part_b/article-x-b-governance-participation-and-voting-entitlement/ar.md), [Article XXIII-F: Inventions, Processes, and Functional Systems](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiii-f-inventions-processes-and-functional-systems/ar.md), [Article XXXI: Constitutional Interpretation, Review, and Anti-Capture Safeguards](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_060_rights_part_g/article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.

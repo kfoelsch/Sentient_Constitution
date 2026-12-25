@@ -38,7 +38,7 @@ Acil eylem şunlara izin vermez:
 - çıkar çatışması içindeki bir kaydın muhafaza sorumlusunun eylemi gerçekleştiren kişi olmasına;
 - eylemi gerçekleştiren kişinin kendi eylemine yapılan itirazı dinlemesine;
 - geçici gerekliliğin kalıcı yetkiye dönüşmesine;
-- A Sınıfındaki bir kurum veya sistem için dört koltuğun birleştirilmesine.
+- A Sınıfındaki bir kurum veya sistemde dört koltuktan herhangi ikisinin birleştirilmesine.
 
 Aşağıdakilerin hiçbiri tek başına acil durum sayılmaz:
 

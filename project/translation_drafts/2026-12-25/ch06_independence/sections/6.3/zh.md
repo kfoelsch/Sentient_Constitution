@@ -10,5 +10,5 @@
 未配置的席位，或持有人缺席、被排除、被控制或存在利益冲突的席位，是须记录并纠正的治理缺陷。
 - 席位不会自动转给发起席位、利益相关方、运营者或其[实质控制线](definitions/governance_architecture.md#defa-s48-material-control-line)内的上级。
 - 在纠正之前，无论行为多紧急，均转交已公布的替代者或独立路径。
-- <a id="63-general-seat-vacancy-rule"></a>**席位空缺的一般规则：** 凡因任何原因空缺或持有人无法履职的席位均须补齐，章程角色图或列明该席位的其他公布文件须在系统、机构或采纳者所属类别的[§15](definitions/accountability_and_redress.md#defa-s15-class-repair-window)（[17.000 §5](core_17.000_forum_families_escalation_timeliness_support.md#class-repair-window)）内更新。期限从空缺通知记录之时起算，更具体的规则另定期限的除外。
+- <a id="63-general-seat-vacancy-rule"></a>**席位空缺的一般规则：** 凡因任何原因空缺或持有人无法履职的席位均须补齐，章程角色图或列明该席位的其他公布文件须在系统、机构或采纳者所属类别的[按类别划分的修复期限](definitions/accountability_and_redress.md#defa-s15-class-repair-window)（[17.000 §5](core_17.000_forum_families_escalation_timeliness_support.md#class-repair-window)）内更新。期限从空缺通知记录之时起算，更具体的规则另定期限的除外。
 - 对于图中未配置的认证席位，纠正须按[5.000 §6.7.4 认证席位](core_05.000_charters.md#674-certification-seats)所述，从缺口通知记录之时起满足响应和解决期限。

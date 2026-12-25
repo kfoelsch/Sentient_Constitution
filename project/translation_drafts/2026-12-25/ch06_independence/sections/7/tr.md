@@ -10,12 +10,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Okur rehberi (işlemsel değil)</span></strong></summary>
 
-- [§7.1 Ayrımın Nasıl Ölçeklendiği](#71-how-separation-scales)
-- [§7.2 Tek Ofiste İki Koltuğun Birleştirilmesi](#72-merging-two-seats-in-one-office)
-- [§7.3 Ortak Koltuklar](#73-seats-held-in-common)
-- [§7.4 Ortak Meslek Uygulaması](#74-joint-professional-practice)
-- [§7.5 Gayriresmî ve Topluluk Çalışması](#75-informal-and-community-work)
-- [§7.6 Menfaat, Sınıf ve Birleşmeyi Haklı Çıkarmayanlar](#76-stake-class-and-what-does-not-justify-a-merger)
+- [§7.1 Ayrımın Nasıl Ölçeklendiği](#71-how-separation-scales) — Güç, personel, yedeklilik ve resmiyet menfaat, sınıf, bağımlılık ve öngörülebilir zarara göre değişir, dört koltuk ayrı kalır.
+- [§7.2 Tek Ofiste İki Koltuğun Birleştirilmesi](#72-merging-two-seats-in-one-office) — Küçük veya gayriresmî benimseyenin iki koltuğu birleştirme koşullarını ve yasak eşleşmeleri sıralar.
+- [§7.3 Ortak Koltuklar](#73-seats-held-in-common) — Küçük işletmenin kooperatif, birlik veya bağımsız kuruluşla koltuk paylaşmasını ve kuralları açıklar.
+- [§7.4 Ortak Meslek Uygulaması](#74-joint-professional-practice) — L Sınıfı veya üstü uygulamanın tüm işler için ev sahibinin belgelerini benimsemesini ve ruhsat veya izin için ek koşulları açıklar.
+- [§7.5 Gayriresmî ve Topluluk Çalışması](#75-informal-and-community-work) — Gayriresmî ve topluluk işleri için yayımlanmış yetkili bağımsız kurumla doğrulamaya izin verir.
+- [§7.6 Menfaat, Sınıf ve Birleşmeyi Haklı Çıkarmayanlar](#76-stake-class-and-what-does-not-justify-a-merger) — Yüksek risk ayrı ofis beklentisini güçlendirir; personel eksikliği, hız veya kolaylık tek başına birleşmeyi haklı çıkarmaz.
 
 </details>
 
@@ -23,8 +23,8 @@
 <summary><strong><span style="color: #2563eb;">İz</span></strong></summary>
 
 - Öncesi: [§3](#3-four-seat-constitutional-requirement); [malzeme payı](core_00.000_preamble.md#material-stake); [Gereklilik](definitions/harm_and_proportionality.md#defa-i6-necessity); [Orantılılık](definitions/harm_and_proportionality.md#defa-i7-proportionality).
-- Sonrası: [S10-B §7.9](subcore_10.020_standing_assessment.md#79-informal-and-small-scope-records); [CJS-24.110 §4](corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md#cjs-24110-4-class-scaled-seat-staffing-and-competency-redundancy); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement).
-- Birlikte okuyun: [Önlenebilir Yük](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden); [§3.3](core_02.000_values_principles.md#33-anti-degrading-process).
+- Sonrası: [S10-B §7.9](subcore_10.020_standing_assessment.md#79-informal-and-small-scope-records); [CJS-24.110 §4](corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md#cjs-24110-4-class-scaled-seat-staffing-and-competency-redundancy) (*Sınıfa Göre Koltuk Personeli ve Yetkinlik Yedekliliği*); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*İşlevsel Ayrım ve Koltuk Yerleştirme*).
+- Birlikte okuyun: [Önlenebilir Yük](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden); [§3.3](core_02.000_values_principles.md#33-anti-degrading-process) (*Düşürmeyi Önleme Süreci*).
 
 </details>
 

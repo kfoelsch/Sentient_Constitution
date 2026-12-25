@@ -10,12 +10,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">పాఠకుల మార్గదర్శకం (కార్యాచరణేతర)</span></strong></summary>
 
-- [§7.1 విభజన స్థాయి ఎలా మారుతుంది](#71-how-separation-scales)
-- [§7.2 ఒక కార్యాలయంలో రెండు స్థానాల విలీనం](#72-merging-two-seats-in-one-office)
-- [§7.3 ఉమ్మడి స్థానాలు](#73-seats-held-in-common)
-- [§7.4 ఉమ్మడి వృత్తిపరమైన ఆచరణ](#74-joint-professional-practice)
-- [§7.5 అనధికారిక మరియు సామాజిక పని](#75-informal-and-community-work)
-- [§7.6 ప్రయోజనం, తరగతి మరియు విలీనాన్ని సమర్థించనివి](#76-stake-class-and-what-does-not-justify-a-merger)
+- [§7.1 విభజన స్థాయి ఎలా మారుతుంది](#71-how-separation-scales) — బలం, సిబ్బంది, పునరావృత సామర్థ్యం, అధికారికత ప్రయోజనం, తరగతి, ఆధారపడటం, ఊహించగల హాని బట్టి మారతాయి, నాలుగు స్థానాలు వేరుగా ఉంటాయి.
+- [§7.2 ఒక కార్యాలయంలో రెండు స్థానాల విలీనం](#72-merging-two-seats-in-one-office) — చిన్న లేదా అనధికారిక స్వీకర్త రెండు స్థానాలు కలిపే షరతులు, నిషేధిత జంటలను తెలుపుతుంది.
+- [§7.3 ఉమ్మడి స్థానాలు](#73-seats-held-in-common) — చిన్న వ్యాపారం సహకార సంస్థ, సంఘం లేదా స్వతంత్ర సంస్థతో స్థానాలు పంచుకునే విధానం, వర్తించే నియమాలను వివరిస్తుంది.
+- [§7.4 ఉమ్మడి వృత్తిపరమైన ఆచరణ](#74-joint-professional-practice) — L లేదా ఉన్నత తరగతి వృత్తి అన్ని పనులకు ఆతిథ్య సంస్థ పత్రాలను స్వీకరించే విధానం, లైసెన్స్ లేదా అనుమతి అదనపు షరతులను వివరిస్తుంది.
+- [§7.5 అనధికారిక మరియు సామాజిక పని](#75-informal-and-community-work) — అనధికారిక, సామాజిక పనికి ప్రచురిత అధికారం ఉన్న స్వతంత్ర సంస్థ ద్వారా తనిఖీని అనుమతిస్తుంది.
+- [§7.6 ప్రయోజనం, తరగతి మరియు విలీనాన్ని సమర్థించనివి](#76-stake-class-and-what-does-not-justify-a-merger) — అధిక ప్రమాదం వేరు కార్యాలయాల అంచనాను బలపరుస్తుంది, సిబ్బంది కొరత, వేగం లేదా సౌలభ్యం మాత్రమే విలీనాన్ని సమర్థించవు.
 
 </details>
 
@@ -23,8 +23,8 @@
 <summary><strong><span style="color: #2563eb;">ఆచూకీ</span></strong></summary>
 
 - ఎగువ: [§3](#3-four-seat-constitutional-requirement); [పదార్థం వాటా](core_00.000_preamble.md#material-stake); [అవశ్యకత](definitions/harm_and_proportionality.md#defa-i6-necessity); [అనుపాతత](definitions/harm_and_proportionality.md#defa-i7-proportionality).
-- దిగువ: [S10-B §7.9](subcore_10.020_standing_assessment.md#79-informal-and-small-scope-records); [CJS-24.110 §4](corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md#cjs-24110-4-class-scaled-seat-staffing-and-competency-redundancy); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement).
-- కలిపి చదవండి: [తప్పించుకోదగిన భారం](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden); [§3.3](core_02.000_values_principles.md#33-anti-degrading-process).
+- దిగువ: [S10-B §7.9](subcore_10.020_standing_assessment.md#79-informal-and-small-scope-records); [CJS-24.110 §4](corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md#cjs-24110-4-class-scaled-seat-staffing-and-competency-redundancy) (*తరగతి ప్రకారం స్థాన సిబ్బంది మరియు నైపుణ్య పునరావృతం*); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*కార్యాత్మక విభజన మరియు స్థాన నియామకం*).
+- కలిపి చదవండి: [తప్పించుకోదగిన భారం](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden); [§3.3](core_02.000_values_principles.md#33-anti-degrading-process) (*తగ్గింపు నిరోధక ప్రక్రియ*).
 
 </details>
 

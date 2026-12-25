@@ -38,7 +38,7 @@ La acción de emergencia no:
 - convierte al actor en custodio de un registro en conflicto;
 - permite que el actor oiga la impugnación de su acto;
 - convierte una necesidad temporal en autoridad permanente; ni
-- permite fusionar los cuatro puestos en una institución o sistema de Clase A.
+- permite fusionar cualquiera de los cuatro puestos con otro en una institución o sistema de Clase A.
 
 Ninguno de los siguientes constituye por sí solo una emergencia:
 

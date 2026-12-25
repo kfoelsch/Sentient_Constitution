@@ -90,7 +90,7 @@ As combinações a seguir são proibidas para o mesmo ato:
 - o assento iniciador não deve verificar nem autorizar o próprio ato;
 - o assento de verificar ou autorizar não deve ocupar o assento de registro;
 - o assento de verificar ou autorizar não deve ocupar o assento de contestação; e
-- o operador de um sistema não deve verificar nem autorizar um ato referente àquele sistema (ou a autoridade de governança de uma instituição)
+- O operador de um sistema não deve verificar nem autorizar um ato relativo a esse sistema, nem a autoridade de governança de uma instituição um ato relativo a essa instituição.
 
 Capítulos posteriores ou textos de implementação incorporados podem proibir combinações adicionais para determinado processo. Eles não podem permitir uma combinação proibida aqui.
 

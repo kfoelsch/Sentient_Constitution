@@ -10,10 +10,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Okur rehberi (işlemsel değil)</span></strong></summary>
 
-- [§6.1 Haritanın Belirtmesi Gerekenler](#61-what-the-map-must-say)
-- [§6.2 Haritanın Saklandığı Yer](#62-where-the-map-is-kept)
-- [§6.3 Haritanın Yerleştirmediği Koltuk veya Görev Yapamayan Sahip](#63-a-seat-the-map-leaves-unplaced-or-a-holder-who-cannot-serve)
-- [§6.4 Yetki Devri](#64-delegation)
+- [§6.1 Haritanın Belirtmesi Gerekenler](#61-what-the-map-must-say) — Her koltuğun sahibini, işlemleri, izinli birleşmeleri, yedeği, bağımsız yolu ve sürümü belirtir.
+- [§6.2 Haritanın Saklandığı Yer](#62-where-the-map-is-kept) — Haritayı Şartta tutar, ortak haritanın atıfla benimsenmesine izin verir ve P Sınıfını yayımdan muaf tutar.
+- [§6.3 Haritanın Yerleştirmediği Koltuk veya Görev Yapamayan Sahip](#63-a-seat-the-map-leaves-unplaced-or-a-holder-who-cannot-serve) — Eksikleri kaydedip düzeltir, koltuğu eyleyene veya kontrol hattına aktarmadan yedeği ya da bağımsız yolu kullanır.
+- [§6.4 Yetki Devri](#64-delegation) — Yalnızca adı geçen yardımcıya veya yedeğe devir olur, sınırlar korunur ve koltuk oluşturulmaz, birleştirilmez veya genişletilmez.
 
 </details>
 
@@ -21,7 +21,7 @@
 <summary><strong><span style="color: #2563eb;">İz</span></strong></summary>
 
 - Öncesi: [§3](#3-four-seat-constitutional-requirement); [§4](#4-independence-conflict-and-control-lines); [Şeffaflık](definitions/transparency_and_audit.md#defo17-transparency); [Denetlenebilirlik](definitions/transparency_and_audit.md#defo11-auditability).
-- Sonrası: [§9](#9-act-records-and-attributable-handoffs); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement); [CI-20.205 §5](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-5-authorized-roles-and-accountability-chains).
+- Sonrası: [§9](#9-act-records-and-attributable-handoffs); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*İşlevsel Ayrım ve Koltuk Yerleştirme*); [CI-20.205 §5](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-5-authorized-roles-and-accountability-chains) (*Yetkili Roller ve Hesap Verebilirlik Zincirleri*); Sekizinci ve On Dördüncü Bölüm kayıtları.
 - Birlikte okuyun: [Sistem Şartı](definitions/systems_institutions_charters.md#defc-s911-system-charter); [Kurumsal Tüzük](definitions/systems_institutions_charters.md#defc-s96-institutional-charter); [5.000 §6 Şartın Rol Haritası ve Daimi Kayıtlı Saklama](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody); [20.000 §7](core_20.000_governance.md#7-authorized-roles-competency-development-and-contribution).
 
 </details>

@@ -90,7 +90,7 @@ Se prohíben las siguientes combinaciones para un mismo acto:
 - el puesto iniciador no debe verificar ni autorizar su propio acto;
 - el puesto de verificación o autorización no debe ocupar el puesto de registro;
 - el puesto de verificación o autorización no debe ocupar el puesto de impugnación; y
-- el operador de un sistema no debe verificar ni autorizar un acto relativo a ese sistema (o la autoridad de gobierno de una institución)
+- El operador de un sistema no debe verificar ni autorizar un acto relativo a ese sistema, ni la autoridad de gobierno de una institución uno relativo a esa institución.
 
 Los capítulos posteriores o el texto de implementación incorporado pueden prohibir combinaciones adicionales para un proceso particular. No pueden permitir una combinación prohibida aquí.
 

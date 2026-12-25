@@ -92,7 +92,7 @@ Les combinaisons suivantes sont interdites sur un même acte :
 - le siège initiateur ne doit pas vérifier ou autoriser son propre acte ;
 - le siège de vérification ou d'autorisation ne doit pas détenir le siège d'enregistrement ;
 - le siège de vérification ou d'autorisation ne doit pas détenir le siège de concours ; et
-- l'exploitant d'un système ne doit pas vérifier ni autoriser un acte concernant ce système (ou l’autorité de gouvernance d’une institution)
+- L’exploitant d’un système ne doit pas vérifier ni autoriser un acte concernant ce système, ni l’autorité de gouvernance d’une institution un acte concernant cette institution.
 
 Les chapitres ultérieurs ou le texte de mise en œuvre incorporé peuvent interdire des appariements supplémentaires pour un processus particulier. Ils ne peuvent pas autoriser un appariement interdit ici.
 

@@ -30,7 +30,7 @@ Mọi quy trình hiến pháp về sau phải giải thích cách phân công, s
 - Không cần hồ sơ trùng lặp riêng khi lộ trình hồ sơ chính thức vẫn đầy đủ và truy nguyên được.
 - Đặt tên khác cho một quy trình không miễn trừ quy trình đó khỏi [§5 Định tuyến Sai Vị trí](#5-wrong-seat-routing) hoặc [§9 Hồ sơ Hành vi và Bàn giao Có thể Quy trách nhiệm](#9-act-records-and-attributable-handoffs), bao gồm quy tắc bàn giao và sai vị trí.
 
-Chương sau có thể bổ sung yêu cầu nghiêm ngặt hơn về độc lập, rút lui, phân tách, lưu giữ, hội đồng hoặc xem xét do rủi ro cao hơn hoặc khác biệt. Chương đó không được thu hẹp yêu cầu của chương này, và ghế chưa được bố trí không chuyển cho người thực hiện theo §6.3. [§6.3](#63-a-seat-the-map-leaves-unplaced-or-a-holder-who-cannot-serve).
+Chương sau có thể bổ sung yêu cầu nghiêm ngặt hơn về độc lập, rút lui, phân tách, lưu giữ, hội đồng hoặc xem xét do rủi ro cao hơn hoặc khác biệt. Chương đó không được thu hẹp yêu cầu của chương này, và ghế chưa được bố trí không chuyển cho người thực hiện theo §6.3. [§6.3 Ghế chưa được bố trí trong sơ đồ hoặc người giữ ghế không thể phục vụ](#63-a-seat-the-map-leaves-unplaced-or-a-holder-who-cannot-serve).
 
 ---
 

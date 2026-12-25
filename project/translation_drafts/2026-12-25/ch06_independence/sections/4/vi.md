@@ -18,7 +18,7 @@
 
 <br>
 
-*Nói đơn giản: đổi tên người ngồi ghế không tạo ra tính độc lập. Người xác minh hoặc rà soát không độc lập nếu sentient hay chức vụ tìm kiếm kết quả có thể chỉ đạo, bãi nhiệm, thưởng, phạt hoặc âm thầm phủ quyết họ đối với hành vi đó.*
+*Nói đơn giản: đổi tên ghi trên bàn làm việc không tạo ra tính độc lập. Cơ quan xác minh hoặc người thẩm định không độc lập nếu thực thể có tri giác hoặc văn phòng muốn đạt kết quả có thể chỉ đạo, bãi nhiệm, thưởng, phạt hoặc âm thầm bác bỏ họ về hành vi đó.*
 
 Tính độc lập chức năng được đánh giá theo thẩm quyền và quyền kiểm soát thực tế, không theo nhãn gọi. Đối với cùng một hành vi:
 
@@ -27,6 +27,6 @@ Tính độc lập chức năng được đánh giá theo thẩm quyền và quy
 - người lưu giữ hồ sơ đang có xung đột phải chuyển hồ sơ, cùng toàn bộ dấu vết kiểm toán, cho người thay thế đã công bố; họ không được tự quyết định xung đột hoặc bỏ việc lưu giữ; và
 - việc hồi tỵ loại bỏ thẩm quyền đối với hành vi; nó không chuyển vị trí cho người yêu cầu, tuyến báo cáo của người yêu cầu, hay người ở gần nhất.
 
-Truy nguyên [Tuyến Kiểm soát Trọng yếu](definitions/governance_architecture.md#defa-s48-material-control-line) cho hành vi cụ thể. Cơ sở hạ tầng dùng chung, hỗ trợ hành chính hoặc lịch sử bổ nhiệm không tự mình xác lập tuyến kiểm soát, nhưng các sắp xếp đó không được làm suy yếu trên thực tế khả năng đưa ra phán đoán độc lập.
+Truy vết [Tuyến Kiểm soát Trọng yếu](definitions/governance_architecture.md#defa-s48-material-control-line) đối với hành vi cụ thể. Cơ sở hạ tầng dùng chung, hỗ trợ hành chính hoặc lịch sử bổ nhiệm tự chúng không xác lập đường kiểm soát đó, nhưng các sắp xếp này không được cản trở phán đoán độc lập trên thực tế.
 
-Chữ ký thứ hai, ủy ban trên danh nghĩa, nhãn nội bộ hoặc xác nhận do công cụ tạo ra không đáp ứng yêu cầu độc lập nếu khâu kiểm tra được cho là độc lập thiếu thẩm quyền, quyền tiếp cận chứng cứ, tự do khỏi kiểm soát trọng yếu hoặc khả năng thực sự từ chối và định tuyến.
+Chữ ký thứ hai, một ủy ban hữu danh vô thực, nhãn nội bộ hoặc xác nhận do công cụ tạo ra không đáp ứng yêu cầu độc lập nếu bên được cho là kiểm tra thiếu thẩm quyền, quyền tiếp cận bằng chứng, sự tự do khỏi kiểm soát trọng yếu hoặc khả năng thực sự từ chối và chuyển việc đi.

@@ -15,7 +15,7 @@ Beberapa bidang mencapai gagasan yang sama secara mandiri.
 
 - **Akuntansi dan pengendalian internal:** Perusahaan dan auditor membagi pengesahan transaksi, pencatatan, penguasaan aset, dan rekonsiliasi buku agar seorang pegawai tidak dapat mengambil uang lalu menyembunyikannya. Kerangka seperti COSO memasukkan pemisahan tugas dalam kontrol dasar.
 - **Pemisahan kekuasaan dalam pemerintahan:** Montesquieu dalam The Spirit of the Laws (1748) menyatakan kebebasan terancam bila satu badan membuat, menjalankan, dan mengadili hukum. James Madison dalam Federalist No. 51 (1788) membela rancangan yang memberi tiap cabang sarana menahan cabang lain. Banyak konstitusi membagi kekuasaan dengan cara serupa.
-- **Akibat tanpa pemisahan:** Pada 1995 di Barings Bank, Nick Leeson memimpin meja perdagangan Singapura dan kantor yang menyelesaikan serta mencatat transaksinya. Ia menyembunyikan kerugian dalam rekening rahasia. Audit internal 1994 telah menandai peran ganda sebagai risiko besar, tetapi manajemen mempertahankannya. Bank itu runtuh pada Februari 1995 dengan kerugian sekitar S$2,2 miliar dan dijual kepada ING.
+- **Akibat tanpa pemisahan:** Pada 1995 di Barings Bank, Nick Leeson memimpin meja perdagangan Singapura dan kantor yang menyelesaikan serta mencatat transaksinya. Ia menyembunyikan kerugian dalam rekening rahasia. Audit internal 1994 telah menandai peran ganda sebagai risiko besar, tetapi manajemen mempertahankannya. Bank itu runtuh pada Februari 1995 dengan kerugian sekitar S$2,2 miliar dan dijual kepada ING. Saat itu usia bank lebih dari dua abad.
 
 Contoh ini tidak membuktikan sistem mana pun sempurna. Contoh itu menunjukkan gagasan lama yang luas dipakai dan kegagalan berulang akibat kurangnya pemisahan. Ini alasan, bukan sumber kewenangan.
 

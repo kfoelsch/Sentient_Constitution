@@ -30,7 +30,7 @@ Todo processo constitucional posterior deve explicar como atribui e utiliza os q
 - Não é necessário um registro duplicado separado quando a via oficial do registro permanece completa e rastreável.
 - Dar outro nome a um processo não o isenta de [§5 Encaminhamento ao Assento Errado](#5-wrong-seat-routing) ou [§9 Registros de Ato e Transferências Atribuíveis](#9-act-records-and-attributable-handoffs), inclusive das regras de transferência e de assento errado.
 
-Um capítulo posterior pode acrescentar requisitos mais rigorosos de independência, impedimento, separação, custódia, colegiado ou revisão devido a risco maior ou diferente. Não pode restringir os requisitos deste capítulo, e um posto não alocado não passa ao ator conforme o §6.3. [§6.3](#63-a-seat-the-map-leaves-unplaced-or-a-holder-who-cannot-serve).
+Um capítulo posterior pode acrescentar requisitos mais rigorosos de independência, impedimento, separação, custódia, colegiado ou revisão devido a risco maior ou diferente. Não pode restringir os requisitos deste capítulo, e um posto não alocado não passa ao ator conforme o §6.3. [§6.3 Posto não alocado no mapa ou titular que não pode servir](#63-a-seat-the-map-leaves-unplaced-or-a-holder-who-cannot-serve).
 
 ---
 

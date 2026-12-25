@@ -90,7 +90,7 @@ Kombinasi berikut dilarang untuk tindakan yang sama:
 - kursi pemrakarsa tidak boleh memverifikasi atau mengotorisasi tindakannya sendiri;
 - kursi verifikasi atau otorisasi tidak boleh memegang kursi pencatatan;
 - kursi verifikasi atau otorisasi tidak boleh memegang kursi kontestasi; dan
-- operator sistem tidak boleh memverifikasi atau mengotorisasi tindakan mengenai sistem tersebut (atau otoritas pengelola lembaga)
+- Operator suatu sistem tidak boleh memverifikasi atau mengotorisasi tindakan mengenai sistem itu, dan otoritas pengelola lembaga tidak boleh memverifikasi atau mengotorisasi tindakan mengenai lembaga itu.
 
 Bab berikutnya atau teks implementasi yang digabungkan boleh melarang pasangan tambahan untuk proses tertentu. Teks tersebut tidak boleh mengizinkan pasangan yang dilarang di sini.
 

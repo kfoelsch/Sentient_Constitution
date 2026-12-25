@@ -90,7 +90,7 @@ Các kết hợp sau bị cấm đối với cùng một hành vi:
 - vị trí khởi xướng không được xác minh hoặc cho phép hành vi của chính mình;
 - vị trí xác minh hoặc cho phép không được nắm vị trí ghi hồ sơ;
 - vị trí xác minh hoặc cho phép không được nắm vị trí khiếu nại; và
-- người vận hành hệ thống không được xác minh hoặc cho phép hành vi liên quan đến hệ thống đó (hoặc cơ quan quản trị của một tổ chức)
+- Người vận hành hệ thống không được xác minh hoặc cho phép hành vi liên quan đến hệ thống đó, và cơ quan quản trị tổ chức không được xác minh hoặc cho phép hành vi liên quan đến tổ chức đó.
 
 Các chương sau hoặc văn bản triển khai được dẫn nhập có thể cấm thêm các cách ghép vị trí đối với một quy trình cụ thể. Các văn bản đó không được cho phép cách ghép vị trí bị cấm ở đây.
 

@@ -10,12 +10,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">إرشاد القارئ (غير تشغيلي)</span></strong></summary>
 
-- [§7.1 كيف يتدرج الفصل](#71-how-separation-scales)
-- [§7.2 دمج مقعدين في مكتب واحد](#72-merging-two-seats-in-one-office)
-- [§7.3 المقاعد المشتركة](#73-seats-held-in-common)
-- [§7.4 الممارسة المهنية المشتركة](#74-joint-professional-practice)
-- [§7.5 العمل غير الرسمي والمجتمعي](#75-informal-and-community-work)
-- [§7.6 المصلحة والفئة وما لا يبرر الدمج](#76-stake-class-and-what-does-not-justify-a-merger)
+- [§7.1 كيف يتدرج الفصل](#71-how-separation-scales) — تتدرج القوة والموظفون والتكرار والرسمية بحسب المصلحة والفئة والاعتماد والضرر المتوقع، وتبقى المقاعد الأربعة متميزة.
+- [§7.2 دمج مقعدين في مكتب واحد](#72-merging-two-seats-in-one-office) — تسرد شروط جمع مقعدين لدى جهة صغيرة أو غير رسمية والاقترانات المحظورة.
+- [§7.3 المقاعد المشتركة](#73-seats-held-in-common) — تشرح كيف تتشارك شركة صغيرة المقاعد مع تعاونية أو جمعية أو هيئة مستقلة أخرى والقواعد المعمول بها.
+- [§7.4 الممارسة المهنية المشتركة](#74-joint-professional-practice) — تشرح كيف تعتمد ممارسة من الفئة L أو أعلى وثائق المضيف لكل عمل والمتطلبات الإضافية للترخيص أو الإذن.
+- [§7.5 العمل غير الرسمي والمجتمعي](#75-informal-and-community-work) — تجيز التحقق عبر هيئة مستقلة ذات صلاحية منشورة للعمل غير الرسمي والمجتمعي.
+- [§7.6 المصلحة والفئة وما لا يبرر الدمج](#76-stake-class-and-what-does-not-justify-a-merger) — تزيد المخاطر قرينة فصل المكاتب، ولا يكفي نقص الموظفين أو السرعة أو الملاءمة لتبرير الدمج.
 
 </details>
 
@@ -23,8 +23,8 @@
 <summary><strong><span style="color: #2563eb;">مسار الإحالات</span></strong></summary>
 
 - السابق: [§3](#3-four-seat-constitutional-requirement); [الرهان المادي](core_00.000_preamble.md#material-stake); [الضرورة](definitions/harm_and_proportionality.md#defa-i6-necessity); [التناسب](definitions/harm_and_proportionality.md#defa-i7-proportionality).
-- اللاحق: [S10-B §7.9](subcore_10.020_standing_assessment.md#79-informal-and-small-scope-records); [CJS-24.110 §4](corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md#cjs-24110-4-class-scaled-seat-staffing-and-competency-redundancy); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement).
-- يُقرأ مع: [عبء يمكن تجنبه](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden); [§3.3](core_02.000_values_principles.md#33-anti-degrading-process).
+- اللاحق: [S10-B §7.9](subcore_10.020_standing_assessment.md#79-informal-and-small-scope-records); [CJS-24.110 §4](corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md#cjs-24110-4-class-scaled-seat-staffing-and-competency-redundancy) (*تزويد المقاعد بالموظفين وتكرار الكفاءة بحسب الفئة*); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*الفصل الوظيفي وتعيين المقاعد*).
+- يُقرأ مع: [عبء يمكن تجنبه](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden); [§3.3](core_02.000_values_principles.md#33-anti-degrading-process) (*عملية منع التدهور*).
 
 </details>
 

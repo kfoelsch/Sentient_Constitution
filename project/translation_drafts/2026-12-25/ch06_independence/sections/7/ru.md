@@ -10,12 +10,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Руководство читателя (неоперативное)</span></strong></summary>
 
-- [§7.1 Как определяется степень разделения](#71-how-separation-scales)
-- [§7.2 Объединение двух мест в одном офисе](#72-merging-two-seats-in-one-office)
-- [§7.3 Совместные места](#73-seats-held-in-common)
-- [§7.4 Совместная профессиональная практика](#74-joint-professional-practice)
-- [§7.5 Неформальная и общественная работа](#75-informal-and-community-work)
-- [§7.6 Интерес, класс и то, что не оправдывает объединение](#76-stake-class-and-what-does-not-justify-a-merger)
+- [§7.1 Как определяется степень разделения](#71-how-separation-scales) — Сила, штат, резервирование и формальность зависят от ставок, класса, зависимости и предвидимого вреда, четыре места остаются различными.
+- [§7.2 Объединение двух мест в одном офисе](#72-merging-two-seats-in-one-office) — Перечисляет условия объединения двух мест малым или неформальным субъектом и запрещенные сочетания.
+- [§7.3 Совместные места](#73-seats-held-in-common) — Объясняет, как малое предприятие делит места с кооперативом, ассоциацией или независимым органом и какие правила действуют.
+- [§7.4 Совместная профессиональная практика](#74-joint-professional-practice) — Объясняет, как практика класса L или выше принимает документы принимающего органа для всех работ и дополнительные требования лицензии или разрешения.
+- [§7.5 Неформальная и общественная работа](#75-informal-and-community-work) — Допускает проверку неформальной и общественной работы независимым органом с опубликованными полномочиями.
+- [§7.6 Интерес, класс и то, что не оправдывает объединение](#76-stake-class-and-what-does-not-justify-a-merger) — Высокие ставки усиливают ожидание отдельных подразделений, а нехватка штата, скорость или удобство сами по себе не оправдывают объединение.
 
 </details>
 
@@ -23,8 +23,8 @@
 <summary><strong><span style="color: #2563eb;">Связи</span></strong></summary>
 
 - Предшествующее: [§3](#3-four-seat-constitutional-requirement); [материальная ставка ](core_00.000_preamble.md#material-stake); [Необходимость](definitions/harm_and_proportionality.md#defa-i6-necessity); [Пропорциональность ](definitions/harm_and_proportionality.md#defa-i7-proportionality).
-- Последующее: [S10-B §7.9](subcore_10.020_standing_assessment.md#79-informal-and-small-scope-records); [CJS-24.110 §4](corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md#cjs-24110-4-class-scaled-seat-staffing-and-competency-redundancy); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement).
-- Читать вместе: [Преодолимое бремя ](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden); [§3.3](core_02.000_values_principles.md#33-anti-degrading-process).
+- Последующее: [S10-B §7.9](subcore_10.020_standing_assessment.md#79-informal-and-small-scope-records); [CJS-24.110 §4](corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md#cjs-24110-4-class-scaled-seat-staffing-and-competency-redundancy) (*Укомплектование мест и резервирование компетенций по классам*); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*Функциональное разделение и размещение мест*).
+- Читать вместе: [Преодолимое бремя ](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden); [§3.3](core_02.000_values_principles.md#33-anti-degrading-process) (*Процесс против понижения*).
 
 </details>
 
