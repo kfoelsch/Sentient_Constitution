@@ -99,6 +99,10 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XI-E: Press and Journalistic Activity](core_04.020_rights_part_c.md#article-xi-e-press-and-journalistic-activity) | 19/19 | drafted_unreviewed |
 | [Article I-B: Ecological Footprint and Transparency](core_04.000_rights_part_a.md#article-i-b-ecological-footprint-and-transparency) | 19/19 | drafted_unreviewed |
 | [Article XII: Assembly, Association, and Cooperative Interaction](core_04.020_rights_part_c.md#article-xii-assembly-association-and-cooperative-interaction) | 19/19 | drafted_unreviewed |
+| [Article VI-A: Dignity and Equal Moral Standing](core_04.010_rights_part_b.md#article-vi-a-dignity-and-equal-moral-standing) | 19/19 | drafted_unreviewed |
+| [Article VI-C: Nondiscrimination](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) | 19/19 | drafted_unreviewed |
+| [Article VII-B: Self-Ownership of Mind](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) | 19/19 | drafted_unreviewed |
+| [Article VII-D: Voluntary Discontinuation of One's Own Existence](core_04.010_rights_part_b.md#article-vii-d-voluntary-discontinuation-of-ones-own-existence) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
@@ -110,11 +114,7 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article IV-A: Equal Educational Access](core_04.000_rights_part_a.md#article-iv-a-equal-educational-access) | 0/19 | needs_comparison |
 | [Article IV-B: Capability-Building Education Right](core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) | 0/19 | needs_comparison |
 | [Article V-B: Cross-System Fairness and Sustainability](core_04.000_rights_part_a.md#article-v-b-cross-system-fairness-and-sustainability) | 0/19 | needs_comparison |
-| [Article VI-A: Dignity and Equal Moral Standing](core_04.010_rights_part_b.md#article-vi-a-dignity-and-equal-moral-standing) | 0/19 | needs_comparison |
-| [Article VI-C: Nondiscrimination](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) | 0/19 | needs_comparison |
-| [Article VII-B: Self-Ownership of Mind](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) | 0/19 | needs_comparison |
 | [Article VII-C: Health Crisis and Involuntary-Intervention Floor](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) | 0/19 | needs_comparison |
-| [Article VII-D: Voluntary Discontinuation of One's Own Existence](core_04.010_rights_part_b.md#article-vii-d-voluntary-discontinuation-of-ones-own-existence) | 0/19 | needs_comparison |
 | [Article VII-E: Adult Consensual Commercial Sexual Services and Sexual Exploitation](core_04.010_rights_part_b.md#article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation) | 0/19 | needs_comparison |
 | [Article VIII-A: Family and Care Relationships](core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships) | 0/19 | needs_comparison |
 | [Article VIII-B: Reproductive and Lineage Autonomy](core_04.010_rights_part_b.md#article-viii-b-reproductive-and-lineage-autonomy) | 0/19 | needs_comparison |

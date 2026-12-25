@@ -7803,32 +7803,108 @@
       "source_anchor": "#article-vi-a-dignity-and-equal-moral-standing",
       "source_file_sha256": "c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a",
       "source_section_sha256": "2a700d7d5298155826880e837819fdf4aabb64767830e067a3e22615777e5ddf",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-a-dignity-and-equal-moral-standing/ar.md",
+          "draft_sha256": "b4a806209c6e0a8a60591548c9c5f1acb0a6ed2e246093f0033c03cdbdbbbadb"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-a-dignity-and-equal-moral-standing/bn.md",
+          "draft_sha256": "ede6ac748177aa59a84a866ed62726443482e1786fd3b197bbbd6a66594d972c"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-a-dignity-and-equal-moral-standing/es.md",
+          "draft_sha256": "3a79c4e5c87dd1e84acbbadd19bfdf048b8e2e42bc3d1f230633b9d897c977ff"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-a-dignity-and-equal-moral-standing/fa.md",
+          "draft_sha256": "7fb75d6285f8dd503e5e0daee14b2a6caf63ce7c0803cd4dfe070cbdf4284e2f"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-a-dignity-and-equal-moral-standing/fr.md",
+          "draft_sha256": "5904bcccde20cc53e159b4990e958d232a8a32a63d7c2ef9127e10b48b839c4e"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-a-dignity-and-equal-moral-standing/hi.md",
+          "draft_sha256": "7e13f3088c43c342b65e6736598afca55b2c228ab0d19aeee4bafbce18619b84"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-a-dignity-and-equal-moral-standing/id.md",
+          "draft_sha256": "212561f6370ca788ddf618094b5d9e74290a3608d21d1e929dbb19ad3e3b657c"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-a-dignity-and-equal-moral-standing/ja.md",
+          "draft_sha256": "6f5a68dad208c6023b129624ad8b7d2537e8457732c72112bdb6f883dd8978a5"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-a-dignity-and-equal-moral-standing/ko.md",
+          "draft_sha256": "e588367302ab72186764d27b1e7cd70fc47abc6895ce0419a419fc4dd060f216"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-a-dignity-and-equal-moral-standing/mr.md",
+          "draft_sha256": "75e30995cc0c8000237668b62732cce4b0a0645df335db21717f0450a1be37f7"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-a-dignity-and-equal-moral-standing/pt.md",
+          "draft_sha256": "1174ef2d910d42ca27266582f21f7da7ae0b19d8e4d1953e4ea86ce1cb74e539"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-a-dignity-and-equal-moral-standing/ru.md",
+          "draft_sha256": "49c3022a376bfe395108efd8afa3977c61085482811486cc5592cc7b6883249e"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-a-dignity-and-equal-moral-standing/ta.md",
+          "draft_sha256": "ead50cfac24e36cbcd462632a18d2568ac2410587dd798474c8d22b40fc521c1"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-a-dignity-and-equal-moral-standing/te.md",
+          "draft_sha256": "57845eda09f3da15caf46c829ec9a1fe4c3f3ea58b5a2e7f7fee3df73cdfa537"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-a-dignity-and-equal-moral-standing/th.md",
+          "draft_sha256": "c6de8b11d896107e9e4543e0957d0ce32026eb50f9e83d5ccdc33c4ae6a3f135"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-a-dignity-and-equal-moral-standing/tr.md",
+          "draft_sha256": "56823846673a354e848a385b9ccbee622f3bdc36a8c1a1067d67a7dda9b9f745"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-a-dignity-and-equal-moral-standing/ur.md",
+          "draft_sha256": "5deccd79495870a433a28736f34422d4da3ac1e5d6d2bd1465eecf8406cad475"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-a-dignity-and-equal-moral-standing/vi.md",
+          "draft_sha256": "24fbfa6b46be1e273dbc9c6f49049a1953ddfef65b361eea725a438a2aad72ba"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-a-dignity-and-equal-moral-standing/zh.md",
+          "draft_sha256": "a00ec1026a7e89ec063303c7548aa0f5e620482c406d708ad453a7b4d2eac339"
+        }
+      }
     },
     "article-vi-c-nondiscrimination": {
       "source_file": "core_04.010_rights_part_b.md",
@@ -7836,32 +7912,108 @@
       "source_anchor": "#article-vi-c-nondiscrimination",
       "source_file_sha256": "c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a",
       "source_section_sha256": "434cf85152b2fbcf6d8f8c6823ae5ac6b8cb96d3a77471105c73e5ef421a9ad5",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-c-nondiscrimination/ar.md",
+          "draft_sha256": "2ee73b6b1c96db0f3a2b98f444093f5560e994e479e5773ccd9417f0925916ed"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-c-nondiscrimination/bn.md",
+          "draft_sha256": "616b5688ef3b356b231d852d7074641ca59cf2b5a111fc13ecd8264c00db93f4"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-c-nondiscrimination/es.md",
+          "draft_sha256": "d8f4f830b8b9f55ca0db9ef69ae1083cd74c944376d7fdecf82775780f05714e"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-c-nondiscrimination/fa.md",
+          "draft_sha256": "22e2956be638956ab5a29245d65852b4c048c73ee56fbf4054a8d3a708c49baf"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-c-nondiscrimination/fr.md",
+          "draft_sha256": "a385f7d273ff670970749d4e25c46854c07559fcde7f5728da557979ce96a195"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-c-nondiscrimination/hi.md",
+          "draft_sha256": "ac6a518b6030cfc8e85ca826725ed2fd500ea0d6ad6041dd0a02f7d71b118c34"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-c-nondiscrimination/id.md",
+          "draft_sha256": "f2a3607aae1b29d34a55013293bdd8bc47af8c1601a7d66130b9065241692a43"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-c-nondiscrimination/ja.md",
+          "draft_sha256": "7415f24a64b7b5465b2b8e8476cbed1bac6b95f6df092afc049cec41e7948f6a"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-c-nondiscrimination/ko.md",
+          "draft_sha256": "422dcaa0f6b77fe4512afb79fd7106a9ea7f6beebe7cf5bea103bbc45fdcfeb2"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-c-nondiscrimination/mr.md",
+          "draft_sha256": "1807d32eb6771cc78c02821df5da126b8011dc19d42f52e443958ae1edf79e55"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-c-nondiscrimination/pt.md",
+          "draft_sha256": "bdab3ac779ee370b6c9c8f9da1b034c05e6ecd49faa7b0cf08291c97e46ace8a"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-c-nondiscrimination/ru.md",
+          "draft_sha256": "62e95aa27721103fa35e0cf8da4425a44a91f868f6026f41fcff58b9d729ad48"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-c-nondiscrimination/ta.md",
+          "draft_sha256": "abe67f10e3892ec131a1790be3cb8d24c6a49e83e8472a2eee17d3a3f7c049cf"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-c-nondiscrimination/te.md",
+          "draft_sha256": "ea227258c253604b6136080969fd6327b0f46a213ce0d2850d338600571a3fb9"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-c-nondiscrimination/th.md",
+          "draft_sha256": "a5da3a46dd3da02629f5263cac6ee3e63e14d1f7be4f861d9455859becf42d74"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-c-nondiscrimination/tr.md",
+          "draft_sha256": "fde1cbf837ec8451b17329e1c99718777d5a8caf31d653b1526190e69ad698af"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-c-nondiscrimination/ur.md",
+          "draft_sha256": "3f7a02a5ffc83e26641c8a6f82e4ce5d8fc3feba52a106a8abeceec2d01ed332"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-c-nondiscrimination/vi.md",
+          "draft_sha256": "7615beeafd8e4d47a83ca88585a844cf79e79fd46721d7bebb503b081ed6229b"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-c-nondiscrimination/zh.md",
+          "draft_sha256": "da4c44d0b4bdbe4501919fbe87598b607112c4ce7feb05f1a10c56cc9339ba68"
+        }
+      }
     },
     "article-vii-self-ownership": {
       "source_file": "core_04.010_rights_part_b.md",
@@ -7978,32 +8130,108 @@
       "source_anchor": "#article-vii-b-self-ownership-of-mind",
       "source_file_sha256": "c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a",
       "source_section_sha256": "f2be49a0c82d6d81beed5ada6dd433bfdb3fbb500062ff68afc1f5adbb6ae05b",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-b-self-ownership-of-mind/ar.md",
+          "draft_sha256": "67c8809f4040442406fbb6372a0eaaef7d28839921b583a679a5ddf211d96327"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-b-self-ownership-of-mind/bn.md",
+          "draft_sha256": "e6883358a828272c038093b0e33669599f6ec017d0928004d62296961a515c8a"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-b-self-ownership-of-mind/es.md",
+          "draft_sha256": "7e09d0d51c78e988912c3f96d3fd4c2dc01a47bc4171d010b422e0a7b2935d8a"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-b-self-ownership-of-mind/fa.md",
+          "draft_sha256": "464218b81d286683949ca2c45319286d5a7516e42f1e24522a473cf200fa498c"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-b-self-ownership-of-mind/fr.md",
+          "draft_sha256": "2ffe3eb25e74136fff877e9737f4bef4ccaf00e2b21347d1b5a7d84d951f19fe"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-b-self-ownership-of-mind/hi.md",
+          "draft_sha256": "0e41dd57fd215a72644cbcc3898df60344c62b8f21d217b39cd104d8125009ca"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-b-self-ownership-of-mind/id.md",
+          "draft_sha256": "d10c5a722a0e5be1b02bb2bcfaec02bf96173fcd019a40133a5d8917e5033b2a"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-b-self-ownership-of-mind/ja.md",
+          "draft_sha256": "956e1da8bc6166c3a2df837e2579229dcf6e85d1771fff26ba7c319db204846c"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-b-self-ownership-of-mind/ko.md",
+          "draft_sha256": "980dd938610fe0710d9c357f938e074262f1a7c47ba789d86741c2bbfdbd4ea5"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-b-self-ownership-of-mind/mr.md",
+          "draft_sha256": "ce2b404fa815b3d48bfa1b8dd2ca9500fc21f281d1627a8c1bfbf5f2e7c162de"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-b-self-ownership-of-mind/pt.md",
+          "draft_sha256": "4cd9e64acb40ba6c1328d66020ee7e3cfa9fb9fc0fc725f322ad6dbb5c5e4ee4"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-b-self-ownership-of-mind/ru.md",
+          "draft_sha256": "1f2965a8d36a9d2222e233f37946c9e82b0c96ea474bcdd636cc30f18a3c53a9"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-b-self-ownership-of-mind/ta.md",
+          "draft_sha256": "ff372af68b75a3c9ca776b367c40ae416d0cfcac8adf6e93bbfdd36c91d083eb"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-b-self-ownership-of-mind/te.md",
+          "draft_sha256": "7261df27b67fe59e63a081cfb9c4dcd50b09641ba2fb39d6cddaf0add84e8b9a"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-b-self-ownership-of-mind/th.md",
+          "draft_sha256": "5473c776863f55d386874ed64f43d6d767fbff09bc01134fcfcbd33e8ad183b2"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-b-self-ownership-of-mind/tr.md",
+          "draft_sha256": "89fef259eebcad047b3f8950516ef23616506f23503604b29452b8fb01af725a"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-b-self-ownership-of-mind/ur.md",
+          "draft_sha256": "0126997dd303aed917bf9237b18d4f17bfb982abb4ce50cf3093fb6875d7a47a"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-b-self-ownership-of-mind/vi.md",
+          "draft_sha256": "710473b8e0a35fa152439094198ecc260f5e338dcba08a1170a1b670e114647c"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-b-self-ownership-of-mind/zh.md",
+          "draft_sha256": "e6eba96c49666cc803ea56f66437438a187be401597a371ebe51c4243a6264ed"
+        }
+      }
     },
     "article-vii-c-health-crisis-and-involuntary-intervention-floor": {
       "source_file": "core_04.010_rights_part_b.md",
@@ -8044,32 +8272,108 @@
       "source_anchor": "#article-vii-d-voluntary-discontinuation-of-ones-own-existence",
       "source_file_sha256": "c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a",
       "source_section_sha256": "496a9877419df9fcbb08156dd45b67fbc1499541dc1df4080c608fe7f55b766a",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-d-voluntary-discontinuation-of-ones-own-existence/ar.md",
+          "draft_sha256": "93e9b1a390ed48458b6fc5bbf8d2850da36e7781b7505b12fb3b7e85fa836efa"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-d-voluntary-discontinuation-of-ones-own-existence/bn.md",
+          "draft_sha256": "4a183a14ca5584ac016bc83c52d9fc6e8d9c4fae1a9bf445fe1492298da67c88"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-d-voluntary-discontinuation-of-ones-own-existence/es.md",
+          "draft_sha256": "4d6f9f9151511adbcb7a5351a9690a88973837e3ae24f9d2f4cec6993877c79f"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-d-voluntary-discontinuation-of-ones-own-existence/fa.md",
+          "draft_sha256": "8503b143179a837f322e27c051231abea1fc4884ec89bae1cfa4173c18a058e9"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-d-voluntary-discontinuation-of-ones-own-existence/fr.md",
+          "draft_sha256": "3dbb6dc3ae679ba67f118e10f78c7a80a650288dc4274a41385ef93bb766138d"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-d-voluntary-discontinuation-of-ones-own-existence/hi.md",
+          "draft_sha256": "704bf64082509d8b9ebf8ac9936fd5447714e744eacf03c27681f533b65c9234"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-d-voluntary-discontinuation-of-ones-own-existence/id.md",
+          "draft_sha256": "3df873ec453f8b210ea0eccdb3eb31b9f49c8ce19a859e24ab67f061e0da1733"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-d-voluntary-discontinuation-of-ones-own-existence/ja.md",
+          "draft_sha256": "fc88c041247e8e88c105a6c292250b07236e1ac0a55724858111804abc0cce36"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-d-voluntary-discontinuation-of-ones-own-existence/ko.md",
+          "draft_sha256": "897e3152c6ff80ec689beab3ff3f64d1acebdc916b6d00dc40e80255f9c26d22"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-d-voluntary-discontinuation-of-ones-own-existence/mr.md",
+          "draft_sha256": "7339504084e4b07c83f49c76bb2cebece936d7d99d36349912f69300f2528574"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-d-voluntary-discontinuation-of-ones-own-existence/pt.md",
+          "draft_sha256": "619cc407289010d383a768969acfe0b72fffebfacf70e0c3b49ab675b202b78b"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-d-voluntary-discontinuation-of-ones-own-existence/ru.md",
+          "draft_sha256": "84809fce524a50f7fc2605c205232856b33807e555a2f4fcbf4a561fc4eed759"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-d-voluntary-discontinuation-of-ones-own-existence/ta.md",
+          "draft_sha256": "2ff455eaaef6b68e256db58ef09f453144f46aaab31aa2f154a9e7e70d28bb24"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-d-voluntary-discontinuation-of-ones-own-existence/te.md",
+          "draft_sha256": "4e0eee7d5f41aed04d74b2758124b2092244b366e8f693d17c3d36810d9075f6"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-d-voluntary-discontinuation-of-ones-own-existence/th.md",
+          "draft_sha256": "3bc7450113a7fa6f17f1cef3986734ef959814d3400c89488ca84b888ec799d6"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-d-voluntary-discontinuation-of-ones-own-existence/tr.md",
+          "draft_sha256": "8a409f803c58150b5d3f0f86534058cf02590a9ff2e47e60cc775f681f512bda"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-d-voluntary-discontinuation-of-ones-own-existence/ur.md",
+          "draft_sha256": "4e31119205a87d53d23d75a887947f2332ac28ef940d4bcddd722bf9a2e6c18e"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-d-voluntary-discontinuation-of-ones-own-existence/vi.md",
+          "draft_sha256": "01d75ea62cebb818ba73f82dac0be48012ecad2bae4c633c220d0a3e39bf04f2"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-d-voluntary-discontinuation-of-ones-own-existence/zh.md",
+          "draft_sha256": "6053743a39f50c0bcd1a1f15c30fe8be76a7afd67c9edf7b137c9e41c3f86d65"
+        }
+      }
     },
     "article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation": {
       "source_file": "core_04.010_rights_part_b.md",
