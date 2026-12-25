@@ -1,6 +1,6 @@
 # Subcore 12-C consequence orders and dissolution translation drafts
 
-Current coverage: **6 of 13 headings drafted** across 19 languages. Other headings remain pending.
+Current coverage: **8 of 13 headings drafted** across 19 languages. Other headings remain pending.
 
 Source: `subcore_12.030_consequence_orders_dissolution.md`, SHA-256 `8c3e154823312c855631f419edc4bf06090edd7417539e73ec1bb8fce77bf688`. Drafts are AI-assisted, unreviewed and unpublished. The English source controls. Published files under `translations/` are unchanged.
 

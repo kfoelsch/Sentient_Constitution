@@ -1752,8 +1752,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
 
-**Two thousand four hundred and seventy-first move (Repair Subcore 10-B translation fidelity, custodian, asked in session, 2026-12-25, translation drafts only).** Compared the standing-record drafts against the current English source and replaced passages left in English in the affected locales. Localized matching citation captions where current translated headings were available, corrected two Arabic and Bengali display labels, and refreshed the draft hashes. Published translations and rules remain unchanged. Committed.
-
 **Two thousand four hundred and seventy-second move (Limits merged into scope in nineteen offices, custodian, asked in session, 2026-12-25, layout and wording).** In Subcores 7-F to 7-X, *Limits on Its Power* repeated much of *Out of scope*. As in Subcore 7-Y (move 2465), each office's limits are now stated once, under *Out of scope* in its §1 (*Purpose, Role, and Scope*), and the later sections move up by one.
 
 - **Duties, not limits:** these moved to the sections they govern:
@@ -1901,5 +1899,7 @@ No corpus text or audit rules changed.
 **Two thousand five hundred and nineteenth move (Integrity training follows the control map's Class L limit, custodian, asked in session, 2026-12-25, changes rules).** [Subcore 4-F §3.4 Integrity Training](subcore_04.060_integrity_triggers_enforcement.md#34-integrity-training) now applies to every institution of Class L or higher and every covered body of any class, the same limit move 2516 gave the integrity control map in §3.3. Class P institutions are excused from both. The scope list, the §3 lead-in, and CI-6.210 (*Conflict integrity, anti-capture, and anti-corruption*) say the same. Committed.
 
 **Two thousand five hundred and twentieth move (Draft Subcore 12-C consequence orders and dissolution, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings chapter, 1, 2, 3, 4, 5 of [Subcore 12-C consequence orders and dissolution](project/translation_drafts/2026-12-25/ch12c_consequence_orders_dissolution/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and twenty-first move (Draft Subcore 12-C consequence orders and dissolution, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 6, 7 of [Subcore 12-C consequence orders and dissolution](project/translation_drafts/2026-12-25/ch12c_consequence_orders_dissolution/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Next file:** [README.md](README.md)
