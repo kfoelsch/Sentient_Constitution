@@ -48,5 +48,3 @@
 <br>
 
 Alt öz 10-D, [Alt öz 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) tarafından doğrulanan olguları ölçen **Soru 2**’nin anayasal sahibidir.
-
-

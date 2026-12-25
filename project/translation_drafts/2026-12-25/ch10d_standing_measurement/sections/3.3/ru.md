@@ -16,4 +16,3 @@
 - **Затем Вопрос 3:**
 - Правила последствий пользы изложены на [стороне пользы](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances), а последствия вреда — на [стороне вреда](core_12.000_violation_consequences.md#32-prevention--general-standing-locks).
   - Вопрос 3 определяет дальнейшее. Начать с [Подкорпус 10-F §5 Интеграция дескрипторов и нормализация привязки](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization).
-

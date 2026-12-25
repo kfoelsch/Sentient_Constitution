@@ -48,5 +48,3 @@
 - 何が起きたか、三つの問いの枠組み、地位記録は[Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)へ；
 - 測定の結果は[Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)へ；および
 - 反憲法的不正行為の指定は第十四章へ。
-
-

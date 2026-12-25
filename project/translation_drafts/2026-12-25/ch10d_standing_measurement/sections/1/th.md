@@ -48,5 +48,3 @@
 - สิ่งที่เกิด กรอบสามคำถาม และบันทึกสถานะให้ [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)
 - ผลจากการวัดให้ [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) และ
 - การกำหนดการประพฤติมิชอบขัดรัฐธรรมนูญให้บทสิบสี่
-
-

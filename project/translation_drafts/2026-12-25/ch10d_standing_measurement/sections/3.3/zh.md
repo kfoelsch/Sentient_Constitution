@@ -12,8 +12,7 @@
 - **测量：**
   - 从**Subcore 10-B 第 4 节**核实并依**第 6 节**录入地位记录的事实出发，按**第 4 节**维度测量。
   - 再从目录为每类帮助或伤害赋予标准名称，帮助用**利益路径**目录（**第 5.1 节**），伤害用**伤害路径**目录（**第 5.2 节**）。
-- 每个名称也说明该类帮助或伤害在判断*有多好*或*有多坏*时占多大比重。
+  - 每个名称也说明该类帮助或伤害在判断*有多好*或*有多坏*时占多大比重。
 - **接着问题 3：**
-- 利益会带来什么的规则见[利益侧](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)，伤害会带来什么的规则见[伤害侧](core_12.000_violation_consequences.md#32-prevention--general-standing-locks)。
+  - 利益会带来什么的规则见[利益侧](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)，伤害会带来什么的规则见[伤害侧](core_12.000_violation_consequences.md#32-prevention--general-standing-locks)。
   - 问题 3 决定后续事项。从[Subcore 10-F §5 Descriptor Integration and Attachment Normalization](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization)开始。
-

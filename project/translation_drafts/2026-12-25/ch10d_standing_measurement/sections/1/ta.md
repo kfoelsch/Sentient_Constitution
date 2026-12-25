@@ -48,5 +48,3 @@
 - - என்ன நடந்தது, மூன்று கேள்விக் கட்டமைப்பு, நிலைப் பதிவு ஆகியவற்றை [துணைப்பிரிவு 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) இடம்;
 - - அளவீட்டின் பின்விளைவை [துணைப்பிரிவு 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) இடம்; மற்றும்
 - - அரசியலமைப்புக்கு எதிரான தவறுநடத்தைத் தீர்மானத்தைப் பதினான்காம் அத்தியாயத்திடம்.
-
-

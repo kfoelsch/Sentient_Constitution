@@ -48,5 +48,3 @@
 <br>
 
 Tiểu lõi 10-D là nơi được giao **Câu hỏi 2**, đo sự kiện [Tiểu lõi 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) đã xác minh.
-
-

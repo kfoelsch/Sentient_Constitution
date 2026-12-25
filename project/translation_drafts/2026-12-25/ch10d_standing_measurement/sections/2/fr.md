@@ -37,7 +37,6 @@ Sans échelle commune, le même préjudice pourrait être mineur ici et grave ai
   - [§12.1 Principes fondamentaux d’arbitrage](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles);
   - [§19.2 Indicateurs commodes et divergence](core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence);
 - Articles du Chapitre Quatre :
-  - [Article XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*);
+  - [Article XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*Analyse des causes profondes et réponse adaptative*);
   - [Article XXVIII-A](core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction) (*Standing Distinction*);
   - [Article XXIX](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation) (*Justice After Verified Violation*).
-

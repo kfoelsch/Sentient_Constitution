@@ -28,4 +28,3 @@
 *En termes simples, la Question 2 mesure les faits vérifiés de la Question 1. Elle demande la qualité de la contribution ou la gravité de la violation. Elle introduit les deux axes formels, Contribution pour l’aide vérifiée et Violation pour le préjudice vérifié. Ils restent distincts et ne forment pas un score net.*
 
 Pour attribuer un créneau à une contribution ou violation, ce fichier mesure l’impact en **unités équivalentes de durée de vie (LEQU)**. Une LEQU équivaut approximativement à sauver ou détruire toute la vie de bien-être d’un sentient. Il s’agit de savoir si une action a changé sensiblement le bien-être de la communauté constitutionnelle, sans compter corps ou dollars. La même unité vaut pour tout être sentient, humain ou non.
-

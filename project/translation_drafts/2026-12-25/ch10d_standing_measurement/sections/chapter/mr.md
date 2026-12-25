@@ -48,5 +48,3 @@
 <br>
 
 उपप्रकरण 10-D हे **प्रश्न २** चे घटनात्मक प्राधिकृत स्थान आहे, जे [उपप्रकरण 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) ने सत्यापित केलेली तथ्ये मोजते.
-
-

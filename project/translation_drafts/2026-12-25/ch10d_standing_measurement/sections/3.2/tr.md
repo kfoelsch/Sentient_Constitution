@@ -34,4 +34,3 @@ LEQU kullanıldığında aşağıdaki sınırlar geçerlidir.
     - Uyması gerekenlerin zararı sağlık riskini ve kendi bedeni üzerindeki kontrol kaybını içerir. Bedensel kontrol kaybı asla sıfır sayılmaz.
     - Tahminler yayımlanır ve itiraza açıktır, dolayısıyla karşılaştırma incelenebilir toplulaştırmadır.
     - Karşılaştırma **Madde VII-A** (*Bedenin Öz Sahipliği*) tüm koşullarına bağlıdır. Katkı veya İhlal Ekseninde bir şey belirlemez ve bu bölümün diğer sınırlarını gevşetmez.
-

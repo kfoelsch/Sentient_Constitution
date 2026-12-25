@@ -28,4 +28,3 @@
 *En términos sencillos: la Pregunta 2 mide los hechos verificados de la Pregunta 1. Pregunta cuán buena fue la contribución o cuán mala la infracción. Aquí se introducen los dos ejes formales de medición, el Eje de Contribución para ayuda verificada y el Eje de Infracción para daño verificado. Permanecen separados y no son dos lados de una puntuación neta.*
 
 Para decidir el puesto de una contribución o infracción, este archivo mide el impacto en **Unidades Equivalentes de Vida (LEQU)**. Una LEQU equivale aproximadamente a salvar o destruir una vida entera de bienestar de un sintiente. Se pregunta si una acción cambió de modo significativo el bienestar de la comunidad constitucional, sin contar cuerpos o dólares. La misma unidad sirve para cualquier ser sintiente, humano o no.
-

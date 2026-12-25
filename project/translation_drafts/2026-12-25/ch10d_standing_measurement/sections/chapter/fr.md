@@ -48,5 +48,3 @@
 <br>
 
 Le Sous-noyau 10-D est le titulaire constitutionnel de la **Question 2**, qui mesure les faits vérifiés par [Sous-noyau 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
-
-

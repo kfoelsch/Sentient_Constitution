@@ -40,4 +40,3 @@
   - [Article XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*मूल कारण विश्लेषण और अनुकूल प्रतिक्रिया*);
   - [Article XXVIII-A](core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction) (*प्रस्थिति का भेद*);
   - [Article XXIX](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation) (*सत्यापित उल्लंघन के बाद न्याय*).
-

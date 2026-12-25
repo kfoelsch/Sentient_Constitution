@@ -16,4 +16,3 @@ Cette partie porte uniquement sur la Question 2, l’étape de mesure. Elle pren
 - **Puis Question 3 :**
 - Les règles relatives aux suites d’un bénéfice figurent du [côté bénéfice](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) ; celles relatives aux suites d’un préjudice figurent du [côté préjudice](core_12.000_violation_consequences.md#32-prevention--general-standing-locks).
   - La Question 3 décide des suites. Commencer par [Sous-noyau 10-F §5 Intégration des descripteurs et normalisation des rattachements](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization).
-

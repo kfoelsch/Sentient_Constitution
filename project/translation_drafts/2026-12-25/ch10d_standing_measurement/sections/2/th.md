@@ -40,4 +40,3 @@
   - [Article XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*การวิเคราะห์ต้นเหตุและการตอบสนองปรับตัว*);
   - [Article XXVIII-A](core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction) (*การแยกสถานะ*);
   - [Article XXIX](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation) (*ความยุติธรรมหลังละเมิดยืนยัน*).
-

@@ -14,4 +14,3 @@
 - หากวินิจฉัยว่าสิ่งนั้นเป็น[ผู้มีความรู้สึก](definitions/sentience_and_personhood.md#defp17-sentient) หรือมีการจำกัดหรือคืนสถานะภายหลังการวินิจฉัยในคำตัดสินที่ทบทวนได้:
   - ให้ปรับผู้เป็นประเด็นในบันทึกร่องรอยตั้งแต่นั้นเป็นต้นไป; และ
   - ห้ามย้อนหลังการกันออกโดยมิชอบเพื่อลบสิทธิรับการวัดในช่วงนั้น เว้นแต่ผ่าน [Redress and Remediation](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation)
-

@@ -16,4 +16,3 @@
 - - **பின்னர் கேள்வி 3:**
   - - பயனின் பின்விளைவு விதிகள் [பயன் பக்கம்](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) இலும் தீங்கின் விதிகள் [தீங்கு பக்கம்](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) இலும் உள்ளன.
   - - அடுத்து என்ன நடக்கும் எனக் கேள்வி 3 தீர்மானிக்கிறது. [துணைப்பிரிவு 10-F §5 விளக்கி ஒருங்கிணைப்பும் இணைப்பு இயல்பாக்கமும்](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization) முதல் தொடங்கவும்.
-

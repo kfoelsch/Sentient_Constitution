@@ -48,5 +48,3 @@
 - 무슨 일이 있었는지, 세 질문의 틀과 지위 기록은 [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)에,
 - 측정 결과는 [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)에, 그리고
 - 반헌법적 비위 지정은 제14장에.
-
-

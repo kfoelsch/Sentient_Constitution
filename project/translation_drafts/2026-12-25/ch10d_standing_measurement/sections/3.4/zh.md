@@ -14,4 +14,3 @@
 - 若该实体被认定为[感知者](definitions/sentience_and_personhood.md#defp17-sentient)，或在可受审查的裁定后其状态被缩窄或恢复：
   - 从该时点起更新状态记录的主题方；并且
   - 不得将错误排除追溯至过去而抹去其间的测量资格，依[Redress and Remediation](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation)处理的情况除外。
-

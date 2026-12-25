@@ -40,4 +40,3 @@
   - [Article XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*근본 원인 분석과 적응적 대응*);
   - [Article XXVIII-A](core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction) (*지위 구별*);
   - [Article XXIX](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation) (*검증된 위반 후 정의*).
-

@@ -48,5 +48,3 @@
 - - کیا ہوا، تین سوالوں کا خاکہ اور حیثیتی ریکارڈ [ذیلی باب 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) کو؛
 - - dampak pengukuran kepada [ذیلی باب 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)؛ اور
 - - خلاف آئین بدعملی کی تعیین چودھویں باب کو۔
-
-

@@ -14,4 +14,3 @@
 - - اگر موجود [حس‌مند](definitions/sentience_and_personhood.md#defp17-sentient) شناخته شود یا وضعیتش پس از داوری در تصمیمی قابل بازبینی محدود یا بازگردانده شود
   - - موضوع سابقه از آن نقطه به بعد به‌روز می‌شود؛ و
   - - محرومیت نادرست نباید با تاریخ‌گذاری به گذشته صلاحیت سنجش در این مدت را پاک کند، جز از راه [دادخواهی و جبران](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation).
-

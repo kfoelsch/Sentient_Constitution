@@ -13,4 +13,3 @@
 - Mevcut bir benimseyen biyolojik insan bağlamlarında olağan bir insan yaşam süresini ayarlama örneği olarak kullanabilir; ancak bağlayıcı taban türe özgü değil, algılayanlara ve anayasaya ilişkindir.
 
 **Tam yaşam eşdeğeri anayasal yarar**, haklarla uyumlu ve önemsiz olmayan bir esenliğin bir duyarlı varlığın tüm yaşamı boyunca korunmasına, geri kazandırılmasına veya özgürleştirilmesine denk doğrulanmış yarar demektir. **Tam yaşam eşdeğeri anayasal kayıp**, böyle bir anayasal yararı yok etmeye, haksızca tüketmeye veya engellemeye denk doğrulanmış zarar, israf, yok etme, yol kapatma, yoksun bırakma ya da riskin gerçekleşmesi demektir.
-

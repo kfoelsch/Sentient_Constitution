@@ -13,4 +13,3 @@ Une **unité équivalente à une durée de vie** (**LEQU**) est l’unité abré
 - Un adoptant actuel peut prendre une durée de vie humaine ordinaire comme exemple d’étalonnage dans un contexte biologique humain ; toutefois, la référence contraignante est sentiente et constitutionnelle, et non propre à une espèce.
 
 Un **bénéfice constitutionnel équivalent à une vie entière** désigne un bénéfice vérifié comparable au fait de préserver, restaurer ou libérer toute une durée de vie sentiente de bien-être substantiel et conforme aux droits. Une **perte constitutionnelle équivalente à une vie entière** désigne un préjudice, un gaspillage, une destruction, une privation de possibilités, une privation ou une réalisation du risque vérifiés, comparables au fait de détruire, de consommer injustement ou d’empêcher un bénéfice constitutionnel équivalent à une vie entière.
-

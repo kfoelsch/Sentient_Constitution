@@ -37,7 +37,6 @@ Sin escala común, el mismo daño podría llamarse menor en un lugar y grave en 
   - [§12.1 Principios centrales de compensación](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles);
   - [§19.2 Indicadores convenientes y divergencia](core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence);
 - Artículos del Capítulo Cuatro:
-  - [Artículo XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*);
+  - [Artículo XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*Análisis de causa raíz y respuesta adaptativa*);
   - [Artículo XXVIII-A](core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction) (*Distinción de posición*);
   - [Artículo XXIX](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation) (*Justice After Verified Violation*).
-

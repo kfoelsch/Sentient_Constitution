@@ -34,4 +34,3 @@ Batas berikut berlaku setiap kali LEQU digunakan.
     - - Kerugian bagi yang harus patuh mencakup risiko kesehatan tindakan dan hilangnya kendali atas tubuh sendiri. Kehilangan kendali tubuh tidak pernah dihitung nol.
     - - Perkiraan diterbitkan dan terbuka untuk digugat, sehingga perbandingan dapat ditinjau.
     - - Perbandingan tunduk pada semua syarat **Pasal VII-A** (*Kepemilikan atas Tubuh Sendiri*). Ia tidak menetapkan apa pun pada kedua sumbu atau melonggarkan batas lain.
-

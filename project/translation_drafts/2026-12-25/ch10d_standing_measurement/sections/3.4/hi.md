@@ -14,4 +14,3 @@
 - यदि इकाई को [संज्ञ](definitions/sentience_and_personhood.md#defp17-sentient) पाया जाता है, या समीक्षा योग्य निर्णय में न्यायनिर्णयन के बाद उसकी स्थिति संकीर्ण या बहाल होती है:
   - प्रस्थिति अभिलेख का विषय उस समय से अद्यतन किया जाता है; और
   - गलत बहिष्करण को पिछली तिथि से लागू करके उस बीच मापन की पात्रता मिटाना मना है, सिवाय [Redress and Remediation](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) के माध्यम से।
-

@@ -48,5 +48,3 @@
 <br>
 
 ذیلی باب 10-D **سوال ۲** کا آئینی مالک ہے جو [ذیلی باب 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) کے تصدیق شدہ حقائق کی پیمائش کرتا ہے۔
-
-

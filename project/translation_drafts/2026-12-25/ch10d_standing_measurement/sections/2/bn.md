@@ -40,4 +40,3 @@
   - [অনুচ্ছেদ XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*মূল কারণ বিশ্লেষণ ও অভিযোজিত প্রতিক্রিয়া*);
   - [অনুচ্ছেদ XXVIII-A](core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction) (*অবস্থানের পার্থক্য*);
   - [অনুচ্ছেদ XXIX](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation) (*যাচাইকৃত লঙ্ঘনের পর ন্যায়বিচার*)।
-

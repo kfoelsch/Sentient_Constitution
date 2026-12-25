@@ -34,4 +34,3 @@ Os limites a seguir se aplicam sempre que se usa LEQU.
     - O dano a quem deve cumprir inclui risco de saúde e perda de controle do próprio corpo. Essa perda nunca vale zero.
     - As estimativas são publicadas e contestáveis, logo a comparação é agregação revisável.
     - A comparação segue sujeita a cada condição do **Artigo VII-A** (*Propriedade do próprio corpo*). Nada fixa nos Eixos de Contribuição ou Violação, nem afrouxa outro limite desta seção.
-

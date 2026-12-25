@@ -48,5 +48,3 @@
 - что произошло, рамку трех вопросов и Реестр — [Подкорпус 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
 - последствия измерения — [Подкорпус 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows); и
 - обозначение антиконституционного проступка — Главе Четырнадцать.
-
-

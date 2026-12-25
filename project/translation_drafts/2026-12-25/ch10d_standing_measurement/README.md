@@ -1,6 +1,6 @@
 # Subcore 10-D translation drafts
 
-Current coverage: **8 of 28 headings drafted** across 19 languages. Other headings remain pending.
+Current coverage: **28 of 28 headings drafted** across 19 languages. All headings are drafted.
 
 Source: `subcore_10.040_standing_measurement.md`, SHA-256 `ea0ca0b79dfa47394eda875aa282c7e9e457e98ac85f36c69b6e38b8ea17ac8c`. Drafts are AI-assisted, unreviewed and unpublished. The English source controls. Published files under `translations/` are unchanged.
 

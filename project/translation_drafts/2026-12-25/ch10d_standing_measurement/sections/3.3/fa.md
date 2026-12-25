@@ -16,4 +16,3 @@
 - - **سپس پرسش ۳:**
   - - قواعد پیامد سود در [سوی سود](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) و قواعد پیامد آسیب در [سوی آسیب](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) است.
   - - پرسش ۳ تعیین می‌کند بعد چه رخ می‌دهد. از [زیربخش 10-F §5 یکپارچه‌سازی توصیف‌گر و عادی‌سازی پیوست](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization) آغاز کنید.
-

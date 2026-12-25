@@ -16,4 +16,3 @@
 - - **پھر سوال ۳:**
   - - فائدے کے بعد کے قواعد [فائدے کا رخ](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) اور نقصان کے بعد کے قواعد [نقصان کا رخ](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) میں ہیں۔
   - - آگے کیا ہوتا ہے سوال ۳ طے کرتا ہے۔ [ذیلی باب 10-F §5 وضاحتوں کا انضمام اور منسلکات کی معیار بندی](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization) سے شروع کریں۔
-

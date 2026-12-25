@@ -13,4 +13,3 @@ Uma **Unidade Equivalente à Vida** (**LEQU**) é a unidade abreviada para o ben
 - Um adotante atual pode usar uma vida humana comum como exemplo de calibração em contextos de seres humanos biológicos, mas a referência vinculante diz respeito a sencientes e à Constituição, não a uma espécie específica.
 
 Um **benefício constitucional equivalente a uma vida completa** significa benefício verificado comparável a preservar, restaurar ou liberar uma vida senciente inteira de bem-estar não trivial e compatível com os direitos. Uma **perda constitucional equivalente a uma vida completa** significa dano, desperdício, destruição, impedimento, privação ou concretização de risco verificados, comparáveis a destruir, consumir injustamente ou impedir um benefício constitucional equivalente a uma vida completa.
-

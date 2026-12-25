@@ -12,8 +12,7 @@
 - **मापन:**
   - **Subcore 10-B खंड 4** में सत्यापित और **खंड 6** में प्रस्थिति अभिलेख में लिखे तथ्यों से शुरू करें, और **खंड 4** के आयामों से मापें।
   - फिर हर सहायता या हानि को सूची का मानक नाम दें, सहायता के लिए **लाभ-मार्ग** सूची (**खंड 5.1**) और हानि के लिए **हानि-मार्ग** सूची (**खंड 5.2**)।
-- प्रत्येक नाम यह भी बताता है कि सहायता या हानि का वह प्रकार *कितना अच्छा* या *कितना बुरा* माना जाता है।
+  - प्रत्येक नाम यह भी बताता है कि सहायता या हानि का वह प्रकार *कितना अच्छा* या *कितना बुरा* माना जाता है।
 - **फिर प्रश्न 3:**
-- लाभ से आगे क्या होता है, इसके नियम [लाभ पक्ष](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) में हैं; हानि से आगे क्या होता है, इसके नियम [हानि पक्ष](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) में हैं।
+  - लाभ से आगे क्या होता है, इसके नियम [लाभ पक्ष](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) में हैं; हानि से आगे क्या होता है, इसके नियम [हानि पक्ष](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) में हैं।
   - प्रश्न 3 तय करता है कि आगे क्या होगा। [Subcore 10-F §5 Descriptor Integration and Attachment Normalization](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization) से आरंभ करें।
-

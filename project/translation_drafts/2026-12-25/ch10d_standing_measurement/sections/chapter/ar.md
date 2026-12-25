@@ -48,5 +48,3 @@
 <br>
 
 المتن الفرعي 10-D هو المرجع الدستوري لـ**السؤال 2**، الذي يقيس الوقائع التي تحقق منها [المتن الفرعي 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
-
-

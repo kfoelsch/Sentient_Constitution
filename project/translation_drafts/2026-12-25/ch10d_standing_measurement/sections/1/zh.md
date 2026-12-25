@@ -48,5 +48,3 @@
 - 发生了什么、三个问题的框架及地位记录交由[Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)；
 - 测量后果交由[Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)；以及
 - 反宪法不当行为认定交由第十四章。
-
-

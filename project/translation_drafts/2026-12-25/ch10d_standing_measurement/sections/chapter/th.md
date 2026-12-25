@@ -17,11 +17,11 @@
 <summary><strong><span style="color: #2563eb;">เส้นทางอ้างอิง</span></strong></summary>
 
 - **ต้นทางและอนุส่วน:**
-- ต้นทาง:
+  - ต้นทาง:
     - [Subcore 10-B §3](subcore_10.020_standing_assessment.md#3-the-three-questions) (*กรอบสามคำถาม*);
     - [Subcore 10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) ถึง [Subcore 10-B §8 Question 1 — verified facts, Standing Records, custody, and handling](subcore_10.020_standing_assessment.md#8-handling-a-standing-record);
     - [Chapter One §8 Key Practical Process Pipelines](core_01.000_constitutional_map.md#8-key-practical-process-pipelines) (*ห่วงโซ่บทแปดถึงสิบหก*).
-- ส่วนย่อยในไฟล์นี้:
+  - ส่วนย่อยในไฟล์นี้:
     - **กฎการวัด:**
       - [§3](#3-question-2--how-good-or-bad-was-it) (*คำถาม 2 ฐาน LEQU สะพานสถานะ ขีดจำกัดและขอบเขต*);
       - [§4](#4-magnitude-and-severity-input-dimensions) (*มิติข้อมูลวัดทั้งสองแกน*);
@@ -35,11 +35,11 @@
       - [§10](#10-measurement-illustrations) (*ตัวอย่างการวัดที่ทำแล้ว*);
       - [§11](#11-hand-off-to-question-3--cross-question-measurement-hooks) (*ส่งต่อคำถาม 3*).
 - **ปลายทางและการอ่าน:**
-- ปลายทาง:
+  - ปลายทาง:
     - [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*ผลและการรวมคำถาม 3*);
     - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*กำหนดเท่านั้น ไม่เปิดการวัดคำถาม 2 ใหม่*).
   - อ่านร่วม: [*Standing State, Contribution, and Violation*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*เส้นทางนิยามหลัก*).
-  - ตัวอย่าง (ไม่เพิ่มกฎ), within the [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) (see [§10 Measurement Illustrations](#10-measurement-illustrations)):
+  - ตัวอย่าง (ไม่เพิ่มกฎ), within the [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) (see [§10 ตัวอย่างประกอบการวัด](#10-measurement-illustrations)):
     - [CJS-14.105 §8 Riparian Cooperative Restoration (Contribution Measurement)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) วัดผลงานยืนยัน; และ
     - [CJS-14.105 §9 Watershed Steward Negligence with Concealed Test Results (Violation Measurement)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement) วัดการละเมิดยืนยัน.
 
@@ -48,5 +48,3 @@
 <br>
 
 Subcore 10-D รับผิดชอบตามรัฐธรรมนูญต่อ **คำถาม 2** ซึ่งวัดข้อเท็จจริงที่ [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) ยืนยัน
-
-

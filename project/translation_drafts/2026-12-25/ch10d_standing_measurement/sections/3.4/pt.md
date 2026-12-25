@@ -14,4 +14,3 @@ A medição da posição **não** decide se uma entidade é **senciente**.
 - Se a entidade é um [Senciente](definitions/sentience_and_personhood.md#defp17-sentient), ou seu status é limitado ou restaurado por decisão revisável:
   - o sujeito do registro de posição é atualizado a partir daquele momento; e
   - exclusão indevida não deve ser retrodatada para apagar a elegibilidade intermediária à medição, salvo por [Reparação e remediação](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation).
-

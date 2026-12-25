@@ -17,11 +17,11 @@
 <summary><strong><span style="color: #2563eb;">참조 경로</span></strong></summary>
 
 - **상위 참조와 하위 절:**
-- 상위 근거:
+  - 상위 근거:
     - [Subcore 10-B §3](subcore_10.020_standing_assessment.md#3-the-three-questions) (*세 질문의 틀*);
     - [Subcore 10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) 부터 [Subcore 10-B §8 Question 1 — verified facts, Standing Records, custody, and handling](subcore_10.020_standing_assessment.md#8-handling-a-standing-record);
     - [Chapter One §8 Key Practical Process Pipelines](core_01.000_constitutional_map.md#8-key-practical-process-pipelines) (*제8장부터 제16장까지의 연결*).
-- 이 파일의 하위 절:
+  - 이 파일의 하위 절:
     - **측정 규칙:**
       - [§3](#3-question-2--how-good-or-bad-was-it) (*질문 2, LEQU 기준, 지위 연결, 한계와 범위*);
       - [§4](#4-magnitude-and-severity-input-dimensions) (*두 축의 측정 입력 차원*);
@@ -35,11 +35,11 @@
       - [§10](#10-measurement-illustrations) (*측정 적용 예시*);
       - [§11](#11-hand-off-to-question-3--cross-question-measurement-hooks) (*질문 3 인계*).
 - **후속 참조와 읽기:**
-- 하위 결과:
+  - 하위 결과:
     - [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*질문 3 효과와 통합*);
     - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*지정만 하며 질문 2 측정은 재개하지 않음*).
   - 함께 읽기: [*Standing State, Contribution, and Violation*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*표준 정의 안내*).
-  - 적용 예시(규칙 추가 없음), within the [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) (see [§10 Measurement Illustrations](#10-measurement-illustrations)):
+  - 적용 예시(규칙 추가 없음), within the [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) (see [§10 측정 예시](#10-measurement-illustrations)):
     - [CJS-14.105 §8 Riparian Cooperative Restoration (Contribution Measurement)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) 검증된 기여를 측정한다; 및
     - [CJS-14.105 §9 Watershed Steward Negligence with Concealed Test Results (Violation Measurement)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement) 검증된 위반을 측정한다.
 
@@ -48,5 +48,3 @@
 <br>
 
 Subcore 10-D는 [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)가 검증한 사실을 측정하는 **질문 2**의 헌법상 담당이다.
-
-

@@ -16,4 +16,3 @@ Bagian ini hanya mencakup langkah pengukuran Pertanyaan 2. Dari fakta terverifik
 - - **Lalu Pertanyaan 3:**
   - - Aturan akibat manfaat ada di [sisi manfaat](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) dan akibat kerugian di [sisi kerugian](core_12.000_violation_consequences.md#32-prevention--general-standing-locks).
   - - Pertanyaan 3 menentukan apa berikutnya. Mulai dari [Subkor 10-F §5 Integrasi Deskriptor dan Normalisasi Lampiran](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization).
-

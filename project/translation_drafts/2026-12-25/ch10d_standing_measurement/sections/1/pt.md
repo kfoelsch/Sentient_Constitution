@@ -48,5 +48,3 @@ Este arquivo deixa:
 - o que aconteceu, a estrutura das três questões e o Registro de Status ao [Subnúcleo 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
 - o que decorre da medição ao [Subnúcleo 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows); e
 - a designação de má conduta anticonstitucional ao Capítulo Quatorze.
-
-

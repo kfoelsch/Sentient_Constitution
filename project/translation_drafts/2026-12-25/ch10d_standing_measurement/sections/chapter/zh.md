@@ -17,11 +17,11 @@
 <summary><strong><span style="color: #2563eb;">追踪</span></strong></summary>
 
 - **上游与各款:**
-- 上游：
+  - 上游：
     - [Subcore 10-B §3](subcore_10.020_standing_assessment.md#3-the-three-questions) (*三问题框架*);
     - [Subcore 10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) 至 [Subcore 10-B §8 Question 1 — verified facts, Standing Records, custody, and handling](subcore_10.020_standing_assessment.md#8-handling-a-standing-record);
     - [Chapter One §8 Key Practical Process Pipelines](core_01.000_constitutional_map.md#8-key-practical-process-pipelines) (*第八至十六章链条*).
-- 本文件的小节：
+  - 本文件的小节：
     - **测量规则:**
       - [§3](#3-question-2--how-good-or-bad-was-it) (*问题 2——LEQU 基线、地位衔接、限制与范围*);
       - [§4](#4-magnitude-and-severity-input-dimensions) (*两轴测量输入维度*);
@@ -35,11 +35,11 @@
       - [§10](#10-measurement-illustrations) (*测量应用实例*);
       - [§11](#11-hand-off-to-question-3--cross-question-measurement-hooks) (*向问题 3 交接*).
 - **下游与合读:**
-- 下游：
+  - 下游：
     - [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*问题 3 效果与整合*);
     - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*仅作认定，不重启问题 2 测量*).
   - 合读: [*Standing State, Contribution, and Violation*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*规范定义路径*).
-  - 应用实例（不增添规则）, within the [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) (see [§10 Measurement Illustrations](#10-measurement-illustrations)):
+  - 应用实例（不增添规则）, within the [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) (see [§10 测量示例](#10-measurement-illustrations)):
     - [CJS-14.105 §8 Riparian Cooperative Restoration (Contribution Measurement)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) 衡量已核实贡献; 和
     - [CJS-14.105 §9 Watershed Steward Negligence with Concealed Test Results (Violation Measurement)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement) 衡量已核实违规.
 
@@ -48,5 +48,3 @@
 <br>
 
 Subcore 10-D 是测量[Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)所核实事实的**问题 2**的宪法责任主体。
-
-

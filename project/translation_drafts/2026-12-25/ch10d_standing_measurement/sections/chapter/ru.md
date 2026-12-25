@@ -48,5 +48,3 @@
 <br>
 
 Подкорпус 10-D — конституционный носитель **Вопроса 2**, измеряющего факты, проверенные [Подкорпус 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
-
-

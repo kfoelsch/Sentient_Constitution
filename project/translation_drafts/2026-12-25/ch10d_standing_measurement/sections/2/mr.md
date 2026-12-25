@@ -40,4 +40,3 @@
   - - [अनुच्छेद XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*मूळ कारण विश्लेषण व अनुकूल प्रतिसाद*);
   - - [अनुच्छेद XXVIII-A](core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction) (*स्थान भेद*);
   - - [अनुच्छेद XXIX](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation) (*सत्यापित उल्लंघनानंतर न्याय*).
-

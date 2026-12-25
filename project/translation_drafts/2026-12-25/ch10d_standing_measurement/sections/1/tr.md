@@ -48,5 +48,3 @@ Bu dosya şunları bırakır:
 - ne olduğu, üç soru çerçevesi ve Statü Kaydını [Alt öz 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) bırakır;
 - ölçümden sonra gelenleri [Alt öz 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) bırakır; ve
 - anayasa karşıtı kötü davranış tanımını On Dördüncü Bölüme bırakır.
-
-

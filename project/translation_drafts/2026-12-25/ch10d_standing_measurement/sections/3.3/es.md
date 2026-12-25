@@ -16,4 +16,3 @@ Esta parte cubre únicamente la Pregunta 2, el paso de medición. Toma hechos ya
 - **Después, Pregunta 3:**
 - Las reglas sobre lo que se deriva de un beneficio están en el [lado de beneficio](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances), y las reglas sobre lo que se deriva de un daño, en el [lado de daño](core_12.000_violation_consequences.md#32-prevention--general-standing-locks).
   - La Pregunta 3 decide qué sigue. Comience con [Subnúcleo 10-F §5 Integración de descriptores y normalización de vínculos](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization).
-

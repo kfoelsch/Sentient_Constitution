@@ -12,8 +12,7 @@
 - **การวัด:**
   - เริ่มจากข้อเท็จจริงยืนยันตาม **Subcore 10-B ส่วน 4** และลงบันทึกตาม **ส่วน 6** วัดด้วยมิติใน **ส่วน 4**
   - ตั้งชื่อมาตรฐานแต่ละชนิดจากรายการ **เส้นทางประโยชน์** สำหรับความช่วยเหลือ (**ส่วน 5.1**) และ **เส้นทางเสียหาย** สำหรับความเสียหาย (**ส่วน 5.2**)
-- แต่ละชื่อยังบอกด้วยว่าความช่วยเหลือหรือความเสียหายประเภทนั้นมีน้ำหนักต่อการตัดสินว่า *ดีเพียงใด* หรือ *ร้ายแรงเพียงใด*
+  - แต่ละชื่อยังบอกด้วยว่าความช่วยเหลือหรือความเสียหายประเภทนั้นมีน้ำหนักต่อการตัดสินว่า *ดีเพียงใด* หรือ *ร้ายแรงเพียงใด*
 - **แล้วคำถาม 3:**
-- กฎว่าคุณูปการนำไปสู่อะไรอยู่ที่[ด้านคุณูปการ](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) และกฎว่าความเสียหายนำไปสู่อะไรอยู่ที่[ด้านความเสียหาย](core_12.000_violation_consequences.md#32-prevention--general-standing-locks)
+  - กฎว่าคุณูปการนำไปสู่อะไรอยู่ที่[ด้านคุณูปการ](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) และกฎว่าความเสียหายนำไปสู่อะไรอยู่ที่[ด้านความเสียหาย](core_12.000_violation_consequences.md#32-prevention--general-standing-locks)
   - คำถาม 3 ตัดสินสิ่งที่จะตามมา เริ่มที่ [Subcore 10-F §5 Descriptor Integration and Attachment Normalization](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization)
-

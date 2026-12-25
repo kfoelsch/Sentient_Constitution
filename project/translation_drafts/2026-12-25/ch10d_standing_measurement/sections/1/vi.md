@@ -48,5 +48,3 @@ Tệp này dành:
 - điều đã xảy ra, khung ba câu hỏi và Hồ sơ Địa vị cho [Tiểu lõi 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
 - hệ quả phép đo cho [Tiểu lõi 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows); và
 - định danh sai phạm chống hiến pháp cho Chương Mười Bốn.
-
-

@@ -16,4 +16,3 @@ Phần này chỉ đề cập Câu hỏi 2, tức bước đo lường. Phần n
 - **Sau đó Câu hỏi 3:**
 - Các quy tắc về hệ quả từ lợi ích nằm ở [phía lợi ích](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances), còn quy tắc về hệ quả từ tổn hại nằm ở [phía tổn hại](core_12.000_violation_consequences.md#32-prevention--general-standing-locks).
   - Câu hỏi 3 quyết định điều tiếp theo. Bắt đầu với [Tiểu lõi 10-F §5 Tích hợp Mô tả và Chuẩn hóa Gắn kết](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization).
-

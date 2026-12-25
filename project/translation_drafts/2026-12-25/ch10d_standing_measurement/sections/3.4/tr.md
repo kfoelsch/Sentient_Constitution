@@ -14,4 +14,3 @@ Güzergâh ölçümü, bir varlığın **algılayan** olup olmadığına **karar
 - Varlığın [Duyarlı](definitions/sentience_and_personhood.md#defp17-sentient) olduğu belirlenirse veya statüsü incelenebilir kararla daraltılır ya da geri verilirse:
   - güzergâh kaydının konusu o andan itibaren güncellenir; ve
   - haksız dışlama, [Telafi ve Giderim](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) dışında, aradaki ölçülme uygunluğunu silmek için geriye tarihlenemez.
-

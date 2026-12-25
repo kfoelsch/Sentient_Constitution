@@ -14,4 +14,3 @@
 - 해당 존재가 [감지자](definitions/sentience_and_personhood.md#defp17-sentient)로 판정되거나, 자체 검토가 가능한 결정에 따라 판정 후 지위가 축소되거나 회복된 경우:
   - 그 시점부터 궤적 기록의 당사자를 갱신하며,
   - 부당한 배제를 소급해 그동안의 측정 자격을 지워서는 안 된다. [Redress and Remediation](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation)을 통한 경우는 예외다.
-

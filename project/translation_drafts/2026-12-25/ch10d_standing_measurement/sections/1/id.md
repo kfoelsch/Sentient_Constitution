@@ -48,5 +48,3 @@ Berkas ini menyerahkan hal berikut
 - - apa yang terjadi, kerangka tiga pertanyaan, dan catatan status kepada [Subkor 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
 - - dampak pengukuran kepada [Subkor 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows); dan
 - - penetapan pelanggaran antikonstitusional kepada Bab Empat Belas.
-
-

@@ -28,4 +28,3 @@
 *Kısaca Soru 2, Soru 1’in doğrulanmış olgularını ölçer. Katkının ne kadar iyi veya ihlalin ne kadar kötü olduğunu sorar. Doğrulanmış yardım için Katkı Ekseni ve zarar için İhlal Ekseni burada tanıtılır. Ayrı kalırlar, net puanın iki yanı değildirler.*
 
 Katkı veya ihlalin koltuğunu belirlemek için dosya etkiyi **Yaşam Süresi Eşdeğer Birimi (LEQU)** ile ölçer. Bir LEQU bir duyarlının tüm yaşam boyu esenliğini kurtarmaya veya yok etmeye yaklaşık eşittir. Eylemin anayasal topluluğun esenliğini anlamlı biçimde değiştirip değiştirmediğine bakılır, beden veya dolar sayılmaz. Birim insan olsun olmasın her duyarlı varlığa uygulanır.
-

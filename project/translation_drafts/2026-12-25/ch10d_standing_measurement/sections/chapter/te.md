@@ -17,11 +17,11 @@
 <summary><strong><span style="color: #2563eb;">సూచన మార్గం</span></strong></summary>
 
 - **ఎగువ సూచనలు, ఉపవిభాగాలు:**
-- పూర్వాపరం:
+  - పూర్వాపరం:
     - [Subcore 10-B §3](subcore_10.020_standing_assessment.md#3-the-three-questions) (*మూడు ప్రశ్నల చట్రం*);
     - [Subcore 10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) నుండి [Subcore 10-B §8 Question 1 — verified facts, Standing Records, custody, and handling](subcore_10.020_standing_assessment.md#8-handling-a-standing-record);
     - [Chapter One §8 Key Practical Process Pipelines](core_01.000_constitutional_map.md#8-key-practical-process-pipelines) (*ఎనిమిది నుండి పదహారు అధ్యాయాల గొలుసు*).
-- ఈ ఫైల్‌లోని ఉపవిభాగాలు:
+  - ఈ ఫైల్‌లోని ఉపవిభాగాలు:
     - **కొలత నియమాలు:**
       - [§3](#3-question-2--how-good-or-bad-was-it) (*ప్రశ్న 2, LEQU ఆధారం, స్థితి అనుసంధానం, పరిమితులు, పరిధి*);
       - [§4](#4-magnitude-and-severity-input-dimensions) (*రెండు అక్షాల కొలత ఇన్‌పుట్ కోణాలు*);
@@ -35,11 +35,11 @@
       - [§10](#10-measurement-illustrations) (*కొలత అనువర్తన ఉదాహరణలు*);
       - [§11](#11-hand-off-to-question-3--cross-question-measurement-hooks) (*ప్రశ్న 3 కు అప్పగింత*).
 - **దిగువ సూచనలు, పఠనం:**
-- తదనంతరం:
+  - తదనంతరం:
     - [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*ప్రశ్న 3 ప్రభావాలు, ఏకీకరణ*);
     - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*గుర్తింపు మాత్రమే, ప్రశ్న 2 కొలత తిరిగి తెరుచుకోదు*).
   - కలిసి చదవాలి: [*Standing State, Contribution, and Violation*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*ప్రామాణిక నిర్వచన మార్గం*).
-  - అనువర్తన ఉదాహరణలు (కొత్త నియమం లేదు), within the [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) (see [§10 Measurement Illustrations](#10-measurement-illustrations)):
+  - అనువర్తన ఉదాహరణలు (కొత్త నియమం లేదు), within the [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) (see [§10 కొలత ఉదాహరణలు](#10-measurement-illustrations)):
     - [CJS-14.105 §8 Riparian Cooperative Restoration (Contribution Measurement)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) ధ్రువీకృత సహకారాన్ని కొలుస్తుంది; మరియు
     - [CJS-14.105 §9 Watershed Steward Negligence with Concealed Test Results (Violation Measurement)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement) ధ్రువీకృత ఉల్లంఘనను కొలుస్తుంది.
 
@@ -48,5 +48,3 @@
 <br>
 
 Subcore 10-D [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) ధ్రువీకరించిన వాస్తవాలను కొలిచే **ప్రశ్న 2** కు రాజ్యాంగపరంగా బాధ్యత వహిస్తుంది.
-
-

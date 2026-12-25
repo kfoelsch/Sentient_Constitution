@@ -37,7 +37,6 @@ Không có thang chung, cùng tác hại có thể bị coi nhẹ ở nơi này 
   - [§12.1 Nguyên tắc Đánh đổi Cốt lõi](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles);
   - [§19.2 Chỉ dấu Thuận tiện và Sai lệch](core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence);
 - Các điều Chương Bốn:
-  - [Điều XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*);
+  - [Điều XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*Phân tích nguyên nhân gốc và phản ứng thích ứng*);
   - [Điều XXVIII-A](core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction) (*Phân biệt Địa vị*);
   - [Điều XXIX](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation) (*Justice After Verified Violation*).
-

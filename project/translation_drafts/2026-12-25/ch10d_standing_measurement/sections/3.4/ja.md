@@ -14,4 +14,3 @@
 - 主体が[感知者](definitions/sentience_and_personhood.md#defp17-sentient)であると認定された場合、またはそれ自体をレビューできる裁定によってステータスが狭められたり回復されたりした場合：
   - その時点以降、状態記録の対象を更新する；かつ
   - 不当な除外を遡及させ、その間の測定資格を消してはならない。ただし[Redress and Remediation](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation)による場合を除く。
-

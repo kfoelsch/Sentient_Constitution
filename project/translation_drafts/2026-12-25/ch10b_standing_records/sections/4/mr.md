@@ -44,19 +44,19 @@
 flowchart TB
     SP1["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]
     SP2["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]
-    E(["Event<br/><br/>A bounded event, or a defined pattern<br/>of repeated conduct"])
-    D{"§4.3, §4.5, §6<br/>Verified trigger?"}
+    E(["घटना<br/><br/>मर्यादित घटना किंवा पुनरावृत्त वर्तनाचा<br/>परिभाषित नमुना"])
+    D{"§4.3, §4.5, §6<br/>सत्यापित प्रारंभ कारण?"}
     O["§7 नोंद उघडा<br/><br/>नामनिर्दिष्ट प्राधिकरण मान्यता देते.<br/>स्वतंत्र नोंदपाल नोंद करतो.<br/>§4.2 विषयाला सूचना"]
     C["§4 प्रत्येक नोंद काय सांगते<br/><br/>विषय, व्याप्ती व कालावधी<br/>एक मर्यादित घटना किंवा परिभाषित नमुना<br/>सत्यापित व वादग्रस्त तथ्ये<br/>पुरावे, श्रेय व आक्षेप मार्ग<br/>पुनरावलोकन, दुरुस्ती व प्रतिस्थापन स्थिती"]
     subgraph K["§4.1 दोन नोंद प्रकार, निव्वळ गुणात कधीही मिसळत नाहीत"]
-        Con["§4.1 Contribution Standing Record<br/><br/>Verified help<br/>Subcore 10-D §4.2 Measured on the Contribution Axis"]
-        Vio["§4.1 Violation Standing Record<br/><br/>Verified harm, including accountability failures<br/>Subcore 10-D §4.2 Measured on the Violation Axis"]
+        Con["§4.1 योगदान स्थान नोंद<br/><br/>सत्यापित मदत<br/>उपप्रकरण 10-D §4.2 योगदान अक्षावर मापन"]
+        Vio["§4.1 उल्लंघन स्थान नोंद<br/><br/>सत्यापित हानी, उत्तरदायित्वातील अपयशासह<br/>उपप्रकरण 10-D §4.2 उल्लंघन अक्षावर मापन"]
         Con ~~~ Vio
     end
     L["§4.4 जोडलेल्या नोंदी<br/><br/>एका विषयाच्या काळानुसार अनेक नोंदी असू शकतात.<br/>संबंधित नोंदी परस्पर संदर्भ देतात पण भरपाई करत नाहीत"]
     X[["उपप्रकरण 10-F — प्रश्न ३<br/><br/>या फाइलबाहेर<br/><br/>परिणाम नोंदींतून घेतले जातात<br/>आणि त्या पुन्हा लिहीत नाहीत"]]
     N["§4.3 चालना नाहीत<br/><br/>आरोप, लोकप्रियता<br/>किंवा संरक्षित असहमती"]
-    S(["§4.2 Silence is the default<br/><br/>No record. Having none is the ordinary state<br/>and says nothing about anyone"])
+    S(["§4.2 मौन हे मूलभूत गृहीतक<br/><br/>नोंद नाही. नोंद नसणे ही सामान्य स्थिती आहे<br/>आणि ते कोणाबद्दल काहीही सांगत नाही"])
     E --> D
     D ~~~ SP1
     SP1 ~~~ SP2
@@ -66,7 +66,7 @@ flowchart TB
     O --> C
     C --> K
     K --> L
-    L -.->|"§4.1 — every consequence<br/>must trace back to a record"| X
+    L -.->|"§4.1 — प्रत्येक परिणामाचा मागोवा<br/>नोंदीपर्यंत घेता आला पाहिजे"| X
     style E fill:#1e293b,stroke:#64748b,color:#ffffff
     style N fill:#1e293b,stroke:#ea580c,color:#ffffff
     style S fill:#1e293b,stroke:#64748b,color:#ffffff

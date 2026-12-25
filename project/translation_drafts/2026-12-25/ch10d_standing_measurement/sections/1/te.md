@@ -48,5 +48,3 @@
 - ఏమి జరిగింది, మూడు ప్రశ్నల చట్రం, స్థితి రికార్డు [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) కు;
 - కొలత ఫలితాలు [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) కు; అలాగే
 - రాజ్యాంగ వ్యతిరేక దుర్వర్తన గుర్తింపు పద్నాలుగవ అధ్యాయానికి.
-
-

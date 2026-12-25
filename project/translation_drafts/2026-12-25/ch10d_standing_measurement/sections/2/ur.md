@@ -40,4 +40,3 @@
   - - [آرٹیکل XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*بنیادی سبب کا تجزیہ اور موافق ردعمل*)؛
   - - [آرٹیکل XXVIII-A](core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction) (*حیثیت کا امتیاز*)؛
   - - [آرٹیکل XXIX](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation) (*تصدیق شدہ خلاف ورزی کے بعد انصاف*)۔
-

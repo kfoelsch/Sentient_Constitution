@@ -48,5 +48,3 @@
 <br>
 
 উপখণ্ড 10-D **প্রশ্ন 2**-এর সাংবিধানিক কর্তৃত্ব, যা [উপমূল 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)-এর যাচাইকৃত তথ্য পরিমাপ করে।
-
-

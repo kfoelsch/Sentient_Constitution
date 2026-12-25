@@ -34,4 +34,3 @@ Se aplican los siguientes límites siempre que se use LEQU.
     - El daño para quienes deben cumplir incluye el riesgo sanitario de la medida y la pérdida de control sobre su propio cuerpo. Nunca se cuenta esta pérdida como cero.
     - Las estimaciones se publican y pueden impugnarse, por lo que la comparación es agregación revisable.
     - La comparación sigue sujeta a cada condición del **Artículo VII-A** (*Autopropiedad del cuerpo*). No asigna nada a los ejes de Contribución o Infracción ni afloja otro límite de esta sección.
-

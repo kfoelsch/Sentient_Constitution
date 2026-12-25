@@ -48,5 +48,3 @@ Ce fichier laisse :
 - ce qui s’est passé, le cadre des trois questions et le Registre au [Sous-noyau 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) ;
 - les suites d’une mesure au [Sous-noyau 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) ; et
 - la désignation de conduite anticonstitutionnelle au Chapitre Quatorze.
-
-

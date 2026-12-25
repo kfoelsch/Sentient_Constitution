@@ -48,5 +48,3 @@
 <br>
 
 El Subnúcleo 10-D es el titular constitucional de la **Pregunta 2**, que mide los hechos verificados por [Subnúcleo 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
-
-

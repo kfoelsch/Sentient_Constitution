@@ -28,4 +28,3 @@
 *Nói đơn giản, Câu hỏi 2 đo sự kiện đã xác minh của Câu hỏi 1. Nó hỏi đóng góp tốt hay vi phạm xấu đến mức nào. Hai trục đo chính thức được giới thiệu ở đây, Trục Đóng góp cho giúp đỡ đã xác minh và Trục Vi phạm cho tác hại đã xác minh. Chúng riêng biệt, không là hai phía của điểm ròng.*
 
 Để chọn vị trí của đóng góp hay vi phạm, tệp đo tác động bằng **Đơn vị Tương đương Tuổi thọ (LEQU)**. Một LEQU xấp xỉ cứu hay hủy cả đời sống an lành của một chủ thể có cảm thụ. Phép đo hỏi hành động có thay đổi đáng kể sự an lành của cộng đồng hiến định không, không đếm thân thể hay đô la. Đơn vị dùng cho mọi chủ thể có cảm thụ, người hay khác.
-

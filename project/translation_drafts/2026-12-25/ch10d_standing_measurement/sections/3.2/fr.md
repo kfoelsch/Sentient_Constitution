@@ -34,4 +34,3 @@ Les limites suivantes s’appliquent chaque fois que le LEQU est utilisé.
     - Le préjudice des personnes tenues de se conformer comprend le risque sanitaire et la perte de contrôle de leur corps. Cette perte ne vaut jamais zéro.
     - Les estimations sont publiées et contestables, donc la comparaison est une agrégation révisable.
     - La comparaison reste soumise à toutes les conditions de l’**Article VII-A** (*Propriété de son corps*). Elle ne fixe rien sur les axes de Contribution ou de Violation et ne relâche aucune autre limite de cette section.
-

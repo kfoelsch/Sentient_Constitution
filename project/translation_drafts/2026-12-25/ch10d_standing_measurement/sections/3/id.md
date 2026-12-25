@@ -28,4 +28,3 @@
 *Singkatnya, Pertanyaan 2 mengukur fakta terverifikasi dari Pertanyaan 1. Pertanyaannya **seberapa baik kontribusi?** atau **seberapa buruk pelanggaran?** Di sini diperkenalkan **Sumbu Kontribusi** untuk bantuan dan **Sumbu Pelanggaran** untuk kerugian terverifikasi. Keduanya terpisah dan tidak menjadi skor bersih.*
 
 Untuk menentukan slot kontribusi atau pelanggaran, berkas ini mengukur dampak dengan **Unit Setara Rentang Hidup (LEQU)**. Satu LEQU kira-kira setara menyelamatkan atau menghancurkan seluruh kesejahteraan seumur hidup satu makhluk berkesadaran. Yang diperiksa ialah perubahan bermakna pada kesejahteraan komunitas konstitusional. Unit yang sama berlaku bagi setiap makhluk berkesadaran, manusia atau lainnya.
-

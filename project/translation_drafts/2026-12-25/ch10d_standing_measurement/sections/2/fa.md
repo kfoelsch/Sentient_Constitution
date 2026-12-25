@@ -40,4 +40,3 @@
   - - [مادهٔ XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*تحلیل علت ریشه‌ای و پاسخ انطباقی*);
   - - [مادهٔ XXVIII-A](core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction) (*تمایز جایگاه*);
   - - [مادهٔ XXIX](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation) (*عدالت پس از تخلف تأییدشده*).
-

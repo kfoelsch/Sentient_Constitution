@@ -48,5 +48,3 @@ Este archivo deja:
 - qué ocurrió, el marco de tres preguntas y el Registro de Posición al [Subnúcleo 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
 - lo que se sigue de una medición al [Subnúcleo 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows); y
 - la designación de conducta anticonstitucional al Capítulo Catorce.
-
-

@@ -37,7 +37,6 @@ Ortak ölçek olmadan aynı zarar bir yerde küçük, diğerinde ağır sayılab
   - [§12.1 Temel Ödünleşim İlkeleri](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles);
   - [§19.2 Elverişli Göstergeler ve Sapma](core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence);
 - Dördüncü Bölüm maddeleri:
-  - [Madde XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*);
+  - [Madde XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*Kök Neden Analizi ve Uyarlanabilir Yanıt*);
   - [Madde XXVIII-A](core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction) (*Statü Ayrımı*);
   - [Madde XXIX](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation) (*Justice After Verified Violation*).
-

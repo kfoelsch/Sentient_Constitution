@@ -14,4 +14,3 @@
 - - ہستی [صاحب احساس](definitions/sentience_and_personhood.md#defp17-sentient) پائی جائے یا قابل جائزہ فیصلے میں اس کی حیثیت محدود یا بحال ہو تو
   - - ریکارڈ کا موضوع اسی وقت سے تازہ کیا جاتا ہے؛ اور
   - - غلط اخراج کو پچھلی تاریخ دے کر اس دوران پیمائش کی اہلیت نہیں مٹائی جا سکتی، سوائے [داد رسی اور تلافی](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) کے۔
-

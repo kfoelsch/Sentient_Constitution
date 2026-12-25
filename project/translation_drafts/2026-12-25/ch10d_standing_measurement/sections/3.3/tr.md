@@ -16,4 +16,3 @@ Bu kısım yalnızca 2. Soruyu, yani ölçüm adımını kapsar. Önceden doğru
 - **Sonra Soru 3:**
 - Bir yararın sonucunu belirleyen kurallar [yarar tarafındadır](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances); bir zararın sonucunu belirleyen kurallar ise [zarar tarafındadır](core_12.000_violation_consequences.md#32-prevention--general-standing-locks).
   - Soru 3 sonraki adımı belirler. [Alt öz 10-F §5 Tanımlayıcı Bütünleştirmesi ve Bağlantı Normalleştirmesi](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization) ile başlayın.
-

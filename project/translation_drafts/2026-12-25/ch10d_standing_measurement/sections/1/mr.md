@@ -48,5 +48,3 @@
 - - काय घडले, तीन प्रश्नांची चौकट व स्थान नोंद [उपप्रकरण 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) कडे;
 - - मापनानंतरचे परिणाम [उपप्रकरण 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) कडे; आणि
 - - संविधानविरोधी गैरवर्तन निर्धारण चौदाव्या प्रकरणाकडे.
-
-

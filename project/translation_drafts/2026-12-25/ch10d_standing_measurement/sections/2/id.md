@@ -40,4 +40,3 @@ Tanpa skala bersama, kerugian yang sama bisa disebut ringan di satu tempat dan b
   - - [Pasal XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*Analisis Akar Penyebab dan Respons Adaptif*);
   - - [Pasal XXVIII-A](core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction) (*Pembedaan Status*);
   - - [Pasal XXIX](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation) (*Keadilan Setelah Pelanggaran Terverifikasi*).
-

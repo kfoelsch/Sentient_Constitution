@@ -34,4 +34,3 @@ Các giới hạn sau áp dụng mỗi khi dùng LEQU.
     - Tác hại cho người phải tuân thủ gồm rủi ro sức khỏe và mất kiểm soát cơ thể mình. Mất kiểm soát cơ thể không bao giờ tính bằng không.
     - Ước tính được công bố và có thể khiếu nại, nên so sánh là tổng hợp có thể xem xét.
     - So sánh vẫn chịu mọi điều kiện của **Điều VII-A** (*Quyền tự sở hữu Cơ thể*). Không đặt gì trên Trục Đóng góp hay Vi phạm và không nới giới hạn nào khác của mục này.
-

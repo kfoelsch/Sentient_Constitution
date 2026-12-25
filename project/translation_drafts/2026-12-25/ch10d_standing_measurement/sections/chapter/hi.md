@@ -17,11 +17,11 @@
 <summary><strong><span style="color: #2563eb;">संदर्भ मार्ग</span></strong></summary>
 
 - **पूर्ववर्ती और उपखंड:**
-- पूर्ववर्ती:
+  - पूर्ववर्ती:
     - [Subcore 10-B §3](subcore_10.020_standing_assessment.md#3-the-three-questions) (*तीन-प्रश्न ढाँचा*);
     - [Subcore 10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) से [Subcore 10-B §8 Question 1 — verified facts, Standing Records, custody, and handling](subcore_10.020_standing_assessment.md#8-handling-a-standing-record);
     - [Chapter One §8 Key Practical Process Pipelines](core_01.000_constitutional_map.md#8-key-practical-process-pipelines) (*अध्याय आठ से सोलह की शृंखला*).
-- इस फ़ाइल के उपखंड:
+  - इस फ़ाइल के उपखंड:
     - **मापन नियम:**
       - [§3](#3-question-2--how-good-or-bad-was-it) (*प्रश्न 2 — LEQU आधार, प्रस्थिति सेतु, सीमाएँ और दायरा*);
       - [§4](#4-magnitude-and-severity-input-dimensions) (*दोनों अक्षों के मापन इनपुट आयाम*);
@@ -35,11 +35,11 @@
       - [§10](#10-measurement-illustrations) (*मापन के कार्य किए उदाहरण*);
       - [§11](#11-hand-off-to-question-3--cross-question-measurement-hooks) (*प्रश्न 3 को हस्तांतरण*).
 - **परवर्ती सामग्री और पठन:**
-- अनुवर्ती:
+  - अनुवर्ती:
     - [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*प्रश्न 3 के प्रभाव और एकीकरण*);
     - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*केवल नामांकन, प्रश्न 2 मापन फिर नहीं खुलता*).
   - साथ पढ़ें: [*Standing State, Contribution, and Violation*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*मानक परिभाषा मार्ग*).
-  - कार्य किए उदाहरण (नया नियम नहीं), within the [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) (see [§10 Measurement Illustrations](#10-measurement-illustrations)):
+  - कार्य किए उदाहरण (नया नियम नहीं), within the [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) (see [§10 मापन उदाहरण](#10-measurement-illustrations)):
     - [CJS-14.105 §8 Riparian Cooperative Restoration (Contribution Measurement)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) सत्यापित योगदान मापता है; और
     - [CJS-14.105 §9 Watershed Steward Negligence with Concealed Test Results (Violation Measurement)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement) सत्यापित उल्लंघन मापता है.
 
@@ -48,5 +48,3 @@
 <br>
 
 Subcore 10-D **प्रश्न 2** का संवैधानिक स्वामी है, जो [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) द्वारा सत्यापित तथ्यों को मापता है।
-
-

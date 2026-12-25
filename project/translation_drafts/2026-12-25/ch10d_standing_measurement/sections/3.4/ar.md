@@ -14,4 +14,3 @@
 - إذا تقرر أن الكيان [كائن واعٍ](definitions/sentience_and_personhood.md#defp17-sentient)، أو ضُيّقت حالته أو أُعيدت بعد الفصل في قرار يمكن مراجعته بذاته:
   - يُحدَّث موضوع سجل الوضعية اعتبارًا من تلك اللحظة؛ و
   - ولا يجوز تأريخ الاستبعاد الخاطئ بأثر رجعي لمحو أهلية الكيان للقياس في الأثناء إلا عبر [الإنصاف والإصلاح](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation).
-

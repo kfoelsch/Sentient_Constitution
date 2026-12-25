@@ -13,4 +13,3 @@
 - - Pengadopsi dapat memakai umur manusia biasa sebagai contoh kalibrasi biologis manusia, tetapi dasar yang mengikat bersifat konstitusional bagi semua makhluk berkesadaran.
 
 **Manfaat konstitusional setara hidup penuh** adalah manfaat terverifikasi sebanding dengan menjaga, memulihkan, atau membebaskan satu umur penuh kesejahteraan bermakna yang sesuai hak. **Kerugian konstitusional setara hidup penuh** adalah kerugian, pemborosan, kehancuran, penutupan jalan, perampasan, atau terwujudnya risiko terverifikasi yang sebanding dengan menghancurkan, memakai secara salah, atau menghalangi manfaat itu.
-

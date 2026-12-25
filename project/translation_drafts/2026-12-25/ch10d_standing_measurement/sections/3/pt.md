@@ -28,4 +28,3 @@
 *Em termos simples, a Questão 2 mede os fatos verificados da Questão 1. Pergunta quão boa foi a contribuição ou quão ruim a violação. Introduz aqui os dois eixos formais, Contribuição para ajuda verificada e Violação para dano verificado. Permanecem separados e não são lados de pontuação líquida.*
 
 Para atribuir uma posição a contribuição ou violação, este arquivo mede impacto em **Unidades Equivalentes de Vida (LEQU)**. Uma LEQU equivale aproximadamente a salvar ou destruir uma vida inteira de bem-estar de um senciente. Pergunta se uma ação mudou significativamente o bem-estar da comunidade constitucional, sem contar corpos ou dólares. A unidade serve a qualquer ser senciente, humano ou não.
-

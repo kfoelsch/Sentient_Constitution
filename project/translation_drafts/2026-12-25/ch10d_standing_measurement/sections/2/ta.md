@@ -40,4 +40,3 @@
   - - [உறுப்புரை XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*மூலக் காரணப் பகுப்பாய்வும் தகவமைவுப் பதிலும்*);
   - - [உறுப்புரை XXVIII-A](core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction) (*நிலை வேறுபாடு*);
   - - [உறுப்புரை XXIX](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation) (*சரிபார்த்த மீறலுக்குப் பின் நீதி*).
-

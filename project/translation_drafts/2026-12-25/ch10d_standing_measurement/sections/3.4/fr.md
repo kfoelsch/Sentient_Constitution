@@ -14,4 +14,3 @@ La mesure du statut ne détermine **pas** si une entité est **sentiente**.
 - Si l’entité est reconnue comme [Sentient](definitions/sentience_and_personhood.md#defp17-sentient), ou son statut restreint ou rétabli par une décision révisable :
   - le sujet du dossier de statut est mis à jour à compter de ce moment ; et
   - une exclusion injuste ne doit pas être rétrodatée pour effacer l’admissibilité à la mesure dans l’intervalle, sauf par [Réparation et remédiation](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation).
-

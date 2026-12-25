@@ -48,5 +48,3 @@
 - কী ঘটেছিল, তিন প্রশ্নের কাঠামো ও অবস্থান নথি [উপমূল 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)-কে;
 - পরিমাপের ফল [উপমূল 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)-কে; এবং
 - সংবিধানবিরোধী অসদাচরণের নির্ধারণ চতুর্দশ অধ্যায়কে।
-
-

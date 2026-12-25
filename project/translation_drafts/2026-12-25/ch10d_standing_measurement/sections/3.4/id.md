@@ -14,4 +14,3 @@ Pengukuran status tidak menentukan apakah suatu entitas adalah **makhluk berkesa
 - - Jika entitas dinyatakan [Makhluk Berkesadaran](definitions/sentience_and_personhood.md#defp17-sentient), atau statusnya dipersempit atau dipulihkan melalui keputusan yang dapat ditinjau:
   - - subjek catatan diperbarui sejak saat itu, dan
   - - pengecualian yang keliru tidak boleh diberlakukan surut untuk menghapus kelayakan diukur selama masa itu, kecuali melalui [Pemulihan dan Perbaikan](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation).
-

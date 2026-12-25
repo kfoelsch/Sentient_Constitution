@@ -16,4 +16,3 @@
 - - **मग प्रश्न ३:**
   - - लाभानंतरचे नियम [लाभ बाजू](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) आणि हानीनंतरचे नियम [हानी बाजू](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) येथे आहेत.
   - - पुढे काय होते ते प्रश्न ३ ठरवतो. [उपप्रकरण 10-F §5 वर्णन एकत्रीकरण व जोड सामान्यीकरण](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization) पासून सुरू करा.
-

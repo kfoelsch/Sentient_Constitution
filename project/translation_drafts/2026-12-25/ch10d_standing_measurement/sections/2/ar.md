@@ -40,4 +40,3 @@
   - [المادة XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*تحليل السبب الجذري والاستجابة التكيفية*)؛
   - [المادة XXVIII-A](core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction) (*تمييز المكانة*)؛
   - [المادة XXIX](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation) (*العدالة بعد الانتهاك المتحقق منه*).
-

@@ -37,7 +37,6 @@
   - [§12.1 Основные принципы сопоставления](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles);
   - [§19.2 Удобные заместители и их расхождение](core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence);
 - Статьи Главы Четыре:
-  - [Статья XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*);
+  - [Статья XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*Анализ коренных причин и адаптивное реагирование*);
   - [Статья XXVIII-A](core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction) (*Различение статуса*);
   - [Статья XXIX](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation) (*Justice After Verified Violation*).
-

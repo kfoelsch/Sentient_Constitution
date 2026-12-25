@@ -48,5 +48,3 @@
 <br>
 
 துணைப்பிரிவு 10-D **கேள்வி 2** இன் அரசியலமைப்பு உரிமையாளர், அது [துணைப்பிரிவு 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) சரிபார்த்த உண்மைகளை அளவிடுகிறது.
-
-

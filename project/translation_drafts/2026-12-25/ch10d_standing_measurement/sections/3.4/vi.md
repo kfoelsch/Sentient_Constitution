@@ -14,4 +14,3 @@
 - Nếu thực thể được xác định là [Chủ thể có Cảm thụ](definitions/sentience_and_personhood.md#defp17-sentient), hay địa vị được thu hẹp hoặc khôi phục qua quyết định có thể xem xét:
   - đối tượng của hồ sơ địa vị được cập nhật từ thời điểm đó trở đi; và
   - không được lùi ngày loại trừ sai để xóa điều kiện được đo trong thời gian đó, trừ qua [Bồi hoàn và Khắc phục](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation).
-

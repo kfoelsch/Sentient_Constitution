@@ -48,5 +48,3 @@ Berkas ini **bagian dari Konstitusi Makhluk Berkesadaran** dan **mengikat hanya 
 <br>
 
 Subkor 10-D adalah pemilik konstitusional **Pertanyaan 2**, yang mengukur fakta yang diverifikasi [Subkor 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
-
-

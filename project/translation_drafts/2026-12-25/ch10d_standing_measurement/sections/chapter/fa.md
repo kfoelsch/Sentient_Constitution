@@ -48,5 +48,3 @@
 <br>
 
 زیربخش 10-D مرجع قانون اساسی **پرسش ۲** است که واقعیت‌های تأییدشده در [زیربخش 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) را می‌سنجد.
-
-
