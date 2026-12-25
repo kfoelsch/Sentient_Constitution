@@ -34,7 +34,7 @@ Subcore 4-F is the constitutional owner of:
 
 - **Triggers and what follows:**
   - the **integrity trigger categories** every institution uses, each with the floor it carries;
-  - the **integrity control map** and **integrity training** every institution keeps, in one standard form;
+  - the **integrity control map** that institutions of Class L or higher and covered bodies keep, and the **integrity training** every institution gives, each in one standard form;
   - **what a trigger sets off**: the investigating seat, the process floors (including the one statement of the no-self-judging floor for integrity matters), the limit on measures before a verified finding, and the outcomes;
   - the **bridge to misconduct designation**: when a verified trigger finding is referred under [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), and which [Subcore 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) pattern each trigger category maps to;
 - **Gifts, funding, recusal, and audits:**
@@ -94,7 +94,9 @@ Capture rarely announces itself. It arrives as a gift, a funding cut after an un
 - Read with:
   - [Integrity Trigger](definitions/governance_architecture.md#defa-s45-integrity-trigger); and
   - [Interested Party](definitions/governance_architecture.md#defa-s46-interested-party).
-- Downstream: [Subcore 7-I §6 Reconciliation and Pattern Flags](subcore_07.090_public_disclosure_office.md#6-reconciliation-and-pattern-flags).
+- Downstream:
+  - [Chapter Five §5.3 What an Institutional Charter Adds](core_05.000_charters.md#53-what-an-institutional-charter-adds) (5.000 §5.3); and
+  - [Subcore 7-I §6 Reconciliation and Pattern Flags](subcore_07.090_public_disclosure_office.md#6-reconciliation-and-pattern-flags).
 
 </details>
 
@@ -211,14 +213,16 @@ These categories cover influence that others cannot see or cannot trust:
 
 #### 3.3 Integrity Control Map
 
-*In plain terms: every institution keeps one public list that shows, for each kind of corruption or capture that could happen there, what guards against it, who is responsible, and where a report goes.*
+*In plain terms: every institution whose work materially affects others keeps one public list that shows, for each kind of corruption or capture that could happen there, what guards against it, who is responsible, and where a report goes.*
 
-Every institution, including every covered body, keeps and publishes an **integrity control map**. For each trigger category of §3.1 (*Inside a Body*) and §3.2 (*Influence on a Body*), it states:
+Every institution of Class L or higher, and every covered body of any class, keeps and publishes an **integrity control map**. For each trigger category of §3.1 (*Inside a Body*) and §3.2 (*Influence on a Body*), it states:
 
 - **Risk:** the activities where the category could occur, such as approvals, procurement, payments, licensing, investigations, or audits, or the reason it could not occur there;
 - **Safeguards:** what prevents or detects it, and the role that answers for each safeguard, never the role the safeguard checks;
 - **Reporting:** how anyone can report it, with the protections of [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing); and
 - **Investigation:** the integrity seat that investigates under [§4 What a Trigger Sets Off](#4-what-a-trigger-sets-off), and where the matter goes when that seat is not independent.
+
+The Institutional Charter points to the current map ([Chapter Five §5.3 What an Institutional Charter Adds](core_05.000_charters.md#53-what-an-institutional-charter-adds)), so a missing or dead pointer is a missing item of that Institutional Charter. A covered body with no Institutional Charter of its own publishes its map itself.
 
 These rules apply to every map:
 

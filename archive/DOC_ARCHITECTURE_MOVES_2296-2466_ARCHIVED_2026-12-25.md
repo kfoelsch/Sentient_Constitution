@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2465
+# Archived doc_architecture move history: moves 2296–2466
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -446,3 +446,5 @@ Committed.
 - **Grouped lists:** §10 *Working with Other Bodies* and the public trail in §11 *Records, Audit, and Challenge*.
 
 Committed.
+
+**Two thousand four hundred and sixty-sixth move (Draft Subcore 10-B standing records, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 1, 2, 3, 3.1, 4, 4.1, 4.2 of [Subcore 10-B](../project/translation_drafts/2026-12-25/ch10b_standing_records/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.

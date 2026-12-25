@@ -1752,8 +1752,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
 
-**Two thousand four hundred and sixty-sixth move (Draft Subcore 10-B standing records, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 1, 2, 3, 3.1, 4, 4.1, 4.2 of [Subcore 10-B](project/translation_drafts/2026-12-25/ch10b_standing_records/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
-
 **Two thousand four hundred and sixty-seventh move (Remove outdated project/MANIFESTO_REVISED.md, custodian, asked in session, 2026-12-25, project draft cleanup).** Removed the superseded parallel draft `project/MANIFESTO_REVISED.md` (last updated in moves 2420–2421 and not linked in [README.md](README.md)), keeping the signed-off `project/MANIFESTO_DRAFT.md` (now [guides/MANIFESTO.md](guides/MANIFESTO.md)) (moves 2462 and 2464). Removed `project/MANIFESTO_REVISED.md` from `tools/architecture/custodian_signoff.json` and regenerated [doc_architecture/generated/support_documents_inventory.md](doc_architecture/generated/support_documents_inventory.md). No rule changed.
 
 **Two thousand four hundred and sixty-eighth move (Draft Subcore 10-B standing records, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 1, 2, 3, 3.1, 4, 4.1, 4.2 of [Subcore 10-B](project/translation_drafts/2026-12-25/ch10b_standing_records/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
@@ -1896,5 +1894,12 @@ No corpus text or audit rules changed.
 **Two thousand five hundred and fourteenth move (Draft Subcore 12-A special locks, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 3.7 of [Subcore 12-A special locks](project/translation_drafts/2026-12-25/ch12a_special_locks/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand five hundred and fifteenth move (Draft Subcore 12-A special locks, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 3.8 of [Subcore 12-A special locks](project/translation_drafts/2026-12-25/ch12a_special_locks/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and sixteenth move (Institutional Charter points to the integrity control map, custodian, chosen in session, 2026-12-25, changes rules).** The custodian asked whether [Subcore 4-F §3.3 Integrity Control Map](subcore_04.060_integrity_triggers_enforcement.md#33-integrity-control-map) belongs in Institutional Charters, and chose to have the Institutional Charter point to the map while Subcore 4-F keeps its contents.
+
+- **New required item:** [Chapter Five §5.3 What an Institutional Charter Adds](core_05.000_charters.md#53-what-an-institutional-charter-adds) now requires a Charter Pointer to the current map. The due dates and the missing-item route of Chapter Five therefore reach the map. Updating the map is not an amendment. An Institution with one System puts the pointer in the System Charter that serves as its Institutional Charter.
+- **Who keeps a map:** Subcore 4-F §3.3 now covers institutions of Class L or higher and every covered body, not every institution. Class P institutions are excused, as they are from publishing an Institutional Charter. A covered body with no Institutional Charter publishes the map itself.
+- **Matched text:** the [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) definition and the CI-6.205 §6.4 (*Institutional Charter additions*) template list the pointer.
+- **Unchanged:** integrity training still applies to every institution. Committed.
 
 **Next file:** [README.md](README.md)

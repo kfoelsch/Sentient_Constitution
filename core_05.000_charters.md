@@ -438,7 +438,7 @@ The fifth limit works on one act of an Institution, exercising new material auth
 
 - [§5.1 What a System Charter States](#51-what-a-system-charter-states) lists the required items, including the system-specific data types record pointer.
 - [§5.2 Charter Pointers](#52-charter-pointers) says that a System Charter or Institutional Charter may refer to another published document instead of copying its text, and what makes that reference valid.
-- [§5.3 What an Institutional Charter Adds](#53-what-an-institutional-charter-adds) covers what an Institutional Charter holds beyond its own required items: the System Charters of the Systems the Institution runs, and why it runs them.
+- [§5.3 What an Institutional Charter Adds](#53-what-an-institutional-charter-adds) covers what an Institutional Charter holds beyond its own required items: the System Charters of the Systems the Institution runs, why it runs them, who owns or controls it, and where its integrity control map is.
 - [§5.4 Acts That Need a Practice License or Practice Clearance](#54-acts-that-need-a-practice-license-or-practice-clearance) says that a System Charter or Institutional Charter may claim such an act only if every sentient who performs it holds the license or clearance, or works as a learner under a supervisor who does. Until then, the act is listed as out of scope (item 4 in [§5.1 What a System Charter States](#51-what-a-system-charter-states)).
 - [§5.5 Scaling](#55-scaling) says what changes with class.
 
@@ -471,7 +471,7 @@ The fifth limit works on one act of an Institution, exercising new material auth
 
 <br>
 
-*In plain terms: a System Charter has to be specific enough to test. It says what the system is for, what the system does and does not do, who relies on the system, who can amend the System Charter, who holds each seat, and where to find the binding decision rules. The System Charter points to those rules and does not replace them. An Institutional Charter says the same about the institution, then adds the System Charters it holds and the reason the institution runs those systems.*
+*In plain terms: a System Charter has to be specific enough to test. It says what the system is for, what the system does and does not do, who relies on the system, who can amend the System Charter, who holds each seat, and where to find the binding decision rules. The System Charter points to those rules and does not replace them. An Institutional Charter says the same about the institution, then adds the System Charters it holds, the reason the institution runs those systems, who owns or controls it, and where to find its integrity control map.*
 
 <a id="51-what-a-system-charter-states"></a>
 #### 5.1 What a System Charter States
@@ -518,6 +518,7 @@ An Institutional Charter states items 1 to 12 of [§5.1 What a System Charter St
 - **The System Charters:** Every System Charter in force for the Systems the Institution operates, stewards, or materially controls, included in full or by a Charter Pointer that resolves to the current published version.
 - **The portfolio rationale:** Why the Institution runs those particular Systems, how they serve its stated purpose and relate to one another, and which dependencies they share. A System with no stated reason is a missing item.
 - **Beneficial owners and controlling entities:** The real sentients who own or control the Institution above a published materiality threshold, every parent, subsidiary, or affiliate inside its [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line), and its key principals, kept current whenever control changes. Shell layers, nominees, or intermediaries never excuse omitting who actually owns or controls the Institution; omitting them is a missing item and, where deliberate, an integrity trigger under [Subcore 4-F §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories).
+- **The integrity control map:** A Charter Pointer to the Institution's current integrity control map, whose contents and upkeep [Subcore 4-F §3.3 Integrity Control Map](subcore_04.060_integrity_triggers_enforcement.md#33-integrity-control-map) sets. Updating the map is not an amendment of the Institutional Charter. An Institution whose one System Charter also serves as its Institutional Charter puts this pointer there.
 
 **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) may require more and sets the formation template, but it may not drop an item above.
 
