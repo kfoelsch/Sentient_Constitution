@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2217–2300
+# Archived doc_architecture move history: moves 2217–2301
 
 Archived on 2026-12-24 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -197,3 +197,5 @@ Whether a maker or seller also counts what its products release in use is left o
 **Two thousand two hundred and ninety-ninth move (Clarify what "bounded" means for Class L, custodian, asked in session, 2026-12-24, wording only).** In [Subcore 8-A §5.4](../subcore_08.010_system_classification.md#54-class-l-local-limited-impact-and-non-critical-systems), "Bounded covers immediate scope" and "cumulative scale and dependency intensity over time" now read as two checks, one for now and one over time. The triggers for evaluating a growing system again are in their own entry, reworded. No test changed.
 
 **Two thousand three hundredth move (Put the Class P community-activity rules in everyday words, custodian, asked in session, 2026-12-24, wording only).** In [Subcore 8-A §5.6 Class P Ordinary Community Activity](../subcore_08.010_system_classification.md#56-class-p-ordinary-community-activity), the first two paragraphs now say in plain language when a community group stays Class P, that size only prompts a check, and how the group shows its system class if challenged. No rule changed.
+
+**Two thousand three hundred and first move (Remove a repeated statement from Subcore 8-A §5.6, custodian, asked in session, 2026-12-24, wording only).** The closing paragraph of [Subcore 8-A §5.6 Class P Ordinary Community Activity](../subcore_08.010_system_classification.md#56-class-p-ordinary-community-activity) said that every Constitutional Constraint binds Class P in full and that only process is lighter. That stays in the opening of §5.5, in the opening and the *Core duty* row of §7.1, and, for charters, in Chapter Five §3, so it was removed here. No rule changed.

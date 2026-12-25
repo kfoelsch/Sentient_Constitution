@@ -105,6 +105,10 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article VII-D: Voluntary Discontinuation of One's Own Existence](core_04.010_rights_part_b.md#article-vii-d-voluntary-discontinuation-of-ones-own-existence) | 19/19 | drafted_unreviewed |
 | [Article XVII-A: Reliability and Trustworthiness Baseline](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) | 19/19 | drafted_unreviewed |
 | [Article XVII-B: Right to Redress and Remedy](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) | 19/19 | drafted_unreviewed |
+| [Article III-D: Safe Working Conditions](core_04.000_rights_part_a.md#article-iii-d-safe-working-conditions) | 19/19 | drafted_unreviewed |
+| [Article IV-A: Equal Educational Access](core_04.000_rights_part_a.md#article-iv-a-equal-educational-access) | 19/19 | drafted_unreviewed |
+| [Article VIII-B: Reproductive and Lineage Autonomy](core_04.010_rights_part_b.md#article-viii-b-reproductive-and-lineage-autonomy) | 19/19 | drafted_unreviewed |
+| [Article XXI: Root Cause Analysis and Adaptive Response](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
@@ -112,14 +116,11 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | --- | ---: | --- |
 | [Article III-B: Bodily-Maintenance and Healthcare Access](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) | 0/19 | needs_comparison |
 | [Article III-C: Labor and Economic Floor](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) | 0/19 | needs_comparison |
-| [Article III-D: Safe Working Conditions](core_04.000_rights_part_a.md#article-iii-d-safe-working-conditions) | 0/19 | needs_comparison |
-| [Article IV-A: Equal Educational Access](core_04.000_rights_part_a.md#article-iv-a-equal-educational-access) | 0/19 | needs_comparison |
 | [Article IV-B: Capability-Building Education Right](core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) | 0/19 | needs_comparison |
 | [Article V-B: Cross-System Fairness and Sustainability](core_04.000_rights_part_a.md#article-v-b-cross-system-fairness-and-sustainability) | 0/19 | needs_comparison |
 | [Article VII-C: Health Crisis and Involuntary-Intervention Floor](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) | 0/19 | needs_comparison |
 | [Article VII-E: Adult Consensual Commercial Sexual Services and Sexual Exploitation](core_04.010_rights_part_b.md#article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation) | 0/19 | needs_comparison |
 | [Article VIII-A: Family and Care Relationships](core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships) | 0/19 | needs_comparison |
-| [Article VIII-B: Reproductive and Lineage Autonomy](core_04.010_rights_part_b.md#article-viii-b-reproductive-and-lineage-autonomy) | 0/19 | needs_comparison |
 | [Article VIII-C: Creating New Sentients](core_04.010_rights_part_b.md#article-viii-c-creating-new-sentients) | 0/19 | needs_comparison |
 | [Article VIII-D: Large-Scale Creation](core_04.010_rights_part_b.md#article-viii-d-large-scale-creation) | 0/19 | needs_comparison |
 | [Article VIII-E: Derived Sentients and the Parent-System Relationship](core_04.010_rights_part_b.md#article-viii-e-derived-sentients-and-the-parent-system-relationship) | 0/19 | needs_comparison |
@@ -155,7 +156,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XVIII-C: Verification Accessibility](core_04.030_rights_part_d.md#article-xviii-c-verification-accessibility) | 0/19 | needs_comparison |
 | [Article XIX: System Lifecycle, Environments, and Reversibility](core_04.030_rights_part_d.md#article-xix-system-lifecycle-environments-and-reversibility) | 0/19 | needs_comparison |
 | [Article XX: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship) | 0/19 | needs_comparison |
-| [Article XXI: Root Cause Analysis and Adaptive Response](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) | 0/19 | needs_comparison |
 | [Article XXII: Info-Sphere Integrity](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) | 0/19 | needs_comparison |
 | [Article XXII-D: Scientific Publication, Review, and Replication Integrity](core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) | 0/19 | needs_comparison |
 | [Article XXIII: Innovation, Experimentation, and Creative Freedom](core_04.030_rights_part_d.md#article-xxiii-innovation-experimentation-and-creative-freedom) | 0/19 | needs_comparison |

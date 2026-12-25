@@ -7017,32 +7017,108 @@
       "source_anchor": "#article-iii-d-safe-working-conditions",
       "source_file_sha256": "65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc",
       "source_section_sha256": "e4bb833cbf3de4ab576c2e5a64d578fdce772ba24919bec01c7a9dc246ede7c9",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-d-safe-working-conditions/ar.md",
+          "draft_sha256": "950e4f2a31ac4fa14244561919cbb56f489e1e2e5ecbb3b7a4da229b4117d388"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-d-safe-working-conditions/bn.md",
+          "draft_sha256": "c8be24c16c8cd96971056e9e844c16ae612ebd6b10df6ef1720dbdca59019bd2"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-d-safe-working-conditions/es.md",
+          "draft_sha256": "9ab93f17f926b3e5ac6089c0ef5978ffa1d130f0e8e6b6ee35102dd31acd48fe"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-d-safe-working-conditions/fa.md",
+          "draft_sha256": "99f7e1adaa98cc284e3bbaead7c94e7723bb6a5636bb02e94c2e7c0cbd8f6aa1"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-d-safe-working-conditions/fr.md",
+          "draft_sha256": "7073c140b6661dd283aedd51a4676a5a5a8737c37a07c1b490655cf31d7eb59a"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-d-safe-working-conditions/hi.md",
+          "draft_sha256": "f35f44db2d54aaa14580d7a49261e2df68700754d209e961a28acf379fc1297c"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-d-safe-working-conditions/id.md",
+          "draft_sha256": "1c6cac9d868fd248c5267589bf7168c3f390d1ed42f1ca8d133ab566e9bc0c93"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-d-safe-working-conditions/ja.md",
+          "draft_sha256": "2a7b04638fefe5e9a979e917d5f8b4b7fbe7f84e0caec46039036732f82af375"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-d-safe-working-conditions/ko.md",
+          "draft_sha256": "bf24360a4a6ea9dc83610430cf28d7e3f381af5ae507b444dbd1867461bd3193"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-d-safe-working-conditions/mr.md",
+          "draft_sha256": "ffbd6d294b3d35995e6406ae8cb9d2990362510946c2eb05c6c46a513cf88a4a"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-d-safe-working-conditions/pt.md",
+          "draft_sha256": "a52d9a5cc52cd5f1794e9bd73126cd08824a81d2a0baf0c0375a1bdc18593071"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-d-safe-working-conditions/ru.md",
+          "draft_sha256": "a46e028f25d80c7a6500d09f02cc3abf80d54dcefe78c68cb7c3f31b15208c3e"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-d-safe-working-conditions/ta.md",
+          "draft_sha256": "700d57ee93a55332adc1e1c04a069108954a56dbf2800ae753ca75b94d211139"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-d-safe-working-conditions/te.md",
+          "draft_sha256": "4069f91e48d8184762ce43bef4fb56d118099cba8553fd22e94fa3ebc0797e4b"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-d-safe-working-conditions/th.md",
+          "draft_sha256": "36b79ebdf4714f81eb7a4856360273274881a811ef62653820c694b986fa2b72"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-d-safe-working-conditions/tr.md",
+          "draft_sha256": "1a6a0de90f83c225fa35f676f745f4af868d45838e803dbcf5ca76e9fc07dbd3"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-d-safe-working-conditions/ur.md",
+          "draft_sha256": "7a4cbc69942a2a41d1bf8fee31b98ba98f03db3fc4fba5f625a83d01591b05ec"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-d-safe-working-conditions/vi.md",
+          "draft_sha256": "b676e386fba676186251850d17bb387d8a4c520a98fc1128b5eef428e3aa1895"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-d-safe-working-conditions/zh.md",
+          "draft_sha256": "603b00ee491d4e374ca6462a7a8ec26a93cf14534f2721622593412f77b431a5"
+        }
+      }
     },
     "article-iii-e-rest-and-recuperation": {
       "source_file": "core_04.000_rights_part_a.md",
@@ -7377,32 +7453,108 @@
       "source_anchor": "#article-iv-a-equal-educational-access",
       "source_file_sha256": "65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc",
       "source_section_sha256": "e1243a76380bcecf99d22f82940e4b3117b924373705531c9ebd9ca8058c78d3",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-a-equal-educational-access/ar.md",
+          "draft_sha256": "a7fc1858f410b33d5c98f0f5458fc4851d801b2cf532879fc894d91ad55ff5d4"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-a-equal-educational-access/bn.md",
+          "draft_sha256": "578c4b11a93bef5b5a469bd35918db7003f8d1cc027b5381af740a3993174781"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-a-equal-educational-access/es.md",
+          "draft_sha256": "7428fd8fabe04cdab742c0f7b3edfbc0095aaef9ee500c237cd3c8aeaadf20d5"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-a-equal-educational-access/fa.md",
+          "draft_sha256": "6cd179b6c09a459e8a9b9dc996d63cbf52ac364851e94bebd422c5c233ce892d"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-a-equal-educational-access/fr.md",
+          "draft_sha256": "9c30bcefef6075f2c27a2338005c3d7d17c47efa100456ee924fbc82e89d6c5e"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-a-equal-educational-access/hi.md",
+          "draft_sha256": "095b7ea4f5854a33df1af7498d6bd475314ea5ed4c27e138996f068a80ac1e5f"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-a-equal-educational-access/id.md",
+          "draft_sha256": "af2b708cbe327f7976ec629d0f41cfe164b887c87b5a431ba6f85f9e31b9023a"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-a-equal-educational-access/ja.md",
+          "draft_sha256": "81d98107fbd90fe608fb97cb167ad07a7fd1ead5080c69d94817aeec1942c5aa"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-a-equal-educational-access/ko.md",
+          "draft_sha256": "c775ea5dc40bb47fa279bc5559cc84edacc97db082f3720332ba5a73f1cd178c"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-a-equal-educational-access/mr.md",
+          "draft_sha256": "d7dd829f517916d361b080275a23cb1c05eb5bb9bd4b2a94b4deda36cb447601"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-a-equal-educational-access/pt.md",
+          "draft_sha256": "0abda08709eef9e8953c5fa6ee670ca2953c964993deb432e64617bca72312cb"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-a-equal-educational-access/ru.md",
+          "draft_sha256": "5b161e43e2cbb344afb91fdf11ee19a49ba49389b1809f87f2010e46ac658b3d"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-a-equal-educational-access/ta.md",
+          "draft_sha256": "ac5429b6adff93e8306028d983f23eb931c5cb5f1e939d3406923edee80c3488"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-a-equal-educational-access/te.md",
+          "draft_sha256": "f625fb6a450d9224468c2455f6131318d5651245e8c306d76b8264bfb30939f3"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-a-equal-educational-access/th.md",
+          "draft_sha256": "2e21353c4e6db4744f37266687fd116c5b54580b9c46ed8c8d761f27de80c7e1"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-a-equal-educational-access/tr.md",
+          "draft_sha256": "af754bc0c9347646c4618574472196e9c3cb1e774a3e653fed48458a941170fa"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-a-equal-educational-access/ur.md",
+          "draft_sha256": "98c1c9a58feac456f641f5adbd7f91701025ca345108ffea2725392d84412b90"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-a-equal-educational-access/vi.md",
+          "draft_sha256": "369ee5acf522e22446174dc93dee7aeaf80c74a4fc9ea0d355d10aee41ee564f"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-a-equal-educational-access/zh.md",
+          "draft_sha256": "db5f8845c1e9de814176334b7c3c242812a01ec7fb7252ed8709b7b1b30ee006"
+        }
+      }
     },
     "article-iv-b-capability-building-education-right": {
       "source_file": "core_04.000_rights_part_a.md",
@@ -8556,32 +8708,108 @@
       "source_anchor": "#article-viii-b-reproductive-and-lineage-autonomy",
       "source_file_sha256": "c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a",
       "source_section_sha256": "6a8ab7e6961d68add5730bc8cbcb699f4da32c52b465040f2776207357ff6b0d",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-b-reproductive-and-lineage-autonomy/ar.md",
+          "draft_sha256": "29b53570d3fa39eb35f5dbdf39344443f0e6f341ec142f3893ab6deb919d7a5a"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-b-reproductive-and-lineage-autonomy/bn.md",
+          "draft_sha256": "bf64e3dd69aa8273fb3f48e5d23134daa68dfe99134eb0197f4bb3117e9640e9"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-b-reproductive-and-lineage-autonomy/es.md",
+          "draft_sha256": "2acba4bb66f84f1a428475d36073ee3156a22f887bf3a70ce5ea8e622015ac5d"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-b-reproductive-and-lineage-autonomy/fa.md",
+          "draft_sha256": "828b7b6d61fcbc9b13eeadb94a76a67f19e575e88a8d921dd4f52276180cd1ca"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-b-reproductive-and-lineage-autonomy/fr.md",
+          "draft_sha256": "edaf474ef8679a630b37d0d1e52d1b0e0c88f19337bc11a6e2a4c0d88455cbb7"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-b-reproductive-and-lineage-autonomy/hi.md",
+          "draft_sha256": "4f49a3408f797cd65d88fba083465b5980fb3c739800e9de51b6976cf67c65b3"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-b-reproductive-and-lineage-autonomy/id.md",
+          "draft_sha256": "ef3d9fa7936e5f3bf6b20514b0cfad7e41e460d889075f09a9876afde9b17e53"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-b-reproductive-and-lineage-autonomy/ja.md",
+          "draft_sha256": "5e4c7e5b9ab34d567e6ab4b521dccf5d8fd38c06482c2f27a13ea30df105b608"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-b-reproductive-and-lineage-autonomy/ko.md",
+          "draft_sha256": "43b18b410bb6474f9e7d6eb4381a07888ded1e94579f1ba83a7c3007409597e9"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-b-reproductive-and-lineage-autonomy/mr.md",
+          "draft_sha256": "d1f53e4c6149e357b775c550ab759db633e0dd7e11c8bd181bff8a5b1c598346"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-b-reproductive-and-lineage-autonomy/pt.md",
+          "draft_sha256": "f56aa5a99f9bbfa33b3fd6d6e677da61384aaa8e04bdf0a03cdb893b91a607ac"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-b-reproductive-and-lineage-autonomy/ru.md",
+          "draft_sha256": "2d81130e0ab13d01ccff10782ba7b50f3496d6608e8769072ae6aee279f4a8e0"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-b-reproductive-and-lineage-autonomy/ta.md",
+          "draft_sha256": "833dcabed82f03bd2b49ef1d7954755f22844ae5c7c3f00f624a7aa7a8df8dc7"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-b-reproductive-and-lineage-autonomy/te.md",
+          "draft_sha256": "9ce1328cffa0786346a45263068ebcec3e4f911beb1ec66f59c2121eaa836b42"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-b-reproductive-and-lineage-autonomy/th.md",
+          "draft_sha256": "b6ca22f1748f0381fefac5e94e0942969c0517f58565f1eb725d060d77450001"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-b-reproductive-and-lineage-autonomy/tr.md",
+          "draft_sha256": "1119cb0a9f365811cfa8ef52228a59d381bd695f47c759a0032da9e750adb602"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-b-reproductive-and-lineage-autonomy/ur.md",
+          "draft_sha256": "2fa63800923b0c1b09adcddf3d6c8dfbc824a2a8b0e595e273c5a1ce891be1d9"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-b-reproductive-and-lineage-autonomy/vi.md",
+          "draft_sha256": "db07a5f6886a61cb535f3ab5df8ddf345afd2e46e19388a0e132862a8fff3a85"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-b-reproductive-and-lineage-autonomy/zh.md",
+          "draft_sha256": "0df23130bbda7fb85cb1703c5607e8ffcbd0262ca4e0bcc05a93cba00bbaa6ab"
+        }
+      }
     },
     "article-viii-c-creating-new-sentients": {
       "source_file": "core_04.010_rights_part_b.md",
@@ -11706,32 +11934,108 @@
       "source_anchor": "#article-xxi-root-cause-analysis-and-adaptive-response",
       "source_file_sha256": "a21ef7070b1a46eb48e5e93895cafbffe813b077914593b6b1a5cb8d10877cb5",
       "source_section_sha256": "309c811a755c5ec4dc26a4ba3e04c40417e4612ef675a91a025ef14b3e7664c8",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-root-cause-analysis-and-adaptive-response/ar.md",
+          "draft_sha256": "7d3576f77e0c03e9abf75dd69ce10af6a4099ef5a28036a9aa0c8e114dd3360e"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-root-cause-analysis-and-adaptive-response/bn.md",
+          "draft_sha256": "e36959d7ca2c8a43af885e1988280558d3d674a09892b32a5166a5c4e436561b"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-root-cause-analysis-and-adaptive-response/es.md",
+          "draft_sha256": "410b5228fa0009d05f00d66f642d65698a592acf12dce62b9dc839aecc8f11c0"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-root-cause-analysis-and-adaptive-response/fa.md",
+          "draft_sha256": "79fb00bcbdb563c95c3743de43cf08247d0586fc61dc5922271d350bd991662e"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-root-cause-analysis-and-adaptive-response/fr.md",
+          "draft_sha256": "221cfaa58a238c95a6d3b3174a53aced9f9f6c1179e48acedaa9a287278d7fcb"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-root-cause-analysis-and-adaptive-response/hi.md",
+          "draft_sha256": "4c04b316a72c9abc3a6458ca31ca9b32ef07efd139571fa76b1b134e41fe1eef"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-root-cause-analysis-and-adaptive-response/id.md",
+          "draft_sha256": "75603162978960025120305def9968c669ac50e9ce6a79be44724d99e2096878"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-root-cause-analysis-and-adaptive-response/ja.md",
+          "draft_sha256": "e8ff3b8dfd7c264c8344586568083d3325c184813eb9353f8bc9dc282b232d29"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-root-cause-analysis-and-adaptive-response/ko.md",
+          "draft_sha256": "28aedb4ea5c77c1d9ed756501879363f918f7eb7f0c53ee666f578d2a39e344f"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-root-cause-analysis-and-adaptive-response/mr.md",
+          "draft_sha256": "d197ad7bbbfe1cad5eedf6d721681f56af091a2232acbbf796ca4360cb1ee806"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-root-cause-analysis-and-adaptive-response/pt.md",
+          "draft_sha256": "238612d98c437895eb52429f549e94110d6f35e74c8554cfc3f4fdeca75cb688"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-root-cause-analysis-and-adaptive-response/ru.md",
+          "draft_sha256": "4bed8d41b0f7cce1e00e47071557bf1fe1169f287fe0333c1b0eb2d3992bd8e0"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-root-cause-analysis-and-adaptive-response/ta.md",
+          "draft_sha256": "0db6d6e6322c14ecbe4a7ac2c9112b2725b2b86769b40e3e0d432ca6bfe69795"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-root-cause-analysis-and-adaptive-response/te.md",
+          "draft_sha256": "19cdd664742c403a9552eef63a6ede44341e7ed89f511f3a9b76ba260f40acb9"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-root-cause-analysis-and-adaptive-response/th.md",
+          "draft_sha256": "4649795bba717bc1d5067d7cb8ca19b1a699900e174ff73c1d79c73480330d19"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-root-cause-analysis-and-adaptive-response/tr.md",
+          "draft_sha256": "ade8d00bd557534157fb28ed95753b96f6a813272deec8ed610be6f4ebf9cbb0"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-root-cause-analysis-and-adaptive-response/ur.md",
+          "draft_sha256": "61de70ffcb9617743c672a9fecd47cd509f362b56b40f337c414be89d2f1d01a"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-root-cause-analysis-and-adaptive-response/vi.md",
+          "draft_sha256": "a443549bc27733be5b6691130de4a7b1c4aae86d556c149ae5272318c6e71a8e"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxi-root-cause-analysis-and-adaptive-response/zh.md",
+          "draft_sha256": "3f035575d709418271d79621be9b431e12e263b8e2835fa1848de36f70ef6dec"
+        }
+      }
     },
     "article-xxii-info-sphere-integrity": {
       "source_file": "core_04.030_rights_part_d.md",
