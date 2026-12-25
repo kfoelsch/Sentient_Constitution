@@ -8512,32 +8512,108 @@
       "source_anchor": "#article-xii-c-collective-harm-boundary-and-enforcement-interface",
       "source_file_sha256": "512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7",
       "source_section_sha256": "6a8b22f86046e9b449a450f57c041bf0639a68368285e2f7d06c9fcee540bbd6",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-c-collective-harm-boundary-and-enforcement-interface/ar.md",
+          "draft_sha256": "8bb5f5f4ad7548404380e462f238090046942c024997ee1385c48e833af70cea"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-c-collective-harm-boundary-and-enforcement-interface/bn.md",
+          "draft_sha256": "619d715afb2fa773b104f58b4db75ef17b6e924e57cc5b76bf0126b8bf9f36d2"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-c-collective-harm-boundary-and-enforcement-interface/es.md",
+          "draft_sha256": "24e6fd5c6323606167d2657f16c14030397b4c3b9d954138ae0f42d4e968de44"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-c-collective-harm-boundary-and-enforcement-interface/fa.md",
+          "draft_sha256": "07c6e59f56fee40339726fbab4b7355ea8dcb01e74accbe9a77bf7f9f272f993"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-c-collective-harm-boundary-and-enforcement-interface/fr.md",
+          "draft_sha256": "421250363448d9557fc86096a30f224e023d258875a26cb696e632bafb2bc0a5"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-c-collective-harm-boundary-and-enforcement-interface/hi.md",
+          "draft_sha256": "0322f2934d7dc4797b6cdc9bcebd00a0e68369eacde9207c82051d516b20cb5c"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-c-collective-harm-boundary-and-enforcement-interface/id.md",
+          "draft_sha256": "0bd27598d16b2cf6ec37f358c73aa1a5478dc1c1715ff782a5d3959ff58a3667"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-c-collective-harm-boundary-and-enforcement-interface/ja.md",
+          "draft_sha256": "3e645f7c0c088b9e883329bfea6a1edea26d92d209f2cf4f6feae732f0cb90d3"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-c-collective-harm-boundary-and-enforcement-interface/ko.md",
+          "draft_sha256": "7bda74ddc367061ecc099eb029e85fafb844e865d4979d695bd371d52761bfc1"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-c-collective-harm-boundary-and-enforcement-interface/mr.md",
+          "draft_sha256": "af10c84f6490c87b11de6b65cfba66cd6ac431e4057b4f88f35d3cdf4a76f11a"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-c-collective-harm-boundary-and-enforcement-interface/pt.md",
+          "draft_sha256": "2e36adfe74b56dc3fac82fb3df6a2e7ebd71b35d3551667cbe0134e12258ac7e"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-c-collective-harm-boundary-and-enforcement-interface/ru.md",
+          "draft_sha256": "76dc67fe7b1aa174b678a9e22818776add32298551025b2682771f17474809a9"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-c-collective-harm-boundary-and-enforcement-interface/ta.md",
+          "draft_sha256": "5bcfd9b5e8e887982131feb45f232f80f69559dee866c2511359c7ca41db5570"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-c-collective-harm-boundary-and-enforcement-interface/te.md",
+          "draft_sha256": "d69c43428a403bd9d7935f929baa211590111d17b3e10a7057a6e5f1f0ee1d1a"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-c-collective-harm-boundary-and-enforcement-interface/th.md",
+          "draft_sha256": "3039c48a16766d1d94488e0bfd043df4ce45f70804efd414854d210695bc96e7"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-c-collective-harm-boundary-and-enforcement-interface/tr.md",
+          "draft_sha256": "9ba03e6bb277ac9c2fc0f683717307c070627338b16f15a983c939316325ce9a"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-c-collective-harm-boundary-and-enforcement-interface/ur.md",
+          "draft_sha256": "561d459493983b2cab7224d2a3c95e88d77cddfe5459e1959ae17c58b33c9590"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-c-collective-harm-boundary-and-enforcement-interface/vi.md",
+          "draft_sha256": "aa3306a111b9556f296e9ceec7db20306f45176be9083f0937205c2c1391dcca"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-c-collective-harm-boundary-and-enforcement-interface/zh.md",
+          "draft_sha256": "1002e780d3a40257cb8278bd06d17fbe26fb4fe4b4622d203b10c77901a539eb"
+        }
+      }
     },
     "article-xiii-institutional-formation-authority-and-practice": {
       "source_file": "core_04.020_rights_part_c.md",

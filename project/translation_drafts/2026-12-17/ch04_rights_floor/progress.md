@@ -79,6 +79,7 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article II-D: Post-Sale Access and Subscription Integrity](core_04.000_rights_part_a.md#article-ii-d-post-sale-access-and-subscription-integrity) | 19/19 | drafted_unreviewed |
 | [Article VII: Self-Ownership](core_04.010_rights_part_b.md#article-vii-self-ownership) | 19/19 | drafted_unreviewed |
 | [Article XXXII: Constitutional Evolution and Non-Entrenchment](core_04.060_rights_part_g.md#article-xxxii-constitutional-evolution-and-non-entrenchment) | 19/19 | drafted_unreviewed |
+| [Article XII-C: Collective Harm Boundary and Enforcement Interface](core_04.020_rights_part_c.md#article-xii-c-collective-harm-boundary-and-enforcement-interface) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
@@ -128,7 +129,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XI-D: Right of Silence](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) | 0/19 | needs_comparison |
 | [Article XI-E: Press and Journalistic Activity](core_04.020_rights_part_c.md#article-xi-e-press-and-journalistic-activity) | 0/19 | needs_comparison |
 | [Article XII: Assembly, Association, and Cooperative Interaction](core_04.020_rights_part_c.md#article-xii-assembly-association-and-cooperative-interaction) | 0/19 | needs_comparison |
-| [Article XII-C: Collective Harm Boundary and Enforcement Interface](core_04.020_rights_part_c.md#article-xii-c-collective-harm-boundary-and-enforcement-interface) | 0/19 | needs_comparison |
 | [Article XIII: Institutional Formation, Authority, and Practice](core_04.020_rights_part_c.md#article-xiii-institutional-formation-authority-and-practice) | 0/19 | needs_comparison |
 | [Article XIII-A: Locks and Holds on Institutional Authority](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) | 0/19 | needs_comparison |
 | [Article XIII-C: Recertification for New Material Authority](core_04.020_rights_part_c.md#article-xiii-c-recertification-for-new-material-authority) | 0/19 | needs_comparison |
