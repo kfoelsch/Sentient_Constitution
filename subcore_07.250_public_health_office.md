@@ -66,13 +66,17 @@ Subcore 7-Y is the constitutional owner of **population health monitoring and ea
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
-- vaccines and other countermeasures the office buys are free at the point of use, allocated by a published rule based on risk and need, and never by wealth, status, or connections;
-- preventive services on its published list are free at the point of use and offered close to where sentients live, learn, and work;
-- mental-health care stands on the same footing as physical care, and a sentient in a mental-health crisis can reach a free crisis line at any hour and is met by trained health responders;
-- every medicine on the essential medicines list is affordable at a published price, and the office acts at once to restore supply when one runs short;
-- health data about a sentient is used only for health, leaves the office only as statistics or under a published rule for care, and never reaches enforcement, intelligence, immigration, or an employer;
-- taking a vaccine or treatment the office supplies is the sentient's own choice, except where a requirement that protects others, such as a vaccination requirement to prevent a measles outbreak, meets the conditions of [Article VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*, *Public-health requirements*), or where [Article VII-C](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*) allows care without consent; and
-- the office's warnings, guidance, and advice are public, with their evidence and confidence, and no one who gains from the answer can direct them.
+- **Care within reach:**
+  - vaccines and other countermeasures the office buys are free at the point of use, allocated by a published rule based on risk and need, and never by wealth, status, or connections;
+  - preventive services on its published list are free at the point of use and offered close to where sentients live, learn, and work;
+  - mental-health care stands on the same footing as physical care, and a sentient in a mental-health crisis can reach a free crisis line at any hour and is met by trained health responders; and
+  - every medicine on the essential medicines list is affordable at a published price, and the office acts at once to restore supply when one runs short;
+- **Choice and privacy:**
+  - taking a vaccine or treatment the office supplies is the sentient's own choice, except where:
+    - a requirement that protects others, such as a vaccination requirement to prevent a measles outbreak, meets the conditions of [Article VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*, *Public-health requirements*); or
+    - [Article VII-C](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*) allows care without consent; and
+  - health data about a sentient is used only for health, leaves the office only as statistics or under a published rule for care, and never reaches enforcement, intelligence, immigration, or an employer; and
+- **Honest advice:** the office's warnings, guidance, and advice are public, with their evidence and confidence, and no one who gains from the answer can direct them.
 
 <a id="2-why-the-public-health-office-exists"></a>
 ### 2. Why the Public Health Office Exists

@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2373
+# Archived doc_architecture move history: moves 2296–2374
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -172,3 +172,5 @@ No duty changed.
 - **Kept in §8.1:** one short rule, now titled *Moving to a Higher System Class*. The same tests apply at first classification and later.
 
 §8.2 keeps its number and text. No trigger was removed.
+
+**Two thousand three hundred and seventy-fourth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article XVII-F: Resilience and Self-Healing Baseline](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xvii-f-resilience-and-self-healing-baseline/ar.md), [Article XIX: System Lifecycle, Environments, and Reversibility](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xix-system-lifecycle-environments-and-reversibility/ar.md), [Article XI-B: Ordinary Expression](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_020_rights_part_c/article-xi-b-ordinary-expression/ar.md), [Article XXVII-B: Counter-Espionage Scope and Pre-Crisis Protocols](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_040_rights_part_e/article-xxvii-b-counter-espionage-scope-and-pre-crisis-protocols/ar.md), [Article VII-C: Health Crisis and Involuntary-Intervention Floor](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_010_rights_part_b/article-vii-c-health-crisis-and-involuntary-intervention-floor/ar.md), [Article XXVI-A: Use of Force, Armed Conflict, and Military-Power Limits](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_040_rights_part_e/article-xxvi-a-use-of-force-armed-conflict-and-military-power-limits/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
