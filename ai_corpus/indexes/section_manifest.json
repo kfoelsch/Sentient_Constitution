@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-25T23:39:13+00:00",
+  "generated_at": "2026-12-25T23:40:11+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1261,9 +1261,9 @@
       ]
     },
     "subcore_04.060_integrity_triggers_enforcement.md": {
-      "total_lines": 534,
+      "total_lines": 573,
       "sections": [
-        {"header":"SUBCORE 4-F: INTEGRITY TRIGGERS AND ENFORCEMENT","level":1,"line_start":2,"line_end":534,"anchor":"#subcore-4-f-integrity-triggers-and-enforcement"},
+        {"header":"SUBCORE 4-F: INTEGRITY TRIGGERS AND ENFORCEMENT","level":1,"line_start":2,"line_end":573,"anchor":"#subcore-4-f-integrity-triggers-and-enforcement"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":50,"anchor":null},
         {"header":"2. Why Integrity Rules Are the Same Everywhere","level":3,"line_start":51,"line_end":90,"anchor":null},
         {"header":"3. Integrity Trigger Categories","level":3,"line_start":91,"line_end":288,"anchor":"#3-integrity-trigger-categories"},
@@ -1279,11 +1279,17 @@
         {"header":"3.4 Integrity Training","level":4,"line_start":239,"line_end":253,"anchor":"#34-integrity-training"},
         {"header":"3.5 Integrity Trigger Log","level":4,"line_start":254,"line_end":266,"anchor":"#35-integrity-trigger-log"},
         {"header":"3.6 Outside Checks","level":4,"line_start":267,"line_end":288,"anchor":"#36-outside-checks"},
-        {"header":"4. What a Trigger Sets Off","level":3,"line_start":289,"line_end":358,"anchor":"#4-what-a-trigger-sets-off"},
-        {"header":"5. When a Trigger Becomes Misconduct","level":3,"line_start":359,"line_end":400,"anchor":"#5-when-a-trigger-becomes-misconduct"},
-        {"header":"6. Gifts, Apparent Conflicts, and Funding Integrity","level":3,"line_start":401,"line_end":457,"anchor":"#6-gifts-apparent-conflicts-and-funding-integrity"},
-        {"header":"7. Recusal Failures and Review Routing","level":3,"line_start":458,"line_end":492,"anchor":"#7-recusal-failures-and-review-routing"},
-        {"header":"8. Disclosure Audits","level":3,"line_start":493,"line_end":534,"anchor":"#8-disclosure-audits"}
+        {"header":"4. What a Trigger Sets Off","level":3,"line_start":289,"line_end":397,"anchor":"#4-what-a-trigger-sets-off"},
+        {"header":"4.1 Who Investigates","level":4,"line_start":323,"line_end":333,"anchor":"#41-who-investigates"},
+        {"header":"4.2 Urgent Notice","level":4,"line_start":334,"line_end":345,"anchor":"#42-urgent-notice"},
+        {"header":"4.3 A Fair Hearing","level":4,"line_start":346,"line_end":365,"anchor":"#43-a-fair-hearing"},
+        {"header":"4.4 No Self-Judging, and Review","level":4,"line_start":366,"line_end":376,"anchor":"#44-no-self-judging-and-review"},
+        {"header":"4.5 Before a Verified Finding","level":4,"line_start":377,"line_end":384,"anchor":"#45-before-a-verified-finding"},
+        {"header":"4.6 After a Verified Finding","level":4,"line_start":385,"line_end":397,"anchor":"#46-after-a-verified-finding"},
+        {"header":"5. When a Trigger Becomes Misconduct","level":3,"line_start":398,"line_end":439,"anchor":"#5-when-a-trigger-becomes-misconduct"},
+        {"header":"6. Gifts, Apparent Conflicts, and Funding Integrity","level":3,"line_start":440,"line_end":496,"anchor":"#6-gifts-apparent-conflicts-and-funding-integrity"},
+        {"header":"7. Recusal Failures and Review Routing","level":3,"line_start":497,"line_end":531,"anchor":"#7-recusal-failures-and-review-routing"},
+        {"header":"8. Disclosure Audits","level":3,"line_start":532,"line_end":573,"anchor":"#8-disclosure-audits"}
       ]
     },
     "subcore_04.070_adoption_transition_architecture.md": {

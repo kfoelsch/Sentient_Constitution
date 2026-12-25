@@ -318,36 +318,75 @@ Leaving a trigger out of the log, or altering an entry, to hide it is itself an 
 
 These floors apply to every integrity trigger, whoever reports it and whichever body it concerns.
 
-**Investigation:**
+<a id="41-who-investigates"></a>
+
+#### 4.1 Who Investigates
+
+*In plain terms: someone independent of everyone involved looks into it.*
+
+A trigger is investigated by one of these:
 
 - **Independent seat by default:** The integrity seat of the body concerned investigates. That seat is outside the [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) of every sentient and body the trigger concerns and kept apart under [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties).
 - **Integrity Forum:** The matter goes to an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) instead where anyone involved contests the seat's handling or result, or where the body has no seat independent of those the trigger concerns. Where the trigger concerns an Integrity Forum or its panelist, the backup routing of [§7 Recusal Failures and Review Routing](#7-recusal-failures-and-review-routing) applies instead.
-- **Notice by urgency:** Where a trigger meets a [Notification Urgency](definitions/timing_and_urgency.md#defc-i29-notification-urgency) (**NU**) band, the investigating seat assigns the band and gives the notice it requires, inside its windows, without waiting for routine attestation.
-  - **Who is told:** those the band names. A public declaration is required only for **NU-1**.
-  - **Not a finding:** a notice given before a verified finding says that nothing has been proven.
-  - **During a lawful delay:** while notice to the sentient or body concerned is delayed to protect evidence, the notice leaves out what would defeat the delay. It is still given on time.
 
-**Process floors:**
+<a id="42-urgent-notice"></a>
 
-- **A fair hearing:**
-  - **Notice and answer:** The sentient or body concerned is told the facts alleged and the evidence relied on, and may answer, before any finding.
-  - **Delayed notice to protect evidence:** The investigating seat may delay notice and the chance to answer only where giving notice would risk the destruction of, or tampering with, evidence.
-    - **how long:** no longer than the evidence needs, and never past the 14-day **notice-delay limit**, counted from the day the seat decides to delay;
-    - **renewal:** only an Integrity Forum, or the backup forum of [§7 Recusal Failures and Review Routing](#7-recusal-failures-and-review-routing) where that applies, may renew the delay, with stated reasons and for no more than one further notice-delay limit at a time;
-    - **how:** the seat records its reasons when it decides, and the same forum can review the delay; and
-    - **never past a finding:** the delay ends before any finding. Notice and a chance to answer always come before a finding.
-  - **Evidence:** A violation finding rests on evidence that:
-    - is verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate); and
-    - meets the verification standards of **Subcores 3-A to 3-C**.
+#### 4.2 Urgent Notice
 
-    An allegation, a report, or volume of complaint is not a violation finding.
-- **No self-judging, and review:**
-  - **No self-judging:** No body may be the only final forum deciding an integrity trigger about its own members or staff, including whether its own member should have stepped aside and whether its own members or staff were improperly approached.
-  - **Contest and review:** A finding can be contested under [Chapter Sixteen §4 Default Venue and Primary Stakes](core_16.000_forum.md#4-default-venue-and-primary-stakes), and review follows [§7 Recusal Failures and Review Routing](#7-recusal-failures-and-review-routing).
+*In plain terms: if the danger is urgent, those who need to know are told in time, without calling anyone guilty.*
 
-**Before a verified finding:** The only interim measure is recusal from the specific matter the trigger concerns. Any broader hold on a member or panelist needs the process of [Article XV-C](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*).
+Where a trigger meets a [Notification Urgency](definitions/timing_and_urgency.md#defc-i29-notification-urgency) (**NU**) band, the investigating seat assigns the band and gives the notice it requires, inside its windows, without waiting for routine attestation. These rules apply to the notice:
 
-**Outcomes of a verified finding:** One or more of:
+- **Who is told:** those the band names. A public declaration is required only for **NU-1**.
+- **Not a finding:** a notice given before a verified finding says that nothing has been proven.
+- **During a lawful delay:** while notice to the sentient or body concerned is delayed to protect evidence, the notice leaves out what would defeat the delay. It is still given on time.
+
+<a id="43-a-fair-hearing"></a>
+
+#### 4.3 A Fair Hearing
+
+*In plain terms: those accused hear what is alleged and can answer before anything is decided, and a finding needs real evidence.*
+
+Every investigation follows these process floors:
+
+- **Notice and answer:** The sentient or body concerned is told the facts alleged and the evidence relied on, and may answer, before any finding.
+- **Delayed notice to protect evidence:** The investigating seat may delay notice and the chance to answer only where giving notice would risk the destruction of, or tampering with, evidence.
+  - **how long:** no longer than the evidence needs, and never past the 14-day **notice-delay limit**, counted from the day the seat decides to delay;
+  - **renewal:** only an Integrity Forum, or the backup forum of [§7 Recusal Failures and Review Routing](#7-recusal-failures-and-review-routing) where that applies, may renew the delay, with stated reasons and for no more than one further notice-delay limit at a time;
+  - **how:** the seat records its reasons when it decides, and the same forum can review the delay; and
+  - **never past a finding:** the delay ends before any finding. Notice and a chance to answer always come before a finding.
+- **Evidence:** A violation finding rests on evidence that:
+  - is verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate); and
+  - meets the verification standards of **Subcores 3-A to 3-C**.
+
+  An allegation, a report, or volume of complaint is not a violation finding.
+
+<a id="44-no-self-judging-and-review"></a>
+
+#### 4.4 No Self-Judging, and Review
+
+*In plain terms: no body has the last word on its own members, and every finding can be contested.*
+
+These process floors apply to every decision on a trigger:
+
+- **No self-judging:** No body may be the only final forum deciding an integrity trigger about its own members or staff, including whether its own member should have stepped aside and whether its own members or staff were improperly approached.
+- **Contest and review:** A finding can be contested under [Chapter Sixteen §4 Default Venue and Primary Stakes](core_16.000_forum.md#4-default-venue-and-primary-stakes), and review follows [§7 Recusal Failures and Review Routing](#7-recusal-failures-and-review-routing).
+
+<a id="45-before-a-verified-finding"></a>
+
+#### 4.5 Before a Verified Finding
+
+*In plain terms: until something is proven, the only step allowed is stepping aside from that one matter.*
+
+The only interim measure is recusal from the specific matter the trigger concerns. Any broader hold on a member or panelist needs the process of [Article XV-C](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*).
+
+<a id="46-after-a-verified-finding"></a>
+
+#### 4.6 After a Verified Finding
+
+*In plain terms: once a trigger is proven, the harm is corrected and the matter goes where its consequences are decided.*
+
+A verified finding has one or more of these outcomes:
 
 - **Correction:** the affected decision, Act Record, or register entry is corrected or reopened;
 - **Consequences:** remedy, correction, and prevention under [Chapter Twelve §3 Violation, Correction, and Prevention](core_12.000_violation_consequences.md#3-violation-correction-and-prevention);

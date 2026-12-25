@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2474
+# Archived doc_architecture move history: moves 2296–2475
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -474,3 +474,5 @@ No limit was dropped. Committed.
 **Two thousand four hundred and seventy-third move (Move manifesto to guides/MANIFESTO.md, relink, and record custodian re-sign-off, custodian, asked in session, 2026-12-25, relocation and sign-off).** Moved `project/MANIFESTO_DRAFT.md` to [guides/MANIFESTO.md](../guides/MANIFESTO.md), updated its status note from working draft to reader-facing manifesto, relinked it in [README.md](../README.md) (under *Quick Find* and *Get Involved*) and [guides/README.md](../guides/README.md), recorded custodian re-sign-off on [guides/MANIFESTO.md](../guides/MANIFESTO.md) in `tools/architecture/custodian_signoff.json`, and regenerated [doc_architecture/generated/support_documents_inventory.md](../doc_architecture/generated/support_documents_inventory.md) under `SIGN-OFF-MERGE-01`. No rule changed.
 
 **Two thousand four hundred and seventy-fourth move (Draft Subcore 10-D standing measurement, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings chapter, 1, 2, 3, 3.1, 3.2, 3.3, 3.4 of [Subcore 10-D](../project/translation_drafts/2026-12-25/ch10d_standing_measurement/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand four hundred and seventy-fifth move (Draft Subcore 10-D standing measurement, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 4, 4.1, 4.2, 4.2.1, 4.2.2, 5, 5.1, 5.2, 6, 6.1, 6.2, 7, 7.1, 7.2, 7.3, 8, 9, 10, 11, 11.1 of [Subcore 10-D](../project/translation_drafts/2026-12-25/ch10d_standing_measurement/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Also localized the remaining 10-B flowchart labels in five languages and corrected list nesting and table delimiters in the 10-D drafts. Published translations and rules remain unchanged. Committed.
