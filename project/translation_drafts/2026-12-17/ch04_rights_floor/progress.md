@@ -82,13 +82,14 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XII-C: Collective Harm Boundary and Enforcement Interface](core_04.020_rights_part_c.md#article-xii-c-collective-harm-boundary-and-enforcement-interface) | 19/19 | drafted_unreviewed |
 | [Article IX: Likeness, Experiential Data, and Publication Rights](core_04.010_rights_part_b.md#article-ix-likeness-experiential-data-and-publication-rights) | 19/19 | drafted_unreviewed |
 | [Article VIII: Family, Care, and Developing Sentients](core_04.010_rights_part_b.md#article-viii-family-care-and-developing-sentients) | 19/19 | drafted_unreviewed |
+| [Article II: Material Stewardship and Durable-Use Integrity](core_04.000_rights_part_a.md#article-ii-material-stewardship-and-durable-use-integrity) | 19/19 | drafted_unreviewed |
+| [Article VI: Equal Basic Rights](core_04.010_rights_part_b.md#article-vi-equal-basic-rights) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
 | Source section | Coverage | Status |
 | --- | ---: | --- |
 | [Article I-B: Ecological Footprint and Transparency](core_04.000_rights_part_a.md#article-i-b-ecological-footprint-and-transparency) | 0/19 | needs_comparison |
-| [Article II: Material Stewardship and Durable-Use Integrity](core_04.000_rights_part_a.md#article-ii-material-stewardship-and-durable-use-integrity) | 0/19 | needs_comparison |
 | [Article III: Survival and Essential Access](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) | 0/19 | needs_comparison |
 | [Article III-A: Survival](core_04.000_rights_part_a.md#article-iii-a-survival) | 0/19 | needs_comparison |
 | [Article III-B: Bodily-Maintenance and Healthcare Access](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) | 0/19 | needs_comparison |
@@ -100,7 +101,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article IV-B: Capability-Building Education Right](core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) | 0/19 | needs_comparison |
 | [Article V: Resource Allocation, Dependencies, and Ecosystem Funding](core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding) | 0/19 | needs_comparison |
 | [Article V-B: Cross-System Fairness and Sustainability](core_04.000_rights_part_a.md#article-v-b-cross-system-fairness-and-sustainability) | 0/19 | needs_comparison |
-| [Article VI: Equal Basic Rights](core_04.010_rights_part_b.md#article-vi-equal-basic-rights) | 0/19 | needs_comparison |
 | [Article VI-A: Dignity and Equal Moral Standing](core_04.010_rights_part_b.md#article-vi-a-dignity-and-equal-moral-standing) | 0/19 | needs_comparison |
 | [Article VI-C: Nondiscrimination](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) | 0/19 | needs_comparison |
 | [Article VII-B: Self-Ownership of Mind](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) | 0/19 | needs_comparison |

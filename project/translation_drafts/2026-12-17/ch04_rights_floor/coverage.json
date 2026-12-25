@@ -6112,32 +6112,108 @@
       "source_anchor": "#article-ii-material-stewardship-and-durable-use-integrity",
       "source_file_sha256": "65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc",
       "source_section_sha256": "b1f49c0d9a9e37c3e514dc8416b1dd5258aa95123033cbf55a744bf812f6842b",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-material-stewardship-and-durable-use-integrity/ar.md",
+          "draft_sha256": "40b63563fa6511fe95cba6b39b1e33b8c98ce69e4e2c8f031079fc71765d9401"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-material-stewardship-and-durable-use-integrity/bn.md",
+          "draft_sha256": "aa7d6a3d1722a4f4b39a2f942d7ac002ba5b9e627166652a59a42f2da4ea79a6"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-material-stewardship-and-durable-use-integrity/es.md",
+          "draft_sha256": "3d08eae56d845c95a89031eddc188fb03cf10842b50a426d8a3ea382f5857e30"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-material-stewardship-and-durable-use-integrity/fa.md",
+          "draft_sha256": "527e25c39bf466b48cee67403c02eaeb3b06bacab4aa0115eaa0498023454838"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-material-stewardship-and-durable-use-integrity/fr.md",
+          "draft_sha256": "37cf355a5834033aa97653e9343c330f6a12e4cd75451637d57618d9fee27fd6"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-material-stewardship-and-durable-use-integrity/hi.md",
+          "draft_sha256": "a458fe38b252c8e47643c1051a5dcd68c0cca7e87c4a9536b82b234c3505e110"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-material-stewardship-and-durable-use-integrity/id.md",
+          "draft_sha256": "3d1ade3e68e310ad42b769dd41f16fa2f57643ebdb0716ce4a874a087ffead4c"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-material-stewardship-and-durable-use-integrity/ja.md",
+          "draft_sha256": "534d13e687c6c0ea93d6ee562a51a2f745a6edfad08aed208949cc7d5ed7fe29"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-material-stewardship-and-durable-use-integrity/ko.md",
+          "draft_sha256": "00aff0a66a1850f111cbb4a7881446373e82d267536bd9c2d3b4409232bef90e"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-material-stewardship-and-durable-use-integrity/mr.md",
+          "draft_sha256": "b8d6f4ec7654d4eaa7ace36a21a884c6ca3dd449a01a5039ece2c1645103c5b7"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-material-stewardship-and-durable-use-integrity/pt.md",
+          "draft_sha256": "ef15b79b060a9890d13e9862d84c350641300fb38219cc685a02290b1d37c6e7"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-material-stewardship-and-durable-use-integrity/ru.md",
+          "draft_sha256": "428b059b1a0a79d1ff64355fb464d4bd6131a36509054ea24f73a7d220095e49"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-material-stewardship-and-durable-use-integrity/ta.md",
+          "draft_sha256": "da69d5bb17130aebb61982836c87dd3f55bcf38e8d13020f57e0b60e523ad13d"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-material-stewardship-and-durable-use-integrity/te.md",
+          "draft_sha256": "4fe5a82a8100a53f697022c0a5cf27fdbc0257bf79a7bce14f27cb8149d56608"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-material-stewardship-and-durable-use-integrity/th.md",
+          "draft_sha256": "f8daa0fa71a7379f94877b0b73e4c844d8f6b911cfdea88d73f7c9a76b7fe3ec"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-material-stewardship-and-durable-use-integrity/tr.md",
+          "draft_sha256": "acff4765cf151082a6e2ffc24e1a9a2991b193b3cd0e5a2aa2ac105f04282ea4"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-material-stewardship-and-durable-use-integrity/ur.md",
+          "draft_sha256": "949eb9b3da5ceb1e610ac95bc90f99d757e2c0b3521ad118e317f5c242d341bd"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-material-stewardship-and-durable-use-integrity/vi.md",
+          "draft_sha256": "5d7c392d40a04f48c243f1a842bcda7ee42954944746e8e4ca2a21d3c546cca4"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-ii-material-stewardship-and-durable-use-integrity/zh.md",
+          "draft_sha256": "cfd8821711d12cb1fb0475022f8adb67e7add4fb2b6473cc1478c8bda743e758"
+        }
+      }
     },
     "article-ii-b-repair-maintenance-and-independent-servicing": {
       "source_file": "core_04.000_rights_part_a.md",
@@ -7162,32 +7238,108 @@
       "source_anchor": "#article-vi-equal-basic-rights",
       "source_file_sha256": "c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a",
       "source_section_sha256": "9a093f60f1ead985efe36a51219108e3c5f4f8438d6b698ee0a31034bf1304d1",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-equal-basic-rights/ar.md",
+          "draft_sha256": "08cc0ba9db4cc7e035d2ee7c6650a7c9f8d6e505674718a5014d085f347142ff"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-equal-basic-rights/bn.md",
+          "draft_sha256": "02e0bea40f7cd6f44fd67e9a4de18f87b3ba03806b67b1a6ef1182237c0329e6"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-equal-basic-rights/es.md",
+          "draft_sha256": "371eabdd93b5c7738b339182a4b28cfe72a752dab498233dd13979bd409776ba"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-equal-basic-rights/fa.md",
+          "draft_sha256": "57be3b53dcb06bc590f25cd99b032a8e41c0a057ec5e688060defd28924f54b0"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-equal-basic-rights/fr.md",
+          "draft_sha256": "c80490a68fc8a7b2da0b0229d86fd66f11c573eca1d5e45620866959ca09eeb3"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-equal-basic-rights/hi.md",
+          "draft_sha256": "94556fcfb6679662cff65f5162fe595c9a3ec6970bad305469f13d482a82fddd"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-equal-basic-rights/id.md",
+          "draft_sha256": "37e6240b72f19333d3ce715ece214e5de2edb23e8cfe4d42526d3c5ae55039fc"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-equal-basic-rights/ja.md",
+          "draft_sha256": "ae32fd71d62b53f0738499fdc8895f295a42d9e47633d0cdb8ea9a64f6534350"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-equal-basic-rights/ko.md",
+          "draft_sha256": "2723be87550abec39327292bbae9ca526b4ae76921a1045510b9019110e0df6e"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-equal-basic-rights/mr.md",
+          "draft_sha256": "7a23ee7ada538c6784d8573be63e588416992e49581cb907a8e07649715275fa"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-equal-basic-rights/pt.md",
+          "draft_sha256": "fc66a6013681debbdab56c29c556b0efa86ca7f615a867b5560a7974a9b7a118"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-equal-basic-rights/ru.md",
+          "draft_sha256": "804696605e832f6dbd59f4748c55c91c28197a23107b6b60e8a10f4e4126d6c0"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-equal-basic-rights/ta.md",
+          "draft_sha256": "2f28943c2b561e7a8ab651339715d0ac61ed1d32e8d54841bedce8666ea5653f"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-equal-basic-rights/te.md",
+          "draft_sha256": "520eae256d65ff7a624ee2b7818800c6d399da6e946c76c54cd451edbb70bce9"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-equal-basic-rights/th.md",
+          "draft_sha256": "c22a34042f52bbbb5363860e5b99eec88e2a7eff04a82c904bd865d16d7267b9"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-equal-basic-rights/tr.md",
+          "draft_sha256": "44ee3e6b55d79e490753ae610bf76521d540cab3b76579eef9dec6726701c147"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-equal-basic-rights/ur.md",
+          "draft_sha256": "252d8690a78151ed9ec22546406f44d80c8e79b60dfbb6123b9aa20f2f05beb7"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-equal-basic-rights/vi.md",
+          "draft_sha256": "427ca7e8a4b370589fbcc54c7530c45074385b846d8f2872e6eb84d7118ff176"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vi-equal-basic-rights/zh.md",
+          "draft_sha256": "7b3f6a1bf7f63d516fcc972c628d9ae9b18ea9fe51a4ab37f87cfb20a52e0969"
+        }
+      }
     },
     "article-vi-a-dignity-and-equal-moral-standing": {
       "source_file": "core_04.010_rights_part_b.md",
