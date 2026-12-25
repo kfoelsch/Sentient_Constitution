@@ -502,7 +502,7 @@ Every sentient can learn how minds and bodies react to life, and to harm:
   - **By fear, shame, or pain:** a sentient shamed for its mistakes may come to dread learning, or freeze at a hard problem;
   - **By reward:** encouragement, success, and shared joy, met again and again, teach a sentient to seek out what brought them, so that effort, curiosity, and hard problems come to feel good in themselves. Affection or gifts given and withheld without warning can also bind a sentient to someone who harms it;
   - **Safety and trust come first:** a reward teaches only when the sentient feels safe, and trusts enough to feel the reward as good. To a sentient who feels threatened, praise can feel like pressure, a trick, or a debt, so safety and trust are built before any reward can work; and
-  - **It can change:** what was learned this way can be relearned, with safety, patience, and help where needed.
+  - **It can change:** what was learned this way can be relearned, with safety, patience, and help where needed. It takes real effort, and usually more of it the deeper and longer the past trauma was. Needing more time or help reflects what a sentient lived through, not weakness or a lack of will.
 
 <a id="92-trauma-and-its-effects"></a>
 #### 9.2 Trauma and Its Effects
