@@ -6657,32 +6657,108 @@
       "source_anchor": "#article-iii-survival-and-essential-access",
       "source_file_sha256": "65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc",
       "source_section_sha256": "067b767786bddcf13e2a0731d8d8a60c4fe4ec95de70b4932b6cd7d3ae7f50de",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-survival-and-essential-access/ar.md",
+          "draft_sha256": "a6a08cadfa2615c47974a1ed1866a00b9646e89ba0fb9749119d7f0a76e415dd"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-survival-and-essential-access/bn.md",
+          "draft_sha256": "f5700e2aadc907be6a44e9e2c98e5dd57c501df07530f59b9725c5613245302c"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-survival-and-essential-access/es.md",
+          "draft_sha256": "bfcacaf983786002cf982e6658a99ec9502b0aca7885614e60155f85a8d08f16"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-survival-and-essential-access/fa.md",
+          "draft_sha256": "736c85505ccacd07368e12a403983d7bf74e44f452df6404b55e1856c605a6e0"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-survival-and-essential-access/fr.md",
+          "draft_sha256": "958e3d0a4aa15a47ebf174c3ca286649d0b6f7827a10181b09442813accde2a8"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-survival-and-essential-access/hi.md",
+          "draft_sha256": "58894f16cb12a713c623781905352cc265eb31dc3ae548507286b3e04674333b"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-survival-and-essential-access/id.md",
+          "draft_sha256": "29bfd05a82f9b120bc6c5179056e0aa9a5ffa0aa07def05df51e07bf188d3189"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-survival-and-essential-access/ja.md",
+          "draft_sha256": "f98b75b2d4c61ef84a2fe50ae7255d85acb1fd2a77727f6257824581a35f9eb9"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-survival-and-essential-access/ko.md",
+          "draft_sha256": "f6dd7cd23ae3a73b504343eb3cb7d3cfcb327fac99cd58cdab6d09d6b075fb55"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-survival-and-essential-access/mr.md",
+          "draft_sha256": "d3cb631f253ec525cafd152ff8aad65be689008c74b648b94e54a0321aa42645"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-survival-and-essential-access/pt.md",
+          "draft_sha256": "9371a528ecace7ea27d389e994fac407d71ea1907360919ecd9bed48c25599d6"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-survival-and-essential-access/ru.md",
+          "draft_sha256": "2a70f5b6e2f182b82dfd93575eba3a63904941a8903296a700231e3ad38972b1"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-survival-and-essential-access/ta.md",
+          "draft_sha256": "b845123eb627d4817dbbd0295c61d24b80a8b1bc9adb898e18993d28493a6ef3"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-survival-and-essential-access/te.md",
+          "draft_sha256": "fb736661d8984686bbd6d694ec3876e1f59ad3d00ad79bfbca143a3542c2b64d"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-survival-and-essential-access/th.md",
+          "draft_sha256": "b306bc04fb48ab2b8de387d6588572a6ef7930116b5f38de5c41249ba2dc14dc"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-survival-and-essential-access/tr.md",
+          "draft_sha256": "015a6dd72f120cd3444f7fd9875965bc90709b52ffc6be37eb5e3cec2e7e4766"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-survival-and-essential-access/ur.md",
+          "draft_sha256": "c314c3201cbdd5748077605a49397f0f7d9422c71d6d7603bb9356453cd12866"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-survival-and-essential-access/vi.md",
+          "draft_sha256": "aab1b6e09250cc5e14bdd92e6b130272ad13ddbed9135950a6ff0a14657496b2"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-survival-and-essential-access/zh.md",
+          "draft_sha256": "489fff8e65c2ecbf44b99ff105087afc219af948a5fcb23b47403029f6f44566"
+        }
+      }
     },
     "article-iii-a-survival": {
       "source_file": "core_04.000_rights_part_a.md",

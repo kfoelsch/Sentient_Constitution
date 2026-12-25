@@ -92,13 +92,13 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article V: Resource Allocation, Dependencies, and Ecosystem Funding](core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding) | 19/19 | drafted_unreviewed |
 | [Article XIII-D: Practice Licenses and Practice Clearances](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) | 19/19 | drafted_unreviewed |
 | [Article III-E: Rest and Recuperation](core_04.000_rights_part_a.md#article-iii-e-rest-and-recuperation) | 19/19 | drafted_unreviewed |
+| [Article III: Survival and Essential Access](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
 | Source section | Coverage | Status |
 | --- | ---: | --- |
 | [Article I-B: Ecological Footprint and Transparency](core_04.000_rights_part_a.md#article-i-b-ecological-footprint-and-transparency) | 0/19 | needs_comparison |
-| [Article III: Survival and Essential Access](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) | 0/19 | needs_comparison |
 | [Article III-A: Survival](core_04.000_rights_part_a.md#article-iii-a-survival) | 0/19 | needs_comparison |
 | [Article III-B: Bodily-Maintenance and Healthcare Access](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) | 0/19 | needs_comparison |
 | [Article III-C: Labor and Economic Floor](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) | 0/19 | needs_comparison |

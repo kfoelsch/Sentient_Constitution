@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2217–2290
+# Archived doc_architecture move history: moves 2217–2291
 
 Archived on 2026-12-24 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -163,3 +163,11 @@ Records of past work and evaluation results were left as written. No duty change
 - **Matching rules:** the comparison table, the closing tests, and the reclassification edges in Subcore 8-A follow. Subcore 2-A §3 publishes such a shared causal pathway beside the yearly LEQU at risk, so the risk line does not lift the system back to Class A, and Subcore 10-D points to that rule. CS-8.305 §1.2 now sends existential risk to the two routes.
 
 Some systems in Class A under the old rule can now be Class B. The highest scrutiny of **Article I-D** still applies to both, and the rule for irreversible loss of an ecosystem's recovery capacity did not change.
+
+**Two thousand two hundred and ninety-first move (Cover environmental stress that builds up from many sources, custodian, chosen on a decision card and widened in session, 2026-12-24, meaning change).** The custodian said the system did not properly cover existential risks like greenhouse gases, which are small in small quantities and existential in large ones. The role test of move 2290 asks whether one system could cause the outcome, and here only the total does. The custodian chose to count shares and to require a limit on the total, then asked that the rule cover all environmental degradation and stress, with greenhouse gases as one part.
+
+- **Limits on the total:** [Article I-D](../core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) describes environmental stress as the combined load, judged as a whole. Each polity adopter must set, divide, and review published, evidence-based limits. Doing better on one pressure does not excuse another. The amounts stay out of this Constitution. Chapter Eighteen §3 names the duty.
+- **Shares:** [Subcore 2-A §3.3 Environmental Stress](../subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress) counts what each process adds across all pressures. The Public Risk Office publishes the figures per unit under Subcore 7-E §4.2. Subcore 2-A §3 is now split into §3.1 through §3.4.
+- **System class:** [Subcore 8-A §4.1](../subcore_08.010_system_classification.md#41-risk-line) lets the share set the system class, and keeps the existential-risk routes for a system whose own amount could make the difference. CS-8.305 §1.2, Subcore 10-D, and the ecology row of Domain-Specific Materiality follow.
+
+Whether a maker or seller also counts what its products release in use is left open for the custodian.
