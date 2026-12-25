@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_crossref.schema.json",
-  "generated_at": "2026-12-25T20:53:34+00:00",
+  "generated_at": "2026-12-25T20:58:42+00:00",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
   "description": "Source-derived section-to-section Markdown reference graph.",
@@ -1361,7 +1361,7 @@
     [89,null,"What Auditing Is"],
     [89,null,"When We Audit"],
     [89,null,"Why We Audit"],
-    [90,"#summary-integrity-c","CJS-3.120 §9 Participation: Salience Integrity and Attention-Allocation Terms"],
+    [90,"#summary-integrity-c","CJS-3.120 §9 Participation: Attention Integrity and Allocation Terms"],
     [90,"#user-agency-and-control-c","CJS-3.120 §10 Participation: Disclosure Sufficiency and Observability Terms"],
     [90,"#weighted-participation-c","CJS-3.120 §8 Participation: Comprehensibility and Cognitive Accessibility Terms"],
     [90,null,"CJS-3.120 §7 Participation: Quorum and Participatory Legitimacy Terms"],

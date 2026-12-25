@@ -32,15 +32,15 @@ This file is the joint-structure implementation home for **Participation leg (CJ
 
 **Purpose:** Provide shared operational terms for meaningful participation across implementation layers.
 
-**Role:** These clusters address participatory legitimacy, comprehensibility, salience, and disclosure so affected sentients can understand and contest outcomes.
+**Role:** These clusters address participatory legitimacy, comprehensibility, attention, and disclosure so affected sentients can understand and contest outcomes.
 
-This family operationalizes the **Participation** leg of the [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad): quorum, comprehension, salience, and disclosure pathways that let materially affected sentients understand, contest, and shape outcomes. Primary constitutional aim: [Flourishing](../core_00.000_preamble.md#flourishing).
+This family operationalizes the **Participation** leg of the [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad): quorum, comprehension, attention, and disclosure pathways that let materially affected sentients understand, contest, and shape outcomes. Primary constitutional aim: [Flourishing](../core_00.000_preamble.md#flourishing).
 
 | Cluster | Section |
 |---|---|
 | **CJS-3.120 §7** / **oDef.7** | Participation: quorum and participatory legitimacy terms |
 | **CJS-3.120 §8** / **oDef.8** | Participation: comprehensibility and cognitive accessibility terms |
-| **CJS-3.120 §9** / **oDef.9** | Participation: salience integrity and attention-allocation terms |
+| **CJS-3.120 §9** / **oDef.9** | Participation: attention integrity and allocation terms |
 | **CJS-3.120 §10** / **oDef.10** | Participation: disclosure sufficiency and observability terms |
 
 ---
@@ -519,7 +519,7 @@ Summary integrity
 
 ---
 
-## CJS-3.120 §9 Participation: Salience Integrity and Attention-Allocation Terms
+## CJS-3.120 §9 Participation: Attention Integrity and Allocation Terms
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -557,20 +557,20 @@ Summary integrity
 
 Use this rule when a system decides what sentients see first, see often, see rarely, or do not see at all. This includes ranking, recommendation, filtering, search order, notifications, feeds, alerts, and other tools that steer attention.
 
-<a id="salience-integrity-and-attention-allocation-terms"></a>
-salience integrity and attention-allocation terms
+<a id="attention-integrity-and-allocation-terms"></a>
+attention integrity and allocation terms
 
 *In plain terms: systems that direct attention must help sentients make informed choices and must not give a misleading picture of reality.*
 
 - **What it is**
   - **In scope:** Systems that direct attention must help sentients make informed choices and must not give a misleading picture of reality.
-  - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in salience integrity and attention-allocation.
-<a id="salience-integrity-and-attention-allocation-terms-a"></a>
+  - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in attention integrity and allocation.
+<a id="attention-integrity-and-allocation-terms-a"></a>
 - **How to measure and assess**
   - **Primary measure:** the full attention-shaping system, not one feature in isolation
 
     **Primary assessment:** Reviewers must look at the full attention-shaping system, not one feature in isolation.
-<a id="salience-integrity-and-attention-allocation-terms-c"></a>
+<a id="attention-integrity-and-allocation-terms-c"></a>
 - **What must hold**
   - **Primary failure:** A system fails if any important part of its attention-shaping behavior is misleading, manipulative, or unsupported.
 
@@ -590,6 +590,23 @@ Anti-manipulation and prohibited-pattern controls
 <a id="anti-manipulation-and-prohibited-pattern-controls-c"></a>
 - **What must hold**
   - **Primary failure:** Manipulation that changes how sentients understand risk or make decisions without required safeguards.
+
+<a id="attention-integrity-minimum"></a>
+Attention integrity minimum
+
+*In plain terms: ranking, filtering, recommending, and prioritizing information must preserve accuracy, context, and the ability to choose.*
+
+- **What it is**
+  - **In scope:** Ranking, filtering, recommending, and prioritizing information must preserve accuracy, context, and the ability to choose.
+  - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in attention integrity minimum.
+<a id="attention-integrity-minimum-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** what gets shown, hidden, emphasized, delayed, repeated, or placed first
+
+    **Primary assessment:** Reviewers must check what gets shown, hidden, emphasized, delayed, repeated, or placed first.
+<a id="attention-integrity-minimum-c"></a>
+- **What must hold**
+  - **Primary failure:** Defaults or rules that predictably mislead sentients or narrow their real choices.
 
 <a id="detection-mitigation-and-corrective-response"></a>
 Detection, mitigation, and corrective response
@@ -692,23 +709,6 @@ Proportional application
 <a id="proportional-application-2-c"></a>
 - **What must hold**
   - **Primary failure:** Simplified rules when they still allow material misunderstanding, manipulation, or barriers to informed participation.
-
-<a id="salience-integrity-minimum"></a>
-Salience integrity minimum
-
-*In plain terms: ranking, filtering, recommending, and prioritizing information must preserve accuracy, context, and the ability to choose.*
-
-- **What it is**
-  - **In scope:** Ranking, filtering, recommending, and prioritizing information must preserve accuracy, context, and the ability to choose.
-  - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in salience integrity minimum.
-<a id="salience-integrity-minimum-a"></a>
-- **How to measure and assess**
-  - **Primary measure:** what gets shown, hidden, emphasized, delayed, repeated, or placed first
-
-    **Primary assessment:** Reviewers must check what gets shown, hidden, emphasized, delayed, repeated, or placed first.
-<a id="salience-integrity-minimum-c"></a>
-- **What must hold**
-  - **Primary failure:** Defaults or rules that predictably mislead sentients or narrow their real choices.
 
 <a id="user-agency-and-control"></a>
 User agency and control

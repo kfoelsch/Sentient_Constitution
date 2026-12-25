@@ -644,7 +644,7 @@ This file is the constitutional owner of definitions on **community and fairness
       - similar access; or
     - "neutral" rules that mainly burden **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*)-protected conduct.
 
-    **Primary assessment:** Treat workflows that scrape, index, infer from, or score intimate media or sexual-history signals — including for employment, standing, reputation systems, or comparable gating — as high-salience discrimination and informational-risk uses. Narrow justification under [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) is required. Such workflows must remain consistent with:
+    **Primary assessment:** Treat workflows that scrape, index, infer from, or score intimate media or sexual-history signals — including for employment, standing, reputation systems, or comparable gating — as uses with a high risk of discrimination and of harm from misused information. Narrow justification under [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) is required. Such workflows must remain consistent with:
     - **Article VII-A** (*Self-Ownership of Body*);
     - **Article XVIII-A** (*Auditability and Observable Evidence*);
     - [Subcore 4-A — Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*);
@@ -653,7 +653,7 @@ This file is the constitutional owner of definitions on **community and fairness
     - [Transparency](transparency_and_audit.md#defo17-transparency); and
     - **Article VI-C** (*Nondiscrimination*).
 
-    Treat commercial sexual services work status and perceived status as especially salient within **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) when they shape access to:
+    Take special care with commercial sexual services work status and perceived status within **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) when they shape access to:
     - employment;
     - housing;
     - financial services;

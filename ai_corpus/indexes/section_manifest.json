@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-25T20:53:33+00:00",
+  "generated_at": "2026-12-25T20:58:41+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3801,7 +3801,7 @@
         {"header":"Purpose, Role, and Scope","level":2,"line_start":31,"line_end":47,"anchor":null},
         {"header":"CJS-3.120 §7 Participation: Quorum and Participatory Legitimacy Terms","level":2,"line_start":48,"line_end":303,"anchor":null},
         {"header":"CJS-3.120 §8 Participation: Comprehensibility and Cognitive Accessibility Terms","level":2,"line_start":304,"line_end":521,"anchor":"#weighted-participation-c"},
-        {"header":"CJS-3.120 §9 Participation: Salience Integrity and Attention-Allocation Terms","level":2,"line_start":522,"line_end":731,"anchor":"#summary-integrity-c"},
+        {"header":"CJS-3.120 §9 Participation: Attention Integrity and Allocation Terms","level":2,"line_start":522,"line_end":731,"anchor":"#summary-integrity-c"},
         {"header":"CJS-3.120 §10 Participation: Disclosure Sufficiency and Observability Terms","level":2,"line_start":732,"line_end":898,"anchor":"#user-agency-and-control-c"}
       ]
     },

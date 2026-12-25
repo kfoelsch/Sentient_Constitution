@@ -99,6 +99,11 @@ def _in_bullet_scope(rel_path: str) -> bool:
 _VEHICLE_WORD = re.compile(r"(?<![A-Za-z0-9])vehicles?(?![A-Za-z0-9])", re.IGNORECASE)
 _VEHICLE_LITERAL = re.compile(r"hazardous materials and vehicles|motor vehicles?|road vehicles?|electric vehicles?", re.IGNORECASE)
 
+# Ban **salience** / **salient** and their forms, hyphenated compounds such as high-salience included (custodian decision, 2026-12-25). It is
+# jargon that hides what is meant: say **important**, **serious**, **high risk**, or **needs special care**, or **attention** for what a system
+# makes sentients notice. Enforced on every scanned file except `doc_architecture.md` (its dated move log), and on the reader-facing files.
+_SALIENCE_FAMILY = re.compile(r"(?<![A-Za-z0-9])(?:non)?salien(?:ce|ces|cy|t|tly)(?![A-Za-z0-9])", re.IGNORECASE)
+
 # Ban the word **cure** and its forms (cured, uncured, curing, cures, curable, incurable) in the binding corpus.
 # Prefer **resolve**, **resolved**, **resolution** (the deadline and clock sense), or **fix**, **correct**, **settle** (the remedy sense).
 # Word boundaries keep unrelated words (secure, accurate, procure, obscure) clear. Anchors and hyphenated compounds such as cure-window are caught; inline code spans are documentation only.
@@ -816,6 +821,16 @@ def run_internal_regression_checks() -> None:
     if len(segregation_findings) != 3:
         raise RuntimeError(
             "Internal regression failed: 'segregation' / 'segregated' / 'segregating' was not flagged, or 'separation of duties', a link target, code, or an id was flagged wrongly.",
+        )
+    salience_findings = scan_avoid_salience_family(
+        "internal-regression.md",
+        "These are high-salience risks.\n"
+        "Treat the status as especially salient.\n"
+        "Systems that direct attention matter, and `salience` in code is documentation.\n",
+    )
+    if len(salience_findings) != 2:
+        raise RuntimeError(
+            "Internal regression failed: 'salience' or 'salient' was not flagged, or 'attention' or code was flagged wrongly.",
         )
     disinterested_findings = scan_avoid_disinterested(
         "internal-regression.md",
@@ -2008,6 +2023,25 @@ def scan_avoid_exculpatory_family(rel_path: str, text: str) -> list[Finding]:
     return findings
 
 
+def scan_avoid_salience_family(rel_path: str, text: str) -> list[Finding]:
+    """Reject **salience** / **salient** (say important, serious, high risk, or needs special care; or **attention** for what a system makes sentients notice)."""
+    findings: list[Finding] = []
+    in_fence = False
+
+    for idx, raw in enumerate(text.splitlines(), start=1):
+        if raw.strip().startswith("```"):
+            in_fence = not in_fence
+            continue
+        if in_fence:
+            continue
+        if _SALIENCE_FAMILY.search(re.sub(r"`[^`]*`", "", raw)):
+            findings.append(
+                Finding(file=rel_path, line=idx, rule="avoid-salience-family", text=raw.strip()),
+            )
+
+    return findings
+
+
 def scan_review_in_tier_window(rel_path: str, text: str) -> list[Finding]:
     """Reject review of a measure "inside the (matching) tier window" (say **prompt-review window**; the whole tier window is the matter's outer limit, not when review begins)."""
     findings: list[Finding] = []
@@ -2610,6 +2644,7 @@ def report_markdown(run_date: str, scope: list[str], findings: list[Finding]) ->
         "- **`avoid-bullet`:** reject **bullet** / **bullets** / **sub-bullet** → name the thing itself: the rule, condition, provision, or list (BULLET-WORD-01 in `doc_architecture.md`). *Enforced on the numbered `core_*` and `subcore_*` files and the `corpus_*` implementation files only.*",
         "- **`avoid-vehicle`:** reject figurative **vehicle** / **vehicles** (including **institutional vehicle**) → say **entity** for a successor, controlled, or nominee- or shell-held entity, or say that a sentient *used an institution to carry out a violation*; the corpus never defined the word. **Allowed:** the literal sense (*hazardous materials and vehicles*, *motor vehicle*). *Enforced on the same files as `avoid-instrument`.*",
         "- **`avoid-exculpatory-family`:** reject **exculpatory** / **inculpatory** → say what the material shows: that a sentient is not at fault, is less at fault, or is at fault. *Enforced on the same files as `avoid-cure-family`; write the words in backticks when a record must quote them.*",
+        "- **`avoid-salience-family`:** reject **salience** / **salient** (including **high-salience**) → say **important**, **serious**, **high risk**, or **needs special care**; say **attention** for what a system makes sentients notice. *Enforced on every scanned file except `doc_architecture.md`, and on the kits, guides, evaluation, and project files that `avoid-instrument` covers.*",
         "- **`review-in-tier-window`:** reject review of a measure, order, hold, stay, or interim decision \"inside the (matching) tier window\" → say **prompt-review window** (the tier window is the matter's outer limit, not when review of a measure in force begins). *Enforced on the same files as `avoid-cure-family`, except the dated move log in `doc_architecture.md`.*",
         "- **`avoid-minima`:** reject **minima** → prefer **requirements**, **floors**, **conditions**, or another context-specific term.",
         "- **`avoid-court-family`:** reject **court** / **courts** in institutional senses → prefer **forum** / **forums**, **forum family**, or **adjudicative body**.",
@@ -2729,6 +2764,8 @@ def main() -> int:
         findings.extend(scan_avoid_cure_family(rel_path, text))
         findings.extend(scan_avoid_exculpatory_family(rel_path, text))
         if rel_path != "doc_architecture.md":  # its dated move log keeps the wording each move used
+            findings.extend(scan_avoid_salience_family(rel_path, text))
+        if rel_path != "doc_architecture.md":  # its dated move log keeps the wording each move used
             findings.extend(scan_review_in_tier_window(rel_path, text))
         if rel_path != "doc_architecture.md":  # its dated move log keeps the wording each move used
             findings.extend(scan_avoid_window_clock_names(rel_path, text))
@@ -2768,6 +2805,7 @@ def main() -> int:
                 if _in_verifier_scope(rel_path):
                     findings.extend(scan_avoid_verifier(rel_path, load_text(extra)))
                 findings.extend(scan_avoid_vehicle(rel_path, load_text(extra)))
+                findings.extend(scan_avoid_salience_family(rel_path, load_text(extra)))
 
     report = report_markdown(args.date, scope, findings)
     if args.write_evidence:

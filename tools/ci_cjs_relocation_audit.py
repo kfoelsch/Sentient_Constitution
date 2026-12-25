@@ -69,7 +69,7 @@ DESTINATION_RULES: tuple[tuple[str, tuple[str, ...], tuple[str, ...]], ...] = (
             "accessible",
             "comprehension",
             "stakeholder",
-            "salience",
+            "attention",
         ),
         ("participation/disclosure", "comprehension/accessibility"),
     ),
