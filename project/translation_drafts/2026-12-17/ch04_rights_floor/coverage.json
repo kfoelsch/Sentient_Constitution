@@ -11770,32 +11770,108 @@
       "source_anchor": "#article-xiii-a-locks-and-holds-on-institutional-authority",
       "source_file_sha256": "512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7",
       "source_section_sha256": "873e7a6b7b7c364683f8e3ce4eb64ea201887940c256bc839e3e407656b262c8",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-a-locks-and-holds-on-institutional-authority/ar.md",
+          "draft_sha256": "3fe1f69611a79eb13d658456fef0aa5e1e02dccea9bdfde85461a3674ff591a4"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-a-locks-and-holds-on-institutional-authority/bn.md",
+          "draft_sha256": "914f41dcd33d43da944bae1bb53d85b00b84096b29dd72d87b533f72b4b059c4"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-a-locks-and-holds-on-institutional-authority/es.md",
+          "draft_sha256": "9aa89e366268246a3eb33de1a31ea513db3e44745d6caacecb8fe766aca3c60d"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-a-locks-and-holds-on-institutional-authority/fa.md",
+          "draft_sha256": "7e62eedf8b93426acadd6c18b0657498891a693180d7450db277b560de3a1e4d"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-a-locks-and-holds-on-institutional-authority/fr.md",
+          "draft_sha256": "c0f35b5e6b8d73846cc127492047d5c81b7210f9c0627956bd4fba54bc127dc0"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-a-locks-and-holds-on-institutional-authority/hi.md",
+          "draft_sha256": "cccab0b7992f1b0971763253b15ebdf1067cc1571821df1d4a5e7fadb81110ae"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-a-locks-and-holds-on-institutional-authority/id.md",
+          "draft_sha256": "214681750d8ffdc29d542ee87f20a14873396c6d4f2b32de114d3f522a1d3b24"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-a-locks-and-holds-on-institutional-authority/ja.md",
+          "draft_sha256": "e862e30eb3698304f8143fa9cc66bf05da801a8f8611ec72d580f900a3491389"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-a-locks-and-holds-on-institutional-authority/ko.md",
+          "draft_sha256": "223c9b68471c3eda82e387499f91064444d7cbb811b445ff296bb00505b13f13"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-a-locks-and-holds-on-institutional-authority/mr.md",
+          "draft_sha256": "93c52f9b38333f162c411c85e9e3628138ee0b2cacb29b3cbb6531ff068cd297"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-a-locks-and-holds-on-institutional-authority/pt.md",
+          "draft_sha256": "f74633e8c8523160868a1e77e765d88871ecf796b7b373640bd179464060b27b"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-a-locks-and-holds-on-institutional-authority/ru.md",
+          "draft_sha256": "977f9e1df151c24f4854519f30f52d604e31251a759131799b0206d7cf6856d1"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-a-locks-and-holds-on-institutional-authority/ta.md",
+          "draft_sha256": "c75f738c7527b652297b30854440cc2b6bff32a249256249581fc6011c3b4a91"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-a-locks-and-holds-on-institutional-authority/te.md",
+          "draft_sha256": "075d76e8b1be4fc922b1f8666a6910e48c72a2b300703e3f625bd962e3c41d9c"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-a-locks-and-holds-on-institutional-authority/th.md",
+          "draft_sha256": "096b7b0d0477e5bbee716e924a6a03e5b601d7908c2aa25bbed26cee7fbe770d"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-a-locks-and-holds-on-institutional-authority/tr.md",
+          "draft_sha256": "c6ac5e6c1a90291d8aef9cecb1a05736bf65e7df51cdf239d4a220dfefa99547"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-a-locks-and-holds-on-institutional-authority/ur.md",
+          "draft_sha256": "85caa9615a1a41e68d73f85df967172846e8ce00e927e493d91c628c24c914cb"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-a-locks-and-holds-on-institutional-authority/vi.md",
+          "draft_sha256": "4b9d9e0a339e22fefb4cb2cefd02b61588c91e808e0491d44e290fc57fa8302e"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-a-locks-and-holds-on-institutional-authority/zh.md",
+          "draft_sha256": "a88177c590e82e9e8d40e188c0aa5111e237a1891ea6d9ff054d7903c4357b2c"
+        }
+      }
     },
     "article-xiii-b-institutional-formation-and-business-creation": {
       "source_file": "core_04.020_rights_part_c.md",
@@ -13286,32 +13362,108 @@
       "source_anchor": "#article-xvi-d-authentic-voices-and-system-mediated-influence",
       "source_file_sha256": "512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7",
       "source_section_sha256": "edd24f8a4fd9b6003426d05cdb65ec8492df30a734be47f1d069c080e7990b6f",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-d-authentic-voices-and-system-mediated-influence/ar.md",
+          "draft_sha256": "226efcb0c7154b80e874fb523185aa6d72ce65c8fcebd12ea3f082ecf4061c6f"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-d-authentic-voices-and-system-mediated-influence/bn.md",
+          "draft_sha256": "3237ac42157d7c9e7e1288874e67159db2383678da147601f5c7b206f46fda96"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-d-authentic-voices-and-system-mediated-influence/es.md",
+          "draft_sha256": "93135423fcf2b5022f137a02b89464dd75c74385d674e19668787911660f0fcc"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-d-authentic-voices-and-system-mediated-influence/fa.md",
+          "draft_sha256": "b23e717b41be5cc82a62190dd57d024d4775bf111acffbe149f6299496b2e655"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-d-authentic-voices-and-system-mediated-influence/fr.md",
+          "draft_sha256": "07fc755ef468adff2c41090bd14a1094ccf2282ac49ef1c8e5a57fe25e82bde5"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-d-authentic-voices-and-system-mediated-influence/hi.md",
+          "draft_sha256": "5c58daa2d4a5a47a2460a97d11bff1fc368baf74d8b0449d13d5a62563517475"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-d-authentic-voices-and-system-mediated-influence/id.md",
+          "draft_sha256": "4021d354858f8128cb43c6d4fec59a64cc74aa28f50fafd7790888089b1aded3"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-d-authentic-voices-and-system-mediated-influence/ja.md",
+          "draft_sha256": "9ed4636a9913b4c2e4b06910915efd11ebb58f7525f3ed6d18a551abf96147a1"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-d-authentic-voices-and-system-mediated-influence/ko.md",
+          "draft_sha256": "b5f30f5fac3215c8e83263d5fc6353f13b477166992dec042806819fed2a4d3a"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-d-authentic-voices-and-system-mediated-influence/mr.md",
+          "draft_sha256": "33679646a309dc0a56df7193cc959fd729d236c33373ecd7b285a90806896f2b"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-d-authentic-voices-and-system-mediated-influence/pt.md",
+          "draft_sha256": "dbb7f0c6256383f84097041a4e182e98a82eb0e3323345a8b0da4de92443e0a7"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-d-authentic-voices-and-system-mediated-influence/ru.md",
+          "draft_sha256": "08ed1804768dd4d4ef9f3e9a693a716f84852046afd15509ef7753060e7d15ab"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-d-authentic-voices-and-system-mediated-influence/ta.md",
+          "draft_sha256": "89816567de59c6cafb39ad0caf1ed038c7f12a9d64f363e68363ddfd56b65369"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-d-authentic-voices-and-system-mediated-influence/te.md",
+          "draft_sha256": "049204a625c1c921498d6709bdb4f1e1e0d1e75d4424cce57a9300949a4de052"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-d-authentic-voices-and-system-mediated-influence/th.md",
+          "draft_sha256": "a0bd9c70c31a2a13895fa76dc48da9d8b9b8718465abd3e7128c1ab7294903c4"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-d-authentic-voices-and-system-mediated-influence/tr.md",
+          "draft_sha256": "54c71bb579cf627e0097c0497d50775414fda930ccf4b72371e74657f550fa86"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-d-authentic-voices-and-system-mediated-influence/ur.md",
+          "draft_sha256": "2e8f73577c136fab0616d86d498a5692f6b05f7aa2e5bb488c79d2d4818fab28"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-d-authentic-voices-and-system-mediated-influence/vi.md",
+          "draft_sha256": "e5df42fa5c5952a4d1aacf3be2076f45641707950d496799e18b38bdc854476e"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-d-authentic-voices-and-system-mediated-influence/zh.md",
+          "draft_sha256": "9c6765900349c0decbb30c1e2d294fb9ed5872c51f55295c72ef404b242dac99"
+        }
+      }
     },
     "article-xvii-right-to-reliable-and-trustworthy-systems": {
       "source_file": "core_04.030_rights_part_d.md",
@@ -13776,67 +13928,219 @@
       "source_file": "core_04.030_rights_part_d.md",
       "source_title": "Article XVIII-B: Distributed Oversight and Anti-Monopoly Review",
       "source_anchor": "#article-xviii-b-distributed-oversight-and-anti-monopoly-review",
-      "source_file_sha256": "a21ef7070b1a46eb48e5e93895cafbffe813b077914593b6b1a5cb8d10877cb5",
+      "source_file_sha256": "0d34e32fcc8524dad424611771ebf93da4791e53c68b6d9eee7882a72db2bb6b",
       "source_section_sha256": "7bbba31eec54b012045cd8ddef681c6ef772db8a95e13cf2acee3691d5f28082",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-b-distributed-oversight-and-anti-monopoly-review/ar.md",
+          "draft_sha256": "a0bbf9a98f2bd3960206a487074959d2824c7abeef299f39a0ae4997018c50ec"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-b-distributed-oversight-and-anti-monopoly-review/bn.md",
+          "draft_sha256": "b07fe1650347753f0b0977a1d1b658946f6f337d4d053761d9d02d92c0743217"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-b-distributed-oversight-and-anti-monopoly-review/es.md",
+          "draft_sha256": "4c6cf446592f3aba51f6c4241da44bda140a82d898fcde7d831b50fc3e96c83d"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-b-distributed-oversight-and-anti-monopoly-review/fa.md",
+          "draft_sha256": "94a088773ff9a14ce07ebaa88c4c84eb2694472ed364f40738541dc151fd82d0"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-b-distributed-oversight-and-anti-monopoly-review/fr.md",
+          "draft_sha256": "5dbcb34f806d86ce961bb63890b7194af7c2fa28063edf958d4744b0b12ff2fa"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-b-distributed-oversight-and-anti-monopoly-review/hi.md",
+          "draft_sha256": "258f97353437cd162e646660b235c2404ededd80ad2992cd0b8c44bdf4658f16"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-b-distributed-oversight-and-anti-monopoly-review/id.md",
+          "draft_sha256": "d6dbaf9511c91f9d60a2d3eba07d98623bbb9866f7e76f4acdb78d62c37bcad7"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-b-distributed-oversight-and-anti-monopoly-review/ja.md",
+          "draft_sha256": "9315b9377e9e8372764cbd13427ccaff3c17976a5c412c170432f6ee90195580"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-b-distributed-oversight-and-anti-monopoly-review/ko.md",
+          "draft_sha256": "503c96c42786ecc3208a5df94b1064d8777583121a91e7a4b1c12426e46a411c"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-b-distributed-oversight-and-anti-monopoly-review/mr.md",
+          "draft_sha256": "070c4a57daaa7799d6f2cdde6b6961df94644994bc5e86d0b2cfee53de412159"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-b-distributed-oversight-and-anti-monopoly-review/pt.md",
+          "draft_sha256": "2b9f5d4e6a73e7a7ee140d8c8df37f419c7362297212c442cb9cfa7a89008d7c"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-b-distributed-oversight-and-anti-monopoly-review/ru.md",
+          "draft_sha256": "092c13751035ba375440c9edc83c6430629a6d2ffb5a44dc048ac695548e46df"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-b-distributed-oversight-and-anti-monopoly-review/ta.md",
+          "draft_sha256": "f21d4b226e4a86d0e459ec3257d967cff15a436e7310d50c9ad0ee2b8a6fc950"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-b-distributed-oversight-and-anti-monopoly-review/te.md",
+          "draft_sha256": "442c527f155a4634a8112f7f117796f4d092d9260cdd5a7f9f0b5e8e5731d50f"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-b-distributed-oversight-and-anti-monopoly-review/th.md",
+          "draft_sha256": "9ad59569006e35ffcd721e89a8d31eb8871ec38769e616c4ca890f59938c69dd"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-b-distributed-oversight-and-anti-monopoly-review/tr.md",
+          "draft_sha256": "475828ece8031406801a22e5c95f456b097869f821719c1e722cfd21f94cc90f"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-b-distributed-oversight-and-anti-monopoly-review/ur.md",
+          "draft_sha256": "9f70e8f8280a9f8f57ccfe6890255a0ab4c8f0d0c497d2012afb1ca9bcc1ea71"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-b-distributed-oversight-and-anti-monopoly-review/vi.md",
+          "draft_sha256": "795caaa6a57f5c3247357c6029ae502a6733f7eab18581bb307f2a89b527efd4"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-b-distributed-oversight-and-anti-monopoly-review/zh.md",
+          "draft_sha256": "b5f39508338a0bc6b5a7e6cd6d126cb3cbbbcf03c7e9fe7cf770338c9ccca97d"
+        }
+      }
     },
     "article-xviii-c-verification-accessibility": {
       "source_file": "core_04.030_rights_part_d.md",
       "source_title": "Article XVIII-C: Verification Accessibility",
       "source_anchor": "#article-xviii-c-verification-accessibility",
-      "source_file_sha256": "a21ef7070b1a46eb48e5e93895cafbffe813b077914593b6b1a5cb8d10877cb5",
+      "source_file_sha256": "0d34e32fcc8524dad424611771ebf93da4791e53c68b6d9eee7882a72db2bb6b",
       "source_section_sha256": "c408570c71ae96ccfa6c309a00c5ebb2ec3be4bdac71a59ed9f7ecb5fabc8437",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-c-verification-accessibility/ar.md",
+          "draft_sha256": "737e8f618a515a3dd46af6a5fdfd622ad7a64a1ac143f3dc9bea3fd71b16b778"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-c-verification-accessibility/bn.md",
+          "draft_sha256": "2482888e64e01a01210cf74a3556906e81e9196c5382ca38a1592382a77b6c5d"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-c-verification-accessibility/es.md",
+          "draft_sha256": "c5f758d058f04e04e317c9c22d77a4f8e01a416a8cccbe2055ff84d15164e166"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-c-verification-accessibility/fa.md",
+          "draft_sha256": "0c9c72e94a3be1bc06335c2cf72d8b4187a864726089261b9e3e0cce54d97d09"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-c-verification-accessibility/fr.md",
+          "draft_sha256": "cfbcc3ef58ee4d30006c515131c210099318e5909fb7a061ccfb5ea3e815f86a"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-c-verification-accessibility/hi.md",
+          "draft_sha256": "89afaa8c0360dddac847a574bdc1d43275de77f3e70e68fc2e28569eff7fc2ec"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-c-verification-accessibility/id.md",
+          "draft_sha256": "d953a82a8dd30f69d027bd2bc1e437a74c9374762162252bccf2412057229ac1"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-c-verification-accessibility/ja.md",
+          "draft_sha256": "63efa200740d8ce6511e48c28579446d27a5121fde5603ced6107a5af29137a2"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-c-verification-accessibility/ko.md",
+          "draft_sha256": "1b64d855c42718c5221f5ad34a672a376329289afb1eb760fca1006e9808fc24"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-c-verification-accessibility/mr.md",
+          "draft_sha256": "5deae30207f3673be4ac27687e265cba10cbc6a8be9af7ac6741b608b4715323"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-c-verification-accessibility/pt.md",
+          "draft_sha256": "9f238ac0d7131132a60650163ce98e258032b83b22ea7ed05e6d7e17b8c1c6b5"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-c-verification-accessibility/ru.md",
+          "draft_sha256": "1def978533255f034b89f50a430e7e27262ede1ad6b44bd8e686d1fd59fef30f"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-c-verification-accessibility/ta.md",
+          "draft_sha256": "434270a158ab58896c43d2374f092d9f0528f7f3c16df69f56ca47f1acd9e559"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-c-verification-accessibility/te.md",
+          "draft_sha256": "c73937f5a18f95008205e766f8abfa48bd52a9073f6eab196b3eb4fd7d2d894e"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-c-verification-accessibility/th.md",
+          "draft_sha256": "8d8b506db611584b4cf9fc43552b7476fdc3c238214f8234d8366d63aac6a1f3"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-c-verification-accessibility/tr.md",
+          "draft_sha256": "a905ee11363ecf6093f58474261127a12c03c0bd38543da03b2f127777a54605"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-c-verification-accessibility/ur.md",
+          "draft_sha256": "1d41248d395ea4d3aeedc8ef4ef52a3abd34dce5d8b29c47daaef1c7ca8a7e03"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-c-verification-accessibility/vi.md",
+          "draft_sha256": "342de53d52f3b69f5b04263c8bf62e8725ac990256990817f7007f087ac7af2c"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xviii-c-verification-accessibility/zh.md",
+          "draft_sha256": "003a3ba57e596d27e9bcb7c13f4a051a6e8f5c80aa1b8b0a2b8b888f73cedb12"
+        }
+      }
     },
     "article-xix-system-lifecycle-environments-and-reversibility": {
       "source_file": "core_04.030_rights_part_d.md",
@@ -15439,32 +15743,108 @@
       "source_anchor": "#article-xxvii-e-safeguards-on-covert-measures",
       "source_file_sha256": "9903fc88da961ae819b4f796b650031de4a5e93c86a34eca3aef6463a8ac7b65",
       "source_section_sha256": "2f870c3914460c8ff1c561f606bafa03903dcb2154cd88e35e68fc86f8bdec18",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-e-safeguards-on-covert-measures/ar.md",
+          "draft_sha256": "64cf6c77fcfbfe2ba8c260698fca90783cfc55912e04b5f59c5bfed9d129096b"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-e-safeguards-on-covert-measures/bn.md",
+          "draft_sha256": "4a39cf9ed644dddeff1ae8560649428bb2e2e01c9a16b10fdc4334baad36641b"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-e-safeguards-on-covert-measures/es.md",
+          "draft_sha256": "84db10241a0732b5bcbf9c9ab8430875e2cba7ba42856be3b2ac448f87907498"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-e-safeguards-on-covert-measures/fa.md",
+          "draft_sha256": "6ba2e14fe8f212b9209c14247797cc72957a33b81057774736b51e753cca9916"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-e-safeguards-on-covert-measures/fr.md",
+          "draft_sha256": "01933a9950c3c947d441d9ce6317aa9d5e488815a304ad0531e5886d25ec17cf"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-e-safeguards-on-covert-measures/hi.md",
+          "draft_sha256": "ac36b308a2227ef37714f15bda3c0cf2985f196273a54e168023da46ba9745c2"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-e-safeguards-on-covert-measures/id.md",
+          "draft_sha256": "23c596a392a09459656898e30b2a7c2af85db446bc1593764c795f2e4c00ef7b"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-e-safeguards-on-covert-measures/ja.md",
+          "draft_sha256": "d716201a7db64187581eea97875cf750c7ce74b79d78db5cfc0d1d6c8b2bc4b6"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-e-safeguards-on-covert-measures/ko.md",
+          "draft_sha256": "92129618be7208629f67c698754ba59918a5442d2335383a055c48e1c483d1e0"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-e-safeguards-on-covert-measures/mr.md",
+          "draft_sha256": "6992cbc3b1b768fe5b2779e9b71e014e8c0797b518ccc881d3dd1b730b210596"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-e-safeguards-on-covert-measures/pt.md",
+          "draft_sha256": "37242ded10ea9724e74f41f132cac65a4d0a4632f23abb8dcdd0b9d13b05be07"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-e-safeguards-on-covert-measures/ru.md",
+          "draft_sha256": "54fee9687bbc0cc2c2ea768925e62938a61a09dbad9eed26b4a6aab40e7888f3"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-e-safeguards-on-covert-measures/ta.md",
+          "draft_sha256": "e0c94db2933d9d5b3800cac2537f0c8d9ce9d8d8118d928748ca84e78deb900c"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-e-safeguards-on-covert-measures/te.md",
+          "draft_sha256": "1461e1b3c7008e7d85d514200a3443a770c06f00f14648124b8ecea506a71556"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-e-safeguards-on-covert-measures/th.md",
+          "draft_sha256": "3331aedba29b07ad81cc2af3b873ee151a94b57d65e5f24e21e64f66a36c3086"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-e-safeguards-on-covert-measures/tr.md",
+          "draft_sha256": "e68b70618fed7b6e12d5dd20d9de189157b1f464dc475d80083bf828d983e486"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-e-safeguards-on-covert-measures/ur.md",
+          "draft_sha256": "89f453c8ecdb5485b1bd8b35c4a189af1af12715f7f212a4b673042a3d500781"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-e-safeguards-on-covert-measures/vi.md",
+          "draft_sha256": "1bc1d0b2fc86b3b10f7fb185c2de4d763c73bac6089ec70ecd901d1f607b7d21"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvii-e-safeguards-on-covert-measures/zh.md",
+          "draft_sha256": "50cf5065881dd816665d437863c7fd93be9cc168db26fa7feaf62e8d474da4a7"
+        }
+      }
     },
     "article-xxviii-standing-and-participation-status": {
       "source_file": "core_04.050_rights_part_f.md",
@@ -15472,32 +15852,108 @@
       "source_anchor": "#article-xxviii-standing-and-participation-status",
       "source_file_sha256": "8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5",
       "source_section_sha256": "f7e40a7efa6a7c5d849129fd7dd9d2cb868f90cfa8bf915da21bbeaa48895e23",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-standing-and-participation-status/ar.md",
+          "draft_sha256": "687aa52722a7085a29b8e6251b464f54ab84496cc0bfe6d0385d75ee8e815372"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-standing-and-participation-status/bn.md",
+          "draft_sha256": "cf0452e363eb716ca29a6b922bbbcfbcfdf257d38204029cee30a5106589f4c4"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-standing-and-participation-status/es.md",
+          "draft_sha256": "65d2a789bcd4da8e1e543fc842b6d496a7085ff1a81a4ec9d42ccf2bafb22881"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-standing-and-participation-status/fa.md",
+          "draft_sha256": "5d0cadf105c02ff9038852470a22e106a8d8f261f2f2a4c4cd530866bd7abe3f"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-standing-and-participation-status/fr.md",
+          "draft_sha256": "ba5a13dac6d7393be558eddaf89653e9016f37c1152e1a953375967490b16957"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-standing-and-participation-status/hi.md",
+          "draft_sha256": "e42bbdeef358093ffba7e1490cdec651abf4e4b291fc37a4c6f27c3258be8db9"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-standing-and-participation-status/id.md",
+          "draft_sha256": "34180f5511f8508c093ccb700c0adc977bd9333305a9298c77c9840156d4e6be"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-standing-and-participation-status/ja.md",
+          "draft_sha256": "08896902d0d034f5e77745d1deaa6533a93ce4db610d4ecf43bd97403a0f20ce"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-standing-and-participation-status/ko.md",
+          "draft_sha256": "71907c71a5cf9dd003565d791bcc3879d7984474dcd2ab9f58e498da81a0416c"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-standing-and-participation-status/mr.md",
+          "draft_sha256": "43d6ca61daab0975594a6fcea00dce4c789c5258d591d116396f6109094eb1a2"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-standing-and-participation-status/pt.md",
+          "draft_sha256": "b99535e42cabed0d2702cfb654465832af7e91f397cab33bed96b2580d0a3143"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-standing-and-participation-status/ru.md",
+          "draft_sha256": "73193c69e0771dfb56d604987100e10363a748244263c6a853510a42d0fa11d8"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-standing-and-participation-status/ta.md",
+          "draft_sha256": "1d0798cff070ff51773cf68236b70ed29dde3c162b9e973c7df9a0f36c46dcad"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-standing-and-participation-status/te.md",
+          "draft_sha256": "796bf6921fc21e2399a97ccb07176b495b0c94b6d6b53d50582481d9ae09b6f1"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-standing-and-participation-status/th.md",
+          "draft_sha256": "bd7c890b7028e38e80eda37bd5be1d84c648ece3240e502b734bdcade3d4e304"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-standing-and-participation-status/tr.md",
+          "draft_sha256": "11fe1b484e81ff7f094ba75462cc6f1c5aba8d8174be60984ccd52f065ce7df4"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-standing-and-participation-status/ur.md",
+          "draft_sha256": "50e630a5c391bf58b55135a42377f8310970d7a8d271c9295a9f45653c4a1c7b"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-standing-and-participation-status/vi.md",
+          "draft_sha256": "9e1eeae6f3c162a15d511b89ad6a0a0ccf077b2afc585dec3787292aaaf31bca"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-standing-and-participation-status/zh.md",
+          "draft_sha256": "f89195d87f37db729d878f8c1acf7549be5079da0888f5c2f1e92596ddc09cf5"
+        }
+      }
     },
     "article-xxviii-a-standing-distinction": {
       "source_file": "core_04.050_rights_part_f.md",

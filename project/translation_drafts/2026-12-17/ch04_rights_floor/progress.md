@@ -157,6 +157,12 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XVI: Influence and Anti-Corruption Safeguards](core_04.020_rights_part_c.md#article-xvi-influence-and-anti-corruption-safeguards) | 19/19 | drafted_unreviewed |
 | [Article VIII-C: Creating New Sentients](core_04.010_rights_part_b.md#article-viii-c-creating-new-sentients) | 19/19 | drafted_unreviewed |
 | [Article XXIX-E: Suspension](core_04.050_rights_part_f.md#article-xxix-e-suspension) | 19/19 | drafted_unreviewed |
+| [Article XXVIII: Standing and Participation Status](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) | 19/19 | drafted_unreviewed |
+| [Article XVIII-B: Distributed Oversight and Anti-Monopoly Review](core_04.030_rights_part_d.md#article-xviii-b-distributed-oversight-and-anti-monopoly-review) | 19/19 | drafted_unreviewed |
+| [Article XVIII-C: Verification Accessibility](core_04.030_rights_part_d.md#article-xviii-c-verification-accessibility) | 19/19 | drafted_unreviewed |
+| [Article XVI-D: Authentic Voices and System-Mediated Influence](core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) | 19/19 | drafted_unreviewed |
+| [Article XIII-A: Locks and Holds on Institutional Authority](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) | 19/19 | drafted_unreviewed |
+| [Article XXVII-E: Safeguards on Covert Measures](core_04.040_rights_part_e.md#article-xxvii-e-safeguards-on-covert-measures) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
@@ -166,16 +172,12 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XI-B: Ordinary Expression](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) | 0/19 | needs_comparison |
 | [Article XI-C: Hard Content](core_04.020_rights_part_c.md#article-xi-c-hard-content) | 0/19 | needs_comparison |
 | [Article XI-D: Right of Silence](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) | 0/19 | needs_comparison |
-| [Article XIII-A: Locks and Holds on Institutional Authority](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) | 0/19 | needs_comparison |
 | [Article XV-D: Oath of Office and Stewardship](core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) | 0/19 | needs_comparison |
 | [Article XVI-B: Conflicts of Interest, Gifts, and Benefits](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) | 0/19 | needs_comparison |
-| [Article XVI-D: Authentic Voices and System-Mediated Influence](core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) | 0/19 | needs_comparison |
 | [Article XVII: Right to Reliable and Trustworthy Systems](core_04.030_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems) | 0/19 | needs_comparison |
 | [Article XVII-D: Incentive-Alignment Constraint](core_04.030_rights_part_d.md#article-xvii-d-incentive-alignment-constraint) | 0/19 | needs_comparison |
 | [Article XVII-F: Resilience and Self-Healing Baseline](core_04.030_rights_part_d.md#article-xvii-f-resilience-and-self-healing-baseline) | 0/19 | needs_comparison |
 | [Article XVIII: Audit, Transparency, and Independent Verification](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) | 0/19 | needs_comparison |
-| [Article XVIII-B: Distributed Oversight and Anti-Monopoly Review](core_04.030_rights_part_d.md#article-xviii-b-distributed-oversight-and-anti-monopoly-review) | 0/19 | needs_comparison |
-| [Article XVIII-C: Verification Accessibility](core_04.030_rights_part_d.md#article-xviii-c-verification-accessibility) | 0/19 | needs_comparison |
 | [Article XIX: System Lifecycle, Environments, and Reversibility](core_04.030_rights_part_d.md#article-xix-system-lifecycle-environments-and-reversibility) | 0/19 | needs_comparison |
 | [Article XX: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship) | 0/19 | needs_comparison |
 | [Article XXIII: Innovation, Experimentation, and Creative Freedom](core_04.030_rights_part_d.md#article-xxiii-innovation-experimentation-and-creative-freedom) | 0/19 | needs_comparison |
@@ -188,8 +190,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XXVII-B: Counter-Espionage Scope and Pre-Crisis Protocols](core_04.040_rights_part_e.md#article-xxvii-b-counter-espionage-scope-and-pre-crisis-protocols) | 0/19 | needs_comparison |
 | [Article XXVII-C: Counter-Espionage Investigation Thresholds, Risk Profiles, and Vetting](core_04.040_rights_part_e.md#article-xxvii-c-counter-espionage-investigation-thresholds-risk-profiles-and-vetting) | 0/19 | needs_comparison |
 | [Article XXVII-D: Counter-Espionage Suspects, Operations, and Investigation Review](core_04.040_rights_part_e.md#article-xxvii-d-counter-espionage-suspects-operations-and-investigation-review) | 0/19 | needs_comparison |
-| [Article XXVII-E: Safeguards on Covert Measures](core_04.040_rights_part_e.md#article-xxvii-e-safeguards-on-covert-measures) | 0/19 | needs_comparison |
-| [Article XXVIII: Standing and Participation Status](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) | 0/19 | needs_comparison |
 
 Changed source sections are marked `refresh_needed`; their previous drafts are retained as historical material and do not count as current-revision coverage.
 
