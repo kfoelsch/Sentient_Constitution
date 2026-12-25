@@ -453,7 +453,7 @@ Class L systems typically provide modest local goods, building work, services, c
 **Not Class L when:**
 
 - it materially shapes coordination beyond a bounded replaceable context, its material effects reach many communities, or larger populations, organizations, or systems depend on it in a way that is broad, durable, and hard to replace → **C** or higher
-- it affects, gates, or integrates with critical infrastructure, essential services, or foundational systems → **C** or higher
+- it gates access to critical infrastructure, essential services, or foundational systems, or its failure or misuse could materially disrupt them → **C** or higher. Connecting to them or using them is not enough by itself
 - it materially influences large-scale public coordination, governance processes, or access to essential resources → **C** or higher
 - the risk result is below Class L and effects either stay inside a private unit or reach others only as ordinary community activity below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) → **P**
 
