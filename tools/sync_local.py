@@ -41,7 +41,8 @@ Every run, dry runs excepted, writes ``_sync/last_sync.json`` (git-ignored): whe
 (``agent`` for the launchd background sync, ``manual`` otherwise), how it got origin's refs (``network``,
 ``bundle``, or ``none``), the commit the checkout sits on, and what it said. A session shell on the
 custodian's computer cannot read the agent's log under ``~/Library/Logs``, but it can read this file, so
-it can tell whether the background sync is alive before relying on it (GIT-LOCAL-SYNC-01 point 13).
+it can tell whether the background sync is alive. A session still syncs right after every push
+(GIT-LOCAL-SYNC-01 point 13).
 
 It never deletes a branch that holds a commit missing from ``origin/main``, never switches with
 uncommitted changes to tracked files, and never touches untracked files. "In ``origin/main``" is

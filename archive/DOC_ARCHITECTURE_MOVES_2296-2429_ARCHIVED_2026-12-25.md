@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2428
+# Archived doc_architecture move history: moves 2296–2429
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -315,3 +315,5 @@ The same move refreshed the Chapter Seven §2 grounding labels and the §3.3, §
 **Two thousand four hundred and twenty-seventh move (Draft Chapter Nine Subcore 9-B, custodian, asked in session, 2026-12-25, translation drafts only).** Added the [Subcore 9-B sections](../project/translation_drafts/2026-12-25/ch09b_institutional_evaluation/README.md) in all 19 locales. The tracker records source and draft hashes and coverage. Refined the Chapter Nine historical source pins using the matching working-tree revision. Published translations and rules remain unchanged. Committed.
 
 **Two thousand four hundred and twenty-eighth move (Draft Chapter Nine Subcore 9-C, custodian, asked in session, 2026-12-25, translation drafts only).** Added the [Subcore 9-C sections](../project/translation_drafts/2026-12-25/ch09c_seats_sequence_readiness/README.md) in all 19 locales. The tracker records source and draft hashes and coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand four hundred and twenty-ninth move (Vaccination requirements in health emergencies and free countermeasures, custodian, asked in session, 2026-12-25, changes meaning).** The custodian approved two changes that follow move 2422. (1) [Chapter Eighteen §8](../core_18.000_assemblies.md#8-emergencies), *Preventive measures at once*, said that testing, vaccines, and treatment after exposure are "never compelled", which could block a vaccination requirement in the middle of an outbreak. It now allows a requirement that meets every condition of [Article VII-A](../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Public-health requirements*). Those conditions are unchanged. (2) The first guarantee in [Subcore 7-Y §1](../subcore_07.250_public_health_office.md#1-purpose-role-and-scope) covered only countermeasures the office buys and read as if they were always rationed. It now covers everything the office distributes, however obtained, and applies the allocation rule only when supply is short, matching [§6.2](../subcore_07.250_public_health_office.md#62-allocation-and-distribution).
