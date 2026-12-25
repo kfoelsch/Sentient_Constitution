@@ -381,7 +381,7 @@ Continuous monitoring has these limits:
 
 Two other texts complete this duty:
 
-- **Depth:** [Subcore 8-A §8.2 Reclassification Requirement](subcore_08.010_system_classification.md#82-reclassification-requirement) sets which system classes must certify, and [Subcore 8-B System Alignment Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) says how.
+- **Depth:** [Subcore 8-A §8.2 Evaluation Depth for Each System Class](subcore_08.010_system_classification.md#82-evaluation-depth-for-each-system-class) sets which system classes must certify, and [Subcore 8-B System Alignment Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) says how.
 - **Timing:** [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Review cadence*) owns the intervals and the audit halfway through each one.
 
 <a id="8-security"></a>

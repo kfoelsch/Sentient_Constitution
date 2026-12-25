@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-25T04:23:38+00:00",
+  "generated_at": "2026-12-25T04:33:23+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1906,9 +1906,9 @@
       ]
     },
     "subcore_08.010_system_classification.md": {
-      "total_lines": 859,
+      "total_lines": 865,
       "sections": [
-        {"header":"SUBCORE 8-A: SYSTEM CLASSIFICATION","level":1,"line_start":2,"line_end":859,"anchor":"#subcore-8-a-system-classification"},
+        {"header":"SUBCORE 8-A: SYSTEM CLASSIFICATION","level":1,"line_start":2,"line_end":865,"anchor":"#subcore-8-a-system-classification"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":25,"line_end":67,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Systems Are Classified","level":3,"line_start":68,"line_end":100,"anchor":"#2-why-systems-are-classified"},
         {"header":"3. How to Classify a System","level":3,"line_start":101,"line_end":200,"anchor":"#3-how-to-classify-a-system"},
@@ -1930,18 +1930,19 @@
         {"header":"5.6 Class P Ordinary Community Activity","level":4,"line_start":520,"line_end":531,"anchor":null},
         {"header":"6. Dependency Types (Dep-A–P)","level":3,"line_start":532,"line_end":562,"anchor":null},
         {"header":"7. Duties for Each System Class","level":3,"line_start":563,"line_end":585,"anchor":"#7-duties-for-each-system-class"},
-        {"header":"8. Reclassification","level":3,"line_start":586,"line_end":641,"anchor":"#8-reclassification"},
-        {"header":"8.1 Moving to a Higher System Class","level":4,"line_start":600,"line_end":609,"anchor":null},
-        {"header":"8.2 Reclassification Requirement","level":4,"line_start":610,"line_end":641,"anchor":null},
-        {"header":"9. Domain Taxonomy and Ordinary Examples","level":3,"line_start":642,"line_end":693,"anchor":"#9-domain-taxonomy-and-ordinary-examples"},
-        {"header":"9.1 Published Domain Map","level":4,"line_start":657,"line_end":680,"anchor":"#91-published-domain-map"},
-        {"header":"9.2 Ordinary Application Examples","level":4,"line_start":681,"line_end":693,"anchor":"#92-ordinary-application-examples"},
-        {"header":"10. Classification as Steward","level":3,"line_start":694,"line_end":746,"anchor":null},
-        {"header":"11. Stewardship Criticality Levels","level":3,"line_start":747,"line_end":774,"anchor":null},
-        {"header":"12. Domain-Crossing Procedures: Small Businesses, Insider Reporting, and Light Classification Challenges","level":3,"line_start":775,"line_end":859,"anchor":"#12-domain-crossing-procedures-small-businesses-insider-reporting-and-light-classification-challenges"},
-        {"header":"12.1 Small Businesses: Routine Decisions and Policy-Once Rule","level":4,"line_start":790,"line_end":807,"anchor":"#121-small-businesses-routine-decisions-and-policy-once-rule"},
-        {"header":"12.2 Insider Reporting of a Domain Crossing","level":4,"line_start":808,"line_end":826,"anchor":"#122-insider-reporting-of-a-domain-crossing"},
-        {"header":"12.3 Light Classification Challenge Procedure","level":4,"line_start":827,"line_end":859,"anchor":"#123-light-classification-challenge-procedure"}
+        {"header":"8. Reclassification","level":3,"line_start":586,"line_end":647,"anchor":"#8-reclassification"},
+        {"header":"8.1 Moving to a Higher System Class","level":4,"line_start":606,"line_end":615,"anchor":null},
+        {"header":"8.2 Evaluation Depth for Each System Class","level":4,"line_start":616,"line_end":627,"anchor":null},
+        {"header":"8.3 When to Reassess a System's Class","level":4,"line_start":628,"line_end":647,"anchor":null},
+        {"header":"9. Domain Taxonomy and Ordinary Examples","level":3,"line_start":648,"line_end":699,"anchor":"#9-domain-taxonomy-and-ordinary-examples"},
+        {"header":"9.1 Published Domain Map","level":4,"line_start":663,"line_end":686,"anchor":"#91-published-domain-map"},
+        {"header":"9.2 Ordinary Application Examples","level":4,"line_start":687,"line_end":699,"anchor":"#92-ordinary-application-examples"},
+        {"header":"10. Classification as Steward","level":3,"line_start":700,"line_end":752,"anchor":null},
+        {"header":"11. Stewardship Criticality Levels","level":3,"line_start":753,"line_end":780,"anchor":null},
+        {"header":"12. Domain-Crossing Procedures: Small Businesses, Insider Reporting, and Light Classification Challenges","level":3,"line_start":781,"line_end":865,"anchor":"#12-domain-crossing-procedures-small-businesses-insider-reporting-and-light-classification-challenges"},
+        {"header":"12.1 Small Businesses: Routine Decisions and Policy-Once Rule","level":4,"line_start":796,"line_end":813,"anchor":"#121-small-businesses-routine-decisions-and-policy-once-rule"},
+        {"header":"12.2 Insider Reporting of a Domain Crossing","level":4,"line_start":814,"line_end":832,"anchor":"#122-insider-reporting-of-a-domain-crossing"},
+        {"header":"12.3 Light Classification Challenge Procedure","level":4,"line_start":833,"line_end":865,"anchor":"#123-light-classification-challenge-procedure"}
       ]
     },
     "subcore_08.020_system_alignment_certification_evaluation.md": {

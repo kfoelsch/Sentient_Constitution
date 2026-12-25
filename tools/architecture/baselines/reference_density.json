@@ -1275,16 +1275,16 @@
       "snippet": "- continuity requirements linked to **Articles XXII** (*Info-Sphere Integrity*), **XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*), and"
     },
     {
+      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::27b327828858",
+      "snippet": "- **When:** No later than the audit midpoint of the class's certification interval, with early timing governed by the audit advance allowance ([Chapter Seventee"
+    },
+    {
       "key": "corpus_systems/cs_08.305_system_classification_machinery.md::312cac168599",
       "snippet": "- **CS-4.345** — owns regression scope, results, known failures, remediations, and accepted residual risk for each recertification cycle (**[CS-4.345 — System l"
     },
     {
       "key": "corpus_systems/cs_08.305_system_classification_machinery.md::43778c378f87",
       "snippet": "Joint reading with Subcore 4-A (*Data Types*), CS-20.305 (*Critical system stewardship*), CS-4.345 (*System lifecycle*), CJS clusters, and Chapter Three meaning"
-    },
-    {
-      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::460f04aae9e1",
-      "snippet": "How certification verifies that interval and reassessment under the [Subcore 8-A §8.2 Reclassification requirement](../subcore_08.010_system_classification.md#8"
     },
     {
       "key": "corpus_systems/cs_08.305_system_classification_machinery.md::4ec6f3e3cc24",
@@ -1303,6 +1303,10 @@
       "snippet": "- **Why:** so class findings that feed System Alignment Certification stay challengeable under **Article XVII-A** (*Reliability and Trustworthiness Baseline*) a"
     },
     {
+      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::9afde40c4c8c",
+      "snippet": "How certification verifies that interval and reassessment under [Subcore 8-A §8.3 When to Reassess a System's Class](../subcore_08.010_system_classification.md#"
+    },
+    {
       "key": "corpus_systems/cs_08.305_system_classification_machinery.md::a9d5cb93cbf6",
       "snippet": "Those roles surround the System Classification Record; they are **not** extra fields inside it, and they do **not** replace forum-supervised SAC or the SCR fiel"
     },
@@ -1313,10 +1317,6 @@
     {
       "key": "corpus_systems/cs_08.305_system_classification_machinery.md::b88a8b450069",
       "snippet": "**CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*) is how systems get a class from what they actually do and what ca"
-    },
-    {
-      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::ba468bb8c780",
-      "snippet": "- **When:** No later than the audit midpoint of the class's certification interval, with early timing governed by the audit advance allowance ([Chapter Seventee"
     },
     {
       "key": "corpus_systems/cs_08.305_system_classification_machinery.md::c5cfb194f053",
@@ -1679,6 +1679,10 @@
       "snippet": "- [Subcore 4-D — **Type I**](subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-personal-data) (Subcore 4-D) for identifiable experiential and "
     },
     {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::646aab3eeedb",
+      "snippet": "Growth in scale, reach, or adoption, and dependence that strengthens, widens, or becomes harder to replace, are reassessment triggers under **[Subcore 8-A §8.3 "
+    },
+    {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::66dfed1cd230",
       "snippet": "- that safety and health information can be used by sentients with different sensory, cognitive, and language needs, and reaches them when they are deciding, no"
     },
@@ -1709,10 +1713,6 @@
     {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::e34366dd0e58",
       "snippet": "- **Article X-A** (*Agency and Freedom from Manipulation*) — [Subcore 4-D — **Type N**](subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neur"
-    },
-    {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::ed4a93274ec3",
-      "snippet": "Growth in scale, reach, or adoption, and dependence that strengthens, widens, or becomes harder to replace, are reassessment triggers under **[Subcore 8-A §8.2]"
     },
     {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::efea9e5fde23",
@@ -1959,12 +1959,12 @@
       "snippet": "- **Separation:** where the lock separates a protected care relationship, **Article VIII-G** (*Non-Separation*) and [Chapter Twelve §4.1.5 Separation Limits](co"
     },
     {
-      "key": "subcore_12.030_consequence_orders_dissolution.md::80ea630f85c4",
-      "snippet": "Each rung carries a duration limit, a review cadence, restoration conditions, stated reasons, and a route to independent review ([Article XXIX-B](core_04.050_ri"
+      "key": "subcore_12.030_consequence_orders_dissolution.md::11b8379d6183",
+      "snippet": "**Reclassification:** A System brought down by a contraction order is reclassified under **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*"
     },
     {
-      "key": "subcore_12.030_consequence_orders_dissolution.md::838cf51f5d0b",
-      "snippet": "**Reclassification:** A System brought down by a contraction order is reclassified under **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*"
+      "key": "subcore_12.030_consequence_orders_dissolution.md::80ea630f85c4",
+      "snippet": "Each rung carries a duration limit, a review cadence, restoration conditions, stated reasons, and a route to independent review ([Article XXIX-B](core_04.050_ri"
     },
     {
       "key": "subcore_12.030_consequence_orders_dissolution.md::8a7c02a871e0",

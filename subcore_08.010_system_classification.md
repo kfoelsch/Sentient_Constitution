@@ -597,6 +597,12 @@ Every system class has the same kinds of duties, and the system class decides ho
 
 *In plain terms: a system class is only as good as the facts behind it. This section says what moves a system to a higher system class, when that must be looked at again, and how deep the look goes.*
 
+Classification reassessment under this section must be:
+
+- **verified** on each materially impactful [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) (SAC) or recertification cycle under **[Subcore 8-B §3](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation)** (*System Class Evaluation*) and recorded under **[Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents)**
+- **reopened** under **[Subcore 8-F §4.2 Reopening Triggers](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers)** where a material reassess trigger fires, or where a prior system class is retained after underlying conditions no longer support it
+- **carried through to [Institutional Alignment Certification](definitions/institutional_certification.md#defc-i21-institutional-alignment-certification) (IAC)** where an Institution operates the reclassified System and the higher system class raises the Institution's class or triggers system-linked reopening under [Subcore 9-E New Material Authority and Reopening the Institution's Systems](subcore_09.050_new_material_authority_system_reopening.md#subcore-9-e-new-material-authority-and-reopening-the-institutions-systems) and [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers)
+
 #### 8.1 Moving to a Higher System Class
 
 *In plain terms: a system is tested the same way every time. When its facts change, run the same tests again.*
@@ -607,7 +613,9 @@ A system moves up when it comes to meet the test of a higher system class. No se
 - **Then every other test:** [§5 The System Class Tests](#5-the-system-class-tests) also lists the signs that call for a new look at a system's class. A system may move up by more than one system class at once.
 - **Hostile use counts:** adversarial and strategic dynamics that materially increase risk, impact, or dependency are assessed under [§3.6 Adversarial and Strategic Dynamics](#36-adversarial-and-strategic-dynamics).
 
-#### 8.2 Reclassification Requirement
+#### 8.2 Evaluation Depth for Each System Class
+
+*In plain terms: the higher the system class, the deeper the evaluation.*
 
 Systems must undergo **continuous or regularly scheduled** evaluation sufficient to detect material changes within timeframes appropriate to system class and risk profile. In [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) (SAC), whole-system evaluation under **[Subcore 8-B §§4–6](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation)** (*Whole-System Certification Evaluation*, *Evaluations Where Implicated*, and *Rights-Floor and Domain Evaluations*) is:
 
@@ -616,6 +624,10 @@ Systems must undergo **continuous or regularly scheduled** evaluation sufficient
 - **encouraged** for **Class P** while validly **Class P**
 
 For a system claimed to remain **Class P**, that evaluation becomes mandatory upon reclassification to **Class L** or higher, or where the operator voluntarily asserts constitutional compliance for the system.
+
+#### 8.3 When to Reassess a System's Class
+
+*In plain terms: when something important about a system changes, look at its system class again. Do not wait for the next certification.*
 
 **System classification** must be **reassessed** whenever material changes alter risk, impact, or dependency. Reclassification must reflect the **highest applicable** classification under updated conditions, including the following:
 
@@ -629,12 +641,6 @@ For a system claimed to remain **Class P**, that evaluation becomes mandatory up
   - **Reassess** where **scale, reach, or adoption** materially increases
   - **Reassess** where **dependency** strengthens, expands, or becomes less substitutable
   - **Reassess** where **new couplings, interactions, or aggregation** introduce emergent or cross-domain effects
-
-Classification reassessment under this subsection must be:
-
-- **verified** on each materially impactful [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) (SAC) or recertification cycle under **[Subcore 8-B §3](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation)** (*System Class Evaluation*) and recorded under **[Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents)**
-- **reopened** under **[Subcore 8-F §4.2 Reopening Triggers](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers)** where a material reassess trigger fires, or where a prior system class is retained after underlying conditions no longer support it
-- **carried through to [Institutional Alignment Certification](definitions/institutional_certification.md#defc-i21-institutional-alignment-certification) (IAC)** where an Institution operates the reclassified System and the higher system class raises the Institution's class or triggers system-linked reopening under [Subcore 9-E New Material Authority and Reopening the Institution's Systems](subcore_09.050_new_material_authority_system_reopening.md#subcore-9-e-new-material-authority-and-reopening-the-institutions-systems) and [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers)
 
 Governance timing for acting on these triggers — including reclassification inside the intake target of the matching tier, pre-deployment reassessment where feasible, the classification check at each certification interval, and failure-to-reclassify non-compliance — is in [CS-8.305 §7.5 Update the System Classification Record](corpus_systems/cs_08.305_system_classification_machinery.md#75-reclassification-and-continuous-update).
 
