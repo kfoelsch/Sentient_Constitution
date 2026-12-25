@@ -555,7 +555,10 @@ The teaching helps and never harms, judges, or silences anyone:
   - **Weighing it first:** each sentient learns to ask who will hear, what they could do with it, what happens after the session, and who would help if it goes badly. Sharing a little, sharing later, sharing with someone else, or not sharing are all sound choices;
   - **Families and others with power over each other:** before inviting open sharing, the leader asks each sentient alone whether honesty could be punished afterward, at home or elsewhere. Where it could, or where the leader cannot tell, they do not invite it in front of the others, offer separate help, and never reveal why; and
   - **Afterward:** the leader checks privately with those who shared. Where someone was punished for it, the leader stops the joint sharing and helps them reach safety and support;
-- **Never a weapon:** no one may use it to dismiss a disagreement, belief, or complaint as denial or illness; and
+- **Never a weapon:** words learned here, such as "denial", "trauma", or "triggered", may not be used to silence someone or avoid answering them:
+  - **What this rules out:** a manager may not answer a complaint about unsafe work by saying the worker is "just anxious". A partner, a teacher, or an official may not wave away a disagreement or a belief by calling it denial or illness;
+  - **What is owed instead:** a complaint is answered on its facts, and a disagreement on its reasons. This holds even when the sentient who raised it does have a mental health condition; and
+  - **What is still welcome:** anyone may say, with care, that they are worried about someone, and offer help; and
 - **Taught with care:** those who teach it are trained to do so without causing new distress, fit it to the age of the learner, give notice before hard subjects such as assault, and know where to send a learner who needs help.
 
 <a id="10-public-guidance"></a>
