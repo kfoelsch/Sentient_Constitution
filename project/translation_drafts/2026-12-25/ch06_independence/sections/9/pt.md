@@ -37,7 +37,9 @@ O Registro do Ato deve identificar, no mínimo:
 - toda delegação, recusa, substituição, combinação permitida ou desvio emergencial; e
 - as evidências materiais e os vínculos entre registros, transferências, recusas, condições, objeções não resolvidas, prazos, versões substituídas e correções necessários para reconstruir o ato.
 
-Registros específicos de processos podem acrescentar campos mais rigorosos ou específicos de um domínio. Não podem omitir, contradizer ou tornar impossível reconstruir este mínimo. Controles lícitos de privacidade, confidencialidade e segurança regem o acesso ou a divulgação de material protegido; não permitem apagar o histórico oficial nem torná-lo inutilizável para verificação, contestação, correção ou reparação autorizadas.
+Um processo pode exigir mais do que este mínimo, como campos adicionais ou mais rigorosos para seu tipo de trabalho. Não pode omitir nem contradizer nenhum item acima, nem manter o registro em uma forma que deixe de permitir a reconstrução do ato.
+
+As regras legítimas de privacidade, confidencialidade e segurança determinam quem pode ver o material protegido e como ele é compartilhado. Elas nunca justificam apagar o registro oficial nem torná-lo inutilizável quando uma pessoa revisora autorizada precisa dele para verificar o ato, contestá-lo, corrigi-lo ou buscar reparação.
 
 Os logs mostram quem fez o quê, mas, por si sós, não provam que a ação foi válida. Um log, assinatura, rastreamento de modelo, lista de verificação ou atestação criada pelo ser senciente ou sistema que executa a ação tem função limitada:
 

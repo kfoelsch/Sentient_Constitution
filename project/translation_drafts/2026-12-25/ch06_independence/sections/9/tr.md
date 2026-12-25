@@ -37,7 +37,9 @@ Eylem Kaydı en azından şunları belirtmelidir:
 - her yetki devri, çekilme, yedekleme, izin verilen birleştirme veya acil durum istisnası; ve
 - eylemi yeniden kurmak için gerekli önemli kanıtlar ve kayıt bağlantıları, devirler, retler, koşullar, çözümlenmemiş itirazlar, süreler, yürürlükten kaldırılmış sürümler ve düzeltmeler.
 
-Sürece özgü kayıtlar daha katı veya alana özgü alanlar ekleyebilir. Bu asgari unsurları çıkaramaz, bunlarla çelişemez veya eylemin yeniden kurulmasını imkânsız hâle getiremez. Yasal gizlilik, mahremiyet ve güvenlik denetimleri korunan malzemeye nasıl erişileceğini veya malzemenin nasıl açıklanacağını düzenler; ancak resmî izlerin silinmesine ya da yetkilendirilmiş doğrulama, itiraz, düzeltme veya çözüm için kullanılamaz hâle getirilmesine izin vermez.
+Bir süreç, kendi iş türüne uygun ek veya daha katı alanlar gibi bu asgari düzeyin üzerinde gereklilikler koyabilir. Yukarıdaki maddelerden hiçbirini atlayamaz veya onlarla çelişemez; kaydı, eylemin artık yeniden oluşturulamayacağı bir biçimde tutamaz.
+
+Hukuka uygun gizlilik, mahremiyet ve güvenlik kuralları, korunan materyali kimin görebileceğini ve bunun nasıl paylaşılacağını belirler. Yetkili bir inceleyenin eylemi denetlemek, ona itiraz etmek, düzeltmek veya giderim istemek için resmî kayda ihtiyaç duyduğu durumlarda bu kurallar resmî izi silmeyi ya da kullanılamaz hâle getirmeyi asla haklı çıkarmaz.
 
 Kayıtlar kimin ne yaptığını gösterir; ancak eylemin geçerli olduğunu tek başına kanıtlamaz. Eylemi gerçekleştiren algılayan veya sistem tarafından oluşturulan günlük, imza, model izi, kontrol listesi ya da tasdik sınırlı bir işleve sahiptir:
 

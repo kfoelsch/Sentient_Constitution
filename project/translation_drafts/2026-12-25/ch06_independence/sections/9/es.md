@@ -37,7 +37,9 @@ El Registro de Acto debe identificar, como mínimo:
 - toda delegación, recusación, sustitución, fusión permitida o excepción de emergencia; y
 - las pruebas materiales y los enlaces a registros, traspasos, rechazos, condiciones, objeciones pendientes, plazos, versiones sustituidas y correcciones que sean necesarios para reconstruir el acto.
 
-Los registros específicos de cada proceso pueden añadir campos más estrictos o propios de su ámbito. No pueden omitir, contradecir ni volver imposible reconstruir este mínimo. Los controles lícitos de privacidad, confidencialidad y seguridad rigen el acceso a materiales protegidos o su divulgación; no permiten borrar el rastro oficial ni volverlo inutilizable para la verificación, impugnación, corrección o reparación autorizadas.
+Un proceso puede exigir más que este mínimo, como campos adicionales o más estrictos para su tipo de trabajo. No puede omitir ni contradecir ningún elemento anterior ni conservar el registro en una forma que ya no permita reconstruir el acto.
+
+Las reglas lícitas de privacidad, confidencialidad y seguridad determinan quién puede ver el material protegido y cómo se comparte. Nunca justifican borrar el rastro oficial ni volverlo inutilizable cuando una persona revisora autorizada lo necesita para comprobar el acto, impugnarlo, corregirlo o solicitar reparación.
 
 Los registros de actividad muestran quién hizo qué, pero por sí solos no demuestran que la acción fuera válida. Un registro, firma, traza de modelo, lista de comprobación o certificación creados por el senciente o sistema que realiza la acción tienen una función limitada:
 

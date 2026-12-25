@@ -35,7 +35,10 @@ Reuse aligned passages where reliable, remap current links and citations, and dr
 
 ## Coverage
 
-Current coverage: **9/22 sections**, 171 unreviewed locale drafts.
+Current coverage: **11/22 sections fully drafted**, 1 partially drafted, 228 unreviewed locale drafts.
+
+§2 omits one historical example and its explanation. This gap requires review before publication.
+
 
 
 See [coverage.json](coverage.json) for source pins, locale status and draft hashes. Drafts require independent fluent review. Any omitted material is recorded in the relevant section status.

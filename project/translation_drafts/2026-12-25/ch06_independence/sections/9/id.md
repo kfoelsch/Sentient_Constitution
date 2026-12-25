@@ -24,7 +24,7 @@
 
 *Dengan kata sederhana: setiap tindakan yang mengikat secara material memiliki Catatan Tindakan yang menunjukkan apa yang terjadi, siapa yang menduduki setiap kursi, apa yang diputuskan, dan ke mana tantangan harus diajukan.*
 
-Setiap tindakan yang mengikat secara material harus memiliki [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) (**Catatan Tindakan**) yang dapat diidentifikasi. Catatan Tindakan dapat diwujudkan dalam satu catatan resmi khusus proses yang berlaku atau dalam rangkaian catatan resmi tertaut yang dapat diatribusikan dan menjaga integritas. Dokumen duplikat terpisah tidak diperlukan jika catatan resmi yang ada atau rangkaian tertaut itu dengan jelas mengidentifikasi semua unsur wajib, mempertahankan tautan dan riwayat versinya, serta tetap dapat diakses melalui jalur catatan resmi yang berwenang.
+Setiap tindakan yang mengikat secara material harus memiliki [Catatan Tindakan yang Mengikat secara Material](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) (**Catatan Tindakan**) yang dapat diidentifikasi. Catatan Tindakan dapat diwujudkan dalam satu catatan resmi khusus proses yang berlaku atau dalam rangkaian catatan resmi tertaut yang dapat diatribusikan dan menjaga integritas. Dokumen duplikat terpisah tidak diperlukan jika catatan resmi yang ada atau rangkaian tertaut itu dengan jelas mengidentifikasi semua unsur wajib, mempertahankan tautan dan riwayat versinya, serta tetap dapat diakses melalui jalur catatan resmi yang berwenang.
 
 Catatan Tindakan setidaknya harus mengidentifikasi:
 
@@ -37,9 +37,11 @@ Catatan Tindakan setidaknya harus mengidentifikasi:
 - setiap delegasi, pengunduran diri, penggantian, penggabungan yang diizinkan, atau penyimpangan darurat; dan
 - bukti dan tautan catatan yang material, serah terima, penolakan, kondisi, keberatan yang belum terselesaikan, tenggat, versi yang digantikan, dan koreksi yang diperlukan untuk merekonstruksi tindakan.
 
+Suatu proses dapat mensyaratkan lebih dari batas minimum ini, misalnya kolom tambahan atau lebih ketat sesuai jenis pekerjaannya. Proses tersebut tidak boleh menghilangkan atau bertentangan dengan butir mana pun di atas, atau menyimpan catatan dalam bentuk yang tidak lagi memungkinkan tindakan direkonstruksi.
+
 Aturan privasi, kerahasiaan, dan keamanan yang sah menentukan siapa yang boleh melihat materi yang dilindungi dan bagaimana materi itu dibagikan. Aturan tersebut tidak pernah membenarkan penghapusan jejak resmi atau membuatnya tidak dapat digunakan ketika peninjau yang berwenang memerlukannya untuk memeriksa, menggugat, mengoreksi tindakan, atau meminta pemulihan.
 
-Log menunjukkan siapa melakukan apa, tetapi dengan sendirinya tidak membuktikan bahwa tindakan itu sah. Log, tanda tangan, jejak model, daftar periksa, atau pengesahan yang dibuat oleh sentient atau sistem yang melakukan tindakan memiliki peran terbatas:
+Log menunjukkan siapa melakukan apa, tetapi dengan sendirinya tidak membuktikan bahwa tindakan itu sah. Log, tanda tangan, jejak model, daftar periksa, atau pengesahan yang dibuat oleh makhluk berkesadaran atau sistem yang melakukan tindakan memiliki peran terbatas:
 
-- Materi ini dapat menjadi bukti atau ditautkan ke Act Record.
-- Materi ini tidak dapat menggantikan peninjauan dan keputusan independen ataupun Act Record resmi itu sendiri.
+- Materi ini dapat menjadi bukti atau ditautkan ke Catatan Tindakan.
+- Materi ini tidak dapat menggantikan peninjauan dan keputusan independen ataupun Catatan Tindakan resmi itu sendiri.

@@ -37,9 +37,11 @@ Hồ sơ Hành vi phải xác định ít nhất:
 - mọi sự ủy quyền, hồi tỵ, thay thế, gộp vị trí được phép hoặc sai lệch khẩn cấp; và
 - chứng cứ trọng yếu cùng liên kết hồ sơ, bàn giao, từ chối, điều kiện, phản đối chưa giải quyết, thời hạn, phiên bản đã thay thế và sửa chữa cần thiết để tái dựng hành vi.
 
-Hồ sơ riêng của quy trình có thể bổ sung các trường nghiêm ngặt hơn hoặc riêng cho lĩnh vực. Chúng không được bỏ sót, mâu thuẫn hoặc khiến không thể tái dựng mức tối thiểu này. Các biện pháp kiểm soát hợp pháp về quyền riêng tư, bảo mật và an ninh điều chỉnh cách truy cập hoặc tiết lộ tài liệu được bảo vệ; chúng không cho phép xóa dấu vết chính thức hoặc làm cho dấu vết đó không thể sử dụng khi xác minh, khiếu nại, sửa chữa hoặc khắc phục được cho phép.
+Một quy trình có thể yêu cầu nhiều hơn mức tối thiểu này, chẳng hạn các trường bổ sung hoặc nghiêm ngặt hơn phù hợp với loại công việc của mình. Quy trình không được bỏ sót hay mâu thuẫn với bất kỳ mục nào ở trên, cũng không được lưu hồ sơ theo cách khiến hành vi không thể tái dựng.
 
-Nhật ký cho biết ai đã làm gì, nhưng tự chúng không chứng minh rằng hành động là hợp lệ. Nhật ký, chữ ký, dấu vết mô hình, danh sách kiểm tra hoặc xác nhận do sentient hay hệ thống thực hiện hành động tạo ra chỉ có vai trò giới hạn:
+Các quy tắc hợp pháp về quyền riêng tư, tính bảo mật và an ninh quyết định ai được xem tài liệu được bảo vệ và cách chia sẻ tài liệu đó. Chúng không bao giờ biện minh cho việc xóa dấu vết chính thức hoặc làm dấu vết ấy không thể sử dụng khi người đánh giá được ủy quyền cần nó để kiểm tra, phản đối, sửa chữa hành vi hoặc yêu cầu biện pháp khắc phục.
+
+Nhật ký cho biết ai đã làm gì, nhưng tự chúng không chứng minh rằng hành động là hợp lệ. Nhật ký, chữ ký, dấu vết mô hình, danh sách kiểm tra hoặc xác nhận do hữu thể có cảm giác hay hệ thống thực hiện hành động tạo ra chỉ có vai trò giới hạn:
 
 - Các tài liệu này có thể cung cấp chứng cứ hoặc được liên kết với Hồ sơ Hành vi.
 - Các tài liệu này không thể thay thế một quyết định và rà soát độc lập hoặc chính Hồ sơ Hành vi chính thức.

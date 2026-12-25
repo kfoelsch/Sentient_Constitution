@@ -24,7 +24,7 @@
 
 *En termes simples : chaque acte matériellement contraignant comporte un compte rendu d'acte indiquant ce qui s'est passé, qui a occupé chaque siège, ce qui a été décidé et où se déroule la contestation.*
 
-Chaque acte matériellement contraignant doit disposer d’un [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) (**Act Record**) identifiable. L’Act Record peut figurer dans un seul dossier officiel propre au processus applicable ou dans un ensemble lié de dossiers officiels attribuables et préservant l’intégrité. Aucun document en double distinct n’est requis si le dossier officiel existant ou l’ensemble lié identifie clairement tous les éléments exigés, en conserve les liens et l’historique des versions, et demeure accessible par la voie officielle autorisée.
+Chaque acte matériellement contraignant doit disposer d’un [Registre de l’acte matériellement contraignant](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) (**Registre de l’acte**) identifiable. L’Registre de l’acte peut figurer dans un seul dossier officiel propre au processus applicable ou dans un ensemble lié de dossiers officiels attribuables et préservant l’intégrité. Aucun document en double distinct n’est requis si le dossier officiel existant ou l’ensemble lié identifie clairement tous les éléments exigés, en conserve les liens et l’historique des versions, et demeure accessible par la voie officielle autorisée.
 
 Le dossier d’acte doit identifier, au minimum :
 
@@ -37,9 +37,11 @@ Le dossier d’acte doit identifier, au minimum :
 - chaque délégation, récusation, substitution, fusion autorisée ou dérogation d’urgence ; et
 - les preuves et liens de dossier substantiels, transmissions, refus, conditions, objections non résolues, échéances, versions remplacées et corrections nécessaires pour reconstituer l’acte.
 
+Un processus peut exiger davantage que ce minimum, par exemple des champs supplémentaires ou plus stricts adaptés à son type de travail. Il ne peut omettre ni contredire aucun des éléments ci-dessus, ni conserver le dossier sous une forme qui ne permettrait plus de reconstituer l’acte.
+
 Les règles légitimes de protection de la vie privée, de confidentialité et de sécurité déterminent qui peut consulter les éléments protégés et comment ils sont partagés. Elles ne justifient jamais l’effacement de la trace officielle ni sa mise hors d’usage lorsqu’une personne chargée d’un examen et dûment autorisée en a besoin pour vérifier l’acte, le contester, le corriger ou demander réparation.
 
-Les journaux indiquent qui a fait quoi, mais ne prouvent pas à eux seuls que l’action était valide. Un journal, une signature, une trace de modèle, une liste de contrôle ou une attestation créée par le sentient ou le système qui a effectué l’action n’a qu’un rôle limité :
+Les journaux indiquent qui a fait quoi, mais ne prouvent pas à eux seuls que l’action était valide. Un journal, une signature, une trace de modèle, une liste de contrôle ou une attestation créée par l’être sentient ou le système qui a effectué l’action n’a qu’un rôle limité :
 
-- Ces éléments peuvent constituer des preuves ou être liés à l’Act Record.
-- Ils ne peuvent remplacer ni un examen et une décision indépendants, ni l’Act Record officiel lui-même.
+- Ces éléments peuvent constituer des preuves ou être liés à l’Registre de l’acte.
+- Ils ne peuvent remplacer ni un examen et une décision indépendants, ni l’Registre de l’acte officiel lui-même.
