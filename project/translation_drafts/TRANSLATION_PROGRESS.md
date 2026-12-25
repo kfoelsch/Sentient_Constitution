@@ -7,8 +7,29 @@ evidence and remaining work. Drafts retain source hashes and locale labels.
 At most two English source files may be active across all agents. Release a
 slot after recording the completed scope and gaps. AI-assisted drafts remain
 unreviewed until independent fluent review is recorded through the established
-process. Chapter Eight draft passes are tracked in [the current system alignment batch](2026-12-25/ch08_system_alignment/README.md). Chapter Seven draft passes are tracked in [the current independent bodies batch](2026-12-25/ch07_independent_bodies/README.md). Chapter Six draft passes are tracked in [the current independence batch](2026-12-25/ch06_independence/README.md). Chapter Five draft passes are tracked in [the current charter batch](2026-12-25/ch05_charters/README.md). Chapter Three draft passes resumed on 2026-12-15 after the custodian
+process. Chapter Nine draft passes are tracked in [the current institutional alignment batch](2026-12-25/ch09_institutional_alignment/README.md). Chapter Eight draft passes are tracked in [the current system alignment batch](2026-12-25/ch08_system_alignment/README.md). Chapter Seven draft passes are tracked in [the current independent bodies batch](2026-12-25/ch07_independent_bodies/README.md). Chapter Six draft passes are tracked in [the current independence batch](2026-12-25/ch06_independence/README.md). Chapter Five draft passes are tracked in [the current charter batch](2026-12-25/ch05_charters/README.md). Chapter Three draft passes resumed on 2026-12-15 after the custodian
 asked to continue with subagents. Drafts remain unreviewed and unpublished.
+
+## Chapter Nine current overview pass (2026-12-25)
+
+Source: `core_09.000_institutional_alignment_certification_evaluation.md`,
+SHA-256 `a1e5d1a05fabfae5fdc56269311fa717c3824172ff372c2aafcfb59f567d37bf`.
+All 19 published locale files use the older Chapter Ten organization.
+Twelve pin revision `247e2180509e5e029c1106878cf225067339e010` and
+English SHA-256 `a163a782114e584d09e295db66fe8b1b10a005b0f00116c8360396a0535ff221`.
+Seven lack a source pin. Historical ch9-10 working drafts also use the old
+organization. The old file has approximately 20,408 words and eleven
+sections. The current overview has 519 words and five sections. Its detailed
+rules have moved into six separate subcores, and the overview introduces
+new framing, links and a process diagram. A line comparison finds 30 of 75
+current lines matching old lines, including markup. This is a rough
+comparison, not a count of unchanged translated text.
+
+Fresh drafting is selected for all locales. Reading and aligning the old
+file, checking its coverage, and repairing links would exceed the estimated
+work of translating and reviewing the short current overview. Old terminology
+can inform drafting. The separate subcores require their own evaluation.
+Drafts remain unreviewed and unpublished.
 
 ## Required evaluation for each source
 

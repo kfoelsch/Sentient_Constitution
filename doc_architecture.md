@@ -1749,8 +1749,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
 
-**Two thousand three hundred and seventy-fifth move (Narrow the critical infrastructure trigger for Class L in Subcore 8-A §5.4, custodian, approved in session, 2026-12-24).** The trigger covered any system that "affects, gates, or integrates with" critical infrastructure, essential services, or foundational systems. Read literally, it could move a small shop's booking tool to Class C for connecting to a clinic. In [Subcore 8-A §5.4 Class L](subcore_08.010_system_classification.md#54-class-l-local-limited-impact-and-non-critical-systems) it now covers a system that gates access to them, or whose failure or misuse could materially disrupt them. Connecting to them or using them is not enough by itself. The other tests are unchanged.
-
 **Two thousand three hundred and seventy-sixth move (Give reassessment its own subsection in Subcore 8-A §8, custodian, asked in session, 2026-12-24, wording only).** In [Subcore 8-A §8 Reclassification](subcore_08.010_system_classification.md#8-reclassification), the old §8.2 *Reclassification Requirement* held two subjects, so it is split:
 
 - **Opening:** the section now opens with how a reassessment is verified, reopened, and carried through to the Institution.
@@ -1881,5 +1879,7 @@ The same move refreshed the Chapter Seven §2 grounding labels and the §3.3, §
 **Two thousand four hundred and twenty-third move (Draft Chapter Eight system alignment certification, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts of the [Chapter Eight opening and sections](project/translation_drafts/2026-12-25/ch08_system_alignment/README.md) in all 19 locales. The tracker records source and draft hashes, the historical comparison, and coverage. The diagram and link destinations are preserved. Published translations and rules remain unchanged. Committed.
 
 **Two thousand four hundred and twenty-fourth move (Group the Public Health Office guarantees, custodian, asked in session, 2026-12-25, layout only).** The custodian found the list of guarantees in [Subcore 7-Y §1](subcore_07.250_public_health_office.md#1-purpose-role-and-scope) too long and asked for categories with sub-bullets. The seven guarantees now sit under *Care within reach*, *Choice and privacy*, and *Honest advice*, and the two exceptions to free choice are listed separately. No rule changed.
+
+**Two thousand four hundred and twenty-fifth move (Draft Chapter Nine institutional alignment certification, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts of the [Chapter Nine opening and sections](project/translation_drafts/2026-12-25/ch09_institutional_alignment/README.md) in all 19 locales. The tracker records source and draft hashes, historical comparison, and coverage. The diagram and link destinations are preserved. Published translations and rules remain unchanged. Committed.
 
 **Next file:** [README.md](README.md)
