@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2453
+# Archived doc_architecture move history: moves 2296–2454
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -415,3 +415,5 @@ Committed.
 **Two thousand four hundred and fifty-second move (Recovery is not linear, custodian, asked in session, 2026-12-25, new text).** *Healing is possible* in [Subcore 7-Y §9.2 Trauma and Its Effects](../subcore_07.250_public_health_office.md#92-trauma-and-its-effects) now says that recovery moves unevenly, that behavior can change before the feelings beneath it do, and that changed behavior is no ground to end care early. Committed.
 
 **Two thousand four hundred and fifty-third move (Draft Subcore 10-F, custodian, asked in session, 2026-12-25, translation drafts only).** Added the [Subcore 10-F sections](../project/translation_drafts/2026-12-25/ch10f_standing_integration/README.md) in all 19 locales. The tracker records source and draft hashes and coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand four hundred and fifty-fourth move (Healing in plain steps, custodian, asked in session, 2026-12-25, wording).** *Healing is possible* in [Subcore 7-Y §9.2 Trauma and Its Effects](../subcore_07.250_public_health_office.md#92-trauma-and-its-effects) now explains what a trigger is and sets out what a sentient can learn, and how care helps, in separate sentences. Committed.

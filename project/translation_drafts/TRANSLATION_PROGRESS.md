@@ -16,6 +16,8 @@ Subcore 11-A recency and competency clearance is fully drafted in [Subcore 11-A 
 
 Chapter Twelve violation consequences is fully drafted in [Chapter Twelve violation consequences](2026-12-25/ch12_violation_consequences/README.md).
 
+Subcore 12-A special locks is partially drafted in [Subcore 12-A special locks](2026-12-25/ch12a_special_locks/README.md).
+
 ## Chapter Eleven current-source pass (2026-12-25)
 
 The [overview](2026-12-25/ch11_contribution_consequences/README.md) and
