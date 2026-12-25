@@ -1745,15 +1745,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2113–2216:** Archived 2026-12-23 in [archive/DOC_ARCHITECTURE_MOVES_2113-2216_ARCHIVED_2026-12-23.md](archive/DOC_ARCHITECTURE_MOVES_2113-2216_ARCHIVED_2026-12-23.md) (base commit `52cf7348d`). Entries retain their original wording.
 
-**Historical moves 2217–2297:** Archived 2026-12-24 in [archive/DOC_ARCHITECTURE_MOVES_2217-2297_ARCHIVED_2026-12-24.md](archive/DOC_ARCHITECTURE_MOVES_2217-2297_ARCHIVED_2026-12-24.md) (base commit `73dbd5753`). Entries retain their original wording.
+**Historical moves 2217–2298:** Archived 2026-12-24 in [archive/DOC_ARCHITECTURE_MOVES_2217-2298_ARCHIVED_2026-12-24.md](archive/DOC_ARCHITECTURE_MOVES_2217-2298_ARCHIVED_2026-12-24.md) (base commit `8103422c2`). Entries retain their original wording.
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
-
-**Two thousand two hundred and ninety-eighth move (Explain how to apply every Class C route, custodian, asked in session, 2026-12-24).** After move 2297 the guidance under the [Subcore 8-A §5.3](subcore_08.010_system_classification.md#53-class-c-wide-impact-non-critical-systems) threshold still covered only the coordination and systemic-risk routes. It now has one entry for each route, in the order of the threshold:
-
-- **Coordination and systemic risk:** the same tests, with the repeated role description folded into one sentence.
-- **Reliance:** restores the rule, dropped by mistake in move 2297, that reliance is judged at the participant, organization, or coordination level and not as an operational prerequisite.
-- **Wide effects:** new guidance. Judge where the effects land, count sites under common control together, and do not require coordination or a lack of other sellers.
 
 **Two thousand two hundred and ninety-ninth move (Clarify what "bounded" means for Class L, custodian, asked in session, 2026-12-24, wording only).** In [Subcore 8-A §5.4](subcore_08.010_system_classification.md#54-class-l-local-limited-impact-and-non-critical-systems), "Bounded covers immediate scope" and "cumulative scale and dependency intensity over time" now read as two checks, one for now and one over time. The triggers for evaluating a growing system again are in their own entry, reworded. No test changed.
 
@@ -1874,5 +1868,7 @@ No duty changed.
 **Two thousand three hundred and forty-sixth move (Define stepping in, in Subcore 8-A §7.1, custodian, asked in session, 2026-12-24, wording only).** The summary table in [Subcore 8-A §7.1](subcore_08.010_system_classification.md#71-duties-by-system-class) has a *Stepping in* row, but nothing said what the words mean. A definition now follows the table, and the list of sources names CJS-3.125 §14 and CJS-3.135 §23, which already hold the rules under the name *intervention*. No duty changed.
 
 **Two thousand three hundred and forty-seventh move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article I-B: Ecological Footprint and Transparency](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-i-b-ecological-footprint-and-transparency/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
+
+**Two thousand three hundred and forty-eighth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article XII: Assembly, Association, and Cooperative Interaction](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_020_rights_part_c/article-xii-assembly-association-and-cooperative-interaction/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
 
 **Next file:** [README.md](README.md)

@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2217–2297
+# Archived doc_architecture move history: moves 2217–2298
 
 Archived on 2026-12-24 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -187,3 +187,9 @@ Whether a maker or seller also counts what its products release in use is left o
 - **Description:** two typical patterns, makers, builders, and sellers beside coordination systems.
 - **Classes A and B:** each now says that risk alone can place a system there. That was already the rule.
 - **Matching text:** the comparison table, the Class L boundary, the dependency table, Chapter Five §3, and the system-class duties in **Article XIX** (*System Lifecycle, Environments, and Reversibility*) were matched.
+
+**Two thousand two hundred and ninety-eighth move (Explain how to apply every Class C route, custodian, asked in session, 2026-12-24).** After move 2297 the guidance under the [Subcore 8-A §5.3](../subcore_08.010_system_classification.md#53-class-c-wide-impact-non-critical-systems) threshold still covered only the coordination and systemic-risk routes. It now has one entry for each route, in the order of the threshold:
+
+- **Coordination and systemic risk:** the same tests, with the repeated role description folded into one sentence.
+- **Reliance:** restores the rule, dropped by mistake in move 2297, that reliance is judged at the participant, organization, or coordination level and not as an operational prerequisite.
+- **Wide effects:** new guidance. Judge where the effects land, count sites under common control together, and do not require coordination or a lack of other sellers.

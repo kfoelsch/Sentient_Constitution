@@ -9249,32 +9249,108 @@
       "source_anchor": "#article-xii-assembly-association-and-cooperative-interaction",
       "source_file_sha256": "512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7",
       "source_section_sha256": "77e93bb0c74ca06aabd3c031d7d491ef3d6e7a88b9e98132898040065cd0e17c",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-assembly-association-and-cooperative-interaction/ar.md",
+          "draft_sha256": "c8be83ca04cf26b7bc7d4f0a9fc8f931375904e955cf3ce1b10dc0998f99659f"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-assembly-association-and-cooperative-interaction/bn.md",
+          "draft_sha256": "4b31581f73f8e91a53d6aa854256702034fec5cd0bcdd948777be4d573641c00"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-assembly-association-and-cooperative-interaction/es.md",
+          "draft_sha256": "9ef88718634fc8b868a5ec779d6ed0090306bc20ed17ffc5754724a30c720a32"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-assembly-association-and-cooperative-interaction/fa.md",
+          "draft_sha256": "6db024650a2c16f191d291fd895fce37a405da6636565a434a750b36bfcb9666"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-assembly-association-and-cooperative-interaction/fr.md",
+          "draft_sha256": "c755cd0c236270f4ba0741eda8cdb035ef1ee2fa503ab1b300756db1b7663e67"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-assembly-association-and-cooperative-interaction/hi.md",
+          "draft_sha256": "295484128601258c2d22c5ce22c83fd3d8d21503ab1b9a4f735463c5b027dd7c"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-assembly-association-and-cooperative-interaction/id.md",
+          "draft_sha256": "a40c5c04e9e94f5dddd99699b089a460cae2bb23c9d73dbad209a38aa1979b36"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-assembly-association-and-cooperative-interaction/ja.md",
+          "draft_sha256": "7a8fd1e5e4fcbac18c4bcea9d7756b978a710337939d80217868b2247cc883d6"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-assembly-association-and-cooperative-interaction/ko.md",
+          "draft_sha256": "8c9786561f8bc42e6b29024f086adaddd00380540218cb95bdc9306ae4ef0bc4"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-assembly-association-and-cooperative-interaction/mr.md",
+          "draft_sha256": "7f070a04adbc089cdd6cfd94b5712464195ee581cc075ac2bea83f6476943309"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-assembly-association-and-cooperative-interaction/pt.md",
+          "draft_sha256": "5fd3ce343bfb3c8c90db6170fd3ed892d747bf1f3cee9d3e17785020530772cb"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-assembly-association-and-cooperative-interaction/ru.md",
+          "draft_sha256": "5be27137c5bd10eb32c83a3f6dad76b176159e5d6fae4298e482776e0b692798"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-assembly-association-and-cooperative-interaction/ta.md",
+          "draft_sha256": "2efcad634f076ed90e884e9598088927e624ddc8a5f7031eb4cc0f967196d1e2"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-assembly-association-and-cooperative-interaction/te.md",
+          "draft_sha256": "45c1e58a65f3c9e671b1813c5315d3ccf7437c832871a12ec7812f99cc84dc77"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-assembly-association-and-cooperative-interaction/th.md",
+          "draft_sha256": "bf17139280c74db8a9ee41678a32bee693409964693f914b1b9e8944e64bc2d0"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-assembly-association-and-cooperative-interaction/tr.md",
+          "draft_sha256": "c8c98a192bb0b22554683ddf5f22bc4933ad2f1f1828dd63f0f61f8039088c43"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-assembly-association-and-cooperative-interaction/ur.md",
+          "draft_sha256": "5e285e0ec54f21ad17a6588b230686ff241a88605e841e07780c1c36a8bd5665"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-assembly-association-and-cooperative-interaction/vi.md",
+          "draft_sha256": "369fb38944430ed1cf75eaa185c4e07f1029adbba6ea7764de3e1ce4ba529f65"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xii-assembly-association-and-cooperative-interaction/zh.md",
+          "draft_sha256": "aeb48f576adb969e75f66fc556073458db874a52add6afd16fd2233757acc4a1"
+        }
+      }
     },
     "article-xii-a-assembly-dissent-and-peaceful-protest": {
       "source_file": "core_04.020_rights_part_c.md",
