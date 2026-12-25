@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2454
+# Archived doc_architecture move history: moves 2296–2455
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -417,3 +417,5 @@ Committed.
 **Two thousand four hundred and fifty-third move (Draft Subcore 10-F, custodian, asked in session, 2026-12-25, translation drafts only).** Added the [Subcore 10-F sections](../project/translation_drafts/2026-12-25/ch10f_standing_integration/README.md) in all 19 locales. The tracker records source and draft hashes and coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand four hundred and fifty-fourth move (Healing in plain steps, custodian, asked in session, 2026-12-25, wording).** *Healing is possible* in [Subcore 7-Y §9.2 Trauma and Its Effects](../subcore_07.250_public_health_office.md#92-trauma-and-its-effects) now explains what a trigger is and sets out what a sentient can learn, and how care helps, in separate sentences. Committed.
+
+**Two thousand four hundred and fifty-fifth move (Draft Subcore 10-B standing records, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 1, 2, 3, 3.1, 4, 4.1, 4.2 of [Subcore 10-B](../project/translation_drafts/2026-12-25/ch10b_standing_records/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
