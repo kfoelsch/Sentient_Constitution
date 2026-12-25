@@ -16,6 +16,6 @@
 
 **Thay đổi đáng kể về năng lực.** Có thể đánh giá lại xác nhận khi sự kiện đã xác minh cho thấy thay đổi đáng kể về khả năng lộ trình thực sự cần, chẳng hạn mất vận động hoặc ngôn ngữ sau đột quỵ, hay tình trạng sức khỏe tâm thần làm giảm phán đoán cần cho vai trò. Việc đánh giá lại phải
 
-- nhắm vào khả năng liên quan vai trò như hiện nay, không lấy khuyết tật hay tình trạng sức khỏe tự thân làm tiêu chí, theo [Chapter Two §3.1.5 Khả năng hiện tại và trợ giúp chủ động](core_02.000_values_principles.md#315-present-capability-and-proactive-help);
+- nhắm vào khả năng liên quan vai trò như hiện nay, không lấy khuyết tật hay tình trạng sức khỏe tự thân làm tiêu chí, theo [Chương Hai §3.1.5 Khả năng hiện tại và trợ giúp chủ động](core_02.000_values_principles.md#315-present-capability-and-proactive-help);
 - vẫn cần thiết, tương xứng, mở cho xem xét và phù hợp mức sàn tiếp cận và chống phân biệt đối xử ở Chương Ba và Bốn; và
 - cân nhắc điều chỉnh, hỗ trợ hoặc lộ trình hẹp hơn trước khi thu hồi nếu các lựa chọn đó giữ được mức sẵn sàng an toàn.

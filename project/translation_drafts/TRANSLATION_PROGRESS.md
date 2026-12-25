@@ -12,7 +12,18 @@ asked to continue with subagents. Drafts remain unreviewed and unpublished.
 
 Chapter Eleven contribution consequences is fully drafted in [Chapter Eleven contribution consequences](2026-12-25/ch11_contribution_consequences/README.md).
 
-Subcore 11-A recency and competency clearance is partially drafted in [Subcore 11-A recency and competency clearance](2026-12-25/ch11a_recency_competency_clearance/README.md).
+Subcore 11-A recency and competency clearance is fully drafted in [Subcore 11-A recency and competency clearance](2026-12-25/ch11a_recency_competency_clearance/README.md).
+
+## Chapter Eleven current-source pass (2026-12-25)
+
+The [overview](2026-12-25/ch11_contribution_consequences/README.md) and
+[Subcore 11-A](2026-12-25/ch11a_recency_competency_clearance/README.md)
+are fully drafted in all 19 locales. The source hashes are
+`76fe8753b0aa738671ad0de4990ddcf6eb1823f5705db844407c5944aa1311b1`
+and `a65cee7fa5f3886c663598e35f2f2561e5b6ab90cadc4ed5ee58dd8c35b1412f`,
+respectively. No aligned historical Chapter Eleven translation was located.
+Coverage records pin each source section and draft. Independent fluent and
+fidelity review remains pending. Published translations are unchanged.
 
 ## Chapter Ten Subcore 10-A pass (2026-12-25)
 

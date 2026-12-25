@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
-- A montante: [Глава Одиннадцатая §3.2 Пороги и допуски компетентности](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances).
+- A montante: [Capítulo Onze §3.2 Limiares e Autorizações de Competência](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances).
 - Leia com: [Artigo XIII-D](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Licenças e Autorizações de Prática*).
 
 </details>

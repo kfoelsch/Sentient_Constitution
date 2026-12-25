@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Truy vết</span></strong></summary>
 
-- Thượng nguồn: [Chương Mười Một §3.2 Rào cản và Thông qua Năng lực](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances).
+- Thượng nguồn: [Chương Mười một §3.2 Ngưỡng và xác nhận năng lực](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances).
 - Đọc cùng: [Điều XIII-D](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Giấy phép và xác nhận hành nghề*).
 
 </details>

@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Прослеживаемость</span></strong></summary>
 
-- Выше по цепочке: [On Birinci Bölüm §3.2 Yetkinlik Eşikleri ve Onayları](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances).
+- Выше по цепочке: [Глава Одиннадцатая §3.2 Пороги и допуски компетентности](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances).
 - Читать вместе с: [Статья XIII-D](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Лицензии и допуски к практике*).
 
 </details>

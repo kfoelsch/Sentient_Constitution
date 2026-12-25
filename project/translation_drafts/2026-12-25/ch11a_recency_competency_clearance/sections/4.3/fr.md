@@ -16,6 +16,6 @@
 
 **Changement important de capacité.** L’habilitation peut aussi être réévaluée lorsque des faits vérifiés montrent un changement important de la capacité réellement requise par le parcours, par exemple une perte de mouvement ou de langage après un AVC, ou une affection mentale altérant le jugement nécessaire au rôle. La réévaluation doit :
 
-- viser la capacité pertinente au rôle telle qu’elle est actuellement, sans prendre le handicap ou l’état de santé en soi comme critère, selon [Chapter Two §3.1.5 Capacité actuelle et aide proactive](core_02.000_values_principles.md#315-present-capability-and-proactive-help) ;
+- viser la capacité pertinente au rôle telle qu’elle est actuellement, sans prendre le handicap ou l’état de santé en soi comme critère, selon [Chapitre Deux §3.1.5 Capacité actuelle et aide proactive](core_02.000_values_principles.md#315-present-capability-and-proactive-help) ;
 - rester nécessaire, proportionnée, ouverte à examen et conforme aux planchers d’accessibilité et de non-discrimination des chapitres Trois et Quatre ; et
 - envisager des aménagements, du soutien ou un parcours plus étroit avant de retirer l’habilitation, si ces options préservent une préparation sûre.

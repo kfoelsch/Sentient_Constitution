@@ -16,6 +16,6 @@
 
 **Mudança material de capacidade.** A autorização também pode ser reavaliada quando fatos verificados mostram mudança material na capacidade realmente exigida pela via, por exemplo perda de movimento ou linguagem após AVC, ou condição de saúde mental que prejudique o julgamento necessário ao papel. A reavaliação deve:
 
-- focar a capacidade relevante ao papel como é agora, sem tomar deficiência ou estado de saúde em si como critério, sob [Chapter Two §3.1.5 Capacidade Atual e Ajuda Proativa](core_02.000_values_principles.md#315-present-capability-and-proactive-help);
+- focar a capacidade relevante ao papel como é agora, sem tomar deficiência ou estado de saúde em si como critério, sob [Capítulo Dois §3.1.5 Capacidade Atual e Ajuda Proativa](core_02.000_values_principles.md#315-present-capability-and-proactive-help);
 - permanecer necessária, proporcional, aberta à revisão e compatível com os pisos de acessibilidade e não discriminação dos Capítulos Três e Quatro; e
 - considerar adaptação, apoio ou via mais estreita antes de retirar a autorização, quando essas opções preservarem preparo seguro.

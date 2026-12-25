@@ -54,7 +54,7 @@
 **Nasıl kazanılır ve kullanılır:**
 
 - **Açık yollar ve tekel olmaması:**
-  - Ölçütler [Chương Mười một §3.2 Ngưỡng và xác nhận năng lực](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) uyarınca yayımlanmış, orantılı ve itiraza açıktır.
+  - Ölçütler [On Birinci Bölüm §3.2 Yetkinlik Eşikleri ve Onayları](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) uyarınca yayımlanmış, orantılı ve itiraza açıktır.
   - Sınav, portfolyo, çıraklık, akran doğrulamalı deneyim ve başka yargı alanından onay eşit kanıtla sayılır.
   - Birden çok bağımsız düzenleyici lisans veya onay verebilir ve hiçbiri tek yol değildir.
   - Mevcut uygulayıcılar ölçütleri belirleyen kurulu veya düzenleyicinin yönetim organını kontrol edemez.

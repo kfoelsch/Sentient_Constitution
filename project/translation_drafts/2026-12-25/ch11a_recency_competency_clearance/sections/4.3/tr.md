@@ -16,6 +16,6 @@
 
 **Önemli kapasite değişimi.** Doğrulanmış olgular yolun gerçekten gerektirdiği kapasitede önemli değişim gösterdiğinde onay yeniden değerlendirilebilir. Örneğin inme sonrası hareket veya dil kaybı ya da rol için gerekli muhakemeyi bozan ruh sağlığı durumu. Değerlendirme şunları yapmalıdır
 
-- [Chapter Two §3.1.5 Mevcut Kapasite ve Proaktif Yardım](core_02.000_values_principles.md#315-present-capability-and-proactive-help) uyarınca engellilik veya sağlık durumunu başlı başına ölçüt almadan rol için gereken mevcut kapasiteyi hedeflemeli;
+- [İkinci Bölüm §3.1.5 Mevcut Kapasite ve Proaktif Yardım](core_02.000_values_principles.md#315-present-capability-and-proactive-help) uyarınca engellilik veya sağlık durumunu başlı başına ölçüt almadan rol için gereken mevcut kapasiteyi hedeflemeli;
 - gerekli, orantılı, incelemeye açık ve Üçüncü ve Dördüncü Bölümlerin erişilebilirlik ve ayrımcılık karşıtı tabanlarıyla uyumlu kalmalı; ve
 - güvenli hazır oluşu koruyacaksa onayı geri çekmeden önce uyarlama, destek veya daha dar yolu değerlendirmeli.

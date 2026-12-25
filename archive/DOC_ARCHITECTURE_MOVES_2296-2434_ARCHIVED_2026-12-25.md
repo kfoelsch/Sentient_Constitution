@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2433
+# Archived doc_architecture move history: moves 2296–2434
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -333,3 +333,5 @@ The same move refreshed the Chapter Seven §2 grounding labels and the §3.3, §
 
 - **When an emergency starts (7-Y §5):** *Starting early* is now sorted by kind of threat. New thresholds cover contaminated food, water, air, or medicine (a cluster traced to a shared source, or a dangerous test result before anyone is sick) and heat, smoke, radiation, and other exposures (a reading or forecast at the level evidence links to serious harm). Harm that builds slowly is left to early warning and prevention unless it jumps suddenly. The thresholds for these threats measure exposure, reach, and severity instead of spread. The rules for an illness that spreads are unchanged.
 - **What happens automatically ([Chapter Eighteen §8](../core_18.000_assemblies.md#8-emergencies)):** the preventive measures are now in two groups. The new group, for exposures that do not spread, allows an immediate warning, stopping the supply and use of the named source until it tests safe (new automatic power over a source, not a sentient), free safe supplies and shelter with help to leave by choice, and free testing and treatment, never compelled. The type's examples and tier wording match. Closing a venue still needs an act of the executive.
+
+**Two thousand four hundred and thirty-fourth move (Draft Chapter Nine Subcore 9-D, custodian, asked in session, 2026-12-25, translation drafts only).** Added the [Subcore 9-D sections](../project/translation_drafts/2026-12-25/ch09d_forum_process_outcomes/README.md) in all 19 locales. The tracker records source and draft hashes and coverage. Published translations and rules remain unchanged. Committed.

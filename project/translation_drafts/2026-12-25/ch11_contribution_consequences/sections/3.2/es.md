@@ -18,23 +18,23 @@ El texto completo figura en [Subcore 11-A — §4 Competency Bars and Clearances
 
 **Qué puede exigir un umbral:**
 
-- **Umbrales proporcionales:** un umbral exige solo la preparación necesaria para la vía, ajustada a su alcance, la dependencia ajena y el riesgo previsible; el trabajo informal lo cumple con el mismo criterio que una credencial formal ([Subcore 11-A — §4.1 What a Bar Requires](subcore_11.010_recency_competency_clearance.md#41-what-a-bar-requires)).
+- **Umbrales proporcionales:** un umbral exige solo la preparación necesaria para la vía, ajustada a su alcance, la dependencia ajena y el riesgo previsible; el trabajo informal lo cumple con el mismo criterio que una credencial formal ([Subcore 11-A — §4.1 Qué Exige un Umbral](subcore_11.010_recency_competency_clearance.md#41-what-a-bar-requires)).
 - **Sin exclusión arbitraria:** un umbral o proceso de autorización no puede convertirse en barrera arbitraria, exigencia opaca de credenciales, filtro de prestigio, patrocinio interno ni monopolio de canales formales ([Subnúcleo 11-A §4.2 Protección contra el control de acceso indebido](subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping)).
 - **Se puede impugnar la sensibilidad a la confianza:** el adoptante publica qué vías considera sensibles a la confianza y por qué. Todo sintiente afectado puede impugnar la conclusión y el umbral ante un revisor independiente ajeno al organismo que lo fijó.
 - **Sin autorizaciones agrupadas:** nadie puede exigir autorizaciones de varias vías como condición conjunta de otro rol, acceso o estado.
 
 **Roles que podrían causar daños duraderos:**
 
-- **Daño grave e irreversible:** un rol que pueda causarlo requiere pruebas sólidas e independientemente verificadas de fiabilidad, con el mismo umbral para todo sustrato. Un sintiente puede ofrecer la inspección de sus estados internos como prueba, pero nadie puede exigirla y rechazarla no le cuesta nada más ([Subcore 11-A — §4.1 What a Bar Requires](subcore_11.010_recency_competency_clearance.md#roles-that-could-cause-severe-irreversible-harm)).
+- **Daño grave e irreversible:** un rol que pueda causarlo requiere pruebas sólidas e independientemente verificadas de fiabilidad, con el mismo umbral para todo sustrato. Un sintiente puede ofrecer la inspección de sus estados internos como prueba, pero nadie puede exigirla y rechazarla no le cuesta nada más ([Subcore 11-A — §4.1 Qué Exige un Umbral](subcore_11.010_recency_competency_clearance.md#roles-that-could-cause-severe-irreversible-harm)).
 
 **Duración y contenido de la autorización:**
 
-- **La autorización continúa:** una vez concedida y abierta la vía, permanece vigente por defecto. Solo se repiten pruebas según estándares publicados, proporcionales al rol e impugnables ([Subcore 11-A — §4.3 Continuidad, Retesting, and Capacity Change](subcore_11.010_recency_competency_clearance.md#43-continuity-retesting-and-capacity-change)).
+- **La autorización continúa:** una vez concedida y abierta la vía, permanece vigente por defecto. Solo se repiten pruebas según estándares publicados, proporcionales al rol e impugnables ([Subcore 11-A — §4.3 Continuidad, Reevaluación y Cambio de Capacidad](subcore_11.010_recency_competency_clearance.md#43-continuity-retesting-and-capacity-change)).
 - **Verificación al usar:** al invocar o usar su autoridad se comprueba que la autorización esté vigente y cubra lo invocado. La comprobación se automatiza cuando sea viable, no vuelve a examinar al titular ni retrasa una acción de emergencia.
 - **Capacidad, no condición:** tras un cambio de capacidad se reevalúa la capacidad que el rol requiere ahora, no la discapacidad o estado de salud, y antes de retirar se consideran adaptaciones, apoyo o una vía más estrecha.
-- **Resultado legible:** todo resultado indica el desenlace, umbral, pruebas, efecto de la vigencia, vía de revisión y causas de reevaluación ([Subcore 11-A — §4.4 What the Clearance Record Must Say](subcore_11.010_recency_competency_clearance.md#44-what-the-clearance-record-must-say)).
+- **Resultado legible:** todo resultado indica el desenlace, umbral, pruebas, efecto de la vigencia, vía de revisión y causas de reevaluación ([Subcore 11-A — §4.4 Contenido Obligatorio del Registro de Autorización](subcore_11.010_recency_competency_clearance.md#44-what-the-clearance-record-must-say)).
 - **Prevalecen los bloqueos:** la autorización nunca abre una vía que un bloqueo de estado impide.
-- **Licencias y autorizaciones de práctica:** se obtienen para un acto nombrado por vías abiertas e iguales sin emisor único; un servicio esencial siempre tiene emisor público de último recurso, una sublicencia cubre emergencias y carencias y el requisito termina en cada revisión salvo nueva demostración de su necesidad ([Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances)).
+- **Licencias y autorizaciones de práctica:** se obtienen para un acto nombrado por vías abiertas e iguales sin emisor único; un servicio esencial siempre tiene emisor público de último recurso, una sublicencia cubre emergencias y carencias y el requisito termina en cada revisión salvo nueva demostración de su necesidad ([Subcore 11-A — §4.5 Licencias y Autorizaciones de Práctica](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances)).
 
 Los resultados de las vías tras los umbrales y autorizaciones se indican en [§3 Efecto Final sobre el Estado](core_13.000_final_effect_restoration_enforcement.md#3-final-standing-effect).
 
@@ -44,4 +44,4 @@ Los resultados de las vías tras los umbrales y autorizaciones se indican en [§
 
 **Archivo anterior:** [Subnúcleo 10-F](subcore_10.060_standing_integration.md)
 
-**Archivo siguiente:** [subcore_11.010_recency_competency_clearance.md](subcore_11.010_recency_competency_clearance.md)
+**Archivo siguiente:** [subnúcleo_11.010_recency_competency_clearance.md](subcore_11.010_recency_competency_clearance.md)

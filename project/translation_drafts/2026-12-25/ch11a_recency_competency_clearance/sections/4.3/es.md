@@ -16,6 +16,6 @@
 
 **Cambio sustancial de capacidad.** La autorización también puede reevaluarse cuando hechos verificados muestran un cambio sustancial de la capacidad que la vía realmente requiere, por ejemplo pérdida de movimiento o lenguaje tras un accidente cerebrovascular, o una condición de salud mental que afecte al juicio necesario para el rol. La reevaluación debe:
 
-- centrarse en la capacidad pertinente al rol tal como es ahora, sin tomar la discapacidad o estado de salud en sí como criterio, conforme a [Chapter Two §3.1.5 Capacidad Actual y Ayuda Proactiva](core_02.000_values_principles.md#315-present-capability-and-proactive-help);
+- centrarse en la capacidad pertinente al rol tal como es ahora, sin tomar la discapacidad o estado de salud en sí como criterio, conforme a [Capítulo Dos §3.1.5 Capacidad Actual y Ayuda Proactiva](core_02.000_values_principles.md#315-present-capability-and-proactive-help);
 - seguir siendo necesaria, proporcional, revisable y compatible con los pisos de accesibilidad y no discriminación de los Capítulos Tres y Cuatro; y
 - considerar adaptaciones, apoyo o una vía más estrecha antes de retirar la autorización, cuando esas opciones preserven la preparación segura.

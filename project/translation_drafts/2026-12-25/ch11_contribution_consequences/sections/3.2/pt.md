@@ -18,23 +18,23 @@ O texto completo está em [Subcore 11-A — §4 Competency Bars and Clearances i
 
 **O que um limiar pode exigir:**
 
-- **Limiares proporcionais:** um limiar exige apenas o preparo necessário à via, dimensionado por seu alcance, dependência alheia e risco previsível; trabalho informal o atende pelo mesmo padrão de uma credencial formal ([Subcore 11-A — §4.1 What a Bar Requires](subcore_11.010_recency_competency_clearance.md#41-what-a-bar-requires)).
+- **Limiares proporcionais:** um limiar exige apenas o preparo necessário à via, dimensionado por seu alcance, dependência alheia e risco previsível; trabalho informal o atende pelo mesmo padrão de uma credencial formal ([Subcore 11-A — §4.1 O Que Exige um Limiar](subcore_11.010_recency_competency_clearance.md#41-what-a-bar-requires)).
 - **Sem barreiras arbitrárias:** limiar ou processo de autorização não pode tornar-se barreira arbitrária, exigência opaca de credenciais, filtro de prestígio, patrocínio interno ou monopólio de canais formais ([Subnúcleo 11-A §4.2 Proteção contra controle indevido de acesso](subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping)).
 - **A sensibilidade à confiança é contestável:** o adotante publica quais vias considera sensíveis à confiança e por quê. Qualquer ser senciente afetado pode contestar a conclusão e o limiar perante revisor independente externo ao órgão que o fixou.
 - **Sem autorizações agrupadas:** ninguém pode exigir autorizações de várias vias como condição conjunta de outro papel, acesso ou estado.
 
 **Papéis que podem causar dano duradouro:**
 
-- **Dano grave e irreversível:** um papel capaz de causá-lo exige provas fortes e independentemente verificadas de confiabilidade, no mesmo limiar para todo substrato. Um ser senciente pode oferecer inspeção de seus estados internos como prova, mas ninguém pode exigi-la e recusá-la nada mais lhe custa ([Subcore 11-A — §4.1 What a Bar Requires](subcore_11.010_recency_competency_clearance.md#roles-that-could-cause-severe-irreversible-harm)).
+- **Dano grave e irreversível:** um papel capaz de causá-lo exige provas fortes e independentemente verificadas de confiabilidade, no mesmo limiar para todo substrato. Um ser senciente pode oferecer inspeção de seus estados internos como prova, mas ninguém pode exigi-la e recusá-la nada mais lhe custa ([Subcore 11-A — §4.1 O Que Exige um Limiar](subcore_11.010_recency_competency_clearance.md#roles-that-could-cause-severe-irreversible-harm)).
 
 **Duração e conteúdo da autorização:**
 
-- **A autorização continua:** uma vez concedida e aberta a via, permanece em vigor por padrão. Novos testes só ocorrem segundo padrões publicados, proporcionais ao papel e contestáveis ([Subcore 11-A — §4.3 Continuidade, Retesting, and Capacity Change](subcore_11.010_recency_competency_clearance.md#43-continuity-retesting-and-capacity-change)).
+- **A autorização continua:** uma vez concedida e aberta a via, permanece em vigor por padrão. Novos testes só ocorrem segundo padrões publicados, proporcionais ao papel e contestáveis ([Subcore 11-A — §4.3 Continuidade, Novos Testes e Mudança de Capacidade](subcore_11.010_recency_competency_clearance.md#43-continuity-retesting-and-capacity-change)).
 - **Verificação no uso:** ao invocar ou usar sua autoridade, verifica-se se a autorização vigora e cobre o que se alega. A verificação é automatizada quando viável, não retesta o titular e não atrasa ação de emergência.
 - **Capacidade, não condição:** após mudança de capacidade, a reavaliação examina a capacidade exigida agora pelo papel, e considera adaptação, apoio ou via mais estreita antes da retirada.
-- **Resultado legível:** cada resultado informa o desfecho, limiar, provas, efeito da atualidade, via de revisão e gatilhos de reavaliação ([Subcore 11-A — §4.4 What the Clearance Record Must Say](subcore_11.010_recency_competency_clearance.md#44-what-the-clearance-record-must-say)).
+- **Resultado legível:** cada resultado informa o desfecho, limiar, provas, efeito da atualidade, via de revisão e gatilhos de reavaliação ([Subcore 11-A — §4.4 Conteúdo Obrigatório do Registro de Autorização](subcore_11.010_recency_competency_clearance.md#44-what-the-clearance-record-must-say)).
 - **Bloqueios prevalecem:** autorização nunca abre via impedida por bloqueio de estado.
-- **Licenças e autorizações de prática:** obtêm-se para ato nomeado por vias abertas e iguais sem emissor único; serviço essencial sempre tem emissor público de último recurso, sublicença cobre emergências e escassez, e a exigência termina a cada revisão salvo nova demonstração de necessidade ([Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances)).
+- **Licenças e autorizações de prática:** obtêm-se para ato nomeado por vias abertas e iguais sem emissor único; serviço essencial sempre tem emissor público de último recurso, sublicença cobre emergências e escassez, e a exigência termina a cada revisão salvo nova demonstração de necessidade ([Subcore 11-A — §4.5 Licenças e Autorizações de Prática](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances)).
 
 Os resultados das vias após limiares e autorizações constam em [§3 Efeito Final sobre o Estado](core_13.000_final_effect_restoration_enforcement.md#3-final-standing-effect).
 
@@ -44,4 +44,4 @@ Os resultados das vias após limiares e autorizações constam em [§3 Efeito Fi
 
 **Arquivo anterior:** [Subnúcleo 10-F](subcore_10.060_standing_integration.md)
 
-**Próximo arquivo:** [subcore_11.010_recency_competency_clearance.md](subcore_11.010_recency_competency_clearance.md)
+**Próximo arquivo:** [subnúcleo_11.010_recency_competency_clearance.md](subcore_11.010_recency_competency_clearance.md)

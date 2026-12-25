@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">İzleme</span></strong></summary>
 
-- Önceki aşama: [Chương Mười một §3.2 Ngưỡng và xác nhận năng lực](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances).
+- Önceki aşama: [On Birinci Bölüm §3.2 Yetkinlik Eşikleri ve Onayları](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances).
 - Birlikte oku: [Madde XIII-D](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Uygulama Lisansları ve Onayları*).
 
 </details>

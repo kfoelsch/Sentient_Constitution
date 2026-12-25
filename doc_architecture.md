@@ -1750,8 +1750,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
 
-**Two thousand four hundred and thirty-fourth move (Draft Chapter Nine Subcore 9-D, custodian, asked in session, 2026-12-25, translation drafts only).** Added the [Subcore 9-D sections](project/translation_drafts/2026-12-25/ch09d_forum_process_outcomes/README.md) in all 19 locales. The tracker records source and draft hashes and coverage. Published translations and rules remain unchanged. Committed.
-
 **Two thousand four hundred and thirty-fifth move (Emergency sections become top-level sections, custodian, asked in session, 2026-12-25, structure and cites only).** Every binding section about an emergency that sat below the top level of its file now has its own numbered section, and the sections after it moved down one number. No rule changed meaning.
 
 - **[Subcore 7-Y §5 Emergency Thresholds](subcore_07.250_public_health_office.md#5-emergency-thresholds):** was §4.4. It has four subsections: the thresholds, starting early, the preventive measures schedule, and certifying a crossing.
@@ -1907,5 +1905,7 @@ No limit was dropped. Committed.
 **Two thousand four hundred and eighty-second move (Draft Subcore 11-A recency and competency clearance, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 4, 4.1, 4.2, 4.3, 4.4 of [Subcore 11-A recency and competency clearance](project/translation_drafts/2026-12-25/ch11a_recency_competency_clearance/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand four hundred and eighty-third move (Draft Subcore 11-A recency and competency clearance, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 4.5 of [Subcore 11-A recency and competency clearance](project/translation_drafts/2026-12-25/ch11a_recency_competency_clearance/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand four hundred and eighty-fourth move (Draft Subcore 11-A recency and competency clearance, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 4.6 of [Subcore 11-A recency and competency clearance](project/translation_drafts/2026-12-25/ch11a_recency_competency_clearance/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Also corrected Hindi overview text and localized cross-reference captions in the draft batches. Published translations and rules remain unchanged. Committed.
 
 **Next file:** [README.md](README.md)

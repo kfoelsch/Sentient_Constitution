@@ -54,7 +54,7 @@
 **Cách đạt và sử dụng:**
 
 - **Lộ trình mở và không độc quyền:**
-  - Tiêu chí theo [Chương Mười Một §3.2 Rào cản và Thông qua Năng lực](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances): công bố, tương xứng và có thể tranh chấp.
+  - Tiêu chí theo [Chương Mười một §3.2 Ngưỡng và xác nhận năng lực](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances): công bố, tương xứng và có thể tranh chấp.
   - Kỳ thi, hồ sơ năng lực, học việc, kinh nghiệm được đồng đẳng xác minh và xác nhận từ thẩm quyền khác được tính trên bằng chứng ngang nhau.
   - Nhiều bên cấp độc lập có thể cấp giấy phép hoặc xác nhận, không bên nào là đường duy nhất.
   - Người hành nghề đương nhiệm không được kiểm soát hội đồng đặt tiêu chí hay cơ quan quản trị bên cấp.

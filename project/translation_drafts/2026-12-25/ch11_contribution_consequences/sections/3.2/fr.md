@@ -18,23 +18,23 @@ Le texte intégral figure dans [Subcore 11-A — §4 Competency Bars and Clearan
 
 **Ce qu’un seuil peut demander :**
 
-- **Seuils proportionnés :** un seuil exige seulement la préparation nécessaire au parcours, adaptée à sa portée, à la dépendance d’autrui et au risque prévisible. Le travail informel y répond selon la même norme qu’un titre formel ([Subcore 11-A — §4.1 What a Bar Requires](subcore_11.010_recency_competency_clearance.md#41-what-a-bar-requires)).
+- **Seuils proportionnés :** un seuil exige seulement la préparation nécessaire au parcours, adaptée à sa portée, à la dépendance d’autrui et au risque prévisible. Le travail informel y répond selon la même norme qu’un titre formel ([Subcore 11-A — §4.1 Ce qu’exige un seuil](subcore_11.010_recency_competency_clearance.md#41-what-a-bar-requires)).
 - **Sans exclusion arbitraire :** un seuil ou processus d’habilitation ne peut devenir exclusion arbitraire, exigence opaque de titres, sélection par prestige, parrainage interne ou monopole des voies formelles ([Sous-noyau 11-A §4.2 Protection contre le filtrage abusif](subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping)).
 - **La sensibilité à la confiance est contestable :** l’adoptant publie les parcours qu’il juge sensibles à la confiance et ses raisons. Tout être sentient concerné peut contester cette conclusion et le seuil devant un examinateur indépendant extérieur à l’organisme qui l’a fixé.
 - **Sans habilitations groupées :** nul ne peut exiger des habilitations de plusieurs parcours comme condition conjointe d’un autre rôle, accès ou statut.
 
 **Rôles pouvant causer un préjudice durable :**
 
-- **Préjudice grave et irréversible :** un rôle susceptible de le causer exige des preuves solides de fiabilité, vérifiées indépendamment, selon le même seuil pour tout substrat. Un être sentient peut proposer l’inspection de ses états internes comme preuve, mais nul ne peut l’exiger et le refus n’entraîne aucun autre coût ([Subcore 11-A — §4.1 What a Bar Requires](subcore_11.010_recency_competency_clearance.md#roles-that-could-cause-severe-irreversible-harm)).
+- **Préjudice grave et irréversible :** un rôle susceptible de le causer exige des preuves solides de fiabilité, vérifiées indépendamment, selon le même seuil pour tout substrat. Un être sentient peut proposer l’inspection de ses états internes comme preuve, mais nul ne peut l’exiger et le refus n’entraîne aucun autre coût ([Subcore 11-A — §4.1 Ce qu’exige un seuil](subcore_11.010_recency_competency_clearance.md#roles-that-could-cause-severe-irreversible-harm)).
 
 **Durée et contenu de l’habilitation :**
 
-- **L’habilitation continue :** une fois accordée et le parcours ouvert, elle reste en vigueur par défaut. Les nouveaux tests suivent uniquement des normes publiées, proportionnées au rôle et contestables ([Subcore 11-A — §4.3 Continuité, Retesting, and Capacity Change](subcore_11.010_recency_competency_clearance.md#43-continuity-retesting-and-capacity-change)).
+- **L’habilitation continue :** une fois accordée et le parcours ouvert, elle reste en vigueur par défaut. Les nouveaux tests suivent uniquement des normes publiées, proportionnées au rôle et contestables ([Subcore 11-A — §4.3 Continuité, nouveaux tests et changement de capacité](subcore_11.010_recency_competency_clearance.md#43-continuity-retesting-and-capacity-change)).
 - **Vérification à l’usage :** dès que son autorité est invoquée ou utilisée, on vérifie que l’habilitation est en vigueur et couvre ce qui est invoqué. Cette vérification est automatisée si possible, ne reteste pas le titulaire et ne retarde pas un acte d’urgence.
 - **Capacité, pas affection :** après un changement de capacité, la réévaluation examine la capacité actuellement requise par le rôle, et prend en compte les aménagements, le soutien ou un parcours plus étroit avant le retrait.
-- **Résultat lisible :** chaque résultat indique l’issue, le seuil, les preuves, l’effet de l’actualité, la voie d’examen et les déclencheurs de réévaluation ([Subcore 11-A — §4.4 What the Clearance Record Must Say](subcore_11.010_recency_competency_clearance.md#44-what-the-clearance-record-must-say)).
+- **Résultat lisible :** chaque résultat indique l’issue, le seuil, les preuves, l’effet de l’actualité, la voie d’examen et les déclencheurs de réévaluation ([Subcore 11-A — §4.4 Contenu obligatoire du registre d’habilitation](subcore_11.010_recency_competency_clearance.md#44-what-the-clearance-record-must-say)).
 - **Les verrous prévalent :** une habilitation n’ouvre jamais un parcours bloqué par un verrou de statut.
-- **Licences et habilitations de pratique :** elles s’obtiennent pour un acte nommé par des voies ouvertes et égales sans émetteur unique ; un service essentiel dispose toujours d’un émetteur public de dernier recours, une sous-licence couvre urgences et pénuries, et l’exigence prend fin à chaque examen sauf si sa nécessité est démontrée à nouveau ([Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances)).
+- **Licences et habilitations de pratique :** elles s’obtiennent pour un acte nommé par des voies ouvertes et égales sans émetteur unique ; un service essentiel dispose toujours d’un émetteur public de dernier recours, une sous-licence couvre urgences et pénuries, et l’exigence prend fin à chaque examen sauf si sa nécessité est démontrée à nouveau ([Subcore 11-A — §4.5 Licences et habilitations de pratique](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances)).
 
 Les résultats des parcours après application des seuils et habilitations figurent dans [§3 Effet final sur le statut](core_13.000_final_effect_restoration_enforcement.md#3-final-standing-effect).
 
@@ -44,4 +44,4 @@ Les résultats des parcours après application des seuils et habilitations figur
 
 **Fichier précédent :** [Sous-noyau 10-F](subcore_10.060_standing_integration.md)
 
-**Fichier suivant :** [subcore_11.010_recency_competency_clearance.md](subcore_11.010_recency_competency_clearance.md)
+**Fichier suivant :** [sous-noyau_11.010_recency_competency_clearance.md](subcore_11.010_recency_competency_clearance.md)
