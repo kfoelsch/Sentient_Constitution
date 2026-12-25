@@ -12935,32 +12935,108 @@
       "source_anchor": "#article-xxiii-e-creative-and-expressive-works",
       "source_file_sha256": "a21ef7070b1a46eb48e5e93895cafbffe813b077914593b6b1a5cb8d10877cb5",
       "source_section_sha256": "dae4280dcb5bb7713ace01a0d26d1c1193b4e900da9152e3bf87c4035ca26fe1",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-e-creative-and-expressive-works/ar.md",
+          "draft_sha256": "b20106c2a9c9ce5584e93d417a52f6d3942a579fef6a37edbb3674e1c4f19b29"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-e-creative-and-expressive-works/bn.md",
+          "draft_sha256": "8abbf8cfa431b157d54fe86fff3ca571c42dab0621509dad3c9870d0d4b1def2"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-e-creative-and-expressive-works/es.md",
+          "draft_sha256": "ff698ea61248e6431fef4e9277e06dc2640d6631981b92295f93e85180f5d263"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-e-creative-and-expressive-works/fa.md",
+          "draft_sha256": "2e757591aafe8efc4ca8a714ca8487ba90885ae42a2fe111c7b9cac60b064f6c"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-e-creative-and-expressive-works/fr.md",
+          "draft_sha256": "a0893d3d977f478380cb079128f5a009529d52a1a81b109b0e9be1eeeaa2d6cd"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-e-creative-and-expressive-works/hi.md",
+          "draft_sha256": "674d5275276301f86abab7e17ed8149667be7f3b06d535daa33e77ad1b14cd92"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-e-creative-and-expressive-works/id.md",
+          "draft_sha256": "67bce876619e905db21cc67ca85690e1eeb459227b303083a0cf803fada9d002"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-e-creative-and-expressive-works/ja.md",
+          "draft_sha256": "d46bcfdb95b70a021407556cfb02e923fc87f7b9469ebdef54864834cb2d25e2"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-e-creative-and-expressive-works/ko.md",
+          "draft_sha256": "72ac962fef0f958190b63ce3149ed362a1ea4b0e21d2084882cc456745dedc14"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-e-creative-and-expressive-works/mr.md",
+          "draft_sha256": "afe5a52ae140a3ac2aa4602c29a99e88f647ab90a4a71294dac65e0d373014cf"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-e-creative-and-expressive-works/pt.md",
+          "draft_sha256": "de1fe18353585eede559f80e7cff6139faefe7a69e89c1ec988b2632d30889b5"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-e-creative-and-expressive-works/ru.md",
+          "draft_sha256": "747cbcaef6add01a0a6db2521acbcef3586efb76a7478c8c5fa92a44854711f8"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-e-creative-and-expressive-works/ta.md",
+          "draft_sha256": "500c7b60fbe6d7aa350c5f4d02c2ecea9d8e78de285569fccff804f8f9c4ac69"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-e-creative-and-expressive-works/te.md",
+          "draft_sha256": "e3dd12428f941a4d63f0a1d0ef59c5878774077ac10cbd14eedd1873c7553600"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-e-creative-and-expressive-works/th.md",
+          "draft_sha256": "4f80392242e1e771e5a0a68bd0f2c046f8bafe08fad2e714615dd146214672fa"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-e-creative-and-expressive-works/tr.md",
+          "draft_sha256": "e6da34092535a4e2c0d75d6a512b514074090eaee0d179a5def00b2c7c393ed7"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-e-creative-and-expressive-works/ur.md",
+          "draft_sha256": "df0d61226e3879118b425623bc7d6c0c4c8b653f2820484407978a2835c09921"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-e-creative-and-expressive-works/vi.md",
+          "draft_sha256": "695e8ef68bbc6ebcfa1d941474f9a2a0271ca293aef0c66a8a8acfe616cd0e67"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_030_rights_part_d/article-xxiii-e-creative-and-expressive-works/zh.md",
+          "draft_sha256": "f7afe9028354bd88a63d3bcf67521ed549267522df23ba1e75393a8baa5a331c"
+        }
+      }
     },
     "article-xxiii-f-inventions-processes-and-functional-systems": {
       "source_file": "core_04.030_rights_part_d.md",
@@ -13770,32 +13846,108 @@
       "source_anchor": "#article-xxix-justice-after-verified-violation",
       "source_file_sha256": "8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5",
       "source_section_sha256": "c38e38cc1f128caf03549b8f13f9b1a172578d5920abab55947403855dad6418",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-justice-after-verified-violation/ar.md",
+          "draft_sha256": "cc82513281e8e33ae2c505c9ec8e26e8e948cf9e3d7a4009ec348a3e2b33b945"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-justice-after-verified-violation/bn.md",
+          "draft_sha256": "4e59df9424ca41f207494a20692dd8d368a72540dd8b947ce8a77d1443ee661f"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-justice-after-verified-violation/es.md",
+          "draft_sha256": "fc6400788396adf56822fc6cc28754e3716c21a865ef7a3d6d3188a93451d7fd"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-justice-after-verified-violation/fa.md",
+          "draft_sha256": "e746e9b40cf506916648e71eac32e54b6392c55d654097f57e3cad377d9a91bb"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-justice-after-verified-violation/fr.md",
+          "draft_sha256": "227a19321e312dd899b0726e4c8d6175344850b4e5110ac63bf22fb918ceb09d"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-justice-after-verified-violation/hi.md",
+          "draft_sha256": "6968967d42ec238d72eead25590b21d59b79f64113a4e460d83e10edf4bcdcee"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-justice-after-verified-violation/id.md",
+          "draft_sha256": "cd96fbee333053095c10d0bc3dfbf6d280faf869917ce82075511e3cb7217d67"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-justice-after-verified-violation/ja.md",
+          "draft_sha256": "6ca9ed7d4fea28d404b882f22a7b6e5e5b6142868331d13e6bdf1ad66e9a21db"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-justice-after-verified-violation/ko.md",
+          "draft_sha256": "96e2614b8cc372ad8482014d5a5eaf07b124620e95ed0996108959196fb46bd7"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-justice-after-verified-violation/mr.md",
+          "draft_sha256": "398ca0f9145d292aa9566b3d7d6f1290e9d626add4a99ff0ae99f3c932ff7f32"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-justice-after-verified-violation/pt.md",
+          "draft_sha256": "1ca64fecf41dc8252e5cd30448f42fae8323e2c79bb9ce71e339c1bcb73cc44e"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-justice-after-verified-violation/ru.md",
+          "draft_sha256": "eb16034828cbdd2be902690f8ef0dd5fb2441055473f9b896a16deec5886ef13"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-justice-after-verified-violation/ta.md",
+          "draft_sha256": "94ca55ac35d1df6772733276b103b60206a3c5e94ac9fd48ae2d541cc438327e"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-justice-after-verified-violation/te.md",
+          "draft_sha256": "d95ba1c698fd57e34a6666ebe6bf76c1d91a04576a27cc7bdaf77b4c3274029a"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-justice-after-verified-violation/th.md",
+          "draft_sha256": "4bd5723a1f56df943c397167d22b76d3e69df5b0b5fa6067e317002ede44ebf1"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-justice-after-verified-violation/tr.md",
+          "draft_sha256": "50b4dd2e3baaeeae9d52587836ea413407e3f730f70ac277636b5900216cb716"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-justice-after-verified-violation/ur.md",
+          "draft_sha256": "1d01b72f57121cec29bb14833ca08c90b046b06ff1423d5974574273fad8a1cb"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-justice-after-verified-violation/vi.md",
+          "draft_sha256": "746f9021a2c43a926327dd867520cc2e8fd8dc61b48cbb55084ceede38b6f984"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-justice-after-verified-violation/zh.md",
+          "draft_sha256": "d720749a386c7cf8b37b687750986dee1cc6b15119127ec096cf606f379f13cd"
+        }
+      }
     },
     "article-xxix-b-restriction-floors": {
       "source_file": "core_04.050_rights_part_f.md",

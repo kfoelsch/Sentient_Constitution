@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2217–2306
+# Archived doc_architecture move history: moves 2217–2307
 
 Archived on 2026-12-24 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -218,3 +218,9 @@ No definition or rule changed.
 **Two thousand three hundred and fifth move (Name System Alignment Certification among the duties in Subcore 8-A §7.1, custodian, asked in session, 2026-12-24, wording only).** [Subcore 8-A §7.1](../subcore_08.010_system_classification.md#71-duties-by-system-class) now has a certification row in its summary table and a certification entry for each system class. They restate the depth in Subcore 8-A §8.2 and the intervals in Chapter Seventeen §5 (*Review cadence*), which stay the owners. The sources for each duty are grouped in one list. No duty changed.
 
 **Two thousand three hundred and sixth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article I-C: Intergenerational Responsibility](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/ar.md), [Article XXXIII-C: Rights-Floor Attainment Path, Priorities, and Measurement](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
+
+**Two thousand three hundred and seventh move (Test the class duties in SAC and IAC, custodian, chosen on a decision card, 2026-12-24).** Certification tested some of the duties in [Subcore 8-A §7](../subcore_08.010_system_classification.md#7-duties-for-each-system-class) and said nothing of others, such as process monitoring. The custodian chose to add tests to both certifications and to leave the duties where they are:
+
+- **System Alignment Certification:** a new [Subcore 8-B §4.5](../subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class) always runs. It tests each duty in operation, points to the tests that already exist, and makes a duty that exists only on paper a certification defect. Its findings go on the System Certification Record (Subcore 8-E §3.2).
+- **Institutional Alignment Certification:** [item 8 of Subcore 9-A §4](../subcore_09.010_institution_class_evaluation_items.md#4-the-eight-evaluation-items) now also tests the monitoring of the Institution's own processes under Subcore 2-A and, where it is a Critical System Steward, its duties under CS-20.305. The Institutional Certification Record already carries the findings of all eight items.
+- **Matching text:** the process chart, the sub-phase table, the CS-8.315 run sheet, and the pointers in Subcores 8-A and 2-A name the new evaluation.

@@ -122,6 +122,8 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XXXI: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) | 19/19 | drafted_unreviewed |
 | [Article IX-B: Experiential and Derived Data Rights](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) | 19/19 | drafted_unreviewed |
 | [Article XXX: Timely Retrospective Review and Restorative Alignment](core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment) | 19/19 | drafted_unreviewed |
+| [Article XXIX: Justice After Verified Violation](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation) | 19/19 | drafted_unreviewed |
+| [Article XXIII-E: Creative and Expressive Works](core_04.030_rights_part_d.md#article-xxiii-e-creative-and-expressive-works) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
@@ -163,7 +165,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XX: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship) | 0/19 | needs_comparison |
 | [Article XXIII: Innovation, Experimentation, and Creative Freedom](core_04.030_rights_part_d.md#article-xxiii-innovation-experimentation-and-creative-freedom) | 0/19 | needs_comparison |
 | [Article XXIII-D: Innovation Reward, Disclosure, and Anti-Enclosure](core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) | 0/19 | needs_comparison |
-| [Article XXIII-E: Creative and Expressive Works](core_04.030_rights_part_d.md#article-xxiii-e-creative-and-expressive-works) | 0/19 | needs_comparison |
 | [Article XXIV: Interoperability, Portability, and Exit Integrity](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) | 0/19 | needs_comparison |
 | [Article XXV: Movement, Migration, Refuge, and Non-Statelessness](core_04.040_rights_part_e.md#article-xxv-movement-migration-refuge-and-non-statelessness) | 0/19 | needs_comparison |
 | [Article XXV-B: Refuge from Non-Compliance](core_04.040_rights_part_e.md#article-xxv-b-refuge-from-non-compliance) | 0/19 | needs_comparison |
@@ -185,7 +186,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XXVIII-E: Contribution, Competency Bars, and Gated-Pathway Eligibility](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) | 0/19 | needs_comparison |
 | [Article XXVIII-F: Violations and Standing Locks](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) | 0/19 | needs_comparison |
 | [Article XXVIII-G: Voting and Special Locks](core_04.050_rights_part_f.md#article-xxviii-g-voting-and-special-locks) | 0/19 | needs_comparison |
-| [Article XXIX: Justice After Verified Violation](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation) | 0/19 | needs_comparison |
 | [Article XXIX-B: Restriction Floors](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) | 0/19 | needs_comparison |
 | [Article XXIX-C: Restraint of Movement, House Arrest, and Imprisonment](core_04.050_rights_part_f.md#article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment) | 0/19 | needs_comparison |
 | [Article XXIX-E: Suspension](core_04.050_rights_part_f.md#article-xxix-e-suspension) | 0/19 | needs_comparison |
