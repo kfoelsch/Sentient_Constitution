@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2409
+# Archived doc_architecture move history: moves 2296–2410
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -275,3 +275,5 @@ No rule changed.
 **Two thousand four hundred and eighth move (Household purchasing power, custodian, asked in session, 2026-12-25, wording only).** Section 3 of the [revised manifesto](../project/MANIFESTO_REVISED.md) asks whether households can afford food, transportation, utilities, care, and other necessities. It distinguishes changes in living costs from the deductions in the recession test. No rule changed.
 
 **Two thousand four hundred and ninth move (Make the challenge guide usable, custodian, asked in session, 2026-12-25, reader guidance only).** Rebuilt [E15](../implementation/adoption/easy_entry/E15_cannot_find_the_door.md) around a first contact, urgent needs, and four common obstacles. Replaced the blank-header table with a link to the figures, added sample wording, and separated current options from proposed protections. No rule changed.
+
+**Two thousand four hundred and tenth move (Extend Chapter Seven translation coverage, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Chapter opening](../project/translation_drafts/2026-12-25/ch07_independent_bodies/sections/chapter/ar.md), [§1](../project/translation_drafts/2026-12-25/ch07_independent_bodies/sections/1/ar.md), [§2](../project/translation_drafts/2026-12-25/ch07_independent_bodies/sections/2/ar.md). The Chapter Seven tracker records source and draft hashes and locale coverage. Published translations remain unchanged. No rule changed. Committed.

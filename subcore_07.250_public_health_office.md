@@ -487,7 +487,7 @@ The office treats mental health as part of health on these terms:
 
 <br>
 
-*In plain terms: everyone gets the chance to learn how minds work: the signs of common conditions, how fear, shame, and reward shape what we do, what trauma and assault do to a sentient, and how to tell a healthy relationship or place from a harmful one. It is free, it is never forced, and no one is judged by it.*
+*In plain terms: everyone gets the chance to learn how minds work: the signs of common conditions, how fear, shame, and reward shape what we do and choose, what trauma and assault do to a sentient, and how to tell a healthy relationship or place from a harmful one. It is free, it is never forced, and no one is judged by it.*
 
 Knowing one's own mind, and what helps or harms it, is a foundation for every life and every society. The office makes sure that every sentient can learn it, as part of [Article IV-B](core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*), under the five subsections below.
 
@@ -497,12 +497,17 @@ Knowing one's own mind, and what helps or harms it, is a foundation for every li
 Every sentient can learn how minds and bodies react to life, and to harm:
 
 - **Common conditions:** the signs of traumatic stress, anxiety, depression, addiction, and other common disorders, how they differ from ordinary distress, and that help works;
-- **How minds shield themselves:** how denial, avoidance, and numbing protect against pain, and how they can keep a sentient from seeing harm or seeking help; and
+- **How minds shield themselves:** how denial, avoidance, and numbing protect against pain, and how they can keep a sentient from seeing harm or seeking help;
 - **Conditioning:** how repeated experience teaches the mind and the body to react before thinking, and how that shapes daily life, including how a sentient feels about learning and solving problems:
   - **By fear, shame, or pain:** a sentient shamed for its mistakes may come to dread learning, or freeze at a hard problem;
   - **By reward:** encouragement, success, and shared joy, met again and again, teach a sentient to seek out what brought them, so that effort, curiosity, and hard problems come to feel good in themselves. Affection or gifts given and withheld without warning can also bind a sentient to someone who harms it;
   - **Safety and trust come first:** a reward teaches only when the sentient feels safe, and trusts enough to feel the reward as good. To a sentient who feels threatened, praise can feel like pressure, a trick, or a debt, so safety and trust are built before any reward can work; and
-  - **It can change:** what was learned this way can be relearned, with safety, patience, and help where needed. It takes real effort, and usually more of it the deeper and longer the past trauma was. Needing more time or help reflects what a sentient lived through, not weakness or a lack of will.
+  - **It can change:** what was learned this way can be relearned, with safety, patience, and help where needed. It takes real effort, and usually more of it the deeper and longer the past trauma was. Needing more time or help reflects what a sentient lived through, not weakness or a lack of will; and
+- **Choosing what feels least bad:** many sentients, and perhaps most humans today, decide mainly by what will hurt least right now, and not by what they value or hope for:
+  - **Where it leads:** choices made from this footing are unlikely to be healthy. They tend to bring relief now and more trouble later, such as avoiding a hard talk or staying in a harmful place;
+  - **Why good habits slip:** a new habit is hard to keep while the feelings beneath it still pull toward relief. Slipping is common, and it is no proof of weakness;
+  - **Being realistic about change:** expecting quick or easy change causes suffering of its own, because each setback then feels like failure. It matters even more to be honest about how much effort change takes, so that a sentient can plan for it, pace itself, and get support that lasts; and
+  - **When every choice is bad:** sometimes the least bad choice is the best one there is. Then the conditions need to change, and not only the sentient.
 
 <a id="92-trauma-and-its-effects"></a>
 #### 9.2 Trauma and Its Effects

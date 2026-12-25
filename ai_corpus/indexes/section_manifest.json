@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-25T16:46:49+00:00",
+  "generated_at": "2026-12-25T17:59:45+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1915,9 +1915,9 @@
       ]
     },
     "subcore_07.250_public_health_office.md": {
-      "total_lines": 706,
+      "total_lines": 711,
       "sections": [
-        {"header":"SUBCORE 7-Y: PUBLIC HEALTH OFFICE","level":1,"line_start":2,"line_end":706,"anchor":"#subcore-7-y-public-health-office"},
+        {"header":"SUBCORE 7-Y: PUBLIC HEALTH OFFICE","level":1,"line_start":2,"line_end":711,"anchor":"#subcore-7-y-public-health-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":83,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Health Office Exists","level":3,"line_start":84,"line_end":118,"anchor":"#2-why-the-public-health-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":119,"line_end":153,"anchor":"#3-independence-and-placement"},
@@ -1948,17 +1948,17 @@
         {"header":"8.2 Removing Barriers","level":4,"line_start":435,"line_end":444,"anchor":"#82-removing-barriers"},
         {"header":"8.3 Community Programs","level":4,"line_start":445,"line_end":460,"anchor":"#83-community-programs"},
         {"header":"8.4 Mental Health","level":4,"line_start":461,"line_end":477,"anchor":"#84-mental-health"},
-        {"header":"9. Mental Health Education","level":3,"line_start":478,"line_end":564,"anchor":"#9-mental-health-education"},
-        {"header":"9.1 The Mind and the Body","level":4,"line_start":495,"line_end":507,"anchor":"#91-the-mind-and-the-body"},
-        {"header":"9.2 Trauma and Its Effects","level":4,"line_start":508,"line_end":524,"anchor":"#92-trauma-and-its-effects"},
-        {"header":"9.3 Relationships and Environments","level":4,"line_start":525,"line_end":538,"anchor":"#93-relationships-and-environments"},
-        {"header":"9.4 How It Reaches Everyone","level":4,"line_start":539,"line_end":547,"anchor":"#94-how-it-reaches-everyone"},
-        {"header":"9.5 How It Stays Safe","level":4,"line_start":548,"line_end":564,"anchor":"#95-how-it-stays-safe"},
-        {"header":"10. Public Guidance","level":3,"line_start":565,"line_end":585,"anchor":"#10-public-guidance"},
-        {"header":"11. Limits on Its Power","level":3,"line_start":586,"line_end":607,"anchor":"#11-limits-on-its-power"},
-        {"header":"12. Working with Other Bodies","level":3,"line_start":608,"line_end":638,"anchor":"#12-working-with-other-bodies"},
-        {"header":"13. Records, Audit, and Challenge","level":3,"line_start":639,"line_end":664,"anchor":"#13-records-audit-and-challenge"},
-        {"header":"14. Statistical Process Control","level":3,"line_start":665,"line_end":706,"anchor":"#14-statistical-process-control"}
+        {"header":"9. Mental Health Education","level":3,"line_start":478,"line_end":569,"anchor":"#9-mental-health-education"},
+        {"header":"9.1 The Mind and the Body","level":4,"line_start":495,"line_end":512,"anchor":"#91-the-mind-and-the-body"},
+        {"header":"9.2 Trauma and Its Effects","level":4,"line_start":513,"line_end":529,"anchor":"#92-trauma-and-its-effects"},
+        {"header":"9.3 Relationships and Environments","level":4,"line_start":530,"line_end":543,"anchor":"#93-relationships-and-environments"},
+        {"header":"9.4 How It Reaches Everyone","level":4,"line_start":544,"line_end":552,"anchor":"#94-how-it-reaches-everyone"},
+        {"header":"9.5 How It Stays Safe","level":4,"line_start":553,"line_end":569,"anchor":"#95-how-it-stays-safe"},
+        {"header":"10. Public Guidance","level":3,"line_start":570,"line_end":590,"anchor":"#10-public-guidance"},
+        {"header":"11. Limits on Its Power","level":3,"line_start":591,"line_end":612,"anchor":"#11-limits-on-its-power"},
+        {"header":"12. Working with Other Bodies","level":3,"line_start":613,"line_end":643,"anchor":"#12-working-with-other-bodies"},
+        {"header":"13. Records, Audit, and Challenge","level":3,"line_start":644,"line_end":669,"anchor":"#13-records-audit-and-challenge"},
+        {"header":"14. Statistical Process Control","level":3,"line_start":670,"line_end":711,"anchor":"#14-statistical-process-control"}
       ]
     },
     "subcore_08.010_system_classification.md": {
