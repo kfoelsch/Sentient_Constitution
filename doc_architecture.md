@@ -1752,8 +1752,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
 
-**Two thousand four hundred and fifty-sixth move (Never a weapon explained, custodian, asked in session, 2026-12-25, wording).** *Never a weapon* in [Subcore 7-Y §9.5 How It Stays Safe](subcore_07.250_public_health_office.md#95-how-it-stays-safe) now gives examples of what it rules out, says what is owed instead, and keeps room for honest concern. Committed.
-
 **Two thousand four hundred and fifty-seventh move (Draft Subcore 10-B standing records, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 4.3, 4.4, 4.5, 4.6, 4.7, 4.7.1, 4.7.2, 4.7.3, 5, 5.1, 5.2 of [Subcore 10-B](project/translation_drafts/2026-12-25/ch10b_standing_records/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand four hundred and fifty-eighth move (Mental health is no excuse for bullying, custodian, asked in session, 2026-12-25, meaning added).** [Harassment and Bullying](definitions/harm_and_proportionality.md#defa14-harassment-and-bullying) now covers using a sentient's mental health, real or claimed, to discredit or silence them. It is weighed in the assessment, is no excuse for a pattern, and is no ground to set a complaint aside. Honest concern stays out of scope. Subcore 7-Y §9.5 points to it. Committed.
@@ -1898,5 +1896,7 @@ No corpus text or audit rules changed.
 **Two thousand five hundred and fourth move (Draft Subcore 12-A special locks, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings chapter, 1, 2, 3, 3.1 of [Subcore 12-A special locks](project/translation_drafts/2026-12-25/ch12a_special_locks/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand five hundred and fifth move (Draft Subcore 12-A special locks, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 3.2 of [Subcore 12-A special locks](project/translation_drafts/2026-12-25/ch12a_special_locks/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and sixth move (Draft Subcore 12-A special locks, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 3.3 of [Subcore 12-A special locks](project/translation_drafts/2026-12-25/ch12a_special_locks/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Next file:** [README.md](README.md)

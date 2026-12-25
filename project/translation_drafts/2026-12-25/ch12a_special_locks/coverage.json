@@ -645,6 +645,109 @@
           "draft_sha256": "8586ba29734d2a15cd3a4c429c8bb3723866d0f3403b9398f7a91834e50e50fe"
         }
       }
+    },
+    "3.3": {
+      "source_title": "3.3 Institutional Authority Standing Lock",
+      "source_anchor": "33-institutional-authority-standing-lock",
+      "source_section_sha256": "73c65d5fdb475b3af836fa90fb7cc5462b55262bcfb06eadc7cbb158b01a022a",
+      "status": "drafted_unreviewed",
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.3/ar.md",
+          "draft_sha256": "39345555ef2000d931bbefde7550437aa027bf3dfc735bc4f3d0a323fd414361"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.3/bn.md",
+          "draft_sha256": "29d7a34cb6dd6ca80f5a2071fb784ff669eea05475d6b8578c0918944d5e04c0"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.3/es.md",
+          "draft_sha256": "9a1b11a2f4cd2b6fccc18a32b912828a77869ce0bf616b1356a78d1b67756bfb"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.3/fa.md",
+          "draft_sha256": "df50486e1c511206b383a73c74ac43c35314b06941cae3a7e23f342459ed120d"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.3/fr.md",
+          "draft_sha256": "2f44be35e5473c00427897de3e1dacbf5be5d468a6a387caffbc161ee7da26ba"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.3/hi.md",
+          "draft_sha256": "6a8bc64800a9c5b4597403459e9a4ed58db55e55676ecbbc13f09afd6142d500"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.3/id.md",
+          "draft_sha256": "cf8004b53af25ac74c43090f9ffa08141abab7742440da9f8131b6b601939e09"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.3/ja.md",
+          "draft_sha256": "eb027dbc3000a718949f31e7ddb3bd1127e8e687ea380335462234c257fbca17"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.3/ko.md",
+          "draft_sha256": "5e5ee734ae47f8c6080e43e27b9327c5c5fd49fa77ad61b86e9da5a8863757c5"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.3/mr.md",
+          "draft_sha256": "16779a5b27f4d57ebef451c5c1e00b01bebfb28ab8265a769302c23371a9d5ad"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.3/pt.md",
+          "draft_sha256": "671f08312879df2cf5f7efaed901a6369e20482879349b1a8e526c7d36c0c1ff"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.3/ru.md",
+          "draft_sha256": "39a01feb631e6b5e2eaad7f0d964bc9e1a9ce88a3363b86e1adf59007c95c255"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.3/ta.md",
+          "draft_sha256": "c2f22ba2034a8cfea123640bd8cce017356b1cddb8a455c20f5c856532146ff0"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.3/te.md",
+          "draft_sha256": "35cb98786167d9359c354f60332c59230746f725343164d6fce01b079b83dbc6"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.3/th.md",
+          "draft_sha256": "cd1d6a552d52437e1d1fb2cba17e4455a385ee701eecf706eb425573a833e781"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.3/tr.md",
+          "draft_sha256": "0354c05787036bb350f5859f24279e0e2cf0f4437f0c78240ce17da7ca67d5aa"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.3/ur.md",
+          "draft_sha256": "29c516c3403a03194ea20f18247c274be4a01193ebf5294c76f348682a51d683"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.3/vi.md",
+          "draft_sha256": "56227417eb05b67e074d864b75761263e31fa4561dfeb4bb797998925fc301f1"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3.3/zh.md",
+          "draft_sha256": "1eeccd5a5891f2d4d3aade5da835a846a085fa163eaae17a33b0a32e10b84da4"
+        }
+      }
     }
   }
 }
