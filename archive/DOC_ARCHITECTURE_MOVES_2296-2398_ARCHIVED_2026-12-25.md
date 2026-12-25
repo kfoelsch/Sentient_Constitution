@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2397
+# Archived doc_architecture move history: moves 2296–2398
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -245,3 +245,5 @@ No rule changed.
 No rule changed.
 
 **Two thousand three hundred and ninety-seventh move (Split the personal-services example in Subcore 8-A §10 into sub-bullets, custodian, asked in session, 2026-12-25, wording only).** The custodian asked for sub-bullets. In [Subcore 8-A §10](../subcore_08.010_system_classification.md#10-ordinary-application-examples) (*Ordinary Application Examples*), the item on in-person personal services now has separate items for the systems covered, the presumption, and where it applies most strongly. No rule changed.
+
+**Two thousand three hundred and ninety-eighth move (Rewrite the event-markets example in Subcore 8-A §10 in plain words, custodian, asked in session, 2026-12-25, wording only).** The custodian asked for wording that an average reader can follow. In [Subcore 8-A §10](../subcore_08.010_system_classification.md#10-ordinary-application-examples) (*Ordinary Application Examples*), the item on contingent claims is now titled *Betting and event markets*. It names the systems covered with everyday examples, says in a few words what each of the four reviews looks at, and says that odds are not proof. No rule changed.
