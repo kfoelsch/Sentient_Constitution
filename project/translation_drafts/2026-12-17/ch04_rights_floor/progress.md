@@ -84,6 +84,8 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article VIII: Family, Care, and Developing Sentients](core_04.010_rights_part_b.md#article-viii-family-care-and-developing-sentients) | 19/19 | drafted_unreviewed |
 | [Article II: Material Stewardship and Durable-Use Integrity](core_04.000_rights_part_a.md#article-ii-material-stewardship-and-durable-use-integrity) | 19/19 | drafted_unreviewed |
 | [Article VI: Equal Basic Rights](core_04.010_rights_part_b.md#article-vi-equal-basic-rights) | 19/19 | drafted_unreviewed |
+| [Article X: Self-Determination, Agency, and Participation](core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation) | 19/19 | drafted_unreviewed |
+| [Article XVI-A: Influence-Contact and Lobbying Boundaries](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
@@ -118,7 +120,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article IX-B: Experiential and Derived Data Rights](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) | 0/19 | needs_comparison |
 | [Article IX-C: Truthful Publication and High-Impact Publication Limits](core_04.010_rights_part_b.md#article-ix-c-truthful-publication-and-high-impact-publication-limits) | 0/19 | needs_comparison |
 | [Article IX-D: Creative Work, Training-Data Use, and Anti-Displacement](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) | 0/19 | needs_comparison |
-| [Article X: Self-Determination, Agency, and Participation](core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation) | 0/19 | needs_comparison |
 | [Article X-A: Agency and Freedom from Manipulation](core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) | 0/19 | needs_comparison |
 | [Article X-B: Governance Participation and Voting Entitlement](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) | 0/19 | needs_comparison |
 | [Article X-C: Stakeholder Role and Participation Rights](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) | 0/19 | needs_comparison |
@@ -142,7 +143,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XV-C: Removal for Cause and Revalidation](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) | 0/19 | needs_comparison |
 | [Article XV-D: Oath of Office and Stewardship](core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) | 0/19 | needs_comparison |
 | [Article XVI: Influence and Anti-Corruption Safeguards](core_04.020_rights_part_c.md#article-xvi-influence-and-anti-corruption-safeguards) | 0/19 | needs_comparison |
-| [Article XVI-A: Influence-Contact and Lobbying Boundaries](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) | 0/19 | needs_comparison |
 | [Article XVI-B: Conflicts of Interest, Gifts, and Benefits](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) | 0/19 | needs_comparison |
 | [Article XVI-D: Authentic Voices and System-Mediated Influence](core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) | 0/19 | needs_comparison |
 | [Article XVII: Right to Reliable and Trustworthy Systems](core_04.030_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems) | 0/19 | needs_comparison |

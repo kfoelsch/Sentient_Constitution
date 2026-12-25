@@ -8235,32 +8235,108 @@
       "source_anchor": "#article-x-self-determination-agency-and-participation",
       "source_file_sha256": "c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a",
       "source_section_sha256": "af311c34c35a28d9840d0fc1f338a75bd6f48e35e9918ca8e75d4dbe4e5ddf13",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-self-determination-agency-and-participation/ar.md",
+          "draft_sha256": "5caaf216a9e5ce699540ae1755e913ecb5c9ae3f970b01a2290093dbcb7f477e"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-self-determination-agency-and-participation/bn.md",
+          "draft_sha256": "5fc098a341dca1beb1b8f0718208af240c5e68c71a58ba68e31812b16b5a5d79"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-self-determination-agency-and-participation/es.md",
+          "draft_sha256": "11eba49892f16d2deedbe9e50d1612d6e680e52b558d167416a033089a9f7d10"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-self-determination-agency-and-participation/fa.md",
+          "draft_sha256": "d9aa5b9b2a8d46dbf1263929da6e0e2a4c854db73a00900140f978995da6c3ba"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-self-determination-agency-and-participation/fr.md",
+          "draft_sha256": "77c0c87f86d4453fae88c7f844a91432626bae4f81253c29ce3e78a3a84ac64b"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-self-determination-agency-and-participation/hi.md",
+          "draft_sha256": "53164a3c581cc8d4039f80eb7960728d08aa092a0f5ec39a12399ff2bfa14c59"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-self-determination-agency-and-participation/id.md",
+          "draft_sha256": "061fbc25d7ea679ade564ddbe283e77fc60c6c08a78685f79fc4e283ec9b9f17"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-self-determination-agency-and-participation/ja.md",
+          "draft_sha256": "e59537a1515a1ede5acbe243d01a22aabbad49d61b9f8363130d2b3dfeb8a890"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-self-determination-agency-and-participation/ko.md",
+          "draft_sha256": "ae22cd89c5d50ee7baf170ff5efad962f7d996689b2b6c32363ec6fe6e5ba296"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-self-determination-agency-and-participation/mr.md",
+          "draft_sha256": "6739bd0b090d264c211926be1147ae6eb3ffa33ea8b2064df5d5409ab15bdcd0"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-self-determination-agency-and-participation/pt.md",
+          "draft_sha256": "dc543705e68f34dc79c8bb75d73ccb1c62668a7840b40bdd9d3e9057e0482d16"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-self-determination-agency-and-participation/ru.md",
+          "draft_sha256": "1e1848d5cbb0518207d6faec65148b7609ccbc259470c8ae73ac86e988c4cc40"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-self-determination-agency-and-participation/ta.md",
+          "draft_sha256": "3cff89dfeb50a34930929efb187ac373f424c50b26cc01abbb6f432ad5146d28"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-self-determination-agency-and-participation/te.md",
+          "draft_sha256": "3abf8a59f069a5ab7bce3c68776b0f1132da3616be94c5fdf450b6f2a93201e1"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-self-determination-agency-and-participation/th.md",
+          "draft_sha256": "ebcd30d7c81e9811aa78fb3157fa8b9792f4abf9334d358d0eddc1af45405f48"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-self-determination-agency-and-participation/tr.md",
+          "draft_sha256": "ecbd4500a7314a7499cfb03ec9b381e6f356fdd204fd0b7eb625124a9c7270ec"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-self-determination-agency-and-participation/ur.md",
+          "draft_sha256": "e662630979c5c7a9ed939405a6e860c3dabfdb6a69d33794feb4f66f3521c413"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-self-determination-agency-and-participation/vi.md",
+          "draft_sha256": "c5089d1258d9cf988de4b1f2998a8f36c09edfa5324d60cbcfb38595950c41a7"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-x-self-determination-agency-and-participation/zh.md",
+          "draft_sha256": "308a2f5acf39d0e3daf18227f83eccde2ab4df5ffde59269e68084dbd25a4afb"
+        }
+      }
     },
     "article-x-a-agency-and-freedom-from-manipulation": {
       "source_file": "core_04.010_rights_part_b.md",
@@ -9463,32 +9539,108 @@
       "source_anchor": "#article-xvi-a-influence-contact-and-lobbying-boundaries",
       "source_file_sha256": "512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7",
       "source_section_sha256": "237a596f0c4ef10871f5bd1f431444713f416b4a7bf48bd4330a063d58f8db44",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-a-influence-contact-and-lobbying-boundaries/ar.md",
+          "draft_sha256": "8d40b362b7d9e06f3a9c49523aecdc3fe905938a78c103c27b1c19baa282c78b"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-a-influence-contact-and-lobbying-boundaries/bn.md",
+          "draft_sha256": "651dc90a8c9286a214dccb21b686bb4d70235410fb12b4635bc2ee2482e97537"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-a-influence-contact-and-lobbying-boundaries/es.md",
+          "draft_sha256": "7cf09d62f4be579ce832c63ff23e0807f92407eff2f876025c148f7b1344f7be"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-a-influence-contact-and-lobbying-boundaries/fa.md",
+          "draft_sha256": "47e752a2895cab1993f58ff2fd640af7e1261b92fb22b1c17099984d13812b70"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-a-influence-contact-and-lobbying-boundaries/fr.md",
+          "draft_sha256": "5c04b1b9daac9cc3493c074f9eba82944e9267227d63bd61e5c568de7c7a01a5"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-a-influence-contact-and-lobbying-boundaries/hi.md",
+          "draft_sha256": "90c641c5850161cf81de79a500211c5e963ed36109b5e8aef4d24b4344084892"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-a-influence-contact-and-lobbying-boundaries/id.md",
+          "draft_sha256": "7f47887a97ea9020133c937b39efaf0af8ff64ebdd45f2d6063145af15d557c8"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-a-influence-contact-and-lobbying-boundaries/ja.md",
+          "draft_sha256": "c647505e0c73c7c02589ecd60ec4441b8cd6d8ec5cc0256cce253f41a93dc624"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-a-influence-contact-and-lobbying-boundaries/ko.md",
+          "draft_sha256": "204cf72a52acaf1288611d425123d6cc40060879e60ea14410facdacb9d13a6e"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-a-influence-contact-and-lobbying-boundaries/mr.md",
+          "draft_sha256": "1739d17da684c20f0fe8cac8916d19c559cf470a054304cdaf93ecc1a77974ee"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-a-influence-contact-and-lobbying-boundaries/pt.md",
+          "draft_sha256": "0acc6327a3ef80bc10e36be3823c6e8a5afa1037c8e24f34d3afbae7748c00d7"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-a-influence-contact-and-lobbying-boundaries/ru.md",
+          "draft_sha256": "f2e91f3e7515e243f3e4ad16a398bf8ea70e1fbbd59acac3403c7c8fc5853755"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-a-influence-contact-and-lobbying-boundaries/ta.md",
+          "draft_sha256": "32adbe2632160672c063e53a84c72fdec0289957cd01698cebfaa8379bfe9d34"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-a-influence-contact-and-lobbying-boundaries/te.md",
+          "draft_sha256": "eda5cd565b65434953c3701cef23d7d4c6f9005992a51271d28852be11be6ade"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-a-influence-contact-and-lobbying-boundaries/th.md",
+          "draft_sha256": "b57a5f6073a037d56704c891bcc891676955c10ae5b02b1eacbd9976275d6493"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-a-influence-contact-and-lobbying-boundaries/tr.md",
+          "draft_sha256": "e37e28da5ae9941ccf9a36c2af85063e0f36a8304b5268c2499a99df5ead593c"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-a-influence-contact-and-lobbying-boundaries/ur.md",
+          "draft_sha256": "5901463cf67e40e17f19387fca880c70ccfab0d95bac648017c9eaf4b08d9be8"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-a-influence-contact-and-lobbying-boundaries/vi.md",
+          "draft_sha256": "d909ad4b2b4304cf682aba67eff7386ef28fa0883b2eb43c0a7489f42c7a7935"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-a-influence-contact-and-lobbying-boundaries/zh.md",
+          "draft_sha256": "08606bedeba61f92b265cb5f91490747eb6c25c6b9947e7e0450d16cadca3ffc"
+        }
+      }
     },
     "article-xvi-b-conflicts-of-interest-gifts-and-benefits": {
       "source_file": "core_04.020_rights_part_c.md",
