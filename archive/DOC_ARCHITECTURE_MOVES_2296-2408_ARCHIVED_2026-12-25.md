@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2407
+# Archived doc_architecture move history: moves 2296–2408
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -271,3 +271,5 @@ No rule changed.
 **Two thousand four hundred and sixth move (A separate manifesto revision, custodian, asked in session, 2026-12-25, wording only).** Added [a revised manifesto](../project/MANIFESTO_REVISED.md) alongside the [original draft](../project/MANIFESTO_DRAFT.md). It follows the time lost to a care decision, explains why sentience matters, and invites readers to test the proposed challenge process. No rule changed.
 
 **Two thousand four hundred and seventh move (Clarify the water pollution example, custodian, asked in session, 2026-12-25, wording only).** Section 3 of the [revised manifesto](../project/MANIFESTO_REVISED.md) now says that the factory pollutes the drinking water and residents pay for cleanup. No rule changed.
+
+**Two thousand four hundred and eighth move (Household purchasing power, custodian, asked in session, 2026-12-25, wording only).** Section 3 of the [revised manifesto](../project/MANIFESTO_REVISED.md) asks whether households can afford food, transportation, utilities, care, and other necessities. It distinguishes changes in living costs from the deductions in the recession test. No rule changed.

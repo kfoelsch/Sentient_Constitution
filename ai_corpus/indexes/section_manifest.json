@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-25T16:42:31+00:00",
+  "generated_at": "2026-12-25T16:46:49+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3344,22 +3344,22 @@
       ]
     },
     "definitions/harm_and_proportionality.md": {
-      "total_lines": 661,
+      "total_lines": 667,
       "sections": [
-        {"header":"DEFINITIONS: HARM AND PROPORTIONALITY","level":1,"line_start":2,"line_end":661,"anchor":"#definitions-harm-and-proportionality"},
+        {"header":"DEFINITIONS: HARM AND PROPORTIONALITY","level":1,"line_start":2,"line_end":667,"anchor":"#definitions-harm-and-proportionality"},
         {"header":"Contents","level":3,"line_start":14,"line_end":28,"anchor":null},
         {"header":"Def.A-I3 Feasibility","level":3,"line_start":29,"line_end":67,"anchor":"#feasibility"},
         {"header":"Def.A-I5 Harm Minimization (Tradeoff Selection)","level":3,"line_start":68,"line_end":102,"anchor":"#harm-minimization-tradeoff-selection"},
         {"header":"Def.A-I6 Necessity","level":3,"line_start":103,"line_end":150,"anchor":"#necessity"},
         {"header":"Def.A-I7 Proportionality","level":3,"line_start":151,"line_end":193,"anchor":"#proportionality"},
-        {"header":"Def.A1 Collective Harm Boundary, Harm, and Harassment and Bullying","level":3,"line_start":194,"line_end":661,"anchor":"#collective-harm-boundary-and-harm-cluster"},
+        {"header":"Def.A1 Collective Harm Boundary, Harm, and Harassment and Bullying","level":3,"line_start":194,"line_end":667,"anchor":"#collective-harm-boundary-and-harm-cluster"},
         {"header":"Def.A1.1 Animal Cruelty","level":4,"line_start":271,"line_end":345,"anchor":"#animal-cruelty"},
         {"header":"Def.A1.2 Collective Harm Boundary","level":4,"line_start":346,"line_end":386,"anchor":"#collective-harm-boundary"},
         {"header":"Def.A1.3 Cruelty","level":4,"line_start":387,"line_end":457,"anchor":"#cruelty"},
-        {"header":"Def.A1.4 Harassment and Bullying","level":4,"line_start":458,"line_end":533,"anchor":"#harassment-and-bullying"},
-        {"header":"Def.A1.5 Harm","level":4,"line_start":534,"line_end":586,"anchor":"#harm"},
-        {"header":"Def.A1.6 Irreversible Harm","level":4,"line_start":587,"line_end":629,"anchor":"#irreversible-harm"},
-        {"header":"Def.A1.7 Psychological Harm","level":4,"line_start":630,"line_end":661,"anchor":"#psychological-harm"}
+        {"header":"Def.A1.4 Harassment and Bullying","level":4,"line_start":458,"line_end":539,"anchor":"#harassment-and-bullying"},
+        {"header":"Def.A1.5 Harm","level":4,"line_start":540,"line_end":592,"anchor":"#harm"},
+        {"header":"Def.A1.6 Irreversible Harm","level":4,"line_start":593,"line_end":635,"anchor":"#irreversible-harm"},
+        {"header":"Def.A1.7 Psychological Harm","level":4,"line_start":636,"line_end":667,"anchor":"#psychological-harm"}
       ]
     },
     "definitions/institutional_certification.md": {
