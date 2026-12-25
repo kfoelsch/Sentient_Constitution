@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2217–2342
+# Archived doc_architecture move history: moves 2217–2344
 
 Archived on 2026-12-24 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -264,3 +264,5 @@ No definition or rule changed.
 **Two thousand three hundred and fortieth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article III-E: Rest and Recuperation](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iii-e-rest-and-recuperation/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
 
 **Two thousand three hundred and forty-second move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article XIV: Stakeholder System Participation, Representation, and Due Process](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_020_rights_part_c/article-xiv-stakeholder-system-participation-representation-and-due-process/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
+
+**Two thousand three hundred and forty-fourth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article III-A: Survival](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iii-a-survival/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.

@@ -28,7 +28,7 @@ We have built **surveillance capitalism**: radical transparency for the vulnerab
 
 It is time to flip the glass—to move **from surveillance capitalism to the surveillance of capitalism**, and of every high-stake system that governs sentient life, whether private, public, human, or AI.
 
-To be clear: this is not a call for a police state watching citizens. It is the opposite. It is **upward legibility**:
+To be clear: this is not a call for a police state watching citizens. It is the opposite. It is **upward transparency**:
 
 - **Privacy for sentients.** Personal lives, private records, and vulnerable disclosures stay protected.
 - **Glass walls for power.** Systems with real power over others must publish what they do, who runs them, how they are funded, what their rules are, and what happens when they fail—in records that independent reviewers can actually audit.
@@ -37,7 +37,21 @@ When power is hidden, accountability is theater. When power is legible, logged, 
 
 ---
 
-## 3. "You Will Need a Priesthood to Run It"
+## 3. From SNAFU to SNAFA
+
+Looking at our systems is only half the battle. The other half is **what we choose to measure**.
+
+Today, public debate revolves around a handful of headline numbers—**GDP, unemployment, and inflation**. Those gauges are wildly inadequate to capture the lived reality of the average sentient. A country can post rising GDP while households drown in stress, communities hollow out, and basic dignity erodes. Worse, those metrics routinely ignore massive externalities—**pollution, greenhouse gas emissions, ecological collapse, and existential risks**—or even count the cleanup of preventable disasters as "growth."
+
+Bad metrics are not a harmless blind spot. They are one of the main pillars propping up our existing, unaccountable priesthood. When the official scoreboard hides harm and omits externalities, incumbents can point to green numbers on a chart while ordinary sentients feel the squeeze. Better, open metrics invert that dynamic: they give everyone an honest baseline, expose cost-shifting early, and force institutions to answer for real outcomes rather than convenient proxies.
+
+Under today's gauges, the result is **SNAFU**—a world where the official dashboard reads *Situation Normal* while sentients and the biosphere absorb compounding harm.
+
+We can do better. When we start measuring the indicators that actually reflect sentient wellbeing and long-term survival—real flourishing, health, safety, time returned, ecological integrity, and systemic risk—we can move **from SNAFU to SNAFA**: ***Situation Normal: All Fully Aligned***.
+
+---
+
+## 4. "You Will Need a Priesthood to Run It"
 
 Whenever we propose a written constitutional framework for complex systems, the same objection comes back first:
 
@@ -47,12 +61,12 @@ The premise of that objection is right, and its conclusion is backwards.
 
 The issue is **not** whether complexity is needed to manage complexity. It is. You cannot govern global platforms, interdependent infrastructure, financial networks, and autonomous AI with a one-page slogan. Pretending simplicity exists in a complex world does not make complexity vanish—it only pushes it out of sight.
 
-Look at the status quo. **We already live under a priesthood.** It is an unaccountable priesthood of corporate lawyers, lobbyists, compliance departments, credit bureaus, and proprietary algorithms buried behind hundred-page terms of service nobody can read or negotiate. That complexity is not an accident. It is a wall built to exhaust you, delay you, and lock you out.
+Look at the status quo. **We already live under a priesthood.** It is an unaccountable priesthood of corporate lawyers, lobbyists, compliance departments, credit bureaus, and proprietary algorithms—shielded by hundred-page terms of service nobody can negotiate and propped up by broken metrics that hide the damage. That complexity is not an accident. It is a wall built to exhaust you, delay you, and lock you out.
 
-So the real choice is never *simple versus complex*. The real choice is **which flavor of complexity** we want to live under:
+So the real choice is never *simple versus complex*, or *specialists versus no specialists*. The real choice is **which flavor of complexity**—and what kind of stewardship—we want to live under:
 
-- **Opaque complexity**, owned by incumbents, designed to shield power and shift costs onto everyone else; or
-- **Open, layered complexity**, designed to be effective, auditable, and navigable by an ordinary sentient.
+- **Opaque complexity** backed by shallow metrics, owned by incumbents, designed to shield power and shift costs onto everyone else; or
+- **Open, layered complexity** backed by honest metrics, designed to be effective, auditable, and navigable by an ordinary sentient—supporting stewards who practice meaningful transparency instead of hoarding authority.
 
 We already know how layered complexity works in the physical world. Modern aviation and building safety rely on thick engineering standards, independent inspectors, and strict failure logs. Yet an ordinary person does not need to memorize the building code to trust a bridge—or to call an inspector when a wall cracks. Complexity sits under the hood where operators and independent reviewers need precision; clarity sits at the door where affected sentients need answers.
 
@@ -63,7 +77,7 @@ That is what the Sentient Constitution is built to do. At its front door, the mo
 - **One floor** of non-negotiable rights that no rule or optimization target may cross.
 - **One shared standard** for human and AI stewards alike—no human exemption, and no machine loophole.
 
-Underneath that door sits the machinery that prevents capture: separation of duties so no one judges their own case, independent review forums, verifiable records, and hard clocks so delay cannot erase a right. And unlike a priesthood, none of it is hoarded. Plain-language doors, open indexes, and transparent tools exist so an ordinary sentient—human or AI—can find where to turn, challenge a wrong, and check the math.
+Underneath that door sits the machinery that prevents capture: separation of duties so no one judges their own case, independent review forums, verifiable records, honest measurements, and hard clocks so delay cannot erase a right. And unlike a closed priesthood, none of it is hoarded. Plain-language doors, open indexes, and transparent tools exist so an ordinary sentient—human or AI—can find where to turn, challenge a wrong, and check the math.
 
 Done well, this kind of complexity does not add bureaucracy—it **cuts** it. Poorly governed systems burn vast amounts of human and material energy cleaning up preventable failures, fighting avoidable disputes, and defending against bad-faith actors. Better constitutional design prevents defects upstream, strips out defensive waste, and answers the only efficiency question that truly matters:
 
@@ -71,7 +85,7 @@ Done well, this kind of complexity does not add bureaucracy—it **cuts** it. Po
 
 ---
 
-## 4. Two Questions for Every System
+## 5. Two Questions for Every System
 
 You do not need a law degree, a seat on a board, or a priesthood to test any system you encounter. You only need two questions—the [Two Fundamental Questions](../core_00.000_preamble.md#two-fundamental-questions) at the heart of the Sentient Constitution:
 
@@ -80,7 +94,7 @@ You do not need a law degree, a seat on a board, or a priesthood to test any sys
 
 A system passes only when the first answer is **yes** and the second is **no**.
 
-Too many of the systems we inhabit today fail both tests—and survive only because their complexity is hidden and their critics are outmatched. We can do better. We are *Homo systematicus*: we built these systems, and we can rebuild them so they answer to the lives they shape.
+Too many of the systems we inhabit today fail both tests—and survive only because their complexity is hidden, their metrics are broken, and their critics are outmatched. We can do better. We are *Homo systematicus*: we built these systems, and we can rebuild them so they answer to the lives they shape.
 
 ---
 

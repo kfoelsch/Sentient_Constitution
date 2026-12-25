@@ -234,7 +234,7 @@ Operative enforcement within any adopter depends on valid adoption under Chapter
 - The named kinds of help and harm used in measuring a Standing Record, and the constitutional sources to check: [Subcore 10-C](subcore_10.030_route_descriptor_constitutional_input_tables.md)
 - What every Standing Record must contain, the event-type tables, and how a Standing Record is handled when a System Charter or Institutional Charter leaves a seat empty or the work is informal: [Subcore 10-A](subcore_10.010_standing_record_event_types_fields_custody.md)
 - When an Institution must wait to be recertified before taking on new authority over others, and how its Systems reopen after a governance failure: [Subcore 9-E](subcore_09.050_new_material_authority_system_reopening.md)
-- How an Institution's class is set, the full test for each item of its certification, and who is a critical system steward and at which stewardship level: [Subcore 9-A](subcore_09.010_institution_class_evaluation_items.md)
+- How an Institution's class is set, the full test for each item of its certification, who is a critical system steward and at which stewardship level, how a small business applies the lines, and the published domain map: [Subcore 9-A](subcore_09.010_institution_class_evaluation_items.md)
 - Who sits where, and what the forums weigh, when an Institution is certified: [Subcore 9-C](subcore_09.030_institutional_certification_seats_sequence_readiness.md)
 - Lock checks across adopters, and how remedy systems are kept funded: [Subcore 13-A](subcore_13.010_cross_adopter_checks_remedy_durability.md)
 - The eight-step processing order for standing decisions, and what the integration record shows: [Subcore 10-E](subcore_10.050_integration_record_processing_order.md)

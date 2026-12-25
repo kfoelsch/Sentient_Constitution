@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2343
+# Archived doc_architecture move history: moves 2296–2346
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -72,3 +72,7 @@ No duty changed.
 **Two thousand three hundred and forty-first move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article III: Survival and Essential Access](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iii-survival-and-essential-access/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
 
 **Two thousand three hundred and forty-third move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article XI: Conscience, Expression, Silence, and Press](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_020_rights_part_c/article-xi-conscience-expression-silence-and-press/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
+
+**Two thousand three hundred and forty-fifth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article XI-E: Press and Journalistic Activity](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_020_rights_part_c/article-xi-e-press-and-journalistic-activity/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
+
+**Two thousand three hundred and forty-sixth move (Define stepping in, in Subcore 8-A §7.1, custodian, asked in session, 2026-12-24, wording only).** The summary table in Subcore 8-A §7.1 (now [Subcore 8-G Duties by System Class](../subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class)) has a *Stepping in* row, but nothing said what the words mean. A definition now follows the table, and the list of sources names CJS-3.125 §14 and CJS-3.135 §23, which already hold the rules under the name *intervention*. No duty changed.
