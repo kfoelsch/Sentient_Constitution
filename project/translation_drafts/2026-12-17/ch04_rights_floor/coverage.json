@@ -6079,32 +6079,108 @@
       "source_anchor": "#article-i-b-ecological-footprint-and-transparency",
       "source_file_sha256": "65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc",
       "source_section_sha256": "766aa587560b85bb02d7ea31bb9bd39b24326da826e23248b65380229616c3e7",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-b-ecological-footprint-and-transparency/ar.md",
+          "draft_sha256": "0e5fc339871dc83d69e857011dca8779b032e509417a508c088a20d5374deaf4"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-b-ecological-footprint-and-transparency/bn.md",
+          "draft_sha256": "f21283f4773dce4651974a9be323eccbf9f1e24c06dd5995886c9481cdbd5803"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-b-ecological-footprint-and-transparency/es.md",
+          "draft_sha256": "05cae99299016514b020b8401b0a8486ee301b8bb799c06187a50d5fd69bba52"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-b-ecological-footprint-and-transparency/fa.md",
+          "draft_sha256": "a0829cb07396060ba3dc2ccf5bfdb4b2dc922f6c0468b1063ca0c7feb69bdfc3"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-b-ecological-footprint-and-transparency/fr.md",
+          "draft_sha256": "4067e33d8a74b92f39f857ae51ef13cee20ef2034ba51813d85de84dff02c8f7"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-b-ecological-footprint-and-transparency/hi.md",
+          "draft_sha256": "2ea8d21794f0246984de86df04ba9d9d96ed3b1772a15028e84f168f4bb59438"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-b-ecological-footprint-and-transparency/id.md",
+          "draft_sha256": "b922c817468c3c306c1b79613374f22831ffb268dba3b4d20594d08dc02f144e"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-b-ecological-footprint-and-transparency/ja.md",
+          "draft_sha256": "df40c39cffd8718ddb9a9813d0f71a3709011ac10c847efd46059fbba4bae043"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-b-ecological-footprint-and-transparency/ko.md",
+          "draft_sha256": "8034851c92d020a04c0785f2fe192f9a645f1c778fa1fada700f1f98830c3b98"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-b-ecological-footprint-and-transparency/mr.md",
+          "draft_sha256": "93a5db6e077dd50c1c15d513acb63274f4c65f1cf7d92854025e7780becc143f"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-b-ecological-footprint-and-transparency/pt.md",
+          "draft_sha256": "a3d4259b173826befce7149c6bdef9bf3f4a4ed2d6b7c00e211a94ee2543df02"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-b-ecological-footprint-and-transparency/ru.md",
+          "draft_sha256": "6a99a97b155badb22fc1cd7e071848443c3fd9304ac9b741c34a66184e629c10"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-b-ecological-footprint-and-transparency/ta.md",
+          "draft_sha256": "de648a165b6ddae7d225ed0a540226894e85a5b9bfc68fc1e7e9c67fbfc45e4d"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-b-ecological-footprint-and-transparency/te.md",
+          "draft_sha256": "15d4a8e379cf3c2cc90860aeb8d57616f60978d76aa48c875ed831cd24d93822"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-b-ecological-footprint-and-transparency/th.md",
+          "draft_sha256": "80f5cd40fdf4a5a145f2e21f6e4097b9d054a17c68682515224a0083c6014f46"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-b-ecological-footprint-and-transparency/tr.md",
+          "draft_sha256": "94fa957b4f05f92e527e7fb424ccce2b14ef9cfa730068dd5ea14bf3573355bd"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-b-ecological-footprint-and-transparency/ur.md",
+          "draft_sha256": "392403b99d715c9db9b767ce5f91c62f069045a11f66a5c81949dbe9a54babd5"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-b-ecological-footprint-and-transparency/vi.md",
+          "draft_sha256": "2f08addca10daf11b3533e9e3d988db7ce2988bd51e9dffd38f3e7f3b54de6a7"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-i-b-ecological-footprint-and-transparency/zh.md",
+          "draft_sha256": "2c60d36b6f090fdafff4bc540fb6e2278a6b1a4297ca561156e1c13777642a2a"
+        }
+      }
     },
     "article-ii-material-stewardship-and-durable-use-integrity": {
       "source_file": "core_04.000_rights_part_a.md",

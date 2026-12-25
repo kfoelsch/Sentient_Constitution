@@ -1745,17 +1745,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2113–2216:** Archived 2026-12-23 in [archive/DOC_ARCHITECTURE_MOVES_2113-2216_ARCHIVED_2026-12-23.md](archive/DOC_ARCHITECTURE_MOVES_2113-2216_ARCHIVED_2026-12-23.md) (base commit `52cf7348d`). Entries retain their original wording.
 
-**Historical moves 2217–2295:** Archived 2026-12-24 in [archive/DOC_ARCHITECTURE_MOVES_2217-2295_ARCHIVED_2026-12-24.md](archive/DOC_ARCHITECTURE_MOVES_2217-2295_ARCHIVED_2026-12-24.md) (base commit `fc25aa680`). Entries retain their original wording.
+**Historical moves 2217–2297:** Archived 2026-12-24 in [archive/DOC_ARCHITECTURE_MOVES_2217-2297_ARCHIVED_2026-12-24.md](archive/DOC_ARCHITECTURE_MOVES_2217-2297_ARCHIVED_2026-12-24.md) (base commit `73dbd5753`). Entries retain their original wording.
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
-
-**Two thousand two hundred and ninety-seventh move (Make room in Class C for wide-reaching, non-critical makers and builders, custodian, chosen on a decision card, 2026-12-24).** The custodian asked where non-critical manufacturers and non-essential construction belong. Class C was described only as a class for coordination systems, and a national maker with low risk met no route in any system class. The custodian chose Class C with a new route:
-
-- **Heading:** [Subcore 8-A §5.3](subcore_08.010_system_classification.md#53-class-c-wide-impact-non-critical-systems) is now *Class C: Wide-Impact, Non-Critical Systems*, in place of *Coordinated, High-Dependency, Non-Critical Systems*.
-- **New route:** material external effects that reach many communities are enough for Class C. The reclassification table in §8.1 already moved a Class L system up when its effects were no longer local, so the tests now agree with it. Local makers and builders stay in Class L, or in Class P where they qualify.
-- **Description:** two typical patterns, makers, builders, and sellers beside coordination systems.
-- **Classes A and B:** each now says that risk alone can place a system there. That was already the rule.
-- **Matching text:** the comparison table, the Class L boundary, the dependency table, Chapter Five §3, and the system-class duties in **Article XIX** (*System Lifecycle, Environments, and Reversibility*) were matched.
 
 **Two thousand two hundred and ninety-eighth move (Explain how to apply every Class C route, custodian, asked in session, 2026-12-24).** After move 2297 the guidance under the [Subcore 8-A §5.3](subcore_08.010_system_classification.md#53-class-c-wide-impact-non-critical-systems) threshold still covered only the coordination and systemic-risk routes. It now has one entry for each route, in the order of the threshold:
 
@@ -1880,5 +1872,7 @@ No duty changed.
 **Two thousand three hundred and forty-fifth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article XI-E: Press and Journalistic Activity](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_020_rights_part_c/article-xi-e-press-and-journalistic-activity/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
 
 **Two thousand three hundred and forty-sixth move (Define stepping in, in Subcore 8-A §7.1, custodian, asked in session, 2026-12-24, wording only).** The summary table in [Subcore 8-A §7.1](subcore_08.010_system_classification.md#71-duties-by-system-class) has a *Stepping in* row, but nothing said what the words mean. A definition now follows the table, and the list of sources names CJS-3.125 §14 and CJS-3.135 §23, which already hold the rules under the name *intervention*. No duty changed.
+
+**Two thousand three hundred and forty-seventh move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article I-B: Ecological Footprint and Transparency](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-i-b-ecological-footprint-and-transparency/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
 
 **Next file:** [README.md](README.md)

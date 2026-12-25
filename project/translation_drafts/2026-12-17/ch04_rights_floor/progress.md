@@ -97,12 +97,12 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XI: Conscience, Expression, Silence, and Press](core_04.020_rights_part_c.md#article-xi-conscience-expression-silence-and-press) | 19/19 | drafted_unreviewed |
 | [Article III-A: Survival](core_04.000_rights_part_a.md#article-iii-a-survival) | 19/19 | drafted_unreviewed |
 | [Article XI-E: Press and Journalistic Activity](core_04.020_rights_part_c.md#article-xi-e-press-and-journalistic-activity) | 19/19 | drafted_unreviewed |
+| [Article I-B: Ecological Footprint and Transparency](core_04.000_rights_part_a.md#article-i-b-ecological-footprint-and-transparency) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
 | Source section | Coverage | Status |
 | --- | ---: | --- |
-| [Article I-B: Ecological Footprint and Transparency](core_04.000_rights_part_a.md#article-i-b-ecological-footprint-and-transparency) | 0/19 | needs_comparison |
 | [Article III-B: Bodily-Maintenance and Healthcare Access](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) | 0/19 | needs_comparison |
 | [Article III-C: Labor and Economic Floor](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) | 0/19 | needs_comparison |
 | [Article III-D: Safe Working Conditions](core_04.000_rights_part_a.md#article-iii-d-safe-working-conditions) | 0/19 | needs_comparison |
