@@ -37,7 +37,19 @@ lowercase description, a colon, then a lone chapter, subcore, Article, section, 
 implementation-document cite (``- which proposals must be evaluated: [§4.1 The Materiality
 Threshold](#…);``), or a lowercase description ending with that lone cite in parentheses
 (``- the recertification wait ([**Article XIII-C**](…) (*Recertification for New Material
-Authority*));``) — fails. ``--fix`` swaps the two halves and keeps the trailing ``;``, ``.``,
+Authority*));``) — fails. The description may close with several cites joined by a comma, a
+semicolon, ``and``, or ``or``, and the last cite may carry a note (``, its anti-pretext
+floor``).
+
+A labeled item is held to the same order: ``- **Procurement capture:** steering a procurement
+toward a party ([Article XV-A](…) (*Non-Capture Structure*));`` fails, and the fixed form keeps
+the label and puts the cite between it and the description, as in ``- **Procurement capture**
+([Article XV-A](…) (*Non-Capture Structure*)): steering a procurement toward a party;``. A
+Definitions Home link (``#def…``) counts as a cite here. A labeled item that runs to more than one
+sentence, or whose text opens with a capital, is a rule with its source after it, not a
+description of the cite, and passes.
+
+``--fix`` swaps the two halves and keeps the trailing ``;``, ``.``,
 ``, and`` or ``; and``. A row whose link is a plain term (``- its outcome measure:
 [Wellbeing](…)``) or a code path is a labeled field, not a cite, and is out of scope.
 
@@ -98,11 +110,46 @@ DESC_FIRST_PAREN_RE = re.compile(
     rf"(?P<cite>{_CITE_CORE})"
     r"\)(?P<tail>[;.,]?(?:\s+(?:and|or))?)\s*$"
 )
+# Several cites in one parenthesis, and a note on the last one (", its anti-pretext floor").
+_CITE_JOIN = r"(?:\s*[,;]\s*(?:and\s+|or\s+)?|\s+(?:and|or)\s+)"
+_CITE_NOTE = r"(?:,\s+[^()\[\]]+)?"
+# - <lowercase description> (<cite> and <cite>[, note])<tail>
+DESC_FIRST_CITES_RE = re.compile(
+    rf"^(?P<indent>\s*[-*+]\s+)(?P<desc>[a-z][^\[\]()]*?)\s+\("
+    rf"(?P<cite>{_CITE_CORE}(?:{_CITE_JOIN}{_CITE_CORE})*{_CITE_NOTE})"
+    r"\)(?P<tail>[;.,]?(?:\s+(?:and|or))?)\s*$"
+)
+# - **Label:** <lowercase description> (<cite>[ and <cite>][, note])<tail>
+_LABELED_CITE = rf"(?:{_CITE_CORE}|\[[^\]]+\]\([^)\s]*#def[^)\s]*\))"
+LABELED_DESC_FIRST_RE = re.compile(
+    r"^(?P<indent>\s*[-*+]\s+)(?P<mark>\*\*|\*)(?P<label>[^*]+?)(?P<colon>:?)(?P=mark)(?P<sep>:|\s+—)?\s+"
+    r"(?P<desc>[a-z](?:[^\[\]()]|\[[^\[\]]*\]\([^()\s]+\)|\([^()\[\]]*\))*?)\s+\("
+    rf"(?P<cite>{_LABELED_CITE}(?:{_CITE_JOIN}{_LABELED_CITE})*{_CITE_NOTE})"
+    r"\)(?P<tail>[;.,]?(?:\s+(?:and|or))?)\s*$"
+)
+_SENTENCE_BREAK_RE = re.compile(r"[.?!][*_\"”]*\s+[*_\"“\[]*[A-Z]")
+
+
+def _labeled_cite_first_fix(line: str) -> str | None:
+    m = LABELED_DESC_FIRST_RE.match(line)
+    # A label is set off by a colon or a dash; bold words that open a sentence are not one.
+    if m is None or not (m.group("colon") or m.group("sep")):
+        return None
+    if _SENTENCE_BREAK_RE.search(m.group("desc")):
+        return None
+    mark = m.group("mark")
+    return (
+        f"{m.group('indent')}{mark}{m.group('label')}{mark} ({m.group('cite')}): "
+        f"{m.group('desc').strip()}{m.group('tail')}"
+    )
 
 
 def cite_first_fix(line: str) -> str | None:
     """Return the line with the cite moved first, or None when the line passes."""
-    m = DESC_FIRST_RE.match(line) or DESC_FIRST_PAREN_RE.match(line)
+    labeled = _labeled_cite_first_fix(line)
+    if labeled is not None:
+        return labeled
+    m = DESC_FIRST_RE.match(line) or DESC_FIRST_PAREN_RE.match(line) or DESC_FIRST_CITES_RE.match(line)
     if m is None:
         return None
     return f"{m.group('indent')}{m.group('cite')}: {m.group('desc').strip()}{m.group('tail')}"

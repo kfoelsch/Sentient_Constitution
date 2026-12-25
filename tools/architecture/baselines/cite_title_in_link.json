@@ -15,12 +15,28 @@
       "snippet": "CITE-FIRST-01 | - refusing to take part in wrongdoing ([Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md"
     },
     {
+      "key": "core_02.000_values_principles.md::032a18a7d647",
+      "snippet": "CITE-FIRST-01 | - **Told once confident:** that the weakness exists, what it could affect, and what is being done about it are disclosed"
+    },
+    {
       "key": "core_02.000_values_principles.md::996067b179bb",
       "snippet": "CITE-FIRST-01 | - become **capture** of acclaim or prestige ([§19 Incentive Alignment and System Capture](core_02.050_governance_incenti"
     },
     {
       "key": "core_02.000_values_principles.md::d9f4aa10aecc",
       "snippet": "CITE-FIRST-01 | - substitute for real progress toward underlying constitutional objectives where proxy optimization has diverged from th"
+    },
+    {
+      "key": "core_02.010_values_principles_continuity_aim.md::3b11400dc1fb",
+      "snippet": "CITE-FIRST-01 | - **[Productive Capacity](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity)** — can sentients "
+    },
+    {
+      "key": "core_02.010_values_principles_continuity_aim.md::608df483bf3d",
+      "snippet": "CITE-FIRST-01 | - **[Constitutional Efficiency](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)** — ar"
+    },
+    {
+      "key": "core_02.010_values_principles_continuity_aim.md::ff9638a06836",
+      "snippet": "CITE-FIRST-01 | - **Anti-concentration discipline** — can sentients still challenge, compete, and leave? ([§11 Market Structure](#11-mar"
     },
     {
       "key": "core_02.020_interaction_interpretation.md::37bc983d7332",
@@ -31,8 +47,32 @@
       "snippet": "CITE-FIRST-01 | - functional independence and separation of duties ([Chapter Six](core_06.000_functional_independence_separation_of_duti"
     },
     {
+      "key": "core_02.040_stewardship_capacity_principles.md::0d78a81b2426",
+      "snippet": "CITE-FIRST-01 | - **A reward for hiding problems** — a bonus, target, or other incentive that pays off only if something is concealed, o"
+    },
+    {
+      "key": "core_02.040_stewardship_capacity_principles.md::4bb8e9fcab8b",
+      "snippet": "CITE-FIRST-01 | - **Forum case record:** it opens when the matter is filed, and by itself changes no one's standing ([Chapter Sixteen §5"
+    },
+    {
+      "key": "core_03.000_definitions_home.md::1a29fa352121",
+      "snippet": "CITE-FIRST-01 | - **Whoever claims compliance proves it:** the burden of proof is on the one who claims to comply, not on the sentient a"
+    },
+    {
+      "key": "core_03.000_definitions_home.md::35acfbb18eb8",
+      "snippet": "CITE-FIRST-01 | - **Every definition can be checked:** each definition says what the term is, how it is measured, how it is assessed, an"
+    },
+    {
+      "key": "core_03.000_definitions_home.md::56f3004abacf",
+      "snippet": "CITE-FIRST-01 | - **No winning by evasion:** keeping a definition's words while defeating its purpose, by narrowing it where it applies,"
+    },
+    {
       "key": "core_04.000_rights_part_a.md::0bf8e594b4ad",
       "snippet": "CITE-FIRST-01 | - where recurring issues are routed ([§2.1.3 Interpretive Hubs](#213-interpretive-hubs))."
+    },
+    {
+      "key": "core_04.000_rights_part_a.md::ac91883d5eb9",
+      "snippet": "CITE-FIRST-01 | - information that sentients with different sensory, cognitive, and language needs can use, available when they decide ("
     },
     {
       "key": "core_04.000_rights_part_a.md::cd217373063a",
@@ -41,6 +81,10 @@
     {
       "key": "core_04.000_rights_part_a.md::e08c00afd052",
       "snippet": "CITE-FIRST-01 | - what that means for essentials ([§2.1.1 Essentials in Practice](#211-essentials-in-practice));"
+    },
+    {
+      "key": "core_04.010_rights_part_b.md::7aed6f327daf",
+      "snippet": "CITE-FIRST-01 | - proportionality (**Chapter Two**, *Constitutional Collision Resolution Process*; and adopted governance implementation"
     },
     {
       "key": "core_04.010_rights_part_b.md::7d9728a19fdf",
@@ -83,12 +127,24 @@
       "snippet": "CITE-FIRST-01 | - an active standing lock ([Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing"
     },
     {
+      "key": "core_04.050_rights_part_f.md::814c299c95a2",
+      "snippet": "CITE-FIRST-01 | - **Standing lock after a verified violation:** a [standing lock](definitions/standing.md#defa311-standing-lock) after a"
+    },
+    {
       "key": "core_04.050_rights_part_f.md::ae4e911fa042",
       "snippet": "CITE-FIRST-01 | - function as exile, refuge denial, or statelessness ([Article XXV](core_04.040_rights_part_e.md#article-xxv-movement-mi"
     },
     {
       "key": "core_04.050_rights_part_f.md::cf6477c6fb9f",
       "snippet": "CITE-FIRST-01 | - independent review, by a reviewer outside the control line of whoever holds the sentient, begins inside the **prompt-r"
+    },
+    {
+      "key": "core_04.050_rights_part_f.md::d26f4945a845",
+      "snippet": "CITE-FIRST-01 | - **Non-disciplinary capacity change:** a competency clearance limited or withdrawn after failed retesting or a verified"
+    },
+    {
+      "key": "core_05.000_charters.md::9edc07b628b2",
+      "snippet": "CITE-FIRST-01 | - **Vacancy, substitutes, and delegation:** who steps in when a holder is absent or conflicted ([Chapter Six §6 Publishe"
     },
     {
       "key": "core_05.000_charters.md::bcc28ed62704",
@@ -103,12 +159,32 @@
       "snippet": "CITE-FIRST-01 | - no due date ([§3.5 When a System Charter or Institutional Charter Is Due](#35-when-a-system-charter-or-institutional-c"
     },
     {
+      "key": "core_06.000_functional_independence_separation_of_duties.md::4e87716b52a4",
+      "snippet": "CITE-FIRST-01 | - **Fit:** the applicant's kind of acts or class is outside what the group's seat holders are qualified and staffed to s"
+    },
+    {
       "key": "core_06.000_functional_independence_separation_of_duties.md::97d2419797da",
       "snippet": "CITE-FIRST-01 | - hands the record seat for those acts to the holder the member names, and stays the record seat holder until the member"
     },
     {
       "key": "core_06.000_functional_independence_separation_of_duties.md::9d9fa71d840b",
       "snippet": "CITE-FIRST-01 | - keeps only what its own duties still require, such as the Act Record of an act it hosted for another member or of an a"
+    },
+    {
+      "key": "core_11.000_contribution_consequences.md::0fc48166523a",
+      "snippet": "CITE-FIRST-01 | - **Proportionate bars:** a bar asks only for the readiness the gated pathway needs, scaled to its reach, others' relian"
+    },
+    {
+      "key": "core_11.000_contribution_consequences.md::ad0bbfd5c494",
+      "snippet": "CITE-FIRST-01 | - **No gatekeeping:** a bar or clearance process may not become arbitrary gatekeeping, opaque credentialism, prestige sc"
+    },
+    {
+      "key": "core_11.000_contribution_consequences.md::ba164d79f0b3",
+      "snippet": "CITE-FIRST-01 | - **Practice licenses and clearances:** a practice license or practice clearance for a named act is earned by open, equa"
+    },
+    {
+      "key": "core_11.000_contribution_consequences.md::f488518b3052",
+      "snippet": "CITE-FIRST-01 | - **Readable result:** every clearance result states the outcome, the bar, the evidence, the effect of currentness, the "
     },
     {
       "key": "core_12.000_violation_consequences.md::da551679b12c",
@@ -147,6 +223,14 @@
       "snippet": "CITE-FIRST-01 | - the level of trust an adopter extends to another adopter, as challenged by a sentient under that adopter's authority a"
     },
     {
+      "key": "core_18.000_assemblies.md::83ffa408fefa",
+      "snippet": "CITE-FIRST-01 | - **Public registration:** every ratified agreement, reservation, amendment, and notice of withdrawal is entered in the "
+    },
+    {
+      "key": "core_19.000_enforcement.md::24bca5b382ea",
+      "snippet": "CITE-FIRST-01 | - **No evasion by underfunding:** an adopter may not dodge binding orders by starving enforcement or remedy systems of s"
+    },
+    {
       "key": "core_19.000_enforcement.md::2ddf3a6fb767",
       "snippet": "CITE-FIRST-01 | - a final standing effect ([Chapter Thirteen §3 Final Standing Effect](core_13.000_final_effect_restoration_enforcement."
     },
@@ -163,8 +247,36 @@
       "snippet": "CITE-FIRST-01 | - order another enforcement body to carry the binding order out, at the cost of the actor bound by it where that actor c"
     },
     {
+      "key": "core_19.000_enforcement.md::72d8a7d4ad22",
+      "snippet": "CITE-FIRST-01 | - **Cost and insolvency:** expense, insolvency, restructuring, or asset transfer does not by itself defeat a verified ob"
+    },
+    {
+      "key": "core_19.000_enforcement.md::7901355d0f7a",
+      "snippet": "CITE-FIRST-01 | - **Borders:** obligations stay actionable across boundaries wherever applicable law permits ([Chapter Thirteen §5.3 Cro"
+    },
+    {
+      "key": "core_19.000_enforcement.md::a225cea423be",
+      "snippet": "CITE-FIRST-01 | - **The binding order ends when it ends:** when a binding order is complete, or a lock ends or is lifted, carrying it ou"
+    },
+    {
       "key": "core_19.000_enforcement.md::f0257c16c6bc",
       "snippet": "CITE-FIRST-01 | - a forum order, including an interim or emergency measure ([Chapter Seventeen §6 Emergency Measures and Continuation Bu"
+    },
+    {
+      "key": "core_20.000_governance.md::52b9f41b5b33",
+      "snippet": "CITE-FIRST-01 | - **No age disqualification:** calendar age or life stage alone never disqualifies, and competency, capacity, or role-fi"
+    },
+    {
+      "key": "core_20.000_governance.md::5e1abb6d0b6f",
+      "snippet": "CITE-FIRST-01 | - **Stakeholder voice is separate:** stake-weighted stakeholder voice inside an authorized system is not governance voti"
+    },
+    {
+      "key": "core_20.000_governance.md::d16721a8d615",
+      "snippet": "CITE-FIRST-01 | - **Entitlement:** a sentient who meets published, contestable eligibility criteria votes in governance and in comparabl"
+    },
+    {
+      "key": "core_20.000_governance.md::ef1a9494199a",
+      "snippet": "CITE-FIRST-01 | - **Charter Pointer:** a System Charter or Institutional Charter points to these published process rules rather than rep"
     },
     {
       "key": "core_22.000_amendment_ratification.md::3fc5a2e073cf",
@@ -173,6 +285,14 @@
     {
       "key": "core_22.000_amendment_ratification.md::b2c6ea308e01",
       "snippet": "CITE-FIRST-01 | - constitutional interpretation and review safeguards (**Article XXXI** (*Constitutional Interpretation, Review, and Ant"
+    },
+    {
+      "key": "corpus_forum/cf_00.410_scope_authority_boundary_rules.md::31887f002f83",
+      "snippet": "CITE-FIRST-01 | - routing, transfer, questions for ruling, appeal, and exhaustion operations (**CF-16.415** (*Routing operations, transf"
+    },
+    {
+      "key": "corpus_forum/cf_00.410_scope_authority_boundary_rules.md::49ae2e2bc94b",
+      "snippet": "CITE-FIRST-01 | - forum formation, chamber structure, panel formation, disclosure, and recusal (**CF-16.405** (*Forum formation, forum-s"
     },
     {
       "key": "corpus_forum/cf_00.410_scope_authority_boundary_rules.md::a4926c046504",
@@ -187,8 +307,16 @@
       "snippet": "CITE-FIRST-01 | - recusal and conflict rules, including when a representative's private interest conflicts with the system's continuity "
     },
     {
+      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::d2b40ee6d568",
+      "snippet": "CITE-FIRST-01 | - published intake classes and intake triage (**CF-16.415 §3** (*Published Intake Classes*), **CF-16.415 §4** (*Intake T"
+    },
+    {
       "key": "corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md::3818eaca5b21",
       "snippet": "CITE-FIRST-01 | - disposition-effect categories and record labels for merits outcomes that may affect later panels or wider populations "
+    },
+    {
+      "key": "corpus_institutions/ci_00.210_scope_purpose_legitimacy_interface.md::105c17786657",
+      "snippet": "CITE-FIRST-01 | - templates and forms for the independent bodies of Chapter Seven (**CI-7.205** (*Public Policy Office templates and for"
     },
     {
       "key": "corpus_institutions/ci_00.210_scope_purpose_legitimacy_interface.md::778d28dedf51",
@@ -201,6 +329,18 @@
     {
       "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::90f30b53d7ac",
       "snippet": "CITE-FIRST-01 | - the **portfolio rationale**: why the institution runs those particular systems, how they serve its purpose and relate "
+    },
+    {
+      "key": "corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md::617f955f5a80",
+      "snippet": "CITE-FIRST-01 | - who publishes each disclosure category, who keeps the resolution-window file, and where sanctions cases escalate (**CI"
+    },
+    {
+      "key": "corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md::d8ff234e8312",
+      "snippet": "CITE-FIRST-01 | - **CI-6.210 §1** — shared minimum anti-capture and civic-lottery integrity rules (**CJS-3.110 §6** (*integrity assuranc"
+    },
+    {
+      "key": "corpus_institutions/ci_16.210_cross_institution_coordination_escalation.md::786c5751d7bc",
+      "snippet": "CITE-FIRST-01 | - **What the shared rules already cover** — conflict-order handling, a deadlock-breaker path, evidence-sharing boundarie"
     },
     {
       "key": "corpus_joint_structure/cjs_00.110_scope_purpose_boundary_interface.md::35eeffc094a5",
@@ -227,16 +367,52 @@
       "snippet": "CITE-FIRST-01 | - be transparent and auditable (**Article XVIII-A** (*Auditability and Observable Evidence*));"
     },
     {
+      "key": "corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md::457bafd66242",
+      "snippet": "CITE-FIRST-01 | - inform a standing proceeding where the applicable verified-input and standing-effect requirements are met ([Subcore 10"
+    },
+    {
       "key": "corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md::e0858ce5b5c4",
       "snippet": "CITE-FIRST-01 | - ensure such relationships remain transparent and auditable (**Article XVIII-A** (*Auditability and Observable Evidence"
+    },
+    {
+      "key": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md::1c52ea7845c7",
+      "snippet": "CITE-FIRST-01 | - remain subject to modification through stakeholder deliberation (**Article XIV** (*Stakeholder System Participation, R"
     },
     {
       "key": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md::43476eb13f13",
       "snippet": "CITE-FIRST-01 | - remain transparent, auditable, and reviewable (**Article XVIII-A** (*Auditability and Observable Evidence*));"
     },
     {
+      "key": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md::d09378e15ddc",
+      "snippet": "CITE-FIRST-01 | - remain easy to understand and verify (**Article XX-A** (*Proportional Comprehensibility Right*) and **Article XVIII-A*"
+    },
+    {
       "key": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md::f5705b78768d",
       "snippet": "CITE-FIRST-01 | - preserve adaptability (**Article XXXII** (*Constitutional Evolution and Non-Entrenchment*))."
+    },
+    {
+      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::2b02ad4fded1",
+      "snippet": "CITE-FIRST-01 | - **Classification governance** — own, disclose, audit, challenge, update, and correct the System Classification Record;"
+    },
+    {
+      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::36b78d666122",
+      "snippet": "CITE-FIRST-01 | - **Existential and worst-case accounting** — classify to the highest plausible level where credible failure modes, civi"
+    },
+    {
+      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::50d7412f638f",
+      "snippet": "CITE-FIRST-01 | - **Alignment-status certification and ambiguity default** — the System Classification Record must support forum certifi"
+    },
+    {
+      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::5516c72553f5",
+      "snippet": "CITE-FIRST-01 | - **Mandatory functional classification** — class follows observed and reasonably foreseeable effects, not intent or sel"
+    },
+    {
+      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::8f0efea81053",
+      "snippet": "CITE-FIRST-01 | - **Holistic multi-dimension classification** — evaluate impact, dependency, and risk together under real and foreseeabl"
+    },
+    {
+      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::d0f674a60560",
+      "snippet": "CITE-FIRST-01 | - **Dependency typing** — applicable **dependency type(s)** (**Dep-A–P** reliance categories) as a distinct axis from im"
     },
     {
       "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::410fb224c504",
@@ -255,8 +431,20 @@
       "snippet": "CITE-FIRST-01 | - a standing lock or special lock ([Chapter Twelve §4 Lock Design and Enforcement](../core_12.000_violation_consequences"
     },
     {
+      "key": "definitions/accountability_and_redress.md::aa40b92a41df",
+      "snippet": "CITE-FIRST-01 | - **Type O by default once open or completed:** the Enforcement Record's existence, issuing authority, authorized scope,"
+    },
+    {
+      "key": "definitions/accountability_and_redress.md::c7a72335fb97",
+      "snippet": "CITE-FIRST-01 | - **Bounded execution:** verify that enforcement stopped at the terms of the binding order and ended when the order comp"
+    },
+    {
       "key": "definitions/accountability_and_redress.md::dfe63246ddb6",
       "snippet": "CITE-FIRST-01 | - a remedy or correction order ([Chapter Twelve §3.1 Remedy and Correction](../core_12.000_violation_consequences.md#31-"
+    },
+    {
+      "key": "definitions/accountability_and_redress.md::e2470aac3239",
+      "snippet": "CITE-FIRST-01 | - **A challenge does not freeze or erase the official record:** it stays inspectable, its prior versions stay, and its s"
     },
     {
       "key": "definitions/accountability_and_redress.md::e272f903890d",
@@ -279,6 +467,10 @@
       "snippet": "CITE-FIRST-01 | - keep governing power answerable through the stewardship and Rights-Floor duties ([Chapter Two §19.1 Alignment Requirem"
     },
     {
+      "key": "definitions/corpus_and_authority.md::ee50d9083104",
+      "snippet": "CITE-FIRST-01 | - **Rule:** entitled sentients have equal voice at that layer ([Article X-B](../core_04.010_rights_part_b.md#article-x-b"
+    },
+    {
       "key": "definitions/forums_and_routing.md::a626517afc47",
       "snippet": "CITE-FIRST-01 | - the lawful authority of an external legal system or regulator over a matter or an adopter ([Chapter Twenty-Three](../c"
     },
@@ -291,12 +483,64 @@
       "snippet": "CITE-FIRST-01 | - over time, including through updates, new versions, retraining, and changes in where the system is used ([Subcore 3-B "
     },
     {
+      "key": "definitions/labor_and_economic_floor.md::78db25cd0330",
+      "snippet": "CITE-FIRST-01 | - **Tertiary failure:** treating sentient-produced work as usable without consent or attribution just because its produc"
+    },
+    {
+      "key": "definitions/markets_incentives_innovation.md::dd4fc7576f8f",
+      "snippet": "CITE-FIRST-01 | - **Delay heightened review:** design ceiling regimes that fail to trigger heightened review before consolidation predic"
+    },
+    {
+      "key": "definitions/privacy_and_information.md::aba34aea2fcf",
+      "snippet": "CITE-FIRST-01 | - **inferences about the mind:** inferences about a sentient's beliefs, intent, or cognition are Type N data ([Subcore 4"
+    },
+    {
+      "key": "definitions/privacy_and_information.md::b2f542080570",
+      "snippet": "CITE-FIRST-01 | - **retyped after a change:** when combining, rebuilding, or aggregating changes what the data enables, how it can be us"
+    },
+    {
+      "key": "definitions/privacy_and_information.md::cda565cc7402",
+      "snippet": "CITE-FIRST-01 | - **typed by result:** data that can be rebuilt, transformed, or combined into something more sensitive is handled under"
+    },
+    {
       "key": "definitions/transparency_and_audit.md::5b224fbecd2e",
       "snippet": "CITE-FIRST-01 | - promptly, meaning within the **intake target** of the matching tier once a matter is open ([Subcore 17-B §3 Stage Targ"
     },
     {
+      "key": "definitions/transparency_and_audit.md::fd6dcc048ce6",
+      "snippet": "CITE-FIRST-01 | - **change over time and SPC:** where stewardship relies on repeated comparable measures — especially for **Class A**, *"
+    },
+    {
+      "key": "subcore_03.030_burden_traceability_verification.md::873e8b7d5333",
+      "snippet": "CITE-FIRST-01 | - **Charter Role Map seats:** the holders of the Verify-or-Authorize Seat and the Contest Seat that its Charter Role Map"
+    },
+    {
+      "key": "subcore_03.030_burden_traceability_verification.md::8bf33709e844",
+      "snippet": "CITE-FIRST-01 | - **No narrowing by drafting:** a narrower chartered scope does not narrow what must be observable, because observabilit"
+    },
+    {
+      "key": "subcore_03.030_burden_traceability_verification.md::c4e043b3091b",
+      "snippet": "CITE-FIRST-01 | - **Institutional Charter:** for an institution, access must reach the institution's own stated items and every System C"
+    },
+    {
+      "key": "subcore_03.030_burden_traceability_verification.md::e9b4957901f8",
+      "snippet": "CITE-FIRST-01 | - **System Charter:** access must reach every in-scope activity and every material dependency the System Charter states,"
+    },
+    {
+      "key": "subcore_04.010_data_types.md::048ff0d30132",
+      "snippet": "CITE-FIRST-01 | - **Type O certification data (all classes)** — the published content of every System Certification Record and Instituti"
+    },
+    {
       "key": "subcore_04.010_data_types.md::071dcb149b05",
       "snippet": "CITE-FIRST-01 | - it does not weaken anyone else's protections in the same data (**Article IX-B** (*Experiential and Derived Data Rights"
+    },
+    {
+      "key": "subcore_04.010_data_types.md::256a04a589cc",
+      "snippet": "CITE-FIRST-01 | - **Separation and attribution** — keep higher-sensitivity domains from leaking through linkage or inference, and preser"
+    },
+    {
+      "key": "subcore_04.010_data_types.md::2709719da0bb",
+      "snippet": "CITE-FIRST-01 | - **Identity self-ownership** — identity and attribution data remain under sentient control through revocation, rotation"
     },
     {
       "key": "subcore_04.010_data_types.md::49af5cd9c768",
@@ -305,6 +549,10 @@
     {
       "key": "subcore_04.010_data_types.md::54997884694c",
       "snippet": "CITE-FIRST-01 | - auditability where evidence is implicated (**Article XVIII-A** (*Auditability and Observable Evidence*))"
+    },
+    {
+      "key": "subcore_04.010_data_types.md::a64c3836e233",
+      "snippet": "CITE-FIRST-01 | - **Collection notice and deletion** — every system that collects data about sentients must disclose what it collects, w"
     },
     {
       "key": "subcore_04.020_data_governance_and_control.md::4761c1f2d824",
@@ -343,8 +591,36 @@
       "snippet": "CITE-FIRST-01 | - shared-work status must **not** be used to defeat any contributor's access, export, withdrawal, or deletion rights ([S"
     },
     {
+      "key": "subcore_04.070_adoption_transition_architecture.md::6834ff7743a9",
+      "snippet": "CITE-FIRST-01 | - **Lived-experience verification:** enforcement-readiness checks must compare institutional self-reports against indepe"
+    },
+    {
+      "key": "subcore_04.070_adoption_transition_architecture.md::9bc79d7a9f9c",
+      "snippet": "CITE-FIRST-01 | - **No guild capture:** legacy professional associations and licensing boards may contribute technical evidence during m"
+    },
+    {
+      "key": "subcore_04.070_adoption_transition_architecture.md::9ea27204049d",
+      "snippet": "CITE-FIRST-01 | - **No self-grading:** the inventory and exposure rankings are reviewed independently of the mapped institutions (**CI-4"
+    },
+    {
+      "key": "subcore_04.070_adoption_transition_architecture.md::ee9add6c8adf",
+      "snippet": "CITE-FIRST-01 | - **Time-bounded:** every provisional clearance carries a published expiry date tied to the Adoption Transition plan and"
+    },
+    {
       "key": "subcore_06.010_constitutional_lanes.md::0beb5e5538ec",
       "snippet": "CITE-FIRST-01 | - attributing every materially binding act in an Act Record ([Chapter Six §9 Act Records and Attributable Handoffs](core"
+    },
+    {
+      "key": "subcore_06.010_constitutional_lanes.md::0e517a3a2f70",
+      "snippet": "CITE-FIRST-01 | - **What it produces:** it produces the standing finding that a Standing Record may rest on under [Subcore 10-B §6.1 Min"
+    },
+    {
+      "key": "subcore_06.010_constitutional_lanes.md::2edf6db28854",
+      "snippet": "CITE-FIRST-01 | - **Non-forum bodies:** for non-forum security-support or enforcement-adjacent delegated binding bodies, apply [§4 Compo"
+    },
+    {
+      "key": "subcore_06.010_constitutional_lanes.md::3325a6da6d67",
+      "snippet": "CITE-FIRST-01 | - independence from the initiating Material Control Line, conflict recusal, and wrong-seat routing ([Chapter Six §4 Inde"
     },
     {
       "key": "subcore_06.010_constitutional_lanes.md::70556fcabff6",
@@ -355,6 +631,26 @@
       "snippet": "CITE-FIRST-01 | - local role assignments and appointment mechanics ([CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rot"
     },
     {
+      "key": "subcore_06.010_constitutional_lanes.md::be62cc619487",
+      "snippet": "CITE-FIRST-01 | - **Not covered:** support, clerical, administrative, technical, research, or advisory staff who assist the body without"
+    },
+    {
+      "key": "subcore_06.010_constitutional_lanes.md::ddabbf2e5fc8",
+      "snippet": "CITE-FIRST-01 | - act-relative seating, barred pairings, and title limits ([Chapter Six §1 Purpose, Role, and Scope](core_06.000_functio"
+    },
+    {
+      "key": "subcore_06.010_constitutional_lanes.md::e797d9298747",
+      "snippet": "CITE-FIRST-01 | - published placement, vacancy, substitution, delegation, proportional scaling, and merged hosting ([Chapter Six §6 Publ"
+    },
+    {
+      "key": "subcore_07.010_electoral_office.md::f9eff58000a6",
+      "snippet": "CITE-FIRST-01 | - **Its own accuracy:** reports each year on turnout, access, errors found, and how each was corrected ([§9 Records, Aud"
+    },
+    {
+      "key": "subcore_07.050_public_risk_office.md::0afd4c873d9c",
+      "snippet": "CITE-FIRST-01 | - **One measure of risk:** the office assesses each risk as [Risk](definitions/safety_resilience_emergency.md#defc-s65-r"
+    },
+    {
       "key": "subcore_07.050_public_risk_office.md::532bb13cfe82",
       "snippet": "CITE-FIRST-01 | - refers risks to the forums and other bodies that can act on them ([§6 Referral](#6-referral))."
     },
@@ -363,8 +659,16 @@
       "snippet": "CITE-FIRST-01 | - works with the other offices as an equal ([§7 Working with the Other Offices](#7-working-with-the-other-offices)); and"
     },
     {
+      "key": "subcore_07.050_public_risk_office.md::92d8f3059e18",
+      "snippet": "CITE-FIRST-01 | - every finding, warning, public reply, and scored track record follows the shared public-institution and Independent Bo"
+    },
+    {
       "key": "subcore_07.050_public_risk_office.md::ca94522c9d16",
       "snippet": "CITE-FIRST-01 | - keeps the Public Risk Register and issues warnings ([§5 The Public Risk Register and Warnings](#5-the-public-risk-regi"
+    },
+    {
+      "key": "subcore_07.050_public_risk_office.md::cc224f288b0f",
+      "snippet": "CITE-FIRST-01 | - **Non-accessible data (Type N):** the office never collects, holds, or releases **Type N** neurocognitive or internal "
     },
     {
       "key": "subcore_07.050_public_risk_office.md::d4c736c2a3bb",
@@ -381,6 +685,10 @@
     {
       "key": "subcore_07.150_public_consular_and_treaty_office.md::711329aad510",
       "snippet": "CITE-FIRST-01 | - foreign-influence contact records belong to the Public Disclosure Office ([Subcore 7-I](subcore_07.090_public_disclosu"
+    },
+    {
+      "key": "subcore_07.160_public_infrastructure_office.md::272dd825682a",
+      "snippet": "CITE-FIRST-01 | - **Tax or borrow unilaterally:** set tax rates, raise revenue, or borrow outside pre-authorized countercyclical headroo"
     },
     {
       "key": "subcore_07.160_public_infrastructure_office.md::4e538c7b9654",
@@ -411,8 +719,16 @@
       "snippet": "CITE-FIRST-01 | - published by the Public Information Office ([Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-publ"
     },
     {
+      "key": "subcore_07.170_public_ecology_office.md::fbef18ac4fc6",
+      "snippet": "CITE-FIRST-01 | - **Public ecological baseline register:** the office maintains an open register tracking water, soil, air, biodiversity"
+    },
+    {
       "key": "subcore_07.180_public_contracting_office.md::4ee5617a6fea",
       "snippet": "CITE-FIRST-01 | - setting public employee pay belongs to the Public Compensation Office ([Subcore 7-N](subcore_07.140_public_compensatio"
+    },
+    {
+      "key": "subcore_07.180_public_contracting_office.md::ad20f9fc8c19",
+      "snippet": "CITE-FIRST-01 | - **Declared emergencies:** for emergencies under [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergenc"
     },
     {
       "key": "subcore_07.180_public_contracting_office.md::bcbbc498b67f",
@@ -421,6 +737,22 @@
     {
       "key": "subcore_07.190_public_standards_office.md::3d22ac4705dd",
       "snippet": "CITE-FIRST-01 | - issuing cross-domain risk warnings and practice-license risk findings belongs to the Public Risk Office ([Subcore 7-E]"
+    },
+    {
+      "key": "subcore_08.010_system_classification.md::47e713657f74",
+      "snippet": "CITE-FIRST-01 | - **Dimensions:** assess risk, impact, and dependency together, under real conditions ([§3.2 Classification Dimensions]("
+    },
+    {
+      "key": "subcore_08.010_system_classification.md::48871dfe7df8",
+      "snippet": "CITE-FIRST-01 | - **Records kept:** from the day the Operating Party receives a report, it preserves the official records the report nam"
+    },
+    {
+      "key": "subcore_08.010_system_classification.md::66843efba3db",
+      "snippet": "CITE-FIRST-01 | - **Suppression:** suppressing, burying, or refusing to receive a report through an institution or enterprise triggers t"
+    },
+    {
+      "key": "subcore_08.010_system_classification.md::af64b48682ac",
+      "snippet": "CITE-FIRST-01 | - **Boundary:** draw it around what the system actually affects ([§3.1 System Boundaries](#31-system-boundaries))."
     },
     {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::3fceee40cb35",
@@ -435,6 +767,14 @@
       "snippet": "CITE-FIRST-01 | - the system can recover from failures honestly, without hiding them or quietly taking away anyone's rights, where that "
     },
     {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::7d13842a3211",
+      "snippet": "CITE-FIRST-01 | - that safety and health information can be used by sentients with different sensory, cognitive, and language needs, and"
+    },
+    {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::c125e757a46a",
+      "snippet": "CITE-FIRST-01 | - sentients can actually challenge the system, get a decision reviewed, and get a problem fixed — not just on paper. Thi"
+    },
+    {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::cc63745e67e1",
       "snippet": "CITE-FIRST-01 | - sentients could be misled into trusting or relying on the system more than it deserves, whether through trust it has n"
     },
@@ -447,16 +787,128 @@
       "snippet": "CITE-FIRST-01 | - the required allocation categories ([§7 Required Allocation Categories](corpus_systems/cs_04.335_resource_allocation_f"
     },
     {
+      "key": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md::012c9a89affd",
+      "snippet": "CITE-FIRST-01 | - **Phase III, Review:** the **forum-supervised process** ([§3 Forum Process](#3-forum-process)); and"
+    },
+    {
+      "key": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md::16733b4d2212",
+      "snippet": "CITE-FIRST-01 | - **Resources:** the work is funded and scheduled, and its cost is not pushed onto affected sentients ([Chapter Thirteen"
+    },
+    {
+      "key": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md::3c5e83ad938e",
+      "snippet": "CITE-FIRST-01 | - **Fit between the fix and the cause:** whether the proposed correction addresses the cause finding, or only a symptom,"
+    },
+    {
+      "key": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md::3ef023c45b95",
+      "snippet": "CITE-FIRST-01 | - **Before either takes effect:** the forum states the interim protection and the reliance limits ([§4.2 Certification D"
+    },
+    {
+      "key": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md::44c3f42a78f2",
+      "snippet": "CITE-FIRST-01 | - **Skill:** qualified sentients hold the work, with backup, so that correction does not rest on one head ([Chapter Two "
+    },
+    {
+      "key": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md::5ec4f199bc71",
+      "snippet": "CITE-FIRST-01 | - **Phase IV, Decide:** the **outcomes** ([§4 Certification Outcomes](#4-certification-outcomes))."
+    },
+    {
+      "key": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md::632458e802a7",
+      "snippet": "CITE-FIRST-01 | - **Small, new, or competing operators:** the readiness check may not be used to refuse one that is willing and can be s"
+    },
+    {
+      "key": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md::cc0241a06200",
+      "snippet": "CITE-FIRST-01 | - **What is not new:** a successor, renamed, split, or transferred entity that carries the same operator, control, or sy"
+    },
+    {
       "key": "subcore_08.060_system_alignment_certification_records_recertification.md::075048dbaf75",
       "snippet": "CITE-FIRST-01 | - links to the completed System Certification Record it follows and states what has changed since ([Subcore 8-E §3.1 Sys"
+    },
+    {
+      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::091ed4fb7514",
+      "snippet": "CITE-FIRST-01 | - **concerns, cause, and remediation readiness:** every objection and dissent raised and how it was resolved, the cause "
+    },
+    {
+      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::14caa738d25f",
+      "snippet": "CITE-FIRST-01 | - **Who keeps it:** the [Record Seat](definitions/governance_architecture.md#defa-s37-record-seat) opens, enters, amends"
+    },
+    {
+      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::17658de9f48e",
+      "snippet": "CITE-FIRST-01 | - **Rights-Floor and domain findings:** what the evaluations found for each protection whose trigger applies ([Subcore 8"
+    },
+    {
+      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::19965498d005",
+      "snippet": "CITE-FIRST-01 | - **Phase VIb, Standing bridge:** the **standing bridge** ([§6 Relationship to Standing](#6-relationship-to-standing))."
+    },
+    {
+      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::38d1ad5cb046",
+      "snippet": "CITE-FIRST-01 | - **operating plan:** the concise plan for operating and monitoring the system ([Subcore 8-E §3.9 Operating Plan](subcor"
+    },
+    {
+      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::7742e3a0e005",
+      "snippet": "CITE-FIRST-01 | - **Challenge:** a challenge does not freeze or erase the System Certification Record ([Subcore 8-D §3.3 Contestability "
+    },
+    {
+      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::7a6e34985843",
+      "snippet": "CITE-FIRST-01 | - **A new pass is a new decision:** a [later certification pass](definitions/system_certification.md#defc-i8-certificati"
+    },
+    {
+      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::8068ce8660ca",
+      "snippet": "CITE-FIRST-01 | - **technical evidence and review findings:** the tests, measurements, and other evidence relied on, and the stakeholder"
+    },
+    {
+      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::903f65cc1330",
+      "snippet": "CITE-FIRST-01 | - **whole-system findings:** what the whole-system evaluation found, including the risk findings and how risk is disclos"
+    },
+    {
+      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::9529dac584b3",
+      "snippet": "CITE-FIRST-01 | - **supervision, independence, and challenge paths:** which forums supervised each part, who held the four seats, and ho"
     },
     {
       "key": "subcore_08.060_system_alignment_certification_records_recertification.md::a907edc4829a",
       "snippet": "CITE-FIRST-01 | - verified non-compliance under Subcores 3-A to 3-C on the certified scope, which reopens review on its own ([Subcore 3-"
     },
     {
+      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::db2edd99e15d",
+      "snippet": "CITE-FIRST-01 | - **A new pass:** a later certification pass opens a new System Certification Record that links back to the completed on"
+    },
+    {
+      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::f3007ce895d6",
+      "snippet": "CITE-FIRST-01 | - **outcome and reliance limits:** the certification outcome, the reliance limits, and the reopening triggers ([Subcore "
+    },
+    {
+      "key": "subcore_09.020_institutional_alignment_certification_evaluation.md::177396364969",
+      "snippet": "CITE-FIRST-01 | - **Phase I, Frame:** the institution class and how it scales the evaluation ([§3 Institution Class Evaluation](#3-insti"
+    },
+    {
+      "key": "subcore_09.020_institutional_alignment_certification_evaluation.md::3f475126ad02",
+      "snippet": "CITE-FIRST-01 | - **Dissent and peaceful protest:** the Institution may not use dissent or protected nonviolent civil disobedience as an"
+    },
+    {
+      "key": "subcore_09.020_institutional_alignment_certification_evaluation.md::957a0d0610a2",
+      "snippet": "CITE-FIRST-01 | - **Voluntary discontinuation, major self-modification, and exit rights:** voluntariness, consent, anti-coercion, depend"
+    },
+    {
+      "key": "subcore_09.020_institutional_alignment_certification_evaluation.md::a405cc47353e",
+      "snippet": "CITE-FIRST-01 | - **Privacy (Informational):** where the Institution's conduct materially implicates more than one Chapter Four privacy "
+    },
+    {
+      "key": "subcore_09.020_institutional_alignment_certification_evaluation.md::a86a6ffc125b",
+      "snippet": "CITE-FIRST-01 | - **Assembly, collective organization, and institutional formation:** the matter is tested jointly under the Anti-Segmen"
+    },
+    {
       "key": "subcore_09.030_institutional_certification_seats_sequence_readiness.md::2793f48bd893",
       "snippet": "CITE-FIRST-01 | - the offices that must act have the authority to do so (**CI-6.205 §3** (*Authority Chain and Delegation Controls*));"
+    },
+    {
+      "key": "subcore_09.030_institutional_certification_seats_sequence_readiness.md::2c614b9765ca",
+      "snippet": "CITE-FIRST-01 | - **Systems:** the same rule applies to a system certification ([Subcore 8-D §3.1.1 Four Seats in a Certification](subco"
+    },
+    {
+      "key": "subcore_09.030_institutional_certification_seats_sequence_readiness.md::4447ddf26788",
+      "snippet": "CITE-FIRST-01 | - **Invalid placement:** a placement of either seat inside the Institution's own Material Control Line is not a valid pl"
+    },
+    {
+      "key": "subcore_09.030_institutional_certification_seats_sequence_readiness.md::a871458c2711",
+      "snippet": "CITE-FIRST-01 | - the Institution has the funds, staff, and succession plan for the work (**CI-20.205 §1** (*Shared Staffing and Compete"
     },
     {
       "key": "subcore_09.030_institutional_certification_seats_sequence_readiness.md::aa57b2da47ab",
@@ -467,12 +919,44 @@
       "snippet": "CITE-FIRST-01 | - a good-faith dispute with a finding, made through the published route ([Subcore 8-D §4.3.1 Willingness](subcore_08.040"
     },
     {
+      "key": "subcore_09.050_new_material_authority_system_reopening.md::45aef265cc35",
+      "snippet": "CITE-FIRST-01 | - **Authority stated at formation:** authority that the Institution states in its first Institutional Charter, since the"
+    },
+    {
+      "key": "subcore_09.050_new_material_authority_system_reopening.md::ebdad53ebacf",
+      "snippet": "CITE-FIRST-01 | - **From that moment:** the lead forum begins to check whether the plan for the risks works in practice ([§3.4.4 Checkin"
+    },
+    {
+      "key": "subcore_09.050_new_material_authority_system_reopening.md::fb3c177e04ca",
+      "snippet": "CITE-FIRST-01 | - **From first use:** from the moment the new authority is claimed or put into use, whether the certification is provisi"
+    },
+    {
+      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::31c4128f6cb5",
+      "snippet": "CITE-FIRST-01 | - **Six blockers only:** misaligned authority that no certification condition could contain, no accountability for the a"
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::167d985b24ab",
+      "snippet": "CITE-FIRST-01 | - **None named:** the Backup Record Custodian ([§9.4 Backup Record Custodian](#94-backup-record-custodian))."
+    },
+    {
+      "key": "subcore_10.050_integration_record_processing_order.md::d8352a72972c",
+      "snippet": "CITE-FIRST-01 | - **Lock precedence:** an applicable standing lock controls the gated pathway it attaches to, and no contribution result"
+    },
+    {
       "key": "subcore_10.060_standing_integration.md::085e52601858",
       "snippet": "CITE-FIRST-01 | - it states one final standing effect for each applicable gated pathway ([Chapter Thirteen §3 Final Standing Effect](cor"
     },
     {
       "key": "subcore_10.060_standing_integration.md::094d508ebd73",
       "snippet": "CITE-FIRST-01 | - reopen the facts, choose a slot to produce a desired consequence, recalculate LEQU impact, or combine the two axes int"
+    },
+    {
+      "key": "subcore_10.060_standing_integration.md::2ad53e05224f",
+      "snippet": "CITE-FIRST-01 | - it sets restoration and reassessment and confirms that the result can be enforced ([Chapter Thirteen §4 Restoration an"
+    },
+    {
+      "key": "subcore_10.060_standing_integration.md::41e9bf4ae15d",
+      "snippet": "CITE-FIRST-01 | - a lock, remedy, or safeguard ([Chapter Twelve §3 Violation, Correction, and Prevention](core_12.000_violation_conseque"
     },
     {
       "key": "subcore_10.060_standing_integration.md::4ea096670671",
@@ -515,6 +999,10 @@
       "snippet": "CITE-FIRST-01 | - a descriptor or an attachment ([§5 Descriptor Integration and Attachment Normalization](#5-descriptor-integration-and-"
     },
     {
+      "key": "subcore_10.060_standing_integration.md::d8352a72972c",
+      "snippet": "CITE-FIRST-01 | - **Lock precedence:** an applicable standing lock controls the gated pathway it attaches to, and no contribution result"
+    },
+    {
       "key": "subcore_10.060_standing_integration.md::f02097a706f9",
       "snippet": "CITE-FIRST-01 | - it normalizes shared descriptors and attachments without changing either slot ([§5 Descriptor Integration and Attachme"
     },
@@ -523,12 +1011,32 @@
       "snippet": "CITE-FIRST-01 | - remedy to the harmed sentient is opened and is being delivered ([Chapter Twelve §3.4 Remedy Parity and Lock Preconditi"
     },
     {
+      "key": "subcore_12.010_special_locks.md::57c4cf67446f",
+      "snippet": "CITE-FIRST-01 | - **Risk qualifiers:** if it is unclear whether the same use will happen again, that doubt counts as risk, and the lock "
+    },
+    {
       "key": "subcore_12.010_special_locks.md::94257a5bb10a",
       "snippet": "CITE-FIRST-01 | - full containment funding and remedy for any existing sentients affected are secured and being delivered ([Chapter Thir"
     },
     {
+      "key": "subcore_12.010_special_locks.md::9c594274802d",
+      "snippet": "CITE-FIRST-01 | - **Gated pathway:** creating new sentients by copying, forking, derivation, cloning, commissioning or controlling insta"
+    },
+    {
+      "key": "subcore_12.010_special_locks.md::a8994ce9e2c4",
+      "snippet": "CITE-FIRST-01 | - **Never harms existing sentients:** it never reduces the rights of, or authorizes deleting, terminating, or altering, "
+    },
+    {
       "key": "subcore_12.010_special_locks.md::becb3b76d750",
       "snippet": "CITE-FIRST-01 | - forming a successor of the institution or enterprise concerned, alone or through others, while the lock stands ([Chapt"
+    },
+    {
+      "key": "subcore_12.010_special_locks.md::c59ef9072bac",
+      "snippet": "CITE-FIRST-01 | - **No lock from doubt:** a statement that is doubted, contradicted, or unconvincing is weighed on the Standing Record a"
+    },
+    {
+      "key": "subcore_12.010_special_locks.md::e772f14bd33f",
+      "snippet": "CITE-FIRST-01 | - **Body-and-mind limit:** enforced only by denying or conditioning outside means (compute, facilities, authorizations, "
     },
     {
       "key": "subcore_12.010_special_locks.md::fc854b0d58a3",
@@ -537,6 +1045,10 @@
     {
       "key": "subcore_12.010_special_locks.md::fc854b0d58a3#2",
       "snippet": "CITE-FIRST-01 | - remedy to those harmed is opened and is being delivered ([Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](co"
+    },
+    {
+      "key": "subcore_12.030_consequence_orders_dissolution.md::564e8d591342",
+      "snippet": "CITE-FIRST-01 | - **Notice, reasons, record:** the Chartered Party and affected stakeholders see the basis for the action, the evidence,"
     },
     {
       "key": "subcore_14.010_misconduct_pattern_applications.md::024f8ac9ec0c",
@@ -631,8 +1143,68 @@
       "snippet": "CITE-FIRST-01 | - detention, seizure, exclusion, or comparable coercive measures needing review inside the **prompt-review window** ([Ch"
     },
     {
+      "key": "subcore_19.010_special_enforcement.md::07ff2757a2c1",
+      "snippet": "CITE-FIRST-01 | - **A death is reviewed independently:** evidence is preserved, the body that used force does not investigate itself, th"
+    },
+    {
+      "key": "subcore_19.010_special_enforcement.md::0af3afe8d5fe",
+      "snippet": "CITE-FIRST-01 | - **Every use of force is reviewed:** every use or threat of force is recorded and reviewed by the ERO, and anyone hurt "
+    },
+    {
+      "key": "subcore_19.010_special_enforcement.md::56c4c5b0f2b5",
+      "snippet": "CITE-FIRST-01 | - **Freeze first, and freezes end:** a freeze comes before any seizure, and lasts no longer than the outer bound of the "
+    },
+    {
+      "key": "subcore_19.010_special_enforcement.md::66d15e559f74",
+      "snippet": "CITE-FIRST-01 | - **No degradation:** no step may be carried out as degradation, humiliation, spectacle, or retaliation ([Chapter Two §3"
+    },
+    {
+      "key": "subcore_19.010_special_enforcement.md::676985ff90a0",
+      "snippet": "CITE-FIRST-01 | - **Standoffs move slowly:** in a standoff, the ladder moves one step at a time on one Enforcement Record, with notice b"
+    },
+    {
+      "key": "subcore_19.010_special_enforcement.md::8cfd13e0ba34",
+      "snippet": "CITE-FIRST-01 | - **Never to collect money:** force is never used only to collect money or assets ([Subcore 19-B §4.3 Limits on Force](s"
+    },
+    {
+      "key": "subcore_19.010_special_enforcement.md::982e69fdc9a2",
+      "snippet": "CITE-FIRST-01 | - **Immediate action:** an asset being used for violence or active harm may be taken at once ([Subcore 19-B §3.3 Seizure"
+    },
+    {
+      "key": "subcore_19.010_special_enforcement.md::9d4142eb7ec2",
+      "snippet": "CITE-FIRST-01 | - **Surrender ends it:** every step ends on unarmed surrender, the protected minimum is restored at once, and urgent car"
+    },
+    {
+      "key": "subcore_19.010_special_enforcement.md::a7b15f1547c6",
+      "snippet": "CITE-FIRST-01 | - **Trusted voices:** family, friends, or others the sentient trusts may help persuade them to surrender, by their own f"
+    },
+    {
+      "key": "subcore_19.010_special_enforcement.md::aec17e93fd31",
+      "snippet": "CITE-FIRST-01 | - **No one else pays, and no cut is left to kill:** no step reaches anyone but the sentient, and the sentient's welfare "
+    },
+    {
+      "key": "subcore_19.010_special_enforcement.md::e8cf18038459",
+      "snippet": "CITE-FIRST-01 | - **Who may use force:** only enforcement bodies authorized and trained for it, all bound by this file's floors ([Subcor"
+    },
+    {
+      "key": "subcore_19.020_special_enforcement_procedure.md::2b34dec0d4fe",
+      "snippet": "CITE-FIRST-01 | - **Private transportation:** during a standoff authorized under [§4.5 Pace: Active Attack and Standoff](#standoff), the"
+    },
+    {
+      "key": "subcore_19.020_special_enforcement_procedure.md::844adb88e0a2",
+      "snippet": "CITE-FIRST-01 | - **Digital sentients:** before power is cut to a sentient that runs on a digital or other non-biological substrate, a c"
+    },
+    {
+      "key": "subcore_19.020_special_enforcement_procedure.md::985bdb65ca4c",
+      "snippet": "CITE-FIRST-01 | - **Never leverage:** a helper is never used as a threat, a bargaining chip, or an audience, and is never placed in dang"
+    },
+    {
       "key": "subcore_19.030_domestic_violence_and_coercive_control.md::8aa29d13021d",
       "snippet": "CITE-FIRST-01 | - independent access to their own credentials and devices and to their own **Type Y**, **Type I**, and **Type K** data ("
+    },
+    {
+      "key": "subcore_20.060_binding_collective_choice.md::869a4e7e031b",
+      "snippet": "CITE-FIRST-01 | - **What it points to:** where Def.P2 admission scope applies, it must **point to** the published process rules that sat"
     }
   ]
 }

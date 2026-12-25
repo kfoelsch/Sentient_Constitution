@@ -90,6 +90,37 @@ class CiteTitleInLinkAuditTests(unittest.TestCase):
         )
         self.assertIsNone(cite_first_fix("  - a plain note (for example);"))
 
+    def test_cite_first_flags_several_trailing_cites(self) -> None:
+        line = "- stays easy to verify (**Article XX-A** (*Comprehensibility*) and **Article XVIII-A** (*Auditability*));"
+        self.assertEqual(
+            cite_first_fix(line),
+            "- **Article XX-A** (*Comprehensibility*) and **Article XVIII-A** (*Auditability*): stays easy to verify;",
+        )
+
+    def test_cite_first_flags_labeled_item(self) -> None:
+        line = "- **Procurement capture:** steering a procurement toward a party ([Article XV-A](core_04.md#a) (*Non-Capture Structure*));"
+        fixed = "- **Procurement capture** ([Article XV-A](core_04.md#a) (*Non-Capture Structure*)): steering a procurement toward a party;"
+        findings = scan_text("x.md", line)
+        self.assertEqual(len(findings), 1)
+        self.assertIn("CITE-FIRST-01", findings[0])
+        self.assertEqual(cite_first_fix(line), fixed)
+        self.assertEqual(scan_text("x.md", fixed), [])
+
+    def test_cite_first_labeled_item_keeps_note_and_definition_links(self) -> None:
+        self.assertEqual(
+            cite_first_fix("- **Pretextual removal:** a removal to retaliate ([Article XV-C](c.md#c) (*Removal for Cause*), its anti-pretext floor)."),
+            "- **Pretextual removal** ([Article XV-C](c.md#c) (*Removal for Cause*), its anti-pretext floor): a removal to retaliate.",
+        )
+        self.assertEqual(
+            cite_first_fix("  - **Fraud:** falsifying a filing ([Record Integrity](definitions/a.md#defa-s118-record-integrity)); and"),
+            "  - **Fraud** ([Record Integrity](definitions/a.md#defa-s118-record-integrity)): falsifying a filing; and",
+        )
+
+    def test_cite_first_ignores_labeled_rules_with_a_source(self) -> None:
+        self.assertIsNone(cite_first_fix("- **Gaps:** Track and fix gaps (**Article XVIII-A** (*Auditability*))."))
+        self.assertIsNone(cite_first_fix("- **Stay:** the order holds. It ends in a month (**Article XVIII-A** (*Auditability*))."))
+        self.assertIsNone(cite_first_fix("- **Every body** publishes its map (**Article XVIII-A** (*Auditability*))."))
+
     def test_cite_first_ignores_cite_first_rows_and_labeled_fields(self) -> None:
         self.assertIsNone(cite_first_fix("- [§4.1 The Materiality Threshold](#41-x): which proposals must be evaluated;"))
         self.assertIsNone(cite_first_fix("- its outcome measure: [Wellbeing](defs.md#wellbeing);"))

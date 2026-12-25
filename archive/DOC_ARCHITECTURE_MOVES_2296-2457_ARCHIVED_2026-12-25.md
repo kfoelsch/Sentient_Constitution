@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2456
+# Archived doc_architecture move history: moves 2296–2457
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -421,3 +421,5 @@ Committed.
 **Two thousand four hundred and fifty-fifth move (Draft Subcore 10-B standing records, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 1, 2, 3, 3.1, 4, 4.1, 4.2 of [Subcore 10-B](../project/translation_drafts/2026-12-25/ch10b_standing_records/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand four hundred and fifty-sixth move (Never a weapon explained, custodian, asked in session, 2026-12-25, wording).** *Never a weapon* in [Subcore 7-Y §9.5 How It Stays Safe](../subcore_07.250_public_health_office.md#95-how-it-stays-safe) now gives examples of what it rules out, says what is owed instead, and keeps room for honest concern. Committed.
+
+**Two thousand four hundred and fifty-seventh move (Draft Subcore 10-B standing records, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 4.3, 4.4, 4.5, 4.6, 4.7, 4.7.1, 4.7.2, 4.7.3, 5, 5.1, 5.2 of [Subcore 10-B](../project/translation_drafts/2026-12-25/ch10b_standing_records/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.

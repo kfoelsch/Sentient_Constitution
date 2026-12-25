@@ -134,8 +134,8 @@ These categories cover misuse of a seat, a process, or an official record.
 
 These categories cover a sentient who holds a seat or office:
 
-- **Corruption:** use of a seat or office for private gain ([Article XV-C](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*)); and
-- **Self-dealing:** deciding or acting on a matter in which the actor holds an undisclosed stake ([Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*)).
+- **Corruption** ([Article XV-C](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*)): use of a seat or office for private gain; and
+- **Self-dealing** ([Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*)): deciding or acting on a matter in which the actor holds an undisclosed stake.
 
 <a id="312-capture-of-process"></a>
 
@@ -145,10 +145,10 @@ These categories cover a sentient who holds a seat or office:
 
 These categories cover how a body buys, checks, runs, and staffs its work:
 
-- **Procurement capture:** steering a procurement toward a party ([Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*));
-- **Assurance capture:** capture of an audit, review, or certification ([Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*));
-- **Procedural gaming:** using vacancies, rotation, or recusal to stall a body or control it covertly ([Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*)); and
-- **Pretextual removal:** using removal, an interim hold, restructuring, or redesign to defeat independence, end a pending review, retaliate for dissent, or narrow challenge rights ([Article XV-C](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*), its anti-pretext floor).
+- **Procurement capture** ([Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*)): steering a procurement toward a party;
+- **Assurance capture** ([Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*)): capture of an audit, review, or certification;
+- **Procedural gaming** ([Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*)): using vacancies, rotation, or recusal to stall a body or control it covertly; and
+- **Pretextual removal** ([Article XV-C](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*), its anti-pretext floor): using removal, an interim hold, restructuring, or redesign to defeat independence, end a pending review, retaliate for dissent, or narrow challenge rights.
 
 <a id="313-records-and-reporting"></a>
 
@@ -158,8 +158,8 @@ These categories cover how a body buys, checks, runs, and staffs its work:
 
 These categories cover the evidence and reports that let others see a failure:
 
-- **Fraud:** falsifying an Act Record, a register entry, a filing, a count, or a result ([Record Integrity](definitions/accountability_and_redress.md#defa-s118-record-integrity)); and
-- **Reporting suppression:** blocking, delaying, or punishing a report of any trigger ([Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) and [Protected Reporting Retaliation and Access Interference](definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference)).
+- **Fraud** ([Record Integrity](definitions/accountability_and_redress.md#defa-s118-record-integrity)): falsifying an Act Record, a register entry, a filing, a count, or a result; and
+- **Reporting suppression** ([Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) and [Protected Reporting Retaliation and Access Interference](definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference)): blocking, delaying, or punishing a report of any trigger.
 
 <a id="32-influence-on-a-body"></a>
 
@@ -170,17 +170,17 @@ These categories cover the evidence and reports that let others see a failure:
 These categories cover money, barred approaches, and influence that is hidden:
 
 - **Money:**
-  - **Offers or acceptance of benefit:** offering, giving, accepting, or routing a gift, benefit, or future role tied to a matter ([Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) and [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*));
-  - **Funding steering:** using funding, budget, or payment to steer a covered body ([Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*));
-  - **Selection-funding circumvention:** getting around the selection-funding boundaries ([Chapter Twenty §3.2.4 Selection-Funding Boundaries](core_20.000_governance.md#324-selection-funding-boundaries));
+  - **Offers or acceptance of benefit** ([Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) and [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*)): offering, giving, accepting, or routing a gift, benefit, or future role tied to a matter;
+  - **Funding steering** ([Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*)): using funding, budget, or payment to steer a covered body;
+  - **Selection-funding circumvention** ([Chapter Twenty §3.2.4 Selection-Funding Boundaries](core_20.000_governance.md#324-selection-funding-boundaries)): getting around the selection-funding boundaries;
 - **Barred approach:**
-  - **Threats:** a threat made to influence a member, panelist, officer, or staff member ([Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*));
-  - **Closing-window contact:** influence contact by an interested party in the seven-day closing window before a matter is decided ([Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*));
+  - **Threats** ([Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*)): a threat made to influence a member, panelist, officer, or staff member;
+  - **Closing-window contact** ([Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*)): influence contact by an interested party in the seven-day closing window before a matter is decided;
 - **Hidden influence:**
-  - **Conflict concealment:** failing to disclose a conflict, or failing to recuse ([Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*));
-  - **Influence-contact concealment:** influence contact left unrecorded or undisclosed ([Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*));
-  - **Fabricated or inauthentic voices:** a false identity, a fabricated supporter, impersonated or synthetic testimony, an invented group, or bulk contact passed off as distinct support ([Article XVI-D](core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*)); and
-  - **Disclosure mismatch or pattern:** a mismatch between what an interested party declared and what covered bodies filed, a missed filing, or a pattern of hidden or coordinated influence, as the Public Disclosure Office flags it ([Subcore 7-I §6 Reconciliation and Pattern Flags](subcore_07.090_public_disclosure_office.md#6-reconciliation-and-pattern-flags)).
+  - **Conflict concealment** ([Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*)): failing to disclose a conflict, or failing to recuse;
+  - **Influence-contact concealment** ([Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*)): influence contact left unrecorded or undisclosed;
+  - **Fabricated or inauthentic voices** ([Article XVI-D](core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*)): a false identity, a fabricated supporter, impersonated or synthetic testimony, an invented group, or bulk contact passed off as distinct support; and
+  - **Disclosure mismatch or pattern** ([Subcore 7-I §6 Reconciliation and Pattern Flags](subcore_07.090_public_disclosure_office.md#6-reconciliation-and-pattern-flags)): a mismatch between what an interested party declared and what covered bodies filed, a missed filing, or a pattern of hidden or coordinated influence, as the Public Disclosure Office flags it.
 
 <a id="33-integrity-control-map"></a>
 
