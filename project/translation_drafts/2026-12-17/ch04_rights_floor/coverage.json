@@ -7139,32 +7139,108 @@
       "source_anchor": "#article-v-resource-allocation-dependencies-and-ecosystem-funding",
       "source_file_sha256": "65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc",
       "source_section_sha256": "a76fca5f2a7c073db22630b6b7f333ba30bc58f98e2d565769b4404d0c74168c",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-resource-allocation-dependencies-and-ecosystem-funding/ar.md",
+          "draft_sha256": "2fd6c8dc90d4343e263e1d18af75ad1352e824711ca7b0bfc1f9b919e3694831"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-resource-allocation-dependencies-and-ecosystem-funding/bn.md",
+          "draft_sha256": "02fa9b83d8082ad213d280b31d516693eafa2b8ede325fe996561a162d80e27e"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-resource-allocation-dependencies-and-ecosystem-funding/es.md",
+          "draft_sha256": "095299cc0fa493c4036190294102380c0372f47d214c8f76b26e2ee7a8c7097c"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-resource-allocation-dependencies-and-ecosystem-funding/fa.md",
+          "draft_sha256": "68672e1fb3c8b5efabf8b5cf9c126a05721ba11b105452462fc991755f2d0171"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-resource-allocation-dependencies-and-ecosystem-funding/fr.md",
+          "draft_sha256": "88799110ee20e3b486e3ba042ecee5850b5c8df214a8875c8319896a56095519"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-resource-allocation-dependencies-and-ecosystem-funding/hi.md",
+          "draft_sha256": "6f34e0a2a9d1e465998b123b65efd04c43f5decca8b05cc1e7f9a3f00ac3c01e"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-resource-allocation-dependencies-and-ecosystem-funding/id.md",
+          "draft_sha256": "9dd534d606349199c30d8c73df50966d503bc7b0a7c380d2ab1b787c3f926f93"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-resource-allocation-dependencies-and-ecosystem-funding/ja.md",
+          "draft_sha256": "baf956098e56a02d55c5d309c6d30c0edf2254f501a862171a8be1b658280792"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-resource-allocation-dependencies-and-ecosystem-funding/ko.md",
+          "draft_sha256": "e709b7e7fa3845be311bea53a52a87e24f18631c1a0a166743c33762ca85302c"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-resource-allocation-dependencies-and-ecosystem-funding/mr.md",
+          "draft_sha256": "9d3edbee12eb2df877cdc7023164c79cf1e0aa31fb4b111b59c41bf80ebd9534"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-resource-allocation-dependencies-and-ecosystem-funding/pt.md",
+          "draft_sha256": "b1c3551b957d08ea45aaa5cb6250537d3acc41f53ae5f3ab175116e93ee60868"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-resource-allocation-dependencies-and-ecosystem-funding/ru.md",
+          "draft_sha256": "6d110692e83d046de9238fd6f0d0eb5a2ac71d222413cf7d422874aa854e68b8"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-resource-allocation-dependencies-and-ecosystem-funding/ta.md",
+          "draft_sha256": "de10d8b62c0f9dd83476a9ee254dd306bcf453d4c8186ea996c682ccc651edf7"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-resource-allocation-dependencies-and-ecosystem-funding/te.md",
+          "draft_sha256": "20d889bb78b8f23fb1ec58c0edaaee61a3c7ff99f00b49a557378c8d81c139a6"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-resource-allocation-dependencies-and-ecosystem-funding/th.md",
+          "draft_sha256": "8debdc22cd4ddb3b322c359f9bc82362a95adf37b219b7e3559edca4c01f32fc"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-resource-allocation-dependencies-and-ecosystem-funding/tr.md",
+          "draft_sha256": "27b6716dc2f73984403f45c51198aba69e7f50b6c38f1be26498dadd9f304a5f"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-resource-allocation-dependencies-and-ecosystem-funding/ur.md",
+          "draft_sha256": "28e0aa352399828cbfe982d2326886ee708984db3c8123d8a3eab5787ac72772"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-resource-allocation-dependencies-and-ecosystem-funding/vi.md",
+          "draft_sha256": "755e83ddbbce32fcb6fd41126a48872e5952bfe4feb0e7280bfd7c92e402fbf8"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-v-resource-allocation-dependencies-and-ecosystem-funding/zh.md",
+          "draft_sha256": "4932f9dd51f42c29495d81ac5629d99ef7c5355775a5995717bd9809c8d300ea"
+        }
+      }
     },
     "article-v-a-dependency-mapping-and-resource-flow-transparency": {
       "source_file": "core_04.000_rights_part_a.md",

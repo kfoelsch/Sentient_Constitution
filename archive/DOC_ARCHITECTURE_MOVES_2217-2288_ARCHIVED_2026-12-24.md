@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2217–2287
+# Archived doc_architecture move history: moves 2217–2288
 
 Archived on 2026-12-24 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -151,3 +151,5 @@ Archived on 2026-12-24 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 - **Evaluation packets:** the eleven lived-situation packets and their template now say "entitles them to" instead of "owes them".
 
 Records of past work and evaluation results were left as written. No duty changed.
+
+**Two thousand two hundred and eighty-eighth move (Open each system class test with its topic paragraph in Subcore 8-A, custodian, asked in session, 2026-12-24, order only).** In [Subcore 8-A §5 The System Class Tests](../subcore_08.010_system_classification.md#5-the-system-class-tests), the paragraph that describes what systems of a class are typically like stood at the end of each of §5.1 through §5.5. It now opens the section, after the plain-terms line and before the threshold. No wording changed.

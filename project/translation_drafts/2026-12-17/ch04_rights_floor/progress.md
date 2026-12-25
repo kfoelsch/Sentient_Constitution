@@ -89,6 +89,7 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XIII: Institutional Formation, Authority, and Practice](core_04.020_rights_part_c.md#article-xiii-institutional-formation-authority-and-practice) | 19/19 | drafted_unreviewed |
 | [Article IV: Right to Sentient-Centered Education](core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education) | 19/19 | drafted_unreviewed |
 | [Article XIII-C: Recertification for New Material Authority](core_04.020_rights_part_c.md#article-xiii-c-recertification-for-new-material-authority) | 19/19 | drafted_unreviewed |
+| [Article V: Resource Allocation, Dependencies, and Ecosystem Funding](core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
@@ -103,7 +104,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article III-E: Rest and Recuperation](core_04.000_rights_part_a.md#article-iii-e-rest-and-recuperation) | 0/19 | needs_comparison |
 | [Article IV-A: Equal Educational Access](core_04.000_rights_part_a.md#article-iv-a-equal-educational-access) | 0/19 | needs_comparison |
 | [Article IV-B: Capability-Building Education Right](core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) | 0/19 | needs_comparison |
-| [Article V: Resource Allocation, Dependencies, and Ecosystem Funding](core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding) | 0/19 | needs_comparison |
 | [Article V-B: Cross-System Fairness and Sustainability](core_04.000_rights_part_a.md#article-v-b-cross-system-fairness-and-sustainability) | 0/19 | needs_comparison |
 | [Article VI-A: Dignity and Equal Moral Standing](core_04.010_rights_part_b.md#article-vi-a-dignity-and-equal-moral-standing) | 0/19 | needs_comparison |
 | [Article VI-C: Nondiscrimination](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) | 0/19 | needs_comparison |
