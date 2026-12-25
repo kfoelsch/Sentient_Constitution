@@ -1745,18 +1745,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2113–2216:** Archived 2026-12-23 in [archive/DOC_ARCHITECTURE_MOVES_2113-2216_ARCHIVED_2026-12-23.md](archive/DOC_ARCHITECTURE_MOVES_2113-2216_ARCHIVED_2026-12-23.md) (base commit `52cf7348d`). Entries retain their original wording.
 
-**Historical moves 2217–2301:** Archived 2026-12-24 in [archive/DOC_ARCHITECTURE_MOVES_2217-2301_ARCHIVED_2026-12-24.md](archive/DOC_ARCHITECTURE_MOVES_2217-2301_ARCHIVED_2026-12-24.md) (base commit `d1a8f5d5e`). Entries retain their original wording.
+**Historical moves 2217–2302:** Archived 2026-12-24 in [archive/DOC_ARCHITECTURE_MOVES_2217-2302_ARCHIVED_2026-12-24.md](archive/DOC_ARCHITECTURE_MOVES_2217-2302_ARCHIVED_2026-12-24.md) (base commit `38a94b063`). Entries retain their original wording.
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
-
-**Two thousand three hundred and second move (Simplify Subcore 8-A §6 to one table, custodian, asked in session, 2026-12-24, wording only).** The custodian asked whether [Subcore 8-A §6 Dependency Types](subcore_08.010_system_classification.md#6-dependency-types-dep-ap) could be simpler. It is now one table of the five dependency types and three rules:
-
-- **Merged:** §6.1 and §6.2 are gone as subsections. The five definitions are rows of the table, and the reminder to record both findings, stated seven times before, is stated once with an example.
-- **Removed as repeats:** the classification overview (§3.2 and §3.6 state it) and the resilience sentence (§7.3 states it).
-- **Added:** a pointer to the two places that use the dependency type, §10 and CS-8.305.
-- **Anchors:** the numbered anchors of the five types were replaced, and links were updated.
-
-No definition or rule changed.
 
 **Two thousand three hundred and third move (Widen Dep-C to broad dependency, custodian, chosen on a decision card, 2026-12-24).** [Subcore 8-A §5.3 Class C](subcore_08.010_system_classification.md#53-class-c-wide-impact-non-critical-systems) has a route for reliance that is broad, durable, and hard to replace, but no dependency type described that reliance unless the system also coordinated others. The custodian chose to widen Dep-C:
 
@@ -1870,5 +1861,7 @@ No duty changed.
 **Two thousand three hundred and fiftieth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article XVII-A: Reliability and Trustworthiness Baseline](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xvii-a-reliability-and-trustworthiness-baseline/ar.md), [Article XVII-B: Right to Redress and Remedy](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xvii-b-right-to-redress-and-remedy/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
 
 **Two thousand three hundred and fifty-first move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article III-D: Safe Working Conditions](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iii-d-safe-working-conditions/ar.md), [Article IV-A: Equal Educational Access](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iv-a-equal-educational-access/ar.md), [Article VIII-B: Reproductive and Lineage Autonomy](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_010_rights_part_b/article-viii-b-reproductive-and-lineage-autonomy/ar.md), [Article XXI: Root Cause Analysis and Adaptive Response](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxi-root-cause-analysis-and-adaptive-response/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
+
+**Two thousand three hundred and fifty-second move (Repair Chapter Four draft citations, custodian, asked in session, 2026-12-25, translation drafts only).** Corrected definition filenames and restored source links in unreviewed drafts for Articles VI-B, XXVII-F, and XXXI-C. Updated draft hashes in the tracker. No rule changed. Committed.
 
 **Next file:** [README.md](README.md)
