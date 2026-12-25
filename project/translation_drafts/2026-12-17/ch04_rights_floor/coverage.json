@@ -9273,32 +9273,108 @@
       "source_anchor": "#article-viii-c-creating-new-sentients",
       "source_file_sha256": "c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a",
       "source_section_sha256": "77fc543aae0d8809e90a3dac7a35edc0d6bee10ad6ccba99e2840c48d811d2d0",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-c-creating-new-sentients/ar.md",
+          "draft_sha256": "c45f114ff510bc35743b3f124d79fbc3db244acc4ed8dd0f142a0b98ccd5f5da"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-c-creating-new-sentients/bn.md",
+          "draft_sha256": "f83c8fa65233b2729dd3e6bb594209d5a278abbd4fea05076e9d28ba147a3aa1"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-c-creating-new-sentients/es.md",
+          "draft_sha256": "d655c6a916b3f9942b3b95ce95741a4a39f72fe3334829bb5a324ddd78b0d84d"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-c-creating-new-sentients/fa.md",
+          "draft_sha256": "aa0b459e8506f460a78173a1baeaff9eb7ebbf228d7d374b6fda1bb1bf73e264"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-c-creating-new-sentients/fr.md",
+          "draft_sha256": "bc150ccedcca36b054c325680c8ccc0d91adac4ff7d9bf4000b4bf8039ba5621"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-c-creating-new-sentients/hi.md",
+          "draft_sha256": "15a98b3d806136aa1ccf769cdfb0b5426cd7f38f4e869533eda73038479fe958"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-c-creating-new-sentients/id.md",
+          "draft_sha256": "7964a65252fc8e6f3317785915c2e65ae530907d80f35fd2ce8264f58ab77571"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-c-creating-new-sentients/ja.md",
+          "draft_sha256": "bec81a3cb62de9d347d5e88d3b923a02085379744ba8d15277588740a7dc9eaf"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-c-creating-new-sentients/ko.md",
+          "draft_sha256": "44e0d59e67988597c11fe40b9b06de240dfa9708ccd4170c3e0f4a7aaf14857a"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-c-creating-new-sentients/mr.md",
+          "draft_sha256": "be5d6a184bf523c2a971dcf6ec5dbc80a7fb62b6aa0f86d17c502dbcf1bb8297"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-c-creating-new-sentients/pt.md",
+          "draft_sha256": "fc80d4ff37ad82e94e300d0b03c642a2233a9f1bde7810895a401f59b11c5570"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-c-creating-new-sentients/ru.md",
+          "draft_sha256": "52439bb7ed22c317b826259bfdbe4c22651d60ae7c8286f6fde07f895ac489f0"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-c-creating-new-sentients/ta.md",
+          "draft_sha256": "ee5290650cd8f374ca7783649da148d1bd6a38d34805f7c9c6bec16d93250c48"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-c-creating-new-sentients/te.md",
+          "draft_sha256": "87da936b02b639fb89eb19ed28ea9dfc901143f1d906a51a1e98775e912d4412"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-c-creating-new-sentients/th.md",
+          "draft_sha256": "75c5628a77edde6d6be433e6863ce2334b53f7741b3b6e24873ee5fc93dba797"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-c-creating-new-sentients/tr.md",
+          "draft_sha256": "7e7835b81be53692c24cd0f6be3fbba2bb1b26c79122b1ab68abaf49895f1c6b"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-c-creating-new-sentients/ur.md",
+          "draft_sha256": "3e6d5d329cea4a856e77bb27be7ae330d7aa1a8676d58d49e380cc6a7d1944c1"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-c-creating-new-sentients/vi.md",
+          "draft_sha256": "a6cfe61769e08bdbccfade8341344e762a6406e5958331778c40e6289cd92d8d"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-c-creating-new-sentients/zh.md",
+          "draft_sha256": "4d14dbc56d3f377fb302540bdb71ac67f33cc97a7112e347e9f1b67335911952"
+        }
+      }
     },
     "article-viii-d-large-scale-creation": {
       "source_file": "core_04.010_rights_part_b.md",
@@ -12850,32 +12926,108 @@
       "source_anchor": "#article-xvi-influence-and-anti-corruption-safeguards",
       "source_file_sha256": "512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7",
       "source_section_sha256": "68d07597c03fbf25c2887191a58c23649108bc98898795a891aad59f654c670d",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-influence-and-anti-corruption-safeguards/ar.md",
+          "draft_sha256": "267aaf919dae3749a1e8cdad15c5eb4b404e84cd9f50c873746ed91359b2a479"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-influence-and-anti-corruption-safeguards/bn.md",
+          "draft_sha256": "0c3c4caa7bba7874631c438db6de7b787a75e132777c0b20e71c325f8434ca1b"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-influence-and-anti-corruption-safeguards/es.md",
+          "draft_sha256": "55dc90347dfe1a4353298fce7d5fa5abf983674f0a2a0761399b1aafa45a74d6"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-influence-and-anti-corruption-safeguards/fa.md",
+          "draft_sha256": "dc38e27c71710bb5660f8bde0a27ef9a954d5ed9baf027c1a5f956f925097ff9"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-influence-and-anti-corruption-safeguards/fr.md",
+          "draft_sha256": "55dff55dbca44f4af24bc43b72f925d4bedbbd5541192506b5f025b03fb4503e"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-influence-and-anti-corruption-safeguards/hi.md",
+          "draft_sha256": "a71651fb01e346528dff5899d64b97bbb9651369ddffff11c342c1c5dc191861"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-influence-and-anti-corruption-safeguards/id.md",
+          "draft_sha256": "6dd1d92580f6926a125b8d1ad59447543084f37f1365e4a88329f08eb3c57892"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-influence-and-anti-corruption-safeguards/ja.md",
+          "draft_sha256": "44a94462695f998371429221c98c23e88332967a78b2c581813133925a3e5eab"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-influence-and-anti-corruption-safeguards/ko.md",
+          "draft_sha256": "63453b39855749bc1c6acc35e768b39ba8758df572bd328e4c172902cac0cdd8"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-influence-and-anti-corruption-safeguards/mr.md",
+          "draft_sha256": "ec199cb242d5fb8cdb6f254a5d8079d0dfc4365c12e01ee0bced59dcd3137370"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-influence-and-anti-corruption-safeguards/pt.md",
+          "draft_sha256": "8048cbc0a559323efe91aa1923247d5cb00cb7a87d3d97a6196ed27a1304c6b7"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-influence-and-anti-corruption-safeguards/ru.md",
+          "draft_sha256": "1203bd5ea8d0916445893fe37b1698a2f455093af45edd46c13b09e3fc920fd2"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-influence-and-anti-corruption-safeguards/ta.md",
+          "draft_sha256": "7195205c3a38832fb56056404405771bf45ab9e425a6a4c628434dac260cd4a9"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-influence-and-anti-corruption-safeguards/te.md",
+          "draft_sha256": "8d354c0003df40c22d4d1e7deb560ebbe1e5794d6d85c44d65a54d99d25df9e0"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-influence-and-anti-corruption-safeguards/th.md",
+          "draft_sha256": "11e393a298e55ce717f4544b3599620fc4d633068e9fddda0fa2f46efd023522"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-influence-and-anti-corruption-safeguards/tr.md",
+          "draft_sha256": "00f49436f6f103e02c764fa39f302810d161222f01b40477b857c13e984c18eb"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-influence-and-anti-corruption-safeguards/ur.md",
+          "draft_sha256": "8e811f015bafab023fba09f27f5ad743eca53764657db52b544ada9268dbb2a3"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-influence-and-anti-corruption-safeguards/vi.md",
+          "draft_sha256": "614af57bc2c2f812ce2bbc3adaf3a33cc77a3ad32150dfab9ee5337f33974ea2"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xvi-influence-and-anti-corruption-safeguards/zh.md",
+          "draft_sha256": "0cd6a7b5b9d4e8136aad9e06f768ab438c390091a7a3a90195fd112480ebf890"
+        }
+      }
     },
     "article-xvi-a-influence-contact-and-lobbying-boundaries": {
       "source_file": "core_04.020_rights_part_c.md",
@@ -14904,32 +15056,108 @@
       "source_anchor": "#article-xxvi-c-conscription-emergency-force-normalization-and-force-accountability",
       "source_file_sha256": "9903fc88da961ae819b4f796b650031de4a5e93c86a34eca3aef6463a8ac7b65",
       "source_section_sha256": "9d7c0441bf154425b95521f4486a55dd538ff886dfe7c812dbedca89b1bc77d9",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvi-c-conscription-emergency-force-normalization-and-force-accountability/ar.md",
+          "draft_sha256": "e572d74f7fded97624aa45cbc5ca98914955cecd8c6d3938629e813581925ff1"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvi-c-conscription-emergency-force-normalization-and-force-accountability/bn.md",
+          "draft_sha256": "ae2a682232d51fb7bcf69f551c97a3d3842cb1535e7202b743d26fa6d37a3ebe"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvi-c-conscription-emergency-force-normalization-and-force-accountability/es.md",
+          "draft_sha256": "367717ac64a11451809dde25677ddf105d25c89a10114300124c42d477a88e73"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvi-c-conscription-emergency-force-normalization-and-force-accountability/fa.md",
+          "draft_sha256": "344d247ec9e5027ebb23655cf98d304750747cf90df63b8dbb29df7032144f1c"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvi-c-conscription-emergency-force-normalization-and-force-accountability/fr.md",
+          "draft_sha256": "04bc74ab43fcbce13b1559a13b3c7f7c738e46dfb61ca9f9093c32c8a792e0f9"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvi-c-conscription-emergency-force-normalization-and-force-accountability/hi.md",
+          "draft_sha256": "12ca82a757a3828c0a2020f2b8c9ddbd30a37fe5e107b33bc8e96836d2cae90f"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvi-c-conscription-emergency-force-normalization-and-force-accountability/id.md",
+          "draft_sha256": "5d7fb47c103584cb49c2a43700c40cdaf270b537880a663963914a59bc3c81ab"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvi-c-conscription-emergency-force-normalization-and-force-accountability/ja.md",
+          "draft_sha256": "3e5b4b27b900eb97416375f79c7391d8d6dfd4720ffbd8a899bca706486670ac"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvi-c-conscription-emergency-force-normalization-and-force-accountability/ko.md",
+          "draft_sha256": "ab68b6c1944c8c6e3a4321ad3756cc97ccb6ed9a60257a355685dd91b7285dae"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvi-c-conscription-emergency-force-normalization-and-force-accountability/mr.md",
+          "draft_sha256": "fecd0815cccd0731b6c56262678035fa9839ea3f1d6c83058dcb832a1d8b331b"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvi-c-conscription-emergency-force-normalization-and-force-accountability/pt.md",
+          "draft_sha256": "07e3a4f74b40b4d0cb56a1280ccee354a367cf6bf8b22fd0b499e5fad9acf2c4"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvi-c-conscription-emergency-force-normalization-and-force-accountability/ru.md",
+          "draft_sha256": "d415e4da6fb442a600cf860760f7b792a420cd9794ebe4300f849e74cc68d5b2"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvi-c-conscription-emergency-force-normalization-and-force-accountability/ta.md",
+          "draft_sha256": "1520c49d2e082c0101415bdab95fb7886694969bb70554c03416b1a602f77f54"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvi-c-conscription-emergency-force-normalization-and-force-accountability/te.md",
+          "draft_sha256": "9d4cabdb48e63bbeb5fcd6b2466afaca3d63f0a2724f792b7187e8555163756c"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvi-c-conscription-emergency-force-normalization-and-force-accountability/th.md",
+          "draft_sha256": "caab9e7dbf1fe2f15a4fff89848c0d8789cccc669250a98e6f67a8a3a600e284"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvi-c-conscription-emergency-force-normalization-and-force-accountability/tr.md",
+          "draft_sha256": "86293570f1da1f23f520d7beec74d8a2e777272f5bfcbc4451b8d4efd909f849"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvi-c-conscription-emergency-force-normalization-and-force-accountability/ur.md",
+          "draft_sha256": "59f1f3307c831b217547567a46f1a5fc487d4d981fc7bf3389c9bf4c24bfe269"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvi-c-conscription-emergency-force-normalization-and-force-accountability/vi.md",
+          "draft_sha256": "8103f02e695686a84a24e52e2278e1bf08543267175ecfeda2d33a0dd4de7159"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxvi-c-conscription-emergency-force-normalization-and-force-accountability/zh.md",
+          "draft_sha256": "d0b4adc5d927c1b7bd19e6fd495210d320dccb528ccee30dc21db55b215c5cdf"
+        }
+      }
     },
     "article-xxvi-d-act-records-for-exceptional-powers": {
       "source_file": "core_04.040_rights_part_e.md",
@@ -16149,32 +16377,108 @@
       "source_anchor": "#article-xxix-e-suspension",
       "source_file_sha256": "8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5",
       "source_section_sha256": "9fa2427fa18869c5548d150b32221ac071a45e9aa50c1912acffeaba2773f4e6",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-e-suspension/ar.md",
+          "draft_sha256": "e651a2147e536795ba6ac2b7360fde1038229848298ea6ae81cfdec73288c9d6"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-e-suspension/bn.md",
+          "draft_sha256": "43cda7ef6d85666d01e83c5a19e43630ea9a3f148d160417cbe948b91f529ae2"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-e-suspension/es.md",
+          "draft_sha256": "690f79f59388367bd35f4117f6d491954465c1f57328f05c25c8dbfca332186d"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-e-suspension/fa.md",
+          "draft_sha256": "002f0a7ab9ec5f10e0d7054eade275224f8300514a8fbe2b50082cd7b3261873"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-e-suspension/fr.md",
+          "draft_sha256": "42f3b3679ea7ff3cc462c3144b881e111cd586cd4b230019c3214712f153bd49"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-e-suspension/hi.md",
+          "draft_sha256": "f0b6255725947d5ed9aff2a7e35067e9836b85303adee6749ccdf7ded2eda30d"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-e-suspension/id.md",
+          "draft_sha256": "c177778cfee7423926431cd8a97e94852d084bdba88d90efa0a5c7d4a84a8573"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-e-suspension/ja.md",
+          "draft_sha256": "61d881f6f7d49e66ceb747137304eab36f1a044f57eb6ddbcb5033bb000c6ea5"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-e-suspension/ko.md",
+          "draft_sha256": "f5651ed5da976300e8841e62089f9e881b64e37909e2a8f326c86ae9d921402f"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-e-suspension/mr.md",
+          "draft_sha256": "f03395cdcab458726ec182877b9efad47b3451b2e63a41140228744128433d53"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-e-suspension/pt.md",
+          "draft_sha256": "aa9f1de016a8132769760a5170a6700cf5fb539cbf03777f37b0042c52f38351"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-e-suspension/ru.md",
+          "draft_sha256": "6821a98e427a865ac775c75788c1ba6e00a347e18ed17c48e1553e43473a4f1e"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-e-suspension/ta.md",
+          "draft_sha256": "c845e0903d4600ca96681fcc4f3a26153360cf9d91603152da5fcc98215030e2"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-e-suspension/te.md",
+          "draft_sha256": "8d8277202eb55d483ea68d625467d551eb2b655904083ccdabff1382c6557e59"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-e-suspension/th.md",
+          "draft_sha256": "10427b158e7150e44ffa0a6045a232a9fcf28f70bcb7384d5c5ffc962cd9faed"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-e-suspension/tr.md",
+          "draft_sha256": "f62b39fafed8501123b66da3ff4a4392dc1cad8615bda3d4097bdb2f7396fdd2"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-e-suspension/ur.md",
+          "draft_sha256": "20da10b56ac08f526a8ffa58caea201dcbd49e265afc6be502120380e1fbbcf8"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-e-suspension/vi.md",
+          "draft_sha256": "ab75152b01817191897ddc59edcfaf1be4e1a73efb1e02b6d30e88494299e2b9"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-e-suspension/zh.md",
+          "draft_sha256": "674c4e7009439af710b2da42f6ae33413168f52f2eb346c1ac555c4b7ff2c27a"
+        }
+      }
     },
     "article-xxx-timely-retrospective-review-and-restorative-alignment": {
       "source_file": "core_04.050_rights_part_f.md",

@@ -153,19 +153,21 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XXVII-A: Security, Intelligence, and Covert-Power Limits](core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) | 19/19 | drafted_unreviewed |
 | [Article XXVIII-E: Contribution, Competency Bars, and Gated-Pathway Eligibility](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) | 19/19 | drafted_unreviewed |
 | [Article VIII-D: Large-Scale Creation](core_04.010_rights_part_b.md#article-viii-d-large-scale-creation) | 19/19 | drafted_unreviewed |
+| [Article XXVI-C: Conscription, Emergency-Force Normalization, and Force Accountability](core_04.040_rights_part_e.md#article-xxvi-c-conscription-emergency-force-normalization-and-force-accountability) | 19/19 | drafted_unreviewed |
+| [Article XVI: Influence and Anti-Corruption Safeguards](core_04.020_rights_part_c.md#article-xvi-influence-and-anti-corruption-safeguards) | 19/19 | drafted_unreviewed |
+| [Article VIII-C: Creating New Sentients](core_04.010_rights_part_b.md#article-viii-c-creating-new-sentients) | 19/19 | drafted_unreviewed |
+| [Article XXIX-E: Suspension](core_04.050_rights_part_f.md#article-xxix-e-suspension) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
 | Source section | Coverage | Status |
 | --- | ---: | --- |
 | [Article VII-C: Health Crisis and Involuntary-Intervention Floor](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) | 0/19 | needs_comparison |
-| [Article VIII-C: Creating New Sentients](core_04.010_rights_part_b.md#article-viii-c-creating-new-sentients) | 0/19 | needs_comparison |
 | [Article XI-B: Ordinary Expression](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) | 0/19 | needs_comparison |
 | [Article XI-C: Hard Content](core_04.020_rights_part_c.md#article-xi-c-hard-content) | 0/19 | needs_comparison |
 | [Article XI-D: Right of Silence](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) | 0/19 | needs_comparison |
 | [Article XIII-A: Locks and Holds on Institutional Authority](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) | 0/19 | needs_comparison |
 | [Article XV-D: Oath of Office and Stewardship](core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) | 0/19 | needs_comparison |
-| [Article XVI: Influence and Anti-Corruption Safeguards](core_04.020_rights_part_c.md#article-xvi-influence-and-anti-corruption-safeguards) | 0/19 | needs_comparison |
 | [Article XVI-B: Conflicts of Interest, Gifts, and Benefits](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) | 0/19 | needs_comparison |
 | [Article XVI-D: Authentic Voices and System-Mediated Influence](core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) | 0/19 | needs_comparison |
 | [Article XVII: Right to Reliable and Trustworthy Systems](core_04.030_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems) | 0/19 | needs_comparison |
@@ -181,7 +183,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XXVI: Use of Force, Military Power, and Autonomous Coercive Systems](core_04.040_rights_part_e.md#article-xxvi-use-of-force-military-power-and-autonomous-coercive-systems) | 0/19 | needs_comparison |
 | [Article XXVI-A: Use of Force, Armed Conflict, and Military-Power Limits](core_04.040_rights_part_e.md#article-xxvi-a-use-of-force-armed-conflict-and-military-power-limits) | 0/19 | needs_comparison |
 | [Article XXVI-B: Autonomous Lethal Systems and Autonomous Coercion Tools](core_04.040_rights_part_e.md#article-xxvi-b-autonomous-lethal-systems-and-autonomous-coercion-tools) | 0/19 | needs_comparison |
-| [Article XXVI-C: Conscription, Emergency-Force Normalization, and Force Accountability](core_04.040_rights_part_e.md#article-xxvi-c-conscription-emergency-force-normalization-and-force-accountability) | 0/19 | needs_comparison |
 | [Article XXVI-D: Act Records for Exceptional Powers](core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) | 0/19 | needs_comparison |
 | [Article XXVII: Security, Intelligence, Covert Power, and Counter-Espionage](core_04.040_rights_part_e.md#article-xxvii-security-intelligence-covert-power-and-counter-espionage) | 0/19 | needs_comparison |
 | [Article XXVII-B: Counter-Espionage Scope and Pre-Crisis Protocols](core_04.040_rights_part_e.md#article-xxvii-b-counter-espionage-scope-and-pre-crisis-protocols) | 0/19 | needs_comparison |
@@ -189,7 +190,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XXVII-D: Counter-Espionage Suspects, Operations, and Investigation Review](core_04.040_rights_part_e.md#article-xxvii-d-counter-espionage-suspects-operations-and-investigation-review) | 0/19 | needs_comparison |
 | [Article XXVII-E: Safeguards on Covert Measures](core_04.040_rights_part_e.md#article-xxvii-e-safeguards-on-covert-measures) | 0/19 | needs_comparison |
 | [Article XXVIII: Standing and Participation Status](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) | 0/19 | needs_comparison |
-| [Article XXIX-E: Suspension](core_04.050_rights_part_f.md#article-xxix-e-suspension) | 0/19 | needs_comparison |
 
 Changed source sections are marked `refresh_needed`; their previous drafts are retained as historical material and do not count as current-revision coverage.
 

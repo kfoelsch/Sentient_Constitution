@@ -1745,11 +1745,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2113–2216:** Archived 2026-12-23 in [archive/DOC_ARCHITECTURE_MOVES_2113-2216_ARCHIVED_2026-12-23.md](archive/DOC_ARCHITECTURE_MOVES_2113-2216_ARCHIVED_2026-12-23.md) (base commit `52cf7348d`). Entries retain their original wording.
 
-**Historical moves 2217–2316:** Archived 2026-12-24 in [archive/DOC_ARCHITECTURE_MOVES_2217-2316_ARCHIVED_2026-12-24.md](archive/DOC_ARCHITECTURE_MOVES_2217-2316_ARCHIVED_2026-12-24.md) (base commit `65780e132`). Entries retain their original wording.
+**Historical moves 2217–2318:** Archived 2026-12-24 in [archive/DOC_ARCHITECTURE_MOVES_2217-2318_ARCHIVED_2026-12-24.md](archive/DOC_ARCHITECTURE_MOVES_2217-2318_ARCHIVED_2026-12-24.md) (base commit `494de5896`). Entries retain their original wording.
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
-
-**Two thousand three hundred and eighteenth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article XXXIII-E: Adoption Transition Authority Limits and Reauthorization](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_060_rights_part_g/article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization/ar.md), [Article XXXIII-F: Failure Off-Ramps, Re-Baselining, and Traceability](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_060_rights_part_g/article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
 
 **Two thousand three hundred and nineteenth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article XIII-B: Institutional Formation and Business Creation](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_020_rights_part_c/article-xiii-b-institutional-formation-and-business-creation/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
 
@@ -1877,5 +1875,7 @@ No duty changed.
 - **Matching text:** CS-8.305 and Subcore 8-B follow the new numbers.
 
 No duty changed.
+
+**Two thousand three hundred and sixty-eighth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article XXVI-C: Conscription, Emergency-Force Normalization, and Force Accountability](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_040_rights_part_e/article-xxvi-c-conscription-emergency-force-normalization-and-force-accountability/ar.md), [Article XVI: Influence and Anti-Corruption Safeguards](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_020_rights_part_c/article-xvi-influence-and-anti-corruption-safeguards/ar.md), [Article VIII-C: Creating New Sentients](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_010_rights_part_b/article-viii-c-creating-new-sentients/ar.md), [Article XXIX-E: Suspension](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_050_rights_part_f/article-xxix-e-suspension/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
 
 **Next file:** [README.md](README.md)
