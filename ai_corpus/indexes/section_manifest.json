@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-25T15:32:26+00:00",
+  "generated_at": "2026-12-25T15:38:36+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1916,10 +1916,10 @@
         {"header":"4.2 Early Warning","level":4,"line_start":181,"line_end":202,"anchor":"#42-early-warning"},
         {"header":"4.3 Health Data Kept Apart","level":4,"line_start":203,"line_end":212,"anchor":"#43-health-data-kept-apart"},
         {"header":"5. Emergency Thresholds","level":3,"line_start":213,"line_end":274,"anchor":"#5-emergency-thresholds"},
-        {"header":"5.1 The Thresholds","level":4,"line_start":230,"line_end":239,"anchor":"#51-the-thresholds"},
-        {"header":"5.2 Starting Early","level":4,"line_start":240,"line_end":254,"anchor":"#52-starting-early"},
-        {"header":"5.3 The Preventive Measures Schedule","level":4,"line_start":255,"line_end":264,"anchor":"#53-the-preventive-measures-schedule"},
-        {"header":"5.4 Certifying a Crossing","level":4,"line_start":265,"line_end":274,"anchor":"#54-certifying-a-crossing"},
+        {"header":"5.1 The Preventive Measures Schedule","level":4,"line_start":230,"line_end":239,"anchor":"#51-the-preventive-measures-schedule"},
+        {"header":"5.2 The Thresholds","level":4,"line_start":240,"line_end":249,"anchor":"#52-the-thresholds"},
+        {"header":"5.3 Certifying a Crossing","level":4,"line_start":250,"line_end":259,"anchor":"#53-certifying-a-crossing"},
+        {"header":"5.4 Starting Early","level":4,"line_start":260,"line_end":274,"anchor":"#54-starting-early"},
         {"header":"6. Vaccines and Countermeasures","level":3,"line_start":275,"line_end":321,"anchor":"#6-vaccines-and-countermeasures"},
         {"header":"6.1 Buying and Stockpiles","level":4,"line_start":292,"line_end":301,"anchor":"#61-buying-and-stockpiles"},
         {"header":"6.2 Allocation and Distribution","level":4,"line_start":302,"line_end":311,"anchor":"#62-allocation-and-distribution"},

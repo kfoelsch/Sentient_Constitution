@@ -44,7 +44,7 @@ Subcore 7-Y is the constitutional owner of **population health monitoring and ea
 
 - **Its watch and advice:**
   - watches population health and warns early (§4 *Watching Population Health*);
-  - sets and certifies the thresholds that start and end a public health emergency (§5 *Emergency Thresholds*); and
+  - publishes the preventive measures schedule, and sets and certifies the thresholds that start and end a public health emergency (§5 *Emergency Thresholds*); and
   - publishes health guidance and advises in emergencies (§9 *Guidance and Emergency Advice*);
 - **Its services:**
   - buys, stores, and distributes vaccines and other medical countermeasures (§6 *Vaccines and Countermeasures*);
@@ -224,10 +224,20 @@ The office handles health data about sentients on these terms:
 
 *In plain terms: the office decides ahead of time, in public, what counts as a health emergency and what happens when one starts. When the numbers cross the line, the emergency starts, and when they fall far enough, it ends. No one gets to look away, and no one gets to drag it out.*
 
-The office sets the thresholds that start and end a public health emergency, and certifies when one is crossed, under the four subsections below.
+A threshold is a published level of danger that starts or ends a public health emergency. The office publishes what happens at each threshold, sets the thresholds, and certifies when one is crossed, under the four subsections below.
 
-<a id="51-the-thresholds"></a>
-#### 5.1 The Thresholds
+<a id="51-the-preventive-measures-schedule"></a>
+#### 5.1 The Preventive Measures Schedule
+
+The office publishes in advance what happens when a threshold is crossed:
+
+- **Measures tied to thresholds:** for each class of threat it publishes which of the preventive measures listed in [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies) apply at each threshold, choosing the least restrictive that its evidence shows will work;
+- **Who is a case or a contact:** it publishes the criteria by which the health services decide who is a case, a suspected case, or an exposed contact, and the incubation period that bounds quarantine. For a threat that does not spread, it publishes who counts as exposed and what level is safe;
+- **Support set in advance:** it publishes the support that comes with each measure, so that no sentient must choose between staying isolated and eating, earning, or caring for a dependent; and
+- **Ended only on evidence:** a measure ends early only when the office certifies, on data the Public Audit Office verifies, that it no longer helps. Anyone may submit such data, and the office answers each submission in public.
+
+<a id="52-the-thresholds"></a>
+#### 5.2 The Thresholds
 
 Each threshold is set before it is needed, on evidence anyone can check:
 
@@ -236,8 +246,18 @@ Each threshold is set before it is needed, on evidence anyone can check:
 - **What they measure for other threats:** the thresholds combine at least the measured or forecast level of the exposure, how many sentients it reaches, and how severe the harm is or is likely to be; and
 - **Exit thresholds:** each threshold has a matching, lower exit threshold, so that an emergency ends when the threat has truly receded rather than at the first dip.
 
-<a id="52-starting-early"></a>
-#### 5.2 Starting Early
+<a id="53-certifying-a-crossing"></a>
+#### 5.3 Certifying a Crossing
+
+The office certifies the start and the end of an emergency from its data, and others check it:
+
+- **Certified at once:** when its data show a threshold crossed for an area, the office certifies it at once, publishes the data and the method, and tells the assembly and the executive of the tier matching the spread or the affected area;
+- **Certified end:** it certifies at once, in the same way, when the exit threshold is met;
+- **Fixed while in force:** no threshold may change while an emergency it governs is in force, except to correct a published error that the Public Audit Office verifies; and
+- **Open to challenge:** the Public Audit Office verifies the data behind each certification, and anyone affected may challenge a certification in a forum.
+
+<a id="54-starting-early"></a>
+#### 5.4 Starting Early
 
 Waiting for certainty costs lives, so these threats cross a threshold early:
 
@@ -250,26 +270,6 @@ Waiting for certainty costs lives, so these threats cross a threshold early:
   - **Contaminated food, water, air, or medicine:** it crosses at the first cluster of illness traced to a shared source, or when a test finds a dangerous level, even if no one is sick yet; and
   - **Heat, smoke, radiation, and other exposures:** it crosses when a reading or a forecast reaches the level that evidence links to serious harm, so that help arrives before the peak; and
 - **Harm that builds slowly:** chronic disease, overdoses, and similar harm are answered by early warning (§4.2 *Early Warning*) and prevention (§8 *Preventive Care and Mental Health*), not by an emergency. A sudden jump, such as overdoses from a poisoned drug supply, crosses a threshold like any other cluster.
-
-<a id="53-the-preventive-measures-schedule"></a>
-#### 5.3 The Preventive Measures Schedule
-
-The office publishes in advance what happens when a threshold is crossed:
-
-- **Measures tied to thresholds:** for each class of threat it publishes which of the preventive measures listed in Chapter Eighteen §8 (*Emergencies*) apply at each threshold, choosing the least restrictive that its evidence shows will work;
-- **Who is a case or a contact:** it publishes the criteria by which the health services decide who is a case, a suspected case, or an exposed contact, and the incubation period that bounds quarantine. For a threat that does not spread, it publishes who counts as exposed and what level is safe;
-- **Support set in advance:** it publishes the support that comes with each measure, so that no sentient must choose between staying isolated and eating, earning, or caring for a dependent; and
-- **Ended only on evidence:** a measure ends early only when the office certifies, on data the Public Audit Office verifies, that it no longer helps. Anyone may submit such data, and the office answers each submission in public.
-
-<a id="54-certifying-a-crossing"></a>
-#### 5.4 Certifying a Crossing
-
-The office certifies the start and the end of an emergency from its data, and others check it:
-
-- **Certified at once:** when its data show a threshold crossed for an area, the office certifies it at once, publishes the data and the method, and tells the assembly and the executive of the tier matching the spread or the affected area;
-- **Certified end:** it certifies at once, in the same way, when the exit threshold is met;
-- **Fixed while in force:** no threshold may change while an emergency it governs is in force, except to correct a published error that the Public Audit Office verifies; and
-- **Open to challenge:** the Public Audit Office verifies the data behind each certification, and anyone affected may challenge a certification in a forum.
 
 <a id="6-vaccines-and-countermeasures"></a>
 ### 6. Vaccines and Countermeasures
