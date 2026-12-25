@@ -6822,32 +6822,108 @@
       "source_anchor": "#article-iii-e-rest-and-recuperation",
       "source_file_sha256": "65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc",
       "source_section_sha256": "6e6ad0cbb307b98d016a9a060b0450ce8c833082d9070838fcc9a05412a34398",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-e-rest-and-recuperation/ar.md",
+          "draft_sha256": "07e7ee5d7edc98664af4a8f6e1a03d5c05d97b282f4a0f2a7cdd72ae35cc0e61"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-e-rest-and-recuperation/bn.md",
+          "draft_sha256": "d625b6915e1b6252b807579274c212d36c7f794a45b1b3869dbf27093d30be26"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-e-rest-and-recuperation/es.md",
+          "draft_sha256": "4b3c920fcafef663c90c54cab1cad438393f0f64f3d6f4b09adb937f868db97a"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-e-rest-and-recuperation/fa.md",
+          "draft_sha256": "47c00efb4a77cb7dfb5cd1ee183fc17920e38e2ba6f45a20819383f8e01380bb"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-e-rest-and-recuperation/fr.md",
+          "draft_sha256": "e46984e4d37936b86a9222c7b910de708b4df9ba1a20936df2a0969c72169608"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-e-rest-and-recuperation/hi.md",
+          "draft_sha256": "556288eb55c58c3a49a8612dd6d24938e8476695b7e02132fe4f902b5e87017c"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-e-rest-and-recuperation/id.md",
+          "draft_sha256": "123b121b8868c9a8c813dca15386edbe59556b67e289e503d16cec52231c5e1c"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-e-rest-and-recuperation/ja.md",
+          "draft_sha256": "85672cf5e55da7ef379b48e95a2c2d491e9b210acfd3d057fff0df133e3810ea"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-e-rest-and-recuperation/ko.md",
+          "draft_sha256": "f338e64111441f6cab273a500cba9da84bdebbd7c14807a2a96a90e855582e9e"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-e-rest-and-recuperation/mr.md",
+          "draft_sha256": "d3ae1fc1896fcfb6be4b380878f3c3ee389cef0a0b103afbd09380921191305c"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-e-rest-and-recuperation/pt.md",
+          "draft_sha256": "a993c0c168da4f97059b2413ad1a489269c242c425146ba49e598cfbb09ed2f6"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-e-rest-and-recuperation/ru.md",
+          "draft_sha256": "4e556300270a98c0de8b1163961e5871426c8eb94b250b56b89d001a6a714def"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-e-rest-and-recuperation/ta.md",
+          "draft_sha256": "435298a8bcf22782def1276195e187b0ef224452bee3d9311a906eec87df952e"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-e-rest-and-recuperation/te.md",
+          "draft_sha256": "2abdc162885e46ff1944a5779df722153e4fee4303eba95695a6d0f73ab1bb26"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-e-rest-and-recuperation/th.md",
+          "draft_sha256": "2aa76768dba211922e51844c52922bde0493ccc178cf20c63524d50b452fd17c"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-e-rest-and-recuperation/tr.md",
+          "draft_sha256": "bba66d9d92979f0aa8e8dccc0a94f350c12bd877c13507094113e6aae8606c0c"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-e-rest-and-recuperation/ur.md",
+          "draft_sha256": "aec3eb1de7825411066a16176445554c1926b1cacaee5a2718e6a428559e7664"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-e-rest-and-recuperation/vi.md",
+          "draft_sha256": "3eb6cba23c197f77713086ce8fd08e6bc761b96ab25845e0ceccf8d2f447e1dd"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-e-rest-and-recuperation/zh.md",
+          "draft_sha256": "fa63f57637a630ff1f60e646ad29b589934b92ebb917e12706d0e3b9c8afc6d3"
+        }
+      }
     },
     "article-iii-f-safe-products-and-health-information": {
       "source_file": "core_04.000_rights_part_a.md",

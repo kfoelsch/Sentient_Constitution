@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2217–2289
+# Archived doc_architecture move history: moves 2217–2290
 
 Archived on 2026-12-24 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -155,3 +155,11 @@ Records of past work and evaluation results were left as written. No duty change
 **Two thousand two hundred and eighty-eighth move (Open each system class test with its topic paragraph in Subcore 8-A, custodian, asked in session, 2026-12-24, order only).** In [Subcore 8-A §5 The System Class Tests](../subcore_08.010_system_classification.md#5-the-system-class-tests), the paragraph that describes what systems of a class are typically like stood at the end of each of §5.1 through §5.5. It now opens the section, after the plain-terms line and before the threshold. No wording changed.
 
 **Two thousand two hundred and eighty-ninth move (Close each system class test with its "Not Class" text in Subcore 8-A, custodian, asked in session, 2026-12-24, order only).** In [Subcore 8-A §5 The System Class Tests](../subcore_08.010_system_classification.md#5-the-system-class-tests), the text that says when a system is not in the class, and which system class to check instead, stood inside the threshold list of each of §5.1 through §5.5. It now closes each section. In §5.1, "nothing else listed below applies" became "listed above" to match, and in §5.2 the "Exceptions" label, which held nothing else, was dropped. No test changed.
+
+**Two thousand two hundred and ninetieth move (Separate Class A from Class B existential risk by the system's role in the danger, custodian, chosen on a decision card, 2026-12-24, meaning change).** The custodian said Class B should include existential risk and asked how it differs from Class A. Until now any credible existential risk made a system Class A (move 2264). The custodian chose role over likelihood, because likelihood would conflict with **Article I-D**, and over keeping it all in Class A.
+
+- **Class A:** [Subcore 8-A §5.1](../subcore_08.010_system_classification.md#51-class-a-survival-critical-foundational-and-irreplaceable-systems) now takes a system that could bring about the outcome without another independent failure, or where no independent safeguard has been shown able to stop it in time.
+- **Class B:** [Subcore 8-A §5.2](../subcore_08.010_system_classification.md#52-class-b-critical-high-dependency-systemically-significant-systems) gains an existential-risk route for a system that only contributes. The Operating Party must show it, systems with a common cause of failure are assessed together, and doubt means Class A.
+- **Matching rules:** the comparison table, the closing tests, and the reclassification edges in Subcore 8-A follow. Subcore 2-A §3 publishes such a shared causal pathway beside the yearly LEQU at risk, so the risk line does not lift the system back to Class A, and Subcore 10-D points to that rule. CS-8.305 §1.2 now sends existential risk to the two routes.
+
+Some systems in Class A under the old rule can now be Class B. The highest scrutiny of **Article I-D** still applies to both, and the rule for irreversible loss of an ecosystem's recovery capacity did not change.

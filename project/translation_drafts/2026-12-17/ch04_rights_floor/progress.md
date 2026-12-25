@@ -91,6 +91,7 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XIII-C: Recertification for New Material Authority](core_04.020_rights_part_c.md#article-xiii-c-recertification-for-new-material-authority) | 19/19 | drafted_unreviewed |
 | [Article V: Resource Allocation, Dependencies, and Ecosystem Funding](core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding) | 19/19 | drafted_unreviewed |
 | [Article XIII-D: Practice Licenses and Practice Clearances](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) | 19/19 | drafted_unreviewed |
+| [Article III-E: Rest and Recuperation](core_04.000_rights_part_a.md#article-iii-e-rest-and-recuperation) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
@@ -102,7 +103,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article III-B: Bodily-Maintenance and Healthcare Access](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) | 0/19 | needs_comparison |
 | [Article III-C: Labor and Economic Floor](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) | 0/19 | needs_comparison |
 | [Article III-D: Safe Working Conditions](core_04.000_rights_part_a.md#article-iii-d-safe-working-conditions) | 0/19 | needs_comparison |
-| [Article III-E: Rest and Recuperation](core_04.000_rights_part_a.md#article-iii-e-rest-and-recuperation) | 0/19 | needs_comparison |
 | [Article IV-A: Equal Educational Access](core_04.000_rights_part_a.md#article-iv-a-equal-educational-access) | 0/19 | needs_comparison |
 | [Article IV-B: Capability-Building Education Right](core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) | 0/19 | needs_comparison |
 | [Article V-B: Cross-System Fairness and Sustainability](core_04.000_rights_part_a.md#article-v-b-cross-system-fairness-and-sustainability) | 0/19 | needs_comparison |
