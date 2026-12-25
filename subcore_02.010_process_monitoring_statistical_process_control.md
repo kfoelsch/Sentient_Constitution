@@ -239,6 +239,8 @@ Each reading leads to one of these responses:
 - **Special-cause signal:** the Operating Party investigates, finds the cause, fixes it, and publishes the cause and fix under [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) within one funding cycle, or sooner where the institution's own section or the harm requires.
 - **In control but out of tolerance:** the process is steady, but it causes too much harm or too many failures. Nothing went wrong in any one period: the way the process is staffed, funded, designed, or run produces the result. The fix goes to the Operating Party's leadership, or to the governing authority that funds it, not to the staff who carry out the work.
 
+**Automatic flow:** a System or Institution of Class A, B, or C also sends its monitoring results to the Public Audit Office as they arise, under [Subcore 7-G §4.2 Automatic Audit Information](subcore_07.070_public_audit_office.md#42-automatic-audit-information).
+
 **When it becomes a forum matter:** monitoring results go to the Integrity Forum that holds the Operating Party's certification under [Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) with each certification and audit. That forum steps in where any of these holds:
 
 - **Out of tolerance:** the process is in control but out of tolerance at the stated confidence;

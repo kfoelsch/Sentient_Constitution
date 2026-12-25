@@ -41,7 +41,7 @@ Subcore 7-G is the constitutional owner of **verified figures** and of the **aud
 **Scope:** The office:
 
 - **Checking:**
-  - verifies the figures listed in §4 (*What It Verifies*), and audits the disclosures of members and panelists, and of other role holders where it is auditor of last resort;
+  - verifies the figures listed in §4 (*What It Verifies*), receives audit information automatically, and audits the disclosures of members and panelists, and of other role holders where it is auditor of last resort;
   - audits as auditor of last resort (§5 *Audit of Last Resort*);
   - deals with figures it cannot verify (§6 *Figures It Cannot Verify*);
 - **Reporting:**
@@ -63,6 +63,7 @@ Subcore 7-G is the constitutional owner of **verified figures** and of the **aud
 - a figure that cannot be verified is read in the way that better protects those whose matters depend on it;
 - a required audit happens even where every other qualified auditor is conflicted or captured;
 - the disclosures of members and panelists are audited at random and on a stated basis, and an Integrity Forum decides what follows;
+- no one who works for the office may hold or trade a financial interest in what it audits;
 - the office is itself audited by an auditor it does not choose; and
 - the office cannot order, sanction, or decide anything, and it is paid by none of the bodies whose figures it checks.
 
@@ -122,6 +123,15 @@ The escalation chain, capacity emergencies, emergency reserves, and missed-windo
 The Public Audit Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
 - **Competency gate:** the gate covers audit, accounting, statistical method, and the operation of forums and public bodies.
+- **No trading in what it audits:** the office sees results before the public does, so all of [Chapter Seven §6.6 Market-Moving Information, Gifts, and Conflicts](core_07.000_independent_bodies.md#66-market-moving-information-gifts-and-conflicts) applies to it. That section bars holdings only for decision-makers and senior staff. Here the bar is wider:
+  - **The bar:**
+    - **Who:** every decision-maker, staff member, and contractor of the office, whatever their role.
+    - **What:** they may not hold or trade shares, debt, or any other financial interest in a System or Institution whose audit information reaches the office, in its operator or owner, or in anything whose value is tied to theirs. That includes bets for or against them.
+    - **Through others:** they may not do so through family, friends, a company, or anyone else acting for them, or tip anyone off.
+    - **When:** they give up such holdings before they first have access. The bar lasts while they work for the office and through the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
+  - **Around the bar:**
+    - **Broad funds:** broad funds cleared in advance, as that section describes, stay allowed.
+    - **Disclosed and audited:** they disclose their holdings and trades to the auditor that §10 (*Records, Audit, and Challenge*) names, before access and as they change. A suspected violation goes to an **Integrity** forum.
 
 <a id="4-what-it-verifies"></a>
 ### 4. What It Verifies
@@ -136,7 +146,14 @@ The Public Audit Office is an Independent Body and meets [Chapter Seven §3 What
 
 <br>
 
-*In plain terms: the office checks every number that switches a rule on or off, before it counts.*
+*In plain terms: the office checks every number that switches a rule on or off, before it counts, and audit results reach it automatically.*
+
+This section lists the figures the office verifies, says how audit information reaches it, and says how it verifies.
+
+<a id="41-figures-it-verifies"></a>
+#### 4.1 Figures It Verifies
+
+*In plain terms: these are the numbers the office checks.*
 
 The office verifies these figures:
 
@@ -158,9 +175,32 @@ The office verifies these figures:
 
 Implementation text may add figures to the list. It may not remove one.
 
-**How it verifies:**
+<a id="42-automatic-audit-information"></a>
+#### 4.2 Automatic Audit Information
 
-- **Before it counts:** a figure on the list above takes effect only once the office has verified it. Until then it is read as [§6 Figures It Cannot Verify](#6-figures-it-cannot-verify) provides.
+*In plain terms: audit results go to the office by themselves, straight from the source, so no one can hold back or polish bad news.*
+
+The operator of each System of Class A, B, or C, and each Institution of Class A, B, or C, keeps an automatic feed to the office under [Chapter Seven §6.2.1 Feeds, Requests, and Response Times](core_07.000_independent_bodies.md#621-feeds-requests-and-response-times):
+
+- **What flows:**
+  - **From monitoring:** the results, signals, and gaps of passive auditing, internal and external, as they arise.
+  - **From audits:** the findings of internal audits, independent audits, and certification, and the fixes made, as soon as each is complete.
+  - **Straight from the source:** the operator or Institution cannot edit, delay, or filter the feed. Automated Constitutional Auditing and independent auditors send their results to the office directly.
+- **What the office does with it:** it compares the results with the figures it verifies. Where a duty appears unmet, a signal unanswered, or a feed broken, it refers the matter to the Integrity Forum that holds the certification. Only that forum decides.
+- **Limits:**
+  - **Data about sentients:** the feed carries results about the System or Institution, not data that identifies the sentients who use it.
+  - **Security weaknesses:** open weaknesses travel and are stored as Type S data, with access only for those who need it.
+  - **Not the only check:** the feed does not replace the other auditors, and the office does not control them.
+- **Its own feed:** the office's own audit information goes to the independent auditor of §10 (*Records, Audit, and Challenge*), never to itself.
+
+<a id="43-how-it-verifies"></a>
+#### 4.3 How It Verifies
+
+*In plain terms: the office checks a number before it counts, and says how sure it is.*
+
+The office verifies as follows:
+
+- **Before it counts:** a figure listed in §4.1 (*Figures It Verifies*) takes effect only once the office has verified it. Until then it is read as [§6 Figures It Cannot Verify](#6-figures-it-cannot-verify) provides.
 - **Access:** it may obtain the documents and data its verification needs under [Chapter Seven §6.2 Access to Information](core_07.000_independent_bodies.md#62-access-to-information).
 - **In time:** it checks a figure that triggers a consequence within the Tier A outer bound of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), and other figures on a published calendar.
 - **How sure:** each verified figure states its method and how sure the office is, on the [Subcore 7-D §5 confidence ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder).
@@ -334,7 +374,8 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 
 **Security incidents:** the office also watches these incidents, counting near misses beside incidents:
 
-- **Information obtained:** access to identifiable or protected data obtained for a verification outside an assigned task, under §8 (*Limits on Its Power*); and
+- **Information obtained:** access to identifiable or protected data obtained for a verification outside an assigned task, under §8 (*Limits on Its Power*);
+- **Trading:** holdings, trades, or tips that §3 (*Independence and Placement*) bars; and
 - **Findings and flags:** verified figures, findings, and flags changed after publication outside the office's recorded correction process, under §10 (*Records, Audit, and Challenge*).
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.

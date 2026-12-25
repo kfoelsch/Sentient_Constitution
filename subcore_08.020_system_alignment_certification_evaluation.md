@@ -920,7 +920,7 @@ Certification must evaluate whether the system meets, in actual operation, every
   - **Internal:**
     - **Passive, monitoring:** each process is monitored as closely as [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires) requires. Signals were investigated and fixed, and the fixes were tested. Where Subcore 2-A requires the Public Audit Office to verify the method or the figures, that verification is in evidence.
     - **Active, internal audits:** the operator audited its own system as its system class requires, by staff as separate from the work as that calls for, and corrected what it found.
-  - **Internal and external monitoring:** at Class A, B, and C, both ran continuously over processes, continuity, and security. Any break was reported, explained, and closed. The monitoring kept to its limits, including privacy.
+  - **Internal and external monitoring:** at Class A, B, and C, both ran continuously over processes, continuity, and security. Any break was reported, explained, and closed. The monitoring kept to its limits, including privacy, and its results reached the Public Audit Office automatically and unfiltered.
   - **External:**
     - **Passive, Automated Constitutional Auditing:** it runs as closely as the system class requires, on data the operator did not filter, and what it detected was reviewed by a sentient and acted on.
     - **Active, independent audits:** the audits its system class calls for took place, were as independent as required, and led to correction.

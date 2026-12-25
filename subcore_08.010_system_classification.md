@@ -595,6 +595,7 @@ Continuous monitoring has these limits:
 - **Independent view:** the external monitors get their data straight from the system, so the operator cannot filter it. They can see, and they cannot control the system.
 - **Watches the system, not sentients:** it collects only what these purposes need. It is never a way to follow what sentients say, think, or do. All privacy protections apply to it in full.
 - **Gaps are reported:** a break in monitoring is written down, explained, and closed. An unexplained break is itself a signal.
+- **To the Public Audit Office:** monitoring results and audit findings, internal and external, flow automatically to that office, under [Subcore 7-G §4.2 Automatic Audit Information](subcore_07.070_public_audit_office.md#42-automatic-audit-information).
 
 **Security** means protecting the system, its data, and those who rely on it from attack, misuse, and unauthorized access or change.
 
