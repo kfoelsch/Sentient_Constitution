@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2372
+# Archived doc_architecture move history: moves 2296–2373
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -164,3 +164,11 @@ No duty changed.
 **Two thousand three hundred and seventy-first move (Name continuity in the Subcore 8-A §7 list of duties, custodian, asked in session, 2026-12-24, wording only).** The list in [Subcore 8-A §7 Duties for Each System Class](../subcore_08.010_system_classification.md#7-duties-for-each-system-class) now names continuity beside failure and recovery, because continuity is a duty of its own. No duty changed.
 
 **Two thousand three hundred and seventy-second move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article XX: Comprehensibility and Complexity Stewardship](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xx-comprehensibility-and-complexity-stewardship/ar.md), [Article XXIII: Innovation, Experimentation, and Creative Freedom](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xxiii-innovation-experimentation-and-creative-freedom/ar.md), [Article XI-D: Right of Silence](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_020_rights_part_c/article-xi-d-right-of-silence/ar.md), [Article XXVI-D: Act Records for Exceptional Powers](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_040_rights_part_e/article-xxvi-d-act-records-for-exceptional-powers/ar.md), [Article XXV-F: Limitation, Custody, and Emergency Discipline](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_040_rights_part_e/article-xxv-f-limitation-custody-and-emergency-discipline/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
+
+**Two thousand three hundred and seventy-third move (Move the reclassification triggers of Subcore 8-A §8.1 into the system class tests, custodian, asked in session, 2026-12-24, wording only).** The custodian suspected that §8.1 *Reclassification Edges* repeated earlier sections. Most of its table did, so the table is gone:
+
+- **Dropped as repeats:** the triggers that [§5 The System Class Tests](../subcore_08.010_system_classification.md#5-the-system-class-tests) and [§4.1 Risk Line](../subcore_08.010_system_classification.md#41-risk-line) already state.
+- **Moved into the tests:** signs to test for Class A, loss of the independent safeguard (Class B), links to critical infrastructure and influence over public coordination (Class L), and the Class P triggers, indicators, and note.
+- **Kept in §8.1:** one short rule, now titled *Moving to a Higher System Class*. The same tests apply at first classification and later.
+
+§8.2 keeps its number and text. No trigger was removed.
