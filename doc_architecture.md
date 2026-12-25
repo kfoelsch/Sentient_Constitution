@@ -1750,8 +1750,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
 
-**Two thousand four hundred and twenty-fourth move (Group the Public Health Office guarantees, custodian, asked in session, 2026-12-25, layout only).** The custodian found the list of guarantees in [Subcore 7-Y §1](subcore_07.250_public_health_office.md#1-purpose-role-and-scope) too long and asked for categories with sub-bullets. The seven guarantees now sit under *Care within reach*, *Choice and privacy*, and *Honest advice*, and the two exceptions to free choice are listed separately. No rule changed.
-
 **Two thousand four hundred and twenty-fifth move (Draft Chapter Nine institutional alignment certification, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts of the [Chapter Nine opening and sections](project/translation_drafts/2026-12-25/ch09_institutional_alignment/README.md) in all 19 locales. The tracker records source and draft hashes, historical comparison, and coverage. The diagram and link destinations are preserved. Published translations and rules remain unchanged. Committed.
 
 **Two thousand four hundred and twenty-sixth move (Draft Chapter Nine Subcore 9-A, custodian, asked in session, 2026-12-25, translation drafts only).** Added the [Subcore 9-A placement and sections](project/translation_drafts/2026-12-25/ch09a_institution_class/README.md) in all 19 locales. The tracker records source and draft hashes and coverage. Published translations and rules remain unchanged. Committed.
@@ -1915,5 +1913,7 @@ Committed.
 No limit was dropped. Committed.
 
 **Two thousand four hundred and seventy-third move (Move manifesto to guides/MANIFESTO.md, relink, and record custodian re-sign-off, custodian, asked in session, 2026-12-25, relocation and sign-off).** Moved `project/MANIFESTO_DRAFT.md` to [guides/MANIFESTO.md](guides/MANIFESTO.md), updated its status note from working draft to reader-facing manifesto, relinked it in [README.md](README.md) (under *Quick Find* and *Get Involved*) and [guides/README.md](guides/README.md), recorded custodian re-sign-off on [guides/MANIFESTO.md](guides/MANIFESTO.md) in `tools/architecture/custodian_signoff.json`, and regenerated [doc_architecture/generated/support_documents_inventory.md](doc_architecture/generated/support_documents_inventory.md) under `SIGN-OFF-MERGE-01`. No rule changed.
+
+**Two thousand four hundred and seventy-fourth move (Draft Subcore 10-D standing measurement, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings chapter, 1, 2, 3, 3.1, 3.2, 3.3, 3.4 of [Subcore 10-D](project/translation_drafts/2026-12-25/ch10d_standing_measurement/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Next file:** [README.md](README.md)
