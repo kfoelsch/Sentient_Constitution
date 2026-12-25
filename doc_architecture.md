@@ -1752,8 +1752,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
 
-**Two thousand four hundred and fifty-eighth move (Mental health is no excuse for bullying, custodian, asked in session, 2026-12-25, meaning added).** [Harassment and Bullying](definitions/harm_and_proportionality.md#defa14-harassment-and-bullying) now covers using a sentient's mental health, real or claimed, to discredit or silence them. It is weighed in the assessment, is no excuse for a pattern, and is no ground to set a complaint aside. Honest concern stays out of scope. Subcore 7-Y §9.5 points to it. Committed.
-
 **Two thousand four hundred and fifty-ninth move (Draft Subcore 10-B standing records, custodian, asked in session, 2026-12-25, translation drafts only).** Corrected the Portuguese rendering of Constitutional Tetrad in the Chapter Ten drafts and refreshed their hashes. Added headings 6, 6.1, 6.1.1, 6.1.2, 6.1.3, 6.1.4, 6.1.5, 6.2, 6.3, 6.4, 6.5 of [Subcore 10-B](project/translation_drafts/2026-12-25/ch10b_standing_records/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand four hundred and sixtieth move (Choosing what feels least bad, custodian, asked in session, 2026-12-25, new text).** [Subcore 7-Y §9.1 The Mind and the Body](subcore_07.250_public_health_office.md#91-the-mind-and-the-body) now teaches how deciding by what hurts least shapes choices and habits, and why honest expectations about the effort of change support recovery. Committed.
@@ -1903,5 +1901,7 @@ No corpus text or audit rules changed.
 - **Audit:** `tools/cite_title_in_link_audit.py` now checks all three, in the whole binding corpus, with four new tests, and `--fix` repairs them.
 - **Text:** the 17 items in Subcore 4-F §3.1 and §3.2 now read label, reference, then description. No wording or rule changed.
 - **Backlog:** 143 older items in other files are held in the shrink-only baseline, which goes from 158 to 301 entries. Committed.
+
+**Two thousand five hundred and eighth move (Draft Subcore 12-A special locks, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 3.4 of [Subcore 12-A special locks](project/translation_drafts/2026-12-25/ch12a_special_locks/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Next file:** [README.md](README.md)
