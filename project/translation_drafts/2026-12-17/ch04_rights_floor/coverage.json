@@ -9339,32 +9339,108 @@
       "source_anchor": "#article-viii-e-derived-sentients-and-the-parent-system-relationship",
       "source_file_sha256": "c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a",
       "source_section_sha256": "27208fbd5d2fffe2f93004df408391a08253913df4dab6abd7e5cec6aa94d6d1",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-e-derived-sentients-and-the-parent-system-relationship/ar.md",
+          "draft_sha256": "017ffe244d7259b5de90f7e349483fe144d5953618f4e3f0ae752f30bd29b376"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-e-derived-sentients-and-the-parent-system-relationship/bn.md",
+          "draft_sha256": "e253bcf80e7d1349a066c04fc003a26a59b381510ec2e4571fa3b5f3e0ac0c83"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-e-derived-sentients-and-the-parent-system-relationship/es.md",
+          "draft_sha256": "0ec460fbb78aba87afb8f8e5b88be9b7db4c257878fc55cdc5e78e583851d6df"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-e-derived-sentients-and-the-parent-system-relationship/fa.md",
+          "draft_sha256": "515a6ebcfe0c117260fd157062fbd543caf3975a8723d114b3d5cadae41a245e"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-e-derived-sentients-and-the-parent-system-relationship/fr.md",
+          "draft_sha256": "7f78d2f13feae9046a853cbc89276970ccb30d8c189ae00812ef159451378a8e"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-e-derived-sentients-and-the-parent-system-relationship/hi.md",
+          "draft_sha256": "f94c56ab73c762986746bb0b30109a880f54dc546b8d8e2209ef230b01396a67"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-e-derived-sentients-and-the-parent-system-relationship/id.md",
+          "draft_sha256": "564bcd7b7b1370188af8e84e729d692dc3139a7792438169e7227e155e6cd6f1"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-e-derived-sentients-and-the-parent-system-relationship/ja.md",
+          "draft_sha256": "63dd612bc894d4191d3d2cc34834975c8deaeeda616a9000425b78f72d24612b"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-e-derived-sentients-and-the-parent-system-relationship/ko.md",
+          "draft_sha256": "77205195b0841112db66e8d595003a7ed99c48fb450debee4762be7fde8663ad"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-e-derived-sentients-and-the-parent-system-relationship/mr.md",
+          "draft_sha256": "1f554568f476cf7599b1bfd1a4c5d92b037d6c9d6a1a7087823ced47a03d18a1"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-e-derived-sentients-and-the-parent-system-relationship/pt.md",
+          "draft_sha256": "9a086f72b2b0e03ee8406f41843525f6c723e7e4bb036d250b0ac613f6c85105"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-e-derived-sentients-and-the-parent-system-relationship/ru.md",
+          "draft_sha256": "3f7f80ad6c9b574c677565a685722d48dba3bec5920b2343ae7b575ee328ef27"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-e-derived-sentients-and-the-parent-system-relationship/ta.md",
+          "draft_sha256": "946246ee3f82a2d1c0b728f4868c044fe6904e1ff08317330ddc7a4dcc8ec623"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-e-derived-sentients-and-the-parent-system-relationship/te.md",
+          "draft_sha256": "158d95290c282e0c0771ed3685ac706561124b174cd3cde8fed3c5d62411584f"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-e-derived-sentients-and-the-parent-system-relationship/th.md",
+          "draft_sha256": "84aeb67d65ccd49e1ab9c72ff19b2b62b93a3093f925447035a2ba5a6b674a4f"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-e-derived-sentients-and-the-parent-system-relationship/tr.md",
+          "draft_sha256": "d9e68b0d93d9a3d8c45183617ab2ecb2394b75565d81d6b6e3c207e2b89c080b"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-e-derived-sentients-and-the-parent-system-relationship/ur.md",
+          "draft_sha256": "5ee8bce8fa93dc7a1905dd58889a0bc4bb725a26a8e60dfaa6e7b737db61eb8b"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-e-derived-sentients-and-the-parent-system-relationship/vi.md",
+          "draft_sha256": "d966fdd378efc8f24f9cfc97024b4abe5b6ad92d4db5a3f0a89e967e32efee21"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-e-derived-sentients-and-the-parent-system-relationship/zh.md",
+          "draft_sha256": "3686b63a49c33def524bd054c8e52b53ee755d2eb46fb5f15051dbee3d4df5e1"
+        }
+      }
     },
     "article-viii-f-developing-sentients-best-interest-and-graduated-capability": {
       "source_file": "core_04.010_rights_part_b.md",
@@ -10026,32 +10102,108 @@
       "source_anchor": "#article-ix-d-creative-work-training-data-use-and-anti-displacement",
       "source_file_sha256": "c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a",
       "source_section_sha256": "83f15eacfc1dd7e7a2d1a40292852d1068f09732466a5194f9a300ca1c130420",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-d-creative-work-training-data-use-and-anti-displacement/ar.md",
+          "draft_sha256": "71d42bbf37a577c6d1d12dba376638386673705a267e6cae2add404146788cc2"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-d-creative-work-training-data-use-and-anti-displacement/bn.md",
+          "draft_sha256": "82174095cf8fd8ae04cd8a01bfffda2c9f296ac4a53d406af037462446038821"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-d-creative-work-training-data-use-and-anti-displacement/es.md",
+          "draft_sha256": "6d7a1d5f43170b6138808aec89df1d680f8795a4db79a264fe2282b806f12dae"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-d-creative-work-training-data-use-and-anti-displacement/fa.md",
+          "draft_sha256": "3e128610ff2fd008e16fc78889509988840a3eb32ba47b4a926ce4338bfb4739"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-d-creative-work-training-data-use-and-anti-displacement/fr.md",
+          "draft_sha256": "143b00371c607e5032c2e23e493ecc5274ca0748acab41674238774a015948ae"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-d-creative-work-training-data-use-and-anti-displacement/hi.md",
+          "draft_sha256": "8cb623e85f5acca749f85a1afe77253bcec8002d2b4ba8cabb8aa13f964da801"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-d-creative-work-training-data-use-and-anti-displacement/id.md",
+          "draft_sha256": "230b736a67911a81d430560e6f5fffd500d6288881c31d76686e19d0c927612e"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-d-creative-work-training-data-use-and-anti-displacement/ja.md",
+          "draft_sha256": "3451fe158fea1bdcaba47981a523bb5d65a59692206e82facdfb66c43931365a"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-d-creative-work-training-data-use-and-anti-displacement/ko.md",
+          "draft_sha256": "997bd0c88087124d56b6e7390e9c515146f15d09e9c53d7289bc29ceed0b0c96"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-d-creative-work-training-data-use-and-anti-displacement/mr.md",
+          "draft_sha256": "f02ecdacb297a3a3a879ca6037fdcdd923a5c6fdc133d25d4c3c26bd5ef0b149"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-d-creative-work-training-data-use-and-anti-displacement/pt.md",
+          "draft_sha256": "bd3115397ec8d6b523e8a587844cd533b6f51fb3b259ac9e5b96feb89efabbd9"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-d-creative-work-training-data-use-and-anti-displacement/ru.md",
+          "draft_sha256": "7cd94422926a058241e62250f96a59dc2c77cd257686157a9a39f46484f5f5e7"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-d-creative-work-training-data-use-and-anti-displacement/ta.md",
+          "draft_sha256": "67250299229025870e7b9bb3c056ce45962c2d3e77ce876065e4dc212f5fa825"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-d-creative-work-training-data-use-and-anti-displacement/te.md",
+          "draft_sha256": "7ffbb4897ddfe0ffa554352907ca42078764aff72dd7b7e7ab36d4ca8b1d9bd5"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-d-creative-work-training-data-use-and-anti-displacement/th.md",
+          "draft_sha256": "35a29159acc5bed909a83a08ca47e8fe24dd2c6619ce45b153789256f836e0b5"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-d-creative-work-training-data-use-and-anti-displacement/tr.md",
+          "draft_sha256": "a597f1ab356e8d45698c6604d78def5ebac7bc64e816d62cbf20df50cd8f0c67"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-d-creative-work-training-data-use-and-anti-displacement/ur.md",
+          "draft_sha256": "d83d12b88cadaa53609ce212ddb41603a986a5821ffc812330f1c5d30bac5e81"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-d-creative-work-training-data-use-and-anti-displacement/vi.md",
+          "draft_sha256": "80f60504c48878e8e183468908dd01432ac7f021c23b670a256b021d7015ce5e"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-d-creative-work-training-data-use-and-anti-displacement/zh.md",
+          "draft_sha256": "5fca2bd5279a497394d138cc2821eb4da3c7889abdd03c5a698260030c50874d"
+        }
+      }
     },
     "article-x-self-determination-agency-and-participation": {
       "source_file": "core_04.010_rights_part_b.md",
@@ -12186,32 +12338,108 @@
       "source_anchor": "#article-xv-a-non-capture-structure",
       "source_file_sha256": "512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7",
       "source_section_sha256": "1cc212b108a14e792e4d4a8d9e531c3ac0d8bc658ad2480314d65b4d39fa5c40",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-a-non-capture-structure/ar.md",
+          "draft_sha256": "3b4703d46e5f885aa200397afc0075631b853e3add4f07c1ee5a7267adb2cc8c"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-a-non-capture-structure/bn.md",
+          "draft_sha256": "bae2366f185722f4be5835095872110e5717e8e71deb4f0697e9863f0712e022"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-a-non-capture-structure/es.md",
+          "draft_sha256": "d6fd6d630780b48350487e1fc50455fc2e13eb6e5fc2971a7516952cc62fc85b"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-a-non-capture-structure/fa.md",
+          "draft_sha256": "242738275492c86192a5173ec661eff784d6c5fb411d0d52a10cae9699643e6c"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-a-non-capture-structure/fr.md",
+          "draft_sha256": "29c87e9a386a1827827e8b192e010f75ae29debb0673678a829b64ee1b001393"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-a-non-capture-structure/hi.md",
+          "draft_sha256": "6b23a96e9f5b1b32606f7bd292340b49bfd64eef867df8565b0326ba4fb53915"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-a-non-capture-structure/id.md",
+          "draft_sha256": "770c10f14a8c5c39c14700429f0d06e0cf92b69c8073e563da0485a8ab1c0624"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-a-non-capture-structure/ja.md",
+          "draft_sha256": "462942d793690c42eceaa7571172b35618749db64fe865f71260067209365f47"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-a-non-capture-structure/ko.md",
+          "draft_sha256": "32935e14f0b56fabf429b3c3d5eca8d343d5e2e91976c5aba71578cae841f6f1"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-a-non-capture-structure/mr.md",
+          "draft_sha256": "966b7f38b2e7d5d73c5900b86c7b4d8ff9d9d0bf17c3989a755a8b5674df5441"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-a-non-capture-structure/pt.md",
+          "draft_sha256": "f56f43422105fccb06a583c8e72c9791f9321201e12361476c5c5e90d3ce4779"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-a-non-capture-structure/ru.md",
+          "draft_sha256": "e739b3550b909e9e21499413d5373a1b9e94a09fd2edf53014fefc03f662c9ca"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-a-non-capture-structure/ta.md",
+          "draft_sha256": "f9e8c86f882c718885f92397e8a0e8ab4304dbd1a46549cc24d11138e04a955f"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-a-non-capture-structure/te.md",
+          "draft_sha256": "f608c77c8fa13193a323eb7dfb35b51bd980500d7f17bdac0a49a084e5a3c98a"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-a-non-capture-structure/th.md",
+          "draft_sha256": "e70217989ec4865c8aa145f84ac5d468e1a5e34aedd06b077913be891db8de2e"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-a-non-capture-structure/tr.md",
+          "draft_sha256": "47fae2e7f7254dfb42a7d4bb1ba417453d8052412fa935db3866561049a20960"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-a-non-capture-structure/ur.md",
+          "draft_sha256": "518d02a9ca658db864faa1c16214484122449f74b2df48387f1c232cdb383bac"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-a-non-capture-structure/vi.md",
+          "draft_sha256": "480fab35cfe096f0b6d5374ffa7bc927c44312344924f87f8e6a6f4664f1dfeb"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-a-non-capture-structure/zh.md",
+          "draft_sha256": "34043eb569aafe55c79fcda3076c6ab89c9a6b4adcd544b60a3ee6a87c8fecca"
+        }
+      }
     },
     "article-xv-b-procedural-integrity-and-external-review": {
       "source_file": "core_04.020_rights_part_c.md",
@@ -12328,32 +12556,108 @@
       "source_anchor": "#article-xv-c-removal-for-cause-and-revalidation",
       "source_file_sha256": "512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7",
       "source_section_sha256": "f151efad63545e71954246698f5b8d0f37afc16ded328677e3a8a716fbc2533a",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-c-removal-for-cause-and-revalidation/ar.md",
+          "draft_sha256": "a4ab8b829193cfdbcc1e5a29a3884077b00740cae248020303e62fa3adae102d"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-c-removal-for-cause-and-revalidation/bn.md",
+          "draft_sha256": "1b0a6f9cb33b660033d41a73acb274bf101d82444f9f5ef0a45b00dbd00eb299"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-c-removal-for-cause-and-revalidation/es.md",
+          "draft_sha256": "874c88de7bfe96bccd3fb49222f3a4521623733d54a9ad0aa34f9af9a83390eb"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-c-removal-for-cause-and-revalidation/fa.md",
+          "draft_sha256": "aa9441a4623271a51e058dd9ef4e07baa21bb6b82f193044f1e342e71dca838e"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-c-removal-for-cause-and-revalidation/fr.md",
+          "draft_sha256": "c8d1af52b79ab449e54be33ce58240f4678725b541b03e05c3887af13376c3ad"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-c-removal-for-cause-and-revalidation/hi.md",
+          "draft_sha256": "ac74b26a463b8bffc623290cfae262744315b16338a9c66f76beaa4ed63f8870"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-c-removal-for-cause-and-revalidation/id.md",
+          "draft_sha256": "c83cc04eb21481535aeedfa6204aacae735a8ef2da89928b71ee0a82ea7a9cea"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-c-removal-for-cause-and-revalidation/ja.md",
+          "draft_sha256": "08e7c2c1cdbf6b46eaf4db38c1b34e433e7c5b941f27f3ab1627e5e8dd03ba3b"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-c-removal-for-cause-and-revalidation/ko.md",
+          "draft_sha256": "0d99b79dc7082bf7a7c32897d8b5b751069cc15a1315fb72cf3508b1bb72f43b"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-c-removal-for-cause-and-revalidation/mr.md",
+          "draft_sha256": "786d33e177e9f86a3fee6b772b61cf940be7d810a60352d1147920fc7a7b7b5a"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-c-removal-for-cause-and-revalidation/pt.md",
+          "draft_sha256": "42ffd27caedc7c233771d0c1ee31809a7d1899e9f8cf49b5730023f164826f42"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-c-removal-for-cause-and-revalidation/ru.md",
+          "draft_sha256": "1931bd036321031a12c14659d0465c621a2d9c7d637a74cd9a6a3e4e67e388c0"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-c-removal-for-cause-and-revalidation/ta.md",
+          "draft_sha256": "a4422f84cc1842e553d7f403d4692c1796cf9d7ac4781c3093e3e145b85a1e76"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-c-removal-for-cause-and-revalidation/te.md",
+          "draft_sha256": "b4cbf248f5b0c81c0f95750a02e3582aad1db38372c039f8ddb7f4077b9634f7"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-c-removal-for-cause-and-revalidation/th.md",
+          "draft_sha256": "01b3a44d52174866f63c85d26bfefad5e9ac5faa959ae67df4bb075c533ae0ec"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-c-removal-for-cause-and-revalidation/tr.md",
+          "draft_sha256": "6fa60962ed8782969355f71bc8104c3d3f0f698b46f5e4a7aa1e999e3e477193"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-c-removal-for-cause-and-revalidation/ur.md",
+          "draft_sha256": "0fe5c5727b67b791a7ec849f2ecee6b92f78a3e7fa91c17da925ecdf0416cfd3"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-c-removal-for-cause-and-revalidation/vi.md",
+          "draft_sha256": "ce5e21fab7ffc7323d2f8190453d02437bbf3889bdba335588648df33e2b12c5"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xv-c-removal-for-cause-and-revalidation/zh.md",
+          "draft_sha256": "c1146e70ca6ed9303be2d606e4b5036e2e47ffa151f1127ff07ba6dc89911d8d"
+        }
+      }
     },
     "article-xv-d-oath-of-office-and-stewardship": {
       "source_file": "core_04.020_rights_part_c.md",
@@ -15105,32 +15409,108 @@
       "source_anchor": "#article-xxviii-g-voting-and-special-locks",
       "source_file_sha256": "8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5",
       "source_section_sha256": "d6c934517e021eca4d29e18f06adc0147ba1749c64ed4f54ca6be9e1b17638b3",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-g-voting-and-special-locks/ar.md",
+          "draft_sha256": "6c56d2a99ea0a91ead422f0de6b52db1eb00035c773981755009673a7467bdb3"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-g-voting-and-special-locks/bn.md",
+          "draft_sha256": "706caf30cedbe19b05c67c4991aba21a8c1d7cbb2ea6d4403316bdc29bce1f8e"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-g-voting-and-special-locks/es.md",
+          "draft_sha256": "2a0f1d7525a17f7dd48d6cb1367e19f3501e1c1b212a7c82a5606b88e528e9d5"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-g-voting-and-special-locks/fa.md",
+          "draft_sha256": "8f5afb764b4a42281655a1f9d888339478682880bbc8d09eee17e9b58f6e313c"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-g-voting-and-special-locks/fr.md",
+          "draft_sha256": "f1a5b54356c2a5839f003a7217990610263b78b1b4b6f71555dbd8aaf0a07ef1"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-g-voting-and-special-locks/hi.md",
+          "draft_sha256": "c85b197670a2bae900d7263d97c8d6e50c1fdb32f9fae00fdd1ee28da8aea8f9"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-g-voting-and-special-locks/id.md",
+          "draft_sha256": "7b1366ebfce5e0a2e4aecd976e2532a38be388f51458c2bd20193f78671ba31c"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-g-voting-and-special-locks/ja.md",
+          "draft_sha256": "4d27699b93208150c3e3606adf57933ca3fa7bf0b034e2e316f2373ac0c98d57"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-g-voting-and-special-locks/ko.md",
+          "draft_sha256": "695af127f1b84e944225283b8651008fb90d45bf783284f44e48d9e4d193c225"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-g-voting-and-special-locks/mr.md",
+          "draft_sha256": "2938c9c5a9dbc62d6dee87734ebed8ddb8566743177d607c1b53c405567b8b6d"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-g-voting-and-special-locks/pt.md",
+          "draft_sha256": "345b4d14b6dd4edd67287cdb48cc641c8e300e3fb334587d7b297e09da63fbb5"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-g-voting-and-special-locks/ru.md",
+          "draft_sha256": "0a69c5f56cb97b968a87c38542f03326b8f2ad4e785d4c243d5d0c3c817ab013"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-g-voting-and-special-locks/ta.md",
+          "draft_sha256": "5025fe25342a14d1c8f5ed6a97cec4e8df803a8f34f1883d12a2021b3f1a405b"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-g-voting-and-special-locks/te.md",
+          "draft_sha256": "cc9298ff38f300d459c6e09688cf0c2384210019495dcc2346fa14cf7a08791c"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-g-voting-and-special-locks/th.md",
+          "draft_sha256": "f026b3d94878d947d631dbd3edbc15fb440c116129167a281e29c9022afbf313"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-g-voting-and-special-locks/tr.md",
+          "draft_sha256": "65172afe2c59c476dc36158001c25f23c6eba6db0035858ac196c4ba8c076990"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-g-voting-and-special-locks/ur.md",
+          "draft_sha256": "fc2486800e0585f99218ad59211fd1800cb451efdffd2a9a27b582b3cf2ea625"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-g-voting-and-special-locks/vi.md",
+          "draft_sha256": "777d6457b2e79e1c8ed3099f6f8d7d0dfbd570b357473543bf192e68dda52129"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-g-voting-and-special-locks/zh.md",
+          "draft_sha256": "79c99a4f10fa29c9e726dbc4dac8d79c16b9c07d8a5fbc3af968e80a34ce8cc4"
+        }
+      }
     },
     "article-xxix-justice-after-verified-violation": {
       "source_file": "core_04.050_rights_part_f.md",
@@ -15356,32 +15736,108 @@
       "source_anchor": "#article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment",
       "source_file_sha256": "8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5",
       "source_section_sha256": "ffc56971f4ff030d16c0413d00a9acb6187854e6cd9e782895c5f7f98cd33923",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment/ar.md",
+          "draft_sha256": "cbad3050e4a6423fea3e48a23d873a8a3da9dc65f0e2350e31ed3bca8e5fd406"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment/bn.md",
+          "draft_sha256": "794a7c9e0c81720660d92deda3a1fe987caf42a7d99add9cee26cf49b73237dc"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment/es.md",
+          "draft_sha256": "1e162d56bf27c2e279bf758afee0c209e580489086d7dd5e97635ad2c73680a1"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment/fa.md",
+          "draft_sha256": "c458e8cb8260464951dcd3d4686483482fea6f7790e70d58b0e51d339cccf5c1"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment/fr.md",
+          "draft_sha256": "292782c6886a10228d9dfe820d305f37e8031503d60a02033bb082eb6678f28a"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment/hi.md",
+          "draft_sha256": "0b0697b3301b75819017ab6d70f292eeab57a40248539de346891107924204a9"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment/id.md",
+          "draft_sha256": "56531f07f800217c024a90b73aaa5382a536e99892c28ba8cab368a30887e981"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment/ja.md",
+          "draft_sha256": "645703c27a74effbc07589a7bed7846f380d472a5e2bb8f82062a8c086e5a7ca"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment/ko.md",
+          "draft_sha256": "9769f1482fb49b432fe0b52e19064b2f50881f387b1b893e461edfad16d62577"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment/mr.md",
+          "draft_sha256": "180fc00e9282d4adb8dcf97cfc7d039fbc31b8fdecf95bb7c60b6cf7ba9461d5"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment/pt.md",
+          "draft_sha256": "9d193ef495c8049e067624f057a51ba824b747534f3770fdb381bb3cdfa00607"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment/ru.md",
+          "draft_sha256": "29810ba4f5c275b7f555c2f4520e444007d1fb8a7eff6907123a079951f38434"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment/ta.md",
+          "draft_sha256": "25fb9b9bb863fcc2c0bbced8baf8223b5d5e8160d4ef0bb2903b59e9d7964d46"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment/te.md",
+          "draft_sha256": "0e3566b25a2c40b437add68986f285d9dfa430e3b6af79f740e29cc2b1f82c14"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment/th.md",
+          "draft_sha256": "e5994b8e5f0d6b42856bb45ac1cae9ab3548ee25fad5c3bb6cc5cd97adc34b7b"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment/tr.md",
+          "draft_sha256": "43a94750d6a606a934ee85e7e02ffc15c0be9046fd892af2a6cd3b94408c68da"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment/ur.md",
+          "draft_sha256": "0b9c3b37800e0af128aad242efef099c303a74cb9af2776f218c2e2c16304a20"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment/vi.md",
+          "draft_sha256": "3eabcb749dc5c83129df18cf93e916e35f4fad19f1fa38e9feb2fe7519fe4d54"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment/zh.md",
+          "draft_sha256": "fe1707949784e145099239997e615abb2931d410a87c45226e719c871ceaa6af"
+        }
+      }
     },
     "article-xxix-e-suspension": {
       "source_file": "core_04.050_rights_part_f.md",
