@@ -14,7 +14,7 @@ Chapter Eleven contribution consequences is fully drafted in [Chapter Eleven con
 
 Subcore 11-A recency and competency clearance is fully drafted in [Subcore 11-A recency and competency clearance](2026-12-25/ch11a_recency_competency_clearance/README.md).
 
-Chapter Twelve violation consequences is partially drafted in [Chapter Twelve violation consequences](2026-12-25/ch12_violation_consequences/README.md).
+Chapter Twelve violation consequences is fully drafted in [Chapter Twelve violation consequences](2026-12-25/ch12_violation_consequences/README.md).
 
 ## Chapter Eleven current-source pass (2026-12-25)
 

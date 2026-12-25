@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2451
+# Archived doc_architecture move history: moves 2296–2452
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -411,3 +411,5 @@ Committed.
 Committed.
 
 **Two thousand four hundred and fifty-first move (Effort of relearning, custodian, asked in session, 2026-12-25, new text).** *It can change* in [Subcore 7-Y §9.1 The Mind and the Body](../subcore_07.250_public_health_office.md#91-the-mind-and-the-body) now says that relearning takes effort, usually in proportion to the past trauma, and that needing more time or help is not weakness. Committed.
+
+**Two thousand four hundred and fifty-second move (Recovery is not linear, custodian, asked in session, 2026-12-25, new text).** *Healing is possible* in [Subcore 7-Y §9.2 Trauma and Its Effects](../subcore_07.250_public_health_office.md#92-trauma-and-its-effects) now says that recovery moves unevenly, that behavior can change before the feelings beneath it do, and that changed behavior is no ground to end care early. Committed.
