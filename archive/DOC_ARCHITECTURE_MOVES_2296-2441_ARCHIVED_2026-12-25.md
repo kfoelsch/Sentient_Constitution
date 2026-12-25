@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2440
+# Archived doc_architecture move history: moves 2296–2441
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -374,5 +374,13 @@ Committed.
 - **[Subcore 7-Y §6.3 Safety Watch and Free Choice](../subcore_07.250_public_health_office.md#63-safety-watch-and-free-choice):** the safety watch now says what counts as a signal, requires the narrowest change that protects, weighs stopping against going without, and allows a short pause for grave harm.
 - **Chapter Eighteen §8 renumbered:** what is never allowed is §8.7, and ending, challenge, and afterward is §8.8. In 7-Y, advice during an emergency is §5.6.
 - **Rule extended:** EMERGENCY-SECTION-01 asks each section to say which reserve pays and to cite these rules.
+
+Committed.
+
+**Two thousand four hundred and forty-first move (Mental health education, custodian, asked in session, 2026-12-25, new rules).** Everyone can learn the signs of common mental-health conditions, how denial and similar defenses work, how conditioning shapes daily life and learning, what assault and sexual assault do to a sentient, and how to tell healthy relationships and environments from harmful ones.
+
+- **[Subcore 7-Y §9 Mental Health Education](../subcore_07.250_public_health_office.md#9-mental-health-education):** new subsection on what everyone can learn, how it reaches everyone, and how it stays safe. It diagnoses no one, and it may not be used to dismiss a disagreement as denial or illness.
+- **[Article IV-B](../core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*):** adds mental-health and relationship literacy to the core capabilities.
+- **[Subcore 7-V §4.1 Open Frameworks](../subcore_07.220_public_education_office.md#41-open-frameworks) and §8 (*Working with Other Bodies*):** the two offices build one framework together.
 
 Committed.

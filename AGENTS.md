@@ -18,7 +18,7 @@ This file is a **pointer**. It is not the Constitution. It cannot narrow numbere
 8. **Sync** the custodian's computer with `make sync-local`, the only git command that writes you may run there, and check that `git rev-parse --short HEAD` shows your commit. Ask for deletion approval once per session first. Do this right after every push, before you report. Never leave it to the background sync. If the shell there cannot reach GitHub, bring the commits across in a bundle. If the computer cannot be reached, ask to relink it, and say so in your reply (**GIT-LOCAL-SYNC-01** points 6, 10, and 13).
 9. **Report** the move number, the branch, and whether it is pushed and synced.
 
-**Merge into `main`** only when the custodian says "merge", and only when the `regression` check is green. The one exception is a custodian sign-off on a file, which is recorded and merged without a separate request (**SIGN-OFF-MERGE-01**). Steps: *Merge* in [project/MEMLOG.md](project/MEMLOG.md). Commands: [Pushing and merging from a Claude Code session](project/procedures/claude_code_git.md).
+**Merge into `main`** only when the custodian says "merge", and only when the `regression` check is green. The one exception is a custodian sign-off on a file, which is recorded and merged without a separate request, and then reported with the full status table from `make custodian-signoff-audit` (**SIGN-OFF-MERGE-01**). Steps: *Merge* in [project/MEMLOG.md](project/MEMLOG.md). Commands: [Pushing and merging from a Claude Code session](project/procedures/claude_code_git.md).
 
 **Agents on the custodian's computer** (Codex and others) each work in their own worktree: `make agent-worktree AGENT=<name>` (**GIT-LOCAL-SYNC-01** point 12).
 
