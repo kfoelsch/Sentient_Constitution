@@ -90,6 +90,7 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article IV: Right to Sentient-Centered Education](core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education) | 19/19 | drafted_unreviewed |
 | [Article XIII-C: Recertification for New Material Authority](core_04.020_rights_part_c.md#article-xiii-c-recertification-for-new-material-authority) | 19/19 | drafted_unreviewed |
 | [Article V: Resource Allocation, Dependencies, and Ecosystem Funding](core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding) | 19/19 | drafted_unreviewed |
+| [Article XIII-D: Practice Licenses and Practice Clearances](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
@@ -133,7 +134,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XI-E: Press and Journalistic Activity](core_04.020_rights_part_c.md#article-xi-e-press-and-journalistic-activity) | 0/19 | needs_comparison |
 | [Article XII: Assembly, Association, and Cooperative Interaction](core_04.020_rights_part_c.md#article-xii-assembly-association-and-cooperative-interaction) | 0/19 | needs_comparison |
 | [Article XIII-A: Locks and Holds on Institutional Authority](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) | 0/19 | needs_comparison |
-| [Article XIII-D: Practice Licenses and Practice Clearances](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) | 0/19 | needs_comparison |
 | [Article XIV: Stakeholder System Participation, Representation, and Due Process](core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) | 0/19 | needs_comparison |
 | [Article XIV-B: Weighted Participation and Anti-Token Constraints](core_04.020_rights_part_c.md#article-xiv-b-weighted-participation-and-anti-token-constraints) | 0/19 | needs_comparison |
 | [Article XIV-C: Internal Roles, Accountability, and Due-Process Requirements](core_04.020_rights_part_c.md#article-xiv-c-internal-roles-accountability-and-due-process-requirements) | 0/19 | needs_comparison |

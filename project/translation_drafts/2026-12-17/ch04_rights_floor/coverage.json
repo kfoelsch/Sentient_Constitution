@@ -9513,32 +9513,108 @@
       "source_anchor": "#article-xiii-d-practice-licenses-and-practice-clearances",
       "source_file_sha256": "512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7",
       "source_section_sha256": "e882ddc5d66c418d4481e5e4f3a14a4dec9db9db71546ce4220c986d31bb1b74",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-d-practice-licenses-and-practice-clearances/ar.md",
+          "draft_sha256": "29df08032ac8bd39326bcd868c9f139fac49ef5e3257c98bbf2fbdec17f12b93"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-d-practice-licenses-and-practice-clearances/bn.md",
+          "draft_sha256": "7624d9232f993f063ec9798298aa31d44573298da05e3243cfd79d9cdf6408ff"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-d-practice-licenses-and-practice-clearances/es.md",
+          "draft_sha256": "9f28ca2ccbf5db3b8515a9302401e65d48e98bcb1251a947a6528b31eafe09e4"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-d-practice-licenses-and-practice-clearances/fa.md",
+          "draft_sha256": "9565cad1a6b6d8e38e1b091f86c54aee4b1f5fa03bc8ae5826147df979665382"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-d-practice-licenses-and-practice-clearances/fr.md",
+          "draft_sha256": "d2701f477aa6e24796a2a17ce0ba35fc013b29351a970fcaa9bafdadafcbbc92"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-d-practice-licenses-and-practice-clearances/hi.md",
+          "draft_sha256": "b05f177403644a9a6b32be63b0814d84a6268abb33aacdce84af0fac45f926a8"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-d-practice-licenses-and-practice-clearances/id.md",
+          "draft_sha256": "b16b7fca247ad8efbed4b884e801c4439a3fbb28525283591f18673b7f78425e"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-d-practice-licenses-and-practice-clearances/ja.md",
+          "draft_sha256": "9209db9e48ee381af7a25d6cc33b818ecca7c08bbe9fd9aed8480e2d6cb9221c"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-d-practice-licenses-and-practice-clearances/ko.md",
+          "draft_sha256": "45e689e4f015806f26e7978c066b99f18b1b62d01dfce2dfa79e84570c2b7841"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-d-practice-licenses-and-practice-clearances/mr.md",
+          "draft_sha256": "5c582b0379bacf9aae0ddf70aca60ad73f49263adee62261e0f88cffce864575"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-d-practice-licenses-and-practice-clearances/pt.md",
+          "draft_sha256": "f0f54ba194359c885757ccfc528b268efbc9eee2bcdda4c575bc256fcea500bc"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-d-practice-licenses-and-practice-clearances/ru.md",
+          "draft_sha256": "ae432ec72b173c41ace5a063760a9a59f38c7b37ca37870654d26d6a6907d2c0"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-d-practice-licenses-and-practice-clearances/ta.md",
+          "draft_sha256": "ffc7166ec28fecfb8f55b3ab5ff9250840fbcbb5ae0aa7f8ff584eba9f28f02b"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-d-practice-licenses-and-practice-clearances/te.md",
+          "draft_sha256": "1d0b9b521d07d1ea253dfea3077eeda06524aca971c0d5bc3cab4f209b4fc28c"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-d-practice-licenses-and-practice-clearances/th.md",
+          "draft_sha256": "ca9b4b7bc948079016cde0e4666eea5d9d3c2f0677ba13806d3c404fa0acb755"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-d-practice-licenses-and-practice-clearances/tr.md",
+          "draft_sha256": "daccea9bf2157595da3fbf91db716b052ae5db107bc6a6dae8e6ce73417e4cdf"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-d-practice-licenses-and-practice-clearances/ur.md",
+          "draft_sha256": "703d93adfb00a7fe7af88e9723ef5d9794d75d4802f31961098b170ee0dfa95a"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-d-practice-licenses-and-practice-clearances/vi.md",
+          "draft_sha256": "7d5b432b81ea0f8b5712a5a4e545f7dab4d9a6b45ff53b8aaf563364fa826f35"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-d-practice-licenses-and-practice-clearances/zh.md",
+          "draft_sha256": "6cff99da11d73770803e2d580d9ba94ef0c2f6266f6dd24d8bc48b556ada3a1e"
+        }
+      }
     },
     "article-xiv-stakeholder-system-participation-representation-and-due-process": {
       "source_file": "core_04.020_rights_part_c.md",
