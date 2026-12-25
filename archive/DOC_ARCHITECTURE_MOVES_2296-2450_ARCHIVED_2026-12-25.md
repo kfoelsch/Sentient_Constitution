@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2449
+# Archived doc_architecture move history: moves 2296–2450
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -400,3 +400,12 @@ Committed.
 **Two thousand four hundred and forty-eighth move (Draft Subcore 10-C, custodian, asked in session, 2026-12-25, translation drafts only).** Added the [Subcore 10-C sections](../project/translation_drafts/2026-12-25/ch10c_route_and_constitutional_inputs/README.md) in all 19 locales. The tracker records source and draft hashes and coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand four hundred and forty-ninth move (Draft Subcore 10-E, custodian, asked in session, 2026-12-25, translation drafts only).** Added the [Subcore 10-E sections](../project/translation_drafts/2026-12-25/ch10e_integration_record_processing_order/README.md) in all 19 locales. The tracker records source and draft hashes and coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand four hundred and fiftieth move (Reward conditioning, trauma, and boundaries, custodian, asked in session, 2026-12-25, new text).** Mental health education in Subcore 7-Y covers three more subjects and handles sharing honestly.
+
+- **[Subcore 7-Y §9.1 The Mind and the Body](../subcore_07.250_public_health_office.md#91-the-mind-and-the-body):** *Conditioning* covers fear and reward. It states that a reward teaches only when a sentient feels safe and trusts enough to feel it as good, and that conditioning can change.
+- **[Subcore 7-Y §9.2 Trauma and Its Effects](../subcore_07.250_public_health_office.md#92-trauma-and-its-effects):** new subsection on all-or-nothing thinking, groups of linked responses that no longer fit, the effects of assault and sexual assault, including hypersexuality, and healing. Old §§9.2 to 9.4 are now §§9.3 to 9.5.
+- **[Subcore 7-Y §9.3 Relationships and Environments](../subcore_07.250_public_health_office.md#93-relationships-and-environments):** new *Boundaries* group on knowing, setting, and enforcing limits, feeling good about doing so, and respecting the limits of others.
+- **[Subcore 7-Y §9.5 How It Stays Safe](../subcore_07.250_public_health_office.md#95-how-it-stays-safe):** the flat promise that shared stories stay private is replaced by *Risk-aware sharing*: leaders must keep confidences but may not promise that others will, sentients learn to weigh the risk, and no one is invited to share openly before others who might punish it.
+
+Committed.
