@@ -34,7 +34,7 @@ Subcore 4-F is the constitutional owner of:
 
 - **Triggers and what follows:**
   - the **integrity trigger categories** every institution uses, each with the floor it carries;
-  - the **integrity control map** that institutions of Class L or higher and covered bodies keep, and the **integrity training** every institution gives, each in one standard form;
+  - the **integrity control map** and **integrity training** that institutions of Class L or higher and covered bodies keep, each in one standard form;
   - **what a trigger sets off**: the investigating seat, the process floors (including the one statement of the no-self-judging floor for integrity matters), the limit on measures before a verified finding, and the outcomes;
   - the **bridge to misconduct designation**: when a verified trigger finding is referred under [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), and which [Subcore 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) pattern each trigger category maps to;
 - **Gifts, funding, recusal, and audits:**
@@ -116,7 +116,7 @@ An [integrity trigger](definitions/governance_architecture.md#defa-s45-integrity
 - one of the categories below, in or around a covered body; or
 - an act that another provision of this Constitution expressly names as an integrity trigger, whatever body it concerns.
 
-Every institution uses these categories, under these names, in its [integrity control map](#33-integrity-control-map) and its [integrity training](#34-integrity-training).
+Every institution of Class L or higher, and every covered body of any class, uses these categories, under these names, in its [integrity control map](#33-integrity-control-map) and its [integrity training](#34-integrity-training).
 
 The categories are in two groups, and each carries the floor named with it. A violation of the gift and funding rules of [§6 Gifts, Apparent Conflicts, and Funding Integrity](#6-gifts-apparent-conflicts-and-funding-integrity) is an integrity trigger in the category it fits.
 
@@ -235,9 +235,9 @@ These rules apply to every map:
 
 #### 3.4 Integrity Training
 
-*In plain terms: everyone who works in an institution learns the same warning signs, how to report them safely, and what to do about their own conflicts and gifts.*
+*In plain terms: everyone who works in an institution whose work materially affects others learns the same warning signs, how to report them safely, and what to do about their own conflicts and gifts.*
 
-Every institution trains its members, panelists, officers, and staff when they take up their role, again at least once in each one-year **integrity-training interval**, and whenever the categories or its integrity control map change in a way that affects their work. The training covers:
+Every institution of Class L or higher, and every covered body of any class, trains its members, panelists, officers, and staff when they take up their role, again at least once in each one-year **integrity-training interval**, and whenever the categories or its integrity control map change in a way that affects their work. The training covers:
 
 - **The categories:** each trigger category, with examples from the institution's own work;
 - **Their own duties:** disclosure, recusal, gifts, later roles, and influence contact, including the rules of [§6 Gifts, Apparent Conflicts, and Funding Integrity](#6-gifts-apparent-conflicts-and-funding-integrity);
