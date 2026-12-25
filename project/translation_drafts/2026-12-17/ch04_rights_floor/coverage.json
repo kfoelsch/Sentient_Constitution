@@ -6964,32 +6964,108 @@
       "source_anchor": "#article-iv-right-to-sentient-centered-education",
       "source_file_sha256": "65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc",
       "source_section_sha256": "21b2a1ffbfc388901514852c411435546146c8b7486612a9698c230b2ab1edb5",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-right-to-sentient-centered-education/ar.md",
+          "draft_sha256": "9ecb0761e108401d473e748ef8d8ffe3d9885fd019a5b906b31711ef78903795"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-right-to-sentient-centered-education/bn.md",
+          "draft_sha256": "aa5bc65e2cadb47c056085907433b74468a821733d58e70164548b307fc7c2e6"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-right-to-sentient-centered-education/es.md",
+          "draft_sha256": "d531e7344fa1e874ecc2310eb4c8b3e8e247c54e4818ed5505263b9e4f7d37dd"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-right-to-sentient-centered-education/fa.md",
+          "draft_sha256": "31b8caaf5068c3a1cdb6c8125066c51a375cd2554b8dc123c1bae7f7d9ea416c"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-right-to-sentient-centered-education/fr.md",
+          "draft_sha256": "32fd847b42c1f08865a91edffaf736c320c9fc0e27d0aafb358e8624012c9d17"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-right-to-sentient-centered-education/hi.md",
+          "draft_sha256": "94ab7eaccd7d4309d9fb89a6b259fb7d2c2ed18f7d3f12ae4ecafb33aa67d2ea"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-right-to-sentient-centered-education/id.md",
+          "draft_sha256": "c6734e47607b7ef6c9f613ae01714ae7ed3127537aba60f379d6b49b6353ee5b"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-right-to-sentient-centered-education/ja.md",
+          "draft_sha256": "8af2151c4f8a18c2ad0ba39489726a05ea6aa153edbd8b43feeef4b7ac95e607"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-right-to-sentient-centered-education/ko.md",
+          "draft_sha256": "d937d549d919a6c3e6102920fc774b6410471e9544649e6753261bb704b3ab40"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-right-to-sentient-centered-education/mr.md",
+          "draft_sha256": "3297a766632099cddd7422d9ab22ccd6b9c40fd018fcb34ddb8cbddf32a8fbd4"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-right-to-sentient-centered-education/pt.md",
+          "draft_sha256": "ebb42872ac699f7516dd0b44d0bd0e96837f5d3f064a2ee64b663cce01ae4ea3"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-right-to-sentient-centered-education/ru.md",
+          "draft_sha256": "87876955aaec47b4a18cabaffd4739f338281edd0516a90a6c8812dcf27eb075"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-right-to-sentient-centered-education/ta.md",
+          "draft_sha256": "83edba018ed2f3aeb637f569c118f0ee73b97827e7aea62ec40af7514d231231"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-right-to-sentient-centered-education/te.md",
+          "draft_sha256": "0f52840f0667b07aeac7209165d9a1c2a4dfe8d346e9c0308409f046676531fc"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-right-to-sentient-centered-education/th.md",
+          "draft_sha256": "bd603a92873b10dd1bd0c6c2000418a2253caa68783fa6638e180f2d25a1228c"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-right-to-sentient-centered-education/tr.md",
+          "draft_sha256": "6a8755f0e9ff6e9a31d59fb7956f416812f8662cbfcb491d94a5402af0318499"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-right-to-sentient-centered-education/ur.md",
+          "draft_sha256": "34cd0a8d748a73eac40fd63cb72b57464160788988cac68323ee308b7917cf1d"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-right-to-sentient-centered-education/vi.md",
+          "draft_sha256": "3d6d639d19276f5c85fea83e2863755b681ec6061ac0c3eaf90b58b0cda1db66"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iv-right-to-sentient-centered-education/zh.md",
+          "draft_sha256": "25e72cc4e537df2d44027f0254934ca6bf2819e20f826a4d84f543e1761bcc7c"
+        }
+      }
     },
     "article-iv-a-equal-educational-access": {
       "source_file": "core_04.000_rights_part_a.md",
