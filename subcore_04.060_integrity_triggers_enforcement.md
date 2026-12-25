@@ -181,7 +181,7 @@ These categories cover benefits and funding used as influence:
   - [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*): offering, giving, or routing a gift, benefit, or future role tied to a matter; and
   - [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*): accepting or routing a gift, benefit, or future role tied to a matter;
 - **Funding steering** ([Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*)): using funding, budget, or payment to steer a covered body; and
-- **Selection-funding circumvention** ([Chapter Twenty §3.2.4 Selection-Funding Boundaries](core_20.000_governance.md#324-selection-funding-boundaries)): getting around the selection-funding boundaries.
+- **Selection-funding circumvention** ([Chapter Twenty §3.2.4 Selection-Funding Boundaries](core_20.000_governance.md#324-selection-funding-boundaries)): breaking or evading the limits on money given or spent to influence who is selected for office, such as giving more than the cap, giving in another's name, or passing on money from a source that may not give.
 
 <a id="322-barred-approaches"></a>
 
