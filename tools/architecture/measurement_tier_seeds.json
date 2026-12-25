@@ -313,7 +313,7 @@
       "tier_depth": "primary_secondary",
       "status": "approved"
     },
-    "Protected Characteristic Proxying and Disparate Impact": {
+    "Protected Characteristic Proxying and Unequal Impact": {
       "ch00_category": "3.4 Participation",
       "tier_depth": "full",
       "status": "approved"
@@ -341,6 +341,11 @@
     "Surveillance Boundary": {
       "ch00_category": "3.4 Participation",
       "tier_depth": "primary_secondary",
+      "status": "approved"
+    },
+    "Environmental Stress Share": {
+      "ch00_category": "3.3 Continuity",
+      "tier_depth": "primary_only",
       "status": "approved"
     },
     "Epistemic Integrity": {

@@ -173,7 +173,7 @@ Subcore 3-H is the home of the Participation measurement family. [Preamble §2 M
 |---|---|---|
 | Voice and representation | Do affected sentients have a say that can change outcomes, in proportion to their stake? | Tests the [Primary failure](#participation-constitutional-c) of this leg through [Stakeholder Weight](collective_choice_and_association.md#defp-s62-stakeholder-weight), [Binding Stakeholder Choice](collective_choice_and_association.md#defp2-binding-stakeholder-choice), and [Contestability](accountability_and_redress.md#defa-s17-contestability) |
 | Honest deliberation and shared spaces | Do sentients have open, unchilled physical, digital, and shared-compute spaces to gather, dissent, and deliberate in good faith? | Guards against venue capture, viewpoint or substrate exclusion, and chilled public discussion through [Assembly](collective_choice_and_association.md#defp-s21-assembly) and [Public and Shared Spaces](collective_choice_and_association.md#defp-s26-public-and-shared-spaces) |
-| Fairness, access, and agency | Are affected sentients treated fairly, able to take part, and able to learn? | Guards against exclusion, disparate impact, and hollow access |
+| Fairness, access, and agency | Are affected sentients treated fairly, able to take part, and able to learn? | Guards against exclusion, unequal impact, and hollow access |
 | Privacy and data stewardship | Do sentients keep control of information about themselves, from when it is collected until it is deleted? | Keeps profiling, the combining of data across systems, and the threat of exposure from silencing sentients' voice |
 
 The detailed how-to-measure rules live on each definition:
@@ -185,7 +185,7 @@ The detailed how-to-measure rules live on each definition:
   - [Public and Shared Spaces](collective_choice_and_association.md#defp-s26-public-and-shared-spaces)
 - **Fairness:**
   - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness)
-  - [Protected Characteristic Proxying and Disparate Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact)
+  - [Protected Characteristic Proxying and Unequal Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact)
 - **Access and agency:**
   - [Accessibility](community_and_fairness.md#defp-i1-accessibility)
   - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency)

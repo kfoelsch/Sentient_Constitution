@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2437
+# Archived doc_architecture move history: moves 2296–2438
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -352,3 +352,5 @@ Committed.
 **Two thousand four hundred and thirty-sixth move (Subcore 7-Y section 5 reordered, custodian, asked in session, 2026-12-25, order only).** [Subcore 7-Y §5 Emergency Thresholds](../subcore_07.250_public_health_office.md#5-emergency-thresholds) now opens with the preventive measures schedule, moved from §5.3 to §5.1. The thresholds are §5.2, certifying a crossing moved from §5.4 to §5.3, and starting early is §5.4. The section's lead now says what a threshold is before the schedule uses the word. No rule changed. Committed.
 
 **Two thousand four hundred and thirty-seventh move (Election-postponement cites follow the new Electoral Office section, 2026-12-25, cites only).** Chapter Eighteen §8 (*Emergencies*) and Subcore 6-A §6.1 (*No Lasting Power and Temporary Continuity Authority*) now cite [Subcore 7-A §6 Emergencies](../subcore_07.010_electoral_office.md#6-emergencies) for the certificate that an emergency makes a fair election impossible. The rule moved there in move 2435, and both still pointed at §5. Committed.
+
+**Two thousand four hundred and thirty-eighth move (Draft Chapter Ten overview, custodian, asked in session, 2026-12-25, translation drafts only).** Added the [Chapter Ten overview sections](../project/translation_drafts/2026-12-25/ch10_standing_assessment/README.md) in all 19 locales. The tracker records source and draft hashes and coverage. Published translations and rules remain unchanged. Committed.

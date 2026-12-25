@@ -4231,8 +4231,8 @@
       "snippet": "ungrouped | Def.C-S10.1 Anti-Capture | - detecting or labeling capture that has already taken hold — that is [System Capture](capture_and_r"
     },
     {
-      "key": "definitions/community_and_fairness.md::0d56ac502ba0",
-      "snippet": "ungrouped | Def.P-S3.2 Protected Characteristic Proxying and Disparate Impact | - neutral-looking rules;"
+      "key": "definitions/community_and_fairness.md::0084cbeaf50a",
+      "snippet": "ungrouped | Def.P-S3.2 Protected Characteristic Proxying and Unequal Impact | - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness)"
     },
     {
       "key": "definitions/community_and_fairness.md::235abae70741",
@@ -4259,20 +4259,12 @@
       "snippet": "ungrouped | Def.P-S3.1 Procedural Fairness | - emergency;"
     },
     {
-      "key": "definitions/community_and_fairness.md::6179f0ed495b",
-      "snippet": "ungrouped | Def.P-S3.5 Substantive Fairness | - disparate impact;"
-    },
-    {
-      "key": "definitions/community_and_fairness.md::864d7e78880f",
-      "snippet": "ungrouped | Def.P-S3.2 Protected Characteristic Proxying and Disparate Impact | - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness"
-    },
-    {
-      "key": "definitions/community_and_fairness.md::8e862b2d829c",
-      "snippet": "ungrouped | Def.P-S3.2 Protected Characteristic Proxying and Disparate Impact | - lawful work;"
-    },
-    {
       "key": "definitions/community_and_fairness.md::9e94586f83b5",
       "snippet": "ungrouped | Def.P-S3 Fairness, Protected Characteristics, and Nondiscrimination | - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairne"
+    },
+    {
+      "key": "definitions/community_and_fairness.md::b034169d2b6e",
+      "snippet": "ungrouped | Def.P-S3.2 Protected Characteristic Proxying and Unequal Impact | - lawful work;"
     },
     {
       "key": "definitions/community_and_fairness.md::c05c0b6bd620",
@@ -4285,6 +4277,10 @@
     {
       "key": "definitions/community_and_fairness.md::e8e3e77dd7d1",
       "snippet": "ungrouped | Def.P-S3.1 Procedural Fairness | - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness)"
+    },
+    {
+      "key": "definitions/community_and_fairness.md::eb3de7aaebef",
+      "snippet": "ungrouped | Def.P-S3.5 Substantive Fairness | - unequal impact on a group;"
     },
     {
       "key": "definitions/community_and_fairness.md::edc842f11566",
@@ -4305,6 +4301,10 @@
     {
       "key": "definitions/community_and_fairness.md::fa3d111987b5",
       "snippet": "ungrouped | Def.P-S3.3 Protected Characteristics | - sex, gender, gender identity, gender expression, sexual orientation, intimate affiliation, or rela"
+    },
+    {
+      "key": "definitions/community_and_fairness.md::fe71118345dc",
+      "snippet": "ungrouped | Def.P-S3.2 Protected Characteristic Proxying and Unequal Impact | - neutral-looking rules;"
     },
     {
       "key": "definitions/corpus_and_authority.md::b6ffb7c1f4e9",

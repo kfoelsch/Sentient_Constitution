@@ -235,7 +235,7 @@ EXPECTED_TOPIC_GROUPS = {'### Def.A-S1 Accountability, Contestability, and Redre
  '### Def.P-S3 Fairness, Protected Characteristics, and Nondiscrimination': ['Def.P-S3.1 Procedural Fairness',
                                                                              'Def.P-S3.2 Protected '
                                                                              'Characteristic Proxying and '
-                                                                             'Disparate Impact',
+                                                                             'Unequal Impact',
                                                                              'Def.P-S3.3 Protected '
                                                                              'Characteristics',
                                                                              'Def.P-S3.4 Protected '

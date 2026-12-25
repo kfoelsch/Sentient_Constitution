@@ -295,7 +295,7 @@ This file is the constitutional owner of definitions on **labor and economic flo
   - [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization),
   - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness),
   - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics),
-  - [Protected Characteristic Proxying and Disparate Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact),
+  - [Protected Characteristic Proxying and Unequal Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact),
   - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency),
   - [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation),
   - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency), and
@@ -326,7 +326,7 @@ This file is the constitutional owner of definitions on **labor and economic flo
 
     **Primary assessment:** Reach substantive adequacy, not formal contractual satisfaction. Apply:
     - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness) to comparable activity;
-    - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics) and [Protected Characteristic Proxying and Disparate Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact) to distributional effects; and
+    - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics) and [Protected Characteristic Proxying and Unequal Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact) to distributional effects; and
     - [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation) and [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) to dependency-pressure analysis.
 
   - **Secondary measure:** co-measures that can defeat compensation adequacy even where contractual terms are met:
@@ -405,7 +405,7 @@ This file is the constitutional owner of definitions on **labor and economic flo
       - comparable practices;
     - distributional effects under:
       - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics); and
-      - [Protected Characteristic Proxying and Disparate Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact); and
+      - [Protected Characteristic Proxying and Unequal Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact); and
     - framings that treat rest and recuperation as optional for synthetic sentients contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion), which are refused.
   - **Secondary measure:** when any of the following is compromised in a way that interferes with real rest — even if rest exists on paper:
     - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency);

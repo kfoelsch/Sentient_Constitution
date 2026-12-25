@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/definition_registry.schema.json",
-  "generated_at": "2026-12-25T20:53:33+00:00",
+  "generated_at": "2026-12-25T21:04:10+00:00",
   "source": "authoritative Chapter Three core files and Chapter Two principle-layer anchors (preamble + Part A)",
   "definition_count": 349,
   "definitions": [
@@ -248,7 +248,7 @@
     {"term":"Proportionality","source_file":"definitions/harm_and_proportionality.md","anchor":"#proportionality","line_start":151,"line_end":193,"category":"independent","cluster_membership":null},
     {"term":"Proportionate Cross-System Support","source_file":"definitions/efficiency_capacity_dependency.md","anchor":"#proportionate-cross-system-support-constitutional","line_start":797,"line_end":893,"category":"semi_independent","cluster_membership":null},
     {"term":"Proposal Publication Integrity","source_file":"definitions/accountability_and_redress.md","anchor":"#proposal-publication-integrity-constitutional","line_start":1037,"line_end":1096,"category":"semi_independent","cluster_membership":null},
-    {"term":"Protected Characteristic Proxying and Disparate Impact","source_file":"definitions/community_and_fairness.md","anchor":"#protected-characteristic-proxying-and-disparate-impact","line_start":377,"line_end":459,"category":"semi_independent","cluster_membership":null},
+    {"term":"Protected Characteristic Proxying and Unequal Impact","source_file":"definitions/community_and_fairness.md","anchor":"#protected-characteristic-proxying-and-unequal-impact","line_start":377,"line_end":459,"category":"semi_independent","cluster_membership":null},
     {"term":"Protected Characteristics","source_file":"definitions/community_and_fairness.md","anchor":"#protected-characteristics-constitutional","line_start":460,"line_end":582,"category":"semi_independent","cluster_membership":null},
     {"term":"Protected Data and Internal-State Publication Constraint","source_file":"definitions/truth_and_publication.md","anchor":"#protected-data-and-internal-state-publication-constraint","line_start":385,"line_end":416,"category":"dependent_cluster","cluster_membership":null},
     {"term":"Protected Internal-State Boundary","source_file":"definitions/privacy_and_information.md","anchor":"#protected-internal-state-boundary-constitutional","line_start":180,"line_end":221,"category":"dependent_cluster","cluster_membership":{"cluster":"Def.C2 Privacy (Informational) — Peer-Level Cluster Head","cluster_file":"definitions/privacy_and_information.md","line":76}},

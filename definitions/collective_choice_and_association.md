@@ -331,7 +331,7 @@ The right is for a sentient who is authentically aligned with the stated purpose
     - classification re-routing that reclassifies workers into categories designed to defeat collective-organization pathways, regardless of formal label;
     - retaliation, surveillance, or targeting of collective-organization activity, consistent with [Protected Reporting Retaliation and Access Interference](accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference) and [Article XXVII-A](../core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*);
     - platform-design or compute-access gating that materially chills collective-organization activity without satisfying [Chapter Two §7.1 Limitation Discipline](../core_02.000_values_principles.md#71-limitation-discipline) limitations tests; and
-    - retaliation and targeting logic that fails [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics) or [Protected Characteristic Proxying and Disparate Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact).
+    - retaliation and targeting logic that fails [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics) or [Protected Characteristic Proxying and Unequal Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact).
 <a id="collective-organization-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:**

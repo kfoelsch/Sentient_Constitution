@@ -135,7 +135,7 @@ See **Anti-Segmentation Principle**.
     - the coercive effect on sentients, not the weapon-class label ("non-lethal" is not a defense when coercion is present);
     - whether the system's behavior and demands are untrustworthy or arbitrary under [Trustworthiness](stewardship_and_trust.md#defc43-trustworthiness);
     - classification accuracy and failure modes under [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions);
-    - targeting logic under [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics) and [Protected Characteristic Proxying and Disparate Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact); and
+    - targeting logic under [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics) and [Protected Characteristic Proxying and Unequal Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact); and
     - outcome discipline under [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility) for each application.
 <a id="autonomous-coercion-tool-constitutional-c"></a>
 - **What must hold**
@@ -240,7 +240,7 @@ See **Anti-Segmentation Principle**.
   - [Weapons of Mass Harm](force_and_coercion.md#defa46-weapons-of-mass-harm),
   - [Autonomous Lethal System](force_and_coercion.md#defa42-autonomous-lethal-system),
   - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics),
-  - [Protected Characteristic Proxying and Disparate Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact),
+  - [Protected Characteristic Proxying and Unequal Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact),
   - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness), and
   - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality).
 
@@ -280,7 +280,7 @@ See **Anti-Segmentation Principle**.
 
     - the individual's actual conduct at the relevant time, not only a formal class designation;
     - whether a convenient reclassification sweeps protected populations into combatant status;
-    - whether the classification uses [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics) or material proxies under [Protected Characteristic Proxying and Disparate Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact); and
+    - whether the classification uses [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics) or material proxies under [Protected Characteristic Proxying and Unequal Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact); and
     - whether doubt resolves toward non-combatant status, consistent with [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) and [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness).
 
     For autonomous systems, evaluate under [Article XXVI-B](../core_04.040_rights_part_e.md#article-xxvi-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*):

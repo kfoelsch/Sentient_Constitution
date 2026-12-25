@@ -99,6 +99,10 @@ def _in_bullet_scope(rel_path: str) -> bool:
 _VEHICLE_WORD = re.compile(r"(?<![A-Za-z0-9])vehicles?(?![A-Za-z0-9])", re.IGNORECASE)
 _VEHICLE_LITERAL = re.compile(r"hazardous materials and vehicles|motor vehicles?|road vehicles?|electric vehicles?", re.IGNORECASE)
 
+# Ban the phrase **disparate impact**, hyphenated or not (custodian decision, 2026-12-25). Say **unequal impact**, or say what happens: a rule
+# keeps hitting one group harder than others. Enforced on the same files as the salience ban. Old anchors are caught too.
+_DISPARATE_IMPACT = re.compile(r"(?<![A-Za-z0-9])disparate[-\s]+impacts?(?![A-Za-z0-9])", re.IGNORECASE)
+
 # Ban **salience** / **salient** and their forms, hyphenated compounds such as high-salience included (custodian decision, 2026-12-25). It is
 # jargon that hides what is meant: say **important**, **serious**, **high risk**, or **needs special care**, or **attention** for what a system
 # makes sentients notice. Enforced on every scanned file except `doc_architecture.md` (its dated move log), and on the reader-facing files.
@@ -831,6 +835,16 @@ def run_internal_regression_checks() -> None:
     if len(salience_findings) != 2:
         raise RuntimeError(
             "Internal regression failed: 'salience' or 'salient' was not flagged, or 'attention' or code was flagged wrongly.",
+        )
+    disparate_findings = scan_avoid_disparate_impact(
+        "internal-regression.md",
+        "Watch for disparate impact.\n"
+        "Document disparate-impact findings.\n"
+        "An unequal impact is fine, and `disparate impact` in code is documentation.\n",
+    )
+    if len(disparate_findings) != 2:
+        raise RuntimeError(
+            "Internal regression failed: 'disparate impact' was not flagged, or 'unequal impact' or code was flagged wrongly.",
         )
     disinterested_findings = scan_avoid_disinterested(
         "internal-regression.md",
@@ -2042,6 +2056,25 @@ def scan_avoid_salience_family(rel_path: str, text: str) -> list[Finding]:
     return findings
 
 
+def scan_avoid_disparate_impact(rel_path: str, text: str) -> list[Finding]:
+    """Reject **disparate impact** (say **unequal impact**, or say that a rule keeps hitting one group harder than others)."""
+    findings: list[Finding] = []
+    in_fence = False
+
+    for idx, raw in enumerate(text.splitlines(), start=1):
+        if raw.strip().startswith("```"):
+            in_fence = not in_fence
+            continue
+        if in_fence:
+            continue
+        if _DISPARATE_IMPACT.search(re.sub(r"`[^`]*`", "", raw)):
+            findings.append(
+                Finding(file=rel_path, line=idx, rule="avoid-disparate-impact", text=raw.strip()),
+            )
+
+    return findings
+
+
 def scan_review_in_tier_window(rel_path: str, text: str) -> list[Finding]:
     """Reject review of a measure "inside the (matching) tier window" (say **prompt-review window**; the whole tier window is the matter's outer limit, not when review begins)."""
     findings: list[Finding] = []
@@ -2644,6 +2677,7 @@ def report_markdown(run_date: str, scope: list[str], findings: list[Finding]) ->
         "- **`avoid-bullet`:** reject **bullet** / **bullets** / **sub-bullet** → name the thing itself: the rule, condition, provision, or list (BULLET-WORD-01 in `doc_architecture.md`). *Enforced on the numbered `core_*` and `subcore_*` files and the `corpus_*` implementation files only.*",
         "- **`avoid-vehicle`:** reject figurative **vehicle** / **vehicles** (including **institutional vehicle**) → say **entity** for a successor, controlled, or nominee- or shell-held entity, or say that a sentient *used an institution to carry out a violation*; the corpus never defined the word. **Allowed:** the literal sense (*hazardous materials and vehicles*, *motor vehicle*). *Enforced on the same files as `avoid-instrument`.*",
         "- **`avoid-exculpatory-family`:** reject **exculpatory** / **inculpatory** → say what the material shows: that a sentient is not at fault, is less at fault, or is at fault. *Enforced on the same files as `avoid-cure-family`; write the words in backticks when a record must quote them.*",
+        "- **`avoid-disparate-impact`:** reject **disparate impact** (hyphenated or not) → say **unequal impact**, or say that a rule keeps hitting one group harder than others. *Enforced on the same files as `avoid-salience-family`.*",
         "- **`avoid-salience-family`:** reject **salience** / **salient** (including **high-salience**) → say **important**, **serious**, **high risk**, or **needs special care**; say **attention** for what a system makes sentients notice. *Enforced on every scanned file except `doc_architecture.md`, and on the kits, guides, evaluation, and project files that `avoid-instrument` covers.*",
         "- **`review-in-tier-window`:** reject review of a measure, order, hold, stay, or interim decision \"inside the (matching) tier window\" → say **prompt-review window** (the tier window is the matter's outer limit, not when review of a measure in force begins). *Enforced on the same files as `avoid-cure-family`, except the dated move log in `doc_architecture.md`.*",
         "- **`avoid-minima`:** reject **minima** → prefer **requirements**, **floors**, **conditions**, or another context-specific term.",
@@ -2765,6 +2799,7 @@ def main() -> int:
         findings.extend(scan_avoid_exculpatory_family(rel_path, text))
         if rel_path != "doc_architecture.md":  # its dated move log keeps the wording each move used
             findings.extend(scan_avoid_salience_family(rel_path, text))
+            findings.extend(scan_avoid_disparate_impact(rel_path, text))
         if rel_path != "doc_architecture.md":  # its dated move log keeps the wording each move used
             findings.extend(scan_review_in_tier_window(rel_path, text))
         if rel_path != "doc_architecture.md":  # its dated move log keeps the wording each move used
@@ -2806,6 +2841,7 @@ def main() -> int:
                     findings.extend(scan_avoid_verifier(rel_path, load_text(extra)))
                 findings.extend(scan_avoid_vehicle(rel_path, load_text(extra)))
                 findings.extend(scan_avoid_salience_family(rel_path, load_text(extra)))
+                findings.extend(scan_avoid_disparate_impact(rel_path, load_text(extra)))
 
     report = report_markdown(args.date, scope, findings)
     if args.write_evidence:
