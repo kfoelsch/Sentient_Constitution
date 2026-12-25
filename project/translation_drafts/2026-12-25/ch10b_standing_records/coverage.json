@@ -32,6 +32,109 @@
     "zh"
   ],
   "sections": {
+    "chapter": {
+      "source_title": "SUBCORE 10-B: STANDING RECORDS — QUESTION 1, WHAT HAPPENED",
+      "source_anchor": "subcore-10-b-standing-records--question-1-what-happened",
+      "source_section_sha256": "0c1ff0d394dd110732e2a5a0dcfcf96a11ad45acefc6bf2c9f4c0e79efa0763f",
+      "status": "drafted_unreviewed",
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter/ar.md",
+          "draft_sha256": "bc16d01f33657ed3f1994f7e28f60dfbe970aeaa09f8eeda4a44c98a9773a385"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter/bn.md",
+          "draft_sha256": "fb45c5b008325b44b2f4e72f148a8b699c9115042b58883cda2f1578ad78f75f"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter/es.md",
+          "draft_sha256": "25a9e3e096098b59ea75b3d70e84f42b13928c013fced7c3d5b7c74f6627124f"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter/fa.md",
+          "draft_sha256": "7b9106d92a8f4cdd5f333a20b365b88135cf61ce5ff2bd4bc5174bef999b9493"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter/fr.md",
+          "draft_sha256": "e7a7f48bec0770c12a758a2fb59087fcf82dc49d82b14f448756a107365aa8f1"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter/hi.md",
+          "draft_sha256": "26d4673e935a6ffbe1d4e7d4357c2c1260c6ab202f6b9990abb20782fda67cf1"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter/id.md",
+          "draft_sha256": "8742ea3f0b039b82eaa79a4540e801f191a71f0d19846ffb46628aa908b73667"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter/ja.md",
+          "draft_sha256": "b18f7023ab67ac5cc11b003467971b63203cbb12b7bfd620bb01fd1aa87719b8"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter/ko.md",
+          "draft_sha256": "75c15e58a6ece47771e7965fdf621b81edaf4ddcebb3667d6c8cd899d4661e46"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter/mr.md",
+          "draft_sha256": "2ce6ff9e999de22420d7983440060dc5f76b09ff0f0355f636e0f612449b0e54"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter/pt.md",
+          "draft_sha256": "2c490a68d12114e8161f460cf9a2c55f31b67f1ff93e8351458af8e24b30a3ac"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter/ru.md",
+          "draft_sha256": "bf404be38f10de6279a427dfb3e1016e3e9ff65013a952187534856dc35a423d"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter/ta.md",
+          "draft_sha256": "4e0a0edf1aa9cba54093b492078b16004b09283bf623ed0ee863cd2b129e3cde"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter/te.md",
+          "draft_sha256": "e52cd3be70e4a4f83c8412c1c4173f80e9bb7dcceeb1200e4924c0e40f788eec"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter/th.md",
+          "draft_sha256": "f623fb1916d10fea4dc97edb35672d421d76635d13be057fb32790ba6fe5e17b"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter/tr.md",
+          "draft_sha256": "1a309326b08ffb766885420cf5e6ca30ef6e74ded3fb66cd671160e8f455f79e"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter/ur.md",
+          "draft_sha256": "fbaf8b2c01ad47016865fae3cfbb8f66217817fa9065b7bba719c0de2050d25d"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter/vi.md",
+          "draft_sha256": "83a4f83f3a85c7c920b19bdd54bdf1a2e044b94b81e326e93fd759640d3c384a"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter/zh.md",
+          "draft_sha256": "f1d061f79dc78536a1d546cbd8303c4925fc354751d3d56770cb490395c416d5"
+        }
+      }
+    },
     "1": {
       "source_title": "1. Purpose, Role, and Scope",
       "source_anchor": "1-purpose-role-and-scope",
