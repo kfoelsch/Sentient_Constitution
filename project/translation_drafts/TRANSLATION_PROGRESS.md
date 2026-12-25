@@ -7,7 +7,7 @@ evidence and remaining work. Drafts retain source hashes and locale labels.
 At most two English source files may be active across all agents. Release a
 slot after recording the completed scope and gaps. AI-assisted drafts remain
 unreviewed until independent fluent review is recorded through the established
-process. Chapter Three draft passes resumed on 2026-12-15 after the custodian
+process. Chapter Five draft passes are tracked in [the current charter batch](2026-12-25/ch05_charters/README.md). Chapter Three draft passes resumed on 2026-12-15 after the custodian
 asked to continue with subagents. Drafts remain unreviewed and unpublished.
 
 ## Required evaluation for each source

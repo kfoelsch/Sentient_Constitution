@@ -1745,11 +1745,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2113–2216:** Archived 2026-12-23 in [archive/DOC_ARCHITECTURE_MOVES_2113-2216_ARCHIVED_2026-12-23.md](archive/DOC_ARCHITECTURE_MOVES_2113-2216_ARCHIVED_2026-12-23.md) (base commit `52cf7348d`). Entries retain their original wording.
 
-**Historical moves 2217–2330:** Archived 2026-12-24 in [archive/DOC_ARCHITECTURE_MOVES_2217-2330_ARCHIVED_2026-12-24.md](archive/DOC_ARCHITECTURE_MOVES_2217-2330_ARCHIVED_2026-12-24.md) (base commit `2146d1e38`). Entries retain their original wording.
+**Historical moves 2217–2333:** Archived 2026-12-24 in [archive/DOC_ARCHITECTURE_MOVES_2217-2333_ARCHIVED_2026-12-24.md](archive/DOC_ARCHITECTURE_MOVES_2217-2333_ARCHIVED_2026-12-24.md) (base commit `a62fa0782`). Entries retain their original wording.
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
-
-**Two thousand three hundred and thirty-third move (Align Chapter Four tracker hashes, custodian, asked in session, 2026-12-25, translation drafts only).** Aligned 25 section hashes to the heading-local extraction at each pinned source revision, verified against source history. Updated draft metadata and draft hashes where present. Translation text and review status remain unchanged. No rule changed. Committed.
 
 **Two thousand three hundred and thirty-fourth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article X: Self-Determination, Agency, and Participation](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_010_rights_part_b/article-x-self-determination-agency-and-participation/ar.md), [Article XVI-A: Influence-Contact and Lobbying Boundaries](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_020_rights_part_c/article-xvi-a-influence-contact-and-lobbying-boundaries/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
 
@@ -1903,5 +1901,7 @@ No rule changed.
 - **Links:** every link follows.
 
 No rule changed.
+
+**Two thousand three hundred and eighty-third move (Extend Chapter Five translation coverage, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [3.1.1 A Scope Document Kept Under Another Name](project/translation_drafts/2026-12-25/ch05_charters/sections/3.1.1/ar.md), [9.1 Changing the Document](project/translation_drafts/2026-12-25/ch05_charters/sections/9.1/ar.md), [9.2 No Quiet Widening of Scope](project/translation_drafts/2026-12-25/ch05_charters/sections/9.2/ar.md), [9.3 Regular Review](project/translation_drafts/2026-12-25/ch05_charters/sections/9.3/ar.md), [9.4 Adding, Retiring, or Merging Systems](project/translation_drafts/2026-12-25/ch05_charters/sections/9.4/ar.md), [9.5 When the Document and the Practice Disagree](project/translation_drafts/2026-12-25/ch05_charters/sections/9.5/ar.md), [9.6 Keeping Old Versions](project/translation_drafts/2026-12-25/ch05_charters/sections/9.6/ar.md). The Chapter Five tracker records source and draft hashes and locale coverage. Published translations remain unchanged. No rule changed. Committed.
 
 **Next file:** [README.md](README.md)

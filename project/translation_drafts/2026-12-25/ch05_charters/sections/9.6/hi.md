@@ -1,0 +1,10 @@
+<!-- locale: hi -->
+<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
+<!-- canonical-section-sha256: e9c0006669f638f871cf11ad9020e496bc73247a3c51f3c905baa75509f4fd79 -->
+<!-- source-title: 9.6 Keeping Old Versions -->
+<!-- source-anchor: #96-keeping-old-versions -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+#### 9.6 पुराने संस्करण रखना
+
+प्रणाली चार्टर या संस्थागत चार्टर के प्रत्येक संस्करण पर तारीख लिखी जाती है और उसे सुरक्षित रखा जाता है। इस प्रकार कोई कृत्य, प्रमाणन या आधिकारिक अभिलेख उस समय लागू संस्करण के आधार पर आँका जाता है, बाद के संस्करण के आधार पर नहीं।
