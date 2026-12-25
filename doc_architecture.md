@@ -1752,16 +1752,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
 
-**Two thousand four hundred and thirty-ninth move (Emergency sections reorganized, custodian, asked in session, 2026-12-25, order and grouping only).** After a case-by-case review of the emergency sections, four changed. No rule changed.
-
-- **[Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies):** now has six subsections: types and powers, declaring and confirming, emergencies that start automatically, automatic health measures, what is never allowed, and ending, challenge, and afterward.
-- **[Chapter Seventeen §7.3 Starting and Ending a Capacity Emergency](core_17.000_forum_families_escalation_timeliness_support.md#73-starting-and-ending-a-capacity-emergency):** new subsection for rules that sat in §7.2 (*Capacity*). Old §§7.3 to 7.5 are now §§7.4 to 7.6.
-- **[Subcore 7-Y §5.6 Advice During an Emergency](subcore_07.250_public_health_office.md#56-advice-during-an-emergency):** holds the two emergency duties that sat in §9, which is now *Public Guidance*.
-- **[Subcore 6-A §6.5 Ending the Response and Restoring Governance](subcore_06.010_constitutional_lanes.md#65-ending-the-response-and-restoring-governance):** gathers the ending rules from §6.1 and §6.3.
-- **Rule extended:** EMERGENCY-SECTION-01 now states the order for a section that starts or ends an emergency by its own rule.
-
-Committed.
-
 **Two thousand four hundred and fortieth move (Emergency reserve funding and production orders, custodian, asked in session, 2026-12-25, new rules).** Two shared emergency rules now live in Chapter Eighteen §8 (*Emergencies*), and other sections cite them.
 
 - **[Chapter Eighteen §8.6 Unlocking Reserve Funding](core_18.000_assemblies.md#86-unlocking-reserve-funding):** each tier that may declare an emergency keeps an emergency response reserve, held by the Public Reserve Office. An automatic health emergency unlocks it at once. A declaration unlocks what cannot wait, and confirmation unlocks the rest. It pays for the response only.
@@ -1903,5 +1893,7 @@ No limit was dropped. Committed.
 Dated records, archives, and translations keep their wording.
 
 **Two thousand four hundred and eighty-eighth move (Ban *disparate impact*, custodian, asked in session, 2026-12-25, new audit rule).** The phrase joins the do-not-use list in [lexical_guardrails.json](tools/architecture/lexical_guardrails.json), and `make lexical-vocabulary-audit` now rejects it (rule `avoid-disparate-impact`). The plain replacement is *unequal impact*. Def.P-S3.2 is renamed [Protected Characteristic Proxying and Unequal Impact](definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact), and every cite and anchor in the English corpus follows. Its rule and scope are unchanged: what fails is still unequal impact without a good enough reason. Regenerating the definition hierarchy also picked up [Environmental Stress Share](definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share) (move 2296), so its measurement seed is added as the entry already states it: Continuity family, primary measure only. Dated records, archives, and translations keep their wording.
+
+**Two thousand four hundred and eighty-ninth move (Plain wording for the remaining *disparate* uses and for Def.P-S3.2, custodian, asked in session, 2026-12-25, wording only).** Two examples in [CS-8.320](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md) now say that some groups are hit harder or carry more of the burden. [Def.P-S3.2 Protected Characteristic Proxying and Unequal Impact](definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact) now uses plain words for "pretextual neutrality", "proxy discrimination", "correlates", "facial neutrality", and "model opacity" in its plain-terms line, its assessments, and its secondary failure, matching Def.P-S3.3. It names the three tests a justification must meet, as Def.P-S3.3 does. Translations unchanged.
 
 **Next file:** [README.md](README.md)

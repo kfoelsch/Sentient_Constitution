@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2438
+# Archived doc_architecture move history: moves 2296–2439
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -354,3 +354,13 @@ Committed.
 **Two thousand four hundred and thirty-seventh move (Election-postponement cites follow the new Electoral Office section, 2026-12-25, cites only).** Chapter Eighteen §8 (*Emergencies*) and Subcore 6-A §6.1 (*No Lasting Power and Temporary Continuity Authority*) now cite [Subcore 7-A §6 Emergencies](../subcore_07.010_electoral_office.md#6-emergencies) for the certificate that an emergency makes a fair election impossible. The rule moved there in move 2435, and both still pointed at §5. Committed.
 
 **Two thousand four hundred and thirty-eighth move (Draft Chapter Ten overview, custodian, asked in session, 2026-12-25, translation drafts only).** Added the [Chapter Ten overview sections](../project/translation_drafts/2026-12-25/ch10_standing_assessment/README.md) in all 19 locales. The tracker records source and draft hashes and coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand four hundred and thirty-ninth move (Emergency sections reorganized, custodian, asked in session, 2026-12-25, order and grouping only).** After a case-by-case review of the emergency sections, four changed. No rule changed.
+
+- **[Chapter Eighteen §8 Emergencies](../core_18.000_assemblies.md#8-emergencies):** now has six subsections: types and powers, declaring and confirming, emergencies that start automatically, automatic health measures, what is never allowed, and ending, challenge, and afterward.
+- **[Chapter Seventeen §7.3 Starting and Ending a Capacity Emergency](../core_17.000_forum_families_escalation_timeliness_support.md#73-starting-and-ending-a-capacity-emergency):** new subsection for rules that sat in §7.2 (*Capacity*). Old §§7.3 to 7.5 are now §§7.4 to 7.6.
+- **[Subcore 7-Y §5.6 Advice During an Emergency](../subcore_07.250_public_health_office.md#56-advice-during-an-emergency):** holds the two emergency duties that sat in §9, which is now *Public Guidance*.
+- **[Subcore 6-A §6.5 Ending the Response and Restoring Governance](../subcore_06.010_constitutional_lanes.md#65-ending-the-response-and-restoring-governance):** gathers the ending rules from §6.1 and §6.3.
+- **Rule extended:** EMERGENCY-SECTION-01 now states the order for a section that starts or ends an emergency by its own rule.
+
+Committed.

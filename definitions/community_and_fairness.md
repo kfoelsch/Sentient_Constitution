@@ -391,7 +391,7 @@ This file is the constitutional owner of definitions on **community and fairness
 
 <br>
 
-*In plain terms: you cannot dodge nondiscrimination by using a "neutral" rule, correlate, or model feature that still systematically disadvantages protected groups.*
+*In plain terms: you cannot dodge nondiscrimination by using a "neutral" rule, a stand-in fact, or a model input that still keeps putting protected groups at a disadvantage.*
 
 - **What it is**
   - **In scope:**
@@ -417,18 +417,19 @@ This file is the constitutional owner of definitions on **community and fairness
     - stand-in factors; or
     - model inputs.
 
-    **Primary assessment:** Detect:
+    **Primary assessment:** Look for:
     - unequal impact on a protected group, even if no one meant it;
-    - pretextual neutrality;
-    - proxy discrimination through correlates or model features; and
-    - replication of historical disadvantage.
-    Do not treat the absence of an expressly named trait as sufficient where observable group-pattern effects or functional equivalents indicate protected-status burdening.
+    - rules that sound neutral but are an excuse for treating a protected group worse;
+    - stand-ins for a protected trait, such as a related fact or a model input that sorts sentients the same way the trait would; and
+    - rules or models that repeat past patterns of disadvantage.
+
+    A rule does not pass just because it never names a protected trait. If its results, or a stand-in it uses, show that a protected group carries the burden, it still needs a good enough reason.
   - **Secondary measure:** These measures scale nondiscrimination obligations.
     - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness)
     - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics)
     - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality)
 
-    **Secondary assessment:** When evaluating the primary trace, detect neutral-form rules that mainly burden lawful work or protected association without constitutionally sufficient justification, including:
+    **Secondary assessment:** Also look for rules that sound neutral but mainly burden lawful work or protected association, without a reason that meets [Necessity](harm_and_proportionality.md#defa-i6-necessity), [Proportionality](harm_and_proportionality.md#defa-i7-proportionality), and [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness). Check:
     - licensing;
     - zoning;
     - fees;
@@ -437,18 +438,18 @@ This file is the constitutional owner of definitions on **community and fairness
 
     When **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*)-protected conduct is implicated, read with [Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention](community_and_fairness.md#defp-s34-protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention).
   - **Tertiary measure:** [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) — where any of the following substitutes for protected-trait analysis:
-    - neutral-form rules;
-    - model features; or
-    - correlates.
+    - rules that look neutral;
+    - model inputs; or
+    - related facts.
 
-    **Tertiary assessment:** Where operators rely on facial neutrality or model opacity, apply [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) — distinguish durable nondiscrimination from correlate-based evasion.
+    **Tertiary assessment:** Where those running a system answer that its rules are neutral on paper, or that its model cannot be explained, apply [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence). Check whether the system really treats groups fairly over time, or only swaps the protected trait for a stand-in.
 <a id="protected-characteristic-proxying-and-unequal-impact-c"></a>
 - **What must hold**
   - **Primary failure:** building systems so that comparable sentients keep getting, without a good enough reason:
     - worse burdens;
     - lower participation status; or
     - fewer benefits.
-  - **Secondary failure:** pretextual neutrality or proxy features that replicate historical disadvantage contrary to [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness) and **Article VI-C** (*Nondiscrimination*).
+  - **Secondary failure:** using a neutral-sounding excuse, or a stand-in for a protected trait, that repeats past disadvantage, contrary to [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness) and **Article VI-C** (*Nondiscrimination*).
   - **Tertiary failure:** treating “we didn’t name a protected trait” as proof of nondiscrimination when material [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) is observable.
 
 ---
