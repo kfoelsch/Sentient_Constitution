@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2467
+# Archived doc_architecture move history: moves 2296–2468
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -450,3 +450,5 @@ Committed.
 **Two thousand four hundred and sixty-sixth move (Draft Subcore 10-B standing records, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 1, 2, 3, 3.1, 4, 4.1, 4.2 of [Subcore 10-B](../project/translation_drafts/2026-12-25/ch10b_standing_records/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand four hundred and sixty-seventh move (Remove outdated project/MANIFESTO_REVISED.md, custodian, asked in session, 2026-12-25, project draft cleanup).** Removed the superseded parallel draft `project/MANIFESTO_REVISED.md` (last updated in moves 2420–2421 and not linked in [README.md](../README.md)), keeping the signed-off `project/MANIFESTO_DRAFT.md` (now [guides/MANIFESTO.md](../guides/MANIFESTO.md)) (moves 2462 and 2464). Removed `project/MANIFESTO_REVISED.md` from `tools/architecture/custodian_signoff.json` and regenerated [doc_architecture/generated/support_documents_inventory.md](../doc_architecture/generated/support_documents_inventory.md). No rule changed.
+
+**Two thousand four hundred and sixty-eighth move (Draft Subcore 10-B standing records, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 1, 2, 3, 3.1, 4, 4.1, 4.2 of [Subcore 10-B](../project/translation_drafts/2026-12-25/ch10b_standing_records/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
