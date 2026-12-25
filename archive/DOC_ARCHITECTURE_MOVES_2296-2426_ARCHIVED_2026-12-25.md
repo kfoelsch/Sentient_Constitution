@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2425
+# Archived doc_architecture move history: moves 2296–2426
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -309,3 +309,5 @@ The same move refreshed the Chapter Seven §2 grounding labels and the §3.3, §
 **Two thousand four hundred and twenty-fourth move (Group the Public Health Office guarantees, custodian, asked in session, 2026-12-25, layout only).** The custodian found the list of guarantees in [Subcore 7-Y §1](../subcore_07.250_public_health_office.md#1-purpose-role-and-scope) too long and asked for categories with sub-bullets. The seven guarantees now sit under *Care within reach*, *Choice and privacy*, and *Honest advice*, and the two exceptions to free choice are listed separately. No rule changed.
 
 **Two thousand four hundred and twenty-fifth move (Draft Chapter Nine institutional alignment certification, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts of the [Chapter Nine opening and sections](../project/translation_drafts/2026-12-25/ch09_institutional_alignment/README.md) in all 19 locales. The tracker records source and draft hashes, historical comparison, and coverage. The diagram and link destinations are preserved. Published translations and rules remain unchanged. Committed.
+
+**Two thousand four hundred and twenty-sixth move (Draft Chapter Nine Subcore 9-A, custodian, asked in session, 2026-12-25, translation drafts only).** Added the [Subcore 9-A placement and sections](../project/translation_drafts/2026-12-25/ch09a_institution_class/README.md) in all 19 locales. The tracker records source and draft hashes and coverage. Published translations and rules remain unchanged. Committed.

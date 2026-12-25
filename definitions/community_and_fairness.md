@@ -118,18 +118,24 @@ This file is the constitutional owner of definitions on **community and fairness
   - [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion)
   - [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing)
   - [Self-Determination](agency_consent_expression.md#defp44-self-determination)
+  - [Chapter Twenty §6.1 Entitlement and Eligibility](../core_20.000_governance.md#61-entitlement-and-eligibility)
+  - [Subcore 20-C §6 Joining the Electorate](../subcore_20.030_voting_entitlement.md#6-joining-the-electorate)
+  - [Subcore 7-A §4 The Electorate Roll](../subcore_07.010_electoral_office.md#4-the-electorate-roll)
 
 </details>
 
 <br>
 
-*In plain terms: the set of sentients this Constitution actually governs — not a private club, brand, or guest list.*
+*In plain terms: the set of sentients this Constitution actually governs — not a private club, brand, or guest list. Its members are protected from the start; voting comes after a one-year residence period.*
 
 - **What it is**
   - **In scope:**
     - **Covers:** The collective of sentients governed by this Constitution. Chapter Four Rights Floors and **Article XII-B** (*Non-Imposition and Consent in Association*) cooperative norms apply inside this community, consistent with [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing).
     - **Rule:** Rights Floors and applicable cooperative norms cover the sentients this Constitution governs.
-    - **Not a defense:** A private membership list does not define constitutional community membership.
+    - **Community and electorate:** The electorate is the part of the community that may vote. Belonging to the community does not depend on being in the electorate.
+      - **Residence period:** A sentient enters the electorate for **governance voting** after one continuous year in the community, under [Subcore 20-C §6 Joining the Electorate](../subcore_20.030_voting_entitlement.md#6-joining-the-electorate). The wait delays no other right.
+      - **Electorate roll:** The Electoral Office keeps the roll and counts the residence period, under [Subcore 7-A §4 The Electorate Roll](../subcore_07.010_electoral_office.md#4-the-electorate-roll). The roll records who may vote, not who belongs to the community.
+    - **Not a defense:** A private membership list does not define constitutional community membership. Neither does an unfinished residence period or a missing entry on the electorate roll.
   - **Out of scope:** private clubs, brands, guest lists, or other social circles that are not the set of sentients this Constitution actually governs.
 <a id="constitutional-community-a"></a>
 - **How to measure and assess**
