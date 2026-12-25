@@ -1752,8 +1752,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
 
-**Two thousand four hundred and fifty-third move (Draft Subcore 10-F, custodian, asked in session, 2026-12-25, translation drafts only).** Added the [Subcore 10-F sections](project/translation_drafts/2026-12-25/ch10f_standing_integration/README.md) in all 19 locales. The tracker records source and draft hashes and coverage. Published translations and rules remain unchanged. Committed.
-
 **Two thousand four hundred and fifty-fourth move (Healing in plain steps, custodian, asked in session, 2026-12-25, wording).** *Healing is possible* in [Subcore 7-Y §9.2 Trauma and Its Effects](subcore_07.250_public_health_office.md#92-trauma-and-its-effects) now explains what a trigger is and sets out what a sentient can learn, and how care helps, in separate sentences. Committed.
 
 **Two thousand four hundred and fifty-fifth move (Draft Subcore 10-B standing records, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 1, 2, 3, 3.1, 4, 4.1, 4.2 of [Subcore 10-B](project/translation_drafts/2026-12-25/ch10b_standing_records/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
@@ -1898,5 +1896,7 @@ No corpus text or audit rules changed.
 - **What stays local:** [CI-6.210 §2](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-2-institutional-owner-files-and-named-routes) keeps the named role holders, a training log, local records, and escalation paths. The shared anti-capture control stack in CJS-3.110 §6 now says it carries out the map. Committed.
 
 **Two thousand five hundred and second move (Draft Chapter Twelve violation consequences, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 4.5.6, 4.5.7, 4.5.8, 4.5.9, 4.5.10, 4.6 of [Chapter Twelve violation consequences](project/translation_drafts/2026-12-25/ch12_violation_consequences/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and third move (Number the groups in Subcore 4-F §3.1, custodian, asked in session, 2026-12-25, layout only).** [Subcore 4-F §3.1](subcore_04.060_integrity_triggers_enforcement.md#31-inside-a-body) now has numbered subsections: §3.1.1 *Office*, §3.1.2 *Capture of Process*, and §3.1.3 *Records and Reporting*, each with a plain-terms line and a lead-in. The categories and their floors are unchanged. Committed.
 
 **Next file:** [README.md](README.md)

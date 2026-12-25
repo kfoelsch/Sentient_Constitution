@@ -124,19 +124,42 @@ The categories are in two groups, and each carries the floor named with it. A vi
 
 *In plain terms: these are failures by the sentients who hold a seat, run a process, or handle official records and reports.*
 
-These categories cover misuse of a seat, a process, or an official record:
+These categories cover misuse of a seat, a process, or an official record.
 
-- **Office:**
-  - **Corruption:** use of a seat or office for private gain ([Article XV-C](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*));
-  - **Self-dealing:** deciding or acting on a matter in which the actor holds an undisclosed stake ([Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*));
-- **Capture of process:**
-  - **Procurement capture:** steering a procurement toward a party ([Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*));
-  - **Assurance capture:** capture of an audit, review, or certification ([Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*));
-  - **Procedural gaming:** using vacancies, rotation, or recusal to stall a body or control it covertly ([Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*));
-  - **Pretextual removal:** using removal, an interim hold, restructuring, or redesign to defeat independence, end a pending review, retaliate for dissent, or narrow challenge rights ([Article XV-C](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*), its anti-pretext floor);
-- **Records and reporting:**
-  - **Fraud:** falsifying an Act Record, a register entry, a filing, a count, or a result ([Record Integrity](definitions/accountability_and_redress.md#defa-s118-record-integrity)); and
-  - **Reporting suppression:** blocking, delaying, or punishing a report of any trigger ([Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) and [Protected Reporting Retaliation and Access Interference](definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference)).
+<a id="311-office"></a>
+
+##### 3.1.1 Office
+
+*In plain terms: someone uses their position for themselves.*
+
+These categories cover a sentient who holds a seat or office:
+
+- **Corruption:** use of a seat or office for private gain ([Article XV-C](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*)); and
+- **Self-dealing:** deciding or acting on a matter in which the actor holds an undisclosed stake ([Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*)).
+
+<a id="312-capture-of-process"></a>
+
+##### 3.1.2 Capture of Process
+
+*In plain terms: the steps that should keep a body honest are bent toward one side.*
+
+These categories cover how a body buys, checks, runs, and staffs its work:
+
+- **Procurement capture:** steering a procurement toward a party ([Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*));
+- **Assurance capture:** capture of an audit, review, or certification ([Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*));
+- **Procedural gaming:** using vacancies, rotation, or recusal to stall a body or control it covertly ([Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*)); and
+- **Pretextual removal:** using removal, an interim hold, restructuring, or redesign to defeat independence, end a pending review, retaliate for dissent, or narrow challenge rights ([Article XV-C](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*), its anti-pretext floor).
+
+<a id="313-records-and-reporting"></a>
+
+##### 3.1.3 Records and Reporting
+
+*In plain terms: someone falsifies what is written down, or stops others from speaking up.*
+
+These categories cover the evidence and reports that let others see a failure:
+
+- **Fraud:** falsifying an Act Record, a register entry, a filing, a count, or a result ([Record Integrity](definitions/accountability_and_redress.md#defa-s118-record-integrity)); and
+- **Reporting suppression:** blocking, delaying, or punishing a report of any trigger ([Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) and [Protected Reporting Retaliation and Access Interference](definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference)).
 
 <a id="32-influence-on-a-body"></a>
 

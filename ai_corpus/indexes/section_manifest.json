@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-25T22:14:01+00:00",
+  "generated_at": "2026-12-25T22:21:07+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1261,21 +1261,24 @@
       ]
     },
     "subcore_04.060_integrity_triggers_enforcement.md": {
-      "total_lines": 444,
+      "total_lines": 467,
       "sections": [
-        {"header":"SUBCORE 4-F: INTEGRITY TRIGGERS AND ENFORCEMENT","level":1,"line_start":2,"line_end":444,"anchor":"#subcore-4-f-integrity-triggers-and-enforcement"},
+        {"header":"SUBCORE 4-F: INTEGRITY TRIGGERS AND ENFORCEMENT","level":1,"line_start":2,"line_end":467,"anchor":"#subcore-4-f-integrity-triggers-and-enforcement"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":48,"anchor":null},
         {"header":"2. Why Integrity Rules Are the Same Everywhere","level":3,"line_start":49,"line_end":88,"anchor":null},
-        {"header":"3. Integrity Trigger Categories","level":3,"line_start":89,"line_end":198,"anchor":"#3-integrity-trigger-categories"},
-        {"header":"3.1 Inside a Body","level":4,"line_start":123,"line_end":142,"anchor":"#31-inside-a-body"},
-        {"header":"3.2 Influence on a Body","level":4,"line_start":143,"line_end":163,"anchor":"#32-influence-on-a-body"},
-        {"header":"3.3 Integrity Control Map","level":4,"line_start":164,"line_end":183,"anchor":"#33-integrity-control-map"},
-        {"header":"3.4 Integrity Training","level":4,"line_start":184,"line_end":198,"anchor":"#34-integrity-training"},
-        {"header":"4. What a Trigger Sets Off","level":3,"line_start":199,"line_end":268,"anchor":"#4-what-a-trigger-sets-off"},
-        {"header":"5. When a Trigger Becomes Misconduct","level":3,"line_start":269,"line_end":310,"anchor":"#5-when-a-trigger-becomes-misconduct"},
-        {"header":"6. Gifts, Apparent Conflicts, and Funding Integrity","level":3,"line_start":311,"line_end":367,"anchor":"#6-gifts-apparent-conflicts-and-funding-integrity"},
-        {"header":"7. Recusal Failures and Review Routing","level":3,"line_start":368,"line_end":402,"anchor":"#7-recusal-failures-and-review-routing"},
-        {"header":"8. Disclosure Audits","level":3,"line_start":403,"line_end":444,"anchor":"#8-disclosure-audits"}
+        {"header":"3. Integrity Trigger Categories","level":3,"line_start":89,"line_end":221,"anchor":"#3-integrity-trigger-categories"},
+        {"header":"3.1 Inside a Body","level":4,"line_start":123,"line_end":165,"anchor":"#31-inside-a-body"},
+        {"header":"3.1.1 Office","level":5,"line_start":131,"line_end":141,"anchor":"#311-office"},
+        {"header":"3.1.2 Capture of Process","level":5,"line_start":142,"line_end":154,"anchor":"#312-capture-of-process"},
+        {"header":"3.1.3 Records and Reporting","level":5,"line_start":155,"line_end":165,"anchor":"#313-records-and-reporting"},
+        {"header":"3.2 Influence on a Body","level":4,"line_start":166,"line_end":186,"anchor":"#32-influence-on-a-body"},
+        {"header":"3.3 Integrity Control Map","level":4,"line_start":187,"line_end":206,"anchor":"#33-integrity-control-map"},
+        {"header":"3.4 Integrity Training","level":4,"line_start":207,"line_end":221,"anchor":"#34-integrity-training"},
+        {"header":"4. What a Trigger Sets Off","level":3,"line_start":222,"line_end":291,"anchor":"#4-what-a-trigger-sets-off"},
+        {"header":"5. When a Trigger Becomes Misconduct","level":3,"line_start":292,"line_end":333,"anchor":"#5-when-a-trigger-becomes-misconduct"},
+        {"header":"6. Gifts, Apparent Conflicts, and Funding Integrity","level":3,"line_start":334,"line_end":390,"anchor":"#6-gifts-apparent-conflicts-and-funding-integrity"},
+        {"header":"7. Recusal Failures and Review Routing","level":3,"line_start":391,"line_end":425,"anchor":"#7-recusal-failures-and-review-routing"},
+        {"header":"8. Disclosure Audits","level":3,"line_start":426,"line_end":467,"anchor":"#8-disclosure-audits"}
       ]
     },
     "subcore_04.070_adoption_transition_architecture.md": {
