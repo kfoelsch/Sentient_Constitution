@@ -84,7 +84,7 @@ Subcore 7-Y is the constitutional owner of **population health monitoring and ea
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Two §4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) (2.000 §4).
+- Upstream: [Chapter Two §3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) (2.000 §3); [Chapter Two §4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) (2.000 §4).
 - Read with: [CI-4.235](corpus_institutions/ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md#ci-4235-collective-public-health-epidemic-response-and-addiction-informed-care) (*Collective public health, epidemic response, and addiction-informed care*).
 
 </details>
@@ -93,12 +93,21 @@ Subcore 7-Y is the constitutional owner of **population health monitoring and ea
 
 *In plain terms: disease does not wait for budgets or elections, and the price of a medicine can decide who lives. An independent office with a steady budget can see an outbreak early, get vaccines out fairly, and keep medicines within reach.*
 
-Epidemics spread faster than ordinary politics moves, and the first days decide how many fall ill. Health warnings are tempting to soften when they are bad news for those in power, and vaccines are tempting to steer toward the connected. Essential medicines can be priced beyond reach when one supplier controls them, and they run short when no one watches supply. Experience with independent public health agencies, pooled vaccine purchasing, essential medicines lists, and reference pricing shows that one office, independent of those who gain from the answer and with steady funding, protects health better and more fairly than ad hoc responses.
+Without an office like this, four things tend to go wrong:
+
+- **Help comes too late:** a disease can spread faster than governments usually act, and the first days decide how many fall ill.
+- **Warnings get softened:** those in power may play down bad news that reflects badly on them.
+- **Vaccines go to the connected:** those with influence may get them before those who need them most.
+- **Medicines cost too much or run out:** a company that is the only supplier can charge more than many can pay, and shortages catch everyone by surprise when no one is watching supply.
+
+One office can guard against all four if it has steady funding and is independent of anyone who gains from its decisions. Experience shows that this protects health better, and more fairly, than improvising in each crisis. That experience comes from independent public health agencies, shared vaccine buying, lists of essential medicines, and setting medicine prices by comparing what others pay.
 
 **Grounded in:**
 
 - Preamble: [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) (**Flourishing** and **Continuity**).
-- Principles: [Chapter Two §4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint).
+- Principles:
+  - [Chapter Two §3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim); and
+  - [Chapter Two §4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint).
 - Chapter Four (*Foundational Rights*):
   - **Article III-B** (*Bodily-Maintenance and Healthcare Access*);
   - **Article III-F** (*Safe Products and Health Information*); and
