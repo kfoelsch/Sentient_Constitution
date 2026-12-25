@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2217–2305
+# Archived doc_architecture move history: moves 2217–2306
 
 Archived on 2026-12-24 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -216,3 +216,5 @@ No definition or rule changed.
 - **Labels:** four places glossed Class C as *coordination dependency*, which is a dependency type and not a system class. They now say *wide-impact, non-critical*, the title of Class C since move 2297. CF-16.405 §8 glossed Class A and Class B the same way, and now uses their titles too.
 
 **Two thousand three hundred and fifth move (Name System Alignment Certification among the duties in Subcore 8-A §7.1, custodian, asked in session, 2026-12-24, wording only).** [Subcore 8-A §7.1](../subcore_08.010_system_classification.md#71-duties-by-system-class) now has a certification row in its summary table and a certification entry for each system class. They restate the depth in Subcore 8-A §8.2 and the intervals in Chapter Seventeen §5 (*Review cadence*), which stay the owners. The sources for each duty are grouped in one list. No duty changed.
+
+**Two thousand three hundred and sixth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article I-C: Intergenerational Responsibility](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/ar.md), [Article XXXIII-C: Rights-Floor Attainment Path, Priorities, and Measurement](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.

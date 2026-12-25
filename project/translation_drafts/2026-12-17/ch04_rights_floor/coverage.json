@@ -9428,32 +9428,108 @@
       "source_anchor": "#article-ix-b-experiential-and-derived-data-rights",
       "source_file_sha256": "c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a",
       "source_section_sha256": "7f7c20e3d0ef7347849c5a797811d961187430a08048ea6ee704963ee5717fcd",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-b-experiential-and-derived-data-rights/ar.md",
+          "draft_sha256": "1c5d854efdc72986d576c8deceadf8fc04b72eb0242f10690bf6d5e835cee613"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-b-experiential-and-derived-data-rights/bn.md",
+          "draft_sha256": "2015d8478ba3642b0b90e188c8406fdc34a816c35b89f0b58361ffcf46f6fada"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-b-experiential-and-derived-data-rights/es.md",
+          "draft_sha256": "6e70b7a4635547982fa9aa2feb0267016d55a57a24b08d44698b053e23979024"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-b-experiential-and-derived-data-rights/fa.md",
+          "draft_sha256": "f0a1810c3292ef64a964ee4ec6929c4ec1c0e265a0da489b4847e7fdd01e45c4"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-b-experiential-and-derived-data-rights/fr.md",
+          "draft_sha256": "a97fc2f3c3aaae29a8128252ea433624b18bbf1fc025637c87d493a0a414e966"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-b-experiential-and-derived-data-rights/hi.md",
+          "draft_sha256": "cd5b8874d1f45876220d78f17f8772eec693b25f69fd49b9e837d4c73accef62"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-b-experiential-and-derived-data-rights/id.md",
+          "draft_sha256": "105a4ef90ccb588d4a51ccb044aa817869299ec67c218838aac4a34ebad77683"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-b-experiential-and-derived-data-rights/ja.md",
+          "draft_sha256": "8e8431d9f6b931a702072fdbfaedefe9224656218db1a1be0b30f37de2140779"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-b-experiential-and-derived-data-rights/ko.md",
+          "draft_sha256": "f45e08621982bbd60d1d3cc6f6524230441432d918927d625bb00b9a3c99baf7"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-b-experiential-and-derived-data-rights/mr.md",
+          "draft_sha256": "bea30267d8ed97ea0b4cb8126f8250400bf1a144429594c06af3d86982bc3e50"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-b-experiential-and-derived-data-rights/pt.md",
+          "draft_sha256": "68927d8237db495a8f854bdc8d7170a77a24782708d64ecaba9c3240bf4b154d"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-b-experiential-and-derived-data-rights/ru.md",
+          "draft_sha256": "332cafe014d82414f4ac323f7966bdf42177bc788603294d4a34e4f3292c2a8d"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-b-experiential-and-derived-data-rights/ta.md",
+          "draft_sha256": "aabaa5c66754704c743ed91f211f7c481c7abba529cf17777b7e4ff46af788cb"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-b-experiential-and-derived-data-rights/te.md",
+          "draft_sha256": "02d73a51bd3ed8ac4a65a763f655783a8e934f28711bff864b3ed4abc9ff3b3d"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-b-experiential-and-derived-data-rights/th.md",
+          "draft_sha256": "e85e56e58f74639da24f4c6cee444ca90553b6e487615a6d27b7c52ab61caa81"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-b-experiential-and-derived-data-rights/tr.md",
+          "draft_sha256": "f6866ffd08df7d606b880af7176e20f870be5b23d8a76c340449a9f969228a2f"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-b-experiential-and-derived-data-rights/ur.md",
+          "draft_sha256": "9eb4a75d4cf8157040309cadfd661f7ede7f88edab18a9a9ef2b630010fc8661"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-b-experiential-and-derived-data-rights/vi.md",
+          "draft_sha256": "ae9af5432217f273b0c3710e905c7f39478625ebece1d010d718670fc816584d"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-b-experiential-and-derived-data-rights/zh.md",
+          "draft_sha256": "4a89dee615329a8300f17898dd88abab6986f5cd85b5e71cf949c860dc86a029"
+        }
+      }
     },
     "article-ix-c-truthful-publication-and-high-impact-publication-limits": {
       "source_file": "core_04.010_rights_part_b.md",
@@ -13826,32 +13902,108 @@
       "source_anchor": "#article-xxx-timely-retrospective-review-and-restorative-alignment",
       "source_file_sha256": "8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5",
       "source_section_sha256": "8d93d8239282558cd6dcdb5de0f0d9b71d38e7a3f2fc86e712ab910e99e54145",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxx-timely-retrospective-review-and-restorative-alignment/ar.md",
+          "draft_sha256": "d6e7a1ad83dbf414414c0518ea0e97365eafe04795c7bb2f959bda619a8c5f1c"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxx-timely-retrospective-review-and-restorative-alignment/bn.md",
+          "draft_sha256": "1a0c1dec2bc9fffb3550a0e1c6e307c21b013dbd39f1d197333670b74d4bb60b"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxx-timely-retrospective-review-and-restorative-alignment/es.md",
+          "draft_sha256": "eab5a5fc2046d43ac0218791bfbdd5070e9e0eebd64bf9f6cdf41cc3ff125501"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxx-timely-retrospective-review-and-restorative-alignment/fa.md",
+          "draft_sha256": "3d0e3a682360fc551d3c0723b2949779118764a525e42cf59e88b6953d6ddebd"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxx-timely-retrospective-review-and-restorative-alignment/fr.md",
+          "draft_sha256": "9cd34aab921331cb7f680b02fc70741b1b53c183fe4398afa9ca4053d1b63b9f"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxx-timely-retrospective-review-and-restorative-alignment/hi.md",
+          "draft_sha256": "aaba38e3584bed08b1fa0e517fc19770b8bb19fa2ec1f07bdc2de8222b7c5f9f"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxx-timely-retrospective-review-and-restorative-alignment/id.md",
+          "draft_sha256": "2b44e30f98cfa4165a02238480d9bffa754c55ff1cb8db4bd41a086d1b7b92fa"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxx-timely-retrospective-review-and-restorative-alignment/ja.md",
+          "draft_sha256": "c3f6d72c2a80dff93f042aaae04c6d832f9f3dbbee92d093b29c6cbb1cd08d26"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxx-timely-retrospective-review-and-restorative-alignment/ko.md",
+          "draft_sha256": "1ac88e55912e3f9dbf9d18bf631dfd77458ae06c5875c07cd2fd0a716808cef1"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxx-timely-retrospective-review-and-restorative-alignment/mr.md",
+          "draft_sha256": "96c0cfe3cdec5e450471f735294a8c16e91007c98ecdb619ad0d54174611e947"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxx-timely-retrospective-review-and-restorative-alignment/pt.md",
+          "draft_sha256": "410a81a71c461e57bd67268955dc265bb23113a4af35a8b74b7011c9f5617d3f"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxx-timely-retrospective-review-and-restorative-alignment/ru.md",
+          "draft_sha256": "1b069ea6d3cdc14ccd1ad086342e207102f83c92f921556942687c8479674ffb"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxx-timely-retrospective-review-and-restorative-alignment/ta.md",
+          "draft_sha256": "63c7a5def6cf509db3456d89a04b9f2feeb0c91b5dacd13c1ad8fdcc818d793b"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxx-timely-retrospective-review-and-restorative-alignment/te.md",
+          "draft_sha256": "292f71411ae6335b4b10f3142b99809be90dfe49527caadc4d2f8b2bbc09f6d1"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxx-timely-retrospective-review-and-restorative-alignment/th.md",
+          "draft_sha256": "72530c9bd02e9cade198bca9746c27125dbe6333c27d3d3df7d9936b49cce83f"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxx-timely-retrospective-review-and-restorative-alignment/tr.md",
+          "draft_sha256": "d3a53c60c465856f7567ff9f6380ecc74e00fddd0dc04f711c6c20ba5f065256"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxx-timely-retrospective-review-and-restorative-alignment/ur.md",
+          "draft_sha256": "69cbd6463cd6198c20711ceca0a5fd704bf59af6c6a44f40893f8b9233c2260d"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxx-timely-retrospective-review-and-restorative-alignment/vi.md",
+          "draft_sha256": "31e26d11ab93f151cbcf5240aff96b227b35aac3d0c58aa9ae85b3e48f9a3951"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxx-timely-retrospective-review-and-restorative-alignment/zh.md",
+          "draft_sha256": "ee4d1b4eada9d821ca26a32ca642864fe3b2da2e54c3650791250ab2bdcdeeda"
+        }
+      }
     },
     "article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards": {
       "source_file": "core_04.060_rights_part_g.md",

@@ -1,0 +1,65 @@
+<!-- locale: ur -->
+<!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
+<!-- canonical-section-sha256: 8d93d8239282558cd6dcdb5de0f0d9b71d38e7a3f2fc86e712ab910e99e54145 -->
+<!-- source-title: Article XXX: Timely Retrospective Review and Restorative Alignment -->
+<!-- source-anchor: #article-xxx-timely-retrospective-review-and-restorative-alignment -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+### دفعہ XXX: بروقت سابقہ جائزہ اور بحالی پر مبنی ہم آہنگی
+
+<details>
+<summary><strong><span style="color: #2563eb;">ساتھ پڑھیں</span></strong></summary>
+
+- [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) · XXX-C
+- [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) · XVII-B
+- [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXX-A
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
+
+- [§4](core_02.000_values_principles.md#4-safety-harm-constraint) · [§12](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) · [§14](core_02.030_constitutional_interpretation.md#14-constitutional-interpretation)
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">تعریفیں (O · M · A · C)</span></strong></summary>
+
+- [فیصلہ کاری اور تنازعات کا حل](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [O](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [M](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
+- [طریقۂ کار کی منصفانہ حیثیت](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [بروقت حل](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [Restorative Justice](definitions/accountability_and_redress.md#defa-s122-restorative-justice) · [O](definitions/accountability_and_redress.md#defa-s122-restorative-justice) · [M](definitions/accountability_and_redress.md#restorative-justice-a) · [A](definitions/accountability_and_redress.md#restorative-justice-a) · [C](definitions/accountability_and_redress.md#restorative-justice-c)
+- [Auditability](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [Transparency](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+
+</details>
+
+<br>
+
+*سادہ الفاظ میں: **دفعہ XXX** (*بروقت سابقہ جائزہ اور بحالی پر مبنی ہم آہنگی*) تنازعات کے حل اور جائزے کے لیے حقوق کا کم از کم معیار مقرر کرتی ہے، اور **دفعہ XXIX** (*ثابت شدہ خلاف ورزی کے بعد انصاف*) کی تکمیل کرتی ہے۔ جب ذی حس وجود، نظام یا ادارے آئینی حقوق کے کم از کم معیار پر اختلاف کریں تو جواب ایک منصفانہ، قابلِ استعمال اور قابلِ اعتراض عمل ہونا چاہیے — نہ کہ غیر معینہ تاخیر یا مستقل ہنگامی حالت۔ ہنگامی حالات یا حقوق کے سنگین تنازعات کے بعد نظاموں کو دیانت داری سے پیچھے مڑ کر دیکھنا، قابلِ افشا معلومات ظاہر کرنا، حقوق کے تصادم کو ریکارڈ پر حل کرنا، اور بحالی کو حقیقی تحفظ سے وابستہ رکھنا چاہیے — ایسے اوقات میں جو معاملے کی اہمیت کے مطابق ہوں۔ بروقتی ہر مرحلے پر لازم ہے؛ اس کے بغیر نقصان حل طلب رہنے کے دوران دیگر فرائض بے اثر ہو جاتے ہیں۔*
+
+یہ دفعہ آئینی چہارگانہ کو انصافی اقدامات کے بعد یا ان کے ساتھ، **دفعہ XXIX** (*ثابت شدہ خلاف ورزی کے بعد انصاف*) کے تحت حل کے عمل پر اور §5.1 کے تحت ہنگامی اقدامات پر لاگو کرتی ہے، دو آئینی مقاصد —**فروغ** اور **تسلسل**— کے مطابق، اور مادی داؤ کے لحاظ سے:
+
+- **نگرانی**، سابقہ جائزے اور آڈٹ کے قابل ہونے کے ذریعے (**دفعہ XXX-A** (*سابقہ جائزہ اور افشا*));
+- **شرکت**، حقوق کے تصادم اور بحالی پر مبنی ہم آہنگی کے قابلِ استعمال راستوں کے ذریعے (**دفعہ XXX-B** (*حقوق کے تصادم کا طریقۂ کار اور بحالی پر مبنی ہم آہنگی*));
+- **جوابدہی**، وجوہات پر مبنی ریکارڈ، متناسب تدارک، اور علامتی تلافی سے حقیقی بحالی کی جگہ نہ لینے کے ذریعے (**دفعہ XXX-B** (*حقوق کے تصادم کا طریقۂ کار اور بحالی پر مبنی ہم آہنگی*)).
+
+بروقتی مذکورہ ارکان کو محیط ہے اور ان کا نفاذ کرتی ہے: مادی مسائل کو **دفعہ XXX-C** (*[بروقت حل](definitions/accountability_and_redress.md#defa-s123-timely-resolution) اور تاخیر کے خلاف کم از کم معیار*) کے تحت مادیت کے لحاظ سے مقررہ مدت میں آگے بڑھنا چاہیے۔ اگر جائزہ، تصادم کا حل یا چارہ جوئی بغیر قانونی وجہ کے رک جائے تو شرکت، نگرانی یا جوابدہی کے رسمی ڈھانچے اس دفعہ کی تعمیل نہیں کرتے (بروقتی، باب سوم)۔
+
+ذی حس وجود، نظاموں اور اداروں کے درمیان ایسے تنازعات جو آئینی حقوق کے کم از کم معیار کو متاثر کریں، ایسے عمل کے ذریعے حل کیے جانے کے قابل ہونے چاہییں جو:
+- شفاف ہوں؛
+- منصفانہ ہوں؛
+- بروقت ہوں؛
+- قابلِ اعتراض ہوں؛
+- عملی طور پر قابلِ استعمال ہوں۔
+
+آئینی مفہوم میں [فیصلہ کاری اور تنازعات کا حل](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) **باب سوم** میں *فیصلہ کاری اور تنازعات کا حل* اور *بروقت حل* کے طور پر متعین ہیں، اور *جوابدہی، قابلِ اعتراض ہونا، فیصلہ کاری اور تنازعات کا حل، اجتماعی جوابدہی کی ناکامی، اور ناگزیر حالات* کے مجموعے میں شامل ہیں۔
+
+اختیار کردہ حکمرانی کا نفاذ یہ فراہم کرتا ہے:
+
+- درجہ وار اضافہ؛
+- مداخلت کا تناسب؛
+- ہنگامی حالات کی حدود؛ اور
+- ہر درجے کے لیے مقررہ وقت کی کھڑکیاں۔ [§](definitions/apex_timeliness_leg.md#timeliness-constitutional) [§](core_00.000_preamble.md#constitutional-tetrad) [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) [§](core_00.000_preamble.md#two-constitutional-aims) [§](core_00.000_preamble.md#material-stake) [§](definitions/apex_timeliness_leg.md#timeliness-constitutional) [§](definitions/apex_timeliness_leg.md#timeliness-constitutional-a) [§](definitions/apex_accountability_leg.md#accountability)
