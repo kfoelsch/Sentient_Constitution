@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2469
+# Archived doc_architecture move history: moves 2296–2470
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -454,3 +454,5 @@ Committed.
 **Two thousand four hundred and sixty-eighth move (Draft Subcore 10-B standing records, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 1, 2, 3, 3.1, 4, 4.1, 4.2 of [Subcore 10-B](../project/translation_drafts/2026-12-25/ch10b_standing_records/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand four hundred and sixty-ninth move (Custodian sign-off for Subcore 7-Y, custodian decision, 2026-12-25, sign-off only).** The custodian signed off on [Subcore 7-Y Public Health Office](../subcore_07.250_public_health_office.md#subcore-7-y-public-health-office), covering the whole file as of move 2465. Recorded in `tools/architecture/custodian_signoff.json` under SIGN-OFF-MERGE-01. No rule changed. Committed.
+
+**Two thousand four hundred and seventieth move (Migrate strongest passages from removed MANIFESTO_REVISED.md into project/MANIFESTO_DRAFT.md, custodian, asked in session, 2026-12-25, project draft only).** Folded four selected elements from the removed `project/MANIFESTO_REVISED.md` into `project/MANIFESTO_DRAFT.md` (now [guides/MANIFESTO.md](../guides/MANIFESTO.md)): the supervisor/defect *Systems teach* example and plain-English framing of *sentient* in Section 1, the "Monday morning" home-care walkthrough and brief positive *That choice is the point* vignette in Section 4, and a compact *Foundations* constitutional-sources block at the bottom. No rule changed.
