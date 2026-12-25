@@ -453,7 +453,15 @@ The map says where to start reading. A trigger that another provision names star
 
 *In plain terms: **Article XVI-B** (*Conflicts of Interest, Gifts, and Benefits*) and **Article XVI-C** (*Funding Integrity*) say decision-makers turn down gifts that could buy influence, step aside when a fair-minded observer would doubt them, and are never steered by money. This section says how an institution keeps the registers and logs that make those rules checkable.*
 
-**Gift register:** Each covered body keeps a public gift register. For each benefit offered to a member, panelist, staff member, or officer above a nominal value, it records:
+These rules cover gifts, apparent conflicts, and changes to funding.
+
+<a id="61-gift-register"></a>
+
+#### 6.1 Gift Register
+
+*In plain terms: every gift above a small value that is offered to a decision-maker goes on a public list, whether or not it was accepted.*
+
+Each covered body keeps a public gift register. For each benefit offered to a member, panelist, staff member, or officer above a nominal value, it records:
 
 - who received the offer, who made it, and when;
 - what was offered and its estimated value;
@@ -462,32 +470,68 @@ The map says where to start reading. A trigger that another provision names star
 
 Entries are made within the 30-day **gift-register entry window**, counted from the offer.
 
-**Gift threshold:** The adopting institution publishes a gift threshold in its own currency and reviews it at least once in each three-year **gift-threshold review period**.
+<a id="62-gift-threshold"></a>
+
+#### 6.2 Gift Threshold
+
+*In plain terms: each institution publishes the value above which a gift may not be accepted, even from someone with no matter before the body, and small gifts from one source are added together.*
+
+The adopting institution publishes a gift threshold in its own currency and reviews it at least once in each three-year **gift-threshold review period**.
 
 - **Default:** until a threshold is published, it is the median local daily wage.
 - **Adding up:** benefits from one source, and from sources acting together or through intermediaries, are added up over the twelve-month **gift-aggregation period** set by [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
 - **Nominal value:** the adopting institution also publishes a nominal value below which no register entry is needed. It must be well below the gift threshold.
 
-**What is not a gift:** The following could not reasonably be seen as given to influence, so they are not barred benefits under **Article XVI-B** (*Conflicts of Interest, Gifts, and Benefits*). That holds only while they could not reasonably be seen that way in the case at hand, and each is still recorded where this section or another rule requires it:
+<a id="63-what-is-not-a-gift"></a>
+
+#### 6.3 What Is Not a Gift
+
+*In plain terms: ordinary pay, personal gifts from family, shared refreshments, and open awards are fine, unless they could buy influence.*
+
+The following could not reasonably be seen as given to influence, so they are not barred benefits under **Article XVI-B** (*Conflicts of Interest, Gifts, and Benefits*). That holds only while they could not reasonably be seen that way in the case at hand, and each is still recorded where this section or another rule requires it:
 
 - ordinary pay, expenses, and benefits from the body itself;
 - gifts from family or close personal friends, given for personal reasons and not connected to any matter. Such gifts are still barred where the giver is an interested party with a pending or foreseeable matter;
 - refreshments and materials offered on equal terms to every participant in a meeting or event; and
 - public awards made openly by a body with no matter before the recipient.
 
-**Apparent-conflict clearance:** A member or panelist who discloses an apparent conflict under **Article XVI-B** (*Conflicts of Interest, Gifts, and Benefits*) recuses unless an independent seat clears the matter.
+<a id="64-apparent-conflict-clearance"></a>
+
+#### 6.4 Apparent-Conflict Clearance
+
+*In plain terms: someone who looks conflicted steps aside unless an independent seat clears them in public.*
+
+A member or panelist who discloses an apparent conflict under **Article XVI-B** (*Conflicts of Interest, Gifts, and Benefits*) recuses unless an independent seat clears the matter.
 
 - **The decision:** the clearance decision is published, names the facts disclosed, and gives reasons.
 - **Challenge:** any party may challenge a cleared member, and a seat other than the one that cleared the member decides the challenge.
 
-**Funding-change log:** Each funder, budget authority, or paying body of a covered body keeps a public funding-change log of every change to that body's funding, with the date, the amount, and the published reason. Entries are made within the gift-register entry window, counted from the change. The log must let a reader see whether a change followed a decision adverse to the funder.
+<a id="65-funding-change-log"></a>
 
-**Filed with the Public Disclosure Office:** Under [Subcore 7-I §4 What It Collects](subcore_07.090_public_disclosure_office.md#4-what-it-collects), and within the gift-register entry window or any shorter time that section sets:
+#### 6.5 Funding-Change Log
+
+*In plain terms: those who fund a decision-making body publish every change to its money and why, so no one can punish a decision by cutting funds unseen.*
+
+Each funder, budget authority, or paying body of a covered body keeps a public funding-change log of every change to that body's funding, with the date, the amount, and the published reason. Entries are made within the gift-register entry window, counted from the change. The log must let a reader see whether a change followed a decision adverse to the funder.
+
+<a id="66-filing-with-the-public-disclosure-office"></a>
+
+#### 6.6 Filing with the Public Disclosure Office
+
+*In plain terms: the gift and funding entries also go to one public office, so they can be compared.*
+
+Under [Subcore 7-I §4 What It Collects](subcore_07.090_public_disclosure_office.md#4-what-it-collects), and within the gift-register entry window or any shorter time that section sets:
 
 - **Gifts:** the covered body files each gift-register entry; and
 - **Funding changes:** whoever keeps the funding-change log files each entry. The covered body reports any change to its funding that the log leaves out, counted from the day it learns of the change.
 
-**Routing:** A violation of these rules:
+<a id="67-when-these-rules-are-violated"></a>
+
+#### 6.7 When These Rules Are Violated
+
+*In plain terms: a violation is handled like any other integrity trigger.*
+
+A violation of these rules:
 
 - is an integrity trigger under [§3 Integrity Trigger Categories](#3-integrity-trigger-categories);
 - is handled under [§4 What a Trigger Sets Off](#4-what-a-trigger-sets-off); and
