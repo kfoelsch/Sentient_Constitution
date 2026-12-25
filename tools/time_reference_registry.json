@@ -112,15 +112,19 @@
     },
     {
       "name": "gift-aggregation period",
-      "owner": "Article XV-A and Subcore 4-B §6"
+      "owner": "Article XVI-B and Subcore 4-F §6"
     },
     {
       "name": "gift-register entry window",
-      "owner": "Subcore 4-B §6"
+      "owner": "Subcore 4-F §6"
     },
     {
       "name": "gift-threshold review period",
-      "owner": "Subcore 4-B §6"
+      "owner": "Subcore 4-F §6"
+    },
+    {
+      "name": "notice-delay limit",
+      "owner": "Subcore 4-F §4"
     },
     {
       "name": "method-review interval",

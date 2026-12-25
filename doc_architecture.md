@@ -1752,8 +1752,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
 
-**Two thousand four hundred and forty-ninth move (Draft Subcore 10-E, custodian, asked in session, 2026-12-25, translation drafts only).** Added the [Subcore 10-E sections](project/translation_drafts/2026-12-25/ch10e_integration_record_processing_order/README.md) in all 19 locales. The tracker records source and draft hashes and coverage. Published translations and rules remain unchanged. Committed.
-
 **Two thousand four hundred and fiftieth move (Reward conditioning, trauma, and boundaries, custodian, asked in session, 2026-12-25, new text).** Mental health education in Subcore 7-Y covers three more subjects and handles sharing honestly.
 
 - **[Subcore 7-Y §9.1 The Mind and the Body](subcore_07.250_public_health_office.md#91-the-mind-and-the-body):** *Conditioning* covers fear and reward. It states that a reward teaches only when a sentient feels safe and trusts enough to feel it as good, and that conditioning can change.
@@ -1888,5 +1886,20 @@ No corpus text or audit rules changed.
 **Two thousand four hundred and ninety-seventh move (Draft Chapter Twelve violation consequences, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 4.4.2, 4.4.3, 4.4.4, 4.4.5 of [Chapter Twelve violation consequences](project/translation_drafts/2026-12-25/ch12_violation_consequences/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand four hundred and ninety-eighth move (Draft Chapter Twelve violation consequences, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 4.4.6, 4.4.7, 4.4.8 of [Chapter Twelve violation consequences](project/translation_drafts/2026-12-25/ch12_violation_consequences/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand four hundred and ninety-ninth move (Close the Subcore 4-F consistency gaps, custodian, asked in session, 2026-12-25, meaning changes and cleanup).** After a second consistency check the custodian asked for all seven gaps to be closed. **Effect on rules**, in [Subcore 4-F](subcore_04.060_integrity_triggers_enforcement.md) unless named:
+
+- **What counts as a trigger:**
+  - **§3, new categories:** procedural gaming, pretextual removal, threats, and closing-window contact are named. The §5 table maps them, and *Disclosure mismatch or pattern*, to a starting misconduct pattern.
+  - **§3, wider scope:** an act that another provision expressly names as an integrity trigger is one, whatever body it concerns. The [Integrity Trigger](definitions/governance_architecture.md#defa-s45-integrity-trigger) definition matches.
+- **Notice:**
+  - **§4, urgency notice:** notice follows the *Notification Urgency* bands, so a public declaration is required only for NU-1. A notice before a verified finding says nothing is proven, and leaves out what would defeat a lawful delay.
+  - **§4, delayed notice:** the delay is capped by a new 14-day **notice-delay limit**, renewable only by an Integrity Forum or its backup, by no more than one further limit at a time.
+- **Gifts, funding, and routing:**
+  - **§6, personal gifts:** the family and close-friend exception ends where the giver has a pending *or foreseeable* matter, as Article XVI-B requires.
+  - **§6 and [Subcore 7-I §4](subcore_07.090_public_disclosure_office.md#4-what-it-collects), funding changes:** the funder files its log entries, and the covered body reports any it leaves out. Subcore 7-I §6 treats a reported but unfiled change as a mismatch.
+  - **§7, Integrity Forum's own panelist:** the dispute goes to **Institutional** forums first, with **Constitutional** forums as backup, under Chapter Sixteen §6.3.
+
+**Matching edits and cleanup:** Article XVI-A (*Offers and threats*) and Chapter Twenty §3.2.4 (*Enforcement*) now route to Subcore 4-F in place of the implementation corpora. §1 has its Purpose, Role, and Subcore scope labels, floors and Trace links are completed, the funding-log clock has a start day, and the time-window registry names the current owners. Committed.
 
 **Next file:** [README.md](README.md)

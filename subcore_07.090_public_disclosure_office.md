@@ -43,7 +43,7 @@ Subcore 7-I is the constitutional owner of **the influence register**, **the rec
 **Scope:** The office:
 
 - **Gathering and publishing:**
-  - collects filings from covered bodies and declarations from interested parties (§4 *What It Collects*);
+  - collects filings from covered bodies and their funders and declarations from interested parties (§4 *What It Collects*);
   - keeps the public influence register (§5 *The Influence Register*);
   - reconciles filings and flags patterns (§6 *Reconciliation and Pattern Flags*);
   - documents major influencers in Essential Records (§7 *Major Influencers*);
@@ -147,7 +147,7 @@ The Public Disclosure Office is an Independent Body and meets [Chapter Seven §3
 
 <strong><span style="color: #2563eb;">Implementation:</span></strong> [Oversight Leg Operations (oDef.2–oDef.6)](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-oversight-leg-operations-odef2odef6).
 
-*In plain terms: the bodies send in what they recorded, and the parties who lobby for pay, for someone else, or for a large organization say what they did. A sentient speaking for their own stake never has to file anything, and neither does a small organization speaking for itself.*
+*In plain terms: the bodies send in what they recorded, those who fund them send in each funding change, and the parties who lobby for pay, for someone else, or for a large organization say what they did. A sentient speaking for their own stake never has to file anything, and neither does a small organization speaking for itself.*
 
 Each filing is made within the 30-day **gift-register entry window** of [Subcore 4-F §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity), counted from the event it records, unless the rule it comes from sets a shorter time.
 
@@ -157,8 +157,10 @@ Each filing is made within the 30-day **gift-register entry window** of [Subcore
 
 - each influence-contact record of [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*);
 - each campaign record of [Article XVI-D](core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*), with its sponsor, funding, method, volume, and number of distinct sentients verified;
-- each gift-register entry and funding-change-log entry of [Subcore 4-F §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity); and
+- each gift-register entry of [Subcore 4-F §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity); and
 - each later role, employment, contract, or benefit that a member, panelist, officer, or staff member takes with an interested party within the cooling-off period of **Article XVI-B** (*Conflicts of Interest, Gifts, and Benefits*), and each clearance given for one.
+
+**Filed by funders:** each funder, budget authority, or paying body of a covered body files each entry of the funding-change log it keeps under Subcore 4-F §6 (*Gifts, Apparent Conflicts, and Funding Integrity*). The covered body reports any change to its funding that the log leaves out, counted from the day it learns of the change.
 
 **Filed by the Electoral Office:** the entries of the [Subcore 7-A §7 Selection-Funding Register](subcore_07.010_electoral_office.md#7-selection-funding-register) that concern an [interested party](definitions/governance_architecture.md#defa-s46-interested-party), under the protected-identity route that register keeps.
 
@@ -179,11 +181,11 @@ Those acting together or through intermediaries declare together, and each names
 
 An adopter may set lower thresholds, and never higher ones. An institution below every threshold that speaks only for its own stake, through its own members and staff, and is not a major influencer, does not declare; the body still records its contact under **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*).
 
-**Power to require:** The office may require a covered body or interested party to file what this section requires, by a published deadline, and obtain the documents its reconciliation needs under [Chapter Seven §6.2 Access to Information](core_07.000_independent_bodies.md#62-access-to-information).
+**Power to require:** The office may require a covered body, its funder, or an interested party to file what this section requires, by a published deadline, and obtain the documents its reconciliation needs under [Chapter Seven §6.2 Access to Information](core_07.000_independent_bodies.md#62-access-to-information).
 
 **Never required to file:** A sentient who speaks only for their own stake, unpaid and for no one else, never files or declares, however often they speak. Using a system to draft, translate, or send their own message does not change this, under the *Assistive use* item of **Article XVI-D** (*Authentic Voices and System-Mediated Influence*). Their contact is recorded only as **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*) requires of the body.
 
-**Scaling:** what a filing must contain scales with material stake. Implementation text may ask for more. It may not exempt a covered body, an Electoral Office entry, or an interested party that this section requires to file.
+**Scaling:** what a filing must contain scales with material stake. Implementation text may ask for more. It may not exempt a covered body, its funder, an Electoral Office entry, or an interested party that this section requires to file.
 
 <a id="5-the-influence-register"></a>
 ### 5. The Influence Register
@@ -227,7 +229,7 @@ The office keeps the **influence register** and publishes it, open to everyone, 
 
 **Reconciliation:** The office matches each declaration with the bodies' filings, and each filing with the declarations, for every interested party that must declare. Each of these is a **mismatch**:
 
-- a contact, gift, or campaign that a body filed and the party did not declare, or that the party declared and no body filed;
+- a contact, gift, or campaign that a body filed and the party did not declare, or that the party declared and no body filed, and a funding change that a body reported and its funder did not file;
 - a declaration or filing that differs from the other in who, when, what was asked or offered, or how much;
 - a filing or declaration not made within the gift-register entry window, or within the final-period window for a contact made in the final decision period; and
 - a contact made in the seven-day closing window before a decision.
