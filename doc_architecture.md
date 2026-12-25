@@ -1749,8 +1749,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
 
-**Two thousand three hundred and forty-sixth move (Define stepping in, in Subcore 8-A §7.1, custodian, asked in session, 2026-12-24, wording only).** The summary table in Subcore 8-A §7.1 (now [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class)) has a *Stepping in* row, but nothing said what the words mean. A definition now follows the table, and the list of sources names CJS-3.125 §14 and CJS-3.135 §23, which already hold the rules under the name *intervention*. No duty changed.
-
 **Two thousand three hundred and forty-seventh move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article I-B: Ecological Footprint and Transparency](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-i-b-ecological-footprint-and-transparency/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
 
 **Two thousand three hundred and forty-eighth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article XII: Assembly, Association, and Cooperative Interaction](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_020_rights_part_c/article-xii-assembly-association-and-cooperative-interaction/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
@@ -1909,5 +1907,13 @@ No rule changed.
 **Two thousand three hundred and ninety-fourth move (Add From SNAFU to SNAFA section to project/MANIFESTO_DRAFT.md, custodian, asked in session, 2026-12-24, project draft only).** Added Section 3 (*From SNAFU to SNAFA*) to [project/MANIFESTO_DRAFT.md](project/MANIFESTO_DRAFT.md) on the inadequacy of GDP, unemployment, and inflation, omitted externalities (pollution, greenhouse gas emissions, and existential risks), and how honest metrics move systems toward full alignment while replacing an opaque priesthood with transparent stewardship; tightened the handoff into Section 4 and renumbered the closing section to Section 5. No rule changed.
 
 **Two thousand three hundred and ninety-fifth move (Tighten Sections 2 and 3 of project/MANIFESTO_DRAFT.md, custodian, asked in session, 2026-12-25, project draft only).** Changed "upward legibility" to "upward transparency" in Section 2 and moved the paragraph on how bad metrics prop up the existing priesthood (and how open metrics invert that dynamic) ahead of the SNAFU-to-SNAFA closing paragraphs in Section 3 of [project/MANIFESTO_DRAFT.md](project/MANIFESTO_DRAFT.md), with a three-word transition ("Under today's gauges,") so "the result is SNAFU" points cleanly back to broken metrics. No rule changed.
+
+**Two thousand three hundred and ninety-sixth move (Move the small-business rule and the published domain map from Subcore 8-A to Subcore 9-A, custodian, asked in session, 2026-12-25, wording only).** The custodian asked to move both to the Institutional Alignment Certification (IAC) subcore, because both are about what organizations do, and to leave the ordinary examples in Subcore 8-A:
+
+- **Subcore 9-A:** the old Subcore 8-A §10 is now [§8](subcore_09.010_institution_class_evaluation_items.md#8-small-businesses-routine-decisions-and-policy-once-rule) (*Small Businesses: Routine Decisions and Policy-Once Rule*), and the old §11.1 is now [§9](subcore_09.010_institution_class_evaluation_items.md#9-published-domain-map) (*Published Domain Map*), with subsections for what the map is for and which entries to publish.
+- **Subcore 8-A:** the old §11.2 is now the closing section, §10 (*Ordinary Application Examples*).
+- **Links:** every link follows.
+
+No rule changed.
 
 **Next file:** [README.md](README.md)

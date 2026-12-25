@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-25T05:18:56+00:00",
+  "generated_at": "2026-12-25T06:06:23+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1906,45 +1906,42 @@
       ]
     },
     "subcore_08.010_system_classification.md": {
-      "total_lines": 831,
+      "total_lines": 773,
       "sections": [
-        {"header":"SUBCORE 8-A: SYSTEM CLASSIFICATION","level":1,"line_start":2,"line_end":831,"anchor":"#subcore-8-a-system-classification"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":24,"line_end":66,"anchor":"#1-purpose-role-and-scope"},
-        {"header":"2. Why Systems Are Classified","level":3,"line_start":67,"line_end":99,"anchor":"#2-why-systems-are-classified"},
-        {"header":"3. How to Classify a System","level":3,"line_start":100,"line_end":199,"anchor":"#3-how-to-classify-a-system"},
-        {"header":"3.1 System Boundaries","level":4,"line_start":126,"line_end":137,"anchor":null},
-        {"header":"3.2 Classification Dimensions","level":4,"line_start":138,"line_end":168,"anchor":"#32-classification-dimensions"},
-        {"header":"3.3 Survival Timeframes","level":4,"line_start":169,"line_end":177,"anchor":null},
-        {"header":"3.4 Operational Criticality Threshold","level":4,"line_start":178,"line_end":184,"anchor":null},
-        {"header":"3.5 Temporal and Systemic Effects","level":4,"line_start":185,"line_end":191,"anchor":null},
-        {"header":"3.6 Adversarial and Strategic Dynamics","level":4,"line_start":192,"line_end":199,"anchor":null},
-        {"header":"4. Finding the System Class","level":3,"line_start":200,"line_end":279,"anchor":null},
-        {"header":"4.1 Risk Line","level":4,"line_start":240,"line_end":259,"anchor":null},
-        {"header":"4.2 The System Classes Compared","level":4,"line_start":260,"line_end":279,"anchor":"#risk-line"},
-        {"header":"5. The System Class Tests","level":3,"line_start":280,"line_end":530,"anchor":"#cs-local-systemic-classification-language"},
-        {"header":"5.1 Class A: Survival-Critical, Foundational, and Irreplaceable Systems","level":4,"line_start":316,"line_end":345,"anchor":null},
-        {"header":"5.2 Class B: Critical, High-Dependency, Systemically Significant Systems","level":4,"line_start":346,"line_end":378,"anchor":null},
-        {"header":"5.3 Class C: Wide-Impact, Non-Critical Systems","level":4,"line_start":379,"line_end":419,"anchor":null},
-        {"header":"5.4 Class L: Local, Limited-Impact, and Non-Critical Systems","level":4,"line_start":420,"line_end":458,"anchor":null},
-        {"header":"5.5 Class P: Personal, Private-Use, Isolated, and Experimental Systems","level":4,"line_start":459,"line_end":518,"anchor":null},
-        {"header":"5.6 Class P Ordinary Community Activity","level":4,"line_start":519,"line_end":530,"anchor":null},
-        {"header":"6. Dependency Types (Dep-A–P)","level":3,"line_start":531,"line_end":561,"anchor":null},
-        {"header":"7. Duties for Each System Class","level":3,"line_start":562,"line_end":584,"anchor":"#7-duties-for-each-system-class"},
-        {"header":"8. Reclassification","level":3,"line_start":585,"line_end":675,"anchor":"#8-reclassification"},
-        {"header":"8.1 When to Reassess a System's Class","level":4,"line_start":605,"line_end":628,"anchor":null},
-        {"header":"8.2 Evaluation Depth for Each System Class","level":4,"line_start":629,"line_end":640,"anchor":null},
-        {"header":"8.3 Moving to a Higher System Class","level":4,"line_start":641,"line_end":654,"anchor":null},
-        {"header":"8.4 Insider Reporting of a Domain Crossing","level":4,"line_start":655,"line_end":675,"anchor":"#84-insider-reporting-of-a-domain-crossing"},
-        {"header":"9. Light Classification Challenge Procedure","level":3,"line_start":676,"line_end":744,"anchor":"#9-light-classification-challenge-procedure"},
-        {"header":"9.1 Where a Challenge Goes","level":4,"line_start":693,"line_end":702,"anchor":"#91-where-a-challenge-goes"},
-        {"header":"9.2 The Operating Party Answers First","level":4,"line_start":703,"line_end":714,"anchor":"#92-the-operating-party-answers-first"},
-        {"header":"9.3 Incomplete, Related, and Repeat Challenges","level":4,"line_start":715,"line_end":725,"anchor":"#93-incomplete-related-and-repeat-challenges"},
-        {"header":"9.4 Operation Continues During a Challenge","level":4,"line_start":726,"line_end":739,"anchor":"#94-operation-continues-during-a-challenge"},
-        {"header":"9.5 Forum Capacity for Waves of Challenges","level":4,"line_start":740,"line_end":744,"anchor":"#95-forum-capacity-for-waves-of-challenges"},
-        {"header":"10. Small Businesses: Routine Decisions and Policy-Once Rule","level":3,"line_start":745,"line_end":774,"anchor":"#10-small-businesses-routine-decisions-and-policy-once-rule"},
-        {"header":"11. Domain Taxonomy and Ordinary Examples","level":3,"line_start":775,"line_end":831,"anchor":"#11-domain-taxonomy-and-ordinary-examples"},
-        {"header":"11.1 Published Domain Map","level":4,"line_start":790,"line_end":813,"anchor":"#111-published-domain-map"},
-        {"header":"11.2 Ordinary Application Examples","level":4,"line_start":814,"line_end":831,"anchor":"#112-ordinary-application-examples"}
+        {"header":"SUBCORE 8-A: SYSTEM CLASSIFICATION","level":1,"line_start":2,"line_end":773,"anchor":"#subcore-8-a-system-classification"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":24,"line_end":65,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why Systems Are Classified","level":3,"line_start":66,"line_end":98,"anchor":"#2-why-systems-are-classified"},
+        {"header":"3. How to Classify a System","level":3,"line_start":99,"line_end":198,"anchor":"#3-how-to-classify-a-system"},
+        {"header":"3.1 System Boundaries","level":4,"line_start":125,"line_end":136,"anchor":null},
+        {"header":"3.2 Classification Dimensions","level":4,"line_start":137,"line_end":167,"anchor":"#32-classification-dimensions"},
+        {"header":"3.3 Survival Timeframes","level":4,"line_start":168,"line_end":176,"anchor":null},
+        {"header":"3.4 Operational Criticality Threshold","level":4,"line_start":177,"line_end":183,"anchor":null},
+        {"header":"3.5 Temporal and Systemic Effects","level":4,"line_start":184,"line_end":190,"anchor":null},
+        {"header":"3.6 Adversarial and Strategic Dynamics","level":4,"line_start":191,"line_end":198,"anchor":null},
+        {"header":"4. Finding the System Class","level":3,"line_start":199,"line_end":278,"anchor":null},
+        {"header":"4.1 Risk Line","level":4,"line_start":239,"line_end":258,"anchor":null},
+        {"header":"4.2 The System Classes Compared","level":4,"line_start":259,"line_end":278,"anchor":"#risk-line"},
+        {"header":"5. The System Class Tests","level":3,"line_start":279,"line_end":529,"anchor":"#cs-local-systemic-classification-language"},
+        {"header":"5.1 Class A: Survival-Critical, Foundational, and Irreplaceable Systems","level":4,"line_start":315,"line_end":344,"anchor":null},
+        {"header":"5.2 Class B: Critical, High-Dependency, Systemically Significant Systems","level":4,"line_start":345,"line_end":377,"anchor":null},
+        {"header":"5.3 Class C: Wide-Impact, Non-Critical Systems","level":4,"line_start":378,"line_end":418,"anchor":null},
+        {"header":"5.4 Class L: Local, Limited-Impact, and Non-Critical Systems","level":4,"line_start":419,"line_end":457,"anchor":null},
+        {"header":"5.5 Class P: Personal, Private-Use, Isolated, and Experimental Systems","level":4,"line_start":458,"line_end":517,"anchor":null},
+        {"header":"5.6 Class P Ordinary Community Activity","level":4,"line_start":518,"line_end":529,"anchor":null},
+        {"header":"6. Dependency Types (Dep-A–P)","level":3,"line_start":530,"line_end":560,"anchor":null},
+        {"header":"7. Duties for Each System Class","level":3,"line_start":561,"line_end":583,"anchor":"#7-duties-for-each-system-class"},
+        {"header":"8. Reclassification","level":3,"line_start":584,"line_end":674,"anchor":"#8-reclassification"},
+        {"header":"8.1 When to Reassess a System's Class","level":4,"line_start":604,"line_end":627,"anchor":null},
+        {"header":"8.2 Evaluation Depth for Each System Class","level":4,"line_start":628,"line_end":639,"anchor":null},
+        {"header":"8.3 Moving to a Higher System Class","level":4,"line_start":640,"line_end":653,"anchor":null},
+        {"header":"8.4 Insider Reporting of a Domain Crossing","level":4,"line_start":654,"line_end":674,"anchor":"#84-insider-reporting-of-a-domain-crossing"},
+        {"header":"9. Light Classification Challenge Procedure","level":3,"line_start":675,"line_end":743,"anchor":"#9-light-classification-challenge-procedure"},
+        {"header":"9.1 Where a Challenge Goes","level":4,"line_start":692,"line_end":701,"anchor":"#91-where-a-challenge-goes"},
+        {"header":"9.2 The Operating Party Answers First","level":4,"line_start":702,"line_end":713,"anchor":"#92-the-operating-party-answers-first"},
+        {"header":"9.3 Incomplete, Related, and Repeat Challenges","level":4,"line_start":714,"line_end":724,"anchor":"#93-incomplete-related-and-repeat-challenges"},
+        {"header":"9.4 Operation Continues During a Challenge","level":4,"line_start":725,"line_end":738,"anchor":"#94-operation-continues-during-a-challenge"},
+        {"header":"9.5 Forum Capacity for Waves of Challenges","level":4,"line_start":739,"line_end":743,"anchor":"#95-forum-capacity-for-waves-of-challenges"},
+        {"header":"10. Ordinary Application Examples","level":3,"line_start":744,"line_end":773,"anchor":"#10-ordinary-application-examples"}
       ]
     },
     "subcore_08.020_system_alignment_certification_evaluation.md": {
@@ -2155,16 +2152,20 @@
       ]
     },
     "subcore_09.010_institution_class_evaluation_items.md": {
-      "total_lines": 334,
+      "total_lines": 411,
       "sections": [
-        {"header":"SUBCORE 9-A: INSTITUTION CLASS AND EVALUATION ITEMS","level":1,"line_start":2,"line_end":334,"anchor":"#subcore-9-a-institution-class-and-evaluation-items"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":34,"anchor":null},
-        {"header":"2. Why the Tests Are the Same for Every Adopter","level":3,"line_start":35,"line_end":67,"anchor":null},
-        {"header":"3. Institution Class Factors","level":3,"line_start":68,"line_end":101,"anchor":"#3-institution-class-factors"},
-        {"header":"4. The Eight Evaluation Items","level":3,"line_start":102,"line_end":193,"anchor":"#4-the-eight-evaluation-items"},
-        {"header":"5. Rights-Floor and Domain Triggers","level":3,"line_start":194,"line_end":248,"anchor":"#5-rights-floor-and-domain-triggers"},
-        {"header":"6. Classification as Steward","level":3,"line_start":249,"line_end":302,"anchor":"#6-classification-as-steward"},
-        {"header":"7. Stewardship Criticality Levels","level":3,"line_start":303,"line_end":334,"anchor":"#7-stewardship-criticality-levels"}
+        {"header":"SUBCORE 9-A: INSTITUTION CLASS AND EVALUATION ITEMS","level":1,"line_start":2,"line_end":411,"anchor":"#subcore-9-a-institution-class-and-evaluation-items"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":39,"anchor":null},
+        {"header":"2. Why the Tests Are the Same for Every Adopter","level":3,"line_start":40,"line_end":72,"anchor":null},
+        {"header":"3. Institution Class Factors","level":3,"line_start":73,"line_end":106,"anchor":"#3-institution-class-factors"},
+        {"header":"4. The Eight Evaluation Items","level":3,"line_start":107,"line_end":198,"anchor":"#4-the-eight-evaluation-items"},
+        {"header":"5. Rights-Floor and Domain Triggers","level":3,"line_start":199,"line_end":253,"anchor":"#5-rights-floor-and-domain-triggers"},
+        {"header":"6. Classification as Steward","level":3,"line_start":254,"line_end":307,"anchor":"#6-classification-as-steward"},
+        {"header":"7. Stewardship Criticality Levels","level":3,"line_start":308,"line_end":335,"anchor":"#7-stewardship-criticality-levels"},
+        {"header":"8. Small Businesses: Routine Decisions and Policy-Once Rule","level":3,"line_start":336,"line_end":365,"anchor":"#8-small-businesses-routine-decisions-and-policy-once-rule"},
+        {"header":"9. Published Domain Map","level":3,"line_start":366,"line_end":411,"anchor":"#9-published-domain-map"},
+        {"header":"9.1 What the Map Is For","level":4,"line_start":381,"line_end":385,"anchor":"#91-what-the-map-is-for"},
+        {"header":"9.2 Entries to Publish","level":4,"line_start":386,"line_end":411,"anchor":"#92-entries-to-publish"}
       ]
     },
     "subcore_09.020_institutional_alignment_certification_evaluation.md": {
@@ -3403,9 +3404,9 @@
       ]
     },
     "definitions/materiality_and_scrutiny.md": {
-      "total_lines": 1169,
+      "total_lines": 1170,
       "sections": [
-        {"header":"DEFINITIONS: MATERIALITY AND SCRUTINY","level":1,"line_start":2,"line_end":1169,"anchor":"#definitions-materiality-and-scrutiny"},
+        {"header":"DEFINITIONS: MATERIALITY AND SCRUTINY","level":1,"line_start":2,"line_end":1170,"anchor":"#definitions-materiality-and-scrutiny"},
         {"header":"Contents","level":3,"line_start":14,"line_end":31,"anchor":null},
         {"header":"Def.C-I27 Materiality Tier","level":3,"line_start":32,"line_end":78,"anchor":"#materiality-tier"},
         {"header":"Def.C-I40 Residual Risk / Misalignment","level":3,"line_start":79,"line_end":103,"anchor":"#residual-risk--misalignment"},
@@ -3414,16 +3415,16 @@
         {"header":"Def.O-I5 Classification-Scaled Governance","level":3,"line_start":199,"line_end":260,"anchor":"#classification-scaled-governance"},
         {"header":"Def.O-I6 Heightened Scrutiny","level":3,"line_start":261,"line_end":344,"anchor":"#heightened-scrutiny"},
         {"header":"Def.O-I7 Operating Party","level":3,"line_start":345,"line_end":413,"anchor":"#operating-party"},
-        {"header":"Def.O-S1 Materiality, Impact, Risk, and Proxy Integrity","level":3,"line_start":414,"line_end":1169,"anchor":"#materiality-semi-independent"},
-        {"header":"Def.O-S1.1 Domain-Specific Materiality","level":4,"line_start":451,"line_end":624,"anchor":"#domain-specific-materiality"},
-        {"header":"Def.O-S1.2 Material","level":4,"line_start":625,"line_end":678,"anchor":"#material"},
-        {"header":"Def.O-S1.3 Material Degradation","level":4,"line_start":679,"line_end":735,"anchor":"#material-degradation"},
-        {"header":"Def.O-S1.4 Material Impact","level":4,"line_start":736,"line_end":803,"anchor":"#material-impact"},
-        {"header":"Def.O-S1.5 Material Risk","level":4,"line_start":804,"line_end":866,"anchor":"#material-risk"},
-        {"header":"Def.O-S1.6 Materiality","level":4,"line_start":867,"line_end":955,"anchor":"#materiality-determination"},
-        {"header":"Def.O-S1.7 Materiality Integrity Constraint","level":4,"line_start":956,"line_end":1014,"anchor":"#materiality-integrity-constraint"},
-        {"header":"Def.O-S1.8 Materiality under Uncertainty","level":4,"line_start":1015,"line_end":1070,"anchor":"#materiality-under-uncertainty"},
-        {"header":"Def.O-S1.9 Proxy Divergence","level":4,"line_start":1071,"line_end":1169,"anchor":"#proxy-divergence"}
+        {"header":"Def.O-S1 Materiality, Impact, Risk, and Proxy Integrity","level":3,"line_start":414,"line_end":1170,"anchor":"#materiality-semi-independent"},
+        {"header":"Def.O-S1.1 Domain-Specific Materiality","level":4,"line_start":451,"line_end":625,"anchor":"#domain-specific-materiality"},
+        {"header":"Def.O-S1.2 Material","level":4,"line_start":626,"line_end":679,"anchor":"#material"},
+        {"header":"Def.O-S1.3 Material Degradation","level":4,"line_start":680,"line_end":736,"anchor":"#material-degradation"},
+        {"header":"Def.O-S1.4 Material Impact","level":4,"line_start":737,"line_end":804,"anchor":"#material-impact"},
+        {"header":"Def.O-S1.5 Material Risk","level":4,"line_start":805,"line_end":867,"anchor":"#material-risk"},
+        {"header":"Def.O-S1.6 Materiality","level":4,"line_start":868,"line_end":956,"anchor":"#materiality-determination"},
+        {"header":"Def.O-S1.7 Materiality Integrity Constraint","level":4,"line_start":957,"line_end":1015,"anchor":"#materiality-integrity-constraint"},
+        {"header":"Def.O-S1.8 Materiality under Uncertainty","level":4,"line_start":1016,"line_end":1071,"anchor":"#materiality-under-uncertainty"},
+        {"header":"Def.O-S1.9 Proxy Divergence","level":4,"line_start":1072,"line_end":1170,"anchor":"#proxy-divergence"}
       ]
     },
     "definitions/privacy_and_information.md": {
@@ -4084,17 +4085,17 @@
       ]
     },
     "corpus_systems/cs_08.305_system_classification_machinery.md": {
-      "total_lines": 504,
+      "total_lines": 507,
       "sections": [
-        {"header":"CS-8.305: System Classification Machinery","level":1,"line_start":2,"line_end":504,"anchor":null},
-        {"header":"CS-8.305 §1 Purpose, Role, and Scope","level":2,"line_start":40,"line_end":138,"anchor":null},
-        {"header":"CS-8.305 §7 Classification Governance, Disclosure, and Challenge","level":2,"line_start":139,"line_end":378,"anchor":"#14-alignment-status-certification-and-ambiguity-default"},
-        {"header":"CS-8.305 §8 Duties at a Glance for Each System Class","level":2,"line_start":379,"line_end":504,"anchor":"#79-high-dependency-private-chokepoints"},
-        {"header":"8.1 Duties of a Class A System","level":3,"line_start":386,"line_end":408,"anchor":"#81-duties-of-a-class-a-system"},
-        {"header":"8.2 Duties of a Class B System","level":3,"line_start":409,"line_end":431,"anchor":"#82-duties-of-a-class-b-system"},
-        {"header":"8.3 Duties of a Class C System","level":3,"line_start":432,"line_end":454,"anchor":"#83-duties-of-a-class-c-system"},
-        {"header":"8.4 Duties of a Class L System","level":3,"line_start":455,"line_end":477,"anchor":"#84-duties-of-a-class-l-system"},
-        {"header":"8.5 Duties of a Class P System","level":3,"line_start":478,"line_end":504,"anchor":"#85-duties-of-a-class-p-system"}
+        {"header":"CS-8.305: System Classification Machinery","level":1,"line_start":2,"line_end":507,"anchor":null},
+        {"header":"CS-8.305 §1 Purpose, Role, and Scope","level":2,"line_start":40,"line_end":141,"anchor":null},
+        {"header":"CS-8.305 §7 Classification Governance, Disclosure, and Challenge","level":2,"line_start":142,"line_end":381,"anchor":"#14-alignment-status-certification-and-ambiguity-default"},
+        {"header":"CS-8.305 §8 Duties at a Glance for Each System Class","level":2,"line_start":382,"line_end":507,"anchor":"#79-high-dependency-private-chokepoints"},
+        {"header":"8.1 Duties of a Class A System","level":3,"line_start":389,"line_end":411,"anchor":"#81-duties-of-a-class-a-system"},
+        {"header":"8.2 Duties of a Class B System","level":3,"line_start":412,"line_end":434,"anchor":"#82-duties-of-a-class-b-system"},
+        {"header":"8.3 Duties of a Class C System","level":3,"line_start":435,"line_end":457,"anchor":"#83-duties-of-a-class-c-system"},
+        {"header":"8.4 Duties of a Class L System","level":3,"line_start":458,"line_end":480,"anchor":"#84-duties-of-a-class-l-system"},
+        {"header":"8.5 Duties of a Class P System","level":3,"line_start":481,"line_end":507,"anchor":"#85-duties-of-a-class-p-system"}
       ]
     },
     "corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md": {

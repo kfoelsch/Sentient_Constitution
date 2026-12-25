@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 8-A**. Until 2026-11-20 most of its text was implementation text in the systems corpus: CS-8.305 (*System classification machinery*), CS-8.310 (*System Impact Classifications*), and CS-20.305 (*Critical System Stewardship*). §2 was added on 2026-11-20 and §1 on 2026-12-23, when §§3–9 were also regrouped. On 2026-12-24 the sections for each impact class were combined into §5, the duties moved to Subcore 8-G, and the steward sections moved to Subcore 9-A.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 8-A**. Until 2026-11-20 most of its text was implementation text in the systems corpus: CS-8.305 (*System classification machinery*), CS-8.310 (*System Impact Classifications*), and CS-20.305 (*Critical System Stewardship*). §2 was added on 2026-11-20 and §1 on 2026-12-23, when §§3–9 were also regrouped. On 2026-12-24 the sections for each impact class were combined into §5, the duties moved to Subcore 8-G, and the steward sections moved to Subcore 9-A. On 2026-12-25 the small-business rule and the published domain map moved there too.
 >
 > **Upstream:** [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), the chapter this file is attached to.
 > **Downstream:** [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class); [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md) (classification governance, disclosure, and challenge); [CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md) (steward obligations).
@@ -58,10 +58,9 @@ Subcore 8-A is the constitutional owner of **system classification**:
 - **Duties and reclassification:**
   - [§7 Duties for Each System Class](#7-duties-for-each-system-class) points to the scaled duties, which [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class) sets;
   - [§8 Reclassification](#8-reclassification) sets when a system is reassessed, how deep the evaluation goes, what moves it to a higher system class, and how insiders report that it has crossed a line;
-- **Challenges, small businesses, and examples:**
-  - [§9 Light Classification Challenge Procedure](#9-light-classification-challenge-procedure) sets how a classification is challenged without shutting anyone down;
-  - [§10 Small Businesses: Routine Decisions and Policy-Once Rule](#10-small-businesses-routine-decisions-and-policy-once-rule) sets how a small business applies the lines to its own decisions;
-  - [§11 Domain Taxonomy and Ordinary Examples](#11-domain-taxonomy-and-ordinary-examples) sets the domain map and ordinary-application examples.
+- **Challenges and examples:**
+  - [§9 Light Classification Challenge Procedure](#9-light-classification-challenge-procedure) sets how a classification is challenged without shutting anyone down; and
+  - [§10 Ordinary Application Examples](#10-ordinary-application-examples) shows how the tests apply to markets, platforms, and other intermediaries.
 
 <a id="2-why-systems-are-classified"></a>
 ### 2. Why Systems Are Classified
@@ -741,38 +740,8 @@ A challenge does not stop the Operating Party, because classification blocks no 
 
 Forums plan capacity for challenges. Waves of classification challenges, such as when a line moves or an Operating Party on a shared system is reclassified, are a foreseeable surge under [Subcore 17-C §13 Reserve, Substitute, and Surge Capacity](subcore_17.030_forum_continuity.md#13-reserve-substitute-and-surge-capacity). Core sets no number for it.
 
-<a id="10-small-businesses-routine-decisions-and-policy-once-rule"></a>
-### 10. Small Businesses: Routine Decisions and Policy-Once Rule
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
-- Read with: [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (6.000 §7).
-
-</details>
-
-<br>
-
-*In plain terms: a small business runs its own affairs. It needs constitutional seats only for an act that crosses a line, and a policy it applies again and again counts once.*
-
-A small business — one run by a single sentient or a few — decides its own affairs without placing constitutional seats unless an act crosses a line under [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality):
-
-- **Its own decisions:** these are not materially binding acts where the business cannot shape the market's terms and those it deals with can walk away:
-  - what it makes or sells;
-  - its prices within ordinary trade;
-  - whom it hires, and its hours; and
-  - whom it buys from.
-
-  It places seats only on an act that is material in at least one listed area, and its routine decisions are not split off one by one.
-- **Policy once:** a recurring covered decision, such as a refund rule, a tenancy rule, or a booking policy, is a materially binding act once, when the business publishes or changes the policy:
-  - **applying it:** applying the published policy to a case is a clerical step that carries out an act already recorded; and
-  - **no seat of its own:** that step needs none, unless it departs from the policy or changes its effect.
-- **Limits for routine choices:** an adopting document may publish limits for pre-authorized routine choices, such as spending or hiring, so that a business need not seek approval for each one. The limits sit at or below what the domain tests imply, are published and open to review, and cannot move the line. Core sets no number.
-- **Seats in common:** a small business that does take a covered act may place its other seats with a local group under [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (*Seats Held in Common*).
-
-<a id="11-domain-taxonomy-and-ordinary-examples"></a>
-### 11. Domain Taxonomy and Ordinary Examples
+<a id="10-ordinary-application-examples"></a>
+### 10. Ordinary Application Examples
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -784,34 +753,7 @@ A small business — one run by a single sentient or a few — decides its own a
 
 <br>
 
-*In plain terms: publish a map of real-world domains so sentients can find what is governed, and apply ordinary market and intermediary examples honestly.*
-
-<a id="111-published-domain-map"></a>
-#### 11.1 Published Domain Map
-
-Adopters and governed institutions should keep a published crosswalk that places major industries and regulatory domains against **this Subcore** and **CS-20.305 — Critical system stewardship**. The map helps sentients locate governed scope and compare similar domains — it does **not** replace class, stewardship level, or impact analysis.
-
-At minimum, publish entries for:
-- **Land, resources, and building:**
-  - **Agriculture and food** — growing, livestock, fisheries, processing, seeds, fertilizers, pesticides, irrigation, storage, and distribution
-  - **Mining and extraction** — mining, quarrying, drilling, tailings, waste handling, refining interfaces, and site restoration
-  - **Built environment** — architecture, construction, structural engineering, building operations, urban systems, building-code integrity, fire safety, and accessibility
-- **Energy, transport, and industry:**
-  - **Energy and utilities** — electricity, fuels, heat, grids, water delivery, wastewater, and comparable utilities
-  - **Transportation and logistics** — roads, rail, shipping, aviation, ports, warehouses, dispatch, and freight coordination
-  - **Manufacturing and industry** — production, fabrication, assembly, process safety, and industrial control
-- **Health, information, and money:**
-  - **Medicine and public health** — clinical care, laboratories, trials, drugs, devices, epidemiology, and public-health administration
-  - **Information, computation, and communications** — software, AI, networks, platforms, telecom, info-sphere infrastructure, media distribution, and coordination infrastructure
-  - **Finance and insurance** — banking, payments, clearing, credit, underwriting, risk transfer, market infrastructure, and contingent-claim / event-contract markets
-- **Learning and services:**
-  - **Education and knowledge** — schools, universities, credentialing, libraries, archives, textbooks, and research institutions
-  - **Personal-service platforms and intermediaries** — systems that match, dispatch, schedule, settle payment for, or reputation-score in-person personal services, including high-vulnerability contexts
-
-Add more domains where local economies, ecosystems, or dependency make them constitutionally material. Do **not** use a domain label to under-classify a system whose real risk, impact, or dependency is higher than that domain’s usual pattern.
-
-<a id="112-ordinary-application-examples"></a>
-#### 11.2 Ordinary Application Examples
+*In plain terms: markets, platforms, and other go-betweens are classified by what they really do, like any other system.*
 
 Markets, payment rails, matchers, ranking engines, and other intermediaries stay in scope when sentients depend on them, when they coordinate others at scale, or when they shape what information sentients see and trust.
 

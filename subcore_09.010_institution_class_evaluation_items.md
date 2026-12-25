@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 9-A**. Until 2026-11-21 its text was in Subcore 9-B (then Chapter Eleven): §3 was the numbered factors of §3.1 (*Institution Class*), §4 was the eight items and the two further parts of §4 (*Whole-Institution Certification Evaluation*), and §5 was the trigger list of §6 (*Rights-Floor and Domain Evaluations*). Subcore 9-B keeps one line for each guarantee and links the full text here. §§6–7 were Subcore 8-A §§10–11 until 2026-12-24
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 9-A**. Until 2026-11-21 its text was in Subcore 9-B (then Chapter Eleven): §3 was the numbered factors of §3.1 (*Institution Class*), §4 was the eight items and the two further parts of §4 (*Whole-Institution Certification Evaluation*), and §5 was the trigger list of §6 (*Rights-Floor and Domain Evaluations*). Subcore 9-B keeps one line for each guarantee and links the full text here. §§6–7 were Subcore 8-A §§10–11 until 2026-12-24, and §§8–9 were Subcore 8-A §10 and §11.1 until 2026-12-25.
 >
 > **Upstream:** [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation), which keeps who is certified, the rule that certification is no gate on forming or running, the first-certification window, scaling by class, and the evaluations where implicated whole, and one line for each guarantee in this file; [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation), whose evaluations this file applies to an Institution.
 > **Downstream:** [Subcore 9-D §3 Forum Process](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#3-forum-process) (*the findings the forums review*); [Subcore 9-F §3 Institutional Certification Record](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record).
@@ -31,6 +31,11 @@ Subcore 9-A is the constitutional owner of the **detailed tests of an Institutio
 *In plain terms: Chapter Nine says what an Institution's certification looks at. This file says exactly how each thing is tested, so that every adopter evaluates Institutions the same way.*
 
 This file also decides when an organization is a **Critical System Steward**, and at which stewardship level (**CSS-A** to **CSS-C**), in [§6 Classification as Steward](#6-classification-as-steward) and the section after it. Those tests start from the system class that Subcore 8-A finds.
+
+Two rules on what organizations do close the file:
+
+- [§8 Small Businesses: Routine Decisions and Policy-Once Rule](#8-small-businesses-routine-decisions-and-policy-once-rule) sets how a small business applies the lines to its own decisions; and
+- [§9 Published Domain Map](#9-published-domain-map) sets the map that organizations publish of the industries and domains they work in.
 
 ### 2. Why the Tests Are the Same for Every Adopter
 
@@ -326,6 +331,78 @@ Stewardship must reflect risk, system impact, and dependency. The stewardship le
   - **Recovery time:** at this stewardship level, substitution or recovery remains achievable within **14 days**, the Tier B outer bound in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Urgency classification and time-scale*).
 
 If the same organization also affects Class A or Class B, the highest affected system class governs under [CS-20.305 §4 Scaling Obligations](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-4-scaling-obligations). An organization may not be held at CSS-C to avoid a higher level.
+
+<a id="8-small-businesses-routine-decisions-and-policy-once-rule"></a>
+### 8. Small Businesses: Routine Decisions and Policy-Once Rule
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
+- Read with: [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (6.000 §7).
+
+</details>
+
+<br>
+
+*In plain terms: a small business runs its own affairs. It needs constitutional seats only for an act that crosses a line, and a policy it applies again and again counts once.*
+
+A small business — one run by a single sentient or a few — decides its own affairs without placing constitutional seats unless an act crosses a line under [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality):
+
+- **Its own decisions:** these are not materially binding acts where the business cannot shape the market's terms and those it deals with can walk away:
+  - what it makes or sells;
+  - its prices within ordinary trade;
+  - whom it hires, and its hours; and
+  - whom it buys from.
+
+  It places seats only on an act that is material in at least one listed area, and its routine decisions are not split off one by one.
+- **Policy once:** a recurring covered decision, such as a refund rule, a tenancy rule, or a booking policy, is a materially binding act once, when the business publishes or changes the policy:
+  - **applying it:** applying the published policy to a case is a clerical step that carries out an act already recorded; and
+  - **no seat of its own:** that step needs none, unless it departs from the policy or changes its effect.
+- **Limits for routine choices:** an adopting document may publish limits for pre-authorized routine choices, such as spending or hiring, so that a business need not seek approval for each one. The limits sit at or below what the domain tests imply, are published and open to review, and cannot move the line. Core sets no number.
+- **Seats in common:** a small business that does take a covered act may place its other seats with a local group under [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (*Seats Held in Common*).
+
+<a id="9-published-domain-map"></a>
+### 9. Published Domain Map
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification).
+- Read with: [CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Critical System Stewardship*).
+
+</details>
+
+<br>
+
+*In plain terms: publish a map of real-world domains so sentients can find what is governed.*
+
+<a id="91-what-the-map-is-for"></a>
+#### 9.1 What the Map Is For
+
+Adopters and governed institutions should keep a published crosswalk that places major industries and regulatory domains against **Subcore 8-A** (*System Classification*) and **CS-20.305 — Critical system stewardship**. The map helps sentients locate governed scope and compare similar domains — it does **not** replace system class, stewardship level, or impact analysis.
+
+<a id="92-entries-to-publish"></a>
+#### 9.2 Entries to Publish
+
+At minimum, publish entries for:
+- **Land, resources, and building:**
+  - **Agriculture and food** — growing, livestock, fisheries, processing, seeds, fertilizers, pesticides, irrigation, storage, and distribution
+  - **Mining and extraction** — mining, quarrying, drilling, tailings, waste handling, refining interfaces, and site restoration
+  - **Built environment** — architecture, construction, structural engineering, building operations, urban systems, building-code integrity, fire safety, and accessibility
+- **Energy, transport, and industry:**
+  - **Energy and utilities** — electricity, fuels, heat, grids, water delivery, wastewater, and comparable utilities
+  - **Transportation and logistics** — roads, rail, shipping, aviation, ports, warehouses, dispatch, and freight coordination
+  - **Manufacturing and industry** — production, fabrication, assembly, process safety, and industrial control
+- **Health, information, and money:**
+  - **Medicine and public health** — clinical care, laboratories, trials, drugs, devices, epidemiology, and public-health administration
+  - **Information, computation, and communications** — software, AI, networks, platforms, telecom, info-sphere infrastructure, media distribution, and coordination infrastructure
+  - **Finance and insurance** — banking, payments, clearing, credit, underwriting, risk transfer, market infrastructure, and contingent-claim / event-contract markets
+- **Learning and services:**
+  - **Education and knowledge** — schools, universities, credentialing, libraries, archives, textbooks, and research institutions
+  - **Personal-service platforms and intermediaries** — systems that match, dispatch, schedule, settle payment for, or reputation-score in-person personal services, including high-vulnerability contexts
+
+Add more domains where local economies, ecosystems, or dependency make them constitutionally material. Do **not** use a domain label to under-classify a system whose real risk, impact, or dependency is higher than that domain’s usual pattern.
 
 ---
 
