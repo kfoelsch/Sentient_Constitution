@@ -515,7 +515,9 @@ Trauma changes how a mind and body answer the world, and knowing how makes it ea
   - **In the moment and in memory:** freezing during the assault, broken or missing memories, and telling no one for a long time;
   - **In feeling and body:** shame, fear, numbness, anger, pain, and trouble sleeping; and
   - **In closeness and sexuality:** trouble with trust or touch, loss of sexual interest, or hypersexuality, which is a strong rise in sexual thoughts or behavior that can feel out of the sentient's control. It is a response to harm, not a flaw of character and not consent to anything; and
-- **Healing is possible:** a sentient can learn to notice a trigger, tell then from now, and find the middle ground again, and trauma care that is shown to work can help. Recovery does not move in a straight line:
+- **Healing is possible:** trauma does not have to rule the rest of a life. Recovery takes learning and support, and it does not move in a straight line:
+  - **What a sentient can learn:** it can learn to notice its triggers, which are the things that set off an old response. It can learn to tell a present danger from a reminder of a past one. It can also learn to see the possibilities between all and nothing, such as trusting someone in some things and not in others;
+  - **Care that helps:** no one has to do this alone. Trauma care that is shown to work can make each of these steps safer and easier;
   - **Uneven pace:** major shifts can come quickly, and there can also be long stretches, or setbacks, that do not feel like progress even when they are. Neither one shows that a sentient has failed or that healing has stopped; and
   - **Behavior and feeling can change separately:** a sentient may act differently while the fear, shame, or mistrust beneath has not yet shifted. New behavior is worth something in itself, but it does not prove that the hurt is healed, and no one may use it to end care or support early.
 
