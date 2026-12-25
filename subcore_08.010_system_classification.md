@@ -758,7 +758,17 @@ Forums plan capacity for challenges. Waves of classification challenges, such as
 Markets, payment rails, matchers, ranking engines, and other intermediaries stay in scope when sentients depend on them, when they coordinate others at scale, or when they shape what information sentients see and trust.
 
 - **Market-mediated personal services**
-  - Systems that match, dispatch, schedule, settle payment for, or reputation-score **in-person** personal services are presumptively material for dependency, safety, coercion risk, and fairness analysis when impact thresholds are approached — especially where intimacy, bodily contact, private-space or in-home access, or isolated work is involved
+  - **Systems covered:** those that match, dispatch, schedule, settle payment for, or reputation-score **in-person** personal services
+  - **Presumption:** when impact thresholds are approached, these systems are presumptively material for the analysis of:
+    - dependency;
+    - safety;
+    - coercion risk; and
+    - fairness
+  - **Where it applies most strongly:** services that involve:
+    - intimacy;
+    - bodily contact;
+    - private-space or in-home access; or
+    - isolated work
   - Rights Floor: Chapter Four. Institutional interface: [**CI-4.240**](corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface) (*Vulnerable personal services markets — general regulation and Article VII-E (Adult consensual commercial sexual services and sexual exploitation) interface*). Stewardship scale: **CS-20.305 — Critical system stewardship**
 - **Contingent claims and event markets**
   - Systems that match counterparties, pool stakes, or settle payments based on outside events are presumptively material for incentive, capture, manipulation, and stability analysis
