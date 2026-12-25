@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2217–2284
+# Archived doc_architecture move history: moves 2217–2285
 
 Archived on 2026-12-24 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -139,3 +139,5 @@ Archived on 2026-12-24 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand two hundred and eighty-third move (Clarify the opening line of Subcore 8-A §5, custodian, asked in session, 2026-12-24, wording only).** The custodian asked what "What follows from a system class is set for all of them together" meant. The line in [Subcore 8-A §5 The System Class Tests](../subcore_08.010_system_classification.md#5-the-system-class-tests) now says that the section only decides which system class fits, and that the later tables listed there, each covering all five system classes, give the rest.
 
 **Two thousand two hundred and eighty-fourth move (Name the system classes in the opening line of Subcore 8-A §5, custodian, asked in session, 2026-12-24, wording only).** After move 2283 the line in [Subcore 8-A §5 The System Class Tests](../subcore_08.010_system_classification.md#5-the-system-class-tests) said the later tables "each cover all five", which could be read as five tests. It now says that they cover each system class, from Class A to Class P.
+
+**Two thousand two hundred and eighty-fifth move (Say who carries the duties in the opening list of Subcore 8-A §5, custodian, asked in session, 2026-12-24, wording only).** The custodian asked what "what each system class owes" meant. The pointer to `§7.1` in [Subcore 8-A §5 The System Class Tests](../subcore_08.010_system_classification.md#5-the-system-class-tests) now says that the table gives the duties an Operating Party must meet for a system in each system class, and how strict they are.

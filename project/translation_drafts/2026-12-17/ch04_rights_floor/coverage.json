@@ -9001,32 +9001,108 @@
       "source_anchor": "#article-xiii-institutional-formation-authority-and-practice",
       "source_file_sha256": "512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7",
       "source_section_sha256": "c7c498897e5f4544babbbaa875afe2f6205636e592955de20cf6918a651185bf",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-institutional-formation-authority-and-practice/ar.md",
+          "draft_sha256": "bed824860d1240e343f69c15fd2b8f6ada7ca93bf424d6c10bf422cce2a9772d"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-institutional-formation-authority-and-practice/bn.md",
+          "draft_sha256": "96157d3f4015a36d7a4c2b1e1bb405b4a1257ad37d226461174173b2ec7e5835"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-institutional-formation-authority-and-practice/es.md",
+          "draft_sha256": "b6b9fa51a79ba60e694a1031ce37cc13e6081a655d52b5a367494e1c237ac22c"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-institutional-formation-authority-and-practice/fa.md",
+          "draft_sha256": "4cd88a4e4464f166443b92e19fa39a1420e0c10b0add45924cad2ed4f6c130b8"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-institutional-formation-authority-and-practice/fr.md",
+          "draft_sha256": "1cdc246b85cbc467f1bdf84ae421d16f4c70582210930360e2758093d5d6f247"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-institutional-formation-authority-and-practice/hi.md",
+          "draft_sha256": "b4aea962abc4ac2184ccb4cd95ee0de26d7ce94a882ff7d9118dcb53d6fcafa3"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-institutional-formation-authority-and-practice/id.md",
+          "draft_sha256": "08596d884ff635bb66d92dd32c86d7fcd498c4fdaa5ced09eda4ce9e8b1dde7c"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-institutional-formation-authority-and-practice/ja.md",
+          "draft_sha256": "17f9856dcd9104d406cec6f08199c7ae3d8192555aaf09032dc0e93cef74b68f"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-institutional-formation-authority-and-practice/ko.md",
+          "draft_sha256": "e85c8fe17b47a2c8d760ee87f545410b00b71f7d6f0e269eb3dcb624a1db0ccd"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-institutional-formation-authority-and-practice/mr.md",
+          "draft_sha256": "b9fd2e1b1c12df0b00f1d5f36d712ca6bb4fc1f5f67135daff201adf62ad889e"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-institutional-formation-authority-and-practice/pt.md",
+          "draft_sha256": "aadffc0dccab8fba90d89f18c167528d338322a4513b4c6faa5ad9a3bed7d524"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-institutional-formation-authority-and-practice/ru.md",
+          "draft_sha256": "1489df93f0952f673c48b04dacb08e10a04e788efe5f45083c167df940a948ad"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-institutional-formation-authority-and-practice/ta.md",
+          "draft_sha256": "4a8d5cab62c8e35859525fbbe09b4151fa9278a2c3cbc5e272af6bfff21c6126"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-institutional-formation-authority-and-practice/te.md",
+          "draft_sha256": "cbcb7fb5d0c64843a803053426477dd56f417dbbac36482b2cdbbaa207b8441d"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-institutional-formation-authority-and-practice/th.md",
+          "draft_sha256": "eb4acffe66a3fe8455a9499e9e20602fa82f773009c46c0280b3ac63d5ac2ef5"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-institutional-formation-authority-and-practice/tr.md",
+          "draft_sha256": "99820cec853a10d9a3e8aed1a7837401c600e4b368a1eea3d42f2b0535126f29"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-institutional-formation-authority-and-practice/ur.md",
+          "draft_sha256": "6085277208ce8dc477f74fd0fab13e00a6dd1cef2337a1a05b6f54d571f5ce87"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-institutional-formation-authority-and-practice/vi.md",
+          "draft_sha256": "1c32f83f68831f06b28e3884a23cb7ac5825bbea93077beea2efb442956ddcb3"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-institutional-formation-authority-and-practice/zh.md",
+          "draft_sha256": "87ccbafaff5ed79a219416c93e7e7c0680330491d16198489f8cb1fb697dd3cb"
+        }
+      }
     },
     "article-xiii-a-locks-and-holds-on-institutional-authority": {
       "source_file": "core_04.020_rights_part_c.md",

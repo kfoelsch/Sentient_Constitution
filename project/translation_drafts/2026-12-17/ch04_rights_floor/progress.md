@@ -86,6 +86,7 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article VI: Equal Basic Rights](core_04.010_rights_part_b.md#article-vi-equal-basic-rights) | 19/19 | drafted_unreviewed |
 | [Article X: Self-Determination, Agency, and Participation](core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation) | 19/19 | drafted_unreviewed |
 | [Article XVI-A: Influence-Contact and Lobbying Boundaries](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) | 19/19 | drafted_unreviewed |
+| [Article XIII: Institutional Formation, Authority, and Practice](core_04.020_rights_part_c.md#article-xiii-institutional-formation-authority-and-practice) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
@@ -130,7 +131,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XI-D: Right of Silence](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) | 0/19 | needs_comparison |
 | [Article XI-E: Press and Journalistic Activity](core_04.020_rights_part_c.md#article-xi-e-press-and-journalistic-activity) | 0/19 | needs_comparison |
 | [Article XII: Assembly, Association, and Cooperative Interaction](core_04.020_rights_part_c.md#article-xii-assembly-association-and-cooperative-interaction) | 0/19 | needs_comparison |
-| [Article XIII: Institutional Formation, Authority, and Practice](core_04.020_rights_part_c.md#article-xiii-institutional-formation-authority-and-practice) | 0/19 | needs_comparison |
 | [Article XIII-A: Locks and Holds on Institutional Authority](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) | 0/19 | needs_comparison |
 | [Article XIII-C: Recertification for New Material Authority](core_04.020_rights_part_c.md#article-xiii-c-recertification-for-new-material-authority) | 0/19 | needs_comparison |
 | [Article XIII-D: Practice Licenses and Practice Clearances](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) | 0/19 | needs_comparison |
