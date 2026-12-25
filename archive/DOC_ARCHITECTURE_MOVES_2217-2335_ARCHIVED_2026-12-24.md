@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2217–2334
+# Archived doc_architecture move history: moves 2217–2335
 
 Archived on 2026-12-24 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -252,3 +252,5 @@ No definition or rule changed.
 **Two thousand three hundred and thirty-third move (Align Chapter Four tracker hashes, custodian, asked in session, 2026-12-25, translation drafts only).** Aligned 25 section hashes to the heading-local extraction at each pinned source revision, verified against source history. Updated draft metadata and draft hashes where present. Translation text and review status remain unchanged. No rule changed. Committed.
 
 **Two thousand three hundred and thirty-fourth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article X: Self-Determination, Agency, and Participation](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_010_rights_part_b/article-x-self-determination-agency-and-participation/ar.md), [Article XVI-A: Influence-Contact and Lobbying Boundaries](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_020_rights_part_c/article-xvi-a-influence-contact-and-lobbying-boundaries/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
+
+**Two thousand three hundred and thirty-fifth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article XIII: Institutional Formation, Authority, and Practice](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_020_rights_part_c/article-xiii-institutional-formation-authority-and-practice/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.

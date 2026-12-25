@@ -684,7 +684,7 @@
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.5/bn.md",
-          "draft_sha256": "033246d1490ae67981a362c1e18fa595d5dfea1c77de137fa947ff330ce4df55"
+          "draft_sha256": "990f26ceb7ef56b4b83eda9b1194db878138ab42bfd477eb8860210ab100e53c"
         },
         "es": {
           "status": "drafted_unreviewed",
@@ -694,7 +694,7 @@
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.5/fa.md",
-          "draft_sha256": "29adce7da282e8d5edf4a44095a9ea88560012fe67fee59f48565302001d668b"
+          "draft_sha256": "e423d5c74db2d4eb23a570d7cbff24e6b53416b665a007b768b3888dc54b9bd1"
         },
         "fr": {
           "status": "drafted_unreviewed",
@@ -787,7 +787,7 @@
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.6/bn.md",
-          "draft_sha256": "6c1624ab89a0760a704305be535dbac39f254387e15160ea86384f378b10dcea"
+          "draft_sha256": "420602cc51a2a925cb94b1c5fa7ffa1fbb5841293393491664ef0790aa3b3c63"
         },
         "es": {
           "status": "drafted_unreviewed",
@@ -1172,8 +1172,104 @@
       "source_title": "7. Formation Check: Office-Holder Standing and Authenticity",
       "source_anchor": "7-formation-check-office-holder-standing-and-authenticity",
       "source_section_sha256": "e51e8070902cdd672ca73d672522a62fce422affeede99971450b362f0ffddad",
-      "status": "needs_comparison",
-      "locales": {}
+      "status": "drafted_unreviewed",
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/ar.md",
+          "draft_sha256": "e356f7e21c13fe4fbd07daf9b072f658bb7daa85c6e83d78a3eb72cdbacffb72"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/bn.md",
+          "draft_sha256": "33c3e179220d4b4b2fddf97f65a9055c8f8a269ddd093cf3c46735e55c6f4cfd"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/es.md",
+          "draft_sha256": "69f50511b642ca778c8155abb8a03458c456fc9c2ad1d30d62a488c9389d6ff7"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/fa.md",
+          "draft_sha256": "ec146d7c229c99902f408c551e1cd01d9153dd7149c621cc2227c14ee3ff53c3"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/fr.md",
+          "draft_sha256": "eaed7404d2a1982a41f76ba5938cb087903d480a9c488f6516c6fbdafad0248c"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/hi.md",
+          "draft_sha256": "6d83a76e515ebd5ed30617dee46430c36b79cbb5e3d1154d09bdcf1d8ff982a4"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/id.md",
+          "draft_sha256": "48279503ea3a716cf29ba334d117e4a4fb9f0635b1b1267e6948827ae506778f"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/ja.md",
+          "draft_sha256": "6c6e9e4e3ba5f6ebcbf0e59b70ed06b70c2cbf18e9f0515abe416a07a032356d"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/ko.md",
+          "draft_sha256": "f89d883fa83032c9c3faf15917ec18baad29f2ce3f02617f12262a4013894f93"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/mr.md",
+          "draft_sha256": "291c8bdc8dd4b466ce31e4ffba5c0ebd9e208250c8c83e43116d724c54a41aec"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/pt.md",
+          "draft_sha256": "cc3728650c401de0835949d1a4c7ffcd25d272e5d1ea57ca68a7a226b45ce12c"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/ru.md",
+          "draft_sha256": "2f095775558703a1be97d6ab321ef2bd2eb5c16f44bc2a1ed6dbd45b924c893e"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/ta.md",
+          "draft_sha256": "e36deaab8124a72bb5f3040a9d4d5a1e82c5ab2302d8df94cb8a6e15df3fea93"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/te.md",
+          "draft_sha256": "d62f3fdc3b6fc66e3c10ddf9abdb1a9e837211f995b7d6df8255b7c57285d4a3"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/th.md",
+          "draft_sha256": "0266c2bb7810cb66756b38484820e2c0d0ca00038426e6e566a517ac13d2c215"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/tr.md",
+          "draft_sha256": "8bdafdb53035a3dfc0a05e6c1901dcbbfd7b114a1075d7222ab5ef9c3462daeb"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/ur.md",
+          "draft_sha256": "410e6af028d94cbc1f47bf113784c26d757f92b13d250778634d6aeb95216753"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/vi.md",
+          "draft_sha256": "f6954cca224bcf44da2c12be2efbe52f20cc61786a6c52c2be9fdd0a66ab4629"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/zh.md",
+          "draft_sha256": "f0237029488312da50648c8b10877151e033329c404116547ca69f07e5e653fa"
+        }
+      }
     },
     "7.1": {
       "source_title": "7.1 What Is Covered",
@@ -2106,8 +2202,104 @@
       "source_title": "8. When a Holder Fails the Formation Check",
       "source_anchor": "8-when-a-holder-fails-the-formation-check",
       "source_section_sha256": "6bd41a0bc17aba3c563f3c80fbbaac13c94e7a22930276a1dcfb31751da4aa59",
-      "status": "needs_comparison",
-      "locales": {}
+      "status": "drafted_unreviewed",
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/ar.md",
+          "draft_sha256": "b3d9a9fddc47cc5dbd6fdcd63777809e8696754d186fd3b255a42d158275e4c8"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/bn.md",
+          "draft_sha256": "944cab8f928b3fc31667ee9d36aa92bb214a5f2065d05a7e88ac2822902049e8"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/es.md",
+          "draft_sha256": "bb81d5b11942cfc20a60979f7f47a48e06d2e3d7bf4e27ebabebff5b898b1c21"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/fa.md",
+          "draft_sha256": "5db73a976677990bf8b78f06e5a8d9a6c108968fe38bde78007b6b794bc2c9b7"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/fr.md",
+          "draft_sha256": "7b0102ef5160e39e2672ecb785e615dae4b16d70e905f15e4baa4a56d7c3bfec"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/hi.md",
+          "draft_sha256": "8865cbfaea007c322c986eb80dc82a39a3ddd3ab23b8ff2a1de73cfe561ce723"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/id.md",
+          "draft_sha256": "a6d8ed214251232a403449e45de195b23ad77e5384b906e6f34faea5c2a517ba"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/ja.md",
+          "draft_sha256": "2238c7836fb477f586a3fcc3ceab9388fafcccebde532d14c7d9619f79a7b71b"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/ko.md",
+          "draft_sha256": "4c984e9dffd7cf8fd60cf71d30940c0bc6cea6fa856788953b619668d8f72a0a"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/mr.md",
+          "draft_sha256": "484645b5ced6608b72390e269c52266c1906bbb0f844c20767fee01a7076495a"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/pt.md",
+          "draft_sha256": "3f14cae6129008b848633ad2c233ed909ed405c59c0d235e177bb194c3d53bb4"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/ru.md",
+          "draft_sha256": "0fd353bfabfa2cc67d87fb296bfd6eaaf088be9ee1514000955cabfd91754317"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/ta.md",
+          "draft_sha256": "a1a0108415e6cbacca5f63204d6ada0918e7f9d8b2745e2557cb8ca6f7aaa1f8"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/te.md",
+          "draft_sha256": "e6fab29c7059afa5aa20ae8433fd8074c3cd26f0a3a55f4884e77db6a4765c2f"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/th.md",
+          "draft_sha256": "e7b8161bfd0c95086a336874ac674571652e39c50365fa1fa3f419b6506a689b"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/tr.md",
+          "draft_sha256": "45c482ce3c45c83c7298705ce53c7a763033f13ddf439b3508dc5ee4109f6a49"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/ur.md",
+          "draft_sha256": "53c22f201992781b17de671984c7a7cbdbf27ad9893c57f6434a526fb8037047"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/vi.md",
+          "draft_sha256": "ce5497bd3d0dcd2b3a423fcf774154ae426b499e4910903b87184fee0056e7c3"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/zh.md",
+          "draft_sha256": "b83ed33fa115dd1041929a84b41ed049485741682030ff6e6af52e937cfcc27e"
+        }
+      }
     },
     "8.1": {
       "source_title": "8.1 What a Failed Formation Check Does",
@@ -2369,7 +2561,7 @@
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "sections/8.3/mr.md",
-          "draft_sha256": "dbb5e4894a83fda18bdca5b94f263c2c7f9e62a6869881e3ca88bbb94f07d658"
+          "draft_sha256": "f9d35ae0ac82ace422a6e5fb75e3e72befdcf552472cc39d68f1d4f678dd7539"
         },
         "pt": {
           "status": "drafted_unreviewed",
@@ -2384,7 +2576,7 @@
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "sections/8.3/ta.md",
-          "draft_sha256": "c9866d8e9d91e37a534fdd50ede22864b74539935eebf2a8d2afaf7f8a197101"
+          "draft_sha256": "08b98d2dbfb18ae66813c767ed2fc7624a077c78c48479fc6f82d6fdc1c3849f"
         },
         "te": {
           "status": "drafted_unreviewed",
@@ -2414,7 +2606,7 @@
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "sections/8.3/zh.md",
-          "draft_sha256": "617d349d416b20e6eb8ffd47c422e7f50147c8ac3f1dd5e505d2106bf493aa4e"
+          "draft_sha256": "2bbd5a165d65396dec082ab733de192c5592432421ea16a1e62dfdfcfe1d3e38"
         }
       }
     },
@@ -2937,8 +3129,104 @@
       "source_title": "9. Amendment, Review, and Scope Misalignment",
       "source_anchor": "9-amendment-review-and-scope-misalignment",
       "source_section_sha256": "710a10cd0eeaa5b9c7168217586de66a88b56f70b6164b478689c66b8c334fc9",
-      "status": "needs_comparison",
-      "locales": {}
+      "status": "drafted_unreviewed",
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/9/ar.md",
+          "draft_sha256": "35f1c365f63072f21252134dbc5fe9dc7904d0a517607eed4a332e7e4d93b3f1"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/9/bn.md",
+          "draft_sha256": "62a8069ff9e1d474e1a45126b2087a404808f83f2d7ec929fdbf87e7d3316fd4"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/9/es.md",
+          "draft_sha256": "0f0d48f2e4a714dbb0b559230ddd00266d05b43a71f5669d54319fd7ad68bbb6"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/9/fa.md",
+          "draft_sha256": "1893cbd3245a6035fdb9d37d7181b2b57ddabadc0ab38c4f4b5b5d1f00e56ffb"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/9/fr.md",
+          "draft_sha256": "d02b0cf80716059a18d893095789097632ab6c2bdbc314fcffeffcaf4f3cf8c2"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/9/hi.md",
+          "draft_sha256": "1400b8165e47fb06e9dcfa746f5bd3aab3d74d0576369fe64171c91ca14e6a1e"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/9/id.md",
+          "draft_sha256": "368f4d899254f3d279958dd3b5ed873cc928568b0c27fbfdfb6a79e63c1588ed"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/9/ja.md",
+          "draft_sha256": "b1201549916e9d7788d34df6bcf4e42c6ab35d998f31c50368c51651d18c0148"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/9/ko.md",
+          "draft_sha256": "7d5295285a67602281b9d33c42f312d37c79baed6d5211de97bbc04a130b4f70"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/9/mr.md",
+          "draft_sha256": "1653a8e4722c7ff66e7963012560e8c0d0b6f9c650a76c94cdde92ab75068622"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/9/pt.md",
+          "draft_sha256": "93935a9c6d4aa4857a63e57cafd51c6b75dcd021a53ff67e69aa9613388ede8e"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/9/ru.md",
+          "draft_sha256": "1e15429ce3b6ae1f37c586af2be082d78210d6105bb45acc0421b90f1af702ca"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/9/ta.md",
+          "draft_sha256": "f37da5cb228d0df6be51c1685e68cd65cf983ff40955989433d53eced28e8678"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/9/te.md",
+          "draft_sha256": "378a86e165d36dd501c445d45c094791b3643224aba4485533e56fe3d7bf4550"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/9/th.md",
+          "draft_sha256": "46624a23731003ebe0d32c982eba545712e7150b75ca455f859d48e7da8681bf"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/9/tr.md",
+          "draft_sha256": "8e57712b366d0e05d36438e6c7008b0d13f65d4da675353e8267f985bda0eeef"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/9/ur.md",
+          "draft_sha256": "35e70086c114eb1ea743dd0df4d8cc8f0c28e0e4f260530e47bfbc49a0013fe1"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/9/vi.md",
+          "draft_sha256": "fc574ee529df6715168245f1213217bad3e4a5f618824cda59e70b541317e91f"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/9/zh.md",
+          "draft_sha256": "811c68eae03cbd1a21df6d8b28045ec57ba6c8592ada2dffdc5f8c8232711ea3"
+        }
+      }
     },
     "9.1": {
       "source_title": "9.1 Changing the Document",
