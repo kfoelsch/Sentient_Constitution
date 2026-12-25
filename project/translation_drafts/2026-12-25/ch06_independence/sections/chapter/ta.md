@@ -1,0 +1,60 @@
+<!-- locale: ta -->
+<!-- source-file-sha256: 98d8ee26b96fa0925607c6109c8a1fd87e67d37e6685cd93db6e244364c81778 -->
+<!-- canonical-section-sha256: 3d740ec46dd121aef4b86fad0d70423a2f338d33ef03cb278f82d8cb796226ff -->
+<!-- source-title: CHAPTER SIX: FUNCTIONAL INDEPENDENCE AND SEPARATION OF DUTIES -->
+<!-- source-anchor: #chapter-six-functional-independence-and-separation-of-duties -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+# அத்தியாயம் ஆறு : செயல்பாட்டுச் சுதந்திரம் மற்றும் கடமைகளைப் பிரித்தல்
+
+<details>
+<summary><strong><span style="color: #2563eb;">மூலத் தொகுப்பில் இடம் (செயல்பாட்டற்றது): கோப்பு அமைப்பும் வாசிப்பு விதிகளும்</span></strong></summary>
+
+> இக்கோப்பு உணர்வுள்ள உயிர்களின் அரசியலமைப்பின் பகுதி. மீதமுள்ள மைய உரையுடன் ஒரே உரையாக வாசிக்கும்போது மட்டுமே கட்டுப்படுத்தும். ஆறாம் அத்தியாயம் செயல்பாட்டு சுதந்திரம் மற்றும் கடமைப் பிரிவின் செயல்முறைகளுக்கிடையிலான நிபந்தனையை வகுக்கிறது. வெளியிடப்பட்ட இருக்கை வரைபடம் கொண்ட சாசனத்தின் ஐந்தாம் அத்தியாயத்திற்குப் பின், அமைப்பு ஒத்திசைவுச் சான்றளிப்பில் தொடங்கும் அரசியலமைப்பு செயல்முறைகளுக்கு முன் வருகிறது. [அமைப்புச் சாசனம் அல்லது நிறுவனச் சாசனம்](core_05.000_charters.md#chapter-five-system-and-institutional-charters) · [S8-B — அமைப்பு இணக்கச் சான்றளிப்பு](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
+>
+> - அரசியலமைப்புப் பொறுப்பு: தனி இருக்கைகள் மூலம் பொருளளவில் கட்டுப்படுத்தும் செயல்களின் கடமைப் பிரிவு, செயல் பதிவின் குறைந்தபட்ச உள்ளடக்கம், செயற்பாட்டாளர் மற்றும் அவரது பொருளளவுக் கட்டுப்பாட்டுக் கோட்டிலிருந்து சுதந்திரம், வெளியிடப்பட்ட அமர்வு, முரண்பாடு, காலியிடம், மாற்று, தவறான இருக்கை வழிமாற்றம், விகிதாசார கூட்டு அமர்வு, பொறுப்புடைய ஒப்படைப்பு, பிற்கால செயல்முறைகளின் குறைந்தபட்ச சுதந்திரம். சுயாதீன அமைப்புகளின் தரநிலைகள் 2026-11-20 அன்று ஏழாம் அத்தியாயத்துக்கு மாற்றப்பட்டன. [பொருளளவில் கட்டுப்படுத்தும் செயல் பதிவின்](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [பொருள் கட்டுப்பாட்டுக் கோட்டிலிருந்தும்](definitions/governance_architecture.md#defa-s48-material-control-line)
+> - கொள்கை மூலம் செயல்பாட்டு சுதந்திரத்தைப் பேணக் கோரி இங்குள்ள இருக்கை கட்டமைப்பைச் சுட்டுகிறது. [2 §17.3](core_02.050_governance_incentive_application.md#173-separation-of-duties)
+> - சாசனப் பங்கு வரைபடத்தில் அமைப்பு இருக்கைகள், குறைந்தபட்ச பணியாளர் அளவு, ஒன்பது இருக்கை வகைகள், ஒப்படைக்கப்பட்ட அமைப்புகளின் அமைப்பு, விசாரணைப் பிரிவு ஆகியவற்றை வகுக்கிறது. [6-A](subcore_06.010_constitutional_lanes.md#subcore-6-a-seats-and-functional-separation)
+> - செயலாக்க உரைகள் இருக்கைகளை அமைத்துச் செயல்படுத்துகின்றன. கடுமையான விதிகளையும் வரையறுக்கப்பட்ட சிறப்பு அதிகார வகைகளையும் சேர்க்கலாம், இவ்வத்தியாயத்தைச் சுருக்க முடியாது. [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) · [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries)
+> - எட்டாம் அத்தியாயம் அமைப்பு மற்றும் நிறுவனம் சான்றளிப்பில், 10-B சட்டப்பூர்வப் பதிவுகளில், பதினாறாம் அத்தியாயமும் மன்ற உரையும் மன்ற செயல்முறையில் இதைப் பயன்படுத்துகின்றன. கூடுதல் பாதுகாப்பு சேர்க்கலாம், பலவீன மாற்று கூடாது. [10-B §7.1](subcore_10.020_standing_assessment.md#71-separation-of-duties) · [corpus_forum.md](corpus_forum.md)
+>
+> வாசிப்பு வரிசை: [§1](#1-purpose-role-and-scope) → [§2](#2-why-the-jobs-are-separated) → [§3](#3-four-seat-constitutional-requirement) → [§4](#4-independence-conflict-and-control-lines) → [§5](#5-wrong-seat-routing) → [§6](#6-published-placement-vacancy-and-substitution) → [§7](#7-proportional-scaling-and-merged-hosting) → [§8](#8-emergency-and-urgent-action) → [§9](#9-act-records-and-attributable-handoffs) → [§10](#10-relationship-to-later-processes)
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">தடம்</span></strong></summary>
+
+- முன்னோடி:
+  - [பொருளளவு பங்கு](core_00.000_preamble.md#material-stake);
+  - [2 §16.1](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard);
+  - [2 §17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline);
+  - [XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification).
+- துணைப்பிரிவுகள்:
+  - [§1](#1-purpose-role-and-scope);
+  - [§2](#2-why-the-jobs-are-separated);
+  - [§3](#3-four-seat-constitutional-requirement);
+  - [§4](#4-independence-conflict-and-control-lines);
+  - [§5](#5-wrong-seat-routing);
+  - [§6](#6-published-placement-vacancy-and-substitution);
+  - [§7](#7-proportional-scaling-and-merged-hosting);
+  - [§8](#8-emergency-and-urgent-action);
+  - [§9](#9-act-records-and-attributable-handoffs);
+  - [§10](#10-relationship-to-later-processes);
+- பின்விளைவுகள்:
+  - [8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation);
+  - [10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
+  - [16](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases);
+  - [20](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship);
+- உடன் வாசிக்க:
+  - [2 §19.3](core_02.050_governance_incentive_application.md#193-misalignment-detection);
+  - [பொறுப்புக் கூறக்கூடிய செயல்](definitions/accountability_and_redress.md#defa-s12-attributable-action);
+  - [கூறப்பட்ட பொறுப்பின் நேர்மை](definitions/accountability_and_redress.md#defa-s13-attribution-integrity);
+  - [தணிக்கைத்திறன்](definitions/transparency_and_audit.md#defo11-auditability);
+  - [எதிர்வாதம் முன்வைக்கும் திறன்](definitions/accountability_and_redress.md#defa-s17-contestability);
+  - [விகிதாசாரம்](definitions/harm_and_proportionality.md#defa-i7-proportionality);
+</details>
+
+<br>
+
+ஆறாம் அத்தியாயம் பொருளளவில் கட்டுப்படுத்தும் செயல்களுக்கான செயல்பாட்டு சுதந்திரம் மற்றும் கடமைப் பிரிவின் அரசியலமைப்பு நிபந்தனையை வகுக்கிறது.

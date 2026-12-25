@@ -758,13 +758,33 @@ Forums plan capacity for challenges. Waves of classification challenges, such as
 Markets, payment rails, matchers, ranking engines, and other intermediaries stay in scope when sentients depend on them, when they coordinate others at scale, or when they shape what information sentients see and trust.
 
 - **Market-mediated personal services**
-  - Systems that match, dispatch, schedule, settle payment for, or reputation-score **in-person** personal services are presumptively material for dependency, safety, coercion risk, and fairness analysis when impact thresholds are approached — especially where intimacy, bodily contact, private-space or in-home access, or isolated work is involved
-  - Rights Floor: Chapter Four. Institutional interface: [**CI-4.240**](corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface) (*Vulnerable personal services markets — general regulation and Article VII-E (Adult consensual commercial sexual services and sexual exploitation) interface*). Stewardship scale: **CS-20.305 — Critical system stewardship**
-- **Contingent claims and event markets**
-  - Systems that match counterparties, pool stakes, or settle payments based on outside events are presumptively material for incentive, capture, manipulation, and stability analysis
-  - Constitutional direction: [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets). Stewardship scale: **CS-20.305 — Critical system stewardship**
-  - Settlement prices or odds alone are **not** enough to settle truth questions under [**Article XXII** (*Info-Sphere Integrity*)](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) and [**Article XVIII-A** (*Auditability and Observable Evidence*)](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence)
-  - This layer does **not** set licensing, criminal, or tax rules for gambling
+  - **Systems covered:** those that match, dispatch, schedule, settle payment for, or reputation-score **in-person** personal services
+  - **Presumption:** when impact thresholds are approached, these systems are treated as material, unless shown otherwise, when reviewers look at:
+    - dependency;
+    - safety;
+    - coercion risk; and
+    - fairness
+  - **Main caution:** the presumption is strongest for services that involve:
+    - intimacy;
+    - bodily contact;
+    - private-space or in-home access; or
+    - isolated work
+  - **Other rules that apply:** classification does not replace these:
+    - **rights and principles:** the Rights Floor in [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights) protects every sentient involved;
+    - **market rules:** [**CI-4.240**](corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface) (*Vulnerable personal services markets — general regulation and Article VII-E (Adult consensual commercial sexual services and sexual exploitation) interface*) sets the institutional rules for these services; and
+    - **stewardship:** **CS-20.305 — Critical system stewardship** sets how demanding the steward's duties are
+- **Betting and event markets** (*contingent claims*)
+  - **Systems covered:** those that pair up the two sides of a bet or a similar contract, pool the money put at stake, or pay out depending on how an outside event turns out, such as a game, an election, or a price
+  - **Presumption:** these systems are treated as material, unless shown otherwise, when reviewers look at:
+    - **incentives:** what behavior the payouts reward;
+    - **capture:** whether a few could take control of the market;
+    - **manipulation:** whether someone could rig the price or the event; and
+    - **stability:** whether losses or a failure could spread
+  - **Main caution:** odds are not proof. Prices and odds show what bettors expect, not what is true. Alone, they are **not** enough to settle a question of truth under [**Article XXII** (*Info-Sphere Integrity*)](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) and [**Article XVIII-A** (*Auditability and Observable Evidence*)](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence)
+  - **Other rules that apply:** classification does not replace these:
+    - **rights and principles:** [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets) sets the constitutional direction for these markets;
+    - **market rules:** licensing, criminal, and tax rules for gambling are **not** set in this section; and
+    - **stewardship:** **CS-20.305 — Critical system stewardship** sets how demanding the steward's duties are
 
 ---
 

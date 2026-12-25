@@ -229,7 +229,7 @@ The slot scale measures how big a constitutional outcome is and what kind of out
 
 - **[Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):** both axes measure effect on **Flourishing** and **Continuity**. The Contribution Axis moves them forward. The Violation Axis moves them backward.
 - **[Two Fundamental Questions](core_00.000_preamble.md#two-fundamental-questions):** each axis supplies the verified facts for one question. Answering one does not answer the other, so the two axes are never netted against each other.
-  - **First question:** the Contribution Axis supplies the verified facts. Does the system reward conduct that helps sentients flourish and endure, tells the truth, and repairs harm?
+  - **First question:** the Contribution Axis supplies the verified facts. Does the system reward conduct that tells the truth, repairs harm, and helps sentients flourish and endure?
     - **Counts:** verified constitutional benefit, including verified risk reduction.
     - **Does not count:** raw output, prestige, wealth, how much something is used, speed, or how big the institution is.
   - **Second question:** the Violation Axis supplies the verified facts. Does the system reward conduct that unjustifiably harms, misleads, excludes, delays, wastes, or shifts costs or risks onto others?
