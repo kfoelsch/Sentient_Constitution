@@ -11,8 +11,8 @@ Non-binding reader-facing documents tracked under the **Support** layer of the c
 | Category | Signed Files | Total Files | Total Lines |
 | :--- | ---: | ---: | ---: |
 | Front Doors | 0 | 5 | 767 |
-| Guides and Overviews | 0 | 4 | 1,842 |
-| Manifestos | 1 | 1 | 130 |
+| Guides and Overviews | 1 | 5 | 1,972 |
+| Manifestos | 0 | 0 | 0 |
 | Adoption Kits | 0 | 10 | 2,931 |
 | Easy-Entry Guides | 0 | 27 | 2,324 |
 | Implementation Guides and References | 0 | 17 | 2,314 |
@@ -28,20 +28,20 @@ Non-binding reader-facing documents tracked under the **Support** layer of the c
 | Pending | [docs/index.md](../../docs/index.md) | Sentient Constitution | 47 |
 | Pending | [docs/corpus_index.md](../../docs/corpus_index.md) | Numbered core files — open where GitHub renders them | 65 |
 
-## Guides and Overviews (4)
+## Guides and Overviews (5)
 
 | Status | Document | Title | Lines |
 | :---: | :--- | :--- | ---: |
 | Pending | [guides/CONCEPTUAL_OVERVIEW.md](../../guides/CONCEPTUAL_OVERVIEW.md) | How the Sentient Constitution Holds Together | 1,308 |
+| Signed | [guides/MANIFESTO.md](../../guides/MANIFESTO.md) | A Manifesto for Accountable Systems | 130 |
 | Pending | [guides/PROCESSES_AND_INSTITUTIONS.md](../../guides/PROCESSES_AND_INSTITUTIONS.md) | Constitutional Processes and Institutions | 388 |
 | Pending | [guides/README.md](../../guides/README.md) | Reader Guides | 9 |
 | Pending | [guides/RECORD_OVERVIEW.md](../../guides/RECORD_OVERVIEW.md) | How Constitutional Records Hold Action Accountable | 137 |
 
-## Manifestos (1)
+## Manifestos (0)
 
 | Status | Document | Title | Lines |
 | :---: | :--- | :--- | ---: |
-| Signed | [project/MANIFESTO_DRAFT.md](../../project/MANIFESTO_DRAFT.md) | A Manifesto for Accountable Systems | 130 |
 
 ## Adoption Kits (10)
 
