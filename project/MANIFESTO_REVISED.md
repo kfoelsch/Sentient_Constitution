@@ -72,7 +72,7 @@ Imagine facing a cut like the one Tammy Dobbs faced. You open a letter on Friday
 
 You call the agency. “I need help getting out of bed. Who's coming on Monday morning?”
 
-Under the Sentient Constitution, an agency that had agreed to follow it would have work to do as soon as you raised the problem.
+If the agency has adopted the Sentient Constitution, its work begins with your call.
 
 **While you wait for a decision**
 
