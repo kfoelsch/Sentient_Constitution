@@ -948,7 +948,7 @@ It also looks for evidence on attack, failure, and control:
 
 - **Other audits are used, not repeated:** a current audit or verification by an independent body counts as evidence for the duty it covers. Certification does not rest on one that is out of date or that the operator made of itself.
 - **First certification:** a system not yet in operation shows each duty by testing, and by a monitoring plan that starts when it goes live. The next recertification tests the duty in operation.
-- **Class L and Class P:** a Class L system gives simpler evidence, in proportion to its limited effects. A Class P system is evaluated only where it seeks certification, and only on the duties [Subcore 8-A §7.1.5 Class P Duties](subcore_08.010_system_classification.md#715-class-p-duties) gives it.
+- **Class L and Class P:** a Class L system gives simpler evidence, in proportion to its limited effects. A Class P system is evaluated only where it seeks certification, and only on the duties [Subcore 8-A §7.1 Duties by System Class](subcore_08.010_system_classification.md#71-duties-by-system-class) gives it.
 - **Defects:** each of these is a certification defect, with the consequences in [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes):
   - a duty that exists only on paper;
   - required monitoring that is missing or misreported; and

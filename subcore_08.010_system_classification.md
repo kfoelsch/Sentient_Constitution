@@ -550,32 +550,119 @@ Find and record the dependency type this way:
 
 <br>
 
-*In plain terms: the system class sets the duties. A short table compares them, each system class then has its own section, and the later parts cover being understood, holding up under stress, watching for concentrated control, and sharing scarce capacity.*
+*In plain terms: the system class sets the duties. A short table compares them, each duty then has its own section with one row for each system class, and the later parts cover being understood, holding up under stress, watching for concentrated control, and sharing scarce capacity.*
 
 #### 7.1 Duties by System Class
 
 *In plain terms: every system class has the same kinds of duties. What changes is how strict they are, from the strictest at Class A to mainly internal guidance at Class P. Every Constitutional Constraint binds at every system class. The system class changes how a duty is carried, never whether a constraint applies.*
 
-Find the system's class in the summary, then read its section. The sections govern, and the summary is only a quick view:
+Each duty has its own section below, with one row for each system class. The sections govern, and this summary is only a quick view:
 
 | Category | Duty | Class A | Class B | Class C | Class L | Class P |
 |----------|------|---------|---------|---------|---------|---------|
-| **Overall** | Core duty | Maximum | Strict | Strong | Basic | Guidance |
-| **Governance** | Authority and oversight | Independent and crisis-ready | Formal | Structured | Light but real | None required |
-| **Governance** | Intervention | Immediate | Rapid | Defined | Set time limit | Operator control |
-| **Openness** | Transparency | Complete | Comprehensive | Clear and layered | Clear | Enough for those inside |
-| **Openness** | Being understood | Maximum | Strict | Strong | Proportionate | Internal |
-| **Internal auditing** | Monitoring (passive) | Continuous, finds small shifts early | Continuous, with control charts | Continuous, with run charts | Counts over time | Ordinary care |
-| **Internal auditing** | Internal audits (active) | Continuous, by separate staff | Regular, by separate staff | Once each certification interval | Self-review | Self-checks |
-| **External auditing** | Automated Constitutional Auditing (passive) | Continuous, in real time | Continuous | Continuous | In proportion | Not required |
-| **External auditing** | Independent audits (active) | Continuous and forensic | Deep and continuous | Robust | Usable when needed | Voluntary |
-| **External auditing** | Certification (SAC, active), with its certification interval | Full depth, 3 months | Full depth, 6 months | Full depth, 1 year | Lighter, 2 years | Voluntary |
-| **Security** | Protection | Layered, against the strongest attackers | Layered and strict | Strong | Basic safeguards | Operator's choice |
-| **Security** | Attack testing and response | Continuous testing, immediate response | Tested at least twice each certification interval, rapid response | Tested each certification interval, defined response | Known weaknesses fixed | Ordinary care |
-| **Failure and recovery** | Failure | Tested continuously | Modeled and disclosed | Visible and controlled | Visible and contained | Stays private |
-| **Failure and recovery** | Continuity | Keeps running | High assurance | Strong recovery | Reasonable recovery | Basic recovery |
+| **Overall** | [Core duty](#711-core-duty) | Maximum | Strict | Strong | Basic | Guidance |
+| **Governance** | [Authority and oversight](#712-authority-and-oversight) | Independent and crisis-ready | Formal | Structured | Light but real | None required |
+| **Governance** | [Intervention](#713-intervention) | Immediate | Rapid | Defined | Set time limit | Operator control |
+| **Openness** | [Transparency](#714-transparency) | Complete | Comprehensive | Clear and layered | Clear | Enough for those inside |
+| **Openness** | [Being understood](#715-being-understood) | Maximum | Strict | Strong | Proportionate | Internal |
+| **Internal auditing** | [Monitoring (passive)](#717-monitoring) | Continuous, finds small shifts early | Continuous, with control charts | Continuous, with run charts | Counts over time | Ordinary care |
+| **Internal auditing** | [Internal audits (active)](#718-internal-audits) | Continuous, by separate staff | Regular, by separate staff | Once each certification interval | Self-review | Self-checks |
+| **External auditing** | [Automated Constitutional Auditing (passive)](#717-monitoring) | Continuous, in real time | Continuous | Continuous | In proportion | Not required |
+| **External auditing** | [Independent audits (active)](#719-independent-audits) | Continuous and forensic | Deep and continuous | Robust | Usable when needed | Voluntary |
+| **External auditing** | [Certification (SAC, active)](#7110-certification), with its certification interval | Full depth, 3 months | Full depth, 6 months | Full depth, 1 year | Lighter, 2 years | Voluntary |
+| **Security** | [Protection](#7111-protection) | Layered, against the strongest attackers | Layered and strict | Strong | Basic safeguards | Operator's choice |
+| **Security** | [Attack testing and response](#7112-attack-testing-and-response) | Continuous testing, immediate response | Tested at least twice each certification interval, rapid response | Tested each certification interval, defined response | Known weaknesses fixed | Ordinary care |
+| **Failure and recovery** | [Failure](#7113-failure) | Tested continuously | Modeled and disclosed | Visible and controlled | Visible and contained | Stays private |
+| **Failure and recovery** | [Continuity](#7114-continuity) | Keeps running | High assurance | Strong recovery | Reasonable recovery | Basic recovery |
+
+These rules apply to every section:
+
+- **How strictness is set:** duties scale under [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) and [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
+- **Operating terms:** the terms in **CJS-3.105** (*Operational cluster library (oDef)*) through **CJS-3.135** (*Integrative cross-leg operations (oDef.22–oDef.23)*) apply as strictly as the core duty of the system's class.
+- **Class P:** a Class P system follows these duties mainly as internal guidance, for as long as it stays Class P.
+- **One system class at a time:** [CS-8.305 §8 Duties at a Glance for Each System Class](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-8-duties-at-a-glance-for-each-system-class) lists the same duties, one system class at a time.
+
+<a id="711-core-duty"></a>
+##### 7.1.1 Core Duty
+
+*In plain terms: the overall standard, which every other duty builds on.*
+
+| System class | What it requires |
+|--------------|------------------|
+| **Class A** | Its duties are non-negotiable, and they are continuously enforced and checked. It must be extremely reliable, resilient, and sound under every condition that can reasonably be foreseen, including attack and degraded operation. The operator has very little discretion, and only to preserve survival, safety, and the system's integrity. |
+| **Class B** | Its duties are strict, enforceable, and continuously checked. It must be highly reliable, accountable, and sound in normal conditions and under attack. The operator's discretion is limited wherever it could materially affect the sentients or systems that depend on it. |
+| **Class C** | Its duties apply in full and are enforceable, in proportion to its risk, impact, and dependency. It must be robustly accountable, transparent, and fair. The operator has flexibility, but answers for outside effects, shared use, and the dependency it creates. |
+| **Class L** | Its duties apply and are enforceable, scaled to its limited risk, impact, and dependency. It must meet basic accountability, transparency, fairness, and correction. The operator has substantial flexibility. |
+| **Class P** | Every Constitutional Constraint binds in full. The process that carries it is mainly guidance for the operator and voluntary participants. The operator's broad discretion over design and process ends when the system's effects extend beyond Class P. |
+
+<a id="712-authority-and-oversight"></a>
+##### 7.1.2 Authority and Oversight
+
+*In plain terms: who is in charge, who watches them, and how others can object.*
+
+| System class | What it requires |
+|--------------|------------------|
+| **Class A** | It is formal, has several layers, and resists capture. Authority is limited in scope. There is independent oversight and audit, there are emergency protocols, and those in charge answer for what they do in normal times and in a crisis. The structures are tested against failure, capture, and manipulation. |
+| **Class B** | It is formal, structured, and enforceable, with clear authority and accountability. There is independent oversight or audit where appropriate, and stakeholders are represented and can challenge decisions. Safeguards prevent concentrated power and systemic capture. |
+| **Class C** | It is structured and accountable, with clear responsibility. Stakeholders can give feedback, challenge decisions, and have disputes resolved. Safeguards prevent capture, hidden control, and one-sided decisions that materially affect participants. |
+| **Class L** | It is light but real, with basic accountability, feedback, correction, and dispute handling. Safeguards prevent avoidable secrecy, arbitrary decisions, and abuse within the limits of what it does. |
+| **Class P** | There are **no** formal outside governance or participation requirements while the system is validly Class P. |
+
+**Critical System Stewards:** an organization that runs or controls a Class A, B, or C system can also carry steward duties:
+
+- **Class A:** the organization also carries the **CSS-A** duties in [CS-20.305 §11 Integrated Risk Governance (Class A/B)](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-11-integrated-risk-governance-class-ab).
+- **Class B:** the organization also carries the **CSS-B** duties in [CS-20.305 §11 Integrated Risk Governance (Class A/B)](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-11-integrated-risk-governance-class-ab).
+- **Class C:** steward duties apply only where [§10 Classification as Steward](#10-classification-as-steward) brings the organization in.
+
+<a id="713-intervention"></a>
+##### 7.1.3 Intervention
+
+*In plain terms: someone with the authority to do it can stop or change the system before harm spreads.*
 
 **Intervention** means acting on a running system to prevent or stop harm: changing, limiting, pausing, isolating, or stopping it. Only those with the authority to do so may intervene, whether they are inside the operator or outside it. The duty is to have a way to intervene that works in time, is not blocked, and shows afterward who used it and why.
+
+| System class | What it requires |
+|--------------|------------------|
+| **Class A** | It is immediate, reliable, and fail-safe, and it still works when the system is degraded or under attack. Authorized stakeholders can halt, isolate, or reconfigure the system in real time, and they coordinate across connected critical systems. Clear rules settle which intervention wins when two conflict. |
+| **Class B** | It is rapid, reliable, and has several layers. It can halt, constrain, or change the system's behavior, is coordinated with those who depend on the system, and is fast enough for the systemic harm that can reasonably be foreseen. |
+| **Class C** | There are defined, effective ways to change, pause, or constrain the system. How fast they work fits its scale and the harm that can be foreseen. Several parties coordinate where that is needed. |
+| **Class L** | For **local** harm, the operator changes, pauses, corrects, or constrains the system within **14 days**, the Tier B outer bound in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Urgency classification and time-scale*). |
+| **Class P** | The operator can directly change, pause, contain, or stop the system. |
+
+**CJS-3.125 §14** (*Accountability: Intervention Governance and Override-Authorization Terms*) sets who may intervene and within what limits, and **CJS-3.135 §23** (*Integrative: Intervention and Override Integrity Terms*) sets what makes it work.
+
+<a id="714-transparency"></a>
+##### 7.1.4 Transparency
+
+*In plain terms: others can see how the system behaves and what its risks are.*
+
+| System class | What it requires |
+|--------------|------------------|
+| **Class A** | It is as complete as security and resistance to abuse allow, precise, and always kept current. Experts and oversight bodies can see how the system behaves, what its risks are, and what it depends on. |
+| **Class B** | It is comprehensive, precise, and always kept current. Stakeholders can understand how the system behaves, what it depends on, what its risks are, and how it interacts with other systems. |
+| **Class C** | It is clear, accessible, and layered. Participants and stakeholders can understand, at scale, how the system behaves, what it depends on, and what its risks and limits are. |
+| **Class L** | It is clear and accessible. It supports informed use, understanding the risks, and challenge where needed. |
+| **Class P** | The operator and voluntary participants can understand how the system behaves and what its limits and risks are. |
+
+<a id="715-being-understood"></a>
+##### 7.1.5 Being Understood
+
+*In plain terms: those the system affects can understand it.*
+
+| System class | What it requires |
+|--------------|------------------|
+| **Class A** | The maximum standard applies. |
+| **Class B** | A strict, high-assurance standard applies. |
+| **Class C** | A strong standard applies, with complexity audits when the system's scale, coupling, or depth of coordination calls for them. |
+| **Class L** | A proportionate standard applies. The operator discloses more when someone contests it, and protection against attack is scaled to its limited impact. |
+| **Class P** | No standing independent complexity audit or public report on comprehensibility is required. The comprehensibility standard and the operating terms in §7.1 (*Duties by System Class*) still guide the design, so that opaque or brittle behavior does not harm others and force a higher system class. |
+
+[CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*) and **Article XX** (*Comprehensibility and Complexity Stewardship*) set this duty.
+
+<a id="716-auditing"></a>
+##### 7.1.6 Auditing
+
+*In plain terms: someone looks at how the system really performs. Some auditing runs by itself and some is done by sentients, and some is done by the operator and some by outsiders.*
 
 **Auditing** differs in who does it and in how it is done:
 
@@ -583,6 +670,19 @@ Find the system's class in the summary, then read its section. The sections gove
 |-------------|-------------------------|-------------------------------------|
 | **Internal:** the operator | Monitoring of processes, continuity, and security | Internal audits |
 | **External:** those independent of the operator | Automated Constitutional Auditing (ACA) | Independent audits and certification (SAC) |
+
+Each kind of auditing does work the others cannot:
+
+- **Passive auditing** gathers results and raises signals as the system runs, automatically wherever that is practical. A signal goes to a sentient who decides what it means. Passive auditing never replaces active auditing.
+- **Active auditing** asks what the numbers miss: whether the system's governance, intervention, and recovery plans hold up in practice, and whether the passive tools themselves work.
+- **Internal auditing** finds problems early, and external auditors may see all of its findings. It never takes the place of an audit that must be independent.
+
+**To the Public Audit Office:** monitoring results and audit findings, internal and external, flow automatically to that office, under [Subcore 7-G §4.2 Automatic Audit Information](subcore_07.070_public_audit_office.md#42-automatic-audit-information).
+
+<a id="717-monitoring"></a>
+##### 7.1.7 Monitoring
+
+*In plain terms: this is the passive auditing. From Class C up it never stops while the system runs.*
 
 **Continuous monitoring** is required at Class A, B, and C. Passive auditing, both internal and external, runs without a break for as long as the system runs, and it covers:
 
@@ -595,193 +695,130 @@ Continuous monitoring has these limits:
 - **Independent view:** the external monitors get their data straight from the system, so the operator cannot filter it. They can see, and they cannot control the system.
 - **Watches the system, not sentients:** it collects only what these purposes need. It is never a way to follow what sentients say, think, or do. All privacy protections apply to it in full.
 - **Gaps are reported:** a break in monitoring is written down, explained, and closed. An unexplained break is itself a signal.
-- **To the Public Audit Office:** monitoring results and audit findings, internal and external, flow automatically to that office, under [Subcore 7-G §4.2 Automatic Audit Information](subcore_07.070_public_audit_office.md#42-automatic-audit-information).
+
+**Internal monitoring** is done by the operator:
+
+| System class | What it requires |
+|--------------|------------------|
+| **Class A** | It runs continuously over processes, continuity, and security. It does everything Class B requires, and it detects small lasting shifts and raises signals as results arrive. The Public Audit Office verifies the method and the figures at each certification and audit. Tolerances tighten toward six sigma. |
+| **Class B** | It runs continuously over processes, continuity, and security. It uses control charts with stated limits, published tolerances, readings that show whether the process is in control and in tolerance, and reported capability. The Public Audit Office verifies the method. |
+| **Class C** | It runs continuously over processes, continuity, and security. It uses run charts with published signal rules. Each signal is investigated, fixed, and checked, and a summary is published. |
+| **Class L** | The operator keeps comparable counts and reviews them in time order at each certification and audit. |
+| **Class P** | Nothing is required under Subcore 2-A beyond the notes that ordinary care needs. |
+
+**External monitoring** is Automated Constitutional Auditing, done by those independent of the operator:
+
+| System class | What it requires |
+|--------------|------------------|
+| **Class A** | It runs continuously and in real time over processes, continuity, and security, so that harm and violations of the most basic requirements are detected, documented, and answered as they happen. |
+| **Class B** | It runs continuously over processes, continuity, and security, so that harm and violations of the most basic requirements are detected, documented, and answered quickly. |
+| **Class C** | It runs continuously over processes, continuity, and security. How finely it measures fits the system's scale and the harm that can be foreseen. |
+| **Class L** | It is light, in proportion to the system's limited effects. |
+| **Class P** | None is required while the system is validly Class P. |
+
+[Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires) holds the full method, and CS-4.345 §7 (*Non-Experimental Systems*) requires and limits Automated Constitutional Auditing.
+
+<a id="718-internal-audits"></a>
+##### 7.1.8 Internal Audits
+
+*In plain terms: the operator examines its own system and fixes what it finds.*
+
+| System class | What it requires |
+|--------------|------------------|
+| **Class A** | They run continuously. The staff who carry them out are separate from those who run the system, and they report straight to those who govern it. Each finding is corrected and the fix is tested. |
+| **Class B** | They are regular, with at least one full audit in each certification interval. The staff who carry them out are separate from those who run the system, and they report straight to those who govern it. Each finding is corrected and the fix is tested. |
+| **Class C** | There is at least one in each certification interval. No one audits their own work, and each finding is corrected. |
+| **Class L** | Before each certification, the operator reviews its own system in a simple way and corrects what it finds. |
+| **Class P** | They are minimal or informal, such as self-checks, debugging, and recovery. |
+
+<a id="719-independent-audits"></a>
+##### 7.1.9 Independent Audits
+
+*In plain terms: auditors from outside examine the system, with evidence they can test.*
+
+| System class | What it requires |
+|--------------|------------------|
+| **Class A** | They are continuous, detailed, and independently verifiable, with forensic analysis. They look for systemic risk, such as harm that spreads across domains or through several dependent systems. |
+| **Class B** | They are deep, continuous, and independently verifiable. They cover the system's integrity, systemic risk, and formal oversight. |
+| **Class C** | They are robust, reliable, and usable in practice. They support systemic investigation, tracing outcomes, checking fairness, and accountability across large, connected groups of users. |
+| **Class L** | The evidence exists and is usable in practice, enough to investigate issues, resolve disputes, and answer for meaningful harm. |
+| **Class P** | Review by others is voluntary. |
+
+<a id="7110-certification"></a>
+##### 7.1.10 Certification
+
+*In plain terms: a forum-supervised process verifies the whole system, again and again.*
+
+[System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) (SAC) is the forum-supervised process that verifies whether a system is truly aligned with this Constitution. Its evaluation under [Subcore 8-B §4.5 Duties for the System's Class](subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class) tests whether each duty is met in practice. Each interval below is the longest allowed between full certifications, and a first certification is provisional and runs on a shorter one.
+
+| System class | What it requires |
+|--------------|------------------|
+| **Class A** | SAC is mandatory at full depth, on the Class A certification interval of **3 months**. |
+| **Class B** | SAC is mandatory at full depth, on the Class B certification interval of **6 months**. |
+| **Class C** | SAC is mandatory at full depth, on the Class C certification interval of **1 year**. |
+| **Class L** | SAC is mandatory but proportionate, with simpler records where permitted, on the Class L certification interval of **2 years**. It is done before the operator relies on any claim about classification, governance, limits, or compliance. |
+| **Class P** | SAC is encouraged but voluntary. It becomes mandatory if the system is reclassified to Class L or higher, or if the operator claims that the system complies with this Constitution. |
+
+Two other texts complete this duty:
+
+- **Depth:** [§8.2 Reclassification Requirement](#82-reclassification-requirement) sets which system classes must certify, and [Subcore 8-B System Alignment Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) says how.
+- **Timing:** [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Review cadence*) owns the intervals and the audit halfway through each one.
+
+<a id="7111-protection"></a>
+##### 7.1.11 Protection
+
+*In plain terms: the system is hard to attack or misuse.*
 
 **Security** means protecting the system, its data, and those who rely on it from attack, misuse, and unauthorized access or change.
 
-Each kind of auditing does work the others cannot:
+| System class | What it requires |
+|--------------|------------------|
+| **Class A** | It has several layers and is built to hold against the strongest attackers that can reasonably be foreseen, including insiders. No single failure, sentient, or supplier can open the whole system. |
+| **Class B** | It has several layers and is strict. Access is limited to what each role needs, and one failure does not open the whole system. |
+| **Class C** | It is strong. It covers the attacks and misuse that can reasonably be foreseen at the system's scale, including misuse of its incentives and shared services. |
+| **Class L** | Basic safeguards are in place, such as access control, updates, and backups. |
+| **Class P** | The operator chooses the safeguards. They **must** keep the system from becoming a way to harm others. |
 
-- **Passive auditing** gathers results and raises signals as the system runs, automatically wherever that is practical. A signal goes to a sentient who decides what it means. Passive auditing never replaces active auditing.
-- **Active auditing** asks what the numbers miss: whether the system's governance, intervention, and recovery plans hold up in practice, and whether the passive tools themselves work.
-- **Internal auditing** finds problems early, and external auditors may see all of its findings. It never takes the place of an audit that must be independent.
+**CJS-3.130 §21** (*Continuity: Adversarial Robustness and Abuse-Resistance Terms*) holds the full rules for this duty and the next, including the limits that keep defenses from overreaching.
 
-These rules apply to every section:
+<a id="7112-attack-testing-and-response"></a>
+##### 7.1.12 Attack Testing and Response
 
-- **How strictness is set:** duties scale under [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) and [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
-- **Operating terms:** the terms in **CJS-3.105** (*Operational cluster library (oDef)*) through **CJS-3.135** (*Integrative cross-leg operations (oDef.22–oDef.23)*) apply as strictly as the core duty of the system's class.
-- **Certification:** [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) (SAC) is the forum-supervised process that verifies whether a system is truly aligned with this Constitution. Its evaluation under [Subcore 8-B §4.5 Duties for the System's Class](subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class) tests whether each duty is met in practice. Each interval below is the longest allowed between full certifications, and a first certification is provisional and runs on a shorter one.
-- **Rules behind these duties:**
-  - **Certification:**
-    - **Depth:** [§8.2 Reclassification Requirement](#82-reclassification-requirement) sets which system classes must certify, and [Subcore 8-B System Alignment Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) says how.
-    - **Timing:** [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Review cadence*) owns the intervals and the audit halfway through each one.
-  - **Other duties:**
-    - **Being understood:** [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*) and **Article XX** (*Comprehensibility and Complexity Stewardship*) set this duty.
-    - **Monitoring:** [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires) holds the full method, and CS-4.345 §7 (*Non-Experimental Systems*) requires and limits Automated Constitutional Auditing.
-    - **Security:** **CJS-3.130 §21** (*Continuity: Adversarial Robustness and Abuse-Resistance Terms*) holds the full rules, including the limits that keep defenses from overreaching.
-    - **Intervention:** **CJS-3.125 §14** (*Accountability: Intervention Governance and Override-Authorization Terms*) sets who may intervene and within what limits, and **CJS-3.135 §23** (*Integrative: Intervention and Override Integrity Terms*) sets what makes it work.
+*In plain terms: the defenses are tried out before a real attacker does it, and there is an answer when an attack comes.*
 
-##### 7.1.1 Class A Duties
+| System class | What it requires |
+|--------------|------------------|
+| **Class A** | Attack testing is continuous, and part of it is done by independent testers. The response to an attack is immediate, and it keeps the functions that survival depends on running. |
+| **Class B** | The system is tested by simulated attack at least twice in each certification interval, and at least one of those tests is done by independent testers. The response is rapid, and those who depend on the system are told what they need to know to protect themselves. |
+| **Class C** | The system is tested by simulated attack at least once in each certification interval. There is a defined response, and those affected are told in time to protect themselves. |
+| **Class L** | The operator fixes known weaknesses and tells those affected when an attack or leak could harm them. |
+| **Class P** | Ordinary care is enough while effects stay inside the private boundary. |
 
-*In plain terms: survival can depend on this system, or its risk is among the gravest, so its duties are the strictest and are never negotiable.*
+<a id="7113-failure"></a>
+##### 7.1.13 Failure
 
-**Core duty:** its duties are non-negotiable, and they are continuously enforced and checked. It must be extremely reliable, resilient, and sound under every condition that can reasonably be foreseen, including attack and degraded operation. The operator has very little discretion, and only to preserve survival, safety, and the system's integrity.
+*In plain terms: when the system breaks, it breaks in a way that is seen and contained.*
 
-A Class A system carries every duty at its maximum:
+| System class | What it requires |
+|--------------|------------------|
+| **Class A** | The ways it can fail are explicitly modeled, minimized, and continuously tested. By default it fails safe or preserves survival. Uncontrolled or unbounded [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) is unacceptable. |
+| **Class B** | The ways it can fail are explicitly modeled and disclosed. It fails safe or stays contained where possible, and it is designed to prevent uncontrolled or unbounded cascading failure and systemic disruption. |
+| **Class C** | Failures are visible, controlled, and never hidden or misrepresented. They **must not** silently spread or grow beyond those who depend on the system. |
+| **Class L** | Failures are visible and contained, and they are **prevented** from growing into broader systemic harm. |
+| **Class P** | Failures **stay within** the private boundary and **must not** cause material harm outside it. |
 
-- **Governance:**
-  - **Authority and oversight:** it is formal, has several layers, and resists capture. Authority is limited in scope. There is independent oversight and audit, there are emergency protocols, and those in charge answer for what they do in normal times and in a crisis. The structures are tested against failure, capture, and manipulation.
-  - **Stewards:** the organization also carries the **CSS-A** duties in [CS-20.305 §11 Integrated Risk Governance (Class A/B)](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-11-integrated-risk-governance-class-ab).
-  - **Intervention:** it is immediate, reliable, and fail-safe, and it still works when the system is degraded or under attack. Authorized stakeholders can halt, isolate, or reconfigure the system in real time, and they coordinate across connected critical systems. Clear rules settle which intervention wins when two conflict.
-- **Openness:**
-  - **Transparency:** it is as complete as security and resistance to abuse allow, precise, and always kept current. Experts and oversight bodies can see how the system behaves, what its risks are, and what it depends on.
-  - **Being understood:** the maximum standard applies.
-- **Auditing:**
-  - **Internal:**
-    - **Passive, monitoring:** it runs continuously over processes, continuity, and security. It does everything Class B requires, and it detects small lasting shifts and raises signals as results arrive. The Public Audit Office verifies the method and the figures at each certification and audit. Tolerances tighten toward six sigma.
-    - **Active, internal audits:** they run continuously. The staff who carry them out are separate from those who run the system, and they report straight to those who govern it. Each finding is corrected and the fix is tested.
-  - **External:**
-    - **Passive, ACA:** it runs continuously and in real time over processes, continuity, and security, so that harm and violations of the most basic requirements are detected, documented, and answered as they happen.
-    - **Active, independent audits:** they are continuous, detailed, and independently verifiable, with forensic analysis. They look for systemic risk, such as harm that spreads across domains or through several dependent systems.
-    - **Active, certification:** SAC is mandatory at full depth, on the Class A certification interval of **3 months**.
+<a id="7114-continuity"></a>
+##### 7.1.14 Continuity
 
-It also guards against attack and failure:
+*In plain terms: the system keeps going, or comes back in time.*
 
-- **Security:**
-  - **Protection:** it has several layers and is built to hold against the strongest attackers that can reasonably be foreseen, including insiders. No single failure, sentient, or supplier can open the whole system.
-  - **Attack testing and response:** attack testing is continuous, and part of it is done by independent testers. The response to an attack is immediate, and it keeps the functions that survival depends on running.
-- **Failure and recovery:**
-  - **Failure:** the ways it can fail are explicitly modeled, minimized, and continuously tested. By default it fails safe or preserves survival. Uncontrolled or unbounded [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) is unacceptable.
-  - **Continuity:** it runs continuously, within the limits survival allows. It has redundancy, is spread across places and systems, can fall back and recover its essential functions, and has a plan for degraded performance. If part of it fails, it degrades in a controlled and visible way that preserves survival. A prolonged disruption is a critical emergency.
-
-##### 7.1.2 Class B Duties
-
-*In plain terms: others cannot do their core work without this system, or its risk is very high, so its duties are strict and constantly checked.*
-
-**Core duty:** its duties are strict, enforceable, and continuously checked. It must be highly reliable, accountable, and sound in normal conditions and under attack. The operator's discretion is limited wherever it could materially affect the sentients or systems that depend on it.
-
-A Class B system carries strict, high-assurance duties:
-
-- **Governance:**
-  - **Authority and oversight:** it is formal, structured, and enforceable, with clear authority and accountability. There is independent oversight or audit where appropriate, and stakeholders are represented and can challenge decisions. Safeguards prevent concentrated power and systemic capture.
-  - **Stewards:** the organization also carries the **CSS-B** duties in [CS-20.305 §11 Integrated Risk Governance (Class A/B)](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-11-integrated-risk-governance-class-ab).
-  - **Intervention:** it is rapid, reliable, and has several layers. It can halt, constrain, or change the system's behavior, is coordinated with those who depend on the system, and is fast enough for the systemic harm that can reasonably be foreseen.
-- **Openness:**
-  - **Transparency:** it is comprehensive, precise, and always kept current. Stakeholders can understand how the system behaves, what it depends on, what its risks are, and how it interacts with other systems.
-  - **Being understood:** a strict, high-assurance standard applies.
-- **Auditing:**
-  - **Internal:**
-    - **Passive, monitoring:** it runs continuously over processes, continuity, and security. It uses control charts with stated limits, published tolerances, readings that show whether the process is in control and in tolerance, and reported capability. The Public Audit Office verifies the method.
-    - **Active, internal audits:** they are regular, with at least one full audit in each certification interval. The staff who carry them out are separate from those who run the system, and they report straight to those who govern it. Each finding is corrected and the fix is tested.
-  - **External:**
-    - **Passive, ACA:** it runs continuously over processes, continuity, and security, so that harm and violations of the most basic requirements are detected, documented, and answered quickly.
-    - **Active, independent audits:** they are deep, continuous, and independently verifiable. They cover the system's integrity, systemic risk, and formal oversight.
-    - **Active, certification:** SAC is mandatory at full depth, on the Class B certification interval of **6 months**.
-
-It also guards against attack and failure:
-
-- **Security:**
-  - **Protection:** it has several layers and is strict. Access is limited to what each role needs, and one failure does not open the whole system.
-  - **Attack testing and response:** the system is tested by simulated attack at least twice in each certification interval, and at least one of those tests is done by independent testers. The response is rapid, and those who depend on the system are told what they need to know to protect themselves.
-- **Failure and recovery:**
-  - **Failure:** the ways it can fail are explicitly modeled and disclosed. It fails safe or stays contained where possible, and it is designed to prevent uncontrolled or unbounded cascading failure and systemic disruption.
-  - **Continuity:** it gives high assurance, with redundancy, fallback modes, and recovery across systems. A prolonged disruption is treated as a systemic risk event.
-
-##### 7.1.3 Class C Duties
-
-*In plain terms: this system reaches many communities, but critical functions can go on without it. Its duties are strong and fully enforceable, in proportion to its effects.*
-
-**Core duty:** its duties apply in full and are enforceable, in proportion to its risk, impact, and dependency. It must be robustly accountable, transparent, and fair. The operator has flexibility, but answers for outside effects, shared use, and the dependency it creates.
-
-A Class C system carries strong, enforceable duties:
-
-- **Governance:**
-  - **Authority and oversight:** it is structured and accountable, with clear responsibility. Stakeholders can give feedback, challenge decisions, and have disputes resolved. Safeguards prevent capture, hidden control, and one-sided decisions that materially affect participants.
-  - **Stewards:** Critical System Steward duties apply only where [§10 Classification as Steward](#10-classification-as-steward) brings the organization in.
-  - **Intervention:** there are defined, effective ways to change, pause, or constrain the system. How fast they work fits its scale and the harm that can be foreseen. Several parties coordinate where that is needed.
-- **Openness:**
-  - **Transparency:** it is clear, accessible, and layered. Participants and stakeholders can understand, at scale, how the system behaves, what it depends on, and what its risks and limits are.
-  - **Being understood:** a strong standard applies, with complexity audits when the system's scale, coupling, or depth of coordination calls for them.
-- **Auditing:**
-  - **Internal:**
-    - **Passive, monitoring:** it runs continuously over processes, continuity, and security. It uses run charts with published signal rules. Each signal is investigated, fixed, and checked, and a summary is published.
-    - **Active, internal audits:** there is at least one in each certification interval. No one audits their own work, and each finding is corrected.
-  - **External:**
-    - **Passive, ACA:** it runs continuously over processes, continuity, and security. How finely it measures fits the system's scale and the harm that can be foreseen.
-    - **Active, independent audits:** they are robust, reliable, and usable in practice. They support systemic investigation, tracing outcomes, checking fairness, and accountability across large, connected groups of users.
-    - **Active, certification:** SAC is mandatory at full depth, on the Class C certification interval of **1 year**.
-
-It also guards against attack and failure:
-
-- **Security:**
-  - **Protection:** it is strong. It covers the attacks and misuse that can reasonably be foreseen at the system's scale, including misuse of its incentives and shared services.
-  - **Attack testing and response:** the system is tested by simulated attack at least once in each certification interval. There is a defined response, and those affected are told in time to protect themselves.
-- **Failure and recovery:**
-  - **Failure:** failures are visible, controlled, and never hidden or misrepresented. They **must not** silently spread or grow beyond those who depend on the system.
-  - **Continuity:** strong recovery is expected. It is coordinated to keep disruption from cascading to the participants and systems that depend on it.
-
-##### 7.1.4 Class L Duties
-
-*In plain terms: this system's effects are local and limited. It answers for them with real but light duties, and the operator keeps a lot of freedom.*
-
-**Core duty:** its duties apply and are enforceable, scaled to its limited risk, impact, and dependency. It must meet basic accountability, transparency, fairness, and correction. The operator has substantial flexibility.
-
-A Class L system carries standard duties, in proportion to its limited effects:
-
-- **Governance:**
-  - **Authority and oversight:** it is light but real, with basic accountability, feedback, correction, and dispute handling. Safeguards prevent avoidable secrecy, arbitrary decisions, and abuse within the limits of what it does.
-  - **Intervention:** for **local** harm, the operator changes, pauses, corrects, or constrains the system within **14 days**, the Tier B outer bound in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Urgency classification and time-scale*).
-- **Openness:**
-  - **Transparency:** it is clear and accessible. It supports informed use, understanding the risks, and challenge where needed.
-  - **Being understood:** a proportionate standard applies. The operator discloses more when someone contests it, and protection against attack is scaled to its limited impact.
-- **Auditing:**
-  - **Internal:**
-    - **Passive, monitoring:** the operator keeps comparable counts and reviews them in time order at each certification and audit.
-    - **Active, internal audits:** before each certification, the operator reviews its own system in a simple way and corrects what it finds.
-  - **External:**
-    - **Passive, ACA:** it is light, in proportion to the system's limited effects.
-    - **Active, independent audits:** the evidence exists and is usable in practice, enough to investigate issues, resolve disputes, and answer for meaningful harm.
-    - **Active, certification:** SAC is mandatory but proportionate, with simpler records where permitted, on the Class L certification interval of **2 years**. It is done before the operator relies on any claim about classification, governance, limits, or compliance.
-
-It also guards against attack and failure:
-
-- **Security:**
-  - **Protection:** basic safeguards are in place, such as access control, updates, and backups.
-  - **Attack testing and response:** the operator fixes known weaknesses and tells those affected when an attack or leak could harm them.
-- **Failure and recovery:**
-  - **Failure:** failures are visible and contained, and they are **prevented** from growing into broader systemic harm.
-  - **Continuity:** recovery is reasonable, and a prolonged disruption should **not** cause disproportionate harm to participants.
-
-##### 7.1.5 Class P Duties
-
-*In plain terms: this system stays private or below every line that matters to others, so the process around its duties is mainly guidance. The Constitutional Constraints still bind in full.*
-
-**Core duty:** every Constitutional Constraint binds in full. The process that carries it is mainly guidance for the operator and voluntary participants. The operator's broad discretion over design and process ends when the system's effects extend beyond Class P.
-
-A Class P system follows these duties mainly as internal guidance, for as long as it stays Class P:
-
-- **Governance:**
-  - **Authority and oversight:** there are **no** formal outside governance or participation requirements while the system is validly Class P.
-  - **Intervention:** the operator can directly change, pause, contain, or stop the system.
-- **Openness:**
-  - **Transparency:** the operator and voluntary participants can understand how the system behaves and what its limits and risks are.
-  - **Being understood:** no standing independent complexity audit or public report on comprehensibility is required. The comprehensibility standard and the operating terms listed at the start of this section still guide the design, so that opaque or brittle behavior does not harm others and force a higher system class.
-- **Auditing:**
-  - **Internal:**
-    - **Passive, monitoring:** nothing is required under Subcore 2-A beyond the notes that ordinary care needs.
-    - **Active, internal audits:** they are minimal or informal, such as self-checks, debugging, and recovery.
-  - **External:**
-    - **Passive, ACA:** none is required while the system is validly Class P.
-    - **Active, independent audits:** review by others is voluntary.
-    - **Active, certification:** SAC is encouraged but voluntary. It becomes mandatory if the system is reclassified to Class L or higher, or if the operator claims that the system complies with this Constitution.
-
-It also guards against attack and failure:
-
-- **Security:**
-  - **Protection:** the operator chooses the safeguards. They **must** keep the system from becoming a way to harm others.
-  - **Attack testing and response:** ordinary care is enough while effects stay inside the private boundary.
-- **Failure and recovery:**
-  - **Failure:** failures **stay within** the private boundary and **must not** cause material harm outside it.
-  - **Continuity:** the operator recovers, rolls back, or corrects where feasible. **No** formal guarantee of continuity is required.
+| System class | What it requires |
+|--------------|------------------|
+| **Class A** | It runs continuously, within the limits survival allows. It has redundancy, is spread across places and systems, can fall back and recover its essential functions, and has a plan for degraded performance. If part of it fails, it degrades in a controlled and visible way that preserves survival. A prolonged disruption is a critical emergency. |
+| **Class B** | It gives high assurance, with redundancy, fallback modes, and recovery across systems. A prolonged disruption is treated as a systemic risk event. |
+| **Class C** | Strong recovery is expected. It is coordinated to keep disruption from cascading to the participants and systems that depend on it. |
+| **Class L** | Recovery is reasonable, and a prolonged disruption should **not** cause disproportionate harm to participants. |
+| **Class P** | The operator recovers, rolls back, or corrects where feasible. **No** formal guarantee of continuity is required. |
 
 #### 7.2 Informed Participation Floor
 

@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-25T03:11:28+00:00",
+  "generated_at": "2026-12-25T03:24:30+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1906,9 +1906,9 @@
       ]
     },
     "subcore_08.010_system_classification.md": {
-      "total_lines": 1128,
+      "total_lines": 1165,
       "sections": [
-        {"header":"SUBCORE 8-A: SYSTEM CLASSIFICATION","level":1,"line_start":2,"line_end":1128,"anchor":"#subcore-8-a-system-classification"},
+        {"header":"SUBCORE 8-A: SYSTEM CLASSIFICATION","level":1,"line_start":2,"line_end":1165,"anchor":"#subcore-8-a-system-classification"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":25,"line_end":67,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Systems Are Classified","level":3,"line_start":68,"line_end":100,"anchor":"#2-why-systems-are-classified"},
         {"header":"3. How to Classify a System","level":3,"line_start":101,"line_end":200,"anchor":"#3-how-to-classify-a-system"},
@@ -1929,30 +1929,39 @@
         {"header":"5.5 Class P: Personal, Private-Use, Isolated, and Experimental Systems","level":4,"line_start":453,"line_end":492,"anchor":null},
         {"header":"5.6 Class P Ordinary Community Activity","level":4,"line_start":493,"line_end":504,"anchor":null},
         {"header":"6. Dependency Types (Dep-A–P)","level":3,"line_start":505,"line_end":535,"anchor":null},
-        {"header":"7. Duties for Each System Class","level":3,"line_start":536,"line_end":849,"anchor":"#7-duties-for-each-system-class"},
-        {"header":"7.1 Duties by System Class","level":4,"line_start":555,"line_end":785,"anchor":null},
-        {"header":"7.1.1 Class A Duties","level":5,"line_start":623,"line_end":655,"anchor":null},
-        {"header":"7.1.2 Class B Duties","level":5,"line_start":656,"line_end":688,"anchor":null},
-        {"header":"7.1.3 Class C Duties","level":5,"line_start":689,"line_end":721,"anchor":null},
-        {"header":"7.1.4 Class L Duties","level":5,"line_start":722,"line_end":753,"anchor":null},
-        {"header":"7.1.5 Class P Duties","level":5,"line_start":754,"line_end":785,"anchor":null},
-        {"header":"7.2 Informed Participation Floor","level":4,"line_start":786,"line_end":789,"anchor":null},
-        {"header":"7.3 Resilience and Continuity","level":4,"line_start":790,"line_end":810,"anchor":null},
-        {"header":"7.4 Concentration Thresholds and Mitigation Triggers","level":4,"line_start":811,"line_end":826,"anchor":null},
-        {"header":"7.5 Scarce Capacity, APIs, and Traffic Priority (Class A/B/C)","level":4,"line_start":827,"line_end":839,"anchor":null},
-        {"header":"7.6 Commercial-Use Surcharges and Reinvestment","level":4,"line_start":840,"line_end":849,"anchor":null},
-        {"header":"8. Reclassification","level":3,"line_start":850,"line_end":910,"anchor":"#8-reclassification"},
-        {"header":"8.1 Reclassification Edges","level":4,"line_start":864,"line_end":878,"anchor":null},
-        {"header":"8.2 Reclassification Requirement","level":4,"line_start":879,"line_end":910,"anchor":null},
-        {"header":"9. Domain Taxonomy and Ordinary Examples","level":3,"line_start":911,"line_end":962,"anchor":"#9-domain-taxonomy-and-ordinary-examples"},
-        {"header":"9.1 Published Domain Map","level":4,"line_start":926,"line_end":949,"anchor":"#91-published-domain-map"},
-        {"header":"9.2 Ordinary Application Examples","level":4,"line_start":950,"line_end":962,"anchor":"#92-ordinary-application-examples"},
-        {"header":"10. Classification as Steward","level":3,"line_start":963,"line_end":1015,"anchor":null},
-        {"header":"11. Stewardship Criticality Levels","level":3,"line_start":1016,"line_end":1043,"anchor":null},
-        {"header":"12. Domain-Crossing Procedures: Small Businesses, Insider Reporting, and Light Classification Challenges","level":3,"line_start":1044,"line_end":1128,"anchor":"#12-domain-crossing-procedures-small-businesses-insider-reporting-and-light-classification-challenges"},
-        {"header":"12.1 Small Businesses: Routine Decisions and Policy-Once Rule","level":4,"line_start":1059,"line_end":1076,"anchor":"#121-small-businesses-routine-decisions-and-policy-once-rule"},
-        {"header":"12.2 Insider Reporting of a Domain Crossing","level":4,"line_start":1077,"line_end":1095,"anchor":"#122-insider-reporting-of-a-domain-crossing"},
-        {"header":"12.3 Light Classification Challenge Procedure","level":4,"line_start":1096,"line_end":1128,"anchor":"#123-light-classification-challenge-procedure"}
+        {"header":"7. Duties for Each System Class","level":3,"line_start":536,"line_end":886,"anchor":"#7-duties-for-each-system-class"},
+        {"header":"7.1 Duties by System Class","level":4,"line_start":555,"line_end":822,"anchor":null},
+        {"header":"7.1.1 Core Duty","level":5,"line_start":586,"line_end":598,"anchor":"#711-core-duty"},
+        {"header":"7.1.2 Authority and Oversight","level":5,"line_start":599,"line_end":617,"anchor":"#712-authority-and-oversight"},
+        {"header":"7.1.3 Intervention","level":5,"line_start":618,"line_end":634,"anchor":"#713-intervention"},
+        {"header":"7.1.4 Transparency","level":5,"line_start":635,"line_end":647,"anchor":"#714-transparency"},
+        {"header":"7.1.5 Being Understood","level":5,"line_start":648,"line_end":662,"anchor":"#715-being-understood"},
+        {"header":"7.1.6 Auditing","level":5,"line_start":663,"line_end":682,"anchor":"#716-auditing"},
+        {"header":"7.1.7 Monitoring","level":5,"line_start":683,"line_end":721,"anchor":"#717-monitoring"},
+        {"header":"7.1.8 Internal Audits","level":5,"line_start":722,"line_end":734,"anchor":"#718-internal-audits"},
+        {"header":"7.1.9 Independent Audits","level":5,"line_start":735,"line_end":747,"anchor":"#719-independent-audits"},
+        {"header":"7.1.10 Certification","level":5,"line_start":748,"line_end":767,"anchor":"#7110-certification"},
+        {"header":"7.1.11 Protection","level":5,"line_start":768,"line_end":784,"anchor":"#7111-protection"},
+        {"header":"7.1.12 Attack Testing and Response","level":5,"line_start":785,"line_end":797,"anchor":"#7112-attack-testing-and-response"},
+        {"header":"7.1.13 Failure","level":5,"line_start":798,"line_end":810,"anchor":"#7113-failure"},
+        {"header":"7.1.14 Continuity","level":5,"line_start":811,"line_end":822,"anchor":"#7114-continuity"},
+        {"header":"7.2 Informed Participation Floor","level":4,"line_start":823,"line_end":826,"anchor":null},
+        {"header":"7.3 Resilience and Continuity","level":4,"line_start":827,"line_end":847,"anchor":null},
+        {"header":"7.4 Concentration Thresholds and Mitigation Triggers","level":4,"line_start":848,"line_end":863,"anchor":null},
+        {"header":"7.5 Scarce Capacity, APIs, and Traffic Priority (Class A/B/C)","level":4,"line_start":864,"line_end":876,"anchor":null},
+        {"header":"7.6 Commercial-Use Surcharges and Reinvestment","level":4,"line_start":877,"line_end":886,"anchor":null},
+        {"header":"8. Reclassification","level":3,"line_start":887,"line_end":947,"anchor":"#8-reclassification"},
+        {"header":"8.1 Reclassification Edges","level":4,"line_start":901,"line_end":915,"anchor":null},
+        {"header":"8.2 Reclassification Requirement","level":4,"line_start":916,"line_end":947,"anchor":null},
+        {"header":"9. Domain Taxonomy and Ordinary Examples","level":3,"line_start":948,"line_end":999,"anchor":"#9-domain-taxonomy-and-ordinary-examples"},
+        {"header":"9.1 Published Domain Map","level":4,"line_start":963,"line_end":986,"anchor":"#91-published-domain-map"},
+        {"header":"9.2 Ordinary Application Examples","level":4,"line_start":987,"line_end":999,"anchor":"#92-ordinary-application-examples"},
+        {"header":"10. Classification as Steward","level":3,"line_start":1000,"line_end":1052,"anchor":null},
+        {"header":"11. Stewardship Criticality Levels","level":3,"line_start":1053,"line_end":1080,"anchor":null},
+        {"header":"12. Domain-Crossing Procedures: Small Businesses, Insider Reporting, and Light Classification Challenges","level":3,"line_start":1081,"line_end":1165,"anchor":"#12-domain-crossing-procedures-small-businesses-insider-reporting-and-light-classification-challenges"},
+        {"header":"12.1 Small Businesses: Routine Decisions and Policy-Once Rule","level":4,"line_start":1096,"line_end":1113,"anchor":"#121-small-businesses-routine-decisions-and-policy-once-rule"},
+        {"header":"12.2 Insider Reporting of a Domain Crossing","level":4,"line_start":1114,"line_end":1132,"anchor":"#122-insider-reporting-of-a-domain-crossing"},
+        {"header":"12.3 Light Classification Challenge Procedure","level":4,"line_start":1133,"line_end":1165,"anchor":"#123-light-classification-challenge-procedure"}
       ]
     },
     "subcore_08.020_system_alignment_certification_evaluation.md": {
@@ -4059,11 +4068,17 @@
       ]
     },
     "corpus_systems/cs_08.305_system_classification_machinery.md": {
-      "total_lines": 382,
+      "total_lines": 498,
       "sections": [
-        {"header":"CS-8.305: System Classification Machinery","level":1,"line_start":2,"line_end":382,"anchor":null},
+        {"header":"CS-8.305: System Classification Machinery","level":1,"line_start":2,"line_end":498,"anchor":null},
         {"header":"CS-8.305 §1 Purpose, Role, and Scope","level":2,"line_start":40,"line_end":137,"anchor":null},
-        {"header":"CS-8.305 §7 Classification Governance, Disclosure, and Challenge","level":2,"line_start":138,"line_end":382,"anchor":"#14-alignment-status-certification-and-ambiguity-default"}
+        {"header":"CS-8.305 §7 Classification Governance, Disclosure, and Challenge","level":2,"line_start":138,"line_end":377,"anchor":"#14-alignment-status-certification-and-ambiguity-default"},
+        {"header":"CS-8.305 §8 Duties at a Glance for Each System Class","level":2,"line_start":378,"line_end":498,"anchor":"#79-high-dependency-private-chokepoints"},
+        {"header":"8.1 Duties of a Class A System","level":3,"line_start":385,"line_end":406,"anchor":"#81-duties-of-a-class-a-system"},
+        {"header":"8.2 Duties of a Class B System","level":3,"line_start":407,"line_end":428,"anchor":"#82-duties-of-a-class-b-system"},
+        {"header":"8.3 Duties of a Class C System","level":3,"line_start":429,"line_end":450,"anchor":"#83-duties-of-a-class-c-system"},
+        {"header":"8.4 Duties of a Class L System","level":3,"line_start":451,"line_end":472,"anchor":"#84-duties-of-a-class-l-system"},
+        {"header":"8.5 Duties of a Class P System","level":3,"line_start":473,"line_end":498,"anchor":"#85-duties-of-a-class-p-system"}
       ]
     },
     "corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md": {
