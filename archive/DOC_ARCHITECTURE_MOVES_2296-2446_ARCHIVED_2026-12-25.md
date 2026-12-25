@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2445
+# Archived doc_architecture move history: moves 2296–2446
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -392,3 +392,5 @@ Committed.
 **Two thousand four hundred and forty-fourth move (Schools, colleges, and universities named, custodian, asked in session, 2026-12-25, wording only).** [Subcore 7-Y §8.2 Removing Barriers](../subcore_07.250_public_health_office.md#82-removing-barriers) and §8.5 (*Mental Health Education*) now name schools, colleges, and universities among the places of learning they reach. Committed.
 
 **Two thousand four hundred and forty-fifth move (Shared rules for body and mind, custodian, asked in session, 2026-12-25, scope stated).** [Subcore 7-Y §8 Preventive Care and Mental Health](../subcore_07.250_public_health_office.md#8-preventive-care-and-mental-health) now says that §§8.1 to 8.3 apply in full to physical and mental health, and that §§8.4 and 8.5 add what mental health needs beyond that. Community programs (§8.3) list areas for the body and for the mind, and community health workers are trained to notice both. Committed.
+
+**Two thousand four hundred and forty-sixth move (Mental health education becomes a top-level section, custodian, asked in session, 2026-12-25, structure only).** [Subcore 7-Y §9 Mental Health Education](../subcore_07.250_public_health_office.md#9-mental-health-education) was §8.5. It has four subsections: the mind and the body, relationships and environments, how it reaches everyone, and how it stays safe. Old §§9 to 13 are now §§10 to 14. Committed.
