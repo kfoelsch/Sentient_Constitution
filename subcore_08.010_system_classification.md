@@ -770,11 +770,15 @@ Markets, payment rails, matchers, ranking engines, and other intermediaries stay
     - private-space or in-home access; or
     - isolated work
   - Rights Floor: Chapter Four. Institutional interface: [**CI-4.240**](corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface) (*Vulnerable personal services markets — general regulation and Article VII-E (Adult consensual commercial sexual services and sexual exploitation) interface*). Stewardship scale: **CS-20.305 — Critical system stewardship**
-- **Contingent claims and event markets**
-  - Systems that match counterparties, pool stakes, or settle payments based on outside events are presumptively material for incentive, capture, manipulation, and stability analysis
-  - Constitutional direction: [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets). Stewardship scale: **CS-20.305 — Critical system stewardship**
-  - Settlement prices or odds alone are **not** enough to settle truth questions under [**Article XXII** (*Info-Sphere Integrity*)](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) and [**Article XVIII-A** (*Auditability and Observable Evidence*)](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence)
-  - This layer does **not** set licensing, criminal, or tax rules for gambling
+- **Betting and event markets** (*contingent claims*)
+  - **Systems covered:** those that pair up the two sides of a bet or a similar contract, pool the money put at stake, or pay out depending on how an outside event turns out, such as a game, an election, or a price
+  - **Presumption:** these systems are treated as material, unless shown otherwise, when reviewers look at:
+    - **incentives:** what behavior the payouts reward;
+    - **capture:** whether a few could take control of the market;
+    - **manipulation:** whether someone could rig the price or the event; and
+    - **stability:** whether losses or a failure could spread
+  - **Odds are not proof:** prices and odds show what bettors expect, not what is true. Alone, they are **not** enough to settle a question of truth under [**Article XXII** (*Info-Sphere Integrity*)](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) and [**Article XVIII-A** (*Auditability and Observable Evidence*)](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence)
+  - **Gambling laws:** this section does **not** set licensing, criminal, or tax rules for gambling. The constitutional direction is in [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets), and the stewardship scale is in **CS-20.305 — Critical system stewardship**
 
 ---
 

@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-25T06:11:18+00:00",
+  "generated_at": "2026-12-25T06:15:47+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1906,9 +1906,9 @@
       ]
     },
     "subcore_08.010_system_classification.md": {
-      "total_lines": 783,
+      "total_lines": 787,
       "sections": [
-        {"header":"SUBCORE 8-A: SYSTEM CLASSIFICATION","level":1,"line_start":2,"line_end":783,"anchor":"#subcore-8-a-system-classification"},
+        {"header":"SUBCORE 8-A: SYSTEM CLASSIFICATION","level":1,"line_start":2,"line_end":787,"anchor":"#subcore-8-a-system-classification"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":24,"line_end":65,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Systems Are Classified","level":3,"line_start":66,"line_end":98,"anchor":"#2-why-systems-are-classified"},
         {"header":"3. How to Classify a System","level":3,"line_start":99,"line_end":198,"anchor":"#3-how-to-classify-a-system"},
@@ -1941,7 +1941,7 @@
         {"header":"9.3 Incomplete, Related, and Repeat Challenges","level":4,"line_start":714,"line_end":724,"anchor":"#93-incomplete-related-and-repeat-challenges"},
         {"header":"9.4 Operation Continues During a Challenge","level":4,"line_start":725,"line_end":738,"anchor":"#94-operation-continues-during-a-challenge"},
         {"header":"9.5 Forum Capacity for Waves of Challenges","level":4,"line_start":739,"line_end":743,"anchor":"#95-forum-capacity-for-waves-of-challenges"},
-        {"header":"10. Ordinary Application Examples","level":3,"line_start":744,"line_end":783,"anchor":"#10-ordinary-application-examples"}
+        {"header":"10. Ordinary Application Examples","level":3,"line_start":744,"line_end":787,"anchor":"#10-ordinary-application-examples"}
       ]
     },
     "subcore_08.020_system_alignment_certification_evaluation.md": {
