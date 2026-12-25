@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2217–2286
+# Archived doc_architecture move history: moves 2217–2287
 
 Archived on 2026-12-24 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -143,3 +143,11 @@ Archived on 2026-12-24 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand two hundred and eighty-fifth move (Say who carries the duties in the opening list of Subcore 8-A §5, custodian, asked in session, 2026-12-24, wording only).** The custodian asked what "what each system class owes" meant. The pointer to `§7.1` in [Subcore 8-A §5 The System Class Tests](../subcore_08.010_system_classification.md#5-the-system-class-tests) now says that the table gives the duties an Operating Party must meet for a system in each system class, and how strict they are.
 
 **Two thousand two hundred and eighty-sixth move (Rename Subcore 8-A §7 to Duties for Each System Class, session recommendation, 2026-12-24, wording only).** Following the custodian's question about "owes" (move 2285), *What Each System Class Owes* is now [Subcore 8-A §7 Duties for Each System Class](../subcore_08.010_system_classification.md#7-duties-for-each-system-class), because the Operating Party carries the duties, not the system. The title was changed on the session's recommendation, before the custodian answered, and can be reversed. Links here and in CS-8.305 were updated. No duty changed.
+
+**Two thousand two hundred and eighty-seventh move (Sweep the project for unclear uses of "owes", custodian, asked in session, 2026-12-24, wording only).** The custodian asked for a project-wide check after moves 2285 and 2286. "Owes" stays where a party who can carry a duty owes something named, such as tax, a remedy, or a response. It was replaced where a document or a system was said to owe something:
+
+- **Title:** [Chapter Five §6.3 How a System Charter or Institutional Charter Must Provide the Map](../core_05.000_charters.md#63-how-a-system-charter-or-institutional-charter-must-provide-the-map) replaces *What a System Charter or Institutional Charter Owes the Map*, with its gloss in `definitions/systems_institutions_charters.md`.
+- **Sentences:** Subcores 3-C, 4-A, and 8-B, easy-entry page E13, and the Article XXIV plain-language page now say what a system must provide, make public, or explain.
+- **Evaluation packets:** the eleven lived-situation packets and their template now say "entitles them to" instead of "owes them".
+
+Records of past work and evaluation results were left as written. No duty changed.

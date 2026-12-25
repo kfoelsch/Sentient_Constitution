@@ -9328,32 +9328,108 @@
       "source_anchor": "#article-xiii-c-recertification-for-new-material-authority",
       "source_file_sha256": "512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7",
       "source_section_sha256": "30d570de7486a101bac1a6e3a006dd27d7fdce26b3f0f22fb6eeef2f02f5abfd",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-c-recertification-for-new-material-authority/ar.md",
+          "draft_sha256": "703ac96c4b09786b3209f0e322da807adcbcbd4194b58f20a08509f100dec318"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-c-recertification-for-new-material-authority/bn.md",
+          "draft_sha256": "9286a40b4c4f3448bf7680c9a8e86c5808532aec4386756d5344f58ad79f3ef1"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-c-recertification-for-new-material-authority/es.md",
+          "draft_sha256": "cce5f041ad63f9122797b25551f5f6842cc014a6b14a574705ba530a32af4e0a"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-c-recertification-for-new-material-authority/fa.md",
+          "draft_sha256": "1a93e1d1ecd08e83a3a67ddf5483604cf466ceb955d950efb2a4b363387a8c40"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-c-recertification-for-new-material-authority/fr.md",
+          "draft_sha256": "eeb0dfcb50cfa82d7d907ecd2674fb575897e81e4df03aa09c4359213c904b81"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-c-recertification-for-new-material-authority/hi.md",
+          "draft_sha256": "daf08936815ef3bf8a883da48fb5df2582c1df7494037b30488e7ad8fc51aa4b"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-c-recertification-for-new-material-authority/id.md",
+          "draft_sha256": "4c31120805a1b2e14ed0c916831cc2d52f17bd48ab96a0ff046c05732d5e673d"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-c-recertification-for-new-material-authority/ja.md",
+          "draft_sha256": "b92771677ed993830f8ec7265bc447dd030ea83313be5fb9ff29af9289a48314"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-c-recertification-for-new-material-authority/ko.md",
+          "draft_sha256": "f6bd8c78255ea2021b2eea7ca69b7419d0b9d2a7fad01eeb87d43b74ba2a669f"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-c-recertification-for-new-material-authority/mr.md",
+          "draft_sha256": "302ad6a73d7522afa773efe492fe939d55de470c204451b39fd04ba7b1079962"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-c-recertification-for-new-material-authority/pt.md",
+          "draft_sha256": "c27b6f65ce97c29dc2b3c01d332bfdbd38be001b261277f2f30defc2074fa527"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-c-recertification-for-new-material-authority/ru.md",
+          "draft_sha256": "b9a81434ea510d5c52b70c2a6077eb8174e9f0e463a0b9b851d23595d136148b"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-c-recertification-for-new-material-authority/ta.md",
+          "draft_sha256": "9738dda8ad9dd3174657d56a6ae9bdf11cca35b3179d05dce3591d7102838a6d"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-c-recertification-for-new-material-authority/te.md",
+          "draft_sha256": "3d73879cb9ece0267667642481043d612b264be8f9e321349afe8b7b0c956c62"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-c-recertification-for-new-material-authority/th.md",
+          "draft_sha256": "0fe26d4c637efd5540153523abb759ac3a51feb0f4fdc2690d8d27eb8d398bda"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-c-recertification-for-new-material-authority/tr.md",
+          "draft_sha256": "fd084c0616b700ed3dc0be05936f0e738f586002e8f2d6ff06e6b3186a1e6bb5"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-c-recertification-for-new-material-authority/ur.md",
+          "draft_sha256": "32a0c7114534d9f43e838aefed691883695ebc05fc4bda835982361dd030b821"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-c-recertification-for-new-material-authority/vi.md",
+          "draft_sha256": "0bec7d362981b8875e3e0aaf7a77152a53865068c36774b3f76cae9b98193833"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiii-c-recertification-for-new-material-authority/zh.md",
+          "draft_sha256": "f846d6f5d238aa8230693e105b27f9934e64046762724117a0fb83c1f7f941be"
+        }
+      }
     },
     "article-xiii-d-practice-licenses-and-practice-clearances": {
       "source_file": "core_04.020_rights_part_c.md",

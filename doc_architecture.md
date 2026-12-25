@@ -1745,15 +1745,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2113–2216:** Archived 2026-12-23 in [archive/DOC_ARCHITECTURE_MOVES_2113-2216_ARCHIVED_2026-12-23.md](archive/DOC_ARCHITECTURE_MOVES_2113-2216_ARCHIVED_2026-12-23.md) (base commit `52cf7348d`). Entries retain their original wording.
 
-**Historical moves 2217–2286:** Archived 2026-12-24 in [archive/DOC_ARCHITECTURE_MOVES_2217-2286_ARCHIVED_2026-12-24.md](archive/DOC_ARCHITECTURE_MOVES_2217-2286_ARCHIVED_2026-12-24.md) (base commit `a1c0518f5`). Entries retain their original wording.
-
-**Two thousand two hundred and eighty-seventh move (Sweep the project for unclear uses of "owes", custodian, asked in session, 2026-12-24, wording only).** The custodian asked for a project-wide check after moves 2285 and 2286. "Owes" stays where a party who can carry a duty owes something named, such as tax, a remedy, or a response. It was replaced where a document or a system was said to owe something:
-
-- **Title:** [Chapter Five §6.3 How a System Charter or Institutional Charter Must Provide the Map](core_05.000_charters.md#63-how-a-system-charter-or-institutional-charter-must-provide-the-map) replaces *What a System Charter or Institutional Charter Owes the Map*, with its gloss in `definitions/systems_institutions_charters.md`.
-- **Sentences:** Subcores 3-C, 4-A, and 8-B, easy-entry page E13, and the Article XXIV plain-language page now say what a system must provide, make public, or explain.
-- **Evaluation packets:** the eleven lived-situation packets and their template now say "entitles them to" instead of "owes them".
-
-Records of past work and evaluation results were left as written. No duty changed.
+**Historical moves 2217–2287:** Archived 2026-12-24 in [archive/DOC_ARCHITECTURE_MOVES_2217-2287_ARCHIVED_2026-12-24.md](archive/DOC_ARCHITECTURE_MOVES_2217-2287_ARCHIVED_2026-12-24.md) (base commit `df2a2718f`). Entries retain their original wording.
 
 **Two thousand two hundred and eighty-eighth move (Open each system class test with its topic paragraph in Subcore 8-A, custodian, asked in session, 2026-12-24, order only).** In [Subcore 8-A §5 The System Class Tests](subcore_08.010_system_classification.md#5-the-system-class-tests), the paragraph that describes what systems of a class are typically like stood at the end of each of §5.1 through §5.5. It now opens the section, after the plain-terms line and before the threshold. No wording changed.
 
@@ -1900,5 +1892,7 @@ No duty changed.
 **Two thousand three hundred and thirty-fifth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article XIII: Institutional Formation, Authority, and Practice](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_020_rights_part_c/article-xiii-institutional-formation-authority-and-practice/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
 
 **Two thousand three hundred and thirty-sixth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article IV: Right to Sentient-Centered Education](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-iv-right-to-sentient-centered-education/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
+
+**Two thousand three hundred and thirty-seventh move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article XIII-C: Recertification for New Material Authority](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_020_rights_part_c/article-xiii-c-recertification-for-new-material-authority/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
 
 **Next file:** [README.md](README.md)
