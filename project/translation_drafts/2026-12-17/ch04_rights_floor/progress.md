@@ -81,6 +81,7 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XXXII: Constitutional Evolution and Non-Entrenchment](core_04.060_rights_part_g.md#article-xxxii-constitutional-evolution-and-non-entrenchment) | 19/19 | drafted_unreviewed |
 | [Article XII-C: Collective Harm Boundary and Enforcement Interface](core_04.020_rights_part_c.md#article-xii-c-collective-harm-boundary-and-enforcement-interface) | 19/19 | drafted_unreviewed |
 | [Article IX: Likeness, Experiential Data, and Publication Rights](core_04.010_rights_part_b.md#article-ix-likeness-experiential-data-and-publication-rights) | 19/19 | drafted_unreviewed |
+| [Article VIII: Family, Care, and Developing Sentients](core_04.010_rights_part_b.md#article-viii-family-care-and-developing-sentients) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
@@ -106,7 +107,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article VII-C: Health Crisis and Involuntary-Intervention Floor](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) | 0/19 | needs_comparison |
 | [Article VII-D: Voluntary Discontinuation of One's Own Existence](core_04.010_rights_part_b.md#article-vii-d-voluntary-discontinuation-of-ones-own-existence) | 0/19 | needs_comparison |
 | [Article VII-E: Adult Consensual Commercial Sexual Services and Sexual Exploitation](core_04.010_rights_part_b.md#article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation) | 0/19 | needs_comparison |
-| [Article VIII: Family, Care, and Developing Sentients](core_04.010_rights_part_b.md#article-viii-family-care-and-developing-sentients) | 0/19 | needs_comparison |
 | [Article VIII-A: Family and Care Relationships](core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships) | 0/19 | needs_comparison |
 | [Article VIII-B: Reproductive and Lineage Autonomy](core_04.010_rights_part_b.md#article-viii-b-reproductive-and-lineage-autonomy) | 0/19 | needs_comparison |
 | [Article VIII-C: Creating New Sentients](core_04.010_rights_part_b.md#article-viii-c-creating-new-sentients) | 0/19 | needs_comparison |

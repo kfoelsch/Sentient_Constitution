@@ -7502,32 +7502,108 @@
       "source_anchor": "#article-viii-family-care-and-developing-sentients",
       "source_file_sha256": "c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a",
       "source_section_sha256": "fb04239004f8d7cfea652c574e00fb01bee6c11285418ef357a8a3672e39ef17",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-family-care-and-developing-sentients/ar.md",
+          "draft_sha256": "a491abdc33a85802012171a3c8ead9455009bb044981657f399ebe91312554ff"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-family-care-and-developing-sentients/bn.md",
+          "draft_sha256": "22b51306b5d10721bfa946fe41e94b55c6aed85592223566997f88f1e95a5159"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-family-care-and-developing-sentients/es.md",
+          "draft_sha256": "216be048d5c34b8bf1416ef466fe1a23a998d95726a509b2eda9cd9c4651d79d"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-family-care-and-developing-sentients/fa.md",
+          "draft_sha256": "5c9df07174ff33894a205b2f4c3ad376a2cebd975fe381d80d749d8a05c4a521"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-family-care-and-developing-sentients/fr.md",
+          "draft_sha256": "76e61e999d4b2519ed5a304a1158912521ae10b2d6b1088d5d261b7ca7c0420d"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-family-care-and-developing-sentients/hi.md",
+          "draft_sha256": "71205d51b9b357895d182ac5dc58729fef4ea8c629cf7c247d2be7cc38be753d"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-family-care-and-developing-sentients/id.md",
+          "draft_sha256": "a8dfbd7a02bd254d89bc9e784904f8170a71ee0556d459144985fe3c2644dda1"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-family-care-and-developing-sentients/ja.md",
+          "draft_sha256": "81bc1e063d28e16b500e07402e066c45046a6a397686b2185895df93c06a7cb1"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-family-care-and-developing-sentients/ko.md",
+          "draft_sha256": "0300934b7168be6efe95e6d794377e69f52a7bcf792feec7fcaf06df31c35f49"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-family-care-and-developing-sentients/mr.md",
+          "draft_sha256": "cc2f44ec01fed5b0c464318bcd0fbd30afa956e2bd2ee1c47410ba47023d232a"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-family-care-and-developing-sentients/pt.md",
+          "draft_sha256": "0b2f8dff9c68ebf0993bc252e2c0beff4b6951269c3a148689119226e5902dea"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-family-care-and-developing-sentients/ru.md",
+          "draft_sha256": "8d685b563bed8ade294a1dc5f07f33280430be3d28b25b8b0441a73a832e5457"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-family-care-and-developing-sentients/ta.md",
+          "draft_sha256": "8f2037797a797e8682a7cab136fcfa922dd7b17062f85d5102191d363cbb6eb8"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-family-care-and-developing-sentients/te.md",
+          "draft_sha256": "6611797eb4bc2b280e95a6f875c0bc26497864b56a942b000f895a00c8f54a52"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-family-care-and-developing-sentients/th.md",
+          "draft_sha256": "f4f24eb268c41878d23f2fcd3a70044e1646ce7a9485a3e692ead88ca20a8112"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-family-care-and-developing-sentients/tr.md",
+          "draft_sha256": "b25ad5cd27462f3fb8bedb6a96847a248e3b7f310e046da6258892293c215536"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-family-care-and-developing-sentients/ur.md",
+          "draft_sha256": "8c78e67e5378516ec158f6ddec4e1e7fa3607aaec3c1fa11f16853e9c1007ab4"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-family-care-and-developing-sentients/vi.md",
+          "draft_sha256": "35274b0f5b70cbfe350948afc89fbacd8b7f1092734dbb3696badb4a129e3463"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-family-care-and-developing-sentients/zh.md",
+          "draft_sha256": "f1f3dc8aec435bf85fb78c7901f31e7cb36c8bde6f3d11d26e806fee6e8c056e"
+        }
+      }
     },
     "article-viii-a-family-and-care-relationships": {
       "source_file": "core_04.010_rights_part_b.md",
