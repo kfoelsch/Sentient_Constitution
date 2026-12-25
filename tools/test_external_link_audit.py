@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import os
 import tempfile
 import unittest
 from pathlib import Path
@@ -81,6 +82,7 @@ class ExternalLinkAuditTests(unittest.TestCase):
         )
         self.assertEqual(extract_links("doc_architecture.md", text), [])
 
+    @unittest.skipIf(os.environ.get("AUDIT_REPORT_SKIP_LIVE_REPO_TESTS") == "1", "live audit already runs in regression")
     def test_repository_is_clean(self) -> None:
         findings, _ = audit(ROOT)
         self.assertEqual(findings, [], msg="\n".join(findings))

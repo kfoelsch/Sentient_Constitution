@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import os
 import pathlib
 import re
 import sys
@@ -12,6 +13,71 @@ from dataclasses import dataclass
 from functools import lru_cache
 
 from corpus_paths import binding_corpus_scope
+
+_RE_HTML_ID = re.compile(r'id="[^"]*"')
+_RE_INLINE_CODE = re.compile(r"`[^`]*`")
+_RE_LINK_TARGET = re.compile(r"\]\([^)]*\)")
+_RE_ANCHOR_ID = re.compile(r'<a id="[^"]*">')
+_RE_BOLD_MARK = re.compile(r"\*\*|__")
+_RE_EMPH_MARK = re.compile(r"[*_]")
+
+
+_CACHED_FILE_TEXT: str | None = None
+_CACHED_FILE_LOWER: str = ""
+_CACHED_UNFENCED: list[tuple[int, str, str]] = []
+
+
+def _get_unfenced(text: str) -> tuple[str, list[tuple[int, str, str]]]:
+    """Cache (text.lower(), [(line_no, raw, raw.lower()), ...]) for the most recent file text."""
+    global _CACHED_FILE_TEXT, _CACHED_FILE_LOWER, _CACHED_UNFENCED
+    if text is _CACHED_FILE_TEXT:
+        return _CACHED_FILE_LOWER, _CACHED_UNFENCED
+    low = text.lower()
+    unfenced: list[tuple[int, str, str]] = []
+    in_fence = False
+    for idx, raw in enumerate(text.splitlines(), start=1):
+        if raw.strip().startswith("```"):
+            in_fence = not in_fence
+            continue
+        if not in_fence:
+            unfenced.append((idx, raw, raw.lower()))
+    _CACHED_FILE_TEXT = text
+    _CACHED_FILE_LOWER = low
+    _CACHED_UNFENCED = unfenced
+    return low, unfenced
+
+
+def _iter_unmasked_lines(text: str, *needles: str):
+    """Yield (line_no, raw) for non-fenced lines containing at least one lowercase needle."""
+    low, unfenced = _get_unfenced(text)
+    if not needles:
+        for idx, raw, _ in unfenced:
+            yield idx, raw
+        return
+    if len(needles) == 1:
+        needle = needles[0]
+        if needle not in low:
+            return
+        for idx, raw, rlow in unfenced:
+            if needle in rlow:
+                yield idx, raw
+        return
+    if not any(n in low for n in needles):
+        return
+    for idx, raw, rlow in unfenced:
+        if any(n in rlow for n in needles):
+            yield idx, raw
+
+
+def _mask_line_with_ids(raw: str) -> str:
+    check_line = _mask_inline_code_and_link_targets(raw)
+    return _RE_HTML_ID.sub(lambda m: " " * len(m.group(0)), check_line)
+
+
+def _strip_prose(raw: str) -> str:
+    prose = _RE_INLINE_CODE.sub("", raw)
+    prose = _RE_LINK_TARGET.sub("]", prose)
+    return _RE_HTML_ID.sub("", prose)
 
 # **breach**-family ban: enforced on every scanned file except `doc_architecture.md` (AUDIT-SCOPE-01); its dated move log keeps the wording
 # each move used.
@@ -370,16 +436,7 @@ def _mask_allowlisted_charter_spans(line: str) -> str:
 def scan_corpus_no_bare_charter(rel_path: str, text: str) -> list[Finding]:
     """Standalone **charter** is reserved for allowlisted legal-instrument phrases; elsewhere use **constitutional** / **this Constitution**."""
     findings: list[Finding] = []
-    lines = text.splitlines()
-    in_fence = False
-
-    for idx, raw in enumerate(lines, start=1):
-        if raw.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-
+    for idx, raw in _iter_unmasked_lines(text, "charter"):
         check_line = _mask_allowlisted_charter_spans(raw)
         if _CHARTER_WORD.search(check_line):
             findings.append(
@@ -407,6 +464,9 @@ def scan_prefer_sentients_not_people_phrasing(rel_path: str, text: str) -> list[
         if in_fence:
             continue
 
+        rlow = raw.lower()
+        if "person" not in rlow and "people" not in rlow:
+            continue
         check_line = _mask_inline_code_and_link_targets(raw)
         if (
             _PEOPLE_AND_AGENTS.search(check_line)
@@ -984,6 +1044,8 @@ def scan_avoid_standing_calculus(rel_path: str, text: str) -> list[Finding]:
         if rel_path == "doc_architecture.md" and "`standing-calculus" in raw:
             continue
 
+        if "calculus" not in raw.lower():
+            continue
         check_line = _mask_inline_code_and_link_targets(raw)
         if _STANDING_CALCULUS.search(check_line):
             findings.append(
@@ -1014,16 +1076,7 @@ def scan_avoid_governance_layer_labels(rel_path: str, text: str) -> list[Finding
     if rel_path.startswith(".cursor/"):
         return []
     findings: list[Finding] = []
-    lines = text.splitlines()
-    in_fence = False
-
-    for idx, raw in enumerate(lines, start=1):
-        if raw.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-
+    for idx, raw in _iter_unmasked_lines(text, "governance", "stakeholder"):
         check_line = _mask_allowlisted_constitutional_governance_spans(
             _mask_inline_code_and_link_targets(raw)
         )
@@ -1115,15 +1168,8 @@ def scan_avoid_bare_pathway(rel_path: str, text: str) -> list[Finding]:
         return []
 
     findings: list[Finding] = []
-    in_fence = False
-    for idx, raw in enumerate(text.splitlines(), start=1):
-        if raw.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-        check_line = _mask_inline_code_and_link_targets(raw)
-        check_line = re.sub(r'id="[^"]*"', lambda m: " " * len(m.group(0)), check_line)
+    for idx, raw in _iter_unmasked_lines(text, "pathway"):
+        check_line = _mask_line_with_ids(raw)
         bare = bool(_PATHWAY_PREFIX_COMPOUND.search(check_line)) or bool(_NAMED_PATHWAY.search(check_line))
         if not bare:
             for match in _PATHWAY_WORD.finditer(check_line):
@@ -1173,15 +1219,8 @@ def scan_avoid_bare_check(rel_path: str, text: str) -> list[Finding]:
         return []
 
     findings: list[Finding] = []
-    in_fence = False
-    for idx, raw in enumerate(text.splitlines(), start=1):
-        if raw.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-        check_line = _mask_inline_code_and_link_targets(raw)
-        check_line = re.sub(r'id="[^"]*"', lambda m: " " * len(m.group(0)), check_line)
+    for idx, raw in _iter_unmasked_lines(text, "check"):
+        check_line = _mask_line_with_ids(raw)
         for pat in _CHECK_ALLOWLIST:
             check_line = pat.sub(lambda m: " " * len(m.group(0)), check_line)
         for match in _CHECK_WORD.finditer(check_line):
@@ -1212,15 +1251,8 @@ def scan_avoid_bare_recheck(rel_path: str, text: str) -> list[Finding]:
         return []
 
     findings: list[Finding] = []
-    in_fence = False
-    for idx, raw in enumerate(text.splitlines(), start=1):
-        if raw.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-        check_line = _mask_inline_code_and_link_targets(raw)
-        check_line = re.sub(r'id="[^"]*"', lambda m: " " * len(m.group(0)), check_line)
+    for idx, raw in _iter_unmasked_lines(text, "recheck", "re-check"):
+        check_line = _mask_line_with_ids(raw)
         for match in _RECHECK_WORD.finditer(check_line):
             if _pathway_preceding_word(check_line, match.start()) != "formation":
                 findings.append(
@@ -1258,15 +1290,8 @@ def scan_avoid_bare_level(rel_path: str, text: str) -> list[Finding]:
         return []
 
     findings: list[Finding] = []
-    in_fence = False
-    for idx, raw in enumerate(text.splitlines(), start=1):
-        if raw.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-        check_line = _mask_inline_code_and_link_targets(raw)
-        check_line = re.sub(r'id="[^"]*"', lambda m: " " * len(m.group(0)), check_line)
+    for idx, raw in _iter_unmasked_lines(text, "level"):
+        check_line = _mask_line_with_ids(raw)
         for pat in _LEVEL_ORDINARY:
             check_line = pat.sub(lambda m: " " * len(m.group(0)), check_line)
         for match in _LEVEL_WORD.finditer(check_line):
@@ -1301,15 +1326,8 @@ def scan_avoid_bare_share(rel_path: str, text: str) -> list[Finding]:
         return []
 
     findings: list[Finding] = []
-    in_fence = False
-    for idx, raw in enumerate(text.splitlines(), start=1):
-        if raw.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-        check_line = _mask_inline_code_and_link_targets(raw)
-        check_line = re.sub(r'id="[^"]*"', lambda m: " " * len(m.group(0)), check_line)
+    for idx, raw in _iter_unmasked_lines(text, "share"):
+        check_line = _mask_line_with_ids(raw)
         for match in _SHARE_WORD.finditer(check_line):
             after = check_line[match.end() :]
             if _SHARE_QUALIFIED_AFTER.match(after):
@@ -1347,15 +1365,8 @@ def scan_avoid_bare_placement(rel_path: str, text: str) -> list[Finding]:
         return []
 
     findings: list[Finding] = []
-    in_fence = False
-    for idx, raw in enumerate(text.splitlines(), start=1):
-        if raw.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-        check_line = _mask_inline_code_and_link_targets(raw)
-        check_line = re.sub(r'id="[^"]*"', lambda m: " " * len(m.group(0)), check_line)
+    for idx, raw in _iter_unmasked_lines(text, "placement"):
+        check_line = _mask_line_with_ids(raw)
         for match in _PLACEMENT_WORD.finditer(check_line):
             if re.match(r"\s+of\b", check_line[match.end() :], re.IGNORECASE):
                 continue
@@ -1397,15 +1408,8 @@ def scan_avoid_bare_designation(rel_path: str, text: str) -> list[Finding]:
         return []
 
     findings: list[Finding] = []
-    in_fence = False
-    for idx, raw in enumerate(text.splitlines(), start=1):
-        if raw.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-        check_line = _mask_inline_code_and_link_targets(raw)
-        check_line = re.sub(r'id="[^"]*"', lambda m: " " * len(m.group(0)), check_line)
+    for idx, raw in _iter_unmasked_lines(text, "designation"):
+        check_line = _mask_line_with_ids(raw)
         for match in _DESIGNATION_WORD.finditer(check_line):
             if re.match(r"\s*(?:\*\*)?\s*(?:of|under)\b", check_line[match.end() :], re.IGNORECASE):
                 continue
@@ -1457,15 +1461,8 @@ def scan_avoid_bare_pass(rel_path: str, text: str) -> list[Finding]:
         return []
 
     findings: list[Finding] = []
-    in_fence = False
-    for idx, raw in enumerate(text.splitlines(), start=1):
-        if raw.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-        check_line = _mask_inline_code_and_link_targets(raw)
-        check_line = re.sub(r'id="[^"]*"', lambda m: " " * len(m.group(0)), check_line)
+    for idx, raw in _iter_unmasked_lines(text, "pass"):
+        check_line = _mask_line_with_ids(raw)
         if _bare_pass_spans(check_line):
             findings.append(Finding(file=rel_path, line=idx, rule="avoid-bare-pass", text=raw.strip()))
     return findings
@@ -1488,15 +1485,8 @@ def scan_avoid_design_cause(rel_path: str, text: str) -> list[Finding]:
         return []
 
     findings: list[Finding] = []
-    in_fence = False
-    for idx, raw in enumerate(text.splitlines(), start=1):
-        if raw.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-        check_line = _mask_inline_code_and_link_targets(raw)
-        check_line = re.sub(r'id="[^"]*"', lambda m: " " * len(m.group(0)), check_line)
+    for idx, raw in _iter_unmasked_lines(text, "design"):
+        check_line = _mask_line_with_ids(raw)
         if _DESIGN_CAUSE_WORD.search(check_line):
             findings.append(Finding(file=rel_path, line=idx, rule="avoid-design-cause", text=raw.strip()))
     return findings
@@ -1516,15 +1506,8 @@ def scan_avoid_alignment_record(rel_path: str, text: str) -> list[Finding]:
         return []
 
     findings: list[Finding] = []
-    in_fence = False
-    for idx, raw in enumerate(text.splitlines(), start=1):
-        if raw.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-        check_line = _mask_inline_code_and_link_targets(raw)
-        check_line = re.sub(r'id="[^"]*"', lambda m: " " * len(m.group(0)), check_line)
+    for idx, raw in _iter_unmasked_lines(text, "alignment"):
+        check_line = _mask_line_with_ids(raw)
         if _ALIGNMENT_RECORD_WORD.search(check_line):
             findings.append(Finding(file=rel_path, line=idx, rule="avoid-alignment-record", text=raw.strip()))
     return findings
@@ -1543,15 +1526,8 @@ def scan_avoid_component_pass(rel_path: str, text: str) -> list[Finding]:
         return []
 
     findings: list[Finding] = []
-    in_fence = False
-    for idx, raw in enumerate(text.splitlines(), start=1):
-        if raw.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-        check_line = _mask_inline_code_and_link_targets(raw)
-        check_line = re.sub(r'id="[^"]*"', lambda m: " " * len(m.group(0)), check_line)
+    for idx, raw in _iter_unmasked_lines(text, "component"):
+        check_line = _mask_line_with_ids(raw)
         if _COMPONENT_PASS_WORD.search(check_line):
             findings.append(Finding(file=rel_path, line=idx, rule="avoid-component-pass", text=raw.strip()))
     return findings
@@ -1592,15 +1568,8 @@ def scan_avoid_bare_run(rel_path: str, text: str) -> list[Finding]:
         return []
 
     findings: list[Finding] = []
-    in_fence = False
-    for idx, raw in enumerate(text.splitlines(), start=1):
-        if raw.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-        check_line = _mask_inline_code_and_link_targets(raw)
-        check_line = re.sub(r'id="[^"]*"', lambda m: " " * len(m.group(0)), check_line)
+    for idx, raw in _iter_unmasked_lines(text, "run"):
+        check_line = _mask_line_with_ids(raw)
         if _bare_run_spans(check_line):
             findings.append(Finding(file=rel_path, line=idx, rule="avoid-bare-run", text=raw.strip()))
     return findings
@@ -1657,15 +1626,8 @@ def scan_avoid_bare_condition(rel_path: str, text: str) -> list[Finding]:
         return []
 
     findings: list[Finding] = []
-    in_fence = False
-    for idx, raw in enumerate(text.splitlines(), start=1):
-        if raw.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-        check_line = _mask_inline_code_and_link_targets(raw)
-        check_line = re.sub(r'id="[^"]*"', lambda m: " " * len(m.group(0)), check_line)
+    for idx, raw in _iter_unmasked_lines(text, "condition"):
+        check_line = _mask_line_with_ids(raw)
         if _bare_condition_spans(check_line):
             findings.append(Finding(file=rel_path, line=idx, rule="avoid-bare-condition", text=raw.strip()))
     return findings
@@ -1706,16 +1668,8 @@ def scan_avoid_certify_question(rel_path: str, text: str) -> list[Finding]:
         return []
 
     findings: list[Finding] = []
-    in_fence = False
-    for idx, raw in enumerate(text.splitlines(), start=1):
-        if raw.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-        check_line = _mask_inline_code_and_link_targets(raw)
-        check_line = re.sub(r'id="[^"]*"', lambda m: " " * len(m.group(0)), check_line)
-        check_line = re.sub(r"[*_]", "", check_line)
+    for idx, raw in _iter_unmasked_lines(text, "certif"):
+        check_line = _RE_EMPH_MARK.sub("", _mask_line_with_ids(raw))
         if any(pat.search(check_line) for pat in _CERTIFY_QUESTION_PATTERNS):
             findings.append(Finding(file=rel_path, line=idx, rule="avoid-certify-question", text=raw.strip()))
     return findings
@@ -1776,340 +1730,128 @@ def scan_avoid_breach_family(rel_path: str, text: str) -> list[Finding]:
 def scan_avoid_instrument(rel_path: str, text: str) -> list[Finding]:
     """Reject **instrument** / **instruments** (prefer the specific thing named, such as **System Charter**, **Institutional Charter**, **rule set**, **record**, or **act**; otherwise **document** or **text**)."""
     findings: list[Finding] = []
-    in_fence = False
-
-    for idx, raw in enumerate(text.splitlines(), start=1):
-        if raw.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-        prose = re.sub(r"`[^`]*`", "", raw)
-        prose = re.sub(r"\]\([^)]*\)", "]", prose)  # link targets
-        prose = re.sub(r'id="[^"]*"', "", prose)
-        if _INSTRUMENT_WORD.search(prose):
-            findings.append(
-                Finding(
-                    file=rel_path,
-                    line=idx,
-                    rule="avoid-instrument",
-                    text=raw.strip(),
-                ),
-            )
-
+    for idx, raw in _iter_unmasked_lines(text, "instrument"):
+        if _INSTRUMENT_WORD.search(_strip_prose(raw)):
+            findings.append(Finding(file=rel_path, line=idx, rule="avoid-instrument", text=raw.strip()))
     return findings
 
 
 def scan_avoid_segregation(rel_path: str, text: str) -> list[Finding]:
     """Reject **segregation** and its forms (the seat rule is **separation of duties**; otherwise **separate holding**, **isolation**, or **separation**)."""
     findings: list[Finding] = []
-    in_fence = False
-
-    for idx, raw in enumerate(text.splitlines(), start=1):
-        if raw.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-        prose = re.sub(r"`[^`]*`", "", raw)
-        prose = re.sub(r"\]\([^)]*\)", "]", prose)  # link targets
-        prose = re.sub(r'id="[^"]*"', "", prose)
-        if _SEGREGATION_WORD.search(prose):
-            findings.append(
-                Finding(
-                    file=rel_path,
-                    line=idx,
-                    rule="avoid-segregation",
-                    text=raw.strip(),
-                ),
-            )
-
+    for idx, raw in _iter_unmasked_lines(text, "segregat"):
+        if _SEGREGATION_WORD.search(_strip_prose(raw)):
+            findings.append(Finding(file=rel_path, line=idx, rule="avoid-segregation", text=raw.strip()))
     return findings
 
 
 def scan_avoid_disinterested(rel_path: str, text: str) -> list[Finding]:
     """Reject **disinterested** (the corpus word is **independent**, defined in Chapter Three; say **independent of** the party or act)."""
     findings: list[Finding] = []
-    in_fence = False
-
-    for idx, raw in enumerate(text.splitlines(), start=1):
-        if raw.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-        prose = re.sub(r"`[^`]*`", "", raw)
-        prose = re.sub(r"\]\([^)]*\)", "]", prose)  # link targets
-        prose = re.sub(r'id="[^"]*"', "", prose)
-        if _DISINTERESTED_WORD.search(prose):
-            findings.append(
-                Finding(
-                    file=rel_path,
-                    line=idx,
-                    rule="avoid-disinterested",
-                    text=raw.strip(),
-                ),
-            )
-
+    for idx, raw in _iter_unmasked_lines(text, "disinterested"):
+        if _DISINTERESTED_WORD.search(_strip_prose(raw)):
+            findings.append(Finding(file=rel_path, line=idx, rule="avoid-disinterested", text=raw.strip()))
     return findings
 
 
 def scan_avoid_merits_authority(rel_path: str, text: str) -> list[Finding]:
     """Reject **merits authority** (say **jurisdiction** for a forum family's scope, or **decision-making authority** for what a role may decide)."""
     findings: list[Finding] = []
-    in_fence = False
-
-    for idx, raw in enumerate(text.splitlines(), start=1):
-        if raw.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-        prose = re.sub(r"`[^`]*`", "", raw)
-        prose = re.sub(r"\]\([^)]*\)", "]", prose)  # link targets
-        prose = re.sub(r'id="[^"]*"', "", prose)
-        if _MERITS_AUTHORITY_PHRASE.search(prose):
-            findings.append(
-                Finding(
-                    file=rel_path,
-                    line=idx,
-                    rule="avoid-merits-authority",
-                    text=raw.strip(),
-                ),
-            )
-
+    for idx, raw in _iter_unmasked_lines(text, "merits"):
+        if _MERITS_AUTHORITY_PHRASE.search(_strip_prose(raw)):
+            findings.append(Finding(file=rel_path, line=idx, rule="avoid-merits-authority", text=raw.strip()))
     return findings
 
 
 def scan_avoid_versions_verb(rel_path: str, text: str) -> list[Finding]:
     """Reject **versions** used as a verb in a list of record duties (say **amends** or **tracks versions of**; the plural noun is fine)."""
     findings: list[Finding] = []
-    in_fence = False
-
-    for idx, raw in enumerate(text.splitlines(), start=1):
-        if raw.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-        prose = re.sub(r"`[^`]*`", "", raw)
-        prose = re.sub(r"\]\([^)]*\)", "]", prose)  # link targets
-        prose = re.sub(r'id="[^"]*"', "", prose)
-        prose = re.sub(r"\*\*|__", "", prose)
+    for idx, raw in _iter_unmasked_lines(text, "versions"):
+        prose = _RE_BOLD_MARK.sub("", _strip_prose(raw))
         if _VERSIONS_VERB.search(prose):
-            findings.append(
-                Finding(
-                    file=rel_path,
-                    line=idx,
-                    rule="avoid-versions-verb",
-                    text=raw.strip(),
-                ),
-            )
-
+            findings.append(Finding(file=rel_path, line=idx, rule="avoid-versions-verb", text=raw.strip()))
     return findings
 
 
 def scan_avoid_four_seat_floor(rel_path: str, text: str) -> list[Finding]:
     """Reject **four-seat floor** (the Chapter Six name is **Four-Seat Constitutional Requirement**, short form **Four-Seat Requirement**; "floor" belongs to the Rights Floor)."""
     findings: list[Finding] = []
-    in_fence = False
-
-    for idx, raw in enumerate(text.splitlines(), start=1):
-        if raw.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-        prose = re.sub(r"`[^`]*`", "", raw)
-        prose = re.sub(r"\]\([^)]*\)", "]", prose)  # link targets
-        prose = re.sub(r'id="[^"]*"', "", prose)
-        if _FOUR_SEAT_FLOOR.search(prose):
-            findings.append(
-                Finding(
-                    file=rel_path,
-                    line=idx,
-                    rule="avoid-four-seat-floor",
-                    text=raw.strip(),
-                ),
-            )
-
+    for idx, raw in _iter_unmasked_lines(text, "floor"):
+        if _FOUR_SEAT_FLOOR.search(_strip_prose(raw)):
+            findings.append(Finding(file=rel_path, line=idx, rule="avoid-four-seat-floor", text=raw.strip()))
     return findings
 
 
 def scan_avoid_verifier(rel_path: str, text: str) -> list[Finding]:
     """Reject **verifier** / **verifiers** (prefer **verifying authority**; a body that verifies, authorizes, or decides is an authority)."""
     findings: list[Finding] = []
-    in_fence = False
-
-    for idx, raw in enumerate(text.splitlines(), start=1):
-        if raw.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-        prose = re.sub(r"`[^`]*`", "", raw)
-        prose = re.sub(r"\]\([^)]*\)", "]", prose)  # link targets
-        prose = re.sub(r'id="[^"]*"', "", prose)
-        if _VERIFIER_WORD.search(prose):
-            findings.append(
-                Finding(
-                    file=rel_path,
-                    line=idx,
-                    rule="avoid-verifier",
-                    text=raw.strip(),
-                ),
-            )
-
+    for idx, raw in _iter_unmasked_lines(text, "verifier"):
+        if _VERIFIER_WORD.search(_strip_prose(raw)):
+            findings.append(Finding(file=rel_path, line=idx, rule="avoid-verifier", text=raw.strip()))
     return findings
 
 
 def scan_avoid_bullet(rel_path: str, text: str) -> list[Finding]:
     """Reject **bullet** / **bullets** / **sub-bullet** in constitutional text (name the rule, condition, provision, or list instead)."""
     findings: list[Finding] = []
-    in_fence = False
-
-    for idx, raw in enumerate(text.splitlines(), start=1):
-        if raw.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-        prose = re.sub(r"`[^`]*`", "", raw)
-        prose = re.sub(r"\]\([^)]*\)", "]", prose)  # link targets
-        prose = re.sub(r'id="[^"]*"', "", prose)
-        if _BULLET_WORD.search(prose):
-            findings.append(
-                Finding(
-                    file=rel_path,
-                    line=idx,
-                    rule="avoid-bullet",
-                    text=raw.strip(),
-                ),
-            )
-
+    for idx, raw in _iter_unmasked_lines(text, "bullet"):
+        if _BULLET_WORD.search(_strip_prose(raw)):
+            findings.append(Finding(file=rel_path, line=idx, rule="avoid-bullet", text=raw.strip()))
     return findings
 
 
 def scan_avoid_vehicle(rel_path: str, text: str) -> list[Finding]:
     """Reject figurative **vehicle** (say **entity** for a successor, controlled, or nominee- or shell-held entity, or say what a sentient did *to carry out a violation*)."""
     findings: list[Finding] = []
-    in_fence = False
-
-    for idx, raw in enumerate(text.splitlines(), start=1):
-        if raw.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-        prose = re.sub(r"`[^`]*`", "", raw)
-        prose = re.sub(r"\]\([^)]*\)", "]", prose)  # link targets
-        prose = re.sub(r'id="[^"]*"', "", prose)
-        prose = _VEHICLE_LITERAL.sub("", prose)
+    for idx, raw in _iter_unmasked_lines(text, "vehicle"):
+        prose = _VEHICLE_LITERAL.sub("", _strip_prose(raw))
         if _VEHICLE_WORD.search(prose):
-            findings.append(
-                Finding(
-                    file=rel_path,
-                    line=idx,
-                    rule="avoid-vehicle",
-                    text=raw.strip(),
-                ),
-            )
-
+            findings.append(Finding(file=rel_path, line=idx, rule="avoid-vehicle", text=raw.strip()))
     return findings
 
 
 def scan_avoid_exculpatory_family(rel_path: str, text: str) -> list[Finding]:
     """Reject **exculpatory** / **inculpatory** (say what the material shows: that a sentient is not at fault, is less at fault, or is at fault)."""
     findings: list[Finding] = []
-    in_fence = False
-
-    for idx, raw in enumerate(text.splitlines(), start=1):
-        if raw.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-        if _EXCULPATORY_FAMILY.search(re.sub(r"`[^`]*`", "", raw)):
-            findings.append(
-                Finding(file=rel_path, line=idx, rule="avoid-exculpatory-family", text=raw.strip()),
-            )
-
+    for idx, raw in _iter_unmasked_lines(text, "culpatory"):
+        if _EXCULPATORY_FAMILY.search(_RE_INLINE_CODE.sub("", raw)):
+            findings.append(Finding(file=rel_path, line=idx, rule="avoid-exculpatory-family", text=raw.strip()))
     return findings
 
 
 def scan_avoid_salience_family(rel_path: str, text: str) -> list[Finding]:
     """Reject **salience** / **salient** (say important, serious, high risk, or needs special care; or **attention** for what a system makes sentients notice)."""
     findings: list[Finding] = []
-    in_fence = False
-
-    for idx, raw in enumerate(text.splitlines(), start=1):
-        if raw.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-        if _SALIENCE_FAMILY.search(re.sub(r"`[^`]*`", "", raw)):
-            findings.append(
-                Finding(file=rel_path, line=idx, rule="avoid-salience-family", text=raw.strip()),
-            )
-
+    for idx, raw in _iter_unmasked_lines(text, "salien"):
+        if _SALIENCE_FAMILY.search(_RE_INLINE_CODE.sub("", raw)):
+            findings.append(Finding(file=rel_path, line=idx, rule="avoid-salience-family", text=raw.strip()))
     return findings
 
 
 def scan_avoid_disparate_impact(rel_path: str, text: str) -> list[Finding]:
     """Reject **disparate impact** (say **unequal impact**, or say that a rule keeps hitting one group harder than others)."""
     findings: list[Finding] = []
-    in_fence = False
-
-    for idx, raw in enumerate(text.splitlines(), start=1):
-        if raw.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-        if _DISPARATE_IMPACT.search(re.sub(r"`[^`]*`", "", raw)):
-            findings.append(
-                Finding(file=rel_path, line=idx, rule="avoid-disparate-impact", text=raw.strip()),
-            )
-
+    for idx, raw in _iter_unmasked_lines(text, "disparate"):
+        if _DISPARATE_IMPACT.search(_RE_INLINE_CODE.sub("", raw)):
+            findings.append(Finding(file=rel_path, line=idx, rule="avoid-disparate-impact", text=raw.strip()))
     return findings
 
 
 def scan_review_in_tier_window(rel_path: str, text: str) -> list[Finding]:
     """Reject review of a measure "inside the (matching) tier window" (say **prompt-review window**; the whole tier window is the matter's outer limit, not when review begins)."""
     findings: list[Finding] = []
-    in_fence = False
-
-    for idx, raw in enumerate(text.splitlines(), start=1):
-        if raw.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-        if _REVIEW_IN_TIER_WINDOW.search(re.sub(r"`[^`]*`", "", raw)):
-            findings.append(
-                Finding(file=rel_path, line=idx, rule="review-in-tier-window", text=raw.strip()),
-            )
-
+    for idx, raw in _iter_unmasked_lines(text, "window"):
+        if _REVIEW_IN_TIER_WINDOW.search(_RE_INLINE_CODE.sub("", raw)):
+            findings.append(Finding(file=rel_path, line=idx, rule="review-in-tier-window", text=raw.strip()))
     return findings
 
 
 def scan_avoid_cure_family(rel_path: str, text: str) -> list[Finding]:
     """Reject **cure** and its forms (prefer **resolve**, **resolved**, **resolution**, or **fix** / **correct** for the remedy sense)."""
     findings: list[Finding] = []
-    in_fence = False
-
-    for idx, raw in enumerate(text.splitlines(), start=1):
-        if raw.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-        if _CURE_FAMILY.search(re.sub(r"`[^`]*`", "", raw)):
-            findings.append(
-                Finding(file=rel_path, line=idx, rule="avoid-cure-family", text=raw.strip()),
-            )
-
+    for idx, raw in _iter_unmasked_lines(text, "cur"):
+        if _CURE_FAMILY.search(_RE_INLINE_CODE.sub("", raw)):
+            findings.append(Finding(file=rel_path, line=idx, rule="avoid-cure-family", text=raw.strip()))
     return findings
 
 
@@ -2136,19 +1878,11 @@ _WINDOW_NAME_RETIRED = re.compile(
 def scan_avoid_window_clock_names(rel_path: str, text: str) -> list[Finding]:
     """Reject retired window names (tier clocks, recertification clock or cadence, response clocks, target windows, time window for a record, and the like). See TIME-NAME-01."""
     findings: list[Finding] = []
-    in_fence = False
-
-    for idx, raw in enumerate(text.splitlines(), start=1):
-        if raw.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-        if _WINDOW_NAME_RETIRED.search(re.sub(r"`[^`]*`", "", raw)):
+    for idx, raw in _iter_unmasked_lines(text, "clock", "cadence", "window"):
+        if _WINDOW_NAME_RETIRED.search(_RE_INLINE_CODE.sub("", raw)):
             findings.append(
                 Finding(file=rel_path, line=idx, rule="avoid-window-clock-names", text=raw.strip()),
             )
-
     return findings
 
 
@@ -2165,22 +1899,14 @@ _ADOPTION_TRANSITION_LOWER = re.compile(r"\badoption transitions?\b")
 def scan_avoid_bare_adoption_transition(rel_path: str, text: str) -> list[Finding]:
     """Reject the bare adoption phrases (transition window, transition plan, transitional authority, and the like); use the defined term **Adoption Transition**, capitalized."""
     findings: list[Finding] = []
-    in_fence = False
-
-    for idx, raw in enumerate(text.splitlines(), start=1):
-        if raw.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-        masked = re.sub(r"`[^`]*`", "", raw)
-        masked = re.sub(r"\]\([^)]*\)", "](X)", masked)
-        masked = re.sub(r'<a id="[^"]*">', "", masked)
+    for idx, raw in _iter_unmasked_lines(text, "transition"):
+        masked = _RE_INLINE_CODE.sub("", raw)
+        masked = _RE_LINK_TARGET.sub("](X)", masked)
+        masked = _RE_ANCHOR_ID.sub("", masked)
         if _ADOPTION_TRANSITION_BARE.search(masked) or _ADOPTION_TRANSITION_LOWER.search(masked):
             findings.append(
                 Finding(file=rel_path, line=idx, rule="avoid-bare-adoption-transition", text=raw.strip()),
             )
-
     return findings
 
 
@@ -2198,22 +1924,14 @@ _TRANSITION_SENSES_RETIRED = re.compile(
 def scan_avoid_transition_senses(rel_path: str, text: str) -> list[Finding]:
     """Reject retired phrases for four senses of transition: use step-up (a system moving to a higher-obligation track), interim recognition (a stopgap recognizing arrangement), interim steps or measures (a stopgap during amendment), and handoff (control or operation passing to another party)."""
     findings: list[Finding] = []
-    in_fence = False
-
-    for idx, raw in enumerate(text.splitlines(), start=1):
-        if raw.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-        masked = re.sub(r"`[^`]*`", "", raw)
-        masked = re.sub(r"\]\([^)]*\)", "](X)", masked)
-        masked = re.sub(r'<a id="[^"]*">', "", masked)
+    for idx, raw in _iter_unmasked_lines(text, "transition"):
+        masked = _RE_INLINE_CODE.sub("", raw)
+        masked = _RE_LINK_TARGET.sub("](X)", masked)
+        masked = _RE_ANCHOR_ID.sub("", masked)
         if _TRANSITION_SENSES_RETIRED.search(masked):
             findings.append(
                 Finding(file=rel_path, line=idx, rule="avoid-transition-senses", text=raw.strip()),
             )
-
     return findings
 
 
@@ -2480,6 +2198,9 @@ def scan_load_bearing_capitalization(rel_path: str, text: str) -> list[Finding]:
                     )
             continue
 
+        rlow = raw.lower()
+        if not any(k in rlow for k in ("floor", "foundational", "forum", "record", "panel")):
+            continue
         check_line = _mask_inline_code_and_link_targets(raw)
         if _RIGHTS_FLOOR_CASING.search(check_line):
             findings.append(
@@ -2559,6 +2280,8 @@ def scan_avoid_should_not_prohibitions(rel_path: str, text: str) -> list[Finding
         if in_fence:
             continue
 
+        if "should not" not in raw.lower():
+            continue
         check_line = _mask_inline_code_and_link_targets(raw)
         if _SHOULD_NOT_PROHIBITION.search(check_line):
             findings.append(
@@ -2762,20 +2485,34 @@ def main() -> int:
             )
             continue
         text = load_text(file_path)
-        findings.extend(scan_cloud(rel_path, text))
-        findings.extend(scan_corpus_no_bare_charter(rel_path, text))
-        findings.extend(scan_malformed_constitutional_phrasing(rel_path, text))
-        findings.extend(scan_prefer_sentients_not_people_phrasing(rel_path, text))
-        findings.extend(scan_avoid_accession_jargon(rel_path, text))
-        findings.extend(scan_avoid_minima(rel_path, text))
-        findings.extend(scan_avoid_seriously(rel_path, text))
-        findings.extend(scan_avoid_reasonably_well(rel_path, text))
-        findings.extend(scan_avoid_reasonably_observable(rel_path, text))
-        findings.extend(scan_avoid_competent_forum(rel_path, text))
-        findings.extend(scan_avoid_court_family(rel_path, text))
-        findings.extend(scan_avoid_tribunal_family(rel_path, text))
-        findings.extend(scan_avoid_standing_calculus(rel_path, text))
-        findings.extend(scan_avoid_bare_drift(rel_path, text))
+        tlow = text.lower()
+        if "cloud" in tlow:
+            findings.extend(scan_cloud(rel_path, text))
+        if "charter" in tlow:
+            findings.extend(scan_corpus_no_bare_charter(rel_path, text))
+        if "constitutional" in tlow:
+            findings.extend(scan_malformed_constitutional_phrasing(rel_path, text))
+        if "person" in tlow or "people" in tlow:
+            findings.extend(scan_prefer_sentients_not_people_phrasing(rel_path, text))
+        if "acced" in tlow or "accession" in tlow:
+            findings.extend(scan_avoid_accession_jargon(rel_path, text))
+        if "minima" in tlow:
+            findings.extend(scan_avoid_minima(rel_path, text))
+        if "seriously" in tlow:
+            findings.extend(scan_avoid_seriously(rel_path, text))
+        if "reasonably" in tlow:
+            findings.extend(scan_avoid_reasonably_well(rel_path, text))
+            findings.extend(scan_avoid_reasonably_observable(rel_path, text))
+        if "competent" in tlow:
+            findings.extend(scan_avoid_competent_forum(rel_path, text))
+        if "court" in tlow:
+            findings.extend(scan_avoid_court_family(rel_path, text))
+        if "tribunal" in tlow:
+            findings.extend(scan_avoid_tribunal_family(rel_path, text))
+        if "calculus" in tlow:
+            findings.extend(scan_avoid_standing_calculus(rel_path, text))
+        if "drift" in tlow:
+            findings.extend(scan_avoid_bare_drift(rel_path, text))
         findings.extend(scan_avoid_bare_pathway(rel_path, text))
         findings.extend(scan_avoid_bare_check(rel_path, text))
         findings.extend(scan_avoid_bare_recheck(rel_path, text))
@@ -2791,10 +2528,14 @@ def main() -> int:
         findings.extend(scan_avoid_bare_condition(rel_path, text))
         findings.extend(scan_avoid_certify_question(rel_path, text))
         findings.extend(scan_load_bearing_capitalization(rel_path, text))
-        findings.extend(scan_avoid_should_not_prohibitions(rel_path, text))
-        findings.extend(scan_avoid_definition_map_label(rel_path, text))
-        findings.extend(scan_avoid_router_read_label(rel_path, text))
-        findings.extend(scan_avoid_governance_layer_labels(rel_path, text))
+        if "should not" in tlow:
+            findings.extend(scan_avoid_should_not_prohibitions(rel_path, text))
+        if "definition map" in tlow:
+            findings.extend(scan_avoid_definition_map_label(rel_path, text))
+        if "router read" in tlow:
+            findings.extend(scan_avoid_router_read_label(rel_path, text))
+        if "governance" in tlow or "stakeholder" in tlow:
+            findings.extend(scan_avoid_governance_layer_labels(rel_path, text))
         findings.extend(scan_avoid_cure_family(rel_path, text))
         findings.extend(scan_avoid_exculpatory_family(rel_path, text))
         if rel_path != "doc_architecture.md":  # its dated move log keeps the wording each move used
@@ -2807,11 +2548,10 @@ def main() -> int:
         if rel_path != "doc_architecture.md":  # its dated move log keeps the wording each move used
             findings.extend(scan_avoid_bare_adoption_transition(rel_path, text))
             findings.extend(scan_avoid_transition_senses(rel_path, text))
-        if rel_path not in _BREACH_FAMILY_EXEMPT:
+        if rel_path not in _BREACH_FAMILY_EXEMPT and "breach" in tlow:
             findings.extend(scan_avoid_breach_family(rel_path, text))
         if _in_instrument_scope(rel_path):
             findings.extend(scan_avoid_instrument(rel_path, text))
-        if _in_instrument_scope(rel_path):
             findings.extend(scan_avoid_segregation(rel_path, text))
             findings.extend(scan_avoid_disinterested(rel_path, text))
             findings.extend(scan_avoid_merits_authority(rel_path, text))
@@ -2826,22 +2566,44 @@ def main() -> int:
 
     if not args.scope:
         # The instrument ban also covers reader-facing files outside the binding scope (kits, guides, front doors).
-        for pattern in ("implementation/**/*.md", "guides/**/*.md", "docs/*.md", "evaluation/**/*.md", "project/**/*.md", "START_HERE.md"):
-            for extra in sorted(root.glob(pattern)):
-                rel_path = extra.relative_to(root).as_posix()
-                if rel_path in scope or not _in_instrument_scope(rel_path):
-                    continue
-                findings.extend(scan_avoid_instrument(rel_path, load_text(extra)))
-                findings.extend(scan_avoid_segregation(rel_path, load_text(extra)))
-                findings.extend(scan_avoid_disinterested(rel_path, load_text(extra)))
-                findings.extend(scan_avoid_merits_authority(rel_path, load_text(extra)))
-                findings.extend(scan_avoid_versions_verb(rel_path, load_text(extra)))
-                findings.extend(scan_avoid_four_seat_floor(rel_path, load_text(extra)))
-                if _in_verifier_scope(rel_path):
-                    findings.extend(scan_avoid_verifier(rel_path, load_text(extra)))
-                findings.extend(scan_avoid_vehicle(rel_path, load_text(extra)))
-                findings.extend(scan_avoid_salience_family(rel_path, load_text(extra)))
-                findings.extend(scan_avoid_disparate_impact(rel_path, load_text(extra)))
+        scope_set = set(scope)
+        extra_paths: list[pathlib.Path] = []
+        for subdir in ("implementation", "guides", "evaluation", "project"):
+            base = root / subdir
+            if not base.is_dir():
+                continue
+            for dirpath, dirnames, filenames in os.walk(base):
+                rel_dir = pathlib.Path(dirpath).relative_to(root).as_posix() + "/"
+                dirnames[:] = sorted(
+                    d for d in dirnames
+                    if not (rel_dir + d + "/").startswith(_INSTRUMENT_EXEMPT_PREFIXES)
+                )
+                for fn in sorted(filenames):
+                    if fn.endswith(".md"):
+                        extra_paths.append(pathlib.Path(dirpath) / fn)
+        docs_dir = root / "docs"
+        if docs_dir.is_dir():
+            extra_paths.extend(sorted(docs_dir.glob("*.md")))
+        start_here = root / "START_HERE.md"
+        if start_here.is_file():
+            extra_paths.append(start_here)
+
+        for extra in extra_paths:
+            rel_path = extra.relative_to(root).as_posix()
+            if rel_path in scope_set or not _in_instrument_scope(rel_path):
+                continue
+            extra_text = load_text(extra)
+            findings.extend(scan_avoid_instrument(rel_path, extra_text))
+            findings.extend(scan_avoid_segregation(rel_path, extra_text))
+            findings.extend(scan_avoid_disinterested(rel_path, extra_text))
+            findings.extend(scan_avoid_merits_authority(rel_path, extra_text))
+            findings.extend(scan_avoid_versions_verb(rel_path, extra_text))
+            findings.extend(scan_avoid_four_seat_floor(rel_path, extra_text))
+            if _in_verifier_scope(rel_path):
+                findings.extend(scan_avoid_verifier(rel_path, extra_text))
+            findings.extend(scan_avoid_vehicle(rel_path, extra_text))
+            findings.extend(scan_avoid_salience_family(rel_path, extra_text))
+            findings.extend(scan_avoid_disparate_impact(rel_path, extra_text))
 
     report = report_markdown(args.date, scope, findings)
     if args.write_evidence:

@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2440
+# Archived doc_architecture move history: moves 2296–2445
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -376,3 +376,19 @@ Committed.
 - **Rule extended:** EMERGENCY-SECTION-01 asks each section to say which reserve pays and to cite these rules.
 
 Committed.
+
+**Two thousand four hundred and forty-first move (Mental health education, custodian, asked in session, 2026-12-25, new rules).** Everyone can learn the signs of common mental-health conditions, how denial and similar defenses work, how conditioning shapes daily life and learning, what assault and sexual assault do to a sentient, and how to tell healthy relationships and environments from harmful ones.
+
+- **[Subcore 7-Y §9 Mental Health Education](../subcore_07.250_public_health_office.md#9-mental-health-education):** new subsection on what everyone can learn, how it reaches everyone, and how it stays safe. It diagnoses no one, and it may not be used to dismiss a disagreement as denial or illness.
+- **[Article IV-B](../core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*):** adds mental-health and relationship literacy to the core capabilities.
+- **[Subcore 7-V §4.1 Open Frameworks](../subcore_07.220_public_education_office.md#41-open-frameworks) and §8 (*Working with Other Bodies*):** the two offices build one framework together.
+
+Committed.
+
+**Two thousand four hundred and forty-second move (Two-year emergency reserve minimum, custodian, asked in session, 2026-12-25, new rule).** [Chapter Eighteen §8.6 Unlocking Reserve Funding](../core_18.000_assemblies.md#86-unlocking-reserve-funding) now sets the emergency reserve minimum at two years of a tier's expected response costs, built month by month on the same schedule as a body's reserve. The Public Reserve Office watches it under [Subcore 7-U §5.2 Watching Emergency Funding](../subcore_07.210_public_reserve_office.md#52-watching-emergency-funding): it publishes how long each reserve would last, warns early, and tests payment in each funding cycle. It watches the money only, not a tier's plans, stocks, or staff. Committed.
+
+**Two thousand four hundred and forty-third move (Mental health in prevention priority, custodian, asked in session, 2026-12-25, new rule text).** [Subcore 7-Y §8.1 Prevention First](../subcore_07.250_public_health_office.md#81-prevention-first) now names preventive care for the mind beside preventive care for the body, in the office's plans and budget requests. It also states that education is preventive care and puts it on the preventive services list, so it is free under §8.2 (*Removing Barriers*). Committed.
+
+**Two thousand four hundred and forty-fourth move (Schools, colleges, and universities named, custodian, asked in session, 2026-12-25, wording only).** [Subcore 7-Y §8.2 Removing Barriers](../subcore_07.250_public_health_office.md#82-removing-barriers) and §8.5 (*Mental Health Education*) now name schools, colleges, and universities among the places of learning they reach. Committed.
+
+**Two thousand four hundred and forty-fifth move (Shared rules for body and mind, custodian, asked in session, 2026-12-25, scope stated).** [Subcore 7-Y §8 Preventive Care and Mental Health](../subcore_07.250_public_health_office.md#8-preventive-care-and-mental-health) now says that §§8.1 to 8.3 apply in full to physical and mental health, and that §§8.4 and 8.5 add what mental health needs beyond that. Community programs (§8.3) list areas for the body and for the mind, and community health workers are trained to notice both. Committed.

@@ -28,6 +28,7 @@ and every allowed external citation without failing.
 from __future__ import annotations
 
 import argparse
+import os
 import re
 import sys
 from dataclasses import dataclass
@@ -50,6 +51,7 @@ EXCLUDED_PREFIXES = (
     "_pages_site/",
     "archive/",
     "translations/",
+    "project/translation_drafts/",
     "evidence/",
     "evaluation/",
     "node_modules/",
@@ -179,12 +181,20 @@ def audit_link(link: Link, binding: bool) -> str | None:
 
 def maintained_markdown(root: Path) -> list[str]:
     files: list[str] = []
-    for path in sorted(root.rglob("*.md")):
-        rel = path.relative_to(root).as_posix()
-        if is_excluded(rel) or not path.is_file():
-            continue
-        files.append(rel)
-    return files
+    for dirpath, dirnames, filenames in os.walk(root):
+        rel_dir = Path(dirpath).relative_to(root).as_posix()
+        prefix = "" if rel_dir == "." else f"{rel_dir}/"
+        dirnames[:] = sorted(
+            d for d in dirnames if not is_excluded(f"{prefix}{d}/")
+        )
+        for name in sorted(filenames):
+            if not name.endswith(".md"):
+                continue
+            rel = f"{prefix}{name}"
+            if is_excluded(rel):
+                continue
+            files.append(rel)
+    return sorted(files)
 
 
 def audit(root: Path) -> tuple[list[str], list[Link]]:

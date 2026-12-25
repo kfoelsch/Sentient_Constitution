@@ -8,6 +8,7 @@ import json
 import subprocess
 import sys
 import tempfile
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from typing import Any
 
@@ -186,15 +187,20 @@ def validate_shapes(root: Path) -> None:
 def check_freshness(root: Path, *, refresh: bool = False) -> list[str]:
     with tempfile.TemporaryDirectory(prefix="ai-manifest-") as temp:
         temp_root = Path(temp)
-        generated_paths: dict[str, Path] = {}
-        for name, script in GENERATORS.items():
-            out_path = temp_root / f"{name}.json"
-            generated_paths[name] = out_path
+        generated_paths: dict[str, Path] = {
+            name: temp_root / f"{name}.json" for name in GENERATORS
+        }
+
+        def _run_gen(item: tuple[str, str]) -> None:
+            name, script = item
             subprocess.run(
-                [sys.executable, str(root / script), "--root", str(root), "--output", str(out_path)],
+                [sys.executable, str(root / script), "--root", str(root), "--output", str(generated_paths[name])],
                 check=True,
                 cwd=root,
             )
+
+        with ThreadPoolExecutor(max_workers=max(1, len(GENERATORS))) as pool:
+            list(pool.map(_run_gen, GENERATORS.items()))
         stale: list[str] = []
         validators = {
             "section_manifest": validate_section_manifest,

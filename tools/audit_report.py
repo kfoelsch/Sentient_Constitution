@@ -25,12 +25,35 @@ from __future__ import annotations
 import argparse
 import fnmatch
 import json
+import os
 import re
 import subprocess
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+
+DEFAULT_JOBS = min(os.cpu_count() or 4, 8)
+
+# Targets that historically dominate wall-clock time; launching them first (LPT)
+# keeps worker threads busy instead of leaving a long straggler tail.
+SLOW_FIRST = (
+    "lexical-vocabulary-audit",
+    "sync-local-test",
+    "audit-report-test",
+    "steward-door-lockstep-audit-test",
+    "local-markdown-fragment-audit",
+    "section-label-anchor-audit",
+    "chapter-topic-cite-audit",
+    "fossil-anchor-audit",
+    "ai-manifest-validate",
+    "corpus-markdown-audit",
+    "external-link-audit",
+    "external-link-audit-test",
+    "section-label-anchor-audit-test",
+    "fossil-anchor-audit-test",
+)
+_SLOW_RANK = {name: i for i, name in enumerate(SLOW_FIRST)}
 
 REGISTRY_REL = "tools/architecture/audit_registry.json"
 AUDIT_LIKE = re.compile(r"audit|check|validate|-test$|freshness")
@@ -40,7 +63,10 @@ _KEY = re.compile(r"\bFAIL(?:ED)?\b|\bERROR\b|\bError\b|error:|Traceback|MISMATC
 # ---------------------------------------------------------------- Makefile reading
 
 def regression_targets(makefile_text: str) -> list[str]:
-    """Targets of the `regression` recipe, in Makefile order."""
+    """Targets of the `regression` gate, in Makefile order."""
+    match = re.search(r"^REGRESSION_TARGETS\s*:?=\s*\\\n((?:\t[a-z0-9-]+(?: \\)?\n)+)", makefile_text, re.M)
+    if match:
+        return re.findall(r"^\t([a-z0-9-]+)", match.group(1), re.M)
     if "\nregression:\n" not in makefile_text:
         return []
     body = makefile_text.split("\nregression:\n", 1)[1].split("\nregression-full:", 1)[0]
@@ -192,12 +218,16 @@ def select_changed_targets(root: Path, registry: dict, names: list[str], changed
 
 # ---------------------------------------------------------------- running
 
-def run_target(root: Path, name: str, timeout: float) -> dict:
+def run_target(root: Path, name: str, timeout: float, *, skip_live_repo_tests: bool = False) -> dict:
     start = time.monotonic()
+    env = None
+    if skip_live_repo_tests:
+        env = os.environ.copy()
+        env["AUDIT_REPORT_SKIP_LIVE_REPO_TESTS"] = "1"
     try:
         proc = subprocess.run(
             ["make", "--no-print-directory", "-s", name],
-            cwd=root, capture_output=True, text=True, timeout=timeout,
+            cwd=root, capture_output=True, text=True, timeout=timeout, env=env,
         )
         rc, output = proc.returncode, (proc.stdout or "") + (proc.stderr or "")
     except subprocess.TimeoutExpired:
@@ -206,16 +236,22 @@ def run_target(root: Path, name: str, timeout: float) -> dict:
 
 
 def run_all(root: Path, names: list[str], registry: dict, jobs: int, timeout: float) -> dict[str, dict]:
-    """Run read-only targets in parallel, then the targets that write files one at a time."""
+    """Run read-only targets in parallel (slowest first), then file-writing targets one at a time."""
     results: dict[str, dict] = {}
+    name_set = set(names)
     parallel = [n for n in names if not registry["targets"][n]["writes"]] if jobs > 1 else []
     serial = [n for n in names if n not in set(parallel)]
+
+    def _skip_live(target: str) -> bool:
+        return target.endswith("-test") and target[:-5] in name_set
+
     if parallel:
+        ordered = sorted(parallel, key=lambda n: (_SLOW_RANK.get(n, len(SLOW_FIRST)), n))
         with ThreadPoolExecutor(max_workers=jobs) as pool:
-            for res in pool.map(lambda n: run_target(root, n, timeout), parallel):
+            for res in pool.map(lambda n: run_target(root, n, timeout, skip_live_repo_tests=_skip_live(n)), ordered):
                 results[res["target"]] = res
     for name in serial:
-        results[name] = run_target(root, name, timeout)
+        results[name] = run_target(root, name, timeout, skip_live_repo_tests=_skip_live(name))
     return results
 
 
@@ -387,7 +423,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--base", default="origin/main", help="base ref for --changed (default: origin/main)")
     ap.add_argument("--preflight", action="store_true", help="gate audits minus audit unit tests and file-writing targets; read-only, failures only")
     ap.add_argument("--category", action="append", default=[], help="category id (repeat or comma-separate)")
-    ap.add_argument("--jobs", type=int, default=4, help="parallel read-only targets (1 = one at a time)")
+    ap.add_argument("--jobs", type=int, default=DEFAULT_JOBS, help=f"parallel read-only targets (default: {DEFAULT_JOBS}; 1 = one at a time)")
     ap.add_argument("--timeout", type=float, default=900.0, help="seconds allowed per target")
     ap.add_argument("--max-lines", type=int, default=12, help="lines shown per failing target")
     ap.add_argument("--only-failing", action="store_true")
@@ -464,7 +500,9 @@ def main(argv: list[str] | None = None) -> int:
         return 2
 
     start = time.monotonic()
+    precomputed: dict[str, dict] = {}
     if "ai-manifest-validate" in names and not args.no_refresh:
+        prep_start = time.monotonic()
         try:
             preparation = subprocess.run(
                 [sys.executable, str(root / "tools/validate_ai_manifests.py"), "--root", str(root), "--refresh"],
@@ -483,7 +521,16 @@ def main(argv: list[str] | None = None) -> int:
                 print("FAIL: AI index refresh failed before audits ran", file=sys.stderr)
                 print(prep_output, file=sys.stderr)
             return 1
-    results = run_all(root, names, registry, max(1, args.jobs), args.timeout)
+        # `--refresh` already regenerated, validated shapes, and verified freshness.
+        precomputed["ai-manifest-validate"] = {
+            "target": "ai-manifest-validate",
+            "rc": 0,
+            "seconds": round(time.monotonic() - prep_start, 1),
+            "output": prep_output,
+        }
+    to_run = [n for n in names if n not in precomputed]
+    results = run_all(root, to_run, registry, max(1, args.jobs), args.timeout)
+    results.update(precomputed)
     elapsed = time.monotonic() - start
     results = {n: results[n] for n in names}
     rows = summarize(results, registry, regression)

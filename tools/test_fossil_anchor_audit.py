@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import os
 import tempfile
 import unittest
 from pathlib import Path
@@ -68,6 +69,7 @@ class FossilAnchorAuditTests(unittest.TestCase):
             self.assertEqual(len(stubs), 1)
             self.assertIn("legacy anchor redirect stub", stubs[0])
 
+    @unittest.skipIf(os.environ.get("AUDIT_REPORT_SKIP_LIVE_REPO_TESTS") == "1", "live audit already runs in regression")
     def test_repo_has_no_leftover_fragments(self) -> None:
         prunes = collect_prunes(ROOT)
         leftovers = remaining_citations(ROOT, prunes)
