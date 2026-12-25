@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2370
+# Archived doc_architecture move history: moves 2296–2371
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -160,3 +160,5 @@ No duty changed.
 No duty changed.
 
 **Two thousand three hundred and seventieth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article XXVIII: Standing and Participation Status](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_050_rights_part_f/article-xxviii-standing-and-participation-status/ar.md), [Article XVIII-B: Distributed Oversight and Anti-Monopoly Review](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xviii-b-distributed-oversight-and-anti-monopoly-review/ar.md), [Article XVIII-C: Verification Accessibility](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_030_rights_part_d/article-xviii-c-verification-accessibility/ar.md), [Article XVI-D: Authentic Voices and System-Mediated Influence](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_020_rights_part_c/article-xvi-d-authentic-voices-and-system-mediated-influence/ar.md), [Article XIII-A: Locks and Holds on Institutional Authority](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_020_rights_part_c/article-xiii-a-locks-and-holds-on-institutional-authority/ar.md), [Article XXVII-E: Safeguards on Covert Measures](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_040_rights_part_e/article-xxvii-e-safeguards-on-covert-measures/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
+
+**Two thousand three hundred and seventy-first move (Name continuity in the Subcore 8-A §7 list of duties, custodian, asked in session, 2026-12-24, wording only).** The list in [Subcore 8-A §7 Duties for Each System Class](../subcore_08.010_system_classification.md#7-duties-for-each-system-class) now names continuity beside failure and recovery, because continuity is a duty of its own. No duty changed.
