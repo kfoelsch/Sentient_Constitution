@@ -1,0 +1,25 @@
+<!-- locale: th -->
+<!-- source-file-sha256: 7f665ed36c7dac273d11a814461ee7debb2a77c7df98e6e1736f2f6a31491961 -->
+<!-- canonical-section-sha256: 56f54cbc21b47d29241e316488428eb43fa6fb99c39a36d0b8a6b18f79397102 -->
+<!-- source-title: 2.3 Window for the First Certification -->
+<!-- source-anchor: #23-window-for-the-first-certification -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="23-window-for-the-first-certification"></a>
+
+#### 2. ช่วงรับรองครั้งแรก
+
+บันทึกการรับรองสถาบันครั้งแรกต้องจัดทำภายในช่วงเวลาที่เอกสารการรับไปใช้กำหนดสำหรับชั้นของสถาบัน
+
+- **สถาบันใหม่:** ช่วงเวลาเริ่มนับจากวันที่สถาบันส่งผลกระทบที่มีสาระต่อผู้อื่นเป็นครั้งแรก ตามการประเมินของ [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) และการรับรองครั้งแรกเป็นการรับรองชั่วคราว
+- **สถาบันชั้น P ที่จัดประเภทใหม่เมื่อแจ้ง:** ช่วงเวลาเริ่มนับจากวันที่แจ้งตาม [Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority) เช่นเดียวกับสถาบันใหม่ และไม่นับจากช่วงเปลี่ยนผ่านการรับไปใช้ที่สิ้นสุดไปแล้ว
+- **สถาบันที่ดำเนินงานอยู่แล้ว:** ช่วงเวลาคือช่วงเปลี่ยนผ่านการรับไปใช้ตาม [Article XXXIII-A](core_04.060_rights_part_g.md#xxix-a-existing-instantiations-adoption-transition-window) (*การรับไปใช้เป็นระยะและความต่อเนื่องของพื้นสิทธิ*) ซึ่งสอดคล้องกับค่าเริ่มต้นใน [Chapter Five §3.5 When a System Charter or Institutional Charter Is Due](core_05.000_charters.md#35-when-a-system-charter-or-institutional-charter-is-due)
+- **พลาดช่วงเวลา:** สถาบันที่ปล่อยให้ช่วงเวลาหมดโดยไม่มีรอบแรก และไม่ได้รับยกเว้นตามด้านล่าง มีข้อบกพร่องที่ต้องบันทึกและแก้ไข และช่วงเวลาที่พลาดจะเปิดรอบนั้น สถาบันชั้น L หรือสูงกว่าที่ดำเนินงานอยู่แล้วยังมีความล้มเหลวด้านหมุดหมายตามด้านล่างด้วย สถาบันจะไม่ถูกสั่งหยุดหรือห้ามดำเนินงาน เพราะไม่มีประตูควบคุม ([§2.2 No Permission and No Gate on Forming or Running](#22-no-permission-and-no-gate-on-forming-or-running))
+  - **สถาบันที่ดำเนินงานแล้ว:** เป็นกฎของไฟล์นี้สำหรับสถาบันประเภท L ขึ้นไป เทียบเคียงจาก [Article XXXIII-A](core_04.060_rights_part_g.md#xxix-a-existing-instantiations-adoption-transition-window) (*การรับไปใช้เป็นระยะและความต่อเนื่องของพื้นสิทธิ*) ซึ่งระบุระบบและหน่วยงานที่สืบเนื่อง
+    - หากช่วงเปลี่ยนผ่านการรับสิ้นสุดลงและกระบวนการรับรองครั้งแรกยังไม่เสร็จ (ไม่มีการรับรองชั่วคราวหรือเต็มรูปแบบ และไม่มีผลที่ตัดสินตาม [Subcore 9-D §4 Certification Outcomes](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#4-certification-outcomes)) ถือว่าพลาดกำหนดเวลา
+    - สถาบันที่ยื่นและร่วมมือภายในช่วงเวลานั้นไม่ถือว่าพลาดกำหนด หากการรับรองไม่เสร็จเพราะคณะพิจารณาเกินเวลาของตน ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), *การทบทวนการเกินเวลา*; [Subcore 8-F §4.3.4 Tier Windows](subcore_08.060_system_alignment_certification_records_recertification.md#434-tier-windows)) หรืออยู่ระหว่างการเลื่อนครั้งเดียวตาม [Subcore 9-D §4.3 Remediation Readiness for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#43-remediation-readiness-for-an-institution)
+    - หากไม่มีการให้อำนาจใหม่ตามที่ [Article XXXIII-E](core_04.060_rights_part_g.md#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization) (*ขอบเขตอำนาจและการให้อำนาจใหม่ในช่วงเปลี่ยนผ่านการรับ*) กำหนด สถาบันที่พลาดหมุดหมายนี้ถือว่าล้มเหลวและเข้าสู่กระบวนการปฏิบัติตามและการละเมิดตามปกติใน [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)
+    - หน้าที่งดเว้นตามมาตรานั้นใช้ตั้งแต่วันที่มีผล และช่องว่างไม่กลายเป็นสภาพปกติเพียงเพราะคงอยู่นาน ข้อนี้สอดคล้องกับ [Subcore 8-D §4.1.1 Systems Already Operating](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#411-systems-already-operating) และไม่ใช่ประตูห้ามเข้า
+  - **รอบการรับรอง:** ตัดสินเช่นเดียวกับกรณีอื่น อาจจบด้วยผลลัพธ์ใดก็ได้ตาม [Subcore 9-D §4 Certification Outcomes](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) รวมถึงไม่ได้รับการรับรอง พร้อมผลตาม [Subcore 9-D §4.5 Effects of Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#45-effects-of-denial-and-revocation-for-an-institution)
+  - **มาตรการลงโทษและการยุบ:** ไฟล์นี้ไม่สร้างมาตรการเหล่านี้ การระงับ การจัดการทรัพย์สิน การแยกโครงสร้าง และการยุบอยู่กับคณะพิจารณาที่มีเขตอำนาจตาม [Subcore 12-C Consequence Orders and Dissolution](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) คณะรับเรื่องได้เฉพาะเหตุใน [Subcore 9-D §4.5 Effects of Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#45-effects-of-denial-and-revocation-for-an-institution) (ข้อ 5 *การส่งต่อ*)
+

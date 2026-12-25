@@ -12,98 +12,130 @@
       "ar": {
         "file": "translations/ar/core_10.000_institutional_alignment_certification.md",
         "sha256": "58169d4dd43d58a161d0dd6b72db03bc2f6ca4973a82cd96378f2b7c4946f6cc",
-        "recorded_source_snapshot": "247e2180509e5e029c1106878cf225067339e010"
+        "recorded_source_snapshot": "247e2180509e5e029c1106878cf225067339e010",
+        "recorded_source_sha256": "a163a782114e584d09e295db66fe8b1b10a005b0f00116c8360396a0535ff221"
       },
       "bn": {
         "file": "translations/bn/core_10.000_institutional_alignment_certification.md",
         "sha256": "b60ba766ed54361bbc647ad52554e2c5fb428adac3a79a233cf1f35813df507e",
-        "recorded_source_snapshot": null
+        "recorded_source_snapshot": null,
+        "recorded_source_sha256": "08e166f5f098d01317c1f57ae3501abde31dd10f3c9b43b54d1a2aea1da4200f",
+        "matching_source_revision": "070bb1f106e0c03de7ccfebcb46092e881eedb2a"
       },
       "es": {
         "file": "translations/es/core_10.000_institutional_alignment_certification.md",
         "sha256": "cf969c528bb339c3f7c604ab0938693ffe11e162b4417392e358295fd92d8753",
-        "recorded_source_snapshot": "247e2180509e5e029c1106878cf225067339e010"
+        "recorded_source_snapshot": "247e2180509e5e029c1106878cf225067339e010",
+        "recorded_source_sha256": "a163a782114e584d09e295db66fe8b1b10a005b0f00116c8360396a0535ff221"
       },
       "fa": {
         "file": "translations/fa/core_10.000_institutional_alignment_certification.md",
         "sha256": "a769b95073729ea45e98bd19fa707c428537f56865939c0ed419e758a0dda1bd",
-        "recorded_source_snapshot": null
+        "recorded_source_snapshot": null,
+        "recorded_source_sha256": "08e166f5f098d01317c1f57ae3501abde31dd10f3c9b43b54d1a2aea1da4200f",
+        "matching_source_revision": "070bb1f106e0c03de7ccfebcb46092e881eedb2a"
       },
       "fr": {
         "file": "translations/fr/core_10.000_institutional_alignment_certification.md",
         "sha256": "c8f268a4f44cffcc74c43b696bb215873a71ba0a25012cda2b5982f10b710426",
-        "recorded_source_snapshot": null
+        "recorded_source_snapshot": null,
+        "recorded_source_sha256": "08e166f5f098d01317c1f57ae3501abde31dd10f3c9b43b54d1a2aea1da4200f",
+        "matching_source_revision": "070bb1f106e0c03de7ccfebcb46092e881eedb2a"
       },
       "hi": {
         "file": "translations/hi/core_10.000_institutional_alignment_certification.md",
         "sha256": "64ec3d96794a773ae125aa4b7339adf39a9217b48e773998229043bac85bfa0c",
-        "recorded_source_snapshot": null
+        "recorded_source_snapshot": null,
+        "recorded_source_sha256": "08e166f5f098d01317c1f57ae3501abde31dd10f3c9b43b54d1a2aea1da4200f",
+        "matching_source_revision": "070bb1f106e0c03de7ccfebcb46092e881eedb2a"
       },
       "id": {
         "file": "translations/id/core_10.000_institutional_alignment_certification.md",
         "sha256": "0cdf968a16a42d8cbb47aab1e7b00ffdef8be7953ba3f6ea9cca890fa03bf55c",
-        "recorded_source_snapshot": null
+        "recorded_source_snapshot": null,
+        "recorded_source_sha256": "08e166f5f098d01317c1f57ae3501abde31dd10f3c9b43b54d1a2aea1da4200f",
+        "matching_source_revision": "070bb1f106e0c03de7ccfebcb46092e881eedb2a"
       },
       "ja": {
         "file": "translations/ja/core_10.000_institutional_alignment_certification.md",
         "sha256": "15eeaf12a5788b9fd82bf1dd003607284234c78a5e2a65083f475f8c23389aef",
-        "recorded_source_snapshot": null
+        "recorded_source_snapshot": null,
+        "recorded_source_sha256": "08e166f5f098d01317c1f57ae3501abde31dd10f3c9b43b54d1a2aea1da4200f",
+        "matching_source_revision": "070bb1f106e0c03de7ccfebcb46092e881eedb2a"
       },
       "ko": {
         "file": "translations/ko/core_10.000_institutional_alignment_certification.md",
         "sha256": "de1217fcee9704b45a481025f192f111143d1392cab995045b9522b19dada5a8",
-        "recorded_source_snapshot": null
+        "recorded_source_snapshot": null,
+        "recorded_source_sha256": "08e166f5f098d01317c1f57ae3501abde31dd10f3c9b43b54d1a2aea1da4200f",
+        "matching_source_revision": "070bb1f106e0c03de7ccfebcb46092e881eedb2a"
       },
       "mr": {
         "file": "translations/mr/core_10.000_institutional_alignment_certification.md",
         "sha256": "c26603ca40277e47601634216531fcb6d27a970a77834e5c8afc8e6bb1347d21",
-        "recorded_source_snapshot": "247e2180509e5e029c1106878cf225067339e010"
+        "recorded_source_snapshot": "247e2180509e5e029c1106878cf225067339e010",
+        "recorded_source_sha256": "a163a782114e584d09e295db66fe8b1b10a005b0f00116c8360396a0535ff221"
       },
       "pt": {
         "file": "translations/pt/core_10.000_institutional_alignment_certification.md",
         "sha256": "a17c901f5f9335e556d2516dff439fe95c390023570daf5af87bf15fdaf40214",
-        "recorded_source_snapshot": "247e2180509e5e029c1106878cf225067339e010"
+        "recorded_source_snapshot": "247e2180509e5e029c1106878cf225067339e010",
+        "recorded_source_sha256": "a163a782114e584d09e295db66fe8b1b10a005b0f00116c8360396a0535ff221"
       },
       "ru": {
         "file": "translations/ru/core_10.000_institutional_alignment_certification.md",
         "sha256": "ec35449d834834a9a5feeced068344f886f7d135da050bc8652c62e4ad454a99",
-        "recorded_source_snapshot": "247e2180509e5e029c1106878cf225067339e010"
+        "recorded_source_snapshot": "247e2180509e5e029c1106878cf225067339e010",
+        "recorded_source_sha256": "a163a782114e584d09e295db66fe8b1b10a005b0f00116c8360396a0535ff221"
       },
       "ta": {
         "file": "translations/ta/core_10.000_institutional_alignment_certification.md",
         "sha256": "8e0415206ee3103940076d265441d200afcbd40a087fc2ab902c17a2853d0273",
-        "recorded_source_snapshot": "247e2180509e5e029c1106878cf225067339e010"
+        "recorded_source_snapshot": "247e2180509e5e029c1106878cf225067339e010",
+        "recorded_source_sha256": "a163a782114e584d09e295db66fe8b1b10a005b0f00116c8360396a0535ff221"
       },
       "te": {
         "file": "translations/te/core_10.000_institutional_alignment_certification.md",
         "sha256": "ee288806188481b10fd9e46032bf3c80d053bd7a98c7f854a200bec7e420279f",
-        "recorded_source_snapshot": "247e2180509e5e029c1106878cf225067339e010"
+        "recorded_source_snapshot": "247e2180509e5e029c1106878cf225067339e010",
+        "recorded_source_sha256": "a163a782114e584d09e295db66fe8b1b10a005b0f00116c8360396a0535ff221"
       },
       "th": {
         "file": "translations/th/core_10.000_institutional_alignment_certification.md",
         "sha256": "deb6073f23b447ed3e03472e09585942b303483e2be1ad980d0f13a249ad2e41",
-        "recorded_source_snapshot": "247e2180509e5e029c1106878cf225067339e010"
+        "recorded_source_snapshot": "247e2180509e5e029c1106878cf225067339e010",
+        "recorded_source_sha256": "a163a782114e584d09e295db66fe8b1b10a005b0f00116c8360396a0535ff221"
       },
       "tr": {
         "file": "translations/tr/core_10.000_institutional_alignment_certification.md",
         "sha256": "d65f4aa1fc6c9b91650fd42a81afaaa6e751e5a7149cf959b4d5c33fc2c721b1",
-        "recorded_source_snapshot": "247e2180509e5e029c1106878cf225067339e010"
+        "recorded_source_snapshot": "247e2180509e5e029c1106878cf225067339e010",
+        "recorded_source_sha256": "a163a782114e584d09e295db66fe8b1b10a005b0f00116c8360396a0535ff221"
       },
       "ur": {
         "file": "translations/ur/core_10.000_institutional_alignment_certification.md",
         "sha256": "f00cdbf8f04f6d3f017a84652442e45749199d8fb37a1ef1039a9d42e14ebd68",
-        "recorded_source_snapshot": "247e2180509e5e029c1106878cf225067339e010"
+        "recorded_source_snapshot": "247e2180509e5e029c1106878cf225067339e010",
+        "recorded_source_sha256": "a163a782114e584d09e295db66fe8b1b10a005b0f00116c8360396a0535ff221"
       },
       "vi": {
         "file": "translations/vi/core_10.000_institutional_alignment_certification.md",
         "sha256": "a07e3f9b77f658ec1c0ae73829375da80e05b0addc7a80d997d987710e237fc6",
-        "recorded_source_snapshot": "247e2180509e5e029c1106878cf225067339e010"
+        "recorded_source_snapshot": "247e2180509e5e029c1106878cf225067339e010",
+        "recorded_source_sha256": "a163a782114e584d09e295db66fe8b1b10a005b0f00116c8360396a0535ff221"
       },
       "zh": {
         "file": "translations/zh/core_10.000_institutional_alignment_certification.md",
         "sha256": "938646f5a1178441129e483d69042ee8438b761608371b34cefe5714ed0183d7",
-        "recorded_source_snapshot": "247e2180509e5e029c1106878cf225067339e010"
+        "recorded_source_snapshot": "247e2180509e5e029c1106878cf225067339e010",
+        "recorded_source_sha256": "a163a782114e584d09e295db66fe8b1b10a005b0f00116c8360396a0535ff221"
       }
+    },
+    "working_tree_revision": {
+      "revision": "070bb1f106e0c03de7ccfebcb46092e881eedb2a",
+      "sha256": "08e166f5f098d01317c1f57ae3501abde31dd10f3c9b43b54d1a2aea1da4200f",
+      "file": "core_10.000_institutional_alignment_certification.md",
+      "locale_count": 7
     }
   },
   "supported_locales": [

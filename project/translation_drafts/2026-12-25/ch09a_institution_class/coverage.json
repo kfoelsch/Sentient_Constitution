@@ -7,7 +7,13 @@
     "revision": "247e2180509e5e029c1106878cf225067339e010",
     "file": "core_10.000_institutional_alignment_certification.md",
     "sha256": "a163a782114e584d09e295db66fe8b1b10a005b0f00116c8360396a0535ff221",
-    "note": "Historical Chapter Ten and later subcore reorganizations. Fresh drafting and selective reuse selected for this file."
+    "note": "Historical Chapter Ten and later subcore reorganizations. Fresh drafting and selective reuse selected for this file.",
+    "working_tree_revision": {
+      "revision": "070bb1f106e0c03de7ccfebcb46092e881eedb2a",
+      "sha256": "08e166f5f098d01317c1f57ae3501abde31dd10f3c9b43b54d1a2aea1da4200f",
+      "file": "core_10.000_institutional_alignment_certification.md",
+      "locale_count": 7
+    }
   },
   "supported_locales": [
     "ar",
