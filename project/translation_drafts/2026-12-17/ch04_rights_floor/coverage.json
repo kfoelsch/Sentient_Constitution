@@ -2,7 +2,7 @@
   "chapter": 4,
   "chapter_title": "Foundational Rights (current Chapter Four numbering)",
   "edition": "SC-Corpus-2026.11.25",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "draft_root": "project/translation_drafts/2026-12-17/ch04_rights_floor",
   "published_translation_files_touched": false,
   "translation_status": "AI-assisted drafts are unreviewed and remain unsynchronized.",
@@ -9064,32 +9064,108 @@
       "source_anchor": "#article-xi-e-press-and-journalistic-activity",
       "source_file_sha256": "512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7",
       "source_section_sha256": "3735e2f72da267398c4e0eded2d4a57e9ce62a628f36ede1e2957d1b61abad7a",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-e-press-and-journalistic-activity/ar.md",
+          "draft_sha256": "9f0a61320ed8e77431ac36412c7d77fdac234e869a7b25d28e7f5ef60dd4ab10"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-e-press-and-journalistic-activity/bn.md",
+          "draft_sha256": "603b23282df100b2ff41419bc35484b0d04909a776cbaf1007ba61f5f25d9b35"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-e-press-and-journalistic-activity/es.md",
+          "draft_sha256": "4727c983075171347f63606d5c431b5edc8247615e720facec8d1ecdef3386ca"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-e-press-and-journalistic-activity/fa.md",
+          "draft_sha256": "6f1350d3077003837a7366b7fe4b531d27e2978759e636a97906d20b75bdab2c"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-e-press-and-journalistic-activity/fr.md",
+          "draft_sha256": "8311a5f607570aaabb5b765fcb29ead6d71cc8372e3eadee2e86fdbdcca7308c"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-e-press-and-journalistic-activity/hi.md",
+          "draft_sha256": "02cf85e0bd4deff44f150964aca4bcbafdbbdd80c7091f2aa7622ee3e1fbe269"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-e-press-and-journalistic-activity/id.md",
+          "draft_sha256": "d557498e8a54a503a04f1b9a8aac3965342ba3c647db368d01064080c5560f53"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-e-press-and-journalistic-activity/ja.md",
+          "draft_sha256": "95e5b99082ae185a058d1ecf285935e95b440a96a36ea9c2186d57b3279f5061"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-e-press-and-journalistic-activity/ko.md",
+          "draft_sha256": "9d3e5a722395dda7ece113d0e9c33288bcbb03f4936c4459c0ca17521855100a"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-e-press-and-journalistic-activity/mr.md",
+          "draft_sha256": "118eef14bcbfd0bb3f3024033a003b713c1deb428ca01840b151459db4720a7b"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-e-press-and-journalistic-activity/pt.md",
+          "draft_sha256": "66f45bbc18ec3510695aba5045d7760967088fc9b8a7654a5642e18ddb837c22"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-e-press-and-journalistic-activity/ru.md",
+          "draft_sha256": "e8c5d0f6d2dbf71fd41ffa415df91b68a12bc020a06b9b0fd4fc9d024b144040"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-e-press-and-journalistic-activity/ta.md",
+          "draft_sha256": "f65f383158ad8aafe2d23a526664089d2b307fcca16832668f4c069b907fa5aa"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-e-press-and-journalistic-activity/te.md",
+          "draft_sha256": "6a38d4db377ffba6414f91817db84a33650b5cf5328e61b54c88ed7550051bd3"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-e-press-and-journalistic-activity/th.md",
+          "draft_sha256": "96add36c539a38e4467dfc34e003f6cf1d06a4508a703e7e93d3e39bf448d256"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-e-press-and-journalistic-activity/tr.md",
+          "draft_sha256": "651b9b7fa227b137d26acc1d43c7f7139434787a8247d5f1f8b97be5e0ad045b"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-e-press-and-journalistic-activity/ur.md",
+          "draft_sha256": "ebf78f7e7d1745e8c15b12b7846b8070f212b195eaf3f76dd08cd87e8fbc50c0"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-e-press-and-journalistic-activity/vi.md",
+          "draft_sha256": "f419dfe5597e7c3c13aa2afbe170dd91f96ff28f235e15af71454e78b1f1b253"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-e-press-and-journalistic-activity/zh.md",
+          "draft_sha256": "d1f1f34710a35ed2df5540cb233ccb4ece1d4f8188217bf1a8c3a814bfdf50dc"
+        }
+      }
     },
     "article-xii-assembly-association-and-cooperative-interaction": {
       "source_file": "core_04.020_rights_part_c.md",
