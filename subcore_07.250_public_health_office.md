@@ -43,28 +43,34 @@ Subcore 7-Y is the constitutional owner of **population health monitoring and ea
 **Subcore scope:** The office:
 
 - **Its watch and advice:**
-  - watches population health and warns early (§4 *Watching Population Health*);
-  - publishes the preventive measures schedule, and sets and certifies the thresholds that start and end a public health emergency, and advises while one lasts (§5 *Emergency Thresholds*); and
-  - publishes everyday health guidance (§10 *Public Guidance*);
+  - watches population health and warns early (§4 *Watching Population Health*); and
+  - publishes the preventive measures schedule, and sets and certifies the thresholds that start and end a public health emergency, and advises while one lasts (§5 *Emergency Thresholds*);
 - **Its services:**
   - buys, stores, and distributes vaccines and other medical countermeasures (§6 *Vaccines and Countermeasures*);
   - keeps essential medicines affordable and in supply (§7 *Affordable Medicines*);
-  - puts preventive care first, removes barriers to it, runs community health programs, and gives mental health equal footing (§8 *Preventive Care and Mental Health*); and
+  - puts preventive care first, removes barriers to it, publishes everyday health guidance, runs community health programs, and gives mental health equal footing (§8 *Preventive Care and Mental Health*); and
   - offers every sentient mental health education (§9 *Mental Health Education*);
 - **Its bounds:**
-  - works within firm limits on its power (§11 *Limits on Its Power*);
-  - works with other bodies as an equal (§12 *Working with Other Bodies*); and
-  - keeps a public trail and can be audited and challenged (§13 *Records, Audit, and Challenge*).
+  - stays within the limits listed below;
+  - works with other bodies as an equal (§10 *Working with Other Bodies*); and
+  - keeps a public trail and can be audited and challenged (§11 *Records, Audit, and Challenge*).
 
-**Out of scope:** The office does not:
+**Out of scope:** The office watches, certifies, buys, prices, funds, teaches, and advises. It does not:
 
-- **Give care:** run hospitals or clinics, employ treating clinicians, or decide any sentient's treatment;
-- **Compel:** order isolation, quarantine, closure, vaccination, or treatment, which only these procedures may do:
-  - Chapter Eighteen §8 (*Emergencies*);
-  - [Article VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*, *Public-health requirements*); and
-  - [Article VII-C](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*);
-- **Set standards:** set the technical standards for medicines and medical products, which the Public Standards Office sets; or
-- **Grant rights in inventions:** examine or license functional works, which the Public Creation and Invention Office does.
+- **Decide for a sentient:**
+  - **Give care:** run hospitals or clinics, employ treating clinicians, or decide any sentient's treatment; or
+  - **Compel:** order any vaccine, test, treatment, isolation, quarantine, closure, or travel limit. When it certifies a crossing, the published measures start by the force of Chapter Eighteen §8 (*Emergencies*), not by its order. Only these may require any such thing of a sentient:
+    - Chapter Eighteen §8 (*Emergencies*);
+    - [Article VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*, *Public-health requirements*); and
+    - [Article VII-C](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*);
+- **Command others:**
+  - **Punish:** fine, license, or sanction anyone. It refers suspected wrongdoing to the forums and the bodies that can act;
+  - **Order production:** order a maker to produce anything. It certifies the need, and the executive may then order (§7.4 *Emergency Production*); or
+  - **Spend reserve money on its own word:** draw on emergency reserves except as §5.5 (*Unlocking Reserve Funding*) allows; or
+- **Take on another role:**
+  - **Sell for profit:** sell anything for profit, or make medicines except as a supplier of last resort (§7.3 *Shortages and Supply of Last Resort*);
+  - **Set standards:** set the technical standards for medicines and medical products, which the Public Standards Office sets; or
+  - **Grant rights in inventions:** examine or license functional works, which the Public Creation and Invention Office does.
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
@@ -405,14 +411,14 @@ Where the steps in §7.3 (*Shortages and Supply of Last Resort*) will not end a 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Article III-B](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*).
+- Upstream: [Article III-B](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*); [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) (2.000 §5.1).
 - Read with: [CI-4.235](corpus_institutions/ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md#ci-4235-collective-public-health-epidemic-response-and-addiction-informed-care) (*Collective public health, epidemic response, and addiction-informed care*).
 
 </details>
 
 <br>
 
-*In plain terms: keeping sentients well costs less, and spares more suffering, than treating them once they are sick. So the office puts prevention first, counts education as preventive care, makes preventive care free and easy to reach, and funds programs in communities that help sentients stay healthy. Mental health counts as health: it gets the same footing as physical health, and a sentient in crisis is met by trained health responders.*
+*In plain terms: keeping sentients well costs less, and spares more suffering, than treating them once they are sick. So the office puts prevention first, counts education as preventive care, makes preventive care free and easy to reach, tells everyone what it knows about staying healthy and how sure it is, and funds programs in communities that help sentients stay healthy. Mental health counts as health: it gets the same footing as physical health, and a sentient in crisis is met by trained health responders.*
 
 The office puts prevention first, and treats mental health as part of health, under the four subsections below:
 
@@ -428,6 +434,9 @@ The office gives prevention priority on these terms:
   - **For the body:** such as vaccination, screening, early detection, and support for healthy living;
   - **For the mind:** such as screening for traumatic stress, anxiety, depression, and other common conditions, counseling before a problem becomes a crisis, and early support after assault, loss, or disaster; and
   - **Education is preventive care:** teaching sentients to care for body and mind, including mental health education under §9 (*Mental Health Education*), has the same priority and is on the preventive services list;
+- **Everyday health guidance:** it tells everyone what it knows about staying healthy, for body and mind, and how sure it is:
+  - **Clear and open:** guidance is in plain language and in the languages its population uses, shows its evidence and confidence, and is corrected in public as evidence changes; and
+  - **No stigma:** neither its guidance nor its warnings blame a group for a disease or a condition, and it publishes a correction when others do so in the name of public health;
 - **The preventive services list:** it keeps a published list of preventive services, chosen and revised in public on evidence rated by the Public Research Evaluation Office, in the same way as the essential medicines list of §7.1 (*The Essential Medicines List*); and
 - **Costs avoided shown:** with each budget request it publishes what its prevention work cost, the illness and treatment costs it estimates were avoided, and the method and confidence behind each estimate.
 
@@ -447,8 +456,9 @@ The office removes barriers to preventive care on these terms:
 The office deploys community health programs, for body and mind alike, on these terms:
 
 - **What programs cover:**
-  - **For the body:** areas such as nutrition, physical activity, maternal and child health, and harm reduction; and
-  - **For the mind:** areas such as recovery from trauma, support in grief, relief from isolation and heavy stress, and healthy relationships and parenting;
+  - **For the body:** areas such as nutrition, physical activity, and maternal and child health;
+  - **For the mind:** areas such as recovery from trauma, support in grief, relief from isolation and heavy stress, and healthy relationships and parenting; and
+  - **For substance use and addiction:** programs, and the office's guidance, favor care, stabilization, and harm reduction over punishment, as [CI-4.235](corpus_institutions/ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md#ci-4235-collective-public-health-epidemic-response-and-addiction-informed-care) (*Collective public health, epidemic response, and addiction-informed care*) requires;
 - **How programs are built:**
   - **With the community:** it designs each program with the community it serves, on published evidence and local need;
   - **Community health workers:** it funds providers and community associations to employ community health workers drawn from the communities they serve, trained to notice both physical and mental-health needs;
@@ -566,51 +576,8 @@ The teaching helps and never harms, judges, or silences anyone:
   - **What is still welcome:** anyone may say, with care, that they are worried about someone, and offer help; and
 - **Taught with care:** those who teach it are trained to do so without causing new distress, fit it to the age of the learner, give notice before hard subjects such as assault, and know where to send a learner who needs help.
 
-<a id="10-public-guidance"></a>
-### 10. Public Guidance
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) (2.000 §5.1).
-- Read with: [§5.6 Advice During an Emergency](#56-advice-during-an-emergency).
-
-</details>
-
-<br>
-
-*In plain terms: the office tells everyone what it knows about staying healthy and how sure it is.*
-
-The office gives everyday health guidance on these terms:
-
-- **Public guidance:** it publishes health guidance in plain language and in the languages its population uses, with its evidence and confidence, and corrects it in public as evidence changes;
-- **Care first:** its guidance on substance use and addiction favors care, stabilization, and harm reduction over punishment, as [CI-4.235](corpus_institutions/ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md#ci-4235-collective-public-health-epidemic-response-and-addiction-informed-care) (*Collective public health, epidemic response, and addiction-informed care*) requires; and
-- **No stigma:** its guidance never blames a group for a disease, and it publishes a correction when others do so in the name of public health.
-
-<a id="11-limits-on-its-power"></a>
-### 11. Limits on Its Power
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
-- Read with: [Chapter Seven §3.2 Independence from Control](core_07.000_independent_bodies.md#32-independence-from-control) (7.000 §3.2).
-
-</details>
-
-<br>
-
-*In plain terms: the office watches, buys, prices, and advises. It cannot restrict anyone, treat anyone, or punish anyone.*
-
-The office's power is limited as follows:
-
-- **No restrictions:** it orders no isolation, quarantine, closure, travel limit, or other restriction on any sentient or place, and orders no maker to produce anything (§7.4 *Emergency Production*);
-- **No compelled treatment:** it compels no sentient to take any vaccine, test, or treatment;
-- **No sanctions:** it fines, licenses, and punishes no one, and refers suspected wrongdoing to the forums and the bodies that can act; and
-- **No market power for itself:** it sells nothing for profit, and it may manufacture only as a supplier of last resort under §7.3 (*Shortages and Supply of Last Resort*).
-
-<a id="12-working-with-other-bodies"></a>
-### 12. Working with Other Bodies
+<a id="10-working-with-other-bodies"></a>
+### 10. Working with Other Bodies
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -624,24 +591,34 @@ The office's power is limited as follows:
 
 *In plain terms: the office draws on other offices for data, standards, evidence, and buying, and supplies its warnings to those who plan for risk.*
 
+The office works with other bodies under the two subsections below.
+
+<a id="101-who-it-draws-on"></a>
+#### 10.1 Who It Draws On
+
 The office draws on these bodies:
 
-- **Statistics:** [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) publishes health statistics from the office's data.
-- **Safety data:** [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) shares adverse-event and incident data.
-- **Evidence:** [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) rates the evidence behind its guidance and its medicines list.
-- **Standards:** [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office) sets the standards for medicines, vaccines, and medical products.
-- **Buying:** [Subcore 7-R Public Contracting Office](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office) runs its purchases.
-- **Licenses:** [Subcore 7-K Public Creation and Invention Office](subcore_07.110_public_creation_and_invention_office.md#subcore-7-k-public-creation-and-invention-office) makes functional-work exclusions on medicines available at published fees.
-- **Exposures:** [Subcore 7-Q Public Ecology Office](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office) shares data on environmental exposures.
+- **For data and evidence:**
+  - **Safety data:** [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) shares adverse-event and incident data;
+  - **Exposures:** [Subcore 7-Q Public Ecology Office](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office) shares data on environmental exposures; and
+  - **Evidence:** [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) rates the evidence behind its guidance and its medicines list; and
+- **For standards and supply:**
+  - **Standards:** [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office) sets the standards for medicines, vaccines, and medical products;
+  - **Buying:** [Subcore 7-R Public Contracting Office](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office) runs its purchases; and
+  - **Licenses:** [Subcore 7-K Public Creation and Invention Office](subcore_07.110_public_creation_and_invention_office.md#subcore-7-k-public-creation-and-invention-office) makes functional-work exclusions on medicines available at published fees.
+
+<a id="102-who-it-supplies"></a>
+#### 10.2 Who It Supplies
 
 It supplies and shares with these:
 
+- **Statistics:** [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) publishes health statistics from the office's data.
 - **Risk:** [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) takes its warnings into the Public Risk Register.
 - **Learning:** [Subcore 7-V Public Education Office](subcore_07.220_public_education_office.md#subcore-7-v-public-education-office) may carry its health guidance into learning frameworks, and builds the mental-health learning framework with it under §9 (*Mental Health Education*).
 - **Other adopters:** adopters may share one office under [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies), and offices may pool purchasing and share warnings.
 
-<a id="13-records-audit-and-challenge"></a>
-### 13. Records, Audit, and Challenge
+<a id="11-records-audit-and-challenge"></a>
+### 11. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -663,11 +640,15 @@ These apply in full:
 
 For this office:
 
-- **Public trail:** warnings and their outcomes; every purchase, price, and allocation rule; reserve stock levels; the essential medicines list and its changes; shortages and what was done; and every recorded request to change a finding, an allocation, or a price.
+- **Public trail:** the office publishes:
+  - **Warnings and emergencies:** its warnings, its certifications, and what came of each;
+  - **Buying and sharing:** every purchase, price, and allocation rule, and reserve stock levels;
+  - **Medicines:** the essential medicines list and its changes, and shortages and what was done; and
+  - **Pressure:** every recorded request to change a finding, an allocation, or a price.
 - **Challenge:** a sentient, provider, maker, or any sentient affected by the office's acts, including an allocation or a price, may challenge them before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), or before a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the challenge is to the evidence.
 
-<a id="14-statistical-process-control"></a>
-### 14. Statistical Process Control
+<a id="12-statistical-process-control"></a>
+### 12. Statistical Process Control
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
