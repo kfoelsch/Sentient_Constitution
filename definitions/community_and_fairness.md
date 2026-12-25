@@ -530,19 +530,20 @@ This file is the constitutional owner of definitions on **community and fairness
 - **How to measure and assess**
   - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether a protected characteristic or functional equivalent is being used to disadvantage, exclude, or deny rights — including through "neutral" rules or intimate-signal gates.
 
-    **Primary assessment:** Look for:
-    - disparate impact;
-    - pretextual "neutral" rules;
-    - proxy discrimination; and
-    - most of all, intimate images, sexual history, guesses about a sentient's intimate life, or voluntary adult commercial sexual services (real or assumed) being used to judge a sentient or limit its access, whether openly or through a rule that only looks neutral. See [Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention](community_and_fairness.md#defp-s34-protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention).
-
-    Also look for any sentient, group, or institution that is punished, shut out, or denied access **mainly because** of one of the following, without a reason that meets [Necessity](harm_and_proportionality.md#defa-i6-necessity), [Proportionality](harm_and_proportionality.md#defa-i7-proportionality), and [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness):
-    - lawful employment;
-    - employment history;
-    - lawful work status;
-    - lack of employment;
-    - protected association; or
-    - consensual private adult sexual conduct or history.
+    **Primary assessment:** Look for both of these:
+    - **Unfair rules and signals:**
+      - rules or practices that keep hitting one group harder than others, even if no one meant them to;
+      - rules that sound neutral but are an excuse for treating a protected group worse;
+      - stand-ins for a protected trait, such as a related fact or a score that sorts sentients the same way the trait would; and
+      - most of all, intimate images, sexual history, guesses about a sentient's intimate life, or voluntary adult commercial sexual services (real or assumed) being used to judge a sentient or limit its access, whether openly or through a rule that only looks neutral.
+    - **Unjustified treatment:** any sentient, group, or institution that is punished, shut out, or denied access **mainly because** of one of the following, without a reason that meets [Necessity](harm_and_proportionality.md#defa-i6-necessity), [Proportionality](harm_and_proportionality.md#defa-i7-proportionality), and [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness):
+      - work:
+        - lawful employment;
+        - employment history;
+        - lawful work status; or
+        - lack of employment;
+      - protected association; or
+      - consensual private adult sexual conduct or history.
 
     Systematic skew affecting demographically identifiable groups triggers [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness) analysis even where a trait is not expressly named.
 
@@ -561,10 +562,11 @@ This file is the constitutional owner of definitions on **community and fairness
       - venue or association access; or
       - comparable access
       without a strong, valid reason, when the main reason is:
-        - lawful employment;
-        - employment history;
-        - lawful work status;
-        - lack of employment;
+        - work:
+          - lawful employment;
+          - employment history;
+          - lawful work status; or
+          - lack of employment;
         - protected association; or
         - consensual private adult sexual conduct or history.
 

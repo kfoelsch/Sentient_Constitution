@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2435
+# Archived doc_architecture move history: moves 2296–2436
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -348,3 +348,5 @@ The same move refreshed the Chapter Seven §2 grounding labels and the §3.3, §
 - **Also split:** 7-A §11 and 7-H §9, under SECTION-SPLIT-01. Each promoted section gained a Trace block, a plain-terms line, and an entry in its file's scope. Every cite, link, scenario, and registry row follows the new numbers.
 
 Committed.
+
+**Two thousand four hundred and thirty-sixth move (Subcore 7-Y section 5 reordered, custodian, asked in session, 2026-12-25, order only).** [Subcore 7-Y §5 Emergency Thresholds](../subcore_07.250_public_health_office.md#5-emergency-thresholds) now opens with the preventive measures schedule, moved from §5.3 to §5.1. The thresholds are §5.2, certifying a crossing moved from §5.4 to §5.3, and starting early is §5.4. The section's lead now says what a threshold is before the schedule uses the word. No rule changed. Committed.

@@ -4263,10 +4263,6 @@
       "snippet": "ungrouped | Def.P-S3.5 Substantive Fairness | - disparate impact;"
     },
     {
-      "key": "definitions/community_and_fairness.md::78c34b53fd2b",
-      "snippet": "ungrouped | Def.P-S3.3 Protected Characteristics | - lawful employment;"
-    },
-    {
       "key": "definitions/community_and_fairness.md::864d7e78880f",
       "snippet": "ungrouped | Def.P-S3.2 Protected Characteristic Proxying and Disparate Impact | - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness"
     },
@@ -4281,10 +4277,6 @@
     {
       "key": "definitions/community_and_fairness.md::c05c0b6bd620",
       "snippet": "ungrouped | Def.P-S3.1 Procedural Fairness | - meaningful notice;"
-    },
-    {
-      "key": "definitions/community_and_fairness.md::c38422c4b675",
-      "snippet": "ungrouped | Def.P-S3.3 Protected Characteristics | - disparate impact;"
     },
     {
       "key": "definitions/community_and_fairness.md::dd952b513a52",
