@@ -487,9 +487,9 @@ The office treats mental health as part of health on these terms:
 
 <br>
 
-*In plain terms: everyone gets the chance to learn how minds work: the signs of common conditions, how fear and shame shape what we do, what an assault does to a sentient, and how to tell a healthy relationship or place from a harmful one. It is free, it is never forced, and no one is judged by it.*
+*In plain terms: everyone gets the chance to learn how minds work: the signs of common conditions, how fear, shame, and reward shape what we do, what trauma and assault do to a sentient, and how to tell a healthy relationship or place from a harmful one. It is free, it is never forced, and no one is judged by it.*
 
-Knowing one's own mind, and what helps or harms it, is a foundation for every life and every society. The office makes sure that every sentient can learn it, as part of [Article IV-B](core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*), under the four subsections below.
+Knowing one's own mind, and what helps or harms it, is a foundation for every life and every society. The office makes sure that every sentient can learn it, as part of [Article IV-B](core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*), under the five subsections below.
 
 <a id="91-the-mind-and-the-body"></a>
 #### 9.1 The Mind and the Body
@@ -497,21 +497,42 @@ Knowing one's own mind, and what helps or harms it, is a foundation for every li
 Every sentient can learn how minds and bodies react to life, and to harm:
 
 - **Common conditions:** the signs of traumatic stress, anxiety, depression, addiction, and other common disorders, how they differ from ordinary distress, and that help works;
-- **How minds shield themselves:** how denial, avoidance, and numbing protect against pain, and how they can keep a sentient from seeing harm or seeking help;
-- **Conditioning:** how repeated reward, punishment, fear, or pain teaches the mind and the body to react before thinking, and how that shapes daily life. A sentient shamed for its mistakes may come to dread learning or freeze at a hard problem, while one whose effort was met with patience may come to enjoy both. What was learned this way can be relearned; and
-- **After assault and sexual assault:** the common effects on mind and body, such as freezing during the assault, broken memories, shame, numbness, fear, pain, trouble with trust or closeness, and telling no one for a long time. These are ordinary reactions, not proof that nothing happened, and the fault is never with the sentient who was harmed.
+- **How minds shield themselves:** how denial, avoidance, and numbing protect against pain, and how they can keep a sentient from seeing harm or seeking help; and
+- **Conditioning:** how repeated experience teaches the mind and the body to react before thinking, and how that shapes daily life, including how a sentient feels about learning and solving problems:
+  - **By fear, shame, or pain:** a sentient shamed for its mistakes may come to dread learning, or freeze at a hard problem;
+  - **By reward:** encouragement, success, and shared joy, met again and again, teach a sentient to seek out what brought them, so that effort, curiosity, and hard problems come to feel good in themselves. Affection or gifts given and withheld without warning can also bind a sentient to someone who harms it;
+  - **Safety and trust come first:** a reward teaches only when the sentient feels safe, and trusts enough to feel the reward as good. To a sentient who feels threatened, praise can feel like pressure, a trick, or a debt, so safety and trust are built before any reward can work; and
+  - **It can change:** what was learned this way can be relearned, with safety, patience, and help where needed.
 
-<a id="92-relationships-and-environments"></a>
-#### 9.2 Relationships and Environments
+<a id="92-trauma-and-its-effects"></a>
+#### 9.2 Trauma and Its Effects
+
+Trauma changes how a mind and body answer the world, and knowing how makes it easier to recognize and to heal:
+
+- **All-or-nothing thinking:** trauma can push the mind to opposite poles, with nothing between them. A sentient, a place, or oneself seems wholly safe or wholly dangerous, wholly good or wholly bad, and trust is given entirely or not at all;
+- **Responses that no longer fit:** a sound, a smell, a tone of voice, or a small conflict can set off a whole group of linked responses at once, such as panic, rage, going blank, fleeing, or rushing to please. They fit the old danger and not the present one, and one trigger can spread to others like it;
+- **After assault and sexual assault:** these are ordinary reactions, not proof that nothing happened. Having few of them, or none, proves nothing either. The fault is never with the sentient who was harmed:
+  - **In the moment and in memory:** freezing during the assault, broken or missing memories, and telling no one for a long time;
+  - **In feeling and body:** shame, fear, numbness, anger, pain, and trouble sleeping; and
+  - **In closeness and sexuality:** trouble with trust or touch, loss of sexual interest, or hypersexuality, which is a strong rise in sexual thoughts or behavior that can feel out of the sentient's control. It is a response to harm, not a flaw of character and not consent to anything; and
+- **Healing is possible:** a sentient can learn to notice a trigger, tell then from now, and find the middle ground again, and trauma care that is shown to work can help.
+
+<a id="93-relationships-and-environments"></a>
+#### 9.3 Relationships and Environments
 
 Every sentient can learn to tell what helps from what harms, and what to do about it:
 
 - **Relationships:** what marks a healthy one, such as respect, honesty, consent, and room to disagree, and what marks an unhealthy one, such as control, isolation, manipulation, fear, and violence;
+- **Boundaries:** a boundary is a limit a sentient sets on what it will accept or take part in, such as with its body, time, feelings, privacy, or belongings. Every sentient can learn and practice:
+  - **Knowing and setting them:** noticing what feels wrong, tiring, or unsafe, and then saying no, or saying what is and is not all right, plainly and without having to justify it;
+  - **Enforcing them:** acting when a limit is ignored, such as by repeating it, leaving, ending contact, or getting help. A boundary governs what one accepts and does, and is never a tool to control someone else. Where enforcing it could bring danger, safety comes first, and being unable to enforce it is never consent or fault;
+  - **Feeling good about it:** setting and enforcing a limit is self-respect, not selfishness or cruelty. Guilt or fear may come at first, above all where saying no was once punished. With safety, practice, and support, it can come to feel right, and even a source of pride; and
+  - **Respecting those of others:** hearing no without anger, pressure, or punishment, and asking when unsure;
 - **Environments:** how homes, places of learning, workplaces, communities, and online spaces help or harm the mind, such as safety, rest, and fair treatment on one side, and constant threat, humiliation, or exhaustion on the other; and
 - **What to do:** how to care for oneself, support someone else, including after an assault, reach care and help, and leave a harmful relationship or place safely, including through [Subcore 19-C §4 Emergency Protection, Separation Locks, and Safe Exit](subcore_19.030_domestic_violence_and_coercive_control.md#4-emergency-protection-separation-locks-and-safe-exit).
 
-<a id="93-how-it-reaches-everyone"></a>
-#### 9.3 How It Reaches Everyone
+<a id="94-how-it-reaches-everyone"></a>
+#### 9.4 How It Reaches Everyone
 
 The teaching is open, free, and offered all through life:
 
@@ -519,12 +540,17 @@ The teaching is open, free, and offered all through life:
 - **All through life:** the office funds free teaching through schools, colleges, universities, other places of learning, providers, workplaces, and community programs, with more at times of strain, such as becoming a parent, losing someone, or living through a disaster; and
 - **Measured:** it publishes how many sentients were offered the teaching, what they learned, and whether more of them found help early, and it changes what does not work.
 
-<a id="94-how-it-stays-safe"></a>
-#### 9.4 How It Stays Safe
+<a id="95-how-it-stays-safe"></a>
+#### 9.5 How It Stays Safe
 
 The teaching helps and never harms, judges, or silences anyone:
 
-- **Learning, not diagnosis:** no one is diagnosed, labeled, or ranked through it, and no one is pressed to share their own story. What a learner does share stays private, except where someone is in immediate danger;
+- **Learning, not diagnosis:** no one is diagnosed, labeled, or ranked through it, and no one is pressed to share their own story;
+- **Risk-aware sharing:** sharing a hard experience can heal, and it can also be used against the sentient who shared it. This applies to every class, group, and family session the office funds:
+  - **No false promises:** those who lead a session must keep what is shared private, except where someone is in immediate danger. They say so at the start, and say plainly that they cannot guarantee what others in the room will do. No one may call a session a safe place as though the risk were gone;
+  - **Weighing it first:** each sentient learns to ask who will hear, what they could do with it, what happens after the session, and who would help if it goes badly. Sharing a little, sharing later, sharing with someone else, or not sharing are all sound choices;
+  - **Families and others with power over each other:** before inviting open sharing, the leader asks each sentient alone whether honesty could be punished afterward, at home or elsewhere. Where it could, or where the leader cannot tell, they do not invite it in front of the others, offer separate help, and never reveal why; and
+  - **Afterward:** the leader checks privately with those who shared. Where someone was punished for it, the leader stops the joint sharing and helps them reach safety and support;
 - **Never a weapon:** no one may use it to dismiss a disagreement, belief, or complaint as denial or illness; and
 - **Taught with care:** those who teach it are trained to do so without causing new distress, fit it to the age of the learner, give notice before hard subjects such as assault, and know where to send a learner who needs help.
 

@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2399
+# Archived doc_architecture move history: moves 2296–2400
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -255,3 +255,5 @@ No rule changed.
 - **Kept:** all coinages and the Section 2 heading. *Homo systematicus* now says that the condition reaches beyond humans.
 
 No rule changed.
+
+**Two thousand four hundredth move (Extend Chapter Six translation coverage, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Chapter opening](../project/translation_drafts/2026-12-25/ch06_independence/sections/chapter/ar.md), [§1](../project/translation_drafts/2026-12-25/ch06_independence/sections/1/ar.md), [§3](../project/translation_drafts/2026-12-25/ch06_independence/sections/3/ar.md), [§4](../project/translation_drafts/2026-12-25/ch06_independence/sections/4/ar.md), [§5](../project/translation_drafts/2026-12-25/ch06_independence/sections/5/ar.md), [§7.3](../project/translation_drafts/2026-12-25/ch06_independence/sections/7.3/ar.md), [§7.4](../project/translation_drafts/2026-12-25/ch06_independence/sections/7.4/ar.md), [§8](../project/translation_drafts/2026-12-25/ch06_independence/sections/8/ar.md), [§9](../project/translation_drafts/2026-12-25/ch06_independence/sections/9/ar.md). The Chapter Six tracker records source and draft hashes and locale coverage. Published translations remain unchanged. No rule changed. Committed.

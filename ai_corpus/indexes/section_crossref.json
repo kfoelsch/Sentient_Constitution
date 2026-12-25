@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_crossref.schema.json",
-  "generated_at": "2026-12-25T16:09:30+00:00",
+  "generated_at": "2026-12-25T16:13:54+00:00",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
   "description": "Source-derived section-to-section Markdown reference graph.",
@@ -2605,8 +2605,8 @@
     [193,"#8-preventive-care-and-mental-health","8. Preventive Care and Mental Health"],
     [193,"#84-mental-health","8.4 Mental Health"],
     [193,"#9-mental-health-education","9. Mental Health Education"],
-    [193,"#92-relationships-and-environments","9.2 Relationships and Environments"],
-    [193,"#93-how-it-reaches-everyone","9.3 How It Reaches Everyone"],
+    [193,"#93-relationships-and-environments","9.3 Relationships and Environments"],
+    [193,"#94-how-it-reaches-everyone","9.4 How It Reaches Everyone"],
     [193,"#subcore-7-y-public-health-office","SUBCORE 7-Y: PUBLIC HEALTH OFFICE"],
     [194,"#1-purpose-role-and-scope","1. Purpose, Role, and Scope"],
     [194,"#10-ordinary-application-examples","10. Ordinary Application Examples"],
