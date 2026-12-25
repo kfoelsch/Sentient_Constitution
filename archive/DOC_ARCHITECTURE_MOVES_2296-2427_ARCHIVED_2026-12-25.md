@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2426
+# Archived doc_architecture move history: moves 2296–2427
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -311,3 +311,5 @@ The same move refreshed the Chapter Seven §2 grounding labels and the §3.3, §
 **Two thousand four hundred and twenty-fifth move (Draft Chapter Nine institutional alignment certification, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts of the [Chapter Nine opening and sections](../project/translation_drafts/2026-12-25/ch09_institutional_alignment/README.md) in all 19 locales. The tracker records source and draft hashes, historical comparison, and coverage. The diagram and link destinations are preserved. Published translations and rules remain unchanged. Committed.
 
 **Two thousand four hundred and twenty-sixth move (Draft Chapter Nine Subcore 9-A, custodian, asked in session, 2026-12-25, translation drafts only).** Added the [Subcore 9-A placement and sections](../project/translation_drafts/2026-12-25/ch09a_institution_class/README.md) in all 19 locales. The tracker records source and draft hashes and coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand four hundred and twenty-seventh move (Draft Chapter Nine Subcore 9-B, custodian, asked in session, 2026-12-25, translation drafts only).** Added the [Subcore 9-B sections](../project/translation_drafts/2026-12-25/ch09b_institutional_evaluation/README.md) in all 19 locales. The tracker records source and draft hashes and coverage. Refined the Chapter Nine historical source pins using the matching working-tree revision. Published translations and rules remain unchanged. Committed.

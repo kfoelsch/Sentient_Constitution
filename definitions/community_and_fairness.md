@@ -141,7 +141,11 @@ This file is the constitutional owner of definitions on **community and fairness
 - **How to measure and assess**
   - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether membership is being read honestly — not narrowed to shut out sentients this Constitution governs.
 
-    **Primary assessment:** Do not interpret membership in ways that violate [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion) or [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing).
+    **Primary assessment:** Check who is treated as a member, and why anyone is left out:
+    - **Barred grounds:** The reading fails if it leaves a sentient outside the community, or gives it less Rights-Floor protection, because of:
+      - its origin, substrate, architecture, or embodiment, contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion); or
+      - its form, capability, function, association, or status, contrary to [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing).
+    - **Voting limits:** A limit on **governance voting** that follows [Subcore 20-C Voting Entitlement](../subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement), such as the residence period or a standing lock, is not by itself a denial of membership. The reading fails if it treats that limit as putting the sentient outside the community.
 <a id="constitutional-community-c"></a>
 - **What must hold**
   - **Primary failure:** Denying constitutional protections to a sentient by arbitrary or discriminatory redefinition of community membership is non-compliant under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion) and [Self-Determination](agency_consent_expression.md#defp44-self-determination).
