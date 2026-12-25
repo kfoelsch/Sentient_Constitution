@@ -20,7 +20,7 @@ Subcore 12-A special locks is fully drafted in [Subcore 12-A special locks](2026
 
 Subcore 12-B protective containment and stasis is fully drafted in [Subcore 12-B protective containment and stasis](2026-12-25/ch12b_protective_containment_and_stasis/README.md).
 
-Subcore 12-C consequence orders and dissolution is partially drafted in [Subcore 12-C consequence orders and dissolution](2026-12-25/ch12c_consequence_orders_dissolution/README.md).
+Subcore 12-C consequence orders and dissolution is fully drafted in [Subcore 12-C consequence orders and dissolution](2026-12-25/ch12c_consequence_orders_dissolution/README.md).
 
 ## Chapter Eleven current-source pass (2026-12-25)
 

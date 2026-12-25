@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2472
+# Archived doc_architecture move history: moves 2296–2473
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -470,3 +470,5 @@ Committed.
 - **Sign-off:** Subcores 7-N to 7-R were already signed off and changed here, so they need a renewed sign-off.
 
 No limit was dropped. Committed.
+
+**Two thousand four hundred and seventy-third move (Move manifesto to guides/MANIFESTO.md, relink, and record custodian re-sign-off, custodian, asked in session, 2026-12-25, relocation and sign-off).** Moved `project/MANIFESTO_DRAFT.md` to [guides/MANIFESTO.md](../guides/MANIFESTO.md), updated its status note from working draft to reader-facing manifesto, relinked it in [README.md](../README.md) (under *Quick Find* and *Get Involved*) and [guides/README.md](../guides/README.md), recorded custodian re-sign-off on [guides/MANIFESTO.md](../guides/MANIFESTO.md) in `tools/architecture/custodian_signoff.json`, and regenerated [doc_architecture/generated/support_documents_inventory.md](../doc_architecture/generated/support_documents_inventory.md) under `SIGN-OFF-MERGE-01`. No rule changed.
