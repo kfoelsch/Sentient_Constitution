@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-25T22:35:18+00:00",
+  "generated_at": "2026-12-25T22:37:26+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1261,27 +1261,27 @@
       ]
     },
     "subcore_04.060_integrity_triggers_enforcement.md": {
-      "total_lines": 490,
+      "total_lines": 492,
       "sections": [
-        {"header":"SUBCORE 4-F: INTEGRITY TRIGGERS AND ENFORCEMENT","level":1,"line_start":2,"line_end":490,"anchor":"#subcore-4-f-integrity-triggers-and-enforcement"},
+        {"header":"SUBCORE 4-F: INTEGRITY TRIGGERS AND ENFORCEMENT","level":1,"line_start":2,"line_end":492,"anchor":"#subcore-4-f-integrity-triggers-and-enforcement"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":48,"anchor":null},
         {"header":"2. Why Integrity Rules Are the Same Everywhere","level":3,"line_start":49,"line_end":88,"anchor":null},
-        {"header":"3. Integrity Trigger Categories","level":3,"line_start":89,"line_end":244,"anchor":"#3-integrity-trigger-categories"},
+        {"header":"3. Integrity Trigger Categories","level":3,"line_start":89,"line_end":246,"anchor":"#3-integrity-trigger-categories"},
         {"header":"3.1 Inside a Body","level":4,"line_start":123,"line_end":165,"anchor":"#31-inside-a-body"},
         {"header":"3.1.1 Office","level":5,"line_start":131,"line_end":141,"anchor":"#311-office"},
         {"header":"3.1.2 Capture of Process","level":5,"line_start":142,"line_end":154,"anchor":"#312-capture-of-process"},
         {"header":"3.1.3 Records and Reporting","level":5,"line_start":155,"line_end":165,"anchor":"#313-records-and-reporting"},
-        {"header":"3.2 Influence on a Body","level":4,"line_start":166,"line_end":209,"anchor":"#32-influence-on-a-body"},
-        {"header":"3.2.1 Money","level":5,"line_start":174,"line_end":185,"anchor":"#321-money"},
-        {"header":"3.2.2 Barred Approaches","level":5,"line_start":186,"line_end":196,"anchor":"#322-barred-approaches"},
-        {"header":"3.2.3 Hidden Influence","level":5,"line_start":197,"line_end":209,"anchor":"#323-hidden-influence"},
-        {"header":"3.3 Integrity Control Map","level":4,"line_start":210,"line_end":229,"anchor":"#33-integrity-control-map"},
-        {"header":"3.4 Integrity Training","level":4,"line_start":230,"line_end":244,"anchor":"#34-integrity-training"},
-        {"header":"4. What a Trigger Sets Off","level":3,"line_start":245,"line_end":314,"anchor":"#4-what-a-trigger-sets-off"},
-        {"header":"5. When a Trigger Becomes Misconduct","level":3,"line_start":315,"line_end":356,"anchor":"#5-when-a-trigger-becomes-misconduct"},
-        {"header":"6. Gifts, Apparent Conflicts, and Funding Integrity","level":3,"line_start":357,"line_end":413,"anchor":"#6-gifts-apparent-conflicts-and-funding-integrity"},
-        {"header":"7. Recusal Failures and Review Routing","level":3,"line_start":414,"line_end":448,"anchor":"#7-recusal-failures-and-review-routing"},
-        {"header":"8. Disclosure Audits","level":3,"line_start":449,"line_end":490,"anchor":"#8-disclosure-audits"}
+        {"header":"3.2 Influence on a Body","level":4,"line_start":166,"line_end":211,"anchor":"#32-influence-on-a-body"},
+        {"header":"3.2.1 Money","level":5,"line_start":174,"line_end":187,"anchor":"#321-money"},
+        {"header":"3.2.2 Barred Approaches","level":5,"line_start":188,"line_end":198,"anchor":"#322-barred-approaches"},
+        {"header":"3.2.3 Hidden Influence","level":5,"line_start":199,"line_end":211,"anchor":"#323-hidden-influence"},
+        {"header":"3.3 Integrity Control Map","level":4,"line_start":212,"line_end":231,"anchor":"#33-integrity-control-map"},
+        {"header":"3.4 Integrity Training","level":4,"line_start":232,"line_end":246,"anchor":"#34-integrity-training"},
+        {"header":"4. What a Trigger Sets Off","level":3,"line_start":247,"line_end":316,"anchor":"#4-what-a-trigger-sets-off"},
+        {"header":"5. When a Trigger Becomes Misconduct","level":3,"line_start":317,"line_end":358,"anchor":"#5-when-a-trigger-becomes-misconduct"},
+        {"header":"6. Gifts, Apparent Conflicts, and Funding Integrity","level":3,"line_start":359,"line_end":415,"anchor":"#6-gifts-apparent-conflicts-and-funding-integrity"},
+        {"header":"7. Recusal Failures and Review Routing","level":3,"line_start":416,"line_end":450,"anchor":"#7-recusal-failures-and-review-routing"},
+        {"header":"8. Disclosure Audits","level":3,"line_start":451,"line_end":492,"anchor":"#8-disclosure-audits"}
       ]
     },
     "subcore_04.070_adoption_transition_architecture.md": {
