@@ -1,7 +1,89 @@
-# For you — harmed, and you cannot find the door
+# I need to challenge a decision. Where do I start?
+
+**If you got a letter or message, look for “appeal,” “review,” or “complaint.”** Check where to send your request and when it's due. Follow any filing instructions.
+
+**No notice or no clear instructions?** Contact the organization that made the decision. You can use the words below.
+
+**If waiting could hurt you, say that first.** Tell them what you stand to lose and when. Ask who can help right away while someone reviews the decision.
+
+> **This page cannot take your complaint.** The Sentient Constitution is a draft. It is not in effect anywhere yet. Use the process available to you today. Ask how to confirm that your appeal has been filed.
+
+## What can I say?
+
+You can read this aloud, copy it into a message, or use your own words. Fill in the parts that apply to you.
+
+> I want someone to review the decision to ___.
+>
+> This affects me because ___. I need help by ___.
+>
+> I tried ___, but ___.
+>
+> What do I need to do to request a review? Where do I send it, and when is it due?
+
+### Example of an urgent request for home care
+
+> My care hours change on Monday. I'll have no one to help me get dressed that morning. The link in my letter doesn't work. Who can review the cut? Can someone arrange help for Monday while I wait?
+
+## What if I'm stuck?
+
+### The form doesn't work or I can't use it
+
+Try the phone number on the notice or another contact on the organization's official website. Describe where you got stuck. Ask for a way to request a review that works for you.
+
+> The form won't let me submit my request. Can I give you the information by phone or get help filling it out?
+
+### They keep sending me to another office
+
+> Can you connect me with someone who handles reviews? If you can't, which office should I call? What's the number?
+
+If you need an interpreter, a different format, or someone to explain the steps, ask for that too.
+
+### I sent my request and nobody has answered
+
+If you can, keep a copy of what you sent and a note of when you sent it. If you have a reference number, include it when you follow up.
+
+> Did you receive my request? When should I expect an answer? Who can I contact if I can't wait that long?
+
+If the deadline is close or you still can't reach anyone, a local advocate, community advice service, or legal aid office may be able to help you find another way to ask for review.
+
+### They agreed there was a mistake, but nothing changed
+
+Name the thing that still needs fixing, such as missing pay, a wrong record, or a service that hasn't restarted.
+
+> You agreed to restore my care hours. Who will arrange the visits? When will someone come?
+
+## What would change under the Sentient Constitution?
+
+If the organization adopted the draft and the decision seriously affected your life, these protections would apply.
+
+- **A way to be heard.** You should be able to describe what happened in your own words. Where it can do so responsibly, the organization should find the right office for you. You shouldn't have to learn its rulebook first.
+- **A fair review.** You must have a way to question the decision that you can actually use. The organization must not punish you for raising a concern in good faith.
+- **An answer in time.** The organization must acknowledge your request and follow time limits. If serious harm is continuing, it must provide temporary help that fits the harm while the review goes on.
+- **A fix that works.** If the organization caused harm, it must be able to correct the problem and repair the harm. For someone missing care, the practical question is whether help actually arrives.
+
+A review does not guarantee the decision will change. You can use this guide without choosing a label for yourself.
+
+## Where can I read more?
+
+- [How to question a decision and get a mistake fixed](G01_challenge_review_redress.md)
+- [How independent review works](G02_independent_review.md)
+- [What happens when waiting makes things worse](G05_crisis_vs_forever.md)
+- [Other situations and guides](README.md) and [common questions](../../FAQ.md)
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): what this page is</span></strong></summary>
+<summary>Read the proposed rules behind this guide</summary>
+
+- [Understanding a decision](../../../core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship) and [finding the right office](../../../core_04.030_rights_part_d.md#article-xx-a-proportional-comprehensibility-right)
+- [Asking for review without being punished](../../../core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline)
+- [Getting timely help and having harm repaired](../../../core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy)
+- [Which organizations would be covered](../../../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority)
+
+For people running a service, see the guidance on [explaining decisions](../../STEWARD_ENTRY_DOORS.md#comprehensibility), [handling challenges](../../STEWARD_ENTRY_DOORS.md#plain-challenge-synthetic), [delays](../../STEWARD_ENTRY_DOORS.md#delay), and [repairing harm](../../STEWARD_ENTRY_DOORS.md#remedy).
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">About this guide and its limits</span></strong></summary>
 
 > **Pack edition:** `easy-entry-2026-09-12`
 > **Corpus edition pin:** `SC-Corpus-2026.11.25`
@@ -11,66 +93,6 @@
 >
 > If you were invited to use the [lived-situation packets](../../../evaluation/lived_situations), do **not** treat this page as an answer key.
 
+[About the Sentient Constitution](../../../README.md) · [Background figures](SCALE_NOTES.md) · [Practice case for people running a service](../../../evaluation/lived_situations/packets/S11_cannot_find_the_door.md)
+
 </details>
-
-<br>
-
-*In plain terms: if a system that matters to your life harmed you, you should be able to find a real way to challenge it without reading the whole rulebook first. A specialist portal, a hop count, or “come back with a lawyer” is not that door. This page points at the rules. It is not already that path.*
-
-This page is for you if something went wrong and you cannot tell where to object, or the only next step is a maze. You do not have to take a label to use it. When the path itself is unusable, those rules are located in the section on [Article XX](../../../core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship), [Article XVII-A](../../../core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline), and [Article XVII-B](../../../core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy).
-
-## Lost in the maze is ordinary — not a type they get to invent
-
-These figures describe a recognizable situation. They do not change the Rights Floor that applies to you.
-
-| | |
-|---|---|
-| **Alive in it now** | **none** as a census type. Being shut out of a usable challenge path is not a job, a diagnosis, or a household form. |
-| **Counted in world output** | **reach, not a production line:** schools, clinics, pay, housing, and the path of about **68 in 100** living humans online already run through systems someone else designed. |
-| **Meet it in a full life** | nearly everyone who is cut off, delayed, or sent to a specialist portal they cannot actually use. |
-
-These figures are approximate — nearest 1-in-n or whole percent. Sources: [`SCALE_NOTES.md`](SCALE_NOTES.md).
-
-## Your situation
-
-A cutoff, lockout, or delay hit you. The office says the fix exists. The link 404s, the form never finishes, or the next step is “read this Constitution first.” You are not asking to be sorted into a type. You are asking for a door that works.
-
-If a body that actually runs the systems in your life agreed to follow this Constitution:
-
-**You should not need the whole rulebook to object.**
-- **Today:** The only path is a specialist portal, a hop count, or “come back when you have a lawyer.”
-- **With this Constitution:** Challenge, review, and being made whole have to work in practice, in language you can actually use. Hiding the home is still a refusal.
-
-See: [Article XX](../../../core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship); [Article XX-A](../../../core_04.030_rights_part_d.md#article-xx-a-proportional-comprehensibility-right); [Article XVII-A](../../../core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) and [Article XVII-B](../../../core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy); [plain challenge](../../STEWARD_ENTRY_DOORS.md#plain-challenge-synthetic).
-
-**Delay is not a neutral wait.**
-- **Today:** The inbox is open. The clock is not. Harm keeps compounding while the file sits.
-- **With this Constitution:** Published clocks have to be real. A file that never finishes is still a refusal.
-
-See: [G05 — Crisis vs forever](G05_crisis_vs_forever.md); [Delay](../../STEWARD_ENTRY_DOORS.md#delay).
-
-**A form on paper is not being made whole.**
-- **Today:** There is a policy page. Nobody can restore the water, the pay, or the record.
-- **With this Constitution:** The path has to have real capacity to deliver, not only a form.
-
-See: [G01 — Challenge, review, and being made whole](G01_challenge_review_redress.md); [Remedy](../../STEWARD_ENTRY_DOORS.md#remedy).
-
-## What you might reasonably object to
-
-- **“Just read the Constitution first.”** Finding the home is part of the duty, not extra homework they get to assign you. See [Comprehensibility](../../STEWARD_ENTRY_DOORS.md#comprehensibility).
-
-- **“Don’t put me in a type.”** You do not have to take that label to use this page. This brief is for someone harmed who cannot find the door. It does not change the Rights Floor that applies to you.
-
-## What this will not pretend to give you
-
-- Enforcement against a hospital, platform, lab, or host that has not agreed to follow this Constitution ([Chapter Twenty-Four §5](../../../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority)).
-- A substitute for ordinary local, national, or international law ([Chapter Twenty-Three §7](../../../core_23.000_expansion_supremacy.md#7-relation-to-applicable-external-law)).
-- An instant win, or a promise that every challenge is correct.
-
-## If you want to look further
-
-- Sibling briefs: [`README.md`](README.md)
-- Process guides: [`README.md#process-guides`](README.md#process-guides)
-- Public door: [`../../../README.md`](../../../README.md)
-- Everyday questions: [`../../FAQ.md`](../../FAQ.md)
-- Operators only (not an answer key): lived packet [`../../../evaluation/lived_situations/packets/S11_cannot_find_the_door.md`](../../../evaluation/lived_situations/packets/S11_cannot_find_the_door.md)

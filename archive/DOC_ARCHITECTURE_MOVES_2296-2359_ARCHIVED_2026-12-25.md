@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2358
+# Archived doc_architecture move history: moves 2296–2359
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -111,3 +111,5 @@ No other duty changed.
 - **Continuous monitoring:** passive auditing now runs without a break at Class A, B, and C. Before, only Class A monitored as results arrived. The text also sets limits: external monitors see the system directly but cannot control it, monitoring watches the system and not sentients, and gaps are reported.
 - **Security:** a new category with two duties, protection, and attack testing and response, stated for each system class. CJS-3.130 §21 already holds the general rules.
 - **Matching text:** [Subcore 2-A §5](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), CS-4.345 §7, and [Subcore 8-B §4.5](../subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class) state or test the new duties. The monitoring duties of Institutions did not change.
+
+**Two thousand three hundred and fifty-ninth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article IX-C: Truthful Publication and High-Impact Publication Limits](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_010_rights_part_b/article-ix-c-truthful-publication-and-high-impact-publication-limits/ar.md), [Article X-D: Inclusion and Exclusion Challenge Rights](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_010_rights_part_b/article-x-d-inclusion-and-exclusion-challenge-rights/ar.md), [Article XXIX-B: Restriction Floors](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_050_rights_part_f/article-xxix-b-restriction-floors/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.

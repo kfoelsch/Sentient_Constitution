@@ -1749,8 +1749,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
 
-**Two thousand three hundred and fifty-ninth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article IX-C: Truthful Publication and High-Impact Publication Limits](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_010_rights_part_b/article-ix-c-truthful-publication-and-high-impact-publication-limits/ar.md), [Article X-D: Inclusion and Exclusion Challenge Rights](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_010_rights_part_b/article-x-d-inclusion-and-exclusion-challenge-rights/ar.md), [Article XXIX-B: Restriction Floors](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_050_rights_part_f/article-xxix-b-restriction-floors/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
-
 **Two thousand three hundred and sixtieth move (Send audit information to the Public Audit Office automatically, and bar its staff from trading in what it audits, custodian, asked in session, 2026-12-24).** The custodian asked for audited information to flow to the office automatically, and for trading rules if none existed:
 
 - **Feed:** [Subcore 7-G §4.2](subcore_07.070_public_audit_office.md#42-automatic-audit-information) now requires an automatic, unfiltered feed of monitoring results and audit findings from every System and Institution of Class A, B, or C. Chapter Seven §6.2.1 already had the general feed rule. The office still only verifies and refers.
@@ -1910,5 +1908,7 @@ No rule changed.
 **Two thousand four hundred and seventh move (Clarify the water pollution example, custodian, asked in session, 2026-12-25, wording only).** Section 3 of the [revised manifesto](project/MANIFESTO_REVISED.md) now says that the factory pollutes the drinking water and residents pay for cleanup. No rule changed.
 
 **Two thousand four hundred and eighth move (Household purchasing power, custodian, asked in session, 2026-12-25, wording only).** Section 3 of the [revised manifesto](project/MANIFESTO_REVISED.md) asks whether households can afford food, transportation, utilities, care, and other necessities. It distinguishes changes in living costs from the deductions in the recession test. No rule changed.
+
+**Two thousand four hundred and ninth move (Make the challenge guide usable, custodian, asked in session, 2026-12-25, reader guidance only).** Rebuilt [E15](implementation/adoption/easy_entry/E15_cannot_find_the_door.md) around a first contact, urgent needs, and four common obstacles. Replaced the blank-header table with a link to the figures, added sample wording, and separated current options from proposed protections. No rule changed.
 
 **Next file:** [README.md](README.md)
