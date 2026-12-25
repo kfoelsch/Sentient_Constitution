@@ -9774,32 +9774,108 @@
       "source_anchor": "#article-xiv-stakeholder-system-participation-representation-and-due-process",
       "source_file_sha256": "512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7",
       "source_section_sha256": "d2b1ade9f6042e16fe46f76c165f4e682f6c37174bf75702b603c39d8f08ae3f",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-stakeholder-system-participation-representation-and-due-process/ar.md",
+          "draft_sha256": "20cd270cbba0986ef8f6ec9793722a465c638562074e52bd7e49636546165be0"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-stakeholder-system-participation-representation-and-due-process/bn.md",
+          "draft_sha256": "b042e55adda4981564d2fa3a047e30f08f4053b476134c7840fafae23d03029e"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-stakeholder-system-participation-representation-and-due-process/es.md",
+          "draft_sha256": "54b42c4eba561edc69b638c93b43437d41515025070dc908189990c6b6c79d50"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-stakeholder-system-participation-representation-and-due-process/fa.md",
+          "draft_sha256": "3ddb6d2fba55c09d653bde94874629e548ae0580424758b3a2812133176b50fd"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-stakeholder-system-participation-representation-and-due-process/fr.md",
+          "draft_sha256": "8874312d930c99c1bfa2fc7f4144cc01903dc63c693c5c6043195f4025badb39"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-stakeholder-system-participation-representation-and-due-process/hi.md",
+          "draft_sha256": "ed346f30b684e18f2cd538329c7bf63bba4ab52d6565fbf58a7d369d94259140"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-stakeholder-system-participation-representation-and-due-process/id.md",
+          "draft_sha256": "1f87e0474e9b8e5a4f6a355bae9ad93c0b0d28649d3946611364d38ef90931ef"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-stakeholder-system-participation-representation-and-due-process/ja.md",
+          "draft_sha256": "d44a2bdd943ba7fdab870c95d8efb6c1681cf24fb379fc1a27cb0f636c859c3f"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-stakeholder-system-participation-representation-and-due-process/ko.md",
+          "draft_sha256": "9809330d4ed68b56bf9388a21283eb46a56c80d200e5b365254fa3a64959fe86"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-stakeholder-system-participation-representation-and-due-process/mr.md",
+          "draft_sha256": "543eb0d1ebef3734538ed64ab5e9c88d2954129ec926d472993ba377803d65ac"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-stakeholder-system-participation-representation-and-due-process/pt.md",
+          "draft_sha256": "404c1b8ae18a6fb7d672c15e47155074fdad4a01e4f3e06364b63f8f22492f08"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-stakeholder-system-participation-representation-and-due-process/ru.md",
+          "draft_sha256": "2a93c359fa8b2761ffff7e66d01846b2bec4f1016c6bef690a2a4ee3685cc267"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-stakeholder-system-participation-representation-and-due-process/ta.md",
+          "draft_sha256": "578c6058188ca74066aefbdd338857d97d6ca83b154c66e86cc73607afaf8f0b"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-stakeholder-system-participation-representation-and-due-process/te.md",
+          "draft_sha256": "793ea80245423e802121f8bfda527979e95125cfed09bf09b70ea890adaf4ee0"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-stakeholder-system-participation-representation-and-due-process/th.md",
+          "draft_sha256": "2b74398252206255a34b27a2b7d562cb2c14779ebea57381f1413675acbe8327"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-stakeholder-system-participation-representation-and-due-process/tr.md",
+          "draft_sha256": "4891fc6cf64cd82f2a1045d0fef7eb91eda395da6294ea5835eecff9a26222e2"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-stakeholder-system-participation-representation-and-due-process/ur.md",
+          "draft_sha256": "8ed9cd2f8dda0cf148d4e1f31c930d80f28e15fc8640cd4a8ac40ff45730349d"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-stakeholder-system-participation-representation-and-due-process/vi.md",
+          "draft_sha256": "e43bb68db3c29b566f2b844d41d58581d7e0eb15c380237fcd9216b59c5b05e0"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-stakeholder-system-participation-representation-and-due-process/zh.md",
+          "draft_sha256": "97e6d6697e9ab1c507cc767e62a407fd383e6293aebb38f163448fa9b9a0c511"
+        }
+      }
     },
     "article-xiv-b-weighted-participation-and-anti-token-constraints": {
       "source_file": "core_04.020_rights_part_c.md",
