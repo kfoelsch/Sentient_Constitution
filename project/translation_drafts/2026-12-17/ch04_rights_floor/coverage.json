@@ -8780,32 +8780,108 @@
       "source_anchor": "#article-xi-conscience-expression-silence-and-press",
       "source_file_sha256": "512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7",
       "source_section_sha256": "bfa5f31848c234edde2552313525620931df16217b1847e55a9a80566e9b9649",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-conscience-expression-silence-and-press/ar.md",
+          "draft_sha256": "40ca50e21765c05c0637678aacb9986700fe4f5537a1d5889a0511e5be02e209"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-conscience-expression-silence-and-press/bn.md",
+          "draft_sha256": "23decb8299bd59601de5f7db9131a9aa03917ac7aa1b3f7b2e72ef963821f88c"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-conscience-expression-silence-and-press/es.md",
+          "draft_sha256": "a20e849f3236be44b8f35bca0d9b39b9deae5be0c78f3cdc8abb3d7fb7193cb3"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-conscience-expression-silence-and-press/fa.md",
+          "draft_sha256": "5b5486b4b5fad54ed36a38e78e6ff761b07cec3aeaaf06485196b05ef273a8ca"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-conscience-expression-silence-and-press/fr.md",
+          "draft_sha256": "9f64dafb9711bfbb2a9b670c9192ee6bd2b7682b35c659c3a2a82e5e4ee9490e"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-conscience-expression-silence-and-press/hi.md",
+          "draft_sha256": "faf8d000bf408600268fedc1cce211ed8b7fc7085dcb46da9a1da70a4981d424"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-conscience-expression-silence-and-press/id.md",
+          "draft_sha256": "78a3b59e0ec701a9ba3093ef16e17e8acd15f1f8c7d5677a07267be085ccc52f"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-conscience-expression-silence-and-press/ja.md",
+          "draft_sha256": "273dcff7dd07c6fb15773b1654c0670198c74ecb0249c5c847f938f36bd43f14"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-conscience-expression-silence-and-press/ko.md",
+          "draft_sha256": "b311f636f6191413e20909b116d93dcbb0709443fd46a85bf0d36b3e376fed6a"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-conscience-expression-silence-and-press/mr.md",
+          "draft_sha256": "be593c53169416fe7c68549a560d9dc85637f69efebb199b77b2fdb20a5333fe"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-conscience-expression-silence-and-press/pt.md",
+          "draft_sha256": "eefd5c0ee1e65e1388b026546bcc530a0d61d4a648a18ba104601cac2a9edadb"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-conscience-expression-silence-and-press/ru.md",
+          "draft_sha256": "0a05a458fd7ce280a2e3582723590754daed9907d303771c957c15be0abe0cb5"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-conscience-expression-silence-and-press/ta.md",
+          "draft_sha256": "8b2064c80804ef5d1edc1443b2a5f0f83229be64f66488f14c790dd5ff50fab4"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-conscience-expression-silence-and-press/te.md",
+          "draft_sha256": "c482dab4024a0be17fe943ca420a1cb49608270d74df9cf7d7ce021b6b93d2a5"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-conscience-expression-silence-and-press/th.md",
+          "draft_sha256": "f419d8b57dc12fb8479ed35fa967b5fa7e0ceb58d3d4bfc069931a72b1ecafac"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-conscience-expression-silence-and-press/tr.md",
+          "draft_sha256": "7a7e629ca96747db3435a296b061dd25509828bacd427e48de2618d5a6667a84"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-conscience-expression-silence-and-press/ur.md",
+          "draft_sha256": "af2759406bb7d32c20832537674dc8986e081630b068e920669cb1a9ac2212ad"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-conscience-expression-silence-and-press/vi.md",
+          "draft_sha256": "7df10fedc6d8028c39bd4a151e903c35f38fe4927fc64d500864d36cf18ba251"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xi-conscience-expression-silence-and-press/zh.md",
+          "draft_sha256": "de8cc4686af4f5dcb0bcbff125966e82f22c7cae152f56f26d1b653ca45fcee7"
+        }
+      }
     },
     "article-xi-b-ordinary-expression": {
       "source_file": "core_04.020_rights_part_c.md",

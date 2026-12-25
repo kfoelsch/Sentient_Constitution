@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2217–2292
+# Archived doc_architecture move history: moves 2217–2293
 
 Archived on 2026-12-24 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -173,3 +173,5 @@ Some systems in Class A under the old rule can now be Class B. The highest scrut
 Whether a maker or seller also counts what its products release in use is left open for the custodian.
 
 **Two thousand two hundred and ninety-second move (Make environmental stress a primary responsibility of the Public Risk Office, custodian, asked in session, 2026-12-24, meaning change).** The custodian said monitoring environmental stress should be a primary responsibility of the Public Risk Office. [Subcore 7-E §4.5 Environmental Stress](../subcore_07.050_public_risk_office.md#45-environmental-stress) is new: the office monitors every pressure and the total at all times, publishes a yearly Environmental Stress Report, says whether each polity's limits are being met and are tight enough, and warns early. The Public Ecology Office keeps measuring ecosystems on the ground and sends those measurements to it. Assemblies still set the limits and forums still decide violations. **Article I-D** (*Existential Risk and Ecological Recovery Capacity*), Chapter Seven §7, and Subcore 7-Q were matched to it.
+
+**Two thousand two hundred and ninety-third move (Count what products release in use, custodian, approved in session, 2026-12-24, meaning change).** Move 2291 left open whether a maker or seller also counts what its products release in use. The custodian said to include it. In [Subcore 2-A §3.3 Environmental Stress](../subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress), whoever extracts, makes, or imports a product now counts its ordinary use and disposal. A seller that only passes a product on does not. The user counts the same release in its own share, and the total counts it once.

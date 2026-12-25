@@ -94,6 +94,7 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article III-E: Rest and Recuperation](core_04.000_rights_part_a.md#article-iii-e-rest-and-recuperation) | 19/19 | drafted_unreviewed |
 | [Article III: Survival and Essential Access](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) | 19/19 | drafted_unreviewed |
 | [Article XIV: Stakeholder System Participation, Representation, and Due Process](core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) | 19/19 | drafted_unreviewed |
+| [Article XI: Conscience, Expression, Silence, and Press](core_04.020_rights_part_c.md#article-xi-conscience-expression-silence-and-press) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
@@ -128,7 +129,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article X-B: Governance Participation and Voting Entitlement](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) | 0/19 | needs_comparison |
 | [Article X-C: Stakeholder Role and Participation Rights](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) | 0/19 | needs_comparison |
 | [Article X-D: Inclusion and Exclusion Challenge Rights](core_04.010_rights_part_b.md#article-x-d-inclusion-and-exclusion-challenge-rights) | 0/19 | needs_comparison |
-| [Article XI: Conscience, Expression, Silence, and Press](core_04.020_rights_part_c.md#article-xi-conscience-expression-silence-and-press) | 0/19 | needs_comparison |
 | [Article XI-B: Ordinary Expression](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) | 0/19 | needs_comparison |
 | [Article XI-C: Hard Content](core_04.020_rights_part_c.md#article-xi-c-hard-content) | 0/19 | needs_comparison |
 | [Article XI-D: Right of Silence](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) | 0/19 | needs_comparison |
