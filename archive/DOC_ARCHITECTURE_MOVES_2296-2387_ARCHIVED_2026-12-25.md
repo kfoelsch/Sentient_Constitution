@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2386
+# Archived doc_architecture move history: moves 2296–2387
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -211,3 +211,5 @@ No rule changed.
 **Two thousand three hundred and eighty-fifth move (Extend Chapter Five translation coverage, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [§7](../project/translation_drafts/2026-12-25/ch05_charters/sections/7/ar.md), [§8](../project/translation_drafts/2026-12-25/ch05_charters/sections/8/ar.md), [§9](../project/translation_drafts/2026-12-25/ch05_charters/sections/9/ar.md). The Chapter Five tracker records source and draft hashes and locale coverage. Published translations remain unchanged. No rule changed. Committed.
 
 **Two thousand three hundred and eighty-sixth move (Move insider reporting to the end of Subcore 8-A §8, custodian, asked in session, 2026-12-24, wording only).** *Insider Reporting of a Domain Crossing* is now [Subcore 8-A §8.4](../subcore_08.010_system_classification.md#84-insider-reporting-of-a-domain-crossing) (*Insider Reporting of a Domain Crossing*), because a report is one way a reassessment starts. It was §9.2. *Light Classification Challenge Procedure* is now §9.2 (it was §9.3), and the title of §9 no longer names insider reporting. Every link follows. No rule changed.
+
+**Two thousand three hundred and eighty-seventh move (Draft project manifesto in project/MANIFESTO_DRAFT.md, custodian, asked in session, 2026-12-24, project draft only).** Added a non-operative working draft manifesto at [project/MANIFESTO_DRAFT.md](../project/MANIFESTO_DRAFT.md) covering the *Homo systematicus* premise, the inversion from surveillance capitalism to the surveillance of capitalism and high-stake systems, and the response to the "priesthood" complexity critique. No rule changed.
