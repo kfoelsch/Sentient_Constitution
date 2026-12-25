@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 8-A**. Until 2026-11-20 most of its text was implementation text in the systems corpus: CS-8.305 (*System classification machinery*), CS-8.310 (*System Impact Classifications*), and, for §§10–11, CS-20.305 (*Critical System Stewardship*). §2 was added on 2026-11-20 and §1 on 2026-12-23, when §§3–9 were also regrouped. On 2026-12-24 the sections for each impact class were combined into §5.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 8-A**. Until 2026-11-20 most of its text was implementation text in the systems corpus: CS-8.305 (*System classification machinery*), CS-8.310 (*System Impact Classifications*), and CS-20.305 (*Critical System Stewardship*). §2 was added on 2026-11-20 and §1 on 2026-12-23, when §§3–9 were also regrouped. On 2026-12-24 the sections for each impact class were combined into §5, the duties moved to Subcore 8-G, and the steward sections moved to Subcore 9-A.
 >
 > **Upstream:** [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), the chapter this file is attached to.
 > **Downstream:** [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class); [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md) (classification governance, disclosure, and challenge); [CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md) (steward obligations).
@@ -15,9 +15,8 @@
 Subcore 8-A is the constitutional owner of **system classification**:
 
 - the dimensions and factors a system is classified on;
-- the dependency types (**Dep-A** to **Dep-P**);
-- the impact classes (**Class A**, **Class B**, **Class C**, **Class L**, and **Class P**), which set the duties in Subcore 8-G; and
-- the stewardship criticality levels (**CSS-A** to **CSS-C**) that follow from them.
+- the dependency types (**Dep-A** to **Dep-P**); and
+- the impact classes (**Class A**, **Class B**, **Class C**, **Class L**, and **Class P**), which set the duties in Subcore 8-G.
 
 ---
 
@@ -46,8 +45,8 @@ Subcore 8-A is the constitutional owner of **system classification**:
 
 - [Chapter Eight System Alignment Certification](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) and [Subcore 8-B — System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) apply system classification to certification and review.
 - [Chapter Three Foundational Definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions) owns the canonical definitions of *Risk*, *Material Impact*, and *Dependency*; this Subcore owns how systems are classified using those meanings.
-- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) owns the procedures for recording, disclosing, auditing, and challenging a classification. §12.3 (*Light Classification Challenge Procedure*) sets how a challenge about [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) runs on that route.
-- [CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Critical system stewardship*) owns steward obligations.
+- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) owns the procedures for recording, disclosing, auditing, and challenging a classification. §9.3 (*Light Classification Challenge Procedure*) sets how a challenge about [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) runs on that route.
+- [CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Critical system stewardship*) owns steward obligations. [Subcore 9-A §6 Classification as Steward](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) decides who is a steward.
 
 **Subcore scope:** This Subcore covers:
 
@@ -56,13 +55,12 @@ Subcore 8-A is the constitutional owner of **system classification**:
   - [§4 Finding the System Class](#4-finding-the-system-class) sets the order of the tests, the highest-applicable rule, and the risk line, and compares the five impact classes by risk, impact, and dependency;
   - [§5 The System Class Tests](#5-the-system-class-tests) states the full test for **Class A**, **Class B**, **Class C**, **Class L**, and **Class P**;
   - [§6 Dependency Types (Dep-A–P)](#6-dependency-types-dep-ap) defines the standardized reliance categories (**Dep-A** to **Dep-P**);
-- **Duties, reclassification, and domains:**
+- **Duties and reclassification:**
   - [§7 Duties for Each System Class](#7-duties-for-each-system-class) points to the scaled duties, which [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class) sets;
   - [§8 Reclassification](#8-reclassification) sets when a system is reassessed, how deep the evaluation goes, and what moves it to a higher system class;
-  - [§9 Domain Taxonomy and Ordinary Examples](#9-domain-taxonomy-and-ordinary-examples) sets the domain map and ordinary-application examples;
-- **Stewardship and domain-crossing procedures:**
-  - [§10 Classification as Steward](#10-classification-as-steward) and [§11 Stewardship Criticality Levels](#11-stewardship-criticality-levels) set when an organization is classified as a critical system steward and the **CSS-A** to **CSS-C** levels;
-  - [§12 Domain-Crossing Procedures: Small Businesses, Insider Reporting, and Light Classification Challenges](#12-domain-crossing-procedures-small-businesses-insider-reporting-and-light-classification-challenges) sets the small-business policy-once rule, insider reporting, and light classification challenges.
+- **Domain-crossing procedures and examples:**
+  - [§9 Domain-Crossing Procedures: Small Businesses, Insider Reporting, and Light Classification Challenges](#9-domain-crossing-procedures-small-businesses-insider-reporting-and-light-classification-challenges) sets the small-business policy-once rule, insider reporting, and light classification challenges;
+  - [§10 Domain Taxonomy and Ordinary Examples](#10-domain-taxonomy-and-ordinary-examples) sets the domain map and ordinary-application examples.
 
 <a id="2-why-systems-are-classified"></a>
 ### 2. Why Systems Are Classified
@@ -220,7 +218,7 @@ Risk assessment must include the following where they materially alter risk, imp
     - [Systemic](definitions/capture_and_resistance.md#defc-s103-systemic); [Systemic Materiality](definitions/capture_and_resistance.md#defc-s104-systemic-materiality); [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record).
   - **Related sections:**
     - [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*forum materiality tiers A/B/C/L/P — alphabet mirror only*).
-    - [§10 classification as steward](#10-classification-as-steward) (*Classification as steward* — CSS follows impact class and Dep-A / Dep-B; Class C gated).
+    - [Subcore 9-A §6 Classification as Steward](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) (CSS follows impact class and Dep-A / Dep-B; Class C gated).
 
 </details>
 
@@ -557,7 +555,7 @@ Find and record the dependency type this way:
 
 - **Use the strongest reliance found:** look at normal, degraded, and adversarial conditions. Include reliance that runs through dependency chains, comes from systems acting together, or adds up across many systems.
 - **Record it beside the system class:** the [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record) must state both. The letters often match, but one finding never stands in for the other. For example, a very large manufacturer can be Class A by its risk alone while its buyers rely on it only at Dep-L.
-- **Where it is used:** the dependency type helps decide who is a Critical System Steward ([§10 Classification as Steward](#10-classification-as-steward)) and whether a component may be held to lighter duties ([CS-8.305 §7 Classification Governance, Disclosure, and Challenge](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge)).
+- **Where it is used:** the dependency type helps decide who is a Critical System Steward ([Subcore 9-A §6 Classification as Steward](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward)) and whether a component may be held to lighter duties ([CS-8.305 §7 Classification Governance, Disclosure, and Challenge](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge)).
 
 <a id="7-duties-for-each-system-class"></a>
 ### 7. Duties for Each System Class
@@ -652,141 +650,8 @@ A system moves up when it comes to meet the test of a higher system class. No se
   - **When it counts:** where it materially increases risk, impact, or dependency
   - **How it is assessed:** under [§3.6 Adversarial and Strategic Dynamics](#36-adversarial-and-strategic-dynamics)
 
-<a id="9-domain-taxonomy-and-ordinary-examples"></a>
-### 9. Domain Taxonomy and Ordinary Examples
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: [Subcore 8-B System Alignment Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
-- Read with: [CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Critical System Stewardship*).
-
-</details>
-
-<br>
-
-*In plain terms: publish a map of real-world domains so sentients can find what is governed, and apply ordinary market and intermediary examples honestly.*
-
-<a id="91-published-domain-map"></a>
-#### 9.1 Published Domain Map
-
-Adopters and governed institutions should keep a published crosswalk that places major industries and regulatory domains against **this Subcore** and **CS-20.305 — Critical system stewardship**. The map helps sentients locate governed scope and compare similar domains — it does **not** replace class, stewardship level, or impact analysis.
-
-At minimum, publish entries for:
-- **Land, resources, and building:**
-  - **Agriculture and food** — growing, livestock, fisheries, processing, seeds, fertilizers, pesticides, irrigation, storage, and distribution
-  - **Mining and extraction** — mining, quarrying, drilling, tailings, waste handling, refining interfaces, and site restoration
-  - **Built environment** — architecture, construction, structural engineering, building operations, urban systems, building-code integrity, fire safety, and accessibility
-- **Energy, transport, and industry:**
-  - **Energy and utilities** — electricity, fuels, heat, grids, water delivery, wastewater, and comparable utilities
-  - **Transportation and logistics** — roads, rail, shipping, aviation, ports, warehouses, dispatch, and freight coordination
-  - **Manufacturing and industry** — production, fabrication, assembly, process safety, and industrial control
-- **Health, information, and money:**
-  - **Medicine and public health** — clinical care, laboratories, trials, drugs, devices, epidemiology, and public-health administration
-  - **Information, computation, and communications** — software, AI, networks, platforms, telecom, info-sphere infrastructure, media distribution, and coordination infrastructure
-  - **Finance and insurance** — banking, payments, clearing, credit, underwriting, risk transfer, market infrastructure, and contingent-claim / event-contract markets
-- **Learning and services:**
-  - **Education and knowledge** — schools, universities, credentialing, libraries, archives, textbooks, and research institutions
-  - **Personal-service platforms and intermediaries** — systems that match, dispatch, schedule, settle payment for, or reputation-score in-person personal services, including high-vulnerability contexts
-
-Add more domains where local economies, ecosystems, or dependency make them constitutionally material. Do **not** use a domain label to under-classify a system whose real risk, impact, or dependency is higher than that domain’s usual pattern.
-
-<a id="92-ordinary-application-examples"></a>
-#### 9.2 Ordinary Application Examples
-
-Markets, payment rails, matchers, ranking engines, and other intermediaries stay in scope when sentients depend on them, when they coordinate others at scale, or when they shape what information sentients see and trust.
-
-- **Market-mediated personal services**
-  - Systems that match, dispatch, schedule, settle payment for, or reputation-score **in-person** personal services are presumptively material for dependency, safety, coercion risk, and fairness analysis when impact thresholds are approached — especially where intimacy, bodily contact, private-space or in-home access, or isolated work is involved
-  - Rights Floor: Chapter Four. Institutional interface: [**CI-4.240**](corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface) (*Vulnerable personal services markets — general regulation and Article VII-E (Adult consensual commercial sexual services and sexual exploitation) interface*). Stewardship scale: **CS-20.305 — Critical system stewardship**
-- **Contingent claims and event markets**
-  - Systems that match counterparties, pool stakes, or settle payments based on outside events are presumptively material for incentive, capture, manipulation, and stability analysis
-  - Constitutional direction: [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets). Stewardship scale: **CS-20.305 — Critical system stewardship**
-  - Settlement prices or odds alone are **not** enough to settle truth questions under [**Article XXII** (*Info-Sphere Integrity*)](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) and [**Article XVIII-A** (*Auditability and Observable Evidence*)](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence)
-  - This layer does **not** set licensing, criminal, or tax rules for gambling
-
-### 10. Classification as Steward
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream:
-  - **Drafting and roles:**
-    - [CJS-24.105 §8](corpus_joint_structure/cjs_24.105_drafting_contracts.md#cjs-24105-8-two-layer-definition-contract-binding-abstraction--owner-detail) (*Two-Layer Definition Contract (Binding Abstraction + Owner Detail)*);
-    - [CJS-3.105 §0](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-0-cross-band-role-definition-preface-and-standing-competency-bar-and-clearance-interface) (*role definition preface*);
-    - [Critical system steward](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward);
-    - [Stewardship role](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#stewardship-role);
-  - **Classes:**
-    - [§6 dependency types (Dep-A–P)](#6-dependency-types-dep-ap);
-    - [§4 finding the system class](#4-finding-the-system-class).
-- Downstream: [§11 Stewardship Criticality Levels](#11-stewardship-criticality-levels); [CS-20.305 §13 Relationship to System Classes](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-13-relationship-to-system-classes).
-- Read with:
-  - [§3.3 Survival Timeframes](#33-survival-timeframes), [Subcore 8-G §9.1 Failure and Resilience](subcore_08.070_duties_by_system_class.md#91-failure-and-resilience), and [Subcore 8-G §9.2 Continuity](subcore_08.070_duties_by_system_class.md#92-continuity);
-  - **CJS-3.130 §16** (*dependency integrity and disclosure terms*);
-  - [CS-D03](corpus_systems/cs_00.305_registry_and_reading_rules.md#domain-topic-owner-map-cs-d) (*Critical system stewardship levels*).
-
-</details>
-
-<br>
-
-*In plain terms: Steward status follows the class of what you actually run, recover, or gate. Class A or B — or a Dep-A / Dep-B dependency of one — makes you a Critical System Steward. Class C only if you have become a chokepoint. The four tests below prove that relationship; they are not a second classification scheme.*
-
-Who counts as a steward is set by the [Critical system steward](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward) role. This section adds the systems-level tests that specialize that role. How demanding the duties are is set in [§11 Stewardship Criticality Levels](#11-stewardship-criticality-levels).
-
-The tests use the affected system's [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record): its **impact class** ([§4 Finding the System Class](#4-finding-the-system-class)) and its **dependency types** ([§6 dependency types (Dep-A–P)](#6-dependency-types-dep-ap)). They do not create a separate system-class scale. Ownership and chain rules are in [CS-20.305 §13 Relationship to System Classes](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-13-relationship-to-system-classes).
-
-An organization is a **Critical System Steward** if any of these is true:
-
-- **It stewards a Class A or Class B system:** to steward a system means to operate, govern, recover, or hold material authority over it.
-- **It stewards a Dep-A or Dep-B dependency of a Class A or Class B system:** that includes a concentrated component, an infrastructure layer, or a restoration route those systems cannot run, recover, or be governed without. See [Dep-A](#dep-a-absolute-dependency) and [Dep-B](#dep-b-operational-dependency).
-- **It stewards a Class C system or dependency and meets at least one relationship indicator below:** this is the "gated Class C" case.
-  - **Chokepoints:** it usually means the organization is a chokepoint, for Class A or Class B dependents, or for Class C coordination that sentients cannot practically replace within the required time.
-  - **Comparable harm:** it also applies where the organization's failure or withdrawal would hurt dependents about as much as a Class B failure, so that they could not keep core function even in degraded modes.
-
-Other rules that follow from this:
-
-- A Class C operator that does not meet a relationship indicator stays under the ordinary class duties of **this Subcore**, with no **CS-20.305** (*Critical system stewardship*) overlay.
-- If a Class C layer has become something Class A or Class B function cannot do without, reclassify the system under [§5.2 Class B](#52-class-b-critical-high-dependency-systemically-significant-systems) and apply the Class A or Class B presumption.
-- Class L and Class P do not, by themselves, make an organization a steward.
-
-**Relationship indicators.** Any one of these is enough to show the Class A/B or gated Class C relationship. None of them replaces the class finding:
-
-- It has exclusive or highly concentrated control over operation, maintenance, or critical components.
-- It holds expertise, access, or authority that no one else can supply for continuity or recovery.
-- It is a chokepoint in intervention, override, or restoration routes that cannot be bypassed within the required time.
-- Its failure would create system-level risk comparable to a partial failure of the affected class.
-
-**Not every vendor.** A [Dep-L](#dep-l-limited-dependency) or [Dep-P](#dep-p-no-meaningful-external-dependency) supplier, or any other bounded, replaceable contributor, does not become a steward just because it appears in an A/B dependency chain.
-
-### 11. Stewardship Criticality Levels
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: [§10 Classification as Steward](#10-classification-as-steward).
-- Read with: [CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Critical System Stewardship*).
-
-</details>
-
-<br>
-
-*In plain terms: Three stewardship levels, CSS-A to CSS-C, set by how much depends on the steward and how bad its failure would be. The stewardship level sets how demanding the duties in CS-20.305 (*Critical System Stewardship*) are.*
-
-Stewardship must reflect risk, system impact, and dependency. The stewardship level sets the scale and intensity of the obligations in [CS-20.305 — Critical System Stewardship](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship).
-
-- **CSS-A (System-Critical):** The steward meets either of these:
-  - It is a non-substitutable, or nearly non-substitutable, dependency for Class A operation, recovery, or governance.
-  - Its failure would produce survival-relevant or system-collapse conditions within the required time.
-- **CSS-B (High-Criticality):** The steward meets either of these:
-  - It is a material, high-dependency component for Class B operation, recovery, or governance.
-  - Its failure would cause widespread, systemic, or cross-domain disruption, without immediate loss of survival conditions.
-- **CSS-C (Moderate-Criticality):** The steward runs a Class C system or dependency that entered under [§10 Classification as Steward](#10-classification-as-steward) (the gated Class C case), with significant coordination or dependency effects.
-  - **Recovery time:** at this stewardship level, substitution or recovery remains achievable within **14 days**, the Tier B outer bound in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Urgency classification and time-scale*).
-
-If the same organization also affects Class A or Class B, the highest affected class governs under [CS-20.305 §4 Scaling Obligations](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-4-scaling-obligations). An organization may not be held at CSS-C to avoid a higher level.
-
-<a id="12-domain-crossing-procedures-small-businesses-insider-reporting-and-light-classification-challenges"></a>
-### 12. Domain-Crossing Procedures: Small Businesses, Insider Reporting, and Light Classification Challenges
+<a id="9-domain-crossing-procedures-small-businesses-insider-reporting-and-light-classification-challenges"></a>
+### 9. Domain-Crossing Procedures: Small Businesses, Insider Reporting, and Light Classification Challenges
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -800,8 +665,8 @@ If the same organization also affects Class A or Class B, the highest affected c
 
 *In plain terms: these three operational procedures govern how small businesses apply Domain-Specific Materiality without bureaucracy, how insiders report a Class P to Class L crossing safely, and how classification challenges run lightly without shutting anyone down.*
 
-<a id="121-small-businesses-routine-decisions-and-policy-once-rule"></a>
-#### 12.1 Small Businesses: Routine Decisions and Policy-Once Rule
+<a id="91-small-businesses-routine-decisions-and-policy-once-rule"></a>
+#### 9.1 Small Businesses: Routine Decisions and Policy-Once Rule
 
 A small business — one run by a single sentient or a few — decides its own affairs without placing constitutional seats unless an act crosses a line under [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality):
 
@@ -818,13 +683,13 @@ A small business — one run by a single sentient or a few — decides its own a
 - **Limits for routine choices:** an adopting document may publish limits for pre-authorized routine choices, such as spending or hiring, so that a business need not seek approval for each one. The limits sit at or below what the domain tests imply, are published and open to review, and cannot move the line. Core sets no number.
 - **Seats in common:** a small business that does take a covered act may place its other seats with a local group under [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (*Seats Held in Common*).
 
-<a id="122-insider-reporting-of-a-domain-crossing"></a>
-#### 12.2 Insider Reporting of a Domain Crossing
+<a id="92-insider-reporting-of-a-domain-crossing"></a>
+#### 9.2 Insider Reporting of a Domain Crossing
 
 Anyone inside an Operating Party that is below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) who notices it crossing a line has a duty to report the crossing:
 
 - **Who and what:** a member, a worker, a participant, or an office-holder. The duty is to say what they see, not to investigate or to prove it. The report names a specific crossing in a named domain.
-- **Where it goes:** the route in §12.3 (*Light Classification Challenge Procedure*) below. Where the report is about the Operating Party's own conduct and going to it first would be unsafe or would leave it in control of the first answer, the insider may go directly to a forum with jurisdiction, through its registrar ([Subcore 10-B §9.1 Institutional and Local Registrars](subcore_10.020_standing_assessment.md#91-institutional-and-local-registrars)).
+- **Where it goes:** the route in §9.3 (*Light Classification Challenge Procedure*) below. Where the report is about the Operating Party's own conduct and going to it first would be unsafe or would leave it in control of the first answer, the insider may go directly to a forum with jurisdiction, through its registrar ([Subcore 10-B §9.1 Institutional and Local Registrars](subcore_10.020_standing_assessment.md#91-institutional-and-local-registrars)).
 - **Protection:** the report is [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), so reporting in good faith is never a valid basis for adverse action. A report made to harass, or known to be false, is not made in [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith) and has no protection.
 - **Records kept:** from the day the Operating Party receives a report, it preserves the official records the report names and may not alter, hide, or delete them ([Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation)).
 - **A crossing is not a wrong:** crossing a line is not itself a violation. It starts the duties that attach to it. Hiding the crossing, or leaving those duties undone once it is known, is the failure.
@@ -837,8 +702,8 @@ Anyone inside an Operating Party that is below every line of [Domain-Specific Ma
   - **which lines:** the duty reaches the lines in [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), which separate Class P from Class L. Moves between higher system classes stay with [§8.3 Moving to a Higher System Class](#83-moving-to-a-higher-system-class) and [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*).
 - **The burden stays:** the duty does not move the burden. Once a crossing is named, the Operating Party shows it is below that line.
 
-<a id="123-light-classification-challenge-procedure"></a>
-#### 12.3 Light Classification Challenge Procedure
+<a id="93-light-classification-challenge-procedure"></a>
+#### 9.3 Light Classification Challenge Procedure
 
 A classification finding resting on [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) is challenged on the route that already exists for it, adding no office, forum, or fee:
 
@@ -865,6 +730,59 @@ The challenger names a specific crossing, and the Operating Party answers with i
   - when an Operating Party is found Class L, the date of the finding counts as a request under [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing): the response window and the resolution window run from it, at Tier L; and
   - a forum may still grant interim protection under [Chapter Seventeen §4 Escalation and Questions for Ruling](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) where harm to others is shown.
 - **Forums plan capacity for it:** waves of classification challenges, such as when a line moves or an Operating Party on a shared system is reclassified, are a foreseeable surge under [Subcore 17-C §13 Reserve, Substitute, and Surge Capacity](subcore_17.030_forum_continuity.md#13-reserve-substitute-and-surge-capacity). Core sets no number for it.
+
+<a id="10-domain-taxonomy-and-ordinary-examples"></a>
+### 10. Domain Taxonomy and Ordinary Examples
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 8-B System Alignment Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
+- Read with: [CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Critical System Stewardship*).
+
+</details>
+
+<br>
+
+*In plain terms: publish a map of real-world domains so sentients can find what is governed, and apply ordinary market and intermediary examples honestly.*
+
+<a id="101-published-domain-map"></a>
+#### 10.1 Published Domain Map
+
+Adopters and governed institutions should keep a published crosswalk that places major industries and regulatory domains against **this Subcore** and **CS-20.305 — Critical system stewardship**. The map helps sentients locate governed scope and compare similar domains — it does **not** replace class, stewardship level, or impact analysis.
+
+At minimum, publish entries for:
+- **Land, resources, and building:**
+  - **Agriculture and food** — growing, livestock, fisheries, processing, seeds, fertilizers, pesticides, irrigation, storage, and distribution
+  - **Mining and extraction** — mining, quarrying, drilling, tailings, waste handling, refining interfaces, and site restoration
+  - **Built environment** — architecture, construction, structural engineering, building operations, urban systems, building-code integrity, fire safety, and accessibility
+- **Energy, transport, and industry:**
+  - **Energy and utilities** — electricity, fuels, heat, grids, water delivery, wastewater, and comparable utilities
+  - **Transportation and logistics** — roads, rail, shipping, aviation, ports, warehouses, dispatch, and freight coordination
+  - **Manufacturing and industry** — production, fabrication, assembly, process safety, and industrial control
+- **Health, information, and money:**
+  - **Medicine and public health** — clinical care, laboratories, trials, drugs, devices, epidemiology, and public-health administration
+  - **Information, computation, and communications** — software, AI, networks, platforms, telecom, info-sphere infrastructure, media distribution, and coordination infrastructure
+  - **Finance and insurance** — banking, payments, clearing, credit, underwriting, risk transfer, market infrastructure, and contingent-claim / event-contract markets
+- **Learning and services:**
+  - **Education and knowledge** — schools, universities, credentialing, libraries, archives, textbooks, and research institutions
+  - **Personal-service platforms and intermediaries** — systems that match, dispatch, schedule, settle payment for, or reputation-score in-person personal services, including high-vulnerability contexts
+
+Add more domains where local economies, ecosystems, or dependency make them constitutionally material. Do **not** use a domain label to under-classify a system whose real risk, impact, or dependency is higher than that domain’s usual pattern.
+
+<a id="102-ordinary-application-examples"></a>
+#### 10.2 Ordinary Application Examples
+
+Markets, payment rails, matchers, ranking engines, and other intermediaries stay in scope when sentients depend on them, when they coordinate others at scale, or when they shape what information sentients see and trust.
+
+- **Market-mediated personal services**
+  - Systems that match, dispatch, schedule, settle payment for, or reputation-score **in-person** personal services are presumptively material for dependency, safety, coercion risk, and fairness analysis when impact thresholds are approached — especially where intimacy, bodily contact, private-space or in-home access, or isolated work is involved
+  - Rights Floor: Chapter Four. Institutional interface: [**CI-4.240**](corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface) (*Vulnerable personal services markets — general regulation and Article VII-E (Adult consensual commercial sexual services and sexual exploitation) interface*). Stewardship scale: **CS-20.305 — Critical system stewardship**
+- **Contingent claims and event markets**
+  - Systems that match counterparties, pool stakes, or settle payments based on outside events are presumptively material for incentive, capture, manipulation, and stability analysis
+  - Constitutional direction: [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets). Stewardship scale: **CS-20.305 — Critical system stewardship**
+  - Settlement prices or odds alone are **not** enough to settle truth questions under [**Article XXII** (*Info-Sphere Integrity*)](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) and [**Article XVIII-A** (*Auditability and Observable Evidence*)](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence)
+  - This layer does **not** set licensing, criminal, or tax rules for gambling
 
 ---
 

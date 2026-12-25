@@ -175,7 +175,7 @@ These rules apply to every section:
 
 - **Class A:** the organization also carries the **CSS-A** duties in [CS-20.305 §11 Integrated Risk Governance (Class A/B)](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-11-integrated-risk-governance-class-ab).
 - **Class B:** the organization also carries the **CSS-B** duties in [CS-20.305 §11 Integrated Risk Governance (Class A/B)](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-11-integrated-risk-governance-class-ab).
-- **Class C:** steward duties apply only where [Subcore 8-A §10 Classification as Steward](subcore_08.010_system_classification.md#10-classification-as-steward) brings the organization in.
+- **Class C:** steward duties apply only where [Subcore 9-A §6 Classification as Steward](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) brings the organization in.
 
 <a id="52-intervention"></a>
 #### 5.2 Intervention
