@@ -1752,15 +1752,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
 
-**Two thousand four hundred and sixty-fifth move (Public guidance and limits consolidated, custodian, asked in session, 2026-12-25, relocation).** Subcore 7-Y §10 *Public Guidance* and §11 *Limits on Its Power* are gone, and their rules sit where they are used. Old §§12 to 14 are now §§10 to 12.
-
-- **[Subcore 7-Y §8.1 Prevention First](subcore_07.250_public_health_office.md#81-prevention-first):** everyday health guidance, and the rule against stigma, which now also covers warnings.
-- **[Subcore 7-Y §8.3 Community Programs](subcore_07.250_public_health_office.md#83-community-programs):** care before punishment for substance use and addiction, which now also covers programs.
-- **[Subcore 7-Y §1 Purpose, Role, and Scope](subcore_07.250_public_health_office.md#1-purpose-role-and-scope):** *Out of scope* holds every limit on the office's power once, and matches the present rules on certified emergencies, production orders, and reserve funding.
-- **Grouped lists:** §10 *Working with Other Bodies* and the public trail in §11 *Records, Audit, and Challenge*.
-
-Committed.
-
 **Two thousand four hundred and sixty-sixth move (Draft Subcore 10-B standing records, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 1, 2, 3, 3.1, 4, 4.1, 4.2 of [Subcore 10-B](project/translation_drafts/2026-12-25/ch10b_standing_records/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand four hundred and sixty-seventh move (Remove outdated project/MANIFESTO_REVISED.md, custodian, asked in session, 2026-12-25, project draft cleanup).** Removed the superseded parallel draft `project/MANIFESTO_REVISED.md` (last updated in moves 2420–2421 and not linked in [README.md](README.md)), keeping the signed-off `project/MANIFESTO_DRAFT.md` (now [guides/MANIFESTO.md](guides/MANIFESTO.md)) (moves 2462 and 2464). Removed `project/MANIFESTO_REVISED.md` from `tools/architecture/custodian_signoff.json` and regenerated [doc_architecture/generated/support_documents_inventory.md](doc_architecture/generated/support_documents_inventory.md). No rule changed.
@@ -1903,5 +1894,7 @@ No corpus text or audit rules changed.
 **Two thousand five hundred and thirteenth move (Say what selection-funding circumvention means in Subcore 4-F §3.2.1, custodian, asked in session, 2026-12-25, wording).** In [Subcore 4-F §3.2.1](subcore_04.060_integrity_triggers_enforcement.md#321-money), **Selection-funding circumvention** was described only as getting around the selection-funding boundaries. It now says what the boundaries limit and gives three examples, all from [Chapter Twenty §3.2.4 Selection-Funding Boundaries](core_20.000_governance.md#324-selection-funding-boundaries). It also names breaking the limits, because that section already makes every violation of them an integrity trigger. No new duty. Committed.
 
 **Two thousand five hundred and fourteenth move (Draft Subcore 12-A special locks, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 3.7 of [Subcore 12-A special locks](project/translation_drafts/2026-12-25/ch12a_special_locks/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and fifteenth move (Draft Subcore 12-A special locks, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 3.8 of [Subcore 12-A special locks](project/translation_drafts/2026-12-25/ch12a_special_locks/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Next file:** [README.md](README.md)

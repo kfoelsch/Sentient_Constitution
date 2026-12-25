@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2464
+# Archived doc_architecture move history: moves 2296–2465
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -437,3 +437,12 @@ Committed.
 **Two thousand four hundred and sixty-third move (Why good habits slip, custodian, asked in session, 2026-12-25, wording).** *Choosing what feels least bad* in [Subcore 7-Y §9.1 The Mind and the Body](../subcore_07.250_public_health_office.md#91-the-mind-and-the-body) now names the fear, shame, or pain that drives a slip, and no longer describes avoidance as relief. It says that slipping usually shows what a sentient has lived through. Committed.
 
 **Two thousand four hundred and sixty-fourth move (Record custodian sign-off on project/MANIFESTO_DRAFT.md, custodian, asked in session, 2026-12-25, sign-off only).** Recorded custodian sign-off on `project/MANIFESTO_DRAFT.md` (now [guides/MANIFESTO.md](../guides/MANIFESTO.md)) in `tools/architecture/custodian_signoff.json` and regenerated [doc_architecture/generated/support_documents_inventory.md](../doc_architecture/generated/support_documents_inventory.md) under `SIGN-OFF-MERGE-01`. No rule changed.
+
+**Two thousand four hundred and sixty-fifth move (Public guidance and limits consolidated, custodian, asked in session, 2026-12-25, relocation).** Subcore 7-Y §10 *Public Guidance* and §11 *Limits on Its Power* are gone, and their rules sit where they are used. Old §§12 to 14 are now §§10 to 12.
+
+- **[Subcore 7-Y §8.1 Prevention First](../subcore_07.250_public_health_office.md#81-prevention-first):** everyday health guidance, and the rule against stigma, which now also covers warnings.
+- **[Subcore 7-Y §8.3 Community Programs](../subcore_07.250_public_health_office.md#83-community-programs):** care before punishment for substance use and addiction, which now also covers programs.
+- **[Subcore 7-Y §1 Purpose, Role, and Scope](../subcore_07.250_public_health_office.md#1-purpose-role-and-scope):** *Out of scope* holds every limit on the office's power once, and matches the present rules on certified emergencies, production orders, and reserve funding.
+- **Grouped lists:** §10 *Working with Other Bodies* and the public trail in §11 *Records, Audit, and Challenge*.
+
+Committed.
