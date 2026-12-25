@@ -126,27 +126,27 @@ Subcore 7-K is the constitutional owner of **unified public registration of expr
 
 *In plain terms: the office meets every test for an Independent Body, is funded from protected public tracks rather than filing fees, and cannot be steered by big right-holders, industry lobbies, or officials.*
 
-The Public Creation and Invention Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
+The Public Creation and Invention Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, and adds the two subsections below.
 
-**Who sits:**
+<a id="31-who-sits"></a>
+#### 3.1 Who Sits
+
+These rules cover who may sit, and whom they must stay independent of:
 
 - **Competency gate:** its published competency gate is set under [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) and [Subcore 11-A §4.2 Guarding against Gatekeeping](subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping). It covers:
   - engineering and technical disclosure, and creative and expressive works;
   - [Prior Art](definitions/markets_incentives_innovation.md#defi-i12-prior-art) research, including community and traditional knowledge; and
   - LEQU and [Fair Compensation](definitions/labor_and_economic_floor.md#defc13-fair-compensation) valuation, and anti-enclosure rules.
+- **Named parties:** every filer, right-holder, and licensee whose claim or fee schedule the office handles.
 - **No stake:** no decision-maker, examiner, or external reviewer with an authorship, ownership, employment, licensing, funding, or competitor [material stake](core_00.000_preamble.md#material-stake) in a claim or its field may take part in examining, classifying, or setting a fee schedule for it.
-- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every filer, right-holder, and licensee whose claim or fee schedule a decision-maker handled during their term.
 
-**Free from pressure:**
+<a id="32-also-for-this-office"></a>
+#### 3.2 Also for This Office
 
-- **No direction:** no right-holder, industry body, assembly, or executive may direct the office's examinations, classifications, registry entries, or fee schedules.
-- **No removal for a decision:** a member may be removed only for a published cause under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Removal*). Rejecting a claim, canceling a claim on prior art, or tightening a dependency-critical exclusivity term is never a cause.
-- **Not paid by filers:** the office is funded on a protected public track:
-  - **No pay by volume:** no part of its budget, staff pay, or examiner evaluation may depend on filing counts, grant rates, or renewal fees; and
-  - **Nominal filing fees:** where an adopting document charges a nominal administrative filing fee to deter spam, that revenue goes to general public revenue, never to this office's budget, and is waived for low-resource individual creators and inventors.
+These rules are special to this office:
 
-**Also for this office:**
-
+- **No pay by volume:** no part of its budget, staff pay, or examiner evaluation may depend on filing counts, grant rates, or renewal fees.
+- **Nominal filing fees:** where an adopting document charges a nominal administrative filing fee to deter spam, that revenue goes to general public revenue, never to this office's budget, and is waived for low-resource individual creators and inventors.
 - **Independent check seat:** every grant of functional exclusion, refusal, reclassification, or contested fee schedule is checked by a qualified reviewer in the independent check seat outside the examining team before release.
 
 <a id="4-expressive-works-registry"></a>

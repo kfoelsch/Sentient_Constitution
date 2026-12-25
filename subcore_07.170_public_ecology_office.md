@@ -117,18 +117,10 @@ Ecological restoration is a natural countercyclical partner to heavy public infr
 
 The Public Ecology Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
-**Who sits:**
-
 - **Competency gate:** its competency gate covers restoration ecology, watershed and soil science, biodiversity monitoring, place-based and indigenous stewardship, and countercyclical program management.
 - **Youth seat:** at least one seat is a [Youth Seat](definitions/development_family_care.md#defp34-youth-seat), because ecological restoration plays out over decades and its results fall longest on the young. Its holder meets the competency gate as [Graduated Capability](definitions/development_family_care.md#defp33-graduated-capability) scales it, with the office's support.
-- **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise an extractive industry, major polluter, carbon-offset broker, or ecological contractor bidding on the office's work.
-- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every such industry, polluter, broker, or contractor a decision-maker dealt with during their term.
-
-**Free from pressure:**
-
+- **Named parties:** every extractive industry, major polluter, carbon-offset broker, and ecological contractor bidding on the office's work.
 - **No direction:** neither an assembly nor an executive may alter the office's ecological baseline measurements, divert its reserve in a boom, or delay triggered restoration releases in a downturn.
-- **No removal for a measurement:** a member may be removed only for a published cause under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Removal*). Publishing an ecological measurement, or releasing restoration funds when a trigger is met, that an assembly, executive, or industry dislikes is never a cause.
-- **Not paid by those it measures:** no part of the office's funding comes from fees, charges, or gifts from an extractive industry, polluter, carbon-offset broker, or contractor bidding on its work.
 
 <a id="4-ecological-monitoring-and-restoration-shelf"></a>
 ### 4. Ecological Monitoring and Restoration Shelf

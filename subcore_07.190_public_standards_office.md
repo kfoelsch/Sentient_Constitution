@@ -117,18 +117,10 @@ When a building agency writes its own engineering standards, it faces pressure t
 
 The Public Standards Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
-**Who sits:**
-
 - **Competency gate:** the office-wide gate covers open technical standard-setting, performance-based testing, anti-capture governance, and equivalency review, while each specialist division panel adds the domain-specific engineering, scientific, medical, or ecological competencies of that division.
 - **Seats and terms:** each technical division under §5 (*Nine Core Technical Divisions*) and §6 (*Extensible Technical Divisions*) is governed by its own competency-gated specialist panel drawn by lot under *Appointment by sortition* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), with conflict screening barring any [material stake](core_00.000_preamble.md#material-stake) in industries governed by that division's standards.
-- **No stake:** no decision-maker, division panel member, or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise a maker, supplier, vendor, or trade association whose products its standards touch.
-- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every maker, supplier, vendor, and trade association whose products a decision-maker's standards touched during their term.
-
-**Free from pressure:**
-
-- **No direction:** no industry body, assembly, or executive may direct the office's standards, test methods, or equivalency rulings, or delay their publication.
-- **No removal for a standard:** a member may be removed only for a published cause under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Removal*). Setting, tightening, or withdrawing a standard, or refusing an equivalency, that an industry or official dislikes is never a cause.
-- **Not paid by industry:** every division is funded strictly on its protected public track. The office may never accept user fees, review fees, sponsorship, or funding from pharmaceutical companies, chemical makers, construction suppliers, technology vendors, or trade associations whose products its standards touch.
+- **Named parties:** every maker, supplier, vendor, and trade association whose products the office's standards touch, such as pharmaceutical companies, chemical makers, construction suppliers, and technology vendors. *No stake* also binds every division panel member.
+- **No user fees:** no division may accept user fees, review fees, or sponsorship from a named party.
 
 <a id="4-universal-standards-rules"></a>
 ### 4. Universal Standards Rules

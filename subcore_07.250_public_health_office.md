@@ -133,20 +133,19 @@ The Public Health Office is an Independent Body and meets [Chapter Seven §3 Wha
 <a id="31-who-sits"></a>
 #### 3.1 Who Sits
 
-The competency gate and the conflict rules are set for public health:
+These rules cover who may sit, and whom they must stay independent of:
 
-- **Competency gate:** the competency gate covers epidemiology, public health practice, pharmacology and health economics, supply logistics, health equity, and statistics including statistical process control;
-- **No stake:** no decision-maker or staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise any maker, seller, or distributor of medicines, vaccines, or medical products; and
-- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every firm the office bought from or set a price for during a decision-maker's term.
+- **Competency gate:** the competency gate covers epidemiology, public health practice, pharmacology and health economics, supply logistics, health equity, and statistics including statistical process control.
+- **Named parties:** every maker, seller, and distributor of medicines, vaccines, or medical products. *No stake* also binds every staff member.
 
-<a id="32-free-from-pressure-and-conflict"></a>
-#### 3.2 Free from Pressure and Conflict
+<a id="32-also-for-this-office"></a>
+#### 3.2 Also for This Office
 
-The office answers to no one about what it finds or how it allocates:
+These rules are special to this office:
 
-- **No direction:** no assembly, executive, maker, or interest group directs a warning, an assessment, an allocation, or a price, and a request to change one is recorded and published;
-- **No gifts or sponsorship:** the office takes no gift, sponsorship, or paid service from a maker or seller of medical products;
-- **Purchases kept apart:** money for purchases comes from a budget line the assembly adopts and the Public Tax Office pays as a protected commitment, kept apart from the office's own running costs; and
+- **Pressure recorded:** a request to change a warning, an assessment, an allocation, or a price is recorded and published.
+- **No gifts or sponsorship:** the office takes no gift, sponsorship, or paid service from a maker or seller of medical products.
+- **Purchases kept apart:** money for purchases comes from a budget line the assembly adopts and the Public Tax Office pays as a protected commitment, kept apart from the office's own running costs.
 - **Not paid by results:** no one is paid or ranked by how much the office buys or saves on a single purchase.
 
 <a id="4-watching-population-health"></a>

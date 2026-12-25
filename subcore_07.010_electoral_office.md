@@ -126,23 +126,24 @@ Those rules must apply equally to every kind of sentient and stay open to public
 
 *In plain terms: the office meets every test for an Independent Body, and no candidate, party, assembly, or executive can choose its members, cut its money, or tell it what to do.*
 
-The Electoral Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
+The Electoral Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, and adds the two subsections below.
 
-**Who sits:**
+<a id="31-who-sits"></a>
+#### 3.1 Who Sits
+
+These rules cover who may sit, and whom they must stay independent of:
 
 - **Competency gate:** the gate covers election administration, auditable voting and risk-limiting count verification, verifiable random-draw methods, voter-roll data protection, and non-partisan procedural fairness.
 - **Seats and terms:** the office does not run its own draw. An Integrity registrar under [Subcore 10-B §9.2 Integrity Registrar](subcore_10.020_standing_assessment.md#92-integrity-registrar) runs it by the published rule of [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
+- **Named parties:** every candidate, party, and campaign in a vote or draw the office runs.
 - **No stake:** no one may hold a decision seat or senior staff post in the office while a candidate, a candidate's agent, or an officer of a party or campaign, or within one full electoral cycle after. No decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise a candidate, party, or campaign.
-- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every candidate, party, and campaign in a vote or draw that a decision-maker ran during their term.
 
-**Free from pressure:**
+<a id="32-also-for-this-office"></a>
+#### 3.2 Also for This Office
 
-- **No direction:** no candidate, party, assembly, or executive may direct the office's roll, the running or counting of a vote, a public draw, or the certification of a result, or delay any of them.
-- **No removal for a result:** a member may be removed only for a published cause under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Removal*). Certifying a result, ordering a recount, or correcting the roll in a way that a candidate, party, assembly, or executive dislikes is never a cause.
-- **Not paid by candidates:** no part of the office's funding comes from fees, charges, or gifts from a candidate, party, or campaign. Its floor covers a full electoral cycle and may not be cut between the call of a vote and the certification of its result.
+These rules are special to this office:
 
-**Also for this office:**
-
+- **Funding through an election:** its floor covers a full electoral cycle and may not be cut between the call of a vote and the certification of its result.
 - **Access to information:** under *Access to information* in [Chapter Seven §6.2 Access to Information](core_07.000_independent_bodies.md#62-access-to-information), the office may obtain the registry entries it needs to keep the roll from any public body that registers:
   - births, creations, arrivals, and departures;
   - branches, merges, and deaths; and

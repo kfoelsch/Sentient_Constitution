@@ -109,18 +109,16 @@ The Public Reserve Office is an Independent Body and meets [Chapter Seven §3 Wh
 <a id="31-who-sits"></a>
 #### 3.1 Who Sits
 
-The competency gate and the conflict rules are set for custody of money:
+These rules cover who may sit, and whom they must stay independent of:
 
 - **Competency gate:** the competency gate covers custody of public funds, investment risk, accounting, payment systems, and statistics including statistical process control.
-- **No stake:** no decision-maker or staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise any issuer, bank, manager, or other firm whose assets or services the office uses.
-- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every firm the office dealt with during a decision-maker's term.
+- **Named parties:** every issuer, bank, manager, and other firm whose assets or services the office uses. *No stake* also binds every staff member.
 
-<a id="32-free-from-pressure-and-conflict"></a>
-#### 3.2 Free from Pressure and Conflict
+<a id="32-also-for-this-office"></a>
+#### 3.2 Also for This Office
 
-The office answers to no one about how it invests or releases funds:
+These rules are special to this office:
 
-- **No direction:** no one, including the governing authority or any body whose reserve the office holds, directs how the office invests or whether it releases funds the rules allow.
 - **No pay tied to returns:** no decision-maker or staff member is paid or ranked by investment returns, so that no one gains from taking risk with the reserves.
 - **Costs kept apart:** the office's own costs are paid from its own funding floor, never charged against the reserves it holds.
 - **Kept apart:** the office shares no budget, accounts, or decision-makers with the Public Tax Office, the governing authority's treasury, or any body whose reserve it holds.

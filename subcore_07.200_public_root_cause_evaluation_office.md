@@ -104,22 +104,23 @@ A body that failed has every reason to find that the cause was bad luck or one c
 
 *In plain terms: the office meets every test for an Independent Body, and its evaluators take no orders about their findings from it, from the body under review, or from whoever pays.*
 
-The Public Root-Cause Evaluation Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
+The Public Root-Cause Evaluation Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, and adds the two subsections below.
 
-**Who sits:**
+<a id="31-who-sits"></a>
+#### 3.1 Who Sits
+
+These rules cover who may sit, and whom they must stay independent of:
 
 - **Competency gate:** the competency gate covers root-cause methods, human factors, systems safety, statistics including statistical process control, evidence handling, and trauma-informed interviewing.
-- **No stake:** no decision-maker, staff member, or evaluator may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise a body whose failure the office is analyzing.
-- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every body whose failure a decision-maker or evaluator analyzed during their term.
+- **Named parties:** every body whose failure the office analyzes. *No stake* also binds every staff member, and both *No stake* and *After leaving* bind every evaluator.
 
-**Free from pressure:**
+<a id="32-also-for-this-office"></a>
+#### 3.2 Also for This Office
+
+These rules are special to this office:
 
 - **No direction:** no one, including the office, the body under review, or whoever pays, directs an evaluator's findings.
-- **No removal for a finding:** a member may be removed only for a published cause under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Removal*). A cause found, or a body named, that the body under review or an official dislikes is never a ground for removal.
 - **No reward from failure:** the office's funding floor does not grow with the number of analyses, and no decision-maker, staff member, or evaluator is paid or ranked by the causes found or the bodies named.
-
-**Also for this office:**
-
 - **Kept apart:** the office shares no budget or decision-makers with any forum, enforcement office, or investigative service.
 - **Its own failures:** an analysis of a failure in this office is led by another adopter's office or by an independent backup named in advance, never by this office.
 

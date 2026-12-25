@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2380
+# Archived doc_architecture move history: moves 2296–2382
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -193,3 +193,13 @@ No rule changed.
 **Two thousand three hundred and seventy-ninth move (Say which material changes an evaluation must detect in Subcore 8-A §8.2, custodian, asked in session, 2026-12-24, wording only).** The opening of [Subcore 8-A §8.2 Evaluation Depth for Each System Class](../subcore_08.010_system_classification.md#82-evaluation-depth-for-each-system-class) spoke of "material changes" without saying to what. It now says material changes to the system's risk, impact, or dependency, including those listed in §8.3 *When to Reassess a System's Class*. That is the meaning §8.3 already gave.
 
 **Two thousand three hundred and eightieth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article XVI-B: Conflicts of Interest, Gifts, and Benefits](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_020_rights_part_c/article-xvi-b-conflicts-of-interest-gifts-and-benefits/ar.md), [Article XXVI-B: Autonomous Lethal Systems and Autonomous Coercion Tools](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_040_rights_part_e/article-xxvi-b-autonomous-lethal-systems-and-autonomous-coercion-tools/ar.md), [Article XXVII: Security, Intelligence, Covert Power, and Counter-Espionage](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_040_rights_part_e/article-xxvii-security-intelligence-covert-power-and-counter-espionage/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
+
+**Two thousand three hundred and eighty-first move (Reverse the order of the subsections in Subcore 8-A §8, custodian, asked in session, 2026-12-24, wording only).** [Subcore 8-A §8 Reclassification](../subcore_08.010_system_classification.md#8-reclassification) now runs in the order things happen: §8.1 *When to Reassess a System's Class* (was §8.3), §8.2 *Evaluation Depth for Each System Class*, and §8.3 *Moving to a Higher System Class* (was §8.1). Every link follows, including the links in earlier entries of this log. The sentence on governance timing in §8.1 is now a list. No rule changed.
+
+**Two thousand three hundred and eighty-second move (Move the steward sections from Subcore 8-A to Subcore 9-A, and close Subcore 8-A with the domain taxonomy, custodian, asked in session, 2026-12-24, wording only).** The custodian asked to move the steward sections to an Institutional Alignment Certification (IAC) subcore, and to make the domain taxonomy the closing section of Subcore 8-A:
+
+- **Steward sections:** the old §10 *Classification as Steward* and §11 *Stewardship Criticality Levels* are now [Subcore 9-A §6](../subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) (*Classification as Steward*) and §7. Steward status belongs to the organization that runs a system, and Subcore 9-A already tests steward duties in item 8. They sit at its end, so its other sections keep their numbers.
+- **Subcore 8-A:** the domain-crossing procedures are now §9 (they were §12), and the domain taxonomy is now §10 (it was §9).
+- **Links:** every link follows.
+
+No rule changed.

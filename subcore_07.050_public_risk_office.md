@@ -147,10 +147,7 @@ The competency gate, youth seat, and terms are set for risk assessment:
 The office adds these safeguards for warnings and separation from the statistics offices:
 
 - **Market-moving information:** [Chapter Seven §6.6 Market-Moving Information, Gifts, and Conflicts](core_07.000_independent_bodies.md#66-market-moving-information-gifts-and-conflicts) applies in full, because a warning can move prices.
-- **No removal for a warning:** under [Chapter Seven §3.4 Removal, Seats, and Dual Roles](core_07.000_independent_bodies.md#34-removal-seats-and-dual-roles), issuing a warning, declining to issue one, or a good-faith warning that later proves wrong is never a cause to remove, reassign, or penalize any member or staff sentient who issued or signed it. Careless method is answered through audit under [§8 Records, Audit, and Challenge](#8-records-audit-and-challenge).
-- **Kept apart:** the office is kept apart from the Public Information Office and the Public Safety Office under [Chapter Seven §3.5 Separation from Other Independent Bodies](core_07.000_independent_bodies.md#35-separation-from-other-independent-bodies). Their outcome data scores its warnings, so its decision-makers stay separate from theirs even where [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies) applies:
-  - **Statistics:** it uses the Public Information Office's published statistics, and obtains other data it needs under [Chapter Seven §6.2 Access to Information](core_07.000_independent_bodies.md#62-access-to-information); and
-  - **Safety data:** the safety data it receives from the Public Safety Office follows [§7 Working with the Other Offices](#7-working-with-the-other-offices).
+- **Kept apart:** under [Chapter Seven §3.5 Separation from Other Independent Bodies](core_07.000_independent_bodies.md#35-separation-from-other-independent-bodies), its decision-makers stay separate from those of the Public Information Office and the Public Safety Office, whose outcome data scores its warnings, even where [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies) applies.
 
 <a id="33-limits-on-power-and-accuracy-incentives"></a>
 #### 3.3 Limits on Power and Accuracy Incentives

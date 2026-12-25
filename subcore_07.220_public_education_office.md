@@ -110,18 +110,17 @@ The Public Education Office is an Independent Body and meets [Chapter Seven §3 
 <a id="31-who-sits"></a>
 #### 3.1 Who Sits
 
-The competency gate and the conflict rules are set for teaching and testing:
+These rules cover who may sit, and whom they must stay independent of:
 
 - **Competency gate:** the competency gate covers learning science, teaching in group and self-paced settings, test design and validity, accessibility, and statistics including statistical process control.
 - **Many settings:** decision-makers are drawn so that experience of group teaching, self-paced and work-based learning, and disability and language access are all present.
-- **No stake:** no decision-maker or staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise any school, training provider, test-preparation service, or publisher of learning materials while serving.
+- **Named parties:** every school, training provider, test-preparation service, and publisher of learning materials. *No stake* also binds every staff member.
 
-<a id="32-free-from-pressure-and-conflict"></a>
-#### 3.2 Free from Pressure and Conflict
+<a id="32-also-for-this-office"></a>
+#### 3.2 Also for This Office
 
-The office answers to no one about what its guidance says or what its tests measure:
+These rules are special to this office:
 
-- **No direction:** no assembly, executive, provider, or interest group directs the content of the guidance, the content or passing standard of a test, or any learner's result.
 - **Not paid by results:** no decision-maker or staff member is paid or ranked by pass rates, test volume, or the uptake of its guidance.
 - **No fees:** the office's costs are paid from its protected funding floor, never from fees charged to learners or providers.
 - **Kept apart:** the office shares no budget or decision-makers with any body that runs schools or training, or that sets a competency bar its tests serve.

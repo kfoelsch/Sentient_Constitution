@@ -110,19 +110,18 @@ The Exceptional Powers Review Office is an Independent Body and meets [Chapter S
 <a id="31-who-sits"></a>
 #### 3.1 Who Sits
 
-The competency gate and the conflict rules are set for investigating powerful bodies:
+These rules cover who may sit, and whom they must stay independent of:
 
-- **Competency gate:** the competency gate covers investigation, forensic evidence, the law of force and covert power, the care of bereaved families and survivors, and statistics including statistical process control;
-- **Mixed backgrounds:** some investigators bring experience of the kinds of work they review, and at least half of the decision-makers have never served in a covered body; and
+- **Competency gate:** the competency gate covers investigation, forensic evidence, the law of force and covert power, the care of bereaved families and survivors, and statistics including statistical process control.
+- **Mixed backgrounds:** some investigators bring experience of the kinds of work they review, and at least half of the decision-makers have never served in a covered body.
 - **Cooling-off:** no decision-maker or investigator may have served in, or may join, a covered body within the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), and no investigator works on a case involving a body it served in.
 
-<a id="32-free-from-pressure-and-conflict"></a>
-#### 3.2 Free from Pressure and Conflict
+<a id="32-also-for-this-office"></a>
+#### 3.2 Also for This Office
 
-The office answers to no commander:
+These rules are special to this office:
 
-- **No direction:** no covered body, commanding authority, or executive directs what the office investigates or finds;
-- **Kept apart:** the office shares no budget, staff, systems, or premises with any covered body, with any office that brings charges, or with the forum deciding a case it investigated; and
+- **Kept apart:** the office shares no budget, staff, systems, or premises with any covered body, with any office that brings charges, or with the forum deciding a case it investigated.
 - **Substitute when implicated:** where the office itself is implicated or conflicted, an independent substitute takes over under Subcore 6-A §8 (*No Self-Investigation*), and Subcore 19-F §7.3 (*Who Reviews the Reviewer*) applies.
 
 <a id="4-what-it-reviews"></a>

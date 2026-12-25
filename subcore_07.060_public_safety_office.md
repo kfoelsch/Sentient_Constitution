@@ -103,7 +103,6 @@ Under [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-enga
 The Public Safety Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
 - **Competency gate:** the gate covers safety engineering, occupational and public health, epidemiology, data protection, and statistical method, so that no single field sets how the office counts.
-- **Kept apart:** the office is kept apart from the Public Risk Office and the Public Information Office under *Apart from other Independent Bodies* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent). Its outcome data scores the Public Risk Office's warnings, so its decision-makers stay separate from that office's even where *Scaling* there applies, and the data rules of §6 (*Protecting and Sharing Safety Data*) still hold.
 
 <a id="4-collecting-safety-data"></a>
 ### 4. Collecting Safety Data

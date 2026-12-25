@@ -116,17 +116,8 @@ When each spending body runs its own procurement rules, specifications are easil
 
 The Public Contracting Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
-**Who sits:**
-
 - **Competency gate:** its competency gate covers public procurement law, cost engineering, lifecycle quality auditing, anti-capture investigation, and contract-incentive design.
-- **No stake:** no decision-maker, evaluator, or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise a bidding firm or its affiliates.
-- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every bidding firm and affiliate a decision-maker or evaluator dealt with during their term.
-
-**Free from pressure:**
-
-- **No direction:** no spending agency, bidder, assembly, or executive may direct the office's evaluations, awards, or ledger, or delay their publication.
-- **No removal for an award decision:** a member may be removed only for a published cause under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Removal*). Rejecting a bid, making an award that a spending agency did not want, or publishing a lifecycle-quality failure is never a cause.
-- **Not funded by bidders:** the office is funded solely on its protected public track, never from bidder filing fees, award commissions, or contractor payments.
+- **Named parties:** every bidding firm and its affiliates. *No stake* and *After leaving* also bind every evaluator.
 
 <a id="4-open-fair-bidding-and-materiality-tiers"></a>
 ### 4. Open Fair Bidding and Materiality Tiers

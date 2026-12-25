@@ -126,26 +126,27 @@ Subcore 7-L is the constitutional owner of **public administration of ordered re
 
 *In plain terms: this office meets every test for an Independent Body, receives protected funding tied to the remedy-parity floor, shares no decision-makers with enforcement or adjudicative benches, and cannot be punished for reporting backlogs or parity failures.*
 
-The Public Remedy and Restoration Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
+The Public Remedy and Restoration Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, and adds the two subsections below.
 
-**Who sits:**
+<a id="31-who-sits"></a>
+#### 3.1 Who Sits
+
+These rules cover who may sit, and whom they must stay independent of:
 
 - **Competency gate:** its published competency gate is set under [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) and [Subcore 11-A §4.2 Guarding against Gatekeeping](subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping). It covers:
   - restitution and escrow accounting, and remediation verification;
   - trauma-informed and survivor-safe intake, and supervised re-entry coordination; and
   - disability and substrate accessibility, and public-backlog measurement.
+- **Named parties:** every liable party, harmed party, and institution whose matter the office handles.
 - **No stake:** no staff member, verifier, or external supervisor with a [material stake](core_00.000_preamble.md#material-stake) in a liable party, a harmed party, a supervising placement, or an affected institution may handle that matter.
-- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every liable party, harmed party, and institution whose matter a decision-maker handled during their term.
 
-**Free from pressure:**
+<a id="32-also-for-this-office"></a>
+#### 3.2 Also for This Office
 
-- **No direction:** no enforcement agency, forum bench, assembly, or executive may direct how the office executes remedies, handles restoration and re-entry files, or reports parity and backlogs, or delay its reports.
-- **No removal for a decision:** a member may be removed only for a published cause under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Removal*). Publishing a remedy-parity failure, referring an unpaid order for enforcement, or certifying completed corrective steps for forum review is never a cause.
+These rules are special to this office:
+
 - **Not paid by volume:** its budget is funded on a protected public track governed by the [Chapter Thirteen §5.2 Remedy-Parity Funding Minimum](core_13.000_final_effect_restoration_enforcement.md#52-remedy-parity-funding-minimum), including a starting reserve whenever lock machinery is stood up. No part of its budget or staff pay may depend on the volume of locks imposed, fines collected, or restoration denials.
-
-**Also for this office:**
-
-- **Kept apart:** besides being kept apart from the other Independent Bodies under *Apart from other Independent Bodies* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), it shares no decision-makers, line supervision, or operational budget with [Chapter Nineteen Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement) agencies, or the adjudicative benches that review its files.
+- **Kept apart from enforcement:** the office shares no decision-makers, line supervision, or operational budget with [Chapter Nineteen Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement) agencies, or the adjudicative benches that review its files.
 
 <a id="4-post-order-remedy-execution-and-restitution-administration"></a>
 ### 4. Post-Order Remedy Execution and Restitution Administration

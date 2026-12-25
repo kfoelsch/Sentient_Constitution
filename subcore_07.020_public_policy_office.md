@@ -136,7 +136,7 @@ The office adds these rules for its seats, staff cooling-off, and evaluation fee
 
 - **Competency gate:** the gate covers evaluation methods, statistics, economics, and the social and ecological sciences, and at least one seat is held by a sentient with lived experience of the effects of public policy on those with least power.
 - **After leaving:** members and staff are bound by the cooling-off rules of [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) for any sponsor of a proposal they evaluated.
-- **Not paid for a result:** the office's published floor may not be cut in response to an evaluation. Any fee it charges follows §4.5 (*Evaluation at Cost*), so paying buys an evaluation, never a finding.
+- **Not paid for a result:** any fee it charges follows §4.5 (*Evaluation at Cost*), so paying buys an evaluation, never a finding.
 
 <a id="32-access-to-information"></a>
 #### 3.2 Access to Information

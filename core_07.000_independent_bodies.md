@@ -128,6 +128,15 @@ Where an official's decision can be overturned by a phone call, the public gets 
 
 A body is an **Independent Body** when this Constitution, or designated implementation text, names it as one by citing this section. The designating text states what the body does. It may add stronger requirements. It may not narrow the standard requirements.
 
+**What each office's own section holds:** the shared rules are stated once, in this chapter. The §3 (*Independence and Placement*) of each Independent Body subcore cites this section and adds only:
+
+- **Competency gate:** the fields its decision-makers must know, under [§3.3 Appointment by Sortition](#33-appointment-by-sortition);
+- **Named parties:** those outside the body with the most to gain from its work. The list is not complete, since the rules below cover every party the body deals with, named or not. Each named party counts as one the body decides about, so that:
+  - it may not direct, edit, or delay the body's work, under *No direction* in [§3.2 Independence from Control](#32-independence-from-control);
+  - it may not fund the body through fees, charges, or gifts, under *Not paid by those it deals with* in [§4.1 Setting the Floor](#41-setting-the-floor); and
+  - *No stake* and *After leaving* in [§6.6 Market-Moving Information, Gifts, and Conflicts](#66-market-moving-information-gifts-and-conflicts) apply to it; and
+- **Its own additions:** rules that go further than the shared ones or that only this body needs, such as a youth seat or a wider bar on holdings.
+
 **Standard requirements:** what each Independent Body must meet, and where it applies differently:
 
 - **Independence:** every Independent Body meets every requirement from [§3.2 Independence from Control](#32-independence-from-control) through [§3.6 Monitoring Its Own Work](#36-monitoring-its-own-work);
@@ -144,8 +153,9 @@ A body is an **Independent Body** when this Constitution, or designated implemen
 
 An Independent Body stands outside the control of those it deals with:
 
-- **Outside control:** it sits outside the [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) of every body or party it serves, funds, checks, measures, or decides about, and of the governing authority except for the budget powers that the designating text expressly gives.
-- **No override:** no one may direct the body in how it carries out its duties, and no act of the governing authority or anyone else may suspend any of the standard requirements, even in an emergency under [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action). Any emergency power that the designating text gives the body is its own, used by its own decision.
+- **Outside control:** it sits outside the [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) of every body or party it serves, funds, checks, measures, or decides about, and of the governing authority except for the budget powers that the designating text expressly gives;
+- **No direction:** no one may direct the body in how it carries out its duties, or direct, edit, or delay its findings, decisions, or publications; and
+- **No override:** no act of the governing authority or anyone else may suspend any of the standard requirements, even in an emergency under [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action). Any emergency power that the designating text gives the body is its own, used by its own decision.
 
 **Pattern evidence:** A removal, reassignment, pay change, or funding change that follows a decision, finding, or figure adverse to the party that made the change is evidence of interference. The party that made the change must show a lawful, published reason unrelated to that outcome.
 
@@ -197,7 +207,7 @@ Once seated, an Independent Body's decision-makers are protected and kept free o
 
 - **Removal:**
   - **Cause and challenge:** a decision-maker may be removed mid-term only for a published cause, through a removal pathway under [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways), and the removal is open to challenge.
-  - **Protected good-faith work:** removing, reassigning, or cutting the pay of any decision-maker or staff sentient because of a decision, finding, published figure, warning, forecast, dissent, or good-faith judgment that later proves wrong — or for declining to issue one — is barred. Errors in method are answered through open correction and audit under [§6.3 Open Work and Corrections](#63-open-work-and-corrections) and [§6.4 Audit and Challenge](#64-audit-and-challenge).
+  - **Protected good-faith work:** removing, reassigning, or cutting the pay of any decision-maker or staff sentient because of a decision, finding, published figure, measurement, warning, forecast, advice, dissent, or good-faith judgment that later proves wrong — or for declining to issue one — is barred. Errors in method are answered through open correction and audit under [§6.3 Open Work and Corrections](#63-open-work-and-corrections) and [§6.4 Audit and Challenge](#64-audit-and-challenge).
 - **Seats:** it publishes a seat map that places all four seats under [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) and [Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) for each of its materially binding acts.
 - **No dual roles:** under [Chapter Two §17.8 One Public Primary Role](core_02.050_governance_incentive_application.md#178-one-public-primary-role), no holder of a decision seat in the body may at the same time hold a Primary Role in another public institution, and never in a body it funds, checks, or measures, or hold a [material stake](core_00.000_preamble.md#material-stake) in a matter before it. No one may at the same time hold a seat in the Independent Body and a seat in any assembly, executive, or forum whose members are elected or drawn by that body.
 
@@ -290,7 +300,7 @@ The floor is set on its own track, apart from those the body checks:
 - **Own track:** its funding floor is set on its own published track, by a published formula tied to its duties, separate from the budgets of the bodies it serves, funds, checks, or measures;
 - **Not set by those it checks:** no body it funds, checks, measures, or decides about may set, reduce, delay, or condition its funding;
 - **Mutual checks:** where two Independent Bodies check or fund each other, neither sets the other's floor;
-- **Cycle protection:** its floor may not be reduced during a [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) except as a last resort under [§4.3 Shortfalls](#43-shortfalls), and a change to the formula takes effect no earlier than the next cycle;
+- **Cycle protection:** its floor may never be cut in response to its findings, decisions, or advice. It may not be reduced during a [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) except as a last resort under [§4.3 Shortfalls](#43-shortfalls), and a change to the formula takes effect no earlier than the next cycle;
 - **Funding integrity:** the funding-integrity floor of [Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*) applies to whoever funds it, whether or not the body decides for others;
 - **Not paid by those it deals with:** no part of the body's funding comes from fees, charges, or gifts from a body or party it serves, funds, checks, measures, or decides about, except where its designating text provides for operating income under *Self-funded bodies*; and
 - **Self-funded bodies:** a body paid from its own operating income under a published budget meets this requirement where no one may seize, redirect, or condition that income except by a published rule set in advance. It builds its reserve from that income.

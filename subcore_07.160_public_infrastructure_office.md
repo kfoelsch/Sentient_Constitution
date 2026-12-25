@@ -117,17 +117,9 @@ Elected assemblies face strong pressure to spend pro-cyclically: flush boom-time
 
 The Public Infrastructure Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
-**Who sits:**
-
 - **Competency gate:** its competency gate covers civil and systems engineering, lifecycle asset management, public finance, countercyclical economics, and open procurement integrity.
-- **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise a construction firm, engineering consultancy, materials supplier, or infrastructure operator bidding on or affected by the office's projects.
-- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every such firm or operator a decision-maker dealt with during their term.
-
-**Free from pressure:**
-
+- **Named parties:** every construction firm, engineering consultancy, materials supplier, and infrastructure operator bidding on or affected by the office's projects.
 - **No direction:** neither an assembly nor an executive may order the office to accelerate new starts during a verified boom, hold back triggered starts during a verified downturn, or divert its reserve to other spending.
-- **No removal for a throttle decision:** a member may be removed only for a published cause under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Removal*). Starting, holding, or releasing projects under the published throttle in a way that an assembly or executive dislikes is never a cause.
-- **Not paid by contractors:** no part of the office's funding comes from fees, charges, or gifts from a firm or operator bidding on or affected by its projects.
 
 <a id="4-public-asset-inventory-and-shovel-ready-shelf"></a>
 ### 4. Public Asset Inventory and Shovel-Ready Shelf
