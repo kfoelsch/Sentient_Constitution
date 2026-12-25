@@ -1750,8 +1750,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
 
-**Two thousand four hundred and seventh move (Clarify the water pollution example, custodian, asked in session, 2026-12-25, wording only).** Section 3 of the [revised manifesto](project/MANIFESTO_REVISED.md) now says that the factory pollutes the drinking water and residents pay for cleanup. No rule changed.
-
 **Two thousand four hundred and eighth move (Household purchasing power, custodian, asked in session, 2026-12-25, wording only).** Section 3 of the [revised manifesto](project/MANIFESTO_REVISED.md) asks whether households can afford food, transportation, utilities, care, and other necessities. It distinguishes changes in living costs from the deductions in the recession test. No rule changed.
 
 **Two thousand four hundred and ninth move (Make the challenge guide usable, custodian, asked in session, 2026-12-25, reader guidance only).** Rebuilt [E15](implementation/adoption/easy_entry/E15_cannot_find_the_door.md) around a first contact, urgent needs, and four common obstacles. Replaced the blank-header table with a link to the figures, added sample wording, and separated current options from proposed protections. No rule changed.
@@ -1900,5 +1898,7 @@ Committed.
 **Two thousand four hundred and fifty-fifth move (Draft Subcore 10-B standing records, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 1, 2, 3, 3.1, 4, 4.1, 4.2 of [Subcore 10-B](project/translation_drafts/2026-12-25/ch10b_standing_records/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand four hundred and fifty-sixth move (Never a weapon explained, custodian, asked in session, 2026-12-25, wording).** *Never a weapon* in [Subcore 7-Y §9.5 How It Stays Safe](subcore_07.250_public_health_office.md#95-how-it-stays-safe) now gives examples of what it rules out, says what is owed instead, and keeps room for honest concern. Committed.
+
+**Two thousand four hundred and fifty-seventh move (Draft Subcore 10-B standing records, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 4.3, 4.4, 4.5, 4.6, 4.7, 4.7.1, 4.7.2, 4.7.3, 5, 5.1, 5.2 of [Subcore 10-B](project/translation_drafts/2026-12-25/ch10b_standing_records/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Next file:** [README.md](README.md)

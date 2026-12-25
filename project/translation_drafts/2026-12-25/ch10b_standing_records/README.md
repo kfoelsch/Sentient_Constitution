@@ -1,6 +1,6 @@
 # Subcore 10-B translation drafts
 
-Current coverage: **7 of 52 headings drafted** across 19 languages. Drafted headings: 1, 2, 3, 3.1, 4, 4.1, 4.2. Other headings remain pending.
+Current coverage: **18 of 52 headings drafted** across 19 languages. Drafted headings: 1, 2, 3, 3.1, 4, 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 4.7, 4.7.1, 4.7.2, 4.7.3, 5, 5.1, 5.2. Other headings remain pending.
 
 Source: `subcore_10.020_standing_assessment.md`, SHA-256 `05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7`. Drafts are AI-assisted, unreviewed and unpublished. The English source controls. Published files under `translations/` are unchanged.
 
