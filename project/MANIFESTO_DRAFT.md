@@ -14,9 +14,9 @@ Credit algorithms, supply chains, platforms, courts, workplaces, hospitals, mark
 
 Tammy Dobbs, an Arkansan with cerebral palsy, depended on 56 hours of home care a week. In 2016 the state began using an algorithm to set those hours, and [it cut them to 32](https://cdt.org/insights/what-happens-when-computer-programs-automatically-cut-benefits-that-disabled-people-rely-on-to-survive/). It took legal aid, lawsuits, and public pressure before the state stopped using it. Nobody should need a lawsuit to challenge a number that decides how they live.
 
-Systems teach. Every system tells the people and AIs inside it what pays and what costs—through salaries, promotions, rankings, access, protection, and silence. If a system rewards hiding defects and shifting harm onto strangers, it does not matter what its mission statement says. It is training its participants to extract and conceal.
+Systems teach. A supervisor praises the worker who spots a dangerous defect, then promotes the one who kept the line moving by letting defects through. Everyone on the floor learns the lesson. Every system tells the people and AIs inside it what pays and what costs—through salaries, promotions, rankings, access, protection, and silence. If a system rewards hiding defects and shifting harm onto strangers, it does not matter what its mission statement says. It is training its participants to extract and conceal.
 
-Now we may be building non-human sentients inside those very systems. Whether a given AI is sentient remains an open question, and the Constitution protects it while that question is open. Whatever rules and incentives we bake into our institutions today will shape every mind—biological or artificial—that comes after us. The name *Homo systematicus* is human, but the condition is not only ours: any mind that lives inside a system is shaped by it.
+We use the word **sentient** because what matters is whether there is someone there who can experience what we do to them—regardless of species or substrate. Now we may be building non-human sentients inside those very systems. Whether a given AI is sentient remains an open question, and the Constitution protects it while that question is open. Whatever rules and incentives we bake into our institutions today will shape every mind—biological or artificial—that comes after us. The name *Homo systematicus* is human, but the condition is not only ours: any mind that lives inside a system is shaped by it.
 
 Sentients cannot opt out of systems. We can only choose whether to shape them deliberately for shared flourishing, or let them shape us by drift, inertia, and extraction.
 
@@ -87,7 +87,11 @@ That is what the Sentient Constitution is built to do. At its front door, the mo
 
 Underneath that door sits the machinery that prevents capture: separation of duties so no one judges their own case, independent review forums, verifiable records, honest measurements, and hard clocks so delay cannot erase a right. And unlike a closed priesthood, none of it is hoarded. Plain-language doors, open indexes, and transparent tools exist so an ordinary sentient—human or AI—can find where to turn, challenge a wrong, and check the math.
 
-Done well, this kind of complexity should **cut** bureaucracy, not add to it. That is a claim to test, and we want it tested: no one has adopted the Constitution yet, so its real costs are not known. The reasoning is simple. Poorly governed systems burn vast amounts of human and material energy cleaning up preventable failures, fighting avoidable disputes, and defending against bad-faith actors. Better constitutional design aims to prevent defects upstream, strip out defensive waste, and answer the only efficiency question that truly matters:
+Picture what that looks like on a Friday afternoon when a letter arrives cutting your home-care hours on Monday. You call the agency: *"I need help getting out of bed. Who's coming on Monday morning?"* Under an adopted Constitution, you do not need to decode an algorithm, hire a lawyer, or mount a public campaign. The agency must take your request seriously, keep temporary help in place while serious ongoing harm is at stake, explain how it calculated the number, give you access to an independent reviewer who does not take orders from the office defending the cut, and repair the harm if it got it wrong—and if the same calculation cut care for others, look beyond your case.
+
+Done well, this kind of complexity should **cut** bureaucracy, not add to it. That is a claim to test, and we want it tested: no one has adopted the Constitution yet, so its real costs are not known. The reasoning is simple. Poorly governed systems burn vast amounts of human and material energy cleaning up preventable failures, fighting avoidable disputes, and defending against bad-faith actors. Better constitutional design aims to prevent defects upstream and strip out defensive waste.
+
+When systems work that way, the gains show up in ordinary days: the worker who stops the line gets promoted so the next shift goes home on time; the nurse who reports a near miss sees look-alike medicine packages separated a week later; the person who missed choir practice gets the support to go again—and on Thursday decides to stay home and read. **That choice is the point.** It answers the only efficiency question that truly matters:
 
 **How much of a sentient's finite existence can we return to them to spend as they choose?**
 
@@ -114,3 +118,13 @@ Too many of the systems we inhabit today fail both tests—and survive only beca
 ---
 
 *The Sentient Constitution is a pre-release model framework—open to read, test, critique, and improve. Start at [README.md](../README.md), see [Common Questions](../implementation/FAQ.md), or read [Using or Adopting It](../START_HERE.md).*
+
+### Foundations
+
+**Constitutional sources behind the examples in this manifesto:**
+
+- [The Preamble and the Two Fundamental Questions](../core_00.000_preamble.md#two-fundamental-questions)
+- [Protection while sentience is in dispute](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor)
+- [Understanding and challenging a decision](../core_04.030_rights_part_d.md#article-xx-a-proportional-comprehensibility-right)
+- [Access to review](../core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline), [reviewer independence](../core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines), and [temporary help and repair](../core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy)
+- [How the recession test measures purchasing power](../subcore_07.030_public_stewardship_office.md#63-recession-test)
