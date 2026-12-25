@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2328
+# Archived doc_architecture move history: moves 2296–2329
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -56,3 +56,5 @@ No duty changed.
 **Two thousand three hundred and twenty-sixth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article XII-B: Non-Imposition and Consent in Association](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_020_rights_part_c/article-xii-b-non-imposition-and-consent-in-association/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
 
 **Two thousand three hundred and twenty-eighth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article VII: Self-Ownership](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_010_rights_part_b/article-vii-self-ownership/ar.md), [Article XXXII: Constitutional Evolution and Non-Entrenchment](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_060_rights_part_g/article-xxxii-constitutional-evolution-and-non-entrenchment/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
+
+**Two thousand three hundred and twenty-ninth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article XII-C: Collective Harm Boundary and Enforcement Interface](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_020_rights_part_c/article-xii-c-collective-harm-boundary-and-enforcement-interface/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.

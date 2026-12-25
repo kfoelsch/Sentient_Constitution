@@ -620,7 +620,7 @@ A system moves up when it comes to meet the test of a higher system class. No se
 
 *In plain terms: the higher the system class, the deeper the evaluation.*
 
-Systems must undergo **continuous or regularly scheduled** evaluation sufficient to detect material changes within timeframes appropriate to system class and risk profile. In [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) (SAC), whole-system evaluation under **[Subcore 8-B §§4–6](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation)** (*Whole-System Certification Evaluation*, *Evaluations Where Implicated*, and *Rights-Floor and Domain Evaluations*) is:
+Systems must undergo **continuous or regularly scheduled** evaluation. It must be sufficient to detect material changes to the system's risk, impact, or dependency, including those listed in [§8.3 When to Reassess a System's Class](#83-when-to-reassess-a-systems-class), within timeframes appropriate to system class and risk profile. In [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) (SAC), whole-system evaluation under **[Subcore 8-B §§4–6](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation)** (*Whole-System Certification Evaluation*, *Evaluations Where Implicated*, and *Rights-Floor and Domain Evaluations*) is:
 
 - **mandatory at full depth** for **Class A**, **Class B**, and **Class C**
 - **mandatory but proportionate** for **Class L** (including a lighter default schedule and simplified records where permitted), and done before classification, governance, limitation, or compliance claims stand
