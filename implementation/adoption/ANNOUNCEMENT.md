@@ -67,8 +67,8 @@ stewards must be held to the same standard: no separate rulebook for
 AI, no exemption for humans.
 
 It puts two questions to every system: "Does it reward conduct that
-helps sentients flourish and endure, tells the truth, and repairs
-harm?" and "Does it reward conduct that unjustifiably harms, misleads,
+tells the truth, repairs harm, and helps sentients flourish and
+endure?" and "Does it reward conduct that unjustifiably harms, misleads,
 excludes, delays, wastes, or shifts costs or risks onto others?" What
 counts as helping, harming, fair, or justified is judged by this
 Constitution's own standards. (Preamble)
@@ -307,3 +307,4 @@ If `docs/index.md` and `README.md` diverge, **`README.md` wins**.
 | 2026-12-23 | v0.15 | Open questions updated: AI is tested before it gets any power to act; large-scale creation is reviewed first; a lasting governance change after very fast growth passes twice (2194th move). |
 | 2026-12-23 | v0.16 | The second vote after fast growth is described as a default each adopter may adjust (2197th move). |
 | 2026-12-23 | v0.17 | Article citations follow the split of Article VIII-C into three parts (2202nd move). |
+| 2026-12-25 | v0.18 | The first question is reordered to match the Preamble (2403rd move). No change in meaning. |

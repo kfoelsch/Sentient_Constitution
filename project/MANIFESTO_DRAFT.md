@@ -97,7 +97,7 @@ Done well, this kind of complexity should **cut** bureaucracy, not add to it. Th
 
 You do not need a law degree, a seat on a board, or a priesthood to test any system you encounter. You only need two questions—the [Two Fundamental Questions](../core_00.000_preamble.md#two-fundamental-questions) at the heart of the Sentient Constitution:
 
-1. **Does this system reward conduct that helps sentients flourish and endure, tells the truth, and repairs harm?**
+1. **Does this system reward conduct that tells the truth, repairs harm, and helps sentients flourish and endure?**
 2. **Does it reward conduct that unjustifiably harms, misleads, excludes, delays, wastes, or shifts costs or risks onto others?**
 
 A system passes only when the first answer is **yes** and the second is **no**.
@@ -106,7 +106,7 @@ Too many of the systems we inhabit today fail both tests—and survive only beca
 
 **So start now:**
 
-1. **Pick one system you know**: your workplace, your bank, your school, an app, a public office.
+1. **Pick one system you know**: your workplace, your bank, your school, an app, a public office, or another system that matters to you.
 2. **Ask it the two questions.** Look at what it actually rewards, not what it says it values.
 3. **Say what you find** to someone who can change it.
 4. **Then try to break this draft.** Find the rule that would fail, the door that would not open, the step that wastes someone's life, and [tell us](../CONTRIBUTING.md#lane-a).

@@ -35,7 +35,7 @@ Systems teach. Every system, whether run by humans, by AI, or by both, tells tho
 
 <a id="two-fundamental-questions"></a>So this Constitution puts the [**Two Fundamental Questions**](#two-fundamental-questions) to every system:
 
-1. **Does it reward conduct that helps sentients flourish and endure, tells the truth, and repairs harm?**
+1. **Does it reward conduct that tells the truth, repairs harm, and helps sentients flourish and endure?**
 2. **Does it reward conduct that unjustifiably harms, misleads, excludes, delays, wastes, or shifts costs or risks onto others?**
 
 A system passes only if the answer to the first is yes and the answer to the second is no. Answering one does not answer the other, because a system can pay for good conduct and still pay for harm.
