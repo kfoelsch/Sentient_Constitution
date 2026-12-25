@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2359
+# Archived doc_architecture move history: moves 2296–2360
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -113,3 +113,10 @@ No other duty changed.
 - **Matching text:** [Subcore 2-A §5](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), CS-4.345 §7, and [Subcore 8-B §4.5](../subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class) state or test the new duties. The monitoring duties of Institutions did not change.
 
 **Two thousand three hundred and fifty-ninth move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article IX-C: Truthful Publication and High-Impact Publication Limits](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_010_rights_part_b/article-ix-c-truthful-publication-and-high-impact-publication-limits/ar.md), [Article X-D: Inclusion and Exclusion Challenge Rights](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_010_rights_part_b/article-x-d-inclusion-and-exclusion-challenge-rights/ar.md), [Article XXIX-B: Restriction Floors](../project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_050_rights_part_f/article-xxix-b-restriction-floors/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
+
+**Two thousand three hundred and sixtieth move (Send audit information to the Public Audit Office automatically, and bar its staff from trading in what it audits, custodian, asked in session, 2026-12-24).** The custodian asked for audited information to flow to the office automatically, and for trading rules if none existed:
+
+- **Feed:** [Subcore 7-G §4.2](../subcore_07.070_public_audit_office.md#42-automatic-audit-information) now requires an automatic, unfiltered feed of monitoring results and audit findings from every System and Institution of Class A, B, or C. Chapter Seven §6.2.1 already had the general feed rule. The office still only verifies and refers.
+- **Trading:** [Chapter Seven §6.6](../core_07.000_independent_bodies.md#66-market-moving-information-gifts-and-conflicts) already barred trading on non-public information for everyone, and holdings for decision-makers and senior staff. [Subcore 7-G §3](../subcore_07.070_public_audit_office.md#3-independence-and-placement) now bars holding and trading for everyone who works for the office, including through others and through the cooling-off period.
+- **Order:** Subcore 7-G §4 is split into §4.1 to §4.3, with the figures and methods unchanged.
+- **Matching text:** Subcores 2-A, 8-A, 8-B, and 9-A point to the feed or test it.
