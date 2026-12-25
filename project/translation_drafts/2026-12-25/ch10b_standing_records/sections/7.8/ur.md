@@ -7,15 +7,15 @@
 
 <a id="78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record"></a>
 
-#### 7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record
+#### 7.8 جب کوئی نظام یا ادارے کا منشور ریکارڈ پر لاگو نہ ہو، متبادل
 
-Where no System Charter or Institutional Charter covers the system, institution, or business the Standing Record concerns, as with a body below the Class L line that has published none, the institution's published seat placement under **CI-6.205 §2** (*Functional Separation and Seat Placement*) governs:
+جب نظام، ادارے یا کاروبار پر کوئی منشور لاگو نہ ہو، جیسے درجہ L سے نیچے ایسا ادارہ جس نے کوئی منشور شائع نہ کیا ہو، تو **CI-6.205 §2** (*عملی علیحدگی اور نشست کی جگہ*) کے تحت ادارے کی شائع شدہ نشست کی تعیین لاگو ہے
 
-- **Published seat placement:**
-  - **Record-opening authority:** The office named to hold the Verify-or-Authorize seat for the system, institution, or business the Standing Record concerns. That office verifies the factual basis and authorizes the entry ([§7.2 Named Record-Opening Authority](#72-named-record-opening-authority)); it does not enter or hold the Standing Record.
-  - **Custodian:** The office named to hold the Record seat.
-  - **Initiating seat excluded:** Neither may be the office holding the Initiating seat for the system concerned.
-- **Gaps:**
-  - **No published seat placement either:** The Standing Record routes to independent verification under *No self-custody* above, or, for informal and small-scope records, to the relying body under *Informal and small-scope records* next.
-  - **Stewards:** A steward who is asked to fill a seat that the published seat placement does not give them follows the *Stewards* rule in [§7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed): they decline the seat, name the request and the gap in the log, and keep their other duties. They send the Standing Record to the office the published seat placement names or, where it names none, by the route in *No published seat placement either* above.
+- **شائع شدہ نشست کی تعیین:**
+  - **ریکارڈ کھولنے کا مجاز:** متعلقہ نظام، ادارے یا کاروبار کے لیے تصدیق یا اجازت نشست کا نامزد دفتر۔ وہ حقائق کی بنیاد کی تصدیق اور اندراج کی اجازت دیتا ہے ([§7.2 ریکارڈ کھولنے کا نامزد مجاز](#72-named-record-opening-authority))، خود ریکارڈ درج یا تحویل نہیں کرتا۔
+  - **نگران:** ریکارڈ نشست کے لیے نامزد دفتر۔
+  - **ابتدائی نشست خارج ہے:** دونوں میں سے کوئی بھی متعلقہ نظام کی ابتدائی نشست رکھنے والا دفتر نہیں ہو سکتا۔
+- **خلا:**
+  - **شائع شدہ نشست کی تعیین بھی نہیں:** *اپنی نگرانی نہیں* کے تحت ریکارڈ آزاد تصدیق کو یا غیر رسمی اور محدود ریکارڈ کے لیے اگلے قاعدے کے تحت اس پر انحصار کرنے والے ادارے کو جاتا ہے۔
+  - **نگہبان:** جسے شائع شدہ تعیین میں نہ دی گئی نشست بھرنے کو کہا جائے وہ [§7.7 جب نظام یا ادارے کا چارٹر نشست بے نام چھوڑے](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed) کے *نگہبان* قاعدے کے مطابق نشست رد کرتا، درخواست اور خلا درج کرتا اور دوسرے فرائض رکھتا ہے۔ ریکارڈ نامزد دفتر کو یا نامزدگی نہ ہو تو *شائع شدہ نشست کی تعیین بھی نہیں* کے راستے بھیجتا ہے۔
 

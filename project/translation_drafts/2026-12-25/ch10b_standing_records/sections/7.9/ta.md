@@ -7,20 +7,20 @@
 
 <a id="79-informal-and-small-scope-records"></a>
 
-#### 7.9 Informal and Small-Scope Records
+#### 7.9 முறைசாரா மற்றும் சிறு வரம்புப் பதிவுகள்
 
-Separation of duties scales with material stake, not with formality ([Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)).
+கடமைகளின் பிரிப்பு முறைமைக்கேற்ப அல்ல, பொருளுள்ள விளைவுக்கேற்ப அளவுபடும் ([ஆறாம் அத்தியாயம் §3 நான்கு இட அரசியலமைப்புத் தேவை](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)).
 
-The full rules, with worked examples, are in [Subcore 10-A §6 Informal and Small-Scope Records](subcore_10.010_standing_record_event_types_fields_custody.md#6-informal-and-small-scope-records). Their guarantees are:
+செயல்முறை எடுத்துக்காட்டுகளுடன் முழு விதிகள் [துணைப்பிரிவு 10-A §6 முறைசாரா மற்றும் சிறு வரம்புப் பதிவுகள்](subcore_10.010_standing_record_event_types_fields_custody.md#6-informal-and-small-scope-records) இல் உள்ளன. அவற்றின் உத்தரவாதங்கள்
 
-- **Who counts and who verifies:**
-  - **Informal work counts:** unpaid, peer-organized, mutual-aid, care, maintenance, repair, teaching, and community-stewardship work is recognized on equal standards.
-  - **Any independent relying body may verify:** the verify seat is satisfied by any independent body with published authority to rely on the Standing Record, not by how formal it is; where no such body is available, the Standing Record goes to a forum under [§4.7 Forum Boundary](#47-forum-boundary).
-  - **No group needed:** a sentient acting alone may seek a record of their own contribution, and a group without a System Charter or Institutional Charter, or one that is not an Institution, does not block its members.
-- **Inputs and seats:**
-  - **Own materials are inputs:** a claimant's own account, logs, and photos, and a member's statement about another member's share of the work, are inputs and never verification.
-  - **Seats stay separate:** no one both verifies and holds the same Standing Record, and neither seat may be a claimant or inside a claimant's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line); the same holds for a violation Standing Record in an informal setting.
-- **Limits:**
-  - **No formal-institution bar:** requiring verification by a formal institution an informal group cannot reach, where an independent relying body is available, is the arbitrary-gatekeeping pattern of [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances).
-  - **Silence is still the default:** none of this requires a Standing Record to exist. Under [§4.2 Silence Is the Default](#42-silence-is-the-default), informal work is not recorded because it could be, and separation of duties binds only once a Standing Record is sought.
+- **எது கணக்கிடப்படுகிறது, யார் சரிபார்க்கிறார்கள்:**
+  - **முறைசாராப் பணியும் கணக்கில் வரும்:** ஊதியமற்ற, சகாக்கள் ஒருங்கிணைத்த, பரஸ்பர உதவி, பராமரிப்பு, பராமரித்தல், பழுதுநீக்கம், கற்பித்தல், சமூகப் பொறுப்புப் பணிகள் சம அளவுகோல்களில் அங்கீகரிக்கப்படுகின்றன.
+  - **சார்ந்துள்ள எந்தச் சுயாதீன அமைப்பும் சரிபார்க்கலாம்:** பதிவைச் சார்ந்திருக்க வெளியிடப்பட்ட அதிகாரமுள்ள சுயாதீன அமைப்பு அதன் முறைமையைப் பொருட்படுத்தாமல் சரிபார்ப்பு இடத்தை நிறைவேற்றலாம். அத்தகைய அமைப்பு இல்லாவிட்டால் [§4.7 மன்ற எல்லை](#47-forum-boundary) கீழ் மன்றத்திற்குச் செல்லும்.
+  - **குழு தேவையில்லை:** தனியாகச் செயல்படும் உணர்வுள்ள உயிர் தன் பங்களிப்பின் பதிவைக் கோரலாம். சாசனமற்ற அல்லது நிறுவனமாக இல்லாத குழு அதன் உறுப்பினர்களைத் தடுக்காது.
+- **உள்ளீடுகளும் இடங்களும்:**
+  - **சொந்தப் பொருட்கள் உள்ளீடுகள்:** உரிமைகோருபவரின் விவரிப்பு, பதிவேடுகள், புகைப்படங்கள் மற்றும் மற்ற உறுப்பினரின் பணிப் பங்கு குறித்த உறுப்பினரின் கூற்று உள்ளீடுகளே, சரிபார்ப்பல்ல.
+  - **இடங்கள் தனித்தனியாக இருக்கும்:** ஒரே பதிவை எவரும் சரிபார்த்துக் காக்கக்கூடாது. இரு இடங்களிலும் உரிமைகோருபவரோ அவரது [பொருளுள்ள கட்டுப்பாட்டுச் சங்கிலி](definitions/governance_architecture.md#defa-s48-material-control-line) க்குள் உள்ளவரோ இருக்கக்கூடாது. முறைசாரா மீறல் பதிவுக்கும் இதே விதி.
+- **வரம்புகள்:**
+  - **முறையான நிறுவனத் தடையில்லை:** சுயாதீனமாகச் சாரும் அமைப்பு இருக்கையில் முறைசாராக் குழுவால் அணுக முடியாத முறையான நிறுவனத்தின் சரிபார்ப்பைக் கோருவது [பதினொன்றாம் அத்தியாயம் §3.2 திறன் தடைகளும் அனுமதிகளும்](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) இன் தன்னிச்சையான நுழைவுத் தடையாகும்.
+  - **அமைதியே இயல்புநிலை:** பதிவு இருக்கவேண்டுமென்று இவை கோருவதில்லை. [§4.2 அமைதியே இயல்புநிலை](#42-silence-is-the-default) கீழ் பதிவு செய்ய முடியும் என்பதற்காக முறைசாராப் பணி பதிவாகாது. நிலைப் பதிவு கோரப்பட்ட பின்னரே கடமைப் பிரிப்பு கட்டுப்படுத்தும்.
 

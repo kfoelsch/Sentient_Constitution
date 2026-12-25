@@ -7,12 +7,12 @@
 
 <a id="45-verified-input-gate"></a>
 
-#### 4.5 Verified-Input Gate
+#### 4.5 सत्यापित-निवेश द्वार
 
-The gate works as follows:
+द्वार इस प्रकार काम करता है:
 
-- Any decision that affects standing, trust, role, recognition, or eligibility for recognition may use only verified inputs from the relevant **contribution Standing Records** or **violation Standing Records**.
-- Allegations, unadjudicated claims, provisional routing tags, intake-only narratives, and other dispute-phase material do not supply contribution nature or violation nature for standing by themselves.
-- A verified input is a **standing finding**: a verified contribution finding (Axis I) or a verified violation finding (Axis II).
-- Contribution and violation findings stay in separate Standing Records (see **section 4.1**).
+- प्रस्थिति, विश्वास, भूमिका, मान्यता या मान्यता पात्रता को प्रभावित करने वाला निर्णय केवल संबंधित सत्यापित **योगदान प्रस्थिति अभिलेख** या **उल्लंघन प्रस्थिति अभिलेख** के निवेश ले सकता है।
+- आरोप, अनिर्णीत दावे, अस्थायी मार्ग टैग, केवल प्रवेश के वृत्तांत और अन्य विवाद सामग्री अपने आप प्रस्थिति के लिए योगदान या उल्लंघन का स्वरूप नहीं देती।
+- सत्यापित निवेश एक **प्रस्थिति निष्कर्ष** है, सत्यापित योगदान निष्कर्ष (अक्ष I) या सत्यापित उल्लंघन निष्कर्ष (अक्ष II)।
+- योगदान और उल्लंघन निष्कर्ष अलग प्रस्थिति अभिलेखों में रहते हैं (देखें **खंड 4.1**)।
 

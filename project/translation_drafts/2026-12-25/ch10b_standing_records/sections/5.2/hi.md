@@ -7,13 +7,13 @@
 
 <a id="52-violation-event-types"></a>
 
-#### 5.2 Violation Event Types
+#### 5.2 उल्लंघन घटना प्रकार
 
-**Qualification rule:** A violation event type requires a verified violation finding that remains traceable, bounded, auditable, and contestable under **Subcores 3-A to 3-C**.
+**योग्यता नियम:** उल्लंघन घटना प्रकार के लिए सत्यापित उल्लंघन निष्कर्ष चाहिए जो **उपमूल 3-A से 3-C** के तहत पता लगाने योग्य, सीमित, लेखापरीक्षा योग्य और चुनौती योग्य रहे।
 
-- Allegations, provisional tags, forum narratives, and intake labels may support routing or triage, but they do not complete Question 1.
-- Positive contribution does not offset, excuse, undo, or relabel a verified violation.
+- आरोप, अस्थायी टैग, मंच कथन और प्रवेश लेबल मार्गनिर्देशन या प्राथमिक छँटाई में सहायक हो सकते हैं, पर प्रश्न 1 पूरा नहीं करते।
+- सकारात्मक योगदान सत्यापित उल्लंघन की भरपाई, क्षमा, उलट या पुनर्नामकरण नहीं करता।
 
-The table of common routes of verified loss, danger, or duty failure, with the Tetrad legs and aims each bears on, is in [Subcore 10-A §3.2 Violation Event Types](subcore_10.010_standing_record_event_types_fields_custody.md#32-violation-event-types). More than one route may apply to the same Standing Record.
+सत्यापित हानि, खतरे या कर्तव्य विफलता के सामान्य मार्गों की तालिका और संबंधित चतुष्टय अंग तथा लक्ष्य [Subcore 10-A §3.2 Violation Event Types](subcore_10.010_standing_record_event_types_fields_custody.md#32-violation-event-types) में हैं। एक ही अभिलेख पर कई मार्ग लागू हो सकते हैं।
 
 

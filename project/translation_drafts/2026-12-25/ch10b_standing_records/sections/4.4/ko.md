@@ -7,39 +7,39 @@
 
 <a id="44-linked-standing-records-and-no-offset-bridge"></a>
 
-#### 4.4 Linked Standing Records and No-Offset Bridge
+#### 4.4 연결 지위 기록과 상쇄 금지
 
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">참조 경로</span></strong></summary>
 
-- Upstream: [§4.1](#41-standing-records-kinds-and-subjects) (*separate contribution and violation records*).
-- Downstream:
-  - **In this file:**
-    - [§4.5](#45-verified-input-gate) (*verified-input gate*);
-    - [§4.7](#47-forum-boundary) (*forum boundary*);
-    - [§6.2](#62-related-standing-record-cross-references) (*cross-references*);
-  - **Later questions:**
-    - [Subcore 10-D §3](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it) through [Subcore 10-D §8 Question 2 measurement](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes); and
-    - [Subcore 10-F Standing Integration](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*Question 3*).
-- Read with: [Subcore 10-F — Standing integration](subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continuity) (S10-F) (*non-waiver and linked-record integration*); [Chapter Eleven §3.2 — Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2); [Chapter Twelve §3.2 — Standing locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (12.000 §3.2).
+- 상위 참조: [§4.1](#41-standing-records-kinds-and-subjects) (*별도 기여 및 위반 기록*).
+- 하위 참조:
+  - **이 파일에서:**
+    - [§4.5](#45-verified-input-gate) (*검증 입력 관문*);
+    - [§4.7](#47-forum-boundary) (*포럼 경계*);
+    - [§6.2](#62-related-standing-record-cross-references) (*교차 참조*);
+  - **후속 질문:**
+    - [Subcore 10-D §3](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it) 부터 [Subcore 10-D §8 Question 2 measurement](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes); and
+    - [Subcore 10-F Standing Integration](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*질문 3*).
+- 함께 읽기: [Subcore 10-F — Standing integration](subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continuity) (S10-F) (*면제 불가와 연결 기록 통합*); [Chapter Eleven §3.2 — Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2); [Chapter Twelve §3.2 — Standing locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (12.000 §3.2).
 
 </details>
 
 <br>
 
 
-**The core rule:** verified **contribution Standing Records** and verified **violation Standing Records** are kept separately under **section 4.1**. Each contribution or violation finding must rest on its own supported facts in its own Standing Record. Analysis and supporting materials must keep the two record paths separately traceable. No single entry or linked set is a net score, blended score, or tradeoff.
+**핵심 규칙:** 검증된 **기여 지위 기록**과 **위반 지위 기록**은 **4.1절**에 따라 분리한다. 각 판단은 자체 기록의 뒷받침된 사실에 근거해야 한다. 분석과 자료는 두 경로를 각각 추적 가능하게 해야 한다. 단일 항목이나 연결 집합은 순점수, 혼합 점수 또는 상쇄가 아니다.
 
-- **Violation Standing Records and standing locks:**
-  - Under Chapter Twelve, applicable **standing locks** drawn from violation Standing Records may limit standing, restrict role eligibility, or affect remedy access while a verified violation remains unresolved.
-  - Standing locks must not wipe away verified positive contribution recorded in contribution Standing Records.
-  - Unresolved verified violations are not time-discounted by mere passage of time.
-  - Verified violations must not rewrite unrelated contribution Standing Records into a false negative reputation file.
-- **Contribution Standing Records and competency clearances:**
-  - Verified contribution may support applicable **competency clearances** against published **competency bars** and support trust-, role-, or recognition-linked eligibility where current and role-relevant.
-  - Verified contribution must not offset, average down, excuse, or relabel a verified violation finding.
-  - Help given after a violation may be credited as restitution under [Chapter Twelve §3.1.2 Remedy](core_12.000_violation_consequences.md#312-remedy). The credit reduces the remedy still owed. It does not offset, average down, excuse, or relabel the violation finding.
-  - Gate satisfaction does not waive any applicable standing lock.
+- **위반 지위 기록과 잠금:**
+  - 제12장에 따라 위반 기록에서 나온 해당 **지위 잠금**은 검증 위반이 미해결인 동안 지위, 역할 자격 또는 구제 접근을 제한할 수 있다.
+  - 지위 잠금은 기여 기록에 적힌 검증된 긍정 기여를 지워서는 안 된다.
+  - 미해결 검증 위반은 단순히 시간이 지났다고 감경되지 않는다.
+  - 검증 위반은 무관한 기여 기록을 허위 부정 평판 파일로 다시 써서는 안 된다.
+- **기여 지위 기록과 역량 허가:**
+  - 검증 기여는 공표된 **역량 제한**에 대한 해당 **역량 허가**와 현재 역할에 관련된 신뢰, 역할 또는 인정 연계 자격을 뒷받침할 수 있다.
+  - 검증 기여는 검증 위반 판단을 상쇄하거나 평균을 낮추거나 면책하거나 다시 표기해서는 안 된다.
+  - 위반 후 제공한 도움은 [Chapter Twelve §3.1.2 Remedy](core_12.000_violation_consequences.md#312-remedy)에 따라 원상회복으로 인정될 수 있다. 남은 구제 의무는 줄지만 위반 판단을 상쇄하거나 낮추거나 면책하거나 다시 표기하지 않는다.
+  - 관문 충족은 적용되는 지위 잠금을 면제하지 않는다.
 
-**The only exception:** If a violation finding itself disproves a claimed contribution — for example, if evidence shows you didn't actually do what your contribution record claims — then the linked contribution Standing Record can be corrected or removed through the proper evidence and review process, with the required cross-reference under **section 6.2**. But the violation does not automatically erase unrelated help recorded in separate contribution Standing Records.
+**유일한 예외:** 위반 판단 자체가 주장된 기여를 반증할 경우, 예컨대 기록이 주장하는 일을 실제로 하지 않았다는 증거가 있으면 적절한 증거 및 검토 절차로 연결 기여 기록을 정정하거나 제거할 수 있고 **6.2절**의 교차 참조가 필요하다. 위반은 별도 기록의 무관한 도움을 자동으로 지우지 않는다.
 

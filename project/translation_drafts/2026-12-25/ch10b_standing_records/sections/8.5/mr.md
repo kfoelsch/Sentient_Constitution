@@ -7,24 +7,24 @@
 
 <a id="85-physical-backup-and-certified-copies"></a>
 
-#### 8.5 Physical Backup and Certified Copies
+#### 8.5 भौतिक पर्यायी प्रत व प्रमाणित प्रती
 
-A Standing Record outlasts the system that first held it, and the sentient it is about has a stake in being able to hold it.
+स्थान नोंद प्रथम ती सांभाळणाऱ्या प्रणालीपेक्षा अधिक टिकते आणि तिच्याशी संबंधित संवेदनशील जीवाला ती स्वतः सांभाळता येण्यात हित आहे.
 
-- **High-slot Standing Records are Essential Records:** A Standing Record at slot 5 or above on the Contribution Axis or the Violation Axis ([Subcore 10-D §6.1 Table 1 — Slot Display Labels](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)) is an [Essential Record](definitions/forums_and_routing.md#defa24-essential-record).
-  - **When:** Its record custodian arranges a physical backup of each version in which the Standing Record sits at slot 5 or above, starting with the version that first assigns the slot ([§6.4 Versioning](#64-versioning)). The system does this by rule and no one makes a separate request.
-  - **Where:** The physical backups are held as Essential Record backups under [Subcore 17-D §4 Retention Classes and Physical Backup](subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup): at least three separate places in different regions, with different custodians. The record custodian does not hold them, and neither does anyone in the subject's or the record custodian's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) ([§7.4 No Self-Custody](#74-no-self-custody)).
-  - **What stays the same:** The record custodian still holds the working Standing Record under [§7.3 Record Custodian](#73-record-custodian). Only the backup is held elsewhere.
-- **Certified copy on request:** Any sentient may ask the record custodian for a certified physical copy of each Standing Record about them, at any slot.
-  - **The copy and its cost:**
-    - **What it is:** A true copy of the current version on paper or other durable physical media, with its version, date, and hash, certified by the record custodian as a true copy.
-    - **At cost:** The record custodian may charge no more than the actual cost of making, certifying, and delivering the copy, and nothing else. Cost may not be used to discourage or delay the request, or to make it depend on anything else.
-    - **Waiver:** The record custodian waives the cost for any sentient who says they cannot pay. The sentient's statement is enough: no proof of means, no hearing, and no repayment term. The body that keeps the Standing Record bears the cost and may not recover it from the sentient.
-  - **Speed, content, and effect:**
-    - **How fast:** A copy request is not a System or Institution step and states no window of its own, so the default window applies ([Chapter Two §15.6 Default Window](core_02.040_stewardship_capacity_principles.md#156-default-window)). The record custodian answers, decides any waiver, and starts the copy within the Tier C intake target, and sends the copy within the Tier C outer bound ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)).
-    - **What it may leave out:** Other sentients' data and restricted information are withheld or redacted on the terms of [Article XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) and **CF-16.415 §10** (*Restricted Information Authority*). The copy says where a part is withheld and on what basis, wherever that statement does not itself create material risk.
-    - **Not a challenge:** A request for a copy is not a challenge, pauses nothing, and needs no stated reason.
-- **Refusal is misuse:** A record custodian that refuses, stalls, or overcharges a certified-copy request misuses custody under [§8.4 Custody Is Not Delay, and Custody Is Not Ownership](#84-custody-is-not-delay-and-custody-is-not-ownership).
+- **उच्च स्थान नोंदी आवश्यक नोंदी आहेत:** योगदान किंवा उल्लंघन अक्षावर स्थान ५ किंवा अधिक असलेली नोंद ([उपप्रकरण 10-D §6.1 तक्ता १ — स्थान प्रदर्शन लेबले](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)) ही [आवश्यक नोंद](definitions/forums_and_routing.md#defa24-essential-record) आहे.
+  - **कधी:** स्थान ५ किंवा अधिक असलेल्या प्रत्येक आवृत्तीचा भौतिक पर्याय नोंदपाल तयार करतो, प्रथम स्थान दिलेल्या आवृत्तीपासून ([§6.4 आवृत्ती व्यवस्थापन](#64-versioning)). प्रणाली नियमाने हे करते, स्वतंत्र विनंती लागत नाही.
+  - **कुठे:** भौतिक पर्याय [उपप्रकरण 17-D §4 जतन वर्ग व भौतिक पर्याय](subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) अंतर्गत आवश्यक नोंदींचे पर्याय म्हणून किमान तीन वेगळ्या प्रदेशांतील ठिकाणी वेगवेगळ्या नोंदपालांकडे राहतात. नोंदपाल किंवा विषयाच्या वा नोंदपालाच्या [महत्त्वपूर्ण नियंत्रण साखळी](definitions/governance_architecture.md#defa-s48-material-control-line) मधील कोणीही ते सांभाळत नाही ([§7.4 स्वतःचा ताबा निषिद्ध](#74-no-self-custody)).
+  - **काय तसेच राहते:** नोंदपाल [§7.3 नोंदपाल](#73-record-custodian) अंतर्गत कार्यरत स्थान नोंद सांभाळतो. फक्त पर्यायी प्रत दुसरीकडे असते.
+- **विनंतीवर प्रमाणित प्रत:** कोणताही संवेदनशील जीव कोणत्याही स्थानावरील स्वतःच्या प्रत्येक नोंदीची प्रमाणित भौतिक प्रत नोंदपालाकडे मागू शकतो.
+  - **प्रत व तिचा खर्च:**
+    - **काय आहे:** चालू आवृत्तीची कागदावर किंवा टिकाऊ भौतिक माध्यमावर आवृत्ती, दिनांक व हॅशसह सत्य प्रत, नोंदपालाने सत्य म्हणून प्रमाणित केलेली.
+    - **प्रत्यक्ष खर्च:** नोंदपाल प्रत तयार करणे, प्रमाणित करणे व पोहोचवणे याच्या प्रत्यक्ष खर्चापेक्षा अधिक आकारत नाही. खर्च वापरून विनंती परावृत्त, विलंबित किंवा इतर अटींवर अवलंबून करता येत नाही.
+    - **माफी:** पैसे देऊ शकत नसल्याचे सांगणाऱ्या कोणत्याही जीवाचे शुल्क नोंदपाल माफ करतो. त्याचे विधान पुरेसे आहे, आर्थिक पुरावा, सुनावणी किंवा परतफेडीची अट नाही. नोंद ठेवणारी संस्था खर्च उचलते आणि जीवाकडून वसूल करू शकत नाही.
+  - **वेग, सामग्री व परिणाम:**
+    - **किती लवकर:** प्रतीची विनंती प्रणाली किंवा संस्थेचा टप्पा नाही व तिचा स्वतंत्र कालावधी नाही, म्हणून पूर्वनिर्धारित कालावधी लागू होतो ([दुसरे प्रकरण §15.6 पूर्वनिर्धारित कालावधी](core_02.040_stewardship_capacity_principles.md#156-default-window)). नोंदपाल स्तर C च्या स्वीकार उद्दिष्टात उत्तर देतो, माफी ठरवतो व प्रत तयार करणे सुरू करतो, आणि स्तर C च्या अंतिम मर्यादेत पाठवतो ([सतरावे प्रकरण §5 वेळेत निराकरण, महत्त्व स्तर व विलंबविरोधी शिस्त](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); [उपप्रकरण 17-B §3 टप्प्यांची उद्दिष्टे व अंतिम मर्यादा](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)).
+    - **काय वगळता येते:** इतर जीवांचा डेटा व प्रतिबंधित माहिती [अनुच्छेद XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*आंतरकार्यक्षमता, हस्तांतरणक्षमता व निर्गमन अखंडता*) आणि **CF-16.415 §10** (*प्रतिबंधित माहिती प्राधिकरण*) नुसार रोखली किंवा झाकली जाते. त्या विधानातूनच महत्त्वपूर्ण धोका निर्माण होत नसेल तेथे प्रत वगळलेला भाग व आधार सांगते.
+    - **आव्हान नाही:** प्रतीची विनंती आव्हान नाही, ती काहीही थांबवत नाही आणि कारण सांगण्याची गरज नाही.
+- **नकार हा गैरवापर आहे:** प्रमाणित प्रतीची विनंती नाकारणारा, लांबवणारा किंवा जादा शुल्क घेणारा नोंदपाल [§8.4 ताबा म्हणजे विलंब किंवा मालकी नाही](#84-custody-is-not-delay-and-custody-is-not-ownership) अंतर्गत ताब्याचा गैरवापर करतो.
 
-**Continuation.** Question 2 measurement continues in [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it), beginning with [Subcore 10-D — section 3 — Question 2: how good or bad was it?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it).
+**पुढे.** प्रश्न २ चे मापन [उपप्रकरण 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) मध्ये पुढे चालते, [उपप्रकरण 10-D — विभाग 3 — प्रश्न २, ते किती चांगले किंवा वाईट होते?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it) पासून सुरू होते.
 

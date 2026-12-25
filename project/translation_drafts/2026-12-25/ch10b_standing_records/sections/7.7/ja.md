@@ -9,14 +9,14 @@
 
 #### 7.7 システム・制度憲章が席を指定しない場合
 
-通常の指定経路が使えない場合の行先は、図が順に扱う三問による。本節は席を未指定にするシステム・制度憲章を扱い、いずれも記録に及ばない場合は[§7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)が扱う。
+通常の指定経路が使えない場合の行先は、図が順に扱う三問による。本節は席を未指定にするシステム・制度憲章を扱い、いずれも記録に及ばない場合は[§7.8 システム・制度憲章が記録に及ばない場合の代替](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)が扱う。
 
 <details>
 <summary><strong><span style="color: #2563eb;">読者向け案内（非規範的）：図の読み方</span></strong></summary>
 
 > 平易に言えば、憲章が指定した部局が地位記録を扱う。憲章が席を指定しなければ修正まで無効で、記録は予備権限者と保管者、またはフォーラムに送る。憲章が及ばなければ制度の公表席配置に従い、それもなければ独立検証へ、非公式小規模作業では依拠機関へ送る。
 >
-> 全経路は同じ箱に至る。一部局が事実を検証し別部局が記入保管し、以後[§8 Handling a Standing Record](#8-handling-a-standing-record)が扱いを規定する。実線は主経路、点線は節を示す引継ぎである。二重側線の箱は他章に属し、最後は記録を書き換えずに地位効果を導く。図は義務、席、項目を加えない。
+> 全経路は同じ箱に至る。一部局が事実を検証し別部局が記入保管し、以後[§8 地位記録の取扱い](#8-handling-a-standing-record)が扱いを規定する。実線は主経路、点線は節を示す引継ぎである。二重側線の箱は他章に属し、最後は記録を書き換えずに地位効果を導く。図は義務、席、項目を加えない。
 
 </details>
 
@@ -61,10 +61,10 @@ flowchart TB
     style T fill:#1e293b,stroke:#9333ea,color:#ffffff
 ```
 
-その憲章下の地位記録規則は[Subcore 10-A §5 Unnamed Seats in a System Charter or Institutional Charter](subcore_10.010_standing_record_event_types_fields_custody.md#5-unnamed-seats-in-a-system-charter-or-institutional-charter)に詳しい。保障は次のとおり。
+その憲章下の地位記録規則は[副編 10-A §5 システム憲章または機関憲章で未指定の席](subcore_10.010_standing_record_event_types_fields_custody.md#5-unnamed-seats-in-a-system-charter-or-institutional-charter)に詳しい。保障は次のとおり。
 
-- **修正まで無効：** 必須記録席や独立経路を指定しない憲章は無効で、そのような変更も許されない。欠落手続は[Chapter Five §6.7 Gaps in the Map for Operator Standing Records](core_05.000_charters.md#67-gaps-in-the-map-for-operator-standing-records)が所管する。
-- **横から席を埋めない：** 有効な代替者がなく必須席が空いている間、その機能を誰も行わない。記録は予備権限者と保管者、または[§4.7 Forum Boundary](#47-forum-boundary)のフォーラムへ送り、各記録は一保管者の下で完全に保つ。
+- **修正まで無効：** 必須記録席や独立経路を指定しない憲章は無効で、そのような変更も許されない。欠落手続は[章 5 §6.7 運営主体の地位記録役割図の欠落](core_05.000_charters.md#67-gaps-in-the-map-for-operator-standing-records)が所管する。
+- **横から席を埋めない：** 有効な代替者がなく必須席が空いている間、その機能を誰も行わない。記録は予備権限者と保管者、または[§4.7 フォーラムの境界](#47-forum-boundary)のフォーラムへ送り、各記録は一保管者の下で完全に保つ。
 - **統制線内から外へ：** 欠落通知がフォーラム、登録官、予備権限者に届けば、憲章当事者の統制線内で保管される記録は全経路とともに予備保管者へ移る。
 - **アクセスは権限でない：** 与えられていない席を求められた管理者は拒否し、要求と欠落を記録し、記録を送付し、停止、記録、保存、通知、上申の義務を保つ。
 

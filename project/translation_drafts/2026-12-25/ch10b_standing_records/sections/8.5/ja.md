@@ -7,24 +7,24 @@
 
 <a id="85-physical-backup-and-certified-copies"></a>
 
-#### 8.5 Physical Backup and Certified Copies
+#### 8.5 物理バックアップと認証済みコピー
 
-A Standing Record outlasts the system that first held it, and the sentient it is about has a stake in being able to hold it.
+地位記録は最初に保管したシステムより長く存続し、対象の有感主体には自ら持てることに利害がある。
 
-- **High-slot Standing Records are Essential Records:** A Standing Record at slot 5 or above on the Contribution Axis or the Violation Axis ([Subcore 10-D §6.1 Table 1 — Slot Display Labels](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)) is an [Essential Record](definitions/forums_and_routing.md#defa24-essential-record).
-  - **When:** Its record custodian arranges a physical backup of each version in which the Standing Record sits at slot 5 or above, starting with the version that first assigns the slot ([§6.4 Versioning](#64-versioning)). The system does this by rule and no one makes a separate request.
-  - **Where:** The physical backups are held as Essential Record backups under [Subcore 17-D §4 Retention Classes and Physical Backup](subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup): at least three separate places in different regions, with different custodians. The record custodian does not hold them, and neither does anyone in the subject's or the record custodian's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) ([§7.4 No Self-Custody](#74-no-self-custody)).
-  - **What stays the same:** The record custodian still holds the working Standing Record under [§7.3 Record Custodian](#73-record-custodian). Only the backup is held elsewhere.
-- **Certified copy on request:** Any sentient may ask the record custodian for a certified physical copy of each Standing Record about them, at any slot.
-  - **The copy and its cost:**
-    - **What it is:** A true copy of the current version on paper or other durable physical media, with its version, date, and hash, certified by the record custodian as a true copy.
-    - **At cost:** The record custodian may charge no more than the actual cost of making, certifying, and delivering the copy, and nothing else. Cost may not be used to discourage or delay the request, or to make it depend on anything else.
-    - **Waiver:** The record custodian waives the cost for any sentient who says they cannot pay. The sentient's statement is enough: no proof of means, no hearing, and no repayment term. The body that keeps the Standing Record bears the cost and may not recover it from the sentient.
-  - **Speed, content, and effect:**
-    - **How fast:** A copy request is not a System or Institution step and states no window of its own, so the default window applies ([Chapter Two §15.6 Default Window](core_02.040_stewardship_capacity_principles.md#156-default-window)). The record custodian answers, decides any waiver, and starts the copy within the Tier C intake target, and sends the copy within the Tier C outer bound ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)).
-    - **What it may leave out:** Other sentients' data and restricted information are withheld or redacted on the terms of [Article XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) and **CF-16.415 §10** (*Restricted Information Authority*). The copy says where a part is withheld and on what basis, wherever that statement does not itself create material risk.
-    - **Not a challenge:** A request for a copy is not a challenge, pauses nothing, and needs no stated reason.
-- **Refusal is misuse:** A record custodian that refuses, stalls, or overcharges a certified-copy request misuses custody under [§8.4 Custody Is Not Delay, and Custody Is Not Ownership](#84-custody-is-not-delay-and-custody-is-not-ownership).
+- **高いスロットの記録は必須記録である。** 貢献軸または違反軸のスロット5以上の記録（[Subcore 10-D §6.1 Table 1 — Slot Display Labels](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)）は[Essential Record](definitions/forums_and_routing.md#defa24-essential-record)である。
+  - **時期。** 保管者はスロット5以上にある各版について、最初にそのスロットを割り当てた版から物理バックアップを手配する（[§6.4 版管理](#64-versioning)）。システムが規則により行い、別の依頼は不要である。
+  - **場所。** [Subcore 17-D §4 Retention Classes and Physical Backup](subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)に基づく必須記録の物理バックアップとして、異なる地域の少なくとも三つの別の場所で、異なる保管者が保管する。記録保管者も対象者または保管者の[Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line)内の者も保管しない（[§7.4 自己保管の禁止](#74-no-self-custody)）。
+  - **変わらないこと。** 保管者は引き続き[§7.3 記録保管者](#73-record-custodian)に基づき運用中の記録を持つ。別の場所に置くのはバックアップだけである。
+- **依頼による認証済みコピー。** 誰でも、どのスロットでも、自分についての各記録の認証済み物理コピーを保管者に求められる。
+  - **コピーと費用。**
+    - **内容。** 現行版の紙または他の耐久性ある物理媒体上の真正なコピーで、版、日付、ハッシュを含み、保管者が真正と認証する。
+    - **実費。** 保管者は作成、認証、配送の実費のみを請求できる。費用で依頼を抑制、遅延、または他の条件に従属させてはならない。
+    - **免除。** 支払えないと述べる有感主体の費用は保管者が免除する。その申告で十分であり、資力証明、聴聞、返済条件はない。記録を保持する機関が負担し、本人から回収できない。
+  - **速度、内容、効果。**
+    - **期限。** コピー依頼はシステムや機関の手順ではなく、固有の期限もないため、既定期限を適用する（[Chapter Two §15.6 Default Window](core_02.040_stewardship_capacity_principles.md#156-default-window)）。保管者はTier Cの受付目標内に回答、免除判断、作成開始を行い、同階層の上限内に送付する（[Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)、[Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)）。
+    - **省略可能なもの。** 他の有感主体のデータと制限情報は[Article XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity)および**CF-16.415 §10**に従い留保または編集する。記述自体が重大なリスクを生まない限り、コピーは省略箇所と根拠を示す。
+    - **異議ではない。** コピー依頼は異議ではなく、何も停止せず、理由の提示も不要である。
+- **拒否は濫用である。** 認証済みコピーの依頼を拒否、遅延、過大請求する保管者は[§8.4 保管は遅延でも所有でもない](#84-custody-is-not-delay-and-custody-is-not-ownership)に基づき保管を濫用している。
 
-**Continuation.** Question 2 measurement continues in [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it), beginning with [Subcore 10-D — section 3 — Question 2: how good or bad was it?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it).
+**続き。** 質問2の測定は[Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it)で続き、[Subcore 10-D — section 3 — Question 2: how good or bad was it?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it)から始まる。
 

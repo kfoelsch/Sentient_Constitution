@@ -7,17 +7,17 @@
 
 <a id="82-attributed-entry"></a>
 
-#### 8.2 Attributed Entry
+#### 8.2 변경 주체를 밝힌 기입
 
-Every change to a Standing Record leaves a trail on these terms:
+지위 기록의 모든 변경은 다음 조건에 따라 흔적을 남긴다.
 
-- **What each change names:** Every opening, correction, retroactive correction, expiry, supersession, or custody transfer names, on the Standing Record itself:
-  - **Maker:** who made the change;
-  - **Source of authority:** under what published authority;
-  - **Evidence:** on what verification materials; and
-  - **Requester:** at whose request.
-- **Requests from interested parties:** A request from an interested party — the subject, a claimant, a challenger, or an office in their control line — is handled in two steps:
-  - **Logged on receipt:** it is logged as a request the moment it is received, whether or not it is acted on; and
-  - **Acted on through verification only:** it is acted on only through the record-opening authority's own verification.
-- **No declining to log:** Neither the custodian nor the authority may decline to log a request or a refusal to act on it.
+- **변경마다 밝힐 사항.** 개시, 정정, 소급 정정, 만료, 대체 또는 보관 이전마다 지위 기록 자체에 다음을 밝힌다.
+  - **작성자.** 누가 변경했는가.
+  - **권한 출처.** 어떤 공표된 권한에 따른 것인가.
+  - **증거.** 어떤 검증 자료에 근거했는가. 그리고
+  - **요청자.** 누구의 요청인가.
+- **이해관계자의 요청.** 대상자, 청구인, 이의제기자 또는 그 통제 계통 사무실의 요청은 두 단계로 처리한다.
+  - **접수 즉시 기록.** 조치 여부와 무관하게 받는 즉시 요청으로 기록한다.
+  - **검증을 통해서만 조치.** 기록 개시 권한자 자체의 검증을 통해서만 조치한다.
+- **기록 거부 금지.** 보관자와 권한자는 요청이나 조치 거부의 기록을 거절할 수 없다.
 

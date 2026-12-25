@@ -7,12 +7,12 @@
 
 <a id="46-stage-boundary"></a>
 
-#### 4.6 Stage Boundary
+#### 4.6 ขอบเขตขั้นตอน
 
-The stages of a Standing Record stay separate:
+ขั้นของบันทึกสถานะแยกกัน
 
-- Question 1 records verified facts; Question 2 measures them.
-- A Standing Record may open once its verified factual basis is complete even if Question 2 measurement is still pending.
-- Until measurement occurs, the Question 2 fields must say that they are pending rather than imply a slot or category.
-- The Standing Record must not state or apply a Question 3 **standing effect**.
+- คำถาม 1 บันทึกข้อเท็จจริงยืนยัน คำถาม 2 วัดข้อเท็จจริงนั้น
+- เปิดบันทึกได้เมื่อฐานข้อเท็จจริงยืนยันครบ แม้การวัดคำถาม 2 ยังรออยู่
+- ก่อนวัด เขตข้อมูลคำถาม 2 ต้องระบุว่ารออยู่ ไม่สื่อระดับหรือประเภท
+- บันทึกสถานะต้องไม่ระบุหรือใช้**ผลสถานะ**ของคำถาม 3
 

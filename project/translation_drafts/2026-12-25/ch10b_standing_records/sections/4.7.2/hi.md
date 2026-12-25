@@ -7,10 +7,10 @@
 
 <a id="472-forum-findings-and-the-question-2-measurement"></a>
 
-##### 4.7.2 Forum Findings and the Question 2 Measurement
+##### 4.7.2 मंच निष्कर्ष और प्रश्न 2 मापन
 
-A forum's verified factual findings may supply the factual basis for a Question 1 Standing Record. They do **not** determine the Question 2 measurement of how good or bad the verified contribution or violation was ([§4.6 Stage Boundary](#46-stage-boundary)). Accordingly:
+मंच के सत्यापित तथ्यात्मक निष्कर्ष प्रश्न 1 अभिलेख का तथ्यात्मक आधार दे सकते हैं। वे सत्यापित योगदान या उल्लंघन कितना अच्छा या बुरा था, इसका प्रश्न 2 मापन तय **नहीं** करते ([§4.6 चरण सीमा](#46-stage-boundary))। इसलिए:
 
-- Forum proceedings must **not** merge contribution and violation material into one net score, blended merits answer, or undifferentiated standing label; linked Standing Records remain separate under [§4.1 Standing Records: Kinds and Subjects](#41-standing-records-kinds-and-subjects) and [§4.4 Linked Standing Records and No-Offset Bridge](#44-linked-standing-records-and-no-offset-bridge).
-- Forum outputs must **not** substitute dispute narratives, routing convenience, or panel preference for demonstrable verified inputs ([§4.5 Verified-Input Gate](#45-verified-input-gate)), separate measurement ([Subcore 10-D §3 Question 2 — How Good or Bad Was It?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it)), or the standing-effect mechanics owned by [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
+- मंच कार्यवाही योगदान और उल्लंघन सामग्री को एक शुद्ध अंक, मिश्रित गुण-उत्तर या अभेदित प्रस्थिति लेबल में **नहीं** मिला सकती। जुड़े अभिलेख [§4.1 प्रस्थिति अभिलेख, प्रकार और विषय](#41-standing-records-kinds-and-subjects) और [§4.4 जुड़े प्रस्थिति अभिलेख और भरपाई निषेध](#44-linked-standing-records-and-no-offset-bridge) के तहत अलग रहते हैं।
+- मंच परिणाम विवाद कथन, मार्ग सुविधा या पैनल पसंद को प्रदर्शनीय सत्यापित निवेश ([§4.5 सत्यापित-निवेश द्वार](#45-verified-input-gate)), अलग मापन ([Subcore 10-D §3 Question 2 — How Good or Bad Was It?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it)) या [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) के प्रस्थिति-प्रभाव तंत्र का विकल्प **न** बनाएँ।
 

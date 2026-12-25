@@ -9,7 +9,7 @@
 
 #### 7.1 فصل الواجبات
 
-يطبق هذا [Chapter Six §3 *Four-Seat Constitutional Requirement*](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) على سجلات المكانة. تمس كل سجل أربعة واجبات، ولكل منها مقعد منفصل في السجل نفسه:
+يطبق هذا [الفصل 6 §3 المتطلبات الدستورية المكونة من أربعة مقاعد](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) على سجلات المكانة. تمس كل سجل أربعة واجبات، ولكل منها مقعد منفصل في السجل نفسه:
 
 | الواجب | ماهيته | المقعد وفق [Subcore 6-A §3.1 Required Seat Placement on the Charter Role Map](subcore_06.010_constitutional_lanes.md#31-required-seat-placement-on-the-charter-role-map) |
 | --- | --- | --- |
@@ -18,7 +18,7 @@
 | **الإدخال والحفظ** | كتابة الإصدار وفق **القسم 6.4** وحفظ السجل ونشر مسار الطعن، وهو عمل الحافظ | **مقعد السجل** |
 | **الطعن** | سماع الطعن في السجل وتنحيته أو تصحيحه أو تأكيده وفق **القسم 4.7** | **مقعد الطعن** |
 
-يقتصر الاستضافة المدمجة على الآتي (انظر [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)):
+يقتصر الاستضافة المدمجة على الآتي (انظر [الفصل 6 §7 التدرج النسبي والاستضافة المدمجة](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)):
 
 - **إبقاء المقاعد منفصلة:**
   - **اشتراك المقعد:** لا يشغل مكتب مقعدين في السجل نفسه ما لم تنشر المؤسسة ضمانة للاستضافة المدمجة لهذا الاقتران وفق **CJS-3.125 §11** (*المساءلة: شروط السلطة الموزعة والمتناسبة*) و**CI-6.205 §2** (*الفصل الوظيفي وتحديد المقاعد*) تكون قابلة للتدقيق والطعن.

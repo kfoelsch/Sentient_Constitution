@@ -7,13 +7,13 @@
 
 <a id="52-violation-event-types"></a>
 
-#### 5.2 Violation Event Types
+#### 5.2 위반 사건 유형
 
-**Qualification rule:** A violation event type requires a verified violation finding that remains traceable, bounded, auditable, and contestable under **Subcores 3-A to 3-C**.
+**자격 규칙:** 위반 사건 유형에는 **3-A~3-C**에 따라 추적, 한정, 감사 및 이의 제기가 가능한 검증 위반 판단이 필요하다.
 
-- Allegations, provisional tags, forum narratives, and intake labels may support routing or triage, but they do not complete Question 1.
-- Positive contribution does not offset, excuse, undo, or relabel a verified violation.
+- 고발, 잠정 태그, 포럼 서사와 접수 표지는 회부나 분류를 도울 수 있으나 질문 1을 완료하지 않는다.
+- 긍정 기여는 검증 위반을 상쇄, 면책, 취소 또는 재표기하지 않는다.
 
-The table of common routes of verified loss, danger, or duty failure, with the Tetrad legs and aims each bears on, is in [Subcore 10-A §3.2 Violation Event Types](subcore_10.010_standing_record_event_types_fields_custody.md#32-violation-event-types). More than one route may apply to the same Standing Record.
+검증된 손실, 위험 또는 의무 실패의 일반 경로와 관련 사주 및 목표 표는 [Subcore 10-A §3.2 Violation Event Types](subcore_10.010_standing_record_event_types_fields_custody.md#32-violation-event-types)에 있다. 같은 기록에 여러 경로가 적용될 수 있다.
 
 

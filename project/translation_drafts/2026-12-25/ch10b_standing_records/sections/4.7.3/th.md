@@ -7,17 +7,17 @@
 
 <a id="473-what-the-forum-boundary-does-not-reduce"></a>
 
-##### 4.7.3 What the Forum Boundary Does Not Reduce
+##### 4.7.3 สิ่งที่ขอบเขตเวทีไม่ลด
 
-This boundary does **not** reduce challenge, remedy, interim relief, or procedural protections required under:
+ขอบเขตนี้**ไม่**ลดการทักท้วง เยียวยา บรรเทาชั่วคราว หรือความคุ้มครองกระบวนการที่กำหนดตาม
 
-- **Articles XVII-A and XVII-B:**
-  - [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*);
-  - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*);
-- **Timeliness and justice:**
+- **มาตรา XVII-A และ XVII-B:**
+  - [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*ฐานความน่าเชื่อถือและไว้วางใจได้*);
+  - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*สิทธิได้รับการชดเชยและเยียวยา*);
+- **ความทันเวลาและความยุติธรรม:**
   - [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline);
-  - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*); or
-  - related justice articles.
+  - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*ฐานการแก้ไขทันเวลาและต่อต้านความล่าช้า*); หรือ
+  - มาตราความยุติธรรมที่เกี่ยวข้อง
 
-It requires that verified forum findings enter standing through the same gate as other verified inputs — not around it.
+ข้อพบเวทียืนยันต้องเข้าสถานะผ่านด่านเดียวกับข้อมูลยืนยันอื่น
 

@@ -7,17 +7,17 @@
 
 <a id="82-attributed-entry"></a>
 
-#### 8.2 Attributed Entry
+#### 8.2 注明归属的录入
 
-Every change to a Standing Record leaves a trail on these terms:
+地位记录的每次变更均按以下条件留痕。
 
-- **What each change names:** Every opening, correction, retroactive correction, expiry, supersession, or custody transfer names, on the Standing Record itself:
-  - **Maker:** who made the change;
-  - **Source of authority:** under what published authority;
-  - **Evidence:** on what verification materials; and
-  - **Requester:** at whose request.
-- **Requests from interested parties:** A request from an interested party — the subject, a claimant, a challenger, or an office in their control line — is handled in two steps:
-  - **Logged on receipt:** it is logged as a request the moment it is received, whether or not it is acted on; and
-  - **Acted on through verification only:** it is acted on only through the record-opening authority's own verification.
-- **No declining to log:** Neither the custodian nor the authority may decline to log a request or a refusal to act on it.
+- **每次变更注明什么。** 每次开启、纠正、追溯纠正、到期、替换或保管移交均在地位记录本身注明以下内容。
+  - **执行者。** 谁作了变更。
+  - **权限来源。** 依据哪项已公布权限。
+  - **证据。** 依据哪些核实材料；以及
+  - **请求者。** 应谁请求。
+- **利害关系方请求。** 对象、主张者、质疑者或其控制线内部门的请求分两步处理。
+  - **收到即记录。** 无论是否采取行动，收到时即作为请求记录。
+  - **仅经核实才行动。** 只有经记录开启机关自行核实方可采取行动。
+- **不得拒绝记录。** 保管者和机关均不得拒绝记录请求或拒绝行动的事实。
 

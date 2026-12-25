@@ -7,12 +7,12 @@
 
 <a id="51-contribution-event-types"></a>
 
-#### 5.1 Contribution Event Types
+#### 5.1 贡献事件类型
 
-**Qualification rule:** A claimed contribution counts only when it is traceable, non-externalized, and consistent with the operative Constitution as a whole.
+**资格规则。** 所称贡献仅在可追溯、未外部化伤害且符合整个有效宪法时计入。
 
-- Externalized harms, coercive dependencies, Rights-Floor narrowing, or concealed burdens may disqualify or limit the claimed contribution.
-- A claimed contribution does not offset a separate violation finding.
+- 外部化伤害、强制依赖、缩窄权利底线或隐蔽负担可使所称贡献不合格或受限。
+- 所称贡献不抵减独立违规认定。
 
-The table of common routes of verified help, with the Tetrad legs and aims each bears on, is in [Subcore 10-A §3.1 Contribution Event Types](subcore_10.010_standing_record_event_types_fields_custody.md#31-contribution-event-types). More than one route may apply to the same Standing Record.
+核实帮助常见路径及各自涉及的四柱和目标表见 [Subcore 10-A §3.1 Contribution Event Types](subcore_10.010_standing_record_event_types_fields_custody.md#31-contribution-event-types)。同一记录可适用多个路径。
 

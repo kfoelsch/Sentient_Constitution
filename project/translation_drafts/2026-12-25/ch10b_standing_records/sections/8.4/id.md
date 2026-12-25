@@ -7,21 +7,21 @@
 
 <a id="84-custody-is-not-delay-and-custody-is-not-ownership"></a>
 
-#### 8.4 Custody Is Not Delay, and Custody Is Not Ownership
+#### 8.4 Penguasaan Bukan Penundaan atau Kepemilikan
 
-Who holds a Standing Record, and any dispute over it, is handled on these terms:
+Penguasaan catatan dan sengketa atasnya ditangani menurut ketentuan ini
 
-- **Send it on, do not wait:** If it is unclear who should hold or act on a Standing Record, send the matter to the authority that is named, or to an independent one. Do not wait for the question to settle first.
-- **No stalling:** Nobody may use any of these three things to keep the Standing Record open, keep it closed, or leave it uncorrected past the time limits (tier windows) in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) and [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*):
-  - **A custody dispute:** a dispute over who holds the Standing Record;
-  - **A missing recorder:** a prior recorder who cannot be reached; or
-  - **An unnamed seat:** the record-opening authority, record custodian, or contest seat for the Standing Record has not been named, either because a System Charter or Institutional Charter leaves it unnamed ([§7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)) or because none reaches the Standing Record ([§7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)).
-- **Holding is not owning:** Holding a Standing Record gives no power over:
-  - how Question 2 measurement is calibrated;
-  - the Subcore 10-F effects on standing; or
-  - the subject of the Standing Record.
-- **Misuse is its own violation:** A custodian that does any of the following becomes the subject of a separate violation Standing Record under **section 5.2** (*Obstruction of Accountability*):
-  - applies an effect;
-  - hides the challenge path; or
-  - makes entry depend on the subject's cooperation.
+- **Teruskan, jangan menunggu:** Jika tidak jelas siapa yang seharusnya memegang atau bertindak atas Catatan Status, teruskan perkara kepada kewenangan yang disebutkan atau kepada kewenangan independen. Jangan menunggu hingga pertanyaan itu terselesaikan lebih dahulu.
+- **Tanpa penundaan:** Tidak seorang pun boleh memakai tiga hal ini untuk membiarkan catatan terbuka, tertutup, atau tidak dikoreksi melampaui jangka dalam [Bab Tujuh Belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Antipenundaan](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) dan [Pasal XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Batas Minimum Penyelesaian Tepat Waktu dan Anti-Penundaan*)
+  - **Sengketa kustodi:** sengketa mengenai siapa yang memegang Catatan Status;
+  - **Pencatat yang hilang:** pencatat sebelumnya yang tidak dapat dihubungi; atau
+  - **Kursi yang tidak disebutkan:** kewenangan pembukaan catatan, kustodian catatan, atau kursi pemeriksa gugatan untuk Catatan Status belum disebutkan, baik karena Piagam Sistem atau Piagam Institusi tidak menyebutnya ([§7.7 Jika Piagam Sistem atau Piagam Institusi tidak menyebut suatu kursi](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)) maupun karena tidak ada piagam yang mencakup Catatan Status ([§7.8 Ketentuan cadangan jika tidak ada Piagam Sistem atau Piagam Institusi yang mencakup Catatan Status](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)).
+- **Memegang bukan memiliki:** Memegang Catatan Status tidak memberi kuasa atas:
+  - kalibrasi pengukuran Pertanyaan 2;
+  - akibat status menurut Bab Tiga Belas; atau
+  - subjek Catatan Status.
+- **Penyalahgunaan adalah pelanggaran tersendiri:** Pengelola yang melakukan salah satu berikut menjadi subjek Catatan Status Pelanggaran terpisah menurut **bagian 5.2** (*Penghalangan Akuntabilitas*)
+  - menerapkan suatu akibat;
+  - menyembunyikan jalur gugatan; atau
+  - menjadikan entri bergantung pada kerja sama subjek.
 

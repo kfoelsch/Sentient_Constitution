@@ -7,15 +7,15 @@
 
 <a id="78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record"></a>
 
-#### 7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record
+#### 7.8 Cadangan Bila Tidak Ada Piagam Sistem atau Institusi yang Mencakup Catatan
 
-Where no System Charter or Institutional Charter covers the system, institution, or business the Standing Record concerns, as with a body below the Class L line that has published none, the institution's published seat placement under **CI-6.205 §2** (*Functional Separation and Seat Placement*) governs:
+Jika tidak ada piagam yang mencakup sistem, institusi, atau usaha terkait, seperti badan di bawah Kelas L yang tidak menerbitkan piagam, penempatan posisi institusi yang diterbitkan menurut **CI-6.205 §2** (*Pemisahan Fungsional dan Penempatan Posisi*) berlaku
 
-- **Published seat placement:**
-  - **Record-opening authority:** The office named to hold the Verify-or-Authorize seat for the system, institution, or business the Standing Record concerns. That office verifies the factual basis and authorizes the entry ([§7.2 Named Record-Opening Authority](#72-named-record-opening-authority)); it does not enter or hold the Standing Record.
-  - **Custodian:** The office named to hold the Record seat.
-  - **Initiating seat excluded:** Neither may be the office holding the Initiating seat for the system concerned.
-- **Gaps:**
-  - **No published seat placement either:** The Standing Record routes to independent verification under *No self-custody* above, or, for informal and small-scope records, to the relying body under *Informal and small-scope records* next.
-  - **Stewards:** A steward who is asked to fill a seat that the published seat placement does not give them follows the *Stewards* rule in [§7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed): they decline the seat, name the request and the gap in the log, and keep their other duties. They send the Standing Record to the office the published seat placement names or, where it names none, by the route in *No published seat placement either* above.
+- **Penempatan posisi terbitan:**
+  - **Otoritas pembuka catatan:** Kantor yang disebut untuk posisi Verifikasi atau Otorisasi bagi sistem, institusi, atau usaha terkait. Kantor itu memverifikasi dasar fakta dan mengizinkan entri ([§7.2 Otoritas Pembuka Catatan yang Disebut](#72-named-record-opening-authority)), tanpa memasukkan atau memegang catatan.
+  - **Pengelola:** Kantor yang disebut untuk posisi Catatan.
+  - **Posisi Pemrakarsa dikecualikan:** Keduanya tidak boleh berupa kantor pemegang posisi Pemrakarsa sistem terkait.
+- **Kesenjangan:**
+  - **Tidak ada penempatan terbitan:** Catatan menuju verifikasi independen menurut *Tanpa pengelolaan sendiri*, atau untuk catatan informal dan lingkup kecil menuju badan yang mengandalkannya menurut bagian berikutnya.
+  - **Pengelola:** Pengelola yang diminta mengisi posisi yang tidak diberikan kepadanya mengikuti aturan *Pengelola* dalam [§7.7 Bila Piagam Sistem atau Lembaga Tidak Menamai Posisi](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed): menolak posisi, mencatat permintaan dan kesenjangan, serta mempertahankan tugas lain. Catatan dikirim ke kantor yang disebut atau, jika tidak ada, melalui jalur *Tidak ada penempatan terbitan*.
 

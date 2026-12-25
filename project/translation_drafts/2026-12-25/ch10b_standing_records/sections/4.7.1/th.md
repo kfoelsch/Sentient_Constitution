@@ -7,7 +7,7 @@
 
 <a id="471-forum-case-record"></a>
 
-##### 4.7.1 Forum Case Record
+##### 4.7.1 บันทึกคดีเวที
 
-The forum's own file on an open dispute is the [**forum case record**](definitions/forums_and_routing.md#defa25-forum-case-record), defined in [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests). It is **not** a Standing Record.
+แฟ้มของเวทีสำหรับข้อพิพาทเปิดอยู่คือ [**forum case record**](definitions/forums_and_routing.md#defa25-forum-case-record) ตามนิยามใน [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) **ไม่ใช่**บันทึกสถานะ
 

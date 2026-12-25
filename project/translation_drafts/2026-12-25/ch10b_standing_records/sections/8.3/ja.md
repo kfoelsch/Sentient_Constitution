@@ -7,24 +7,24 @@
 
 <a id="83-challenge-received-on-the-standing-record"></a>
 
-#### 8.3 Challenge Received on the Standing Record
+#### 8.3 地位記録への異議の受領
 
-A challenge is handled on these terms from the moment it arrives:
+異議は到着した瞬間から次の条件で扱う。
 
-- **Status and routing:**
-  - **Status, not suspension:** [*Under challenge*](definitions/accountability_and_redress.md#defa-s124-under-challenge) is a status, not a suspension: the Standing Record stays inspectable, its prior versions stay in place, and reliance on the challenged version for a Subcore 10-F effect pauses only where the contest seat or a forum so orders.
-  - **Log, set status, notify, route:** [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) does not begin at a forum. When an affected party disputes a Standing Record, a version, or an effect claimed from it — to the custodian, to the record-opening authority, or to any office of the institution — the custodian, the moment it is received:
-    - **Log:** logs the challenge on the Standing Record under *Attributed entry* above;
-    - **Set status:** sets the review status under **section 6.1** to *under challenge*;
-    - **Notify:** notifies the subject and any claimant; and
-    - **Route:** routes it to the contest seat, whichever of these the Standing Record's published challenge path names:
-      - **Contest seat:** the office holding the Contest seat under **CI-6.205 §2** (*Functional Separation and Seat Placement*); or
-      - **Forum:** a forum with jurisdiction under **section 4.7** and [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (*Contests of Standing Records*).
-  - **Published path first:** Taking the challenge along the Standing Record's published challenge path is the ordinary first step under [Dispute sequencing](core_16.000_forum.md#dispute-sequencing); a forum with jurisdiction remains available when that path is itself disputed, missing, captured, or unable to grant the needed relief.
-- **Who decides:**
-  - **Who decides:** The custodian and the authority do not decide the challenge, whether it goes along the published path or to a forum. The contest seat decides it: the office holding the Contest seat, or the forum, as above.
-  - **Challenge is not a correction request:** A challenge is not a request for correction and does not freeze one: the challenger's account, like the claimant's, is an input to verification under *Recorder statements are inputs* and **section 6.1**, never verification, and no party may treat the pending challenge as a reason to enter, or to refuse to enter, a version the record-opening authority has otherwise verified.
-- **Clock and gaps:**
-  - **Clock:** The tier windows under [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) and [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) run from receipt.
-  - **No contest seat named:** If no contest seat (the office that hears challenges) has been named, the challenge is not dropped. The missing seat is a defect in the System Charter or Institutional Charter: field 10 of **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*). The defect is written on the Standing Record, and the challenge goes to the supervising forum under **section 4.7**. Closing a challenge because there is nowhere to send it is obstruction under [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) and **section 5.2** (*Obstruction of Accountability*).
+- **状態と送付**
+  - **状態であり停止ではない。** [*Under challenge*](definitions/accountability_and_redress.md#defa-s124-under-challenge)は状態である。地位記録は閲覧可能なままで旧版も残り、10-Fの効果のための異議対象版への依拠は、争議席またはフォーラムが命じた場合にのみ停止する。
+  - **記録、状態設定、通知、送付。** [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability)はフォーラムから始まるのではない。影響を受ける当事者が記録、版、または主張された効果に対し、保管者、記録開設権者、または機関のいずれかの部局に異議を述べたとき、保管者は受領した瞬間に以下を行う。
+    - **記録。** 上記の*実施者を明記した記入*に従い異議を地位記録に記す。
+    - **状態設定。** **6.1節**の審査状態を*異議審理中*とする。
+    - **通知。** 対象者と請求者がいればその者に通知する。また、
+    - **送付。** 地位記録の公表済み異議経路が指定する次の争議席に送る。
+      - **争議席。** **CI-6.205 §2**（*機能分離と席配置*）に基づき争議席を持つ部局、または
+      - **フォーラム。** **4.7節**と[Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)（*地位記録の争議*）に基づく管轄を持つ場。
+  - **公表経路が先。** [Dispute sequencing](core_16.000_forum.md#dispute-sequencing)に基づき記録の公表済み異議経路をたどるのが通常の第一歩である。経路自体に争いがある、欠けている、掌握されている、または必要な救済ができない場合、管轄フォーラムを利用できる。
+- **決定者。**
+  - **決定者。** 保管者と権限者は、公表経路でもフォーラムでも異議を決めない。争議席を持つ部局または前述のフォーラムが決定する。
+  - **異議は訂正依頼ではない。** 異議は訂正依頼ではなく、それを凍結もしない。異議申立人の説明は請求者の説明と同様、*記録者の陳述は入力資料*および**6.1節**に基づく検証への入力であり、検証そのものではない。審理中の異議を、開設権者が別途検証した版の記入または拒否の理由にしてはならない。
+- **期限と欠員。**
+  - **期限。** [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)と[Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)に基づく階層別の期限は受領時から進む。
+  - **争議席が未指定。** 異議を聴く部局が指定されていなくても異議を捨てない。欠員はシステム憲章または機関憲章の欠陥であり、**CI-6.205 §6**（*システム・機関憲章の内容、審査、形成様式*）の欄10に当たる。欠陥を記録し、異議を**4.7節**の監督フォーラムへ送る。送付先がないため異議を閉じることは[Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline)（*信頼性と信頼可能性の基準*）および**5.2節**（*説明責任の妨害*）に基づく妨害である。
 

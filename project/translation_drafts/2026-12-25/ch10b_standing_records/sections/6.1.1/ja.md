@@ -14,8 +14,8 @@
 - **内容：**
   - **何を、誰を、何に基づき：** 各記録は貢献か違反か、誰または何を評価するか、その範囲、根拠となる行為や認定を示す。
   - **期間と状態：** 対象期間と現在の審査状態を示す。
-  - **実証可能性：** 3-Aから3-Cに基づく実証、審査、異議申立てを可能にする検証資料を列挙し、[§6.2 Related Standing Record Cross-References](#62-related-standing-record-cross-references)に従い関連記録を相互参照する。
+  - **実証可能性：** 3-Aから3-Cに基づく実証、審査、異議申立てを可能にする検証資料を列挙し、[§6.2 関連地位記録の相互参照](#62-related-standing-record-cross-references)に従い関連記録を相互参照する。
 - **権限者と異議：**
-  - **二つの指定職務：** [§7 Record Custody and Opening Authority](#7-record-custody-and-opening-authority)に基づき、事実的基礎を検証した開設権限者と、記入し保管する別の保管者を名指す。
+  - **二つの指定職務：** [§7 記録保管と開設権限](#7-record-custody-and-opening-authority)に基づき、事実的基礎を検証した開設権限者と、記入し保管する別の保管者を名指す。
   - **異議の方法：** 審査するフォーラムまたは権限者、開示制限、訂正、回復、失効、予定審査の条件を示す。
 

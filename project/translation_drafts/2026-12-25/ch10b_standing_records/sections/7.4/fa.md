@@ -7,19 +7,19 @@
 
 <a id="74-no-self-custody"></a>
 
-#### 7.4 No Self-Custody
+#### 7.4 منع نگهداریِ شخصی
 
-The following may not act as record-opening authority or record custodian for a Standing Record:
+اشخاص و نهادهای زیر نمی‌توانند برای یک سابقهٔ جایگاه، مرجع اختیار گشودن سابقه یا متولی سابقه باشند:
 
-- the Standing Record's subject;
-- a party claiming the contribution or alleging the violation the Standing Record concerns; and
-- any office in the [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) that materially controls, or is materially controlled by, those parties.
+- موضوع سابقهٔ جایگاه؛
+- طرفی که مدعیِ مشارکت است یا نقضِ مورد نظرِ سابقهٔ جایگاه را ادعا می‌کند؛ و
+- هر دفتری در [خط کنترل مادی](definitions/governance_architecture.md#defa-s48-material-control-line) که آن طرف‌ها را به‌طور مادی کنترل می‌کند یا به‌طور مادی تحت کنترل آن‌هاست.
 
-Beyond that exclusion:
+علاوه بر این استثنا:
 
-- **Stewards inside the subject:** A steward who is part of the Standing Record's subject (that is, works within the party, chartered scope, or system the Standing Record is about) and who exercises Critical System Stewardship or material operational authority retains every duty under [Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) and [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) — halt what they control, log the reconstructable set, preserve evidence they hold, notify, and escalate — and none of those acts is verification of the facts or entry of the Standing Record.
-  - **Independent verification:** Where the ordinary record-opening authority is itself the subject or sits in that line, the Standing Record routes to independent verification: a forum under **section 4.7**, the independent investigative service under [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation), or a pre-designated backup body with published authority, whichever the System Charter, Institutional Charter, or backup designation names first.
-- **Defaults:** Where none is named, the Backup Record Authority ([§9.3 Backup Record Authority](#93-backup-record-authority)) is the default record-opening authority and the Backup Record Custodian ([§9.4 Backup Record Custodian](#94-backup-record-custodian)) is the default custodian.
-- **No named route:** Absence of any such named route is a gap the steward must name in the log, not a reason to enter the Standing Record themselves.
-- **Two rules together:** This rule excludes parties by their interest in the Standing Record; [§7.1 Separation of Duties](#71-separation-of-duties) separates seats by function. Both apply, and the narrower answer controls.
+- **متولیان درون موضوع:** متولی‌ای که بخشی از موضوع سابقه است (در طرف، محدودهٔ منشور یا سامانهٔ مورد سابقه کار می‌کند) و مدیریت سامانهٔ حیاتی یا اختیار عملیاتی مؤثر دارد، همهٔ وظایف [فصل دوم §16.5 وظیفهٔ مقاومت](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) و [CS-20.305 §10 عمل قابل انتساب و بازرسی](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) را حفظ می‌کند: توقف آنچه کنترل می‌کند، ثبت مجموعهٔ بازسازی‌پذیر، حفظ شواهد در اختیار، اطلاع و ارجاع. هیچ‌یک از این اعمال راستی‌آزمایی واقعیت‌ها یا ثبت سابقه نیست.
+  - **Verifikasi independen:** Jika otoritas pembuka biasa adalah subjek atau berada dalam garis itu, catatan diarahkan ke verifikasi independen: forum menurut **bagian 4.7**, layanan investigasi independen menurut [زیربخش 6-A §9 منع تحقیق از خود](subcore_06.010_constitutional_lanes.md#9-no-self-investigation), atau badan cadangan yang telah ditunjuk dengan wewenang terbitan, mana yang pertama disebut Piagam Sistem, Piagam Institusi, atau penunjukan cadangan.
+- **پیش‌فرض‌ها:** اگر کسی نام برده نشده باشد، مرجع پشتیبان سابقه ([§9.3 مرجع پشتیبان سابقه](#93-backup-record-authority)) مرجع پیش‌فرض گشایش و متولی پشتیبان سابقه ([§9.4 متولی پشتیبان سابقه](#94-backup-record-custodian)) متولی پیش‌فرض است.
+- **نبود مسیر نام‌برده:** نبود هرگونه مسیر نام‌برده‌شده، خلأیی است که سرپرست باید در گزارش ثبت کند؛ دلیلی برای ثبت شخصیِ سابقهٔ جایگاه نیست.
+- **اعمال هم‌زمان دو قاعده:** این قاعده طرف‌ها را به‌سبب منفعتشان در سابقهٔ جایگاه مستثنا می‌کند؛ [§۷.۱ تفکیک وظایف](#71-separation-of-duties) کرسی‌ها را بر پایهٔ کارکرد جدا می‌کند. هر دو اعمال می‌شوند و پاسخ محدودکننده‌تر حاکم است.
 

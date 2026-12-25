@@ -7,17 +7,17 @@
 
 <a id="5-question-1-event-type-guide--what-kind-of-help-or-harm-occurred"></a>
 
-### 5. Question 1 Event-Type Guide — What Kind of Help or Harm Occurred?
+### 5. 질문 1 사건 유형 안내 — 어떤 도움이나 피해가 있었나?
 
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">참조 경로</span></strong></summary>
 
-- Upstream: [§4 Question 1 — What Happened?](#4-question-1--what-happened).
-- Read with: [Subcore 10-A §3 Event-Type Tables](subcore_10.010_standing_record_event_types_fields_custody.md#3-event-type-tables).
+- 상위 참조: [§4 질문 1 — 무슨 일이 있었나?](#4-question-1--what-happened).
+- 함께 읽기: [Subcore 10-A §3 Event-Type Tables](subcore_10.010_standing_record_event_types_fields_custody.md#3-event-type-tables).
 
 </details>
 
 <br>
 
-*In plain terms: use these tables to describe what happened after the facts are verified. They help identify the kind of contribution or violation involved. They do not decide how good or bad it was, assign a slot, or determine what happens because of it.*
+*쉽게 말해 사실 검증 후 이 표로 일어난 일을 설명한다. 기여나 위반의 유형을 식별하도록 돕는다. 좋고 나쁨의 정도, 슬롯 또는 결과를 결정하지 않는다.*
 

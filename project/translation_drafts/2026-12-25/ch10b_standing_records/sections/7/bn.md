@@ -14,8 +14,8 @@
 
 - পূর্ববর্তী:
   - **নীতি:**
-    - [Chapter Six §3 *Four-Seat Constitutional Requirement*](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) (*এই বিভাগ অবস্থান নথিতে নীতির যে শর্ত প্রয়োগ করে, এখানে তা সংকুচিত করা যায় না*);
-    - [Chapter Two §19.3 *Plural detection and review*](core_02.050_governance_incentive_application.md#193-misalignment-detection) (2.050 §19.3);
+    - [ষষ্ঠ অধ্যায় §3 *চার আসনের সাংবিধানিক শর্ত*](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) (*এই বিভাগ অবস্থান নথিতে নীতির যে শর্ত প্রয়োগ করে, এখানে তা সংকুচিত করা যায় না*);
+    - [দ্বিতীয় অধ্যায় §19.3 *বহুমুখী শনাক্তকরণ ও পর্যালোচনা*](core_02.050_governance_incentive_application.md#193-misalignment-detection) (2.050 §19.3);
   - **এই ফাইল:**
     - [§4.2](#42-silence-is-the-default) (*যাচাইকৃত সূচক ও বিষয়কে বিজ্ঞপ্তি*);
     - [§6.1](#61-minimum-record-contents) (*ন্যূনতম বিষয়বস্তু*);
@@ -27,15 +27,15 @@
 - স্তম্ভগুলো **জবাবদিহি** (প্রতিটি এন্ট্রির জন্য নির্দিষ্ট কর্তা জবাব দেন) ও **তদারকি** (কেউ নিজের দাবি যাচাই করেন না)। প্রধান লক্ষ্য **সমৃদ্ধি** ও **ধারাবাহিকতা**।
 - সঙ্গে পড়ুন:
   - **ব্যবস্থা ও প্রতিষ্ঠানের সনদ:**
-    - [*System Charter*](definitions/systems_institutions_charters.md#defc-s911-system-charter) ও
-    - [*Institutional Charter*](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (*প্রকাশিত পরিসর নথি যার ভূমিকা মানচিত্রে সনদভুক্ত পরিসরের নথি খোলার কর্তৃপক্ষ ও হেফাজতকারী নির্দিষ্ট থাকে*);
-    - [Chapter Five §6 *The Charter Role Map and Standing-Record Custody*](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6);
+    - [*ব্যবস্থা সনদ*](definitions/systems_institutions_charters.md#defc-s911-system-charter) ও
+    - [*প্রতিষ্ঠানের সনদ*](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (*প্রকাশিত পরিসর নথি যার ভূমিকা মানচিত্রে সনদভুক্ত পরিসরের নথি খোলার কর্তৃপক্ষ ও হেফাজতকারী নির্দিষ্ট থাকে*);
+    - [পঞ্চম অধ্যায় §6 *সনদের ভূমিকা মানচিত্র ও অবস্থান নথির হেফাজত*](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6);
     - **CI-6.205 §6** (*ব্যবস্থা ও প্রতিষ্ঠানের সনদের বিষয়বস্তু, পর্যালোচনা ও গঠন ছক*) — অবস্থান নথির হেফাজত ক্ষেত্র;
   - **আসন ও ভূমিকা মানচিত্র:**
     - [Subcore 6-A — **Subcore 6-A §3** *Seat Placement and Functional Separation*](subcore_06.010_constitutional_lanes.md#3-seat-placement-and-functional-separation) (*ভূমিকা মানচিত্রে আবশ্যিক আসন স্থাপন ও কর্তব্য পৃথকীকরণ*);
     - **CI-6.205 §2** (*কার্যকরী পৃথকীকরণ ও প্রাতিষ্ঠানিক আসন স্থাপন*);
     - **CI-6.205 §3** (*কর্তৃত্বের ধারা ও অর্পণ নিয়ন্ত্রণ*);
-    - [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries) — ভুল আসনের নিয়মসহ চারটি নথি আসন, الأنواع 1–4;
+    - [উপখণ্ড 6-A §7 আসনের তালিকা — প্রক্রিয়াগত ভূমিকার ধরন ও কার্যকরী সীমানা](subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries) — ভুল আসনের নিয়মসহ চারটি নথি আসন, ধরন 1–4;
   - **তদন্ত ও ব্যাকআপ:**
     - [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation) ও
     - **CF-16.435 §9** (*নথি, প্রেরণ ও ব্যাকআপ পথ*) যাচাইকৃত ফল হস্তান্তরের জন্য;
@@ -49,5 +49,5 @@
 
 <br>
 
-*সহজ কথায়, এই বিভাগ [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)-এর চার আসনের নিয়ম অবস্থান নথিতে প্রয়োগ করে। পরিবর্তন চাওয়া, তথ্য যাচাই, নথি লেখা ও রাখা এবং চ্যালেঞ্জ শোনা পৃথক কাজ। যাচাইকারী কর্তৃপক্ষ নথিতে এন্ট্রি দেয় না বা তার চ্যালেঞ্জ শোনে না ([§7.1 Separation of Duties](#71-separation-of-duties))। ব্যবস্থা বা প্রতিষ্ঠানের সনদ [Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)-এর সনদের ভূমিকা মানচিত্রে প্রতিটি আসনের অধিকারীকে চিহ্নিত করে। এই বিভাগ জানায় কাদের বাদ দেওয়া হয় ([§7.4 No Self-Custody](#74-no-self-custody)), পরিচালকের ও সংশ্লিষ্ট পক্ষের নথিতে ([§7.5 Two Kinds of Standing Record by Subject](#75-two-kinds-of-standing-record-by-subject)) এবং একটি নথিতে স্বার্থসংঘাত থাকা হেফাজতকারীর ক্ষেত্রে ([§7.6 Conflicted Custodian on a Single Standing Record](#76-conflicted-custodian-on-a-single-standing-record)) বাদ দেওয়ার পার্থক্য, আসনের নাম না থাকলে ([§7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)) বা কোনো সনদ প্রযোজ্য না হলে ([§7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)) নথি কোথায় যায়, অনানুষ্ঠানিক ও সীমিত কাজে নিয়মের প্রয়োগ ([§7.9 Informal and Small-Scope Records](#79-informal-and-small-scope-records)), এবং কারা আসন পেতে পারেন ও কী পরীক্ষায় উত্তীর্ণ হতে হয় ([§7.10 Who May Hold a Standing-Record Seat](#710-who-may-hold-a-standing-record-seat))। হেফাজত স্থির হলে হেফাজতকারীরা কী করেন তা [§8 অবস্থান নথি পরিচালনা](#8-handling-a-standing-record) জানায়।*
+*সহজ কথায়, এই বিভাগ [অধ্যায় 6 §3 চার-সিটের সাংবিধানিক প্রয়োজনীয়তা](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)-এর চার আসনের নিয়ম অবস্থান নথিতে প্রয়োগ করে। পরিবর্তন চাওয়া, তথ্য যাচাই, নথি লেখা ও রাখা এবং চ্যালেঞ্জ শোনা পৃথক কাজ। যাচাইকারী কর্তৃপক্ষ নথিতে এন্ট্রি দেয় না বা তার চ্যালেঞ্জ শোনে না ([§7.1 কর্তব্যের পৃথকীকরণ](#71-separation-of-duties))। ব্যবস্থা বা প্রতিষ্ঠানের সনদ [অধ্যায় 5 §6 চার্টার ভূমিকা-মানচিত্র ও প্রস্থিতি-নথির হেফাজত](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)-এর সনদের ভূমিকা মানচিত্রে প্রতিটি আসনের অধিকারীকে চিহ্নিত করে। এই বিভাগ জানায় কাদের বাদ দেওয়া হয় ([§7.4 নিজের নথির হেফাজত নয়](#74-no-self-custody)), পরিচালকের ও সংশ্লিষ্ট পক্ষের নথিতে ([§7.5 বিষয় অনুসারে অবস্থান নথির দুই ধরন](#75-two-kinds-of-standing-record-by-subject)) এবং একটি নথিতে স্বার্থসংঘাত থাকা হেফাজতকারীর ক্ষেত্রে ([§7.6 একটি অবস্থান নথিতে হেফাজতকারীর স্বার্থসংঘাত](#76-conflicted-custodian-on-a-single-standing-record)) বাদ দেওয়ার পার্থক্য, আসনের নাম না থাকলে ([§7.7 ব্যবস্থা বা প্রতিষ্ঠানের সনদে আসনের নাম না থাকলে](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)) বা কোনো সনদ প্রযোজ্য না হলে ([§7.8 কোনো ব্যবস্থা বা প্রতিষ্ঠানের সনদ নথিতে প্রযোজ্য না হলে](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)) নথি কোথায় যায়, অনানুষ্ঠানিক ও সীমিত কাজে নিয়মের প্রয়োগ ([§7.9 অনানুষ্ঠানিক ও সীমিত পরিসরের নথি](#79-informal-and-small-scope-records)), এবং কারা আসন পেতে পারেন ও কী পরীক্ষায় উত্তীর্ণ হতে হয় ([§7.10 অবস্থান নথির আসন কারা পেতে পারেন](#710-who-may-hold-a-standing-record-seat))। হেফাজত স্থির হলে হেফাজতকারীরা কী করেন তা [§8 অবস্থান নথি পরিচালনা](#8-handling-a-standing-record) জানায়।*
 

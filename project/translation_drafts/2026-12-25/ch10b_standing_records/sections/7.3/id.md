@@ -7,11 +7,11 @@
 
 <a id="73-record-custodian"></a>
 
-#### 7.3 Record Custodian
+#### 7.3 Kustodian catatan
 
-Every Standing Record has a named [**record custodian**](definitions/governance_architecture.md#defa-s36-record-custodian) that holds the Standing Record, controls versioning under **section 6.4**, publishes the challenge path under **section 6.1**, and answers for the Standing Record's continuity. It is a separate seat from the record-opening authority ([§7.1 Separation of Duties](#71-separation-of-duties)).
+Setiap Catatan Status memiliki [**pengelola catatan**](definitions/governance_architecture.md#defa-s36-record-custodian) bernama yang menyimpan catatan, mengendalikan versi menurut **bagian 6.4**, menerbitkan jalur gugatan menurut **bagian 6.1**, dan bertanggung jawab atas kesinambungannya. Posisinya terpisah dari otoritas pembuka ([§7.1 Pemisahan Tugas](#71-separation-of-duties)).
 
-- **Custody must not lapse:** When a custodian is dissolved, conflicted, or replaced, custody transfers with the full audit trail under [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) to the successor the System Charter, Institutional Charter, or backup designation names, or, where none is named, to the Backup Record Custodian ([§9.4 Backup Record Custodian](#94-backup-record-custodian)).
-- **If the Backup Record Custodian cannot act:** The supervising forum under **section 4.7** holds the Standing Record or designates a holder that passes the tests in [§7.10 Who May Hold a Standing-Record Seat](#710-who-may-hold-a-standing-record-seat). The subject, a claimant, or a challenger may take a Standing Record to that forum at once, and a forum that holds a Standing Record or designates its holder does not hear a contest of that Standing Record.
-- **One Standing Record or the whole store:** Where only one Standing Record is in conflict, only that Standing Record moves (see *Conflicted custodian on a single Standing Record* below); where the custodian itself ends or cannot continue, all the Standing Records it held move with their trail.
+- **Penguasaan tidak boleh terputus:** Bila kustodian dibubarkan, berkonflik, atau diganti, penguasaan berpindah bersama jejak audit lengkap menurut [Pelestarian Bukti](definitions/transparency_and_audit.md#defo13-evidence-preservation) kepada penerus yang disebut Piagam Sistem, Piagam Lembaga, atau penetapan cadangan, atau bila tidak ada, kepada Kustodian Catatan Cadangan ([§9.4 Pengelola Catatan Cadangan](#94-backup-record-custodian)).
+- **Bila Kustodian Catatan Cadangan tidak dapat bertindak:** Forum pengawas menurut **bagian 4.7** menyimpan catatan atau menunjuk pemegang yang lulus uji [§7.10 Siapa yang Boleh Memegang Posisi Catatan Status](#710-who-may-hold-a-standing-record-seat). Subjek, pengklaim, atau penggugat boleh segera membawa catatan ke forum itu, dan forum yang menyimpan atau menunjuk pemegang tidak mendengar gugatan catatan tersebut.
+- **Satu Catatan Status atau seluruh penyimpanan:** Jika konflik hanya menyangkut satu Catatan Status, hanya Catatan Status itu yang dipindahkan (lihat *Kustodian berkonflik pada satu Catatan Status* di bawah); jika kustodian itu berakhir atau tidak dapat melanjutkan tugasnya, seluruh Catatan Status yang dipegangnya dipindahkan beserta jejaknya.
 

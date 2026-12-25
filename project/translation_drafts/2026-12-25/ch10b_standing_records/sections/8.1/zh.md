@@ -7,21 +7,21 @@
 
 <a id="81-recorder-statements-are-inputs"></a>
 
-#### 8.1 Recorder Statements Are Inputs
+#### 8.1 记录者陈述是输入材料
 
-What a prior recorder says after the fact is weighed on these terms:
+事后记录者陈述按以下条件权衡。
 
-**Who speaks and who decides:**
+**谁陈述，谁决定**
 
-- **Prior recorder is a witness:** A later statement by the sentient or office that opened, verified, or previously held a Standing Record — supporting or refuting a claimed contribution, an alleged omission, or a contest — enters the Standing Record as verification material under **section 6.1** and passes the same verified-input gate as any other input. The prior recorder is a witness to the Standing Record, not its judge.
-- **Support, refutation, agreement:** A prior recorder's support does not by itself verify a contribution; their refutation does not by itself disprove one; their agreement with the subject or with a challenger settles nothing on its own.
-- **Availability:** A prior recorder's availability or unavailability neither freezes nor completes the Standing Record: where a prior recorder cannot be reached, the Standing Record says so and proceeds on the remaining verified materials.
-- **Who decides the weight:** How much a recorder statement weighs is a Subcores 3-A to 3-C question for the verify seat, not a custody question.
+- **前任记录者是证人。** 开启、核实或曾持有地位记录的主体或部门事后作出的陈述，无论支持或反驳所称贡献、所指遗漏或争议，均作为 **6.1 节**的核实材料进入记录，并通过与其他输入相同的核实门槛。前任记录者是证人，并非裁决者。
+- **支持、反驳、同意。** 前任记录者的支持本身不能核实贡献，反驳本身不能证明贡献不存在，与对象或质疑者的同意也不能单独决定任何事。
+- **可联系性。** 能否联系前任记录者既不冻结也不完成记录。联系不到时，记录注明并依据其余已核实材料继续。
+- **谁决定权重。** 陈述权重由分编 3-A 至 3-C 的核实席判断，保管席无此职责。
 
-**How a statement is weighed:**
+**如何权衡陈述**
 
-- **Good faith and accuracy:** The verifying authority reads a recorder statement as offered in [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith) absent contrary indication, but good faith goes to candour, not to accuracy; accuracy is established by corroboration under [Subcore 3-C §7 Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
-- **Corroborated statements:** A statement that agrees with contemporaneous logs, prior versions, audits, or independent validation carries the weight of those materials.
-- **Statements that stand alone:** A statement that stands alone is an attestation and does not by itself carry the burden. A statement from a claimant, subject, challenger, or an office in their control line is self-attestation for that purpose.
-- **Statements explaining an omission:** Where the statement explains *why* the Standing Record was left as it was — as when a prior recorder says an item was omitted because it had not been verified — it is evidence of the Standing Record's state at that time and of what was unverified then; it does not decide whether the omitted fact has since been verified, which the verify seat answers on the present materials.
+- **善意与准确性。** 无相反迹象时，核实机关按陈述出于[Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith)理解，但善意涉及坦诚，准确性须按[Subcore 3-C §7 Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard)以佐证确立。
+- **有佐证的陈述。** 与同期日志、先前版本、审计或独立验证一致的陈述具有这些材料的权重。
+- **孤立陈述。** 单独陈述属于证明性陈述，本身不足以承担举证责任。主张者、对象、质疑者或其控制线内部门的陈述，就此而言属于自我证明。
+- **解释遗漏的陈述。** 若陈述解释记录为何保持原状，例如前任记录者说因未经核实而省略某项，则它证明当时的记录状态及当时未核实的内容。遗漏事实此后是否已核实，须由核实席依据现有材料回答。
 

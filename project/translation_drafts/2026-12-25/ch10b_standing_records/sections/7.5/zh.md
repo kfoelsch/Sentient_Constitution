@@ -12,7 +12,7 @@
 利益冲突随对象而异，保管规则亦异。对象为章程方、其章程范围或其管理系统的记录属**运营者地位记录**。对象为使用、依赖或受该系统影响的有感知者或机构的记录属**利益相关者地位记录**。两者皆非时适用上述*职责分离*和*禁止自行保管*。两类均遵循这两项规则，以较窄结论为准。若同时涉及章程方和利益相关者，适用运营者规则。
 
 - **运营者地位记录。** 章程方将审判自身，故冲突持续存在。因此其 [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) 内所有部门均排除于此类全部记录之外，适用于整个章程范围而非逐份决定。
-  - 章程角色图指定开启授权者、保管者、质疑席和独立途径，均须位于该控制线之外（[Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)）。
+  - 章程角色图指定开启授权者、保管者、质疑席和独立途径，均须位于该控制线之外（[章 5 §6 章程角色图与地位记录保管](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)）。
   - 章程方不得选择、任命、通过其控制的渠道资助或罢免这些人员，也不得自行变更条目。
   - 控制线内任何部门均不得单独或依合并持有保障担任这些席位。
 - **利益相关者地位记录。** 冲突在于章程方对记录的利益，随记录而变。章程方常为主张者、指控方或受影响方，并通过服务、访问或付款对对象有权力。因此逐份决定排除。

@@ -9,7 +9,7 @@
 
 #### 7.1 కర్తవ్యాల వేర్పాటు
 
-ఇది [Chapter Six §3 *Four-Seat Constitutional Requirement*](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) ను స్థితి రికార్డులకు వర్తింపజేస్తుంది. ప్రతి రికార్డుకు నాలుగు కర్తవ్యాలు, ఒక్కొక్కటి వేరు స్థానం:
+ఇది [అధ్యాయం 6 §3 నాలుగు-సీట్ల రాజ్యాంగ ఆవశ్యకత](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) ను స్థితి రికార్డులకు వర్తింపజేస్తుంది. ప్రతి రికార్డుకు నాలుగు కర్తవ్యాలు, ఒక్కొక్కటి వేరు స్థానం:
 
 | కర్తవ్యం | అర్థం | [Subcore 6-A §3.1 Required Seat Placement on the Charter Role Map](subcore_06.010_constitutional_lanes.md#31-required-seat-placement-on-the-charter-role-map) ప్రకారం స్థానం |
 | --- | --- | --- |
@@ -18,7 +18,7 @@
 | **నమోదు, సంరక్షణ** | **విభాగం 6.4** ప్రకారం సంచిక రాయడం, రికార్డు ఉంచడం, సవాలు మార్గం ప్రచురించడం సంరక్షకుని పని. | **రికార్డు స్థానం** |
 | **సవాలు** | రికార్డు సవాలు విని **విభాగం 4.7** ప్రకారం పక్కన పెట్టడం, సరిచేయడం లేదా నిర్ధారించడం. | **సవాలు స్థానం** |
 
-కలిపి నిర్వహణకు ఈ పరిమితులు ఉన్నాయి ([Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) చూడండి):
+కలిపి నిర్వహణకు ఈ పరిమితులు ఉన్నాయి ([అధ్యాయం 6 §7 దామాషా పరిమాణం మరియు ఉమ్మడి నిర్వహణ](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) చూడండి):
 
 - **స్థానాల వేర్పాటు:**
   - **స్థానాల పంచుకోవడం:** సంస్థ ఆ జోడీకి **CJS-3.125 §11** (*జవాబుదారీ విస్తరించిన, అనుపాత అధికార నిబంధనలు*) మరియు **CI-6.205 §2** (*కార్య విభజన, స్థాన కేటాయింపు*) ప్రకారం తనిఖీ, సవాలు చేయగల కలిపి నిర్వహణ రక్షణను ప్రచురించకపోతే ఒక కార్యాలయం ఒకే రికార్డుపై రెండు స్థానాలు వహించదు.

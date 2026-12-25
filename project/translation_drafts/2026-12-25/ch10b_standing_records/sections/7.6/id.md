@@ -7,23 +7,23 @@
 
 <a id="76-conflicted-custodian-on-a-single-standing-record"></a>
 
-#### 7.6 Conflicted Custodian on a Single Standing Record
+#### 7.6 Kustodian berkonflik pada satu Catatan Status
 
-Sometimes the named custodian is excluded under *No self-custody* from one Standing Record, while still serving as custodian for the other Standing Records in the same chartered scope. The usual cause is that the claimant, the subject, or the challenger reports to the custodian. The exclusion covers that one Standing Record only, and lasts only as long as the conflict does. The answer is a substitute custodian for that Standing Record. The custodian does not simply step aside and leave the Standing Record waiting, and the custodian's other Standing Records do not move.
+Kadang kustodian bernama dikecualikan berdasarkan *Tidak ada kustodi sendiri* dari satu Catatan Status, tetapi tetap menjadi kustodian Catatan Status lain dalam lingkup berpiagam yang sama. Penyebab umumnya ialah pihak pengklaim, subjek, atau pihak yang menggugat melapor kepada kustodian. Pengecualian hanya mencakup Catatan Status tersebut dan berlaku hanya selama konflik berlangsung. Solusinya adalah kustodian pengganti untuk Catatan Status itu. Kustodian tidak boleh sekadar mengundurkan diri lalu membiarkan Catatan Status terbengkalai, dan Catatan Status lain yang dipegang kustodian tidak dipindahkan.
 
-- **The excluded custodian and custody:**
-  - **Excluded custodian:** The excluded custodian:
-    - **Logs:** the request and the conflict on the Standing Record under *Attributed entry* below.
-    - **Preserves:** the Standing Record and its evidence unchanged under [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation).
-    - **Keeps open:** the published challenge path.
-    - **Does not enter:** any new version of the Standing Record while the conflict lasts.
-  - **Where custody goes:** Custody of that Standing Record passes, with its full audit trail, to:
-    - **Named substitute:** the substitute Record-seat holder the System Charter, Institutional Charter, or Charter Role Map names for the system concerned (**CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 10; the **CI-6.205 §2** (*Functional Separation and Seat Placement*) substitute outside the control line).
-    - **None named:** the Backup Record Custodian ([§9.4 Backup Record Custodian](#94-backup-record-custodian)).
-    - **Backup Record Custodian cannot act:** the supervising forum under **section 4.7**. The forum either holds the Standing Record itself or designates a holder that passes the tests in [§7.10 Who May Hold a Standing-Record Seat](#710-who-may-hold-a-standing-record-seat).
-  - **Naming:** Whoever takes custody, whether a named substitute, the Backup Record Custodian, or the forum, is named on the Standing Record as the substitute custodian.
-- **Ending and misuse:**
-  - **When the conflict ends:** The interested party leaves the control line, or the Standing Record closes for its decision context. Custody may then return by a logged transfer under *Record custodian* above.
-  - **Entering anyway:** A custodian who keeps entering versions because they think the conflict is only a technicality commits the *No self-custody* failure. Whether a conflict is too small to matter is not the custodian's call to make.
-  - **Role map defect:** If an institution's Charter Role Map puts every custodian for a system inside the reporting line of the office that runs that system, the map has a defect under **CI-6.205 §2** (*Functional Separation and Seat Placement*) that the institution must correct. Until it does, the institution's Standing Records for that system go to a forum.
+- **Pengelola yang dikecualikan dan pengelolaan:**
+  - **Kustodian yang dikecualikan:** Kustodian yang dikecualikan:
+    - **Mencatat:** permintaan dan konflik pada Catatan Status berdasarkan *Entri teratribusi* di bawah.
+    - **Menjaga:** Catatan Status dan buktinya tanpa perubahan berdasarkan [Preservasi Bukti](definitions/transparency_and_audit.md#defo13-evidence-preservation).
+    - **Mempertahankan:** jalur gugatan yang diterbitkan tetap terbuka.
+    - **Tidak memasukkan:** versi baru Catatan Status selama konflik berlangsung.
+  - **Ke mana kustodi dialihkan:** Kustodi Catatan Status tersebut, beserta seluruh jejak auditnya, dialihkan kepada:
+    - **Pengganti yang disebut:** pemegang posisi Catatan pengganti yang disebut Piagam Sistem, Piagam Institusi, atau Peta Peran Piagam untuk sistem terkait (bidang 10 **CI-6.205 §6** (*Isi Piagam Sistem dan Institusi, Peninjauan, dan Templat Pembentukan*); pengganti di luar garis kendali menurut **CI-6.205 §2** (*Pemisahan Fungsional dan Penempatan Posisi*)).
+    - **Tidak disebut:** Pengelola Catatan Cadangan ([§9.4 Pengelola Catatan Cadangan](#94-backup-record-custodian)).
+    - **Pengelola Catatan Cadangan tidak dapat bertindak:** forum pengawas menurut **bagian 4.7**. Forum memegang sendiri catatan atau menunjuk pemegang yang lulus pengujian dalam [§7.10 Siapa yang Boleh Memegang Posisi Catatan Status](#710-who-may-hold-a-standing-record-seat).
+  - **Penyebutan:** Siapa pun yang mengambil alih kustodi, baik pengganti bernama, Kustodian Catatan Cadangan, maupun forum, disebut pada Catatan Status sebagai kustodian pengganti.
+- **Pengakhiran dan penyalahgunaan:**
+  - **Saat konflik berakhir:** Pihak berkepentingan keluar dari garis kendali, atau Catatan Status ditutup untuk konteks keputusannya. Kustodi kemudian dapat dikembalikan melalui transfer tercatat berdasarkan *Kustodian catatan* di atas.
+  - **Tetap memasukkan:** Kustodian yang terus memasukkan versi karena menganggap konflik itu hanya formalitas melakukan kegagalan *Tidak ada kustodi sendiri*. Kustodian tidak berwenang memutuskan bahwa suatu konflik terlalu kecil untuk dipedulikan.
+  - **Cacat peta peran:** Jika Peta Peran Piagam institusi menempatkan semua pengelola suatu sistem dalam jalur pelaporan kantor pengoperasinya, peta itu cacat menurut **CI-6.205 §2** (*Pemisahan Fungsional dan Penempatan Posisi*) dan institusi harus memperbaikinya. Sampai diperbaiki, Catatan Kedudukan institusi untuk sistem itu menuju forum.
 

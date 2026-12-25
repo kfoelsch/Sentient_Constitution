@@ -51,17 +51,20 @@ Subcore 7-O is the constitutional owner of **neutral consular protection**, **tr
   - keeps the public Treaty and External-Obligations Register and external-conflict log (§5 *Public Treaty and External-Obligations Register*); and
   - publishes neutral compliance reports and maintains cross-adopter liaison (§6 *Compliance Reporting and Cross-Adopter Liaison*);
 - **Its bounds:**
-  - works within firm limits on its power (§7 *Limits on Its Power*);
-  - works with other bodies as an equal (§8 *Working with Other Bodies*); and
-  - keeps a public trail and can be audited and challenged (§9 *Records, Audit, and Challenge*).
+  - stays within the limits listed below;
+  - works with other bodies as an equal (§7 *Working with Other Bodies*); and
+  - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Who it covers:** every national-tier polity adopter maintains a Public Consular and Treaty Office (or shares one under Chapter Seven §3 *Scaling*). Non-national or non-polity adopters that do not issue travel credentials apply §5 (*Public Treaty and External-Obligations Register*) and §6 (*Compliance Reporting and Cross-Adopter Liaison*) through a shared office or designated neutral register meeting Chapter Seven §3 (*What Makes a Body Independent*).
 
-**Out of scope:** The office does not:
+**Out of scope:** The office protects sentients abroad and keeps the treaty record honest. It does not:
 
-- **Direct foreign policy:** set foreign policy, negotiate treaties, recognize governments, impose sanctions, or speak for the polity on diplomatic strategy;
-- **Decide cases:** adjudicate disputes, interpret treaties with binding force over forums, or impose sanctions; or
-- **Conduct covert operations:** engage in intelligence gathering, covert action, or security policing.
+- **Direct foreign policy:** set foreign policy, negotiate treaties, make diplomatic commitments, recognize governments, direct the national executive's foreign service, or speak for the polity on diplomatic strategy;
+- **Decide cases:** adjudicate disputes, decide whether a treaty is valid, interpret treaties with binding force over forums, judge misconduct, or impose sanctions or penalties. It publishes its report, and refers the matter to the appropriate forum, where it finds:
+  - an omitted agreement;
+  - an improper Rights-Floor waiver; or
+  - executive interference in consular services; or
+- **Conduct covert operations:** gather intelligence, for security services or anyone else, take covert action, do security policing, or use consular contact as a cover for any of these.
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
@@ -186,28 +189,8 @@ The office supports transparency across borders without setting political policy
 - **Compliance reporting:** each reporting year, the office publishes a neutral report comparing the polity's registered treaty obligations against observed domestic compliance, flagging conflicts with the Chapter Four Rights Floor, delayed mitigations under Chapter Twenty-Three, or unreviewed operational annexes.
 - **Cross-adopter liaison:** where multiple polities or institutions adopt this Constitution, the office maintains neutral registry and verification links for published adoption documents, reciprocal consular arrangements, and [Subcore 13-A](subcore_13.010_cross_adopter_checks_remedy_durability.md#subcore-13-a-cross-adopter-checks-and-remedy-system-durability) cross-adopter record verification, without deciding any adopter's level of trust (which remains contestable before an [Institutional Forum](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums)).
 
-<a id="7-limits-on-its-power"></a>
-### 7. Limits on Its Power
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates); [Chapter Eighteen §11 Foreign Affairs, Treaties, and Diplomatic Service](core_18.000_assemblies.md#11-foreign-affairs-treaties-and-diplomatic-service).
-
-</details>
-
-<br>
-
-*In plain terms: this office protects sentients abroad and keeps the treaty record honest; it never runs foreign policy, negotiates deals, or decides disputes.*
-
-The office's power is limited as follows:
-
-- **No foreign-policy direction:** it does not set foreign policy, negotiate treaties, make diplomatic commitments, recognize foreign governments, or direct the national executive's foreign service.
-- **No sanctions or adjudication:** it does not decide whether a treaty is valid, impose penalties, or judge misconduct. Where it finds an omitted agreement, an improper Rights-Floor waiver, or executive interference in consular services, it publishes its report and refers the matter to the appropriate forum.
-- **No intelligence or covert work:** it never collects intelligence for security services or uses consular contact as a cover for covert operations.
-
-<a id="8-working-with-other-bodies"></a>
-### 8. Working with Other Bodies
+<a id="7-working-with-other-bodies"></a>
+### 7. Working with Other Bodies
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -228,8 +211,8 @@ The office works with other bodies as follows:
 - **The Public Disclosure Office:** cross-links treaty entries with foreign-influence contact records maintained by [Subcore 7-I](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office).
 - **The Public Audit Office:** [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies the office's consular service-level figures, register completeness, and operational-annex review counts.
 
-<a id="9-records-audit-and-challenge"></a>
-### 9. Records, Audit, and Challenge
+<a id="8-records-audit-and-challenge"></a>
+### 8. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -256,8 +239,8 @@ For this office:
 - **Challenge:** any sentient denied a travel or identity credential, refused consular assistance, or affected by an omission or error in the register may challenge the office's act or delay before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), or before a [Sentient Forum](core_17.000_forum_families_escalation_timeliness_support.md#31-sentient-forums) where urgent individual protection is at stake.
 - **Scaling:** a small polity adopter may share or use an office by published agreement, without reducing consular neutrality.
 
-<a id="10-statistical-process-control"></a>
-### 10. Statistical Process Control
+<a id="9-statistical-process-control"></a>
+### 9. Statistical Process Control
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 

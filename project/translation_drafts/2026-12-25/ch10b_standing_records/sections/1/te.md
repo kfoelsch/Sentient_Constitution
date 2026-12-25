@@ -31,7 +31,7 @@
   - ధ్రువీకరణ ఫలితాలు ధ్రువీకరించిన ఇన్‌పుట్లుగా మాత్రమే [Subcore 8-F §6 Relationship to Standing](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing) ద్వారం, దాని సంస్థాగత సమానమైన [Subcore 9-F §6 Relationship to Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing) ద్వారా చేరతాయి.
   - [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) నాలుగు స్థానాల నియమం **విభాగం 7** లో స్థితి రికార్డులకు వర్తిస్తుంది.
 
-**పరిధి:** ఈ ఫైల్ [§3 The Three Questions](#3-the-three-questions) నుండి [§8 Handling a Standing Record](#8-handling-a-standing-record) వరకు ఉంటుంది.
+**పరిధి:** ఈ ఫైల్ [§3 మూడు ప్రశ్నలు](#3-the-three-questions) నుండి [§8 స్థితి రికార్డు నిర్వహణ](#8-handling-a-standing-record) వరకు ఉంటుంది.
 
 - **ప్రశ్నలు, సంఘటన రకాలు:**
   - మూడు ప్రశ్నలు (**విభాగం 3**);

@@ -7,16 +7,16 @@
 
 <a id="77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed"></a>
 
-#### 7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed
+#### 7.7 அமைப்புமுறை அல்லது நிறுவனச் சாசனம் ஓர் இடத்தைப் பெயரிடாதபோது
 
-Where a Standing Record goes when the ordinary named route is unavailable depends on three questions, which the chart below takes in order. This section covers a System Charter or Institutional Charter that leaves a seat unnamed; [§7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record) covers the case where none reaches the Standing Record.
+வழக்கமான பெயரிடப்பட்ட பாதை கிடைக்காதபோது பதிவு எங்கு செல்கிறது என்பது வரைபடம் வரிசையாகக் கேட்கும் மூன்று கேள்விகளைப் பொறுத்தது. சாசனம் ஓர் இடத்தைப் பெயரிடாமல் விடுவதை இப்பகுதி கையாள்கிறது. எந்தச் சாசனமும் பொருந்தாத நிலையை [§7.8 எந்த அமைப்பு அல்லது நிறுவனச் சாசனமும் பதிவுக்குப் பொருந்தாதபோது மாற்று](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record) கையாள்கிறது.
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): how to read the chart</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">வாசகர் வழிகாட்டி (செயல்படுத்தாதது): வரைபடத்தை வாசிப்பது எப்படி</span></strong></summary>
 
-> In plain terms: a Standing Record is handled by the offices the System Charter or Institutional Charter names. If the System Charter or Institutional Charter leaves a seat unnamed, it is invalid until the gap is fixed, and the Standing Record goes to the Backup Record Authority and Backup Record Custodian, or to a forum. If no System Charter or Institutional Charter reaches the Standing Record at all, the institution's published seat placement decides, and where there is none the Standing Record goes to independent verification or, for informal and small-scope work, to the body that relies on it.
+> எளிமையாக, அமைப்புமுறை அல்லது நிறுவனச் சாசனம் பெயரிடும் அலுவலகங்கள் பதிவைக் கையாளும். சாசனம் ஓர் இடத்தைப் பெயரிடாமல் விட்டால் குறை சரியாகும்வரை அது செல்லாது, பதிவு மாற்று அதிகாரி மற்றும் காப்பாளரிடமோ மன்றத்திடமோ செல்லும். சாசனம் எதுவும் பொருந்தாவிட்டால் வெளியிடப்பட்ட இட ஒதுக்கீடு தீர்மானிக்கும். அதுவும் இல்லாவிட்டால் சுயாதீனச் சரிபார்ப்பு அல்லது முறைசாரா சிறு பணியில் பதிவைச் சாரும் அமைப்பு கையாளும்.
 >
-> Every path ends at the same box: one office verifies the facts and a separate one enters and holds the Standing Record, and [§8 Handling a Standing Record](#8-handling-a-standing-record) then governs what the holders do with it. Solid arrows are the main path. Dotted arrows are hand-offs, labeled with the section that makes them. The boxes with double side bars belong to another chapter, and the last one is where effects on standing are drawn, from the Standing Record, without rewriting it. The chart adds no duty, seat, or field.
+> எல்லாப் பாதைகளும் ஒரே பெட்டியில் முடிகின்றன. ஓர் அலுவலகம் உண்மைகளைச் சரிபார்க்கிறது, வேறொன்று பதிவை உள்ளிட்டு காக்கிறது. பின்னர் [§8 நிலைப் பதிவைக் கையாளுதல்](#8-handling-a-standing-record) காப்பாளர்களின் செயல்களை ஆள்கிறது. தொடர் அம்புகள் முதன்மைப் பாதை, புள்ளி அம்புகள் பிரிவுடன் ஒப்படைப்பைக் காட்டுகின்றன. இரட்டை விளிம்புப் பெட்டிகள் வேறு அத்தியாயத்தைச் சேர்ந்தவை. கடைசியில் பதிவை மாற்றாமல் அதன் நிலை விளைவுகள் பெறப்படுகின்றன. வரைபடம் புதிய கடமை, இடம் அல்லது புலத்தைச் சேர்க்கவில்லை.
 
 </details>
 
@@ -24,30 +24,30 @@ Where a Standing Record goes when the ordinary named route is unavailable depend
 
 ```mermaid
 flowchart TB
-    S(["§7.2, §7.3 A Standing Record needs<br/>a record-opening authority<br/>and a record custodian"])
-    Q1{"§7.7, §7.8<br/>Does a System Charter or<br/>Institutional Charter<br/>reach the Standing Record?"}
-    Q2{"§7.7<br/>Is every required<br/>seat named and filled?"}
-    Q3{"§7.8<br/>Is there a published<br/>seat placement?"}
-    G["§7.7 A seat is unnamed or vacant<br/><br/>The Charter is invalid until it is fixed.<br/>The Backup Record Authority verifies and the<br/>Backup Record Custodian holds, or a forum<br/>under §4.7 takes it, and the standing<br/>record stays whole with one custodian"]
-    N["§7.2, §7.3 The named holders act<br/><br/>The Charter Role Map names them.<br/>§7.4 to §7.6 exclusions still apply"]
-    L["§7.8 Published seat placement decides<br/><br/>Verify-or-Authorize seat: verifies<br/>Record seat: holds<br/>The Initiating seat does neither"]
-    I["§7.8 No published seat placement either<br/><br/>Independent verification under §7.4,<br/>or the relying body under §7.9<br/>for informal and small-scope records"]
-    X[["Chapter Five §6.7<br/><br/>Outside this file<br/><br/>Gap log, response windows,<br/>and return of custody"]]
-    E["§8 Standing Record entered and held<br/><br/>One office verified it; another enters and holds it.<br/>Every entry is attributed:<br/>it names who made it and<br/>under what authority.<br/>§8 governs what the holders do next:<br/>entries, challenges, and corrections"]
-    T[["Subcore 10-F — Question 3<br/><br/>Outside this file<br/><br/>Effects on standing are drawn from the<br/>Standing Record and never rewrite it"]]
+    S(["§7.2, §7.3 நிலைப் பதிவுக்குத் தேவை<br/>பதிவைத் திறக்கும் அதிகாரியும்<br/>பதிவுக் காப்பாளரும்"])
+    Q1{"§7.7, §7.8<br/>அமைப்புமுறை அல்லது<br/>நிறுவனச் சாசனம்<br/>பதிவுக்குப் பொருந்துமா?"}
+    Q2{"§7.7<br/>தேவையான ஒவ்வொரு இடமும்<br/>பெயரிடப்பட்டு நிரம்பியதா?"}
+    Q3{"§7.8<br/>வெளியிடப்பட்ட இட ஒதுக்கீடு உள்ளதா?"}
+    G["§7.7 இடம் பெயரிடப்படவில்லை அல்லது காலி<br/><br/>திருத்தும்வரை சாசனம் செல்லாது.<br/>மாற்று அதிகாரி சரிபார்த்து மாற்றுக் காப்பாளர்<br/>காக்கிறார் அல்லது §4.7 கீழ் மன்றம் ஏற்கிறது.<br/>பதிவு ஒரே காப்பாளரிடம் முழுமையாக உள்ளது"]
+    N["§7.2, §7.3 பெயரிடப்பட்டவர்கள் செயல்படுவர்<br/><br/>சாசனப் பங்கு வரைபடம் பெயரிடுகிறது.<br/>§7.4 முதல் §7.6 வரை விலக்குகள் பொருந்தும்"]
+    L["§7.8 வெளியிடப்பட்ட இட ஒதுக்கீடு தீர்மானிக்கும்<br/><br/>சரிபார்ப்பு அல்லது அங்கீகார இடம் சரிபார்க்கும்<br/>பதிவிடம் காக்கும்<br/>தொடக்க இடம் இரண்டையும் செய்யாது"]
+    I["§7.8 வெளியிடப்பட்ட இட ஒதுக்கீடும் இல்லை<br/><br/>§7.4 கீழ் சுயாதீனச் சரிபார்ப்பு,<br/>அல்லது §7.9 கீழ் முறைசாரா சிறு<br/>வரம்புப் பதிவுகளுக்குச் சார்ந்த அமைப்பு"]
+    X[["ஐந்தாம் அத்தியாயம் §6.7<br/><br/>இக்கோப்பிற்கு வெளியே<br/><br/>குறைப் பதிவு, பதில் காலங்கள்<br/>மற்றும் காப்பைத் திருப்புதல்"]]
+    E["§8 நிலைப் பதிவு உள்ளிடப்பட்டுக் காக்கப்படுகிறது<br/><br/>ஓர் அலுவலகம் சரிபார்த்தது, மற்றொன்று உள்ளிட்டுக் காக்கிறது.<br/>ஒவ்வொரு உள்ளீட்டிலும் யார் எந்த<br/>அதிகாரத்தில் செய்தார் எனப் பெயரிடப்படுகிறது.<br/>§8 காப்பாளர்களின் அடுத்த பணியை ஆள்கிறது:<br/>உள்ளீடுகள், முறையீடுகள், திருத்தங்கள்"]
+    T[["துணைப்பிரிவு 10-F — கேள்வி 3<br/><br/>இக்கோப்பிற்கு வெளியே<br/><br/>நிலை மீதான விளைவுகள் பதிவிலிருந்து பெறப்படுகின்றன<br/>அதை மீண்டும் எழுதுவதில்லை"]]
     S --> Q1
-    Q1 -->|"Yes"| Q2
-    Q1 -->|"No"| Q3
-    Q2 -->|"No"| G
-    Q2 -->|"Yes"| N
-    Q3 -->|"Yes"| L
-    Q3 -->|"No"| I
-    G -.->|"§7.7 gap process"| X
+    Q1 -->|"ஆம்"| Q2
+    Q1 -->|"இல்லை"| Q3
+    Q2 -->|"இல்லை"| G
+    Q2 -->|"ஆம்"| N
+    Q3 -->|"ஆம்"| L
+    Q3 -->|"இல்லை"| I
+    G -.->|"§7.7 குறைச் செயல்முறை"| X
     G --> E
     N --> E
     L --> E
     I --> E
-    E -.->|"§8 Every effect must<br/>trace to an attributed entry"| T
+    E -.->|"§8 ஒவ்வொரு விளைவும்<br/>பெயரிட்ட உள்ளீட்டுடன் இணைய வேண்டும்"| T
     style S fill:#1e293b,stroke:#64748b,color:#ffffff
     style Q1 fill:#1e293b,stroke:#ea580c,color:#ffffff
     style Q2 fill:#1e293b,stroke:#ea580c,color:#ffffff
@@ -61,10 +61,10 @@ flowchart TB
     style T fill:#1e293b,stroke:#9333ea,color:#ffffff
 ```
 
-The rules for Standing Records under such a System Charter or Institutional Charter are set out in full in [Subcore 10-A §5 Unnamed Seats in a System Charter or Institutional Charter](subcore_10.010_standing_record_event_types_fields_custody.md#5-unnamed-seats-in-a-system-charter-or-institutional-charter). Their guarantees are:
+அத்தகைய சாசனத்தின் கீழான நிலைப் பதிவுகளின் முழு விதிகள் [துணைப்பிரிவு 10-A §5 அமைப்புமுறை அல்லது நிறுவனச் சாசனத்தில் பெயரிடப்படாத இடங்கள்](subcore_10.010_standing_record_event_types_fields_custody.md#5-unnamed-seats-in-a-system-charter-or-institutional-charter) இல் உள்ளன. அவற்றின் உத்தரவாதங்கள்
 
-- **Invalid until fixed:** a System Charter or Institutional Charter that leaves a required record seat or the independent route unnamed is invalid, and a change that would do so is not allowed; [Chapter Five §6.7 Gaps in the Map for Operator Standing Records](core_05.000_charters.md#67-gaps-in-the-map-for-operator-standing-records) owns the gap process.
-- **No one fills the seat on the side:** while a required seat is vacant with no valid replacement, no one performs its function. The Standing Record goes to the Backup Record Authority and the Backup Record Custodian, or to a forum under [§4.7 Forum Boundary](#47-forum-boundary), and each Standing Record stays whole with one custodian.
-- **Held inside the line, it moves out:** once notice of the gap reaches a forum, a registrar, or the Backup Record Authority, a Standing Record held by an office inside the Chartered Party's Material Control Line moves to the Backup Record Custodian with its full trail.
-- **Access is not authority:** a steward asked to fill a seat not given to them declines it, logs the request and the gap, sends the Standing Record on, and keeps their duties to halt, log, preserve, notify, and escalate.
+- **திருத்தும்வரை செல்லாது:** தேவையான பதிவிடத்தையோ சுயாதீனப் பாதையையோ பெயரிடாத சாசனம் செல்லாது, அவ்வாறு செய்யும் மாற்றமும் அனுமதியில்லை. குறைச் செயல்முறையை [ஐந்தாம் அத்தியாயம் §6.7 இயக்குநர் நிலைப் பதிவுகளுக்கான வரைபடக் குறைகள்](core_05.000_charters.md#67-gaps-in-the-map-for-operator-standing-records) ஆள்கிறது.
+- **யாரும் இடத்தைத் தாமாக நிரப்பக்கூடாது:** செல்லத்தக்க மாற்றின்றி தேவையான இடம் காலியாக இருக்கையில் எவரும் அதன் பணியைச் செய்யக்கூடாது. பதிவு மாற்று அதிகாரி மற்றும் காப்பாளரிடமோ [§4.7 மன்ற எல்லை](#47-forum-boundary) கீழான மன்றத்திடமோ செல்லும். ஒவ்வொரு பதிவும் ஒரே காப்பாளரிடம் முழுமையாக இருக்கும்.
+- **சங்கிலிக்குள் உள்ள பதிவு வெளியேறுகிறது:** குறை அறிவிப்பு மன்றம், பதிவாளர் அல்லது மாற்று அதிகாரியை அடைந்ததும் சாசனத் தரப்பின் பொருளுள்ள கட்டுப்பாட்டுச் சங்கிலிக்குள் உள்ள அலுவலகத்திடமிருந்து பதிவு முழுத் தடத்துடன் மாற்றுக் காப்பாளரிடம் செல்கிறது.
+- **அணுகல் அதிகாரமல்ல:** வழங்கப்படாத இடத்தை நிரப்பக் கேட்கப்படும் பொறுப்பாளர் மறுத்து, கோரிக்கையையும் குறையையும் பதிவு செய்து, பதிவை அனுப்பி, நிறுத்துதல், பதிவு, பாதுகாப்பு, அறிவிப்பு, மேலனுப்புதல் கடமைகளைத் தொடர்கிறார்.
 

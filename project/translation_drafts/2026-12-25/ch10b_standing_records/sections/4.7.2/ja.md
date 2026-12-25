@@ -7,10 +7,10 @@
 
 <a id="472-forum-findings-and-the-question-2-measurement"></a>
 
-##### 4.7.2 Forum Findings and the Question 2 Measurement
+##### 4.7.2 フォーラム認定と問い2の測定
 
-A forum's verified factual findings may supply the factual basis for a Question 1 Standing Record. They do **not** determine the Question 2 measurement of how good or bad the verified contribution or violation was ([§4.6 Stage Boundary](#46-stage-boundary)). Accordingly:
+フォーラムの検証済み事実認定は問い1の記録の事実的基礎となり得る。検証済み貢献や違反の良し悪しを測る問い2は決め**ない**（[§4.6 段階の境界](#46-stage-boundary)）。したがって、
 
-- Forum proceedings must **not** merge contribution and violation material into one net score, blended merits answer, or undifferentiated standing label; linked Standing Records remain separate under [§4.1 Standing Records: Kinds and Subjects](#41-standing-records-kinds-and-subjects) and [§4.4 Linked Standing Records and No-Offset Bridge](#44-linked-standing-records-and-no-offset-bridge).
-- Forum outputs must **not** substitute dispute narratives, routing convenience, or panel preference for demonstrable verified inputs ([§4.5 Verified-Input Gate](#45-verified-input-gate)), separate measurement ([Subcore 10-D §3 Question 2 — How Good or Bad Was It?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it)), or the standing-effect mechanics owned by [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
+- フォーラム手続は貢献と違反の資料を純点数、混合した当否の答え、区別のない地位ラベルに合算しては**ならない**。関連記録は[§4.1 地位記録の種類と対象](#41-standing-records-kinds-and-subjects)と[§4.4 関連地位記録と相殺禁止](#44-linked-standing-records-and-no-offset-bridge)に従い分離する。
+- フォーラム出力は紛争叙述、振分けの便宜、パネルの選好を、実証可能な検証済み入力（[§4.5 検証済み入力の関門](#45-verified-input-gate)）、別個の測定（[Subcore 10-D §3 Question 2 — How Good or Bad Was It?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it)）、[Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)が所管する地位効果の仕組みに代えては**ならない**。
 

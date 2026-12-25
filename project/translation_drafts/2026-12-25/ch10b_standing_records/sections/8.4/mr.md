@@ -7,21 +7,21 @@
 
 <a id="84-custody-is-not-delay-and-custody-is-not-ownership"></a>
 
-#### 8.4 Custody Is Not Delay, and Custody Is Not Ownership
+#### 8.4 ताबा म्हणजे विलंब किंवा मालकी नाही
 
-Who holds a Standing Record, and any dispute over it, is handled on these terms:
+नोंदीचा ताबा आणि त्यावरील वाद पुढील अटींनुसार हाताळले जातात
 
-- **Send it on, do not wait:** If it is unclear who should hold or act on a Standing Record, send the matter to the authority that is named, or to an independent one. Do not wait for the question to settle first.
-- **No stalling:** Nobody may use any of these three things to keep the Standing Record open, keep it closed, or leave it uncorrected past the time limits (tier windows) in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) and [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*):
-  - **A custody dispute:** a dispute over who holds the Standing Record;
-  - **A missing recorder:** a prior recorder who cannot be reached; or
-  - **An unnamed seat:** the record-opening authority, record custodian, or contest seat for the Standing Record has not been named, either because a System Charter or Institutional Charter leaves it unnamed ([§7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)) or because none reaches the Standing Record ([§7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)).
-- **Holding is not owning:** Holding a Standing Record gives no power over:
-  - how Question 2 measurement is calibrated;
-  - the Subcore 10-F effects on standing; or
-  - the subject of the Standing Record.
-- **Misuse is its own violation:** A custodian that does any of the following becomes the subject of a separate violation Standing Record under **section 5.2** (*Obstruction of Accountability*):
-  - applies an effect;
-  - hides the challenge path; or
-  - makes entry depend on the subject's cooperation.
+- **थांबू नका, पुढे पाठवा:** अभिलेख कोणी धारण करावा किंवा त्यावर कृती करावी हे स्पष्ट नसेल तर नामित प्राधिकाऱ्याकडे किंवा स्वतंत्र प्राधिकाऱ्याकडे बाब पाठवा. आधी प्रश्न सुटण्याची वाट पाहू नका.
+- **विलंब नको:** [सतरावे प्रकरण §5 वेळेत निराकरण, महत्त्व स्तर व विलंबविरोधी शिस्त](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) व [अनुच्छेद XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*वेळेत निराकरण व विलंबविरोधी किमान मर्यादा*) मधील कालमर्यादांपलीकडे नोंद उघडी, बंद किंवा अदुरुस्त ठेवण्यासाठी या तीन गोष्टी वापरता येत नाहीत
+  - **अभिरक्षण-विवाद:** प्रस्थिति अभिलेख कोण धारण करतो यावरील विवाद;
+  - **अनुपलब्ध नोंदकर्ता:** संपर्क न होऊ शकणारा आधीचा नोंदकर्ता; किंवा
+  - **अनामित आसन:** अभिलेख-उघडण्याचा प्राधिकारी, अभिलेख अभिरक्षक किंवा आव्हान-आसन नामित केलेले नाही — प्रणाली सनद किंवा संस्थात्मक सनदेत ते अनामित असल्यामुळे ([§7.7 प्रणाली सनद किंवा संस्थात्मक सनदेत आसन अनामित राहिल्यास](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)) किंवा अशी सनद अभिलेखापर्यंत पोहोचत नसल्यामुळे ([§7.8 कोणतीही प्रणाली सनद किंवा संस्थात्मक सनद प्रस्थिति अभिलेखापर्यंत पोहोचत नसल्यास पर्यायी व्यवस्था](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)).
+- **धारण करणे म्हणजे मालकी नव्हे:** प्रस्थिति अभिलेख धारण केल्याने पुढील बाबींवर अधिकार मिळत नाही:
+  - प्रश्न 2 चे मापन कसे अंशांकित होते;
+  - अध्याय तेराचे प्रस्थिति परिणाम; किंवा
+  - प्रस्थिति अभिलेखाचा विषय.
+- **गैरवापर स्वतः उल्लंघन आहे:** पुढीलपैकी काही करणारा नोंदपाल **विभाग 5.2** (*उत्तरदायित्वातील अडथळा*) अंतर्गत स्वतंत्र उल्लंघन नोंदीचा विषय होतो
+  - परिणाम लागू करतो;
+  - आव्हान मार्ग लपवतो; किंवा
+  - विषयाच्या सहकार्यावर नोंद अवलंबून ठेवतो.
 

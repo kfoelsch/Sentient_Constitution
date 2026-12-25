@@ -7,24 +7,24 @@
 
 <a id="85-physical-backup-and-certified-copies"></a>
 
-#### 8.5 Physical Backup and Certified Copies
+#### 8.5 भौतिक बैकअप और प्रमाणित प्रतियाँ
 
-A Standing Record outlasts the system that first held it, and the sentient it is about has a stake in being able to hold it.
+प्रस्थिति अभिलेख उसे पहले रखने वाले सिस्टम से अधिक समय तक रहता है और जिस सेंटिएंट के बारे में है, उसके लिए उसे रख पाना महत्वपूर्ण है।
 
-- **High-slot Standing Records are Essential Records:** A Standing Record at slot 5 or above on the Contribution Axis or the Violation Axis ([Subcore 10-D §6.1 Table 1 — Slot Display Labels](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)) is an [Essential Record](definitions/forums_and_routing.md#defa24-essential-record).
-  - **When:** Its record custodian arranges a physical backup of each version in which the Standing Record sits at slot 5 or above, starting with the version that first assigns the slot ([§6.4 Versioning](#64-versioning)). The system does this by rule and no one makes a separate request.
-  - **Where:** The physical backups are held as Essential Record backups under [Subcore 17-D §4 Retention Classes and Physical Backup](subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup): at least three separate places in different regions, with different custodians. The record custodian does not hold them, and neither does anyone in the subject's or the record custodian's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) ([§7.4 No Self-Custody](#74-no-self-custody)).
-  - **What stays the same:** The record custodian still holds the working Standing Record under [§7.3 Record Custodian](#73-record-custodian). Only the backup is held elsewhere.
-- **Certified copy on request:** Any sentient may ask the record custodian for a certified physical copy of each Standing Record about them, at any slot.
-  - **The copy and its cost:**
-    - **What it is:** A true copy of the current version on paper or other durable physical media, with its version, date, and hash, certified by the record custodian as a true copy.
-    - **At cost:** The record custodian may charge no more than the actual cost of making, certifying, and delivering the copy, and nothing else. Cost may not be used to discourage or delay the request, or to make it depend on anything else.
-    - **Waiver:** The record custodian waives the cost for any sentient who says they cannot pay. The sentient's statement is enough: no proof of means, no hearing, and no repayment term. The body that keeps the Standing Record bears the cost and may not recover it from the sentient.
-  - **Speed, content, and effect:**
-    - **How fast:** A copy request is not a System or Institution step and states no window of its own, so the default window applies ([Chapter Two §15.6 Default Window](core_02.040_stewardship_capacity_principles.md#156-default-window)). The record custodian answers, decides any waiver, and starts the copy within the Tier C intake target, and sends the copy within the Tier C outer bound ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)).
-    - **What it may leave out:** Other sentients' data and restricted information are withheld or redacted on the terms of [Article XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) and **CF-16.415 §10** (*Restricted Information Authority*). The copy says where a part is withheld and on what basis, wherever that statement does not itself create material risk.
-    - **Not a challenge:** A request for a copy is not a challenge, pauses nothing, and needs no stated reason.
-- **Refusal is misuse:** A record custodian that refuses, stalls, or overcharges a certified-copy request misuses custody under [§8.4 Custody Is Not Delay, and Custody Is Not Ownership](#84-custody-is-not-delay-and-custody-is-not-ownership).
+- **उच्च स्लॉट के अभिलेख आवश्यक अभिलेख हैं:** योगदान या उल्लंघन अक्ष पर स्लॉट 5 या ऊपर का अभिलेख ([Subcore 10-D §6.1 Table 1 — Slot Display Labels](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)) एक [Essential Record](definitions/forums_and_routing.md#defa24-essential-record) है।
+  - **कब:** इसका अभिरक्षक प्रत्येक उस संस्करण का भौतिक बैकअप व्यवस्थित करता है जिसमें स्लॉट 5 या ऊपर है, पहली बार स्लॉट देने वाले संस्करण से ([§6.4 संस्करण प्रबंधन](#64-versioning))। सिस्टम यह नियम से करता है, अलग अनुरोध आवश्यक नहीं।
+  - **कहाँ:** भौतिक बैकअप [Subcore 17-D §4 Retention Classes and Physical Backup](subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) के तहत आवश्यक अभिलेख के बैकअप के रूप में अलग क्षेत्रों में कम से कम तीन अलग स्थानों पर अलग अभिरक्षकों के पास रखे जाते हैं। रिकॉर्ड अभिरक्षक या विषय अथवा अभिरक्षक की [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) में कोई इन्हें नहीं रखता ([§7.4 स्वयं अभिरक्षा निषिद्ध](#74-no-self-custody))।
+  - **क्या वही रहता है:** अभिरक्षक [§7.3 अभिलेख अभिरक्षक](#73-record-custodian) के तहत कार्यरत अभिलेख रखता है। केवल बैकअप कहीं और रखा जाता है।
+- **अनुरोध पर प्रमाणित प्रति:** कोई भी सेंटिएंट किसी भी स्लॉट पर अपने बारे में हर अभिलेख की प्रमाणित भौतिक प्रति अभिरक्षक से माँग सकता है।
+  - **प्रति और उसकी लागत:**
+    - **क्या है:** वर्तमान संस्करण की कागज या अन्य टिकाऊ भौतिक माध्यम पर सत्य प्रति, जिसमें संस्करण, तिथि और हैश हों तथा अभिरक्षक उसे सत्य प्रति प्रमाणित करे।
+    - **वास्तविक लागत पर:** अभिरक्षक केवल बनाने, प्रमाणित करने और पहुँचाने की वास्तविक लागत ले सकता है, और कुछ नहीं। लागत से अनुरोध को हतोत्साहित, विलंबित या किसी अन्य बात पर निर्भर नहीं किया जा सकता।
+    - **छूट:** जो सेंटिएंट भुगतान न कर सकने की बात कहे, अभिरक्षक उसकी लागत माफ करता है। उसका कथन पर्याप्त है। साधनों का प्रमाण, सुनवाई या पुनर्भुगतान की शर्त नहीं है। अभिलेख रखने वाला निकाय लागत उठाता है और उसे सेंटिएंट से वसूल नहीं सकता।
+  - **गति, सामग्री और प्रभाव:**
+    - **समय:** प्रति का अनुरोध सिस्टम या संस्था का चरण नहीं है और उसकी अपनी समय-सीमा नहीं दी गई, इसलिए सामान्य सीमा लागू है ([Chapter Two §15.6 Default Window](core_02.040_stewardship_capacity_principles.md#156-default-window))। अभिरक्षक Tier C की प्रवेश लक्ष्य-सीमा में उत्तर देता, छूट तय करता और प्रति बनाना शुरू करता है तथा Tier C की अधिकतम सीमा में भेजता है ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds))।
+    - **क्या छोड़ा जा सकता है:** अन्य सेंटिएंट का डेटा और प्रतिबंधित सूचना [Article XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) और **CF-16.415 §10** के तहत रोकी या संपादित की जाती है। जहाँ स्वयं कथन से महत्वपूर्ण जोखिम न हो, प्रति बताती है कि कहाँ और किस आधार पर अंश रोका गया।
+    - **चुनौती नहीं:** प्रति का अनुरोध चुनौती नहीं है, कुछ नहीं रोकता और कारण बताने की जरूरत नहीं है।
+- **इनकार दुरुपयोग है:** प्रमाणित प्रति के अनुरोध से इनकार, विलंब या अधिक शुल्क लेना [§8.4 अभिरक्षा विलंब या स्वामित्व नहीं है](#84-custody-is-not-delay-and-custody-is-not-ownership) के तहत अभिरक्षा का दुरुपयोग है।
 
-**Continuation.** Question 2 measurement continues in [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it), beginning with [Subcore 10-D — section 3 — Question 2: how good or bad was it?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it).
+**आगे।** प्रश्न 2 का मापन [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) में जारी है, जिसका आरंभ [Subcore 10-D — section 3 — Question 2: how good or bad was it?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it) से होता है।
 

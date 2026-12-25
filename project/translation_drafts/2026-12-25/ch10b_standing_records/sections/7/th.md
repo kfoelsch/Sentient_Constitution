@@ -14,7 +14,7 @@
 
 - ต้นทาง:
   - **หลักการ:**
-    - [Chapter Six §3 *Four-Seat Constitutional Requirement*](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) (*ข้อกำหนดหลักการที่ส่วนนี้ใช้กับบันทึก ห้ามจำกัดที่นี่*);
+    - [บท 6 §3 ข้อกำหนดตามรัฐธรรมนูญสี่ที่นั่ง](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) (*ข้อกำหนดหลักการที่ส่วนนี้ใช้กับบันทึก ห้ามจำกัดที่นี่*);
     - [Chapter Two §19.3 *Plural detection and review*](core_02.050_governance_incentive_application.md#193-misalignment-detection) (2.050 §19.3);
   - **ไฟล์นี้:**
     - [§4.2](#42-silence-is-the-default) (*เหตุเริ่มยืนยัน แจ้งผู้เกี่ยวข้อง*);
@@ -24,13 +24,13 @@
   - **นิยามและหลักฐาน:**
     - [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) (*บันทึก ยืนยัน และสืบได้*);
     - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*สายการดูแลหลักฐาน*).
-- หลักสี่ประการ: **accountability** (a named actor answers for every entry); **การกำกับ** (no party verifies its own claim). เป้าหมายหลัก: **ความรุ่งเรือง** and **ความต่อเนื่อง**.
+- - องค์ประกอบสี่: **ความรับผิดชอบ** (ผู้รับผิดแต่ละรายการ) **การกำกับ** (ไม่ตรวจข้ออ้างตนเอง) เป้าหมายหลัก **ความรุ่งเรือง** และ **ความต่อเนื่อง**
 - อ่านร่วมกับ:
   - **กฎบัตรระบบและสถาบัน:**
     - [*System Charter*](definitions/systems_institutions_charters.md#defc-s911-system-charter) and
     - [*Institutional Charter*](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (*เอกสารขอบเขตเผยแพร่ที่แผนบทบาทระบุผู้เปิดและผู้ดูแล*);
-    - [Chapter Five §6 *The Charter Role Map and Standing-Record Custody*](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6);
-    - **CI-6.205 §6** (*เนื้อหา ทบทวน และแบบจัดตั้งกฎบัตรระบบและสถาบัน*) — the Standing-Record custody field;
+    - [บท 5 §6 แผนที่บทบาทกฎบัตรและการดูแลบันทึกยืน](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6);
+    - **CI-6.205 §6** (*เนื้อหา การทบทวน และแบบจัดตั้งกฎบัตร*) — ช่องการเก็บบันทึกสถานะ
   - **ที่นั่งและแผนบทบาท:**
     - [Subcore 6-A — **Subcore 6-A §3** *Seat Placement and Functional Separation*](subcore_06.010_constitutional_lanes.md#3-seat-placement-and-functional-separation) (*การจัดที่จำเป็นในแผนบทบาท การแยกหน้าที่*);
     - **CI-6.205 §2** (*การแยกหน้าที่และจัดที่นั่ง การจัดของสถาบัน*);
@@ -49,5 +49,5 @@
 
 <br>
 
-*กล่าวโดยง่าย ส่วนนี้ใช้กฎสี่ที่นั่งใน [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) กับบันทึกสถานะ การขอเปลี่ยน ยืนยันข้อเท็จจริง ลงและเก็บบันทึก และฟังคำทักท้วงเป็นงานแยก สำนักงานที่ยืนยันไม่ลงบันทึกหรือฟังการโต้แย้ง ([§7.1 Separation of Duties](#71-separation-of-duties)) กฎบัตรระบบหรือสถาบันระบุแต่ละที่ในแผนบทบาทตาม [Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) ส่วนนี้ว่าด้วยการกันออกเฉพาะบันทึก ([§7.4 No Self-Custody](#74-no-self-custody)) ความต่างของผู้ดำเนินการกับผู้มีส่วนได้เสีย ([§7.5 Two Kinds of Standing Record by Subject](#75-two-kinds-of-standing-record-by-subject)) ความขัดแย้งในบันทึกเดียว ([§7.6 Conflicted Custodian on a Single Standing Record](#76-conflicted-custodian-on-a-single-standing-record)) ที่นั่งไม่ระบุ ([§7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)) ไม่มีกฎบัตรใช้ ([§7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)) งานไม่เป็นทางการขนาดเล็ก ([§7.9 Informal and Small-Scope Records](#79-informal-and-small-scope-records)) และเกณฑ์ผู้ถือที่นั่ง ([§7.10 Who May Hold a Standing-Record Seat](#710-who-may-hold-a-standing-record-seat)) [§8 Handling a Standing Record](#8-handling-a-standing-record) ว่าด้วยการจัดการเมื่อกำหนดผู้ดูแลแล้ว*
+*กล่าวโดยง่าย ส่วนนี้ใช้กฎสี่ที่นั่งใน [บท 6 §3 ข้อกำหนดตามรัฐธรรมนูญสี่ที่นั่ง](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) กับบันทึกสถานะ การขอเปลี่ยน ยืนยันข้อเท็จจริง ลงและเก็บบันทึก และฟังคำทักท้วงเป็นงานแยก สำนักงานที่ยืนยันไม่ลงบันทึกหรือฟังการโต้แย้ง ([§7.1 การแยกหน้าที่](#71-separation-of-duties)) กฎบัตรระบบหรือสถาบันระบุแต่ละที่ในแผนบทบาทตาม [บท 5 §6 แผนที่บทบาทกฎบัตรและการดูแลบันทึกยืน](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) ส่วนนี้ว่าด้วยการกันออกเฉพาะบันทึก ([§7.4 ห้ามดูแลตนเอง](#74-no-self-custody)) ความต่างของผู้ดำเนินการกับผู้มีส่วนได้เสีย ([§7.5 บันทึกสถานะสองชนิดตามผู้เกี่ยวข้อง](#75-two-kinds-of-standing-record-by-subject)) ความขัดแย้งในบันทึกเดียว ([§7.6 ผู้ดูแลขัดกันในบันทึกเดียว](#76-conflicted-custodian-on-a-single-standing-record)) ที่นั่งไม่ระบุ ([§7.7 เมื่อกฎบัตรระบบหรือสถาบันไม่ระบุที่นั่ง](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)) ไม่มีกฎบัตรใช้ ([§7.8 ทางสำรองเมื่อกฎบัตรระบบหรือสถาบันไม่ครอบคลุมบันทึก](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)) งานไม่เป็นทางการขนาดเล็ก ([§7.9 บันทึกไม่เป็นทางการและขนาดเล็ก](#79-informal-and-small-scope-records)) และเกณฑ์ผู้ถือที่นั่ง ([§7.10 ใครถือที่นั่งบันทึกสถานะได้](#710-who-may-hold-a-standing-record-seat)) [§8 การจัดการบันทึกสถานะ](#8-handling-a-standing-record) ว่าด้วยการจัดการเมื่อกำหนดผู้ดูแลแล้ว*
 

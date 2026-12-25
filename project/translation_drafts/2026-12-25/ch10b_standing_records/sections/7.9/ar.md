@@ -9,9 +9,9 @@
 
 #### 7.9 السجلات غير الرسمية والمحدودة النطاق
 
-يتناسب فصل الواجبات مع أهمية المصلحة لا مع الطابع الرسمي ([Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)).
+يتناسب فصل الواجبات مع أهمية المصلحة لا مع الطابع الرسمي ([الفصل 6 §3 المتطلبات الدستورية المكونة من أربعة مقاعد](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)).
 
-ترد القواعد كاملة مع أمثلة محلولة في [Subcore 10-A §6 Informal and Small-Scope Records](subcore_10.010_standing_record_event_types_fields_custody.md#6-informal-and-small-scope-records). وتضمن ما يلي:
+ترد القواعد كاملة مع أمثلة محلولة في [المتن الفرعي 10-A §6 السجلات غير الرسمية ومحدودة النطاق](subcore_10.010_standing_record_event_types_fields_custody.md#6-informal-and-small-scope-records). وتضمن ما يلي:
 
 - **من يشمله الاعتراف ومن يتحقق:**
   - **العمل غير الرسمي محسوب:** يعترف بالعمل غير المدفوع والمنظم بين الأقران والمعونة المتبادلة والرعاية والصيانة والإصلاح والتعليم ورعاية المجتمع بمعايير متساوية.
@@ -22,5 +22,5 @@
   - **المقاعد منفصلة:** لا يجمع أحد بين التحقق وحفظ السجل نفسه، ولا يكون شاغل أي منهما مطالبًا أو داخل [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) له. ويسري ذلك على سجل الانتهاك في سياق غير رسمي.
 - **الحدود:**
   - **لا حاجز مؤسسي رسمي:** اشتراط تحقق مؤسسة رسمية لا تبلغها الجماعة غير الرسمية مع وجود هيئة مستقلة تعتمد على السجل هو نمط حراسة البوابة الاعتباطية في [الفصل الحادي عشر §3.2 حواجز الكفاءة وإزالتها](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances).
-  - **الصمت هو الأصل أيضًا:** لا يوجب شيء هنا وجود سجل. وفق [§4.2 Silence Is the Default](#42-silence-is-the-default) لا يسجل العمل غير الرسمي لمجرد إمكان تسجيله، ولا يلزم فصل الواجبات إلا عند طلب سجل.
+  - **الصمت هو الأصل أيضًا:** لا يوجب شيء هنا وجود سجل. وفق [§4.2 الصمت هو الأصل](#42-silence-is-the-default) لا يسجل العمل غير الرسمي لمجرد إمكان تسجيله، ولا يلزم فصل الواجبات إلا عند طلب سجل.
 

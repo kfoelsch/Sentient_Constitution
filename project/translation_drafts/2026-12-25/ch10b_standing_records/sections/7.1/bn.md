@@ -9,7 +9,7 @@
 
 #### 7.1 কর্তব্যের পৃথকীকরণ
 
-এতে [Chapter Six §3 *Four-Seat Constitutional Requirement*](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) অবস্থান নথিতে প্রয়োগ করা হয়। প্রতিটি নথির সঙ্গে চারটি কর্তব্য যুক্ত এবং একই নথিতে প্রতিটির পৃথক আসন রয়েছে
+এতে [অধ্যায় 6 §3 চার-সিটের সাংবিধানিক প্রয়োজনীয়তা](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) অবস্থান নথিতে প্রয়োগ করা হয়। প্রতিটি নথির সঙ্গে চারটি কর্তব্য যুক্ত এবং একই নথিতে প্রতিটির পৃথক আসন রয়েছে
 
 | কর্তব্য | কী | [Subcore 6-A §3.1 Required Seat Placement on the Charter Role Map](subcore_06.010_constitutional_lanes.md#31-required-seat-placement-on-the-charter-role-map) অনুসারে আসন |
 | --- | --- | --- |
@@ -18,7 +18,7 @@
 | **এন্ট্রি ও হেফাজত** | **বিভাগ 6.4** অনুসারে সংস্করণ লেখা, নথি রাখা ও চ্যালেঞ্জের পথ প্রকাশ, হেফাজতকারীর কাজ | **নথি আসন** |
 | **চ্যালেঞ্জ** | নথির চ্যালেঞ্জ শুনে **বিভাগ 4.7** অনুসারে তা বাতিল, সংশোধন বা নিশ্চিত করা | **চ্যালেঞ্জ আসন** |
 
-আসন একসঙ্গে রাখার সীমা নিচে দেওয়া হলো (দেখুন [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting))
+আসন একসঙ্গে রাখার সীমা নিচে দেওয়া হলো (দেখুন [অধ্যায় 6 §7 আনুপাতিক মাত্রা ও যৌথ ব্যবস্থাপনা](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting))
 
 - **আসন পৃথক রাখা:**
   - **আসন ভাগ:** **CJS-3.125 §11** (*জবাবদিহি: বণ্টিত ও আনুপাতিক কর্তৃত্বের শর্ত*) এবং **CI-6.205 §2** (*কার্যকরী পৃথকীকরণ ও আসন স্থাপন*) অনুসারে এই জুটির নিরীক্ষাযোগ্য ও চ্যালেঞ্জযোগ্য যৌথ ব্যবস্থার সুরক্ষা প্রতিষ্ঠান প্রকাশ না করলে একই নথিতে কোনো দপ্তর দুটি আসন রাখবে না।

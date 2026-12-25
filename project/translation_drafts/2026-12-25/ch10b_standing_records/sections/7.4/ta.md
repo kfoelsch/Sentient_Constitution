@@ -7,19 +7,19 @@
 
 <a id="74-no-self-custody"></a>
 
-#### 7.4 No Self-Custody
+#### 7.4 சுயக் காவல் இல்லை
 
-The following may not act as record-opening authority or record custodian for a Standing Record:
+பின்வருவோர் நிலைத்தடப் பதிவுக்கான பதிவு-திறப்பு அதிகாரமாகவோ பதிவுக் காப்பாளராகவோ செயல்படக்கூடாது:
 
-- the Standing Record's subject;
-- a party claiming the contribution or alleging the violation the Standing Record concerns; and
-- any office in the [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) that materially controls, or is materially controlled by, those parties.
+- நிலைத்தடப் பதிவின் பொருள்;
+- அந்தப் பதிவு சார்ந்த பங்களிப்பைக் கோரும் அல்லது மீறலைக் குற்றஞ்சாட்டும் தரப்பு; மற்றும்
+- [பொருண்மைக் கட்டுப்பாட்டுக் கோட்டில்](definitions/governance_architecture.md#defa-s48-material-control-line) இருந்து, அந்தத் தரப்புகளைக் கட்டுப்படுத்தும் அல்லது அவர்களால் பொருண்மையாகக் கட்டுப்படுத்தப்படும் எந்த அலுவலகமும்.
 
-Beyond that exclusion:
+இந்த விலக்கிற்கு மேலாக:
 
-- **Stewards inside the subject:** A steward who is part of the Standing Record's subject (that is, works within the party, chartered scope, or system the Standing Record is about) and who exercises Critical System Stewardship or material operational authority retains every duty under [Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) and [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) — halt what they control, log the reconstructable set, preserve evidence they hold, notify, and escalate — and none of those acts is verification of the facts or entry of the Standing Record.
-  - **Independent verification:** Where the ordinary record-opening authority is itself the subject or sits in that line, the Standing Record routes to independent verification: a forum under **section 4.7**, the independent investigative service under [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation), or a pre-designated backup body with published authority, whichever the System Charter, Institutional Charter, or backup designation names first.
-- **Defaults:** Where none is named, the Backup Record Authority ([§9.3 Backup Record Authority](#93-backup-record-authority)) is the default record-opening authority and the Backup Record Custodian ([§9.4 Backup Record Custodian](#94-backup-record-custodian)) is the default custodian.
-- **No named route:** Absence of any such named route is a gap the steward must name in the log, not a reason to enter the Standing Record themselves.
-- **Two rules together:** This rule excludes parties by their interest in the Standing Record; [§7.1 Separation of Duties](#71-separation-of-duties) separates seats by function. Both apply, and the narrower answer controls.
+- **பொருளுக்குள் உள்ள பொறுப்பாளர்கள்:** பதிவின் பொருளான தரப்பு, சாசன வரம்பு அல்லது அமைப்புமுறைக்குள் பணிபுரிந்து முக்கிய அமைப்புமுறைப் பொறுப்பையோ பொருளுள்ள செயல்பாட்டு அதிகாரத்தையோ செலுத்தும் பொறுப்பாளர் [இரண்டாம் அத்தியாயம் §16.5 எதிர்க்கும் கடமை](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) மற்றும் [CS-20.305 §10 ஆய்வுக்குரிய பொறுப்புக் குறிப்பிடத்தக்க செயல்](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) கீழான எல்லாக் கடமைகளையும் தக்கவைக்கிறார். கட்டுப்பாட்டிலுள்ளதை நிறுத்துதல், மீளமைக்கக்கூடிய தொகுப்பைப் பதிவு செய்தல், தம்வசமுள்ள சான்றுகளைப் பாதுகாத்தல், அறிவித்தல், மேலனுப்புதல் ஆகியவை இதில் அடங்கும். இவற்றில் எதுவும் உண்மைகளைச் சரிபார்ப்பதோ நிலைப் பதிவை உள்ளிடுவதோ அல்ல.
+  - **சுயாதீனச் சரிபார்ப்பு:** வழக்கமான பதிவுத் திறப்பு அதிகாரியே பொருளாகவோ அந்தச் சங்கிலியில் உள்ளவராகவோ இருந்தால் சுயாதீனச் சரிபார்ப்புக்கு அனுப்பப்படும். **பிரிவு 4.7** கீழான மன்றம், [துணைப்பிரிவு 6-A §9 சுயவிசாரணை இல்லை](subcore_06.010_constitutional_lanes.md#9-no-self-investigation) கீழான சுயாதீன விசாரணைச் சேவை அல்லது வெளியிடப்பட்ட அதிகாரமுள்ள முன்நியமிக்கப்பட்ட மாற்று அமைப்பு ஆகியவற்றில் அமைப்புமுறைச் சாசனம், நிறுவனச் சாசனம் அல்லது மாற்று நியமனம் முதலில் பெயரிடுவது பொருந்தும்.
+- **இயல்புநிலைகள்:** எவரும் பெயரிடப்படாவிட்டால் மாற்றுப் பதிவதிகாரி ([§9.3 மாற்றுப் பதிவதிகாரி](#93-backup-record-authority)) இயல்புநிலைத் திறப்பு அதிகாரி, மாற்றுப் பதிவுக் காப்பாளர் ([§9.4 மாற்றுப் பதிவுக் காப்பாளர்](#94-backup-record-custodian)) இயல்புநிலைக் காப்பாளர்.
+- **பெயரிடப்பட்ட வழி இல்லை:** அத்தகைய பெயரிடப்பட்ட வழி இல்லாதது, பொறுப்பாளர் பதிவில் குறிப்பிட வேண்டிய இடைவெளி; தாமே நிலைத்தடப் பதிவை உள்ளிடுவதற்கான காரணமல்ல.
+- **இரு விதிகளும் ஒன்றாக:** இந்த விதி, நிலைத்தடப் பதிவில் உள்ள ஆர்வத்தின் அடிப்படையில் தரப்புகளை விலக்குகிறது; [§7.1 கடமைகளைப் பிரித்தல்](#71-separation-of-duties) பணியின் அடிப்படையில் இருக்கைகளைப் பிரிக்கிறது. இரண்டும் பொருந்தும்; மேலும் குறிப்பிட்ட பதிலே மேலோங்கும்.
 

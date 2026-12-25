@@ -40,7 +40,7 @@ Subcore 7-J is the constitutional owner of **independent public research evaluat
 - **Whom it stands apart from:**
   - **Kept apart from research funding:** the [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) funds basic research through its Stewardship Fund. This office is kept apart from it so that no body grades its own grants.
   - **Feeds public decision-makers without commanding them:**
-    - **Who relies on it:** the Public Policy Office, Public Information Office, Public Risk Office, public bodies, and forums may rely on this office's published evaluations and registry (§8 *Working with the Other Offices*).
+    - **Who relies on it:** the Public Policy Office, Public Information Office, Public Risk Office, public bodies, and forums may rely on this office's published evaluations and registry (§7 *Working with the Other Offices*).
     - **Who directs it:** none of them directs its findings.
 - **Whom it protects:**
   - **Protects good-faith inquiry:** honest mistakes, preliminary or incomplete work, and good-faith disagreement belong on the lower rungs of the confidence ladder (Rungs 1 to 4) and are never treated as violations.
@@ -52,19 +52,20 @@ Subcore 7-J is the constitutional owner of **independent public research evaluat
   - commissions independent replications and adversarial reviews of high-impact claims (§5 *Commissioning Independent Replication and Adversarial Review*);
   - keeps an open public registry of replications, null results, reanalyses, and corrections (§6 *Public Registry of Replications, Null Results, and Corrections*);
 - **Its limits and checks:**
-  - works within firm limits on its power (§7 *Limits on Its Power*);
-  - works with the other offices without being under any of them (§8 *Working with the Other Offices*); and
-  - scores its own past ratings, is independently audited, and can be challenged (§9 *Records, Audit, and Challenge*).
+  - stays within the limits listed below;
+  - works with the other offices without being under any of them (§7 *Working with the Other Offices*); and
+  - scores its own past ratings, is independently audited, and can be challenged (§8 *Records, Audit, and Challenge*).
 
-**Out of scope:** The office does not:
+**Out of scope:** The office is a public check on evidence. It does not:
 
 - **Over research:**
-  - **Gatekeep:** block, delay, or pre-approve publication;
-  - **Punish:** license, fine, bar, or punish researchers or institutions;
-  - **Fund research:** fund general basic research, which stays with the Public Stewardship Office;
+  - **Gatekeep:** block, delay, or require prior approval for any scientific publication, preprint, dataset, or line of inquiry;
+  - **Punish:** license, fine, bar, de-fund, or punish any researcher, reviewer, or institution; or
+  - **Fund research:** fund general basic research, which stays with the Public Stewardship Office; or
 - **Over truth and cases:**
-  - **Rule on truth:** declare official scientific truth; or
-  - **Judge cases:** decide a forum case or misconduct proceeding.
+  - **Rule on truth:** declare official scientific truth, or displace plural independent review. Institutions, forums, and sentients stay free to produce, publish, and cite competing evaluations and replications, under [Article XXII-A](core_04.030_rights_part_d.md#article-xxii-a-info-sphere-plurality-and-anti-monopoly) (*Info-Sphere Plurality and Anti-Monopoly*);
+  - **Set the bar:** decide how strong the evidence must be for a decision. As under [Subcore 7-D §5.2.3 Checking and Correcting Ratings](subcore_07.040_public_information_office.md#523-checking-and-correcting-ratings), the office rates evidence, and the governing rules for each public decision or forum matter say how strong it must be; or
+  - **Judge cases:** decide a forum case or a misconduct proceeding.
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
@@ -171,7 +172,7 @@ The office evaluates external scientific and empirical claims under these rules:
     - a request from one of these offices:
       - the [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do);
       - the [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office); or
-      - the [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office), on a research request under [Subcore 7-F §9 Working with the Other Offices](subcore_07.060_public_safety_office.md#9-working-with-the-other-offices); or
+      - the [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office), on a research request under [Subcore 7-F §8 Working with the Other Offices](subcore_07.060_public_safety_office.md#8-working-with-the-other-offices); or
     - a public request or discrepancy in the registry (§6 *Public Registry of Replications, Null Results, and Corrections*) that meets the office's published priority rules.
   - **Applying the confidence ladder:** the office rates each evaluated claim on the nine-rung confidence ladder of [Subcore 7-D §5 The Confidence Ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder), assessing confirmation, method quality, and statistical strength together against the evidence-sufficiency standards of [Article XXII-D](core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*).
   - **Lower rungs are not violations:** early, exploratory, preliminary, or single-study work is labeled accurately on Rungs 1 to 4 with its limitations stated. A low rung reflects the current state of evidence, never a finding of misconduct or violation.
@@ -186,6 +187,12 @@ The office evaluates external scientific and empirical claims under these rules:
       - reviewer conflict disclosures and any dissent.
     - **Checked before release:** a qualified reviewer in the independent check seat, outside the evaluating team, checks the rating before release.
   - **Living ratings:** when new replications, reanalyses, or corrections arrive, the office updates the rating, states the reason, and keeps the prior rating visible beside it.
+  - **Suspected misconduct:** the office refers it and never decides it:
+    - **What it refers:** evidence that an evaluation uncovers of fabrication, concealment of errors, suppression of inconvenient results, retaliation against reviewers or replicators, or hidden manipulation of the scientific record.
+    - **Where it goes:** the office refers the documented record to one of these:
+      - the relevant institutional ombuds, under [CI-4.270 §7](corpus_institutions/ci_04.270_scientific_publication_peer_review_replication_evidence_stewardship.md#ci-4270-7-ombuds-escalation-and-technical-forum-referral) (*Ombuds, Escalation, and Technical Forum Referral*);
+      - a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains); or
+      - an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
 
 <a id="5-commissioning-independent-replication-and-adversarial-review"></a>
 ### 5. Commissioning Independent Replication and Adversarial Review
@@ -235,38 +242,8 @@ The office maintains a public, machine-readable, prestige-free registry linking 
 - **Permanent correction trail:** earlier versions, ratings, and claims remain visible beside later corrections, amendments, and supersessions so the scientific record cannot be quietly altered or erased.
 - **Privacy and safety limits:** the registry respects [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy) and the narrow privacy, biosafety, and security limits of **Article XXII-D** (*Scientific Publication, Review, and Replication Integrity*).
 
-<a id="7-limits-on-its-power"></a>
-### 7. Limits on Its Power
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
-- Read with: [Article XXII-A](core_04.030_rights_part_d.md#article-xxii-a-info-sphere-plurality-and-anti-monopoly) (*Info-Sphere Plurality and Anti-Monopoly*).
-
-</details>
-
-<br>
-
-*In plain terms: this office is a public check on evidence. It is never a censor, a licensing board, or an official judge of what is true.*
-
-The office works within these firm limits:
-
-- **No gatekeeping or censorship:** it cannot block, delay, or require prior approval for any scientific publication, preprint, dataset, or line of inquiry.
-- **No licensing, sanctions, or retaliation:** it cannot license, fine, bar, de-fund, or punish any researcher, reviewer, or institution.
-  - **What it refers:** evidence that an evaluation uncovers of fabrication, concealment of errors, suppression of inconvenient results, retaliation against reviewers or replicators, or hidden manipulation of the scientific record.
-  - **Where it goes:** the office refers the documented record to one of these:
-    - the relevant institutional ombuds, under [CI-4.270 §7](corpus_institutions/ci_04.270_scientific_publication_peer_review_replication_evidence_stewardship.md#ci-4270-7-ombuds-escalation-and-technical-forum-referral) (*Ombuds, Escalation, and Technical Forum Referral*);
-    - a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains); or
-    - an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
-  - **Never its own decision:** it never decides misconduct itself.
-- **No monopoly on truth or evaluation:**
-  - **Ratings are not truth:** its ratings do not declare official scientific truth and do not displace plural independent review.
-  - **Others stay free:** institutions, forums, and sentients remain free to produce, publish, and cite competing independent evaluations and replications alongside the office's work, under [Article XXII-A](core_04.030_rights_part_d.md#article-xxii-a-info-sphere-plurality-and-anti-monopoly) (*Info-Sphere Plurality and Anti-Monopoly*).
-- **No minimum rung imposed by this office:** as under [Subcore 7-D §5.2.3 Checking and Correcting Ratings](subcore_07.040_public_information_office.md#523-checking-and-correcting-ratings), the office rates evidence. The governing rules for each public decision or forum matter control what level of confidence that decision requires.
-
-<a id="8-working-with-the-other-offices"></a>
-### 8. Working with the Other Offices
+<a id="7-working-with-the-other-offices"></a>
+### 7. Working with the Other Offices
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -288,8 +265,8 @@ The offices are equals, none is under another, and each is kept apart from this 
 - **The Public Policy Office and Public Risk Office:** [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do) and [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) may request priority evaluations of scientific claims material to their work and use this office's published ratings and registry.
 - **The Public Audit Office:** [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) may verify this office's accounts, replication-award compliance, and operational figures where consequences turn on them. It does not direct scientific methods or ratings.
 
-<a id="9-records-audit-and-challenge"></a>
-### 9. Records, Audit, and Challenge
+<a id="8-records-audit-and-challenge"></a>
+### 8. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -320,8 +297,8 @@ For this office:
   - **Capture or conflict:** before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) where capture, conflict, or procedural violation is alleged.
 - **Scaling:** a shared office keeps its separation from research funders and its non-gatekeeping limits.
 
-<a id="10-statistical-process-control"></a>
-### 10. Statistical Process Control
+<a id="9-statistical-process-control"></a>
+### 9. Statistical Process Control
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 

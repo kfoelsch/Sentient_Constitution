@@ -7,12 +7,12 @@
 
 <a id="51-contribution-event-types"></a>
 
-#### 5.1 Contribution Event Types
+#### 5.1 ชนิดเหตุการณ์การมีส่วนช่วย
 
-**Qualification rule:** A claimed contribution counts only when it is traceable, non-externalized, and consistent with the operative Constitution as a whole.
+**กฎคุณสมบัติ:** นับการมีส่วนช่วยที่อ้างเมื่อสืบได้ ไม่ผลักความเสียหายออกไป และสอดคล้องกับรัฐธรรมนูญที่ใช้บังคับทั้งฉบับเท่านั้น
 
-- Externalized harms, coercive dependencies, Rights-Floor narrowing, or concealed burdens may disqualify or limit the claimed contribution.
-- A claimed contribution does not offset a separate violation finding.
+- ความเสียหายที่ผลักออก การพึ่งพาแบบบังคับ การลดฐานสิทธิ หรือภาระซ่อนเร้นอาจตัดสิทธิหรือจำกัดการมีส่วนช่วยที่อ้าง
+- การมีส่วนช่วยที่อ้างไม่หักล้างข้อพบการละเมิดแยกต่างหาก
 
-The table of common routes of verified help, with the Tetrad legs and aims each bears on, is in [Subcore 10-A §3.1 Contribution Event Types](subcore_10.010_standing_record_event_types_fields_custody.md#31-contribution-event-types). More than one route may apply to the same Standing Record.
+ตารางทางทั่วไปของความช่วยเหลือยืนยัน พร้อมหลักสี่ประการและเป้าหมายอยู่ใน [Subcore 10-A §3.1 Contribution Event Types](subcore_10.010_standing_record_event_types_fields_custody.md#31-contribution-event-types) หลายทางอาจใช้กับบันทึกเดียว
 

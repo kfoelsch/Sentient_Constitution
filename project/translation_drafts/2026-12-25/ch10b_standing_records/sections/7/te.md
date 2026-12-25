@@ -14,7 +14,7 @@
 
 - ఎగువ సంబంధాలు:
   - **సూత్రాలు:**
-    - [Chapter Six §3 *Four-Seat Constitutional Requirement*](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) (*ఈ విభాగం స్థితి రికార్డులకు వర్తింపజేసే సూత్ర అవసరం, ఇక్కడ తగ్గించరాదు*);
+    - [అధ్యాయం 6 §3 నాలుగు-సీట్ల రాజ్యాంగ ఆవశ్యకత](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) (*ఈ విభాగం స్థితి రికార్డులకు వర్తింపజేసే సూత్ర అవసరం, ఇక్కడ తగ్గించరాదు*);
     - [Chapter Two §19.3 *Plural detection and review*](core_02.050_governance_incentive_application.md#193-misalignment-detection) (2.050 §19.3);
   - **ఈ ఫైల్:**
     - [§4.2](#42-silence-is-the-default) (*ధ్రువీకరించిన ప్రేరకం, విషయానికి సూచన*);
@@ -24,13 +24,13 @@
   - **నిర్వచనాలు, సాక్ష్యం:**
     - [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) (*రికార్డు, ధ్రువీకరణ, గుర్తించగలగడం*);
     - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*సాక్ష్య సంరక్షణ శ్రేణి*).
-- చతుష్టయ అంశాలు: **accountability** (a named actor answers for every entry); **పర్యవేక్షణ** (no party verifies its own claim). ప్రధాన లక్ష్యాలు: **సమృద్ధి** and **కొనసాగింపు**.
+- - చతుష్టయం అంశాలు: **జవాబుదారీతనం** (ప్రతి నమోదుకు పేర్కొన్న బాధ్యుడు), **పర్యవేక్షణ** (ఎవరూ తమ వాదనను తామే ధ్రువీకరించరు). ప్రధాన లక్ష్యాలు **సమృద్ధి**, **కొనసాగింపు**.
 - కలిపి చదవండి:
   - **వ్యవస్థ, సంస్థ చార్టర్లు:**
     - [*System Charter*](definitions/systems_institutions_charters.md#defc-s911-system-charter) and
     - [*Institutional Charter*](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (*చార్టర్ పాత్ర పటం తెరిచే అధికారి, సంరక్షకుడిని పేర్కొనే ప్రచురిత పరిధి పత్రాలు*);
-    - [Chapter Five §6 *The Charter Role Map and Standing-Record Custody*](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6);
-    - **CI-6.205 §6** (*వ్యవస్థ, సంస్థ చార్టర్ విషయాలు, సమీక్ష, ఏర్పాటు నమూనా*) — the Standing-Record custody field;
+    - [అధ్యాయం 5 §6 చార్టర్ రోల్ మ్యాప్ మరియు స్టాండింగ్-రికార్డ్ కస్టడీ](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6);
+    - **CI-6.205 §6** (*వ్యవస్థ, సంస్థ చార్టర్ విషయాలు, సమీక్ష, ఏర్పాటు నమూనా*) — స్థితి రికార్డు సంరక్షణ క్షేత్రం;
   - **స్థానాలు, పాత్ర పటాలు:**
     - [Subcore 6-A — **Subcore 6-A §3** *Seat Placement and Functional Separation*](subcore_06.010_constitutional_lanes.md#3-seat-placement-and-functional-separation) (*చార్టర్ పాత్ర పటంలో అవసరమైన స్థాన కేటాయింపు, కర్తవ్యాల వేర్పాటు*);
     - **CI-6.205 §2** (*కార్య వేర్పాటు, స్థాన కేటాయింపు, సంస్థ స్థాన కేటాయింపు*);
@@ -49,5 +49,5 @@
 
 <br>
 
-*సరళంగా చెప్పాలంటే ఈ విభాగం [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) నాలుగు స్థానాల నియమాన్ని స్థితి రికార్డులకు వర్తింపజేస్తుంది. మార్పు కోరడం, వాస్తవాలు ధ్రువీకరించడం, రికార్డు నమోదు చేసి ఉంచడం, సవాలు వినడం వేరు పనులు. ధ్రువీకరించిన కార్యాలయం నమోదు చేయదు, సవాలు వినదు ([§7.1 Separation of Duties](#71-separation-of-duties)). వ్యవస్థ లేదా సంస్థ చార్టర్ [Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) లో చార్టర్ పాత్ర పటంలో ప్రతి స్థానాన్ని పేర్కొంటుంది. ఈ విభాగం రికార్డుకు ప్రత్యేకమైన మినహాయింపులు ([§7.4 No Self-Custody](#74-no-self-custody)), నిర్వాహక, భాగస్వామ్య రికార్డుల భేదం ([§7.5 Two Kinds of Standing Record by Subject](#75-two-kinds-of-standing-record-by-subject)), ఒక్క రికార్డు విరోధం ([§7.6 Conflicted Custodian on a Single Standing Record](#76-conflicted-custodian-on-a-single-standing-record)), పేర్కొనని స్థాన మార్గం ([§7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)), చార్టర్ వర్తించని సందర్భం ([§7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)), అనధికారిక చిన్న పనులకు అన్వయం ([§7.9 Informal and Small-Scope Records](#79-informal-and-small-scope-records)), స్థానధారుల పరీక్షలు ([§7.10 Who May Hold a Standing-Record Seat](#710-who-may-hold-a-standing-record-seat)) వివరిస్తుంది. [§8 Handling a Standing Record](#8-handling-a-standing-record) సంరక్షణ నిర్ణయమైన తరువాత నిర్వహణను చెబుతుంది.*
+*సరళంగా చెప్పాలంటే ఈ విభాగం [అధ్యాయం 6 §3 నాలుగు-సీట్ల రాజ్యాంగ ఆవశ్యకత](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) నాలుగు స్థానాల నియమాన్ని స్థితి రికార్డులకు వర్తింపజేస్తుంది. మార్పు కోరడం, వాస్తవాలు ధ్రువీకరించడం, రికార్డు నమోదు చేసి ఉంచడం, సవాలు వినడం వేరు పనులు. ధ్రువీకరించిన కార్యాలయం నమోదు చేయదు, సవాలు వినదు ([§7.1 కర్తవ్యాల వేర్పాటు](#71-separation-of-duties)). వ్యవస్థ లేదా సంస్థ చార్టర్ [అధ్యాయం 5 §6 చార్టర్ రోల్ మ్యాప్ మరియు స్టాండింగ్-రికార్డ్ కస్టడీ](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) లో చార్టర్ పాత్ర పటంలో ప్రతి స్థానాన్ని పేర్కొంటుంది. ఈ విభాగం రికార్డుకు ప్రత్యేకమైన మినహాయింపులు ([§7.4 స్వీయ సంరక్షణ నిషేధం](#74-no-self-custody)), నిర్వాహక, భాగస్వామ్య రికార్డుల భేదం ([§7.5 విషయం ప్రకారం రెండు రకాల స్థితి రికార్డులు](#75-two-kinds-of-standing-record-by-subject)), ఒక్క రికార్డు విరోధం ([§7.6 ఒక్క స్థితి రికార్డులో విరోధ సంరక్షకుడు](#76-conflicted-custodian-on-a-single-standing-record)), పేర్కొనని స్థాన మార్గం ([§7.7 వ్యవస్థ లేదా సంస్థ చార్టర్ స్థానం పేర్కొననప్పుడు](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)), చార్టర్ వర్తించని సందర్భం ([§7.8 వ్యవస్థ లేదా సంస్థ చార్టర్ వర్తించనప్పుడు ప్రత్యామ్నాయం](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)), అనధికారిక చిన్న పనులకు అన్వయం ([§7.9 అనధికారిక, చిన్న పరిధి రికార్డులు](#79-informal-and-small-scope-records)), స్థానధారుల పరీక్షలు ([§7.10 స్థితి రికార్డు స్థానాన్ని ఎవరు వహించవచ్చు](#710-who-may-hold-a-standing-record-seat)) వివరిస్తుంది. [§8 స్థితి రికార్డు నిర్వహణ](#8-handling-a-standing-record) సంరక్షణ నిర్ణయమైన తరువాత నిర్వహణను చెబుతుంది.*
 

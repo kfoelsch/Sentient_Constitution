@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">참조 경로</span></strong></summary>
 
-- 상위 참조: **Article XXVIII** (*지위와 참여 상태*).
+- - 상위 참조: **Article XXVIII**(*지위와 참여 상태*).
 - 함께 읽기: [Article XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope)(*정의 목적과 범위*).
 
 </details>

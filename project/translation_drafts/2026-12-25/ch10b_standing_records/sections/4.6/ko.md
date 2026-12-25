@@ -7,12 +7,12 @@
 
 <a id="46-stage-boundary"></a>
 
-#### 4.6 Stage Boundary
+#### 4.6 단계 경계
 
-The stages of a Standing Record stay separate:
+지위 기록의 단계는 분리된다.
 
-- Question 1 records verified facts; Question 2 measures them.
-- A Standing Record may open once its verified factual basis is complete even if Question 2 measurement is still pending.
-- Until measurement occurs, the Question 2 fields must say that they are pending rather than imply a slot or category.
-- The Standing Record must not state or apply a Question 3 **standing effect**.
+- 질문 1은 검증 사실을 기록하고 질문 2는 이를 측정한다.
+- 검증 사실 근거가 완성되면 질문 2 측정이 보류 중이어도 지위 기록을 열 수 있다.
+- 측정 전 질문 2 필드는 슬롯이나 범주를 암시하지 않고 보류 중이라고 밝혀야 한다.
+- 지위 기록은 질문 3의 **지위 효과**를 명시하거나 적용해서는 안 된다.
 

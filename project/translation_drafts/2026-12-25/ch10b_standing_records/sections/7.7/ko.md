@@ -9,14 +9,14 @@
 
 #### 7.7 시스템 또는 기관 헌장이 자리를 미지정할 때
 
-일반 지정 경로가 없을 때 기록의 행선지는 도표가 순서대로 다루는 세 질문에 달려 있다. 이 절은 자리를 미지정한 시스템 또는 기관 헌장을 다루며, 헌장이 적용되지 않는 경우는 [§7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)이 다룬다.
+일반 지정 경로가 없을 때 기록의 행선지는 도표가 순서대로 다루는 세 질문에 달려 있다. 이 절은 자리를 미지정한 시스템 또는 기관 헌장을 다루며, 헌장이 적용되지 않는 경우는 [§7.8 시스템 또는 기관 헌장이 적용되지 않을 때의 대안](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)이 다룬다.
 
 <details>
 <summary><strong><span style="color: #2563eb;">독자 안내(비규범적): 도표 읽는 법</span></strong></summary>
 
 > 쉽게 말해 헌장이 지정한 사무실이 지위 기록을 처리한다. 자리가 미지정이면 해결까지 헌장은 무효이며 기록은 예비 권한자와 보관자 또는 포럼으로 간다. 헌장이 적용되지 않으면 기관의 공표 자리 배치가 결정하고 그것도 없으면 독립 검증으로, 비공식 소규모 업무는 의존 기구로 보낸다.
 >
-> 모든 경로는 같은 상자에 이른다. 한 사무실이 사실을 검증하고 별도 사무실이 기록을 기입하고 보관하며 이후 [§8 Handling a Standing Record](#8-handling-a-standing-record)이 처리를 관할한다. 실선은 주 경로, 점선은 절이 표시된 인계다. 이중 측면 상자는 다른 장에 속하며 마지막은 기록을 다시 쓰지 않고 지위 효과를 도출한다. 도표는 의무, 자리, 필드를 추가하지 않는다.
+> 모든 경로는 같은 상자에 이른다. 한 사무실이 사실을 검증하고 별도 사무실이 기록을 기입하고 보관하며 이후 [§8 지위 기록의 처리](#8-handling-a-standing-record)이 처리를 관할한다. 실선은 주 경로, 점선은 절이 표시된 인계다. 이중 측면 상자는 다른 장에 속하며 마지막은 기록을 다시 쓰지 않고 지위 효과를 도출한다. 도표는 의무, 자리, 필드를 추가하지 않는다.
 
 </details>
 
@@ -61,10 +61,10 @@ flowchart TB
     style T fill:#1e293b,stroke:#9333ea,color:#ffffff
 ```
 
-그 헌장에 따른 지위 기록 규칙 전체는 [Subcore 10-A §5 Unnamed Seats in a System Charter or Institutional Charter](subcore_10.010_standing_record_event_types_fields_custody.md#5-unnamed-seats-in-a-system-charter-or-institutional-charter)에 있다. 보장은 다음과 같다.
+그 헌장에 따른 지위 기록 규칙 전체는 [하위 편 10-A §5 시스템 또는 기관 헌장의 미지정 좌석](subcore_10.010_standing_record_event_types_fields_custody.md#5-unnamed-seats-in-a-system-charter-or-institutional-charter)에 있다. 보장은 다음과 같다.
 
-- **정정 전 무효:** 필수 기록 자리나 독립 경로를 미지정한 헌장은 무효이며 그런 변경도 허용되지 않는다. 공백 절차는 [Chapter Five §6.7 Gaps in the Map for Operator Standing Records](core_05.000_charters.md#67-gaps-in-the-map-for-operator-standing-records)의 관할이다.
-- **우회 충원 금지:** 유효 대체자 없이 필수 자리가 비면 아무도 그 기능을 수행하지 않는다. 기록은 예비 권한자와 보관자 또는 [§4.7 Forum Boundary](#47-forum-boundary) 포럼으로 가며 각 기록은 한 보관자 아래 온전히 남는다.
+- **정정 전 무효:** 필수 기록 자리나 독립 경로를 미지정한 헌장은 무효이며 그런 변경도 허용되지 않는다. 공백 절차는 [장 5 §6.7 운영자 궤적 기록 지도의 공백](core_05.000_charters.md#67-gaps-in-the-map-for-operator-standing-records)의 관할이다.
+- **우회 충원 금지:** 유효 대체자 없이 필수 자리가 비면 아무도 그 기능을 수행하지 않는다. 기록은 예비 권한자와 보관자 또는 [§4.7 포럼 경계](#47-forum-boundary) 포럼으로 가며 각 기록은 한 보관자 아래 온전히 남는다.
 - **통제선 안에서 밖으로:** 공백 통지가 포럼, 등록관 또는 예비 권한자에게 도달하면 헌장 당사자의 통제선 안에서 보관된 기록은 전체 추적과 함께 예비 보관자로 이전된다.
 - **접근은 권한이 아님:** 부여받지 않은 자리를 요청받은 관리자는 거절하고 요청과 공백을 기록하고 기록을 전달하며 중지, 기록, 보존, 통지, 상향 회부 의무를 유지한다.
 

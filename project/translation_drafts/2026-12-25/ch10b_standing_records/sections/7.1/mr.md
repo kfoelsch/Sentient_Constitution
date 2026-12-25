@@ -7,24 +7,24 @@
 
 <a id="71-separation-of-duties"></a>
 
-#### 7.1 Separation of Duties
+#### 7.1 कर्तव्यांचे विभाजन
 
-This applies [Chapter Six §3 *Four-Seat Constitutional Requirement*](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) to Standing Records. Four duties touch every Standing Record, and each is a separate seat on the same Standing Record:
+हे [सहावे प्रकरण §3 *चार स्थानांची घटनात्मक अट*](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) स्थान नोंदींना लागू करते. प्रत्येक नोंदीशी चार कर्तव्ये संबंधित आहेत आणि प्रत्येकाचे स्वतंत्र स्थान आहे:
 
-| Duty | What it is | Seat under [Subcore 6-A §3.1 Required Seat Placement on the Charter Role Map](subcore_06.010_constitutional_lanes.md#31-required-seat-placement-on-the-charter-role-map) |
+| कर्तव्य | ते काय आहे | [उपप्रकरण 6-A §3.1 सनद भूमिका नकाशातील आवश्यक स्थान नियुक्ती](subcore_06.010_constitutional_lanes.md#31-required-seat-placement-on-the-charter-role-map) नुसार स्थान |
 | --- | --- | --- |
-| **Request** | asking that a Standing Record be opened, corrected, expired, or superseded, including the subject's or a claimant's own request | **Initiating seat** (the office running the system, or the requesting party on its own request, which needs no institution to do so) |
-| **Verify** | establishing the factual basis under Subcores 3-A to 3-C to the **section 4.5** gate — the record-opening authority's act | **Verify-or-Authorize seat** |
-| **Enter and hold** | writing the version under **section 6.4**, holding the Standing Record, publishing the challenge path — the record custodian's act | **Record seat** |
-| **Contest** | hearing a challenge to the Standing Record and setting it aside, correcting it, or confirming it under **section 4.7** | **Contest seat** |
+| **विनंती** | नोंद उघडणे, दुरुस्त करणे, संपवणे किंवा बदलण्याची विनंती, विषयाची किंवा दावेदाराची स्वतःची विनंतीही | **आरंभ स्थान** (प्रणाली चालवणारे कार्यालय किंवा स्वतःच्या विनंतीवरील पक्ष, ज्याला संस्थेची गरज नाही) |
+| **सत्यापन** | 3-A ते 3-C अंतर्गत तथ्याधार **विभाग 4.5** द्वारापर्यंत प्रस्थापित करणे, नोंद उघडण्याच्या प्राधिकरणाची कृती | **सत्यापन किंवा प्राधिकरण स्थान** |
+| **नोंद व ताबा** | **विभाग 6.4** नुसार आवृत्ती लिहिणे, नोंद जपणे व आक्षेप मार्ग प्रकाशित करणे, नोंदपालाची कृती | **नोंद स्थान**
+| **आव्हान** | नोंदीचे आव्हान ऐकून ती बाजूला ठेवणे, दुरुस्त किंवा पुष्ट करणे, **विभाग 4.7** नुसार | **आव्हान स्थान**
 
-Merged hosting is limited as follows (see [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)):
+एकत्रित यजमानपदावर पुढील मर्यादा लागू होतात (पहा [अध्याय आठ §7 प्रमाणबद्ध विस्तार आणि एकत्रित यजमानपद](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)):
 
-- **Seats held apart:**
-  - **Sharing a seat:** No office holds two of these seats on the same Standing Record unless the institution has published a merged-hosting safeguard for that pairing under **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*) and **CI-6.205 §2** (*Functional Separation and Seat Placement*) that is auditable and contestable.
-  - **Never merged:** No office ever both verifies and enters the same Standing Record, or both verifies and hears the contest of it.
-  - **The operator never verifies:** The office that runs the system a Standing Record concerns holds the Initiating seat for that system and therefore never verifies Standing Records about it.
-- **Exceptions and stakes:**
-  - **Merging is the exception:** Merged hosting under a published safeguard is a class-scaled exception for small adopters, not the default.
-  - **High stakes:** Where the material stake or system class is high, the seats are separate offices.
+- **स्थाने वेगळी ठेवणे:**
+  - **स्थान सामायिक करणे:** संस्था त्या जोडीसाठी **CJS-3.125 §11** (*उत्तरदायित्व: वितरित व प्रमाणबद्ध अधिकार अटी*) व **CI-6.205 §2** (*कार्यात्मक विभाजन व स्थान नियुक्ती*) अंतर्गत लेखापरीक्षणयोग्य व आव्हानयोग्य संयुक्त ताबा संरक्षण प्रकाशित करत नसेल तर एक कार्यालय एकाच नोंदीवर दोन स्थाने धारण करत नाही.
+  - **कधीही एकत्र नाही:** कोणतेही कार्यालय त्याच प्रस्थिति अभिलेखाची पडताळणी आणि नोंद दोन्ही करत नाही, किंवा पडताळणी करून त्यावरील आव्हान ऐकत नाही.
+  - **परिचालक कधीही सत्यापन करत नाही:** स्थान नोंदीची संबंधित प्रणाली चालवणारे कार्यालय त्या प्रणालीचे आरंभ स्थान धारण करते आणि म्हणून तिच्या स्थान नोंदी कधीही सत्यापित करत नाही.
+- **अपवाद व परिणामांचे महत्त्व:**
+  - **एकत्रीकरण हा अपवाद:** प्रकाशित संरक्षणाखालील एकत्रित यजमानपद हा लहान स्वीकारकर्त्यांसाठी वर्गानुसार मर्यादित अपवाद आहे; तो सामान्य नियम नाही.
+  - **उच्च दाव:** भौतिक दाव किंवा प्रणालीचा वर्ग उच्च असल्यास आसने वेगवेगळ्या कार्यालयांकडे असतात.
 

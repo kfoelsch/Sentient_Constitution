@@ -7,38 +7,38 @@
 
 <a id="8-handling-a-standing-record"></a>
 
-### 8. Handling a Standing Record
+### 8. स्थान नोंदीची हाताळणी
 
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
-- Upstream:
-  - **This file:**
-    - [§7](#7-record-custody-and-opening-authority) (*who holds each seat and who is excluded*);
-    - [§4.2](#42-silence-is-the-default) (*verified trigger; notice to the subject*);
-    - [§6.1](#61-minimum-record-contents) (*minimum contents; review status*);
-    - [§6.4](#64-versioning) (*versioning*);
-  - **Evidence:**
-    - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*chain of custody for evidence*).
-- Tetrad leg(s): **accountability** (a named actor answers for every entry); **oversight** (no party verifies its own claim). Primary aim(s): **Flourishing** and **Continuity**.
-- Read with:
-  - **Evidence and good faith:**
-    - [Subcore 3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C §7) (*evidence standard the verify seat applies to recorder and party statements*);
-    - [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith) (*candour presumption, not accuracy*);
-  - **Challenge:**
-    - [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) and
-    - [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*a challenge raised on the Standing Record is logged and routed before any filing*);
-    - [Chapter Sixteen §5](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (16.000 §5) (*contests of Standing Records once they reach a forum*);
-  - **Timing and copies:**
-    - [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*tier windows that custody may not extend*) and
-    - [Article XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) (*what a copy of a sentient's own Standing Records may leave out*);
-    - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*); and
-    - [Subcore 17-D §4 Retention Classes and Physical Backup](subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) (*Essential Records and where their physical backups are held*).
-- Downstream: [Subcore 10-D §3 Question 2 measures only Standing Records entered under §7 and this section](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it); [Subcore 10-F Standing Integration](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*Question 3 effects trace to an attributed record*).
+- पूर्वस्रोत:
+  - **ही फाइल:**
+    - [§7](#7-record-custody-and-opening-authority) (*प्रत्येक आसन कोण धारण करतो आणि कोण वगळलेले असते*);
+    - [§4.2](#42-silence-is-the-default) (*पडताळलेला ट्रिगर; विषयाला सूचना*);
+    - [§6.1](#61-minimum-record-contents) (*किमान मजकूर; पुनरावलोकन स्थिती*);
+    - [§6.4](#64-versioning) (*आवृत्तीकरण*);
+  - **पुरावे:**
+    - [पुरावा जतन](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*पुराव्याची अभिरक्षा-साखळी*).
+- चतुष्काचे पाय: **उत्तरदायित्व** (प्रत्येक नोंदीसाठी नामित कर्ता उत्तर देतो); **देखरेख** (कोणताही पक्ष स्वतःचा दावा पडताळत नाही). प्राथमिक उद्दिष्टे: **समुन्नती** आणि **सातत्य**.
+- सोबत वाचा:
+  - **पुरावे व सद्भावना:**
+    - [उपप्रकरण 3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C §7) (*नोंदकर्ता व पक्षांच्या विधानांना सत्यापन स्थान लावते ते पुरावा मानक*)
+    - [सद्भावना](definitions/truth_and_publication.md#defa-i4-good-faith) (*प्रामाणिकपणाचे अनुमान, अचूकतेचे नव्हे*);
+  - **आव्हान:**
+    - [आव्हानयोग्यता](definitions/accountability_and_redress.md#defa-s17-contestability) आणि
+    - [अनुच्छेद XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*नोंदीवर उपस्थित आव्हान कोणत्याही अर्जाआधी नोंदवून पाठवले जाते*)
+    - [सोळावे प्रकरण §5](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (16.000 §5) (*मंचाकडे पोहोचलेल्या नोंदींची आव्हाने*)
+  - **वेळ व प्रती:**
+    - [सतरावे प्रकरण §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*ताब्यामुळे न वाढणारे स्तर कालावधी*) व
+    - [अनुच्छेद XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*आंतरकार्यक्षमता, हस्तांतरणक्षमता व निर्गमन अखंडता*) (*स्वतःच्या नोंदीच्या प्रतीतून काय वगळता येते*)
+    - [अनुच्छेद XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*वेळेत निराकरण व विलंबविरोधी किमान मर्यादा*); आणि
+    - [उपप्रकरण 17-D §4 जतन वर्ग व भौतिक पर्याय](subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) (*आवश्यक नोंदी व त्यांचे भौतिक पर्याय कोठे आहेत*)
+- पुढील संदर्भ: [उपप्रकरण 10-D §3 प्रश्न २ फक्त §7 व या विभागानुसार नोंदलेल्या नोंदी मोजतो](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it); [उपप्रकरण 10-F स्थान एकत्रीकरण](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*प्रश्न ३ चे परिणाम श्रेय दिलेल्या नोंदीपर्यंत मागोवा घेतात*).
 
 </details>
 
 <br>
 
-*In plain terms: once custody is settled, five rules govern how the sentients and offices that hold a Standing Record handle it. What a prior recorder says is evidence to be weighed, not a ruling ([§8.1 Recorder Statements Are Inputs](#81-recorder-statements-are-inputs)). Every change names who made it, under what authority, and at whose request ([§8.2 Attributed Entry](#82-attributed-entry)). A challenge is logged and routed the day it arrives ([§8.3 Challenge Received on the Standing Record](#83-challenge-received-on-the-standing-record)). And a custody question is never a reason to wait, and holding a Standing Record is not owning it ([§8.4 Custody Is Not Delay, and Custody Is Not Ownership](#84-custody-is-not-delay-and-custody-is-not-ownership)). Last, the highest-slot Standing Records get physical backups in more than one region, and any sentient can ask for a certified physical copy of their own Standing Records at cost ([§8.5 Physical Backup and Certified Copies](#85-physical-backup-and-certified-copies)).*
+*सोप्या भाषेत, ताबा निश्चित झाल्यावर स्थान नोंद धारण करणारे जीव व कार्यालये पाच नियमांनुसार ती हाताळतात. पूर्वीच्या नोंदकर्त्याचे म्हणणे वजन ठरवण्यासाठी पुरावा आहे ([§8.1 नोंदकर्त्याची विधाने इनपुट आहेत](#81-recorder-statements-are-inputs)). प्रत्येक बदल कोणी, कोणत्या अधिकाराने व कोणाच्या विनंतीवर केला ते सांगतो ([§8.2 श्रेय दिलेली नोंद](#82-attributed-entry)). आव्हान त्याच दिवशी नोंदवून पाठवले जाते ([§8.3 स्थान नोंदीवर प्राप्त आव्हान](#83-challenge-received-on-the-standing-record)). ताब्याचा प्रश्न प्रतीक्षेचे कारण नाही आणि ताबा म्हणजे मालकी नाही ([§8.4 ताबा म्हणजे विलंब किंवा मालकी नाही](#84-custody-is-not-delay-and-custody-is-not-ownership)). सर्वोच्च स्थानांच्या नोंदींच्या भौतिक प्रती एकापेक्षा अधिक प्रदेशांत असतात; कोणताही संवेदनशील जीव स्वतःच्या नोंदीची प्रमाणित भौतिक प्रत खर्चावर मागू शकतो ([§8.5 भौतिक पर्यायी प्रत व प्रमाणित प्रती](#85-physical-backup-and-certified-copies)).*
 

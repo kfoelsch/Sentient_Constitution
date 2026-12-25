@@ -7,10 +7,10 @@
 
 <a id="472-forum-findings-and-the-question-2-measurement"></a>
 
-##### 4.7.2 Forum Findings and the Question 2 Measurement
+##### 4.7.2 ข้อพบเวทีและการวัดคำถาม 2
 
-A forum's verified factual findings may supply the factual basis for a Question 1 Standing Record. They do **not** determine the Question 2 measurement of how good or bad the verified contribution or violation was ([§4.6 Stage Boundary](#46-stage-boundary)). Accordingly:
+ข้อพบข้อเท็จจริงยืนยันของเวทีอาจเป็นฐานบันทึกคำถาม 1 แต่**ไม่**กำหนดการวัดคำถาม 2 ว่าการมีส่วนช่วยหรือการละเมิดดีร้ายเพียงใด ([§4.6 ขอบเขตขั้นตอน](#46-stage-boundary)) ดังนั้น
 
-- Forum proceedings must **not** merge contribution and violation material into one net score, blended merits answer, or undifferentiated standing label; linked Standing Records remain separate under [§4.1 Standing Records: Kinds and Subjects](#41-standing-records-kinds-and-subjects) and [§4.4 Linked Standing Records and No-Offset Bridge](#44-linked-standing-records-and-no-offset-bridge).
-- Forum outputs must **not** substitute dispute narratives, routing convenience, or panel preference for demonstrable verified inputs ([§4.5 Verified-Input Gate](#45-verified-input-gate)), separate measurement ([Subcore 10-D §3 Question 2 — How Good or Bad Was It?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it)), or the standing-effect mechanics owned by [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
+- กระบวนเวทีต้อง**ไม่**รวมข้อมูลการมีส่วนช่วยและการละเมิดเป็นคะแนนสุทธิ คำตอบเนื้อหาผสม หรือป้ายสถานะไม่แยก บันทึกเชื่อมกันยังแยกตาม [§4.1 บันทึกสถานะ ชนิดและผู้เกี่ยวข้อง](#41-standing-records-kinds-and-subjects) และ [§4.4 บันทึกเชื่อมโยงและการไม่หักล้าง](#44-linked-standing-records-and-no-offset-bridge)
+- ผลเวทีต้อง**ไม่**ใช้เรื่องเล่าข้อพิพาท ความสะดวกส่งต่อ หรือความชอบคณะแทนข้อมูลยืนยันที่แสดงได้ ([§4.5 ด่านข้อมูลยืนยัน](#45-verified-input-gate)) การวัดแยก ([Subcore 10-D §3 Question 2 — How Good or Bad Was It?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it)) หรือกลไกผลสถานะที่ [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) กำกับ
 

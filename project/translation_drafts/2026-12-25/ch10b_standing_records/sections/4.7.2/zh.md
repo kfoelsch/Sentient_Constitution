@@ -7,10 +7,10 @@
 
 <a id="472-forum-findings-and-the-question-2-measurement"></a>
 
-##### 4.7.2 Forum Findings and the Question 2 Measurement
+##### 4.7.2 论坛认定与问题 2 衡量
 
-A forum's verified factual findings may supply the factual basis for a Question 1 Standing Record. They do **not** determine the Question 2 measurement of how good or bad the verified contribution or violation was ([§4.6 Stage Boundary](#46-stage-boundary)). Accordingly:
+论坛核实的事实认定可作为问题 1 记录的事实基础。其**不**决定问题 2 对核实贡献或违规好坏程度的衡量（[§4.6 阶段边界](#46-stage-boundary)）。因此，
 
-- Forum proceedings must **not** merge contribution and violation material into one net score, blended merits answer, or undifferentiated standing label; linked Standing Records remain separate under [§4.1 Standing Records: Kinds and Subjects](#41-standing-records-kinds-and-subjects) and [§4.4 Linked Standing Records and No-Offset Bridge](#44-linked-standing-records-and-no-offset-bridge).
-- Forum outputs must **not** substitute dispute narratives, routing convenience, or panel preference for demonstrable verified inputs ([§4.5 Verified-Input Gate](#45-verified-input-gate)), separate measurement ([Subcore 10-D §3 Question 2 — How Good or Bad Was It?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it)), or the standing-effect mechanics owned by [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
+- 论坛程序**不得**将贡献和违规材料合为净分、混合实体结论或无区分地位标签；关联记录依 [§4.1 地位记录的类型和对象](#41-standing-records-kinds-and-subjects) 和 [§4.4 关联地位记录与禁止抵减](#44-linked-standing-records-and-no-offset-bridge) 保持分离。
+- 论坛输出**不得**以争议叙述、路由便利或小组偏好代替可证明的核实输入（[§4.5 核实输入关口](#45-verified-input-gate)）、独立衡量（[Subcore 10-D §3 Question 2 — How Good or Bad Was It?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it)）或 [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) 主管的地位效果机制。
 

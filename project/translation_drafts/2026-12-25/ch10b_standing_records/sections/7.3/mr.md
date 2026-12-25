@@ -7,11 +7,11 @@
 
 <a id="73-record-custodian"></a>
 
-#### 7.3 Record Custodian
+#### 7.3 अभिलेख अभिरक्षक
 
-Every Standing Record has a named [**record custodian**](definitions/governance_architecture.md#defa-s36-record-custodian) that holds the Standing Record, controls versioning under **section 6.4**, publishes the challenge path under **section 6.1**, and answers for the Standing Record's continuity. It is a separate seat from the record-opening authority ([§7.1 Separation of Duties](#71-separation-of-duties)).
+प्रत्येक स्थान नोंदीला नामनिर्दिष्ट [**नोंदपाल**](definitions/governance_architecture.md#defa-s36-record-custodian) असतो. तो नोंद जपतो, **विभाग 6.4** नुसार आवृत्त्या नियंत्रित करतो, **विभाग 6.1** नुसार आक्षेप मार्ग प्रकाशित करतो व सातत्यास जबाबदार असतो. हे नोंद उघडण्याच्या प्राधिकरणापासून वेगळे स्थान आहे ([§7.1 कर्तव्यांचे विभाजन](#71-separation-of-duties)).
 
-- **Custody must not lapse:** When a custodian is dissolved, conflicted, or replaced, custody transfers with the full audit trail under [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) to the successor the System Charter, Institutional Charter, or backup designation names, or, where none is named, to the Backup Record Custodian ([§9.4 Backup Record Custodian](#94-backup-record-custodian)).
-- **If the Backup Record Custodian cannot act:** The supervising forum under **section 4.7** holds the Standing Record or designates a holder that passes the tests in [§7.10 Who May Hold a Standing-Record Seat](#710-who-may-hold-a-standing-record-seat). The subject, a claimant, or a challenger may take a Standing Record to that forum at once, and a forum that holds a Standing Record or designates its holder does not hear a contest of that Standing Record.
-- **One Standing Record or the whole store:** Where only one Standing Record is in conflict, only that Standing Record moves (see *Conflicted custodian on a single Standing Record* below); where the custodian itself ends or cannot continue, all the Standing Records it held move with their trail.
+- **ताबा खंडित होऊ नये:** नोंदपाल विसर्जित, हितविरोधी किंवा बदलला गेल्यास संपूर्ण लेखापरीक्षण मागोव्यासह ताबा [पुरावा जतन](definitions/transparency_and_audit.md#defo13-evidence-preservation) नुसार प्रणाली सनद, संस्था सनद किंवा पर्यायी नियुक्तीने नामनिर्दिष्ट उत्तराधिकाऱ्याकडे, अन्यथा पर्यायी नोंदपालाकडे ([§9.4 पर्यायी नोंदपाल](#94-backup-record-custodian)) जातो.
+- **पर्यायी नोंदपाल कृती करू शकत नसल्यास:** **विभाग 4.7** अंतर्गत पर्यवेक्षक मंच नोंद जपतो किंवा [§7.10 स्थान नोंदीचे स्थान कोण धारण करू शकतो](#710-who-may-hold-a-standing-record-seat) च्या चाचण्या पूर्ण करणारा धारक नेमतो. विषय, दावेदार किंवा आक्षेपकर्ता त्वरित मंचाकडे नोंद नेऊ शकतो. नोंद जपणारा किंवा धारक नेमणारा मंच तिचा आक्षेप ऐकत नाही.
+- **एक अभिलेख की संपूर्ण संच:** फक्त एका प्रस्थिति अभिलेखात हितसंबंध-संघर्ष असल्यास केवळ तो अभिलेख हलवला जातो (खाली *एका प्रस्थिति अभिलेखावरील हितसंबंध-संघर्षातील अभिरक्षक* पहा); अभिरक्षकाचे पद संपल्यास किंवा तो पुढे काम करू शकत नसल्यास त्याने धारण केलेले सर्व अभिलेख त्यांच्या मागोव्यासह हलवले जातात.
 

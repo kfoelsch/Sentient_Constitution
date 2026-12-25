@@ -7,17 +7,17 @@
 
 <a id="82-attributed-entry"></a>
 
-#### 8.2 Attributed Entry
+#### 8.2 مدخلِ منتسب‌شده
 
-Every change to a Standing Record leaves a trail on these terms:
+هر تغییر سابقهٔ جایگاه طبق این شرایط رد بر جا می‌گذارد
 
-- **What each change names:** Every opening, correction, retroactive correction, expiry, supersession, or custody transfer names, on the Standing Record itself:
-  - **Maker:** who made the change;
-  - **Source of authority:** under what published authority;
-  - **Evidence:** on what verification materials; and
-  - **Requester:** at whose request.
-- **Requests from interested parties:** A request from an interested party — the subject, a claimant, a challenger, or an office in their control line — is handled in two steps:
-  - **Logged on receipt:** it is logged as a request the moment it is received, whether or not it is acted on; and
-  - **Acted on through verification only:** it is acted on only through the record-opening authority's own verification.
-- **No declining to log:** Neither the custodian nor the authority may decline to log a request or a refusal to act on it.
+- **هر تغییر چه چیزی را نام می‌برد:** هر گشایش، اصلاح، اصلاح عطف‌به‌ماسبق، انقضا، جایگزینی یا انتقال نگهداری در خود سابقه نام می‌برد
+  - **انجام‌دهنده:** چه کسی تغییر را انجام داده است؛
+  - **منشأ اختیار:** بر پایهٔ کدام اختیار منتشرشده؛
+  - **شواهد:** بر پایهٔ کدام مواد راستی‌آزمایی؛ و
+  - **درخواست‌کننده:** به درخواست چه کسی.
+- **درخواست طرف‌های ذی‌نفع:** درخواست موضوع، مدعی، معترض یا دفتر در خط کنترل آنان در دو گام رسیدگی می‌شود
+  - **ثبت هنگام دریافت:** درخواست به‌محض دریافت ثبت می‌شود، خواه اقدامی در پی داشته باشد یا نداشته باشد؛ و
+  - **اقدام فقط از راه راستی‌آزمایی:** فقط از طریق راستی‌آزماییِ خودِ مرجع اختیار گشودن سابقه به آن رسیدگی می‌شود.
+- **امتناع از ثبت ممنوع است:** نه متولی و نه مرجع نمی‌توانند از ثبت درخواست یا امتناع از اقدام دربارهٔ آن خودداری کنند.
 

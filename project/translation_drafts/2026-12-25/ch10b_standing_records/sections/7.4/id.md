@@ -7,19 +7,19 @@
 
 <a id="74-no-self-custody"></a>
 
-#### 7.4 No Self-Custody
+#### 7.4 Tidak ada kustodi sendiri
 
-The following may not act as record-opening authority or record custodian for a Standing Record:
+Pihak berikut tidak boleh bertindak sebagai kewenangan pembukaan catatan atau kustodian catatan untuk Catatan Status:
 
-- the Standing Record's subject;
-- a party claiming the contribution or alleging the violation the Standing Record concerns; and
-- any office in the [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) that materially controls, or is materially controlled by, those parties.
+- subjek Catatan Status;
+- pihak yang mengklaim kontribusi atau menuduhkan pelanggaran yang dibahas Catatan Status; dan
+- kantor mana pun dalam [Garis Kendali Material](definitions/governance_architecture.md#defa-s48-material-control-line) yang secara material mengendalikan pihak-pihak tersebut atau secara material dikendalikan oleh mereka.
 
-Beyond that exclusion:
+Di luar pengecualian tersebut:
 
-- **Stewards inside the subject:** A steward who is part of the Standing Record's subject (that is, works within the party, chartered scope, or system the Standing Record is about) and who exercises Critical System Stewardship or material operational authority retains every duty under [Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) and [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) — halt what they control, log the reconstructable set, preserve evidence they hold, notify, and escalate — and none of those acts is verification of the facts or entry of the Standing Record.
-  - **Independent verification:** Where the ordinary record-opening authority is itself the subject or sits in that line, the Standing Record routes to independent verification: a forum under **section 4.7**, the independent investigative service under [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation), or a pre-designated backup body with published authority, whichever the System Charter, Institutional Charter, or backup designation names first.
-- **Defaults:** Where none is named, the Backup Record Authority ([§9.3 Backup Record Authority](#93-backup-record-authority)) is the default record-opening authority and the Backup Record Custodian ([§9.4 Backup Record Custodian](#94-backup-record-custodian)) is the default custodian.
-- **No named route:** Absence of any such named route is a gap the steward must name in the log, not a reason to enter the Standing Record themselves.
-- **Two rules together:** This rule excludes parties by their interest in the Standing Record; [§7.1 Separation of Duties](#71-separation-of-duties) separates seats by function. Both apply, and the narrower answer controls.
+- **Pengelola di dalam subjek:** Pengelola yang menjadi bagian subjek catatan (bekerja dalam pihak, lingkup piagam, atau sistem terkait) dan menjalankan pengelolaan Sistem Kritis atau wewenang operasional material tetap memikul semua tugas menurut [Bab Dua §16.5 Kewajiban Menolak](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) dan [CS-20.305 §10 Tindakan Teratribusi yang Dapat Diperiksa](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action): menghentikan yang dikendalikan, mencatat himpunan yang dapat direkonstruksi, menjaga bukti yang dipegang, memberi tahu, dan meneruskan. Tidak satu pun merupakan verifikasi fakta atau pemasukan Catatan Kedudukan.
+  - **Verifikasi independen:** Jika otoritas pembuka biasa adalah subjek itu sendiri atau berada dalam garis tersebut, catatan diarahkan ke verifikasi independen: forum menurut **bagian 4.7**, layanan investigasi independen menurut [Subkor 6-A §9 Larangan Investigasi Sendiri](subcore_06.010_constitutional_lanes.md#9-no-self-investigation), atau badan cadangan yang telah ditunjuk dengan wewenang terbitan, mana yang pertama disebut Piagam Sistem, Piagam Institusi, atau penunjukan cadangan.
+- **Pilihan bawaan:** Jika tidak ada yang disebut, Otoritas Catatan Cadangan ([§9.3 Otoritas Catatan Cadangan](#93-backup-record-authority)) adalah otoritas pembuka bawaan dan Pengelola Catatan Cadangan ([§9.4 Pengelola Catatan Cadangan](#94-backup-record-custodian)) adalah pengelola bawaan.
+- **Tidak ada jalur bernama:** Ketiadaan jalur bernama semacam itu merupakan kekosongan yang wajib disebutkan pengelola dalam log, bukan alasan untuk memasukkan Catatan Status sendiri.
+- **Dua aturan berlaku bersama:** Aturan ini mengecualikan pihak berdasarkan kepentingannya dalam Catatan Status; [§7.1 Pemisahan tugas](#71-separation-of-duties) memisahkan kursi berdasarkan fungsi. Keduanya berlaku dan jawaban yang lebih sempit menjadi kendali.
 

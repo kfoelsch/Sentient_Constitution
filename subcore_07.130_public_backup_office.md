@@ -45,16 +45,15 @@ Subcore 7-M is the constitutional owner of the **reserve corps**, the **cross-tr
   - runs open cross-training (§5 *Cross-Training*); and
   - helps institutions keep their handover lines ready (§6 *Readiness Support*);
 - **Its bounds:**
-  - works within firm limits on its power (§7 *Limits on Its Power*);
-  - works with other bodies as an equal (§8 *Working with Other Bodies*); and
-  - keeps a public trail and can be audited and challenged (§9 *Records, Audit, and Challenge*).
+  - stays within the limits listed below;
+  - works with other bodies as an equal (§7 *Working with Other Bodies*); and
+  - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
-**Out of scope:** The office does not:
+**Out of scope:** The office supplies help. It does not:
 
-- **Order handovers:** decide whether a handover is needed;
-- **Judge:** decide any case;
-- **Enforce:** exercise enforcement, or impose or lift a standing lock; or
-- **Direct:** direct any institution it helps.
+- **Order or hold on to handovers:** decide whether a handover is needed or who receives the work. Handovers start automatically and follow the handover line under [Subcore 20-G §4 Starting a Handover](subcore_20.070_public_function_handover.md#4-starting-a-handover). The office hands work back when the handover ends under [Subcore 20-G §9 Ending a Handover](subcore_20.070_public_function_handover.md#9-ending-a-handover), and may not keep a function past that date;
+- **Direct:** direct any institution it helps, or instruct its own members about their findings or decisions there; or
+- **Judge or enforce:** decide any case, exercise enforcement, or impose or lift a standing lock, as §4 (*General Reserve Capacity*) states.
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
@@ -227,7 +226,7 @@ The office watches the staffing of every public institution so that it can act b
 
 - **Staffing view:** every public institution, each Independent Body included, gives the office standing access to its staffing figures, kept current on a published cycle: filled and open decision seats and staff posts, candidate pool sizes against their published minimums, upcoming term ends, and workload against published capacity. The figures are counts, never personal data about any sentient;
 - **Acting early:** the office publishes alert thresholds for these figures and acts when a figure crosses one, without waiting to be asked: it directs training to the gap under [§5.4 Thin Candidate Pools](#54-thin-candidate-pools) and lends members of the reserve corps under §4 (*General Reserve Capacity*), so that the institution's work stays where it is and no handover is needed; and
-- **Sight without control:** the staffing view gives the office no power to direct any institution, under §7 (*Limits on Its Power*).
+- **Sight without control:** the staffing view gives the office no power to direct any institution, as §1 (*Purpose, Role, and Scope*) states.
 
 <a id="63-watching-handovers"></a>
 #### 6.3 Watching Handovers
@@ -241,30 +240,8 @@ Once handovers happen, the office tracks them in public:
   - publishes the statistical method it uses, which the Public Audit Office verifies.
 - **Chronic handovers:** when its measures show an institution's handovers to be chronic, the office files a capacity-failure claim with an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) under [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body), as [Subcore 20-G §10.3 When Handovers Are Chronic](subcore_20.070_public_function_handover.md#103-when-handovers-are-chronic) provides.
 
-<a id="7-limits-on-its-power"></a>
-### 7. Limits on Its Power
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
-- Read with: [Subcore 20-G §4 Starting a Handover](subcore_20.070_public_function_handover.md#4-starting-a-handover).
-
-</details>
-
-<br>
-
-*In plain terms: the office supplies help. It decides nothing about the institutions it helps and cannot take over their work on its own say-so.*
-
-The office's power is limited as follows:
-
-- **No ordering of handovers:** the office does not decide whether a handover is needed or who receives the work. Handovers start automatically and follow the handover line under [Subcore 20-G §4 Starting a Handover](subcore_20.070_public_function_handover.md#4-starting-a-handover).
-- **No direction:** it gives no instruction to any institution it helps, or to its own members about their findings or decisions there.
-- **No holding on:** it hands work back when the handover ends under [Subcore 20-G §9 Ending a Handover](subcore_20.070_public_function_handover.md#9-ending-a-handover), and may not keep a function past that date.
-- **No adjudication or enforcement:** as §4 (*General Reserve Capacity*) states.
-
-<a id="8-working-with-other-bodies"></a>
-### 8. Working with Other Bodies
+<a id="7-working-with-other-bodies"></a>
+### 7. Working with Other Bodies
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -284,8 +261,8 @@ The office works with other bodies as follows:
 - **The Public Audit Office:** the [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies the office's cost figures and capacity figures where they are disputed.
 - **Other adopters' Backup Offices:** the office may make standing agreements with them to lend and borrow capacity, under the same terms as any standing handover agreement.
 
-<a id="9-records-audit-and-challenge"></a>
-### 9. Records, Audit, and Challenge
+<a id="8-records-audit-and-challenge"></a>
+### 8. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -311,8 +288,8 @@ For this office:
 - **Yearly report:** reserve corps readiness by field, open cross-training numbers and outcomes, and every lending call and public-function handover with its cause, cost, and duration.
 - **Challenge:** an institution, a trainee, or any sentient affected by the office's acts may challenge them.
 
-<a id="10-statistical-process-control"></a>
-### 10. Statistical Process Control
+<a id="9-statistical-process-control"></a>
+### 9. Statistical Process Control
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 

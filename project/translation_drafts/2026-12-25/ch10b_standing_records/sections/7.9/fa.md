@@ -7,20 +7,20 @@
 
 <a id="79-informal-and-small-scope-records"></a>
 
-#### 7.9 Informal and Small-Scope Records
+#### 7.9 سوابق غیررسمی و محدود
 
-Separation of duties scales with material stake, not with formality ([Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)).
+جدایی وظایف با اهمیت مادی پیامد متناسب است، نه با رسمیت ([فصل ششم §3 الزام قانون اساسی چهار جایگاه](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)).
 
-The full rules, with worked examples, are in [Subcore 10-A §6 Informal and Small-Scope Records](subcore_10.010_standing_record_event_types_fields_custody.md#6-informal-and-small-scope-records). Their guarantees are:
+قواعد کامل همراه مثال‌های حل‌شده در [زیربخش 10-A §6 سوابق غیررسمی و محدود](subcore_10.010_standing_record_event_types_fields_custody.md#6-informal-and-small-scope-records) است. تضمین‌های آن عبارت‌اند از
 
-- **Who counts and who verifies:**
-  - **Informal work counts:** unpaid, peer-organized, mutual-aid, care, maintenance, repair, teaching, and community-stewardship work is recognized on equal standards.
-  - **Any independent relying body may verify:** the verify seat is satisfied by any independent body with published authority to rely on the Standing Record, not by how formal it is; where no such body is available, the Standing Record goes to a forum under [§4.7 Forum Boundary](#47-forum-boundary).
-  - **No group needed:** a sentient acting alone may seek a record of their own contribution, and a group without a System Charter or Institutional Charter, or one that is not an Institution, does not block its members.
-- **Inputs and seats:**
-  - **Own materials are inputs:** a claimant's own account, logs, and photos, and a member's statement about another member's share of the work, are inputs and never verification.
-  - **Seats stay separate:** no one both verifies and holds the same Standing Record, and neither seat may be a claimant or inside a claimant's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line); the same holds for a violation Standing Record in an informal setting.
-- **Limits:**
-  - **No formal-institution bar:** requiring verification by a formal institution an informal group cannot reach, where an independent relying body is available, is the arbitrary-gatekeeping pattern of [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances).
-  - **Silence is still the default:** none of this requires a Standing Record to exist. Under [§4.2 Silence Is the Default](#42-silence-is-the-default), informal work is not recorded because it could be, and separation of duties binds only once a Standing Record is sought.
+- **کدام کار محسوب می‌شود و چه کسی تأیید می‌کند:**
+  - **کار غیررسمی محسوب می‌شود:** کار بی‌مزد، همتایان سازمان‌یافته، یاری متقابل، مراقبت، نگهداری، تعمیر، آموزش و مدیریت اجتماعی با معیارهای برابر شناخته می‌شود.
+  - **هر نهاد مستقل متکی می‌تواند تأیید کند:** هر نهاد مستقل با اختیار منتشرشده برای اتکا به سابقه جایگاه تأیید را پر می‌کند، فارغ از رسمیت آن؛ در نبود چنین نهادی سابقه طبق [§4.7 مرز مجمع](#47-forum-boundary) به مجمع می‌رود.
+  - **گروه لازم نیست:** موجود دارای احساس که تنها عمل می‌کند می‌تواند سابقهٔ مشارکت خود را بخواهد و گروه بدون منشور یا گروهی که نهاد نیست مانع اعضایش نمی‌شود.
+- **ورودی‌ها و جایگاه‌ها:**
+  - **مواد خود شخص ورودی است:** شرح، گزارش‌ها و عکس‌های خود مدعی و گفتهٔ عضو دربارهٔ سهم عضو دیگر ورودی‌اند و هرگز تأیید نیستند.
+  - **جایگاه‌ها جدا می‌مانند:** هیچ‌کس هم‌زمان همان سابقه را تأیید و نگهداری نمی‌کند و هیچ جایگاهی نمی‌تواند مدعی یا در [خط کنترل مؤثر](definitions/governance_architecture.md#defa-s48-material-control-line) او باشد؛ این برای سابقهٔ تخلف غیررسمی نیز صادق است.
+- **محدودیت‌ها:**
+  - **مانع نهاد رسمی ممنوع:** الزام به تأیید نهادی رسمی که گروه غیررسمی به آن دسترسی ندارد، وقتی نهاد مستقل متکی در دسترس است، همان دروازه‌بانی خودسرانهٔ [فصل یازدهم §3.2 موانع و مجوزهای شایستگی](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) است.
+  - **سکوت همچنان پیش‌فرض است:** هیچ‌یک وجود سابقه را الزامی نمی‌کند. طبق [§4.2 سکوت پیش‌فرض است](#42-silence-is-the-default) کار غیررسمی صرفاً به این دلیل که قابل ثبت است ثبت نمی‌شود و جدایی وظایف تنها پس از درخواست سابقه الزام‌آور است.
 

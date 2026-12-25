@@ -36,13 +36,17 @@ Subcore 7-F is the constitutional owner of the **Public Safety Record**, the **p
   - The office holds identifiable reports itself and shares them only under published rules (§6 *Protecting and Sharing Safety Data*).
   - The office publishes safety statistics (§7 *Safety Statistics*).
 - **Authority and accountability:**
-  - The office works within firm limits on its power (§8 *Limits on Its Power*).
-  - The office works with the other offices without being under any of them (§9 *Working with the Other Offices*).
-  - The office keeps a public trail of its work and can be audited and challenged (§10 *Records, Audit, and Challenge*).
+  - The office works with the other offices without being under any of them (§8 *Working with the Other Offices*).
+  - The office keeps a public trail of its work and can be audited and challenged (§9 *Records, Audit, and Challenge*).
 
 **Fields:** the office covers every industry and field of activity in which work, products, places, systems, or services can injure or kill sentients or harm their health, including every one that is material under [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), and the deaths, violence, abuse, and crime that no single industry carries. §4 (*Collecting Safety Data*) names the fields in detail, and none may be removed.
 
-**Out of scope:** The office does not inspect, lock, halt, suspend, license, refuse a license, fine, order, or punish anyone. It does not rank or score individual sentients, decide whether a violation took place, assess or warn of risk, set technical standards, or produce the general official statistics.
+**Out of scope:** The office counts, protects, and publishes. It does not:
+
+- **Restrict or punish:** inspect, lock, halt, suspend, restrict, license, refuse a license, fine, order, or punish anyone. A safety record or a statistic binds no one;
+- **Rank individuals:** rank or score individual sentients;
+- **Judge cases or risk:** decide whether a violation took place, which is for a forum, or assess or warn of risk, which is for the Public Risk Office. A safety record is neither a violation finding nor a risk finding; or
+- **Do another office's work:** set technical standards, or produce the general official statistics.
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
@@ -103,6 +107,8 @@ Under [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-enga
 The Public Safety Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
 - **Competency gate:** the gate covers safety engineering, occupational and public health, epidemiology, data protection, and statistical method, so that no single field sets how the office counts.
+- **Proportion:** it collects only the information its duties need.
+- **No reward from outcomes:** no decision-maker or staff member is paid or ranked by the number of reports, referrals, or actions that follow from its work.
 
 <a id="4-collecting-safety-data"></a>
 ### 4. Collecting Safety Data
@@ -198,25 +204,8 @@ The Public Safety Office checks each office's aggregate safety results separatel
 - **Check the totals:** the Public Safety Office compares each office’s totals with independent safety reports and survey estimates where comparable. It checks who was counted, periods at risk, repeated contacts, missing outcomes, and differences in reporting.
 - **Report discrepancies:** tell the reporting office what differs and publish the results under this section, including uncertainty, unresolved gaps, and corrections. Combine or withhold details that could identify a sentient or reveal a protected location. The offices use non-identifying totals for this comparison.
 
-<a id="8-limits-on-its-power"></a>
-### 8. Limits on Its Power
-
-*In plain terms: the office counts, protects, and publishes. Only a forum or another body with that power can act on what it finds.*
-
-**What it cannot do:**
-
-- **No restriction:** the office does not inspect, lock, halt, suspend, restrict, license, refuse a license, fine, order, or punish anyone. A safety record or a statistic binds no one.
-- **No ranking of individuals:** it does not rank or score individual sentients.
-- **No finding of violation or risk:** a safety record is not a violation finding or a risk finding. Whether an incident shows a violation is for a forum, and what risk it shows is for the Public Risk Office.
-
-**How it must work:**
-
-- **Referral, not action:** where a safety record suggests a matter a forum or another body should hear, the office refers it under §9 (*Working with the Other Offices*), in totals unless §6 (*Protecting and Sharing Safety Data*) allows more.
-- **Proportion:** it collects only the information its duties need.
-- **No reward from outcomes:** no decision-maker or staff member is paid or ranked by the number of reports, referrals, or actions that follow from its work.
-
-<a id="9-working-with-the-other-offices"></a>
-### 9. Working with the Other Offices
+<a id="8-working-with-the-other-offices"></a>
+### 8. Working with the Other Offices
 
 *In plain terms: the safety office counts, the risk office judges, and the statistics office keeps the general numbers. Each uses the others' published work, and none is under another.*
 
@@ -237,8 +226,8 @@ The office works with each of the other bodies as follows:
   - **Data for the research:** researchers on a funded study may receive this office's data under §6 (*Protecting and Sharing Safety Data*).
 - **Forums and certifiers:** this office refers to a forum, or to the body that certifies a system or Institution, a pattern its safety records show, in totals, and a named safety record only under §6 (*Protecting and Sharing Safety Data*).
 
-<a id="10-records-audit-and-challenge"></a>
-### 10. Records, Audit, and Challenge
+<a id="9-records-audit-and-challenge"></a>
+### 9. Records, Audit, and Challenge
 
 *In plain terms: the office shows its methods, corrects its mistakes in public, and can be challenged by anyone its work affects.*
 
@@ -254,8 +243,8 @@ For this office:
 - **Yearly report:** the reports received, the statistics published, the referrals made and their outcomes, the bodies that failed to report, and data releases under §6 (*Protecting and Sharing Safety Data*).
 - **Challenge:** a body named in a statistic, and any sentient affected by a safety record or a release, may challenge it.
 
-<a id="11-statistical-process-control"></a>
-### 11. Statistical Process Control
+<a id="10-statistical-process-control"></a>
+### 10. Statistical Process Control
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 

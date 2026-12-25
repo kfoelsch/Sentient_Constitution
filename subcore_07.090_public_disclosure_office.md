@@ -49,16 +49,21 @@ Subcore 7-I is the constitutional owner of **the influence register**, **the rec
   - documents major influencers in Essential Records (§7 *Major Influencers*);
 - **Its own limits and checks:**
   - keeps only what it needs (§8 *Privacy and What It Keeps*);
-  - works within firm limits on its power (§9 *Limits on Its Power*);
-  - works with the other offices without being under any of them (§10 *Working with the Other Offices*); and
-  - is itself audited and can be challenged (§11 *Records, Audit, and Challenge*).
+  - stays within the limits listed below;
+  - works with the other offices without being under any of them (§9 *Working with the Other Offices*); and
+  - is itself audited and can be challenged (§10 *Records, Audit, and Challenge*).
 
-**Out of scope:** The office does not:
+**Out of scope:** The office can require filings and send matters on. It does not:
 
-- **Judge:** decide whether a violation or misconduct took place;
-- **Punish:** order, fine, sanction, bar, or punish anyone;
-- **Make rules:** set the rules for influence contact, gifts, funding, or selection funding, which stay with their owners; or
-- **Audit members:** audit members' and panelists' own disclosures.
+- **Act on what it finds:**
+  - **Judge:** decide whether a violation or misconduct took place; or
+  - **Punish:** order, fine, sanction, bar, or punish anyone. A listing is not a penalty, and consequences follow only under [Subcore 4-F §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off) and [Subcore 4-F §5 When a Trigger Becomes Misconduct](subcore_04.060_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct);
+- **Do another body's work:**
+  - **Make rules:** set the rules for influence contact, gifts, funding, or selection funding, which stay with their owners; or
+  - **Audit members:** audit members' and panelists' own disclosures; or
+- **Chill open advocacy:** use filings or flags to deter any of these, under the *Open advocacy* item of **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*):
+  - open advocacy, petition, or public comment on the Forum Case Record; or
+  - the access of affected sentients to any body that must hear them.
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
@@ -174,6 +179,8 @@ Those acting together or through intermediaries declare together, and each names
 
 An adopter may set lower thresholds, and never higher ones. An institution below every threshold that speaks only for its own stake, through its own members and staff, and is not a major influencer, does not declare; the body still records its contact under **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*).
 
+**Power to require:** The office may require a covered body or interested party to file what this section requires, by a published deadline, and obtain the documents its reconciliation needs under [Chapter Seven §6.2 Access to Information](core_07.000_independent_bodies.md#62-access-to-information).
+
 **Never required to file:** A sentient who speaks only for their own stake, unpaid and for no one else, never files or declares, however often they speak. Using a system to draft, translate, or send their own message does not change this, under the *Assistive use* item of **Article XVI-D** (*Authentic Voices and System-Mediated Influence*). Their contact is recorded only as **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*) requires of the body.
 
 **Scaling:** what a filing must contain scales with material stake. Implementation text may ask for more. It may not exempt a covered body, an Electoral Office entry, or an interested party that this section requires to file.
@@ -236,6 +243,8 @@ The office keeps the **influence register** and publishes it, open to everyone, 
 
 **Notice:** Before it publishes a flag, the office gives the party the draft and a chance to answer within a published time, and publishes the answer with the flag. Where the investigating seat delays notice to protect evidence under Subcore 4-F §4 (*What a Trigger Sets Off*), the office delays publication of the flag for the same time.
 
+**No reward from flags:** No decision-maker or staff member is paid or ranked by the number of flags raised or referrals made.
+
 <a id="7-major-influencers"></a>
 ### 7. Major Influencers
 
@@ -280,7 +289,7 @@ For each major influencer the office keeps a **major-influencer record**, which 
 
 **An Essential Record:** each major-influencer record is an [Essential Record](definitions/forums_and_routing.md#defa24-essential-record). Its physical backup is held as [Subcore 17-D §4 Retention Classes and Physical Backup](subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) provides: in at least three separate places in different regions, with different custodians, and never only in the office's own systems or with the party it concerns.
 
-**Kept, not erased:** a party that stays below every threshold for a full gift-aggregation period is marked as no longer current. Its major-influencer record is kept, and is corrected only under §11 (*Records, Audit, and Challenge*).
+**Kept, not erased:** a party that stays below every threshold for a full gift-aggregation period is marked as no longer current. Its major-influencer record is kept, and is corrected only under §10 (*Records, Audit, and Challenge*).
 
 <a id="8-privacy-and-what-it-keeps"></a>
 ### 8. Privacy and What It Keeps
@@ -308,39 +317,8 @@ The office keeps identifiable data under [Chapter Seven §6.1 Information Handli
 - **How long:**
   - **Only what is needed:** the office collects only what this file requires, and keeps an ordinary entry for as long as the matter record it comes from, and at least until any cooling-off period it bears on has ended.
 
-<a id="9-limits-on-its-power"></a>
-### 9. Limits on Its Power
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
-- Read with: [Subcore 4-F §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off).
-
-</details>
-
-<br>
-
-*In plain terms: the office can require filings and send matters on. Only the integrity process and the forums can act on what it finds.*
-
-**What it can do:**
-
-- **Require a filing:** it may require a covered body or interested party to file what §4 (*What It Collects*) requires, by a published deadline, and obtain the documents its reconciliation needs under [Chapter Seven §6.2 Access to Information](core_07.000_independent_bodies.md#62-access-to-information).
-- **Refer:** it refers mismatches, pattern flags, and missed filings under §6 (*Reconciliation and Pattern Flags*).
-
-**What it cannot do:**
-
-- **No sanction:** it does not order, fine, bar, sanction, or punish anyone, and a listing is not a penalty. Consequences follow only under [Subcore 4-F §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off) and [Subcore 4-F §5 When a Trigger Becomes Misconduct](subcore_04.060_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct).
-- **No cases:** it does not decide whether a violation or misconduct took place.
-- **No rules:** it does not set the rules for influence contact, gifts, funding, or selection funding.
-- **No chill on open advocacy:** it may not use filings or flags to deter open advocacy, petition, or public comment on the Forum Case Record, or the access of affected sentients to any body that must hear them, under the *Open advocacy* item of **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*).
-
-**How it must work:**
-
-- **No reward from flags:** no decision-maker or staff member is paid or ranked by the number of flags raised or referrals made.
-
-<a id="10-working-with-the-other-offices"></a>
-### 10. Working with the Other Offices
+<a id="9-working-with-the-other-offices"></a>
+### 9. Working with the Other Offices
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -357,12 +335,12 @@ The office keeps identifiable data under [Chapter Seven §6.1 Information Handli
 The office works with the other bodies as follows:
 
 - **The Electoral Office:** it keeps the selection-funding register, and files with this office the entries that concern interested parties.
-- **The Public Audit Office:** it audits reconciliations under [Subcore 4-F §8 Disclosure Audits](subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits), and audits this office as §11 (*Records, Audit, and Challenge*) provides.
+- **The Public Audit Office:** it audits reconciliations under [Subcore 4-F §8 Disclosure Audits](subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits), and audits this office as §10 (*Records, Audit, and Challenge*) provides.
 - **The Public Information Office:** it may use the register's published figures in its measures of constitutional results. It does not direct the register.
 - **Covered bodies and their integrity seats:** they keep their own copies of their influence records, and investigate the triggers this office refers, under Subcore 4-F §4 (*What a Trigger Sets Off*).
 
-<a id="11-records-audit-and-challenge"></a>
-### 11. Records, Audit, and Challenge
+<a id="10-records-audit-and-challenge"></a>
+### 10. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -390,8 +368,8 @@ For this office:
 - **Challenge:** any party named in an entry, a flag, or a listing, and any sentient affected by one, may challenge it before an [**Integrity**](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) forum. A published correction leaves out private details that §8 (*Privacy and What It Keeps*) forbids publishing.
 - **Scaling:** a shared office keeps the reach of the register across every covered body.
 
-<a id="12-statistical-process-control"></a>
-### 12. Statistical Process Control
+<a id="11-statistical-process-control"></a>
+### 11. Statistical Process Control
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 

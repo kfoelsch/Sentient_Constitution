@@ -9,7 +9,7 @@
 
 #### 7.1 การแยกหน้าที่
 
-ใช้ [Chapter Six §3 *Four-Seat Constitutional Requirement*](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) กับบันทึกสถานะ ทุกบันทึกมีสี่หน้าที่ แต่ละหน้าที่เป็นที่นั่งแยก
+ใช้ [บท 6 §3 ข้อกำหนดตามรัฐธรรมนูญสี่ที่นั่ง](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) กับบันทึกสถานะ ทุกบันทึกมีสี่หน้าที่ แต่ละหน้าที่เป็นที่นั่งแยก
 
 | หน้าที่ | ความหมาย | ที่นั่งตาม [Subcore 6-A §3.1 Required Seat Placement on the Charter Role Map](subcore_06.010_constitutional_lanes.md#31-required-seat-placement-on-the-charter-role-map) |
 | --- | --- | --- |
@@ -18,7 +18,7 @@
 | **ลงและเก็บ** | เขียนรุ่นตาม**ส่วน 6.4** เก็บและเผยแพร่ช่องทักท้วง เป็นงานผู้ดูแล | **บันทึก** |
 | **ทักท้วง** | ฟังข้อทักท้วงแล้วพัก แก้ หรือยืนยันตาม**ส่วน 4.7** | **ที่นั่งทักท้วง** |
 
-การถือร่วมจำกัดดังนี้ (ดู [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting))
+การถือร่วมจำกัดดังนี้ (ดู [บท 6 §7 การปรับขนาดตามสัดส่วนและการรองรับร่วม](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting))
 
 - **แยกที่นั่ง:**
   - **ใช้ที่นั่งร่วม:** สำนักงานห้ามถือสองที่ในบันทึกเดียว เว้นสถาบันเผยแพร่หลักคุ้มครองการถือร่วมที่ตรวจและทักท้วงได้ตาม **CJS-3.125 §11** (*เงื่อนไขอำนาจกระจายและได้สัดส่วนด้านความรับผิด*) และ **CI-6.205 §2** (*การแยกหน้าที่และจัดที่นั่ง*)

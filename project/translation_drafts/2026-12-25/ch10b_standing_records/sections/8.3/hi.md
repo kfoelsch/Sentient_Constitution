@@ -7,24 +7,24 @@
 
 <a id="83-challenge-received-on-the-standing-record"></a>
 
-#### 8.3 Challenge Received on the Standing Record
+#### 8.3 प्रस्थिति अभिलेख पर प्राप्त चुनौती
 
-A challenge is handled on these terms from the moment it arrives:
+चुनौती आते ही इन शर्तों पर संभाली जाती है।
 
-- **Status and routing:**
-  - **Status, not suspension:** [*Under challenge*](definitions/accountability_and_redress.md#defa-s124-under-challenge) is a status, not a suspension: the Standing Record stays inspectable, its prior versions stay in place, and reliance on the challenged version for a Subcore 10-F effect pauses only where the contest seat or a forum so orders.
-  - **Log, set status, notify, route:** [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) does not begin at a forum. When an affected party disputes a Standing Record, a version, or an effect claimed from it — to the custodian, to the record-opening authority, or to any office of the institution — the custodian, the moment it is received:
-    - **Log:** logs the challenge on the Standing Record under *Attributed entry* above;
-    - **Set status:** sets the review status under **section 6.1** to *under challenge*;
-    - **Notify:** notifies the subject and any claimant; and
-    - **Route:** routes it to the contest seat, whichever of these the Standing Record's published challenge path names:
-      - **Contest seat:** the office holding the Contest seat under **CI-6.205 §2** (*Functional Separation and Seat Placement*); or
-      - **Forum:** a forum with jurisdiction under **section 4.7** and [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (*Contests of Standing Records*).
-  - **Published path first:** Taking the challenge along the Standing Record's published challenge path is the ordinary first step under [Dispute sequencing](core_16.000_forum.md#dispute-sequencing); a forum with jurisdiction remains available when that path is itself disputed, missing, captured, or unable to grant the needed relief.
-- **Who decides:**
-  - **Who decides:** The custodian and the authority do not decide the challenge, whether it goes along the published path or to a forum. The contest seat decides it: the office holding the Contest seat, or the forum, as above.
-  - **Challenge is not a correction request:** A challenge is not a request for correction and does not freeze one: the challenger's account, like the claimant's, is an input to verification under *Recorder statements are inputs* and **section 6.1**, never verification, and no party may treat the pending challenge as a reason to enter, or to refuse to enter, a version the record-opening authority has otherwise verified.
-- **Clock and gaps:**
-  - **Clock:** The tier windows under [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) and [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) run from receipt.
-  - **No contest seat named:** If no contest seat (the office that hears challenges) has been named, the challenge is not dropped. The missing seat is a defect in the System Charter or Institutional Charter: field 10 of **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*). The defect is written on the Standing Record, and the challenge goes to the supervising forum under **section 4.7**. Closing a challenge because there is nowhere to send it is obstruction under [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) and **section 5.2** (*Obstruction of Accountability*).
+- **स्थिति और प्रेषण:**
+  - **स्थिति, निलंबन नहीं:** [*Under challenge*](definitions/accountability_and_redress.md#defa-s124-under-challenge) एक स्थिति है। अभिलेख निरीक्षण योग्य रहता है, पुराने संस्करण बने रहते हैं और उपखंड 10-F के प्रभाव के लिए चुनौतीग्रस्त संस्करण पर निर्भरता केवल विवाद सीट या मंच के आदेश पर रुकती है।
+  - **दर्ज करें, स्थिति तय करें, सूचना दें, भेजें:** [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) मंच से शुरू नहीं होती। प्रभावित पक्ष जब अभिलेख, संस्करण या उससे दावाकृत प्रभाव को अभिरक्षक, अभिलेख-खोलने वाले प्राधिकारी या संस्था के किसी कार्यालय के समक्ष चुनौती देता है, तब अभिरक्षक प्राप्ति के क्षण:
+    - **दर्ज करें:** ऊपर की *श्रेययुक्त प्रविष्टि* के तहत चुनौती अभिलेख पर दर्ज करता है।
+    - **स्थिति तय करें:** **खंड 6.1** के तहत समीक्षा स्थिति को *चुनौती के अधीन* करता है।
+    - **सूचित करें:** विषय और किसी भी दावाकर्ता को सूचना देता है। और
+    - **भेजें:** अभिलेख के प्रकाशित चुनौती मार्ग में नामित निम्न में से किसी विवाद सीट को भेजता है।
+      - **विवाद सीट:** **CI-6.205 §2** (*कार्यात्मक पृथक्करण और सीट निर्धारण*) के तहत विवाद सीट रखने वाला कार्यालय, या
+      - **मंच:** **खंड 4.7** और [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (*प्रस्थिति अभिलेख के विवाद*) के तहत अधिकारक्षेत्र वाला मंच।
+  - **प्रकाशित मार्ग पहले:** [Dispute sequencing](core_16.000_forum.md#dispute-sequencing) के तहत अभिलेख के प्रकाशित चुनौती मार्ग पर जाना सामान्य पहला कदम है। वह मार्ग स्वयं विवादित, अनुपस्थित, कब्जे में या अपेक्षित राहत देने में अक्षम हो तो अधिकारक्षेत्र वाला मंच उपलब्ध रहता है।
+- **कौन तय करता है:**
+  - **निर्णयकर्ता:** अभिरक्षक और प्राधिकारी चुनौती का निर्णय नहीं करते, चाहे वह प्रकाशित मार्ग पर जाए या मंच पर। ऊपर के अनुसार विवाद सीट रखने वाला कार्यालय या मंच उसका निर्णय करता है।
+  - **चुनौती सुधार अनुरोध नहीं है:** चुनौती सुधार का अनुरोध नहीं है और उसे रोकती नहीं। दावाकर्ता की तरह चुनौतीकर्ता का विवरण भी *अभिलेखकों के कथन* और **खंड 6.1** के तहत सत्यापन का इनपुट है, सत्यापन स्वयं नहीं। कोई पक्ष लंबित चुनौती को अन्यथा सत्यापित संस्करण दर्ज करने या न करने का कारण नहीं बना सकता।
+- **समय और रिक्तियाँ:**
+  - **समय:** [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) और [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) के तहत स्तर की समय-सीमाएँ प्राप्ति से चलती हैं।
+  - **विवाद सीट नामित नहीं:** विवाद सीट (चुनौती सुनने वाला कार्यालय) नामित न हो तो चुनौती छोड़ी नहीं जाती। रिक्त सीट सिस्टम या संस्थागत चार्टर का दोष है, **CI-6.205 §6** (*सिस्टम और संस्थागत चार्टर की सामग्री, समीक्षा और गठन नमूना*) का क्षेत्र 10। दोष अभिलेख पर लिखा जाता है और चुनौती **खंड 4.7** के तहत पर्यवेक्षण मंच को जाती है। भेजने की जगह न होने से चुनौती बंद करना [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*विश्वसनीयता और भरोसेमंदता का आधार*) और **खंड 5.2** (*जवाबदेही में बाधा*) के तहत अवरोध है।
 

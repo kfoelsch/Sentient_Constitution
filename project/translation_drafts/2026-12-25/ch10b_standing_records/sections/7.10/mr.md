@@ -7,29 +7,29 @@
 
 <a id="710-who-may-hold-a-standing-record-seat"></a>
 
-#### 7.10 Who May Hold a Standing-Record Seat
+#### 7.10 स्थान नोंदीचे स्थान कोण धारण करू शकतो
 
-*In plain terms: a System Charter or Institutional Charter chooses who opens, holds, and hears challenges to its Standing Records, but the choice is limited. Each holder must sit outside the reach of the subject, a claimant, and a challenger, must be named before it acts, and must be checked by someone outside the Chartered Party first.*
+*सोप्या भाषेत, प्रणाली किंवा संस्था सनद स्थान नोंद कोण उघडते, सांभाळते व आव्हाने ऐकते ते ठरवते, पण निवड मर्यादित आहे. प्रत्येक धारक विषय, दावेदार व आव्हानकर्ता यांच्या प्रभावाबाहेर असावा, कामाआधी नामनिर्दिष्ट असावा आणि प्रथम सनदधारक पक्षाबाहेरील व्यक्तीने त्याची तपासणी करावी.*
 
-These rules apply to the seats that [Chapter Five §6.6 Standing-Record Custody](core_05.000_charters.md#66-standing-record-custody) requires a System Charter or Institutional Charter to name, and to any holder a forum designates under [§7.3 Record Custodian](#73-record-custodian).
+हे नियम [पाचवे प्रकरण §6.6 स्थान नोंदीचा ताबा](core_05.000_charters.md#66-standing-record-custody) नुसार सनदेने नामनिर्दिष्ट करायच्या स्थानांना आणि [§7.3 नोंदपाल](#73-record-custodian) अंतर्गत मंचाने नेमलेल्या कोणत्याही धारकाला लागू होतात.
 
-- **Who may be named record custodian:** A System Charter or Institutional Charter may name any of these as record custodian, or as the substitute holder for one Standing Record, if it passes every test below:
-  - the Backup Record Custodian ([§9.4 Backup Record Custodian](#94-backup-record-custodian)), named by reference;
-  - a public archive, library, registry, or records service;
-  - a separate Institution with no control relationship to the subject, a claimant, or a challenger;
-  - a host, cooperative, or association that holds seats in common for the scope under [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting), where it has no power over the subject, a claimant, or a challenger beyond membership; or
-  - a records service paid under published terms by a fund the Chartered Party does not control, and over which neither the subject, a claimant, nor a challenger has practical power through its contributions, the choice of trustees, or otherwise.
+- **नोंदपाल म्हणून कोणाला नाव देता येते:** सर्व चाचण्या पूर्ण करणाऱ्याला प्रणाली किंवा संस्था सनद नोंदपाल किंवा एका नोंदीचा पर्यायी धारक म्हणून नाव देऊ शकते
+  - पर्यायी नोंदपाल ([§9.4 पर्यायी नोंदपाल](#94-backup-record-custodian)), संदर्भाने नामनिर्दिष्ट
+  - सार्वजनिक संग्रहालय, ग्रंथालय, नोंदणी कार्यालय किंवा नोंद सेवा
+  - विषय, दावेदार किंवा आव्हानकर्त्याशी नियंत्रण संबंध नसलेली स्वतंत्र संस्था
+  - [सहावे प्रकरण §7 प्रमाणानुसार विस्तार व संयुक्त संचालन](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) अंतर्गत व्याप्तीची स्थाने सामायिक करणारा यजमान, सहकारी किंवा संघटना, ज्याला सदस्यत्वापलीकडे विषय, दावेदार किंवा आव्हानकर्त्यावर सत्ता नाही; किंवा
+  - सनदधारक पक्षाच्या नियंत्रणाबाहेरील निधीतून प्रकाशित अटींनुसार मोबदला मिळणारी नोंद सेवा, जिच्यावर विषय, दावेदार किंवा आव्हानकर्ता योगदान, विश्वस्त निवड किंवा अन्य मार्गाने प्रत्यक्ष सत्ता वापरत नाही.
 
-  The list is not closed. A body of another kind may be named if it passes every test. The first time a System Charter or Institutional Charter names a kind of body that this list does not, that is an amendment under the System Charter's or Institutional Charter's amendment authority (**CI-6.205 §6.3** (*Minimum Fields (Formation Template)*) field 7), with notice and a contest path. Naming a further body of a kind the System Charter or Institutional Charter already uses is a holder change. The tests decide.
-- **The tests for each seat holder:** These apply to the record custodian and its substitute holder, and to the record-opening authority and the contest seat, except the tests that speak only of custody.
-  - **Outside the line:** It sits outside the [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) of the subject, each claimant, and each challenger. Appointment, funding, discipline, a shared governing body, and common control count where they give one of those parties practical power over the body for that Standing Record; membership alone does not. A body that can admit, discipline, or expel the subject or a claimant over the conduct the Standing Record concerns, or is funded by one, fails. A professional association therefore cannot hold a Standing Record about its own member's conduct where it holds that power. This narrows only these Standing-Record seats: [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (*Joint Professional Practice*) still governs the seats for the acts themselves.
-  - **Separate seats:** No body holds two of the three seats for the same Standing Record. No body both verifies and enters.
-  - **No reciprocal or circular hosting:** Two adopters may not hold each other's records, as a closed pair at once or in turn within the same scheduled review of the System Charter or Institutional Charter, and a ring of three or more that returns control to the subject fails for the same reason.
-  - **Continuity:** It publishes how long it keeps records, preserves the audit trail under [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation), and transfers custody with the full trail if it ends, leaves, or is replaced.
-  - **Challenge path:** It publishes the challenge path and routes a challenge to the contest seat on the day it is received.
-  - **No fee:** It charges the subject and any claimant nothing for a Standing Record.
-  - **Disclosure:** Before it acts, it publishes who funds it, who governs it, and any dealing it has with the Chartered Party, a claimant, or a challenger, so that outsiders can test the other tests.
-  - **Named in advance:** It is named in the Charter Role Map before it acts, and a change of holder is a new dated version of the map that takes effect under [Chapter Five §6.5 Changing Seat Rules and Seat Holders](core_05.000_charters.md#65-changing-seat-rules-and-seat-holders).
-  - **Checked before it acts:** Except for the Backup Record Authority and the Backup Record Custodian, named by reference, the Backup Record Authority ([§9.3 Backup Record Authority](#93-backup-record-authority)) or a forum confirms that a holder passes these tests before the holder first acts, and the confirmation is published with the map version. The Chartered Party carries the burden of showing that each test is met. A later determination that a holder fails stops it acting at once, and its Standing Records move with their full trail to the Backup Record Custodian.
+यादी बंद नाही. सर्व चाचण्या पूर्ण करणाऱ्या अन्य प्रकारच्या संस्थेला नाव देता येते. प्रणाली किंवा संस्था सनद या यादीत नसलेल्या प्रकाराला प्रथम नाव देते तेव्हा ती सनदेच्या दुरुस्ती अधिकाराखाली दुरुस्ती असते (**CI-6.205 §6.3** (*किमान क्षेत्रे, निर्मिती नमुना*) क्षेत्र ७), सूचना व आव्हान मार्गासह. आधी वापरलेल्या प्रकारातील आणखी संस्था नामनिर्दिष्ट करणे हा धारक बदल आहे. चाचण्या निर्णय घेतात.
+- **प्रत्येक स्थानधारकाच्या चाचण्या:** या नोंदपाल व पर्यायी धारकास, नोंद उघडण्याच्या अधिकाऱ्यास व आव्हान स्थानास लागू होतात, केवळ ताब्याविषयीच्या चाचण्या वगळून.
+  - **साखळीबाहेर:** विषय, प्रत्येक दावेदार व आव्हानकर्त्याच्या [महत्त्वपूर्ण नियंत्रण साखळी](definitions/governance_architecture.md#defa-s48-material-control-line) बाहेर असावे. नियुक्ती, निधी, शिस्त, सामायिक प्रशासन व समान नियंत्रण त्या नोंदीसाठी पक्षाला संस्थेवर प्रत्यक्ष सत्ता देत असल्यास मोजले जातात, केवळ सदस्यत्व नाही. नोंदीतील वर्तनावर विषय किंवा दावेदाराला प्रवेश देऊ, शिस्त लावू किंवा काढू शकणारी अथवा त्यांच्याकडून निधी घेणारी संस्था अपात्र आहे. त्यामुळे अशी सत्ता असलेली व्यावसायिक संघटना स्वतःच्या सदस्याच्या वर्तनाची नोंद ठेवू शकत नाही. ही मर्यादा फक्त नोंद स्थानांना लागू आहे. [सहावे प्रकरण §7 प्रमाणानुसार विस्तार व संयुक्त संचालन](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (*संयुक्त व्यावसायिक व्यवहार*) कृतींची स्थाने नियंत्रित करते.
+  - **स्वतंत्र स्थाने:** कोणतीही संस्था एकाच नोंदीची तीनपैकी दोन स्थाने धारण करत नाही. कोणीही सत्यापन व नोंद दोन्ही करत नाही.
+  - **परस्पर किंवा चक्रीय ताबा नको:** दोन स्वीकारकर्ते एकमेकांच्या नोंदी एकाच वेळी बंद जोडी म्हणून किंवा त्याच नियोजित सनद पुनरावलोकनात आलटून पालटून ठेवू शकत नाहीत. तीन किंवा अधिकांचा विषयाकडे नियंत्रण परत नेणारा गटही त्याच कारणाने अपात्र आहे.
+  - **सातत्य:** नोंदी किती काळ ठेवते हे प्रकाशित करते, [पुरावा जतन](definitions/transparency_and_audit.md#defo13-evidence-preservation) अंतर्गत लेखापरीक्षण मागोवा जपते आणि समाप्ती, निर्गमन किंवा बदल झाल्यास पूर्ण मागोव्यासह ताबा हस्तांतरित करते.
+  - **आव्हान मार्ग:** आव्हान मार्ग प्रकाशित करते व प्राप्तीच्या दिवशीच आव्हान स्थानाकडे पाठवते.
+  - **शुल्क नाही:** विषय किंवा कोणत्याही दावेदाराकडून नोंदीसाठी शुल्क घेत नाही.
+  - **प्रकटीकरण:** कामाआधी निधी देणारे, प्रशासक आणि सनदधारक पक्ष, दावेदार किंवा आव्हानकर्त्याशी व्यवहार प्रकाशित करते, जेणेकरून बाहेरील लोक इतर चाचण्या तपासू शकतील.
+  - **आधी नामनिर्दिष्ट:** कामाआधी सनद भूमिका नकाशात नाव असते आणि धारक बदल म्हणजे [पाचवे प्रकरण §6.5 स्थान नियम व धारक बदलणे](core_05.000_charters.md#65-changing-seat-rules-and-seat-holders) अंतर्गत लागू होणारी नवी दिनांकित नकाशा आवृत्ती.
+  - **कामाआधी तपासणी:** संदर्भाने नामनिर्दिष्ट पर्यायी प्राधिकरण व नोंदपाल वगळता [§9.3 पर्यायी नोंद प्राधिकरण](#93-backup-record-authority) किंवा मंच धारकाच्या पहिल्या कृतीपूर्वी चाचण्या पूर्ण झाल्याची खात्री करतो आणि ती नकाशाच्या आवृत्तीसह प्रकाशित होते. प्रत्येक चाचणी सिद्ध करण्याची जबाबदारी सनदधारक पक्षाची आहे. नंतर अपात्रता आढळल्यास काम त्वरित थांबते आणि नोंदी पूर्ण मागोव्यासह पर्यायी नोंदपालाकडे जातात.
 
 

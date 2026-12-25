@@ -51,14 +51,14 @@ Subcore 7-R is the constitutional owner of **open public bidding rules**, the **
   - keeps the public beneficial-ownership and cost-and-quality performance ledger with fair entry for new contractors (§5 *Past-Performance Ledger and New-Entrant Fairness*); and
   - sets standard outcome-based performance incentive templates and change-order discipline (§6 *Performance Incentives and Change-Order Discipline*);
 - **Its bounds:**
-  - works within firm limits on its power (§7 *Limits on Its Power*);
-  - works with other bodies as an equal (§8 *Working with Other Bodies*); and
-  - keeps a public trail and can be audited and challenged (§9 *Records, Audit, and Challenge*).
+  - stays within the limits listed below;
+  - works with other bodies as an equal (§7 *Working with Other Bodies*); and
+  - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
-**Out of scope:** The office does not:
+**Out of scope:** The office runs fair bidding and tracks contractor performance. It does not:
 
-- **Decide budgets or projects:** choose what public bodies buy or how much they spend;
-- **Unilaterally debar or sanction:** ban a contractor from bidding on its own say-so or impose fines; or
+- **Decide budgets or projects:** choose what public bodies buy or how much they spend, or override a buying body's lawful functional requirements. It may reject specifications that violate anti-tailoring, safety, or Rights-Floor rules, and publishes its reasons;
+- **Debar or sanction on its own:** bar a contractor from bidding on its own say-so, or impose fines. It publishes a report on suspected bid-rigging, fraud, shell-company concealment, or procurement capture, and refers it to an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) for a verified violation finding and any standing lock; or
 - **Set private contracts:** dictate commercial terms between private parties.
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
@@ -165,7 +165,7 @@ The office maintains one cross-agency **Contractor Performance and Ownership Led
 - **Measured cost and quality history:** for every completed or active material public contract, the ledger publishes original bid price versus final cost, schedule adherence, independent durability and defect inspection results, warranty claims, and safety compliance.
 - **Beneficial ownership and anti-phoenixing:** drawing on the beneficial-ownership and controlling-entity disclosure required in every Institutional Charter under [Chapter Five §5.3 What an Institutional Charter Adds](core_05.000_charters.md#53-what-an-institutional-charter-adds), every material bidder must keep its beneficial owners, controlling entities, and key project principals current in the ledger. Past cost and quality scores follow those beneficial owners and principals across legal entities so a poor performer cannot erase its history by dissolving and re-incorporating under a new shell name.
 - **New-entrant fairness:** a new or small contractor with no prior public contract score is **never penalized** for lacking a score and competes on price, technical merit, and verified references. Where feasible, large programs are split into modular smaller lots so new firms can earn a verified public track record, mirroring [Subcore 7-C §10 Basic Research](subcore_07.030_public_stewardship_office.md#10-basic-research) (*New teams and institutions*).
-- **Right to respond and challenge:** before a negative performance rating enters the ledger, the contractor receives the underlying evidence and may attach a published response or challenge the rating under §9 (*Records, Audit, and Challenge*).
+- **Right to respond and challenge:** before a negative performance rating enters the ledger, the contractor receives the underlying evidence and may attach a published response or challenge the rating under §8 (*Records, Audit, and Challenge*).
 
 <a id="6-performance-incentives-and-change-order-discipline"></a>
 ### 6. Performance Incentives and Change-Order Discipline
@@ -188,28 +188,8 @@ The office publishes standard outcome-based contract templates that public bodie
 - **Deferred warranty holdbacks:** a published share of contract profit or bonus is held in escrow until independent post-delivery quality checks confirm the work performs as promised.
 - **Strict change-order accounting:** any post-award price increase above a published threshold must be published with its cause and audited. Cost overruns not caused by a documented scope change ordered by the buying body reduce or forfeit performance bonuses and count directly against the contractor's cost-performance score in the ledger.
 
-<a id="7-limits-on-its-power"></a>
-### 7. Limits on Its Power
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
-- Read with: [Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
-
-</details>
-
-<br>
-
-*In plain terms: the office runs fair bidding and tracks contractor performance; it never decides what to build, never sets budgets, and never blacklists a vendor on its own.*
-
-The office's power is limited as follows:
-
-- **No policy or budget control:** it does not choose projects, set budgets, or override a buying body's lawful functional requirements, except to reject specifications that violate anti-tailoring, safety, or Rights-Floor rules (publishing its reasons).
-- **No unilateral debarment or sanctions:** it may not permanently bar a contractor from bidding or impose fines on its own authority. Suspected bid-rigging, fraud, shell-company concealment, or procurement capture is published as a report and referred to an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) for a verified violation finding and any standing lock under [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks).
-
-<a id="8-working-with-other-bodies"></a>
-### 8. Working with Other Bodies
+<a id="7-working-with-other-bodies"></a>
+### 7. Working with Other Bodies
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -231,8 +211,8 @@ The office works with other bodies as follows:
 - **The Public Compensation Office:** aligns public-contract outcome incentive rules against proxy divergence with [Subcore 7-N Public Compensation Office](subcore_07.140_public_compensation_office.md#subcore-7-n-public-compensation-office).
 - **The Public Standards Office:** receives post-build durability inspections and open performance benchmarks from [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office).
 
-<a id="9-records-audit-and-challenge"></a>
-### 9. Records, Audit, and Challenge
+<a id="8-records-audit-and-challenge"></a>
+### 8. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -262,8 +242,8 @@ For this office:
 - **Challenge:** a bidder, buying body, or affected sentient may challenge a tailored specification, bid score, award decision, or past-performance rating.
 - **Scaling:** a small adopter may also share the contractor performance ledger with other adopters, keeping each adopter's budgets and local participation intact.
 
-<a id="10-statistical-process-control"></a>
-### 10. Statistical Process Control
+<a id="9-statistical-process-control"></a>
+### 9. Statistical Process Control
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -287,7 +267,7 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 **Security incidents:** the office also watches these incidents, counting near misses beside incidents:
 
 - **Bids:** bids or scores seen before bids open, scoring weights changed after publication, and bids altered after submission, under §4 (*Open Fair Bidding and Materiality Tiers*);
-- **Protected bid material:** access to proprietary technical methods protected as Type F outside an assigned task, under §9 (*Records, Audit, and Challenge*); and
+- **Protected bid material:** access to proprietary technical methods protected as Type F outside an assigned task, under §8 (*Records, Audit, and Challenge*); and
 - **Ledger and payments:** ledger and ownership entries changed outside the office's recorded process, and payments to anyone other than the contractor of record, under §5 (*Past-Performance Ledger and New-Entrant Fairness*).
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.

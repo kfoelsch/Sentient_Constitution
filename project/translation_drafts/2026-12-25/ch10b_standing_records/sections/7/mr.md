@@ -7,47 +7,47 @@
 
 <a id="7-record-custody-and-opening-authority"></a>
 
-### 7. Record Custody and Opening Authority
+### 7. नोंदीचा ताबा व उघडण्याचा अधिकार
 
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
-- Upstream:
-  - **Principles:**
-    - [Chapter Six §3 *Four-Seat Constitutional Requirement*](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) (*principle-layer requirement this section applies to Standing Records; may not be narrowed here*);
-    - [Chapter Two §19.3 *Plural detection and review*](core_02.050_governance_incentive_application.md#193-misalignment-detection) (2.050 §19.3);
-  - **This file:**
-    - [§4.2](#42-silence-is-the-default) (*verified trigger; notice to the subject*);
-    - [§6.1](#61-minimum-record-contents) (*minimum contents*);
-    - [§6.4](#64-versioning) (*versioning*);
-    - [§4.7](#47-forum-boundary) (*forums may open, update, correct, or set aside*);
-  - **Definitions and evidence:**
-    - [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) (*record, verification, and traceability*);
-    - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*chain of custody for evidence*).
-- Tetrad leg(s): **accountability** (a named actor answers for every entry); **oversight** (no party verifies its own claim). Primary aim(s): **Flourishing** and **Continuity**.
-- Read with:
-  - **System and Institutional Charters:**
-    - [*System Charter*](definitions/systems_institutions_charters.md#defc-s911-system-charter) and
-    - [*Institutional Charter*](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (*published scope documents whose Charter Role Map names the record-opening authority and custodian for a chartered scope*);
-    - [Chapter Five §6 *The Charter Role Map and Standing-Record Custody*](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6);
-    - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) — the Standing-Record custody field;
-  - **Seats and role maps:**
-    - [Subcore 6-A — **Subcore 6-A §3** *Seat Placement and Functional Separation*](subcore_06.010_constitutional_lanes.md#3-seat-placement-and-functional-separation) (*required seat placement on the Charter Role Map; separation of duties*);
-    - **CI-6.205 §2** (*Functional Separation and Seat Placement — institutional seat placement*);
-    - **CI-6.205 §3** (*authority chain and delegation controls*);
-    - [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries) — the four record seats as seat types 1–4, with the wrong-seat rule;
-  - **Investigation and backup:**
-    - [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation) and
-    - **CF-16.435 §9** (*Records, Referrals, and Backup Routes*) for verified-finding handoff;
-    - [Subcore 16-A — §6 Lead-Default Limits](subcore_16.010_forum_intake_default_venue.md#6-lead-default-limits) (S16-A §7) (*anti-self-judging backup*);
-  - **Stewardship:**
-    - [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) (*who authorized; the log is not the Standing Record*);
-    - [Chapter Two §16.5](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) (2.040 §16.5) (*halt, refuse, document, escalate*).
-- Downstream: [§8](#8-handling-a-standing-record) (*what the holders do with a Standing Record once custody is settled*); [Subcore 10-D §3 Question 2 measures only Standing Records entered under this section and §8](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it); [Subcore 10-F Standing Integration](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*Question 3 effects trace to an attributed record*).
+- पूर्वस्रोत:
+  - **तत्त्वे:**
+    - [सहावे प्रकरण §3 *चार स्थानांची घटनात्मक अट*](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) (*या विभागाने स्थान नोंदींना लागू केलेली तत्त्वाची अट, जी येथे कमी करता येत नाही*);
+    - [दुसरे प्रकरण §19.3 *बहुविध शोध व पुनरावलोकन*](core_02.050_governance_incentive_application.md#193-misalignment-detection) (2.050 §19.3);
+  - **ही फाइल:**
+    - [§4.2](#42-silence-is-the-default) (*सत्यापित चालना; विषयाला सूचना*);
+    - [§6.1](#61-minimum-record-contents) (*किमान सामग्री*);
+    - [§6.4](#64-versioning) (*आवृत्तीकरण*);
+    - [§4.7](#47-forum-boundary) (*मंच उघडू, अद्ययावत, दुरुस्त किंवा बाजूला ठेवू शकतो*);
+  - **व्याख्या व पुरावे:**
+    - [उपप्रकरणे 3-A ते 3-C](subcore_03.010_definition_structure.md) (*नोंद, सत्यापन व मागोवा*);
+    - [पुरावा जतन](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*पुराव्याचा ताबा क्रम*).
+- चतुष्काचे पाय: **उत्तरदायित्व** (प्रत्येक नोंदीसाठी नामित कर्ता उत्तर देतो); **देखरेख** (कोणताही पक्ष स्वतःचा दावा पडताळत नाही). प्राथमिक उद्दिष्टे: **समुन्नती** आणि **सातत्य**.
+- सोबत वाचा:
+  - **प्रणाली व संस्था सनदा:**
+    - [*प्रणाली सनद*](definitions/systems_institutions_charters.md#defc-s911-system-charter) व
+    - [*संस्था सनद*](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (*प्रकाशित व्याप्ती दस्तऐवज ज्यांत भूमिका नकाशा सनदबद्ध व्याप्तीचा नोंद उघडण्याचा अधिकार व नोंदपाल सांगतो*);
+    - [पाचवे प्रकरण §6 *सनद भूमिका नकाशा व स्थान नोंद ताबा*](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6);
+    - **CI-6.205 §6** (*प्रणाली व संस्था सनदेची सामग्री, पुनरावलोकन व निर्मिती नमुना*) — स्थान नोंद ताबा क्षेत्र;
+  - **स्थाने व भूमिका नकाशे:**
+    - [उपप्रकरण 6-A — **उपप्रकरण 6-A §3** *स्थान नियुक्ती व कार्यात्मक विभाजन*](subcore_06.010_constitutional_lanes.md#3-seat-placement-and-functional-separation) (*सनद भूमिका नकाशातील आवश्यक स्थान; कर्तव्यांचे विभाजन*);
+    - **CI-6.205 §2** (*कार्यात्मक विभाजन व संस्थात्मक स्थान नियुक्ती*);
+    - **CI-6.205 §3** (*अधिकार साखळी व प्रत्यायोजन नियंत्रण*);
+    - [उपप्रकरण 6-A §7 स्थान सूची — प्रक्रिया भूमिका नमुने व कार्यकारी सीमा](subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries) — चार नोंद स्थाने प्रकार १–४ व चुकीच्या स्थानाचा नियम;
+  - **तपास व पर्यायी व्यवस्था:**
+    - [उपप्रकरण 6-A §9 स्वतःची चौकशी निषिद्ध](subcore_06.010_constitutional_lanes.md#9-no-self-investigation) व
+    - **CF-16.435 §9** (*नोंदी, संदर्भ व पर्यायी मार्ग*) सत्यापित निष्कर्ष हस्तांतरणासाठी;
+    - [उपप्रकरण 16-A — §6 प्रमुख पूर्वनिर्धारित मर्यादा](subcore_16.010_forum_intake_default_venue.md#6-lead-default-limits) (S16-A §7) (*स्वतःचा निर्णय टाळणारी पर्यायी व्यवस्था*);
+  - **पालकत्व:**
+    - [CS-20.305 §10 तपासण्याजोगी श्रेय-निर्धार्य कृती](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) (*कोणी अधिकृत केले; नोंदवही स्थान नोंद नाही*);
+    - [दुसरे प्रकरण §16.5](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) (2.040 §16.5) (*थांबवा, नकार द्या, नोंदवा, पुढे पाठवा*).
+- पुढील संदर्भ: [§8](#8-handling-a-standing-record) (*ताबा ठरल्यावर धारकांची कामे*); [उपप्रकरण 10-D §3 प्रश्न २ फक्त या विभाग व §8 अंतर्गत नोंदलेल्या नोंदी मोजतो](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it); [उपप्रकरण 10-F स्थान एकत्रीकरण](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*प्रश्न ३ परिणामांचा मागोवा नोंदीपर्यंत जातो*).
 
 </details>
 
 <br>
 
-*In plain terms: this section applies the four-seat rule in [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) to Standing Records. Asking for a change, verifying the facts, writing and holding the Standing Record, and hearing a challenge are separate jobs, and the office that verifies a Standing Record never enters it or hears a contest of it ([§7.1 Separation of Duties](#71-separation-of-duties)). The System Charter or Institutional Charter names who fills each seat, through the Charter Role Map in [Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody). This section adds what is specific to Standing Records: who is excluded from a Standing Record ([§7.4 No Self-Custody](#74-no-self-custody)); how that exclusion differs for operator and stakeholder Standing Records ([§7.5 Two Kinds of Standing Record by Subject](#75-two-kinds-of-standing-record-by-subject)) and for a single conflicted custodian ([§7.6 Conflicted Custodian on a Single Standing Record](#76-conflicted-custodian-on-a-single-standing-record)); where a Standing Record goes when a seat is unnamed ([§7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)) or no System Charter or Institutional Charter applies ([§7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)); how the rules scale down for informal and small-scope work ([§7.9 Informal and Small-Scope Records](#79-informal-and-small-scope-records)); and who may be named to the seats, with the tests each holder must pass ([§7.10 Who May Hold a Standing-Record Seat](#710-who-may-hold-a-standing-record-seat)). [§8 Handling a Standing Record](#8-handling-a-standing-record) then says what the holders do with a Standing Record once custody is settled.*
+*सोप्या भाषेत: हा विभाग [सहावे प्रकरण §3 चार स्थानांची घटनात्मक अट](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) मधील चार स्थानांचा नियम स्थान नोंदींना लागू करतो. बदल मागणे, तथ्ये सत्यापित करणे, नोंद लिहून जपणे व आक्षेप ऐकणे स्वतंत्र कामे आहेत. सत्यापन करणारे कार्यालय ती नोंद करत नाही किंवा तिचा आक्षेप ऐकत नाही ([§7.1 कर्तव्यांचे विभाजन](#71-separation-of-duties)). प्रणाली किंवा संस्था सनद [पाचवे प्रकरण §6 सनद भूमिका नकाशा व स्थान नोंद ताबा](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) मधील भूमिका नकाशातून प्रत्येक स्थानधारकाला नाव देते. हा विभाग नोंदीतून कोण वगळले जाते ([§7.4 स्वतःचा ताबा निषिद्ध](#74-no-self-custody)), परिचालक व हितधारक नोंदींसाठी फरक ([§7.5 विषयानुसार दोन स्थान नोंद प्रकार](#75-two-kinds-of-standing-record-by-subject)), एका नोंदीतील हितविरोधी नोंदपाल ([§7.6 एका नोंदीतील हितविरोधी नोंदपाल](#76-conflicted-custodian-on-a-single-standing-record)), स्थान अनामित असताना मार्ग ([§7.7 प्रणाली किंवा संस्था सनद स्थान अनामित ठेवते तेव्हा](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)) किंवा संबंधित सनद नसताना मार्ग ([§7.8 कोणतीही प्रणाली किंवा संस्था सनद नोंदीला लागू नसल्यास पर्याय](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)), अनौपचारिक व लहान कामासाठी प्रमाणानुसार नियम ([§7.9 अनौपचारिक व लहान व्याप्ती नोंदी](#79-informal-and-small-scope-records)), आणि स्थानधारकांच्या चाचण्या ([§7.10 स्थान नोंदीचे स्थान कोण धारण करू शकतो](#710-who-may-hold-a-standing-record-seat)) सांगतो. मग [§8 स्थान नोंद हाताळणे](#8-handling-a-standing-record) ताबा ठरल्यावर नोंद कशी हाताळतात ते सांगतो.*
 

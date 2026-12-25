@@ -7,21 +7,21 @@
 
 <a id="81-recorder-statements-are-inputs"></a>
 
-#### 8.1 Recorder Statements Are Inputs
+#### 8.1 기록자 진술은 입력 자료
 
-What a prior recorder says after the fact is weighed on these terms:
+이전 기록자의 사후 진술은 다음 조건에 따라 평가한다.
 
-**Who speaks and who decides:**
+**누가 말하고 누가 결정하는가**
 
-- **Prior recorder is a witness:** A later statement by the sentient or office that opened, verified, or previously held a Standing Record — supporting or refuting a claimed contribution, an alleged omission, or a contest — enters the Standing Record as verification material under **section 6.1** and passes the same verified-input gate as any other input. The prior recorder is a witness to the Standing Record, not its judge.
-- **Support, refutation, agreement:** A prior recorder's support does not by itself verify a contribution; their refutation does not by itself disprove one; their agreement with the subject or with a challenger settles nothing on its own.
-- **Availability:** A prior recorder's availability or unavailability neither freezes nor completes the Standing Record: where a prior recorder cannot be reached, the Standing Record says so and proceeds on the remaining verified materials.
-- **Who decides the weight:** How much a recorder statement weighs is a Subcores 3-A to 3-C question for the verify seat, not a custody question.
+- **이전 기록자는 증인이다.** 지위 기록을 열거나 검증하거나 전에 보유한 감각 주체나 사무실의 사후 진술이 주장된 기여, 의심되는 누락 또는 다툼을 지지하거나 반박하면 **6.1절**의 검증 자료로 기록에 들어가며 다른 입력과 동일한 검증 요건을 거친다. 이전 기록자는 증인이고 판정자가 아니다.
+- **지지, 반박, 동의.** 이전 기록자의 지지만으로 기여가 검증되지 않으며 반박만으로 부정되지 않는다. 대상자나 이의제기자와의 동의만으로는 아무것도 확정되지 않는다.
+- **연락 가능성.** 이전 기록자에게 연락할 수 있는지 여부는 지위 기록을 동결하거나 완성하지 않는다. 연락할 수 없으면 기록에 이를 명시하고 나머지 검증 자료로 진행한다.
+- **무게의 결정자.** 기록자 진술의 비중은 보관의 문제가 아니라 3-A~3-C에 따른 검증 좌석의 판단 사항이다.
 
-**How a statement is weighed:**
+**진술의 평가 방식**
 
-- **Good faith and accuracy:** The verifying authority reads a recorder statement as offered in [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith) absent contrary indication, but good faith goes to candour, not to accuracy; accuracy is established by corroboration under [Subcore 3-C §7 Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
-- **Corroborated statements:** A statement that agrees with contemporaneous logs, prior versions, audits, or independent validation carries the weight of those materials.
-- **Statements that stand alone:** A statement that stands alone is an attestation and does not by itself carry the burden. A statement from a claimant, subject, challenger, or an office in their control line is self-attestation for that purpose.
-- **Statements explaining an omission:** Where the statement explains *why* the Standing Record was left as it was — as when a prior recorder says an item was omitted because it had not been verified — it is evidence of the Standing Record's state at that time and of what was unverified then; it does not decide whether the omitted fact has since been verified, which the verify seat answers on the present materials.
+- **선의와 정확성.** 반대 징후가 없으면 검증 권한자는 진술을 [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith)로 제시된 것으로 읽는다. 선의는 솔직함에 관한 것이며 정확성은 [Subcore 3-C §7 Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard)에 따른 뒷받침으로 확립한다.
+- **뒷받침된 진술.** 당시 로그, 이전 버전, 감사 또는 독립 검증과 일치하는 진술은 해당 자료의 무게를 갖는다.
+- **단독 진술.** 홀로 있는 진술은 증언이며 그 자체로 입증 책임을 충족하지 못한다. 청구인, 대상자, 이의제기자 또는 그 통제 계통 사무실의 진술은 이 목적상 자기 증언이다.
+- **누락을 설명하는 진술.** 이전 기록자가 검증되지 않아 항목을 생략했다고 하는 등 기록을 그대로 둔 *이유*를 설명하는 진술은 당시 기록 상태와 당시 검증되지 않은 사항의 증거다. 누락 사실이 이후 검증되었는지는 검증 좌석이 현재 자료로 판단한다.
 

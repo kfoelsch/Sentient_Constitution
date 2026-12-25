@@ -47,15 +47,16 @@ Subcore 7-G is the constitutional owner of **verified figures** and of the **aud
 - **Reporting:**
   - publishes what it finds and refers matters to forums (§7 *Publication and Referral*);
 - **Its limits and links:**
-  - works within firm limits on its power (§8 *Limits on Its Power*);
-  - works with the other offices without being under any of them (§9 *Working with the Other Offices*); and
+  - stays within the limits listed below;
+  - works with the other offices without being under any of them (§8 *Working with the Other Offices*); and
 - **Its own accountability:**
-  - is itself audited and can be challenged (§10 *Records, Audit, and Challenge*).
+  - is itself audited and can be challenged (§9 *Records, Audit, and Challenge*).
 
-**Out of scope:** The office does not:
+**Out of scope:** The office checks and publishes. It does not:
 
-- **Act on what it finds:** order, lock, halt, sanction, fine, or punish anyone, or decide cases; or
-- **Set the numbers:** set thresholds, budgets, or taxes, or produce the official statistics.
+- **Act on what it finds:** order, lock, halt, sanction, fine, or punish anyone. A verification result binds no one except as the rule that uses the figure provides;
+- **Judge:** decide cases, or whether a violation took place; or
+- **Set the numbers:** set thresholds, budgets, taxes, or the figures bodies must keep, or produce the official statistics.
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
@@ -131,7 +132,9 @@ The Public Audit Office is an Independent Body and meets [Chapter Seven §3 What
     - **When:** they give up such holdings before they first have access. The bar lasts while they work for the office and through the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
   - **Around the bar:**
     - **Broad funds:** broad funds cleared in advance, as that section describes, stay allowed.
-    - **Disclosed and audited:** they disclose their holdings and trades to the auditor that §10 (*Records, Audit, and Challenge*) names, before access and as they change. A suspected violation goes to an **Integrity** forum.
+    - **Disclosed and audited:** they disclose their holdings and trades to the auditor that §9 (*Records, Audit, and Challenge*) names, before access and as they change. A suspected violation goes to an **Integrity** forum.
+- **Proportion:** it obtains only the information its verification needs, and keeps identifiable data under [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy).
+- **No reward from findings:** no decision-maker or staff member is paid or ranked by the number of misstatements found or referrals made.
 
 <a id="4-what-it-verifies"></a>
 ### 4. What It Verifies
@@ -192,7 +195,7 @@ The operator of each System of Class A, B, or C, and each Institution of Class A
   - **Data about sentients:** the feed carries results about the System or Institution, not data that identifies the sentients who use it.
   - **Security weaknesses:** open weaknesses travel and are stored as Type S data, with access only for those who need it.
   - **Not the only check:** the feed does not replace the other auditors, and the office does not control them.
-- **Its own feed:** the office's own audit information goes to the independent auditor of §10 (*Records, Audit, and Challenge*), never to itself.
+- **Its own feed:** the office's own audit information goes to the independent auditor of §9 (*Records, Audit, and Challenge*), never to itself.
 
 <a id="43-how-it-verifies"></a>
 #### 4.3 How It Verifies
@@ -270,34 +273,8 @@ The office publishes and refers as follows:
 - **Before naming:** before it publishes a finding that a body misstated a figure, it gives the body the draft and a chance to answer within a published time, and publishes the answer with the finding.
 - **Referral:** where it finds a figure was misstated to start, prolong, or avoid a duty, or to gain funds, promotions, or powers, it refers the matter to a forum with jurisdiction, which decides whether a violation or misconduct took place.
 
-<a id="8-limits-on-its-power"></a>
-### 8. Limits on Its Power
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
-- Read with: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
-
-</details>
-
-<br>
-
-*In plain terms: the office checks and publishes. Only a forum can act on what it finds.*
-
-**What it cannot do:**
-
-- **No sanction:** the office does not order, lock, halt, sanction, fine, or punish anyone. A verification result binds no one except as the rule that uses the figure provides.
-- **No cases:** it does not decide whether a violation took place.
-- **No policy:** it does not set thresholds, budgets, taxes, or the figures bodies must keep.
-
-**How it must work:**
-
-- **Proportion:** it obtains only the information its verification needs, and keeps identifiable data under [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy).
-- **No reward from findings:** no decision-maker or staff member is paid or ranked by the number of misstatements found or referrals made.
-
-<a id="9-working-with-the-other-offices"></a>
-### 9. Working with the Other Offices
+<a id="8-working-with-the-other-offices"></a>
+### 8. Working with the Other Offices
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -316,10 +293,10 @@ The office works with the other bodies as follows:
 - **The Public Information Office, the Public Risk Office, and the Public Safety Office:** this office may verify their figures where a consequence turns on them. It does not direct their methods.
 - **Forums and certifiers:** it refers misstatements to forums, and verifies figures a forum or certifier asks it to.
 - **The Public Tax Office and governing authorities:** it verifies the certified fiscal figures and payment order of [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office), and funding floors, where a consequence turns on them, and publishes what it finds.
-- **The Public Disclosure Office:** it audits that office's reconciliations under [Subcore 4-F §8 Disclosure Audits](subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits), and its methods and listings under [Subcore 7-I §11 Records, Audit, and Challenge](subcore_07.090_public_disclosure_office.md#11-records-audit-and-challenge).
+- **The Public Disclosure Office:** it audits that office's reconciliations under [Subcore 4-F §8 Disclosure Audits](subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits), and its methods and listings under [Subcore 7-I §10 Records, Audit, and Challenge](subcore_07.090_public_disclosure_office.md#10-records-audit-and-challenge).
 
-<a id="10-records-audit-and-challenge"></a>
-### 10. Records, Audit, and Challenge
+<a id="9-records-audit-and-challenge"></a>
+### 9. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -349,8 +326,8 @@ For this office:
   - anyone who works for, or holds a material stake in, a body whose figures the office has verified or audited within the interval, or is verifying or auditing now.
 - **Challenge:** any body named in a finding, and any sentient affected by a verified figure or a flag, may challenge it.
 
-<a id="11-statistical-process-control"></a>
-### 11. Statistical Process Control
+<a id="10-statistical-process-control"></a>
+### 10. Statistical Process Control
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -369,15 +346,15 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Verification errors:** verified figures later found wrong, and the size of the error.
 - **Backlog:** figures waiting for verification, by kind.
 
-**Audit of the auditor:** the office never verifies its own monitoring. The independent auditor of §10 (*Records, Audit, and Challenge*) does.
+**Audit of the auditor:** the office never verifies its own monitoring. The independent auditor of §9 (*Records, Audit, and Challenge*) does.
 
 **Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 **Security incidents:** the office also watches these incidents, counting near misses beside incidents:
 
-- **Information obtained:** access to identifiable or protected data obtained for a verification outside an assigned task, under §8 (*Limits on Its Power*);
+- **Information obtained:** access to identifiable or protected data obtained for a verification outside an assigned task, under *Proportion* in §3 (*Independence and Placement*);
 - **Trading:** holdings, trades, or tips that §3 (*Independence and Placement*) bars; and
-- **Findings and flags:** verified figures, findings, and flags changed after publication outside the office's recorded correction process, under §10 (*Records, Audit, and Challenge*).
+- **Findings and flags:** verified figures, findings, and flags changed after publication outside the office's recorded correction process, under §9 (*Records, Audit, and Challenge*).
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
 

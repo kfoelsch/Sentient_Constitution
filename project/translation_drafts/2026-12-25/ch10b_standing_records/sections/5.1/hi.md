@@ -7,12 +7,12 @@
 
 <a id="51-contribution-event-types"></a>
 
-#### 5.1 Contribution Event Types
+#### 5.1 योगदान घटना प्रकार
 
-**Qualification rule:** A claimed contribution counts only when it is traceable, non-externalized, and consistent with the operative Constitution as a whole.
+**योग्यता नियम:** दावा किया योगदान तभी गिना जाता है जब उसका पता लगाया जा सके, वह हानि बाहर न धकेले और पूरे प्रवर्तक संविधान के अनुरूप हो।
 
-- Externalized harms, coercive dependencies, Rights-Floor narrowing, or concealed burdens may disqualify or limit the claimed contribution.
-- A claimed contribution does not offset a separate violation finding.
+- बाहर डाली गई हानि, बलपूर्वक निर्भरताएँ, अधिकार तल का संकुचन या छिपे बोझ दावाकृत योगदान को अयोग्य या सीमित कर सकते हैं।
+- दावाकृत योगदान अलग उल्लंघन निष्कर्ष की भरपाई नहीं करता।
 
-The table of common routes of verified help, with the Tetrad legs and aims each bears on, is in [Subcore 10-A §3.1 Contribution Event Types](subcore_10.010_standing_record_event_types_fields_custody.md#31-contribution-event-types). More than one route may apply to the same Standing Record.
+सत्यापित सहायता के सामान्य मार्गों की तालिका और उनके संबंधित चतुष्टय अंग तथा लक्ष्य [Subcore 10-A §3.1 Contribution Event Types](subcore_10.010_standing_record_event_types_fields_custody.md#31-contribution-event-types) में हैं। एक ही अभिलेख पर कई मार्ग लागू हो सकते हैं।
 

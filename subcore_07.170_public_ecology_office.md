@@ -51,14 +51,16 @@ Subcore 7-Q is the constitutional owner of **public ecological baseline monitori
   - operates the steady ecological baseline floor, the graduated countercyclical restoration throttle, and the harm-tax-fed reserve (§5 *Countercyclical Restoration Engine and Reserve*); and
   - verifies real ecological survival outcomes and upholds fair-pay, voluntary conservation work (§6 *Ecological Integrity, Local Consultation, and Fair Work*);
 - **Its bounds:**
-  - works within firm limits on its power (§7 *Limits on Its Power*);
-  - works with other bodies as an equal (§8 *Working with Other Bodies*); and
-  - keeps a public trail and can be audited and challenged (§9 *Records, Audit, and Challenge*).
+  - stays within the limits listed below;
+  - works with other bodies as an equal (§7 *Working with Other Bodies*); and
+  - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
-**Out of scope:** The office does not:
+**Out of scope:** The office measures ecosystems and runs public restoration. It does not:
 
-- **Regulate or ban:** enact environmental regulations, issue bans, set harm-tax rates, or seize private land;
-- **Judge or sanction:** decide whether an ecological violation occurred, impose fines, or order remedies; or
+- **Regulate or ban:** enact environmental regulations, bans, or land-use mandates, or set harm-tax rates, which remain with assemblies under [Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide), or seize private land;
+- **Judge or sanction:** decide whether an ecological violation occurred, decide ecological disputes, impose fines or penalties, or order remedies:
+  - **What it refers:** suspected ecological violations go to [Environment Forums](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums), and suspected corruption or capture to [Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums); and
+  - **What a forum orders:** where an Environment Forum orders public ecological remediation funded by a liable party or public remedy fund, the office may carry out or verify the work on neutral terms, without taking over the forum's judgment; or
 - **Compel labor:** require any sentient to perform conservation work as a condition of survival-floor access.
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
@@ -211,29 +213,8 @@ Every restoration project meets three substantive integrity floors:
 - **Local and indigenous consultation:** before a project enters the restoration shelf, the office consults affected local communities, assemblies at the lowest capable tier, and indigenous-continuity stewards under [CI-4.260](corpus_institutions/ci_04.260_place_based_stewardship_indigenous_continuity_consultation.md#ci-4260-place-based-stewardship-indigenous-continuity-and-consultation-routes) (*Place-Based Stewardship, Indigenous Continuity, and Consultation Routes*). Restoration never displaces local stewards without lawful consent and remedy.
 - **Voluntary, fair-pay work:** surge conservation and restoration work — whether run through open local grants, contracts, or a voluntary public conservation reserve — is always voluntary, provides safe training and equipment, and meets the Fair Compensation and Safe Working Conditions floors of [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*) and [Article III-D](core_04.000_rights_part_a.md#article-iii-d-safe-working-conditions) (*Safe Working Conditions*).
 
-<a id="7-limits-on-its-power"></a>
-### 7. Limits on Its Power
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
-- Read with: [Chapter Seventeen §3.4 Environment Forums](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums).
-
-</details>
-
-<br>
-
-*In plain terms: the office measures ecosystems and runs public restoration; it never writes environmental bans, imposes fines, or decides disputes.*
-
-The office's power is limited as follows:
-
-- **No regulatory or taxing power:** it sets no environmental bans, land-use mandates, or harm-tax rates, which remain with assemblies under [Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide).
-- **No adjudication or sanctions:** it decides no ecological dispute and imposes no penalty; suspected ecological violations are referred to [Environment Forums](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums) (and suspected corruption or capture to [Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums)).
-- **Forum-ordered remediation:** where an Environment Forum orders public ecological remediation funded by a liable party or public remedy fund, the office may execute or verify the work on neutral terms without taking over the forum's judgment.
-
-<a id="8-working-with-other-bodies"></a>
-### 8. Working with Other Bodies
+<a id="7-working-with-other-bodies"></a>
+### 7. Working with Other Bodies
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -266,8 +247,8 @@ These bodies set its measuring standards, check its results, and route its funds
 - **The Public Research Evaluation Office and Public Audit Office:** [Subcore 7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) reviews ecological-restoration outcome claims where contested, and [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies throttle triggers, harm-tax reserve inflows, and restoration survival audits.
 - **The Public Tax Office:** [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) routes the dedicated harm-tax reserve share and coordinates recession-pause borrowing headroom.
 
-<a id="9-records-audit-and-challenge"></a>
-### 9. Records, Audit, and Challenge
+<a id="8-records-audit-and-challenge"></a>
+### 8. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -297,8 +278,8 @@ For this office:
 - **Challenge:** a community, indigenous-continuity steward, assembly, bidder, or affected sentient may challenge a restoration-shelf decision, consultation failure, ecological rating, or reserve draw before an [Environment Forum](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums) (for ecological merits) or an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) (for procedural, procurement, or capture failures).
 - **Scaling:** a small adopter may also pool its countercyclical reserve across shared watersheds or bioregions with other adopters, keeping each adopter's consultation rights and reserve accounting intact.
 
-<a id="10-statistical-process-control"></a>
-### 10. Statistical Process Control
+<a id="9-statistical-process-control"></a>
+### 9. Statistical Process Control
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -321,7 +302,7 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 
 **Security incidents:** the office also watches these incidents, counting near misses beside incidents:
 
-- **Fragile sites:** release of location data that would expose fragile sites to poaching or destruction, under §9 (*Records, Audit, and Challenge*);
+- **Fragile sites:** release of location data that would expose fragile sites to poaching or destruction, under §8 (*Records, Audit, and Challenge*);
 - **Monitoring data:** baseline register data and readings altered, and monitoring equipment tampered with, under §4 (*Ecological Monitoring and Restoration Shelf*); and
 - **Workers' data:** exposure of the personal data of restoration workers.
 

@@ -7,16 +7,16 @@
 
 <a id="77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed"></a>
 
-#### 7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed
+#### 7.7 وقتی منشور سامانه یا نهاد جایگاهی را بی‌نام می‌گذارد
 
-Where a Standing Record goes when the ordinary named route is unavailable depends on three questions, which the chart below takes in order. This section covers a System Charter or Institutional Charter that leaves a seat unnamed; [§7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record) covers the case where none reaches the Standing Record.
+مسیر سابقه هنگامی که مسیر معمول نام‌برده در دسترس نیست به سه پرسش بستگی دارد که نمودار به ترتیب بررسی می‌کند. این بخش منشوری را پوشش می‌دهد که جایگاهی را بی‌نام می‌گذارد؛ [§7.8 مسیر جایگزین هنگام نبود منشور مرتبط با سابقه](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record) موردی را پوشش می‌دهد که هیچ منشوری سابقه را در بر نمی‌گیرد.
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): how to read the chart</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">راهنمای خواننده (غیرالزام‌آور): چگونگی خواندن نمودار</span></strong></summary>
 
-> In plain terms: a Standing Record is handled by the offices the System Charter or Institutional Charter names. If the System Charter or Institutional Charter leaves a seat unnamed, it is invalid until the gap is fixed, and the Standing Record goes to the Backup Record Authority and Backup Record Custodian, or to a forum. If no System Charter or Institutional Charter reaches the Standing Record at all, the institution's published seat placement decides, and where there is none the Standing Record goes to independent verification or, for informal and small-scope work, to the body that relies on it.
+> به زبان ساده، دفاتر نام‌برده در منشور سامانه یا نهاد سابقه را اداره می‌کنند. اگر منشور جایگاهی را بی‌نام بگذارد تا رفع نقص نامعتبر است و سابقه به مرجع و متولی پشتیبان یا مجمع می‌رود. اگر هیچ منشوری سابقه را در بر نگیرد، جای‌گذاری منتشرشدهٔ نهاد تعیین‌کننده است؛ در نبود آن، سابقه به راستی‌آزمایی مستقل یا برای کار غیررسمی و محدود به نهاد متکی بر آن می‌رود.
 >
-> Every path ends at the same box: one office verifies the facts and a separate one enters and holds the Standing Record, and [§8 Handling a Standing Record](#8-handling-a-standing-record) then governs what the holders do with it. Solid arrows are the main path. Dotted arrows are hand-offs, labeled with the section that makes them. The boxes with double side bars belong to another chapter, and the last one is where effects on standing are drawn, from the Standing Record, without rewriting it. The chart adds no duty, seat, or field.
+> همهٔ مسیرها به یک جعبه می‌رسند. یک دفتر واقعیت‌ها را تأیید می‌کند و دفتر جداگانه‌ای سابقه را ثبت و نگه می‌دارد. سپس [§8 رسیدگی به سابقهٔ جایگاه](#8-handling-a-standing-record) کار دارندگان را تعیین می‌کند. پیکان‌های پیوسته مسیر اصلی و نقطه‌چین‌ها تحویل با ذکر بخش مربوط‌اند. جعبه‌های دوخطی به فصل دیگری تعلق دارند و آخری محل استخراج آثار جایگاه از سابقه، بدون بازنویسی آن است. نمودار وظیفه، جایگاه یا فیلد تازه‌ای نمی‌افزاید.
 
 </details>
 
@@ -24,30 +24,30 @@ Where a Standing Record goes when the ordinary named route is unavailable depend
 
 ```mermaid
 flowchart TB
-    S(["§7.2, §7.3 A Standing Record needs<br/>a record-opening authority<br/>and a record custodian"])
-    Q1{"§7.7, §7.8<br/>Does a System Charter or<br/>Institutional Charter<br/>reach the Standing Record?"}
-    Q2{"§7.7<br/>Is every required<br/>seat named and filled?"}
-    Q3{"§7.8<br/>Is there a published<br/>seat placement?"}
-    G["§7.7 A seat is unnamed or vacant<br/><br/>The Charter is invalid until it is fixed.<br/>The Backup Record Authority verifies and the<br/>Backup Record Custodian holds, or a forum<br/>under §4.7 takes it, and the standing<br/>record stays whole with one custodian"]
-    N["§7.2, §7.3 The named holders act<br/><br/>The Charter Role Map names them.<br/>§7.4 to §7.6 exclusions still apply"]
-    L["§7.8 Published seat placement decides<br/><br/>Verify-or-Authorize seat: verifies<br/>Record seat: holds<br/>The Initiating seat does neither"]
-    I["§7.8 No published seat placement either<br/><br/>Independent verification under §7.4,<br/>or the relying body under §7.9<br/>for informal and small-scope records"]
-    X[["Chapter Five §6.7<br/><br/>Outside this file<br/><br/>Gap log, response windows,<br/>and return of custody"]]
-    E["§8 Standing Record entered and held<br/><br/>One office verified it; another enters and holds it.<br/>Every entry is attributed:<br/>it names who made it and<br/>under what authority.<br/>§8 governs what the holders do next:<br/>entries, challenges, and corrections"]
-    T[["Subcore 10-F — Question 3<br/><br/>Outside this file<br/><br/>Effects on standing are drawn from the<br/>Standing Record and never rewrite it"]]
+    S(["§7.2، §7.3 سابقهٔ جایگاه نیاز دارد<br/>به مرجع گشایش سابقه<br/>و متولی سابقه"])
+    Q1{"§7.7، §7.8<br/>آیا منشور سامانه یا<br/>منشور نهادی<br/>سابقه را پوشش می‌دهد؟"}
+    Q2{"§7.7<br/>آیا هر جایگاه لازم<br/>نام‌برده و پر شده است؟"}
+    Q3{"§7.8<br/>آیا جای‌گذاری منتشرشده‌ای<br/>وجود دارد؟"}
+    G["§7.7 جایگاه بی‌نام یا خالی است<br/><br/>منشور تا اصلاح نامعتبر است.<br/>مرجع پشتیبان تأیید و متولی پشتیبان نگهداری می‌کند، یا مجمع<br/>طبق §4.7 آن را می‌گیرد و سابقه<br/>با یک متولی یکپارچه می‌ماند"]
+    N["§7.2، §7.3 دارندگان نام‌برده عمل می‌کنند<br/><br/>نقشهٔ نقش منشور آنان را نام می‌برد.<br/>استثناهای §7.4 تا §7.6 همچنان اعمال می‌شوند"]
+    L["§7.8 جای‌گذاری منتشرشده تعیین می‌کند<br/><br/>جایگاه تأیید یا مجوز، تأیید می‌کند<br/>جایگاه سابقه، نگهداری می‌کند<br/>جایگاه آغازگر هیچ‌کدام را نمی‌کند"]
+    I["§7.8 جای‌گذاری منتشرشده هم نیست<br/><br/>راستی‌آزمایی مستقل طبق §7.4،<br/>یا نهاد متکی طبق §7.9<br/>برای سوابق غیررسمی و محدود"]
+    X[["فصل پنجم §6.7<br/><br/>خارج از این پرونده<br/><br/>ثبت شکاف، مهلت‌های پاسخ<br/>و بازگشت نگهداری"]]
+    E["§8 سابقه ثبت و نگهداری می‌شود<br/><br/>یک دفتر تأیید کرد، دیگری ثبت و نگهداری می‌کند.<br/>هر مدخل منتسب است:<br/>نام ثبت‌کننده و<br/>اختیار او را مشخص می‌کند.<br/>§8 کار بعدی دارندگان را تعیین می‌کند:<br/>ثبت، اعتراض و اصلاح"]
+    T[["زیربخش 10-F — پرسش ۳<br/><br/>خارج از این پرونده<br/><br/>آثار جایگاه از سابقه گرفته می‌شود<br/>و هرگز آن را بازنویسی نمی‌کند"]]
     S --> Q1
-    Q1 -->|"Yes"| Q2
-    Q1 -->|"No"| Q3
-    Q2 -->|"No"| G
-    Q2 -->|"Yes"| N
-    Q3 -->|"Yes"| L
-    Q3 -->|"No"| I
-    G -.->|"§7.7 gap process"| X
+    Q1 -->|"بله"| Q2
+    Q1 -->|"نه"| Q3
+    Q2 -->|"نه"| G
+    Q2 -->|"بله"| N
+    Q3 -->|"بله"| L
+    Q3 -->|"نه"| I
+    G -.->|"§7.7 فرایند شکاف"| X
     G --> E
     N --> E
     L --> E
     I --> E
-    E -.->|"§8 Every effect must<br/>trace to an attributed entry"| T
+    E -.->|"§8 هر اثر باید<br/>به مدخل منتسب برسد"| T
     style S fill:#1e293b,stroke:#64748b,color:#ffffff
     style Q1 fill:#1e293b,stroke:#ea580c,color:#ffffff
     style Q2 fill:#1e293b,stroke:#ea580c,color:#ffffff
@@ -61,10 +61,10 @@ flowchart TB
     style T fill:#1e293b,stroke:#9333ea,color:#ffffff
 ```
 
-The rules for Standing Records under such a System Charter or Institutional Charter are set out in full in [Subcore 10-A §5 Unnamed Seats in a System Charter or Institutional Charter](subcore_10.010_standing_record_event_types_fields_custody.md#5-unnamed-seats-in-a-system-charter-or-institutional-charter). Their guarantees are:
+قواعد کامل سوابق جایگاه تحت چنین منشوری در [زیربخش 10-A §5 جایگاه‌های بی‌نام در منشور سامانه یا نهاد](subcore_10.010_standing_record_event_types_fields_custody.md#5-unnamed-seats-in-a-system-charter-or-institutional-charter) آمده است. تضمین‌های آن عبارت‌اند از
 
-- **Invalid until fixed:** a System Charter or Institutional Charter that leaves a required record seat or the independent route unnamed is invalid, and a change that would do so is not allowed; [Chapter Five §6.7 Gaps in the Map for Operator Standing Records](core_05.000_charters.md#67-gaps-in-the-map-for-operator-standing-records) owns the gap process.
-- **No one fills the seat on the side:** while a required seat is vacant with no valid replacement, no one performs its function. The Standing Record goes to the Backup Record Authority and the Backup Record Custodian, or to a forum under [§4.7 Forum Boundary](#47-forum-boundary), and each Standing Record stays whole with one custodian.
-- **Held inside the line, it moves out:** once notice of the gap reaches a forum, a registrar, or the Backup Record Authority, a Standing Record held by an office inside the Chartered Party's Material Control Line moves to the Backup Record Custodian with its full trail.
-- **Access is not authority:** a steward asked to fill a seat not given to them declines it, logs the request and the gap, sends the Standing Record on, and keeps their duties to halt, log, preserve, notify, and escalate.
+- **تا رفع نقص نامعتبر:** منشوری که جایگاه لازم سابقه یا مسیر مستقل را نام نبرد نامعتبر است و تغییر منجر به آن مجاز نیست. فرایند رفع شکاف در اختیار [فصل پنجم §6.7 شکاف‌های نقشهٔ سوابق جایگاه بهره‌بردار](core_05.000_charters.md#67-gaps-in-the-map-for-operator-standing-records) است.
+- **هیچ‌کس جایگاه را از راه فرعی پر نمی‌کند:** تا وقتی جایگاه لازم بدون جانشین معتبر خالی است کسی کار آن را انجام نمی‌دهد. سابقه به مرجع و متولی پشتیبان یا مجمع طبق [§4.7 مرز مجمع](#47-forum-boundary) می‌رود و هر سابقه با یک متولی یکپارچه می‌ماند.
+- **اگر در خط نگهداری شود به بیرون می‌رود:** با رسیدن اطلاع شکاف به مجمع، ثبت‌دار یا مرجع پشتیبان، سابقهٔ نزد دفتر در خط کنترل مؤثر طرف منشورمند با تمام رد آن به متولی پشتیبان می‌رود.
+- **دسترسی اختیار نیست:** متولی که از او خواسته شده جایگاهی را که به او داده نشده پر کند، آن را رد می‌کند، درخواست و شکاف را ثبت می‌کند، سابقه را می‌فرستد و وظایف توقف، ثبت، حفظ، اطلاع و ارجاع را نگه می‌دارد.
 

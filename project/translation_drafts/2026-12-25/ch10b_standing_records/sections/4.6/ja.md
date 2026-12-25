@@ -7,12 +7,12 @@
 
 <a id="46-stage-boundary"></a>
 
-#### 4.6 Stage Boundary
+#### 4.6 段階の境界
 
-The stages of a Standing Record stay separate:
+地位記録の段階は分離する。
 
-- Question 1 records verified facts; Question 2 measures them.
-- A Standing Record may open once its verified factual basis is complete even if Question 2 measurement is still pending.
-- Until measurement occurs, the Question 2 fields must say that they are pending rather than imply a slot or category.
-- The Standing Record must not state or apply a Question 3 **standing effect**.
+- 問い1は検証済み事実を記録し、問い2はそれを測定する。
+- 検証済み事実の基礎が完了すれば、問い2の測定が未了でも地位記録を開ける。
+- 測定までは問い2の項目を保留中と記し、スロットや分類を示唆しない。
+- 地位記録は問い3の**地位効果**を記載または適用してはならない。
 

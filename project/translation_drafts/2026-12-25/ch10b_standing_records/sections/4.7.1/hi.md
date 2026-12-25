@@ -7,7 +7,7 @@
 
 <a id="471-forum-case-record"></a>
 
-##### 4.7.1 Forum Case Record
+##### 4.7.1 मंच मामला अभिलेख
 
-The forum's own file on an open dispute is the [**forum case record**](definitions/forums_and_routing.md#defa25-forum-case-record), defined in [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests). It is **not** a Standing Record.
+खुले विवाद पर मंच की अपनी फ़ाइल [**forum case record**](definitions/forums_and_routing.md#defa25-forum-case-record) है, जिसकी परिभाषा [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) में है। यह प्रस्थिति अभिलेख **नहीं** है।
 

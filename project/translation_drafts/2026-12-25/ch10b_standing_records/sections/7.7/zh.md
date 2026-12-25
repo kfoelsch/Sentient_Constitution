@@ -9,14 +9,14 @@
 
 #### 7.7 系统或机构章程未指定席位时
 
-通常指定途径不可用时，记录去向取决于图中依次提出的三个问题。本节涉及系统或机构章程未指定席位的情形，无章程适用的情形见 [§7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)。
+通常指定途径不可用时，记录去向取决于图中依次提出的三个问题。本节涉及系统或机构章程未指定席位的情形，无章程适用的情形见 [§7.8 无系统或机构章程适用时的后备途径](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)。
 
 <details>
 <summary><strong><span style="color: #2563eb;">读者指南（不具操作效力）：如何阅读图示</span></strong></summary>
 
 > 简言之，章程指定部门处理地位记录。章程未指定席位则在补正前无效，记录转备用授权者和保管者或论坛。无章程适用时依机构公布的席位安排，若也没有，转独立核实，非正式小范围工作则转依赖该记录的机构。
 >
-> 每条路径均至同一框。一部门核实事实，另一部门录入和保管，随后 [§8 Handling a Standing Record](#8-handling-a-standing-record) 规范处理。实线为主路径，点线为标明章节的移交。双侧线框属其他章节，最后一框从记录导出地位效果而不改写记录。图示不增加义务、席位或字段。
+> 每条路径均至同一框。一部门核实事实，另一部门录入和保管，随后 [§8 地位记录的处理](#8-handling-a-standing-record) 规范处理。实线为主路径，点线为标明章节的移交。双侧线框属其他章节，最后一框从记录导出地位效果而不改写记录。图示不增加义务、席位或字段。
 
 </details>
 
@@ -61,10 +61,10 @@ flowchart TB
     style T fill:#1e293b,stroke:#9333ea,color:#ffffff
 ```
 
-该系统或机构章程下的地位记录规则详见 [Subcore 10-A §5 Unnamed Seats in a System Charter or Institutional Charter](subcore_10.010_standing_record_event_types_fields_custody.md#5-unnamed-seats-in-a-system-charter-or-institutional-charter)。其保障如下。
+该系统或机构章程下的地位记录规则详见 [子编 10-A §5 系统或机构章程中未指定的席位](subcore_10.010_standing_record_event_types_fields_custody.md#5-unnamed-seats-in-a-system-charter-or-institutional-charter)。其保障如下。
 
-- **补正前无效。** 未指定必需记录席或独立途径的章程无效，也不得作此变更；缺口流程由 [Chapter Five §6.7 Gaps in the Map for Operator Standing Records](core_05.000_charters.md#67-gaps-in-the-map-for-operator-standing-records) 主管。
-- **不得私下补位。** 必需席位空缺且无有效替代者时，无人履行其职能。记录转备用授权者和保管者或 [§4.7 Forum Boundary](#47-forum-boundary) 下的论坛，每份记录完整交由一名保管者。
+- **补正前无效。** 未指定必需记录席或独立途径的章程无效，也不得作此变更；缺口流程由 [章 5 §6.7 运营方地位记录图中的空缺](core_05.000_charters.md#67-gaps-in-the-map-for-operator-standing-records) 主管。
+- **不得私下补位。** 必需席位空缺且无有效替代者时，无人履行其职能。记录转备用授权者和保管者或 [§4.7 论坛边界](#47-forum-boundary) 下的论坛，每份记录完整交由一名保管者。
 - **线内保管则移出。** 缺口通知到达论坛、登记官或备用授权者时，章程方实质控制线内部门保管的记录连同完整轨迹移至备用保管者。
 - **访问不等于授权。** 被要求担任未获授席位的管理者须拒绝、记录请求和缺口、转送记录，并继续停止、记录、保全、通知和升级的职责。
 

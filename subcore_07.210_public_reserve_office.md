@@ -48,16 +48,23 @@ Subcore 7-U is the constitutional owner of the **custody of every Independent Bo
   - receives and tracks each scheduled contribution, and watches whether each tier's emergency money is ready (§5 *Receiving Contributions*); and
   - releases reserve funds to a body by rule (§6 *Releasing Funds*);
 - **Its bounds:**
-  - works within firm limits on its power (§7 *Limits on Its Power*);
-  - works with other bodies as an equal (§8 *Working with Other Bodies*); and
-  - keeps a public trail and can be audited and challenged (§9 *Records, Audit, and Challenge*).
+  - stays within the limits listed below;
+  - works with other bodies as an equal (§7 *Working with Other Bodies*); and
+  - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
-**Out of scope:** The office does not:
+**Out of scope:** The office holds and pays out money it does not own. It does not:
 
-- **Set amounts:** set any body's funding floor, reserve target, or contribution schedule;
-- **Judge need:** decide whether a body's work justifies a draw, or how a body spends what it draws;
-- **Hold other money:** hold a body's operating funds, or a reserve that another subcore places elsewhere, unless the designating text places it here; or
-- **Lend:** lend to, borrow for, or invest on behalf of the governing authority or any other body.
+- **Use the money as its own:**
+  - **Move it freely:** spend, lend, pledge, or move the reserves it holds except as §4 (*Holding the Reserves*) and §6 (*Releasing Funds*) allow;
+  - **Lend or invest for others:** lend to, borrow for, or invest on behalf of the governing authority or any other body; or
+  - **Hold other money:** hold a body's operating funds, or a reserve that another subcore places elsewhere, unless the designating text places it here;
+- **Decide for the bodies it serves:**
+  - **Set amounts:** set any body's funding floor, reserve target, or contribution schedule;
+  - **Judge need:** decide whether a body's work justifies a draw, or how a body spends what it draws; or
+  - **Give orders:** order any body or payer to do anything. A missed contribution goes to the escalation of Chapter Two §15.7 (*Missed Windows Escalate*), not to the office; or
+- **Use the money as leverage:**
+  - **Steer:** use a release, a delay, or its view of a body's work to reward, penalize, or steer a body, or hint that it might; or
+  - **Hold back or divert:** withhold or delay a release the rules allow, or use reserve funds for any other purpose. Either is interference under *Pattern evidence* in [Chapter Seven §3.2 Independence from Control](core_07.000_independent_bodies.md#32-independence-from-control).
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
@@ -231,30 +238,8 @@ The office releases reserve funds on these terms:
 - **Wrongful draws:** where verified figures later show that a draw was not of an allowed kind, the office publishes the finding and the body restores the amount on a published schedule. Misstated figures are dealt with under *Challenge and anti-manipulation* in [Chapter Seven §5.2 Starting and Ending a Surge](core_07.000_independent_bodies.md#52-starting-and-ending-a-surge).
 - **When a body ends:** where a body is dissolved or merged, its accounts pass to the body that takes over its duties, or, where none does, return to whoever paid them, by a rule published in advance.
 
-<a id="7-limits-on-its-power"></a>
-### 7. Limits on Its Power
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
-- Read with: [Chapter Seven §3.2 Independence from Control](core_07.000_independent_bodies.md#32-independence-from-control) (7.000 §3.2).
-
-</details>
-
-<br>
-
-*In plain terms: the office holds and pays out money it does not own. It cannot use that money to steer anyone.*
-
-The office's power is limited as follows:
-
-- **Custody only:** it owns none of the reserves it holds and may not spend, lend, pledge, or move them except as §4 (*Holding the Reserves*) and §6 (*Releasing Funds*) allow.
-- **No leverage:** a release, a delay, or the office's view of a body's work is never used to reward, penalize, or steer a body, and the office may not hint that it might be.
-- **No orders:** it orders no body or payer to do anything. A missed contribution goes to the escalation of Chapter Two §15.7 (*Missed Windows Escalate*), not to the office.
-- **Interference:** withholding or delaying a release the rules allow, or using reserve funds for any other purpose, is interference under *Pattern evidence* in [Chapter Seven §3.2 Independence from Control](core_07.000_independent_bodies.md#32-independence-from-control).
-
-<a id="8-working-with-other-bodies"></a>
-### 8. Working with Other Bodies
+<a id="7-working-with-other-bodies"></a>
+### 7. Working with Other Bodies
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -275,8 +260,8 @@ The office works with other bodies as follows:
 - **The Public Backup Office:** [Subcore 7-M Public Backup Office](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office) may see each body's reserve balance as part of its staffing view, so that it can see where a body's money for surge staff is running low.
 - **Other adopters' offices:** adopters may share one Public Reserve Office under [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies), and offices may hold one another's own reserves under §3 (*Independence and Placement*).
 
-<a id="9-records-audit-and-challenge"></a>
-### 9. Records, Audit, and Challenge
+<a id="8-records-audit-and-challenge"></a>
+### 8. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -302,8 +287,8 @@ For this office:
 - **Public trail:** each account's balance, minimum, target, and schedule; each contribution, missed month, and release; the investment policy and what the pool holds; the pool's returns; and the office's costs.
 - **Challenge:** a body whose reserve the office holds, a payer, or any sentient affected by the office's acts, including a refusal or delay to release funds, may challenge them before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) on a Tier A window.
 
-<a id="10-statistical-process-control"></a>
-### 10. Statistical Process Control
+<a id="9-statistical-process-control"></a>
+### 9. Statistical Process Control
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 

@@ -14,8 +14,8 @@
 - **내용:**
   - **무엇을, 누구를, 어떤 근거로:** 각 기록은 기여 또는 위반 기록 여부, 평가 대상과 범위, 근거 행위나 판단을 명시한다.
   - **기간과 상태:** 해당 기간과 현재 검토 상태를 명시한다.
-  - **입증 가능성:** 3-A~3-C에 따라 입증, 검토, 이의 제기를 가능하게 하는 검증 자료를 열거하고 [§6.2 Related Standing Record Cross-References](#62-related-standing-record-cross-references)에 따라 관련 기록을 교차 참조한다.
+  - **입증 가능성:** 3-A~3-C에 따라 입증, 검토, 이의 제기를 가능하게 하는 검증 자료를 열거하고 [§6.2 관련 지위 기록 교차 참조](#62-related-standing-record-cross-references)에 따라 관련 기록을 교차 참조한다.
 - **직책과 이의:**
-  - **두 지정 직책:** [§7 Record Custody and Opening Authority](#7-record-custody-and-opening-authority)에 따라 사실 근거를 검증한 개시 권한자와 기입하고 보관하는 별도 보관자를 명시한다.
+  - **두 지정 직책:** [§7 기록 보관과 개시 권한](#7-record-custody-and-opening-authority)에 따라 사실 근거를 검증한 개시 권한자와 기입하고 보관하는 별도 보관자를 명시한다.
   - **이의 방법:** 검토할 포럼 또는 권한자, 공개 제한과 정정, 복원, 만료 또는 예정 검토 조건을 명시한다.
 

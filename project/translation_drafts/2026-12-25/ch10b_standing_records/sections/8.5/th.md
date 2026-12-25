@@ -7,24 +7,24 @@
 
 <a id="85-physical-backup-and-certified-copies"></a>
 
-#### 8.5 Physical Backup and Certified Copies
+#### 8.5 สำรองทางกายภาพและสำเนารับรอง
 
-A Standing Record outlasts the system that first held it, and the sentient it is about has a stake in being able to hold it.
+บันทึกสถานะอยู่ได้นานกว่าระบบแรกที่ถือไว้ และผู้มีความรู้สึกที่บันทึกกล่าวถึงมีส่วนได้เสียในการถือบันทึกนั้น
 
-- **High-slot Standing Records are Essential Records:** A Standing Record at slot 5 or above on the Contribution Axis or the Violation Axis ([Subcore 10-D §6.1 Table 1 — Slot Display Labels](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)) is an [Essential Record](definitions/forums_and_routing.md#defa24-essential-record).
-  - **When:** Its record custodian arranges a physical backup of each version in which the Standing Record sits at slot 5 or above, starting with the version that first assigns the slot ([§6.4 Versioning](#64-versioning)). The system does this by rule and no one makes a separate request.
-  - **Where:** The physical backups are held as Essential Record backups under [Subcore 17-D §4 Retention Classes and Physical Backup](subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup): at least three separate places in different regions, with different custodians. The record custodian does not hold them, and neither does anyone in the subject's or the record custodian's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) ([§7.4 No Self-Custody](#74-no-self-custody)).
-  - **What stays the same:** The record custodian still holds the working Standing Record under [§7.3 Record Custodian](#73-record-custodian). Only the backup is held elsewhere.
-- **Certified copy on request:** Any sentient may ask the record custodian for a certified physical copy of each Standing Record about them, at any slot.
-  - **The copy and its cost:**
-    - **What it is:** A true copy of the current version on paper or other durable physical media, with its version, date, and hash, certified by the record custodian as a true copy.
-    - **At cost:** The record custodian may charge no more than the actual cost of making, certifying, and delivering the copy, and nothing else. Cost may not be used to discourage or delay the request, or to make it depend on anything else.
-    - **Waiver:** The record custodian waives the cost for any sentient who says they cannot pay. The sentient's statement is enough: no proof of means, no hearing, and no repayment term. The body that keeps the Standing Record bears the cost and may not recover it from the sentient.
-  - **Speed, content, and effect:**
-    - **How fast:** A copy request is not a System or Institution step and states no window of its own, so the default window applies ([Chapter Two §15.6 Default Window](core_02.040_stewardship_capacity_principles.md#156-default-window)). The record custodian answers, decides any waiver, and starts the copy within the Tier C intake target, and sends the copy within the Tier C outer bound ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)).
-    - **What it may leave out:** Other sentients' data and restricted information are withheld or redacted on the terms of [Article XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) and **CF-16.415 §10** (*Restricted Information Authority*). The copy says where a part is withheld and on what basis, wherever that statement does not itself create material risk.
-    - **Not a challenge:** A request for a copy is not a challenge, pauses nothing, and needs no stated reason.
-- **Refusal is misuse:** A record custodian that refuses, stalls, or overcharges a certified-copy request misuses custody under [§8.4 Custody Is Not Delay, and Custody Is Not Ownership](#84-custody-is-not-delay-and-custody-is-not-ownership).
+- **บันทึกสถานะช่องสูงเป็นบันทึกจำเป็น:** บันทึกที่ช่อง 5 ขึ้นไปบนแกนผลงานหรือแกนการละเมิด ([Subcore 10-D §6.1 Table 1 — Slot Display Labels](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)) เป็น [Essential Record](definitions/forums_and_routing.md#defa24-essential-record)
+  - **เมื่อใด:** ผู้เก็บจัดสำรองทางกายภาพของทุกรุ่นที่อยู่ช่อง 5 ขึ้นไป เริ่มจากรุ่นแรกที่กำหนดช่อง ([§6.4 การจัดรุ่น](#64-versioning)) ระบบทำตามกฎโดยไม่ต้องร้องขอแยก
+  - **ที่ไหน:** สำรองทางกายภาพเก็บเป็นสำรองบันทึกจำเป็นตาม [Subcore 17-D §4 Retention Classes and Physical Backup](subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) อย่างน้อยสามแห่งในภูมิภาคต่างกัน โดยผู้เก็บต่างกัน ผู้เก็บบันทึกและผู้ใน [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) ของผู้ถูกบันทึกหรือผู้เก็บไม่ถือสำรอง ([§7.4 ห้ามดูแลตนเอง](#74-no-self-custody))
+  - **สิ่งที่คงเดิม:** ผู้เก็บยังถือบันทึกที่ใช้งานตาม [§7.3 ผู้ดูแลบันทึก](#73-record-custodian) มีเพียงสำรองที่เก็บที่อื่น
+- **สำเนารับรองเมื่อร้องขอ:** ผู้มีความรู้สึกใด ๆ ขอสำเนาทางกายภาพที่รับรองแล้วของแต่ละบันทึกเกี่ยวกับตนได้ทุกช่อง
+  - **สำเนาและค่าใช้จ่าย:**
+    - **คืออะไร:** สำเนาถูกต้องของรุ่นปัจจุบันบนกระดาษหรือสื่อกายภาพทนทาน พร้อมรุ่น วันที่ และแฮช ผู้เก็บรับรองว่าเป็นสำเนาถูกต้อง
+    - **ตามต้นทุน:** ผู้เก็บเรียกเก็บได้เพียงต้นทุนจริงในการทำ รับรอง และส่งสำเนา ห้ามใช้ค่าใช้จ่ายเพื่อขัดขวาง ชะลอ หรือกำหนดเงื่อนไขอื่น
+    - **ยกเว้น:** ผู้เก็บยกเว้นค่าใช้จ่ายแก่ผู้ที่บอกว่าจ่ายไม่ได้ คำบอกเพียงพอ ไม่ต้องพิสูจน์ฐานะ ไต่สวน หรือกำหนดชำระคืน องค์กรที่เก็บบันทึกแบกรับต้นทุนและเรียกคืนจากผู้นั้นไม่ได้
+  - **ความเร็ว เนื้อหา และผล:**
+    - **เร็วเพียงใด:** คำขอสำเนาไม่ใช่ขั้นตอนระบบหรือสถาบันและไม่ระบุเวลา จึงใช้เวลาเริ่มต้น ([Chapter Two §15.6 Default Window](core_02.040_stewardship_capacity_principles.md#156-default-window)) ผู้เก็บตอบ ตัดสินการยกเว้น และเริ่มทำสำเนาภายในเป้ารับเรื่องระดับ C แล้วส่งภายในขอบเขตสูงสุดระดับ C ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds))
+    - **สิ่งที่ละได้:** ข้อมูลผู้อื่นและข้อมูลจำกัดถูกงดหรือปกปิดตาม [Article XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) และ **CF-16.415 §10** (*อำนาจจัดการข้อมูลจำกัด*) สำเนาระบุส่วนที่งดและเหตุผลหากคำระบุเองไม่สร้างความเสี่ยงสำคัญ
+    - **ไม่ใช่ข้อทักท้วง:** การขอสำเนาไม่ใช่ข้อทักท้วง ไม่หยุดสิ่งใด และไม่ต้องระบุเหตุผล
+- **การปฏิเสธเป็นการใช้ผิด:** ผู้เก็บที่ปฏิเสธ ถ่วงเวลา หรือคิดเงินเกินสำหรับคำขอสำเนารับรองเป็นการใช้การเก็บผิดตาม [§8.4 การเก็บไม่ใช่การถ่วงเวลาหรือกรรมสิทธิ์](#84-custody-is-not-delay-and-custody-is-not-ownership)
 
-**Continuation.** Question 2 measurement continues in [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it), beginning with [Subcore 10-D — section 3 — Question 2: how good or bad was it?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it).
+**ต่อไป:** การวัดคำถาม 2 ดำเนินต่อใน [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) เริ่มที่ [Subcore 10-D — section 3 — Question 2: how good or bad was it?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it)
 

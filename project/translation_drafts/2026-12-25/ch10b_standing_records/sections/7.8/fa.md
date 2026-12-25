@@ -7,15 +7,15 @@
 
 <a id="78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record"></a>
 
-#### 7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record
+#### 7.8 مسیر جایگزین وقتی هیچ منشوری سابقه را پوشش نمی‌دهد
 
-Where no System Charter or Institutional Charter covers the system, institution, or business the Standing Record concerns, as with a body below the Class L line that has published none, the institution's published seat placement under **CI-6.205 §2** (*Functional Separation and Seat Placement*) governs:
+اگر هیچ منشوری سامانه، نهاد یا کسب‌وکار موضوع سابقه را پوشش ندهد، مانند نهادی زیر آستانهٔ ردهٔ L که منشوری منتشر نکرده، جای‌گذاری منتشرشدهٔ نهاد طبق **CI-6.205 §2** (*جدایی کارکردی و جای‌گذاری جایگاه*) حاکم است
 
-- **Published seat placement:**
-  - **Record-opening authority:** The office named to hold the Verify-or-Authorize seat for the system, institution, or business the Standing Record concerns. That office verifies the factual basis and authorizes the entry ([§7.2 Named Record-Opening Authority](#72-named-record-opening-authority)); it does not enter or hold the Standing Record.
-  - **Custodian:** The office named to hold the Record seat.
-  - **Initiating seat excluded:** Neither may be the office holding the Initiating seat for the system concerned.
-- **Gaps:**
-  - **No published seat placement either:** The Standing Record routes to independent verification under *No self-custody* above, or, for informal and small-scope records, to the relying body under *Informal and small-scope records* next.
-  - **Stewards:** A steward who is asked to fill a seat that the published seat placement does not give them follows the *Stewards* rule in [§7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed): they decline the seat, name the request and the gap in the log, and keep their other duties. They send the Standing Record to the office the published seat placement names or, where it names none, by the route in *No published seat placement either* above.
+- **جای‌گذاری منتشرشده:**
+  - **مرجع گشایش سابقه:** دفتر نام‌برده برای جایگاه تأیید یا مجوز در سامانه، نهاد یا کسب‌وکار موضوع سابقه. آن دفتر مبنای واقعی را تأیید و ثبت را مجاز می‌کند ([§7.2 مرجع نام‌بردهٔ گشایش سابقه](#72-named-record-opening-authority))، ولی سابقه را ثبت یا نگهداری نمی‌کند.
+  - **متولی:** دفتر نام‌برده برای جایگاه سابقه.
+  - **جایگاه آغازگر مستثناست:** هیچ‌کدام نمی‌تواند دفتر دارندهٔ جایگاه آغازگر سامانهٔ مربوط باشد.
+- **شکاف‌ها:**
+  - **جای‌گذاری منتشرشده هم نیست:** سابقه طبق *منع خودنگهداری* به راستی‌آزمایی مستقل می‌رود یا برای سوابق غیررسمی و محدود طبق *سوابق غیررسمی و محدود* به نهاد متکی بر آن می‌رود.
+  - **متولیان:** متولی که برای جایگاهی درخواست می‌شود که جای‌گذاری منتشرشده به او نداده، قاعدهٔ *متولیان* در [§7.7 وقتی منشور سامانه یا نهاد جایگاهی را بی‌نام می‌گذارد](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed) را دنبال می‌کند: جایگاه را رد، درخواست و شکاف را ثبت و دیگر وظایف را حفظ می‌کند. سابقه را به دفتر نام‌برده در جای‌گذاری یا در نبود آن از مسیر *جای‌گذاری منتشرشده هم نیست* می‌فرستد.
 

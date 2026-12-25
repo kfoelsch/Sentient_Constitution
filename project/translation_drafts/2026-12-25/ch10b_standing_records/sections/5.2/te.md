@@ -7,13 +7,13 @@
 
 <a id="52-violation-event-types"></a>
 
-#### 5.2 Violation Event Types
+#### 5.2 ఉల్లంఘన సంఘటన రకాలు
 
-**Qualification rule:** A violation event type requires a verified violation finding that remains traceable, bounded, auditable, and contestable under **Subcores 3-A to 3-C**.
+**అర్హత నియమం:** ఉల్లంఘన సంఘటన రకానికి **ఉపమూలాలు 3-A నుండి 3-C** ప్రకారం గుర్తించగల, పరిమితమైన, తనిఖీ చేయగల, సవాలు చేయగల ధ్రువీకరించిన ఉల్లంఘన నిర్ధారణ అవసరం.
 
-- Allegations, provisional tags, forum narratives, and intake labels may support routing or triage, but they do not complete Question 1.
-- Positive contribution does not offset, excuse, undo, or relabel a verified violation.
+- ఆరోపణలు, తాత్కాలిక ట్యాగ్‌లు, వేదిక కథనాలు, స్వీకరణ లేబుళ్లు మార్గనిర్దేశం లేదా వర్గీకరణకు సహాయపడవచ్చు, కానీ ప్రశ్న 1ను పూర్తి చేయవు.
+- సానుకూల సహకారం ధ్రువీకరించిన ఉల్లంఘనను తగ్గించదు, మన్నించదు, రద్దు చేయదు లేదా పేరు మార్చదు.
 
-The table of common routes of verified loss, danger, or duty failure, with the Tetrad legs and aims each bears on, is in [Subcore 10-A §3.2 Violation Event Types](subcore_10.010_standing_record_event_types_fields_custody.md#32-violation-event-types). More than one route may apply to the same Standing Record.
+ధ్రువీకరించిన నష్టం, ప్రమాదం లేదా కర్తవ్య వైఫల్యపు సాధారణ మార్గాలు, సంబంధిత చతుష్టయ అంశాలు, లక్ష్యాల పట్టిక [Subcore 10-A §3.2 Violation Event Types](subcore_10.010_standing_record_event_types_fields_custody.md#32-violation-event-types) లో ఉంది. ఒకే రికార్డుకు అనేక మార్గాలు వర్తించవచ్చు.
 
 

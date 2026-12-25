@@ -7,15 +7,15 @@
 
 <a id="78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record"></a>
 
-#### 7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record
+#### 7.8 कोणतीही प्रणाली किंवा संस्था सनद नोंदीला लागू नसल्यास पर्याय
 
-Where no System Charter or Institutional Charter covers the system, institution, or business the Standing Record concerns, as with a body below the Class L line that has published none, the institution's published seat placement under **CI-6.205 §2** (*Functional Separation and Seat Placement*) governs:
+प्रणाली, संस्था किंवा व्यवसाय कोणत्याही सनदेने व्यापलेला नसल्यास, उदा. वर्ग L च्या खालील अप्रकाशित सनदेची संस्था, **CI-6.205 §2** (*कार्यात्मक विभाजन व स्थान नियुक्ती*) अंतर्गत संस्थेची प्रकाशित स्थान नियुक्ती लागू होते
 
-- **Published seat placement:**
-  - **Record-opening authority:** The office named to hold the Verify-or-Authorize seat for the system, institution, or business the Standing Record concerns. That office verifies the factual basis and authorizes the entry ([§7.2 Named Record-Opening Authority](#72-named-record-opening-authority)); it does not enter or hold the Standing Record.
-  - **Custodian:** The office named to hold the Record seat.
-  - **Initiating seat excluded:** Neither may be the office holding the Initiating seat for the system concerned.
-- **Gaps:**
-  - **No published seat placement either:** The Standing Record routes to independent verification under *No self-custody* above, or, for informal and small-scope records, to the relying body under *Informal and small-scope records* next.
-  - **Stewards:** A steward who is asked to fill a seat that the published seat placement does not give them follows the *Stewards* rule in [§7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed): they decline the seat, name the request and the gap in the log, and keep their other duties. They send the Standing Record to the office the published seat placement names or, where it names none, by the route in *No published seat placement either* above.
+- **प्रकाशित स्थान नियुक्ती:**
+  - **नोंद उघडण्याचा अधिकारी:** संबंधित प्रणाली, संस्था किंवा व्यवसायासाठी सत्यापन किंवा अधिकृत स्थानाचा नामनिर्दिष्ट कार्यालय. ते तथ्याधार तपासून नोंदीस मान्यता देते ([§7.2 नामनिर्दिष्ट नोंद उघडण्याचा अधिकारी](#72-named-record-opening-authority)); नोंद लिहीत किंवा सांभाळत नाही.
+  - **नोंदपाल:** नोंद स्थानासाठी नामनिर्दिष्ट कार्यालय.
+  - **आरंभ स्थान वगळलेले:** संबंधित प्रणालीचे आरंभ स्थान धारण करणारे कार्यालय यांपैकी कोणीही असू शकत नाही.
+- **त्रुटी:**
+  - **प्रकाशित स्थान नियुक्तीही नाही:** नोंद *स्वतःचा ताबा नाही* या नियमानुसार स्वतंत्र सत्यापनाकडे किंवा अनौपचारिक व लहान व्याप्तीच्या नोंदींसाठी *अनौपचारिक व लहान व्याप्तीच्या नोंदी* नियमानुसार अवलंबी संस्थेकडे जाते.
+  - **पालक:** प्रकाशित स्थान नियुक्तीने न दिलेले स्थान भरण्यास सांगितलेला पालक [§7.7 प्रणाली किंवा संस्था सनद स्थान अनामित ठेवते तेव्हा](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed) मधील *पालक* नियम पाळतो. तो स्थान नाकारतो, विनंती व त्रुटी नोंदवतो, इतर कर्तव्ये राखतो. नोंद प्रकाशित नियुक्तीतील कार्यालयाकडे किंवा ते नसल्यास *प्रकाशित स्थान नियुक्तीही नाही* या मार्गाने पाठवतो.
 

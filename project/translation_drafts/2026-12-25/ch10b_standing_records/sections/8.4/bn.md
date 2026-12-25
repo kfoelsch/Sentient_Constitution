@@ -15,7 +15,7 @@
 - **বিলম্ব নয়:** [সপ্তদশ অধ্যায় §5 সময়মতো নিষ্পত্তি, গুরুত্বের স্তর ও বিলম্বরোধী শৃঙ্খলা](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) ও [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*সময়মতো নিষ্পত্তি ও বিলম্ববিরোধী সীমা*)-এর শ্রেণিভিত্তিক সময়সীমা পেরিয়ে নথি খোলা, বন্ধ বা অসংশোধিত রাখতে নিচের তিনটির কোনোটিই ব্যবহার করা যাবে না।
   - **হেফাজত বিরোধ:** কে নথি রাখেন তা নিয়ে বিরোধ;
   - **অনুপলব্ধ নথিকারক:** আগের নথিকারকের সঙ্গে যোগাযোগ সম্ভব নয়; অথবা
-  - **নামহীন আসন:** নথি খোলার কর্তৃপক্ষ, হেফাজতকারী বা চ্যালেঞ্জ আসনের নাম নেই, কারণ সনদ তা বাদ দিয়েছে ([§7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)) বা কোনো সনদ প্রযোজ্য নয় ([§7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record))।
+  - **নামহীন আসন:** নথি খোলার কর্তৃপক্ষ, হেফাজতকারী বা চ্যালেঞ্জ আসনের নাম নেই, কারণ সনদ তা বাদ দিয়েছে ([§7.7 ব্যবস্থা বা প্রতিষ্ঠানের সনদে আসনের নাম না থাকলে](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)) বা কোনো সনদ প্রযোজ্য নয় ([§7.8 কোনো ব্যবস্থা বা প্রতিষ্ঠানের সনদ নথিতে প্রযোজ্য না হলে](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record))।
 - **রাখা মানে মালিকানা নয়:** নথি রাখা ক্ষমতা দেয় না
   - প্রশ্ন 2-এর পরিমাপের মান নির্ধারণে;
   - উপখণ্ড 10-F-এর অবস্থানগত ফলে; অথবা

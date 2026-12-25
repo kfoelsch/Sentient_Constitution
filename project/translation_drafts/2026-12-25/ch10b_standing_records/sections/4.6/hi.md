@@ -7,12 +7,12 @@
 
 <a id="46-stage-boundary"></a>
 
-#### 4.6 Stage Boundary
+#### 4.6 चरण सीमा
 
-The stages of a Standing Record stay separate:
+प्रस्थिति अभिलेख के चरण अलग रहते हैं:
 
-- Question 1 records verified facts; Question 2 measures them.
-- A Standing Record may open once its verified factual basis is complete even if Question 2 measurement is still pending.
-- Until measurement occurs, the Question 2 fields must say that they are pending rather than imply a slot or category.
-- The Standing Record must not state or apply a Question 3 **standing effect**.
+- प्रश्न 1 सत्यापित तथ्य दर्ज करता है, प्रश्न 2 उन्हें मापता है।
+- सत्यापित तथ्यात्मक आधार पूरा होने पर प्रस्थिति अभिलेख खुल सकता है, भले प्रश्न 2 का मापन लंबित हो।
+- मापन होने तक प्रश्न 2 के क्षेत्र लंबित होने की बात कहें, किसी स्लॉट या श्रेणी का संकेत न दें।
+- प्रस्थिति अभिलेख प्रश्न 3 का **प्रस्थिति प्रभाव** न बताए और न लागू करे।
 

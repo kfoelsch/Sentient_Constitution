@@ -31,7 +31,7 @@
   - 認証結果は検証済み入力としてのみ、[Subcore 8-F §6 Relationship to Standing](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing)と制度向けの[Subcore 9-F §6 Relationship to Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing)の関門を通って届く。
   - [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)の四席規則は**第7節**で地位記録に適用される。
 
-**範囲：** 本ファイルは[§3 The Three Questions](#3-the-three-questions)から[§8 Handling a Standing Record](#8-handling-a-standing-record)までを扱う。
+**範囲：** 本ファイルは[§3 三つの問い](#3-the-three-questions)から[§8 地位記録の取扱い](#8-handling-a-standing-record)までを扱う。
 
 - **問いと出来事の種類：**
   - 三つの問い（**第3節**）。

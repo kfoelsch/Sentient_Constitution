@@ -7,21 +7,21 @@
 
 <a id="84-custody-is-not-delay-and-custody-is-not-ownership"></a>
 
-#### 8.4 Custody Is Not Delay, and Custody Is Not Ownership
+#### 8.4 تحویل تاخیر یا ملکیت نہیں
 
-Who holds a Standing Record, and any dispute over it, is handled on these terms:
+ریکارڈ کی تحویل اور اس پر اختلاف ان شرائط کے تحت سنبھالے جاتے ہیں
 
-- **Send it on, do not wait:** If it is unclear who should hold or act on a Standing Record, send the matter to the authority that is named, or to an independent one. Do not wait for the question to settle first.
-- **No stalling:** Nobody may use any of these three things to keep the Standing Record open, keep it closed, or leave it uncorrected past the time limits (tier windows) in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) and [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*):
-  - **A custody dispute:** a dispute over who holds the Standing Record;
-  - **A missing recorder:** a prior recorder who cannot be reached; or
-  - **An unnamed seat:** the record-opening authority, record custodian, or contest seat for the Standing Record has not been named, either because a System Charter or Institutional Charter leaves it unnamed ([§7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)) or because none reaches the Standing Record ([§7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)).
-- **Holding is not owning:** Holding a Standing Record gives no power over:
-  - how Question 2 measurement is calibrated;
-  - the Subcore 10-F effects on standing; or
-  - the subject of the Standing Record.
-- **Misuse is its own violation:** A custodian that does any of the following becomes the subject of a separate violation Standing Record under **section 5.2** (*Obstruction of Accountability*):
-  - applies an effect;
-  - hides the challenge path; or
-  - makes entry depend on the subject's cooperation.
+- **آگے بھیجیں، انتظار نہ کریں:** اگر واضح نہ ہو کہ ریکارڈ کس کو رکھنا یا اس پر کارروائی کرنی چاہیے تو معاملہ نامزد مجاز ادارے یا کسی آزاد ادارے کو بھیجیں۔ پہلے سوال کے حل ہونے کا انتظار نہ کریں۔
+- **تاخیر نہیں:** [سترھواں باب §5 بروقت حل، اہمیت کے درجے اور تاخیر مخالف نظم](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) اور [آرٹیکل XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*بروقت تصفیے اور تاخیر کی روک تھام کا معیار*) کی مدت سے آگے ریکارڈ کھلا، بند یا غیر درست رکھنے کے لیے ان تین باتوں کو استعمال نہیں کیا جا سکتا
+  - **تحویل کا تنازع:** کیفیتی ریکارڈ کس کے پاس ہے، اس پر اختلاف؛
+  - **ریکارڈ نویس غائب:** سابقہ ریکارڈ نویس تک رسائی ممکن نہ ہو؛ یا
+  - **غیر نامزد نشست:** کیفیتی ریکارڈ کا ریکارڈ کھولنے والا مجاز ادارہ، محافظ یا تنازع کی نشست نامزد نہ ہو، خواہ نظامی یا ادارہ جاتی چارٹر نے نام نہ دیا ہو ([§7.7 جب نظامی چارٹر یا ادارہ جاتی چارٹر کسی نشست کا نام نہ دے](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)) یا کوئی ایسا چارٹر کیفیتی ریکارڈ تک نہ پہنچتا ہو ([§7.8 جب کوئی نظامی چارٹر یا ادارہ جاتی چارٹر کیفیتی ریکارڈ تک نہ پہنچے تو متبادل راستہ](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record))۔
+- **رکھنا، مالک ہونا نہیں:** کیفیتی ریکارڈ رکھنے سے ان امور پر کوئی اختیار نہیں ملتا:
+  - سوال 2 کی پیمائش کی پیمانہ بندی کیسے ہو؛
+  - باب تیرہ کے کیفیتی اثرات؛ یا
+  - کیفیتی ریکارڈ کا موضوع۔
+- **غلط استعمال خود خلاف ورزی ہے:** مندرجہ ذیل میں سے کچھ کرنے والا نگران **دفعہ 5.2** (*احتساب میں رکاوٹ*) کے تحت الگ خلاف ورزی کے ریکارڈ کا موضوع بنتا ہے
+  - کوئی اثر نافذ کرے؛
+  - چیلنج راستہ چھپائے؛ یا
+  - اندراج کو موضوع کے تعاون سے مشروط کرے۔
 

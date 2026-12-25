@@ -5,14 +5,14 @@ Non-binding reader-facing documents tracked under the **Support** layer of the c
 
 ## Summary
 
-- **Signed off:** 2/69 files (2.9%), 263/10,817 lines (2.4%)
-- **Pending review:** 67/69 files (97.1%), 10,554/10,817 lines (97.6%)
+- **Signed off:** 1/68 files (1.5%), 130/10,684 lines (1.2%)
+- **Pending review:** 67/68 files (98.5%), 10,554/10,684 lines (98.8%)
 
 | Category | Signed Files | Total Files | Total Lines |
 | :--- | ---: | ---: | ---: |
 | Front Doors | 0 | 5 | 767 |
 | Guides and Overviews | 0 | 4 | 1,842 |
-| Manifestos | 2 | 2 | 263 |
+| Manifestos | 1 | 1 | 130 |
 | Adoption Kits | 0 | 10 | 2,931 |
 | Easy-Entry Guides | 0 | 27 | 2,324 |
 | Implementation Guides and References | 0 | 17 | 2,314 |
@@ -37,12 +37,11 @@ Non-binding reader-facing documents tracked under the **Support** layer of the c
 | Pending | [guides/README.md](../../guides/README.md) | Reader Guides | 9 |
 | Pending | [guides/RECORD_OVERVIEW.md](../../guides/RECORD_OVERVIEW.md) | How Constitutional Records Hold Action Accountable | 137 |
 
-## Manifestos (2)
+## Manifestos (1)
 
 | Status | Document | Title | Lines |
 | :---: | :--- | :--- | ---: |
-| Signed | [project/MANIFESTO_DRAFT.md](../../project/MANIFESTO_DRAFT.md) | A Manifesto for Accountable Systems | 116 |
-| Signed | [project/MANIFESTO_REVISED.md](../../project/MANIFESTO_REVISED.md) | A Manifesto for Accountable Systems | 147 |
+| Signed | [project/MANIFESTO_DRAFT.md](../../project/MANIFESTO_DRAFT.md) | A Manifesto for Accountable Systems | 130 |
 
 ## Adoption Kits (10)
 

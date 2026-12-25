@@ -7,21 +7,21 @@
 
 <a id="81-recorder-statements-are-inputs"></a>
 
-#### 8.1 Recorder Statements Are Inputs
+#### 8.1 Pernyataan Pencatat adalah Masukan
 
-What a prior recorder says after the fact is weighed on these terms:
+Pernyataan pencatat sebelumnya setelah kejadian dinilai berdasarkan ketentuan berikut:
 
-**Who speaks and who decides:**
+**Siapa berbicara dan memutuskan:**
 
-- **Prior recorder is a witness:** A later statement by the sentient or office that opened, verified, or previously held a Standing Record — supporting or refuting a claimed contribution, an alleged omission, or a contest — enters the Standing Record as verification material under **section 6.1** and passes the same verified-input gate as any other input. The prior recorder is a witness to the Standing Record, not its judge.
-- **Support, refutation, agreement:** A prior recorder's support does not by itself verify a contribution; their refutation does not by itself disprove one; their agreement with the subject or with a challenger settles nothing on its own.
-- **Availability:** A prior recorder's availability or unavailability neither freezes nor completes the Standing Record: where a prior recorder cannot be reached, the Standing Record says so and proceeds on the remaining verified materials.
-- **Who decides the weight:** How much a recorder statement weighs is a Subcores 3-A to 3-C question for the verify seat, not a custody question.
+- **Pencatat terdahulu adalah saksi:** Pernyataan kemudian dari makhluk atau kantor yang membuka, memverifikasi, atau dahulu memegang catatan, untuk mendukung atau membantah klaim kontribusi, dugaan penghilangan, atau keberatan, masuk sebagai bahan verifikasi menurut **bagian 6.1** dan melewati syarat masukan terverifikasi yang sama. Pencatat terdahulu adalah saksi, bukan hakim.
+- **Dukungan, sanggahan, persetujuan:** Dukungan pencatat sebelumnya tidak dengan sendirinya memverifikasi kontribusi; sanggahannya tidak dengan sendirinya membuktikan kontribusi itu tidak ada; persetujuannya dengan subjek atau pihak yang menggugat tidak dengan sendirinya menyelesaikan apa pun.
+- **Ketersediaan:** Ada atau tidaknya pencatat sebelumnya tidak membekukan ataupun menuntaskan Catatan Status: jika pencatat sebelumnya tidak dapat dihubungi, Catatan Status menyatakan hal itu dan proses berlanjut berdasarkan bahan terverifikasi yang masih tersedia.
+- **Siapa menentukan bobot:** Bobot pernyataan pencatat merupakan pertanyaan posisi verifikasi menurut Subkor 3-A hingga 3-C, di luar persoalan penguasaan.
 
-**How a statement is weighed:**
+**Cara menimbang pernyataan:**
 
-- **Good faith and accuracy:** The verifying authority reads a recorder statement as offered in [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith) absent contrary indication, but good faith goes to candour, not to accuracy; accuracy is established by corroboration under [Subcore 3-C §7 Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
-- **Corroborated statements:** A statement that agrees with contemporaneous logs, prior versions, audits, or independent validation carries the weight of those materials.
-- **Statements that stand alone:** A statement that stands alone is an attestation and does not by itself carry the burden. A statement from a claimant, subject, challenger, or an office in their control line is self-attestation for that purpose.
-- **Statements explaining an omission:** Where the statement explains *why* the Standing Record was left as it was — as when a prior recorder says an item was omitted because it had not been verified — it is evidence of the Standing Record's state at that time and of what was unverified then; it does not decide whether the omitted fact has since been verified, which the verify seat answers on the present materials.
+- **Itikad baik dan ketepatan:** Kewenangan verifikasi membaca pernyataan pencatat sebagaimana diajukan dengan [Itikad Baik](definitions/truth_and_publication.md#defa-i4-good-faith) jika tidak ada petunjuk sebaliknya, tetapi itikad baik menyangkut keterusterangan, bukan ketepatan; ketepatan ditetapkan melalui penguatan silang berdasarkan [Bab Empat §5 Standar Bukti Kepatuhan](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
+- **Pernyataan yang diperkuat silang:** Pernyataan yang sesuai dengan log sezaman, versi sebelumnya, audit, atau validasi independen memiliki bobot dari bahan-bahan tersebut.
+- **Pernyataan yang berdiri sendiri:** Pernyataan yang berdiri sendiri merupakan kesaksian dan tidak dengan sendirinya memenuhi beban pembuktian. Untuk tujuan tersebut, pernyataan dari pihak pengklaim, subjek, pihak yang menggugat, atau kantor dalam garis kendalinya merupakan pengesahan diri.
+- **Pernyataan yang menjelaskan kelalaian:** Jika pernyataan menjelaskan *mengapa* Catatan Status dibiarkan sebagaimana adanya — misalnya pencatat sebelumnya mengatakan suatu butir tidak dicantumkan karena belum diverifikasi — pernyataan itu merupakan bukti keadaan Catatan Status saat itu dan hal yang belum diverifikasi pada waktu tersebut; pernyataan itu tidak menentukan apakah fakta yang dihilangkan tersebut telah diverifikasi sejak saat itu, karena hal itu diputuskan kursi verifikasi berdasarkan bahan yang tersedia sekarang.
 

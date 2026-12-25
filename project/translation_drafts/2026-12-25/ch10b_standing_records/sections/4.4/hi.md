@@ -7,39 +7,39 @@
 
 <a id="44-linked-standing-records-and-no-offset-bridge"></a>
 
-#### 4.4 Linked Standing Records and No-Offset Bridge
+#### 4.4 जुड़े प्रस्थिति अभिलेख और भरपाई निषेध
 
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">संदर्भ मार्ग</span></strong></summary>
 
-- Upstream: [§4.1](#41-standing-records-kinds-and-subjects) (*separate contribution and violation records*).
-- Downstream:
-  - **In this file:**
-    - [§4.5](#45-verified-input-gate) (*verified-input gate*);
-    - [§4.7](#47-forum-boundary) (*forum boundary*);
-    - [§6.2](#62-related-standing-record-cross-references) (*cross-references*);
-  - **Later questions:**
-    - [Subcore 10-D §3](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it) through [Subcore 10-D §8 Question 2 measurement](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes); and
-    - [Subcore 10-F Standing Integration](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*Question 3*).
-- Read with: [Subcore 10-F — Standing integration](subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continuity) (S10-F) (*non-waiver and linked-record integration*); [Chapter Eleven §3.2 — Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2); [Chapter Twelve §3.2 — Standing locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (12.000 §3.2).
+- पूर्ववर्ती: [§4.1](#41-standing-records-kinds-and-subjects) (*अलग योगदान और उल्लंघन अभिलेख*).
+- परवर्ती:
+  - **इस फ़ाइल में:**
+    - [§4.5](#45-verified-input-gate) (*सत्यापित-निवेश द्वार*);
+    - [§4.7](#47-forum-boundary) (*मंच सीमा*);
+    - [§6.2](#62-related-standing-record-cross-references) (*पार-संदर्भ*);
+  - **बाद के प्रश्न:**
+    - [Subcore 10-D §3](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it) से [Subcore 10-D §8 Question 2 measurement](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes); and
+    - [Subcore 10-F Standing Integration](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*प्रश्न 3*).
+- साथ पढ़ें: [Subcore 10-F — Standing integration](subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continuity) (S10-F) (*छूट न देना और जुड़े अभिलेखों का एकीकरण*); [Chapter Eleven §3.2 — Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2); [Chapter Twelve §3.2 — Standing locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (12.000 §3.2).
 
 </details>
 
 <br>
 
 
-**The core rule:** verified **contribution Standing Records** and verified **violation Standing Records** are kept separately under **section 4.1**. Each contribution or violation finding must rest on its own supported facts in its own Standing Record. Analysis and supporting materials must keep the two record paths separately traceable. No single entry or linked set is a net score, blended score, or tradeoff.
+**मूल नियम:** सत्यापित **योगदान प्रस्थिति अभिलेख** और **उल्लंघन प्रस्थिति अभिलेख** **खंड 4.1** के तहत अलग रखे जाते हैं। प्रत्येक निष्कर्ष अपने अभिलेख के अपने समर्थित तथ्यों पर आधारित हो। विश्लेषण और सहायक सामग्री दोनों मार्गों का अलग-अलग पता लगाने दे। कोई प्रविष्टि या जुड़ा समूह शुद्ध अंक, मिश्रित अंक या समझौता नहीं है।
 
-- **Violation Standing Records and standing locks:**
-  - Under Chapter Twelve, applicable **standing locks** drawn from violation Standing Records may limit standing, restrict role eligibility, or affect remedy access while a verified violation remains unresolved.
-  - Standing locks must not wipe away verified positive contribution recorded in contribution Standing Records.
-  - Unresolved verified violations are not time-discounted by mere passage of time.
-  - Verified violations must not rewrite unrelated contribution Standing Records into a false negative reputation file.
-- **Contribution Standing Records and competency clearances:**
-  - Verified contribution may support applicable **competency clearances** against published **competency bars** and support trust-, role-, or recognition-linked eligibility where current and role-relevant.
-  - Verified contribution must not offset, average down, excuse, or relabel a verified violation finding.
-  - Help given after a violation may be credited as restitution under [Chapter Twelve §3.1.2 Remedy](core_12.000_violation_consequences.md#312-remedy). The credit reduces the remedy still owed. It does not offset, average down, excuse, or relabel the violation finding.
-  - Gate satisfaction does not waive any applicable standing lock.
+- **उल्लंघन प्रस्थिति अभिलेख और लॉक:**
+  - अध्याय बारह के तहत उल्लंघन अभिलेखों से निकले लागू **प्रस्थिति लॉक** प्रस्थिति, भूमिका की पात्रता या उपचार तक पहुँच को सीमित कर सकते हैं जबकि सत्यापित उल्लंघन अनसुलझा रहता है।
+  - प्रस्थिति लॉक योगदान अभिलेखों में दर्ज सत्यापित सकारात्मक योगदान को मिटा नहीं सकते।
+  - केवल समय बीतने से अनसुलझे सत्यापित उल्लंघन का भार कम नहीं होता।
+  - सत्यापित उल्लंघन असंबंधित योगदान अभिलेखों को झूठी नकारात्मक प्रतिष्ठा फ़ाइल में नहीं बदल सकते।
+- **योगदान प्रस्थिति अभिलेख और दक्षता मंजूरी:**
+  - सत्यापित योगदान प्रकाशित **दक्षता रोक** के विरुद्ध लागू **दक्षता मंजूरी** का समर्थन कर सकता है और वर्तमान तथा भूमिका-संबंधी होने पर विश्वास, भूमिका या मान्यता से जुड़ी पात्रता में सहायक हो सकता है।
+  - सत्यापित योगदान किसी सत्यापित उल्लंघन निष्कर्ष की भरपाई, औसत में कमी, क्षमा या पुनर्नामकरण नहीं कर सकता।
+  - उल्लंघन के बाद दी सहायता को [Chapter Twelve §3.1.2 Remedy](core_12.000_violation_consequences.md#312-remedy) के तहत प्रत्यास्थापन माना जा सकता है। इससे अभी देय उपचार घटता है। उल्लंघन निष्कर्ष की भरपाई, औसत में कमी, क्षमा या पुनर्नामकरण नहीं होता।
+  - द्वार की शर्त पूरी होना किसी लागू प्रस्थिति लॉक को नहीं हटाता।
 
-**The only exception:** If a violation finding itself disproves a claimed contribution — for example, if evidence shows you didn't actually do what your contribution record claims — then the linked contribution Standing Record can be corrected or removed through the proper evidence and review process, with the required cross-reference under **section 6.2**. But the violation does not automatically erase unrelated help recorded in separate contribution Standing Records.
+**एकमात्र अपवाद:** यदि उल्लंघन निष्कर्ष स्वयं दावाकृत योगदान को गलत सिद्ध करे, जैसे साक्ष्य दिखाए कि योगदान अभिलेख में दावा किया काम हुआ ही नहीं, तो उचित साक्ष्य और समीक्षा प्रक्रिया से जुड़े योगदान अभिलेख को सुधारा या हटाया जा सकता है, **खंड 6.2** के आवश्यक पार-संदर्भ सहित। लेकिन उल्लंघन अलग अभिलेखों में दर्ज असंबंधित सहायता अपने आप नहीं मिटाता।
 

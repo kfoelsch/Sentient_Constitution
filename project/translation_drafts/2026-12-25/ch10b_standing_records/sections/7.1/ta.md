@@ -7,24 +7,24 @@
 
 <a id="71-separation-of-duties"></a>
 
-#### 7.1 Separation of Duties
+#### 7.1 கடமைகளின் பிரிப்பு
 
-This applies [Chapter Six §3 *Four-Seat Constitutional Requirement*](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) to Standing Records. Four duties touch every Standing Record, and each is a separate seat on the same Standing Record:
+இது [ஆறாம் அத்தியாயம் §3 *நான்கு இட அரசியலமைப்புத் தேவை*](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) ஐ நிலைப் பதிவுகளுக்குப் பயன்படுத்துகிறது. ஒவ்வொரு பதிவுக்கும் நான்கு கடமைகள் உண்டு, ஒவ்வொன்றும் அதே பதிவில் தனி இடம்:
 
-| Duty | What it is | Seat under [Subcore 6-A §3.1 Required Seat Placement on the Charter Role Map](subcore_06.010_constitutional_lanes.md#31-required-seat-placement-on-the-charter-role-map) |
+| கடமை | அது என்ன | [துணைப்பிரிவு 6-A §3.1 சாசனப் பங்கு வரைபடத்தில் தேவையான இட ஒதுக்கீடு](subcore_06.010_constitutional_lanes.md#31-required-seat-placement-on-the-charter-role-map) இன் கீழ் இடம் |
 | --- | --- | --- |
-| **Request** | asking that a Standing Record be opened, corrected, expired, or superseded, including the subject's or a claimant's own request | **Initiating seat** (the office running the system, or the requesting party on its own request, which needs no institution to do so) |
-| **Verify** | establishing the factual basis under Subcores 3-A to 3-C to the **section 4.5** gate — the record-opening authority's act | **Verify-or-Authorize seat** |
-| **Enter and hold** | writing the version under **section 6.4**, holding the Standing Record, publishing the challenge path — the record custodian's act | **Record seat** |
-| **Contest** | hearing a challenge to the Standing Record and setting it aside, correcting it, or confirming it under **section 4.7** | **Contest seat** |
+| **கோருதல்** | பதிவைத் திறக்க, திருத்த, காலாவதியாக்க அல்லது மாற்றக் கோருதல், பொருள் அல்லது உரிமைகோருபவரின் சொந்தக் கோரிக்கை உட்பட | **தொடக்க இடம்** (அமைப்பை நடத்தும் அலுவலகம் அல்லது நிறுவனத் தேவையின்றித் தாமே கோரும் தரப்பு) |
+| **சரிபார்த்தல்** | 3-A முதல் 3-C இன் கீழ் **பகுதி 4.5** வாயிலுக்கு உண்மை அடிப்படையை நிறுவுதல், திறப்பு அதிகாரத்தின் செயல் | **சரிபார்ப்பு அல்லது அங்கீகார இடம்** |
+| **பதிவிடலும் பேணுதலும்** | **பகுதி 6.4** இன் கீழ் பதிப்பை எழுதுதல், பதிவைப் பேணுதல், சவால் வழியை வெளியிடுதல், பதிவுக் காவலரின் செயல் | **பதிவு இடம்**
+| **சவால்** | பதிவின் சவாலைக் கேட்டு ஒதுக்குதல், திருத்துதல் அல்லது உறுதிப்படுத்துதல், **பகுதி 4.7** இன் கீழ் | **சவால் இடம்**
 
-Merged hosting is limited as follows (see [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)):
+இணைந்த சேவை பின்வருமாறு வரையறுக்கப்படுகிறது ([அத்தியாயம் எட்டு §7 விகிதாசார அளவாக்கமும் இணைந்த சேவையும்](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) பார்க்கவும்):
 
-- **Seats held apart:**
-  - **Sharing a seat:** No office holds two of these seats on the same Standing Record unless the institution has published a merged-hosting safeguard for that pairing under **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*) and **CI-6.205 §2** (*Functional Separation and Seat Placement*) that is auditable and contestable.
-  - **Never merged:** No office ever both verifies and enters the same Standing Record, or both verifies and hears the contest of it.
-  - **The operator never verifies:** The office that runs the system a Standing Record concerns holds the Initiating seat for that system and therefore never verifies Standing Records about it.
-- **Exceptions and stakes:**
-  - **Merging is the exception:** Merged hosting under a published safeguard is a class-scaled exception for small adopters, not the default.
-  - **High stakes:** Where the material stake or system class is high, the seats are separate offices.
+- **இடங்களைப் பிரித்தல்:**
+  - **இடப் பகிர்வு:** அந்த இணைப்புக்கு **CJS-3.125 §11** (*பொறுப்புக்கூறல்: பகிர்ந்த, விகிதாசார அதிகார விதிகள்*) மற்றும் **CI-6.205 §2** (*செயல்பாட்டுப் பிரிப்பும் இட ஒதுக்கீடும்*) இன் கீழ் தணிக்கக்கூடிய, சவால் செய்யக்கூடிய இணைப் பேணல் பாதுகாப்பை நிறுவனம் வெளியிடாவிட்டால் ஒரே பதிவில் ஓர் அலுவலகம் இரு இடங்களை வகிக்காது.
+  - **ஒருபோதும் இணைக்கப்படாது:** ஒரே நிலைத்தடப் பதிவைச் சரிபார்த்தும் உள்ளிட்டும் செயல்படுவது, அல்லது அதைச் சரிபார்த்தும் அதற்கான சவாலை விசாரிப்பது, எந்த அலுவலகத்திற்கும் அனுமதியில்லை.
+  - **இயக்குநர் சரிபார்ப்பதில்லை:** பதிவுக்குரிய அமைப்பை நடத்தும் அலுவலகம் அதன் தொடக்க இடத்தை வகிப்பதால் அதற்கான நிலைப் பதிவுகளைச் சரிபார்ப்பதில்லை.
+- **விதிவிலக்குகளும் விளைவுகளின் முக்கியத்துவமும்:**
+  - **இணைப்பு விதிவிலக்கு:** வெளியிடப்பட்ட பாதுகாப்பு ஏற்பாட்டின் கீழ் இணைந்த சேவை, சிறிய ஏற்றுக்கொள்வோருக்கான வகுப்பு-அளவாக்க விதிவிலக்கே; இயல்புநிலை அல்ல.
+  - **உயர் பங்குகள்:** பொருண்மைப் பங்கு அல்லது அமைப்பு வகுப்பு உயர்ந்தால், இருக்கைகள் தனித்தனி அலுவலகங்களாக இருக்கும்.
 

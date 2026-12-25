@@ -7,21 +7,21 @@
 
 <a id="81-recorder-statements-are-inputs"></a>
 
-#### 8.1 Recorder Statements Are Inputs
+#### 8.1 नोंदकर्त्याची विधाने इनपुट आहेत
 
-What a prior recorder says after the fact is weighed on these terms:
+आधीच्या नोंदकर्त्याने नंतर दिलेले विधान पुढील निकषांवर विचारात घेतले जाते:
 
-**Who speaks and who decides:**
+**कोण बोलते व कोण ठरवते:**
 
-- **Prior recorder is a witness:** A later statement by the sentient or office that opened, verified, or previously held a Standing Record — supporting or refuting a claimed contribution, an alleged omission, or a contest — enters the Standing Record as verification material under **section 6.1** and passes the same verified-input gate as any other input. The prior recorder is a witness to the Standing Record, not its judge.
-- **Support, refutation, agreement:** A prior recorder's support does not by itself verify a contribution; their refutation does not by itself disprove one; their agreement with the subject or with a challenger settles nothing on its own.
-- **Availability:** A prior recorder's availability or unavailability neither freezes nor completes the Standing Record: where a prior recorder cannot be reached, the Standing Record says so and proceeds on the remaining verified materials.
-- **Who decides the weight:** How much a recorder statement weighs is a Subcores 3-A to 3-C question for the verify seat, not a custody question.
+- **पूर्वीचा नोंदकर्ता साक्षीदार आहे:** नोंद उघडणाऱ्या, सत्यापित करणाऱ्या किंवा पूर्वी सांभाळणाऱ्या जीवाचे वा कार्यालयाचे नंतरचे विधान, दाव्याला, कथित वगळण्याला किंवा आव्हानाला समर्थन वा विरोध करणारे, **विभाग 6.1** अंतर्गत सत्यापन सामग्री म्हणून नोंदीत येते आणि इतर इनपुटसारखेच सत्यापित इनपुटचे निकष पार करते. पूर्वीचा नोंदकर्ता साक्षीदार आहे, न्यायनिर्णेता नाही.
+- **समर्थन, खंडन, सहमती:** आधीच्या नोंदकर्त्याचे समर्थन स्वतःहून योगदान पडताळत नाही; त्याचे खंडन स्वतःहून योगदान नाकारत नाही; विषयाशी किंवा आव्हानकर्त्याशी त्याची सहमतीही स्वतःहून काही ठरवत नाही.
+- **उपलब्धता:** आधीचा नोंदकर्ता उपलब्ध असणे किंवा नसणे यामुळे प्रस्थिति अभिलेख गोठत किंवा पूर्ण होत नाही. त्याच्याशी संपर्क होत नसेल तर अभिलेखात तसे नमूद करून उरलेल्या पडताळलेल्या सामग्रीवर प्रक्रिया चालू राहते.
+- **वजन कोण ठरवते:** नोंदकर्त्याच्या विधानाचे वजन 3-A ते 3-C अंतर्गत सत्यापन स्थानाचा प्रश्न आहे, ताब्याचा नाही.
 
-**How a statement is weighed:**
+**विधानाचे वजन कसे ठरते:**
 
-- **Good faith and accuracy:** The verifying authority reads a recorder statement as offered in [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith) absent contrary indication, but good faith goes to candour, not to accuracy; accuracy is established by corroboration under [Subcore 3-C §7 Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
-- **Corroborated statements:** A statement that agrees with contemporaneous logs, prior versions, audits, or independent validation carries the weight of those materials.
-- **Statements that stand alone:** A statement that stands alone is an attestation and does not by itself carry the burden. A statement from a claimant, subject, challenger, or an office in their control line is self-attestation for that purpose.
-- **Statements explaining an omission:** Where the statement explains *why* the Standing Record was left as it was — as when a prior recorder says an item was omitted because it had not been verified — it is evidence of the Standing Record's state at that time and of what was unverified then; it does not decide whether the omitted fact has since been verified, which the verify seat answers on the present materials.
+- **सद्भावना आणि अचूकता:** विरुद्ध संकेत नसेल तर पडताळणी प्राधिकारी [सद्भावना](definitions/truth_and_publication.md#defa-i4-good-faith) गृहीत धरून विधान वाचतो; पण सद्भावना प्रामाणिकपणाशी संबंधित असते, अचूकतेशी नाही. अचूकता [अध्याय चार §5 अनुपालन पुरावा-निकष](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) नुसार पुष्टीकरणाने स्थापित होते.
+- **पुष्टी झालेली विधाने:** समकालीन नोंदी, आधीच्या आवृत्त्या, लेखापरीक्षणे किंवा स्वतंत्र प्रमाणीकरणाशी जुळणाऱ्या विधानाला त्या सामग्रीइतकेच वजन असते.
+- **एकट्याने उभे असलेले विधान:** एकटेच असलेले विधान साक्ष असते; ते स्वतःहून भार पूर्ण करत नाही. दावेदार, विषय, आव्हानकर्ता किंवा त्यांच्या नियंत्रण साखळीतील कार्यालयाचे विधान या हेतूसाठी स्व-साक्ष असते.
+- **अकृतीचे कारण स्पष्ट करणारे विधान:** आधीचा नोंदकर्ता एखादी बाब पडताळली नव्हती म्हणून वगळल्याचे सांगतो आणि त्यामुळे अभिलेख तसाच का राहिला हे स्पष्ट करतो, तेव्हा ते त्या वेळच्या अभिलेखस्थितीचा आणि त्या वेळी काय पडताळले नव्हते याचा पुरावा असते. वगळलेले तथ्य नंतर पडताळले गेले आहे का हे ते ठरवत नाही; सध्याच्या सामग्रीवर पडताळणी आसन ते ठरवते.
 

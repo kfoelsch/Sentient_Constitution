@@ -7,17 +7,17 @@
 
 <a id="82-attributed-entry"></a>
 
-#### 8.2 Attributed Entry
+#### 8.2 منسوب اندراج
 
-Every change to a Standing Record leaves a trail on these terms:
+حیثیتی ریکارڈ کی ہر تبدیلی ان شرائط کے تحت سراغ چھوڑتی ہے
 
-- **What each change names:** Every opening, correction, retroactive correction, expiry, supersession, or custody transfer names, on the Standing Record itself:
-  - **Maker:** who made the change;
-  - **Source of authority:** under what published authority;
-  - **Evidence:** on what verification materials; and
-  - **Requester:** at whose request.
-- **Requests from interested parties:** A request from an interested party — the subject, a claimant, a challenger, or an office in their control line — is handled in two steps:
-  - **Logged on receipt:** it is logged as a request the moment it is received, whether or not it is acted on; and
-  - **Acted on through verification only:** it is acted on only through the record-opening authority's own verification.
-- **No declining to log:** Neither the custodian nor the authority may decline to log a request or a refusal to act on it.
+- **ہر تبدیلی کیا بتاتی ہے:** ہر افتتاح، تصحیح، سابقہ تاریخ کی تصحیح، میعاد کا خاتمہ، متبادل یا تحویل کی منتقلی خود ریکارڈ پر بتاتی ہے
+  - **بنانے والا:** تبدیلی کس نے کی؛
+  - **اختیار کا ماخذ:** کس شائع شدہ اختیار کے تحت؛
+  - **شواہد:** کن تصدیقی مواد پر؛ اور
+  - **درخواست گزار:** کس کی درخواست پر۔
+- **مفاد رکھنے والوں کی درخواست:** موضوع، دعوے دار، معترض یا ان کے کنٹرول کے سلسلے کے دفتر کی درخواست دو مرحلوں میں سنبھالی جاتی ہے
+  - **وصولی پر لاگ:** وصول ہوتے ہی درخواست کے طور پر درج ہو، چاہے اس پر کارروائی ہو یا نہ ہو؛ اور
+  - **صرف تصدیق کے ذریعے کارروائی:** اس پر کارروائی صرف ریکارڈ کھولنے والے مجاز ادارے کی اپنی تصدیق کے ذریعے ہو۔
+- **لاگ سے انکار نہیں:** نہ محافظ، نہ مجاز ادارہ کسی درخواست یا اس پر کارروائی سے انکار کو لاگ کرنے سے انکار کر سکتا ہے۔
 

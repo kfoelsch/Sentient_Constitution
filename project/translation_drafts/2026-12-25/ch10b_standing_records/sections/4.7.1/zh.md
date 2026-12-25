@@ -7,7 +7,7 @@
 
 <a id="471-forum-case-record"></a>
 
-##### 4.7.1 Forum Case Record
+##### 4.7.1 论坛案件记录
 
-The forum's own file on an open dispute is the [**forum case record**](definitions/forums_and_routing.md#defa25-forum-case-record), defined in [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests). It is **not** a Standing Record.
+论坛就开放争议保存的文件是 [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) 定义的 [**forum case record**](definitions/forums_and_routing.md#defa25-forum-case-record)，**并非**地位记录。
 

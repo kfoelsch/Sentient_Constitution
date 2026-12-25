@@ -7,39 +7,39 @@
 
 <a id="44-linked-standing-records-and-no-offset-bridge"></a>
 
-#### 4.4 Linked Standing Records and No-Offset Bridge
+#### 4.4 关联地位记录与禁止抵减
 
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">追溯路径</span></strong></summary>
 
-- Upstream: [§4.1](#41-standing-records-kinds-and-subjects) (*separate contribution and violation records*).
-- Downstream:
-  - **In this file:**
-    - [§4.5](#45-verified-input-gate) (*verified-input gate*);
-    - [§4.7](#47-forum-boundary) (*forum boundary*);
-    - [§6.2](#62-related-standing-record-cross-references) (*cross-references*);
-  - **Later questions:**
-    - [Subcore 10-D §3](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it) through [Subcore 10-D §8 Question 2 measurement](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes); and
-    - [Subcore 10-F Standing Integration](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*Question 3*).
-- Read with: [Subcore 10-F — Standing integration](subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continuity) (S10-F) (*non-waiver and linked-record integration*); [Chapter Eleven §3.2 — Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2); [Chapter Twelve §3.2 — Standing locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (12.000 §3.2).
+- 上游: [§4.1](#41-standing-records-kinds-and-subjects) (*独立的贡献和违规记录*).
+- 下游:
+  - **本文件中:**
+    - [§4.5](#45-verified-input-gate) (*核实输入关口*);
+    - [§4.7](#47-forum-boundary) (*论坛边界*);
+    - [§6.2](#62-related-standing-record-cross-references) (*交叉引用*);
+  - **后续问题:**
+    - [Subcore 10-D §3](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it) 至 [Subcore 10-D §8 Question 2 measurement](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes); and
+    - [Subcore 10-F Standing Integration](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*问题 3*).
+- 结合阅读: [Subcore 10-F — Standing integration](subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continuity) (S10-F) (*不豁免和关联记录整合*); [Chapter Eleven §3.2 — Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2); [Chapter Twelve §3.2 — Standing locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (12.000 §3.2).
 
 </details>
 
 <br>
 
 
-**The core rule:** verified **contribution Standing Records** and verified **violation Standing Records** are kept separately under **section 4.1**. Each contribution or violation finding must rest on its own supported facts in its own Standing Record. Analysis and supporting materials must keep the two record paths separately traceable. No single entry or linked set is a net score, blended score, or tradeoff.
+**核心规则。** 依**第 4.1 节**分别保存核实的**贡献地位记录**和**违规地位记录**。各项认定须依据自身记录中获支持的事实。分析及支持材料须使两条记录路径分别可追溯。单条或关联记录集均非净分、混合分数或权衡抵减。
 
-- **Violation Standing Records and standing locks:**
-  - Under Chapter Twelve, applicable **standing locks** drawn from violation Standing Records may limit standing, restrict role eligibility, or affect remedy access while a verified violation remains unresolved.
-  - Standing locks must not wipe away verified positive contribution recorded in contribution Standing Records.
-  - Unresolved verified violations are not time-discounted by mere passage of time.
-  - Verified violations must not rewrite unrelated contribution Standing Records into a false negative reputation file.
-- **Contribution Standing Records and competency clearances:**
-  - Verified contribution may support applicable **competency clearances** against published **competency bars** and support trust-, role-, or recognition-linked eligibility where current and role-relevant.
-  - Verified contribution must not offset, average down, excuse, or relabel a verified violation finding.
-  - Help given after a violation may be credited as restitution under [Chapter Twelve §3.1.2 Remedy](core_12.000_violation_consequences.md#312-remedy). The credit reduces the remedy still owed. It does not offset, average down, excuse, or relabel the violation finding.
-  - Gate satisfaction does not waive any applicable standing lock.
+- **违规地位记录与地位锁：**
+  - 依第十二章，源自违规记录的适用**地位锁**可在核实违规未解决时限制地位、角色资格或补救访问。
+  - 地位锁不得抹除贡献记录中记载的核实正面贡献。
+  - 仅时间流逝不减轻未解决的核实违规。
+  - 核实违规不得将无关贡献记录改写为虚假负面声誉档案。
+- **贡献地位记录与能力许可：**
+  - 核实贡献可支持针对公布的**能力限制**的适用**能力许可**，并在贡献当前且与角色相关时支持与信任、角色或认可相关的资格。
+  - 核实贡献不得抵减、平均降低、开脱或重标核实违规认定。
+  - 违规后的帮助可依 [Chapter Twelve §3.1.2 Remedy](core_12.000_violation_consequences.md#312-remedy) 计为返还，减少尚欠补救，但不抵减、平均降低、开脱或重标违规认定。
+  - 满足路径条件不免除任何适用地位锁。
 
-**The only exception:** If a violation finding itself disproves a claimed contribution — for example, if evidence shows you didn't actually do what your contribution record claims — then the linked contribution Standing Record can be corrected or removed through the proper evidence and review process, with the required cross-reference under **section 6.2**. But the violation does not automatically erase unrelated help recorded in separate contribution Standing Records.
+**唯一例外。** 若违规认定本身推翻所称贡献，例如证据显示并未做贡献记录所称之事，可经适当证据和审查流程纠正或移除关联贡献记录，并依**第 6.2 节**交叉引用。但违规不自动抹除独立记录中的无关帮助。
 

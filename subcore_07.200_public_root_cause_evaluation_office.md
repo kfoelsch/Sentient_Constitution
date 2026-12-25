@@ -47,15 +47,20 @@ Subcore 7-T is the constitutional owner of the **independent evaluator roster**,
   - leads some analyses itself (§5 *Analyses It Leads Itself*); and
   - keeps the public lessons register and makes recommendations (§6 *Lessons Across Bodies*);
 - **Its bounds:**
-  - works within firm limits on its power (§7 *Limits on Its Power*);
-  - works with other bodies as an equal (§8 *Working with Other Bodies*); and
-  - keeps a public trail and can be audited and challenged (§9 *Records, Audit, and Challenge*).
+  - stays within the limits listed below;
+  - works with other bodies as an equal (§7 *Working with Other Bodies*); and
+  - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
-**Out of scope:** The office does not:
+**Out of scope:** The office finds causes and says what would help. It does not:
 
-- **Judge:** decide whether a violation or misconduct took place, or who is at fault;
-- **Sanction:** impose any penalty, lock, or restriction; or
-- **Direct:** order any correction. Corrections are ordered by those with authority under Subcore 2-B §8 (*Corrective and Preventive Action*) and by forums.
+- **Judge:** decide whether a violation or misconduct took place, or who is at fault, which is for a forum:
+  - **Findings of cause only:** its root-cause findings are not violation or misconduct findings, and are not entries in anyone's Standing Record; and
+  - **Misconduct goes elsewhere:** where an analysis turns up evidence of misconduct, the office refers it to the investigative service or a forum, and keeps looking only for causes;
+- **Order or sanction:** order any correction, or impose any penalty, lock, or restriction. A recommendation binds no one:
+  - **Who orders corrections:** those with authority under Subcore 2-B §8 (*Corrective and Preventive Action*), and forums, which may act on the evidence the office publishes; and
+  - **An auditor's verdict:** it has only the effect that Subcore 2-B §8 (*Corrective and Preventive Action*) gives it, and may be challenged there;
+- **Compel beyond access:** use any power to compel other than the access to information that [Chapter Seven §6.2 Access to Information](core_07.000_independent_bodies.md#62-access-to-information) gives an Independent Body; or
+- **Turn accounts against those who give them:** let an account given to it in good faith be used to discipline or penalize the sentient who gave it, except as evidence of deliberate harm or concealment, under [Subcore 2-B §7 Independence and Conflicts of Interest](subcore_02.020_root_cause_analysis_and_corrective_action.md#7-independence-and-conflicts-of-interest).
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
@@ -204,31 +209,8 @@ The office shares what analyses find on these terms:
 - **Public answer:** each body that receives a recommendation publishes, within the time the office states, whether it accepts it, what it will do, and if it declines, why. The office publishes each answer and tracks whether accepted recommendations were carried out.
 - **Feedback to the text:** where a cause lies in this Constitution's own text, the office sends it to the amendment process under [Chapter Twenty-Two Amendment, Ratification, and Procedural Validity](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) as a proposal for change.
 
-<a id="7-limits-on-its-power"></a>
-### 7. Limits on Its Power
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
-- Read with: [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation).
-
-</details>
-
-<br>
-
-*In plain terms: the office finds causes and says what would help. Only others can order, judge, or punish.*
-
-The office's power is limited as follows:
-
-- **No blame:** its root-cause findings are not violation findings or misconduct findings and are not entries in anyone's Standing Record. Whether anyone is at fault is for a forum.
-- **No orders:** a recommendation binds no one. A forum may order a correction on the evidence the office publishes. An auditor's verdict has only the effect that Subcore 2-B §8 (*Corrective and Preventive Action*) gives it, and may be challenged there.
-- **No compulsion beyond access:** it has the access to information that [Chapter Seven §6.2 Access to Information](core_07.000_independent_bodies.md#62-access-to-information) gives an Independent Body, and no other power to compel.
-- **Accounts protected:** an account given to it in good faith is not used to discipline or penalize the sentient who gave it, except as evidence of deliberate harm or concealment, under [Subcore 2-B §7 Independence and Conflicts of Interest](subcore_02.020_root_cause_analysis_and_corrective_action.md#7-independence-and-conflicts-of-interest).
-- **Misconduct goes elsewhere:** where an analysis turns up evidence of misconduct, the office refers it to the investigative service or a forum and keeps looking only for causes.
-
-<a id="8-working-with-other-bodies"></a>
-### 8. Working with Other Bodies
+<a id="7-working-with-other-bodies"></a>
+### 7. Working with Other Bodies
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -249,8 +231,8 @@ The office works with other bodies as follows:
 - **The Public Audit Office:** [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies the office's cost figures and the effectiveness figures an analysis relies on, where they are disputed.
 - **Other adopters' offices:** the office may make standing agreements with them to share roster evaluators and to lead analyses of one another's own failures.
 
-<a id="9-records-audit-and-challenge"></a>
-### 9. Records, Audit, and Challenge
+<a id="8-records-audit-and-challenge"></a>
+### 8. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -275,8 +257,8 @@ For this office:
 - **Public trail:** its roster by field, each request and draw, each analysis it led or supplied a lead for, the findings, the recommendations and their answers, and its costs.
 - **Challenge:** an Operating Party, an evaluator, or any sentient affected by the office's acts, including a refusal or delay to assign a lead, may challenge them before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
 
-<a id="10-statistical-process-control"></a>
-### 10. Statistical Process Control
+<a id="9-statistical-process-control"></a>
+### 9. Statistical Process Control
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 

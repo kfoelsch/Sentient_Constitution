@@ -7,24 +7,24 @@
 
 <a id="83-challenge-received-on-the-standing-record"></a>
 
-#### 8.3 Challenge Received on the Standing Record
+#### 8.3 حیثیتی ریکارڈ پر موصول اعتراض
 
-A challenge is handled on these terms from the moment it arrives:
+اعتراض وصول ہوتے ہی ان شرائط کے تحت سنبھالا جاتا ہے
 
-- **Status and routing:**
-  - **Status, not suspension:** [*Under challenge*](definitions/accountability_and_redress.md#defa-s124-under-challenge) is a status, not a suspension: the Standing Record stays inspectable, its prior versions stay in place, and reliance on the challenged version for a Subcore 10-F effect pauses only where the contest seat or a forum so orders.
-  - **Log, set status, notify, route:** [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) does not begin at a forum. When an affected party disputes a Standing Record, a version, or an effect claimed from it — to the custodian, to the record-opening authority, or to any office of the institution — the custodian, the moment it is received:
-    - **Log:** logs the challenge on the Standing Record under *Attributed entry* above;
-    - **Set status:** sets the review status under **section 6.1** to *under challenge*;
-    - **Notify:** notifies the subject and any claimant; and
-    - **Route:** routes it to the contest seat, whichever of these the Standing Record's published challenge path names:
-      - **Contest seat:** the office holding the Contest seat under **CI-6.205 §2** (*Functional Separation and Seat Placement*); or
-      - **Forum:** a forum with jurisdiction under **section 4.7** and [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (*Contests of Standing Records*).
-  - **Published path first:** Taking the challenge along the Standing Record's published challenge path is the ordinary first step under [Dispute sequencing](core_16.000_forum.md#dispute-sequencing); a forum with jurisdiction remains available when that path is itself disputed, missing, captured, or unable to grant the needed relief.
-- **Who decides:**
-  - **Who decides:** The custodian and the authority do not decide the challenge, whether it goes along the published path or to a forum. The contest seat decides it: the office holding the Contest seat, or the forum, as above.
-  - **Challenge is not a correction request:** A challenge is not a request for correction and does not freeze one: the challenger's account, like the claimant's, is an input to verification under *Recorder statements are inputs* and **section 6.1**, never verification, and no party may treat the pending challenge as a reason to enter, or to refuse to enter, a version the record-opening authority has otherwise verified.
-- **Clock and gaps:**
-  - **Clock:** The tier windows under [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) and [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) run from receipt.
-  - **No contest seat named:** If no contest seat (the office that hears challenges) has been named, the challenge is not dropped. The missing seat is a defect in the System Charter or Institutional Charter: field 10 of **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*). The defect is written on the Standing Record, and the challenge goes to the supervising forum under **section 4.7**. Closing a challenge because there is nowhere to send it is obstruction under [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) and **section 5.2** (*Obstruction of Accountability*).
+- **حیثیت اور ترسیل:**
+  - **حیثیت، معطلی نہیں:** [*زیرِ چیلنج*](definitions/accountability_and_redress.md#defa-s124-under-challenge) معطلی نہیں، ایک حیثیت ہے: کیفیتی ریکارڈ قابلِ معائنہ رہتا ہے، سابقہ نسخے برقرار رہتے ہیں، اور چیلنج شدہ نسخے پر باب تیرہ کے اثر کے لیے انحصار صرف اسی وقت رکتا ہے جب تنازع کی نشست یا فورم ایسا حکم دے۔
+  - **لاگ، حیثیت مقرر، اطلاع، راستہ بندی:** [چیلنج پذیری](definitions/accountability_and_redress.md#defa-s17-contestability) فورم میں شروع نہیں ہوتی۔ جب متاثر فریق کیفیتی ریکارڈ، نسخے یا اس سے اخذ کردہ اثر پر — محافظ، ریکارڈ کھولنے والے مجاز ادارے یا ادارے کے کسی بھی دفتر کے سامنے — اختلاف کرے تو وصول ہوتے ہی محافظ:
+    - **لاگ:** اوپر *منسوب اندراج* کے تحت چیلنج کو کیفیتی ریکارڈ پر درج کرے؛
+    - **حیثیت:** **دفعہ 6.1** کے تحت جائزے کی حیثیت *زیر اعتراض* مقرر کرتا ہے؛
+    - **اطلاع:** موضوع اور ہر دعوے دار کو اطلاع دے؛ اور
+    - **راستہ بندی:** تنازع کی نشست تک بھیجے، یعنی ان میں سے جسے کیفیتی ریکارڈ کا شائع شدہ چیلنج راستہ نامزد کرے:
+      - **اعتراض کی نشست:** **CI-6.205 §2** (*عملی علیحدگی اور نشست کی جگہ*) کے تحت اعتراض نشست کا دفتر؛ یا
+      - **فورم:** **دفعہ 4.7** اور [سولہواں باب §5 فورم مقدمات: اندراج، نشستیں، ریکارڈ اور اعتراضات](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (*حیثیتی ریکارڈ کے اعتراضات*) کے تحت دائرہ اختیار والا فورم۔
+  - **پہلے شائع شدہ راستہ:** کیفیتی ریکارڈ کے شائع شدہ چیلنج راستے سے جانا [تنازع کی ترتیب](core_16.000_forum.md#dispute-sequencing) کے تحت معمول کا پہلا قدم ہے؛ اگر یہی راستہ متنازع، غائب، قبضے میں یا درکار ازالہ دینے سے قاصر ہو تو دائرۂ اختیار رکھنے والا فورم دستیاب ہے۔
+- **کون فیصلہ کرتا ہے:**
+  - **کون فیصلہ کرتا ہے:** شائع شدہ راستے سے جائے یا فورم کو، نگران اور مجاز اعتراض کا فیصلہ نہیں کرتے۔ اعتراض کی نشست کا دفتر یا فورم فیصلہ کرتا ہے۔
+  - **اعتراض تصحیح کی درخواست نہیں:** اعتراض تصحیح کی درخواست نہیں اور اسے منجمد نہیں کرتا۔ معترض کا بیان دعوے دار کی طرح *اندراج کنندہ کے بیانات مواد ہیں* اور **دفعہ 6.1** کے تحت تصدیق کا مواد ہے، تصدیق نہیں۔ کوئی فریق زیر التوا اعتراض کو پہلے سے تصدیق شدہ نسخہ درج کرنے یا روکنے کی وجہ نہیں بنا سکتا۔
+- **وقت اور خلا:**
+  - **وقت:** [سترھواں باب §5 بروقت حل، اہمیت کے درجے اور تاخیر مخالف نظم](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) اور [آرٹیکل XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*بروقت تصفیے اور تاخیر کی روک تھام کا معیار*) کے تحت درجوں کی مدت وصولی سے چلتی ہے۔
+  - **اعتراض کی نشست نامزد نہیں:** اعتراض سننے والا دفتر نامزد نہ ہو تو اعتراض ضائع نہیں ہوتا۔ یہ نظام یا ادارے کے منشور کا نقص ہے، **CI-6.205 §6** (*نظام اور ادارے کے منشور کے مندرجات، جائزہ اور تشکیل کا نمونہ*) خانہ ۱۰۔ نقص ریکارڈ پر لکھ کر اعتراض **دفعہ 4.7** کے تحت نگران فورم کو بھیجا جاتا ہے۔ راستہ نہ ہونے پر اعتراض بند کرنا [آرٹیکل XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*قابل اعتماد ہونے کی بنیاد*) اور **دفعہ 5.2** (*احتساب میں رکاوٹ*) کے تحت رکاوٹ ہے۔
 

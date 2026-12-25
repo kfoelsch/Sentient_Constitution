@@ -7,23 +7,23 @@
 
 <a id="76-conflicted-custodian-on-a-single-standing-record"></a>
 
-#### 7.6 Conflicted Custodian on a Single Standing Record
+#### 7.6 एका प्रस्थिति अभिलेखावरील हितसंबंध-संघर्षातील अभिरक्षक
 
-Sometimes the named custodian is excluded under *No self-custody* from one Standing Record, while still serving as custodian for the other Standing Records in the same chartered scope. The usual cause is that the claimant, the subject, or the challenger reports to the custodian. The exclusion covers that one Standing Record only, and lasts only as long as the conflict does. The answer is a substitute custodian for that Standing Record. The custodian does not simply step aside and leave the Standing Record waiting, and the custodian's other Standing Records do not move.
+कधी नामित अभिरक्षकाला *स्वतःकडे अभिरक्षण नाही* नुसार एका प्रस्थिति अभिलेखातून वगळले जाते, पण त्याच सनदी व्याप्तीतील इतर अभिलेखांचा तो अभिरक्षक राहतो. दावेदार, विषय किंवा आव्हानकर्ता अभिरक्षकाला अहवाल देतो, हे याचे नेहमीचे कारण असते. वगळणे फक्त त्या एका अभिलेखापुरते आणि संघर्ष अस्तित्वात असेपर्यंतच असते. त्या अभिलेखासाठी पर्यायी अभिरक्षक नेमणे हा उपाय आहे. अभिरक्षकाने बाजूला होऊन अभिलेख प्रलंबित ठेवू नये; त्याचे इतर अभिलेख स्थलांतरित होत नाहीत.
 
-- **The excluded custodian and custody:**
-  - **Excluded custodian:** The excluded custodian:
-    - **Logs:** the request and the conflict on the Standing Record under *Attributed entry* below.
-    - **Preserves:** the Standing Record and its evidence unchanged under [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation).
-    - **Keeps open:** the published challenge path.
-    - **Does not enter:** any new version of the Standing Record while the conflict lasts.
-  - **Where custody goes:** Custody of that Standing Record passes, with its full audit trail, to:
-    - **Named substitute:** the substitute Record-seat holder the System Charter, Institutional Charter, or Charter Role Map names for the system concerned (**CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 10; the **CI-6.205 §2** (*Functional Separation and Seat Placement*) substitute outside the control line).
-    - **None named:** the Backup Record Custodian ([§9.4 Backup Record Custodian](#94-backup-record-custodian)).
-    - **Backup Record Custodian cannot act:** the supervising forum under **section 4.7**. The forum either holds the Standing Record itself or designates a holder that passes the tests in [§7.10 Who May Hold a Standing-Record Seat](#710-who-may-hold-a-standing-record-seat).
-  - **Naming:** Whoever takes custody, whether a named substitute, the Backup Record Custodian, or the forum, is named on the Standing Record as the substitute custodian.
-- **Ending and misuse:**
-  - **When the conflict ends:** The interested party leaves the control line, or the Standing Record closes for its decision context. Custody may then return by a logged transfer under *Record custodian* above.
-  - **Entering anyway:** A custodian who keeps entering versions because they think the conflict is only a technicality commits the *No self-custody* failure. Whether a conflict is too small to matter is not the custodian's call to make.
-  - **Role map defect:** If an institution's Charter Role Map puts every custodian for a system inside the reporting line of the office that runs that system, the map has a defect under **CI-6.205 §2** (*Functional Separation and Seat Placement*) that the institution must correct. Until it does, the institution's Standing Records for that system go to a forum.
+- **वगळलेला नोंदपाल व ताबा:**
+  - **वगळलेला अभिरक्षक:**
+    - *नोंदवतो:* खालील *आरोपित नोंद* नुसार विनंती आणि हितसंबंध-संघर्ष प्रस्थिति अभिलेखात नोंदवतो.
+    - *जतन करतो:* [पुरावा जतन](definitions/transparency_and_audit.md#defo13-evidence-preservation) नुसार प्रस्थिति अभिलेख आणि त्याचे पुरावे अपरिवर्तित राखतो.
+    - *खुला ठेवतो:* प्रकाशित आव्हान मार्ग खुला ठेवतो.
+    - *नोंद करत नाही:* संघर्ष असेपर्यंत प्रस्थिति अभिलेखाची कोणतीही नवीन आवृत्ती नोंदवत नाही.
+  - **अभिरक्षण कुठे जाते:** पूर्ण लेखापरीक्षण-मागोव्यासह त्या प्रस्थिति अभिलेखाचे अभिरक्षण पुढीलकडे जाते:
+    - **नामनिर्दिष्ट पर्याय:** संबंधित प्रणालीसाठी प्रणाली सनद, संस्था सनद किंवा सनद भूमिका नकाशाने नामनिर्दिष्ट केलेला पर्यायी नोंद स्थानधारक (**CI-6.205 §6** (*प्रणाली व संस्था सनदेची सामग्री, पुनरावलोकन व निर्मिती नमुना*) क्षेत्र १०; **CI-6.205 §2** (*कार्यात्मक विभाजन व स्थान नियुक्ती*) नुसार नियंत्रण साखळीबाहेरील पर्याय).
+    - **नाव नाही:** पर्यायी नोंदपाल ([§9.4 पर्यायी नोंदपाल](#94-backup-record-custodian)).
+    - **पर्यायी नोंदपाल काम करू शकत नाही:** **विभाग 4.7** अंतर्गत पर्यवेक्षक मंच. मंच स्वतः नोंद ठेवतो किंवा [§7.10 स्थान नोंदीचे स्थान कोण धारण करू शकतो](#710-who-may-hold-a-standing-record-seat) मधील चाचण्या उत्तीर्ण धारक नेमतो.
+  - **नामनिर्देश:** नामित पर्याय, Backup Record Custodian किंवा मंच — जो कोणी अभिरक्षण घेतो त्याला प्रस्थिति अभिलेखावर पर्यायी अभिरक्षक म्हणून नामित केले जाते.
+- **समाप्ती व गैरवापर:**
+  - **संघर्ष संपल्यावर:** हितसंबंधी पक्ष नियंत्रण साखळी सोडतो, किंवा निर्णय-संदर्भासाठी अभिलेख बंद होतो. वरच्या *अभिलेख अभिरक्षक* नुसार नोंदवलेल्या हस्तांतरणाने अभिरक्षण परत जाऊ शकते.
+  - **तरीही नोंद करणे:** संघर्ष केवळ तांत्रिक बाब आहे असे समजून आवृत्त्या नोंदवत राहणारा अभिरक्षक *स्वतःकडे अभिरक्षण नाही* या नियमाचे उल्लंघन करतो. संघर्ष महत्त्वाचा नाही इतका लहान आहे का, हे ठरवणे अभिरक्षकाचे काम नाही.
+  - **भूमिका नकाशातील दोष:** संस्थेच्या सनद भूमिका नकाशात प्रणालीचे सर्व नोंदपाल ती चालवणाऱ्या कार्यालयाच्या अहवाल साखळीत असल्यास नकाशात **CI-6.205 §2** (*कार्यात्मक विभाजन व स्थान नियुक्ती*) अंतर्गत दोष आहे व संस्थेने तो दुरुस्त करावा. तोपर्यंत त्या प्रणालीच्या संस्थेच्या नोंदी मंचाकडे जातात.
 

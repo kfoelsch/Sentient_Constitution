@@ -7,21 +7,21 @@
 
 <a id="81-recorder-statements-are-inputs"></a>
 
-#### 8.1 Recorder Statements Are Inputs
+#### 8.1 گفته‌های ثبت‌کننده ورودی‌اند
 
-What a prior recorder says after the fact is weighed on these terms:
+گفتهٔ ثبت‌کنندهٔ پیشین پس از واقعه با این شرایط سنجیده می‌شود:
 
-**Who speaks and who decides:**
+**چه کسی سخن می‌گوید و چه کسی تصمیم می‌گیرد:**
 
-- **Prior recorder is a witness:** A later statement by the sentient or office that opened, verified, or previously held a Standing Record — supporting or refuting a claimed contribution, an alleged omission, or a contest — enters the Standing Record as verification material under **section 6.1** and passes the same verified-input gate as any other input. The prior recorder is a witness to the Standing Record, not its judge.
-- **Support, refutation, agreement:** A prior recorder's support does not by itself verify a contribution; their refutation does not by itself disprove one; their agreement with the subject or with a challenger settles nothing on its own.
-- **Availability:** A prior recorder's availability or unavailability neither freezes nor completes the Standing Record: where a prior recorder cannot be reached, the Standing Record says so and proceeds on the remaining verified materials.
-- **Who decides the weight:** How much a recorder statement weighs is a Subcores 3-A to 3-C question for the verify seat, not a custody question.
+- **ثبت‌کنندهٔ پیشین شاهد است:** گفتهٔ بعدی موجود یا دفتری که سابقه را گشوده، تأیید یا پیش‌تر نگهداری کرده است، در تأیید یا رد مشارکت ادعایی، حذف ادعایی یا اعتراض، طبق **بخش 6.1** به عنوان مادهٔ راستی‌آزمایی وارد سابقه می‌شود و از همان دروازهٔ ورودی تأییدشدهٔ دیگر ورودی‌ها می‌گذرد. ثبت‌کنندهٔ پیشین شاهد سابقه است، نه داور آن.
+- **تأیید، رد و موافقت:** تأیید ثبت‌کنندهٔ پیشین به‌تنهایی مشارکت را راستی‌آزمایی نمی‌کند؛ رد او به‌تنهایی آن را بی‌اعتبار نمی‌کند؛ موافقت او با موضوع یا معترض نیز به‌تنهایی چیزی را فیصله نمی‌دهد.
+- **در دسترس بودن:** در دسترس بودن یا نبودن ثبت‌کنندهٔ پیشین نه سابقهٔ جایگاه را منجمد می‌کند و نه به تکمیل آن می‌انجامد: هرگاه نتوان به ثبت‌کنندهٔ پیشین دسترسی یافت، سابقهٔ جایگاه این موضوع را می‌گوید و بر پایهٔ مواد راستی‌آزمایی‌شدهٔ باقی‌مانده پیش می‌رود.
+- **چه کسی وزن را تعیین می‌کند:** وزن گفتهٔ ثبت‌کننده پرسشی برای جایگاه تأیید طبق زیربخش‌های 3-A تا 3-C است و به نگهداری مربوط نیست.
 
-**How a statement is weighed:**
+**گفته چگونه سنجیده می‌شود:**
 
-- **Good faith and accuracy:** The verifying authority reads a recorder statement as offered in [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith) absent contrary indication, but good faith goes to candour, not to accuracy; accuracy is established by corroboration under [Subcore 3-C §7 Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
-- **Corroborated statements:** A statement that agrees with contemporaneous logs, prior versions, audits, or independent validation carries the weight of those materials.
-- **Statements that stand alone:** A statement that stands alone is an attestation and does not by itself carry the burden. A statement from a claimant, subject, challenger, or an office in their control line is self-attestation for that purpose.
-- **Statements explaining an omission:** Where the statement explains *why* the Standing Record was left as it was — as when a prior recorder says an item was omitted because it had not been verified — it is evidence of the Standing Record's state at that time and of what was unverified then; it does not decide whether the omitted fact has since been verified, which the verify seat answers on the present materials.
+- **حسن نیت و دقت:** مرجع راستی‌آزماینده اظهارات ثبت‌کننده را در نبود نشانه‌ای خلاف آن با فرض [حسن نیت](definitions/truth_and_publication.md#defa-i4-good-faith) می‌خواند؛ اما حسن نیت به صراحت مربوط است، نه دقت. دقت با تأیید متقابل طبق [فصل چهارم §۵ معیار شواهد انطباق](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) احراز می‌شود.
+- **اظهاراتِ تأییدشده:** اظهاری که با گزارش‌های هم‌زمان، نسخه‌های پیشین، ممیزی‌ها یا اعتبارسنجی مستقل سازگار باشد، به اندازهٔ همان مواد وزن دارد.
+- **اظهاراتِ تنها:** اظهاری که تنها بماند، گواهی است و به‌تنهایی بار اثبات را برنمی‌دارد. برای این منظور، اظهارات مدعی، موضوع، معترض یا دفتری در خط کنترل آنان، خودگواهی محسوب می‌شود.
+- **اظهاراتی که ترک‌فعل را توضیح می‌دهند:** هرگاه اظهارات توضیح دهد *چرا* سابقهٔ جایگاه به همان شکل باقی مانده است — مثلاً ثبت‌کنندهٔ پیشین بگوید موردی به‌دلیل راستی‌آزمایی‌نشدن حذف شده — این اظهارات شاهدی بر وضعیت سابقهٔ جایگاه در آن زمان و بر آن چیزی است که آن زمان راستی‌آزمایی نشده بود؛ اما تعیین نمی‌کند که آیا واقعیت حذف‌شده از آن زمان تاکنون راستی‌آزمایی شده است یا نه. کرسی راستی‌آزمایی بر پایهٔ مواد کنونی به این پرسش پاسخ می‌دهد.
 

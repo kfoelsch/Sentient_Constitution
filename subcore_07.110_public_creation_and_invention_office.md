@@ -52,15 +52,20 @@ Subcore 7-K is the constitutional owner of **unified public registration of expr
   - examines functional claims for disclosure sufficiency, [Prior Art](definitions/markets_incentives_innovation.md#defi-i12-prior-art), non-obviousness, and the expressive-or-functional boundary, and runs an open prior-art submission and re-examination channel (§5 *Functional Works Examination, Prior Art, and Disclosure Registry*);
   - publishes and maintains LEQU-based open-licensing fee schedules and honors voluntary inventor reductions or waivers (§6 *Open-Licensing Fee Schedules*);
 - **Its limits and checks:**
-  - works within firm limits on its power (§7 *Limits on Its Power*);
-  - works with the other offices without being under any of them (§8 *Working with the Other Offices*); and
-  - keeps its public registry open, tracks its own accuracy against challenges, and answers to independent audit and forum review (§9 *Records, Audit, and Challenge*).
+  - stays within the limits listed below;
+  - works with the other offices without being under any of them (§7 *Working with the Other Offices*); and
+  - keeps its public registry open, tracks its own accuracy against challenges, and answers to independent audit and forum review (§8 *Records, Audit, and Challenge*).
 
-**Out of scope:** The office does not:
+**Out of scope:** The office registers, examines, and publishes. It does not:
 
-- **Gatekeep:** block, delay, or require prior approval for creating, publishing, repairing, researching, or experimenting;
-- **Judge or punish:** adjudicate infringement or issue injunctions, fines, or sanctions;
-- **Enclose the unprotectable:** grant exclusion over raw algorithms, mathematical methods, abstract ideas, game rules, or undisclosed secrets; or
+- **Stand in the way of creation:**
+  - **Gatekeep:** block, delay, or require prior approval for creating, publishing, sharing, repairing, researching, or experimenting with any expressive or functional work; or
+  - **Narrow always-open uses:** let a registration, an examination decision, or a fee schedule narrow or price out repair, safety work, interoperability, archiving, research, education, or migration under **Article XXIII-F** (*Inventions, Processes, and Functional Systems*), or interfere with an independent prior user's continued use;
+- **Judge or punish:** decide infringement disputes, order injunctions, seize goods, impose fines, or sanction claimants or users. It refers the documented record of these to the relevant [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) or [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums):
+  - suspected intentional withholding of known prior art;
+  - fraudulent filings; and
+  - refusals to honor open-licensing duties;
+- **Enclose the unprotectable:** grant exclusion over raw algorithms, mathematical methods, abstract ideas, game rules and mechanics, undisclosed secrets, or verified [Prior Art](definitions/markets_incentives_innovation.md#defi-i12-prior-art); or
 - **Fund:** fund inventions or operate public buyouts.
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
@@ -198,7 +203,7 @@ To administer [Article XXIII-F](core_04.030_rights_part_d.md#article-xxiii-f-inv
   - **Disclosure-sufficiency check:** no functional exclusion right is granted unless the public disclosure is clear and complete enough for an independent qualified practitioner to understand, audit, and reproduce the work. Undisclosed secrets earn no exclusion right.
   - **Prior-art search and novelty examination:** before granting any functional claim, the office examines material novelty and non-obviousness against [Prior Art](definitions/markets_incentives_innovation.md#defi-i12-prior-art):
     - **Where it searches:** technical literature, public repositories, open standards, and traditional, Indigenous, and community-held knowledge records.
-    - **The claimant's duty:** the office requires each claimant to disclose all known relevant prior art. Intentional withholding voids the exclusion claim. A suspected case is referred under §7 (*Limits on Its Power*).
+    - **The claimant's duty:** the office requires each claimant to disclose all known relevant prior art. Intentional withholding voids the exclusion claim. A suspected case is referred to a forum, as §1 (*Purpose, Role, and Scope*) states.
   - **Categorical exclusions enforced upfront:** the office rejects any claim that seeks exclusion over raw algorithms, mathematical methods, abstract ideas, game rules and mechanics, or foundational scientific knowledge.
 - **After grant:**
   - **Open prior-art submission and re-examination:** any sentient or community may submit prior art, before grant or at any time after grant, through a free, accessible public channel.
@@ -241,32 +246,8 @@ To administer [Article XXIII-G](core_04.030_rights_part_d.md#article-xxiii-g-ope
 - **Voluntary inventor reductions and waivers:** an inventor or lawful right-holder may at any time file a binding notice that sets a lower fee, including one below 1%, or waives fees altogether and dedicates the work to open access. The office publishes the reduction or waiver immediately in the registry.
 - **Equal terms and periodic updates:** the published schedule applies equally to all users in comparable circumstances and updates on a published cadence as verified beneficiary breadth or contribution evidence changes.
 
-<a id="7-limits-on-its-power"></a>
-### 7. Limits on Its Power
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
-- Read with: [Article XXIII-F](core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*).
-
-</details>
-
-<br>
-
-*In plain terms: this office registers, examines, and publishes. It never censors creators, never blocks repair or research, never decides infringement lawsuits, and never fines anyone.*
-
-The office works within these firm limits:
-
-- **No gatekeeping on creation or publication:** it cannot block, delay, or require prior approval for creating, publishing, sharing, or experimenting with any expressive or functional work.
-- **No restriction of always-open uses:** no registration, examination decision, or fee schedule may narrow or price out repair, safety work, interoperability, archiving, research, education, or migration under **Article XXIII-F** (*Inventions, Processes, and Functional Systems*), nor interfere with an independent prior user's continued use.
-- **No adjudication or enforcement:** it cannot decide infringement disputes, order injunctions, seize goods, impose fines, or sanction claimants or users.
-  - **What it refers:** suspected intentional withholding of known prior art, fraudulent filings, and refusals to honor open-licensing duties.
-  - **Where it goes:** the office refers the documented record to the relevant [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) or [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
-- **No enclosure of unprotectable subject matter:** it has no authority to grant exclusion over raw algorithms, mathematical methods, abstract ideas, game rules and mechanics, or verified [Prior Art](definitions/markets_incentives_innovation.md#defi-i12-prior-art).
-
-<a id="8-working-with-the-other-offices"></a>
-### 8. Working with the Other Offices
+<a id="7-working-with-the-other-offices"></a>
+### 7. Working with the Other Offices
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -288,8 +269,8 @@ The offices are equals, none is under another, and each Independent Body among t
 - **System and institutional certification bodies:** where a functional work becomes a **Class A**, **Class B**, or **Class C** dependency-critical system under [Chapter Eight](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) or [Chapter Nine](core_09.000_institutional_alignment_certification_evaluation.md#chapter-nine-institutional-alignment-certification), this office exchanges classification notices and updates the claim's tightening or reassessment status in the registry.
 - **The Public Audit Office:** [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) may verify this office's accounts, examination backlogs, and fee-schedule compliance figures where consequences turn on them. It does not direct technical examination decisions.
 
-<a id="9-records-audit-and-challenge"></a>
-### 9. Records, Audit, and Challenge
+<a id="8-records-audit-and-challenge"></a>
+### 8. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -325,8 +306,8 @@ For this office:
   - **Capture or conflict:** before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) where capture, conflict, or procedural violation is alleged.
 - **Scaling:** a shared office keeps its independence from filing fees and its open prior-art channel.
 
-<a id="10-statistical-process-control"></a>
-### 10. Statistical Process Control
+<a id="9-statistical-process-control"></a>
+### 9. Statistical Process Control
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 

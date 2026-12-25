@@ -7,12 +7,12 @@
 
 <a id="46-stage-boundary"></a>
 
-#### 4.6 Stage Boundary
+#### 4.6 దశల సరిహద్దు
 
-The stages of a Standing Record stay separate:
+స్థితి రికార్డు దశలు వేరుగా ఉంటాయి:
 
-- Question 1 records verified facts; Question 2 measures them.
-- A Standing Record may open once its verified factual basis is complete even if Question 2 measurement is still pending.
-- Until measurement occurs, the Question 2 fields must say that they are pending rather than imply a slot or category.
-- The Standing Record must not state or apply a Question 3 **standing effect**.
+- ప్రశ్న 1 ధ్రువీకరించిన వాస్తవాలను నమోదు చేస్తుంది, ప్రశ్న 2 వాటిని కొలుస్తుంది.
+- ధ్రువీకరించిన వాస్తవ ఆధారం పూర్తయినప్పుడు ప్రశ్న 2 కొలత పెండింగ్‌లో ఉన్నా స్థితి రికార్డు తెరవవచ్చు.
+- కొలత జరిగేవరకు ప్రశ్న 2 క్షేత్రాలు పెండింగ్ అని చెప్పాలి, స్థాయి లేదా వర్గాన్ని సూచించకూడదు.
+- స్థితి రికార్డు ప్రశ్న 3 **స్థితి ప్రభావాన్ని** పేర్కొనకూడదు లేదా వర్తింపజేయకూడదు.
 

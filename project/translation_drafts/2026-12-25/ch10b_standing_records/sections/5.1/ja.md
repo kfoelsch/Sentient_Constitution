@@ -7,12 +7,12 @@
 
 <a id="51-contribution-event-types"></a>
 
-#### 5.1 Contribution Event Types
+#### 5.1 貢献の出来事類型
 
-**Qualification rule:** A claimed contribution counts only when it is traceable, non-externalized, and consistent with the operative Constitution as a whole.
+**適格規則：** 主張された貢献は追跡可能で、害を外部化せず、施行中の憲法全体に整合する場合にのみ数える。
 
-- Externalized harms, coercive dependencies, Rights-Floor narrowing, or concealed burdens may disqualify or limit the claimed contribution.
-- A claimed contribution does not offset a separate violation finding.
+- 外部化された害、強制的依存、権利下限の縮小、隠れた負担は、主張された貢献を不適格または限定し得る。
+- 主張された貢献は別の違反認定を相殺しない。
 
-The table of common routes of verified help, with the Tetrad legs and aims each bears on, is in [Subcore 10-A §3.1 Contribution Event Types](subcore_10.010_standing_record_event_types_fields_custody.md#31-contribution-event-types). More than one route may apply to the same Standing Record.
+検証済みの助けの一般的経路と、それぞれに関わる四柱と目的の表は[Subcore 10-A §3.1 Contribution Event Types](subcore_10.010_standing_record_event_types_fields_custody.md#31-contribution-event-types)にある。同じ記録に複数の経路が該当し得る。
 

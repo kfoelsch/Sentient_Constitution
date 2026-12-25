@@ -7,24 +7,24 @@
 
 <a id="71-separation-of-duties"></a>
 
-#### 7.1 Separation of Duties
+#### 7.1 Pemisahan Tugas
 
-This applies [Chapter Six §3 *Four-Seat Constitutional Requirement*](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) to Standing Records. Four duties touch every Standing Record, and each is a separate seat on the same Standing Record:
+Ini menerapkan [Bab Enam §3 *Ketentuan Konstitusional Empat Posisi*](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) pada Catatan Status. Empat tugas menyentuh setiap catatan dan masing-masing merupakan posisi terpisah pada catatan yang sama:
 
-| Duty | What it is | Seat under [Subcore 6-A §3.1 Required Seat Placement on the Charter Role Map](subcore_06.010_constitutional_lanes.md#31-required-seat-placement-on-the-charter-role-map) |
+| Tugas | Artinya | Posisi menurut [Subkor 6-A §3.1 Penempatan Posisi Wajib pada Peta Peran Piagam](subcore_06.010_constitutional_lanes.md#31-required-seat-placement-on-the-charter-role-map) |
 | --- | --- | --- |
-| **Request** | asking that a Standing Record be opened, corrected, expired, or superseded, including the subject's or a claimant's own request | **Initiating seat** (the office running the system, or the requesting party on its own request, which needs no institution to do so) |
-| **Verify** | establishing the factual basis under Subcores 3-A to 3-C to the **section 4.5** gate — the record-opening authority's act | **Verify-or-Authorize seat** |
-| **Enter and hold** | writing the version under **section 6.4**, holding the Standing Record, publishing the challenge path — the record custodian's act | **Record seat** |
-| **Contest** | hearing a challenge to the Standing Record and setting it aside, correcting it, or confirming it under **section 4.7** | **Contest seat** |
+| **Permintaan** | meminta pembukaan, koreksi, pengakhiran, atau penggantian catatan, termasuk permintaan subjek atau pengklaim sendiri | **Posisi Pemrakarsa** (kantor pengelola sistem atau pihak yang meminta sendiri tanpa perlu lembaga) |
+| **Verifikasi** | menetapkan dasar faktual menurut 3-A hingga 3-C sampai gerbang **bagian 4.5**, tindakan otoritas pembuka | **Posisi Verifikasi atau Otorisasi** |
+| **Memasukkan dan menyimpan** | menulis versi menurut **bagian 6.4**, menyimpan catatan dan menerbitkan jalur gugatan, tindakan kustodian | **Posisi Catatan**
+| **Menggugat** | mendengar gugatan dan mengesampingkan, mengoreksi, atau mengukuhkan catatan menurut **bagian 4.7** | **Posisi Gugatan**
 
-Merged hosting is limited as follows (see [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)):
+Penggabungan kustodi dibatasi sebagai berikut (lihat [Bab Delapan §7 Penskalaan proporsional dan kustodi gabungan](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)):
 
-- **Seats held apart:**
-  - **Sharing a seat:** No office holds two of these seats on the same Standing Record unless the institution has published a merged-hosting safeguard for that pairing under **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*) and **CI-6.205 §2** (*Functional Separation and Seat Placement*) that is auditable and contestable.
-  - **Never merged:** No office ever both verifies and enters the same Standing Record, or both verifies and hears the contest of it.
-  - **The operator never verifies:** The office that runs the system a Standing Record concerns holds the Initiating seat for that system and therefore never verifies Standing Records about it.
-- **Exceptions and stakes:**
-  - **Merging is the exception:** Merged hosting under a published safeguard is a class-scaled exception for small adopters, not the default.
-  - **High stakes:** Where the material stake or system class is high, the seats are separate offices.
+- **Pemisahan posisi:**
+  - **Berbagi posisi:** Tidak ada kantor memegang dua posisi pada catatan yang sama kecuali lembaga telah menerbitkan pengamanan pengelolaan gabungan bagi pasangan itu menurut **CJS-3.125 §11** (*Akuntabilitas: Ketentuan Wewenang Terdistribusi dan Proporsional*) dan **CI-6.205 §2** (*Pemisahan Fungsional dan Penempatan Posisi*) yang dapat diaudit dan digugat.
+  - **Tidak pernah digabung:** Tidak ada kantor yang boleh sekaligus memverifikasi dan memasukkan Catatan Status yang sama, atau sekaligus memverifikasi dan memeriksa gugatannya.
+  - **Operator tidak pernah memverifikasi:** Kantor yang menjalankan sistem yang menjadi subjek catatan memegang posisi Pemrakarsa bagi sistem itu sehingga tidak pernah memverifikasi Catatan Status tentangnya.
+- **Pengecualian dan besarnya dampak:**
+  - **Penggabungan adalah pengecualian:** Kustodi gabungan berdasarkan perlindungan yang diterbitkan merupakan pengecualian berskala kelas bagi pengadopsi kecil, bukan pilihan bawaan.
+  - **Taruhan tinggi:** Jika taruhan material atau kelas sistem tinggi, kursi-kursi tersebut merupakan kantor yang terpisah.
 
