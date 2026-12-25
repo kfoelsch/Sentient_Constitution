@@ -174,22 +174,22 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XXVII-B: Counter-Espionage Scope and Pre-Crisis Protocols](core_04.040_rights_part_e.md#article-xxvii-b-counter-espionage-scope-and-pre-crisis-protocols) | 19/19 | drafted_unreviewed |
 | [Article VII-C: Health Crisis and Involuntary-Intervention Floor](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) | 19/19 | drafted_unreviewed |
 | [Article XXVI-A: Use of Force, Armed Conflict, and Military-Power Limits](core_04.040_rights_part_e.md#article-xxvi-a-use-of-force-armed-conflict-and-military-power-limits) | 19/19 | drafted_unreviewed |
+| [Article XVII: Right to Reliable and Trustworthy Systems](core_04.030_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems) | 19/19 | drafted_unreviewed |
+| [Article XVIII: Audit, Transparency, and Independent Verification](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) | 19/19 | drafted_unreviewed |
+| [Article XVII-D: Incentive-Alignment Constraint](core_04.030_rights_part_d.md#article-xvii-d-incentive-alignment-constraint) | 19/19 | drafted_unreviewed |
+| [Article XI-C: Hard Content](core_04.020_rights_part_c.md#article-xi-c-hard-content) | 19/19 | drafted_unreviewed |
+| [Article XV-D: Oath of Office and Stewardship](core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) | 19/19 | drafted_unreviewed |
+| [Article XXVI: Use of Force, Military Power, and Autonomous Coercive Systems](core_04.040_rights_part_e.md#article-xxvi-use-of-force-military-power-and-autonomous-coercive-systems) | 19/19 | drafted_unreviewed |
+| [Article XXVII-C: Counter-Espionage Investigation Thresholds, Risk Profiles, and Vetting](core_04.040_rights_part_e.md#article-xxvii-c-counter-espionage-investigation-thresholds-risk-profiles-and-vetting) | 19/19 | drafted_unreviewed |
+| [Article XXVII-D: Counter-Espionage Suspects, Operations, and Investigation Review](core_04.040_rights_part_e.md#article-xxvii-d-counter-espionage-suspects-operations-and-investigation-review) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
 | Source section | Coverage | Status |
 | --- | ---: | --- |
-| [Article XI-C: Hard Content](core_04.020_rights_part_c.md#article-xi-c-hard-content) | 0/19 | needs_comparison |
-| [Article XV-D: Oath of Office and Stewardship](core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) | 0/19 | needs_comparison |
 | [Article XVI-B: Conflicts of Interest, Gifts, and Benefits](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) | 0/19 | needs_comparison |
-| [Article XVII: Right to Reliable and Trustworthy Systems](core_04.030_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems) | 0/19 | needs_comparison |
-| [Article XVII-D: Incentive-Alignment Constraint](core_04.030_rights_part_d.md#article-xvii-d-incentive-alignment-constraint) | 0/19 | needs_comparison |
-| [Article XVIII: Audit, Transparency, and Independent Verification](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) | 0/19 | needs_comparison |
-| [Article XXVI: Use of Force, Military Power, and Autonomous Coercive Systems](core_04.040_rights_part_e.md#article-xxvi-use-of-force-military-power-and-autonomous-coercive-systems) | 0/19 | needs_comparison |
 | [Article XXVI-B: Autonomous Lethal Systems and Autonomous Coercion Tools](core_04.040_rights_part_e.md#article-xxvi-b-autonomous-lethal-systems-and-autonomous-coercion-tools) | 0/19 | needs_comparison |
 | [Article XXVII: Security, Intelligence, Covert Power, and Counter-Espionage](core_04.040_rights_part_e.md#article-xxvii-security-intelligence-covert-power-and-counter-espionage) | 0/19 | needs_comparison |
-| [Article XXVII-C: Counter-Espionage Investigation Thresholds, Risk Profiles, and Vetting](core_04.040_rights_part_e.md#article-xxvii-c-counter-espionage-investigation-thresholds-risk-profiles-and-vetting) | 0/19 | needs_comparison |
-| [Article XXVII-D: Counter-Espionage Suspects, Operations, and Investigation Review](core_04.040_rights_part_e.md#article-xxvii-d-counter-espionage-suspects-operations-and-investigation-review) | 0/19 | needs_comparison |
 
 Changed source sections are marked `refresh_needed`; their previous drafts are retained as historical material and do not count as current-revision coverage.
 
