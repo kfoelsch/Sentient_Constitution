@@ -28,7 +28,7 @@ We have built **surveillance capitalism**: radical transparency for the vulnerab
 
 It is time to flip the glass—to move **from surveillance capitalism to the surveillance of capitalism**, and of every high-stake system that governs sentient life, whether private, public, human, or AI.
 
-To be clear: this is not a call for a police state watching citizens. It is the opposite. It is **upward legibility**:
+To be clear: this is not a call for a police state watching citizens. It is the opposite. It is **upward transparency**:
 
 - **Privacy for sentients.** Personal lives, private records, and vulnerable disclosures stay protected.
 - **Glass walls for power.** Systems with real power over others must publish what they do, who runs them, how they are funded, what their rules are, and what happens when they fail—in records that independent reviewers can actually audit.
@@ -43,11 +43,11 @@ Looking at our systems is only half the battle. The other half is **what we choo
 
 Today, public debate revolves around a handful of headline numbers—**GDP, unemployment, and inflation**. Those gauges are wildly inadequate to capture the lived reality of the average sentient. A country can post rising GDP while households drown in stress, communities hollow out, and basic dignity erodes. Worse, those metrics routinely ignore massive externalities—**pollution, greenhouse gas emissions, ecological collapse, and existential risks**—or even count the cleanup of preventable disasters as "growth."
 
-The result is **SNAFU**—a world where the official dashboard reads *Situation Normal* while sentients and the biosphere absorb compounding harm.
+Bad metrics are not a harmless blind spot. They are one of the main pillars propping up our existing, unaccountable priesthood. When the official scoreboard hides harm and omits externalities, incumbents can point to green numbers on a chart while ordinary sentients feel the squeeze. Better, open metrics invert that dynamic: they give everyone an honest baseline, expose cost-shifting early, and force institutions to answer for real outcomes rather than convenient proxies.
+
+Under today's gauges, the result is **SNAFU**—a world where the official dashboard reads *Situation Normal* while sentients and the biosphere absorb compounding harm.
 
 We can do better. When we start measuring the indicators that actually reflect sentient wellbeing and long-term survival—real flourishing, health, safety, time returned, ecological integrity, and systemic risk—we can move **from SNAFU to SNAFA**: ***Situation Normal: All Fully Aligned***.
-
-Bad metrics are not a harmless blind spot. They are one of the main pillars propping up our existing, unaccountable priesthood. When the official scoreboard hides harm and omits externalities, incumbents can point to green numbers on a chart while ordinary sentients feel the squeeze. Better, open metrics invert that dynamic: they give everyone an honest baseline, expose cost-shifting early, and force institutions to answer for real outcomes rather than convenient proxies.
 
 ---
 
