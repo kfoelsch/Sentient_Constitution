@@ -147,7 +147,7 @@ The office publishes guidance under the three subsections below.
 
 The office publishes learning frameworks that every guide and test builds on:
 
-- **What they cover:** what a learner should be able to do, stage by stage, for the core capabilities of [Article IV-B](core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*) and for any other field the office's published plan takes up. One framework, built with the Public Health Office, covers mental health, relationships, and environments under [Subcore 7-Y §8.5 Mental Health Education](subcore_07.250_public_health_office.md#85-mental-health-education);
+- **What they cover:** what a learner should be able to do, stage by stage, for the core capabilities of [Article IV-B](core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*) and for any other field the office's published plan takes up. One framework, built with the Public Health Office, covers mental health, relationships, and environments under [Subcore 7-Y §9 Mental Health Education](subcore_07.250_public_health_office.md#9-mental-health-education);
 - **Evidence and confidence:** each framework and method it recommends states its evidence and how sure the office is, using the ratings of the Public Research Evaluation Office where they exist;
 - **Open to all:** every framework, guide, and practice material is free and open for anyone to use, adapt, translate, and share; and
 - **Revised in public:** a draft change is published for comment before it takes effect, with a reasoned answer to the comments.

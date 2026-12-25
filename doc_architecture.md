@@ -1750,14 +1750,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
 
-**Two thousand three hundred and ninety-sixth move (Move the small-business rule and the published domain map from Subcore 8-A to Subcore 9-A, custodian, asked in session, 2026-12-25, wording only).** The custodian asked to move both to the Institutional Alignment Certification (IAC) subcore, because both are about what organizations do, and to leave the ordinary examples in Subcore 8-A:
-
-- **Subcore 9-A:** the old Subcore 8-A §10 is now [§8](subcore_09.010_institution_class_evaluation_items.md#8-small-businesses-routine-decisions-and-policy-once-rule) (*Small Businesses: Routine Decisions and Policy-Once Rule*), and the old §11.1 is now [§9](subcore_09.010_institution_class_evaluation_items.md#9-published-domain-map) (*Published Domain Map*), with subsections for what the map is for and which entries to publish.
-- **Subcore 8-A:** the old §11.2 is now the closing section, §10 (*Ordinary Application Examples*).
-- **Links:** every link follows.
-
-No rule changed.
-
 **Two thousand three hundred and ninety-seventh move (Split the personal-services example in Subcore 8-A §10 into sub-bullets, custodian, asked in session, 2026-12-25, wording only).** The custodian asked for sub-bullets. In [Subcore 8-A §10](subcore_08.010_system_classification.md#10-ordinary-application-examples) (*Ordinary Application Examples*), the item on in-person personal services now has separate items for the systems covered, the presumption, and where it applies most strongly. No rule changed.
 
 **Two thousand three hundred and ninety-eighth move (Rewrite the event-markets example in Subcore 8-A §10 in plain words, custodian, asked in session, 2026-12-25, wording only).** The custodian asked for wording that an average reader can follow. In [Subcore 8-A §10](subcore_08.010_system_classification.md#10-ordinary-application-examples) (*Ordinary Application Examples*), the item on contingent claims is now titled *Betting and event markets*. It names the systems covered with everyday examples, says in a few words what each of the four reviews looks at, and says that odds are not proof. No rule changed.
@@ -1892,7 +1884,7 @@ Committed.
 
 **Two thousand four hundred and forty-first move (Mental health education, custodian, asked in session, 2026-12-25, new rules).** Everyone can learn the signs of common mental-health conditions, how denial and similar defenses work, how conditioning shapes daily life and learning, what assault and sexual assault do to a sentient, and how to tell healthy relationships and environments from harmful ones.
 
-- **[Subcore 7-Y §8.5 Mental Health Education](subcore_07.250_public_health_office.md#85-mental-health-education):** new subsection on what everyone can learn, how it reaches everyone, and how it stays safe. It diagnoses no one, and it may not be used to dismiss a disagreement as denial or illness.
+- **[Subcore 7-Y §9 Mental Health Education](subcore_07.250_public_health_office.md#9-mental-health-education):** new subsection on what everyone can learn, how it reaches everyone, and how it stays safe. It diagnoses no one, and it may not be used to dismiss a disagreement as denial or illness.
 - **[Article IV-B](core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*):** adds mental-health and relationship literacy to the core capabilities.
 - **[Subcore 7-V §4.1 Open Frameworks](subcore_07.220_public_education_office.md#41-open-frameworks) and §8 (*Working with Other Bodies*):** the two offices build one framework together.
 
@@ -1905,5 +1897,7 @@ Committed.
 **Two thousand four hundred and forty-fourth move (Schools, colleges, and universities named, custodian, asked in session, 2026-12-25, wording only).** [Subcore 7-Y §8.2 Removing Barriers](subcore_07.250_public_health_office.md#82-removing-barriers) and §8.5 (*Mental Health Education*) now name schools, colleges, and universities among the places of learning they reach. Committed.
 
 **Two thousand four hundred and forty-fifth move (Shared rules for body and mind, custodian, asked in session, 2026-12-25, scope stated).** [Subcore 7-Y §8 Preventive Care and Mental Health](subcore_07.250_public_health_office.md#8-preventive-care-and-mental-health) now says that §§8.1 to 8.3 apply in full to physical and mental health, and that §§8.4 and 8.5 add what mental health needs beyond that. Community programs (§8.3) list areas for the body and for the mind, and community health workers are trained to notice both. Committed.
+
+**Two thousand four hundred and forty-sixth move (Mental health education becomes a top-level section, custodian, asked in session, 2026-12-25, structure only).** [Subcore 7-Y §9 Mental Health Education](subcore_07.250_public_health_office.md#9-mental-health-education) was §8.5. It has four subsections: the mind and the body, relationships and environments, how it reaches everyone, and how it stays safe. Old §§9 to 13 are now §§10 to 14. Committed.
 
 **Next file:** [README.md](README.md)

@@ -45,15 +45,16 @@ Subcore 7-Y is the constitutional owner of **population health monitoring and ea
 - **Its watch and advice:**
   - watches population health and warns early (§4 *Watching Population Health*);
   - publishes the preventive measures schedule, and sets and certifies the thresholds that start and end a public health emergency, and advises while one lasts (§5 *Emergency Thresholds*); and
-  - publishes everyday health guidance (§9 *Public Guidance*);
+  - publishes everyday health guidance (§10 *Public Guidance*);
 - **Its services:**
   - buys, stores, and distributes vaccines and other medical countermeasures (§6 *Vaccines and Countermeasures*);
-  - keeps essential medicines affordable and in supply (§7 *Affordable Medicines*); and
-  - puts preventive care first, removes barriers to it, runs community health programs, gives mental health equal footing, and teaches everyone about it (§8 *Preventive Care and Mental Health*);
+  - keeps essential medicines affordable and in supply (§7 *Affordable Medicines*);
+  - puts preventive care first, removes barriers to it, runs community health programs, and gives mental health equal footing (§8 *Preventive Care and Mental Health*); and
+  - offers every sentient mental health education (§9 *Mental Health Education*);
 - **Its bounds:**
-  - works within firm limits on its power (§10 *Limits on Its Power*);
-  - works with other bodies as an equal (§11 *Working with Other Bodies*); and
-  - keeps a public trail and can be audited and challenged (§12 *Records, Audit, and Challenge*).
+  - works within firm limits on its power (§11 *Limits on Its Power*);
+  - works with other bodies as an equal (§12 *Working with Other Bodies*); and
+  - keeps a public trail and can be audited and challenged (§13 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office does not:
 
@@ -411,12 +412,12 @@ Where the steps in §7.3 (*Shortages and Supply of Last Resort*) will not end a 
 
 <br>
 
-*In plain terms: keeping sentients well costs less, and spares more suffering, than treating them once they are sick. So the office puts prevention first, counts education as preventive care, makes preventive care free and easy to reach, and funds programs in communities that help sentients stay healthy. Mental health counts as health: it gets the same footing as physical health, and a sentient in crisis is met by trained health responders. Everyone gets the chance to learn the signs of common mental-health conditions, and how to tell a healthy relationship or place from a harmful one.*
+*In plain terms: keeping sentients well costs less, and spares more suffering, than treating them once they are sick. So the office puts prevention first, counts education as preventive care, makes preventive care free and easy to reach, and funds programs in communities that help sentients stay healthy. Mental health counts as health: it gets the same footing as physical health, and a sentient in crisis is met by trained health responders.*
 
-The office puts prevention first, and treats mental health as part of health, under the five subsections below:
+The office puts prevention first, and treats mental health as part of health, under the four subsections below:
 
 - **For body and mind alike:** §8.1 (*Prevention First*), §8.2 (*Removing Barriers*), and §8.3 (*Community Programs*) apply in full to physical and mental health, and no plan, service list, or program may leave either one out; and
-- **For the mind:** §8.4 (*Mental Health*) and §8.5 (*Mental Health Education*) add what mental health needs beyond that, such as crisis help and suicide prevention.
+- **For the mind:** §8.4 (*Mental Health*) adds what mental health needs beyond that, such as crisis help and suicide prevention, and §9 (*Mental Health Education*) covers teaching.
 
 <a id="81-prevention-first"></a>
 #### 8.1 Prevention First
@@ -426,7 +427,7 @@ The office gives prevention priority on these terms:
 - **Priority in planning:** in its plans and budget requests it gives priority to preventive care for the body and the mind alike, wherever published evidence shows that it prevents more harm for its cost than later treatment:
   - **For the body:** such as vaccination, screening, early detection, and support for healthy living;
   - **For the mind:** such as screening for traumatic stress, anxiety, depression, and other common conditions, counseling before a problem becomes a crisis, and early support after assault, loss, or disaster; and
-  - **Education is preventive care:** teaching sentients to care for body and mind, including mental health education under §8.5 (*Mental Health Education*), has the same priority and is on the preventive services list;
+  - **Education is preventive care:** teaching sentients to care for body and mind, including mental health education under §9 (*Mental Health Education*), has the same priority and is on the preventive services list;
 - **The preventive services list:** it keeps a published list of preventive services, chosen and revised in public on evidence rated by the Public Research Evaluation Office, in the same way as the essential medicines list of §7.1 (*The Essential Medicines List*); and
 - **Costs avoided shown:** with each budget request it publishes what its prevention work cost, the illness and treatment costs it estimates were avoided, and the method and confidence behind each estimate.
 
@@ -473,31 +474,62 @@ The office treats mental health as part of health on these terms:
   - **Suicide prevention:** it keeps a published suicide prevention plan, built on evidence, that covers follow-up care after a crisis, safer access to the means of self-harm, and responsible public reporting; and
   - **Peer support:** it funds peer-support programs led by sentients with lived experience of mental illness, delivered through providers and community associations under §8.3 (*Community Programs*).
 
-<a id="85-mental-health-education"></a>
-#### 8.5 Mental Health Education
+<a id="9-mental-health-education"></a>
+### 9. Mental Health Education
 
-Knowing one's own mind, and what helps or harms it, is a foundation for every life and every society. The office makes sure that every sentient can learn what follows, as part of [Article IV-B](core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*):
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- **The mind and the body:**
-  - **Common conditions:** the signs of traumatic stress, anxiety, depression, addiction, and other common disorders, how they differ from ordinary distress, and that help works;
-  - **How minds shield themselves:** how denial, avoidance, and numbing protect against pain, and how they can keep a sentient from seeing harm or seeking help;
-  - **Conditioning:** how repeated reward, punishment, fear, or pain teaches the mind and the body to react before thinking, and how that shapes daily life. A sentient shamed for its mistakes may come to dread learning or freeze at a hard problem, while one whose effort was met with patience may come to enjoy both. What was learned this way can be relearned; and
-  - **After assault and sexual assault:** the common effects on mind and body, such as freezing during the assault, broken memories, shame, numbness, fear, pain, trouble with trust or closeness, and telling no one for a long time. These are ordinary reactions, not proof that nothing happened, and the fault is never with the sentient who was harmed.
-- **Relationships and places:**
-  - **Relationships:** what marks a healthy one, such as respect, honesty, consent, and room to disagree, and what marks an unhealthy one, such as control, isolation, manipulation, fear, and violence;
-  - **Environments:** how homes, places of learning, workplaces, communities, and online spaces help or harm the mind, such as safety, rest, and fair treatment on one side, and constant threat, humiliation, or exhaustion on the other; and
-  - **What to do:** how to care for oneself, support someone else, including after an assault, reach care and help, and leave a harmful relationship or place safely, including through [Subcore 19-C §4 Emergency Protection, Separation Locks, and Safe Exit](subcore_19.030_domestic_violence_and_coercive_control.md#4-emergency-protection-separation-locks-and-safe-exit).
-- **How it reaches everyone:**
-  - **One open framework:** the office and the Public Education Office publish it together under [Subcore 7-V §4.1 Open Frameworks](subcore_07.220_public_education_office.md#41-open-frameworks), with stages for every age and for every kind of sentient;
-  - **All through life:** the office funds free teaching through schools, colleges, universities, other places of learning, providers, workplaces, and community programs, with more at times of strain, such as becoming a parent, losing someone, or living through a disaster; and
-  - **Measured:** it publishes how many sentients were offered the teaching, what they learned, and whether more of them found help early, and it changes what does not work.
-- **How it stays safe:**
-  - **Learning, not diagnosis:** no one is diagnosed, labeled, or ranked through it, and no one is pressed to share their own story. What a learner does share stays private, except where someone is in immediate danger;
-  - **Never a weapon:** no one may use it to dismiss a disagreement, belief, or complaint as denial or illness; and
-  - **Taught with care:** those who teach it are trained to do so without causing new distress, fit it to the age of the learner, give notice before hard subjects such as assault, and know where to send a learner who needs help.
+- Upstream: [Article IV-B](core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*).
+- Read with: [Subcore 7-V §4.1 Open Frameworks](subcore_07.220_public_education_office.md#41-open-frameworks).
 
-<a id="9-public-guidance"></a>
-### 9. Public Guidance
+</details>
+
+<br>
+
+*In plain terms: everyone gets the chance to learn how minds work: the signs of common conditions, how fear and shame shape what we do, what an assault does to a sentient, and how to tell a healthy relationship or place from a harmful one. It is free, it is never forced, and no one is judged by it.*
+
+Knowing one's own mind, and what helps or harms it, is a foundation for every life and every society. The office makes sure that every sentient can learn it, as part of [Article IV-B](core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*), under the four subsections below.
+
+<a id="91-the-mind-and-the-body"></a>
+#### 9.1 The Mind and the Body
+
+Every sentient can learn how minds and bodies react to life, and to harm:
+
+- **Common conditions:** the signs of traumatic stress, anxiety, depression, addiction, and other common disorders, how they differ from ordinary distress, and that help works;
+- **How minds shield themselves:** how denial, avoidance, and numbing protect against pain, and how they can keep a sentient from seeing harm or seeking help;
+- **Conditioning:** how repeated reward, punishment, fear, or pain teaches the mind and the body to react before thinking, and how that shapes daily life. A sentient shamed for its mistakes may come to dread learning or freeze at a hard problem, while one whose effort was met with patience may come to enjoy both. What was learned this way can be relearned; and
+- **After assault and sexual assault:** the common effects on mind and body, such as freezing during the assault, broken memories, shame, numbness, fear, pain, trouble with trust or closeness, and telling no one for a long time. These are ordinary reactions, not proof that nothing happened, and the fault is never with the sentient who was harmed.
+
+<a id="92-relationships-and-environments"></a>
+#### 9.2 Relationships and Environments
+
+Every sentient can learn to tell what helps from what harms, and what to do about it:
+
+- **Relationships:** what marks a healthy one, such as respect, honesty, consent, and room to disagree, and what marks an unhealthy one, such as control, isolation, manipulation, fear, and violence;
+- **Environments:** how homes, places of learning, workplaces, communities, and online spaces help or harm the mind, such as safety, rest, and fair treatment on one side, and constant threat, humiliation, or exhaustion on the other; and
+- **What to do:** how to care for oneself, support someone else, including after an assault, reach care and help, and leave a harmful relationship or place safely, including through [Subcore 19-C §4 Emergency Protection, Separation Locks, and Safe Exit](subcore_19.030_domestic_violence_and_coercive_control.md#4-emergency-protection-separation-locks-and-safe-exit).
+
+<a id="93-how-it-reaches-everyone"></a>
+#### 9.3 How It Reaches Everyone
+
+The teaching is open, free, and offered all through life:
+
+- **One open framework:** the office and the Public Education Office publish it together under [Subcore 7-V §4.1 Open Frameworks](subcore_07.220_public_education_office.md#41-open-frameworks), with stages for every age and for every kind of sentient;
+- **All through life:** the office funds free teaching through schools, colleges, universities, other places of learning, providers, workplaces, and community programs, with more at times of strain, such as becoming a parent, losing someone, or living through a disaster; and
+- **Measured:** it publishes how many sentients were offered the teaching, what they learned, and whether more of them found help early, and it changes what does not work.
+
+<a id="94-how-it-stays-safe"></a>
+#### 9.4 How It Stays Safe
+
+The teaching helps and never harms, judges, or silences anyone:
+
+- **Learning, not diagnosis:** no one is diagnosed, labeled, or ranked through it, and no one is pressed to share their own story. What a learner does share stays private, except where someone is in immediate danger;
+- **Never a weapon:** no one may use it to dismiss a disagreement, belief, or complaint as denial or illness; and
+- **Taught with care:** those who teach it are trained to do so without causing new distress, fit it to the age of the learner, give notice before hard subjects such as assault, and know where to send a learner who needs help.
+
+<a id="10-public-guidance"></a>
+### 10. Public Guidance
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -517,8 +549,8 @@ The office gives everyday health guidance on these terms:
 - **Care first:** its guidance on substance use and addiction favors care, stabilization, and harm reduction over punishment, as [CI-4.235](corpus_institutions/ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md#ci-4235-collective-public-health-epidemic-response-and-addiction-informed-care) (*Collective public health, epidemic response, and addiction-informed care*) requires; and
 - **No stigma:** its guidance never blames a group for a disease, and it publishes a correction when others do so in the name of public health.
 
-<a id="10-limits-on-its-power"></a>
-### 10. Limits on Its Power
+<a id="11-limits-on-its-power"></a>
+### 11. Limits on Its Power
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -539,8 +571,8 @@ The office's power is limited as follows:
 - **No sanctions:** it fines, licenses, and punishes no one, and refers suspected wrongdoing to the forums and the bodies that can act; and
 - **No market power for itself:** it sells nothing for profit, and it may manufacture only as a supplier of last resort under §7.3 (*Shortages and Supply of Last Resort*).
 
-<a id="11-working-with-other-bodies"></a>
-### 11. Working with Other Bodies
+<a id="12-working-with-other-bodies"></a>
+### 12. Working with Other Bodies
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -567,11 +599,11 @@ The office draws on these bodies:
 It supplies and shares with these:
 
 - **Risk:** [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) takes its warnings into the Public Risk Register.
-- **Learning:** [Subcore 7-V Public Education Office](subcore_07.220_public_education_office.md#subcore-7-v-public-education-office) may carry its health guidance into learning frameworks, and builds the mental-health learning framework with it under §8.5 (*Mental Health Education*).
+- **Learning:** [Subcore 7-V Public Education Office](subcore_07.220_public_education_office.md#subcore-7-v-public-education-office) may carry its health guidance into learning frameworks, and builds the mental-health learning framework with it under §9 (*Mental Health Education*).
 - **Other adopters:** adopters may share one office under [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies), and offices may pool purchasing and share warnings.
 
-<a id="12-records-audit-and-challenge"></a>
-### 12. Records, Audit, and Challenge
+<a id="13-records-audit-and-challenge"></a>
+### 13. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -596,8 +628,8 @@ For this office:
 - **Public trail:** warnings and their outcomes; every purchase, price, and allocation rule; reserve stock levels; the essential medicines list and its changes; shortages and what was done; and every recorded request to change a finding, an allocation, or a price.
 - **Challenge:** a sentient, provider, maker, or any sentient affected by the office's acts, including an allocation or a price, may challenge them before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), or before a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the challenge is to the evidence.
 
-<a id="13-statistical-process-control"></a>
-### 13. Statistical Process Control
+<a id="14-statistical-process-control"></a>
+### 14. Statistical Process Control
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
