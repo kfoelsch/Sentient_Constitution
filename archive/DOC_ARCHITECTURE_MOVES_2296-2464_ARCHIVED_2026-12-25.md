@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2463
+# Archived doc_architecture move history: moves 2296–2464
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -435,3 +435,5 @@ Committed.
 **Two thousand four hundred and sixty-second move (Polish phrasing and formatting in project/MANIFESTO_DRAFT.md, custodian, asked in session, 2026-12-25, project draft only).** Separated the non-operative status note from the opening epigraph blockquote, tightened wording in Sections 1 and 2 ("remains an open question", "Shoshana Zuboff gave much of this its name"), introduced "a closed, unaccountable priesthood of insiders" cleanly in Section 3 before Section 4 expands the metaphor, and harmonized punctuation across the four closing steps in Section 5 of `project/MANIFESTO_DRAFT.md` (now [guides/MANIFESTO.md](../guides/MANIFESTO.md)). No rule changed.
 
 **Two thousand four hundred and sixty-third move (Why good habits slip, custodian, asked in session, 2026-12-25, wording).** *Choosing what feels least bad* in [Subcore 7-Y §9.1 The Mind and the Body](../subcore_07.250_public_health_office.md#91-the-mind-and-the-body) now names the fear, shame, or pain that drives a slip, and no longer describes avoidance as relief. It says that slipping usually shows what a sentient has lived through. Committed.
+
+**Two thousand four hundred and sixty-fourth move (Record custodian sign-off on project/MANIFESTO_DRAFT.md, custodian, asked in session, 2026-12-25, sign-off only).** Recorded custodian sign-off on `project/MANIFESTO_DRAFT.md` (now [guides/MANIFESTO.md](../guides/MANIFESTO.md)) in `tools/architecture/custodian_signoff.json` and regenerated [doc_architecture/generated/support_documents_inventory.md](../doc_architecture/generated/support_documents_inventory.md) under `SIGN-OFF-MERGE-01`. No rule changed.

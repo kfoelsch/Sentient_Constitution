@@ -1752,8 +1752,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
 
-**Two thousand four hundred and sixty-fourth move (Record custodian sign-off on project/MANIFESTO_DRAFT.md, custodian, asked in session, 2026-12-25, sign-off only).** Recorded custodian sign-off on `project/MANIFESTO_DRAFT.md` (now [guides/MANIFESTO.md](guides/MANIFESTO.md)) in `tools/architecture/custodian_signoff.json` and regenerated [doc_architecture/generated/support_documents_inventory.md](doc_architecture/generated/support_documents_inventory.md) under `SIGN-OFF-MERGE-01`. No rule changed.
-
 **Two thousand four hundred and sixty-fifth move (Public guidance and limits consolidated, custodian, asked in session, 2026-12-25, relocation).** Subcore 7-Y §10 *Public Guidance* and §11 *Limits on Its Power* are gone, and their rules sit where they are used. Old §§12 to 14 are now §§10 to 12.
 
 - **[Subcore 7-Y §8.1 Prevention First](subcore_07.250_public_health_office.md#81-prevention-first):** everyday health guidance, and the rule against stigma, which now also covers warnings.
@@ -1903,5 +1901,7 @@ No corpus text or audit rules changed.
 **Two thousand five hundred and twelfth move (Draft Subcore 12-A special locks, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 3.6 of [Subcore 12-A special locks](project/translation_drafts/2026-12-25/ch12a_special_locks/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand five hundred and thirteenth move (Say what selection-funding circumvention means in Subcore 4-F §3.2.1, custodian, asked in session, 2026-12-25, wording).** In [Subcore 4-F §3.2.1](subcore_04.060_integrity_triggers_enforcement.md#321-money), **Selection-funding circumvention** was described only as getting around the selection-funding boundaries. It now says what the boundaries limit and gives three examples, all from [Chapter Twenty §3.2.4 Selection-Funding Boundaries](core_20.000_governance.md#324-selection-funding-boundaries). It also names breaking the limits, because that section already makes every violation of them an integrity trigger. No new duty. Committed.
+
+**Two thousand five hundred and fourteenth move (Draft Subcore 12-A special locks, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 3.7 of [Subcore 12-A special locks](project/translation_drafts/2026-12-25/ch12a_special_locks/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Next file:** [README.md](README.md)
