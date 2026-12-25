@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2443
+# Archived doc_architecture move history: moves 2296–2444
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -388,3 +388,5 @@ Committed.
 **Two thousand four hundred and forty-second move (Two-year emergency reserve minimum, custodian, asked in session, 2026-12-25, new rule).** [Chapter Eighteen §8.6 Unlocking Reserve Funding](../core_18.000_assemblies.md#86-unlocking-reserve-funding) now sets the emergency reserve minimum at two years of a tier's expected response costs, built month by month on the same schedule as a body's reserve. The Public Reserve Office watches it under [Subcore 7-U §5.2 Watching Emergency Funding](../subcore_07.210_public_reserve_office.md#52-watching-emergency-funding): it publishes how long each reserve would last, warns early, and tests payment in each funding cycle. It watches the money only, not a tier's plans, stocks, or staff. Committed.
 
 **Two thousand four hundred and forty-third move (Mental health in prevention priority, custodian, asked in session, 2026-12-25, new rule text).** [Subcore 7-Y §8.1 Prevention First](../subcore_07.250_public_health_office.md#81-prevention-first) now names preventive care for the mind beside preventive care for the body, in the office's plans and budget requests. It also states that education is preventive care and puts it on the preventive services list, so it is free under §8.2 (*Removing Barriers*). Committed.
+
+**Two thousand four hundred and forty-fourth move (Schools, colleges, and universities named, custodian, asked in session, 2026-12-25, wording only).** [Subcore 7-Y §8.2 Removing Barriers](../subcore_07.250_public_health_office.md#82-removing-barriers) and §8.5 (*Mental Health Education*) now name schools, colleges, and universities among the places of learning they reach. Committed.
