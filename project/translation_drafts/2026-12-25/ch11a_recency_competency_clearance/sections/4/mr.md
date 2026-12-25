@@ -1,0 +1,32 @@
+<!-- locale: mr -->
+<!-- source-file-sha256: a65cee7fa5f3886c663598e35f2f2561e5b6ab90cadc4ed5ee58dd8c35b1412f -->
+<!-- canonical-section-sha256: 98741d0c74a074155f21fe5e4628db0f2ba9a9844fbe2404b5b79441578c94b4 -->
+<!-- source-title: 4. Competency Bars and Clearances in Detail -->
+<!-- source-anchor: #4-competency-bars-and-clearances-in-detail -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="4-competency-bars-and-clearances-in-detail"></a>
+### 4. क्षमता निकष व मंजुऱ्यांचा तपशील
+
+<details>
+<summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
+
+- पूर्वसंदर्भ: [प्रकरण अकरा §3.2 क्षमता निकष व मंजुऱ्या](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances).
+- सोबत वाचा: [अनुच्छेद XIII-D](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*व्यवसाय परवाने व मंजुऱ्या*).
+
+</details>
+
+<br>
+
+*सोप्या शब्दांत, निकष काय मागू शकतो, तो प्रवेशबंदी होण्यापासून कसा रोखला जातो, मंजुरी कशी चालू राहते आणि प्रत्येक मंजुरी निष्कर्षात काय असावे.*
+
+या विभागाचे पाच भाग आहेत
+
+- **निकष:**
+  - [§4.1 निकष काय मागतो](#41-what-a-bar-requires);
+  - [§4.2 प्रवेश रोखण्यास प्रतिबंध](#42-guarding-against-gatekeeping);
+- **सातत्य व मंजुरी:**
+  - [§4.3 सातत्य, पुनर्चाचणी व क्षमता बदल](#43-continuity-retesting-and-capacity-change);
+  - [§4.4 मंजुरी नोंदीत काय असावे](#44-what-the-clearance-record-must-say); and
+- **व्यवसाय परवाने:**
+  - [§4.5 व्यवसाय परवाने व मंजुऱ्या](#45-practice-licenses-and-practice-clearances).
