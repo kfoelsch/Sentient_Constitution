@@ -1,7 +1,7 @@
 <!--
 locale: tr
 source_file_sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5
-source_section_sha256: b6500918f13b4fb4ba1f6c9dac7eeaf38c47cc3e2baebe1e5963771539ec0621
+source_section_sha256: 2894ce29f6ba1af8559ba2777a3d2e3e457285bc300ee21c3a7fac5dfef4f7ea
 source_title: Article XXVIII-D: Procedural Reviewability of Gated-Pathway Restrictions
 source_anchor: #article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions
 status: AI-assisted draft; requires human review

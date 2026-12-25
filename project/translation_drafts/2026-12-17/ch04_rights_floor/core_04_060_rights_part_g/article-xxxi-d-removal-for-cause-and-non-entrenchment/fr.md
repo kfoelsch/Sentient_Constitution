@@ -1,4 +1,4 @@
-<!-- Locale: fr | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: f92b32b68bbdbf81f28dcd46f99803d7d2b9ec848aec943d5e2efb42cf3e4991 | Source title: Article XXXI-D: Removal for Cause and Non-Entrenchment | Source anchor: #article-xxxi-d-removal-for-cause-and-non-entrenchment | AI-assisted, unreviewed -->
+<!-- Locale: fr | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: 8639437a14e843f23dcc7181888ed34f1baa0f2d9a4a041752c389bafc26bcc6 | Source title: Article XXXI-D: Removal for Cause and Non-Entrenchment | Source anchor: #article-xxxi-d-removal-for-cause-and-non-entrenchment | AI-assisted, unreviewed -->
 
 <a id="article-xxxi-d-removal-for-cause-and-non-entrenchment"></a>
 

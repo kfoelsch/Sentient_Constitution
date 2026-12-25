@@ -1,7 +1,7 @@
 <!--
 locale: tr
 source_file_sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5
-source_section_sha256: 0c395ee03eacba1b3c4daeec1c6a2b8f1c40767abe7303f2db87df88431a3e99
+source_section_sha256: f4eb6c162436dfb273a5a2f6d32a1ab2feeeeebcb8b7e5250a5c7d2c6ef4d9bd
 source_title: Article XXX-B: Rights-Collision Procedure and Restorative Alignment
 source_anchor: #article-xxx-b-rights-collision-procedure-and-restorative-alignment
 status: AI-assisted draft; requires human review

@@ -1,6 +1,6 @@
 <!-- locale: th -->
 <!-- source-file-sha256: 612ca9ae9b058455940430316465f59e29004649db4fb81c4708904ecbe1762f -->
-<!-- canonical-section-sha256: e4f62c3346247ec7105752ebfb205d123a0b6c046f82290c19d85ccd55e12777 -->
+<!-- canonical-section-sha256: 4fd24a62184c1868f0dcd3e014ad0596d6e2e142e359a3aca917ba4517839706 -->
 <!-- source-title: Article XXVIII-C: Standing Forums and Record Supervision -->
 <!-- source-anchor: #article-xxviii-c-standing-forums-and-record-supervision -->
 <!-- translation-status: AI-assisted, unreviewed -->

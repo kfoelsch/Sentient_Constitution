@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 -->
-<!-- canonical-section-sha256: 5f91c7ba6d688d48e0fee3e0ffc0593bfa3585ac80171caecf73380eb857e629 -->
+<!-- canonical-section-sha256: 1bfcefc4420c9cc513ffe972cb6fcd776cee9f95e5bb6544f0534ad930bbca1f -->
 <!-- source-title: Article XXXII-A: Non-Entrenchment and Revisability -->
 <!-- source-anchor: #article-xxxii-a-non-entrenchment-and-revisability -->
 

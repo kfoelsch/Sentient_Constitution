@@ -1745,9 +1745,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2113–2216:** Archived 2026-12-23 in [archive/DOC_ARCHITECTURE_MOVES_2113-2216_ARCHIVED_2026-12-23.md](archive/DOC_ARCHITECTURE_MOVES_2113-2216_ARCHIVED_2026-12-23.md) (base commit `52cf7348d`). Entries retain their original wording.
 
-**Historical moves 2217–2282:** Archived 2026-12-24 in [archive/DOC_ARCHITECTURE_MOVES_2217-2282_ARCHIVED_2026-12-24.md](archive/DOC_ARCHITECTURE_MOVES_2217-2282_ARCHIVED_2026-12-24.md) (base commit `1e2474b9d`). Entries retain their original wording.
-
-**Two thousand two hundred and eighty-third move (Clarify the opening line of Subcore 8-A §5, custodian, asked in session, 2026-12-24, wording only).** The custodian asked what "What follows from a system class is set for all of them together" meant. The line in [Subcore 8-A §5 The System Class Tests](subcore_08.010_system_classification.md#5-the-system-class-tests) now says that the section only decides which system class fits, and that the later tables listed there, each covering all five system classes, give the rest.
+**Historical moves 2217–2283:** Archived 2026-12-24 in [archive/DOC_ARCHITECTURE_MOVES_2217-2283_ARCHIVED_2026-12-24.md](archive/DOC_ARCHITECTURE_MOVES_2217-2283_ARCHIVED_2026-12-24.md) (base commit `ffe864d29`). Entries retain their original wording.
 
 **Two thousand two hundred and eighty-fourth move (Name the system classes in the opening line of Subcore 8-A §5, custodian, asked in session, 2026-12-24, wording only).** After move 2283 the line in [Subcore 8-A §5 The System Class Tests](subcore_08.010_system_classification.md#5-the-system-class-tests) said the later tables "each cover all five", which could be read as five tests. It now says that they cover each system class, from Class A to Class P.
 
@@ -1900,5 +1898,7 @@ No duty changed.
 **Two thousand three hundred and thirty-first move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article VIII: Family, Care, and Developing Sentients](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_010_rights_part_b/article-viii-family-care-and-developing-sentients/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
 
 **Two thousand three hundred and thirty-second move (Extend Chapter Four translation coverage, custodian, asked in session, 2026-12-24, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Article II: Material Stewardship and Durable-Use Integrity](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_000_rights_part_a/article-ii-material-stewardship-and-durable-use-integrity/ar.md), [Article VI: Equal Basic Rights](project/translation_drafts/2026-12-17/ch04_rights_floor/core_04_010_rights_part_b/article-vi-equal-basic-rights/ar.md). The tracker records source and draft hashes and locale coverage. Drafts remain in `project/translation_drafts/`; published translations were not synchronized. No rule changed. Committed.
+
+**Two thousand three hundred and thirty-third move (Align Chapter Four tracker hashes, custodian, asked in session, 2026-12-25, translation drafts only).** Aligned 25 section hashes to the heading-local extraction at each pinned source revision, verified against source history. Updated draft metadata and draft hashes where present. Translation text and review status remain unchanged. No rule changed. Committed.
 
 **Next file:** [README.md](README.md)

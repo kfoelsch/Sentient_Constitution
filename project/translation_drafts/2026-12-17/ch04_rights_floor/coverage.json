@@ -687,7 +687,7 @@
       "source_title": "Article XXIX-A: Justice Objective and Scope",
       "source_anchor": "#article-xxix-a-justice-objective-and-scope",
       "source_file_sha256": "612ca9ae9b058455940430316465f59e29004649db4fb81c4708904ecbe1762f",
-      "source_section_sha256": "1b725f26ff9dff9f7c18944c725fd35db70838bab9f3a6a26b4a45870cef0dec",
+      "source_section_sha256": "4e8d0c5b779105f24d121c9c271c083b8e33302970a19d114e79e472fb651b0e",
       "historical_review": "Legacy translation and refresh history checked; no faithful current-revision section set was identified. Prior 19-locale drafts match section SHA-256 f93521e0567be176f8644b98d3c62ac71de15baa0b5e510e55172dac7d7f51fb; current source section changed to 1b725f26ff9dff9f7c18944c725fd35db70838bab9f3a6a26b4a45870cef0dec on origin/main and requires a full refresh. Fresh 19-locale drafts were prepared from the current source revision.",
       "status": "drafted_unreviewed",
       "locale_count": 19,
@@ -697,97 +697,97 @@
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/ar.md",
-          "draft_sha256": "7c585d4f0d8471a41dc028a9e563007944428a5abf4e78ecadc908c99ccb0720"
+          "draft_sha256": "2c1b7acbc4da1b6e874d5e29f225a7fb47d193af5f90f02defb727d324e0e2fd"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/bn.md",
-          "draft_sha256": "8185585052db76088a87e084e3dd2d715d963c7229cfcf09d03f0eb2e2c57da6"
+          "draft_sha256": "cc7cd460fbb6179a913ef80b8e3c5ac99331a9814d8fb8d30c68dbe22f626f73"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/es.md",
-          "draft_sha256": "d2f62e7e9964222c371bc4e0e5ca58692605e85758199d8d62e045817f5c250e"
+          "draft_sha256": "bb77e08c7fbe94703c66d31a092fb5fcafb60b163444dbaf177a44c2d303b07f"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/fa.md",
-          "draft_sha256": "fc2ffc43f5960108562923bd77cc6f29ad368d0b7afe46fef4c850033b0d1c27"
+          "draft_sha256": "40f8e59ac81c7d077780cf6b39d7f51630cc3cf989f5985f47cda60a20d8db07"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/fr.md",
-          "draft_sha256": "e6355e9ab30544d2a562c0364eb54e350d7ffd7ea2f03e3637c9559d53ebffba"
+          "draft_sha256": "629c4203b86ee0c9232c3e11b424794046c5f2d804093d448d4e54143507d91b"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/hi.md",
-          "draft_sha256": "e1672c3bbbc978c13dc56457bec6d19742443235d2114e0eb02f86d265c1e051"
+          "draft_sha256": "9413fc153d4ec5e148019211acb65e062584f5df3b619a35a5d44ea1a8ef6c5f"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/id.md",
-          "draft_sha256": "e1b2ffdc1abc0e8c375569ab7e59b62e0f8eeb69848f6428c0e9e02d524e0197"
+          "draft_sha256": "38c22ff483ebaf8f9dc523a4ba865aa59f7ae31d8a14ff03c8b3d6ffab4ff37e"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/ja.md",
-          "draft_sha256": "c12ea37185b0629ee7be5be75fd0d622a13a0a7c0bcaf8c555c7b306c889417b"
+          "draft_sha256": "73a5d41feaa0e6bbf3a8635ed1a16631d5355965af163488e3c006ceca53968b"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/ko.md",
-          "draft_sha256": "9a8486d113dd4e2b278bae22b1fba030aa5255d7dd916ece0c3ea9bcc149656c"
+          "draft_sha256": "3562b9629644070b9fd8882d237ae8ab0eb9321dea03b28cb9e9ba13a641907e"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/mr.md",
-          "draft_sha256": "e5a5096a584160cc702970602d33ef39012885a4811b4f54a5e885be4083e517"
+          "draft_sha256": "461769253cdbcbf34cfb4962bf87537eaf2a741c7dfe77a20e4090bd44d2bc44"
         },
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/pt.md",
-          "draft_sha256": "1ab2116750d2a34c48f0e0ba1eb04cbc00c024e1669c7dfacc9e9c9c5bb76ea5"
+          "draft_sha256": "493b59307b61a0ccc0e30fbb6c6d626267088ee9d139bc742d50f0c5bfa49988"
         },
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/ru.md",
-          "draft_sha256": "e54a50f7ae30e508733c92195b75334aecbd8c07890600e36d30f4728e070679"
+          "draft_sha256": "2fd131cd300878758f07b7a03c091792d31956520994e10a7e57e2fac0c5ca4f"
         },
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/ta.md",
-          "draft_sha256": "0e9f34e53eb682c6741603ad7582fd579b2677aec2bb5e10525cf70b8efc8dbe"
+          "draft_sha256": "e0d18d8cb34d7f5187c5f39b0a32358a6d3a46e68ed2f71a2581c218b38a4587"
         },
         "te": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/te.md",
-          "draft_sha256": "b74807e82ac12dbef0528834ec5cdbaf372423b2cfe0f55444b1f0b52af53435"
+          "draft_sha256": "f38f7f41c017f3752973f960b186cfe62984c3caa601f20eade5ee5af775cb0f"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/th.md",
-          "draft_sha256": "db08fd57ebfbd4a796534f52666ad517263ad913439e8f6deb1dc62d266ff54e"
+          "draft_sha256": "0a25f67305e5e86e4ac7ddc09217808356d77478b9a8dcac2e27fdb1cb4a827c"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/tr.md",
-          "draft_sha256": "333b351dd07251308e4e9eee297e022d7798e8d2becefea2a277971c5dbb6b95"
+          "draft_sha256": "18ac782c3ef048d32302d7ace9c68dd1cd72557816511ca0492ff5b9237755a3"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/ur.md",
-          "draft_sha256": "341686296f34174014c5584282432eadb8750331428694447ff87022ee342c16"
+          "draft_sha256": "30c6ce106b1fc456c79861a4125133cad9193100d4f3a935164873b77af7cc66"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/vi.md",
-          "draft_sha256": "0447fa11211c47b43e03e1cdd09dc223437dff44fa717f9e5b5c21b4a4fd9c9a"
+          "draft_sha256": "422cbd211cf6867adaa9bbe0aa7d3afe9d77a161858c10334478e390bccf05e8"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-a-justice-objective-and-scope/zh.md",
-          "draft_sha256": "5cd4a50d381cedfba8f5a8392caa70bb45cc7cd3e8089071bd59573c65f48f03"
+          "draft_sha256": "548765ddbe08c65915e595e8dc70aaf98b7319b32c991edd7bd03ecc110b0ef0"
         }
       },
       "historical_locale_count": 19,
@@ -798,7 +798,7 @@
       "source_title": "Article XXIX-D: Conditions of Custody and Restriction",
       "source_anchor": "#article-xxix-d-conditions-of-custody-and-restriction",
       "source_file_sha256": "8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5",
-      "source_section_sha256": "ffcf470d36032818559efc1c5e3886f42cc49e84f40e097b069236010e5886f7",
+      "source_section_sha256": "d52399c34e68affc86abc1f6fea24692c79e88c1a264c09751bb56e02e09f429",
       "historical_review": "Legacy translation and refresh history checked; no faithful current-revision section set was identified. Prior 19-locale drafts match section SHA-256 615c4cd8c43b56484d8e1680eb4d4d97cd1f22a4995771f2d9421d1a01465b4c; current source section changed to 48b02aa2a2fc78b1941baf51f5436c5858d85a724ddcf0bb83c45909de218196 on origin/main and requires a full refresh. Fresh 19-locale drafts were prepared from the current source revision. Source changed in move 2202: Article VIII-E references now point to Article VIII-G. Existing drafts are retained as historical and do not count as current. Fresh 19-locale drafts were prepared from the current source revision, including updated Article VIII-G references.",
       "status": "drafted_unreviewed",
       "locale_count": 19,
@@ -808,97 +808,97 @@
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/ar.md",
-          "draft_sha256": "39b010f0f7c4771d8abd84f0f1fab5f9c6bee0717d24fd5da466a0477fc6f483"
+          "draft_sha256": "3526e5bfeabba7ebb10d7da1ed671264b92d843ca6305706147f439f7fed8448"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/bn.md",
-          "draft_sha256": "7f268ccd57575139f6610f42264349e6793e4cbf041376733645e538fc200cdb"
+          "draft_sha256": "4856d5bcfc725e9d404375e407078381e3e663010d9ba99dec9f9177f97af1b1"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/es.md",
-          "draft_sha256": "dbb24ec2d0a2d699f42c49b201f3df75027c88905d301589f8b5a59dabc6b16e"
+          "draft_sha256": "58ba7c804ae4f4a339059fbad65323535ae6b199be8f1d721ae5c9e81b866e9b"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/fa.md",
-          "draft_sha256": "a208ca8fc0bf2a36914aaf3a627122763c0058622d4496e9121f2c87f81f70b9"
+          "draft_sha256": "260402396f75d4cf68c9dc67807e66852804f6725fa82a30f34385ed63f6bb52"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/fr.md",
-          "draft_sha256": "be9e14f0bfd3e7ae981bd4ec22292cddd465e28042d75c6c755d4565d9f4c1d5"
+          "draft_sha256": "dc5de4294083611e901e6e139df3d0bf7e88d64bc78c38394709de4cee22d2b9"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/hi.md",
-          "draft_sha256": "a4095687341ad1c935fcc7d8a8b0a87850f245b08aedb5f9e0f0864ce1a2c25f"
+          "draft_sha256": "422587dfcd1b301ad903595ee284ca9bf711f0e98564270ad9563113c019940e"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/id.md",
-          "draft_sha256": "09a22762ecbf9cf015b88a2f979cf67711b7a8fd5ac8c888aa0f096d77adc21b"
+          "draft_sha256": "f97840fb9c2ea663bcc237d5ee9abb0161bf18a175864a1a8e6c78ecf45a69e4"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/ja.md",
-          "draft_sha256": "e7d4662b1b630d3fe364ef8df925c1bae2fce88c8516cf0ebc38d8623a16a33a"
+          "draft_sha256": "3807c27207bfbdc53b31d9bdfdad07bf590167bd9d45786138c83d2f2756a2ef"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/ko.md",
-          "draft_sha256": "4422c8936834cf92ba625a60dc9142c5eaa5a9c15d96eb60ab486596432a6758"
+          "draft_sha256": "6795c99c3a57dece487bd556f334487ccec3a2497fdfa749e038529188ed57d6"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/mr.md",
-          "draft_sha256": "7f0c67574e1872cecc83774055f9ee811bb2006b7bf01b358ef37e4bbaafeb30"
+          "draft_sha256": "9b8db166af5dc12aec33cee804dbbe74a0e5ca1ee9c86aff3e7f0f3aa2f3aa3a"
         },
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/pt.md",
-          "draft_sha256": "8750a2e3532b1e2814d4039855af137505152f62dd4578724c743f4e2441a984"
+          "draft_sha256": "503f761b17e9e787300cb08532abdc6c182c68f2bd01009a56f25cb3b2f11f89"
         },
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/ru.md",
-          "draft_sha256": "8ab0759dfa65e30a43177b6b3231154dadb74bb6dd8b7132222ddb328adc362c"
+          "draft_sha256": "bbf31399674f96b04cad347f4ecaa8ab81dfc13d160794a16e1b54e8528a2aa5"
         },
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/ta.md",
-          "draft_sha256": "a36ce7304082b30108d98841787ba8f91552506aca44a343220e3059cd679cee"
+          "draft_sha256": "442bec7aa5a3960854ac7529ce9e2d21558254871d762359bc6eb2687f27a3e9"
         },
         "te": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/te.md",
-          "draft_sha256": "34e1a6dd82c488b6cfa0ff362fe6515e34d3fdbf77e4115370ce67545d7134e5"
+          "draft_sha256": "05211b9ef0a26325c201512fb2d56e4c270e7ac62ebde5d5705d66c128ed9da4"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/th.md",
-          "draft_sha256": "b52374e01bdf3dafbc962ea1589174a0f7f6320a4398b568e99bf68b3465787e"
+          "draft_sha256": "9bbbb8188d99dc66f604e41d28c032e5f8f277622debcdecebf20cab70353777"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/tr.md",
-          "draft_sha256": "c1a9b681a1c0acfd6cd06ef4d95580e78de56f589e8cf483689c532c3541d72a"
+          "draft_sha256": "1cd2bdecd538549a5929f9e84e4a4ba96b3e073b39b1415b6645184dd71aad4d"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/ur.md",
-          "draft_sha256": "cacd7c399c4323a31cd6ef6cee521e067c342b45d8a3c15615baa934aaf14dfb"
+          "draft_sha256": "74943fad14efec5a9ecf8037ebe16b2be6265ae782faecc4f66521ad1b644580"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/vi.md",
-          "draft_sha256": "14bf0b33fb09191cfc589256172618d2064fd672cff102ed3957ca631530c992"
+          "draft_sha256": "61af1c0394348a56ab66b8b95adc0358d35492a085fa17decb5e8b9763e0baaa"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxix-d-conditions-of-custody-and-restriction/zh.md",
-          "draft_sha256": "398a0b834ddfe2577d253921a2e7561a8f547c784d5c310a62f4474c9d7e5dd0"
+          "draft_sha256": "2f3dc622bfaf2cb96ceffd42ac5dfee190b7b21e942f39d0a0d3a6e842667e6e"
         }
       },
       "historical_locale_count": 19,
@@ -1569,7 +1569,7 @@
       "source_title": "Article XXVIII-D: Procedural Reviewability of Gated-Pathway Restrictions",
       "source_anchor": "#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions",
       "source_file_sha256": "8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5",
-      "source_section_sha256": "b6500918f13b4fb4ba1f6c9dac7eeaf38c47cc3e2baebe1e5963771539ec0621",
+      "source_section_sha256": "2894ce29f6ba1af8559ba2777a3d2e3e457285bc300ee21c3a7fac5dfef4f7ea",
       "historical_review": "Legacy translation and refresh history checked; no faithful current-revision section set was identified. Prior 19-locale drafts match section SHA-256 4d2cf3eab1710b28067cc02d4e84fe4eb4463d8aa60a65b2a4b3bc48c9d930d2; current source section changed to b6500918f13b4fb4ba1f6c9dac7eeaf38c47cc3e2baebe1e5963771539ec0621 on origin/main and requires a full refresh. Fresh 19-locale drafts were prepared from the current source revision.",
       "status": "drafted_unreviewed",
       "locale_count": 19,
@@ -1579,97 +1579,97 @@
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/ar.md",
-          "draft_sha256": "8bd027fde088bcbdf00ad7ae4f074421c4589ba8ce6359d0ee5edf4718b3de07"
+          "draft_sha256": "bf90eefe7bb0a87b2d33093045f8c25ba90070c42b6972034e30af83509e0b1d"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/bn.md",
-          "draft_sha256": "684ce0d7e6f0c8b1b37701cd67a95c6451523c9752a8aeca75b1b50b8cd7fc05"
+          "draft_sha256": "b57ecc574911310bd7d6c8493b0ef5edc54fabd9b09127280f3822d92a170c4c"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/es.md",
-          "draft_sha256": "7d73864a4d55c936fc6af855e11bbe4c088076f19db1b3dca320c068a5aac431"
+          "draft_sha256": "2818a2d5da2ed58a2c7c1f5f67bbd54dfb88478426f17b8d9e45b466c0bd3eb0"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/fa.md",
-          "draft_sha256": "dbdae4b27ba7b6edcfb28d5ea551476c1e68260d5a5a0397f0dd62bfa8831c08"
+          "draft_sha256": "e660d3801bcf16898547e6857c043975bf600b54c1d4d804a0275ed30d090220"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/fr.md",
-          "draft_sha256": "df8c05d362dc36aec4d42582f828746870b497bcb20315d5a2ba7956f17a0764"
+          "draft_sha256": "c97b126653b9818b9a7c4157ff3a79c726a75a1388d789fd2e4cda331b2d955b"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/hi.md",
-          "draft_sha256": "7e6ddfe70a747a17d271a528002a61c955d9b30fe0cc3420ba1f8e08a22c467a"
+          "draft_sha256": "fc5a3d40b9b8ffeec46cbf35655d1d1a868abdacebe55541a6a4086cc6623ea3"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/id.md",
-          "draft_sha256": "b315ecb4a6c96ee556d97b4e1db1d87b719d9d9c8182f79534b3ba703a5f4f09"
+          "draft_sha256": "7e8c768ccd6708ac73b79225697ec32a4989238a313f2c7ad428ac69c66cd035"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/ja.md",
-          "draft_sha256": "726d343f9433c18d1d4fed32e4b70ca484f829e1ae07539f5cf72db9ff40dd28"
+          "draft_sha256": "079a24f9b3dd1758be50d1e6ca9f09596f05040b867b88b0406c342c9f3c2b27"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/ko.md",
-          "draft_sha256": "0743edd02462a7f2f6209d1ed42246f8c352e886703d2b38df355f2ebe2bbe69"
+          "draft_sha256": "80f0fbecb015a4b201ffd703c9eff7c985f1738f0ae3793119d666eef38ec85b"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/mr.md",
-          "draft_sha256": "10bc58ad82e15f2b17195eab0692d21c6e16c0fcc5f61585aaff54141daa32f3"
+          "draft_sha256": "de5d2ffad5d47d8a46c33ab77f19edea403257abf5c59b82bd01f585c767289c"
         },
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/pt.md",
-          "draft_sha256": "0662cca355a1686b4c56578abc43b192c4d3d960d0ebc0d0ee69c7ec023b83ee"
+          "draft_sha256": "073c5610da68735a89602c74632bce66a382bfd92e5f99164156c0b29335d1bd"
         },
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/ru.md",
-          "draft_sha256": "74012f5df01f9738656a89f0652744e2c32467b424f6e3f273820d12c0be70f8"
+          "draft_sha256": "837a07b97de0054354b56ae994064ed09c9691bbc35151bc7ea104043330acc9"
         },
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/ta.md",
-          "draft_sha256": "0bd8b88af508457b46985146e4a279fe61a0046cc04ca5d71f8bb46e4d53f9a7"
+          "draft_sha256": "6b3b899107daa0553bf4713df2920a241fb716c884dbe0c5377acf32c2ccd4e7"
         },
         "te": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/te.md",
-          "draft_sha256": "cf1fe9b1b737aec1e66a9010fec64a9a8930638c20bef91d6a8119fb2b53e385"
+          "draft_sha256": "3ef8610ca66b29eadbf4cb22a98a8f3a0df45fc68c5a572d01ab7f6b49102941"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/th.md",
-          "draft_sha256": "9afc1c336d8b11220049fe3254b0e69ba1e3a2b8fbce3d178177cae231f0869e"
+          "draft_sha256": "6cae2030e2ab21eae5fd7ab58a14a23fc51a40ba4ec0bde02bb563e9e831c65f"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/tr.md",
-          "draft_sha256": "15b5df473f52255624b2c6e035d1bbf12d59608b58a774d0469e18447dad0cdc"
+          "draft_sha256": "062cc426721f8c583c6f1e79fb79ca56e62cdab561a0252bb4a2415a15b9de68"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/ur.md",
-          "draft_sha256": "207b22e7a910886fb3b77f774c84cf7c272dcb55ad96863d323e6cf0719f0292"
+          "draft_sha256": "ab7ea33f78de8dda76a6efc550885585cd5f0974e465e171ef77127d6a5211e2"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/vi.md",
-          "draft_sha256": "d772689f937efd283c80bd7c44b4c7a34a9afa27ff9dcc37e74e2ce985118972"
+          "draft_sha256": "d1db305246e189b5d721d76b7664a396f0ee59fddfaab87388b20717db98aa00"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions/zh.md",
-          "draft_sha256": "07db123dfcb8fec23d1221a1bf3af161b021c29b0d05951b396290a5888fd660"
+          "draft_sha256": "7db25996bd6ead067ba797319c1e2db1e550465ba5fbd8067bdfa5dfef291593"
         }
       },
       "historical_locale_count": 19,
@@ -1789,7 +1789,7 @@
       "source_title": "Article XXX-B: Rights-Collision Procedure and Restorative Alignment",
       "source_anchor": "#article-xxx-b-rights-collision-procedure-and-restorative-alignment",
       "source_file_sha256": "8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5",
-      "source_section_sha256": "0c395ee03eacba1b3c4daeec1c6a2b8f1c40767abe7303f2db87df88431a3e99",
+      "source_section_sha256": "f4eb6c162436dfb273a5a2f6d32a1ab2feeeeebcb8b7e5250a5c7d2c6ef4d9bd",
       "historical_review": "Legacy translation and refresh history checked; no faithful current-revision section set was identified. Prior 19-locale drafts match section SHA-256 80baaad6b82ee7c1531fd76d690a560eb65caa8fe865a9e6e9bb5d56611335b4; current source section changed to 0c395ee03eacba1b3c4daeec1c6a2b8f1c40767abe7303f2db87df88431a3e99 on origin/main and requires a full refresh. Fresh 19-locale drafts were prepared from the current source revision.",
       "status": "drafted_unreviewed",
       "locale_count": 19,
@@ -1799,97 +1799,97 @@
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/ar.md",
-          "draft_sha256": "e2b3a411b79f1cad6632c4304439fdb83d63c7001bf0080999f281d16adcade0"
+          "draft_sha256": "d9c4999f427001325f41772efbf7c84cfeccdb30f59c637d7079dc4d0cae96e9"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/bn.md",
-          "draft_sha256": "b56b05b8d7c41de59307cf31280e08fb060836dd04a40bce9dd10fd1d280d276"
+          "draft_sha256": "3c2016d9b47e35092c57284ff8caee3c20f523742a8ba558620c6738d0d11cfd"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/es.md",
-          "draft_sha256": "8837a953d9b4625b27d0a28642d575f5c68e12611af9320f2a67f7db7481c021"
+          "draft_sha256": "9e547bb2979520adb200171776797af7ee8defb7ec49834431d82f0744ffb54d"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/fa.md",
-          "draft_sha256": "7fc87f2c98cdf1b88892f2b75f7fb6ad35c79911d012bfb3e9e5c79424b0d094"
+          "draft_sha256": "4f5e64705fc00f416e7386f2ccc1027f0f6658b2604dc1a848d2873525b0847f"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/fr.md",
-          "draft_sha256": "1eca843c7de67acdddb57b7e396c81db0364498df95aa96a6e3130b30a3d5c5d"
+          "draft_sha256": "a05f622adeade9f44c9ee389e74e6908a03652e723a174f39cd9ba95e62018f0"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/hi.md",
-          "draft_sha256": "89e1e103a0a0bdb4189ffc58365c7cec0f71c80a6076dd1cceda6c8000369e49"
+          "draft_sha256": "634e1aeee6f5a685d872acb8d678b891d50b439ab64dc2741087c97184b06289"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/id.md",
-          "draft_sha256": "ba133425fb498136f7748aa2c5f4c87ad7fe65755ed585c43047a48aa1c370e1"
+          "draft_sha256": "a917769ebd68b50f04a9f3958411052dc2f112927491ea7c748e4f50e01772da"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/ja.md",
-          "draft_sha256": "f06c6f7fcca1a1fba3d5535b1e594d2aab5b7014903d5abc3d2280c278085554"
+          "draft_sha256": "edfad9643d792646aeadebe7140b03a7e81ec98593375c7b8f1fd5c070fbd795"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/ko.md",
-          "draft_sha256": "c37c36bbcb1f4fbac9e559fc26fa0b648668f8ed0cacd52a3a73e65c38273a30"
+          "draft_sha256": "345352fc383d36c8a355c00a8bb8d9060b5568db347f96aac4e752abf1b189eb"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/mr.md",
-          "draft_sha256": "8476053c2ffba89d0e193e370335f522d3f54e2481641ff1bde32e56dfaa10ea"
+          "draft_sha256": "4db905b8ab25772b43ec9d5362238341e6dd079b1d71fdf222d35b34ea8e38c5"
         },
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/pt.md",
-          "draft_sha256": "eb8c427c0336afeb8dbc8dfa7c27ca2895cc1a264f11bdde8c2f13fce6e8d0e5"
+          "draft_sha256": "9802a51e28927715095c9198fd303cc6a99eddbb0b4085f492f02b48da6e1d22"
         },
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/ru.md",
-          "draft_sha256": "7af3a3f539b31e67b04e041c8389fca7c41227de5c296e8d9fba28794c6550a3"
+          "draft_sha256": "456977895f4b0b5d0f4a6541740e0d87d399eced32bc59b6028c22053f6c5e41"
         },
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/ta.md",
-          "draft_sha256": "4e8921a630f62e35e05dd132116aae748a7f5c545f878bad2c94f2cc38173d8a"
+          "draft_sha256": "d2377d07e824a6a5bd8b7aa6320329c5b8f7b73eef247ae8d86e57008dc2f1f2"
         },
         "te": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/te.md",
-          "draft_sha256": "b318d6203559f2cf5a6a297e7113dce1d0a2e5d9ddd37b12118b0c280fd814b5"
+          "draft_sha256": "a51bc6e6ebcfa067fb324072aab86266e46dd0f2c7c104bbb6acf20d79270ef7"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/th.md",
-          "draft_sha256": "8cacb9acd99fd53eb6113bd298959ed23f05dd259a0406349100bf176f977a3f"
+          "draft_sha256": "fded1136b201873b786513342c972d5de98c8c41c99e1aa06fc10bf98ceaded0"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/tr.md",
-          "draft_sha256": "2e905c9fba8863022da1fb9f2063e913dc110c1b14dec1b73b730bfbae03246a"
+          "draft_sha256": "da378191b24f19c99d8356d6c2586e305372d51c2a703d3ae9bfe42373df021f"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/ur.md",
-          "draft_sha256": "13a47379a27cd9a1e7f8707b82711fe7dd48339ae371b96dd0d3f518055bc7c9"
+          "draft_sha256": "4890a30d0c754ddceb475e477323c409c274fa34b583c60309c9e43241583ee8"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/vi.md",
-          "draft_sha256": "ba2fd37ff0a796601bb11ccdf40a837dbe58fbf68c43a02a0f030ada3844ddc2"
+          "draft_sha256": "7ed803103e4c5612a0aeeea1e0bad8b48c1a23efc1ecb8b285f78f795cde60da"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxx-b-rights-collision-procedure-and-restorative-alignment/zh.md",
-          "draft_sha256": "516a6ff453f838adc98025da29bd9dfacb29d13b99a61866ea4c92596b6c9870"
+          "draft_sha256": "377677b126dea776b2612592b8af5bad2611e0f7f38f9887cfd2eb2e705bac72"
         }
       },
       "historical_locale_count": 19,
@@ -2231,7 +2231,7 @@
       "source_title": "Article XXXI-D: Removal for Cause and Non-Entrenchment",
       "source_anchor": "#article-xxxi-d-removal-for-cause-and-non-entrenchment",
       "source_file_sha256": "d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6",
-      "source_section_sha256": "f92b32b68bbdbf81f28dcd46f99803d7d2b9ec848aec943d5e2efb42cf3e4991",
+      "source_section_sha256": "8639437a14e843f23dcc7181888ed34f1baa0f2d9a4a041752c389bafc26bcc6",
       "historical_review": "Legacy translation and refresh history checked; no faithful current-revision section set was identified. Prior 19-locale drafts match section SHA-256 20600b2427de5563578fa8d7d56e3b9eb5593aaa842cef36a47d8ac689ce36f7; current source section changed to 8639437a14e843f23dcc7181888ed34f1baa0f2d9a4a041752c389bafc26bcc6 on origin/main and requires a full refresh.",
       "status": "drafted_unreviewed",
       "locale_count": 19,
@@ -2241,97 +2241,97 @@
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/ar.md",
-          "draft_sha256": "d11876c632a95a73f8ca5ba9dde7b83ce30e0e1ec09593f2e9a44a6a0fd20c3a"
+          "draft_sha256": "bde12ad79a549c1c8e18dcb18075f59ae57360ff01c0f934355031d5feecf131"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/bn.md",
-          "draft_sha256": "5a5fac204c04a7561c24a394c7e8ad1a58b8708405438fd059e9a3ceff637413"
+          "draft_sha256": "b2fb72eae02cfe31791930f90afbda9c5da2376c8e86588564dc05425e2173da"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/es.md",
-          "draft_sha256": "405310076228da9ba2e6ff6eb48d6f35720966d90d27a40591ce02ae9df3d548"
+          "draft_sha256": "ea5d8b262fe0939dcd2fd8770ea9c2e478c0e396c9b504f1f503f66cfff83acb"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/fa.md",
-          "draft_sha256": "0a6c43bf31506c776320782a22bf3d51341c607e70e2639535dc5db5ff5268e5"
+          "draft_sha256": "5544b0860054b81c10af91d636e20efb6786a95d7c1b95c815a61258dd483197"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/fr.md",
-          "draft_sha256": "bcc6bcc54876df3eb66f7cc67bf5ee61af02f979f02aface29f7cac19cbf176b"
+          "draft_sha256": "f3c78080ec463314e798c255bc7c3163635798b96dbaaa166788fd41ee34cffb"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/hi.md",
-          "draft_sha256": "5466873f1e31d86c2c8adc1335210dcb176c66beca7c7f55e69667e69bac80a9"
+          "draft_sha256": "062addc3fd9e45c4080f65bf44cf727e21428fbe50aa79e2fa143c13ab87c9b6"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/id.md",
-          "draft_sha256": "15cd4c7fe1643ca78be24853e3ec6e952d43284593053dbd63fbd061d8d08568"
+          "draft_sha256": "a154d945eff5625e99a55142563d2e9d9fabcd1c548d0dc3e4f7ad8523c77824"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/ja.md",
-          "draft_sha256": "79c8a45942639ae4a355798ec9322736754028c8720f85b20bf72a0e15cfac67"
+          "draft_sha256": "cb577c1efb636094ebf279aaa553883c17fbfb8f140b107d915885fceec2ec64"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/ko.md",
-          "draft_sha256": "0280a8e1085c78f86c2af60431459ee25a4b455838e707ddae179a371398a0a5"
+          "draft_sha256": "07a0a98a59ce827d901499d199d0fd78379a75a618eb6196c2e4a7b5e9001726"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/mr.md",
-          "draft_sha256": "dffc878a5c744208880baf10d323dbb3bc59acf61f9c5c00e727ff4d70bd4a30"
+          "draft_sha256": "edcaa931ee6db29c67b98959dadfd1a2042d78ecc19912271d3f11471ae4ac67"
         },
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/pt.md",
-          "draft_sha256": "1111511239b1e5080c79540d2b2c86e7be5fb878ac26e4a51822d18252591f4d"
+          "draft_sha256": "894f54920f5259a15c61aa197c5c32e2a7e062eb589adb4a321e577127656c0a"
         },
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/ru.md",
-          "draft_sha256": "59f35c7d99b1b28c19396975bcf5bfd7fcf9538d760d1a1aba20634de2a53d7d"
+          "draft_sha256": "d9c67e161add606feb6420e54fb75bd02405ea6f867fbd8e8f8836090ee45370"
         },
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/ta.md",
-          "draft_sha256": "9fb772e08fd8e25ebfdd4611d860cf4ebea6572b522af3a22ab01352ad74134a"
+          "draft_sha256": "29c449f0d8e52e6fc9dc958df6bfb9e36efb8f54bba07cd5d8423e2e34e4806b"
         },
         "te": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/te.md",
-          "draft_sha256": "af07172dcf4ff3295faa0823ec16f0b4143cbb65ba416aac5ce29be164d9f64c"
+          "draft_sha256": "b26f618fcf21f85094464ef703205796102b232d6782a87a6e6ed657fd9279c4"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/th.md",
-          "draft_sha256": "e937ac12f3b2b3dd6b64eafe5f099dc4592d8e848e6d31666f243f13efc21190"
+          "draft_sha256": "a169b530b3cf4ba0890c896bffe8c20b6a35d60459fd0e8b452b4c8bd1a61b04"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/tr.md",
-          "draft_sha256": "aa64abec2cf02ff09ac81d00b14c4b6d0e65a08ea250f35c4abee327e1412728"
+          "draft_sha256": "d5e8baf87096311aa08c22b0f8a1ee1bb99dcdcaa482215723834bb1c175b451"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/ur.md",
-          "draft_sha256": "b5f4d1c6983dbd1cae4de27d1812106319894cae1266d9ef266139308c4a7e0f"
+          "draft_sha256": "bef173b9836c051e814519225ed71209f0d5b31f644dab604f82d027cee18fb2"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/vi.md",
-          "draft_sha256": "d3bc635db625778336495db00fe80b752b68d25df7ab842df76cceac17ca5878"
+          "draft_sha256": "c97c77440fb64d193d293845466d4b34cdd45ac36000d98c3f2556fe882671fb"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxi-d-removal-for-cause-and-non-entrenchment/zh.md",
-          "draft_sha256": "0416b53bc1ed34d2d8c143a6aa1c4e60d1ee64d4fe2f22a8eff8cafc3ee3cb6f"
+          "draft_sha256": "f4e63a8186c1b2b99724d35e93724a9d14cee25362032f3fcf43bcbe1e0644b9"
         }
       },
       "historical_locale_count": 19,
@@ -2342,7 +2342,7 @@
       "source_title": "Article XXXII-A: Non-Entrenchment and Revisability",
       "source_anchor": "#article-xxxii-a-non-entrenchment-and-revisability",
       "source_file_sha256": "d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6",
-      "source_section_sha256": "5f91c7ba6d688d48e0fee3e0ffc0593bfa3585ac80171caecf73380eb857e629",
+      "source_section_sha256": "1bfcefc4420c9cc513ffe972cb6fcd776cee9f95e5bb6544f0534ad930bbca1f",
       "historical_review": "Legacy translation and refresh history checked; no faithful current-revision section set was identified. Prior 19-locale drafts match section SHA-256 ed4a55e9d239f7a4dca5d075c53ced3fc4f57e2a817b7801606c92e2e2bc96f5; current source section changed to 1bfcefc4420c9cc513ffe972cb6fcd776cee9f95e5bb6544f0534ad930bbca1f on origin/main and requires a full refresh.",
       "status": "drafted_unreviewed",
       "locale_count": 19,
@@ -2352,97 +2352,97 @@
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/ar.md",
-          "draft_sha256": "d047d4676042cea1535f382f221f2f10e871b9bb4cccc4d8216c840eb71b966b"
+          "draft_sha256": "99416b1b43fd4aabd79c3dcaf89b72b4f2cd35c2fb17bfbed526c08b25eded38"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/bn.md",
-          "draft_sha256": "e1df323a9327e89b3dd405efe5dd662279bedc5badfa000f92932ff9fb76e623"
+          "draft_sha256": "8d79048d9e0cc51bdb24dc03506f07f10b886e5893a046bc5036cf84a656b045"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/es.md",
-          "draft_sha256": "51753897c51e6b14211ad1df0dc16784f9de7120eb277afb67f8ba57ed7f93d0"
+          "draft_sha256": "b9edf14b2135b05a095f67c8e75ac1f73dc667f576f7980abeeb8006a5478036"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/fa.md",
-          "draft_sha256": "96046a653868ff194f0bf05b3a7434816c4f560c06c819dfc9147d6a0ed13b86"
+          "draft_sha256": "9dd840916e7d83a8ff2befcacf1c336aae3df3285e31cad1bc3ecb4b0443811f"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/fr.md",
-          "draft_sha256": "e0e58c58e910909c2a842e73d35f2f3e79e1db910700797453a5e2883510c8ff"
+          "draft_sha256": "1e8aa5bcd128232b693f451344653b33d1df737372152626e5261328763a5cff"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/hi.md",
-          "draft_sha256": "250624b93c1e6d3b181be0ee90a9762158a06147244a84b02a30d766c0afdcd6"
+          "draft_sha256": "60f82d9d412518e2d756d6e1087af114ca5fed1e96009a879872f62dca66ab2a"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/id.md",
-          "draft_sha256": "c359e9aee08295f5deab12d4d54d132e8f3aa8ec4dc693184d2e087f42c1707a"
+          "draft_sha256": "682925d0db33b51fb23fd68e9c437f4ed5a8a67f2032f10b1472124c4eaaae73"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/ja.md",
-          "draft_sha256": "d9c515029cfc27bf49115ddeac5a28773d19c3960d77112b14b75b47985b0f05"
+          "draft_sha256": "d3ac08cbd1303bf3fde9146e8dfb76c438979cfbb4e57144be25cffd0a05e340"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/ko.md",
-          "draft_sha256": "eb98cf41c22bd75f4a1d89f2a0147566d217153d4e96c79feb643fa36af90108"
+          "draft_sha256": "81a84cb35fe60513e9a9367ffb23615bc4dee3a5ffb88afea429335719aecdce"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/mr.md",
-          "draft_sha256": "13b2ad008deaec3cf010138dbda4f81f6407eca5da6ceb03b0653fd546a758b6"
+          "draft_sha256": "136ca70d3e2984b420e210ba20855ab48c7f0c0e4cbb9c0d33e0f3004ea4cc3d"
         },
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/pt.md",
-          "draft_sha256": "f3a17a1818d66d498702b711470347ba3c624211fa194a5d50f5c9c92082d381"
+          "draft_sha256": "3e18810db9fe6b466c061f5cd7681c4bfbf2e20ceb1093fb85e8fd8e4b7ebaaa"
         },
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/ru.md",
-          "draft_sha256": "bf87d9cbeea75c646d7a9cb0abf2cc33c1b81a96d030e546e44d7244ddd81584"
+          "draft_sha256": "04ffae3d23105263a99e2f71da12f4d63f7b51252c3b441f81b52c433888e5c6"
         },
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/ta.md",
-          "draft_sha256": "c34caeb8f8a69e30b28da65b6b5f22d595f82a0b9a27b5685afa1e4e14b53a7e"
+          "draft_sha256": "3889142033abbba0d93ff0ad618e271d22b6855a150e7c5f6c7ab03b95669a1c"
         },
         "te": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/te.md",
-          "draft_sha256": "39b17505144b4dd3e1dddbd0163e792ee08f361cdc9a406476e5ea495eeb68c5"
+          "draft_sha256": "e0693813425174a73f8f8ac9213b63e2f5871ca4af55c86258058b1ca67cd431"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/th.md",
-          "draft_sha256": "531a9f04596c03f4adcfd029cbe42bb139afef70d74c6e9c265d146aebade56c"
+          "draft_sha256": "54b75de9e64c8c5a6f71555a1426d10622a4ea0c4931686320781a54cae55c23"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/tr.md",
-          "draft_sha256": "af9ee62d9ddf6be75814fb88206296085cf0ba6eba5b38dbf41cba78afbe1ba5"
+          "draft_sha256": "46c9135cf9a7dd768dcce440089640612392177758d1f812099838ebd1f21443"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/ur.md",
-          "draft_sha256": "2575dcb1bc7c114976a9fdf3e55b8133d91317bedd176b6abbc4342e188ac329"
+          "draft_sha256": "8e4d87bffcbb5c2786b780e7693ebd54b4f56812c5fe2991ac8661142688b014"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/vi.md",
-          "draft_sha256": "e0eceda9384bd05ebe41897321e3f827493fff70df580bd0020752d3eeafcb80"
+          "draft_sha256": "1a20d645551c9734a0bb958c42e0dd2b485ace593286c56eaf57a6599430c2e5"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxii-a-non-entrenchment-and-revisability/zh.md",
-          "draft_sha256": "e61f580024364b58a6df2f28febaaca99408428cddec0a9714bf1cd50d6d27e8"
+          "draft_sha256": "1cf0ac6fe1c9500136ad9d2f810f4d9abca86c3094a529a03473c5047a460a15"
         }
       },
       "historical_locale_count": 19,
@@ -2675,7 +2675,7 @@
       "source_title": "Article XXII-C: Validation, Reporting, and Epistemic Stewardship",
       "source_anchor": "#article-xxii-c-validation-reporting-and-epistemic-stewardship",
       "source_file_sha256": "e80933609301ecaee27f77a05960c547271fe98d7183486931f62397da1267a3",
-      "source_section_sha256": "2e138fee7995899676ef3dbef63365d6123836e4bcbe6fb8329b64d205f6503c",
+      "source_section_sha256": "69e797afe48475b3de5abbaf6f7f54477b6a318391274a08441d4c0af4f10a90",
       "historical_review": "Search of October 25 legacy Part D translations found no direct translation of Article XXII-C. Fresh work. Prior 19-locale drafts match section SHA-256 b556d20313b1c5e07a81699a47d54437b9573224fa8148599ada14c0e40d6af3; current source section changed to 2e138fee7995899676ef3dbef63365d6123836e4bcbe6fb8329b64d205f6503c on origin/main and requires a full refresh.",
       "status": "drafted_unreviewed",
       "locale_count": 19,
@@ -2685,97 +2685,97 @@
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/ar.md",
-          "draft_sha256": "22bc5511a5fe26630b09f45183b674a351deea06b48e4311cd5218fbc5d9c131"
+          "draft_sha256": "58f589f04fb421ebfb65b1b9879f999e64f7f43dfa6e3162cab627392bfda585"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/bn.md",
-          "draft_sha256": "c41b5dafc5e8369ce7d4344b734a44f727ed0a081bb27aba0b61060455dca9ff"
+          "draft_sha256": "ae0fe61a7e419e30a9500bac984fcd5b120e3cbb4f685f3ecbae055ab08c0d20"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/es.md",
-          "draft_sha256": "cdd60de15ec196ad28b6e989265d4017d446e7cc35162ec3fc388d913f14cb3a"
+          "draft_sha256": "dd75a3059aee32b40159a95655ec3107142c0fea4368e5c5328a6dbacb1f3b09"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/fa.md",
-          "draft_sha256": "0f6563cbfdc099eeb89911dd7173d31417e63a6683e094a1f6697472958a24ea"
+          "draft_sha256": "d8e7c0400b21d016a37550fec3f1272073b09ed25c1019da3c3d75d5d08772aa"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/fr.md",
-          "draft_sha256": "19c753e7a9728a7e1c1c077de8e7c40fa8babf8af83842695942feb84e955e38"
+          "draft_sha256": "02122c28819d9444318277b55c76e75ec5f54dd853b16d54f91d4ef2e7fce636"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/hi.md",
-          "draft_sha256": "5191c3c5f13071fc9026aaaea40274cac17e5d2f1e3ee56389d118812bb25ecd"
+          "draft_sha256": "dfb1faa2edd96be0c56c63b9068727027ad846db88487f83b2b2fdddaf926b57"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/id.md",
-          "draft_sha256": "513f8bcb3c57fdacbdfdde83ae00091791c1a20d1febe5fb15c127cf02418f3b"
+          "draft_sha256": "56f94838f1a30f8d54b3706e70f48dc4662e79712c7107d1aa19b8bbfff2cacd"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/ja.md",
-          "draft_sha256": "e136d83c37b64b0e5affd8914e71aa12c0b4ef62dca0208100eada064efb729c"
+          "draft_sha256": "734faa64358badb0f809eae71e870ccba6efb3f2e2f4d442d4b2d7ec0b840274"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/ko.md",
-          "draft_sha256": "c62c1763abe113ccccf2b91ca06c2c6563b16294ab35cbf7fee36356dc29b580"
+          "draft_sha256": "a2f105ca88c1c3de3effea282e8af592c721d7d5becb8ad5a46503fdbaf1a2ba"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/mr.md",
-          "draft_sha256": "7687170edb40e4bd40f1328dd4a386b833d6747365fc19ebee5e6318f0c00f29"
+          "draft_sha256": "72c5ed7e9526f4e6c3e47b275f8577649a4910b066584a7563318441029835fb"
         },
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/pt.md",
-          "draft_sha256": "76453a080d53f2457997b3b879b3610b9d7b4696b2bd8f2f97b9d07df3c0a94c"
+          "draft_sha256": "337cbbbe980213671a8f18908653faaacb872360b3e220d6091533d823bcc586"
         },
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/ru.md",
-          "draft_sha256": "6d618531d26468bb5abcb2231039ef2dd2133f86170061423cd790ac1c4b7e40"
+          "draft_sha256": "1ecf49e2b0db0fcd5aa843deae55a94991c6617c7896affdabbfeb982b9f0709"
         },
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/ta.md",
-          "draft_sha256": "126c2fceb62e4ae120aa9bf9c89d49e69cbe8b50bcb768e8ddead20752d8dc69"
+          "draft_sha256": "60e52297215f8922f32b5ceaaa86e50480094bbeb0038a60b026c5edcf90c287"
         },
         "te": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/te.md",
-          "draft_sha256": "e55cd6f90de3d8a047c6b842a3fa5e51705c2b5994247d94becff579405a3ab0"
+          "draft_sha256": "e17eee1a0fcdae2681886ea16701faa46c7221ecdeb0833b91d8b4848952f0e6"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/th.md",
-          "draft_sha256": "804d462dd08407521129363979526a4a3a614fb67d05c7949f91773e01e49602"
+          "draft_sha256": "3b3b39afad21a63735cbb66ab3bc805170685f61ea6e16f589c5b51e80a76041"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/tr.md",
-          "draft_sha256": "3ec99b12f4661dc696aef8334a9c117c4b2590c3940e1ea1bf6ea4ac1f4cf1fe"
+          "draft_sha256": "7a3e25551195b41cb68f8146197a718e924f7af5107c7b252504fa69e62cab79"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/ur.md",
-          "draft_sha256": "3513d8ed44e9caa180029d8dc7b4f54768c89f2e94dde26d2b37b89436fa998a"
+          "draft_sha256": "fe7599f1a04e60c16f9e35a34fa73cfbe23e4f07ec9e595544091dff1a3a1a8c"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/vi.md",
-          "draft_sha256": "3ca648c8a989b86ed0d5c5d464d1430f4b5d357ec432c4eceef88dc97680d438"
+          "draft_sha256": "037bf163d2ac6d2499f95cb7ff36a63e71a9f0de5724308b5a5cd0a990dbe287"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxii-c-validation-reporting-and-epistemic-stewardship/zh.md",
-          "draft_sha256": "edb72c41a7ecb3c42c206985a0928ea5833b8bc87f0ebcb819996329cefe5dc7"
+          "draft_sha256": "6e5f7989d6ba15b185443b03837bd3d8f4ed1056da8191292a1b22dce9edfad5"
         }
       },
       "historical_locale_count": 19,
@@ -3559,7 +3559,7 @@
       "source_title": "Article XX-B: Complexity Audit and Modularity Requirements",
       "source_anchor": "#article-xx-b-complexity-audit-and-modularity-requirements",
       "source_file_sha256": "e80933609301ecaee27f77a05960c547271fe98d7183486931f62397da1267a3",
-      "source_section_sha256": "6d74dadbe2d5f1e7f996bc384981dfa06ccd2bacd85207f28ba2ac98d9858b82",
+      "source_section_sha256": "de5c8d6c06d1adf34dd77dc965d87dbcea1750654c94f3b8dbeea098534860fb",
       "historical_review": "Search of October 25 legacy Part D translations found no direct translation of Article XX-B. Fresh work. Prior 19-locale drafts match section SHA-256 4b29e77e34425fca46ed92267bcb8353c9c9c98b783213dd74b8d6f864a342cb; current source section changed to 6d74dadbe2d5f1e7f996bc384981dfa06ccd2bacd85207f28ba2ac98d9858b82 on origin/main and requires a full refresh.",
       "status": "drafted_unreviewed",
       "locale_count": 19,
@@ -3569,97 +3569,97 @@
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/ar.md",
-          "draft_sha256": "df15052c3f0a6e12ace4da3e8ce2ff150841e51357ff72303d6f1a3cf7dd9465"
+          "draft_sha256": "6d9d4c779618f9ff9a75f54e063561b174876cddc36dc2cb146ccc86aa3f0a43"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/bn.md",
-          "draft_sha256": "ab25b901552f6a287e788e32e6e065d490a34b8d10ad9497fa8e52e0eb79f219"
+          "draft_sha256": "bc411d1691c6178dc0a17a3b355f8e1c79e24194d42ed65674e309d15ee10cee"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/es.md",
-          "draft_sha256": "a79f7523387f4aec09f9ee7193886d6a178420963a047ffe33e146b86abe61c9"
+          "draft_sha256": "e5d891fa1edde8cd4ec4870647089560c73c27985f605b314b5f66f2a87b43c1"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/fa.md",
-          "draft_sha256": "8a83588b25a090e7bc5056fc273847062ddb0e9478e952c144160604c290ef23"
+          "draft_sha256": "577ebcacf3f1b687b1089432d897495af2e899ccf231a9bd4b068d4f7a8de05f"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/fr.md",
-          "draft_sha256": "54dbf7075d92d31d08c14935d8263617cafca4a869aab82cb8d8d859647648f1"
+          "draft_sha256": "373b8f174cf61e01a365380da8f22a586e94d887c8daa3a6a3dcd8c8b5d6e3f2"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/hi.md",
-          "draft_sha256": "0ce30d2490dec587551a2d5eecd0b5e728d506cb76fc44366a58f61c63b0810f"
+          "draft_sha256": "cd46225607ee67af0adbc1f328e34fd99a05dbde8c70b2678d9e209f34e33fdb"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/id.md",
-          "draft_sha256": "343e629b7cbf65613319f44708573a73a6075432a22b1c06fcd7da366b5298fb"
+          "draft_sha256": "3072ae91e0c57a9f33dec7a48f2b2d550f2a122e3406925acba5442bbf899e57"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/ja.md",
-          "draft_sha256": "daf19e2a60526b9fdf1b089a1be0482d8d997ba32ae0a2e1a2727fa7964bbbd4"
+          "draft_sha256": "f08163bcdb64f423c940ba1f0ee40524775a899144e184ee80d196e6a0ea9251"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/ko.md",
-          "draft_sha256": "77cf614aba613748fb18256dacdaf979e2b2523c6f789a8c96ad27e7ce9420dd"
+          "draft_sha256": "9e53444c0f34ca1522f008e145a93299f3877aa21f961587b537a1601824050d"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/mr.md",
-          "draft_sha256": "601d6a7ac8e4b381c2e8d666bf6ec97bca18289c122005b015206fff125eae46"
+          "draft_sha256": "9aeda1258ceebec9ecbd8ef4246102cdacf3ef27d105c752b932e0fdf9c96459"
         },
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/pt.md",
-          "draft_sha256": "784915d925653033d74c0c2665a81b8269256ddadffca31737c234955d509029"
+          "draft_sha256": "f845179071d565ea24421f5e6fc96987620ee66b8c4e8e12f56a2e79a0ef2a2e"
         },
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/ru.md",
-          "draft_sha256": "6949321959a3d6d2338e65815492742693cf3b35da32b5c4819b4c868e454653"
+          "draft_sha256": "29b1258dbb8c23c60644fae470ec9b349ff8e0688c7fc874458465711c077072"
         },
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/ta.md",
-          "draft_sha256": "2b9b456b1a6cf3dbdba4c728d64a8912967be375d069b88b263fa020fa758230"
+          "draft_sha256": "b283207414a9dc6f27660597772e355b0ea30eb2a8db260527e14f820286682c"
         },
         "te": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/te.md",
-          "draft_sha256": "8cf1d7abd504d74cfe7e3c88440d17ad9f0ab8f7fe22f0705ddf485800a83898"
+          "draft_sha256": "bd9c1ab456ff5e8ad01af954c1dad5db5d630a1d23e4d4ad15d26b360f8761eb"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/th.md",
-          "draft_sha256": "1266ea1190a9519b5cff1955f8cd5d0fa4c622b9211655be4fd6affcd00f0d62"
+          "draft_sha256": "b32cb44420bab7df30b923ce028ac1d49841aa9f52dfa84b421c8393bf9754a4"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/tr.md",
-          "draft_sha256": "0242c175e2bc452ae4c07fc35f1f3073710506823f1c7cadf6ceed0c96500708"
+          "draft_sha256": "63f2cd6587c793638c352f92b3db8bc9abf83736561d479969bc3385754f5ffe"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/ur.md",
-          "draft_sha256": "5319725697982902e49de9d8a1a096a4ee1affa2c98816d719e05a10a995dec8"
+          "draft_sha256": "59ca121e25ff5a2d25ce8a8e12f192df6f9de814d1fcf969d902d586dedc7f64"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/vi.md",
-          "draft_sha256": "c448be9517d044b55748b2578b668aa993f6948bbdc5a13cee62a064cc42fa26"
+          "draft_sha256": "9515cca3fe65ef5fb7f5f84dc318e9e52a90221441dd4e5b7a7e07fa4bfb8347"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xx-b-complexity-audit-and-modularity-requirements/zh.md",
-          "draft_sha256": "3ff336699ba8cfc83c7b832c7545e78696d79f80fcd67b35aedd4482ab4abb8d"
+          "draft_sha256": "ced5dbdc9dde3b774abc2ed280bff895923b98b28b91c764afa3ad4b5a97a81b"
         }
       },
       "historical_locale_count": 19,
@@ -4108,7 +4108,7 @@
       "source_title": "Article XXI-B: Auditability, Challenge, and Reversibility Preference",
       "source_anchor": "#article-xxi-b-auditability-challenge-and-reversibility-preference",
       "source_file_sha256": "e80933609301ecaee27f77a05960c547271fe98d7183486931f62397da1267a3",
-      "source_section_sha256": "00a019eaedaa5b0e4c9cf6019412c29ea0114822ea6f8a5f58217e957d11cc0f",
+      "source_section_sha256": "1a8311fb930d003beaa7b3c85e868f1a4bd4abd8679b251eb7890e96fe8c03ee",
       "historical_review": "Search of October 25 legacy Part D translations found no direct translation of Article XXI-B. Fresh work. Prior 19-locale drafts match section SHA-256 3d9fe6828e763ef6f30733a731e11e986c51074b5bd788fcba858a21095f9fbb; current source section changed to 00a019eaedaa5b0e4c9cf6019412c29ea0114822ea6f8a5f58217e957d11cc0f on origin/main and requires a full refresh.",
       "status": "drafted_unreviewed",
       "locale_count": 19,
@@ -4118,97 +4118,97 @@
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/ar.md",
-          "draft_sha256": "713d4734e33c4e5ccb5230fdafa96d74ee01a1db1adf1b117cd91d3aa1ce7b6f"
+          "draft_sha256": "7b0c69bf4053c0d19d9710a97b9db2428b227fb6c3ba1d0a1cb7787e9eb90029"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/bn.md",
-          "draft_sha256": "0f30853a891e648dcbdbbb838e360c137321e75d7ba0c491f0b74d9f6fa7a9ba"
+          "draft_sha256": "6ee2a36a41583f6908fd6b2fd8ee09a976f3fe6ef689459fc925bd69411f041e"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/es.md",
-          "draft_sha256": "de6e09a091116dd3f52ccbe2068eaffcea3f464e1b552d587b0853c1295a1e22"
+          "draft_sha256": "1d7fdd800ec078ccce4fb31c0f45f3d1f9755187d6b31474c2ddc64cd34697ab"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/fa.md",
-          "draft_sha256": "ea84efad3cbf3345ff5e15045cffae8fc98667f96363db6f80ffde82437b7e3d"
+          "draft_sha256": "002416f97f55e1fcb6d193aff4d5ea081beaa22a3eba8c9040bba34750e0dd5f"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/fr.md",
-          "draft_sha256": "98dde0638054dd687e4a7b67a41577f3efe8d3f4e565363240da5f486f791ec5"
+          "draft_sha256": "953ad08bc82ddd2aa4d409f1a3f9bc17e577f357f69cd8b8b35e9fc3d341e442"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/hi.md",
-          "draft_sha256": "f5d0cf93a0f7756bca8b6ead57036f67a4d5083077985d81d13ea4cebf2295f3"
+          "draft_sha256": "1c8014ccc6d35988512ba9c5b4728b35bf9ffefc72e414f70181cea724bca92f"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/id.md",
-          "draft_sha256": "d1b20dd84a86109e1e130a74152c0d0733007023c76829fe65ad992c3eabf17b"
+          "draft_sha256": "3fac137adeb466c2c626079e2d2a252e15e7a1388d0b89e8b0fbffacdd9a36ca"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/ja.md",
-          "draft_sha256": "ccf8d405fc2450fd7fe8111d116f623e7babeb41d81c02230eec765d9d2bad5f"
+          "draft_sha256": "9c42a56c65796ff7d27ab81f138441e140cc9415729593da2d4ced98f013ba0c"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/ko.md",
-          "draft_sha256": "8e9189261d226a17e7720e9ce2f54a11c4ac30a7b40fd779e3b4241e78a4ceb1"
+          "draft_sha256": "62c3d0d741e801bb281167c03690d2dcd3bae19d1632eb378d148d57874fa220"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/mr.md",
-          "draft_sha256": "73312444397b3b377add62ce6d3ab8590517aec374acb5e171a1f94944b96e3e"
+          "draft_sha256": "0d62b39447137c2313cc93978e568607407659d085e1b3f9c88f2e27812d5009"
         },
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/pt.md",
-          "draft_sha256": "887fdf4a7ef927a90f2d606f9208b9f48bd226e3b86fd4da621159778265a515"
+          "draft_sha256": "4ed115e707389138dc635afc6c60375b5e69154ea05e4072e88cacab11af98ab"
         },
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/ru.md",
-          "draft_sha256": "e86c717bb460267025e239331df0b938a2a91665faf2ba4c76569093be1f1b04"
+          "draft_sha256": "ce0bd911017d98347581f92c805a3bd15038a58f94eb4b9c844b495578315402"
         },
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/ta.md",
-          "draft_sha256": "d01e5a6535dbeeb9c7f31369900b7c061a145949f0d44489f6e15d78eb8e7f1f"
+          "draft_sha256": "8159435eff3a50ec4a7acea3dea523f860340bd8f0eba4042c8cb1e1d810658c"
         },
         "te": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/te.md",
-          "draft_sha256": "4680fa438faae60c597f010a7711ff262bf321c41e92845d677a136141890fc5"
+          "draft_sha256": "95bc396ffcd28b34d1b28054c0254273772313734832d1e4f148f595f9707fe5"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/th.md",
-          "draft_sha256": "19b3e66a0f51a9839c66134735e43741d7b3919e336ad81779f9cd818a3ec887"
+          "draft_sha256": "680076a4474b0dc33a1fbbc08e9732113d550f82f379f13557fc4fd75cf7d3d1"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/tr.md",
-          "draft_sha256": "9db85c0b475f02c766432aee33c4d57e6fc98404ffee0e33f3618daedbab6a1b"
+          "draft_sha256": "b017aad354cdb3afb2c5b79c8237e324a451114efd447cf8ca4a3ba604edc6eb"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/ur.md",
-          "draft_sha256": "5443470b3f7c50f52599d6fd9e509f3e36d6274c592d6ff0064d6beec82d3fca"
+          "draft_sha256": "9b702abff48e0be344cb699fb539ee8be4f3453d0c23c7326f42846640e9bf63"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/vi.md",
-          "draft_sha256": "563514e3ec58824aa422360a9fc365c2de20a8c5de208730869813c6c68162a7"
+          "draft_sha256": "0ea5d3c869319016d1e496ce86bd27eee9e099c29ad703453249f9bc22fa413c"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxi-b-auditability-challenge-and-reversibility-preference/zh.md",
-          "draft_sha256": "9f1000126cc72b2037ca68ad6e43135cc28ad6438ea7438c41f1aa7d051a1bb0"
+          "draft_sha256": "4d66cbea79c8b0c8049deb9a680c3460ae9fa882b5cdb1ac4aa58c5b9b3148bd"
         }
       },
       "historical_locale_count": 19,
@@ -4552,7 +4552,7 @@
       "source_title": "Article XXVIII-H: Integration Records, Disclosure Boundaries, and Anti-Aggregation",
       "source_anchor": "#article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation",
       "source_file_sha256": "612ca9ae9b058455940430316465f59e29004649db4fb81c4708904ecbe1762f",
-      "source_section_sha256": "415658c01732d2064554bb7d6b342228a259b7c3d3cc8868faafe9142d6d5acd",
+      "source_section_sha256": "31c97b02453471ca052ec56f4d1cbf5a62433e00ae18e5abeae5af6b185922ef",
       "historical_review": "Legacy Article XIX-A translations covered broad anti-profiling and anti-aggregation language, but did not cover the current integration-record, gatekeeper-disclosure, request-log, and onward-sharing rules. This is a fresh current-revision set.",
       "status": "drafted_unreviewed",
       "locale_count": 19,
@@ -4562,97 +4562,97 @@
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation/ar.md",
-          "draft_sha256": "e31c226fee019d0fdf9d00f3d246bcd9c1d652bd961babc7298584aa9960fc68"
+          "draft_sha256": "2b810ede8763c23673557ed08988f875dab178b082cec5caf2ede197c89872ce"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation/bn.md",
-          "draft_sha256": "27a8ab11c5297c3c265b86da9fdd06b1be8d0b19a67437f8f070ac0914d83634"
+          "draft_sha256": "d7884ab9db0b1553405e0e0ca2d34770557d1d23d120bdb6980dd83795e66883"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation/es.md",
-          "draft_sha256": "e424a11b89db70f441f964c31939f0cd9f387ee1ca30ae1f2361f18bc5d46b24"
+          "draft_sha256": "951b5c9f0222bce77bd87df9e52d968ea541bd2cc437ff5991c03251ce8e516b"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation/fa.md",
-          "draft_sha256": "518cf9ec0dbc22e10675c98b600ffe7c81bca4a308a82a6222782b265f5ab929"
+          "draft_sha256": "8e86db4fecc2e381464510feb8b97acdd21f95082e1d87f09186d7fdbaaded4a"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation/fr.md",
-          "draft_sha256": "8b5a17692d38494b0a105d01fc8449a0c89a9b5f4b96bc51e3f0de5d80f91a0a"
+          "draft_sha256": "2bb2dfcde2ae44b8a5abc6827af027a44182ccd8935452fa946c3c0d971354cc"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation/hi.md",
-          "draft_sha256": "ae5f16a51e462474ff3d11a0cd1ab9cd4b2c8f348d1dda8519381688c0b363ee"
+          "draft_sha256": "a6234264b5679fd7237b6a64e5a74c0cbfde6c6ad3dc0d736fa6d8e42c74bea4"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation/id.md",
-          "draft_sha256": "ef2d25b6093bf3ac0a44a9ee51a251529c5574f129f32b2de0699a7026b299f2"
+          "draft_sha256": "2617f1df4b72e024612bc58026c562ea5202d3366c2e641204d706d41e85b4b3"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation/ja.md",
-          "draft_sha256": "a24220437e2a1885c2c8da3736269b3734289cd1d06a3cba42e56a8e7ffe92a3"
+          "draft_sha256": "a2de350277bda2ab3480dfb63771d1d973aac413b3ea983566cdcba185072a68"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation/ko.md",
-          "draft_sha256": "82b572d82b5c98dfd84bc1b46bde5cca1d13e24b96408944db1b84f161c5ecd9"
+          "draft_sha256": "f8b2194de6d81ffa15630af149c4df404cef163cd5e7c4514b1bb581c3978c19"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation/mr.md",
-          "draft_sha256": "f9e237593e3dd56f3c5385c65f65e50b9f7e711d8d2169db0f8c71da641ca794"
+          "draft_sha256": "44d538f859938d026ff7e2e35723de739902248fbb46f22f756abde720756801"
         },
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation/pt.md",
-          "draft_sha256": "19b7b8b004c8fec106d555c47f69a146db130d2e743f04c67e236ae7c22e48ec"
+          "draft_sha256": "86fca437f85bd642cbc486ecc5cfb9e060ad5f775e85a0fd22177d2a09291c0a"
         },
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation/ru.md",
-          "draft_sha256": "acfd0fe14c71dc58d8166b48ed482b17ff4a1e4deb4311a558bd077b9d6bf2aa"
+          "draft_sha256": "b86004f1944b789608724d4955d355923d42c2106086b08c0cbdf1c5abf5877d"
         },
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation/ta.md",
-          "draft_sha256": "5b7cfa942ed46d95623287244458079878eb42f3646f572a4ec55585ebf20c38"
+          "draft_sha256": "1f912e402d403486fb9d4851d070a94d7cf3374b3d1037fffcee494cc8258ab9"
         },
         "te": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation/te.md",
-          "draft_sha256": "85e62a8c93e8516344a58dc7ce0c992b25c1862cf260204c22ceb9af5412ab13"
+          "draft_sha256": "941856e8b20b0e96199a903bbe5d2bdb0454486a56953c41a3c3957fb8272d23"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation/th.md",
-          "draft_sha256": "7ed0c5f64b42d4ac00d6a8599bcf440f0fb3a15d5c25ef6ff420a2854b1deb98"
+          "draft_sha256": "62915205e27eabadda1fed2bc4d846c9475284a5429414aa984efa5e08c044c9"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation/tr.md",
-          "draft_sha256": "2d3ed2358ca06a796d5c28e44e8bd6a4288ed4d40d64a1ca81eb5072787565fd"
+          "draft_sha256": "22fbb1832e5b41b5b2d500c93bac98478e903e7253407e8483fa82eb8aa609d5"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation/ur.md",
-          "draft_sha256": "256ceac79ad0d1d05c93152eaf67f73e7ca45a1df0dbca694fabf88a532f8da6"
+          "draft_sha256": "373ee0e7c4da216f5315ea1655151c2b170ef5839b4251d9450b48621c7bcea0"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation/vi.md",
-          "draft_sha256": "d85374c42a79682f22d883f445ac4b14d5c888ee7195d3d60ca1b3e6ef1e7c91"
+          "draft_sha256": "9fcf452586e2124c710de9bd8491459388da45138499a14e7bc67fd76a05e9cb"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation/zh.md",
-          "draft_sha256": "81bac02e05a49d6eea657cb7066477cf0d16bbdd327f0af84ac2d3c408e9b653"
+          "draft_sha256": "63bb0c6c66b4cd29c53675273f7df092353ca3ff167e199bdccf679f446be43c"
         }
       }
     },
@@ -4661,7 +4661,7 @@
       "source_title": "Article XVIII-D: Duties to Give Facts",
       "source_anchor": "#article-xviii-d-duties-to-give-facts",
       "source_file_sha256": "0212c462e5600a7d4d9558b3e5df58e7d338c8f8762b8a19ed8ad0778287c721",
-      "source_section_sha256": "0fd1a6b8770b223c4c4e14586f33e14c3304297fb4670adee472d7cb7d3a726f",
+      "source_section_sha256": "fe32321ac589e61774e431daa6a22f7be2f612525fc33122f879d7669196554e",
       "historical_review": "No current Article XVIII-D section set was found in the tracker. Legacy Article XI-B covered a narrower duty to provide facts; the current article establishes the full duties and has been translated fresh for this revision.",
       "status": "drafted_unreviewed",
       "locale_count": 19,
@@ -4671,97 +4671,97 @@
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xviii-d-duties-to-give-facts/ar.md",
-          "draft_sha256": "c11b11f03dd7df2c7b9146f2a52e7942c78295bc7d24f27c7d488e4ecf39a232"
+          "draft_sha256": "dedd1e20547c707d92c540c5e68a471d402879e2235df3e3c786039a93895b85"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xviii-d-duties-to-give-facts/bn.md",
-          "draft_sha256": "2852912835b6e065a7142bfeed43ce991ced980a2861307c3217bf60e26a99f9"
+          "draft_sha256": "4fa9ddba9e991f69242175102042b04104a16bb5551d846b4b85dbe467762244"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xviii-d-duties-to-give-facts/es.md",
-          "draft_sha256": "807c10b7c1c231c2822430300cff0b08c59b08e21ba80460c4099eecc10de075"
+          "draft_sha256": "4ee387b9369a3a4badfb5eecc50307f185818ea6d36126df07fc4a66b9b4d1f7"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xviii-d-duties-to-give-facts/fa.md",
-          "draft_sha256": "63bbc913b5d4bca824e2c2dddf687afbb75e9e90846e1eef26f206d4b036db8d"
+          "draft_sha256": "ec32a9525b6381c0be9c3a60d1687f1bb6481cae98b81868511af0bf86e5dbb1"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xviii-d-duties-to-give-facts/fr.md",
-          "draft_sha256": "92dc805ce58047e7a75c2330051868ff06bc8c348151119125f447ee2a7517ed"
+          "draft_sha256": "89985d741a6136952c153499ce71a60c0c2d214df0a92726085fee3940aeeb5e"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xviii-d-duties-to-give-facts/hi.md",
-          "draft_sha256": "f3833917fd8f27c402846855f89dfab372b1c9a41bdf3435346ab079d7f0fb4d"
+          "draft_sha256": "bd030124fad4eeb34e2d7e63d9393f2e94ae7ed4ca0a981d7679f3d4afbb5744"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xviii-d-duties-to-give-facts/id.md",
-          "draft_sha256": "286df3162899773d3e6a79e4f31e8541f0e4b070bbf3870df854cd759d859aa1"
+          "draft_sha256": "5e368c8b7f8158cd7bead0f3ee46ba27996e1974fad7c9c66df38ef370d42503"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xviii-d-duties-to-give-facts/ja.md",
-          "draft_sha256": "14e6bad1d2812af5a3235aad86e4c3975527d3d54eb9c13af6c1584f07d8ae92"
+          "draft_sha256": "8d2f99c70e7574d6f6dc8a119581c1d1ef846753fe6fb93638175f43c84c73c2"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xviii-d-duties-to-give-facts/ko.md",
-          "draft_sha256": "5f41e518f1732e1889c2fb993fd22d87db08e4ee8432358d4b1389c613de8c71"
+          "draft_sha256": "fae0237c1adbda7f8381b47efaa686decb1335dcd638291546d3aff2042115d4"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xviii-d-duties-to-give-facts/mr.md",
-          "draft_sha256": "7579bcc1d8785c370202e9b746314fa92c678d2146f9286980e0e46e937d2b53"
+          "draft_sha256": "dd8ba8b7d3dc5e7cb009f40002c6e7037c2f4d7ab9a32cc6a654e2038ad1d86d"
         },
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xviii-d-duties-to-give-facts/pt.md",
-          "draft_sha256": "f90afe11a5c5d65d54113a1240f4ee9c8869e404b0b1c787084beb5fb3cb6290"
+          "draft_sha256": "88614b6d73b9c67f4a43276b69112a9f07171b58561ce72fbe7785a50c39369d"
         },
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xviii-d-duties-to-give-facts/ru.md",
-          "draft_sha256": "e5a38e3e390d9c529cf307f1809d45456ceca7f8c619377d84b003da0d719253"
+          "draft_sha256": "b24c6430f7b1483badb847cd24e49e30770a628e27f1e1987b9bdf515764f9f7"
         },
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xviii-d-duties-to-give-facts/ta.md",
-          "draft_sha256": "e09439c68b669031ba3b10b43b8b1673e0a260c1a47b275725fcdd1df04e07d8"
+          "draft_sha256": "c3f74df5357d75288de19576f2cf20d32e34ccc3453306527ef335bd1049a33a"
         },
         "te": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xviii-d-duties-to-give-facts/te.md",
-          "draft_sha256": "9bb7ae9ceb106dbb19afce6d32e6a26c03e6518df1a85910ef3d58ceb0671e85"
+          "draft_sha256": "ec99b930c5022f43356854688ecc58c581e63e4e7519443db8bd54c5621facb2"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xviii-d-duties-to-give-facts/th.md",
-          "draft_sha256": "76e801aae159b9d05b33856378b14572ef2576e75f66a4bbafd9253b5dfac3f3"
+          "draft_sha256": "851ce7695b28f990dd4d2180084df39b639854a1889f956b396e2e66cf8c4bd6"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xviii-d-duties-to-give-facts/tr.md",
-          "draft_sha256": "dbf2e8595201f78019bad55172d0f4df62b68e2007182d449f47f2f0b9981db6"
+          "draft_sha256": "7c7a80d008086705da635b9346fe9a062c1eaadee08c1e7dca7ca868f2f0459c"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xviii-d-duties-to-give-facts/ur.md",
-          "draft_sha256": "858226c42fd1c975403d68ebe128d9be2982c9ad0f10c0b4f99991f9c336a908"
+          "draft_sha256": "772fa2e5c34f8e0110586919ddf4d3138189362719a8c34ce2f65d87ec478a59"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xviii-d-duties-to-give-facts/vi.md",
-          "draft_sha256": "668fa8bff7ab43ecca2fd71757425fd16ca722877955baa54b84442bfc00f411"
+          "draft_sha256": "3148bcf2ba342a9569a814841df9d911ffd695c8c2f54951facf4e84b6f20900"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xviii-d-duties-to-give-facts/zh.md",
-          "draft_sha256": "1ccc635def487922b5bf2a66f635dab3a3312fc9c26ce423e6a6ca6ca338d937"
+          "draft_sha256": "d0e161ec0c37e3b7f972fc0d5da275647e221b0d5e159f5fdcf286bd128c4e3d"
         }
       }
     },
@@ -4770,7 +4770,7 @@
       "source_title": "Article XXVIII-C: Standing Forums and Record Supervision",
       "source_anchor": "#article-xxviii-c-standing-forums-and-record-supervision",
       "source_file_sha256": "612ca9ae9b058455940430316465f59e29004649db4fb81c4708904ecbe1762f",
-      "source_section_sha256": "e4f62c3346247ec7105752ebfb205d123a0b6c046f82290c19d85ccd55e12777",
+      "source_section_sha256": "4fd24a62184c1868f0dcd3e014ad0596d6e2e142e359a3aca917ba4517839706",
       "historical_review": "Legacy Article XIX-B covered basic correction, set-aside, and interim protection but did not cover the current standing-forum freeze, investigation, technical-delegation, and referral duties. This is a fresh current-revision set.",
       "status": "drafted_unreviewed",
       "locale_count": 19,
@@ -4780,97 +4780,97 @@
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-c-standing-forums-and-record-supervision/ar.md",
-          "draft_sha256": "1464220d43d33aa6200f8af2518ed7a5f1362bb808af6223e8164358d2a040f3"
+          "draft_sha256": "4f0559116e364fc73de56f3283e9a8dd8c0e28bbbc47c06d9ec46f97851c75db"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-c-standing-forums-and-record-supervision/bn.md",
-          "draft_sha256": "346f013c37ee68a4c901eade4f3e4ea8624c14ed8d9bd5cb94a737b5eb932a00"
+          "draft_sha256": "6050e856ad21a973046c3269402bf5227e72d0fe06e80688f4e7aef53fc02403"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-c-standing-forums-and-record-supervision/es.md",
-          "draft_sha256": "fb14c8843fd003c7dd80e682f909320c3dbaf3b67fab704cea717c4915d05fc3"
+          "draft_sha256": "d5d403bcf33e650b01df39ded898a0a702766612476c127c15cab01fab066b02"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-c-standing-forums-and-record-supervision/fa.md",
-          "draft_sha256": "e6686d512a5370b588afb2914583d55f3eb95202f062b1836e3017b87acac55b"
+          "draft_sha256": "a66c20ded9528411d173436b0820ae23ce0de76a70bd61142801791054ab92d3"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-c-standing-forums-and-record-supervision/fr.md",
-          "draft_sha256": "6f20c9ce8e86d6390a16324542b23c792c95434a4f259af5df88740117a45157"
+          "draft_sha256": "d3e96225e349777327bb8683b6ff7655971a3ec43de82a529a88ff39c2b4bc3f"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-c-standing-forums-and-record-supervision/hi.md",
-          "draft_sha256": "617864cd20ccc102193403f3708f4460b87112027ea2ce075635e7b26f623440"
+          "draft_sha256": "df635dc8513b816fb557c97513156316a5fddfa74dd8992efb2bb87ac4dd7c82"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-c-standing-forums-and-record-supervision/id.md",
-          "draft_sha256": "c1197ba024126adbbfd165d3f6fc4b490fb52ea36383076c8ddce4cca43ba828"
+          "draft_sha256": "e09d716ad79e8f0f5e9b4f751558d341275c2ed1efab95f7a52c18f808d8650d"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-c-standing-forums-and-record-supervision/ja.md",
-          "draft_sha256": "82b5888bf668a838827ab4257f430681d5039f16de1f0bc96989f9264b68bcff"
+          "draft_sha256": "03fb714cfc6017bad6cc825339c14538e33573bdac80832763f3bef9aa47e442"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-c-standing-forums-and-record-supervision/ko.md",
-          "draft_sha256": "9ffe35f46ed857c7bf6875537fd4ee569d9136ec700ac51e280731119ad2c4e5"
+          "draft_sha256": "e47cf1d628e401ac650136dad9602695231e0dc51f6ecf870bc07c4856dd49a5"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-c-standing-forums-and-record-supervision/mr.md",
-          "draft_sha256": "08d76904ace712935228b3accede2621ba263d0cdc94fc8d387eeb96229d07d5"
+          "draft_sha256": "928d7ec39da38f500ab9b7048a6d1b20c3b5baacffaf04e88120fb36739c5b66"
         },
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-c-standing-forums-and-record-supervision/pt.md",
-          "draft_sha256": "263c240e357b3fe7a26224a5d3b1577cb9ba0c0478f468463e65a8c6e4e57807"
+          "draft_sha256": "1e235c38ef449e83fb3b096f70522c2af5967337d0ed72e11fe12a1120fd4a12"
         },
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-c-standing-forums-and-record-supervision/ru.md",
-          "draft_sha256": "fee04bf078ebb41af6c789df17dee8e21ac382e0fa3db87b68db0d211e9707ec"
+          "draft_sha256": "9dec88c8f5449eeac7435881a02266262a145a176a43d85d7f68373f285e5e36"
         },
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-c-standing-forums-and-record-supervision/ta.md",
-          "draft_sha256": "6b221cd65799631892cc88f74688c9d887dd995d2bf0ea31d4982b14dc885ec8"
+          "draft_sha256": "0e3e917e82c6056e2cc94ead63d64526df6df7e52ec66a1232551bd09a7ef258"
         },
         "te": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-c-standing-forums-and-record-supervision/te.md",
-          "draft_sha256": "57659853ad2731d748f9c630501fa454e007d6e92922661b31c2b7e0e720558e"
+          "draft_sha256": "14c3432476317c34ca642f0d6b09daa246beaba1f8905017ddffcc6609590638"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-c-standing-forums-and-record-supervision/th.md",
-          "draft_sha256": "cb931a14a67f6d4bcc47d579f2297be2a0024ec6d3ee0b8927e23c4cf15c4aaa"
+          "draft_sha256": "d8e1497fd976120467c50eafdc6e3d6bec46df672f299eb8d00a94a7c0dbd37a"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-c-standing-forums-and-record-supervision/tr.md",
-          "draft_sha256": "841447cc7cfd6a6f2073d3059e3535678a49839160082f6922b16310501ebaae"
+          "draft_sha256": "28269bbcb0f55ca11dec0ad0c5c5438d5b8d3fd3aeec89e40f122b7c8f1740d0"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-c-standing-forums-and-record-supervision/ur.md",
-          "draft_sha256": "09d1bdad12d48adb4820513a9982a077602f7bde3237a12bba29eff4be1140d6"
+          "draft_sha256": "43ca742aa9de485d6459e74ec04237b7a0f60a18c87b89d04121415b85021818"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-c-standing-forums-and-record-supervision/vi.md",
-          "draft_sha256": "17fe4d8c74870a80eb4d90c5a28419f52477a5134fa288d4286850fc48bb309c"
+          "draft_sha256": "14b231b77ab3d18657c478fe803d00015d047a49387122059e06cba9f3dac971"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "core_04_050_rights_part_f/article-xxviii-c-standing-forums-and-record-supervision/zh.md",
-          "draft_sha256": "78605d9c469f9c05441b58dd9daa7fc29b180d43cbb8709016f7b932470f9201"
+          "draft_sha256": "9da634260ba3616a54957fce07481cf7065fa5939bd584b2073a8134b23f64bf"
         }
       }
     },
@@ -4988,7 +4988,7 @@
       "source_title": "Article VII-A: Self-Ownership of Body",
       "source_anchor": "#article-vii-a-self-ownership-of-body",
       "source_file_sha256": "c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a",
-      "source_section_sha256": "f9e17f71d14199d643804e7d5786eaff1c873149ab50af1bbbd4677a1e521574",
+      "source_section_sha256": "05bfc988911f5eaa4003089374b3d076aac271aa89e46902fac72b678dbd49dd",
       "historical_review": "No faithful 19-locale current-revision Article VII-A set was found; legacy Part B coverage was limited to an excerpt. The current text includes the public-health requirements regime and its consent, data-handling, exposure-limit, enforcement, and contested-case rules. This is a fresh current-revision set. Source changed in move 2202 when Article VIII was split and relettered; prior drafts are retained as historical and do not count as current.",
       "status": "drafted_unreviewed",
       "locale_count": 19,
@@ -4998,97 +4998,97 @@
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/ar.md",
-          "draft_sha256": "128066c586a4f41bec089549616eb3193e3e1a092ebc3dc0aecdbf16b7915434"
+          "draft_sha256": "2c54ae1937292967025b32509943010a37ac18dce15dd7a2bbf9dfc3cbfdf70a"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/bn.md",
-          "draft_sha256": "ee610d8059d6c71771cf92005b16185e56decedb8b780645e369f82d0e106d16"
+          "draft_sha256": "4fccad6d87c53ba86a391baf8d66502f9240af50d52919dd6a718417566e518e"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/es.md",
-          "draft_sha256": "b3aad59a9cf41b6bae37ffba055204eefd16b2a50ce17af5b891f56d715d3606"
+          "draft_sha256": "628218e800b82419b7bf18bfb0e9ce0a224f1c7e33886ca633327f66f2a9c602"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/fa.md",
-          "draft_sha256": "9ef3ffc37311cda37c115b04ebb515f2ce8ca5a37ae927979927e056902e2e25"
+          "draft_sha256": "3fcb42fca49e81622c126a8025e8ff916085c8258893e6354e39aa2633d6303f"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/fr.md",
-          "draft_sha256": "6354e24aa1473624fff80bf132da24721d1a901eef072bd1eaf98df58a90f3bd"
+          "draft_sha256": "d265f6c05e992d39f22957a56e61a454f865ef9f49ebcb08caa5440bae9b2302"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/hi.md",
-          "draft_sha256": "11270ca75bb60fb73c245239bae073211f18483f615361e062f0fc6423b6a01b"
+          "draft_sha256": "94d026750c32d17b7b1bd3b43e6c4f6eee21dda3cd964671c0325910cd90899f"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/id.md",
-          "draft_sha256": "0716725095a1b373ab5ac736818f34fec452da39e2bb6098b68fa8f2382e0d3d"
+          "draft_sha256": "bce9929f383fcd0d1b11900c26bb92b0e254277adb863a3efa36166017c71297"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/ja.md",
-          "draft_sha256": "88bf38fb0e184cf2ccc1a34029c915cbc13edda64214348a661ccee9bbba5ebc"
+          "draft_sha256": "f7ce8f3a49742dd726c12a3d6cc5d7b29325dacee82531afaca34c5a6b710e8b"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/ko.md",
-          "draft_sha256": "0bf96fa5289b00ef9ebb1b00f0d1fe9d4f6a93b558c2315ab39434fd056622ec"
+          "draft_sha256": "83defaebca6fe36ff3db551c77036e6e8d842a4e24c25471b1abe24106d2d13b"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/mr.md",
-          "draft_sha256": "8703d698dcbf38e568c9084e0448d88121d26989dd0982d358a3c16a776ee819"
+          "draft_sha256": "f9c687da6aa50f187382901a8260cde0e2f66a238a8beec3f23b291d34309301"
         },
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/pt.md",
-          "draft_sha256": "709a5eaee35f43378c1bd68b089fd0a4f0334f2ee8b560e709578e081dfef0cb"
+          "draft_sha256": "5e35266fb183fa438e6074740b402ff3ed26d4ccda7397e55ac714cc6e7676a7"
         },
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/ru.md",
-          "draft_sha256": "6a06899bd22087e1cf74ac401c776ef339f08165606b78ddc4ae3a46c698c2ea"
+          "draft_sha256": "85e2f17a26b25a9a47d30d9e48fe098b15e11ab25856db6b5e35a680a776b53e"
         },
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/ta.md",
-          "draft_sha256": "91291ef91452774a82d2dbd94f02312f64ddc6f44d6ee9b91ebd4c98cca50a80"
+          "draft_sha256": "3dd0cd5e1e0765340561dfd49b9c49db0b37d772eb36242e8e91ecea76675b37"
         },
         "te": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/te.md",
-          "draft_sha256": "7d6794054d481641fa610ec4e814aefc93fbda19d5dcd3a5bcfa5a52146a77cd"
+          "draft_sha256": "db4d7bf0dbadfa63346e6da195abac19501df8a4e9134a51ea7b69b38d7197c4"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/th.md",
-          "draft_sha256": "ed915e53e522cb4d0e2e4feefd251408434e66b4592a8c4e4483f094e5615482"
+          "draft_sha256": "69b075fbcce1e50afd323c4024e914744a05bdade0a4b79d4a71e5e27681b188"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/tr.md",
-          "draft_sha256": "1ee459347f70ff7cb71d020bae05649acf045fc0c94415e7ca547eee185ef48d"
+          "draft_sha256": "f0f40085fb197d20c839e7d9178fc701a6804a683142b89627c6b2f41aa1c7b7"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/ur.md",
-          "draft_sha256": "4b65a6d598b1840a05219d739b50109f758be440e4e9262de9bd941dee3b2516"
+          "draft_sha256": "6b8a550732d76d4b749eafb10d5339c0b2a7f13513622a6d3a05a8a362b590dd"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/vi.md",
-          "draft_sha256": "92fc82034a26b5bd083aa4bf3677f153a84a2f3e559d5fd7aae3b013e8619578"
+          "draft_sha256": "519deacd00ba128238952888befc59ee58d54130fe25ec692363380dc9a05325"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "core_04_010_rights_part_b/article-vii-a-self-ownership-of-body/zh.md",
-          "draft_sha256": "ca9c2b69f2c702c06f9b038931988836a5cd46fddadae06bcb309b8a53e57cf9"
+          "draft_sha256": "3f16fee774b0db94982daba0bcee6ce2c70a865a34df291995ab2e65ebfd8013"
         }
       }
     },
@@ -5097,7 +5097,7 @@
       "source_title": "Article I-C: Intergenerational Responsibility",
       "source_anchor": "#article-i-c-intergenerational-responsibility",
       "source_file_sha256": "65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc",
-      "source_section_sha256": "b2e865b7abfd5d7400d9d3216f59a961c2bd3b057509aa7af16fd42341855c92",
+      "source_section_sha256": "3002c83819ab5d2851fd83e181064e92b4817be0942cb026a4d616667e49e97c",
       "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
       "status": "drafted_unreviewed",
       "locale_count": 19,
@@ -5107,97 +5107,97 @@
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/ar.md",
-          "draft_sha256": "3c80ebf903d78586a2fccd09c13c1b0ddf22a887934b24582ebe1b00c47946b2"
+          "draft_sha256": "975e481b72d8d50d93b048d6bb4b3220c4bd546baf191847d2fee21fad503c3b"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/bn.md",
-          "draft_sha256": "ce6510e1bb902f176a6a02b565c7b9c4f45aca53ae9fb3a6ce4df8a4b21270e2"
+          "draft_sha256": "5636b9e1cdfe0dfbfe3b1fbff9bea544efafe150696b4e3c709be188b4c00ddf"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/es.md",
-          "draft_sha256": "5de5264e65ff160a9fe61004c9ccd19d6275ce4b22ee2c33e33c879adba68d8b"
+          "draft_sha256": "638db40e93a50e173d9ae4c123697d45c7ecfc95f1b4c7169af8a5c52717d2aa"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/fa.md",
-          "draft_sha256": "ab2cd50bdf9216b127043208ab04d66b723ee1f15f2045d3e88b546fa6d11e77"
+          "draft_sha256": "061984e72cbc1ef3c988055d4af6ba5b7ff3fff1169e3885033ae16b486a5724"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/fr.md",
-          "draft_sha256": "da3742a164ae24fa09645004b0b0e4696e2f031bc84460dc62eb3e821d8f5233"
+          "draft_sha256": "5b3a1468298de5eed5ec5ed6c02c5a49e7c34b648584e522eaecbbda2f040ba9"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/hi.md",
-          "draft_sha256": "45b32a1d9587ed1a888c3f3ef816e48479eaef46f96399e9a25c0bc4a2b443a7"
+          "draft_sha256": "6d2c1c242595ecc7dbdf1e6958c5d21b4ca2e9184414ab97a89bfad6023a82d5"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/id.md",
-          "draft_sha256": "ad1c763749b604e74658b308c8cb8b88ac07d56d680d0248ae5716307e9efcba"
+          "draft_sha256": "d673b26f318db1d5d7f0762af2ff43270cd52512132df097a1b9b3db44025741"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/ja.md",
-          "draft_sha256": "b42f474150efca7b8b6068d7d4b2c924c448e8f51570db8c12cc1c3282a38ea4"
+          "draft_sha256": "04237680c82a1651932cfd288d56461da704943b2dbe06c9f2811ba0dc4842d0"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/ko.md",
-          "draft_sha256": "bc021f046140e109a7fe4b9dbab83709fe501382b831290e9ce2b8d3fa35f780"
+          "draft_sha256": "936897ce9754341d36a2fcd6b1513fdaf576b44a0988d3a8f0913afce5c3e244"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/mr.md",
-          "draft_sha256": "2892b5aaec2d5485e496c881a7ebb38fc60183a4de4f4233951e78f357c2d688"
+          "draft_sha256": "30ade582c8934c16dfd1b113b1de91492f1d8198ad51f3c3c28751a61a1f6213"
         },
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/pt.md",
-          "draft_sha256": "913c3655f389105cd30dd3e0aa19163ae27a95f492b47bf78db04cd45fc7a369"
+          "draft_sha256": "60a494e193dbcb5ca6c120c8ee8a2e2eb74099f740033a94abb4ae4c23faa83f"
         },
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/ru.md",
-          "draft_sha256": "dc4136d2a1bc77a6e3b1bd5e2e9bbd5d38c0d8bc50341fcd57cab8d907180928"
+          "draft_sha256": "6752a445fc9717d01cf0f5b671fe25990952c31742caaa087b31240a089bfb18"
         },
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/ta.md",
-          "draft_sha256": "91e34bef2ab4fce519b1af3ec4a0e93f5203c22d406e51a468d2a5e2d594787e"
+          "draft_sha256": "1839e7956824a01940d86fdaa45cb3a05e51dd249d0630bc79566ace25a8eab2"
         },
         "te": {
           "status": "drafted_unreviewed",
           "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/te.md",
-          "draft_sha256": "49a8ebd1b93da73ac01191ee7f87e7896abb54ec56a9995de63574db82f46cad"
+          "draft_sha256": "3a3e6fd44ec2f5ff7651a9bb4dc36871df78d3d449f1c81255e9acc2d776c1ca"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/th.md",
-          "draft_sha256": "1c53505f125d119041b1ff97f6919ca3d41ad616d3531243a0272c3da4dec9ba"
+          "draft_sha256": "a71b2335ae174a52b1ec81339962787b7b62eb950b44d8aa01902690fb2bfd1d"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/tr.md",
-          "draft_sha256": "d94b10eeb7f333df0ad2a65659ab4c2615745c207b3a070935898037246632b1"
+          "draft_sha256": "b1418db224985d9baa1cf29bebd0a184183e607bc760fca8f98b73ac79880f10"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/ur.md",
-          "draft_sha256": "4453fc5871caf878b71be8f95a21721ccbd47e3dd4b0ce4e8ad2140f19e55661"
+          "draft_sha256": "c9472bb4c2bca40aa8ed4b85c14866fbdf6551c4dcbac033f12b0eea2050d71b"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/vi.md",
-          "draft_sha256": "7d261246a6ca1f99f98fea8816caad84734ffffc52b794dd18e2451c9923928b"
+          "draft_sha256": "d2ac252827fe210a07392ffac7f620b4fb46727cb3762a9a1a043fb739d8c996"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "core_04_000_rights_part_a/article-i-c-intergenerational-responsibility/zh.md",
-          "draft_sha256": "e87a8664bc0c60e6bf201a5a3d2a4fda9b2ddb62387678ab409de257caa98f46"
+          "draft_sha256": "17ae2ee66457967768d6238e7dced83fe32f062d5768eb2c865a947a7e8b497d"
         }
       }
     },
@@ -5206,7 +5206,7 @@
       "source_title": "Article XXXIII-C: Rights-Floor Attainment Path, Priorities, and Measurement",
       "source_anchor": "#article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement",
       "source_file_sha256": "19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa",
-      "source_section_sha256": "798a18634b5c58ff3ad160d72082d8c62cb451a0d6483d2065e4cd644eb61d1b",
+      "source_section_sha256": "1feffad08d8e17409c8f88791120958af00da586f9589ddee3c5d1ad570564bc",
       "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
       "status": "drafted_unreviewed",
       "locale_count": 19,
@@ -5216,97 +5216,97 @@
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/ar.md",
-          "draft_sha256": "9ed909e4ffddd85053bc384eb956711174c7db0ea93ff70687258cc96a56442a"
+          "draft_sha256": "a11bd45ac06fcd64617073c4285378ba4d333208cf959cd7d88665675918f867"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/bn.md",
-          "draft_sha256": "6b2a358863c9d9360f5a29a4ea04fee9c32f5a67b3b71b0bdf36a8e78bdb1a23"
+          "draft_sha256": "84bdc9a1f9f7fe49bccb43245b2179b9cea7911dade54145b204365839c46139"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/es.md",
-          "draft_sha256": "776899a8f023a0cc9738628cb6f6174be5a09ddd30b765d491dad69fb7f6a309"
+          "draft_sha256": "a85363e2db464925c664e68112a00991731a25caca4f89ba6da5537f25bbe955"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/fa.md",
-          "draft_sha256": "39117fd29108d4092421427f222a4135bcea3e2c76b28c10e0ea3ace97fb2708"
+          "draft_sha256": "23f88cd3d40f2f0f929b9a4b9ce20aeb1df45d615a4b64a21b826e2bf9662753"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/fr.md",
-          "draft_sha256": "33c1c5c5609cf53ad94db16b7406fc521a8f62c0ef781366f059a60d3361b9db"
+          "draft_sha256": "07f9b08d0cb39c1c1001926983027900240505d360a6eb5f1c7fdf28c1af1223"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/hi.md",
-          "draft_sha256": "e923cfc3979d4c6601e1510761b27e7dca9bfa8aaecb4ecf959846bf13651867"
+          "draft_sha256": "3b3a38d4ccfd1dbf4ed1aadd714e7977513843f1885f8b9fac431f845d0fd7b8"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/id.md",
-          "draft_sha256": "ece33508a33158532c3042e166b547fd840d1b3aa01f261cc869576525eeb8da"
+          "draft_sha256": "51cb96d5c2d31d137f139318e63d4797448f961645864e49a97da0bf1bdd12a5"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/ja.md",
-          "draft_sha256": "9d93dbc8964343e3184cf23fd1b3fb20ad455d8478cb0e624a7b9329c2107cc9"
+          "draft_sha256": "77f185724100d4b66397eb45062237b0656e99e210d754f4f791476714c2f8eb"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/ko.md",
-          "draft_sha256": "b978328a1f0afaa81b7f2da88f791455ba3b8dea5eff3255b3e2b2a7a9df9622"
+          "draft_sha256": "41bf766ef8f8311902c67e969fcb0f3cb21ee13afab9ae3c522d011618f0bcc6"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/mr.md",
-          "draft_sha256": "145006a81793ec1ee93fff63ebb2f5f12071e28d0b265f2e60463be210a53ef2"
+          "draft_sha256": "81ccebe36413bac42c7fa23d0c4223fef2f397fe64022fb6fc22f0c9c7d151a8"
         },
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/pt.md",
-          "draft_sha256": "78a0418324343b0970f6eb98bf79066f3b64f8a0540c37ceb629c0c853e8eb32"
+          "draft_sha256": "6ac348def36d58e89dc7b8158da2dd691761fe4b31aed28733cc2b8760116fd7"
         },
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/ru.md",
-          "draft_sha256": "a75f1aba9f1e2b56d8c02f8807b1bc4b29d5e699b926e64e9289a25b06cb4b1b"
+          "draft_sha256": "37eea22be5f69e0b5370e3c542fe6d09d55fdd04040832db3ecec6a4bdd3e5d3"
         },
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/ta.md",
-          "draft_sha256": "77062b1599bf8ef44f0056b6f617a5c513452e65a748c0389dd638c3df66a95d"
+          "draft_sha256": "c1f4432e1e50d70fbbfc101c421f961074aff566bd402aafe006741e86653c8e"
         },
         "te": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/te.md",
-          "draft_sha256": "7413ae85587f71977d4f803218809e6eae4cf1942d10f688fdbf41d870f638d7"
+          "draft_sha256": "a2adecb8e0a52652b4cfc6a0c82d3b74586829ee933ce01f1ed03d6e901723bb"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/th.md",
-          "draft_sha256": "0644938b2046ccf3394469e01355cb23095c9ec6e7527e584c8be4087c54e284"
+          "draft_sha256": "a0ca4d81ab706ec35e1a8415c8cb6f5c8192bb288efb73dc87427b48c877c304"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/tr.md",
-          "draft_sha256": "cee70c7b000ae0006e041c2c2a616c0908f3437a668564b5f2b104a880af9f89"
+          "draft_sha256": "c5acbbd7c4dddedafb92c538141016efb86bb5a15de92aececc2e7353813e576"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/ur.md",
-          "draft_sha256": "2e0bd74ed5efb3818eb9d6e17eac9c296dd04ce32be2742f60b6cf51a60e9fa2"
+          "draft_sha256": "99aac5be313957b046e0ae3a075a6721ecaaaa92b87bc12cfed4d65d3f1a2c28"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/vi.md",
-          "draft_sha256": "9f9f00c6ff494967bb1dbbd1448d310d43e27cfba97d40aab4c633475ad0eca1"
+          "draft_sha256": "c885ff6966291f5ad84525bcd19bafaf264ca0e4499d16cc2b6f61fd63786918"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "core_04_060_rights_part_g/article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement/zh.md",
-          "draft_sha256": "7286f9a2a7067bf42df6f025766e014e9266598436113563cb4ee94564cbdd71"
+          "draft_sha256": "724e29b4dcde6a19feda50f4fb54a16eda51a8999b69e8d26af81844026cce9f"
         }
       }
     },
@@ -5642,7 +5642,7 @@
       "source_title": "Article XXIII-G: Open-Licensing Fees for Functional Works",
       "source_anchor": "#article-xxiii-g-open-licensing-fees-for-functional-works",
       "source_file_sha256": "a21ef7070b1a46eb48e5e93895cafbffe813b077914593b6b1a5cb8d10877cb5",
-      "source_section_sha256": "0d5c33e363f42dde716cffd7f0a0ab97d93b181f4319dbc1d2b01fe59f3c6cae",
+      "source_section_sha256": "974636bd968acf47fd15f3f047c77948d09be562263dfab74700cfd19692fbfc",
       "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
       "status": "drafted_unreviewed",
       "locale_count": 19,
@@ -5652,97 +5652,97 @@
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/ar.md",
-          "draft_sha256": "3b8c4a569adf6451720d21a4016b6d221e4c0a4aee400429298abf86b37b4e15"
+          "draft_sha256": "6ae7b50fd2ae62e0dab76af80bb32a1570890d2e573d377c6afdfd78095d4426"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/bn.md",
-          "draft_sha256": "3747103fd5629115b02edbb4eac9fe1fd8dca99eea30432a40f9c262f86442f9"
+          "draft_sha256": "c16bd07e410e708fb12de928133c2f6d4dd0296a74c1cbc8d8f044a915c59016"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/es.md",
-          "draft_sha256": "95b2d2f0d622dae20a35aefaa19a656f9c0718a52453d5c90f8b620b601030ea"
+          "draft_sha256": "ab25d7fe96400b3e9a6f368bd2b05645356b19ca2338812a2eeb236698e81d96"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/fa.md",
-          "draft_sha256": "f5f2a8d7b1d892e33091679bc1dda434fce2569342ef48fd75fe8989de58f023"
+          "draft_sha256": "44523503db77672b7ca0d335528e726a3e36af96bf09ce8b1ff66fcab216cd31"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/fr.md",
-          "draft_sha256": "4e38233b4c13f2c67b94e6b081e092564ac0f9925ca54f7c6b36b999e207295f"
+          "draft_sha256": "73b821207a7ccaa97d274d7c200c5a311a1c9530246bf05b4092ce941ea731dc"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/hi.md",
-          "draft_sha256": "a7a9d27a260e57ebaf8c89ea170c0dd46349835325d6fd51b31f55bdbc2d62b0"
+          "draft_sha256": "2d17a71e38a8f2f727fdc06ab3c248fbef6e48863a452e3602f86f418e4fb2ef"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/id.md",
-          "draft_sha256": "6e6d1798ce0a06242ee432ae2cd40f2ffb0fd6778d4c05027abe44d84ab7118b"
+          "draft_sha256": "4d66b8c3217ab90e462cc375e3ebd928e3501e9b0cef9af88897f92f93d2077e"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/ja.md",
-          "draft_sha256": "cb386d70e773b675f96a660ee3ac57f9258ce27448e293c7b63fd50b761ba093"
+          "draft_sha256": "4f334710523999af8cb2a0cf8d1d0b2dfaf47eb145da51d11d195538833981ba"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/ko.md",
-          "draft_sha256": "ab5feea2fce16dac014c5ea388475ace46b6fd7782d250d56cf7b99af2a2bc4c"
+          "draft_sha256": "2a9685f849b482d773734603a504001492e173939c834e42131e3483f1ed4214"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/mr.md",
-          "draft_sha256": "e3c530603914a4549c98dd0f4c39d86a91e1185ce2dacd24ab60dc04b32b7130"
+          "draft_sha256": "07ce76ed7af0bf8743a382042384e9c865e1ecf8c0d35dcd4ee0b9a157acaf58"
         },
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/pt.md",
-          "draft_sha256": "265b399d676017a5d6f8a668c0742524a40bdefd88078441d944199a4aa16cb0"
+          "draft_sha256": "9c5710adf9dcd23589bff887be8ca68034256a67471c7bc771b2f57888ad3504"
         },
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/ru.md",
-          "draft_sha256": "4951cef5bdee86efa89d506415040f893a10e5066c14deb08b4be1280d2406a0"
+          "draft_sha256": "0f47c801f6c5ea8b0c210ff3f30ff67068ef85a0f3d7a0c67d70ab24db13a52e"
         },
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/ta.md",
-          "draft_sha256": "08e420f63c2d16e650783e04f23f7dd38a82f4a8e7da2450fda84948f0211e8a"
+          "draft_sha256": "b880038f272df8c08d608b38ce543a25795fa8890b84759e4444ec5597f238f3"
         },
         "te": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/te.md",
-          "draft_sha256": "5bf1033abeee30d517dcb9f3cdb29d32ba1ae0d421530a3cca576b7ff8941c3a"
+          "draft_sha256": "aa92c0daa858ebdea89a9a5e90fe28b51df51414007e614487870abbb5359c06"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/th.md",
-          "draft_sha256": "32e4211b0022dd22745d5051cd73bea11f77fbe4d5776fcaccce6a8bfeb9d291"
+          "draft_sha256": "aa110a4a93fd084bb0557381009fb88322518b5d42f75bec1df6c114f28f757c"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/tr.md",
-          "draft_sha256": "be152a54b9172efb738093543c08fcbc44d5946d4e299accafb592cdb20f0a67"
+          "draft_sha256": "ff6b215449f223bec9ec71b870d63a2c4e468c945de8cf4480f7ef29b4cc5e0d"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/ur.md",
-          "draft_sha256": "c3dec86a6d85bc750f1845e706c16b4792772d50149248ac18ecb1c4031550b6"
+          "draft_sha256": "ca20e9e3167566a020e1ffb380810e9991a97f8aabdfc1967a33e124c6bf0616"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/vi.md",
-          "draft_sha256": "653540df6b4617b1e0bbae18f338534e55b8e02549d52d7f992c6159490f23d4"
+          "draft_sha256": "63e871f3fc02ffa57bcbc0c078a5c46bb2d4ff39bf74a48461588003b4ad972a"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xxiii-g-open-licensing-fees-for-functional-works/zh.md",
-          "draft_sha256": "16560e502785782f78a6a50e6440e605693b8f88b3892dd453f423d143e4d60c"
+          "draft_sha256": "f80f2012569d081a9bed8dbcad29d3aff38112c25a47adc164aa1944e2a92191"
         }
       }
     },
@@ -7828,7 +7828,7 @@
       "source_title": "Article VIII-C: Creating New Sentients",
       "source_anchor": "#article-viii-c-creating-new-sentients",
       "source_file_sha256": "c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a",
-      "source_section_sha256": "e8830551fefd9e017c70bef865f2ae40595dab7bd556d2a29d39a04c1d74e8d1",
+      "source_section_sha256": "77fc543aae0d8809e90a3dac7a35edc0d6bee10ad6ccba99e2840c48d811d2d0",
       "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
       "status": "needs_comparison",
       "locale_count": 0,
@@ -7861,7 +7861,7 @@
       "source_title": "Article VIII-D: Large-Scale Creation",
       "source_anchor": "#article-viii-d-large-scale-creation",
       "source_file_sha256": "c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a",
-      "source_section_sha256": "d04c8346c2cc00c896531c76ddeb6375767330d42d591e011eb995947af21b04",
+      "source_section_sha256": "3b0519cbb7041e3d9c563b5a77afa3ddea70216db869aa6ec3284f12d195e367",
       "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
       "status": "needs_comparison",
       "locale_count": 0,
@@ -9802,7 +9802,7 @@
       "source_title": "Article XVII-E: High-Autonomy Systems and Tool-Mediated Process Integrity",
       "source_anchor": "#article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity",
       "source_file_sha256": "a21ef7070b1a46eb48e5e93895cafbffe813b077914593b6b1a5cb8d10877cb5",
-      "source_section_sha256": "ef77a2da20390ea3fdbf4156bffe08f331ea780ce9fc677e37cab59e5fcbdb94",
+      "source_section_sha256": "004400698a6a8e15932f771a2177c74e143175b12842d7c528d6d6f8e4a85030",
       "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
       "status": "drafted_unreviewed",
       "locale_count": 19,
@@ -9812,97 +9812,97 @@
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/ar.md",
-          "draft_sha256": "147d6165c2dd46a9b56a44e951e7ac941fa8e009af4ba537149cb4f3480716ed"
+          "draft_sha256": "d6d23de5df00e2a104dad643489e64ebd18dd3a09fd2a5339a14e2d9b7935e5d"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/bn.md",
-          "draft_sha256": "3fb2738a3bd7d5a28e96f2b8c693b02e3aaa2513bec8c54b18910e784abbd4e2"
+          "draft_sha256": "aab5f2c81f1a1acea4c15e8ca62ee1c9ca5d5982b8e1c13b2d4965c9e4aed1be"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/es.md",
-          "draft_sha256": "e501b9f86da83b19ccb8064c00eeba50225841d2901f2d22900cd36b86996530"
+          "draft_sha256": "08c842e714266ee39c6499169af6ca91174c5dae8c170f9beb82655760b77fd0"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/fa.md",
-          "draft_sha256": "e80b14afdd8268a41d18681055ce2cb765a7b90243f1a84a796df114b852cc95"
+          "draft_sha256": "d6e2da0dabe977b103c0b0ba44ee334224e138ec8c459aeb0d3d6a8def8a7645"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/fr.md",
-          "draft_sha256": "6fa452e41be3785d4dc28aabbbfb889b837e0a7a77c29280b896409ca945eb18"
+          "draft_sha256": "87298377f1ddca2b7947a4ed9334deaeeba178366ef7654088096dd135559fa1"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/hi.md",
-          "draft_sha256": "42e4102808288f293a754e4646b35c3f0f268fc7e934ceaf863f929d1e59de66"
+          "draft_sha256": "3c5a0a4ff80e4e42393d58436fcd93b4ecf653a4cc2f896125e1c8d939981176"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/id.md",
-          "draft_sha256": "3dd017a3bbb1c13b5d69acbd71d91feab7950f8c7962e8a06deb4e4af8d5d303"
+          "draft_sha256": "943aee2d6754dc815b8ea20910dfdd0fe05590c4d8c4771cc0a1bd0720444cd6"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/ja.md",
-          "draft_sha256": "8b9a08b3def83dc76f7f50a524552819698153b1f87806ec1ce8968189ac9f36"
+          "draft_sha256": "4110bf6b868de433e16a1701a5a90b9cf43cfc1d4d6695ebf0aa163d04f249d9"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/ko.md",
-          "draft_sha256": "5d62b74f953fd73006a7dc64ac19d7ab3b2829bc5e5b63b94d91beab80fda457"
+          "draft_sha256": "dc824aa92bd4163516991eae7eaef2ac321e6c490d71a41f17dc2741259a4fc8"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/mr.md",
-          "draft_sha256": "2e2ed14ab276a4b2054293ff7b8af486412104d3184fd0f920a5a4648d243297"
+          "draft_sha256": "bf775f56716258d5764c8c8e49873661459fff6e161cbf75d3a91e1b848c2ead"
         },
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/pt.md",
-          "draft_sha256": "4018a2357d1002c17eeb4713acb739e6251457724336aa8476033a3f02455c56"
+          "draft_sha256": "ace944a59fc801466046d54dc05acdb5b1aadfa3c1da2fc07f0e8cc192dad182"
         },
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/ru.md",
-          "draft_sha256": "b023d8852a4c482ce042aa2385f1d341769759184b329bd3659dd5af72fa06a8"
+          "draft_sha256": "4b2834147ca4dd6c6076f6858b3a80ab3a2215e450a2878c695bab3bd9de14e7"
         },
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/ta.md",
-          "draft_sha256": "c480448d7b112a1bd0ec83af0d6e1e37adc574da001fbc55682ba0a67e90e7eb"
+          "draft_sha256": "514daa897a252d61c86ceeab9419ad50a24056803f75f9b8423e84329c98d2c7"
         },
         "te": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/te.md",
-          "draft_sha256": "3eeaf3e5c65bd50e217528167f8ccc12fad66fe77fcbb0540f9867df1b1d1d89"
+          "draft_sha256": "a2047fdd0c50805ffbfb892f8e9dc5a6214d87a44c151a7919aec39a7465469e"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/th.md",
-          "draft_sha256": "7b7a785feffe68ff2a78d71184e8c3398553f0b383450239bd2d6328bde7778a"
+          "draft_sha256": "659b847a2d91d5171e7274ae6e8651955188647531ee22ab728e8ecf31e22647"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/tr.md",
-          "draft_sha256": "b7d80a7acc1d26a037847ba9799cad236cd2e8790ef02cceebfa766c73f3101a"
+          "draft_sha256": "6943e18357addb984909b98b598cbd1f30ae9452a25862f25f5a8af83697223d"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/ur.md",
-          "draft_sha256": "77abf53c51d793eacfc983f8116c004a303ac911fb775fc36d434182c3075da1"
+          "draft_sha256": "f8e163826b75c928628b05de7f7059408d3b8ca9a349a447cc1a9cd61ed02582"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/vi.md",
-          "draft_sha256": "f33ca0802b48b8c6aaffc25f95109da604f85590fe0244e7f32f617d2bb7a661"
+          "draft_sha256": "3984a3e0a18c00ade2b64124d3fdb7de67ed6b00443a3d97cfeb163497966a4a"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "core_04_030_rights_part_d/article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity/zh.md",
-          "draft_sha256": "18c884cf851a36caa1d4e61d271c6db849cd85169012132b2edfd036b1020d18"
+          "draft_sha256": "f3d252ed197ad2f315bcecbe164b739b75911d4cb94458474fe298ec12056d9f"
         }
       }
     },
@@ -9944,7 +9944,7 @@
       "source_title": "Article XVIII: Audit, Transparency, and Independent Verification",
       "source_anchor": "#article-xviii-audit-transparency-and-independent-verification",
       "source_file_sha256": "a21ef7070b1a46eb48e5e93895cafbffe813b077914593b6b1a5cb8d10877cb5",
-      "source_section_sha256": "3983da940bbe1a8341061410dfa3dfae266c685c4a97681bf38de772b1cee1dc",
+      "source_section_sha256": "0c67e46739fa52776d03bbefe5bfd6c3a615986c69fb38e43d8b807e079590cf",
       "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
       "status": "needs_comparison",
       "locale_count": 0,
@@ -11033,7 +11033,7 @@
       "source_title": "Article XXIX: Justice After Verified Violation",
       "source_anchor": "#article-xxix-justice-after-verified-violation",
       "source_file_sha256": "8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5",
-      "source_section_sha256": "e3217646a4a6cbe5f876c8a31f54c0e865056abeebb668bff9fea761132e9636",
+      "source_section_sha256": "c38e38cc1f128caf03549b8f13f9b1a172578d5920abab55947403855dad6418",
       "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
       "status": "needs_comparison",
       "locale_count": 0,
@@ -11066,7 +11066,7 @@
       "source_title": "Article XXIX-B: Restriction Floors",
       "source_anchor": "#article-xxix-b-restriction-floors",
       "source_file_sha256": "8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5",
-      "source_section_sha256": "3166e5060554c72de0f824f442968a217e5398be6996e7c0a2c2e35cd16d4382",
+      "source_section_sha256": "a564850574999669cae180f0f5bb1eb72c15ddc123651b6064f8fefac9d1cadc",
       "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
       "status": "needs_comparison",
       "locale_count": 0,
@@ -11099,7 +11099,7 @@
       "source_title": "Article XXIX-C: Restraint of Movement, House Arrest, and Imprisonment",
       "source_anchor": "#article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment",
       "source_file_sha256": "8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5",
-      "source_section_sha256": "e456cad6915349975b2ccfb62e37adada04801113e64c3ed358319988b358138",
+      "source_section_sha256": "ffc56971f4ff030d16c0413d00a9acb6187854e6cd9e782895c5f7f98cd33923",
       "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
       "status": "needs_comparison",
       "locale_count": 0,
@@ -11132,7 +11132,7 @@
       "source_title": "Article XXIX-E: Suspension",
       "source_anchor": "#article-xxix-e-suspension",
       "source_file_sha256": "8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5",
-      "source_section_sha256": "089cafe865f83352e184894783fe403e99a8275a1a0053036dcad99aad20183a",
+      "source_section_sha256": "9fa2427fa18869c5548d150b32221ac071a45e9aa50c1912acffeaba2773f4e6",
       "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
       "status": "needs_comparison",
       "locale_count": 0,
@@ -11340,7 +11340,7 @@
       "source_title": "Article XXXIII: Adoption Transition Governance, Continuity, and Re-Baselining",
       "source_anchor": "#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining",
       "source_file_sha256": "19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa",
-      "source_section_sha256": "f39cfde723d3985e65794d3e412e8034fbd30f8fbf6f531326c4bdb212794be6",
+      "source_section_sha256": "dbf3464a5952f8adec153cefae796923968c630f756e32f5c9f9b33f791a7c56",
       "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
       "status": "needs_comparison",
       "locale_count": 0,

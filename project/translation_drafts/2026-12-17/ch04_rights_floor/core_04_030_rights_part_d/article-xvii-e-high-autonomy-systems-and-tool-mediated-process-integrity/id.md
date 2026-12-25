@@ -1,6 +1,6 @@
 <!-- locale: id -->
 <!-- source-file-sha256: a21ef7070b1a46eb48e5e93895cafbffe813b077914593b6b1a5cb8d10877cb5 -->
-<!-- canonical-section-sha256: ef77a2da20390ea3fdbf4156bffe08f331ea780ce9fc677e37cab59e5fcbdb94 -->
+<!-- canonical-section-sha256: 004400698a6a8e15932f771a2177c74e143175b12842d7c528d6d6f8e4a85030 -->
 <!-- source-title: Article XVII-E: High-Autonomy Systems and Tool-Mediated Process Integrity -->
 <!-- source-anchor: #article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->

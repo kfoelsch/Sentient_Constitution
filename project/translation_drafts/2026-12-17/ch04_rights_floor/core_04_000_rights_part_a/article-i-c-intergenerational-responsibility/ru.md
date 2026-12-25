@@ -1,6 +1,6 @@
 <!-- locale: ru -->
 <!-- source-file-sha256: 65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc -->
-<!-- canonical-section-sha256: b2e865b7abfd5d7400d9d3216f59a961c2bd3b057509aa7af16fd42341855c92 -->
+<!-- canonical-section-sha256: 3002c83819ab5d2851fd83e181064e92b4817be0942cb026a4d616667e49e97c -->
 <!-- source-title: Article I-C: Intergenerational Responsibility -->
 <!-- source-anchor: #article-i-c-intergenerational-responsibility -->
 <!-- translation-status: AI-assisted, unreviewed -->

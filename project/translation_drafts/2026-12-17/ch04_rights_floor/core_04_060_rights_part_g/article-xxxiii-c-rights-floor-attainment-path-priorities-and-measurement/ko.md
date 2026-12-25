@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 798a18634b5c58ff3ad160d72082d8c62cb451a0d6483d2065e4cd644eb61d1b -->
+<!-- canonical-section-sha256: 1feffad08d8e17409c8f88791120958af00da586f9589ddee3c5d1ad570564bc -->
 <!-- source-title: Article XXXIII-C: Rights-Floor Attainment Path, Priorities, and Measurement -->
 <!-- source-anchor: #article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement -->
 <!-- translation-status: AI-assisted, unreviewed -->

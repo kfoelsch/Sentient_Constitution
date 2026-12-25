@@ -1,6 +1,6 @@
 <!-- locale: th -->
 <!-- source-file-sha256: 612ca9ae9b058455940430316465f59e29004649db4fb81c4708904ecbe1762f -->
-<!-- canonical-section-sha256: 415658c01732d2064554bb7d6b342228a259b7c3d3cc8868faafe9142d6d5acd -->
+<!-- canonical-section-sha256: 31c97b02453471ca052ec56f4d1cbf5a62433e00ae18e5abeae5af6b185922ef -->
 <!-- source-title: Article XXVIII-H: Integration Records, Disclosure Boundaries, and Anti-Aggregation -->
 <!-- source-anchor: #article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation -->
 <!-- translation-status: AI-assisted, unreviewed -->
