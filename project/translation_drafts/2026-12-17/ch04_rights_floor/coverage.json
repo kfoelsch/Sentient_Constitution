@@ -7766,32 +7766,108 @@
       "source_anchor": "#article-ix-likeness-experiential-data-and-publication-rights",
       "source_file_sha256": "c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a",
       "source_section_sha256": "2e024b2225ce37362551e1a63a1c635d7c7d08f9525379415c9657c91d667d50",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-likeness-experiential-data-and-publication-rights/ar.md",
+          "draft_sha256": "5eb07ce210f7a28640a48d1cec2df2663ab0da6c927f911a9c708d452ff30995"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-likeness-experiential-data-and-publication-rights/bn.md",
+          "draft_sha256": "cb521a5ec0f8e48eb88031a5b79d814b55d106da92ba9174fbb1a2b5031e2262"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-likeness-experiential-data-and-publication-rights/es.md",
+          "draft_sha256": "6704f6a248e1f8e3983849c545f4361b99c5ae8e6252f813813835ccdfc6ffd2"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-likeness-experiential-data-and-publication-rights/fa.md",
+          "draft_sha256": "9cc794023d94eed241ad804af92be0873811f0b260b0c4d5313365e3e562827d"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-likeness-experiential-data-and-publication-rights/fr.md",
+          "draft_sha256": "7b840d039c07dd8c92b511a543391a72af9accc7f23ddc19a4f4b9ed76816ed3"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-likeness-experiential-data-and-publication-rights/hi.md",
+          "draft_sha256": "505819fbfbc5a1ecc64fdc79556d5c2d384dfea43375096e542789e8c3701afa"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-likeness-experiential-data-and-publication-rights/id.md",
+          "draft_sha256": "d119d3cea68f5395373ab23667ee1fe421935216d349fc782e7dc3a1e3c111bf"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-likeness-experiential-data-and-publication-rights/ja.md",
+          "draft_sha256": "7b4986da14f2b6c81752b897539efab744a8baa214686564e045b4fd8a33534c"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-likeness-experiential-data-and-publication-rights/ko.md",
+          "draft_sha256": "a948c353687ed3381ae1c162e40f13f976d079b47dfc0e07ea40e186265ed1ec"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-likeness-experiential-data-and-publication-rights/mr.md",
+          "draft_sha256": "f85e7d85023ec0d5d59ba3a1ff67c741461029aab48f9aa794039f8e5d4bd401"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-likeness-experiential-data-and-publication-rights/pt.md",
+          "draft_sha256": "bdda88f697b7c2d4c9c5c317c0739ef5ca650345f61ecc2035704fde5f3e7440"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-likeness-experiential-data-and-publication-rights/ru.md",
+          "draft_sha256": "39a58cf19fe8f4f119748307ee53bfedee20c17481be1fd703e92f12c03ca5a4"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-likeness-experiential-data-and-publication-rights/ta.md",
+          "draft_sha256": "f328e10b1d7cd6360d9b1b02e57751e87edf69ad52b36905b9e834e29aa061fb"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-likeness-experiential-data-and-publication-rights/te.md",
+          "draft_sha256": "4bf34a1ad0fab0e8c0e97fdd9b65619f6d1e8863e10e4a5e9bf133aef8f3b34d"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-likeness-experiential-data-and-publication-rights/th.md",
+          "draft_sha256": "2317db6cd2b93ccbf4d8260c30f33b24b462ed8dd3a6ceaa3ae7037c5a67920d"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-likeness-experiential-data-and-publication-rights/tr.md",
+          "draft_sha256": "b62dc49d862cf143003e009919741dad6e945da0b590fcabe79a928de2e18983"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-likeness-experiential-data-and-publication-rights/ur.md",
+          "draft_sha256": "fbc9970addc07050ab533d960b67e81104a5d7f2b849edf9741cb8117c45e384"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-likeness-experiential-data-and-publication-rights/vi.md",
+          "draft_sha256": "fda4e11b9a1abc627aaabe0c7115652b074be051cb9dd08284a95d4c7f1f0cab"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-ix-likeness-experiential-data-and-publication-rights/zh.md",
+          "draft_sha256": "139a44e64b8657305ca01b4a35bea0b73e9e1313375d0acf406ebb02cf673410"
+        }
+      }
     },
     "article-ix-a-self-ownership-of-likeness-and-reputation": {
       "source_file": "core_04.010_rights_part_b.md",

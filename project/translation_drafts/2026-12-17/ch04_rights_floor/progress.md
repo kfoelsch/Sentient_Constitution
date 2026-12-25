@@ -80,6 +80,7 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article VII: Self-Ownership](core_04.010_rights_part_b.md#article-vii-self-ownership) | 19/19 | drafted_unreviewed |
 | [Article XXXII: Constitutional Evolution and Non-Entrenchment](core_04.060_rights_part_g.md#article-xxxii-constitutional-evolution-and-non-entrenchment) | 19/19 | drafted_unreviewed |
 | [Article XII-C: Collective Harm Boundary and Enforcement Interface](core_04.020_rights_part_c.md#article-xii-c-collective-harm-boundary-and-enforcement-interface) | 19/19 | drafted_unreviewed |
+| [Article IX: Likeness, Experiential Data, and Publication Rights](core_04.010_rights_part_b.md#article-ix-likeness-experiential-data-and-publication-rights) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
@@ -113,7 +114,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article VIII-E: Derived Sentients and the Parent-System Relationship](core_04.010_rights_part_b.md#article-viii-e-derived-sentients-and-the-parent-system-relationship) | 0/19 | needs_comparison |
 | [Article VIII-F: Developing Sentients, Best-Interest, and Graduated Capability](core_04.010_rights_part_b.md#article-viii-f-developing-sentients-best-interest-and-graduated-capability) | 0/19 | needs_comparison |
 | [Article VIII-G: Non-Separation](core_04.010_rights_part_b.md#article-viii-g-non-separation) | 0/19 | needs_comparison |
-| [Article IX: Likeness, Experiential Data, and Publication Rights](core_04.010_rights_part_b.md#article-ix-likeness-experiential-data-and-publication-rights) | 0/19 | needs_comparison |
 | [Article IX-A: Self-Ownership of Likeness and Reputation](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) | 0/19 | needs_comparison |
 | [Article IX-B: Experiential and Derived Data Rights](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) | 0/19 | needs_comparison |
 | [Article IX-C: Truthful Publication and High-Impact Publication Limits](core_04.010_rights_part_b.md#article-ix-c-truthful-publication-and-high-impact-publication-limits) | 0/19 | needs_comparison |
