@@ -1,0 +1,32 @@
+<!-- locale: te -->
+<!-- source-file-sha256: 98d8ee26b96fa0925607c6109c8a1fd87e67d37e6685cd93db6e244364c81778 -->
+<!-- canonical-section-sha256: f84a0cbc6d6ca49cdcdcd18c5b8048f95ea5afd137f25b2f9a4251c1f0f9c7c4 -->
+<!-- source-title: 4. Independence, Conflict, and Control Lines -->
+<!-- source-anchor: #4-independence-conflict-and-control-lines -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+### 4. స్వాతంత్ర్యం, ప్రయోజన సంఘర్షణ, నియంత్రణ రేఖలు
+
+<details>
+<summary><strong><span style="color: #2563eb;">ట్రేస్</span></strong></summary>
+
+- పైస్థాయి: [§3](#3-four-seat-constitutional-requirement); [అధికారానికి అనుగుణమైన జవాబుదారీతనం](core_02.050_governance_incentive_application.md#171-governance-as-authorized-structure); [ఆర్టికల్ XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*రాజ్యాంగ వివరణ, సమీక్ష, స్వాధీనత-నిరోధక రక్షణలు*).
+- దిగువస్థాయి: [§5](#5-wrong-seat-routing); [§6](#6-published-placement-vacancy-and-substitution); [§9](#9-act-records-and-attributable-handoffs); అధ్యాయం ఎనిమిది ధృవీకరణ భాగపు పాత్రలు; అధ్యాయం తొమ్మిది రికార్డు అదుపు; అధ్యాయం పన్నెండు ఫోరమ్‌లో స్వీయ-నిర్ణయ నిషేధం.
+- వీటితో కలిపి చదవండి: [భౌతిక నియంత్రణ రేఖ](definitions/governance_architecture.md#defa-s48-material-control-line); నిర్వహణ ప్రయోజన సంఘర్షణ, స్వాధీనత-నిరోధక రక్షణల కోసం [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*ప్రయోజన సంఘర్షణ సమగ్రత, స్వాధీనత-నిరోధం, అవినీతి నిరోధం*) మరియు [CF-16.425](corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-16425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support) (*సమగ్రత రక్షణలు, స్వాధీనత-నిరోధక నిర్వహణ, స్వీయ-నిర్ణయ నిరోధానికి మద్దతు*).
+
+</details>
+
+<br>
+
+*సరళంగా చెప్పాలంటే: బల్లపై పేరును మార్చినంత మాత్రాన స్వాతంత్ర్యం రాదు. ఫలితం కోరే సెంటియెంట్ లేదా కార్యాలయం ఒక ధృవీకర్త లేదా సమీక్షకుడిని ఆ చర్య విషయంలో ఆదేశించగలిగితే, తొలగించగలిగితే, ప్రోత్సహించగలిగితే, శిక్షించగలిగితే లేదా నిశ్శబ్దంగా అధిగమించగలిగితే, వారు స్వతంత్రులు కారు.*
+
+స్వాతంత్ర్యాన్ని పేర్లతో కాకుండా వాస్తవ అధికారం, నియంత్రణ ఆధారంగా అంచనా వేస్తారు. ఒకే చర్య విషయంలో:
+
+- ధృవీకరణ-లేదా-అనుమతి స్థానం, సవాలు స్థానం రెండూ ప్రారంభ స్థానంలోని వారి [భౌతిక నియంత్రణ రేఖ](definitions/governance_architecture.md#defa-s48-material-control-line) వెలుపల ఉండాలి;
+- చర్య ద్వారా ఎవరి స్వప్రయోజనం నిర్ణయించబడుతుందో వారు ధృవీకరణ-లేదా-అనుమతి లేదా సవాలు స్థానంలో ఉండకూడదు;
+- ప్రయోజన సంఘర్షణ ఉన్న రికార్డు అదుపుదారు సంఘర్షణను తానే నిర్ణయించకుండా లేదా అదుపును వదలకుండా, పూర్తి ఆడిట్ జాడతో ఆ రికార్డును ముందుగా ప్రచురించిన ప్రత్యామ్నాయుడికి అప్పగించాలి; మరియు
+- విధుల నుంచి తప్పుకోవడం ఆ చర్యపై అధికారాన్ని తొలగిస్తుంది; ఆ స్థానాన్ని అభ్యర్థికి, అభ్యర్థి నివేదించే పై అధికారికి లేదా సమీపంలో ఉన్న మరెవరికైనా బదిలీ చేయదు.
+
+నిర్దిష్ట చర్యకు సంబంధించిన [భౌతిక నియంత్రణ రేఖను](definitions/governance_architecture.md#defa-s48-material-control-line) అనుసరించి గుర్తించాలి. ఉమ్మడి మౌలిక సదుపాయాలు, పరిపాలనా మద్దతు లేదా నియామక చరిత్ర ఒక్కటే ఆ రేఖను స్థాపించవు; అయితే ఆ ఏర్పాట్లు ఆచరణలో స్వతంత్ర నిర్ణయాన్ని అడ్డుకోకూడదు.
+
+రెండో సంతకం, పేరుకే ఉన్న కమిటీ, అంతర్గత గుర్తింపు లేదా సాధనం సృష్టించిన ధృవీకరణ ప్రకటన మాత్రమే స్వాతంత్ర్యాన్ని నిరూపించవు. ఆ తనిఖీకి అధికారం, సాక్ష్యానికి ప్రాప్తి, భౌతిక నియంత్రణ నుంచి స్వేచ్ఛ లేదా నిరాకరించి తగిన చోటుకు పంపే నిజమైన సామర్థ్యం లేకపోతే అది స్వతంత్రం కాదు.

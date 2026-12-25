@@ -1,0 +1,32 @@
+<!-- locale: es -->
+<!-- source-file-sha256: 98d8ee26b96fa0925607c6109c8a1fd87e67d37e6685cd93db6e244364c81778 -->
+<!-- canonical-section-sha256: f84a0cbc6d6ca49cdcdcd18c5b8048f95ea5afd137f25b2f9a4251c1f0f9c7c4 -->
+<!-- source-title: 4. Independence, Conflict, and Control Lines -->
+<!-- source-anchor: #4-independence-conflict-and-control-lines -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+### 4. Independencia, conflictos y líneas de control
+
+<details>
+<summary><strong><span style="color: #2563eb;">Rastro</span></strong></summary>
+
+- Antecedentes: [§3](#3-four-seat-constitutional-requirement); [Responsabilidad a escala de autoridad](core_02.050_governance_incentive_application.md#171-governance-as-authorized-structure); [Artículo XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Salvaguardas de interpretación constitucional, revisión y anticaptura*).
+- Consecuencias: [§5](#5-wrong-seat-routing); [§6](#6-published-placement-vacancy-and-substitution); [§9](#9-act-records-and-attributable-handoffs); funciones de certificación del Capítulo Ocho; custodia de registros del Capítulo Nueve; prevención de la autoadjudicación en foros del Capítulo Doce.
+- Leer con: [Línea de Control Material](definitions/governance_architecture.md#defa-s48-material-control-line); [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Integridad frente a conflictos, anticaptura y anticorrupción*) y [CF-16.425](corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-16425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support) (*Salvaguardas de integridad, operaciones anticaptura y apoyo contra la autoadjudicación*) para las salvaguardas operativas frente a conflictos y autoadjudicación.
+
+</details>
+
+<br>
+
+*En términos sencillos: cambiar el nombre del puesto no crea independencia. Quien verifica o revisa no es independiente si el senciente o cargo que busca el resultado puede dirigirle, destituirle, recompensarle, castigarle o revocarle en silencio la decisión sobre ese acto.*
+
+La independencia funcional se determina por la autoridad y el control reales, no por las etiquetas. Para un mismo acto:
+
+- los puestos de verificación o autorización e impugnación deben estar fuera de la [Línea de Control Material](definitions/governance_architecture.md#defa-s48-material-control-line) del puesto iniciador;
+- una parte cuyo propio interés se determine mediante el acto no debe ocupar el puesto de verificación o autorización ni el de impugnación;
+- quien esté en conflicto como titular del registro debe transferirlo, con todo su historial de auditoría, al sustituto publicado; no debe decidir el conflicto ni abandonar la custodia; y
+- la recusación elimina la autoridad sobre el acto; no transfiere el puesto a quien lo solicitó, a la línea de reporte de esa persona ni a quien esté más cerca.
+
+Traza la [Línea de Control Material](definitions/governance_architecture.md#defa-s48-material-control-line) para el acto concreto. La infraestructura compartida, el apoyo administrativo o los antecedentes de nombramiento no establecen por sí solos esa línea, pero tales arreglos no deben impedir en la práctica el juicio independiente.
+
+No basta para satisfacer la independencia una segunda firma, un comité nominal, una etiqueta interna o una certificación generada por una herramienta si la supuesta comprobación carece de autoridad, acceso a las pruebas, libertad frente al control material o capacidad real para denegar y remitir.
