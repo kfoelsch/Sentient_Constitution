@@ -13,6 +13,6 @@
 
 - **منصب‌های خود طرف:** فقط وقتی می‌توانند در یک سابقهٔ ردپا جایگاهی داشته باشند که طرف منشوردار در آن سابقه ذی‌نفع نباشد. اگر ذی‌نفع باشد، سابقه به منصبی خارج از کنترل آن یا به راستی‌آزمایی مستقل می‌رود.
 
-- **نبود نام‌برده در صورت ذی‌نفع‌بودن طرف:** سابقه به مرجع پشتیبان سوابق (**CF-13.415 §۷**) و نگهدارندهٔ پشتیبان سوابق (**CF-13.415 §۹**) یا به مجمع می‌رود؛ طبق 10-B §9.3 نگهداری سوابق و اختیار گشودن، *منع نگهداری خودخواسته*. [Subcore 10-B §9.3](subcore_10.020_standing_assessment.md#93-backup-record-authority) [Subcore 10-B §9.4](subcore_10.020_standing_assessment.md#94-backup-record-custodian) [Subcore 10-B §7](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)
+- **نبود نام‌برده در صورت ذی‌نفع‌بودن طرف:** سابقه به مرجع پشتیبان سوابق (**10-B §9.3**) و نگهدارندهٔ پشتیبان سوابق (**10-B §9.4**) یا به مجمع می‌رود؛ طبق 10-B §9.3 نگهداری سوابق و اختیار گشودن، *منع نگهداری خودخواسته*. [Subcore 10-B §9.3](subcore_10.020_standing_assessment.md#93-backup-record-authority) [Subcore 10-B §9.4](subcore_10.020_standing_assessment.md#94-backup-record-custodian) [Subcore 10-B §7](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)
 
 - **نام‌گذاری منصب اختیاری است:** نقشه می‌تواند از پیش منصب‌هایی را برای این سوابق نام ببرد، اما مجبور نیست؛ نقشه‌ای که هیچ‌کدام را نام نبرد همچنان معتبر است.

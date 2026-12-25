@@ -15,4 +15,4 @@
   - [§4.2 第一项限制：感知者受到的未解除锁](#42-first-limit-an-outstanding-lock-on-a-sentient)；
   - [§4.3 第二项限制：针对具体核实事实的短期限制](#43-second-limit-a-short-hold-on-specific-verified-facts)，且只有论坛可以签发临时限制；或
   - [§4.4 第三项限制：运营方本身受到的锁](#44-third-limit-a-lock-on-the-operating-party-itself)。
-- **成立权的界限：**成立审查未通过可作为论坛衡量成立权界限时的证据，但不能单独裁定此事（[§4 组织成立权与四项狭窄限制](#4-the-right-to-form-and-five-narrow-limits)）。
+- **成立权的界限：**成立审查未通过可作为论坛衡量成立权界限时的证据，但不能单独裁定此事（[§4, 成立权与五项狭窄限制](#4-the-right-to-form-and-five-narrow-limits)）。

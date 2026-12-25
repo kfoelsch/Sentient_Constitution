@@ -17,6 +17,6 @@ L Sınıfı veya daha yüksek bir Sistem, bir [Sistem Şartı](definitions/syste
 
 - **İşletmeler ve karşılaştırılabilir formlar:** Bir işletme veya başka bir yönetilen organizasyon formu, bir Sistem olarak, bir Kurum olarak veya kapsam dahilindeki bir Sistemi işleten bir Kurum olarak Sistem Tüzüğü veya Kurumsal Tüzüğün kendisi için geçerli olanı yayınlar. Yasal şekli cevabı değiştirmez.
 - **Ortak mesleki uygulama:** L veya üstü sınıftaki duyarlı varlık ya da küçük uygulama, ev sahibinin Sistem veya Kurum Şartını ve Rol Haritasını benimseyerek belgelerinin kapsadığı eylemlerde bu bölümü karşılayabilir.
-  - **Neler benimsendi:** Referans olarak, ortak mesleki uygulamadaki bir ev sahibinin bu eylemleri kapsaması gereken Sistem Şartı veya Kurumsal Şartı ve Şart Rol Haritası.
-  - **Evlat edinme bildirimi:** [Subcore 11-A §4.6](subcore_11.010_recency_competency_clearance.md#46-practice-license-practice-clearance-and-joint-professional-practice).
+  - **Neler benimsendi:** Referans olarak, ortak mesleki uygulamadaki bir ev sahibinin bu eylemleri kapsaması gereken Sistem Şartı veya Kurumsal Şartı ve Şart Rol Haritası, eylemler meslek lisansı veya izni gerektirsin ya da gerektirmesin.
+  - **Evlat edinme bildirimi:** [Subcore 11-A §4.6](subcore_11.010_recency_competency_clearance.md#46-practice-license-practice-clearance-and-joint-professional-practice) (tek sayfalık bildirim).
   - **Sınıf:** Uygulama, kendi eylemlerinin ona verdiği sınıf olarak kalır.

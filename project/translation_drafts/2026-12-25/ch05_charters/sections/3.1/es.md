@@ -17,6 +17,6 @@ Todo Sistema de Clase L o superior debe publicar y mantener una [Carta de Sistem
 
 - **Empresas y formas comparables:** una empresa u otra forma organizativa administrada publica la Carta de Sistema o la Carta Institucional que le corresponda como Sistema, como Institución o como Institución que opera un Sistema comprendido. Su forma jurídica no cambia la respuesta.
 - **Práctica profesional conjunta:** Un ser sintiente o una práctica pequeña de Clase L o superior puede cumplir esta sección para los actos cubiertos por los documentos de un anfitrión adoptando su Carta de Sistema o Institucional y su Mapa de funciones.
-  - **Qué se adopta:** por referencia, la Carta de Sistema o Carta Institucional y el Mapa de funciones de la Carta de una entidad anfitriona de la práctica profesional conjunta; esos documentos deben cubrir los actos en cuestión.
-  - **Aviso de adopción:** [Subcore 11-A §4.6](subcore_11.010_recency_competency_clearance.md#46-practice-license-practice-clearance-and-joint-professional-practice).
+  - **Qué se adopta:** por referencia, la Carta de Sistema o Carta Institucional y el Mapa de funciones de la Carta de una entidad anfitriona de la práctica profesional conjunta; esos documentos deben cubrir los actos en cuestión, requieran o no licencia o autorización profesional.
+  - **Aviso de adopción:** [Subcore 11-A §4.6](subcore_11.010_recency_competency_clearance.md#46-practice-license-practice-clearance-and-joint-professional-practice) (aviso de una página).
   - **Clase:** la práctica conserva la clase que resulte de sus propios actos.

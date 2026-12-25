@@ -9,7 +9,7 @@
 
 ফাঁক মেটা পর্যন্ত নিচের পথ ছাড়া কেউ শূন্য পদের কাজ করতে পারবে না। অন্যভাবে তৈরি সংশ্লিষ্ট পরিসরের মর্যাদা রেকর্ড অবৈধ।
 
-- **অবস্থান-নথি কোথায় যাবে:** যাচাইয়ের জন্য Backup Record Authority (**CF-15.415 §7** (*Backup Record Authority*)) এবং সংরক্ষণের জন্য Backup Record Custodian (**CF-15.415 §9** (*Backup Record Custodian*))-এর কাছে যাবে; অথবা মঞ্চে যাবে, যাতে সনদপ্রাপ্ত পক্ষের সংশোধনের জন্য কারও নথি অপেক্ষা না করে (../../10-B §9.3 নথির হেফাজত ও খোলার কর্তৃত্ব, *নিজের হেফাজত নয়*)। [Subcore 10-B §9.3](subcore_10.020_standing_assessment.md#93-backup-record-authority) [Subcore 10-B §9.4](subcore_10.020_standing_assessment.md#94-backup-record-custodian) [Subcore 10-B §7](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)
+- **অবস্থান-নথি কোথায় যাবে:** যাচাইয়ের জন্য Backup Record Authority (**10-B §9.3** (*Backup Record Authority*)) এবং সংরক্ষণের জন্য Backup Record Custodian (**10-B §9.4** (*Backup Record Custodian*))-এর কাছে যাবে; অথবা মঞ্চে যাবে, যাতে সনদপ্রাপ্ত পক্ষের সংশোধনের জন্য কারও নথি অপেক্ষা না করে (../../10-B §9.3 নথির হেফাজত ও খোলার কর্তৃত্ব, *নিজের হেফাজত নয়*)। [Subcore 10-B §9.3](subcore_10.020_standing_assessment.md#93-backup-record-authority) [Subcore 10-B §9.4](subcore_10.020_standing_assessment.md#94-backup-record-custodian) [Subcore 10-B §7](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)
 
 - **হেফাজত কখন ফেরে:** নিচের তিনটি ঘটনাই ঘটার আগে বিকল্প নথি-কর্তৃপক্ষ ও হেফাজতকারী নথি সামলাতে থাকেন। তারপর হেফাজত নামিত ধারকদের কাছে ফেরে।
 

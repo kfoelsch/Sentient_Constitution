@@ -15,4 +15,4 @@
   - [§4.2 첫 번째 제한: 감지자에 대한 미해제 lock](#42-first-limit-an-outstanding-lock-on-a-sentient);
   - [§4.3 두 번째 제한: 특정 검증 사실에 근거한 단기 보류](#43-second-limit-a-short-hold-on-specific-verified-facts). 임시 보류는 포럼만 명령할 수 있다.
   - [§4.4 세 번째 제한: 운영 주체 자체에 대한 lock](#44-third-limit-a-lock-on-the-operating-party-itself).
-- **형성할 권리의 한계:** 실패는 형성권의 제한을 판단할 때 포럼이 고려할 증거일 수 있지만 그 한계를 확정하지는 않는다([§4 형성할 권리와 네 가지 제한](#4-the-right-to-form-and-five-narrow-limits)).
+- **형성할 권리의 한계:** 실패는 형성권의 제한을 판단할 때 포럼이 고려할 증거일 수 있지만 그 한계를 확정하지는 않는다([§4, 형성할 권리와 다섯 가지 좁은 제한](#4-the-right-to-form-and-five-narrow-limits)).

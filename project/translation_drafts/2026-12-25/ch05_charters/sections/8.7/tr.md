@@ -19,5 +19,5 @@
   - alıcılık veya yapısal ayrım; Ve
   - Son adım olarak çözünme.
 - **Forum karar verir:** Hangi adımın atılacağına yalnızca yargı yetkisine sahip forum karar verir. Kaçırılan bir pencereden veya başarısız bir bulgudan otomatik olarak hiçbir adım gelmez. Hangi adım atılırsa atılsın, süreklilik önlemleri hizmetleri, kayıtları ve itiraz haklarını yerinde tutar.
-- **Çözünme:** Bir fesih bir Fesih Reformasyon Kilidi taşır; bu nedenle, feshedilen Sözleşmeli Taraf ve onun ardıl araçları yeniden oluşturulamayabilir ve emrin yaygın anayasaya aykırı davranış veya telafi edilemeyen Geri Dönülemez Zarar bulması durumunda kilit kalıcıdır ([§4 Oluşturma Hakkı ve Dört Dar Sınır](#4-the-right-to-form-and-five-narrow-limits)).
-- **Yedek değil:** Fesih hiçbir zaman Onikinci Bölüm kapsamındaki anayasaya aykırı davranış karşıtı atamanın veya sorumlu duyarlı kişilerin hesap verebilirliğinin yerine geçmez.
+- **Çözünme:** Bir fesih bir Fesih Reformasyon Kilidi taşır; bu nedenle, feshedilen Sözleşmeli Taraf ve onun ardıl araçları yeniden oluşturulamayabilir ve emrin yaygın anayasaya aykırı davranış veya telafi edilemeyen Geri Dönülemez Zarar bulması durumunda kilit kalıcıdır ([§4, Kurulma hakkı ve beş dar sınır](#4-the-right-to-form-and-five-narrow-limits)).
+- **Yedek değil:** Fesih hiçbir zaman On dördüncü Bölüm kapsamındaki anayasaya aykırı davranış karşıtı atamanın veya sorumlu duyarlı kişilerin hesap verebilirliğinin yerine geçmez.

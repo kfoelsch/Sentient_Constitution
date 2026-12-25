@@ -17,6 +17,6 @@ Tout système de classe L ou supérieure doit publier et maintenir une [Charte d
 
 - **Entreprises et formes comparables :** une entreprise ou une autre organisation administrée publie la Charte de système ou la Charte institutionnelle qui lui correspond comme système, comme institution ou comme institution exploitant un système couvert. Sa forme juridique ne change pas la réponse.
 - **Pratique professionnelle conjointe :** Un être sensible ou une petite pratique de classe L ou supérieure peut satisfaire à cette section pour les actes couverts par les documents d’un hôte en adoptant sa charte de système ou institutionnelle et sa carte des rôles.
-  - **Ce qui est adopté :** Par référence, les Charte de système ou Charte institutionnelle et Carte des rôles de la Charte d'un hôte en exercice professionnel conjoint, qui doivent couvrir les actes de l'exercice, qu'ils nécessitent ou non un permis d'exercice ou une autorisation d'exercice.
-  - **Avis d’adoption :** [Subcore 11-A §4.6](subcore_11.010_recency_competency_clearance.md#46-practice-license-practice-clearance-and-joint-professional-practice).
+  - **Ce qui est adopté :** Par référence, les Charte de système ou Charte institutionnelle et Carte des rôles de la Charte d'un hôte en exercice professionnel conjoint, qui doivent couvrir les actes de l'exercice, qu'ils nécessitent ou non un permis d'exercice ou une autorisation d'exercice, que les actes nécessitent ou non une licence ou une autorisation professionnelle.
+  - **Avis d’adoption :** [Subcore 11-A §4.6](subcore_11.010_recency_competency_clearance.md#46-practice-license-practice-clearance-and-joint-professional-practice) (avis d’une page).
   - **Classe :** la pratique conserve la classe déterminée par ses propres actes.

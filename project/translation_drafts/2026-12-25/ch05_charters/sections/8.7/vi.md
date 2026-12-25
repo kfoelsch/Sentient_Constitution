@@ -19,5 +19,5 @@ Nếu lỗi vẫn không được giải quyết khi cửa sổ giải quyết k
   - tiếp nhận hoặc tách biệt cơ cấu; Và
   - như bước cuối cùng, giải thể.
 - **Diễn đàn quyết định:** Chỉ diễn đàn có thẩm quyền mới quyết định bước nào cần thực hiện, nếu có. Không có bước nào tự động tiếp theo từ một cửa sổ bị bỏ lỡ hoặc tìm kiếm không thành công. Cho dù thực hiện bước nào thì các biện pháp bảo vệ tính liên tục vẫn giữ nguyên các dịch vụ, hồ sơ và quyền khiếu nại.
-- **Giải thể:** Việc giải thể mang theo Khóa Cải cách Giải thể, do đó, Đảng Hiến chương bị giải thể và các phương tiện kế thừa của nó có thể không được thành lập lại và khóa này là vĩnh viễn khi lệnh phát hiện hành vi vi hiến lan tràn hoặc Tác hại không thể khắc phục được ([§4 Quyền hình thành và bốn giới hạn hẹp](#4-the-right-to-form-and-five-narrow-limits)).
-- **Không phải là một sự thay thế:** Việc giải tán không bao giờ thay thế được việc chỉ định hành vi vi phạm hiến pháp theo Chương Mười hai hoặc trách nhiệm giải trình của những người có trách nhiệm.
+- **Giải thể:** Việc giải thể mang theo Khóa Cải cách Giải thể, do đó, Đảng Hiến chương bị giải thể và các phương tiện kế thừa của nó có thể không được thành lập lại và khóa này là vĩnh viễn khi lệnh phát hiện hành vi vi hiến lan tràn hoặc Tác hại không thể khắc phục được ([§4, Quyền thành lập và năm giới hạn hẹp](#4-the-right-to-form-and-five-narrow-limits)).
+- **Không phải là một sự thay thế:** Việc giải tán không bao giờ thay thế được việc chỉ định hành vi vi phạm hiến pháp theo Chương Mười bốn hoặc trách nhiệm giải trình của những người có trách nhiệm.

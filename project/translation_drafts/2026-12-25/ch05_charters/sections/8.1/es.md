@@ -15,4 +15,4 @@ Una comprobación de formación fallida o tardía es un defecto que debe registr
   - [§4.2, Primer límite: bloqueo vigente sobre una persona senciente](#42-first-limit-an-outstanding-lock-on-a-sentient);
   - [§4.3, Segundo límite: suspensión breve basada en hechos específicos verificados](#43-second-limit-a-short-hold-on-specific-verified-facts), que solo un foro puede ordenar como Suspensión provisional; o
   - [§4.4, Tercer límite: bloqueo de la Parte operadora misma](#44-third-limit-a-lock-on-the-operating-party-itself).
-- **Límites del derecho a constituirse:** un foro puede considerar que una comprobación de formación fallida es prueba pertinente a los límites del derecho a constituirse, pero no los resuelve ([§4, El derecho a constituirse y cuatro límites acotados](#4-the-right-to-form-and-five-narrow-limits)).
+- **Límites del derecho a constituirse:** un foro puede considerar que una comprobación de formación fallida es prueba pertinente a los límites del derecho a constituirse, pero no los resuelve ([§4, El derecho a constituirse y cinco límites acotados](#4-the-right-to-form-and-five-narrow-limits)).

@@ -17,6 +17,6 @@ Sistem Kelas L atau lebih tinggi wajib menerbitkan dan memelihara [Piagam Sistem
 
 - **Usaha dan bentuk sejenis:** usaha atau bentuk organisasi lain yang dikelola menerbitkan Piagam Sistem atau Piagam Institusi yang berlaku baginya sebagai Sistem, sebagai Institusi, atau sebagai Institusi yang menjalankan Sistem tercakup. Bentuk hukumnya tidak mengubah jawabannya.
 - **Praktik profesi bersama:** Sentien atau praktik kecil Kelas L ke atas dapat memenuhi bagian ini untuk tindakan yang dicakup dokumen tuan rumah dengan mengadopsi Piagam Sistem atau Institusi serta Peta Perannya.
-  - **Apa yang diadopsi:** Dengan referensi, Piagam Sistem atau Piagam Kelembagaan dan Piagam Peran Peta tuan rumah dalam praktik profesional bersama, yang harus mencakup tindakan praktik tersebut, baik mereka memerlukan izin praktik atau izin praktik atau tidak.
-  - **Pemberitahuan adopsi:** [Subcore 11-A §4.6](subcore_11.010_recency_competency_clearance.md#46-practice-license-practice-clearance-and-joint-professional-practice).
+  - **Apa yang diadopsi:** Dengan referensi, Piagam Sistem atau Piagam Kelembagaan dan Piagam Peran Peta tuan rumah dalam praktik profesional bersama, yang harus mencakup tindakan praktik tersebut, baik mereka memerlukan izin praktik atau izin praktik atau tidak, baik tindakan itu memerlukan lisensi atau izin praktik maupun tidak.
+  - **Pemberitahuan adopsi:** [Subcore 11-A §4.6](subcore_11.010_recency_competency_clearance.md#46-practice-license-practice-clearance-and-joint-professional-practice) (pemberitahuan satu halaman).
   - **Kelas:** kelas praktik tetap ditentukan oleh tindakan praktik itu sendiri.

@@ -15,4 +15,4 @@ Việc kiểm tra quá trình hình thành không thành công hoặc muộn là
   - [§4.2 Giới hạn đầu tiên: khóa chưa thanh toán đối với người có tri giác](#42-first-limit-an-outstanding-lock-on-a-sentient);
   - [§4.3 Giới hạn thứ hai: tạm dừng các sự kiện đã được xác minh cụ thể](#43-second-limit-a-short-hold-on-specific-verified-facts), mà chỉ diễn đàn mới có thể đặt hàng dưới dạng Giữ tạm thời; hoặc
   - [§4.4 Giới hạn thứ ba: khóa đối với chính Bên điều hành](#44-third-limit-a-lock-on-the-operating-party-itself).
-- **Giới hạn của quyền hình thành:** Việc kiểm tra việc thành lập không thành công là bằng chứng cho thấy diễn đàn có thể cân nhắc các giới hạn của quyền thành lập nhưng không giải quyết được chúng ([§4 Quyền hình thành và bốn giới hạn hẹp](#4-the-right-to-form-and-five-narrow-limits)).
+- **Giới hạn của quyền hình thành:** Việc kiểm tra việc thành lập không thành công là bằng chứng cho thấy diễn đàn có thể cân nhắc các giới hạn của quyền thành lập nhưng không giải quyết được chúng ([§4, Quyền thành lập và năm giới hạn hẹp](#4-the-right-to-form-and-five-narrow-limits)).

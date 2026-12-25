@@ -19,7 +19,7 @@ Si la révélation du nom risque de mettre un titulaire en danger, celui-ci peut
 
 - **Vérification :**
   - les faits relatifs au statut sont vérifiés par l’autorité d’ouverture du dossier et le dépositaire nommés dans la Carte des rôles de la Charte ([§6, Carte des rôles de la Charte et garde des dossiers de statut](#6-the-charter-role-map-and-standing-record-custody)) ;
-  - L’autorité gouvernante ne vérifie pas l’authenticité de ses propres membres, et un titulaire ne vérifie pas son propre contrôle : si la fonction concernée est elle-même un siège du plan, le contrôle de formation est effectué par la Backup Record Authority (**CF-15.415 §9.3** (*Backup Record Authority*)) ou un forum. [10-B §9.3](subcore_10.020_standing_assessment.md#93-backup-record-authority)
+  - L’autorité gouvernante ne vérifie pas l’authenticité de ses propres membres, et un titulaire ne vérifie pas son propre contrôle : si la fonction concernée est elle-même un siège du plan, le contrôle de formation est effectué par la Backup Record Authority (**10-B §9.3** (*Backup Record Authority*)) ou un forum. [10-B §9.3](subcore_10.020_standing_assessment.md#93-backup-record-authority)
   - si la Partie titulaire d’une charte est de petite taille et qu’aucun siège indépendant n’est encore établi, la déclaration prend la forme d’une déclaration sur l’honneur accompagnée de ses éléments de preuve ; elle est vérifiée lors de la première certification de la Partie titulaire d’une charte ;
   - l’absence de vérification pendant cet intervalle n’empêche jamais la constitution ni l’exploitation.
 - **Fausse déclaration :**

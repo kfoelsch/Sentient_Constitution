@@ -15,4 +15,4 @@ Uma verificação de formação reprovada ou atrasada é um defeito a registrar 
   - [§4.2 Primeiro limite: uma trava vigente sobre um senciente](#42-first-limit-an-outstanding-lock-on-a-sentient);
   - [§4.3 Segundo limite: suspensão breve baseada em fatos específicos verificados](#43-second-limit-a-short-hold-on-specific-verified-facts), que somente um fórum pode impor como Suspensão Provisória; ou
   - [§4.4 Terceiro limite: trava sobre a própria Parte Operadora](#44-third-limit-a-lock-on-the-operating-party-itself).
-- **Limites do direito de formar:** a reprovação é uma prova que um fórum pode ponderar ao avaliar os limites do direito de formar, mas não os decide ([§4 O direito de formar e quatro limites estritos](#4-the-right-to-form-and-five-narrow-limits)).
+- **Limites do direito de formar:** a reprovação é uma prova que um fórum pode ponderar ao avaliar os limites do direito de formar, mas não os decide ([§4, O direito de formar e cinco limites restritos](#4-the-right-to-form-and-five-narrow-limits)).

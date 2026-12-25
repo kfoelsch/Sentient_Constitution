@@ -17,6 +17,6 @@ L급 이상 시스템은 [시스템 헌장](definitions/systems_institutions_cha
 
 - **사업체 및 유사 형태:** 사업체나 수탁 관리되는 다른 조직 형태는 시스템, 기관, 또는 대상 시스템을 운영하는 기관으로서 해당하는 시스템 헌장 또는 기관 헌장을 공개한다. 법적 형태는 답을 바꾸지 않는다.
 - **공동 전문 실무:** L등급 이상의 감각적 존재나 소규모 실무는 호스트의 시스템 또는 기관 헌장과 역할 지도를 채택하여 호스트 문서가 포괄하는 행위에 대해 이 절을 충족할 수 있다.
-  - **채택하는 것:** 해당 행위를 다루는 주최 기관의 시스템 헌장 또는 기관 헌장과 헌장 역할 지도를 참조로 채택한다.
-  - **채택 통지:** [Subcore 11-A §4.6](subcore_11.010_recency_competency_clearance.md#46-practice-license-practice-clearance-and-joint-professional-practice).
+  - **채택하는 것:** 해당 행위를 다루는 주최 기관의 시스템 헌장 또는 기관 헌장과 헌장 역할 지도를 참조로 채택한다, 그 행위에 실무 면허나 허가가 필요한지와 관계없이.
+  - **채택 통지:** [Subcore 11-A §4.6](subcore_11.010_recency_competency_clearance.md#46-practice-license-practice-clearance-and-joint-professional-practice) (한 페이지 통지).
   - **등급:** 실무 자체의 행위로 정해지는 등급은 바뀌지 않는다.

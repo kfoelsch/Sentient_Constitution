@@ -1,0 +1,10 @@
+<!-- locale: pt -->
+<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
+<!-- canonical-section-sha256: 923916542c0e25033a3c8617e32f64d73de251607d074c776024514727767eee -->
+<!-- source-title: 4.3 Second Limit: A Short Hold on Specific Verified Facts -->
+<!-- source-anchor: #43-second-limit-a-short-hold-on-specific-verified-facts -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+#### 4.3 Segundo limite: suspensão breve baseada em fatos específicos verificados
+
+Este limite se aplica quando um fórum competente ordena uma [Suspensão Provisória](definitions/accountability_and_redress.md#defa-s113-interim-hold) com base em fatos específicos verificados que mostram probabilidade superior a 50% de que o titular esteja desalinhado com a finalidade declarada da Parte Constituída. Somente esse fórum pode ordená-la ([Capítulo Treze §4 Suspensão provisória na via de um senciente nomeado](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)). A Parte Constituída não pode decidir por conta própria impedir alguém de ocupar um cargo, pois isso a tornaria juíza de seu próprio membro. O fundamento completo é aquele previsto no [Capítulo Treze §4 Suspensão provisória na via de um senciente nomeado](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway); esta forma resumida não o substitui. Enquanto durar a suspensão, a pessoa senciente não pode transferir a autoridade suspensa para uma nova instituição ou empreendimento.

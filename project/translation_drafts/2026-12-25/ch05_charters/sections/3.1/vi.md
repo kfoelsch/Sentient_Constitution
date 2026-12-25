@@ -17,6 +17,6 @@ Hệ thống Cấp L trở lên phải xuất bản và duy trì [Điều lệ h
 
 - **Doanh nghiệp và các hình thức so sánh:** Một doanh nghiệp hoặc hình thức tổ chức được quản lý khác công bố bất kỳ Điều lệ Hệ thống hoặc Điều lệ Tổ chức nào áp dụng cho nó với tư cách là một Hệ thống, một Tổ chức hoặc một Tổ chức vận hành một Hệ thống được bảo đảm. Hình thức pháp lý của nó không thay đổi câu trả lời.
 - **Thực hành nghề nghiệp chung:** Thực thể có cảm nhận hoặc cơ sở nhỏ Lớp L trở lên có thể đáp ứng mục này cho hành vi được tài liệu chủ trì bao quát bằng cách nhận Điều lệ Hệ thống hoặc Thể chế và Bản đồ vai trò của bên chủ trì.
-  - **Những gì được thông qua:** Bằng cách tham khảo, Điều lệ hệ thống hoặc Điều lệ tổ chức và Bản đồ vai trò điều lệ của người chủ trì trong hoạt động hành nghề chung, phải bao gồm các hành vi đó.
-  - **Thông báo nhận con nuôi:** [Subcore 11-A §4.6](subcore_11.010_recency_competency_clearance.md#46-practice-license-practice-clearance-and-joint-professional-practice).
+  - **Những gì được thông qua:** Bằng cách tham khảo, Điều lệ hệ thống hoặc Điều lệ tổ chức và Bản đồ vai trò điều lệ của người chủ trì trong hoạt động hành nghề chung, phải bao gồm các hành vi đó, dù các hành vi có cần giấy phép hoặc chấp thuận hành nghề hay không.
+  - **Thông báo nhận con nuôi:** [Subcore 11-A §4.6](subcore_11.010_recency_competency_clearance.md#46-practice-license-practice-clearance-and-joint-professional-practice) (thông báo một trang).
   - **Lớp học:** Việc thực hành vẫn giữ nguyên đẳng cấp mà hành động của chính nó mang lại cho nó.

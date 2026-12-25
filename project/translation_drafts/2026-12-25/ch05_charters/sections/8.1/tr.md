@@ -15,4 +15,4 @@ Başarısız veya geç formasyon kontrolü, kaydedilmesi ve düzeltilmesi gereke
   - [§4.2 İlk sınır: duyarlı bir kişi üzerinde olağanüstü bir kilitlenme](#42-first-limit-an-outstanding-lock-on-a-sentient);
   - [§4.3 İkinci sınır: belirli doğrulanmış gerçekler üzerinde kısa bir süre bekleme](#43-second-limit-a-short-hold-on-specific-verified-facts)yalnızca bir forumun Geçici Bekletme olarak sipariş verebileceği; veya
   - [§4.4 Üçüncü sınır: Operasyon Tarafının kendisine yönelik bir kilit](#44-third-limit-a-lock-on-the-operating-party-itself).
-- **Formasyon hakkının sınırları:** Başarısız bir formasyon kontrolü, bir forumun formasyon hakkının sınırları üzerinde baskı oluşturabileceğinin kanıtıdır, ancak bu onları çözmez ([§4 Oluşturma Hakkı ve Dört Dar Sınır](#4-the-right-to-form-and-five-narrow-limits)).
+- **Formasyon hakkının sınırları:** Başarısız bir formasyon kontrolü, bir forumun formasyon hakkının sınırları üzerinde baskı oluşturabileceğinin kanıtıdır, ancak bu onları çözmez ([§4, Kurulma hakkı ve beş dar sınır](#4-the-right-to-form-and-five-narrow-limits)).

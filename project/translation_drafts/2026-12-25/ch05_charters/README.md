@@ -78,7 +78,8 @@ Reuse aligned prose selectively, remap chapter numbers and links to current targ
 
 ## Coverage
 
-Current coverage: **55/65 sections**, 1045 unreviewed locale drafts.
+Current coverage: **65/65 sections**, 1235 unreviewed locale drafts.
+
 
 
 

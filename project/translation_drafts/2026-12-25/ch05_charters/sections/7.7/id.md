@@ -19,7 +19,7 @@ Pemegang jabatan boleh diidentifikasi berdasarkan jabatan dan versi Peta Peran b
 
 - **Verifikasi:**
   - Fakta status diverifikasi oleh otoritas pembukaan catatan dan penitip catatan yang disebutkan dalam Peta Peran Piagam ([§6](#6-the-charter-role-map-and-standing-record-custody)).
-  - Otoritas pemerintahan tidak memverifikasi keaslian anggotanya sendiri, dan pemegang tidak memverifikasi pemeriksaannya sendiri: jika jabatan yang dicakup merupakan kursi dalam peta, pemeriksaan pembentukan dilakukan oleh Kewenangan Cadangan Catatan (**CF-15.415 §9.3** (*Kewenangan Cadangan Catatan*)) atau forum. [10-B §9.3](subcore_10.020_standing_assessment.md#93-backup-record-authority)
+  - Otoritas pemerintahan tidak memverifikasi keaslian anggotanya sendiri, dan pemegang tidak memverifikasi pemeriksaannya sendiri: jika jabatan yang dicakup merupakan kursi dalam peta, pemeriksaan pembentukan dilakukan oleh Kewenangan Cadangan Catatan (**10-B §9.3** (*Kewenangan Cadangan Catatan*)) atau forum. [10-B §9.3](subcore_10.020_standing_assessment.md#93-backup-record-authority)
   - Jika Pihak Berpiagam kecil dan belum memiliki kursi independen, pernyataan itu dibuat sebagai deklarasi beserta buktinya dan diverifikasi pada sertifikasi pertama Pihak Berpiagam.
   - Status yang belum diverifikasi selama masa tersebut tidak pernah menghalangi pembentukan atau pengoperasian.
 - **Pernyataan palsu:**

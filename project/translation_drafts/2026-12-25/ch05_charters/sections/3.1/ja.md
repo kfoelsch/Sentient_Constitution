@@ -17,6 +17,6 @@ L級以上のシステムは[システム憲章](definitions/systems_institution
 
 - **事業体および類似形態：**事業体またはその他の受託管理される組織形態は、システム、機関、または対象システムを運営する機関として該当するシステム憲章または機関憲章を公表する。法的形態は結論を変えない。
 - **共同専門実務：** クラスL以上の感覚ある存在または小規模実務は、受入主体のシステム憲章または機関憲章と役割図を採用し、その文書が対象とする行為について本節を満たせる。
-  - **採用するもの：**当該行為をカバーする受入主体のシステム憲章または機関憲章および憲章役割図を参照により採用する。
-  - **採用通知：** [Subcore 11-A §4.6](subcore_11.010_recency_competency_clearance.md#46-practice-license-practice-clearance-and-joint-professional-practice).
+  - **採用するもの：**当該行為をカバーする受入主体のシステム憲章または機関憲章および憲章役割図を参照により採用する, その行為に実務免許または実務許可が必要か否かを問わず.
+  - **採用通知：** [Subcore 11-A §4.6](subcore_11.010_recency_competency_clearance.md#46-practice-license-practice-clearance-and-joint-professional-practice) (1ページの通知).
   - **級：**職業実務自体の行為によって決まる級は変わらない。

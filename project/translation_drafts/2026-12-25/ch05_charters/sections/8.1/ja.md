@@ -15,4 +15,4 @@
   - [§4.2 第一の限定：感知者に対する未解除のロック](#42-first-limit-an-outstanding-lock-on-a-sentient)。
   - [§4.3 第二の限定：具体的な検証済み事実に基づく短期留保](#43-second-limit-a-short-hold-on-specific-verified-facts)。臨時留保を命じられるのはフォーラムだけである。
   - [§4.4 第三の限定：運営主体自体に対するロック](#44-third-limit-a-lock-on-the-operating-party-itself)。
-- **組織形成の権利の限界：**成立審査の不合格は、組織形成の権利に対する限界を判断する際にフォーラムが考慮できる証拠だが、それ自体で結論を決めない（[§4 組織形成の権利と四つの限定](#4-the-right-to-form-and-five-narrow-limits)）。
+- **組織形成の権利の限界：**成立審査の不合格は、組織形成の権利に対する限界を判断する際にフォーラムが考慮できる証拠だが、それ自体で結論を決めない（[§4, 設立する権利と五つの限定](#4-the-right-to-form-and-five-narrow-limits)）。
