@@ -1,6 +1,6 @@
 # A Manifesto for Accountable Systems
 
-*Status (non-operative): Working draft for discussion and refinement. This document is **not** binding constitutional or incorporated text, cannot narrow any `core_*` file, and reading or sharing it is not adoption. For the Constitution itself, start at [README.md](../README.md) or the [Preamble](../core_00.000_preamble.md).*
+*Status (non-operative): Reader-facing manifesto. This document is **not** binding constitutional or incorporated text, cannot narrow any `core_*` file, and reading or sharing it is not adoption. For the Constitution itself, start at [README.md](../README.md) or the [Preamble](../core_00.000_preamble.md).*
 
 > **How much of a sentient's finite existence can we return to them to spend as they choose?**
 
