@@ -182,14 +182,14 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XXVI: Use of Force, Military Power, and Autonomous Coercive Systems](core_04.040_rights_part_e.md#article-xxvi-use-of-force-military-power-and-autonomous-coercive-systems) | 19/19 | drafted_unreviewed |
 | [Article XXVII-C: Counter-Espionage Investigation Thresholds, Risk Profiles, and Vetting](core_04.040_rights_part_e.md#article-xxvii-c-counter-espionage-investigation-thresholds-risk-profiles-and-vetting) | 19/19 | drafted_unreviewed |
 | [Article XXVII-D: Counter-Espionage Suspects, Operations, and Investigation Review](core_04.040_rights_part_e.md#article-xxvii-d-counter-espionage-suspects-operations-and-investigation-review) | 19/19 | drafted_unreviewed |
+| [Article XVI-B: Conflicts of Interest, Gifts, and Benefits](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) | 19/19 | drafted_unreviewed |
+| [Article XXVI-B: Autonomous Lethal Systems and Autonomous Coercion Tools](core_04.040_rights_part_e.md#article-xxvi-b-autonomous-lethal-systems-and-autonomous-coercion-tools) | 19/19 | drafted_unreviewed |
+| [Article XXVII: Security, Intelligence, Covert Power, and Counter-Espionage](core_04.040_rights_part_e.md#article-xxvii-security-intelligence-covert-power-and-counter-espionage) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
 | Source section | Coverage | Status |
 | --- | ---: | --- |
-| [Article XVI-B: Conflicts of Interest, Gifts, and Benefits](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) | 0/19 | needs_comparison |
-| [Article XXVI-B: Autonomous Lethal Systems and Autonomous Coercion Tools](core_04.040_rights_part_e.md#article-xxvi-b-autonomous-lethal-systems-and-autonomous-coercion-tools) | 0/19 | needs_comparison |
-| [Article XXVII: Security, Intelligence, Covert Power, and Counter-Espionage](core_04.040_rights_part_e.md#article-xxvii-security-intelligence-covert-power-and-counter-espionage) | 0/19 | needs_comparison |
 
 Changed source sections are marked `refresh_needed`; their previous drafts are retained as historical material and do not count as current-revision coverage.
 
