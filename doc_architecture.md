@@ -1752,8 +1752,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
 
-**Two thousand four hundred and sixtieth move (Choosing what feels least bad, custodian, asked in session, 2026-12-25, new text).** [Subcore 7-Y §9.1 The Mind and the Body](subcore_07.250_public_health_office.md#91-the-mind-and-the-body) now teaches how deciding by what hurts least shapes choices and habits, and why honest expectations about the effort of change support recovery. Committed.
-
 **Two thousand four hundred and sixty-first move (Draft Subcore 10-B standing records, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 7, 7.1, 7.2, 7.3, 7.4, 7.5, 7.6, 7.7, 7.8, 7.9, 7.10, 8, 8.1, 8.2, 8.3, 8.4, 8.5 of [Subcore 10-B](project/translation_drafts/2026-12-25/ch10b_standing_records/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand four hundred and sixty-second move (Polish phrasing and formatting in project/MANIFESTO_DRAFT.md, custodian, asked in session, 2026-12-25, project draft only).** Separated the non-operative status note from the opening epigraph blockquote, tightened wording in Sections 1 and 2 ("remains an open question", "Shoshana Zuboff gave much of this its name"), introduced "a closed, unaccountable priesthood of insiders" cleanly in Section 3 before Section 4 expands the metaphor, and harmonized punctuation across the four closing steps in Section 5 of `project/MANIFESTO_DRAFT.md` (now [guides/MANIFESTO.md](guides/MANIFESTO.md)). No rule changed.
@@ -1903,5 +1901,7 @@ No corpus text or audit rules changed.
 **Two thousand five hundred and eighth move (Draft Subcore 12-A special locks, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 3.4 of [Subcore 12-A special locks](project/translation_drafts/2026-12-25/ch12a_special_locks/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand five hundred and ninth move (Draft Subcore 12-A special locks, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 3.5 of [Subcore 12-A special locks](project/translation_drafts/2026-12-25/ch12a_special_locks/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and tenth move (Number the groups in Subcore 4-F §3.2, custodian, asked in session, 2026-12-25, layout only).** [Subcore 4-F §3.2](subcore_04.060_integrity_triggers_enforcement.md#32-influence-on-a-body) now has numbered subsections, as §3.1 does: §3.2.1 *Money*, §3.2.2 *Barred Approaches*, and §3.2.3 *Hidden Influence*, each with a plain-terms line and a lead-in. The categories and their floors are unchanged. Committed.
 
 **Next file:** [README.md](README.md)

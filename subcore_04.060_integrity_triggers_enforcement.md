@@ -167,20 +167,43 @@ These categories cover the evidence and reports that let others see a failure:
 
 *In plain terms: these are ways someone uses money, pressure, or hidden contact to sway those who decide.*
 
-These categories cover money, barred approaches, and influence that is hidden:
+These categories cover money, barred approaches, and influence that is hidden.
 
-- **Money:**
-  - **Offers or acceptance of benefit** ([Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) and [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*)): offering, giving, accepting, or routing a gift, benefit, or future role tied to a matter;
-  - **Funding steering** ([Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*)): using funding, budget, or payment to steer a covered body;
-  - **Selection-funding circumvention** ([Chapter Twenty §3.2.4 Selection-Funding Boundaries](core_20.000_governance.md#324-selection-funding-boundaries)): getting around the selection-funding boundaries;
-- **Barred approach:**
-  - **Threats** ([Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*)): a threat made to influence a member, panelist, officer, or staff member;
-  - **Closing-window contact** ([Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*)): influence contact by an interested party in the seven-day closing window before a matter is decided;
-- **Hidden influence:**
-  - **Conflict concealment** ([Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*)): failing to disclose a conflict, or failing to recuse;
-  - **Influence-contact concealment** ([Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*)): influence contact left unrecorded or undisclosed;
-  - **Fabricated or inauthentic voices** ([Article XVI-D](core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*)): a false identity, a fabricated supporter, impersonated or synthetic testimony, an invented group, or bulk contact passed off as distinct support; and
-  - **Disclosure mismatch or pattern** ([Subcore 7-I §6 Reconciliation and Pattern Flags](subcore_07.090_public_disclosure_office.md#6-reconciliation-and-pattern-flags)): a mismatch between what an interested party declared and what covered bodies filed, a missed filing, or a pattern of hidden or coordinated influence, as the Public Disclosure Office flags it.
+<a id="321-money"></a>
+
+##### 3.2.1 Money
+
+*In plain terms: someone uses gifts, funding, or payment to sway a decision.*
+
+These categories cover benefits and funding used as influence:
+
+- **Offers or acceptance of benefit** ([Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) and [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*)): offering, giving, accepting, or routing a gift, benefit, or future role tied to a matter;
+- **Funding steering** ([Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*)): using funding, budget, or payment to steer a covered body; and
+- **Selection-funding circumvention** ([Chapter Twenty §3.2.4 Selection-Funding Boundaries](core_20.000_governance.md#324-selection-funding-boundaries)): getting around the selection-funding boundaries.
+
+<a id="322-barred-approaches"></a>
+
+##### 3.2.2 Barred Approaches
+
+*In plain terms: someone approaches those who decide in a way, or at a time, that is not allowed.*
+
+These categories cover approaches that are barred even when they are made openly:
+
+- **Threats** ([Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*)): a threat made to influence a member, panelist, officer, or staff member; and
+- **Closing-window contact** ([Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*)): influence contact by an interested party in the seven-day closing window before a matter is decided.
+
+<a id="323-hidden-influence"></a>
+
+##### 3.2.3 Hidden Influence
+
+*In plain terms: someone hides a conflict, a contact, or who is really speaking.*
+
+These categories cover influence that others cannot see or cannot trust:
+
+- **Conflict concealment** ([Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*)): failing to disclose a conflict, or failing to recuse;
+- **Influence-contact concealment** ([Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*)): influence contact left unrecorded or undisclosed;
+- **Fabricated or inauthentic voices** ([Article XVI-D](core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*)): a false identity, a fabricated supporter, impersonated or synthetic testimony, an invented group, or bulk contact passed off as distinct support; and
+- **Disclosure mismatch or pattern** ([Subcore 7-I §6 Reconciliation and Pattern Flags](subcore_07.090_public_disclosure_office.md#6-reconciliation-and-pattern-flags)): a mismatch between what an interested party declared and what covered bodies filed, a missed filing, or a pattern of hidden or coordinated influence, as the Public Disclosure Office flags it.
 
 <a id="33-integrity-control-map"></a>
 
