@@ -67,7 +67,7 @@ Subcore 7-Y is the constitutional owner of **population health monitoring and ea
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
 - **Care within reach:**
-  - vaccines and other countermeasures the office buys are free at the point of use, allocated by a published rule based on risk and need, and never by wealth, status, or connections;
+  - every vaccine and other countermeasure the office distributes, however it was obtained, is free at the point of use; when supply is short, it is allocated by a rule published in advance, based on risk of severe harm, exposure, and need, and never by wealth, status, connections, or political favor;
   - preventive services on its published list are free at the point of use and offered close to where sentients live, learn, and work;
   - mental-health care stands on the same footing as physical care, and a sentient in a mental-health crisis can reach a free crisis line at any hour and is met by trained health responders; and
   - every medicine on the essential medicines list is affordable at a published price, and the office acts at once to restore supply when one runs short;
