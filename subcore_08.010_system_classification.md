@@ -58,7 +58,7 @@ Subcore 8-A is the constitutional owner of **system classification**:
   - [§6 Dependency Types (Dep-A–P)](#6-dependency-types-dep-ap) defines the standardized reliance categories (**Dep-A** to **Dep-P**);
 - **Duties, reclassification, and domains:**
   - [§7 Duties for Each System Class](#7-duties-for-each-system-class) points to the scaled duties, which [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class) sets;
-  - [§8 Reclassification](#8-reclassification) sets what moves a system to a higher system class, when it is reassessed, and how deep the evaluation goes;
+  - [§8 Reclassification](#8-reclassification) sets when a system is reassessed, how deep the evaluation goes, and what moves it to a higher system class;
   - [§9 Domain Taxonomy and Ordinary Examples](#9-domain-taxonomy-and-ordinary-examples) sets the domain map and ordinary-application examples;
 - **Stewardship and domain-crossing procedures:**
   - [§10 Classification as Steward](#10-classification-as-steward) and [§11 Stewardship Criticality Levels](#11-stewardship-criticality-levels) set when an organization is classified as a critical system steward and the **CSS-A** to **CSS-C** levels;
@@ -595,7 +595,7 @@ Every system class has the same kinds of duties, and the system class decides ho
 
 <br>
 
-*In plain terms: a system class is only as good as the facts behind it. This section says what moves a system to a higher system class, when that must be looked at again, and how deep the look goes.*
+*In plain terms: a system class is only as good as the facts behind it. This section says when it must be looked at again, how deep the look goes, and what moves a system to a higher system class.*
 
 Classification reassessment under this section must be:
 
@@ -603,32 +603,7 @@ Classification reassessment under this section must be:
 - **reopened** under **[Subcore 8-F §4.2 Reopening Triggers](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers)** where a material reassess trigger fires, or where a prior system class is retained after underlying conditions no longer support it
 - **carried through to [Institutional Alignment Certification](definitions/institutional_certification.md#defc-i21-institutional-alignment-certification) (IAC)** where an Institution operates the reclassified System and the higher system class raises the Institution's class or triggers system-linked reopening under [Subcore 9-E New Material Authority and Reopening the Institution's Systems](subcore_09.050_new_material_authority_system_reopening.md#subcore-9-e-new-material-authority-and-reopening-the-institutions-systems) and [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers)
 
-#### 8.1 Moving to a Higher System Class
-
-*In plain terms: a system is tested the same way every time. When its facts change, run the same tests again.*
-
-A system moves up when it comes to meet the test of a higher system class. No separate test applies to moving:
-
-- **Risk first:** a system whose yearly LEQU at risk reaches a higher band of the [§4.1 Risk Line](#41-risk-line) is at least that system class.
-- **Then every other test:** [§5 The System Class Tests](#5-the-system-class-tests) also lists the signs that call for a new look at a system's class. A system may move up by more than one system class at once.
-- **Hostile use counts:**
-  - **What it covers:** adversarial use, strategic exploitation, and coordinated misuse
-  - **When it counts:** where it materially increases risk, impact, or dependency
-  - **How it is assessed:** under [§3.6 Adversarial and Strategic Dynamics](#36-adversarial-and-strategic-dynamics)
-
-#### 8.2 Evaluation Depth for Each System Class
-
-*In plain terms: the higher the system class, the deeper the evaluation.*
-
-Systems must undergo **continuous or regularly scheduled** evaluation. It must be sufficient to detect material changes to the system's risk, impact, or dependency, including those listed in [§8.3 When to Reassess a System's Class](#83-when-to-reassess-a-systems-class), within timeframes appropriate to system class and risk profile. In [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) (SAC), whole-system evaluation under **[Subcore 8-B §§4–6](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation)** (*Whole-System Certification Evaluation*, *Evaluations Where Implicated*, and *Rights-Floor and Domain Evaluations*) is:
-
-- **mandatory at full depth** for **Class A**, **Class B**, and **Class C**
-- **mandatory but proportionate** for **Class L** (including a lighter default schedule and simplified records where permitted), and done before classification, governance, limitation, or compliance claims stand
-- **encouraged** for **Class P** while validly **Class P**
-
-For a system claimed to remain **Class P**, that evaluation becomes mandatory upon reclassification to **Class L** or higher, or where the operator voluntarily asserts constitutional compliance for the system.
-
-#### 8.3 When to Reassess a System's Class
+#### 8.1 When to Reassess a System's Class
 
 *In plain terms: when something important about a system changes, look at its system class again. Do not wait for the next certification.*
 
@@ -645,7 +620,37 @@ For a system claimed to remain **Class P**, that evaluation becomes mandatory up
   - **Reassess** where **dependency** strengthens, expands, or becomes less substitutable
   - **Reassess** where **new couplings, interactions, or aggregation** introduce emergent or cross-domain effects
 
-Governance timing for acting on these triggers — including reclassification inside the intake target of the matching tier, pre-deployment reassessment where feasible, the classification check at each certification interval, and failure-to-reclassify non-compliance — is in [CS-8.305 §7.5 Update the System Classification Record](corpus_systems/cs_08.305_system_classification_machinery.md#75-reclassification-and-continuous-update).
+[CS-8.305 §7.5 Update the System Classification Record](corpus_systems/cs_08.305_system_classification_machinery.md#75-reclassification-and-continuous-update) sets the timing for acting on these triggers, including:
+
+- **Deadline:** reclassification inside the intake target of the matching tier
+- **Before deployment:** reassessment before the system is deployed, where feasible
+- **At each interval:** the classification check at each certification interval
+- **If it is missed:** when a failure to reclassify is non-compliance
+
+#### 8.2 Evaluation Depth for Each System Class
+
+*In plain terms: the higher the system class, the deeper the evaluation.*
+
+Systems must undergo **continuous or regularly scheduled** evaluation. It must be sufficient to detect material changes to the system's risk, impact, or dependency, including those listed in [§8.1 When to Reassess a System's Class](#81-when-to-reassess-a-systems-class), within timeframes appropriate to system class and risk profile. In [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) (SAC), whole-system evaluation under **[Subcore 8-B §§4–6](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation)** (*Whole-System Certification Evaluation*, *Evaluations Where Implicated*, and *Rights-Floor and Domain Evaluations*) is:
+
+- **mandatory at full depth** for **Class A**, **Class B**, and **Class C**
+- **mandatory but proportionate** for **Class L** (including a lighter default schedule and simplified records where permitted), and done before classification, governance, limitation, or compliance claims stand
+- **encouraged** for **Class P** while validly **Class P**
+
+For a system claimed to remain **Class P**, that evaluation becomes mandatory upon reclassification to **Class L** or higher, or where the operator voluntarily asserts constitutional compliance for the system.
+
+#### 8.3 Moving to a Higher System Class
+
+*In plain terms: a system is tested the same way every time. When its facts change, run the same tests again.*
+
+A system moves up when it comes to meet the test of a higher system class. No separate test applies to moving:
+
+- **Risk first:** a system whose yearly LEQU at risk reaches a higher band of the [§4.1 Risk Line](#41-risk-line) is at least that system class.
+- **Then every other test:** [§5 The System Class Tests](#5-the-system-class-tests) also lists the signs that call for a new look at a system's class. A system may move up by more than one system class at once.
+- **Hostile use counts:**
+  - **What it covers:** adversarial use, strategic exploitation, and coordinated misuse
+  - **When it counts:** where it materially increases risk, impact, or dependency
+  - **How it is assessed:** under [§3.6 Adversarial and Strategic Dynamics](#36-adversarial-and-strategic-dynamics)
 
 <a id="9-domain-taxonomy-and-ordinary-examples"></a>
 ### 9. Domain Taxonomy and Ordinary Examples
@@ -829,7 +834,7 @@ Anyone inside an Operating Party that is below every line of [Domain-Specific Ma
   - **no risk to oneself:** the duty does not require anyone to act against their own safety or the Rights Floor;
   - **the vulnerable:** a sentient who is developing, dependent, or unable to leave safely may report and is protected, and is not held to the duty;
   - **judging silence:** silence is judged against what the sentient knew, what the sentient could safely do, and the sentient's power in the group. It is never a valid basis for punishing a sentient who was dependent or afraid; and
-  - **which lines:** the duty reaches the lines in [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), which separate Class P from Class L. Moves between higher system classes stay with [§8.1 Moving to a Higher System Class](#81-moving-to-a-higher-system-class) and [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*).
+  - **which lines:** the duty reaches the lines in [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), which separate Class P from Class L. Moves between higher system classes stay with [§8.3 Moving to a Higher System Class](#83-moving-to-a-higher-system-class) and [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*).
 - **The burden stays:** the duty does not move the burden. Once a crossing is named, the Operating Party shows it is below that line.
 
 <a id="123-light-classification-challenge-procedure"></a>
