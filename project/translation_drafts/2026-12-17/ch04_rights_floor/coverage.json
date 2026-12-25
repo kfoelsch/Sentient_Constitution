@@ -9296,32 +9296,108 @@
       "source_anchor": "#article-viii-f-developing-sentients-best-interest-and-graduated-capability",
       "source_file_sha256": "c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a",
       "source_section_sha256": "fdeccfc00d89e04a6111797071cefa441ec98e7cd2c558e8cee7bf699789b620",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-f-developing-sentients-best-interest-and-graduated-capability/ar.md",
+          "draft_sha256": "f56fe0da92847f647c97487f253fac09fec1dd25d7bfd06b3d9d8c377f9aa3c7"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-f-developing-sentients-best-interest-and-graduated-capability/bn.md",
+          "draft_sha256": "cc84d92c476321fb3720cbea0dd6e694d12d91422f4270d5b24c767cefab37dd"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-f-developing-sentients-best-interest-and-graduated-capability/es.md",
+          "draft_sha256": "7ff778f163e599c5bc21538cc579df78f8716114edb5a663f1ce60152d50a146"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-f-developing-sentients-best-interest-and-graduated-capability/fa.md",
+          "draft_sha256": "4eabf47cf5e1c036097ce579b26bbeabb91f13f09ca2527b56f2ff3b15165118"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-f-developing-sentients-best-interest-and-graduated-capability/fr.md",
+          "draft_sha256": "535c85ef77cfaf99a9cb2ce8cb4420d4acf58ad0930f8c5fa7fe7391c98d5593"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-f-developing-sentients-best-interest-and-graduated-capability/hi.md",
+          "draft_sha256": "1dd8af1b11589f0af6d69dde73cddade1a15526476146284801c09323d9ef179"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-f-developing-sentients-best-interest-and-graduated-capability/id.md",
+          "draft_sha256": "c09393ee3f5fb26bdcb8664382326549ea3555fa5d8c46181815a7cb99d7717e"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-f-developing-sentients-best-interest-and-graduated-capability/ja.md",
+          "draft_sha256": "cd43186b557c41392c9a18063a4b31a1766e1fb42c3945a6df4460353c598588"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-f-developing-sentients-best-interest-and-graduated-capability/ko.md",
+          "draft_sha256": "8ea3c7eb143eed186a6a350bc6a8922fff9901dd179eed685e054c9a6af00246"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-f-developing-sentients-best-interest-and-graduated-capability/mr.md",
+          "draft_sha256": "0d600eb8692aac002e43e3bf4bf366a66b6658a6dec654ee3944f8fddfbaa385"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-f-developing-sentients-best-interest-and-graduated-capability/pt.md",
+          "draft_sha256": "82d46bae8c19127d9787dacf0f72c6162a21f0ab50aabfe76cd9319c5b272051"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-f-developing-sentients-best-interest-and-graduated-capability/ru.md",
+          "draft_sha256": "829a040e87effbb4c96280ce6107f98c8aa03bcfffb3805151cb96e270e3e134"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-f-developing-sentients-best-interest-and-graduated-capability/ta.md",
+          "draft_sha256": "1649d5b1fff3e53dfc64785e21f5f327292b56b9edaee5d5bcae2ba597cc4ec5"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-f-developing-sentients-best-interest-and-graduated-capability/te.md",
+          "draft_sha256": "26f61d68f05a942558f77b49f851f026a95ba0b5b2e52bee806c4b0a6dd99120"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-f-developing-sentients-best-interest-and-graduated-capability/th.md",
+          "draft_sha256": "bd887bfe9f29f1421fdfdafb40a8c7fab34c73ef7872f6ef82767c67994a3a17"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-f-developing-sentients-best-interest-and-graduated-capability/tr.md",
+          "draft_sha256": "0ae2a93b17b7d69363fa5652a7fe77c71b0d5045360edddce6ecbad083d6f22f"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-f-developing-sentients-best-interest-and-graduated-capability/ur.md",
+          "draft_sha256": "c0536b1bdd2856f216c3b7e5c7f55a87c8bca42ac65b49b782d2a5fe65be1f1c"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-f-developing-sentients-best-interest-and-graduated-capability/vi.md",
+          "draft_sha256": "dde58aa9714ddbd0375019d4b49353aaa47f352b59205bef959103698306b75c"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-viii-f-developing-sentients-best-interest-and-graduated-capability/zh.md",
+          "draft_sha256": "c7c555aaf3805061bac0c12dc1c2283903d26c75639728b2b798c572c9ad666d"
+        }
+      }
     },
     "article-viii-g-non-separation": {
       "source_file": "core_04.010_rights_part_b.md",
@@ -11783,32 +11859,108 @@
       "source_anchor": "#article-xiv-b-weighted-participation-and-anti-token-constraints",
       "source_file_sha256": "512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7",
       "source_section_sha256": "f137d49408b79b7688e3483e8a4a6ea510d1f38833eccd71cc266a65d2303c89",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-b-weighted-participation-and-anti-token-constraints/ar.md",
+          "draft_sha256": "10ed632ec68f19a4a608cacd7dafe9e8eb6f11b754fefbc2a5fdac2982e62510"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-b-weighted-participation-and-anti-token-constraints/bn.md",
+          "draft_sha256": "b2f379cd940daf786fd4d0b5fd062e2d52a4fbd0fb26195f631446e7c9476921"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-b-weighted-participation-and-anti-token-constraints/es.md",
+          "draft_sha256": "56dcf26da2aa38281445b1ac8db1d78d71a3af64a88541c63f05281e01651d9c"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-b-weighted-participation-and-anti-token-constraints/fa.md",
+          "draft_sha256": "f7a0803d78f0f904459092bcca3e4b7b3edf3dbc3260f5a6f817e5ce852e6748"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-b-weighted-participation-and-anti-token-constraints/fr.md",
+          "draft_sha256": "0f8ca87fd1ccece809cc3d5cc84b0cbe2b9730093cc54495a23bf5982e71522f"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-b-weighted-participation-and-anti-token-constraints/hi.md",
+          "draft_sha256": "8f477d32d009e16983ddd08bc42432fa1f8b18119b4a12250abf01964da576ec"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-b-weighted-participation-and-anti-token-constraints/id.md",
+          "draft_sha256": "accc4439f2f6e8d1958d0ed7d109c83718d2cd4e6dc535b2cffa0a250eb5c974"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-b-weighted-participation-and-anti-token-constraints/ja.md",
+          "draft_sha256": "6512b8d0fc1319853f047480f8f546adb0ac9e40205f3ab19e83a233f1f49ad0"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-b-weighted-participation-and-anti-token-constraints/ko.md",
+          "draft_sha256": "069d205f1ab7adaa45b2cd1ea74ae852a497890a42d59a6ecf0a597b2c540028"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-b-weighted-participation-and-anti-token-constraints/mr.md",
+          "draft_sha256": "23fc4695340161d7fc880cce09b24cb12845eda8354d171b802bac73077e1648"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-b-weighted-participation-and-anti-token-constraints/pt.md",
+          "draft_sha256": "ad0966b5bd13c902440c4b4a3ca5d958bec38138a9e03c5597d5a57a48273e22"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-b-weighted-participation-and-anti-token-constraints/ru.md",
+          "draft_sha256": "1ba55ef53bc53a9ae5869f23e7491ba568f14801f780ab95a64dce758c602822"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-b-weighted-participation-and-anti-token-constraints/ta.md",
+          "draft_sha256": "74b596ae5edf274989261683e4a464dbd557b850b8e56abe836e8e3098289872"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-b-weighted-participation-and-anti-token-constraints/te.md",
+          "draft_sha256": "d33b4a902fc52cc89f8bb03cdfefde1871c3a311d41fb7d44d2f2f3dcbd640e9"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-b-weighted-participation-and-anti-token-constraints/th.md",
+          "draft_sha256": "c252682dbfe0d74956dc16ba6542b288c68d46fae4775e3ec7103bc87ca9d6ca"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-b-weighted-participation-and-anti-token-constraints/tr.md",
+          "draft_sha256": "5e7ef5a5b38108bd5684ed0a4d82cd30888084e80fc865183f33d10541c27ce7"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-b-weighted-participation-and-anti-token-constraints/ur.md",
+          "draft_sha256": "e1dc3713fe9fff168259b931d799925672bfa1f1c6a4b256dedc7668af0f2180"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-b-weighted-participation-and-anti-token-constraints/vi.md",
+          "draft_sha256": "7617f4e8b34748e92374ba7afa6043c1af101cbe1b9622513784490ade9d63f4"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-b-weighted-participation-and-anti-token-constraints/zh.md",
+          "draft_sha256": "201aeb28b1f343cf4ec17133adec14bc05dd840ed8e8df60a1ce00c7c4241d5b"
+        }
+      }
     },
     "article-xiv-c-internal-roles-accountability-and-due-process-requirements": {
       "source_file": "core_04.020_rights_part_c.md",
@@ -11816,32 +11968,108 @@
       "source_anchor": "#article-xiv-c-internal-roles-accountability-and-due-process-requirements",
       "source_file_sha256": "512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7",
       "source_section_sha256": "dab9f42128b780349b089b58fd2394234ccbdf9cd0161b6c833f5cc2c2eda4d3",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-c-internal-roles-accountability-and-due-process-requirements/ar.md",
+          "draft_sha256": "59f3579db2ec9694d784542fe9a06217bd5c41d73580becf58ab7d472aec0e85"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-c-internal-roles-accountability-and-due-process-requirements/bn.md",
+          "draft_sha256": "a78e5790ff15e51f01053b8d9135f0af57a13c1e6f944e3060f8f7ddfd526718"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-c-internal-roles-accountability-and-due-process-requirements/es.md",
+          "draft_sha256": "4202cc0fb967ce8dc2e933321d46ee93b8618ab349fb0338e761f4f314a32692"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-c-internal-roles-accountability-and-due-process-requirements/fa.md",
+          "draft_sha256": "80a96d4e64971f94c32f941fa3a2d9d78223a229f83b29c9e9f38eac5db1e1a9"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-c-internal-roles-accountability-and-due-process-requirements/fr.md",
+          "draft_sha256": "40652660d605225e4c582bc4c92da7959fb6da0b3f8c82f6df30b6c0c5d9ef7f"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-c-internal-roles-accountability-and-due-process-requirements/hi.md",
+          "draft_sha256": "51a88631b96680853b75e58ef73c103c1d49c76f688ba2c0015b761e2da55124"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-c-internal-roles-accountability-and-due-process-requirements/id.md",
+          "draft_sha256": "37784b398e0ea4f4ca5608534673347e03bcf88aa74b3caeae2e9e28bc569e0c"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-c-internal-roles-accountability-and-due-process-requirements/ja.md",
+          "draft_sha256": "b91eae876990d891de3955afe61eb4baea85a5f4723cfb6d4ca06faddb09019f"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-c-internal-roles-accountability-and-due-process-requirements/ko.md",
+          "draft_sha256": "fa9cf41d3c5bb017e605042beea35097e37c50ced47522e56b6ce55378fcce5f"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-c-internal-roles-accountability-and-due-process-requirements/mr.md",
+          "draft_sha256": "9f66f1dee09d324fb3867f72d929f9f4da0e837ede22d38a3c4a88f7058be03e"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-c-internal-roles-accountability-and-due-process-requirements/pt.md",
+          "draft_sha256": "177470ee9eeebc0a07e0c4b90228645ec5e5ba4a7e7a0192035af72b42e2225f"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-c-internal-roles-accountability-and-due-process-requirements/ru.md",
+          "draft_sha256": "a71d0ec0f9425e8795bb8c68ce1e361f5c5af1d1efad1964684145fc6c2b9478"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-c-internal-roles-accountability-and-due-process-requirements/ta.md",
+          "draft_sha256": "8ba6941fd95e67620a4ed7037eb89a639d0b96463d8bde548dd054e97efa68ad"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-c-internal-roles-accountability-and-due-process-requirements/te.md",
+          "draft_sha256": "129d3b0cd60d1a89c5fe1a7bfb6a8c36a4608bf48f0287f3080a0b801a8490c3"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-c-internal-roles-accountability-and-due-process-requirements/th.md",
+          "draft_sha256": "34407f090767372fe23aa3eac77848d689dd35031bd4ce8ce5f5a4252d36acf3"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-c-internal-roles-accountability-and-due-process-requirements/tr.md",
+          "draft_sha256": "7fe0b5ca958bcde8d995f26196bbcb02f9e0bf06ed9f0ac99b783b498913c466"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-c-internal-roles-accountability-and-due-process-requirements/ur.md",
+          "draft_sha256": "2891936cd1c99f21e66d52500b771c767307874021a253a7175d17753d08a1a0"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-c-internal-roles-accountability-and-due-process-requirements/vi.md",
+          "draft_sha256": "665eed11acccab03367995e50765129505690b30dc86d10e7c8c6f5a7572e0f3"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_020_rights_part_c/article-xiv-c-internal-roles-accountability-and-due-process-requirements/zh.md",
+          "draft_sha256": "78e7ecf7c9f172315058ee6c5738c520da9f4e88155798fbab1a295eaed9d33a"
+        }
+      }
     },
     "article-xv-non-capture-and-integrity-of-office": {
       "source_file": "core_04.020_rights_part_c.md",
@@ -13642,32 +13870,108 @@
       "source_anchor": "#article-xxv-movement-migration-refuge-and-non-statelessness",
       "source_file_sha256": "9903fc88da961ae819b4f796b650031de4a5e93c86a34eca3aef6463a8ac7b65",
       "source_section_sha256": "1a2e3ab1b11742390b136803efcd292cc13ed951f81ec6f490acbb1c71028fb3",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-movement-migration-refuge-and-non-statelessness/ar.md",
+          "draft_sha256": "650b90d242bc12161e2f6ca699af0997a0ee210ad280b206f951f297a911b87d"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-movement-migration-refuge-and-non-statelessness/bn.md",
+          "draft_sha256": "d09567851bcbbbf763bbbef696f2fb73c261a112c07072007dc8b1891575c5aa"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-movement-migration-refuge-and-non-statelessness/es.md",
+          "draft_sha256": "75a8165e59f097df10773277338db56e47960fd13bd8dd66e14979cec9aca305"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-movement-migration-refuge-and-non-statelessness/fa.md",
+          "draft_sha256": "f2f419c119797903f7185b57475842653aa323a12e0ac421974425886708694e"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-movement-migration-refuge-and-non-statelessness/fr.md",
+          "draft_sha256": "1346e5809dee006341457032481b08347d67fbc18629675b105042b3556b4fc7"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-movement-migration-refuge-and-non-statelessness/hi.md",
+          "draft_sha256": "c6ab8d56aa8a7b6bf71d9a95fd03fae46fdd1d69090078ec5653a6c3ab1bf7de"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-movement-migration-refuge-and-non-statelessness/id.md",
+          "draft_sha256": "3d7dd9541a59673ace998cf0b627fc276350a67bcbab163f2f148e7e6b4daf9a"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-movement-migration-refuge-and-non-statelessness/ja.md",
+          "draft_sha256": "af31bf4d37e96156eea033622f54bca6d33e9420ebc1338d819730bc329eb575"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-movement-migration-refuge-and-non-statelessness/ko.md",
+          "draft_sha256": "21e3410ab9d5f728d2fd375e61075773894481915f649c1577e9afb565afa3af"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-movement-migration-refuge-and-non-statelessness/mr.md",
+          "draft_sha256": "f86734186cea6d2d3bc1ba313e14d58872767a009dad81293fd00e94ba6de6ca"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-movement-migration-refuge-and-non-statelessness/pt.md",
+          "draft_sha256": "a4ef3d078177da65df3f0f7ca081a15bb4e8dd3504684de370f338973084fe03"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-movement-migration-refuge-and-non-statelessness/ru.md",
+          "draft_sha256": "4515ac7c38cce0355aeb90a4de624db03fcadc65d9808d100cc868062014a938"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-movement-migration-refuge-and-non-statelessness/ta.md",
+          "draft_sha256": "e4cfdf52853dbccd7591864d8e3f22efbe49f9965aa9df9868b074aa5777c5b0"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-movement-migration-refuge-and-non-statelessness/te.md",
+          "draft_sha256": "bcf03eeafe1046808a06f1200cf9a757945e088b502fb138d10a39a01fc5384d"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-movement-migration-refuge-and-non-statelessness/th.md",
+          "draft_sha256": "d4c6ce42440edad4a548325648aba847dc8dcd1017453154a8b86c94bbd9f0ab"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-movement-migration-refuge-and-non-statelessness/tr.md",
+          "draft_sha256": "c545ea2c67e95395109936089dbc374bb44fb14d261365c44d720741e44d87ec"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-movement-migration-refuge-and-non-statelessness/ur.md",
+          "draft_sha256": "6ebe7f048b1a2ca0f6066635f36a8f3479d02b456f35d12e93de11b34ae1404c"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-movement-migration-refuge-and-non-statelessness/vi.md",
+          "draft_sha256": "b13dd83793a932f43c949db446c99b8da2865005b5c1586d86d1f6a41316b1ee"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_040_rights_part_e/article-xxv-movement-migration-refuge-and-non-statelessness/zh.md",
+          "draft_sha256": "a7d801abbf4e4e4551c8c0683cba8b8ab641ed0be00ca33c54f64230fe8d2465"
+        }
+      }
     },
     "article-xxv-b-refuge-from-non-compliance": {
       "source_file": "core_04.040_rights_part_e.md",
@@ -14322,32 +14626,108 @@
       "source_anchor": "#article-xxviii-b-contestability-and-proportional-restriction-limits",
       "source_file_sha256": "8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5",
       "source_section_sha256": "f67e4a5c7a5fa7606b02e37a5a647325da5728f01b79377549b259e5b84db808",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-b-contestability-and-proportional-restriction-limits/ar.md",
+          "draft_sha256": "41028833b3c6a90e93b7bf09b9986c2679d07bc5936066690ba58a5eba722d96"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-b-contestability-and-proportional-restriction-limits/bn.md",
+          "draft_sha256": "03a2ba3478cac8e99c13c6237ebee507be02bd425d12fce4f66b4acadf849cd2"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-b-contestability-and-proportional-restriction-limits/es.md",
+          "draft_sha256": "8c3f2c145c023e684c36a52f565a7a2a133ae8ca213238ce50a1eec9b84f910b"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-b-contestability-and-proportional-restriction-limits/fa.md",
+          "draft_sha256": "0c8930394fce6fa48f91c92b32329a0b7371a42d7169a2ab5835b3f90d2b9c8d"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-b-contestability-and-proportional-restriction-limits/fr.md",
+          "draft_sha256": "feaf3f49ce5bed69249da5f9027ae84e72282d5e3bac3dca821aab7fe150b764"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-b-contestability-and-proportional-restriction-limits/hi.md",
+          "draft_sha256": "e9a9816709ba740e73f9cfa90089a8ad3f2e8b85ccf102da95d92a2a3ff9ca68"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-b-contestability-and-proportional-restriction-limits/id.md",
+          "draft_sha256": "8db897f24e13f2bbf81c73353af0ad3b999fca851f1b73868d88206e201458ac"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-b-contestability-and-proportional-restriction-limits/ja.md",
+          "draft_sha256": "7bed447ce25c1641b7b2a46ea9d27374082a6c251a42e9f2c3817fa5f8e94679"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-b-contestability-and-proportional-restriction-limits/ko.md",
+          "draft_sha256": "38e8f202f152b8331bdc27688678bd199f988abf2e3db48bffcd5800ad0f10ce"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-b-contestability-and-proportional-restriction-limits/mr.md",
+          "draft_sha256": "980943a05058a8b0b85db8cd18309aa6baadce64e2a6d53c228eb411342d25d8"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-b-contestability-and-proportional-restriction-limits/pt.md",
+          "draft_sha256": "055f30f995606fc8a7357093ebdae6be998caec52c1c350b77dea77a8b5de38a"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-b-contestability-and-proportional-restriction-limits/ru.md",
+          "draft_sha256": "5c007728f199327d3e28a144df33ef61d30f375b3055d5686cbb3731da1b89c9"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-b-contestability-and-proportional-restriction-limits/ta.md",
+          "draft_sha256": "c74c38579c6453a3665bb9e0c479870fd846e9928aed57d38dfad412ef0672bf"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-b-contestability-and-proportional-restriction-limits/te.md",
+          "draft_sha256": "17d0a98c97158df806a401d54d7d58cc0c9e74fd17020b40647972e42c6fb3f3"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-b-contestability-and-proportional-restriction-limits/th.md",
+          "draft_sha256": "6c0cd4c76d15b3eb5e184de1dcb061bced9d7408a4bafd9bd9c6b7b80daa8162"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-b-contestability-and-proportional-restriction-limits/tr.md",
+          "draft_sha256": "d8fc4f6d4390f6bc27a81eef2ff55ec88042aa1335d6182ec6c4cf14d36ebcc4"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-b-contestability-and-proportional-restriction-limits/ur.md",
+          "draft_sha256": "68db85b611e810cfdb60dbf07eb59ea5de331b05dfd8c9e0ff1106fc1c66e185"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-b-contestability-and-proportional-restriction-limits/vi.md",
+          "draft_sha256": "7ddd6ebd8e28722e6356d51ebd0c4310732c16a8869eea90121433affd165cf1"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_050_rights_part_f/article-xxviii-b-contestability-and-proportional-restriction-limits/zh.md",
+          "draft_sha256": "bd295faa81611aeb48968b62b23cb578769486a4e09652a5d5fcb5bf46f2ccb2"
+        }
+      }
     },
     "article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility": {
       "source_file": "core_04.050_rights_part_f.md",

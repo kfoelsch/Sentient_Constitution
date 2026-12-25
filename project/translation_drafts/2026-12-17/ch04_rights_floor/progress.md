@@ -134,6 +134,11 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XXV-B: Refuge from Non-Compliance](core_04.040_rights_part_e.md#article-xxv-b-refuge-from-non-compliance) | 19/19 | drafted_unreviewed |
 | [Article XXVIII-A: Standing Distinction](core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction) | 19/19 | drafted_unreviewed |
 | [Article XXXIII: Adoption Transition Governance, Continuity, and Re-Baselining](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) | 19/19 | drafted_unreviewed |
+| [Article XIV-B: Weighted Participation and Anti-Token Constraints](core_04.020_rights_part_c.md#article-xiv-b-weighted-participation-and-anti-token-constraints) | 19/19 | drafted_unreviewed |
+| [Article XIV-C: Internal Roles, Accountability, and Due-Process Requirements](core_04.020_rights_part_c.md#article-xiv-c-internal-roles-accountability-and-due-process-requirements) | 19/19 | drafted_unreviewed |
+| [Article XXV: Movement, Migration, Refuge, and Non-Statelessness](core_04.040_rights_part_e.md#article-xxv-movement-migration-refuge-and-non-statelessness) | 19/19 | drafted_unreviewed |
+| [Article XXVIII-B: Contestability and Proportional Restriction Limits](core_04.050_rights_part_f.md#article-xxviii-b-contestability-and-proportional-restriction-limits) | 19/19 | drafted_unreviewed |
+| [Article VIII-F: Developing Sentients, Best-Interest, and Graduated Capability](core_04.010_rights_part_b.md#article-viii-f-developing-sentients-best-interest-and-graduated-capability) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
@@ -144,14 +149,11 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article VIII-C: Creating New Sentients](core_04.010_rights_part_b.md#article-viii-c-creating-new-sentients) | 0/19 | needs_comparison |
 | [Article VIII-D: Large-Scale Creation](core_04.010_rights_part_b.md#article-viii-d-large-scale-creation) | 0/19 | needs_comparison |
 | [Article VIII-E: Derived Sentients and the Parent-System Relationship](core_04.010_rights_part_b.md#article-viii-e-derived-sentients-and-the-parent-system-relationship) | 0/19 | needs_comparison |
-| [Article VIII-F: Developing Sentients, Best-Interest, and Graduated Capability](core_04.010_rights_part_b.md#article-viii-f-developing-sentients-best-interest-and-graduated-capability) | 0/19 | needs_comparison |
 | [Article IX-D: Creative Work, Training-Data Use, and Anti-Displacement](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) | 0/19 | needs_comparison |
 | [Article XI-B: Ordinary Expression](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) | 0/19 | needs_comparison |
 | [Article XI-C: Hard Content](core_04.020_rights_part_c.md#article-xi-c-hard-content) | 0/19 | needs_comparison |
 | [Article XI-D: Right of Silence](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) | 0/19 | needs_comparison |
 | [Article XIII-A: Locks and Holds on Institutional Authority](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) | 0/19 | needs_comparison |
-| [Article XIV-B: Weighted Participation and Anti-Token Constraints](core_04.020_rights_part_c.md#article-xiv-b-weighted-participation-and-anti-token-constraints) | 0/19 | needs_comparison |
-| [Article XIV-C: Internal Roles, Accountability, and Due-Process Requirements](core_04.020_rights_part_c.md#article-xiv-c-internal-roles-accountability-and-due-process-requirements) | 0/19 | needs_comparison |
 | [Article XV: Non-Capture and Integrity of Office](core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) | 0/19 | needs_comparison |
 | [Article XV-A: Non-Capture Structure](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) | 0/19 | needs_comparison |
 | [Article XV-B: Procedural Integrity and External Review](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) | 0/19 | needs_comparison |
@@ -170,7 +172,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XX: Comprehensibility and Complexity Stewardship](core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship) | 0/19 | needs_comparison |
 | [Article XXIII: Innovation, Experimentation, and Creative Freedom](core_04.030_rights_part_d.md#article-xxiii-innovation-experimentation-and-creative-freedom) | 0/19 | needs_comparison |
 | [Article XXIV: Interoperability, Portability, and Exit Integrity](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) | 0/19 | needs_comparison |
-| [Article XXV: Movement, Migration, Refuge, and Non-Statelessness](core_04.040_rights_part_e.md#article-xxv-movement-migration-refuge-and-non-statelessness) | 0/19 | needs_comparison |
 | [Article XXV-F: Limitation, Custody, and Emergency Discipline](core_04.040_rights_part_e.md#article-xxv-f-limitation-custody-and-emergency-discipline) | 0/19 | needs_comparison |
 | [Article XXVI: Use of Force, Military Power, and Autonomous Coercive Systems](core_04.040_rights_part_e.md#article-xxvi-use-of-force-military-power-and-autonomous-coercive-systems) | 0/19 | needs_comparison |
 | [Article XXVI-A: Use of Force, Armed Conflict, and Military-Power Limits](core_04.040_rights_part_e.md#article-xxvi-a-use-of-force-armed-conflict-and-military-power-limits) | 0/19 | needs_comparison |
@@ -184,7 +185,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XXVII-D: Counter-Espionage Suspects, Operations, and Investigation Review](core_04.040_rights_part_e.md#article-xxvii-d-counter-espionage-suspects-operations-and-investigation-review) | 0/19 | needs_comparison |
 | [Article XXVII-E: Safeguards on Covert Measures](core_04.040_rights_part_e.md#article-xxvii-e-safeguards-on-covert-measures) | 0/19 | needs_comparison |
 | [Article XXVIII: Standing and Participation Status](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) | 0/19 | needs_comparison |
-| [Article XXVIII-B: Contestability and Proportional Restriction Limits](core_04.050_rights_part_f.md#article-xxviii-b-contestability-and-proportional-restriction-limits) | 0/19 | needs_comparison |
 | [Article XXVIII-E: Contribution, Competency Bars, and Gated-Pathway Eligibility](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) | 0/19 | needs_comparison |
 | [Article XXVIII-F: Violations and Standing Locks](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) | 0/19 | needs_comparison |
 | [Article XXVIII-G: Voting and Special Locks](core_04.050_rights_part_f.md#article-xxviii-g-voting-and-special-locks) | 0/19 | needs_comparison |
