@@ -1,6 +1,6 @@
 <!-- locale: ar -->
 <!-- source-file-sha256: e80933609301ecaee27f77a05960c547271fe98d7183486931f62397da1267a3 -->
-<!-- canonical-section-sha256: 6d74dadbe2d5f1e7f996bc384981dfa06ccd2bacd85207f28ba2ac98d9858b82 -->
+<!-- canonical-section-sha256: de5c8d6c06d1adf34dd77dc965d87dbcea1750654c94f3b8dbeea098534860fb -->
 <!-- source-title: Article XX-B: Complexity Audit and Modularity Requirements -->
 <!-- source-anchor: #article-xx-b-complexity-audit-and-modularity-requirements -->
 <!-- translation-status: AI-assisted, unreviewed -->

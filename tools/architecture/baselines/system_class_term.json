@@ -7,18 +7,6 @@
       "snippet": "    - [Oversight](definitions/apex_oversight_leg.md#oversight): the class sets how closely a system is reviewed;"
     },
     {
-      "key": "subcore_08.010_system_classification.md::11fffccdbe50",
-      "snippet": "  - Keep running, degrade safely, or shut down safely — whichever fits the class and the situation"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::2578309779b7",
-      "snippet": "  - **when the answer is due:** inside the **response window**, counted from the challenge. The window is the intake target of the Tier that matches the more cr"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::262830b30977",
-      "snippet": "- A Class C operator that does not meet a relationship indicator stays under the ordinary class duties of **this Subcore**, with no **CS-20.305** (*Critical sys"
-    },
-    {
       "key": "subcore_08.010_system_classification.md::460ca8fe33bd",
       "snippet": "*In plain terms: every Constitutional Constraint binds a Class P Operating Party, as it binds every class. If effects stay inside a private unit with no meaning"
     },
@@ -27,44 +15,12 @@
       "snippet": "Adopters and governed institutions should keep a published crosswalk that places major industries and regulatory domains against **this Subcore** and **CS-20.30"
     },
     {
-      "key": "subcore_08.010_system_classification.md::a11ec711e056",
-      "snippet": "  - Recover in timeframes that match the class"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::a5fae408c321",
-      "snippet": "**Relationship indicators.** Any one of these is enough to show the Class A/B or gated Class C relationship. None of them replaces the class finding:"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::a7e588e743c6",
-      "snippet": "    - Build toughness that matches the class under stress, disruption, partial failure, or attack"
-    },
-    {
       "key": "subcore_08.010_system_classification.md::a9f9b00cd1b2",
       "snippet": "  - where the challenge answers a request for a System Charter or Institutional Charter, the resolution window keeps running while it is pending unless the foru"
     },
     {
-      "key": "subcore_08.010_system_classification.md::c4eba75baf0f",
-      "snippet": "  - **Classes:**"
-    },
-    {
       "key": "subcore_08.010_system_classification.md::cffcbf81be83",
       "snippet": "  - **at a forum:** such a filing goes to the family's routine class under [CF-16.415 §3 Published Intake Classes](corpus_forum/cf_16.415_routing_operations_tra"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::e3fe159c29e3",
-      "snippet": "*In plain terms: the same duty labels apply across classes; only intensity changes — from maximal and non-negotiable (A) down to self-assessed process and inter"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::e74031078fff",
-      "snippet": "  - **Matching the class:**"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::ed6ffaaf0e4f",
-      "snippet": "If the same organization also affects Class A or Class B, the highest affected class governs under [CS-20.305 §4 Scaling Obligations](corpus_systems/cs_20.305_c"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::ef4ff61cbf7b",
-      "snippet": "- Its failure would create system-level risk comparable to a partial failure of the affected class."
     },
     {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::603f703550a2",

@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 9-A**. Until 2026-11-21 its text was in Subcore 9-B (then Chapter Eleven): §3 was the numbered factors of §3.1 (*Institution Class*), §4 was the eight items and the two further parts of §4 (*Whole-Institution Certification Evaluation*), and §5 was the trigger list of §6 (*Rights-Floor and Domain Evaluations*). Subcore 9-B keeps one line for each guarantee and links the full text here.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 9-A**. Until 2026-11-21 its text was in Subcore 9-B (then Chapter Eleven): §3 was the numbered factors of §3.1 (*Institution Class*), §4 was the eight items and the two further parts of §4 (*Whole-Institution Certification Evaluation*), and §5 was the trigger list of §6 (*Rights-Floor and Domain Evaluations*). Subcore 9-B keeps one line for each guarantee and links the full text here. §§6–7 were Subcore 8-A §§10–11 until 2026-12-24
 >
 > **Upstream:** [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation), which keeps who is certified, the rule that certification is no gate on forming or running, the first-certification window, scaling by class, and the evaluations where implicated whole, and one line for each guarantee in this file; [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation), whose evaluations this file applies to an Institution.
 > **Downstream:** [Subcore 9-D §3 Forum Process](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#3-forum-process) (*the findings the forums review*); [Subcore 9-F §3 Institutional Certification Record](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record).
@@ -29,6 +29,8 @@
 Subcore 9-A is the constitutional owner of the **detailed tests of an Institution's evaluation**: the factors that set its class, the full test for each of the eight whole-institution items and for the two further parts of [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation), and the trigger and governing evaluation for each Rights-Floor and domain protection. [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
 
 *In plain terms: Chapter Nine says what an Institution's certification looks at. This file says exactly how each thing is tested, so that every adopter evaluates Institutions the same way.*
+
+This file also decides when an organization is a **Critical System Steward**, and at which stewardship level (**CSS-A** to **CSS-C**), in [§6 Classification as Steward](#6-classification-as-steward) and the section after it. Those tests start from the system class that Subcore 8-A finds.
 
 ### 2. Why the Tests Are the Same for Every Adopter
 
@@ -161,9 +163,19 @@ Every certification pass evaluates these eight items, under [Subcore 9-B §4 Who
      - The formation check is not a test of belief, although a verified statement that others deserve harm or discriminatory treatment is conduct and counts against the holder, as [Chapter Two §7.5 Expression and the Harm Line](core_02.000_values_principles.md#75-expression-and-the-harm-line) sets out.
      - Items 3, 4, and 5 are read with this one, and a fact found under one of them is not found again under another.
 8. **The Institution's own institutional duties:**
-   - The Institution's compliance with the institutional duties that adopted institutional text places on it is tested against observed operation, and not taken on attestation. Those duties are **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*), **CI-4.205** (*Transparency, participation, and accessible challenge and service pathways*), **CI-4.215** (*Resource stewardship and incentive integrity*), and **CI-19.210** (*Remedy systems and institutional redress capacity*).
-   - The test asks whether the Institution's oversight, accountability, participation, and timeliness routes exist, can be used in fact, and answer inside the times the Institution itself states. Those times may not be longer than the floor timing for the Institution's class ([Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) and the matching tier's targets in [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)), and a stated time that is longer is itself a finding.
-   - A route that exists only on paper, one that cannot be reached, and one that is not answered in time are each a finding.
+   - **What is tested,** against observed operation and not on attestation:
+     - **Duties from institutional text:** the institutional duties that adopted institutional text places on the Institution. It must:
+       - stay free of conflicts, capture, and corruption, under **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*);
+       - be open and reachable, under **CI-4.205** (*Transparency, participation, and accessible challenge and service pathways*);
+       - use resources and incentives soundly, under **CI-4.215** (*Resource stewardship and incentive integrity*); and
+       - be able to put harm right, under **CI-19.210** (*Remedy systems and institutional redress capacity*).
+     - **Its own processes:** each process the Institution runs outside any System is monitored as [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires) requires for its monitoring class, and its signals were investigated and fixed. Required monitoring that is missing or misreported is a finding. A process inside a System is instead tested in that System's certification, under [Subcore 8-B §4.5 Duties for the System's Class](subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class).
+     - **Its audit feed:** an Institution of Class A, B, or C keeps the automatic feed to the Public Audit Office that [Subcore 7-G §4.2 Automatic Audit Information](subcore_07.070_public_audit_office.md#42-automatic-audit-information) requires, and the feed is complete and unfiltered.
+     - **Its steward duties:** where the Institution is a Critical System Steward under [§6 Classification as Steward](#6-classification-as-steward), it meets the duties of [CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Critical System Stewardship*) in practice, at its [stewardship level](#7-stewardship-criticality-levels). An Institution that meets the steward test and does not treat itself as one is a finding.
+   - **Routes that work:**
+     - For the duties from institutional text, the test asks whether the Institution's oversight, accountability, participation, and timeliness routes exist, can be used in fact, and answer inside the times the Institution itself states.
+     - Those times may not be longer than the floor timing for the Institution's class ([Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) and the matching tier's targets in [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)), and a stated time that is longer is itself a finding.
+     - A route that exists only on paper, one that cannot be reached, and one that is not answered in time are each a finding.
    - The duties stay with those texts and are cited, not restated. A fact found under items 3 to 5 is not found again under this one.
 
 **Two more parts of Subcore 8-B §4 Whole-System Certification Evaluation.** [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) also asks two things of a System that apply to an Institution's own conduct. They are part of the Institution's evaluation, each only where its own trigger is met:
@@ -232,6 +244,88 @@ Each evaluation below runs on the Institution's own conduct only where its trigg
   - **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Safe Conditions**:
     - **Applies when:** the Institution supplies or gates productive activity, or supplies, allocates, prices, hosts, or terminates access to Safe Conditions.
     - **Evaluated under:** [Subcore 9-B §3 Institution Class Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#3-institution-class-evaluation) and [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), and under [Subcore 8-B §6.6 Trustworthiness and System-Reliance Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#66-trustworthiness-and-system-reliance-integrity-evaluation) where its trigger applies.
+
+<a id="6-classification-as-steward"></a>
+### 6. Classification as Steward
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream:
+  - **Drafting and roles:**
+    - [CJS-24.105 §8](corpus_joint_structure/cjs_24.105_drafting_contracts.md#cjs-24105-8-two-layer-definition-contract-binding-abstraction--owner-detail) (*Two-Layer Definition Contract (Binding Abstraction + Owner Detail)*);
+    - [CJS-3.105 §0](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-0-cross-band-role-definition-preface-and-standing-competency-bar-and-clearance-interface) (*role definition preface*);
+    - [Critical system steward](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward);
+    - [Stewardship role](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#stewardship-role);
+  - **Classes:**
+    - [Subcore 8-A §6 Dependency Types (Dep-A–P)](subcore_08.010_system_classification.md#6-dependency-types-dep-ap);
+    - [Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class).
+- Downstream: [§7 Stewardship Criticality Levels](#7-stewardship-criticality-levels); [CS-20.305 §13 Relationship to System Classes](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-13-relationship-to-system-classes).
+- Read with:
+  - [Subcore 8-A §3.3 Survival Timeframes](subcore_08.010_system_classification.md#33-survival-timeframes), [Subcore 8-G §9.1 Failure and Resilience](subcore_08.070_duties_by_system_class.md#91-failure-and-resilience), and [Subcore 8-G §9.2 Continuity](subcore_08.070_duties_by_system_class.md#92-continuity);
+  - **CJS-3.130 §16** (*dependency integrity and disclosure terms*);
+  - [CS-D03](corpus_systems/cs_00.305_registry_and_reading_rules.md#domain-topic-owner-map-cs-d) (*Critical system stewardship levels*).
+
+</details>
+
+<br>
+
+*In plain terms: Steward status follows the system class of what you actually run, recover, or gate. Class A or B — or a Dep-A / Dep-B dependency of one — makes you a Critical System Steward. Class C only if you have become a chokepoint. The four tests below prove that relationship; they are not a second classification scheme.*
+
+Who counts as a steward is set by the [Critical system steward](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward) role. This section adds the systems-level tests that specialize that role. How demanding the duties are is set in [§7 Stewardship Criticality Levels](#7-stewardship-criticality-levels).
+
+The tests use the affected system's [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record): its **impact class** ([Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class)) and its **dependency types** ([Subcore 8-A §6 Dependency Types (Dep-A–P)](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)). They do not create a separate system-class scale. Ownership and chain rules are in [CS-20.305 §13 Relationship to System Classes](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-13-relationship-to-system-classes).
+
+An organization is a **Critical System Steward** if any of these is true:
+
+- **It stewards a Class A or Class B system:** to steward a system means to operate, govern, recover, or hold material authority over it.
+- **It stewards a Dep-A or Dep-B dependency of a Class A or Class B system:** that includes a concentrated component, an infrastructure layer, or a restoration route those systems cannot run, recover, or be governed without. See [Subcore 8-A Dep-A](subcore_08.010_system_classification.md#dep-a-absolute-dependency) and [Subcore 8-A Dep-B](subcore_08.010_system_classification.md#dep-b-operational-dependency).
+- **It stewards a Class C system or dependency and meets at least one relationship indicator below:** this is the "gated Class C" case.
+  - **Chokepoints:** it usually means the organization is a chokepoint, for Class A or Class B dependents, or for Class C coordination that sentients cannot practically replace within the required time.
+  - **Comparable harm:** it also applies where the organization's failure or withdrawal would hurt dependents about as much as a Class B failure, so that they could not keep core function even in degraded modes.
+
+Other rules that follow from this:
+
+- A Class C operator that does not meet a relationship indicator stays under the ordinary duties of its system class in [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class), with no **CS-20.305** (*Critical system stewardship*) overlay.
+- If a Class C layer has become something Class A or Class B function cannot do without, reclassify the system under [Subcore 8-A §5.2 Class B](subcore_08.010_system_classification.md#52-class-b-critical-high-dependency-systemically-significant-systems) and apply the Class A or Class B presumption.
+- Class L and Class P do not, by themselves, make an organization a steward.
+
+**Relationship indicators.** Any one of these is enough to show the Class A/B or gated Class C relationship. None of them replaces the system class finding:
+
+- It has exclusive or highly concentrated control over operation, maintenance, or critical components.
+- It holds expertise, access, or authority that no one else can supply for continuity or recovery.
+- It is a chokepoint in intervention, override, or restoration routes that cannot be bypassed within the required time.
+- Its failure would create system-level risk comparable to a partial failure of the affected system class.
+
+**Not every vendor.** A [Subcore 8-A Dep-L](subcore_08.010_system_classification.md#dep-l-limited-dependency) or [Subcore 8-A Dep-P](subcore_08.010_system_classification.md#dep-p-no-meaningful-external-dependency) supplier, or any other bounded, replaceable contributor, does not become a steward just because it appears in an A/B dependency chain.
+
+<a id="7-stewardship-criticality-levels"></a>
+### 7. Stewardship Criticality Levels
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [§6 Classification as Steward](#6-classification-as-steward).
+- Read with: [CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Critical System Stewardship*).
+
+</details>
+
+<br>
+
+*In plain terms: Three stewardship levels, CSS-A to CSS-C, set by how much depends on the steward and how bad its failure would be. The stewardship level sets how demanding the duties in CS-20.305 (*Critical System Stewardship*) are.*
+
+Stewardship must reflect risk, system impact, and dependency. The stewardship level sets the scale and intensity of the obligations in [CS-20.305 — Critical System Stewardship](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship).
+
+- **CSS-A (System-Critical):** The steward meets either of these:
+  - It is a non-substitutable, or nearly non-substitutable, dependency for Class A operation, recovery, or governance.
+  - Its failure would produce survival-relevant or system-collapse conditions within the required time.
+- **CSS-B (High-Criticality):** The steward meets either of these:
+  - It is a material, high-dependency component for Class B operation, recovery, or governance.
+  - Its failure would cause widespread, systemic, or cross-domain disruption, without immediate loss of survival conditions.
+- **CSS-C (Moderate-Criticality):** The steward runs a Class C system or dependency that entered under [§6 Classification as Steward](#6-classification-as-steward) (the gated Class C case), with significant coordination or dependency effects.
+  - **Recovery time:** at this stewardship level, substitution or recovery remains achievable within **14 days**, the Tier B outer bound in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Urgency classification and time-scale*).
+
+If the same organization also affects Class A or Class B, the highest affected system class governs under [CS-20.305 §4 Scaling Obligations](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-4-scaling-obligations). An organization may not be held at CSS-C to avoid a higher level.
 
 ---
 

@@ -12,8 +12,8 @@
 
 <details><summary><strong>Definitions (O · M · A · C)</strong></summary>
 
-- [Procedural Fairness](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and-fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and-fairness.md#procedural-fairness-constitutional-c)
-- [System Capture](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and-resistance.md#defc-s102-system-capture) · [M](definitions/capture_and-resistance.md#system-capture-a) · [A](definitions/capture_and-resistance.md#system-capture-a) · [C](definitions/capture_and-resistance.md#system-capture-c)
+- [Procedural Fairness](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [System Capture](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
 - [Forum Family, Constitutional](definitions/forums_and_routing.md#defa26-forum-family-constitutional) · [O](definitions/forums_and_routing.md#defa26-forum-family-constitutional) · [M](definitions/forums_and_routing.md#forum-family-constitutional-a) · [A](definitions/forums_and_routing.md#forum-family-constitutional-a) · [C](definitions/forums_and_routing.md#forum-family-constitutional-c)
 - [Auditability](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
 </details>
@@ -37,6 +37,5 @@
 - Linked safeguards: [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) and [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review).
 
 - **Recusal failure on a Constitutional Forum:** 憲法フォーラムでの忌避不履行：パネル構成員の確認済みの不履行は、[Subcore 4-F §5](subcore_04.060_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct)の不正行為手続と[§7](subcore_04.060_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing)の完全性優先の付託に従う。憲法フォーラムが、自らのパネル構成員に忌避義務があったかを判断する唯一の最終機関となってはならない。
-- **Mandatory external review:** 必須の外部審査：公表された間隔で、完全性フォーラムが憲法フォーラムを独立して外部審査する。重大な利害の規模を理由に縮小してはならない。完全性フォーラム自体の完全性が問題となる場合は、制度フォーラムが代替する。審査パネルは構造的に分離され、審査対象の近時の解釈パネルと意思決定者を共有してはならない。各審査は捕捉の兆候、判断の質、権利の最低基準の完全性を評価する。
-- Source link targets: [procedural-fairness-constitutional-c](definitions/community_and_fairness.md#procedural-fairness-constitutional-c); [system-capture-a](definitions/capture_and_resistance.md#system-capture-a); [system-capture-c](definitions/capture_and_resistance.md#system-capture-c); [63-cross-forum-anti-self-judging-rule](core_16.000_forum.md#63-cross-forum-anti-self-judging-rule).
+- **Mandatory external review:** [§6.3](core_16.000_forum.md#63-cross-forum-anti-self-judging-rule) 必須の外部審査：公表された間隔で、完全性フォーラムが憲法フォーラムを独立して外部審査する。重大な利害の規模を理由に縮小してはならない。完全性フォーラム自体の完全性が問題となる場合は、制度フォーラムが代替する。審査パネルは構造的に分離され、審査対象の近時の解釈パネルと意思決定者を共有してはならない。各審査は捕捉の兆候、判断の質、権利の最低基準の完全性を評価する。
 

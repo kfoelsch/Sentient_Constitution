@@ -731,7 +731,7 @@ flowchart TB
             direction LR
             DA["Dep-A<br/><br/>Absolute dependency"]
             DB["Dep-B<br/><br/>Operational dependency"]
-            DC["Dep-C<br/><br/>Coordination dependency"]
+            DC["Dep-C<br/><br/>Broad dependency"]
         end
         subgraph DependencyRow2["Bounded or no external reliance"]
             direction LR

@@ -1,0 +1,50 @@
+<!-- locale: ar -->
+<!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
+<!-- canonical-section-sha256: 68d07597c03fbf25c2887191a58c23649108bc98898795a891aad59f654c670d -->
+<!-- source-title: Article XVI: Influence and Anti-Corruption Safeguards -->
+<!-- source-anchor: #article-xvi-influence-and-anti-corruption-safeguards -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+### المادة XVI: ضمانات النفوذ ومكافحة الفساد
+
+<details>
+<summary><strong><span style="color: #2563eb;">التتبع</span></strong></summary>
+
+[XV](#article-xv-non-capture-and-integrity-of-office) · [20 §3.2.4](core_20.000_governance.md#324-selection-funding-boundaries)
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">التتبع</span></strong></summary>
+
+- [§5](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§17.7](core_02.050_governance_incentive_application.md#177-disclosure-and-recusal) · [§19](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [XV](#article-xv-non-capture-and-integrity-of-office) · [الاستحواذ على النظام](definitions/capture_and_resistance.md#defc-s102-system-capture) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · CI-6.210
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
+
+- [الطرف المعني](definitions/governance_architecture.md#defa-s46-interested-party) · [O](definitions/governance_architecture.md#defa-s46-interested-party) · [M](definitions/governance_architecture.md#interested-party-a) · [A](definitions/governance_architecture.md#interested-party-a) · [C](definitions/governance_architecture.md#interested-party-c)
+- [الاستحواذ على النظام](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
+</details>
+
+<br>
+
+*تحمي المادة XVI الهيئات التي تقرر للآخرين من الضغط الخارجي. لا تتصل بها الأطراف المعنية إلا علنًا، ويرفض أعضاؤها الهدايا التي تشتري النفوذ ويتنحون عند الشك المعقول وينتظرون فترة التهدئة قبل قبول دور من طرف حكموا بشأنه. لا يجوز للمال توجيه قراراتهم ولا اصطناع صوت الجمهور.*
+
+تضع هذه المادة ضمانات ضد التأثير الخارجي وفق الغايتين الدستوريتين. [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims)
+
+- الازدهار: يثق الواعي بأن القرار بشأنه قائم على الموضوع لا على الوصول أو المال أو الصوت المصطنع.
+- الاستمرارية: تبقى الهيئات مقاومة للفساد والتأثير الصامت عبر الزمن.
+
+[Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) · [material stake](core_00.000_preamble.md#material-stake)
+
+- المشاركة: تحمى المناصرة والالتماس والتعليقات العلنية ويكون كل صوت محسوب حقيقيًا.
+- الرقابة: بسجلات الاتصال والهدايا وتغييرات التمويل.
+- المساءلة: الأطراف والممولون والأعضاء مسؤولون عن الاتصال المخفي والمنافع المقبولة والتوجيه بالمال.
+- التوقيت: الإفصاح قبل القرار والإنصاف عند الطعن.
+
+النطاق: تحمي المادة الهيئات المسماة في XV وتتناسب متطلباتها مع المصلحة المادية والاعتماد. [XV](#article-xv-non-capture-and-integrity-of-office) · [material stake](core_00.000_preamble.md#material-stake)
+
+- [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries): كيفية اتصال الأطراف وتسجيله والإفصاح عنه.
+- [XVI-B](#article-xvi-b-conflicts-of-interest-gifts-and-benefits): تضارب المصالح والهدايا والمنافع والأدوار اللاحقة.
+- [XVI-C](#article-xvi-c-funding-integrity): منع توجيه الهيئات بالمال.
+- [XVI-D](#article-xvi-d-authentic-voices-and-system-mediated-influence): الاتصال بالأنظمة أو بالجملة والأصوات المصطنعة.

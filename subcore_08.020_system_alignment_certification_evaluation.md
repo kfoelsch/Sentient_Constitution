@@ -8,7 +8,7 @@
 >
 > | Chapter | File | Owns |
 > |------|------|------|
-> | **Subcore 8-B — Evaluation** | [Subcore 8-B — `subcore_08.020_system_alignment_certification_evaluation.md`](subcore_08.020_system_alignment_certification_evaluation.md) | §1–§6: purpose and process overview (with a chart of the whole certification process in its six phases), **Phase I Frame** (system class, how system class scales every evaluation, and pilot certification) and **Phase II Evaluate** (whole-system evaluation in three sub-phases: **IIa** always, in §4, including chartered scope versus functional boundaries and data types and handling; **IIb** where implicated, in §5; and **IIc** where triggered, the Rights-Floor and domain evaluations, in §6) |
+> | **Subcore 8-B — Evaluation** | [Subcore 8-B — `subcore_08.020_system_alignment_certification_evaluation.md`](subcore_08.020_system_alignment_certification_evaluation.md) | §1–§6: purpose and process overview (with a chart of the whole certification process in its six phases), **Phase I Frame** (system class, how system class scales every evaluation, and pilot certification) and **Phase II Evaluate** (whole-system evaluation in three sub-phases: **IIa** always, in §4, including chartered scope versus functional boundaries, data types and handling, and the duties for the system's class; **IIb** where implicated, in §5; and **IIc** where triggered, the Rights-Floor and domain evaluations, in §6) |
 > | **Subcore 8-D — Forum process and outcomes** | [Subcore 8-D — `subcore_08.040_system_alignment_certification_forum_process_outcomes.md`](subcore_08.040_system_alignment_certification_forum_process_outcomes.md) | §3–§4: **Phase III Review** (forum roles, supervisory sequence, and the contestability chain) and **Phase IV Decide** (certification outcomes, including the go-live gate) |
 > | **Subcore 8-F — Record, recertification, and standing** | [Subcore 8-F — `subcore_08.060_system_alignment_certification_records_recertification.md`](subcore_08.060_system_alignment_certification_records_recertification.md) | §3–§6: **Phase V Record** (the System Certification Record and its integrity, including governing [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter) fields) and **Phase VI Operate** (recertification and reopening; the challenge path; the standing bridge) |
 >
@@ -210,7 +210,7 @@ Certification depth, record burden, certification interval, stakeholder review, 
 - Higher-impact, higher-dependency, and higher-risk systems require stronger proof, clearer records, and more practicable participation — including substantive accessibility, stakeholder input, and challenge routes scaled to who relies on the system.
 - Lower system classes and bounded scopes still require honest classification and proportionate assurance; they do not receive a free pass from material obligations where external effects exist.
 
-The process applies by impact class, as the [Subcore 8-A reclassification requirement](subcore_08.010_system_classification.md#82-reclassification-requirement), read with **CS-8.305** (*System classification machinery*), sets out:
+The process applies by impact class, as [Subcore 8-A §8.2 Evaluation Depth for Each System Class](subcore_08.010_system_classification.md#82-evaluation-depth-for-each-system-class), read with **CS-8.305** (*System classification machinery*), sets out:
 
 - **Class A, Class B, and Class C:** these systems carry the highest impact, dependency, and risk, and whole-system evaluation under [§4 Whole-System Certification Evaluation](#4-whole-system-certification-evaluation), [§5 Evaluations Where Implicated](#5-evaluations-where-implicated), and [§6 Rights-Floor and Domain Evaluations](#6-rights-floor-and-domain-evaluations), each as its own sub-phase applies, is mandatory at full depth;
 - **Class L:** the same evaluation is mandatory but proportionate, with a longer default certification interval and simpler records where CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*) permits; and
@@ -238,7 +238,7 @@ flowchart TB
     C["§3 Phase I, Frame<br/>Classify honestly<br/><br/>Class sets depth and re-check schedule"]
     subgraph W["§4–§6 Phase II, Evaluate — Whole-system evaluation"]
         direction LR
-        Al["§4.1–§4.4 IIa — Always<br/><br/>Governance; systemic risk: evaluated,<br/>and disclosed to those who need it;<br/>time horizon; data types"]
+        Al["§4.1–§4.5 IIa — Always<br/><br/>Governance; systemic risk: evaluated,<br/>and disclosed to those who need it;<br/>time horizon; data types;<br/>duties for the system's class"]
         Im["§5 IIb — When implicated<br/><br/>Privacy loci, exit rights,<br/>assembly and dissent"]
         Tr["§6 IIc — When triggered<br/><br/>Applicable Rights-Floor checks<br/>and seven domain evaluations"]
         Al ~~~ Im ~~~ Tr
@@ -382,7 +382,7 @@ flowchart TB
   - **Classification:**
     - [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record);
     - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, including **
-    - [Subcore 8-A §8.2 reclassification requirement](subcore_08.010_system_classification.md#82-reclassification-requirement)** (*Reclassification requirement* — triggers, system-class-scaled evaluation depth, and SAC verification bridge) and **
+    - [Subcore 8-A §8 Reclassification](subcore_08.010_system_classification.md#8-reclassification)** (triggers, system-class-scaled evaluation depth, and SAC verification bridge) and **
     - [CS-8.305 §7](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge)** (*Classification Governance, Disclosure, and Challenge*) — System Classification Record governance duties and the SAC bridge;
   - **Lifecycle and robustness:**
     - [CS-4.345 — System lifecycle](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle);
@@ -434,7 +434,7 @@ This section states what certification must verify:
     - nominal scope;
     - [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter) text alone; or
     - self-description alone;
-  - that the system's class was re-checked under the **[Subcore 8-A §8.2 reclassification requirement](subcore_08.010_system_classification.md#82-reclassification-requirement)** whenever a significant change called for it; and
+  - that the system's class was re-checked under **[Subcore 8-A §8.1 When to Reassess a System's Class](subcore_08.010_system_classification.md#81-when-to-reassess-a-systems-class)** whenever a significant change called for it; and
   - that the [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record) shows the **highest system class that applies** under current conditions.
 - **Assurance and regression testing:**
   - that system-class-scaled assurance, infrastructure robustness, and regression coverage match the assigned system class under:
@@ -463,7 +463,7 @@ This subsection states what certification must verify about certification status
   - certification defects under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*) and [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes), not minor paperwork mistakes, include:
     - claiming a lower risk class than the system deserves;
     - breaking the system into pieces to dodge tougher rules; or
-    - keeping an old system class label after conditions have changed, including failure to reassess under the **[Subcore 8-A §8.2 reclassification requirement](subcore_08.010_system_classification.md#82-reclassification-requirement)**;
+    - keeping an old system class label after conditions have changed, including failure to reassess under **[Subcore 8-A §8.1 When to Reassess a System's Class](subcore_08.010_system_classification.md#81-when-to-reassess-a-systems-class)**;
   - certification defects under CS-4.345 (*System lifecycle*) include:
     - skipping regression tests;
     - relying on outdated results;
@@ -481,7 +481,7 @@ System class sets how deeply every evaluation in this chapter is carried out —
 
 - Higher-class systems require proportionately stronger evidence that each applicable evaluation was actually performed, not asserted. No system class may settle for credentials, labels, or accommodations that exist only on paper, or for assessments and decisions that nobody can see into.
 - Lower system classes still require an honest, proportionate evaluation wherever a trigger applies.
-- System class never permits skipping a required evaluation. A system whose real role outgrows its system class must be reclassified and re-evaluated at the higher depth. Growth in scale, reach, or adoption, and dependence that strengthens, widens, or becomes harder to replace, are reassessment triggers under **[Subcore 8-A §8.2](subcore_08.010_system_classification.md#82-reclassification-requirement)** (*Reclassification requirement*), and they reopen review under [Subcore 8-F §4.2 Reopening Triggers](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers). Concentration past a threshold that an adopter has set under [Chapter Two §11.4 Resource and Dependency Concentration](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) is further evidence of that growth. Reassessment does not wait for a threshold to be crossed, and a threshold that is unset or set too high does not delay it.
+- System class never permits skipping a required evaluation. A system whose real role outgrows its system class must be reclassified and re-evaluated at the higher depth. Growth in scale, reach, or adoption, and dependence that strengthens, widens, or becomes harder to replace, are reassessment triggers under **[Subcore 8-A §8.1 When to Reassess a System's Class](subcore_08.010_system_classification.md#81-when-to-reassess-a-systems-class)**, and they reopen review under [Subcore 8-F §4.2 Reopening Triggers](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers). Concentration past a threshold that an adopter has set under [Chapter Two §11.4 Resource and Dependency Concentration](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) is further evidence of that growth. Reassessment does not wait for a threshold to be crossed, and a threshold that is unset or set too high does not delay it.
 
 Participation and proportionality requirements scale the same way:
 
@@ -562,7 +562,7 @@ A **[pilot](definitions/system_certification.md#defc-i32-pilot)** is a [go-live]
     - [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter).
 - Subsections:
   - [§4.1](#41-governance-incentive-and-contestability-discipline) through
-  - [§4.4](#44-data-types-and-handling-evaluation) (*always: governance, systemic factors, time horizon, and data types and handling*). Phase II continues in
+  - [§4.5](#45-duties-for-the-systems-class) (*always: governance, systemic factors, time horizon, data types and handling, and the duties for the system's class*). Phase II continues in
   - [§5 Evaluations Where Implicated](#5-evaluations-where-implicated) (*when implicated: privacy loci, exit rights, and assembly and dissent*) and
   - [§6 Rights-Floor and Domain Evaluations](#6-rights-floor-and-domain-evaluations) (*when triggered*).
 
@@ -591,7 +591,7 @@ Evaluating only a system's immediate or local effects isn't enough. Phase II, th
 
 | When | Sub-phase | Sections | Applies |
 |------|-----------|----------|---------|
-| **Always** | IIa | [§4.1 Governance, Incentive, and Contestability Discipline](#41-governance-incentive-and-contestability-discipline); [§4.2 Systemic Scope and Risk Factors](#42-systemic-scope-and-risk-factors); [§4.3 Time-Consistency Constraint](#43-time-consistency-constraint); [§4.4 Data Types and Handling Evaluation](#44-data-types-and-handling-evaluation) | every materially impactful System Certification Record |
+| **Always** | IIa | [§4.1 Governance, Incentive, and Contestability Discipline](#41-governance-incentive-and-contestability-discipline); [§4.2 Systemic Scope and Risk Factors](#42-systemic-scope-and-risk-factors); [§4.3 Time-Consistency Constraint](#43-time-consistency-constraint); [§4.4 Data Types and Handling Evaluation](#44-data-types-and-handling-evaluation); [§4.5 Duties for the System's Class](#45-duties-for-the-systems-class) | every materially impactful System Certification Record |
 | **When implicated** | IIb | [§5.1 Privacy (Informational) Joint Invocation](#51-privacy-informational-joint-invocation); [§5.2 Voluntary Discontinuation, Major Self-Modification, and Exit Rights](#52-voluntary-discontinuation-major-self-modification-and-exit-rights); [§5.3 Assembly, Collective Organization, and Institutional Formation](#53-assembly-collective-organization-and-institutional-formation), including [§5.3.1 Dissent and Peaceful Protest](#531-dissent-and-peaceful-protest) | where the certification matter materially implicates the locus or principle the subsection names |
 | **When triggered** | IIc | [§6 Rights-Floor and Domain Evaluations](#6-rights-floor-and-domain-evaluations) | where a trigger in the §6 Rights-Floor and Domain Evaluations table is met |
 
@@ -649,7 +649,7 @@ A system's own governance, incentives, and contestability are still evaluated he
 
 It is published through the [System Certification Record](definitions/system_certification.md#defc-s82-system-certification-record) at public-baseline fidelity, under the substitute and hold-back rules of the **[Subcore 4-B §6 Type O baseline](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions)**. For **Class A**, **Class B**, and **Class C** systems it is also part of the [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), and [§4.4.1 Type O Baseline Disclosure](#441-type-o-baseline-disclosure) verifies that it is actually published.
 
-For **Class L** and **Class P** systems the full Public Oversight Baseline Disclosure does not apply, but this certification data is still **Type O**. How much detail it carries follows the system class's transparency duty under [Subcore 8-A §7.1 Scaled-Duties Intensity](subcore_08.010_system_classification.md#71-scaled-duties-intensity). If a Class L or Class P system is reclassified to Class C or higher, the full baseline applies from reclassification.
+For **Class L** and **Class P** systems the full Public Oversight Baseline Disclosure does not apply, but this certification data is still **Type O**. How much detail it carries follows the system class's transparency duty under [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class). If a Class L or Class P system is reclassified to Class C or higher, the full baseline applies from reclassification.
 
 <a id="42-systemic-scope-and-risk-factors"></a>
 #### 4.2 Systemic Scope and Risk Factors
@@ -889,6 +889,70 @@ Each of the following must be treated as a certification defect:
   - infrastructure fragility that foreseeably defeats Subcore 4-A (*Data Types*) protections.
 
 Their consequences are set in [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes).
+
+<a id="45-duties-for-the-systems-class"></a>
+#### 4.5 Duties for the System's Class
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class).
+- Read with:
+  - [§3.2 How System Class Scales Every Evaluation](#32-how-system-class-scales-every-evaluation);
+  - [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control);
+  - [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
+- Downstream: [Subcore 8-E §3.2 Classification and Whole-System Findings](subcore_08.050_system_certification_record_contents.md#32-classification-and-whole-system-findings); [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes).
+
+</details>
+
+<br>
+
+*In plain terms: every system class comes with duties. Reviewers must see that each one is carried out in practice, not only written down.*
+
+Certification must evaluate whether the system meets, in actual operation, every duty that [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class) sets for its system class. The duties stay there. This subsection says how they are tested.
+
+**Duties tested here.** For each duty, the evaluation looks for evidence from operation, at the strictness the system class sets:
+
+- **Governance and openness:**
+  - **Intervention:** those with authority to pause, change, or stop the system can do so within the time its system class requires. For Class A, B, and C, this is shown by a drill or a real event.
+  - **Being understood:** those who rely on the system, run it, and oversee it can understand it as well as its system class requires. Complexity audits under CS-4.315 (*Comprehensibility and Complexity Stewardship*) are done where they are due, and their findings are acted on.
+- **Auditing:**
+  - **Internal:**
+    - **Passive, monitoring:** each process is monitored as closely as [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires) requires. Signals were investigated and fixed, and the fixes were tested. Where Subcore 2-A requires the Public Audit Office to verify the method or the figures, that verification is in evidence.
+    - **Active, internal audits:** the operator audited its own system as its system class requires, by staff as separate from the work as that calls for, and corrected what it found.
+  - **Internal and external monitoring:** at Class A, B, and C, both ran continuously over processes, continuity, and security. Any break was reported, explained, and closed. The monitoring kept to its limits, including privacy, and its results reached the Public Audit Office automatically and unfiltered.
+  - **External:**
+    - **Passive, Automated Constitutional Auditing:** it runs as closely as the system class requires, on data the operator did not filter, and what it detected was reviewed by a sentient and acted on.
+    - **Active, independent audits:** the audits its system class calls for took place, were as independent as required, and led to correction.
+
+It also looks for evidence on attack, failure, and control:
+
+- **Security:**
+  - **Protection:** the safeguards its system class requires are in place and hold up when tested.
+  - **Attack testing and response:** the tests its system class requires took place, the weaknesses they found were fixed, and the response to any real attack was as fast as required.
+- **Failure and recovery:**
+  - **Failure and resilience:** the ways the system can fail are modeled, tested, contained, and disclosed as its system class requires.
+  - **Continuity:** fallback and recovery work within times that match the system class, under [Subcore 8-G §9.2 Continuity](subcore_08.070_duties_by_system_class.md#92-continuity). A written plan alone does not show this.
+- **Control and capacity:**
+  - **Concentration:** the indicators, thresholds, and mitigation plans of [Subcore 8-G §5.3 Concentration of Control](subcore_08.070_duties_by_system_class.md#53-concentration-of-control) exist, and a trigger that fired was acted on in time.
+  - **Scarce capacity:** where the system offers it, the priority rules of [Subcore 8-G §10.1 Scarce Capacity, APIs, and Traffic Priority (Class A/B/C)](subcore_08.070_duties_by_system_class.md#101-scarce-capacity-apis-and-traffic-priority-class-abc) are published and were followed when capacity ran short.
+  - **Surcharges:** any commercial-use charge meets [Subcore 8-G §10.2 Commercial-Use Surcharges and Reinvestment](subcore_08.070_duties_by_system_class.md#102-commercial-use-surcharges-and-reinvestment).
+
+**Duties tested elsewhere.** These findings are cited here and not made again:
+
+- **Authority and accountability:** [§4.1 Governance, Incentive, and Contestability Discipline](#41-governance-incentive-and-contestability-discipline).
+- **Systemic risk and cascading failure:** [§4.2 Systemic Scope and Risk Factors](#42-systemic-scope-and-risk-factors).
+- **Transparency and data recovery:** [§4.4 Data Types and Handling Evaluation](#44-data-types-and-handling-evaluation).
+
+**Rules for this evaluation:**
+
+- **Other audits are used, not repeated:** a current audit or verification by an independent body counts as evidence for the duty it covers. Certification does not rest on one that is out of date or that the operator made of itself.
+- **First certification:** a system not yet in operation shows each duty by testing, and by a monitoring plan that starts when it goes live. The next recertification tests the duty in operation.
+- **Class L and Class P:** a Class L system gives simpler evidence, in proportion to its limited effects. A Class P system is evaluated only where it seeks certification, and only on the duties [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class) gives it.
+- **Defects:** each of these is a certification defect, with the consequences in [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes):
+  - a duty that exists only on paper;
+  - required monitoring that is missing or misreported; and
+  - a failed drill or recovery test that was not corrected.
 
 <a id="5-evaluations-where-implicated"></a>
 

@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 0212c462e5600a7d4d9558b3e5df58e7d338c8f8762b8a19ed8ad0778287c721 -->
-<!-- canonical-section-sha256: 0fd1a6b8770b223c4c4e14586f33e14c3304297fb4670adee472d7cb7d3a726f -->
+<!-- canonical-section-sha256: fe32321ac589e61774e431daa6a22f7be2f612525fc33122f879d7669196554e -->
 <!-- source-title: Article XVIII-D: Duties to Give Facts -->
 <!-- source-anchor: #article-xviii-d-duties-to-give-facts -->
 <!-- translation-status: AI-assisted, unreviewed -->

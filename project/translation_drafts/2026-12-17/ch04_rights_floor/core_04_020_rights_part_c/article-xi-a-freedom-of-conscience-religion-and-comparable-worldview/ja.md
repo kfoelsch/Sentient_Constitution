@@ -8,7 +8,7 @@
 
 - 上位の原則：
   - [第2章 §7 自由](core_02.000_values_principles.md#7-freedom-bounded-agency)（2.000 §7）、
-  - [§12.1 中核的な衡量原則](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles）、
+  - [§12.1 中核的な衡量原則](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles)、
   - [第2章 §12.1.5 権利衝突手続き](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test)（2.020 §12.1.5）、および
   - [第2章 §17.2 制度的世俗主義と世界観の中立性](core_02.050_governance_incentive_application.md#172-institutional-secularism-and-worldview-neutrality)（2.050 §17.2）。
 </details>

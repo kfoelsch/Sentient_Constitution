@@ -1,6 +1,6 @@
 <!-- locale: pt -->
 <!-- source-file-sha256: 612ca9ae9b058455940430316465f59e29004649db4fb81c4708904ecbe1762f -->
-<!-- canonical-section-sha256: 8ece0fb265f1d01b1a34d81449a3c67e1ad097f870feee5dde3bde265716acca -->
+<!-- canonical-section-sha256: 4e8d0c5b779105f24d121c9c271c083b8e33302970a19d114e79e472fb651b0e -->
 <!-- source-title: Article XXIX-A: Justice Objective and Scope -->
 <!-- source-anchor: #article-xxix-a-justice-objective-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->

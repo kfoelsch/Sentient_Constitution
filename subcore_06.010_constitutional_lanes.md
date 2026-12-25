@@ -145,7 +145,7 @@ The office that runs a system holds the Initiating seat for it and never verifie
 
 #### 3.3 Assessing a Charter Role Map
 
-Reviewers assess each seat's published host office, binding duties, independence safeguards, accountable roles, substitute coverage, and relationship to any system-class or stewardship burden under [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), including its [stewardship levels](subcore_08.010_system_classification.md#11-stewardship-criticality-levels).
+Reviewers assess each seat's published host office, binding duties, independence safeguards, accountable roles, substitute coverage, and relationship to any system-class or stewardship burden under [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification) and the [stewardship levels in Subcore 9-A](subcore_09.010_institution_class_evaluation_items.md#7-stewardship-criticality-levels).
 
 #### 3.4 When Seat Placement Fails
 
@@ -257,8 +257,8 @@ The rotating-service bounds below distinguish deciding authority from support wo
 
 Forum chambers and public institutions carry a Class C floor regardless of how other governed systems are classified:
 
-- **Forum chambers:** every [Chapter Sixteen Standards, Routing, and Forum Cases](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) forum family, forum, adjudicative body, internal chamber, division, or designated panel carries at least the **Class C** (*coordination dependency*) institutional design floor, stated in its chamber-creation document under **CF-16.405 §8** (*Chamber Authority Composition and Service Mechanics*).
-- **Public institutions:** every public institution — including the Independent Bodies under [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies) and its attached subcores — carries at least the **Class C** (*coordination dependency*) floor and follows its own founding subcore's term, rotation, and independence rules alongside this section, with the [Fullest Protective Effect](definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) governing where both speak.
+- **Forum chambers:** every [Chapter Sixteen Standards, Routing, and Forum Cases](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) forum family, forum, adjudicative body, internal chamber, division, or designated panel carries at least the **Class C** (*wide-impact, non-critical*) institutional design floor, stated in its chamber-creation document under **CF-16.405 §8** (*Chamber Authority Composition and Service Mechanics*).
+- **Public institutions:** every public institution — including the Independent Bodies under [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies) and its attached subcores — carries at least the **Class C** (*wide-impact, non-critical*) floor and follows its own founding subcore's term, rotation, and independence rules alongside this section, with the [Fullest Protective Effect](definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) governing where both speak.
 
 ##### 4.5.3 Rotating-Spell Limits
 

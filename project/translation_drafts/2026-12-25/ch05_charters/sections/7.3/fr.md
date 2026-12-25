@@ -1,0 +1,19 @@
+<!-- locale: fr -->
+<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
+<!-- canonical-section-sha256: a2344acd86c7e6c4a632c4c3425af60b988f82ca7a355428fc574a29d78cbbe7 -->
+<!-- source-title: 7.3 Authenticity Check -->
+<!-- source-anchor: #73-authenticity-check -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+#### 7.3 Vérification de l’authenticité
+
+Un poste couvert est **authentique** lorsque son titulaire l’occupe en son nom propre et au service de l’objet déclaré dans la Charte de système ou la Charte institutionnelle, et non comme façade, prête-nom ou mandataire d’un objet que le document ne déclare pas. La Partie titulaire d’une charte établit ce point au moyen d’éléments de preuve portant sur quatre aspects. Un forum vérifiera ensuite les mêmes aspects ([9-B §4](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), élément 7).
+
+- **Contrôle :** qui peut instruire, financer, remplacer ou récompenser le titulaire, à l'intérieur ou à l'extérieur de l'autorité publiée. Un titulaire qui agit sur instruction d'une partie non divulguée, ou dont le siège est occupé pour une autre, n'est pas authentique. Les voies opaques de contrôle bénéfique sont la capture du système ([2 §19.4](core_02.050_governance_incentive_application.md#194-misalignment-correction-and-capture-response)).
+- **Intérêts et rémunération :** ce que le titulaire retire de cette charge et la manière dont il est rémunéré.
+  - La rémunération, les parts, les objectifs et autres avantages du titulaire sont déclarés avec un niveau de détail proportionné à leur matérialité, puis examinés au regard des [Deux questions fondamentales](core_00.000_preamble.md#two-fundamental-questions) : la structure récompense-t-elle l’objet déclaré, ou récompense-t-elle le franchissement des limites déclarées, la dissimulation de problèmes ou le transfert des coûts à autrui ?
+  - Un titulaire récompensé pour des actes interdits par les limites publiées de la Partie titulaire d’une charte n’occupe pas la charge au service de l’objet déclaré tant que cette rémunération n’a pas changé.
+- **Conduite :** ce que le titulaire a fait de manière vérifiable dans la même fonction, y compris tout dossier vérifié de dissimulation, de représailles contre des personnes ayant fait un signalement ou de neutralisation du même type de contrôle, ainsi que les déclarations vérifiées visées à [§7.5, Déclarations du titulaire](#75-what-a-holder-has-said).
+  - L’absence de dossier de standing ne constitue pas un mauvais dossier, et une personne qui fonde pour la première fois ne peut échouer au contrôle d’authenticité par manque d’historique.
+  - Un titulaire sans dossier de standing n’a pas d’historique à examiner ; le contrôle de formation porte donc sur ses engagements et ses actes présents. Il accepte par écrit les limites que le Chartered Party s’est imposées quant à ce qu’il ne fera pas, accepte le contrôle par une partie indépendante et, s’il conteste une conclusion du contrôle de formation le concernant, suit la voie de contestation.
+- **Voix protégée :** le titulaire dispose d'une voie de travail pour refuser une instruction illégale ou inconstitutionnelle ([2 §16.5](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)) et pour faire un rapport protégé sur un soupçon raisonnable de non-conformité constitutionnelle, de préjudice matériel, d'échec en matière de sécurité ou de vérité, de corruption, de capture, d'abus, de représailles ou d'entrave à l'examen requis ([Rapport protégé (Dénonciation)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)). Le Partie titulaire d’une charte ne peut pénaliser le titulaire qui utilise l'un ou l'autre itinéraire de bonne foi.

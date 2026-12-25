@@ -1,6 +1,6 @@
 <!-- locale: hi -->
 <!-- source-file-sha256: e80933609301ecaee27f77a05960c547271fe98d7183486931f62397da1267a3 -->
-<!-- canonical-section-sha256: 00a019eaedaa5b0e4c9cf6019412c29ea0114822ea6f8a5f58217e957d11cc0f -->
+<!-- canonical-section-sha256: 1a8311fb930d003beaa7b3c85e868f1a4bd4abd8679b251eb7890e96fe8c03ee -->
 <!-- source-title: Article XXI-B: Auditability, Challenge, and Reversibility Preference -->
 <!-- source-anchor: #article-xxi-b-auditability-challenge-and-reversibility-preference -->
 <!-- translation-status: AI-assisted, unreviewed -->

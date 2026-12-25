@@ -1,0 +1,17 @@
+<!-- locale: vi -->
+<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
+<!-- canonical-section-sha256: 289c0473b127069ecb621c9ce88606391fb78a4a4b43b6144a89fd990655a2d6 -->
+<!-- source-title: 7.2 Standing Check -->
+<!-- source-anchor: #72-standing-check -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+#### 7.2 Kiểm tra thường xuyên
+
+Trước khi một người có tri giác nhận văn phòng được bảo hiểm, Bên được cấp phép sẽ kiểm tra và ghi lại rằng:
+
+- KHÔNG [khóa đứng](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) hoặc [khóa đặc biệt](core_12.000_violation_consequences.md#45-special-locks), bao gồm cả [Cơ quan quản lý khóa thường trực](core_12.000_violation_consequences.md#45-special-locks), có hiệu lực chặn con đường được đặt tên là văn phòng (cổng khóa nổi bật ở **Điều XIII-A** (*Khóa và Tạm giữ Thẩm quyền Thể chế*));
+- KHÔNG [Giữ tạm thời](definitions/accountability_and_redress.md#defa-s113-interim-hold) (**Điều XIII-A** (*Khóa và Tạm giữ Thẩm quyền Thể chế*)) có hiệu lực đối với người có thẩm quyền cho chức vụ đó;
+- công bố [thanh năng lực](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) để lộ trình được đặt tên đó được đáp ứng, với sự chứng nhận về năng lực khi lộ trình được đặt tên cần đến nó; Và
+- mỗi xung đột được tiết lộ dưới **CI-6.210** (*Liêm chính xung đột, chống nắm bắt và chống tham nhũng*) và được thông qua bởi một ghế độc lập với chủ sở hữu, và bất kỳ khoảng thời gian cân nhắc nào theo **20-E §3** (*Tiêu chí vai trò, tiêu chuẩn bổ nhiệm và lộ trình loại bỏ*) được quan sát thấy. [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways)
+
+Chỉ có hồ sơ thường trực được xác minh mới được tính và chỉ thông qua [Đầu vào đã được xác minh cho trạng thái đứng](definitions/standing.md#defa316-verified-inputs-for-standing) cổng. Một lời cáo buộc chưa được xác minh, tin đồn, danh tiếng, uy tín xã hội hoặc danh tính, lý lịch, sức khỏe hoặc tình trạng khuyết tật của chủ sở hữu đều không có giá trị và không được xem xét. Phần này không tạo khóa, không giữ, không thanh và không ghi lại.

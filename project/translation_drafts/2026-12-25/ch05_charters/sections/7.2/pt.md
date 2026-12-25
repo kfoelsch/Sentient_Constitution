@@ -1,0 +1,17 @@
+<!-- locale: pt -->
+<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
+<!-- canonical-section-sha256: 289c0473b127069ecb621c9ce88606391fb78a4a4b43b6144a89fd990655a2d6 -->
+<!-- source-title: 7.2 Standing Check -->
+<!-- source-anchor: #72-standing-check -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+#### 7.2 Verificação de posição
+
+Antes de um senciente assumir um cargo abrangido, a Parte Constituída verifica e registra que:
+
+- nenhuma [trava de posição](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) ou [trava especial](core_12.000_violation_consequences.md#45-special-locks), inclusive a [Trava de Posição da Autoridade Institucional](core_12.000_violation_consequences.md#45-special-locks), esteja vigente para bloquear a via nomeada correspondente ao cargo (a barreira por trava vigente do **Artigo XIII-A** (*Travas e suspensões de autoridade institucional*));
+- nenhuma [Suspensão Provisória](definitions/accountability_and_redress.md#defa-s113-interim-hold) (**Artigo XIII-A** (*Travas e suspensões de autoridade institucional*)) esteja vigente contra o senciente para aquele cargo;
+- o [requisito de competência](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) publicado para a via nomeada tenha sido atendido, com autorização de competência quando a via a exigir; e
+- cada conflito tenha sido declarado conforme **CI-6.210** (*Integridade de conflitos, proteção contra captura e anticorrupção*) e resolvido por um assento independente do titular, e todo período de afastamento exigido por **20-E §3** (*Critérios de função, padrões de nomeação e vias de destituição*) tenha sido cumprido. [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways)
+
+Só contam registros de posição verificados, e somente pela barreira de [Insumos Verificados para Posição](definitions/standing.md#defa316-verified-inputs-for-standing). Uma acusação não verificada, um rumor, uma reputação, prestígio social ou a identidade, origem, saúde ou deficiência do titular, por si só, não constituem posição e não são considerados. Esta seção não cria trava, suspensão, impedimento ou registro de posição.

@@ -1,6 +1,6 @@
 <!-- locale: ru -->
 <!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
-<!-- canonical-section-sha256: ffcf470d36032818559efc1c5e3886f42cc49e84f40e097b069236010e5886f7 -->
+<!-- canonical-section-sha256: d52399c34e68affc86abc1f6fea24692c79e88c1a264c09751bb56e02e09f429 -->
 <!-- source-title: Article XXIX-D: Conditions of Custody and Restriction -->
 <!-- source-anchor: #article-xxix-d-conditions-of-custody-and-restriction -->
 <!-- translation-status: AI-assisted, unreviewed -->
