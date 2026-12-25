@@ -1750,8 +1750,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
 
-**Two thousand three hundred and ninety-seventh move (Split the personal-services example in Subcore 8-A §10 into sub-bullets, custodian, asked in session, 2026-12-25, wording only).** The custodian asked for sub-bullets. In [Subcore 8-A §10](subcore_08.010_system_classification.md#10-ordinary-application-examples) (*Ordinary Application Examples*), the item on in-person personal services now has separate items for the systems covered, the presumption, and where it applies most strongly. No rule changed.
-
 **Two thousand three hundred and ninety-eighth move (Rewrite the event-markets example in Subcore 8-A §10 in plain words, custodian, asked in session, 2026-12-25, wording only).** The custodian asked for wording that an average reader can follow. In [Subcore 8-A §10](subcore_08.010_system_classification.md#10-ordinary-application-examples) (*Ordinary Application Examples*), the item on contingent claims is now titled *Betting and event markets*. It names the systems covered with everyday examples, says in a few words what each of the four reviews looks at, and says that odds are not proof. No rule changed.
 
 **Two thousand three hundred and ninety-ninth move (Revise project/MANIFESTO_DRAFT.md after an evaluation, custodian, asked in session, 2026-12-25, project draft only).** The custodian asked for every suggestion from the evaluation except cutting the coinages, which stay because they keep readers engaged. In [project/MANIFESTO_DRAFT.md](project/MANIFESTO_DRAFT.md):
@@ -1899,5 +1897,7 @@ Committed.
 **Two thousand four hundred and forty-fifth move (Shared rules for body and mind, custodian, asked in session, 2026-12-25, scope stated).** [Subcore 7-Y §8 Preventive Care and Mental Health](subcore_07.250_public_health_office.md#8-preventive-care-and-mental-health) now says that §§8.1 to 8.3 apply in full to physical and mental health, and that §§8.4 and 8.5 add what mental health needs beyond that. Community programs (§8.3) list areas for the body and for the mind, and community health workers are trained to notice both. Committed.
 
 **Two thousand four hundred and forty-sixth move (Mental health education becomes a top-level section, custodian, asked in session, 2026-12-25, structure only).** [Subcore 7-Y §9 Mental Health Education](subcore_07.250_public_health_office.md#9-mental-health-education) was §8.5. It has four subsections: the mind and the body, relationships and environments, how it reaches everyone, and how it stays safe. Old §§9 to 13 are now §§10 to 14. Committed.
+
+**Two thousand four hundred and forty-seventh move (Draft Subcore 10-A, custodian, asked in session, 2026-12-25, translation drafts only).** Added the [Subcore 10-A sections](project/translation_drafts/2026-12-25/ch10a_standing_record_fields/README.md) in all 19 locales. The tracker records source and draft hashes and coverage. Published translations and rules remain unchanged. Committed.
 
 **Next file:** [README.md](README.md)

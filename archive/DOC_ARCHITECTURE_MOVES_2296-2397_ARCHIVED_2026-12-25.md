@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2396
+# Archived doc_architecture move history: moves 2296–2397
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -243,3 +243,5 @@ No rule changed.
 - **Links:** every link follows.
 
 No rule changed.
+
+**Two thousand three hundred and ninety-seventh move (Split the personal-services example in Subcore 8-A §10 into sub-bullets, custodian, asked in session, 2026-12-25, wording only).** The custodian asked for sub-bullets. In [Subcore 8-A §10](../subcore_08.010_system_classification.md#10-ordinary-application-examples) (*Ordinary Application Examples*), the item on in-person personal services now has separate items for the systems covered, the presumption, and where it applies most strongly. No rule changed.
