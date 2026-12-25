@@ -7,8 +7,37 @@ evidence and remaining work. Drafts retain source hashes and locale labels.
 At most two English source files may be active across all agents. Release a
 slot after recording the completed scope and gaps. AI-assisted drafts remain
 unreviewed until independent fluent review is recorded through the established
-process. Subcore 9-A is fully drafted in [the institution class batch](2026-12-25/ch09a_institution_class/README.md). Subcore 9-B is fully drafted in [the institutional evaluation batch](2026-12-25/ch09b_institutional_evaluation/README.md). Subcore 9-C is fully drafted in [the forum seats batch](2026-12-25/ch09c_seats_sequence_readiness/README.md). Subcore 9-D is fully drafted in [the forum process batch](2026-12-25/ch09d_forum_process_outcomes/README.md). Subcores 9-E and 9-F remain pending. Chapter Nine draft passes are tracked in [the current institutional alignment batch](2026-12-25/ch09_institutional_alignment/README.md). Chapter Eight draft passes are tracked in [the current system alignment batch](2026-12-25/ch08_system_alignment/README.md). Chapter Seven draft passes are tracked in [the current independent bodies batch](2026-12-25/ch07_independent_bodies/README.md). Chapter Six draft passes are tracked in [the current independence batch](2026-12-25/ch06_independence/README.md). Chapter Five draft passes are tracked in [the current charter batch](2026-12-25/ch05_charters/README.md). Chapter Three draft passes resumed on 2026-12-15 after the custodian
+process. Subcore 9-A is fully drafted in [the institution class batch](2026-12-25/ch09a_institution_class/README.md). Subcore 9-B is fully drafted in [the institutional evaluation batch](2026-12-25/ch09b_institutional_evaluation/README.md). Subcore 9-C is fully drafted in [the forum seats batch](2026-12-25/ch09c_seats_sequence_readiness/README.md). Subcore 9-D is fully drafted in [the forum process batch](2026-12-25/ch09d_forum_process_outcomes/README.md). Subcores 9-E and 9-F remain pending. Chapter Ten overview is fully drafted in [the standing assessment batch](2026-12-25/ch10_standing_assessment/README.md). Subcores 10-A through 10-F remain pending. Chapter Nine draft passes are tracked in [the current institutional alignment batch](2026-12-25/ch09_institutional_alignment/README.md). Chapter Eight draft passes are tracked in [the current system alignment batch](2026-12-25/ch08_system_alignment/README.md). Chapter Seven draft passes are tracked in [the current independent bodies batch](2026-12-25/ch07_independent_bodies/README.md). Chapter Six draft passes are tracked in [the current independence batch](2026-12-25/ch06_independence/README.md). Chapter Five draft passes are tracked in [the current charter batch](2026-12-25/ch05_charters/README.md). Chapter Three draft passes resumed on 2026-12-15 after the custodian
 asked to continue with subagents. Drafts remain unreviewed and unpublished.
+
+## Chapter Ten Subcore 10-A pass (2026-12-25)
+
+Source: `subcore_10.010_standing_record_event_types_fields_custody.md`,
+SHA-256 `91fbdf61b7abce40fe838e9117096d3a56d0be8d10939f610b21fe26e9fafe95`.
+This 3,996-word file reorganizes the event record material from the older
+Chapter Eleven. All 19 historical drafts identify source snapshot
+`05b7b839`; its `core_11.000_standing_assessment.md` has SHA-256
+`a2d43b13aeca6b360d12ac12ddd52351378efe3c77e8c4ff2207f832673963c3`.
+A line comparison finds 144 of 356 current lines matching, including markup
+and moved passages. The new structure and references require alignment.
+Selectively reuse aligned passages and draft changed text. This is estimated
+to take less work than wholly fresh drafting. Drafts remain unreviewed and
+unpublished.
+
+## Chapter Ten current overview pass (2026-12-25)
+
+Source: `core_10.000_standing_assessment.md`, SHA-256
+`8d47e976f6059039afbdb198719a7fa8cb65266605809b2aef0ac6f5a013f079`.
+All 19 historical `core_11_standing_assessment.md` drafts identify the
+Chapter Eleven source at snapshot `05b7b839`. The English
+`core_11.000_standing_assessment.md` at that revision has SHA-256
+`a2d43b13aeca6b360d12ac12ddd52351378efe3c77e8c4ff2207f832673963c3`
+and 12,424 words. The current overview has 378 words in 48 lines. A line
+comparison finds 25 matching lines, including markup. The former chapter
+was reorganized into an overview and six subcores, with new framing and
+links. Fresh drafting of this short overview is estimated to take less work
+than aligning and repairing the old full-chapter translations. Historical
+terminology can inform the drafts. Drafts remain unreviewed and unpublished.
 
 ## Chapter Nine current overview pass (2026-12-25)
 
