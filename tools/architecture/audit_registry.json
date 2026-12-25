@@ -1259,6 +1259,11 @@
       "category": "tests",
       "run": "auto",
       "writes": false
+    },
+    "sync-local-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
     }
   }
 }

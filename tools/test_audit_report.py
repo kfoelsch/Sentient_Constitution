@@ -69,6 +69,10 @@ class MakefileReadingTests(unittest.TestCase):
     def test_regression_targets_keep_makefile_order(self) -> None:
         self.assertEqual(ar.regression_targets(MAKEFILE), ["alpha-audit", "beta-check", "gamma-test"])
 
+    def test_regression_targets_reads_variable_block(self) -> None:
+        text = "REGRESSION_TARGETS = \\\n\talpha-audit \\\n\tbeta-check \\\n\tgamma-test\n\nregression:\n\t@true\n"
+        self.assertEqual(ar.regression_targets(text), ["alpha-audit", "beta-check", "gamma-test"])
+
     def test_audit_like_includes_phony_audits_and_regression_but_not_helpers(self) -> None:
         like = ar.audit_like_targets(MAKEFILE)
         self.assertIn("delta-evidence-audit", like)

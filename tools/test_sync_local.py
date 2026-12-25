@@ -3,6 +3,8 @@
 
 from __future__ import annotations
 
+import atexit
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -20,21 +22,48 @@ def run(cwd: Path, *args: str) -> str:
     return proc.stdout.strip()
 
 
+_TEMPLATE_DIR: tempfile.TemporaryDirectory[str] | None = None
+_TEMPLATE_BASE: Path | None = None
+
+
+def _get_template_base() -> Path:
+    global _TEMPLATE_DIR, _TEMPLATE_BASE
+    if _TEMPLATE_BASE is not None:
+        return _TEMPLATE_BASE
+    _TEMPLATE_DIR = tempfile.TemporaryDirectory(prefix="sync-local-tpl-")
+    atexit.register(_TEMPLATE_DIR.cleanup)
+    base = Path(_TEMPLATE_DIR.name)
+    origin = base / "origin.git"
+    subprocess.run(["git", "init", "-q", "--bare", "-b", "main", str(origin)], check=True)
+    other = base / "other"
+    subprocess.run(["git", "clone", "-q", str(origin), str(other)], check=True, capture_output=True)
+    Repos._identify(other)
+    Repos.commit(other, "a.txt", "one\n", "first")
+    run(other, "push", "-q", "origin", "main")
+    local = base / "local"
+    subprocess.run(["git", "clone", "-q", str(origin), str(local)], check=True, capture_output=True)
+    Repos._identify(local)
+    _TEMPLATE_BASE = base
+    return base
+
+
 class Repos:
     """A bare origin, a local clone, and a second clone that plays the part of GitHub merging."""
 
     def __init__(self, tmp: str) -> None:
         base = Path(tmp)
+        tpl = _get_template_base()
+        tpl_origin_str = str(tpl / "origin.git")
         self.origin = base / "origin.git"
-        subprocess.run(["git", "init", "-q", "--bare", "-b", "main", str(self.origin)], check=True)
         self.other = base / "other"
-        subprocess.run(["git", "clone", "-q", str(self.origin), str(self.other)], check=True, capture_output=True)
-        self._identify(self.other)
-        self.commit(self.other, "a.txt", "one\n", "first")
-        run(self.other, "push", "-q", "origin", "main")
         self.local = base / "local"
-        subprocess.run(["git", "clone", "-q", str(self.origin), str(self.local)], check=True, capture_output=True)
-        self._identify(self.local)
+        shutil.copytree(tpl / "origin.git", self.origin)
+        shutil.copytree(tpl / "other", self.other)
+        shutil.copytree(tpl / "local", self.local)
+        new_origin_str = str(self.origin)
+        for repo in (self.other, self.local):
+            cfg = repo / ".git" / "config"
+            cfg.write_text(cfg.read_text(encoding="utf-8").replace(tpl_origin_str, new_origin_str), encoding="utf-8")
 
     @staticmethod
     def _identify(path: Path) -> None:

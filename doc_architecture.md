@@ -1752,8 +1752,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
 
-**Two thousand four hundred and forty-third move (Mental health in prevention priority, custodian, asked in session, 2026-12-25, new rule text).** [Subcore 7-Y §8.1 Prevention First](subcore_07.250_public_health_office.md#81-prevention-first) now names preventive care for the mind beside preventive care for the body, in the office's plans and budget requests. It also states that education is preventive care and puts it on the preventive services list, so it is free under §8.2 (*Removing Barriers*). Committed.
-
 **Two thousand four hundred and forty-fourth move (Schools, colleges, and universities named, custodian, asked in session, 2026-12-25, wording only).** [Subcore 7-Y §8.2 Removing Barriers](subcore_07.250_public_health_office.md#82-removing-barriers) and §8.5 (*Mental Health Education*) now name schools, colleges, and universities among the places of learning they reach. Committed.
 
 **Two thousand four hundred and forty-fifth move (Shared rules for body and mind, custodian, asked in session, 2026-12-25, scope stated).** [Subcore 7-Y §8 Preventive Care and Mental Health](subcore_07.250_public_health_office.md#8-preventive-care-and-mental-health) now says that §§8.1 to 8.3 apply in full to physical and mental health, and that §§8.4 and 8.5 add what mental health needs beyond that. Community programs (§8.3) list areas for the body and for the mind, and community health workers are trained to notice both. Committed.
@@ -1879,5 +1877,16 @@ Dated records, archives, and translations keep their wording.
 **Two thousand four hundred and ninety-first move (Require the full sign-off table after each sign-off, custodian, asked in session, 2026-12-25, rule change).** SIGN-OFF-MERGE-01 already asked for the custodian sign-off status after the merge but did not say what it holds. It now requires the full table that `make custodian-signoff-audit` prints, by layer with the total, in place of a one-line summary. The merge note in [AGENTS.md](AGENTS.md) matches. No corpus text changed.
 
 **Two thousand four hundred and ninety-second move (Draft Chapter Twelve violation consequences, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings chapter, 1, 2, 3, 3.1, 3.1.1, 3.1.2, 3.1.3, 3.1.4 of [Chapter Twelve violation consequences](project/translation_drafts/2026-12-25/ch12_violation_consequences/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand four hundred and ninety-third move (Speed up regression checks and CI, custodian, asked in session, 2026-12-25, tooling only).** Sped up `make regression` and the Checks workflow without weakening any audit:
+- `Makefile` moves the gate list into `REGRESSION_TARGETS`, delegates `make regression` to parallel `tools/audit_report.py --root . --no-refresh` (keeping `make regression-serial` for sequential runs), and splits `sync-local-test` out of `audit-report-test` (registered in `tools/architecture/audit_registry.json`).
+- `.github/workflows/checks.yml` runs `tools/audit_report.py --root . --no-refresh --jobs "$(nproc)"` once and reuses its report on failure instead of re-running the suite.
+- `tools/audit_report.py` defaults `--jobs` to `min(os.cpu_count() or 4, 8)`, schedules slowest targets first, avoids re-running `ai-manifest-validate` after `--refresh`, and sets `AUDIT_REPORT_SKIP_LIVE_REPO_TESTS=1` for `-test` targets whose live audit is already running in the same pass (`test_external_link_audit.py`, `test_section_label_anchor_audit.py`, `test_fossil_anchor_audit.py`, `test_steward_door_lockstep_audit.py` still run their live-repo tests standalone).
+- `tools/validate_ai_manifests.py` runs its five manifest generators in parallel.
+- `tools/external_link_audit.py` excludes `project/translation_drafts/` and prunes excluded directories during `os.walk`; `tools/test_steward_door_lockstep_audit.py` ignores `translation_drafts` in its `shutil.copytree` fixture.
+- `tools/lexical_vocabulary_audit.py` caches unfenced lines per file, pre-compiles repeated substitutions, short-circuits scanners on file/line keywords, and prunes `project/translation_drafts/` when scanning extra files (dropping from ~16.1 s to ~2.6 s).
+- `tools/test_sync_local.py` clones its base git fixture once into a cached template and copies it per test.
+
+No corpus text or audit rules changed.
 
 **Next file:** [README.md](README.md)

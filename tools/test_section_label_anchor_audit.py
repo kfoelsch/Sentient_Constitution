@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import os
 import tempfile
 import unittest
 from pathlib import Path
@@ -207,6 +208,7 @@ class SectionLabelAnchorTests(unittest.TestCase):
                 msg="\n".join(hits),
             )
 
+    @unittest.skipIf(os.environ.get("AUDIT_REPORT_SKIP_LIVE_REPO_TESTS") == "1", "live audit already runs in regression")
     def test_repo_audit_passes(self) -> None:
         errors = audit(ROOT)
         self.assertEqual(errors, [], msg="\n".join(errors))

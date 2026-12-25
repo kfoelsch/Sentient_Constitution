@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import json
+import os
 import tempfile
 import unittest
 from pathlib import Path
@@ -135,7 +136,7 @@ class StewardDoorLockstepTests(unittest.TestCase):
                 root,
                 dirs_exist_ok=True,
                 ignore=shutil.ignore_patterns(
-                    ".git", "translations", "archive", "evidence",
+                    ".git", "translations", "translation_drafts", "archive", "evidence",
                     "_pages_site", "__pycache__",
                 ),
             )
@@ -161,6 +162,7 @@ class StewardDoorLockstepTests(unittest.TestCase):
             all("steward_card" in case for case in index.get("cases") or [])
         )
 
+    @unittest.skipIf(os.environ.get("AUDIT_REPORT_SKIP_LIVE_REPO_TESTS") == "1", "live audit already runs in regression")
     def test_repo_audit_passes(self) -> None:
         errors = audit(ROOT)
         self.assertEqual(errors, [], msg="\n".join(errors))
