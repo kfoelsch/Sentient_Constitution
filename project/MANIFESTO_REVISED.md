@@ -48,7 +48,9 @@ Then look closely at what counts as success.
 
 Suppose an agency cuts its spending on home care. A daughter gives up paid work to cover the missing hours. Her father stops going to choir practice because he has no way to get there. The agency can report its savings to the penny. Who records what the family gave up?
 
-We want public accounts that follow costs wherever they land. The same principle applies when a factory leaves a town to clean up its water or a growing economy leaves most households struggling to pay rent. The Constitution's [recession test](../subcore_07.030_public_stewardship_office.md#63-recession-test), for example, asks what incomes can buy after housing and debt payments and looks first at the middle of the distribution and everyone below it.
+We want public accounts that follow costs wherever they land. If a factory pollutes a town's drinking water and residents pay for the cleanup, the factory has shifted that cost onto them.
+
+The same question of who bears the cost matters when the economy grows but most households struggle to pay rent. The Constitution's [recession test](../subcore_07.030_public_stewardship_office.md#63-recession-test), for example, asks what incomes can buy after housing and debt payments and looks first at the middle of the distribution and everyone below it.
 
 A useful measure makes it harder to claim success by handing someone else the bill.
 
