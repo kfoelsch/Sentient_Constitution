@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2439
+# Archived doc_architecture move history: moves 2296–2440
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -362,5 +362,17 @@ Committed.
 - **[Subcore 7-Y §5.6 Advice During an Emergency](../subcore_07.250_public_health_office.md#56-advice-during-an-emergency):** holds the two emergency duties that sat in §9, which is now *Public Guidance*.
 - **[Subcore 6-A §6.5 Ending the Response and Restoring Governance](../subcore_06.010_constitutional_lanes.md#65-ending-the-response-and-restoring-governance):** gathers the ending rules from §6.1 and §6.3.
 - **Rule extended:** EMERGENCY-SECTION-01 now states the order for a section that starts or ends an emergency by its own rule.
+
+Committed.
+
+**Two thousand four hundred and fortieth move (Emergency reserve funding and production orders, custodian, asked in session, 2026-12-25, new rules).** Two shared emergency rules now live in Chapter Eighteen §8 (*Emergencies*), and other sections cite them.
+
+- **[Chapter Eighteen §8.6 Unlocking Reserve Funding](../core_18.000_assemblies.md#86-unlocking-reserve-funding):** each tier that may declare an emergency keeps an emergency response reserve, held by the Public Reserve Office. An automatic health emergency unlocks it at once. A declaration unlocks what cannot wait, and confirmation unlocks the rest. It pays for the response only.
+- **[Chapter Eighteen §8.5 Emergency Production Orders](../core_18.000_assemblies.md#85-emergency-production-orders):** the executive may order a maker to put the tier's order first, turn capacity to needed goods, or open a design, at a fair price and with the assembly's confirmation. No sentient may be made to work. Seven of the ten emergency types unlock it. Insurrection, system attack, and institutional breakdown do not.
+- **Reserve funding carried to:** Subcores 7-Y §5.5, 7-H §6 and §8, 7-U §1 and §6, 7-G §4, and 6-A §6.3. Forums and Independent Bodies keep their own reserve rules (Chapter Seven §5.3 and Chapter Seventeen §7.5).
+- **Production carried to:** Subcores 7-Y §7.4 and §10, and 7-R §4.
+- **[Subcore 7-Y §6.3 Safety Watch and Free Choice](../subcore_07.250_public_health_office.md#63-safety-watch-and-free-choice):** the safety watch now says what counts as a signal, requires the narrowest change that protects, weighs stopping against going without, and allows a short pause for grave harm.
+- **Chapter Eighteen §8 renumbered:** what is never allowed is §8.7, and ending, challenge, and afterward is §8.8. In 7-Y, advice during an emergency is §5.6.
+- **Rule extended:** EMERGENCY-SECTION-01 asks each section to say which reserve pays and to cite these rules.
 
 Committed.

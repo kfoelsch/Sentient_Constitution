@@ -5,13 +5,13 @@ Non-binding reader-facing documents tracked under the **Support** layer of the c
 
 ## Summary
 
-- **Signed off:** 1/68 files (1.5%), 130/10,684 lines (1.2%)
-- **Pending review:** 67/68 files (98.5%), 10,554/10,684 lines (98.8%)
+- **Signed off:** 1/68 files (1.5%), 130/10,685 lines (1.2%)
+- **Pending review:** 67/68 files (98.5%), 10,555/10,685 lines (98.8%)
 
 | Category | Signed Files | Total Files | Total Lines |
 | :--- | ---: | ---: | ---: |
 | Front Doors | 0 | 5 | 767 |
-| Guides and Overviews | 1 | 5 | 1,972 |
+| Guides and Overviews | 1 | 5 | 1,973 |
 | Manifestos | 0 | 0 | 0 |
 | Adoption Kits | 0 | 10 | 2,931 |
 | Easy-Entry Guides | 0 | 27 | 2,324 |
@@ -35,7 +35,7 @@ Non-binding reader-facing documents tracked under the **Support** layer of the c
 | Pending | [guides/CONCEPTUAL_OVERVIEW.md](../../guides/CONCEPTUAL_OVERVIEW.md) | How the Sentient Constitution Holds Together | 1,308 |
 | Signed | [guides/MANIFESTO.md](../../guides/MANIFESTO.md) | A Manifesto for Accountable Systems | 130 |
 | Pending | [guides/PROCESSES_AND_INSTITUTIONS.md](../../guides/PROCESSES_AND_INSTITUTIONS.md) | Constitutional Processes and Institutions | 388 |
-| Pending | [guides/README.md](../../guides/README.md) | Reader Guides | 9 |
+| Pending | [guides/README.md](../../guides/README.md) | Reader Guides | 10 |
 | Pending | [guides/RECORD_OVERVIEW.md](../../guides/RECORD_OVERVIEW.md) | How Constitutional Records Hold Action Accountable | 137 |
 
 ## Manifestos (0)
