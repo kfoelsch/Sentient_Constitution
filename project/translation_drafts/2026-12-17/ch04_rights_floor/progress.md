@@ -77,6 +77,8 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article II-C: Designed Obsolescence and Incentive Discipline](core_04.000_rights_part_a.md#article-ii-c-designed-obsolescence-and-incentive-discipline) | 19/19 | drafted_unreviewed |
 | [Article XII-B: Non-Imposition and Consent in Association](core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) | 19/19 | drafted_unreviewed |
 | [Article II-D: Post-Sale Access and Subscription Integrity](core_04.000_rights_part_a.md#article-ii-d-post-sale-access-and-subscription-integrity) | 19/19 | drafted_unreviewed |
+| [Article VII: Self-Ownership](core_04.010_rights_part_b.md#article-vii-self-ownership) | 19/19 | drafted_unreviewed |
+| [Article XXXII: Constitutional Evolution and Non-Entrenchment](core_04.060_rights_part_g.md#article-xxxii-constitutional-evolution-and-non-entrenchment) | 19/19 | drafted_unreviewed |
 
 ## Article sections awaiting comparison
 
@@ -98,7 +100,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article VI: Equal Basic Rights](core_04.010_rights_part_b.md#article-vi-equal-basic-rights) | 0/19 | needs_comparison |
 | [Article VI-A: Dignity and Equal Moral Standing](core_04.010_rights_part_b.md#article-vi-a-dignity-and-equal-moral-standing) | 0/19 | needs_comparison |
 | [Article VI-C: Nondiscrimination](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) | 0/19 | needs_comparison |
-| [Article VII: Self-Ownership](core_04.010_rights_part_b.md#article-vii-self-ownership) | 0/19 | needs_comparison |
 | [Article VII-B: Self-Ownership of Mind](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) | 0/19 | needs_comparison |
 | [Article VII-C: Health Crisis and Involuntary-Intervention Floor](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) | 0/19 | needs_comparison |
 | [Article VII-D: Voluntary Discontinuation of One's Own Existence](core_04.010_rights_part_b.md#article-vii-d-voluntary-discontinuation-of-ones-own-existence) | 0/19 | needs_comparison |
@@ -188,7 +189,6 @@ Tracker refreshed against `origin/work` current source revision. Drafts remain A
 | [Article XXIX-E: Suspension](core_04.050_rights_part_f.md#article-xxix-e-suspension) | 0/19 | needs_comparison |
 | [Article XXX: Timely Retrospective Review and Restorative Alignment](core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment) | 0/19 | needs_comparison |
 | [Article XXXI: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) | 0/19 | needs_comparison |
-| [Article XXXII: Constitutional Evolution and Non-Entrenchment](core_04.060_rights_part_g.md#article-xxxii-constitutional-evolution-and-non-entrenchment) | 0/19 | needs_comparison |
 | [Article XXXIII: Adoption Transition Governance, Continuity, and Re-Baselining](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) | 0/19 | needs_comparison |
 
 Changed source sections are marked `refresh_needed`; their previous drafts are retained as historical material and do not count as current-revision coverage.

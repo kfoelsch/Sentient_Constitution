@@ -7261,32 +7261,108 @@
       "source_anchor": "#article-vii-self-ownership",
       "source_file_sha256": "c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a",
       "source_section_sha256": "7a74845a3aac77767cce115ba7bd28560829bbe8cafdcdd77a8b6a4eb8de94eb",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-self-ownership/ar.md",
+          "draft_sha256": "3332299ff846660810a31d185a38d4d5bab7b31941e7abd913f0076d6fe4e4c7"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-self-ownership/bn.md",
+          "draft_sha256": "0a808711bf163f3b5a0d3ad98516ce25f36e6d4842c9112ce806d44763d21d86"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-self-ownership/es.md",
+          "draft_sha256": "146da4b93d80aeb8654229eb1225eda6c58e773c3d31e9231970768107de0af0"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-self-ownership/fa.md",
+          "draft_sha256": "b8f4f94446117c9fc14d48eea789261a5625f236a69d2c7d9a4ea14219131510"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-self-ownership/fr.md",
+          "draft_sha256": "1fbcf3533a63e42cb35fadf01902385645f693399a3ad4125b316b9b64fb4b22"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-self-ownership/hi.md",
+          "draft_sha256": "b8375dfc32e78a318ce66bd51f8a5e8c94b9154d921476c81b943a902a449847"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-self-ownership/id.md",
+          "draft_sha256": "57c15569df332ec87d9e97394bc9d74155a472bded5368a2daf18e002377fa56"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-self-ownership/ja.md",
+          "draft_sha256": "0b94a256eccdd15a547e2fc4b65d57e6779c1aab6409cc62f526f56a5e8c2584"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-self-ownership/ko.md",
+          "draft_sha256": "68b50ba41e13ac48b586cbd36d680b2eaf2dd95f88eb099e7b41fd93217cddbb"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-self-ownership/mr.md",
+          "draft_sha256": "76ab84b8673f249f814bf107042fff72e38c6f81a5293c45d12a423250dd57fa"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-self-ownership/pt.md",
+          "draft_sha256": "f6eaf5552b74f3ad2bc892e2fb11e2bc7abab2b72e0e31f4956c3566008d5572"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-self-ownership/ru.md",
+          "draft_sha256": "3d770afa0788e4b56a1ae78bb4634a69fb140149f8011eb081e9b88ccca61de6"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-self-ownership/ta.md",
+          "draft_sha256": "734fbc46553898b2c7136ffb636e85e585fa12f813a7d519a2d56e9b8e46ac8d"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-self-ownership/te.md",
+          "draft_sha256": "5327d6f35b650a80a52a4a6e755496dfe12743951ac0a281313d1d199b6ab4f4"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-self-ownership/th.md",
+          "draft_sha256": "6612ce3ebeba2adac795ecab3da2e37dc1df855e85f4dd619214c6aa66cc03f9"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-self-ownership/tr.md",
+          "draft_sha256": "f8bdfed4fe38ecd6503d567cd0b792af133b6775ff034cbfead372e428bbfeed"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-self-ownership/ur.md",
+          "draft_sha256": "7a1826fd4397205a8be974001e7255765132a1bb74827e8506c7ae60ead62154"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-self-ownership/vi.md",
+          "draft_sha256": "0d6768dc244cb68593ce683109a293da06146624a2ccb33fa130d236973e6754"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_010_rights_part_b/article-vii-self-ownership/zh.md",
+          "draft_sha256": "7eb41adb08649b31e8857105a012fde708e73d1ed642fe65fcedc9db0817af33"
+        }
+      }
     },
     "article-vii-b-self-ownership-of-mind": {
       "source_file": "core_04.010_rights_part_b.md",
@@ -10776,32 +10852,108 @@
       "source_anchor": "#article-xxxii-constitutional-evolution-and-non-entrenchment",
       "source_file_sha256": "19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa",
       "source_section_sha256": "537a025675ce0ba9144589517adb6fdda10043935cf7d8a04fdeff70be5d3677",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxii-constitutional-evolution-and-non-entrenchment/ar.md",
+          "draft_sha256": "8ef2e8cf5813c1a26eee08c7659f0059d0da7e626c43d3777f5ca3c41c0bba74"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxii-constitutional-evolution-and-non-entrenchment/bn.md",
+          "draft_sha256": "6c94266bb711faab08da46812321688089b4ac889b1ee2c201b0816bea93f7e7"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxii-constitutional-evolution-and-non-entrenchment/es.md",
+          "draft_sha256": "ba06c661e574d1cd3678d1c72306bb0e6b09afcf0e8f0a498071fec62dafa8f0"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxii-constitutional-evolution-and-non-entrenchment/fa.md",
+          "draft_sha256": "959ac6e71420f4b09f1db01d55ef177d18b6c4549b3d177406762ae4d4fb658a"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxii-constitutional-evolution-and-non-entrenchment/fr.md",
+          "draft_sha256": "033cfa20f210e6c3b980abfe83a080af7fa63c4c95c7d4d3c2b0254676e279b1"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxii-constitutional-evolution-and-non-entrenchment/hi.md",
+          "draft_sha256": "29e5b0f74a1a79dd4ac99abdf12bb31620e61d5fa5a4a6e18c00ff52d7f9a714"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxii-constitutional-evolution-and-non-entrenchment/id.md",
+          "draft_sha256": "b2811b1d040bc5de4997b4482ff85457263663a100fc4ec9afc299b283737cba"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxii-constitutional-evolution-and-non-entrenchment/ja.md",
+          "draft_sha256": "b2a4ca6e2d1e00592afac1396c1762575ac2e1b0771323cf7cee7ecec48c6aae"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxii-constitutional-evolution-and-non-entrenchment/ko.md",
+          "draft_sha256": "3275b4854e516be53c9361cbd3b3768034779ec5b59d703e228edec073eddaee"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxii-constitutional-evolution-and-non-entrenchment/mr.md",
+          "draft_sha256": "43622c2be4e7eaea2a04f8809d769134966dafc157a91b0f85d5079dd1c1da1a"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxii-constitutional-evolution-and-non-entrenchment/pt.md",
+          "draft_sha256": "604be2c2285abc476567565f9e590a786812ffd260b85d1569fc3faf03367e3e"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxii-constitutional-evolution-and-non-entrenchment/ru.md",
+          "draft_sha256": "689bb9e6756fe25bda4fd6152b2f7522fd6e7952b299f6babd0bc9d299e974a4"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxii-constitutional-evolution-and-non-entrenchment/ta.md",
+          "draft_sha256": "2c1fd903899d06832af968f71722308f1a525041d1791c2a3ce3b53f38288811"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxii-constitutional-evolution-and-non-entrenchment/te.md",
+          "draft_sha256": "e9ceef375bb56ed3e27e238e3b88a46a2af51b7ac95a77d52ab254838e037fd3"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxii-constitutional-evolution-and-non-entrenchment/th.md",
+          "draft_sha256": "e4033c14438f431085d52a6fac79dc4fea91d88e7d0046ed2fb07a329ad60a47"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxii-constitutional-evolution-and-non-entrenchment/tr.md",
+          "draft_sha256": "70e5c4c2582a120c66e274bbd615ca93079c759d73837e4da8f134b62a7f971a"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxii-constitutional-evolution-and-non-entrenchment/ur.md",
+          "draft_sha256": "76b89dad4993ca939da3f832266e961835d75a7275c62f9b03b35b4c9b4df479"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxii-constitutional-evolution-and-non-entrenchment/vi.md",
+          "draft_sha256": "3c27fb69f2ff2cf6c5889372416237acdfe79e25a285cf5072c40d66f0129d6d"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_060_rights_part_g/article-xxxii-constitutional-evolution-and-non-entrenchment/zh.md",
+          "draft_sha256": "5e9f0d0b147ba179783e5c066371aceccdf121700f91b649c924ac1866321283"
+        }
+      }
     },
     "article-xxxiii-adoption-transition-governance-continuity-and-re-baselining": {
       "source_file": "core_04.060_rights_part_g.md",
