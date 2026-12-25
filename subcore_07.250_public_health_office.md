@@ -216,27 +216,32 @@ The office sets and certifies the thresholds that start a public health emergenc
 **The thresholds:**
 
 - **Published in advance:** for each class of health threat it publishes the thresholds that start an emergency under *Automatic health emergencies* in [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies), with the evidence behind each, rated by the Public Research Evaluation Office and open to public comment before they take effect;
-- **What they measure:** the thresholds combine at least the rate of spread, confirmed and suspected cases for the size of the population, how severe the illness is in hospital admissions and deaths, and the strain on health services, using where it can signals that do not wait for sentients to seek care, such as wastewater testing; and
+- **What they measure for an illness that spreads:** the thresholds combine at least the rate of spread, confirmed and suspected cases for the size of the population, how severe the illness is in hospital admissions and deaths, and the strain on health services, using where it can signals that do not wait for sentients to seek care, such as wastewater testing;
+- **What they measure for other threats:** the thresholds combine at least the measured or forecast level of the exposure, how many sentients it reaches, and how severe the harm is or is likely to be; and
 - **Exit thresholds:** each threshold has a matching, lower exit threshold, so that an emergency ends when the threat has truly receded rather than at the first dip.
 
 **Starting early:**
 
-- **Deadlier means sooner:** the larger the share of infected sentients an illness kills, the fewer cases it takes to cross a threshold:
-  - **First case is enough:** a deadly illness that spreads between sentients crosses at its first confirmed or strongly suspected case in an area; and
-  - **Slow spread is no excuse:** this holds however slowly the illness spreads;
-- **Unknown causes count:** a cluster of severe illness or deaths with no known cause crosses a threshold while tests are pending, so that a negative test for a familiar strain does not delay the start; and
-- **Immunity gaps count:** where too few sentients in an area are immune to stop an illness that a vaccine prevents, that illness crosses a threshold at its first confirmed case there.
+- **Any threat with no known cause:** a cluster of severe illness or deaths with no known cause crosses a threshold while tests are pending, so that a negative test for a familiar strain does not delay the start;
+- **An illness that spreads between sentients:**
+  - **Deadlier means sooner:** the larger the share of infected sentients an illness kills, the fewer cases it takes to cross a threshold;
+  - **First case is enough:** a deadly illness crosses at its first confirmed or strongly suspected case in an area, however slowly it spreads; and
+  - **Immunity gaps count:** where too few sentients in an area are immune to stop an illness that a vaccine prevents, that illness crosses a threshold at its first confirmed case there;
+- **A threat that does not spread between sentients:**
+  - **Contaminated food, water, air, or medicine:** it crosses at the first cluster of illness traced to a shared source, or when a test finds a dangerous level, even if no one is sick yet; and
+  - **Heat, smoke, radiation, and other exposures:** it crosses when a reading or a forecast reaches the level that evidence links to serious harm, so that help arrives before the peak; and
+- **Harm that builds slowly:** chronic disease, overdoses, and similar harm are answered by early warning (§4.2 *Early Warning*) and prevention (§7 *Preventive Care and Mental Health*), not by an emergency. A sudden jump, such as overdoses from a poisoned drug supply, crosses a threshold like any other cluster.
 
 **The preventive measures schedule:**
 
 - **Measures tied to thresholds:** for each class of threat it publishes which of the preventive measures listed in Chapter Eighteen §8 (*Emergencies*) apply at each threshold, choosing the least restrictive that its evidence shows will work;
-- **Who is a case or a contact:** it publishes the criteria by which the health services decide who is a case, a suspected case, or an exposed contact, and the incubation period that bounds quarantine;
+- **Who is a case or a contact:** it publishes the criteria by which the health services decide who is a case, a suspected case, or an exposed contact, and the incubation period that bounds quarantine. For a threat that does not spread, it publishes who counts as exposed and what level is safe;
 - **Support set in advance:** it publishes the support that comes with each measure, so that no sentient must choose between staying isolated and eating, earning, or caring for a dependent; and
 - **Ended only on evidence:** a measure ends early only when the office certifies, on data the Public Audit Office verifies, that it no longer helps. Anyone may submit such data, and the office answers each submission in public.
 
 **Certifying a crossing:**
 
-- **Certified at once:** when its data show a threshold crossed for an area, the office certifies it at once, publishes the data and the method, and tells the assembly and the executive of the tier matching the spread;
+- **Certified at once:** when its data show a threshold crossed for an area, the office certifies it at once, publishes the data and the method, and tells the assembly and the executive of the tier matching the spread or the affected area;
 - **Certified end:** it certifies at once, in the same way, when the exit threshold is met;
 - **Fixed while in force:** no threshold may change while an emergency it governs is in force, except to correct a published error that the Public Audit Office verifies; and
 - **Open to challenge:** the Public Audit Office verifies the data behind each certification, and anyone affected may challenge a certification in a forum.

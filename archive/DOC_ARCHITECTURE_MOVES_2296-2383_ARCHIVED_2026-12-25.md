@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2382
+# Archived doc_architecture move history: moves 2296–2383
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -203,3 +203,5 @@ No rule changed.
 - **Links:** every link follows.
 
 No rule changed.
+
+**Two thousand three hundred and eighty-third move (Extend Chapter Five translation coverage, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [3.1.1 A Scope Document Kept Under Another Name](../project/translation_drafts/2026-12-25/ch05_charters/sections/3.1.1/ar.md), [9.1 Changing the Document](../project/translation_drafts/2026-12-25/ch05_charters/sections/9.1/ar.md), [9.2 No Quiet Widening of Scope](../project/translation_drafts/2026-12-25/ch05_charters/sections/9.2/ar.md), [9.3 Regular Review](../project/translation_drafts/2026-12-25/ch05_charters/sections/9.3/ar.md), [9.4 Adding, Retiring, or Merging Systems](../project/translation_drafts/2026-12-25/ch05_charters/sections/9.4/ar.md), [9.5 When the Document and the Practice Disagree](../project/translation_drafts/2026-12-25/ch05_charters/sections/9.5/ar.md), [9.6 Keeping Old Versions](../project/translation_drafts/2026-12-25/ch05_charters/sections/9.6/ar.md). The Chapter Five tracker records source and draft hashes and locale coverage. Published translations remain unchanged. No rule changed. Committed.
