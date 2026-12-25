@@ -734,7 +734,7 @@ A challenge does not stop the Operating Party, because classification blocks no 
   - where the challenge answers a request for a System Charter or Institutional Charter, the resolution window keeps running while it is pending unless the forum with jurisdiction judges the challenge review-worthy at intake, which it does as a quick look in the routine class and not as a refusal;
   - a challenge is review-worthy when it names a specific crossing in a named domain, and the Operating Party's written showing leaves a real question about it. The Operating Party does not judge that for itself; and
   - a review-worthy challenge extends the due date: a new resolution window starts when it is decided.
-- **If Class L is found:** the date of the finding counts as a request under [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing): the response window and the resolution window run from it, at Tier L.
+- **If Class A, B, C, or L is found:** the date of the finding counts as the date of a request under [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing): the response window and the resolution window run from it, at the Tier with that letter.
 
 <a id="95-forum-capacity-for-waves-of-challenges"></a>
 #### 9.5 Forum Capacity for Waves of Challenges
