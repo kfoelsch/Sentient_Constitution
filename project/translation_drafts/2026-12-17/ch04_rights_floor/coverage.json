@@ -6766,32 +6766,108 @@
       "source_anchor": "#article-iii-a-survival",
       "source_file_sha256": "65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc",
       "source_section_sha256": "5a840e2a819a7df7778f1e1b2e5d30564f58385988132751d6f923dc3aeb3930",
-      "historical_review": "No current draft is recorded in this tracker. Compare legacy translations and source history before drafting; this status does not assess published translations.",
-      "status": "needs_comparison",
-      "locale_count": 0,
+      "historical_review": "Legacy translations and source changes checked; current-revision drafts are AI-assisted and unreviewed.",
+      "status": "drafted_unreviewed",
+      "locale_count": 19,
       "expected_locale_count": 19,
-      "missing_locales": [
-        "ar",
-        "bn",
-        "es",
-        "fa",
-        "fr",
-        "hi",
-        "id",
-        "ja",
-        "ko",
-        "mr",
-        "pt",
-        "ru",
-        "ta",
-        "te",
-        "th",
-        "tr",
-        "ur",
-        "vi",
-        "zh"
-      ],
-      "locales": {}
+      "missing_locales": [],
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-a-survival/ar.md",
+          "draft_sha256": "8faaf999818c2b254876c4ee0f00fc151c0f7852f657a41a9e1d0836b7f134bd"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-a-survival/bn.md",
+          "draft_sha256": "5918e09ccf3980bc51ab64f6c83bd1174f6798400262318d436b97085071d983"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-a-survival/es.md",
+          "draft_sha256": "6098fa0914f9c4c7c322b314fa3017af41934dc8d0d74799392446a5980e8b3c"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-a-survival/fa.md",
+          "draft_sha256": "df91868b95cf40ef75b7b306e4df7c6ca3c7ec13eedcad4d44c953cdf84bbf6f"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-a-survival/fr.md",
+          "draft_sha256": "e4f4fb21fa3bf86d1e9b16bbfaef059770595fd7ce7f5f8e343357a5fb7467aa"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-a-survival/hi.md",
+          "draft_sha256": "4329cadd692de5f99bf9887150d9531275da988a818bca07d0c61dbe44dfc29f"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-a-survival/id.md",
+          "draft_sha256": "9331df0e2aa37a2e8a73b769da806e15d3a393d73c8e2868311ff8792715c115"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-a-survival/ja.md",
+          "draft_sha256": "298d233db4d3bf22925690e1a714c3e7b3da410e8775ce26c232a0c2960d53bc"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-a-survival/ko.md",
+          "draft_sha256": "b53593fe8ddb275d9bb78a6cf6af43ae004e04bd81da91718e846907ecf14bc5"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-a-survival/mr.md",
+          "draft_sha256": "fb172af1f14417a5166cf3bd5ef1fee26881f27cc9718d0f4c519f38eb74d5b1"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-a-survival/pt.md",
+          "draft_sha256": "a0941fe140d9a2c5e6245c73f67515ee8577b15919ffc4ccd09b0c6e4b86a96d"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-a-survival/ru.md",
+          "draft_sha256": "ad43d691f263a3dbaf24d5d47a27e36758caf06a001af694b42722ba5f52c221"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-a-survival/ta.md",
+          "draft_sha256": "acb42badc945a2d38844fc614c2434e39bc2607634dde89eb6394d350b4ae990"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-a-survival/te.md",
+          "draft_sha256": "d4600ebb3f810740e3a76e9e6185c24cf9b633608bb4d5ee48aa867d562e8cdb"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-a-survival/th.md",
+          "draft_sha256": "babb400b28cba0055348e5a89286190699ae5fb6d1ce30689571401bc7571065"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-a-survival/tr.md",
+          "draft_sha256": "1e2ec870064857b0333507dc1d1be41b786eda3dcb0c7130bdeecde23308a40e"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-a-survival/ur.md",
+          "draft_sha256": "0143b7f5f64eed4672a9e13db6eaa33818919fd87e87b3e55a27277f668efccd"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-a-survival/vi.md",
+          "draft_sha256": "450a0dbc903c5a00c8a4f0700429855455fde8fed4717f13f576aa864b2395d5"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "core_04_000_rights_part_a/article-iii-a-survival/zh.md",
+          "draft_sha256": "7e07bb2c142a9ea05e035ab51bfda1f25b7f1c3c924b130e246f80f4939f667f"
+        }
+      }
     },
     "article-iii-b-bodily-maintenance-and-healthcare-access": {
       "source_file": "core_04.000_rights_part_a.md",
