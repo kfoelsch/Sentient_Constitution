@@ -1750,14 +1750,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
 
-**Two thousand three hundred and ninety-ninth move (Revise project/MANIFESTO_DRAFT.md after an evaluation, custodian, asked in session, 2026-12-25, project draft only).** The custodian asked for every suggestion from the evaluation except cutting the coinages, which stay because they keep readers engaged. In [project/MANIFESTO_DRAFT.md](project/MANIFESTO_DRAFT.md):
-
-- **Claims matched to the Constitution:** cutting bureaucracy is now a claim to test, "fully aligned" is explained as quick to find and fix problems, AI sentience is an open question, and narrow business confidentiality is named as the exception to open records.
-- **Added:** the opening question on finite existence, the Arkansas home-care case, government examples, credit to Shoshana Zuboff, the recession test as a worked measure, and a closing call to action.
-- **Kept:** all coinages and the Section 2 heading. *Homo systematicus* now says that the condition reaches beyond humans.
-
-No rule changed.
-
 **Two thousand four hundredth move (Extend Chapter Six translation coverage, custodian, asked in session, 2026-12-25, translation drafts only).** Added current-revision, AI-assisted, unreviewed drafts in all 19 locales for [Chapter opening](project/translation_drafts/2026-12-25/ch06_independence/sections/chapter/ar.md), [§1](project/translation_drafts/2026-12-25/ch06_independence/sections/1/ar.md), [§3](project/translation_drafts/2026-12-25/ch06_independence/sections/3/ar.md), [§4](project/translation_drafts/2026-12-25/ch06_independence/sections/4/ar.md), [§5](project/translation_drafts/2026-12-25/ch06_independence/sections/5/ar.md), [§7.3](project/translation_drafts/2026-12-25/ch06_independence/sections/7.3/ar.md), [§7.4](project/translation_drafts/2026-12-25/ch06_independence/sections/7.4/ar.md), [§8](project/translation_drafts/2026-12-25/ch06_independence/sections/8/ar.md), [§9](project/translation_drafts/2026-12-25/ch06_independence/sections/9/ar.md). The Chapter Six tracker records source and draft hashes and locale coverage. Published translations remain unchanged. No rule changed. Committed.
 
 **Two thousand four hundred and first move (Align the two example lists in Subcore 8-A §10, custodian, asked in session, 2026-12-25, wording only).** The custodian asked that the last items of the two lists match. In [Subcore 8-A §10](subcore_08.010_system_classification.md#10-ordinary-application-examples) (*Ordinary Application Examples*), both lists now have the same four items: systems covered, presumption, main caution, and other rules that apply. The presumption uses the same words in both. The last item always gives the rights and principles, the market rules, and the stewardship duties, in that order. No rule changed.
@@ -1899,5 +1891,7 @@ Committed.
 **Two thousand four hundred and forty-seventh move (Draft Subcore 10-A, custodian, asked in session, 2026-12-25, translation drafts only).** Added the [Subcore 10-A sections](project/translation_drafts/2026-12-25/ch10a_standing_record_fields/README.md) in all 19 locales. The tracker records source and draft hashes and coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand four hundred and forty-eighth move (Draft Subcore 10-C, custodian, asked in session, 2026-12-25, translation drafts only).** Added the [Subcore 10-C sections](project/translation_drafts/2026-12-25/ch10c_route_and_constitutional_inputs/README.md) in all 19 locales. The tracker records source and draft hashes and coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand four hundred and forty-ninth move (Draft Subcore 10-E, custodian, asked in session, 2026-12-25, translation drafts only).** Added the [Subcore 10-E sections](project/translation_drafts/2026-12-25/ch10e_integration_record_processing_order/README.md) in all 19 locales. The tracker records source and draft hashes and coverage. Published translations and rules remain unchanged. Committed.
 
 **Next file:** [README.md](README.md)
