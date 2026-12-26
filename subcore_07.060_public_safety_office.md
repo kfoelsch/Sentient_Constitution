@@ -443,7 +443,7 @@ The office publishes safety statistics on these terms:
 - **What it publishes:**
   - **By field and act:** incident, injury, near-miss, exposure, and outcome statistics for each field, and for each listed act of licensed and cleared work, with methods, uncertainty, and corrections; and
   - **Combinations shown:** the statistics show which causes and exposures often occur together, and who is most exposed, so that a pattern no single field would notice can be seen.
-- **Who may be named:** published statistics may name public bodies and systems or Institutions of Class C or higher. They never name an individual sentient.
+- **Who may be named:** published statistics may name public bodies and systems or Institutions of Class L or higher. They never name an individual sentient, and a small body is not named where that would reveal who was harmed or who reported it.
 - **Before naming a body:** the office gives each body it names the draft and a chance to answer within a published time, and publishes the answer with the statistics.
 - **Gaps shown:** where data is missing or weak, the office says so.
 

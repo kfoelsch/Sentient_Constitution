@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2543
+# Archived doc_architecture move history: moves 2481–2544
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -104,3 +104,5 @@ Dated records, archives, and translations keep their wording.
 **Two thousand five hundred and forty-second move (Draft Chapter Fourteen anti-constitutional misconduct designation, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 5, 5.1, 5.2, 5.3, 5.4, 5.5 of [Chapter Fourteen anti-constitutional misconduct designation](../project/translation_drafts/2026-12-26/ch14_anti_constitutional_misconduct_designation/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand five hundred and forty-third move (Draft Chapter Fourteen anti-constitutional misconduct designation, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 6, 7, 7.1, 7.2, 7.3 of [Chapter Fourteen anti-constitutional misconduct designation](../project/translation_drafts/2026-12-26/ch14_anti_constitutional_misconduct_designation/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and forty-fourth move (Draft Subcore 14-A misconduct pattern applications, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings chapter, 1, 2 of [Subcore 14-A misconduct pattern applications](../project/translation_drafts/2026-12-26/ch14a_misconduct_pattern_applications/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
