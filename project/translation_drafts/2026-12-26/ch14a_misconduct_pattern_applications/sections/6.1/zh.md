@@ -9,7 +9,7 @@
 
 #### 6.1 奖励、保护反宪法行为或使其常态化
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">追溯</span></strong></summary>
 
 - 上游：
   - **第十四章：**
@@ -44,7 +44,7 @@
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">定义 (O · M · A · C)</span></strong></summary>
 
 - [问责](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 - [可审计性](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)

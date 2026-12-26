@@ -9,7 +9,7 @@
 
 #### 6.1 संविधान-विरोधी आचरण को पुरस्कार, संरक्षण या सामान्य बनाना
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
 
 - ऊपरी स्रोत:
   - **अध्याय चौदह:**
@@ -44,7 +44,7 @@
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">परिभाषाएँ (O · M · A · C)</span></strong></summary>
 
 - [जवाबदेही](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 - [लेखापरीक्षण-योग्यता](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)

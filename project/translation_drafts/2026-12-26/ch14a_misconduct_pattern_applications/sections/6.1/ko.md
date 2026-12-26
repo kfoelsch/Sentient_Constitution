@@ -9,7 +9,7 @@
 
 #### 6.1 반헌법적 행위에 대한 보상, 보호 또는 정상화
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
 - 상위 항목:
   - **제14장:**
@@ -44,7 +44,7 @@
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">정의 (O · M · A · C)</span></strong></summary>
 
 - [책임](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 - [감사 가능성](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)

@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2502
+# Archived doc_architecture move history: moves 2296–2503
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -544,3 +544,5 @@ No corpus text or audit rules changed.
 - **What stays local:** [CI-6.210 §2](../corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-2-institutional-owner-files-and-named-routes) keeps the named role holders, a training log, local records, and escalation paths. The shared anti-capture control stack in CJS-3.110 §6 now says it carries out the map. Committed.
 
 **Two thousand five hundred and second move (Draft Chapter Twelve violation consequences, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 4.5.6, 4.5.7, 4.5.8, 4.5.9, 4.5.10, 4.6 of [Chapter Twelve violation consequences](../project/translation_drafts/2026-12-25/ch12_violation_consequences/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and third move (Number the groups in Subcore 4-F §3.1, custodian, asked in session, 2026-12-25, layout only).** [Subcore 4-F §3.1](../subcore_04.060_integrity_triggers_enforcement.md#31-inside-a-body) now has numbered subsections: §3.1.1 *Office*, §3.1.2 *Capture of Process*, and §3.1.3 *Records and Reporting*, each with a plain-terms line and a lead-in. The categories and their floors are unchanged. Committed.

@@ -1752,11 +1752,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2217–2344:** Archived 2026-12-24 in [archive/DOC_ARCHITECTURE_MOVES_2217-2344_ARCHIVED_2026-12-24.md](archive/DOC_ARCHITECTURE_MOVES_2217-2344_ARCHIVED_2026-12-24.md) (base commit `309c7c3f2`). Entries retain their original wording.
 
-**Historical moves 2296–2502:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2502_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2502_ARCHIVED_2026-12-25.md) (base commit `53c3a6211`). Entries retain their original wording.
+**Historical moves 2296–2503:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2503_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2503_ARCHIVED_2026-12-25.md) (base commit `f107ee1a6`). Entries retain their original wording.
 
 **Historical moves 2481–2489:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2489_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2489_ARCHIVED_2026-12-26.md) (base commit `13e99a471`). Entries retain their original wording.
-
-**Two thousand five hundred and third move (Number the groups in Subcore 4-F §3.1, custodian, asked in session, 2026-12-25, layout only).** [Subcore 4-F §3.1](subcore_04.060_integrity_triggers_enforcement.md#31-inside-a-body) now has numbered subsections: §3.1.1 *Office*, §3.1.2 *Capture of Process*, and §3.1.3 *Records and Reporting*, each with a plain-terms line and a lead-in. The categories and their floors are unchanged. Committed.
 
 **Two thousand five hundred and fourth move (Draft Subcore 12-A special locks, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings chapter, 1, 2, 3, 3.1 of [Subcore 12-A special locks](project/translation_drafts/2026-12-25/ch12a_special_locks/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
@@ -1879,5 +1877,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand five hundred and fifty-first move (Draft Subcore 14-A misconduct pattern applications, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 6, 6.1, 6.1.1, 6.1.2, 6.1.3 of [Subcore 14-A misconduct pattern applications](project/translation_drafts/2026-12-26/ch14a_misconduct_pattern_applications/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand five hundred and fifty-second move (Draft Subcore 14-A misconduct pattern applications, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 6.1.4, 6.1.5, 6.1.6 of [Subcore 14-A misconduct pattern applications](project/translation_drafts/2026-12-26/ch14a_misconduct_pattern_applications/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and fifty-third move (Draft Subcore 14-A misconduct pattern applications, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 6.2, 6.2.1, 6.2.2, 6.2.3, 6.2.4, 6.2.5, 6.2.6 of [Subcore 14-A misconduct pattern applications](project/translation_drafts/2026-12-26/ch14a_misconduct_pattern_applications/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Also corrected untranslated labels in earlier Chapter 14 drafts and refreshed their recorded hashes. Committed.
 
 **Next file:** [README.md](README.md)
