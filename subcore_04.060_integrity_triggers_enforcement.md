@@ -478,7 +478,7 @@ Entries are made within the 30-day **gift-register entry window**, counted from 
 
 The adopter publishes one gift threshold for all its covered bodies, in its own currency, and reviews it at least once in each three-year **gift-threshold review period**. No covered body or other institution sets its own.
 
-- **Suggested threshold:** the median sentient's daily wage across the adopter. It applies as the default until the adopter publishes a threshold.
+- **Suggested threshold:** the median sentient's daily wage across the adopter. It applies as the default until the adopter publishes a threshold. An adopter that sets a higher threshold publishes its reasons with it, and again at each review that keeps it higher.
 - **Adding up:** benefits from one source, and from sources acting together or through intermediaries, are added up over the twelve-month **gift-aggregation period** set by [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
 - **Nominal value:** the adopter also publishes one nominal value for all its covered bodies, below which no register entry is needed. It must be well below the gift threshold.
 

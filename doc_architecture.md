@@ -1752,9 +1752,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
 
-**Historical moves 2481–2481:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2481_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2481_ARCHIVED_2026-12-26.md) (base commit `43fc11b81`). Entries retain their original wording.
-
-**Two thousand four hundred and eighty-second move (Draft Subcore 11-A recency and competency clearance, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 4, 4.1, 4.2, 4.3, 4.4 of [Subcore 11-A recency and competency clearance](project/translation_drafts/2026-12-25/ch11a_recency_competency_clearance/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+**Historical moves 2481–2482:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2482_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2482_ARCHIVED_2026-12-26.md) (base commit `35866764b`). Entries retain their original wording.
 
 **Two thousand four hundred and eighty-third move (Draft Subcore 11-A recency and competency clearance, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 4.5 of [Subcore 11-A recency and competency clearance](project/translation_drafts/2026-12-25/ch11a_recency_competency_clearance/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
@@ -1902,5 +1900,7 @@ No corpus text or audit rules changed.
 - **One threshold:** the adopter publishes one gift threshold, and one nominal value for the gift register, for all its covered bodies. No covered body or other institution sets its own.
 - **Suggested figure:** the median sentient's daily wage across the adopter, which is also the default until the adopter publishes a threshold. It was the median local daily wage.
 - **Matched text:** [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) says the same. Committed.
+
+**Two thousand five hundred and thirty-second move (Reasons for a higher gift threshold, custodian, agreed in session, 2026-12-25, changes rules).** Under [Subcore 4-F §6.2 Gift Threshold](subcore_04.060_integrity_triggers_enforcement.md#62-gift-threshold), an adopter that sets a gift threshold above the suggested figure, the median sentient's daily wage, now publishes its reasons with it, and again at each review that keeps it higher. Committed.
 
 **Next file:** [README.md](README.md)
