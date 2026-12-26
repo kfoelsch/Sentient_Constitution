@@ -311,4 +311,4 @@ A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading 
 
 **Previous file:** [subcore_07.330_public_labor_office.md](subcore_07.330_public_labor_office.md)
 
-**Next file:** [core_08.000_system_alignment_certification_evaluation.md](core_08.000_system_alignment_certification_evaluation.md)
+**Next file:** [subcore_07.350_public_emergency_management_office.md](subcore_07.350_public_emergency_management_office.md)

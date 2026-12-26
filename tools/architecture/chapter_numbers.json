@@ -1239,6 +1239,20 @@
       "ordinal_name": "7-AH"
     },
     {
+      "old_id": "Subcore 7-AI (new)",
+      "original_file": "subcore_07.350_public_emergency_management_office.md",
+      "machine_id": "SUB-07350",
+      "display_id": "S7-AI",
+      "layer": "SUBCORE",
+      "core_home": "07",
+      "title": "7-AI",
+      "destination_file": "subcore_07.350_public_emergency_management_office.md",
+      "status": "active",
+      "machine_number": "07350",
+      "layer_digit": "0",
+      "ordinal_name": "7-AI"
+    },
+    {
       "old_id": "Subcore 8-B",
       "original_file": "core_08.000_system_alignment_certification_evaluation.md",
       "machine_id": "SUB-08020",

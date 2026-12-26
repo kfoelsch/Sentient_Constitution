@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2586
+# Archived doc_architecture move history: moves 2481–2587
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -225,3 +225,5 @@ Committed.
 **Two thousand five hundred and eighty-fifth move (Exposure, weather, and disasters in the Public Safety Office, custodian, asked in session, 2026-12-26, changes meaning).** The custodian asked that the entry on excess deaths in emergencies also cover exposure, weather, and natural and sentient-made disasters. [Subcore 7-F §4.2 Harm Whatever the Cause](../subcore_07.060_public_safety_office.md#42-harm-whatever-the-cause) now names each. Deaths from cold and exposure among sentients without shelter moved into it from the entry above, and are shown separately. Committed.
 
 **Two thousand five hundred and eighty-sixth move (Draft Chapter Seventeen forum families, escalation, timely resolution, and support, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 7, 7.1, 7.2, 7.3, 7.4, 7.5, 7.6 of [Chapter Seventeen forum families, escalation, timely resolution, and support](../project/translation_drafts/2026-12-26/ch17_forum_families_escalation_timeliness_support/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Localized link labels and terminology were also refined in earlier drafts. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and eighty-seventh move (Harm in education and training counted by risk, custodian, asked in session, 2026-12-26, changes meaning).** The custodian asked that the Public Safety Office count harm in education, calibrated by risk, with firefighter training as an example. [Subcore 7-F §4.1 Fields It Covers](../subcore_07.060_public_safety_office.md#41-fields-it-covers) names education and training as a field that is always covered. New [§4.6 Harm in Education and Training](../subcore_07.060_public_safety_office.md#46-harm-in-education-and-training) says what is counted, sorts learning into three published risk groups compared by hours of learning, and says that a high-risk group never excuses abuse or needless danger. Committed.
