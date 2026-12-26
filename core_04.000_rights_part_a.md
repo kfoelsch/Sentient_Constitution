@@ -782,6 +782,7 @@ Operators must not use software or firmware updates, authentication or account-a
 This Article sets out the floors for product data handling, collection notice, deletion, and network dependency:
 
 - **Data handling:** Operators must classify and handle data under this Article as [Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) requires, including:
+  - for public institutions, the default in [Subcore 4-B §5.5 Sharing between Public Institutions](subcore_04.020_data_governance_and_control.md#55-sharing-between-public-institutions);
   - the notice and deletion rules in [Subcore 4-B §7.3 collection notice and deletion](subcore_04.020_data_governance_and_control.md#73-collection-notice-and-deletion); and
   - the continuity-critical export rules in [Subcore 4-B §7.2 continuity-critical collection and exportability](subcore_04.020_data_governance_and_control.md#72-continuity-critical-collection-and-exportability).
 - **Data collection notice:** Producers and operators of any product, device, or service that collects, infers, or transmits data about sentients must tell them, before collection begins and in a form they can find and understand:

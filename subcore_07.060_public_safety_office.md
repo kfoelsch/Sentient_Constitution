@@ -491,7 +491,7 @@ Safety inspections and danger stops belong to [Subcore 7-AA Public Inspection Of
 
 *In plain terms: the safety office counts, the risk office judges, and the statistics office keeps the general numbers. Each uses the others' published work, and none is under another.*
 
-The office works with other bodies as equals, and passes them totals unless this Subcore says otherwise.
+The office works with other bodies as equals. The default for every public institution in [Subcore 4-B §5.5 Sharing between Public Institutions](subcore_04.020_data_governance_and_control.md#55-sharing-between-public-institutions) applies: other bodies may use its published statistics, and neither side passes the other identifiable data unless this Subcore says otherwise.
 
 <a id="91-risk-and-information-offices"></a>
 #### 9.1 Risk and Information Offices
@@ -502,7 +502,7 @@ These two offices rely on the numbers this office publishes:
   - The Public Safety Office gives the Public Risk Office the data it needs for findings and reviews. It sends totals unless [§6 Protecting and Sharing Safety Data](#6-protecting-and-sharing-safety-data) allows more.
   - If new data suggests that a risk covered by a practice license or practice clearance has changed, the Public Safety Office sends it to the Public Risk Office at once. This allows early reopening under [Subcore 11-A §4.5 Reviewed regularly](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances).
   - The Public Risk Office's past warnings may be scored against the Public Safety Office's outcome data.
-- **The Public Information Office:** it may use this office's published safety statistics. Neither office passes the other identifiable data.
+- **The Public Information Office:** it uses this office's published safety statistics in its own work.
 
 <a id="92-health-housing-and-exceptional-powers-review-offices"></a>
 <a id="92-health-and-exceptional-powers-review-offices"></a>
@@ -523,7 +523,7 @@ These three offices use safety data to learn from harm and prevent it:
 
 - **The Public Root-Cause Evaluation Office:** this office gives [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office) the incident and near-miss data its analyses need, in totals, and receives the causes it finds that bear on safety statistics.
 - **The Public Standards Office:** this office gives [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office) incident and failure trends, so that it can update its standards.
-- **The Public Remedy and Restoration Office:** [Subcore 7-L Public Remedy and Restoration Office](subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) may use this office's published safety statistics, such as whether a kind of harm recurs. Neither office passes the other identifiable data.
+- **The Public Remedy and Restoration Office:** [Subcore 7-L Public Remedy and Restoration Office](subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) may use this office's published safety statistics, such as whether a kind of harm recurs.
 
 <a id="94-research-requests"></a>
 #### 9.4 Research Requests

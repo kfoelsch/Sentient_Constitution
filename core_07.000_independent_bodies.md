@@ -445,7 +445,7 @@ The body takes in and gives out personal data only as follows:
 - **Typed on intake:** it types each item of data it collects under [Subcore 4-A §3 Determination of Classification](subcore_04.010_data_types.md#3-determination-of-classification), and handles each type by the access, storage, and transfer rules of its band under [Subcore 4-A §4 Access-posture bands](subcore_04.010_data_types.md#4-access-posture-bands);
 - **Only what its duties need:** it collects only the personal data its published duties need, keeps it no longer than a published retention period, and uses it only for the duty it was collected for;
 - **Clear notice:** when it collects personal data from a sentient, it explains the purpose and handling of the information when it collects it; and
-- **Not passed on:** it does not give personal data to the governing authority, to any body or party it serves, funds, checks, measures, or decides about, or to anyone else, except where its designating text or a published lawful exception requires it, and each such transfer is logged and its kind and number published.
+- **Not passed on:** beyond the default for every public institution in [Subcore 4-B §5.5 Sharing between Public Institutions](subcore_04.020_data_governance_and_control.md#55-sharing-between-public-institutions), it does not give personal data to the governing authority, to any body or party it serves, funds, checks, measures, or decides about, or to anyone else, except where its designating text or a published lawful exception requires it, and each such transfer is logged and its kind and number published.
 
 <a id="612-publishing"></a>
 ##### 6.1.2 Publishing
