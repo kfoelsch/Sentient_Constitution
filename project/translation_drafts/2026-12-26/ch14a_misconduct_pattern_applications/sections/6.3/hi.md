@@ -20,7 +20,7 @@
 - साथ पढ़ें:
   - [प्रक्रियागत निष्पक्षता](definitions/community_and_fairness.md#defp-s31-procedural-fairness),
   - [प्रतिवाद की संभावना](definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [प्रणाली पर कब्जा](definitions/capture_and_resistance.md#defc-s102-system-capture), and
+  - [प्रणाली पर कब्जा](definitions/capture_and_resistance.md#defc-s102-system-capture), और
   - [मंच परिवार, संवैधानिक](definitions/forums_and_routing.md#defa26-forum-family-constitutional).
 
 </details>

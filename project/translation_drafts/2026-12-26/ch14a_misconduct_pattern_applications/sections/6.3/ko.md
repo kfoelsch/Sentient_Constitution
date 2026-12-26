@@ -20,7 +20,7 @@
 - 함께 읽을 항목:
   - [절차적 공정성](definitions/community_and_fairness.md#defp-s31-procedural-fairness),
   - [다툴 수 있음](definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [체계 장악](definitions/capture_and_resistance.md#defc-s102-system-capture), and
+  - [체계 장악](definitions/capture_and_resistance.md#defc-s102-system-capture) 및
   - [심의기관 계열, 헌법](definitions/forums_and_routing.md#defa26-forum-family-constitutional).
 
 </details>

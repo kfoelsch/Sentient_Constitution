@@ -20,7 +20,7 @@
 - 併読：
   - [手続的公正](definitions/community_and_fairness.md#defp-s31-procedural-fairness),
   - [異議申立て可能性](definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [制度の取り込み](definitions/capture_and_resistance.md#defc-s102-system-capture), and
+  - [制度の取り込み](definitions/capture_and_resistance.md#defc-s102-system-capture)、および
   - [審理の場の類型、憲法](definitions/forums_and_routing.md#defa26-forum-family-constitutional).
 
 </details>

@@ -20,7 +20,7 @@
 - อ่านประกอบ:
   - [ความเป็นธรรมเชิงกระบวนการ](definitions/community_and_fairness.md#defp-s31-procedural-fairness),
   - [ความสามารถโต้แย้ง](definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [การครอบงำระบบ](definitions/capture_and_resistance.md#defc-s102-system-capture), and
+  - [การครอบงำระบบ](definitions/capture_and_resistance.md#defc-s102-system-capture) และ
   - [กลุ่มเวที รัฐธรรมนูญ](definitions/forums_and_routing.md#defa26-forum-family-constitutional).
 
 </details>

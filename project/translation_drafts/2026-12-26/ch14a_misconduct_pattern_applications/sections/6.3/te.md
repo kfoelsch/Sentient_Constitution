@@ -20,7 +20,7 @@
 - కలిపి చదవండి:
   - [ప్రక్రియ న్యాయం](definitions/community_and_fairness.md#defp-s31-procedural-fairness),
   - [సవాలు చేయగలగడం](definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [వ్యవస్థ స్వాధీనం](definitions/capture_and_resistance.md#defc-s102-system-capture), and
+  - [వ్యవస్థ స్వాధీనం](definitions/capture_and_resistance.md#defc-s102-system-capture) మరియు
   - [వేదిక కుటుంబం, రాజ్యాంగం](definitions/forums_and_routing.md#defa26-forum-family-constitutional).
 
 </details>
