@@ -3020,11 +3020,11 @@ members cannot be removed for their decisions, and they may not hold another pub
 
 [Source](../../core_07.000_independent_bodies.md#34-removal-seats-and-dual-roles)
 
-##### 3.5 Separation from Other Independent Bodies
+##### 3.5 Equal and Separate Bodies
 
-independent bodies share no decision-makers or money, none directs another, and none passes another personal data gathered for statistics, though each may use what the others publish.
+independent bodies work together as equals. None is above another or gives it orders. They share no decision-makers or money, and none passes another personal data gathered for statistics, though each may use what the others publish.
 
-[Source](../../core_07.000_independent_bodies.md#35-separation-from-other-independent-bodies)
+[Source](../../core_07.000_independent_bodies.md#35-equal-and-separate-bodies)
 
 ##### 3.6 Monitoring Its Own Work
 

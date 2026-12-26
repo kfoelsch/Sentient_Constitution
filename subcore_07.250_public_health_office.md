@@ -52,7 +52,7 @@ Subcore 7-Y is the constitutional owner of **population health monitoring and ea
   - offers every sentient mental health education (§9 *Mental Health Education*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies as an equal (§10 *Working with Other Bodies*); and
+  - works with other bodies (§10 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§11 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office watches, certifies, buys, prices, funds, teaches, and advises. It does not:

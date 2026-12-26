@@ -52,7 +52,7 @@ Subcore 7-Q is the constitutional owner of **public ecological baseline monitori
   - verifies real ecological survival outcomes and upholds fair-pay, voluntary conservation work (§6 *Ecological Integrity, Local Consultation, and Fair Work*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies as an equal (§7 *Working with Other Bodies*); and
+  - works with other bodies (§7 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office measures ecosystems and runs public restoration. It does not:
@@ -228,7 +228,7 @@ Every restoration project meets three substantive integrity floors:
 
 *In plain terms: the office coordinates with the Infrastructure Office on countercyclical timing, feeds ecological data to the Stewardship and Risk offices, and relies on independent audits and scientific evaluation.*
 
-The office works with other bodies as equals, in two groups.
+The office works with other bodies in the two groups below.
 
 #### 8.1 Risk and Restoration Work
 

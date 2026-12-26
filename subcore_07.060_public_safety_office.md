@@ -483,7 +483,7 @@ Safety inspections and danger stops belong to [Subcore 7-AA Public Inspection Of
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §7.3 The Offices](core_07.000_independent_bodies.md#73-the-offices) (7.000 §7.3).
-- Read with: [Chapter Seven §3.5 Separation from Other Independent Bodies](core_07.000_independent_bodies.md#35-separation-from-other-independent-bodies) (7.000 §3.5).
+- Read with: [Chapter Seven §3.5 Equal and Separate Bodies](core_07.000_independent_bodies.md#35-equal-and-separate-bodies) (7.000 §3.5).
 
 </details>
 
@@ -491,7 +491,7 @@ Safety inspections and danger stops belong to [Subcore 7-AA Public Inspection Of
 
 *In plain terms: the safety office counts, the risk office judges, and the statistics office keeps the general numbers. Each uses the others' published work, and none is under another.*
 
-The office works with other bodies as equals. The default for every public institution in [Subcore 4-B §5.5 Sharing between Public Institutions](subcore_04.020_data_governance_and_control.md#55-sharing-between-public-institutions) applies: other bodies may use its published statistics, and neither side passes the other identifiable data unless this Subcore says otherwise.
+The default for every public institution in [Subcore 4-B §5.5 Sharing between Public Institutions](subcore_04.020_data_governance_and_control.md#55-sharing-between-public-institutions) applies: other bodies may use its published statistics, and neither side passes the other identifiable data unless this Subcore says otherwise.
 
 <a id="91-risk-and-information-offices"></a>
 #### 9.1 Risk and Information Offices

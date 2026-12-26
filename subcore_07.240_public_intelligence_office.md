@@ -48,7 +48,7 @@ Subcore 7-X is the constitutional owner of **open-source intelligence assessment
   - protects the adopter's own sentients from its own reach (§6 *Protecting Sentients from Its Reach*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies as an equal (§7 *Working with Other Bodies*); and
+  - works with other bodies (§7 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office informs and advises. It does not:

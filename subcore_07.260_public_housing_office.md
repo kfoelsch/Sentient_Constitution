@@ -52,7 +52,7 @@ Subcore 7-Z is the constitutional owner of **the public watch over housing need,
   - closes homes that are too dangerous, and rules with a technical forum on whether homes in a place can last (§7 *Homes That Cannot Stay in Use*); and
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies as an equal (§8 *Working with Other Bodies*); and
+  - works with other bodies (§8 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§9 *Records, Audit, and Challenge*).
 
 **Out of scope:** Apart from the two powers in §7 (*Homes That Cannot Stay in Use*), the office measures, funds, arranges, and advises. It does not:
@@ -473,7 +473,7 @@ These powers protect sentients, and may never be used to clear them out:
 
 *In plain terms: one office writes the standards, one inspects, one watches health, and this one funds homes and arranges treatment. None is under another.*
 
-The office works with other bodies as an equal under the two subsections below.
+The office works with other bodies under the two subsections below.
 
 <a id="81-standards-safety-and-health"></a>
 #### 8.1 Standards, Safety, and Health

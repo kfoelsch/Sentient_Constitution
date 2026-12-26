@@ -49,7 +49,7 @@ Subcore 7-N is the constitutional owner of the **public pay schedule**, the **ou
   - holds deferred rewards until outcomes are known (§6 *Deferred Rewards*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies as an equal (§7 *Working with Other Bodies*); and
+  - works with other bodies (§7 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Who it covers:** every decision seat and staff role of a public institution, as [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover) defines public institution, including members of the Public Backup Office's reserve corps when they answer a call.

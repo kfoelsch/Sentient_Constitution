@@ -52,7 +52,7 @@ Subcore 7-S is the constitutional owner of **proactive public technical standard
   - lets adopters open additional technical divisions under the same constitutional safeguards without amendment (§6 *Extensible Technical Divisions*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies as an equal (§7 *Working with Other Bodies*); and
+  - works with other bodies (§7 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office writes open technical standards and verifies technical data. It does not:
@@ -224,7 +224,7 @@ An adopter's assembly (or the office on a published risk-backed proposal approve
 
 *In plain terms: this office supplies open standards and design checks to the infrastructure, ecology, and contracting offices, and shares safety, research, and risk data across the oversight ecosystem.*
 
-The office works with other bodies as an equal under the two subsections below.
+The office works with other bodies under the two subsections below.
 
 <a id="71-what-gets-built-and-bought"></a>
 #### 7.1 What Gets Built and Bought

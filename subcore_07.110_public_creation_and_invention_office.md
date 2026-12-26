@@ -261,7 +261,7 @@ To administer [Article XXIII-G](core_04.030_rights_part_d.md#article-xxiii-g-ope
 
 *In plain terms: this office coordinates with the stewardship, research evaluation, audit, and system-certification bodies where their work meets, while staying independent of all of them.*
 
-The offices are equals, none is under another, and each Independent Body among them is kept apart from this office under *Apart from other Independent Bodies* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent):
+The office works with these bodies, and with the Independent Bodies among them on the terms of [Chapter Seven §3.5 Equal and Separate Bodies](core_07.000_independent_bodies.md#35-equal-and-separate-bodies):
 
 - **The Public Stewardship Office:** [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) may fund prizes, direct rewards, pooled access, or public buyouts for survival-critical, standards-like, or foundational domains under **Article XXIII-F** (*Inventions, Processes, and Functional Systems*).
   - **Recorded here:** this office records any resulting public-access conversion in the registry.

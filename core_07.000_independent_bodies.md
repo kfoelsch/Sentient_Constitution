@@ -213,19 +213,23 @@ Once seated, an Independent Body's decision-makers are protected and kept free o
 - **Seats:** it publishes a seat map that places all four seats under [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) and [Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) for each of its materially binding acts.
 - **No dual roles:** under [Chapter Two §17.8 One Public Primary Role](core_02.050_governance_incentive_application.md#178-one-public-primary-role), no holder of a decision seat in the body may at the same time hold a Primary Role in another public institution, and never in a body it funds, checks, or measures, or hold a [material stake](core_00.000_preamble.md#material-stake) in a matter before it. No one may at the same time hold a seat in the Independent Body and a seat in any assembly, executive, or forum whose members are elected or drawn by that body.
 
-<a id="35-separation-from-other-independent-bodies"></a>
-#### 3.5 Separation from Other Independent Bodies
+<a id="35-equal-and-separate-bodies"></a>
+#### 3.5 Equal and Separate Bodies
 
-*In plain terms: independent bodies share no decision-makers or money, none directs another, and none passes another personal data gathered for statistics, though each may use what the others publish.*
+*In plain terms: independent bodies work together as equals. None is above another or gives it orders. They share no decision-makers or money, and none passes another personal data gathered for statistics, though each may use what the others publish.*
 
-Each Independent Body is separate from every other, so that none can bend another's work, and a designating text need not list the bodies it is kept apart from:
+Independent Bodies work with one another as equals. None ranks above another, whatever its size, budget, or subject, and a designating text need not repeat this. Where one body's duty is to check, inspect, or fund another, it uses only the powers its own rules give it for that duty, and gains no other say over that body. If two bodies disagree and cannot settle it, each publishes its reasons, and a forum decides any question of duty or power between them.
 
-- **Own seats:** each has its own competency gate, pool, and draw, and *No dual roles* in [§3.4 Removal, Seats, and Dual Roles](#34-removal-seats-and-dual-roles) bars holding a decision seat in one and a Primary Role in another;
-- **Own money:** each has its own funding floor and reserve under [§4 Protected Funding](#4-protected-funding). None sets, reduces, delays, or attaches conditions to another's funding, and a body that pays another does so only by the published formula under *Own track* in [§4 Protected Funding](#4-protected-funding);
-- **No direction either way:** none directs another's methods, records, findings, warnings, ratings, or releases;
-- **No personal data across:** personal data that a body collected for statistics, research, or a census never passes to another body. Other personal data passes only under *Not passed on* in [§6.1 Information Handling and Privacy](#61-information-handling-and-privacy), and each such transfer is logged;
-- **Published work is open:** each may use what another publishes, such as its statistics, ratings, registers, and methods. That use gives it no say over that work; and
-- **Separate when shared:** where [§3.8 Scaling and Shared Bodies](#38-scaling-and-shared-bodies) lets a small adopter share buildings, clerks, or systems between bodies, each still keeps its own decision seats, competency gate, funding floor, and release calendar, and the data rules above still hold.
+Each Independent Body is also separate from every other, so that none can bend another's work, and a designating text need not list the bodies it is kept apart from:
+
+- **Kept apart:**
+  - **Own seats:** each has its own competency gate, pool, and draw, and *No dual roles* in [§3.4 Removal, Seats, and Dual Roles](#34-removal-seats-and-dual-roles) bars holding a decision seat in one and a Primary Role in another;
+  - **Own money:** each has its own funding floor and reserve under [§4 Protected Funding](#4-protected-funding). None sets, reduces, delays, or attaches conditions to another's funding, and a body that pays another does so only by the published formula under *Own track* in [§4 Protected Funding](#4-protected-funding); and
+  - **Separate when shared:** where [§3.8 Scaling and Shared Bodies](#38-scaling-and-shared-bodies) lets a small adopter share buildings, clerks, or systems between bodies, each still keeps its own decision seats, competency gate, funding floor, and release calendar, and the data rules below still hold; and
+- **What passes between them:**
+  - **No direction either way:** none directs another's methods, records, findings, warnings, ratings, or releases;
+  - **No personal data across:** personal data that a body collected for statistics, research, or a census never passes to another body. Other personal data passes only under *Not passed on* in [§6.1 Information Handling and Privacy](#61-information-handling-and-privacy), and each such transfer is logged; and
+  - **Published work is open:** each may use what another publishes, such as its statistics, ratings, registers, and methods. That use gives it no say over that work.
 
 <a id="36-monitoring-its-own-work"></a>
 #### 3.6 Monitoring Its Own Work

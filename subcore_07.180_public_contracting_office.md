@@ -52,7 +52,7 @@ Subcore 7-R is the constitutional owner of **open public bidding rules**, the **
   - sets standard outcome-based performance incentive templates and change-order discipline (§6 *Performance Incentives and Change-Order Discipline*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies as an equal (§7 *Working with Other Bodies*); and
+  - works with other bodies (§7 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office runs fair bidding and tracks contractor performance. It does not:

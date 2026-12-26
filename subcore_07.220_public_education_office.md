@@ -48,7 +48,7 @@ Subcore 7-V is the constitutional owner of **public learning guidance**, **publi
   - keeps each learner's record of competencies shown, under the learner's control (§6 *The Learner's Record*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies as an equal (§7 *Working with Other Bodies*); and
+  - works with other bodies (§7 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office offers guidance and tests. It does not:

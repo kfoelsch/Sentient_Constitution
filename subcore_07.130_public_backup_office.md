@@ -46,7 +46,7 @@ Subcore 7-M is the constitutional owner of the **reserve corps**, the **cross-tr
   - helps institutions keep their handover lines ready (§6 *Readiness Support*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies as an equal (§7 *Working with Other Bodies*); and
+  - works with other bodies (§7 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office supplies help. It does not:

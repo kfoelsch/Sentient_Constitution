@@ -261,7 +261,7 @@ To enforce [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.0
 
 *In plain terms: this office links forums, enforcement, audit, and domain remedy bodies together cleanly while staying independent of every one of them.*
 
-The offices are equals, and none is under another:
+The office works with these bodies as follows:
 
 - **Chapter Seventeen forums:** forums issue remedy and lock orders and decide every restoration petition. This office administers post-order delivery and supplies neutral completion-verification files without directing forum outcomes.
 - **Enforcement and safety data:**

@@ -49,7 +49,7 @@ Subcore 7-U is the constitutional owner of the **custody of every Independent Bo
   - releases reserve funds to a body by rule (§6 *Releasing Funds*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies as an equal (§7 *Working with Other Bodies*); and
+  - works with other bodies (§7 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office holds and pays out money it does not own. It does not:

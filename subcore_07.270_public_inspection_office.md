@@ -49,7 +49,7 @@ Subcore 7-AA is the constitutional owner of **safety inspections** and **danger 
   - [§6 Findings and Follow-Up](#6-findings-and-follow-up): publishes findings and follows them up; and
   - [§7 Danger Stops](#7-danger-stops): stops an immediate danger until it is made safe; and
 - **Its bounds:**
-  - [§8 Working with the Other Offices](#8-working-with-the-other-offices): works with other bodies as an equal; and
+  - [§8 Working with the Other Offices](#8-working-with-the-other-offices): works with other bodies; and
   - [§9 Records, Audit, and Challenge](#9-records-audit-and-challenge): keeps a public trail and can be audited and challenged.
 
 **Out of scope:** The office inspects for safety. It does not:
@@ -111,7 +111,7 @@ Without inspections, a danger is found only once someone is hurt or speaks up. T
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
-- Read with: [Chapter Seven §3.5 Separation from Other Independent Bodies](core_07.000_independent_bodies.md#35-separation-from-other-independent-bodies) (7.000 §3.5).
+- Read with: [Chapter Seven §3.5 Equal and Separate Bodies](core_07.000_independent_bodies.md#35-equal-and-separate-bodies) (7.000 §3.5).
 
 </details>
 
@@ -333,7 +333,7 @@ The kind of danger decides which forum reviews a stop, and the size of the dange
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §7.3 The Offices](core_07.000_independent_bodies.md#73-the-offices) (7.000 §7.3).
-- Read with: [Chapter Seven §3.5 Separation from Other Independent Bodies](core_07.000_independent_bodies.md#35-separation-from-other-independent-bodies) (7.000 §3.5).
+- Read with: [Chapter Seven §3.5 Equal and Separate Bodies](core_07.000_independent_bodies.md#35-equal-and-separate-bodies) (7.000 §3.5).
 
 </details>
 
@@ -341,7 +341,7 @@ The kind of danger decides which forum reviews a stop, and the size of the dange
 
 *In plain terms: when someone reports a danger that cannot wait, the inspectors hear of it at once, because the system sends it and no one has to decide to. They get the place and the danger, and not the name.*
 
-The office works with other bodies as an equal. No other office directs an inspection, a finding, or a danger stop.
+No other office directs an inspection, a finding, or a danger stop.
 
 <a id="81-the-automatic-handoff"></a>
 #### 8.1 The Automatic Handoff
