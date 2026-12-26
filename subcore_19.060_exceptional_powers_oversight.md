@@ -227,6 +227,7 @@ The panel watches and reports; it does not command:
 Intrusive steps are approved on these terms:
 
 - **Who approves:** a covert or intrusive measure, a detention beyond the first hours, and any use of force that is planned rather than immediate is authorized in advance by a forum, never by the covered body or its commanding authority;
+  - **Searches and seizures:** entering a home, or searching or taking what belongs to a sentient, also meets [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*);
 - **What the request shows:** each request shows the facts, the authority, why less intrusive means will not do, how long the measure lasts, and who it reaches;
 - **Emergencies:** where delay would defeat the purpose, the body may act first only as **Article XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*)-E (*Safeguards on Covert Measures*) allows, and the measure ends unless a forum confirms it within the prompt-review window; and
 - **Repeated emergencies:** where a body's emergency uses are found unjustified, or rise out of control on its charts under §13 (*Statistical Process Control*), the oversight panel publishes the finding and the body may not act first until a forum restores the shortcut.

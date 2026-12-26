@@ -269,6 +269,7 @@ The SEO must follow [Subcore 19-C §6.4 Safe Follow-Up and Independent Checks](s
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
+- Upstream: [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*).
 - Upstream: [Chapter Thirteen §5 Enforcement Realism and Remedy Systems](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems).
 - Read with: [Subcore 19-B §3 Money, Assets, and Seizure](subcore_19.020_special_enforcement_procedure.md#3-money-assets-and-seizure).
 

@@ -78,6 +78,7 @@ The guarantees in Subcore 19-A hold only if the steps that carry them out hold t
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
+- Upstream: [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*).
 - Upstream: [Subcore 19-A §4 Money, Assets, and Seizure](subcore_19.010_special_enforcement.md#4-money-assets-and-seizure).
 - Read with: [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority).
 

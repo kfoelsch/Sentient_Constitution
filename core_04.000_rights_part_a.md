@@ -214,6 +214,7 @@ Unless a more specific article supplies a different rule, recurring issues route
 
 **Verification and remedy**
 - **Audit records and independent verification** — **Article XVIII** (*Audit, Transparency, and Independent Verification*) with **Subcores 3-A to 3-C**
+- **Searches, seizures, and inspections** — [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*) protects sentients and bounds every power to enter, search, or take; [Article XVIII-E](core_04.030_rights_part_d.md#article-xviii-e-inspection-of-institutions-and-systems) (*Inspection of Institutions and Systems*) states what may be inspected in an institution or system
 - **Challenge, review, and proportionate remediation** — **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*); Chapter Three (*Redress and Remediation*)
 
 **Disputes and timely process**

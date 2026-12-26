@@ -457,7 +457,7 @@ No one can steer or predict which places are inspected:
 <a id="83-entry-and-its-limits"></a>
 #### 8.3 Entry and Its Limits
 
-An inspector may enter to look for danger, within the limits below.
+An inspector may enter an institution's workplace to look for danger under [Article XVIII-E](core_04.030_rights_part_d.md#article-xviii-e-inspection-of-institutions-and-systems) (*Inspection of Institutions and Systems*), within the limits below.
 
 <a id="831-where-an-inspector-may-enter"></a>
 ##### 8.3.1 Where an Inspector May Enter
@@ -465,7 +465,7 @@ An inspector may enter to look for danger, within the limits below.
 Entry depends on the kind of place:
 
 - **Workplaces and public places:** an inspector may enter at reasonable times, with or without notice, and at any time on a credible report of immediate danger.
-- **Homes:** an inspector enters a home only with the consent of a sentient who lives there, on a forum's order, or where a life is in immediate danger. Work done in a home does not open the rest of the home.
+- **Homes:** an inspector enters a home only on one of the three search grounds in [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*): consent, a forum's approval in advance, or an immediate danger of death or serious injury. Work done in a home does not open the home.
 
 <a id="832-how-an-inspector-acts"></a>
 ##### 8.3.2 How an Inspector Acts
