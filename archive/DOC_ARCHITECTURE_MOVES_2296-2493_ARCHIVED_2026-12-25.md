@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2492
+# Archived doc_architecture move history: moves 2296–2493
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -498,3 +498,14 @@ No limit was dropped. Committed.
 **Two thousand four hundred and ninety-first move (Require the full sign-off table after each sign-off, custodian, asked in session, 2026-12-25, rule change).** SIGN-OFF-MERGE-01 already asked for the custodian sign-off status after the merge but did not say what it holds. It now requires the full table that `make custodian-signoff-audit` prints, by layer with the total, in place of a one-line summary. The merge note in [AGENTS.md](../AGENTS.md) matches. No corpus text changed.
 
 **Two thousand four hundred and ninety-second move (Draft Chapter Twelve violation consequences, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings chapter, 1, 2, 3, 3.1, 3.1.1, 3.1.2, 3.1.3, 3.1.4 of [Chapter Twelve violation consequences](../project/translation_drafts/2026-12-25/ch12_violation_consequences/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand four hundred and ninety-third move (Speed up regression checks and CI, custodian, asked in session, 2026-12-25, tooling only).** Sped up `make regression` and the Checks workflow without weakening any audit:
+- `Makefile` moves the gate list into `REGRESSION_TARGETS`, delegates `make regression` to parallel `tools/audit_report.py --root . --no-refresh` (keeping `make regression-serial` for sequential runs), and splits `sync-local-test` out of `audit-report-test` (registered in `tools/architecture/audit_registry.json`).
+- `.github/workflows/checks.yml` runs `tools/audit_report.py --root . --no-refresh --jobs "$(nproc)"` once and reuses its report on failure instead of re-running the suite.
+- `tools/audit_report.py` defaults `--jobs` to `min(os.cpu_count() or 4, 8)`, schedules slowest targets first, avoids re-running `ai-manifest-validate` after `--refresh`, and sets `AUDIT_REPORT_SKIP_LIVE_REPO_TESTS=1` for `-test` targets whose live audit is already running in the same pass (`test_external_link_audit.py`, `test_section_label_anchor_audit.py`, `test_fossil_anchor_audit.py`, `test_steward_door_lockstep_audit.py` still run their live-repo tests standalone).
+- `tools/validate_ai_manifests.py` runs its five manifest generators in parallel.
+- `tools/external_link_audit.py` excludes `project/translation_drafts/` and prunes excluded directories during `os.walk`; `tools/test_steward_door_lockstep_audit.py` ignores `translation_drafts` in its `shutil.copytree` fixture.
+- `tools/lexical_vocabulary_audit.py` caches unfenced lines per file, pre-compiles repeated substitutions, short-circuits scanners on file/line keywords, and prunes `project/translation_drafts/` when scanning extra files (dropping from ~16.1 s to ~2.6 s).
+- `tools/test_sync_local.py` clones its base git fixture once into a cached template and copies it per test.
+
+No corpus text or audit rules changed.

@@ -22,7 +22,7 @@ Subcore 12-B protective containment and stasis is fully drafted in [Subcore 12-B
 
 Subcore 12-C consequence orders and dissolution is fully drafted in [Subcore 12-C consequence orders and dissolution](2026-12-25/ch12c_consequence_orders_dissolution/README.md).
 
-Chapter Fourteen anti-constitutional misconduct designation is partially drafted in [Chapter Fourteen anti-constitutional misconduct designation](2026-12-26/ch14_anti_constitutional_misconduct_designation/README.md).
+Chapter Fourteen anti-constitutional misconduct designation is fully drafted in [Chapter Fourteen anti-constitutional misconduct designation](2026-12-26/ch14_anti_constitutional_misconduct_designation/README.md).
 
 Chapter Thirteen final effect restoration and enforcement is fully drafted in [Chapter Thirteen final effect restoration and enforcement](2026-12-25/ch13_final_effect_restoration_enforcement/README.md).
 
