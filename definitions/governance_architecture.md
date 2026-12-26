@@ -868,8 +868,10 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 
 - **What it is**
   - **In scope:**
-    - **Covers:** A report or sign, stating its basis, that a category named in [Subcore 4-F §3 Integrity Trigger Categories](../subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories) has occurred in or around a covered body: for example corruption, fraud, self-dealing, capture of a procurement or an assurance, suppression of a report, a concealed conflict or influence contact, an offer or acceptance of benefit, funding steering, or fabricated or inauthentic voices. Anyone may raise one.
-    - **Rule:** Identify a report or sign with a stated basis in a Subcore 4-F trigger category.
+    - **Covers:** A report or sign, stating its basis, that one of these has occurred. Anyone may raise one:
+      - **In or around a covered body:** a category named in [Subcore 4-F §3 Integrity Trigger Categories](../subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories), for example corruption, fraud, self-dealing, capture of a procurement or an assurance, pretextual removal, suppression of a report, a threat, a concealed conflict or influence contact, an offer or acceptance of benefit, funding steering, or fabricated or inauthentic voices; or
+      - **In any body:** an act that another provision of this Constitution expressly names as an integrity trigger.
+    - **Rule:** Identify a report or sign with a stated basis in a Subcore 4-F trigger category or an expressly named trigger.
     - **Not a defense:** A trigger is not a verified violation finding or misconduct designation.
   - **Out of scope:** A trigger is not a verified violation finding, a violation Standing Record, or an anti-constitutional-misconduct designation. A disagreement with a decision, a complaint without a stated basis, or volume of complaint is not by itself a trigger.
   - **Depends on:**

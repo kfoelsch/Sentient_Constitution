@@ -1,0 +1,23 @@
+<!-- locale: mr -->
+<!-- source-file-sha256: 4a3e6f7c8aaa6fca7f25228f78a1c47eae1da4619e7437e114749a367da0d0ef -->
+<!-- canonical-section-sha256: 653fb23165261b637c0223283443dce20406f7ff3ba7fa3d814286b79b5d8366 -->
+<!-- source-title: 5.5 Timely Implementation -->
+<!-- source-anchor: #55-timely-implementation -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="55-timely-implementation"></a>
+#### 5.5 वेळेवर अंमलबजावणी
+
+निवारणाची सुरुवात, सुधारणेचे टप्पे, कुलूप पुनरावलोकन व पुनर्मूल्यांकन यांनी [समयोचितता](definitions/apex_timeliness_leg.md#timeliness-constitutional), [प्रकरण सतरा §5 वेळेवर निराकरण, महत्त्वाचे स्तर व विलंबविरोधी शिस्त](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) व **अनुच्छेद XXX-C** (*वेळेवर निराकरण आणि विलंबविरोधी किमान पातळी*) पूर्ण करावेत. हानी वाढवणारा, अपूर्तता लपवणारा किंवा पुनरावलोकन निष्फळ करणारा विलंब प्रश्न 3 साठी नवे पडताळलेले तथ्य आहे आणि मूळ उपगाभा 10-D गट न बदलता वाढीव संरक्षणांना आधार देऊ शकतो.
+
+संवेदनशील जीव हक्क व स्थायी परिणाम लागू करू शकतात, पडताळू शकतात, प्रत्यक्ष दुरुस्तीस निधी देऊ शकतात, वेळेवर पुनरावलोकन मिळवू शकतात आणि कार्यात्मकदृष्ट्या जबाबदार घटकांविरुद्ध कर्तव्ये राबवू शकतात तेव्हाच ते खरे ठरतात.
+
+<a id="11-named-applications"></a>
+
+---
+
+*सोडवलेली उदाहरणे (नवा नियम जोडत नाहीत):* [CJS-14.105 अनुप्रयोग उदाहरणे](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §10 प्रश्न 3 मार्गनिर्धारण नमुने](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
+
+**मागील फाइल:** [subcore_12.030_consequence_orders_dissolution.md](subcore_12.030_consequence_orders_dissolution.md)
+
+**पुढील फाइल:** [subcore_13.010_cross_adopter_checks_remedy_durability.md](subcore_13.010_cross_adopter_checks_remedy_durability.md)

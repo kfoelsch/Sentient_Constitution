@@ -14,7 +14,17 @@ Chapter Eleven contribution consequences is fully drafted in [Chapter Eleven con
 
 Subcore 11-A recency and competency clearance is fully drafted in [Subcore 11-A recency and competency clearance](2026-12-25/ch11a_recency_competency_clearance/README.md).
 
-Chapter Twelve violation consequences is partially drafted in [Chapter Twelve violation consequences](2026-12-25/ch12_violation_consequences/README.md).
+Chapter Twelve violation consequences is fully drafted in [Chapter Twelve violation consequences](2026-12-25/ch12_violation_consequences/README.md).
+
+Subcore 12-A special locks is fully drafted in [Subcore 12-A special locks](2026-12-25/ch12a_special_locks/README.md).
+
+Subcore 12-B protective containment and stasis is fully drafted in [Subcore 12-B protective containment and stasis](2026-12-25/ch12b_protective_containment_and_stasis/README.md).
+
+Subcore 12-C consequence orders and dissolution is fully drafted in [Subcore 12-C consequence orders and dissolution](2026-12-25/ch12c_consequence_orders_dissolution/README.md).
+
+Chapter Thirteen final effect restoration and enforcement is fully drafted in [Chapter Thirteen final effect restoration and enforcement](2026-12-25/ch13_final_effect_restoration_enforcement/README.md).
+
+Subcore 13-A cross-adopter checks and remedy durability is fully drafted in [Subcore 13-A cross-adopter checks and remedy durability](2026-12-25/ch13a_cross_adopter_checks_remedy_durability/README.md).
 
 ## Chapter Eleven current-source pass (2026-12-25)
 

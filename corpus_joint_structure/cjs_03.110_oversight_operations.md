@@ -1078,7 +1078,7 @@ Shared anti-capture control stack
 *In plain terms: where corruption, fraud, self-dealing, procurement or assurance capture, concealed-interest abuse, retaliation-linked concealment, or similar failures could materially affect implementation, the owner text must map controls, protect intake and evidence, and assign accountable response duties.*
 
 - **What it is**
-  - **In scope:** Where corruption, fraud, self-dealing, procurement capture, assurance capture, concealed-interest abuse, retaliation-linked concealment, or comparable integrity failure could materially affect implementation duties, the relevant owner text must maintain a risk-scoped control map, sensitive-activity controls, protected intake, evidence custody, and accountable response duties.
+  - **In scope:** Where corruption, fraud, self-dealing, procurement capture, assurance capture, concealed-interest abuse, retaliation-linked concealment, or comparable integrity failure could materially affect implementation duties, the relevant owner text must maintain a risk-scoped control map, sensitive-activity controls, protected intake, evidence custody, and accountable response duties. It carries out the integrity control map of [Subcore 4-F §3.3 Integrity Control Map](../subcore_04.060_integrity_triggers_enforcement.md#33-integrity-control-map) and does not narrow it.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in shared anti-capture control stack.
 <a id="shared-anti-capture-control-stack-a"></a>
 - **How to measure and assess**
