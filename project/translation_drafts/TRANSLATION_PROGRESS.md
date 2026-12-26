@@ -22,6 +22,8 @@ Subcore 12-B protective containment and stasis is fully drafted in [Subcore 12-B
 
 Subcore 12-C consequence orders and dissolution is fully drafted in [Subcore 12-C consequence orders and dissolution](2026-12-25/ch12c_consequence_orders_dissolution/README.md).
 
+Chapter Eighteen assemblies is partially drafted in [Chapter Eighteen assemblies](2026-12-26/ch18_assemblies/README.md).
+
 Chapter Seventeen forum families, escalation, timely resolution, and support is fully drafted in [Chapter Seventeen forum families, escalation, timely resolution, and support](2026-12-26/ch17_forum_families_escalation_timeliness_support/README.md).
 
 Subcore 17-A shared technical standards is fully drafted in [Subcore 17-A shared technical standards](2026-12-26/ch17a_shared_technical_standards/README.md).
