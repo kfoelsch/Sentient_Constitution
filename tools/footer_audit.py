@@ -117,6 +117,7 @@ CORE_CHAIN = (
     "subcore_07.300_public_market_integrity_office.md",
     "subcore_07.310_public_data_protection_office.md",
     "subcore_07.320_public_support_and_care_office.md",
+    "subcore_07.330_public_labor_office.md",
     "core_08.000_system_alignment_certification_evaluation.md",
     "subcore_08.010_system_classification.md",
     "subcore_08.020_system_alignment_certification_evaluation.md",

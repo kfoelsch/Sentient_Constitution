@@ -55,7 +55,7 @@ Subcore 7-AF is the constitutional owner of **survival-floor delivery**, **care 
 **Out of scope:** The office delivers support and care entitlements. It does not:
 
 - **Punish or separate families:** remove a developing sentient from a home or condition basic survival support on behavioral surveillance, moral tests, or forced institutionalization;
-- **Police employers:** inspect private workplaces for wage or labor violations, which belongs to an independent labor office;
+- **Police employers:** inspect private workplaces for wage or labor violations, which belongs to the [Subcore 7-AG Public Labor Office](subcore_07.330_public_labor_office.md#subcore-7-ag-public-labor-office);
 - **Run clinical care or own housing:** deliver clinical healthcare (`7-Y`) or act as a landlord (`7-Z`); or
 - **Set tax rates:** enact taxes or alter statutory benefit formulas beyond published cost-of-living adjustments.
 
@@ -310,4 +310,4 @@ A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading 
 
 **Previous file:** [subcore_07.310_public_data_protection_office.md](subcore_07.310_public_data_protection_office.md)
 
-**Next file:** [core_08.000_system_alignment_certification_evaluation.md](core_08.000_system_alignment_certification_evaluation.md)
+**Next file:** [subcore_07.330_public_labor_office.md](subcore_07.330_public_labor_office.md)

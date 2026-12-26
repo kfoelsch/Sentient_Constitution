@@ -76,6 +76,6 @@ Certification findings and system operation may supply facts to Standing Records
 
 ---
 
-**Previous file:** [subcore_07.320_public_support_and_care_office.md](subcore_07.320_public_support_and_care_office.md)
+**Previous file:** [subcore_07.330_public_labor_office.md](subcore_07.330_public_labor_office.md)
 
 **Next file:** [subcore_08.010_system_classification.md](subcore_08.010_system_classification.md)
