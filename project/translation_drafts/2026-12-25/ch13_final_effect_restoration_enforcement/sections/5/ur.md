@@ -8,7 +8,7 @@
 <a id="5-enforcement-realism-and-remedy-systems"></a>
 ### 5. نفاذ کی حقیقت پسندی اور ازالے کے نظام
 
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [تلافی کے نظام اور ادارہ جاتی داد رسی کی صلاحیت](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+<strong><span style="color: #2563eb;">عمل درآمد:</span></strong> [تلافی کے نظام اور ادارہ جاتی داد رسی کی صلاحیت](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
 
 *سادہ الفاظ میں، قائمہ نتائج اور ازالہ تبھی شمار ہوتے ہیں جب حقیقی ادارے انہیں فراہم کر سکیں۔ یہ حصہ [باب دوم §6.1 اصلاح اور تلافی](core_02.000_values_principles.md#61-correction-and-remedy) کا اصول اس نظام پر لاگو کرتا ہے۔ روزمرہ عملے، مالیات، زیر التوا کام اور جانشینی کے قواعد اداروں کی سطح میں ہیں۔*
 

@@ -8,7 +8,7 @@
 <a id="5-enforcement-realism-and-remedy-systems"></a>
 ### 5. 집행 실효성과 구제 체계
 
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [구제 체계와 기관의 구제 역량](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+<strong><span style="color: #2563eb;">이행:</span></strong> [구제 체계와 기관의 구제 역량](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
 
 *쉽게 말해 지위상 결과와 구제는 실제 기관이 실행할 수 있을 때만 의미가 있다. 이 절은 [제2장 §6.1 시정과 구제](core_02.000_values_principles.md#61-correction-and-remedy)의 원칙을 그 체계에 적용한다. 일상 인력, 자금, 적체, 승계 규칙은 기관 계층에 있다.*
 
@@ -22,7 +22,7 @@
   - 후속 이행을 감시한다.
   - 보호 조치를 집행한다.
   - 잠금을 심사한다.
-- **함께 읽기:** **Article XVII-B** (*피해 구제와 구제받을 권리*), 포럼 감독에 관해서는 [제16장](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases).
+- **함께 읽기:** **제XVII-B조** (*피해 구제와 구제받을 권리*), 포럼 감독에 관해서는 [제16장](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases).
 
 결과가 서류에만 존재하면 지위 통합은 실패한다. 채택자는 다음을 적시에 수행할 실질 역량을 유지해야 한다.
 

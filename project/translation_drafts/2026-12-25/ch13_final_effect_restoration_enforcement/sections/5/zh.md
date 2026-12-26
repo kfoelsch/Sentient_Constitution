@@ -8,7 +8,7 @@
 <a id="5-enforcement-realism-and-remedy-systems"></a>
 ### 5. 执行实效与救济系统
 
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [救济系统与机构救济能力](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+<strong><span style="color: #2563eb;">实施：</span></strong> [救济系统与机构救济能力](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
 
 *简言之，只有实际机构能够落实，地位后果和补救才有意义。本节将[第二章 §6.1 纠正与救济](core_02.000_values_principles.md#61-correction-and-remedy)原则用于该机制。日常人员、资金、积案及继任规则属于机构层。*
 

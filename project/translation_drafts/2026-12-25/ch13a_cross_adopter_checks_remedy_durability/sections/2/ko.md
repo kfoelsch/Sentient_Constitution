@@ -28,7 +28,7 @@
     - [책임성](definitions/apex_accountability_leg.md#accountability): 검증된 잠금과 구제는 책임 주체를 따라 경계를 넘는다.
     - [감독](definitions/apex_oversight_leg.md#oversight): 신뢰 결정을 공개하며 기술 조언에서 벗어나면 강화된 심사를 받는다.
     - [적시성](definitions/apex_timeliness_leg.md#timeliness): 구제 체계에는 등급별 기간을 지킬 인력과 자금이 있어야 한다.
-    - [두 헌법적 목표](core_00.000_preamble.md#two-constitutional-aims): 이 파일이 이바지하는 두 목표.
+  - [두 헌법적 목표](core_00.000_preamble.md#two-constitutional-aims): 이 파일이 이바지하는 두 목표.
     - [번영](core_00.000_preamble.md#flourishing): 피해는 처벌에 그치지 않고 복구되며 비공개 데이터는 비공개로 남는다.
     - [연속성](core_00.000_preamble.md#continuity): 구제 역량은 지속되며 채택자들은 협력하고 나중에 합칠 수 있다.
 - 제2장 원칙:

@@ -28,7 +28,7 @@
     - [问责](definitions/apex_accountability_leg.md#accountability)：经核实的锁定和救济随责任者跨界。
     - [监督](definitions/apex_oversight_leg.md#oversight)：公布信任决定，偏离技术建议须受加强审查。
     - [及时性](definitions/apex_timeliness_leg.md#timeliness)：救济系统须有人员和资金满足各档时限。
-    - [两项宪法目标](core_00.000_preamble.md#two-constitutional-aims)：本文件服务的两个目标。
+  - [两项宪法目标](core_00.000_preamble.md#two-constitutional-aims)：本文件服务的两个目标。
     - [繁荣](core_00.000_preamble.md#flourishing)：伤害得到修复，惩罚并非唯一措施，私人数据保持私密。
     - [延续](core_00.000_preamble.md#continuity)：救济能力持续，采用者可合作并在日后合并。
 - 第二章原则：

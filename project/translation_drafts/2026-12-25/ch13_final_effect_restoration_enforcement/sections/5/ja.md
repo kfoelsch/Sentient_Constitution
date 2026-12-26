@@ -8,7 +8,7 @@
 <a id="5-enforcement-realism-and-remedy-systems"></a>
 ### 5. 執行の実効性と救済制度
 
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [救済制度と機関の救済能力](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+<strong><span style="color: #2563eb;">実施：</span></strong> [救済制度と機関の救済能力](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
 
 *平たく言えば、地位上の帰結と救済は現実の機関が実行できて初めて意味を持つ。本節は[第2章 §6.1 是正と救済](core_02.000_values_principles.md#61-correction-and-remedy)の原則をその仕組みに適用する。日々の人員、資金、滞留案件、承継の規則は機関の層にある。*
 
@@ -22,7 +22,7 @@
   - 履行を監視する。
   - 保護措置を執行する。
   - ロックを審査する。
-- **併読：** **Article XVII-B**（*救済と是正を受ける権利*）、およびフォーラム監督について[第16章](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)。
+- **併読：** **第XVII-B条**（*救済と是正を受ける権利*）、およびフォーラム監督について[第16章](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)。
 
 帰結が紙上だけなら地位統合は失敗する。採用者は適時に次を行う実務能力を維持しなければならない。
 

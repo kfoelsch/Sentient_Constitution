@@ -8,7 +8,7 @@
 <a id="5-enforcement-realism-and-remedy-systems"></a>
 ### 5. Реалистичность исполнения и системы возмещения
 
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [Системы возмещения и институциональная способность к восстановлению](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+<strong><span style="color: #2563eb;">Реализация:</span></strong> [Системы возмещения и институциональная способность к восстановлению](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
 
 *Проще говоря, последствия статуса и возмещение значимы лишь при возможности их осуществления реальными учреждениями. Здесь принцип [Глава Вторая §6.1 Исправление и возмещение](core_02.000_values_principles.md#61-correction-and-remedy) применяется к этим механизмам. Текущие правила кадров, финансирования, очередей и преемства относятся к институциональному уровню.*
 

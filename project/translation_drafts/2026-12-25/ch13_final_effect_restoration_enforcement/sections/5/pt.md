@@ -8,7 +8,7 @@
 <a id="5-enforcement-realism-and-remedy-systems"></a>
 ### 5. Realismo da aplicação e sistemas de reparação
 
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [Sistemas de reparação e capacidade institucional de reparação](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+<strong><span style="color: #2563eb;">Implementação:</span></strong> [Sistemas de reparação e capacidade institucional de reparação](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
 
 *Em termos simples, consequências de situação e reparação só contam se instituições reais puderem entregá-las. Esta seção aplica o princípio de [Capítulo Dois §6.1 Correção e reparação](core_02.000_values_principles.md#61-correction-and-remedy) a esses mecanismos. Regras diárias de pessoal, financiamento, atrasos e sucessão pertencem à camada institucional.*
 

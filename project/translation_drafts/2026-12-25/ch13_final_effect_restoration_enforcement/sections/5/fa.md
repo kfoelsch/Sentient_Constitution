@@ -8,7 +8,7 @@
 <a id="5-enforcement-realism-and-remedy-systems"></a>
 ### 5. واقع‌گرایی اجرا و نظام‌های جبران
 
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [سامانه‌های جبران و ظرفیت نهادی دادخواهی](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+<strong><span style="color: #2563eb;">اجرا:</span></strong> [سامانه‌های جبران و ظرفیت نهادی دادخواهی](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
 
 *به زبان ساده: پیامدهای قائم و جبران تنها هنگامی به حساب می‌آیند که نهادهای واقعی بتوانند آن‌ها را انجام دهند. این بخش اصل [فصل دوم §6.1 اصلاح و جبران](core_02.000_values_principles.md#61-correction-and-remedy) را بر این سازوکار اعمال می‌کند. قواعد روزمره نیروی انسانی، تأمین مالی، عقب‌ماندگی و جانشینی در لایه نهادها قرار دارند.*
 

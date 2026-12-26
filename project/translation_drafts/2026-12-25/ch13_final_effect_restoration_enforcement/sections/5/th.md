@@ -8,7 +8,7 @@
 <a id="5-enforcement-realism-and-remedy-systems"></a>
 ### 5. ความเป็นจริงในการบังคับใช้และระบบเยียวยา
 
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [ระบบเยียวยาและขีดความสามารถในการชดเชยของสถาบัน](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+<strong><span style="color: #2563eb;">การดำเนินการ:</span></strong> [ระบบเยียวยาและขีดความสามารถในการชดเชยของสถาบัน](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
 
 *กล่าวโดยง่าย ผลสถานะและการเยียวยามีความหมายเมื่อสถาบันจริงดำเนินการได้ ส่วนนี้ใช้หลัก [บทที่สอง §6.1 การแก้ไขและเยียวยา](core_02.000_values_principles.md#61-correction-and-remedy) กับกลไกนั้น กฎบุคลากร เงินทุน งานค้าง และการสืบทอดรายวันอยู่ในระดับสถาบัน*
 

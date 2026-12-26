@@ -8,7 +8,7 @@
 <a id="5-enforcement-realism-and-remedy-systems"></a>
 ### 5. Réalisme de l’exécution et systèmes de réparation
 
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [Systèmes de réparation et capacité institutionnelle de recours](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+<strong><span style="color: #2563eb;">Mise en œuvre :</span></strong> [Systèmes de réparation et capacité institutionnelle de recours](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
 
 *En termes simples, les conséquences de statut et la réparation ne comptent que si des institutions réelles peuvent les assurer. Cette section applique le principe de [Chapitre Deux §6.1 Correction et réparation](core_02.000_values_principles.md#61-correction-and-remedy) à ces mécanismes. Les règles quotidiennes de personnel, de financement, d’arriérés et de succession relèvent de la couche institutionnelle.*
 

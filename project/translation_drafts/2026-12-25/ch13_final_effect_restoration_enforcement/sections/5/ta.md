@@ -8,7 +8,7 @@
 <a id="5-enforcement-realism-and-remedy-systems"></a>
 ### 5. அமலாக்க யதார்த்தமும் நிவாரண அமைப்புகளும்
 
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [நிவாரண அமைப்புகளும் நிறுவன ஈடுசெய்யும் திறனும்](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+<strong><span style="color: #2563eb;">செயலாக்கம்:</span></strong> [நிவாரண அமைப்புகளும் நிறுவன ஈடுசெய்யும் திறனும்](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
 
 *எளிய சொற்களில், உண்மையான நிறுவனங்கள் வழங்கக்கூடியபோதுதான் நிலை விளைவுகளும் நிவாரணமும் கணக்கில் வரும். இப்பிரிவு [அத்தியாயம் இரண்டு §6.1 திருத்தமும் நிவாரணமும்](core_02.000_values_principles.md#61-correction-and-remedy) கொள்கையை அந்த அமைப்புக்கு பயன்படுத்துகிறது. அன்றாடப் பணியாளர், நிதி, நிலுவை, வாரிசுரிமை விதிகள் நிறுவன அடுக்கில் உள்ளன.*
 

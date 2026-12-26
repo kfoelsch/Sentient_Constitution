@@ -8,7 +8,7 @@
 <a id="5-enforcement-realism-and-remedy-systems"></a>
 ### 5. Uygulamanın Gerçekçiliği ve Giderim Sistemleri
 
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [Telafi Sistemleri ve Kurumsal Giderim Kapasitesi](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+<strong><span style="color: #2563eb;">Uygulama:</span></strong> [Telafi Sistemleri ve Kurumsal Giderim Kapasitesi](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
 
 *Açıkça söylemek gerekirse, statü sonuçları ve giderim ancak gerçek kurumlar bunları sağlayabiliyorsa geçerlidir. Bu bölüm [Bölüm İki §6.1 Düzeltme ve Telafi](core_02.000_values_principles.md#61-correction-and-remedy) ilkesini bu mekanizmalara uygular. Günlük personel, finansman, birikme ve halefiyet kuralları kurumlar katmanındadır.*
 

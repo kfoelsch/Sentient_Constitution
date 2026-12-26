@@ -8,7 +8,7 @@
 <a id="5-enforcement-realism-and-remedy-systems"></a>
 ### 5. Realisme Penegakan dan Sistem Pemulihan
 
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [Sistem Pemulihan dan Kapasitas Ganti Rugi Institusional](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+<strong><span style="color: #2563eb;">Pelaksanaan:</span></strong> [Sistem Pemulihan dan Kapasitas Ganti Rugi Institusional](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
 
 *Singkatnya, konsekuensi kedudukan dan pemulihan hanya berarti jika lembaga nyata dapat melaksanakannya. Bagian ini menerapkan prinsip [Bab Dua §6.1 Koreksi dan Pemulihan](core_02.000_values_principles.md#61-correction-and-remedy) pada mekanisme tersebut. Aturan sehari-hari tentang staf, pendanaan, tunggakan, dan suksesi berada di lapisan lembaga.*
 

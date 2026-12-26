@@ -8,7 +8,7 @@
 <a id="5-enforcement-realism-and-remedy-systems"></a>
 ### 5. अंमलबजावणीतील वास्तववाद आणि निवारण प्रणाली
 
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [निवारण व्यवस्था व संस्थात्मक दाद देण्याची क्षमता](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+<strong><span style="color: #2563eb;">अंमलबजावणी:</span></strong> [निवारण व्यवस्था व संस्थात्मक दाद देण्याची क्षमता](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
 
 *सोप्या शब्दांत, स्थायी परिणाम व निवारण प्रत्यक्ष संस्था ते पुरवू शकतात तेव्हाच अर्थपूर्ण ठरतात. हा विभाग त्या यंत्रणेला [प्रकरण दोन §6.1 सुधारणा व निवारण](core_02.000_values_principles.md#61-correction-and-remedy) चे तत्त्व लागू करतो. दैनंदिन कर्मचारी, निधी, प्रलंबित काम आणि उत्तराधिकाराचे नियम संस्थांच्या स्तरात आहेत.*
 

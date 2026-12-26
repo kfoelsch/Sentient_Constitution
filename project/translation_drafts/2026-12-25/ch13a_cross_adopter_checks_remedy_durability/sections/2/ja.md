@@ -28,7 +28,7 @@
     - [説明責任](definitions/apex_accountability_leg.md#accountability)：確認済みロックと救済は責任主体に従い境界を越える。
     - [監督](definitions/apex_oversight_leg.md#oversight)：信頼の決定は公表され、技術的助言からの逸脱は厳格な審査を受ける。
     - [適時性](definitions/apex_timeliness_leg.md#timeliness)：救済制度は類型別の期限を満たせる人員と資金を備える。
-    - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims)：本ファイルが奉仕する二つの目標。
+  - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims)：本ファイルが奉仕する二つの目標。
     - [繁栄](core_00.000_preamble.md#flourishing)：害は処罰だけでなく修復され、私的データは私的なままである。
     - [継続性](core_00.000_preamble.md#continuity)：救済能力は持続し、採用者は協力し後に統合できる。
 - 第2章の原則：

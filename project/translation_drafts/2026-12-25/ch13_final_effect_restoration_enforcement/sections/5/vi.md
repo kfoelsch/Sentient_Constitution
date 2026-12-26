@@ -8,7 +8,7 @@
 <a id="5-enforcement-realism-and-remedy-systems"></a>
 ### 5. Tính thực thi thực tế và hệ thống khắc phục
 
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [Hệ thống khắc phục và năng lực bồi hoàn thể chế](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+<strong><span style="color: #2563eb;">Thực hiện:</span></strong> [Hệ thống khắc phục và năng lực bồi hoàn thể chế](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
 
 *Nói đơn giản, hệ quả vị thế và khắc phục chỉ có giá trị khi các thể chế thực sự có thể thực hiện. Mục này áp dụng nguyên tắc [Chương Hai §6.1 Sửa chữa và Khắc phục](core_02.000_values_principles.md#61-correction-and-remedy) cho các cơ chế đó. Quy tắc thường ngày về nhân sự, tài trợ, tồn đọng và kế nhiệm thuộc tầng thể chế.*
 
