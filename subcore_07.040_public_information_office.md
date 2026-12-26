@@ -127,6 +127,7 @@ The Public Information Office is an Independent Body and meets [Chapter Seven §
 
   The members cover these fields together, and the office adds a field to its published competency gate when it begins producing official statistics on it.
 - **Office of the Census:** the Office of the Census works within the office under the same safeguards. It is not a separate Independent Body.
+- **Named parties:** governing authorities, public institutions whose outcomes or metrics the office measures, commercial data vendors, and private statistical or polling contractors.
 
 <a id="4-public-statistics-and-methods"></a>
 ### 4. Public Statistics and Methods

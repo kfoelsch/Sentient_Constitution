@@ -1,0 +1,19 @@
+<!-- locale: tr -->
+<!-- source-file-sha256: a121b57b80ac8726910856a868709fb92360aa5768c4ea9f1c8269d14c6e9145 -->
+<!-- canonical-section-sha256: 6e5fa0668a97918c385aa024ad95ae0c3591517a1859497abdd970acdcf48200 -->
+<!-- source-title: 3.1.3 Auditability, Publication, and Non-Usurpation -->
+<!-- source-anchor: #313-auditability-publication-and-non-usurpation -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="313-auditability-publication-and-non-usurpation"></a>
+
+##### 3.1.3 Denetlenebilirlik, yayımlama ve yetki gaspını önleme
+
+Etkin mekanizma doğrulamaya açık olmalıdır, bunun dışındaki hiçbir şey yetkilendirme sayılmaz:
+
+- **Yayımlama ve orantılılık:** etkin mekanizma denetlenebilir olmalıdır. Denetim kayıtları şunları içermelidir:
+  - kapsam;
+  - yenileme veya yeniden yetkilendirme sıklığı ve
+  - devredilen gücün maddi sınırları.
+  Denetlenebilirlik [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*Sistem Sınıflandırma Mekanizması*) ve [Alt çekirdek 8-A — Sistem Sınıflandırması](subcore_08.010_system_classification.md#subcore-8-a-system-classification) uyarınca sınıflandırmayla ve Üçüncü Bölümdeki **maddi etkiyle** ([*Maddi*](definitions/materiality_and_scrutiny.md#defo-s12-material), [*Bağımlılık*](definitions/efficiency_capacity_dependency.md#defc-s32-dependency), [*Paydaş*](definitions/collective_choice_and_association.md#defp-s61-stakeholder)) orantılı olmalıdır.
+- **Yetki gaspını önleme:** yönetim organları sessizliği, salt kullanımı veya **pazarlama uyumunu** ikame yetkilendirme sayamaz. Bilinçli kabul [**Yirmi İkinci Bölüm §12**](core_22.000_amendment_ratification.md#12-ratification-and-adoption) (*Onay ve Kabul*) uyarınca sürer.

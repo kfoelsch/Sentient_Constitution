@@ -4,8 +4,8 @@ Generated from current English sources and recorded draft coverage. Refresh with
 
 ## At a glance
 
-- Source files: 122 · Complete 19 · Partial 24 · Recheck 0 · No tracked draft 79
-- Current complete draft units: 14820/48564 (30.5%; heading × language); partial 19, stale 1387, invalid 0, missing 32338, other/duplicate 0
+- Source files: 133 · Complete 30 · Partial 25 · Recheck 0 · No tracked draft 78
+- Current complete draft units: 17290/52478 (32.9%; heading × language); partial 19, stale 1387, invalid 0, missing 33782, other/duplicate 0
 - Files with source or draft reconciliation flags: 21
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -27,7 +27,7 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 04 · Chapter Four: Foundational Rights | 14 | 0 | 7 | 0 | 7 | 2698/7068 | 7 |
 | 05 · Chapter Five: System And Institutional Charters | 1 | 0 | 1 | 0 | 0 | 1178/1235 | 1 |
 | 06 · Chapter Six: Functional Independence And Separation Of Duties | 2 | 0 | 1 | 0 | 1 | 342/1330 | 1 |
-| 07 · Chapter Seven: Independent Bodies | 28 | 0 | 1 | 0 | 27 | 551/11666 | 1 |
+| 07 · Chapter Seven: Independent Bodies | 39 | 0 | 1 | 0 | 38 | 551/15580 | 1 |
 | 08 · Chapter Eight: System Alignment Certification | 8 | 0 | 1 | 0 | 7 | 95/4123 | 1 |
 | 09 · Chapter Nine: Institutional Alignment Certification | 7 | 4 | 1 | 0 | 2 | 950/1862 | 1 |
 | 10 · Chapter Ten: Standing Assessment | 7 | 4 | 3 | 0 | 0 | 2128/2755 | 0 |
@@ -38,9 +38,9 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 16 · Chapter Sixteen: Standards, Routing, And Forum Cases | 3 | 2 | 1 | 0 | 0 | 988/1007 | 1 |
 | 17 · Chapter Seventeen: Forum Families, Escalation, Timely Resolution, And Support | 5 | 2 | 3 | 0 | 0 | 1311/1539 | 3 |
 | 18 · Chapter Eighteen: Assemblies | 2 | 2 | 0 | 0 | 0 | 1007/1007 | 0 |
-| 19 · Chapter Nineteen: Enforcement | 8 | 0 | 0 | 0 | 8 | 0/2717 | 0 |
-| 20 · Chapter Twenty: Constitutional Contract, Legitimacy, Authorization, And Stewardship | 8 | 0 | 0 | 0 | 8 | 0/1786 | 0 |
-| 21 · Chapter Twenty-One: Non-Regression And Substantive Amendment Validity | 2 | 0 | 0 | 0 | 2 | 0/323 | 0 |
+| 19 · Chapter Nineteen: Enforcement | 8 | 1 | 1 | 0 | 6 | 361/2717 | 0 |
+| 20 · Chapter Twenty: Constitutional Contract, Legitimacy, Authorization, And Stewardship | 8 | 8 | 0 | 0 | 0 | 1786/1786 | 0 |
+| 21 · Chapter Twenty-One: Non-Regression And Substantive Amendment Validity | 2 | 2 | 0 | 0 | 0 | 323/323 | 0 |
 | 22 · Chapter Twenty-Two: Amendment, Ratification, And Procedural Validity | 1 | 0 | 0 | 0 | 1 | 0/646 | 0 |
 | 23 · Chapter Twenty-Three: Expansion, Supremacy, And External Legal Orders | 1 | 0 | 0 | 0 | 1 | 0/285 | 0 |
 | 24 · Chapter Twenty-Four: Incorporation Bridge | 1 | 0 | 0 | 0 | 1 | 0/266 | 0 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 780 | 1 | 73 | 1702 | 0 |
-| Bengali (bn) | 780 | 1 | 73 | 1702 | 0 |
-| Spanish (es) | 780 | 1 | 73 | 1702 | 0 |
-| Persian (fa) | 780 | 1 | 73 | 1702 | 0 |
-| French (fr) | 780 | 1 | 73 | 1702 | 0 |
-| Hindi (hi) | 780 | 1 | 73 | 1702 | 0 |
-| Indonesian (id) | 780 | 1 | 73 | 1702 | 0 |
-| Japanese (ja) | 780 | 1 | 73 | 1702 | 0 |
-| Korean (ko) | 780 | 1 | 73 | 1702 | 0 |
-| Marathi (mr) | 780 | 1 | 73 | 1702 | 0 |
-| Portuguese (pt) | 780 | 1 | 73 | 1702 | 0 |
-| Russian (ru) | 780 | 1 | 73 | 1702 | 0 |
-| Tamil (ta) | 780 | 1 | 73 | 1702 | 0 |
-| Telugu (te) | 780 | 1 | 73 | 1702 | 0 |
-| Thai (th) | 780 | 1 | 73 | 1702 | 0 |
-| Turkish (tr) | 780 | 1 | 73 | 1702 | 0 |
-| Urdu (ur) | 780 | 1 | 73 | 1702 | 0 |
-| Vietnamese (vi) | 780 | 1 | 73 | 1702 | 0 |
-| Chinese (zh) | 780 | 1 | 73 | 1702 | 0 |
+| Arabic (ar) | 910 | 1 | 73 | 1778 | 0 |
+| Bengali (bn) | 910 | 1 | 73 | 1778 | 0 |
+| Spanish (es) | 910 | 1 | 73 | 1778 | 0 |
+| Persian (fa) | 910 | 1 | 73 | 1778 | 0 |
+| French (fr) | 910 | 1 | 73 | 1778 | 0 |
+| Hindi (hi) | 910 | 1 | 73 | 1778 | 0 |
+| Indonesian (id) | 910 | 1 | 73 | 1778 | 0 |
+| Japanese (ja) | 910 | 1 | 73 | 1778 | 0 |
+| Korean (ko) | 910 | 1 | 73 | 1778 | 0 |
+| Marathi (mr) | 910 | 1 | 73 | 1778 | 0 |
+| Portuguese (pt) | 910 | 1 | 73 | 1778 | 0 |
+| Russian (ru) | 910 | 1 | 73 | 1778 | 0 |
+| Tamil (ta) | 910 | 1 | 73 | 1778 | 0 |
+| Telugu (te) | 910 | 1 | 73 | 1778 | 0 |
+| Thai (th) | 910 | 1 | 73 | 1778 | 0 |
+| Turkish (tr) | 910 | 1 | 73 | 1778 | 0 |
+| Urdu (ur) | 910 | 1 | 73 | 1778 | 0 |
+| Vietnamese (vi) | 910 | 1 | 73 | 1778 | 0 |
+| Chinese (zh) | 910 | 1 | 73 | 1778 | 0 |
 
 ## Published translations and review
 
@@ -161,11 +161,11 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 </details>
 
-<details><summary>Chapter 07 · Chapter Seven: Independent Bodies · 28 source files</summary>
+<details><summary>Chapter 07 · Chapter Seven: Independent Bodies · 39 source files</summary>
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER SEVEN: INDEPENDENT BODIES](../../core_07.000_independent_bodies.md) | partial · pin changed · 1 unmatched headings | 551/836 | [coverage](2026-12-25/ch07_independent_bodies/coverage.json) |
+| [CHAPTER SEVEN: INDEPENDENT BODIES](../../core_07.000_independent_bodies.md) | partial · pin changed · 1 unmatched headings | 551/950 | [coverage](2026-12-25/ch07_independent_bodies/coverage.json) |
 | [SUBCORE 7-A: ELECTORAL OFFICE](../../subcore_07.010_electoral_office.md) | untracked | 0/437 | — |
 | [SUBCORE 7-B: PUBLIC POLICY OFFICE — PREDICTING WHAT A POLICY WILL DO](../../subcore_07.020_public_policy_office.md) | untracked | 0/798 | — |
 | [SUBCORE 7-C: PUBLIC STEWARDSHIP OFFICE — LOOKING AHEAD FOR THOSE NOT YET HERE](../../subcore_07.030_public_stewardship_office.md) | untracked | 0/912 | — |
@@ -193,6 +193,17 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | [SUBCORE 7-Y: PUBLIC HEALTH OFFICE](../../subcore_07.250_public_health_office.md) | untracked | 0/798 | — |
 | [SUBCORE 7-Z: PUBLIC HOUSING OFFICE](../../subcore_07.260_public_housing_office.md) | untracked | 0/798 | — |
 | [SUBCORE 7-AA: PUBLIC INSPECTION OFFICE](../../subcore_07.270_public_inspection_office.md) | untracked | 0/589 | — |
+| [SUBCORE 7-AB: PUBLIC MONETARY OFFICE](../../subcore_07.280_public_monetary_office.md) | untracked | 0/418 | — |
+| [SUBCORE 7-AC: PUBLIC FINANCIAL SUPERVISION OFFICE](../../subcore_07.290_public_financial_supervision_office.md) | untracked | 0/380 | — |
+| [SUBCORE 7-AD: PUBLIC MARKET INTEGRITY OFFICE](../../subcore_07.300_public_market_integrity_office.md) | untracked | 0/380 | — |
+| [SUBCORE 7-AE: PUBLIC DATA PROTECTION OFFICE](../../subcore_07.310_public_data_protection_office.md) | untracked | 0/342 | — |
+| [SUBCORE 7-AF: PUBLIC SUPPORT AND CARE OFFICE](../../subcore_07.320_public_support_and_care_office.md) | untracked | 0/342 | — |
+| [SUBCORE 7-AG: PUBLIC LABOR OFFICE](../../subcore_07.330_public_labor_office.md) | untracked | 0/342 | — |
+| [SUBCORE 7-AH: PUBLIC REFUGE AND CIVIL REGISTRY OFFICE](../../subcore_07.340_public_refuge_and_civil_registry_office.md) | untracked | 0/342 | — |
+| [SUBCORE 7-AI: PUBLIC EMERGENCY MANAGEMENT OFFICE](../../subcore_07.350_public_emergency_management_office.md) | untracked | 0/304 | — |
+| [SUBCORE 7-AJ: PUBLIC ADVOCATE OFFICE](../../subcore_07.360_public_advocate_office.md) | untracked | 0/342 | — |
+| [SUBCORE 7-AK: PUBLIC REGISTRY AND LICENSING OFFICE](../../subcore_07.370_public_registry_and_licensing_office.md) | untracked | 0/304 | — |
+| [SUBCORE 7-AL: PUBLIC ARCHIVES OFFICE](../../subcore_07.380_public_archives_office.md) | untracked | 0/304 | — |
 
 </details>
 
@@ -312,8 +323,8 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER NINETEEN: ENFORCEMENT](../../core_19.000_enforcement.md) | untracked | 0/247 | — |
-| [SUBCORE 19-A: SPECIAL ENFORCEMENT](../../subcore_19.010_special_enforcement.md) | untracked | 0/437 | — |
+| [CHAPTER NINETEEN: ENFORCEMENT](../../core_19.000_enforcement.md) | complete | 247/247 | [coverage](2026-12-26/ch19_enforcement/coverage.json) |
+| [SUBCORE 19-A: SPECIAL ENFORCEMENT](../../subcore_19.010_special_enforcement.md) | partial | 114/437 | [coverage](2026-12-26/ch19a_special_enforcement/coverage.json) |
 | [SUBCORE 19-B: SPECIAL ENFORCEMENT PROCEDURE](../../subcore_19.020_special_enforcement_procedure.md) | untracked | 0/399 | — |
 | [SUBCORE 19-C: DOMESTIC VIOLENCE AND COERCIVE CONTROL](../../subcore_19.030_domestic_violence_and_coercive_control.md) | untracked | 0/342 | — |
 | [SUBCORE 19-D: SAFEGUARDS FOR THOSE AT RISK OF VIOLENCE AND SURVIVORS](../../subcore_19.040_violence_risk_and_survivor_safeguards.md) | untracked | 0/285 | — |
@@ -327,14 +338,14 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER TWENTY: CONSTITUTIONAL CONTRACT, LEGITIMACY, AUTHORIZATION, AND STEWARDSHIP](../../core_20.000_governance.md) | untracked | 0/627 | — |
-| [SUBCORE 20-A: GOVERNANCE DISCLOSURE](../../subcore_20.010_governance_disclosure.md) | untracked | 0/114 | — |
-| [SUBCORE 20-B: SELECTION FUNDING](../../subcore_20.020_selection_funding.md) | untracked | 0/171 | — |
-| [SUBCORE 20-C: VOTING ENTITLEMENT](../../subcore_20.030_voting_entitlement.md) | untracked | 0/209 | — |
-| [SUBCORE 20-D: SORTITION INTEGRITY](../../subcore_20.040_sortition_integrity.md) | untracked | 0/133 | — |
-| [SUBCORE 20-E: ROLE HOLDERS AND INTERPRETIVE BODIES](../../subcore_20.050_role_holders_interpretive_bodies.md) | untracked | 0/114 | — |
-| [SUBCORE 20-F: BINDING COLLECTIVE CHOICE](../../subcore_20.060_binding_collective_choice.md) | untracked | 0/133 | — |
-| [SUBCORE 20-G: PUBLIC FUNCTION HANDOVER](../../subcore_20.070_public_function_handover.md) | untracked | 0/285 | — |
+| [CHAPTER TWENTY: CONSTITUTIONAL CONTRACT, LEGITIMACY, AUTHORIZATION, AND STEWARDSHIP](../../core_20.000_governance.md) | complete | 627/627 | [coverage](2026-12-26/ch20_governance/coverage.json) |
+| [SUBCORE 20-A: GOVERNANCE DISCLOSURE](../../subcore_20.010_governance_disclosure.md) | complete | 114/114 | [coverage](2026-12-26/ch20a_governance_disclosure/coverage.json) |
+| [SUBCORE 20-B: SELECTION FUNDING](../../subcore_20.020_selection_funding.md) | complete | 171/171 | [coverage](2026-12-26/ch20b_selection_funding/coverage.json) |
+| [SUBCORE 20-C: VOTING ENTITLEMENT](../../subcore_20.030_voting_entitlement.md) | complete | 209/209 | [coverage](2026-12-26/ch20c_voting_entitlement/coverage.json) |
+| [SUBCORE 20-D: SORTITION INTEGRITY](../../subcore_20.040_sortition_integrity.md) | complete | 133/133 | [coverage](2026-12-26/ch20d_sortition_integrity/coverage.json) |
+| [SUBCORE 20-E: ROLE HOLDERS AND INTERPRETIVE BODIES](../../subcore_20.050_role_holders_interpretive_bodies.md) | complete | 114/114 | [coverage](2026-12-26/ch20e_role_holders_interpretive_bodies/coverage.json) |
+| [SUBCORE 20-F: BINDING COLLECTIVE CHOICE](../../subcore_20.060_binding_collective_choice.md) | complete | 133/133 | [coverage](2026-12-26/ch20f_binding_collective_choice/coverage.json) |
+| [SUBCORE 20-G: PUBLIC FUNCTION HANDOVER](../../subcore_20.070_public_function_handover.md) | complete | 285/285 | [coverage](2026-12-26/ch20g_public_function_handover/coverage.json) |
 
 </details>
 
@@ -342,8 +353,8 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER TWENTY-ONE: NON-REGRESSION AND SUBSTANTIVE AMENDMENT VALIDITY](../../core_21.000_non_regression.md) | untracked | 0/152 | — |
-| [SUBCORE 21-A: NON-REGRESSION DETERMINATIONS](../../subcore_21.010_non_regression_determinations.md) | untracked | 0/171 | — |
+| [CHAPTER TWENTY-ONE: NON-REGRESSION AND SUBSTANTIVE AMENDMENT VALIDITY](../../core_21.000_non_regression.md) | complete | 152/152 | [coverage](2026-12-26/ch21_non_regression/coverage.json) |
+| [SUBCORE 21-A: NON-REGRESSION DETERMINATIONS](../../subcore_21.010_non_regression_determinations.md) | complete | 171/171 | [coverage](2026-12-26/ch21a_non_regression_determinations/coverage.json) |
 
 </details>
 

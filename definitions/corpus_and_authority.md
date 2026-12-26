@@ -205,9 +205,7 @@ This file is the constitutional owner of definitions on **corpus and authority**
       - **the political-equality floor:** [Chapter Twenty §6.1 Entitlement and Eligibility](../core_20.000_governance.md#61-entitlement-and-eligibility); and
       - **the matching right:** [Article X-B](../core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*).
   - **Out of scope:** this entry does not govern:
-    - everyday stakeholder decisions in an area that already has authorized governing bodies and processes. There, affected sentients get a say in proportion to how much they are affected, not by one-sentient-one-vote founding rules:
-      - **who counts and how much:** through [Stakeholder](collective_choice_and_association.md#defp-s61-stakeholder) identification and [Stakeholder Weight](collective_choice_and_association.md#defp-s62-stakeholder-weight);
-      - **limits:** within **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*); and
+    - everyday stakeholder decisions in an area that already has authorized governing bodies and processes. There, affected sentients get a say in proportion to how much they are affected, not by one-sentient-one-vote founding rules; and
     - routine operating or policy choices that neither set up that authority nor change it in a lasting way.
 <a id="foundational-constitutional-choice-a"></a>
 <a id="foundational-collective-choice-constitutional-a"></a>
@@ -282,7 +280,13 @@ When any of those questions is in play, read the cluster members together rather
 - [Corpus](corpus_and_authority.md#defi13-corpus); and
 - [Authority Stack and Internal Hierarchy](corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
 
-[Constitutional Constraint](corpus_and_authority.md#defi12-constitutional-constraint) lives in this section as a supporting definition read with the cluster; it is not an additional joint-invocation member unless independently required. The positive owner register of which chapter owns which substantive domain lives in the [Chapter One — constitutional owner register](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (sections 6–11). Owner non-relocation and supremacy effect are stated under [Authority Stack and Internal Hierarchy](corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy). Practical enforceability of binding claims routes under [Auditability](transparency_and_audit.md#defo11-auditability) and [Contestability](accountability_and_redress.md#defa-s17-contestability). Governance-layer anti-substitution (Constitutional Contract vs Stakeholder System Participation) lives under [Preamble §3.2 Governance Layers](../core_00.000_preamble.md#32-governance-layers) and [Constitutional Contract Layer](corpus_and_authority.md#defi-i4-constitutional-contract-layer).
+**Supporting definition.** [Constitutional Constraint](corpus_and_authority.md#defi12-constitutional-constraint) explains what counts as a binding limit under this Constitution. It appears in this section to help you read the two members above, but it is not a member itself. You need to apply it together with them only when something else about the matter calls for it.
+
+**Where to find related rules.** Some closely related questions are answered elsewhere:
+
+- **which chapter is in charge of which topic:** the [Chapter One Constitutional Map](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (sections 6–11), also called the owner register;
+- **how binding duties are checked and enforced in practice:** [Auditability](transparency_and_audit.md#defo11-auditability) and [Contestability](accountability_and_redress.md#defa-s17-contestability); and
+- **why having a say inside a system is not the same as deciding who may govern, and cannot replace it:** [Preamble §3.2 Governance Layers](../core_00.000_preamble.md#32-governance-layers) and [Constitutional Contract Layer](corpus_and_authority.md#defi-i4-constitutional-contract-layer).
 
 **Anti-bypass.** A question about which text binds may not be broken into separate pieces so that no one answers it as a whole. The pieces include how a text is labeled, what a process record says, which edition is displayed, and how an explanatory note reads it. Breaking the question up this way is non-compliant where it:
 
@@ -338,7 +342,10 @@ See **Anti-Segmentation Principle**.
       - **the Authority Stack** sorts any text someone relies on into one of the three source layers below, and says whether it binds;
       - **the Internal Hierarchy** applies only after that, and only to a conflict between binding constitutional provisions that still remains once they are read together as one text; and
       - **the three source layers:**
-        - **binding constitutional sources** — the [Preamble](../core_00.000_preamble.md), [Chapter Two](../core_02.000_values_principles.md), the other numbered chapters of this Constitution, and the [subcore](corpus_and_authority.md#subcore) files each chapter lists, read together as one text;
+        - **binding constitutional sources**, read together as one text:
+          - the [Preamble](../core_00.000_preamble.md), [Chapter Two Values and Principles](../core_02.000_values_principles.md), and the other numbered chapters of this Constitution;
+          - the [subcore](corpus_and_authority.md#subcore) files each chapter lists; and
+          - the definition files, which are subcore files of [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) and are listed in its [compass and definition map](../core_03.000_definitions_home.md#6-compass-and-definition-map);
         - **binding incorporated implementation sources** — designated obligations in adopted implementation text, within valid adoption and incorporation scope under [Chapter Twenty-Two](../core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) and [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge); and
         - **process and map support sources** — architecture maps, worklists, and regression or evidence records (including [doc_architecture.md](../doc_architecture.md)), unless a valid adopting document expressly incorporates them as binding.
 
@@ -423,7 +430,7 @@ See **Anti-Segmentation Principle**.
       - claim supremacy or compliance in a way that inverts the established order of sources, or lets implementation, support text, private ordering, emergency framing, or operational practice displace binding corpus obligations within their valid limits;
     - **cross owner lines:**
       - substantively restate one owner layer's obligations inside another owner layer, including giving reader-guidance prose operative effect;
-      - treat trigger, referral, or escalation language in validity or governance chapters as final classification or sanction law where the owner layer reserves that authority to Chapters Fourteen through Twenty;
+      - treat words in a validity or governance chapter that only start a review, refer a matter, or pass it to a higher level as if they were the final decision on what kind of violation occurred or what penalty follows, when that decision is reserved for the chapters from [Chapter Ten Standing Assessment](../core_10.000_standing_assessment.md#chapter-ten-standing-assessment) through [Chapter Fourteen Anti-Constitutional Misconduct Designation](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation);
       - invent parallel taxonomies or workflows in non-owner layers when the [Chapter One owner register](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) already assigns a canonical home;
     - **narrow rights or misuse the hierarchy:**
       - recast a question as one of process, governance, or implementation in order to narrow, redefine, or move [Chapter Four](../core_04.000_rights_part_a.md#chapter-four-foundational-rights) Rights Floors contrary to [Chapter Twenty-One](../core_21.000_non_regression.md) non-regression and the Chapter Four opening contract;

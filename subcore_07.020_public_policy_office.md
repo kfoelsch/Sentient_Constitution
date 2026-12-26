@@ -136,6 +136,7 @@ The Public Policy Office is an Independent Body and meets [Chapter Seven §3 Wha
 The office adds these rules for its seats, staff cooling-off, and evaluation fees:
 
 - **Competency gate:** the gate covers evaluation methods, statistics, economics, and the social and ecological sciences, and at least one seat is held by a sentient with lived experience of the effects of public policy on those with least power.
+- **Named parties:** sponsors of consequential proposals before the office, public agencies whose programs it evaluates, and trade or advocacy groups with a direct stake in evaluated proposals.
 - **After leaving:** members and staff are bound by the cooling-off rules of [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) for any sponsor of a proposal they evaluated.
 - **Not paid for a result:** any fee it charges follows §4.4 (*Evaluation at Cost*), so paying buys an evaluation, never a finding.
 

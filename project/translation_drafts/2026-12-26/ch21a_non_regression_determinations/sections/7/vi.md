@@ -1,0 +1,29 @@
+<!-- locale: vi -->
+<!-- source-file-sha256: bde5db681920aaca21d226d9d9b315135c86362917f340e4e5f65be33d66c127 -->
+<!-- canonical-section-sha256: 3a42ab84526d2995a4f7fd54862060dbeca095f654e42f49cc28503b244e37d9 -->
+<!-- source-title: 7. Protective Steps While a Change Is in Doubt -->
+<!-- source-anchor: #7-protective-steps-while-a-change-is-in-doubt -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="7-protective-steps-while-a-change-is-in-doubt"></a>
+### 7. Bước bảo vệ khi còn nghi ngờ thay đổi
+<details>
+<summary><strong><span style="color: #2563eb;">Truy xuất</span></strong></summary>
+
+- Thượng nguồn: [Chương Hai mươi mốt §6 Bước bảo vệ khi còn nghi ngờ thay đổi](core_21.000_non_regression.md#6-protective-steps-while-a-change-is-in-doubt).
+- Đọc cùng: [Điều XXXI-B](core_04.060_rights_part_g.md#article-xxxi-b-challenge-rights-and-independent-review) (*Quyền phản đối và Rà soát độc lập*).
+
+</details>
+
+<br>
+
+*Khi còn nghi ngờ hiệu lực, diễn đàn có thể yêu cầu rà soát thêm, giữ bằng chứng, tạm dừng khi thực sự cần và công bố khắc phục.*
+
+Khi hiệu lực thay đổi còn đáng ngờ, [Chương Hai mươi mốt](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) có thể áp dụng ngay biện pháp bảo vệ hiệu lực, gồm:
+
+- xem xét nghiêm ngặt;
+- đình chỉ tạm thời khi thực sự cần;
+- [Bảo quản chứng cứ](definitions/transparency_and_audit.md#defo13-evidence-preservation); và
+- công bố khắc phục.
+
+<a id="8-work-chapter-twenty-one-leaves-to-other-chapters"></a>

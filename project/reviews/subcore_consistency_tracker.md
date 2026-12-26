@@ -71,7 +71,31 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 30 | 7-K | [subcore_07.110_public_creation_and_invention_office.md](../../subcore_07.110_public_creation_and_invention_office.md) | Done |  |
 | 31 | 7-L | [subcore_07.120_public_remedy_and_restoration_office.md](../../subcore_07.120_public_remedy_and_restoration_office.md) | Done |  |
 | 31a | 7-M | [subcore_07.130_public_backup_office.md](../../subcore_07.130_public_backup_office.md) | Done | New 2026-12-12 (move 1553) |
-| 31b | 7-N | [subcore_07.140_public_compensation_office.md](../../subcore_07.140_public_compensation_office.md) | Done | New 2026-12-13 (move 1556) |
+| 31b | 7-N | [subcore_07.140_public_compensation_office.md](../../subcore_07.140_public_compensation_office.md) | Done | New 2026-12-13 (move 1556); Named parties added 2026-12-26 |
+| 31c | 7-O | [subcore_07.150_public_consular_and_treaty_office.md](../../subcore_07.150_public_consular_and_treaty_office.md) | Done | Signed off |
+| 31d | 7-P | [subcore_07.160_public_infrastructure_office.md](../../subcore_07.160_public_infrastructure_office.md) | Done | Signed off |
+| 31e | 7-Q | [subcore_07.170_public_ecology_office.md](../../subcore_07.170_public_ecology_office.md) | Done | Signed off |
+| 31f | 7-R | [subcore_07.180_public_contracting_office.md](../../subcore_07.180_public_contracting_office.md) | Done | Signed off |
+| 31g | 7-S | [subcore_07.190_public_standards_office.md](../../subcore_07.190_public_standards_office.md) | Not checked |  |
+| 31h | 7-T | [subcore_07.200_public_root_cause_evaluation_office.md](../../subcore_07.200_public_root_cause_evaluation_office.md) | Not checked |  |
+| 31i | 7-U | [subcore_07.210_public_reserve_office.md](../../subcore_07.210_public_reserve_office.md) | Not checked |  |
+| 31j | 7-V | [subcore_07.220_public_education_office.md](../../subcore_07.220_public_education_office.md) | Not checked |  |
+| 31k | 7-W | [subcore_07.230_exceptional_powers_review_office.md](../../subcore_07.230_exceptional_powers_review_office.md) | Not checked | Expanded for custody inspection (move 2644); Named parties added |
+| 31l | 7-X | [subcore_07.240_public_intelligence_office.md](../../subcore_07.240_public_intelligence_office.md) | Not checked |  |
+| 31m | 7-Y | [subcore_07.250_public_health_office.md](../../subcore_07.250_public_health_office.md) | Checked | Expanded for food/water recall handoff (move 2644); re-sign-off pending |
+| 31n | 7-Z | [subcore_07.260_public_housing_office.md](../../subcore_07.260_public_housing_office.md) | Not checked | New 2026-12-26 (move 2576) |
+| 31o | 7-AA | [subcore_07.270_public_inspection_office.md](../../subcore_07.270_public_inspection_office.md) | Not checked | New 2026-12-26 (move 2602); expanded for food/water and recall inspection (move 2644) |
+| 31p | 7-AB | [subcore_07.280_public_monetary_office.md](../../subcore_07.280_public_monetary_office.md) | Not checked | New 2026-12-26 (move 2627) |
+| 31q | 7-AC | [subcore_07.290_public_financial_supervision_office.md](../../subcore_07.290_public_financial_supervision_office.md) | Not checked | New 2026-12-26 (move 2628) |
+| 31r | 7-AD | [subcore_07.300_public_market_integrity_office.md](../../subcore_07.300_public_market_integrity_office.md) | Not checked | New 2026-12-26 (move 2629) |
+| 31s | 7-AE | [subcore_07.310_public_data_protection_office.md](../../subcore_07.310_public_data_protection_office.md) | Not checked | New 2026-12-26 (move 2630) |
+| 31t | 7-AF | [subcore_07.320_public_support_and_care_office.md](../../subcore_07.320_public_support_and_care_office.md) | Not checked | New 2026-12-26 (move 2631) |
+| 31u | 7-AG | [subcore_07.330_public_labor_office.md](../../subcore_07.330_public_labor_office.md) | Not checked | New 2026-12-26 (move 2632) |
+| 31v | 7-AH | [subcore_07.340_public_refuge_and_civil_registry_office.md](../../subcore_07.340_public_refuge_and_civil_registry_office.md) | Not checked | New 2026-12-26 (move 2635) |
+| 31w | 7-AI | [subcore_07.350_public_emergency_management_office.md](../../subcore_07.350_public_emergency_management_office.md) | Not checked | New 2026-12-26 (move 2637) |
+| 31x | 7-AJ | [subcore_07.360_public_advocate_office.md](../../subcore_07.360_public_advocate_office.md) | Not checked | New 2026-12-26 (move 2639) |
+| 31y | 7-AK | [subcore_07.370_public_registry_and_licensing_office.md](../../subcore_07.370_public_registry_and_licensing_office.md) | Not checked | New 2026-12-26 (move 2641) |
+| 31z | 7-AL | [subcore_07.380_public_archives_office.md](../../subcore_07.380_public_archives_office.md) | Not checked | New 2026-12-26 (move 2643) |
 | 32 | 8-A | [subcore_08.010_system_classification.md](../../subcore_08.010_system_classification.md) | Done 2026-12-25 (move 2412; custodian signed off) |  |
 | 33 | 8-B | [subcore_08.020_system_alignment_certification_evaluation.md](../../subcore_08.020_system_alignment_certification_evaluation.md) | Done | former chapter: "this chapter" / "Chapter scope" residue |
 | 34 | 8-C | [subcore_08.030_certification_seats_forum_roles_sequence.md](../../subcore_08.030_certification_seats_forum_roles_sequence.md) | Done |  |

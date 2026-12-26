@@ -126,6 +126,8 @@ The Public Inspection Office is an Independent Body and meets [Chapter Seven §3
 - **No stake:** no inspector inspects a place where they, their family, or a recent employer has an interest.
 - **No reward from outcomes:** no decision-maker or staff member is paid or ranked by the number of inspections, danger stops, or referrals.
 
+**Named parties:** employers, facility owners, food and water operators, product manufacturers, landlords, and industry associations whose sites or products the office inspects or stops.
+
 <a id="4-choosing-what-to-inspect"></a>
 ### 4. Choosing What to Inspect
 
@@ -148,7 +150,7 @@ The office publishes an inspection program for each year, prepared with the Publ
 
 The office inspects for danger to life and health on these terms:
 
-- **Fields:** it covers the fields and kinds of harm in [Subcore 7-F §4 Collecting Safety Data](subcore_07.060_public_safety_office.md#4-collecting-safety-data).
+- **Fields:** it covers the fields and kinds of harm in [Subcore 7-F §4 Collecting Safety Data](subcore_07.060_public_safety_office.md#4-collecting-safety-data), including routine inspection of food-supply and drinking-water facilities and verification of mandatory product recalls.
 - **Binding duties:** it inspects against the safety duties that already bind the place, including [Article III-D](core_04.000_rights_part_a.md#article-iii-d-safe-working-conditions) (*Safe Working Conditions*), [Article III-F](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*), and the safety codes that assemblies enact.
 - **Open standards as a guide:** the open standards of [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office) guide an inspector and bind no one unless a code adopts them.
 
@@ -365,6 +367,7 @@ These two offices help it look in the right places and show whether it works:
   - **From this office:** every published finding and danger stop, sent automatically when it is published.
   - **Does it work:** that office tracks whether inspections reduce harm, under [Subcore 7-F §11.4 Whether Inspections Work](subcore_07.060_public_safety_office.md#114-whether-inspections-work).
 - **The Public Risk Office:** [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) helps plan the program under [§4.2 Planned Inspections](#42-planned-inspections). It receives the results automatically, so that it can correct its ratings.
+- **The Public Health Office:** receives automatic contamination and unsafe-product alerts from [Subcore 7-Y Public Health Office](subcore_07.250_public_health_office.md#subcore-7-y-public-health-office), inspects affected food, water, or product sites, verifies recalls, and may issue a danger stop against contaminated distribution.
 
 <a id="83-standards-housing-audit-and-enforcement"></a>
 #### 8.3 Standards, Housing, Audit, and Enforcement
@@ -456,4 +459,4 @@ A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading 
 
 **Previous file:** [subcore_07.260_public_housing_office.md](subcore_07.260_public_housing_office.md)
 
-**Next file:** [core_08.000_system_alignment_certification_evaluation.md](core_08.000_system_alignment_certification_evaluation.md)
+**Next file:** [subcore_07.280_public_monetary_office.md](subcore_07.280_public_monetary_office.md)

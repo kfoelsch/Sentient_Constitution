@@ -1,0 +1,45 @@
+<!-- locale: tr -->
+<!-- source-file-sha256: db214a275db875f0690a42a8f33320e1bbfd20b845e29fd6dfe5e913dec807c9 -->
+<!-- canonical-section-sha256: ca93b5d2ce1c6878ac522c8a3c8cc7d336b8e9a5fd9fb18d1c91c3ebac55ba9c -->
+<!-- source-title: 4. Published Integrity Rules -->
+<!-- source-anchor: #4-published-integrity-rules -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="4-published-integrity-rules"></a>
+
+### 4. Yayımlanan bütünlük kuralları
+<details>
+<summary><strong><span style="color: #2563eb;">İz sürümü</span></strong></summary>
+
+- Önceki hüküm: [Yirminci Bölüm §3.1.2 Kura bütünlüğü ve ele geçirmeyi önleyici kullanım](core_20.000_governance.md#312-sortition-integrity-and-anti-capture-use).
+- Birlikte okuyun: [XVI-A Maddesi](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Etki teması ve lobicilik sınırları*).
+
+</details>
+
+<br>
+
+*Yalın ifadeyle kuranın nasıl işlediği ve ona nasıl itiraz edileceği kamuya açık olmalıdır.*
+
+**Yönetim yetkisini** kullanan veya önemli ölçüde biçimlendiren kura mekanizması şunları yayımlamalıdır:
+
+- **Seçim:**
+  - denetlenebilir seçim kuralları;
+  - uygunluk sınırları;
+  - dışlama gerekçeleri;
+- **Görev koşulları:**
+  - değiştirme kuralları;
+  - rotasyon sıklığı;
+  - ücret ve erişim destekleri;
+- **Çatışmalar ve bilgilendirme:**
+  - çatışma kontrolleri;
+  - bilgilendirme ve kanıt kuralları;
+  - kolaylaştırıcı veya personel bağımsızlığı kontrolleri;
+- **Lobicilik ve itiraz:**
+  - [**XVI-A Maddesi**](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Etki teması ve lobicilik sınırları*) içindeki **Etki teması sınırlarını** en sıkı biçimde uygulayan lobicilik ve yıldırma karşıtı güvenceler. Açık bilgilendirme kaydı dışında seçilen üyelerle konu hakkında özel temas yasaktır ve
+  - şu konularda itiraz yolları:
+    - seçim başarısızlığı;
+    - manipülasyon;
+    - ele geçirme veya
+    - usul bozulması.
+
+**Anayasal müzakerede gençlik koltuğu:** Anayasa değişikliğini veya [Kurucu Anayasal Seçimi](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) görüşmek üzere kurayla seçilen organ en az bir [Gençlik koltuğu](definitions/development_family_care.md#defp34-youth-seat) tutar, çünkü anayasal değişiklik gençleri en uzun süre bağlar. Koltuk, kuranın geri kalanıyla aynı yayımlanmış kurallar altında uygun duyarlı varlıklar arasından ayrı kurayla doldurulur.

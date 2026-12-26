@@ -1,0 +1,20 @@
+<!-- locale: zh -->
+<!-- source-file-sha256: a121b57b80ac8726910856a868709fb92360aa5768c4ea9f1c8269d14c6e9145 -->
+<!-- canonical-section-sha256: 6e5fa0668a97918c385aa024ad95ae0c3591517a1859497abdd970acdcf48200 -->
+<!-- source-title: 3.1.3 Auditability, Publication, and Non-Usurpation -->
+<!-- source-anchor: #313-auditability-publication-and-non-usurpation -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="313-auditability-publication-and-non-usurpation"></a>
+##### 3.1.3 可审计性、公布与禁止篡权
+
+现行机制须可核实，否则不算授权：
+
+- **公布与相称性：**现行机制须可审计。审计记录须包括：
+  - 范围；
+  - 续期或重新授权的周期；以及
+  - 对受委托权力的实质限制。
+  可审计性须与[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery)（*系统分类机制*）和[子核心8-A——系统分类](subcore_08.010_system_classification.md#subcore-8-a-system-classification)的分类以及第三章的**实质影响**（[*实质性*](definitions/materiality_and_scrutiny.md#defo-s12-material)、[*依赖*](definitions/efficiency_capacity_dependency.md#defc-s32-dependency)、[*利益相关者*](definitions/collective_choice_and_association.md#defp-s61-stakeholder)）相称。
+- **禁止篡权：**治理机构不得将沉默、单纯使用或**营销认同**当作替代授权。明确采纳仍依[**第二十二章 §12**（*批准与采纳*）](core_22.000_amendment_ratification.md#12-ratification-and-adoption)规定。
+
+<a id="314-contestation-correction-and-pluralism"></a>

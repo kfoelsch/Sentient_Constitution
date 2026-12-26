@@ -1,0 +1,34 @@
+<!-- locale: th -->
+<!-- source-file-sha256: a121b57b80ac8726910856a868709fb92360aa5768c4ea9f1c8269d14c6e9145 -->
+<!-- canonical-section-sha256: 2afa5ccea210cc3678e0222dfa57678c8ea97146cedd9a726b49651fc9a9d70d -->
+<!-- source-title: 3. Authorization and Legitimacy of Governing Authority -->
+<!-- source-anchor: #3-authorization-and-legitimacy-of-governing-authority -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="3-authorization-and-legitimacy-of-governing-authority"></a>
+### 3. การให้อำนาจและความชอบธรรมของอำนาจปกครอง
+<details>
+<summary><strong><span style="color: #2563eb;">ร่องรอย</span></strong></summary>
+
+- ต้นทาง: หลักการ:
+  - [บทที่สอง §7 เสรีภาพ](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7),
+  - [§15 การพิทักษ์เชิงลึก](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth),
+  - [12. กระบวนการแก้ความขัดแย้งตามรัฐธรรมนูญ](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process);
+  - [§1](#1-purpose-role-and-scope)
+- ข้อย่อย: [§3.1](#31-mechanism-families-auditability-and-pluralism) (*กลุ่มกลไก การตรวจสอบได้ และพหุนิยม*); [§3.2](#32-eligibility-contested-selection-and-democratic-minimums) (*คุณสมบัติ การคัดเลือกที่แข่งขัน และเกณฑ์ประชาธิปไตยขั้นต่ำ*); [§3.3](#33-recall-class-pathways-and-mid-cycle-transfer-guardrails) (*เส้นทางประเภทถอดถอนและมาตรการโอนอำนาจกลางวาระ*)
+- ปลายทาง: ความซื่อตรง ยุทธศาสตร์ การลงคะแนน และหน้าที่บทบาทตาม
+  - [§§4–7](#4-ethical-culture-and-integrity-federated-scale); การรับรองและให้สัตยาบันตาม
+  - [บทที่ยี่สิบสอง](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) (22.000) ความชอบธรรม การมีส่วนร่วม และการโต้แย้งได้ในบทที่สี่ โดยเฉพาะ
+  - [มาตรา XIV-A การมีส่วนร่วมและการแทนในระบบของผู้มีส่วนได้เสีย](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation),
+  - [มาตรา XIV-B การมีส่วนร่วมถ่วงน้ำหนักและข้อจำกัดต้านการมีส่วนร่วมเชิงสัญลักษณ์](core_04.020_rights_part_c.md#article-xiv-b-weighted-participation-and-anti-token-constraints),
+  - [มาตรา XXVIII สถานะและสถานภาพการมีส่วนร่วม](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) และมาตราด้านการแสดงออก การชุมนุม และความเป็นธรรมเชิงกระบวนการที่อ้างด้านล่าง
+- อ่านร่วมกับ: จุดอ้างอิง **คลัง** ที่ระบุในส่วนนี้
+  - **[CS-20.305 — การพิทักษ์ระบบสำคัญ](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)**;
+  - **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*การพิทักษ์การจัดสรรทรัพยากรและเงินทุน*);
+  - [CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*การแต่งตั้ง สมรรถนะ การหมุนเวียน และการถอดถอน*); และ
+  - [CI-4.215](corpus_institutions/ci_04.215_resource_stewardship_incentive_integrity.md#ci-4215-resource-stewardship-and-incentive-integrity) (*การพิทักษ์ทรัพยากรและความซื่อตรงของแรงจูงใจ*)
+</details>
+
+<br>
+
+**อำนาจปกครอง** คืออำนาจตัดสินใจหรือบังคับใช้การตัดสินใจที่กระทบผู้มีความรู้สึกอย่างมีนัยสำคัญตามรัฐธรรมนูญนี้ ต้องตั้งอยู่บน [**กลไกความชอบธรรมที่บันทึกไว้**](definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) ซึ่งผู้รับรองเลือกและเผยแพร่

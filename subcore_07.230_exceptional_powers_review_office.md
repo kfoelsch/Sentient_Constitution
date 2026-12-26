@@ -114,6 +114,7 @@ The Exceptional Powers Review Office is an Independent Body and meets [Chapter S
 These rules cover who may sit, and whom they must stay independent of:
 
 - **Competency gate:** the competency gate covers investigation, forensic evidence, the law of force and covert power, the care of bereaved families and survivors, and statistics including statistical process control.
+- **Named parties:** police, special enforcement bodies, defense forces, detention and custodial operators, security services, and contractors supplying force or covert tools to covered bodies.
 - **Mixed backgrounds:** some investigators bring experience of the kinds of work they review, and at least half of the decision-makers have never served in a covered body.
 - **Cooling-off:** no decision-maker or investigator may have served in, or may join, a covered body within the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), and no investigator works on a case involving a body it served in.
 
@@ -157,7 +158,7 @@ The office reviews force and its worst outcomes:
 The office reviews secret and custodial work:
 
 - **Covert measures:** it reviews every act on the list of [Subcore 19-F §12 Acts Watched Most Closely](subcore_19.060_exceptional_powers_oversight.md#12-acts-watched-most-closely), a published share of other covert measures each funding cycle chosen at random and by risk, and every measure that a forum or the oversight panel refers;
-- **Places of detention:** it may visit any place where a covered body holds sentients, without notice; and
+- **Places of detention and custody:** it conducts routine, unannounced inspections of every prison, detention center, holding cell, and involuntary-care facility against [Article XXIX-D](core_04.050_rights_part_f.md#article-xxix-d-conditions-of-custody-and-restriction) (*Conditions of Custody and Restriction*) and [Article VII-C](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*), holds private unmonitored interviews with detained sentients, and publishes custodial-conditions reports; and
 - **Acting first:** it reviews every measure taken before authorization under Subcore 19-F §6 (*Authorization in Advance*).
 
 <a id="43-complaints"></a>

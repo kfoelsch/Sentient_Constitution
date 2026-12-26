@@ -28,6 +28,30 @@ Subcore 12-B protective containment and stasis is fully drafted in [Subcore 12-B
 
 Subcore 12-C consequence orders and dissolution is fully drafted in [Subcore 12-C consequence orders and dissolution](2026-12-25/ch12c_consequence_orders_dissolution/README.md).
 
+Subcore 19-A special enforcement is partially drafted in [Subcore 19-A special enforcement](2026-12-26/ch19a_special_enforcement/README.md). The introduction and §§1, 2, 3.4, 5.1, and 6 have unreviewed drafts in all 19 languages.
+
+Subcore 21-A non-regression determinations is fully drafted in [Subcore 21-A non-regression determinations](2026-12-26/ch21a_non_regression_determinations/README.md). Drafts remain unreviewed and unpublished.
+
+Chapter Twenty-One non-regression is fully drafted in [Chapter Twenty-One non-regression](2026-12-26/ch21_non_regression/README.md). Drafts remain unreviewed and unpublished. Hindi drafts corrected for language consistency against the current source.
+
+Subcore 20-G public function handover is fully drafted in [Subcore 20-G public function handover](2026-12-26/ch20g_public_function_handover/README.md). Drafts remain unreviewed and unpublished.
+
+Subcore 20-F binding collective choice is fully drafted in [Subcore 20-F binding collective choice](2026-12-26/ch20f_binding_collective_choice/README.md). Drafts remain unreviewed and unpublished.
+
+Subcore 20-E role holders and interpretive bodies is fully drafted in [Subcore 20-E role holders and interpretive bodies](2026-12-26/ch20e_role_holders_interpretive_bodies/README.md). Drafts remain unreviewed and unpublished.
+
+Subcore 20-D sortition integrity is fully drafted in [Subcore 20-D sortition integrity](2026-12-26/ch20d_sortition_integrity/README.md). Drafts remain unreviewed and unpublished.
+
+Subcore 20-C voting entitlement is fully drafted in [Subcore 20-C voting entitlement](2026-12-26/ch20c_voting_entitlement/README.md). Drafts remain unreviewed and unpublished.
+
+Subcore 20-B selection funding is fully drafted in [Subcore 20-B selection funding](2026-12-26/ch20b_selection_funding/README.md). Drafts remain unreviewed and unpublished.
+
+Subcore 20-A governance disclosure is fully drafted in [Subcore 20-A governance disclosure](2026-12-26/ch20a_governance_disclosure/README.md). Drafts remain unreviewed and unpublished.
+
+Chapter Twenty governance is fully drafted in [Chapter Twenty governance](2026-12-26/ch20_governance/README.md). Drafts remain unreviewed and unpublished.
+
+Chapter Nineteen enforcement is fully drafted in [Chapter Nineteen enforcement](2026-12-26/ch19_enforcement/README.md). Drafts remain unreviewed and unpublished.
+
 Chapter Eighteen assemblies is fully drafted in [Chapter Eighteen assemblies](2026-12-26/ch18_assemblies/README.md). Section 12 was refreshed in all 19 languages against the current revision, including signal routing and research requests. Drafts remain unreviewed and unpublished.
 
 Subcore 18-A taxation is fully drafted in [Subcore 18-A taxation](2026-12-26/ch18a_taxation/README.md).
