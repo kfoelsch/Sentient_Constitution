@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-C**. It was added on 2026-11-23.
 >
-> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Stewardship Office*); [Chapter Twenty §5 Strategy, Stewardship Direction, and Ecosystem Value](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate).
+> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Stewardship Office*); [Chapter Nineteen §5 Strategy, Stewardship Direction, and Ecosystem Value](core_19.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate).
 > **Read with:** [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do); [Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states) (item 11, *Stewardship planning and evaluation*).
 > **Downstream:** adopted implementation text that sets the outlook template, the risk-register fields, the plan and report templates, the form of the strategic-development list, the fund's share of public spending, the incentive and grant rules, and the submission procedure; the templates, register fields, list form, and submission procedure are in [CI-7.210](corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md) (*Public Stewardship Office templates and forms*).
 
@@ -25,8 +25,8 @@ Subcore 7-C is the constitutional owner of the **Long-Term Outlook**, **stewards
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
-- Read with: [Chapter Twenty §5 Strategy, Stewardship Direction, and Ecosystem Value](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Read with: [Chapter Nineteen §5 Strategy, Stewardship Direction, and Ecosystem Value](core_19.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) (19.000 §5).
 
 </details>
 
@@ -39,7 +39,7 @@ Subcore 7-C is the constitutional owner of the **Long-Term Outlook**, **stewards
 **Role:** Where it sits:
 
 - **Who decides:**
-  - [Chapter Twenty §5 Strategy, Stewardship Direction, and Ecosystem Value](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) puts the duty of stewardship on those who govern. This office informs that duty and holds public bodies to account for planning against it. It does not take that duty over.
+  - [Chapter Nineteen §5 Strategy, Stewardship Direction, and Ecosystem Value](core_19.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) puts the duty of stewardship on those who govern. This office informs that duty and holds public bodies to account for planning against it. It does not take that duty over.
 - **The other offices:**
   - The [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do) evaluates one proposal at a time. This office looks across all policy and over a longer horizon. For a proposal with long-horizon or irreversible effects, the two publish one combined evaluation.
   - Official statistics come from the [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office), and this office relies on them.
@@ -110,8 +110,8 @@ Those who govern answer to the sentients alive and able to vote now, over terms 
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims:
     - [Flourishing](core_00.000_preamble.md#flourishing): wellbeing is pursued for those who come later as well as those here now;
     - [Continuity](core_00.000_preamble.md#continuity): risks to survival, ecology, and productive capacity are seen early enough to act on;
-- Chapter Twenty:
-  - [§5 Strategy, Stewardship Direction, and Ecosystem Value](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate), including the [Strategic Stewardship Obligation](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation);
+- Chapter Nineteen:
+  - [§5 Strategy, Stewardship Direction, and Ecosystem Value](core_19.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate), including the [Strategic Stewardship Obligation](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation);
 - Chapter Two:
   - [§16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests): representing those a system or institution affects includes planning for their future;
 - Chapter Four Articles:
@@ -126,7 +126,7 @@ Those who govern answer to the sentients alive and able to vote now, over terms 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
 - Read with: [Subcore 7-E §3 Independence and Placement](subcore_07.050_public_risk_office.md#3-independence-and-placement).
 
 </details>
@@ -166,7 +166,7 @@ Under [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_ince
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Twenty §5 Strategy, Stewardship Direction, and Ecosystem Value](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate).
+- Upstream: [Chapter Nineteen §5 Strategy, Stewardship Direction, and Ecosystem Value](core_19.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) (19.000 §5).
 - Read with: [Subcore 7-D §5 The Confidence Ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder).
 
 </details>
@@ -265,8 +265,8 @@ The office tracks the risks that the outlook names:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Twenty §5 Strategy, Stewardship Direction, and Ecosystem Value](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate).
-- Read with: [Subcore 18-A §4.6 Tax Incentives](subcore_18.010_taxation.md#46-tax-incentives).
+- Upstream: [Chapter Nineteen §5 Strategy, Stewardship Direction, and Ecosystem Value](core_19.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) (19.000 §5).
+- Read with: [Subcore 17-A §4.6 Tax Incentives](subcore_17.010_taxation.md#46-tax-incentives).
 
 </details>
 
@@ -288,8 +288,8 @@ With each Yearly Stewardship Report, the office publishes or updates its steward
 
 With the guidance, the office publishes the strategic-development list: the technologies and industries whose development the outlook shows will serve the Flourishing or Continuity aim and that markets will not develop enough without help.
 
-- **Its one effect:** it is the only list a tax incentive may support under [Subcore 18-A §4.6 Tax Incentives](subcore_18.010_taxation.md#46-tax-incentives).
-- **Entries:** Subcore 18-A §4.6 (*Tax Incentives*) sets what each entry states and how it is reviewed and withdrawn.
+- **Its one effect:** it is the only list a tax incentive may support under [Subcore 17-A §4.6 Tax Incentives](subcore_17.010_taxation.md#46-tax-incentives).
+- **Entries:** Subcore 17-A §4.6 (*Tax Incentives*) sets what each entry states and how it is reviewed and withdrawn.
 
 <a id="63-recession-test"></a>
 
@@ -316,10 +316,10 @@ The office sets and publishes the **recession test** that decides when the econo
 
 The governing authority answers the guidance, and the office follows up on it:
 
-- **Response:** the governing authority's published strategy under [Chapter Twenty §5 Strategy, Stewardship Direction, and Ecosystem Value](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) states, for each item of guidance, whether it adopts it, adapts it, or declines it, with reasons.
+- **Response:** the governing authority's published strategy under [Chapter Nineteen §5 Strategy, Stewardship Direction, and Ecosystem Value](core_19.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) states, for each item of guidance, whether it adopts it, adapts it, or declines it, with reasons.
   - **When:** the response is published with the public bodies' plans on the second date of the planning cycle under §7.3 (*The Yearly Planning Cycle*).
 - **Progress assessment:** each Yearly Stewardship Report assesses how far the governing authority's strategy, and the plans and reports of the previous cycle, are meeting the long-term risks in the register.
-- **Contestability:** a failure to publish a response is a procedural failure that may be challenged under [Chapter Twenty §3.1.4 Contestation, Correction, and Pluralism](core_20.000_governance.md#314-contestation-correction-and-pluralism). The merits of a response are for the public and the authorizing community to judge, not the office.
+- **Contestability:** a failure to publish a response is a procedural failure that may be challenged under [Chapter Nineteen §3.1.4 Contestation, Correction, and Pluralism](core_19.000_governance.md#314-contestation-correction-and-pluralism). The merits of a response are for the public and the authorizing community to judge, not the office.
 
 <a id="7-stewardship-plans-and-progress-reports"></a>
 
@@ -328,8 +328,8 @@ The governing authority answers the guidance, and the office follows up on it:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Two §16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests).
-- Read with: [Chapter Five §5 What System and Institutional Charters Must State](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state).
+- Upstream: [Chapter Two §16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests) (2.040 §16.7).
+- Read with: [Chapter Five §5 What System and Institutional Charters Must State](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state) (5.000 §5).
 
 </details>
 
@@ -377,7 +377,7 @@ Each stewardship plan answers the outlook for the body's own area and the sentie
 - **How the plan is checked:**
   - how the stakeholders it represents were heard in making the plan, through the routes [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) requires;
   - the indicators by which progress will be judged; and
-  - for a public body, how the plan fits the governing authority's strategy under [Chapter Twenty §5 Strategy, Stewardship Direction, and Ecosystem Value](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate).
+  - for a public body, how the plan fits the governing authority's strategy under [Chapter Nineteen §5 Strategy, Stewardship Direction, and Ecosystem Value](core_19.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate).
 
 <a id="73-the-yearly-planning-cycle"></a>
 
@@ -447,7 +447,7 @@ The office reviews and publishes what it receives, but the plan stays the body's
 
 A missing plan or report is never hidden. The office publishes every missing or late plan or report as such and rates it 1 under §8 (*Alignment Rating and Forum Contest*), and it has a further consequence:
 
-- **For a public body:** it is a procedural failure that may be challenged under [Chapter Twenty §3.1.4 Contestation, Correction, and Pluralism](core_20.000_governance.md#314-contestation-correction-and-pluralism).
+- **For a public body:** it is a procedural failure that may be challenged under [Chapter Nineteen §3.1.4 Contestation, Correction, and Pluralism](core_19.000_governance.md#314-contestation-correction-and-pluralism).
 - **For any other body:** it is a missing item in its System Charter or Institutional Charter under [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing).
 
 <a id="76-carried-in-the-system-charter-or-institutional-charter"></a>
@@ -468,7 +468,7 @@ Planning and evaluation in response to stewardship guidance is a standing item i
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Two §16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests) (2.040 §16.7).
-- Read with: [Chapter Sixteen Standards, Routing, and Forum Cases](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000); [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*).
+- Read with: [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000); [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*).
 
 </details>
 
@@ -484,7 +484,7 @@ Each review under §7.4 (*Review and Limits*) ends with an **alignment rating** 
 
 The rating works as follows:
 
-- **What the rating measures:** how well the plan and progress report answer the outlook and guidance, not whether the body agrees with them. A body that departs from the guidance with credible, published reasons can still rate well, so the ladder never limits the pluralism protected by [Chapter Twenty §3.1.4 Contestation, Correction, and Pluralism](core_20.000_governance.md#314-contestation-correction-and-pluralism).
+- **What the rating measures:** how well the plan and progress report answer the outlook and guidance, not whether the body agrees with them. A body that departs from the guidance with credible, published reasons can still rate well, so the ladder never limits the pluralism protected by [Chapter Nineteen §3.1.4 Contestation, Correction, and Pluralism](core_19.000_governance.md#314-contestation-correction-and-pluralism).
 - **The ladder:**
   - **Aligned:**
     - **5, fully aligned:** deals with every relevant risk and priority, with realistic steps, resources, and indicators, and progress is on track;
@@ -510,7 +510,7 @@ The office's ratings are checked from outside:
 
 #### 8.3 Contesting the Rating
 
-A body may ask the office to reconsider its rating within a published period after the report, and may then contest it before a forum under [Chapter Sixteen Standards, Routing, and Forum Cases](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases).
+A body may ask the office to reconsider its rating within a published period after the report, and may then contest it before a forum under [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases).
 
 <a id="84-forum-contest-below-3"></a>
 
@@ -530,8 +530,8 @@ A rating below 3 opens the body to forum contest:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
-- Read with: [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Read with: [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do) (2.050 §19.1.1).
 
 </details>
 
@@ -744,7 +744,7 @@ The office adds the long view to proposals that reach far ahead:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article I-C](core_04.000_rights_part_a.md#article-i-c-intergenerational-responsibility) (*Intergenerational Responsibility*).
-- Read with: [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases).
+- Read with: [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000).
 
 </details>
 
@@ -765,8 +765,8 @@ The office speaks for future generations without power to command:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Twenty §5 Strategy, Stewardship Direction, and Ecosystem Value](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate).
-- Read with: [Chapter Twenty §3.1.4 Contestation, Correction, and Pluralism](core_20.000_governance.md#314-contestation-correction-and-pluralism).
+- Upstream: [Chapter Nineteen §5 Strategy, Stewardship Direction, and Ecosystem Value](core_19.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) (19.000 §5).
+- Read with: [Chapter Nineteen §3.1.4 Contestation, Correction, and Pluralism](core_19.000_governance.md#314-contestation-correction-and-pluralism) (19.000 §3.1.4).
 
 </details>
 
@@ -789,9 +789,9 @@ The office coordinates with other bodies but directs none of them:
 - **Advice, not command:**
   - An incentive is an offer, never a duty. No one is penalized for declining one, and no public body may make an incentive a condition of any right or service.
   - Its guidance is advice. No rule, contract, or funding decision may treat it as a command. There are two exceptions:
-      - **The strategic-development list:** it limits what a tax incentive may support under [Subcore 18-A §4.6 Tax Incentives](subcore_18.010_taxation.md#46-tax-incentives), and requires no one to offer an incentive; and
+      - **The strategic-development list:** it limits what a tax incentive may support under [Subcore 17-A §4.6 Tax Incentives](subcore_17.010_taxation.md#46-tax-incentives), and requires no one to offer an incentive; and
       - **The recession test:** it decides when the fiscal brake pauses under Subcore 7-H §8 (*Pause in an Emergency or Recession*), and requires no one to act.
-  - More than one long-term strategy can be legitimate. The office's guidance never limits the pluralism protected by [Chapter Twenty §3.1.4 Contestation, Correction, and Pluralism](core_20.000_governance.md#314-contestation-correction-and-pluralism).
+  - More than one long-term strategy can be legitimate. The office's guidance never limits the pluralism protected by [Chapter Nineteen §3.1.4 Contestation, Correction, and Pluralism](core_19.000_governance.md#314-contestation-correction-and-pluralism).
 
 <a id="14-records-audit-and-challenge"></a>
 ### 14. Records, Audit, and Challenge
@@ -799,7 +799,7 @@ The office coordinates with other bodies but directs none of them:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
 - Read with: [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 
 </details>
@@ -812,7 +812,7 @@ These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
 - *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
-- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+- the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
 
@@ -827,7 +827,7 @@ For this office:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
 - Read with: [Subcore 7-B §12 Proportional Scaling](subcore_07.020_public_policy_office.md#12-proportional-scaling).
 
 </details>

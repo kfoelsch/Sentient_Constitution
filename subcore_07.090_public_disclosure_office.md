@@ -21,7 +21,7 @@ Subcore 7-I is the constitutional owner of **the influence register**, **the rec
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
 - Read with: [Article XVI](core_04.020_rights_part_c.md#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*).
 
 </details>
@@ -80,7 +80,7 @@ Subcore 7-I is the constitutional owner of **the influence register**, **the rec
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XVI](core_04.020_rights_part_c.md#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*).
-- Read with: [Chapter Two §19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
+- Read with: [Chapter Two §19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) (2.050 §19).
 
 </details>
 
@@ -118,7 +118,7 @@ Subcore 7-I is the constitutional owner of **the influence register**, **the rec
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
 - Read with: [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
 
 </details>
@@ -195,7 +195,7 @@ An adopter may set lower thresholds, and never higher ones. An institution below
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
 - Read with: [Subcore 7-A §7 Selection-Funding Register](subcore_07.010_electoral_office.md#7-selection-funding-register).
 
 </details>
@@ -220,7 +220,7 @@ The office keeps the **influence register** and publishes it, open to everyone, 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
 - Read with: [Subcore 4-F §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off).
 
 </details>
@@ -255,7 +255,7 @@ The office keeps the **influence register** and publishes it, open to everyone, 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
 - Read with: [Major Influencer](definitions/governance_architecture.md#defa-s47-major-influencer).
 
 </details>
@@ -291,7 +291,7 @@ For each major influencer the office keeps a **major-influencer record**, which 
 - **What was found:**
   - every mismatch and flag about it, with its answer and the outcome.
 
-**An Essential Record:** each major-influencer record is an [Essential Record](definitions/forums_and_routing.md#defa24-essential-record). Its physical backup is held as [Subcore 17-D §4 Retention Classes and Physical Backup](subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) provides: in at least three separate places in different regions, with different custodians, and never only in the office's own systems or with the party it concerns.
+**An Essential Record:** each major-influencer record is an [Essential Record](definitions/forums_and_routing.md#defa24-essential-record). Its physical backup is held as [Subcore 16-D §4 Retention Classes and Physical Backup](subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) provides: in at least three separate places in different regions, with different custodians, and never only in the office's own systems or with the party it concerns.
 
 **Kept, not erased:** a party that stays below every threshold for a full gift-aggregation period is marked as no longer current. Its major-influencer record is kept, and is corrected only under §10 (*Records, Audit, and Challenge*).
 
@@ -301,7 +301,7 @@ For each major influencer the office keeps a **major-influencer record**, which 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
 - Read with: [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
 
 </details>
@@ -327,7 +327,7 @@ The office keeps identifiable data under [Chapter Seven §6.1 Information Handli
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
 - Read with: [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
 
 </details>
@@ -349,7 +349,7 @@ The office works with the other bodies as follows:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
 - Read with: [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
 
 </details>
@@ -362,14 +362,14 @@ These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
 - *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
-- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+- the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
 
 - **Public trail:** its methods, filing calendar, reconciliations, flags, referrals, and corrections, subject to §8 (*Privacy and What It Keeps*).
 - **Yearly report:** the filings received and missed, the mismatches and flags raised, the referrals and their outcomes, and the major influencers listed and no longer current.
 - **Audit:** the Public Audit Office audits the office's methods, reconciliations, and listings, and the disclosures of its decision-makers and staff. The office does not choose its auditors.
-- **Challenge:** any party named in an entry, a flag, or a listing, and any sentient affected by one, may challenge it before an [**Integrity**](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) forum. A published correction leaves out private details that §8 (*Privacy and What It Keeps*) forbids publishing.
+- **Challenge:** any party named in an entry, a flag, or a listing, and any sentient affected by one, may challenge it before an [**Integrity**](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) forum. A published correction leaves out private details that §8 (*Privacy and What It Keeps*) forbids publishing.
 - **Scaling:** a shared office keeps the reach of the register across every covered body.
 
 <a id="11-statistical-process-control"></a>

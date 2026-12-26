@@ -16,7 +16,7 @@ What counts as one reference:
   VII-B**" counts as one cite);
 - a Chapter or Subcore section cite (Chapter Two §7.1, Subcore 10-D §3.2, Subcore 8-A); a
   subcore file's bare cite of itself ("Subcore 4-B is the owner of ...") is not counted;
-- a corpus implementation ID (CI-4.240, CS-8.305, CJS-3.140, CF-16.415), including its section number where present; distinct sections of one ID count separately;
+- a corpus implementation ID (CI-4.240, CS-8.305, CJS-3.140, CF-15.415), including its section number where present; distinct sections of one ID count separately;
 - a Markdown link to a corpus file or anchor whose text is a cite or an italic or bold
   title (the link counts once, whatever cite its text holds). A plain glossary link on a
   word in running text ("[wellbeing](...)") is not a cross-reference, and links to outside

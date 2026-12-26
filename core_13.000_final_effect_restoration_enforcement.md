@@ -14,7 +14,7 @@
 
 - Upstream: [Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) (11.000) (*contribution outcomes*); [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (12.000) (*violation outcomes and locks*); [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (*decision order*).
 - This file: Question 3 final standing effect, restoration and reassessment, and enforcement realism and remedy systems.
-- Downstream: [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) (*designation only*); [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*forum supervision*); [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*).
+- Downstream: [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) (*designation only*); [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*forum supervision*); [CI-18.210](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*).
 - Worked examples (they add no rule): [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §10 Question 3 Routing Patterns](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 </details>
 
@@ -150,16 +150,16 @@ This subsection sets out who may see gated-pathway effects, what a gatekeeper ma
 
 **Exceptions and public display:**
 
-- **Bounded exceptions:** Only the following proceedings may view cross-pathway records, under recusal rules and [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) clocks, strictly for that proceeding:
+- **Bounded exceptions:** Only the following proceedings may view cross-pathway records, under recusal rules and [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) clocks, strictly for that proceeding:
   - **Oversight and misconduct:**
-    - [Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) examining capture or pattern claims;
+    - [Integrity Forums](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) examining capture or pattern claims;
     - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) designation review; and
     - [§5.4 Anti-Evasion and Look-through Authority](#54-anti-evasion-and-look-through-authority) look-through.
   - **Protection from abuse:**
-    - protective-order, separation-lock, or coercive-control proceedings under [Subcore 19-C Domestic Violence and Coercive Control](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control); and
-    - cases about a pattern of abuse or a targeted attack, limited to the linked violation findings that [Subcore 19-D §5.2 Patterns of Abuse and Targeted Attacks](subcore_19.040_violence_risk_and_survivor_safeguards.md#52-patterns-of-abuse-and-targeted-attacks) allows.
+    - protective-order, separation-lock, or coercive-control proceedings under [Subcore 18-C Domestic Violence and Coercive Control](subcore_18.030_domestic_violence_and_coercive_control.md#subcore-18-c-domestic-violence-and-coercive-control); and
+    - cases about a pattern of abuse or a targeted attack, limited to the linked violation findings that [Subcore 18-D §5.2 Patterns of Abuse and Targeted Attacks](subcore_18.040_violence_risk_and_survivor_safeguards.md#52-patterns-of-abuse-and-targeted-attacks) allows.
 
-  Survivor location, contact details, and protective-proceeding details remain sealed under [Subcore 19-D Safeguards for Those at Risk of Violence and Survivors](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors). [Subcore 10-B §6.2 Related Standing Record Cross-References](subcore_10.020_standing_assessment.md#62-related-standing-record-cross-references) cross-references between linked Standing Records remain; they are record links, not a composite.
+  Survivor location, contact details, and protective-proceeding details remain sealed under [Subcore 18-D Safeguards for Those at Risk of Violence and Survivors](subcore_18.040_violence_risk_and_survivor_safeguards.md#subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors). [Subcore 10-B §6.2 Related Standing Record Cross-References](subcore_10.020_standing_assessment.md#62-related-standing-record-cross-references) cross-references between linked Standing Records remain; they are record links, not a composite.
 - **Public LEQU display:** Violation Axis and Contribution Axis slots are not published as a general attribute of a sentient. They appear in the Standing Record, in forum proceedings, in the disclosure to the gated-pathway gatekeeper where the slot is a lawful input to that gated pathway, and, for a violation at slot 5 or higher, in a public notice about that event under [§3.3 Public Notice of Violation Findings](#33-public-notice-of-violation-findings).
 
 <a id="32-plain-statement-of-effect-and-burden"></a>
@@ -192,7 +192,7 @@ This subsection sets out what is public, what stays private, and how a public no
 - **Which are published:** The record custodian publishes a public notice for each verified violation finding at Violation Axis slot **5 or higher**, whether the subject is a sentient, an institution, or a system.
   - Violation findings at slots **1 to 4** are private. They appear in the Standing Record, in forum proceedings, to the sentients harmed, and in the gatekeeper answer under [§3.1 Anti-Aggregation of Gated-Pathway Effects](#31-anti-aggregation-of-gated-pathway-effects).
   - Contribution is private at every slot. A contributor may choose to publish their own contribution record and may withdraw the choice. No one may require or press a contributor to publish, and not publishing is never an adverse fact ([Subcore 10-B §4.2 Silence Is the Default](subcore_10.020_standing_assessment.md#42-silence-is-the-default)).
-- **When it is published:** Only once the violation finding is final: the time to review or challenge it under [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) has run, or the review has ended with the violation finding standing.
+- **When it is published:** Only once the violation finding is final: the time to review or challenge it under [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) has run, or the review has ended with the violation finding standing.
   - A hold, an allegation, or a violation finding still under review is never published.
   - If a published violation finding is later set aside or corrected, the custodian publishes the correction in the same place with the same prominence and takes the original down.
 - **What the notice says:** the event or pattern; the subject found responsible; the duty violated; what was found; the Violation Axis slot for that event; the remedy ordered and whether it has been delivered; and the name of any lock imposed and the gated pathway it closes.
@@ -306,7 +306,7 @@ Archival is not deletion. [Evidence Preservation](definitions/transparency_and_a
 <a id="5-enforcement-realism-and-remedy-systems"></a>
 ### 5. Enforcement Realism and Remedy Systems
 
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [Remedy Systems and Institutional Redress Capacity](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Remedy Systems and Institutional Redress Capacity](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity).
 
 *In plain terms: standing consequences and redress count only when real institutions can deliver them. This section applies the [Chapter Two §6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy) principle to that machinery. Day-to-day staffing, funding, backlog, and succession rules live in the institutions layer.*
 
@@ -320,7 +320,7 @@ Consequences under this chapter only count if real institutions can carry them o
   - monitor follow-through;
   - enforce safeguards; and
   - review locks.
-- **Read with:** **Article XVII-B** (*Right to Redress and Remedy*), and [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) for forum supervision.
+- **Read with:** **Article XVII-B** (*Right to Redress and Remedy*), and [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) for forum supervision.
 
 Standing integration fails if consequences exist only on paper. Adopters must keep the practical capacity, and keep it timely, to:
 
@@ -358,7 +358,7 @@ The full rules are in [Subcore 13-A — §4 Remedy-System Durability and Parity]
 
 - **Durable bodies:** forums, oversight bodies, complaint offices, technical review bodies, and rights-sensitive administrative systems have enough staffing, funding, independence, records capacity, accessibility, and succession planning, scaled to risk, case volume, vulnerability, and rights sensitivity.
 - **High-impact systems:** child protection, environmental enforcement, benefits administration, detention oversight, public-health response, and comparable systems have remedy systems able to take in, preserve, review, and enforce on time.
-- **Clear roles:** timing follows [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), Technical Forums set capacity and measurement standards without commanding remedy systems, and the primary-stakes forum family answers for performance.
+- **Clear roles:** timing follows [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), Technical Forums set capacity and measurement standards without commanding remedy systems, and the primary-stakes forum family answers for performance.
 - **Hollow capacity is a violation:** designed backlog, inaccessible intake, chronic underfunding, dependence on one fragile office, chronic milestone failure, and under-appointment of the benches named in the subcore text violate this rule where they foreseeably nullify challenge or remedy.
 - **Public baseline and coordination office:** the [Subcore 7-L Public Remedy and Restoration Office](subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) administers post-order remedy delivery, restitution escrow, reassessment intake and completion verification, and public parity reporting as the public baseline and fallback alongside domain-specific remedy systems — without adjudicating cases, lifting locks on its own, or exercising coercive force.
 - <a id="52-remedy-parity-funding-minimum"></a>**Remedy-parity funding minimum:** for each system class, capacity funded for remedy, restoration, and reassessment is no less than capacity funded for locks, enforcement, and safeguards on the same class; the ratio is published, a departure is reasoned and shown not to delay remedy, and a starting reserve is held when lock machinery is first stood up.
@@ -382,7 +382,7 @@ Forums and implementation systems must be able to look through formal structure 
 <a id="55-timely-implementation"></a>
 #### 5.5 Timely Implementation
 
-Remedy commencement, correction milestones, lock review, and reassessment must satisfy [Timeliness](definitions/apex_timeliness_leg.md#timeliness-constitutional), [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), and **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*). Delay that compounds harm, conceals non-performance, or defeats review is a new verified fact for Question 3 and may justify escalated safeguards without changing the original Subcore 10-D slot.
+Remedy commencement, correction milestones, lock review, and reassessment must satisfy [Timeliness](definitions/apex_timeliness_leg.md#timeliness-constitutional), [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), and **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*). Delay that compounds harm, conceals non-performance, or defeats review is a new verified fact for Question 3 and may justify escalated safeguards without changing the original Subcore 10-D slot.
 
 Rights and standing consequences are real only when sentients can invoke them, verify them, fund practical repair, obtain timely review, and enforce obligations against the actors functionally responsible.
 

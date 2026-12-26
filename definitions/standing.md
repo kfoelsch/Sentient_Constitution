@@ -38,8 +38,8 @@ This file is the constitutional owner of definitions on **standing** under [Chap
   - [Adjudication and Dispute Resolution](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution),
   - [Subcore 10-D §6](../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (S10-D §6),
   - [Chapter Twelve §3.2](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (12.000 §3.2), and
-  - [Chapter Fourteen](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (S19-A) where materially implicated.
-- Downstream: [Chapter One §8.2 How the Full Chain Fits Together](../core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (*binding chain map for the Chapters Fourteen through Twenty-One pipeline*).
+  - [Chapter Fourteen](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (S17-A) where materially implicated.
+- Downstream: [Chapter One §8.2 How the Full Chain Fits Together](../core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (*binding chain map for the Chapters Fourteen through Twenty pipeline*).
 
 </details>
 
@@ -88,7 +88,7 @@ Where admission scope is met, this cluster is the shared home for the Chapter Th
   - [Influence Pathway](standing.md#defa36-influence-pathway);
   - [Standing Lock](standing.md#defa311-standing-lock).
 
-**Anti-bypass.** Compartments: narrative, procedural, evidentiary, standing-effect, and incident-gravity. Separating them is non-compliant where it defeats joint assessment, verified-input gates, standing-lock discipline, Chapter Fourteen designation review, or non-substitution discipline required by Chapters Fourteen through Twenty. See [§14.1.1 Anti-Segmentation Principle](../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle).
+**Anti-bypass.** Compartments: narrative, procedural, evidentiary, standing-effect, and incident-gravity. Separating them is non-compliant where it defeats joint assessment, verified-input gates, standing-lock discipline, Chapter Fourteen designation review, or non-substitution discipline required by Chapters Fourteen through Nineteen. See [§14.1.1 Anti-Segmentation Principle](../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle).
 
 See **Anti-Segmentation Principle**.
 
@@ -107,7 +107,7 @@ See **Anti-Segmentation Principle**.
 
 - Canonical owner: numeric slot assignment remains with the
   - [Subcore 10-D §8 unified scale](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (S10-D §8), controlled only by verified impact.
-  - [Chapter Fourteen](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (S19-A), especially its
+  - [Chapter Fourteen](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (S17-A), especially its
   - [Chapter Fourteen §3](../core_14.000_misconduct_designation.md#3-how-designation-decisions-work--continuity-and-tetrad-capture-frame) (14.000 §3),
   - [criteria set](../core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale),
   - [designation analysis](../core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation), and
@@ -154,7 +154,7 @@ See **Anti-Segmentation Principle**.
 <a id="anti-constitutional-misconduct-review-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
-    - use Chapter Fourteen criteria, an adopting document, process note, subsidiary body, forum shortcut, legacy tier label, character descriptor, or Subcore 10-D / Chapter Sixteen standing lock to assign or move the numeric Violation Axis slot; or
+    - use Chapter Fourteen criteria, an adopting document, process note, subsidiary body, forum shortcut, legacy tier label, character descriptor, or Subcore 10-D / Chapter Fifteen standing lock to assign or move the numeric Violation Axis slot; or
     - add the ACMD without Chapter Fourteen criteria and safeguards.
 
 ---
@@ -487,16 +487,16 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The special lock attached to a verified, unresolved or materially unremedied finding of wrongdoing carried out through an institution or enterprise. Its gated pathway, look-through scope, protected interests, corrective conditions, independent review route, and gate effect are those stated in Chapter Eighteen §4.5 Special locks.
+    - **Covers:** The special lock attached to a verified, unresolved or materially unremedied finding of wrongdoing carried out through an institution or enterprise. Its gated pathway, look-through scope, protected interests, corrective conditions, independent review route, and gate effect are those stated in Chapter Seventeen §4.5 Special locks.
     - **Rule:** Apply the special lock to the specified institutional authority pathway after a verified, unresolved or materially unremedied finding.
     - **Not a defense:** The lock does not generally prohibit forming or operating an institution.
   - **Out of scope:** A restriction on forming or operating an institution as such (other than forming a successor, see [Chapter Twelve §4.1.7 Successors](../core_12.000_violation_consequences.md#417-successors)), on unrelated authority pathways, or on wages, participation, protected reporting, survival access, or the Rights-Floor minimums. An Interim Hold on specific verified facts is not this lock and creates no standing effect.
 - **How to measure and assess**
   - **Primary measure:** The Violation Axis and Accountability and Timeliness measurement families, based on verified violation findings.
 
-    **Primary assessment:** Apply the attachment and evidence requirements for special locks. Name the verified institution or enterprise used, the subject's role, the authority pathway, the risk of recurrence, the corrective conditions, and the independent review route. Assess restoration only under Chapter Eighteen §4.5 Special locks.
+    **Primary assessment:** Apply the attachment and evidence requirements for special locks. Name the verified institution or enterprise used, the subject's role, the authority pathway, the risk of recurrence, the corrective conditions, and the independent review route. Assess restoration only under Chapter Seventeen §4.5 Special locks.
 - **What must hold**
-  - **Primary failure:** It is non-compliant to attach the lock without a verified violation finding, extend it beyond the named authority pathway, use it as a gate on forming or operating a body (other than forming a successor), or lift or narrow it without the independent restoration finding and reasons Chapter Sixteen requires.
+  - **Primary failure:** It is non-compliant to attach the lock without a verified violation finding, extend it beyond the named authority pathway, use it as a gate on forming or operating a body (other than forming a successor), or lift or narrow it without the independent restoration finding and reasons Chapter Fifteen requires.
 
 ---
 
@@ -647,7 +647,7 @@ See **Anti-Segmentation Principle**.
     - [Chapter Two §12.1.5 Rights-Collision Decision Test](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5)
     - [20. Integrated Application](../core_02.050_governance_incentive_application.md#20-integrated-application) (standing effects read through integrated interpretive framework).
 - Canonical owner:
-  - [Subcore 10-F §3 Records Do Not Change](../subcore_10.060_standing_integration.md#3-chapter-ten-records-do-not-change) (S10-F §3) through Chapter Nineteen (*immutable inputs, integration, descriptors, consequences, final standing effect, restoration, enforcement, and non-substitution*); read with
+  - [Subcore 10-F §3 Records Do Not Change](../subcore_10.060_standing_integration.md#3-chapter-ten-records-do-not-change) (S10-F §3) through Chapter Eighteen (*immutable inputs, integration, descriptors, consequences, final standing effect, restoration, enforcement, and non-substitution*); read with
   - [Subcore 10-B — §4 Standing Records](../subcore_10.020_standing_assessment.md#4-question-1--what-happened) (S10-B §4),
   - [Subcore 10-B §4 Standing Records as the unit of application](../subcore_10.020_standing_assessment.md#4-question-1--what-happened) (S10-B §4),
   - [Subcore 10-B §6 Standing Record operational requirements](../subcore_10.020_standing_assessment.md#6-verification-and-record-requirements) (S10-B §6), and
@@ -667,9 +667,9 @@ See **Anti-Segmentation Principle**.
       - It may affect trust eligibility, roles, delegated authority, recognition, restriction, restoration, remediation, safeguards, and review for gated pathways.
       - Positive paths include [**competency clearances**](standing.md#defa33-competency-clearance) against published [**competency bars**](standing.md#defa32-competency-bar).
       - Restrictive paths include [**standing locks**](standing.md#defa311-standing-lock), remedy and correction duties, and named safeguards.
-      - Gated-pathway outcomes under Chapter Nineteen **§2** (*Final Standing Effect*) include open, open with safeguards, limited, blocked, restoration-only, and no effect — stated separately for each gated pathway.
+      - Gated-pathway outcomes under Chapter Eighteen **§2** (*Final Standing Effect*) include open, open with safeguards, limited, blocked, restoration-only, and no effect — stated separately for each gated pathway.
       - It is a decision consequence, not a dignity rank, Rights-Floor measure, merged merit score, universal reputation label, or part of the Standing Record itself.
-      - Chapter Three pointer; canonical mechanics: Chapter Fourteen **section 3** and Chapter Sixteen **sections 1**, **4**, **5**, **6**, and **7**.
+      - Chapter Three pointer; canonical mechanics: Chapter Fourteen **section 3** and Chapter Fifteen **sections 1**, **4**, **5**, **6**, and **7**.
       - The Contribution Axis and Violation Axis must stay separately traceable and may not be netted, averaged, offset, or substituted for each other.
       - Read with [Article XXIX-B: Restriction Floors](../core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) when coercive or restrictive standing-linked measures are involved.
     - **Rule:** Apply consequences from the linked, verified axis-specific inputs to the relevant gated pathway.
@@ -685,13 +685,13 @@ See **Anti-Segmentation Principle**.
     - Keep every **standing effect** traceable to [Subcore 10-B](../subcore_10.020_standing_assessment.md) **§2** (*Question 1 — What Happened?*) through **§3** (*Verification and Record Requirements*) and [Subcore 10-F](../subcore_10.060_standing_integration.md) **§1** (*Chapter Ten Records Do Not Change*) through **§11** (*Pattern applications and Question 3 routing*).
     - Evaluate it under [Auditability](transparency_and_audit.md#defo11-auditability) and [Contestability](accountability_and_redress.md#defa-s17-contestability).
     - Identify the source contribution and violation Standing Records, subject, scope, record span, review status, separate axis inputs, required cross-references, verification basis, and actual consequence for each gated pathway.
-    - Follow Chapter Sixteen **§3** (*Automatic Integration, Review, and Continuity*) decision order:
+    - Follow Chapter Fifteen **§3** (*Automatic Integration, Review, and Continuity*) decision order:
       - validate records;
       - normalize descriptors;
       - decide violation consequences (remedy, correction, and prevention) from the violation Standing Record alone;
       - decide contribution consequences from the contribution Standing Record, with a lock controlling any gated pathway it blocks (the two tracks can be decided in either order); then
       - state one final standing effect per gated pathway.
-    - When standing integration uses **contribution-linked** credit, follow Chapter Seventeen **§2.1** (*Recency and Currentness*) recency and disclosure rules.
+    - When standing integration uses **contribution-linked** credit, follow Chapter Sixteen **§2.1** (*Recency and Currentness*) recency and disclosure rules.
     - While unresolved, **violation-linked** constraints may not be time-discounted, weighted away for age, or softened by contribution upside.
     - Never treat **alleged** misconduct, intake labels, or forum-phase material as [**violation nature**](standing.md#defa317-violation-nature) / verified violation findings for standing ([Subcore 10-B — **verified inputs for standing**](../subcore_10.020_standing_assessment.md#45-verified-input-gate)).
     - Expose which inputs produced the effect — immutable records, descriptors, remedies, locks, currentness findings, competency bars, and clearances — together with weights, rules, and review routes.
@@ -859,7 +859,7 @@ See **Anti-Segmentation Principle**.
     - **Not a defense:** Combining contribution and violation measurements in one Standing Record does not satisfy axis separation.
   - **Out of scope:**
     - a [Forum Case Record](forums_and_routing.md#defa25-forum-case-record) (the case file), filing tag, temporary order, or unfinished accusation; and
-    - a merged merit score, dignity rank, or Chapter Sixteen effect decision.
+    - a merged merit score, dignity rank, or Chapter Fifteen effect decision.
 <a id="standing-record-chapter-six-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved in time for the remedy to help?*
@@ -893,7 +893,7 @@ See **Anti-Segmentation Principle**.
     - omit required links between related axis records;
     - apply an effect without a reviewable source record;
     - hide inputs, evidence, calibration assumptions, versions, or contest paths;
-    - put a Chapter Sixteen effect decision inside a Chapter Fourteen record;
+    - put a Chapter Fifteen effect decision inside a Chapter Fourteen record;
     - treat a [Forum Case Record](forums_and_routing.md#defa25-forum-case-record), filing tag, temporary order, or unfinished accusation as a Standing Record;
     - impose actor-specific adverse standing from a collective record without verified linkage;
     - let the subject, a claimant, a challenger, or an office in their control line verify the facts, enter the Standing Record, or hold custody of it;
@@ -1044,7 +1044,7 @@ See **Anti-Segmentation Principle**.
     - **Not a defense:** A shared incident label does not replace criterion-specific proof.
   - **Out of scope:**
     - ordinary separate case files for truly unrelated incidents; and
-    - Chapter Sixteen character-descriptor attachments that do not assign or move the Subcore 10-D impact slot.
+    - Chapter Fifteen character-descriptor attachments that do not assign or move the Subcore 10-D impact slot.
 <a id="unified-record-a"></a>
 <a id="unified-incident-record-a"></a>
 - **How to measure and assess**
@@ -1164,7 +1164,7 @@ See **Anti-Segmentation Principle**.
   - [Auditability](transparency_and_audit.md#defo11-auditability),
   - [Contestability](accountability_and_redress.md#defa-s17-contestability), and
   - [Adjudication and Dispute Resolution](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution). For a Subcore 10-D Violation Axis slot 7, 8, or 9,
-  - [Chapter Fourteen](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (S19-A) may add the corresponding anti-constitutional-misconduct designation but does not assign the numeric slot.
+  - [Chapter Fourteen](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (S17-A) may add the corresponding anti-constitutional-misconduct designation but does not assign the numeric slot.
 
 </details>
 
@@ -1188,7 +1188,7 @@ See **Anti-Segmentation Principle**.
     - **Not a defense:** A contribution record does not substitute for a verified violation finding.
   - **Out of scope:**
     - allegations, intake labels, provisional routing tags, or unresolved forum-phase narratives;
-    - intent, coercion, concealment, or response descriptors (Chapter Sixteen attachments — not Axis II slot assignment); and
+    - intent, coercion, concealment, or response descriptors (Chapter Fifteen attachments — not Axis II slot assignment); and
     - [**contribution nature**](standing.md#defa34-contribution-nature) or verified contribution records.
 <a id="violation-nature-chapter-six-a"></a>
 - **How to measure and assess**

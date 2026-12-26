@@ -5,8 +5,8 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-A**. It was added on 2026-11-23.
 >
-> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Electoral Office*); [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility).
-> **Downstream:** [Subcore 20-B §3 Disclosure Register and Protected-Identity Route](subcore_20.020_selection_funding.md#3-disclosure-register-and-protected-identity-route); [Subcore 20-D §6 Lot Drawn from an Elected Pool](subcore_20.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool); adopted implementation text that sets an adopter's roll format, ballot and count procedures, and audit method.
+> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Electoral Office*); [Chapter Nineteen §6.1 Entitlement and Eligibility](core_19.000_governance.md#61-entitlement-and-eligibility).
+> **Downstream:** [Subcore 19-B §3 Disclosure Register and Protected-Identity Route](subcore_19.020_selection_funding.md#3-disclosure-register-and-protected-identity-route); [Subcore 19-D §6 Lot Drawn from an Elected Pool](subcore_19.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool); adopted implementation text that sets an adopter's roll format, ballot and count procedures, and audit method.
 
 </details>
 
@@ -24,8 +24,8 @@ Subcore 7-A is the constitutional owner of **electoral administration**: the ele
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
-- Read with: [Subcore 20-C Voting Entitlement](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Read with: [Subcore 19-C Voting Entitlement](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement).
 
 </details>
 
@@ -37,8 +37,8 @@ Subcore 7-A is the constitutional owner of **electoral administration**: the ele
 
 **Role:** Where it sits:
 
-- [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility) and [Subcore 20-C Voting Entitlement](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) say who may vote. This office applies those rules and does not change them.
-- [Chapter Eighteen](core_18.000_assemblies.md#chapter-eighteen-assemblies) and [Chapter Twenty §3 Authorization and Legitimacy of Governing Authority](core_20.000_governance.md#3-authorization-and-legitimacy-of-governing-authority) say what is elected and how. The office runs the vote by the method they set.
+- [Chapter Nineteen §6.1 Entitlement and Eligibility](core_19.000_governance.md#61-entitlement-and-eligibility) and [Subcore 19-C Voting Entitlement](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement) say who may vote. This office applies those rules and does not change them.
+- [Chapter Seventeen](core_17.000_assemblies.md#chapter-seventeen-assemblies) and [Chapter Nineteen §3 Authorization and Legitimacy of Governing Authority](core_19.000_governance.md#3-authorization-and-legitimacy-of-governing-authority) say what is elected and how. The office runs the vote by the method they set.
 - Forums decide disputes about entitlement, results, and draws. The office decides first, and its decisions can be challenged.
 
 **Scope:** The office:
@@ -56,7 +56,7 @@ Subcore 7-A is the constitutional owner of **electoral administration**: the ele
 
 - **Choices that are not its own:**
   - decide who governs;
-  - choose the voting method or the rule for drawing voting areas, which are set in advance under [Chapter Twenty §6.2 Records, Gates, and Method Neutrality](core_20.000_governance.md#62-records-gates-and-method-neutrality); or
+  - choose the voting method or the rule for drawing voting areas, which are set in advance under [Chapter Nineteen §6.2 Records, Gates, and Method Neutrality](core_19.000_governance.md#62-records-gates-and-method-neutrality); or
   - endorse or oppose any candidate or question;
 - **Matters for a forum:**
   - decide a sentience status, a subject count, or a standing lock; or
@@ -77,7 +77,7 @@ Subcore 7-A is the constitutional owner of **electoral administration**: the ele
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility).
+- Upstream: [Chapter Nineteen §6.1 Entitlement and Eligibility](core_19.000_governance.md#61-entitlement-and-eligibility) (19.000 §6.1).
 - Read with: [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*).
 
 </details>
@@ -103,9 +103,9 @@ Those rules must apply equally to every kind of sentient and stay open to public
     - [Participation](definitions/apex_participation_leg.md#participation): every entitled sentient is on the roll and can vote;
     - [Oversight](definitions/apex_oversight_leg.md#oversight): the roll, the count, and the draws are run outside those who compete;
     - [Accountability](definitions/apex_accountability_leg.md#accountability): every result and every correction is published and can be checked;
-- Chapter Twenty:
-  - [§6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility), whose entitlement, residence, and one-subject rules the roll applies;
-  - [§6.2 Records, Gates, and Method Neutrality](core_20.000_governance.md#62-records-gates-and-method-neutrality), which requires rules in advance and verifiable outcomes;
+- Chapter Nineteen:
+  - [§6.1 Entitlement and Eligibility](core_19.000_governance.md#61-entitlement-and-eligibility), whose entitlement, residence, and one-subject rules the roll applies;
+  - [§6.2 Records, Gates, and Method Neutrality](core_19.000_governance.md#62-records-gates-and-method-neutrality), which requires rules in advance and verifiable outcomes;
 - Chapter Four Articles:
   - [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*);
   - [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
@@ -118,8 +118,8 @@ Those rules must apply equally to every kind of sentient and stay open to public
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
-- Read with: [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Read with: [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 
 </details>
 
@@ -135,7 +135,7 @@ The Electoral Office is an Independent Body and meets [Chapter Seven §3 What Ma
 These rules cover who may sit, and whom they must stay independent of:
 
 - **Competency gate:** the gate covers election administration, auditable voting and risk-limiting count verification, verifiable random-draw methods, voter-roll data protection, and non-partisan procedural fairness.
-- **Seats and terms:** the office does not run its own draw. An Integrity registrar under [Subcore 10-B §9.2 Integrity Registrar](subcore_10.020_standing_assessment.md#92-integrity-registrar) runs it by the published rule of [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
+- **Seats and terms:** the office does not run its own draw. An Integrity registrar under [Subcore 10-B §9.2 Integrity Registrar](subcore_10.020_standing_assessment.md#92-integrity-registrar) runs it by the published rule of [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 - **Named parties:** every candidate, party, and campaign in a vote or draw the office runs.
 - **No stake:** no one may hold a decision seat or senior staff post in the office while a candidate, a candidate's agent, or an officer of a party or campaign, or within one full electoral cycle after. No decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise a candidate, party, or campaign.
 
@@ -159,8 +159,8 @@ These rules are special to this office:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility).
-- Read with: [Subcore 20-C §6 Joining the Electorate](subcore_20.030_voting_entitlement.md#6-joining-the-electorate).
+- Upstream: [Chapter Nineteen §6.1 Entitlement and Eligibility](core_19.000_governance.md#61-entitlement-and-eligibility) (19.000 §6.1).
+- Read with: [Subcore 19-C §6 Joining the Electorate](subcore_19.030_voting_entitlement.md#6-joining-the-electorate).
 
 </details>
 
@@ -168,7 +168,7 @@ These rules are special to this office:
 
 *In plain terms: the roll lists everyone who may vote and no one else. You can see your own entry, fix a mistake, and challenge a refusal, and the rules for who counts are the same for every kind of sentient.*
 
-The office keeps one single, unified electorate roll (voter list) for each governance tier — such as local, regional, and national — applying [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility) and [Subcore 20-C Voting Entitlement](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) as written, so there are no duplicate or competing voter lists for the same tier of elections.
+The office keeps one single, unified electorate roll (voter list) for each governance tier — such as local, regional, and national — applying [Chapter Nineteen §6.1 Entitlement and Eligibility](core_19.000_governance.md#61-entitlement-and-eligibility) and [Subcore 19-C Voting Entitlement](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement) as written, so there are no duplicate or competing voter lists for the same tier of elections.
 
 <a id="41-eligibility-and-entries"></a>
 #### 4.1 Eligibility and Entries
@@ -176,7 +176,7 @@ The office keeps one single, unified electorate roll (voter list) for each gover
 The roll records every eligible sentient under one published rule set:
 
 - **Who is on it:** every sentient who meets the published eligibility criteria and whose residence period is complete, without its having to apply where the office already holds the facts. A sentient may also apply.
-- **Residence period:** the office counts the one-year residence period under [Subcore 20-C §6 Joining the Electorate](subcore_20.030_voting_entitlement.md#6-joining-the-electorate), including time before adoption. It publishes the method once, for every kind of sentient, and applies no other waiting period. The period runs from:
+- **Residence period:** the office counts the one-year residence period under [Subcore 19-C §6 Joining the Electorate](subcore_19.030_voting_entitlement.md#6-joining-the-electorate), including time before adoption. It publishes the method once, for every kind of sentient, and applies no other waiting period. The period runs from:
   - birth or creation in the community;
   - joining the community; or
   - for a branch, its election to be distinct.
@@ -194,8 +194,8 @@ The office records forum-decided pending statuses, locks, and restorations witho
 - **Pending entries:** an entity whose sentience status or subject count is still being decided under [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*) has a pending entry, so that its residence time is counted.
   - **When it becomes active:** on the day the status and count are settled and the residence period is complete.
   - **Who decides:** the forum. The office never decides a status or a count itself. It records what the forum decides.
-- **Standing locks:** the office records a [standing lock](core_12.000_violation_consequences.md#41-definition-and-attachment) on the governance-voting pathway under [Subcore 20-C §3 Governance-Voting Entitlement](subcore_20.030_voting_entitlement.md#3-governance-voting-entitlement), and its lifting, only on the record of the forum decision that sets or lifts it, on the day it takes effect.
-- **Withheld political voice:** under [Subcore 20-C §8 Durable Political-Voice Floor and Restoration](subcore_20.030_voting_entitlement.md#8-durable-political-voice-floor-and-restoration), a sentient's foundational voting rights (*durable political voice*) may be paused only for the gravest violations — a final forum designation of anti-constitutional misconduct at Violation Axis slot 7, 8, or 9 under [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation). The office never decides this itself:
+- **Standing locks:** the office records a [standing lock](core_12.000_violation_consequences.md#41-definition-and-attachment) on the governance-voting pathway under [Subcore 19-C §3 Governance-Voting Entitlement](subcore_19.030_voting_entitlement.md#3-governance-voting-entitlement), and its lifting, only on the record of the forum decision that sets or lifts it, on the day it takes effect.
+- **Withheld political voice:** under [Subcore 19-C §8 Durable Political-Voice Floor and Restoration](subcore_19.030_voting_entitlement.md#8-durable-political-voice-floor-and-restoration), a sentient's foundational voting rights (*durable political voice*) may be paused only for the gravest violations — a final forum designation of anti-constitutional misconduct at Violation Axis slot 7, 8, or 9 under [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation). The office never decides this itself:
   - **When it pauses:** the office marks the roll only when it receives that final forum ruling.
   - **When it restores:** the office restores full voting status on the day it receives the forum's official confirmation that required restitution is complete — or that approved partial or conditional restoration milestones have been met where full repayment is impossible despite good-faith effort.
 
@@ -214,8 +214,8 @@ Before each vote, the office applies four roll safeguards — fair registration 
 
 - **Closing the roll:** the roll for a vote closes no earlier than the **roll closing period** before it, which is fourteen days. A sentient wrongly left off may still vote by a provisional ballot that is counted once its entitlement is confirmed.
 - **Privacy:** the roll is **Type I** (*Personal Data*) under [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications). The office publishes aggregate counts by tier, area, and kind of sentient as **Type O** (*Open Public Oversight Baseline Disclosure Data*), never a list of names, except to candidates and auditors under a published lawful rule that bars any other use.
-- **Growth of the roll:** before each vote on a **Foundational Constitutional Choice**, the office publishes how much the roll grew over the year before it closed, and whether [Subcore 20-C §7.2 Second Vote after Fast Growth (Adopter-Tunable)](subcore_20.030_voting_entitlement.md#72-second-vote-after-fast-growth-adopter-tunable) calls for a second vote.
-- **Creation to shift a vote:** where the office sees a pattern of new entries that suggests sentients were created, or branches induced to be distinct, to change a vote, it reports the pattern to an **Integrity** forum. The entries stand: under Subcore 20-C §6 *Joining the Electorate* the created sentients keep their own entitlement.
+- **Growth of the roll:** before each vote on a **Foundational Constitutional Choice**, the office publishes how much the roll grew over the year before it closed, and whether [Subcore 19-C §7.2 Second Vote after Fast Growth (Adopter-Tunable)](subcore_19.030_voting_entitlement.md#72-second-vote-after-fast-growth-adopter-tunable) calls for a second vote.
+- **Creation to shift a vote:** where the office sees a pattern of new entries that suggests sentients were created, or branches induced to be distinct, to change a vote, it reports the pattern to an **Integrity** forum. The entries stand: under Subcore 19-C §6 *Joining the Electorate* the created sentients keep their own entitlement.
 
 <a id="5-running-and-counting-votes"></a>
 
@@ -224,8 +224,8 @@ Before each vote, the office applies four roll safeguards — fair registration 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Twenty §6.2 Records, Gates, and Method Neutrality](core_20.000_governance.md#62-records-gates-and-method-neutrality) (20.000 §6.2).
-- Read with: [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies) (18.000 §8).
+- Upstream: [Chapter Nineteen §6.2 Records, Gates, and Method Neutrality](core_19.000_governance.md#62-records-gates-and-method-neutrality) (19.000 §6.2).
+- Read with: [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies) (17.000 §8).
 
 </details>
 
@@ -235,16 +235,16 @@ Before each vote, the office applies four roll safeguards — fair registration 
 
 The office runs every election, recall vote, and community referendum under these governing rules:
 
-- **Community referendums:** [Chapter Eighteen §7 Community Referendums](core_18.000_assemblies.md#7-community-referendums);
-- **Elections and recalls:** [Chapter Twenty §3.2.3 Contested Selection, Opposition Protection, and Peaceful Succession](core_20.000_governance.md#323-contested-selection-opposition-protection-and-peaceful-succession); and
-- **Pre-published voting methods:** [Subcore 20-F §3 Records, Gates, and Method Neutrality](subcore_20.060_binding_collective_choice.md#3-records-gates-and-method-neutrality).
+- **Community referendums:** [Chapter Seventeen §7 Community Referendums](core_17.000_assemblies.md#7-community-referendums);
+- **Elections and recalls:** [Chapter Nineteen §3.2.3 Contested Selection, Opposition Protection, and Peaceful Succession](core_19.000_governance.md#323-contested-selection-opposition-protection-and-peaceful-succession); and
+- **Pre-published voting methods:** [Subcore 19-F §3 Records, Gates, and Method Neutrality](subcore_19.060_binding_collective_choice.md#3-records-gates-and-method-neutrality).
 
 <a id="51-before-and-during-the-vote"></a>
 #### 5.1 Before and During the Vote
 
 Before polls open and while voting is underway, the office enforces equal access and pre-published rules:
 
-- **Voting areas:** where a vote is counted by area, the office draws the area lines by the rule published under [Chapter Twenty §6.2 Records, Gates, and Method Neutrality](core_20.000_governance.md#62-records-gates-and-method-neutrality), before the vote is called, and publishes the lines with the reasons for them. The lines can be challenged like any other act of the office (§9 Records, Audit, and Challenge).
+- **Voting areas:** where a vote is counted by area, the office draws the area lines by the rule published under [Chapter Nineteen §6.2 Records, Gates, and Method Neutrality](core_19.000_governance.md#62-records-gates-and-method-neutrality), before the vote is called, and publishes the lines with the reasons for them. The lines can be challenged like any other act of the office (§9 Records, Audit, and Challenge).
 - **Access:** every entitled sentient can vote in a form it can use, including sentients with disabilities and non-human sentients, at no cost to it. The office publishes how each form of voting works and keeps the secrecy of each vote.
 - **Equal treatment of candidates:** every candidate and every side of a question gets the same information, the same deadlines, and the same access to observe.
 
@@ -262,7 +262,7 @@ Every vote is counted in public view and released on fixed statutory clocks:
 Before certifying any outcome, the office verifies the count through statistical hand-audits, open tally data, and hardened voting hardware:
 
 - **Audit after every vote:** before a result is certified, the office compares a random sample of ballots with the count, by a published risk-limiting method, and widens the sample until the method's confidence is met. The sample, the method, and the findings are published.
-- **Count data anyone can verify:** the office publishes the ballot and tally data the count rests on, in a form that lets anyone redo it without revealing any sentient's vote, as Chapter Twenty §6.2 *Records, Gates, and Method Neutrality*, under *Verifiable outcomes* requires.
+- **Count data anyone can verify:** the office publishes the ballot and tally data the count rests on, in a form that lets anyone redo it without revealing any sentient's vote, as Chapter Nineteen §6.2 *Records, Gates, and Method Neutrality*, under *Verifiable outcomes* requires.
 - **Machines:** any software or device used to record or count votes must meet strict hardware and verification safeguards:
   - **Open, durable, and independently tested:** its design and code are published for inspection, it leaves a paper or other durable trail that any sentient can inspect, and an outside reviewer tests it before each use;
   - **Non-networked and verified before and after every vote:** voting and counting machines must be non-networked (air-gapped, with no wireless or external network hardware) and run verified software installations whose cryptographic hashes are verified before polls open and re-verified after polls close; and
@@ -274,8 +274,8 @@ Before certifying any outcome, the office verifies the count through statistical
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies) (18.000 §8).
-- Read with: [Chapter Twenty §6.2 Records, Gates, and Method Neutrality](core_20.000_governance.md#62-records-gates-and-method-neutrality) (20.000 §6.2).
+- Upstream: [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies) (17.000 §8).
+- Read with: [Chapter Nineteen §6.2 Records, Gates, and Method Neutrality](core_19.000_governance.md#62-records-gates-and-method-neutrality) (19.000 §6.2).
 
 </details>
 
@@ -283,7 +283,7 @@ Before certifying any outcome, the office verifies the count through statistical
 
 *In plain terms: those in power cannot use an emergency to put off an election. Only this office can say a fair vote is impossible, and it must say why and set a new date.*
 
-Where an emergency under [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies) may make a fair election impossible in an area, the office, not the executive, certifies whether it is, publishes its reasons, and sets the new date within the limits of that section.
+Where an emergency under [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies) may make a fair election impossible in an area, the office, not the executive, certifies whether it is, publishes its reasons, and sets the new date within the limits of that section.
 
 <a id="7-selection-funding-register"></a>
 
@@ -292,7 +292,7 @@ Where an emergency under [Chapter Eighteen §8 Emergencies](core_18.000_assembli
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 20-B §3 Disclosure Register and Protected-Identity Route](subcore_20.020_selection_funding.md#3-disclosure-register-and-protected-identity-route).
+- Upstream: [Subcore 19-B §3 Disclosure Register and Protected-Identity Route](subcore_19.020_selection_funding.md#3-disclosure-register-and-protected-identity-route).
 - Read with: [Subcore 7-I §4 What It Collects](subcore_07.090_public_disclosure_office.md#4-what-it-collects).
 
 </details>
@@ -301,15 +301,15 @@ Where an emergency under [Chapter Eighteen §8 Emergencies](core_18.000_assembli
 
 *In plain terms: who paid for each campaign is in a public, searchable list, kept by the same office that runs the vote, and compared with the caps.*
 
-The office keeps the disclosure register of [Subcore 20-B §3 Disclosure Register and Protected-Identity Route](subcore_20.020_selection_funding.md#3-disclosure-register-and-protected-identity-route). It applies these caps and limits:
+The office keeps the disclosure register of [Subcore 19-B §3 Disclosure Register and Protected-Identity Route](subcore_19.020_selection_funding.md#3-disclosure-register-and-protected-identity-route). It applies these caps and limits:
 
-- [Subcore 20-B §5 Contribution Caps](subcore_20.020_selection_funding.md#5-contribution-caps); and
-- [Subcore 20-B §6 Third-Party Spending Limits](subcore_20.020_selection_funding.md#6-third-party-spending-limits).
+- [Subcore 19-B §5 Contribution Caps](subcore_19.020_selection_funding.md#5-contribution-caps); and
+- [Subcore 19-B §6 Third-Party Spending Limits](subcore_19.020_selection_funding.md#6-third-party-spending-limits).
 
 The office's duties under the register are:
 
 - **Timely entries:** each gift is entered within the **register entry period**, which is seven days, or twenty-four hours for a gift received within the fourteen days before a vote.
-- **Protected-identity panel:** the "independent seat" of Subcore 20-B §3 *Disclosure Register and Protected-Identity Route* is a panel of the office drawn separately from its other seats. Its members see the donor's identity and the risk, never a campaign's plans, and do not sit on decisions about that campaign's other filings.
+- **Protected-identity panel:** the "independent seat" of Subcore 19-B §3 *Disclosure Register and Protected-Identity Route* is a panel of the office drawn separately from its other seats. Its members see the donor's identity and the risk, never a campaign's plans, and do not sit on decisions about that campaign's other filings.
 - **Apparent violations:** the office publishes each apparent violation of a cap or limit and refers it to the forum that hears it. It does not itself impose a sanction.
 - **Filed with the Public Disclosure Office:** the office files each entry that concerns an [interested party](definitions/governance_architecture.md#defa-s46-interested-party) with the Public Disclosure Office, under [Subcore 7-I §4 What It Collects](subcore_07.090_public_disclosure_office.md#4-what-it-collects), keeping the protected-identity route.
 
@@ -320,8 +320,8 @@ The office's duties under the register are:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
-- Read with: [Subcore 20-D §4 Published Integrity Rules](subcore_20.040_sortition_integrity.md#4-published-integrity-rules).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Read with: [Subcore 19-D §4 Published Integrity Rules](subcore_19.040_sortition_integrity.md#4-published-integrity-rules).
 
 </details>
 
@@ -329,9 +329,9 @@ The office's duties under the register are:
 
 *In plain terms: when a public seat is filled by lottery, the office runs the lottery, so no assembly or executive can choose who wins it.*
 
-The office runs, by the published method of [Subcore 20-D §4 Published Integrity Rules](subcore_20.040_sortition_integrity.md#4-published-integrity-rules):
+The office runs, by the published method of [Subcore 19-D §4 Published Integrity Rules](subcore_19.040_sortition_integrity.md#4-published-integrity-rules):
 
-- the draws that fill the seats of upper assemblies from the elected members of smaller ones, under [Subcore 20-D §6 Lot Drawn from an Elected Pool](subcore_20.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool); and
+- the draws that fill the seats of upper assemblies from the elected members of smaller ones, under [Subcore 19-D §6 Lot Drawn from an Elected Pool](subcore_19.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool); and
 - the appointment draws of every Independent Body under *Appointment by sortition* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), including the forum families, except its own draw (§3 Independence and Placement) and where a designating text names another body.
 
 Each body keeps its own competency gate and conflict screen; the office runs the draw from the pool the body certifies, publishes the pool size and the result together, and does not change the pool.
@@ -342,7 +342,7 @@ Each body keeps its own competency gate and conflict screen; the office runs the
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
 - Read with: [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 
 </details>
@@ -355,7 +355,7 @@ These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
 - *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
-- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+- the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
 
@@ -371,7 +371,7 @@ For this office:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
 - Read with: [§4 The Electorate Roll](#4-the-electorate-roll).
 
 </details>

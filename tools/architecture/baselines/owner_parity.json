@@ -35,10 +35,6 @@
       "snippet": "    S2[[\"Chapter Ten — Standing<br/>records<br/><br/>Outside this chapter\"]]"
     },
     {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::6137ea36b035",
-      "snippet": "The certification interval, and the financial, resource, or special audit that falls at its midpoint, are set by system class in [Chapter Seventeen §5 Timely Re"
-    },
-    {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::7b7cbdea75cf",
       "snippet": "  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:"
     },
@@ -57,6 +53,10 @@
     {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::da7b92ceb329",
       "snippet": "> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Subcore 8-B** —"
+    },
+    {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::f7ceb4f8bd50",
+      "snippet": "The certification interval, and the financial, resource, or special audit that falls at its midpoint, are set by system class in [Chapter Sixteen §5 Timely Reso"
     },
     {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::fc11afec5bfd",
@@ -119,76 +119,76 @@
       "snippet": "put the owner domain in bold"
     },
     {
-      "key": "subcore_16.010_forum_intake_default_venue.md::17934328cd2b",
+      "key": "subcore_15.010_forum_intake_default_venue.md::17934328cd2b",
       "snippet": "the owner line must come before the first gloss or section heading "
     },
     {
-      "key": "subcore_16.020_forum_case_seats_contest_routing.md::17934328cd2b",
+      "key": "subcore_15.020_forum_case_seats_contest_routing.md::17934328cd2b",
       "snippet": "the owner line must come before the first gloss or section heading "
     },
     {
-      "key": "subcore_17.010_shared_technical_standards.md::3975784ea923",
+      "key": "subcore_16.010_shared_technical_standards.md::3975784ea923",
       "snippet": "needs a visible 'is the constitutional owner of' line (a claim inside a collapsed widget does not count)"
     },
     {
-      "key": "subcore_17.020_stage_targets_outer_bounds.md::3975784ea923",
+      "key": "subcore_16.020_stage_targets_outer_bounds.md::3975784ea923",
       "snippet": "needs a visible 'is the constitutional owner of' line (a claim inside a collapsed widget does not count)"
     },
     {
-      "key": "subcore_17.030_forum_continuity.md::3975784ea923",
+      "key": "subcore_16.030_forum_continuity.md::3975784ea923",
       "snippet": "needs a visible 'is the constitutional owner of' line (a claim inside a collapsed widget does not count)"
     },
     {
-      "key": "subcore_17.040_forum_record_retention_custody.md::3975784ea923",
+      "key": "subcore_16.040_forum_record_retention_custody.md::3975784ea923",
       "snippet": "needs a visible 'is the constitutional owner of' line (a claim inside a collapsed widget does not count)"
     },
     {
-      "key": "subcore_18.010_taxation.md::17934328cd2b",
+      "key": "subcore_17.010_taxation.md::17934328cd2b",
       "snippet": "the owner line must come before the first gloss or section heading "
     },
     {
-      "key": "subcore_18.010_taxation.md::24f1308b16ea",
-      "snippet": "the line must start 'Subcore 18-A' for subcore_18.010_taxation.md"
+      "key": "subcore_17.010_taxation.md::9d5c871cc12a",
+      "snippet": "the line must start 'Subcore 17-A' for subcore_17.010_taxation.md"
     },
     {
-      "key": "subcore_20.010_governance_disclosure.md::17934328cd2b",
+      "key": "subcore_19.010_governance_disclosure.md::17934328cd2b",
       "snippet": "the owner line must come before the first gloss or section heading "
     },
     {
-      "key": "subcore_20.020_selection_funding.md::17934328cd2b",
+      "key": "subcore_19.020_selection_funding.md::17934328cd2b",
       "snippet": "the owner line must come before the first gloss or section heading "
     },
     {
-      "key": "subcore_20.030_voting_entitlement.md::17934328cd2b",
+      "key": "subcore_19.030_voting_entitlement.md::17934328cd2b",
       "snippet": "the owner line must come before the first gloss or section heading "
     },
     {
-      "key": "subcore_20.040_sortition_integrity.md::17934328cd2b",
+      "key": "subcore_19.040_sortition_integrity.md::17934328cd2b",
       "snippet": "the owner line must come before the first gloss or section heading "
     },
     {
-      "key": "subcore_20.050_role_holders_interpretive_bodies.md::17934328cd2b",
+      "key": "subcore_19.050_role_holders_interpretive_bodies.md::17934328cd2b",
       "snippet": "the owner line must come before the first gloss or section heading "
     },
     {
-      "key": "subcore_20.060_binding_collective_choice.md::17934328cd2b",
+      "key": "subcore_19.060_binding_collective_choice.md::17934328cd2b",
       "snippet": "the owner line must come before the first gloss or section heading "
     },
     {
-      "key": "subcore_20.070_public_function_handover.md::17934328cd2b",
+      "key": "subcore_19.070_public_function_handover.md::17934328cd2b",
       "snippet": "the owner line must come before the first gloss or section heading "
     },
     {
-      "key": "subcore_20.070_public_function_handover.md::86a84c5ba44d",
-      "snippet": "the line must start 'Subcore 20-G' for subcore_20.070_public_function_handover.md"
+      "key": "subcore_19.070_public_function_handover.md::7d59e9d376b3",
+      "snippet": "the line must start 'Subcore 19-G' for subcore_19.070_public_function_handover.md"
     },
     {
-      "key": "subcore_21.010_non_regression_determinations.md::163150504482",
-      "snippet": "the line must start 'Subcore 21-A' for subcore_21.010_non_regression_determinations.md"
-    },
-    {
-      "key": "subcore_21.010_non_regression_determinations.md::17934328cd2b",
+      "key": "subcore_20.010_non_regression_determinations.md::17934328cd2b",
       "snippet": "the owner line must come before the first gloss or section heading "
+    },
+    {
+      "key": "subcore_20.010_non_regression_determinations.md::e8f5312acf2c",
+      "snippet": "the line must start 'Subcore 20-A' for subcore_20.010_non_regression_determinations.md"
     }
   ]
 }

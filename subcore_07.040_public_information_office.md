@@ -20,7 +20,7 @@ Subcore 7-D is the constitutional owner of **public constitutional measurement**
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
 - Read with: [Preamble §2 Measurements Overview](core_00.000_preamble.md#2-measurements-overview).
 
 </details>
@@ -76,7 +76,7 @@ The census is not a condition of rights or standing.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
 - Read with: [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 
 </details>
@@ -110,8 +110,8 @@ The Constitution must be judged by what happens in the world, not only by what i
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
-- Read with: [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Read with: [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3).
 
 </details>
 
@@ -135,7 +135,7 @@ The Public Information Office is an Independent Body and meets [Chapter Seven §
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
 - Read with: [Preamble §3.1 Using Measurements in Governance](core_00.000_preamble.md#31-using-measurements-in-governance).
 
 </details>
@@ -154,7 +154,7 @@ The office produces and publishes its statistics under these rules:
       - **Breakdowns:** where an aggregate could conceal meaningful differences, it publishes a breakdown where reliable and consistent with §6 (*Information Handling and Privacy*). Otherwise it says why it cannot.
   - **Equal release:** results are released to everyone at the same published time. The office records a change to the release schedule and its reason. A result's content is not a reason to suppress it or favor a recipient.
 - **Figures the Constitution assigns to it:** the office produces and publishes every statistic that another part of the Constitution assigns to it, on the schedule that part needs. These include:
-  - **Wage and income benchmarks for assembly pay:** for each area an assembly serves, the wage at the sixty-sixth percentile of wage earners and real median income, which set the cash part and the outcome part of a member's pay under [Chapter Eighteen §10 Members' Pay](core_18.000_assemblies.md#10-members-pay); and
+  - **Wage and income benchmarks for assembly pay:** for each area an assembly serves, the wage at the sixty-sixth percentile of wage earners and real median income, which set the cash part and the outcome part of a member's pay under [Chapter Seventeen §10 Members' Pay](core_17.000_assemblies.md#10-members-pay); and
   - **Risk scoring:** the outcome data against which the Public Risk Office's past warnings are scored, under [Subcore 7-E §7 Working with the Other Offices](subcore_07.050_public_risk_office.md#7-working-with-the-other-offices).
 - **Fixing and checking:** figures, revisions, and corrections follow *Open work and corrections* in [Chapter Seven §6.3 Open Work and Corrections](core_07.000_independent_bodies.md#63-open-work-and-corrections), with §6 (*Information Handling and Privacy*) governing what supporting data can be public.
 
@@ -283,7 +283,7 @@ The rung accompanies the office's figure or finding when it is published, along 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
 - Read with: [One-Way Statistics Rule](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule).
 
 </details>
@@ -302,7 +302,7 @@ The rung accompanies the office's figure or finding when it is published, along 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
 - Read with: [Subcore 7-A §4 The Electorate Roll](subcore_07.010_electoral_office.md#4-the-electorate-roll).
 
 </details>
@@ -325,7 +325,7 @@ The Office of the Census plans and conducts the adopter's census on a published 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
 - Read with: [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 
 </details>
@@ -338,7 +338,7 @@ These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
 - *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
-- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+- the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
 

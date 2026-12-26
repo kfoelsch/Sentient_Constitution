@@ -322,7 +322,7 @@ The office never has the last word on a bill that it may have to pay:
 
 - **A published guide:** the office publishes the usual division for each kind of hazard and cause, and updates it whenever a forum's ruling changes it.
 - **A proposal with reasons:** the office proposes a division in each case. If everyone who would pay agrees, it stands and is published without naming the home.
-- **A forum if anyone disagrees:** the forum that [Subcore 16-A §5 Default Venue Table](subcore_16.010_forum_intake_default_venue.md#5-default-venue-table) names decides who was at fault and how the cost is divided. It follows earlier rulings in like cases, or explains why it departs from them.
+- **A forum if anyone disagrees:** the forum that [Subcore 15-A §5 Default Venue Table](subcore_15.010_forum_intake_default_venue.md#5-default-venue-table) names decides who was at fault and how the cost is divided. It follows earlier rulings in like cases, or explains why it departs from them.
 - **Corrected afterward:** if a later finding changes who was at fault, whoever paid too much is repaid.
 
 <a id="644-who-is-protected"></a>
@@ -358,7 +358,7 @@ Treatment starts sooner when the contractor is already chosen. The office uses s
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*).
-- Read with: [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (17.000 §3.2).
+- Read with: [Chapter Sixteen §3.2 Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (16.000 §3.2).
 
 </details>
 
@@ -382,7 +382,7 @@ A **condemning order** is a written decision that a home, or part of one, may no
     - **For good:** only where the home cannot be made safe, or where that would cost more than replacing it.
 - **Safeguards:**
   - **Notice and challenge:** residents and the owner get the evidence and the reasons in writing. If any of them objects, the order waits for the forum.
-  - **Who reviews it:** a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) for building safety reviews every order that is challenged and every order for good. It decides within the time [Subcore 7-AA §7.3 Which Forum Reviews It](subcore_07.270_public_inspection_office.md#73-which-forum-reviews-it) sets for the risk class of the danger.
+  - **Who reviews it:** a [Technical Forum Domain](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) for building safety reviews every order that is challenged and every order for good. It decides within the time [Subcore 7-AA §7.3 Which Forum Reviews It](subcore_07.270_public_inspection_office.md#73-which-forum-reviews-it) sets for the risk class of the danger.
   - **Danger that cannot wait:** the Public Inspection Office may use a danger stop under [Subcore 7-AA §7 Danger Stops](subcore_07.270_public_inspection_office.md#7-danger-stops). Residents are housed the same day under **Article III-G** (*Temporary Displacement from Home*), by this office if the owner does not.
   - **No eviction by the office:** the order closes a building. If a resident refuses to leave, only a forum may order it, on the terms of **Article III-A** (*Survival*).
 
@@ -407,7 +407,7 @@ A place that can last only with protection is **viable with protection**, and th
 Neither the office nor the forum can make a ruling alone:
 
 - **The office prepares the case:** it gathers past losses, forecasts from the risk, stewardship, and ecology offices, the cost of protection, and what residents and owners say. It publishes a draft ruling for comment.
-- **The technical forum decides the science:** a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) with experts in that danger decides how likely the loss is, whether protection would work, and how sure the evidence is. The office may not change those findings.
+- **The technical forum decides the science:** a [Technical Forum Domain](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) with experts in that danger decides how likely the loss is, whether protection would work, and how sure the evidence is. The office may not change those findings.
 - **The office applies the test:** it issues the ruling only as far as the forum's findings support it. Where the two disagree, there is no ruling, and both publish their reasons.
 - **An objection goes to other experts:** a challenge to the science goes to a different panel, and none of the first panel's members sits on it.
 
@@ -416,7 +416,7 @@ Neither the office nor the forum can make a ruling alone:
 
 The office opens a case:
 
-- **Before rebuilding:** after a disaster destroys homes, before public money rebuilds them. The ruling is made within the Tier P outer bound of [Chapter Seventeen §5.2 Stages and Outer Bounds](core_17.000_forum_families_escalation_timeliness_support.md#52-stages-and-outer-bounds), and residents have safe homes in the meantime.
+- **Before rebuilding:** after a disaster destroys homes, before public money rebuilds them. The ruling is made within the Tier P outer bound of [Chapter Sixteen §5.2 Stages and Outer Bounds](core_16.000_forum_families_escalation_timeliness_support.md#52-stages-and-outer-bounds), and residents have safe homes in the meantime.
 - **Before a disaster:** where its housing watch shows repeated loss or fast-rising danger, or where residents or an assembly ask for one with evidence.
 - **Again as things change:** whenever new evidence or new protection could change the result, and at least once every funding cycle.
 
@@ -493,7 +493,7 @@ These bodies help it build, buy, measure, and respond:
 - **Contracting:** [Subcore 7-R Public Contracting Office](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office) runs its bidding, sets up its standing contracts under [Subcore 7-R §4.1 Standing Contracts](subcore_07.180_public_contracting_office.md#41-standing-contracts), and keeps the record of how well each contractor performed;
 - **Infrastructure:** [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office) plans public works so that new homes have water, power, and transport, and does not plan new ones for homes where a place is not viable;
 - **Figures:** [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) publishes housing statistics from the office's data; and
-- **Emergencies:** when many sentients are displaced, the office offers its funded homes and its list of empty ones to those who lead the response under [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies).
+- **Emergencies:** when many sentients are displaced, the office offers its funded homes and its list of empty ones to those who lead the response under [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies).
 
 <a id="9-records-audit-and-challenge"></a>
 ### 9. Records, Audit, and Challenge
@@ -514,7 +514,7 @@ These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
 - *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
-- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+- the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
 
@@ -526,7 +526,7 @@ For this office:
     - **Closed homes and rulings:** condemning orders in totals, and every viability ruling with its map, evidence, and forum findings; and
   - **Pressure:** every recorded request to change a figure, a finding, a funding choice, or an allocation.
 - **Homes stay private:** nothing published identifies a resident or a treated home. Data that could is **Type I** (*Personal Data*) under [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications).
-- **Challenge:** a resident, owner, provider, contractor, or anyone else affected may challenge the office's acts, including a refusal of help, a demand to repay, a condemning order, or a viability ruling, before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums). A challenge to the evidence goes to a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
+- **Challenge:** a resident, owner, provider, contractor, or anyone else affected may challenge the office's acts, including a refusal of help, a demand to repay, a condemning order, or a viability ruling, before an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums). A challenge to the evidence goes to a [Technical Forum Domain](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
 
 <a id="10-statistical-process-control"></a>
 ### 10. Statistical Process Control

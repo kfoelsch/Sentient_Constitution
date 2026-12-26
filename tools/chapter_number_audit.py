@@ -286,6 +286,9 @@ def run(root: Path, fail: bool, *, shrink: bool = False) -> int:
     disk = {path.relative_to(root).as_posix() for path in (root / "definitions").glob("*.md")}
     if disk != registered:
         problems.append(f"Definition registry paths disagree with disk: {sorted(disk ^ registered)}")
+    core_homes = {int(row["core_home"]) for row in rows if row.get("layer") == "CORE" and row.get("status") == "active"}
+    if core_homes and core_homes != set(range(max(core_homes) + 1)):
+        problems.append(f"Core chapter homes must be consecutive from zero: missing {sorted(set(range(max(core_homes) + 1)) - core_homes)}")
     counts = {layer: sum(1 for row in rows if row.get("layer") == layer) for layer in ("CORE", "SUBCORE")}
     corpus = len(rows) - counts["CORE"] - counts["SUBCORE"]
     expected = (data.get("expected_core_count"), data.get("expected_subcore_count"), data.get("expected_corpus_count"))

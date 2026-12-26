@@ -34,7 +34,7 @@ This file is the constitutional owner of definitions on **capture and resistance
   - [§16.1 Shared Stewardship Standard](../core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard), and
   - [§16.2 Alignment under Pressure](../core_02.040_stewardship_capacity_principles.md#162-alignment-under-pressure);
   - [Chapter Twelve §4.4](../core_12.000_violation_consequences.md#443-duty-to-resist) (12.000 §4.4) (*Duty to resist — violation rule and standing effects*);
-  - [CS-20.305 §10 inspectable attributable action](../corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) (*Inspectable, attributable action — minimum record of a refusal*).
+  - [CS-19.305 §10 inspectable attributable action](../corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) (*Inspectable, attributable action — minimum record of a refusal*).
 - Read with:
   - [Stewardship](stewardship_and_trust.md#defc36-stewardship),
   - [Good Faith](truth_and_publication.md#defa-i4-good-faith),
@@ -111,7 +111,7 @@ This file is the constitutional owner of definitions on **capture and resistance
     - disagreement with this Constitution or with authority acting under it;
     - peaceful, lawful advocacy to amend this Constitution or to change who holds authority;
     - dissent, peaceful protest, and civil disobedience protected by **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*); and
-    - [Necessity](harm_and_proportionality.md#defa-i6-necessity)-bounded emergency measures justified under **Chapter Two** and **Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*).
+    - [Necessity](harm_and_proportionality.md#defa-i6-necessity)-bounded emergency measures justified under **Chapter Two** and **Chapter Sixteen §6** (*Emergency Measures and Continuation Burden*).
 <a id="subversion-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — checks whether constitutional process and remedies stay usable and answerable.

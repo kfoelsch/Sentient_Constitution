@@ -22,7 +22,7 @@
 > - **Anti-relocation rule:** Subcore 8-B does not restate Chapter Three canonical definitions, Subcore 3-B anti-evasion discipline (see [Subcore 8-F §4.4](subcore_08.060_system_alignment_certification_records_recertification.md#44-non-evasion)), Subcore 10-D contribution or standing measurement, or Subcore 10-F standing effects. **[Subcore 8-F §6](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing)** states the standing bridge.
 >
 > **Upstream:** Chapter Three definitions; Subcores 3-A to 3-C record, verification, burden, and traceability of definitions to results; and [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), whose separation-of-duties requirement governs every materially binding certification act.
-> **Downstream:** [Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes) (*forum process and outcomes*) and [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing) (*record, recertification, and standing bridge*); Chapter Ten Standing Records and verified inputs; Chapter Sixteen standing effects; Chapter Sixteen forum supervision and system alignment certification pathways.
+> **Downstream:** [Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes) (*forum process and outcomes*) and [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing) (*record, recertification, and standing bridge*); Chapter Ten Standing Records and verified inputs; Chapter Fifteen standing effects; Chapter Fifteen forum supervision and system alignment certification pathways.
 
 </details>
 
@@ -39,7 +39,7 @@ Subcore 8-B is the constitutional owner of **system alignment certification eval
 
 - Upstream:
   - **Constitutional map and authority:**
-    - [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) and
+    - [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000) and
     - [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy);
   - **Defined terms:**
     - [material stake](core_00.000_preamble.md#material-stake);
@@ -88,14 +88,14 @@ Subcore 8-B is the constitutional owner of **system alignment certification eval
     - **Standing and forum routing:**
       - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*Standing Records and verified-input gate*);
       - [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*standing effects and integration*);
-      - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000) (*forum supervision, certification, alignment certification, and review*).
+      - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*forum supervision, certification, alignment certification, and review*).
 - Read with:
   - **Systems corpus:**
     - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, and
     - **CS-4.345** (*System lifecycle*);
   - **Forum corpus:**
-    - **CF-16.415** (*Routing operations, transfer, questions for ruling, and representative treatment*) and
-    - **CF-16.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*); **Article XVIII** (*Audit, Transparency, and Independent Verification*) and
+    - **CF-15.415** (*Routing operations, transfer, questions for ruling, and representative treatment*) and
+    - **CF-15.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*); **Article XVIII** (*Audit, Transparency, and Independent Verification*) and
   - **Auditing and verification:**
     - [Auditability](definitions/transparency_and_audit.md#defo11-auditability) (*auditing floors — SAC is one especially large audit process under oversight, not the sole auditing home*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*)–
     - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*).
@@ -198,7 +198,7 @@ As an oversight mechanism, certification is one especially large audit process u
     - System Data Types Record audits under **Subcore 4-A** (*Data Types*)
     - System Classification Record audits under **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*)
   - **Stewardship and lifecycle audits:**
-    - steward assurance reviews under **CS-20.305** (*Critical system stewardship*)
+    - steward assurance reviews under **CS-19.305** (*Critical system stewardship*)
     - continuous audit under **CS-4.345** (*System lifecycle*) ACA
   - **Complexity and claim audits:**
     - complexity audits under **CS-4.315** (*Comprehensibility and Complexity Stewardship*) and **Article XX-B** (*Complexity Audit and Modularity Requirements*)
@@ -216,7 +216,7 @@ The process applies by impact class, as [Subcore 8-A §8.2 Evaluation Depth for 
 - **Class L:** the same evaluation is mandatory but proportionate, with a longer default certification interval and simpler records where CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*) permits; and
 - **Class P:** the process is encouraged while the system is validly Class P, and a Class P system may use it voluntarily. It becomes mandatory on reclassification to Class L or higher, or where the operator voluntarily asserts constitutional compliance for the system.
 
-The certification interval, and the financial, resource, or special audit that falls at its midpoint, are set by system class in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Review cadence*). This chapter does not restate the numbers.
+The certification interval, and the financial, resource, or special audit that falls at its midpoint, are set by system class in [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Review cadence*). This chapter does not restate the numbers.
 
 <a id="22-certification-at-a-glance"></a>
 
@@ -351,7 +351,7 @@ flowchart TB
       - [System Boundaries](definitions/systems_institutions_charters.md#defc-s99-system-boundaries), and
       - [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter) (Chapter Three);
   - **Principles:**
-    - [Chapter Two §18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) (2.010 §18); **Article III-A** (*Survival*) and **Article IV-A** (*Rights-Floor delivery where classification gates access*); **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*) and **Article V-B** (*resource allocation and dependency stewardship where certification gates shared-infrastructure reliance*).
+    - [Chapter Two §18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) (2.050 §18); **Article III-A** (*Survival*) and **Article IV-A** (*Rights-Floor delivery where classification gates access*); **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*) and **Article V-B** (*resource allocation and dependency stewardship where certification gates shared-infrastructure reliance*).
 - Downstream:
   - **Status, scaling, and pilots:**
     - [§3.1](#31-certification-recertification-and-defects) (*certification status, recertification, and defects*);
@@ -388,7 +388,7 @@ flowchart TB
     - [CS-4.345 — System lifecycle](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle);
     - [CJS-3.130 §21 Continuity: Adversarial Robustness and Abuse-Resistance Terms](corpus_joint_structure/cjs_03.130_continuity_operations.md#cjs-3130-21-continuity-adversarial-robustness-and-abuse-resistance-terms) (*regression and hardening cycle obligations*);
   - **Forum review:**
-    - **CF-16.425 §4** (*Constitutional Alignment Certification and Review*).
+    - **CF-15.425 §4** (*Constitutional Alignment Certification and Review*).
 
 </details>
 
@@ -523,7 +523,7 @@ A **[pilot](definitions/system_certification.md#defc-i32-pilot)** is a [go-live]
 
 - Upstream:
   - **Principles and aims:**
-    - [Chapter Two §18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) (2.010 §18); Flourishing measurement family (*Wellbeing, safety, harm, and survival-floor access*); Constitutional Performance measurement family (*Constitutional Efficiency, Avoidable Burden, and Productive Capacity*);
+    - [Chapter Two §18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) (2.050 §18); Flourishing measurement family (*Wellbeing, safety, harm, and survival-floor access*); Constitutional Performance measurement family (*Constitutional Efficiency, Avoidable Burden, and Productive Capacity*);
     - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad);
     - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims);
   - **Stake and scope:**
@@ -623,7 +623,7 @@ To assess governance, incentives, and contestability, certification must apply t
   - **[Chapter Two §19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture)** — proxy integrity, short-horizon defect correction, and capture response, including:
     - **[Chapter Two §19.1.4 Role-Depth and Material-Responsibility Pathways](core_02.050_governance_incentive_application.md#1914-role-depth-and-material-responsibility-pathways)** — roles that carry real consequence, and safeguards against symbolic participation;
 - **Roles and audit:**
-  - **[Chapter Twenty §7 Authorized Roles, Competency Development, and Contribution](core_20.000_governance.md#7-authorized-roles-competency-development-and-contribution)** and **[CS-20.305 — Critical system stewardship](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)** — operative role-definition, competency, and traceability requirements where material;
+  - **[Chapter Nineteen §7 Authorized Roles, Competency Development, and Contribution](core_19.000_governance.md#7-authorized-roles-competency-development-and-contribution)** and **[CS-19.305 — Critical system stewardship](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)** — operative role-definition, competency, and traceability requirements where material;
   - **[Article XVIII: Audit, Transparency, and Independent Verification](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification)** where audit, transparency, or independent-verification Rights Floors are materially at stake.
 
 **Institutional facts.** This section asks about the governance and incentives of the system's operator or steward. Where that operator or steward is an [Institution](definitions/systems_institutions_charters.md#defc-s95-institution), those facts are found once, in its Institutional Certification Record, rather than again for every system it runs. The following facts about the Institution may be taken by link from its current Institutional Certification Record under [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation):
@@ -961,7 +961,7 @@ It also looks for evidence on attack, failure, and control:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [§4](#4-whole-system-certification-evaluation) (*whole-system evaluation, including the always-applicable sub-phase*); [§3](#3-system-class-evaluation) (*system class evaluation*); [Chapter Two §18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) (2.010 §18).
+- Upstream: [§4](#4-whole-system-certification-evaluation) (*whole-system evaluation, including the always-applicable sub-phase*); [§3](#3-system-class-evaluation) (*system class evaluation*); [Chapter Two §18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) (2.050 §18).
 - Downstream:
   - [§5.1](#51-privacy-informational-joint-invocation) (*privacy loci*);
   - [§5.2](#52-voluntary-discontinuation-major-self-modification-and-exit-rights) (*exit rights*);

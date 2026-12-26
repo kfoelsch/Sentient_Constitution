@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **binding incorporated implementation text** where [`corpus_joint_structure.md`](../corpus_joint_structure.md) is incorporated under [Chapter Twenty-Four](../core_24.000_incorporation.md). It must satisfy the Sentient Constitution and does not override or narrow it. It holds **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*) through **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*).
+> This file is **binding incorporated implementation text** where [`corpus_joint_structure.md`](../corpus_joint_structure.md) is incorporated under [Chapter Twenty-Three](../core_23.000_incorporation.md). It must satisfy the Sentient Constitution and does not override or narrow it. It holds **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*) through **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*).
 >
 > Start at the [Joint structure landing page](../corpus_joint_structure.md) for reading order, or the [joint-structure registry](cjs_00.105_registry_and_reading_rules.md) for identifier rules and the family map. Most readers reach this file from a citation rather than reading the folder front to back.
 
@@ -15,7 +15,7 @@
 - Upstream:
   - [CJS-0.110 §3](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-3-shared-implementation-corpus-preamble-contract) (*Shared Implementation-Corpus Preamble Contract*) shared implementation-corpus contract;
   - [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*) topic router;
-  - [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000) incorporation discipline and
+  - [Chapter Twenty-Three](../core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge) (23.000) incorporation discipline and
   - [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) canonical definitions.
 - Read with: [CJS-3.105 §1](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map) (*Library: Constitutional Compass and Cluster Map*) constitutional compass.
 </details>
@@ -58,16 +58,16 @@ This family operationalizes the **Accountability** leg of the [Constitutional Te
     - **CJS-3.120 §7** (*Participation: Quorum and Participatory Legitimacy Terms*);
     - **CJS-3.125 §13** (*Accountability: Procedural Integrity and Adjudication Terms*).
   - **Other corpora:**
-    - [**CS-20.305**](../corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Critical system stewardship*)
+    - [**CS-19.305**](../corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*Critical system stewardship*)
   - **Topic router:**
     - Topic routing (mandatory read-with): **CJS-R01** (*Delegated binding bodies and hybrid composition (non-forum institutions)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CI-8.210 §3** (*Delegated Subunits, Institutional Design Class, and Attachment Discipline*).
     - Topic routing (mandatory read-with): **CJS-R14** (*Institutional functional separation and non-delegable splits*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CI-6.205** (*Institutional Design, Separation of Powers, and Authority Custody*).
     - Topic routing (mandatory read-with): **CJS-R18** (*Class-scaled seat staffing and competency redundancy for materially bin…*) in
       - **CJS-0.105 §1** (*Cross-File Routing*); primary owners
       - **CI-6.205** (*Institutional Design, Separation of Powers, and Authority Custody*),
-      - **CI-20.205** (*Appointment, Competency, Rotation, and Removal*),
+      - **CI-19.205** (*Appointment, Competency, Rotation, and Removal*),
       - **CI-4.215** (*Resource Stewardship and Incentive Integrity*),
-      - **CI-16.210** (*Cross-Institution Coordination and Escalation*).
+      - **CI-15.210** (*Cross-Institution Coordination and Escalation*).
 - Constitutional basis:
   - Constitutional frame: **Accountability** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Chapter Two basis: §14.1, §6, §12.2, §19.2, §16 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
@@ -306,7 +306,7 @@ Classification-scaled governance burden
 *In plain terms: When institutional duties depend on system class or stewardship level, the governance burden must scale to the applicable class and stewardship profile.*
 
 - **What it is**
-  - **In scope:** Where an institution's duties depend on [**CS-8.305**](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) classes or **CS-20.305 — Critical system stewardship** stewardship levels, governance burden must scale with the applicable class and stewardship level profile.
+  - **In scope:** Where an institution's duties depend on [**CS-8.305**](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) classes or **CS-19.305 — Critical system stewardship** stewardship levels, governance burden must scale with the applicable class and stewardship level profile.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in classification-scaled governance burden.
 <a id="classification-scaled-governance-burden-a"></a>
 - **How to measure and assess**
@@ -421,7 +421,7 @@ Stewardship-role depth and non-symbolic governance boundary
     - **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*) and **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*);
     - **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*) and **CJS-3.120 §7** (*Participation: Quorum and Participatory Legitimacy Terms*).
   - **Other corpora:**
-    - [CF-16.450](../corpus_forum/cf_16.450_forum_continuity.md#cf-16450-forum-continuity) (*Forum continuity*) through [CF-16.460](../corpus_forum/cf_16.460_emergency_adjudication.md#cf-16460-emergency-adjudication) (*Emergency adjudication*) — Forum continuity, fallback operation, and emergency adjudication.
+    - [CF-15.450](../corpus_forum/cf_15.450_forum_continuity.md#cf-15450-forum-continuity) (*Forum continuity*) through [CF-15.460](../corpus_forum/cf_15.460_emergency_adjudication.md#cf-15460-emergency-adjudication) (*Emergency adjudication*) — Forum continuity, fallback operation, and emergency adjudication.
   - **Topic router:**
     - Topic routing (mandatory read-with): **CJS-R01** (*Delegated binding bodies and hybrid composition (non-forum institutions)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CI-8.210 §3** (*Delegated Subunits, Institutional Design Class, and Attachment Discipline*).
 - Constitutional basis:
@@ -634,9 +634,9 @@ Survival-critical access and voluntary-market interface
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in the survival-critical access and voluntary-market interface.
 <a id="survival-critical-access-and-voluntary-market-interface-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** reviewers must examine the whole access design in one review: who qualifies, what users pay, how the market or platform is built, fraud controls, whether the floor works across regions and local costs of living, and how the system is classified. Where pricing, securities, licensing, or platform infrastructure materially controls baseline access, the review must also apply [**CS-8.305**](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and **CS-20.305 — Critical system stewardship**
+  - **Primary measure:** reviewers must examine the whole access design in one review: who qualifies, what users pay, how the market or platform is built, fraud controls, whether the floor works across regions and local costs of living, and how the system is classified. Where pricing, securities, licensing, or platform infrastructure materially controls baseline access, the review must also apply [**CS-8.305**](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and **CS-19.305 — Critical system stewardship**
 
-    **Primary assessment:** Reviewers must examine the whole access design in one review: who qualifies, what users pay, how the market or platform is built, fraud controls, whether the floor works across regions and local costs of living, and how the system is classified. Where pricing, securities, licensing, or platform infrastructure materially controls baseline access, the review must also apply [**CS-8.305**](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and **CS-20.305 — Critical system stewardship**.
+    **Primary assessment:** Reviewers must examine the whole access design in one review: who qualifies, what users pay, how the market or platform is built, fraud controls, whether the floor works across regions and local costs of living, and how the system is classified. Where pricing, securities, licensing, or platform infrastructure materially controls baseline access, the review must also apply [**CS-8.305**](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and **CS-19.305 — Critical system stewardship**.
 <a id="survival-critical-access-and-voluntary-market-interface-c"></a>
 - **What must hold**
   - **Primary failure:** An arrangement fails if survival-level access effectively requires work or market participation; if published floor amounts ignore real place-based necessity without justification; if market infrastructure evades classification-scaled stewardship; or if revenue design shifts the primary cost onto indispensable access in violation of the class-aligned revenue minimum.
@@ -675,15 +675,15 @@ Temporal discipline and revalidation
     - **CJS-3.125 §14** (*Accountability: Intervention Governance and Override-Authorization Terms*).
   - **Other corpora:**
     - [**CS-4.305**](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*) and **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*)
-    - [CI-16.205](../corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md#ci-16205-procedure-integrity-contestability-and-secondary-review) (*Procedure integrity, contestability, and secondary review*)
-    - [CF-16.410](../corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md#cf-16410-panel-formation-disclosure-recusal-and-lawful-bench-constitution) (*Panel formation, disclosure, recusal, and lawful bench constitution*), [CF-16.415](../corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*Routing operations, transfer, questions for ruling, and representative treatment*), and [CF-16.420](../corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, secondary review, and exhaustion pathways*)
+    - [CI-15.205](../corpus_institutions/ci_15.205_procedure_integrity_contestability_secondary_review.md#ci-15205-procedure-integrity-contestability-and-secondary-review) (*Procedure integrity, contestability, and secondary review*)
+    - [CF-15.410](../corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md#cf-15410-panel-formation-disclosure-recusal-and-lawful-bench-constitution) (*Panel formation, disclosure, recusal, and lawful bench constitution*), [CF-15.415](../corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*Routing operations, transfer, questions for ruling, and representative treatment*), and [CF-15.420](../corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, secondary review, and exhaustion pathways*)
   - **Topic router, part 1:**
     - Topic routing (mandatory read-with): **CJS-R01** (*Delegated binding bodies and hybrid composition (non-forum institutions)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CI-8.210 §3** (*Delegated Subunits, Institutional Design Class, and Attachment Discipline*).
-    - Topic routing (mandatory read-with): **CJS-R02** (*Forum chambers, divisions, and designated panels (Chapter Sixteen fa…*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owners **CF-16.405 §7** (*Chamber Creation, Identification, and Family Boundary*), **CF-16.405 §10** (*Specialist and Technical Chamber Discipline*).
-    - Topic routing (mandatory read-with): **CJS-R03** (*Lawful panel formation, disclosure, recusal, substitution, inability-to…*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CF-16.410** (*Panel Formation, Disclosure, Recusal, and Lawful Bench Constitution*).
-    - Topic routing (mandatory read-with): **CJS-R04** (*Routing, intake, transfer, questions for ruling, representative treatme…*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CF-16.415** (*Routing Operations, Transfer, Questions for Ruling, and Representative Treatment*).
+    - Topic routing (mandatory read-with): **CJS-R02** (*Forum chambers, divisions, and designated panels (Chapter Fifteen fa…*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owners **CF-15.405 §7** (*Chamber Creation, Identification, and Family Boundary*), **CF-15.405 §10** (*Specialist and Technical Chamber Discipline*).
+    - Topic routing (mandatory read-with): **CJS-R03** (*Lawful panel formation, disclosure, recusal, substitution, inability-to…*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CF-15.410** (*Panel Formation, Disclosure, Recusal, and Lawful Bench Constitution*).
+    - Topic routing (mandatory read-with): **CJS-R04** (*Routing, intake, transfer, questions for ruling, representative treatme…*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CF-15.415** (*Routing Operations, Transfer, Questions for Ruling, and Representative Treatment*).
   - **Topic router, part 2:**
-    - Topic routing (mandatory read-with): **CJS-R05** (*Appeal, secondary review, exhaustion*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CF-16.420** (*Appeal, Secondary Review, and Exhaustion Pathways*).
+    - Topic routing (mandatory read-with): **CJS-R05** (*Appeal, secondary review, exhaustion*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CF-15.420** (*Appeal, Secondary Review, and Exhaustion Pathways*).
     - Topic routing (mandatory read-with): **CJS-R15** (*Contest-integrity monitoring (contest-pathway integrity, not merits)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CI-6.215 §3** (*Contest-Integrity Monitoring (Class A and Class B)*).
 - Constitutional basis:
   - Constitutional frame: **Accountability** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
@@ -840,7 +840,7 @@ Representative treatment
 
 *In plain terms: a forum may decide one shared question for many affected parties at once — but only when notice, representation, and contest routes stay real for everyone covered.*
 
-This sub-rule governs **common-question procedure**: a forum resolves one shared issue for many affected parties at once instead of requiring each sentient to relitigate the same underlying practice alone. It includes scope expansion to a **class** or **subclass** under [Chapter Sixteen §6 Transfer, Consolidation, and Anti-Self-Judging](../core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture), including its scope-expansion and representative-treatment provisions.
+This sub-rule governs **common-question procedure**: a forum resolves one shared issue for many affected parties at once instead of requiring each sentient to relitigate the same underlying practice alone. It includes scope expansion to a **class** or **subclass** under [Chapter Fifteen §6 Transfer, Consolidation, and Anti-Self-Judging](../core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture), including its scope-expansion and representative-treatment provisions.
 
 A **common decision rule** is the **named shared practice in dispute** for that expanded proceeding—the specific rule, policy, model behavior, eligibility test, fee formula, routing criterion, or comparable decision basis applied the same way across the group. It is the thing whose lawfulness, application, or effect the forum is deciding for everyone included, not merely a label for "many sentients were harmed." Examples include a mass-denial algorithm, a published institutional threshold, a standardized sanction trigger, or a system-default setting that drives the same result class-wide.
 
@@ -1027,13 +1027,13 @@ Emergency governance limits and anti-normalization control
 *In plain terms: pre-deliberation emergency interventions must be minimal, proportionate, time-bounded, subject to mandatory forum review that starts inside the prompt-review window, and rolled back or restored where feasible.*
 
 - **What it is**
-  - **In scope:** Pre-deliberation emergency interventions must be minimal, proportionate, time-bounded, subject to mandatory forum review begun inside the **prompt-review window** ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*)), and rolled back or restored where feasible.
+  - **In scope:** Pre-deliberation emergency interventions must be minimal, proportionate, time-bounded, subject to mandatory forum review begun inside the **prompt-review window** ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*)), and rolled back or restored where feasible.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in emergency governance limits and anti-normalization control.
 <a id="emergency-governance-limits-and-anti-normalization-control-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** emergency powers do not persist without renewed justification, revalidation, and any required CF-16.460 (*Emergency adjudication*) emergency-review or restoration pathway
+  - **Primary measure:** emergency powers do not persist without renewed justification, revalidation, and any required CF-15.460 (*Emergency adjudication*) emergency-review or restoration pathway
 
-    **Primary assessment:** Reviewers must verify that emergency powers do not persist without renewed justification, revalidation, and any required CF-16.460 (*Emergency adjudication*) emergency-review or restoration pathway.
+    **Primary assessment:** Reviewers must verify that emergency powers do not persist without renewed justification, revalidation, and any required CF-15.460 (*Emergency adjudication*) emergency-review or restoration pathway.
 <a id="emergency-governance-limits-and-anti-normalization-control-c"></a>
 - **What must hold**
   - **Primary failure:** Emergency action that lacks a forum-review path or turns emergency mode into standing governance.
@@ -1250,7 +1250,7 @@ Realignment resistance and dissolution-review trigger minimum
 *In plain terms: Repeated verified anti-constitutional misconduct, chronic misalignment, or realignment resistance must trigger structural review that can escalate when lesser measures cannot protect constitutional obligations.*
 
 - **What it is**
-  - **In scope:** Repeated, verified anti-constitutional misconduct, chronic misalignment, or realignment resistance must trigger structural review that can escalate to constrained authority, supervised operation, dissolution, disbandment, or equivalent owner-layer consequence where lesser measures cannot protect constitutional obligations. Returning a Chartered Party to below Class L by a contraction order is an equivalent consequence. The steps, clocks, findings, and enforcement for these measures are in **CI-12.210** (*Institutional failure and dissolution*) and **CI-19.205** (*Institutional accountability and sanctions*).
+  - **In scope:** Repeated, verified anti-constitutional misconduct, chronic misalignment, or realignment resistance must trigger structural review that can escalate to constrained authority, supervised operation, dissolution, disbandment, or equivalent owner-layer consequence where lesser measures cannot protect constitutional obligations. Returning a Chartered Party to below Class L by a contraction order is an equivalent consequence. The steps, clocks, findings, and enforcement for these measures are in **CI-12.210** (*Institutional failure and dissolution*) and **CI-18.205** (*Institutional accountability and sanctions*).
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in realignment resistance and dissolution-review trigger minimum.
 <a id="realignment-resistance-and-dissolution-review-trigger-minimum-a"></a>
 - **How to measure and assess**
@@ -1259,7 +1259,7 @@ Realignment resistance and dissolution-review trigger minimum
     **Primary assessment:** Evaluation must verify whether obstruction, concealment, retaliation, strategic delay, evidence destruction, metric gaming, dependency lock-in, or structural workaround persists after a reasonable opportunity for good-faith resolution, and whether continuity-transfer safeguards preserve rights, services, records, and active challenge pathways during any escalation.
 <a id="realignment-resistance-and-dissolution-review-trigger-minimum-c"></a>
 - **What must hold**
-  - **Primary failure:** Treat persistent realignment resistance as ordinary delay, to use dissolution review as a substitute for the owner-file anti-constitutional-misconduct designation or personal accountability process, or to dissolve or disband a structure without continuity safeguards for affected rights, services, records, and challenge pathways, or to order dissolution or disbandment where a contraction order or structural separation under **CI-19.205** (*Institutional accountability and sanctions*) would protect others.
+  - **Primary failure:** Treat persistent realignment resistance as ordinary delay, to use dissolution review as a substitute for the owner-file anti-constitutional-misconduct designation or personal accountability process, or to dissolve or disband a structure without continuity safeguards for affected rights, services, records, and challenge pathways, or to order dissolution or disbandment where a contraction order or structural separation under **CI-18.205** (*Institutional accountability and sanctions*) would protect others.
 
 <a id="stakeholder-scope-and-targeted-transparency"></a>
 Stakeholder scope and targeted transparency

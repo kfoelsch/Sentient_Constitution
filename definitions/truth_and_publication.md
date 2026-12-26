@@ -33,7 +33,7 @@ This file is the constitutional owner of definitions on **truth and publication*
 - Owner floor: [**Article XI-D**](../core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*) and [**Article XVIII-D**](../core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*).
 - Downstream:
   - [Subcore 12-A §3.4 Perjury Standing Lock](../subcore_12.010_special_locks.md#34-perjury-standing-lock);
-  - [CF-16.420](../corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, Secondary Review, and Exhaustion Pathways*).
+  - [CF-15.420](../corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, Secondary Review, and Exhaustion Pathways*).
 - Read with:
   - [Due Process](accountability_and_redress.md#defa-s18-due-process),
   - [Expression](agency_consent_expression.md#defp42-expression), and

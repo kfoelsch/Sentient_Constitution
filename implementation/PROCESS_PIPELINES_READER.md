@@ -24,7 +24,7 @@ flowchart TB
   C[Certify systems and institutions<br/><br/>Chapters Eight and Nine] --> S[Measure help and harm<br/><br/>two tracks, never one net score<br/>Chapter Ten]
   A0((A)) --> C
   S --> E[Effects and remedy<br/><br/>Chapters Ten to Thirteen]
-  E --> F[Forum families<br/><br/>Chapters Sixteen and Seventeen]
+  E --> F[Forum families<br/><br/>Chapters Fifteen and Sixteen]
   F --> A1((A))
   style C fill:#1e293b,stroke:#16a34a,color:#ffffff
   style S fill:#1e293b,stroke:#db2777,color:#ffffff
@@ -45,7 +45,7 @@ flowchart TB
 3. **Apply effects and remedy** — [Subcore 10-F](../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (Question 3)
    Question 3 asks what follows from those verified records: recognition and competency clearance on the contribution track; standing locks, correction, and [remedy for those harmed](../core_12.000_violation_consequences.md#31-remedy-and-correction) on the violation track. Consequences must be institutionally real, not a form on paper. This chapter also applies the [duty to resist unlawful or unconstitutional instructions](../core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) from Chapter Two §16.5 to standing effects: refuse, document, and escalate — a principal’s offer to “take responsibility” does not transfer the duty.
 
-4. **Forum families supervise** — [Chapter Sixteen](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)
+4. **Forum families supervise** — [Chapter Fifteen](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)
    Forum families decide which track handles a dispute, where a case ordinarily starts, how matters transfer, and how clocks keep remedy from dying in delay. They may open, update, or correct Standing Records when facts are verified — or set a bad record aside on challenge. They must not be the sole final home for a claim that the same family is biased, captured, or in conflict (**anti-self-judging**). Filing a case alone has no immediate impact on standing.
 
 ## Rights floors that travel with the chain

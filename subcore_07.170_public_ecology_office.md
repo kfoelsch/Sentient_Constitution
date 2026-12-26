@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-Q**. It was added on 2026-12-14.
 >
 > **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Ecology Office*); [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*).
-> **Read with:** [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*), [Chapter Seventeen §3.4 Environment Forums](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums), [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here), [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office), [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office), and [Subcore 18-A §4.3 Taxes on Harm](subcore_18.010_taxation.md#43-taxes-on-harm).
+> **Read with:** [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*), [Chapter Sixteen §3.4 Environment Forums](core_16.000_forum_families_escalation_timeliness_support.md#34-environment-forums), [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here), [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office), [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office), and [Subcore 17-A §4.3 Taxes on Harm](subcore_17.010_taxation.md#43-taxes-on-harm).
 > **Downstream:** adopted implementation text that sets ecological monitoring protocols, restoration-shelf readiness checklists, the countercyclical throttle curve, harm-tax reserve shares, and local consultation rules.
 
 </details>
@@ -21,8 +21,8 @@ Subcore 7-Q is the constitutional owner of **public ecological baseline monitori
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
-- Read with: [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*); [Subcore 18-A §4.3 Taxes on Harm](subcore_18.010_taxation.md#43-taxes-on-harm).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Read with: [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*); [Subcore 17-A §4.3 Taxes on Harm](subcore_17.010_taxation.md#43-taxes-on-harm).
 
 </details>
 
@@ -37,10 +37,10 @@ Subcore 7-Q is the constitutional owner of **public ecological baseline monitori
 - **The duties it serves:**
   - [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*) and [Article I-B](core_04.000_rights_part_a.md#article-i-b-ecological-footprint-and-transparency) (*Ecological Footprint and Transparency*) require honest ecological visibility;
   - [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) protects ecosystems' ability to regenerate and recover; and
-  - [Subcore 18-A §4.3 Taxes on Harm](subcore_18.010_taxation.md#43-taxes-on-harm) supplies pro-cyclical revenue from ecological harm that can fund countercyclical ecological recovery.
+  - [Subcore 17-A §4.3 Taxes on Harm](subcore_17.010_taxation.md#43-taxes-on-harm) supplies pro-cyclical revenue from ecological harm that can fund countercyclical ecological recovery.
 - **What stays elsewhere:**
-  - enacting environmental laws, land-use rules, emissions limits, and harm taxes belongs to assemblies under [Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide);
-  - adjudicating ecological disputes, violations, and ordered remediation belongs to [Environment Forums](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums);
+  - enacting environmental laws, land-use rules, emissions limits, and harm taxes belongs to assemblies under [Chapter Seventeen §3 What Assemblies Decide](core_17.000_assemblies.md#3-what-assemblies-decide);
+  - adjudicating ecological disputes, violations, and ordered remediation belongs to [Environment Forums](core_16.000_forum_families_escalation_timeliness_support.md#34-environment-forums);
   - publishing century-scale outlooks, basic research grants, and innovation prizes belongs to the Public Stewardship Office ([Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here)); and
   - [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office): monitoring total environmental stress, watching present cross-domain risks, and issuing warnings.
 
@@ -57,9 +57,9 @@ Subcore 7-Q is the constitutional owner of **public ecological baseline monitori
 
 **Out of scope:** The office measures ecosystems and runs public restoration. It does not:
 
-- **Regulate or ban:** enact environmental regulations, bans, or land-use mandates, or set harm-tax rates, which remain with assemblies under [Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide), or seize private land;
+- **Regulate or ban:** enact environmental regulations, bans, or land-use mandates, or set harm-tax rates, which remain with assemblies under [Chapter Seventeen §3 What Assemblies Decide](core_17.000_assemblies.md#3-what-assemblies-decide), or seize private land;
 - **Judge or sanction:** decide whether an ecological violation occurred, decide ecological disputes, impose fines or penalties, or order remedies:
-  - **What it refers:** suspected ecological violations go to [Environment Forums](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums), and suspected corruption or capture to [Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums); and
+  - **What it refers:** suspected ecological violations go to [Environment Forums](core_16.000_forum_families_escalation_timeliness_support.md#34-environment-forums), and suspected corruption or capture to [Integrity Forums](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums); and
   - **What a forum orders:** where an Environment Forum orders public ecological remediation funded by a liable party or public remedy fund, the office may carry out or verify the work on neutral terms, without taking over the forum's judgment; or
 - **Compel labor:** require any sentient to perform conservation work as a condition of survival-floor access.
 
@@ -77,7 +77,7 @@ Subcore 7-Q is the constitutional owner of **public ecological baseline monitori
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §2 Why Independent Bodies Exist](core_07.000_independent_bodies.md#2-why-independent-bodies-exist); [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*).
+- Upstream: [Chapter Seven §2 Why Independent Bodies Exist](core_07.000_independent_bodies.md#2-why-independent-bodies-exist) (7.000 §2); [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*).
 - Read with: [Subcore 7-P §2 Why the Public Infrastructure Office Exists](subcore_07.160_public_infrastructure_office.md#2-why-the-public-infrastructure-office-exists).
 
 </details>
@@ -108,7 +108,7 @@ Ecological restoration is a natural countercyclical partner to heavy public infr
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
 - Read with: [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
 
 </details>
@@ -141,7 +141,7 @@ The Public Ecology Office is an Independent Body and meets [Chapter Seven §3 Wh
 
 The office prepares ecological evidence and restoration work across all phases of the economic cycle:
 
-- **Public ecological baseline register:** the office maintains an open register tracking water, soil, air, biodiversity, watershed health, invasive-species pressure, and ecosystem recovery capacity, feeding [Article I-B](core_04.000_rights_part_a.md#article-i-b-ecological-footprint-and-transparency) (*Ecological Footprint and Transparency*) disclosures, [Environment Forums](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums), and the long-term outlook of the Public Stewardship Office ([Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here)).
+- **Public ecological baseline register:** the office maintains an open register tracking water, soil, air, biodiversity, watershed health, invasive-species pressure, and ecosystem recovery capacity, feeding [Article I-B](core_04.000_rights_part_a.md#article-i-b-ecological-footprint-and-transparency) (*Ecological Footprint and Transparency*) disclosures, [Environment Forums](core_16.000_forum_families_escalation_timeliness_support.md#34-environment-forums), and the long-term outlook of the Public Stewardship Office ([Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here)).
 - **Pre-approved restoration shelf:** drawing on assembly-approved ecological priorities, the Long-Term Risk Register, and local consultation under §6 (*Ecological Integrity, Local Consultation, and Fair Work*), the office designs, permits, and pre-stages a shelf of high-value restoration projects (such as watershed and wetland rebuilding, native reforestation, wildfire-buffer clearing, invasive removal, soil remediation, and wildlife corridors) ready for rapid mobilization.
 - **Upfront maintenance lock-in:** no project may enter the restoration shelf unless its budget locks in multi-year follow-up care and ecological survival monitoring upfront, so restored ecosystems are never planted during a downturn and abandoned during a boom.
 
@@ -151,8 +151,8 @@ The office prepares ecological evidence and restoration work across all phases o
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
-- Read with: [Subcore 7-P §5 Countercyclical Spending Throttle and Reserve](subcore_07.160_public_infrastructure_office.md#5-countercyclical-spending-throttle-and-reserve); [Subcore 18-A §4.3 Taxes on Harm](subcore_18.010_taxation.md#43-taxes-on-harm).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Read with: [Subcore 7-P §5 Countercyclical Spending Throttle and Reserve](subcore_07.160_public_infrastructure_office.md#5-countercyclical-spending-throttle-and-reserve); [Subcore 17-A §4.3 Taxes on Harm](subcore_17.010_taxation.md#43-taxes-on-harm).
 
 </details>
 
@@ -188,7 +188,7 @@ Beyond that steady ecological baseline, how fast the office launches large-scale
 
 The office holds a dedicated **Countercyclical Ecology Reserve**, kept separate from its running costs and protected under [Chapter Seven §4 Protected Funding](core_07.000_independent_bodies.md#4-protected-funding):
 
-- **Pro-cyclical harm-tax feed:** assemblies fund the office through a published baseline formula plus a dedicated share of revenue from ecological harm taxes enacted under [Subcore 18-A §4.3 Taxes on Harm](subcore_18.010_taxation.md#43-taxes-on-harm) (after the low-income offset required by that subsection). Because harm-tax receipts naturally rise during booms, booms automatically fill the reserve.
+- **Pro-cyclical harm-tax feed:** assemblies fund the office through a published baseline formula plus a dedicated share of revenue from ecological harm taxes enacted under [Subcore 17-A §4.3 Taxes on Harm](subcore_17.010_taxation.md#43-taxes-on-harm) (after the low-income offset required by that subsection). Because harm-tax receipts naturally rise during booms, booms automatically fill the reserve.
 - **Unraidable in booms:** unspent inflows accumulate in the reserve up to a published target cap and may never be diverted, lent, pledged, or swept into general spending.
 - **Draw order:** during a verified slowdown or recession, the office draws on its reserve first. Only if the reserve is exhausted during a verified recession while the fiscal-brake pause of [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession) is active may pre-authorized borrowing proceed within the polity's debt ceiling, published with its purpose.
 
@@ -219,7 +219,7 @@ Every restoration project meets three substantive integrity floors:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
 - Read with: [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here); [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office).
 
 </details>
@@ -253,7 +253,7 @@ These bodies set its measuring standards, check its results, and route its funds
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent); [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3); [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 - Read with: [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications).
 
 </details>
@@ -266,7 +266,7 @@ These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
 - *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
-- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+- the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
 
@@ -275,7 +275,7 @@ For this office:
   - **Restricted:** narrow location details whose publication would expose endangered species or fragile sites to poaching or destruction are time-bound **Type S** (*Safety, Security, and Restricted Investigation Data*); and
   - **Personal:** any personal data of restoration workers or affected sentients stays **Type I** (*Personal Data*).
 - **Yearly report:** ecosystem baseline trends and threshold alerts, the readiness and local consultation status of the restoration shelf, projects started, maintained, or completed, how the countercyclical throttle responded to verified economic slack, harm-tax inflows and Countercyclical Ecology Reserve draws, and measured ecological survival outcomes against published benchmarks.
-- **Challenge:** a community, indigenous-continuity steward, assembly, bidder, or affected sentient may challenge a restoration-shelf decision, consultation failure, ecological rating, or reserve draw before an [Environment Forum](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums) (for ecological merits) or an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) (for procedural, procurement, or capture failures).
+- **Challenge:** a community, indigenous-continuity steward, assembly, bidder, or affected sentient may challenge a restoration-shelf decision, consultation failure, ecological rating, or reserve draw before an [Environment Forum](core_16.000_forum_families_escalation_timeliness_support.md#34-environment-forums) (for ecological merits) or an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) (for procedural, procurement, or capture failures).
 - **Scaling:** a small adopter may also pool its countercyclical reserve across shared watersheds or bioregions with other adopters, keeping each adopter's consultation rights and reserve accounting intact.
 
 <a id="9-statistical-process-control"></a>

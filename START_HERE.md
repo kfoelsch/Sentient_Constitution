@@ -9,7 +9,7 @@
 <a id="what-adoption-means"></a>
 ## 1. What Adoption Means
 
-This is a **model constitution**. It becomes **enforceable** for a particular body only after that body validly adopts it under [Chapter Twenty-Two](core_22.000_amendment_ratification.md#12-ratification-and-adoption) and [Chapter Twenty-Four §5](core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority). Until then it may guide, inform, or serve as a reference; it has no power to enforce against anyone who has not adopted it. It does not supersede local, national, or international law. Where it is used inside an existing legal framework, its processes must stay consistent with that framework ([Chapter Twenty-Three §7](core_23.000_expansion_supremacy.md#7-relation-to-applicable-external-law)).
+This is a **model constitution**. It becomes **enforceable** for a particular body only after that body validly adopts it under [Chapter Twenty-One](core_21.000_amendment_ratification.md#12-ratification-and-adoption) and [Chapter Twenty-Three §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority). Until then it may guide, inform, or serve as a reference; it has no power to enforce against anyone who has not adopted it. It does not supersede local, national, or international law. Where it is used inside an existing legal framework, its processes must stay consistent with that framework ([Chapter Twenty-Two §7](core_22.000_expansion_supremacy.md#7-relation-to-applicable-external-law)).
 
 Four duties (**participation**, **oversight**, **accountability**, and **timeliness**) grow stronger as a system's [material stake](core_00.000_preamble.md#material-stake) grows ([Preamble §1](core_00.000_preamble.md#constitutional-tetrad)). Human and AI stewards are held to one shared standard ([Chapter Two §16.1](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard)): there is no AI-only rulebook, and no exemption for humans.
 
@@ -18,7 +18,7 @@ Four duties (**participation**, **oversight**, **accountability**, and **timelin
 
 Edition, status, and license are kept in one place: the [release details](README.md#edition) at the top of the README; what pre-release means is under [*Is this in effect?*](README.md#is-this-in-effect). Two points matter most for anyone planning to use the text:
 
-- The core (the Preamble and Chapters One–Twenty-Four), with the subcore attached to it, is the binding constitutional source and are in **much better shape** than anything else.
+- The core (the Preamble and Chapters One–Twenty-Three), with the subcore attached to it, is the binding constitutional source and are in **much better shape** than anything else.
 - The implementation files (`corpus_systems`, `corpus_institutions`, `corpus_forum`, `corpus_joint_structure`) and the process-support pages (steward doors, adoption kits) are **not yet mature**. They spell out *how* to carry out what the core already requires; they may not change what its terms mean, shrink its duties, or add a second set of rights. If one of them disagrees with the core, the core wins: the order for resolving conflicting texts is in [Chapter Two §14.4](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution), and adopted implementation text applies only after the constitutional reading ([§14.4.3](core_02.030_constitutional_interpretation.md#1443-incorporation-layer)). Do not treat them as a finished operator manual.
 - The shared standard for human and AI stewards has so far been tested only on AI models. No human operator has yet sat the same costly scenarios, so treat that claim as designed, not demonstrated. See [Horizon two in the Vision](project/VISION.md#42-horizon-two--handoff-and-human-symmetry).
 
@@ -30,7 +30,7 @@ Named in [PRE_PUBLICATION_SPEC.md §3.1](implementation/PRE_PUBLICATION_SPEC.md)
 | Mode | What it is | When you can honestly say "we adopted it" |
 |---|---|---|
 | **Operations-guide use** | Using parts of the text as a practical guide for real problems, without claiming full constitutional adoption | Never. Attach the [non-adoption banner](implementation/adoption/FIRST_ADOPTER_KIT.md#6-non-adoption-banner) when this is your situation |
-| **Full adoption** | A qualifying body records a Chapter Twenty-Two adoption document and keeps it in its own custody under Chapter Twenty-Four | Only after that adoption document exists in **that body's** custody |
+| **Full adoption** | A qualifying body records a Chapter Twenty-One adoption document and keeps it in its own custody under Chapter Twenty-Three | Only after that adoption document exists in **that body's** custody |
 
 <a id="fit-tests"></a>
 ## 3. Does It Fit Your Situation?
@@ -68,15 +68,15 @@ Full ranking and sketches: [FIT_SITUATIONS.md §4](implementation/adoption/FIT_S
 Same list as [FIT_SITUATIONS.md §5](implementation/adoption/FIT_SITUATIONS.md#5-honest-non-fits):
 
 - Retrofitting an existing national constitution as drop-in law.
-- Claiming this Constitution supersedes local, national, or international law, or that operations-guide use displaces a regulator ([Chapter Twenty-Three §7](core_23.000_expansion_supremacy.md#7-relation-to-applicable-external-law)).
-- Marketing "we follow it" while dodging the matching obligations ([Chapter Twenty-Four §5](core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority)).
+- Claiming this Constitution supersedes local, national, or international law, or that operations-guide use displaces a regulator ([Chapter Twenty-Two §7](core_22.000_expansion_supremacy.md#7-relation-to-applicable-external-law)).
+- Marketing "we follow it" while dodging the matching obligations ([Chapter Twenty-Three §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority)).
 - Two chat partners, or a markdown working group, claiming adoption or calling themselves the oversight body ([Chapter Two §16.4](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization)).
 - Binding host products, vendors, or platforms the crew does not control.
 - An AI-only rulebook ([§16.1](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard)), or exempting humans from the costly cases ([§16.2](core_02.040_stewardship_capacity_principles.md#162-alignment-under-pressure)).
 - Treating a participation vote, token vote, or standing score as authorization, or as a finding about sentience ([Preamble §3.2](core_00.000_preamble.md#32-governance-layers); [Article XXVIII-A](core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction)).
-- Staffing Chapter Sixteen review forums from the cooperating crew and calling that independent review ([FORUM_FOUNDATION_KIT.md](implementation/adoption/FORUM_FOUNDATION_KIT.md)).
+- Staffing Chapter Fifteen review forums from the cooperating crew and calling that independent review ([FORUM_FOUNDATION_KIT.md](implementation/adoption/FORUM_FOUNDATION_KIT.md)).
 
-If any "cannot bind" row in the first-adopter kit's [scope honesty](implementation/adoption/FIRST_ADOPTER_KIT.md#3-scope-honesty) block describes your situation, do not claim Chapter Twenty-Two adoption.
+If any "cannot bind" row in the first-adopter kit's [scope honesty](implementation/adoption/FIRST_ADOPTER_KIT.md#3-scope-honesty) block describes your situation, do not claim Chapter Twenty-One adoption.
 
 <a id="where-to-go-next"></a>
 ## 6. Where to Go Next

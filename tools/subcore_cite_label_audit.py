@@ -3,7 +3,7 @@
 
 Readers tell the fixed guarantees of the core from the standardized detail of
 the subcore by the cite itself: core text is cited as "Chapter Ten §3.1 …",
-subcore text as "Subcore 8-E §3.8 …" or "Subcore 20-C Voting Entitlement". The
+subcore text as "Subcore 8-E §3.8 …" or "Subcore 19-C Voting Entitlement". The
 two layers have the same force; the label shows the role, not the weight.
 
 SUBCORE-CITE-01 (label):
@@ -17,9 +17,9 @@ SUBCORE-CITE-02 (title, aligned with SECTION-CITE-NAME-01 for chapter citing):
   A bare file-level subcore link whose link text is only ``Subcore N-X``
   (optionally bold/italic, with no section or title words inside the link)
   must carry a human-readable title in one of three forms:
-  - in the link text (``[Subcore 20-C Voting Entitlement](…)`` or
-    ``[Subcore 20-C — Voting Entitlement](…)``);
-  - in a following capitalized gloss (``[Subcore 20-C](…) (*Voting Entitlement*)``); or
+  - in the link text (``[Subcore 19-C Voting Entitlement](…)`` or
+    ``[Subcore 19-C — Voting Entitlement](…)``);
+  - in a following capitalized gloss (``[Subcore 19-C](…) (*Voting Entitlement*)``); or
   - named immediately before a parenthetical cite
     (``Public Risk Office ([Subcore 7-E](…))``).
   A lowercase note such as ``(*voting rules*)`` describes a cite but does not

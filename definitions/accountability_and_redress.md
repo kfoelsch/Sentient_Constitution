@@ -92,7 +92,7 @@ This file is the constitutional owner of definitions on **accountability and red
   - [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination),
   - [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness), and
   - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation).
-- Read with: owner layers in [core_16.000_forum.md](../core_16.000_forum.md), [CF-16.420](../corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, secondary review, and exhaustion pathways*), [CI-16.205](../corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md#ci-16205-procedure-integrity-contestability-and-secondary-review) (*Procedure integrity, contestability, and secondary review*), and [CI-19.210](../corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*).
+- Read with: owner layers in [core_15.000_forum.md](../core_15.000_forum.md), [CF-15.420](../corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, secondary review, and exhaustion pathways*), [CI-15.205](../corpus_institutions/ci_15.205_procedure_integrity_contestability_secondary_review.md#ci-15205-procedure-integrity-contestability-and-secondary-review) (*Procedure integrity, contestability, and secondary review*), and [CI-18.210](../corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*).
 
 </details>
 
@@ -158,7 +158,7 @@ This file is the constitutional owner of definitions on **accountability and red
   - [Due Process](accountability_and_redress.md#defa-s18-due-process), and
   - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation).
 - Read with: [Chapter Two §15.4 Document at Action](../core_02.040_stewardship_capacity_principles.md#154-document-at-action) (2.040 §15.4) (*the principle that the act makes its own Act Record*).
-- Read with: [CS-20.305 §10 inspectable attributable action](../corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) (*default logging contract for mixed crews; not a Standing-Record substitute*).
+- Read with: [CS-19.305 §10 inspectable attributable action](../corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) (*default logging contract for mixed crews; not a Standing-Record substitute*).
 
 </details>
 
@@ -216,7 +216,7 @@ This file is the constitutional owner of definitions on **accountability and red
   - [Transparency](transparency_and_audit.md#defo17-transparency),
   - [Contestability](accountability_and_redress.md#defa-s17-contestability), and
   - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint).
-- Read with: [CS-20.305 §10 inspectable attributable action](../corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) (*default logging contract for mixed crews; internals are not a standing-measurement exemption*).
+- Read with: [CS-19.305 §10 inspectable attributable action](../corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) (*default logging contract for mixed crews; internals are not a standing-measurement exemption*).
 
 </details>
 
@@ -253,7 +253,7 @@ This file is the constitutional owner of definitions on **accountability and red
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Nineteen §3 What Must Be Carried Out, and From When](../core_19.000_enforcement.md#3-what-must-be-carried-out-and-from-when) (19.000 §3) (*what counts as a binding order and when it takes effect*).
+- Canonical owner: [Chapter Eighteen §3 What Must Be Carried Out, and From When](../core_18.000_enforcement.md#3-what-must-be-carried-out-and-from-when) (18.000 §3) (*what counts as a binding order and when it takes effect*).
 - Cluster component: [Accountability, Contestability, and Redress Pathways](accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
 - Read with:
   - [Enforcement Record](accountability_and_redress.md#defa-s19-enforcement-record),
@@ -276,8 +276,8 @@ This file is the constitutional owner of definitions on **accountability and red
         - a final standing effect ([Chapter Thirteen §3 Final Standing Effect](../core_13.000_final_effect_restoration_enforcement.md#3-final-standing-effect));
         - a remedy or correction order ([Chapter Twelve §3.1 Remedy and Correction](../core_12.000_violation_consequences.md#31-remedy-and-correction)); or
         - a standing lock or special lock ([Chapter Twelve §4 Lock Design and Enforcement](../core_12.000_violation_consequences.md#4-lock-design-and-enforcement)); and
-      - **Forum and certification directives:** a forum order — including an interim or emergency measure ([Chapter Seventeen §6 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)) — or a certification outcome that requires a system or institution to act.
-    - **Rule:** Every binding order must name the specific sentient, system, or institution bound by it, the enforcement body responsible for carrying it out or verifying compliance, and its time limit under [Chapter Nineteen Enforcement](../core_19.000_enforcement.md#chapter-nineteen-enforcement), and takes effect from its stated or final date unless paused by a [Freeze](accountability_and_redress.md#defa-s112-freeze).
+      - **Forum and certification directives:** a forum order — including an interim or emergency measure ([Chapter Sixteen §6 Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)) — or a certification outcome that requires a system or institution to act.
+    - **Rule:** Every binding order must name the specific sentient, system, or institution bound by it, the enforcement body responsible for carrying it out or verifying compliance, and its time limit under [Chapter Eighteen Enforcement](../core_18.000_enforcement.md#chapter-eighteen-enforcement), and takes effect from its stated or final date unless paused by a [Freeze](accountability_and_redress.md#defa-s112-freeze).
     - **Not a defense:** Filing a challenge, appeal, or secondary review does not suspend a binding order without a forum-ordered [Freeze](accountability_and_redress.md#defa-s112-freeze), and a missing enforcement-body assignment does not excuse compliance in the meantime.
   - **Out of scope:** advisory opinions, non-binding recommendations, informal requests, or purely internal case-management notes that do not direct a sentient, system, or institution to act or stop acting.
 <a id="binding-order-a"></a>
@@ -286,8 +286,8 @@ This file is the constitutional owner of definitions on **accountability and red
 
     **Primary assessment:**
     - **Lawful issuance and clarity:** check that the issuing body held lawful authority and that the binding order names the bound party, the required action or restraint, the responsible enforcement body, and the time limit;
-    - **Timely delivery:** verify that the binding order was carried out within its window under [Chapter Nineteen §5 Time Limits and Missed Deadlines](../core_19.000_enforcement.md#5-time-limits-and-missed-deadlines) and was not stalled or evaded; and
-    - **Bounded execution:** verify that enforcement stopped at the terms of the binding order and ended when the order completed or lifted ([Chapter Nineteen §7 Delivered as Found, and No Further](../core_19.000_enforcement.md#7-delivered-as-found-and-no-further)).
+    - **Timely delivery:** verify that the binding order was carried out within its window under [Chapter Eighteen §5 Time Limits and Missed Deadlines](../core_18.000_enforcement.md#5-time-limits-and-missed-deadlines) and was not stalled or evaded; and
+    - **Bounded execution:** verify that enforcement stopped at the terms of the binding order and ended when the order completed or lifted ([Chapter Eighteen §7 Delivered as Found, and No Further](../core_18.000_enforcement.md#7-delivered-as-found-and-no-further)).
 <a id="binding-order-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
@@ -305,7 +305,7 @@ This file is the constitutional owner of definitions on **accountability and red
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#class-repair-window) (17.000 §5) (*class repair window*).
+- Canonical owner: [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#class-repair-window) (16.000 §5) (*class repair window*).
 - Upstream: [Timeliness](apex_timeliness_leg.md#timeliness-constitutional) (*applies the timeliness leg to the repair of constitutional processes*); **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*).
 - Cluster component: none.
 - Read with:
@@ -333,11 +333,11 @@ This file is the constitutional owner of definitions on **accountability and red
   - **Out of scope:**
     - disputes about the merits of a matter (which run on the materiality tier of the matter);
     - any breakdown for which a more specific rule sets its own time limit; and
-    - the specific day or hour time limits themselves (the actual numbers for each tier are set in [Subcore 17-B §3 Stage Targets and Outer Bounds](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds), not in this definition).
+    - the specific day or hour time limits themselves (the actual numbers for each tier are set in [Subcore 16-B §3 Stage Targets and Outer Bounds](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds), not in this definition).
   - **Depends on:**
     - [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution)
     - [Materiality Tier](materiality_and_scrutiny.md#defc-i27-materiality-tier)
-  - The rule is stated in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#class-repair-window); this entry is the Chapter Three meaning only.
+  - The rule is stated in [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#class-repair-window); this entry is the Chapter Three meaning only.
 <a id="class-repair-window-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — checks whether a matter moves toward resolution and is decided within the time its importance and urgency require.
@@ -429,7 +429,7 @@ This file is the constitutional owner of definitions on **accountability and red
   - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation),
   - [Proposal Publication Integrity](accountability_and_redress.md#defa-s117-proposal-publication-integrity) (*being able to answer a proposal before it is decided*), and
   - [Subcore 14-A §4.1 Rights-Floor Waivers and Unconstitutional Contract Terms](../subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms) (S14-A §4.1).
-- Downstream: [Chapter Twenty-Two §8 Procedural Test 4](../core_22.000_amendment_ratification.md#8-procedural-test-4--contestability-and-independent-review-validity) (22.000 §8) (*a proposed amendment*).
+- Downstream: [Chapter Twenty-One §8 Procedural Test 4](../core_21.000_amendment_ratification.md#8-procedural-test-4--contestability-and-independent-review-validity) (21.000 §8) (*a proposed amendment*).
 
 </details>
 
@@ -535,8 +535,8 @@ This file is the constitutional owner of definitions on **accountability and red
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Subcore 19-A §3.1 Whether to Act](../subcore_19.010_special_enforcement.md#enforcement-record) (19.010 §3.1) (*Enforcement Record*).
-- Upstream: **Article XXIX** (*Justice After Verified Violation*); [Chapter Nineteen §8 Routing to Special Enforcement](../core_19.000_enforcement.md#8-routing-to-special-enforcement) (19.000 §8).
+- Canonical owner: [Subcore 18-A §3.1 Whether to Act](../subcore_18.010_special_enforcement.md#enforcement-record) (19.010 §3.1) (*Enforcement Record*).
+- Upstream: **Article XXIX** (*Justice After Verified Violation*); [Chapter Eighteen §8 Routing to Special Enforcement](../core_18.000_enforcement.md#8-routing-to-special-enforcement) (18.000 §8).
 - Cluster component: none.
 - Read with:
   - [Forum Case Record](forums_and_routing.md#defa25-forum-case-record),
@@ -569,10 +569,10 @@ This file is the constitutional owner of definitions on **accountability and red
   - **Out of scope:**
     - the binding order and findings it carries out, which the merits decision sets;
     - an [Interim Hold](accountability_and_redress.md#defa-s113-interim-hold), which limits an authority while facts are still being verified; and
-    - the floors for each step, which [Subcore 19-A](../subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) states —
+    - the floors for each step, which [Subcore 18-A](../subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement) states —
     those sit under their own homes, not under this entry.
-  - A challenge goes to the Standing Record it rests on, under [Chapter Sixteen §5.5 Contests of Standing Records](../core_16.000_forum.md#55-contests-of-standing-records), not to the Enforcement Record or to a single step.
-  - The rule is stated in [Subcore 19-A §3.1 Whether to Act](../subcore_19.010_special_enforcement.md#enforcement-record); this entry is the Chapter Three meaning only.
+  - A challenge goes to the Standing Record it rests on, under [Chapter Fifteen §5.5 Contests of Standing Records](../core_15.000_forum.md#55-contests-of-standing-records), not to the Enforcement Record or to a single step.
+  - The rule is stated in [Subcore 18-A §3.1 Whether to Act](../subcore_18.010_special_enforcement.md#enforcement-record); this entry is the Chapter Three meaning only.
 <a id="enforcement-record-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?*
@@ -603,8 +603,8 @@ This file is the constitutional owner of definitions on **accountability and red
 - Downstream: Principles:
   - [12. Constitutional Collision Resolution Process](../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (emergency / rights-collision read-with, including
   - [**Article XXX** (*Timely Retrospective Review and Restorative Alignment*)](../core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment) and
-  - [**Chapter seventeen §6**](../core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6) (*Emergency Measures and Continuation Burden*));
-  - [12.1 Core Tradeoff Principles](../core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (**Proportionality**, **Necessity**, bounded emergency carve-outs read with **Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*)).
+  - [**Chapter sixteen §6**](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (16.000 §6) (*Emergency Measures and Continuation Burden*));
+  - [12.1 Core Tradeoff Principles](../core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (**Proportionality**, **Necessity**, bounded emergency carve-outs read with **Chapter Sixteen §6** (*Emergency Measures and Continuation Burden*)).
 - Read with: the
   - [Accountability, Contestability, Adjudication and Dispute Resolution, Collective Accountability Failure, and Force Majeure cluster](apex_accountability_leg.md#accountability),
   - [Emergency and Contingency](safety_resilience_emergency.md#defc-s52-emergency-and-contingency),
@@ -640,7 +640,7 @@ This file is the constitutional owner of definitions on **accountability and red
     - [Contestability](accountability_and_redress.md#defa-s17-contestability); and
     - later audit.
 
-    Procedural emergency controls remain in [Chapter Seventeen §6 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden), and owner-layer governance implementation. Implementation-layer contracts may add detail but cannot narrow [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) or [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint).
+    Procedural emergency controls remain in [Chapter Sixteen §6 Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden), and owner-layer governance implementation. Implementation-layer contracts may add detail but cannot narrow [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) or [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint).
 <a id="force-majeure-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
@@ -699,9 +699,9 @@ This file is the constitutional owner of definitions on **accountability and red
 
 - Downstream:
   - [Subcore 8-D §3](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#3-forum-process) (S8-D §3) (*supervisory sequence, component referral, and reliance limits during contest*);
-  - [Chapter Sixteen](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*transfer, certification, and interim relief*);
-  - [**CF-16.420**](../corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, secondary review, and exhaustion pathways*) and
-  - **CF-16.465** (*Standard records, forms, and evidence artifacts*).
+  - [Chapter Fifteen](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*transfer, certification, and interim relief*);
+  - [**CF-15.420**](../corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, secondary review, and exhaustion pathways*) and
+  - **CF-15.465** (*Standard records, forms, and evidence artifacts*).
 - Read with:
   - [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination),
   - [Contestability](accountability_and_redress.md#defa-s17-contestability),
@@ -752,7 +752,7 @@ This file is the constitutional owner of definitions on **accountability and red
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
     - use informal delay or silence instead of a documented Freeze when one is required;
-    - keep a Freeze indefinite without a documented review trigger or review begun inside the **prompt-review window** ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*));
+    - keep a Freeze indefinite without a documented review trigger or review begun inside the **prompt-review window** ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*));
     - block [Contestability](accountability_and_redress.md#defa-s17-contestability) or required component review;
     - treat a Freeze as final approval or a merits decision;
     - label a [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination) as a Freeze;
@@ -771,15 +771,15 @@ This file is the constitutional owner of definitions on **accountability and red
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](../core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) (17.000 §4).
+- Canonical owner: [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](../core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) (16.000 §4).
 - Downstream:
   - [**Article XIII-A** (*Locks and Holds on Institutional Authority*)](../core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority);
   - [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](../core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) (5.000 §7);
   - [Chapter Twelve §4.6 Interim Holds and Locks](../core_12.000_violation_consequences.md#46-interim-holds-and-locks) (12.000 §4.6);
   - [**Article XV-A** (*Non-Capture Structure*)](../core_04.020_rights_part_c.md#article-xv-a-non-capture-structure);
   - [**Article XXVIII-B** (*Contestability and Proportional Restriction Limits*)](../core_04.050_rights_part_f.md#article-xxviii-b-contestability-and-proportional-restriction-limits);
-  - **CF-16.410 §17** (*Interim Hold on a Panel Member or Seat Holder*);
-  - [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](../subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
+  - **CF-15.410 §17** (*Interim Hold on a Panel Member or Seat Holder*);
+  - [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](../subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 - Read with:
   - [Freeze](accountability_and_redress.md#defa-s112-freeze),
   - [Standing Lock](standing.md#defa311-standing-lock),
@@ -800,7 +800,7 @@ This file is the constitutional owner of definitions on **accountability and red
 
 - **What it is**
   - **In scope:**
-    - **Covers:** An interim order by a forum with jurisdiction that limits one named sentient's exercise of one named role, authority, gated pathway, or matter under the Interim Hold grounds in [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](../core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway), while the facts are verified. It states the specific Interim Hold ground, scope, lapse date, and review route, and it uses the lightest measure that works. It may:
+    - **Covers:** An interim order by a forum with jurisdiction that limits one named sentient's exercise of one named role, authority, gated pathway, or matter under the Interim Hold grounds in [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](../core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway), while the facts are verified. It states the specific Interim Hold ground, scope, lapse date, and review route, and it uses the lightest measure that works. It may:
       - require disclosure and monitoring;
       - require an independent co-holder or second key;
       - require step-aside from one matter;
@@ -813,7 +813,7 @@ This file is the constitutional owner of definitions on **accountability and red
   - **Out of scope:**
     - A [Standing Lock](standing.md#defa311-standing-lock), which attaches only to a verified violation finding.
     - A [Freeze](accountability_and_redress.md#defa-s112-freeze), which is condition-bound and pauses a process, action, reliance, or outcome until a named review or finding finishes rather than limiting a sentient's role or authority on a hard clock.
-    - An emergency measure under Chapter Twenty-Two §5.1 Emergency measures and continuation burden, taken by a containment seat.
+    - An emergency measure under Chapter Twenty-One §5.1 Emergency measures and continuation burden, taken by a containment seat.
     - Liberty restriction, separation of a protected care relationship, a limit on governance voting, speech, assembly, dissent, protected reporting, survival access, or the Rights Floor, suspension of a whole body, and seizure of general property.
 <a id="interim-hold-a"></a>
 - **How to measure and assess**
@@ -832,7 +832,7 @@ This file is the constitutional owner of definitions on **accountability and red
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
     - **Grounds and authority:**
-      - issue a hold without meeting the Interim Hold grounds in [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](../core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway), or on mere belief, identity, membership of a group, dissent that does not call for harm or discriminatory treatment of others, or protected reporting (see [Chapter Two §7.5 Expression and the Harm Line](../core_02.000_values_principles.md#75-expression-and-the-harm-line));
+      - issue a hold without meeting the Interim Hold grounds in [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](../core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway), or on mere belief, identity, membership of a group, dissent that does not call for harm or discriminatory treatment of others, or protected reporting (see [Chapter Two §7.5 Expression and the Harm Line](../core_02.000_values_principles.md#75-expression-and-the-harm-line));
       - issue a hold in a situation that no provision of this Constitution or an incorporated text names; or
       - have the subject's own body, appointing authority, or [Material Control Line](governance_architecture.md#defa-s48-material-control-line) issue it.
     - **Scope, clock, and misuse:**
@@ -854,14 +854,14 @@ This file is the constitutional owner of definitions on **accountability and red
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: [Chapter Sixteen](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*primary-stakes routing and lawfully constituted merits panels*); **CJS-6.105 §9** (*Boundary between Support Roles and Merits Decisions*).
+- Downstream: [Chapter Fifteen](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*primary-stakes routing and lawfully constituted merits panels*); **CJS-6.105 §9** (*Boundary between Support Roles and Merits Decisions*).
 - Read with:
   - [Adjudication and Dispute Resolution](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution),
   - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness), the
   - [Subcore 10-D §8 unified scale](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (S10-D §8) (*numeric Violation Axis slot assignment from verified impact*),
-  - [Chapter Fourteen](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (S19-A) (*corresponding anti-constitutional-misconduct designation for qualifying slots 7–9*), and owner layers in
-  - [CF-16.425](../corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-16425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support) (*Integrity safeguards, anti-capture operations, and anti-self-judging support*) and
+  - [Chapter Fourteen](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (S17-A) (*corresponding anti-constitutional-misconduct designation for qualifying slots 7–9*), and owner layers in
+  - [CF-15.425](../corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support) (*Integrity safeguards, anti-capture operations, and anti-self-judging support*) and
   - [Subcore 12-C Consequence Orders and Dissolution](../subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution).
 
 </details>
@@ -899,7 +899,7 @@ This file is the constitutional owner of definitions on **accountability and red
     - preserves the current position; or
     - coordinates review.
 
-    A [Freeze](accountability_and_redress.md#defa-s112-freeze) only pauses or limits action; it never settles the merits. Settling the main issue requires a separate [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination) from a sentient or body with lawful authority to make it. Monitoring findings are also procedural unless a governing document expressly gives the monitor limited authority to decide the merits. [Chapter Sixteen](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) explains how to route primary stakes and questions reserved for a merits decision; owner layers identify the questions reserved for each forum family.
+    A [Freeze](accountability_and_redress.md#defa-s112-freeze) only pauses or limits action; it never settles the merits. Settling the main issue requires a separate [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination) from a sentient or body with lawful authority to make it. Monitoring findings are also procedural unless a governing document expressly gives the monitor limited authority to decide the merits. [Chapter Fifteen](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) explains how to route primary stakes and questions reserved for a merits decision; owner layers identify the questions reserved for each forum family.
 <a id="merits-determination-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
@@ -1040,7 +1040,7 @@ This file is the constitutional owner of definitions on **accountability and red
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream:
-  - [Chapter Twenty-Two §6 Procedural Test 2](../core_22.000_amendment_ratification.md#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) (22.000 §6) (*a proposed amendment*) and [§3.2 Proposal, Hearing, and Comment Window](../core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (29.000 §3.2);
+  - [Chapter Twenty-One §6 Procedural Test 2](../core_21.000_amendment_ratification.md#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) (21.000 §6) (*a proposed amendment*) and [§3.2 Proposal, Hearing, and Comment Window](../core_21.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (29.000 §3.2);
   - [Subcore 7-B §7 Timing, Response, and No Veto](../subcore_07.020_public_policy_office.md#7-timing-response-and-no-veto) (*an evaluation published before the decision*); and
   - any other process that decides a proposed [materially binding act](governance_architecture.md#defa-s33-materially-binding-act) after a public response.
 - Read with:
@@ -1063,7 +1063,7 @@ This file is the constitutional owner of definitions on **accountability and red
       - **Complete:** the publication states:
         - **Proposal and changes:** the exact text or terms proposed, the scope of the proposal, and the provisions or rules it changes;
         - **Impact and response:** who is likely to be affected and how, its expected effects, and the route to respond and to contest it; and
-        - **Process-specific additions:** any extra elements the owning process requires (for an amendment, the justification in [Chapter Twenty-Two §5 Burden of Justification and Public Traceability](../core_22.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability)).
+        - **Process-specific additions:** any extra elements the owning process requires (for an amendment, the justification in [Chapter Twenty-One §5 Burden of Justification and Public Traceability](../core_21.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability)).
       - **Specific:** it is detailed enough that an affected reader can tell what would change for them and can raise a concrete objection.
       - **Timely:** it is published at least the named response window before the decision. The owning process names the window and scales it with materiality; the window may not be shorter than any floor the owning process or [CJS-0.105 §4 Time-Window Names](../corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names) sets.
       - **On the official record path:** it is published on the [official record path](accountability_and_redress.md#defa-s118-record-integrity) the decision will rest on, and kept under [Record Integrity](accountability_and_redress.md#defa-s118-record-integrity), so that what was proposed, when, and in what wording can be rebuilt later.
@@ -1073,7 +1073,7 @@ This file is the constitutional owner of definitions on **accountability and red
   - **Care scales** with the materiality of the act. A low-materiality matter may use a short notice and a short window. No scale removes the exact text, the recorded changes, or the route to respond for an act that is materially binding.
   - **Out of scope:**
     - **Merits and deciding authority:** whether the proposal is right on the merits, who may decide it, and how responses are weighed — those stay with the owning process;
-    - **Initial emergency measures:** emergency measures follow their own rules ([Chapter Seventeen §6 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)), though Proposal Publication Integrity applies in full to any decision to continue them or make them permanent; and
+    - **Initial emergency measures:** emergency measures follow their own rules ([Chapter Sixteen §6 Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)), though Proposal Publication Integrity applies in full to any decision to continue them or make them permanent; and
     - **Protected withheld material:** material withheld under privacy, safety, or security rules is described rather than shown, as [Record Integrity](accountability_and_redress.md#defa-s118-record-integrity) provides for the view of an official record.
 <a id="proposal-publication-integrity-constitutional-a"></a>
 - **How to measure and assess**
@@ -1105,8 +1105,8 @@ This file is the constitutional owner of definitions on **accountability and red
   - [Chapter Six §9 Act Records and Attributable Handoffs](../core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) (6.000 §9);
   - [Subcore 8-F §3](../subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3);
   - [Subcore 10-B §6.4 Versioning](../subcore_10.020_standing_assessment.md#64-versioning) (S10-B §6.4) and [Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7);
-  - [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](../core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (16.000 §5); and
-  - [Chapter Twenty-Two §7 Procedural Test 3](../core_22.000_amendment_ratification.md#7-procedural-test-3--authority-chain-and-custody-validity) (22.000 §7) (*the records of a proposed amendment*).
+  - [Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](../core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (15.000 §5); and
+  - [Chapter Twenty-One §7 Procedural Test 3](../core_21.000_amendment_ratification.md#7-procedural-test-3--authority-chain-and-custody-validity) (21.000 §7) (*the records of a proposed amendment*).
 - Read with:
   - [Attributable Action](accountability_and_redress.md#defa-s12-attributable-action),
   - [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity),
@@ -1244,7 +1244,7 @@ This file is the constitutional owner of definitions on **accountability and red
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Canonical owner: [Subcore 8-D §4.3 Remediation Readiness: Willingness and Capacity to Correct](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#43-remediation-readiness-willingness-and-capacity-to-correct) (systems); [Subcore 9-D §4.4](../subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution) (institutions).
-- Forum routing: [Chapter Seventeen §3.5 Constitutional alignment certification and validation](../core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) and [Chapter Seventeen §4 Escalation and Questions for Ruling](../core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling).
+- Forum routing: [Chapter Sixteen §3.5 Constitutional alignment certification and validation](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) and [Chapter Sixteen §4 Escalation and Questions for Ruling](../core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling).
 - Read with:
   - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation)
   - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality)
@@ -1283,7 +1283,7 @@ This file is the constitutional owner of definitions on **accountability and red
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Canonical owner: [Chapter Two §6.1](../core_02.000_values_principles.md#61-correction-and-remedy) (2.000 §6.1) (*Correction and Remedy*); applied to standing effects in [Chapter Thirteen §5](../core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (13.000 §5) (*Enforcement Realism and Remedy Systems*).
-- Implementation owner: [CI-19.210](../corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*).
+- Implementation owner: [CI-18.210](../corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*).
 - Cluster component: [Accountability, Contestability, and Redress Pathways](accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways)
 - Read with:
   - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation),
@@ -1292,7 +1292,7 @@ This file is the constitutional owner of definitions on **accountability and red
   - [Psychological Harm](harm_and_proportionality.md#defa17-psychological-harm),
   - [Accountability](apex_accountability_leg.md#accountability), **Article XVII-B** (*Right to Redress and Remedy*),
   - [Subcore 7-L — Public Remedy and Restoration Office](../subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) (*public baseline and fallback coordinator for post-order remedy delivery, restoration intake, and parity reporting*), and
-  - [Chapter Sixteen](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*primary-stakes forum supervision*).
+  - [Chapter Fifteen](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*primary-stakes forum supervision*).
 
 </details>
 
@@ -1327,7 +1327,7 @@ This file is the constitutional owner of definitions on **accountability and red
     - dependence on one fragile point; and
     - remedy costs shifted to affected parties or public systems when responsible actors can lawfully bear them.
 
-    Capacity, measurement, and milestone methods may be published under [Technical Forum Domains](../core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains). The primary-stakes forum family remains accountable under [Chapter Sixteen](../core_16.000_forum.md#4-default-venue-and-primary-stakes) for staffing, funding, backlog, succession, and performance.
+    Capacity, measurement, and milestone methods may be published under [Technical Forum Domains](../core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains). The primary-stakes forum family remains accountable under [Chapter Fifteen](../core_15.000_forum.md#4-default-venue-and-primary-stakes) for staffing, funding, backlog, succession, and performance.
 <a id="remedy-system-constitutional-c"></a>
 <a id="remedy-system-c"></a>
 - **What must hold**
@@ -1408,9 +1408,9 @@ This file is the constitutional owner of definitions on **accountability and red
 - Upstream: [Timeliness](apex_timeliness_leg.md#timeliness-constitutional) (*implements timeliness leg for resolution pathways*).
 - Downstream: Timeliness measurement family (*Timely Resolution as constitutional measurement*); **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*) (
   - [core_04.060_rights_part_g.md](../core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor));
-  - [Chapter Seventeen §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*materiality tiers and pipeline milestones*); **Article XVII-B** (*Right to Redress and Remedy*);
+  - [Chapter Sixteen §5](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*materiality tiers and pipeline milestones*); **Article XVII-B** (*Right to Redress and Remedy*);
   - [Chapter Thirteen §5.2](../core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) (13.000 §5.2) (*remedy-organ durability*);
-  - [Chapter Sixteen](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*forum intake and routing*).
+  - [Chapter Fifteen](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*forum intake and routing*).
 - Cluster component: [the dependent cluster *Accountability, Contestability, Adjudication and Dispute Resolution, Collective Accountability Failure, and Force Majeure*](apex_accountability_leg.md#accountability).
 - Read with:
   - [Adjudication and Dispute Resolution](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution),
@@ -1437,7 +1437,7 @@ This file is the constitutional owner of definitions on **accountability and red
 - **How to measure and assess**
   - **Primary measure:** [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — checks whether a matter moves toward resolution and is decided within the time its importance and urgency require.
 
-    **Primary assessment:** Apply the materiality tiers and pipeline-stage milestones in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*). Measure timely access and verification, not just the number of matters processed.
+    **Primary assessment:** Apply the materiality tiers and pipeline-stage milestones in [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*). Measure timely access and verification, not just the number of matters processed.
   - **Secondary measure:** [Timeliness](apex_timeliness_leg.md#timeliness-constitutional), [Adjudication and Dispute Resolution](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution), [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways), and [Contestability](accountability_and_redress.md#defa-s17-contestability) — co-measures that can defeat timely resolution even when pipeline metrics appear on track.
 
     **Secondary assessment:** When evaluating the primary trace, read with [Adjudication and Dispute Resolution](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution), [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways), [Constitutional Efficiency](efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency), [Avoidable Burden](efficiency_capacity_dependency.md#defc-s21-avoidable-burden), and [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness). Speed does not excuse skipping checked facts under [Subcores 3-A to 3-C](../subcore_03.010_definition_structure.md), the joint requirements of **Article XXIX-B** (*Restriction Floors*), or core challenge and appeal rights.
@@ -1467,7 +1467,7 @@ This file is the constitutional owner of definitions on **accountability and red
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Canonical owner: [Subcore 10-B §8.3 Challenge Received on the Standing Record](../subcore_10.020_standing_assessment.md#83-challenge-received-on-the-standing-record) (S10-B §8.3) (*the status, what it keeps, and what only an order changes*); read with [Subcore 10-B §6.1 Minimum Record Contents](../subcore_10.020_standing_assessment.md#61-minimum-record-contents) (S10-B §6.1) (*review status*).
-- Downstream: [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](../core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (16.000 §5) (*a challenge raised on a Standing Record before any filing*).
+- Downstream: [Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](../core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (15.000 §5) (*a challenge raised on a Standing Record before any filing*).
 - Read with:
   - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Contest Seat](governance_architecture.md#defa-s31-contest-seat),

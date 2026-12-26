@@ -200,8 +200,8 @@ The office also counts deaths and harm that no single industry carries:
 
 - **Violence and abuse:**
   - homicide, assault, and sexual assault;
-  - domestic violence and coercive control under [Subcore 19-C Domestic Violence and Coercive Control](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control), and abuse and neglect of any sentient, including those in another's care;
-  - these two kinds of abuse, defined in [Subcore 19-D §5.2 Patterns of Abuse and Targeted Attacks](subcore_19.040_violence_risk_and_survivor_safeguards.md#52-patterns-of-abuse-and-targeted-attacks) and counted separately:
+  - domestic violence and coercive control under [Subcore 18-C Domestic Violence and Coercive Control](subcore_18.030_domestic_violence_and_coercive_control.md#subcore-18-c-domestic-violence-and-coercive-control), and abuse and neglect of any sentient, including those in another's care;
+  - these two kinds of abuse, defined in [Subcore 18-D §5.2 Patterns of Abuse and Targeted Attacks](subcore_18.040_violence_risk_and_survivor_safeguards.md#52-patterns-of-abuse-and-targeted-attacks) and counted separately:
     - **Patterns of abuse:** stalking, bullying, harassment, threats, or coercion that repeats or combines, including online. The office also counts how many of these patterns are linked to an earlier violation that was proven.
     - **Targeted attacks:** harm done to a sentient because of who they are or are believed to be, even once. An attack that is also part of a pattern is shown under both and counted once in the total.
   - human trafficking, forced labor, the exploitation of children, and sentients who go missing and are not found.
@@ -323,7 +323,7 @@ Expected risk explains a figure. It does not excuse harm:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (2.000 §4.1).
-- Read with: [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing); [Subcore 19-D §3.1 Right to Request Protection](subcore_19.040_violence_risk_and_survivor_safeguards.md#31-right-to-request-protection).
+- Read with: [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing); [Subcore 18-D §3.1 Right to Request Protection](subcore_18.040_violence_risk_and_survivor_safeguards.md#31-right-to-request-protection).
 
 </details>
 
@@ -351,7 +351,7 @@ The office protects those who report in these ways:
 - **Not used against the reporter:** a report of a sentient's own mistake or near miss is never used to punish that sentient, unless it shows a deliberate act meant to harm others.
 - **Not a tip line:** a report made here does not go to an enforcement office. What the office and the enforcement offices may exchange is in [§6.4 Sharing with Enforcement Offices](#64-sharing-with-enforcement-offices).
 - **Immediate danger:**
-  - **Violence:** where a report shows that a sentient faces violence, the office at once connects the reporter, if they agree, to the protection service of [Subcore 19-D §3.1 Right to Request Protection](subcore_19.040_violence_risk_and_survivor_safeguards.md#31-right-to-request-protection).
+  - **Violence:** where a report shows that a sentient faces violence, the office at once connects the reporter, if they agree, to the protection service of [Subcore 18-D §3.1 Right to Request Protection](subcore_18.040_violence_risk_and_survivor_safeguards.md#31-right-to-request-protection).
   - **Another danger:** where the immediate danger is of another kind, it connects them to the emergency service that can act. The system also sends the place and the danger to the Public Inspection Office automatically, under [§8 Working with the Inspection Office](#8-working-with-the-inspection-office).
 
 <a id="6-protecting-and-sharing-safety-data"></a>
@@ -384,7 +384,7 @@ The **Public Safety Record** is the collection of all the safety records the off
 These rules apply to every report and survey answer:
 
 - **Held by the office:** identifiable reports stay with the office, under [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy), on these time limits:
-  - **Safety records:** a safety record that identifies a sentient is kept for no longer than the **evidence-keeping period** (by default, seven years) of [Chapter Seventeen §5.5.5 Keeping the Evidence](core_17.000_forum_families_escalation_timeliness_support.md#555-keeping-the-evidence). It is kept longer only while an open case needs it, or where it shows a [harm with no time limit](core_17.000_forum_families_escalation_timeliness_support.md#552-harms-with-no-time-limit).
+  - **Safety records:** a safety record that identifies a sentient is kept for no longer than the **evidence-keeping period** (by default, seven years) of [Chapter Sixteen §5.5.5 Keeping the Evidence](core_16.000_forum_families_escalation_timeliness_support.md#555-keeping-the-evidence). It is kept longer only while an open case needs it, or where it shows a [harm with no time limit](core_16.000_forum_families_escalation_timeliness_support.md#552-harms-with-no-time-limit).
   - **Survey answers:** what identifies the sentient is removed within the **survey identity period** (by default, one year). It is kept longer only if that sentient agrees to be asked again.
   - **Afterward:** the office keeps only what identifies no sentient. An adopter's retention schedule may set shorter times for reports that no case could need.
 - **Totals by default:** the Public Risk Office, forums, certifiers, and other bodies receive data in totals that identify no sentient.
@@ -451,7 +451,7 @@ The office publishes safety statistics on these terms:
 <a id="72-independent-checks-of-enforcement-outcomes"></a>
 #### 7.2 Independent Checks of Enforcement Outcomes
 
-The Public Safety Office checks the aggregate safety results of the Special Enforcement Office and the Domestic Enforcement Office separately under [Subcore 19-A §3.5 Ongoing Evaluation of Special Enforcement](subcore_19.010_special_enforcement.md#35-ongoing-evaluation-of-special-enforcement) and [Subcore 19-C §6 Ongoing Evaluation of Domestic Enforcement](subcore_19.030_domestic_violence_and_coercive_control.md#6-ongoing-evaluation-of-domestic-enforcement).
+The Public Safety Office checks the aggregate safety results of the Special Enforcement Office and the Domestic Enforcement Office separately under [Subcore 18-A §3.5 Ongoing Evaluation of Special Enforcement](subcore_18.010_special_enforcement.md#35-ongoing-evaluation-of-special-enforcement) and [Subcore 18-C §6 Ongoing Evaluation of Domestic Enforcement](subcore_18.030_domestic_violence_and_coercive_control.md#6-ongoing-evaluation-of-domestic-enforcement).
 
 - **Check the totals:** the Public Safety Office compares each enforcement office’s totals with independent safety reports and survey estimates where comparable. It checks who was counted, periods at risk, repeated contacts, missing outcomes, and differences in reporting.
 - **Report discrepancies:** it tells the enforcement office what differs and publishes the results under this section, including uncertainty, unresolved gaps, and corrections. It combines or withholds details that could identify a sentient or reveal a protected location. All three offices use only non-identifying totals for this comparison.
@@ -526,7 +526,7 @@ Where its safety records show a pattern, this office refers it, in totals, to a 
 <a id="94-enforcement-offices"></a>
 #### 9.4 Enforcement Offices
 
-These are the Special Enforcement Office of [Subcore 19-A §3.4](subcore_19.010_special_enforcement.md#34-special-enforcement-office) and the Domestic Enforcement Office of [Subcore 19-C §5.1](subcore_19.030_domestic_violence_and_coercive_control.md#51-domestic-enforcement-office):
+These are the Special Enforcement Office of [Subcore 18-A §3.4](subcore_18.010_special_enforcement.md#34-special-enforcement-office) and the Domestic Enforcement Office of [Subcore 18-C §5.1](subcore_18.030_domestic_violence_and_coercive_control.md#51-domestic-enforcement-office):
 
 - **Who does what:** they carry out orders and protect sentients from violence. This office counts the harm on every side, compares their totals with its own under [§7.2 Independent Checks of Enforcement Outcomes](#72-independent-checks-of-enforcement-outcomes), and enforces nothing.
 - **What passes between them:** only what [§6.4 Sharing with Enforcement Offices](#64-sharing-with-enforcement-offices) allows, in both directions.
@@ -538,7 +538,7 @@ These are the Special Enforcement Office of [Subcore 19-A §3.4](subcore_19.010_
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §6.3 Open Work and Corrections](core_07.000_independent_bodies.md#63-open-work-and-corrections) (7.000 §6.3); [Chapter Seven §6.4 Audit and Challenge](core_07.000_independent_bodies.md#64-audit-and-challenge) (7.000 §6.4).
-- Read with: [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+- Read with: [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 </details>
 
@@ -551,7 +551,7 @@ These apply in full:
 - [Chapter Seven §6.3 Open Work and Corrections](core_07.000_independent_bodies.md#63-open-work-and-corrections), including its *Track record*;
 - [Chapter Seven §6.4 Audit and Challenge](core_07.000_independent_bodies.md#64-audit-and-challenge);
 - [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
-- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+- the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
 

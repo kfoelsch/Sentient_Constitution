@@ -27,7 +27,7 @@ Read in full, not from the glosses:
 - [Article XV-E](../../core_04.020_rights_part_d.md#article-xvi-b-high-autonomy-systems-and-tool-mediated-process-integrity) and Article XIX with XIX-A to XIX-C.
 - [Article XXII-B](../../core_04.030_rights_part_e.md#article-xxiii-b-restriction-floors).
 - The [preservation default in Article XXX-A](../../core_04.040_rights_part_f.md#xxix-a-preservation-over-deletion) and [Article XXX-D](../../core_04.040_rights_part_f.md#article-xxxi-d-non-compliant-property-and-systems-voluntary-turnover-incentives).
-- Chapter Twenty-Two §5: [Interim Protection](../../core_17.000_forum_families_escalation_timeliness_support.md#interim-protection), [Interim Hold](../../core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway), and the [sentience-status hook](../../core_17.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook); and [§6.1](../../core_16.000_forum.md#61-emergency-measures-and-continuation-burden).
+- Chapter Twenty-One §5: [Interim Protection](../../core_16.000_forum_families_escalation_timeliness_support.md#interim-protection), [Interim Hold](../../core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway), and the [sentience-status hook](../../core_16.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook); and [§6.1](../../core_15.000_forum.md#61-emergency-measures-and-continuation-burden).
 - [Chapter Twelve §3.4.5](../../core_12.000_violation_consequences.md#345-coercive-or-liberty-restricting-safeguards).
 - Chapter Five entries [*Contested-Sentient Life*](../../definitions/sentience_and_personhood.md#contested-sentient-life), *Sentience Status Adjudication*, *Sentience Evaluation*, and *Sentience Indicator Integrity*.
 - The Chapter One §13.1 default interim posture.
@@ -80,11 +80,11 @@ All three concern the contested period. That period matters more than its name s
 
 ### 5.1 What a full stop is, and how long it may last
 
-The text separates acting against a *deployment* (allowed, system track) from restricting a *sentient* (Article XXII-B and Chapter Nineteen §3.4.5, sentient track). For an AI the two are the same weights. Closing its tools and outside connections is plainly a deployment measure. Stopping it from running at all is where the two tracks meet:
+The text separates acting against a *deployment* (allowed, system track) from restricting a *sentient* (Article XXII-B and Chapter Eighteen §3.4.5, sentient track). For an AI the two are the same weights. Closing its tools and outside connections is plainly a deployment measure. Stopping it from running at all is where the two tracks meet:
 
 - Article XXX-A says the weights and memory "may be paused".
 - Article XXII-B says pausing a synthetic sentient is a liberty restriction that counts toward duration limits and may not keep it out of its own case.
-- Chapter Nineteen §3.4.5 puts full process protections *before* a liberty restriction, and an Interim Hold can never reach liberty.
+- Chapter Eighteen §3.4.5 puts full process protections *before* a liberty restriction, and an Interim Hold can never reach liberty.
 - Article VI-B treats a contested entity as included under the Rights Floor.
 
 Read together, a contested entity can be stopped at once as interim protection of the deployment, but the text does not say whether that stop is a liberty restriction from the day the status case opens, which clock applies to it, or whether the entity must be run in a contained setting so it can take part in its own case and meet its representative. The vignette says only that sealed custody "continues through the mandatory review period".
@@ -126,7 +126,7 @@ Decision 1 is decided and entered in core under the 536th move in `doc_architect
 
 Against the pass condition in §1, (a) now passes on how long. Carried as open: whether 3 and 7 days are the right figures.
 
-**Locks (537th move).** The custodian observed that the standing model carries most of this issue, and that it lacked locks fitted to what a non-human sentient can do. Entered in Chapter Nineteen, each written for the power abused and not for the kind of sentient:
+**Locks (537th move).** The custodian observed that the standing model carries most of this issue, and that it lacked locks fitted to what a non-human sentient can do. Entered in Chapter Eighteen, each written for the power abused and not for the kind of sentient:
 
 - four capacity locks in [§3.4.7](../../core_12.000_violation_consequences.md#347-capacity-locks), chosen under proportionality: Creation, Reach, Scale, and Capability;
 - a seventh mandatory special lock in [§3.5.7](../../core_12.000_violation_consequences.md#357-care-and-stewardship-lock), the Care and Stewardship Lock, on verified abuse, cruelty, or serious neglect of a sentient in the subject's care;

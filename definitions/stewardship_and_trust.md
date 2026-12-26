@@ -389,7 +389,7 @@ See **Anti-Segmentation Principle**.
   - Principles:
     - [Chapter Two §19.1.3 Stewardship and Operator Application](../core_02.050_governance_incentive_application.md#1913-stewardship-and-operator-application) (2.050 §19.1.3)
     - [Subcore 8-B §4 Whole-System Certification Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (periodic revalidation / misalignment detection).
-- Owner floor: [Chapter Twenty §5](../core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) (20.000 §5).
+- Owner floor: [Chapter Nineteen §5](../core_19.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) (19.000 §5).
 - Cluster component: [Stewardship, Governance Discipline, and Shared-System Capacity](stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity).
 - Read with:
   - [Accountability, Contestability, and Redress Pathways](accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways);
@@ -398,7 +398,7 @@ See **Anti-Segmentation Principle**.
   - [System Capture](capture_and_resistance.md#defc-s102-system-capture),
   - [Auditability](transparency_and_audit.md#defo11-auditability),
   - [Timeliness](apex_timeliness_leg.md#timeliness-constitutional), and Subcores 3-A to 3-C (traceability, observability, verification) as referenced in
-  - [Chapter Twenty §5](../core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) (20.000 §5).
+  - [Chapter Nineteen §5](../core_19.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) (19.000 §5).
 
 </details>
 
@@ -825,7 +825,7 @@ See **Anti-Segmentation Principle**.
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Oversight measurement family (*Trustworthiness as constitutional measurement*); Principles: [Chapter Two §17 Governance under Stewardship Discipline](../core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17).
-- Implementation owner: [CJS-24.110 §3](../corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md#cjs-24110-3-cross-implementation-trust-integrity-joint-operation-model) (*Cross-implementation trust integrity*).
+- Implementation owner: [CJS-23.110 §3](../corpus_joint_structure/cjs_23.110_specific_joint_interlocks.md#cjs-23110-3-cross-implementation-trust-integrity-joint-operation-model) (*Cross-implementation trust integrity*).
 - Read with:
   - [Trust](stewardship_and_trust.md#defc41-trust),
   - [Trustworthiness](stewardship_and_trust.md#defc43-trustworthiness),

@@ -212,7 +212,7 @@ Entry depends on the kind of place:
 Every inspection follows these rules:
 
 - **Identity and purpose:** the inspector shows who they are and states in writing what the inspection covers.
-- **No force:** an inspector never forces entry. Where entry is refused, the office asks a forum for an order, and an enforcement body carries it out under [Chapter Nineteen Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement).
+- **No force:** an inspector never forces entry. Where entry is refused, the office asks a forum for an order, and an enforcement body carries it out under [Chapter Eighteen Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement).
 - **Safety only:** what an inspector learns is used for safety, and not to search for other wrongdoing.
 
 <a id="53-what-stays-protected"></a>
@@ -253,7 +253,7 @@ An inspection ends in a published finding, which informs and does not order:
 
 - Upstream: [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8).
 - Read with:
-  - [Chapter Seventeen §6 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6); and
+  - [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (16.000 §6); and
   - [Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*).
 
 </details>
@@ -262,7 +262,7 @@ An inspection ends in a published finding, which informs and does not order:
 
 *In plain terms: the office can stop something that could kill or badly hurt someone at any moment, but only that thing, and only until it is safe again. A technical forum that knows that kind of danger reviews every stop within days, and can end one that is wrong.*
 
-A **danger stop** is a written notice from the office that halts one immediate danger until it is removed, or until a forum finds the stop wrong or no longer needed. It is an emergency measure under [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) and [Chapter Seventeen §6 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
+A **danger stop** is a written notice from the office that halts one immediate danger until it is removed, or until a forum finds the stop wrong or no longer needed. It is an emergency measure under [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) and [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
 
 <a id="71-when-and-what"></a>
 #### 7.1 When and What
@@ -300,7 +300,7 @@ The stop follows the danger, not the calendar:
 A forum looks at every stop, and looks again while it lasts:
 
 - **Sent to a forum at once:** the office sends the stop, its reasons, its evidence, and its risk class to the technical forum of [§7.3 Which Forum Reviews It](#73-which-forum-reviews-it) as soon as it takes effect.
-- **First decision, the same for every stop:** review begins within the Tier A [prompt-review window](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review), which is 24 hours. Within three days (Tier A, at the Emergency setting of [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)) the forum decides whether the stop may stand for now. The office must show that the danger is real and that nothing less would keep sentients safe.
+- **First decision, the same for every stop:** review begins within the Tier A [prompt-review window](core_16.000_forum_families_escalation_timeliness_support.md#prompt-review), which is 24 hours. Within three days (Tier A, at the Emergency setting of [Subcore 16-B §3 Stage Targets and Outer Bounds](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)) the forum decides whether the stop may stand for now. The office must show that the danger is real and that nothing less would keep sentients safe.
 - **Full review, by risk class:** the forum then decides fully, and reviews the stop again while it lasts, within the time its risk class sets in §7.3 (*Which Forum Reviews It*).
 - **A late forum does not end it:** if the forum misses a time, the stop stays and the matter goes at once to a backup under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
 
@@ -311,7 +311,7 @@ A wrong stop ends, and a right one is enforced:
 
 - **Challenge:** anyone affected may challenge the stop from the moment it takes effect. Where the forum finds that it was wrong or is no longer needed, it ends the stop, and the office may not issue a new one for the same danger on the same facts.
 - **Remedy:** a sentient or body harmed by a wrong stop is owed a remedy under [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*).
-- **Ignored:** the office asks the forum for an emergency order, which an enforcement body carries out under [Chapter Nineteen Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement). Inspectors use no force.
+- **Ignored:** the office asks the forum for an emergency order, which an enforcement body carries out under [Chapter Eighteen Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement). Inspectors use no force.
 
 <a id="73-which-forum-reviews-it"></a>
 #### 7.3 Which Forum Reviews It
@@ -319,13 +319,13 @@ A wrong stop ends, and a right one is enforced:
 The kind of danger decides which forum reviews a stop, and the size of the danger decides how much review it gets:
 
 - **The related technical forum:**
-  - **By kind of danger:** the [technical forum](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) for that field reviews it, such as engineering for a machine, a building, or a gas leak, and medicine for a medicine or a harmful exposure. Where a danger crosses fields, the forum for the main danger leads and asks the others.
+  - **By kind of danger:** the [technical forum](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) for that field reviews it, such as engineering for a machine, a building, or a gas leak, and medicine for a medicine or a harmful exposure. Where a danger crosses fields, the forum for the main danger leads and asks the others.
   - **What it decides:** whether the danger is real, whether the stop covers no more than it must, and whether a fix is enough.
-  - **What goes elsewhere:** a dispute about rights, duties, or a remedy goes to the forum that [Subcore 16-A §5 Default Venue Table](subcore_16.010_forum_intake_default_venue.md#5-default-venue-table) names. It never delays the technical review.
+  - **What goes elsewhere:** a dispute about rights, duties, or a remedy goes to the forum that [Subcore 15-A §5 Default Venue Table](subcore_15.010_forum_intake_default_venue.md#5-default-venue-table) names. It never delays the technical review.
 - **The risk class of the danger:**
   - **How it is set:** the office estimates the yearly [Subcore 10-D LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk) if the danger were left as it is, and applies the bands of [Subcore 8-A §4.1 Risk Line](subcore_08.010_system_classification.md#41-risk-line). It measures this one danger, not the class of the system or Institution where it was found.
   - **When unsure:** the higher class applies. The estimate never delays a stop, and the forum may correct it.
-  - **Time for each full review:** at most 7 days for Class A, 14 for Class B, 30 for Class C, 60 for Class L, and 90 for Class P, the outer bounds of the tiers with the same letters in [Chapter Seventeen §5.2 Stages and Outer Bounds](core_17.000_forum_families_escalation_timeliness_support.md#52-stages-and-outer-bounds).
+  - **Time for each full review:** at most 7 days for Class A, 14 for Class B, 30 for Class C, 60 for Class L, and 90 for Class P, the outer bounds of the tiers with the same letters in [Chapter Sixteen §5.2 Stages and Outer Bounds](core_16.000_forum_families_escalation_timeliness_support.md#52-stages-and-outer-bounds).
   - **Depth:** the higher the class, the larger the panel and the fuller the evidence, under the forum's published rules. Every panel is independent, whatever the class.
 
 <a id="8-working-with-the-other-offices"></a>
@@ -386,7 +386,7 @@ These bodies use its findings or check its work:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §6.3 Open Work and Corrections](core_07.000_independent_bodies.md#63-open-work-and-corrections) (7.000 §6.3); [Chapter Seven §6.4 Audit and Challenge](core_07.000_independent_bodies.md#64-audit-and-challenge) (7.000 §6.4).
-- Read with: [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+- Read with: [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 </details>
 
@@ -399,7 +399,7 @@ These apply in full:
 - [Chapter Seven §6.3 Open Work and Corrections](core_07.000_independent_bodies.md#63-open-work-and-corrections), including its *Track record*;
 - [Chapter Seven §6.4 Audit and Challenge](core_07.000_independent_bodies.md#64-audit-and-challenge);
 - [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
-- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+- the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
 

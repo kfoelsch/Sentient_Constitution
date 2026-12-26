@@ -19,10 +19,6 @@
       "snippet": "an Institutional Certification Record has to say where to push back."
     },
     {
-      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::11c085d05449",
-      "snippet": "They are routes into the forums, not a new forum, and Chapter Sixteen still decides which forum has authority."
-    },
-    {
       "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::1831c84cd1bd",
       "snippet": "It covers how affected parties challenge an Institutional Certification Record."
     },
@@ -95,10 +91,6 @@
       "snippet": "When the path opens, and how long it stays open:"
     },
     {
-      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::a6507ccabc27",
-      "snippet": "The paths apply Chapter Sixteen's Dispute sequencing to Institutional Certification Records."
-    },
-    {
       "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::a69be57759a6",
       "snippet": "None of this covers negligence, concealment, or false evidence"
     },
@@ -127,6 +119,10 @@
       "snippet": "a recertification that finds no current misalignment but shows an indicator of impending misalignment is not a failure and is not clean."
     },
     {
+      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::d8a2354397be",
+      "snippet": "The paths apply Chapter Fifteen's Dispute sequencing to Institutional Certification Records."
+    },
+    {
       "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::d93e18611d6a",
       "snippet": "Full certification does not turn off any reason to reopen review:"
     },
@@ -145,6 +141,10 @@
     {
       "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::ec2f078fdbc4",
       "snippet": "each certification pass opens a new Institutional Certification Record linked to the one it follows"
+    },
+    {
+      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::eea012826ccb",
+      "snippet": "They are routes into the forums, not a new forum, and Chapter Fifteen still decides which forum has authority."
     },
     {
       "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::f00c8ed08acc",

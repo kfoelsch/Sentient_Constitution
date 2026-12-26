@@ -35,7 +35,7 @@ Subcore 9-C is the constitutional owner of the **detailed adaptations of Subcore
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad); [Chapter Two §17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
+- Upstream: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad); [Chapter Two §17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17).
 - Read with: **Article XV-A** (*Non-Capture Structure*).
 
 </details>
@@ -68,7 +68,7 @@ An Institution is often more powerful than any one sentient it affects, and it h
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement).
+- Upstream: [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3).
 - Read with: [Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification).
 
 </details>
@@ -82,7 +82,7 @@ This section is how institutional certification applies the [Chapter Six §3 Fou
 - **[Initiating Seat](definitions/governance_architecture.md#defa-s32-initiating-seat):** the Institution's governing authority.
   - **Role:** it requests certification or is the proponent who must supply the evidence.
   - **A certification pass opened on a trigger:** it is opened by the lead forum's order, and the governing authority remains the proponent.
-- **[Verify-or-Authorize Seat](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat):** the lead forum for the outcome, and each component authority for its own finding, assigned under [Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) and Chapter Sixteen.
+- **[Verify-or-Authorize Seat](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat):** the lead forum for the outcome, and each component authority for its own finding, assigned under [Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) and Chapter Fifteen.
   - **Seat placement:** the [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) does not place this seat.
   - **What the Institution cannot do:** choose, appoint, fund through a channel it controls, or remove its own verifying authority.
   - **Who may hold it:** no one who works for the Institution, is owned by it, or answers to it may hold this seat for its certification, and everyone who holds it must have no interest that the outcome decides.
@@ -121,12 +121,12 @@ The supervisory sequence in [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.
 **Who decides each part:**
 
 - **Lead:** An **Integrity** forum leads each certification pass.
-  - **Exception:** Chapter Sixteen may assign a different lawful lead for the primary stake.
+  - **Exception:** Chapter Fifteen may assign a different lawful lead for the primary stake.
   - **Record seat:** the lead forum directs the record seat holder and does not hold the record seat on the same act.
 - **Institutional Forums hold the core components:**
   - **Necessary party:** an Institution is always a necessary party to its own certification.
   - **What a component is:** a component is one part of the certification, and a forum that holds **component authority** over it checks the evidence and authority on that part against the governing standard and issues its own finding, within that authority. That forum's part of the certification pass is a **component evaluation** ([Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles)).
-  - **Held by Institutional Forums:** Institutional Forums hold component authority for institutional mandate, supervised scope, institution class, institutional-duty compliance ([Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), item 8), and the Rights Floor component for the Institution's own conduct ([Chapter Seventeen §3.3 Institutional Forums](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums), [Subcore 8-D §3.1.6 Institutional Forums](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#316-institutional-forums)).
+  - **Held by Institutional Forums:** Institutional Forums hold component authority for institutional mandate, supervised scope, institution class, institutional-duty compliance ([Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), item 8), and the Rights Floor component for the Institution's own conduct ([Chapter Sixteen §3.3 Institutional Forums](core_16.000_forum_families_escalation_timeliness_support.md#33-institutional-forums), [Subcore 8-D §3.1.6 Institutional Forums](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#316-institutional-forums)).
 - **Other components:**
   - **Evidence and environment:**
     - **Technical Forums:** supply evidence standards and any measurement the incentive or aggregate findings need.
@@ -187,7 +187,7 @@ The supervisory sequence in [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.
     - answering for any System whose cause finding traced back to the Institution ([Subcore 9-F §4.5 Cascade from System Certifications](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications)).
 - **Capacity:** In addition to the factors in [Subcore 8-D §4.3.2 Capacity](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity), the forums look at whether:
   - the offices that must act have the authority to do so (**CI-6.205 §3** (*Authority Chain and Delegation Controls*));
-  - the Institution has the funds, staff, and succession plan for the work (**CI-20.205 §1** (*Shared Staffing and Competency Requirement*); **CI-19.210** (*Remedy systems and institutional redress capacity*)); and
+  - the Institution has the funds, staff, and succession plan for the work (**CI-19.205 §1** (*Shared Staffing and Competency Requirement*); **CI-18.210** (*Remedy systems and institutional redress capacity*)); and
   - an independent verifying authority can test the correction, with the access and the time it is actually given ([Subcore 8-D §4.3.2 Capacity](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity), *Verifiability*). A correction nobody can verify is not capacity.
 - **One System:** An Institution that runs exactly one System gets one readiness check, in the one-System evaluation. The readiness check states its denial grounds separately for the System and for the Institution, as [Subcore 9-D §4.4 Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution) requires.
 

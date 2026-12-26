@@ -16,8 +16,8 @@ A team can use the [operations guide and adoption resources](../../START_HERE.md
 
 Suppose a cooperative wants to adopt only an obligation to explain decisions. Which other obligations and independent bodies does that commitment require?
 
-- [Chapter Twenty-Four §5.2](../../core_24.000_incorporation.md#52-who-may-adopt) allows specified chapters, articles, or obligations within the adoption scope. The [non-regression rules](../../core_21.000_non_regression.md) and existing land, consultation, and consent protections still apply.
-- [Chapter Twenty-Two §12](../../core_22.000_amendment_ratification.md#12-ratification-and-adoption) requires deliberate, documented, auditable adoption. An adopter cannot claim protection while avoiding corresponding obligations.
+- [Chapter Twenty-Four §5.2](../../core_23.000_incorporation.md#52-who-may-adopt) allows specified chapters, articles, or obligations within the adoption scope. The [non-regression rules](../../core_20.000_non_regression.md) and existing land, consultation, and consent protections still apply.
+- [Chapter Twenty-Two §12](../../core_21.000_amendment_ratification.md#12-ratification-and-adoption) requires deliberate, documented, auditable adoption. An adopter cannot claim protection while avoiding corresponding obligations.
 - [Chapter Seven §§3–4](../../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) names six forum families and twelve offices for every adopter. It also allows sharing under safeguards. [Chapter Six §7](../../core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) governs how roles can scale and share a host.
 
 **Review deliverable.** Trace the cooperative's example from the selected obligation through review, records, remedy, independent bodies, and transition. For each dependency, cite the operative provision and distinguish universal duties, duties triggered by scope, permitted sharing, and unresolved interpretation. Repeat with a more demanding commitment to timely independent review.

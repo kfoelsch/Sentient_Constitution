@@ -37,7 +37,7 @@ Chapter Two, Part F is the constitutional owner of **governance under stewardshi
 - Downstream:
   - [§19 Incentive Alignment and System Capture](#19-incentive-alignment-and-system-capture);
   - [§9 Shared-System Capacity](core_02.010_values_principles_continuity_aim.md#9-shared-system-capacity);
-  - [Chapter Twenty](core_20.000_governance.md) (20.000)(*Constitutional Contract Layer* operationalization);
+  - [Chapter Nineteen](core_19.000_governance.md) (19.000)(*Constitutional Contract Layer* operationalization);
   - [Article XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*forum-member floors*).
 - Subsections (reading order):
   - [§17.1 Governance as Authorized Structure](#171-governance-as-authorized-structure) ·
@@ -73,7 +73,7 @@ Chapter Two, Part F is the constitutional owner of **governance under stewardshi
 
 <br>
 
-*In plain terms: governance is who may decide what and how — but only when those structures stay under stewardship discipline, serve Flourishing and Continuity together, and do not hollow the Tetrad or replace Chapter Twenty's operative authorization rules.*
+*In plain terms: governance is who may decide what and how — but only when those structures stay under stewardship discipline, serve Flourishing and Continuity together, and do not hollow the Tetrad or replace Chapter Nineteen's operative authorization rules.*
 
 This section carries [Governance](definitions/governance_architecture.md#defa-s43-governance) discipline downstream of [§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth): authorized structure, institutional secularism, stewardship override, [ongoing justification](#174-ongoing-justification), and separation of duties. **[§19 Incentive Alignment and System Capture](#19-incentive-alignment-and-system-capture)** carries incentive alignment, proxy integrity, short-horizon defect correction, operator application, and capture response.
 
@@ -96,9 +96,9 @@ This section carries [Governance](definitions/governance_architecture.md#defa-s4
   - [§17.3 Separation of Duties](#173-separation-of-duties);
   - [§17.4 Ongoing Justification](#174-ongoing-justification);
   - [§19 Incentive Alignment and System Capture](#19-incentive-alignment-and-system-capture);
-  - [Chapter Twenty](core_20.000_governance.md) (20.000)(*Constitutional Contract Layer* operationalization);
+  - [Chapter Nineteen](core_19.000_governance.md) (19.000)(*Constitutional Contract Layer* operationalization);
   - [Article XXXI: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*forum-member disclosure, recusal, and anti-capture floors*);
-  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000)(*forum-family supervision*).
+  - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000)(*forum-family supervision*).
 </details>
 
 <details>
@@ -128,7 +128,7 @@ This section carries [Governance](definitions/governance_architecture.md#defa-s4
 
 *In plain terms: governance is the rulebook for power — who may decide what, through which structures, and who must answer for the results. Whoever holds more power must answer for more and accept more oversight, not less. That only works if it helps sentients flourish over time, keeps real paths for participation and oversight, and stays under the stewardship discipline from [§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth). Following the rulebook for its own sake is not enough when it would protect the institution, chase short-term wins, or eat away at basic Rights Floors.*
 
-At principle layer, [Governance](definitions/governance_architecture.md#defa-s43-governance) is how already-authorized systems and institutions are directed and held accountable — as defined in **Chapter Three** and spelled out in operative detail under **Chapter Twenty** for the **Constitutional Contract Layer** and stakeholder participation layers in [Preamble](core_00.000_preamble.md#preamble--foundational-requirements). Authorized governance must advance the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), scaled to [material stake](core_00.000_preamble.md#material-stake).
+At principle layer, [Governance](definitions/governance_architecture.md#defa-s43-governance) is how already-authorized systems and institutions are directed and held accountable — as defined in **Chapter Three** and spelled out in operative detail under **Chapter Nineteen** for the **Constitutional Contract Layer** and stakeholder participation layers in [Preamble](core_00.000_preamble.md#preamble--foundational-requirements). Authorized governance must advance the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), scaled to [material stake](core_00.000_preamble.md#material-stake).
 
 **What governance covers:**
 
@@ -143,7 +143,7 @@ The more power, influence, or responsibility someone has under this Constitution
 
 - **No excuses:** Holding high office, having rare expertise, being short-staffed, or wanting to protect an institution's reputation never justifies being less accountable to this Constitution.
 - **Judges and interpreters are held to the highest standard:** Sentients on constitutional forums and panels who interpret the Constitution or decide disputes under it are especially bound by this rule.
-- **The detailed rules are elsewhere:** The specific requirements for disclosing conflicts, stepping aside, preventing capture by special interests, and independent review are in [Article XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) and [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases).
+- **The detailed rules are elsewhere:** The specific requirements for disclosing conflicts, stepping aside, preventing capture by special interests, and independent review are in [Article XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) and [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases).
 
 **Necessary, not sufficient.** Governance must give way to **Stewardship** ([§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth)) when any of the following would undermine durable constitutional alignment, [**Continuity**](core_00.000_preamble.md#continuity), [**Flourishing**](core_00.000_preamble.md#flourishing), or Rights-Floor integrity:
 
@@ -260,7 +260,7 @@ Every decision or action that materially binds sentients must follow the separat
   - [Article XXXII-A: Non-Entrenchment and Revisability](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) and
   - [Article XXXII-B: Periodic Revalidation and Transparent Change](core_04.060_rights_part_g.md#article-xxxii-b-periodic-revalidation-and-transparent-change) (*Rights-Floor non-entrenchment and transparent-change floors — they do not narrow this principle*); **
   - [CJS-3.125 §11](corpus_joint_structure/cjs_03.125_accountability_operations.md#baseline-governance-accountability-conditions)** (*Baseline governance accountability conditions*);
-  - [Chapter Twenty](core_20.000_governance.md) (20.000)(*Constitutional Contract Layer* operationalization).
+  - [Chapter Nineteen](core_19.000_governance.md) (19.000)(*Constitutional Contract Layer* operationalization).
 </details>
 
 <details>
@@ -290,7 +290,7 @@ Every decision or action that materially binds sentients must follow the separat
 
 *In plain terms: arrangements cannot coast forever on "we've always done it this way." Important rules for who decides, who has a voice, how influence is weighted, how money is allocated, and how institutions are designed have to keep proving they still fit this Constitution — on a schedule others can see and challenge.*
 
-Important governance choices cannot be set once and forgotten. They must be rechecked on a regular schedule, using standards that materially affected sentients can see and challenge. The applicable governance choices must also be rechecked during the midpoint audit of the system or institutional alignment certification interval, under [Chapter Seventeen §5 Review cadence](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence).
+Important governance choices cannot be set once and forgotten. They must be rechecked on a regular schedule, using standards that materially affected sentients can see and challenge. The applicable governance choices must also be rechecked during the midpoint audit of the system or institutional alignment certification interval, under [Chapter Sixteen §5 Review cadence](core_16.000_forum_families_escalation_timeliness_support.md#review-cadence).
 
 - **What must be rechecked:**
   - rules for how decisions are made
@@ -529,7 +529,7 @@ This principle binds human and AI stewards alike under [§16.1 Shared Stewardshi
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **oversight** leg (no one sits on both sides of an oversight relationship); **participation** leg (public power spread across more sentients);
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Continuity** aim (no quiet concentration of public power);
   - [§15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster);
-  - [Chapter Seventeen §7 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) (17.000 §7).
+  - [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) (16.000 §7).
 - Downstream:
   - [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3) (*No dual roles*);
   - [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*), whose reviewer may not include decision-makers from the reviewed body's recent panels;
@@ -555,7 +555,7 @@ This principle binds human and AI stewards alike under [§16.1 Shared Stewardshi
 
 **Exceptions:**
 
-- **Emergency service:** emergency succession under [Chapter Seventeen §7 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), service on an emergency panel, and a call from an emergency reserve roster under §15.8 (*Emergency Reserve Roster*) may add a second Primary Role for as long as the emergency lasts, and no longer.
+- **Emergency service:** emergency succession under [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), service on an emergency panel, and a call from an emergency reserve roster under §15.8 (*Emergency Reserve Roster*) may add a second Primary Role for as long as the emergency lasts, and no longer.
 - **Small adopters:** an adopter too small to fill every public Primary Role from different sentients may allow a second one by a published exception that gives its reasons, names the roles, and ends at a stated time. It is renewed only with fresh reasons.
 - **Joint roles this Constitution requires:** none at present. A seat that this Constitution or adopted implementation text assigns as part of another Primary Role is part of that role.
 
@@ -579,7 +579,7 @@ This principle binds human and AI stewards alike under [§16.1 Shared Stewardshi
   - [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) (2.000 §7.1), under which this limit on association is justified.
 - Downstream:
   - [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), whose cooling-off period governs a move from a public seat to a private one;
-  - [Subcore 20-E §5 Private Primary Roles: Registers, Thresholds, and Vacating a Seat](subcore_20.050_role_holders_interpretive_bodies.md#5-private-primary-roles-registers-thresholds-and-vacating-a-seat).
+  - [Subcore 19-E §5 Private Primary Roles: Registers, Thresholds, and Vacating a Seat](subcore_19.050_role_holders_interpretive_bodies.md#5-private-primary-roles-registers-thresholds-and-vacating-a-seat).
 </details>
 
 <details>
@@ -731,7 +731,7 @@ That Chapter Eight process:
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
 - Downstream: [§7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) and [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
-- Downstream: [§12.3 Minimization of Avoidable Burden](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden); [Chapter Twenty §7 — Authorized Roles, Competency Development, and Contribution](core_20.000_governance.md#7-authorized-roles-competency-development-and-contribution) (20.000 §7) **[CS-20.305 — Critical system stewardship](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)**.
+- Downstream: [§12.3 Minimization of Avoidable Burden](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden); [Chapter Nineteen §7 — Authorized Roles, Competency Development, and Contribution](core_19.000_governance.md#7-authorized-roles-competency-development-and-contribution) (19.000 §7) **[CS-19.305 — Critical system stewardship](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)**.
 - Downstream: Targets the rights surface for agency, participation, incentive alignment, info-sphere integrity, standing, and anti-capture review across
   - [Chapter Four: Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000); especially
   - [Article X: Self-Determination, Agency, and Participation](core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation),
@@ -894,11 +894,11 @@ For stewards and operators under the [Two Constitutional Aims](core_00.000_pream
 
 - Read with:
   - [§19.1.5 Constitutional Outcome Claims Discipline](#1915-constitutional-outcome-claims-discipline) (*outcome claims may not rest on symbolic participation*);
-  - [Chapter Twenty §7 — Authorized Roles, Competency Development, and Contribution](core_20.000_governance.md#7-authorized-roles-competency-development-and-contribution) for authorized roles, competency, and paths into work that actually matters for stewards and operators; and
+  - [Chapter Nineteen §7 — Authorized Roles, Competency Development, and Contribution](core_19.000_governance.md#7-authorized-roles-competency-development-and-contribution) (19.000 §7) for authorized roles, competency, and paths into work that actually matters for stewards and operators; and
   - [§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) for the principle-layer picture of hands-on work and community competence.
 </details>
 
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [Critical System Stewardship](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship).
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Critical System Stewardship](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship).
 
 *In plain terms: sentients who run shared systems need real jobs with real skill and real say — not titles, suggestion boxes, or committees that cannot change anything. How those jobs are defined, who can grow into them, and how they are held to account is spelled out later. This subsection only says what those paths have to do: they have to make participation real, and the more that is actually at stake, the more real they have to be.*
 
@@ -1152,7 +1152,7 @@ Concentrated or obscured control structures that materially undermine any of the
   - [§19.4 Misalignment Correction and Capture Response](#194-misalignment-correction-and-capture-response);
   - [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints);
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
-  - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations); **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** and **[CS-20.305 — Critical system stewardship](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)** (classification and stewardship scaling); [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*) conflict and integrity expectations.
+  - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations); **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** and **[CS-19.305 — Critical system stewardship](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)** (classification and stewardship scaling); [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*) conflict and integrity expectations.
 - Read with: [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Continuity** aim (durable, contestable resolution pathways and systemic stability where contingent settlement is materially impactful).
 - Read with:
   - [Capture of Resolution Pathways](definitions/capture_and_resistance.md#capture-of-resolution-pathways),
@@ -1289,17 +1289,17 @@ This subsection sets out why market signals are not constitutional proof:
 - Downstream:
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations);
-  - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** and **[CS-20.305 — Critical system stewardship](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)** (*classifying and scaling stewardship of materially impactful systems*);
-  - [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*) and [CI-16.205](corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md#ci-16205-procedure-integrity-contestability-and-secondary-review) (*Procedure integrity, contestability, and secondary review*), for conflict and procedure rules where institutions supervise such activity.
+  - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** and **[CS-19.305 — Critical system stewardship](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)** (*classifying and scaling stewardship of materially impactful systems*);
+  - [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*) and [CI-15.205](corpus_institutions/ci_15.205_procedure_integrity_contestability_secondary_review.md#ci-15205-procedure-integrity-contestability-and-secondary-review) (*Procedure integrity, contestability, and secondary review*), for conflict and procedure rules where institutions supervise such activity.
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
 - [System Classification Machinery](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery)
-- [Critical System Stewardship](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)
+- [Critical System Stewardship](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)
 - [Conflict Integrity, Anti-Capture, and Anti-Corruption](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)
-- [Procedure Integrity, Contestability, and Secondary Review](corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md#ci-16205-procedure-integrity-contestability-and-secondary-review)
+- [Procedure Integrity, Contestability, and Secondary Review](corpus_institutions/ci_15.205_procedure_integrity_contestability_secondary_review.md#ci-15205-procedure-integrity-contestability-and-secondary-review)
 
 </details>
 <br>

@@ -476,7 +476,7 @@ The following limits also apply:
   - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint);
   - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency);
   - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics); and
-  - [Subcore 19-D §5.2 Patterns of Abuse and Targeted Attacks](../subcore_19.040_violence_risk_and_survivor_safeguards.md#52-patterns-of-abuse-and-targeted-attacks).
+  - [Subcore 18-D §5.2 Patterns of Abuse and Targeted Attacks](../subcore_18.040_violence_risk_and_survivor_safeguards.md#52-patterns-of-abuse-and-targeted-attacks).
 
 </details>
 

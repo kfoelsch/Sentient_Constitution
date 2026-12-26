@@ -5,8 +5,8 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-O**. It was added on 2026-12-14.
 >
-> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Consular and Treaty Office*); [Chapter Eighteen §11 Foreign Affairs, Treaties, and Diplomatic Service](core_18.000_assemblies.md#11-foreign-affairs-treaties-and-diplomatic-service).
-> **Read with:** [Chapter Twenty-Three Expansion, Supremacy, and External Legal Orders](core_23.000_expansion_supremacy.md#chapter-twenty-three-expansion-supremacy-and-external-legal-orders), [Subcore 13-A Cross-Adopter Checks and Remedy-System Durability](subcore_13.010_cross_adopter_checks_remedy_durability.md#subcore-13-a-cross-adopter-checks-and-remedy-system-durability), [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do), and [Subcore 7-I Public Disclosure Office](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office).
+> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Consular and Treaty Office*); [Chapter Seventeen §11 Foreign Affairs, Treaties, and Diplomatic Service](core_17.000_assemblies.md#11-foreign-affairs-treaties-and-diplomatic-service).
+> **Read with:** [Chapter Twenty-Two Expansion, Supremacy, and External Legal Orders](core_22.000_expansion_supremacy.md#chapter-twenty-two-expansion-supremacy-and-external-legal-orders), [Subcore 13-A Cross-Adopter Checks and Remedy-System Durability](subcore_13.010_cross_adopter_checks_remedy_durability.md#subcore-13-a-cross-adopter-checks-and-remedy-system-durability), [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do), and [Subcore 7-I Public Disclosure Office](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office).
 > **Downstream:** adopted implementation text that sets consular service procedures, credential formats, treaty register schemas, and cross-adopter liaison channels.
 
 </details>
@@ -21,8 +21,8 @@ Subcore 7-O is the constitutional owner of **neutral consular protection**, **tr
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates); [Chapter Eighteen §11 Foreign Affairs, Treaties, and Diplomatic Service](core_18.000_assemblies.md#11-foreign-affairs-treaties-and-diplomatic-service).
-- Read with: [Chapter Twenty-Three §5.3 Conflict Disclosure and Mitigation](core_23.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7); [Chapter Seventeen §11 Foreign Affairs, Treaties, and Diplomatic Service](core_17.000_assemblies.md#11-foreign-affairs-treaties-and-diplomatic-service) (17.000 §11).
+- Read with: [Chapter Twenty-Two §5.3 Conflict Disclosure and Mitigation](core_22.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation) (22.000 §5.3).
 
 </details>
 
@@ -30,18 +30,18 @@ Subcore 7-O is the constitutional owner of **neutral consular protection**, **tr
 
 *In plain terms: foreign policy belongs to the national executive and assembly, but passports, consular help abroad, and the public record of treaties must never become political weapons. This independent office protects covered sentients abroad, keeps the public treaty and external-conflict register, reports honestly on compliance, and runs neutral links with other adopters.*
 
-**Purpose:** The Public Consular and Treaty Office insulates non-partisan consular protection, travel and identity credentials, the public treaty and external-obligations register, and cross-adopter liaison from executive pressure, while leaving foreign-policy direction and diplomatic negotiation with the national executive and national assembly under [Chapter Eighteen §11 Foreign Affairs, Treaties, and Diplomatic Service](core_18.000_assemblies.md#11-foreign-affairs-treaties-and-diplomatic-service).
+**Purpose:** The Public Consular and Treaty Office insulates non-partisan consular protection, travel and identity credentials, the public treaty and external-obligations register, and cross-adopter liaison from executive pressure, while leaving foreign-policy direction and diplomatic negotiation with the national executive and national assembly under [Chapter Seventeen §11 Foreign Affairs, Treaties, and Diplomatic Service](core_17.000_assemblies.md#11-foreign-affairs-treaties-and-diplomatic-service).
 
 **Role:** Where it sits:
 
 - **The duties it serves:**
-  - [Chapter Eighteen §11.2 Treaties and International Agreements](core_18.000_assemblies.md#112-treaties-and-international-agreements) bans secret treaties and requires public registration;
-  - [Chapter Eighteen §11.3 Consular Protection Abroad](core_18.000_assemblies.md#113-consular-protection-abroad) insulates consular help from executive retaliation; and
-  - [Chapter Twenty-Three §5.3 Conflict Disclosure and Mitigation](core_23.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation) requires documenting and mitigating conflicts with external legal orders.
+  - [Chapter Seventeen §11.2 Treaties and International Agreements](core_17.000_assemblies.md#112-treaties-and-international-agreements) bans secret treaties and requires public registration;
+  - [Chapter Seventeen §11.3 Consular Protection Abroad](core_17.000_assemblies.md#113-consular-protection-abroad) insulates consular help from executive retaliation; and
+  - [Chapter Twenty-Two §5.3 Conflict Disclosure and Mitigation](core_22.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation) requires documenting and mitigating conflicts with external legal orders.
 - **What stays elsewhere:**
-  - foreign-policy direction, alliances, diplomatic recognition, and treaty negotiation belong to the national executive, answerable to the national assembly under [Chapter Eighteen §11.1 Conduct of Foreign Policy and Diplomatic Service](core_18.000_assemblies.md#111-conduct-of-foreign-policy-and-diplomatic-service);
+  - foreign-policy direction, alliances, diplomatic recognition, and treaty negotiation belong to the national executive, answerable to the national assembly under [Chapter Seventeen §11.1 Conduct of Foreign Policy and Diplomatic Service](core_17.000_assemblies.md#111-conduct-of-foreign-policy-and-diplomatic-service);
   - pre-ratification impact evaluation belongs to the Public Policy Office ([Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do));
-  - disputes over rights, standing, or treaty validity belong to the forums under [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) and [Chapter Seventeen](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support); and
+  - disputes over rights, standing, or treaty validity belong to the forums under [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) and [Chapter Sixteen](core_16.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support); and
   - foreign-influence contact records belong to the Public Disclosure Office ([Subcore 7-I](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office)).
 
 **Scope:** The office:
@@ -69,7 +69,7 @@ Subcore 7-O is the constitutional owner of **neutral consular protection**, **tr
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
 - travel and identity credentials and consular assistance abroad are provided on equal published rules and can never be withheld by an executive for political retaliation;
-- every binding treaty, reservation, amendment, withdrawal, and documented external-law conflict under Chapter Twenty-Three (*Expansion, Supremacy, and External Legal Orders*) is published in one searchable public register, and unregistered side agreements have no domestic legal force;
+- every binding treaty, reservation, amendment, withdrawal, and documented external-law conflict under Chapter Twenty-Two (*Expansion, Supremacy, and External Legal Orders*) is published in one searchable public register, and unregistered side agreements have no domestic legal force;
 - narrow, time-limited operational annexes are still reviewed by the office so that no secret Rights-Floor waiver can be hidden inside them;
 - consular case files stay confidential and protected against exposure to hostile foreign prohibitions on protected characteristics; and
 - it sets no foreign policy, negotiates no treaties, conducts no intelligence work, and decides no cases.
@@ -80,8 +80,8 @@ Subcore 7-O is the constitutional owner of **neutral consular protection**, **tr
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §2 Why Independent Bodies Exist](core_07.000_independent_bodies.md#2-why-independent-bodies-exist); [Chapter Eighteen §11 Foreign Affairs, Treaties, and Diplomatic Service](core_18.000_assemblies.md#11-foreign-affairs-treaties-and-diplomatic-service).
-- Read with: [Chapter Twenty-Three §5.3 Conflict Disclosure and Mitigation](core_23.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation).
+- Upstream: [Chapter Seven §2 Why Independent Bodies Exist](core_07.000_independent_bodies.md#2-why-independent-bodies-exist) (7.000 §2); [Chapter Seventeen §11 Foreign Affairs, Treaties, and Diplomatic Service](core_17.000_assemblies.md#11-foreign-affairs-treaties-and-diplomatic-service) (17.000 §11).
+- Read with: [Chapter Twenty-Two §5.3 Conflict Disclosure and Mitigation](core_22.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation) (22.000 §5.3).
 
 </details>
 
@@ -110,8 +110,8 @@ Foreign policy requires an accountable executive that can negotiate and answer t
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
-- Read with: [Chapter Eighteen §6 Executives](core_18.000_assemblies.md#6-executives).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Read with: [Chapter Seventeen §6 Executives](core_17.000_assemblies.md#6-executives) (17.000 §6).
 
 </details>
 
@@ -131,8 +131,8 @@ The Public Consular and Treaty Office is an Independent Body and meets [Chapter 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Eighteen §11.3 Consular Protection Abroad](core_18.000_assemblies.md#113-consular-protection-abroad).
-- Read with: [Chapter Twenty-Three §5.3 Conflict Disclosure and Mitigation](core_23.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation); [Subcore 4-A §4.2 Protective storage, transmission, and key custody](subcore_04.010_data_types.md#42-protective-storage-transmission-and-key-custody).
+- Upstream: [Chapter Seventeen §11.3 Consular Protection Abroad](core_17.000_assemblies.md#113-consular-protection-abroad) (17.000 §11.3).
+- Read with: [Chapter Twenty-Two §5.3 Conflict Disclosure and Mitigation](core_22.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation) (22.000 §5.3); [Subcore 4-A §4.2 Protective storage, transmission, and key custody](subcore_04.010_data_types.md#42-protective-storage-transmission-and-key-custody).
 
 </details>
 
@@ -144,8 +144,8 @@ The office administers neutral consular services and travel or identity credenti
 
 - **Equal travel and identity credentials:** the office issues, renews, and verifies travel and identity credentials on published, uniform eligibility rules. It may withhold or restrict a credential only on a lawful forum order or a narrow, published identity-verification failure, never on an executive directive or political ground.
 - **Assistance abroad:** the office provides neutral consular assistance to covered sentients who are detained, injured, displaced, or threatened in foreign jurisdictions, including access to independent counsel, contact with trusted contacts, and emergency return support on equal terms.
-- **External-prohibition protection:** where a foreign legal order prohibits or penalizes a [Protected Characteristic](definitions/community_and_fairness.md#defp-s33-protected-characteristics) or constitutionally protected conduct, the office applies the non-assistance and exposure-risk data protections of [Chapter Twenty-Three §5.3 Conflict Disclosure and Mitigation](core_23.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation) and [Subcore 4-A §4.2 Protective storage, transmission, and key custody](subcore_04.010_data_types.md#42-protective-storage-transmission-and-key-custody).
-- **No compelled disclosure:** consular case files are **Type I** (*Personal Data*), with travel and identity credential and verification material also **Private K**, under [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications) (and **Type N** or **Type S** where internal-state or safety-critical exposure-risk data is present, under the most-restrictive-type rule). They stay confidential under [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy) and are never handed to the executive, intelligence bodies, or foreign authorities except with the sentient's informed consent or on a lawful forum order consistent with Chapter Twenty-Three.
+- **External-prohibition protection:** where a foreign legal order prohibits or penalizes a [Protected Characteristic](definitions/community_and_fairness.md#defp-s33-protected-characteristics) or constitutionally protected conduct, the office applies the non-assistance and exposure-risk data protections of [Chapter Twenty-Two §5.3 Conflict Disclosure and Mitigation](core_22.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation) and [Subcore 4-A §4.2 Protective storage, transmission, and key custody](subcore_04.010_data_types.md#42-protective-storage-transmission-and-key-custody).
+- **No compelled disclosure:** consular case files are **Type I** (*Personal Data*), with travel and identity credential and verification material also **Private K**, under [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications) (and **Type N** or **Type S** where internal-state or safety-critical exposure-risk data is present, under the most-restrictive-type rule). They stay confidential under [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy) and are never handed to the executive, intelligence bodies, or foreign authorities except with the sentient's informed consent or on a lawful forum order consistent with Chapter Twenty-Two.
 
 <a id="5-public-treaty-and-external-obligations-register"></a>
 ### 5. Public Treaty and External-Obligations Register
@@ -153,7 +153,7 @@ The office administers neutral consular services and travel or identity credenti
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Eighteen §11.2 Treaties and International Agreements](core_18.000_assemblies.md#112-treaties-and-international-agreements); [Chapter Twenty-Three §5.3 Conflict Disclosure and Mitigation](core_23.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation).
+- Upstream: [Chapter Seventeen §11.2 Treaties and International Agreements](core_17.000_assemblies.md#112-treaties-and-international-agreements) (17.000 §11.2); [Chapter Twenty-Two §5.3 Conflict Disclosure and Mitigation](core_22.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation) (22.000 §5.3).
 - Read with: [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do).
 
 </details>
@@ -165,9 +165,9 @@ The office administers neutral consular services and travel or identity credenti
 The office maintains the public **Treaty and External-Obligations Register** as an Essential Record:
 
 - **Complete public record:** every negotiated treaty or binding international agreement submitted for ratification, every ratified text, every reservation, amendment, renewal, or withdrawal, and every linked Public Policy Office ([Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do)) evaluation and assembly ratification vote is published in one searchable register.
-- **Operational annexes reviewed:** where the national executive withholds a narrow, time-limited operational annex under [Chapter Eighteen §11.2 Treaties and International Agreements](core_18.000_assemblies.md#112-treaties-and-international-agreements), the office receives the full annex, publishes that an annex exists together with its category, expiry date, and legal basis, and verifies that it contains no hidden Rights-Floor waiver or undisclosed binding commitment.
-- **Unregistered agreements do not bind:** an executive agreement or side letter omitted from the register has no domestic legal force under this Constitution, and the office publishes any omitted agreement brought to its notice and refers the omission to an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
-- **External-law conflict log:** the register publishes each documented conflict between an external legal order or treaty obligation and this Constitution under [Chapter Twenty-Three §5.3 Conflict Disclosure and Mitigation](core_23.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation), together with the adopter's mitigation measures and harmonization steps, redacting personal data where exposure risk requires it.
+- **Operational annexes reviewed:** where the national executive withholds a narrow, time-limited operational annex under [Chapter Seventeen §11.2 Treaties and International Agreements](core_17.000_assemblies.md#112-treaties-and-international-agreements), the office receives the full annex, publishes that an annex exists together with its category, expiry date, and legal basis, and verifies that it contains no hidden Rights-Floor waiver or undisclosed binding commitment.
+- **Unregistered agreements do not bind:** an executive agreement or side letter omitted from the register has no domestic legal force under this Constitution, and the office publishes any omitted agreement brought to its notice and refers the omission to an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
+- **External-law conflict log:** the register publishes each documented conflict between an external legal order or treaty obligation and this Constitution under [Chapter Twenty-Two §5.3 Conflict Disclosure and Mitigation](core_22.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation), together with the adopter's mitigation measures and harmonization steps, redacting personal data where exposure risk requires it.
 
 <a id="6-compliance-reporting-and-cross-adopter-liaison"></a>
 ### 6. Compliance Reporting and Cross-Adopter Liaison
@@ -175,19 +175,19 @@ The office maintains the public **Treaty and External-Obligations Register** as 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
 - Read with: [Subcore 13-A Cross-Adopter Checks and Remedy-System Durability](subcore_13.010_cross_adopter_checks_remedy_durability.md#subcore-13-a-cross-adopter-checks-and-remedy-system-durability).
 
 </details>
 
 <br>
 
-*In plain terms: the office reports plainly on whether treaty duties and Chapter Twenty-Three safeguards are being met, and keeps neutral administrative bridges open with other adopters.*
+*In plain terms: the office reports plainly on whether treaty duties and Chapter Twenty-Two safeguards are being met, and keeps neutral administrative bridges open with other adopters.*
 
 The office supports transparency across borders without setting political policy:
 
-- **Compliance reporting:** each reporting year, the office publishes a neutral report comparing the polity's registered treaty obligations against observed domestic compliance, flagging conflicts with the Chapter Four Rights Floor, delayed mitigations under Chapter Twenty-Three, or unreviewed operational annexes.
-- **Cross-adopter liaison:** where multiple polities or institutions adopt this Constitution, the office maintains neutral registry and verification links for published adoption documents, reciprocal consular arrangements, and [Subcore 13-A](subcore_13.010_cross_adopter_checks_remedy_durability.md#subcore-13-a-cross-adopter-checks-and-remedy-system-durability) cross-adopter record verification, without deciding any adopter's level of trust (which remains contestable before an [Institutional Forum](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums)).
+- **Compliance reporting:** each reporting year, the office publishes a neutral report comparing the polity's registered treaty obligations against observed domestic compliance, flagging conflicts with the Chapter Four Rights Floor, delayed mitigations under Chapter Twenty-Two, or unreviewed operational annexes.
+- **Cross-adopter liaison:** where multiple polities or institutions adopt this Constitution, the office maintains neutral registry and verification links for published adoption documents, reciprocal consular arrangements, and [Subcore 13-A](subcore_13.010_cross_adopter_checks_remedy_durability.md#subcore-13-a-cross-adopter-checks-and-remedy-system-durability) cross-adopter record verification, without deciding any adopter's level of trust (which remains contestable before an [Institutional Forum](core_16.000_forum_families_escalation_timeliness_support.md#33-institutional-forums)).
 
 <a id="7-working-with-other-bodies"></a>
 ### 7. Working with Other Bodies
@@ -195,7 +195,7 @@ The office supports transparency across borders without setting political policy
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
 - Read with: [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do); [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
 
 </details>
@@ -217,8 +217,8 @@ The office works with other bodies as follows:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
-- Read with: [Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Read with: [Chapter Sixteen §3.5 Integrity Forums](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) (16.000 §3.5).
 
 </details>
 
@@ -230,13 +230,13 @@ These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
 - *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
-- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+- the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
 
 - **Public trail:** the Treaty and External-Obligations Register, external-law conflict summaries, yearly compliance reports, and aggregate consular assistance and credential-processing figures. Individual consular files stay private.
-- **Yearly report:** registered treaties and operational-annex review counts, observed treaty compliance, and mitigations of conflicts with external law under [Chapter Twenty-Three Expansion, Supremacy, and External Legal Orders](core_23.000_expansion_supremacy.md#chapter-twenty-three-expansion-supremacy-and-external-legal-orders), and aggregate consular assistance and credential-processing service levels.
-- **Challenge:** any sentient denied a travel or identity credential, refused consular assistance, or affected by an omission or error in the register may challenge the office's act or delay before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), or before a [Sentient Forum](core_17.000_forum_families_escalation_timeliness_support.md#31-sentient-forums) where urgent individual protection is at stake.
+- **Yearly report:** registered treaties and operational-annex review counts, observed treaty compliance, and mitigations of conflicts with external law under [Chapter Twenty-Two Expansion, Supremacy, and External Legal Orders](core_22.000_expansion_supremacy.md#chapter-twenty-two-expansion-supremacy-and-external-legal-orders), and aggregate consular assistance and credential-processing service levels.
+- **Challenge:** any sentient denied a travel or identity credential, refused consular assistance, or affected by an omission or error in the register may challenge the office's act or delay before an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), or before a [Sentient Forum](core_16.000_forum_families_escalation_timeliness_support.md#31-sentient-forums) where urgent individual protection is at stake.
 - **Scaling:** a small polity adopter may share or use an office by published agreement, without reducing consular neutrality.
 
 <a id="9-statistical-process-control"></a>

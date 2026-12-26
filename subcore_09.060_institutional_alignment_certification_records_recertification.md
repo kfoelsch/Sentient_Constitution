@@ -186,13 +186,13 @@ The integrity rules of [Subcore 8-F §3.2 Transparency and Auditability of the S
     - [Subcore 8-F §4 Recertification and Reopening](subcore_08.060_system_alignment_certification_records_recertification.md#4-recertification-and-reopening) (S8-F §4), including [Subcore 8-F §4.3 Provisional and Full Certification](subcore_08.060_system_alignment_certification_records_recertification.md#43-provisional-and-full-certification) and [Subcore 8-F §4.4 Non-Evasion](subcore_08.060_system_alignment_certification_records_recertification.md#44-non-evasion);
     - [Subcore 8-D §3.2.3 Urgent Protection](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#323-urgent-protection) (S8-D §3.2.3) and [Subcore 8-B §4.1 Governance, Incentive, and Contestability Discipline](subcore_08.020_system_alignment_certification_evaluation.md#41-governance-incentive-and-contestability-discipline) (S8-B §4.1);
   - **Timing and charters:**
-    - [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds);
+    - [Subcore 16-B §3 Stage Targets and Outer Bounds](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds);
     - [Chapter Five §9 Amendment and Review](core_05.000_charters.md#9-amendment-review-and-scope-misalignment) (5.000 §9);
   - **Evasion and structure:**
     - [Subcore 3-B §3 Definition Integrity and Anti-Evasion Constraints](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B §3) and [Subcore 3-B §4.1 Common Evasion Patterns](subcore_03.020_definition_integrity.md#41-common-evasion-patterns);
-    - [Chapter Sixteen §6 Transfer, consolidation, and anti-self-judging](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (21.000 §6) and [Subcore 16-A — §6 Lead-Default Limits](subcore_16.010_forum_intake_default_venue.md#6-lead-default-limits) (S16-A §7);
+    - [Chapter Fifteen §6 Transfer, consolidation, and anti-self-judging](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (15.000 §6) and [Subcore 15-A — §6 Lead-Default Limits](subcore_15.010_forum_intake_default_venue.md#6-lead-default-limits) (S15-A §7);
     - [Chapter Two §19.6 Keeping Responsibility When Ownership or Structure Changes](core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes) (2.050 §19.6).
-- Downstream: [§5](#5-challenging-a-certification); [§6](#6-relationship-to-standing); [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000).
+- Downstream: [§5](#5-challenging-a-certification); [§6](#6-relationship-to-standing); [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000).
 - Read with:
   - [Recertification](definitions/system_certification.md#defc-i36-recertification);
   - [Provisional Certification](definitions/system_certification.md#defc-i35-provisional-certification);
@@ -223,7 +223,7 @@ The completed Institutional Certification Record is preserved as it stood and st
 
 #### 4.2 Reopening Triggers
 
-Each Institution's class sets its recertification interval under [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence). Conduct an audit midway through that interval. Review also reopens when any of the following is material:
+Each Institution's class sets its recertification interval under [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#review-cadence). Conduct an audit midway through that interval. Review also reopens when any of the following is material:
 
 - **System, Institutional Charter, and portfolio triggers:**
   - **System triggers,** as [Subcore 8-F §4.2 Reopening Triggers](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) lists them, applied to the Institution:
@@ -390,7 +390,7 @@ Specific to an Institution:
 
 ##### 4.3.4 Tier Windows
 
-[Subcore 8-F §4.3.4 Tier Windows](subcore_08.060_system_alignment_certification_records_recertification.md#434-tier-windows) applies. A matter in which an initial evaluation, a recertification, or a reopened review finds misalignment of the Institution is presumptively placed in the materiality tier that matches the Institution's class (a misaligned Class A Institution is presumptively Tier A), and its intake, evidence preservation, interim protection, and decision run on that tier's windows and outer bounds under [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). An overrun is reviewed as that section requires.
+[Subcore 8-F §4.3.4 Tier Windows](subcore_08.060_system_alignment_certification_records_recertification.md#434-tier-windows) applies. A matter in which an initial evaluation, a recertification, or a reopened review finds misalignment of the Institution is presumptively placed in the materiality tier that matches the Institution's class (a misaligned Class A Institution is presumptively Tier A), and its intake, evidence preservation, interim protection, and decision run on that tier's windows and outer bounds under [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). An overrun is reviewed as that section requires.
 
 <a id="435-class-a-reliance"></a>
 
@@ -508,12 +508,12 @@ These two provisions replace the provisions of Subcore 8-F §5.1 When the Path O
 
 *In plain terms: an Institutional Certification Record has to say where to push back. There is one ordinary first step, then routes to the forum that owns a disputed finding, to a backup when the lead forum itself is in question, and to escalation. Where waiting would do harm, a challenger can go straight to a forum.*
 
-An Institutional Certification Record must name the four challenge paths of [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths), so anyone affected knows where to take a dispute. The paths apply Chapter Sixteen's [Dispute sequencing](core_16.000_forum.md#dispute-sequencing) to Institutional Certification Records. They are routes into the forums, not a new forum, and Chapter Sixteen still decides which forum has authority. [Subcore 8-D §3.3 Contestability Chain](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain) supplies the order for the institutional challenge paths. In short:
+An Institutional Certification Record must name the four challenge paths of [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths), so anyone affected knows where to take a dispute. The paths apply Chapter Fifteen's [Dispute sequencing](core_15.000_forum.md#dispute-sequencing) to Institutional Certification Records. They are routes into the forums, not a new forum, and Chapter Fifteen still decides which forum has authority. [Subcore 8-D §3.3 Contestability Chain](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain) supplies the order for the institutional challenge paths. In short:
 
 - **Published record challenge path** — the ordinary first step for an ordinary dispute about the Institutional Certification Record. The Institutional Certification Record names the contest seat ([Subcore 9-D §3.1 Four Seats in an Institutional Certification](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#31-four-seats-in-an-institutional-certification)), which sits outside the Institution's own control line, with who receives the challenge, how to file it, and that windows under [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) run from receipt. An internal review by the Institution, or its own report or attestation, is not this path.
-- **Component forum path** — a challenge to one finding goes to the Chapter Sixteen forum family that has authority over it.
+- **Component forum path** — a challenge to one finding goes to the Chapter Fifteen forum family that has authority over it.
 - **Lead-integrity path** — a challenge to how the lead forum ran the process, such as capture, hidden information, reviewing its own work, or calling certification finished too soon, goes through Integrity routing, with a backup forum so the lead forum does not judge itself.
-- **Escalation path** — a dispute that needs to move to a different or a higher forum under Chapter Sixteen goes by transfer, a question for ruling, backup routing, or escalation between forum families. It applies where the main stakes lie in another forum family, constitutional validity is in question, a structural fix is needed, two families are deadlocked, or a forum would be judging itself.
+- **Escalation path** — a dispute that needs to move to a different or a higher forum under Chapter Fifteen goes by transfer, a question for ruling, backup routing, or escalation between forum families. It applies where the main stakes lie in another forum family, constitutional validity is in question, a structural fix is needed, two families are deadlocked, or a forum would be judging itself.
 
 Direct access to a forum path remains available when delay would materially endanger rights, evidence, independence, or practical restoration, and unfinished use of the published record challenge path may not stall it or use up [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) windows.
 
@@ -573,12 +573,12 @@ This bridge covers only what the Institutional Certification Record can pass on.
 
 #### 6.3 Verified-Input Gate
 
-An Institutional Certification Record may feed Chapter Ten standing only when it is bounded, traceable, contestable (through the challenge paths in [§5 Challenging a Certification](#5-challenging-a-certification)), and verified through whole-institution class evaluation and each domain evaluation whose trigger is met by the Institution's own conduct; the meaning and handling of data it handles under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md); disclosure and auditability; forum review; Subcores 3-A to 3-C; and whichever Chapter Sixteen process applies:
+An Institutional Certification Record may feed Chapter Ten standing only when it is bounded, traceable, contestable (through the challenge paths in [§5 Challenging a Certification](#5-challenging-a-certification)), and verified through whole-institution class evaluation and each domain evaluation whose trigger is met by the Institution's own conduct; the meaning and handling of data it handles under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md); disclosure and auditability; forum review; Subcores 3-A to 3-C; and whichever Chapter Fifteen process applies:
 
 - Apply [Subcore 9-B §§3–4](subcore_09.020_institutional_alignment_certification_evaluation.md#3-institution-class-evaluation) to classify and evaluate the Institution as a whole. Separately, [Subcore 8-B §4.4](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation) tests the data it handles and how those data are treated;
 - Include each [Subcore 9-B §5 or §6 evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#5-evaluations-where-implicated) whose stated trigger applies to the Institution's conduct;
 - Verify disclosure and auditability under §3.2 Transparency and Auditability of the Institutional Certification Record, then apply [Subcore 9-D §3 Forum Process](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#3-forum-process); and
-- the applicable Chapter Sixteen process, read alongside Subcores 3-A to 3-C.
+- the applicable Chapter Fifteen process, read alongside Subcores 3-A to 3-C.
 
 <a id="64-contribution-standing-record"></a>
 

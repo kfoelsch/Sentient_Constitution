@@ -27,7 +27,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | certification | *(open the source; no heading gloss)* | [certification](../../definitions/system_certification.md#defc-s81-system-alignment-certification) |
 | Contestability | *(open the source; no heading gloss)* | [Contestability](../../definitions/accountability_and_redress.md#defa-s17-contestability) |
 | Auditability | *(open the source; no heading gloss)* | [Auditability](../../definitions/transparency_and_audit.md#defo11-auditability) |
-| independent review | *(open the source; no heading gloss)* | [CHAPTER SIXTEEN: STANDARDS, ROUTING, AND FORUM CASES](../../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) |
+| independent review | *(open the source; no heading gloss)* | [CHAPTER FIFTEEN: STANDARDS, ROUTING, AND FORUM CASES](../../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) |
 
 ## All Chapter Three terms
 

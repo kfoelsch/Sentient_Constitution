@@ -76,7 +76,7 @@ This file is the constitutional owner of definitions on **institutional certific
 
 - Canonical owner: [Subcore 9-B — Institutional Alignment Certification](../subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) (S9-B) (*institution class, institutional evaluation, forum roles, record, cascade from system certifications, and reopening*).
 - Cluster component: none. This entry stands beside the [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification) topic group and does not join it.
-- Downstream: [Chapter Five §3 When System and Institutional Charters Are Required](../core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3) (*an Institution's certification point*); [Chapter Seventeen §3.3 Institutional Forums](../core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (17.000 §3.3) (*institutional mandate and duty-compliance components*).
+- Downstream: [Chapter Five §3 When System and Institutional Charters Are Required](../core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3) (*an Institution's certification point*); [Chapter Sixteen §3.3 Institutional Forums](../core_16.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (16.000 §3.3) (*institutional mandate and duty-compliance components*).
 - Read with:
   - [Institutional Certification Record](institutional_certification.md#defc-i22-institutional-certification-record),
   - [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification),
@@ -88,7 +88,7 @@ This file is the constitutional owner of definitions on **institutional certific
   - [Full Certification](system_certification.md#defc-i16-full-certification),
   - [Recertification](system_certification.md#defc-i36-recertification), and
   - [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
-- Distinguish: the "certification" that Chapter Seventeen §4 describes is a forum referring a question up to another forum. This entry is the forum-supervised process that tests whether an [Institution](systems_institutions_charters.md#defc-s95-institution) is aligned, and it is a different thing.
+- Distinguish: the "certification" that Chapter Sixteen §4 describes is a forum referring a question up to another forum. This entry is the forum-supervised process that tests whether an [Institution](systems_institutions_charters.md#defc-s95-institution) is aligned, and it is a different thing.
 
 </details>
 
@@ -111,7 +111,7 @@ This file is the constitutional owner of definitions on **institutional certific
   - **Out of scope:**
     - [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification) of any System the Institution runs, which belongs to that System and is never repeated or overridden here;
     - any permission to form, join, or run an Institution, which [Article XIII-B](../core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*) protects and this process does not condition;
-    - forum-to-forum referral and sending for ruling under Chapter Sixteen; or
+    - forum-to-forum referral and sending for ruling under Chapter Fifteen; or
     - a [Standing Record](standing.md#defa312-standing-record) or any standing effect —
     those sit under their own homes, not under this entry.
   - **Depends on:**

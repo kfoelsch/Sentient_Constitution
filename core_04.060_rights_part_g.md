@@ -75,7 +75,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
-- **Forum supervision:** [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) — Constitutional Forum-family routing and supervision implement this Article without substituting forum process for the interpretive floors stated here.
+- **Forum supervision:** [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) — Constitutional Forum-family routing and supervision implement this Article without substituting forum process for the interpretive floors stated here.
 - **General anti-capture floor:** [**Article XV-A** (*Non-Capture Structure*)](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure), [**Article XV-B** (*Procedural Integrity and External Review*)](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review), and [**Article XV-C** (*Removal for Cause and Revalidation*)](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) — the independence and anti-capture safeguards for all governance bodies.
 - **Challenge and justice:** Read with **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and [**Article XXIX** (*Justice After Verified Violation*)](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation).
 - **Non-entrenchment:** [**Article XXXII-A** (*Non-Entrenchment and Revisability*)](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) — periodic revalidation under **Article XXXI-D** (*Removal for Cause and Non-Entrenchment*) read with non-entrenchment discipline.
@@ -117,14 +117,14 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
 - [Conflict Integrity, Anti-Capture, and Anti-Corruption](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)
-- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal)
+- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal)
 
 </details>
 <br>
 
 *In plain terms: **Article XXXI** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) is the who-gets-to-say-what-the-constitution-means floor. When constitutional questions arise, the answer must come from designated Constitutional Forums — not from whoever is loudest, most powerful, or most convenient for the institution. Their rulings have to be written down with real reasons, open to independent challenge, and protected against capture by any single bloc. They cannot expand their own power, shut down review, or use "restructuring" to punish dissent.*
 
-Final **constitutional** interpretation must remain authoritative, bounded, auditable, and contestable. Interpretive authority is delegated to **Constitutional** forums only within the limits of this Article, [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases), and the **Authority Stack and Internal Hierarchy** cluster. They must remain anchored to stated **constitutional** reasons — not self-asserted necessity, institutional convenience, or exclusive expertise claims — and must never operate as a basis for unreviewable concentration of power.
+Final **constitutional** interpretation must remain authoritative, bounded, auditable, and contestable. Interpretive authority is delegated to **Constitutional** forums only within the limits of this Article, [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases), and the **Authority Stack and Internal Hierarchy** cluster. They must remain anchored to stated **constitutional** reasons — not self-asserted necessity, institutional convenience, or exclusive expertise claims — and must never operate as a basis for unreviewable concentration of power.
 
 This Article states **constitutional floors** for interpretive authority, review, and anti-capture safeguards under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
 
@@ -171,7 +171,7 @@ This Article sets out the bounded mandate of Constitutional Forums and its limit
 - **Bounded mandate:** **Constitutional** forums may issue binding interpretive determinations only on a bounded set of topics:
   - **constitutional** scope;
   - Rights-Floor compatibility;
-  - whether a proposed amendment weakens this Constitution's core protections (failing Substantive Test 1 under [Chapter Twenty-One §4 Substantive Test 1 — Substantive Non-Regression Validity](core_21.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity)), decided after the public comment period closes ([Chapter Twenty-Two §3.2 Proposal, Hearing, and Comment Window](core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window));
+  - whether a proposed amendment weakens this Constitution's core protections (failing Substantive Test 1 under [Chapter Twenty §4 Substantive Test 1 — Substantive Non-Regression Validity](core_20.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity)), decided after the public comment period closes ([Chapter Twenty-One §3.2 Proposal, Hearing, and Comment Window](core_21.000_amendment_ratification.md#32-proposal-hearing-and-comment-window));
   - conflict resolution under **Chapters One through Fourteen**, including Foundational Rights in **Chapter Four**.
 - **Limits:** Constitutional Forums and their panels must not:
   - assume open-ended policy control;
@@ -216,10 +216,10 @@ This Article sets out the bounded mandate of Constitutional Forums and its limit
 
 Affected stakeholders have standing to challenge an interpretive ruling of a Constitutional Forum through independent secondary review — never by the same participants or panel that made the original ruling.
 
-- **Constitutional Review Panel:** For manifest constitutional error in a **Constitutional Forum** ruling, the reviewer is a specially constituted **Constitutional Review Panel** under [Subcore 16-B §8 Review-Body Assignment and the Constitutional Review Panel](subcore_16.020_forum_case_seats_contest_routing.md#8-review-body-assignment-and-the-constitutional-review-panel). It is a limited review panel inside the **Constitutional Forum** family, not a separate seventh forum family or a general appellate body.
-- **Independent reserve roster:** The panel is staffed from a published constitutional-review reserve roster maintained under **CF-16.470** (*Forum staffing, reserve capacity, shared administration, structural review, and structural records*), with no overlapping decision-makers from the originating panel and with published rotation, recusal, competence, reserve-capacity, and conflict-screening safeguards.
+- **Constitutional Review Panel:** For manifest constitutional error in a **Constitutional Forum** ruling, the reviewer is a specially constituted **Constitutional Review Panel** under [Subcore 15-B §8 Review-Body Assignment and the Constitutional Review Panel](subcore_15.020_forum_case_seats_contest_routing.md#8-review-body-assignment-and-the-constitutional-review-panel). It is a limited review panel inside the **Constitutional Forum** family, not a separate seventh forum family or a general appellate body.
+- **Independent reserve roster:** The panel is staffed from a published constitutional-review reserve roster maintained under **CF-15.470** (*Forum staffing, reserve capacity, shared administration, structural review, and structural records*), with no overlapping decision-makers from the originating panel and with published rotation, recusal, competence, reserve-capacity, and conflict-screening safeguards.
 - **Remedial powers:** Where the Forum Case Record shows a serious mistake, capture, or Rights-Floor violation, the panel must be able to fix, pause, or undo the ruling.
-- **Integrity-first routing:** Capture, recusal-failure, or self-judging allegations route through **CF-16.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*) before merits review.
+- **Integrity-first routing:** Capture, recusal-failure, or self-judging allegations route through **CF-15.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*) before merits review.
 
 #### Article XXXI-C: Constitutional Forum Independence and External Review
 <details>
@@ -230,8 +230,8 @@ Affected stakeholders have standing to challenge an interpretive ruling of a Con
   - [**Article XV-A** (*Non-Capture Structure*)](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure), [**Article XV-B** (*Procedural Integrity and External Review*)](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review), and [**Article XV-C** (*Removal for Cause and Revalidation*)](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*the general independence and anti-capture floor for all governance bodies*);
   - [Chapter Twelve §4.5](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5)(*forum disclosure omission and recusal-process impact*);
   - [Subcore 14-A §6.3](subcore_14.010_misconduct_pattern_applications.md#63-forum-recusal-failure-and-biased-panel-participation) (S14-A §6.3) (*named misconduct pattern*);
-  - [Chapter Sixteen §4 (*Default Venue and Primary Stakes*)](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4)and
-  - [§6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (*Integrity-first routing and anti-self-judging*).
+  - [Chapter Fifteen §4 (*Default Venue and Primary Stakes*)](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4)and
+  - [§6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (*Integrity-first routing and anti-self-judging*).
 </details>
 
 <details>
@@ -248,7 +248,7 @@ Affected stakeholders have standing to challenge an interpretive ruling of a Con
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
 - [Conflict Integrity, Anti-Capture, and Anti-Corruption](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)
-- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal)
+- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal)
 
 </details>
 <br>
@@ -262,7 +262,7 @@ Affected stakeholders have standing to challenge an interpretive ruling of a Con
 
 **Enforcement and external review:**
 - **Recusal failure on a Constitutional Forum:** A verified failure to recuse by a **Constitutional Forum** panelist follows the misconduct path of [Subcore 4-F §5 When a Trigger Becomes Misconduct](subcore_04.060_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct) and the integrity-first routing of [Subcore 4-F §7 Recusal Failures and Review Routing](subcore_04.060_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing). A **Constitutional** forum cannot be the only final forum deciding whether its own panelist should have stepped aside.
-- **Mandatory external review:** At published intervals, **Integrity Forums** conduct mandatory independent external review of **Constitutional Forums** — never reduced by material-stake scaling — under [Chapter Sixteen §6.3 Cross-Forum Anti-Self-Judging Rule](core_16.000_forum.md#63-cross-forum-anti-self-judging-rule) (with **Institutional Forums** as backup if Integrity Forum integrity is at issue). The reviewing panel must be structurally separate and include no overlapping decision-makers from the reviewed body's recent interpretive panels. Each review must assess:
+- **Mandatory external review:** At published intervals, **Integrity Forums** conduct mandatory independent external review of **Constitutional Forums** — never reduced by material-stake scaling — under [Chapter Fifteen §6.3 Cross-Forum Anti-Self-Judging Rule](core_15.000_forum.md#63-cross-forum-anti-self-judging-rule) (with **Institutional Forums** as backup if Integrity Forum integrity is at issue). The reviewing panel must be structurally separate and include no overlapping decision-makers from the reviewed body's recent interpretive panels. Each review must assess:
   - capture indicators;
   - decision quality;
   - Rights-Floor integrity.
@@ -292,7 +292,7 @@ This Article sets out the grounds for removing panelists, their periodic revalid
 
 - **Removal for cause and anti-pretext:** **Constitutional Forum** members and panelists are removable only under the **Removal for cause** floor of [**Article XV-C** (*Removal for Cause and Revalidation*)](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation), and the **Anti-pretext** floor of that Article applies to them in full. In particular, removal, restructuring, or redesign of **Constitutional Forum** panels or institutions must not be used to defeat independence, terminate pending review, retaliate for good-faith interpretive dissent, or narrow challenge rights.
 - **Periodic revalidation:** **Constitutional Forum** institutional design — and **adopting institutions** that govern their composition, operation, and challenge pathways — must be revalidated on published schedules, never left indefinite:
-  - **Operational compliance:** checked on the Class A review cadence under [Chapter Seventeen §5 Review Cadence](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (3-month certification interval and 45-day audit midpoint);
+  - **Operational compliance:** checked on the Class A review cadence under [Chapter Sixteen §5 Review Cadence](core_16.000_forum_families_escalation_timeliness_support.md#review-cadence) (3-month certification interval and 45-day audit midpoint);
   - **Institutional design and methods:** reviewed within each **method-review interval** under [Chapter Seven §6.4 Audit and Challenge](core_07.000_independent_bodies.md#64-audit-and-challenge); and
   - **Accelerated revalidation and revision:** accelerated immediately under [**Article XXXII-A** (*Non-Entrenchment and Revisability*)](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) whenever capture risk or challenge-rights failure is materially evidenced, with mandatory revision of the design where confirmed.
 
@@ -346,7 +346,7 @@ Governance rules, participation mechanisms, weighting models, and funding struct
 
 Material governance and allocation mechanisms must be revalidated on published schedules with stakeholder-visible criteria for continuation or replacement, never left indefinite:
 
-- **Operational compliance:** checked on the class-scaled **review cadence** under [Chapter Seventeen §5 Review Cadence](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (certification interval of 3 months for Class A, 6 months for Class B, 1 year for Class C, 2 years for Class L, and 3 years for Class P, with an audit midpoint halfway through each cycle);
+- **Operational compliance:** checked on the class-scaled **review cadence** under [Chapter Sixteen §5 Review Cadence](core_16.000_forum_families_escalation_timeliness_support.md#review-cadence) (certification interval of 3 months for Class A, 6 months for Class B, 1 year for Class C, 2 years for Class L, and 3 years for Class P, with an audit midpoint halfway through each cycle);
 - **Institutional design and methods:** for Independent Bodies, reviewed within each **method-review interval** under [Chapter Seven §6.4 Audit and Challenge](core_07.000_independent_bodies.md#64-audit-and-challenge); and
 - **Transparent continuation criteria:** every mechanism publishes clear, stakeholder-visible criteria for continuation, revision, or replacement.
 
@@ -359,8 +359,8 @@ Material governance and allocation mechanisms must be revalidated on published s
   - material under-performance.
 - **Who starts and decides accelerated review:** The body whose mechanism is under review must not control whether review accelerates or how it ends:
   - any affected party, protected reporter, or self-organized group under [Chapter Two §16.4 Aligned Self-Organization](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) may file evidence of a condition above;
-  - the **Integrity** forum family leads the finding that a condition is shown, the accelerated revalidation, and the decision on continuation or replacement, with the backup pairs in [Chapter Sixteen §6.3 Cross-Forum Anti-Self-Judging Rule](core_16.000_forum.md#63-cross-forum-anti-self-judging-rule) where Integrity is itself the body under review; and
-  - the body under review must supply its records of the mechanism's operation and performance and may give evidence, but must not control the trigger finding, the revalidation, or the decision, as with a capacity-failure claim under [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body).
+  - the **Integrity** forum family leads the finding that a condition is shown, the accelerated revalidation, and the decision on continuation or replacement, with the backup pairs in [Chapter Fifteen §6.3 Cross-Forum Anti-Self-Judging Rule](core_15.000_forum.md#63-cross-forum-anti-self-judging-rule) where Integrity is itself the body under review; and
+  - the body under review must supply its records of the mechanism's operation and performance and may give evidence, but must not control the trigger finding, the revalidation, or the decision, as with a capacity-failure claim under [Chapter Fifteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_15.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body).
 #### Article XXXII-B: Periodic Revalidation and Transparent Change
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -393,11 +393,11 @@ Evolution of constitutional systems must remain observable, auditable, and conte
 - **Material-change record:** Material changes must carry:
   - public reasons;
   - expected effects;
-  - compatibility with **Chapters Twenty-One through Twenty-Three** where applicable.
+  - compatibility with **Chapters Twenty through Twenty-Two** where applicable.
 - **Anti-bypass:** Under the [**Constitutional No-Bypass Principle**](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle), changes must not be used to bypass **Rights-Floor minimums** or the rules for lawfully changing the Constitution by routing substantive change through emergency, implementation, or custody mechanisms — including:
   - **Article IV** (*Right to Sentient-Centered Education*) and **Article VI** (*Equal Basic Rights*);
   - equality guarantees in **Article IV-A** (*Equal Educational Access*) and **Article VI-C** (*Nondiscrimination*);
-  - amendment and ratification rules under **Chapters Twenty-One through Twenty-Three** where applicable.
+  - amendment and ratification rules under **Chapters Twenty through Twenty-Two** where applicable.
 
 ### Article XXXIII: Adoption Transition Governance, Continuity, and Re-Baselining
 
@@ -526,7 +526,7 @@ Adoption Transition plans must be phased and reviewable. An [**Adoption Transiti
   - It must not rest on elapsed time, convenience, or political pressure alone.
   - The criteria, the evidence that they were met, and the gate decision are published. Affected stakeholders may comment on the criteria before adoption and challenge the decision.
   - Criteria content, owner assignment, and verification artifacts are governed by [**CI-4.275**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (*Adoption Transition governance and institutional evolution*) and [**CS-4.350 §3**](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-3-gate-criteria-and-advancement-rules) (*Gate Criteria and Advancement Rules*).
-- **Adoption Transition Record:** The adopter keeps its [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) from the day its adopting document takes effect, publishes it, and keeps it current. It holds the plan, each gate's criteria, result, and evidence, the Rights-Floor attainment ledger, the accountable owners, interim authority, and any off-ramps this Article requires, so that one published document shows the whole transition. It also carries, marked provisional, the entries the [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter) will settle ([Chapter Twenty-Two §12.4 Adoption Transition Record and Adoption Charter](core_22.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter)): the forum authority assignment, the record custodian and the office-level contact for gatekeeper checks, and the levels of trust the adopter extends.
+- **Adoption Transition Record:** The adopter keeps its [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) from the day its adopting document takes effect, publishes it, and keeps it current. It holds the plan, each gate's criteria, result, and evidence, the Rights-Floor attainment ledger, the accountable owners, interim authority, and any off-ramps this Article requires, so that one published document shows the whole transition. It also carries, marked provisional, the entries the [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter) will settle ([Chapter Twenty-One §12.4 Adoption Transition Record and Adoption Charter](core_21.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter)): the forum authority assignment, the record custodian and the office-level contact for gatekeeper checks, and the levels of trust the adopter extends.
   - **Final gate:** The adopter does not pass the gate into the steady-state phase, and that phase does not begin, until the Adoption Charter is published with the provisional entries confirmed or replaced.
   - **Closing:** When the steady-state phase begins, the Adoption Transition Record is closed and archived with its full history. Closing it does not erase or hide any entry.
   - **Provisional means provisional:** a provisional entry is never presented as settled.
@@ -593,7 +593,11 @@ The **Rights-Floor minimums** applied through **Article VI** (*Equal Basic Right
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
-- Downstream: [Subcore 4-G §11 Rights-Floor Attainment Ledger](subcore_04.070_adoption_transition_architecture.md#11-rights-floor-attainment-ledger); [CI-4.275 §4](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-4-article-xxxiii-a-phased-adoption-and-rights-floor-continuity--rights-floor-attainment-ledger-measures-verification-and-publication) (*Rights-Floor attainment ledger*); [CI-4.275 §5](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-5-article-xxxiii-a-phased-adoption-and-rights-floor-continuity--prioritizing-institutional-adoption-transition-targets) (*Prioritizing institutional Adoption Transition targets*); [CS-4.350 §7](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-7-prioritizing-system-adoption-transition-targets) (*Prioritizing System Adoption Transition Targets*).
+- Downstream:
+  - [Subcore 4-G §11 Rights-Floor Attainment Ledger](subcore_04.070_adoption_transition_architecture.md#11-rights-floor-attainment-ledger);
+  - [CI-4.275 §4](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-4-article-xxxiii-a-phased-adoption-and-rights-floor-continuity--rights-floor-attainment-ledger-measures-verification-and-publication) (*Rights-Floor attainment ledger*);
+  - [CI-4.275 §5](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-5-article-xxxiii-a-phased-adoption-and-rights-floor-continuity--prioritizing-institutional-adoption-transition-targets) (*Prioritizing institutional Adoption Transition targets*);
+  - [CS-4.350 §7](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-7-prioritizing-system-adoption-transition-targets) (*Prioritizing System Adoption Transition Targets*).
 - Read with: [Article XXXIII-B](#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*); [Article XXXIII-E](#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization) (*Adoption Transition Authority Limits and Reauthorization*); [Article XXXIII-F](#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*Failure Off-Ramps, Re-Baselining, and Traceability*).
 </details>
 
@@ -637,7 +641,7 @@ Each Adoption Transition plan must carry a dated, independently measured **Right
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) and [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
-- Downstream: [CS-4.350 §8](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-8-preservation-during-adoption-transition) (*Preservation during Adoption Transition*); [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-adoption-transition-exception-misaligned-rewards).
+- Downstream: [CS-4.350 §8](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-8-preservation-during-adoption-transition) (*Preservation during Adoption Transition*); [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-adoption-transition-exception-misaligned-rewards) (12.000 §4.4.2).
 - Read with:
   - [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*);
   - [Article VIII-C](core_04.010_rights_part_b.md#article-viii-c-creating-new-sentients) (*Creating New Sentients*);
@@ -722,7 +726,7 @@ This Article sets out the limits on Adoption Transition authority and its reauth
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
-- Read with: [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) (*system alignment certification*); [Chapters Ten through Seventeen](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (*standing pipeline and forum supervision*).
+- Read with: [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) (*system alignment certification*); [Chapters Ten through Sixteen](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (*standing pipeline and forum supervision*).
 </details>
 
 <details>
@@ -755,7 +759,7 @@ This Article sets out failure off-ramps, re-baselining, and traceability for sta
 - **Material baseline reset:** A material baseline reset updates Adoption Transition milestones, risk assumptions, ownership, and operating plans when gates fail or the Adoption Transition stalls. It requires constitutionally valid authority and documented public reasons. It must preserve **Rights-Floor minimums** and must not substitute for the rules for lawfully changing the Constitution. It may move dates, owners, and resources. It may not lower the target floor, replace the starting measure with a more favorable one, or erase recorded gaps; a starting measure may be corrected only for documented measurement error, with the original retained and the correction published.
 - **Verification-health precondition:** Resetting or continuing on a revised Adoption Transition baseline is non-compliant where either of these is structurally unreliable:
   - [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation); or
-  - the standing pipeline under [Chapters Ten through Seventeen](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together).
+  - the standing pipeline under [Chapters Ten through Sixteen](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together).
 
   The indicators are listed in the implementation text for this subarticle (the Rights-Floor attainment ledger, and failure handling, off-ramps, and re-baselining). Where either is unreliable, repair of verification and measurement machinery takes priority over cosmetic replanning.
 - **Public traceability:** Material Adoption Transition decisions, delays, reversals, and baseline-reset determinations must remain auditable with rationale and risk implications.
@@ -808,7 +812,7 @@ This Article sets out the floors for remediating non-compliant property and syst
   Scope, allowed measures, and procedure are set out in the implementation text listed for this subarticle.
 - **Required safeguards:** Any Adoption Transition-scoped deprivation or incentive program must satisfy:
   - the [**Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle), with demonstrable **Necessity** and **Proportionality**;
-  - notice and stated reasons given with the measure, or restored inside the restore-challenge window where deferral is strictly necessary ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*Restore-challenge after emergency containment*)), and a practicable contest path; and
+  - notice and stated reasons given with the measure, or restored inside the restore-challenge window where deferral is strictly necessary ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*Restore-challenge after emergency containment*)), and a practicable contest path; and
   - safeguards against **discriminatory**, **pretextual**, or **selective** enforcement under:
     - **Article V-B** (*Cross-System Fairness and Sustainability*);
     - **Article VI-C** (*Nondiscrimination*); and
@@ -836,7 +840,7 @@ This Article sets out the floors for remediating non-compliant property and syst
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) and [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
-- Downstream: [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority); [Chapter Fourteen §7.1 Remedy and Correction (Anti-Constitutional)](core_14.000_misconduct_designation.md#71-remedy-and-correction-anti-constitutional).
+- Downstream: [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority) (13.000 §5.4); [Chapter Fourteen §7.1 Remedy and Correction (Anti-Constitutional)](core_14.000_misconduct_designation.md#71-remedy-and-correction-anti-constitutional) (14.000 §7.1).
 - Read with: [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*); [Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*); [Article XXXIII-G](#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*).
 </details>
 
@@ -854,7 +858,7 @@ This Article sets out the floors for remediating non-compliant property and syst
 
 *In plain terms: owning property, funds, or systems never shields them when they are actually being used to carry out, finance, or sustain anti-constitutional conduct. This rule removes that shield permanently — not only during an Adoption Transition — while still requiring a verified finding, least-restrictive steps to stop the misuse, and full protection for innocent third parties and peaceful dissent.*
 
-The Possession floor in [Article XXXIII-G](#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) protects holders, not misuse: it does not shield property, funds, systems, or other resources that are being used to carry out, finance, equip, conceal, or sustain **anti-constitutional conduct**. Unlike non-compliance, the asset need not be defective — the question is what it is being used for. This rule removes a shield without creating any new seizure power; every measure still requires lawful authority under [Chapter Fourteen Anti-Constitutional Misconduct](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), Chapter Sixteen, and **Article XXIX-B** (*Restriction Floors*).
+The Possession floor in [Article XXXIII-G](#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) protects holders, not misuse: it does not shield property, funds, systems, or other resources that are being used to carry out, finance, equip, conceal, or sustain **anti-constitutional conduct**. Unlike non-compliance, the asset need not be defective — the question is what it is being used for. This rule removes a shield without creating any new seizure power; every measure still requires lawful authority under [Chapter Fourteen Anti-Constitutional Misconduct](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), Chapter Fifteen, and **Article XXIX-B** (*Restriction Floors*).
 
 - **Record first:** The use must be tied to conduct on either:
   - a final [Chapter Fourteen Anti-Constitutional Misconduct](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) designation; or

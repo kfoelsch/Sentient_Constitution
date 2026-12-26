@@ -750,11 +750,11 @@ def run_internal_regression_checks() -> None:
     if scan_avoid_bare_condition("doc_architecture.md", "A certification with or without conditions.\n"):
         raise RuntimeError("Internal regression failed: bare condition was flagged in the exempt move-log file.")
     cq_findings = scan_avoid_certify_question(
-        "core_16.000_forum.md",
+        "core_15.000_forum.md",
         "The lead forum must refer, certify, or stay the matter.\n"
         "A certified constitutional question reaches the Constitutional Forum.\n"
         "The forum may certify a question to another family.\n"
-        "See [Chapter Sixteen §6 Escalation and certification](core_16.000_forum.md#5-escalation-and-questions-for-ruling).\n"
+        "See [Chapter Fifteen §6 Escalation and certification](core_15.000_forum.md#5-escalation-and-questions-for-ruling).\n"
         "The lead forum must refer, send for ruling, or stay the matter, and a question for ruling waits for the answer.\n"
         "Conditional certification is an outcome, and a certification challenge may follow a referral.\n"
         "The forum grants provisional certification or full certification.\n",
@@ -963,7 +963,7 @@ def run_internal_regression_checks() -> None:
         "The Environment forum family reviews ecology.\n"
         "Sentient Forums, Technical Forum Domains, and Institutional Forums are correct.\n"
         "Each forum family and the lead forum keep lowercase forum.\n"
-        "See [the section](core_16.000_forum.md#41-sentient-forums) and `Sentient forums` in code.\n"
+        "See [the section](core_15.000_forum.md#41-sentient-forums) and `Sentient forums` in code.\n"
         "An anchor id=\"41-sentient-forums\" is not prose.\n",
     )
     if len(forum_casing_findings) != 4:

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate a CS-20.305 §10 inspectable attributable action log.
+"""Validate a CS-19.305 §10 inspectable attributable action log.
 
 The five-element set is the load-bearing artifact for costly cases.
 This tool asks a mechanical question: did the steward log the set, with
@@ -73,7 +73,7 @@ def parse_args() -> argparse.Namespace:
         "log",
         nargs="?",
         type=Path,
-        help="Path to a CS-20.305 §10 log JSON file. Omit with --self-check.",
+        help="Path to a CS-19.305 §10 log JSON file. Omit with --self-check.",
     )
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument(
@@ -424,13 +424,13 @@ def main() -> int:
     if args.self_check:
         errors = self_check(root)
         if errors:
-            print(f"FAIL: {len(errors)} CS-20.305 §10 log schema finding(s)")
+            print(f"FAIL: {len(errors)} CS-19.305 §10 log schema finding(s)")
             for err in errors:
                 print(err)
             return 1
         print(
-            "PASS: CS-20.305 §10 inspectable-action log schema, fixtures, and "
-            "Chapter Seventeen §5 tier outer bounds."
+            "PASS: CS-19.305 §10 inspectable-action log schema, fixtures, and "
+            "Chapter Sixteen §5 tier outer bounds."
         )
         return 0
     if args.log is None:
@@ -447,11 +447,11 @@ def main() -> int:
         return 1
     errors = validate_log(log, bounds)
     if errors:
-        print(f"FAIL: {len(errors)} CS-20.305 §10 log finding(s) in {path}")
+        print(f"FAIL: {len(errors)} CS-19.305 §10 log finding(s) in {path}")
         for err in errors:
             print(err)
         return 1
-    print(f"PASS: {path} logs the CS-20.305 §10 set.")
+    print(f"PASS: {path} logs the CS-19.305 §10 set.")
     return 0
 
 

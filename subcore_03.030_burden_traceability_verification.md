@@ -253,7 +253,7 @@ Cryptography and information-type handling:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) and its subcore;
+  - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) and its subcore;
   - Subcore 3-A:
     - [Subcore 3-A, §3 — Definition Components and Joint Satisfaction](subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction) (S3-A §3);
     - [Subcore 3-A, §4 Definition Integrity Requirement](subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4);

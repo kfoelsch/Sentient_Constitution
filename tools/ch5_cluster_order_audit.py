@@ -375,7 +375,7 @@ EXPECTED_CLUSTERS = {'### Def.A1 Collective Harm Boundary, Harm, and Harassment 
                                            'Stakeholder Representation and Weight Limits (Binding '
                                            'Stakeholder Choice)',
                                            'Stakeholder Rights-Collision Record (Binding Stakeholder Choice)',
-                                           'Chapter Twenty §6.3 Decision-Resolution Requirements for Binding '
+                                           'Chapter Nineteen §6.3 Decision-Resolution Requirements for Binding '
                                            'Stakeholder Choice'],
  '### Def.P3 Developing Sentient, Best-Interest Standard, and Graduated Capability': ['Developing Sentient',
                                                                                       'Best-Interest '

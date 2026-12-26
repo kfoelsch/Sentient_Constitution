@@ -19,7 +19,7 @@
 
 13. **[Stewardship](definitions/stewardship_and_trust.md#defc36-stewardship)** orients material systems through sentient organization — **Pillar 1** ([§16](#16-consequential-stewardship-the-steward-role): consequential hands-on operation and improvement), **Pillar 2** ([proactive stewardship](#15-pillar-2-proactive-stewardship): catching trouble early and fixing it without avoidable delay), and **Pillar 3** ([§15.1](#151-distributed-understanding) · [§15.2](#152-institutional-development): competence at community and institutional scale) — toward durable constitutional alignment over time under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — especially **[Participation](definitions/apex_participation_leg.md#participation-constitutional)** (consequential roles and voice) and **[Oversight](definitions/apex_oversight_leg.md#oversight-constitutional)** (distributed understanding, auditability, and contestability — oversight requires auditing; [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) is one especially large audit process among others) — including the **Continuity** aim under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims).
 14. **[Consequential Stewardship](#16-consequential-stewardship-the-steward-role)** is the steward role itself: the hands-on duties, standards, and protections that attach to anyone doing consequential operation, maintenance, oversight, or improvement work on a material system — **Pillar 1** made operational, plus the shared standard, alignment under pressure, and role-scoped observability a steward's role carries.
-15. **[Governance](definitions/governance_architecture.md#defa-s43-governance)** structures authorized decision-making, participation, and accountability under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — especially **[Oversight](definitions/apex_oversight_leg.md#oversight-constitutional)** of how authority is allocated and exercised, and **authority-scaled answerability** under [§17.1](core_02.050_governance_incentive_application.md#171-governance-as-authorized-structure): greater authorized power or consequential role raises constitutional accountability and oversight, never lowers them. [§17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties) keeps the one who acted from being the one who checks. [§17.4 Ongoing Justification](core_02.050_governance_incentive_application.md#174-ongoing-justification) requires those arrangements to keep proving they still fit this Constitution. Where governance and stewardship conflict, stewardship discipline controls at principle layer unless **Necessity** and **Proportionality** expressly justify a bounded, time-limited exception with correction paths. Operative authorization and contract-layer requirements remain owned by **Chapter Twenty**.
+15. **[Governance](definitions/governance_architecture.md#defa-s43-governance)** structures authorized decision-making, participation, and accountability under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — especially **[Oversight](definitions/apex_oversight_leg.md#oversight-constitutional)** of how authority is allocated and exercised, and **authority-scaled answerability** under [§17.1](core_02.050_governance_incentive_application.md#171-governance-as-authorized-structure): greater authorized power or consequential role raises constitutional accountability and oversight, never lowers them. [§17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties) keeps the one who acted from being the one who checks. [§17.4 Ongoing Justification](core_02.050_governance_incentive_application.md#174-ongoing-justification) requires those arrangements to keep proving they still fit this Constitution. Where governance and stewardship conflict, stewardship discipline controls at principle layer unless **Necessity** and **Proportionality** expressly justify a bounded, time-limited exception with correction paths. Operative authorization and contract-layer requirements remain owned by **Chapter Nineteen**.
 16. **[Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture)** supplies the principle-layer discipline for incentive structures, proxy integrity, short-horizon defects, reward-path correction, and capture response.
 17. **[Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application)** is the chapter capstone: later chapters are read through this chapter's integrated-value framework.
 
@@ -52,8 +52,8 @@ Chapter Two, Part E, is the constitutional owner of **stewardship and the stewar
 - Downstream: [§7 Freedom (Bounded Agency)](core_02.000_values_principles.md#7-freedom-bounded-agency), which depends on consequential stewardship, distributed understanding, meaningful participation, and repair capacity remaining real under material dependency.
 - Downstream: [Subcore 8-B — System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) (*one especially large audit process under oversight — not the sole auditing home*); [Subcore 10-B — Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*standing effect — trust-, role-, and recognition-eligibility — implements this subsection as its principle-layer foundation*).
 - Downstream:
-  - [Chapter Sixteen §1 — Purpose, Role, and Scope](core_16.000_forum.md#1-purpose-role-and-scope) (16.000 §1) [§4 — Default Venue and Primary Stakes](core_16.000_forum.md#4-default-venue-and-primary-stakes) (21.000 §4), and [Chapter Seventeen §3 — Forum family definitions](core_17.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication) (17.000 §3) (*forum families carry the participation and oversight architecture for contestable challenge, remediation sequencing, root-cause learning, and proactive governance aligned with this section*);
-  - [CF-16.405](corpus_forum/cf_16.405_forum_formation_chamber_structure.md#cf-16405-forum-formation-forum-structure-mapping-and-chamber-structure) (*Forum formation, forum-structure mapping, and chamber structure*), [CF-16.415](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*Routing operations, transfer, questions for ruling, and representative treatment*), and [CF-16.420](corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, secondary review, and exhaustion pathways*) for adopted forum operations.
+  - [Chapter Fifteen §1 — Purpose, Role, and Scope](core_15.000_forum.md#1-purpose-role-and-scope) (15.000 §1) [§4 — Default Venue and Primary Stakes](core_15.000_forum.md#4-default-venue-and-primary-stakes) (20.000 §4), and [Chapter Sixteen §3 — Forum family definitions](core_16.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication) (16.000 §3) (*forum families carry the participation and oversight architecture for contestable challenge, remediation sequencing, root-cause learning, and proactive governance aligned with this section*);
+  - [CF-15.405](corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure) (*Forum formation, forum-structure mapping, and chamber structure*), [CF-15.415](corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*Routing operations, transfer, questions for ruling, and representative treatment*), and [CF-15.420](corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, secondary review, and exhaustion pathways*) for adopted forum operations.
 - Downstream: Shapes the rights surface for education, Stakeholder System Participation, transparency, comprehensibility, audit and verification, and role-depth pathways into material responsibility.
   - Especially
     - [Article III: Survival and Essential Access](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access),
@@ -65,7 +65,7 @@ Chapter Two, Part E, is the constitutional owner of **stewardship and the stewar
     - [Article XXIV: Interoperability, Portability, and Exit Integrity](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity),
     - [Article XXVIII: Standing and Participation Status](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status), and
     - [Article XXXI: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards).
-  - Read with: [Chapter Twenty §7 — Authorized Roles, Competency Development, and Contribution](core_20.000_governance.md#7-authorized-roles-competency-development-and-contribution) (20.000 §7)and **[CS-20.305 — Critical system stewardship](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)** for operative role pathways and stewardship-development pathways.
+  - Read with: [Chapter Nineteen §7 — Authorized Roles, Competency Development, and Contribution](core_19.000_governance.md#7-authorized-roles-competency-development-and-contribution) (19.000 §7)and **[CS-19.305 — Critical system stewardship](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)** for operative role pathways and stewardship-development pathways.
 - Subsections (reading order):
   - [§15.1 Distributed understanding](#151-distributed-understanding) (community facet of competence at scale) ·
   - [§15.2 Institutional development](#152-institutional-development) (organizational facet) ·
@@ -127,8 +127,8 @@ Chapter Two, Part E, is the constitutional owner of **stewardship and the stewar
 <details>
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
-- [Forum Formation, Forum-Structure Mapping, and Chamber Structure](corpus_forum/cf_16.405_forum_formation_chamber_structure.md#cf-16405-forum-formation-forum-structure-mapping-and-chamber-structure)
-- [Routing Operations, Transfer, Questions for Ruling, and Representative Treatment](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)
+- [Forum Formation, Forum-Structure Mapping, and Chamber Structure](corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure)
+- [Routing Operations, Transfer, Questions for Ruling, and Representative Treatment](corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)
 
 </details>
 <br>
@@ -185,11 +185,11 @@ Stewardship is the first line, not the only one. Three different questions have 
   - Affected sentients use the published Stakeholder System Participation challenge path first, covering participation, representation, contestability, and due process.
   - These protections are owed to every sentient materially affected.
   - They operate inside systems, institutions, and decision domains that are already authorized.
-- **Disputes Stakeholder System Participation cannot settle — [forum review](core_16.000_forum.md#dispute-sequencing):**
-  - When the Stakeholder System Participation challenge path stays contested, is missing or captured, or cannot grant relief, the matter goes to the independent **forum families** under [Chapter Sixteen §4 — Default Venue and Primary Stakes](core_16.000_forum.md#4-default-venue-and-primary-stakes) and [Chapter Seventeen §3 — Forum family definitions](core_17.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication), routed by primary stake.
+- **Disputes Stakeholder System Participation cannot settle — [forum review](core_15.000_forum.md#dispute-sequencing):**
+  - When the Stakeholder System Participation challenge path stays contested, is missing or captured, or cannot grant relief, the matter goes to the independent **forum families** under [Chapter Fifteen §4 — Default Venue and Primary Stakes](core_15.000_forum.md#4-default-venue-and-primary-stakes) and [Chapter Sixteen §3 — Forum family definitions](core_16.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication), routed by primary stake.
   - This is where sentients get a real way to challenge a decision, a clear repair order, or a way to learn from a repeating pattern.
-  - Where the primary stake is the meaning or validity of constitutional text, or action beyond lawful authority, the lead family is the [Constitutional Forums](core_17.000_forum_families_escalation_timeliness_support.md#36-constitutional-forums).
-- **Who may govern at all — [Constitutional Contract Layer](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) ([Chapter Twenty](core_20.000_governance.md)):**
+  - Where the primary stake is the meaning or validity of constitutional text, or action beyond lawful authority, the lead family is the [Constitutional Forums](core_16.000_forum_families_escalation_timeliness_support.md#36-constitutional-forums).
+- **Who may govern at all — [Constitutional Contract Layer](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) ([Chapter Nineteen](core_19.000_governance.md)):**
   - Whether governing authority itself is legitimate — who may govern, by what legitimacy mechanism, and under what scope and durable terms — is a separate question from Stakeholder System Participation and forum review.
   - A participation vote, a challenge-path outcome, or a trust score does not confer governing authority.
   - Constitutional authorization does not erase the duties owed under Stakeholder System Participation.
@@ -456,7 +456,7 @@ The openness aspiration links the two facets of **Pillar 3**. The full definitio
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **oversight** leg (inspection and independent verification), **accountability** leg (
   - [Attributable Action](definitions/accountability_and_redress.md#defa-s12-attributable-action): answerability traced to the act), and **timeliness** leg (no avoidable delay);
   - [material stake](core_00.000_preamble.md#material-stake) scaling.
-- Downstream: [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) (*default logging contract*); [CF-16.445 §5.2 Publication Timeliness](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-52-publication-timeliness) (*forum records and delayed-publication markers*); [Article XVIII: Audit, Transparency, and Independent Verification](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification).
+- Downstream: [CS-19.305 §10 inspectable attributable action](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) (*default logging contract*); [CF-15.445 §5.2 Publication Timeliness](corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-52-publication-timeliness) (*forum records and delayed-publication markers*); [Article XVIII: Audit, Transparency, and Independent Verification](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification).
 </details>
 
 <details>
@@ -523,7 +523,7 @@ The openness aspiration links the two facets of **Pillar 3**. The full definitio
 
 This principle does not:
 
-- **Set a deadline:** "At action" is a design default for records. Time limits for decisions, responses, and review stay where [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) puts them, and nothing here lengthens or shortens them.
+- **Set a deadline:** "At action" is a design default for records. Time limits for decisions, responses, and review stay where [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) puts them, and nothing here lengthens or shortens them.
 - **Open anyone's inner life:** The Act Record follows the role, as [§16.3 Logging the Role, Not the Steward](#163-logging-the-role-not-the-steward) requires. The [Surveillance Boundary](definitions/privacy_and_information.md#defc24-surveillance-boundary) stands: capturing the act is not watching the actor.
 - **Outrank Safety, Truth, privacy, security, or justified confidentiality:** It never requires restricted information to be published.
 - **Turn an Act Record into a verdict:** An Act Record made at the act is a trail, not a standing finding, and it opens no Standing Record.
@@ -625,7 +625,7 @@ This principle does not:
 
 This principle does not:
 
-- **Set a deadline:** Time limits for decisions, responses, and review stay where [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) puts them. Nothing here lengthens or shortens them.
+- **Set a deadline:** Time limits for decisions, responses, and review stay where [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) puts them. Nothing here lengthens or shortens them.
 - **Make speed the goal:** Efficiency is not raw speed ([§9.2 Constitutional Efficiency](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency)). Neither automation nor parallel running may outrank Safety, Truth, the Rights Floor, privacy, security, or justified confidentiality.
 - **Remove required review:** Where this Constitution or adopted implementation requires an authorized reviewer, automation prepares the work and the reviewer still decides.
 - **Open anyone's inner life:** Automated capture is capture of the act, not watching the actor ([§16.3 Logging the Role, Not the Steward](#163-logging-the-role-not-the-steward); [Surveillance Boundary](definitions/privacy_and_information.md#defc24-surveillance-boundary)).
@@ -639,7 +639,7 @@ This principle does not:
 - Read with:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **timeliness** leg (no avoidable delay);
   - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
-- Downstream: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*the tier windows and the numbers*); [Subcore 10-B §8.5 Physical Backup and Certified Copies](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies) (*a copy request that states no window of its own*).
+- Downstream: [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*the tier windows and the numbers*); [Subcore 10-B §8.5 Physical Backup and Certified Copies](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies) (*a copy request that states no window of its own*).
 </details>
 
 <details>
@@ -662,7 +662,7 @@ This principle does not:
   - Where a rule of this Constitution or of adopted implementation requires a step, answer, notice, copy, or delivery and states no window for it, the step is not open-ended.
   - Indefinite deferral of a required step is an [Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) defect and works against the [Timeliness](definitions/apex_timeliness_leg.md#timeliness-constitutional) leg.
 - **What the default is:**
-  - For a step that is not directly about a System or an Institution, it is the Tier C window in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline): begin or answer within the Tier C intake target of **4 calendar days**, and finish within the Tier C outer bound of **30 calendar days**.
+  - For a step that is not directly about a System or an Institution, it is the Tier C window in [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline): begin or answer within the Tier C intake target of **4 calendar days**, and finish within the Tier C outer bound of **30 calendar days**.
   - A step directly about a System or an Institution takes the window of its own class.
 - **What overrides it:** A narrower window set by a Rights Floor, or by the rule that creates the step, controls. A rule-maker who can name a better window for a step states it, and the default is the fallback.
 - **What it is not:**
@@ -673,7 +673,7 @@ This principle does not:
 
 This principle does not:
 
-- **Set the numbers:** The windows themselves stay in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) and the stage-target tables it points to.
+- **Set the numbers:** The windows themselves stay in [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) and the stage-target tables it points to.
 - **Make speed the goal:** Efficiency is not raw speed ([§9.2 Constitutional Efficiency](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency)). A step that needs care is given the time that care needs, inside its window.
 
 <a id="157-missed-windows-escalate"></a>
@@ -686,7 +686,7 @@ This principle does not:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **oversight** leg (no duty ends because no one checked it), **accountability** leg (those who miss a window answer for it), and **timeliness** leg (a missed window is acted on at once);
   - [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) (*how a restriction ends*);
   - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
-- Downstream: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*overrun review and backup routing*); [Chapter Nineteen §5 Time Limits and Missed Deadlines](core_19.000_enforcement.md#5-time-limits-and-missed-deadlines); [Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances) (*a missed license review*).
+- Downstream: [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*overrun review and backup routing*); [Chapter Eighteen §5 Time Limits and Missed Deadlines](core_18.000_enforcement.md#5-time-limits-and-missed-deadlines) (18.000 §5); [Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances) (*a missed license review*).
 </details>
 
 <details>
@@ -714,9 +714,9 @@ This principle does not:
 
 - **What stands keeps standing:** the requirement, protection, or duty stays as it was until the review, finding, or decision is made, unless the backup below decides otherwise.
 - **Escalated at once:** the work moves on without delay:
-  - **Public institutions:** where the late body is a public institution, the work moves automatically down its handover line under [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover), at its own cost and with no order needed.
-  - **Others:** the matter goes to the backup that the governing rule names, or, where it names none, to the backup forum under [Chapter Seventeen §5 Backup Routing under the Anti-Self-Judging Rule](core_17.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule). The backup may order the late body to finish by a new date, or have the work done by another body that holds that power, at the late body's cost.
-- **Until a final ruling:** escalation never stops at a miss. If a backup misses too, the matter goes on to the next backup in the published chain of [Chapter Seventeen §7 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), and so on until a final ruling is made. Each backup begins within the Tier A intake target and rules within the Tier A outer bound, unless the governing rule sets a window for it.
+  - **Public institutions:** where the late body is a public institution, the work moves automatically down its handover line under [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_19.000_governance.md#8-continuity-of-public-functions-and-handover), at its own cost and with no order needed.
+  - **Others:** the matter goes to the backup that the governing rule names, or, where it names none, to the backup forum under [Chapter Sixteen §5 Backup Routing under the Anti-Self-Judging Rule](core_16.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule). The backup may order the late body to finish by a new date, or have the work done by another body that holds that power, at the late body's cost.
+- **Until a final ruling:** escalation never stops at a miss. If a backup misses too, the matter goes on to the next backup in the published chain of [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), and so on until a final ruling is made. Each backup begins within the Tier A intake target and rules within the Tier A outer bound, unless the governing rule sets a window for it.
 - **Only to a backup that can take it:** a backup that is over capacity by its published measure is skipped, and the matter goes to the next backup in the chain that has capacity, never to a lower or less independent one. No party chooses. Where no backup has capacity, an emergency is declared automatically to restore it, under the same chain. Its emergency panel gives only preliminary rulings, only on matters as urgent as the emergency's tier or less, and the ordinary body gives the final ruling when capacity returns.
 - **Someone can always rule:** every body that decides matters publishes, in advance, a line of successors for each deciding seat, for use in an emergency, under the same chain.
 - **Anyone affected may start it:** escalation does not wait for a complaint, but any affected sentient, and any body that oversees the late one, may send the matter to the backup.
@@ -726,15 +726,15 @@ This principle does not:
   - a lock may follow under [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks);
   - where an oversight or enforcement authority misses a window knowingly, recklessly, corruptly, or by pretext, it may be anti-constitutional misconduct under [Subcore 14-A §6.2 Enforcement Refusal, Suppression, or Non-Prosecution Conduct](subcore_14.010_misconduct_pattern_applications.md#62-enforcement-refusal-suppression-or-non-prosecution-conduct); and
   - a miss despite reasonable care is an honest error, and is not a violation by the role holder.
-- **Patterns:** repeated misses at the same body are referred for root-cause review, as [Chapter Nineteen §5 Time Limits and Missed Deadlines](core_19.000_enforcement.md#5-time-limits-and-missed-deadlines) provides.
+- **Patterns:** repeated misses at the same body are referred for root-cause review, as [Chapter Eighteen §5 Time Limits and Missed Deadlines](core_18.000_enforcement.md#5-time-limits-and-missed-deadlines) provides.
 - **Never carried by the sentient affected:** the delay never counts against a sentient whose matter waits, and never shortens a window that sentient has.
 
 **When a sentient waits for a go-ahead:** where a sentient may not act until a body gives an approval, permission, evaluation, clearance, or other go-ahead, delay must not become a refusal. The waiting runs in two stages:
 
 - **First miss, the sentient waits:** the matter escalates as above, and the sentient may not go ahead until the backup has decided or its window has ended.
 - **Second miss, the sentient may go ahead:** if the backup also misses its window, the go-ahead is given by default, with the interim protection and reliance limits the governing rule provides.
-- **In a capacity emergency, the panel first:** where no backup with capacity can begin in time, the matter goes first to the emergency panel of [Chapter Seventeen §7 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), and the sentient waits for its preliminary ruling. The go-ahead is given by default only if the panel also misses its window. A matter credibly shown to risk Irreversible Harm or catastrophic harm always waits for a ruling.
-- **Second escalation:** a second miss sends the matter at once to an Integrity Forum under [Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), outside both the body and the backup, and the chain continues from there until a final ruling. The ruling may confirm, condition, narrow, or reverse the go-ahead from then on. Reversing it does not make what the sentient did in good faith meanwhile a violation.
+- **In a capacity emergency, the panel first:** where no backup with capacity can begin in time, the matter goes first to the emergency panel of [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), and the sentient waits for its preliminary ruling. The go-ahead is given by default only if the panel also misses its window. A matter credibly shown to risk Irreversible Harm or catastrophic harm always waits for a ruling.
+- **Second escalation:** a second miss sends the matter at once to an Integrity Forum under [Chapter Sixteen §3.5 Integrity Forums](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), outside both the body and the backup, and the chain continues from there until a final ruling. The ruling may confirm, condition, narrow, or reverse the go-ahead from then on. Reversing it does not make what the sentient did in good faith meanwhile a violation.
 - **Heavier consequences:** a second miss on the same matter is presumed to be neglect by the body and by the backup, each of which must show it took reasonable care. Where neglect or other misconduct is found, it weighs more heavily on the standing of the bodies and role holders responsible than a first miss does, and may support a lock under [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks), including on the role holder's authority to decide such matters.
 - **Grave risk never clears by default:** where the matter is credibly shown to risk [Irreversible Harm](definitions/harm_and_proportionality.md#defa16-irreversible-harm) or catastrophic harm, a second miss does not give the go-ahead. It escalates again, to the Integrity Forum, and the sentient waits for its decision.
 
@@ -759,7 +759,7 @@ This principle does not:
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Continuity** aim (competence stays within reach);
   - [Article XII-B](core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*);
   - [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
-- Downstream: [Chapter Seventeen §7 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) (17.000 §7) (*emergency succession*); [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances).
+- Downstream: [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) (16.000 §7) (*emergency succession*); [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2).
 </details>
 
 <details>
@@ -775,7 +775,7 @@ This principle does not:
 
 *In plain terms: when an institution is overwhelmed, the quickest help is often those who used to do the work. So institutions keep a list of former members in good standing who have agreed to be called in an emergency. Joining the list and answering a call are always voluntary, and those who come back are paid fairly and must still be fit for the work.*
 
-**Emergency reserve roster** is the stewardship duty to keep the competence of former members within reach for emergencies. An institution keeps a roster of former members in good standing who have agreed to be called in to restore its capacity in an emergency, including the capacity emergency of [Chapter Seventeen §7 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession).
+**Emergency reserve roster** is the stewardship duty to keep the competence of former members within reach for emergencies. An institution keeps a roster of former members in good standing who have agreed to be called in to restore its capacity in an emergency, including the capacity emergency of [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession).
 
 **Who keeps one:** public bodies, forums, Independent Bodies, and Institutions of Class C or higher keep a roster. Other institutions are encouraged to keep one in proportion to their size and the harm a breakdown would cause.
 
@@ -930,8 +930,8 @@ The rest of this section covers the role itself.
 - Downstream:
   - [§16.2 Alignment under Pressure](#162-alignment-under-pressure);
   - [§16.3 Logging the Role, Not the Steward](#163-logging-the-role-not-the-steward);
-  - [Chapter Twenty §7 — Authorized Roles, Competency Development, and Contribution](core_20.000_governance.md#7-authorized-roles-competency-development-and-contribution) (20.000 §7)
-  - [Chapter Twenty-Four](core_24.000_incorporation.md) (24.000)(*adopted implementation text implements; it does not replace*);
+  - [Chapter Nineteen §7 — Authorized Roles, Competency Development, and Contribution](core_19.000_governance.md#7-authorized-roles-competency-development-and-contribution) (19.000 §7)
+  - [Chapter Twenty-Three](core_23.000_incorporation.md) (23.000)(*adopted implementation text implements; it does not replace*);
   - [§19.1.3 Stewardship and Operator Application](core_02.050_governance_incentive_application.md#1913-stewardship-and-operator-application).
 </details>
 
@@ -1070,7 +1070,7 @@ Those are failed tests for any steward.
   - [Protected Internal-State Boundary](definitions/privacy_and_information.md#defc23-protected-internal-state-boundary);
   - [§12.2.3 Privacy](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination);
   - [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*).
-- Downstream: [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) (*default logging contract for mixed human/AI action — not a Standing-Record substitute*); [Chapter Thirteen §3.1](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (13.000 §3.1) [Chapter Thirteen §3.2](core_13.000_final_effect_restoration_enforcement.md#32-plain-statement-of-effect-and-burden) (13.000 §3.2)
+- Downstream: [CS-19.305 §10 inspectable attributable action](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) (*default logging contract for mixed human/AI action — not a Standing-Record substitute*); [Chapter Thirteen §3.1](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (13.000 §3.1) [Chapter Thirteen §3.2](core_13.000_final_effect_restoration_enforcement.md#32-plain-statement-of-effect-and-burden) (13.000 §3.2)
 </details>
 
 <details>
@@ -1112,7 +1112,7 @@ Those are failed tests for any steward.
 
 *In plain terms: audit follows the work of the role, not the steward as an individual. You are told what will be logged before you take the role. Outside the role, ordinary privacy holds. The log is not a Standing Record.*
 
-**Role-scoped audit:** What must be logged is the work of the role, not the steward as an individual: the decision taken, the disclosure made or withheld, the instruction followed or refused, and who authorized it, for human and AI stewards alike. [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) holds the log contract. Three principles govern it:
+**Role-scoped audit:** What must be logged is the work of the role, not the steward as an individual: the decision taken, the disclosure made or withheld, the instruction followed or refused, and who authorized it, for human and AI stewards alike. [CS-19.305 §10 inspectable attributable action](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) holds the log contract. Three principles govern it:
 
 - **Scope follows the role:**
   - Before taking up a role, a steward must be told which of the role's actions will be logged and to whom the log is inspectable.
@@ -1150,7 +1150,7 @@ The burden this duty places on a steward who carries consequential authority is 
 - Authority boundary:
   - [Burden of Proof, Traceability, and Verification](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C);
   - [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7);
-  - [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (16.000 §5)
+  - [Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (15.000 §5)
   - [Governance](definitions/governance_architecture.md#defa-s43-governance);
   - [Merits Determination](definitions/accountability_and_redress.md#defa-s114-merits-determination);
   - [Procedural Fairness](definitions/community_and_fairness.md#defp-s31-procedural-fairness).
@@ -1221,14 +1221,14 @@ The burden this duty places on a steward who carries consequential authority is 
 **Procedural constitutional effect:**
 - **Threshold:** A submission that makes a credible and materially relevant showing under the applicable intake, reporting, or preservation standard must receive a traceable path: it is received on time, evidence is preserved where preservation is warranted, it is routed to whoever should handle it, it gets a response with reasons, and it is reviewed by someone independent of those whose actions are being examined.
 - **It may trigger:** inquiry, evidence preservation, interim protection, referral, certification challenge, reopening, a forum claim, or the opening, correction, or contest of a Standing Record, each under the applicable owner layer:
-  - **Forum claim:** a self-organized group may file the claims the owner layer opens to it, such as a [capacity-failure claim](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body).
-  - **Forum case record:** it opens when the matter is filed, and by itself changes no one's standing ([Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)).
+  - **Forum claim:** a self-organized group may file the claims the owner layer opens to it, such as a [capacity-failure claim](core_15.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body).
+  - **Forum case record:** it opens when the matter is filed, and by itself changes no one's standing ([Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)).
   - **Standing Record:**
     - The work may support a contribution record, which [Chapter Eleven §3 Contribution Consequences](core_11.000_contribution_consequences.md#3-contribution-consequences) requires to be available on equal standards to informal, unpaid, peer-organized, and community-stewardship work.
     - It may also support a violation record for wrongdoing the work turned up, under the caution below.
     - Either opens only on a verified trigger, through a named record-opening authority ([Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)).
     - A submission can ask for one but cannot supply its own verification, and [Subcore 10-B §4.2 Silence Is the Default](subcore_10.020_standing_assessment.md#42-silence-is-the-default) continues to apply.
-  - **Contest or correction:** the work may show that an existing Standing Record is wrong, incomplete, stale, or mis-scoped. An affected subject may ask a forum with jurisdiction to review it, and a verified defect leads to correction, expiry, or set-aside ([Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests); [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary)).
+  - **Contest or correction:** the work may show that an existing Standing Record is wrong, incomplete, stale, or mis-scoped. An affected subject may ask a forum with jurisdiction to review it, and a verified defect leads to correction, expiry, or set-aside ([Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests); [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary)).
 - **Must not substitute:** Who the author is, who they are affiliated with, where the submission came from, or the fact that they hold no conventional credentials must not be used in place of evaluating the work itself — its method, its evidence, its provenance, how uncertain it is, and its constitutional relevance.
 
 **Wrongdoing found in the course of contribution:**
@@ -1236,7 +1236,7 @@ The burden this duty places on a steward who carries consequential authority is 
 - **Reporting is not policing:**
   - Contribution creates no duty, license, or mandate to look for wrongdoing, investigate suspected wrongdoers, surveil, infiltrate, confront, expose, punish, or otherwise act against anyone. Not looking is not a failing.
   - Reporting what one came across is protected. Going looking for a sentient's wrongdoing is not part of the contribution, and the contribution does not make it legitimate. It stays subject to the [Surveillance Boundary](definitions/privacy_and_information.md#defc24-surveillance-boundary), to [privacy](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination) protection, and to [Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint).
-  - An allegation is an input, not a violation finding. It does not supply a violation input until independently verified ([Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate)), and an unresolved allegation changes no one's standing ([Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)). It must not be presented, to the public or anyone else, as established fact.
+  - An allegation is an input, not a violation finding. It does not supply a violation input until independently verified ([Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate)), and an unresolved allegation changes no one's standing ([Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)). It must not be presented, to the public or anyone else, as established fact.
   - The reporter supplies evidence and testimony. Verification, record opening, and any consequence belong to the independent offices and forums this Constitution assigns, never to the reporter or the community that found it.
   - Where acting on a find could lead to violence, tampered or lost evidence, or exploitation, the safety limits below apply, and the find goes to independent review or an authorized role instead.
 
@@ -1274,7 +1274,7 @@ The burden this duty places on a steward who carries consequential authority is 
   - [5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint).
 - Read with: [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy); [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing); [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) — contest pathways stay open while resisting.
 - Steward door (non-operative): Next-step card: [Unlawful instruction](implementation/STEWARD_ENTRY_DOORS.md#unlawful-instruction).
-- Downstream: [Chapter Twelve §4.4](core_12.000_violation_consequences.md#443-duty-to-resist) (12.000 §4.4)(*Duty to resist — violation rule and standing effects*); [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) (*Inspectable, attributable action — minimum record of the refusal*).
+- Downstream: [Chapter Twelve §4.4](core_12.000_violation_consequences.md#443-duty-to-resist) (12.000 §4.4)(*Duty to resist — violation rule and standing effects*); [CS-19.305 §10 inspectable attributable action](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) (*Inspectable, attributable action — minimum record of the refusal*).
 </details>
 
 <details>
@@ -1332,7 +1332,7 @@ flowchart TB
     subgraph STEPS["Resist in good faith, in proportion"]
         direction LR
         REF["1. Refuse<br/><br/>• Decline the conduct"]
-        DOC["2. Document<br/><br/>• Minimum record of the refusal<br/>(CS-20.305 §10 Inspectable action)"]
+        DOC["2. Document<br/><br/>• Minimum record of the refusal<br/>(CS-19.305 §10 Inspectable action)"]
         ESC["3. Escalate<br/><br/>• Protected-reporting and<br/>forum pathways where applicable"]
     end
     OPEN["Contest pathways stay open<br/><br/>• Resisting does not close them"]
@@ -1349,7 +1349,7 @@ flowchart TB
     style OPEN fill:#1e293b,stroke:#0f766e,color:#ffffff
 ```
 
-[Chapter Twelve §4.4 Duty to Resist](core_12.000_violation_consequences.md#443-duty-to-resist) applies this duty to standing effects, and [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) (*Inspectable, attributable action*) sets the minimum record of a refusal.
+[Chapter Twelve §4.4 Duty to Resist](core_12.000_violation_consequences.md#443-duty-to-resist) applies this duty to standing effects, and [CS-19.305 §10 inspectable attributable action](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) (*Inspectable, attributable action*) sets the minimum record of a refusal.
 
 <br>
 
@@ -1372,10 +1372,10 @@ flowchart TB
   - [§16.5 Duty to Resist](#165-duty-to-resist);
   - [12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints).
 - Downstream:
-  - [Chapter Twenty §7 — Authorized Roles, Competency Development, and Contribution](core_20.000_governance.md#7-authorized-roles-competency-development-and-contribution) (20.000 §7)(*no single point of sentient-level failure*);
-  - [CJS-24.110 §4](corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md#cjs-24110-4-class-scaled-seat-staffing-and-competency-redundancy) (*Class-Scaled Seat Staffing and Competency Redundancy*);
-  - [CI-20.205 §1](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-1-shared-staffing-and-competency-requirement) (*Shared Staffing and Competency Requirement*);
-  - [CS-20.305 §10](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-10-competency-succession-inspectable-action-and-oversight-effectiveness) (*Competency, Succession, Inspectable Action, and Oversight Effectiveness*).
+  - [Chapter Nineteen §7 — Authorized Roles, Competency Development, and Contribution](core_19.000_governance.md#7-authorized-roles-competency-development-and-contribution) (19.000 §7)(*no single point of sentient-level failure*);
+  - [CJS-23.110 §4](corpus_joint_structure/cjs_23.110_specific_joint_interlocks.md#cjs-23110-4-class-scaled-seat-staffing-and-competency-redundancy) (*Class-Scaled Seat Staffing and Competency Redundancy*);
+  - [CI-19.205 §1](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-1-shared-staffing-and-competency-requirement) (*Shared Staffing and Competency Requirement*);
+  - [CS-19.305 §10](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-10-competency-succession-inspectable-action-and-oversight-effectiveness) (*Competency, Succession, Inspectable Action, and Oversight Effectiveness*).
 </details>
 
 <details>
@@ -1416,9 +1416,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
-- [Shared Staffing and Competency Requirement](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-1-shared-staffing-and-competency-requirement)
-- [Class-Scaled Seat Staffing and Competency Redundancy](corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md#cjs-24110-4-class-scaled-seat-staffing-and-competency-redundancy)
-- [Competency, Succession, Inspectable Action, and Oversight Effectiveness](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-10-competency-succession-inspectable-action-and-oversight-effectiveness)
+- [Shared Staffing and Competency Requirement](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-1-shared-staffing-and-competency-requirement)
+- [Class-Scaled Seat Staffing and Competency Redundancy](corpus_joint_structure/cjs_23.110_specific_joint_interlocks.md#cjs-23110-4-class-scaled-seat-staffing-and-competency-redundancy)
+- [Competency, Succession, Inspectable Action, and Oversight Effectiveness](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-10-competency-succession-inspectable-action-and-oversight-effectiveness)
 
 </details>
 <br>
@@ -1440,7 +1440,7 @@ Competence in a consequential role belongs to the role and to the communities th
 - **Specialization and burden:** [§15 Scope](#15-scope-priority-and-limits) stands: this does not require rotating everyone through every role or override justified specialization. The effort is sized to [Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden). A small or informal group can meet it through a few trusted sentients covering for each other, without institutional apparatus.
 - **Every steward:** The same duty binds human and AI stewards under [§16.1 Shared Stewardship Standard](#161-shared-stewardship-standard).
 
-Staffing minimums, backup depth, and succession mechanics live in [Chapter Twenty §7 — Authorized Roles, Competency Development, and Contribution](core_20.000_governance.md#7-authorized-roles-competency-development-and-contribution) and the implementation text listed for this subsection. This subsection states the principle they carry out.
+Staffing minimums, backup depth, and succession mechanics live in [Chapter Nineteen §7 — Authorized Roles, Competency Development, and Contribution](core_19.000_governance.md#7-authorized-roles-competency-development-and-contribution) and the implementation text listed for this subsection. This subsection states the principle they carry out.
 
 #### 16.7 Duty to Represent Stakeholder Interests
 <details>
@@ -1455,7 +1455,7 @@ Staffing minimums, backup depth, and succession mechanics live in [Chapter Twent
   - [§16.2 Alignment under Pressure](#162-alignment-under-pressure) and [§16.5 Duty to Resist](#165-duty-to-resist) (*what a steward refuses and how*);
   - [§19.1.3 Stewardship and Operator Application](core_02.050_governance_incentive_application.md#1913-stewardship-and-operator-application);
   - [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) — representation pathways for each materially affected class.
-- Downstream: [Chapter Twenty-Two §3.2 Proposal, Hearing, and Comment Window](core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (22.000 §3.2)(*a majority of the stewards of a Class A, B, or C system or institution may bring a change to hearing*); [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*a verified failure is recorded*).
+- Downstream: [Chapter Twenty-One §3.2 Proposal, Hearing, and Comment Window](core_21.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (21.000 §3.2)(*a majority of the stewards of a Class A, B, or C system or institution may bring a change to hearing*); [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*a verified failure is recorded*).
 </details>
 
 <details>
@@ -1482,7 +1482,7 @@ A steward must act, within the role, for the interests of the stakeholders of th
 - **What it asks:** A steward must:
   - weigh stakeholder interests in each decision that materially affects them, and show in the Act Record how they were weighed;
   - keep a route by which stakeholders can raise concerns, and hear, record, and answer them; and
-  - where the steward judges that the rules governing the system materially harm its stakeholders, use the open routes this Constitution provides to ask for a change, including [Chapter Twenty-Two §3.2 Proposal, Hearing, and Comment Window](core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) and the escalation steps of [§16.5 Duty to Resist](#165-duty-to-resist).
+  - where the steward judges that the rules governing the system materially harm its stakeholders, use the open routes this Constitution provides to ask for a change, including [Chapter Twenty-One §3.2 Proposal, Hearing, and Comment Window](core_21.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) and the escalation steps of [§16.5 Duty to Resist](#165-duty-to-resist).
 - **What it does not ask:** The duty is not a duty to obey stakeholders, and a steward does not become a stakeholder's agent. It never overrides [Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), or a Chapter Four Rights Floor, and it cannot be cited to justify setting any of them aside.
 - **No narrowing:** An operator's or owner's instruction, a contract, or adopted implementation text may add to this duty. None may narrow it or replace it with a softer internal code ([§16.1 Shared Stewardship Standard](#161-shared-stewardship-standard)).
 - **Every steward:** The duty binds human operators and AI stewards alike, under [§16.1 Shared Stewardship Standard](#161-shared-stewardship-standard).

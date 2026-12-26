@@ -39,7 +39,7 @@ Subcore 7-AI is the constitutional owner of **civil disaster preparedness**, **m
 - **Risk warnings:** the [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) identifies and rates hazards early. This office turns those published warnings into operational preparedness, drills, and civilian response plans.
 - **Health and housing:** the [Subcore 7-Y Public Health Office](subcore_07.250_public_health_office.md#subcore-7-y-public-health-office) and [Subcore 7-Z Public Housing Office](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office) own clinical public health and lasting housing. This office coordinates immediate civilian logistics and shelter during an acute disaster.
 - **Staffing surge:** the [Subcore 7-M Public Backup Office](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office) lends trained staff to overloaded public institutions. This office coordinates civil-disaster deployment without directing any other Independent Body's substantive decisions.
-- **Civilian only:** armed defense belongs to [Subcore 19-G Defense](subcore_19.070_defense.md#subcore-19-g-defense), and emergency powers require assembly confirmation under [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies). This office holds no coercive, military, or rights-suspending authority.
+- **Civilian only:** armed defense belongs to [Subcore 18-G Defense](subcore_18.070_defense.md#subcore-18-g-defense), and emergency powers require assembly confirmation under [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies). This office holds no coercive, military, or rights-suspending authority.
 
 **Subcore scope:** The office:
 
@@ -55,7 +55,7 @@ Subcore 7-AI is the constitutional owner of **civil disaster preparedness**, **m
 **Out of scope:** The office coordinates civilian disaster preparedness and relief. It does not:
 
 - **Suspend rights or issue lockdowns:** suspend any Rights-Floor protection, impose curfews or forced evacuations, or override another Independent Body;
-- **Command police or military forces:** exercise policing, detention, or military command, which remain strictly separate under Chapter Nineteen (*Enforcement*);
+- **Command police or military forces:** exercise policing, detention, or military command, which remain strictly separate under Chapter Eighteen (*Enforcement*);
 - **Rebuild permanent infrastructure:** manage long-term reconstruction projects, which belong to [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office) and [Subcore 7-Q Public Ecology Office](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office); or
 - **Rate long-term risk alone:** replace the Public Risk Office's independent hazard ratings.
 
@@ -225,7 +225,7 @@ These offices deliver direct human services, surge staffing, or post-disaster an
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §6.3 Open Work and Corrections](core_07.000_independent_bodies.md#63-open-work-and-corrections) (7.000 §6.3); [Chapter Seven §6.4 Audit and Challenge](core_07.000_independent_bodies.md#64-audit-and-challenge) (7.000 §6.4).
-- Read with: [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+- Read with: [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 </details>
 
@@ -238,7 +238,7 @@ These apply in full:
 - [Chapter Seven §6.3 Open Work and Corrections](core_07.000_independent_bodies.md#63-open-work-and-corrections), including its *Track record*;
 - [Chapter Seven §6.4 Audit and Challenge](core_07.000_independent_bodies.md#64-audit-and-challenge) and [Chapter Seven §6.5 Open Decisions](core_07.000_independent_bodies.md#65-open-decisions);
 - [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
-- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+- the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
 

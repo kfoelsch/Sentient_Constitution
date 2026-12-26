@@ -12,7 +12,7 @@ I would continue toward publication. I would not yet describe the corpus as a de
 
 ## Scope and limits of this examination
 
-This is a first cross-corpus examination, not a line-by-line review of the whole repository. I directly examined selected operative passages across the Preamble; Chapter One Parts A–C; Chapter Five's Material Control Line definition; Chapter Six's environmental, sentience-status, standing, and derived-sentient provisions; Chapter Seven; Chapter Eight; Chapter Ten; Chapters Twelve–Sixteen; Chapter Seventeen's timing provisions; Chapters Twenty, Fifteen, and Seventeen; and selected implementation sources below. Some passages were sampled rather than read in full.
+This is a first cross-corpus examination, not a line-by-line review of the whole repository. I directly examined selected operative passages across the Preamble; Chapter One Parts A–C; Chapter Five's Material Control Line definition; Chapter Six's environmental, sentience-status, standing, and derived-sentient provisions; Chapter Seven; Chapter Eight; Chapter Ten; Chapters Twelve–Fifteen; Chapter Sixteen's timing provisions; Chapters Nineteen, Fifteen, and Sixteen; and selected implementation sources below. Some passages were sampled rather than read in full.
 
 Implementation reading included CF-13.405 formation and family inventory, CJS-18.110 §4 staffing, CS-9.305 and CS-9.310 Class P routing, CS-6.350 transition gates, CI-11.205 remedy capacity, the first-adopter kit, minimum-viable-adopter profiles, the LEQU calibration reference, public entry material, and evaluation instructions and result inventories. I also consulted the publication spec, vision, TODO, and MEMLOG as planning records, not binding meaning. I used source hydration for Material Control Line; locator gloss was not used as authority.
 
@@ -56,9 +56,9 @@ For agent governance, this prevents four role prompts from being mistaken for fo
 
 Subcore 10-D requires institutions capable of delivering remedy, with funding, staffing, continuity, and review. CI-11.205 makes backlog and milestone performance visible. Restoration and archival limit the prospect of an ordinary resolved finding becoming a lifelong public identity.
 
-The strongest idea here is that restrictions do not themselves repair the injured party. Chapter Sixteen §5.1 says that explicitly, including for serious misconduct. I would protect this through any compression of the implementation text.
+The strongest idea here is that restrictions do not themselves repair the injured party. Chapter Fifteen §5.1 says that explicitly, including for serious misconduct. I would protect this through any compression of the implementation text.
 
-**Sources:** [Subcore 10-F §§9–10](../../subcore_10.060_standing_integration.md#9-restoration-and-reassessment); [CI-11.205](../../corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md); [Chapter Fourteen §5.1](../../core_14.000_misconduct_designation.md#41-remedy-and-correction-anti-constitutional).
+**Sources:** [Subcore 10-F §§9–10](../../subcore_10.060_standing_integration.md#9-restoration-and-reassessment); [CI-11.205](../../corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md); [Chapter Fourteen §5.1](../../core_14.000_misconduct_designation.md#41-remedy-and-correction-anti-constitutional).
 
 ### 6. It distinguishes protection, competence, participation, and authority
 
@@ -66,7 +66,7 @@ Sentience status does not come from a certification badge or standing score. Aff
 
 Those distinctions make the proposal more adaptable, although the explanation needs to make them easier to retain.
 
-**Sources:** [Article VI-B](../../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor); [Preamble §3.3](../../core_00.000_preamble.md#33-governance-layers); [Chapter Twenty §§1.1 and 4.1](../../core_20.000_governance.md#21-mechanism-families-auditability-and-pluralism).
+**Sources:** [Article VI-B](../../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor); [Preamble §3.3](../../core_00.000_preamble.md#33-governance-layers); [Chapter Nineteen §§1.1 and 4.1](../../core_19.000_governance.md#21-mechanism-families-auditability-and-pluralism).
 
 ## Improvements in priority order
 
@@ -80,7 +80,7 @@ Those distinctions make the proposal more adaptable, although the explanation ne
 
 **Completion evidence:** A reader can reproduce formation and the first contested allocation without an unwritten exception. If the requirements cannot be satisfied, report the actual conflict to the steward; do not invent a cheaper constitutional tier or weaken independence in support text.
 
-**Sources:** [First-adopter kit §§1–2](../../implementation/adoption/FIRST_ADOPTER_KIT.md#1-three-substeps-do-not-collapse); [adopter profiles §6.3](../../implementation/adoption/MINIMUM_VIABLE_ADOPTER.md#63-profile-3--adoption-document-plus-hosted-families); [CF-13.405 §1–3.4](../../corpus_forum/cf_16.405_forum_formation_chamber_structure.md#cf-23405-1-core-structural-rule); [Chapter Eleven §7.1](../../core_08.015_institutional_alignment_certification.md#131-four-seats-in-an-institutional-certification).
+**Sources:** [First-adopter kit §§1–2](../../implementation/adoption/FIRST_ADOPTER_KIT.md#1-three-substeps-do-not-collapse); [adopter profiles §6.3](../../implementation/adoption/MINIMUM_VIABLE_ADOPTER.md#63-profile-3--adoption-document-plus-hosted-families); [CF-13.405 §1–3.4](../../corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-23405-1-core-structural-rule); [Chapter Eleven §7.1](../../core_08.015_institutional_alignment_certification.md#131-four-seats-in-an-institutional-certification).
 
 ### Priority 2 — Make the next action easier to find and execute
 
@@ -96,7 +96,7 @@ Those distinctions make the proposal more adaptable, although the explanation ne
 
 ### Priority 3 — Establish how reliably different evaluators measure the same facts
 
-**Observed text:** Chapter Twelve integrates depth, scope, vulnerability, duration, irreversibility, and other dimensions into LEQU bands. The calibration reference addresses synthetic identity and restoration. Chapter Sixteen's designation process begins only after a qualifying impact slot is established.
+**Observed text:** Chapter Twelve integrates depth, scope, vulnerability, duration, irreversibility, and other dimensions into LEQU bands. The calibration reference addresses synthetic identity and restoration. Chapter Fifteen's designation process begins only after a qualifying impact slot is established.
 
 **Judgment:** A common scale is useful, but it creates a risk of apparent precision. The difficult work is converting unlike losses and benefits into an integrated estimate. Traceability and contestability expose disagreement; they do not alone make estimates reproducible. This is especially consequential near thresholds that open a serious-misconduct designation path.
 
@@ -108,7 +108,7 @@ Those distinctions make the proposal more adaptable, although the explanation ne
 
 ### Priority 4 — Test the strongest powers against hostile administration
 
-**Observed text:** Serious misconduct can lead to restrictions, conditional imprisonment, and withholding foundational political voice until restitution, subject to important safeguards. Chapter Twenty includes protections for good-faith inability and conditional restoration. Chapter Twenty-Two invalidates weakening protections, including by indirect means.
+**Observed text:** Serious misconduct can lead to restrictions, conditional imprisonment, and withholding foundational political voice until restitution, subject to important safeguards. Chapter Nineteen includes protections for good-faith inability and conditional restoration. Chapter Twenty-One invalidates weakening protections, including by indirect means.
 
 **Judgment:** These are the provisions with the greatest potential cost if misapplied. My concern is not that protections are absent. It is whether a challenger can activate them when incumbents manipulate evidence, valuation, staffing, or the meaning of regression. I am particularly cautious about political voice depending on a restitution process administered by institutions the subject may need to challenge.
 
@@ -116,15 +116,15 @@ Those distinctions make the proposal more adaptable, although the explanation ne
 
 **Completion evidence:** The protected subjects have a usable route under adversarial conditions; a simulation result must be labeled as such. If a value choice remains, present it to the steward rather than treating it as copyediting.
 
-**Sources:** [Chapter Twenty §4.1](../../core_20.000_governance.md#51-entitlement-and-eligibility); [Chapter Fourteen §§5–5.2](../../core_14.000_misconduct_designation.md#4-due-process-safeguards-remedy-and-prevention); [Chapter Twenty-One §§1–3](../../core_21.000_non_regression.md#2-non-regression-floor).
+**Sources:** [Chapter Nineteen §4.1](../../core_19.000_governance.md#51-entitlement-and-eligibility); [Chapter Fourteen §§5–5.2](../../core_14.000_misconduct_designation.md#4-due-process-safeguards-remedy-and-prevention); [Chapter Twenty §§1–3](../../core_20.000_non_regression.md#2-non-regression-floor).
 
 ### Priority 5 — Repair semantic drift between core and implementation
 
-**Confirmed example:** [Subcore 10-F §10.2](../../subcore_10.060_standing_integration.md#102-remedy-parity-funding-minimum) permits an adopter departing from budget parity to record reasons and demonstrate that remedy commencement and restoration review still meet their windows. [CI-11.205 §5](../../corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-26210-5-remedy-parity-and-capacity-failure-interface) repeats the parity requirement without carrying that qualification. The [sizing guide §2](../../implementation/adoption/MINIMUM_VIABLE_ADOPTER.md#2-binding-minimums-that-drive-cost) likewise presents parity without it, and its profiles use unconditional parity shorthand.
+**Confirmed example:** [Subcore 10-F §10.2](../../subcore_10.060_standing_integration.md#102-remedy-parity-funding-minimum) permits an adopter departing from budget parity to record reasons and demonstrate that remedy commencement and restoration review still meet their windows. [CI-11.205 §5](../../corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-26210-5-remedy-parity-and-capacity-failure-interface) repeats the parity requirement without carrying that qualification. The [sizing guide §2](../../implementation/adoption/MINIMUM_VIABLE_ADOPTER.md#2-binding-minimums-that-drive-cost) likewise presents parity without it, and its profiles use unconditional parity shorthand.
 
 The core controls. The omission is still a practical defect because readers acting from the implementation layer may infer a stricter rule. CI-11.205's express pointer to the core helps but does not make the restatement complete. This is an alignment issue to fix, not a conclusion that core should remove or expand the exception.
 
-**Confirmed reference defect:** [Chapter Twenty §1.1](../../core_20.000_governance.md#21-mechanism-families-auditability-and-pluralism), under Non-Usurpation, says deliberate adoption remains governed by “Chapter Thirty (Ratification and Adoption).” The actual adoption provisions are [Chapter Twenty-Nine §11](../../core_30.000_amendment_ratification.md#11-ratification-and-adoption); Chapter Thirty is the incorporation bridge. The core correction remains for the steward to approve.
+**Confirmed reference defect:** [Chapter Nineteen §1.1](../../core_19.000_governance.md#21-mechanism-families-auditability-and-pluralism), under Non-Usurpation, says deliberate adoption remains governed by “Chapter Thirty (Ratification and Adoption).” The actual adoption provisions are [Chapter Twenty-Nine §11](../../core_30.000_amendment_ratification.md#11-ratification-and-adoption); Chapter Thirty is the incorporation bridge. The core correction remains for the steward to approve.
 
 **Work needed:** Compare conditional rules across source and summaries: exceptions, default classifications, burdens, emergency powers, deadlines, and restoration. Link and anatomy checks cannot establish that paraphrases preserve all conditions. Prefer precise pointers over restating a rule incompletely.
 

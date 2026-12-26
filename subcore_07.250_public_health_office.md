@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-Y**. It was added on 2026-12-21.
 >
 > **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Health Office*); [Article III-B](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*).
-> **Read with:** [Article VII-C](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*) and [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies).
+> **Read with:** [Article VII-C](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*) and [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies).
 > **Downstream:** adopted implementation text that sets the essential medicines list, the pricing method, the allocation rules, and the reporting formats; institutional local duties sit in [CI-4.235](corpus_institutions/ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md#ci-4235-collective-public-health-epidemic-response-and-addiction-informed-care) (*Collective public health, epidemic response, and addiction-informed care*).
 
 </details>
@@ -38,7 +38,7 @@ Subcore 7-Y is the constitutional owner of **population health monitoring and ea
 
 - **The rights:** [Article III-B](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*) and [Article VII-C](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*) set what care every sentient is owed and the limits on care without consent. The office serves those rights and does not narrow them.
 - **The providers:** hospitals, clinics, pharmacies, and other providers give care. The office buys and distributes countermeasures and keeps medicines affordable; it does not run hospitals or give individual treatment.
-- **Emergencies:** a public health emergency starts automatically when the office certifies that a published threshold is crossed (§5 *Emergency Thresholds*), and an assembly may also declare one under [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies). The preventive measures on its published schedule then apply at once, while closures still need an act of the executive that the assembly confirms; the office certifies, publishes the schedule, and advises, and orders nothing itself.
+- **Emergencies:** a public health emergency starts automatically when the office certifies that a published threshold is crossed (§5 *Emergency Thresholds*), and an assembly may also declare one under [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies). The preventive measures on its published schedule then apply at once, while closures still need an act of the executive that the assembly confirms; the office certifies, publishes the schedule, and advises, and orders nothing itself.
 
 **Subcore scope:** The office:
 
@@ -59,8 +59,8 @@ Subcore 7-Y is the constitutional owner of **population health monitoring and ea
 
 - **Decide for a sentient:**
   - **Give care:** run hospitals or clinics, employ treating clinicians, or decide any sentient's treatment; or
-  - **Compel:** order any vaccine, test, treatment, isolation, quarantine, closure, or travel limit. When it certifies a crossing, the published measures start by the force of Chapter Eighteen §8 (*Emergencies*), not by its order. Only these may require any such thing of a sentient:
-    - Chapter Eighteen §8 (*Emergencies*);
+  - **Compel:** order any vaccine, test, treatment, isolation, quarantine, closure, or travel limit. When it certifies a crossing, the published measures start by the force of Chapter Seventeen §8 (*Emergencies*), not by its order. Only these may require any such thing of a sentient:
+    - Chapter Seventeen §8 (*Emergencies*);
     - [Article VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*, *Public-health requirements*); and
     - [Article VII-C](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*);
 - **Command others:**
@@ -222,7 +222,7 @@ The office handles health data about sentients on these terms:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies) (18.000 §8).
+- Upstream: [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies) (17.000 §8).
 - Read with:
   - [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office); and
   - [CJS-3.125 §12](corpus_joint_structure/cjs_03.125_accountability_operations.md#collective-health-and-emergency-support-bundle-minimum) (*Collective-health and emergency support-bundle minimum*).
@@ -240,7 +240,7 @@ A threshold is a published level of danger that starts or ends a public health e
 
 The office publishes in advance what happens when a threshold is crossed:
 
-- **Measures tied to thresholds:** for each class of threat it publishes which of the preventive measures listed in [Chapter Eighteen §8.4 Automatic Health Measures](core_18.000_assemblies.md#84-automatic-health-measures) apply at each threshold, choosing the least restrictive that its evidence shows will work;
+- **Measures tied to thresholds:** for each class of threat it publishes which of the preventive measures listed in [Chapter Seventeen §8.4 Automatic Health Measures](core_17.000_assemblies.md#84-automatic-health-measures) apply at each threshold, choosing the least restrictive that its evidence shows will work;
 - **Who is a case or a contact:** it publishes the criteria by which the health services decide who is a case, a suspected case, or an exposed contact, and the incubation period that bounds quarantine. For a threat that does not spread, it publishes who counts as exposed and what level is safe;
 - **Support set in advance:** it publishes the support that comes with each measure, so that no sentient must choose between staying isolated and eating, earning, or caring for a dependent; and
 - **Ended only on evidence:** a measure ends early only when the office certifies, on data the Public Audit Office verifies, that it no longer helps. Anyone may submit such data, and the office answers each submission in public.
@@ -250,7 +250,7 @@ The office publishes in advance what happens when a threshold is crossed:
 
 Each threshold is set before it is needed, on evidence anyone can check:
 
-- **Published in advance:** for each class of health threat it publishes the thresholds that start an emergency under *Automatic health emergencies* in [Chapter Eighteen §8.3 Emergencies That Start Automatically](core_18.000_assemblies.md#83-emergencies-that-start-automatically), with the evidence behind each, rated by the Public Research Evaluation Office and open to public comment before they take effect;
+- **Published in advance:** for each class of health threat it publishes the thresholds that start an emergency under *Automatic health emergencies* in [Chapter Seventeen §8.3 Emergencies That Start Automatically](core_17.000_assemblies.md#83-emergencies-that-start-automatically), with the evidence behind each, rated by the Public Research Evaluation Office and open to public comment before they take effect;
 - **What they measure for an illness that spreads:** the thresholds combine at least the rate of spread, confirmed and suspected cases for the size of the population, how severe the illness is in hospital admissions and deaths, and the strain on health services, using where it can signals that do not wait for sentients to seek care, such as wastewater testing;
 - **What they measure for other threats:** the thresholds combine at least the measured or forecast level of the exposure, how many sentients it reaches, and how severe the harm is or is likely to be; and
 - **Exit thresholds:** each threshold has a matching, lower exit threshold, so that an emergency ends when the threat has truly receded rather than at the first dip.
@@ -285,7 +285,7 @@ Waiting for certainty costs lives, so these threats cross a threshold early:
 
 Certifying a crossing also releases the money to respond, so that no measure waits for a budget vote:
 
-- **Unlocked at once:** an automatic health emergency unlocks the tier's emergency response reserve under [Chapter Eighteen §8.6 Unlocking Reserve Funding](core_18.000_assemblies.md#86-unlocking-reserve-funding). It pays for the scheduled measures, the support that comes with them, medical supplies, and free testing and treatment;
+- **Unlocked at once:** an automatic health emergency unlocks the tier's emergency response reserve under [Chapter Seventeen §8.6 Unlocking Reserve Funding](core_17.000_assemblies.md#86-unlocking-reserve-funding). It pays for the scheduled measures, the support that comes with them, medical supplies, and free testing and treatment;
 - **Costed in advance:** the preventive measures schedule publishes what each measure and its support would cost, so that the reserve can be sized to pay for them;
 - **The office's own work:** where the emergency pushes the office past its capacity threshold, its own reserve pays for its surge under [Chapter Seven §5.3 Paying for a Surge](core_07.000_independent_bodies.md#53-paying-for-a-surge); and
 - **Cost never delays a finding:** the office never delays or withholds a certification because of what the response will cost.
@@ -401,7 +401,7 @@ When a listed medicine runs short or is priced out of reach, the office acts on 
 Where the steps in §7.3 (*Shortages and Supply of Last Resort*) will not end a dangerous shortage in time, production can be ordered:
 
 - **Certified need:** the office certifies the shortage of a medicine, a countermeasure, or a medical supply, and publishes how much is needed, by when, and who could make it safely;
-- **Ordered by the executive:** in a declared or automatic emergency, the executive may then issue production orders under [Chapter Eighteen §8.5 Emergency Production Orders](core_18.000_assemblies.md#85-emergency-production-orders). The office itself orders no one;
+- **Ordered by the executive:** in a declared or automatic emergency, the executive may then issue production orders under [Chapter Seventeen §8.5 Emergency Production Orders](core_17.000_assemblies.md#85-emergency-production-orders). The office itself orders no one;
 - **Safe and fairly shared:** the goods meet the ordinary safety rules, and the office allocates them by the rule of §6.2 (*Allocation and Distribution*); and
 - **Ready before it is needed:** the office publishes which makers could turn to which goods, and keeps standby agreements with them under §6.1 (*Buying and Stockpiles*), so that an order is rarely needed.
 
@@ -548,7 +548,7 @@ Every sentient can learn to tell what helps from what harms, and what to do abou
   - **Feeling good about it:** setting and enforcing a limit is self-respect, not selfishness or cruelty. Guilt or fear may come at first, above all where saying no was once punished. With safety, practice, and support, it can come to feel right, and even a source of pride; and
   - **Respecting those of others:** hearing no without anger, pressure, or punishment, and asking when unsure;
 - **Environments:** how homes, places of learning, workplaces, communities, and online spaces help or harm the mind, such as safety, rest, and fair treatment on one side, and constant threat, humiliation, or exhaustion on the other; and
-- **What to do:** how to care for oneself, support someone else, including after an assault, reach care and help, and leave a harmful relationship or place safely, including through [Subcore 19-C §4 Emergency Protection, Separation Locks, and Safe Exit](subcore_19.030_domestic_violence_and_coercive_control.md#4-emergency-protection-separation-locks-and-safe-exit).
+- **What to do:** how to care for oneself, support someone else, including after an assault, reach care and help, and leave a harmful relationship or place safely, including through [Subcore 18-C §4 Emergency Protection, Separation Locks, and Safe Exit](subcore_18.030_domestic_violence_and_coercive_control.md#4-emergency-protection-separation-locks-and-safe-exit).
 
 <a id="94-how-it-reaches-everyone"></a>
 #### 9.4 How It Reaches Everyone
@@ -639,7 +639,7 @@ These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
 - *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
-- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+- the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
 
@@ -648,7 +648,7 @@ For this office:
   - **Buying and sharing:** every purchase, price, and allocation rule, and reserve stock levels;
   - **Medicines:** the essential medicines list and its changes, and shortages and what was done; and
   - **Pressure:** every recorded request to change a finding, an allocation, or a price.
-- **Challenge:** a sentient, provider, maker, or any sentient affected by the office's acts, including an allocation or a price, may challenge them before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), or before a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the challenge is to the evidence.
+- **Challenge:** a sentient, provider, maker, or any sentient affected by the office's acts, including an allocation or a price, may challenge them before an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), or before a [Technical Forum Domain](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the challenge is to the evidence.
 
 <a id="12-statistical-process-control"></a>
 ### 12. Statistical Process Control

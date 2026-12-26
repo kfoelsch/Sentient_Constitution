@@ -60,7 +60,7 @@ This file is the constitutional owner of definitions on **inter-adopter relation
 - Constitutional frame: [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) — **oversight** and **accountability**; [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims).
 - Downstream:
   - [Subcore 13-A §3 Gatekeeper Checks Across Adopters](../subcore_13.010_cross_adopter_checks_remedy_durability.md#3-gatekeeper-checks-across-adopters) (*who sets a level of trust, the technical advice, and the review of a departure from it*); and
-  - [Chapter Twenty-Two §12.4 Adoption Transition Record and Adoption Charter](../core_22.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter) (*the forum authority assignment is carried provisionally in the Adoption Transition Record and settled in the Adoption Charter*).
+  - [Chapter Twenty-One §12.4 Adoption Transition Record and Adoption Charter](../core_21.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter) (*the forum authority assignment is carried provisionally in the Adoption Transition Record and settled in the Adoption Charter*).
 - Cluster component: [Inter-Adopter Relations](#defc-s11-inter-adopter-relations).
 - Read with:
   - [Forum Family, Institutional](forums_and_routing.md#defa28-forum-family-institutional),
@@ -89,7 +89,7 @@ This file is the constitutional owner of definitions on **inter-adopter relation
     - the levels of trust themselves, which are [Level of Trust](inter_adopter_relations.md#defc-s114-level-of-trust); and
     - any forum of another adopter; and
     - a shared forum acting on the level of trust toward an adopter it also serves.
-  - This entry gives the Chapter Three (*Foundational Definitions*) meaning only. The duty to name a forum authority assignment, and the rules for deciding and reviewing a level of trust, are in [Subcore 13-A §3 Gatekeeper Checks Across Adopters](../subcore_13.010_cross_adopter_checks_remedy_durability.md#3-gatekeeper-checks-across-adopters) and [Chapter Twenty-Two §12.4 Adoption Transition Record and Adoption Charter](../core_22.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter).
+  - This entry gives the Chapter Three (*Foundational Definitions*) meaning only. The duty to name a forum authority assignment, and the rules for deciding and reviewing a level of trust, are in [Subcore 13-A §3 Gatekeeper Checks Across Adopters](../subcore_13.010_cross_adopter_checks_remedy_durability.md#3-gatekeeper-checks-across-adopters) and [Chapter Twenty-One §12.4 Adoption Transition Record and Adoption Charter](../core_21.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter).
 <a id="forum-authority-assignment-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — used here to ask whether a reader can tell who decides about trust, who advises, and who reviews.
@@ -186,7 +186,7 @@ This file is the constitutional owner of definitions on **inter-adopter relation
 - Constitutional frame: [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) — **oversight** and **accountability**; [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims).
 - Downstream:
   - [Subcore 13-A §3 Gatekeeper Checks Across Adopters](../subcore_13.010_cross_adopter_checks_remedy_durability.md#3-gatekeeper-checks-across-adopters) (*adopters may agree common standards, and levels of trust between adopters that follow one may follow it*); and
-  - [Chapter Twenty-Two §12.4 Adoption Transition Record and Adoption Charter](../core_22.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter) (*the Adoption Charter lists the standards the adopter has agreed with other adopters*).
+  - [Chapter Twenty-One §12.4 Adoption Transition Record and Adoption Charter](../core_21.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter) (*the Adoption Charter lists the standards the adopter has agreed with other adopters*).
 - Cluster component: [Inter-Adopter Relations](#defc-s11-inter-adopter-relations).
 - Read with:
   - [Standardization](governance_architecture.md#defa-s410-standardization),

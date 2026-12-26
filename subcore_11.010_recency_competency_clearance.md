@@ -3,10 +3,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 11-A**. Until 2026-11-20 its text was in the former Chapter Seventeen, now Chapter Eleven: §3 was the second half of §3.1 (*Recency and Currentness*), and §§4.1–4.4 were §§3.2.1 to 3.2.4. Chapter Eleven keeps one line for each guarantee and links the full text here.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 11-A**. Until 2026-11-20 its text was in the former `Chapter Seventeen`, now Chapter Eleven: §3 was the second half of §3.1 (*Recency and Currentness*), and §§4.1–4.4 were §§3.2.1 to 3.2.4. Chapter Eleven keeps one line for each guarantee and links the full text here.
 >
 > **Upstream:** [Chapter Eleven §3 Contribution Consequences](core_11.000_contribution_consequences.md#3-contribution-consequences), which keeps the decision order, independence from remedy, lock precedence, the definitions of competency bar and competency clearance, and one line for each guarantee in this file.
-> **Downstream:** [CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-1-shared-staffing-and-competency-requirement) (*appointment, competency, rotation, and removal*); [Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (*retesting standards*).
+> **Downstream:** [CI-19.205](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-1-shared-staffing-and-competency-requirement) (*appointment, competency, rotation, and removal*); [Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (*retesting standards*).
 
 </details>
 
@@ -19,7 +19,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences).
+- Upstream: [Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) (11.000).
 - Read with: [Subcore 10-F Standing Integration](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
 
 </details>
@@ -35,7 +35,7 @@ Subcore 11-A is the constitutional owner of the **detail of contribution consequ
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences).
+- Upstream: [Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) (11.000).
 - Read with: **Article XXVIII-E** (*Contribution, Competency Bars, and Gated-Pathway Eligibility*).
 
 </details>
@@ -68,7 +68,7 @@ How fast contribution fades and how a bar is set decide who can reach a role. An
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Eleven §3.1 Recency and Currentness](core_11.000_contribution_consequences.md#31-recency-and-currentness).
+- Upstream: [Chapter Eleven §3.1 Recency and Currentness](core_11.000_contribution_consequences.md#31-recency-and-currentness) (11.000 §3.1).
 - Read with: [Subcore 10-E §3 Contents of the Standing Records Used](subcore_10.050_integration_record_processing_order.md#3-contents-of-the-standing-records-used).
 
 </details>
@@ -118,7 +118,7 @@ The automatically calculated integration record displays, for each contribution 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances).
+- Upstream: [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2).
 - Read with: [Article XIII-D](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*).
 
 </details>
@@ -203,7 +203,7 @@ The conclusion that a gated pathway is trust-sensitive is itself open to challen
 
 **Default continuity.** Once competency clearance is granted and the affected gated pathway is open, clearance stays in force by default. That is not permanent entitlement. Published retesting, a material change in role-relevant capacity, an applicable standing lock, or another reassessment trigger under this file may reopen, limit, or withdraw clearance.
 
-**Periodic retesting.** Some competencies require periodic retesting; others do not. Which gated pathways require retesting, how often, and by what method is set by published standards under [Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), including specialized technical forums within their lawful scope. Those standards must be role-proportionate, inspectable, and contestable.
+**Periodic retesting.** Some competencies require periodic retesting; others do not. Which gated pathways require retesting, how often, and by what method is set by published standards under [Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), including specialized technical forums within their lawful scope. Those standards must be role-proportionate, inspectable, and contestable.
 
 **Material capacity change.** Clearance may also be reassessed when verified facts show a material change in the capacity the gated pathway actually requires — for example loss of motion or language after a stroke, or a mental-health condition that impairs judgment needed for that role. Reassessment must:
 
@@ -243,14 +243,14 @@ The integration record must say, in plain view, for each clearance result:
   - **Risk finding (Public Risk Office):**
     - **What the finding rests on:**
       - The [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) has published a risk finding for a named family of acts.
-      - The finding applies the shared measurement standards that [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) keep under **CF-16.440** (*Technical specialist forums and specialist chambers*).
+      - The finding applies the shared measurement standards that [Chapter Sixteen §3.2 Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) keep under **CF-15.440** (*Technical specialist forums and specialist chambers*).
       - The finding states the office's confidence on the [Subcore 7-D §5 confidence ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder).
     - **What the finding says and does:**
       - The finding says the acts carry a credible causal pathway (a believable, traceable route from the act to the harm) to harm to a sentient who cannot judge the risk or avoid it, and states how serious that harm is.
       - The finding assesses, for each listed act and practice level, whether disclosure, registration, a protected title, a duty on the Operating Party that hosts or hires, or supervision of learners would protect those at risk.
       - The finding is an assessment: by itself it requires nothing and restricts no one.
   - **Competence and practice level (technical forum):**
-    - A technical specialist forum under [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) states the competence the acts require and names the practice level.
+    - A technical specialist forum under [Chapter Sixteen §3.2 Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) states the competence the acts require and names the practice level.
     - It names a license only where the finding shows serious or irreversible bodily harm, such as in surgery or electrical work.
     - It names a clearance where the finding shows harm that is real but lesser, such as chemical burns or infection in cosmetology or foodborne illness in food handling.
 - **The tests and review:**
@@ -269,7 +269,7 @@ The integration record must say, in plain view, for each clearance result:
     - **Missed and changed reviews:**
       - **Missed review:** a missed review never ends or lowers the requirement, and never renews it by default ([Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate)):
         - the requirement stays as it stands, and any sentient bound by it may challenge it meanwhile;
-        - the review moves at once down the office's handover line under [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover), with no order needed;
+        - the review moves at once down the office's handover line under [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_19.000_governance.md#8-continuity-of-public-functions-and-handover), with no order needed;
         - any affected sentient, including one who must hold the license or clearance, may point out the miss, and a dispute about the handover goes to a forum; and
         - the miss is published, and where neglect or other misconduct is found, standing consequences follow for the office and its responsible role holders.
       - Where the new finding is lower, because the harm is less serious or a lighter measure would now protect those at risk, the requirement is lowered to match, to a clearance or to none. Where it is higher, the adopting body may raise the requirement only by the published route.
@@ -318,8 +318,8 @@ How the issuers, equivalent routes, fees, and review of a practice license or pr
   - [Article XIII-D](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) practice license and practice clearance;
   - [§4.5 Practice Licenses and Practice Clearances](#45-practice-licenses-and-practice-clearances) how a license or clearance is earned and used;
   - [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) competency bars and clearances;
-  - [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (17.000 §3.2) technical forum findings;
-  - **CF-16.440** (*technical specialist forums*);
+  - [Chapter Sixteen §3.2 Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (16.000 §3.2) technical forum findings;
+  - **CF-15.440** (*technical specialist forums*);
   - [Chapter Six §7](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (6.000 §7) *Seats held in common*.
 - Read with: [Chapter Five §3.1 Who Must Publish](core_05.000_charters.md#31-who-must-publish) (5.000 §3.1) (*Businesses and comparable forms*); [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Subcore 9-B §3.2 Scaling by Class](subcore_09.020_institutional_alignment_certification_evaluation.md#32-scaling-by-class) (S9-B §3.2).
 </details>
@@ -379,10 +379,10 @@ How the issuers, equivalent routes, fees, and review of a practice license or pr
 - **What the host carries:** The host holds the verify-or-authorize, record, and contest seats for the practice's acts, outside the practitioner's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line). The practitioner keeps the initiating seat. When a member leaves, the host gives the member its Act Records and hands off the record seat, as [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (*Seats held in common*, *Leaving*) sets out.
 - **The host is itself covered:** A host is an Institution of Class L or higher. It publishes its own Institutional Charter, its key office-holders pass the formation check, and it takes the four seats, with an independent route outside itself, when it admits, disciplines, or removes a member ([Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting), *The group's own acts*).
 - **Standards are not the host's to set:** For a listed act, competence criteria come from the technical forum finding. A host may also be an issuer of a clearance or certification, but it does not write the criteria, and sitting members may not control the panel that does.
-- **What the technical forum decides:** For a listed act, the competence required, the practice level, and the tests a host applies come from the technical forum under [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) and **CF-16.440 §4** (*Core Functions*). They are shared standards that bind a host in its adopted scope, and a host may depart from one only through a recorded variance ([Subcore 17-A §4 Departure and Variance](subcore_17.010_shared_technical_standards.md#4-departure-and-variance)).
+- **What the technical forum decides:** For a listed act, the competence required, the practice level, and the tests a host applies come from the technical forum under [Chapter Sixteen §3.2 Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) and **CF-15.440 §4** (*Core Functions*). They are shared standards that bind a host in its adopted scope, and a host may depart from one only through a recorded variance ([Subcore 16-A §4 Departure and Variance](subcore_16.010_shared_technical_standards.md#4-departure-and-variance)).
   - The risk finding comes from the Public Risk Office under [§4.5 Practice Licenses and Practice Clearances](#45-practice-licenses-and-practice-clearances), not from the technical forum.
-  - The technical forum maintains them (**CF-16.440 §9** (*Shared Standards and Decentralized Enforcement*)), hears a challenge to whether a standard is valid, answers technical questions a lead forum refers to it about whether a host's requirement matches the standard, and sits on a panel independent of the hosts it concerns (**CF-16.440 §14** (*Independence and Composition*)).
-- **What the institutional forums decide:** A dispute about a host's conduct, such as a refused admission, a discipline or removal, dues, a closed-shop practice, or a host's failure, goes to the Institutional Forum family as lead forum, which applies the technical forum's standard to the facts where one applies (**CF-16.440 §10** (*Institutional-Forum Interface*)). The technical forum does not accredit hosts, admit or remove members, set dues, or hear routine host disputes, and it may not be used as a licensing body ([Subcore 17-A §3 Standard-Setting Constraints](subcore_17.010_shared_technical_standards.md#3-standard-setting-constraints)).
+  - The technical forum maintains them (**CF-15.440 §9** (*Shared Standards and Decentralized Enforcement*)), hears a challenge to whether a standard is valid, answers technical questions a lead forum refers to it about whether a host's requirement matches the standard, and sits on a panel independent of the hosts it concerns (**CF-15.440 §14** (*Independence and Composition*)).
+- **What the institutional forums decide:** A dispute about a host's conduct, such as a refused admission, a discipline or removal, dues, a closed-shop practice, or a host's failure, goes to the Institutional Forum family as lead forum, which applies the technical forum's standard to the facts where one applies (**CF-15.440 §10** (*Institutional-Forum Interface*)). The technical forum does not accredit hosts, admit or remove members, set dues, or hear routine host disputes, and it may not be used as a licensing body ([Subcore 16-A §3 Standard-Setting Constraints](subcore_16.010_shared_technical_standards.md#3-standard-setting-constraints)).
 
 *Safeguards against capture.* A host's terms and conduct are checked against these:
 
@@ -408,7 +408,7 @@ How the issuers, equivalent routes, fees, and review of a practice license or pr
 - **If a host fails:** When a host is dissolved, loses its certification, or is placed under a contraction order, its members have a **host replacement window** of ninety days by default to adopt another host or take the direct route without a gap in their standing. The adopting document may publish another period with reasons.
 - **Sampling:** The host's certification under [Subcore 9-B §3.2 Scaling by Class](subcore_09.020_institutional_alignment_certification_evaluation.md#32-scaling-by-class) samples members' acts against the seats the host carries.
 
-**Reference instance.** The Standing-Record lifecycle under [Subcore 10-B §7.1 Separation of Duties](subcore_10.020_standing_assessment.md#71-separation-of-duties) — request (seat 1) → verify (seat 2) → enter and hold (seat 3) → contest (seat 4) — is the worked instance of the four core seats, and the [Chapter Seventeen §6 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) containment plan — containment (seat 6) with participation terms (seat 7) and a continuation showing (seat 2) — is the worked instance of the time-boxed seats. Where this catalog and either home differ, the home governs.
+**Reference instance.** The Standing-Record lifecycle under [Subcore 10-B §7.1 Separation of Duties](subcore_10.020_standing_assessment.md#71-separation-of-duties) — request (seat 1) → verify (seat 2) → enter and hold (seat 3) → contest (seat 4) — is the worked instance of the four core seats, and the [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) containment plan — containment (seat 6) with participation terms (seat 7) and a continuation showing (seat 2) — is the worked instance of the time-boxed seats. Where this catalog and either home differ, the home governs.
 
 ---
 

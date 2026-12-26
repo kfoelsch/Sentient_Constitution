@@ -8,7 +8,7 @@
 > - **Inputs:** [Subcore 8-B §3](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) through [Subcore 8-B §6](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) supply evaluation outputs reflected on the System Certification Record, and [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) supplies the outcome that completes it.
 > - **Anti-relocation rule:** Subcore 8-F does not restate Subcore 8-B evaluation mechanics, Subcore 8-D forum-process or outcome rules, Chapter Three canonical definitions, Chapter Ten standing measurement, or Chapter Ten standing effects. **§6** states the standing bridge. Subcore 8-F also does not relocate auditing ownership from **Article XVIII** (*Audit, Transparency, and Independent Verification*) / **Def.O1** / **CJS-3.110 §3 and CJS-3.115 §3** (*Audit process home*)–**CJS-3.110 §5**.
 >
-> **Upstream:** [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation); [Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes); [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) functional independence and separation of duties; Chapter Sixteen forum supervision; Subcores 3-A to 3-C verification discipline.
+> **Upstream:** [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation); [Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes); [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) functional independence and separation of duties; Chapter Fifteen forum supervision; Subcores 3-A to 3-C verification discipline.
 > **Downstream:** Chapter Ten Standing Records and verified inputs; Chapter Ten standing effects.
 
 </details>
@@ -29,8 +29,8 @@
   - [§3](#3-system-certification-record) through
   - [§6](#6-relationship-to-standing);
   - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B);
-  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000).
-- Read with: **[CF-16.415](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)** (*Routing operations, transfer, questions for ruling, and representative treatment*) and **[CF-16.425](corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-16425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*).
+  - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000).
+- Read with: **[CF-15.415](corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)** (*Routing operations, transfer, questions for ruling, and representative treatment*) and **[CF-15.425](corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*).
 
 </details>
 
@@ -94,7 +94,7 @@ The file leaves:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad); [Chapter Two §15.4 Document at Action](core_02.040_stewardship_capacity_principles.md#154-document-at-action).
+- Upstream: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad); [Chapter Two §15.4 Document at Action](core_02.040_stewardship_capacity_principles.md#154-document-at-action) (2.040 §15.4).
 - Read with: **Article XVIII** (*Audit, Transparency, and Independent Verification*); **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*).
 
 </details>
@@ -146,7 +146,7 @@ Systems change after they are certified: new versions ship, owners change, and r
   - **Act records and oversight:**
     - [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) (6.000 §9); Oversight measurement family (*Truth and epistemic integrity as constitutional measurement*);
     - [**Def.O1** *Transparency, Auditability, and Verification*](definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification).
-- Downstream: [§4](#4-recertification-and-reopening) (*recertification and reopening*); [§6.3](#63-verified-input-gate) (*verified-input gate*); [Chapter Sixteen §5](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (21.000 §5) (*forum case records, Standing-Record contests*).
+- Downstream: [§4](#4-recertification-and-reopening) (*recertification and reopening*); [§6.3](#63-verified-input-gate) (*verified-input gate*); [Chapter Fifteen §5](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (15.000 §5) (*forum case records, Standing-Record contests*).
 - Read with:
   - **Audit and evidence:**
     - [Article XVIII: Audit, Transparency, and Independent Verification](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification);
@@ -317,7 +317,7 @@ This section applies [Transparency](definitions/transparency_and_audit.md#defo17
     - [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter) (*System Charter–behavior mismatch and overdue review*).
 - Downstream:
   - [§6.3](#63-verified-input-gate) and [§6.5](#65-violation-standing-record) (*verified-input gate where facts support adverse findings*);
-  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000) (*reopened forum supervision*);
+  - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*reopened forum supervision*);
   - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
 - Read with: **[Subcore 4-B §4.1](subcore_04.020_data_governance_and_control.md#41-reclassification-and-lifecycle-governance)** (*Reclassification and lifecycle governance*) and **[Subcore 8-A §8.1 When to Reassess a System's Class](subcore_08.010_system_classification.md#81-when-to-reassess-a-systems-class)**.
 - Subsections:
@@ -334,7 +334,7 @@ This section applies [Transparency](definitions/transparency_and_audit.md#defo17
 
 This section is sub-phase **VIa** of Phase VI (Operate), operate and recertify. It covers operating the certified system, keeping it current, and reopening review.
 
-**Validation.** Chapter Sixteen calls the forum review of an existing system *ongoing alignment validation*. In this file, validation is not a separate process. It is a certification pass on a system that is already operating: a recertification, or a reopened or fresh review. It runs through [Subcore 8-D §3 Forum Process](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#3-forum-process) like any other certification pass and ends in an outcome under [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes).
+**Validation.** Chapter Fifteen calls the forum review of an existing system *ongoing alignment validation*. In this file, validation is not a separate process. It is a certification pass on a system that is already operating: a recertification, or a reopened or fresh review. It runs through [Subcore 8-D §3 Forum Process](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#3-forum-process) like any other certification pass and ends in an outcome under [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes).
 
 **Monitoring and response.** Operators and stewards must carry out the operating plan on the System Certification Record under [§3.1 Minimum Record Contents](#31-minimum-record-contents). Named owners must:
 
@@ -362,7 +362,7 @@ Correction, fulfillment, and release of certification conditions follow the inde
 
 *In plain terms: a certification does not run forever. It comes up for recertification on a schedule set by the system's class, with an audit at the midpoint of each interval. Each certification pass opens a new System Certification Record linked to the last one.*
 
-A **System Certification Record** must be recertified on the cadence set for its system class in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Review cadence*), and audited at the midpoint of that cadence.
+A **System Certification Record** must be recertified on the cadence set for its system class in [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Review cadence*), and audited at the midpoint of that cadence.
 
 **New record for each certification pass.** Each later certification pass (a recertification, a reopened review, or a fresh review) opens a new System Certification Record. The new System Certification Record:
 
@@ -377,7 +377,7 @@ The completed System Certification Record stays as it stood ([§3 System Certifi
 
 *In plain terms: a certification can reopen early, before its next scheduled date, when something material changes or goes wrong, such as verified non-compliance, concealed behavior, growing dependency, new risk, or a credible challenge.*
 
-Review reopens under Chapter Sixteen and incorporated system implementation duties when any of the following is material:
+Review reopens under Chapter Fifteen and incorporated system implementation duties when any of the following is material:
 
 - **Change and reports:**
   - **Change in the system or its context:**
@@ -491,7 +491,7 @@ This adds to the step-down provisions above and does not replace them. The opera
 
 Where an initial evaluation, a recertification, a reopened review, or a fresh review finds misalignment:
 
-- the matter is classified under the materiality tiers of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline);
+- the matter is classified under the materiality tiers of [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline);
 - it is presumptively placed in the tier that matches the system's class (for example, a misaligned Class A system is presumptively Tier A);
 - intake, evidence preservation, interim protection, and the decision run on that tier's windows and outer bounds; and
 - an overrun is reviewed as that section requires.
@@ -544,7 +544,7 @@ Evasion of this file's obligations is governed by Subcore 3-B — this file does
   - **Tetrad and timeliness:**
     - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad);
     - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
-- Downstream: [§4](#4-recertification-and-reopening) (*a credible challenge reopens review*); [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000) (*the forum paths for a challenged point*).
+- Downstream: [§4](#4-recertification-and-reopening) (*a credible challenge reopens review*); [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*the forum paths for a challenged point*).
 - Subsections:
   - [§5.1](#51-when-the-path-opens) (*when the path opens*); and
   - [§5.2](#52-contestability-paths) (*contestability paths*).
@@ -614,7 +614,7 @@ When the path opens, and how long it stays open:
 
 *In plain terms: a System Certification Record has to say where to push back. There is one ordinary first step, then routes to the forum that owns a disputed finding, to a backup when the lead forum itself is in question, and to escalation. Where waiting would do harm, a challenger can go straight to a forum.*
 
-A System Certification Record must name the four challenge paths below, so anyone affected knows where to take a dispute. The paths apply Chapter Sixteen's [Dispute sequencing](core_16.000_forum.md#dispute-sequencing) to System Certification Records. They are routes into the forums, not a new forum, and Chapter Sixteen still decides which forum has authority. The order they run in is in [Subcore 8-D §3.3 Contestability Chain](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain).
+A System Certification Record must name the four challenge paths below, so anyone affected knows where to take a dispute. The paths apply Chapter Fifteen's [Dispute sequencing](core_15.000_forum.md#dispute-sequencing) to System Certification Records. They are routes into the forums, not a new forum, and Chapter Fifteen still decides which forum has authority. The order they run in is in [Subcore 8-D §3.3 Contestability Chain](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain).
 
 - **Published record challenge path** — the ordinary first step for an ordinary dispute about the System Certification Record. The System Certification Record names the contest seat ([Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification)):
   - who receives the challenge;
@@ -622,9 +622,9 @@ A System Certification Record must name the four challenge paths below, so anyon
   - that windows under [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) run from receipt.
 
   Internal operator review, vendor attestation, or technical sign-off is not this path.
-- **Component forum path** — for a challenge to one finding in the System Certification Record. It goes to the Chapter Sixteen forum family that has authority over that finding.
+- **Component forum path** — for a challenge to one finding in the System Certification Record. It goes to the Chapter Fifteen forum family that has authority over that finding.
 - **Lead-integrity path** — for a challenge to how the lead forum ran the process, such as capture, hidden information, reviewing its own work, or calling certification finished too soon. It goes through Integrity routing, with a backup forum so the lead forum does not judge itself.
-- **Escalation path** — for a dispute that needs to move to a different forum or a higher one under Chapter Sixteen. That means transfer, sending a question to another forum for ruling, backup routing, or escalation from one forum family to another. It applies when the main stakes belong elsewhere, constitutional validity is in question, a structural fix is needed, two forum families are deadlocked, or a forum would otherwise be judging itself.
+- **Escalation path** — for a dispute that needs to move to a different forum or a higher one under Chapter Fifteen. That means transfer, sending a question to another forum for ruling, backup routing, or escalation from one forum family to another. It applies when the main stakes belong elsewhere, constitutional validity is in question, a structural fix is needed, two forum families are deadlocked, or a forum would otherwise be judging itself.
 
 Direct access to a forum path remains available when delay would materially endanger rights, evidence, independence, or practical restoration. Unfinished use of the published record challenge path must not stall those forum paths or use up [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) windows.
 
@@ -700,7 +700,7 @@ A System Certification Record may feed Chapter Ten standing only when it is boun
 - the system class evaluation ([Subcore 8-B §3 System Class Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation)), which settles what system class the system is in, the whole-system evaluation ([Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation)), and the data types and handling evaluation ([Subcore 8-B §4.4 Data Types and Handling Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation)), which settles what data it handles and how;
 - every evaluation in [Subcore 8-B §5 Evaluations Where Implicated](subcore_08.020_system_alignment_certification_evaluation.md#5-evaluations-where-implicated) and [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) that applies to this system, meaning each one whose trigger is met;
 - the System Certification Record's own transparency and auditability rules ([§3.2 Transparency and Auditability of the System Certification Record](#32-transparency-and-auditability-of-the-system-certification-record)) and the forum review rules ([Subcore 8-D §3 Forum Process](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#3-forum-process)); and
-- Subcores 3-A to 3-C, and whichever Chapter Sixteen process applies.
+- Subcores 3-A to 3-C, and whichever Chapter Fifteen process applies.
 
 <a id="64-contribution-standing-record"></a>
 

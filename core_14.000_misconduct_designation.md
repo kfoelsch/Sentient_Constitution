@@ -6,12 +6,12 @@
 >
 > - **Constitutional owner (joint with Subcore 14-A):** final ACMD for Violation Axis slot 7, 8, or 9 findings. Chapter Fourteen owns the ACMD decision model; Subcore 14-A routes named patterns into that model without adding criteria.
 > - **Measurement boundary:** Chapter Ten alone assigns the numeric impact slot under its unified proportional LEQU scale. This chapter does **not** replace or alter that measurement.
-> - **Anti-relocation rule:** Chapter Fourteen does not restate Subcore 14-A pattern catalogs, Chapter Ten standing locks, or Chapters Twenty-One through Twenty-Three change-path validity rules.
+> - **Anti-relocation rule:** Chapter Fourteen does not restate Subcore 14-A pattern catalogs, Chapter Ten standing locks, or Chapters Twenty through Twenty-Two change-path validity rules.
 >
-> Anti-constitutional misconduct (ACM) at **slot 7, 8, or 9** is **tetrad capture** at scale — read with the [Continuity aim](core_00.000_preamble.md#continuity) under [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims). Change-path validity interactions continue in [Chapters Twenty-One through Twenty-Three](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity); justice constraints remain in [Chapter Four Part F](core_04.050_rights_part_f.md).
+> Anti-constitutional misconduct (ACM) at **slot 7, 8, or 9** is **tetrad capture** at scale — read with the [Continuity aim](core_00.000_preamble.md#continuity) under [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims). Change-path validity interactions continue in [Chapters Twenty through Twenty-Two](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity); justice constraints remain in [Chapter Four Part F](core_04.050_rights_part_f.md).
 >
 > **Upstream:** Chapter Ten standing measurement; Chapter Ten designation pointer.
-> **Downstream:** [Subcore 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) (*pattern applications*); Chapter Sixteen Trust Lock and standing-effect integration after final ACMD; Chapter Sixteen forum routing; Chapter Twenty governance legitimacy consequences.
+> **Downstream:** [Subcore 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) (*pattern applications*); Chapter Fifteen Trust Lock and standing-effect integration after final ACMD; Chapter Fifteen forum routing; Chapter Nineteen governance legitimacy consequences.
 
 </details>
 
@@ -28,10 +28,10 @@
 > - **Chapter Twelve:** supplies remedy and correction, prevention locks, and voluntary public accountability expression for every verified violation ([§3.1 Remedy and Correction](core_12.000_violation_consequences.md#31-remedy-and-correction), [§3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks), [§3.3 Voluntary Public Accountability Expression](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression)). **Section 7.1**, **section 7.2** (including imprisonment where required), and **section 7.3** here add only the ACMD layer on top of those rules.
 > - **Subcores 3-A to 3-C:** supply record, custody, traceability, and verification discipline for the evidence used here.
 > - **Chapter Two:** supplies principles relevant to emergency authority, necessity, concentration, and system capture.
-> - **Chapter Sixteen:** supplies forum routing, Integrity-family default routing, transfer, and certification discipline.
+> - **Chapter Fifteen:** supplies forum routing, Integrity-family default routing, transfer, and certification discipline.
 > - **Chapter Four:** supplies the Rights Floor, **Article XXIX-B** (*Restriction Floors*) joint requirements, **Restraint to protect others**, and review discipline, **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*) remedy-timing discipline, and **Article XXIX-A** (*Justice Objective and Scope*) review and publication safeguards.
-> - **Chapter Twenty:** supplies governance legitimacy consequences tied to a final Chapter Fourteen designation.
-> - **Chapters Twenty-One through Twenty-Three:** supply change-path validity, referral, procedural, and custody rules; they do not issue the final Chapter Fourteen designation.
+> - **Chapter Nineteen:** supplies governance legitimacy consequences tied to a final Chapter Fourteen designation.
+> - **Chapters Twenty through Twenty-Two:** supply change-path validity, referral, procedural, and custody rules; they do not issue the final Chapter Fourteen designation.
 >
 > **Reading order**
 >
@@ -49,15 +49,15 @@
 - Upstream: [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*Question 1; verified Standing Records*).
 - Upstream: [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) (*Question 2; standing measurement and the Violation Axis slot*).
 - Upstream pointer: [Subcore 10-F §4](subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continuity) (S10-F §4) routes qualifying Violation Axis slot 7–9 findings here for ACMD only.
-- This file: purpose and role; final ACMD for Violation Axis slot 7–9; decision sequence; ACMD criteria; due-process safeguards; Chapters Twenty-One through Twenty-Three boundary. Named-pattern routing continues in [Subcore 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing).
-- Downstream: [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*Trust Lock and standing-effect integration after final anti-constitutional-misconduct designation*); [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*forum routing and certification*); [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000) (*governance legitimacy consequences*).
-- Read with: [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [Chapters Twenty-One through Twenty-Three](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (*change-path conduct may implicate criteria 1–4* (*Willful deceptive intent*; *Knowing falsification or suppression*; *Material rollback effect*; and *Causally significant conduct*)).
+- This file: purpose and role; final ACMD for Violation Axis slot 7–9; decision sequence; ACMD criteria; due-process safeguards; Chapters Twenty through Twenty-Two boundary. Named-pattern routing continues in [Subcore 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing).
+- Downstream: [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*Trust Lock and standing-effect integration after final anti-constitutional-misconduct designation*); [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*forum routing and certification*); [Chapter Nineteen](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) (*governance legitimacy consequences*).
+- Read with: [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [Chapters Twenty through Twenty-Two](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (*change-path conduct may implicate criteria 1–4* (*Willful deceptive intent*; *Knowing falsification or suppression*; *Material rollback effect*; and *Causally significant conduct*)).
 - Worked examples (they add no rule): [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §5 Pipeline Overrun and Tetrad-Hollow Forums](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums) and [CJS-14.105 §10 Question 3 Routing Patterns](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 </details>
 
 <br>
 
-Chapter Fourteen is the constitutional owner of **final anti-constitutional-misconduct designation (ACMD) for Violation Axis slot 7, 8, and 9 findings, ACMD criteria, due-process safeguards, and the Chapters Twenty-One through Twenty-Three ACMD boundary**.
+Chapter Fourteen is the constitutional owner of **final anti-constitutional-misconduct designation (ACMD) for Violation Axis slot 7, 8, and 9 findings, ACMD criteria, due-process safeguards, and the Chapters Twenty through Twenty-Two ACMD boundary**.
 
 <a id="1-purpose-role-and-scope"></a>
 
@@ -75,7 +75,7 @@ Chapter Fourteen is the constitutional owner of **final anti-constitutional-misc
   - [§6](#6-violation-axis-slot-79-anti-constitutional-designation) (*Violation Axis slot 7–9 designation*);
   - [§7](#7-due-process-safeguards-remedy-and-prevention) (*Due-Process Safeguards, Remedy, and Prevention*);
   - [Subcore 14-A §3 Pattern applications and criteria routing](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity).
-- Read with: [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [Chapters Twenty-One through Twenty-Three](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (*change-path conduct may implicate criteria 1–4* (*Willful deceptive intent*; *Knowing falsification or suppression*; *Material rollback effect*; and *Causally significant conduct*)).
+- Read with: [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [Chapters Twenty through Twenty-Two](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (*change-path conduct may implicate criteria 1–4* (*Willful deceptive intent*; *Knowing falsification or suppression*; *Material rollback effect*; and *Causally significant conduct*)).
 - Tetrad leg(s): **participation**, **oversight**, **accountability**, **timeliness** (tetrad capture at scale). Primary aim(s): **Continuity** (primary), **Flourishing**.
 </details>
 
@@ -97,14 +97,14 @@ Only this chapter may decide between them (**section 3.2**).
 **Role:** Where this chapter sits:
 
 - It takes the verified Standing Record and the Chapter Ten slot as fixed (**section 3.1**).
-- After a final ACMD, [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) applies the Trust Lock and the final standing effect, [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) attaches governance legitimacy consequences, and [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) routes the case and certifies the forum, with Integrity as the default lead where a final ACMD is the primary stake.
+- After a final ACMD, [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) applies the Trust Lock and the final standing effect, [Chapter Nineteen](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) attaches governance legitimacy consequences, and [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) routes the case and certifies the forum, with Integrity as the default lead where a final ACMD is the primary stake.
 - The remedy and prevention rules here are read with the Rights Floor and Justice articles in [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights).
 
 **Chapter scope:** This chapter is used only when a verified violation already occupies Violation Axis slot 7, 8, or 9 and ACM is materially alleged. It covers the decision framework and its sequence (**section 3**, with the full order in **section 4**), the criteria (**section 5**), attachment of the ACMD to the slot (**section 6**), and the due-process safeguards and ACM specializations that follow (**section 7**). It leaves:
 
 - the numeric impact slot and its measurement to Chapter Ten;
 - named patterns to [Subcore 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing), which routes each one into this same sequence and adds no criteria; and
-- whether a constitutional change, or the process that made it, is valid to [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) and [Chapter Twenty-Two](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) (**section 3.2**).
+- whether a constitutional change, or the process that made it, is valid to [Chapter Twenty](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) and [Chapter Twenty-One](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (**section 3.2**).
 
 <a id="2-why-anti-constitutional-misconduct-designation-exists"></a>
 ### 2. Why Anti-Constitutional Misconduct Designation Exists
@@ -148,7 +148,7 @@ A violation can be serious in its own right and also attack the system of protec
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*Voluntary Public Accountability Expression (Anti-Constitutional)*).
 - Pattern applications: [Subcore 14-A — §3](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity) (*named patterns route into the same anti-constitutional-misconduct designation criteria*).
 - Change-path boundary: [§3.2](#32-exclusive-authority-to-issue-a-final-acmd) (*Exclusive Authority to Issue a Final ACMD*).
-- Read with: [Chapters Twenty-One through Twenty-Three](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) where **regressive deception** and change-path conduct may implicate **criteria 1–4** (*Willful deceptive intent*; *Knowing falsification or suppression*; *Material rollback effect*; and *Causally significant conduct*).
+- Read with: [Chapters Twenty through Twenty-Two](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) where **regressive deception** and change-path conduct may implicate **criteria 1–4** (*Willful deceptive intent*; *Knowing falsification or suppression*; *Material rollback effect*; and *Causally significant conduct*).
 - Tetrad leg(s): **participation**, **oversight**, **accountability**, **timeliness** (tetrad capture at scale). Primary aim(s): **Continuity** (primary), **Flourishing**. [material stake](core_00.000_preamble.md#material-stake) scaling applies to safeguards and gravity.
 </details>
 
@@ -169,12 +169,12 @@ This chapter does not re-measure how serious the violation is. Chapter Ten alrea
 
 Only **this chapter** may issue a final **anti-constitutional misconduct** designation for a slot 7–9 finding.
 
-- The underlying conduct may arise during **constitutional change** under **Chapters Twenty-One through Twenty-Three**, including **regressive deception** covered by criteria **1–4** (*Willful deceptive intent*; *Knowing falsification or suppression*; *Material rollback effect*; and *Causally significant conduct*).
-  - **Chapter Twenty-One** decides whether such a change can stand under the substantive non-regression and anti-evasion floor.
-  - **Chapter Twenty-Two** decides whether the change process, records, review triggers, and any provisional effect are valid.
+- The underlying conduct may arise during **constitutional change** under **Chapters Twenty through Twenty-Two**, including **regressive deception** covered by criteria **1–4** (*Willful deceptive intent*; *Knowing falsification or suppression*; *Material rollback effect*; and *Causally significant conduct*).
+  - **Chapter Twenty** decides whether such a change can stand under the substantive non-regression and anti-evasion floor.
+  - **Chapter Twenty-One** decides whether the change process, records, review triggers, and any provisional effect are valid.
 - It may also arise through **criteria 5** or **6** (*Insurrection or material forcible subversion* or *Operative nullification*) in **section 5**, or through other conduct that materially harms constitutional **validity**, **operation**, or **Rights-Floor** governance.
-- No adopting document, process note, or subsidiary body, and none of **Chapters Twenty-One through Twenty-Three**, may issue the final ACMD instead of **this chapter**.
-- A case about anti-constitutional misconduct may be opened at any time, under [Chapter Seventeen §5.5.2 Harms with No Time Limit](core_17.000_forum_families_escalation_timeliness_support.md#552-harms-with-no-time-limit).
+- No adopting document, process note, or subsidiary body, and none of **Chapters Twenty through Twenty-Two**, may issue the final ACMD instead of **this chapter**.
+- A case about anti-constitutional misconduct may be opened at any time, under [Chapter Sixteen §5.5.2 Harms with No Time Limit](core_16.000_forum_families_escalation_timeliness_support.md#552-harms-with-no-time-limit).
 
 ### 4. Decision Sequence
 <details>
@@ -217,7 +217,7 @@ Steps 3 and 4 list the **section 7** parts in the order they are presented. Once
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [§3](#3-how-designation-decisions-work--continuity-and-tetrad-capture-frame) (*How designation decisions work*).
-- Emergency authority: [Chapter Two](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) emergency and necessity discipline; [Chapter Seventeen §6: Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6)where **criteria 5** and **6** (*Insurrection or material forcible subversion* and *Operative nullification*) are read against bounded emergency authority.
+- Emergency authority: [Chapter Two](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) emergency and necessity discipline; [Chapter Sixteen §6: Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (16.000 §6)where **criteria 5** and **6** (*Insurrection or material forcible subversion* and *Operative nullification*) are read against bounded emergency authority.
 - Downstream designation decision: [§6](#6-violation-axis-slot-79-anti-constitutional-designation).
 - Downstream safeguards and discipline: [§7](#7-due-process-safeguards-remedy-and-prevention).
 - This section: ACMD criteria set; unified-incident rule; **good-faith drafting carve-out** for corrected criteria 1–4 (*Willful deceptive intent*; *Knowing falsification or suppression*; *Material rollback effect*; and *Causally significant conduct*) change or record errors.
@@ -293,10 +293,10 @@ Assess every criterion the facts actually support together on the same **unified
 - **Criteria 5** and **6** cover forcible takeover of constitutional authority and making constitutional process or remedies unusable in practice:
   - 5. **Insurrection or material forcible subversion:**
        - Organized or material **unlawful** action using **force**, **coercion**, or **usurpation** to **overthrow**, **suspend**, or **replace** this Constitution’s operative constitutional authority.
-       - This excludes conduct justified under **Chapter Two** and **Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*) or equivalent **Necessity**-bounded emergency authority.
+       - This excludes conduct justified under **Chapter Two** and **Chapter Sixteen §6** (*Emergency Measures and Continuation Burden*) or equivalent **Necessity**-bounded emergency authority.
   - 6. **Operative nullification:**
        - Conduct that makes constitutional **process** or **remedies** unusable in practice.
-       - This excludes conduct justified under **Chapter Two** and **Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*) or equivalent **Necessity**-bounded emergency authority.
+       - This excludes conduct justified under **Chapter Two** and **Chapter Sixteen §6** (*Emergency Measures and Continuation Burden*) or equivalent **Necessity**-bounded emergency authority.
 
 Do not count the same conduct as both **criterion 5** (*Insurrection or material forcible subversion*) and **criterion 6** (*Operative nullification*) unless each one has its own independent proof. For example, the Standing Record must show separate forcible acts and separate ways of making process or remedies unusable — not two labels for one undifferentiated fact.
 
@@ -344,7 +344,7 @@ Dissent, advocacy for amendment or replacement of authority by lawful means, pea
   - [§7.1](#71-remedy-and-correction-anti-constitutional) (*Remedy and Correction (Anti-Constitutional)*),
   - [§7.2](#72-prevention--anti-constitutional-locks) (*Prevention — Anti-Constitutional Locks*), and
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*Voluntary Public Accountability Expression (Anti-Constitutional)*).
-- Downstream forums: [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) [§4](core_16.000_forum.md#4-default-venue-and-primary-stakes) gives the Integrity default lead where final Chapter Fourteen designation is the primary stake. [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) covers forum certification and independent review for final ACMD.
+- Downstream forums: [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) [§4](core_15.000_forum.md#4-default-venue-and-primary-stakes) gives the Integrity default lead where final Chapter Fourteen designation is the primary stake. [Chapter Sixteen §4](core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (16.000 §4) covers forum certification and independent review for final ACMD.
 - Read with: [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) — its unified proportional LEQU scale supplies the fixed impact slot, while this section supplies designation only; [§3.2](#32-exclusive-authority-to-issue-a-final-acmd) (*Exclusive Authority to Issue a Final ACMD*).
 </details>
 
@@ -405,7 +405,7 @@ because the underlying impact is already slot 9, not because character somehow r
   - [Subcore 14-A — §7.2](subcore_14.010_misconduct_pattern_applications.md#72-infrastructure-denial-destruction-or-dependency-cutoff-conduct) (*Infrastructure Denial, Destruction, or Dependency Cutoff Conduct*);
   - [Subcore 14-A — §8](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction) (*Obstruction of Accountability*).
 - Downstream: [§7.1](#71-remedy-and-correction-anti-constitutional) (*Remedy and Correction (Anti-Constitutional)*); [§7.2](#72-prevention--anti-constitutional-locks) (*Prevention — Anti-Constitutional Locks*); [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*Voluntary Public Accountability Expression (Anti-Constitutional)*).
-- Forum discipline: [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4)and [Chapter Seventeen §4 Escalation and Questions for Ruling](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) cover default Integrity lead, forum-family application of due process, transfer, and certification. Read **section 7** with **Article XXIX** (*Justice After Verified Violation*) in **Chapter Four**.
+- Forum discipline: [Chapter Fifteen §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4)and [Chapter Sixteen §4 Escalation and Questions for Ruling](core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (16.000 §4) cover default Integrity lead, forum-family application of due process, transfer, and certification. Read **section 7** with **Article XXIX** (*Justice After Verified Violation*) in **Chapter Four**.
 - Read with: [Article XXIX-A: Justice Objective and Scope](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) for review and publication safeguards; [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) tracing standards for publication; [Chapter Twelve §3](core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (12.000 §3)(*Violation, Correction, and Prevention*) for the general remedy → locks → expression grammar this section specializes.
 </details>
 
@@ -463,7 +463,7 @@ Chapter Ten remains the owner of general remedy, lock design and enforcement, an
   - [§7.2](#72-prevention--anti-constitutional-locks) (*Prevention — Anti-Constitutional Locks*);
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*Voluntary Public Accountability Expression (Anti-Constitutional)*);
   - [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) standing-effect and standing-lock integration;
-  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000)forum routing and certification.
+  - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000)forum routing and certification.
 - Read with:
   - [Chapter Twelve §3.1](core_12.000_violation_consequences.md#31-remedy-and-correction) (12.000 §3.1)(*Remedy and Correction*);
   - [Article XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*Justice Objective and Scope*);
@@ -489,10 +489,10 @@ After final designation under **section 6** with **section 7** safeguards met, [
 
 - **Whole unified incident:** The remedy record covers the whole **unified incident** ([§5.1 Unified Incident](#51-unified-incident)), including harm to constitutional challenge, participation, and remedy pathways.
 - **Tainted governance, records, and decisions:** For each governance act, system, record, or decision that the ACMD conduct tainted, the disposition must say whether it is corrected, re-made, struck, or kept under supervision, and why.
-  - Whether a constitutional change itself stands is decided under [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) and [Chapter Twenty-Two](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity), not here.
+  - Whether a constitutional change itself stands is decided under [Chapter Twenty](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) and [Chapter Twenty-One](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity), not here.
   - Structural correction of this kind is also a restoration condition of the **Anti-Constitutional Trust Lock** ([Chapter Twelve §4.5.5 Anti-Constitutional Trust Lock](core_12.000_violation_consequences.md#455-anti-constitutional-trust-lock)).
 - **Consequence-integration duty:** Put every consequence that applies — imprisonment, standing effects, sanctions, dissolving an institution, striking an unlawful constitutional change, structural fixes, and what is owed to those harmed — in one reviewable package. Do not scatter them across separate Standing Records that no one can check together.
-- **Boundary:** This section does not move forum operations, institutional dissolution, remedy-organ design, or implementation templates into Chapter Fourteen. Those stay in [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) and the incorporated forum, systems, institutions, and joint-structure text, subject to the Chapter Four Rights Floor.
+- **Boundary:** This section does not move forum operations, institutional dissolution, remedy-organ design, or implementation templates into Chapter Fourteen. Those stay in [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) and the incorporated forum, systems, institutions, and joint-structure text, subject to the Chapter Four Rights Floor.
 
 #### 7.2 Prevention — Anti-Constitutional Locks
 
@@ -515,7 +515,7 @@ After final designation under **section 6** with **section 7** safeguards met, [
 
 After final designation under **section 6** with **section 7** safeguards met:
 
-- **Mandatory special lock:** Subcore 10-F must attach the **Anti-Constitutional Trust Lock** under [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks). This chapter does not restate Trust Lock pathway lists, corrective conditions, or restoration rules; those remain in the standing-effect chapters, Chapters Sixteen to Nineteen, starting at that section.
+- **Mandatory special lock:** Subcore 10-F must attach the **Anti-Constitutional Trust Lock** under [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks). This chapter does not restate Trust Lock pathway lists, corrective conditions, or restoration rules; those remain in the standing-effect chapters, Chapters Fifteen to Eighteen, starting at that section.
 - **Permanence:** The Trust Lock is not permanent, and restoration under it stays exceptional. Pervasive anti-constitutional conduct is one of the two permanent-lock grounds under [Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment). Where a final ACMD rests on it and a dissolution order ends a Chartered Party, the order records the pervasive-conduct ground and the Dissolution Reformation Lock under [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) is permanent. This chapter adds no other permanent lock and does not restate the rule.
 - **Expression:** where the sentient's own expression was the means of the misconduct, an expression lock under [Chapter Twelve §4.4.8 Expression Locks](core_12.000_violation_consequences.md#448-expression-locks) may also attach. It never reaches what [§5.5 Dissent and Peaceful Protest Carve-Out](#55-dissent-and-peaceful-protest-carve-out) protects.
 - **Imprisonment:** [Chapter Twelve §4.4.5 Coercive or Liberty-Restricting Safeguards](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards) governs imprisonment, including the **Article XXIX-B** (*Restriction Floors*) requirements and the lock attachment fields. For verified anti-constitutional misconduct it adds this trigger: sentients must be imprisoned when imprisonment is necessary to stop further constitutional harm, including conduct that functions as insurgency within the general population.

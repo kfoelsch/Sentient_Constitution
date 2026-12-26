@@ -19,7 +19,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 8-D §3 Forum Process](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#3-forum-process); [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement).
+- Upstream: [Subcore 8-D §3 Forum Process](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#3-forum-process); [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3).
 - Read with: [Subcore 8-B System Alignment Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation); [Subcore 8-F §3 System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record).
 
 </details>
@@ -35,7 +35,7 @@ Subcore 8-C is the constitutional owner of the **detail of who does what in a sy
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad); [Chapter Two §17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties).
+- Upstream: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad); [Chapter Two §17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties) (2.050 §17.3).
 - Read with: **Article XVIII-B** (*Distributed Oversight and Anti-Monopoly Review*).
 
 </details>
@@ -68,7 +68,7 @@ A certification is trusted only if the sentients who rely on it know that the op
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement); [Chapter Six §10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes).
+- Upstream: [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3); [Chapter Six §10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes) (6.000 §10).
 - Read with: [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence); [Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents).
 
 </details>
@@ -89,7 +89,7 @@ For the certification act, the seats are held as follows:
 - **Who places which seat:**
   - The system's [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) places the initiating, record, and contest seats for a certification. For each, it lists the eligible offices, the stewards now authorized to hold them, and the substitute.
   - The record seat and the contest seat it names sit outside the [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) of the operator and proponent.
-  - The map does not place the verify-or-authorize seat. The lead forum and the component authorities are assigned under [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) and Chapter Sixteen, so the operator cannot choose its own verifying authority.
+  - The map does not place the verify-or-authorize seat. The lead forum and the component authorities are assigned under [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) and Chapter Fifteen, so the operator cannot choose its own verifying authority.
 - **Record and gaps:**
   - The System Certification Record names the Charter Role Map version in force for each certification pass (see [Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents)).
   - A seat the map leaves unplaced is a System Charter defect to log and correct, and the certification pass routes as [Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) provides.
@@ -98,7 +98,7 @@ For the certification act, the seats are held as follows:
 
 - The operator, steward, vendor, or other proponent cannot choose, appoint, fund through a channel it controls, or remove the forum or component authority that checks it.
 - No one who works for it, is owned by it, or answers to it may hold the seat for its certification.
-- A sentient who cannot meet this must step aside from that pass (recusal under Chapter Sixteen).
+- A sentient who cannot meet this must step aside from that pass (recusal under Chapter Fifteen).
 - A seat placement that fails this is not valid, whatever any Charter Role Map says ([Chapter Six §4 Independence, Conflict, and Control Lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines)).
 
 A forum family may hold different seats on different acts. It may not use its family label to merge seats prohibited by [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) on the same act.
@@ -108,7 +108,7 @@ A forum family may hold different seats on different acts. It may not use its fa
 - The lead forum holds the verify-or-authorize seat for the outcome, and each forum or authority that gives a component finding holds it for that finding.
 - The lead forum directs the sequence, but it does not hold the record seat on the same act.
 - The record holder named in the Charter Role Map opens, amends, preserves, and publishes the System Certification Record. It enters what the deciding forums determined and does not decide anything itself.
-- The "one coordinated record" duty in Chapter Sixteen is a duty of the lead forum to coordinate the System Certification Record, not to keep it.
+- The "one coordinated record" duty in Chapter Fifteen is a duty of the lead forum to coordinate the System Certification Record, not to keep it.
 
 <a id="4-component-roles-of-the-forum-families"></a>
 ### 4. Component Roles of the Forum Families
@@ -117,7 +117,7 @@ A forum family may hold different seats on different acts. It may not use its fa
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles).
-- Read with: [Chapter Seventeen §3.1 Sentient Forums](core_17.000_forum_families_escalation_timeliness_support.md#31-sentient-forums); [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
+- Read with: [Chapter Sixteen §3.1 Sentient Forums](core_16.000_forum_families_escalation_timeliness_support.md#31-sentient-forums) (16.000 §3.1); [Chapter Sixteen §3.2 Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (16.000 §3.2).
 
 </details>
 
@@ -136,14 +136,14 @@ Each family's role is bounded as [Subcore 8-D §3.1 Forum Supervision and Compon
 - **Standards and findings:**
   - Maintain and apply technical specifications, measurement methods, testing protocols, expert-evidence standards, methods for reducing uncertainty, and technical adequacy findings, within their lawful scope;
   - Supply **component findings** for the System Certification Record. These include findings on system-class-scaled assurance and data-handling infrastructure under [Subcore 8-B §3 System Class Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) and [Subcore 8-B §4.4 Data Types and Handling Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation);
-  - Answer the technical questions the lead forum sends them for ruling, for the System Certification Record, as [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) allows;
+  - Answer the technical questions the lead forum sends them for ruling, for the System Certification Record, as [Chapter Sixteen §3.2 Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) allows;
 - **Products, health, and sentience status:**
   - Supply component findings on health and safety information where the system supplies, lists, recommends, or advises on products or services that can affect body, health, or safety. [Subcore 8-B §6.6 Trustworthiness and System-Reliance Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#66-trustworthiness-and-system-reliance-integrity-evaluation) tests this under **Article III-F** (*Safe Products and Health Information*). The technical finding is whether warnings, health claims, nutrition facts, ingredients, and allergen information are accurate, backed by evidence, and kept current, and whether they say plainly what is unknown or untested;
   - Supply component findings on durable and network-dependent products where [Subcore 8-B §6.7 Material Stewardship and Durable-Use Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#67-material-stewardship-and-durable-use-evaluation) applies under **Article II** (*Material Stewardship and Durable-Use Integrity*). The technical finding is whether durability, lifespan, and support claims are accurate, whether repair is practicable, what updates and network dependencies do to the product, and whether continuity plans would work; and
   - Hold the [Sentience Status Adjudication](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication) component role (indicator evaluation, expert evidence, and bounded uncertainty):
     - This applies where certification materially affects who counts as a **sentient** for rights, standing, or protection purposes, consistent with [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*).
-    - Technical Forums are the default lead under [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) and [Chapter Seventeen §4 Escalation and Questions for Ruling](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (*Sentience-status adjudication* hook).
-    - Where Chapter Sixteen so requires, they refer the matter to Integrity, Institutional, or Constitutional special routes under that hook.
+    - Technical Forums are the default lead under [Chapter Sixteen §3.2 Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) and [Chapter Sixteen §4 Escalation and Questions for Ruling](core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (*Sentience-status adjudication* hook).
+    - Where Chapter Fifteen so requires, they refer the matter to Integrity, Institutional, or Constitutional special routes under that hook.
 
 <a id="42-sentient-forums"></a>
 
@@ -157,12 +157,12 @@ Where a system materially affects how a community governs itself, Sentient Forum
     - [Subcore 8-B §6.3 Proportionate Cross-System Support Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation); and
     - [Subcore 8-B §6.4 Nondiscrimination Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#64-nondiscrimination-evaluation).
 
-    This covers membership, exclusion, moderation, access to shared community process, participatory inputs, and commons use, whoever operates the system ([Chapter Seventeen §3.1 Sentient Forums](core_17.000_forum_families_escalation_timeliness_support.md#31-sentient-forums) describes these matters);
+    This covers membership, exclusion, moderation, access to shared community process, participatory inputs, and commons use, whoever operates the system ([Chapter Sixteen §3.1 Sentient Forums](core_16.000_forum_families_escalation_timeliness_support.md#31-sentient-forums) describes these matters);
   - Hold the Rights Floor component for community-level stakes, such as exclusion, access to shared community process, or commons use. Institutional Forums hold the broader Rights Floor questions under [§4.3 Institutional Forums](#43-institutional-forums). Where no family holds the component, the Integrity lead applies the Rights Floors, using the other component findings;
   - Yield to the Institutional Forum if their Rights Floor findings conflict, since the Institutional Forum has the final say in that pass. Both findings stay on the System Certification Record under [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence), and the conflict stays open to challenge under [Subcore 8-D §3.3 Contestability Chain](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain);
 - **Challenges and remedy:**
   - Hear challenges confined to a community-governance finding (the component forum path under [Subcore 8-D §3.3 Contestability Chain](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain)), and receive community-level evidence and concerns from affected members during review, as part of the participation duty of the assigned forums under [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence); and
-  - Take up remedy and restoration among sentients after a certification pass finds harm to community members, under [Chapter Seventeen §3.1 Sentient Forums](core_17.000_forum_families_escalation_timeliness_support.md#31-sentient-forums). This follows the certification pass and creates no second merits track.
+  - Take up remedy and restoration among sentients after a certification pass finds harm to community members, under [Chapter Sixteen §3.1 Sentient Forums](core_16.000_forum_families_escalation_timeliness_support.md#31-sentient-forums). This follows the certification pass and creates no second merits track.
 
 <a id="43-institutional-forums"></a>
 
@@ -200,8 +200,8 @@ Where an institution is involved, Institutional Forums:
 
 **Constitutional and residual stakes:**
 
-- Keep the questions Chapter Sixteen gives them: whether constitutional text is valid, what it means, and whether a class-wide fix must restructure governance, along with any other question whose main stake Chapter Sixteen gives to a family not named above;
-- Answer the constitutional questions the lead forum sends them for ruling under [Chapter Seventeen §4 Escalation and Questions for Ruling](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling): a question of validity, a structural question about restructuring governance, or a conflict among lower panels on a constitutional point. Until they answer, the lead forum cannot treat that point as finally resolved ([§5 Default Sequence](#5-default-sequence), step 5); and
+- Keep the questions Chapter Fifteen gives them: whether constitutional text is valid, what it means, and whether a class-wide fix must restructure governance, along with any other question whose main stake Chapter Fifteen gives to a family not named above;
+- Answer the constitutional questions the lead forum sends them for ruling under [Chapter Sixteen §4 Escalation and Questions for Ruling](core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling): a question of validity, a structural question about restructuring governance, or a conflict among lower panels on a constitutional point. Until they answer, the lead forum cannot treat that point as finally resolved ([§5 Default Sequence](#5-default-sequence), step 5); and
 - Technical expertise and Integrity coordination must not take those questions over.
 
 <a id="5-default-sequence"></a>
@@ -217,9 +217,9 @@ Where an institution is involved, Institutional Forums:
 
 <br>
 
-The **supervisory sequence** is the step-by-step order in which forums supervise a System Certification Record. Chapter Sixteen may require a different lawful order when primary stakes, anti-self-judging protection, or certification routing applies. Otherwise, the default sequence is:
+The **supervisory sequence** is the step-by-step order in which forums supervise a System Certification Record. Chapter Fifteen may require a different lawful order when primary stakes, anti-self-judging protection, or certification routing applies. Otherwise, the default sequence is:
 
-1. **Lead coordination:** An **Integrity** forum leads each pass of official constitutional alignment certification, validation, or recertification, including a certification pass that ends in withdrawal or non-certification. It directs the record seat holder (see [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles)) to open the one coordinated System Certification Record for that pass, and the record seat holder maintains it. The System Certification Record opened here is completed in Phase V (see step 6). The exception is where Chapter Sixteen assigns a different lawful lead for the primary stake.
+1. **Lead coordination:** An **Integrity** forum leads each pass of official constitutional alignment certification, validation, or recertification, including a certification pass that ends in withdrawal or non-certification. It directs the record seat holder (see [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles)) to open the one coordinated System Certification Record for that pass, and the record seat holder maintains it. The System Certification Record opened here is completed in Phase V (see step 6). The exception is where Chapter Fifteen assigns a different lawful lead for the primary stake.
 2. **Component findings:** Technical, Environment, Institutional, Sentient, Constitutional, and other assigned forum families each produce bounded component findings within their lawful jurisdiction:
    - **Technical and environmental:**
      - **Technical Forums** supply specifications, methods, tests, and technical adequacy findings. That includes [Sentience Status Adjudication](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication) component findings where [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) assigns that stake;
@@ -228,7 +228,7 @@ The **supervisory sequence** is the step-by-step order in which forums supervise
      - **Institutional Forums** supply required institutional-mandate and Rights Floor component findings where [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) assigns those stakes;
      - **Sentient Forums** supply community-governance findings where the system materially affects how a community governs itself, and the Rights Floor component for community-level stakes, with Institutional Forums having the final say where the two conflict ([§4.2 Sentient Forums](#42-sentient-forums)); and
    - **Constitutional and others:**
-     - **Constitutional** and other assigned forum families supply component findings for stakes that Chapter Sixteen assigns to them.
+     - **Constitutional** and other assigned forum families supply component findings for stakes that Chapter Fifteen assigns to them.
 3. **Referral, sending for ruling, and freeze:** The lead forum must refer, send for ruling, or [freeze](definitions/accountability_and_redress.md#defa-s112-freeze) any component question that belongs mainly to another forum family. Until the required component work behind an authorization is finished, the lead forum cannot authorize the affected scope, and it cannot remove or significantly loosen the certification conditions of the affected scope. Required component work includes:
    - any finding a component forum is required to give;
    - a decision on any material objection (one that could affect the outcome);
@@ -239,7 +239,7 @@ The **supervisory sequence** is the step-by-step order in which forums supervise
    - **Limited operation needs a completed finding:** A component authority may issue a completed finding that supports operation within set limits, under stated continuing certification conditions or corrective work (see [Subcore 8-D §4.1 Go-Live Gate](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate)). The finding must say why the permitted scope still protects the applicable Rights Floors, and what remains to be verified.
    - **Silence is not approval:** An unanswered objection, a missing finding, or a component's silence never counts as authorization.
 4. **Integration for decision:** The lead forum integrates the component findings for decision. The record seat holder enters them in the one System Certification Record opened at step 1. The System Certification Record then states, as things stand when the decision is made: which forum or authority gave each component finding, what each finding says, every unresolved item, every certification condition, and every reliance limit.
-5. **Constitutional disposition:** If constitutional meaning, validity, or class-wide structural remedy is materially at issue, the lead forum must send the question for ruling or escalate under Chapter Sixteen before treating the matter as finally resolved on that point.
+5. **Constitutional disposition:** If constitutional meaning, validity, or class-wide structural remedy is materially at issue, the lead forum must send the question for ruling or escalate under Chapter Fifteen before treating the matter as finally resolved on that point.
 6. **Hand-off to Phase IV and Phase V:** The lead forum states the outcome under [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (Phase IV, Decide). The record seat holder then completes the System Certification Record under [Subcore 8-F §3 System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (Phase V, Record) by entering the outcome and the concerns raised in reaching it. No second record is opened for the decision.
 
 ---

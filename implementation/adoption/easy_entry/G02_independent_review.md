@@ -7,7 +7,7 @@
 > **Corpus edition pin:** `SC-Corpus-2026.11.25`
 > **Status:** current
 >
-> This page is a **reader handbook**. It is **not** the Constitution itself and **cannot change** the core. **Pre-release.** Reading it is not [adopting this Constitution](../../../core_22.000_amendment_ratification.md#12-ratification-and-adoption). It does **not** override local, national, or international law ([Chapter Twenty-Three §7](../../../core_23.000_expansion_supremacy.md#7-relation-to-applicable-external-law)). It does not create a new legal type. It is not an official record of verified help or harm. If this page and the core disagree, the core wins.
+> This page is a **reader handbook**. It is **not** the Constitution itself and **cannot change** the core. **Pre-release.** Reading it is not [adopting this Constitution](../../../core_21.000_amendment_ratification.md#12-ratification-and-adoption). It does **not** override local, national, or international law ([Chapter Twenty-Two §7](../../../core_22.000_expansion_supremacy.md#7-relation-to-applicable-external-law)). It does not create a new legal type. It is not an official record of verified help or harm. If this page and the core disagree, the core wins.
 
 </details>
 
@@ -25,7 +25,7 @@ Someone with power over housing, care, pay, movement, or a system you depend on 
 - **Today:** The same team that shipped the cutoff is also the “appeals desk.”
 - **With this Constitution:** A claim that the hearing body is biased, captured, or in conflict must be able to leave that body. The crew that cooperates to run a system does not get to staff the only final review and call that independence.
 
-See: [Chapter Sixteen §6](../../../core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture).
+See: [Chapter Fifteen §6](../../../core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture).
 
 **A report waiting to be looked at is not already a verdict.**
 - **Today:** Once someone files, you are already “in the system,” and silence or refusal is treated as proof.
@@ -51,7 +51,7 @@ See: [Article XX](../../../core_04.030_rights_part_d.md#article-xx-comprehensibi
 
 - A promise that every complaint wins, or that the other side is always wrong.
 - A markdown working group that calls itself independent review ([Chapter Two §16.4](../../../core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization)).
-- Enforcement against a host or office that has not agreed to follow this Constitution ([Chapter Twenty-Four §5](../../../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority)).
+- Enforcement against a host or office that has not agreed to follow this Constitution ([Chapter Twenty-Three §5](../../../core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority)).
 
 ## If you want to look further
 

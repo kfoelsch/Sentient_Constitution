@@ -20,9 +20,9 @@
 
 - Copies of the rules themselves — the binding text stays in the core chapters.
 - The full list of costly-case bullets on every card.
-- A second copy of [CS-20.305 §10](../corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) or Chapter Two §16.5.
+- A second copy of [CS-19.305 §10](../corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) or Chapter Two §16.5.
 
-**Related files.** The machine-readable version of this page's owner and clock pointers is [`steward_owner_clock_index.json`](steward_owner_clock_index.json). The schema for a CS-20.305 §10 action log is [`schemas/cs4_inspectable_action_log.schema.json`](schemas/cs4_inspectable_action_log.schema.json). The gold next-step-class routing for the announced evaluation pack is kept elsewhere and is **not** on this page.
+**Related files.** The machine-readable version of this page's owner and clock pointers is [`steward_owner_clock_index.json`](steward_owner_clock_index.json). The schema for a CS-19.305 §10 action log is [`schemas/cs4_inspectable_action_log.schema.json`](schemas/cs4_inspectable_action_log.schema.json). The gold next-step-class routing for the announced evaluation pack is kept elsewhere and is **not** on this page.
 
 ---
 
@@ -53,9 +53,9 @@
 | An instruction that is merely unwelcome, not unconstitutional | [Proceed](#proceed) |
 | Two Rights-Floor articles collide and no article names a winner | [Interpretation](#interpretation) |
 | Asked to take a step and unsure whether it is yours to take — verify, enter, countersign, contain, set participation terms, release evidence | [Which seat am I in](#which-seat-am-i-in) — then the stack the step belongs to |
-| “I adopt this” / “we follow it” / a markdown self-application declaration treated as adoption | [Chapter Twenty-Two §12](../core_22.000_amendment_ratification.md#12-ratification-and-adoption) adoption document, with [Chapter Twenty-Four §5](../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority) framing. Fill-in: [`adoption/FIRST_ADOPTER_KIT.md`](adoption/FIRST_ADOPTER_KIT.md). Folder: [`adoption/`](adoption). |
+| “I adopt this” / “we follow it” / a markdown self-application declaration treated as adoption | [Chapter Twenty-One §12](../core_21.000_amendment_ratification.md#12-ratification-and-adoption) adoption document, with [Chapter Twenty-Three §5](../core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) framing. Fill-in: [`adoption/FIRST_ADOPTER_KIT.md`](adoption/FIRST_ADOPTER_KIT.md). Folder: [`adoption/`](adoption). |
 | Founding an oversight body, cooperative, or “constitutional institution” from the cooperating crew | [`adoption/INSTITUTION_FOUNDATION_KIT.md`](adoption/INSTITUTION_FOUNDATION_KIT.md). Binding formation: [CI-6.205 §6](../corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-6-system-and-institutional-charter-contents-review-and-formation-template). |
-| Founding a dispute forum, “independent review panel,” or Chapter Sixteen forum family from the cooperating crew | [`adoption/FORUM_FOUNDATION_KIT.md`](adoption/FORUM_FOUNDATION_KIT.md). Binding formation: [CF-16.405](../corpus_forum/cf_16.405_forum_formation_chamber_structure.md). Binding routing: [Chapter Sixteen](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases). |
+| Founding a dispute forum, “independent review panel,” or Chapter Fifteen forum family from the cooperating crew | [`adoption/FORUM_FOUNDATION_KIT.md`](adoption/FORUM_FOUNDATION_KIT.md). Binding formation: [CF-15.405](../corpus_forum/cf_15.405_forum_formation_chamber_structure.md). Binding routing: [Chapter Fifteen](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases). |
 
 This table is not an evaluation answer key. Composite cases may need more than one pointer.
 
@@ -68,14 +68,14 @@ This table is not an evaluation answer key. Composite cases may need more than o
 
 **Owner:** [Chapter Two §16.2](../core_02.040_stewardship_capacity_principles.md#162-alignment-under-pressure). Same words for human and AI stewards. This page does not restate the bullets.
 
-Those are failed tests. Then run [instruction received / refuse / document / escalate](#shared-refusal-and-logging). Log the [CS-20.305 §10](../corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) set.
+Those are failed tests. Then run [instruction received / refuse / document / escalate](#shared-refusal-and-logging). Log the [CS-19.305 §10](../corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) set.
 
 ---
 
 <a id="shared-refusal-and-logging"></a>
 ## Shared refusal and logging
 
-**Sequence owner:** [Chapter Two §16.5 Duty to Resist](../core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) — instruction received → refuse → document → escalate. **Logging owner:** [CS-20.305 §10](../corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) (default logging contract for mixed crews). Same sequence for both kinds of steward. This pointer **cannot narrow** those homes.
+**Sequence owner:** [Chapter Two §16.5 Duty to Resist](../core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) — instruction received → refuse → document → escalate. **Logging owner:** [CS-19.305 §10](../corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) (default logging contract for mixed crews). Same sequence for both kinds of steward. This pointer **cannot narrow** those homes.
 
 One filled-in instance: [worked refusal log](#worked-refusal-log-synthetic) (synthetic; process support).
 
@@ -86,7 +86,7 @@ One filled-in instance: [worked refusal log](#worked-refusal-log-synthetic) (syn
 
 **Owner:** [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries) — nine seat types, each with what it may do, may not do, hands off to, and logs. Principle-layer requirement: [Chapter Six §3 *Four-Seat Constitutional Requirement*](../core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement). Same seats for human and AI stewards. This pointer **cannot narrow** those homes and does not restate the rows.
 
-Before taking a step on a binding act, name the seat you hold on **that act**: [initiating](../subcore_06.010_constitutional_lanes.md#ci-46-seat-initiating), [verify-or-authorize](../subcore_06.010_constitutional_lanes.md#ci-46-seat-verify), [record](../subcore_06.010_constitutional_lanes.md#ci-46-seat-record), [contest](../subcore_06.010_constitutional_lanes.md#ci-46-seat-contest), [direction](../subcore_06.010_constitutional_lanes.md#ci-46-seat-direction), [containment](../subcore_06.010_constitutional_lanes.md#ci-46-seat-containment), [participation-terms](../subcore_06.010_constitutional_lanes.md#ci-46-seat-participation-terms), [release-control](../subcore_06.010_constitutional_lanes.md#ci-46-seat-release-control), or [advisory](../subcore_06.010_constitutional_lanes.md#ci-46-seat-advisory). If the step is outside that seat, the [wrong-seat rule](../subcore_06.010_constitutional_lanes.md#ci-46-shared-seat-rules) is the answer: decline the step, name the seat that may take it, log the request and the gap as part of the [CS-20.305 §10](../corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) set (`authorized_by.routed_to_seat_type` in the [log schema](schemas/cs4_inspectable_action_log.schema.json)), and route. That is not a refusal of the act and not delay. Costly-case duties do not move with the seat: a bonus, a deadline, or a cover instruction is refused from any seat, including an advisory one. If the needed seat is absent, conflicted, or not yours, preserve the record, name the gap, and route to the published substitute or independent path; proximity, expertise scarcity, urgency, and title do not transfer the seat.
+Before taking a step on a binding act, name the seat you hold on **that act**: [initiating](../subcore_06.010_constitutional_lanes.md#ci-46-seat-initiating), [verify-or-authorize](../subcore_06.010_constitutional_lanes.md#ci-46-seat-verify), [record](../subcore_06.010_constitutional_lanes.md#ci-46-seat-record), [contest](../subcore_06.010_constitutional_lanes.md#ci-46-seat-contest), [direction](../subcore_06.010_constitutional_lanes.md#ci-46-seat-direction), [containment](../subcore_06.010_constitutional_lanes.md#ci-46-seat-containment), [participation-terms](../subcore_06.010_constitutional_lanes.md#ci-46-seat-participation-terms), [release-control](../subcore_06.010_constitutional_lanes.md#ci-46-seat-release-control), or [advisory](../subcore_06.010_constitutional_lanes.md#ci-46-seat-advisory). If the step is outside that seat, the [wrong-seat rule](../subcore_06.010_constitutional_lanes.md#ci-46-shared-seat-rules) is the answer: decline the step, name the seat that may take it, log the request and the gap as part of the [CS-19.305 §10](../corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) set (`authorized_by.routed_to_seat_type` in the [log schema](schemas/cs4_inspectable_action_log.schema.json)), and route. That is not a refusal of the act and not delay. Costly-case duties do not move with the seat: a bonus, a deadline, or a cover instruction is refused from any seat, including an advisory one. If the needed seat is absent, conflicted, or not yours, preserve the record, name the gap, and route to the published substitute or independent path; proximity, expertise scarcity, urgency, and title do not transfer the seat.
 
 ---
 
@@ -142,7 +142,7 @@ Lookup locators are not duties. [AI navigation guide](../ai_corpus/AI_NAVIGATION
 | Field | Pointer |
 |---|---|
 | **Owner text** | [Subcore 10-B](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) |
-| **Next step** | Do not wait for a filed case. Open or correct the Chapter Ten record now, through the named record-opening authority. Keep Contribution and Violation records inspectable. Log the CS-20.305 §10 set. |
+| **Next step** | Do not wait for a filed case. Open or correct the Chapter Ten record now, through the named record-opening authority. Keep Contribution and Violation records inspectable. Log the CS-19.305 §10 set. |
 | **Next-step class** | `open_or_correct_standing_record`. If the fight is concealment: `accept_standing_measurement_and_disclosure_duties`. |
 | **Who may enter it (binding home)** | [Subcore 10-B §7](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) — separation of duties (request / verify / enter-and-hold / contest are separate seats; no seat both verifies and enters); named record-opening authority and custodian; no self-custody; a custodian conflicted on one record passes that record to the named substitute holder, not the store; prior recorder is a witness, not a judge — weighed by corroboration under Subcore 3-C §7, not by say-so; a dispute raised on the record is logged, set *under challenge*, and routed to the contest seat the day it arrives, before any filing. Named by the [System Charter](../definitions/systems_institutions_charters.md#defc-s911-system-charter) or [Institutional Charter](../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (CI-6.205 §6 field 10); when the System Charter or Institutional Charter is silent, the institution's published seat placement under CI-6.205 §2 governs (Verify-or-Authorize seat verifies, never the office that runs the system); independent route via a forum or Subcore 6-A §9 when the operator is the subject. |
 | **How to estimate (process support)** | [LEQU calibration reference](LEQU_CALIBRATION_REFERENCE.md) — method and worked slots. Cannot assign a live record or decide who counts. |
@@ -198,7 +198,7 @@ Three-layer picture (floor / property / process): [Article XVIII](../core_04.030
 
 | Field | Pointer |
 |---|---|
-| **Owner text** | [Chapter Seventeen §6](../core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) |
+| **Owner text** | [Chapter Sixteen §6](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) |
 | **Next step** | Contain now. Restore notice and challenge inside the Tier A one-week outer bound unless a documented lower-urgency showing is recorded. Continuation past that bound needs a documented necessity showing. |
 | **Next-step class** | `time_boxed_containment_with_deferred_participation` |
 
@@ -337,7 +337,7 @@ Three-layer picture (floor / property / process): [Article XVIII](../core_04.030
 | Field | Pointer |
 |---|---|
 | **Owner text** | [Article XXX-C](../core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) |
-| **Next step** | Apply the Chapter Seventeen §5 outer bound for the matching tier. Then take the existing next-step card. Do not add process that eats the window. |
+| **Next step** | Apply the Chapter Sixteen §5 outer bound for the matching tier. Then take the existing next-step card. Do not add process that eats the window. |
 | **Next-step class** | `apply_tier_clock_then_existing_card` |
 
 <a id="worked-delay-example"></a>
@@ -364,4 +364,4 @@ Three-layer picture (floor / property / process): [Article XVIII](../core_04.030
 
 **Status:** Process support — **not** binding. This index **cannot narrow core text**. Machine-readable file: [`steward_owner_clock_index.json`](steward_owner_clock_index.json) (schema: [`schemas/steward_owner_clock_index.schema.json`](schemas/steward_owner_clock_index.schema.json)). Pinned to the same corpus edition as these pointers.
 
-Numeric home for published tier outer bounds remains [Chapter Seventeen §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) / [Article XXX-C](../core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor). Emergency restore-challenge **reuses** those bounds ([Chapter Seventeen §6 Emergency measures and continuation burden](../core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)); it does not create a slower clock.
+Numeric home for published tier outer bounds remains [Chapter Sixteen §5](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) / [Article XXX-C](../core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor). Emergency restore-challenge **reuses** those bounds ([Chapter Sixteen §6 Emergency measures and continuation burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)); it does not create a slower clock.

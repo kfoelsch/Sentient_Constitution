@@ -31,11 +31,11 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Twenty §8 Continuity of Public Functions and Handover](../core_20.000_governance.md#8-continuity-of-public-functions-and-handover) (20.000 §8) (*funding cycle of public institutions*).
+- Canonical owner: [Chapter Nineteen §8 Continuity of Public Functions and Handover](../core_19.000_governance.md#8-continuity-of-public-functions-and-handover) (19.000 §8) (*funding cycle of public institutions*).
 - Cluster component: none.
 - Read with:
   - [Chapter Seven §4 Protected Funding](../core_07.000_independent_bodies.md#4-protected-funding) (7.000 §4), and
-  - [Subcore 20-G Public Function Handover](../subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover).
+  - [Subcore 19-G Public Function Handover](../subcore_19.070_public_function_handover.md#subcore-19-g-public-function-handover).
 
 </details>
 
@@ -53,7 +53,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
     - the amount of any funding floor or reserve, which [Chapter Seven §4 Protected Funding](../core_07.000_independent_bodies.md#4-protected-funding) and adopted text set —
     those sit under their own homes, not under this entry.
   - **Depends on:** none.
-  - The rule is stated in [Chapter Twenty §8 Continuity of Public Functions and Handover](../core_20.000_governance.md#8-continuity-of-public-functions-and-handover); this entry is the Chapter Three meaning only.
+  - The rule is stated in [Chapter Nineteen §8 Continuity of Public Functions and Handover](../core_19.000_governance.md#8-continuity-of-public-functions-and-handover); this entry is the Chapter Three meaning only.
 <a id="funding-cycle-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -124,7 +124,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
 - Cluster component: none.
 - Read with:
   - [Chapter Seven §5 Emergency Capacity and Surge](../core_07.000_independent_bodies.md#5-emergency-capacity-and-surge) (7.000 §5), and
-  - [Subcore 20-G §4 Starting a Handover](../subcore_20.070_public_function_handover.md#4-starting-a-handover).
+  - [Subcore 19-G §4 Starting a Handover](../subcore_19.070_public_function_handover.md#4-starting-a-handover).
 
 </details>
 
@@ -292,7 +292,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Principles: [Chapter Two §12.3 Minimization of Avoidable Burden](../core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3), [12. Constitutional Collision Resolution Process](../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (tradeoff principles).
-- Owner floor: [Chapter Twenty §5](../core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) (20.000 §5).
+- Owner floor: [Chapter Nineteen §5](../core_19.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) (19.000 §5).
 - Cluster component: [the dependent cluster *Proportionality, Necessity, Feasibility, Avoidable Burden, Burden-Reduction Duty, Constitutional Efficiency, Harm Minimization (Tradeoff Selection), and Productive Capacity*](harm_and_proportionality.md#defa-i7-proportionality)
 - Read with:
   - Capacity and burden:

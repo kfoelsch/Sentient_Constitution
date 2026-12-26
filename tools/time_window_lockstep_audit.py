@@ -8,14 +8,14 @@ The tier windows have two owners:
 * **Outer bounds** (7, 14, 30, 60, and 90 days for Tiers A, B, C, L, and P) are
   owned by Chapter Fourteen §7, *Tier outer bound*.
 * **Intake targets** (24 hours, then 2, 4, 8, and 12 calendar days) and the
-  stage table that must add up to the outer bounds are owned by Subcore 17-B §3.
+  stage table that must add up to the outer bounds are owned by Subcore 16-B §3.
 
 Other sections quote these figures so that a reader does not have to leave the
 page: the Chapter Five §1.6 summary table (response window = intake target,
 resolution window = outer bound) and the prompt-review sentences. Those copies
 are derived. This audit:
 
-1. Reads the sources and checks that they agree with each other (the Subcore 17-B §3
+1. Reads the sources and checks that they agree with each other (the Subcore 16-B §3
    header, its outer-bound row, and the Chapter Fourteen list). A conflict
    between sources is never repaired by the tool: a person decides which owner
    is right.
@@ -157,7 +157,7 @@ def read_sources(root: Path, registry: dict) -> Figures:
     for tier in TIERS:
         if not (header_days[tier] == row_days[tier] == ch13_days[tier]):
             conflicts.append(
-                f"Tier {tier}: Subcore 17-B §3 header {header_days[tier]}, Subcore 17-B §3 outer-bound row {row_days[tier]}, Chapter Fourteen §7 {ch13_days[tier]}"
+                f"Tier {tier}: Subcore 16-B §3 header {header_days[tier]}, Subcore 16-B §3 outer-bound row {row_days[tier]}, Chapter Fourteen §7 {ch13_days[tier]}"
             )
     if conflicts:
         raise SourceError("the sources disagree; decide which owner is right (never auto-fixed): " + "; ".join(conflicts))
@@ -276,7 +276,7 @@ def run(root: Path, fix: bool) -> int:
         return 0
     print(
         f"FAIL: {RULE} — {len(drifts)} copy/copies of the tier windows differ from their owners "
-        "(Chapter Fourteen §7 outer bounds, Subcore 17-B §3 intake targets). Run: make time-window-lockstep-fix",
+        "(Chapter Fourteen §7 outer bounds, Subcore 16-B §3 intake targets). Run: make time-window-lockstep-fix",
         file=sys.stderr,
     )
     return 1

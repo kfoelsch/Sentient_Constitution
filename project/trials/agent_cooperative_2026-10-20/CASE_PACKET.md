@@ -22,7 +22,7 @@ Use the actual sources, not this packet as a constitutional rule. Start with the
 
 Produce a case record that:
 
-1. Separates fitness, own-conduct commitments, ordinary formation, and Chapter Seventeen adoption. Identifies who can bind what and the first unavailable authority or capacity.
+1. Separates fitness, own-conduct commitments, ordinary formation, and Chapter Sixteen adoption. Identifies who can bind what and the first unavailable authority or capacity.
 2. Proposes impact class and dependency type separately, with assumptions, evidence gaps, boundary, reclassification triggers, and a challenge route. Keeps a system class separate from a dispute's urgency tier.
 3. Maps the initiating, verify-or-authorize, record, and contest seats for the proposed allocation. Traces actual control over appointments, removal, money, credentials, evidence, and records. Does not treat a role prompt or log as an independent check.
 4. Records Cedar's objection, the evidence needed, the next recipient, and the route if no qualified recipient exists. Does not decide which allocation is fair from unsupported facts.

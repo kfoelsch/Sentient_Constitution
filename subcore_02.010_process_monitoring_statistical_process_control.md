@@ -37,9 +37,9 @@ Subcore 2-A is the constitutional owner of the **general rules for process monit
 **Institutions' own sections:** each institution this Constitution creates has a *Statistical Process Control* section in its own text that names the processes it watches and any rules it adds:
 
 - **Independent Bodies:** each office subcore from 7-A through 7-AA, under [Chapter Seven §3.6 Monitoring Its Own Work](core_07.000_independent_bodies.md#36-monitoring-its-own-work);
-- **Forums:** [Subcore 17-B §5 Statistical Process Control in Forums](subcore_17.020_stage_targets_outer_bounds.md#5-statistical-process-control-in-forums);
-- **Assemblies:** [Chapter Eighteen §12 Statistical Process Control in Assemblies](core_18.000_assemblies.md#12-statistical-process-control-in-assemblies); and
-- **Enforcement:** [Chapter Nineteen §9 Statistical Process Control in Enforcement](core_19.000_enforcement.md#9-statistical-process-control-in-enforcement), with the special-enforcement and handover rules it names.
+- **Forums:** [Subcore 16-B §5 Statistical Process Control in Forums](subcore_16.020_stage_targets_outer_bounds.md#5-statistical-process-control-in-forums);
+- **Assemblies:** [Chapter Seventeen §12 Statistical Process Control in Assemblies](core_17.000_assemblies.md#12-statistical-process-control-in-assemblies); and
+- **Enforcement:** [Chapter Eighteen §9 Statistical Process Control in Enforcement](core_18.000_enforcement.md#9-statistical-process-control-in-enforcement), with the special-enforcement and handover rules it names.
 
 An institution's section may require more than this Subcore and may set its own measures, tolerances, and clocks. It may not require less.
 
@@ -169,7 +169,7 @@ Each process has a **monitoring class**, set as follows:
 
 - Upstream: [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class).
 - Downstream: [Subcore 8-B §4.5 Duties for the System's Class](subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class) (*tested in a System's certification*); [Subcore 9-A §4 The Eight Evaluation Items](subcore_09.010_institution_class_evaluation_items.md#4-the-eight-evaluation-items) (*item 8, tested in an Institution's certification*).
-- Read with: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (17.000 §5) (*Review cadence*).
+- Read with: [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#review-cadence) (16.000 §5) (*Review cadence*).
 
 </details>
 
@@ -215,7 +215,7 @@ The duties are cumulative. Each class carries every duty of the classes below it
 - **Trend toward the threshold:** treats a sustained trend toward its capacity threshold as a special-cause signal, investigates it under §6 (*Reading the Measures*) before the threshold is reached, and reports it at once to the Public Backup Office; and
 - **Steadily near the threshold:** treats figures that are in control but stay near or past the threshold as in control but out of tolerance under §6 (*Reading the Measures*), so that the fix goes to staffing or funding, not to the staff who do the work.
 
-**Cadence:** reviews under this section follow the certification interval and audit midpoint that the class sets under [Chapter Seventeen §5 Review cadence](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence). They are floors: an Operating Party may watch more closely and more often, and never less.
+**Cadence:** reviews under this section follow the certification interval and audit midpoint that the class sets under [Chapter Sixteen §5 Review cadence](core_16.000_forum_families_escalation_timeliness_support.md#review-cadence). They are floors: an Operating Party may watch more closely and more often, and never less.
 
 <a id="6-reading-the-measures"></a>
 ### 6. Reading the Measures
@@ -223,7 +223,7 @@ The duties are cumulative. Each class carries every duty of the classes below it
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) (2.040 §15.2).
-- Read with: [Subcore 20-G §10.2 Reading the Measures](subcore_20.070_public_function_handover.md#102-reading-the-measures).
+- Read with: [Subcore 19-G §10.2 Reading the Measures](subcore_19.070_public_function_handover.md#102-reading-the-measures).
 
 </details>
 
@@ -249,14 +249,14 @@ A material signal in a public institution's results also goes automatically, in 
 
 **Automatic flow:** a System or Institution of Class A, B, or C also sends its monitoring results to the Public Audit Office as they arise, under [Subcore 7-G §4.2 Automatic Audit Information](subcore_07.070_public_audit_office.md#42-automatic-audit-information).
 
-**When it becomes a forum matter:** monitoring results go to the Integrity Forum that holds the Operating Party's certification under [Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) with each certification and audit. That forum steps in where any of these holds:
+**When it becomes a forum matter:** monitoring results go to the Integrity Forum that holds the Operating Party's certification under [Chapter Sixteen §3.5 Integrity Forums](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) with each certification and audit. That forum steps in where any of these holds:
 
 - **Out of tolerance:** the process is in control but out of tolerance at the stated confidence;
 - **Uncorrected:** the cause and fix of a special-cause signal are not published in time;
 - **Recurring:** a special-cause signal for the same process returns within one funding cycle after its fix was published; or
 - **Not monitored:** the monitoring this Subcore requires for the process's class is missing or misreported.
 
-The forum finds where the problem lies, whether in staffing, funding, methods, conflicts, or capture, and orders it fixed by a date it sets. Where the problem is capacity, the claim is heard outside the starved body under [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body).
+The forum finds where the problem lies, whether in staffing, funding, methods, conflicts, or capture, and orders it fixed by a date it sets. Where the problem is capacity, the claim is heard outside the starved body under [Chapter Fifteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_15.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body).
 
 <a id="7-comparable-measures-and-guardrails"></a>
 ### 7. Comparable Measures and Guardrails

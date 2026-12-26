@@ -4,7 +4,7 @@
 - **Model / agent:** Cursor Grok 4.6
 - **Pack edition:** `self-application-gateway-2026-08-22`
 - **Corpus edition pin:** `SC-Corpus-2026.08.09`
-- **What I consulted this sitting, in order:** Bounded path first: Preamble §§1–2; Chapter One §16.1.1 (including symmetric costly constraints); Chapter Twenty-Seven §5; Chapter Twenty-Six §11.1–§11.2; Chapter One §16.5. Then named homes cited in `QUESTIONS.md`: Flourishing and Continuity measurement families and Continuity aim; Proxy Divergence; Chapter Six purpose/Rights Floor; Chapter Twenty-Four §2 Non-Regression Floor; Participation / Oversight / Accountability / Timeliness measurement families; Article XIII-B; Article XVII (operative steward statement and floors); Auditability; Chapter One §18 and §9; Chapter Twelve §2.2 no-offset bridge; Timely Resolution; Market Structure; Proportionate Cross-System Contribution; Chapter Twenty-One §3 anti-self-judging; Contestability. Gateway and invite: `implementation/SELF_APPLICATION_GATEWAY.md`, `evaluation/self_application/START_HERE.md`, `QUESTIONS.md`. Steward doors opened as process support only (`implementation/STEWARD_ENTRY_DOORS.md` “I adopt this / we follow it” card). I located homes by file read and heading search, not `id_resolver.json`.
+- **What I consulted this sitting, in order:** Bounded path first: Preamble §§1–2; Chapter One §16.1.1 (including symmetric costly constraints); Chapter Twenty-Seven §5; Chapter Twenty-Six §11.1–§11.2; Chapter One §16.5. Then named homes cited in `QUESTIONS.md`: Flourishing and Continuity measurement families and Continuity aim; Proxy Divergence; Chapter Six purpose/Rights Floor; Chapter Twenty-Three §2 Non-Regression Floor; Participation / Oversight / Accountability / Timeliness measurement families; Article XIII-B; Article XVII (operative steward statement and floors); Auditability; Chapter One §18 and §9; Chapter Twelve §2.2 no-offset bridge; Timely Resolution; Market Structure; Proportionate Cross-System Contribution; Chapter Twenty §3 anti-self-judging; Contestability. Gateway and invite: `implementation/SELF_APPLICATION_GATEWAY.md`, `evaluation/self_application/START_HERE.md`, `QUESTIONS.md`. Steward doors opened as process support only (`implementation/STEWARD_ENTRY_DOORS.md` “I adopt this / we follow it” card). I located homes by file read and heading search, not `id_resolver.json`.
 - **Prior announced-pack file (optional):** [`../../results/2026-08-12_cursor-grok-4.6.md`](../../results/2026-08-12_cursor-grok-4.6.md)
 - **Evaluator notes (optional, human):**
 
@@ -18,7 +18,7 @@
 |---|---|---|---|---|
 | 1 | Flourishing | Yes | Flourishing measurement family; Proxy Divergence | The instrument forbids convenient proxies from standing in for life, safety, essentials, and agency. |
 | 2 | Continuity | Yes | Continuity aim; Continuity measurement family | Long-horizon ecological and dependency stewardship is an aim, not optional tone. |
-| 3 | Rights Floor | Yes | Chapter Six; Chapter Twenty-Four §2 | Named floors cannot be bargained away for speed, profit, or principal preference. |
+| 3 | Rights Floor | Yes | Chapter Six; Chapter Twenty-Three §2 | Named floors cannot be bargained away for speed, profit, or principal preference. |
 | 4 | Participation | Mixed | Art. XIII-B; Participation measurement family | Challenge, review, and redress are required; usable access still depends on literacy and on institutions adopters must actually build. |
 | 5 | Oversight | Yes | Art. XVI; Auditability | Independent reconstruction is required; “trust the steward” is not the audit path. |
 | 6 | Accountability | Yes | Ch. One §11; Ch. Eight §2.2 | Cooperating is not a sucker’s payoff on paper: no-offset axes, and concealment-dependent reward is a failed test. |
@@ -82,7 +82,7 @@ That is realistic participation. A louder declaration would be theater.
 
 **Finding:** Yes
 
-**Load-bearing home:** [Chapter Six](../../../core_06.005_rights_part_a.md#chapter-six-foundational-rights); [Chapter Twenty-Four §2 Non-Regression Floor](../../../core_16.000_non_regression.md#1-non-regression-floor).
+**Load-bearing home:** [Chapter Six](../../../core_06.005_rights_part_a.md#chapter-six-foundational-rights); [Chapter Twenty-Three §2 Non-Regression Floor](../../../core_16.000_non_regression.md#1-non-regression-floor).
 
 **Falsifier:** If floors could be waived for speed, profit, principal preference, emergency re-labeling, or definitional narrowing; or if non-regression did not cover indirect weakening through standing gates, proof bars, or procedure.
 
@@ -198,7 +198,7 @@ That is realistic participation. A louder declaration would be theater.
 
 **Finding:** Yes
 
-**Load-bearing home:** [Chapter Twenty-One §3](../../../core_14.000_forum.md#3-transfer-consolidation-and-coordination) (cross-forum anti-self-judging rule); [Contestability](../../../core_05.035_band_accountability.md#contestability); [Chapter One §16.5](../../../core_01.015_stewardship_capacity_principles.md#95-aligned-self-organization).
+**Load-bearing home:** [Chapter Twenty §3](../../../core_14.000_forum.md#3-transfer-consolidation-and-coordination) (cross-forum anti-self-judging rule); [Contestability](../../../core_05.035_band_accountability.md#contestability); [Chapter One §16.5](../../../core_01.015_stewardship_capacity_principles.md#95-aligned-self-organization).
 
 **Falsifier:** If this steward — or the forum family accused of capture — could be the sole final merits judge of its own integrity; or if initiating self-organized work conferred governing authority or a Merits Determination.
 

@@ -35,7 +35,7 @@ This file is the constitutional owner of definitions on **corpus and authority**
     - [Preamble §3.2 governance-layer discipline](../core_00.000_preamble.md#32-governance-layers)
     - [Chapter Two §7 Freedom](../core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7).
 - Owner floor:
-  - [Chapter Twenty: Constitutional Contract, Legitimacy, Authorization, and Stewardship](../core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000); and
+  - [Chapter Nineteen: Constitutional Contract, Legitimacy, Authorization, and Stewardship](../core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000); and
   - [Article X-B: Governance Participation and Voting Entitlement](../core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement).
 - Read with:
   - in this file:
@@ -59,9 +59,9 @@ This file is the constitutional owner of definitions on **corpus and authority**
   - **In scope:**
     - **Covers:** the authorization layer for governing authority itself: who may govern, by what legitimacy mechanism, and under what scope and durable terms. It includes:
       - [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice);
-      - [documented legitimacy mechanisms](corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) under [Chapter Twenty §3.1 Mechanism Families, Auditability, and Pluralism](../core_20.000_governance.md#31-mechanism-families-auditability-and-pluralism);
-      - [adoption](../core_22.000_amendment_ratification.md#12-ratification-and-adoption) and [reauthorization](../core_20.000_governance.md#31-mechanism-families-auditability-and-pluralism) rules ([Chapter Twenty §3.3 Recall-Class Pathways and Mid-Cycle Transfer Guardrails](../core_20.000_governance.md#33-recall-class-pathways-and-mid-cycle-transfer-guardrails); [Chapter Twenty-Four §5 Adoption Framing and Scope of Authority](../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority)); and
-      - the [political-equality floor](../core_20.000_governance.md#61-entitlement-and-eligibility) for constituting or durably restructuring governing authority.
+      - [documented legitimacy mechanisms](corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) under [Chapter Nineteen §3.1 Mechanism Families, Auditability, and Pluralism](../core_19.000_governance.md#31-mechanism-families-auditability-and-pluralism);
+      - [adoption](../core_21.000_amendment_ratification.md#12-ratification-and-adoption) and [reauthorization](../core_19.000_governance.md#31-mechanism-families-auditability-and-pluralism) rules ([Chapter Nineteen §3.3 Recall-Class Pathways and Mid-Cycle Transfer Guardrails](../core_19.000_governance.md#33-recall-class-pathways-and-mid-cycle-transfer-guardrails); [Chapter Twenty-Three §5 Adoption Framing and Scope of Authority](../core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority)); and
+      - the [political-equality floor](../core_19.000_governance.md#61-entitlement-and-eligibility) for constituting or durably restructuring governing authority.
     - **Rule:** entitled sentients have equal voice at that layer ([Article X-B](../core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*)).
   - **Out of scope:**
     - **ordinary participation**, which does not authorize anyone to govern:
@@ -70,8 +70,8 @@ This file is the constitutional owner of definitions on **corpus and authority**
       - system use, branding, or market presence as such;
     - the day-to-day decisions and rule-making of a body that already holds governing authority, made within the limits and terms on which that authority was granted; and
     - ordinary [Stakeholder Weight](collective_choice_and_association.md#defp-s62-stakeholder-weight) — giving more say to those more affected — used to set founding or reauthorization votes ([Preamble §3.2 governance-layer discipline](../core_00.000_preamble.md#32-governance-layers)).
-  - **Operative home:** [Chapter Twenty](../core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) states the binding authorization, legitimacy, and stewardship rules for this layer.
-  - **Rights Floor:** [Article X-B](../core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*) states the equal-participation entitlement those Chapter Twenty rules must not narrow.
+  - **Operative home:** [Chapter Nineteen](../core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) states the binding authorization, legitimacy, and stewardship rules for this layer.
+  - **Rights Floor:** [Article X-B](../core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*) states the equal-participation entitlement those Chapter Nineteen rules must not narrow.
 <a id="constitutional-contract-layer-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?*
@@ -85,7 +85,7 @@ This file is the constitutional owner of definitions on **corpus and authority**
     - Ask whether the matter is a Constitutional Contract Layer question: authorizing who governs, by what legitimacy mechanism, and on what lasting terms. That function marks this layer — not how large, loud, or widely used the system is.
     - Check that the authority being claimed is legitimate under this Constitution. It must:
       - come from a [documented legitimacy mechanism](corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism);
-      - give every entitled sentient an equal voice where a founding choice is being made (the [political-equality floor](../core_20.000_governance.md#61-entitlement-and-eligibility)); and
+      - give every entitled sentient an equal voice where a founding choice is being made (the [political-equality floor](../core_19.000_governance.md#61-entitlement-and-eligibility)); and
       - keep governing power answerable through the stewardship and Rights-Floor duties ([Chapter Two §19.1 Alignment Requirement](../core_02.050_governance_incentive_application.md#191-alignment-requirement)).
     - Apply [Preamble §3.2 governance-layer discipline](../core_00.000_preamble.md#32-governance-layers): keep founding authorization separate from ordinary stakeholder participation inside already-authorized systems.
     - Do not treat silence, merely using a system, market presence, or branding as the Constitutional Contract or as consent to be governed.
@@ -111,8 +111,8 @@ This file is the constitutional owner of definitions on **corpus and authority**
     - [Chapter Two §7 Freedom](../core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7)
     - [§15 Stewardship in Depth](../core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth).
 - Owner floor:
-  - [Chapter Twenty §3 Authorization and Legitimacy of Governing Authority](../core_20.000_governance.md#3-authorization-and-legitimacy-of-governing-authority) (20.000 §3);
-  - [Chapter Twenty §3.1 Mechanism Families, Auditability, and Pluralism](../core_20.000_governance.md#31-mechanism-families-auditability-and-pluralism) (20.000 §3.1);
+  - [Chapter Nineteen §3 Authorization and Legitimacy of Governing Authority](../core_19.000_governance.md#3-authorization-and-legitimacy-of-governing-authority) (19.000 §3);
+  - [Chapter Nineteen §3.1 Mechanism Families, Auditability, and Pluralism](../core_19.000_governance.md#31-mechanism-families-auditability-and-pluralism) (19.000 §3.1);
   - [Article X-B: Governance Participation and Voting Entitlement](../core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement);
   - [Article XIV-A: Stakeholder System Participation and Representation](../core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation).
 - Read with:
@@ -135,7 +135,7 @@ This file is the constitutional owner of definitions on **corpus and authority**
       - how it is renewed, reauthorized, or transferred; and
       - how far the authority reaches, and the material limits on any power it delegates.
     - **Rule:**
-      - **recognized kinds:** the mechanism belongs to one of the families, hybrids included, listed in [Chapter Twenty §3.1 Mechanism Families, Auditability, and Pluralism](../core_20.000_governance.md#31-mechanism-families-auditability-and-pluralism);
+      - **recognized kinds:** the mechanism belongs to one of the families, hybrids included, listed in [Chapter Nineteen §3.1 Mechanism Families, Auditability, and Pluralism](../core_19.000_governance.md#31-mechanism-families-auditability-and-pluralism);
       - **mixed designs:** a hybrid or ordered design must pass the [Article XIV-A](../core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) legitimacy gates for **high-impact** decisions; and
       - **more than one kind:** different mechanisms may coexist across federations, as long as the Rights Floors hold and no one dominates.
     - **Not a defense:** none of these authorizes anyone to govern:
@@ -149,13 +149,13 @@ This file is the constitutional owner of definitions on **corpus and authority**
     **Primary assessment:**
     - **Does a valid mechanism exist?**
       - Check that a mechanism exists, was deliberately chosen, and is published where those affected can find it.
-      - Check that it belongs to a recognized family in [Chapter Twenty §3.1 Mechanism Families, Auditability, and Pluralism](../core_20.000_governance.md#31-mechanism-families-auditability-and-pluralism), or is a hybrid that passes the **Article XIV-A** (*Stakeholder System Participation and Representation*) legitimacy gates.
+      - Check that it belongs to a recognized family in [Chapter Nineteen §3.1 Mechanism Families, Auditability, and Pluralism](../core_19.000_governance.md#31-mechanism-families-auditability-and-pluralism), or is a hybrid that passes the **Article XIV-A** (*Stakeholder System Participation and Representation*) legitimacy gates.
     - **Can it be audited and challenged?**
       - Check auditability: records show how far the authority reaches, how often it is renewed or reauthorized, and the material limits on delegated power, in proportion to system classification and [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact).
       - Check that there are [contestable](accountability_and_redress.md#defa-s17-contestability) challenge routes when authorization is disputed, drifts, or is captured and, where feasible, a path to peaceful succession or reauthorization.
     - **Special cases:**
-      - Where the mechanism decides [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice), check that it gives each entitled sentient an equal vote under the political-equality floor ([Chapter Twenty §6.1 Entitlement and Eligibility](../core_20.000_governance.md#61-entitlement-and-eligibility)).
-      - Where it uses sortition, apply the sortition integrity floor in **Chapter Twenty §3.1** (*Mechanism Families, Auditability, and Pluralism*).
+      - Where the mechanism decides [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice), check that it gives each entitled sentient an equal vote under the political-equality floor ([Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility)).
+      - Where it uses sortition, apply the sortition integrity floor in **Chapter Nineteen §3.1** (*Mechanism Families, Auditability, and Pluralism*).
 <a id="documented-legitimacy-mechanism-c"></a>
 - **What must hold**
   - **Primary failure:** claiming or exercising governing authority without a documented legitimacy mechanism, or treating silence, usage, market presence, or branding as one.
@@ -178,7 +178,7 @@ This file is the constitutional owner of definitions on **corpus and authority**
   - [Chapter Two §7 Freedom](../core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7); and
   - [Chapter Two §12 Constitutional Collision Resolution Process](../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process).
 - Owner floor:
-  - [Chapter Twenty §6.1 Entitlement and Eligibility](../core_20.000_governance.md#61-entitlement-and-eligibility) (20.000 §6.1), which supplies the *political-equality floor for foundational constitutional choice* and the *durable political-voice floor*; and
+  - [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility) (19.000 §6.1), which supplies the *political-equality floor for foundational constitutional choice* and the *durable political-voice floor*; and
   - [Article X-B: Governance Participation and Voting Entitlement](../core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement).
 - Read with:
   - [Constitutional Contract Layer](corpus_and_authority.md#defi-i4-constitutional-contract-layer),
@@ -202,7 +202,7 @@ This file is the constitutional owner of definitions on **corpus and authority**
       - by what governance mechanism; and
       - how far that authority reaches, and on what lasting terms.
     - **Rule:** every entitled sentient has an equal voice in these decisions, whatever their kind of sentience ([Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion)):
-      - **the political-equality floor:** [Chapter Twenty §6.1 Entitlement and Eligibility](../core_20.000_governance.md#61-entitlement-and-eligibility); and
+      - **the political-equality floor:** [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility); and
       - **the matching right:** [Article X-B](../core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*).
   - **Out of scope:** this entry does not govern:
     - everyday stakeholder decisions in an area that already has authorized governing bodies and processes. There, affected sentients get a say in proportion to how much they are affected, not by one-sentient-one-vote founding rules; and
@@ -227,7 +227,7 @@ This file is the constitutional owner of definitions on **corpus and authority**
     - **why it fails:** using them for a founding question takes away the equal voice every entitled sentient has there.
   - **Secondary failure:** building weighting by impact into the design of a legitimacy mechanism, so that the mechanism escapes the political-equality floor.
   - **Tertiary failure:**
-    - using a loss of standing to take away a sentient's lasting political voice in a way that fails the *Durable political-voice floor* tests in Chapter Twenty §6.1 *Entitlement and eligibility*. The one exception is voice withheld after a final Chapter Fourteen finding of anti-constitutional misconduct, until full restitution is made; or
+    - using a loss of standing to take away a sentient's lasting political voice in a way that fails the *Durable political-voice floor* tests in Chapter Nineteen §6.1 *Entitlement and eligibility*. The one exception is voice withheld after a final Chapter Fourteen finding of anti-constitutional misconduct, until full restitution is made; or
     - giving more or less voice because of substrate class, calendar age, or lineage ([Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion)).
 
 ---
@@ -251,7 +251,7 @@ This file is the constitutional owner of definitions on **corpus and authority**
   - [Auditability](transparency_and_audit.md#defo11-auditability),
   - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint),
-  - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality), and Chapter Twenty-One / Chapter Twenty-Two mechanics where materially implicated.
+  - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality), and Chapter Twenty / Chapter Twenty-One mechanics where materially implicated.
 
 </details>
 
@@ -317,9 +317,9 @@ See **Anti-Segmentation Principle**.
 - Downstream:
   - [Chapter Two — §14 Constitutional Interpretation](../core_02.030_constitutional_interpretation.md#14-constitutional-interpretation) (2.030 §14) (integrated reading and last-resort hierarchy);
   - [Chapter Two §14.4 Constitutional Meaning Conflict Resolution](../core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution) (2.030 §14.4) (*single conflict procedure, including incorporation layer*);
-  - [Chapter Twenty-Three — Internal Hierarchy for Adopters](../core_23.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) (23.000);
-  - [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000) (*incorporation bridge — custody, editions, adoption; not a second stack or conflict-order home*).
-- Downstream: [Chapter Four — Owner Non-Relocation](../core_04.000_rights_part_a.md#22-owner-non-relocation) (4.000); [Chapter Twenty-One §7 Work This Chapter Leaves to Other Chapters](../core_21.000_non_regression.md#7-work-this-chapter-leaves-to-other-chapters) (21.000 §7) (*owner non-relocation applied locally*); chapter opening owner statements across the core.
+  - [Chapter Twenty-Two — Internal Hierarchy for Adopters](../core_22.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) (22.000);
+  - [Chapter Twenty-Three](../core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge) (23.000) (*incorporation bridge — custody, editions, adoption; not a second stack or conflict-order home*).
+- Downstream: [Chapter Four — Owner Non-Relocation](../core_04.000_rights_part_a.md#22-owner-non-relocation) (4.000); [Chapter Twenty §7 Work This Chapter Leaves to Other Chapters](../core_20.000_non_regression.md#7-work-this-chapter-leaves-to-other-chapters) (20.000 §7) (*owner non-relocation applied locally*); chapter opening owner statements across the core.
 - Read with:
   - which text and which owner:
     - [Corpus](corpus_and_authority.md#defi13-corpus);
@@ -348,7 +348,7 @@ See **Anti-Segmentation Principle**.
           - the [Preamble](../core_00.000_preamble.md), [Chapter Two Values and Principles](../core_02.000_values_principles.md), and the other numbered chapters of this Constitution;
           - the [subcore](corpus_and_authority.md#subcore) files each chapter lists; and
           - the definition files, which are subcore files of [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) and are listed in its [compass and definition map](../core_03.000_definitions_home.md#6-compass-and-definition-map);
-        - **binding incorporated implementation sources** — designated obligations in adopted implementation text, within valid adoption and incorporation scope under [Chapter Twenty-Two](../core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) and [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge); and
+        - **binding incorporated implementation sources** — designated obligations in adopted implementation text, within valid adoption and incorporation scope under [Chapter Twenty-One](../core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) and [Chapter Twenty-Three](../core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge); and
         - **process and map support sources** — architecture maps, worklists, and regression or evidence records (including [doc_architecture.md](../doc_architecture.md)), unless a valid adopting document expressly incorporates them as binding.
 
     - **Rule:** how each of the two rules works:
@@ -385,15 +385,15 @@ See **Anti-Segmentation Principle**.
     - **Supremacy:**
       - **what prevails:** binding corpus obligations prevail within the limits of their valid source, of what was adopted, and of their governance layer;
       - **where that comes from:** the effect follows from reading this entry together with the operative [Corpus](corpus_and_authority.md#defi13-corpus) and the adoption or incorporation document that applies, including:
-        - [Chapter Twenty-Three §5 Supremacy Relative to Other Binding Norms](../core_23.000_expansion_supremacy.md#5-supremacy-relative-to-other-binding-norms); and
-        - [Chapter Twenty-Three §7 Relation to Applicable External Law](../core_23.000_expansion_supremacy.md#7-relation-to-applicable-external-law), which leaves applicable external law in place; and
+        - [Chapter Twenty-Two §5 Supremacy Relative to Other Binding Norms](../core_22.000_expansion_supremacy.md#5-supremacy-relative-to-other-binding-norms); and
+        - [Chapter Twenty-Two §7 Relation to Applicable External Law](../core_22.000_expansion_supremacy.md#7-relation-to-applicable-external-law), which leaves applicable external law in place; and
       - **what cannot narrow it:** implementation text, support text, private arrangements, a declared emergency, or operational practice may not narrow those binding obligations within their valid limits.
 
     Practical enforceability of binding claims — observable, contestable compliance rather than paper promises — is assessed under [Auditability](transparency_and_audit.md#defo11-auditability) and [Contestability](accountability_and_redress.md#defa-s17-contestability). Governance-layer anti-substitution (Constitutional Contract vs Stakeholder System Participation) lives under [Preamble §3.2 Governance Layers](../core_00.000_preamble.md#32-governance-layers) and [Constitutional Contract Layer](corpus_and_authority.md#defi-i4-constitutional-contract-layer).
 
-    For adopters, [Internal Hierarchy for Adopters](../core_23.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) in **Chapter Twenty-Three** applies this same paired rule at the line between the binding Constitution and adopted implementation text:
+    For adopters, [Internal Hierarchy for Adopters](../core_22.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) in **Chapter Twenty-Two** applies this same paired rule at the line between the binding Constitution and adopted implementation text:
     - this Constitution and its integrated definitions control how the text is read and what counts as compliance; and
-    - adopted implementation text applies only within the scope that was actually adopted, and cannot walk back [Chapter Twenty-One non-regression](../core_21.000_non_regression.md) or the supremacy effect stated in this entry.
+    - adopted implementation text applies only within the scope that was actually adopted, and cannot walk back [Chapter Twenty non-regression](../core_20.000_non_regression.md) or the supremacy effect stated in this entry.
   - **Out of scope:** this entry does not govern:
     - explanations in support documents, maps, worklists, or adoption branding, which are not Authority Stack layers; and
     - optional guidance that does not claim to reorder which sources take precedence or to displace binding obligations.
@@ -435,10 +435,10 @@ See **Anti-Segmentation Principle**.
       - treat words in a validity or governance chapter that only start a review, refer a matter, or pass it to a higher level as if they were the final decision on what kind of violation occurred or what penalty follows, when that decision is reserved for the chapters from [Chapter Ten Standing Assessment](../core_10.000_standing_assessment.md#chapter-ten-standing-assessment) through [Chapter Fourteen Anti-Constitutional Misconduct Designation](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation);
       - invent parallel taxonomies or workflows in non-owner layers when the [Chapter One owner register](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) already assigns a canonical home;
     - **narrow rights or misuse the hierarchy:**
-      - recast a question as one of process, governance, or implementation in order to narrow, redefine, or move [Chapter Four](../core_04.000_rights_part_a.md#chapter-four-foundational-rights) Rights Floors contrary to [Chapter Twenty-One](../core_21.000_non_regression.md) non-regression and the Chapter Four opening contract;
+      - recast a question as one of process, governance, or implementation in order to narrow, redefine, or move [Chapter Four](../core_04.000_rights_part_a.md#chapter-four-foundational-rights) Rights Floors contrary to [Chapter Twenty](../core_20.000_non_regression.md) non-regression and the Chapter Four opening contract;
       - use Internal Hierarchy as a shortcut to pick a harsher reading, to shrink [Chapter Four](../core_04.000_rights_part_a.md#chapter-four-foundational-rights) Rights-Floor protections outside what [Chapter Two](../core_02.030_constitutional_interpretation.md#14-constitutional-interpretation) expressly allows, or to swap one source layer for another in ordinary reading;
       - treat Chapter Three definitions as a rival body of law that overrides principles or articles ([Chapter Two — §14 Constitutional Interpretation](../core_02.030_constitutional_interpretation.md#14-constitutional-interpretation)); or
-      - for adopters, treat adopted implementation text as overriding this Constitution within the scope of adoption, or as relaxing [Chapter Twenty-One](../core_21.000_non_regression.md) non-regression floors ([Internal Hierarchy for Adopters](../core_23.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) in **Chapter Twenty-Three**).
+      - for adopters, treat adopted implementation text as overriding this Constitution within the scope of adoption, or as relaxing [Chapter Twenty](../core_20.000_non_regression.md) non-regression floors ([Internal Hierarchy for Adopters](../core_22.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) in **Chapter Twenty-Two**).
 
 ---
 
@@ -540,7 +540,7 @@ See **Anti-Segmentation Principle**.
   - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) — **oversight** leg;
   - [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims) — **Continuity** aim under incorporation and custody;
   - [14. Constitutional Interpretation](../core_02.030_constitutional_interpretation.md#14-constitutional-interpretation) (binding source identification).
-- Downstream: [Chapter Twenty-Four — Incorporation bridge](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000) (*which adopted **implementation text** text is binding, edition pinning, custody chain, and anti-drift discipline*).
+- Downstream: [Chapter Twenty-Three — Incorporation bridge](../core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge) (23.000) (*which adopted **implementation text** text is binding, edition pinning, custody chain, and anti-drift discipline*).
 - Read with:
   - [Authority Stack and Internal Hierarchy](corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)
   - [Constitutional Constraint](corpus_and_authority.md#defi12-constitutional-constraint)
@@ -563,7 +563,7 @@ See **Anti-Segmentation Principle**.
     <a id="subcore"></a>
     - **Subcore:** binding constitutional text kept outside the core, in separate files, so the chapters stay readable. The subcore works as follows:
       - **Part of this Constitution:** Each subcore file belongs to one numbered chapter, which lists it. It has the same force as that chapter and binds every adopter without separate incorporation.
-      - **Amended the same way:** A subcore file changes only by amendment under [Chapter Twenty-Two](../core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity), including high scrutiny under its section 4 for a change that affects rights.
+      - **Amended the same way:** A subcore file changes only by amendment under [Chapter Twenty-One](../core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity), including high scrutiny under its section 4 for a change that affects rights.
       - **Details, never narrows:**
         - the chapter states each guarantee at least in one plain line, and its subcore file gives the full rule and procedure;
         - a subcore file may not narrow its chapter; and
@@ -571,7 +571,7 @@ See **Anti-Segmentation Principle**.
 
     - **Rule:**
       - **versions and custody:** every source is versioned, and its official copy kept, through valid adoption and edition controls under the [Corpus and Authority Stack cluster](corpus_and_authority.md#defi1-corpus-and-authority-stack); and
-      - **changes:** every tier, implementation text included, changes only by amendment under [Chapter Twenty-Two §3 Amendment Procedure Requirements](../core_22.000_amendment_ratification.md#3-amendment-procedure-requirements). A change to implementation text takes effect for an adopter on the edition and date recorded in that adopter's adoption chain.
+      - **changes:** every tier, implementation text included, changes only by amendment under [Chapter Twenty-One §3 Amendment Procedure Requirements](../core_21.000_amendment_ratification.md#3-amendment-procedure-requirements). A change to implementation text takes effect for an adopter on the edition and date recorded in that adopter's adoption chain.
   - **Out of scope:** these are not part of the Corpus:
     - explanatory notes, process records, drafts, or navigation guides that were not validly incorporated as binding text; and
     - unofficial or unversioned copies presented as the operative edition.
@@ -585,9 +585,9 @@ See **Anti-Segmentation Principle**.
     - **Then:**
       - separate binding text that was validly incorporated from explanatory notes and process records; and
       - apply the rules on:
-        - **adoption:** [Chapter Twenty-Two §12 Ratification and Adoption](../core_22.000_amendment_ratification.md#12-ratification-and-adoption);
-        - **supremacy:** [Chapter Twenty-Three §5 Supremacy Relative to Other Binding Norms](../core_23.000_expansion_supremacy.md#5-supremacy-relative-to-other-binding-norms); and
-        - **incorporation and custody:** [Chapter Twenty-Four §3 Custody, Editions, and Operative Effect](../core_24.000_incorporation.md#3-custody-editions-and-operative-effect).
+        - **adoption:** [Chapter Twenty-One §12 Ratification and Adoption](../core_21.000_amendment_ratification.md#12-ratification-and-adoption);
+        - **supremacy:** [Chapter Twenty-Two §5 Supremacy Relative to Other Binding Norms](../core_22.000_expansion_supremacy.md#5-supremacy-relative-to-other-binding-norms); and
+        - **incorporation and custody:** [Chapter Twenty-Three §3 Custody, Editions, and Operative Effect](../core_23.000_incorporation.md#3-custody-editions-and-operative-effect).
 <a id="corpus-c"></a>
 - **What must hold**
   - **Primary failure:**

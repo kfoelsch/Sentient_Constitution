@@ -18,7 +18,7 @@ stewardship, collective-choice, and role bullets (same packing signals as
 Chapters Four through Thirteen). Chapter Fifteen: labeled non-regression,
 amendment-validity, anti-evasion, and layer-scope bullets (same packing
 signals as Chapters Four through Fourteen). The Preamble and Chapters One
-through Four, Eighteen, Nineteen, and Twenty use the same conservative
+through Four, Seventeen, Eighteen, and Nineteen use the same conservative
 packing signals over their numbered source files.
 
 Finds items that pack a parallel list into one sentence and have no nested
@@ -54,7 +54,7 @@ Run:
     make ch18-nested-list-candidates
     make ch19-nested-list-candidates
     make ch20-nested-list-candidates
-    python3 tools/ch5_nested_list_candidate_audit.py --root . --Subcore 19-A
+    python3 tools/ch5_nested_list_candidate_audit.py --root . --Subcore 18-A
     python3 tools/ch5_nested_list_candidate_audit.py --root . --file core_03.000_definitions_home.md
 """
 
@@ -131,19 +131,19 @@ CH14_PARTS: tuple[str, ...] = (
 )
 
 CH15_PARTS: tuple[str, ...] = (
-    "core_16.000_forum.md",
-    "core_17.000_forum_families_escalation_timeliness_support.md",
+    "core_15.000_forum.md",
+    "core_16.000_forum_families_escalation_timeliness_support.md",
 )
 
-CH16_PARTS: tuple[str, ...] = ("core_20.000_governance.md",)
+CH16_PARTS: tuple[str, ...] = ("core_19.000_governance.md",)
 
-CH17_PARTS: tuple[str, ...] = ("core_21.000_non_regression.md",)
+CH17_PARTS: tuple[str, ...] = ("core_20.000_non_regression.md",)
 
-CH18_PARTS: tuple[str, ...] = ("core_23.000_expansion_supremacy.md",)
+CH18_PARTS: tuple[str, ...] = ("core_22.000_expansion_supremacy.md",)
 
-CH19_PARTS: tuple[str, ...] = ("core_22.000_amendment_ratification.md",)
+CH19_PARTS: tuple[str, ...] = ("core_21.000_amendment_ratification.md",)
 
-CH20_PARTS: tuple[str, ...] = ("core_24.000_incorporation.md",)
+CH20_PARTS: tuple[str, ...] = ("core_23.000_incorporation.md",)
 
 SUPPORTED_CHAPTERS: tuple[int, ...] = tuple(range(21))
 WORDS_ONLY_SKIP_CHAPTERS: frozenset[int] = frozenset(

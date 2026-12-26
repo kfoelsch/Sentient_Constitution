@@ -76,7 +76,7 @@ A review does not guarantee the decision will change. You can use this guide wit
 - [Understanding a decision](../../../core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship) and [finding the right office](../../../core_04.030_rights_part_d.md#article-xx-a-proportional-comprehensibility-right)
 - [Asking for review without being punished](../../../core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline)
 - [Getting timely help and having harm repaired](../../../core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy)
-- [Which organizations would be covered](../../../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority)
+- [Which organizations would be covered](../../../core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority)
 
 For people running a service, see the guidance on [explaining decisions](../../STEWARD_ENTRY_DOORS.md#comprehensibility), [handling challenges](../../STEWARD_ENTRY_DOORS.md#plain-challenge-synthetic), [delays](../../STEWARD_ENTRY_DOORS.md#delay), and [repairing harm](../../STEWARD_ENTRY_DOORS.md#remedy).
 
@@ -89,7 +89,7 @@ For people running a service, see the guidance on [explaining decisions](../../S
 > **Corpus edition pin:** `SC-Corpus-2026.11.25`
 > **Status:** current
 >
-> This page is a **reader handbook**. It is **not** the Constitution itself and **cannot change** the core. **Pre-release.** Reading it is not [adopting this Constitution](../../../core_22.000_amendment_ratification.md#12-ratification-and-adoption). It does **not** override local, national, or international law ([Chapter Twenty-Three §7](../../../core_23.000_expansion_supremacy.md#7-relation-to-applicable-external-law)). It does not create a new legal type. It is not an official record of verified help or harm. If this page and the core disagree, the core wins.
+> This page is a **reader handbook**. It is **not** the Constitution itself and **cannot change** the core. **Pre-release.** Reading it is not [adopting this Constitution](../../../core_21.000_amendment_ratification.md#12-ratification-and-adoption). It does **not** override local, national, or international law ([Chapter Twenty-Two §7](../../../core_22.000_expansion_supremacy.md#7-relation-to-applicable-external-law)). It does not create a new legal type. It is not an official record of verified help or harm. If this page and the core disagree, the core wins.
 >
 > If you were invited to use the [lived-situation packets](../../../evaluation/lived_situations), do **not** treat this page as an answer key.
 

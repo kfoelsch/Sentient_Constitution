@@ -34,7 +34,7 @@ This file is the constitutional owner of definitions on **materiality and scruti
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*timely resolution, materiality tiers, and anti-delay discipline*); the figures are in [Subcore 17-B §3 Stage Targets and Outer Bounds](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds).
+- Canonical owner: [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*timely resolution, materiality tiers, and anti-delay discipline*); the figures are in [Subcore 16-B §3 Stage Targets and Outer Bounds](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds).
 - Cluster component: none.
 - Read with:
   - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality),
@@ -54,10 +54,10 @@ This file is the constitutional owner of definitions on **materiality and scruti
     - **Not a defense:** A certification matter’s tier presumptively matches its class.
   - **Out of scope:**
     - the System or Institution class itself, which has its own home; or
-    - the figures for each tier, which [Subcore 17-B §3 Stage Targets and Outer Bounds](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) states —
+    - the figures for each tier, which [Subcore 16-B §3 Stage Targets and Outer Bounds](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) states —
     those sit under their own homes, not under this entry.
   - **Depends on:** [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
-  - The tiers are stated in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); this entry is the Chapter Three meaning only.
+  - The tiers are stated in [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); this entry is the Chapter Three meaning only.
 <a id="materiality-tier-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -281,7 +281,7 @@ This file is the constitutional owner of definitions on **materiality and scruti
     - [Article XXVI-B](../core_04.040_rights_part_e.md#article-xxvi-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*); and
   - **formal decisions:**
     - [Chapter Fourteen §6](../core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (14.000 §6) (*Violation Axis Slot 7–9 Anti-Constitutional Designation*); and
-    - [Chapter Twenty-Two §4](../core_22.000_amendment_ratification.md#4-high-scrutiny-for-rights-affecting-changes) (22.000 §4) (*High Scrutiny for Rights-Affecting Changes*).
+    - [Chapter Twenty-One §4](../core_21.000_amendment_ratification.md#4-high-scrutiny-for-rights-affecting-changes) (21.000 §4) (*High Scrutiny for Rights-Affecting Changes*).
 
 </details>
 

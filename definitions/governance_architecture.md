@@ -87,7 +87,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - [Chapter Six §3 Four-Seat Constitutional Requirement](../core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) (*operative separation and incompatibility rules*);
   - [Chapter Six §4 Independence, conflict, and control lines](../core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) (6.000 §4);
   - [Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7);
-  - [Chapter Sixteen Forums and Jurisdiction](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000); and
+  - [Chapter Fifteen Forums and Jurisdiction](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000); and
   - [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Read with:
@@ -114,7 +114,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - **Out of scope:** A general help desk, intake channel, or complaint log that cannot review, preserve, mark, correct, limit, or route the challenged act. The seat does not gain authority over issues assigned to another forum or decision-maker.
 <a id="contest-seat-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — used together to test whether challenge produces independent review, correction, limits, or routing inside the **intake target** of the matching tier ([Subcore 17-B §3 Stage Targets and Outer Bounds](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)) rather than a procedural dead end.
+  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — used together to test whether challenge produces independent review, correction, limits, or routing inside the **intake target** of the matching tier ([Subcore 16-B §3 Stage Targets and Outer Bounds](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)) rather than a procedural dead end.
 
     **Primary assessment:** Identify the published challenge path, holder, authority, clock, available corrective or limiting action, and required routing. Test whether the holder is independent of the challenged verification and outside the [Material Control Line](governance_architecture.md#defa-s48-material-control-line) of any materially interested party.
   - **Secondary measure:** [Contestability](accountability_and_redress.md#defa-s17-contestability), [Due Process](accountability_and_redress.md#defa-s18-due-process), [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution), [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation), and [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity) — co-measures for access, fairness, evidence integrity, and reconstructability.
@@ -190,7 +190,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - [Chapter One §7 System and Institutional Charters, Functional Independence, and Separation of Duties](../core_01.000_constitutional_map.md#7-system-and-institutional-charters-functional-independence-and-separation-of-duties);
   - [Chapter Two §17.3 Separation of Duties](../core_02.050_governance_incentive_application.md#173-separation-of-duties) (2.050 §17.3);
   - [Chapter Six §1 Purpose, Role, and Scope](../core_06.000_functional_independence_separation_of_duties.md#1-purpose-role-and-scope) (6.000 §1) (*application list*) through
-  - [§10 Relationship to Later Processes](../core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes); Chapters Eight through Twenty process-specific acts; and
+  - [§10 Relationship to Later Processes](../core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes); Chapters Eight through Nineteen process-specific acts; and
   - [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Read with:
@@ -247,7 +247,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 - Downstream:
   - [Chapter Six §3 Four-Seat Constitutional Requirement](../core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) and
   - [§5 Wrong-Seat Routing](../core_06.000_functional_independence_separation_of_duties.md#5-wrong-seat-routing) and
-  - [§9 Act Records and Attributable Handoffs](../core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) (*universal minimum contents and routing requirements*); Chapters Eight through Twenty process-specific records;
+  - [§9 Act Records and Attributable Handoffs](../core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) (*universal minimum contents and routing requirements*); Chapters Eight through Nineteen process-specific records;
   - [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries); and
   - [`materially_binding_act_record.schema.json`](../implementation/schemas/materially_binding_act_record.schema.json) (*base machine-checkable form; process support, not a second definition*).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
@@ -630,7 +630,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 
 - **What it is**
   - **In scope:**
-    - **Covers:** A body that exercises decision, adjudicative, or interpretive authority over others and that [Article XV](../core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) covers: every forum family under **Chapter Sixteen**; every **Stakeholder System Participation** body; and the **appointing authorities** and **adopting institutions** that design, seat, rotate, and remove the members of those bodies. Its members, panelists, officers, and staff are bound as that body's members, panelists, officers, and staff.
+    - **Covers:** A body that exercises decision, adjudicative, or interpretive authority over others and that [Article XV](../core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) covers: every forum family under **Chapter Fifteen**; every **Stakeholder System Participation** body; and the **appointing authorities** and **adopting institutions** that design, seat, rotate, and remove the members of those bodies. Its members, panelists, officers, and staff are bound as that body's members, panelists, officers, and staff.
     - **Rule:** Apply [Article XV](../core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) to bodies exercising the covered decision, adjudicative, or interpretive authority.
     - **Not a defense:** A public office outside such a body remains subject to the applicable separate duties.
   - **Out of scope:** A sentient who holds a public office or enforcement power outside a covered body is reached by [Article XV-D](../core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*) and Chapter Two, not by this term.
@@ -747,7 +747,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
       - economic; and
       - socio-technical layers that materially affect sentients.
 
-      At principle layer, **Governance** is subordinate to [Stewardship](stewardship_and_trust.md#defc36-stewardship) when authorized structures, incentives, or procedures would otherwise allow foreseeable constitutional misalignment, Rights-Floor degradation, or short-term optimization that defeats durable alignment. **Chapter Twenty** and the **Constitutional Contract Layer** continue to own operative authorization requirements.
+      At principle layer, **Governance** is subordinate to [Stewardship](stewardship_and_trust.md#defc36-stewardship) when authorized structures, incentives, or procedures would otherwise allow foreseeable constitutional misalignment, Rights-Floor degradation, or short-term optimization that defeats durable alignment. **Chapter Nineteen** and the **Constitutional Contract Layer** continue to own operative authorization requirements.
     - **Rule:** Apply the structures, rules, authority distribution, and processes that direct and constrain systems and institutions.
     - **Not a defense:** Private club rules alone do not establish authority over a constitutionally governed system.
   - **Out of scope:** private club bylaws, brand style guides, or informal social coordination that do not direct or constrain systems this Constitution governs.
@@ -782,11 +782,11 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 
 - Downstream:
   - [Chapter Six §4 Independence, Conflict, and Control Lines](../core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) (6.000 §4);
-  - [Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7); Chapter Sixteen forum anti-self-judging;
+  - [Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7); Chapter Fifteen forum anti-self-judging;
   - **CI-6.205 §2** (*Functional Separation and Seat Placement*);
   - [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries);
   - **CI-6.210** (*Conflict, integrity, anti-capture, and anti-corruption*); and
-  - **CF-16.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*).
+  - **CF-15.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Read with:
   - [Material Control Line](governance_architecture.md#defa-s48-material-control-line),
@@ -903,12 +903,12 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 - Downstream:
   - [Chapter Six §4 Independence, Conflict, and Control Lines](../core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) (6.000 §4);
   - [Article XVI-A](../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), and [Article XVI-B](../core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) for post-service and prospective-role conflicts;
-  - [Chapter Twenty §3.2.4](../core_20.000_governance.md#324-selection-funding-boundaries) (20.000 §3.2.4) (*Selection-Funding Boundaries*);
+  - [Chapter Nineteen §3.2.4](../core_19.000_governance.md#324-selection-funding-boundaries) (19.000 §3.2.4) (*Selection-Funding Boundaries*);
   - [Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7);
-  - [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](../subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways);
+  - [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](../subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways);
   - **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*);
   - **CJS-3.110 §6** (*integrity assurance and resilience operations*); and
-  - **CF-16.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*).
+  - **CF-15.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Read with:
   - [Material Control Line](governance_architecture.md#defa-s48-material-control-line),
@@ -968,7 +968,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 - Upstream: [Subcore 7-I §7.1 Who Is a Major Influencer](../subcore_07.090_public_disclosure_office.md#71-who-is-a-major-influencer) (S7-I §7.1), which sets the thresholds.
 - Downstream:
   - [Subcore 7-I §7.2 The Major-Influencer Record](../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record) (S7-I §7.2); and
-  - [Subcore 17-D §4 Retention Classes and Physical Backup](../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup), which lists the major-influencer record among the Essential Records.
+  - [Subcore 16-D §4 Retention Classes and Physical Backup](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup), which lists the major-influencer record among the Essential Records.
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Read with:
   - [Interested Party](governance_architecture.md#defa-s46-interested-party),
@@ -1013,11 +1013,11 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 
 - Downstream:
   - [Chapter Six §4 Independence, Conflict, and Control Lines](../core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) (6.000 §4);
-  - [Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7); Chapter Sixteen forum anti-self-judging;
+  - [Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7); Chapter Fifteen forum anti-self-judging;
   - **CI-6.205 §2** (*Functional Separation and Seat Placement*);
   - [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries);
   - **CI-6.210** (*Conflict, integrity, anti-capture, and anti-corruption*); and
-  - **CF-16.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*).
+  - **CF-15.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Read with:
   - [Governance](governance_architecture.md#defa-s43-governance),

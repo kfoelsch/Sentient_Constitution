@@ -132,7 +132,7 @@ These tables are used under [Subcore 10-D §5.1 Contribution Route Descriptor Ca
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 10-D §5.2 Violation Route Descriptor Catalog and Measurement Roles](subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles).
-- Read with: [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation).
+- Read with: [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000).
 
 </details>
 

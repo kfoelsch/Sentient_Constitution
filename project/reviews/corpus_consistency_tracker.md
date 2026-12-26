@@ -31,8 +31,8 @@ Working file, not corpus text. Started 2026-12-14 for the custodian's pre-announ
 | 11 | [cjs_03.140_odef_parse_mechanics.md](../../corpus_joint_structure/cjs_03.140_odef_parse_mechanics.md) | Done |  |
 | 12 | [cjs_06.105_support_hosting_classification.md](../../corpus_joint_structure/cjs_06.105_support_hosting_classification.md) | Done |  |
 | 13 | [cjs_14.105_application_vignettes.md](../../corpus_joint_structure/cjs_14.105_application_vignettes.md) | Done |  |
-| 14 | [cjs_24.105_drafting_contracts.md](../../corpus_joint_structure/cjs_24.105_drafting_contracts.md) | Done |  |
-| 15 | [cjs_24.110_specific_joint_interlocks.md](../../corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md) | Done |  |
+| 14 | [cjs_23.105_drafting_contracts.md](../../corpus_joint_structure/cjs_23.105_drafting_contracts.md) | Done |  |
+| 15 | [cjs_23.110_specific_joint_interlocks.md](../../corpus_joint_structure/cjs_23.110_specific_joint_interlocks.md) | Done |  |
 | 16 | [cjs_reader_guide.md](../../corpus_joint_structure/cjs_reader_guide.md) | Done |  |
 | 17 | [corpus_systems.md](../../corpus_systems.md) | Done |  |
 | 18 | [cs_00.305_registry_and_reading_rules.md](../../corpus_systems/cs_00.305_registry_and_reading_rules.md) | Done |  |
@@ -50,7 +50,7 @@ Working file, not corpus text. Started 2026-12-14 for the custodian's pre-announ
 | 30 | [cs_08.305_system_classification_machinery.md](../../corpus_systems/cs_08.305_system_classification_machinery.md) | Done |  |
 | 31 | [cs_08.315_system_alignment_certification_run_sheet.md](../../corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md) | Done |  |
 | 32 | [cs_08.320_system_alignment_certification_illustrations.md](../../corpus_systems/cs_08.320_system_alignment_certification_illustrations.md) | Done |  |
-| 33 | [cs_20.305_critical_system_stewardship.md](../../corpus_systems/cs_20.305_critical_system_stewardship.md) | Done |  |
+| 33 | [cs_19.305_critical_system_stewardship.md](../../corpus_systems/cs_19.305_critical_system_stewardship.md) | Done |  |
 | 34 | [corpus_institutions.md](../../corpus_institutions.md) | Done |  |
 | 35 | [ci_00.205_registry_and_reading_rules.md](../../corpus_institutions/ci_00.205_registry_and_reading_rules.md) | Done |  |
 | 36 | [ci_00.210_scope_purpose_legitimacy_interface.md](../../corpus_institutions/ci_00.210_scope_purpose_legitimacy_interface.md) | Done |  |
@@ -74,27 +74,27 @@ Working file, not corpus text. Started 2026-12-14 for the custodian's pre-announ
 | 54 | [ci_06.210_conflict_integrity_anti_capture_anti_corruption.md](../../corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md) | Done |  |
 | 55 | [ci_06.215_oversight_assurance_controls_evidence.md](../../corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md) | Done |  |
 | 56 | [ci_08.210_classification_linked_institutional_obligations.md](../../corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md) | Done |  |
-| 57 | [ci_12.210_institutional_failure_dissolution.md](../../corpus_institutions/ci_12.210_institutional_failure_dissolution.md) | Checked | Migration candidate: consequence and dissolution procedure (with CI-19.205), card to follow |
-| 58 | [ci_16.205_procedure_integrity_contestability_secondary_review.md](../../corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md) | Done |  |
-| 59 | [ci_16.210_cross_institution_coordination_escalation.md](../../corpus_institutions/ci_16.210_cross_institution_coordination_escalation.md) | Done |  |
-| 60 | [ci_19.205_institutional_accountability_sanctions.md](../../corpus_institutions/ci_19.205_institutional_accountability_sanctions.md) | Checked | Migration candidate with CI-12.210: consequence ladder and dissolution, card to follow |
-| 61 | [ci_19.210_remedy_systems_institutional_redress_capacity.md](../../corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md) | Done |  |
-| 62 | [ci_20.205_appointment_competency_rotation_removal.md](../../corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md) | Done | Moved: §6 to Subcore 6-A §7, §7 to Subcore 11-A §4.6, §9 to Subcore 20-E §5 |
+| 57 | [ci_12.210_institutional_failure_dissolution.md](../../corpus_institutions/ci_12.210_institutional_failure_dissolution.md) | Checked | Migration candidate: consequence and dissolution procedure (with CI-18.205), card to follow |
+| 58 | [ci_15.205_procedure_integrity_contestability_secondary_review.md](../../corpus_institutions/ci_15.205_procedure_integrity_contestability_secondary_review.md) | Done |  |
+| 59 | [ci_15.210_cross_institution_coordination_escalation.md](../../corpus_institutions/ci_15.210_cross_institution_coordination_escalation.md) | Done |  |
+| 60 | [ci_18.205_institutional_accountability_sanctions.md](../../corpus_institutions/ci_18.205_institutional_accountability_sanctions.md) | Checked | Migration candidate with CI-12.210: consequence ladder and dissolution, card to follow |
+| 61 | [ci_18.210_remedy_systems_institutional_redress_capacity.md](../../corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md) | Done |  |
+| 62 | [ci_19.205_appointment_competency_rotation_removal.md](../../corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md) | Done | Moved: §6 to Subcore 6-A §7, §7 to Subcore 11-A §4.6, §9 to Subcore 19-E §5 |
 | 63 | [corpus_forum.md](../../corpus_forum.md) | Done |  |
 | 64 | [cf_00.405_registry_and_reading_rules.md](../../corpus_forum/cf_00.405_registry_and_reading_rules.md) | Done |  |
 | 65 | [cf_00.410_scope_authority_boundary_rules.md](../../corpus_forum/cf_00.410_scope_authority_boundary_rules.md) | Done |  |
-| 66 | [cf_16.405_forum_formation_chamber_structure.md](../../corpus_forum/cf_16.405_forum_formation_chamber_structure.md) | Done | §8 Class C floor and one-year maximum moved to Subcore 6-A §4.4 |
-| 67 | [cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md](../../corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md) | Done |  |
-| 68 | [cf_16.415_routing_operations_transfer_certification_representative_treatment.md](../../corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md) | Done | Migration candidates: §9 Backup Record Authority and §11 Backup Record Custodian (Subcore 10-B §7 relies on them), with the seven-day registrar clocks in §7 and §8 and the §10 restricted-information clock |
-| 69 | [cf_16.420_appeal_secondary_review_exhaustion_pathways.md](../../corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md) | Done | §4.5 review-body assignment and Constitutional Review Panel moved to Subcore 16-B §8 |
-| 70 | [cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md](../../corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md) | Done |  |
-| 71 | [cf_16.430_forum_forensic_analytical_support.md](../../corpus_forum/cf_16.430_forum_forensic_analytical_support.md) | Done |  |
-| 72 | [cf_16.435_independent_investigative_service_prosecution_interface.md](../../corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md) | Done |  |
-| 73 | [cf_16.440_technical_specialist_forums_specialist_chambers.md](../../corpus_forum/cf_16.440_technical_specialist_forums_specialist_chambers.md) | Done |  |
-| 74 | [cf_16.445_performance_backlog_publication_accessibility.md](../../corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md) | Done |  |
-| 75 | [cf_16.450_forum_continuity.md](../../corpus_forum/cf_16.450_forum_continuity.md) | Done |  |
-| 76 | [cf_16.455_fallback_operation.md](../../corpus_forum/cf_16.455_fallback_operation.md) | Done |  |
-| 77 | [cf_16.460_emergency_adjudication.md](../../corpus_forum/cf_16.460_emergency_adjudication.md) | Not checked |  |
-| 78 | [cf_16.465_standard_records_forms_evidence_artifacts.md](../../corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md) | Done |  |
-| 79 | [cf_16.470_staffing_reserve_capacity_structural_records.md](../../corpus_forum/cf_16.470_staffing_reserve_capacity_structural_records.md) | Done |  |
-| 80 | [cf_16.475_sentience_status_record.md](../../corpus_forum/cf_16.475_sentience_status_record.md) | Done |  |
+| 66 | [cf_15.405_forum_formation_chamber_structure.md](../../corpus_forum/cf_15.405_forum_formation_chamber_structure.md) | Done | §8 Class C floor and one-year maximum moved to Subcore 6-A §4.4 |
+| 67 | [cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md](../../corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md) | Done |  |
+| 68 | [cf_15.415_routing_operations_transfer_certification_representative_treatment.md](../../corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md) | Done | Migration candidates: §9 Backup Record Authority and §11 Backup Record Custodian (Subcore 10-B §7 relies on them), with the seven-day registrar clocks in §7 and §8 and the §10 restricted-information clock |
+| 69 | [cf_15.420_appeal_secondary_review_exhaustion_pathways.md](../../corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md) | Done | §4.5 review-body assignment and Constitutional Review Panel moved to Subcore 15-B §8 |
+| 70 | [cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md](../../corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md) | Done |  |
+| 71 | [cf_15.430_forum_forensic_analytical_support.md](../../corpus_forum/cf_15.430_forum_forensic_analytical_support.md) | Done |  |
+| 72 | [cf_15.435_independent_investigative_service_prosecution_interface.md](../../corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md) | Done |  |
+| 73 | [cf_15.440_technical_specialist_forums_specialist_chambers.md](../../corpus_forum/cf_15.440_technical_specialist_forums_specialist_chambers.md) | Done |  |
+| 74 | [cf_15.445_performance_backlog_publication_accessibility.md](../../corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md) | Done |  |
+| 75 | [cf_15.450_forum_continuity.md](../../corpus_forum/cf_15.450_forum_continuity.md) | Done |  |
+| 76 | [cf_15.455_fallback_operation.md](../../corpus_forum/cf_15.455_fallback_operation.md) | Done |  |
+| 77 | [cf_15.460_emergency_adjudication.md](../../corpus_forum/cf_15.460_emergency_adjudication.md) | Not checked |  |
+| 78 | [cf_15.465_standard_records_forms_evidence_artifacts.md](../../corpus_forum/cf_15.465_standard_records_forms_evidence_artifacts.md) | Done |  |
+| 79 | [cf_15.470_staffing_reserve_capacity_structural_records.md](../../corpus_forum/cf_15.470_staffing_reserve_capacity_structural_records.md) | Done |  |
+| 80 | [cf_15.475_sentience_status_record.md](../../corpus_forum/cf_15.475_sentience_status_record.md) | Done |  |

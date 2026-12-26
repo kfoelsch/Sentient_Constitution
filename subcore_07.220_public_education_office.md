@@ -92,7 +92,7 @@ A right to education means little if the guidance is locked behind fees, and if 
 - Preamble: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) (**participation** leg) and [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) (**Flourishing**).
 - Principles: [Chapter Two §16.6 Portable Competence](core_02.040_stewardship_capacity_principles.md#166-portable-competence).
 - Chapter Four (*Foundational Rights*): Articles IV through IV-C.
-- Governance: [Chapter Twenty §7.4 Portable Competence](core_20.000_governance.md#74-portable-competence).
+- Governance: [Chapter Nineteen §7.4 Portable Competence](core_19.000_governance.md#74-portable-competence).
 
 <a id="3-independence-and-placement"></a>
 ### 3. Independence and Placement
@@ -286,13 +286,13 @@ These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
 - *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
-- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+- the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
 
 - **Public trail:** each framework and its changes; each test specification; each test's review for soundness and bias; pass rates by test, by path, and by accommodation; and the office's costs.
 - **Review of a result:** a learner may ask for its result to be reviewed, free, and gets a reasoned answer within a published time.
-- **Challenge:** a learner, provider, or any sentient affected by the office's acts may challenge them before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), or before a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the challenge is to whether a test measures what it claims.
+- **Challenge:** a learner, provider, or any sentient affected by the office's acts may challenge them before an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), or before a [Technical Forum Domain](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the challenge is to whether a test measures what it claims.
 
 <a id="9-statistical-process-control"></a>
 ### 9. Statistical Process Control

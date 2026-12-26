@@ -7,8 +7,8 @@ Rule ID: GATE-QUALIFIED-01
 an **Adoption Transition gate** (Article XXXIII-A, Subcore 3-N), a
 **verified-input gate** (Subcore 10-B / 10-F), a **go-live gate** or
 **certification gate** (Chapters 8 and 9), a **competency gate** (Chapter 7 §3,
-Chapter 11 §3.2, Subcore 20-E), a **legitimacy gate** or **binding-effect gate**
-(Chapter 20 §6.2, Subcore 20-F), and a **standing gate** or **outstanding-lock
+Chapter 11 §3.2, Subcore 19-E), a **legitimacy gate** or **binding-effect gate**
+(Chapter 19 §6.2, Subcore 19-F), and a **standing gate** or **outstanding-lock
 gate** (Chapters 10 and 12). Written bare ("the gate", "a gate", "no gate",
 "each gate", "that gate") the word leaves the reader to work out which mechanism
 is meant.
