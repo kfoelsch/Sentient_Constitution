@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:13:08+00:00",
+  "generated_at": "2026-12-26T21:10:21+00:00",
   "source": "ai_corpus/indexes/definition_registry.json",
   "overrides": "tools/architecture/hierarchy_overrides.json",
   "entry_count": 351,
@@ -1157,7 +1157,7 @@
       "term": "Corpus",
       "canonical_file": "definitions/corpus_and_authority.md",
       "anchor": "#corpus",
-      "line_start": 533,
+      "line_start": 543,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Integrative",
       "primary_aim": "Flourishing",

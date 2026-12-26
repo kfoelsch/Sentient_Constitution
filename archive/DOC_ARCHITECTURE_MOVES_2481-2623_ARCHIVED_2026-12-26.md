@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2622
+# Archived doc_architecture move history: moves 2481–2623
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -305,3 +305,5 @@ Committed.
 **Two thousand six hundred and twenty-first move (Displacement divided into temporary and permanent, custodian, asked in session, 2026-12-26, changes meaning).** (1) Article III-G is now *Temporary Displacement from Home*: the home can be made livable before the resident's lease ends, and the owner houses the resident until then. (2) New Article III-H, *Permanent Displacement from Home*: the home cannot be made livable in that time. The resident is owed a comparable lasting home, moving costs, deposits, any higher housing cost for the rest of the lease, and the first chance to return. (3) After the lease would have ended, an owner at fault keeps paying, and the Public Housing Office takes over from an owner without fault. (4) Expected renewals count as part of a lease, and time an owner loses by delay is added to it. Committed.
 
 **Two thousand six hundred and twenty-second move (Refresh Chapter Eighteen assembly drafts, custodian, asked in session, 2026-12-26).** Refreshed §12 in all 19 languages against the signal-routing and research-request paragraph added in move 2613. Verified the other heading hashes, checked the section links against the English source, and updated the draft hashes, coverage ledger, and translation status report. Chapter Eighteen and Subcore 18-A have complete current drafts, still unreviewed and unpublished. Committed.
+
+**Two thousand six hundred and twenty-third move (Custodian sign-off renewed for Chapter Four, Parts A and B, custodian, asked in session, 2026-12-26, sign-off record only).** The custodian signed off on `core_04.000_rights_part_a.md` and `core_04.010_rights_part_b.md`. The renewed sign-off covers both whole files as of move 2621, including new Articles III-G, III-H, VII-G, and VII-H and the revised Article VII-F. Recorded in `tools/architecture/custodian_signoff.json`. Committed.
