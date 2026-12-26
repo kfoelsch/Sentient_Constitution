@@ -1752,11 +1752,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2217–2344:** Archived 2026-12-24 in [archive/DOC_ARCHITECTURE_MOVES_2217-2344_ARCHIVED_2026-12-24.md](archive/DOC_ARCHITECTURE_MOVES_2217-2344_ARCHIVED_2026-12-24.md) (base commit `309c7c3f2`). Entries retain their original wording.
 
-**Historical moves 2296–2491:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2491_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2491_ARCHIVED_2026-12-25.md) (base commit `286036cd6`). Entries retain their original wording.
+**Historical moves 2296–2492:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2492_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2492_ARCHIVED_2026-12-25.md) (base commit `7ce54aae9`). Entries retain their original wording.
 
 **Historical moves 2481–2489:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2489_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2489_ARCHIVED_2026-12-26.md) (base commit `13e99a471`). Entries retain their original wording.
-
-**Two thousand four hundred and ninety-second move (Draft Chapter Twelve violation consequences, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings chapter, 1, 2, 3, 3.1, 3.1.1, 3.1.2, 3.1.3, 3.1.4 of [Chapter Twelve violation consequences](project/translation_drafts/2026-12-25/ch12_violation_consequences/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand four hundred and ninety-third move (Speed up regression checks and CI, custodian, asked in session, 2026-12-25, tooling only).** Sped up `make regression` and the Checks workflow without weakening any audit:
 - `Makefile` moves the gate list into `REGRESSION_TARGETS`, delegates `make regression` to parallel `tools/audit_report.py --root . --no-refresh` (keeping `make regression-serial` for sequential runs), and splits `sync-local-test` out of `audit-report-test` (registered in `tools/architecture/audit_registry.json`).
@@ -1905,5 +1903,7 @@ No corpus text or audit rules changed.
 **Two thousand five hundred and fortieth move (Draft Chapter Fourteen anti-constitutional misconduct designation, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings chapter, 1, 2 of [Chapter Fourteen anti-constitutional misconduct designation](project/translation_drafts/2026-12-26/ch14_anti_constitutional_misconduct_designation/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand five hundred and forty-first move (Draft Chapter Fourteen anti-constitutional misconduct designation, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 3, 3.1, 3.2, 4 of [Chapter Fourteen anti-constitutional misconduct designation](project/translation_drafts/2026-12-26/ch14_anti_constitutional_misconduct_designation/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and forty-second move (Draft Chapter Fourteen anti-constitutional misconduct designation, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 5, 5.1, 5.2, 5.3, 5.4, 5.5 of [Chapter Fourteen anti-constitutional misconduct designation](project/translation_drafts/2026-12-26/ch14_anti_constitutional_misconduct_designation/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Next file:** [README.md](README.md)

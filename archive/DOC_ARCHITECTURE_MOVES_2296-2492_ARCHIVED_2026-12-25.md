@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2491
+# Archived doc_architecture move history: moves 2296–2492
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -496,3 +496,5 @@ No limit was dropped. Committed.
 **Two thousand four hundred and ninetieth move (Custodian sign-off for definitions/community_and_fairness.md, custodian decision, 2026-12-25, sign-off only).** The custodian signed off on [definitions/community_and_fairness.md](../definitions/community_and_fairness.md), covering the whole file as of move 2489, including moves 2476-2478 and 2485-2489. Recorded in `tools/architecture/custodian_signoff.json` under SIGN-OFF-MERGE-01. No rule changed.
 
 **Two thousand four hundred and ninety-first move (Require the full sign-off table after each sign-off, custodian, asked in session, 2026-12-25, rule change).** SIGN-OFF-MERGE-01 already asked for the custodian sign-off status after the merge but did not say what it holds. It now requires the full table that `make custodian-signoff-audit` prints, by layer with the total, in place of a one-line summary. The merge note in [AGENTS.md](../AGENTS.md) matches. No corpus text changed.
+
+**Two thousand four hundred and ninety-second move (Draft Chapter Twelve violation consequences, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings chapter, 1, 2, 3, 3.1, 3.1.1, 3.1.2, 3.1.3, 3.1.4 of [Chapter Twelve violation consequences](../project/translation_drafts/2026-12-25/ch12_violation_consequences/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
