@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2595
+# Archived doc_architecture move history: moves 2481–2596
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -243,3 +243,5 @@ Committed.
 **Two thousand five hundred and ninety-fourth move (Safety statistics may name Class L bodies, custodian, asked in session, 2026-12-26, changes meaning).** [Subcore 7-F §7 Safety Statistics](../subcore_07.060_public_safety_office.md#7-safety-statistics) let published statistics name systems or Institutions of Class C or higher. It now reaches Class L or higher. Because such bodies can be small, one is not named where that would reveal who was harmed or who reported it. The regular reporting duty in §4.5 stays at Class C or higher. Committed.
 
 **Two thousand five hundred and ninety-fifth move (Danger stops last until the danger is removed, custodian, asked in session, 2026-12-26, changes meaning).** A danger stop ended after three days unless a forum continued it, so a slow forum could have let a deadly danger restart. [Subcore 7-AA §7.2 Review and Ending](../subcore_07.270_public_inspection_office.md#72-review-and-ending) now keeps the stop until the danger is removed or reduced enough. A forum still decides within three days whether the stop is right and still needed, reviews it at least every 30 days while it lasts, and can end it. A late forum no longer ends it. Chapter Seventeen §6.2 states the matching exception to default expiry dates, and Chapter Two §4 and the summaries in 7-F match. Committed.
+
+**Two thousand five hundred and ninety-sixth move (Draft Chapter Eighteen assemblies, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings chapter, 1, 2, 3, 4, 5, 6, 7 of [Chapter Eighteen assemblies](../project/translation_drafts/2026-12-26/ch18_assemblies/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.

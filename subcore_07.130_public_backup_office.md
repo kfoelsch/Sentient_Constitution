@@ -115,6 +115,8 @@ The Public Backup Office is an Independent Body and meets [Chapter Seven §3 Wha
 - **No direction of lent members:** a member lent to an institution works under the rules that govern that institution's function and its independence. Neither the office, nor the institution that pays, nor the governing authority directs their findings or decisions.
 - **No reward from failure:** the office's funding floor does not grow with the number of handovers, and no decision-maker or staff member is paid or ranked by them, so the office never gains when others fail.
 
+**Named parties:** private staffing contractors, training vendors, and any public institution or Operating Party requesting surge staff or undergoing a public-function handover.
+
 <a id="4-general-reserve-capacity"></a>
 ### 4. General Reserve Capacity
 

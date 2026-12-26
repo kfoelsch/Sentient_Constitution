@@ -134,6 +134,8 @@ The Public Disclosure Office is an Independent Body and meets [Chapter Seven §3
 - **Held as a covered body:** though it decides nothing, the office is held to every floor of [Article XV](core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) and **Article XVI** (*Influence and Anti-Corruption Safeguards*) as a [covered body](definitions/governance_architecture.md#defa-s41-covered-body) is, and its members and staff are bound as a covered body's members and staff.
 - **Contact with the office:** any approach to the office about a filing, a flag, or a listing, made outside its published channels, is itself recorded in the register.
 
+**Named parties:** lobbyists, paid influence agents, donor coalitions, trade associations, and covered public bodies whose influence contacts the office registers and cross-checks.
+
 <a id="4-what-it-collects"></a>
 ### 4. What It Collects
 

@@ -126,6 +126,8 @@ The Public Inspection Office is an Independent Body and meets [Chapter Seven §3
 - **No stake:** no inspector inspects a place where they, their family, or a recent employer has an interest.
 - **No reward from outcomes:** no decision-maker or staff member is paid or ranked by the number of inspections, danger stops, or referrals.
 
+**Named parties:** employers, facility owners, food and water operators, product manufacturers, landlords, and industry associations whose sites or products the office inspects or stops.
+
 <a id="4-choosing-what-to-inspect"></a>
 ### 4. Choosing What to Inspect
 

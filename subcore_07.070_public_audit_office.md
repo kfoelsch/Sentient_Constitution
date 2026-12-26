@@ -136,6 +136,8 @@ The Public Audit Office is an Independent Body and meets [Chapter Seven §3 What
 - **Proportion:** it obtains only the information its verification needs, and keeps identifiable data under [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy).
 - **No reward from findings:** no decision-maker or staff member is paid or ranked by the number of misstatements found or referrals made.
 
+**Named parties:** every public body, Operating Party, System, and Institution whose figures or accounts the office verifies or audits, and their owners, contractors, or trade associations.
+
 <a id="4-what-it-verifies"></a>
 ### 4. What It Verifies
 

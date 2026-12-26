@@ -115,6 +115,7 @@ Pay set by each public body for itself invites self-dealing. Pay set by whoever 
 The Public Compensation Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
 - **Competency gate:** the gate covers labor economics, fair-compensation and LEQU valuation, job-classification methodology, public finance, and conflict-free incentive design.
+- **Named parties:** public-role holders, public-sector unions or associations, executive pay committees, and private compensation consultancies with a stake in public pay formulas.
 - **Its own pay:** the pay of the office's own seats and staff follows the same published schedule as other public roles, and the [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) places the office's own roles in their pay categories under §4 (*Public Pay Schedule*), by the same published rule that places every other role, and verifies their pay. The office does not set or score its own pay.
 
 <a id="4-public-pay-schedule"></a>

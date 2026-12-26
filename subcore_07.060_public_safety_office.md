@@ -160,6 +160,7 @@ The office's duties rest on these provisions.
 The Public Safety Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
 - **Competency gate:** the competency gate covers safety engineering, occupational and public health, epidemiology, criminology, violence and abuse, data protection, and statistical method, so that no single field sets how the office counts.
+- **Named parties:** employers, product manufacturers, facility operators, insurers, and public bodies whose safety incidents or injury outcomes the office counts and publishes.
 - **Proportion:** it collects only the information its duties need.
 - **No reward from outcomes:** no decision-maker or staff member is paid or ranked by the number of reports, referrals, or actions that follow from its work.
 

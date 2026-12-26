@@ -114,6 +114,7 @@ The Exceptional Powers Review Office is an Independent Body and meets [Chapter S
 These rules cover who may sit, and whom they must stay independent of:
 
 - **Competency gate:** the competency gate covers investigation, forensic evidence, the law of force and covert power, the care of bereaved families and survivors, and statistics including statistical process control.
+- **Named parties:** police, special enforcement bodies, defense forces, detention and custodial operators, security services, and contractors supplying force or covert tools to covered bodies.
 - **Mixed backgrounds:** some investigators bring experience of the kinds of work they review, and at least half of the decision-makers have never served in a covered body.
 - **Cooling-off:** no decision-maker or investigator may have served in, or may join, a covered body within the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), and no investigator works on a case involving a body it served in.
 
