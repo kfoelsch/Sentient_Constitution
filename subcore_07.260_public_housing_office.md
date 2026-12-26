@@ -111,7 +111,7 @@ It stands apart from the Public Standards Office for a reason. That office stays
   - [Chapter Two §4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint).
 - Chapter Four (*Foundational Rights*):
   - **Article III-A** (*Survival*);
-  - **Article III-G** (*Displacement from Home*); and
+  - **Article III-G** (*Temporary Displacement from Home*) and **Article III-H** (*Permanent Displacement from Home*); and
   - **Article VII-F** (*Freedom from Unreasonable Search and Seizure*).
 
 <a id="3-independence-and-placement"></a>
@@ -284,7 +284,7 @@ Treatment is done by qualified workers, on these terms:
   - **The usual rule:** every entry follows [Article VII-H](core_04.010_rights_part_b.md#article-vii-h-entry-for-upkeep) (*Entry for Upkeep*), including its notice of the work, the time, and any potentially hazardous materials. A plan for a whole building or area adds no power to enter.
   - **If a resident refuses:** the office first looks for a method or time the resident accepts. If the hazard would still spread, it may ask a forum for an order.
 - **The safest method that works:** prevention, sealing, heat, traps, and better airflow come before pesticides and other potentially hazardous materials. Pest control causes no needless suffering and protects other species.
-- **Care for residents:** where a home cannot be used during the work, the owner houses the residents under [Article III-G](core_04.000_rights_part_a.md#article-iii-g-displacement-from-home) (*Displacement from Home*), or this office does so the same day and settles the bill afterward. The office funds help with preparing the home, and replaces essential belongings that must be destroyed.
+- **Care for residents:** where a home cannot be used during the work, the owner houses the residents under [Article III-G](core_04.000_rights_part_a.md#article-iii-g-temporary-displacement-from-home) (*Temporary Displacement from Home*), or this office does so the same day and settles the bill afterward. The office funds help with preparing the home, and replaces essential belongings that must be destroyed.
 - **Proof that it worked:** the home is tested again after the work, and treated again at no cost if the hazard remains. The cause, such as a leak or a gap, is fixed too.
 
 **No blame:** pests and bad air are treated as shared problems. Notices do not name the home where a hazard was found, and no one may punish, evict, or shame a resident over it.
@@ -383,7 +383,7 @@ A **condemning order** is a written decision that a home, or part of one, may no
 - **Safeguards:**
   - **Notice and challenge:** residents and the owner get the evidence and the reasons in writing. If any of them objects, the order waits for the forum.
   - **Who reviews it:** a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) for building safety reviews every order that is challenged and every order for good. It decides within the time [Subcore 7-AA §7.3 Which Forum Reviews It](subcore_07.270_public_inspection_office.md#73-which-forum-reviews-it) sets for the risk class of the danger.
-  - **Danger that cannot wait:** the Public Inspection Office may use a danger stop under [Subcore 7-AA §7 Danger Stops](subcore_07.270_public_inspection_office.md#7-danger-stops). Residents are housed the same day under **Article III-G** (*Displacement from Home*), by this office if the owner does not.
+  - **Danger that cannot wait:** the Public Inspection Office may use a danger stop under [Subcore 7-AA §7 Danger Stops](subcore_07.270_public_inspection_office.md#7-danger-stops). Residents are housed the same day under **Article III-G** (*Temporary Displacement from Home*), by this office if the owner does not.
   - **No eviction by the office:** the order closes a building. If a resident refuses to leave, only a forum may order it, on the terms of **Article III-A** (*Survival*).
 
 <a id="72-ruling-on-long-term-viability"></a>
@@ -436,7 +436,7 @@ The ruling is published with a map, and binds public and private builders alike:
 <a id="74-moving-with-dignity"></a>
 #### 7.4 Moving with Dignity
 
-These protections apply whenever a home closes or a place is found not viable:
+These protections apply whenever a home closes or a place is found not viable. They add to what [Article III-H](core_04.000_rights_part_a.md#article-iii-h-permanent-displacement-from-home) (*Permanent Displacement from Home*) requires of an owner:
 
 - **For residents:**
   - **A safe home first:** no home is closed until each resident has been offered another they can afford, as near as is safe, with moving costs paid. Where the danger cannot wait, safe shelter comes first and the lasting home follows.

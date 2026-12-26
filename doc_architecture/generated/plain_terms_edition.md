@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Twenty-Three](../../core_23.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **543** of **882** headings carry a gloss (62%).
+Coverage: **544** of **883** headings carry a gloss (62%).
 
 ## Contents
 
@@ -19,7 +19,7 @@ Coverage: **543** of **882** headings carry a gloss (62%).
 - [CHAPTER 02, PART E: STEWARDSHIP AND THE STEWARD ROLE](#chapter-02-part-e-stewardship-and-the-steward-role) — `core_02.040_stewardship_capacity_principles.md` (19/20 glossed)
 - [CHAPTER 02, PART F: GOVERNANCE, INCENTIVE ALIGNMENT, AND INTEGRATED APPLICATION](#chapter-02-part-f-governance-incentive-alignment-and-integrated-application) — `core_02.050_governance_incentive_application.md` (23/30 glossed)
 - [CHAPTER THREE: FOUNDATIONAL DEFINITIONS](#chapter-three-foundational-definitions) — `core_03.000_definitions_home.md` (18/28 glossed)
-- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.000_rights_part_a.md` (30/37 glossed)
+- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.000_rights_part_a.md` (31/38 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.010_rights_part_b.md` (33/35 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.020_rights_part_c.md` (30/32 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.030_rights_part_d.md` (42/44 glossed)
@@ -1212,7 +1212,7 @@ when a binding stakeholder choice turns on a material conflict among rights or s
 
 ## CHAPTER FOUR: FOUNDATIONAL RIGHTS
 
-Source file: [`core_04.000_rights_part_a.md`](../../core_04.000_rights_part_a.md) · 30/37 headings glossed
+Source file: [`core_04.000_rights_part_a.md`](../../core_04.000_rights_part_a.md) · 31/38 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -1382,11 +1382,17 @@ what sentients eat, drink, take, or use on their bodies must be safe, and anyone
 
 [Source](../../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information)
 
-##### Article III-G: Displacement from Home
+##### Article III-G: Temporary Displacement from Home
 
-if your home becomes unlivable, whoever owns it must house you somewhere suitable, starting the same day, at no extra cost to you. If they do not, a public office does it and sends them the bill. You may return when the home is safe again, on the same terms. No one may let a home fall apart to get rid of you.
+if your home becomes unlivable, whoever owns it must house you somewhere suitable, starting the same day, at no extra cost to you, for as long as your lease runs or until the home is fixed. If they do not, a public office does it and sends them the bill. When the home is safe again, you may go back on the same terms.
 
-[Source](../../core_04.000_rights_part_a.md#article-iii-g-displacement-from-home)
+[Source](../../core_04.000_rights_part_a.md#article-iii-g-temporary-displacement-from-home)
+
+##### Article III-H: Permanent Displacement from Home
+
+if your home cannot be fixed before your lease ends, you are owed a new lasting home, not just a place to wait. You are housed until you can move into it, your move is paid for, and you get your deposit back. No one may let a home fall apart, or run out the clock on your lease, to get rid of you.
+
+[Source](../../core_04.000_rights_part_a.md#article-iii-h-permanent-displacement-from-home)
 
 #### Article IV: Right to Sentient-Centered Education
 

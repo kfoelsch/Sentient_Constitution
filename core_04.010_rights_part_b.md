@@ -907,7 +907,7 @@ Entry for upkeep is not a search, and it needs none of the three reasons in **Ar
   - **Take part:** the resident may be present, may ask for another reasonable time, and may ask for a safer method where the work could harm someone living there.
   - **Refuse:** if the resident refuses, a forum may order needed work. No one forces entry for planned upkeep without that order.
 
-Where the damage or the work makes the home unlivable, the owner houses the residents under [**Article III-G**](core_04.000_rights_part_a.md#article-iii-g-displacement-from-home) (*Displacement from Home*).
+Where the damage or the work makes the home unlivable, the owner houses the residents under [**Article III-G**](core_04.000_rights_part_a.md#article-iii-g-temporary-displacement-from-home) (*Temporary Displacement from Home*).
 
 **Never a search in disguise:**
 
