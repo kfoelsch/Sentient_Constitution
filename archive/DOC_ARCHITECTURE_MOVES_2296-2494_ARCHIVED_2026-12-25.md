@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2493
+# Archived doc_architecture move history: moves 2296–2494
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -509,3 +509,5 @@ No limit was dropped. Committed.
 - `tools/test_sync_local.py` clones its base git fixture once into a cached template and copies it per test.
 
 No corpus text or audit rules changed.
+
+**Two thousand four hundred and ninety-fourth move (Draft Chapter Twelve violation consequences, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 3.2, 3.2.1, 3.2.2, 3.2.3, 3.2.4, 3.2.5, 3.3, 3.4, 3.4.1, 3.4.2, 3.4.3, 3.4.4 of [Chapter Twelve violation consequences](../project/translation_drafts/2026-12-25/ch12_violation_consequences/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.

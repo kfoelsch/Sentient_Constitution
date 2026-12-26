@@ -1752,11 +1752,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2217–2344:** Archived 2026-12-24 in [archive/DOC_ARCHITECTURE_MOVES_2217-2344_ARCHIVED_2026-12-24.md](archive/DOC_ARCHITECTURE_MOVES_2217-2344_ARCHIVED_2026-12-24.md) (base commit `309c7c3f2`). Entries retain their original wording.
 
-**Historical moves 2296–2493:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2493_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2493_ARCHIVED_2026-12-25.md) (base commit `f621eb731`). Entries retain their original wording.
+**Historical moves 2296–2494:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2494_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2494_ARCHIVED_2026-12-25.md) (base commit `b682776be`). Entries retain their original wording.
 
 **Historical moves 2481–2489:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2489_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2489_ARCHIVED_2026-12-26.md) (base commit `13e99a471`). Entries retain their original wording.
-
-**Two thousand four hundred and ninety-fourth move (Draft Chapter Twelve violation consequences, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 3.2, 3.2.1, 3.2.2, 3.2.3, 3.2.4, 3.2.5, 3.3, 3.4, 3.4.1, 3.4.2, 3.4.3, 3.4.4 of [Chapter Twelve violation consequences](project/translation_drafts/2026-12-25/ch12_violation_consequences/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand four hundred and ninety-fifth move (Draft Chapter Twelve violation consequences, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 4, 4.1, 4.1.1, 4.1.2, 4.1.3, 4.1.4, 4.1.5, 4.1.6, 4.1.7, 4.1.8 of [Chapter Twelve violation consequences](project/translation_drafts/2026-12-25/ch12_violation_consequences/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
@@ -1896,5 +1894,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand five hundred and forty-second move (Draft Chapter Fourteen anti-constitutional misconduct designation, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 5, 5.1, 5.2, 5.3, 5.4, 5.5 of [Chapter Fourteen anti-constitutional misconduct designation](project/translation_drafts/2026-12-26/ch14_anti_constitutional_misconduct_designation/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand five hundred and forty-third move (Draft Chapter Fourteen anti-constitutional misconduct designation, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 6, 7, 7.1, 7.2, 7.3 of [Chapter Fourteen anti-constitutional misconduct designation](project/translation_drafts/2026-12-26/ch14_anti_constitutional_misconduct_designation/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and forty-fourth move (Draft Subcore 14-A misconduct pattern applications, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings chapter, 1, 2 of [Subcore 14-A misconduct pattern applications](project/translation_drafts/2026-12-26/ch14a_misconduct_pattern_applications/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Next file:** [README.md](README.md)
