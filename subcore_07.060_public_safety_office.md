@@ -382,7 +382,10 @@ The **Public Safety Record** is the collection of all the safety records the off
 
 These rules apply to every report and survey answer:
 
-- **Held by the office:** identifiable reports stay with the office, under [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy), for no longer than the published retention schedule allows.
+- **Held by the office:** identifiable reports stay with the office, under [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy), on these time limits:
+  - **Safety records:** a safety record that identifies a sentient is kept for no longer than the **evidence-keeping period** (by default, seven years) of [Chapter Seventeen §5.5.5 Keeping the Evidence](core_17.000_forum_families_escalation_timeliness_support.md#555-keeping-the-evidence). It is kept longer only while an open case needs it, or where it shows a [harm with no time limit](core_17.000_forum_families_escalation_timeliness_support.md#552-harms-with-no-time-limit).
+  - **Survey answers:** what identifies the sentient is removed within the **survey identity period** (by default, one year). It is kept longer only if that sentient agrees to be asked again.
+  - **Afterward:** the office keeps only what identifies no sentient. An adopter's retention schedule may set shorter times for reports that no case could need.
 - **Totals by default:** the Public Risk Office, forums, certifiers, and other bodies receive data in totals that identify no sentient.
 - **Survey answers never released:** under [Chapter Seven §6.1.3 One-Way Statistics](core_07.000_independent_bodies.md#613-one-way-statistics), what a sentient tells the victimization survey is never released in a form that identifies anyone or used against anyone it identifies, and no forum order overrides this. Only the consent of the sentient concerned allows another use.
 

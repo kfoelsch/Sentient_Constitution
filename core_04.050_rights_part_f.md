@@ -1019,8 +1019,9 @@ This Article sets out the anti-delay floor for constitutional problem resolution
   - materiality-tier classification;
   - pipeline-stage milestones;
   - integrated-resolution outer bounds;
-  - overrun review; and
-  - anti-delay discipline.
+  - overrun review;
+  - anti-delay discipline; and
+  - the time limits for opening a case about a past act, in its [§5.5 Time Limits for Opening a Case](core_17.000_forum_families_escalation_timeliness_support.md#55-time-limits-for-opening-a-case).
   
   Domain walkthroughs: [Chapters Fourteen–Twenty-One application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes).
 - **Restoring notice and challenge after an emergency:** When an emergency pauses normal notice or the right to challenge, both must be restored within the same tier deadlines set under [**Chapter Seventeen §6 Emergency Measures and Continuation Burden**](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden). Keeping a restriction past those deadlines requires the written necessity proof that section demands. This Article never creates a slower emergency clock.

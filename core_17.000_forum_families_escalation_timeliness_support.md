@@ -2,7 +2,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Seventeen**: its purpose, role, and scope (§1), forum family definitions (§3), escalation and questions for ruling (§4), timely resolution and anti-delay discipline (§5), emergency measures (§6), the escalation chain, capacity, and emergency succession (§7), and forum support before, during, and after review, including forensic support (§8). [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) carries forum supervision and standards; default venue, primary-stakes routing, and intake triage; forum cases; and transfer, consolidation, and anti-self-judging. Forums **supervise** dispute handling under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) **participation**, **oversight**, and **timeliness** legs, scaled to [material stake](core_00.000_preamble.md#material-stake). Use [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) for pipeline navigation. Operational forum mechanics remain in designated implementation files. Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Seventeen**: its purpose, role, and scope (§1), forum family definitions (§3), escalation and questions for ruling (§4), timely resolution, anti-delay discipline, and time limits for opening a case (§5), emergency measures (§6), the escalation chain, capacity, and emergency succession (§7), and forum support before, during, and after review, including forensic support (§8). [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) carries forum supervision and standards; default venue, primary-stakes routing, and intake triage; forum cases; and transfer, consolidation, and anti-self-judging. Forums **supervise** dispute handling under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) **participation**, **oversight**, and **timeliness** legs, scaled to [material stake](core_00.000_preamble.md#material-stake). Use [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) for pipeline navigation. Operational forum mechanics remain in designated implementation files. Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
 >
 > **Upstream:** [core_16.000_forum.md](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (Chapter Sixteen)
 > **Next:** [core_18.000_assemblies.md](core_18.000_assemblies.md)<br>
@@ -906,6 +906,78 @@ These rules set how often review recurs and what counts as delay:
     - punish the wrong party;
     - offer a fix that does not fit the harm; or
     - cut off challenge and appeal.
+
+<a id="55-time-limits-for-opening-a-case"></a>
+#### 5.5 Time Limits for Opening a Case
+
+*In plain terms: most cases about a past act must be opened within the **case-opening period**, seven years by default from when the harm could be found. The gravest harms have no time limit. Evidence is kept long enough for the case to be heard, and an old accusation still has to be proven.*
+
+The clocks above govern a case once it is open. This subsection governs how long after an act a forum may open one.
+
+<a id="551-the-seven-year-default"></a>
+##### 5.5.1 The Seven-Year Default
+
+A forum may open a case that seeks a sanction or a remedy for a past act only within the **case-opening period** (by default, seven years):
+
+- **Who it protects:** it applies alike to every sentient, system, and Institution accused.
+- **Longer, never shorter:** an adopter may publish a longer period for a kind of harm. It may not publish a shorter one.
+- **What opens in time stays open:** a case opened within the period is not lost because it ends after it.
+
+<a id="552-harms-with-no-time-limit"></a>
+##### 5.5.2 Harms with No Time Limit
+
+A case about any of these may be opened at any time:
+
+- **Judged by the harm done:**
+  - **Killing:** unlawfully causing a sentient's death.
+  - **Lasting harm:** permanent physical harm or permanent [psychological harm](definitions/harm_and_proportionality.md#defa17-psychological-harm), caused by aggravated assault or by any other violation. A crime against property counts when it has that result, such as arson, or a fraud that takes a home.
+- **Judged by the act:**
+  - **Grave acts against a sentient:** sexual violence, trafficking, enslavement, and torture.
+  - **Grave abuse of public power:** using public power to unlawfully take a sentient's life, liberty, or survival essentials, or to hide that this was done.
+  - **Anti-constitutional misconduct:** conduct that would meet the criteria of [Chapter Fourteen §5 Criteria Set](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale).
+
+**Opening an older case:** the name given to the accusation is not enough. After the case-opening period, the forum opens the case only on credible evidence that the harm or act is one of these. If the final violation finding does not confirm that it was, the case ends without a sanction.
+
+<a id="553-when-the-period-runs"></a>
+##### 5.5.3 When the Period Runs
+
+The period starts and pauses as follows:
+
+- **Start:**
+  - **Discovery:** it starts when the harm was discovered, or when a sentient in the same position reasonably could have discovered it.
+  - **Linked or continuing acts:** for a pattern of abuse under [Subcore 19-D §5.2 Patterns of Abuse and Targeted Attacks](subcore_19.040_violence_risk_and_survivor_safeguards.md#52-patterns-of-abuse-and-targeted-attacks) it starts at the last linked act, and for harm that continues it starts when the harm stops.
+- **Pause:**
+  - **The one harmed cannot act:** it does not run while the harmed sentient is a [developing sentient](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability), or is under the control of the accused.
+  - **The accused prevents it:** it does not run while the accused hides the act or their part in it, or flees to avoid a case. Staying silent or denying the accusation is not hiding.
+
+<a id="554-what-the-limit-does-and-does-not-do"></a>
+##### 5.5.4 What the Limit Does and Does Not Do
+
+The limit protects against stale accusations and changes nothing else:
+
+- **Fair to the accused:**
+  - **No revival:** once the period has ended, no later rule, vote, or order reopens it for that act.
+  - **Same proof:** an older case needs the same proof as a new one. Evidence lost with time is never held against an accused who did not destroy or hide it.
+- **Never blocked by it:**
+  - **Safety and care:** protection from present danger, and care and support for those harmed.
+  - **Harm still going on:** a duty to stop or repair harm that continues, such as pollution or an unsafe building.
+  - **Challenges that are not accusations:** correcting an official record, or challenging a rule, order, or restriction still in force.
+- **Proven violations remain:** the limit applies to opening a case, never to a violation already verified. As [Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) says, the passage of time alone never resolves one.
+
+<a id="555-keeping-the-evidence"></a>
+##### 5.5.5 Keeping the Evidence
+
+A forum, enforcement office, or other body that holds evidence of a possible violation keeps it on these terms:
+
+- **How long:**
+  - **Default:** it keeps the evidence for the **evidence-keeping period** (by default, seven years), counted from the day it received the evidence.
+  - **While needed:** it keeps the evidence longer while a case, appeal, or remedy that could use it is open, or while it knows that the case-opening period is still running.
+  - **Harms with no time limit:** it keeps evidence of a harm listed in [§5.5.2 Harms with No Time Limit](#552-harms-with-no-time-limit) for as long as the evidence could help prove or disprove it. An independent reviewer checks that need at least once every evidence-keeping period.
+- **Limits:**
+  - **Both sides:** evidence that helps the accused is kept on the same terms as evidence against them.
+  - **Not a reason to collect more:** this rule covers evidence already lawfully held. It allows no wider collection and no new use.
+  - **Then removed:** when the need ends, the holder deletes the evidence or removes everything that identifies a sentient.
+  - **Separate rules:** Forum Case Records follow [Subcore 17-D §4 Retention Classes and Physical Backup](subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup). Reports to the Public Safety Office follow [Subcore 7-F §6.2 How Reports Are Protected](subcore_07.060_public_safety_office.md#62-how-reports-are-protected).
 
 <a id="6-emergency-measures-and-continuation-burden"></a>
 

@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Twenty-Three](../../core_23.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **539** of **873** headings carry a gloss (62%).
+Coverage: **540** of **879** headings carry a gloss (61%).
 
 ## Contents
 
@@ -37,7 +37,7 @@ Coverage: **539** of **873** headings carry a gloss (62%).
 - [CHAPTER THIRTEEN: FINAL STANDING EFFECT, RESTORATION, AND ENFORCEMENT](#chapter-thirteen-final-standing-effect-restoration-and-enforcement) — `core_13.000_final_effect_restoration_enforcement.md` (12/18 glossed)
 - [CHAPTER FOURTEEN: ANTI-CONSTITUTIONAL MISCONDUCT DESIGNATION](#chapter-fourteen-anti-constitutional-misconduct-designation) — `core_14.000_misconduct_designation.md` (10/18 glossed)
 - [CHAPTER SIXTEEN: STANDARDS, ROUTING, AND FORUM CASES](#chapter-sixteen-standards-routing-and-forum-cases) — `core_16.000_forum.md` (6/34 glossed)
-- [CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT](#chapter-seventeen-forum-families-escalation-timely-resolution-and-support) — `core_17.000_forum_families_escalation_timeliness_support.md` (8/42 glossed)
+- [CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT](#chapter-seventeen-forum-families-escalation-timely-resolution-and-support) — `core_17.000_forum_families_escalation_timeliness_support.md` (9/48 glossed)
 - [CHAPTER EIGHTEEN: ASSEMBLIES](#chapter-eighteen-assemblies) — `core_18.000_assemblies.md` (12/28 glossed)
 - [CHAPTER NINETEEN: ENFORCEMENT](#chapter-nineteen-enforcement) — `core_19.000_enforcement.md` (9/13 glossed)
 - [CHAPTER TWENTY: CONSTITUTIONAL CONTRACT, LEGITIMACY, AUTHORIZATION, AND STEWARDSHIP](#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) — `core_20.000_governance.md` (16/33 glossed)
@@ -4110,7 +4110,7 @@ when many **affected** **parties** share the same underlying harm pattern, forum
 
 ## CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT
 
-Source file: [`core_17.000_forum_families_escalation_timeliness_support.md`](../../core_17.000_forum_families_escalation_timeliness_support.md) · 8/42 headings glossed
+Source file: [`core_17.000_forum_families_escalation_timeliness_support.md`](../../core_17.000_forum_families_escalation_timeliness_support.md) · 9/48 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -4273,6 +4273,42 @@ forum families must keep material disputes moving on published clocks that ordin
 *(no plain-terms gloss in source)*
 
 [Source](../../core_17.000_forum_families_escalation_timeliness_support.md#54-review-cadence-and-delay)
+
+##### 5.5 Time Limits for Opening a Case
+
+most cases about a past act must be opened within the **case-opening period**, seven years by default from when the harm could be found. The gravest harms have no time limit. Evidence is kept long enough for the case to be heard, and an old accusation still has to be proven.
+
+[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#55-time-limits-for-opening-a-case)
+
+###### 5.5.1 The Seven-Year Default
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#551-the-seven-year-default)
+
+###### 5.5.2 Harms with No Time Limit
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#552-harms-with-no-time-limit)
+
+###### 5.5.3 When the Period Runs
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#553-when-the-period-runs)
+
+###### 5.5.4 What the Limit Does and Does Not Do
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#554-what-the-limit-does-and-does-not-do)
+
+###### 5.5.5 Keeping the Evidence
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_forum_families_escalation_timeliness_support.md#555-keeping-the-evidence)
 
 #### 6. Emergency Measures and Continuation Burden
 
