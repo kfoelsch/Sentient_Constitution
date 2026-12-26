@@ -28,7 +28,7 @@ Subcore 12-B protective containment and stasis is fully drafted in [Subcore 12-B
 
 Subcore 12-C consequence orders and dissolution is fully drafted in [Subcore 12-C consequence orders and dissolution](2026-12-25/ch12c_consequence_orders_dissolution/README.md).
 
-Subcore 19-A special enforcement is partially drafted in [Subcore 19-A special enforcement](2026-12-26/ch19a_special_enforcement/README.md). The introduction and §§1, 2, 3.4, 5.1, and 6 have unreviewed drafts in all 19 languages.
+Subcore 18-A special enforcement is partially drafted in [Subcore 18-A special enforcement](2026-12-26/ch18a_special_enforcement/README.md). The introduction and §§1, 2, 3.1.5, 3.1.6, 3.4, 5.1, and 6 have unreviewed drafts in all 19 languages.
 
 Subcore 20-A non-regression determinations is fully drafted in [Subcore 20-A non-regression determinations](2026-12-26/ch20a_non_regression_determinations/README.md). Drafts remain unreviewed and unpublished.
 

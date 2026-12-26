@@ -1754,9 +1754,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2511:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md) (base commit `38bc5a907`). Entries retain their original wording.
 
-**Historical moves 2481–2621:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2621_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2621_ARCHIVED_2026-12-26.md) (base commit `ad0baa05b`). Entries retain their original wording.
-
-**Two thousand six hundred and twenty-second move (Refresh Chapter Eighteen assembly drafts, custodian, asked in session, 2026-12-26).** Refreshed §12 in all 19 languages against the signal-routing and research-request paragraph added in move 2613. Verified the other heading hashes, checked the section links against the English source, and updated the draft hashes, coverage ledger, and translation status report. Chapter Eighteen and Subcore 18-A have complete current drafts, still unreviewed and unpublished. Committed.
+**Historical moves 2481–2622:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2622_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2622_ARCHIVED_2026-12-26.md) (base commit `271afa89f`). Entries retain their original wording.
 
 **Two thousand six hundred and twenty-third move (Custodian sign-off renewed for Chapter Four, Parts A and B, custodian, asked in session, 2026-12-26, sign-off record only).** The custodian signed off on `core_04.000_rights_part_a.md` and `core_04.010_rights_part_b.md`. The renewed sign-off covers both whole files as of move 2621, including new Articles III-G, III-H, VII-G, and VII-H and the revised Article VII-F. Recorded in `tools/architecture/custodian_signoff.json`. Committed.
 
@@ -1855,5 +1853,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand six hundred and seventieth move (Custodian sign-off for definitions/corpus_and_authority.md, custodian, asked in session, 2026-12-26, sign-off record only).** The custodian signed off on `definitions/corpus_and_authority.md`. The sign-off covers the whole file as of move 2668. Recorded in `tools/architecture/custodian_signoff.json`. Committed.
 
 **Two thousand six hundred and seventy-first move (Draft Chapter Twenty-Three incorporation, custodian, asked in session, 2026-12-26).** Drafted all 14 headings of the migrated current English chapter across 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
+
+**Two thousand six hundred and seventy-second move (Continue Subcore 18-A translation drafts, custodian, asked in session, 2026-12-26).** Drafted §§3.1.5 and 3.1.6 in all 19 languages against the signed-off source. Updated the coverage tracker and corrected the stale tracker link. Drafts remain unreviewed and unpublished. Committed.
 
 **Next file:** [README.md](README.md)
