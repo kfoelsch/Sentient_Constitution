@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2532
+# Archived doc_architecture move history: moves 2481–2533
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -77,3 +77,5 @@ Dated records, archives, and translations keep their wording.
 - **Matched text:** [Article XVI-B](../core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) says the same. Committed.
 
 **Two thousand five hundred and thirty-second move (Reasons for a higher gift threshold, custodian, agreed in session, 2026-12-25, changes rules).** Under [Subcore 4-F §6.2 Gift Threshold](../subcore_04.060_integrity_triggers_enforcement.md#62-gift-threshold), an adopter that sets a gift threshold above the suggested figure, the median sentient's daily wage, now publishes its reasons with it, and again at each review that keeps it higher. Committed.
+
+**Two thousand five hundred and thirty-third move (Draft Subcore 13-A cross-adopter checks and remedy durability, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings chapter, 1, 2, 3 of [Subcore 13-A cross-adopter checks and remedy durability](../project/translation_drafts/2026-12-25/ch13a_cross_adopter_checks_remedy_durability/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Restored Markdown nesting and emphasis in 60 overview drafts after review. Also localized 12 overview labels found in review and updated the draft hashes. Published translations and rules remain unchanged. Committed.

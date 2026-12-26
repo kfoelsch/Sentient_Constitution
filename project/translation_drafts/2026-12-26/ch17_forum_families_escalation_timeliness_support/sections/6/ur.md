@@ -1,0 +1,27 @@
+<!-- locale: ur -->
+<!-- source-file-sha256: 4e120e5edeb7b649670d5bc430d1f0e1dc62af8192c4016d0b348dcbf63a5bc7 -->
+<!-- canonical-section-sha256: 44ff4fdedbbe8e3f2cd0e5c0eb0fa366a880d848e2d846450183421d9fd3af4c -->
+<!-- source-title: 6. Emergency Measures and Continuation Burden -->
+<!-- source-anchor: #6-emergency-measures-and-continuation-burden -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="6-emergency-measures-and-continuation-burden"></a>
+
+### 6. ہنگامی اقدامات اور تسلسل کا بار
+
+<details>
+<summary><strong><span style="color: #2563eb;">نفاذ (غیر عملی)</span></strong></summary>
+
+- [فورم کا تسلسل](corpus_forum/cf_16.450_forum_continuity.md#cf-16450-forum-continuity)
+- [ہنگامی فیصلہ](corpus_forum/cf_16.460_emergency_adjudication.md#cf-16460-emergency-adjudication)
+
+</details>
+<br>
+
+*سادہ الفاظ میں، ہنگامی حالات عبوری اقدامات کو جائز بنا سکتے ہیں، مگر ان کی حقیقی مدت اور جائزہ لازم ہے اور وہ عام حقوق سے مستقل بچنے کا راستہ نہیں بن سکتے، وجودی خطرے کا حوالہ دینے پر بھی۔ ابھی احاطہ کریں اور اطلاع و اعتراض کو فورمی تصفیے کی انہی مفاد کے مطابق مدتوں میں بحال کریں، جب کوئی بعد میں اسے «ممکن» کہے تب نہیں۔*
+
+یہ دفعہ ہنگامی اقدامات کی شرائط اور عملی اصول طے کرتی ہے۔ ہنگامی اقدام کا بعد از وقوع جائزہ [**دفعہ XXX-A** (*بعد از وقوع جائزہ اور افشا*)](core_04.050_rights_part_f.md#article-xxx-a-retrospective-review-and-disclosure) کے تحت ہے۔ اس کی عائد کردہ ہر پابندی کو [**دفعہ XXIX-B** (*پابندیوں کی کم از کم حدود*)](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) بھی پورا کرنا ہوگا۔
+
+یہ دفعہ درجوں کی آخری حدود اور دفعہ 5 کا **ہنگامی احاطے کے بعد اعتراض کی بحالی** کا اصول (*بروقت تصفیہ، اہمیت کے درجے اور تاخیر مخالف نظم*) دوبارہ استعمال کرتی ہے۔ [§5 بروقت تصفیہ، اہمیت کے درجے اور تاخیر روکنے کا نظم](#time-scale-settings) (*زمانی پیمانے کی ترتیبات*) میں ہنگامی حفاظتی اقدام کی 3 دن کی حد کے سوا دوسرا جدول نہیں بڑھاتی۔
+
+جہاں مربوط سمجھوتے کی خرابی کئی نظاموں یا خود حکمرانی کے اداروں تک پہنچے، [ذیلی متن 6-A §6 حکمرانی کے ادارے متاثر ہوں تو حکمرانی کا تسلسل](subcore_06.010_constitutional_lanes.md#6-governance-continuity-when-governance-bodies-are-compromised) وسیع سطح کے ردعمل اور [عبوری تسلسل کا اختیار](definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority) کو انہی مدتوں، تسلسل کے بار اور جائزے کی کم از کم حدود کے تحت چلاتا ہے۔
