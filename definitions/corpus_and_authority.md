@@ -512,11 +512,11 @@ See **Anti-Segmentation Principle**.
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — supporting measure.
 
-    **Primary assessment:** Walk the kind-list in O, top to bottom. For the matter at hand:
-    1. Identify every kind that materially applies — do not stop at the first match.
-    2. Apply each applicable kind from its canonical owner home (linked in the kind-list).
-    3. Where kinds conflict or appear to conflict, higher kinds control; lower kinds must be read to satisfy, not narrow, higher kinds.
-    4. Reject generic "constraint" claims that do not name the kind and owner home.
+    **Primary assessment:** Go through the five kinds listed under *What it is*, from the first to the last. For the matter at hand:
+    1. **Find every kind that materially applies:** more than one often does, so do not stop at the first one that fits.
+    2. **Use the actual rule, not just the name of its kind:** the list only sorts the rules. Follow the links in it to the place where each rule is officially stated, and apply it as written there.
+    3. **If two kinds seem to conflict, the higher one on the list wins:** read the lower one in a way that still meets the higher one in full. The lower one may never be used to cut the higher one back.
+    4. **Reject vague claims:** someone who says "a constraint requires this" must say which kind it is and where the rule is officially stated.
 <a id="constitutional-constraint-c"></a>
 <a id="constitutional-constraint-violation"></a>
 <a id="constitutional-constraint-violation-a"></a>
