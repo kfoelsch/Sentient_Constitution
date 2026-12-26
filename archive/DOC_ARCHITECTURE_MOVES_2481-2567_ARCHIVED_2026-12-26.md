@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2566
+# Archived doc_architecture move history: moves 2481–2567
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -164,3 +164,5 @@ Dated records, archives, and translations keep their wording.
 - **Entry limits:** homes need consent, a forum's order, or a life in immediate danger. Inspectors use no force, and never inspect a sentient's body or mind.
 - **Danger stop (new restriction power):** only for a danger that could kill or cause serious injury before a forum could act, and only the dangerous machine, area, activity, or product. A forum starts review within 24 hours, and the stop ends within three days unless the forum continues it. These are the existing Tier A Emergency-setting clocks of Subcore 17-B §3.
 - **Matching edits:** Chapter Two §4.1 and Chapter Seven §7.3 describe the new role; Article III-D's Trace, Subcore 7-L §7, and Subcore 7-S §1 follow it; scenario RS-CH2-RISK-010 is updated. In 7-F, §§1, 2, 3, 5, and the later sections follow the new role, and the former §§8 to 10 are now §§9 to 11 (Subcore 7-J's cite is updated).
+
+**Two thousand five hundred and sixty-seventh move (Standing sync-local permission, custodian, asked in session, 2026-12-26).** Recorded the custodian’s standing permission for sessions to run `make sync-local`, including cleanup of Git lock files older than ten minutes, without repeated deletion approval unless revoked. Updated AGENTS.md and GIT-LOCAL-SYNC-01 point 10. Other sync safeguards remain in force. Committed.

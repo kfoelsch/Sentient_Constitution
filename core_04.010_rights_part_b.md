@@ -797,8 +797,8 @@ This Article is a boundary on every power in this Constitution. A rule that lets
 
 - **Only for one of three reasons:** no one may search or take anything unless one of these three reasons applies. The only exceptions are the two limited safety searches described below:
   - **Consent:** the sentient freely gives informed [Consent](definitions/agency_consent_expression.md#defp-s12-consent), and may limit or withdraw it at any time. Consent is not free when it is the price of housing, work, care, or another essential. One resident's consent does not open another resident's private space or belongings.
-  - **A forum's approval in advance:** an independent forum approves it on the terms below.
   - **Immediate danger:** a sentient faces death or serious injury unless someone acts before a forum could. The search or seizure goes no further than ending the danger. Independent review begins inside the Tier A [prompt-review window](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review), which is 24 hours. The risk of losing evidence is not by itself immediate danger.
+  - **A forum's approval in advance:** an independent forum approves it on the terms below.
 - **What a forum's approval requires:**
   - **Specific facts:** verified facts give good reason to believe that a named thing or sentient connected to a violation or a danger will be found in a named place. A rumor, a risk score, a group the sentient belongs to, or protected activity is never enough.
   - **Narrow terms:** the approval names the place, who or what may be looked for or taken, who may act, and when it expires. Less intrusive means would not work. No approval is open-ended or covers a whole group or area.

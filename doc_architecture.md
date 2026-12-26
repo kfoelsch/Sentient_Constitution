@@ -1754,9 +1754,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2511:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md) (base commit `38bc5a907`). Entries retain their original wording.
 
-**Historical moves 2481–2566:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2566_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2566_ARCHIVED_2026-12-26.md) (base commit `3cf351443`). Entries retain their original wording.
-
-**Two thousand five hundred and sixty-seventh move (Standing sync-local permission, custodian, asked in session, 2026-12-26).** Recorded the custodian’s standing permission for sessions to run `make sync-local`, including cleanup of Git lock files older than ten minutes, without repeated deletion approval unless revoked. Updated AGENTS.md and GIT-LOCAL-SYNC-01 point 10. Other sync safeguards remain in force. Committed.
+**Historical moves 2481–2567:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2567_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2567_ARCHIVED_2026-12-26.md) (base commit `8c7dee635`). Entries retain their original wording.
 
 **Two thousand five hundred and sixty-eighth move (Draft Chapter Seventeen forum families, escalation, timely resolution, and support, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings chapter, 1, 2, 3, 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7 of [Chapter Seventeen forum families, escalation, timely resolution, and support](project/translation_drafts/2026-12-26/ch17_forum_families_escalation_timeliness_support/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
@@ -1884,5 +1882,7 @@ Committed.
 **Two thousand six hundred and fifteenth move (Translation status report, custodian, asked in session, 2026-12-26).** Added a generated human-readable translation report with chapter, language, source-file, draft freshness, and separate publication-review views. Added terminal and refresh targets, linked the report from the work ledger, and tested coverage accounting against changed sources and missing or duplicate drafts. The report does not alter translations or mark drafts reviewed. Committed.
 
 **Two thousand six hundred and sixteenth move (Plain words for when a search is allowed, custodian, asked in session, 2026-12-26, wording only).** The custodian asked for a plainer version of the sentence that introduces the three search grounds in [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*). It now says that no one may search or take anything unless one of three reasons applies, apart from the two limited safety searches. "Search grounds" becomes "reasons" in that Article and in the lines that cite it in Chapter Four Parts D and E and Subcores 7-AA and 19-C. No rule changed. Committed.
+
+**Two thousand six hundred and seventeenth move (Forum approval listed last among the reasons for a search, custodian, asked in session, 2026-12-26, order only).** In [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*), *A forum's approval in advance* is now the last of the three reasons, so that it leads into the terms of approval that follow. No rule changed. Committed.
 
 **Next file:** [README.md](README.md)
