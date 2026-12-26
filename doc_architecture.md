@@ -1754,9 +1754,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2511:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md) (base commit `38bc5a907`). Entries retain their original wording.
 
-**Historical moves 2481–2513:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2513_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2513_ARCHIVED_2026-12-26.md) (base commit `600cc93ba`). Entries retain their original wording.
-
-**Two thousand five hundred and fourteenth move (Draft Subcore 12-A special locks, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 3.7 of [Subcore 12-A special locks](project/translation_drafts/2026-12-25/ch12a_special_locks/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+**Historical moves 2481–2514:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2514_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2514_ARCHIVED_2026-12-26.md) (base commit `1de1bdf23`). Entries retain their original wording.
 
 **Two thousand five hundred and fifteenth move (Draft Subcore 12-A special locks, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 3.8 of [Subcore 12-A special locks](project/translation_drafts/2026-12-25/ch12a_special_locks/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
@@ -1883,5 +1881,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 - **Layout only:** §§2, 4, 6, 8, and 10 are split into subsections, long lists are grouped, missing Trace blocks are added, and internal cites are linked. Subcore 7-D §1 now cites Chapter Seven §3.5 for the separation rule.
 
 **Two thousand five hundred and sixty-third move (Public Safety Office counts combined causes and shared exposures, custodian, asked in session, 2026-12-26).** Wider scope for [Subcore 7-F](subcore_07.060_public_safety_office.md#43-combined-causes-and-shared-exposures). New §4.3 covers harm from several causes at once (such as intoxication with equipment), shared exposures (second-hand smoke, wildfire smoke, and indoor air and ventilation hazards), and slow harm with no single incident. Each safety record lists every known or suspected factor, harm with several causes is counted once in the overall total, and listing a factor is not a finding of fault. Matching edits: §1 *Fields*, §4.4 (exposures collected), §4.5 (the reports that public bodies and Class C or higher bodies make include §4.3), §4.6, §5, §7 (combinations shown), and §8.2. The former §§4.3 to 4.5 are now §§4.4 to 4.6, and §7 is split into §§7.1 and 7.2 (layout only).
+
+**Two thousand five hundred and sixty-fourth move (Name combined causes and shared exposures in Subcore 7-F §1, custodian, asked in session, 2026-12-26, wording and layout only).** The *Fields* entry in §1 of [Subcore 7-F](subcore_07.060_public_safety_office.md#1-purpose-role-and-scope) is now a list of three kinds of coverage, and the third names combined causes and shared exposures with examples. It summarizes §4.3 and changes no scope.
 
 **Next file:** [README.md](README.md)

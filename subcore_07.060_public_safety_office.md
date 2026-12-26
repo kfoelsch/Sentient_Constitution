@@ -49,7 +49,13 @@ Subcore 7-F is the constitutional owner of the **Public Safety Record**, the **p
   - The office works with the other offices without being under any of them ([§8 Working with the Other Offices](#8-working-with-the-other-offices)).
   - The office keeps a public trail of its work and can be audited and challenged ([§9 Records, Audit, and Challenge](#9-records-audit-and-challenge)).
 
-**Fields:** the office covers every industry and field of activity in which work, products, places, systems, or services can injure or kill sentients or harm their health, including every one that is material under [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), the deaths, violence, abuse, and crime that no single industry carries, and harm from combined causes and shared exposures. [§4 Collecting Safety Data](#4-collecting-safety-data) names the fields in detail, and none may be removed.
+**Fields:** the office covers:
+
+- **Every industry and field of activity:** those in which work, products, places, systems, or services can injure or kill sentients or harm their health, including every one that is material under [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality);
+- **Harm no single industry carries:** deaths, violence, abuse, and crime; and
+- **Combined causes and shared exposures:** harm from several factors acting together, such as intoxication while using equipment, from hazards that reach those who did not create them, such as second-hand smoke, wildfire smoke, and poor indoor ventilation, and from exposure that builds up slowly.
+
+[§4 Collecting Safety Data](#4-collecting-safety-data) names the fields in detail, and none may be removed.
 
 **Out of scope:** The office counts, protects, and publishes. It does not:
 
