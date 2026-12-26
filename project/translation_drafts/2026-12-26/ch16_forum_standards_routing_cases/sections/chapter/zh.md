@@ -39,7 +39,7 @@
 
 - 上游：
   - [子核心10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)（S10-B）（*为本章分流争议提供基础的问题1记录与问题2测量*）；
-  - [~](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling)（S10-D §6）（*常设位置规则*）；
+  - [子核心10-D §6](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling)（S10-D §6）（*常设位置规则*）；
   - [子核心10-D §8 统一尺度](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)（S10-D §8）（*共用五倍LEQU区间与分轴记录*）；
   - [子核心10-D §§5.1–5.2](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles)（S10-D §5.1）（*跨轴标准化描述目录，包括不改变位置的贡献轴和违规轴描述*）；
   - [第十四章](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)（14.000）（*符合条件的第十章第7至9位所对应的反宪法不当行为认定*）；
@@ -60,7 +60,7 @@
   - [CF-16.405](corpus_forum/cf_16.405_forum_formation_chamber_structure.md#cf-16405-forum-formation-forum-structure-mapping-and-chamber-structure)（*场所设立、结构映射与审理庭结构*）、[CF-16.415](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)（*分流运作、移交、裁定问题与代表性处理*）和[CF-16.420](corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways)（*上诉、二次审查与用尽路径*）涉及场所运作规则；
   - [第20章](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship)（20.000），涉及治理正当性与裁判角色的关系；
   - [第24章](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge)（24.000）（已采纳程序层的*纳入规则*）。
-- **参照：** [~](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling)（S10-D §6）（*常设位置规则*）；[子核心10-D §§5.1–5.2](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles)（S10-D §5.1）（*跨轴标准化的贡献轴和违规轴描述*）。
+- **参照：** [子核心10-D §6](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling)（S10-D §6）（*常设位置规则*）；[子核心10-D §§5.1–5.2](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles)（S10-D §5.1）（*跨轴标准化的贡献轴和违规轴描述*）。
 - **另参照：** [子核心10-F §5 描述整合与附件标准化](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization)（S10-F §5）及其第3节按主要争点分流；[README.md](README.md)（*阅读顺序与语料组织*）；[doc_architecture.md](doc_architecture.md)（*未经采纳不具约束力的编辑图谱*）。
 - **应用示例（不增加规则）：** [CJS-14.105 应用示例](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes)：每个完整实例均涉及场所分流和层级时限，例如[CJS-14.105 §5 流程超限与缺失四要素的场所](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums)和[CJS-14.105 §6 存在可信感知能力指标的不合规部署（A级）](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-6-non-compliant-deployment-with-a-credible-sentience-indicator-tier-a)。
 </details>

@@ -27,7 +27,7 @@
 - 함께 읽을 항목:
   - [헌법의 네 요소](core_00.000_preamble.md#constitutional-tetrad) — **참여**, **감독**, **적시성** 요소;
   - [중대한 이해관계](core_00.000_preamble.md#material-stake) 주요 이해관계별 분류에는 비례성이 적용된다;
-  - [~](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (S10-D §6) (*상시 자리 규칙*);
+  - [하위핵심 10-D §6](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (S10-D §6) (*상시 자리 규칙*);
   - [서브코어 10-D §8 통합 척도](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (S10-D §8) (*공통 5배 LEQU 구간과 별도 축 기록*);
   - [서브코어 10-D §§5.1–5.2](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) (S10-D §5.1) (*영향 등급을 바꾸지 않고 주요 이해관계를 알리는 축간 정규화 기술자*);
   - **[CF-16.415](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)** (*분류 운영, 이송, 결정 질문 및 대표 처리*) 및

@@ -27,7 +27,7 @@
 - 併読：
   - [憲法の四要素](core_00.000_preamble.md#constitutional-tetrad) — **参加**, **監督**, **適時性** 要素;
   - [重大な利害](core_00.000_preamble.md#material-stake) 主要利害による振分けには比例性を適用する;
-  - [~](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (S10-D §6) (*常設記録位置の文法*);
+  - [副中核10-D §6](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (S10-D §6) (*常設記録位置の文法*);
   - [副中核10-D §8 統一尺度](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (S10-D §8) (*共通の5倍LEQU帯と軸別記録*);
   - [副中核10-D §§5.1–5.2](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) (S10-D §5.1) (*影響段階を変えず主要な利害を示す軸横断の共通記述子*);
   - **[CF-16.415](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)** (*振り分け運用、移送、裁定事項、代表的取扱い*）と

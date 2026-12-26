@@ -27,7 +27,7 @@
 - อ่านประกอบ:
   - [องค์ประกอบสี่ประการของรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad) — **การมีส่วนร่วม**, **การกำกับดูแล**, **ความทันท่วงที** องค์ประกอบ;
   - [ส่วนได้เสียที่มีสาระสำคัญ](core_00.000_preamble.md#material-stake) ใช้สัดส่วนกับการจัดส่งตามส่วนได้เสียหลัก;
-  - [~](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (S10-D §6) (*ไวยากรณ์ช่องสถานะ*);
+  - [แกนย่อย 10-D §6](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (S10-D §6) (*ไวยากรณ์ช่องสถานะ*);
   - [ซับคอร์ 10-D §8 มาตรวัดรวม](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (S10-D §8) (*ช่วง LEQU ห้าเท่าร่วมและบันทึกแกนแยก*);
   - [ซับคอร์ 10-D §§5.1–5.2](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) (S10-D §5.1) (*คำอธิบายข้ามแกนที่ปรับมาตรฐานเพื่อระบุส่วนได้เสียหลักโดยไม่เปลี่ยนระดับผลกระทบ*);
   - **[CF-16.415](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)** (*การจัดส่ง โอน คำถามเพื่อวินิจฉัย และการปฏิบัติต่อตัวแทน*) และ

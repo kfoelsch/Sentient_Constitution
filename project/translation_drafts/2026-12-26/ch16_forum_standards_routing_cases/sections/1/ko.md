@@ -17,7 +17,7 @@
   - [서브코어 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F);
   - [제14장](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000)
   - [제2장](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) (*원칙과 해석 제약*);
-  - [서브코어 3-A~3-C](subcore_03.010_definition_structure.md) (*추적과 검증 요건*);
+  - [서브코어 3-A부터 3-C](subcore_03.010_definition_structure.md) (*추적과 검증 요건*);
   - [제3장](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) (*본문 위치 항목에서 서브코어 3-A~3-C와 함께 읽는 정의*);
   - [제4장](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) (*이 장이 함께 적용하는 기본권 최저선*).
 - 하위 항목:

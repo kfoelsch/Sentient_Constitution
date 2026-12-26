@@ -11,7 +11,7 @@
 
 包括**公开受理类别**、可归责受理记录、独立性与**质疑**要求，以及在**受理目标时限**内审查**有争议的**分流等运行要求，见**CF-16.415**（*分流运作、移送、裁决问题与代表处理*）。
 
-各场所类别的**初始访问**须在相应层级的**受理目标时限**（[Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)）内实现，并可充分质疑，以确保
+各场所类别的**初始访问**须在相应层级的**受理目标时限**（[子核心17-B §3 阶段目标与外部上限](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)）内实现，并可充分质疑，以确保
 - 本节按主要争点分流保持实效；
 - 延误或不透明的门槛筛选不使第6节及第十七章第4节的移送、合并、认证与备用规则失效。
 

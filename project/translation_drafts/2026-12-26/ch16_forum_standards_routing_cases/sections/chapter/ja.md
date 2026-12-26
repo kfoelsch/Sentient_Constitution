@@ -39,11 +39,11 @@
 
 - 上流：
   - [副中核10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)（S10-B）（*本章が振り分ける争いを生む質問1の記録と質問2の測定*）；
-  - [~](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling)（S10-D §6）（*常設位置の文法*）；
+  - [副中核10-D §6](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling)（S10-D §6）（*常設位置の文法*）；
   - [副中核10-D §8 統一尺度](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)（S10-D §8）（*共通の5倍LEQU帯と軸別記録*）；
   - [副中核10-D §§5.1–5.2](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles)（S10-D §5.1）（*軸横断の正規化記述目録。位置を動かさない貢献軸と違反軸の記述を含む*）；
   - [第14章](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)（14.000）（*第10章の該当する位置7～9に対応する反憲法的不正行為の指定*）；
-  - [副中核3-A〜3-C](subcore_03.010_definition_structure.md) (*記録、検証、追跡の要件*);
+  - [サブコア3-Aから3-C](subcore_03.010_definition_structure.md) (*記録、検証、追跡の要件*);
   - [第3章](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) (*基礎的定義*);
   - [第2章](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) (*解釈上の制約*);
   - [第4章 — 基本的権利](core_04.000_rights_part_a.md#chapter-four-foundational-rights)（4.000）から
@@ -60,7 +60,7 @@
   - [CF-16.405](corpus_forum/cf_16.405_forum_formation_chamber_structure.md#cf-16405-forum-formation-forum-structure-mapping-and-chamber-structure)（*審理の場の形成、構造の把握、部門構成*）、[CF-16.415](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)（*振り分け運用、移送、裁定事項、代表的取扱い*）、[CF-16.420](corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways)（*不服申立て、二次審査、手続尽用の経路*）は審理の場の運用原則について参照；
   - [第20章](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship)（20.000）統治の正統性が裁判の役割と交わる場合；
   - [第24章](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge)（24.000）（採用された手続層の*編入規律*）。
-- **併読：** [~](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling)（S10-D §6）（*常設位置の文法*）；[副中核10-D §§5.1–5.2](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles)（S10-D §5.1）（*軸横断の正規化された貢献軸・違反軸の記述*）。
+- **併読：** [副中核10-D §6](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling)（S10-D §6）（*常設位置の文法*）；[副中核10-D §§5.1–5.2](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles)（S10-D §5.1）（*軸横断の正規化された貢献軸・違反軸の記述*）。
 - **併せて参照：** [副中核10-F §5 記述の統合と添付の正規化](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization)（S10-F §5）と主要争点による同第3節の振り分け。[README.md](README.md)（*読順とコーパスの構成*）；[doc_architecture.md](doc_architecture.md)（*採用されなければ拘束しない編集上の地図*）。
 - **適用例（規則を追加しない）：** [CJS-14.105 適用例](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes)：各完全例には審理の場の振り分けと段階別期間が含まれる。例えば[CJS-14.105 §5 手続超過と四要素を欠く審理機関](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums)と[CJS-14.105 §6 信頼できる感覚性指標を伴う不適合配備（区分A）](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-6-non-compliant-deployment-with-a-credible-sentience-indicator-tier-a)。
 </details>

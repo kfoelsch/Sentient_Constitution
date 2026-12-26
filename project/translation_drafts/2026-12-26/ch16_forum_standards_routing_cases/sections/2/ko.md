@@ -18,7 +18,7 @@
   - [헌법의 네 요소](core_00.000_preamble.md#constitutional-tetrad): 네 요소 모두 심의기관에서 만난다.
     - [참여](definitions/apex_participation_leg.md#participation): 영향을 받은 감각 주체의 말을 들어야 한다;
     - [책임성](definitions/apex_accountability_leg.md#accountability): 누군가 결정에 책임을 져야 한다;
-    - [~](definitions/apex_oversight_leg.md#oversight): 독립 기관이 이루어진 일을 확인한다;
+    - [감독](definitions/apex_oversight_leg.md#oversight): 독립 기관이 이루어진 일을 확인한다;
     - [적시성](definitions/apex_timeliness_leg.md#timeliness): 너무 늦은 구제는 구제가 아니다;
   - [두 헌법적 목표](core_00.000_preamble.md#two-constitutional-aims): [연속성](core_00.000_preamble.md#continuity). 미해결 분쟁은 감각 주체가 의존하는 공동 체계를 약화하기 때문이다;
 - 제2장 원칙:

@@ -18,7 +18,7 @@
   - [องค์ประกอบสี่ประการของรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad): องค์ประกอบทั้งสี่มาพบกันในเวที
     - [การมีส่วนร่วม](definitions/apex_participation_leg.md#participation): ต้องรับฟังผู้มีความรู้สึกที่ได้รับผลกระทบ;
     - [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability): ต้องมีผู้รับผิดชอบคำตัดสิน;
-    - [~](definitions/apex_oversight_leg.md#oversight): หน่วยงานอิสระตรวจสิ่งที่ทำ;
+    - [การกำกับดูแล](definitions/apex_oversight_leg.md#oversight): หน่วยงานอิสระตรวจสิ่งที่ทำ;
     - [ความทันท่วงที](definitions/apex_timeliness_leg.md#timeliness): การเยียวยาที่ช้าเกินไปไม่ใช่การเยียวยา;
   - [จุดมุ่งหมายตามรัฐธรรมนูญสองประการ](core_00.000_preamble.md#two-constitutional-aims): [ความต่อเนื่อง](core_00.000_preamble.md#continuity) เพราะข้อพิพาทที่ค้างทำให้ระบบร่วมที่ผู้มีความรู้สึกพึ่งพาเสื่อมลง;
 - หลักการบทที่สอง

@@ -43,7 +43,7 @@
   - [సబ్‌కోర్ 10-D §8 ఏకీకృత ప్రమాణం](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (S10-D §8) (*ఉమ్మడి ఐదింతల LEQU స్థాయిలు, వేరు అక్ష రికార్డులు*);
   - [సబ్‌కోర్ 10-D §§5.1–5.2](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) (S10-D §5.1) (*స్థానాలను మార్చని సహకార, ఉల్లంఘన అక్ష వివరణలతో అక్షాల మధ్య ప్రమాణీకృత వివరణల జాబితా*);
   - [పద్నాలుగో అధ్యాయం](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) (*అర్హమైన పదో అధ్యాయం 7–9 స్థానాలకు సంబంధిత రాజ్యాంగ వ్యతిరేక దుష్ప్రవర్తన గుర్తింపు*);
-  - [ఉపమూలాలు 3-A నుంచి 3-C](subcore_03.010_definition_structure.md) (*రికార్డు, ధృవీకరణ, జాడ గుర్తింపు అంచనాలు*);
+  - [సబ్‌కోర్‌లు 3-A నుండి 3-C](subcore_03.010_definition_structure.md) (*రికార్డు, ధృవీకరణ, జాడ గుర్తింపు అంచనాలు*);
   - [అధ్యాయం 3](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) (*పునాది నిర్వచనాలు*);
   - [అధ్యాయం 2](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) (*వ్యాఖ్యాన పరిమితులు*);
   - [నాలుగో అధ్యాయం — ప్రాథమిక హక్కులు](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) నుంచి

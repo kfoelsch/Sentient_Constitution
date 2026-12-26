@@ -27,7 +27,7 @@
 - साथ पढ़ें:
   - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad) — **भागीदारी**, **पर्यवेक्षण**, **समयबद्धता** अंग;
   - [महत्त्वपूर्ण हित](core_00.000_preamble.md#material-stake) प्राथमिक हित के अनुसार मार्ग निर्धारण में अनुपात लागू होता है;
-  - [~](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (S10-D §6) (*स्थायी स्थान के नियम*);
+  - [उपमूल 10-D §6](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (S10-D §6) (*स्थायी स्थान के नियम*);
   - [उपखंड 10-D §8 एकीकृत पैमाना](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (S10-D §8) (*साझी पाँच-गुना LEQU पट्टियाँ और अलग अक्ष अभिलेख*);
   - [उपखंड 10-D §§5.1–5.2](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) (S10-D §5.1) (*प्रभाव स्तर बदले बिना प्राथमिक हित बताने वाले दोनों अक्षों के सामान्यीकृत विवरणक*);
   - **[CF-16.415](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)** (*मार्ग संचालन, हस्तांतरण, निर्णय के प्रश्न और प्रतिनिधिक व्यवहार*) और

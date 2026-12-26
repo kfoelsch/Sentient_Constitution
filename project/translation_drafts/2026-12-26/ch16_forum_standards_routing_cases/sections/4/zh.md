@@ -27,7 +27,7 @@
 - 参照：
   - [宪法四要素](core_00.000_preamble.md#constitutional-tetrad) — **参与**, **监督**, **及时性** 要素;
   - [重大利害](core_00.000_preamble.md#material-stake) 按比例原则适用于主要利害分流;
-  - [~](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (S10-D §6) (*常设位置规则*);
+  - [子核心10-D §6](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (S10-D §6) (*常设位置规则*);
   - [子核心10-D §8 统一尺度](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (S10-D §8) (*共用五倍LEQU区间与分轴记录*);
   - [子核心10-D §§5.1–5.2](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) (S10-D §5.1) (*说明主要利害且不改变影响级位的跨轴归一化描述符*);
   - **[CF-16.415](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)** (*分流运作、移交、裁定问题与代表性处理*）和

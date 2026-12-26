@@ -17,7 +17,7 @@
   - [副中核10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F);
   - [第14章](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000)
   - [第2章](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) (*原則と解釈上の制約*);
-  - [副中核3-A〜3-C](subcore_03.010_definition_structure.md) (*追跡と検証の要件*);
+  - [サブコア3-Aから3-C](subcore_03.010_definition_structure.md) (*追跡と検証の要件*);
   - [第3章](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) (*本文所在欄で副中核3-Aから3-Cと併読する定義*);
   - [第4章](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) (*本章が併せて適用する基本的権利の最低水準*).
 - 下流：

@@ -17,7 +17,7 @@
   - [ఉపమూలం 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F);
   - [పద్నాలుగో అధ్యాయం](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000)
   - [అధ్యాయం 2](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) (*సూత్రాలు, వ్యాఖ్యాన పరిమితులు*);
-  - [ఉపమూలాలు 3-A నుంచి 3-C](subcore_03.010_definition_structure.md) (*జాడ గుర్తింపు, ధృవీకరణ అంచనాలు*);
+  - [సబ్‌కోర్‌లు 3-A నుండి 3-C](subcore_03.010_definition_structure.md) (*జాడ గుర్తింపు, ధృవీకరణ అంచనాలు*);
   - [అధ్యాయం 3](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) (*పాఠ స్థానం భాగంలో సబ్‌కోర్‌లు 3-A నుండి 3-Cతో కలిపి చదివే నిర్వచనాలు*);
   - [అధ్యాయం 4](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) (*ఈ అధ్యాయం కలిపి వర్తింపజేసే ప్రాథమిక హక్కుల కనీస స్థాయి*).
 - దిగువ మూలాలు:

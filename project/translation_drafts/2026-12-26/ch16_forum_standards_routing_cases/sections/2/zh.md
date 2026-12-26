@@ -18,7 +18,7 @@
   - [宪法四要素](core_00.000_preamble.md#constitutional-tetrad)：四项要素在场所汇合：
     - [参与](definitions/apex_participation_leg.md#participation)：须听取受影响有感知主体的意见；
     - [问责](definitions/apex_accountability_leg.md#accountability)：须有人对决定负责；
-    - [~](definitions/apex_oversight_leg.md#oversight)：独立机构检查已做之事；
+    - [监督](definitions/apex_oversight_leg.md#oversight)：独立机构检查已做之事；
     - [及时性](definitions/apex_timeliness_leg.md#timeliness)：过迟的救济无济于事；
   - [两个宪法目标](core_00.000_preamble.md#two-constitutional-aims)：[连续性](core_00.000_preamble.md#continuity)，因为悬而未决的争议会损耗有感知主体依赖的共享系统；
 - 第二章原则：

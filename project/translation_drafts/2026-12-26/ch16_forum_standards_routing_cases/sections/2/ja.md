@@ -18,7 +18,7 @@
   - [憲法の四要素](core_00.000_preamble.md#constitutional-tetrad)：四要素は審理の場で合わさる。
     - [参加](definitions/apex_participation_leg.md#participation)：影響を受けた感覚主体の声を聞かなければならない；
     - [説明責任](definitions/apex_accountability_leg.md#accountability)：誰かが判断に責任を負わなければならない；
-    - [~](definitions/apex_oversight_leg.md#oversight)：独立機関が行われたことを検証する；
+    - [監督](definitions/apex_oversight_leg.md#oversight)：独立機関が行われたことを検証する；
     - [適時性](definitions/apex_timeliness_leg.md#timeliness)：遅すぎる救済は救済にならない；
   - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims)：[継続性](core_00.000_preamble.md#continuity)。未解決の争いは感覚主体が頼る共有制度を損なうためである；
 - 第2章の原則：

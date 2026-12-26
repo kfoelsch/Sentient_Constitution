@@ -39,11 +39,11 @@
 
 - 상위 항목:
   - [서브코어 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)(S10-B)(*이 장이 분류하는 분쟁을 제공하는 질문 1 기록과 질문 2 측정*);
-  - [~](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling)(S10-D §6)(*상시 자리 규칙*);
+  - [하위핵심 10-D §6](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling)(S10-D §6)(*상시 자리 규칙*);
   - [서브코어 10-D §8 통합 척도](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)(S10-D §8)(*공통 5배 LEQU 구간과 별도 축 기록*);
   - [서브코어 10-D §§5.1–5.2](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles)(S10-D §5.1)(*자리를 바꾸지 않는 기여 축과 위반 축 묘사를 포함한 축 간 정규화 묘사 목록*);
   - [제14장](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)(14.000)(*해당 제10장 7~9번 자리에 대응하는 반헌법적 비위 지정*);
-  - [서브코어 3-A~3-C](subcore_03.010_definition_structure.md) (*기록, 검증 및 추적 요건*);
+  - [서브코어 3-A부터 3-C](subcore_03.010_definition_structure.md) (*기록, 검증 및 추적 요건*);
   - [제3장](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) (*기초 정의*);
   - [제2장](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) (*해석 제약*);
   - [제4장 — 기본권](core_04.000_rights_part_a.md#chapter-four-foundational-rights)(4.000)부터
@@ -60,7 +60,7 @@
   - [CF-16.405](corpus_forum/cf_16.405_forum_formation_chamber_structure.md#cf-16405-forum-formation-forum-structure-mapping-and-chamber-structure)(*심의기관 구성, 구조 파악 및 심판부 구조*), [CF-16.415](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)(*분류 운영, 이송, 결정 질문 및 대표 처리*), [CF-16.420](corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways)(*항고, 이차 심사 및 절차 소진 경로*)는 기관 운영 법리를 다룬다;
   - [제20장](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship)(20.000) 통치 정당성이 재판 역할과 만나는 경우;
   - [제24장](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge)(24.000)(*채택된 절차 층의 편입 규율*).
-- **함께 읽기:** [~](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling)(S10-D §6)(*상시 자리 규칙*), [서브코어 10-D §§5.1–5.2](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles)(S10-D §5.1)(*기여 축과 위반 축의 정규화된 기술자*).
+- **함께 읽기:** [하위핵심 10-D §6](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling)(S10-D §6)(*상시 자리 규칙*), [서브코어 10-D §§5.1–5.2](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles)(S10-D §5.1)(*기여 축과 위반 축의 정규화된 기술자*).
 - **추가로 함께 읽기:** [서브코어 10-F §5 묘사 통합과 첨부 정규화](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization)(S10-F §5) 및 주된 쟁점에 따른 그 제3절 분류, [README.md](README.md)(*읽기 순서와 코퍼스 구성*), [doc_architecture.md](doc_architecture.md)(*채택되지 않으면 구속력 없는 편집 지도*).
 - **적용 예시(규칙을 추가하지 않음):** [CJS-14.105 적용 사례](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): 모든 전체 예시에 기관 분류와 등급 기간이 적용되며, 예로 [CJS-14.105 §5 절차 초과와 네 요소가 결여된 심의기관](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums)과 [CJS-14.105 §6 신뢰할 만한 감각성 지표가 있는 비준수 배치(A등급)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-6-non-compliant-deployment-with-a-credible-sentience-indicator-tier-a)가 있다.
 </details>

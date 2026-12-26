@@ -1,0 +1,19 @@
+<!-- locale: ko -->
+<!-- source-file-sha256: b63d3fc34ba0e3ddd4a70d5641b1508867792ffecb3c22da21b863d4f8f04824 -->
+<!-- canonical-section-sha256: 0085b6e1f05b9ef6bf45a58aebf6fa6c9917e55688f17e93f17ed43987644e42 -->
+<!-- source-title: 5.7 Keeping Forum Case Records -->
+<!-- source-anchor: #57-keeping-forum-case-records -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="57-keeping-forum-case-records"></a>
+
+#### 5.7 기관 사건 기록 보관
+
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [표준 기록, 양식 및 증거 자료](corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md#cf-16465-standard-records-forms-and-evidence-artifacts).
+
+기관 사건 기록은 필요한 감각 주체가 접근할 수 있고 단일 장애로 지워지지 않는 곳에 보관한다.
+
+- 기관 사건 기록의 공개 부분은 [헌법 도서관](definitions/forums_and_routing.md#defa22-constitutional-library)에 보관한다. 제한 부분 전체는 [헌법 기록보관소](definitions/forums_and_routing.md#defa21-constitutional-archive)에 보관하며 봉인 항목마다 도서관에 표시를 남긴다.
+- 항목을 작성한 기관과 독립된 관리자가 도서관과 보관소를 관리한다.
+- 사건이 끝나면 비정형 항목마다 기관 자체 시스템과 분리된 오프라인 물리 백업을 둔다. 정형 항목은 필요 없고 의심되면 비정형으로 본다.
+- [필수 기록](definitions/forums_and_routing.md#defa24-essential-record)의 물리 백업은 서로 다른 지역의 최소 세 곳에 보관한다. 자리 5 이상 상시 기록은 필수 기록이다([서브코어 10-B §8.5 물리 백업과 인증 사본](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)).
