@@ -363,7 +363,7 @@ These two offices help it look in the right places and show whether it works:
 - **The Public Safety Office:**
   - **To this office:** totals on where harm is rising. It never passes a safety record that names a sentient, or a survey answer.
   - **From this office:** every published finding and danger stop, sent automatically when it is published.
-  - **Does it work:** [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) compares harm at inspected and uninspected places and publishes the result.
+  - **Does it work:** that office tracks whether inspections reduce harm, under [Subcore 7-F §11.4 Whether Inspections Work](subcore_07.060_public_safety_office.md#114-whether-inspections-work).
 - **The Public Risk Office:** [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) helps plan the program under [§4.2 Planned Inspections](#42-planned-inspections). It receives the results automatically, so that it can correct its ratings.
 
 <a id="83-standards-housing-audit-and-enforcement"></a>
@@ -427,6 +427,7 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 The office watches at least these processes:
 
 - **Answering danger:** time from a report of immediate danger to its automatic handoff, and from the handoff to an inspection.
+- **Results:** harm at inspected and uninspected places, as charted by the Public Safety Office under [Subcore 7-F §11.4 Whether Inspections Work](subcore_07.060_public_safety_office.md#114-whether-inspections-work). This office answers a signal in those charts by finding the cause and changing its program.
 - **The program:** inspections planned and missed, and differences between inspectors who see the same kind of place.
 - **Danger stops:** stops upheld, ended early, or found wrong, and time from a fix to the lifting of the stop.
 

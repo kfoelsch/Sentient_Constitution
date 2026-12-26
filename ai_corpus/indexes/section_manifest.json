@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-26T11:37:57+00:00",
+  "generated_at": "2026-12-26T11:48:23+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1578,9 +1578,9 @@
       ]
     },
     "subcore_07.060_public_safety_office.md": {
-      "total_lines": 632,
+      "total_lines": 640,
       "sections": [
-        {"header":"SUBCORE 7-F: PUBLIC SAFETY OFFICE","level":1,"line_start":2,"line_end":632,"anchor":"#subcore-7-f-public-safety-office"},
+        {"header":"SUBCORE 7-F: PUBLIC SAFETY OFFICE","level":1,"line_start":2,"line_end":640,"anchor":"#subcore-7-f-public-safety-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":83,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Safety Office Exists","level":3,"line_start":84,"line_end":145,"anchor":"#2-why-the-public-safety-office-exists"},
         {"header":"2.1 What Goes Wrong without It","level":4,"line_start":101,"line_end":113,"anchor":"#21-what-goes-wrong-without-it"},
@@ -1610,19 +1610,20 @@
         {"header":"7. Safety Statistics","level":3,"line_start":422,"line_end":458,"anchor":"#7-safety-statistics"},
         {"header":"7.1 What Is Published","level":4,"line_start":439,"line_end":450,"anchor":"#71-what-is-published"},
         {"header":"7.2 Independent Checks of Enforcement Outcomes","level":4,"line_start":451,"line_end":458,"anchor":"#72-independent-checks-of-enforcement-outcomes"},
-        {"header":"8. Working with the Inspection Office","level":3,"line_start":459,"line_end":480,"anchor":"#8-working-with-the-inspection-office"},
-        {"header":"9. Working with the Other Offices","level":3,"line_start":481,"line_end":555,"anchor":"#9-working-with-the-other-offices"},
-        {"header":"9.1 Risk and Information Offices","level":4,"line_start":498,"line_end":509,"anchor":"#91-risk-and-information-offices"},
-        {"header":"9.2 Health, Housing, and Exceptional Powers Review Offices","level":4,"line_start":510,"line_end":520,"anchor":"#92-health-and-exceptional-powers-review-offices"},
-        {"header":"9.3 Root-Cause, Standards, and Remedy Offices","level":4,"line_start":521,"line_end":529,"anchor":"#93-root-cause-standards-and-remedy-offices"},
-        {"header":"9.4 Research Requests","level":4,"line_start":530,"line_end":542,"anchor":"#94-research-requests"},
-        {"header":"9.5 Forums and Certifiers","level":4,"line_start":543,"line_end":547,"anchor":"#95-forums-and-certifiers"},
-        {"header":"9.6 Enforcement Offices","level":4,"line_start":548,"line_end":555,"anchor":"#96-enforcement-offices"},
-        {"header":"10. Records, Audit, and Challenge","level":3,"line_start":556,"line_end":583,"anchor":"#10-records-audit-and-challenge"},
-        {"header":"11. Statistical Process Control","level":3,"line_start":584,"line_end":632,"anchor":"#11-statistical-process-control"},
-        {"header":"11.1 Processes It Watches","level":4,"line_start":600,"line_end":611,"anchor":"#111-processes-it-watches"},
-        {"header":"11.2 Capacity","level":4,"line_start":612,"line_end":616,"anchor":"#112-capacity"},
-        {"header":"11.3 Security Incidents","level":4,"line_start":617,"line_end":632,"anchor":"#113-security-incidents"}
+        {"header":"8. Working with the Inspection Office","level":3,"line_start":459,"line_end":479,"anchor":"#8-working-with-the-inspection-office"},
+        {"header":"9. Working with the Other Offices","level":3,"line_start":480,"line_end":554,"anchor":"#9-working-with-the-other-offices"},
+        {"header":"9.1 Risk and Information Offices","level":4,"line_start":497,"line_end":508,"anchor":"#91-risk-and-information-offices"},
+        {"header":"9.2 Health, Housing, and Exceptional Powers Review Offices","level":4,"line_start":509,"line_end":519,"anchor":"#92-health-and-exceptional-powers-review-offices"},
+        {"header":"9.3 Root-Cause, Standards, and Remedy Offices","level":4,"line_start":520,"line_end":528,"anchor":"#93-root-cause-standards-and-remedy-offices"},
+        {"header":"9.4 Research Requests","level":4,"line_start":529,"line_end":541,"anchor":"#94-research-requests"},
+        {"header":"9.5 Forums and Certifiers","level":4,"line_start":542,"line_end":546,"anchor":"#95-forums-and-certifiers"},
+        {"header":"9.6 Enforcement Offices","level":4,"line_start":547,"line_end":554,"anchor":"#96-enforcement-offices"},
+        {"header":"10. Records, Audit, and Challenge","level":3,"line_start":555,"line_end":582,"anchor":"#10-records-audit-and-challenge"},
+        {"header":"11. Statistical Process Control","level":3,"line_start":583,"line_end":640,"anchor":"#11-statistical-process-control"},
+        {"header":"11.1 Processes It Watches","level":4,"line_start":599,"line_end":610,"anchor":"#111-processes-it-watches"},
+        {"header":"11.2 Capacity","level":4,"line_start":611,"line_end":615,"anchor":"#112-capacity"},
+        {"header":"11.3 Security Incidents","level":4,"line_start":616,"line_end":627,"anchor":"#113-security-incidents"},
+        {"header":"11.4 Whether Inspections Work","level":4,"line_start":628,"line_end":640,"anchor":"#114-whether-inspections-work"}
       ]
     },
     "subcore_07.070_public_audit_office.md": {
@@ -2046,9 +2047,9 @@
       ]
     },
     "subcore_07.270_public_inspection_office.md": {
-      "total_lines": 453,
+      "total_lines": 454,
       "sections": [
-        {"header":"SUBCORE 7-AA: PUBLIC INSPECTION OFFICE","level":1,"line_start":2,"line_end":453,"anchor":"#subcore-7-aa-public-inspection-office"},
+        {"header":"SUBCORE 7-AA: PUBLIC INSPECTION OFFICE","level":1,"line_start":2,"line_end":454,"anchor":"#subcore-7-aa-public-inspection-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":74,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Inspection Office Exists","level":3,"line_start":75,"line_end":107,"anchor":"#2-why-the-public-inspection-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":108,"line_end":129,"anchor":"#3-independence-and-placement"},
@@ -2074,10 +2075,10 @@
         {"header":"8.2 Safety and Risk Offices","level":4,"line_start":359,"line_end":369,"anchor":"#82-safety-and-risk-offices"},
         {"header":"8.3 Standards, Housing, Audit, and Enforcement","level":4,"line_start":370,"line_end":379,"anchor":"#83-standards-housing-audit-and-enforcement"},
         {"header":"9. Records, Audit, and Challenge","level":3,"line_start":380,"line_end":407,"anchor":"#9-records-audit-and-challenge"},
-        {"header":"10. Statistical Process Control","level":3,"line_start":408,"line_end":453,"anchor":"#10-statistical-process-control"},
-        {"header":"10.1 Processes It Watches","level":4,"line_start":425,"line_end":433,"anchor":"#101-processes-it-watches"},
-        {"header":"10.2 Capacity","level":4,"line_start":434,"line_end":438,"anchor":"#102-capacity"},
-        {"header":"10.3 Security Incidents","level":4,"line_start":439,"line_end":453,"anchor":"#103-security-incidents"}
+        {"header":"10. Statistical Process Control","level":3,"line_start":408,"line_end":454,"anchor":"#10-statistical-process-control"},
+        {"header":"10.1 Processes It Watches","level":4,"line_start":425,"line_end":434,"anchor":"#101-processes-it-watches"},
+        {"header":"10.2 Capacity","level":4,"line_start":435,"line_end":439,"anchor":"#102-capacity"},
+        {"header":"10.3 Security Incidents","level":4,"line_start":440,"line_end":454,"anchor":"#103-security-incidents"}
       ]
     },
     "subcore_08.010_system_classification.md": {

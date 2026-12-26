@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2554
+# Archived doc_architecture move history: moves 2481–2555
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -126,3 +126,5 @@ Dated records, archives, and translations keep their wording.
 **Two thousand five hundred and fifty-third move (Draft Subcore 14-A misconduct pattern applications, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 6.2, 6.2.1, 6.2.2, 6.2.3, 6.2.4, 6.2.5, 6.2.6 of [Subcore 14-A misconduct pattern applications](../project/translation_drafts/2026-12-26/ch14a_misconduct_pattern_applications/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Also corrected untranslated labels in earlier Chapter 14 drafts and refreshed their recorded hashes. Committed.
 
 **Two thousand five hundred and fifty-fourth move (Draft Subcore 14-A misconduct pattern applications, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 6.3, 6.3.1, 6.3.2, 6.3.3, 6.3.4 of [Subcore 14-A misconduct pattern applications](../project/translation_drafts/2026-12-26/ch14a_misconduct_pattern_applications/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Also corrected labels and formatting in earlier Chapter 14 drafts and refreshed their recorded hashes. Committed.
+
+**Two thousand five hundred and fifty-fifth move (Draft Subcore 14-A misconduct pattern applications, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 7, 7.1, 7.2, 8 of [Subcore 14-A misconduct pattern applications](../project/translation_drafts/2026-12-26/ch14a_misconduct_pattern_applications/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Also corrected labels and formatting in earlier Chapter 14 drafts and refreshed their recorded hashes. Committed.

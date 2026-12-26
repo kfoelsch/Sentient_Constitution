@@ -46,7 +46,7 @@ Subcore 7-F is the constitutional owner of the **Public Safety Record**, the **p
   - The office holds identifiable reports itself and shares them only under published rules ([§6 Protecting and Sharing Safety Data](#6-protecting-and-sharing-safety-data)).
   - The office publishes safety statistics ([§7 Safety Statistics](#7-safety-statistics)).
 - **Authority and accountability:**
-  - The office passes reports of immediate danger to the Public Inspection Office automatically, and checks whether inspections reduce harm ([§8 Working with the Inspection Office](#8-working-with-the-inspection-office)).
+  - The office passes reports of immediate danger to the Public Inspection Office automatically, under [§8 Working with the Inspection Office](#8-working-with-the-inspection-office). It also tracks whether inspections reduce harm, under [§11.4 Whether Inspections Work](#114-whether-inspections-work).
   - The office works with the other offices without being under any of them ([§9 Working with the Other Offices](#9-working-with-the-other-offices)).
   - The office keeps a public trail of its work and can be audited and challenged ([§10 Records, Audit, and Challenge](#10-records-audit-and-challenge)).
 
@@ -474,7 +474,6 @@ Safety inspections and danger stops belong to [Subcore 7-AA Public Inspection Of
 
 - **Automatic handoff:** a report of immediate danger reaches the inspectors the moment it comes in, without the reporter's identity and without anyone deciding to send it, under [Subcore 7-AA §8.1 The Automatic Handoff](subcore_07.270_public_inspection_office.md#81-the-automatic-handoff).
 - **Totals only:** apart from that handoff, this office sends the Public Inspection Office totals that identify no sentient.
-- **Whether inspections work:** this office compares harm at inspected and uninspected places, and publishes the result with its uncertainty. The Public Inspection Office may answer it and may not change it.
 - **No say in inspections:** this office does not choose, direct, or delay an inspection or a danger stop.
 
 <a id="9-working-with-the-other-offices"></a>
@@ -624,6 +623,15 @@ The office also watches these incidents, counting near misses beside incidents:
 - **Safety data:** safety data changed outside the office's recorded process.
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
+<a id="114-whether-inspections-work"></a>
+#### 11.4 Whether Inspections Work
+
+The office also charts, under [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control), whether the work of the Public Inspection Office reduces harm:
+
+- **The comparison:** it compares harm over time at inspected and uninspected places. The random sample of [Subcore 7-AA §4.2 Planned Inspections](subcore_07.270_public_inspection_office.md#42-planned-inspections) makes the comparison fair, because the riskiest places are inspected most.
+- **Published:** it publishes the charts with their uncertainty. The Public Inspection Office may answer them and may not change them.
+- **A signal:** a rise in harm, or no improvement, goes to both offices and to the Public Risk Office automatically. It is a reason to find the cause and improve the program, and blames no inspector.
 
 ---
 
