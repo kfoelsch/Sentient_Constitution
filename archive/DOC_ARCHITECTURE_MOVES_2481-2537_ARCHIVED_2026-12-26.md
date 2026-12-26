@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2536
+# Archived doc_architecture move history: moves 2481–2537
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -85,3 +85,5 @@ Dated records, archives, and translations keep their wording.
 **Two thousand five hundred and thirty-fifth move (Sub-bullets of integrity-first routing in Subcore 4-F §7, custodian, asked in session, 2026-12-25, layout only).** In [Subcore 4-F §7](../subcore_04.060_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing), the sub-bullets under **Integrity-first routing** were two references that did not follow from their lead-in. They are now the two kinds of dispute the rule covers, and the Chapter Sixteen references follow in one sentence. The rule is unchanged. Committed.
 
 **Two thousand five hundred and thirty-sixth move (Number the groups in Subcore 4-F §8, custodian, asked in session, 2026-12-25, layout only).** [Subcore 4-F §8](../subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits) now has numbered subsections: §8.1 *How Audits Are Chosen*, §8.2 *What Is Checked*, §8.3 *Reconciliation Audits*, and §8.4 *Who Does the Work, and What Follows*, each with a plain-terms line. The rules are unchanged. Committed.
+
+**Two thousand five hundred and thirty-seventh move (Custodian sign-off for Subcore 4-F, custodian decision, 2026-12-25, sign-off only).** The custodian signed off on [Subcore 4-F Integrity Triggers and Enforcement](../subcore_04.060_integrity_triggers_enforcement.md#subcore-4-f-integrity-triggers-and-enforcement), covering the whole file as of move 2536, including moves 2499, 2501, 2503, 2507, 2510, 2511, 2513, 2516, 2519, 2524, 2525, 2527, 2531, 2532, 2535, and 2536. Recorded in `tools/architecture/custodian_signoff.json` under SIGN-OFF-MERGE-01. The sign-off does not cover the matching changes those moves made in other files. No rule changed. Committed.

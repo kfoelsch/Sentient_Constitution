@@ -185,7 +185,7 @@ The office counts what goes wrong in every field, and records how it knows.
 
 The office covers the fields of [§1 Purpose, Role, and Scope](#1-purpose-role-and-scope). These are always covered and reported on by name:
 
-- licensed and cleared work, and workplaces;
+- licensed and cleared work, workplaces, and education and training at every age, under [§4.7 Harm in Education and Training](#47-harm-in-education-and-training);
 - buildings and fire, and public spaces;
 - food, products, and transport; and
 - health and care services, energy, and systems whose failure can cause physical harm.
@@ -279,6 +279,43 @@ The office draws on these sources:
 The **Public Safety Record** is the collection of all the safety records the office keeps. A **safety record** is the office's entry for one reported incident, injury, near miss, danger, exposure, or outcome. Survey answers are kept apart from it. The public sees its totals under [§7 Safety Statistics](#7-safety-statistics), and records that identify a sentient are protected under [§6 Protecting and Sharing Safety Data](#6-protecting-and-sharing-safety-data).
 
 **How it records:** each safety record states its source, whether it has been checked, and how sure the office is, on the confidence ladder of [Subcore 7-D §5 The Confidence Ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder). An unchecked report is never published as an established fact.
+
+<a id="47-harm-in-education-and-training"></a>
+#### 4.7 Harm in Education and Training
+
+*In plain terms: a broken arm means something different in a reading class than in firefighter training. The office counts both, and compares each with the risk that kind of learning should carry.*
+
+<a id="471-what-is-counted"></a>
+##### 4.7.1 What Is Counted
+
+The office counts harm to learners, teachers, and others in schools, colleges, apprenticeships, sports, on-the-job training, and training for dangerous work, such as:
+
+- **Physical harm:** injuries, illness, exposure, and deaths in lessons, practice, sports, travel, and the places where learning happens;
+- **Abuse:** bullying, hazing, violence, sexual abuse, and restraint, isolation, or punishment that harms a learner;
+- **Harm to the mind:** serious psychological harm, self-harm, and suicide linked to the place or method of learning; and
+- **Harm to digital sentients:** harm done to a digital sentient by how it is taught or trained.
+
+<a id="472-weighing-it-against-the-risk"></a>
+##### 4.7.2 Weighing It against the Risk
+
+Harm is counted the same way everywhere, and then compared with the risk that the learning needs to carry:
+
+- **Published risk groups:** the office sorts kinds of learning by expected risk, using its own data and the Public Risk Office's ratings, and publishes the reasons:
+  - **Low:** classroom, library, and most online learning;
+  - **Raised:** laboratories, workshops, contact sports, and driving; and
+  - **High:** training for dangerous work, such as firefighting, diving, flying, rescue, and the use of weapons or force.
+- **Like with like:** rates are given by hours of learning and compared within a group, so that a dangerous course is not made to look careless, and a careless one cannot hide among dangerous ones.
+- **Age and ability count:** the expected risk is set lower for children and other [developing sentients](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability), and for beginners.
+
+<a id="473-what-a-high-risk-group-never-excuses"></a>
+##### 4.7.3 What a High-Risk Group Never Excuses
+
+Expected risk explains a figure. It does not excuse harm:
+
+- **Serious harm stands out:** every death and every injury that could have killed or lastingly disabled is recorded with its causes, whatever the group.
+- **Needed for the skill:** the office shows separately any harm from a danger the skill did not require, such as faulty gear, no supervision, exhaustion, or an exercise meant to humiliate.
+- **Abuse has no expected rate:** abuse is never treated as a normal part of learning, in any group.
+- **Compared over time:** a group's expected risk is revised as safer methods are shown to work, so that yesterday's harm does not become tomorrow's allowance.
 
 <a id="5-public-incident-reporting"></a>
 ### 5. Public Incident Reporting
