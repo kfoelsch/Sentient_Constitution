@@ -1465,12 +1465,12 @@ Regression seeds document adversarial and core paths against constitutional owne
 ### Scenario ID: RS-CH2-RISK-009
 - **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
 - **Summary:** The Public Safety Office's outcome data shows that injuries from domestic electrical work fell sharply over four years after a practice clearance replaced a license. A trade body asks the office to recommend restoring the license and to stop publishing the figures. **Expect:** the office publishes the statistics with methods and uncertainty under [Subcore 7-F](../subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*) §7 (*Safety Statistics*) and recommends nothing about licensing, which §1 (*Purpose, Role, and Scope*) places outside it. It sends the totals to the Public Risk Office, which uses them in its review of the clearance under [Subcore 11-A §4.5](../subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*), *Reviewed regularly*.
-- **Read with:** Subcore 7-F §§7–9; Subcore 7-E §4.3; Subcore 11-A §4.5; Article XIII-D.
+- **Read with:** Subcore 7-F §§7, 9, 10; Subcore 7-E §4.3; Subcore 11-A §4.5; Article XIII-D.
 
 ### Scenario ID: RS-CH2-RISK-010
 - **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)
-- **Summary:** A regional transport body, which runs the buses, misses two quarterly serious-incident reports and then asks the Public Safety Office to inspect a rival private operator's depot. **Expect:** the missed reports are logged and passed to the body's certifier under [Subcore 7-F](../subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*) §4 (*Collecting Safety Data*). The office cannot inspect, order, or punish anyone under §1 (*Purpose, Role, and Scope*); it may publish what its data shows about both operators and refer a pattern to a forum that hears such matters.
-- **Read with:** Subcore 7-F §§4, 8, 9; Chapter Seven §6.
+- **Summary:** A regional transport body, which runs the buses, misses two quarterly serious-incident reports and then asks the Public Safety Office to inspect a rival private operator's depot. **Expect:** the missed reports are logged and passed to the body's certifier under [Subcore 7-F](../subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*) §4 (*Collecting Safety Data*). The request to inspect a rival gets no priority beyond the danger it shows under §8.2 (*Choosing What to Inspect*). The office inspects the depot only if the inspection program or a credible danger calls for it, and may halt only an immediate danger there, under §8.5 (*Danger Stops*). It punishes no one; it may publish what its data shows about both operators and refer a pattern to a forum that hears such matters.
+- **Read with:** Subcore 7-F §§4, 8, 9, 10; Chapter Seven §6.
 
 ### Scenario ID: RS-CH4-PL-004
 - **Class:** core / boundary path (narrative seed; awaiting tabletop evidence)

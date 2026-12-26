@@ -7,13 +7,13 @@
 >
 > **Upstream:** [Chapter Seven §7.3 The Offices](core_07.000_independent_bodies.md#73-the-offices) (7.000 §7.3) (*Public Safety Office*); [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (2.000 §4.1).
 > **Read with:** [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office), [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office), and [Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances).
-> **Downstream:** adopted implementation text that sets the report forms, the data fields, the retention schedule, and the release rules.
+> **Downstream:** adopted implementation text that sets the report forms, the data fields, the retention schedule, the release rules, and the inspection program.
 
 </details>
 
 <br>
 
-Subcore 7-F is the constitutional owner of the **Public Safety Record**, the **public incident-reporting route**, and **safety statistics**.
+Subcore 7-F is the constitutional owner of the **Public Safety Record**, the **public incident-reporting route**, **safety statistics**, and **safety inspections and danger stops**.
 
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
@@ -28,9 +28,9 @@ Subcore 7-F is the constitutional owner of the **Public Safety Record**, the **p
 
 <br>
 
-*In plain terms: to know whether work, places, and products are safe, someone has to count what actually goes wrong. An independent office gathers reports of incidents, injuries, near misses, and outcomes in every field, keeps the sentients named in them safe from misuse of that data, and publishes what the numbers show. It cannot inspect, order, license, or punish anyone. The Public Risk Office uses its data to judge what may go wrong next.*
+*In plain terms: to know whether work, places, and products are safe, someone has to count what actually goes wrong. An independent office gathers reports of incidents, injuries, near misses, and outcomes in every field, keeps the sentients named in them safe from misuse of that data, and publishes what the numbers show. It also inspects places where sentients could be hurt. If it finds that someone may be killed or badly hurt at any moment, it can stop that one danger for a few days while a forum reviews the stop. It cannot license, fine, or punish anyone. The Public Risk Office uses its data to judge what may go wrong next.*
 
-**Purpose:** The Public Safety Office tracks the safety of work, places, and products. It keeps an honest record of successes, failures, and near misses. It keeps reports secure and protects anyone who reports a danger. It publishes safety statistics so others can judge risks based on evidence.
+**Purpose:** The Public Safety Office tracks the safety of work, places, and products. It keeps an honest record of successes, failures, and near misses. It keeps reports secure and protects anyone who reports a danger. It publishes safety statistics so others can judge risks based on evidence. It inspects for safety, and stops an immediate danger until a forum can review it.
 
 **Role:** Where it sits:
 
@@ -45,9 +45,11 @@ Subcore 7-F is the constitutional owner of the **Public Safety Record**, the **p
   - The office runs a public incident-reporting route open to any sentient, with protection for those who report ([§5 Public Incident Reporting](#5-public-incident-reporting)).
   - The office holds identifiable reports itself and shares them only under published rules ([§6 Protecting and Sharing Safety Data](#6-protecting-and-sharing-safety-data)).
   - The office publishes safety statistics ([§7 Safety Statistics](#7-safety-statistics)).
+- **Inspections:**
+  - The office inspects for safety and may stop an immediate danger ([§8 Safety Inspections and Danger Stops](#8-safety-inspections-and-danger-stops)).
 - **Authority and accountability:**
-  - The office works with the other offices without being under any of them ([§8 Working with the Other Offices](#8-working-with-the-other-offices)).
-  - The office keeps a public trail of its work and can be audited and challenged ([§9 Records, Audit, and Challenge](#9-records-audit-and-challenge)).
+  - The office works with the other offices without being under any of them ([§9 Working with the Other Offices](#9-working-with-the-other-offices)).
+  - The office keeps a public trail of its work and can be audited and challenged ([§10 Records, Audit, and Challenge](#10-records-audit-and-challenge)).
 
 **Fields:** the office covers:
 
@@ -57,9 +59,9 @@ Subcore 7-F is the constitutional owner of the **Public Safety Record**, the **p
 
 [§4 Collecting Safety Data](#4-collecting-safety-data) names the fields in detail, and none may be removed.
 
-**Out of scope:** The office counts, protects, and publishes. It does not:
+**Out of scope:** The office counts, protects, publishes, and inspects. It does not:
 
-- **Restrict or punish:** inspect, lock, halt, suspend, restrict, license, refuse a license, fine, order, or punish anyone. A safety record or a statistic binds no one;
+- **Restrict or punish:** license, refuse a license, fine, lock, or punish anyone, or order a repair or a remedy. The only restriction it may impose is a danger stop under [§8.5 Danger Stops](#85-danger-stops). A safety record, a statistic, or an inspection finding binds no one;
 - **Rank individuals:** rank or score individual sentients;
 - **Judge cases or risk:** decide whether a violation took place, which is for a forum, or assess or warn of risk, which is for the Public Risk Office. A safety record is neither a violation finding nor a risk finding; or
 - **Do another office's work:**
@@ -74,8 +76,9 @@ Subcore 7-F is the constitutional owner of the **Public Safety Record**, the **p
   - what a sentient tells the office's victimization survey is never released in a form that identifies anyone, even on a forum's order.
 - **Openness and limits:**
   - safety statistics are published with their methods and how sure the office is, and never name an individual sentient;
-  - the Public Risk Office receives the data its findings and reviews need, including for practice licenses and clearances; and
-  - the office cannot inspect, license, order, or punish anyone.
+  - the Public Risk Office receives the data its findings and reviews need, including for practice licenses and clearances;
+  - the office cannot license, fine, or punish anyone; and
+  - a danger stop covers only the immediate danger, is reviewed by a forum, and ends unless the forum continues it.
 
 <a id="2-why-the-public-safety-office-exists"></a>
 ### 2. Why the Public Safety Office Exists
@@ -97,12 +100,15 @@ The office exists because risk cannot be judged without an honest count, and tha
 <a id="21-what-goes-wrong-without-it"></a>
 #### 2.1 What Goes Wrong without It
 
-Under [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk), exposing others to risk they did not accept is a wrong, and restricting others in risk's name needs a shown danger. Both depend on evidence of what actually happens. Without a body that gathers that evidence across fields:
+Under [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk), exposing others to risk they did not accept is a wrong, and restricting others in risk's name needs a shown danger. Both depend on evidence of what actually happens. Without a body that gathers that evidence and goes to look:
 
-- **Harm goes uncounted:** those who carry a risk record their own incidents unevenly, and harms that fall across many bodies, or on those who cannot report them, are not seen at all;
-- **Claims go untested:** a claimed danger, or a claim that a practice is safe, cannot be checked against outcomes;
-- **License reviews have no evidence:** the Public Risk Office's review of a practice license or practice clearance needs outcome data for the licensed and cleared work itself; and
-- **Reporters are exposed:** a sentient who reports a danger to the body that carries it may be punished for it.
+- **Evidence is missing:**
+  - **Harm goes uncounted:** those who carry a risk record their own incidents unevenly, and harms that fall across many bodies, or on those who cannot report them, are not seen at all;
+  - **Claims go untested:** a claimed danger, or a claim that a practice is safe, cannot be checked against outcomes; and
+  - **License reviews have no evidence:** the Public Risk Office's review of a practice license or practice clearance needs outcome data for the licensed and cleared work itself; and
+- **Danger is found too late:**
+  - **No one looks before the harm:** without inspections, a danger is found only once someone is hurt or speaks up; and
+  - **Reporters are exposed:** a sentient who reports a danger to the body that carries it may be punished for it.
 
 <a id="22-why-it-stands-apart"></a>
 #### 2.2 Why It Stands Apart
@@ -111,6 +117,7 @@ The office is kept apart from the Public Risk Office and the Public Information 
 
 - **Counting apart from judging:** the office that counts outcomes is kept apart from the office whose warnings are scored against outcomes, so that neither can shape the numbers by which it is judged.
 - **Identifiable data apart from statistics:** safety reports often identify sentients and the bodies they work for. Under the [One-Way Statistics Rule](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule), data held for statistics is never used against anyone it identifies, so this office holds its identifiable reports apart from the Public Information Office.
+- **Inspecting apart from counting:** an inspector may be tempted to see fewer injuries where inspections were meant to prevent them. The office keeps inspectors apart from those who count, under [§8.1 A Separate Inspection Division](#81-a-separate-inspection-division).
 - **No single office of evidence:** one office holding the safety data, the risk warnings, and the official statistics would be the most valuable target for capture in the Constitution.
 
 <a id="23-constitutional-grounding"></a>
@@ -131,6 +138,8 @@ The office's duties rest on these provisions.
   - [§19.3 Misalignment Detection](core_02.050_governance_incentive_application.md#193-misalignment-detection);
 - Chapter Four Articles:
   - [Article II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Data Handling and Network Dependency*);
+  - [Article III-D](core_04.000_rights_part_a.md#article-iii-d-safe-working-conditions) (*Safe Working Conditions*);
+  - [Article III-F](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*);
   - [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 
 <a id="3-independence-and-placement"></a>
@@ -150,9 +159,9 @@ The office's duties rest on these provisions.
 
 The Public Safety Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
-- **Competency gate:** the competency gate covers safety engineering, occupational and public health, epidemiology, criminology, violence and abuse, data protection, and statistical method, so that no single field sets how the office counts.
+- **Competency gate:** the competency gate covers safety engineering, safety inspection, occupational and public health, epidemiology, criminology, violence and abuse, data protection, and statistical method, so that no single field sets how the office counts.
 - **Proportion:** it collects only the information its duties need.
-- **No reward from outcomes:** no decision-maker or staff member is paid or ranked by the number of reports, referrals, or actions that follow from its work.
+- **No reward from outcomes:** no decision-maker or staff member is paid or ranked by the number of reports, inspections, danger stops, referrals, or actions that follow from its work.
 
 <a id="4-collecting-safety-data"></a>
 ### 4. Collecting Safety Data
@@ -298,7 +307,9 @@ The office protects those who report in these ways:
 
 - **Protection:** a sentient who reports is protected as [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) states. The office withholds the reporter's identity unless the reporter agrees to its release.
 - **Not used against the reporter:** a report of a sentient's own mistake or near miss is never used to punish that sentient, unless it shows a deliberate act meant to harm others.
-- **Immediate danger:** where a report shows that a sentient faces violence, the office at once connects the reporter, if they agree, to the protection service of [Subcore 19-D §3.1 Right to Request Protection](subcore_19.040_violence_risk_and_survivor_safeguards.md#31-right-to-request-protection). Where the immediate danger is of another kind, it connects them to the emergency service that can act. The office itself directs no response.
+- **Immediate danger:**
+  - **Violence:** where a report shows that a sentient faces violence, the office at once connects the reporter, if they agree, to the protection service of [Subcore 19-D §3.1 Right to Request Protection](subcore_19.040_violence_risk_and_survivor_safeguards.md#31-right-to-request-protection).
+  - **Another danger:** where the immediate danger is of another kind, it connects them to the emergency service that can act. The office also tells its inspection division at once where a danger stop may be needed.
 
 <a id="6-protecting-and-sharing-safety-data"></a>
 ### 6. Protecting and Sharing Safety Data
@@ -378,8 +389,147 @@ The Public Safety Office checks the aggregate safety results of the Special Enfo
 - **Check the totals:** the Public Safety Office compares each enforcement office’s totals with independent safety reports and survey estimates where comparable. It checks who was counted, periods at risk, repeated contacts, missing outcomes, and differences in reporting.
 - **Report discrepancies:** it tells the enforcement office what differs and publishes the results under this section, including uncertainty, unresolved gaps, and corrections. It combines or withholds details that could identify a sentient or reveal a protected location. All three offices use only non-identifying totals for this comparison.
 
-<a id="8-working-with-the-other-offices"></a>
-### 8. Working with the Other Offices
+<a id="8-safety-inspections-and-danger-stops"></a>
+### 8. Safety Inspections and Danger Stops
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream:
+  - [Article III-D](core_04.000_rights_part_a.md#article-iii-d-safe-working-conditions) (*Safe Working Conditions*);
+  - [Article III-F](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*); and
+  - [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8).
+- Read with:
+  - [Chapter Seventeen §6 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6);
+  - [Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*); and
+  - [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office).
+
+</details>
+
+<br>
+
+*In plain terms: someone has to go and look before sentients get hurt. Inspectors visit the riskiest places most often and others by random draw, and publish what they find. They can stop something that could kill or badly hurt someone at any moment, but only that thing, only for a few days, and only until a forum reviews it.*
+
+The office inspects for safety in the fields and kinds of harm in [§4 Collecting Safety Data](#4-collecting-safety-data), on the terms below.
+
+<a id="81-a-separate-inspection-division"></a>
+#### 8.1 A Separate Inspection Division
+
+Inspections are kept apart from counting, so that neither can bend the other:
+
+- **Own staff:** the inspection division has its own staff and head. They do not collect, rate, or publish safety statistics, and those who do take no part in inspections or danger stops.
+- **Outside verification:** the Public Audit Office ([Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)) verifies the figures the office publishes about its own inspections and about injuries at the places it inspected.
+- **What it inspects against:**
+  - **Binding duties:** the safety duties that already bind the place inspected, including [Article III-D](core_04.000_rights_part_a.md#article-iii-d-safe-working-conditions) (*Safe Working Conditions*), [Article III-F](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*), and the safety codes that assemblies enact; and
+  - **Open standards as a guide:** the open standards of [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office) guide an inspector and bind no one unless a code adopts them.
+
+<a id="82-choosing-what-to-inspect"></a>
+#### 8.2 Choosing What to Inspect
+
+The office publishes an inspection program for each year, prepared with the Public Risk Office, that combines planned inspections with inspections in answer to events.
+
+<a id="821-planned-inspections"></a>
+##### 8.2.1 Planned Inspections
+
+The two offices plan the program together, on these terms:
+
+- **By risk:** the Public Risk Office supplies its published view of where risk is highest, and the riskiest kinds of places are inspected most often.
+- **By random sample:** a published part of each year's inspections is chosen by random draw from every kind of place covered, including those thought to be safe. The two offices design the sample together, so that it shows how safe places really are and tests whether the risk ratings are right.
+- **Who decides:** the Public Safety Office sets the program and publishes its reasons where it departs from the Public Risk Office's view. The Public Risk Office does not direct any inspection.
+
+<a id="822-inspections-after-an-event"></a>
+##### 8.2.2 Inspections after an Event
+
+The office also inspects outside the program:
+
+- **After a report:** a report of an immediate danger is answered first. The inspection division receives only what it needs to find the danger, and never the reporter's identity unless the reporter agrees.
+- **After an earlier finding:** a place with an uncorrected danger is inspected again.
+
+<a id="823-keeping-the-choice-fair"></a>
+##### 8.2.3 Keeping the Choice Fair
+
+No one can steer or predict which places are inspected:
+
+- **A draw that can be verified:** the method is published in advance. The random source is sealed before the draw, and it is published with the full result after the inspections, so that no one is warned and anyone can confirm that the draw was honest.
+- **No warning:** the published program says what kinds of places are inspected and how often. It does not name the places or dates chosen until the inspections are done.
+- **No favors or pressure:** no one may buy, block, or direct an inspection, and a request to inspect a rival gets no priority beyond the danger it shows.
+
+<a id="83-entry-and-its-limits"></a>
+#### 8.3 Entry and Its Limits
+
+An inspector may enter to look for danger, within the limits below.
+
+<a id="831-where-an-inspector-may-enter"></a>
+##### 8.3.1 Where an Inspector May Enter
+
+Entry depends on the kind of place:
+
+- **Workplaces and public places:** an inspector may enter at reasonable times, with or without notice, and at any time on a credible report of immediate danger.
+- **Homes:** an inspector enters a home only with the consent of a sentient who lives there, on a forum's order, or where a life is in immediate danger. Work done in a home does not open the rest of the home.
+
+<a id="832-how-an-inspector-acts"></a>
+##### 8.3.2 How an Inspector Acts
+
+Every inspection follows these rules:
+
+- **Identity and purpose:** the inspector shows who they are and states in writing what the inspection covers.
+- **No force:** an inspector never forces entry. Where entry is refused, the office asks a forum for an order, and an enforcement body carries it out under [Chapter Nineteen Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement).
+- **Safety only:** what an inspector learns is used for safety, and not to search for other wrongdoing.
+
+<a id="833-what-stays-protected"></a>
+##### 8.3.3 What Stays Protected
+
+An inspection leaves these protections whole:
+
+- **Bodies and minds:** an inspection never covers a sentient's body, mind, or internal states.
+- **Silence:** each sentient keeps the right of silence under [Article XI-D](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*). Safety records and required disclosures stay open to the inspector.
+- **No retaliation:** a sentient who speaks to an inspector is protected as [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) states.
+
+<a id="84-findings-and-follow-up"></a>
+#### 8.4 Findings and Follow-Up
+
+An inspection ends in a published finding, which informs and does not order:
+
+- **Finding:** it states what was inspected, what was safe, what was not, and how sure the inspector is. The party responsible for the place receives the draft and a chance to answer within a published time, and the answer is published with the finding. A finding identifies no individual sentient, other than by naming the place and the party responsible for it.
+- **Told at once:** those in danger, and the party who can remove the danger, are told of it before the inspector leaves.
+- **Referral:** where a danger is not corrected, the office refers it to a forum, which may order correction. The office also tells the body that certifies the system or Institution.
+
+<a id="85-danger-stops"></a>
+#### 8.5 Danger Stops
+
+A **danger stop** is a written notice from the office that halts one immediate danger until it is removed or a forum decides. It is an emergency measure under [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) and [Chapter Seventeen §6 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
+
+<a id="851-when-and-what"></a>
+##### 8.5.1 When and What
+
+A danger stop is allowed only within these limits:
+
+- **When:** all of these are true:
+  - an inspector has seen the danger or confirmed it from reliable evidence;
+  - it could kill a sentient or cause serious injury before a forum could act; and
+  - the party responsible cannot or will not remove it at once.
+- **What it covers:** only the machine, area, activity, or product that is dangerous. A whole workplace is stopped only where all of it is dangerous.
+- **What it never does:**
+  - fine, seize, arrest, or detain, or restrict a sentient's standing;
+  - halt a sentient, including one whose body is a digital system;
+  - halt an enforcement, defense, or emergency response operation, which the office reports to the [Subcore 7-W Exceptional Powers Review Office](subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office) or the body in command; or
+  - cut off food, water, care, shelter, or another survival essential without a safe replacement in place, unless using it is the greater danger.
+
+<a id="852-review-and-ending"></a>
+##### 8.5.2 Review and Ending
+
+A danger stop is brief, and the office never decides whether its own stop continues:
+
+- **Review:**
+  - **Sent to a forum at once:** the office sends the stop, its reasons, and its evidence to the forum with jurisdiction as soon as it takes effect. Independent review begins within the Tier A [prompt-review window](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review), which is 24 hours.
+  - **Challenge and remedy:** anyone affected may challenge the stop from the moment it takes effect. Where the forum finds it was wrong, it orders a remedy under [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*).
+- **Ending:**
+  - **Ends by default:** the stop ends no later than three days after it takes effect (Tier A, at the Emergency setting of [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)), unless the forum continues it. The office may not issue a new stop for the same danger on the same facts.
+  - **Ends sooner once safe:** when the responsible party says that the danger is removed, the office inspects within the Tier A prompt-review window (24 hours at most) and lifts the stop if that is so. If it does not inspect in that time, the forum may lift the stop.
+- **If it is ignored:** the office asks the forum for an emergency order, which an enforcement body carries out under [Chapter Nineteen Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement). Inspectors use no force.
+
+<a id="9-working-with-the-other-offices"></a>
+### 9. Working with the Other Offices
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -391,23 +541,24 @@ The Public Safety Office checks the aggregate safety results of the Special Enfo
 
 <br>
 
-*In plain terms: the safety office counts, the risk office judges, and the statistics office keeps the general numbers. Each uses the others' published work, and none is under another.*
+*In plain terms: the safety office counts and inspects, the risk office judges, and the statistics office keeps the general numbers. Each uses the others' published work, and none is under another.*
 
 The office works with other bodies as equals, and passes them totals unless this Subcore says otherwise.
 
-<a id="81-risk-and-information-offices"></a>
-#### 8.1 Risk and Information Offices
+<a id="91-risk-and-information-offices"></a>
+#### 9.1 Risk and Information Offices
 
 These two offices rely on the numbers this office publishes:
 
 - **The Public Risk Office:**
   - The Public Safety Office gives the Public Risk Office the data it needs for findings and reviews. It sends totals unless [§6 Protecting and Sharing Safety Data](#6-protecting-and-sharing-safety-data) allows more.
   - If new data suggests that a risk covered by a practice license or practice clearance has changed, the Public Safety Office sends it to the Public Risk Office at once. This allows early reopening under [Subcore 11-A §4.5 Reviewed regularly](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances).
+  - The two offices prepare the yearly inspection program and its random sample together under [§8.2 Choosing What to Inspect](#82-choosing-what-to-inspect). The Public Safety Office sends the results back, so that the Public Risk Office can correct its ratings.
   - The Public Risk Office's past warnings may be scored against the Public Safety Office's outcome data.
 - **The Public Information Office:** it may use this office's published safety statistics. Neither office passes the other identifiable data.
 
-<a id="82-health-and-exceptional-powers-review-offices"></a>
-#### 8.2 Health and Exceptional Powers Review Offices
+<a id="92-health-and-exceptional-powers-review-offices"></a>
+#### 9.2 Health and Exceptional Powers Review Offices
 
 These two offices look at some of the same deaths and harm, each for its own purpose:
 
@@ -416,17 +567,17 @@ These two offices look at some of the same deaths and harm, each for its own pur
   - **What passes between them:** this office gives it adverse-event and incident data in totals. The two watch together for adverse effects of the countermeasures the Public Health Office supplies.
 - **The Exceptional Powers Review Office:** the Public Safety Office counts deaths in custody and uses of force. [Subcore 7-W Exceptional Powers Review Office](subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office) reviews and investigates them. This office does not investigate a case.
 
-<a id="83-root-cause-standards-and-remedy-offices"></a>
-#### 8.3 Root-Cause, Standards, and Remedy Offices
+<a id="93-root-cause-standards-and-remedy-offices"></a>
+#### 9.3 Root-Cause, Standards, and Remedy Offices
 
 These three offices use safety data to learn from harm and prevent it:
 
 - **The Public Root-Cause Evaluation Office:** this office gives [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office) the incident and near-miss data its analyses need, in totals, and receives the causes it finds that bear on safety statistics.
-- **The Public Standards Office:** this office gives [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office) incident and failure trends, so that it can update its standards.
+- **The Public Standards Office:** this office gives [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office) incident, inspection, and failure trends, so that it can update its standards.
 - **The Public Remedy and Restoration Office:** [Subcore 7-L Public Remedy and Restoration Office](subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) may use this office's published safety statistics, such as whether a kind of harm recurs. Neither office passes the other identifiable data.
 
-<a id="84-research-requests"></a>
-#### 8.4 Research Requests
+<a id="94-research-requests"></a>
+#### 9.4 Research Requests
 
 Where its data show deaths or serious harm that may be preventable, including clusters that may have environmental triggers such as polluted air or water, toxic substances, heat, or noise, the office may publish a **research request**, on these terms:
 
@@ -438,13 +589,13 @@ Where its data show deaths or serious harm that may be preventable, including cl
 - **Answered in public:** each body that receives a request weighs it under its published priority rules and publishes whether it will act and why; and
 - **Data for the research:** researchers on a funded study may receive this office's data in totals that identify no sentient.
 
-<a id="85-forums-and-certifiers"></a>
-#### 8.5 Forums and Certifiers
+<a id="95-forums-and-certifiers"></a>
+#### 9.5 Forums and Certifiers
 
 Where its safety records show a pattern, this office refers it, in totals, to a forum or to the body that certifies the system or Institution. A forum may receive a named safety record only under [§6.2 When a Safety Record Identifies a Sentient](#62-when-a-safety-record-identifies-a-sentient). A certifier receives totals only.
 
-<a id="9-records-audit-and-challenge"></a>
-### 9. Records, Audit, and Challenge
+<a id="10-records-audit-and-challenge"></a>
+### 10. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -467,12 +618,12 @@ These apply in full:
 
 For this office:
 
-- **Public trail:** its methods, report forms, release rules, release log, referrals, and reasons for material decisions.
-- **Yearly report:** the reports received, the statistics published, the referrals made and their outcomes, the bodies that failed to report, and data releases under [§6 Protecting and Sharing Safety Data](#6-protecting-and-sharing-safety-data).
-- **Challenge:** a body named in a statistic, and any sentient affected by a safety record or a release, may challenge it.
+- **Public trail:** its methods, report forms, release rules, release log, inspection program and findings, danger stops, referrals, and reasons for material decisions.
+- **Yearly report:** the reports received, the statistics published, the referrals made and their outcomes, the bodies that failed to report, the inspections made and what they found, each danger stop and how it ended, and data releases under [§6 Protecting and Sharing Safety Data](#6-protecting-and-sharing-safety-data).
+- **Challenge:** a body named in a statistic or an inspection finding, and any sentient affected by a safety record, a release, an inspection, or a danger stop, may challenge it.
 
-<a id="10-statistical-process-control"></a>
-### 10. Statistical Process Control
+<a id="11-statistical-process-control"></a>
+### 11. Statistical Process Control
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -487,29 +638,31 @@ For this office:
 
 The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
 
-<a id="101-processes-it-watches"></a>
-#### 10.1 Processes It Watches
+<a id="111-processes-it-watches"></a>
+#### 11.1 Processes It Watches
 
 The office watches at least these processes:
 
 - **Report handling:** time from a report to its recording and publication, and reports lost, incomplete, or entered wrongly.
+- **Inspections:** time from a report of immediate danger to an inspection, inspections planned and missed, and danger stops upheld, ended early, or found wrong.
 - **Protecting reporters:** retaliation reported by those who reported a danger, and confidentiality failures.
 - **Data quality:** missing or late data from each field, shown separately.
 
 **Its statistics serve others:** the safety statistics it publishes under [§7 Safety Statistics](#7-safety-statistics) are among the data other bodies use for their own monitoring under Subcore 2-A.
 
-<a id="102-capacity"></a>
-#### 10.2 Capacity
+<a id="112-capacity"></a>
+#### 11.2 Capacity
 
 The office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
-<a id="103-security-incidents"></a>
-#### 10.3 Security Incidents
+<a id="113-security-incidents"></a>
+#### 11.3 Security Incidents
 
 The office also watches these incidents, counting near misses beside incidents:
 
 - **Identifiable reports:** access to or release of identifiable reports outside the published rules of [§6 Protecting and Sharing Safety Data](#6-protecting-and-sharing-safety-data), and releases not logged;
-- **Reporting route:** times the public incident-reporting route was unavailable, and reports lost or altered in it, under [§5 Public Incident Reporting](#5-public-incident-reporting); and
+- **Reporting route:** times the public incident-reporting route was unavailable, and reports lost or altered in it, under [§5 Public Incident Reporting](#5-public-incident-reporting);
+- **Inspections:** advance warning of an inspection leaked to the place to be inspected, and a random draw altered or predicted, under [§8.2 Choosing What to Inspect](#82-choosing-what-to-inspect); and
 - **Safety data:** safety data changed outside the office's recorded process.
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.

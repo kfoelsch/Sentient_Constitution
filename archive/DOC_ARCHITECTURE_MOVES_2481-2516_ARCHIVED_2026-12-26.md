@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2515
+# Archived doc_architecture move history: moves 2481–2516
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -29,3 +29,10 @@ Dated records, archives, and translations keep their wording.
 **Two thousand five hundred and fourteenth move (Draft Subcore 12-A special locks, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 3.7 of [Subcore 12-A special locks](../project/translation_drafts/2026-12-25/ch12a_special_locks/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand five hundred and fifteenth move (Draft Subcore 12-A special locks, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 3.8 of [Subcore 12-A special locks](../project/translation_drafts/2026-12-25/ch12a_special_locks/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and sixteenth move (Institutional Charter points to the integrity control map, custodian, chosen in session, 2026-12-25, changes rules).** The custodian asked whether [Subcore 4-F §3.3 Integrity Control Map](../subcore_04.060_integrity_triggers_enforcement.md#33-integrity-control-map) belongs in Institutional Charters, and chose to have the Institutional Charter point to the map while Subcore 4-F keeps its contents.
+
+- **New required item:** [Chapter Five §5.3 What an Institutional Charter Adds](../core_05.000_charters.md#53-what-an-institutional-charter-adds) now requires a Charter Pointer to the current map. The due dates and the missing-item route of Chapter Five therefore reach the map. Updating the map is not an amendment. An Institution with one System puts the pointer in the System Charter that serves as its Institutional Charter.
+- **Who keeps a map:** Subcore 4-F §3.3 now covers institutions of Class L or higher and every covered body, not every institution. Class P institutions are excused, as they are from publishing an Institutional Charter. A covered body with no Institutional Charter publishes the map itself.
+- **Matched text:** the [Institutional Charter](../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) definition and the CI-6.205 §6.4 (*Institutional Charter additions*) template list the pointer.
+- **Unchanged:** integrity training still applies to every institution. Committed.

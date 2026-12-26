@@ -1127,7 +1127,7 @@ This Article sets out the labor and economic floor — fair compensation, collec
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim), [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), and [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
-- Downstream: **Article XVII-A** (*Reliability and Trustworthiness Baseline*) reliability as it bears on working conditions; [CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*) safety profiles.
+- Downstream: **Article XVII-A** (*Reliability and Trustworthiness Baseline*) reliability as it bears on working conditions; [Subcore 7-F §8 Safety Inspections and Danger Stops](subcore_07.060_public_safety_office.md#8-safety-inspections-and-danger-stops); [CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*) safety profiles.
 - Read with:
   - [**Article III-C** (*Labor and Economic Floor*)](#article-iii-c-labor-and-economic-floor) and
   - [**Article III-E** (*Rest and Recuperation*)](#article-iii-e-rest-and-recuperation); Chapter Three
