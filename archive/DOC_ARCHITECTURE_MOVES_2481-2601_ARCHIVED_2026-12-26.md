@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2600
+# Archived doc_architecture move history: moves 2481–2601
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -253,3 +253,5 @@ Committed.
 **Two thousand five hundred and ninety-ninth move (Draft Chapter Eighteen assemblies, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 8.5, 8.6, 8.7, 8.8, 9, 10, 10.1, 10.2, 10.3, 10.4, 11, 11.1, 11.2, 11.3, 12 of [Chapter Eighteen assemblies](../project/translation_drafts/2026-12-26/ch18_assemblies/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand six hundredth move (Draft Subcore 18-A taxation, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings subcore, 1, 2, 3 of [Subcore 18-A taxation](../project/translation_drafts/2026-12-26/ch18a_taxation/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand six hundred and first move (Correct move 2600 ordinal, custodian, asked in session, 2026-12-26).** Corrected the written ordinal in the Subcore 18-A draft entry to match move 2600. The move number and translation content remain unchanged. Committed.

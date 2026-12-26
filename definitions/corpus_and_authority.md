@@ -285,7 +285,6 @@ When any of those questions is in play, read the cluster members together rather
 **Where to find related rules.** Some closely related questions are answered elsewhere:
 
 - **which chapter is in charge of which topic:** the [Chapter One Constitutional Map](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (sections 6–11), also called the owner register;
-- **why one chapter may not take over another chapter's topic, and which source wins in a conflict:** [Authority Stack and Internal Hierarchy](corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy);
 - **how binding duties are checked and enforced in practice:** [Auditability](transparency_and_audit.md#defo11-auditability) and [Contestability](accountability_and_redress.md#defa-s17-contestability); and
 - **why having a say inside a system is not the same as deciding who may govern, and cannot replace it:** [Preamble §3.2 Governance Layers](../core_00.000_preamble.md#32-governance-layers) and [Constitutional Contract Layer](corpus_and_authority.md#defi-i4-constitutional-contract-layer).
 
