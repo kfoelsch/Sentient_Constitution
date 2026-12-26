@@ -17,7 +17,7 @@
   - 事实显示他人遭受严重伤害或机构、场所、认证的独立检查遭破坏的风险，且无法等到实体审理；以及
   - 更狭窄的保障不足以应对。
 
-  The evidence level rises with how restrictive the hold is, as [Subcore 3-C Burden of Proof, Traceability, and Verification](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) and [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) require. A statement alone never meets the Interim Hold grounds: it counts only together with independent verified facts of conduct, control, or reward, and where speech is part of the basis for the Interim Hold it is shown by clear, verified evidence, with open doubt counted against the hold, as the highest scrutiny of [**Article XI-B** (*Ordinary Expression*)](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) requires.
+  限制越强，证据标准越高，依[子核心3-C举证责任、可追溯性与核实](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification)和[第二章第12.1.5节最小限制、限时且可审查的约束原则](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)执行。单凭陈述绝不能满足临时暂停依据，仅可与行为、控制或奖励的独立核实事实一并考虑。言论构成依据的一部分时，依[**第十一-B条**（*普通表达*）](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression)的最高审查标准须有清晰且经核实的证据，尚存疑问须作不利于暂停的考虑。
  - **暂停不得依据的事项：** 不得针对异议者、报道者或工人组织者使用暂停，也不得依据：
   - 仅有的信念、身份、群体成员资格或声誉；
   - 受保护的报告；或
@@ -65,7 +65,7 @@
   - 整个章程主体的存续或运作。若其将无合法持有人且他人依赖它，须指定临时管理人；
   - 由该感知者独自持有的运营主体的运作。仅可涉及较轻措施（披露与监测或独立共同持有人），除非依上述依据证明对他人有害；或
   - 一般财产，有别于争议的特定权重、资金或钥匙。
-- **Applications:** A hold may be issued only in these applications, or where a provision of this Constitution or an incorporated text names it:
+ - **适用：** 暂停仅可在下列适用情形或本宪法或纳入文本明确规定的情形签发：
   - [**第十三-A条**（*机构权限的锁定与暂停*）](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority)适用于运营主体中的权限，另适用以下规则。
     - **须证明的事项：** 除上述临时暂停依据外，事实须表明感知者更可能与运营主体的声明目的或宪制约束不一致，或在设立或运营时意图就目的、控制、利益或服务对象误导他人，或意图伤害他人。
     - **判断方式：** 不一致与意图依[第五章第7节设立检查：任职者地位与真实性](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity)按经核实的行为、控制和奖励判断。经核实的陈述或行为是否计入，依[**第十三-B条**（*机构设立与企业创设*）](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation)的*真实设立*决定。

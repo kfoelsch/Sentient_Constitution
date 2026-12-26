@@ -20,7 +20,7 @@
   - [فصل 14](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000)(*نام‌گذاری سوءرفتار ضدقانون‌اساسی متناظر برای خانه‌های واجد شرایط 7–9*);
   - [فصل 2](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) (*پیوندهای ایمنی و حقیقت در پرسش‌های قانون اساسی برای رأی*).
 - پایین‌دست: [§5](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*رده‌های اهمیت و انضباط ضدتأخیر*); [§8](#8-forum-support-before-during-and-after-review--oversight-architecture) (*پشتیبانی اعتراض‌پذیر مجمع برای ارجاع و پرسش‌های رأی*); [فصل 24](core_24.000_incorporation.md) (24.000)(*implementation routing for **Article VI-B** (*کف داوری وضعیت حس‌مندی*) implementation design*).
-- Within §4: [Ways a Matter Moves Between Forums](#ways-a-matter-moves-between-forums) (*پنج جابه‌جایی میان مجمع‌ها*); [حفاظت موقت](#interim-protection) (*وضع موجود تا رسیدگی ماهوی و هماهنگی تعارض احکام موقت چند مجمع*); [تعلیق موقت مسیر یک حس‌مند مشخص](#interim-hold-on-a-named-sentients-pathway) (*واقعیت‌های مشخص تأییدشده، محدود، زمان‌دار، بدون اثر بر احراز جایگاه*).
+- Within §4: [راه‌های انتقال موضوع میان مجمع‌ها](#ways-a-matter-moves-between-forums) (*پنج جابه‌جایی میان مجمع‌ها*); [حفاظت موقت](#interim-protection) (*وضع موجود تا رسیدگی ماهوی و هماهنگی تعارض احکام موقت چند مجمع*); [تعلیق موقت مسیر یک حس‌مند مشخص](#interim-hold-on-a-named-sentients-pathway) (*واقعیت‌های مشخص تأییدشده، محدود، زمان‌دار، بدون اثر بر احراز جایگاه*).
 - همراه بخوانید:
   - [اصل VI-B: کف داوری وضعیت حس‌مندی](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor);
   - [فصل سوم — داوری وضعیت حس‌مندی](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication);

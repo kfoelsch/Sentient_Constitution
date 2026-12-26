@@ -10,7 +10,7 @@
 
 *Singkatnya, setiap entri Catatan Perkara Forum ditandai rutin atau nonrutin saat dibuat. Ketika perkara ditutup, setiap entri nonrutin mendapat cadangan fisik luring yang terpisah dari sistem forum, dan entri terpenting disimpan di lebih dari satu wilayah.*
 
-Sistem menandai setiap entri Catatan Perkara Forum dengan kelas retensi saat dibuat, sebagaimana diwajibkan kolom **kelas retensi** dalam **CF-16.465 §4** (*Kolom Wajib*). Kelas ditentukan oleh aturan, bukan pilihan pejabat, menurut [Chapter Two §15.5 Automation](core_02.040_stewardship_capacity_principles.md#155-automation). Kelas hanya boleh dinaikkan, tidak pernah diturunkan, dan setiap perubahan dicatat.
+Sistem menandai setiap entri Catatan Perkara Forum dengan kelas retensi saat dibuat, sebagaimana diwajibkan kolom **kelas retensi** dalam **CF-16.465 §4** (*Kolom Wajib*). Kelas ditentukan oleh aturan, bukan pilihan pejabat, menurut [Bab Dua §15.5 Otomasi](core_02.040_stewardship_capacity_principles.md#155-automation). Kelas hanya boleh dinaikkan, tidak pernah diturunkan, dan setiap perubahan dicatat.
 
 **Rutin.** Entri hanya rutin bila kehilangannya tidak mengubah hak, pemulihan, atau kemampuan siapa pun untuk mengajukan keberatan atau mengaudit, dan forum dapat membangunnya kembali sepenuhnya dari entri lain yang disimpan. Contohnya tanda terima, pemberitahuan jadwal dan pengingat, peringatan status, serta log rujukan duplikat.
 
@@ -33,7 +33,7 @@ Sistem menandai setiap entri Catatan Perkara Forum dengan kelas retensi saat dib
 **Tempat penyimpanan:** Bagian publik masuk ke [Perpustakaan Konstitusional](definitions/forums_and_routing.md#defa22-constitutional-library) dan bagian terbatas ke [Arsip Konstitusional](definitions/forums_and_routing.md#defa21-constitutional-archive), sebagaimana ditetapkan [§5 Perpustakaan dan Arsip Konstitusional](#5-constitutional-library-and-constitutional-archive).
 - **Saat berpindah:** Kelas retensi mengikuti Catatan Perkara Forum pada pemindahan menurut **CF-16.415 §12** (*Prosedur Pemindahan*), dan perkara ditutup sekali, di forum pemimpin terakhirnya.
 
-**Catatan Esensial.** Catatan berikut adalah [Essential Records](definitions/forums_and_routing.md#defa24-essential-record) karena tatanan konstitusional tidak dapat dibangun kembali tanpanya.
+**Catatan Esensial.** Catatan berikut adalah [Catatan Esensial](definitions/forums_and_routing.md#defa24-essential-record) karena tatanan konstitusional tidak dapat dibangun kembali tanpanya.
 
 - putusan konstitusional dan doktrin umum, termasuk putusan penyelarasan yang menetapkan doktrin dan pertanyaan untuk diputus oleh forum **Konstitusional**;
 - keputusan forum yang mengukuhkan, memperbaiki, atau mencabut Catatan Sertifikasi Sistem atau Institusi;
@@ -44,6 +44,6 @@ Sistem menandai setiap entri Catatan Perkara Forum dengan kelas retensi saat dib
 - catatan adopsi dalam rantai adopsi dan catatan kustodi yang diwajibkan oleh [Bab Dua Puluh Empat §3.2 Rantai Kustodi](core_24.000_incorporation.md#32-custody-chain);
 - setiap [Catatan Kedudukan](definitions/standing.md#defa312-standing-record) pada slot 5 atau lebih tinggi di Sumbu Kontribusi atau Sumbu Pelanggaran, yang cadangan fisiknya mengikuti [Subinti 10-B §8.5 Cadangan Fisik dan Salinan Bersertifikat](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies); dan
 - setiap catatan pemengaruh utama yang disimpan Kantor Pengungkapan Publik menurut [Subinti 7-I §7.2 Catatan Pemengaruh Utama](subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record); dan
-- setiap Catatan Tindakan untuk kekuasaan luar biasa yang diwajibkan [Article XXVI-D](core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) (*Catatan Tindakan untuk Kekuasaan Luar Biasa*), dengan kerahasiaan dan batas akses yang berlaku tetap terjaga.
+- setiap Catatan Tindakan untuk kekuasaan luar biasa yang diwajibkan [Pasal XXVI-D](core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) (*Catatan Tindakan untuk Kekuasaan Luar Biasa*), dengan kerahasiaan dan batas akses yang berlaku tetap terjaga.
 
 Cadangan fisik Catatan Esensial disimpan setidaknya di tiga tempat terpisah di wilayah berbeda, dengan kustodian berbeda, sehingga satu bencana, penyitaan, perintah hukum, atau penguasaan tidak dapat menjangkau semua salinan. Bila terdapat lebih dari satu pengadopsi, mereka didorong menyimpan lebih banyak salinan dengan saling menukar salinan tersegel, dan setiap pertukaran mempertahankan batas akses pada dokumen asli.

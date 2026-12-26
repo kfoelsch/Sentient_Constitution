@@ -21,13 +21,13 @@ Aturan ini menetapkan frekuensi peninjauan dan apa yang dianggap penundaan.
   - **Menghitung bulan dan tahun:** Jangka dalam bulan atau tahun berakhir pada hari bulan yang sama dengan awalnya. Bila bulan itu tidak memiliki hari tersebut, misalnya 29 Februari atau tanggal 31 pada bulan 30 hari, jangka berakhir pada hari terakhir bulan itu.
   - **Interval sementara:** Sistem atau Institusi dengan sertifikasi sementara memakai interval lebih pendek yang ditetapkan forum dan dinyatakan dalam Catatan Perkara Forum. Auditnya tetap jatuh di titik tengah interval yang berlaku.
   - **Kelas P:** Frekuensi berlaku pada badan Kelas P hanya bila menerbitkan Piagam Sistem atau Piagam Institusi.
-  - **Batas minimum, bukan maksimum:** Dokumen yang diadopsi boleh menetapkan interval lebih singkat dan tidak pernah lebih panjang. Pembukaan kembali karena alasan menurut [Subinti 8-F §4.2 Reopening Triggers](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) tidak terpengaruh, dan tanggal sertifikasi serta audit berikut dihitung dari sertifikasi terakhir yang selesai.
-  - **Tujuan hasil:** Hasil audit dikirim ke forum penegak dan registrar Integritas menurut [Subinti 10-B §9.2 Integrity Registrar](subcore_10.020_standing_assessment.md#92-integrity-registrar).
+  - **Batas minimum, bukan maksimum:** Dokumen yang diadopsi boleh menetapkan interval lebih singkat dan tidak pernah lebih panjang. Pembukaan kembali karena alasan menurut [Subinti 8-F §4.2 Pemicu Pembukaan Kembali](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) tidak terpengaruh, dan tanggal sertifikasi serta audit berikut dihitung dari sertifikasi terakhir yang selesai.
+  - **Tujuan hasil:** Hasil audit dikirim ke forum penegak dan registrar Integritas menurut [Subinti 10-B §9.2 Registrar Integritas](subcore_10.020_standing_assessment.md#92-integrity-registrar).
 - **Batas minimum antipenundaan:** Hal berikut tidak patuh bila secara terduga meniadakan hak, pemulihan, atau perlindungan tepat waktu:
   - tunggakan yang dirancang, kekurangan dana kronis, atau penerimaan tak terakses yang menggagalkan akses praktis **Pasal XVII-B** (*Hak atas Pemulihan dan Remediasi*);
   - rezim penundaan yang dirancang menguras penggugat;
   - penundaan buatan sendiri, pelapisan prosedur, pemilihan forum, atau fragmentasi catatan untuk memperpanjang penyelesaian tanpa pembenaran tonggak;
-  - memperlakukan tuduhan sebagai masukan kedudukan terverifikasi demi membeli waktu ([Subinti 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate));
+  - memperlakukan tuduhan sebagai masukan kedudukan terverifikasi demi membeli waktu ([Subinti 10-B §4.5 Gerbang Masukan Terverifikasi](subcore_10.020_standing_assessment.md#45-verified-input-gate));
   - menjadikan status bukti terbatas atau sengketa akses informasi terbatas sebagai alasan kolom lebih lambat, jangka lebih panjang, atau kelanjutan, bukti terbatas tidak memperlambat waktu;
   - [Penguasaan jalur resolusi](definitions/capture_and_resistance.md#capture-of-resolution-pathways) melalui penundaan, ketidakjelasan, atau bias penyelesai;
   - menganggap target keluaran, penutupan, atau register yang tercapai sebagai penyelesaian tepat waktu sementara bahaya perkara berlanjut;

@@ -17,7 +17,7 @@
   - 事実が、他者への重大な害または機関、場、認証の独立した検査の妨害について、本案まで待てないリスクを示す。および
   - より限定的な保障では足りない。
 
-  The evidence level rises with how restrictive the hold is, as [Subcore 3-C Burden of Proof, Traceability, and Verification](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) and [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) require. A statement alone never meets the Interim Hold grounds: it counts only together with independent verified facts of conduct, control, or reward, and where speech is part of the basis for the Interim Hold it is shown by clear, verified evidence, with open doubt counted against the hold, as the highest scrutiny of [**Article XI-B** (*Ordinary Expression*)](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) requires.
+  停止が制限的になるほど証拠水準は上がり、[副本文3-C 立証責任、追跡可能性、検証](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification)と[第2章 §12.1.5 最小制限・期間限定・審査可能な制約原則](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)の要求に従う。発言だけでは暫定停止の根拠にならず、行為、支配、報酬の独立した検証済み事実とともにのみ算入する。発言が停止の根拠の一部なら、[**第XI-B条**（*通常の表現*）](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression)の最高度の審査に従い、明確な検証済み証拠を要し、残る疑いは停止に不利に扱う。
 - **停止の根拠にできないもの：** 異議を唱える者、報道者、労働者の組織者に停止を用いてはならず、次を根拠にできない。
   - 単なる信念、身元、集団への所属または評判。
   - 保護された報告、または
@@ -65,7 +65,7 @@
   - 認可当事体全体の存在または運営。適法な保有者がいなくなり他者が依存する場合は暫定管理者を指定する。
   - 唯一の保有者が当該センティエントである運営当事体の運営。他者への害が上記根拠で示されない限り、軽い段階（開示と監視、または独立共同保有者）のみが及ぶ。
   - 争われる特定の重み、資金、鍵とは区別される一般財産。
-- **Applications:** A hold may be issued only in these applications, or where a provision of this Constitution or an incorporated text names it:
+ - **適用。** 停止を発令できるのは次の適用、または本憲法もしくは組込み文書が指定する場合に限る。
   - [**第XIII-A条**（*制度上の権限のロックと停止*）](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority)。運営当事体の権限について次の追加規則を適用する。
     - **必要な提示。** 上記の暫定停止の根拠に加え、センティエントが運営当事体の明示目的または憲法上の制約と不整合である可能性が高いこと、あるいは目的、支配、利益、受益者について他者を欺く意図、または他者を害する意図で形成・運営している可能性が高いことを事実で示す。
     - **判断方法。** 不整合と意図は[第5章 §7 設立審査：役職保有者の地位と真正性](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity)に従い、検証済み行為、支配、報酬で判断する。検証済み発言または行為の算入は[**第XIII-B条**（*機関設立と事業創出*）](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation)の*真正な形成*に従う。

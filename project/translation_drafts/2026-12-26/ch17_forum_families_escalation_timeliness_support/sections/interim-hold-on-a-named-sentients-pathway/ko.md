@@ -17,7 +17,7 @@
   - 사실이 타인에 대한 중대한 피해나 기관, 포럼 또는 인증에 대한 독립 검사를 무력화할 위험으로서 본안까지 기다릴 수 없는 위험을 보여야 한다. 그리고
   - 더 제한적인 안전장치로는 부족하다.
 
-  The evidence level rises with how restrictive the hold is, as [Subcore 3-C Burden of Proof, Traceability, and Verification](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) and [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) require. A statement alone never meets the Interim Hold grounds: it counts only together with independent verified facts of conduct, control, or reward, and where speech is part of the basis for the Interim Hold it is shown by clear, verified evidence, with open doubt counted against the hold, as the highest scrutiny of [**Article XI-B** (*Ordinary Expression*)](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) requires.
+  보류가 더 제한적일수록 증거 수준은 높아지며 [하위 본문 3-C 입증 책임, 추적성 및 검증](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification)과 [제2장 §12.1.5 최소 제한·기간 한정·심사 가능한 제약 원칙](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)이 이를 요구한다. 진술만으로 임시 보류 근거를 충족하지 못한다. 행위, 통제 또는 보상의 독립 검증 사실과 함께만 고려한다. 발언이 근거 일부라면 [**제XI-B조**(*통상 표현*)](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression)의 최고 심사에 따라 명확하고 검증된 증거가 있어야 하며 남은 의심은 보류에 불리하게 센다.
  - **보류의 근거가 될 수 없는 것:** 반대자, 보도자, 노동자 조직가를 상대로 보류를 사용해서는 안 되며 다음에 근거할 수 없다.
   - 단순한 신념, 정체성, 집단 소속 또는 평판,
   - 보호받는 보고 또는
@@ -65,7 +65,7 @@
   - 전체 인가 당사체의 존속 또는 운영. 적법 보유자가 없어지고 타인이 의존한다면 임시 관리자를 지정한다.
   - 해당 감응 주체가 유일한 보유자인 운영 당사체의 운영. 위 근거로 타인 피해가 입증되지 않으면 가벼운 단계(공개와 감시 또는 독립 공동 보유자)만 적용된다.
   - 다투는 특정 가중치, 자금 또는 열쇠와 구별되는 일반 재산.
-- **Applications:** A hold may be issued only in these applications, or where a provision of this Constitution or an incorporated text names it:
+ - **적용:** 보류는 다음 적용 또는 헌법이나 편입 문서가 명시한 경우에만 발령할 수 있다.
   - 운영 당사체 권한에 대한 [**제XIII-A조**(*기관 권한에 대한 잠금과 보류*)](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority). 다음 추가 규칙이 적용된다.
     - **입증 사항:** 위 임시 보류 근거 외에 감응 주체가 운영 당사체의 명시 목적이나 헌법 제약과 불일치하거나 목적, 통제, 이익 또는 수혜자를 속일 의도나 타인에게 해를 줄 의도로 설립·운영할 가능성이 더 높다는 사실을 보여야 한다.
     - **판단 방법:** 불일치와 의도는 [제5장 §7 설립 점검: 직위 보유자의 지위와 진정성](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity)에 따라 검증된 행위, 통제 및 보상으로 판단한다. 검증된 발언이나 행위의 인정은 [**제XIII-B조**(*기관 설립과 사업 창출*)](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation)의 *진정한 설립*에 따른다.

@@ -44,7 +44,7 @@ Subbagian ini menetapkan cara penyaluran klaim status kesadaran.
   - punya kewajiban menyajikan kepentingan entitas dan setiap preferensi yang dapat diungkapkan entitas; dan
   - punya jejak untuk menggugat penyempitan, pencabutan, atau penolakan penerimaan.
 
-  Pengangkatan mengikuti aturan rotasi dan konflik yang mengatur panel forum. Peran wakil adalah jalur berpagar untuk keperluan Penguncian Kedudukan Layanan Forum dalam [Chapter Twelve §4.5](core_12.000_violation_consequences.md#45-special-locks).
+  Pengangkatan mengikuti aturan rotasi dan konflik yang mengatur panel forum. Peran wakil adalah jalur berpagar untuk keperluan Penguncian Kedudukan Layanan Forum dalam [Bab Dua Belas §4.5](core_12.000_violation_consequences.md#45-special-locks).
 - **Batas sistem-induk:** Sistem induk, operator, atau pihak mana pun dengan kepentingan kepemilikan atau ketergantungan pada entitas boleh memberi bukti dan harus melestarikan serta menghasilkan catatan, tetapi pada permintaan untuk menahan, mempersempit, atau mencabut tidak boleh menjadi:
   - satu-satunya pengaju;
   - satu-satunya saksi; atau
