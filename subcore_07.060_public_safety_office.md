@@ -273,6 +273,7 @@ The office draws on these sources:
     - **What it reports:** the serious incidents, injuries, and near misses that its own safety records show, in the fields and kinds of harm in [§4.1 Fields It Covers](#41-fields-it-covers) through [§4.3 Combined Causes and Shared Exposures](#43-combined-causes-and-shared-exposures); and
     - **Missed reports:** a missed report is logged as a defect for that body's certifier.
   - **Issuers of practice licenses and clearances:** each issuer reports, for each listed act, the outcomes its own safety records show, including complaints upheld and licenses or clearances withdrawn.
+  - **Enforcement offices:** the Special Enforcement Office and the Domestic Enforcement Office report totals under [§6.4 Sharing with Enforcement Offices](#64-sharing-with-enforcement-offices).
 - **What it gathers itself:**
   - **Victimization survey:** because most crime and abuse is never reported, the office also runs a regular victimization survey. Its answers are data held for statistics under [Chapter Seven §6.1.3 One-Way Statistics](core_07.000_independent_bodies.md#613-one-way-statistics).
   - **Its own access:** it may obtain other information its duties need under [Chapter Seven §6.2 Access to Information](core_07.000_independent_bodies.md#62-access-to-information).
@@ -347,6 +348,7 @@ The office protects those who report in these ways:
 
 - **Protection:** a sentient who reports is protected as [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) states. The office withholds the reporter's identity unless the reporter agrees to its release.
 - **Not used against the reporter:** a report of a sentient's own mistake or near miss is never used to punish that sentient, unless it shows a deliberate act meant to harm others.
+- **Not a tip line:** a report made here does not go to an enforcement office. What the office and the enforcement offices may exchange is in [§6.4 Sharing with Enforcement Offices](#64-sharing-with-enforcement-offices).
 - **Immediate danger:**
   - **Violence:** where a report shows that a sentient faces violence, the office at once connects the reporter, if they agree, to the protection service of [Subcore 19-D §3.1 Right to Request Protection](subcore_19.040_violence_risk_and_survivor_safeguards.md#31-right-to-request-protection).
   - **Another danger:** where the immediate danger is of another kind, it connects them to the emergency service that can act. The office also tells its inspection division at once where a danger stop may be needed.
@@ -398,6 +400,20 @@ A safety record that identifies a sentient is released only on these terms, and 
 - **Limits:**
   - **Never to license, rank, or hire:** identifiable safety data is never released to grant or refuse a license, to rank or score individual sentients, or for an employer's or insurer's decision about a named sentient.
   - **No data from statistics:** the Public Information Office does not pass to this office personal data collected for statistics, research, or the census, and this office does not pass its identifiable reports to the Public Information Office.
+
+<a id="64-sharing-with-enforcement-offices"></a>
+#### 6.4 Sharing with Enforcement Offices
+
+This office and the enforcement offices of [§9.6 Enforcement Offices](#96-enforcement-offices) give each other what helps prevent harm, on these terms:
+
+- **What passes, both ways:**
+  - **From the enforcement offices:** on the published schedule of [§4.5 Where Its Data Comes From](#45-where-its-data-comes-from), totals on the violence, abuse, injuries, deaths, and near misses they meet, with the factors involved. They also send totals on their own uses of force, and on harm to their staff, to those they act on, and to bystanders.
+  - **To the enforcement offices:** totals on where harm is rising or falling, what seems to prevent it, and where their figures differ from this office's.
+  - **Immediate danger:** each tells the other at once about a danger at a place, such as a gas leak or an unsafe building, so that it can be made safe or avoided. The message names the place and the danger, and never who reported it.
+- **What never passes:**
+  - **To enforcement:** a report that names or could identify a sentient, a survey answer, or a reporter's identity. An enforcement office cannot get a named safety record from this office. Only a forum may receive one, under [§6.3 When a Safety Record Identifies a Sentient](#63-when-a-safety-record-identifies-a-sentient).
+  - **To this office:** case files, requests for protection, and protected locations.
+- **Totals are not suspicion:** a total about a place or a group is never a reason to stop, search, or watch a sentient.
 
 <a id="7-safety-statistics"></a>
 ### 7. Safety Statistics
@@ -642,6 +658,14 @@ Where its data show deaths or serious harm that may be preventable, including cl
 #### 9.5 Forums and Certifiers
 
 Where its safety records show a pattern, this office refers it, in totals, to a forum or to the body that certifies the system or Institution. A forum may receive a named safety record only under [§6.3 When a Safety Record Identifies a Sentient](#63-when-a-safety-record-identifies-a-sentient). A certifier receives totals only.
+
+<a id="96-enforcement-offices"></a>
+#### 9.6 Enforcement Offices
+
+These are the Special Enforcement Office of [Subcore 19-A §3.4](subcore_19.010_special_enforcement.md#34-special-enforcement-office) and the Domestic Enforcement Office of [Subcore 19-C §5.1](subcore_19.030_domestic_violence_and_coercive_control.md#51-domestic-enforcement-office):
+
+- **Who does what:** they carry out orders and protect sentients from violence. This office counts the harm on every side, compares their totals with its own under [§7.2 Independent Checks of Enforcement Outcomes](#72-independent-checks-of-enforcement-outcomes), and enforces nothing.
+- **What passes between them:** only what [§6.4 Sharing with Enforcement Offices](#64-sharing-with-enforcement-offices) allows, in both directions.
 
 <a id="10-records-audit-and-challenge"></a>
 ### 10. Records, Audit, and Challenge

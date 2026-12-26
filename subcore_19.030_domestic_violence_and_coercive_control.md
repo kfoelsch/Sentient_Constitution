@@ -241,7 +241,9 @@ The DEO compares results over time and checks whether changes address the causes
 #### 6.4 Safe Follow-Up and Independent Checks
 
 The DEO must follow [Subcore 19-E §10 Continuing Protection and Safe Follow-Up](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#10-continuing-protection-and-safe-follow-up) and [Subcore 19-E §11 Training, Evaluation, and Accountability](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#11-training-evaluation-and-accountability) throughout evaluation, including after services end.
-- **Independent check:** the DEO provides the Public Safety Office with its methods and non-identifying totals. That office independently checks aggregate safety results and reports discrepancies under [Subcore 7-F §7 Safety Statistics](subcore_07.060_public_safety_office.md#7-safety-statistics). The DEO documents how it resolves them. The [Subcore 19-A §5.1 Exceptional Powers Review Office](subcore_19.010_special_enforcement.md#51-exceptional-powers-review-office) retains its independent investigative duties.
+- **Independent check:** the DEO provides the Public Safety Office with its methods and non-identifying totals. That office independently checks aggregate safety results and reports discrepancies under [Subcore 7-F §7 Safety Statistics](subcore_07.060_public_safety_office.md#7-safety-statistics). The DEO documents how it resolves them.
+- **Data in return:** the DEO receives safety totals from the Public Safety Office under [Subcore 7-F §6.4 Sharing with Enforcement Offices](subcore_07.060_public_safety_office.md#64-sharing-with-enforcement-offices), and uses them to prevent harm and improve training.
+- **Investigations stay separate:** the [Subcore 19-A §5.1 Exceptional Powers Review Office](subcore_19.010_special_enforcement.md#51-exceptional-powers-review-office) retains its independent investigative duties.
 
 ### 7. Enforcement Personnel as Subjects of Allegations
 <details>
