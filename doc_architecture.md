@@ -1754,9 +1754,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2511:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md) (base commit `38bc5a907`). Entries retain their original wording.
 
-**Historical moves 2481–2550:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2550_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2550_ARCHIVED_2026-12-26.md) (base commit `4815d986a`). Entries retain their original wording.
-
-**Two thousand five hundred and fifty-first move (Draft Subcore 14-A misconduct pattern applications, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 6, 6.1, 6.1.1, 6.1.2, 6.1.3 of [Subcore 14-A misconduct pattern applications](project/translation_drafts/2026-12-26/ch14a_misconduct_pattern_applications/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+**Historical moves 2481–2551:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2551_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2551_ARCHIVED_2026-12-26.md) (base commit `1d89ef220`). Entries retain their original wording.
 
 **Two thousand five hundred and fifty-second move (Draft Subcore 14-A misconduct pattern applications, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 6.1.4, 6.1.5, 6.1.6 of [Subcore 14-A misconduct pattern applications](project/translation_drafts/2026-12-26/ch14a_misconduct_pattern_applications/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
@@ -1889,6 +1887,8 @@ Committed.
 
 **Two thousand five hundred and ninety-ninth move (Draft Chapter Eighteen assemblies, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 8.5, 8.6, 8.7, 8.8, 9, 10, 10.1, 10.2, 10.3, 10.4, 11, 11.1, 11.2, 11.3, 12 of [Chapter Eighteen assemblies](project/translation_drafts/2026-12-26/ch18_assemblies/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
-**Two thousand six hundred and hundredth move (Draft Subcore 18-A taxation, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings subcore, 1, 2, 3 of [Subcore 18-A taxation](project/translation_drafts/2026-12-26/ch18a_taxation/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+**Two thousand six hundredth move (Draft Subcore 18-A taxation, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings subcore, 1, 2, 3 of [Subcore 18-A taxation](project/translation_drafts/2026-12-26/ch18a_taxation/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand six hundred and first move (Correct move 2600 ordinal, custodian, asked in session, 2026-12-26).** Corrected the written ordinal in the Subcore 18-A draft entry to match move 2600. The move number and translation content remain unchanged. Committed.
 
 **Next file:** [README.md](README.md)
