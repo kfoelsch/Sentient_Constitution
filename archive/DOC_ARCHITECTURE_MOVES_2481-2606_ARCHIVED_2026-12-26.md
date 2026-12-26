@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2605
+# Archived doc_architecture move history: moves 2481–2606
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -271,3 +271,5 @@ Committed.
 **Two thousand six hundred and fourth move (Draft Subcore 18-A taxation, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 5, 5.1, 5.2, 6, 7, 7.1, 7.2, 7.3, 7.4, 7.5, 8, 9, 10 of [Subcore 18-A taxation](../project/translation_drafts/2026-12-26/ch18a_taxation/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Corrected misplaced East Asian emergency table text and a tax cross-reference label in earlier drafts. Published translations and rules remain unchanged. Committed.
 
 **Two thousand six hundred and fifth move (Whether inspections work moved to process control, custodian, asked in session, 2026-12-26, relocation and extension).** The custodian asked that the comparison of harm at inspected and uninspected places sit in the process control section. It moves from Subcore 7-F §8 to new [Subcore 7-F §11.4 Whether Inspections Work](../subcore_07.060_public_safety_office.md#114-whether-inspections-work), charted under Subcore 2-A, with a rule for what a signal leads to. Subcore 7-AA §10.1 lists the same results among the processes it watches. Committed.
+
+**Two thousand six hundred and sixth move (Default rule on data shared between public institutions, custodian, asked in session, 2026-12-26, changes meaning).** The custodian asked that a line between the Public Safety Office and the Public Information Office become the default for all public institutions. New [Subcore 4-B §5.5 Sharing between Public Institutions](../subcore_04.020_data_governance_and_control.md#55-sharing-between-public-institutions) states it: any public institution may use what another publishes, and none passes identifiable data to another without consent, a published rule that names the data, receiver, and purpose, or a forum's order in one named matter. Article II-E and Chapter Seven §6.1.1 point to it, and Subcores 7-F §9 and 7-L now rely on it instead of repeating it. Committed.
