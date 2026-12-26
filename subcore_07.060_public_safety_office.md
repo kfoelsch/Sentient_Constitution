@@ -290,7 +290,7 @@ The office draws on these sources:
 The office counts harm to learners, teachers, and others in schools, colleges, apprenticeships, sports, on-the-job training, and training for dangerous work, such as:
 
 - **Physical harm:** injuries, illness, exposure, and deaths in lessons, practice, sports, travel, and the places where learning happens;
-- **Abuse:** bullying, hazing, violence, sexual abuse, and restraint, isolation, or punishment that harms a learner;
+- **Abuse:** harassment, bullying, hazing, violence, sexual abuse, and restraint, isolation, or punishment that harms a learner;
 - **Harm to the mind:** serious psychological harm, self-harm, and suicide linked to the place or method of learning; and
 - **Harm to digital sentients:** harm done to a digital sentient by how it is taught or trained.
 
@@ -313,7 +313,7 @@ Expected risk explains a figure. It does not excuse harm:
 
 - **Serious harm stands out:** every death and every injury that could have killed or lastingly disabled is recorded with its causes, whatever the group.
 - **Needed for the skill:** the office shows separately any harm from a danger the skill did not require, such as faulty gear, no supervision, exhaustion, or an exercise meant to humiliate.
-- **Abuse has no expected rate:** abuse is never treated as a normal part of learning, in any group.
+- **Abuse has no expected rate:** abuse, including [harassment and bullying](definitions/harm_and_proportionality.md#defa14-harassment-and-bullying), is never treated as a normal part of learning, in any group. Calling it tradition, discipline, or toughening up changes nothing.
 - **Compared over time:** a group's expected risk is revised as safer methods are shown to work, so that yesterday's harm does not become tomorrow's allowance.
 
 <a id="5-public-incident-reporting"></a>

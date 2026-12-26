@@ -1754,15 +1754,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2511:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md) (base commit `38bc5a907`). Entries retain their original wording.
 
-**Historical moves 2481–2620:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2620_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2620_ARCHIVED_2026-12-26.md) (base commit `6aa816aac`). Entries retain their original wording.
-
-**Two thousand six hundred and twenty-first move (Displacement divided into temporary and permanent, custodian, asked in session, 2026-12-26, changes meaning).** (1) Article III-G is now *Temporary Displacement from Home*: the home can be made livable before the resident's lease ends, and the owner houses the resident until then. (2) New Article III-H, *Permanent Displacement from Home*: the home cannot be made livable in that time. The resident is owed a comparable lasting home, moving costs, deposits, any higher housing cost for the rest of the lease, and the first chance to return. (3) After the lease would have ended, an owner at fault keeps paying, and the Public Housing Office takes over from an owner without fault. (4) Expected renewals count as part of a lease, and time an owner loses by delay is added to it. Committed.
-
-**Two thousand six hundred and twenty-second move (Refresh Chapter Eighteen assembly drafts, custodian, asked in session, 2026-12-26).** Refreshed §12 in all 19 languages against the signal-routing and research-request paragraph added in move 2613. Verified the other heading hashes, checked the section links against the English source, and updated the draft hashes, coverage ledger, and translation status report. Chapter Eighteen and Subcore 18-A have complete current drafts, still unreviewed and unpublished. Committed.
-
-**Two thousand six hundred and twenty-third move (Custodian sign-off renewed for Chapter Four, Parts A and B, custodian, asked in session, 2026-12-26, sign-off record only).** The custodian signed off on `core_04.000_rights_part_a.md` and `core_04.010_rights_part_b.md`. The renewed sign-off covers both whole files as of move 2621, including new Articles III-G, III-H, VII-G, and VII-H and the revised Article VII-F. Recorded in `tools/architecture/custodian_signoff.json`. Committed.
-
-**Two thousand six hundred and twenty-fourth move (Custodian sign-off renewed for Chapter Four, Part E, custodian, asked in session, 2026-12-26, sign-off record only).** The custodian signed off on `core_04.040_rights_part_e.md`. The renewed sign-off covers the whole file as of move 2616. Recorded in `tools/architecture/custodian_signoff.json`. Committed.
+**Historical moves 2481–2624:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2624_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2624_ARCHIVED_2026-12-26.md) (base commit `835bfdddc`). Entries retain their original wording.
 
 **Two thousand six hundred and twenty-fifth move (Draft Chapter Nineteen enforcement, custodian, asked in session, 2026-12-26).** Drafted all 13 headings of the current English core in 19 languages with subagents. Verified source and draft hashes and link destinations, updated the translation ledger and status report, and left all drafts unreviewed and unpublished. Committed.
 
@@ -1855,5 +1847,13 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand six hundred and sixty-ninth move (Draft Chapter Twenty-Two expansion and supremacy, custodian, asked in session, 2026-12-26).** Drafted all 15 headings of the migrated current English chapter across 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
 
 **Two thousand six hundred and seventieth move (Custodian sign-off for definitions/corpus_and_authority.md, custodian, asked in session, 2026-12-26, sign-off record only).** The custodian signed off on `definitions/corpus_and_authority.md`. The sign-off covers the whole file as of move 2668. Recorded in `tools/architecture/custodian_signoff.json`. Committed.
+
+**Two thousand six hundred and seventy-first move (Draft Chapter Twenty-Three incorporation, custodian, asked in session, 2026-12-26).** Drafted all 14 headings of the migrated current English chapter across 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
+
+**Two thousand six hundred and seventy-second move (Continue Subcore 18-A translation drafts, custodian, asked in session, 2026-12-26).** Drafted §§3.1.5 and 3.1.6 in all 19 languages against the signed-off source. Updated the coverage tracker and corrected the stale tracker link. Drafts remain unreviewed and unpublished. Committed.
+
+**Two thousand six hundred and seventy-third move (Harassment and bullying named in education harm, custodian, asked in session, 2026-12-26, changes meaning).** Subcore 7-F §4.6.3 now says that abuse, *including harassment and bullying*, is never treated as a normal part of learning, whatever it is called, and links the definition. §4.6.1 now counts harassment beside bullying, so that the two lists match. Committed.
+
+**Two thousand six hundred and seventy-fourth move (Custodian sign-off renewed for Subcore 7-F, custodian, asked in session, 2026-12-26, sign-off record only).** The custodian signed off again on `subcore_07.060_public_safety_office.md`. The renewed sign-off covers the whole file as of move 2673. Recorded in `tools/architecture/custodian_signoff.json` and the subcore consistency tracker. Committed.
 
 **Next file:** [README.md](README.md)
