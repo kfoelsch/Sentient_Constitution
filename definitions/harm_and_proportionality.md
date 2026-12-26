@@ -474,8 +474,9 @@ The following limits also apply:
   - [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation);
   - [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing);
   - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint);
-  - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency); and
-  - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics).
+  - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency);
+  - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics); and
+  - [Subcore 19-D §5.2 Patterns of Abuse and Targeted Attacks](../subcore_19.040_violence_risk_and_survivor_safeguards.md#52-patterns-of-abuse-and-targeted-attacks).
 
 </details>
 

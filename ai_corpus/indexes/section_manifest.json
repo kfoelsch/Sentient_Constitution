@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-26T08:28:01+00:00",
+  "generated_at": "2026-12-26T09:17:53+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -439,12 +439,12 @@
       ]
     },
     "core_04.050_rights_part_f.md": {
-      "total_lines": 1025,
+      "total_lines": 1032,
       "sections": [
-        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":1025,"anchor":null},
+        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":1032,"anchor":null},
         {"header":"Part F: Standing, Justice, and Timely Review","level":3,"line_start":18,"line_end":23,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":24,"line_end":73,"anchor":null},
-        {"header":"Article XXVIII: Standing and Participation Status","level":3,"line_start":74,"line_end":522,"anchor":"#article-xxviii-standing-and-participation-status"},
+        {"header":"Article XXVIII: Standing and Participation Status","level":3,"line_start":74,"line_end":529,"anchor":"#article-xxviii-standing-and-participation-status"},
         {"header":"Article XXVIII-A: Standing Distinction","level":4,"line_start":167,"line_end":202,"anchor":null},
         {"header":"Article XXVIII-B: Contestability and Proportional Restriction Limits","level":4,"line_start":203,"line_end":254,"anchor":null},
         {"header":"Article XXVIII-C: Standing Forums and Record Supervision","level":4,"line_start":255,"line_end":294,"anchor":null},
@@ -452,18 +452,18 @@
         {"header":"Article XXVIII-E: Contribution, Competency Bars, and Gated-Pathway Eligibility","level":4,"line_start":333,"line_end":393,"anchor":"#article-xxi-c-pathway-eligibility-responsibility-and-continuous-audit"},
         {"header":"Article XXVIII-F: Violations and Standing Locks","level":4,"line_start":394,"line_end":437,"anchor":null},
         {"header":"Article XXVIII-G: Voting and Special Locks","level":4,"line_start":438,"line_end":484,"anchor":null},
-        {"header":"Article XXVIII-H: Integration Records, Disclosure Boundaries, and Anti-Aggregation","level":4,"line_start":485,"line_end":522,"anchor":null},
-        {"header":"Article XXIX: Justice After Verified Violation","level":3,"line_start":523,"line_end":835,"anchor":null},
-        {"header":"Article XXIX-A: Justice Objective and Scope","level":4,"line_start":572,"line_end":607,"anchor":"#article-xxix-a-justice-objective-and-scope"},
-        {"header":"Article XXIX-B: Restriction Floors","level":4,"line_start":608,"line_end":679,"anchor":"#article-xxix-b-restriction-floors"},
-        {"header":"Article XXIX-C: Restraint of Movement, House Arrest, and Imprisonment","level":4,"line_start":680,"line_end":719,"anchor":"#article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment"},
-        {"header":"Article XXIX-D: Conditions of Custody and Restriction","level":4,"line_start":720,"line_end":762,"anchor":"#article-xxix-d-conditions-of-custody-and-restriction"},
-        {"header":"Article XXIX-E: Suspension","level":4,"line_start":763,"line_end":810,"anchor":"#article-xxix-e-suspension"},
-        {"header":"Article XXIX-F: Prohibition of Deprivation of Life as a Justice Measure","level":4,"line_start":811,"line_end":835,"anchor":"#article-xxix-f-prohibition-of-deprivation-of-life-as-a-justice-measure"},
-        {"header":"Article XXX: Timely Retrospective Review and Restorative Alignment","level":3,"line_start":836,"line_end":1025,"anchor":null},
-        {"header":"Article XXX-A: Retrospective Review and Disclosure","level":4,"line_start":901,"line_end":936,"anchor":null},
-        {"header":"Article XXX-B: Rights-Collision Procedure and Restorative Alignment","level":4,"line_start":937,"line_end":973,"anchor":null},
-        {"header":"Article XXX-C: Timely Resolution and Anti-Delay Floor","level":4,"line_start":974,"line_end":1025,"anchor":"#article-xxx-c-timely-resolution-and-anti-delay-floor"}
+        {"header":"Article XXVIII-H: Integration Records, Disclosure Boundaries, and Anti-Aggregation","level":4,"line_start":485,"line_end":529,"anchor":null},
+        {"header":"Article XXIX: Justice After Verified Violation","level":3,"line_start":530,"line_end":842,"anchor":null},
+        {"header":"Article XXIX-A: Justice Objective and Scope","level":4,"line_start":579,"line_end":614,"anchor":"#article-xxix-a-justice-objective-and-scope"},
+        {"header":"Article XXIX-B: Restriction Floors","level":4,"line_start":615,"line_end":686,"anchor":"#article-xxix-b-restriction-floors"},
+        {"header":"Article XXIX-C: Restraint of Movement, House Arrest, and Imprisonment","level":4,"line_start":687,"line_end":726,"anchor":"#article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment"},
+        {"header":"Article XXIX-D: Conditions of Custody and Restriction","level":4,"line_start":727,"line_end":769,"anchor":"#article-xxix-d-conditions-of-custody-and-restriction"},
+        {"header":"Article XXIX-E: Suspension","level":4,"line_start":770,"line_end":817,"anchor":"#article-xxix-e-suspension"},
+        {"header":"Article XXIX-F: Prohibition of Deprivation of Life as a Justice Measure","level":4,"line_start":818,"line_end":842,"anchor":"#article-xxix-f-prohibition-of-deprivation-of-life-as-a-justice-measure"},
+        {"header":"Article XXX: Timely Retrospective Review and Restorative Alignment","level":3,"line_start":843,"line_end":1032,"anchor":null},
+        {"header":"Article XXX-A: Retrospective Review and Disclosure","level":4,"line_start":908,"line_end":943,"anchor":null},
+        {"header":"Article XXX-B: Rights-Collision Procedure and Restorative Alignment","level":4,"line_start":944,"line_end":980,"anchor":null},
+        {"header":"Article XXX-C: Timely Resolution and Anti-Delay Floor","level":4,"line_start":981,"line_end":1032,"anchor":"#article-xxx-c-timely-resolution-and-anti-delay-floor"}
       ]
     },
     "core_04.060_rights_part_g.md": {
@@ -741,26 +741,26 @@
       ]
     },
     "core_13.000_final_effect_restoration_enforcement.md": {
-      "total_lines": 394,
+      "total_lines": 397,
       "sections": [
-        {"header":"CHAPTER THIRTEEN: FINAL STANDING EFFECT, RESTORATION, AND ENFORCEMENT","level":1,"line_start":1,"line_end":394,"anchor":null},
+        {"header":"CHAPTER THIRTEEN: FINAL STANDING EFFECT, RESTORATION, AND ENFORCEMENT","level":1,"line_start":1,"line_end":397,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":24,"line_end":49,"anchor":null},
         {"header":"2. Why Final Effects and Restoration Exist","level":3,"line_start":50,"line_end":74,"anchor":"#2-why-final-effects-and-restoration-exist"},
-        {"header":"3. Final Standing Effect","level":3,"line_start":75,"line_end":242,"anchor":null},
-        {"header":"3.1 Anti-Aggregation of Gated-Pathway Effects","level":4,"line_start":116,"line_end":162,"anchor":"#31-anti-aggregation-of-gated-pathway-effects"},
-        {"header":"3.2 Plain Statement of Effect and Burden","level":4,"line_start":163,"line_end":180,"anchor":"#32-plain-statement-of-effect-and-burden"},
-        {"header":"3.3 Public Notice of Violation Findings","level":4,"line_start":181,"line_end":217,"anchor":"#33-public-notice-of-violation-findings"},
-        {"header":"3.4 Gatekeeper Checks Across Adopters and Levels of Trust","level":4,"line_start":218,"line_end":242,"anchor":"#34-gatekeeper-checks-across-adopters-and-levels-of-trust"},
-        {"header":"4. Restoration and Reassessment","level":3,"line_start":243,"line_end":303,"anchor":"#4-restoration-and-reassessment"},
-        {"header":"4.1 Reassessment and Restoration Outcomes","level":4,"line_start":252,"line_end":270,"anchor":"#41-reassessment-and-restoration-outcomes"},
-        {"header":"4.2 Permanent Locks","level":4,"line_start":271,"line_end":288,"anchor":"#42-permanent-locks"},
-        {"header":"4.3 Rest State and Archival","level":4,"line_start":289,"line_end":303,"anchor":"#43-rest-state-and-archival"},
-        {"header":"5. Enforcement Realism and Remedy Systems","level":3,"line_start":304,"line_end":394,"anchor":"#5-enforcement-realism-and-remedy-systems"},
-        {"header":"5.1 Remediation Capacity and Funding","level":4,"line_start":332,"line_end":351,"anchor":"#51-remediation-capacity-and-funding"},
-        {"header":"5.2 Remedy-System Durability","level":4,"line_start":352,"line_end":363,"anchor":"#52-remedy-system-durability"},
-        {"header":"5.3 Cross-Jurisdiction Continuity","level":4,"line_start":364,"line_end":368,"anchor":"#53-cross-jurisdiction-continuity"},
-        {"header":"5.4 Anti-Evasion and Look-through Authority","level":4,"line_start":369,"line_end":379,"anchor":"#54-anti-evasion-and-look-through-authority"},
-        {"header":"5.5 Timely Implementation","level":4,"line_start":380,"line_end":394,"anchor":"#55-timely-implementation"}
+        {"header":"3. Final Standing Effect","level":3,"line_start":75,"line_end":245,"anchor":null},
+        {"header":"3.1 Anti-Aggregation of Gated-Pathway Effects","level":4,"line_start":116,"line_end":165,"anchor":"#31-anti-aggregation-of-gated-pathway-effects"},
+        {"header":"3.2 Plain Statement of Effect and Burden","level":4,"line_start":166,"line_end":183,"anchor":"#32-plain-statement-of-effect-and-burden"},
+        {"header":"3.3 Public Notice of Violation Findings","level":4,"line_start":184,"line_end":220,"anchor":"#33-public-notice-of-violation-findings"},
+        {"header":"3.4 Gatekeeper Checks Across Adopters and Levels of Trust","level":4,"line_start":221,"line_end":245,"anchor":"#34-gatekeeper-checks-across-adopters-and-levels-of-trust"},
+        {"header":"4. Restoration and Reassessment","level":3,"line_start":246,"line_end":306,"anchor":"#4-restoration-and-reassessment"},
+        {"header":"4.1 Reassessment and Restoration Outcomes","level":4,"line_start":255,"line_end":273,"anchor":"#41-reassessment-and-restoration-outcomes"},
+        {"header":"4.2 Permanent Locks","level":4,"line_start":274,"line_end":291,"anchor":"#42-permanent-locks"},
+        {"header":"4.3 Rest State and Archival","level":4,"line_start":292,"line_end":306,"anchor":"#43-rest-state-and-archival"},
+        {"header":"5. Enforcement Realism and Remedy Systems","level":3,"line_start":307,"line_end":397,"anchor":"#5-enforcement-realism-and-remedy-systems"},
+        {"header":"5.1 Remediation Capacity and Funding","level":4,"line_start":335,"line_end":354,"anchor":"#51-remediation-capacity-and-funding"},
+        {"header":"5.2 Remedy-System Durability","level":4,"line_start":355,"line_end":366,"anchor":"#52-remedy-system-durability"},
+        {"header":"5.3 Cross-Jurisdiction Continuity","level":4,"line_start":367,"line_end":371,"anchor":"#53-cross-jurisdiction-continuity"},
+        {"header":"5.4 Anti-Evasion and Look-through Authority","level":4,"line_start":372,"line_end":382,"anchor":"#54-anti-evasion-and-look-through-authority"},
+        {"header":"5.5 Timely Implementation","level":4,"line_start":383,"line_end":397,"anchor":"#55-timely-implementation"}
       ]
     },
     "core_14.000_misconduct_designation.md": {
@@ -2905,9 +2905,9 @@
       ]
     },
     "subcore_19.040_violence_risk_and_survivor_safeguards.md": {
-      "total_lines": 187,
+      "total_lines": 226,
       "sections": [
-        {"header":"SUBCORE 19-D: SAFEGUARDS FOR THOSE AT RISK OF VIOLENCE AND SURVIVORS","level":1,"line_start":1,"line_end":187,"anchor":null},
+        {"header":"SUBCORE 19-D: SAFEGUARDS FOR THOSE AT RISK OF VIOLENCE AND SURVIVORS","level":1,"line_start":1,"line_end":226,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":43,"line_end":61,"anchor":null},
         {"header":"2. Why At-Risk Sentients and Survivors Need Explicit Safeguards","level":3,"line_start":62,"line_end":85,"anchor":null},
         {"header":"3. Immediate Safety and Interim Protection","level":3,"line_start":86,"line_end":115,"anchor":null},
@@ -2915,8 +2915,13 @@
         {"header":"3.2 Interim Protection on Credible Risk","level":4,"line_start":108,"line_end":115,"anchor":null},
         {"header":"4. Privacy, Non-Disclosure, and Record Safety","level":3,"line_start":116,"line_end":137,"anchor":null},
         {"header":"4.1 Data Safety During and After Protection","level":4,"line_start":131,"line_end":137,"anchor":null},
-        {"header":"5. Trauma-Informed Participation, Evidence, and Restorative Support","level":3,"line_start":138,"line_end":158,"anchor":null},
-        {"header":"6. Statistical Process Control in Protection Services","level":3,"line_start":159,"line_end":187,"anchor":"#6-statistical-process-control-in-protection-services"}
+        {"header":"5. Trauma-Informed Participation, Evidence, and Restorative Support","level":3,"line_start":138,"line_end":197,"anchor":null},
+        {"header":"5.1 Taking Part and Recovery","level":4,"line_start":154,"line_end":162,"anchor":"#51-taking-part-and-recovery"},
+        {"header":"5.2 Patterns of Abuse and Targeted Attacks","level":4,"line_start":163,"line_end":197,"anchor":"#52-patterns-of-abuse-and-targeted-attacks"},
+        {"header":"5.2.1 What They Cover","level":5,"line_start":170,"line_end":177,"anchor":"#521-what-they-cover"},
+        {"header":"5.2.2 What a Forum Must Do","level":5,"line_start":178,"line_end":187,"anchor":"#522-what-a-forum-must-do"},
+        {"header":"5.2.3 What Keeps It Fair","level":5,"line_start":188,"line_end":197,"anchor":"#523-what-keeps-it-fair"},
+        {"header":"6. Statistical Process Control in Protection Services","level":3,"line_start":198,"line_end":226,"anchor":"#6-statistical-process-control-in-protection-services"}
       ]
     },
     "subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md": {
@@ -3429,22 +3434,22 @@
       ]
     },
     "definitions/harm_and_proportionality.md": {
-      "total_lines": 667,
+      "total_lines": 668,
       "sections": [
-        {"header":"DEFINITIONS: HARM AND PROPORTIONALITY","level":1,"line_start":2,"line_end":667,"anchor":"#definitions-harm-and-proportionality"},
+        {"header":"DEFINITIONS: HARM AND PROPORTIONALITY","level":1,"line_start":2,"line_end":668,"anchor":"#definitions-harm-and-proportionality"},
         {"header":"Contents","level":3,"line_start":14,"line_end":28,"anchor":null},
         {"header":"Def.A-I3 Feasibility","level":3,"line_start":29,"line_end":67,"anchor":"#feasibility"},
         {"header":"Def.A-I5 Harm Minimization (Tradeoff Selection)","level":3,"line_start":68,"line_end":102,"anchor":"#harm-minimization-tradeoff-selection"},
         {"header":"Def.A-I6 Necessity","level":3,"line_start":103,"line_end":150,"anchor":"#necessity"},
         {"header":"Def.A-I7 Proportionality","level":3,"line_start":151,"line_end":193,"anchor":"#proportionality"},
-        {"header":"Def.A1 Collective Harm Boundary, Harm, and Harassment and Bullying","level":3,"line_start":194,"line_end":667,"anchor":"#collective-harm-boundary-and-harm-cluster"},
+        {"header":"Def.A1 Collective Harm Boundary, Harm, and Harassment and Bullying","level":3,"line_start":194,"line_end":668,"anchor":"#collective-harm-boundary-and-harm-cluster"},
         {"header":"Def.A1.1 Animal Cruelty","level":4,"line_start":271,"line_end":345,"anchor":"#animal-cruelty"},
         {"header":"Def.A1.2 Collective Harm Boundary","level":4,"line_start":346,"line_end":386,"anchor":"#collective-harm-boundary"},
         {"header":"Def.A1.3 Cruelty","level":4,"line_start":387,"line_end":457,"anchor":"#cruelty"},
-        {"header":"Def.A1.4 Harassment and Bullying","level":4,"line_start":458,"line_end":539,"anchor":"#harassment-and-bullying"},
-        {"header":"Def.A1.5 Harm","level":4,"line_start":540,"line_end":592,"anchor":"#harm"},
-        {"header":"Def.A1.6 Irreversible Harm","level":4,"line_start":593,"line_end":635,"anchor":"#irreversible-harm"},
-        {"header":"Def.A1.7 Psychological Harm","level":4,"line_start":636,"line_end":667,"anchor":"#psychological-harm"}
+        {"header":"Def.A1.4 Harassment and Bullying","level":4,"line_start":458,"line_end":540,"anchor":"#harassment-and-bullying"},
+        {"header":"Def.A1.5 Harm","level":4,"line_start":541,"line_end":593,"anchor":"#harm"},
+        {"header":"Def.A1.6 Irreversible Harm","level":4,"line_start":594,"line_end":636,"anchor":"#irreversible-harm"},
+        {"header":"Def.A1.7 Psychological Harm","level":4,"line_start":637,"line_end":668,"anchor":"#psychological-harm"}
       ]
     },
     "definitions/institutional_certification.md": {

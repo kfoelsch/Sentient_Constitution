@@ -199,8 +199,8 @@ The office also counts deaths and harm that no single industry carries:
 
 - **Violence and abuse:**
   - homicide, assault, and sexual assault;
-  - domestic violence and coercive control under [Subcore 19-C Domestic Violence and Coercive Control](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control), hate crime, and stalking and harassment, including online;
-  - abuse and neglect of any sentient, including those in another's care; and
+  - domestic violence and coercive control under [Subcore 19-C Domestic Violence and Coercive Control](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control), and abuse and neglect of any sentient, including those in another's care;
+  - patterns of abuse, such as stalking, bullying, and harassment, including online, and targeted attacks. [Subcore 19-D §5.2 Patterns of Abuse and Targeted Attacks](subcore_19.040_violence_risk_and_survivor_safeguards.md#52-patterns-of-abuse-and-targeted-attacks) says what each means. The two are counted separately, with whether earlier proven violations are linked; and
   - human trafficking, forced labor, the exploitation of children, and sentients who go missing and are not found.
 - **Preventable deaths:**
   - deaths from preventable diseases, overdose, and suicide;
