@@ -1752,24 +1752,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2217–2344:** Archived 2026-12-24 in [archive/DOC_ARCHITECTURE_MOVES_2217-2344_ARCHIVED_2026-12-24.md](archive/DOC_ARCHITECTURE_MOVES_2217-2344_ARCHIVED_2026-12-24.md) (base commit `309c7c3f2`). Entries retain their original wording.
 
-**Historical moves 2296–2498:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2498_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2498_ARCHIVED_2026-12-25.md) (base commit `1fa67fcfa`). Entries retain their original wording.
+**Historical moves 2296–2499:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2499_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2499_ARCHIVED_2026-12-25.md) (base commit `163d8b4b8`). Entries retain their original wording.
 
 **Historical moves 2481–2489:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2489_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2489_ARCHIVED_2026-12-26.md) (base commit `13e99a471`). Entries retain their original wording.
-
-**Two thousand four hundred and ninety-ninth move (Close the Subcore 4-F consistency gaps, custodian, asked in session, 2026-12-25, meaning changes and cleanup).** After a second consistency check the custodian asked for all seven gaps to be closed. **Effect on rules**, in [Subcore 4-F](subcore_04.060_integrity_triggers_enforcement.md) unless named:
-
-- **What counts as a trigger:**
-  - **§3, new categories:** procedural gaming, pretextual removal, threats, and closing-window contact are named. The §5 table maps them, and *Disclosure mismatch or pattern*, to a starting misconduct pattern.
-  - **§3, wider scope:** an act that another provision expressly names as an integrity trigger is one, whatever body it concerns. The [Integrity Trigger](definitions/governance_architecture.md#defa-s45-integrity-trigger) definition matches.
-- **Notice:**
-  - **§4, urgency notice:** notice follows the *Notification Urgency* bands, so a public declaration is required only for NU-1. A notice before a verified finding says nothing is proven, and leaves out what would defeat a lawful delay.
-  - **§4, delayed notice:** the delay is capped by a new 14-day **notice-delay limit**, renewable only by an Integrity Forum or its backup, by no more than one further limit at a time.
-- **Gifts, funding, and routing:**
-  - **§6, personal gifts:** the family and close-friend exception ends where the giver has a pending *or foreseeable* matter, as Article XVI-B requires.
-  - **§6 and [Subcore 7-I §4](subcore_07.090_public_disclosure_office.md#4-what-it-collects), funding changes:** the funder files its log entries, and the covered body reports any it leaves out. Subcore 7-I §6 treats a reported but unfiled change as a mismatch.
-  - **§7, Integrity Forum's own panelist:** the dispute goes to **Institutional** forums first, with **Constitutional** forums as backup, under Chapter Sixteen §6.3.
-
-**Matching edits and cleanup:** Article XVI-A (*Offers and threats*) and Chapter Twenty §3.2.4 (*Enforcement*) now route to Subcore 4-F in place of the implementation corpora. §1 has its Purpose, Role, and Subcore scope labels, floors and Trace links are completed, the funding-log clock has a start day, and the time-window registry names the current owners. Committed.
 
 **Two thousand five hundredth move (Draft Chapter Twelve violation consequences, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 4.5, 4.5.1, 4.5.2, 4.5.3, 4.5.4, 4.5.5 of [Chapter Twelve violation consequences](project/translation_drafts/2026-12-25/ch12_violation_consequences/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
@@ -1896,5 +1881,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand five hundred and forty-seventh move (Draft Subcore 14-A misconduct pattern applications, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 4.2, 4.2.1, 4.2.2, 4.2.3, 4.2.4, 4.2.5, 4.2.6 of [Subcore 14-A misconduct pattern applications](project/translation_drafts/2026-12-26/ch14a_misconduct_pattern_applications/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Also corrected untranslated labels in earlier Chapter 14 drafts and refreshed their recorded hashes. Committed.
 
 **Two thousand five hundred and forty-eighth move (Draft Subcore 14-A misconduct pattern applications, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 4.3 of [Subcore 14-A misconduct pattern applications](project/translation_drafts/2026-12-26/ch14a_misconduct_pattern_applications/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and forty-ninth move (Draft Subcore 14-A misconduct pattern applications, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 5, 5.1 of [Subcore 14-A misconduct pattern applications](project/translation_drafts/2026-12-26/ch14a_misconduct_pattern_applications/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Next file:** [README.md](README.md)
