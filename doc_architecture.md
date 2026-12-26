@@ -1754,9 +1754,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2511:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md) (base commit `38bc5a907`). Entries retain their original wording.
 
-**Historical moves 2481–2624:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2624_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2624_ARCHIVED_2026-12-26.md) (base commit `835bfdddc`). Entries retain their original wording.
-
-**Two thousand six hundred and twenty-fifth move (Draft Chapter Nineteen enforcement, custodian, asked in session, 2026-12-26).** Drafted all 13 headings of the current English core in 19 languages with subagents. Verified source and draft hashes and link destinations, updated the translation ledger and status report, and left all drafts unreviewed and unpublished. Committed.
+**Historical moves 2481–2625:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2625_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2625_ARCHIVED_2026-12-26.md) (base commit `5840372c3`). Entries retain their original wording.
 
 **Two thousand six hundred and twenty-sixth move (Partial Subcore 19-A special enforcement drafts, custodian, asked in session, 2026-12-26).** Drafted the introduction and §§1, 2, 3.4, 5.1, and 6 in all 19 languages against the current source. Verified source and draft hashes and link destinations. Updated the ledger and status report to show the remaining headings as pending. Drafts remain unreviewed and unpublished. Committed.
 
@@ -1855,5 +1853,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand six hundred and seventy-third move (Harassment and bullying named in education harm, custodian, asked in session, 2026-12-26, changes meaning).** Subcore 7-F §4.6.3 now says that abuse, *including harassment and bullying*, is never treated as a normal part of learning, whatever it is called, and links the definition. §4.6.1 now counts harassment beside bullying, so that the two lists match. Committed.
 
 **Two thousand six hundred and seventy-fourth move (Custodian sign-off renewed for Subcore 7-F, custodian, asked in session, 2026-12-26, sign-off record only).** The custodian signed off again on `subcore_07.060_public_safety_office.md`. The renewed sign-off covers the whole file as of move 2673. Recorded in `tools/architecture/custodian_signoff.json` and the subcore consistency tracker. Committed.
+
+**Two thousand six hundred and seventy-fifth move (Subcore 7-F restored to the signed-off list, custodian, asked in session, 2026-12-26, sign-off record only).** Move 2646 took Subcore 7-F off the signed-off list because its text had changed. Move 2674 recorded the custodian's renewed sign-off in the ledger note and the tracker but left the file off that list, so the progress report still counted it as unsigned. It is now listed. Committed.
 
 **Next file:** [README.md](README.md)
