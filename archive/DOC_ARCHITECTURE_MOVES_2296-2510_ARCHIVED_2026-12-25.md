@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2509
+# Archived doc_architecture move history: moves 2296–2510
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -563,3 +563,5 @@ No corpus text or audit rules changed.
 **Two thousand five hundred and eighth move (Draft Subcore 12-A special locks, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 3.4 of [Subcore 12-A special locks](../project/translation_drafts/2026-12-25/ch12a_special_locks/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand five hundred and ninth move (Draft Subcore 12-A special locks, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 3.5 of [Subcore 12-A special locks](../project/translation_drafts/2026-12-25/ch12a_special_locks/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and tenth move (Number the groups in Subcore 4-F §3.2, custodian, asked in session, 2026-12-25, layout only).** [Subcore 4-F §3.2](../subcore_04.060_integrity_triggers_enforcement.md#32-influence-on-a-body) now has numbered subsections, as §3.1 does: §3.2.1 *Money*, §3.2.2 *Barred Approaches*, and §3.2.3 *Hidden Influence*, each with a plain-terms line and a lead-in. The categories and their floors are unchanged. Committed.
