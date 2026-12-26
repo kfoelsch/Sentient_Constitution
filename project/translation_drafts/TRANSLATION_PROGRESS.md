@@ -30,6 +30,8 @@ Subcore 12-C consequence orders and dissolution is fully drafted in [Subcore 12-
 
 Subcore 19-A special enforcement is partially drafted in [Subcore 19-A special enforcement](2026-12-26/ch19a_special_enforcement/README.md). The introduction and §§1, 2, 3.4, 5.1, and 6 have unreviewed drafts in all 19 languages.
 
+Chapter Twenty governance is fully drafted in [Chapter Twenty governance](2026-12-26/ch20_governance/README.md). Drafts remain unreviewed and unpublished.
+
 Chapter Nineteen enforcement is fully drafted in [Chapter Nineteen enforcement](2026-12-26/ch19_enforcement/README.md). Drafts remain unreviewed and unpublished.
 
 Chapter Eighteen assemblies is fully drafted in [Chapter Eighteen assemblies](2026-12-26/ch18_assemblies/README.md). Section 12 was refreshed in all 19 languages against the current revision, including signal routing and research requests. Drafts remain unreviewed and unpublished.
