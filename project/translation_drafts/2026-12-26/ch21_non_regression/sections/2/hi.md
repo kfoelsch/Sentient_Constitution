@@ -6,26 +6,26 @@
 <!-- translation-status: AI-assisted, unreviewed -->
 
 <a id="2-why-non-regression-exists"></a>
-### 2. अप्रत्यावर्तन का आहे
+### 2. अप्रत्यावर्तन क्यों आवश्यक है
 
-*सोप्या भाषेत: गुपचूप काढून घेता येणारे संरक्षण खरे संरक्षण नाही. संविधानाने हमी दिलेल्या बाबी कोणताही बदल कमकुवत करू नये म्हणून हा अध्याय आहे.*
+*सरल शब्दों में: जिस संरक्षण को चुपचाप हटाया जा सके वह संरक्षण नहीं है। यह अध्याय इसलिए है कि कोई परिवर्तन संविधान की गारंटियों को कमजोर न कर सके।*
 
-संरक्षणे बहुधा रद्द केल्याने नव्हे, तर लहान टप्प्यांनी गमावली जातात, जसे अरुंद व्याख्या, नवी प्रक्रिया, तात्पुरता उपाय किंवा न संपणारी आपत्कालीन संज्ञा. संविधानाचा आधार असलेली संरक्षणे कमकुवत करणारा कोणताही बदल कसा केला तरी हे प्रकरण अवैध ठरवते. अध्याय बावीसच्या प्रक्रियात्मक चाचण्यांपूर्वी प्रत्येक दुरुस्तीने ही मूलभूत चाचणी उत्तीर्ण केली पाहिजे.
+संरक्षण प्रायः निरसन से नहीं बल्कि छोटे कदमों से खोते हैं, जैसे संकीर्ण परिभाषा, नई प्रक्रिया, अस्थायी उपाय या कभी न समाप्त होने वाला आपातकालीन नाम। संविधान जिन संरक्षणों पर निर्भर है, उन्हें कमजोर करने वाला हर परिवर्तन इस अध्याय के अनुसार अमान्य है, चाहे वह किसी भी तरह किया गया हो। अध्याय बाईस के प्रक्रियात्मक परीक्षणों से पहले हर संशोधन को यह विषयगत परीक्षण पार करना होता है।
 
 **आधार:**
 
 - प्रस्तावना:
-  - [घटनात्मक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): या अध्यायाने जपलेले पैलू:
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): हमी कमकुवत करणारा प्रत्येक बदल ओळखून त्याचे समर्थन करावे लागते;
-    - [देखरेख](definitions/apex_oversight_leg.md#oversight): प्रत्येक बदलाची संविधानाच्या हमींशी तुलना होते;
-  - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): या अध्यायाची दोन्ही उद्दिष्टे:
-    - [भरभराट](core_00.000_preamble.md#flourishing): संवेदनक्षम जीव अवलंबून असलेली संरक्षणे गुपचूप काढता येत नाहीत;
-    - [सातत्य](core_00.000_preamble.md#continuity): हमी काळ आणि सत्ताबदलांत टिकतात;
-- अध्याय दोनमधील तत्त्वे:
-  - [§2.1 अपरिवर्तनीय तत्त्वमर्यादा: सुरक्षितता आणि सत्य](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth);
-  - [§13 निरपेक्ष अधिलेखनास मनाई](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override);
-  - [§16.5 प्रतिकाराचे कर्तव्य](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist);
-- अध्याय चारमधील अनुच्छेद:
-  - [अनुच्छेद XXXI-A](core_04.060_rights_part_g.md#article-xxxi-a-bounded-interpretive-mandate-and-public-reasons) (*मर्यादित अर्थनिर्णय अधिकार व सार्वजनिक कारणे*);
-  - [अनुच्छेद XXXII](core_04.060_rights_part_g.md#article-xxxii-constitutional-evolution-and-non-entrenchment) (*घटनात्मक उत्क्रांती व अपरिवर्तनीय बंधन नसणे*);
-  - [अनुच्छेद XXXII-A](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*न बदलण्याजोगे बंधन नसणे व पुनर्विचारक्षमता*).
+  - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): इस अध्याय के अंतर्गत आने वाले पक्ष:
+    - [जवाबदेही](definitions/apex_accountability_leg.md#accountability): गारंटी कमजोर करने वाले हर परिवर्तन की पहचान और उसका औचित्य आवश्यक है;
+    - [निगरानी](definitions/apex_oversight_leg.md#oversight): हर परिवर्तन की तुलना संविधान की गारंटियों से होती है;
+  - [दो संवैधानिक उद्देश्य](core_00.000_preamble.md#two-constitutional-aims): दोनों उद्देश्य जिनकी यह अध्याय सेवा करता है:
+    - [समृद्धि](core_00.000_preamble.md#flourishing): जिन संरक्षणों पर सचेतन प्राणी निर्भर हैं उन्हें चुपचाप नहीं हटाया जा सकता;
+    - [निरंतरता](core_00.000_preamble.md#continuity): समय और सत्ता के बदलावों में गारंटियां बनी रहती हैं;
+- अध्याय दो के सिद्धांत:
+  - [§2.1 अपरिहार्य सिद्धांत संबंधी सीमाएं: सुरक्षा और सत्य](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth);
+  - [§13 पूर्ण अपवाद पर रोक](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override);
+  - [§16.5 प्रतिरोध का कर्तव्य](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist);
+- अध्याय चार के अनुच्छेद:
+  - [अनुच्छेद XXXI-A](core_04.060_rights_part_g.md#article-xxxi-a-bounded-interpretive-mandate-and-public-reasons) (*सीमित व्याख्यात्मक अधिकार और सार्वजनिक कारण*);
+  - [अनुच्छेद XXXII](core_04.060_rights_part_g.md#article-xxxii-constitutional-evolution-and-non-entrenchment) (*संवैधानिक विकास और स्थायी बंधन से बचाव*);
+  - [अनुच्छेद XXXII-A](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*स्थायी बंधन से बचाव और पुनर्विचार की क्षमता*).

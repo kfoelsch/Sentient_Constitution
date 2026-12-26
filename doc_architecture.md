@@ -1754,9 +1754,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2511:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md) (base commit `38bc5a907`). Entries retain their original wording.
 
-**Historical moves 2481–2602:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2602_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2602_ARCHIVED_2026-12-26.md) (base commit `cadfd5b29`). Entries retain their original wording.
-
-**Two thousand six hundred and third move (Draft Subcore 18-A taxation, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 4, 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 4.7 of [Subcore 18-A taxation](project/translation_drafts/2026-12-26/ch18a_taxation/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+**Historical moves 2481–2603:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2603_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2603_ARCHIVED_2026-12-26.md) (base commit `d12fb307a`). Entries retain their original wording.
 
 **Two thousand six hundred and fourth move (Draft Subcore 18-A taxation, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 5, 5.1, 5.2, 6, 7, 7.1, 7.2, 7.3, 7.4, 7.5, 8, 9, 10 of [Subcore 18-A taxation](project/translation_drafts/2026-12-26/ch18a_taxation/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Corrected misplaced East Asian emergency table text and a tax cross-reference label in earlier drafts. Published translations and rules remain unchanged. Committed.
 
@@ -1855,5 +1853,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand six hundred and fifty-first move (Remove a self-referring bullet from Corpus and Authority Stack, custodian, asked in session, 2026-12-26, wording only).** In [Def.I1 Corpus and Authority Stack](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack), removed the *Where to find related rules* bullet pointing to Authority Stack and Internal Hierarchy: that entry is a cluster member and the topic itself, not a related rule. It stays listed under *Cluster members*, and the cluster's coverage list still states owner non-relocation and supremacy effect. Committed.
 
 **Two thousand six hundred and fifty-second move (Name the definition files in the Authority Stack, custodian, asked in session, 2026-12-26, clarification).** In [Def.I1.1 Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy), the first source layer (*binding constitutional sources*) now names the definition files and is split into a short list. No status changes: each definition file already states that it is a subcore file attached to Chapter Three with the same force as that chapter. Committed.
+
+**Two thousand six hundred and fifty-third move (Correct Chapter Twenty-One Hindi drafts, custodian, asked in session, 2026-12-26).** Corrected the Hindi drafts across all eight headings after a language check identified Marathi wording. Refreshed draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
 
 **Next file:** [README.md](README.md)

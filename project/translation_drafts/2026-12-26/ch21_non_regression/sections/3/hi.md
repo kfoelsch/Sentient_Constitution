@@ -6,39 +6,39 @@
 <!-- translation-status: AI-assisted, unreviewed -->
 
 <a id="3-non-regression-floor"></a>
-### 3. अप्रत्यावर्तनाची किमान हमी
+### 3. अप्रत्यावर्तन का न्यूनतम स्तर
 <details>
-<summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">अनुरेखण</span></strong></summary>
 
-- पूर्वसंदर्भ:
-  - किमान हमीचे स्रोत: [अध्याय दोन](core_02.000_values_principles.md#chapter-02-part-a-purpose-and-the-flourishing-aim) (2.000) मधील मर्यादा, [उपखंड 3-A ते 3-C](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements), [अध्याय चार](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) आणि [अध्याय वीस](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000); एकत्रित व्याख्या —
-  - [सुरक्षितता (घटनात्मक मर्यादा)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
-  - [सत्य (घटनात्मक मर्यादा)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint),
-  - [ज्ञानविषयक अखंडता](definitions/truth_and_publication.md#defo21-epistemic-integrity) (अधिकृत O/M/A/C अंतर्गत
-  - [सत्य आणि ज्ञानविषयक अखंडता](definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)),
-  - [प्रतिष्ठा आणि समान नैतिक स्थान](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
-  - [अर्थपूर्ण कर्तृत्व](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) आणि कार्यकारी पाठातील इतर संबंधित किमान हमी (
-  - [अध्याय तीनमधील व्याख्या](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000)).
-- पुढील संदर्भ: [§4](#4-substantive-test-1--substantive-non-regression-validity) मधील मूलभूत चाचणी 1 ची यादी; [§5](#5-anti-evasion-clause) मधील टाळाटाळविरोध.
-- सोबत वाचा: हक्कांच्या किमान हमीच्या तपशीलांसाठी [अध्याय चार](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000); पडताळणी, पात्रता आणि निरीक्षणक्षमता या अप्रत्यक्ष संकुचनाच्या शक्यता समजण्यासाठी [उपखंड 3-A ते 3-C](subcore_03.010_definition_structure.md).
+- पूर्ववर्ती संदर्भ:
+  - न्यूनतम स्तर के स्रोत: [अध्याय दो](core_02.000_values_principles.md#chapter-02-part-a-purpose-and-the-flourishing-aim) (2.000) की सीमाएं, [उपखंड 3-A से 3-C](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements), [अध्याय चार](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) और [अध्याय बीस](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000); एकीकृत परिभाषाएं —
+  - [सुरक्षा (संवैधानिक सीमा)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
+  - [सत्य (संवैधानिक सीमा)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint),
+  - [ज्ञान संबंधी सत्यनिष्ठा](definitions/truth_and_publication.md#defo21-epistemic-integrity) (इसके अंतर्गत प्रामाणिक O/M/A/C
+  - [सत्य और ज्ञान संबंधी सत्यनिष्ठा](definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)),
+  - [गरिमा और समान नैतिक स्थान](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
+  - [सार्थक अभिकर्तृत्व](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) और प्रवर्तनीय पाठ में उल्लिखित संबंधित न्यूनतम स्तर (
+  - [अध्याय तीन की परिभाषाएं](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000)).
+- अनुवर्ती संदर्भ: [§4](#4-substantive-test-1--substantive-non-regression-validity) में विषयगत परीक्षण 1 की सूची; [§5](#5-anti-evasion-clause) बचाव के रास्तों पर रोक।
+- साथ पढ़ें: अधिकारों के न्यूनतम स्तर के विवरण के लिए [अध्याय चार](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000); सत्यापन, स्थिति की पात्रता और अवलोकनीयता के अप्रत्यक्ष संकुचन के संभावित रास्तों के लिए [उपखंड 3-A से 3-C](subcore_03.010_definition_structure.md)।
 </details>
 
 <br>
 
-*सोप्या भाषेत: **सुरक्षितता (घटनात्मक मर्यादा)**, **सत्य (घटनात्मक मर्यादा)**, **ज्ञानविषयक अखंडता**, **प्रतिष्ठा आणि समान नैतिक स्थान**, **अर्थपूर्ण कर्तृत्व** किंवा अध्याय चारमधील इतर संरक्षणे कमकुवत करणे अवैध आहे. व्याख्या अरुंद करून, अशक्य पुराव्याची अट घालून किंवा आपत्कालीन अपवादांनी नियमच गिळला तरी हे लागू होते, त्याला दुरुस्ती किंवा अर्थनिर्णय म्हटले तरी. एका गटाला लाभ व दुसऱ्याला तोटा असल्यास अल्पसंख्याकाला प्राधान्य मिळते आणि कोणताही गट किमान हमीखाली जाऊ शकत नाही.*
+*सरल शब्दों में: **सुरक्षा (संवैधानिक सीमा)**, **सत्य (संवैधानिक सीमा)**, **ज्ञान संबंधी सत्यनिष्ठा**, **गरिमा और समान नैतिक स्थान**, **सार्थक अभिकर्तृत्व** या अध्याय चार के अन्य संरक्षणों को कमजोर करना अमान्य है। इसमें परिभाषाएं संकीर्ण करना, असंभव प्रमाण की शर्तें या ऐसे आपातकालीन अपवाद भी हैं जो नियम को ही निष्प्रभावी कर दें। उसे संशोधन या व्याख्या कहने पर भी यही नियम है। परिवर्तन एक समूह को लाभ और दूसरे को हानि दे तो अल्पसंख्यक को सामान्यतः वरीयता मिलती है और कोई समूह न्यूनतम स्तर से नीचे नहीं जा सकता।*
 
-कोणत्याही समाविष्ट संवेदनक्षम वर्गाची मूलभूत संरक्षणे लक्षणीयरीत्या कमकुवत करणारा घटनात्मक बदल वैध नाही. मूलभूत संरक्षणांत समाविष्ट आहेत:
-- सुरक्षितता (घटनात्मक मर्यादा);
-- सत्य (घटनात्मक मर्यादा);
-- ज्ञानविषयक अखंडता;
-- प्रतिष्ठा आणि समान नैतिक स्थान; आणि
-- अर्थपूर्ण कर्तृत्व व अध्याय चारमधील इतर हक्कांच्या किमान संरक्षणांची हमी.
+किसी भी सम्मिलित सचेतन वर्ग के मूल संरक्षणों को महत्त्वपूर्ण रूप से कमजोर करने वाला संवैधानिक परिवर्तन वैध नहीं है। मूल संरक्षणों में शामिल हैं:
+- सुरक्षा (संवैधानिक सीमा);
+- सत्य (संवैधानिक सीमा);
+- ज्ञान संबंधी सत्यनिष्ठा;
+- गरिमा और समान नैतिक स्थान; और
+- सार्थक अभिकर्तृत्व तथा अध्याय चार में बताए गए अधिकारों के अन्य न्यूनतम संरक्षण।
 
-लक्षणीय कमकुवतपणात पुढील मार्गांनी अप्रत्यक्ष संकुचन येते:
-- व्याख्या;
-- प्रक्रिया;
-- पात्रतेच्या अटी;
-- पडताळणीतील अडथळे; किंवा
-- आपत्कालीन अपवाद.
+महत्त्वपूर्ण कमजोरी में इनसे होने वाला अप्रत्यक्ष संकुचन भी शामिल है:
+- परिभाषाएं;
+- प्रक्रियाएं;
+- स्थिति की पात्रता की शर्तें;
+- सत्यापन की बाधाएं; या
+- आपातकालीन अपवाद।
 
-**वर्गांमधील तडजोडी.** एका समाविष्ट वर्गाला मदत आणि दुसऱ्याला हानी करणारा बदल वर्गागणिक तपासला जातो. कोणताही वर्ग किमान हमीखाली नेता येत नाही आणि त्यापुढे [उपखंड 21-A — §3](subcore_21.010_non_regression_determinations.md#3-trade-offs-between-classes) नुसार अल्पसंख्याकाला प्राधान्य मिळते (*वर्गांमधील तडजोडी*).
+**वर्गों के बीच संतुलन।** एक सम्मिलित वर्ग की सहायता और दूसरे को कमजोर करने वाले परिवर्तन का मूल्यांकन हर वर्ग के लिए अलग होता है। किसी वर्ग को न्यूनतम स्तर से नीचे नहीं ले जाया जा सकता और उससे ऊपर [उपखंड 21-A — §3](subcore_21.010_non_regression_determinations.md#3-trade-offs-between-classes) के अनुसार अल्पसंख्यक को सामान्यतः वरीयता मिलती है (*वर्गों के बीच संतुलन*)।

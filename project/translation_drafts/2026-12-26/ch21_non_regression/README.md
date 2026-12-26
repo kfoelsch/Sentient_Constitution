@@ -1,4 +1,4 @@
-# Chapter Twenty-One non-regression translation drafts
+# Chapter Twenty-One Hindi language correction translation drafts
 
 Current coverage: **8 of 8 headings drafted** across 19 languages. All headings are drafted.
 

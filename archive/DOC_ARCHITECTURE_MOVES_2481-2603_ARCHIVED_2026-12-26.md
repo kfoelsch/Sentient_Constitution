@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2602
+# Archived doc_architecture move history: moves 2481–2603
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -265,3 +265,5 @@ Committed.
 - **Matching parts:** Chapter Seven §7 (whose summary still called a danger stop brief), Chapter Two §4.1, Chapter Seventeen, Subcores 7-E, 7-S, 7-Z, and 16-A, CF-16.440, and the README office count.
 
 Committed.
+
+**Two thousand six hundred and third move (Draft Subcore 18-A taxation, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 4, 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 4.7 of [Subcore 18-A taxation](../project/translation_drafts/2026-12-26/ch18a_taxation/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.

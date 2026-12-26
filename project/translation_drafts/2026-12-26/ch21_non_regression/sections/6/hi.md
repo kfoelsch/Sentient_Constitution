@@ -6,19 +6,19 @@
 <!-- translation-status: AI-assisted, unreviewed -->
 
 <a id="6-protective-steps-while-a-change-is-in-doubt"></a>
-### 6. बदलाबद्दल शंका असताना संरक्षणात्मक पावले
+### 6. परिवर्तन पर संदेह के समय संरक्षण के कदम
 <details>
-<summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">अनुरेखण</span></strong></summary>
 
-- पूर्वसंदर्भ: [§4](#4-substantive-test-1--substantive-non-regression-validity) मूलभूत चाचणी 1; [§5](#5-anti-evasion-clause) टाळाटाळविरोधी कलम.
-- पुढील संदर्भ: [अध्याय बावीस §10](core_22.000_amendment_ratification.md#10-provisional-effect-rule) (22.000 §10)तात्पुरता परिणाम; [अध्याय बावीस §11](core_22.000_amendment_ratification.md#11-invalid-change-handling-and-remediation-continuity) (22.000 §11)अवैध बदल हाताळणी.
-- सोबत वाचा: [§7](#7-work-this-chapter-leaves-to-other-chapters) (*या अध्यायाने इतर अध्यायांकडे सोपवलेली कामे*).
+- पूर्ववर्ती संदर्भ: [§4](#4-substantive-test-1--substantive-non-regression-validity) विषयगत परीक्षण 1; [§5](#5-anti-evasion-clause) बचाव के रास्तों पर रोक का प्रावधान.
+- अनुवर्ती संदर्भ: [अध्याय बाईस §10](core_22.000_amendment_ratification.md#10-provisional-effect-rule) (22.000 §10)अंतरिम प्रभाव; [अध्याय बाईस §11](core_22.000_amendment_ratification.md#11-invalid-change-handling-and-remediation-continuity) (22.000 §11)अमान्य परिवर्तन का निपटारा.
+- साथ पढ़ें: [§7](#7-work-this-chapter-leaves-to-other-chapters) (*इस अध्याय द्वारा अन्य अध्यायों को छोड़े गए कार्य*).
 </details>
 
 <br>
 
-*सोप्या भाषेत: बदल वैध आहे का याबद्दल शंका असताना अधिक पुनरावलोकन, पुराव्याचे जतन, खरोखर गरज असल्यास स्थगिती आणि दुरुस्तीचे प्रकाशन आवश्यक करता येते.*
+*सरल शब्दों में: परिवर्तन की वैधता पर संदेह हो तो यह अध्याय अतिरिक्त समीक्षा, साक्ष्य की सुरक्षा, वास्तविक आवश्यकता पर परिवर्तन को रोकना और सुधार का प्रकाशन आवश्यक कर सकता है।*
 
-बदल वैध आहे का याबद्दल शंका असताना [उपखंड 21-A — §7](subcore_21.010_non_regression_determinations.md#7-protective-steps-while-a-change-is-in-doubt) (*बदलाबद्दल शंका असतानाची संरक्षणात्मक पावले*) नुसार हा अध्याय कठोर छाननी, तात्पुरती स्थगिती आणि पुराव्याचे जतन अशी तातडीची वैधता संरक्षण नियंत्रणे लागू करू शकतो.
+जब परिवर्तन की वैधता पर संदेह हो, तब यह अध्याय [उपखंड 21-A — §7](subcore_21.010_non_regression_determinations.md#7-protective-steps-while-a-change-is-in-doubt) (*परिवर्तन पर संदेह के समय संरक्षण के कदम*) के अनुसार गहन समीक्षा, अस्थायी स्थगन और साक्ष्य का संरक्षण जैसे तत्काल वैधता-संरक्षण नियंत्रण लगा सकता है।
 
 <a id="7-work-this-chapter-leaves-to-other-chapters"></a>

@@ -6,49 +6,49 @@
 <!-- translation-status: AI-assisted, unreviewed -->
 
 <a id="chapter-twenty-one-non-regression-and-substantive-amendment-validity"></a>
-# अध्याय एकवीस: अप्रत्यावर्तन आणि दुरुस्तीची मूलभूत वैधता
+# अध्याय इक्कीस: अप्रत्यावर्तन और संशोधन की विषयगत वैधता
 <details>
-<summary><strong><span style="color: #2563eb;">पाठातील स्थान (अनoperative): फाइलची रचना व वाचनाचे नियम</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">पाठ में स्थान (गैर-प्रवर्तनीय): फाइल की संरचना और पढ़ने के नियम</span></strong></summary>
 
-> ही फाइल **संवेदनक्षम संविधानाचा भाग** आहे आणि उर्वरित मुख्य पाठासोबत एकत्र वाचल्यावरच **बंधनकारक** आहे. यात **अध्याय एकवीस** आहे, ज्यात मूलभूत अप्रत्यावर्तन व दुरुस्तीची मूलभूत वैधता (मूलभूत चाचणी 1) आहे. **अध्याय बावीस** [`core_22.000_amendment_ratification.md`](core_22.000_amendment_ratification.md) मध्ये आणि **अध्याय तेवीस** [`core_23.000_expansion_supremacy.md`](core_23.000_expansion_supremacy.md) मध्ये आहे. दुरुस्तीच्या वैधतेने दोन्ही [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims), म्हणजे **भरभराट** व **सातत्य**, जपले पाहिजेत आणि [घटनात्मक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad) ला [भौतिक हित](core_00.000_preamble.md#material-stake) च्या गरजांखाली पोकळ करता कामा नये. अध्याय क्रमांक आणि संदर्भ एकत्रित पाठाशी जुळतात. वाचनक्रम, बंधनकारक व सहाय्यक विभाग आणि आवृत्तीचा मेटाडेटा [README.md](README.md) मध्ये राखला आहे.
+> यह फाइल **सचेतन संविधान का भाग** है और शेष मुख्य पाठ के साथ एक पाठ के रूप में पढ़े जाने पर ही **बाध्यकारी** है। इसमें **अध्याय इक्कीस** है, जो विषयगत अप्रत्यावर्तन और संशोधन की विषयगत वैधता (विषयगत परीक्षण 1) से संबंधित है। **अध्याय बाईस** [`core_22.000_amendment_ratification.md`](core_22.000_amendment_ratification.md) में और **अध्याय तेईस** [`core_23.000_expansion_supremacy.md`](core_23.000_expansion_supremacy.md) में है। संशोधन की वैधता को दोनों [दो संवैधानिक उद्देश्य](core_00.000_preamble.md#two-constitutional-aims), अर्थात **समृद्धि** और **निरंतरता**, बचानी चाहिए और [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad) को [महत्त्वपूर्ण हित](core_00.000_preamble.md#material-stake) की आवश्यकताओं से नीचे खोखला नहीं करना चाहिए। अध्यायों के क्रमांक और संदर्भ एकीकृत पाठ से मेल खाते हैं। पढ़ने का क्रम, बाध्यकारी और सहायक पाठ का विभाजन तथा संस्करण की जानकारी [README.md](README.md) में रखी जाती है।
 >
-> **जोडलेला उपखंड:** [उपखंड 21-A: अप्रत्यावर्तन निर्धारणे](subcore_21.010_non_regression_determinations.md#subcore-21-a-non-regression-determinations) मध्ये तडजोडीचा नियम, निर्णय कोण घेतो, बदल, चुस्त्या, संरक्षणात्मक पावले व जबाबदारीचे मार्ग दिले आहेत.
+> **संलग्न उपखंड:** [उपखंड 21-A: अप्रत्यावर्तन के निर्धारण](subcore_21.010_non_regression_determinations.md#subcore-21-a-non-regression-determinations) में वर्गों के बीच संतुलन का नियम, निर्णयकर्ता, प्रतिस्थापन, सुधार, सुरक्षात्मक कदम और जिम्मेदारी के संदर्भ हैं।
 
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">वाचक मार्गदर्शन (कार्यान्वयनासाठी नाही): अध्याय एकवीसचे स्थान व त्यात राहणारी कामे</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">पाठक मार्गदर्शन (गैर-प्रवर्तनीय): अध्याय इक्कीस का स्थान और इसमें रहने वाले विषय</span></strong></summary>
 
-> हा पाठ कुठे आहे (मार्गदर्शन):
-> - **घटनात्मक जबाबदारी:** मूलभूत अप्रत्यावर्तनाची किमान हमी, मूलभूत चाचणी 1 (अप्रत्यावर्तनामुळे अवैधता) आणि टाळाटाळविरोध. प्रक्रियात्मक वैधता, अनुमोदन, दुरुस्ती प्रक्रियेच्या गरजा व गंभीर अप्रामाणिक वर्तनाचा संदर्भ **अध्याय बावीस** मध्ये आहेत. इतर नियम व बाह्य कायदेशीर व्यवस्थांवरील सर्वोच्चता **अध्याय तेवीस** मध्ये आहे.
-> - **अंमलबजावणीची जबाबदारी:** नियुक्त अंमलबजावणी पाठ पुनरावलोकनाची यंत्रणा, प्रकाशन प्रक्रिया, नियुक्त संस्थात्मक प्रक्रिया, मंचाचे काम आणि नियुक्त संयुक्त रचना नियंत्रित करतो.
-> - **पुनर्स्थानांतरणविरोधी नियम:** या अध्यायात अंतिम अपराधनामे, संख्यात्मक स्थाने किंवा निर्बंधांचे वर्गीकरण ठरत नाही. योगदान व उल्लंघनाची स्थाने [उपखंड 10-D §8 एकीकृत प्रमाणबद्ध LEQU मापनश्रेणी](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) वर मोजली जातात. अक्षांचे अभिलेख स्वतंत्र असून उल्लंघनस्थाने केवळ पडताळलेल्या परिणामांवर ठरतात. [core_14.000_misconduct_designation.md](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) मधील **अध्याय चौदा** उपखंड 10-D च्या उल्लंघन अक्षावरील स्थान 7, 8 किंवा 9 च्या अभिलेखाला घटनाविरोधी गैरवर्तनाचे नाव जोडू शकतो, पण संख्यात्मक स्थान ठरवत नाही.
+> इस पाठ का स्थान (मार्गदर्शन):
+> - **संवैधानिक जिम्मेदारी:** विषयगत अप्रत्यावर्तन का न्यूनतम स्तर, विषयगत परीक्षण 1 (विषयगत प्रतिगमन से अमान्यता), और बचाव के रास्तों पर रोक। प्रक्रियात्मक वैधता, अनुसमर्थन, संशोधन की प्रक्रिया के नियम और गंभीर दुर्भावना के संदर्भ **अध्याय बाईस** में हैं। अन्य मानकों और बाहरी विधि व्यवस्थाओं पर सर्वोच्चता **अध्याय तेईस** में है।
+> - **कार्यान्वयन की जिम्मेदारी:** निर्धारित कार्यान्वयन पाठ समीक्षा के संचालन, प्रकाशन की कार्यप्रणाली, निर्धारित संस्थागत प्रक्रिया, जहाँ निर्धारित हो वहाँ मंच के काम और विभिन्न कार्यान्वयनों की निर्धारित संयुक्त संरचना को नियंत्रित करता है।
+> - **जिम्मेदारी न स्थानांतरित करने का नियम:** यह अध्याय अंतिम अपराधनाम, संख्यात्मक स्थान या प्रतिबंधों का वर्गीकरण तय नहीं करता। योगदान और उल्लंघन के संख्यात्मक स्थान [उपखंड 10-D §8 एकीकृत आनुपातिक LEQU पैमाना](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) पर मापे जाते हैं। अक्षों के अभिलेख अलग हैं और उल्लंघन के स्थान केवल सत्यापित प्रभाव से नियंत्रित होते हैं। [core_14.000_misconduct_designation.md](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) का **अध्याय चौदह** उपखंड 10-D के उल्लंघन अक्ष के स्थान 7, 8 या 9 के अभिलेख में संबंधित संविधान-विरोधी कदाचार का नाम जोड़ सकता है, लेकिन संख्यात्मक स्थान तय नहीं करता।
 >
-> **रचना — *सोप्या भाषेत* याचे स्थान:** प्रत्येक *सोप्या भाषेत* ओळ मागोवा मार्गदर्शक खंड व त्यानंतरच्या ओळविरामानंतर लगेच आणि विभागाच्या कार्यकारी परिच्छेदांपूर्वी व यादीपूर्वी येते. हे केवळ वाचकांसाठी स्पष्टीकरण आहे.
+> **संरचना — *सरल शब्दों में* का स्थान:** प्रत्येक *सरल शब्दों में* पंक्ति अनुरेखण के मार्गदर्शक खंड और उसके बाद के पंक्ति-विराम के तुरंत बाद तथा उस खंड या उपखंड के प्रवर्तनीय अनुच्छेदों और सूचियों से **पहले** आती है। यह केवल पाठक के लिए स्पष्टीकरण है।
 
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">अनुरेखण</span></strong></summary>
 
-- पूर्वसंदर्भ:
-  - [अध्याय दोन](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040);
-  - [उपखंड 3-A ते 3-C](subcore_03.010_definition_structure.md) सचोटी व पडताळणी;
-  - [अध्याय चार](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) हक्कांची किमान हमी;
-  - [अध्याय वीस](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000)वैधता व जपणुकीच्या गरजा.
-- उपविभाग:
+- पूर्ववर्ती संदर्भ:
+  - [अध्याय दो](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040);
+  - [उपखंड 3-A से 3-C](subcore_03.010_definition_structure.md) सत्यनिष्ठा और सत्यापन;
+  - [अध्याय चार](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) अधिकारों का न्यूनतम स्तर;
+  - [अध्याय बीस](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000)वैधता और संरक्षक दायित्वों की अपेक्षाएं.
+- उपखंड:
   - [§3](#3-non-regression-floor);
   - [§4](#4-substantive-test-1--substantive-non-regression-validity);
   - [§5](#5-anti-evasion-clause);
   - [§6](#6-protective-steps-while-a-change-is-in-doubt);
   - [§7](#7-work-this-chapter-leaves-to-other-chapters).
-- पुढील संदर्भ:
-  - [अध्याय बावीस](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) (22.000)प्रक्रियात्मक वैधता, अनुमोदन, दुरुस्तीच्या गरजा व गंभीर अप्रामाणिक वर्तनाचा संदर्भ.
-  - [अध्याय तेवीस](core_23.000_expansion_supremacy.md#chapter-twenty-three-expansion-supremacy-and-external-legal-orders) (23.000)विस्तार व सर्वोच्चता;
-- सोबत वाचा: घटनात्मक बदल व समावेश यांवरील **अध्याय सोळा ते एकवीस** यांचे अंमलबजावणीसाठी नसलेले मार्गदर्शन [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md).
-- जोडलेला उपखंड: [उपखंड 21-A: अप्रत्यावर्तन निर्धारणे](subcore_21.010_non_regression_determinations.md#subcore-21-a-non-regression-determinations).
+- अनुवर्ती संदर्भ:
+  - [अध्याय बाईस](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) (22.000)प्रक्रियात्मक वैधता, अनुसमर्थन, संशोधन की आवश्यकताएं और गंभीर दुर्भावनापूर्ण आचरण का संदर्भ.
+  - [अध्याय तेईस](core_23.000_expansion_supremacy.md#chapter-twenty-three-expansion-supremacy-and-external-legal-orders) (23.000)विस्तार और सर्वोच्चता;
+- साथ पढ़ें: [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md) संवैधानिक परिवर्तन और समावेशन पर **अध्याय सोलह से इक्कीस** का गैर-प्रवर्तनीय विवरण।
+- जोडलेला उपखंड: [उपखंड 21-A: अप्रत्यावर्तन के निर्धारण](subcore_21.010_non_regression_determinations.md#subcore-21-a-non-regression-determinations).
 </details>
 
 <br>
 
-अध्याय एकवीस हा **मूलभूत अप्रत्यावर्तन आणि दुरुस्तीच्या मूलभूत वैधतेचा** (मूलभूत चाचणी 1), टाळाटाळविरोधी नियंत्रणांचा व वैधता संरक्षण उपायांचा घटनात्मक स्वामी आहे.
+अध्याय इक्कीस **विषयगत अप्रत्यावर्तन और संशोधन की विषयगत वैधता** (विषयगत परीक्षण 1), बचाव के रास्तों पर रोक और वैधता के संरक्षण के उपायों का संवैधानिक जिम्मेदार है।
