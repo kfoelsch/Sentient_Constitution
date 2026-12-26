@@ -264,23 +264,25 @@ This file is the constitutional owner of definitions on **corpus and authority**
 - **which text binds:** which text is binding, who holds the official copy of each edition, or how far an incorporation reaches; or
 - **which text wins:** the order of supremacy among sources, or whether claimed obligations are enforceably grounded in the adopted corpus.
 
-If the matter is outside that list, [Corpus](corpus_and_authority.md#defi13-corpus) and [Authority Stack and Internal Hierarchy](corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) may still be used on their own as supporting definitions. You do not have to pull in the whole cluster just because one of those terms appears.
+If the matter is outside that list, [Corpus](corpus_and_authority.md#defi13-corpus), [Authority Stack and Internal Hierarchy](corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy), and [Constitutional Constraint](corpus_and_authority.md#defi12-constitutional-constraint) may still be used on their own as supporting definitions. You do not have to pull in the whole cluster just because one of those terms appears.
 
 Where admission scope is met, this cluster is the place those questions must be answered together. It covers:
 
-- **which texts count as the official Constitution** — the adopted, versioned corpus, not drafts, notes, or unofficial copies;
-- **how authority ranks inside that corpus** — which chapters and layers control when topics overlap, including owner non-relocation and supremacy effect under [Authority Stack and Internal Hierarchy](corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy);
-- **which source wins after a valid adoption** — binding obligations prevail within the scope that was actually adopted; and
-- **whether claimed duties can be checked and enforced in practice** — through [Auditability](transparency_and_audit.md#defo11-auditability) and [Contestability](accountability_and_redress.md#defa-s17-contestability), not claimed on paper alone.
+- **Which text controls:**
+  - **which texts count as the official Constitution** — the adopted, versioned corpus, not drafts, notes, or unofficial copies;
+  - **how authority ranks inside that corpus** — which chapters and layers control when topics overlap, including owner non-relocation and supremacy effect under [Authority Stack and Internal Hierarchy](corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy); and
+  - **which source wins after a valid adoption** — binding obligations prevail within the scope that was actually adopted;
+- **What binding text requires in practice:**
+  - **what counts as a binding limit** — which limits decide whether a claim, action, or practice is valid, and which kind controls when they conflict, under [Constitutional Constraint](corpus_and_authority.md#defi12-constitutional-constraint); and
+  - **whether claimed duties can be checked and enforced in practice** — through [Auditability](transparency_and_audit.md#defo11-auditability) and [Contestability](accountability_and_redress.md#defa-s17-contestability), not claimed on paper alone.
 
 When any of those questions is in play, read the cluster members together rather than treating one as enough on its own.
 
 **Cluster members.** This cluster comprises:
 
-- [Corpus](corpus_and_authority.md#defi13-corpus); and
-- [Authority Stack and Internal Hierarchy](corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
-
-**Supporting definition.** [Constitutional Constraint](corpus_and_authority.md#defi12-constitutional-constraint) explains what counts as a binding limit under this Constitution. It appears in this section to help you read the two members above, but it is not a member itself. You need to apply it together with them only when something else about the matter calls for it.
+- [Corpus](corpus_and_authority.md#defi13-corpus);
+- [Authority Stack and Internal Hierarchy](corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy); and
+- [Constitutional Constraint](corpus_and_authority.md#defi12-constitutional-constraint).
 
 **Where to find related rules.** Some closely related questions are answered elsewhere:
 
