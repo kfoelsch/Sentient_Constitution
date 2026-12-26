@@ -28,7 +28,7 @@ Subcore 7-F is the constitutional owner of the **Public Safety Record**, the **p
 
 <br>
 
-*In plain terms: to know whether work, places, and products are safe, someone has to count what actually goes wrong. An independent office gathers reports of incidents, injuries, near misses, and outcomes in every field, keeps the sentients named in them safe from misuse of that data, and publishes what the numbers show. It also inspects places where sentients could be hurt. If it finds that someone may be killed or badly hurt at any moment, it can stop that one danger for a few days while a forum reviews the stop. It cannot license, fine, or punish anyone. The Public Risk Office uses its data to judge what may go wrong next.*
+*In plain terms: to know whether work, places, and products are safe, someone has to count what actually goes wrong. An independent office gathers reports of incidents, injuries, near misses, and outcomes in every field, keeps the sentients named in them safe from misuse of that data, and publishes what the numbers show. It also inspects places where sentients could be hurt. If it finds that someone may be killed or badly hurt at any moment, it can stop that one danger until it is made safe, and a forum reviews the stop. It cannot license, fine, or punish anyone. The Public Risk Office uses its data to judge what may go wrong next.*
 
 **Purpose:** The Public Safety Office tracks the safety of work, places, and products. It keeps an honest record of successes, failures, and near misses. It keeps reports secure and protects anyone who reports a danger. It publishes safety statistics so others can judge risks based on evidence. It inspects for safety, and stops an immediate danger until a forum can review it.
 
@@ -78,7 +78,7 @@ Subcore 7-F is the constitutional owner of the **Public Safety Record**, the **p
   - safety statistics are published with their methods and how sure the office is, and never name an individual sentient;
   - the Public Risk Office receives the data its findings and reviews need, including for practice licenses and clearances;
   - the office cannot license, fine, or punish anyone; and
-  - a danger stop covers only the immediate danger, is reviewed by a forum, and ends unless the forum continues it.
+  - a danger stop covers only the immediate danger, lasts until the danger is removed, and is reviewed by a forum, which can end it.
 
 <a id="2-why-the-public-safety-office-exists"></a>
 ### 2. Why the Public Safety Office Exists
@@ -474,7 +474,7 @@ The Public Safety Office checks the aggregate safety results of the Special Enfo
 
 <br>
 
-*In plain terms: someone has to go and look before sentients get hurt. Inspectors visit the riskiest places most often and others by random draw, and publish what they find. They can stop something that could kill or badly hurt someone at any moment, but only that thing, only for a few days, and only until a forum reviews it.*
+*In plain terms: someone has to go and look before sentients get hurt. Inspectors visit the riskiest places most often and others by random draw, and publish what they find. They can stop something that could kill or badly hurt someone at any moment, but only that thing, and only until it is safe again. A forum reviews every stop within days and can end one that is wrong.*
 
 The office inspects for safety in the fields and kinds of harm in [§4 Collecting Safety Data](#4-collecting-safety-data), on the terms below.
 
@@ -563,7 +563,7 @@ An inspection ends in a published finding, which informs and does not order:
 <a id="85-danger-stops"></a>
 #### 8.5 Danger Stops
 
-A **danger stop** is a written notice from the office that halts one immediate danger until it is removed or a forum decides. It is an emergency measure under [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) and [Chapter Seventeen §6 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
+A **danger stop** is a written notice from the office that halts one immediate danger until it is removed, or until a forum finds the stop wrong or no longer needed. It is an emergency measure under [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) and [Chapter Seventeen §6 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
 
 <a id="851-when-and-what"></a>
 ##### 8.5.1 When and What
@@ -584,14 +584,18 @@ A danger stop is allowed only within these limits:
 <a id="852-review-and-ending"></a>
 ##### 8.5.2 Review and Ending
 
-A danger stop is brief, and the office never decides whether its own stop continues:
+A danger stop lasts until the danger is gone. A forum, and never the office, decides any dispute about whether it stays:
 
+- **How long it lasts:**
+  - **Until it is safe:** the stop stays until the danger is removed, or reduced so far that it no longer meets the test in [§8.5.1 When and What](#851-when-and-what). It has no end date.
+  - **Lifted part by part:** as each part is made safe, the stop is lifted for that part. The office accepts any fix that works, including a temporary one.
+  - **Checked at once:** when the responsible party says that the danger is removed, the office inspects within the Tier A prompt-review window (24 hours at most) and lifts the stop if that is so. If it does not inspect in that time, the forum may lift the stop.
 - **Review:**
   - **Sent to a forum at once:** the office sends the stop, its reasons, and its evidence to the forum with jurisdiction as soon as it takes effect. Independent review begins within the Tier A [prompt-review window](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review), which is 24 hours.
-  - **Challenge and remedy:** anyone affected may challenge the stop from the moment it takes effect. Where the forum finds it was wrong, it orders a remedy under [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*).
-- **Ending:**
-  - **Ends by default:** the stop ends no later than three days after it takes effect (Tier A, at the Emergency setting of [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)), unless the forum continues it. The office may not issue a new stop for the same danger on the same facts.
-  - **Ends sooner once safe:** when the responsible party says that the danger is removed, the office inspects within the Tier A prompt-review window (24 hours at most) and lifts the stop if that is so. If it does not inspect in that time, the forum may lift the stop.
+  - **Decided within three days:** the forum decides within three days (Tier A, at the Emergency setting of [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)) whether the stop was right and still needed. The office must show that the danger is real and that nothing less would keep sentients safe.
+  - **A late forum does not end it:** if the forum misses that time, the stop stays and the matter goes at once to a backup under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
+  - **Reviewed while it lasts:** the forum reviews a continuing stop at least every 30 days (Tier C outer bound).
+- **If it was wrong:** anyone affected may challenge the stop from the moment it takes effect. Where the forum finds that it was wrong or is no longer needed, it ends the stop, and the office may not issue a new one for the same danger on the same facts. For a wrong stop, it also orders a remedy under [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*).
 - **If it is ignored:** the office asks the forum for an emergency order, which an enforcement body carries out under [Chapter Nineteen Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement). Inspectors use no force.
 
 <a id="9-working-with-the-other-offices"></a>

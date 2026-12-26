@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-26T10:25:12+00:00",
+  "generated_at": "2026-12-26T10:33:28+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -826,9 +826,9 @@
       ]
     },
     "core_17.000_forum_families_escalation_timeliness_support.md": {
-      "total_lines": 1222,
+      "total_lines": 1223,
       "sections": [
-        {"header":"CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT","level":1,"line_start":1,"line_end":1222,"anchor":null},
+        {"header":"CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT","level":1,"line_start":1,"line_end":1223,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":67,"line_end":89,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Forum Families, Escalation, and Clocks Exist","level":3,"line_start":90,"line_end":118,"anchor":"#2-why-forum-families-escalation-and-clocks-exist"},
         {"header":"3. Forum Family Definitions — Accountability through Adjudication","level":3,"line_start":119,"line_end":419,"anchor":"#3-forum-family-definitions--accountability-through-adjudication"},
@@ -862,20 +862,20 @@
         {"header":"5.5.3 When the Period Runs","level":5,"line_start":942,"line_end":953,"anchor":"#553-when-the-period-runs"},
         {"header":"5.5.4 What the Limit Does and Does Not Do","level":5,"line_start":954,"line_end":967,"anchor":"#554-what-the-limit-does-and-does-not-do"},
         {"header":"5.5.5 Keeping the Evidence","level":5,"line_start":968,"line_end":983,"anchor":"#555-keeping-the-evidence"},
-        {"header":"6. Emergency Measures and Continuation Burden","level":3,"line_start":984,"line_end":1040,"anchor":"#6-emergency-measures-and-continuation-burden"},
+        {"header":"6. Emergency Measures and Continuation Burden","level":3,"line_start":984,"line_end":1041,"anchor":"#6-emergency-measures-and-continuation-burden"},
         {"header":"6.1 What Every Measure Must Carry","level":4,"line_start":1004,"line_end":1025,"anchor":"#61-what-every-measure-must-carry"},
-        {"header":"6.2 Review, Continuation, and Ending","level":4,"line_start":1026,"line_end":1040,"anchor":"#62-review-continuation-and-ending"},
-        {"header":"7. Escalation Chain, Capacity, and Emergency Succession","level":3,"line_start":1041,"line_end":1156,"anchor":"#7-escalation-chain-capacity-and-emergency-succession"},
-        {"header":"7.1 The Escalation Chain","level":4,"line_start":1058,"line_end":1075,"anchor":"#71-the-escalation-chain"},
-        {"header":"7.2 Capacity","level":4,"line_start":1076,"line_end":1088,"anchor":"#72-capacity"},
-        {"header":"7.3 Starting and Ending a Capacity Emergency","level":4,"line_start":1089,"line_end":1106,"anchor":"#73-starting-and-ending-a-capacity-emergency"},
-        {"header":"7.4 Emergency Panels","level":4,"line_start":1107,"line_end":1121,"anchor":"#74-emergency-panels"},
-        {"header":"7.5 What an Institutional Emergency Also Unlocks","level":4,"line_start":1122,"line_end":1136,"anchor":"#75-what-an-institutional-emergency-also-unlocks"},
-        {"header":"7.6 Emergency Succession","level":4,"line_start":1137,"line_end":1156,"anchor":"#76-emergency-succession"},
-        {"header":"8. Forum Support Before, during, and After Review — Oversight Architecture","level":3,"line_start":1157,"line_end":1222,"anchor":"#8-forum-support-before-during-and-after-review--oversight-architecture"},
-        {"header":"8.1 Before Review","level":4,"line_start":1191,"line_end":1200,"anchor":"#81-before-review"},
-        {"header":"8.2 During Review","level":4,"line_start":1201,"line_end":1208,"anchor":"#82-during-review"},
-        {"header":"8.3 After Review","level":4,"line_start":1209,"line_end":1222,"anchor":"#83-after-review"}
+        {"header":"6.2 Review, Continuation, and Ending","level":4,"line_start":1026,"line_end":1041,"anchor":"#62-review-continuation-and-ending"},
+        {"header":"7. Escalation Chain, Capacity, and Emergency Succession","level":3,"line_start":1042,"line_end":1157,"anchor":"#7-escalation-chain-capacity-and-emergency-succession"},
+        {"header":"7.1 The Escalation Chain","level":4,"line_start":1059,"line_end":1076,"anchor":"#71-the-escalation-chain"},
+        {"header":"7.2 Capacity","level":4,"line_start":1077,"line_end":1089,"anchor":"#72-capacity"},
+        {"header":"7.3 Starting and Ending a Capacity Emergency","level":4,"line_start":1090,"line_end":1107,"anchor":"#73-starting-and-ending-a-capacity-emergency"},
+        {"header":"7.4 Emergency Panels","level":4,"line_start":1108,"line_end":1122,"anchor":"#74-emergency-panels"},
+        {"header":"7.5 What an Institutional Emergency Also Unlocks","level":4,"line_start":1123,"line_end":1137,"anchor":"#75-what-an-institutional-emergency-also-unlocks"},
+        {"header":"7.6 Emergency Succession","level":4,"line_start":1138,"line_end":1157,"anchor":"#76-emergency-succession"},
+        {"header":"8. Forum Support Before, during, and After Review — Oversight Architecture","level":3,"line_start":1158,"line_end":1223,"anchor":"#8-forum-support-before-during-and-after-review--oversight-architecture"},
+        {"header":"8.1 Before Review","level":4,"line_start":1192,"line_end":1201,"anchor":"#81-before-review"},
+        {"header":"8.2 During Review","level":4,"line_start":1202,"line_end":1209,"anchor":"#82-during-review"},
+        {"header":"8.3 After Review","level":4,"line_start":1210,"line_end":1223,"anchor":"#83-after-review"}
       ]
     },
     "core_18.000_assemblies.md": {
@@ -1578,9 +1578,9 @@
       ]
     },
     "subcore_07.060_public_safety_office.md": {
-      "total_lines": 750,
+      "total_lines": 754,
       "sections": [
-        {"header":"SUBCORE 7-F: PUBLIC SAFETY OFFICE","level":1,"line_start":2,"line_end":750,"anchor":"#subcore-7-f-public-safety-office"},
+        {"header":"SUBCORE 7-F: PUBLIC SAFETY OFFICE","level":1,"line_start":2,"line_end":754,"anchor":"#subcore-7-f-public-safety-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":83,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Safety Office Exists","level":3,"line_start":84,"line_end":145,"anchor":"#2-why-the-public-safety-office-exists"},
         {"header":"2.1 What Goes Wrong without It","level":4,"line_start":101,"line_end":113,"anchor":"#21-what-goes-wrong-without-it"},
@@ -1610,7 +1610,7 @@
         {"header":"7. Safety Statistics","level":3,"line_start":422,"line_end":458,"anchor":"#7-safety-statistics"},
         {"header":"7.1 What Is Published","level":4,"line_start":439,"line_end":450,"anchor":"#71-what-is-published"},
         {"header":"7.2 Independent Checks of Enforcement Outcomes","level":4,"line_start":451,"line_end":458,"anchor":"#72-independent-checks-of-enforcement-outcomes"},
-        {"header":"8. Safety Inspections and Danger Stops","level":3,"line_start":459,"line_end":597,"anchor":"#8-safety-inspections-and-danger-stops"},
+        {"header":"8. Safety Inspections and Danger Stops","level":3,"line_start":459,"line_end":601,"anchor":"#8-safety-inspections-and-danger-stops"},
         {"header":"8.1 A Separate Inspection Division","level":4,"line_start":482,"line_end":492,"anchor":"#81-a-separate-inspection-division"},
         {"header":"8.2 Choosing What to Inspect","level":4,"line_start":493,"line_end":523,"anchor":"#82-choosing-what-to-inspect"},
         {"header":"8.2.1 Planned Inspections","level":5,"line_start":498,"line_end":506,"anchor":"#821-planned-inspections"},
@@ -1621,21 +1621,21 @@
         {"header":"8.3.2 How an Inspector Acts","level":5,"line_start":537,"line_end":545,"anchor":"#832-how-an-inspector-acts"},
         {"header":"8.3.3 What Stays Protected","level":5,"line_start":546,"line_end":554,"anchor":"#833-what-stays-protected"},
         {"header":"8.4 Findings and Follow-Up","level":4,"line_start":555,"line_end":563,"anchor":"#84-findings-and-follow-up"},
-        {"header":"8.5 Danger Stops","level":4,"line_start":564,"line_end":597,"anchor":"#85-danger-stops"},
+        {"header":"8.5 Danger Stops","level":4,"line_start":564,"line_end":601,"anchor":"#85-danger-stops"},
         {"header":"8.5.1 When and What","level":5,"line_start":569,"line_end":584,"anchor":"#851-when-and-what"},
-        {"header":"8.5.2 Review and Ending","level":5,"line_start":585,"line_end":597,"anchor":"#852-review-and-ending"},
-        {"header":"9. Working with the Other Offices","level":3,"line_start":598,"line_end":673,"anchor":"#9-working-with-the-other-offices"},
-        {"header":"9.1 Risk and Information Offices","level":4,"line_start":615,"line_end":627,"anchor":"#91-risk-and-information-offices"},
-        {"header":"9.2 Health, Housing, and Exceptional Powers Review Offices","level":4,"line_start":628,"line_end":638,"anchor":"#92-health-and-exceptional-powers-review-offices"},
-        {"header":"9.3 Root-Cause, Standards, and Remedy Offices","level":4,"line_start":639,"line_end":647,"anchor":"#93-root-cause-standards-and-remedy-offices"},
-        {"header":"9.4 Research Requests","level":4,"line_start":648,"line_end":660,"anchor":"#94-research-requests"},
-        {"header":"9.5 Forums and Certifiers","level":4,"line_start":661,"line_end":665,"anchor":"#95-forums-and-certifiers"},
-        {"header":"9.6 Enforcement Offices","level":4,"line_start":666,"line_end":673,"anchor":"#96-enforcement-offices"},
-        {"header":"10. Records, Audit, and Challenge","level":3,"line_start":674,"line_end":701,"anchor":"#10-records-audit-and-challenge"},
-        {"header":"11. Statistical Process Control","level":3,"line_start":702,"line_end":750,"anchor":"#11-statistical-process-control"},
-        {"header":"11.1 Processes It Watches","level":4,"line_start":718,"line_end":729,"anchor":"#111-processes-it-watches"},
-        {"header":"11.2 Capacity","level":4,"line_start":730,"line_end":734,"anchor":"#112-capacity"},
-        {"header":"11.3 Security Incidents","level":4,"line_start":735,"line_end":750,"anchor":"#113-security-incidents"}
+        {"header":"8.5.2 Review and Ending","level":5,"line_start":585,"line_end":601,"anchor":"#852-review-and-ending"},
+        {"header":"9. Working with the Other Offices","level":3,"line_start":602,"line_end":677,"anchor":"#9-working-with-the-other-offices"},
+        {"header":"9.1 Risk and Information Offices","level":4,"line_start":619,"line_end":631,"anchor":"#91-risk-and-information-offices"},
+        {"header":"9.2 Health, Housing, and Exceptional Powers Review Offices","level":4,"line_start":632,"line_end":642,"anchor":"#92-health-and-exceptional-powers-review-offices"},
+        {"header":"9.3 Root-Cause, Standards, and Remedy Offices","level":4,"line_start":643,"line_end":651,"anchor":"#93-root-cause-standards-and-remedy-offices"},
+        {"header":"9.4 Research Requests","level":4,"line_start":652,"line_end":664,"anchor":"#94-research-requests"},
+        {"header":"9.5 Forums and Certifiers","level":4,"line_start":665,"line_end":669,"anchor":"#95-forums-and-certifiers"},
+        {"header":"9.6 Enforcement Offices","level":4,"line_start":670,"line_end":677,"anchor":"#96-enforcement-offices"},
+        {"header":"10. Records, Audit, and Challenge","level":3,"line_start":678,"line_end":705,"anchor":"#10-records-audit-and-challenge"},
+        {"header":"11. Statistical Process Control","level":3,"line_start":706,"line_end":754,"anchor":"#11-statistical-process-control"},
+        {"header":"11.1 Processes It Watches","level":4,"line_start":722,"line_end":733,"anchor":"#111-processes-it-watches"},
+        {"header":"11.2 Capacity","level":4,"line_start":734,"line_end":738,"anchor":"#112-capacity"},
+        {"header":"11.3 Security Incidents","level":4,"line_start":739,"line_end":754,"anchor":"#113-security-incidents"}
       ]
     },
     "subcore_07.070_public_audit_office.md": {
