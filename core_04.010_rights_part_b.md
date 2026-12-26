@@ -776,12 +776,14 @@ This Article sets out the decriminalization floor for adult consensual sexual se
 - [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
 - [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
 - [Due Process](definitions/accountability_and_redress.md#defa-s18-due-process) · [O](definitions/accountability_and_redress.md#defa-s18-due-process) · [M](definitions/accountability_and_redress.md#due-process-constitutional-a) · [A](definitions/accountability_and_redress.md#due-process-constitutional-a) · [C](definitions/accountability_and_redress.md#due-process-constitutional-c)
+- [Harassment and Bullying](definitions/harm_and_proportionality.md#defa14-harassment-and-bullying) · [O](definitions/harm_and_proportionality.md#defa14-harassment-and-bullying) · [M](definitions/harm_and_proportionality.md#harassment-and-bullying-a) · [A](definitions/harm_and_proportionality.md#harassment-and-bullying-a) · [C](definitions/harm_and_proportionality.md#harassment-and-bullying-c)
+- [Heightened Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [O](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [M](definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [A](definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [C](definitions/materiality_and_scrutiny.md#heightened-scrutiny-c)
 
 </details>
 
 <br>
 
-*In plain terms: your home, your belongings, your devices, and your messages are yours. No one may enter, search, or take them unless you freely agree, a forum has approved it first for a specific reason, or someone is about to be badly hurt. Saying no is never held against you. What is taken by breaking these rules cannot be used against you. Institutions do not have this shield for their own workplaces and operations, which may be inspected.*
+*In plain terms: your home, your belongings, your devices, and your messages are yours. No one may enter, search, or take them unless you freely agree, a forum has approved it first for a specific reason, or someone is about to be badly hurt. Those who look after a building may come in to stop damage such as a gas leak or a burst pipe, or, with notice, for upkeep such as repairs and pest control, but not to look through your things, and never as an excuse to bully or harass you. Saying no is never held against you. What is taken by breaking these rules cannot be used against you. Institutions do not have this shield for their own workplaces and operations, which may be inspected.*
 
 This Article is a boundary on every power in this Constitution. A rule that lets anyone enter, search, inspect, collect, or take something is read within it, whatever the purpose and whoever acts.
 
@@ -804,7 +806,38 @@ This Article is a boundary on every power in this Constitution. A rule that lets
   - **Lawful detention:** a sentient who is lawfully detained may be searched for them; and
   - **Entry to a secured place:** visitors may be screened for them where the danger is documented and the rule is published and the same for everyone. A sentient may turn back instead.
 
-**How it is carried out:**
+**Entry to protect or maintain property:**
+
+Entry for upkeep is not a search, and it needs none of the three search grounds. It is allowed only on the terms here and in the next group:
+
+- **Who and why:** those responsible for the upkeep of a place, its utilities, or a neighboring place may enter, or send a qualified worker, to prevent or repair damage or to keep the place safe and livable. For a digital sentient, this covers upkeep of the system that hosts its private operating environment.
+- **Urgent damage:** they may enter at once where damage is happening or about to happen and waiting to reach the resident would make it worse.
+  - **Examples:** a gas leak, a burst pipe, a fire risk, or running water during a freeze so that pipes do not burst.
+  - **Telling the resident:** they try to reach the resident first unless that would let the damage grow. Before leaving, they give or leave the resident a written note of what was done and why.
+- **Planned upkeep:** repairs, safety maintenance, pest control, and similar work need written notice at least the upkeep notice period ahead (by default, 24 hours). The notice states the work, the time, and any chemicals to be used.
+  - **The resident's part:** the resident may be present, may ask for another reasonable time, and may ask for a safer method where the work could harm someone living there.
+  - **If the resident refuses:** a forum may order needed work. No one forces entry for planned upkeep without that order.
+- **Never a search in disguise:**
+  - **Only the work:** those who enter go only where the work requires, open or move belongings only as far as it requires, and leave the place secure.
+  - **No use as evidence:** they do not look for or record anything else, and do not bring or act for investigators. What they happen to see is not used against the resident, except to protect someone who faces death or serious injury.
+  - **Consequence:** an entry that breaks these terms is an unlawful search under this Article.
+
+**Upkeep is never a pretext for bullying or harassment:**
+
+Upkeep may not be used for [Harassment and Bullying](definitions/harm_and_proportionality.md#defa14-harassment-and-bullying), or to pressure, watch, punish, or drive out a resident.
+
+- **Warning signs:** any of these calls for a closer look:
+  - entries repeated without need, or timed to disturb;
+  - entries aimed at some residents and not others, or that follow a complaint or a dispute;
+  - claimed emergencies that were not real; and
+  - repairs or utilities withheld to force a resident to give way.
+- **Records and proof:** a record of each entry, its reason, and the work done is kept and given to the resident on request. Where a warning sign appears, those who entered must show that the upkeep was needed.
+- **Repeated patterns:** a repeated pattern of warning signs is reviewed under [heightened scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny).
+  - **Seen as a whole:** the forum looks at all the entries together, including those affecting other residents or places under the same or related control. That each entry had an excuse of its own does not answer the pattern.
+  - **Until it is answered:** the forum may limit further entries to urgent damage while it reviews the pattern.
+- **What a forum may do:** on a resident's request, it may stop further entries except for urgent damage, require a different worker or a witness of the resident's choice, order needed work done, and grant redress under **Article XVII-B** (*Right to Redress and Remedy*). A resident is never punished or evicted for asking.
+
+**How a search or seizure is carried out:**
 
 - **Openly and with care:** those who act say who they are, show the approval, and cause no more intrusion, damage, or fear than the task needs. Only covert measures that **Article XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*) allows may delay notice, and they still need approval under this Article.
 - **What is taken:**
@@ -829,7 +862,7 @@ This Article is a boundary on every power in this Constitution. A rule that lets
 - **Taking to carry out a binding order:** freezing or seizing money and assets to repair harm also follows [Subcore 19-A §4 Money, Assets, and Seizure](subcore_19.010_special_enforcement.md#4-money-assets-and-seizure), including the protected minimum. The binding order is the forum's approval for the assets it names. It does not approve entry to a home unless it says so.
 - **Required disclosures:** giving a fact or filing that **Article XVIII-D** (*Duties to Give Facts*) requires is not a search. An order to hand over a sentient's private papers, messages, or devices is, and needs one of the three search grounds.
 - **Holding a sentient:** detention is not a seizure under this Article. It must meet **Article XXIX-B** (*Restriction Floors*).
-- **No emergency suspends it:** an emergency declaration adds no search ground to the three above.
+- **No emergency suspends it:** an emergency declaration adds no search ground to the three above, and does not widen entry for upkeep.
 
 ### Article VIII: Family, Care, and Developing Sentients
 

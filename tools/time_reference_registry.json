@@ -301,6 +301,10 @@
     {
       "name": "deployment confirmation window",
       "owner": "Subcore 19-G §4.2"
+    },
+    {
+      "name": "upkeep notice period",
+      "owner": "Article VII-F"
     }
   ],
   "scaled_windows": [
