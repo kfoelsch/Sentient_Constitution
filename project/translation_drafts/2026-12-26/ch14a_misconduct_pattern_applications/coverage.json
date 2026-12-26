@@ -336,6 +336,109 @@
           "draft_sha256": "1d891e199c722f99f4f8351d0d389ceb1c4d7a3042ce06c3872c66c38900b251"
         }
       }
+    },
+    "3": {
+      "source_title": "3. Pattern Applications and Criteria Routing — Participation and Accountability-Pathway Integrity",
+      "source_anchor": "3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity",
+      "source_section_sha256": "32ec0ae6e903401b8fd69268fd459ce695da5806ca10d04868d3c57a8246208a",
+      "status": "drafted_unreviewed",
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3/ar.md",
+          "draft_sha256": "77be24ac3b01b643d4aee0f0c6399c8f261b1070aefbf692c1d063459dfefd9f"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3/bn.md",
+          "draft_sha256": "86db0c1603e0811fc45a5dca2186ca1d2ab08aa5c4804eb31f9f3cb26ea07dea"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3/es.md",
+          "draft_sha256": "8b581a5c3fde5756e92be113912eed5f0557053db20812e289f8a5a1823f1f88"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3/fa.md",
+          "draft_sha256": "eac3871fbb7c737d4abc380f49ed9b1d1d712c91e57a3a03e7a819113b714e9e"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3/fr.md",
+          "draft_sha256": "958e218d38ea8bd4f7a8cadba1d6872830a0f14e239588ac6be7ecc1930848cf"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3/hi.md",
+          "draft_sha256": "06a839b31243c0258cf5761c23a56d919fc8f90bb4ede3a7ce4ed9bfd75311a3"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3/id.md",
+          "draft_sha256": "b1f4e626cce0b1e7f5eabf5ddc4ad2af6119b802719b253822ec381678a0573b"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3/ja.md",
+          "draft_sha256": "fa2516a60cc331e387df1d58e3d75dfc9bb6d02fbfa26dd7686a3f310797b847"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3/ko.md",
+          "draft_sha256": "5f76bc4e49c584b955259d0382df67db9359c150fbab525f9b5aaf5597fd360a"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3/mr.md",
+          "draft_sha256": "f47f013081a7d83777528c2b2695add92c6fd0c7d1df5c286e8981adda39f6b5"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3/pt.md",
+          "draft_sha256": "296a66957ff812b58ef216d568a0a5c84838c8b8f108516f9817502dbd3cfc11"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3/ru.md",
+          "draft_sha256": "c28944cc791b5976d885811a697625c823f8f80720c991cde2a0d1fd6aafc97e"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3/ta.md",
+          "draft_sha256": "a01d3a07c7a2d1759bed818f7845b55d3a63f02d863aeebc65a906d1a415bd7f"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3/te.md",
+          "draft_sha256": "00446565d5f85d445670e451181fe11a85be303e490b5feacae46f802ee934b5"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3/th.md",
+          "draft_sha256": "3f4a8d298b3eadebaa06fca694e939aff491302141bba93bd2e16367d1243ab7"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3/tr.md",
+          "draft_sha256": "64054f58ff5a49e3cbc0bf4c71d667cb7b6f7c5ea00d7b47e3e5ccf3171ef25f"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3/ur.md",
+          "draft_sha256": "69683d1d07a034a5b77aa218703d6fc1bf787a66ba029b29061ee2fddb242f5c"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3/vi.md",
+          "draft_sha256": "f8ec96f5fd5a090bbca8e12ed5bbd1a35260704f3490c5b4b125d98689fd89c3"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/3/zh.md",
+          "draft_sha256": "a983fd534e39831b1ade7621225b7fad0a2c20bff601dce6bfa3adf6b1529297"
+        }
+      }
     }
   }
 }
