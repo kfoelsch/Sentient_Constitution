@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
-<!-- canonical-section-sha256: bb2c801d597c81511a13fddec7430acd3b741fe420ba35947e19b9d29c9dace2 -->
+<!-- source-file-sha256: 23d07f8152a427dec3e2b091e30eac4d6eaa07c67af3885335938ab9c39a39f3 -->
+<!-- canonical-section-sha256: e885be13b696e3d0f5ce39a68d782dd527086fb27e9bacb9bf57f9c4b8dc2cd6 -->
 <!-- source-title: 12. Statistical Process Control in Assemblies -->
 <!-- source-anchor: #12-statistical-process-control-in-assemblies -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -26,6 +26,8 @@
 - **議員報酬：**第10節（*議員報酬*）による報酬の誤り。
 
 **議員の順位づけではない：**本節の測定は個別議員を順位づけ、報奨し、非難しない。議員の投票内容は決して測定対象としない。
+
+信号は[サブコア2-A §6 測定値の読み方](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures)に従い、対応できる機関に送られる。誰も説明も修正もできないパターンは、[サブコア2-A §9 パターンを研究につなげる](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research)に従い研究依頼となる。議会が問うべきことには、一部の義務がなぜ遅れて履行されるのか、またどのような意思決定の準備方法が意図どおりに機能する法律につながるのかがある。
 
 **安全上の事象：**各議会は次の事象も監視し、未遂に近い事例も数える。
 

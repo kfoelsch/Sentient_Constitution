@@ -304,7 +304,11 @@
     },
     {
       "name": "upkeep notice period",
-      "owner": "Article VII-F"
+      "owner": "Article VII-H"
+    },
+    {
+      "name": "active-hazard notice period",
+      "owner": "Article VII-H"
     },
     {
       "name": "case-opening period",

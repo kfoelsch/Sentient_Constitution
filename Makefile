@@ -1239,6 +1239,14 @@ id-resolver-test:
 corpus-lookup-test:
 	$(PYTHON) tools/test_corpus_lookup.py
 
+.PHONY: translation-status-report translation-status-update
+
+translation-status-report:
+	$(PYTHON) tools/translation_status_report.py $(TRANSLATION_ARGS)
+
+translation-status-update:
+	$(PYTHON) tools/translation_status_report.py --write
+
 .PHONY: translation-audit translation-freshness-audit translation-structure-audit translation-link-audit translation-terminology-audit translation-manifest-init translation-manifest-sync translation-preannouncement-check
 
 translation-audit:

@@ -1,5 +1,11 @@
 # Translation progress
 
+For a current overview, see the generated [translation status report](TRANSLATION_STATUS.md).
+Run `make translation-status-report` for the terminal summary or
+`make translation-status-update` to refresh the report. Use
+`make translation-status-report TRANSLATION_ARGS="--chapter 18 --details"`
+for a chapter’s source files. This ledger retains the history and evidence.
+
 The numbered move log in [doc_architecture.md](../../doc_architecture.md)
 records decisions and commits. This ledger records source-file passes, their
 evidence and remaining work. Drafts retain source hashes and locale labels.
@@ -22,7 +28,7 @@ Subcore 12-B protective containment and stasis is fully drafted in [Subcore 12-B
 
 Subcore 12-C consequence orders and dissolution is fully drafted in [Subcore 12-C consequence orders and dissolution](2026-12-25/ch12c_consequence_orders_dissolution/README.md).
 
-Chapter Eighteen assemblies is fully drafted in [Chapter Eighteen assemblies](2026-12-26/ch18_assemblies/README.md).
+Chapter Eighteen assemblies is fully drafted in [Chapter Eighteen assemblies](2026-12-26/ch18_assemblies/README.md). Section 12 was refreshed in all 19 languages against the current revision, including signal routing and research requests. Drafts remain unreviewed and unpublished.
 
 Subcore 18-A taxation is fully drafted in [Subcore 18-A taxation](2026-12-26/ch18a_taxation/README.md).
 

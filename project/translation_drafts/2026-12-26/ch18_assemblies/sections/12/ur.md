@@ -1,6 +1,6 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
-<!-- canonical-section-sha256: bb2c801d597c81511a13fddec7430acd3b741fe420ba35947e19b9d29c9dace2 -->
+<!-- source-file-sha256: 23d07f8152a427dec3e2b091e30eac4d6eaa07c67af3885335938ab9c39a39f3 -->
+<!-- canonical-section-sha256: e885be13b696e3d0f5ce39a68d782dd527086fb27e9bacb9bf57f9c4b8dc2cd6 -->
 <!-- source-title: 12. Statistical Process Control in Assemblies -->
 <!-- source-anchor: #12-statistical-process-control-in-assemblies -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -26,6 +26,8 @@
 - **ارکان کی تنخواہ:** §10 کے تحت ارکان کی تنخواہ میں غلطیاں (*ارکان کی تنخواہ*)۔
 
 **ارکان کی درجہ بندی نہیں:** اس دفعہ کی کوئی پیمائش انفرادی رکن کی درجہ بندی، انعام یا ملامت نہیں کرتی، اور ارکان کے ووٹ دینے کا طریقہ کبھی پیمانہ نہیں۔
+
+اشارہ ان دفاتر کو بھیجا جاتا ہے جو اس پر کارروائی کر سکتے ہیں، [ذیلی متن 2-A §6 پیمائشوں کو پڑھنا](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures) کے تحت۔ ایسا نمونہ جس کی کوئی وضاحت یا اصلاح نہ کر سکے، [ذیلی متن 2-A §9 نمونوں کو تحقیق میں بدلنا](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research) کے تحت تحقیقی درخواست بن جاتا ہے۔ اسمبلیوں کے لیے قابلِ غور سوالات میں یہ شامل ہیں کہ بعض فرائض دیر سے کیوں پورے ہوتے ہیں اور فیصلے کی تیاری کے کون سے طریقے ایسے قوانین کی طرف لے جاتے ہیں جو حسبِ منشا کام کرتے ہیں۔
 
 **حفاظتی واقعات:** ہر اسمبلی ان واقعات کو بھی دیکھتی ہے اور قریب الوقوع مگر ٹل جانے والے واقعات کو بھی شمار کرتی ہے:
 

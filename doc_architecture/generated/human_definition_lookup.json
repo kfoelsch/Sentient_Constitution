@@ -117,7 +117,7 @@
       "href": "../../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases"
     }
   ],
-  "term_count": 349,
+  "term_count": 350,
   "terms": [
     {
       "term": "Abstract Strictness",
@@ -2540,6 +2540,13 @@
       "anchor": "#voluntary-discontinuation-constitutional",
       "plain_terms": null,
       "href": "../../definitions/system_certification.md#defc-i43-voluntary-discontinuation"
+    },
+    {
+      "term": "Warrant",
+      "file": "definitions/privacy_and_information.md",
+      "anchor": "#warrant",
+      "plain_terms": null,
+      "href": "../../definitions/privacy_and_information.md#defo-i9-warrant"
     },
     {
       "term": "Weapons of Mass Harm",

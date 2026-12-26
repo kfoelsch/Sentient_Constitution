@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
-<!-- canonical-section-sha256: bb2c801d597c81511a13fddec7430acd3b741fe420ba35947e19b9d29c9dace2 -->
+<!-- source-file-sha256: 23d07f8152a427dec3e2b091e30eac4d6eaa07c67af3885335938ab9c39a39f3 -->
+<!-- canonical-section-sha256: e885be13b696e3d0f5ce39a68d782dd527086fb27e9bacb9bf57f9c4b8dc2cd6 -->
 <!-- source-title: 12. Statistical Process Control in Assemblies -->
 <!-- source-anchor: #12-statistical-process-control-in-assemblies -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -26,6 +26,8 @@ Chaque assemblée applique [Sous-noyau 2-A — Suivi et contrôle statistique de
 - **Rémunération :** erreurs dans la rémunération des membres selon §10 (*Rémunération des membres*).
 
 **Aucun classement des membres :** aucune mesure de cette section ne classe, récompense ou blâme un membre individuellement, et le vote des membres n’est jamais une mesure.
+
+Un signal est transmis aux offices qui peuvent agir sur lui, selon [Sous-noyau 2-A §6 Lecture des mesures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). Un schéma que personne ne peut expliquer ni corriger devient une demande de recherche selon [Sous-noyau 2-A §9 Transformer les schémas en recherche](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). Pour les assemblées, il vaut la peine de demander pourquoi certaines obligations sont remplies en retard et quelles façons de préparer une décision conduisent à des lois qui fonctionnent comme prévu.
 
 **Incidents de sécurité :** chaque assemblée suit aussi ces incidents en comptant les quasi-incidents :
 

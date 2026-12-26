@@ -1,6 +1,6 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
-<!-- canonical-section-sha256: bb2c801d597c81511a13fddec7430acd3b741fe420ba35947e19b9d29c9dace2 -->
+<!-- source-file-sha256: 23d07f8152a427dec3e2b091e30eac4d6eaa07c67af3885335938ab9c39a39f3 -->
+<!-- canonical-section-sha256: e885be13b696e3d0f5ce39a68d782dd527086fb27e9bacb9bf57f9c4b8dc2cd6 -->
 <!-- source-title: 12. Statistical Process Control in Assemblies -->
 <!-- source-anchor: #12-statistical-process-control-in-assemblies -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -26,6 +26,8 @@
 - **सदस्यों का वेतन:** धारा 10 (*सदस्यों का वेतन*) के अंतर्गत वेतन में त्रुटियाँ।
 
 **सदस्यों की रैंकिंग नहीं:** इस धारा का कोई माप किसी व्यक्तिगत सदस्य की रैंकिंग, पुरस्कार या दोषारोपण नहीं करता और सदस्य कैसे मतदान करते हैं, यह कभी माप नहीं है।
+
+संकेत उन कार्यालयों को भेजा जाता है जो उस पर कार्रवाई कर सकते हैं, [उपखंड 2-A §6 मापों को पढ़ना](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures) के अनुसार। ऐसा प्रतिरूप जिसे कोई समझा या सुधार न सके, [उपखंड 2-A §9 प्रतिरूपों को अनुसंधान में बदलना](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research) के अनुसार अनुसंधान अनुरोध बनता है। सभाओं के लिए पूछने योग्य प्रश्नों में यह शामिल है कि कुछ कर्तव्यों का निर्वाह देर से क्यों होता है और निर्णय तैयार करने के कौन से तरीके ऐसे कानून बनाते हैं जो अपेक्षित रूप से काम करते हैं।
 
 **सुरक्षा घटनाएँ:** हर सभा इन घटनाओं को भी देखती है और निकट चूकों को घटनाओं के साथ गिनती है:
 

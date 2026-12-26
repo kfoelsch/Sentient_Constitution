@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
-<!-- canonical-section-sha256: bb2c801d597c81511a13fddec7430acd3b741fe420ba35947e19b9d29c9dace2 -->
+<!-- source-file-sha256: 23d07f8152a427dec3e2b091e30eac4d6eaa07c67af3885335938ab9c39a39f3 -->
+<!-- canonical-section-sha256: e885be13b696e3d0f5ce39a68d782dd527086fb27e9bacb9bf57f9c4b8dc2cd6 -->
 <!-- source-title: 12. Statistical Process Control in Assemblies -->
 <!-- source-anchor: #12-statistical-process-control-in-assemblies -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -26,6 +26,8 @@
 - **의원 보수:** 제10절(*의원 보수*)에 따른 보수 오류.
 
 **의원 순위 아님:** 이 절의 측정은 개인 의원의 순위를 매기거나 보상하거나 비난하지 않으며 의원의 표결 방식은 결코 측정 기준이 아니다.
+
+신호는 [서브코어 2-A §6 측정값 읽기](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures)에 따라 조치할 수 있는 기관으로 전달된다. 누구도 설명하거나 고칠 수 없는 패턴은 [서브코어 2-A §9 패턴을 연구로 전환하기](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research)에 따라 연구 요청이 된다. 의회가 물을 만한 질문에는 일부 의무가 왜 늦게 이행되는지, 어떤 의사결정 준비 방식이 의도대로 작동하는 법률로 이어지는지가 포함된다.
 
 **보안 사건:** 각 의회는 다음 사건도 관찰하고 아차사고를 함께 센다.
 

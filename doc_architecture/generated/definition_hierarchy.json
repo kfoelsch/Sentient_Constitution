@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T12:25:14+00:00",
+  "generated_at": "2026-12-26T13:15:08+00:00",
   "source": "ai_corpus/indexes/definition_registry.json",
   "overrides": "tools/architecture/hierarchy_overrides.json",
-  "entry_count": 350,
+  "entry_count": 351,
   "entries": [
     {
       "term": "Abstract Strictness",
@@ -1281,7 +1281,7 @@
       "term": "Derived Information",
       "canonical_file": "definitions/privacy_and_information.md",
       "anchor": "#derived-information",
-      "line_start": 273,
+      "line_start": 274,
       "definition_class": "independent",
       "tetrad_leg": "Integrative",
       "primary_aim": "cross-cutting",
@@ -2282,7 +2282,7 @@
       "term": "Identity Data Protection",
       "canonical_file": "definitions/privacy_and_information.md",
       "anchor": "#identity-data-protection",
-      "line_start": 93,
+      "line_start": 94,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Continuity",
       "primary_aim": "Flourishing",
@@ -2418,7 +2418,7 @@
       "term": "Info-Sphere",
       "canonical_file": "definitions/privacy_and_information.md",
       "anchor": "#info-sphere",
-      "line_start": 384,
+      "line_start": 440,
       "definition_class": "independent",
       "tetrad_leg": "Participation",
       "primary_aim": "cross-cutting",
@@ -3582,7 +3582,7 @@
       "term": "Press and Journalistic Activity",
       "canonical_file": "definitions/privacy_and_information.md",
       "anchor": "#press-and-journalistic-activity-constitutional",
-      "line_start": 336,
+      "line_start": 337,
       "definition_class": "independent",
       "tetrad_leg": "Oversight",
       "primary_aim": "cross-cutting",
@@ -3644,7 +3644,7 @@
       "term": "Privacy (Informational)",
       "canonical_file": "definitions/privacy_and_information.md",
       "anchor": "#privacy-informational",
-      "line_start": 119,
+      "line_start": 120,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Continuity",
       "primary_aim": "Flourishing",
@@ -3812,7 +3812,7 @@
       "term": "Protected Internal-State Boundary",
       "canonical_file": "definitions/privacy_and_information.md",
       "anchor": "#protected-internal-state-boundary-constitutional",
-      "line_start": 181,
+      "line_start": 182,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Continuity",
       "primary_aim": "Flourishing",
@@ -4767,7 +4767,7 @@
       "term": "Surveillance Boundary",
       "canonical_file": "definitions/privacy_and_information.md",
       "anchor": "#surveillance-boundary",
-      "line_start": 223,
+      "line_start": 224,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Continuity",
       "primary_aim": "Flourishing",
@@ -5321,6 +5321,21 @@
       "aim_role": "independent",
       "ch00_measurement": [
         "3.3 Continuity"
+      ],
+      "cluster_id": null,
+      "notes": ""
+    },
+    {
+      "term": "Warrant",
+      "canonical_file": "definitions/privacy_and_information.md",
+      "anchor": "#warrant",
+      "line_start": 385,
+      "definition_class": "independent",
+      "tetrad_leg": "Oversight",
+      "primary_aim": "cross-cutting",
+      "aim_role": "independent",
+      "ch00_measurement": [
+        "3.5 Oversight"
       ],
       "cluster_id": null,
       "notes": ""

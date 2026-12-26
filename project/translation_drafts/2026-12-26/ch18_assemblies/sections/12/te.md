@@ -1,6 +1,6 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
-<!-- canonical-section-sha256: bb2c801d597c81511a13fddec7430acd3b741fe420ba35947e19b9d29c9dace2 -->
+<!-- source-file-sha256: 23d07f8152a427dec3e2b091e30eac4d6eaa07c67af3885335938ab9c39a39f3 -->
+<!-- canonical-section-sha256: e885be13b696e3d0f5ce39a68d782dd527086fb27e9bacb9bf57f9c4b8dc2cd6 -->
 <!-- source-title: 12. Statistical Process Control in Assemblies -->
 <!-- source-anchor: #12-statistical-process-control-in-assemblies -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -26,6 +26,8 @@
 - **సభ్యుల వేతనం:** 10వ విభాగం (*సభ్యుల వేతనం*) కింద వేతనంలో తప్పులు.
 
 **సభ్యులకు ర్యాంకులు కాదు:** ఈ విభాగపు కొలత ఏ వ్యక్తిగత సభ్యునికీ ర్యాంకు, బహుమతి లేదా నింద ఇవ్వదు, సభ్యులు ఎలా ఓటు వేస్తారనేది ఎన్నడూ కొలత కాదు.
+
+సంకేతాన్ని [సబ్‌కోర్ 2-A §6 కొలతలను చదవడం](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures) ప్రకారం చర్య తీసుకోగల కార్యాలయాలకు పంపుతారు. ఎవరూ వివరించలేని లేదా సరిచేయలేని ధోరణి [సబ్‌కోర్ 2-A §9 ధోరణులను పరిశోధనగా మార్చడం](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research) ప్రకారం పరిశోధన అభ్యర్థన అవుతుంది. సభల విషయంలో కొన్ని విధులు ఆలస్యంగా ఎందుకు నెరవేరుతున్నాయి, నిర్ణయాన్ని సిద్ధం చేసే ఏ పద్ధతులు చట్టాలు ఉద్దేశించినట్లు పనిచేయడానికి దారితీస్తాయి అనే ప్రశ్నలు అడగదగినవి.
 
 **భద్రతా ఘటనలు:** ప్రతి సభ ఈ ఘటనలను కూడా గమనిస్తుంది, తప్పిన ప్రమాదాలను ఘటనలతో పాటు లెక్కిస్తుంది:
 

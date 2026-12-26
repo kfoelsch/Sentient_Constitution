@@ -1,6 +1,6 @@
 <!-- locale: mr -->
-<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
-<!-- canonical-section-sha256: bb2c801d597c81511a13fddec7430acd3b741fe420ba35947e19b9d29c9dace2 -->
+<!-- source-file-sha256: 23d07f8152a427dec3e2b091e30eac4d6eaa07c67af3885335938ab9c39a39f3 -->
+<!-- canonical-section-sha256: e885be13b696e3d0f5ce39a68d782dd527086fb27e9bacb9bf57f9c4b8dc2cd6 -->
 <!-- source-title: 12. Statistical Process Control in Assemblies -->
 <!-- source-anchor: #12-statistical-process-control-in-assemblies -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -26,6 +26,8 @@
 - **सदस्यांचे वेतन:** §10 नुसार सदस्यांच्या वेतनातील चुका (*सदस्यांचे वेतन*).
 
 **सदस्यांचे क्रमांकन नाही:** या विभागातील कोणतेही मापन वैयक्तिक सदस्याचे क्रमांकन, बक्षीस किंवा दोषारोप करत नाही आणि सदस्य कसे मतदान करतात हे मापन कधीही नसते.
+
+संकेत त्यावर कृती करू शकणाऱ्या कार्यालयांकडे [उपखंड 2-A §6 मोजमापांचे वाचन](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures) यानुसार जातो. कोणालाही स्पष्ट करता किंवा सुधारता न येणारा नमुना [उपखंड 2-A §9 नमुन्यांचे संशोधनात रूपांतर](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research) यानुसार संशोधन विनंती बनतो. सभांसाठी काही कर्तव्ये उशिरा का पूर्ण होतात आणि निर्णयाच्या तयारीच्या कोणत्या पद्धतींमुळे अपेक्षेप्रमाणे काम करणारे कायदे तयार होतात, हे विचारण्यासारखे प्रश्न आहेत.
 
 **सुरक्षा घटना:** प्रत्येक सभा या घटनांचेही निरीक्षण करते आणि थोडक्यात टळलेल्या घटनाही मोजते:
 

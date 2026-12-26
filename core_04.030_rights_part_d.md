@@ -790,7 +790,7 @@ This sub-Article draws the line between the protection of sentients in [**Articl
 **What may be inspected:**
 
 - **No shield for operations:** institutions, [Operating Parties](definitions/materiality_and_scrutiny.md#defo-i7-operating-party), and systems hold no right to refuse a lawful inspection of the places where they work, their equipment, products, and systems, and their records of operation.
-- **No suspicion needed:** an inspection needs no consent, no forum's approval, and no sign of a violation. It may come without notice.
+- **No suspicion needed:** an inspection needs no consent, no [warrant](definitions/privacy_and_information.md#defo-i9-warrant), and no sign of a violation. It may come without notice.
 
 **What makes an inspection lawful:**
 
@@ -801,7 +801,7 @@ This sub-Article draws the line between the protection of sentients in [**Articl
 **What an inspection never reaches:**
 
 - **Homes:** a home stays under [**Article VII-F**](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*), even where work is done in it or an institution owns it.
-  - **Work done at home:** the institution's records and equipment can be inspected without entering the home. Entry needs one of the search grounds in that Article.
+  - **Work done at home:** the institution's records and equipment can be inspected without entering the home. Entry needs one of the three reasons in that Article.
   - **Living quarters:** in a care home, a dormitory, a place of custody, or a similar residence, inspectors may enter the shared and working areas and may speak privately with any resident who is willing. Whether they enter a resident's room is the resident's choice, or that of an independent representative where the resident cannot decide. The institution may never refuse for the resident.
 - **What belongs to a sentient:** the body, mind, personal belongings, and private devices and accounts of those who work in, live in, or visit the place. For a system that is or may be a sentient, operating logs may be inspected and its inner states may not.
 - **Confidences:** a journalist's sources, a sentient's communications with counsel, and the beliefs or membership of an association. Personal information in an institution's records is seen only as far as the purpose needs, and keeps its protection under [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types).

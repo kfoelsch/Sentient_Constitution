@@ -1,6 +1,6 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
-<!-- canonical-section-sha256: bb2c801d597c81511a13fddec7430acd3b741fe420ba35947e19b9d29c9dace2 -->
+<!-- source-file-sha256: 23d07f8152a427dec3e2b091e30eac4d6eaa07c67af3885335938ab9c39a39f3 -->
+<!-- canonical-section-sha256: e885be13b696e3d0f5ce39a68d782dd527086fb27e9bacb9bf57f9c4b8dc2cd6 -->
 <!-- source-title: 12. Statistical Process Control in Assemblies -->
 <!-- source-anchor: #12-statistical-process-control-in-assemblies -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -26,6 +26,8 @@
 - **پرداخت به اعضا:** خطاهای پرداخت به اعضا طبق §10 (*پرداخت به اعضا*).
 
 **نه رتبه‌بندی اعضا:** هیچ سنجه‌ای در این بخش عضو فردی را رتبه‌بندی، پاداش‌دهی یا سرزنش نمی‌کند و شیوه رأی اعضا هرگز سنجه نیست.
+
+نشانه طبق [متن فرعی 2-A §6 خواندن سنجه‌ها](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures) به دفترهایی می‌رسد که می‌توانند درباره آن اقدام کنند. الگویی که کسی نتواند آن را توضیح دهد یا اصلاح کند، طبق [متن فرعی 2-A §9 تبدیل الگوها به پژوهش](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research) به درخواست پژوهش تبدیل می‌شود. درباره مجالس، از پرسش‌های شایسته طرح این است که چرا برخی وظایف دیر انجام می‌شوند و کدام شیوه‌های آماده‌سازی تصمیم به قوانینی می‌انجامند که چنان‌که مقصود بوده عمل می‌کنند.
 
 **رویدادهای امنیتی:** هر مجلس این رویدادها را نیز پیگیری می‌کند و موارد نزدیک به وقوع را همراه رویدادها می‌شمارد:
 

@@ -18,6 +18,7 @@ This file is the constitutional owner of definitions on **privacy and informatio
 | Def.C2 | Privacy (Informational) — Peer-Level Cluster Head |
 | Def.I-I5 | Derived Information |
 | Def.O-I8 | Press and Journalistic Activity |
+| Def.O-I9 | Warrant |
 | Def.P-I5 | Info-Sphere |
 
 ---
@@ -375,6 +376,61 @@ See **Anti-Segmentation Principle**.
   - **Primary failure:** state or operator actions meant to impair journalistic activity that fail the high-scrutiny test.
   - **Secondary failure:** stretching [Good Faith](truth_and_publication.md#defa-i4-good-faith) or **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) so that they block lawful critical reporting, investigative publication, or dissent.
   - **Tertiary failure:** misapplying the test for journalism in either direction — denying press protection to real newsgathering, investigation, or journalistic publication because a sentient lacks a press pass or institutional title, or stretching press protection to cover ordinary commercial speech (such as advertising or marketing) that does no journalistic work.
+
+---
+
+
+<a id="warrant"></a>
+
+### Def.O-I9 Warrant
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Downstream:
+  - [Article VII-F](../core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*): when a warrant is needed; and
+  - [Article VII-G](../core_04.010_rights_part_b.md#article-vii-g-warrants-and-how-searches-are-carried-out) (*Warrants and How Searches Are Carried Out*): what it takes to get one, and how it is carried out.
+- Read with:
+  - [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational);
+  - [Surveillance Boundary](privacy_and_information.md#defc24-surveillance-boundary);
+  - [Consent](agency_consent_expression.md#defp-s12-consent);
+  - [Subcore 19-F §6 Authorization in Advance](../subcore_19.060_exceptional_powers_oversight.md#6-authorization-in-advance).
+
+</details>
+
+<br>
+
+*In plain terms: a warrant is a forum's written permission, given beforehand, for one particular search or for taking particular things. It says where, what, who may act, and until when. Anything it does not name, it does not allow.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** a written decision of an independent forum, made before the act, that allows one named search or seizure under [Article VII-F](../core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*).
+    - **Rule:** a decision is a warrant only when all of these hold:
+      - **independent:** the forum is separate from the body that asks and gains nothing from the result;
+      - **reasoned:** it states the verified facts it rests on, and why less intrusive means would not work; and
+      - **limited:** it names the place, who or what may be looked for or taken, who may act, and when it expires.
+    - **Judged by what it does:** a decision that meets this test is a warrant whatever it is called, and one that fails it is not a warrant even if it is called one.
+  - **Depends on:** [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality).
+  - **Out of scope:** this entry does not govern:
+    - an inspection of an institution, which needs no warrant;
+    - a forum's order for upkeep work in a home under **Article VII-H** (*Entry for Upkeep*), which allows the work and never a search; or
+    - approval to detain a sentient, to use force, or to use a covert measure that is not a search, each of which has its own rules.
+<a id="warrant-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether an independent forum really decided, and whether the search stayed inside what it decided.
+
+    **Primary assessment:** for each warrant, check:
+    - whether the facts were verified and pointed to this place and this sentient or thing;
+    - whether someone reading only the warrant could tell what it allows and what it does not; and
+    - whether what was done and taken matches what it names.
+<a id="warrant-c"></a>
+- **What must hold**
+  - **Primary failure:** Non-compliant when:
+    - a warrant is given after the act, or by the body that asked for it;
+    - it rests on a rumor, a risk score, a group the sentient belongs to, or protected activity;
+    - it is open-ended, or covers a whole group or area; or
+    - those who act under it go beyond what it names, or act after it expires.
+  - **Secondary failure:** a forum approves requests as a routine, without testing the facts.
 
 ---
 
