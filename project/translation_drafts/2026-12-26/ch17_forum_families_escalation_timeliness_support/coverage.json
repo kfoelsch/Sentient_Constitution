@@ -1273,12 +1273,12 @@
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "sections/ways-a-matter-moves-between-forums/ar.md",
-          "draft_sha256": "818484aab6ffb35a899a96874994f3cddbdf82720a1555d4b77a1e5b83d1f799"
+          "draft_sha256": "27e81609f7640b85de45a664d633005947d8db61fac149847a7757053562af5a"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "sections/ways-a-matter-moves-between-forums/bn.md",
-          "draft_sha256": "658c957dd91e0e1608eee385d01ffab24193b4800860f0f935592f11cc440735"
+          "draft_sha256": "e2cee9eae4066d3d97bb6f843e49911c9cd4f39eca88828d01812ff341475608"
         },
         "es": {
           "status": "drafted_unreviewed",
@@ -1308,7 +1308,7 @@
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "sections/ways-a-matter-moves-between-forums/ja.md",
-          "draft_sha256": "d6c716ed43d0236adf248ba8de46e2f1fb866f1e3f60e7f01a1f6ad44dd062d4"
+          "draft_sha256": "e25ed2ed44e19e6e44e8594995b32fa161b2867390eb1dd33f2137ea4415dc5f"
         },
         "ko": {
           "status": "drafted_unreviewed",
@@ -1467,6 +1467,521 @@
           "status": "drafted_unreviewed",
           "draft": "sections/family-to-family-escalation/zh.md",
           "draft_sha256": "84807a55abf6418b611126b15ad3b614b229fe5ef3a77b258897cea0c0cfd740"
+        }
+      }
+    },
+    "existential-risk-and-uncertainty-on-the-forum-case-record": {
+      "source_title": "Existential Risk and Uncertainty on the Forum Case Record",
+      "source_anchor": "existential-risk-and-uncertainty-on-the-forum-case-record",
+      "source_section_sha256": "e8d165479cb9e343c33fab2db824808d25d573e93b788027c91b7cdfb940f6b4",
+      "status": "drafted_unreviewed",
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/existential-risk-and-uncertainty-on-the-forum-case-record/ar.md",
+          "draft_sha256": "ca23703eff87b02262cf61617e25bebc9b86d867411f141f8d7a43cc97141e41"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/existential-risk-and-uncertainty-on-the-forum-case-record/bn.md",
+          "draft_sha256": "18b9355268aacf0cc5cdfbc04e77a504223f9999d24e11bfc200937fd4625f2c"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/existential-risk-and-uncertainty-on-the-forum-case-record/es.md",
+          "draft_sha256": "3cbc805e20e1324583471fab5046dd1ff0f4cf612586a87d0cad41d2b457079c"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/existential-risk-and-uncertainty-on-the-forum-case-record/fa.md",
+          "draft_sha256": "6a070d53b389a228ed85f1b9a8869613e6367d9d3efd00a003020d7ae3292ab1"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/existential-risk-and-uncertainty-on-the-forum-case-record/fr.md",
+          "draft_sha256": "f0804317b87b8834e18061a6405ecdc82623cc6e54934aea9025b86882d198d2"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/existential-risk-and-uncertainty-on-the-forum-case-record/hi.md",
+          "draft_sha256": "98d74806595dc8debd27821022496203bcef2ea677f893c542f4005102f783bf"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/existential-risk-and-uncertainty-on-the-forum-case-record/id.md",
+          "draft_sha256": "01ebdf773281913e41954245cfeeaf24a1c438a6ff5795c85af46eb347af4261"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/existential-risk-and-uncertainty-on-the-forum-case-record/ja.md",
+          "draft_sha256": "945db87a096247fcae5814ed1bc3d5f4ab1638fa06c8e449263227484e53ffec"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/existential-risk-and-uncertainty-on-the-forum-case-record/ko.md",
+          "draft_sha256": "6f9450ef0f0cb655362a8898bc92a3c4d080f91845482df7bd03496d2de2a284"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/existential-risk-and-uncertainty-on-the-forum-case-record/mr.md",
+          "draft_sha256": "e969697e517d7c01824294ef29622ce04b2847f9733b5416af6f28dcff950662"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/existential-risk-and-uncertainty-on-the-forum-case-record/pt.md",
+          "draft_sha256": "5e7e9dee2c5094abe3621d503000c92ead11a6ac62cc26c93076008e22bb3305"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/existential-risk-and-uncertainty-on-the-forum-case-record/ru.md",
+          "draft_sha256": "bdc5ed1619ab384a334c9f998c5d1a6602cb0056c8d278ba0135da88a8e3a9b3"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/existential-risk-and-uncertainty-on-the-forum-case-record/ta.md",
+          "draft_sha256": "449019afee98ceff7810c76cebe0b4f3d5a890e180d7635bc5192682cb8f21d3"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/existential-risk-and-uncertainty-on-the-forum-case-record/te.md",
+          "draft_sha256": "48506887187247a162d2a6c3b14a5744632b5113466bc9805d6e98c536957e75"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/existential-risk-and-uncertainty-on-the-forum-case-record/th.md",
+          "draft_sha256": "4153d56546055ebabb87b4610248b8b6e7757a6c3373ccbe7d25cfed85d0871c"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/existential-risk-and-uncertainty-on-the-forum-case-record/tr.md",
+          "draft_sha256": "f04329855a4685e66177c82b207ccd259723e33c8de8235fe978dfd155a560bd"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/existential-risk-and-uncertainty-on-the-forum-case-record/ur.md",
+          "draft_sha256": "459cda726a1edc173a20ba62c4b030bd04cd25623e6adba87dafd8f2959e6a9d"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/existential-risk-and-uncertainty-on-the-forum-case-record/vi.md",
+          "draft_sha256": "a8c205d2719d27741a0776dc28ed3e35d7d52ada1ef90c6682357d034349d862"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/existential-risk-and-uncertainty-on-the-forum-case-record/zh.md",
+          "draft_sha256": "f34d5b293e8a666b96702559e6e50df7a5d4330dece197dc993e954a4c24d645"
+        }
+      }
+    },
+    "sending-questions-to-constitutional-forums-for-ruling": {
+      "source_title": "Sending Questions to **Constitutional** Forums for Ruling",
+      "source_anchor": "sending-questions-to-constitutional-forums-for-ruling",
+      "source_section_sha256": "62f8c73b0c420881bf135268caf168b47be09654cc973a955822905c94d1d554",
+      "status": "drafted_unreviewed",
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sending-questions-to-constitutional-forums-for-ruling/ar.md",
+          "draft_sha256": "ce828e3474f89b333393541b44aa85d0b88e0651bf32f92dcbdb424f2f18761f"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sending-questions-to-constitutional-forums-for-ruling/bn.md",
+          "draft_sha256": "86ce1f9b038036d6b37d957a837f5cd9be2ce3cb54571b8d2cb3a2f251f38b2d"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sending-questions-to-constitutional-forums-for-ruling/es.md",
+          "draft_sha256": "f6f1568d3d1e17347bfb17a82302bad68b5d04a7a810150ec403def0398cb603"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sending-questions-to-constitutional-forums-for-ruling/fa.md",
+          "draft_sha256": "eff7aaab628b7b3087365040329902e3f666603e4b1ac69c0406a8b3646bdd31"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sending-questions-to-constitutional-forums-for-ruling/fr.md",
+          "draft_sha256": "f24d0477c0850cf532e5c455634d5a26ad8c934e8b33b85cd162610ba516cd69"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sending-questions-to-constitutional-forums-for-ruling/hi.md",
+          "draft_sha256": "385e2bff6e6beb372b792667f48982ffa924b5796a3460bb5fbdd9f01da7c34e"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sending-questions-to-constitutional-forums-for-ruling/id.md",
+          "draft_sha256": "6748ca4e78b72573fe458d8141b114630f991ae9efdb58b693c40b6fffc2bc72"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sending-questions-to-constitutional-forums-for-ruling/ja.md",
+          "draft_sha256": "d9069a2d7db08f2b6625d1908c117e2ca1a511aeae255fb15a96621108205ffb"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sending-questions-to-constitutional-forums-for-ruling/ko.md",
+          "draft_sha256": "24c6e9394bf3efabfa8443d0556950bc64f7bbbfa58dba1d8d1b5f18f0e6c1f6"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sending-questions-to-constitutional-forums-for-ruling/mr.md",
+          "draft_sha256": "ed91d5648525156ea30d2e39599559b90e249f00787c51d8a222663baeefc0f0"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sending-questions-to-constitutional-forums-for-ruling/pt.md",
+          "draft_sha256": "1536ec0b61cf7a18aa582580c063d30fe76edb6005f1cef5c4e068b77e12ad57"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sending-questions-to-constitutional-forums-for-ruling/ru.md",
+          "draft_sha256": "8ddbeb8c8db3c184467e405f2f359e5d43e05e8fd241123d6c61dd0c3eea7d58"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sending-questions-to-constitutional-forums-for-ruling/ta.md",
+          "draft_sha256": "073b0d2f0da482a9db5497743281f2331a46adac1cb0429a1426b790bc136c84"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sending-questions-to-constitutional-forums-for-ruling/te.md",
+          "draft_sha256": "10735a057e1f6ce366b7f60788721c7dc3bd5b02837f2daf4b8be04b0c068a78"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sending-questions-to-constitutional-forums-for-ruling/th.md",
+          "draft_sha256": "a70cc0417d83f684c490e24b0a69645043bc4ad4e214fb597edd8f9d6e26d26a"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sending-questions-to-constitutional-forums-for-ruling/tr.md",
+          "draft_sha256": "11490ecdc23b9adb279e2f34c64b96a1ab3cd1211896baf3f535903a6bf0bc4e"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sending-questions-to-constitutional-forums-for-ruling/ur.md",
+          "draft_sha256": "a0376cb4b8c6dc5ac25dc85e5996269a3220d37a375fae58a1bba6d99c452a00"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sending-questions-to-constitutional-forums-for-ruling/vi.md",
+          "draft_sha256": "91289bd323d9901097636d1e50525bb7d31a20e4c4fd43276ec3d8e60d2fe41d"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sending-questions-to-constitutional-forums-for-ruling/zh.md",
+          "draft_sha256": "00125d2b6f39beb9149a75ad5eef2a467eefc4a8707e16113160062d2867c293"
+        }
+      }
+    },
+    "technical-support-and-preserved-integrity-escalation": {
+      "source_title": "Technical Support and Preserved **Integrity** Escalation",
+      "source_anchor": "technical-support-and-preserved-integrity-escalation",
+      "source_section_sha256": "34795bf627ebfd56cda29c70d1ba499280eba66e5a6456c5b1f9258743d84888",
+      "status": "drafted_unreviewed",
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/technical-support-and-preserved-integrity-escalation/ar.md",
+          "draft_sha256": "3a78764f8aa841ce8ee52c65a3aafdb8c54ce4e709d7be1dbe95fd524c4e6cae"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/technical-support-and-preserved-integrity-escalation/bn.md",
+          "draft_sha256": "6d4f969c610d199de1a0e8917c9dbd79a8409cdb5fb7dce467689187617f573f"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/technical-support-and-preserved-integrity-escalation/es.md",
+          "draft_sha256": "341a560402422b221ec64ba5856e156a5983001acbff09319bb876eecf1f1fd0"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/technical-support-and-preserved-integrity-escalation/fa.md",
+          "draft_sha256": "281c170a2ae25f450a9b9534bc459414d10d36d7f5edc7a12a10e1bba84de449"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/technical-support-and-preserved-integrity-escalation/fr.md",
+          "draft_sha256": "a042651f23308710c4205cb21f13acb31ad03de52c5a87ab6bf8b2319960fd67"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/technical-support-and-preserved-integrity-escalation/hi.md",
+          "draft_sha256": "f91067b7d15112bbb2a34299978c0eb4531cf4116b641dc2adbea0c305d12059"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/technical-support-and-preserved-integrity-escalation/id.md",
+          "draft_sha256": "d006772355794f777ff4f8c63fa1cb01aee56a401997a9ee22f9c1e6400bd6e1"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/technical-support-and-preserved-integrity-escalation/ja.md",
+          "draft_sha256": "c54af9f89e1e46b92d8a81c499a704b074c09fcb9c96ba76b93323555be18997"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/technical-support-and-preserved-integrity-escalation/ko.md",
+          "draft_sha256": "20a6115a733d3e75b15c04d24263141478257c646fd7dff96a4ad2d21fae9804"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/technical-support-and-preserved-integrity-escalation/mr.md",
+          "draft_sha256": "c3cfbdf380b5f346af823918170dd3549facf46d1ae3e5b0f5943fd9f5f99ca3"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/technical-support-and-preserved-integrity-escalation/pt.md",
+          "draft_sha256": "f687cf35caaa74fbb2aaf4395860a6dcf4353baf0f771372796d61cb47645b39"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/technical-support-and-preserved-integrity-escalation/ru.md",
+          "draft_sha256": "1817e8a7f240815961875a7749a06271fa676fb51f81375b7e15426ab8646806"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/technical-support-and-preserved-integrity-escalation/ta.md",
+          "draft_sha256": "082224e17488c7957a15889c14d5908b1ea9f612b12ef5c07205e0a3e570ed2d"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/technical-support-and-preserved-integrity-escalation/te.md",
+          "draft_sha256": "dc758b41c739392ed932649096a92d16f2ec6f7174ef443de6cdf338564b33bb"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/technical-support-and-preserved-integrity-escalation/th.md",
+          "draft_sha256": "da7b2cdfa4acc10189410830d764c94f86b1c9cc0c6242396f296d1deb4491f8"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/technical-support-and-preserved-integrity-escalation/tr.md",
+          "draft_sha256": "19a8738810704a0d73eed78ad6b4ce32a592db83c757ea5d3f75d8a6cf0129e1"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/technical-support-and-preserved-integrity-escalation/ur.md",
+          "draft_sha256": "9c8c591e502443b2f27a8e7cf7cca88285e7292527218cd3a6db712184db8b1c"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/technical-support-and-preserved-integrity-escalation/vi.md",
+          "draft_sha256": "f9c1012ee14609540fad1cfac742ea0dc53391284d301f25ecd4685e84d615c1"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/technical-support-and-preserved-integrity-escalation/zh.md",
+          "draft_sha256": "19e853e24ae1272d35c7e0cf37eb5e7a0ad741ce3e14eb7173936f8deb6d7f41"
+        }
+      }
+    },
+    "interim-protection": {
+      "source_title": "Interim Protection",
+      "source_anchor": "interim-protection",
+      "source_section_sha256": "857ce1ec419e78995087833222c4e634360348e95b7ba4bdeb8cba164a5b1a4d",
+      "status": "drafted_unreviewed",
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-protection/ar.md",
+          "draft_sha256": "aeb42af45ef230d8b84abdacf4dc68406472c70be0955af5d0ab863e45ef0213"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-protection/bn.md",
+          "draft_sha256": "4906d78e535a26b56894affcd5e6622ec02487fd074cf52e0b0ad9c12ee4a874"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-protection/es.md",
+          "draft_sha256": "ed55fecad32704a2510c7f7e745ad6f4e9bafae82ac2c7a22307f1a081e8f75c"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-protection/fa.md",
+          "draft_sha256": "ebb1927decc9814351def322cdff29754eeddd243bf2114009b80bbac24c9584"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-protection/fr.md",
+          "draft_sha256": "3be9610db603f50f44ead2b4e7765e09892f232a82ff6daa195a900de3d418e6"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-protection/hi.md",
+          "draft_sha256": "eda492a688c68e2b7256306bde4b983cfcadec376887f7e994c00f7bd46b81e1"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-protection/id.md",
+          "draft_sha256": "b722f54a8cae2eafba1600d35c90d1ec739f28ab67b43248d3a13746d255ae50"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-protection/ja.md",
+          "draft_sha256": "c99b11ec48be2b7a161287fd9cd216ee7a6a9fdf7c52de8071ed924c8af2ef74"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-protection/ko.md",
+          "draft_sha256": "3b041130d43b7f19949c2c785e565aebb377b039e3c1a111a76c7192192b148a"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-protection/mr.md",
+          "draft_sha256": "4c98f5ac9b9d3845d478c8bc7027dad33afc189c52f61888feb2746ac6a59ccc"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-protection/pt.md",
+          "draft_sha256": "8a8789a9819afd5e2800336d149e5f0c3fa431c47dbc962e65f1cb585e7d5efc"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-protection/ru.md",
+          "draft_sha256": "10370d50123c832bc67433925f072a74329ec0994da0fdec0f4902b81a4be8fa"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-protection/ta.md",
+          "draft_sha256": "99d7dabb53c596b6ca3c7571b7ed3a7356467b436e51d9c8a8ba69ab6fbcb4c0"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-protection/te.md",
+          "draft_sha256": "d15a1577b57470d54f03b5aed2db08e96b2401c6cbc917fe87ac51c49c7f4b17"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-protection/th.md",
+          "draft_sha256": "1685f83c1af2a0a42b203071396f345f62a3de248212b8a0aefefa7d5ec5e990"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-protection/tr.md",
+          "draft_sha256": "9fc77e93e2b777526ff9555cc89dd02bcaee62c45ae6e79fbb4f65f335a5c8cb"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-protection/ur.md",
+          "draft_sha256": "9da1c0de5a1497f1057fb0dea94fc1c18bedb10ffcb14f61006349ce2ab5fbc5"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-protection/vi.md",
+          "draft_sha256": "d385995c6f3767223c6c78625ff46f977f0804090439903889ab6e960bb73fc8"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-protection/zh.md",
+          "draft_sha256": "4e04dba9c546a970a7fc962a531adacc4bd35ad47683b8d5bd4cdd235a16998a"
+        }
+      }
+    },
+    "interim-hold-on-a-named-sentients-pathway": {
+      "source_title": "Interim Hold on a Named Sentient's Pathway",
+      "source_anchor": "interim-hold-on-a-named-sentients-pathway",
+      "source_section_sha256": "4552e9e19de0ca0c1655522898bb7131eaead43d4bf65ad732ecfe25bd74caa0",
+      "status": "drafted_unreviewed",
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-hold-on-a-named-sentients-pathway/ar.md",
+          "draft_sha256": "afb4bbe617c4993514d76a163f9edbf8f0eb4fd675d1bd8b6c704dfb7ce3c66e"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-hold-on-a-named-sentients-pathway/bn.md",
+          "draft_sha256": "64719ce7ffba5e7dab2b7ddce37324a9cd22991b5e283b13d560934b36d1a439"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-hold-on-a-named-sentients-pathway/es.md",
+          "draft_sha256": "698fa578564325e08c629a5b56ff1fd6bad52dd31aa45ca2501aec439a8405a7"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-hold-on-a-named-sentients-pathway/fa.md",
+          "draft_sha256": "705e6c6d2c5e79ac0f0dc3ede15c2b8078e6242cef64f1333b52bc02ac211c0e"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-hold-on-a-named-sentients-pathway/fr.md",
+          "draft_sha256": "66a1e03b9e8f2e84b42992332831b5928cc5473a5c6adb02feaa1797d778c992"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-hold-on-a-named-sentients-pathway/hi.md",
+          "draft_sha256": "b3f44feea2fe0eb98c63a51b8d1c2ca5015aff23609f31d531a2385e7064e60e"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-hold-on-a-named-sentients-pathway/id.md",
+          "draft_sha256": "cdd5ba231c556350d39bd2c7095d704ed49eb83303465b52e5890a6650a45584"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-hold-on-a-named-sentients-pathway/ja.md",
+          "draft_sha256": "7b3b988d9ef5b8367577e68527cf871e5b08bc921c75dab5208c4e79c10ccda4"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-hold-on-a-named-sentients-pathway/ko.md",
+          "draft_sha256": "e50fd1e332c680b7b69c974d31730a2bbfa8e81d07580f175840e1f3991ad3fd"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-hold-on-a-named-sentients-pathway/mr.md",
+          "draft_sha256": "70f43976c843978f4c2b324b2993192cbb1baa089d6b46e650362d9dd0ede126"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-hold-on-a-named-sentients-pathway/pt.md",
+          "draft_sha256": "f60bca1edc33e55fe25b45009ef97e14cf34942b500e91d8b1d55ea26d084b85"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-hold-on-a-named-sentients-pathway/ru.md",
+          "draft_sha256": "88e2d0375d76a6051dd11293c9483f5e7219bbd81fcef60d7723a8352f333bab"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-hold-on-a-named-sentients-pathway/ta.md",
+          "draft_sha256": "d23acc3a1fdc03cd5b4226f80eb1c6655b8cb5e796775e094dde6ee88b7630de"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-hold-on-a-named-sentients-pathway/te.md",
+          "draft_sha256": "b582cd1769eb7b4b78ff00fb77674b1f8967228c82afafbb1e9ea694d47787a1"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-hold-on-a-named-sentients-pathway/th.md",
+          "draft_sha256": "586bff651b4d459a68be5c99b12c3a1ef4772bfddc3dd04176aaa7c34a345c6a"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-hold-on-a-named-sentients-pathway/tr.md",
+          "draft_sha256": "0734c1cb374c4bda19b6c9f913dd670723b828dc9d221fa7ba6856f956e8e1b0"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-hold-on-a-named-sentients-pathway/ur.md",
+          "draft_sha256": "3466efc6ae7a9ffdf4fab0e812723f9c95386976d910829f9b62c6fa1208c401"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-hold-on-a-named-sentients-pathway/vi.md",
+          "draft_sha256": "5fd737c41dcdd30330d386e7951fcadc8bfb720957d5356448fcef129813e846"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/interim-hold-on-a-named-sentients-pathway/zh.md",
+          "draft_sha256": "1853ffe4f84789ccd0d61c4e29ecabae9f0f11467137c6dfd9dba9d1dc057b29"
         }
       }
     }

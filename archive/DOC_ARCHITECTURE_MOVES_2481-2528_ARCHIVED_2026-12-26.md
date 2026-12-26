@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2527
+# Archived doc_architecture move history: moves 2481–2528
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -63,3 +63,5 @@ Dated records, archives, and translations keep their wording.
 **Two thousand five hundred and twenty-sixth move (Draft Chapter Thirteen final effect restoration and enforcement, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings chapter, 1, 2, 3, 3.1 of [Chapter Thirteen final effect restoration and enforcement](../project/translation_drafts/2026-12-25/ch13_final_effect_restoration_enforcement/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand five hundred and twenty-seventh move (Number the groups in Subcore 4-F §6, custodian, asked in session, 2026-12-25, layout only).** [Subcore 4-F §6](../subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) now has numbered subsections: §6.1 *Gift Register*, §6.2 *Gift Threshold*, §6.3 *What Is Not a Gift*, §6.4 *Apparent-Conflict Clearance*, §6.5 *Funding-Change Log*, §6.6 *Filing with the Public Disclosure Office*, and §6.7 *When These Rules Are Violated*, each with a plain-terms line. The rules are unchanged. Committed.
+
+**Two thousand five hundred and twenty-eighth move (Draft Chapter Thirteen final effect restoration and enforcement, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 3.2, 3.3, 3.4 of [Chapter Thirteen final effect restoration and enforcement](../project/translation_drafts/2026-12-25/ch13_final_effect_restoration_enforcement/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Also corrected 6 untranslated link labels in Chapter Thirteen §2 and their draft hashes. Published translations and rules remain unchanged. Committed.

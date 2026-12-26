@@ -1754,9 +1754,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2511:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md) (base commit `38bc5a907`). Entries retain their original wording.
 
-**Historical moves 2481–2527:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2527_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2527_ARCHIVED_2026-12-26.md) (base commit `1f656da9d`). Entries retain their original wording.
-
-**Two thousand five hundred and twenty-eighth move (Draft Chapter Thirteen final effect restoration and enforcement, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 3.2, 3.3, 3.4 of [Chapter Thirteen final effect restoration and enforcement](project/translation_drafts/2026-12-25/ch13_final_effect_restoration_enforcement/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Also corrected 6 untranslated link labels in Chapter Thirteen §2 and their draft hashes. Published translations and rules remain unchanged. Committed.
+**Historical moves 2481–2528:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2528_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2528_ARCHIVED_2026-12-26.md) (base commit `daf9890bc`). Entries retain their original wording.
 
 **Two thousand five hundred and twenty-ninth move (Draft Chapter Thirteen final effect restoration and enforcement, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 4, 4.1, 4.2, 4.3 of [Chapter Thirteen final effect restoration and enforcement](project/translation_drafts/2026-12-25/ch13_final_effect_restoration_enforcement/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
@@ -1886,5 +1884,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 Committed.
 
 **Two thousand five hundred and seventy-seventh move (Draft Subcore 17-D forum record retention and custody, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings chapter, 1, 2, 3, 4, 5 of [Subcore 17-D forum record retention and custody](project/translation_drafts/2026-12-26/ch17d_forum_record_retention_custody/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and seventy-eighth move (Draft Chapter Seventeen forum families, escalation, timely resolution, and support, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings existential-risk-and-uncertainty-on-the-forum-case-record, sending-questions-to-constitutional-forums-for-ruling, technical-support-and-preserved-integrity-escalation, interim-protection, interim-hold-on-a-named-sentients-pathway of [Chapter Seventeen forum families, escalation, timely resolution, and support](project/translation_drafts/2026-12-26/ch17_forum_families_escalation_timeliness_support/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Corrected table cells in the earlier Arabic, Bengali, and Japanese drafts. Published translations and rules remain unchanged. Committed.
 
 **Next file:** [README.md](README.md)
