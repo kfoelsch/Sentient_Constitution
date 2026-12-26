@@ -30,6 +30,8 @@ Subcore 12-C consequence orders and dissolution is fully drafted in [Subcore 12-
 
 Subcore 19-A special enforcement is partially drafted in [Subcore 19-A special enforcement](2026-12-26/ch19a_special_enforcement/README.md). The introduction and §§1, 2, 3.4, 5.1, and 6 have unreviewed drafts in all 19 languages.
 
+Subcore 21-A non-regression determinations is fully drafted in [Subcore 21-A non-regression determinations](2026-12-26/ch21a_non_regression_determinations/README.md). Drafts remain unreviewed and unpublished.
+
 Chapter Twenty-One non-regression is fully drafted in [Chapter Twenty-One non-regression](2026-12-26/ch21_non_regression/README.md). Drafts remain unreviewed and unpublished. Hindi drafts corrected for language consistency against the current source.
 
 Subcore 20-G public function handover is fully drafted in [Subcore 20-G public function handover](2026-12-26/ch20g_public_function_handover/README.md). Drafts remain unreviewed and unpublished.

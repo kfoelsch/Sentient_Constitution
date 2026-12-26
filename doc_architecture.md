@@ -1754,9 +1754,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2511:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md) (base commit `38bc5a907`). Entries retain their original wording.
 
-**Historical moves 2481–2603:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2603_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2603_ARCHIVED_2026-12-26.md) (base commit `d12fb307a`). Entries retain their original wording.
-
-**Two thousand six hundred and fourth move (Draft Subcore 18-A taxation, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 5, 5.1, 5.2, 6, 7, 7.1, 7.2, 7.3, 7.4, 7.5, 8, 9, 10 of [Subcore 18-A taxation](project/translation_drafts/2026-12-26/ch18a_taxation/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Corrected misplaced East Asian emergency table text and a tax cross-reference label in earlier drafts. Published translations and rules remain unchanged. Committed.
+**Historical moves 2481–2604:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2604_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2604_ARCHIVED_2026-12-26.md) (base commit `613120a9b`). Entries retain their original wording.
 
 **Two thousand six hundred and fifth move (Whether inspections work moved to process control, custodian, asked in session, 2026-12-26, relocation and extension).** The custodian asked that the comparison of harm at inspected and uninspected places sit in the process control section. It moves from Subcore 7-F §8 to new [Subcore 7-F §11.4 Whether Inspections Work](subcore_07.060_public_safety_office.md#114-whether-inspections-work), charted under Subcore 2-A, with a rule for what a signal leads to. Subcore 7-AA §10.1 lists the same results among the processes it watches. Committed.
 
@@ -1855,5 +1853,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand six hundred and fifty-second move (Name the definition files in the Authority Stack, custodian, asked in session, 2026-12-26, clarification).** In [Def.I1.1 Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy), the first source layer (*binding constitutional sources*) now names the definition files and is split into a short list. No status changes: each definition file already states that it is a subcore file attached to Chapter Three with the same force as that chapter. Committed.
 
 **Two thousand six hundred and fifty-third move (Correct Chapter Twenty-One Hindi drafts, custodian, asked in session, 2026-12-26).** Corrected the Hindi drafts across all eight headings after a language check identified Marathi wording. Refreshed draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
+
+**Two thousand six hundred and fifty-fourth move (Draft Subcore 21-A non-regression determinations, custodian, asked in session, 2026-12-26).** Drafted all nine headings of the current English subcore in 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
 
 **Next file:** [README.md](README.md)

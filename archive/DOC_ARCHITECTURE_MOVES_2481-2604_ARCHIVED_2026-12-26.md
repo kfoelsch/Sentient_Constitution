@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2603
+# Archived doc_architecture move history: moves 2481–2604
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -267,3 +267,5 @@ Committed.
 Committed.
 
 **Two thousand six hundred and third move (Draft Subcore 18-A taxation, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 4, 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 4.7 of [Subcore 18-A taxation](../project/translation_drafts/2026-12-26/ch18a_taxation/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand six hundred and fourth move (Draft Subcore 18-A taxation, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 5, 5.1, 5.2, 6, 7, 7.1, 7.2, 7.3, 7.4, 7.5, 8, 9, 10 of [Subcore 18-A taxation](../project/translation_drafts/2026-12-26/ch18a_taxation/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Corrected misplaced East Asian emergency table text and a tax cross-reference label in earlier drafts. Published translations and rules remain unchanged. Committed.
