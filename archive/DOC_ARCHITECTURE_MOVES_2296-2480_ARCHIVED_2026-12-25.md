@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2479
+# Archived doc_architecture move history: moves 2296–2480
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -484,3 +484,5 @@ No limit was dropped. Committed.
 **Two thousand four hundred and seventy-eighth move (Voter-eligibility failure in Constitutional Community, custodian, asked in session, 2026-12-25).** *What must hold* in [Def.P-I2 Constitutional Community](../definitions/community_and_fairness.md#defp-i2-constitutional-community) gains a secondary failure on voter eligibility. It covers keeping an eligible sentient out of the electorate, changing the residence period, and using an unfinished residence period to delay another right. Each item restates a rule of [Subcore 20-C Voting Entitlement](../subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement), which still owns the full text: no duty, threshold, or clock changes. Translations unchanged.
 
 **Two thousand four hundred and seventy-ninth move (Sync the checkout right after every push, custodian, asked in session, 2026-12-25, rule change).** The custodian wants to see every change immediately. GIT-LOCAL-SYNC-01 point 13 and step 8 of [AGENTS.md](../AGENTS.md) no longer let a session leave the sync to the 15-minute background sync when `_sync/last_sync.json` shows a recent run. A session now syncs the checkout itself right after every push and before it reports, with a bundle when the computer cannot reach GitHub. The background sync stays as a backup. The registry row and the note in `tools/sync_local.py` match.
+
+**Two thousand four hundred and eightieth move (Draft Chapter Eleven contribution consequences, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings chapter, 1, 2, 3, 3.1, 3.2 of [Chapter Eleven contribution consequences](../project/translation_drafts/2026-12-25/ch11_contribution_consequences/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
