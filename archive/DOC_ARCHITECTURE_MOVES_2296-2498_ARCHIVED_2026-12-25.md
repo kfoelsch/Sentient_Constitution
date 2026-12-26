@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2497
+# Archived doc_architecture move history: moves 2296–2498
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -517,3 +517,5 @@ No corpus text or audit rules changed.
 **Two thousand four hundred and ninety-sixth move (Draft Chapter Twelve violation consequences, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 4.2, 4.3, 4.4, 4.4.1 of [Chapter Twelve violation consequences](../project/translation_drafts/2026-12-25/ch12_violation_consequences/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Corrected a mixed-script phrase in the Japanese §3.2.5 draft. Published translations and rules remain unchanged. Committed.
 
 **Two thousand four hundred and ninety-seventh move (Draft Chapter Twelve violation consequences, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 4.4.2, 4.4.3, 4.4.4, 4.4.5 of [Chapter Twelve violation consequences](../project/translation_drafts/2026-12-25/ch12_violation_consequences/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand four hundred and ninety-eighth move (Draft Chapter Twelve violation consequences, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 4.4.6, 4.4.7, 4.4.8 of [Chapter Twelve violation consequences](../project/translation_drafts/2026-12-25/ch12_violation_consequences/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.

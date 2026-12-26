@@ -1881,6 +1881,109 @@
           "draft_sha256": "327412b63004cb8bf6d977013c0609fb6cb007cdde0655730627e2360986e810"
         }
       }
+    },
+    "4.3": {
+      "source_title": "4.3 Info-Sphere Zone Flooding",
+      "source_anchor": "43-info-sphere-zone-flooding",
+      "source_section_sha256": "88e6bcfff7ef145edd821f934e665d551bd132fb87ca80b85c4e5bb2a07c0798",
+      "status": "drafted_unreviewed",
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.3/ar.md",
+          "draft_sha256": "86af0e5aa3d56affcd6882ecdd679ca104a2724de9f70b0bf9aa0caf6d804267"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.3/bn.md",
+          "draft_sha256": "44906cf54bbfa2bc4325c29c19dc1ed7ba228e7540745df55fa0548b37cdd3db"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.3/es.md",
+          "draft_sha256": "7004a0764ec257ab235c8ffb67478e5e6b9eec8f5bae06300753bd7ee4c9b6d9"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.3/fa.md",
+          "draft_sha256": "8dada686440059ede2e2cdbef8fe2a85b7a52e80137240f0d4753740372efc29"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.3/fr.md",
+          "draft_sha256": "c5f12f1df1de9c49b784baef600ed1993ee091eebcd897530f47c562a63b0119"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.3/hi.md",
+          "draft_sha256": "665c4de5dc90b72c9cb85f4ab062ae8ec734554bf9b5652e2b0edcde5f2d070d"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.3/id.md",
+          "draft_sha256": "4edd0703ae747e16a383393765a91970aa5c0f468cafafd8d8d214c00e6ef85d"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.3/ja.md",
+          "draft_sha256": "949d8d08401efb55b8cae6b30a962521258d08b40d5defa617f33c026d3bcba0"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.3/ko.md",
+          "draft_sha256": "ca1f00249c641217f43b26dbb4eb4888115a0ec8d51a01c1926079b29f134081"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.3/mr.md",
+          "draft_sha256": "ad7ea1dec5cef63dc217123eba1981ebc7281a3e48ae54a4c5cb4a06e982a71a"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.3/pt.md",
+          "draft_sha256": "4d539fb7c397bdcee5d2d64a286f4e0c8251375cb1acea977643d7889a4108d4"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.3/ru.md",
+          "draft_sha256": "31a1125d19953acf8bfe9c84d05c003cec4e69bddc5cc00e4636f4f1b972084e"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.3/ta.md",
+          "draft_sha256": "f5c34778f599d3f9f3b7349fc956298d9c043ffd3dbfe7c0cae55b93790fa08d"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.3/te.md",
+          "draft_sha256": "f0e75d4088588c6bd26b45d7ee94a6ce73750d98cb3a7ffbd91ec0b3435480df"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.3/th.md",
+          "draft_sha256": "c91d8b8e0d8770e30d6e8b2d82dc6028dce45ecd763867b236bcbe56bb4f90e5"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.3/tr.md",
+          "draft_sha256": "ec811d3fdca51f14023ed7eb9c5a6fc3f1e7a85383cb09cf38ae9ef316d295c5"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.3/ur.md",
+          "draft_sha256": "c4efed483fff33d256a1c458f3b40c2d0fef0b074716515066e29bee05970021"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.3/vi.md",
+          "draft_sha256": "2450e8b3d38cb23331b4c1c658263a7a232270e1e3bdfa5eb8a418e97409492c"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.3/zh.md",
+          "draft_sha256": "cd7cb051e51707a846b09022f59459b7df827e08da976eddcc5d1f12f85196b4"
+        }
+      }
     }
   }
 }
