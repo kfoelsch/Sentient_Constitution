@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2578
+# Archived doc_architecture move history: moves 2481–2579
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -196,3 +196,11 @@ Committed.
 **Two thousand five hundred and seventy-seventh move (Draft Subcore 17-D forum record retention and custody, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings chapter, 1, 2, 3, 4, 5 of [Subcore 17-D forum record retention and custody](../project/translation_drafts/2026-12-26/ch17d_forum_record_retention_custody/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand five hundred and seventy-eighth move (Draft Chapter Seventeen forum families, escalation, timely resolution, and support, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings existential-risk-and-uncertainty-on-the-forum-case-record, sending-questions-to-constitutional-forums-for-ruling, technical-support-and-preserved-integrity-escalation, interim-protection, interim-hold-on-a-named-sentients-pathway of [Chapter Seventeen forum families, escalation, timely resolution, and support](../project/translation_drafts/2026-12-26/ch17_forum_families_escalation_timeliness_support/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Corrected table cells in the earlier Arabic, Bengali, and Japanese drafts. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and seventy-ninth move (Patterns of abuse and targeted attacks replace "hate crime", custodian, approved in session, 2026-12-26, changes meaning).** The custodian asked to drop the term "hate crime", which appeared once and undefined, for one that covers combined bullying, harassment, and coercion, with earlier related violations weighed. The custodian chose two terms plus a rule for forums, because a pattern of acts and an attack over who someone is are different harms.
+
+- **Counting:** [Subcore 7-F §4.2 Harm Whatever the Cause](../subcore_07.060_public_safety_office.md#42-harm-whatever-the-cause) now counts patterns of abuse and targeted attacks separately.
+- **Rule for forums:** new [Subcore 19-D §5.2 Patterns of Abuse and Targeted Attacks](../subcore_19.040_violence_risk_and_survivor_safeguards.md#52-patterns-of-abuse-and-targeted-attacks). Linked acts are weighed together, and linked final findings are considered but never prove a new accusation. Targeting must be proven, and opinion alone is not abuse. An institution that defends its own repeated pattern meets high scrutiny.
+- **Records:** Article XXVIII-H and Chapter Thirteen §3.1 (*Anti-Aggregation of Gated-Pathway Effects*) now let such a case see the linked final findings, and nothing more.
+
+Committed.
