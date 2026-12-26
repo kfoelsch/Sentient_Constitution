@@ -1754,9 +1754,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2511:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md) (base commit `38bc5a907`). Entries retain their original wording.
 
-**Historical moves 2481–2517:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2517_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2517_ARCHIVED_2026-12-26.md) (base commit `a0d128322`). Entries retain their original wording.
-
-**Two thousand five hundred and eighteenth move (Draft Subcore 12-B protective containment and stasis, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings chapter, 1, 2, 3, 4, 5, 6, 7 of [Subcore 12-B protective containment and stasis](project/translation_drafts/2026-12-25/ch12b_protective_containment_and_stasis/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+**Historical moves 2481–2518:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2518_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2518_ARCHIVED_2026-12-26.md) (base commit `a28c9cdba`). Entries retain their original wording.
 
 **Two thousand five hundred and nineteenth move (Integrity training follows the control map's Class L limit, custodian, asked in session, 2026-12-25, changes rules).** [Subcore 4-F §3.4 Integrity Training](subcore_04.060_integrity_triggers_enforcement.md#34-integrity-training) now applies to every institution of Class L or higher and every covered body of any class, the same limit move 2516 gave the integrity control map in §3.3. Class P institutions are excused from both. The scope list, the §3 lead-in, and CI-6.210 (*Conflict integrity, anti-capture, and anti-corruption*) say the same. Committed.
 
@@ -1883,5 +1881,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 - **Matching edits:** Chapter Two §4.1 and Chapter Seven §7.3 describe the new role; Article III-D's Trace, Subcore 7-L §7, and Subcore 7-S §1 follow it; scenario RS-CH2-RISK-010 is updated. In 7-F, §§1, 2, 3, 5, and the later sections follow the new role, and the former §§8 to 10 are now §§9 to 11 (Subcore 7-J's cite is updated).
 
 **Two thousand five hundred and sixty-seventh move (Standing sync-local permission, custodian, asked in session, 2026-12-26).** Recorded the custodian’s standing permission for sessions to run `make sync-local`, including cleanup of Git lock files older than ten minutes, without repeated deletion approval unless revoked. Updated AGENTS.md and GIT-LOCAL-SYNC-01 point 10. Other sync safeguards remain in force. Committed.
+
+**Two thousand five hundred and sixty-eighth move (Draft Chapter Seventeen forum families, escalation, timely resolution, and support, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings chapter, 1, 2, 3, 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7 of [Chapter Seventeen forum families, escalation, timely resolution, and support](project/translation_drafts/2026-12-26/ch17_forum_families_escalation_timeliness_support/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Next file:** [README.md](README.md)
