@@ -315,4 +315,4 @@ A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading 
 
 **Previous file:** [subcore_07.300_public_market_integrity_office.md](subcore_07.300_public_market_integrity_office.md)
 
-**Next file:** [core_08.000_system_alignment_certification_evaluation.md](core_08.000_system_alignment_certification_evaluation.md)
+**Next file:** [subcore_07.320_public_support_and_care_office.md](subcore_07.320_public_support_and_care_office.md)
