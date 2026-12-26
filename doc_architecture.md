@@ -1752,15 +1752,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2217–2344:** Archived 2026-12-24 in [archive/DOC_ARCHITECTURE_MOVES_2217-2344_ARCHIVED_2026-12-24.md](archive/DOC_ARCHITECTURE_MOVES_2217-2344_ARCHIVED_2026-12-24.md) (base commit `309c7c3f2`). Entries retain their original wording.
 
-**Historical moves 2296–2500:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2500_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2500_ARCHIVED_2026-12-25.md) (base commit `53f1da04d`). Entries retain their original wording.
+**Historical moves 2296–2501:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2501_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2501_ARCHIVED_2026-12-25.md) (base commit `8e204a0e9`). Entries retain their original wording.
 
 **Historical moves 2481–2489:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2489_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2489_ARCHIVED_2026-12-26.md) (base commit `13e99a471`). Entries retain their original wording.
-
-**Two thousand five hundred and first move (Standardize the integrity control map and integrity training in Subcore 4-F, custodian, asked in session, 2026-12-25, relocation and rule change).** The custodian asked whether the control maps and training that Subcore 4-F §3 left to CI-6.210 should be standard and sit in the subcore. They should: the trigger categories are the same for every adopter, CI-6.210 gave the map one line, and it had no training rule for §3 to point to. **Effect on rules:**
-
-- **New [Subcore 4-F §3.3](subcore_04.060_integrity_triggers_enforcement.md#33-integrity-control-map):** every institution publishes an integrity control map that states the risk, safeguards, reporting route, and investigating seat for each category. It may add categories, never drop, merge, or rename them. It reviews the map on its class-based review cadence and after a verified finding shows a failed safeguard.
-- **New [Subcore 4-F §3.4](subcore_04.060_integrity_triggers_enforcement.md#34-integrity-training):** every institution trains members, panelists, officers, and staff on taking up a role, at least once in each new one-year **integrity-training interval**, and after a change that affects their work, on four set topics.
-- **What stays local:** [CI-6.210 §2](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-2-institutional-owner-files-and-named-routes) keeps the named role holders, a training log, local records, and escalation paths. The shared anti-capture control stack in CJS-3.110 §6 now says it carries out the map. Committed.
 
 **Two thousand five hundred and second move (Draft Chapter Twelve violation consequences, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 4.5.6, 4.5.7, 4.5.8, 4.5.9, 4.5.10, 4.6 of [Chapter Twelve violation consequences](project/translation_drafts/2026-12-25/ch12_violation_consequences/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
@@ -1883,5 +1877,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand five hundred and forty-ninth move (Draft Subcore 14-A misconduct pattern applications, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 5, 5.1 of [Subcore 14-A misconduct pattern applications](project/translation_drafts/2026-12-26/ch14a_misconduct_pattern_applications/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand five hundred and fiftieth move (Draft Subcore 14-A misconduct pattern applications, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 5.2, 5.2.1, 5.2.2, 5.2.3, 5.2.4, 5.2.5 of [Subcore 14-A misconduct pattern applications](project/translation_drafts/2026-12-26/ch14a_misconduct_pattern_applications/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Also corrected untranslated labels in earlier Chapter 14 drafts and refreshed their recorded hashes. Committed.
+
+**Two thousand five hundred and fifty-first move (Draft Subcore 14-A misconduct pattern applications, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 6, 6.1, 6.1.1, 6.1.2, 6.1.3 of [Subcore 14-A misconduct pattern applications](project/translation_drafts/2026-12-26/ch14a_misconduct_pattern_applications/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Next file:** [README.md](README.md)
