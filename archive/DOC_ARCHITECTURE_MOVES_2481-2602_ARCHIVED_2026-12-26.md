@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2601
+# Archived doc_architecture move history: moves 2481–2602
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -255,3 +255,13 @@ Committed.
 **Two thousand six hundredth move (Draft Subcore 18-A taxation, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings subcore, 1, 2, 3 of [Subcore 18-A taxation](../project/translation_drafts/2026-12-26/ch18a_taxation/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand six hundred and first move (Correct move 2600 ordinal, custodian, asked in session, 2026-12-26).** Corrected the written ordinal in the Subcore 18-A draft entry to match move 2600. The move number and translation content remain unchanged. Committed.
+
+**Two thousand six hundred and second move (Public Inspection Office created, custodian, asked in session, 2026-12-26, changes meaning).** The custodian asked whether to break inspection out of the Public Safety Office, and chose a separate office on a decision card:
+
+- **New [Subcore 7-AA Public Inspection Office](../subcore_07.270_public_inspection_office.md#subcore-7-aa-public-inspection-office):** it takes over the inspection program, entry, findings, and danger stops, unchanged in substance. The office that counts harm no longer holds a power to stop anything.
+- **Automatic handoff:** at the custodian's request, the reporting system itself sends each report of immediate danger to the inspectors, without the reporter's identity and without anyone deciding to send it (§8.1).
+- **Subcore 7-F:** §8 is now *Working with the Inspection Office*, so no later section is renumbered. The office also measures whether inspections reduce harm.
+- **Label:** the letters after 7-Z run on as 7-AA. The audits that read subcore labels now accept two letters.
+- **Matching parts:** Chapter Seven §7 (whose summary still called a danger stop brief), Chapter Two §4.1, Chapter Seventeen, Subcores 7-E, 7-S, 7-Z, and 16-A, CF-16.440, and the README office count.
+
+Committed.

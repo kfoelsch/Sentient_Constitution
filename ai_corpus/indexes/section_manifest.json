@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-26T17:02:50+00:00",
+  "generated_at": "2026-12-26T17:08:50+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3624,17 +3624,17 @@
       ]
     },
     "definitions/corpus_and_authority.md": {
-      "total_lines": 593,
+      "total_lines": 596,
       "sections": [
-        {"header":"DEFINITIONS: CORPUS AND AUTHORITY","level":1,"line_start":2,"line_end":593,"anchor":"#definitions-corpus-and-authority"},
+        {"header":"DEFINITIONS: CORPUS AND AUTHORITY","level":1,"line_start":2,"line_end":596,"anchor":"#definitions-corpus-and-authority"},
         {"header":"Contents","level":3,"line_start":14,"line_end":27,"anchor":null},
         {"header":"Def.I-I4 Constitutional Contract Layer","level":3,"line_start":28,"line_end":103,"anchor":"#constitutional-contract-layer"},
         {"header":"Def.I-I6 Documented Legitimacy Mechanism","level":3,"line_start":104,"line_end":171,"anchor":"#documented-legitimacy-mechanism"},
         {"header":"Def.I-I7 Foundational Constitutional Choice","level":3,"line_start":172,"line_end":238,"anchor":"#foundational-constitutional-choice"},
-        {"header":"Def.I1 Corpus and Authority Stack","level":3,"line_start":239,"line_end":593,"anchor":"#corpus-authority-stack-supremacy-and-enforceability-cluster"},
-        {"header":"Def.I1.1 Authority Stack and Internal Hierarchy","level":4,"line_start":306,"line_end":442,"anchor":"#authority-stack"},
-        {"header":"Def.I1.2 Constitutional Constraint","level":4,"line_start":443,"line_end":524,"anchor":"#constitutional-constraint"},
-        {"header":"Def.I1.3 Corpus","level":4,"line_start":525,"line_end":593,"anchor":"#corpus"}
+        {"header":"Def.I1 Corpus and Authority Stack","level":3,"line_start":239,"line_end":596,"anchor":"#corpus-authority-stack-supremacy-and-enforceability-cluster"},
+        {"header":"Def.I1.1 Authority Stack and Internal Hierarchy","level":4,"line_start":306,"line_end":445,"anchor":"#authority-stack"},
+        {"header":"Def.I1.2 Constitutional Constraint","level":4,"line_start":446,"line_end":527,"anchor":"#constitutional-constraint"},
+        {"header":"Def.I1.3 Corpus","level":4,"line_start":528,"line_end":596,"anchor":"#corpus"}
       ]
     },
     "definitions/development_family_care.md": {

@@ -1754,17 +1754,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2511:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md) (base commit `38bc5a907`). Entries retain their original wording.
 
-**Historical moves 2481–2601:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2601_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2601_ARCHIVED_2026-12-26.md) (base commit `4e1aac94a`). Entries retain their original wording.
-
-**Two thousand six hundred and second move (Public Inspection Office created, custodian, asked in session, 2026-12-26, changes meaning).** The custodian asked whether to break inspection out of the Public Safety Office, and chose a separate office on a decision card:
-
-- **New [Subcore 7-AA Public Inspection Office](subcore_07.270_public_inspection_office.md#subcore-7-aa-public-inspection-office):** it takes over the inspection program, entry, findings, and danger stops, unchanged in substance. The office that counts harm no longer holds a power to stop anything.
-- **Automatic handoff:** at the custodian's request, the reporting system itself sends each report of immediate danger to the inspectors, without the reporter's identity and without anyone deciding to send it (§8.1).
-- **Subcore 7-F:** §8 is now *Working with the Inspection Office*, so no later section is renumbered. The office also measures whether inspections reduce harm.
-- **Label:** the letters after 7-Z run on as 7-AA. The audits that read subcore labels now accept two letters.
-- **Matching parts:** Chapter Seven §7 (whose summary still called a danger stop brief), Chapter Two §4.1, Chapter Seventeen, Subcores 7-E, 7-S, 7-Z, and 16-A, CF-16.440, and the README office count.
-
-Committed.
+**Historical moves 2481–2602:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2602_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2602_ARCHIVED_2026-12-26.md) (base commit `cadfd5b29`). Entries retain their original wording.
 
 **Two thousand six hundred and third move (Draft Subcore 18-A taxation, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 4, 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 4.7 of [Subcore 18-A taxation](project/translation_drafts/2026-12-26/ch18a_taxation/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
@@ -1863,5 +1853,7 @@ Committed.
 **Two thousand six hundred and fiftieth move (Draft Chapter Twenty-One non-regression, custodian, asked in session, 2026-12-26).** Drafted all eight headings of the current English chapter in 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
 
 **Two thousand six hundred and fifty-first move (Remove a self-referring bullet from Corpus and Authority Stack, custodian, asked in session, 2026-12-26, wording only).** In [Def.I1 Corpus and Authority Stack](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack), removed the *Where to find related rules* bullet pointing to Authority Stack and Internal Hierarchy: that entry is a cluster member and the topic itself, not a related rule. It stays listed under *Cluster members*, and the cluster's coverage list still states owner non-relocation and supremacy effect. Committed.
+
+**Two thousand six hundred and fifty-second move (Name the definition files in the Authority Stack, custodian, asked in session, 2026-12-26, clarification).** In [Def.I1.1 Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy), the first source layer (*binding constitutional sources*) now names the definition files and is split into a short list. No status changes: each definition file already states that it is a subcore file attached to Chapter Three with the same force as that chapter. Committed.
 
 **Next file:** [README.md](README.md)
