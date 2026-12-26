@@ -563,9 +563,11 @@ These rules carry:
 
 The rules are as follows:
 
-- **Integrity-first routing:** Unless the backup routing below applies, if the dispute is mainly about a recusal failure, or about a final serious misconduct finding that comes from it, it goes to **Integrity** forums first:
-  - under [Chapter Sixteen §4 Default Venue and Primary Stakes](core_16.000_forum.md#4-default-venue-and-primary-stakes); and
-  - using the anti-self-judging rule in [Chapter Sixteen §6 Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture).
+- **Integrity-first routing:** Unless the backup routing below applies, a dispute goes to **Integrity** forums first where it is mainly about:
+  - a recusal failure; or
+  - a final serious misconduct finding that comes from a recusal failure.
+
+  The routing follows [Chapter Sixteen §4 Default Venue and Primary Stakes](core_16.000_forum.md#4-default-venue-and-primary-stakes) and the anti-self-judging rule in [Chapter Sixteen §6 Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture).
 - **Misconduct route:** A recusal failure reaches misconduct designation only under [§5 When a Trigger Becomes Misconduct](#5-when-a-trigger-becomes-misconduct).
 - **Improper approach:** The integrity-first routing above and the backup routing below also apply when the dispute is mainly about whether members or staff of a covered body were improperly approached under [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
 - **Backup routing:** Where the integrity of an **Integrity** forum is itself materially at issue, including a recusal failure by its own panelist, the matter does not go to **Integrity** forums first:

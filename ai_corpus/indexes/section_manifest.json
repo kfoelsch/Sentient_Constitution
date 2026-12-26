@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-25T23:58:39+00:00",
+  "generated_at": "2026-12-26T00:18:14+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1261,9 +1261,9 @@
       ]
     },
     "subcore_04.060_integrity_triggers_enforcement.md": {
-      "total_lines": 617,
+      "total_lines": 619,
       "sections": [
-        {"header":"SUBCORE 4-F: INTEGRITY TRIGGERS AND ENFORCEMENT","level":1,"line_start":2,"line_end":617,"anchor":"#subcore-4-f-integrity-triggers-and-enforcement"},
+        {"header":"SUBCORE 4-F: INTEGRITY TRIGGERS AND ENFORCEMENT","level":1,"line_start":2,"line_end":619,"anchor":"#subcore-4-f-integrity-triggers-and-enforcement"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":50,"anchor":null},
         {"header":"2. Why Integrity Rules Are the Same Everywhere","level":3,"line_start":51,"line_end":90,"anchor":null},
         {"header":"3. Integrity Trigger Categories","level":3,"line_start":91,"line_end":288,"anchor":"#3-integrity-trigger-categories"},
@@ -1295,8 +1295,8 @@
         {"header":"6.5 Funding-Change Log","level":4,"line_start":511,"line_end":518,"anchor":"#65-funding-change-log"},
         {"header":"6.6 Filing with the Public Disclosure Office","level":4,"line_start":519,"line_end":529,"anchor":"#66-filing-with-the-public-disclosure-office"},
         {"header":"6.7 When These Rules Are Violated","level":4,"line_start":530,"line_end":540,"anchor":"#67-when-these-rules-are-violated"},
-        {"header":"7. Recusal Failures and Review Routing","level":3,"line_start":541,"line_end":575,"anchor":"#7-recusal-failures-and-review-routing"},
-        {"header":"8. Disclosure Audits","level":3,"line_start":576,"line_end":617,"anchor":"#8-disclosure-audits"}
+        {"header":"7. Recusal Failures and Review Routing","level":3,"line_start":541,"line_end":577,"anchor":"#7-recusal-failures-and-review-routing"},
+        {"header":"8. Disclosure Audits","level":3,"line_start":578,"line_end":619,"anchor":"#8-disclosure-audits"}
       ]
     },
     "subcore_04.070_adoption_transition_architecture.md": {
