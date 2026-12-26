@@ -30,9 +30,11 @@ Subcore 12-C consequence orders and dissolution is fully drafted in [Subcore 12-
 
 Subcore 19-A special enforcement is partially drafted in [Subcore 19-A special enforcement](2026-12-26/ch19a_special_enforcement/README.md). The introduction and §§1, 2, 3.4, 5.1, and 6 have unreviewed drafts in all 19 languages.
 
-Subcore 21-A non-regression determinations is fully drafted in [Subcore 21-A non-regression determinations](2026-12-26/ch21a_non_regression_determinations/README.md). Drafts remain unreviewed and unpublished.
+Subcore 20-A non-regression determinations is fully drafted in [Subcore 20-A non-regression determinations](2026-12-26/ch20a_non_regression_determinations/README.md). Drafts remain unreviewed and unpublished.
 
-Chapter Twenty-One non-regression is fully drafted in [Chapter Twenty-One non-regression](2026-12-26/ch21_non_regression/README.md). Drafts remain unreviewed and unpublished. Hindi drafts corrected for language consistency against the current source.
+Chapter Twenty-One amendment and ratification is fully drafted in [Chapter Twenty-One amendment and ratification](2026-12-26/ch21_amendment_ratification/README.md). Drafts remain unreviewed and unpublished.
+
+Chapter Twenty non-regression is fully drafted in [Chapter Twenty non-regression](2026-12-26/ch20_non_regression/README.md). Drafts remain unreviewed and unpublished. Hindi drafts corrected for language consistency against the current source.
 
 Subcore 20-G public function handover is fully drafted in [Subcore 20-G public function handover](2026-12-26/ch20g_public_function_handover/README.md). Drafts remain unreviewed and unpublished.
 
@@ -224,6 +226,28 @@ New organization, wording and citations need alignment and repair. Selectively
 reuse aligned historical passages and draft changed text. This is estimated
 to take less work than wholly fresh drafting. Drafts remain unreviewed and
 unpublished.
+
+## Chapter Twenty-One amendment and ratification evaluation (2026-12-26)
+
+Current source: `core_21.000_amendment_ratification.md`, SHA-256
+`c92c163e09772d31a26768a122fc0e6698be973d3b07ab9a88351dffb8e2f20b`.
+Before migration, `core_22.000_amendment_ratification.md` at
+`5ab805561` had SHA-256
+`072f70c0fa33c35fceba6107a5ac2cd0561d6ba6bdc5d61232b688248797d149`.
+Both have 6,398 words. A line comparison matches 552 of 594 lines.
+The 42 differing lines include chapter renumbering, link destinations and
+labels, and navigation wording. No coverage record or published translation
+for the former amendment file was found. The historical Chapter Twenty-One
+non-regression drafts refer to what is now Chapter Twenty and cannot be
+counted as translations of this chapter. Migration moved them to the Chapter
+Twenty non-regression batches.
+
+Choose fresh drafting against the current source, selectively reusing
+aligned terminology and shared passages. Full remapping would require
+finding and verifying an earlier translation that is not in the tracker.
+The estimated source reading and drafting scope is 6,398 English words
+per locale across 19 locales, plus link and fidelity review. Drafts remain
+unreviewed and unpublished.
 
 ## Required evaluation for each source
 

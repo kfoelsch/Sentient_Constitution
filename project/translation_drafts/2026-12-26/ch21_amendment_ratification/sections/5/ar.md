@@ -1,0 +1,28 @@
+<!-- locale: ar -->
+<!-- source-file-sha256: c92c163e09772d31a26768a122fc0e6698be973d3b07ab9a88351dffb8e2f20b -->
+<!-- canonical-section-sha256: b8c247fee368ff8ace8ed0e807392d05750ba3d43925ffc33d51a8e3330a860a -->
+<!-- source-title: 5. Burden of Justification and Public Traceability -->
+<!-- source-anchor: #5-burden-of-justification-and-public-traceability -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="5-burden-of-justification-and-public-traceability"></a>
+### ٥. عبء التبرير وإمكان التتبع العلني
+<details>
+<summary><strong><span style="color: #2563eb;">مسار الإحالات</span></strong></summary>
+
+- المراجع السابقة: [§4](#4-high-scrutiny-for-rights-affecting-changes) التدقيق المشدد.
+- المراجع اللاحقة: [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) الاختبار الإجرائي 2 عناصر النشر; [المتن الفرعي 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C) تتبع التعريفات إلى النتائج المشار إليها في النص النافذ.
+- يُقرأ مع: [الفصل العشرون](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000)التوافق مع عدم التراجع ضمن التبرير المطلوب; [المتن الفرعي 7-B §4.6 التعديلات المقترحة](subcore_07.020_public_policy_office.md#46-proposed-amendments) التقييم المستقل للتعديل المقترح من قبل **مكتب السياسات العامة**.
+</details>
+
+<br>
+
+*بعبارات بسيطة: على المقترحات أن تبين من يتأثر وما قد يخطئ ولماذا يجتاز التغيير شرط عدم التراجع. لا تكفي الإشارات الغامضة إلى «الضرورة». وفي كل تعديل مهم، يفحص مكتب السياسات العامة المستقل ذلك علنًا قبل القرار.*
+
+يجب أن تقدم التعديلات المقترحة تبريرًا قابلًا للتدقيق علنًا، يشمل الآثار المتوقعة والفئات المتأثرة والمخاطر المتوقعة والتوافق مع قيود عدم التراجع في **الفصل العشرين**. ولا تكفي ادعاءات الضرورة أو الجدوى غير المدعومة.
+
+تختبر ادعاءات المقترح بصورة مستقلة، ولا تؤخذ على الثقة:
+
+- **التقييم المستقل:** يقيم **مكتب السياسات العامة** قبل قرار الاعتماد كل تعديل مقترح يبلغ عتبة الأهمية في [المتن الفرعي 7-B §4.1 عتبة الأهمية](subcore_07.020_public_policy_office.md#41-the-materiality-threshold) أو يطلب تقييمه بموجب المتن الفرعي 7-B §4.2 (*التقييم عند الطلب*)، وفق [المتن الفرعي 7-B §4.6 التعديلات المقترحة](subcore_07.020_public_policy_office.md#46-proposed-amendments). ويكون تبرير المقترح بيان أثر الراعي بموجب المتن الفرعي 7-B §6.2 (*بيان أثر الراعي*).
+- **جزء من سجل النشر:** ينشر التقييم وتقدير المكتب لتبرير المقترح ورد الهيئة المعتمدة المعلل على كل نتيجة مهمة مع التبرير، وتشكل جزءًا من سجل النشر بموجب [§6 الاختبار الإجرائي 2](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity).
+- **دليل لا حكم:** يفيد التقييم التبرير وأي مراجعة له، ولا يقرر صحة التعديل بموجب **الفصل العشرين** أو هذا الفصل.

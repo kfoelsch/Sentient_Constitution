@@ -1754,9 +1754,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2511:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md) (base commit `38bc5a907`). Entries retain their original wording.
 
-**Historical moves 2481–2616:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2616_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2616_ARCHIVED_2026-12-26.md) (base commit `962230640`). Entries retain their original wording.
-
-**Two thousand six hundred and seventeenth move (Forum approval listed last among the reasons for a search, custodian, asked in session, 2026-12-26, order only).** In [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*), *A forum's approval in advance* is now the last of the three reasons, so that it leads into the terms of approval that follow. No rule changed. Committed.
+**Historical moves 2481–2617:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2617_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2617_ARCHIVED_2026-12-26.md) (base commit `58ab9ccc2`). Entries retain their original wording.
 
 **Two thousand six hundred and eighteenth move (Warrant, custodian, asked in session, 2026-12-26, changes meaning).** A forum's approval in advance for a search or seizure is now called a *warrant*. (1) New definition Def.O-I9 *Warrant* in `definitions/privacy_and_information.md`: a written, reasoned, and limited decision of an independent forum, made before the act, for one named search or seizure. It is judged by what it does and not by its name. (2) Article VII-F uses the word throughout, and what may be taken is now tied to the consent or warrant relied on. (3) Article XVIII-E, 7-Z, 7-AA §5.1, and 19-F §6 use it too. Approval for detention, force, and other covert measures, and a forum's order for upkeep work, keep their own names. Committed.
 
@@ -1855,5 +1853,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand six hundred and sixty-fifth move (Plain-language assessment steps in Constitutional Constraint, custodian, asked in session, 2026-12-26, wording only).** In [Def.I1.2 Constitutional Constraint](definitions/corpus_and_authority.md#defi12-constitutional-constraint), *How to measure and assess*, rewrote the introduction and the four steps: find every kind that applies, use the rule as stated at its official home, let the higher kind win a conflict, and reject claims that do not name the kind and the rule. The steps and their order are unchanged. Committed.
 
 **Two thousand six hundred and sixty-sixth move (Name the definition files in the Corpus entry, custodian, asked in session, 2026-12-26, clarification).** In [Def.I1.3 Corpus](definitions/corpus_and_authority.md#defi13-corpus), the plain-terms line, the list of binding sources, and the *Subcore* rule now say that the subcore includes the definition files, matching move 2652 in Def.I1.1. No status changes: each definition file already states that it is a subcore file attached to Chapter Three with the same force as that chapter. Committed.
+
+**Two thousand six hundred and sixty-seventh move (Draft Chapter Twenty-One amendment and ratification, custodian, asked in session, 2026-12-26).** Drafted all 34 headings of the migrated current English chapter across 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
 
 **Next file:** [README.md](README.md)

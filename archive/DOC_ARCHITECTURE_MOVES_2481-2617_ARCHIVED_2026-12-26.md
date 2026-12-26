@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2616
+# Archived doc_architecture move history: moves 2481–2617
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -293,3 +293,5 @@ Committed.
 **Two thousand six hundred and fifteenth move (Translation status report, custodian, asked in session, 2026-12-26).** Added a generated human-readable translation report with chapter, language, source-file, draft freshness, and separate publication-review views. Added terminal and refresh targets, linked the report from the work ledger, and tested coverage accounting against changed sources and missing or duplicate drafts. The report does not alter translations or mark drafts reviewed. Committed.
 
 **Two thousand six hundred and sixteenth move (Plain words for when a search is allowed, custodian, asked in session, 2026-12-26, wording only).** The custodian asked for a plainer version of the sentence that introduces the three search grounds in [Article VII-F](../core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*). It now says that no one may search or take anything unless one of three reasons applies, apart from the two limited safety searches. "Search grounds" becomes "reasons" in that Article and in the lines that cite it in Chapter Four Parts D and E and Subcores 7-AA and 19-C. No rule changed. Committed.
+
+**Two thousand six hundred and seventeenth move (Forum approval listed last among the reasons for a search, custodian, asked in session, 2026-12-26, order only).** In [Article VII-F](../core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*), *A forum's approval in advance* is now the last of the three reasons, so that it leads into the terms of approval that follow. No rule changed. Committed.
