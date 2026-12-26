@@ -1,6 +1,6 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
-<!-- canonical-section-sha256: bb2c801d597c81511a13fddec7430acd3b741fe420ba35947e19b9d29c9dace2 -->
+<!-- source-file-sha256: 23d07f8152a427dec3e2b091e30eac4d6eaa07c67af3885335938ab9c39a39f3 -->
+<!-- canonical-section-sha256: e885be13b696e3d0f5ce39a68d782dd527086fb27e9bacb9bf57f9c4b8dc2cd6 -->
 <!-- source-title: 12. Statistical Process Control in Assemblies -->
 <!-- source-anchor: #12-statistical-process-control-in-assemblies -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -26,6 +26,8 @@ Her meclis kendi işine [Alt çekirdek 2-A — Süreç izleme ve istatistiksel s
 - **Üye ücretleri:** 10. kısım (*Üye ücretleri*) uyarınca üye ücretlerindeki hatalar.
 
 **Üyeleri sıralama yok:** bu kısımdaki hiçbir ölçü tek üyeyi sıralamaz, ödüllendirmez veya suçlamaz. Üyelerin nasıl oy verdiği asla ölçü değildir.
+
+Bir sinyal, [Alt çekirdek 2-A §6 Ölçümleri Okuma](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures) uyarınca ona karşı harekete geçebilecek dairelere iletilir. Kimsenin açıklayamadığı veya düzeltemediği bir örüntü, [Alt çekirdek 2-A §9 Örüntüleri Araştırmaya Dönüştürme](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research) uyarınca bir araştırma talebine dönüşür. Meclisler için bazı görevlerin neden geç yerine getirildiğini ve karar hazırlamanın hangi yollarının amaçlandığı gibi işleyen yasalara yol açtığını sormaya değer.
 
 **Güvenlik olayları:** her meclis şu olayları da izler ve kıl payı atlatılanları da sayar:
 

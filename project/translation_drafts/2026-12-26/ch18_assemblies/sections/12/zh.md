@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
-<!-- canonical-section-sha256: bb2c801d597c81511a13fddec7430acd3b741fe420ba35947e19b9d29c9dace2 -->
+<!-- source-file-sha256: 23d07f8152a427dec3e2b091e30eac4d6eaa07c67af3885335938ab9c39a39f3 -->
+<!-- canonical-section-sha256: e885be13b696e3d0f5ce39a68d782dd527086fb27e9bacb9bf57f9c4b8dc2cd6 -->
 <!-- source-title: 12. Statistical Process Control in Assemblies -->
 <!-- source-anchor: #12-statistical-process-control-in-assemblies -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,13 +19,15 @@
 
 *通俗地说，每个议会持续跟踪自身是否按时履行宪法要求，不对议员排名。*
 
-各议会依据[子核心2-A §4 监测类别](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control)确定每个过程的监测类别，并将[子核心2-A——过程监测与统计过程控制](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class)用于自身工作。至少监测以下过程：
+各议会将[子核心2-A——过程监测与统计过程控制](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control)用于自身工作，采用每个过程依据[子核心2-A §4 监测类别](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class)所获得的监测类别。至少监测以下过程：
 
 - **按时履职：**宪法赋予议会的限时义务是否延迟或遗漏；
 - **紧急状态：**第8节（*紧急状态*）下宣告和续期的频率及持续时间；以及
 - **议员报酬：**第10节（*议员报酬*）下报酬的错误。
 
 **不为议员排名：**本节任何测量均不得对个别议员排名、奖励或归责，议员如何投票绝非测量指标。
+
+信号依[子核心2-A §6 解读测量值](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures)送交能够采取行动的机构。无人能解释或修正的模式依[子核心2-A §9 将模式转化为研究](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research)成为研究请求。对议会而言，值得提出的问题包括为何某些义务履行迟延，以及哪些决策准备方式能促成按预期发挥作用的法律。
 
 **安全事件：**每个议会还监测以下事件，并将未遂事件一并计数：
 

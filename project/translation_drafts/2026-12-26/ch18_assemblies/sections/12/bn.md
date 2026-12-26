@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
-<!-- canonical-section-sha256: bb2c801d597c81511a13fddec7430acd3b741fe420ba35947e19b9d29c9dace2 -->
+<!-- source-file-sha256: 23d07f8152a427dec3e2b091e30eac4d6eaa07c67af3885335938ab9c39a39f3 -->
+<!-- canonical-section-sha256: e885be13b696e3d0f5ce39a68d782dd527086fb27e9bacb9bf57f9c4b8dc2cd6 -->
 <!-- source-title: 12. Statistical Process Control in Assemblies -->
 <!-- source-anchor: #12-statistical-process-control-in-assemblies -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -26,6 +26,8 @@
 - **সদস্যদের বেতন:** §10 (*সদস্যদের পারিশ্রমিক*) অনুসারে বেতনের ভুল।
 
 **সদস্যদের ক্রম নয়:** এই বিভাগের কোনো পরিমাপ ব্যক্তিগত সদস্যকে ক্রমায়িত, পুরস্কৃত বা দোষারোপ করে না এবং সদস্যরা কীভাবে ভোট দেন তা কখনো পরিমাপ নয়।
+
+সংকেতটি [উপমূলপাঠ 2-A §6 পরিমাপ পাঠ](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures) অনুসারে যে দপ্তরগুলো ব্যবস্থা নিতে পারে তাদের কাছে যায়। যে ধারা কেউ ব্যাখ্যা বা সংশোধন করতে পারে না, তা [উপমূলপাঠ 2-A §9 ধারাকে গবেষণায় রূপান্তর](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research) অনুসারে গবেষণার অনুরোধ হয়। সভাগুলোর ক্ষেত্রে কিছু দায়িত্ব কেন দেরিতে পালিত হয় এবং সিদ্ধান্ত প্রস্তুতের কোন পদ্ধতিতে আইন অভিপ্রায় অনুযায়ী কাজ করে, তা জিজ্ঞাসা করা প্রাসঙ্গিক।
 
 **নিরাপত্তা ঘটনা:** প্রতিটি সভা এসব ঘটনাও পর্যবেক্ষণ করে এবং ঘটনার পাশাপাশি অল্পের জন্য এড়ানো ঘটনাও গণনা করে
 

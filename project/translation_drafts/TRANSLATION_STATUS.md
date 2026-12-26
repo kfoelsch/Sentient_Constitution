@@ -4,9 +4,9 @@ Generated from current English sources and recorded draft coverage. Refresh with
 
 ## At a glance
 
-- Source files: 122 · Complete 18 · Partial 25 · Recheck 0 · No tracked draft 79
-- Current complete draft units: 14801/48488 (30.5%; heading × language); partial 19, stale 1406, invalid 0, missing 32262, other/duplicate 0
-- Files with source or draft reconciliation flags: 22
+- Source files: 122 · Complete 19 · Partial 24 · Recheck 0 · No tracked draft 79
+- Current complete draft units: 14820/48564 (30.5%; heading × language); partial 19, stale 1387, invalid 0, missing 32338, other/duplicate 0
+- Files with source or draft reconciliation flags: 21
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
 
@@ -24,7 +24,7 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 01 · Chapter One: Constitutional Map | 1 | 0 | 0 | 0 | 1 | 0/399 | 0 |
 | 02 · Chapter 02, Part A: Purpose And The Flourishing Aim | 8 | 0 | 0 | 0 | 8 | 0/3154 | 0 |
 | 03 · Chapter Three: Foundational Definitions | 4 | 0 | 0 | 0 | 4 | 0/1330 | 0 |
-| 04 · Chapter Four: Foundational Rights | 14 | 0 | 7 | 0 | 7 | 2698/6992 | 7 |
+| 04 · Chapter Four: Foundational Rights | 14 | 0 | 7 | 0 | 7 | 2698/7068 | 7 |
 | 05 · Chapter Five: System And Institutional Charters | 1 | 0 | 1 | 0 | 0 | 1178/1235 | 1 |
 | 06 · Chapter Six: Functional Independence And Separation Of Duties | 2 | 0 | 1 | 0 | 1 | 342/1330 | 1 |
 | 07 · Chapter Seven: Independent Bodies | 28 | 0 | 1 | 0 | 27 | 551/11666 | 1 |
@@ -37,7 +37,7 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 14 · Chapter Fourteen: Anti-Constitutional Misconduct Designation | 2 | 1 | 1 | 0 | 0 | 1292/1311 | 1 |
 | 16 · Chapter Sixteen: Standards, Routing, And Forum Cases | 3 | 2 | 1 | 0 | 0 | 988/1007 | 1 |
 | 17 · Chapter Seventeen: Forum Families, Escalation, Timely Resolution, And Support | 5 | 2 | 3 | 0 | 0 | 1311/1539 | 3 |
-| 18 · Chapter Eighteen: Assemblies | 2 | 1 | 1 | 0 | 0 | 988/1007 | 1 |
+| 18 · Chapter Eighteen: Assemblies | 2 | 2 | 0 | 0 | 0 | 1007/1007 | 0 |
 | 19 · Chapter Nineteen: Enforcement | 8 | 0 | 0 | 0 | 8 | 0/2717 | 0 |
 | 20 · Chapter Twenty: Constitutional Contract, Legitimacy, Authorization, And Stewardship | 8 | 0 | 0 | 0 | 8 | 0/1786 | 0 |
 | 21 · Chapter Twenty-One: Non-Regression And Substantive Amendment Validity | 2 | 0 | 0 | 0 | 2 | 0/323 | 0 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 779 | 1 | 74 | 1698 | 0 |
-| Bengali (bn) | 779 | 1 | 74 | 1698 | 0 |
-| Spanish (es) | 779 | 1 | 74 | 1698 | 0 |
-| Persian (fa) | 779 | 1 | 74 | 1698 | 0 |
-| French (fr) | 779 | 1 | 74 | 1698 | 0 |
-| Hindi (hi) | 779 | 1 | 74 | 1698 | 0 |
-| Indonesian (id) | 779 | 1 | 74 | 1698 | 0 |
-| Japanese (ja) | 779 | 1 | 74 | 1698 | 0 |
-| Korean (ko) | 779 | 1 | 74 | 1698 | 0 |
-| Marathi (mr) | 779 | 1 | 74 | 1698 | 0 |
-| Portuguese (pt) | 779 | 1 | 74 | 1698 | 0 |
-| Russian (ru) | 779 | 1 | 74 | 1698 | 0 |
-| Tamil (ta) | 779 | 1 | 74 | 1698 | 0 |
-| Telugu (te) | 779 | 1 | 74 | 1698 | 0 |
-| Thai (th) | 779 | 1 | 74 | 1698 | 0 |
-| Turkish (tr) | 779 | 1 | 74 | 1698 | 0 |
-| Urdu (ur) | 779 | 1 | 74 | 1698 | 0 |
-| Vietnamese (vi) | 779 | 1 | 74 | 1698 | 0 |
-| Chinese (zh) | 779 | 1 | 74 | 1698 | 0 |
+| Arabic (ar) | 780 | 1 | 73 | 1702 | 0 |
+| Bengali (bn) | 780 | 1 | 73 | 1702 | 0 |
+| Spanish (es) | 780 | 1 | 73 | 1702 | 0 |
+| Persian (fa) | 780 | 1 | 73 | 1702 | 0 |
+| French (fr) | 780 | 1 | 73 | 1702 | 0 |
+| Hindi (hi) | 780 | 1 | 73 | 1702 | 0 |
+| Indonesian (id) | 780 | 1 | 73 | 1702 | 0 |
+| Japanese (ja) | 780 | 1 | 73 | 1702 | 0 |
+| Korean (ko) | 780 | 1 | 73 | 1702 | 0 |
+| Marathi (mr) | 780 | 1 | 73 | 1702 | 0 |
+| Portuguese (pt) | 780 | 1 | 73 | 1702 | 0 |
+| Russian (ru) | 780 | 1 | 73 | 1702 | 0 |
+| Tamil (ta) | 780 | 1 | 73 | 1702 | 0 |
+| Telugu (te) | 780 | 1 | 73 | 1702 | 0 |
+| Thai (th) | 780 | 1 | 73 | 1702 | 0 |
+| Turkish (tr) | 780 | 1 | 73 | 1702 | 0 |
+| Urdu (ur) | 780 | 1 | 73 | 1702 | 0 |
+| Vietnamese (vi) | 780 | 1 | 73 | 1702 | 0 |
+| Chinese (zh) | 780 | 1 | 73 | 1702 | 0 |
 
 ## Published translations and review
 
@@ -127,8 +127,8 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER FOUR: FOUNDATIONAL RIGHTS](../../core_04.000_rights_part_a.md) | partial · pin changed · 2 unmatched headings | 342/684 | [coverage](2026-12-17/ch04_rights_floor/coverage.json) |
-| [CHAPTER FOUR: FOUNDATIONAL RIGHTS](../../core_04.010_rights_part_b.md) | partial · pin changed | 475/627 | [coverage](2026-12-17/ch04_rights_floor/coverage.json) |
+| [CHAPTER FOUR: FOUNDATIONAL RIGHTS](../../core_04.000_rights_part_a.md) | partial · pin changed · 2 unmatched headings | 342/722 | [coverage](2026-12-17/ch04_rights_floor/coverage.json) |
+| [CHAPTER FOUR: FOUNDATIONAL RIGHTS](../../core_04.010_rights_part_b.md) | partial · pin changed | 475/665 | [coverage](2026-12-17/ch04_rights_floor/coverage.json) |
 | [CHAPTER FOUR: FOUNDATIONAL RIGHTS](../../core_04.020_rights_part_c.md) | partial · pin changed | 437/608 | [coverage](2026-12-17/ch04_rights_floor/coverage.json) |
 | [CHAPTER FOUR: FOUNDATIONAL RIGHTS](../../core_04.030_rights_part_d.md) | partial · pin changed · 2 unmatched headings | 665/836 | [coverage](2026-12-17/ch04_rights_floor/coverage.json) |
 | [CHAPTER FOUR: FOUNDATIONAL RIGHTS](../../core_04.040_rights_part_e.md) | partial · pin changed | 209/418 | [coverage](2026-12-17/ch04_rights_floor/coverage.json) |
@@ -303,7 +303,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER EIGHTEEN: ASSEMBLIES](../../core_18.000_assemblies.md) | partial · pin changed | 513/532 | [coverage](2026-12-26/ch18_assemblies/coverage.json) |
+| [CHAPTER EIGHTEEN: ASSEMBLIES](../../core_18.000_assemblies.md) | complete | 532/532 | [coverage](2026-12-26/ch18_assemblies/coverage.json) |
 | [SUBCORE 18-A: TAXATION](../../subcore_18.010_taxation.md) | complete | 475/475 | [coverage](2026-12-26/ch18a_taxation/coverage.json) |
 
 </details>

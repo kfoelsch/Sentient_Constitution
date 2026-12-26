@@ -1,6 +1,6 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
-<!-- canonical-section-sha256: bb2c801d597c81511a13fddec7430acd3b741fe420ba35947e19b9d29c9dace2 -->
+<!-- source-file-sha256: 23d07f8152a427dec3e2b091e30eac4d6eaa07c67af3885335938ab9c39a39f3 -->
+<!-- canonical-section-sha256: e885be13b696e3d0f5ce39a68d782dd527086fb27e9bacb9bf57f9c4b8dc2cd6 -->
 <!-- source-title: 12. Statistical Process Control in Assemblies -->
 <!-- source-anchor: #12-statistical-process-control-in-assemblies -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -26,6 +26,8 @@
 - **ค่าตอบแทนสมาชิก:** ข้อผิดพลาดตามส่วน 10 (*ค่าตอบแทนสมาชิก*)
 
 **ไม่จัดอันดับสมาชิก:** การวัดตามส่วนนี้ไม่จัดอันดับ ให้รางวัล หรือตำหนิสมาชิกแต่ละคน และวิธีลงคะแนนของสมาชิกไม่ใช่ตัววัดเด็ดขาด
+
+ส่งสัญญาณไปยังหน่วยงานที่ดำเนินการได้ตาม [ซับคอร์ 2-A §6 การอ่านค่าที่วัด](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures) รูปแบบที่ไม่มีใครอธิบายหรือแก้ไขได้จะกลายเป็นคำขอวิจัยตาม [ซับคอร์ 2-A §9 การเปลี่ยนรูปแบบเป็นการวิจัย](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research) สำหรับสภา คำถามที่ควรถามรวมถึงเหตุใดหน้าที่บางอย่างจึงสำเร็จล่าช้า และวิธีเตรียมการตัดสินใจแบบใดนำไปสู่กฎหมายที่ทำงานได้ตามเจตนา
 
 **เหตุความปลอดภัย:** แต่ละสภาติดตามเหตุต่อไปนี้ด้วย โดยนับเหตุเกือบเกิดควบคู่กับเหตุจริง
 

@@ -1,6 +1,6 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
-<!-- canonical-section-sha256: bb2c801d597c81511a13fddec7430acd3b741fe420ba35947e19b9d29c9dace2 -->
+<!-- source-file-sha256: 23d07f8152a427dec3e2b091e30eac4d6eaa07c67af3885335938ab9c39a39f3 -->
+<!-- canonical-section-sha256: e885be13b696e3d0f5ce39a68d782dd527086fb27e9bacb9bf57f9c4b8dc2cd6 -->
 <!-- source-title: 12. Statistical Process Control in Assemblies -->
 <!-- source-anchor: #12-statistical-process-control-in-assemblies -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -26,6 +26,8 @@
 - **أجور الأعضاء:** أخطاء أجور الأعضاء وفق §10 (*أجور الأعضاء*).
 
 **ليس ترتيباً للأعضاء:** لا يرتب أي مقياس بموجب هذا القسم عضواً فردياً أو يكافئه أو يلومه، ولا يكون تصويت الأعضاء مقياساً قط.
+
+تُحال الإشارة إلى المكاتب القادرة على التصرف بشأنها، وفق [المتن الفرعي 2-A قراءة المقاييس §6](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). ويصبح النمط الذي لا يستطيع أحد تفسيره أو إصلاحه طلب بحث وفق [المتن الفرعي 2-A تحويل الأنماط إلى بحث §9](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). وفي المجالس، تشمل الأسئلة الجديرة بالطرح أسباب تأخر أداء بعض الواجبات، وطرائق إعداد القرار التي تؤدي إلى قوانين تعمل كما أُريد لها.
 
 **الحوادث الأمنية:** يراقب كل مجلس هذه الحوادث أيضاً ويحصي الحالات التي كادت تقع إلى جانب الحوادث:
 

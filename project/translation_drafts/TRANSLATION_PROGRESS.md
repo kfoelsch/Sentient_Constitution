@@ -28,7 +28,7 @@ Subcore 12-B protective containment and stasis is fully drafted in [Subcore 12-B
 
 Subcore 12-C consequence orders and dissolution is fully drafted in [Subcore 12-C consequence orders and dissolution](2026-12-25/ch12c_consequence_orders_dissolution/README.md).
 
-Chapter Eighteen assemblies is fully drafted in [Chapter Eighteen assemblies](2026-12-26/ch18_assemblies/README.md).
+Chapter Eighteen assemblies is fully drafted in [Chapter Eighteen assemblies](2026-12-26/ch18_assemblies/README.md). Section 12 was refreshed in all 19 languages against the current revision, including signal routing and research requests. Drafts remain unreviewed and unpublished.
 
 Subcore 18-A taxation is fully drafted in [Subcore 18-A taxation](2026-12-26/ch18a_taxation/README.md).
 

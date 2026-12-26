@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
-<!-- canonical-section-sha256: bb2c801d597c81511a13fddec7430acd3b741fe420ba35947e19b9d29c9dace2 -->
+<!-- source-file-sha256: 23d07f8152a427dec3e2b091e30eac4d6eaa07c67af3885335938ab9c39a39f3 -->
+<!-- canonical-section-sha256: e885be13b696e3d0f5ce39a68d782dd527086fb27e9bacb9bf57f9c4b8dc2cd6 -->
 <!-- source-title: 12. Statistical Process Control in Assemblies -->
 <!-- source-anchor: #12-statistical-process-control-in-assemblies -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -26,6 +26,8 @@ Cada asamblea aplica [Subnúcleo 2-A — Seguimiento y control estadístico de p
 - **Remuneración:** errores en la paga de miembros según §10 (*Remuneración de los miembros*).
 
 **Sin clasificación de miembros:** ninguna medida de esta sección clasifica, recompensa o culpa a un miembro individual, y cómo votan jamás es una medida.
+
+Una señal se envía a las oficinas que pueden actuar sobre ella, según [Subnúcleo 2-A §6 Lectura de las medidas](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). Un patrón que nadie puede explicar o corregir se convierte en una solicitud de investigación según [Subnúcleo 2-A §9 Conversión de patrones en investigación](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). En las asambleas, vale la pena preguntar por qué algunos deberes se cumplen tarde y qué formas de preparar una decisión conducen a leyes que funcionan como se pretendía.
 
 **Incidentes de seguridad:** cada asamblea también vigila estos incidentes, contando los casi incidentes junto a ellos:
 
