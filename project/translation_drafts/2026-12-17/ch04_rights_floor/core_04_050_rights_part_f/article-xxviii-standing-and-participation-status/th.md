@@ -1,6 +1,6 @@
 <!-- locale: th -->
 <!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
-<!-- canonical-section-sha256: f7e40a7efa6a7c5d849129fd7dd9d2cb868f90cfa8bf915da21bbeaa48895e23 -->
+<!-- canonical-section-sha256: 38380419e2acc79f173148473dc505e09a52c83e2a7f0c7be32a7d4199aab1d1 -->
 <!-- source-title: Article XXVIII: Standing and Participation Status -->
 <!-- source-anchor: #article-xxviii-standing-and-participation-status -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -41,7 +41,7 @@
 [§](core_00.000_preamble.md#two-constitutional-aims)
 
 - ความรุ่งเรือง ผู้มีความรู้สึกถือและโต้แย้งคุณสมบัติบทบาทผ่านช่องทางที่ถูกต้อง หลากหลาย และตรวจสอบได้ บันทึก ผล และการล็อกไม่แทนศักดิ์ศรี เกณฑ์สิทธิ หรือสถานะผู้มีส่วนได้เสีย ช่องทางอิงหลักฐานปัจจุบันที่สังเกตและโต้แย้งได้ ไม่ใช่เพียงตราสินค้า ขนาด หรือชื่อเสียงเดิม [P-S6.1](definitions/collective_choice_and_association.md#defp-s61-stakeholder)
-- ความต่อเนื่อง กฎสถานะต้องทบทวนได้ ได้สัดส่วน และคืนได้เมื่อแก้ไข ห้ามกลายเป็นการตัดเสียงรัฐธรรมนูญพื้นฐานถาวร ยกเว้นการกำหนดความประพฤติขัดรัฐธรรมนูญบทที่สิบสี่และ 20 §6.1 ที่ระงับเสียงนั้นจนชดใช้ครบ [A3.11](definitions/standing.md#defa311-standing-lock) [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- ความต่อเนื่อง กฎสถานะต้องทบทวนได้ ได้สัดส่วน และคืนได้เมื่อแก้ไข ห้ามกลายเป็นการตัดเสียงรัฐธรรมนูญพื้นฐานถาวร ยกเว้นการกำหนดความประพฤติขัดรัฐธรรมนูญบทที่สิบสี่และ 20 §6.1 ที่ระงับเสียงนั้นจนชดใช้ครบ [A3.11](definitions/standing.md#defa311-standing-lock) [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 
 [§](core_00.000_preamble.md#constitutional-tetrad) · [§](core_00.000_preamble.md#material-stake)
 

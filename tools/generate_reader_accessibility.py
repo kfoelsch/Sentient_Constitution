@@ -67,7 +67,7 @@ FEATURED_QUERIES: tuple[tuple[str, str, str], ...] = (
     ("certification", "definitions/system_certification.md", "defc-s81-system-alignment-certification"),
     ("Contestability", "definitions/accountability_and_redress.md", "defa-s17-contestability"),
     ("Auditability", "definitions/transparency_and_audit.md", "defo11-auditability"),
-    ("independent review", "core_16.000_forum.md", "chapter-sixteen-standards-routing-and-forum-cases"),
+    ("independent review", "core_15.000_forum.md", "chapter-fifteen-standards-routing-and-forum-cases"),
 )
 
 SPINE_ITEMS: tuple[tuple[str, str, str], ...] = (
@@ -131,7 +131,7 @@ def render_rights_sheet(rows: list[dict], edition: str, effective: str) -> str:
         "",
         f"Corpus edition: `{edition}` · effective **{effective}**",
         "",
-        "> **Reader guidance (non-operative).** One sentence per Article from the source *In plain terms* gloss, plus one link to the authentic span. This page copies **nothing else**. It cannot add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Twenty-Three](../../core_23.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)).",
+        "> **Reader guidance (non-operative).** One sentence per Article from the source *In plain terms* gloss, plus one link to the authentic span. This page copies **nothing else**. It cannot add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Twenty-Two](../../core_22.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)).",
         "",
         f"Coverage: **{glossed}** of **{len(rows)}** Article headings carry a gloss.",
         "",

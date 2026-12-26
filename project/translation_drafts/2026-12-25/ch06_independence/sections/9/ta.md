@@ -1,6 +1,6 @@
 <!-- locale: ta -->
 <!-- source-file-sha256: 98d8ee26b96fa0925607c6109c8a1fd87e67d37e6685cd93db6e244364c81778 -->
-<!-- canonical-section-sha256: 645f0ce578a4dddf051cf5bc2cf5d264dbdd2a9a0a2ab4fc6b10753f86787091 -->
+<!-- canonical-section-sha256: b527f769d2dd92470028e69b4febce9dbc6a6e5e63adc6953a281ae7e81157e9 -->
 <!-- source-title: 9. Act Records and Attributable Handoffs -->
 <!-- source-anchor: #9-act-records-and-attributable-handoffs -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -18,7 +18,7 @@
   - [பொறுப்புக் கூறக்கூடிய செயல்](definitions/accountability_and_redress.md#defa-s12-attributable-action);
   - [கூறப்பட்ட பொறுப்பின் நேர்மை](definitions/accountability_and_redress.md#defa-s13-attribution-integrity);
   - [பதிவின் ஒருமைப்பாடு](definitions/accountability_and_redress.md#defa-s118-record-integrity).
-- பிந்தைய பயன்பாடுகள்: [CS-20.305 §10 ஆய்வு செய்யக்கூடிய பொறுப்புக் கூறத்தக்க செயல்](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action); [S6-A §6 — பகிரப்பட்ட இருக்கை விதிகள்](subcore_06.010_constitutional_lanes.md#ci-46-shared-seat-rules); §9; [`materially_binding_act_record.schema.json`](implementation/schemas/materially_binding_act_record.schema.json) (*இயந்திரத்தால் சரிபார்க்கக்கூடிய அடிப்படை வடிவம், செயல்முறை ஆதரவு, இரண்டாம் வரையறை அல்ல*).
+- பிந்தைய பயன்பாடுகள்: [CS-19.305 §10 ஆய்வு செய்யக்கூடிய பொறுப்புக் கூறத்தக்க செயல்](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action); [S6-A §6 — பகிரப்பட்ட இருக்கை விதிகள்](subcore_06.010_constitutional_lanes.md#ci-46-shared-seat-rules); §9; [`materially_binding_act_record.schema.json`](implementation/schemas/materially_binding_act_record.schema.json) (*இயந்திரத்தால் சரிபார்க்கக்கூடிய அடிப்படை வடிவம், செயல்முறை ஆதரவு, இரண்டாம் வரையறை அல்ல*).
 - உடன் படிக்கவும்: [§5 தவறான இருக்கைக்கான வழிமாற்றம்](#5-wrong-seat-routing); [S3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
 </details>
 

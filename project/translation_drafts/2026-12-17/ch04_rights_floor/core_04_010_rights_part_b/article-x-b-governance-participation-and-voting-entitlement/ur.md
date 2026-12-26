@@ -1,6 +1,6 @@
 <!-- locale: ur -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 615df6d405441b9e68f7037efb3bbf2db7fd416dba3bd03c4a3bbb32c9a925b7 -->
+<!-- canonical-section-sha256: a898923932c144356064cf378dbceeab69cc5c371ada4db0c865b1be629d2a62 -->
 <!-- source-title: Article X-B: Governance Participation and Voting Entitlement -->
 <!-- source-anchor: #article-x-b-governance-participation-and-voting-entitlement -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 
 - بالادست اصول: [باب اول §7 آزادی](core_02.000_values_principles.md#7-freedom-bounded-agency)، [باب اول §12.1.5 حقوق کے تصادم کا طریقۂ کار](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test)، اور [§20 مربوط اطلاق](core_02.050_governance_incentive_application.md#20-integrated-application)۔
 
-- [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 </details>
 
 <details>
@@ -30,9 +30,9 @@
 
 یہ آرٹیکل دو امور بیان کرتا ہے: ووٹ کون دے سکتا ہے اور بنیادی ترین سوالات پر ووٹوں کی مساوات کا اصول۔
 
-- **ووٹ دینے کا حق:** ذی شعوروں کو **حکمرانی کے ووٹ** اور دیگر **پابند اجتماعی انتخاب** میں ووٹ دینے کا حق ہے جو طے کرتے ہیں کہ اختیار کیسے دیا جائے۔ تفصیل [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility) میں ہے۔
+- **ووٹ دینے کا حق:** ذی شعوروں کو **حکمرانی کے ووٹ** اور دیگر **پابند اجتماعی انتخاب** میں ووٹ دینے کا حق ہے جو طے کرتے ہیں کہ اختیار کیسے دیا جائے۔ تفصیل [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility) میں ہے۔
   - **کون ووٹ دے سکتا ہے:** شائع شدہ اہلیتی معیار پورا کرنے والا ہر فرد ووٹ دے سکتا ہے۔ واحد استثنا [اہلیت کا تالا](definitions/standing.md#defa311-standing-lock) ہے جو خاص طور پر حکمرانی کے ووٹ کو روکے، اور **آرٹیکل XXVIII-F** (*خلاف ورزیاں اور حیثیت کے قفل*) اور **آرٹیکل XXVIII-G** (*رائے دہی اور خصوصی قفل*) کے تحت لاگو ہو۔
-  - برادری میں مسلسل ایک سال رہنے کے بعد صاحبِ احساس ہستی ووٹر بن جاتی ہے۔ عمر، مادی بنیاد یا اصل سے قطع نظر مدت سب کے لیے یکساں ہے اور کسی دوسرے حق میں تاخیر نہیں کرتی۔ [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility).
+  - برادری میں مسلسل ایک سال رہنے کے بعد صاحبِ احساس ہستی ووٹر بن جاتی ہے۔ عمر، مادی بنیاد یا اصل سے قطع نظر مدت سب کے لیے یکساں ہے اور کسی دوسرے حق میں تاخیر نہیں کرتی۔ [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility).
   - **فریقِ متاثرہ کی رائے سے مختلف:** یہ ووٹ کسی پہلے سے قائم نظام کے انتظام میں فریقِ متاثرہ کی رائے سے الگ ہے، جس کا احاطہ [**آرٹیکل X-C**](#article-x-c-stakeholder-role-and-participation-rights) (*فریقِ متاثرہ کردار اور شرکت کے حقوق*) کرتا ہے۔ ایک پر تالا دوسرے کو نہیں روکتا۔
   - **مقامی قواعد:** اختیار دینے کا ہر اختیار کنندہ کا اپنا ریکارڈ شدہ عمل (اس کا [دستاویزی جواز کا طریقۂ کار](definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism)) اور اس کے نامزد مالکان کے طے کردہ اضافی معیار اس حق کے ساتھ لاگو ہوتے ہیں۔ وہ اس حق کو محدود نہیں کر سکتے۔
 - **اہم ترین سوالات پر برابر ووٹ:** بعض فیصلے بنیادیں طے کرتے ہیں — حکمرانی کا اختیار کس کے پاس ہو، وہ جائز طور پر کیسے دیا جائے، اور اس کا دائرہ و دیرپا شرائط کیا ہوں۔ **باب پنجم** انہیں [بنیادی آئینی انتخاب](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) کہتا ہے۔ ان فیصلوں پر **سیاسی مساوات کی کم از کم بنیاد** لاگو ہے:

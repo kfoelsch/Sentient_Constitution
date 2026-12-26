@@ -1,6 +1,6 @@
 <!-- locale: ru -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 80f882366e7af8e54a02dc214412e200f01d8361a2a23592b048faf02b530c82 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: a9141b548310f3d3a1717c259f5b89dfd87f1df34169f0b35e520f1e18589fdf -->
 <!-- source-title: 4.7 Forum Boundary -->
 <!-- source-anchor: #47-forum-boundary -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -14,14 +14,14 @@
 
 Раздел определяет один вопрос: как работа форума достигает Реестра. Остальные шаги принадлежат указанным владельцам в таком порядке:
 
-1. Подаётся спор, форум хранит **запись дела форума**, не являющуюся Реестром статуса. Владелец: [Глава Шестнадцать §5 Дела форумов: приём, места, записи и оспаривания](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests); см. также [§4.7.1 Запись дела форума](#471-forum-case-record).
+1. Подаётся спор, форум хранит **запись дела форума**, не являющуюся Реестром статуса. Владелец: [Глава Пятнадцать §5 Дела форумов: приём, места, записи и оспаривания](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests); см. также [§4.7.1 Запись дела форума](#471-forum-case-record).
 2. Форум проверяет факты по [Подкорпуса 3-A–3-C](subcore_03.010_definition_structure.md).
 3. Проверенные выводы проходят контроль. Владелец: [§4.5 Контроль проверенных данных](#45-verified-input-gate).
 4. Назначенный уполномоченный, в том числе форум, открывает, обновляет, исправляет Реестр или откладывает неверную запись при оспаривании. Владельцы: [§6.1 Минимальное содержание записи](#61-minimum-record-contents) по содержанию и [§7 Хранение записи и полномочия открытия](#7-record-custody-and-opening-authority) по полномочиям.
 5. Реестр содержит только проверенные факты, затем Вопрос 2 измеряет их. Владельцы: [§4.6 Граница этапов](#46-stage-boundary) и [Подкорпус 10-D §3 Вопрос 2 — Насколько хорошим или плохим это было?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it).
 6. Эффект статуса, если он есть, следует по [Подкорпус 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows), отвечающему за эти эффекты.
 
-Семейства форумов по [Глава Шестнадцать](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) **надзирают** за прохождением конкретных споров. По [Глава Семнадцать §5 Своевременное разрешение, уровни существенности и меры против задержек](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) и [Статья XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Своевременное разрешение и порог против задержек*) они обеспечивают:
+Семейства форумов по [Глава Пятнадцать](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) **надзирают** за прохождением конкретных споров. По [Глава Шестнадцать §5 Своевременное разрешение, уровни существенности и меры против задержек](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) и [Статья XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Своевременное разрешение и порог против задержек*) они обеспечивают:
 
 - **Оспаривание и проверка:**
   - доступное оспаривание;

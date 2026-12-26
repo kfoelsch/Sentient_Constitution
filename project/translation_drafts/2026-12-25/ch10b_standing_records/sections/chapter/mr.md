@@ -1,6 +1,6 @@
 <!-- locale: mr -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 0c1ff0d394dd110732e2a5a0dcfcf96a11ad45acefc6bf2c9f4c0e79efa0763f -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: d955fcdd77d8cf935bafc6978548020f43d6593f6b0b79b2304363bdae3810cc -->
 <!-- source-title: SUBCORE 10-B: STANDING RECORDS — QUESTION 1, WHAT HAPPENED -->
 <!-- source-anchor: #subcore-10-b-standing-records--question-1-what-happened -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -48,7 +48,7 @@
     - **प्रक्रिया व मंच:**
       - [उपप्रकरण 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) (*प्रश्न २, LEQU आधार, मापन परिमाणे, मार्ग वर्णने, स्थान व्याकरण, घटनात्मक इनपुट, LEQU मापनपट्टी, मानक योगदान मापे, उदाहरणे व प्रश्न ३ कडे हस्तांतरण*);
       - [चौदावे प्रकरण](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*केवळ निर्धारण, प्रश्न २ मापन पुन्हा उघडत नाही*);
-      - [सोळावे प्रकरण](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*मंच देखरेख व मार्गनिर्देशन*);
+      - [पंधरावे प्रकरण](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*मंच देखरेख व मार्गनिर्देशन*);
     - **न्याय अनुच्छेद:**
       - [अनुच्छेद XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*न्याय मर्यादा*);
       - [अनुच्छेद XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*वेळेत निराकरण*).

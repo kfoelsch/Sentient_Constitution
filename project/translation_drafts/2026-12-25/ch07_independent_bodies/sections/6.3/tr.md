@@ -1,6 +1,6 @@
 <!-- locale: tr -->
 <!-- source-file-sha256: 9afd6b9242c04da1b47bbc495a89a8182bc279127cc66e6f36f213d09c10ed8d -->
-<!-- canonical-section-sha256: 7220368544a367a3fb7d85066f51511d9185d3effd75543a0925c2ebe80b606d -->
+<!-- canonical-section-sha256: 0f88ed46742ff64c4470c8b143a417e82952a408017989ecdab3ab716c8b3dc4 -->
 <!-- source-title: 6.3 Open Work and Corrections -->
 <!-- source-anchor: #63-open-work-and-corrections -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -9,7 +9,7 @@
 
 *Yalın anlatımla: Organ çalışmasının dayanağını yayımlar, önceki sürümü görünür bırakarak hataları açıkça düzeltir ve her yıl geçmiş çalışmalarının sonuçlarla ne ölçüde örtüştüğünü gösterir.*
 
-Başkaları Bağımsız Organın çalışmasını denetleyebilir ve hataları açıkça düzeltilir ([Alt çekirdek 20-A §3.2 Kamu Kurumları: Açık Dayanak, Kamusal Yanıt ve Geçmiş Performans](subcore_20.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record) kapsamındaki kamu kurumu tabanı uygulanır):
+Başkaları Bağımsız Organın çalışmasını denetleyebilir ve hataları açıkça düzeltilir ([Alt çekirdek 19-A §3.2 Kamu Kurumları: Açık Dayanak, Kamusal Yanıt ve Geçmiş Performans](subcore_19.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record) kapsamındaki kamu kurumu tabanı uygulanır):
 
 - **Dayanak, yanıt ve geçmiş performans:**
   - **Dayanağıyla yayımlama:** her sonuç, bulgu, derecelendirme veya açıklama, [§6.1 Bilginin İşlenmesi ve Mahremiyet](#61-information-handling-and-privacy) hükümlerine tabi olarak dayandığı kanıtlar, veriler, yöntemler, varsayımlar ve belirsizlikle yayımlanır. Kamuya açılamayanlara [§6.1 Bilginin İşlenmesi ve Mahremiyet](#61-information-handling-and-privacy) içindeki *Gizli ama denetlenebilir* uygulanır;

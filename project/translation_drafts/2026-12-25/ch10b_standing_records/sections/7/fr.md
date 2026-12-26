@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 5db5d6afd71815375ea3b1e0aa84709f4d77442a04b82dd11707ed62637ebc76 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: 510c8e147dd75d64fdbf5447182895a0d10263efe0a0dacf13c04936a7b57a07 -->
 <!-- source-title: 7. Record Custody and Opening Authority -->
 <!-- source-anchor: #7-record-custody-and-opening-authority -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -38,10 +38,10 @@
     - [Sous-noyau 6-A §7 Catalogue des sièges — archétypes de rôles et limites opérationnelles](subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries) — les quatre sièges du registre comme types 1–4, avec règle du mauvais siège.
   - **Enquête et secours :**
     - [Sous-noyau 6-A §9 Aucune auto-enquête](subcore_06.010_constitutional_lanes.md#9-no-self-investigation) et
-    - **CF-16.435 §9** (*Registres, renvois et voies de secours*) pour transmettre les constats vérifiés ;
-    - [Sous-noyau 16-A — §6 Limites de compétence initiale par défaut](subcore_16.010_forum_intake_default_venue.md#6-lead-default-limits) (S16-A §7) (*secours contre l’auto-jugement*) ;
+    - **CF-15.435 §9** (*Registres, renvois et voies de secours*) pour transmettre les constats vérifiés ;
+    - [Sous-noyau 15-A — §6 Limites de compétence initiale par défaut](subcore_15.010_forum_intake_default_venue.md#6-lead-default-limits) (S15-A §7) (*secours contre l’auto-jugement*) ;
   - **Intendance :**
-    - [CS-20.305 §10 Action attribuable inspectable](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) (*qui a autorisé ; le journal n’est pas le Registre de statut*) ;
+    - [CS-19.305 §10 Action attribuable inspectable](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) (*qui a autorisé ; le journal n’est pas le Registre de statut*) ;
     - [Chapitre Deux §16.5](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) (2.040 §16.5) (*arrêter, refuser, documenter, transmettre*).
 - En aval : [§8](#8-handling-a-standing-record) (*travail des titulaires une fois la garde réglée*) ; [Sous-noyau 10-D §3 Question 2 mesure seulement les Registres inscrits selon cette section et §8](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it) ; [Sous-noyau 10-F Intégration du statut](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*effets de Question 3 traçables à un registre attribué*).
 

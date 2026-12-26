@@ -11,7 +11,7 @@
 <summary><strong>Traçabilité</strong></summary>
 
 - Upstream: Principles: [§7.1 Discipline des limitations](core_02.000_values_principles.md#71-limitation-discipline) and [§12.1.3 Proportionnalité](core_02.020_interaction_interpretation.md#1213-proportionality).
-- Read with: [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIX-B** (*Restriction Floors*), and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIX-B** (*Restriction Floors*), and **Chapter Sixteen §5.1** (*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -36,6 +36,6 @@ Les restrictions de circulation, migration ou refuge respectent au chapitre deux
 
 - **Le statut n’est pas une frontière :** XXVIII régit par statut, obstacles et habilitations de compétence et verrous l’accès aux parcours conditionnels. Un risque vérifié peut justifier une séparation de lieux, réseaux ou personnes précis selon le chapitre douze §4.1. Aucun registre, effet ou verrou de statut ou de séparation ne limite à lui seul circulation, migration, refuge, portabilité, sortie ou droit de ne pas être apatride. La séparation ne doit devenir ni exil général, refus de refuge, apatridie, confinement ou enfermement systémique, ni remplacer la justice individuelle. Un verrou seul n’autorise jamais prison, détention ou restriction de liberté. Les deux processus peuvent coexister si chacun satisfait aux exigences du chapitre douze §3.2 et du présent article. [Limites de séparation](core_12.000_violation_consequences.md#415-separation-limits) · [Verrous généraux de statut](core_12.000_violation_consequences.md#32-prevention--general-standing-locks)
 
-- **Urgence :** Le chapitre dix-sept §5.1 impose durée limitée, fondement individuel, examen proportionné et restauration. Des motifs généraux de sécurité frontalière ou de capacité ne justifient pas une restriction durable. Nécessité et proportionnalité doivent être démontrées et consignées indépendamment.
+- **Urgence :** Le chapitre seize §5.1 impose durée limitée, fondement individuel, examen proportionné et restauration. Des motifs généraux de sécurité frontalière ou de capacité ne justifient pas une restriction durable. Nécessité et proportionnalité doivent être démontrées et consignées indépendamment.
 
 - **Aucun refus indirect :** Les mécanismes bureaucratiques, administratifs ou d’allocation sont jugés sur leurs effets réels. Sont contraires les délais visant à épuiser, l’exclusion par titres contraire à la non-exclusion des êtres sensibles et l’orientation vers des services non équivalents. [Non-exclusion des êtres sensibles](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)

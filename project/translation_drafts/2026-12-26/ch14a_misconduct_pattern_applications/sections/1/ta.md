@@ -1,6 +1,6 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 8f44f383e31992ba6ade8603ad7e250755f6c524fe58660a3aa6ef2c2430238f -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 587a98a7ea078abb0cea9fec76c99314a877d3bec43401d583ec1619101f8c46 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -23,7 +23,7 @@
 **பங்கு:** மீறல் அச்சின் இடங்கள் 7, 8 அல்லது 9 க்கான இறுதி ACMD இன் உரிமையாளரான பதினான்காம் அத்தியாயத்துடன் இக்கோப்பு கூட்டுரிமை கொண்டது.
 
 - ACMD அளவுகோல்களும் பாதுகாப்புகளும் பதினான்காம் அத்தியாயத்திலிருந்து நிலையானவையாகப் பெறப்படுகின்றன.
-- இறுதி ACMD க்குப் பின் [துணைப்பிரிவு 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) நிலை விளைவை ஒருங்கிணைக்கிறது, [பதினாறாம் அத்தியாயம்](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) வழக்கை வழிநடத்தி மன்றத்தைச் சான்றளிக்கிறது.
+- இறுதி ACMD க்குப் பின் [துணைப்பிரிவு 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) நிலை விளைவை ஒருங்கிணைக்கிறது, [பதினைந்தாம் அத்தியாயம்](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) வழக்கை வழிநடத்தி மன்றத்தைச் சான்றளிக்கிறது.
 
 **வரம்பு:** இக்கோப்பு பெயரிடப்பட்ட முறைகளை உள்ளடக்குகிறது.
 

@@ -1,5 +1,5 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: ea0ca0b79dfa47394eda875aa282c7e9e457e98ac85f36c69b6e38b8ea17ac8c -->
+<!-- source-file-sha256: b490b6dd860c73c0e127655e13b1c8c8f4dbb6d538b1011ab719b62659459dac -->
 <!-- canonical-section-sha256: 2fd2cd2282e5cd330c61e52127ffb15c9df85421aca9534bde5e3bdd06eb33c6 -->
 <!-- source-title: 4.2 Contribution Magnitude-Input and Violation Severity-Input Dimensions -->
 <!-- source-anchor: #42-contribution-magnitude-input-and-violation-severity-input-dimensions -->

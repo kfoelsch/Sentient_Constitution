@@ -11,9 +11,9 @@
     - **یہ دفاع نہیں:** تصدیقی معاملے کا درجہ اصولاً اس کی جماعت کے مطابق ہوتا ہے۔
   - **دائرۂ کار سے باہر:**
     - نظام یا ادارے کی جماعت بذاتِ خود، جس کا الگ مقام ہے؛ یا
-    - ہر درجے کے اعداد و شمار، جنہیں [ذیلی کور 17-B §3 مرحلہ وار اہداف اور بالائی حدود](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) بیان کرتا ہے — وہ اس اندراج کے بجائے اپنے مخصوص مقامات کے تحت آتے ہیں۔
+    - ہر درجے کے اعداد و شمار، جنہیں [ذیلی کور 16-B §3 مرحلہ وار اہداف اور بالائی حدود](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) بیان کرتا ہے — وہ اس اندراج کے بجائے اپنے مخصوص مقامات کے تحت آتے ہیں۔
   - **انحصار:** [مادی اہمیت](materiality_and_scrutiny.md#defo-s16-materiality)۔
-  - درجات [باب سترہ §5 بروقت حل، مادی اہمیت کے درجات، اور تاخیر مخالف نظم](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) میں بیان ہیں؛ یہ اندراج صرف باب تین کا مفہوم ہے۔
+  - درجات [باب سولہ §5 بروقت حل، مادی اہمیت کے درجات، اور تاخیر مخالف نظم](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) میں بیان ہیں؛ یہ اندراج صرف باب تین کا مفہوم ہے۔
 <a id="materiality-tier-a"></a>
 - **پیمائش اور جائزہ کیسے لیا جائے**
   - **بنیادی پیمائشی خاندان:** [تسلسل کا پیمائشی خاندان](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *کیا ذی شعور ہستیاں اور نظام ماحولیاتی طور پر، قابلِ اعتماد انداز میں، اور ناکامی کے باوجود قائم رہ سکتے ہیں؟*

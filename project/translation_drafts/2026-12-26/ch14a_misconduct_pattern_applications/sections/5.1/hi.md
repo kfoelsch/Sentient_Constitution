@@ -1,6 +1,6 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: b27a86fc531178d4cd0123f00bab898b5505d09382162dd3ea7af0913c936131 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 15869295d3775b173de2718cc24f993ff12980fe6c46dfc9a4e21a22434d9ce8 -->
 <!-- source-title: 5.1 Bribery and Improper Benefit Exchange -->
 <!-- source-anchor: #51-bribery-and-improper-benefit-exchange -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
 
 - ऊपरी पाठ: [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*मानदंड समूह*); [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*उल्लंघन अक्ष स्तर 7–9 पदनाम*); [§7](core_14.000_misconduct_designation.md#7-due-process-safeguards-remedy-and-prevention) (*न्यायोचित प्रक्रिया सुरक्षा, उपचार और रोकथाम*)।
-- सत्यनिष्ठा और शासन संदर्भ: जहाँ अध्याय चौदह का अंतिम पदनाम मुख्य हित है वहाँ सत्यनिष्ठा परिवार मार्गनिर्देशन के लिए [अध्याय सोलह](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000); जहाँ शासी अधिकार, चयन या संरक्षक वैधता सारगत रूप से विकृत हो वहाँ [अध्याय बीस](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000)।
+- सत्यनिष्ठा और शासन संदर्भ: जहाँ अध्याय चौदह का अंतिम पदनाम मुख्य हित है वहाँ सत्यनिष्ठा परिवार मार्गनिर्देशन के लिए [अध्याय पंद्रह](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000); जहाँ शासी अधिकार, चयन या संरक्षक वैधता सारगत रूप से विकृत हो वहाँ [अध्याय उन्नीस](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000)।
 - इसके साथ पढ़ें:
   - **जवाबदेही और लेखापरीक्षा:**
     - [जवाबदेही](definitions/apex_accountability_leg.md#accountability),
@@ -23,7 +23,7 @@
   - **निष्पक्षता और कब्जा:**
     - [प्रक्रियागत निष्पक्षता](definitions/community_and_fairness.md#defp-s31-procedural-fairness), और
     - [प्रणाली पर कब्जा](definitions/capture_and_resistance.md#defc-s102-system-capture)।
-- कार्यान्वयन संदर्भ: सारगत रूप से प्रासंगिक होने पर अंगीकृत [CJS-3.110 §6 — सत्यनिष्ठा आश्वासन और लचीलापन संचालन](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) भ्रष्टाचार और अनुचित प्रभाव विरोधी लेखापरीक्षण-योग्यता नियंत्रण तथा अंगीकृत **[CS-20.305 — महत्वपूर्ण प्रणाली संरक्षण](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) और [CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*संसाधन आवंटन और वित्तपोषण संरक्षण*) के प्रोत्साहन शासन और वित्तपोषण संरक्षण नियंत्रण।
+- कार्यान्वयन संदर्भ: सारगत रूप से प्रासंगिक होने पर अंगीकृत [CJS-3.110 §6 — सत्यनिष्ठा आश्वासन और लचीलापन संचालन](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) भ्रष्टाचार और अनुचित प्रभाव विरोधी लेखापरीक्षण-योग्यता नियंत्रण तथा अंगीकृत **[CS-19.305 — महत्वपूर्ण प्रणाली संरक्षण](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) और [CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*संसाधन आवंटन और वित्तपोषण संरक्षण*) के प्रोत्साहन शासन और वित्तपोषण संरक्षण नियंत्रण।
 
 </details>
 

@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 88713d4afdb038ccb3fa8f80d7d2a4cd246fbf05f1910e77ae9efc4e36eead35 -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
+<!-- canonical-section-sha256: f588dc529b91fe29fe987939831f64b774939627cf97fd75277c5eb409f2b650 -->
 <!-- source-title: Article XXXIII-H: Anti-Constitutional Use of Property and Resources -->
 <!-- source-anchor: #article-xxxiii-h-anti-constitutional-use-of-property-and-resources -->
 <!-- translation-status: AI-assisted, unreviewed -->

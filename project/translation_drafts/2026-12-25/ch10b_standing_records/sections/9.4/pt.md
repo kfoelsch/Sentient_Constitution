@@ -1,6 +1,6 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 0f913da07a9f9f06ed769c4f8df9481cb73f7ae2391829f70a9285be0a367ab8 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: 4f1bf8b0bbfe13ca4bb3a83166a979f17160fdb68442de1f0ec750bec863873e -->
 <!-- source-title: 9.4 Backup Record Custodian -->
 <!-- source-anchor: #94-backup-record-custodian -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,9 +10,9 @@
 
 *Se uma Parte não tem custodiante sem conflito, alguém externo deve guardar o Registro. O **Custodiante de Reserva** o insere e guarda após autorização. Não verifica fatos, tarefa da Autoridade de Reserva ou outra autoridade de abertura, nem ouve contestações. Se demora, o Registro vai a fórum que o guarda ou nomeia custodiante.*
 
-Esta subseção implementa sem restringir [Subnúcleo 10-B §7 Custódia e autoridade de abertura do registro](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (*Custodiante do Registro*; *Custodiante em conflito num único Registro*; *Sem autocustódia*) e [Capítulo Cinco §6 Mapa de Funções da Carta e custódia de Registros](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody). Segue o modelo de [§9.3 Autoridade de Reserva do Registro](#93-backup-record-authority). Fica fora da triagem (**CF-16.415 §4** (*Órgão de Triagem de Entrada*)), registradores ([§9.1 Registradores institucionais e locais](#91-institutional-and-local-registrars), [§9.2 Registrador de integridade](#92-integrity-registrar)), painéis de mérito e Autoridade de Reserva.
+Esta subseção implementa sem restringir [Subnúcleo 10-B §7 Custódia e autoridade de abertura do registro](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (*Custodiante do Registro*; *Custodiante em conflito num único Registro*; *Sem autocustódia*) e [Capítulo Cinco §6 Mapa de Funções da Carta e custódia de Registros](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody). Segue o modelo de [§9.3 Autoridade de Reserva do Registro](#93-backup-record-authority). Fica fora da triagem (**CF-15.415 §4** (*Órgão de Triagem de Entrada*)), registradores ([§9.1 Registradores institucionais e locais](#91-institutional-and-local-registrars), [§9.2 Registrador de integridade](#92-integrity-registrar)), painéis de mérito e Autoridade de Reserva.
 
-**Onde se situa:** A família **Institucional** ou fórum local onde a Parte atua e os afetados vivem mantém um Custodiante de Reserva ou equivalente com as mesmas expectativas de independência e contestação da triagem. É distinto da Autoridade de Reserva. Não compartilham pessoal nem supervisor dos dois no mesmo Registro, pois ninguém verifica e insere um Registro. Aplicam-se regras de recusa de **CF-16.425** (*Salvaguardas de integridade, operações anticaptura e apoio contra autojulgamento*) e publica suas razões.
+**Onde se situa:** A família **Institucional** ou fórum local onde a Parte atua e os afetados vivem mantém um Custodiante de Reserva ou equivalente com as mesmas expectativas de independência e contestação da triagem. É distinto da Autoridade de Reserva. Não compartilham pessoal nem supervisor dos dois no mesmo Registro, pois ninguém verifica e insere um Registro. Aplicam-se regras de recusa de **CF-15.425** (*Salvaguardas de integridade, operações anticaptura e apoio contra autojulgamento*) e publica suas razões.
 
 **Quando atua e o que recebe:**
 - **Lacuna na Carta:** Desde o registro da lacuna, para Registros de operador no escopo afetado, insere e guarda cada versão autorizada por autoridade de abertura de Registro que guarda. Cada Registro fica inteiro com um custodiante.
@@ -33,7 +33,7 @@ Esta subseção implementa sem restringir [Subnúcleo 10-B §7 Custódia e autor
 - Devolve custódia por transferência registrada quando termina conflito ou lacuna.
 
 **O que não faz:**
-- Não verifica nem autoriza Registro, nem ouve contestação do que guarda. Vai à posição de contestação ou fórum sob [Subnúcleo 10-B §4.7 Limite do fórum](subcore_10.020_standing_assessment.md#47-forum-boundary) e **CF-16.420** (*Apelação, revisão secundária e vias de esgotamento*), fora da família que o mantém, como Integridade, nunca a painel dela.
+- Não verifica nem autoriza Registro, nem ouve contestação do que guarda. Vai à posição de contestação ou fórum sob [Subnúcleo 10-B §4.7 Limite do fórum](subcore_10.020_standing_assessment.md#47-forum-boundary) e **CF-15.420** (*Apelação, revisão secundária e vias de esgotamento*), fora da família que o mantém, como Integridade, nunca a painel dela.
 - Não assume todo o acervo da Parte. Só recebe os Registros nomeados; o resto fica preservado. Não recebe partes: cada Registro move-se inteiro com sua trilha.
 - Não aplica efeito de status do Capítulo Dez, decide mérito ou mede qualidade do Registro.
 - Não decide classe, escopo ou validade da Carta.
@@ -47,21 +47,21 @@ Esta subseção implementa sem restringir [Subnúcleo 10-B §7 Custódia e autor
 
 **Prazo e contingência:**
 - **Resposta:** Aceita custódia ou encaminha o Registro na meta de entrada do Nível da classe da Parte (A, B, C, L ou P), desde a autorização ou pedido de transferência. Primeiro corre o prazo da Autoridade de Reserva e depois este, ambos dentro do prazo do nível da matéria, sem acréscimo.
-- **Silêncio:** Sem resposta, o Registro vai ao fórum sob [Subnúcleo 10-B §4.7 Limite do fórum](subcore_10.020_standing_assessment.md#47-forum-boundary), que o guarda ou nomeia custodiante que passe [Subnúcleo 10-B §7.10 Quem pode ocupar assento de Registro](subcore_10.020_standing_assessment.md#710-who-may-hold-a-standing-record-seat). Sujeito, reclamante ou contestante pode levá-lo de imediato. Fórum que guarda ou nomeia não ouve contestação. Meta perdida é registrada e publicada como falha própria sob **CF-16.445** (*Desempenho de fórum, atrasos, publicação e acessibilidade*).
-- **Aumento:** Se pedidos excedem capacidade nos prazos, informa no dia em que sabe, publica déficit e envia o excesso ao fórum sob [Subnúcleo 10-B §4.7 Limite do fórum](subcore_10.020_standing_assessment.md#47-forum-boundary). Déficit contínuo é falha sob **CF-16.415 §6** (*Encaminhamento por Falha de Capacidade*) e **CI-19.210** (*Sistemas de reparação e capacidade institucional*) fixa mínimo financeiro.
-- **Indisponível:** Se o Custodiante é inacessível ou falha sob **CF-16.415 §6** (*Encaminhamento por Falha de Capacidade*), o Registro vai ao fórum sob [Subnúcleo 10-B §4.7 Limite do fórum](subcore_10.020_standing_assessment.md#47-forum-boundary).
+- **Silêncio:** Sem resposta, o Registro vai ao fórum sob [Subnúcleo 10-B §4.7 Limite do fórum](subcore_10.020_standing_assessment.md#47-forum-boundary), que o guarda ou nomeia custodiante que passe [Subnúcleo 10-B §7.10 Quem pode ocupar assento de Registro](subcore_10.020_standing_assessment.md#710-who-may-hold-a-standing-record-seat). Sujeito, reclamante ou contestante pode levá-lo de imediato. Fórum que guarda ou nomeia não ouve contestação. Meta perdida é registrada e publicada como falha própria sob **CF-15.445** (*Desempenho de fórum, atrasos, publicação e acessibilidade*).
+- **Aumento:** Se pedidos excedem capacidade nos prazos, informa no dia em que sabe, publica déficit e envia o excesso ao fórum sob [Subnúcleo 10-B §4.7 Limite do fórum](subcore_10.020_standing_assessment.md#47-forum-boundary). Déficit contínuo é falha sob **CF-15.415 §6** (*Encaminhamento por Falha de Capacidade*) e **CI-18.210** (*Sistemas de reparação e capacidade institucional*) fixa mínimo financeiro.
+- **Indisponível:** Se o Custodiante é inacessível ou falha sob **CF-15.415 §6** (*Encaminhamento por Falha de Capacidade*), o Registro vai ao fórum sob [Subnúcleo 10-B §4.7 Limite do fórum](subcore_10.020_standing_assessment.md#47-forum-boundary).
 - **Conflito próprio:** Se tem interesse no Registro, declina a posição, registra o conflito e remete ao fórum.
-- **Captura da família:** Se **CF-16.425 §5.8** (*Ativação de Captura da Família*) afasta sua família, esta não o nomeia, equipa, financia ou instrui. O órgão nomeado no registro de continuidade para supervisionar ativação ([Subnúcleo 17-C §8 Operação de contingência por captura de família](subcore_17.030_forum_continuity.md#8-family-capture-fallback-operation)) nomeia o mantenedor até restauração, e custodiante continua respondendo.
+- **Captura da família:** Se **CF-15.425 §5.8** (*Ativação de Captura da Família*) afasta sua família, esta não o nomeia, equipa, financia ou instrui. O órgão nomeado no registro de continuidade para supervisionar ativação ([Subnúcleo 16-C §8 Operação de contingência por captura de família](subcore_16.030_forum_continuity.md#8-family-capture-fallback-operation)) nomeia o mantenedor até restauração, e custodiante continua respondendo.
 
 **Salvaguardas:**
 - **Fora da linha:** A Parte não pode escolhê-lo, nomeá-lo ou financiá-lo por canal que controle, nem mudar sua autoridade. <!-- structure-density: keep -->
 - **Sem endosso:** Guardar Registro nada diz sobre a solidez da Carta.
-- **Sem barreira:** Atraso, erro ou recusa não param a operação nem estendem a espera por nova autoridade material sob **Artigo XIII-C** (*Recertificação para Nova Autoridade Material*). São defeitos a registrar e corrigir, contestáveis pela Parte, sujeito ou reclamante sob **CF-16.415 §4** (*Órgão de Triagem de Entrada*).
+- **Sem barreira:** Atraso, erro ou recusa não param a operação nem estendem a espera por nova autoridade material sob **Artigo XIII-C** (*Recertificação para Nova Autoridade Material*). São defeitos a registrar e corrigir, contestáveis pela Parte, sujeito ou reclamante sob **CF-15.415 §4** (*Órgão de Triagem de Entrada*).
 - **Sem direcionamento:** Não pode usar financiamento, taxas ou triagem para dirigir registros a fórum favorecido.
-- **Sem autojulgamento:** Pessoal que guardou Registro não integra painel de mérito da disputa (**CF-16.425** (*Salvaguardas de integridade, operações anticaptura e apoio contra autojulgamento*)).
+- **Sem autojulgamento:** Pessoal que guardou Registro não integra painel de mérito da disputa (**CF-15.425** (*Salvaguardas de integridade, operações anticaptura e apoio contra autojulgamento*)).
 - **Supervisão:** Órgãos de Integridade ou garantia independente sob [Subnúcleo 6-A §8 Funções de investigação e separações exigidas](subcore_06.010_constitutional_lanes.md#8-investigation-roles-and-required-separations) o monitoram por captura e atraso.
 - **Segunda cópia:** Registra hash com cada versão e guarda segunda cópia de cada Registro com órgão independente sob [Subnúcleo 6-A §8 Funções de investigação e separações exigidas](subcore_06.010_constitutional_lanes.md#8-investigation-roles-and-required-separations), para evidenciar perda ou alteração.
-- **Informação restrita:** É tratada sob **CF-16.415 §10** (*Autoridade de Informação Restrita*) e só acessam os permitidos pelos termos publicados do Registro.
+- **Informação restrita:** É tratada sob **CF-15.415 §10** (*Autoridade de Informação Restrita*) e só acessam os permitidos pelos termos publicados do Registro.
 - **Concentração:** A mesma família mantém este órgão e a Autoridade de Reserva, logo ninguém supervisiona ambos num Registro e toda contestação vai fora da família.
 
 ---

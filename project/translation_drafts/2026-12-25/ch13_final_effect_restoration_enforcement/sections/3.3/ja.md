@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 4a3e6f7c8aaa6fca7f25228f78a1c47eae1da4619e7437e114749a367da0d0ef -->
-<!-- canonical-section-sha256: 25628e8472ab45796f0fd7bb62e8493b1d783a50d90047954d0f5e14b1cd753e -->
+<!-- canonical-section-sha256: 9889f1ed871e2e54ab821c09f14dc2dfc988d761027c1eb4bd95935133f263ec -->
 <!-- source-title: 3.3 Public Notice of Violation Findings -->
 <!-- source-anchor: #33-public-notice-of-violation-findings -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -17,7 +17,7 @@
 - **公表対象：** 記録管理者は、本人が有感存在、機関、システムのいずれでも、違反軸の段階**5以上**の各検証済み認定を公示する。
   - 段階**1～4**の違反認定は非公開である。地位記録、フォーラム手続、被害者への開示、[§3.1 ゲート付き経路の効果の集約禁止](#31-anti-aggregation-of-gated-pathway-effects)の判断者回答に現れる。
   - 貢献は全段階で非公開である。貢献者は自分の記録の公表を選び、撤回できる。公表を要求・強要してはならず、非公表は不利な事実ではない（[副編10-B §4.2 原則は非公開](subcore_10.020_standing_assessment.md#42-silence-is-the-default)）。
-- **公表時期：** 違反認定が最終となった場合のみ。[第17章§5 迅速な解決、重要性区分、遅延防止規律](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)に基づく審査・異議申立期間が過ぎたか、認定を維持して審査が終わった場合である。
+- **公表時期：** 違反認定が最終となった場合のみ。[第16章§5 迅速な解決、重要性区分、遅延防止規律](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)に基づく審査・異議申立期間が過ぎたか、認定を維持して審査が終わった場合である。
   - 保留、申立て、審査中の違反認定は公表しない。
   - 公表認定が後に取り消し・是正された場合、管理者は同じ場所で同じ目立ち方で訂正を公表し、原文を下げる。
 - **公示内容：** 事件またはパターン、責任を認定された者、違反した義務、認定内容、その事件の違反軸段階、命じた救済と履行の有無、制限の名称と閉じる経路。

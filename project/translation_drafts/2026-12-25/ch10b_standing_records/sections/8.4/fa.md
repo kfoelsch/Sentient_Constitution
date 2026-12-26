@@ -1,6 +1,6 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: adc92ecda4488d2f31f86d453e3fd152bede3bf14b1000eeec0316a7c9e59eef -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: e3feb57f902168b55492f668a8c7cba3f0f29dbfdfeeedda1929eeadaa97bf85 -->
 <!-- source-title: 8.4 Custody Is Not Delay, and Custody Is Not Ownership -->
 <!-- source-anchor: #84-custody-is-not-delay-and-custody-is-not-ownership -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 این شرایط بر نگهداری سابقه و اختلاف دربارهٔ آن حاکم‌اند
 
 - **ارجاع دهید، منتظر نمانید:** اگر روشن نیست چه کسی باید سابقهٔ جایگاه را نگه دارد یا دربارهٔ آن اقدام کند، موضوع را به مرجع نام‌برده یا مرجعی مستقل ارجاع دهید. منتظر روشن‌شدن پرسش نمانید.
-- **توقف برای انتظار ممنوع:** هیچ‌کس نباید از این سه امر برای باز نگه‌داشتن، بسته نگه‌داشتن یا اصلاح‌نکردن سابقه فراتر از مهلت‌های [فصل هفدهم §5 حل به‌هنگام، سطوح اهمیت و انضباط ضدتأخیر](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) و [مادهٔ XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*کف حل به‌موقع و منع تأخیر*) استفاده کند
+- **توقف برای انتظار ممنوع:** هیچ‌کس نباید از این سه امر برای باز نگه‌داشتن، بسته نگه‌داشتن یا اصلاح‌نکردن سابقه فراتر از مهلت‌های [فصل شانزدهم §5 حل به‌هنگام، سطوح اهمیت و انضباط ضدتأخیر](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) و [مادهٔ XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*کف حل به‌موقع و منع تأخیر*) استفاده کند
   - **اختلاف در نگهداری:** اختلاف دربارهٔ اینکه چه کسی سابقهٔ جایگاه را نگه می‌دارد؛
   - **ثبت‌کنندهٔ مفقود:** ثبت‌کنندهٔ پیشینی که نمی‌توان به او دسترسی یافت؛ یا
   - **کرسی نام‌برده‌نشده:** مرجع اختیار گشودن سابقه، متولی سابقه یا کرسی رسیدگی به اعتراض برای سابقهٔ جایگاه نام‌برده نشده است؛ یا چون منشور سیستم یا منشور نهادی آن را نام نبرده ([§۷.۷ هرگاه منشور سیستم یا منشور نهادی کرسی‌ای را نام نبرد](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)) یا چون هیچ‌یک به سابقهٔ جایگاه مربوط نیست ([§۷.۸ راهکار جایگزین وقتی هیچ منشور سیستم یا منشور نهادی به سابقهٔ جایگاه مربوط نیست](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)).

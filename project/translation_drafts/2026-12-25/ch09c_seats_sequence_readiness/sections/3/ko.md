@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
-<!-- canonical-section-sha256: aa44168f67ce69884668670b38d5c1fef782e2902c24190e149baee2b46b84c1 -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
+<!-- canonical-section-sha256: 0b399b11024a3f53005f93a458fd3481d625da55f480081f3a84cb8db7feed62 -->
 <!-- source-title: 3. Four Seats in an Institutional Certification -->
 <!-- source-anchor: #3-four-seats-in-an-institutional-certification -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,7 +25,7 @@
 - **[Initiating Seat](definitions/governance_architecture.md#defa-s32-initiating-seat):** 기관의 통치 권한자.
   - **역할:** 인증을 요청하거나 증거를 제공해야 하는 제안자가 된다.
   - **계기로 열린 인증 절차:** 주도 심의기구의 명령으로 열리고 통치 권한자가 계속 제안자다.
-- **[Verify-or-Authorize Seat](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat):** 결과를 담당하는 주도 심의기구와 각 지적 사항을 담당하는 구성요소 권한자이며, [Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence)과 제16장에 따라 지정된다.
+- **[Verify-or-Authorize Seat](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat):** 결과를 담당하는 주도 심의기구와 각 지적 사항을 담당하는 구성요소 권한자이며, [Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence)과 제15장에 따라 지정된다.
   - **좌석 배치:** [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map)은 이 좌석을 배치하지 않는다.
   - **기관이 할 수 없는 일:** 자신의 검증 권한자를 선택, 임명, 통제하는 경로로 자금을 지원하거나 해임하는 일.
   - **담당할 수 있는 자:** 기관에서 일하거나 기관이 소유하거나 기관에 책임지는 자는 그 인증의 이 좌석을 맡을 수 없다. 모든 담당자는 결과에 의해 결정되는 이해관계가 없어야 한다.

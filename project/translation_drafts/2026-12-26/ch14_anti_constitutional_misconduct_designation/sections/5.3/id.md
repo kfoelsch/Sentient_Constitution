@@ -1,6 +1,6 @@
 <!-- locale: id -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: ad761b73af6f7c802bc039719b4caa991e4315bfa6df62424648c92889908a7e -->
+<!-- canonical-section-sha256: 008023ac72a05d4109be5fed7bced785bf0dffff8f4e08aaa4a5ce022476e299 -->
 <!-- source-title: 5.3 The Six Criteria -->
 <!-- source-anchor: #53-the-six-criteria -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -17,10 +17,10 @@ Menilai setiap kriteria yang didukung oleh fakta secara bersama-sama dalam **cat
 - **Kriteria 5** dan **6** mencakup pengambilalihan kekuasaan konstitusional secara paksa dan membuat proses konstitusional atau perbaikan tidak dapat digunakan dalam praktiknya:
   - 5. **Upaya pemberontakan atau subversi paksa material:**
        - Tindakan **ilegal** yang terorganisir atau bersifat material menggunakan **kekerasan**, **paksaan**, atau **perampasan** untuk **menggulingkan**, **mempertangguhkan**, atau **mengganti** otoritas konstitusional yang berlaku dalam Konstitusi ini.
-       - Hal ini mengecualikan perilaku yang dibenarkan berdasarkan **Bab Dua** dan **Bab Tujuh Belas §6** (*Tindakan Darurat dan Beban Kelanjutan*) atau otoritas darurat yang terbatas pada **Kebutuhan** yang setara.
+       - Hal ini mengecualikan perilaku yang dibenarkan berdasarkan **Bab Dua** dan **Bab Enam belas §6** (*Tindakan Darurat dan Beban Kelanjutan*) atau otoritas darurat yang terbatas pada **Kebutuhan** yang setara.
   - 6. **Nullifikasi operatif:**
        - Melakukan hal yang membuat **proses** atau **perbaikan** konstitusional tidak dapat digunakan dalam praktiknya.
-       - Hal ini mengecualikan perilaku yang dibenarkan berdasarkan **Bab Dua** dan **Bab Tujuh Belas §6** (*Tindakan Darurat dan Beban Kelanjutan*) atau otoritas darurat yang terbatas pada **Kebutuhan** yang setara.
+       - Hal ini mengecualikan perilaku yang dibenarkan berdasarkan **Bab Dua** dan **Bab Enam belas §6** (*Tindakan Darurat dan Beban Kelanjutan*) atau otoritas darurat yang terbatas pada **Kebutuhan** yang setara.
 
 Jangan menganggap perilaku yang sama sebagai keduanya **kriteria 5** (*Insurresi atau subversi paksa material*) dan **kriteria 6** (*Nullifikasi operatif*) kecuali masing-masing memiliki bukti independennya sendiri. Misalnya, Catatan Tetap harus menunjukkan tindakan paksa terpisah dan cara-cara terpisah untuk membuat proses atau perbaikan tidak dapat digunakan — bukan dua label untuk satu fakta yang tidak terdistribusi.
 

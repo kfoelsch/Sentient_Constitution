@@ -1,5 +1,5 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
 <!-- canonical-section-sha256: 5340ced778a99b7f5548b63a1f33ee542010f1824269c58253f84d41b121cb58 -->
 <!-- source-title: 6.2.4 Discretion Preserved -->
 <!-- source-anchor: #624-discretion-preserved -->

@@ -1,6 +1,6 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 88e6bcfff7ef145edd821f934e665d551bd132fb87ca80b85c4e5bb2a07c0798 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 76ad255e2641c9f659043dd72cdbb10b8a5217b7947c39bf89342ec2d164dd49 -->
 <!-- source-title: 4.3 Info-Sphere Zone Flooding -->
 <!-- source-anchor: #43-info-sphere-zone-flooding -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -30,7 +30,7 @@
       - **فصل سوم**.
 - **زمینه حقوق و اجرا:**
   - حقوق و راستی‌آزمایی: [ماده XI-B: بیان عادی](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) و [ماده XVIII: ممیزی، شفافیت و راستی‌آزمایی مستقل](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) در **فصل چهارم**. این‌ها کف حقوق و انضباط راستی‌آزمایی را بدون انتقال بازبینی تعیین فراهم می‌کنند.
-  - زمینه اجرا: **[زیربخش 4-A — انواع داده](subcore_04.010_data_types.md#subcore-4-a-data-types) و [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*انواع اطلاعات و رسیدگی*)** پذیرفته‌شده و اجرای نهادی ذیل **فصل بیست‌وچهارم** در موارد دارای اهمیت مادی.
+  - زمینه اجرا: **[زیربخش 4-A — انواع داده](subcore_04.010_data_types.md#subcore-4-a-data-types) و [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*انواع اطلاعات و رسیدگی*)** پذیرفته‌شده و اجرای نهادی ذیل **فصل بیست‌وسوم** در موارد دارای اهمیت مادی.
 
 </details>
 
@@ -97,7 +97,7 @@
 - اجرای کف حقوق ذیل **فصل چهارم**؛
 - انضباط راستی‌آزمایی و ممیزی‌پذیری **ماده XVIII** (*ممیزی، شفافیت و راستی‌آزمایی مستقل*)؛
 - **رسیدگی ذیل [زیربخش 4-A — انواع داده](subcore_04.010_data_types.md#subcore-4-a-data-types) و [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*انواع اطلاعات و رسیدگی*)** در موارد تعیین‌شده؛ و
-- حکمرانی نهادی ذیل **فصل بیست‌وچهارم**.
+- حکمرانی نهادی ذیل **فصل بیست‌وسوم**.
 
 این زیربخش بیان می‌کند چه زمانی چنین رفتاری در این پرونده ممکن است به ACMD نهایی مربوط شود. قواعد عملیاتی را به این پرونده منتقل نمی‌کند.
 

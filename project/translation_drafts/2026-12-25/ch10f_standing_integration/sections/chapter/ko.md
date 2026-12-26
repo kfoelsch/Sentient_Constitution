@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 49f645030920b11f2b721a885aff1d23f1fb3adb6e56fcbc25ca1f2389e8038b -->
-<!-- canonical-section-sha256: b306ab2bea0ed3f6b138580cfdf0e82951db493b1c7b5f74a9f84b4ac3686f09 -->
+<!-- source-file-sha256: b0e50d974aad8a2dca24f0a82fd224d9bcecdc653fed7e81e84ce673043bfbe8 -->
+<!-- canonical-section-sha256: f8b995ab34ea65fd3ce2492d3f84b96180f7f3a24da124d9715694cb590a96e0 -->
 <!-- source-title: SUBCORE 10-F: STANDING INTEGRATION — QUESTION 3, WHAT FOLLOWS? -->
 <!-- source-anchor: #subcore-10-f-standing-integration--question-3-what-follows -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -30,7 +30,7 @@
   - 이 파일 (Subcore 10-F): 질문 3의 목적과 역할, 고정 입력, 통합 기록과 결정 순서, 기술자와 부속 사항 정규화.
 - **계속 및 하위 참조:**
   - 이어지는 곳: [Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) (*기여 결과*); [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (*구제, 시정과 잠금*); [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) (*최종 지위 효과, 복원과 집행 현실성*).
-  - 하위 참조: [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*지정만*); [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*포럼 감독*); [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*구제 체계와 기관 시정 역량*).
+  - 하위 참조: [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*지정만*); [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*포럼 감독*); [CI-18.210](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity) (*구제 체계와 기관 시정 역량*).
 - **적용 사례:**
   - 적용 사례 (규칙을 추가하지 않음), 내 [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes):
     - [CJS-14.105 §10 Question 3 Routing Patterns](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns); and

@@ -11,7 +11,7 @@
 
 - Referência a montante: família de medição da tempestividade (*resolução oportuna e disciplina contra atrasos como medida constitucional*); [Capítulo Um §8.2 Como a Cadeia Completa se Encaixa](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2) (*fluxo de status, integração e coordenação dos fóruns*).
 - Princípios: Capítulo Dois [§9.2 Eficiência Constitucional](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency), [Capítulo Dois §12.3 Minimização do Ônus Evitável](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3) e [Capítulo Dois §12.1.5 Procedimento para Colisões de Direitos](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
-- Desdobramentos: [Capítulo Dezessete §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*níveis de materialidade, marcos do fluxo e disciplina contra atrasos*); [Capítulo Dezessete §5.1 Medidas de Emergência e Ônus de Continuação](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1) (*mesmos limites externos das janelas padrão de restauração e contestação após contenção emergencial*).
+- Desdobramentos: [Capítulo Dezesseis §5](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*níveis de materialidade, marcos do fluxo e disciplina contra atrasos*); [Capítulo Dezesseis §5.1 Medidas de Emergência e Ônus de Continuação](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (16.000 §5.1) (*mesmos limites externos das janelas padrão de restauração e contestação após contenção emergencial*).
 - Porta do responsável (não operativa): cartão de próximo passo: [Atraso](implementation/STEWARD_ENTRY_DOORS.md#delay).
 </details>
 
@@ -27,7 +27,7 @@
 
 </details>
 
-<strong><span style="color: #2563eb;">Implementação:</span></strong> [Registro de Métricas e Taxonomia de Relatórios](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-5-metric-registry-and-reporting-taxonomy).
+<strong><span style="color: #2563eb;">Implementação:</span></strong> [Registro de Métricas e Taxonomia de Relatórios](corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-5-metric-registry-and-reporting-taxonomy).
 
 *Em termos simples: a resolução de problemas constitucionais é um sistema de coordenação e restauração — rápido, eficiente e justo — e não um depósito onde o dano fica por anos. Disputas materiais devem avançar em prazos definidos por recepção, verificação, medição de status, integração e reparação. Agir rápido não justifica dispensar a verificação dos fatos, punir a parte errada, oferecer uma solução que não corresponda ao dano ou impedir contestação e recurso.*
 
@@ -42,7 +42,7 @@ Este Artigo estabelece o limite mínimo contra atrasos na resolução de problem
     - punir a parte errada;
     - oferecer uma solução incompatível com o dano; ou
     - impedir contestação e recurso.
-- **Supervisão dos fóruns e do fluxo:** para disputas encaminhadas pelos **Capítulos Quatorze a Vinte e Um**, os itens a seguir são regidos por [Capítulo Dezessete §5 Resolução Oportuna, Níveis de Materialidade e Disciplina contra Atrasos](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), sujeitos ao limite mínimo de oportunidade, eficiência e justiça deste Artigo:
+- **Supervisão dos fóruns e do fluxo:** para disputas encaminhadas pelos **Capítulos Quatorze a Vinte e Um**, os itens a seguir são regidos por [Capítulo Dezesseis §5 Resolução Oportuna, Níveis de Materialidade e Disciplina contra Atrasos](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), sujeitos ao limite mínimo de oportunidade, eficiência e justiça deste Artigo:
   - classificação por nível de materialidade;
   - marcos das etapas do fluxo;
   - limites externos da resolução integrada;
@@ -50,7 +50,7 @@ Este Artigo estabelece o limite mínimo contra atrasos na resolução de problem
   - disciplina contra atrasos.
 
   Exemplos por domínio: [Vinhetas de aplicação dos Capítulos Quatorze a Vinte e Um](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes).
-- **Restabelecimento da notificação e da contestação após emergência:** quando uma emergência suspender a notificação normal ou o direito de contestar, ambos devem ser restabelecidos dentro dos mesmos prazos por nível definidos em [**Capítulo Dezessete §5.1 Medidas de Emergência e Ônus de Continuação**](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden). Manter uma restrição além desses prazos exige a prova escrita de necessidade requerida por essa seção. Este Artigo nunca cria um prazo emergencial mais lento.
+- **Restabelecimento da notificação e da contestação após emergência:** quando uma emergência suspender a notificação normal ou o direito de contestar, ambos devem ser restabelecidos dentro dos mesmos prazos por nível definidos em [**Capítulo Dezesseis §5.1 Medidas de Emergência e Ônus de Continuação**](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden). Manter uma restrição além desses prazos exige a prova escrita de necessidade requerida por essa seção. Este Artigo nunca cria um prazo emergencial mais lento.
 
 ---
 

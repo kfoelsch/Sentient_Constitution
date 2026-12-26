@@ -5,7 +5,7 @@
 <details>
 <summary>ट्रेस</summary>
 
-- प्रामाणिक स्वामी: [अध्याय सत्रह §5 समय पर समाधान, भौतिकता के स्तर और विलंब-विरोधी अनुशासन](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)।
+- प्रामाणिक स्वामी: [अध्याय सोलह §5 समय पर समाधान, भौतिकता के स्तर और विलंब-विरोधी अनुशासन](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)।
 - [स्तर-अवधि](timing_and_urgency.md#defc-i41-tier-window) और [प्रवेश लक्ष्य](timing_and_urgency.md#defc-i24-intake-target) के साथ पढ़ें।
 
 </details>
@@ -18,7 +18,7 @@
   - **यह बचाव नहीं है:** यह शब्द कोई निश्चित अवधि निर्धारित नहीं करता।
 - **दायरे से बाहर:** कोई अवधि, स्तर या सेटिंग जिसका यह शब्द संकेत नहीं देता; किसी लागू उपाय की समीक्षा, प्रवेश और सूचना, जहाँ स्वामी पाठ स्वयं अवधि बताता है; तथा वे Act Record जिन्हें “कार्य के समय” दर्ज करना होता है। वे अभिलेखों के डिज़ाइन डिफ़ॉल्ट के रूप में [अध्याय दो §15.4 कार्य के समय दस्तावेज़ीकरण](../core_02.040_stewardship_capacity_principles.md#154-document-at-action) का पालन करते हैं, अवधि के रूप में नहीं। इन विषयों के अपने निर्धारित स्थान हैं।
 - **निर्भरता:** कोई नहीं।
-- [अध्याय सत्रह §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) स्तरों, अवधियों और विलंब-विरोधी अनुशासन को निर्धारित करता है। यह प्रविष्टि केवल अध्याय तीन का अर्थ बताती है।
+- [अध्याय सोलह §5](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) स्तरों, अवधियों और विलंब-विरोधी अनुशासन को निर्धारित करता है। यह प्रविष्टि केवल अध्याय तीन का अर्थ बताती है।
 <a id="promptly-a"></a>
 - **मापन और आकलन कैसे करें**
   - **प्राथमिक माप:** [निरंतरता मापन परिवार](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family)।

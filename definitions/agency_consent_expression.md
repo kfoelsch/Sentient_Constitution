@@ -476,7 +476,7 @@ This file is the constitutional owner of definitions on **agency, consent, and e
 
 <br>
 
-**Admission scope.** This cluster applies where a matter materially concerns autonomy of thought, expression, education, volitional continuity, or manipulation-resistant agency — especially where those freedoms are materially interdependent under Chapter Twenty-One. Outside that cluster's scope, individual entries such as [Self-Determination](agency_consent_expression.md#defp44-self-determination) may operate alone. Within the admission scope, this is the joint-invocation home: read the cluster members together rather than treating one as enough on its own.
+**Admission scope.** This cluster applies where a matter materially concerns autonomy of thought, expression, education, volitional continuity, or manipulation-resistant agency — especially where those freedoms are materially interdependent under Chapter Twenty. Outside that cluster's scope, individual entries such as [Self-Determination](agency_consent_expression.md#defp44-self-determination) may operate alone. Within the admission scope, this is the joint-invocation home: read the cluster members together rather than treating one as enough on its own.
 
 **Cluster members.** This cluster comprises:
 

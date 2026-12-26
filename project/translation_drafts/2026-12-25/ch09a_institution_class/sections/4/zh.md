@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 0001dd51af3c357b0519d7ab8810c05abf9dd7ea2016bd9f60feb22237e1f736 -->
-<!-- canonical-section-sha256: c8f416cdfffa156775194419425c8a46a0663a5011e4c07e8d0fef290103af2d -->
+<!-- source-file-sha256: f3344c49915409bdf5b707fb699b18cd45f1fc4891649dc50d2cf7f55a3c4f89 -->
+<!-- canonical-section-sha256: c043da3c4bafdf0913a479d69d62b15a5ff3038a75b0b85aa51b39710ec64bfc -->
 <!-- source-title: 4. The Eight Evaluation Items -->
 <!-- source-anchor: #4-the-eight-evaluation-items -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -75,13 +75,13 @@
        - 依**CI-6.210**（*利益冲突健全性、防控制与防腐败*）避免利益冲突、控制和腐败
        - 依**CI-4.205**（*透明度、参与及可及的质疑和服务渠道*）保持开放和可及
        - 依**CI-4.215**（*资源管理与激励健全性*）妥善使用资源和激励
-       - 依**CI-19.210**（*救济系统与机构纠正能力*）具备纠正损害的能力
+       - 依**CI-18.210**（*救济系统与机构纠正能力*）具备纠正损害的能力
      - **自身流程：** 机构在任何系统之外运营的各流程须按[Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires)对其监测类别的要求进行监测，其信号须经调查和纠正。缺少或错误报告必要监测构成认定事项。系统内流程则依[Subcore 8-B §4.5 Duties for the System's Class](subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class)在该系统认证中测试。
      - **审计信息流：** A、B或C类机构须维持[Subcore 7-G §4.2 Automatic Audit Information](subcore_07.070_public_audit_office.md#42-automatic-audit-information)要求的向公共审计办公室自动传送的信息流，且完整、不经筛选。
-     - **管理义务：** 若机构依[§6 Classification as Steward](#6-classification-as-steward)属于关键系统管理者，须在其[stewardship level](#7-stewardship-criticality-levels)实际履行[CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)（*关键系统管理*）规定的义务。符合管理者测试却不将自身视为管理者构成认定事项。
+     - **管理义务：** 若机构依[§6 Classification as Steward](#6-classification-as-steward)属于关键系统管理者，须在其[stewardship level](#7-stewardship-criticality-levels)实际履行[CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)（*关键系统管理*）规定的义务。符合管理者测试却不将自身视为管理者构成认定事项。
    - **有效渠道：**
      - 对机构文本中的义务，测试监督、问责、参与和及时性渠道是否存在、能否实际使用并在机构自行声明的期限内答复。
-     - 期限不得超过机构类别的底线时限（[Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)（*及时解决与防拖延底线*）和[Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)中相应层级的目标），声明更长期限本身构成认定事项。
+     - 期限不得超过机构类别的底线时限（[Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)（*及时解决与防拖延底线*）和[Subcore 15-B §3 Stage Targets and Outer Bounds](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)中相应层级的目标），声明更长期限本身构成认定事项。
      - 仅存在于纸面、无法到达或未及时答复的渠道各自构成认定事项。
    - 义务保留在原文本中，此处仅引用。第3至5项已认定的事实不在本项重复认定。
 

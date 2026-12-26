@@ -226,7 +226,7 @@ The short form for **Constitutional Collision Record** in this Constitution is *
     - [Chapter Two §14.3 Ambiguity Resolution](../core_02.030_constitutional_interpretation.md#143-ambiguity-resolution) (2.030 §14.3)
     - [Chapter Two §14.4.3 Incorporation Layer](../core_02.030_constitutional_interpretation.md#1443-incorporation-layer) (2.030 §14.4.3)
     - [Chapter Two §14.4.4 Combined Satisfaction of Jointly Applicable Incorporated Obligations](../core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) (2.030 §14.4.4).
-- Read with: [Abstract Strictness](interpretation_and_compliance.md#defi-i1-abstract-strictness), [Authority Stack and Internal Hierarchy](corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy), and [Chapter Twenty-Three §5.2 Stricter External Protections](../core_23.000_expansion_supremacy.md#52-stricter-external-protections) (23.000 §5.2).
+- Read with: [Abstract Strictness](interpretation_and_compliance.md#defi-i1-abstract-strictness), [Authority Stack and Internal Hierarchy](corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy), and [Chapter Twenty-Two §5.2 Stricter External Protections](../core_22.000_expansion_supremacy.md#52-stricter-external-protections) (22.000 §5.2).
 
 </details>
 
@@ -244,7 +244,7 @@ The short form for **Constitutional Collision Record** in this Constitution is *
   - **Out of scope:**
     - [Abstract Strictness](interpretation_and_compliance.md#defi-i1-abstract-strictness), which is severity with no added protection;
     - the levels of review in [High Scrutiny](materiality_and_scrutiny.md#defo-i6-high-scrutiny); and
-    - the relation between this Constitution and stricter external law, which [Chapter Twenty-Three §5.2 Stricter External Protections](../core_23.000_expansion_supremacy.md#52-stricter-external-protections) governs.
+    - the relation between this Constitution and stricter external law, which [Chapter Twenty-Two §5.2 Stricter External Protections](../core_22.000_expansion_supremacy.md#52-stricter-external-protections) governs.
 <a id="fullest-protective-effect-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Use it here to ask whether the party who chose between readings or rules can show that the choice protects sentients most.

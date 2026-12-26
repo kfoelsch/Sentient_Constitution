@@ -17,19 +17,19 @@
     - [Alt öz 8-D §3 Forum süreci](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#3-forum-process) (S8-D §3);
     - [Bölüm Altı §3 Anayasal Dört Koltuk Gerekliliği](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3), [§6 Yayımlanan yerleştirme, boşluk ve ikame](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution), [§7 Orantılı ölçekleme ve ortak barındırma](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting), ve [§10 Sonraki süreçlerle ilişki](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes);
   - **Forum kuralları:**
-    - [Bölüm On Yedi §3.3 Kurumsal forumlar](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (17.000 §3.3);
-    - [Bölüm On Altı §6 Aktarım, birleştirme ve kendi kendini yargılamayı önleme](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (21.000 §6) (*forumlar arası kendi kendini yargılamayı önleme kuralı*);
+    - [Bölüm On altı §3.3 Kurumsal forumlar](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (16.000 §3.3);
+    - [Bölüm On beş §6 Aktarım, birleştirme ve kendi kendini yargılamayı önleme](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (20.000 §6) (*forumlar arası kendi kendini yargılamayı önleme kuralı*);
   - **İşlem kayıtları:**
     - [Maddi olarak bağlayıcı işlem kaydı](definitions/governance_architecture.md#defa-s34-materially-binding-act-record).
 - Sonraki bağlantılar:
   - [§4](#4-certification-outcomes);
   - [Alt çekirdek 9-F §3 Kurumsal Sertifikasyon Kaydı](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record);
   - [Alt öz 9-F §4](subcore_09.060_institutional_alignment_certification_records_recertification.md#4-recertification-and-reopening);
-  - [Bölüm On Altı](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000).
+  - [Bölüm On beş](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (20.000).
 - Birlikte okuyun:
   - [Şartın görev haritası](definitions/systems_institutions_charters.md#defc-s92-charter-role-map);
-  - **CF-16.415** (*Yönlendirme, aktarım, karar soruları ve temsili işlem*);
-  - **CF-16.425** (*Bütünlük güvenceleri, ele geçirmeyi önleme ve kendi kendini yargılamaya karşı destek*);
+  - **CF-15.415** (*Yönlendirme, aktarım, karar soruları ve temsili işlem*);
+  - **CF-15.425** (*Bütünlük güvenceleri, ele geçirmeyi önleme ve kendi kendini yargılamaya karşı destek*);
   - [Alt öz 6-A §8 Kendi kendini soruşturma yok](subcore_06.010_constitutional_lanes.md#8-no-self-investigation).
 
 </details>

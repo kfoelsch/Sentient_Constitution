@@ -47,7 +47,7 @@ Le présent Article établit les socles de la réunion, de la dissidence et de l
 Le droit s’exerce dans les espaces publics et communs, ouverts ou créateurs de dépendance, et privés ou fermés selon les Espaces publics et partagés. [Espaces publics et partagés](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces)
 
 <a id="xi-d-dissent-and-peaceful-protest"></a>**Socle de dissidence et de protestation pacifique :** tous les sentients ont le droit d’exprimer leur dissidence et de protester pacifiquement, seuls ou ensemble, dans des espaces physiques, numériques et en réseau, ainsi que dans des environnements partagés de calcul et d’exécution. **Liberté (capacité d’agir délimitée)** [Chapitre Deux §7.3](core_02.000_values_principles.md#73-dissent-and-peaceful-protest)
-  - <a id="xi-d-what-dissent-includes"></a>La dissidence comprend le désaccord, la critique, l’objection, l’organisation et la campagne pour changer une institution, autorité, un opérateur ou administrateur, une politique, décision, un système ou jugement de forum, ou la Constitution elle-même, y compris la défense d’un amendement au chapitre Vingt-deux.
+  - <a id="xi-d-what-dissent-includes"></a>La dissidence comprend le désaccord, la critique, l’objection, l’organisation et la campagne pour changer une institution, autorité, un opérateur ou administrateur, une politique, décision, un système ou jugement de forum, ou la Constitution elle-même, y compris la défense d’un amendement au chapitre Vingt et un.
   - <a id="xi-d-what-peaceful-protest-includes"></a>La protestation pacifique comprend :
     - manifestations, marches, veillées et sit-in ;
     - pétitions et lettres ouvertes ;

@@ -1,6 +1,6 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
-<!-- canonical-section-sha256: 0f71b9dae9481d91684e584f85bc85407172a8bcd34687192e68436783a78c3c -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
+<!-- canonical-section-sha256: 3ba9593b01fb1007dc6478a5516312b7bc9b8406d62311b9819cfac4e7973b57 -->
 <!-- source-title: 4. Forum Roles and Sequence -->
 <!-- source-anchor: #4-forum-roles-and-sequence -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,12 +25,12 @@
 **Her bölümü kim karara bağlar:**
 
 - **Baş forum:** her sertifikasyon turuna bir **Bütünlük** forumu başkanlık eder.
-  - **İstisna:** on altıncı bölüm birincil çıkar için farklı bir yasal lider atayabilir.
+  - **İstisna:** on beşinci bölüm birincil çıkar için farklı bir yasal lider atayabilir.
   - **Kayıt koltuğu:** baş forum, kayıt koltuğunun sahibine talimat verir; aynı eylemde kayıt koltuğunu üstlenmez.
 - **Kurumsal Forumlar temel bileşenleri üstlenir:**
   - **Gerekli taraf:** Kurum, kendi sertifikasyonunda daima gerekli taraftır.
   - **Bileşen nedir:** bileşen, sertifikasyonun bir parçasıdır; üzerinde **bileşen yetkisi** bulunan forum, o parçaya ilişkin kanıtı ve yetkiyi uygulanan standartla karşılaştırarak denetler ve yetkisi dâhilinde kendi bulgusunu verir. Bu forumun sertifikasyon turundaki bölümü **bileşen değerlendirmesidir** ([Alt öz 8-D §3.1 Forum gözetimi ve bileşen rolleri](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles)).
-  - **Kurumsal Forumların üstlendiği bileşenler:** Kurumsal Forumlar; kurumsal yetki, gözetim altındaki kapsam, kurum sınıfı, kurumsal görevlere uyum ([Alt öz 9-B §4 Tüm kurum sertifikasyonu değerlendirmesi](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), 8. madde) ve Kurumun kendi davranışına yönelik Hak Tabanı bileşeni üzerinde bileşen yetkisine sahiptir ([Bölüm On Yedi §3.3 Kurumsal forumlar](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums), [Alt öz 8-D §3.1.6 Kurumsal forumlar](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#316-institutional-forums)).
+  - **Kurumsal Forumların üstlendiği bileşenler:** Kurumsal Forumlar; kurumsal yetki, gözetim altındaki kapsam, kurum sınıfı, kurumsal görevlere uyum ([Alt öz 9-B §4 Tüm kurum sertifikasyonu değerlendirmesi](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), 8. madde) ve Kurumun kendi davranışına yönelik Hak Tabanı bileşeni üzerinde bileşen yetkisine sahiptir ([Bölüm On altı §3.3 Kurumsal forumlar](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums), [Alt öz 8-D §3.1.6 Kurumsal forumlar](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#316-institutional-forums)).
 - **Diğer bileşenler:**
   - **Kanıt ve çevre:**
     - **Teknik forumlar:** kanıt standartlarını ve teşvik ya da toplam etki bulgularının gerektirdiği ölçümleri sağlar.

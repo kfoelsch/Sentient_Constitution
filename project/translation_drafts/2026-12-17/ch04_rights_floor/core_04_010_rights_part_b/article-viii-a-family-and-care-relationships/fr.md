@@ -1,6 +1,6 @@
 <!-- locale: fr -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: d536f59dc86dea30ad075224394aaa84e9ee71f344830b57ab2e6783a7a8d82f -->
+<!-- canonical-section-sha256: f2fabdeda1ec1a676d870447fcea57dd18dd4bce97afd0932a02d6a0359ae4d4 -->
 <!-- source-title: Article VIII-A: Family and Care Relationships -->
 <!-- source-anchor: #article-viii-a-family-and-care-relationships -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
 - En amont : Principes : [Chapitre Deux §7 Liberté](core_02.000_values_principles.md#7-freedom-bounded-agency), [§7.1 Discipline des limitations](core_02.000_values_principles.md#71-limitation-discipline) et [§5 Vérité](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint).
-- En aval : **VI-A** (*Dignité et égalité du statut moral*); **VIII-B** (*Autonomie reproductive et de filiation*); **VIII-E** (*Êtres sentients dérivés et relation au système parent*); **VIII-F** (*Êtres sentients en développement, intérêt supérieur et capacité graduelle*); **VIII-G** (*Non-séparation*); **VII-A** (*Autonomie corporelle*); **VII-B** (*Autonomie mentale*); [Chapitre Vingt-quatre](core_24.000_incorporation.md).
+- En aval : **VI-A** (*Dignité et égalité du statut moral*); **VIII-B** (*Autonomie reproductive et de filiation*); **VIII-E** (*Êtres sentients dérivés et relation au système parent*); **VIII-F** (*Êtres sentients en développement, intérêt supérieur et capacité graduelle*); **VIII-G** (*Non-séparation*); **VII-A** (*Autonomie corporelle*); **VII-B** (*Autonomie mentale*); [Chapitre Vingt-Trois](core_22.000_incorporation.md).
 - À lire avec : [Famille, soins, autonomie reproductive et instanciation](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) (regroupement thématique) ; **Article VIII-E** (*Dérivation, instanciation et relation au système parent*) pour les êtres sentients dérivés et les limites du système parent ; [**Def.P3** *Être sentient en développement, norme de l’intérêt supérieur et capacité graduée*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) ; Chapitre Trois *Relations familiales et de soins* ; **Article VIII-G** (*Non-séparation*) concernant la séparation de relations de soins protégées.
 
 </details>

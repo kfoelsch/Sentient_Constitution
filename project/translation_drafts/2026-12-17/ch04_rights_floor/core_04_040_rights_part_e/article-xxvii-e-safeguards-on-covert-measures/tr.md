@@ -33,7 +33,7 @@ XXVII-A kapsamındaki her gizli tedbir şu güvencelere uyar.
 
 - **Bağımsız izin:** Müdahaleci gizli tedbirler ve gizlilik altındaki soruşturma adımları önceden hukuka uygun bağımsız izin gerektirir. Gecikme amacı boşa çıkaracaksa yakın ve maddi zararı önlemek için zorunlu derhal eylem istisnadır. Sonraki inceleme ivedi inceleme süresinde başlar, deliller korunur ve zamanında yeniden izin verilmezse tedbir kendiliğinden sona erer. Acil eylem ve her yeniden izin XXVI-D uyarınca kaydedilir.
 
-- **Dolandırma yasağı:** Kurumlar doğrudan toplama veya türetmeye uygulanacak anayasal sınırları aşmak için yabancı ortaklar, aracılar, özel kişiler veya paralel yerli kuruluşlar üzerinden bilgi edinemez, isteyemez, satın alamaz, kabul edemez, aklayamaz veya kullanamaz. [İvedi inceleme](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) · [Delillerin korunması](definitions/transparency_and_audit.md#defo13-evidence-preservation)
+- **Dolandırma yasağı:** Kurumlar doğrudan toplama veya türetmeye uygulanacak anayasal sınırları aşmak için yabancı ortaklar, aracılar, özel kişiler veya paralel yerli kuruluşlar üzerinden bilgi edinemez, isteyemez, satın alamaz, kabul edemez, aklayamaz veya kullanamaz. [İvedi inceleme](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review) · [Delillerin korunması](definitions/transparency_and_audit.md#defo13-evidence-preservation)
 
 - **İç durumlar:** Güvenlik ve istihbarat işlevleri korunan iç durumları ancak doğrudan erişimle aynı veya daha sıkı anayasal sınırlar altında çıkarabilir, yeniden kurabilir, benzetebilir veya temsil edebilir. Davranışsal, öngörücü veya analitik modeller de dolaylı çıkarımla korumayı aşamaz.
 

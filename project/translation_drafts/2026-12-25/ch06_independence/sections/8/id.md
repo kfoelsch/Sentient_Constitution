@@ -12,7 +12,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Jejak rujukan</span></strong></summary>
 
-- Hulu: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [Bab 17 §5.1 — Tindakan darurat dan beban kelanjutan](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [postur sementara bawaan](core_02.020_interaction_interpretation.md#default-interim-posture).
+- Hulu: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [Bab 16 §5.1 — Tindakan darurat dan beban kelanjutan](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [postur sementara bawaan](core_02.020_interaction_interpretation.md#default-interim-posture).
 - Hilir: proses insiden, pembatasan, pelepasan, kelanjutan, dan tinjauan pascakejadian dalam teks implementasi yang ditetapkan.
 - Baca bersama:
   - [Ketepatan waktu](definitions/apex_timeliness_leg.md#timeliness-constitutional);

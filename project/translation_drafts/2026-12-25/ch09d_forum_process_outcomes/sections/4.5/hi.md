@@ -1,6 +1,6 @@
 <!-- locale: hi -->
 <!-- source-file-sha256: 3a256a1039d7152d7e9a5b13341424b4338407bf67b32913c839dfc6b5ac737f -->
-<!-- canonical-section-sha256: 95d86e5a6a2f10358bcd523bf5e54cf856546ca4613644238ea725afa3f97fd9 -->
+<!-- canonical-section-sha256: e933fedf65c401a588551424fd26cb2032e4c158648ed4b0000183e1b28b8f45 -->
 <!-- source-title: 4.5 Effects of Denial and Revocation for an Institution -->
 <!-- source-anchor: #45-effects-of-denial-and-revocation-for-an-institution -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,7 +28,7 @@
 
 केवल वही मंच निलंबन, रिसीवर नियुक्ति, संरचनात्मक पृथक्करण या विघटन तय करता है। यह फ़ाइल इनमें से कुछ नहीं बनाती।
    - **नामित संवेदनशील प्राणी पर अधिकार वाले मंच को:** जहाँ निष्कर्ष अप्रामाणिक पदधारक या उल्लंघन के लिए प्राणी द्वारा संस्था के उपयोग पर आधारित है, प्रमुख मंच तथ्य उस प्राणी पर अधिकार वाले मंच को भी भेजता है।
-   - **प्रतिबंध या अंतरिम रोक को:** सत्यापित उल्लंघन का मामला [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) के अंतर्गत संस्थागत प्राधिकार स्थिति प्रतिबंध को जाता है। यदि केवल [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) के आधार पूरे हों तो [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) की प्रक्रिया अपनाएँ। रोक उस प्राणी के अधिकार पर होती है, संस्था पर नहीं।
+   - **प्रतिबंध या अंतरिम रोक को:** सत्यापित उल्लंघन का मामला [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) के अंतर्गत संस्थागत प्राधिकार स्थिति प्रतिबंध को जाता है। यदि केवल [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) के आधार पूरे हों तो [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) की प्रक्रिया अपनाएँ। रोक उस प्राणी के अधिकार पर होती है, संस्था पर नहीं।
 6. **स्थिति:** केवल [Subcore 9-F §6 Relationship to Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing) के माध्यम से। यह प्रथम प्रमाणन की अस्वीकृति पर भी लागू है। उसके निष्कर्ष [Subcore 9-F §6.2 Every Certification Outcome](subcore_09.060_institutional_alignment_certification_records_recertification.md#62-every-certification-outcome) के अंतर्गत अन्य परिणामों जैसी शर्तों पर इनपुट दे सकते हैं।
 
 अप्रमाणित संस्था अस्तित्व में रह सकती है, संस्थागत चार्टर प्रकाशित कर सकती है, संचालन कर सकती है और उपमूल 8-D §4.4.5 (*स्थायी रोक नहीं*) के अनुसार फिर आवेदन कर सकती है। वह नए महत्वपूर्ण अधिकार का प्रयोग तब तक नहीं कर सकती जब तक पुनःप्रमाणन उसे मंजूर न करे ([Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority))।

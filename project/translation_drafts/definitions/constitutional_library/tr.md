@@ -5,7 +5,7 @@ Yapay zekâ destekli, incelenmemiş çeviri taslağı. İngilizce kaynak `defini
 <details>
 <summary><strong>İz</strong></summary>
 
-- Sorumlu kaynak: [Bölüm On Altı §5.7 Forum Dava Kayıtlarının Tutulması](../core_16.000_forum.md#57-keeping-forum-case-records) (16.000 §5.7); [Alt Çekirdek 17-D §5 Anayasal Kütüphane ve Anayasal Arşiv](../subcore_17.040_forum_record_retention_custody.md#5-constitutional-library-and-constitutional-archive) ile birlikte okunur.
+- Sorumlu kaynak: [Bölüm On beş §5.7 Forum Dava Kayıtlarının Tutulması](../core_15.000_forum.md#57-keeping-forum-case-records) (15.000 §5.7); [Alt Çekirdek 16-D §5 Anayasal Kütüphane ve Anayasal Arşiv](../subcore_16.040_forum_record_retention_custody.md#5-constitutional-library-and-constitutional-archive) ile birlikte okunur.
 - Birlikte okuyun:
   - [Anayasal Arşiv](../forums_and_routing.md#defa21-constitutional-archive)
   - [Temel Kayıt](../forums_and_routing.md#defa24-essential-record)
@@ -20,7 +20,7 @@ Yapay zekâ destekli, incelenmemiş çeviri taslağı. İngilizce kaynak `defini
 
 - **Anlamı**
   - **Kapsamda**
-    - **Kapsar:** [Alt Çekirdek 17-D §3 Erişim Sınıfları](../subcore_17.040_forum_record_retention_custody.md#3-access-classes) uyarınca kamuya açık erişim sınıfındaki [Forum Dava Kaydı](../forums_and_routing.md#defa25-forum-case-record) girdilerinin, kararların, gerekçeli kayıtların ve ortak standartların yayımlanmış koleksiyonu. Ayrıca [Anayasal Arşiv](../forums_and_routing.md#defa21-constitutional-archive) içinde tutulan her öğe için bir durum işareti bulundurur. Kütüphaneyi, girdileri oluşturan forum ailesinden bağımsız bir emanetçi yönetir ve olağan dışı kamuya açık girdilerin fiziksel yedek kopyasını saklar.
+    - **Kapsar:** [Alt Çekirdek 16-D §3 Erişim Sınıfları](../subcore_16.040_forum_record_retention_custody.md#3-access-classes) uyarınca kamuya açık erişim sınıfındaki [Forum Dava Kaydı](../forums_and_routing.md#defa25-forum-case-record) girdilerinin, kararların, gerekçeli kayıtların ve ortak standartların yayımlanmış koleksiyonu. Ayrıca [Anayasal Arşiv](../forums_and_routing.md#defa21-constitutional-archive) içinde tutulan her öğe için bir durum işareti bulundurur. Kütüphaneyi, girdileri oluşturan forum ailesinden bağımsız bir emanetçi yönetir ve olağan dışı kamuya açık girdilerin fiziksel yedek kopyasını saklar.
     - **Kural:** Forum Dava Kayıtlarını, kararları ve ortak materyalleri Anayasal Kütüphanenin kamuya açık erişim sınıfında yayımlayın.
     - **Savunma değildir:** Mühürlü materyal yalnızca bir davaya ait olduğu için kamuya açık hale gelmez.
   - **Kapsam dışı:** [Anayasal Arşiv](../forums_and_routing.md#defa21-constitutional-archive); hukuka uygun bir kısıtlamayla alıkonulan materyal; [Alt Çekirdek 10-B §7 Kayıtların Saklanması ve Açma Yetkisi](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) uyarınca [Statü Kaydı](../standing.md#defa312-standing-record) muhafazası; forumun kendi çalışma sistemleri.

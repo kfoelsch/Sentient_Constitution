@@ -4,7 +4,7 @@
 
 #### Def.A2.4 अत्यावश्यक नोंद
 
-**मागोवा:** मालकी [अध्याय सोळा §5.7 मंच प्रकरण नोंदी जतन करणे](../core_16.000_forum.md#57-keeping-forum-case-records) (16.000 §5.7) आणि [अध्याय चोवीस §3.2 अभिरक्षा साखळी](../core_24.000_incorporation.md#32-custody-chain) यांची आहे; [उपमूल 17-D §4 जतन-वर्ग आणि भौतिक बॅकअप](../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) सोबत वाचा.
+**मागोवा:** मालकी [अध्याय पंधरा §5.7 मंच प्रकरण नोंदी जतन करणे](../core_15.000_forum.md#57-keeping-forum-case-records) (15.000 §5.7) आणि [अध्याय तेवीस §3.2 अभिरक्षा साखळी](../core_22.000_incorporation.md#32-custody-chain) यांची आहे; [उपमूल 16-D §4 जतन-वर्ग आणि भौतिक बॅकअप](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) सोबत वाचा.
 
 यांच्यासोबत वाचा:
 - [घटनात्मक ग्रंथालय](forums_and_routing.md#defa22-constitutional-library),
@@ -15,9 +15,9 @@
 *सोप्या भाषेत: अत्यावश्यक नोंद अशी माहिती जतन करते जिच्याशिवाय घटनात्मक व्यवस्था पुन्हा उभारता येणार नाही; यात दत्तक-स्वीकृती आणि अभिरक्षा नोंदींचाही समावेश आहे. तिचा भौतिक बॅकअप एकापेक्षा अधिक प्रदेशांत ठेवला जातो, त्यामुळे एकच आपत्ती, जप्ती किंवा ताबा ती पुसून टाकू शकत नाही.*
 
 - **हे काय आहे**
-  - **व्याप्तीत:** [उपमूल 17-D §4 जतन-वर्ग आणि भौतिक बॅकअप](../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) मध्ये नमूद केल्याप्रमाणे, ज्याची हानी घटनात्मक व्यवस्था भरून काढू शकणार नाही अशी अनियमित [मंच प्रकरण नोंद](forums_and_routing.md#defa25-forum-case-record) नोंद, किंवा [घटनात्मक ग्रंथालय](forums_and_routing.md#defa22-constitutional-library) अथवा [घटनात्मक अभिलेखागार](forums_and_routing.md#defa21-constitutional-archive) यांची नोंदवही किंवा अनुक्रमणिका.
+  - **व्याप्तीत:** [उपमूल 16-D §4 जतन-वर्ग आणि भौतिक बॅकअप](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) मध्ये नमूद केल्याप्रमाणे, ज्याची हानी घटनात्मक व्यवस्था भरून काढू शकणार नाही अशी अनियमित [मंच प्रकरण नोंद](forums_and_routing.md#defa25-forum-case-record) नोंद, किंवा [घटनात्मक ग्रंथालय](forums_and_routing.md#defa22-constitutional-library) अथवा [घटनात्मक अभिलेखागार](forums_and_routing.md#defa21-constitutional-archive) यांची नोंदवही किंवा अनुक्रमणिका.
     - प्रत्येक [घटनात्मक संघर्ष नोंद](interpretation_and_compliance.md#defi-i3-constitutional-collision-record) हीदेखील अत्यावश्यक नोंद आहे.
-    - दत्तक-स्वीकृती साखळीतील दत्तक-स्वीकृती नोंदी आणि [अध्याय चोवीस §3.2 अभिरक्षा साखळी](../core_24.000_incorporation.md#32-custody-chain) आवश्यक ठरवते त्या अभिरक्षा नोंदीही अत्यावश्यक नोंदी आहेत.
+    - दत्तक-स्वीकृती साखळीतील दत्तक-स्वीकृती नोंदी आणि [अध्याय तेवीस §3.2 अभिरक्षा साखळी](../core_22.000_incorporation.md#32-custody-chain) आवश्यक ठरवते त्या अभिरक्षा नोंदीही अत्यावश्यक नोंदी आहेत.
     - कोणत्याही एका अक्षावर स्लॉट 5 किंवा त्यापेक्षा वरची [स्थायी नोंद](standing.md#defa312-standing-record) देखील अत्यावश्यक नोंद आहे ([उपमूल 10-B §8.5 भौतिक बॅकअप आणि प्रमाणित प्रती](../subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)). तिचा भौतिक बॅकअप वेगवेगळ्या प्रदेशांतील किमान तीन स्वतंत्र ठिकाणी ठेवला जातो, जेणेकरून एकच आपत्ती, जप्ती, कायदेशीर आदेश किंवा ताबा सर्व प्रतींपर्यंत पोहोचू शकणार नाही.
     - प्रत्येक [प्रमुख प्रभावक](governance_architecture.md#defa-s47-major-influencer) याची नोंदही अत्यावश्यक नोंद आहे ([उपमूल 7-I §7.2 प्रमुख-प्रभावक नोंद](../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record)).
     - [अनुच्छेद XXVI-D](../core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) (*अपवादात्मक अधिकारांसाठी कृती नोंदी*) अंतर्गत अपवादात्मक अधिकारांची प्रत्येक कृती नोंदही अत्यावश्यक नोंद आहे.

@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 4495b1aad167401e8aa81c3fd5361517b6096f209cf23de700746cf5dd449f38 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 0c882868c4979062002b81bff228386e2b6df2021985c967acf12eb9b4b77293 -->
 <!-- source-title: 5.2.4 Exclusions -->
 <!-- source-anchor: #524-exclusions -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -29,4 +29,4 @@
 - 위 [§5.2 불법 또는 반헌법적 명령 행위](#52-unlawful-or-unconstitutional-command-conduct)에 열거된 중대한 영향 중 하나가 있었고,
 - 지위 기록이 특정 감각 있는 존재, 역할 또는 체계 구성요소의 책임을 뒷받침한다.
 
-실제 긴급 권한은 다르다. 진정 필요한 범위로 제한되고 **제2장**과 **제17장 §6**(*긴급 조치와 지속 입증 책임*)에 따른다. 반헌법 명령의 구실로 쓸 수 없다.
+실제 긴급 권한은 다르다. 진정 필요한 범위로 제한되고 **제2장**과 **제16장 §6**(*긴급 조치와 지속 입증 책임*)에 따른다. 반헌법 명령의 구실로 쓸 수 없다.

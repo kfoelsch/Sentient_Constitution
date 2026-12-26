@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
-<!-- canonical-section-sha256: f7e40a7efa6a7c5d849129fd7dd9d2cb868f90cfa8bf915da21bbeaa48895e23 -->
+<!-- canonical-section-sha256: 38380419e2acc79f173148473dc505e09a52c83e2a7f0c7be32a7d4199aab1d1 -->
 <!-- source-title: Article XXVIII: Standing and Participation Status -->
 <!-- source-anchor: #article-xxviii-standing-and-participation-status -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -41,7 +41,7 @@
 [§](core_00.000_preamble.md#two-constitutional-aims)
 
 - 번영. 주체는 유효하고 다원적이며 감사 가능한 경로로 역할 자격을 보유하고 다툴 수 있다. 기록, 효과, 잠금은 존엄, 권리 최저선, 이해관계자 지위를 대체하지 않는다. 경로는 브랜드, 규모, 과거 명성만이 아니라 현재 관찰·이의 제기 가능한 증거에 근거한다. [P-S6.1](definitions/collective_choice_and_association.md#defp-s61-stakeholder)
-- 지속성. 자격 규율은 계속 검토 가능하고 비례적이며 시정 시 복원 가능해야 한다. 제14장의 반헌법적 위법행위 지정과 20 §6.1이 완전 배상까지 기본 정치적 목소리를 유보하는 경우 외에는 영구 배제로 굳어져서는 안 된다. [A3.11](definitions/standing.md#defa311-standing-lock) [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- 지속성. 자격 규율은 계속 검토 가능하고 비례적이며 시정 시 복원 가능해야 한다. 제14장의 반헌법적 위법행위 지정과 20 §6.1이 완전 배상까지 기본 정치적 목소리를 유보하는 경우 외에는 영구 배제로 굳어져서는 안 된다. [A3.11](definitions/standing.md#defa311-standing-lock) [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 
 [§](core_00.000_preamble.md#constitutional-tetrad) · [§](core_00.000_preamble.md#material-stake)
 
@@ -64,7 +64,7 @@
 
 자격만으로 III-A의 생존 필수 접근이나 헌법이 보장하는 이의 제기와 구제를 막을 수 없다. 기록, 효과, 잠금 자체로 수감, 구금 또는 자유 제한을 허가하거나 추방, 피난 거부, 무국적화로 기능할 수 없다. [XXV](core_04.040_rights_part_e.md#article-xxv-movement-migration-refuge-and-non-statelessness)
 
-하위 핵심 10-B와 10-F는 기록과 효과를 시스템 정합성 인증 및 제10장부터 제17장까지의 감독과 함께 측정한다. 이 조는 그들이 축소할 수 없는 권리 최저선의 한계를 정한다. [10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) [10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) [C-S8.1](definitions/system_certification.md#defc-s81-system-alignment-certification) [10–17](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together)
+하위 핵심 10-B와 10-F는 기록과 효과를 시스템 정합성 인증 및 제10장부터 제16장까지의 감독과 함께 측정한다. 이 조는 그들이 축소할 수 없는 권리 최저선의 한계를 정한다. [10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) [10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) [C-S8.1](definitions/system_certification.md#defc-s81-system-alignment-certification) [10–17](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together)
 
 - [XXVIII-A](#article-xxviii-a-standing-distinction) 자격 구분과 기제의 한계
 - [XXVIII-B](#article-xxviii-b-contestability-and-proportional-restriction-limits) 증거, 이의 제기 및 비례성 한계

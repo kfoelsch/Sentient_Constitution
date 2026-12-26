@@ -5,7 +5,7 @@
 <details>
 <summary><strong>Связи</strong></summary>
 
-- Канонический источник: [Глава семнадцатая §5 Своевременное разрешение, уровни существенности и дисциплина против задержек](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5); числовые значения приведены в [Подкорпусе 17-B §3 Целевые сроки этапов и внешние пределы](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds).
+- Канонический источник: [Глава шестнадцатая §5 Своевременное разрешение, уровни существенности и дисциплина против задержек](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5); числовые значения приведены в [Подкорпусе 16-B §3 Целевые сроки этапов и внешние пределы](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds).
 - Компонент кластера: отсутствует.
 - Читать вместе с:
   - [Существенность](materiality_and_scrutiny.md#defo-s16-materiality),
@@ -25,10 +25,10 @@
     - **Не является защитой:** Предполагается, что уровень вопроса сертификации соответствует его классу.
   - **Вне области действия:**
     - сам класс System или Institution, которому посвящено отдельное определение; или
-    - числовые значения для каждого уровня, установленные в [Подкорпусе 17-B §3 Целевые сроки этапов и внешние пределы](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) —
+    - числовые значения для каждого уровня, установленные в [Подкорпусе 16-B §3 Целевые сроки этапов и внешние пределы](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) —
     эти вопросы относятся к своим определениям, а не к данной статье.
   - **Зависит от:** [Существенности](materiality_and_scrutiny.md#defo-s16-materiality).
-  - Уровни указаны в [Главе семнадцатой §5 Своевременное разрешение, уровни существенности и дисциплина против задержек](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); здесь приводится только значение термина для Главы третьей.
+  - Уровни указаны в [Главе семнадцатой §5 Своевременное разрешение, уровни существенности и дисциплина против задержек](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); здесь приводится только значение термина для Главы третьей.
 <a id="materiality-tier-a"></a>
 - **Как измерять и оценивать**
   - **Основной показатель:** [Семейство показателей непрерывности](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Могут ли sentients и системы сохраняться — экологически, надежно и при сбоях?*

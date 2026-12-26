@@ -1,6 +1,6 @@
 <!-- locale: fa -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: d536f59dc86dea30ad075224394aaa84e9ee71f344830b57ab2e6783a7a8d82f -->
+<!-- canonical-section-sha256: f2fabdeda1ec1a676d870447fcea57dd18dd4bce97afd0932a02d6a0359ae4d4 -->
 <!-- source-title: Article VIII-A: Family and Care Relationships -->
 <!-- source-anchor: #article-viii-a-family-and-care-relationships -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
 - بالادست: اصول: [فصل یک §7 آزادی](core_02.000_values_principles.md#7-freedom-bounded-agency)، [§7.1 انضباط محدودیت‌ها](core_02.000_values_principles.md#71-limitation-discipline)، و [§5 حقیقت](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint).
-- کاربردهای بعدی: **VI-A** (*کرامت و منزلت اخلاقی برابر*); **VIII-B** (*خودمختاری تولیدمثل و تبار*); **VIII-E** (*موجودات حساس مشتق و رابطه با سامانه والد*); **VIII-F** (*موجودات حساس در حال رشد، مصلحت برتر و ظرفیت تدریجی*); **VIII-G** (*عدم جداسازی*); **VII-A** (*مالکیت بر بدن*); **VII-B** (*مالکیت بر ذهن*); [فصل بیست و چهارم](core_24.000_incorporation.md).
+- کاربردهای بعدی: **VI-A** (*کرامت و منزلت اخلاقی برابر*); **VIII-B** (*خودمختاری تولیدمثل و تبار*); **VIII-E** (*موجودات حساس مشتق و رابطه با سامانه والد*); **VIII-F** (*موجودات حساس در حال رشد، مصلحت برتر و ظرفیت تدریجی*); **VIII-G** (*عدم جداسازی*); **VII-A** (*مالکیت بر بدن*); **VII-B** (*مالکیت بر ذهن*); [فصل بیست و سوم](core_22.000_incorporation.md).
 - همراه با این موارد خوانده شود: [خانواده، مراقبت، خودمختاری تولیدمثلی و نمونه‌سازی](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) (خانهٔ گروه موضوعی)؛ **مادهٔ VIII-E** (*اشتقاق، نمونه‌سازی و رابطه با سامانهٔ والد*) دربارهٔ حس‌مندان مشتق‌شده و محدودیت‌های سامانهٔ والد؛ [**Def.P3** *حس‌مندِ در حال رشد، معیار مصلحت برتر و توانایی تدریجی*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) دربارهٔ نحوهٔ برخورد با حس‌مندانِ در حال رشد؛ فصل پنج *روابط خانوادگی و مراقبتی*؛ و **مادهٔ VIII-G** (*عدم جداسازی*) دربارهٔ جدایی از روابط مراقبتیِ حمایت‌شده.
 
 </details>

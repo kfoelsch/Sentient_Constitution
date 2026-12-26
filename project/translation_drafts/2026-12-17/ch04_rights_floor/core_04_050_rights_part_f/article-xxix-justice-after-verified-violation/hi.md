@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">साथ पढ़ें</span></strong></summary>
 
 - [**Article XXX** (*Timely Retrospective Review and Restorative Alignment*)](core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment)
-- [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXIX-B
+- [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXIX-B
 - [**Article XXVIII** (*Standing and Participation Status*)](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)
 - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) · XVII-B
 
@@ -38,7 +38,7 @@
 
 <br>
 
-*सरल शब्दों में, अनुच्छेद XXIX न्याय का अधिकार-न्यूनतम है। उल्लंघन सत्यापित होने पर निष्पक्ष प्रक्रिया उल्लंघन का निपटारा, सुधार और रोकथाम करती है, हानि रोकती और क्षति सुधारती है तथा दाँव के अनुरूप पुनरावृत्ति घटाती है। गंभीर प्रतिबंध के लिए प्रमाणित सुरक्षा आवश्यकता, समयसीमा और वापसी का रास्ता चाहिए। न्याय के उपाय के रूप में हत्या कभी अनुमत नहीं है। विवाद, आगे भेजना, समीक्षा और समयबद्ध समाधान अनुच्छेद XXX में तथा आपात उपाय अध्याय सत्रह §5.1 में हैं।*
+*सरल शब्दों में, अनुच्छेद XXIX न्याय का अधिकार-न्यूनतम है। उल्लंघन सत्यापित होने पर निष्पक्ष प्रक्रिया उल्लंघन का निपटारा, सुधार और रोकथाम करती है, हानि रोकती और क्षति सुधारती है तथा दाँव के अनुरूप पुनरावृत्ति घटाती है। गंभीर प्रतिबंध के लिए प्रमाणित सुरक्षा आवश्यकता, समयसीमा और वापसी का रास्ता चाहिए। न्याय के उपाय के रूप में हत्या कभी अनुमत नहीं है। विवाद, आगे भेजना, समीक्षा और समयबद्ध समाधान अनुच्छेद XXX में तथा आपात उपाय अध्याय सोलह §5.1 में हैं।*
 
 यह अनुच्छेद उल्लंघन सत्यापित होने के बाद लागू न्याय के न्यूनतम मानक तय करता है।
 

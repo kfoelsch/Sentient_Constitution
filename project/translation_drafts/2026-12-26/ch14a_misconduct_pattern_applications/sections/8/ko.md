@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: ebd0ab50089fe75ba7c268ffa29346d38465ad58d94bd38c067ce507b6250745 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: eeba55143466ee12a5dccfb9e55b59e98e416f59568c8187cd532f03f77d4e8f -->
 <!-- source-title: 8. Obstruction of Accountability: Criteria Interaction -->
 <!-- source-anchor: #8-obstruction-of-accountability-criteria-interaction -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -96,7 +96,7 @@
 이 절은 다음을 **하지 않는다**.
 - 모든 방해 판단을 반헌법적 비위 심사 사안으로 만들기;
 - 책임 규명 방해를 ACMD와 동일시하기, 또는
-- 상시 측정, 통상적 잠금 또는 심의기관 감독을 서브코어 10-D, 제12장 또는 제16장에서 이전하기.
+- 상시 측정, 통상적 잠금 또는 심의기관 감독을 서브코어 10-D, 제12장 또는 제15장에서 이전하기.
 
 포괄 유형의 평가를 이 파일의 기존 ACMD 기준과 적법 절차 보호장치로 분류한다.
 
@@ -106,4 +106,4 @@
 
 **이전 파일:** [core_14.000_misconduct_designation.md](core_14.000_misconduct_designation.md)
 
-**다음 파일:** [core_16.000_forum.md](core_16.000_forum.md)
+**다음 파일:** [core_15.000_forum.md](core_15.000_forum.md)

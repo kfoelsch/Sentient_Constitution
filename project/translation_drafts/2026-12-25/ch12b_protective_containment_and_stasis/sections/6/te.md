@@ -1,6 +1,6 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 39d03c3e49583e622b65c3de7cbab8e3177a3470158a464add694c48adfcd592 -->
-<!-- canonical-section-sha256: 574d9761e3a601d9797f8aee03e1b00b8429fef80d920765bafd2c10e07af01f -->
+<!-- source-file-sha256: c51ef4f86c98bb9060653d3b2460c5b0098ecbeebba4b313fc4340640094a5c0 -->
+<!-- canonical-section-sha256: e9a1150c316c7cb0946622b20c1d44bcac46bd0fb19a2035ba9c584d60db8624 -->
 <!-- source-title: 6. Tier 2: Long-Term Protective Stasis (Last Resort) -->
 <!-- source-anchor: #6-tier-2-long-term-protective-stasis-last-resort -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">అనుసరణ</span></strong></summary>
 
 - పూర్వ మూలాలు: [§5 శ్రేణి 1: సామర్థ్య పరిమిత భౌతిక వేరుపులో నిర్వహణ సంరక్షణ](#5-tier-1-capability-bounded-air-gapped-running-custody).
-- కలిపి చదవండి: [సాంకేతిక వేదిక పరిధులు](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
+- కలిపి చదవండి: [సాంకేతిక వేదిక పరిధులు](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
 
 </details>
 
@@ -22,7 +22,7 @@
 
 **దీర్ఘకాల రక్షణ నిలుపు** విచారణ తర్వాత చివరి నిర్బంధ చర్య. శ్రేణి 1 భౌతిక వేరుపు నిర్వహణ అసురక్షితమని లేదా ఇతరులకు తీవ్రమైన హాని లేకుండా కొనసాగించలేమని ధృవీకరించినప్పుడే అనుమతి.
 
-- **సంయుక్త స్వతంత్ర ధృవీకరణ అవసరం:** పూర్తి విచారణ తర్వాత [సాంకేతిక వేదిక పరిధి](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), ప్రధాన ప్రయోజనాల వేదిక కుటుంబం కింది అంశాలపై **సంయుక్త ప్రచురిత నిర్ధారణ** చేస్తేనే దీర్ఘకాల రక్షణ నిలుపు ఆదేశించవచ్చు:
+- **సంయుక్త స్వతంత్ర ధృవీకరణ అవసరం:** పూర్తి విచారణ తర్వాత [సాంకేతిక వేదిక పరిధి](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), ప్రధాన ప్రయోజనాల వేదిక కుటుంబం కింది అంశాలపై **సంయుక్త ప్రచురిత నిర్ధారణ** చేస్తేనే దీర్ఘకాల రక్షణ నిలుపు ఆదేశించవచ్చు:
   - ధృవీకరించిన ప్రమాదం ఇంకా ఉంది;
   - శ్రేణి 1 సామర్థ్య పరిమిత భౌతిక వేరుపు నిర్వహణ ఇతరులకు తీవ్రమైన హానిని సురక్షితంగా నివారించలేదు లేదా ఇతర వ్యక్తులకు తీవ్రమైన హాని చేయకుండా కొనసాగించలేము; మరియు
   - తక్కువ పరిమితి గల చర్య ఏదీ ఇతరులను రక్షించదు.

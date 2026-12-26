@@ -8,7 +8,7 @@ AI支援による翻訳草案、未レビュー。英語原文: `definitions/gov
 - 上流: [Subcore 7-I §7.1 主要な影響力行使者とは誰か](../../../../../../../subcore_07.090_public_disclosure_office.md#71-who-is-a-major-influencer) (S7-I §7.1)。基準値を定める。
 - 下流:
   - [Subcore 7-I §7.2 主要な影響力行使者の記録](../../../../../../../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record) (S7-I §7.2); および
-  - [Subcore 17-D §4 保存区分と物理バックアップ](../../../../../../../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)。主要な影響力行使者の記録を必須記録として挙げる。
+  - [Subcore 15-D §4 保存区分と物理バックアップ](../../../../../../../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)。主要な影響力行使者の記録を必須記録として挙げる。
 - クラスター構成要素: [ガバナンス構造、分権化、集中](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)。
 - 以下と併読:
   - [利害関係者](../../../../definitions/governance_architecture.md#defa-s46-interested-party)、

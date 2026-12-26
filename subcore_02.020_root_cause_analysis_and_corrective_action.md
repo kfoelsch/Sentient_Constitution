@@ -139,7 +139,7 @@ The Operating Party must act as soon as it detects danger or a risk of losing ev
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*).
-- Read with: [Subcore 19-E §3 Trauma-Informed Treatment and Participation](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#3-trauma-informed-treatment-and-participation).
+- Read with: [Subcore 18-E §3 Trauma-Informed Treatment and Participation](subcore_18.050_trauma_informed_participation_safe_contact_and_data_protection.md#3-trauma-informed-treatment-and-participation).
 
 </details>
 
@@ -163,7 +163,7 @@ The evaluator reconstructs the sequence of events, hears affected sentients and 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*).
-- Read with: [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (16.000 §6) (*Transfer, Consolidation, and Anti-Self-Judging*).
+- Read with: [Chapter Fifteen §6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (15.000 §6) (*Transfer, Consolidation, and Anti-Self-Judging*).
 
 </details>
 
@@ -202,7 +202,7 @@ A conflicted sentient may still give evidence and help reconstruct events.
 
 **Separate from blame:** an evaluator identifies causes and recommends changes. Individual accountability is decided by a separate lawful process. An account given to an evaluator in good faith is not used to discipline or penalize the sentient who gave it, except as evidence of deliberate harm or concealment, and the facts it describes may still be proved by other evidence.
 
-**Enforcement:** enforcement evaluations always have an independent lead under [Subcore 19-B §5 Root-Cause Evaluation](subcore_19.020_special_enforcement_procedure.md#5-root-cause-evaluation).
+**Enforcement:** enforcement evaluations always have an independent lead under [Subcore 18-B §5 Root-Cause Evaluation](subcore_18.020_special_enforcement_procedure.md#5-root-cause-evaluation).
 
 <a id="8-corrective-and-preventive-action"></a>
 ### 8. Corrective and Preventive Action
@@ -247,7 +247,7 @@ The Operating Party must document a corrective and preventive action plan and ca
 - **Not yet shown:** the correction stays open, with a new test date that the auditor sets; or
 - **Failed:** the analysis reopens under §10 (*Verification of Effectiveness*), and its next lead is independent under §7 (*Independence and Conflicts of Interest*).
 
-The verdict binds the Operating Party. It may challenge the verdict before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) under §12 (*Oversight, Challenge, and Escalation*), and the verdict stands unless the forum sets it aside. Every verdict is published in the summary under §11 (*Publication, Institutional Learning, and Recurrence*) and in the lessons register under [Subcore 7-T §6 Lessons Across Bodies](subcore_07.200_public_root_cause_evaluation_office.md#6-lessons-across-bodies).
+The verdict binds the Operating Party. It may challenge the verdict before an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) under §12 (*Oversight, Challenge, and Escalation*), and the verdict stands unless the forum sets it aside. Every verdict is published in the summary under §11 (*Publication, Institutional Learning, and Recurrence*) and in the lessons register under [Subcore 7-T §6 Lessons Across Bodies](subcore_07.200_public_root_cause_evaluation_office.md#6-lessons-across-bodies).
 
 <a id="9-training-and-competence-evaluation"></a>
 ### 9. Training and Competence Evaluation
@@ -322,7 +322,7 @@ Protect personal and restricted information. Combine or withhold identifying det
 
 *In plain terms: affected sentients can challenge an incomplete explanation. Reviewers must check whether corrections worked.*
 
-Affected sentients and protected reporters may challenge a missing, delayed, conflicted, or inadequate analysis or correction before the forum identified under [Chapter Sixteen §4 Default Venue and Primary Stakes](core_16.000_forum.md#4-default-venue-and-primary-stakes). Preserve access to independent verification and correction under [Article XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*).
+Affected sentients and protected reporters may challenge a missing, delayed, conflicted, or inadequate analysis or correction before the forum identified under [Chapter Fifteen §4 Default Venue and Primary Stakes](core_15.000_forum.md#4-default-venue-and-primary-stakes). Preserve access to independent verification and correction under [Article XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*).
 
 - **Monitoring failures:** apply the Integrity Forum referral rules in [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures) whenever their criteria are met. Other matters follow the ordinary forum and review rules.
 - **Certification and recertification:** the reviewing forum must examine required analyses, missed triggers, overdue work, recurrence, and evidence that corrective measures worked. Document unresolved risks and follow-up in the System Certification Record or Institutional Certification Record, as applicable. Existing certification and reopening rules govern the outcome.

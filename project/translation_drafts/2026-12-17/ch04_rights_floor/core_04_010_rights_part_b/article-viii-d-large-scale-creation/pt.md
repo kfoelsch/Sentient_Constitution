@@ -1,6 +1,6 @@
 <!-- locale: pt -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 3b0519cbb7041e3d9c563b5a77afa3ddea70216db869aa6ec3284f12d195e367 -->
+<!-- canonical-section-sha256: 0d40b5d3fff64c01e009b2ba718e8443b86ba563a7a798ced31d37bef8ec58e4 -->
 <!-- source-title: Article VIII-D: Large-Scale Creation -->
 <!-- source-anchor: #article-viii-d-large-scale-creation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -43,5 +43,5 @@ Este Artigo estabelece quando a criação em grande escala exige revisão indepe
   - como os direitos de cada um serão atendidos, incluindo cuidados, energia, computação, moradia e educação conforme a necessidade;
   - como o apoio continuará se o criador falhar ou se retirar, para que nenhum ser dependa dele para sobreviver ou funcionar;
   - como seus valores e capacidades serão formados e quem os representará de modo independente.
-- Quem revisa: o revisor fica fora da [linha de controle material](definitions/governance_architecture.md#defa-s48-material-control-line) do criador e é nomeado pelo fórum que examina a questão conforme o Capítulo Dezesseis (Normas, encaminhamento e casos de fórum). A decisão pode ser contestada ali.
+- Quem revisa: o revisor fica fora da [linha de controle material](definitions/governance_architecture.md#defa-s48-material-control-line) do criador e é nomeado pelo fórum que examina a questão conforme o Capítulo Quinze (Normas, encaminhamento e casos de fórum). A decisão pode ser contestada ali.
 - O que a revisão pode ponderar: apenas direitos, apoio e independência dos seres criados, e um plano que cumpra os requisitos deve ser aprovado. Não pode prever, perguntar ou ponderar como alguém votaria nem limitar a criação para preservar um equilíbrio político.

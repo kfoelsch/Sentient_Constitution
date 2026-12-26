@@ -356,7 +356,7 @@ See **Anti-Segmentation Principle**.
 
     - re-introduction framings that route the prohibited measure through:
       - Subcore 10-D impact slots or Chapter Fourteen designation ("final slot 8 / slot 9" predicates);
-      - **Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*) emergency measures;
+      - **Chapter Sixteen §6** (*Emergency Measures and Continuation Burden*) emergency measures;
       - **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) Adoption Transition or re-baselining governance;
       - adopter-document custody; or
       - comparable mechanisms;
@@ -461,7 +461,7 @@ See **Anti-Segmentation Principle**.
     - protected-characteristic-based targeting; or
     - substrate-class compulsion into combatant status.
   - **Tertiary failure:**
-    - emergency-dressed normalization through indefinite extension or routinized reauthorization without substantive review (**Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*) and this entry); or
+    - emergency-dressed normalization through indefinite extension or routinized reauthorization without substantive review (**Chapter Sixteen §6** (*Emergency Measures and Continuation Burden*) and this entry); or
     - reading this entry as a predicate for, or alignment with, irreversible involuntary deprivation outside combat — such measures are categorically prohibited under **Article XXIX-B** (*Restriction Floors*) as revised and are governed with [Irreversible Deprivation Measure](force_and_coercion.md#defa44-irreversible-deprivation-measure).
 
 ---
@@ -550,7 +550,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Subcore 19-F Exceptional Powers Oversight](../subcore_19.060_exceptional_powers_oversight.md#subcore-19-f-exceptional-powers-oversight).
+- Canonical owner: [Subcore 18-F Exceptional Powers Oversight](../subcore_18.060_exceptional_powers_oversight.md#subcore-18-f-exceptional-powers-oversight).
 - Cluster component: [Def.A4 *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](force_and_coercion.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm).
 - Read with:
   - [Article XXVI-D](../core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) (*Act Records for Exceptional Powers*),
@@ -572,7 +572,7 @@ See **Anti-Segmentation Principle**.
     - the limits on the powers themselves, which the Articles on force and covert power in Chapter Four, Part E, set;
     - each body's own duties, which its own subcore sets.
   - **Depends on:** [Use of Force](force_and_coercion.md#defa45-use-of-force).
-  - The rules are stated in [Subcore 19-F Exceptional Powers Oversight](../subcore_19.060_exceptional_powers_oversight.md#subcore-19-f-exceptional-powers-oversight); this entry gives only the meaning of the term.
+  - The rules are stated in [Subcore 18-F Exceptional Powers Oversight](../subcore_18.060_exceptional_powers_oversight.md#subcore-18-f-exceptional-powers-oversight); this entry gives only the meaning of the term.
 <a id="exceptional-powers-oversight-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*

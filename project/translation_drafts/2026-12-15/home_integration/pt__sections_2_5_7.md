@@ -238,7 +238,7 @@ Um agrupamento dependente acrescenta um cabeçalho antes de seus membros. Esse c
 <details>
 <summary><strong><span style="color: #2563eb;">Rastro</span></strong></summary>
 
-- Piso do titular: [Chapter Twenty §6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
+- Piso do titular: [Chapter Nineteen §6.3](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (19.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
 - Leia com:
   - [Preâmbulo §3.2 disciplina das camadas de governança](../../../../core_00.000_preamble.md#32-governance-layers);
   - [System Charter](../../../../subcore_03.075_band_continuity_3.md#system-charter),
@@ -287,7 +287,7 @@ Quando o escopo de admissão é atendido, este agrupamento reúne as regras dent
 Não substitui:
 
 - [Escolha Constitucional Fundamental](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice);
-- equal-weight authorization rules under **[Capítulo Vinte §6.1 Direito e Elegibilidade](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**; or
+- equal-weight authorization rules under **[Capítulo Dezenove §6.1 Direito e Elegibilidade](../../../../core_18.000_governance.md#61-entitlement-and-eligibility)**; or
 - emergency exception controls under [Emergency Pre-Deliberation Action (Binding Collective Choice)](../../../../subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice).
 
 When any of those stakeholder-choice questions is in play, read the cluster members together rather than treating one as enough on its own.
@@ -310,7 +310,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 - [Binding Stakeholder Choice — Decision-Resolution Requirements](../../../../subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process);
 - [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice);
 - [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
-- [Capítulo Vinte §6.3 Requisitos de Resolução de Decisão para Escolha Vinculante](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
+- [Capítulo Dezenove §6.3 Requisitos de Resolução de Decisão para Escolha Vinculante](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
 
 **Prevenção de evasão. As partes são deliberação, representação, ponderação, registro e conflito de direitos. Verificar uma enquanto as demais falham constitui descumprimento. Nenhum dos casos seguintes basta por si só para cumprir a regra**
 
@@ -373,7 +373,7 @@ Veja o **Princípio Antissegmentação**.
     - deliberação simulada;
     - revisão plural meramente formal; ou
     - impedir contestação ou reabertura legal quando exigida.
-  - Piso do titular: [Capítulo Vinte §6.3 Requisitos de Resolução de Decisão para Escolha Vinculante](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - Piso do titular: [Capítulo Dezenove §6.3 Requisitos de Resolução de Decisão para Escolha Vinculante](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 ---
 
@@ -388,7 +388,7 @@ Veja o **Princípio Antissegmentação**.
       - [Dependência](../../../../subcore_03.075_band_continuity_3.md#dependency);
       - **standing**; or
       - fatores semelhantes.
-      Estes limites **não** substituem as regras de uma pessoa, um voto [Escolha Constitucional Fundamental](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice) regras. Leia [Preâmbulo §3.2 disciplina das camadas de governança](../../../../core_00.000_preamble.md#32-governance-layers) para determinar quais regras se aplicam (**[Capítulo Vinte §6.1 Direito e Elegibilidade](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**).
+      Estes limites **não** substituem as regras de uma pessoa, um voto [Escolha Constitucional Fundamental](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice) regras. Leia [Preâmbulo §3.2 disciplina das camadas de governança](../../../../core_00.000_preamble.md#32-governance-layers) para determinar quais regras se aplicam (**[Capítulo Dezenove §6.1 Direito e Elegibilidade](../../../../core_18.000_governance.md#61-entitlement-and-eligibility)**).
     - **Regra:** Limite a representação e a ponderação na governança já autorizada segundo os fatores aqui listados.
     - **Não constitui defesa:** O peso de partes interessadas não cria autoridade fora do domínio autorizado.
   - **Fora do escopo:**
@@ -410,7 +410,7 @@ Veja o **Princípio Antissegmentação**.
     - pesos não publicados;
     - domínio não controlado de um único fator; or
     - ausência de contestação ou revalidação quando a classe do mecanismo exige revisão periódica.
-  - Piso do titular: [Capítulo Vinte §6.3 Requisitos de Resolução de Decisão para Escolha Vinculante](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - Piso do titular: [Capítulo Dezenove §6.3 Requisitos de Resolução de Decisão para Escolha Vinculante](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 ---
 
@@ -453,5 +453,5 @@ Veja o **Princípio Antissegmentação**.
   - **Falha primária:**
     - uma escolha vinculante é finalizada sem relato escrito claro de como os direitos em conflito foram resolvidos, quando seus efeitos importam; or
     - faltam partes exigidas do registro quando há conflito real de direitos.
-  - Piso do titular: [Capítulo Vinte §6.3 Requisitos de Resolução de Decisão para Escolha Vinculante](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - Piso do titular: [Capítulo Dezenove §6.3 Requisitos de Resolução de Decisão para Escolha Vinculante](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 <!-- ch3-example:end -->

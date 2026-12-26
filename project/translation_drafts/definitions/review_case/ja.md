@@ -5,7 +5,7 @@
 <details>
 <summary><strong>履歴</strong></summary>
 
-- 所管：[第十六章 §5.1 申立て](../core_16.000_forum.md#51-intakes)（16.000 §5.1）。[第十六章 §5.4 認証記録への異議](../core_16.000_forum.md#54-contests-of-certification-records)、[第十六章 §5.5 地位記録への異議](../core_16.000_forum.md#55-contests-of-standing-records)、[第十六章 §5.6 採用移行記録への異議](../core_16.000_forum.md#56-contests-of-adoption-transition-records)も参照。
+- 所管：[第十五章 §5.1 申立て](../core_15.000_forum.md#51-intakes)（15.000 §5.1）。[第十五章 §5.4 認証記録への異議](../core_15.000_forum.md#54-contests-of-certification-records)、[第十五章 §5.5 地位記録への異議](../core_15.000_forum.md#55-contests-of-standing-records)、[第十五章 §5.6 採用移行記録への異議](../core_15.000_forum.md#56-contests-of-adoption-transition-records)も参照。
 - 関連項目：[直接事件](forums_and_routing.md#defa23-direct-case)、[フォーラム事件記録](forums_and_routing.md#defa25-forum-case-record)、[地位記録](standing.md#defa312-standing-record)、[採用移行記録](adoption_and_transition.md#defc-i3-adoption-transition-record)、[異議申立て席](governance_architecture.md#defa-s31-contest-seat)、[争訟可能性](accountability_and_redress.md#defa-s16-contestability)。
 
 </details>

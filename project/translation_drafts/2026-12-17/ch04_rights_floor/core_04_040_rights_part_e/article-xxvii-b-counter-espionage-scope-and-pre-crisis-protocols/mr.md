@@ -16,7 +16,7 @@
   - [§6 विश्वास](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
   - [§7.1](core_02.000_values_principles.md#71-limitation-discipline), and
   - [§12.1.5](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
-- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)(*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (16.000 §5.1)(*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -44,7 +44,7 @@
 
 प्रत्येक संबंधित संस्थेने गरज पडण्यापूर्वी स्वतंत्र प्रक्रियेतून मंजूर प्रतिसाद पद्धत प्रकाशित करावी. त्यात तपास सुरू करण्यास पुरेशी तथ्ये, अनुमत उपाय व प्रत्येकाचा मंजूरकर्ता, मुदती व समापनाची वेळ, संशयिताला सूचना व आक्षेपाची पद्धत आणि निर्दोष ठरलेल्या अस्तित्वाचा प्रवेश, दर्जा व नोंद पूर्ववत करण्याची पद्धत असावी. मर्यादा सार्वजनिक असाव्यात. गोपनीयता विशिष्ट पद्धती व चालू मोहिमा लपवू शकते, बंधनकारक नियम नाहीत.
 
-- नियमांबाहेर तात्काळ उपाय नाहीत. पद्धतीत अनुमती नसलेला उपाय केवळ यानुसार आणीबाणीचा उपाय म्हणून वापरता येईल [प्रकरण सहा §8 आणि प्रकरण सतरा §5.1](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) तो किमान आवश्यक, शक्य असल्यास उलटवता येणारा, तत्काळ नोंदवलेला व स्वतंत्रपणे तपासलेला असावा आणि स्वतंत्र मंजुरी नसल्यास आपोआप संपावा.
+- नियमांबाहेर तात्काळ उपाय नाहीत. पद्धतीत अनुमती नसलेला उपाय केवळ यानुसार आणीबाणीचा उपाय म्हणून वापरता येईल [प्रकरण सहा §8 आणि प्रकरण सोळा §5.1](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) तो किमान आवश्यक, शक्य असल्यास उलटवता येणारा, तत्काळ नोंदवलेला व स्वतंत्रपणे तपासलेला असावा आणि स्वतंत्र मंजुरी नसल्यास आपोआप संपावा.
 
 - आणीबाणी नियम बदलत नाही. पद्धतीतील बदलाला तीच स्वतंत्र मंजुरी लागते आणि तो केवळ पुढील काळासाठी लागू होतो.
 

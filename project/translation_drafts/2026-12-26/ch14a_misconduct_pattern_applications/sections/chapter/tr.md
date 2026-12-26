@@ -1,6 +1,6 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 58ad0dd390c35a7f48584357beee2da372545bfc1829c8aabf43b3a0d17afe79 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: cc2ce7e0e9cfc4ffebaf0ecc5be1eccefb6eef9cba4f690f6198e70fbd1d6315 -->
 <!-- source-title: SUBCORE 14-A: ANTI-CONSTITUTIONAL MISCONDUCT — PATTERN APPLICATIONS AND CRITERIA ROUTING -->
 <!-- source-anchor: #subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@
 > - **Yer değiştirmeyi önleme kuralı:** Alt Çekirdek 14-A, On Dördüncü Bölümün ACMD ölçütlerini, uygulama kurallarını veya usul güvencelerini tekrarlamaz. Forum, sistem ve kurumların işleyişi ilgili bölümlerde kalır.
 >
 > **Önceki:** [Bölüm On Dört](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*nitelendirme ölçütleri ve güvenceler*); belirtildiği yerde Alt Çekirdek 10-F Soru 3’ün kontrollü yol kilidinin çift katmanlı yansıması.
-> **Sonraki:** Nihai ACMD sonrası Alt Çekirdek 10-F statü etkisi bütünleştirmesi; On Altıncı Bölüm forum yönlendirmesi ve sertifikasyonu.
+> **Sonraki:** Nihai ACMD sonrası Alt Çekirdek 10-F statü etkisi bütünleştirmesi; On beşinci Bölüm forum yönlendirmesi ve sertifikasyonu.
 
 </details>
 

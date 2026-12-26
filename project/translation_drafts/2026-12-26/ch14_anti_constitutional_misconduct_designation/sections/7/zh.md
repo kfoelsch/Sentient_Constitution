@@ -1,6 +1,6 @@
 <!-- locale: zh -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 0cf9c5e71b579266f3a9a2b72cda61a3b3ebd2a2616fc0d14008472efb4680c4 -->
+<!-- canonical-section-sha256: 4964522c13795926bc98f76b369069feee807be5609e44e9b8ff33faa50b3602 -->
 <!-- source-title: 7. Due-Process Safeguards, Remedy, and Prevention -->
 <!-- source-anchor: #7-due-process-safeguards-remedy-and-prevention -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -23,7 +23,7 @@
   - [子核心14-A — §7.2](subcore_14.010_misconduct_pattern_applications.md#72-infrastructure-denial-destruction-or-dependency-cutoff-conduct) (*拒绝或破坏基础设施及切断依赖行为*);
   - [子核心14-A — §8](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction) (*妨碍问责*).
 - 下游： [§7.1](#71-remedy-and-correction-anti-constitutional) (*救济与纠正（反宪法）*); [§7.2](#72-prevention--anti-constitutional-locks) (*预防——反宪法限制*); [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*自愿公开问责表达（反宪法）*).
-- 论坛规范：[第十六章 §4](core_16.000_forum.md#4-default-venue-and-primary-stakes)（16.000 §4）和[第十七章§4 提级与裁定问题](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling)（17.000 §4）涵盖诚信论坛默认牵头、论坛类别适用正当程序、移交与认证。将**第7节**与**第四章****第XXIX条**（*经核实违规后的正义*）并读。
+- 论坛规范：[第十五章 §4](core_15.000_forum.md#4-default-venue-and-primary-stakes)（15.000 §4）和[第十六章§4 提级与裁定问题](core_15.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling)（16.000 §4）涵盖诚信论坛默认牵头、论坛类别适用正当程序、移交与认证。将**第7节**与**第四章****第XXIX条**（*经核实违规后的正义*）并读。
 - 并读：[第二十九-A条：正义目标与范围](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope)的审查与公布保障；[子核心3-A至3-C](subcore_03.010_definition_structure.md)的公布追踪标准；[第十二章 §3](core_12.000_violation_consequences.md#3-violation-correction-and-prevention)（12.000 §3）（*违规、纠正与预防*）的一般救济 → 限制 → 表达规则，本节将其具体化。
 </details>
 

@@ -1,6 +1,6 @@
 <!-- locale: mr -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 710a10cd0eeaa5b9c7168217586de66a88b56f70b6164b478689c66b8c334fc9 -->
+<!-- canonical-section-sha256: a1d6c8f95acf2370a279b133f35e99f462434322b8ec5f1adfd56ee3f5ab1963 -->
 <!-- source-title: 9. Amendment, Review, and Scope Misalignment -->
 <!-- source-anchor: #9-amendment-review-and-scope-misalignment -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -23,7 +23,7 @@
 <summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
 - आधीचे आधार: [§5](#5-what-system-and-institutional-charters-must-state); [अध्याय 2 §17.4](core_02.050_governance_incentive_application.md#174-ongoing-justification) (2.050 §17.4).
-- पुढील वापर: [8-F §4](subcore_08.060_system_alignment_certification_records_recertification.md#4-recertification-and-reopening) (S8-F §4) ; [अध्याय 17 §3.3](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (17.000 §3.3)
+- पुढील वापर: [8-F §4](subcore_08.060_system_alignment_certification_records_recertification.md#4-recertification-and-reopening) (S8-F §4) ; [अध्याय 16 §3.3](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (16.000 §3.3)
 - सोबत वाचा: [प्रणाली सीमा अखंडता](definitions/systems_institutions_charters.md#defc-s910-system-boundary-integrity); **CI-6.205 §1** ; **CI-6.205 §6** .
 </details>
 

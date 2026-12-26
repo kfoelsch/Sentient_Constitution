@@ -10,9 +10,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">اقرأ مع</span></strong></summary>
 
-- [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) · XXX-C
+- [Chapter Sixteen §5](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) · XXX-C
 - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) · XVII-B
-- [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXX-A
+- [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXX-A
 
 </details>
 
@@ -62,4 +62,4 @@
 - التصعيد؛
 - تناسب التدخل؛
 - حدود الطوارئ؛ و
-- المهل الافتراضية بحسب الفئات. [§](definitions/apex_timeliness_leg.md#timeliness-constitutional) [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) [§](core_00.000_preamble.md#two-constitutional-aims) [§](core_00.000_preamble.md#material-stake) [§](definitions/apex_timeliness_leg.md#timeliness-constitutional) [§](definitions/apex_timeliness_leg.md#timeliness-constitutional-a) [§](definitions/apex_accountability_leg.md#accountability)
+- المهل الافتراضية بحسب الفئات. [§](definitions/apex_timeliness_leg.md#timeliness-constitutional) [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) [§](core_00.000_preamble.md#two-constitutional-aims) [§](core_00.000_preamble.md#material-stake) [§](definitions/apex_timeliness_leg.md#timeliness-constitutional) [§](definitions/apex_timeliness_leg.md#timeliness-constitutional-a) [§](definitions/apex_accountability_leg.md#accountability)

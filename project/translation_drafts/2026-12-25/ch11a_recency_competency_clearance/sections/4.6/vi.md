@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: a65cee7fa5f3886c663598e35f2f2561e5b6ab90cadc4ed5ee58dd8c35b1412f -->
-<!-- canonical-section-sha256: e6da309d0febabed9fb9a64bbd4c8f0a47c7104c4a932a634b027e6e96c249b1 -->
+<!-- source-file-sha256: 9ffb8721f5749e24001a2a2d6a1cfe664ff0c7f0f5e081d97b2040032968904e -->
+<!-- canonical-section-sha256: e37ff99e002a945d07368f4ae8732cd33fb8fc967bb1fd11475ca1d0dba70dec -->
 <!-- source-title: 4.6 Practice License, Practice Clearance, and Joint Professional Practice -->
 <!-- source-anchor: #46-practice-license-practice-clearance-and-joint-professional-practice -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,8 +15,8 @@
   - [Điều XIII-D](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Giấy phép và xác nhận hành nghề*) giấy phép và xác nhận;
   - [§4.5 Giấy phép và xác nhận hành nghề](#45-practice-licenses-and-practice-clearances) cách đạt và sử dụng giấy phép hay xác nhận;
   - [Chương Mười một §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) ngưỡng và xác nhận năng lực;
-  - [Chương Mười bảy §3.2 Phạm vi Diễn đàn Kỹ thuật](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (17.000 §3.2) kết luận diễn đàn kỹ thuật;
-  - **CF-16.440** (*diễn đàn kỹ thuật chuyên môn*);
+  - [Chương Mười sáu §3.2 Phạm vi Diễn đàn Kỹ thuật](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (16.000 §3.2) kết luận diễn đàn kỹ thuật;
+  - **CF-15.440** (*diễn đàn kỹ thuật chuyên môn*);
   - [Chương Sáu §7](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (6.000 §7) *các vị trí giữ chung*.
 - Đọc cùng: [Chương Năm §3.1 Ai phải công bố](core_05.000_charters.md#31-who-must-publish) (5.000 §3.1) (*Doanh nghiệp và hình thức tương đương*); [Tính Trọng yếu theo Lĩnh vực](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Tiểu lõi 9-B §3.2 Điều chỉnh theo lớp](subcore_09.020_institutional_alignment_certification_evaluation.md#32-scaling-by-class) (S9-B §3.2).
 </details>
@@ -76,10 +76,10 @@
 - **Vị trí bên tiếp nhận giữ:** xác minh hoặc cho phép, ghi và tranh chấp cho hành vi của cơ sở, ngoài [Tuyến Kiểm soát Thực chất](definitions/governance_architecture.md#defa-s48-material-control-line) của người hành nghề. Người hành nghề giữ vị trí khởi xướng. Khi thành viên rời, bên giao Hồ sơ Hành vi và bàn giao vị trí ghi theo [Chương Sáu §7 Điều chỉnh Tương xứng và Kiêm nhiệm](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (*vị trí giữ chung*, *rời đi*).
 - **Bên tiếp nhận cũng thuộc phạm vi:** là Cơ quan Lớp L trở lên. Bên công bố hiến chương riêng, người giữ chức chủ chốt qua kiểm tra thành lập, và giữ bốn vị trí với đường độc lập bên ngoài khi tiếp nhận, kỷ luật hoặc loại thành viên ([Chương Sáu §7 Điều chỉnh Tương xứng và Kiêm nhiệm](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting), *hành vi của nhóm*).
 - **Bên tiếp nhận không đặt tiêu chuẩn:** tiêu chí cho hành vi liệt kê từ kết luận diễn đàn kỹ thuật. Bên có thể cấp xác nhận hay chứng nhận nhưng không viết tiêu chí, thành viên không được kiểm soát hội đồng đặt tiêu chí.
-- **Quyết định của diễn đàn kỹ thuật:** năng lực, mức hành nghề và phép kiểm bên tiếp nhận áp dụng từ diễn đàn theo [Chương Mười bảy §3.2 Phạm vi Diễn đàn Kỹ thuật](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) và **CF-16.440 §4** (*Chức năng cốt lõi*). Tiêu chuẩn chung ràng buộc bên trong phạm vi tiếp nhận; chỉ được lệch qua sai biệt ghi nhận ([Tiểu lõi 17-A §4 Sai lệch và biến thể](subcore_17.010_shared_technical_standards.md#4-departure-and-variance)).
+- **Quyết định của diễn đàn kỹ thuật:** năng lực, mức hành nghề và phép kiểm bên tiếp nhận áp dụng từ diễn đàn theo [Chương Mười sáu §3.2 Phạm vi Diễn đàn Kỹ thuật](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) và **CF-15.440 §4** (*Chức năng cốt lõi*). Tiêu chuẩn chung ràng buộc bên trong phạm vi tiếp nhận; chỉ được lệch qua sai biệt ghi nhận ([Tiểu lõi 16-A §4 Sai lệch và biến thể](subcore_16.010_shared_technical_standards.md#4-departure-and-variance)).
   - Kết luận rủi ro từ Văn phòng Rủi ro Công theo [§4.5 Giấy phép và xác nhận hành nghề](#45-practice-licenses-and-practice-clearances), không từ diễn đàn kỹ thuật.
-  - Diễn đàn duy trì tiêu chuẩn (**CF-16.440 §9**, *Tiêu chuẩn chung và thực thi phi tập trung*), nghe tranh chấp tính hợp lệ, trả lời câu hỏi kỹ thuật của diễn đàn dẫn đầu về sự phù hợp yêu cầu của bên tiếp nhận và ngồi trong hội đồng độc lập với các bên đó (**CF-16.440 §14**, *Độc lập và thành phần*).
-  - **Quyết định của diễn đàn thể chế:** tranh chấp hành vi bên tiếp nhận như từ chối, kỷ luật, loại bỏ, phí hội viên, độc quyền hay thất bại chuyển đến nhóm Diễn đàn Thể chế làm đầu mối. Nhóm áp dụng tiêu chuẩn kỹ thuật vào sự kiện khi phù hợp (**CF-16.440 §10**, *Giao diện Diễn đàn Thể chế*). Diễn đàn kỹ thuật không công nhận bên tiếp nhận, nhận hay loại thành viên, đặt phí hoặc xử lý tranh chấp thường lệ, và không được dùng làm bên cấp phép ([Tiểu lõi 17-A §3 Giới hạn đặt tiêu chuẩn](subcore_17.010_shared_technical_standards.md#3-standard-setting-constraints)).
+  - Diễn đàn duy trì tiêu chuẩn (**CF-15.440 §9**, *Tiêu chuẩn chung và thực thi phi tập trung*), nghe tranh chấp tính hợp lệ, trả lời câu hỏi kỹ thuật của diễn đàn dẫn đầu về sự phù hợp yêu cầu của bên tiếp nhận và ngồi trong hội đồng độc lập với các bên đó (**CF-15.440 §14**, *Độc lập và thành phần*).
+  - **Quyết định của diễn đàn thể chế:** tranh chấp hành vi bên tiếp nhận như từ chối, kỷ luật, loại bỏ, phí hội viên, độc quyền hay thất bại chuyển đến nhóm Diễn đàn Thể chế làm đầu mối. Nhóm áp dụng tiêu chuẩn kỹ thuật vào sự kiện khi phù hợp (**CF-15.440 §10**, *Giao diện Diễn đàn Thể chế*). Diễn đàn kỹ thuật không công nhận bên tiếp nhận, nhận hay loại thành viên, đặt phí hoặc xử lý tranh chấp thường lệ, và không được dùng làm bên cấp phép ([Tiểu lõi 16-A §3 Giới hạn đặt tiêu chuẩn](subcore_16.010_shared_technical_standards.md#3-standard-setting-constraints)).
 
 *Bảo đảm chống chi phối.* Điều kiện và hành vi bên tiếp nhận được kiểm tra theo các quy tắc sau
 
@@ -105,7 +105,7 @@
 - **Nếu bên tiếp nhận thất bại:** khi giải thể, mất chứng nhận hoặc bị lệnh thu hẹp, thành viên mặc định có chín mươi ngày để chọn bên khác hoặc đường trực tiếp không gián đoạn trạng thái. Văn bản có thể công bố thời hạn khác có lý do.
 - **Lấy mẫu:** chứng nhận bên tiếp nhận theo [Tiểu lõi 9-B §3.2 Điều chỉnh theo lớp](subcore_09.020_institutional_alignment_certification_evaluation.md#32-scaling-by-class) lấy mẫu hành vi thành viên đối chiếu vị trí bên giữ.
 
-**Ví dụ tham chiếu.** Chu trình Hồ sơ Trạng thái theo [Tiểu lõi 10-B §7.1 Tách biệt Nghĩa vụ](subcore_10.020_standing_assessment.md#71-separation-of-duties) — yêu cầu (vị trí 1) → xác minh (vị trí 2) → nhập và giữ (vị trí 3) → tranh chấp (vị trí 4) — là ví dụ bốn vị trí cốt lõi. Kế hoạch ngăn giữ theo [Chương Mười bảy §6 Biện pháp khẩn cấp và nghĩa vụ chứng minh tiếp tục](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) — ngăn giữ (vị trí 6), điều kiện tham gia (vị trí 7) và chứng minh tiếp tục (vị trí 2) — là ví dụ vị trí giới hạn thời gian. Nếu danh mục khác văn bản gốc nào thì văn bản gốc đó chi phối.
+**Ví dụ tham chiếu.** Chu trình Hồ sơ Trạng thái theo [Tiểu lõi 10-B §7.1 Tách biệt Nghĩa vụ](subcore_10.020_standing_assessment.md#71-separation-of-duties) — yêu cầu (vị trí 1) → xác minh (vị trí 2) → nhập và giữ (vị trí 3) → tranh chấp (vị trí 4) — là ví dụ bốn vị trí cốt lõi. Kế hoạch ngăn giữ theo [Chương Mười sáu §6 Biện pháp khẩn cấp và nghĩa vụ chứng minh tiếp tục](core_15.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) — ngăn giữ (vị trí 6), điều kiện tham gia (vị trí 7) và chứng minh tiếp tục (vị trí 2) — là ví dụ vị trí giới hạn thời gian. Nếu danh mục khác văn bản gốc nào thì văn bản gốc đó chi phối.
 
 ---
 

@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 9afd6b9242c04da1b47bbc495a89a8182bc279127cc66e6f36f213d09c10ed8d -->
-<!-- canonical-section-sha256: ba05f58cd66dc6f5cb05d53b0a17d17076d50fc0c9a47b0d8795267614dee36b -->
+<!-- canonical-section-sha256: 4991867b13c111786c9c7a8acd70223486b5707db420684131f5444905c7d36c -->
 <!-- source-title: 7. The Bodies This Constitution Creates -->
 <!-- source-anchor: #7-the-bodies-this-constitution-creates -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,5 +13,5 @@
 
 **機関の追加：**
 
-- **全採用主体に必要な機関の追加：** [第二十二章](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) に基づく改正によって行い、ここに項目を設け、本章にサブコアファイルを付ける。
+- **全採用主体に必要な機関の追加：** [第二十一章](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) に基づく改正によって行い、ここに項目を設け、本章にサブコアファイルを付ける。
 - **一採用主体が自ら設ける機関：** 独立機関に指定する場合は [§3 機関を独立させる要件](#3-what-makes-a-body-independent) に従い、運営規則は採択された実施文書とする。

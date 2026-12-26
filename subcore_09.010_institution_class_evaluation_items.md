@@ -42,7 +42,7 @@ Two rules on what organizations do close the file:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad); [Chapter Two §17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
+- Upstream: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad); [Chapter Two §17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17).
 - Read with: **Article XV-A** (*Non-Capture Structure*).
 
 </details>
@@ -110,7 +110,7 @@ Institution class is decided by the greatest material impact the Institution has
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation).
-- Read with: [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity); [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation).
+- Read with: [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) (5.000 §7); [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation).
 
 </details>
 
@@ -173,13 +173,13 @@ Every certification pass evaluates these eight items, under [Subcore 9-B §4 Who
        - stay free of conflicts, capture, and corruption, under **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*);
        - be open and reachable, under **CI-4.205** (*Transparency, participation, and accessible challenge and service pathways*);
        - use resources and incentives soundly, under **CI-4.215** (*Resource stewardship and incentive integrity*); and
-       - be able to put harm right, under **CI-19.210** (*Remedy systems and institutional redress capacity*).
+       - be able to put harm right, under **CI-18.210** (*Remedy systems and institutional redress capacity*).
      - **Its own processes:** each process the Institution runs outside any System is monitored as [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires) requires for its monitoring class, and its signals were investigated and fixed. Required monitoring that is missing or misreported is a finding. A process inside a System is instead tested in that System's certification, under [Subcore 8-B §4.5 Duties for the System's Class](subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class).
      - **Its audit feed:** an Institution of Class A, B, or C keeps the automatic feed to the Public Audit Office that [Subcore 7-G §4.2 Automatic Audit Information](subcore_07.070_public_audit_office.md#42-automatic-audit-information) requires, and the feed is complete and unfiltered.
-     - **Its steward duties:** where the Institution is a Critical System Steward under [§6 Classification as Steward](#6-classification-as-steward), it meets the duties of [CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Critical System Stewardship*) in practice, at its [stewardship level](#7-stewardship-criticality-levels). An Institution that meets the steward test and does not treat itself as one is a finding.
+     - **Its steward duties:** where the Institution is a Critical System Steward under [§6 Classification as Steward](#6-classification-as-steward), it meets the duties of [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*Critical System Stewardship*) in practice, at its [stewardship level](#7-stewardship-criticality-levels). An Institution that meets the steward test and does not treat itself as one is a finding.
    - **Routes that work:**
      - For the duties from institutional text, the test asks whether the Institution's oversight, accountability, participation, and timeliness routes exist, can be used in fact, and answer inside the times the Institution itself states.
-     - Those times may not be longer than the floor timing for the Institution's class ([Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) and the matching tier's targets in [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)), and a stated time that is longer is itself a finding.
+     - Those times may not be longer than the floor timing for the Institution's class ([Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) and the matching tier's targets in [Subcore 16-B §3 Stage Targets and Outer Bounds](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)), and a stated time that is longer is itself a finding.
      - A route that exists only on paper, one that cannot be reached, and one that is not answered in time are each a finding.
    - The duties stay with those texts and are cited, not restated. A fact found under items 3 to 5 is not found again under this one.
 
@@ -258,14 +258,14 @@ Each evaluation below runs on the Institution's own conduct only where its trigg
 
 - Upstream:
   - **Drafting and roles:**
-    - [CJS-24.105 §8](corpus_joint_structure/cjs_24.105_drafting_contracts.md#cjs-24105-8-two-layer-definition-contract-binding-abstraction--owner-detail) (*Two-Layer Definition Contract (Binding Abstraction + Owner Detail)*);
+    - [CJS-23.105 §8](corpus_joint_structure/cjs_23.105_drafting_contracts.md#cjs-23105-8-two-layer-definition-contract-binding-abstraction--owner-detail) (*Two-Layer Definition Contract (Binding Abstraction + Owner Detail)*);
     - [CJS-3.105 §0](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-0-cross-band-role-definition-preface-and-standing-competency-bar-and-clearance-interface) (*role definition preface*);
     - [Critical system steward](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward);
     - [Stewardship role](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#stewardship-role);
   - **Classes:**
     - [Subcore 8-A §6 Dependency Types (Dep-A–P)](subcore_08.010_system_classification.md#6-dependency-types-dep-ap);
     - [Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class).
-- Downstream: [§7 Stewardship Criticality Levels](#7-stewardship-criticality-levels); [CS-20.305 §13 Relationship to System Classes](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-13-relationship-to-system-classes).
+- Downstream: [§7 Stewardship Criticality Levels](#7-stewardship-criticality-levels); [CS-19.305 §13 Relationship to System Classes](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes).
 - Read with:
   - [Subcore 8-A §3.3 Survival Timeframes](subcore_08.010_system_classification.md#33-survival-timeframes), [Subcore 8-G §9.1 Failure and Resilience](subcore_08.070_duties_by_system_class.md#91-failure-and-resilience), and [Subcore 8-G §9.2 Continuity](subcore_08.070_duties_by_system_class.md#92-continuity);
   - **CJS-3.130 §16** (*dependency integrity and disclosure terms*);
@@ -279,7 +279,7 @@ Each evaluation below runs on the Institution's own conduct only where its trigg
 
 Who counts as a steward is set by the [Critical system steward](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward) role. This section adds the systems-level tests that specialize that role. How demanding the duties are is set in [§7 Stewardship Criticality Levels](#7-stewardship-criticality-levels).
 
-The tests use the affected system's [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record): its **impact class** ([Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class)) and its **dependency types** ([Subcore 8-A §6 Dependency Types (Dep-A–P)](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)). They do not create a separate system-class scale. Ownership and chain rules are in [CS-20.305 §13 Relationship to System Classes](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-13-relationship-to-system-classes).
+The tests use the affected system's [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record): its **impact class** ([Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class)) and its **dependency types** ([Subcore 8-A §6 Dependency Types (Dep-A–P)](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)). They do not create a separate system-class scale. Ownership and chain rules are in [CS-19.305 §13 Relationship to System Classes](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes).
 
 An organization is a **Critical System Steward** if any of these is true:
 
@@ -291,7 +291,7 @@ An organization is a **Critical System Steward** if any of these is true:
 
 Other rules that follow from this:
 
-- A Class C operator that does not meet a relationship indicator stays under the ordinary duties of its system class in [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class), with no **CS-20.305** (*Critical system stewardship*) overlay.
+- A Class C operator that does not meet a relationship indicator stays under the ordinary duties of its system class in [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class), with no **CS-19.305** (*Critical system stewardship*) overlay.
 - If a Class C layer has become something Class A or Class B function cannot do without, reclassify the system under [Subcore 8-A §5.2 Class B](subcore_08.010_system_classification.md#52-class-b-critical-high-dependency-systemically-significant-systems) and apply the Class A or Class B presumption.
 - Class L and Class P do not, by themselves, make an organization a steward.
 
@@ -311,15 +311,15 @@ Other rules that follow from this:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [§6 Classification as Steward](#6-classification-as-steward).
-- Read with: [CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Critical System Stewardship*).
+- Read with: [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*Critical System Stewardship*).
 
 </details>
 
 <br>
 
-*In plain terms: Three stewardship levels, CSS-A to CSS-C, set by how much depends on the steward and how bad its failure would be. The stewardship level sets how demanding the duties in CS-20.305 (*Critical System Stewardship*) are.*
+*In plain terms: Three stewardship levels, CSS-A to CSS-C, set by how much depends on the steward and how bad its failure would be. The stewardship level sets how demanding the duties in CS-19.305 (*Critical System Stewardship*) are.*
 
-Stewardship must reflect risk, system impact, and dependency. The stewardship level sets the scale and intensity of the obligations in [CS-20.305 — Critical System Stewardship](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship).
+Stewardship must reflect risk, system impact, and dependency. The stewardship level sets the scale and intensity of the obligations in [CS-19.305 — Critical System Stewardship](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship).
 
 - **CSS-A (System-Critical):** The steward meets either of these:
   - It is a non-substitutable, or nearly non-substitutable, dependency for Class A operation, recovery, or governance.
@@ -328,9 +328,9 @@ Stewardship must reflect risk, system impact, and dependency. The stewardship le
   - It is a material, high-dependency component for Class B operation, recovery, or governance.
   - Its failure would cause widespread, systemic, or cross-domain disruption, without immediate loss of survival conditions.
 - **CSS-C (Moderate-Criticality):** The steward runs a Class C system or dependency that entered under [§6 Classification as Steward](#6-classification-as-steward) (the gated Class C case), with significant coordination or dependency effects.
-  - **Recovery time:** at this stewardship level, substitution or recovery remains achievable within **14 days**, the Tier B outer bound in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Urgency classification and time-scale*).
+  - **Recovery time:** at this stewardship level, substitution or recovery remains achievable within **14 days**, the Tier B outer bound in [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Urgency classification and time-scale*).
 
-If the same organization also affects Class A or Class B, the highest affected system class governs under [CS-20.305 §4 Scaling Obligations](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-4-scaling-obligations). An organization may not be held at CSS-C to avoid a higher level.
+If the same organization also affects Class A or Class B, the highest affected system class governs under [CS-19.305 §4 Scaling Obligations](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-4-scaling-obligations). An organization may not be held at CSS-C to avoid a higher level.
 
 <a id="8-small-businesses-routine-decisions-and-policy-once-rule"></a>
 ### 8. Small Businesses: Routine Decisions and Policy-Once Rule
@@ -369,7 +369,7 @@ A small business — one run by a single sentient or a few — decides its own a
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification).
-- Read with: [CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Critical System Stewardship*).
+- Read with: [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*Critical System Stewardship*).
 
 </details>
 
@@ -380,7 +380,7 @@ A small business — one run by a single sentient or a few — decides its own a
 <a id="91-what-the-map-is-for"></a>
 #### 9.1 What the Map Is For
 
-Adopters and governed institutions should keep a published crosswalk that places major industries and regulatory domains against **Subcore 8-A** (*System Classification*) and **CS-20.305 — Critical system stewardship**. The map helps sentients locate governed scope and compare similar domains — it does **not** replace system class, stewardship level, or impact analysis.
+Adopters and governed institutions should keep a published crosswalk that places major industries and regulatory domains against **Subcore 8-A** (*System Classification*) and **CS-19.305 — Critical system stewardship**. The map helps sentients locate governed scope and compare similar domains — it does **not** replace system class, stewardship level, or impact analysis.
 
 <a id="92-entries-to-publish"></a>
 #### 9.2 Entries to Publish

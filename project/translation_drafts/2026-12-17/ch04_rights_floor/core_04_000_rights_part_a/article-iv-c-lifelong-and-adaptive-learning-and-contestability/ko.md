@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: 2f4538fae925cf5bbde5f2a3dd3737a4fcabbcd8c7afca9ff9c72aec8b62048b -->
-<!-- canonical-section-sha256: b1b0ab9e1e7bdbf10772cc11c2ef545f1be049d6ca1322239a8260d95ecb081a -->
+<!-- canonical-section-sha256: f0c8bf463243ca9cd40787889fc2b8d9d089d4a34b6e73e5a79d3934b396b4eb -->
 <!-- source-title: Article IV-C: Lifelong and Adaptive Learning and Contestability -->
 <!-- source-anchor: #article-iv-c-lifelong-and-adaptive-learning-and-contestability -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -35,7 +35,7 @@
   - 재교육;
   - 전환 지원.
   
-  이러한 기회는 강요된 구식화나 고착으로 주체성이 무효화되지 않도록 해야 한다. 또한 헌법상 중요한 수탁 책임으로 나아가는 공평한 수탁자 역량 개발 경로도 포함해야 한다(**제20장 제7절** — *승인된 역할, 역량 개발 및 기여*).
+  이러한 기회는 강요된 구식화나 고착으로 주체성이 무효화되지 않도록 해야 한다. 또한 헌법상 중요한 수탁 책임으로 나아가는 공평한 수탁자 역량 개발 경로도 포함해야 한다(**제19장 제7절** — *승인된 역할, 역량 개발 및 기여*).
 - **학습 시스템의 투명성과 이의 제기 가능성:** 학교, 플랫폼 또는 훈련 시스템이 성적, 순위, 추천 또는 배치를 통해 sentient의 미래에 실질적인 영향을 미칠 수 있는 경우, sentient는 그 결정이 어떻게 내려지는지 확인하고, 검토를 받으며, 결정이 잘못되었으면 이의를 제기할 수 있어야 한다.
 
   그러한 시스템은 검토할 수 없는 비밀 규칙 뒤에 숨을 수 없다. 또한 sentient가 자유롭게 선택하지 않을 결정을 하도록 압박하거나 속여서는 안 된다.

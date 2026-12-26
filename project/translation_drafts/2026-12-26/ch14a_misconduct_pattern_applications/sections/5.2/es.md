@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 53832a1511ba3c8e35f91d1446950ddcb0348ff6795759991992eef84b7cc224 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: dfbae532949e5dae9b75774a8548e0c25c7ca4aa7400e1c81dc2ebc7b6676d48 -->
 <!-- source-title: 5.2 Unlawful or Unconstitutional Command Conduct -->
 <!-- source-anchor: #52-unlawful-or-unconstitutional-command-conduct -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,7 +19,7 @@
   - **Capítulo Doce:**
     - [Capítulo Doce §4.4.4](core_12.000_violation_consequences.md#444-collective-accountability) (12.000 §4.4.4) (*Rendición de cuentas colectiva y participación por aquiescencia*);
     - [Capítulo Doce §4.4.3](core_12.000_violation_consequences.md#443-duty-to-resist) (12.000 §4.4.3) (*Deber de resistir instrucciones ilícitas o inconstitucionales*).
-- Contexto de integridad y gobernanza: [Capítulo Dieciséis](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) para remisión a la familia de Integridad cuando la designación final del Capítulo Catorce sea la cuestión principal; [Capítulo Veinte](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000) cuando la autoridad de gobierno, custodia o legitimidad del rol se distorsione materialmente; [Capítulo Cuatro](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Piso de Derechos cuando las órdenes ilícitas o inconstitucionales afecten derechos protegidos, impugnación, revisión o reparación.
+- Contexto de integridad y gobernanza: [Capítulo Quince](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) para remisión a la familia de Integridad cuando la designación final del Capítulo Catorce sea la cuestión principal; [Capítulo Diecinueve](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) cuando la autoridad de gobierno, custodia o legitimidad del rol se distorsione materialmente; [Capítulo Cuatro](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Piso de Derechos cuando las órdenes ilícitas o inconstitucionales afecten derechos protegidos, impugnación, revisión o reparación.
 - Leer con:
   - **Rendición de cuentas:**
     - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability),

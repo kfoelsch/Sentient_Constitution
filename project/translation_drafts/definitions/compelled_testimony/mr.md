@@ -4,7 +4,7 @@
 
 **संदर्भ**
 - हक्कांचा पाया: [**अनुच्छेद XI-D**](../core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*मौनाचा हक्क*) आणि [**अनुच्छेद XVIII-D**](../core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*तथ्ये देण्याची कर्तव्ये*).
-- पुढील उपयोग: [उपमूल 12-A §3.4 खोटी साक्ष प्रकरण-हक्क प्रतिबंध](../subcore_12.010_special_locks.md#34-perjury-standing-lock); [CF-16.420](../corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*अपील, दुय्यम पुनरावलोकन आणि उपायमार्ग संपविण्याचे मार्ग*).
+- पुढील उपयोग: [उपमूल 12-A §3.4 खोटी साक्ष प्रकरण-हक्क प्रतिबंध](../subcore_12.010_special_locks.md#34-perjury-standing-lock); [CF-15.420](../corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways) (*अपील, दुय्यम पुनरावलोकन आणि उपायमार्ग संपविण्याचे मार्ग*).
 - [योग्य प्रक्रिया](accountability_and_redress.md#defa-s17-due-process), [अभिव्यक्ती](agency_consent_expression.md#defp42-expression), आणि [व्यावसायिक अनुपालन](collective_choice_and_association.md#defp-s24-commercial-compliance) यांसह वाचा.
 
 *सोप्या शब्दांत: जाणीवक्षम व्यक्तीने स्वतःहून निवडून न देता, तिला देणे बंधनकारक केलेली साक्ष किंवा उत्तरे. हा विषय तथ्यांचा आहे, विश्वासांचा नाही; म्हणून ती सक्तीची अभिव्यक्ती नाही. तथ्ये देण्याची कर्तव्ये परवानगी देतात तेव्हाच आणि मौनाच्या हक्काच्या संरक्षणासह ती मागता येते.*

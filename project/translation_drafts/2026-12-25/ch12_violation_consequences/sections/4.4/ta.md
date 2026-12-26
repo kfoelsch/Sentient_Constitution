@@ -1,5 +1,5 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
 <!-- canonical-section-sha256: 689a371ab9d60e0eb6f2018d6922236aefeb2b771c82bc92db2d6544d8e71279 -->
 <!-- source-title: 4.4 Special Violation Rules -->
 <!-- source-anchor: #44-special-violation-rules -->

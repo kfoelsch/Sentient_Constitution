@@ -5,7 +5,7 @@
 <details>
 <summary>الأثر</summary>
 
-- المالك المعتمد: [الفصل السابع عشر §5، الحل في الوقت المناسب ودرجات الأهمية والانضباط ضد التأخير](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
+- المالك المعتمد: [الفصل السادس عشر §5، الحل في الوقت المناسب ودرجات الأهمية والانضباط ضد التأخير](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
 - اقرأ مع [نافذة الدرجة](timing_and_urgency.md#defc-i41-tier-window) و[هدف الاستقبال](timing_and_urgency.md#defc-i24-intake-target).
 
 </details>
@@ -18,7 +18,7 @@
   - **ليس دفاعًا:** لا تحدد الكلمة مدة ثابتة.
 - **خارج النطاق:** أي مهلة أو درجة أو إعداد لا توحي به الكلمة؛ ومراجعة تدبير نافذ والاستقبال والإخطار حين يسمي النص المالك المهلة؛ وسجلات الفعل المطلوبة «وقت الفعل»، التي تتبع [الفصل الثاني §15.4، التوثيق عند الفعل](../core_02.040_stewardship_capacity_principles.md#154-document-at-action) كافتراض تصميمي للسجلات لا كمدة. فهذه الأمور لها مواضعها الخاصة.
 - **يعتمد على:** لا شيء.
-- يحدد [الفصل السابع عشر §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) الدرجات والنوافذ والانضباط ضد التأخير. وهذا المدخل يشرح معنى الفصل الثالث فقط.
+- يحدد [الفصل السادس عشر §5](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) الدرجات والنوافذ والانضباط ضد التأخير. وهذا المدخل يشرح معنى الفصل الثالث فقط.
 <a id="promptly-a"></a>
 - **كيفية القياس والتقييم**
   - **المقياس الأساسي:** [عائلة قياس الاستمرارية](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family).

@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: 65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc -->
-<!-- canonical-section-sha256: b1f49c0d9a9e37c3e514dc8416b1dd5258aa95123033cbf55a744bf812f6842b -->
+<!-- canonical-section-sha256: a8205c6b03a7de8b98010bf0e8d60f90a0080035c549db75f36f3ed9b1f5947e -->
 <!-- source-title: Article II: Material Stewardship and Durable-Use Integrity -->
 <!-- source-anchor: #article-ii-material-stewardship-and-durable-use-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,4 +34,4 @@
 
 **인증:** 시스템이나 기관의 행위에 이 조가 적용되면 정렬 인증은 [하위 핵심 8-B §6.7 물적 관리 및 장기 사용 평가](subcore_08.020_system_alignment_certification_evaluation.md#67-material-stewardship-and-durable-use-evaluation)에 따라 평가한다. 인증은 이 하한을 적용하며 좁히지 않는다.
 
-**이행 문서에 맡기는 사항:** **제II조**(*물적 관리와 장기 사용의 무결성*)의 대상 제품, 수리·유지 자격, 의무 발동 기준, 단종 제품의 에스크로와 종료 조치는 [제24장](core_24.000_incorporation.md)에 따라 채택된 이행 문서에 맡긴다.
+**이행 문서에 맡기는 사항:** **제II조**(*물적 관리와 장기 사용의 무결성*)의 대상 제품, 수리·유지 자격, 의무 발동 기준, 단종 제품의 에스크로와 종료 조치는 [제23장](core_22.000_incorporation.md)에 따라 채택된 이행 문서에 맡긴다.

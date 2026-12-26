@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 952c3f71fdd22e38754bf2080912d1ee08d558738884fef1c73b6c5d005fa190 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 742706d910cf45821fa771932f88c7e5b1491b7fd5bcdb0c8193476a1c69b556 -->
 <!-- source-title: 7.2 Infrastructure Denial, Destruction, or Dependency Cutoff Conduct -->
 <!-- source-anchor: #72-infrastructure-denial-destruction-or-dependency-cutoff-conduct -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -24,7 +24,7 @@
       - [Điều XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Nền tảng Độ tin cậy và Tính đáng tin*),
       - [Điều XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Kiểm toán, Minh bạch và Xác minh Độc lập*), và việc triển khai đã thông qua
     - **Quản lý:**
-      - **[CS-20.305 — Quản lý hệ thống trọng yếu](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)**, **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*Vòng đời hệ thống*), và **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery)** (*Cơ chế phân loại hệ thống*) cùng **[Tiểu lõi 8-A — Phân loại Hệ thống](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** các kiểm soát hạ tầng, phụ thuộc, độ tin cậy và phân loại khi liên quan trọng yếu.
+      - **[CS-19.305 — Quản lý hệ thống trọng yếu](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)**, **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*Vòng đời hệ thống*), và **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery)** (*Cơ chế phân loại hệ thống*) cùng **[Tiểu lõi 8-A — Phân loại Hệ thống](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** các kiểm soát hạ tầng, phụ thuộc, độ tin cậy và phân loại khi liên quan trọng yếu.
 - **Mô thức và định tuyến liên quan:**
   - Mô thức liên quan: [§7.1](#71-concentration-based-subversion-criteria-interaction) khi kiểm soát hạ tầng gây thao túng hoặc lạm dụng phụ thuộc; [§5.2](#52-unlawful-or-unconstitutional-command-conduct) khi hành vi được ra lệnh, tự động hóa hay thực thi kỹ thuật; [§6.2](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) khi trách nhiệm giải trình về hành vi hạ tầng bị đàn áp.
   - Định tuyến chủ đề (bắt buộc đọc cùng): [Chương Mười hai §4.5 Hạn chế đặc biệt](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Câu hỏi 3: định tuyến khóa đường có điều kiện cho từ chối hạ tầng hoặc cắt phụ thuộc, chỉ khóa chung*).
@@ -227,6 +227,6 @@ Không được dùng nhãn an ninh, bảo trì, sở hữu, ngân sách hay kh�
 Tiểu mục này **không**:
 - tạo quy tắc sở hữu tiện ích công nói chung;
 - cấm mọi sự loại trừ hoặc kiểm soát an ninh; hoặc
-- di chuyển hoạt động hạ tầng khỏi Chương Bốn, Chương Mười Sáu, giao thức hệ thống đã thông qua hoặc luật triển khai.
+- di chuyển hoạt động hạ tầng khỏi Chương Bốn, Chương Mười lăm, giao thức hệ thống đã thông qua hoặc luật triển khai.
 
 Nó định tuyến việc đánh giá mô thức vào các tiêu chí ACMD và bảo đảm thủ tục hiện có của tệp này.

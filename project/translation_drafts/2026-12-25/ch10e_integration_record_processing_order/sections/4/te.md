@@ -1,5 +1,5 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 6d548d329a1f705a2f33831897260896bd62d655c7ba9557921717d1699ab55d -->
+<!-- source-file-sha256: 0584beb20e897e18b90222a0f3681c4e2a0ca1f7d15c8a90312db09272520a5d -->
 <!-- canonical-section-sha256: 36991622c6fb1e74bca4a31bb5b84aea3a45f583f501b265148fafc48cb5f976 -->
 <!-- source-title: 4. What the Integration Record Identifies -->
 <!-- source-anchor: #4-what-the-integration-record-identifies -->

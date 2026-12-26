@@ -5,7 +5,7 @@
 <details>
 <summary>मागोवा</summary>
 
-- अधिकृत स्वामी: [अध्याय सतरा §5 वेळेवर निराकरण, महत्त्वाचेपणाचे स्तर आणि विलंबविरोधी शिस्त](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
+- अधिकृत स्वामी: [अध्याय सोळा §5 वेळेवर निराकरण, महत्त्वाचेपणाचे स्तर आणि विलंबविरोधी शिस्त](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
 - समूह घटक: नाही.
 - सोबत वाचा:
   - [स्तराची मुदत](timing_and_urgency.md#defc-i41-tier-window), आणि
@@ -25,7 +25,7 @@
     - लागू असलेल्या उपायाचे पुनरावलोकन, स्वीकृती आणि सूचना, जेव्हा स्वामी मजकूर त्यांची मुदत स्पष्ट करतो.
     - कृतीची नोंद “कृतीच्या वेळी” करण्याची मागणी करणारी नोंद-कर्तव्ये. ती कालावधी नसून नोंदींसाठीची रचनात्मक पूर्वधारणा म्हणून [अध्याय दोन §15.4 कृतीच्या वेळी दस्तऐवजीकरण](../core_02.040_stewardship_capacity_principles.md#154-document-at-action) पाळतात. या बाबींचे स्वतंत्र नियम लागू होतात.
   - **अवलंबित्व:** नाही.
-  - स्तर, मुदती आणि विलंबविरोधी शिस्त [अध्याय सतरा §5 वेळेवर निराकरण, महत्त्वाचेपणाचे स्तर आणि विलंबविरोधी शिस्त](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) येथे दिली आहे. ही नोंद केवळ अध्याय तीनमधील अर्थ स्पष्ट करते.
+  - स्तर, मुदती आणि विलंबविरोधी शिस्त [अध्याय सोळा §5 वेळेवर निराकरण, महत्त्वाचेपणाचे स्तर आणि विलंबविरोधी शिस्त](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) येथे दिली आहे. ही नोंद केवळ अध्याय तीनमधील अर्थ स्पष्ट करते.
 
 <a id="promptly-a"></a>
 - **मापन आणि मूल्यांकन**

@@ -1,6 +1,6 @@
 <!-- locale: ur -->
 <!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
-<!-- canonical-section-sha256: ffc56971f4ff030d16c0413d00a9acb6187854e6cd9e782895c5f7f98cd33923 -->
+<!-- canonical-section-sha256: b3bff51e26865756bfdb5234cbdac35ba6eaa35abb2c8b5528b703220d436277 -->
 <!-- source-title: Article XXIX-C: Restraint of Movement, House Arrest, and Imprisonment -->
 <!-- source-anchor: #article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment -->
 <!-- translation-status: AI-assisted, unreviewed -->

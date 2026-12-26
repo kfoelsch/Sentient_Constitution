@@ -1,6 +1,6 @@
 <!-- locale: id -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 609939527533807076d12c451dd3a6bd4e096dc3b72db3d46c891e6650bc75b0 -->
+<!-- canonical-section-sha256: c564312d878ccccf1f060a064feaef06b2747dbfc474be0f7dfd0eee23642ae2 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
 - Bab ini menerapkan istilah Piagam Sistem, Piagam Institusi, Peta Peran Piagam, Pihak Terbentuk dan Pihak Pengoperasi yang didefinisikan Bab Tiga. Istilah itu tidak didefinisikan ulang ([3.000](core_03.000_definitions_home.md#chapter-three-foundational-definitions)).
 - Bab Enam §6 mewajibkan Peta Peran Piagam yang diuraikan di sini (*Penempatan yang Diterbitkan, Kekosongan dan Penggantian*).
 - [8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) membaca Piagam Sistem untuk menentukan lingkup dan batas, dan [9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) menguji pernyataan pemeriksaan pembentukan institusi.
-- Subcore 10-B §7 menerapkan Peta Peran pada catatan kedudukan, dan Bab Dua Puluh Dua §3.3 memeriksa sengketa Piagam Institusi.
+- Subcore 10-B §7 menerapkan Peta Peran pada catatan kedudukan, dan Bab Dua puluh satu §3.3 memeriksa sengketa Piagam Institusi.
 - **CI-6.205 §7** (*Desain Institusi, Pemisahan Kekuasaan dan Penjagaan Wewenang*) memuat templat bidang lengkap, daftar tinjauan dan prosedur pembentukan. Ini dapat lebih ketat dan tidak boleh mempersempit bab ini.
 
 Tiga bab bekerja sebagai satu rantai:
@@ -42,4 +42,4 @@ Bab lain memiliki definisi, aturan kursi, kunci kedudukan dan aturan keputusan y
 - ketika pemegang gagal dalam pemeriksaan (**§8**);
 - perubahan, tinjauan dan ketidakselarasan lingkup (**§9**).
 
-Kursi dan pemisahan tugas diserahkan kepada Bab Enam, definisi kepada Bab Tiga dan sengketa Piagam Institusi kepada Bab Dua Puluh Dua §3.3.
+Kursi dan pemisahan tugas diserahkan kepada Bab Enam, definisi kepada Bab Tiga dan sengketa Piagam Institusi kepada Bab Dua puluh satu §3.3.

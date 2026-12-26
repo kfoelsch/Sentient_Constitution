@@ -12,7 +12,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">ట్రేస్</span></strong></summary>
 
-- పూర్వ ఆధారాలు: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [అధ్యాయం 17 §5.1 — అత్యవసర చర్యలు మరియు కొనసాగింపు భారం](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [ప్రామాణిక మధ్యంతర విధానం](core_02.020_interaction_interpretation.md#default-interim-posture).
+- పూర్వ ఆధారాలు: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [అధ్యాయం 16 §5.1 — అత్యవసర చర్యలు మరియు కొనసాగింపు భారం](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [ప్రామాణిక మధ్యంతర విధానం](core_02.020_interaction_interpretation.md#default-interim-posture).
 - దిగువస్థాయి: నిర్దేశిత అమలు పాఠ్యాల్లోని ఘటన, నిరోధం, విడుదల, కొనసాగింపు, ఘటనానంతర సమీక్ష ప్రక్రియలు.
 - దీనితో చదవండి:
   - [కాలపాలన](definitions/apex_timeliness_leg.md#timeliness-constitutional);

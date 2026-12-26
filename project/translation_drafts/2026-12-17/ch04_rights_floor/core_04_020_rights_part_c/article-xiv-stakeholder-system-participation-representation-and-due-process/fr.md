@@ -1,6 +1,6 @@
 <!-- locale: fr -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: d2b1ade9f6042e16fe46f76c165f4e682f6c37174bf75702b603c39d8f08ae3f -->
+<!-- canonical-section-sha256: 8df27c644a0ba4fd6f66ce9220c4a87fceb28dbdd5f97cff461da51846a2732e -->
 <!-- source-title: Article XIV: Stakeholder System Participation, Representation, and Due Process -->
 <!-- source-anchor: #article-xiv-stakeholder-system-participation-representation-and-due-process -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -58,4 +58,4 @@ La poursuite légitime passe par la Tétrade constitutionnelle, proportionnellem
 - **Responsabilité :** les organes de gouvernance répondent d’une participation symbolique, de la représentation manquante ou des défaillances procédurales qui privent d’une véritable capacité d’agir.
 - **Promptitude :** par un recours en temps utile lorsque les droits de participation, représentation ou procédure sont contestés.
 
-**Vote fondateur préservé :** la couche du domaine ne remplace pas les règles de poids égal de la couche d’autorisation. Article X-B · [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+**Vote fondateur préservé :** la couche du domaine ne remplace pas les règles de poids égal de la couche d’autorisation. Article X-B · [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)

@@ -1,6 +1,6 @@
 <!-- locale: fa -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: f151efad63545e71954246698f5b8d0f37afc16ded328677e3a8a716fbc2533a -->
+<!-- canonical-section-sha256: 60b445f5df69b120740b07ad6184cf7c69ab693cb416d70ca535de30ffbdd564 -->
 <!-- source-title: Article XV-C: Removal for Cause and Revalidation -->
 <!-- source-anchor: #article-xv-c-removal-for-cause-and-revalidation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,7 +13,7 @@
 - Read with:
   - [Article XXXI-D](core_04.060_rights_part_g.md#article-xxxi-d-removal-for-cause-and-non-entrenchment) (*Removal for Cause and Non-Entrenchment*), its heightened application to **Constitutional** forums;
   - [**ماده XXXII-A** (*منع تثبیت و امکان بازنگری*)](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*);
-  - [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*).
+  - [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*).
 </details>
 
 <br>
@@ -36,5 +36,5 @@
 
 اعضای مرجع انتصاب نیز به همین دلایل و با همین روند به دست کسانی که آنان را منصوب می‌کنند برکنار می‌شوند.
 
-- **توقف موقت:** تا زمان تعیین تکلیف برکناری موجه یا قفل صلاحیت خدمت در مجمع، عضو یا عضو هیئت فقط طبق CF-16.410 §17 (*توقف موقت عضو هیئت یا دارنده کرسی*) و [فصل 17 §4 توقف موقت مسیر شخص معین](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) می‌تواند تحت [توقف موقت](definitions/accountability_and_redress.md#defa-s113-interim-hold) قرار گیرد. این تصمیم از بیرون مرجع انتصاب و خانواده مجامع خود عضو صادر می‌شود. با کنار رفتن از یک موضوع آغاز می‌شود و بازبینی‌ای را که عضو در آن بود لغو یا خاتمه نمی‌دهد.
+- **توقف موقت:** تا زمان تعیین تکلیف برکناری موجه یا قفل صلاحیت خدمت در مجمع، عضو یا عضو هیئت فقط طبق CF-15.410 §17 (*توقف موقت عضو هیئت یا دارنده کرسی*) و [فصل 16 §4 توقف موقت مسیر شخص معین](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) می‌تواند تحت [توقف موقت](definitions/accountability_and_redress.md#defa-s113-interim-hold) قرار گیرد. این تصمیم از بیرون مرجع انتصاب و خانواده مجامع خود عضو صادر می‌شود. با کنار رفتن از یک موضوع آغاز می‌شود و بازبینی‌ای را که عضو در آن بود لغو یا خاتمه نمی‌دهد.
 - **اعتبارسنجی دوره‌ای:** طراحی نهادی نهادهای مشمول، از جمله ترکیب، عملکرد و راه‌های اعتراض، باید طبق [ماده XXXII-A](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*جلوگیری از تثبیت و امکان بازنگری*) دوره‌ای بازاعتبارسنجی شود. نهادهای پذیرنده باید در صورت وجود شواهد مهم از خطر تصرف یا شکست حقوق اعتراض طراحی را اصلاح کنند.

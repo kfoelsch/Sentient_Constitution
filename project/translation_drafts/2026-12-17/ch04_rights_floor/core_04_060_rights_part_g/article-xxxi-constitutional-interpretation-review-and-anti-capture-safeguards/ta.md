@@ -1,6 +1,6 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 152e7f0021e04049645c0e52a8daf48992018b1261d1d2ca05f49e030de6218f -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
+<!-- canonical-section-sha256: d1118281e4eef67e51b50e55413d086aecf78aa169c1452b691b1eab53f92d33 -->
 <!-- source-title: Article XXXI: Constitutional Interpretation, Review, and Anti-Capture Safeguards -->
 <!-- source-anchor: #article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
-- **Forum supervision:** [அத்தியாயம் பதினாறு](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) — Constitutional Forum-family routing and supervision implement this Article without substituting forum process for the interpretive floors stated here.
+- **Forum supervision:** [அத்தியாயம் பதினைந்து](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) — Constitutional Forum-family routing and supervision implement this Article without substituting forum process for the interpretive floors stated here.
 - **General anti-capture floor:** [**Article XV-A** (*Non-Capture Structure*)](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure), [**Article XV-B** (*Procedural Integrity and External Review*)](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review), and [**Article XV-C** (*Removal for Cause and Revalidation*)](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) — the independence and anti-capture safeguards for all governance bodies.
 - **Challenge and justice:** Read with **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and [**Article XXIX** (*Justice After Verified Violation*)](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation).
 - **Non-entrenchment:** [**கட்டுரை XXXII-A** (*நிலைநிறுத்தி விடாமையும் மறுபரிசீலனைத் திறனும்*)](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) — periodic revalidation under **Article XXXI-D** (*நியாயமான காரணத்தால் நீக்குதலும் நிலைநிறுத்தாமையும்*) read with non-entrenchment discipline.
@@ -52,7 +52,7 @@
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
 - [Conflict Integrity, Anti-Capture, and Anti-Corruption](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)
-- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal)
+- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal)
 
 </details>
 
@@ -60,7 +60,7 @@
 
 *எளிய சொற்களில்: **கட்டுரை XXXI** (*அரசியலமைப்பு விளக்கம், மறுஆய்வு, கைப்பற்றல்-எதிர்ப்பு பாதுகாப்புகள்*) அரசியலமைப்பின் பொருளை யார் விளக்கலாம் என்ற அடித்தளமாகும். அரசியலமைப்புக் கேள்விகள் எழும்போது, பதில் நியமிக்கப்பட்ட அரசியலமைப்பு மன்றங்களிலிருந்து வர வேண்டும் — அதிகச் சத்தமிடுபவர், அதிக அதிகாரமுள்ளவர் அல்லது நிறுவனத்திற்கு வசதியானவர் யார் என்பதிலிருந்து அல்ல. அவர்களின் தீர்ப்புகள் உண்மையான காரணங்களுடன் எழுதப்பட வேண்டும், சுயாதீன சவாலுக்குத் திறந்திருக்க வேண்டும், ஒரே குழுவின் கைப்பற்றலிலிருந்து பாதுகாக்கப்பட வேண்டும். அவர்கள் தங்கள் அதிகாரத்தை விரிவாக்கவோ, மறுஆய்வை முடக்கவோ, கருத்து வேறுபாட்டைத் தண்டிக்க “மறுசீரமைப்பை” பயன்படுத்தவோ முடியாது.*
 
-இறுதியான **அரசியலமைப்பு** விளக்கம் அதிகாரமிக்கதாகவும், வரம்புக்குட்பட்டதாகவும், தணிக்கக்கூடியதாகவும், சவால் செய்யக்கூடியதாகவும் இருக்க வேண்டும். இந்தக் கட்டுரை, [பதினாறாம் அத்தியாயம்](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases), **அதிகார அடுக்கு மற்றும் உள் படிநிலை** குழுமம் ஆகியவற்றின் வரம்புகளுக்குள் மட்டுமே **அரசியலமைப்பு** மன்றங்களுக்கு விளக்க அதிகாரத்தை ஒப்படைக்கிறது. தாமாகக் கூறிக்கொள்ளும் அவசியம், நிறுவன வசதி, தனித்துவ நிபுணத்துவக் கூற்றுகள் அல்ல, கூறப்பட்ட **அரசியலமைப்பு** காரணங்களுடன் அவை பிணைந்திருக்க வேண்டும்; மறுஆய்வற்ற அதிகாரச் செறிவுக்கு அடிப்படையாக ஒருபோதும் செயல்படக்கூடாது.
+இறுதியான **அரசியலமைப்பு** விளக்கம் அதிகாரமிக்கதாகவும், வரம்புக்குட்பட்டதாகவும், தணிக்கக்கூடியதாகவும், சவால் செய்யக்கூடியதாகவும் இருக்க வேண்டும். இந்தக் கட்டுரை, [பதினைந்தாம் அத்தியாயம்](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases), **அதிகார அடுக்கு மற்றும் உள் படிநிலை** குழுமம் ஆகியவற்றின் வரம்புகளுக்குள் மட்டுமே **அரசியலமைப்பு** மன்றங்களுக்கு விளக்க அதிகாரத்தை ஒப்படைக்கிறது. தாமாகக் கூறிக்கொள்ளும் அவசியம், நிறுவன வசதி, தனித்துவ நிபுணத்துவக் கூற்றுகள் அல்ல, கூறப்பட்ட **அரசியலமைப்பு** காரணங்களுடன் அவை பிணைந்திருக்க வேண்டும்; மறுஆய்வற்ற அதிகாரச் செறிவுக்கு அடிப்படையாக ஒருபோதும் செயல்படக்கூடாது.
 
 [இரு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims) கீழ் விளக்க அதிகாரம், மறுஆய்வு, கைப்பற்றல்-எதிர்ப்பு பாதுகாப்புகளுக்கான **அரசியலமைப்பு அடித்தளங்களை** இந்தக் கட்டுரை கூறுகிறது:
 

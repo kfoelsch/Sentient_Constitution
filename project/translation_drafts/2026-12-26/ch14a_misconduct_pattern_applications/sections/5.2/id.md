@@ -1,6 +1,6 @@
 <!-- locale: id -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 53832a1511ba3c8e35f91d1446950ddcb0348ff6795759991992eef84b7cc224 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: dfbae532949e5dae9b75774a8548e0c25c7ca4aa7400e1c81dc2ebc7b6676d48 -->
 <!-- source-title: 5.2 Unlawful or Unconstitutional Command Conduct -->
 <!-- source-anchor: #52-unlawful-or-unconstitutional-command-conduct -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,7 +19,7 @@
   - **Bab Dua Belas:**
     - [Bab Dua Belas §4.4.4](core_12.000_violation_consequences.md#444-collective-accountability) (12.000 §4.4.4) (*Akuntabilitas Kolektif dan Partisipasi dengan Persetujuan*);
     - [Bab Dua Belas §4.4.3](core_12.000_violation_consequences.md#443-duty-to-resist) (12.000 §4.4.3) (*Kewajiban Menolak Instruksi Melawan Hukum atau Inkonstitusional*).
-- Konteks integritas dan tata kelola: [Bab Enam Belas](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) untuk penyaluran keluarga Integritas jika penetapan final Bab Empat Belas menjadi kepentingan utama; [Bab Dua Puluh](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000) jika wewenang pemerintahan, pengelolaan, atau legitimasi peran terdistorsi secara material; [Bab Empat](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Lantai Hak jika perintah melawan hukum atau inkonstitusional memengaruhi hak terlindungi, keberatan, tinjauan, atau pemulihan.
+- Konteks integritas dan tata kelola: [Bab Lima belas](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) untuk penyaluran keluarga Integritas jika penetapan final Bab Empat Belas menjadi kepentingan utama; [Bab Sembilan belas](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) jika wewenang pemerintahan, pengelolaan, atau legitimasi peran terdistorsi secara material; [Bab Empat](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Lantai Hak jika perintah melawan hukum atau inkonstitusional memengaruhi hak terlindungi, keberatan, tinjauan, atau pemulihan.
 - Baca bersama:
   - **akuntabilitas:**
     - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability),

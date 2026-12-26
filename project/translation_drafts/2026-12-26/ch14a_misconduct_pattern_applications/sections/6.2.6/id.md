@@ -1,6 +1,6 @@
 <!-- locale: id -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 207e553efe3f5cc822236b18346d5cf6bbdf52c2368071dd0f6b07a4f9afda60 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 610fb07049793f54a1e416b8bddde527d6f383905233a83d0fb71d7b6e139c0d -->
 <!-- source-title: 6.2.6 Criteria Routing -->
 <!-- source-anchor: #626-criteria-routing -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -20,6 +20,6 @@ Penilai menilai pola ini sebagai berikut:
 
 [§6.2 Penolakan Penegakan, Penekanan, atau Tidak Menuntut](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) **tidak**:
 - menciptakan aturan penuntutan wajib; atau
-- memindahkan operasi penuntutan, penyelidikan, atau antarmuka forum dari Bab Enam Belas, **CF-16.435** (*Antarmuka layanan penyelidikan independen dan penuntutan*), atau pelaksanaan yang diadopsi.
+- memindahkan operasi penuntutan, penyelidikan, atau antarmuka forum dari Bab Lima belas, **CF-15.435** (*Antarmuka layanan penyelidikan independen dan penuntutan*), atau pelaksanaan yang diadopsi.
 
 Ini mengarahkan penilaian pola tersebut ke kriteria ACMD dan perlindungan proses hukum yang sudah ada dalam berkas ini.

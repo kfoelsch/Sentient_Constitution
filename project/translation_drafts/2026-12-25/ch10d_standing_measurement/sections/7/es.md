@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: ea0ca0b79dfa47394eda875aa282c7e9e457e98ac85f36c69b6e38b8ea17ac8c -->
-<!-- canonical-section-sha256: 0e089cd7793b97174688f61b3a55a436ed63a3dda26f1a450cb515fd91048e44 -->
+<!-- source-file-sha256: b490b6dd860c73c0e127655e13b1c8c8f4dbb6d538b1011ab719b62659459dac -->
+<!-- canonical-section-sha256: 63d3ef41233b418e293b5607a1bdd710169261ee3ff355abced7f2ec63a1421c -->
 <!-- source-title: 7. Constitutional Inputs to Axis Assignment -->
 <!-- source-anchor: #7-constitutional-inputs-to-axis-assignment -->
 <!-- translation-status: AI-assisted, unreviewed -->

@@ -11,7 +11,7 @@
 
 - 상위 연결: 적시성 측정군(*헌법적 측정으로서의 적시 해결과 지연 방지 규율*); [제1장 §8.2 전체 연계의 작동 방식](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together)(1.000 §8.2)(*지위, 통합, 심사기구 조정 절차*).
 - 원칙: 제2장 [§9.2 헌법적 효율성](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency), [제2장 §12.3 피할 수 있는 부담의 최소화](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden)(2.020 §12.3), [제2장 §12.1.5 권리 충돌 절차](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test)(2.020 §12.1.5).
-- 하위 연결: [제17장 §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)(17.000 §5)(*중요도 단계, 절차 이정표 및 지연 방지 규율*); [제17장 §5.1 긴급 조치와 계속의 입증 책임](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)(17.000 §5.1)(*긴급 통제 이후 통상적인 복원·이의제기 기간과 동일한 외곽 한계*).
+- 하위 연결: [제16장 §5](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)(16.000 §5)(*중요도 단계, 절차 이정표 및 지연 방지 규율*); [제16장 §5.1 긴급 조치와 계속의 입증 책임](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)(16.000 §5.1)(*긴급 통제 이후 통상적인 복원·이의제기 기간과 동일한 외곽 한계*).
 - 관리 안내(규범 효력 없음): 다음 단계 카드: [지연](implementation/STEWARD_ENTRY_DOORS.md#delay).
 </details>
 
@@ -27,7 +27,7 @@
 
 </details>
 
-<strong><span style="color: #2563eb;">이행:</span></strong> [지표 등록부와 보고 분류 체계](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-5-metric-registry-and-reporting-taxonomy).
+<strong><span style="color: #2563eb;">이행:</span></strong> [지표 등록부와 보고 분류 체계](corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-5-metric-registry-and-reporting-taxonomy).
 
 *쉽게 말해, 헌법상 문제 해결은 신속하고 효율적이며 공정한 조정과 회복 체계이지, 피해를 수년간 쌓아 두는 창고가 아니다. 중대한 분쟁은 접수, 검증, 지위 측정, 통합, 구제 단계를 정해진 시간 안에 거쳐야 한다. 신속성을 이유로 사실 확인을 생략하거나, 잘못된 당사자를 처벌하거나, 피해에 맞지 않는 해결책을 제시하거나, 이의제기와 항소를 차단해서는 안 된다.*
 
@@ -42,15 +42,15 @@
     - 잘못된 당사자를 처벌한다.
     - 피해에 맞지 않는 해결책을 제시한다.
     - 이의제기와 항소를 막는다.
-- **심사기구 및 절차 감독:** **제14장부터 제21장**까지에 따라 회부된 분쟁에 대해 다음 사항은 이 조항의 적시성·효율성·정의로움 최저 기준을 따르며 [제17장 §5 적시 해결, 중요도 단계 및 지연 방지 규율](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)에 의해 규율된다.
+- **심사기구 및 절차 감독:** **제14장부터 제20장**까지에 따라 회부된 분쟁에 대해 다음 사항은 이 조항의 적시성·효율성·정의로움 최저 기준을 따르며 [제16장 §5 적시 해결, 중요도 단계 및 지연 방지 규율](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)에 의해 규율된다.
   - 중요도 단계 분류
   - 절차 단계 이정표
   - 통합 해결의 외곽 한계
   - 초과 기간 심사
   - 지연 방지 규율
 
-  분야별 적용 예: [제14장~제21장 적용 사례](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes).
-- **긴급 상황 이후 통지와 이의제기 복원:** 긴급 상황으로 통상적인 통지나 이의제기 권리가 중단되면, 두 권리 모두 [**제17장 §5.1 긴급 조치와 계속의 입증 책임**](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)에 정해진 동일 단계 기한 안에 복원해야 한다. 그 기한을 넘겨 제한을 유지하려면 해당 절이 요구하는 필요성에 관한 서면 입증이 있어야 한다. 이 조항은 긴급 상황의 시계를 늦추지 않는다.
+  분야별 적용 예: [제14장~제20장 적용 사례](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes).
+- **긴급 상황 이후 통지와 이의제기 복원:** 긴급 상황으로 통상적인 통지나 이의제기 권리가 중단되면, 두 권리 모두 [**제16장 §5.1 긴급 조치와 계속의 입증 책임**](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)에 정해진 동일 단계 기한 안에 복원해야 한다. 그 기한을 넘겨 제한을 유지하려면 해당 절이 요구하는 필요성에 관한 서면 입증이 있어야 한다. 이 조항은 긴급 상황의 시계를 늦추지 않는다.
 
 ---
 

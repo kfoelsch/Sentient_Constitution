@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 7f665ed36c7dac273d11a814461ee7debb2a77c7df98e6e1736f2f6a31491961 -->
-<!-- canonical-section-sha256: 55cf26759e806fffb0a0c0e1b9556225f58975b3c4fdc92d22a941059e11b238 -->
+<!-- source-file-sha256: 6cb8f8dddc6ac7e990564b14b443487af3d736dd69a61c1f05da45344415d567 -->
+<!-- canonical-section-sha256: 2e355ae35b0a2cef042c7656acb9e28f866ae3466769ff6e9940595217b1cec3 -->
 <!-- source-title: SUBCORE 9-B: INSTITUTIONAL ALIGNMENT CERTIFICATION — EVALUATION -->
 <!-- source-anchor: #subcore-9-b-institutional-alignment-certification--evaluation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -31,7 +31,7 @@
 > - **Nơi Hiến pháp quy định (cùng Chương Tám và Chín):** chứng nhận sự phù hợp do diễn đàn giám sát và các Hồ sơ Chứng nhận Hệ thống và Thể chế liên quan. Chương Chín bổ sung đối tượng thể chế. Nó không thêm họ diễn đàn, vị trí hay từ chỉ kết quả mới.
 > - **Quy tắc chống di dời:** Tiểu lõi 9-B không nhắc lại cơ chế đánh giá hệ thống của 8-B, các trường Điều lệ Hệ thống và Thể chế của Chương Năm, Yêu cầu Bốn Vị trí của Chương Sáu, nghĩa vụ thể chế trong [corpus_institutions](corpus_institutions.md), đo địa vị hoặc tác động địa vị của Chương Mười.
 >
-> **Liên kết thượng nguồn:** Điều lệ ở [Chương Năm](core_05.000_charters.md#chapter-five-system-and-institutional-charters), độc lập chức năng ở [Chương Sáu](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), [Tiểu lõi 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (được tiếp tục bởi [Tiểu lõi 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes) và [Tiểu lõi 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing)), giám sát diễn đàn ở Chương Mười Sáu.
+> **Liên kết thượng nguồn:** Điều lệ ở [Chương Năm](core_05.000_charters.md#chapter-five-system-and-institutional-charters), độc lập chức năng ở [Chương Sáu](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), [Tiểu lõi 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (được tiếp tục bởi [Tiểu lõi 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes) và [Tiểu lõi 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing)), giám sát diễn đàn ở Chương Mười lăm.
 > **Liên kết hạ nguồn:** Hồ sơ Địa vị và đầu vào đã xác minh ở Chương Mười, tác động địa vị ở Chương Mười.
 
 </details>
@@ -52,12 +52,12 @@
 - Liên kết hạ nguồn
   - [§1](#1-purpose-role-and-scope) → [Tiểu lõi 9-F §6 Quan hệ với địa vị](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing);
   - [Tiểu lõi 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (10.020);
-  - [Chương Mười Sáu](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000).
+  - [Chương Mười lăm](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000).
 - Đọc cùng
   - [Chứng nhận Mức độ Phù hợp của Tổ chức](definitions/institutional_certification.md#defc-i21-institutional-alignment-certification) và
   - [Hồ sơ Chứng nhận Tổ chức](definitions/institutional_certification.md#defc-i22-institutional-certification-record) (*các nghĩa theo Chương Ba*);
   - **CI-6.205 §6** (*Nội dung, xem xét và mẫu thành lập Điều lệ Hệ thống và Thể chế*);
-  - **CF-16.425** (*Biện pháp bảo đảm liêm chính, hoạt động chống thao túng và hỗ trợ chống tự xét xử*).
+  - **CF-15.425** (*Biện pháp bảo đảm liêm chính, hoạt động chống thao túng và hỗ trợ chống tự xét xử*).
 - Ví dụ minh họa (không thêm quy tắc): [CS-8.320 §12 Các trường hợp thể chế minh họa](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-12-illustrative-institution-walkthroughs) (*ba thể chế giả định minh họa tệp này*).
 
 </details>

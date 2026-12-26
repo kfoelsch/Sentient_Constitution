@@ -13,7 +13,7 @@ AI 支援による翻訳草案、未レビュー。英語原文 `definitions/ado
   - [第XXXIII-A条](../../../../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity)（*段階的採択と権利最低基準の継続性*）。
   - [CS-4.350](../../../../../../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance)（*採択移行の憲法および移行統治*）。
   - [CI-4.275](../../../../../../../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)（*採択移行の統治と機関の進化*）。
-  - [第16章 §5.6 採択移行記録への異議](../../../../../../../core_16.000_forum.md#56-contests-of-adoption-transition-records) (16.000 §5.6)（*フォーラムが採択移行記録への異議を審理する方法*）。
+  - [第15章 §5.6 採択移行記録への異議](../../../../../../../core_15.000_forum.md#56-contests-of-adoption-transition-records) (15.000 §5.6)（*フォーラムが採択移行記録への異議を審理する方法*）。
 - 以下と併せて読む：
   - [採択移行](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition)、
   - [採択憲章](../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter)、

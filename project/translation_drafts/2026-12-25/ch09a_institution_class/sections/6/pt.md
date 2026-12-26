@@ -1,6 +1,6 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: 0001dd51af3c357b0519d7ab8810c05abf9dd7ea2016bd9f60feb22237e1f736 -->
-<!-- canonical-section-sha256: 7be97f9e2a6518de4b8ce409b5b154b939205c3c8e409aec6c382a822ba635d8 -->
+<!-- source-file-sha256: f3344c49915409bdf5b707fb699b18cd45f1fc4891649dc50d2cf7f55a3c4f89 -->
+<!-- canonical-section-sha256: 7fd47c7ab5be843b2abac64e9f74980656296a16ad22135da6b491b2d083076a -->
 <!-- source-title: 6. Classification as Steward -->
 <!-- source-anchor: #6-classification-as-steward -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,14 +13,14 @@
 
 - A montante:
   - **Redação e funções:**
-    - [CJS-24.105 §8](corpus_joint_structure/cjs_24.105_drafting_contracts.md#cjs-24105-8-two-layer-definition-contract-binding-abstraction--owner-detail) (*Contrato de definição em duas camadas (abstração vinculante e detalhe do titular)*);
+    - [CJS-23.105 §8](corpus_joint_structure/cjs_23.105_drafting_contracts.md#cjs-23105-8-two-layer-definition-contract-binding-abstraction--owner-detail) (*Contrato de definição em duas camadas (abstração vinculante e detalhe do titular)*);
     - [CJS-3.105 §0](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-0-cross-band-role-definition-preface-and-standing-competency-bar-and-clearance-interface) (*Prefácio da definição de funções*);
     - [Guardião de sistema crítico](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward);
     - [Função de custódia](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#stewardship-role);
   - **Classes:**
     - [Subnúcleo 8-A §6 Tipos de dependência](subcore_08.010_system_classification.md#6-dependency-types-dep-ap);
     - [Subnúcleo 8-A §4 Determinação da classe do sistema](subcore_08.010_system_classification.md#4-finding-the-system-class).
-- A jusante: [§7 Níveis de criticidade da custódia](#7-stewardship-criticality-levels); [CS-20.305 §13 Relação com as classes de sistemas](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-13-relationship-to-system-classes).
+- A jusante: [§7 Níveis de criticidade da custódia](#7-stewardship-criticality-levels); [CS-19.305 §13 Relação com as classes de sistemas](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes).
 - Ler em conjunto com:
   - [Subnúcleo 8-A §3.3 Prazos de sobrevivência](subcore_08.010_system_classification.md#33-survival-timeframes), [Subnúcleo 8-G §9.1 Falha e resiliência](subcore_08.070_duties_by_system_class.md#91-failure-and-resilience), e [Continuidade](subcore_08.070_duties_by_system_class.md#92-continuity);
   - **CJS-3.130 §16** (*integridade e divulgação de dependências*);
@@ -34,7 +34,7 @@
 
 O papel de [Guardião de sistema crítico](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward) determina quem conta como guardião. Esta seção acrescenta os testes no nível dos sistemas que especificam esse papel. [§7 Níveis de criticidade da custódia](#7-stewardship-criticality-levels) determina a exigência dos deveres.
 
-Os testes usam o [Registro de classificação do sistema](definitions/system_certification.md#defc-s83-system-classification-record) do sistema afetado, sua **classe de impacto** ([Subnúcleo 8-A §4 Determinação da classe do sistema](subcore_08.010_system_classification.md#4-finding-the-system-class)) e seus **tipos de dependência** ([Subnúcleo 8-A §6 Tipos de dependência](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)). Não criam uma escala separada de classes de sistemas. As regras de propriedade e cadeia constam de [CS-20.305 §13 Relação com as classes de sistemas](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-13-relationship-to-system-classes).
+Os testes usam o [Registro de classificação do sistema](definitions/system_certification.md#defc-s83-system-classification-record) do sistema afetado, sua **classe de impacto** ([Subnúcleo 8-A §4 Determinação da classe do sistema](subcore_08.010_system_classification.md#4-finding-the-system-class)) e seus **tipos de dependência** ([Subnúcleo 8-A §6 Tipos de dependência](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)). Não criam uma escala separada de classes de sistemas. As regras de propriedade e cadeia constam de [CS-19.305 §13 Relação com as classes de sistemas](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes).
 
 Uma organização é **Guardião de Sistema Crítico** se qualquer destas condições for verdadeira:
 
@@ -46,7 +46,7 @@ Uma organização é **Guardião de Sistema Crítico** se qualquer destas condi�
 
 Outras regras decorrentes:
 
-- Um operador de Classe C que não satisfaz indicador de relação permanece sob os deveres ordinários de sua classe em [Subnúcleo 8-G Duties Deveres por classe de sistema](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class), sem a camada adicional de **CS-20.305** (*Custódia de sistemas críticos*).
+- Um operador de Classe C que não satisfaz indicador de relação permanece sob os deveres ordinários de sua classe em [Subnúcleo 8-G Duties Deveres por classe de sistema](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class), sem a camada adicional de **CS-19.305** (*Custódia de sistemas críticos*).
 - Se uma camada de Classe C se tornou indispensável para uma função de Classe A ou B, reclassifique o sistema segundo [Subnúcleo 8-A §5.2 Classe B](subcore_08.010_system_classification.md#52-class-b-critical-high-dependency-systemically-significant-systems) e aplique a presunção de Classe A ou B.
 - As Classes L e P, por si sós, não tornam uma organização guardiã.
 

@@ -1,6 +1,6 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 152e7f0021e04049645c0e52a8daf48992018b1261d1d2ca05f49e030de6218f -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
+<!-- canonical-section-sha256: d1118281e4eef67e51b50e55413d086aecf78aa169c1452b691b1eab53f92d33 -->
 <!-- source-title: Article XXXI: Constitutional Interpretation, Review, and Anti-Capture Safeguards -->
 <!-- source-anchor: #article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
-- **Forum supervision:** [باب سولہ](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) — Constitutional Forum-family routing and supervision implement this Article without substituting forum process for the interpretive floors stated here.
+- **Forum supervision:** [باب پندرہ](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) — Constitutional Forum-family routing and supervision implement this Article without substituting forum process for the interpretive floors stated here.
 - **General anti-capture floor:** [**Article XV-A** (*Non-Capture Structure*)](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure), [**Article XV-B** (*Procedural Integrity and External Review*)](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review), and [**Article XV-C** (*Removal for Cause and Revalidation*)](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) — the independence and anti-capture safeguards for all governance bodies.
 - **Challenge and justice:** Read with **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and [**Article XXIX** (*تصدیق شدہ خلاف ورزی کے بعد انصاف*)](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation).
 - **Non-entrenchment:** [Article XXXII-A (اقتدار کو مستقل کرنے کی ممانعت اور نظرِ ثانی پذیری)](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) — periodic revalidation under **Article XXXI-D** (*معقول سبب پر عہدے سے ہٹانا اور اقتدار کو مستقل کرنے کی ممانعت*) read with non-entrenchment discipline.
@@ -52,7 +52,7 @@
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
 - [Conflict Integrity, Anti-Capture, and Anti-Corruption](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)
-- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal)
+- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal)
 
 </details>
 
@@ -60,7 +60,7 @@
 
 *سادہ الفاظ میں: **دفعہ XXXI** (*آئینی تشریح، جائزہ، اور ادارہ جاتی قبضے سے تحفظ*) یہ طے کرنے کی بنیادی ضمانت ہے کہ آئین کا مطلب کون بیان کر سکتا ہے۔ آئینی سوال سامنے آئے تو جواب نامزد آئینی فورموں سے آنا چاہیے — جو سب سے بلند آواز، طاقتور، یا ادارے کے لیے سب سے آسان ہو اس سے نہیں۔ ان کے فیصلے حقیقی وجوہ کے ساتھ لکھے جائیں، آزادانہ اعتراض کے لیے کھلے ہوں، اور کسی ایک گروہ کے قبضے سے محفوظ ہوں۔ وہ اپنا اختیار بڑھا نہیں سکتے، جائزہ بند نہیں کر سکتے، یا اختلاف کو سزا دینے کے لیے "تنظیمِ نو" استعمال نہیں کر سکتے۔*
 
-حتمی **آئینی** تشریح بااختیار، محدود، آڈٹ کے قابل، اور قابلِ اعتراض رہے۔ تفسیری اختیار **آئینی** فورموں کو صرف اس دفعہ، [سولہواں باب](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)، اور **اختیار کی ترتیب اور داخلی درجہ بندی** کے مجموعے کی حدود میں سونپا جا سکتا ہے۔ وہ بیان کردہ **آئینی** وجوہ سے منسلک رہیں — خود ساختہ ضرورت، ادارہ جاتی سہولت، یا واحد اختصاصی مہارت کے دعوے سے نہیں — اور ناقابلِ جائزہ اختیارات کے ارتکاز کی بنیاد کبھی نہ بنیں۔
+حتمی **آئینی** تشریح بااختیار، محدود، آڈٹ کے قابل، اور قابلِ اعتراض رہے۔ تفسیری اختیار **آئینی** فورموں کو صرف اس دفعہ، [سولہواں باب](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)، اور **اختیار کی ترتیب اور داخلی درجہ بندی** کے مجموعے کی حدود میں سونپا جا سکتا ہے۔ وہ بیان کردہ **آئینی** وجوہ سے منسلک رہیں — خود ساختہ ضرورت، ادارہ جاتی سہولت، یا واحد اختصاصی مہارت کے دعوے سے نہیں — اور ناقابلِ جائزہ اختیارات کے ارتکاز کی بنیاد کبھی نہ بنیں۔
 
 یہ دفعہ [آئینی اہدافِ دوگانہ](core_00.000_preamble.md#two-constitutional-aims) کے تحت تفسیری اختیار، جائزے، اور ادارہ جاتی قبضے سے تحفظ کی **آئینی بنیادی ضمانتیں** بیان کرتی ہے:
 

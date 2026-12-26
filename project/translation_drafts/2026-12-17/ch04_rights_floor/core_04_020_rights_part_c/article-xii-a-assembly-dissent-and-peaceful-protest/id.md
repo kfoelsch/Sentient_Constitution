@@ -47,7 +47,7 @@ Pasal ini menetapkan lantai untuk perkumpulan, perbedaan pendapat, dan protes da
 Hak berlaku di ruang publik dan bersama, ruang terbuka atau yang menimbulkan ketergantungan, dan ruang privat atau tertutup menurut Ruang Publik dan Bersama. [Ruang Publik dan Bersama](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces)
 
 <a id="xi-d-dissent-and-peaceful-protest"></a>**Lantai perbedaan pendapat dan protes damai:** Semua makhluk sadar berhak menyatakan perbedaan pendapat dan berprotes secara damai, sendiri ataupun bersama, di ruang fisik, ruang digital dan berjaringan, serta lingkungan komputasi dan runtime bersama. **Kebebasan (Agensi Terbatas)** [Bab Dua §7.3](core_02.000_values_principles.md#73-dissent-and-peaceful-protest)
-  - <a id="xi-d-what-dissent-includes"></a>Perbedaan pendapat mencakup tidak setuju, mengkritik, menyanggah, mengorganisasi perlawanan, dan berkampanye untuk mengubah lembaga, otoritas, operator atau pengelola, kebijakan, keputusan, sistem atau putusan forum, atau Konstitusi sendiri, termasuk usulan amendemen menurut Bab Dua Puluh Dua.
+  - <a id="xi-d-what-dissent-includes"></a>Perbedaan pendapat mencakup tidak setuju, mengkritik, menyanggah, mengorganisasi perlawanan, dan berkampanye untuk mengubah lembaga, otoritas, operator atau pengelola, kebijakan, keputusan, sistem atau putusan forum, atau Konstitusi sendiri, termasuk usulan amendemen menurut Bab Dua puluh satu.
   - <a id="xi-d-what-peaceful-protest-includes"></a>Protes damai mencakup:
     - demonstrasi, pawai, aksi berjaga, dan duduk protes;
     - petisi dan surat terbuka;

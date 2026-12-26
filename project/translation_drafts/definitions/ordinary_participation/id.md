@@ -15,7 +15,7 @@ Draf terjemahan berbantuan AI, belum ditinjau. Sumber bahasa Inggris `definition
   - [Penguncian Status](../../../../definitions/standing.md#defa311-standing-lock),
   - [Pemangku Kepentingan](../../../../definitions/collective_choice_and_association.md#defp-s61-stakeholder),
   - [Sentien yang Diakui](../../../../definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient), dan
-  - [Bab Dua Puluh §6.1](../../../../../../../core_20.000_governance.md#61-entitlement-and-eligibility) (*Hak dan Kelayakan*).
+  - [Bab Sembilan belas §6.1](../../../../../../../core_18.000_governance.md#61-entitlement-and-eligibility) (*Hak dan Kelayakan*).
 
 </details>
 
@@ -27,13 +27,13 @@ Draf terjemahan berbantuan AI, belum ditinjau. Sumber bahasa Inggris `definition
   - **Termasuk dalam cakupan:**
     - **Mencakup:** Partisipasi konstitusional dan komunitas sehari-hari yang secara bawaan tetap terbuka bagi setiap sentien yang memenuhi syarat tanpa mewajibkan [Ambang Kompetensi](../../../../definitions/standing.md#defa32-competency-bar), [Pengesahan Kompetensi](../../../../definitions/standing.md#defa33-competency-clearance), atau Catatan Kedudukan Kontribusi sebelumnya ([Subcore 10-B §4.2](../../../../../../../subcore_10.020_standing_assessment.md#42-silence-is-the-default) (*Diam adalah Default*). Ini mencakup:
       - kehidupan komunitas umum, ekspresi publik, musyawarah, perkumpulan damai dan perbedaan pendapat, asosiasi sukarela, serta perdagangan atau penggunaan layanan sehari-hari;
-      - **pemungutan suara tata kelola** menurut aturan kelayakan universal yang dipublikasikan ([Bab Dua Puluh §6.1](../../../../../../../core_20.000_governance.md#61-entitlement-and-eligibility) (*Hak dan Kelayakan*));
+      - **pemungutan suara tata kelola** menurut aturan kelayakan universal yang dipublikasikan ([Bab Sembilan belas §6.1](../../../../../../../core_18.000_governance.md#61-entitlement-and-eligibility) (*Hak dan Kelayakan*));
       - **partisipasi pemangku kepentingan** sebagai pihak terdampak dalam keputusan sistem ([Pasal XIV](../../../../../../../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Partisipasi, Perwakilan, dan Proses Hukum Sistem Pemangku Kepentingan*)); dan
       - akses biasa ke pemberitahuan, verifikasi, gugatan, penyelesaian sengketa, dan pemulihan — termasuk jalur urutan penyelesaian sengketa biasa sebelum mengajukan Kasus Langsung.
     - **Aturan:** Jaga agar partisipasi biasa tetap terbuka secara bawaan bagi sentien yang memenuhi syarat tanpa pengesahan kompetensi atau kedudukan kontribusi sebelumnya.
     - **Bukan pembelaan:** Mengganti label partisipasi biasa menjadi peran sensitif-kepercayaan tidak membenarkan pemberian gerbang akses.
   - **Batasan pembatasan:** Partisipasi biasa tidak boleh ditutup oleh Ambang Kompetensi, monopoli kredensial, pemeringkatan sosial, atau ketiadaan Catatan Kedudukan. Pembatasan atau penangguhan hanya dapat dilakukan melalui:
-    - [Penguncian Status](../../../../definitions/standing.md#defa311-standing-lock) aktif yang didasarkan pada temuan pelanggaran terverifikasi (atau penahanan final Bab Empat Belas atas hak suara tata kelola dasar karena **perbuatan tercela antikonstitusional** menurut [Bab Dua Puluh §6.1](../../../../../../../core_20.000_governance.md#61-entitlement-and-eligibility) (*Hak dan Kelayakan*)); atau
+    - [Penguncian Status](../../../../definitions/standing.md#defa311-standing-lock) aktif yang didasarkan pada temuan pelanggaran terverifikasi (atau penahanan final Bab Empat Belas atas hak suara tata kelola dasar karena **perbuatan tercela antikonstitusional** menurut [Bab Sembilan belas §6.1](../../../../../../../core_18.000_governance.md#61-entitlement-and-eligibility) (*Hak dan Kelayakan*)); atau
     - **Penangguhan Sementara** yang sempit dan berbatas waktu atau pembatasan perlindungan yang sah, tunduk pada [Pasal XXVIII-D](../../../../../../../core_04.050_rights_part_f.md#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions) (*Kelayakan Peninjauan Prosedural atas Pembatasan Jalur Berpintu*) dan [Pasal XXIX-B](../../../../../../../core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Batas Minimum Pembatasan*).
     Tidak ada pembatasan partisipasi biasa yang boleh memutus unsur esensial **Pasal III-A** (*Kelangsungan Hidup*) atau akses yang dilindungi konstitusi terhadap gugatan dan pemulihan.
   - **Di luar cakupan:**

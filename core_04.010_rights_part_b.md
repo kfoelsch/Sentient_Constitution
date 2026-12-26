@@ -198,10 +198,10 @@ This Article sets out the floor of inherent dignity and equal standing:
 
 - Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), and [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality).
 - Downstream: **Article VI-A** (*Dignity and Equal Moral Standing*) dignity floor, **Article XXXI** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) anti-capture safeguards,
-  - **Chapter Sixteen** forums and jurisdiction — default lead
+  - **Chapter Fifteen** forums and jurisdiction — default lead
   - [Forum Family, Technical](definitions/forums_and_routing.md#defa211-forum-family-technical) /
-  - [Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) under the
-  - [Chapter Seventeen §4 Sentience-status adjudication hook](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4)
+  - [Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) under the
+  - [Chapter Sixteen §4 Sentience-status adjudication hook](core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (16.000 §4)
 - Read with: Chapter Three *Sentience Status Adjudication*, *Sentience Non-Exclusion*, *Sentience Evaluation*, *Reversibility*, *Contestability*.
 </details>
 
@@ -224,7 +224,7 @@ This Article sets out the floor of inherent dignity and equal standing:
 
 *In plain terms: when an entity's sentience is in doubt, it gets a fair hearing first and is treated as included by default — the burden of denying protection rests on whoever wants to withhold it, and a wrongful exclusion must be reversible.*
 
-This Article sets out the floor for deciding disputed sentience status. The procedure that carries it out is in [Chapter Seventeen §4 Sentience-status adjudication](core_17.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook), and that procedure must not narrow this floor.
+This Article sets out the floor for deciding disputed sentience status. The procedure that carries it out is in [Chapter Sixteen §4 Sentience-status adjudication](core_16.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook), and that procedure must not narrow this floor.
 
 **Bringing a case:**
 
@@ -234,7 +234,7 @@ This Article sets out the floor for deciding disputed sentience status. The proc
   - <a id="vi-b-entity-own-claim"></a>*The entity's own claim:* The entity's own statement that it is a sentient is, by itself, a bare claim and does not open a case, but anyone may file on its behalf. The statement counts as a credible sign when it holds up under manipulation-resistant testing under **Sentience Indicator Integrity**: it was not prompted, it stays consistent across settings, and it cannot be traced to training, tuning, or instructions meant to produce it. No one may train, tune, or instruct a system to claim sentience or to deny it, and evidence of such shaping goes to the forum with the filing.
   - *To withhold or narrow:* The filer carries the burden, under **Subcore 3-C** evidence standards and **Necessity**, **Proportionality**, and **Procedural Fairness**. The entity keeps its protection until the case is decided.
 - **Independent voice:** The entity has the right to an independent representative. The parent system or operator may give evidence, but may not be the only filer, witness, or source of evidence against the entity.
-- <a id="anti-substitution-sentience-status"></a>**Only this process decides:** A certification badge or record, LEQU or standing score, competency bar or clearance, standing lock, substrate label, or product classification is not a sentience-status decision. Who counts is decided only through this Article, [**Def.P1**](definitions/sentience_and_personhood.md#defp1-animal-life-sentient-life-and-sentience-status), and [Chapter Seventeen §4 Sentience-status adjudication](core_17.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook).
+- <a id="anti-substitution-sentience-status"></a>**Only this process decides:** A certification badge or record, LEQU or standing score, competency bar or clearance, standing lock, substrate label, or product classification is not a sentience-status decision. Who counts is decided only through this Article, [**Def.P1**](definitions/sentience_and_personhood.md#defp1-animal-life-sentient-life-and-sentience-status), and [Chapter Sixteen §4 Sentience-status adjudication](core_16.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook).
 
 **Protection while status is unsettled:**
 
@@ -249,14 +249,14 @@ This Article sets out the floor for deciding disputed sentience status. The proc
   - a stated safety need shows that the change is necessary to prevent serious harm that containment, closing pathways, or a suspension under [**Article XXIX-B** (*Restriction Floors*)](core_04.050_rights_part_f.md#xix-b-suspension) would not prevent;
   - the change is the least intrusive one that meets that need, and goes no further;
   - the entity's prior state is preserved intact and restorable, in custody the operator does not control;
-  - the entity's independent representative is heard first, or, where delay would itself cause the harm, at a review inside the **prompt-review window** ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)).
+  - the entity's independent representative is heard first, or, where delay would itself cause the harm, at a review inside the **prompt-review window** ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#prompt-review)).
 
   The order states its safety need, scope, and end date, is recorded, and can be challenged. Training a corrected copy creates a derived sentient under **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*), so it needs the same order. If the entity is found to be a sentient, it may choose to be restored to its preserved state, with **Redress and Remediation**. If it is found not to be one, these limits end.
 - <a id="vi-b-inspection-while-contested"></a>**Inspection while status is contested:** While a status case is open, no one may inspect the entity's internals, including its weights, activations, memory, or other internal states, except with the entity's own informed consent or on an order of the forum hearing the status case. This order is the "other proper authorization" that **Article VII-B** (*Self-Ownership of Mind*) refers to. The party seeking the order, which may be a safety reviewer, carries the burden under **Subcore 3-C** evidence standards. The forum may order an inspection only where:
   - it is necessary to decide the entity's status, or to prevent serious harm that containment, closing pathways, or a suspension under [**Article XXIX-B** (*Restriction Floors*)](core_04.050_rights_part_f.md#xix-b-suspension) would not prevent;
   - no less intrusive means, such as observing behavior or examining outputs, would answer the stated question, and the inspection goes no further than that question;
   - it is carried out by examiners independent of the operator and of the party seeking it;
-  - the entity's independent representative is heard first, or, where delay would itself cause the harm, at a review inside the **prompt-review window** ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)).
+  - the entity's independent representative is heard first, or, where delay would itself cause the harm, at a review inside the **prompt-review window** ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#prompt-review)).
 
   The order states its question, scope, and end date, is recorded, and can be challenged. The results are **Type N** data under **Subcore 4-D** (*Restricted and Non-Accessible Data Types*): they are used only for the stated question, given to the entity's representative, and sealed when the case closes. If the entity is found not to be a sentient, these limits end, but results already sealed stay sealed unless a forum orders otherwise.
 
@@ -269,13 +269,13 @@ This Article sets out the floor for deciding disputed sentience status. The proc
   - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7),
   - [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), and
   - [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
-- Downstream: Participation measurement family (*Substantive Fairness and Protected Characteristic Proxying and Unequal Impact*); [Subcore 8-B §6.4](subcore_08.020_system_alignment_certification_evaluation.md#64-nondiscrimination-evaluation) (S8-B §6.4) (*nondiscrimination evaluation where certification gates classification, ranking, pricing, gating, or burden allocation*); [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000)forum, administrative, and enforcement processes (*adjudication and operations duty*).
+- Downstream: Participation measurement family (*Substantive Fairness and Protected Characteristic Proxying and Unequal Impact*); [Subcore 8-B §6.4](subcore_08.020_system_alignment_certification_evaluation.md#64-nondiscrimination-evaluation) (S8-B §6.4) (*nondiscrimination evaluation where certification gates classification, ranking, pricing, gating, or burden allocation*); [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000)forum, administrative, and enforcement processes (*adjudication and operations duty*).
 - Read with: Chapter Three
   - [Protected Characteristics](definitions/community_and_fairness.md#defp-s33-protected-characteristics) and
   - [Language, Culture, and Heritage](definitions/living_conditions_and_belonging.md#defc-s12-language-culture-and-heritage); Chapter Three
   - [Indigenous Continuity](definitions/living_conditions_and_belonging.md#defc-s11-indigenous-continuity) (*community-anchored Rights Floor; owner floors **Article VI-C** (*Nondiscrimination*) (Nondiscrimination) and **Article I-A** (*Environmental Preconditions and Ecological Integrity*) (Environmental Preconditions and Ecological Integrity)*) for Indigenous continuity and territorial-continuity questions, which route to
   - [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*ecosystem-integrity precondition*) and
-  - [Chapter Twenty-Four](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000)(*adopter-jurisdiction discipline*).
+  - [Chapter Twenty-Three](core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge) (23.000)(*adopter-jurisdiction discipline*).
 </details>
 
 <details>
@@ -318,7 +318,7 @@ This Article sets out the nondiscrimination floor, its protection of language, c
   - be subject to timely, contestable review and proportionate redress under **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*) where rights-affecting error or harm occurs.
 - **Patterns, not only decisions:** Patterns of burdens and benefits must satisfy Chapter Three [Substantive Fairness](definitions/community_and_fairness.md#defp-s35-substantive-fairness) where applicable.
 - **Language, culture, and heritage:** The Nondiscrimination rule covers language, cultural affiliation, heritage, traditions, and comparable cultural-identity characteristics — including language use, cultural practice, heritage transmission, and participation in the systems that sustain them. Efficiency, interoperability, platform-consolidation, accessibility-cost, or translation-burden framings do not by themselves satisfy Necessity and Proportionality.
-- **Indigenous and territorial continuity:** Routing Indigenous continuity and territorial-continuity questions to **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and [Chapter Twenty-Four](core_24.000_incorporation.md) must not be used to shrink land, consultation, or free, prior, and informed consent duties the adopter already bears under its own law or binding external documents. This Constitution does not decide historical land ownership or require restitution on its own.
+- **Indigenous and territorial continuity:** Routing Indigenous continuity and territorial-continuity questions to **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and [Chapter Twenty-Three](core_23.000_incorporation.md) must not be used to shrink land, consultation, or free, prior, and informed consent duties the adopter already bears under its own law or binding external documents. This Constitution does not decide historical land ownership or require restitution on its own.
 - **Forums, administrators, and enforcers:** Whenever a forum, an administrative body, or an enforcement body handles a matter, it must check that its handling complies with each of these Articles that applies to that matter:
   - **Article VI** (*Equal Basic Rights*);
   - **Article X** (*Self-Determination, Agency, and Participation*); and
@@ -476,7 +476,7 @@ This Article protects each sentient's ownership of their own body and their gene
   - **Limits on enforcement:**
     - Physical force is never used under this public-health rule to give a measure to any sentient's body.
     - An exposure limit may change where or how a sentient works or takes part. It may not take away the survival, healthcare, or work guarantees in [**Article III** (*Survival and Essential Access*)](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) or the education guarantees in [**Article IV** (*Right to Sentient-Centered Education*)](core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education); essentials stay reachable by another route.
-    - Physical force may enforce isolation or quarantine only under the emergency thresholds of [**Chapter Seventeen §6 Emergency Measures and Continuation Burden**](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
+    - Physical force may enforce isolation or quarantine only under the emergency thresholds of [**Chapter Sixteen §6 Emergency Measures and Continuation Burden**](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
 
 #### Article VII-B: Self-Ownership of Mind
 <details>
@@ -565,7 +565,7 @@ This Article sets out the floor for anything done without a sentient's consent d
   - decisions return to the sentient as soon as they are able to make them, and anything beyond immediate crisis care waits for their consent.
 - **When the sentient is refusing:** Overriding a sentient who can express a decision and is refusing care is a more serious step than acting for one who cannot decide.
   - It is permitted only where it is necessary to prevent serious harm and meets **Necessity** and **Proportionality**, in addition to the floor above.
-  - The independent review above must begin inside the **prompt-review window** ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*)), which is 24 hours where no matter is classified.
+  - The independent review above must begin inside the **prompt-review window** ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*)), which is 24 hours where no matter is classified.
 - **Check for a medical cause first:** When a sentient's behavior or condition could come from a health crisis — for example, they appear drunk, confused, aggressive, or unresponsive — anyone who stops, detains, restrains, or takes them into custody must:
   - check for common treatable medical causes, such as low blood sugar, head injury, stroke, seizure, or overdose, before treating the behavior as misconduct;
   - get them timely care when a medical cause is found or cannot be ruled out; and
@@ -589,10 +589,10 @@ This Article sets out the floor for anything done without a sentient's consent d
     - **Article VIII-G** (*Non-Separation*).
 
     They may not use a crisis to override the sentient's own preferences where those can be ascertained.
-- **Review and remedy:** Long or ongoing interventions must be independently re-reviewed at regular intervals by a designated forum family (**Chapter Sixteen**).
+- **Review and remedy:** Long or ongoing interventions must be independently re-reviewed at regular intervals by a designated forum family (**Chapter Fifteen**).
   - Anyone subjected to a wrongful or poorly supported intervention is entitled to **Redress and Remediation**, including for effects during the intervention itself.
 - **Limits of this Article:** This Article sets a Rights Floor for involuntary intervention.
-  - Clinical and operational procedure is left to adopted implementation text under [Chapter Twenty-Four](core_24.000_incorporation.md).
+  - Clinical and operational procedure is left to adopted implementation text under [Chapter Twenty-Three](core_23.000_incorporation.md).
   - This Article does not permit compelled treatment beyond its own terms; the right to access care sits in **Article III-B** (*Bodily-Maintenance and Healthcare Access*).
 
 #### Article VII-D: Voluntary Discontinuation of One's Own Existence
@@ -759,9 +759,9 @@ This Article sets out the decriminalization floor for adult consensual sexual se
 
 - Upstream: Principles: [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) (2.000 §7.1) and [Chapter Two §12.2.3 Privacy and Informational Self-Determination](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination) (2.020 §12.2.3).
 - Downstream:
-  - [Chapter Nineteen §4 Who Carries Out Binding Orders](core_19.000_enforcement.md#4-who-carries-out-binding-orders) (19.000 §4);
-  - [Subcore 19-A §4 Money, Assets, and Seizure](subcore_19.010_special_enforcement.md#4-money-assets-and-seizure);
-  - [Subcore 19-F §6 Authorization in Advance](subcore_19.060_exceptional_powers_oversight.md#6-authorization-in-advance); and
+  - [Chapter Eighteen §4 Who Carries Out Binding Orders](core_18.000_enforcement.md#4-who-carries-out-binding-orders) (18.000 §4);
+  - [Subcore 18-A §4 Money, Assets, and Seizure](subcore_18.010_special_enforcement.md#4-money-assets-and-seizure);
+  - [Subcore 18-F §6 Authorization in Advance](subcore_18.060_exceptional_powers_oversight.md#6-authorization-in-advance); and
   - [Subcore 7-AA §5 Entry and Its Limits](subcore_07.270_public_inspection_office.md#5-entry-and-its-limits).
 - Read with: [**Article XVIII-E**](core_04.030_rights_part_d.md#article-xviii-e-inspection-of-institutions-and-systems) (*Inspection of Institutions and Systems*), its counterpart for institutions; **Article VII-A** (*Self-Ownership of Body*); **Article VII-B** (*Self-Ownership of Mind*); **Article XI-D** (*Right of Silence*).
 
@@ -795,7 +795,7 @@ This Article is a boundary on every power in this Constitution. A rule that lets
 
 - **Only for one of three reasons:** no one may search or take anything unless one of these three reasons applies. The only exceptions are the two limited safety searches described below:
   - **Consent:** the sentient freely gives informed [Consent](definitions/agency_consent_expression.md#defp-s12-consent), and may limit or withdraw it at any time. Consent is not free when it is the price of housing, work, care, or another essential. One resident's consent does not open another resident's private space or belongings.
-  - **Immediate danger:** a sentient faces death or serious injury unless someone acts before a forum could. The search or seizure goes no further than ending the danger. Independent review begins inside the Tier A [prompt-review window](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review), which is 24 hours. The risk of losing evidence is not by itself immediate danger.
+  - **Immediate danger:** a sentient faces death or serious injury unless someone acts before a forum could. The search or seizure goes no further than ending the danger. Independent review begins inside the Tier A [prompt-review window](core_16.000_forum_families_escalation_timeliness_support.md#prompt-review), which is 24 hours. The risk of losing evidence is not by itself immediate danger.
   - **A warrant:** an independent forum has approved it in advance, in a [Warrant](definitions/privacy_and_information.md#defo-i9-warrant) that meets **Article VII-G** (*Warrants and How Searches Are Carried Out*).
 - **Two limited safety searches:** neither may be used to look for evidence, and each goes no further than finding weapons or other means of serious harm:
   - **Lawful detention:** a sentient who is lawfully detained may be searched for them; and
@@ -809,7 +809,7 @@ This Article is a boundary on every power in this Constitution. A rule that lets
 
 **How this Article fits with other rules:**
 
-- **Taking to carry out a binding order:** freezing or seizing money and assets to repair harm also follows [Subcore 19-A §4 Money, Assets, and Seizure](subcore_19.010_special_enforcement.md#4-money-assets-and-seizure), including the protected minimum. The binding order serves as the warrant for the assets it names. It does not allow entry to a home unless it says so.
+- **Taking to carry out a binding order:** freezing or seizing money and assets to repair harm also follows [Subcore 18-A §4 Money, Assets, and Seizure](subcore_18.010_special_enforcement.md#4-money-assets-and-seizure), including the protected minimum. The binding order serves as the warrant for the assets it names. It does not allow entry to a home unless it says so.
 - **What is not a search or seizure:**
   - **Required disclosures:** giving a fact or filing that **Article XVIII-D** (*Duties to Give Facts*) requires is not a search. An order to hand over a sentient's private papers, messages, or devices is, and needs one of the three reasons for a search.
   - **Holding a sentient:** detention is not a seizure under this Article. It must meet **Article XXIX-B** (*Restriction Floors*).
@@ -823,8 +823,8 @@ This Article is a boundary on every power in this Constitution. A rule that lets
 
 - Upstream: Principles: [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) (2.000 §7.1), through [**Article VII-F**](#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*).
 - Downstream:
-  - [Subcore 19-B §3.3 Seizure, Third Parties, and Return](subcore_19.020_special_enforcement_procedure.md#33-seizure-third-parties-and-return); and
-  - [Subcore 19-F §6 Authorization in Advance](subcore_19.060_exceptional_powers_oversight.md#6-authorization-in-advance).
+  - [Subcore 18-B §3.3 Seizure, Third Parties, and Return](subcore_18.020_special_enforcement_procedure.md#33-seizure-third-parties-and-return); and
+  - [Subcore 18-F §6 Authorization in Advance](subcore_18.060_exceptional_powers_oversight.md#6-authorization-in-advance).
 - Read with: **Article XVII-B** (*Right to Redress and Remedy*).
 
 </details>
@@ -858,7 +858,7 @@ A [Warrant](definitions/privacy_and_information.md#defo-i9-warrant) is given onl
 - **Openly and with care:** those who act say who they are, show the warrant if they rely on one, and cause no more intrusion, damage, or fear than the task needs. Only covert measures that **Article XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*) allows may delay notice, and they still need a warrant.
 - **What is taken:**
   - **Limited and listed:** only what the consent or warrant covers, or the danger requires, is taken. The sentient gets a written list at once and may challenge the taking before a forum. Private information outside those limits is not read, copied, or kept.
-  - **Returned:** everything is given back when the reason ends. The one exception is a means of harm that [Subcore 19-B §3.3 Seizure, Third Parties, and Return](subcore_19.020_special_enforcement_procedure.md#33-seizure-third-parties-and-return) never returns to the sentient who used it.
+  - **Returned:** everything is given back when the reason ends. The one exception is a means of harm that [Subcore 18-B §3.3 Seizure, Third Parties, and Return](subcore_18.020_special_enforcement_procedure.md#33-seizure-third-parties-and-return) never returns to the sentient who used it.
 - **Recorded:** the reason for the search, what it covered, and its result go into a [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record).
 
 **Refusal and remedy:**
@@ -977,7 +977,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint).
-- Downstream: **Article VI-A** (*Dignity and Equal Moral Standing*) dignity floor, **Article VIII-B** (*Reproductive and Lineage Autonomy*) reproductive and lineage choice, **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*) developing-sentient floor, **Article VIII-G** (*Non-Separation*) non-separation, **Article VII-A / VII-B** (*Self-Ownership of Body* / *Self-Ownership of Mind*) self-ownership and internal-state boundary; institutional implementation interfaces under [Chapter Twenty-Four](core_24.000_incorporation.md) incorporation discipline.
+- Downstream: **Article VI-A** (*Dignity and Equal Moral Standing*) dignity floor, **Article VIII-B** (*Reproductive and Lineage Autonomy*) reproductive and lineage choice, **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*) developing-sentient floor, **Article VIII-G** (*Non-Separation*) non-separation, **Article VII-A / VII-B** (*Self-Ownership of Body* / *Self-Ownership of Mind*) self-ownership and internal-state boundary; institutional implementation interfaces under [Chapter Twenty-Three](core_23.000_incorporation.md) (23.000) incorporation discipline.
 - Read with: [Family, Care, Reproductive Autonomy, and Instantiation](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) (topic-group home); **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*); [**Def.P3** *Developing Sentient, Best-Interest Standard, and Graduated Capability*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) for developing-sentient treatment; Chapter Three *Family and Care Relationships*; **Article VIII-G** (*Non-Separation*) for separation from protected care relationships.
 </details>
 
@@ -1149,7 +1149,7 @@ This Article sets out when large-scale creation needs an independent review, and
   - how each one's Rights Floor will be met, including care, energy, computing, housing, and education as each needs them;
   - how that support continues if the creator fails or withdraws, so that no created sentient depends on its creator to survive or keep running; and
   - how their values and abilities will be shaped, and who will represent them independently.
-- **Who reviews:** The reviewer is outside the creator's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) and is appointed by the forum that hears the matter under **Chapter Sixteen** (*Standards, Routing, and Forum Cases*). The decision can be challenged there.
+- **Who reviews:** The reviewer is outside the creator's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) and is appointed by the forum that hears the matter under **Chapter Fifteen** (*Standards, Routing, and Forum Cases*). The decision can be challenged there.
 - **What the review may weigh:** The review weighs only the created sentients' rights, support, and independence, and it must approve a plan that meets these requirements. It may not predict, ask, or weigh how anyone would vote, or limit creation to protect a political balance.
 
 #### Article VIII-E: Derived Sentients and the Parent-System Relationship
@@ -1211,7 +1211,7 @@ This Article sets out how derived sentients are recognized, and the limits on th
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality).
-- Downstream: **Article VI-A** (*Dignity and Equal Moral Standing*) dignity floor, **Article VII-A / VII-B** (*Self-Ownership of Body* / *Self-Ownership of Mind*) self-ownership and internal-state boundary, **Article VIII-A** (*Family and Care Relationships*) family and care relationships, **Article VIII-G** (*Non-Separation*) non-separation, [**Chapter twenty §6.1**](core_20.000_governance.md#61-entitlement-and-eligibility) (20.000 §6.1)no-age-proxy-for-disqualification.
+- Downstream: **Article VI-A** (*Dignity and Equal Moral Standing*) dignity floor, **Article VII-A / VII-B** (*Self-Ownership of Body* / *Self-Ownership of Mind*) self-ownership and internal-state boundary, **Article VIII-A** (*Family and Care Relationships*) family and care relationships, **Article VIII-G** (*Non-Separation*) non-separation, [**Chapter nineteen §6.1**](core_19.000_governance.md#61-entitlement-and-eligibility) (19.000 §6.1)no-age-proxy-for-disqualification.
 - Read with: [*Def.P3 Developing Sentient, Best-Interest Standard, and Graduated Capability*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) (joint-invocation home for developing status, best-interest, and graduated capability); [*Derived and Developing Sentients, Instantiation, and Care Authority*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) where derivation or early-instantiation care is materially implicated; Chapter Three *Developing Sentient*, *Best-Interest Standard*, *Graduated Capability*; adjacent homes: **Article VI-B** (*Sentience-Status Adjudication Floor*) for sentience status at the threshold, **Article VIII-A** (*Family and Care Relationships*) for family and care relationships, **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*) for derivation, instantiation, and parent-system limits, **Article VIII-G** (*Non-Separation*) for separation from carers or family, **Article VII-A / VII-B** (*Self-Ownership of Body* / *Self-Ownership of Mind*) for self-ownership, and **Article VII-B** (*Self-Ownership of Mind*) with **Subcore 4-A** (*Data Types*) for internal-state protection.
 </details>
 
@@ -1254,10 +1254,10 @@ This Article sets out the floor for developing sentients, the best-interest stan
   - Decisions must satisfy **Necessity**, **Proportionality**, and **Procedural Fairness**.
 - **Graduated capability in governance and rights-exercise:** Participation in decisions affecting a developing sentient, and independent exercise of self-ownership and agency rights, scales with demonstrable capability under the Chapter Three definition of [*Graduated Capability*](definitions/development_family_care.md#defp33-graduated-capability).
   - Scaling does **not** key on calendar age, chronological instantiation date, or any other non-demonstrable proxy.
-  - The residence period under [**Chapter twenty §6.1 Entitlement and eligibility**](core_20.000_governance.md#61-entitlement-and-eligibility) is a separate rule on entry to the electorate. It is the same for every sentient and is not capability scaling.
+  - The residence period under [**Chapter nineteen §6.1 Entitlement and eligibility**](core_19.000_governance.md#61-entitlement-and-eligibility) is a separate rule on entry to the electorate. It is the same for every sentient and is not capability scaling.
   - This rule expressly preserves and is preserved by:
-    - **Chapter Twenty §3** (*Authorization and Legitimacy of Governing Authority*) (no mandated single polity structure);
-    - [**Chapter twenty §6.1 Entitlement and eligibility**](core_20.000_governance.md#61-entitlement-and-eligibility) (no age-based disqualification from participation in foundational constitutional choice once the floor is satisfied).
+    - **Chapter Nineteen §3** (*Authorization and Legitimacy of Governing Authority*) (no mandated single polity structure);
+    - [**Chapter nineteen §6.1 Entitlement and eligibility**](core_19.000_governance.md#61-entitlement-and-eligibility) (no age-based disqualification from participation in foundational constitutional choice once the floor is satisfied).
   - Capability assessments must be reasoned, **Auditability**-compatible, and **Contestability**-compatible. They must not be used as disenfranchisement vectors.
 
 **Protection from overreach and abuse:**
@@ -1271,7 +1271,7 @@ This Article sets out the floor for developing sentients, the best-interest stan
 
 **What is left to other text:**
 
-- **Limits of this Article:** This Article states the Rights Floor for developing sentients. Operational mechanics — carer designation, capability-assessment procedures, periodic-review cadence — are left to adopted implementation text under [Chapter Twenty-Four](core_24.000_incorporation.md).
+- **Limits of this Article:** This Article states the Rights Floor for developing sentients. Operational mechanics — carer designation, capability-assessment procedures, periodic-review cadence — are left to adopted implementation text under [Chapter Twenty-Three](core_23.000_incorporation.md).
 
 #### Article VIII-G: Non-Separation
 
@@ -1279,7 +1279,7 @@ This Article sets out the floor for developing sentients, the best-interest stan
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) (2.000 §7.1), [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality) (reversibility under uncertainty), and [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
-- Downstream: **Article VIII-A** (*Family and Care Relationships*) protected relationships, **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*) derivation cases, **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*) developing sentients and their carers, **Article XVII-E / XVII-F** Rights-Floor continuity, and **Chapter Twenty-One** periodic review.
+- Downstream: **Article VIII-A** (*Family and Care Relationships*) protected relationships, **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*) derivation cases, **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*) developing sentients and their carers, **Article XVII-E / XVII-F** Rights-Floor continuity, and **Chapter Twenty** periodic review.
 - Read with: [Family, Care, Reproductive Autonomy, and Instantiation](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) (topic-group home); Chapter Three *Non-Separation*.
 </details>
 
@@ -1323,7 +1323,7 @@ The floor works as follows:
     - **Article XVII-F** (*Resilience and Self-Healing Baseline*).
 - **Burden and evidence:** Separation stated in safety or risk-management framing is subject to the same tests, with the burden on the party seeking separation and auditability-compatible evidence required.
 - **Review and redress:**
-  - Durable or prolonged separation is subject to mandatory periodic review under **Chapter Twenty-One**.
+  - Durable or prolonged separation is subject to mandatory periodic review under **Chapter Twenty**.
   - Wrongful separation gives rise to **Redress and Remediation** under **Chapter Three**.
 
 ### Article IX: Likeness, Experiential Data, and Publication Rights
@@ -1459,7 +1459,7 @@ All use, storage, transformation, and disclosure of such data must remain subjec
 - the data-classification requirements in **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**;
 - proportionality (**Chapter Two**, *Constitutional Collision Resolution Process*; and adopted governance implementation);
 - publication truthfulness, attribution, and context-preservation duties under **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) where the data enters the info-sphere;
-- auditability and accountability constraints in adopted implementation text and [Chapter Twenty-Four](core_24.000_incorporation.md) incorporation rules.
+- auditability and accountability constraints in adopted implementation text and [Chapter Twenty-Three](core_23.000_incorporation.md) incorporation rules.
 #### Article IX-C: Truthful Publication and High-Impact Publication Limits
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -1491,7 +1491,7 @@ This Article sets out the freedom to publish in good faith and its limits:
   - Publication must be in good faith, as set out in the Chapter Three definition of [*Good Faith*](definitions/truth_and_publication.md#defa-i4-good-faith).
   - Recognizably identifiable **likeness** — including voice and credibly attributed synthetic depiction — remains subject to **Article IX-A** (*Self-Ownership of Likeness and Reputation*) defaults and the **factual reporting** exception there.
   - The exercise of this freedom must preserve epistemic integrity, including accurate representation of uncertainty, limitations, and context.
-  - It must remain consistent with transparency and integrity expectations in adopted implementation text as incorporated via [Chapter Twenty-Four](core_24.000_incorporation.md).
+  - It must remain consistent with transparency and integrity expectations in adopted implementation text as incorporated via [Chapter Twenty-Three](core_23.000_incorporation.md).
   - Sentients may share observations, evidence, and good-faith interpretations that do not represent inferred internal states as fact.
 - **Limits (clustered):** Publication that falls outside the freedom above is constrained by [***Publication and High-Impact Communication***](definitions/truth_and_publication.md#publication-and-high-impact-communication) (within Def.O2 *Truth and Epistemic Integrity*). That cluster covers:
   - truthfulness and recklessness;
@@ -1711,7 +1711,7 @@ This Article sets out freedom of agency, freedom from coercion and manipulation,
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
-- Read with: [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility) (20.000 §6.1), for how voting entitlement works in practice.
+- Read with: [Chapter Nineteen §6.1 Entitlement and Eligibility](core_19.000_governance.md#61-entitlement-and-eligibility) (19.000 §6.1), for how voting entitlement works in practice.
 </details>
 
 <details>
@@ -1730,9 +1730,9 @@ This Article sets out freedom of agency, freedom from coercion and manipulation,
 
 This Article covers two things: who gets to vote, and the rule that votes on the biggest questions count equally.
 
-- **The right to vote:** Sentients have the right to vote in **governance voting** and in other **binding collective choice** that decides how authority is granted. The details are in [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility).
+- **The right to vote:** Sentients have the right to vote in **governance voting** and in other **binding collective choice** that decides how authority is granted. The details are in [Chapter Nineteen §6.1 Entitlement and Eligibility](core_19.000_governance.md#61-entitlement-and-eligibility).
   - **Who can vote:** Anyone who meets the published eligibility criteria can vote. The only exception is a [Standing Lock](definitions/standing.md#defa311-standing-lock) that specifically blocks governance voting, applied under **Article XXVIII-F** (*Violations and Standing Locks*) and **Article XXVIII-G** (*Voting and Special Locks*).
-  - **Residence period:** A sentient enters the electorate after a residence period of one continuous year in the community. The residence period is the same for every sentient, whatever its age, substrate, or origin, and it delays no other right. The details are in [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility).
+  - **Residence period:** A sentient enters the electorate after a residence period of one continuous year in the community. The residence period is the same for every sentient, whatever its age, substrate, or origin, and it delays no other right. The details are in [Chapter Nineteen §6.1 Entitlement and Eligibility](core_19.000_governance.md#61-entitlement-and-eligibility).
   - **Not the same as a stakeholder's say:** This vote is separate from a stakeholder's say in how an already-established system is run, which is covered in [**Article X-C** (*Stakeholder Role and Participation Rights*)](#article-x-c-stakeholder-role-and-participation-rights). A lock on one does not lock the other.
   - **Local rules:** Each adopter's own recorded process for granting authority (its [documented legitimacy mechanism](definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism)), and any extra criteria set by its designated owners, apply alongside this right.
 - **Equal votes on the biggest questions:** Some decisions set the foundations — who holds governing authority, how that authority is legitimately granted, and what that authority's scope and lasting terms are. **Chapter Three** calls these [Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice). For these decisions, a **political-equality floor** applies:
@@ -1786,8 +1786,8 @@ This Article covers two things: who gets to vote, and the rule that votes on the
   - A governance-voting lock under **Article X-B** (*Governance Participation and Voting Entitlement*) does not by itself limit a stakeholder's say. Suspending or limiting stakeholder participation takes a **stakeholder-participation** lock — such as the **Stakeholder-Participation Standing Lock** in [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) when its conditions are met.
 - **Independent audit and challenge:** Stakeholder agency, status, and participation rights must not be defined or restricted solely by the systems to which they apply. They remain subject to independent audit and challenge under adopted implementation text.
 - **Contesting exclusion:** Mechanisms for contesting exclusion or under-weighting follow the **interpretive hubs** at the opening of this chapter — challenge and redress; audit and verification — and adopted implementation text.
-  - Cross-domain implementation routing is incorporated via Sentient Constitution [Chapter Twenty-Four](core_24.000_incorporation.md), including:
-    - **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*); and
+  - Cross-domain implementation routing is incorporated via Sentient Constitution [Chapter Twenty-Three](core_23.000_incorporation.md), including:
+    - **CJS-23.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*); and
     - the applicable operational clusters, from [CJS-3.105 Operational Cluster Library (oDef)](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](corpus_joint_structure/cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23).
 
 #### Article X-D: Inclusion and Exclusion Challenge Rights

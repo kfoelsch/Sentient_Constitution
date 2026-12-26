@@ -1,6 +1,6 @@
 <!-- locale: fr -->
 <!-- source-file-sha256: 98d8ee26b96fa0925607c6109c8a1fd87e67d37e6685cd93db6e244364c81778 -->
-<!-- canonical-section-sha256: f84a0cbc6d6ca49cdcdcd18c5b8048f95ea5afd137f25b2f9a4251c1f0f9c7c4 -->
+<!-- canonical-section-sha256: a3cfbef0b6f469bbfecee5bbc33f38a47deda41765c5aa636956c9ec918c55ff -->
 <!-- source-title: 4. Independence, Conflict, and Control Lines -->
 <!-- source-anchor: #4-independence-conflict-and-control-lines -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 
 - En amont: [§3](#3-four-seat-constitutional-requirement); [Responsabilité à l'échelle de l'autorité](core_02.050_governance_incentive_application.md#171-governance-as-authorized-structure); [Article XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Interprétation constitutionnelle, révision et garanties anti-capture*).
 - En aval: [§5](#5-wrong-seat-routing); [§6](#6-published-placement-vacancy-and-substitution); [§9](#9-act-records-and-attributable-handoffs); Rôles des composants de certification du chapitre huit ; Garde des dossiers du chapitre neuf ; Chapitre douze forum anti-auto-jugement.
-- Lire avec : [ligne de contrôle matériel](definitions/governance_architecture.md#defa-s48-material-control-line); [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Intégrité des conflits, anti-capture et anti-corruption*) et [CF-16.425](corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-16425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support) (*Garanties d'intégrité, opérations anti-capture et soutien anti-auto-jugement*) pour les conflits opérationnels et les garanties anti-auto-jugement.
+- Lire avec : [ligne de contrôle matériel](definitions/governance_architecture.md#defa-s48-material-control-line); [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Intégrité des conflits, anti-capture et anti-corruption*) et [CF-15.425](corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support) (*Garanties d'intégrité, opérations anti-capture et soutien anti-auto-jugement*) pour les conflits opérationnels et les garanties anti-auto-jugement.
 
 </details>
 

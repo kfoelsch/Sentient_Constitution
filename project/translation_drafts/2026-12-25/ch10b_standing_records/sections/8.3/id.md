@@ -1,6 +1,6 @@
 <!-- locale: id -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: a10edb3df8581919f4d23d1051f069eac095b81e223f278636ea80f42b881b19 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: b97205db47c29c475f920f0957edd07e7e7a7d8871693a25d2e580d2c232bbcc -->
 <!-- source-title: 8.3 Challenge Received on the Standing Record -->
 <!-- source-anchor: #83-challenge-received-on-the-standing-record -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,12 +19,12 @@ Keberatan ditangani menurut ketentuan ini sejak diterima
     - **Memberi tahu:** memberi tahu subjek dan setiap pihak pengklaim; dan
     - **Mengalihkan:** mengalihkannya ke kursi pemeriksa gugatan, sesuai jalur gugatan terbitan Catatan Status:
       - **Posisi keberatan:** kantor pemegang posisi Keberatan menurut **CI-6.205 §2** (*Pemisahan Fungsional dan Penempatan Posisi*); atau
-      - **Forum:** forum berwenang menurut **bagian 4.7** dan [Bab Enam Belas §5 Perkara Forum: Penerimaan, Posisi, Catatan, dan Gugatan](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (*Keberatan atas Catatan Status*).
-  - **Dahulukan jalur terbitan:** Membawa gugatan melalui jalur gugatan terbitan Catatan Status merupakan langkah pertama yang biasa berdasarkan [Urutan penanganan sengketa](core_16.000_forum.md#dispute-sequencing); forum berwenang tetap tersedia jika jalur itu sendiri disengketakan, tidak ada, telah dikuasai, atau tidak dapat memberikan pemulihan yang dibutuhkan.
+      - **Forum:** forum berwenang menurut **bagian 4.7** dan [Bab Lima belas §5 Perkara Forum: Penerimaan, Posisi, Catatan, dan Gugatan](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (*Keberatan atas Catatan Status*).
+  - **Dahulukan jalur terbitan:** Membawa gugatan melalui jalur gugatan terbitan Catatan Status merupakan langkah pertama yang biasa berdasarkan [Urutan penanganan sengketa](core_15.000_forum.md#dispute-sequencing); forum berwenang tetap tersedia jika jalur itu sendiri disengketakan, tidak ada, telah dikuasai, atau tidak dapat memberikan pemulihan yang dibutuhkan.
 - **Siapa memutuskan:**
   - **Siapa memutuskan:** Pengelola dan otoritas tidak memutus keberatan, baik melalui jalur terbitan maupun forum. Posisi keberatan, yaitu kantor pemegang posisi itu atau forum, yang memutus.
   - **Keberatan bukan permintaan koreksi:** Keberatan bukan permintaan koreksi dan tidak membekukannya. Uraian pengaju, seperti penggugat, adalah masukan verifikasi menurut *Pernyataan pencatat adalah masukan* dan **bagian 6.1**, bukan verifikasi. Pihak mana pun tidak boleh memakai keberatan tertunda sebagai alasan memasukkan atau menolak memasukkan versi yang telah diverifikasi otoritas pembuka.
 - **Waktu dan kesenjangan:**
-  - **Waktu:** Jangka tingkat menurut [Bab Tujuh Belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Antipenundaan](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) dan [Pasal XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Penyelesaian Tepat Waktu dan Batas Minimum Anti-Penundaan*) berjalan sejak penerimaan.
+  - **Waktu:** Jangka tingkat menurut [Bab Enam belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Antipenundaan](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) dan [Pasal XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Penyelesaian Tepat Waktu dan Batas Minimum Anti-Penundaan*) berjalan sejak penerimaan.
   - **Posisi keberatan tidak disebut:** Jika kantor yang mendengar keberatan belum disebut, keberatan tidak dibuang. Posisi yang hilang merupakan cacat piagam sistem atau institusi, kolom 10 **CI-6.205 §6** (*Isi Piagam Sistem dan Institusi, Peninjauan, dan Templat Pembentukan*). Cacat dicatat dan keberatan menuju forum pengawas menurut **bagian 4.7**. Menutup keberatan karena tidak ada tujuan merupakan penghalangan menurut [Pasal XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Dasar Keandalan dan Keterpercayaan*) dan **bagian 5.2** (*Penghalangan Akuntabilitas*).
 

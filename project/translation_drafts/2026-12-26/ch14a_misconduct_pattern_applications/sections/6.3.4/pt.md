@@ -1,6 +1,6 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 74e14dd30c436d57888250cd8ad1101c3c82d2bc7d6d589148420585a5e12fad -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: e28eabc595fa339fe83357b32d1efeba94d5f0185193448dfd1234f0cd31360e -->
 <!-- source-title: 6.3.4 Criteria Routing -->
 <!-- source-anchor: #634-criteria-routing -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -17,6 +17,6 @@ Os avaliadores examinam esses padrões como segue:
 
 [§6.3 Falha de impedimento no foro e participação em painel parcial](#63-forum-recusal-failure-and-biased-panel-participation) **não**:
 - converte toda disputa de impedimento em matéria de Revisão de Conduta Indevida Anticonstitucional; nem
-- desloca os mecanismos de formação de painéis de **CF-16.410** (*Formação, divulgação, impedimento e constituição lícita do tribunal*), do **Capítulo Dezesseis** ou do **artigo XXXI-C** (*Independência do Foro Constitucional e Revisão Externa*).
+- desloca os mecanismos de formação de painéis de **CF-15.410** (*Formação, divulgação, impedimento e constituição lícita do tribunal*), do **Capítulo Quinze** ou do **artigo XXXI-C** (*Independência do Foro Constitucional e Revisão Externa*).
 
-Encaminha a avaliação do padrão aos critérios ACMD, salvaguardas processuais e encaminhamento prioritário à **Integridade** existentes neste arquivo e no **Capítulo Dezesseis**.
+Encaminha a avaliação do padrão aos critérios ACMD, salvaguardas processuais e encaminhamento prioritário à **Integridade** existentes neste arquivo e no **Capítulo Quinze**.

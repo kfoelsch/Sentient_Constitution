@@ -47,7 +47,7 @@ Subcore 3-A is the constitutional owner of **definition structure and component 
     - [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
     - [Chapter Three Compass and Definition Map](core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000).
 - Read with:
-  - [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) and
+  - [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000) and
   - [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy);
   - [Constitutional Constraint](definitions/corpus_and_authority.md#defi12-constitutional-constraint) — later enforcement, governance, implementation, measurement, audit, and classification mechanics must comply.
 
@@ -170,7 +170,7 @@ Each definition entry in the apex and topic files must carry those M requirement
     - [Subcore 3-A opening](#subcore-3-a-definition-structure-and-component-requirements)
     - [§3 Definition Components and Joint Satisfaction](#3-definition-components-and-joint-satisfaction) — A component role within O/M/A/C decomposition.
 - Downstream: [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B); [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C) — exclusive enforcement pathway for evaluation requirements defined in Subcores 3-A and 3-B; [Subcore 3-C, section 7 — Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C) — evidence sufficiency for that enforcement.
-- Read with: [Chapter Three §3 Independent Definitions](core_03.000_definitions_home.md#3-independent-definitions) (3.000) — applicable definitions that govern assessment scope and conditions; assessment requirements apply consistently with every applicable Chapter Three definition within its admission scope.
+- Read with: [Chapter Three §3 Independent Definitions](core_03.000_definitions_home.md#3-independent-definitions) (3.000 §3) — applicable definitions that govern assessment scope and conditions; assessment requirements apply consistently with every applicable Chapter Three definition within its admission scope.
 
 </details>
 

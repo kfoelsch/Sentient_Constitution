@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: c3735f6e9c01e31aa3814699c1db32410191bbd703b5e4d8cffbf72891f17d8b -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: ea1258bd9591508b3409c89b64d2fdc392fea7d78d8a995a6dd74bb6f78309fc -->
 <!-- source-title: 6.3 Forum Recusal Failure and Biased Panel Participation -->
 <!-- source-anchor: #63-forum-recusal-failure-and-biased-panel-participation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,8 +15,8 @@
   - [제12장 §4.5](core_12.000_violation_consequences.md#45-special-locks)(12.000 §4.5)(*심의기관 공개 누락과 회피 절차에 미치는 영향*);
   - [제XV-A조](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure)(*장악 방지 구조*), 일반 최저선;
   - [제XXXI-C조](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review)(*헌법 심의기관의 회피와 집행 분류*), 해당 최저선을 적용한다;
-  - **CF-16.410**(*패널 구성, 공개, 회피 및 적법한 재판부 구성*).
-- 심의기관 분류는 [제16장 §4](core_16.000_forum.md#4-default-venue-and-primary-stakes)(16.000 §4)(*청렴성 기본 주관*), [제16장 §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture)(16.000 §6)(*심의기관 간 자기 심판 방지 규칙*)을 따른다.
+  - **CF-15.410**(*패널 구성, 공개, 회피 및 적법한 재판부 구성*).
+- 심의기관 분류는 [제15장 §4](core_15.000_forum.md#4-default-venue-and-primary-stakes)(15.000 §4)(*청렴성 기본 주관*), [제15장 §6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture)(15.000 §6)(*심의기관 간 자기 심판 방지 규칙*)을 따른다.
 - 함께 읽을 항목:
   - [절차적 공정성](definitions/community_and_fairness.md#defp-s31-procedural-fairness),
   - [다툴 수 있음](definitions/accountability_and_redress.md#defa-s17-contestability),

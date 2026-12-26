@@ -1,6 +1,6 @@
 <!-- locale: th -->
 <!-- source-file-sha256: 77b0b809e112e26ceb9f823c89818268b3ef9e450f6a0cca8a246be5fd80e108 -->
-<!-- canonical-section-sha256: a2ee44e8451737d2910f4d8d99cb9abdc02a46051efb96ac08e4245e2c01e64d -->
+<!-- canonical-section-sha256: e86ebe879a9b6ecc556c7ccf6887fd7a6b68eae884e5d209386f8883677a5962 -->
 <!-- source-title: 3.9 Risk Authority Standing Lock -->
 <!-- source-anchor: #39-risk-authority-standing-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -56,7 +56,7 @@
 **ระยะเวลา:**
 
 - **กำหนดระยะ:**
-  - **ระยะฐานตามชั้น:** ห้าเท่าช่วงรับรองใน [บทที่สิบเจ็ด §5 การแก้ไขทันเวลา ระดับสาระสำคัญ และวินัยต้านความล่าช้า](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*รอบทบทวน*) โดยกลับลำดับชั้น ระบบหรือสถาบันที่รับความเสี่ยงยิ่งสำคัญ ระยะยิ่งยาว ช่วงรับรองที่ผู้รับใช้กำหนดสั้นกว่าไม่ลดระยะนี้
+  - **ระยะฐานตามชั้น:** ห้าเท่าช่วงรับรองใน [บทที่สิบหก §5 การแก้ไขทันเวลา ระดับสาระสำคัญ และวินัยต้านความล่าช้า](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*รอบทบทวน*) โดยกลับลำดับชั้น ระบบหรือสถาบันที่รับความเสี่ยงยิ่งสำคัญ ระยะยิ่งยาว ช่วงรับรองที่ผู้รับใช้กำหนดสั้นกว่าไม่ลดระยะนี้
     - **ชั้น A B และ C:**
       - **ชั้น A:** ห้าเท่าช่วงรับรองชั้น P
       - **ชั้น B:** ห้าเท่าช่วงรับรองชั้น L

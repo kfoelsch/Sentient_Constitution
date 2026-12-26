@@ -43,11 +43,11 @@
 
 **ข้อยกเว้นและการแสดงสาธารณะ:**
 
-- **ข้อยกเว้นจำกัด:** เฉพาะกระบวนการต่อไปนี้ดูบันทึกข้ามช่องทางได้ ตามกฎถอนตัวและกรอบเวลาของ [บทที่สิบเจ็ด §5 การแก้ไขทันเวลา ระดับสาระสำคัญ และวินัยต้านความล่าช้า](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) เพื่อกระบวนการนั้นเท่านั้น:
-  - [เวทีความซื่อตรง](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) ที่ตรวจข้ออ้างการครอบงำหรือรูปแบบ
+- **ข้อยกเว้นจำกัด:** เฉพาะกระบวนการต่อไปนี้ดูบันทึกข้ามช่องทางได้ ตามกฎถอนตัวและกรอบเวลาของ [บทที่สิบหก §5 การแก้ไขทันเวลา ระดับสาระสำคัญ และวินัยต้านความล่าช้า](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) เพื่อกระบวนการนั้นเท่านั้น:
+  - [เวทีความซื่อตรง](core_15.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) ที่ตรวจข้ออ้างการครอบงำหรือรูปแบบ
   - การทบทวนการระบุตาม [บทที่สิบสี่](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
   - การตรวจการควบคุมจริงตาม [§5.4 ต้านการหลบเลี่ยงและอำนาจที่มองทะลุ](#54-anti-evasion-and-look-through-authority) และ
-  - กระบวนการคำสั่งคุ้มครอง ข้อจำกัดการแยก หรือการควบคุมบีบบังคับตาม [ส่วนย่อย 19-C ความรุนแรงในครอบครัวและการควบคุมโดยบีบบังคับ](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control)
+  - กระบวนการคำสั่งคุ้มครอง ข้อจำกัดการแยก หรือการควบคุมบีบบังคับตาม [ส่วนย่อย 18-C ความรุนแรงในครอบครัวและการควบคุมโดยบีบบังคับ](subcore_18.030_domestic_violence_and_coercive_control.md#subcore-18-c-domestic-violence-and-coercive-control)
 
-ที่อยู่ ข้อมูลติดต่อ และรายละเอียดกระบวนการคุ้มครองของผู้รอดชีวิตยังปิดผนึกตาม [ส่วนย่อย 19-D การคุ้มครองผู้เสี่ยงต่อความรุนแรงและผู้รอดชีวิต](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors) การอ้างอิงข้ามบันทึกสถานะที่เชื่อมกันตาม [ส่วนย่อย 10-B §6.2 การอ้างอิงข้ามบันทึกสถานะที่เกี่ยวข้อง](subcore_10.020_standing_assessment.md#62-related-standing-record-cross-references) ยังคงอยู่ เป็นลิงก์บันทึกไม่ใช่สิ่งรวม
+ที่อยู่ ข้อมูลติดต่อ และรายละเอียดกระบวนการคุ้มครองของผู้รอดชีวิตยังปิดผนึกตาม [ส่วนย่อย 18-D การคุ้มครองผู้เสี่ยงต่อความรุนแรงและผู้รอดชีวิต](subcore_18.040_violence_risk_and_survivor_safeguards.md#subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors) การอ้างอิงข้ามบันทึกสถานะที่เชื่อมกันตาม [ส่วนย่อย 10-B §6.2 การอ้างอิงข้ามบันทึกสถานะที่เกี่ยวข้อง](subcore_10.020_standing_assessment.md#62-related-standing-record-cross-references) ยังคงอยู่ เป็นลิงก์บันทึกไม่ใช่สิ่งรวม
 - **การแสดง LEQU สาธารณะ:** ระดับแกนละเมิดและการมีส่วนร่วมไม่เผยแพร่เป็นคุณลักษณะทั่วไปของผู้มีความรู้สึก แต่ปรากฏในบันทึกสถานะ กระบวนการเวที การเปิดเผยแก่ผู้ตัดสินช่องทางที่ระดับเป็นข้อมูลชอบด้วยกฎ และสำหรับการละเมิดระดับ 5 ขึ้นไปในประกาศเหตุการณ์ตาม [§3.3 ประกาศสาธารณะเรื่องข้อวินิจฉัยการละเมิด](#33-public-notice-of-violation-findings)

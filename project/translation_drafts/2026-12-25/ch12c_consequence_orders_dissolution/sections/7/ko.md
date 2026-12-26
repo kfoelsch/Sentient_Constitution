@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: 8c3e154823312c855631f419edc4bf06090edd7417539e73ec1bb8fce77bf688 -->
-<!-- canonical-section-sha256: ef11cb9cba819fdfcc30100d7763302cfc905c14e39cf50593f9e945a3462c04 -->
+<!-- canonical-section-sha256: ba87a983a0109a809cda6a0527fdf82db0d644e58db94977f1b1c9877a03ab83 -->
 <!-- source-title: 7. Contraction Order -->
 <!-- source-anchor: #7-contraction-order -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -36,4 +36,4 @@
 **기간·심사·재확장:**
 
 - 기본 **명령 기간**은 24개월이며 최소 6개월마다 심사한다. 축소 완료만으로는 끝나지 않고 원인 해결이 검증되면 조기 종료된다. 갱신에는 새 판단이 필요하며 같은 심사 아래 한 명령 기간을 넘지 못한다.
-- 운영 당사자는 언제든 활동을 다시 시작할 수 있다. 이는 면허가 아니다. 재확장에는 독립 검증에 근거해 원인이 해결되었다는 포럼 판단이 필요하며 재확장일부터 L급 의무가 적용된다. 포럼은 해당 단계 최장 기한 내 요청을 결정한다. 기한을 넘기면 임시 보호는 계속되고 당사자는 [제17장 §4 자기심사 방지 규칙에 따른 예비 경로](core_17.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule)에 따라 예비 포럼에 요청할 수 있다. 판단 없는 재확장은 [§12 심사·공정성·집행](#12-review-fairness-and-enforcement)에 따른 명령 불복이다.
+- 운영 당사자는 언제든 활동을 다시 시작할 수 있다. 이는 면허가 아니다. 재확장에는 독립 검증에 근거해 원인이 해결되었다는 포럼 판단이 필요하며 재확장일부터 L급 의무가 적용된다. 포럼은 해당 단계 최장 기한 내 요청을 결정한다. 기한을 넘기면 임시 보호는 계속되고 당사자는 [제16장 §4 자기심사 방지 규칙에 따른 예비 경로](core_15.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule)에 따라 예비 포럼에 요청할 수 있다. 판단 없는 재확장은 [§12 심사·공정성·집행](#12-review-fairness-and-enforcement)에 따른 명령 불복이다.

@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 0001dd51af3c357b0519d7ab8810c05abf9dd7ea2016bd9f60feb22237e1f736 -->
-<!-- canonical-section-sha256: c8f416cdfffa156775194419425c8a46a0663a5011e4c07e8d0fef290103af2d -->
+<!-- source-file-sha256: f3344c49915409bdf5b707fb699b18cd45f1fc4891649dc50d2cf7f55a3c4f89 -->
+<!-- canonical-section-sha256: c043da3c4bafdf0913a479d69d62b15a5ff3038a75b0b85aa51b39710ec64bfc -->
 <!-- source-title: 4. The Eight Evaluation Items -->
 <!-- source-anchor: #4-the-eight-evaluation-items -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -75,13 +75,13 @@ Cada pasada de certificación evalúa estos ocho elementos conforme a [Subnúcle
        - mantenerse libre de conflictos, captura y corrupción según **CI-6.210** (*Integridad frente a conflictos, prevención de captura y corrupción*);
        - ser abierta y accesible según **CI-4.205** (*Transparencia, participación y vías accesibles de impugnación y servicio*);
        - usar correctamente recursos e incentivos según **CI-4.215** (*Custodia de recursos e integridad de incentivos*); y
-       - poder reparar el daño según **CI-19.210** (*Sistemas de reparación y capacidad institucional de resarcimiento*).
+       - poder reparar el daño según **CI-18.210** (*Sistemas de reparación y capacidad institucional de resarcimiento*).
      - **Sus propios procesos:** cada proceso que opera fuera de todo sistema se vigila como exige su clase de seguimiento en [Subnúcleo 2-A Seguimiento de procesos y control estadístico de procesos](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), y sus señales se investigaron y corrigieron. La falta o comunicación incorrecta de la vigilancia exigida constituye un hallazgo. Un proceso dentro de un sistema se prueba en la certificación de ese sistema, según [Subnúcleo 8-B §4.5 Deberes para la clase del sistema](subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class).
      - **Su flujo de auditoría:** una institución de Clase A, B o C mantiene el flujo automático a la Oficina de Auditoría Pública exigido por [Subnúcleo 7-G §4.2 Información automática de auditoría](subcore_07.070_public_audit_office.md#42-automatic-audit-information), completo y sin filtrar.
-     - **Sus deberes de custodia:** cuando la institución es Custodio de Sistemas Críticos conforme a [§6 Clasificación como custodio](#6-classification-as-steward), cumple en la práctica los deberes de [CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Custodia de sistemas críticos*) en su [nivel de custodia](#7-stewardship-criticality-levels). Una institución que cumple la prueba de custodio y no se trata como tal constituye un hallazgo.
+     - **Sus deberes de custodia:** cuando la institución es Custodio de Sistemas Críticos conforme a [§6 Clasificación como custodio](#6-classification-as-steward), cumple en la práctica los deberes de [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*Custodia de sistemas críticos*) en su [nivel de custodia](#7-stewardship-criticality-levels). Una institución que cumple la prueba de custodio y no se trata como tal constituye un hallazgo.
    - **Vías que funcionan:**
      - Para los deberes del texto institucional, la prueba pregunta si las vías de supervisión, responsabilidad, participación y oportunidad de la institución existen, pueden utilizarse en la práctica y responden dentro de los plazos que la propia institución declara.
-     - Esos plazos no pueden superar el plazo mínimo de la clase institucional ([Artículo XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Resolución oportuna y piso contra las demoras*) y los objetivos del nivel correspondiente en [Subnúcleo 17-B §3 Objetivos por etapa y límites máximos](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)). Un plazo declarado más largo constituye por sí mismo un hallazgo.
+     - Esos plazos no pueden superar el plazo mínimo de la clase institucional ([Artículo XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Resolución oportuna y piso contra las demoras*) y los objetivos del nivel correspondiente en [Subnúcleo 16-B §3 Objetivos por etapa y límites máximos](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)). Un plazo declarado más largo constituye por sí mismo un hallazgo.
      - Una vía que solo existe en papel, una inaccesible y una sin respuesta oportuna constituyen cada una un hallazgo.
    - Los deberes permanecen en esos textos y se citan sin repetirlos. Un hecho hallado en los elementos 3 a 5 no se vuelve a hallar aquí.
 

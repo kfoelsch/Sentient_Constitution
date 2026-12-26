@@ -1,6 +1,6 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: 17b54543e9e55b6a17ffd8b074db935bc0fad067f3bba9ea7e1af611a46da1b5 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: cba6a11ebc82e16a594d4356dbead42f8389fb9541974eb369eeb1a406bf31ab -->
 <!-- source-title: 3. Violation, Correction, and Prevention -->
 <!-- source-anchor: #3-violation-correction-and-prevention -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,4 +11,4 @@
 
 یہ سوال 3 کا خلاف ورزی والا حصہ ہے۔ یہ اس حیثیتی ریکارڈ سے شروع ہوتا ہے جس کی [ذیلی باب 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) نے تصدیق اور [ذیلی باب 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) نے پیمائش کی۔ خلاف ورزی کے نتائج (تلافی، اصلاح، روک تھام) صرف اسی ریکارڈ سے طے ہوتے ہیں ([ذیلی باب 10-F §4.4 عمل کاری کی ترتیب](subcore_10.060_standing_integration.md#44-processing-order)، قدم 4)۔ **آزادی:** [§3 شراکت کے نتائج](core_11.000_contribution_consequences.md#3-contribution-consequences) کی شراکت تلافی، اصلاح، تحفظ، تالا مقرر کرنے یا رضاکارانہ عوامی جواب دہی کے اظہار کا ان پٹ نہیں۔ یہ فرض ادا کرنے کی صلاحیت دکھا سکتی ہے مگر فرض یا اس کی بنیاد بننے والی غیر حل شدہ حیثیت نہیں بدل سکتی۔ واحد استثنا خلاف ورزی کے بعد کی مدد ہے جو [§3.1.2 تلافی](#312-remedy) کے تحت تلافی شمار ہو سکتی ہے، پہلے کی مدد کبھی نہیں۔
 
-[سولھواں باب](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) کے تحت فورم قانونی عمل درآمد، اعتراض، عبوری تحفظ اور ان فیصلوں کی بروقت پیش رفت کی نگرانی کرتے ہیں۔ وہ تصدیق شدہ حیثیتی ریکارڈ سے تلافی، اصلاح اور روک تھام طے کرنے کا اس باب کا فرض نہیں بدلتے۔ فورم کا کام خود حیثیتی ریکارڈ تک کیسے پہنچتا ہے، یہ [ذیلی باب 10-B §4.7 فورم کی حد](subcore_10.020_standing_assessment.md#47-forum-boundary) میں ہے۔
+[سولھواں باب](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) کے تحت فورم قانونی عمل درآمد، اعتراض، عبوری تحفظ اور ان فیصلوں کی بروقت پیش رفت کی نگرانی کرتے ہیں۔ وہ تصدیق شدہ حیثیتی ریکارڈ سے تلافی، اصلاح اور روک تھام طے کرنے کا اس باب کا فرض نہیں بدلتے۔ فورم کا کام خود حیثیتی ریکارڈ تک کیسے پہنچتا ہے، یہ [ذیلی باب 10-B §4.7 فورم کی حد](subcore_10.020_standing_assessment.md#47-forum-boundary) میں ہے۔

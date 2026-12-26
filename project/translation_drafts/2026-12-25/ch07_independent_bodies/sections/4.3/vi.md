@@ -11,7 +11,7 @@ Khi thiếu tiền cho sàn, bên trả huy động tiền trước khi quỹ ch
 
 1. **Công bố:** bên trả công bố thiếu hụt và nguyên nhân.
 2. **Bắc cầu:** quỹ trả sàn ngay để công việc không dừng khi huy động tiền.
-3. **Huy động:** chính quyền bù thiếu và hoàn quỹ trong giới hạn ngoài Tầng A của [Chương Mười Bảy §5 Giải quyết kịp thời, các tầng trọng yếu và kỷ luật chống trì hoãn](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). Nếu hội đồng không làm kịp, Văn phòng Thuế Công kích hoạt biện pháp thuế dự phòng theo [Tiểu nguồn 7-H §6.1 Huy động tiền](subcore_07.080_public_tax_office.md#61-raising-the-money).
+3. **Huy động:** chính quyền bù thiếu và hoàn quỹ trong giới hạn ngoài Tầng A của [Chương Mười sáu §5 Giải quyết kịp thời, các tầng trọng yếu và kỷ luật chống trì hoãn](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). Nếu hội đồng không làm kịp, Văn phòng Thuế Công kích hoạt biện pháp thuế dự phòng theo [Tiểu nguồn 7-H §6.1 Huy động tiền](subcore_07.080_public_tax_office.md#61-raising-the-money).
 4. **Biện pháp cuối:** chỉ giảm sàn khi quỹ về không, lịch thuế dự phòng đã kích hoạt đầy đủ mà vẫn thiếu. Mọi giảm:
    - theo quy tắc công bố trước áp dụng như nhau cho mọi cơ quan từ cùng nguồn, không tùy từng trường hợp;
    - cắt các chức năng được văn bản chỉ định nêu là cấp bách nhất sau cùng; và

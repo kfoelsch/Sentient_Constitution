@@ -1,6 +1,6 @@
 <!-- locale: tr -->
 <!-- source-file-sha256: 4a3e6f7c8aaa6fca7f25228f78a1c47eae1da4619e7437e114749a367da0d0ef -->
-<!-- canonical-section-sha256: 653fb23165261b637c0223283443dce20406f7ff3ba7fa3d814286b79b5d8366 -->
+<!-- canonical-section-sha256: ee84f68e5dcb0d8779e6a399c7ad99268a1dc2ff6929f34f8263c6cd8b412448 -->
 <!-- source-title: 5.5 Timely Implementation -->
 <!-- source-anchor: #55-timely-implementation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -8,7 +8,7 @@
 <a id="55-timely-implementation"></a>
 #### 5.5 Zamanında Uygulama
 
-Giderimin başlaması, düzeltme aşamaları, kilit incelemesi ve yeniden değerlendirme [Zamanındalık](definitions/apex_timeliness_leg.md#timeliness-constitutional), [Bölüm On Yedi §5 Zamanında çözüm, maddilik düzeyleri ve gecikme karşıtı disiplin](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) ve **Madde XXX-C** (*Zamanında Çözüm ve Gecikme Karşıtı Taban*) koşullarını karşılamalıdır. Zararı artıran, ifasızlığı gizleyen veya incelemeyi engelleyen gecikme Soru 3 için yeni doğrulanmış olgudur ve Alt Çekirdek 10-D’deki ilk düzeyi değiştirmeden güçlendirilmiş güvenceleri haklı çıkarabilir.
+Giderimin başlaması, düzeltme aşamaları, kilit incelemesi ve yeniden değerlendirme [Zamanındalık](definitions/apex_timeliness_leg.md#timeliness-constitutional), [Bölüm On altı §5 Zamanında çözüm, maddilik düzeyleri ve gecikme karşıtı disiplin](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) ve **Madde XXX-C** (*Zamanında Çözüm ve Gecikme Karşıtı Taban*) koşullarını karşılamalıdır. Zararı artıran, ifasızlığı gizleyen veya incelemeyi engelleyen gecikme Soru 3 için yeni doğrulanmış olgudur ve Alt Çekirdek 10-D’deki ilk düzeyi değiştirmeden güçlendirilmiş güvenceleri haklı çıkarabilir.
 
 Haklar ve statü sonuçları ancak duyarlı varlıklar bunlara başvurabildiğinde, doğrulayabildiğinde, pratik onarımı finanse edebildiğinde, zamanında inceleme alabildiğinde ve yükümlülükleri işlevsel olarak sorumlu aktörlere uygulayabildiğinde gerçektir.
 

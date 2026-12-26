@@ -1,6 +1,6 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 8afae92e6364054d51cf191363e35329dc8bea3febbda574bdeaac8e0506aa22 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: 7c3cbc71c91ae8746ca2da5713022ae32455015d0f108395c4c073caf763cca3 -->
 <!-- source-title: 6.1.2 Inspectable Attributable Action -->
 <!-- source-anchor: #612-inspectable-attributable-action -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 ఆపాదించదగిన చర్య సాక్ష్యం స్థితి రికార్డుతో ఇలా సంబంధిస్తుంది:
 
 - **ఆపాదించదగిన చర్య సాక్ష్యం:**
-  - కీలక వ్యవస్థ సంరక్షణ లేదా ముఖ్య నిర్వహణ అధికారం వాడే సిబ్బంది, ఏజెంట్లకు పునర్నిర్మించగల ఆపాదన చర్య సాక్ష్యాన్ని [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) మిశ్రమ బృందాల డిఫాల్ట్ లాగింగ్ ఒప్పందంగా పేర్కొంటుంది.
+  - కీలక వ్యవస్థ సంరక్షణ లేదా ముఖ్య నిర్వహణ అధికారం వాడే సిబ్బంది, ఏజెంట్లకు పునర్నిర్మించగల ఆపాదన చర్య సాక్ష్యాన్ని [CS-19.305 §10 inspectable attributable action](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) మిశ్రమ బృందాల డిఫాల్ట్ లాగింగ్ ఒప్పందంగా పేర్కొంటుంది.
   - ఆ సాక్ష్యం ఈ స్థితి రికార్డుకు ఇన్‌పుట్ కావచ్చు.
   - అది ఈ స్థితి రికార్డుకు భర్తీ కాదు.
 - **మోడల్ అంతర్గతం, గోప్యత:**

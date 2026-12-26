@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: e51e8070902cdd672ca73d672522a62fce422affeede99971450b362f0ffddad -->
+<!-- canonical-section-sha256: 2dd3657346cc73a5349ae55996eaa2c42d1b14c77587b99b1a62ff94fcdeba0c -->
 <!-- source-title: 7. Formation Check: Office-Holder Standing and Authenticity -->
 <!-- source-anchor: #7-formation-check-office-holder-standing-and-authenticity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -49,7 +49,7 @@
   - [Hồ sơ Tư cách](definitions/standing.md#defa312-standing-record);
   - [Báo cáo được Bảo vệ](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing);
   - [Chương 2 §16.5](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) (2.040 §16.5);
-  - [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways);
+  - [19-E §3](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways);
   - **CI-6.210** .
 </details>
 

@@ -9,7 +9,7 @@
 <summary><strong><span style="color: #2563eb;">Trace / మూలసంబంధం</span></strong></summary>
 
 - దిగువస్థాయి:
-  - [Chapter Twenty-Two §6 Procedural Test 2](../core_22.000_amendment_ratification.md#6-procedural-test-2--procedural-validity-and-publication-integrity) (22.000 §6) (*ప్రతిపాదిత సవరణ*) మరియు [§3.2 Proposal, Hearing, and Comment Window](../core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (29.000 §3.2);
+  - [Chapter Twenty-One §6 Procedural Test 2](../core_20.000_amendment_ratification.md#6-procedural-test-2--procedural-validity-and-publication-integrity) (21.000 §6) (*ప్రతిపాదిత సవరణ*) మరియు [§3.2 Proposal, Hearing, and Comment Window](../core_20.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (29.000 §3.2);
   - [Subcore 7-B §6 Timing, Response, and No Veto](../subcore_07.020_public_policy_office.md#6-timing-response-and-no-veto) (*నిర్ణయానికి ముందు ప్రచురిత మూల్యాంకనం*); మరియు
   - ప్రజా స్పందన తర్వాత ప్రతిపాదిత [materially binding act](governance_architecture.md#defa-s33-materially-binding-act)పై నిర్ణయం తీసుకునే ఇతర ప్రక్రియలన్నీ.
 - వీటితో కలిపి చదవండి:
@@ -32,7 +32,7 @@
       - **పూర్తి:** ప్రచురణలో ఉండేవి:
         - **ప్రతిపాదన, మార్పులు:** ప్రతిపాదిత ఖచ్చితమైన పాఠ్యం లేదా నిబంధనలు, ప్రతిపాదన పరిధి, అది మార్చే నిబంధనలు లేదా నియమాలు;
         - **ప్రభావం, స్పందన:** ఎవరు, ఎలా ప్రభావితమయ్యే అవకాశం ఉంది, అంచనా ప్రభావాలు, స్పందన మరియు సవాలు మార్గం; మరియు
-        - **ప్రక్రియా-ప్రత్యేక అదనాలు:** సంబంధిత ప్రక్రియ యజమాని కోరే అదనపు అంశాలు (సవరణకు, [Chapter Twenty-Two §5 Burden of Justification and Public Traceability](../core_22.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability)లోని సమర్థనతో సహా).
+        - **ప్రక్రియా-ప్రత్యేక అదనాలు:** సంబంధిత ప్రక్రియ యజమాని కోరే అదనపు అంశాలు (సవరణకు, [Chapter Twenty-One §5 Burden of Justification and Public Traceability](../core_20.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability)లోని సమర్థనతో సహా).
       - **నిర్దిష్టత:** ప్రభావిత పాఠకుడు తనకు ఏమి మారుతుందో తెలుసుకుని స్పష్టమైన అభ్యంతరం చెప్పగలిగేంత వివరంగా ఉండాలి.
       - **సకాలికత:** నిర్ణయానికి ముందు పేర్కొన్న స్పందన వ్యవధి కనీసం ఉండేలా ప్రచురించాలి. ప్రక్రియ యజమాని ఆ వ్యవధిని పేర్కొని, అంశ ప్రాధాన్యతకు అనుగుణంగా నిర్ణయిస్తాడు; అది యజమాని లేదా [CJS-0.105 §4 Time-Window Names](../corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names) నిర్దేశించిన కనీస వ్యవధికంటే తక్కువ కాకూడదు.
       - **అధికారిక రికార్డు మార్గంలో:** నిర్ణయం ఆధారపడే [అధికారిక రికార్డు మార్గంలో](accountability_and_redress.md#defa-s117-record-integrity) ప్రచురించి [Record Integrity](accountability_and_redress.md#defa-s117-record-integrity) కింద భద్రపరచాలి; తద్వారా ఏమి, ఎప్పుడు, ఏ పదాలతో ప్రతిపాదించారో తర్వాత పునర్నిర్మించవచ్చు.
@@ -42,7 +42,7 @@
   - చర్య యొక్క భౌతిక ప్రాధాన్యతను బట్టి అవసరమైన జాగ్రత్త స్థాయి మారుతుంది. తక్కువ ప్రాధాన్యత అంశానికి చిన్న నోటీసు, తక్కువ వ్యవధి సరిపోవచ్చు. కానీ భౌతికంగా బంధనకరమైన చర్యకు ఖచ్చితమైన పాఠ్యం, నమోదైన మార్పులు లేదా స్పందన మార్గం ఏ స్థాయి కారణంగానూ తొలగవు.
   - **పరిధికి వెలుపల:**
     - **సారాంశం, నిర్ణయాధికారం:** ప్రతిపాదన సారాంశంగా సరైనదా, ఎవరు నిర్ణయించవచ్చు, స్పందనలకు ఎంత బరువు ఇవ్వాలి — ఇవి ప్రక్రియ యజమాని పరిధిలోనే ఉంటాయి;
-    - **ప్రారంభ అత్యవసర చర్యలు:** అత్యవసర చర్యలకు వాటి స్వంత నియమాలు వర్తిస్తాయి ([Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)); అయితే వాటిని కొనసాగించే లేదా శాశ్వతం చేసే నిర్ణయానికి ప్రచురణ సమగ్రత పూర్తిగా వర్తిస్తుంది; మరియు
+    - **ప్రారంభ అత్యవసర చర్యలు:** అత్యవసర చర్యలకు వాటి స్వంత నియమాలు వర్తిస్తాయి ([Chapter Sixteen §5.1 Emergency Measures and Continuation Burden](../core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)); అయితే వాటిని కొనసాగించే లేదా శాశ్వతం చేసే నిర్ణయానికి ప్రచురణ సమగ్రత పూర్తిగా వర్తిస్తుంది; మరియు
     - **రక్షితంగా నిలిపిన సమాచారం:** గోప్యత, భద్రత లేదా రక్షణ నియమాల కింద నిలిపిన సమాచారాన్ని చూపకుండా వర్ణించాలి; అధికారిక రికార్డు వీక్షణకు [Record Integrity](accountability_and_redress.md#defa-s117-record-integrity) అందించే విధంగా.
 <a id="publication-integrity-constitutional-a"></a>
 - **కొలత, అంచనా విధానం**

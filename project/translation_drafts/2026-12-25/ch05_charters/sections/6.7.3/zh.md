@@ -1,6 +1,6 @@
 <!-- locale: zh -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 1eaf951ef48be27056dee64aac2deb37a5692be322f2ab38b5019922efddad78 -->
+<!-- canonical-section-sha256: af05efbf1acde4d68463dd670a129c32313ff135e8497204da1045bad70e7bc8 -->
 <!-- source-title: 6.7.3 If Events Remove the Last Qualified Substitute -->
 <!-- source-anchor: #673-if-events-remove-the-last-qualified-substitute -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,6 +19,6 @@
 
   - **最长时限：**Tier A 为7天，Tier B 为14天，Tier C 为30天，Tier L 为60天（见[§3.6](#36-if-a-system-charter-or-institutional-charter-is-missing)表中的解决期限）。
 
-  - **Tier A 紧急情况：**若生命或严重权利受到威胁，默认检查期限为3天，即[17 §5](core_17.000_forum_families_escalation_timeliness_support.md#time-scale-settings)（*时间尺度层级*）规定的保护性措施时限。
+  - **Tier A 紧急情况：**若生命或严重权利受到威胁，默认检查期限为3天，即[17 §5](core_15.000_forum_families_escalation_timeliness_support.md#time-scale-settings)（*时间尺度层级*）规定的保护性措施时限。
 
   - **成立审查完成之前：**替补不得单独采取任何约束性行动。

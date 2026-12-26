@@ -1,5 +1,5 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
 <!-- canonical-section-sha256: 4cac3e8945224e26f7461a9c900b5a24bf744030d4627598eaa84da23249fd8f -->
 <!-- source-title: 7.1 Concentration-Based Subversion: Criteria Interaction -->
 <!-- source-anchor: #71-concentration-based-subversion-criteria-interaction -->

@@ -15,7 +15,7 @@
   - [Standing Lock](standing.md#defa311-standing-lock)、
   - [Stakeholder](collective_choice_and_association.md#defp-s61-stakeholder)、
   - [Recognized Sentient](living_conditions_and_belonging.md#defp-s53-recognized-sentient)，以及
-  - [Chapter Twenty §6.1](../core_20.000_governance.md#61-entitlement-and-eligibility)（*权利与资格*）。
+  - [Chapter Nineteen §6.1](../core_18.000_governance.md#61-entitlement-and-eligibility)（*权利与资格*）。
 
 </details>
 
@@ -27,13 +27,13 @@
   - **范围内：**
     - **涵盖：**默认向每个符合资格的 sentient 开放的日常宪法和社区参与，无需 [Competency Bar](standing.md#defa32-competency-bar)、[Competency Clearance](standing.md#defa33-competency-clearance) 或先前的 Contribution Standing Record（[Subcore 10-B §4.2](../subcore_10.020_standing_assessment.md#42-silence-is-the-default)（*沉默是默认状态*））。包括：
       - 一般社区生活、公开表达、审议、和平集会与异议、自愿结社，以及日常商业或服务使用；
-      - 按照已公布且普遍适用的资格规则进行**治理投票**（[Chapter Twenty §6.1](../core_20.000_governance.md#61-entitlement-and-eligibility)（*权利与资格*））；
+      - 按照已公布且普遍适用的资格规则进行**治理投票**（[Chapter Nineteen §6.1](../core_18.000_governance.md#61-entitlement-and-eligibility)（*权利与资格*））；
       - 作为受影响方参与系统决策的**利益相关方参与**（[Article XIV](../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process)（*利益相关方参与系统、代表机制与正当程序*））；以及
       - 通常获取通知、核验、质疑、争议解决和补救途径的权利——包括提交 Direct Case 之前通常适用的争议处理顺序。
     - **规则：**默认向符合资格的 sentient 开放普通参与，无需能力认证或先前贡献状态。
     - **不构成抗辩：**将普通参与重新标为信任敏感角色，不能成为设置门槛的理由。
   - **限制边界：**不得以 Competency Bar、资格垄断、社会排名或缺少 Standing Record 为由关闭普通参与。只有通过以下方式才能收窄或暂停：
-    - 基于已核实违规认定且仍有效的 [Standing Lock](standing.md#defa311-standing-lock)（或 Chapter Fourteen 就**反宪法不当行为**作出的最终认定，并依 [Chapter Twenty §6.1](../core_20.000_governance.md#61-entitlement-and-eligibility)（*权利与资格*）暂停基本治理投票）；或
+    - 基于已核实违规认定且仍有效的 [Standing Lock](standing.md#defa311-standing-lock)（或 Chapter Fourteen 就**反宪法不当行为**作出的最终认定，并依 [Chapter Nineteen §6.1](../core_18.000_governance.md#61-entitlement-and-eligibility)（*权利与资格*）暂停基本治理投票）；或
     - 受到 [Article XXVIII-D](../core_04.050_rights_part_f.md#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions)（*受限途径限制的程序可审查性*）和 [Article XXIX-B](../core_04.050_rights_part_f.md#article-xxix-b-restriction-floors)（*限制底线*）约束的狭窄、限时 **Interim Hold** 或合法保护性限制。
     任何对普通参与的限制均不得切断 **Article III-A**（*生存*）的必要条件，也不得切断宪法保护的质疑和补救途径。
   - **范围外：**

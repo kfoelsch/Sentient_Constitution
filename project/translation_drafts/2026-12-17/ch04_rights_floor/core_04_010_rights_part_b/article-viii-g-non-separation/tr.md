@@ -1,6 +1,6 @@
 <!-- locale: tr -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: fbb7981ea0db8eed3253de79c38136a9314978ee84f68ca3c558da08a6913b81 -->
+<!-- canonical-section-sha256: cf4d3d788aaceae4854a6898dc04aeb2750772d44f8be50e036cf6b4be97afa9 -->
 <!-- source-title: Article VIII-G: Non-Separation -->
 <!-- source-anchor: #article-viii-g-non-separation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">İz</span></strong></summary>
 
 - Üst kaynak: İlkeler: İkinci Bölüm [§7.1 Sınırlama Disiplini](core_02.000_values_principles.md#71-limitation-discipline), [§12.1.3 Orantılılık](core_02.020_interaction_interpretation.md#1213-proportionality) (belirsizlikte geri döndürülebilirlik) ve [§12.1.5 En Az Kısıtlayıcı, Süreyle Sınırlı ve İncelenebilir Kısıtlama İlkesi](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
-- Alt kaynak: **VIII-A** (*Aile ve Bakım İlişkileri*); **VIII-E** (*Türetilmiş hissedenler ve ana sistem ilişkisi*); **VIII-F** (*Gelişmekte olan hissedenler, üstün yarar ve aşamalı kapasite*); **XVII-E / XVII-F**; Yirmi Birinci Bölüm.
+- Alt kaynak: **VIII-A** (*Aile ve Bakım İlişkileri*); **VIII-E** (*Türetilmiş hissedenler ve ana sistem ilişkisi*); **VIII-F** (*Gelişmekte olan hissedenler, üstün yarar ve aşamalı kapasite*); **XVII-E / XVII-F**; Yirminci Bölüm.
 - Birlikte okuyun: [Aile, bakım, üreme özerkliği ve örnekleme](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) (konu grubunun ana sayfası); Üçüncü Bölüm *Ayrılmama*.
 
 </details>
@@ -43,5 +43,5 @@ Bu Madde, ayrılmama için asgari Hak Tabanını belirler. **Madde VIII-A** (*Ai
   - Kullanımdan kaldırma, emeklilik, geri alma veya operasyonel yeniden yapılandırma adı altında sunulan ayrılıklar da **Madde XVII-E** (*Yüksek Özerklikli Sistemler ve Araç Aracılı Süreç Bütünlüğü*) / **Madde XVII-F** (*Dayanıklılık ve Kendini Onarma Tabanı*) Hak Tabanı sürekliliğine tabidir ve bu Maddenin kapsamından çıkmaz.
 - **İspat yükü ve kanıt:** Güvenlik veya risk yönetimi çerçevesinde gerekçelendirilen ayrılıklar da aynı testlere tabidir; ispat yükü ayrılığı isteyen taraftadır ve denetlenebilirlikle uyumlu kanıt gerekir.
 - **İnceleme ve telafi:**
-  - Kalıcı veya uzun süreli ayrılıklar, **Yirmi Birinci Bölüm** uyarınca zorunlu dönemsel incelemeye tabidir.
+  - Kalıcı veya uzun süreli ayrılıklar, **Yirminci Bölüm** uyarınca zorunlu dönemsel incelemeye tabidir.
   - Haksız ayrılık, **Üçüncü Bölüm** uyarınca **Telafi ve Giderim** hakkı doğurur.

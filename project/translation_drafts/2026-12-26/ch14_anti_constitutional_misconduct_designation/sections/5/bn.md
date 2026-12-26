@@ -1,6 +1,6 @@
 <!-- locale: bn -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 903fe1d652efba2a5972bc582ec50d534b982b0e49315996385d1cde58748c6e -->
+<!-- canonical-section-sha256: c42a4f6887c3f92cfee3415c3954776a70d6dc152d78d039687c044feb90cb3a -->
 <!-- source-title: 5. Criteria Set (for Anti-Constitutional-Misconduct Designation) — Accountability at Constitutional Scale -->
 <!-- source-anchor: #5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <summary><strong><span style="color: #2563eb;">অনুসরণ</span></strong></summary>
 
 - পূর্বসূত্র: [§3](#3-how-designation-decisions-work--continuity-and-tetrad-capture-frame) (*নির্ধারণের সিদ্ধান্ত কীভাবে কাজ করে*)।
-- জরুরি কর্তৃত্ব: [দ্বিতীয় অধ্যায়](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040)-এর জরুরি অবস্থা ও প্রয়োজনীয়তার শৃঙ্খলা এবং [সপ্তদশ অধ্যায় §6: জরুরি ব্যবস্থা ও অব্যাহত রাখার দায়](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6), যেখানে **মানদণ্ড 5** ও **6** (*বিদ্রোহ বা গুরুত্বপূর্ণ বলপূর্বক নস্যাৎ* এবং *কার্যকর বাতিলকরণ*) সীমাবদ্ধ জরুরি কর্তৃত্বের আলোকে পড়তে হবে।
+- জরুরি কর্তৃত্ব: [দ্বিতীয় অধ্যায়](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040)-এর জরুরি অবস্থা ও প্রয়োজনীয়তার শৃঙ্খলা এবং [ষোড়শ অধ্যায় §6: জরুরি ব্যবস্থা ও অব্যাহত রাখার দায়](core_15.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (16.000 §6), যেখানে **মানদণ্ড 5** ও **6** (*বিদ্রোহ বা গুরুত্বপূর্ণ বলপূর্বক নস্যাৎ* এবং *কার্যকর বাতিলকরণ*) সীমাবদ্ধ জরুরি কর্তৃত্বের আলোকে পড়তে হবে।
 - পরবর্তী নির্ধারণের সিদ্ধান্ত: [§6](#6-violation-axis-slot-79-anti-constitutional-designation)।
 - পরবর্তী সুরক্ষা ও শৃঙ্খলা: [§7](#7-due-process-safeguards-remedy-and-prevention)।
 - এই ধারা: ACMD মানদণ্ড, একীভূত ঘটনার নিয়ম এবং কেবল সংশোধিত 1–4 মানদণ্ডে (*ইচ্ছাকৃত প্রতারণার অভিপ্রায়*, *জ্ঞাতসারে জালিয়াতি বা গোপন*, *গুরুত্বপূর্ণ পশ্চাদপসরণের প্রভাব* ও *কারণগতভাবে গুরুত্বপূর্ণ আচরণ*) প্রাসঙ্গিক পরিবর্তন বা নথির ভুলের জন্য **সৎ বিশ্বাসে খসড়া তৈরির ব্যতিক্রম**।

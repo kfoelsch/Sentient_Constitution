@@ -1,6 +1,6 @@
 <!-- locale: ru -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 903fe1d652efba2a5972bc582ec50d534b982b0e49315996385d1cde58748c6e -->
+<!-- canonical-section-sha256: c42a4f6887c3f92cfee3415c3954776a70d6dc152d78d039687c044feb90cb3a -->
 <!-- source-title: 5. Criteria Set (for Anti-Constitutional-Misconduct Designation) — Accountability at Constitutional Scale -->
 <!-- source-anchor: #5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <summary><strong><span style="color: #2563eb;">Прослеживаемость</span></strong></summary>
 
 - Выше по цепочке: [§3](#3-how-designation-decisions-work--continuity-and-tetrad-capture-frame) (*Как работают решения о квалификации*).
-- Чрезвычайные полномочия: [Глава Два](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040), правила чрезвычайных мер и необходимости; [Глава Семнадцать §6: Чрезвычайные меры и бремя продолжения](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6), где **критерии 5** и **6** (*Восстание или существенный силовой подрыв* и *Фактическое обнуление*) рассматриваются с учетом ограниченных чрезвычайных полномочий.
+- Чрезвычайные полномочия: [Глава Два](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040), правила чрезвычайных мер и необходимости; [Глава Шестнадцать §6: Чрезвычайные меры и бремя продолжения](core_15.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (16.000 §6), где **критерии 5** и **6** (*Восстание или существенный силовой подрыв* и *Фактическое обнуление*) рассматриваются с учетом ограниченных чрезвычайных полномочий.
 - Последующее решение о квалификации: [§6](#6-violation-axis-slot-79-anti-constitutional-designation).
 - Последующие гарантии и правила: [§7](#7-due-process-safeguards-remedy-and-prevention).
 - Этот раздел: критерии ACMD; правило единого инцидента; **исключение для добросовестного составления** для исправленных критериев 1–4 (*Умышленное введение в заблуждение*; *Заведомая фальсификация или сокрытие*; *Существенный эффект отката*; и *Причинно значимое поведение*) при ошибках изменения или записи.

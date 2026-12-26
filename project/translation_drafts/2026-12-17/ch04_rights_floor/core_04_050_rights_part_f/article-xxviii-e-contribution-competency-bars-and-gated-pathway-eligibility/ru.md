@@ -14,7 +14,7 @@
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation)
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)
 - [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
-- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Nineteen §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - [Subcore 10-B](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) · [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) · XXVIII-F
 
 </details>
@@ -43,7 +43,7 @@
 
 Право на обычное участие, доверенную роль, надзор, управленческое голосование или участие заинтересованных сторон основывается на опубликованных правилах и проверяемых текущих доказательствах, а не только на репутации, размере или прежней славе. [§](definitions/community_and_fairness.md#defp-i10-ordinary-participation)
 
-- Обычное участие, включая управленческий голос, открыто всем, кто отвечает опубликованным правилам и не имеет активной блокировки. Правила следуют главе десять, постоянно доступны аудиту и обновляются с изменением доказательств. [§6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- Обычное участие, включая управленческий голос, открыто всем, кто отвечает опубликованным правилам и не имеет активной блокировки. Правила следуют главе десять, постоянно доступны аудиту и обновляются с изменением доказательств. [§6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - Подтверждённый вклад отдельно записывается как исключительно положительный характер вклада по оси вклада согласно 10-B §4. Он может поддержать допуск или доверенную роль, но не стирает, не компенсирует, не усредняет и не заменяет неразрешённый вред. Ограниченная роль при переоценке описана в XXVIII-F. [10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) [§](definitions/standing.md#defa34-contribution-nature) [§4.4](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) [XXVIII-F](#article-xxviii-f-violations-and-standing-locks)
 
 Некоторые доверенные или рискованные роли требуют доказанного умения по главе одиннадцать §3.2. [§3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)

@@ -1,5 +1,5 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
 <!-- canonical-section-sha256: 9c3457cd4611d4070de2df4c4d6017f0da4bf4ea4ab0dff0261d8b02a9e1e04e -->
 <!-- source-title: 6.1.6 Criteria Routing -->
 <!-- source-anchor: #616-criteria-routing -->

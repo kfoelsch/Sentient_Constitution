@@ -1,6 +1,6 @@
 <!-- locale: hi -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 8e4df3023a6b11572b8bb4f1ebae7a6d9a9b1df8069bb2e1ac745e2f057eb260 -->
+<!-- canonical-section-sha256: 333f7e89fabfcc80651f72faa493c9392e41775dc538bead434284a8b0014268 -->
 <!-- source-title: 9.3 Regular Review -->
 <!-- source-anchor: #93-regular-review -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -8,7 +8,7 @@
 #### 9.3 नियमित समीक्षा
 
 चार्टर्ड पक्ष अपने प्रणाली चार्टर या संस्थागत चार्टर की निर्धारित समय-सारणी पर और कुछ गलत होने पर उससे पहले समीक्षा करता है:
-- **कितनी बार:** [अध्याय 17 §5](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (*समीक्षा चक्र*) में वर्ग द्वारा निर्धारित चक्र पर।
+- **कितनी बार:** [अध्याय 16 §5](core_15.000_forum_families_escalation_timeliness_support.md#review-cadence) (*समीक्षा चक्र*) में वर्ग द्वारा निर्धारित चक्र पर।
 - **पहले समीक्षा कब होगी:**
   - कोई भौतिक घटना हो—अर्थात ऐसी घटना या जुड़ी घटनाओं की श्रृंखला जिसकी वास्तविक या संभावित हानि इतनी बड़ी हो कि लागू दायित्व बदल जाएँ ([भौतिकता](definitions/materiality_and_scrutiny.md#defo-s16-materiality));
   - निर्भरताएँ बढ़ें;

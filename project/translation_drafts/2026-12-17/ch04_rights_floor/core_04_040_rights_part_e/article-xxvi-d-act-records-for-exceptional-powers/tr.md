@@ -37,7 +37,7 @@ Mevcut resmi kayıt tümünü içeriyorsa ayrı kopya gerekmez.
 
 Temel Kayıt: bağımsız saklayıcılarda ayrı bölgelerde fiziksel yedekler bulunur; tek afet, el koyma, yasal emir veya ele geçirme kaydı silemez. Gizlilik ve erişim sınırları korunur. [Temel Kayıt](definitions/forums_and_routing.md#defa24-essential-record)
 
-Acil durumda sıra: Altıncı Bölüm §8 ve On Yedinci Bölüm §5.1 uyarınca onaydan önce eylemde gerekçe, kapsam, başlangıç ve bitiş hemen veya fiziksel olarak mümkün olur olmaz kaydedilir. Devam için bağımsız onay gerekir ve o da kaydedilir. [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)
+Acil durumda sıra: Altıncı Bölüm §8 ve On altıncı Bölüm §5.1 uyarınca onaydan önce eylemde gerekçe, kapsam, başlangıç ve bitiş hemen veya fiziksel olarak mümkün olur olmaz kaydedilir. Devam için bağımsız onay gerekir ve o da kaydedilir. [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)
 
 Gizlilik kaydın bazı bölümlerini kimlerin göreceğini sınırlayabilir, kaydı silemez veya bağımsız inceleme, itiraz, düzeltme ve giderim kullanımını engelleyemez.
 

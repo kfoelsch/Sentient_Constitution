@@ -31,7 +31,7 @@ This file is the constitutional owner of definitions on **timing and urgency** u
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*timely resolution, materiality tiers, and anti-delay discipline*) for the tier columns; the figures are in [Subcore 17-B §3 Stage Targets and Outer Bounds](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds).
+- Canonical owner: [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*timely resolution, materiality tiers, and anti-delay discipline*) for the tier columns; the figures are in [Subcore 16-B §3 Stage Targets and Outer Bounds](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds).
 - Cluster component: none.
 - Read with:
   - [Intake Target](timing_and_urgency.md#defc-i24-intake-target);
@@ -50,10 +50,10 @@ This file is the constitutional owner of definitions on **timing and urgency** u
     - **Covers:** The category given to a structural issue by its impact, propagation risk, and irreversibility, and the two windows that category sets.
       - **Categories:** **CU-1** takes the column of Tier A, **CU-2** Tier B, **CU-3** Tier C, and **CU-4** Tier L (Tier P for an issue contained in a private unit). A category borrows that column's figures and is not a tier classification.
       - **Containment window:** the column's intake target. Containment, or a documented decision not to contain, is made inside it.
-      - **Correction window:** the column's outer bound. The correction, or a safeguard that holds, is in place inside it. Going past it needs a documented extension under Continuation discipline ([Chapter Seventeen §6 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)).
+      - **Correction window:** the column's outer bound. The correction, or a safeguard that holds, is in place inside it. Going past it needs a documented extension under Continuation discipline ([Chapter Sixteen §6 Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)).
       - Both windows are compliance lines. The slower complexity settings do not apply.
       - **CU-1** requires immediate containment, coupled with safe mode or graceful degradation where feasible. "Where feasible" qualifies the coupling and never the time of containment.
-      - **Emergency setting:** where loss of life, serious injury, or irreversible rights loss is imminent, is verified or credibly alleged, and was not created by the party or forum relying on it, **CU-1** runs at the Emergency setting ([Chapter Seventeen §5 Time-scale settings](../core_17.000_forum_families_escalation_timeliness_support.md#time-scale-settings)). Where the containment is a measure in force against someone, notice, restore-challenge, and prompt review run as for any emergency measure under [Chapter Seventeen §6 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
+      - **Emergency setting:** where loss of life, serious injury, or irreversible rights loss is imminent, is verified or credibly alleged, and was not created by the party or forum relying on it, **CU-1** runs at the Emergency setting ([Chapter Sixteen §5 Time-scale settings](../core_16.000_forum_families_escalation_timeliness_support.md#time-scale-settings)). Where the containment is a measure in force against someone, notice, restore-challenge, and prompt review run as for any emergency measure under [Chapter Sixteen §6 Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
     - **Rule:** Set the category and its two windows from impact, propagation risk, and irreversibility.
     - **Not a defense:** An ordinary scheduling preference does not establish correction urgency.
   - **Out of scope:**
@@ -89,7 +89,7 @@ This file is the constitutional owner of definitions on **timing and urgency** u
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*timely resolution, materiality tiers, and anti-delay discipline*); the figures are in [Subcore 17-B §3 Stage Targets and Outer Bounds](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds).
+- Canonical owner: [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*timely resolution, materiality tiers, and anti-delay discipline*); the figures are in [Subcore 16-B §3 Stage Targets and Outer Bounds](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds).
 - Cluster component: none.
 - Read with:
   - [Materiality Tier](materiality_and_scrutiny.md#defc-i27-materiality-tier), and
@@ -108,10 +108,10 @@ This file is the constitutional owner of definitions on **timing and urgency** u
     - **Not a defense:** A target for intake does not replace the integrated resolution bound.
   - **Out of scope:**
     - the later stage targets and the integrated resolution outer bound of the tier; or
-    - the figures themselves, which [Subcore 17-B §3 Stage Targets and Outer Bounds](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) states —
+    - the figures themselves, which [Subcore 16-B §3 Stage Targets and Outer Bounds](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) states —
     those sit under their own homes, not under this entry.
   - **Depends on:** [Materiality Tier](materiality_and_scrutiny.md#defc-i27-materiality-tier).
-  - The rule is stated in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); this entry is the Chapter Three meaning only.
+  - The rule is stated in [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); this entry is the Chapter Three meaning only.
 <a id="intake-target-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -135,7 +135,7 @@ This file is the constitutional owner of definitions on **timing and urgency** u
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*timely resolution, materiality tiers, and anti-delay discipline*) for the tier columns.
+- Canonical owner: [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*timely resolution, materiality tiers, and anti-delay discipline*) for the tier columns.
 - Cluster component: none.
 - Read with:
   - [Correction Urgency](timing_and_urgency.md#defc-i13-correction-urgency);
@@ -154,7 +154,7 @@ This file is the constitutional owner of definitions on **timing and urgency** u
       - **NU-1 (immediate):** active ongoing harm; unlawful **Type N** access, exposure, or reconstruction risk; active corruption, fraud, or capture in progress; or control collapse affecting rights pathways. Internal escalation and affected-party notice go out inside the notice window. The supervisory, assurance-line, and public declaration is made inside the declaration window. **Type S** or protected-investigation constraints may narrow what the declaration says, and never when it is made.
       - **NU-2 (expedited):** a confirmed violation, integrity failure, or verified corruption or fraud trigger under [Subcore 4-F §3 Integrity Trigger Categories](../subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories) with material but contained impact. Affected parties and the independent assurance line are told inside the notice window.
       - **NU-3 (standard):** a material control weakness or integrity finding that needs resolution but has no active ongoing exposure. Notice goes out inside the notice window, and the matter is included in the next required control declaration if not resolved.
-      - **NU-4 (routine):** baseline controls attestation and non-urgent assurance reporting only, on a published routine cadence aligned with the class-based [Chapter Seventeen §5 review cadence](../core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) where it applies.
+      - **NU-4 (routine):** baseline controls attestation and non-urgent assurance reporting only, on a published routine cadence aligned with the class-based [Chapter Sixteen §5 review cadence](../core_16.000_forum_families_escalation_timeliness_support.md#review-cadence) where it applies.
       - **Tier columns:** **NU-1** takes the column of Tier A, **NU-2** Tier B, and **NU-3** Tier C, the same columns as **CU-1** to **CU-3** of [Correction Urgency](timing_and_urgency.md#defc-i13-correction-urgency). **NU-4** takes no tier. A band borrows the column's figures and is not a tier classification.
       - **Notice window:** the column's intake target, counted from discovery or, where the band needs a verified trigger, from verification. Where the Emergency setting's conditions are met, **NU-1** notice uses the Emergency setting's intake target.
       - **Declaration window:** for **NU-1** only, the column's outer bound.
@@ -195,7 +195,7 @@ This file is the constitutional owner of definitions on **timing and urgency** u
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*timely resolution, materiality tiers, and anti-delay discipline*).
+- Canonical owner: [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*timely resolution, materiality tiers, and anti-delay discipline*).
 - Cluster component: none.
 - Read with:
   - [Tier Window](timing_and_urgency.md#defc-i41-tier-window), and
@@ -218,7 +218,7 @@ This file is the constitutional owner of definitions on **timing and urgency** u
     - record duties that ask for an Act Record "at the time of the act", which follow [Chapter Two §15.4 Document at Action](../core_02.040_stewardship_capacity_principles.md#154-document-at-action) as a design default for records and not a length —
     those sit under their own homes, not under this entry.
   - **Depends on:** none.
-  - The tiers, windows, and the anti-delay discipline are stated in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); this entry is the Chapter Three meaning only.
+  - The tiers, windows, and the anti-delay discipline are stated in [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); this entry is the Chapter Three meaning only.
 <a id="promptly-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -243,7 +243,7 @@ This file is the constitutional owner of definitions on **timing and urgency** u
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*timely resolution, materiality tiers, and anti-delay discipline*); read with [Subcore 8-F §4.3.4 Tier Windows](../subcore_08.060_system_alignment_certification_records_recertification.md#434-tier-windows) (S8-F §4.3.4) (*tier windows in a certification pass*).
+- Canonical owner: [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*timely resolution, materiality tiers, and anti-delay discipline*); read with [Subcore 8-F §4.3.4 Tier Windows](../subcore_08.060_system_alignment_certification_records_recertification.md#434-tier-windows) (S8-F §4.3.4) (*tier windows in a certification pass*).
 - Cluster component: none.
 - Read with:
   - [Certification Pass](system_certification.md#defc-i8-certification-pass),
@@ -265,24 +265,24 @@ This file is the constitutional owner of definitions on **timing and urgency** u
   - **Out of scope:**
     - the notice interval before go-live, which scales to class and to what affected sentients need;
     - the certification interval, which sets how often a certification is renewed; or
-    - the targets and bounds themselves, which Chapter Seventeen owns —
+    - the targets and bounds themselves, which Chapter Sixteen owns —
     those sit under their own homes, not under this entry.
   - **Depends on:**
     - [Certification Pass](system_certification.md#defc-i8-certification-pass)
     - [Interim Protection](safety_resilience_emergency.md#defc-i25-interim-protection)
-  - The use of tier windows in a certification pass is stated in [Subcore 8-F §4.3.4 Tier Windows](../subcore_08.060_system_alignment_certification_records_recertification.md#434-tier-windows); the tiers, targets, and bounds are stated in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); this entry is the Chapter Three meaning only.
+  - The use of tier windows in a certification pass is stated in [Subcore 8-F §4.3.4 Tier Windows](../subcore_08.060_system_alignment_certification_records_recertification.md#434-tier-windows); the tiers, targets, and bounds are stated in [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); this entry is the Chapter Three meaning only.
 <a id="tier-window-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
     **Primary assessment:** Evaluate whether:
     1. a certification matter is placed in the tier that matches the class; and
-    2. an overrun is reviewed as Chapter Seventeen requires.
+    2. an overrun is reviewed as Chapter Sixteen requires.
 <a id="tier-window-c"></a>
 - **What must hold**
   - **Primary failure:**
     - automation or a screen that extends a tier window or an intake target; or
-    - an overrun that is not reviewed as Chapter Seventeen requires.
+    - an overrun that is not reviewed as Chapter Sixteen requires.
 
 ---
 

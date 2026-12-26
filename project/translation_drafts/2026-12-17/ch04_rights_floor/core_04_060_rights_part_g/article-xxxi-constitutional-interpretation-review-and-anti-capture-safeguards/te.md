@@ -1,6 +1,6 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 152e7f0021e04049645c0e52a8daf48992018b1261d1d2ca05f49e030de6218f -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
+<!-- canonical-section-sha256: d1118281e4eef67e51b50e55413d086aecf78aa169c1452b691b1eab53f92d33 -->
 <!-- source-title: Article XXXI: Constitutional Interpretation, Review, and Anti-Capture Safeguards -->
 <!-- source-anchor: #article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
-- **Forum supervision:** [అధ్యాయం పదహారు](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) — Constitutional Forum-family routing and supervision implement this Article without substituting forum process for the interpretive floors stated here.
+- **Forum supervision:** [అధ్యాయం పదిహేను](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) — Constitutional Forum-family routing and supervision implement this Article without substituting forum process for the interpretive floors stated here.
 - **General anti-capture floor:** [**Article XV-A** (*Non-Capture Structure*)](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure), [**Article XV-B** (*Procedural Integrity and External Review*)](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review), and [**Article XV-C** (*Removal for Cause and Revalidation*)](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) — the independence and anti-capture safeguards for all governance bodies.
 - **Challenge and justice:** Read with **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and [**Article XXIX** (*Justice After Verified Violation*)](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation).
 - **Non-entrenchment:** [**ఆర్టికల్ XXXII-A** (*పాతుకుపోకుండా నిరోధం, పునఃసమీక్ష సామర్థ్యం*)](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) — periodic revalidation under **Article XXXI-D** (*న్యాయమైన కారణంతో తొలగింపు, పాతుకుపోకుండా నిరోధం*) read with non-entrenchment discipline.
@@ -52,7 +52,7 @@
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
 - [Conflict Integrity, Anti-Capture, and Anti-Corruption](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)
-- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal)
+- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal)
 
 </details>
 
@@ -60,7 +60,7 @@
 
 *సరళంగా చెప్పాలంటే: **అనుచ్ఛేదం XXXI** (*రాజ్యాంగ వ్యాఖ్యానం, సమీక్ష, స్వాధీనత నిరోధ రక్షణలు*) రాజ్యాంగానికి ఎవరు అర్థం చెప్పాలనే హద్దు. రాజ్యాంగ ప్రశ్నలు తలెత్తితే జవాబు నియమిత రాజ్యాంగ వేదికల నుంచే రావాలి — అత్యంత గట్టిగా మాట్లాడే, శక్తివంతమైన లేదా సంస్థకు సౌకర్యమైన వారి నుంచి కాదు. వాటి తీర్పులు నిజమైన కారణాలతో రాసి, స్వతంత్ర సవాలుకు తెరిచి, ఏ ఒక్క వర్గ స్వాధీనత నుంచైనా రక్షించాలి. అవి తమ అధికారాన్ని విస్తరించరాదు, సమీక్షను మూసివేయరాదు, భిన్నాభిప్రాయాన్ని శిక్షించడానికి “పునర్నిర్మాణం” వాడరాదు.*
 
-తుది **రాజ్యాంగ** వ్యాఖ్యానం అధీకృతమైనదిగా, పరిమితమైనదిగా, ఆడిట్ చేయదగినదిగా, సవాలు చేయదగినదిగా ఉండాలి. ఈ అనుచ్ఛేదం, [పదహారవ అధ్యాయం](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases), **అధికార శ్రేణి, అంతర్గత క్రమం** సమూహం విధించిన హద్దుల్లోనే **రాజ్యాంగ** వేదికలకు వ్యాఖ్యానాధికారం అప్పగించబడుతుంది. అది స్వయంగా ప్రకటించిన అవసరం, సంస్థ సౌకర్యం, ఏకైక నైపుణ్య వాదనలపై కాక స్పష్టంగా పేర్కొన్న **రాజ్యాంగ** కారణాలపై నిలవాలి; సమీక్షలేని అధికార కేంద్రీకరణకు ఆధారం కాకూడదు.
+తుది **రాజ్యాంగ** వ్యాఖ్యానం అధీకృతమైనదిగా, పరిమితమైనదిగా, ఆడిట్ చేయదగినదిగా, సవాలు చేయదగినదిగా ఉండాలి. ఈ అనుచ్ఛేదం, [పదిహేనవ అధ్యాయం](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases), **అధికార శ్రేణి, అంతర్గత క్రమం** సమూహం విధించిన హద్దుల్లోనే **రాజ్యాంగ** వేదికలకు వ్యాఖ్యానాధికారం అప్పగించబడుతుంది. అది స్వయంగా ప్రకటించిన అవసరం, సంస్థ సౌకర్యం, ఏకైక నైపుణ్య వాదనలపై కాక స్పష్టంగా పేర్కొన్న **రాజ్యాంగ** కారణాలపై నిలవాలి; సమీక్షలేని అధికార కేంద్రీకరణకు ఆధారం కాకూడదు.
 
 [రెండు రాజ్యాంగ లక్ష్యాల](core_00.000_preamble.md#two-constitutional-aims) కింద వ్యాఖ్యాన అధికారం, సమీక్ష, స్వాధీనత నిరోధ రక్షణలకు **రాజ్యాంగ హక్కు-తళ్లను** ఈ అనుచ్ఛేదం చెబుతుంది:
 

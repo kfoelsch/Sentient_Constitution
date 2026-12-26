@@ -5,7 +5,7 @@
 <details>
 <summary><strong>İz</strong></summary>
 
-- Yetkili: [Bölüm On Altı §5.1 Başvurular](../core_16.000_forum.md#51-intakes) (16.000 §5.1); [Bölüm On Altı §4.3 Varsayılan Forum](../core_16.000_forum.md#43-default-venue) (16.000 §4.3) ile birlikte okuyun (başlıca menfaat esas alınarak yönlendirme).
+- Yetkili: [Bölüm On beş §5.1 Başvurular](../core_15.000_forum.md#51-intakes) (15.000 §5.1); [Bölüm On beş §4.3 Varsayılan Forum](../core_15.000_forum.md#43-default-venue) (15.000 §4.3) ile birlikte okuyun (başlıca menfaat esas alınarak yönlendirme).
 - Birlikte okuyun:
   - [İnceleme Davası](forums_and_routing.md#defa215-review-case),
   - [Forum Dava Kaydı](forums_and_routing.md#defa25-forum-case-record),

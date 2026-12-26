@@ -1,6 +1,6 @@
 <!-- locale: te -->
 <!-- source-file-sha256: 77b0b809e112e26ceb9f823c89818268b3ef9e450f6a0cca8a246be5fd80e108 -->
-<!-- canonical-section-sha256: a2ee44e8451737d2910f4d8d99cb9abdc02a46051efb96ac08e4245e2c01e64d -->
+<!-- canonical-section-sha256: e86ebe879a9b6ecc556c7ccf6887fd7a6b68eae884e5d209386f8883677a5962 -->
 <!-- source-title: 3.9 Risk Authority Standing Lock -->
 <!-- source-anchor: #39-risk-authority-standing-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -56,7 +56,7 @@
 **ఎంతకాలం ఉంటుంది:**
 
 - **కాలం నిర్ణయం:**
-  - **మూల కాలం తరగతిని అనుసరిస్తుంది:** [అధ్యాయం పదిహేడు §5 సకాల పరిష్కారం, ప్రాముఖ్యత స్థాయులు, ఆలస్య నిరోధం](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*సమీక్ష తరచుదనం*) ధృవీకరణ వ్యవధికి ఐదు రెట్లు, తరగతుల వ్యతిరేక క్రమంలో వర్తిస్తుంది. ప్రమాదాన్ని మోసిన వ్యవస్థ లేదా సంస్థ ఎంత కీలకమైతే కాలం అంత ఎక్కువ. స్వీకర్త నిర్ణయించిన చిన్న ధృవీకరణ వ్యవధి దీన్ని తగ్గించదు:
+  - **మూల కాలం తరగతిని అనుసరిస్తుంది:** [అధ్యాయం పదహారు §5 సకాల పరిష్కారం, ప్రాముఖ్యత స్థాయులు, ఆలస్య నిరోధం](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*సమీక్ష తరచుదనం*) ధృవీకరణ వ్యవధికి ఐదు రెట్లు, తరగతుల వ్యతిరేక క్రమంలో వర్తిస్తుంది. ప్రమాదాన్ని మోసిన వ్యవస్థ లేదా సంస్థ ఎంత కీలకమైతే కాలం అంత ఎక్కువ. స్వీకర్త నిర్ణయించిన చిన్న ధృవీకరణ వ్యవధి దీన్ని తగ్గించదు:
     - **A, B, C తరగతులు:**
       - **A తరగతి:** P తరగతి ధృవీకరణ వ్యవధికి ఐదు రెట్లు;
       - **B తరగతి:** L తరగతి ధృవీకరణ వ్యవధికి ఐదు రెట్లు;

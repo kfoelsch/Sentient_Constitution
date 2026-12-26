@@ -12,7 +12,7 @@ status: AI-assisted draft; requires human review
 
 - ต้นทาง: กลุ่มการวัดความทันเวลา (*การแก้ไขโดยทันเวลาและวินัยต่อต้านความล่าช้าในฐานะการวัดตามรัฐธรรมนูญ*); [บทที่หนึ่ง §8.2 ห่วงโซ่ทั้งหมดเชื่อมโยงกันอย่างไร](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2) (*สถานะ การบูรณาการ และกระบวนการประสานงานของเวที*)
 - หลักการ: บทที่สอง [§9.2 ประสิทธิภาพตามรัฐธรรมนูญ](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency), [บทที่สอง §12.3 การลดภาระที่หลีกเลี่ยงได้](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3), และ [บทที่สอง §12.1.5 กระบวนการเมื่อสิทธิขัดแย้ง](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5)
-- ปลายทาง: [บทที่สิบเจ็ด §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5)(*ระดับความสำคัญ จุดสำคัญของกระบวนการ และวินัยต่อต้านความล่าช้า*); [บทที่สิบเจ็ด §5.1 มาตรการฉุกเฉินและภาระการดำเนินต่อ](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)(*ขอบเขตภายนอกเท่ากับกรอบเวลาท้าทายการคืนสภาพตามปกติหลังควบคุมเหตุฉุกเฉิน*)
+- ปลายทาง: [บทที่สิบหก §5](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5)(*ระดับความสำคัญ จุดสำคัญของกระบวนการ และวินัยต่อต้านความล่าช้า*); [บทที่สิบหก §5.1 มาตรการฉุกเฉินและภาระการดำเนินต่อ](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (16.000 §5.1)(*ขอบเขตภายนอกเท่ากับกรอบเวลาท้าทายการคืนสภาพตามปกติหลังควบคุมเหตุฉุกเฉิน*)
 - ประตูผู้ดูแล (ไม่มีผลบังคับ): บัตรขั้นตอนถัดไป: [ความล่าช้า](implementation/STEWARD_ENTRY_DOORS.md#delay)
 +</details>
 +
@@ -28,7 +28,7 @@ status: AI-assisted draft; requires human review
 +
 +</details>
 +
-+<strong><span style="color: #2563eb;">การนำไปปฏิบัติ:</span></strong> [ทะเบียนตัวชี้วัดและอนุกรมวิธานการรายงาน](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-5-metric-registry-and-reporting-taxonomy)
++<strong><span style="color: #2563eb;">การนำไปปฏิบัติ:</span></strong> [ทะเบียนตัวชี้วัดและอนุกรมวิธานการรายงาน](corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-5-metric-registry-and-reporting-taxonomy)
 +
 +*กล่าวอย่างง่าย: การแก้ปัญหาตามรัฐธรรมนูญเป็นระบบประสานงานและฟื้นฟู—รวดเร็ว มีประสิทธิภาพ และเป็นธรรม—ไม่ใช่คลังที่ปล่อยให้ความเสียหายค้างหลายปี ข้อพิพาทสำคัญต้องเดินหน้าตามกรอบเวลาที่กำหนด ผ่านการรับเรื่อง การตรวจสอบ การวัดสถานะ การบูรณาการ และการเยียวยา การทำงานเร็วไม่ใช่ข้ออ้างให้ข้ามการตรวจข้อเท็จจริง ลงโทษผิดฝ่าย เสนอการแก้ไขที่ไม่ตรงกับความเสียหาย หรือตัดสิทธิท้าทายและอุทธรณ์*
 +
@@ -43,7 +43,7 @@ status: AI-assisted draft; requires human review
 +    - ลงโทษฝ่ายที่ผิด;
 +    - เสนอวิธีแก้ที่ไม่ตรงกับความเสียหาย; หรือ
 +    - ตัดสิทธิท้าทายและอุทธรณ์
-+- **การกำกับดูแลเวทีและกระบวนการ:** สำหรับข้อพิพาทที่ส่งผ่าน **บทที่สิบสี่ถึงยี่สิบเอ็ด** รายการต่อไปนี้อยู่ภายใต้ [บทที่สิบเจ็ด §5 การแก้ไขโดยทันเวลา ระดับความสำคัญ และวินัยต่อต้านความล่าช้า](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) และอยู่ภายใต้หลักประกันขั้นต่ำด้านความทันเวลา ประสิทธิภาพ และความเป็นธรรมของบทบัญญัตินี้:
++- **การกำกับดูแลเวทีและกระบวนการ:** สำหรับข้อพิพาทที่ส่งผ่าน **บทที่สิบสี่ถึงยี่สิบเอ็ด** รายการต่อไปนี้อยู่ภายใต้ [บทที่สิบหก §5 การแก้ไขโดยทันเวลา ระดับความสำคัญ และวินัยต่อต้านความล่าช้า](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) และอยู่ภายใต้หลักประกันขั้นต่ำด้านความทันเวลา ประสิทธิภาพ และความเป็นธรรมของบทบัญญัตินี้:
 +  - การจำแนกระดับความสำคัญ;
 +  - จุดหมายของแต่ละช่วงกระบวนการ;
 +  - กรอบเวลาภายนอกของการแก้ไขแบบบูรณาการ;
@@ -51,7 +51,7 @@ status: AI-assisted draft; requires human review
 +  - วินัยต่อต้านความล่าช้า
 +
 +  ตัวอย่างการดำเนินการรายสาขา: [ตัวอย่างการประยุกต์ใช้บทที่สิบสี่–ยี่สิบเอ็ด](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes)
-+- **คืนสิทธิแจ้งและท้าทายหลังเหตุฉุกเฉิน:** เมื่อเหตุฉุกเฉินระงับการแจ้งตามปกติหรือสิทธิท้าทาย ต้องคืนทั้งสองอย่างภายในกำหนดระดับเดียวกันตาม [**บทที่สิบเจ็ด §5.1 มาตรการฉุกเฉินและภาระการดำเนินต่อ**](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) การคงข้อจำกัดหลังพ้นกำหนดต้องมีหลักฐานความจำเป็นเป็นลายลักษณ์อักษรตามที่ส่วนนั้นกำหนด บทบัญญัตินี้ไม่สร้างกรอบเวลาฉุกเฉินที่ช้าลง
++- **คืนสิทธิแจ้งและท้าทายหลังเหตุฉุกเฉิน:** เมื่อเหตุฉุกเฉินระงับการแจ้งตามปกติหรือสิทธิท้าทาย ต้องคืนทั้งสองอย่างภายในกำหนดระดับเดียวกันตาม [**บทที่สิบหก §5.1 มาตรการฉุกเฉินและภาระการดำเนินต่อ**](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) การคงข้อจำกัดหลังพ้นกำหนดต้องมีหลักฐานความจำเป็นเป็นลายลักษณ์อักษรตามที่ส่วนนั้นกำหนด บทบัญญัตินี้ไม่สร้างกรอบเวลาฉุกเฉินที่ช้าลง
 +
 +---
 +

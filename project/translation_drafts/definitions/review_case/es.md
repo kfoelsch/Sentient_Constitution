@@ -5,7 +5,7 @@ Borrador de traducción asistida por IA, sin revisar y no publicado. Fuente ingl
 <details>
 <summary><strong>Rastro</strong></summary>
 
-- Responsable: [Capítulo Dieciséis §5.1 Admisiones](../core_16.000_forum.md#51-intakes); leer junto con [§5.4 Impugnaciones de los registros de certificación](../core_16.000_forum.md#54-contests-of-certification-records), [§5.5 Impugnaciones de los registros de posición](../core_16.000_forum.md#55-contests-of-standing-records) y [§5.6 Impugnaciones de los registros de transición de adopción](../core_16.000_forum.md#56-contests-of-adoption-transition-records).
+- Responsable: [Capítulo Quince §5.1 Admisiones](../core_15.000_forum.md#51-intakes); leer junto con [§5.4 Impugnaciones de los registros de certificación](../core_15.000_forum.md#54-contests-of-certification-records), [§5.5 Impugnaciones de los registros de posición](../core_15.000_forum.md#55-contests-of-standing-records) y [§5.6 Impugnaciones de los registros de transición de adopción](../core_15.000_forum.md#56-contests-of-adoption-transition-records).
 - Leer junto con [Caso directo](forums_and_routing.md#defa23-direct-case), [Registro de caso del foro](forums_and_routing.md#defa25-forum-case-record), [Registro de posición](standing.md#defa312-standing-record), [Registro de transición de adopción](adoption_and_transition.md#defc-i3-adoption-transition-record), [Asiento de impugnación](governance_architecture.md#defa-s31-contest-seat) y [Impugnabilidad](accountability_and_redress.md#defa-s16-contestability).
 </details>
 

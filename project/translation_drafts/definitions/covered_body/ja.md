@@ -10,7 +10,7 @@
 
 - **これは何か**
   - **対象:**
-    - **含むもの:** 他者に対する意思決定、裁定、または解釈の権限を行使し、[第XV条](../core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office)（*Non-Capture and Integrity of Office*）が対象とする機関: **第十六章**のすべてのフォーラム系列、すべての**利害関係者システム参加**機関、ならびにそれらの機関の構成員を設計、任命、交代、解任する**任命権者**および**採択機関**。その構成員、パネリスト、役員、職員は、それぞれ当該機関の構成員、パネリスト、役員、職員として拘束される。
+    - **含むもの:** 他者に対する意思決定、裁定、または解釈の権限を行使し、[第XV条](../core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office)（*Non-Capture and Integrity of Office*）が対象とする機関: **第十五章**のすべてのフォーラム系列、すべての**利害関係者システム参加**機関、ならびにそれらの機関の構成員を設計、任命、交代、解任する**任命権者**および**採択機関**。その構成員、パネリスト、役員、職員は、それぞれ当該機関の構成員、パネリスト、役員、職員として拘束される。
     - **規則:** 対象となる意思決定、裁定、または解釈の権限を行使する機関に、[第XV条](../core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office)（*Non-Capture and Integrity of Office*）を適用する。
     - **抗弁にならない:** そのような機関の外にある公職にも、適用される別個の義務が引き続き適用される。
   - **対象外:** 対象機関の外で公職または執行権限を持つセンティエントには、この用語ではなく、[第XV-D条](../core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship)（*Oath of Office and Stewardship*）および第二章が適用される。

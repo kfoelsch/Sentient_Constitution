@@ -1,6 +1,6 @@
 <!-- locale: tr -->
 <!-- source-file-sha256: 8c3e154823312c855631f419edc4bf06090edd7417539e73ec1bb8fce77bf688 -->
-<!-- canonical-section-sha256: ef11cb9cba819fdfcc30100d7763302cfc905c14e39cf50593f9e945a3462c04 -->
+<!-- canonical-section-sha256: ba87a983a0109a809cda6a0527fdf82db0d644e58db94977f1b1c9877a03ab83 -->
 <!-- source-title: 7. Contraction Order -->
 <!-- source-anchor: #7-contraction-order -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -36,4 +36,4 @@
 **Süre, inceleme ve yeniden genişleme:**
 
 - Emrin varsayılan **emir süresi** 24 aydır ve en az her 6 ayda incelenir. Yalnız daralma bitince değil, nedenin çözümü doğrulanınca erken biter. Yenileme yeni bulgu gerektirir ve aynı incelemeyle en çok bir emir süresi sürer.
-- İşletici Taraf faaliyete her zaman yeniden başlayabilir. Bu ruhsat değildir. Yeniden genişleme, nedenin çözüldüğüne dair bağımsız doğrulamaya dayalı forum bulgusu gerektirir ve L Sınıfı görevler genişleme gününden işler. Forum isteği meselenin kademe dış sınırında karara bağlar. Sınırı kaçırırsa geçici koruma sürer ve Taraf [Bölüm On Yedi §4 Kendi Davasına Bakmama Kuralı Uyarınca Yedek Yönlendirme](core_17.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule) uyarınca yedek foruma gidebilir. Bulgu olmadan genişleme [§12 İnceleme, Hakkaniyet ve Uygulama](#12-review-fairness-and-enforcement) uyarınca emre karşı gelmedir.
+- İşletici Taraf faaliyete her zaman yeniden başlayabilir. Bu ruhsat değildir. Yeniden genişleme, nedenin çözüldüğüne dair bağımsız doğrulamaya dayalı forum bulgusu gerektirir ve L Sınıfı görevler genişleme gününden işler. Forum isteği meselenin kademe dış sınırında karara bağlar. Sınırı kaçırırsa geçici koruma sürer ve Taraf [Bölüm On altı §4 Kendi Davasına Bakmama Kuralı Uyarınca Yedek Yönlendirme](core_15.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule) uyarınca yedek foruma gidebilir. Bulgu olmadan genişleme [§12 İnceleme, Hakkaniyet ve Uygulama](#12-review-fairness-and-enforcement) uyarınca emre karşı gelmedir.

@@ -1,4 +1,4 @@
-<!-- Locale: hi | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: 8639437a14e843f23dcc7181888ed34f1baa0f2d9a4a041752c389bafc26bcc6 | Source title: Article XXXI-D: Removal for Cause and Non-Entrenchment | Source anchor: #article-xxxi-d-removal-for-cause-and-non-entrenchment | AI-assisted, unreviewed -->
+<!-- Locale: hi | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: 6af2c749196e71eac9e2629a7b63714cdec155803748d515709ce02b74267aea | Source title: Article XXXI-D: Removal for Cause and Non-Entrenchment | Source anchor: #article-xxxi-d-removal-for-cause-and-non-entrenchment | AI-assisted, unreviewed -->
 
 <a id="article-xxxi-d-removal-for-cause-and-non-entrenchment"></a>
 
@@ -27,6 +27,6 @@
 
 - **उचित कारण से हटाना और बहानेबाज़ी रोकना:** **संवैधानिक फोरम** के सदस्यों और पैनल-सदस्यों को केवल [**अनुच्छेद XV-C** (*उचित कारण से हटाना और पुनःसत्यापन*)](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) के **उचित कारण से हटाने** के मानक के तहत हटाया जा सकता है; उस अनुच्छेद का **बहानेबाज़ी-विरोधी** मानक उन पर पूरी तरह लागू होता है। खास तौर पर, **संवैधानिक फोरम** के पैनल या संस्थानों को हटाने, पुनर्गठित करने या फिर से डिज़ाइन करने का उपयोग स्वतंत्रता को विफल करने, लंबित समीक्षा समाप्त करने, सद्भावनापूर्ण व्याख्यात्मक असहमति का प्रतिशोध लेने या चुनौती के अधिकार सीमित करने के लिए नहीं होना चाहिए।
 - **आवधिक पुनःसत्यापन:** **संवैधानिक फोरम** के संस्थागत डिज़ाइन—और उसकी संरचना, संचालन तथा चुनौती के रास्तों को नियंत्रित करने वाली **अंगीकारक संस्थाओं**—का प्रकाशित समय-सारिणी के अनुसार पुनःसत्यापन होना चाहिए; इसे अनिश्चितकाल तक नहीं छोड़ा जा सकता:
-  - **परिचालन अनुपालन:** [अध्याय सत्रह §5 समीक्षा अंतराल](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) में वर्ग A के लिए तय अंतराल पर जाँचा जाता है (3 महीने का प्रमाणन अंतराल और 45वें दिन मध्य-बिंदु ऑडिट);
+  - **परिचालन अनुपालन:** [अध्याय सोलह §5 समीक्षा अंतराल](core_15.000_forum_families_escalation_timeliness_support.md#review-cadence) में वर्ग A के लिए तय अंतराल पर जाँचा जाता है (3 महीने का प्रमाणन अंतराल और 45वें दिन मध्य-बिंदु ऑडिट);
   - **संस्थागत संरचना और तरीके:** [अध्याय सात §6.4 ऑडिट और चुनौती](core_07.000_independent_bodies.md#64-audit-and-challenge) के तहत प्रत्येक **तरीका-समीक्षा अंतराल** में समीक्षा की जाती है; और
   - **त्वरित पुनःसत्यापन और संशोधन:** जब भी कब्ज़े का जोखिम या चुनौती के अधिकारों की विफलता के महत्वपूर्ण प्रमाण हों, [**अनुच्छेद XXXII-A** (*स्थायी जड़ जमाने पर रोक और संशोधन-योग्यता*)](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) के तहत तुरंत तेज़ किया जाता है; पुष्टि होने पर डिज़ाइन में संशोधन अनिवार्य है।

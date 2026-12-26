@@ -8,7 +8,7 @@ Borrador de traducción asistida por IA, sin revisar. Fuente inglesa `definition
 <summary><strong><span style="color: #2563eb;">Trazabilidad</span></strong></summary>
 
 - Fuente ascendente: Principios: [Capítulo Dos §3.1 Equidad](../../../../../../../core_02.000_values_principles.md#31-fairness) (2.000 §3.1), en especial [Capítulo Dos §3.1.2 Beneficios y cargas](../../../../../../../core_02.000_values_principles.md#312-benefits-and-burdens) (2.000 §3.1.2).
-- Fuente descendente: [Capítulo Veintiuno §3 Piso de no regresión](../../../../../../../core_21.000_non_regression.md#3-non-regression-floor) (21.000 §3) (*compensaciones entre clases*).
+- Fuente descendente: [Capítulo Veinte §3 Piso de no regresión](../../../../../../../core_19.000_non_regression.md#3-non-regression-floor) (20.000 §3) (*compensaciones entre clases*).
 - Leer junto con:
   - [Características protegidas](../../../../definitions/community_and_fairness.md#defp-s33-protected-characteristics),
   - [Equidad sustantiva](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness),

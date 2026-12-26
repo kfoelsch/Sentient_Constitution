@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 0001dd51af3c357b0519d7ab8810c05abf9dd7ea2016bd9f60feb22237e1f736 -->
-<!-- canonical-section-sha256: c8f416cdfffa156775194419425c8a46a0663a5011e4c07e8d0fef290103af2d -->
+<!-- source-file-sha256: f3344c49915409bdf5b707fb699b18cd45f1fc4891649dc50d2cf7f55a3c4f89 -->
+<!-- canonical-section-sha256: c043da3c4bafdf0913a479d69d62b15a5ff3038a75b0b85aa51b39710ec64bfc -->
 <!-- source-title: 4. The Eight Evaluation Items -->
 <!-- source-anchor: #4-the-eight-evaluation-items -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -75,13 +75,13 @@
        - **CI-6.210**（*利益相反の健全性、支配防止、腐敗防止*）に従い利益相反、支配、腐敗を免れ、
        - **CI-4.205**（*透明性、参加、利用可能な異議申立ておよびサービス経路*）に従い開かれ到達可能であり、
        - **CI-4.215**（*資源管理とインセンティブの健全性*）に従い資源とインセンティブを適切に用い、
-       - **CI-19.210**（*救済制度と機関の救済能力*）に従い害を是正できなければならない。
+       - **CI-18.210**（*救済制度と機関の救済能力*）に従い害を是正できなければならない。
      - **自らのプロセス：** システム外で運用する各プロセスを、監視分類について[Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires)が求めるとおり監視し、信号を調査して修正したかを確認する。必要な監視の欠落や誤報は所見となる。システム内のプロセスは[Subcore 8-B §4.5 Duties for the System's Class](subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class)に従いそのシステムの認証で試験する。
      - **監査情報：** 分類A、B、Cの機関は[Subcore 7-G §4.2 Automatic Audit Information](subcore_07.070_public_audit_office.md#42-automatic-audit-information)が求める公的監査局への自動送信を維持し、送信は完全かつ無選別である。
-     - **管理責務：** [§6 Classification as Steward](#6-classification-as-steward)により重要システムのスチュワードである機関は、その[stewardship level](#7-stewardship-criticality-levels)で[CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)（*重要システム管理*）の義務を実際に果たす。試験を満たしながら自らをそう扱わない機関は所見となる。
+     - **管理責務：** [§6 Classification as Steward](#6-classification-as-steward)により重要システムのスチュワードである機関は、その[stewardship level](#7-stewardship-criticality-levels)で[CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)（*重要システム管理*）の義務を実際に果たす。試験を満たしながら自らをそう扱わない機関は所見となる。
    - **機能する経路：**
      - 機関文書上の義務について、監督、説明責任、参加、適時性の経路が存在し、実際に利用でき、機関自身が定めた期限内に回答するかを問う。
-     - その期限は機関分類の最低保障期限（[Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)（*適時解決と遅延防止の最低保障*）および[Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)の対応する段階の目標）より長くてはならない。長い期限の明示自体が所見となる。
+     - その期限は機関分類の最低保障期限（[Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)（*適時解決と遅延防止の最低保障*）および[Subcore 15-B §3 Stage Targets and Outer Bounds](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)の対応する段階の目標）より長くてはならない。長い期限の明示自体が所見となる。
      - 書面上だけの経路、到達不能の経路、期限内に回答しない経路はそれぞれ所見となる。
    - 義務は元の文書に置き、引用する。項目3から5で認定した事実をここで重複認定しない。
 

@@ -1,6 +1,6 @@
 <!-- locale: id -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: d536f59dc86dea30ad075224394aaa84e9ee71f344830b57ab2e6783a7a8d82f -->
+<!-- canonical-section-sha256: f2fabdeda1ec1a676d870447fcea57dd18dd4bce97afd0932a02d6a0359ae4d4 -->
 <!-- source-title: Article VIII-A: Family and Care Relationships -->
 <!-- source-anchor: #article-viii-a-family-and-care-relationships -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
 - Hulu: Prinsip: [Bab Dua §7 Kebebasan](core_02.000_values_principles.md#7-freedom-bounded-agency), [§7.1 Disiplin Pembatasan](core_02.000_values_principles.md#71-limitation-discipline), dan [§5 Kebenaran](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint).
-- Hilir: **VI-A** (*Martabat dan Kedudukan Moral yang Setara*); **VIII-B** (*Otonomi Reproduksi dan Garis Keturunan*); **VIII-E** (*Sentien turunan dan hubungan sistem induk*); **VIII-F** (*Sentien yang berkembang, kepentingan terbaik, dan kapasitas bertahap*); **VIII-G** (*Non-Pemisahan*); **VII-A** (*Kepemilikan Diri atas Tubuh*); **VII-B** (*Kepemilikan Diri atas Pikiran*); [Bab Dua Puluh Empat](core_24.000_incorporation.md).
+- Hilir: **VI-A** (*Martabat dan Kedudukan Moral yang Setara*); **VIII-B** (*Otonomi Reproduksi dan Garis Keturunan*); **VIII-E** (*Sentien turunan dan hubungan sistem induk*); **VIII-F** (*Sentien yang berkembang, kepentingan terbaik, dan kapasitas bertahap*); **VIII-G** (*Non-Pemisahan*); **VII-A** (*Kepemilikan Diri atas Tubuh*); **VII-B** (*Kepemilikan Diri atas Pikiran*); [Bab Dua puluh tiga](core_22.000_incorporation.md).
 - Baca bersama: [Keluarga, pengasuhan, otonomi reproduksi, dan instansiasi](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) (pusat kelompok topik); **Pasal VIII-E** (*Derivasi, Instansiasi, dan Hubungan dengan Sistem Induk*) untuk makhluk sadar turunan dan batas sistem induk; [**Def.P3** *Makhluk Sadar yang Berkembang, Standar Kepentingan Terbaik, dan Kapabilitas Bertahap*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability); Bab Tiga *Hubungan Keluarga dan Pengasuhan*; **Pasal VIII-G** (*Tidak Dipisahkan*) untuk pemisahan dari hubungan pengasuhan yang dilindungi.
 
 </details>

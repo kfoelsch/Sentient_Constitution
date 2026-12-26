@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: 8561d2e947cbe3bf1682a4cd0b346d31d0f256050e7f6d03972c54c63301841d -->
+<!-- canonical-section-sha256: 07291aac78e073cc3e164614b6d074ccab00f01e4ba2f16a6a8cd1fadf1aa969 -->
 <!-- source-title: Article XVI-C: Funding Integrity -->
 <!-- source-anchor: #article-xvi-c-funding-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <summary><strong><span style="color: #2563eb;">Trazabilidad</span></strong></summary>
 
 - Fuentes: Principios, Capítulo 2 · [§19 Alineación de incentivos y captura del sistema](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [Artículo XVI Influencia y salvaguardas anticorrupción](#article-xvi-influence-and-anti-corruption-safeguards)
-- Leer junto con: [Subnúcleo 4-F §6 Regalos, conflictos aparentes e integridad de la financiación](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [Capítulo 13 §5.2 Durabilidad del sistema de reparación](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) · [Capítulo 16 §3.2.2 Incentivos y no sustitución](core_16.000_forum.md#322-incentives-and-non-substitution)
+- Leer junto con: [Subnúcleo 4-F §6 Regalos, conflictos aparentes e integridad de la financiación](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [Capítulo 13 §5.2 Durabilidad del sistema de reparación](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) · [Capítulo 15 §3.2.2 Incentivos y no sustitución](core_15.000_forum.md#322-incentives-and-non-substitution)
 </details>
 
 <br>

@@ -5,9 +5,9 @@ Borrador de traducción asistida por IA, sin revisar. Fuente inglesa `definition
 <details>
 <summary><strong>Rastro</strong></summary>
 
-- Titular canónico: [Capítulo Veinte §8 Continuidad de las funciones públicas y traspaso](../core_20.000_governance.md#8-continuity-of-public-functions-and-handover) (20.000 §8) (*ciclo de financiación de instituciones públicas*).
+- Titular canónico: [Capítulo Diecinueve §8 Continuidad de las funciones públicas y traspaso](../core_18.000_governance.md#8-continuity-of-public-functions-and-handover) (19.000 §8) (*ciclo de financiación de instituciones públicas*).
 - Componente de grupo: ninguno.
-- Leer junto con [Capítulo Siete §3 Qué hace independiente a un organismo](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Dinero*) y [Subcore 20-G](../subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover) (*Traspaso de funciones públicas*).
+- Leer junto con [Capítulo Siete §3 Qué hace independiente a un organismo](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Dinero*) y [Subcore 18-G](../subcore_19.070_public_function_handover.md#subcore-19-g-public-function-handover) (*Traspaso de funciones públicas*).
 
 </details>
 
@@ -19,7 +19,7 @@ Borrador de traducción asistida por IA, sin revisar. Fuente inglesa `definition
   - **No es una defensa:** un período contable arbitrario no establece el ciclo de financiación de la entidad adoptante.
 - **Fuera del ámbito:** la fecha de inicio del ejercicio fiscal, que fijan los textos de implementación adoptados; y el importe de cualquier mínimo de financiación o reserva, que corresponden al Capítulo Siete §3 y a los textos adoptados.
 - **Depende de:** ninguno.
-- La regla figura en [Capítulo Veinte §8 Continuidad de las funciones públicas y traspaso](../core_20.000_governance.md#8-continuity-of-public-functions-and-handover). Esta entrada establece únicamente el significado del Capítulo Tres.
+- La regla figura en [Capítulo Diecinueve §8 Continuidad de las funciones públicas y traspaso](../core_18.000_governance.md#8-continuity-of-public-functions-and-handover). Esta entrada establece únicamente el significado del Capítulo Tres.
 
 <a id="funding-cycle-a"></a>
 - **Medición y evaluación**

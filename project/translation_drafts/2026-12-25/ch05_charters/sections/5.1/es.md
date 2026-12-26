@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 22184d917bd6e7e2f69a6f979b93c6e555f3e59acb87c0a4d3f2a0333457fd9e -->
+<!-- canonical-section-sha256: 1ab80760ff364fb026bd682bc7ac24d4e0ded274651b38bf377762f9b65a0ba4 -->
 <!-- source-title: 5.1 What a System Charter States -->
 <!-- source-anchor: #51-what-a-system-charter-states -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@ Una Carta de Sistema declara, en lenguaje sencillo que puedan leer las personas 
 
 3. **Actividades comprendidas:** las funciones, servicios, autoridades y dominios que reclama.
 
-   - **Una afirmación, no una concesión:** el documento declara la autoridad que la Parte constituida ya tiene; no le concede ninguna. La legitimidad de esa autoridad, incluso cuando se basa en una Carta Constitucional, se decide conforme al 20 §3, Autorización y legitimidad de la autoridad de gobierno. [20 §3](core_20.000_governance.md#3-authorization-and-legitimacy-of-governing-authority)
+   - **Una afirmación, no una concesión:** el documento declara la autoridad que la Parte constituida ya tiene; no le concede ninguna. La legitimidad de esa autoridad, incluso cuando se basa en una Carta Constitucional, se decide conforme al 20 §3, Autorización y legitimidad de la autoridad de gobierno. [20 §3](core_18.000_governance.md#3-authorization-and-legitimacy-of-governing-authority)
 
 4. **Límites de alcance:** las actividades materiales, autoridades y dominios que no está autorizada a ejercer.
 
@@ -23,7 +23,7 @@ Una Carta de Sistema declara, en lenguaje sencillo que puedan leer las personas 
 
    - **No permite excluirse:** omitir a un grupo de esta lista no lo excluye del alcance. Toda persona senciente a quien la Parte constituida afecte materialmente conserva todas las protecciones del Piso de Derechos, aunque el documento no la mencione; una lista que describa menos dependencias que las reales se interpreta conforme a las dependencias reales.
 
-6. **Supuestos de clasificación:** La clase o nivel de administración responsable en que se basa, con un [Puntero de Carta](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) a **CS-8.305** (mecanismo de clasificación de sistemas), **8-A** (clasificación de sistemas) y **CS-20.305** (administración responsable de sistemas críticos), cuando correspondan.
+6. **Supuestos de clasificación:** La clase o nivel de administración responsable en que se basa, con un [Puntero de Carta](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) a **CS-8.305** (mecanismo de clasificación de sistemas), **8-A** (clasificación de sistemas) y **CS-19.305** (administración responsable de sistemas críticos), cuando correspondan.
 
 7. **[Mapa de funciones de la Carta](definitions/systems_institutions_charters.md#defc-s92-charter-role-map):** el Mapa de funciones de la Carta, o un Puntero de Carta al documento publicado que lo contiene ([§6](#6-the-charter-role-map-and-standing-record-custody)).
 

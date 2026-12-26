@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: c3735f6e9c01e31aa3814699c1db32410191bbd703b5e4d8cffbf72891f17d8b -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: ea1258bd9591508b3409c89b64d2fdc392fea7d78d8a995a6dd74bb6f78309fc -->
 <!-- source-title: 6.3 Forum Recusal Failure and Biased Panel Participation -->
 <!-- source-anchor: #63-forum-recusal-failure-and-biased-panel-participation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,8 +15,8 @@
   - [Chương Mười Hai §4.5](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*thiếu công bố tại diễn đàn và tác động đến quy trình rút lui*);
   - [Điều XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Cấu trúc Chống Thao túng*), nền tảng chung;
   - [Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*Rút lui tại Diễn đàn Hiến định và Định tuyến Thực thi*), áp dụng nền tảng đó;
-  - **CF-16.410** (*thành lập hội đồng, công bố, tự rút và thành phần xét xử hợp pháp*).
-- Định tuyến diễn đàn: [Chương Mười Sáu §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) (*Nơi xét mặc định và Lợi ích Chính*); [Chương Mười Sáu §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (16.000 §6) (*quy tắc chống tự xét xử giữa các diễn đàn*).
+  - **CF-15.410** (*thành lập hội đồng, công bố, tự rút và thành phần xét xử hợp pháp*).
+- Định tuyến diễn đàn: [Chương Mười lăm §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) (*Nơi xét mặc định và Lợi ích Chính*); [Chương Mười lăm §6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (15.000 §6) (*quy tắc chống tự xét xử giữa các diễn đàn*).
 - Đọc cùng:
   - [Công bằng Thủ tục](definitions/community_and_fairness.md#defp-s31-procedural-fairness),
   - [Khả năng Phản đối](definitions/accountability_and_redress.md#defa-s17-contestability),

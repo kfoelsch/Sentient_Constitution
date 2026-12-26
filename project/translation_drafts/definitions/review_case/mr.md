@@ -5,7 +5,7 @@ AI-सहाय्यित भाषांतराचा मसुदा, अ�
 <details>
 <summary><strong>मागोवा</strong></summary>
 
-- मालक: [प्रकरण सोळा §5.1 दाखल प्रकरणे](../core_16.000_forum.md#51-intakes) (16.000 §5.1); [§5.4 प्रमाणन नोंदींवरील आव्हाने](../core_16.000_forum.md#54-contests-of-certification-records), [§5.5 स्थिती नोंदींवरील आव्हाने](../core_16.000_forum.md#55-contests-of-standing-records), आणि [§5.6 दत्तक संक्रमण नोंदींवरील आव्हाने](../core_16.000_forum.md#56-contests-of-adoption-transition-records) यांच्यासह वाचा.
+- मालक: [प्रकरण पंधरा §5.1 दाखल प्रकरणे](../core_15.000_forum.md#51-intakes) (15.000 §5.1); [§5.4 प्रमाणन नोंदींवरील आव्हाने](../core_15.000_forum.md#54-contests-of-certification-records), [§5.5 स्थिती नोंदींवरील आव्हाने](../core_15.000_forum.md#55-contests-of-standing-records), आणि [§5.6 दत्तक संक्रमण नोंदींवरील आव्हाने](../core_15.000_forum.md#56-contests-of-adoption-transition-records) यांच्यासह वाचा.
 - संबंधित: [थेट प्रकरण](forums_and_routing.md#defa23-direct-case), [फोरम प्रकरण नोंद](forums_and_routing.md#defa25-forum-case-record), [स्थिती नोंद](standing.md#defa312-standing-record), [दत्तक संक्रमण नोंद](adoption_and_transition.md#defc-i3-adoption-transition-record), [आव्हान आसन](governance_architecture.md#defa-s31-contest-seat), [आव्हानक्षमता](accountability_and_redress.md#defa-s16-contestability).
 
 </details>

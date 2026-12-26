@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 49f645030920b11f2b721a885aff1d23f1fb3adb6e56fcbc25ca1f2389e8038b -->
-<!-- canonical-section-sha256: 8237d75eaf407bb708e2389228509c74bf90a3950c4b9f0e0c0329fb9f40043a -->
+<!-- source-file-sha256: b0e50d974aad8a2dca24f0a82fd224d9bcecdc653fed7e81e84ce673043bfbe8 -->
+<!-- canonical-section-sha256: 874f37359ec6ff8c96a2efafa93174d2e524b2f8e2409f34dc7bdeb71f4f4c1d -->
 <!-- source-title: 2. Why Standing Integration Exists -->
 <!-- source-anchor: #2-why-standing-integration-exists -->
 <!-- translation-status: AI-assisted, unreviewed -->

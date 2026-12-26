@@ -1,6 +1,6 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: a10edb3df8581919f4d23d1051f069eac095b81e223f278636ea80f42b881b19 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: b97205db47c29c475f920f0957edd07e7e7a7d8871693a25d2e580d2c232bbcc -->
 <!-- source-title: 8.3 Challenge Received on the Standing Record -->
 <!-- source-anchor: #83-challenge-received-on-the-standing-record -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,12 +19,12 @@
     - **सूचित करें:** विषय और किसी भी दावाकर्ता को सूचना देता है। और
     - **भेजें:** अभिलेख के प्रकाशित चुनौती मार्ग में नामित निम्न में से किसी विवाद सीट को भेजता है।
       - **विवाद सीट:** **CI-6.205 §2** (*कार्यात्मक पृथक्करण और सीट निर्धारण*) के तहत विवाद सीट रखने वाला कार्यालय, या
-      - **मंच:** **खंड 4.7** और [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (*प्रस्थिति अभिलेख के विवाद*) के तहत अधिकारक्षेत्र वाला मंच।
-  - **प्रकाशित मार्ग पहले:** [Dispute sequencing](core_16.000_forum.md#dispute-sequencing) के तहत अभिलेख के प्रकाशित चुनौती मार्ग पर जाना सामान्य पहला कदम है। वह मार्ग स्वयं विवादित, अनुपस्थित, कब्जे में या अपेक्षित राहत देने में अक्षम हो तो अधिकारक्षेत्र वाला मंच उपलब्ध रहता है।
+      - **मंच:** **खंड 4.7** और [Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (*प्रस्थिति अभिलेख के विवाद*) के तहत अधिकारक्षेत्र वाला मंच।
+  - **प्रकाशित मार्ग पहले:** [Dispute sequencing](core_15.000_forum.md#dispute-sequencing) के तहत अभिलेख के प्रकाशित चुनौती मार्ग पर जाना सामान्य पहला कदम है। वह मार्ग स्वयं विवादित, अनुपस्थित, कब्जे में या अपेक्षित राहत देने में अक्षम हो तो अधिकारक्षेत्र वाला मंच उपलब्ध रहता है।
 - **कौन तय करता है:**
   - **निर्णयकर्ता:** अभिरक्षक और प्राधिकारी चुनौती का निर्णय नहीं करते, चाहे वह प्रकाशित मार्ग पर जाए या मंच पर। ऊपर के अनुसार विवाद सीट रखने वाला कार्यालय या मंच उसका निर्णय करता है।
   - **चुनौती सुधार अनुरोध नहीं है:** चुनौती सुधार का अनुरोध नहीं है और उसे रोकती नहीं। दावाकर्ता की तरह चुनौतीकर्ता का विवरण भी *अभिलेखकों के कथन* और **खंड 6.1** के तहत सत्यापन का इनपुट है, सत्यापन स्वयं नहीं। कोई पक्ष लंबित चुनौती को अन्यथा सत्यापित संस्करण दर्ज करने या न करने का कारण नहीं बना सकता।
 - **समय और रिक्तियाँ:**
-  - **समय:** [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) और [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) के तहत स्तर की समय-सीमाएँ प्राप्ति से चलती हैं।
+  - **समय:** [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) और [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) के तहत स्तर की समय-सीमाएँ प्राप्ति से चलती हैं।
   - **विवाद सीट नामित नहीं:** विवाद सीट (चुनौती सुनने वाला कार्यालय) नामित न हो तो चुनौती छोड़ी नहीं जाती। रिक्त सीट सिस्टम या संस्थागत चार्टर का दोष है, **CI-6.205 §6** (*सिस्टम और संस्थागत चार्टर की सामग्री, समीक्षा और गठन नमूना*) का क्षेत्र 10। दोष अभिलेख पर लिखा जाता है और चुनौती **खंड 4.7** के तहत पर्यवेक्षण मंच को जाती है। भेजने की जगह न होने से चुनौती बंद करना [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*विश्वसनीयता और भरोसेमंदता का आधार*) और **खंड 5.2** (*जवाबदेही में बाधा*) के तहत अवरोध है।
 

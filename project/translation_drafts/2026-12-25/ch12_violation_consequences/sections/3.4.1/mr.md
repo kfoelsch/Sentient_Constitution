@@ -1,6 +1,6 @@
 <!-- locale: mr -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: 654d625104f48fcc1582863af7b19510bde92053e9c358f00267159696ec3414 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: aa4d14eeda669d6f471cc715306523953a8bd05da0063c1a4e4852d7757adda3 -->
 <!-- source-title: 3.4.1 Opened-Remedy Precondition -->
 <!-- source-anchor: #341-opened-remedy-precondition -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,6 +19,6 @@
   - निधीचा स्रोत आणि
   - सुरुवातीची तारीख.
 - **आवश्यक नाही:** निवारणाची पूर्तता. उघडलेली निवारण नोंद आवश्यक आहे.
-- **समाविष्ट नाही:** [सतरावे प्रकरण §4 अंतरिम संरक्षण](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) नुसार अंतरिम संरक्षण, यात [अंतरिम स्थगिती](definitions/accountability_and_redress.md#defa-s113-interim-hold) समाविष्ट आहे. ते कुलूप नसल्याने त्याला उघड्या निवारण नोंदीची गरज नाही.
-- <a id="341-special-locks-urgency-bridge"></a>**विशेष कुलपे:** ही पूर्वअट [§4.5 विशेष कुलपे](#45-special-locks) मधील विशेष कुलपांनाही लागू होते. निवारण नोंदीची वाट पाहिल्याने गंभीर हानीचा धोका असल्यास विशेष कुलूप आधी लागू होऊ शकते, पण त्याच पडताळलेल्या निष्कर्षाची निवारण नोंद **त्वरित पुनरावलोकन कालावधीत** ([प्रकरण सतरा §5 वेळेवर निराकरण, महत्त्वाचे स्तर व विलंबविरोधी शिस्त](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)) उघडी असावी. तसे न झाल्यास पुढील तरतुदीनुसार कुलूप दोषपूर्ण आहे. लागू करण्याच्या निर्णयात न थांबू शकणाऱ्या हानीची नोंद होते.
-- **दोषपूर्ण कुलूप:** उघड्या निवारण नोंदीशिवाय लागू केलेले कुलूप दोषपूर्ण आहे आणि [प्रकरण सतरा §5 वेळेवर निराकरण, महत्त्वाचे स्तर व विलंबविरोधी शिस्त](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) च्या स्तर कालावधीत सुधारले किंवा अंतरिम संरक्षणाच्या व्याप्तीपर्यंत मर्यादित केले पाहिजे.
+- **समाविष्ट नाही:** [सोळावे प्रकरण §4 अंतरिम संरक्षण](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection) नुसार अंतरिम संरक्षण, यात [अंतरिम स्थगिती](definitions/accountability_and_redress.md#defa-s113-interim-hold) समाविष्ट आहे. ते कुलूप नसल्याने त्याला उघड्या निवारण नोंदीची गरज नाही.
+- <a id="341-special-locks-urgency-bridge"></a>**विशेष कुलपे:** ही पूर्वअट [§4.5 विशेष कुलपे](#45-special-locks) मधील विशेष कुलपांनाही लागू होते. निवारण नोंदीची वाट पाहिल्याने गंभीर हानीचा धोका असल्यास विशेष कुलूप आधी लागू होऊ शकते, पण त्याच पडताळलेल्या निष्कर्षाची निवारण नोंद **त्वरित पुनरावलोकन कालावधीत** ([प्रकरण सोळा §5 वेळेवर निराकरण, महत्त्वाचे स्तर व विलंबविरोधी शिस्त](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review)) उघडी असावी. तसे न झाल्यास पुढील तरतुदीनुसार कुलूप दोषपूर्ण आहे. लागू करण्याच्या निर्णयात न थांबू शकणाऱ्या हानीची नोंद होते.
+- **दोषपूर्ण कुलूप:** उघड्या निवारण नोंदीशिवाय लागू केलेले कुलूप दोषपूर्ण आहे आणि [प्रकरण सोळा §5 वेळेवर निराकरण, महत्त्वाचे स्तर व विलंबविरोधी शिस्त](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) च्या स्तर कालावधीत सुधारले किंवा अंतरिम संरक्षणाच्या व्याप्तीपर्यंत मर्यादित केले पाहिजे.

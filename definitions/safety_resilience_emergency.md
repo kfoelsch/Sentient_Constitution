@@ -30,7 +30,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Seventeen Interim Protection](../core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (17.000) (*interim protection while a matter is pending*); read with [Subcore 8-D §3.2.3 Urgent Protection](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#323-urgent-protection) (S8-D §3.2.3) (*urgent protection in a certification pass*).
+- Canonical owner: [Chapter Sixteen Interim Protection](../core_16.000_forum_families_escalation_timeliness_support.md#interim-protection) (16.000) (*interim protection while a matter is pending*); read with [Subcore 8-D §3.2.3 Urgent Protection](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#323-urgent-protection) (S8-D §3.2.3) (*urgent protection in a certification pass*).
 - Cluster component: none.
 - Read with:
   - [Freeze](accountability_and_redress.md#defa-s112-freeze), and
@@ -54,7 +54,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
   - **Depends on:**
     - [Freeze](accountability_and_redress.md#defa-s112-freeze)
     - [Interim Hold](accountability_and_redress.md#defa-s113-interim-hold)
-  - The grounds for interim protection, the review, and the coordination of simultaneous orders are stated in [Chapter Seventeen Interim Protection](../core_17.000_forum_families_escalation_timeliness_support.md#interim-protection); its use in a certification pass is stated in [Subcore 8-D §3.2.3 Urgent Protection](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#323-urgent-protection); this entry is the Chapter Three meaning only.
+  - The grounds for interim protection, the review, and the coordination of simultaneous orders are stated in [Chapter Sixteen Interim Protection](../core_16.000_forum_families_escalation_timeliness_support.md#interim-protection); its use in a certification pass is stated in [Subcore 8-D §3.2.3 Urgent Protection](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#323-urgent-protection); this entry is the Chapter Three meaning only.
 <a id="interim-protection-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -78,7 +78,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Subcore 8-D §3.2.3 Urgent Protection](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#323-urgent-protection) (S8-D §3.2.3) (*urgent protection*); read with [Chapter Seventeen Interim Protection](../core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (17.000) (*interim protection while a matter is pending*).
+- Canonical owner: [Subcore 8-D §3.2.3 Urgent Protection](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#323-urgent-protection) (S8-D §3.2.3) (*urgent protection*); read with [Chapter Sixteen Interim Protection](../core_16.000_forum_families_escalation_timeliness_support.md#interim-protection) (16.000) (*interim protection while a matter is pending*).
 - Cluster component: none.
 - Read with:
   - [Freeze](accountability_and_redress.md#defa-s112-freeze), and
@@ -135,8 +135,8 @@ This file is the constitutional owner of definitions on **safety, resilience, an
   - documented;
   - subject to [Oversight](apex_oversight_leg.md#oversight-constitutional) and independent review; and
   - reversible or restorable where feasible under [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility).
-- **Owner floor:** implements [Chapter Seventeen §6 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden); procedural cadence, continuation burdens, and restoration sequencing are owned there, and binding stakeholder-choice resolution by [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
-- **Floor protection:** does not authorize pretextual or indefinite invocation to bypass the following floors. Any continuation must meet the documented reauthorization burden in [Chapter Seventeen §6 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden):
+- **Owner floor:** implements [Chapter Sixteen §6 Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden); procedural cadence, continuation burdens, and restoration sequencing are owned there, and binding stakeholder-choice resolution by [Chapter Nineteen §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_19.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+- **Floor protection:** does not authorize pretextual or indefinite invocation to bypass the following floors. Any continuation must meet the documented reauthorization burden in [Chapter Sixteen §6 Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden):
   - **Safety and review:**
     - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint);
     - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint); and
@@ -182,7 +182,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
     - [Oversight](apex_oversight_leg.md#oversight-constitutional),
     - [Contestability](accountability_and_redress.md#defa-s17-contestability), and
     - [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility).
-- Owner floor: [Chapter Seventeen §6: Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6).
+- Owner floor: [Chapter Sixteen §6: Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (16.000 §6).
 
 </details>
 
@@ -194,7 +194,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
       - continuity, preservation, restoration, or temporary protection of the lawful conditions under which governing authority is authorized, reauthorized, challenged, or kept from capture; and
       - preservation of the possibility of lawful [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice).
     - **Rule:** This emergency path preserves lawful authorization and keeps constitutional choice possible. It does not create, substitute for, amend, or durably restructure governing authority.
-    - **Not a defense:** an emergency label does not excuse bypassing Foundational Constitutional Choice, evading Chapter Twenty-Three validity procedures, or normalizing emergency authority after the predicate fails.
+    - **Not a defense:** an emergency label does not excuse bypassing Foundational Constitutional Choice, evading Chapter Twenty-Two validity procedures, or normalizing emergency authority after the predicate fails.
   - **Out of scope:**
     - ordinary stakeholder-process expedience; or
     - [Stakeholder Emergency and Contingency](safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency) —
@@ -205,14 +205,14 @@ This file is the constitutional owner of definitions on **safety, resilience, an
 
     **Primary assessment:** Verify that any constitutional-emergency measure:
     - **Purpose:** is limited to preserving continuity, preventing capture, restoring lawful conditions, or preparing a lawful authorization pathway;
-    - **Review:** is time-limited, documented, independently reviewable, and contestable on the [Chapter Seventeen §6 restore-challenge windows](../core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden);
-    - **Recovery:** is reversible or restorable where feasible under [Emergency and Contingency](safety_resilience_emergency.md#defc-s52-emergency-and-contingency) and **Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*); and
+    - **Review:** is time-limited, documented, independently reviewable, and contestable on the [Chapter Sixteen §6 restore-challenge windows](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden);
+    - **Recovery:** is reversible or restorable where feasible under [Emergency and Contingency](safety_resilience_emergency.md#defc-s52-emergency-and-contingency) and **Chapter Sixteen §6** (*Emergency Measures and Continuation Burden*); and
     - **Durable changes:** routes permanent or durable changes through ordinary constitutional authorization, adoption, amendment, or reauthorization.
 <a id="constitutional-emergency-and-contingency-c"></a>
 - **What must hold**
   - **Primary failure:** The following are non-compliant:
     - **Creating or entrenching authority:** creating, substituting for, amending, or durably restructuring constitutional authority under an emergency label, or using emergency continuity, temporary stewardship, compromised-channel exclusion, crisis delegation, or subversion response to entrench new governing authority;
-    - **Bypassing authorization:** bypassing [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice) or evading Chapter Twenty-Three validity procedures; or
+    - **Bypassing authorization:** bypassing [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice) or evading Chapter Twenty-Two validity procedures; or
     - **Normalizing emergency power:** continuing emergency constitutional power after the emergency predicate fails.
 
 ---
@@ -229,7 +229,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
 - Downstream:
   - Principles:
     - [12. Constitutional Collision Resolution Process](../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) ([**Article XXX** (*Timely Retrospective Review and Restorative Alignment*)](../core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment))
-    - [12.1 Core Tradeoff Principles](../core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (**Necessity**-bounded emergency mechanics read with **Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*)).
+    - [12.1 Core Tradeoff Principles](../core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (**Necessity**-bounded emergency mechanics read with **Chapter Sixteen §6** (*Emergency Measures and Continuation Burden*)).
 - Cluster component: [Emergency and Contingency Cluster](safety_resilience_emergency.md#defc-s5-emergency-and-contingency-cluster).
 - Read with:
   - [Constitutional Emergency and Contingency](safety_resilience_emergency.md#defc-s51-constitutional-emergency-and-contingency),
@@ -240,7 +240,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
   - [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility),
   - [Oversight](apex_oversight_leg.md#oversight-constitutional), and
   - [Contestability](accountability_and_redress.md#defa-s17-contestability).
-- Owner floor: [Chapter Seventeen §6: Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6).
+- Owner floor: [Chapter Sixteen §6: Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (16.000 §6).
 
 </details>
 
@@ -255,12 +255,12 @@ This file is the constitutional owner of definitions on **safety, resilience, an
     - **Layers:**
       - use [Constitutional Emergency and Contingency](safety_resilience_emergency.md#defc-s51-constitutional-emergency-and-contingency) where the emergency affects authorization of governing authority itself; and
       - use [Stakeholder Emergency and Contingency](safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency) where it affects materially rights-affecting procedure within an already-authorized system, institution, or bounded decision domain.
-    - **Rule:** Under [Chapter Seventeen §6 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden), each measure must:
+    - **Rule:** Under [Chapter Sixteen §6 Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden), each measure must:
       - carry a default expiry, a predefined independent review cadence, and explicit restoration and rollback conditions; and
       - obtain documented reauthorization to continue beyond default expiry or the restore-challenge window, showing continuing necessity, proportionality, and absence of a less-restrictive feasible alternative.
     - **Not a defense:** an emergency label does not displace the listed Safety, Truth, contestability, audit, or constitutional-authorization floors.
     - **Invocation discipline:** measures must be time-limited, documented, subject to [Oversight](apex_oversight_leg.md#oversight-constitutional) and independent review, and reversible or restorable where feasible under [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility).
-  - **Depends on:** [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint), [Necessity](harm_and_proportionality.md#defa-i6-necessity), and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) — constitutive bounds under **Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*). Emergency deviation must:
+  - **Depends on:** [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint), [Necessity](harm_and_proportionality.md#defa-i6-necessity), and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) — constitutive bounds under **Chapter Sixteen §6** (*Emergency Measures and Continuation Burden*). Emergency deviation must:
     - be necessary under Safety and Truth; and
     - satisfy ongoing necessity and proportionality discipline.
   - **Out of scope:** ordinary scheduling, capacity, or process expedience with no imminent or manifest grave-harm, systemic-failure, or comparable exigent predicate.
@@ -272,8 +272,8 @@ This file is the constitutional owner of definitions on **safety, resilience, an
     - apply [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) and [Necessity](harm_and_proportionality.md#defa-i6-necessity);
     - preserve [Contestability](accountability_and_redress.md#defa-s17-contestability) and retrospective [Auditability](transparency_and_audit.md#defo11-auditability);
     - treat force-majeure claims under [Force Majeure](accountability_and_redress.md#defa-s110-force-majeure);
-    - procedural cadence, continuation burdens, and restoration / rollback sequencing are owned by [Chapter Seventeen §6 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden);
-    - where emergency facts affect binding collective choice, apply [Stakeholder Emergency and Contingency](safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency), [Emergency Pre-Deliberation Action (Binding Collective Choice)](safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice), and Chapter Twenty owner requirements; and
+    - procedural cadence, continuation burdens, and restoration / rollback sequencing are owned by [Chapter Sixteen §6 Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden);
+    - where emergency facts affect binding collective choice, apply [Stakeholder Emergency and Contingency](safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency), [Emergency Pre-Deliberation Action (Binding Collective Choice)](safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice), and Chapter Nineteen owner requirements; and
     - owner-layer governance implementation appears in designated implementation text and must not narrow [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) or [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint).
 <a id="emergency-and-contingency-constitutional-c"></a>
 - **What must hold**
@@ -302,11 +302,11 @@ This file is the constitutional owner of definitions on **safety, resilience, an
     - [Constitutional Contract Layer](corpus_and_authority.md#defi-i4-constitutional-contract-layer); and
     - [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice).
   - **Emergency safeguards:**
-    - [Chapter Seventeen §6: Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6);
+    - [Chapter Sixteen §6: Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (16.000 §6);
     - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality);
     - [Necessity](harm_and_proportionality.md#defa-i6-necessity); and
     - [Oversight](apex_oversight_leg.md#oversight-constitutional).
-- Owner floor: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+- Owner floor: [Chapter Nineteen §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_19.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 
 </details>
@@ -329,7 +329,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
     - is documented;
     - is independently reviewable;
     - is reversible or restorable where feasible;
-    - preserves the later deliberation, notice, challenge, participation-restoration, and record duties required by [Stakeholder Emergency and Contingency](safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency), [Binding Stakeholder Choice](collective_choice_and_association.md#defp2-binding-stakeholder-choice), **Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*), and [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice); and
+    - preserves the later deliberation, notice, challenge, participation-restoration, and record duties required by [Stakeholder Emergency and Contingency](safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency), [Binding Stakeholder Choice](collective_choice_and_association.md#defp2-binding-stakeholder-choice), **Chapter Sixteen §6** (*Emergency Measures and Continuation Burden*), and [Chapter Nineteen §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_19.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice); and
     - where the same facts touch the [Constitutional Contract Layer](corpus_and_authority.md#defi-i4-constitutional-contract-layer), also applies [Constitutional Emergency and Contingency](safety_resilience_emergency.md#defc-s51-constitutional-emergency-and-contingency).
 <a id="emergency-pre-deliberation-action-binding-collective-choice-c"></a>
 - **What must hold**
@@ -367,7 +367,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
   - **Oversight and process:**
     - [Governance](governance_architecture.md#defa-s43-governance) and
     - [Contestability](accountability_and_redress.md#defa-s17-contestability).
-- Owner floor: [Chapter Seventeen §6: Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6).
+- Owner floor: [Chapter Sixteen §6: Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (16.000 §6).
 
 </details>
 
@@ -380,10 +380,10 @@ This file is the constitutional owner of definitions on **safety, resilience, an
         - participation, representation, deliberation, or notice; and
         - access, review, service continuity, or decision resolution;
       - expedited or temporarily modified stakeholder-system procedure to prevent imminent material harm; and
-      - preservation of affected-party notice, challenge, restoration, and proportionate participation on the [Chapter Seventeen §6 restore-challenge windows](../core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
+      - preservation of affected-party notice, challenge, restoration, and proportionate participation on the [Chapter Sixteen §6 restore-challenge windows](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
     - **Rule:** Emergency procedure stays within an already-authorized governance structure.
-      - Record deferred participation and access, then restore or reopen them on the restore-challenge windows in [Chapter Seventeen §6 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
-      - A binding decision before ordinary deliberation must also satisfy [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+      - Record deferred participation and access, then restore or reopen them on the restore-challenge windows in [Chapter Sixteen §6 Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
+      - A binding decision before ordinary deliberation must also satisfy [Chapter Nineteen §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_19.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
     - **Not a defense:** symbolic consultation, suppressed challenge, indefinite deferral, or temporary emergency weighting does not satisfy the participation and restoration requirements.
   - **Out of scope:**
     - ordinary [Stakeholder Weight](collective_choice_and_association.md#defp-s62-stakeholder-weight) or participation outside an emergency predicate; or
@@ -397,8 +397,8 @@ This file is the constitutional owner of definitions on **safety, resilience, an
     - stays within an already-authorized governance structure;
     - identifies affected stakeholders where feasible;
     - records deferred participation or access;
-    - restores or reopens stakeholder-participation pathways on the [Chapter Seventeen §6 restore-challenge windows](../core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden); and
-    - where material disagreement requires binding decision before ordinary deliberation can occur, applies [Emergency Pre-Deliberation Action (Binding Collective Choice)](safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice) together with [Binding Stakeholder Choice](collective_choice_and_association.md#defp2-binding-stakeholder-choice) and [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+    - restores or reopens stakeholder-participation pathways on the [Chapter Sixteen §6 restore-challenge windows](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden); and
+    - where material disagreement requires binding decision before ordinary deliberation can occur, applies [Emergency Pre-Deliberation Action (Binding Collective Choice)](safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice) together with [Binding Stakeholder Choice](collective_choice_and_association.md#defp2-binding-stakeholder-choice) and [Chapter Nineteen §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_19.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 <a id="stakeholder-emergency-and-contingency-c"></a>
 - **What must hold**
   - **Primary failure:** The following are non-compliant:
@@ -421,9 +421,9 @@ This file is the constitutional owner of definitions on **safety, resilience, an
 - Downstream:
   - [Subcore 6-A §6 Governance Continuity When Governance Bodies Are Compromised](../subcore_06.010_constitutional_lanes.md#6-governance-continuity-when-governance-bodies-are-compromised) (S6-A §6) (*no lasting power, landscape response, steward of last resort, and quorum exclusion*);
   - [Chapter Six §8 Emergency and Urgent Action](../core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8) (*seat ownership and separation under emergency action*);
-  - [Chapter Seventeen §6 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6) and [§7 Escalation Chain, Capacity, and Emergency Succession](../core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) (17.000 §7) (*emergency clocks, continuation discipline, and emergency panels*);
-  - [Chapter Eighteen §8 Emergencies](../core_18.000_assemblies.md#8-emergencies) (18.000 §8) (*assembly emergency rules*); and
-  - [Subcore 19-F §11 Powers That Expire](../subcore_19.060_exceptional_powers_oversight.md#11-powers-that-expire) (S19-F §11) (*expiring exceptional powers*).
+  - [Chapter Sixteen §6 Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (16.000 §6) and [§7 Escalation Chain, Capacity, and Emergency Succession](../core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) (16.000 §7) (*emergency clocks, continuation discipline, and emergency panels*);
+  - [Chapter Seventeen §8 Emergencies](../core_17.000_assemblies.md#8-emergencies) (17.000 §8) (*assembly emergency rules*); and
+  - [Subcore 18-F §11 Powers That Expire](../subcore_18.060_exceptional_powers_oversight.md#11-powers-that-expire) (S18-F §11) (*expiring exceptional powers*).
 - Cluster component: [Emergency and Contingency Cluster](safety_resilience_emergency.md#defc-s5-emergency-and-contingency-cluster).
 - Read with:
   - [Emergency and Contingency](safety_resilience_emergency.md#defc-s52-emergency-and-contingency),
@@ -451,7 +451,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
     - **Rule:** Temporary continuity authority must obey four ceilings across every chapter that invokes it:
       - **Uncompromised functions stay active:** every regular body, office, and process stays active unless credible evidence shows it is compromised or unavailable; any suspension is scoped strictly to the affected unit, and compromised challenge or reporting channels reroute to an uncompromised backup rather than closing.
       - **No lasting power:** it cannot permanently redesign this Constitution or any institution, concentrate lasting control, or merge the four seats for a Class A institution or system.
-      - **Sunset and continuation burden:** it carries a set default expiry and restore-challenge window under [Chapter Seventeen §6 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden); continuing past expiry requires independent reauthorization under Continuation discipline.
+      - **Sunset and continuation burden:** it carries a set default expiry and restore-challenge window under [Chapter Sixteen §6 Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden); continuing past expiry requires independent reauthorization under Continuation discipline.
       - **Prompt and retrospective review:** independent secondary review begins inside the prompt-review window, any restriction meets [Article XXIX-B](../core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*), and retrospective review and disclosure follow [Article XXX-A](../core_04.050_rights_part_f.md#article-xxx-a-retrospective-review-and-disclosure) (*Retrospective Review and Disclosure*).
     - **Not a defense:** a published contingency plan, a staffing shortage, a deadline, a release target, or a reputational concern does not establish temporary continuity authority, and invoking crisis or existential risk never excuses bypassing sunset, review, or restoration duties.
   - **Out of scope:**

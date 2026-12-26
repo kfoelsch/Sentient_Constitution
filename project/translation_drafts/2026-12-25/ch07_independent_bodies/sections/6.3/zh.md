@@ -1,6 +1,6 @@
 <!-- locale: zh -->
 <!-- source-file-sha256: 9afd6b9242c04da1b47bbc495a89a8182bc279127cc66e6f36f213d09c10ed8d -->
-<!-- canonical-section-sha256: 7220368544a367a3fb7d85066f51511d9185d3effd75543a0925c2ebe80b606d -->
+<!-- canonical-section-sha256: 0f88ed46742ff64c4470c8b143a417e82952a408017989ecdab3ab716c8b3dc4 -->
 <!-- source-title: 6.3 Open Work and Corrections -->
 <!-- source-anchor: #63-open-work-and-corrections -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -9,7 +9,7 @@
 
 *通俗地说：机构公布工作依据，公开纠错并保留旧版，每年展示过去工作的实际表现。*
 
-其他人可核查独立机构的工作，其错误须公开纠正，适用 [Subcore 20-A §3.2 Public Institutions: Open Basis, Public Reply, and Track Record](subcore_20.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record) 的公共机构底线。
+其他人可核查独立机构的工作，其错误须公开纠正，适用 [Subcore 18-A §3.2 Public Institutions: Open Basis, Public Reply, and Track Record](subcore_19.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record) 的公共机构底线。
 
 - **依据、答复与历史表现：**
   - **连同依据公布：** 每项结果、认定、评级或发布均须连同其证据、数据、方法、假设和不确定性公布，受 [§6.1 信息处理与隐私](#61-information-handling-and-privacy) 约束。无法公开的内容适用 [§6.1 信息处理与隐私](#61-information-handling-and-privacy) 的*暂不公开但仍可核查*。

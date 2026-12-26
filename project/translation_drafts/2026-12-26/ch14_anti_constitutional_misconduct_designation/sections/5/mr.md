@@ -1,6 +1,6 @@
 <!-- locale: mr -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 903fe1d652efba2a5972bc582ec50d534b982b0e49315996385d1cde58748c6e -->
+<!-- canonical-section-sha256: c42a4f6887c3f92cfee3415c3954776a70d6dc152d78d039687c044feb90cb3a -->
 <!-- source-title: 5. Criteria Set (for Anti-Constitutional-Misconduct Designation) — Accountability at Constitutional Scale -->
 <!-- source-anchor: #5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
 - पूर्वसंदर्भ: [§3](#3-how-designation-decisions-work--continuity-and-tetrad-capture-frame) (*निर्धारण निर्णय कसे होतात*).
-- आपत्कालीन अधिकार: [प्रकरण दोन](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) आपत्काल व आवश्यकतेची शिस्त; [प्रकरण सतरा §6: आपत्कालीन उपाय व सातत्याचा पुरावाभार](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6) येथे **निकष ५** व **६** (*बंड किंवा महत्त्वपूर्ण बळजबरीचे उलथवणे* व *प्रत्यक्ष निष्प्रभ करणे*) मर्यादित आपत्कालीन अधिकाराच्या संदर्भात वाचले जातात.
+- आपत्कालीन अधिकार: [प्रकरण दोन](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) आपत्काल व आवश्यकतेची शिस्त; [प्रकरण सोळा §6: आपत्कालीन उपाय व सातत्याचा पुरावाभार](core_15.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (16.000 §6) येथे **निकष ५** व **६** (*बंड किंवा महत्त्वपूर्ण बळजबरीचे उलथवणे* व *प्रत्यक्ष निष्प्रभ करणे*) मर्यादित आपत्कालीन अधिकाराच्या संदर्भात वाचले जातात.
 - पुढील दर्जा निर्णय: [§6](#6-violation-axis-slot-79-anti-constitutional-designation).
 - पुढील हमी व शिस्त: [§7](#7-due-process-safeguards-remedy-and-prevention).
 - हा विभाग: ACMD निकष संच; एकत्रित घटना नियम; **प्रामाणिक मसुदा लेखनाचा अपवाद** for दुरुस्त केलेले निकष १–४ (*जाणूनबुजून फसवण्याचा हेतू*; *जाणूनबुजून बनावटपणा किंवा दडपशाही*; *महत्त्वपूर्ण मागे नेणारा परिणाम*; आणि *कारणात्मकदृष्ट्या महत्त्वाचे वर्तन*) बदल किंवा अभिलेखातील चुका.

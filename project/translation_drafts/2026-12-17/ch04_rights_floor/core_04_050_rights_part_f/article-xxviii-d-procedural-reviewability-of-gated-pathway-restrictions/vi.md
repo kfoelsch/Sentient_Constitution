@@ -1,7 +1,7 @@
 <!--
 locale: vi
 source_file_sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5
-source_section_sha256: 2894ce29f6ba1af8559ba2777a3d2e3e457285bc300ee21c3a7fac5dfef4f7ea
+source_section_sha256: 8e5c957801dfd655e8970ccb4c458544ebe6264de6dd3ebe3311b0a4dfca626b
 source_title: Article XXVIII-D: Procedural Reviewability of Gated-Pathway Restrictions
 source_anchor: #article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions
 status: AI-assisted draft; requires human review
@@ -11,7 +11,7 @@ status: AI-assisted draft; requires human review
 <summary><strong><span style="color: #2563eb;">Dấu vết</span></strong></summary>
 
 - Nguồn thượng cấp: [Chương Hai §7 Tự do](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) và [Chương Hai §12.1.5 Nguyên tắc hạn chế ít nhất, giới hạn thời gian và có thể xem xét](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
-- Nguồn hạ cấp: [Chương Mười Một §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) (*Ngưỡng năng lực và giấy phép*); [Chương Mười Bảy §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (17.000 §4) (*Bảo vệ tạm thời*).
+- Nguồn hạ cấp: [Chương Mười Một §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) (*Ngưỡng năng lực và giấy phép*); [Chương Mười sáu §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection) (16.000 §4) (*Bảo vệ tạm thời*).
 - Đọc cùng: [Điều XXVIII-C](#article-xxviii-c-standing-forums-and-record-supervision) (*Diễn đàn tư cách và giám sát hồ sơ*); [Điều XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Đóng góp, ngưỡng năng lực và điều kiện lộ trình có điều kiện*); [Điều XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*Vi phạm và khóa tư cách*); **Điều XXIX-B** (*Mức sàn hạn chế*).
 +</details>
 +
@@ -32,7 +32,7 @@ status: AI-assisted draft; requires human review
 +
 +- **Khóa tư cách sau vi phạm đã xác minh:** [khóa tư cách](definitions/standing.md#defa311-standing-lock) sau kết luận xác minh vi phạm ([Điều XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*Vi phạm và khóa tư cách*));
 +- **Thay đổi năng lực không mang tính kỷ luật:** hạn chế hoặc thu hồi chứng nhận năng lực sau khi kiểm tra lại không đạt hoặc năng lực liên quan đến vai trò thay đổi đã được xác minh, trong trường hợp không có hành vi sai trái ([Điều XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Đóng góp, ngưỡng năng lực và điều kiện lộ trình có điều kiện*); [Chương Mười Một §3.2 Ngưỡng năng lực và giấy phép](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances));
-+- **Bảo vệ tạm thời:** giới hạn bảo vệ tạm thời khi vụ việc vẫn đang mở, trước khi bất cứ điều gì được xác minh ([Chương Mười Bảy §4 Bảo vệ tạm thời](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection)); đối với việc một hữu thể có tri giác được nêu tên sử dụng lộ trình có điều kiện, đây là [Tạm hoãn](definitions/accountability_and_redress.md#defa-s113-interim-hold) theo [Chương Mười Bảy §4 Tạm hoãn lộ trình của hữu thể có tri giác được nêu tên](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
++- **Bảo vệ tạm thời:** giới hạn bảo vệ tạm thời khi vụ việc vẫn đang mở, trước khi bất cứ điều gì được xác minh ([Chương Mười sáu §4 Bảo vệ tạm thời](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection)); đối với việc một hữu thể có tri giác được nêu tên sử dụng lộ trình có điều kiện, đây là [Tạm hoãn](definitions/accountability_and_redress.md#defa-s113-interim-hold) theo [Chương Mười sáu §4 Tạm hoãn lộ trình của hữu thể có tri giác được nêu tên](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
 +
 +Trong mỗi trường hợp, hệ thống phải áp dụng [**Nguyên tắc hạn chế ít nhất, giới hạn thời gian và có thể xem xét**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) và phải:
 +

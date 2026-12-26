@@ -738,7 +738,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 <details>
 <summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
 
-- मालकीची किमान मर्यादा: [विसावे प्रकरण §6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
+- मालकीची किमान मर्यादा: [एकोणिसावे प्रकरण §6.3](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (19.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
 - यांसह वाचा:
   - [प्रस्तावना §3.2 शासन स्तर शिस्त](../../../../core_00.000_preamble.md#32-governance-layers);
   - [प्रणाली सनद](../../../../subcore_03.075_band_continuity_3.md#system-charter),
@@ -787,7 +787,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 हे पुढील गोष्टींची जागा घेत नाही:
 
 - [मूलभूत घटनात्मक निवड](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice);
-- equal-weight authorization rules under **[अध्याय वीस §6.1 हक्क आणि पात्रता](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**; or
+- equal-weight authorization rules under **[अध्याय एकोणीस §6.1 हक्क आणि पात्रता](../../../../core_18.000_governance.md#61-entitlement-and-eligibility)**; or
 - emergency exception controls under [Emergency Pre-Deliberation Action (Binding Collective Choice)](../../../../subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice).
 
 यापैकी हितधारक निवडीचा कोणताही प्रश्न उद्भवल्यास समूहातील सर्व सदस्य एकत्र वाचा आणि एक सदस्य पुरेसा आहे असे मानू नका.
@@ -810,7 +810,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [बंधनकारक हितधारक निवड — निर्णय निराकरणाच्या आवश्यकता](../../../../subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process);
 - [हितधारक प्रतिनिधित्व आणि भार मर्यादा (बंधनकारक निवड)](../../../../subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice);
 - [हितधारक हक्क-संघर्ष नोंद (बंधनकारक निवड)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
-- [अध्याय वीस §6.3 बंधनकारक हितधारक निवडीसाठी निर्णय निराकरण आवश्यकता](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
+- [अध्याय एकोणीस §6.3 बंधनकारक हितधारक निवडीसाठी निर्णय निराकरण आवश्यकता](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
 
 **वळसा रोखणे. भाग म्हणजे विचारविनिमय, प्रतिनिधित्व, भारनिर्धारण, नोंद आणि हक्कांचा संघर्ष. इतर भाग अयशस्वी असताना एक तपासणे अनुपालनभंग आहे. खालीलपैकी कोणतीही बाब स्वतंत्रपणे अनुपालन ठरत नाही**
 
@@ -873,7 +873,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
     - दिखाऊ विचारविनिमय;
     - केवळ शिक्कामोर्तब करणारे पुनरावलोकन; किंवा
     - आवश्यक आक्षेप किंवा कायदेशीर पुनरारंभ रोखणे.
-  - मालकीची किमान मर्यादा: [अध्याय वीस §6.3 बंधनकारक हितधारक निवडीसाठी निर्णय निराकरण आवश्यकता](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - मालकीची किमान मर्यादा: [अध्याय एकोणीस §6.3 बंधनकारक हितधारक निवडीसाठी निर्णय निराकरण आवश्यकता](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 ---
 
@@ -888,7 +888,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
       - [अवलंबित्व](../../../../subcore_03.075_band_continuity_3.md#dependency);
       - **standing**; or
       - समान घटक.
-      या मर्यादा एक व्यक्ती एक मत नियमांची जागा **घेत नाहीत** [मूलभूत घटनात्मक निवड](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice) नियम. पाहा [प्रस्तावना §3.2 शासन स्तर शिस्त](../../../../core_00.000_preamble.md#32-governance-layers) कोणते नियम लागू आहेत हे ठरवण्यासाठी (**[अध्याय वीस §6.1 हक्क आणि पात्रता](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**).
+      या मर्यादा एक व्यक्ती एक मत नियमांची जागा **घेत नाहीत** [मूलभूत घटनात्मक निवड](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice) नियम. पाहा [प्रस्तावना §3.2 शासन स्तर शिस्त](../../../../core_00.000_preamble.md#32-governance-layers) कोणते नियम लागू आहेत हे ठरवण्यासाठी (**[अध्याय एकोणीस §6.1 हक्क आणि पात्रता](../../../../core_18.000_governance.md#61-entitlement-and-eligibility)**).
     - **नियम:** येथील घटकांनुसार आधीच अधिकृत शासनातील प्रतिनिधित्व आणि वजन मर्यादित करा.
     - **बचाव ठरत नाही:** हितधारकांचे वजन अधिकृत क्षेत्राबाहेर अधिकार निर्माण करत नाही.
   - **व्याप्तीबाहेर:**
@@ -910,7 +910,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
     - अप्रकाशित वजन;
     - अनियंत्रित एकघटक वर्चस्व; or
     - यंत्रणेच्या वर्गासाठी नियमित पुनरावलोकन आवश्यक असताना आक्षेप किंवा पुनर्पडताळणी नसणे.
-  - मालकीची किमान मर्यादा: [अध्याय वीस §6.3 बंधनकारक हितधारक निवडीसाठी निर्णय निराकरण आवश्यकता](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - मालकीची किमान मर्यादा: [अध्याय एकोणीस §6.3 बंधनकारक हितधारक निवडीसाठी निर्णय निराकरण आवश्यकता](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 ---
 
@@ -953,7 +953,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
   - **प्राथमिक अपयश:**
     - हक्कांवरील परिणाम महत्त्वाचा असताना संघर्षाचे निराकरण कसे केले याचे स्पष्ट लेखी वर्णन न देता बंधनकारक निवड अंतिम करणे; or
     - प्रत्यक्ष हक्क संघर्ष असताना आवश्यक नोंद घटक नसणे.
-  - मालकीची किमान मर्यादा: [अध्याय वीस §6.3 बंधनकारक हितधारक निवडीसाठी निर्णय निराकरण आवश्यकता](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - मालकीची किमान मर्यादा: [अध्याय एकोणीस §6.3 बंधनकारक हितधारक निवडीसाठी निर्णय निराकरण आवश्यकता](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 <!-- ch3-example:end -->
 
 <!-- EN source navigation fallback. -->

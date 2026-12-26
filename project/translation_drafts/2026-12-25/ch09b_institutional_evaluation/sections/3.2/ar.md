@@ -1,6 +1,6 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: 7f665ed36c7dac273d11a814461ee7debb2a77c7df98e6e1736f2f6a31491961 -->
-<!-- canonical-section-sha256: 4285e5696d4dcdaa0166c9ed25198a2bffc4ef144666f54c5ce60d768580fc45 -->
+<!-- source-file-sha256: 6cb8f8dddc6ac7e990564b14b443487af3d736dd69a61c1f05da45344415d567 -->
+<!-- canonical-section-sha256: 8f4930a3813b13dce86a5455f668d90e5802d99a9823989786f87c6b9c2a9184 -->
 <!-- source-title: 3.2 Scaling by Class -->
 <!-- source-anchor: #32-scaling-by-class -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -9,7 +9,7 @@
 
 #### 3.2 التدرج بحسب الفئة
 
-تضبط فئة المؤسسة عمق الأدلة واستقلال المراجعة والفاصل الافتراضي للاعتماد والإفصاح في سجل الاعتماد المؤسسي، على نحو [الفرع 8-B §3.2 كيف تدرّج فئة النظام كل تقييم](subcore_08.020_system_alignment_certification_evaluation.md#32-how-system-class-scales-every-evaluation). ترد فترات الاعتماد في [الفصل 17 §5 الحل في الوقت المناسب ودرجات الأهمية والانضباط المضاد للتأخير](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (*وتيرة المراجعة*)؛ ويجوز للوثيقة المتبناة تحديد فترات أقصر وتحدد عدد عمليات إعادة الاعتماد المؤقتة الخالية من النتائج.
+تضبط فئة المؤسسة عمق الأدلة واستقلال المراجعة والفاصل الافتراضي للاعتماد والإفصاح في سجل الاعتماد المؤسسي، على نحو [الفرع 8-B §3.2 كيف تدرّج فئة النظام كل تقييم](subcore_08.020_system_alignment_certification_evaluation.md#32-how-system-class-scales-every-evaluation). ترد فترات الاعتماد في [الفصل 16 §5 الحل في الوقت المناسب ودرجات الأهمية والانضباط المضاد للتأخير](core_15.000_forum_families_escalation_timeliness_support.md#review-cadence) (*وتيرة المراجعة*)؛ ويجوز للوثيقة المتبناة تحديد فترات أقصر وتحدد عدد عمليات إعادة الاعتماد المؤقتة الخالية من النتائج.
 
 - **الفئات A وB وC:** البنود الثمانية في [§4 تقييم اعتماد المؤسسة بأكملها](#4-whole-institution-certification-evaluation) كلها، بأدلة واستقلال يتناسبان مع الفئة.
 - **الفئة L:** البنود الثمانية نفسها بصورة مبسطة، مع سجلات أبسط وفاصل افتراضي أطول حيث تسمح [الحوكمة المتدرجة بحسب التصنيف](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance). أساس فحص الفئة L هو الميثاق المؤسسي إزاء الممارسة وخريطة الأدوار وبيان فحص التأسيس وحداثة اعتمادات الأنظمة المستشهد بها. لا يحذف أي بند، ويذكر في سطر البند الذي لا نتائج له.

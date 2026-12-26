@@ -1,6 +1,6 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: adca0d876c2ce84575a9e411b08130553e00aeecc761c97186b3814d6b0edb56 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: e8d2ee7292fc4cea95382a56ec08ee98e9460c166f3513efa126ce7c8ff28d4f -->
 <!-- source-title: 4.5.9 Risk Authority Standing Lock -->
 <!-- source-anchor: #459-risk-authority-standing-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,7 +25,7 @@ Os termos completos estão em [Subnúcleo 12-A — §3.9 Bloqueio de posição d
 
 **Duração e o que nunca alcança:**
 
-- **Duração:** proporcional ao risco mal gerido, fixada pela classe de seu portador (cinco vezes um intervalo de certificação de [Capítulo Dezessete §5 Resolução oportuna, níveis de materialidade e disciplina ant atraso](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) em ordem inversa de classe, de modo que risco Classe A toma cinco intervalos Classe P, o mais longo), até o dobro por gravidade, alcance e duração, no mínimo o prazo Classe C para Dano Irreversível e dobrada se a falha continuou após aviso.
+- **Duração:** proporcional ao risco mal gerido, fixada pela classe de seu portador (cinco vezes um intervalo de certificação de [Capítulo Dezesseis §5 Resolução oportuna, níveis de materialidade e disciplina ant atraso](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) em ordem inversa de classe, de modo que risco Classe A toma cinco intervalos Classe P, o mais longo), até o dobro por gravidade, alcance e duração, no mínimo o prazo Classe C para Dano Irreversível e dobrada se a falha continuou após aviso.
 - **Abrandamento antecipado:** após metade do prazo base, posição fechada pode reabrir em etapas por constatação independente, nunca se a falha continuou após aviso.
 - **Como se levanta:** após o prazo, em etapas e por campo, quando reparação é aberta, causa corrigida, gestão adequada do risco verificada em escala reduzida e constatação independente mostra redução material do risco; nunca só pelo tempo.
 - **Nunca por:** erro honesto, capacidade negada, risco divulgado e consentido gerido com cuidado, temperamento ou crença, executar escolha sem poder recusar ou levantar o risco.

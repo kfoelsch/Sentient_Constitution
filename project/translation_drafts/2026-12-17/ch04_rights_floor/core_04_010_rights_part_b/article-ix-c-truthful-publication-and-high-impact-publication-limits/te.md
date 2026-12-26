@@ -1,6 +1,6 @@
 <!-- locale: te -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: d5cfde52f38b965dcc8b763d05e7907dd09dc92eaa504c60d3e7956205a5f41f -->
+<!-- canonical-section-sha256: 5946325f28bfe1fecc1469f28735cf75faa39d371f16851b54c48cccf11ebbc9 -->
 <!-- source-title: Article IX-C: Truthful Publication and High-Impact Publication Limits -->
 <!-- source-anchor: #article-ix-c-truthful-publication-and-high-impact-publication-limits -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,7 +34,7 @@
   - ప్రచురణ [అధ్యాయం ఐదు](definitions/truth_and_publication.md#defa-i4-good-faith)లోని *సద్భావన* ప్రమాణాన్ని పాటించాలి.
   - గుర్తించగలిగే **రూపసాదృశ్యం** — స్వరం, విశ్వసనీయంగా ఆపాదించిన కృత్రిమ చిత్రణ సహా — **ఆర్టికల్ IX-A** (*రూపసాదృశ్యం మరియు ప్రతిష్ఠపై స్వాధికారము*) సాధారణ నియమాలకు, అక్కడి **వాస్తవ నివేదిక** మినహాయింపుకు లోబడి ఉంటుంది.
   - ఈ స్వేచ్ఛను వినియోగించేటప్పుడు అనిశ్చితి, పరిమితులు, సందర్భాన్ని ఖచ్చితంగా చూపించడం సహా జ్ఞానపరమైన సమగ్రతను కాపాడాలి.
-  - [ఇరవై నాలుగవ అధ్యాయం](core_24.000_incorporation.md) ద్వారా విలీనం చేసిన ఆమోదిత అమలు పాఠ్యంలోని పారదర్శకత, సమగ్రత అంచనాలకు అనుగుణంగా ఉండాలి.
+  - [ఇరవై మూడవ అధ్యాయం](core_22.000_incorporation.md) ద్వారా విలీనం చేసిన ఆమోదిత అమలు పాఠ్యంలోని పారదర్శకత, సమగ్రత అంచనాలకు అనుగుణంగా ఉండాలి.
   - ఊహించిన అంతర్గత స్థితులను వాస్తవాలుగా చూపకుండా, సంవేదనశీలులు పరిశీలనలు, సాక్ష్యాలు, సద్భావనతో చేసిన వ్యాఖ్యానాలను పంచుకోవచ్చు.
 - **పరిమితులు (సమూహీకృతం):** ఈ స్వేచ్ఛకు వెలుపల ప్రచురణ కింది పరిమితులకు లోబడి ఉంటుంది [ప్రచురణ మరియు అధిక ప్రభావ సమాచార మార్పిడి](definitions/truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · సత్యం మరియు జ్ఞాన సమగ్రత).
   - సత్యనిష్ఠ మరియు నిర్లక్ష్య ప్రవర్తన;

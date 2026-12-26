@@ -16,7 +16,7 @@
   - [§6 신뢰](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
   - [§7.1 제한 규율](core_02.000_values_principles.md#71-limitation-discipline), and
   - [제2장 §12.1.5 권리 충돌 절차](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
-- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)(*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (16.000 §5.1)(*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -44,7 +44,7 @@
 
 각 기관은 필요해지기 전에 독립 절차로 승인된 대응 규정을 공개해야 한다. 규정에는 조사 개시의 충분한 사실, 허용 조치와 각 승인자, 기한과 종결 시점, 피의자 통지와 이의 제기 방법, 혐의가 해소된 존재의 접근권·지위·기록 회복 방법을 명시한다. 한계 자체는 공개해야 한다. 비밀은 구체적 방법과 진행 중인 작전을 가릴 수 있으나 구속 규칙은 가릴 수 없다.
 
-- 규칙 밖에서 즉흥적으로 조치하지 않는다. 규정이 허용하지 않는 조치는 다음에 따른 긴급 조치로만 사용할 수 있다. [제6장 §8 및 제17장 §5.1](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) 조치는 필요한 최소한이어야 하고 가능하면 가역적이어야 하며 즉시 기록하고 독립적으로 검토해야 한다. 독립 승인이 없으면 자동 종료된다.
+- 규칙 밖에서 즉흥적으로 조치하지 않는다. 규정이 허용하지 않는 조치는 다음에 따른 긴급 조치로만 사용할 수 있다. [제6장 §8 및 제16장 §5.1](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) 조치는 필요한 최소한이어야 하고 가능하면 가역적이어야 하며 즉시 기록하고 독립적으로 검토해야 한다. 독립 승인이 없으면 자동 종료된다.
 
 - 비상사태는 규칙을 다시 쓰지 않는다. 규정 변경은 같은 독립 승인을 받아야 하며 장래에만 적용된다.
 

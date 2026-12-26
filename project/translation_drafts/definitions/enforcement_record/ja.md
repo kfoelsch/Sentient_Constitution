@@ -5,8 +5,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">トレース</span></strong></summary>
 
-- 正式な所管: [サブコア19-A §3.1 行動するか否か](../subcore_19.010_special_enforcement.md#enforcement-record) (26.000 §3.1) (*執行記録*)。
-- 上位根拠: **第XXIX条** (*検証済み違反後の正義*); [第十九章 §8 特別執行への付託](../core_19.000_enforcement.md#8-routing-to-special-enforcement) (19.000 §8)。
+- 正式な所管: [サブコア18-A §3.1 行動するか否か](../subcore_18.010_special_enforcement.md#enforcement-record) (26.000 §3.1) (*執行記録*)。
+- 上位根拠: **第XXIX条** (*検証済み違反後の正義*); [第十八章 §8 特別執行への付託](../core_17.000_enforcement.md#8-routing-to-special-enforcement) (18.000 §8)。
 - クラスター構成要素: なし。
 - 以下と併せて読む:
   - [フォーラム事件記録](forums_and_routing.md#defa25-forum-case-record)、
@@ -36,9 +36,9 @@
   - **対象外:**
     - 実施される結果および認定。これらは本案判断が定める;
     - [暫定保留](accountability_and_redress.md#defa-s112-interim-hold)。事実の検証中に権限を制限するもの; および
-    - 各措置の最低基準。[サブコア19-A](../subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement)が定める。これらは本項ではなく、それぞれの所管に属する。
-  - 異議申立ては執行記録や個別措置ではなく、その根拠となる資格記録に対して、[第十六章 §5.5 資格記録への異議](../core_16.000_forum.md#55-contests-of-standing-records)に従って行う。
-  - 規則は[サブコア19-A §3.1 行動するか否か](../subcore_19.010_special_enforcement.md#enforcement-record)に定める。本項が示すのは第3章における意味のみである。
+    - 各措置の最低基準。[サブコア18-A](../subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement)が定める。これらは本項ではなく、それぞれの所管に属する。
+  - 異議申立ては執行記録や個別措置ではなく、その根拠となる資格記録に対して、[第十五章 §5.5 資格記録への異議](../core_15.000_forum.md#55-contests-of-standing-records)に従って行う。
+  - 規則は[サブコア18-A §3.1 行動するか否か](../subcore_18.010_special_enforcement.md#enforcement-record)に定める。本項が示すのは第3章における意味のみである。
 <a id="enforcement-record-a"></a>
 - **測定と評価の方法**
   - **主要測定:** [説明責任測定ファミリー](apex_accountability_leg.md#measuring-accountability) — *報酬構造、市場支配力、説明責任は義務を実効的なものにしているか?*

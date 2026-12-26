@@ -12,7 +12,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">추적 경로</span></strong></summary>
 
-- 상위 근거: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [제17장 §5.1 — 긴급 조치와 지속의 입증 부담](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [기본 임시 입장](core_02.020_interaction_interpretation.md#default-interim-posture).
+- 상위 근거: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [제16장 §5.1 — 긴급 조치와 지속의 입증 부담](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [기본 임시 입장](core_02.020_interaction_interpretation.md#default-interim-posture).
 - 하위 규정: 지정된 이행 문서의 사고, 억제, 공개, 지속 및 사후 검토 절차.
 - 함께 읽기:
   - [적시성](definitions/apex_timeliness_leg.md#timeliness-constitutional);

@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
-<!-- canonical-section-sha256: f7e40a7efa6a7c5d849129fd7dd9d2cb868f90cfa8bf915da21bbeaa48895e23 -->
+<!-- canonical-section-sha256: 38380419e2acc79f173148473dc505e09a52c83e2a7f0c7be32a7d4199aab1d1 -->
 <!-- source-title: Article XXVIII: Standing and Participation Status -->
 <!-- source-anchor: #article-xxviii-standing-and-participation-status -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -41,7 +41,7 @@
 [Dos Finalidades Constitucionales](core_00.000_preamble.md#two-constitutional-aims)
 
 - Florecimiento: los seres sintientes pueden mantener y disputar la elegibilidad mediante vías válidas, plurales y auditables. Los registros, efectos y bloqueos no sustituyen dignidad, mínimos de derechos o condición de parte interesada. Las vías se basan en pruebas actuales, observables e impugnables, no solo en marca, escala o prestigio pasado. [P-S6.1](definitions/collective_choice_and_association.md#defp-s61-stakeholder)
-- Continuidad: la disciplina sigue siendo revisable, proporcionada y restaurable al corregirse. No debe convertirse en exclusión permanente de la voz constitucional básica, salvo la clasificación de conducta anticonstitucional del Capítulo Catorce y 20 §6.1, que retiene esa voz hasta restitución íntegra. [A3.11](definitions/standing.md#defa311-standing-lock) [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- Continuidad: la disciplina sigue siendo revisable, proporcionada y restaurable al corregirse. No debe convertirse en exclusión permanente de la voz constitucional básica, salvo la clasificación de conducta anticonstitucional del Capítulo Catorce y 20 §6.1, que retiene esa voz hasta restitución íntegra. [A3.11](definitions/standing.md#defa311-standing-lock) [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 
 [Tétrada Constitucional](core_00.000_preamble.md#constitutional-tetrad) · [enjuego material](core_00.000_preamble.md#material-stake)
 

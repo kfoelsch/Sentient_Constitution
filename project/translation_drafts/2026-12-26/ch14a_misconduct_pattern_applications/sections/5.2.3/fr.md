@@ -1,5 +1,5 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
 <!-- canonical-section-sha256: 68372b22ff952d5e2a0529f8c280d3ec1177e6449c4b0dc09ec9054ae4d327e0 -->
 <!-- source-title: 5.2.3 Personal Accountability and Non-Substitution -->
 <!-- source-anchor: #523-personal-accountability-and-non-substitution -->

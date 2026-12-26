@@ -43,11 +43,11 @@
 
 **예외와 공개 표시:**
 
-- **한정 예외:** 회피 규칙과 [제17장 §5 적시 해결, 중대성 등급과 지연 방지 규율](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)의 기간에 따라 다음 절차만 해당 절차에 한해 경로 간 기록을 볼 수 있다.
-  - 포섭이나 패턴 주장을 조사하는 [청렴 포럼](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums),
+- **한정 예외:** 회피 규칙과 [제16장 §5 적시 해결, 중대성 등급과 지연 방지 규율](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)의 기간에 따라 다음 절차만 해당 절차에 한해 경로 간 기록을 볼 수 있다.
+  - 포섭이나 패턴 주장을 조사하는 [청렴 포럼](core_15.000_forum_families_escalation_timeliness_support.md#35-integrity-forums),
   - [제14장](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)의 지정 검토,
   - [§5.4 회피 방지와 실질 권한](#54-anti-evasion-and-look-through-authority)에 따른 실질 통제 조사, 그리고
-  - [하위 본문 19-C 가정폭력과 강압적 통제](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control)에 따른 보호 명령, 분리 제한 또는 강압 통제 절차.
+  - [하위 본문 18-C 가정폭력과 강압적 통제](subcore_18.030_domestic_violence_and_coercive_control.md#subcore-18-c-domestic-violence-and-coercive-control)에 따른 보호 명령, 분리 제한 또는 강압 통제 절차.
 
-생존자의 위치, 연락처, 보호 절차 세부사항은 [하위 본문 19-D 폭력 위험에 처한 이들과 생존자 보호](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors)에 따라 봉인된다. [하위 본문 10-B §6.2 관련 지위 기록 상호 참조](subcore_10.020_standing_assessment.md#62-related-standing-record-cross-references)에 따른 연결 지위 기록 간 상호 참조는 남으며 이는 기록 연결이지 합성물이 아니다.
+생존자의 위치, 연락처, 보호 절차 세부사항은 [하위 본문 18-D 폭력 위험에 처한 이들과 생존자 보호](subcore_18.040_violence_risk_and_survivor_safeguards.md#subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors)에 따라 봉인된다. [하위 본문 10-B §6.2 관련 지위 기록 상호 참조](subcore_10.020_standing_assessment.md#62-related-standing-record-cross-references)에 따른 연결 지위 기록 간 상호 참조는 남으며 이는 기록 연결이지 합성물이 아니다.
 - **공개 LEQU 표시:** 위반 축과 기여 축 단계는 지성체의 일반 속성으로 공표하지 않는다. 지위 기록, 포럼 절차, 그 단계가 적법한 입력인 경로 결정자에게 하는 공개, 단계 5 이상 위반의 경우 [§3.3 위반 판단의 공개 통지](#33-public-notice-of-violation-findings)에 따른 사건 공지에 나타난다.

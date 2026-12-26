@@ -1,6 +1,6 @@
 <!-- locale: ur -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 976beb5453319106adfa4c5484696f8ff32ae44396848a804921225ccb3378ae -->
+<!-- canonical-section-sha256: 8dfda1ce0da23184c041c4c47ef145d1fc3acc65035a15f5511d88e80c674fcd -->
 <!-- source-title: 8.3 When the Facts May Support an Interim Hold -->
 <!-- source-anchor: #83-when-the-facts-may-support-an-interim-hold -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,6 +10,6 @@
 فارمیشن چیک سے ایسے حقائق سامنے آسکتے ہیں جو عبوری ہولڈ کی حمایت کرتے ہیں۔ وہ مندرجہ ذیل طور پر سنبھالے جاتے ہیں:
 
 - **حوالہ:** جہاں یہ حقائق مخصوص اور تصدیق شدہ ہیں، اور اس بات کا امکان زیادہ بناتے ہیں کہ ایک ہولڈر چارٹرڈ پارٹی کے بیان کردہ مقصد سے غلط ہم آہنگ ہے، چارٹرڈ پارٹی انہیں دائرہ اختیار کے ساتھ فورم پر بھیجتی ہے۔
-- **کون ہولڈ جاری کر سکتا ہے:** صرف وہی فورم جاری کر سکتا ہے۔ [عبوری ہولڈ](definitions/accountability_and_redress.md#defa-s113-interim-hold) کے تحت [17 §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)، اور یہ کسی بھی وقت احاطہ دفتر کے حامل کے لیے ایسا کر سکتا ہے اور نہ صرف تشکیل کے وقت۔
+- **کون ہولڈ جاری کر سکتا ہے:** صرف وہی فورم جاری کر سکتا ہے۔ [عبوری ہولڈ](definitions/accountability_and_redress.md#defa-s113-interim-hold) کے تحت [17 §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)، اور یہ کسی بھی وقت احاطہ دفتر کے حامل کے لیے ایسا کر سکتا ہے اور نہ صرف تشکیل کے وقت۔
 - **چارٹرڈ پارٹی کی کال نہیں:** چارٹرڈ پارٹی کسی کو دفتر سے باہر رکھنے کا خود فیصلہ نہیں کر سکتی، کیونکہ وہ اپنے ممبر کا فیصلہ خود کرے گی۔
-- **فورم کو کیا ضرورت ہے:** فورم صرف اس صورت میں ہولڈ جاری کر سکتا ہے جب حقائق مخصوص اور تصدیق شدہ ہوں، خطرہ حقیقی ہونے کا امکان زیادہ ہے، حقائق دوسروں کو شدید نقصان پہنچانے، یا کسی باڈی، فورم، یا سرٹیفیکیشن کی نگرانی کو شکست دینے کے خطرے کو ظاہر کرتے ہیں، جس کا انتظار نہیں کیا جا سکتا، اور ایک چھوٹا سا تحفظ کافی نہیں ہوگا۔ مکمل امتحان میں ہے۔ [17 §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
+- **فورم کو کیا ضرورت ہے:** فورم صرف اس صورت میں ہولڈ جاری کر سکتا ہے جب حقائق مخصوص اور تصدیق شدہ ہوں، خطرہ حقیقی ہونے کا امکان زیادہ ہے، حقائق دوسروں کو شدید نقصان پہنچانے، یا کسی باڈی، فورم، یا سرٹیفیکیشن کی نگرانی کو شکست دینے کے خطرے کو ظاہر کرتے ہیں، جس کا انتظار نہیں کیا جا سکتا، اور ایک چھوٹا سا تحفظ کافی نہیں ہوگا۔ مکمل امتحان میں ہے۔ [17 §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).

@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 8e4df3023a6b11572b8bb4f1ebae7a6d9a9b1df8069bb2e1ac745e2f057eb260 -->
+<!-- canonical-section-sha256: 333f7e89fabfcc80651f72faa493c9392e41775dc538bead434284a8b0014268 -->
 <!-- source-title: 9.3 Regular Review -->
 <!-- source-anchor: #93-regular-review -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -8,7 +8,7 @@
 #### 9.3 Revisión periódica
 
 La Parte constituida revisa su Carta de Sistema o Carta Institucional según un calendario y antes si algo sale mal:
-- **Frecuencia:** con la periodicidad que fije su clase conforme al [Capítulo 17 §5](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Periodicidad de revisión*).
+- **Frecuencia:** con la periodicidad que fije su clase conforme al [Capítulo 16 §5](core_15.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Periodicidad de revisión*).
 - **Motivos para adelantarla:**
   - ocurre un incidente material, es decir, un hecho o una serie de hechos relacionados cuyo daño real o probable es lo bastante importante como para cambiar los deberes aplicables ([Materialidad](definitions/materiality_and_scrutiny.md#defo-s16-materiality));
   - aumentan las dependencias;

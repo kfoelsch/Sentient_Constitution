@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 77b0b809e112e26ceb9f823c89818268b3ef9e450f6a0cca8a246be5fd80e108 -->
-<!-- canonical-section-sha256: 6b46b352c7c2cb40dd1c24ee227d3eaf77ad81c45e96a51411429b4af445e9db -->
+<!-- canonical-section-sha256: 3751be51ff1d61ca36dc4346efdb3cca6b6e6aafb287cd34e08e9852c7cbef99 -->
 <!-- source-title: 3.10 Creation Lock -->
 <!-- source-anchor: #310-creation-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,7 +34,7 @@
 
 - **是正条件：**
   - 完全な封じ込め資金と影響を受けた既存の者への救済が確保され、提供されている（[第13章§5.1 是正能力と資金](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding)）。
-  - 構造的安全と統治の欠陥が是正され、独立した[技術フォーラム領域](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)監査で検証される。さらに、
+  - 構造的安全と統治の欠陥が是正され、独立した[技術フォーラム領域](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)監査で検証される。さらに、
   - 独立した復権認定が再発リスクの実質的低下を確認する。
 - **不可欠性で解除しない:** 謝罪、時間の経過、資本、市場規模、技術的または経済的不可欠性の主張だけでは解除できない。
 - **段階的に:** 厳密に限定され独立監査された試験から回復を段階的に進め、その後に広い実体化権限を再開する。

@@ -1,6 +1,6 @@
 <!-- locale: bn -->
 <!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
-<!-- canonical-section-sha256: 2894ce29f6ba1af8559ba2777a3d2e3e457285bc300ee21c3a7fac5dfef4f7ea -->
+<!-- canonical-section-sha256: 8e5c957801dfd655e8970ccb4c458544ebe6264de6dd3ebe3311b0a4dfca626b -->
 <!-- source-title: Article XXVIII-D: Procedural Reviewability of Gated-Pathway Restrictions -->
 <!-- source-anchor: #article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions -->
 
@@ -9,7 +9,7 @@
 <summary><strong><span style="color: #2563eb;">সূত্র-অনুসরণ</span></strong></summary>
 
 - উৎসনীতি: দ্বিতীয় অধ্যায়ের [§7 স্বাধীনতা](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) এবং [§12.1.5 সর্বনিম্ন-নিয়ন্ত্রণমূলক, সময়সীমাবদ্ধ ও পর্যালোচনাযোগ্য সীমাবদ্ধতার নীতি](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)।
-- পরবর্তী প্রয়োগ: [একাদশ অধ্যায় §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) (*দক্ষতার সীমা ও ছাড়পত্র*); [সপ্তদশ অধ্যায় §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (17.000 §4) (*অন্তর্বর্তী সুরক্ষা*)।
+- পরবর্তী প্রয়োগ: [একাদশ অধ্যায় §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) (*দক্ষতার সীমা ও ছাড়পত্র*); [ষোড়শ অধ্যায় §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection) (16.000 §4) (*অন্তর্বর্তী সুরক্ষা*)।
 - একসঙ্গে পড়ুন: [অনুচ্ছেদ XXVIII-C](#article-xxviii-c-standing-forums-and-record-supervision) (*মর্যাদা ফোরাম ও নথি তদারকি*); [অনুচ্ছেদ XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*অবদান, দক্ষতার সীমা ও শর্তযুক্ত পথে যোগ্যতা*); [অনুচ্ছেদ XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*লঙ্ঘন ও মর্যাদা-অবরোধ*); **অনুচ্ছেদ XXIX-B** (*বিধিনিষেধের ন্যূনতম সীমা*)।
 </details>
 
@@ -30,7 +30,7 @@
 
 - **যাচাইকৃত লঙ্ঘনের পর মর্যাদা-অবরোধ:** লঙ্ঘন প্রমাণিত হওয়ার পর [মর্যাদা-অবরোধ](definitions/standing.md#defa311-standing-lock) ([অনুচ্ছেদ XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*লঙ্ঘন ও মর্যাদা-অবরোধ*));
 - **শাস্তিমূলক নয় এমন সক্ষমতার পরিবর্তন:** পুনঃপরীক্ষায় ব্যর্থতা বা ভূমিকার জন্য প্রাসঙ্গিক সক্ষমতার যাচাইকৃত পরিবর্তনের পর যোগ্যতার ছাড়পত্র সীমিত বা প্রত্যাহার, যেখানে কোনো অসদাচরণ নেই ([অনুচ্ছেদ XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*অবদান, দক্ষতার সীমা ও শর্তযুক্ত পথে যোগ্যতা*); [একাদশ অধ্যায় §3.2 দক্ষতার সীমা ও ছাড়পত্র](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances));
-- **সাময়িক অন্তর্বর্তী সুরক্ষা:** মামলা খোলা থাকা অবস্থায়, কোনো কিছু যাচাই হওয়ার আগে সাময়িক সুরক্ষামূলক সীমা ([সপ্তদশ অধ্যায় §4 অন্তর্বর্তী সুরক্ষা](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection)); কোনো নির্দিষ্ট সংবেদনশীল সত্তার শর্তযুক্ত পথ ব্যবহারের ক্ষেত্রে এর অর্থ [অন্তর্বর্তী স্থগিতাদেশ](definitions/accountability_and_redress.md#defa-s113-interim-hold), যা [সপ্তদশ অধ্যায় §4 নির্দিষ্ট সংবেদনশীল সত্তার পথে অন্তর্বর্তী স্থগিতাদেশ](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) অনুযায়ী হবে।
+- **সাময়িক অন্তর্বর্তী সুরক্ষা:** মামলা খোলা থাকা অবস্থায়, কোনো কিছু যাচাই হওয়ার আগে সাময়িক সুরক্ষামূলক সীমা ([ষোড়শ অধ্যায় §4 অন্তর্বর্তী সুরক্ষা](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection)); কোনো নির্দিষ্ট সংবেদনশীল সত্তার শর্তযুক্ত পথ ব্যবহারের ক্ষেত্রে এর অর্থ [অন্তর্বর্তী স্থগিতাদেশ](definitions/accountability_and_redress.md#defa-s113-interim-hold), যা [ষোড়শ অধ্যায় §4 নির্দিষ্ট সংবেদনশীল সত্তার পথে অন্তর্বর্তী স্থগিতাদেশ](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) অনুযায়ী হবে।
 
 প্রতিটি ক্ষেত্রে ব্যবস্থা [**সর্বনিম্ন-নিয়ন্ত্রণমূলক, সময়সীমাবদ্ধ ও পর্যালোচনাযোগ্য সীমাবদ্ধতার নীতি**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) প্রয়োগ করবে এবং:
 

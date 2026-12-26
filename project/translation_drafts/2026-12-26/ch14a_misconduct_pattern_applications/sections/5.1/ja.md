@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: b27a86fc531178d4cd0123f00bab898b5505d09382162dd3ea7af0913c936131 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 15869295d3775b173de2718cc24f993ff12980fe6c46dfc9a4e21a22434d9ce8 -->
 <!-- source-title: 5.1 Bribery and Improper Benefit Exchange -->
 <!-- source-anchor: #51-bribery-and-improper-benefit-exchange -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">追跡</span></strong></summary>
 
 - 上流：[§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale)（*基準一式*）、[§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation)（*違反軸段階7～9の指定*）、[§7](core_14.000_misconduct_designation.md#7-due-process-safeguards-remedy-and-prevention)（*適正手続の保障、救済および予防*）。
-- 公正性と統治の文脈：第14章の最終指定が主な利害なら公正性系統の経路は[第16章](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)（16.000）。統治権限、選定、管理者の正当性が実質的に歪む場合は[第20章](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship)（20.000）。
+- 公正性と統治の文脈：第14章の最終指定が主な利害なら公正性系統の経路は[第15章](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)（15.000）。統治権限、選定、管理者の正当性が実質的に歪む場合は[第19章](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship)（19.000）。
 - 併読：
   - **説明責任と監査：**
     - [説明責任](definitions/apex_accountability_leg.md#accountability)、
@@ -23,7 +23,7 @@
   - **公正と捕捉：**
     - [手続的公正](definitions/community_and_fairness.md#defp-s31-procedural-fairness)、および
     - [制度の取り込み](definitions/capture_and_resistance.md#defc-s102-system-capture)。
-- 実施の文脈：実質的に関係する場合、採択済みの[CJS-3.110 §6 — 公正性保証と強靱性運用](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations)の汚職・不当影響防止の監査可能性統制と、採択済みの**[CS-20.305 — 重要制度の管理](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)および[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)**（*資源配分と資金管理*）の誘因統治・資金管理統制。
+- 実施の文脈：実質的に関係する場合、採択済みの[CJS-3.110 §6 — 公正性保証と強靱性運用](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations)の汚職・不当影響防止の監査可能性統制と、採択済みの**[CS-19.305 — 重要制度の管理](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)および[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)**（*資源配分と資金管理*）の誘因統治・資金管理統制。
 
 </details>
 

@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 7f7c20e3d0ef7347849c5a797811d961187430a08048ea6ee704963ee5717fcd -->
+<!-- canonical-section-sha256: d168860d4e8d4a537b5b61ee8adf25f4e628a2ed47763e4dd818d7cba28af713 -->
 <!-- source-title: Article IX-B: Experiential and Derived Data Rights -->
 <!-- source-anchor: #article-ix-b-experiential-and-derived-data-rights -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -58,4 +58,4 @@ Todo uso, almacenamiento, transformación y divulgación de esos datos debe segu
 - los requisitos de clasificación de datos de **[Tipos de datos](subcore_04.010_data_types.md#subcore-4-a-data-types) / [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Tipos y tratamiento de la información*)**;
 - la proporcionalidad (**Capítulo Dos**, *Proceso de resolución de conflictos constitucionales*; y la implementación de gobernanza adoptada);
 - los deberes de veracidad en la publicación, atribución y preservación del contexto del **Artículo IX-C** (*Publicación veraz y límites a las publicaciones de alto impacto*) cuando los datos entren en la infoesfera;
-- las restricciones de auditabilidad y rendición de cuentas del texto de implementación adoptado y las reglas de incorporación del [Capítulo Veinticuatro](core_24.000_incorporation.md). 
+- las restricciones de auditabilidad y rendición de cuentas del texto de implementación adoptado y las reglas de incorporación del [Capítulo Veintitrés](core_22.000_incorporation.md). 

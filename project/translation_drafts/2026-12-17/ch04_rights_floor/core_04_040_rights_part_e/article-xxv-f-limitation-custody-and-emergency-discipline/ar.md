@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">التتبّع</span></strong></summary>
 
 - Upstream: Principles: [§7.1](core_02.000_values_principles.md#71-limitation-discipline) and [§12.1.3 التناسب](core_02.020_interaction_interpretation.md#1213-proportionality).
-- Read with: [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIX-B** (*Restriction Floors*), and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIX-B** (*Restriction Floors*), and **Chapter Sixteen §5.1** (*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -36,6 +36,6 @@
 
 - **الأهلية ليست حدودًا:** تنظم الأهلية وموانع الكفاءة وتصاريحها وأقفال الأهلية في XXVIII الوصول إلى المسارات المشروطة. عند ثبوت الخطر يجوز الفصل عن أماكن أو شبكات أو كائنات محددة وفق حدود الفصل الثاني عشر §4.1. لا يقيد سجل أو أثر أو قفل الأهلية أو الفصل بمفرده التنقل أو الهجرة أو الملاذ أو قابلية النقل أو الخروج أو حق عدم انعدام الجنسية. لا يجوز أن يصبح الفصل نفيًا عامًا أو رفضًا للملاذ أو انعدامًا للجنسية أو حبسًا أو انغلاقًا نظاميًا، أو أن يحل محل العدالة الفردية. لا يجيز القفل وحده السجن أو الاحتجاز أو تقييد الحرية، ويجوز الجمع بينهما إذا استوفى كل منهما شروطه في الفصل الثاني عشر §3.2 وهذه المادة. [حدود الفصل](core_12.000_violation_consequences.md#415-separation-limits) · [أقفال الأهلية العامة](core_12.000_violation_consequences.md#32-prevention--general-standing-locks)
 
-- **الطوارئ:** يخضع تقييد التنقل والهجرة والملاذ للفصل السابع عشر §5.1، بما في ذلك حدود الزمن والأساس الفردي والمراجعة المتناسبة والاستعادة. لا تكفي عبارات أمن الحدود أو القدرة الاستيعابية لتبرير قيد دائم. لا يستمر إلا بضرورة وتناسب مثبتين ومسجلين استقلالًا.
+- **الطوارئ:** يخضع تقييد التنقل والهجرة والملاذ للفصل السادس عشر §5.1، بما في ذلك حدود الزمن والأساس الفردي والمراجعة المتناسبة والاستعادة. لا تكفي عبارات أمن الحدود أو القدرة الاستيعابية لتبرير قيد دائم. لا يستمر إلا بضرورة وتناسب مثبتين ومسجلين استقلالًا.
 
 - **منع الإنكار غير المباشر:** تُقيّم الآليات البيروقراطية والإدارية وآليات تخصيص الموارد بأثرها الفعلي. لا يجوز التأخير لإرهاق المطالبين، أو الاعتماد للإقصاء خلافًا لعدم استبعاد الكائنات الواعية، أو إحالة المطالبين إلى خدمات غير مكافئة. [عدم استبعاد الكائنات الواعية](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)

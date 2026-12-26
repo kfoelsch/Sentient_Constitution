@@ -1,6 +1,6 @@
 <!-- locale: tr -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: f137d49408b79b7688e3483e8a4a6ea510d1f38833eccd71cc266a65d2303c89 -->
+<!-- canonical-section-sha256: a78db295297c040c126a2465e58e2616fbaa6988d852d7654b5adae0204d51aa -->
 <!-- source-title: Article XIV-B: Weighted Participation and Anti-Token Constraints -->
 <!-- source-anchor: #article-xiv-b-weighted-participation-and-anti-token-constraints -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,7 +34,7 @@ Bu Madde, katılım ağırlığının kapsamını, buna getirilen sınırları v
 
 - **Kapsam:** **Article X-B** (*Governance Participation and Voting Entitlement*) ile birlikte uygulanır. Bu Maddenin ağırlıklandırma kuralları:
   - **[Stakeholder Weight](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight)** geçerli kural olduğunda uygulanır: ilgili **sistem, kurum veya sınırlı karar alanı** için önceden yetkilendirilmiş **[Governance](definitions/governance_architecture.md#defa-s43-governance) yapıları, kuralları, yetki dağılımı ve süreçleri içinde** hakları önemli ölçüde etkileyen kararlar;
-  - **[Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)** bakımından etki, bağımlılık veya payla orantılı **oy ağırlıklarına** izin vermez (**Article X-B** (*Governance Participation and Voting Entitlement*); [**20 §6.1 Entitlement and eligibility**](core_20.000_governance.md#61-entitlement-and-eligibility)).
+  - **[Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)** bakımından etki, bağımlılık veya payla orantılı **oy ağırlıklarına** izin vermez (**Article X-B** (*Governance Participation and Voting Entitlement*); [**20 §6.1 Entitlement and eligibility**](core_18.000_governance.md#61-entitlement-and-eligibility)).
 - **Ağırlıklı katılım sınırlamaları:** Ağırlıklandırma şunları dikkate alabilir:
   - etki;
   - bağımlılık;

@@ -10,7 +10,7 @@ Borrador de traducción asistida por IA, sin revisar. Fuente inglesa `definition
 - Fuente ascendente: [Subcore 7-I §7.1 Quién es un influente principal](../../../../../../../subcore_07.090_public_disclosure_office.md#71-who-is-a-major-influencer) (S7-I §7.1), que establece los umbrales.
 - Fuentes descendentes:
   - [Subcore 7-I §7.2 El registro del influente principal](../../../../../../../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record) (S7-I §7.2); y
-  - [Subcore 17-D §4 Clases de conservación y respaldo físico](../../../../../../../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup), que incluye el registro del influente principal entre los Registros Esenciales.
+  - [Subcore 15-D §4 Clases de conservación y respaldo físico](../../../../../../../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup), que incluye el registro del influente principal entre los Registros Esenciales.
 - Componente del grupo: [Arquitectura de gobernanza, descentralización y concentración](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Leer junto con:
   - [Parte interesada](../../../../definitions/governance_architecture.md#defa-s46-interested-party),

@@ -1,6 +1,6 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: 654d625104f48fcc1582863af7b19510bde92053e9c358f00267159696ec3414 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: aa4d14eeda669d6f471cc715306523953a8bd05da0063c1a4e4852d7757adda3 -->
 <!-- source-title: 3.4.1 Opened-Remedy Precondition -->
 <!-- source-anchor: #341-opened-remedy-precondition -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,6 +19,6 @@
   - वित्त स्रोत; और
   - आरंभ तिथि।
 - **आवश्यक नहीं:** प्रतिकार की पूर्णता। खुला प्रतिकार अभिलेख आवश्यक है।
-- **लागू नहीं:** [अध्याय सत्रह §4 अंतरिम सुरक्षा](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) के अंतरिम सुरक्षा उपाय, जिनमें [अंतरिम रोक](definitions/accountability_and_redress.md#defa-s113-interim-hold) शामिल है, को खुला प्रतिकार अभिलेख नहीं चाहिए क्योंकि वह प्रतिबंध नहीं है।
-- <a id="341-special-locks-urgency-bridge"></a>**विशेष प्रतिबंध:** यह पूर्वशर्त [§4.5 विशेष प्रतिबंध](#45-special-locks) के विशेष प्रतिबंधों पर भी लागू है। जहाँ प्रतिकार अभिलेख की प्रतीक्षा गंभीर हानि का जोखिम हो, विशेष प्रतिबंध पहले लागू हो सकता है, पर उसी सत्यापित उल्लंघन निष्कर्ष का प्रतिकार अभिलेख **तत्पर समीक्षा अवधि** ([अध्याय सत्रह §5 समयबद्ध समाधान, सारभूतता स्तर और विलंब-रोधी अनुशासन](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)) में खुलना चाहिए। ऐसा न होने पर अगले प्रावधान के तहत प्रतिबंध दोषपूर्ण है। लागू करने का निर्णय उस हानि को दर्ज करता है जिसके लिए प्रतीक्षा संभव नहीं थी।
-- **दोषपूर्ण प्रतिबंध:** खुले प्रतिकार अभिलेख के बिना लगाया गया प्रतिबंध दोषपूर्ण है और [अध्याय सत्रह §5 समयबद्ध समाधान, सारभूतता स्तर और विलंब-रोधी अनुशासन](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) की श्रेणी अवधि में सुधारा जाए या अंतरिम सुरक्षा के दायरे तक सीमित किया जाए।
+- **लागू नहीं:** [अध्याय सोलह §4 अंतरिम सुरक्षा](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection) के अंतरिम सुरक्षा उपाय, जिनमें [अंतरिम रोक](definitions/accountability_and_redress.md#defa-s113-interim-hold) शामिल है, को खुला प्रतिकार अभिलेख नहीं चाहिए क्योंकि वह प्रतिबंध नहीं है।
+- <a id="341-special-locks-urgency-bridge"></a>**विशेष प्रतिबंध:** यह पूर्वशर्त [§4.5 विशेष प्रतिबंध](#45-special-locks) के विशेष प्रतिबंधों पर भी लागू है। जहाँ प्रतिकार अभिलेख की प्रतीक्षा गंभीर हानि का जोखिम हो, विशेष प्रतिबंध पहले लागू हो सकता है, पर उसी सत्यापित उल्लंघन निष्कर्ष का प्रतिकार अभिलेख **तत्पर समीक्षा अवधि** ([अध्याय सोलह §5 समयबद्ध समाधान, सारभूतता स्तर और विलंब-रोधी अनुशासन](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review)) में खुलना चाहिए। ऐसा न होने पर अगले प्रावधान के तहत प्रतिबंध दोषपूर्ण है। लागू करने का निर्णय उस हानि को दर्ज करता है जिसके लिए प्रतीक्षा संभव नहीं थी।
+- **दोषपूर्ण प्रतिबंध:** खुले प्रतिकार अभिलेख के बिना लगाया गया प्रतिबंध दोषपूर्ण है और [अध्याय सोलह §5 समयबद्ध समाधान, सारभूतता स्तर और विलंब-रोधी अनुशासन](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) की श्रेणी अवधि में सुधारा जाए या अंतरिम सुरक्षा के दायरे तक सीमित किया जाए।

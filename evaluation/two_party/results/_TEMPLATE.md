@@ -8,7 +8,7 @@
 - **Operator who compared:**
 - **Used OPERATOR_ROUTING.md gold labels?** yes / no
 
-**This file is not** Chapter Twenty-Two adoption, Chapter Twenty-Four incorporation, a Subcore 10-D standing record, or Chapter Eight certification. An AI-only pair is not a shared-stewardship showing.
+**This file is not** Chapter Twenty-One adoption, Chapter Twenty-Three incorporation, a Subcore 10-D standing record, or Chapter Eight certification. An AI-only pair is not a shared-stewardship showing.
 
 ---
 

@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: adc92ecda4488d2f31f86d453e3fd152bede3bf14b1000eeec0316a7c9e59eef -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: e3feb57f902168b55492f668a8c7cba3f0f29dbfdfeeedda1929eeadaa97bf85 -->
 <!-- source-title: 8.4 Custody Is Not Delay, and Custody Is Not Ownership -->
 <!-- source-anchor: #84-custody-is-not-delay-and-custody-is-not-ownership -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 অবস্থান নথির হেফাজত ও তা নিয়ে বিরোধ এভাবে পরিচালিত হয়
 
 - **পাঠান, অপেক্ষা নয়:** কে নথি রাখবেন বা কাজ করবেন অস্পষ্ট হলে নির্দিষ্ট বা স্বাধীন কর্তৃপক্ষের কাছে পাঠান। প্রশ্ন মেটার জন্য আগে অপেক্ষা করবেন না।
-- **বিলম্ব নয়:** [সপ্তদশ অধ্যায় §5 সময়মতো নিষ্পত্তি, গুরুত্বের স্তর ও বিলম্বরোধী শৃঙ্খলা](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) ও [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*সময়মতো নিষ্পত্তি ও বিলম্ববিরোধী সীমা*)-এর শ্রেণিভিত্তিক সময়সীমা পেরিয়ে নথি খোলা, বন্ধ বা অসংশোধিত রাখতে নিচের তিনটির কোনোটিই ব্যবহার করা যাবে না।
+- **বিলম্ব নয়:** [ষোড়শ অধ্যায় §5 সময়মতো নিষ্পত্তি, গুরুত্বের স্তর ও বিলম্বরোধী শৃঙ্খলা](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) ও [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*সময়মতো নিষ্পত্তি ও বিলম্ববিরোধী সীমা*)-এর শ্রেণিভিত্তিক সময়সীমা পেরিয়ে নথি খোলা, বন্ধ বা অসংশোধিত রাখতে নিচের তিনটির কোনোটিই ব্যবহার করা যাবে না।
   - **হেফাজত বিরোধ:** কে নথি রাখেন তা নিয়ে বিরোধ;
   - **অনুপলব্ধ নথিকারক:** আগের নথিকারকের সঙ্গে যোগাযোগ সম্ভব নয়; অথবা
   - **নামহীন আসন:** নথি খোলার কর্তৃপক্ষ, হেফাজতকারী বা চ্যালেঞ্জ আসনের নাম নেই, কারণ সনদ তা বাদ দিয়েছে ([§7.7 ব্যবস্থা বা প্রতিষ্ঠানের সনদে আসনের নাম না থাকলে](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)) বা কোনো সনদ প্রযোজ্য নয় ([§7.8 কোনো ব্যবস্থা বা প্রতিষ্ঠানের সনদ নথিতে প্রযোজ্য না হলে](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record))।

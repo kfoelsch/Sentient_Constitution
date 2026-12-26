@@ -5,7 +5,7 @@
 <details>
 <summary><strong>ที่มา</strong></summary>
 
-- แหล่งอ้างอิงหลักคือ [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5)
+- แหล่งอ้างอิงหลักคือ [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5)
 - ไม่มีองค์ประกอบของคลัสเตอร์
 - อ่านร่วมกับ [Tier Window](../timing_and_urgency.md#defc-i41-tier-window) และ [Intake Target](../timing_and_urgency.md#defc-i24-intake-target)
 
@@ -25,7 +25,7 @@
     - การทบทวนมาตรการที่มีผลอยู่ การรับเรื่อง และการแจ้ง ซึ่งข้อความเจ้าของหน้าที่กำหนดกรอบเวลาไว้โดยเฉพาะ
     - หน้าที่จัดทำบันทึกการกระทำ “ณ เวลาที่กระทำ” ซึ่งใช้ [Chapter Two §15.4 Document at Action](../core_02.040_stewardship_capacity_principles.md#154-document-at-action) เป็นค่าเริ่มต้นด้านการออกแบบบันทึก ไม่ใช่กรอบเวลา
   - **ขึ้นอยู่กับ:** ไม่มี
-  - ระดับ กรอบเวลา และวินัยป้องกันความล่าช้าระบุไว้ใน [Chapter Seventeen §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) รายการนี้อธิบายความหมายใน Chapter Three เท่านั้น
+  - ระดับ กรอบเวลา และวินัยป้องกันความล่าช้าระบุไว้ใน [Chapter Sixteen §5](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) รายการนี้อธิบายความหมายใน Chapter Three เท่านั้น
 
 <a id="promptly-a"></a>
 - **การวัดและประเมิน**

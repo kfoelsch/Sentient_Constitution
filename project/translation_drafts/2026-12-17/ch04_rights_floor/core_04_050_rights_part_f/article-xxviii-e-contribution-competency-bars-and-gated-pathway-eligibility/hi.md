@@ -14,7 +14,7 @@
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation)
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)
 - [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
-- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Nineteen §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - [Subcore 10-B](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) · [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) · XXVIII-F
 
 </details>
@@ -43,7 +43,7 @@
 
 सामान्य भागीदारी, विश्वास की भूमिका, निगरानी, शासन मतदान या हितधारक भागीदारी की पात्रता प्रकाशित नियमों और वर्तमान जाँच योग्य साक्ष्य पर हो, केवल प्रतिष्ठा, आकार या पुरानी प्रसिद्धि पर नहीं। [§](definitions/community_and_fairness.md#defp-i10-ordinary-participation)
 
-- शासन मतदान सहित सामान्य भागीदारी उन सभी के लिए खुली है जो प्रकाशित नियम पूरा करते हैं और सक्रिय ताले से नहीं रोके गए हैं। नियम अध्याय दस के अनुसार, निरंतर लेखापरीक्षण योग्य और वर्तमान साक्ष्य के साथ अद्यतन हों। [§6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- शासन मतदान सहित सामान्य भागीदारी उन सभी के लिए खुली है जो प्रकाशित नियम पूरा करते हैं और सक्रिय ताले से नहीं रोके गए हैं। नियम अध्याय दस के अनुसार, निरंतर लेखापरीक्षण योग्य और वर्तमान साक्ष्य के साथ अद्यतन हों। [§6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - सत्यापित योगदान 10-B §4 के अनुसार योगदान अक्ष पर केवल सकारात्मक योगदान प्रकृति के रूप में अलग दर्ज हों। वे स्वीकृति या विश्वास की भूमिका में सहायक हो सकते हैं, पर अनसुलझी हानि को मिटा, संतुलित, औसत से घटा या बदल नहीं सकते। पुनर्मूल्यांकन में सीमित भूमिका XXVIII-F में है। [10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) [§](definitions/standing.md#defa34-contribution-nature) [§4.4](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) [XXVIII-F](#article-xxviii-f-violations-and-standing-locks)
 
 कुछ विश्वास या जोखिम वाली भूमिकाओं के लिए अध्याय ग्यारह §3.2 के अनुसार सिद्ध कौशल चाहिए। [§3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)

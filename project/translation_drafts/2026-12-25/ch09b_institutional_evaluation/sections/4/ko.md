@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 7f665ed36c7dac273d11a814461ee7debb2a77c7df98e6e1736f2f6a31491961 -->
-<!-- canonical-section-sha256: 52ae251c9894be3c3efe1a2a06b747a1d77828beddc2472c9b848f53408fa165 -->
+<!-- source-file-sha256: 6cb8f8dddc6ac7e990564b14b443487af3d736dd69a61c1f05da45344415d567 -->
+<!-- canonical-section-sha256: e692a2cc0171d94f2a5704d29ba7d055d1267adb7a0d8466e23061dc70d5ca35 -->
 <!-- source-title: 4. Whole-Institution Certification Evaluation -->
 <!-- source-anchor: #4-whole-institution-certification-evaluation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,7 +25,7 @@
 - 함께 읽기:
   - **CI-6.205 §3** (*권한 사슬과 위임 통제*) and **CI-6.205 §6** (*시스템 및 기관 헌장 내용, 검토 및 설립 서식*);
   - **CI-4.215** (*자원 관리와 유인 건전성*);
-  - **CI-6.210** (*이해충돌 건전성, 포획 및 부패 방지*), **CI-4.205** (*투명성, 참여 및 접근 가능한 이의와 서비스 경로*), and **CI-19.210** (*구제 체계와 기관의 구제 역량*), 질문 8.
+  - **CI-6.210** (*이해충돌 건전성, 포획 및 부패 방지*), **CI-4.205** (*투명성, 참여 및 접근 가능한 이의와 서비스 경로*), and **CI-18.210** (*구제 체계와 기관의 구제 역량*), 질문 8.
 
 </details>
 

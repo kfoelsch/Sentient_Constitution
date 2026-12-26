@@ -1,6 +1,6 @@
 <!-- locale: pt -->
 <!-- source-file-sha256: 3040c5f0ddd783ee134dfdb4412189759d9653276fd314579ca0ce9de5eb8b03 -->
-<!-- canonical-section-sha256: 109c90f77e2380ae16344a654068f69b3eac3eea682bb89ba3c6c489dbbef5fd -->
+<!-- canonical-section-sha256: 57bdb30dbe3d1d5fa1330cb41795e63e51c8bfabf3a2e6741ba1b238bddc8042 -->
 <!-- source-title: 4. Remedy-System Durability and Parity -->
 <!-- source-anchor: #4-remedy-system-durability-and-parity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -16,7 +16,7 @@
 
 </details>
 
-<strong><span style="color: #2563eb;">Implementação:</span></strong> [Sistemas de reparação e capacidade institucional de reparação](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+<strong><span style="color: #2563eb;">Implementação:</span></strong> [Sistemas de reparação e capacidade institucional de reparação](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity).
 
 *Em termos simples: órgãos de reparação precisam de pessoal, dinheiro e independência reais, e a reparação deve receber pelo menos tanto financiamento quanto bloqueios e aplicação.*
 
@@ -48,11 +48,11 @@ Proteção infantil, fiscalização ambiental, administração de benefícios, s
 
 Esses sistemas devem cumprir os padrões abaixo, e cada órgão tem seu papel:
 
-- **Prazos:** os marcos por nível e as janelas de etapa de [Capítulo Dezessete §5 Resolução oportuna, níveis de materialidade e disciplina ant atraso](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
-- **Capacidade e medição:** os padrões publicados de capacidade, medição e marcos sob [Domínios dos Fóruns Técnicos](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains). Os Fóruns Técnicos definem e mantêm esses padrões, sem comandar sistemas de reparação ou instituições.
-- **Quem responde pelo desempenho:** a responsabilidade por pessoal, financiamento, atrasos, sucessão e desempenho permanece na família de fóruns de [interesses primários](core_16.000_forum.md#4-default-venue-and-primary-stakes):
-  - normalmente fóruns [Institucional](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums); ou
-  - fóruns de [Integridade](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) quando captura, falha processual ou colapso de alinhamento do sistema é primário.
+- **Prazos:** os marcos por nível e as janelas de etapa de [Capítulo Dezesseis §5 Resolução oportuna, níveis de materialidade e disciplina ant atraso](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
+- **Capacidade e medição:** os padrões publicados de capacidade, medição e marcos sob [Domínios dos Fóruns Técnicos](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains). Os Fóruns Técnicos definem e mantêm esses padrões, sem comandar sistemas de reparação ou instituições.
+- **Quem responde pelo desempenho:** a responsabilidade por pessoal, financiamento, atrasos, sucessão e desempenho permanece na família de fóruns de [interesses primários](core_15.000_forum.md#4-default-venue-and-primary-stakes):
+  - normalmente fóruns [Institucional](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums); ou
+  - fóruns de [Integridade](core_15.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) quando captura, falha processual ou colapso de alinhamento do sistema é primário.
 
 Os seguintes casos violam esta regra quando previsivelmente anulam impugnação ou reparação:
 
@@ -64,7 +64,7 @@ Os seguintes casos violam esta regra quando previsivelmente anulam impugnação 
   - dependência de um único escritório frágil; ou
   - falhas crônicas de marcos.
 
-A nomeação insuficiente dos colegiados de **Integridade**, **Constitucionais** ou de **Meio Ambiente**, ou dos colegiados de **Domínios de Fóruns Técnicos** que julgam a situação de senciência, é falha de durabilidade segundo esta seção, lida com [Capítulo Vinte §3.2.5 Requisito de Independência na Nomeação de Fóruns](core_20.000_governance.md#325-forum-appointment-independence-requirement).
+A nomeação insuficiente dos colegiados de **Integridade**, **Constitucionais** ou de **Meio Ambiente**, ou dos colegiados de **Domínios de Fóruns Técnicos** que julgam a situação de senciência, é falha de durabilidade segundo esta seção, lida com [Capítulo Dezenove §3.2.5 Requisito de Independência na Nomeação de Fóruns](core_18.000_governance.md#325-forum-appointment-independence-requirement).
 
 <a id="remedy-parity-funding-minimum"></a>
 **Mínimo de financiamento de paridade de reparação.** Para cada classe de sistema administrada pelo adotante:
@@ -74,7 +74,7 @@ A nomeação insuficiente dos colegiados de **Integridade**, **Constitucionais**
   - **Números públicos:** a proporção deve ser publicada com os números de alerta de [Capítulo Doze §3.4 Paridade de reparação e pré-condições do bloqueio](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions).
 - **Desvios e alerta:**
   - **Desvio da paridade:** um adotante que se afasta da paridade deve:
-    - registrar as razões conforme [Capítulo Vinte §5.1 Direção de Administração](core_20.000_governance.md#51-stewardship-direction); e
+    - registrar as razões conforme [Capítulo Dezenove §5.1 Direção de Administração](core_18.000_governance.md#51-stewardship-direction); e
     - mostrar no registro de integração que o início da reparação e a revisão da restauração ainda cumprem seus prazos por nível.
   - **Paridade e alerta permanecem distintos:**
     - a paridade orçamentária não desculpa um alerta acionado de [Capítulo Doze §3.4 Paridade de reparação e pré-condições do bloqueio](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions); e

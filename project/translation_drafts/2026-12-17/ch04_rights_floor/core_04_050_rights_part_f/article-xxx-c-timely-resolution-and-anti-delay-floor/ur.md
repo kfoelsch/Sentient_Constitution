@@ -12,7 +12,7 @@ status: AI-assisted draft; requires human review
 
 - ماخذ: بروقتی کی پیمائش کا خاندان (*بروقت حل اور تاخیر مخالف نظم بطور آئینی پیمائش*)؛ [باب اول §8.2 مکمل سلسلہ کیسے جڑتا ہے](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2) (*حیثیت، انضمام، اور فورم رابطہ کاری کا سلسلہ*)۔
 - اصول: باب دوم [§9.2 آئینی کارکردگی](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency)، [باب دوم §12.3 قابلِ اجتناب بوجھ میں کمی](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3)، اور [باب دوم §12.1.5 حقوق کے تصادم کا طریقۂ کار](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5)۔
-- ماتحت: [باب سترہ §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5)(*اہمیت کے درجے، سلسلہ وار سنگِ میل، اور تاخیر مخالف نظم*)؛ [باب سترہ §5.1 ہنگامی اقدامات اور جاری رکھنے کا بوجھ](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)(*ہنگامی روک تھام کے بعد بحالی-چیلنج کے معمول کے ادوار جیسی بیرونی حدود*)۔
+- ماتحت: [باب سولہ §5](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5)(*اہمیت کے درجے، سلسلہ وار سنگِ میل، اور تاخیر مخالف نظم*)؛ [باب سولہ §5.1 ہنگامی اقدامات اور جاری رکھنے کا بوجھ](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (16.000 §5.1)(*ہنگامی روک تھام کے بعد بحالی-چیلنج کے معمول کے ادوار جیسی بیرونی حدود*)۔
 - نگراں دروازہ (عملیاتی نہیں): اگلا قدم کارڈ: [تاخیر](implementation/STEWARD_ENTRY_DOORS.md#delay)۔
 +</details>
 +
@@ -28,7 +28,7 @@ status: AI-assisted draft; requires human review
 +
 +</details>
 +
-+<strong><span style="color: #2563eb;">نفاذ:</span></strong> [میٹرک رجسٹری اور رپورٹنگ درجہ بندی](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-5-metric-registry-and-reporting-taxonomy)۔
++<strong><span style="color: #2563eb;">نفاذ:</span></strong> [میٹرک رجسٹری اور رپورٹنگ درجہ بندی](corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-5-metric-registry-and-reporting-taxonomy)۔
 +
 +*سادہ الفاظ میں: آئینی مسائل کا حل ہم آہنگی اور بحالی کا نظام ہے—تیز، مؤثر، اور منصفانہ—نہ کہ ایسا گودام جہاں نقصان برسوں پڑا رہے۔ اہم تنازعات کو محدود اوقات میں وصولی، تصدیق، حیثیت کی پیمائش، انضمام، اور تلافی کے مراحل سے آگے بڑھنا چاہیے۔ تیزی سے آگے بڑھنا حقائق کی جانچ چھوڑنے، غلط فریق کو سزا دینے، نقصان سے ناموزوں حل دینے، یا چیلنج اور اپیل ختم کرنے کا جواز نہیں۔*
 +
@@ -43,7 +43,7 @@ status: AI-assisted draft; requires human review
 +    - غلط فریق کو سزا دینا؛
 +    - نقصان سے ناموزوں اصلاح پیش کرنا؛ یا
 +    - چیلنج اور اپیل روکنا۔
-+- **فورم اور سلسلے کی نگرانی:** **باب چودہ تا اکیس** کے ذریعے بھیجے گئے تنازعات کے لیے یہ امور، اس آرٹیکل کی بروقت، مؤثر اور منصفانہ کم از کم سطح کے تابع، [باب سترہ §5 بروقت حل، اہمیت کے درجے، اور تاخیر مخالف نظم](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) کے تابع ہیں:
++- **فورم اور سلسلے کی نگرانی:** **باب چودہ تا اکیس** کے ذریعے بھیجے گئے تنازعات کے لیے یہ امور، اس آرٹیکل کی بروقت، مؤثر اور منصفانہ کم از کم سطح کے تابع، [باب سولہ §5 بروقت حل، اہمیت کے درجے، اور تاخیر مخالف نظم](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) کے تابع ہیں:
 +  - اہمیت کے درجے کی درجہ بندی؛
 +  - سلسلے کے مرحلوں کے سنگِ میل؛
 +  - مربوط حل کی بیرونی حدود؛
@@ -51,7 +51,7 @@ status: AI-assisted draft; requires human review
 +  - تاخیر مخالف نظم۔
 +
 +  شعبہ جاتی مثالیں: [باب چودہ–اکیس کے اطلاقی نمونے](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes)۔
-+- **ہنگامی حالت کے بعد اطلاع اور چیلنج بحال کرنا:** جب ہنگامی حالت معمول کی اطلاع یا چیلنج کے حق کو روکے تو دونوں کو [**باب سترہ §5.1 ہنگامی اقدامات اور جاری رکھنے کا بوجھ**](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) کے تحت مقررہ اسی درجے کی مدت میں بحال کرنا لازم ہے۔ ان اوقات کے بعد پابندی جاری رکھنے کے لیے اس حصے کا مطلوبہ تحریری ثبوتِ ضرورت درکار ہے۔ یہ آرٹیکل ہنگامی مدت کو سست نہیں کرتا۔
++- **ہنگامی حالت کے بعد اطلاع اور چیلنج بحال کرنا:** جب ہنگامی حالت معمول کی اطلاع یا چیلنج کے حق کو روکے تو دونوں کو [**باب سولہ §5.1 ہنگامی اقدامات اور جاری رکھنے کا بوجھ**](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) کے تحت مقررہ اسی درجے کی مدت میں بحال کرنا لازم ہے۔ ان اوقات کے بعد پابندی جاری رکھنے کے لیے اس حصے کا مطلوبہ تحریری ثبوتِ ضرورت درکار ہے۔ یہ آرٹیکل ہنگامی مدت کو سست نہیں کرتا۔
 +
 +---
 +

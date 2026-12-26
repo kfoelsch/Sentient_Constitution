@@ -9,7 +9,7 @@
 <summary><strong><span style="color: #2563eb;">İz / kaynak bağlantısı</span></strong></summary>
 
 - Alt kaynaklar:
-  - [Chapter Twenty-Two §6 Procedural Test 2](../core_22.000_amendment_ratification.md#6-procedural-test-2--procedural-validity-and-publication-integrity) (22.000 §6) (*önerilen değişiklik*) ve [§3.2 Proposal, Hearing, and Comment Window](../core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (29.000 §3.2);
+  - [Chapter Twenty-One §6 Procedural Test 2](../core_20.000_amendment_ratification.md#6-procedural-test-2--procedural-validity-and-publication-integrity) (21.000 §6) (*önerilen değişiklik*) ve [§3.2 Proposal, Hearing, and Comment Window](../core_20.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (29.000 §3.2);
   - [Subcore 7-B §6 Timing, Response, and No Veto](../subcore_07.020_public_policy_office.md#6-timing-response-and-no-veto) (*karardan önce yayımlanan değerlendirme*); ve
   - kamuoyu yanıtından sonra önerilen bir [materially binding act](governance_architecture.md#defa-s33-materially-binding-act) hakkında karar veren diğer tüm süreçler.
 - Şunlarla birlikte okuyun:
@@ -32,7 +32,7 @@
       - **Eksiksiz:** Yayın şunları belirtir:
         - **Teklif ve değişiklikler:** Önerilen tam metin veya koşullar, teklifin kapsamı ve değiştirdiği hükümler ya da kurallar;
         - **Etki ve yanıt:** Muhtemelen kimlerin nasıl etkileneceği, beklenen etkiler, yanıt ve itiraz yolu; ve
-        - **Sürece özgü ekler:** Sürecin sahibi tarafından istenen ek unsurlar (değişiklik önerisinde [Chapter Twenty-Two §5 Burden of Justification and Public Traceability](../core_22.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability) kapsamındaki gerekçe dahil).
+        - **Sürece özgü ekler:** Sürecin sahibi tarafından istenen ek unsurlar (değişiklik önerisinde [Chapter Twenty-One §5 Burden of Justification and Public Traceability](../core_20.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability) kapsamındaki gerekçe dahil).
       - **Belirgin:** Etkilenen bir okuyucuya kendisi için neyin değişeceğini anlayıp somut itiraz ileri sürecek kadar ayrıntı vermelidir.
       - **Zamanında:** Karardan önce belirtilen yanıt dönemi kadar erken yayımlanmalıdır. Dönemi süreç sahibi belirler ve önem derecesine göre ölçeklendirir; dönem, süreç sahibinin veya [CJS-0.105 §4 Time-Window Names](../corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names) koyduğu asgari süreden kısa olamaz.
       - **Resmî kayıt yolunda:** Kararın dayanacağı [resmî kayıt yolunda](accountability_and_redress.md#defa-s117-record-integrity) yayımlanmalı ve [Record Integrity](accountability_and_redress.md#defa-s117-record-integrity) uyarınca saklanmalıdır; böylece neyin, ne zaman ve hangi ifadelerle önerildiği sonradan yeniden kurulabilir.
@@ -42,7 +42,7 @@
   - Özen düzeyi işlemin önemine göre ölçeklenir. Önemi düşük bir konu kısa bildirim ve kısa süre kullanabilir. Hiçbir ölçek, önemli ölçüde bağlayıcı işlem için tam metni, kayıtlı değişiklikleri veya yanıt yolunu ortadan kaldıramaz.
   - **Kapsam dışı:**
     - **Esas ve karar yetkisi:** Teklifin esas bakımından doğru olup olmadığı, kimin karar verebileceği ve yanıtlara nasıl ağırlık verileceği sürecin sahibinde kalır;
-    - **İlk acil durum önlemleri:** Acil önlemler kendi kurallarına tabidir ([Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)); ancak bunları sürdürme veya kalıcı hâle getirme kararı için Yayın Bütünlüğü tamamen uygulanır; ve
+    - **İlk acil durum önlemleri:** Acil önlemler kendi kurallarına tabidir ([Chapter Sixteen §5.1 Emergency Measures and Continuation Burden](../core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)); ancak bunları sürdürme veya kalıcı hâle getirme kararı için Yayın Bütünlüğü tamamen uygulanır; ve
     - **Koruma amacıyla saklanan bilgiler:** Gizlilik, güvenlik veya emniyet kuralları gereği saklanan malzeme gösterilmek yerine açıklanır; resmî kayıt görünümü için [Record Integrity](accountability_and_redress.md#defa-s117-record-integrity) bunu öngörür.
 <a id="publication-integrity-constitutional-a"></a>
 - **Ölçme ve değerlendirme**

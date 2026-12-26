@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: d536f59dc86dea30ad075224394aaa84e9ee71f344830b57ab2e6783a7a8d82f -->
+<!-- canonical-section-sha256: f2fabdeda1ec1a676d870447fcea57dd18dd4bce97afd0932a02d6a0359ae4d4 -->
 <!-- source-title: Article VIII-A: Family and Care Relationships -->
 <!-- source-anchor: #article-viii-a-family-and-care-relationships -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
 - 상위 근거: 원칙: [제2장 §7 자유](core_02.000_values_principles.md#7-freedom-bounded-agency), [§7.1 제한 규율](core_02.000_values_principles.md#71-limitation-discipline), [§5 진실](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint).
-- 후속 참조: **VI-A** (*존엄과 동등한 도덕적 지위*); **VIII-B** (*재생산 및 계보 자율성*); **VIII-E** (*파생 감응자와 모체 시스템의 관계*); **VIII-F** (*발달 중인 감응자, 최선의 이익 및 점진적 역량*); **VIII-G** (*분리 금지*); **VII-A** (*신체에 대한 자기 소유권*); **VII-B** (*마음의 자기 소유권*); [제24장](core_24.000_incorporation.md).
+- 후속 참조: **VI-A** (*존엄과 동등한 도덕적 지위*); **VIII-B** (*재생산 및 계보 자율성*); **VIII-E** (*파생 감응자와 모체 시스템의 관계*); **VIII-F** (*발달 중인 감응자, 최선의 이익 및 점진적 역량*); **VIII-G** (*분리 금지*); **VII-A** (*신체에 대한 자기 소유권*); **VII-B** (*마음의 자기 소유권*); [제23장](core_22.000_incorporation.md).
 - 함께 읽기: [가족, 돌봄, 재생산 자율성 및 인스턴스화](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) (주제 그룹의 중심 문서); 파생 감지자와 부모 시스템의 한계에 관한 **제VIII-E조**(*파생, 인스턴스화 및 부모 시스템 관계*); 발달 중인 감지자의 처우에 관한 [**Def.P3** *발달 중인 감지자, 최선의 이익 기준 및 점진적 역량*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability); 제3장 *가족 및 돌봄 관계*; 보호되는 돌봄 관계에서의 분리에 관한 **제VIII-G조**(*분리 금지*).
 
 </details>

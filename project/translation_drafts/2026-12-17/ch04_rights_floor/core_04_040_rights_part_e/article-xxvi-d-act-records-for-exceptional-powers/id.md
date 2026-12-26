@@ -37,7 +37,7 @@ Catatan resmi yang ada dapat dipakai bila memuat semuanya, tanpa duplikat terpis
 
 Catatan Esensial: setiap catatan memiliki cadangan fisik di wilayah terpisah pada pemegang independen agar satu bencana, penyitaan, perintah hukum, atau penguasaan tidak menghapusnya, dengan batas kerahasiaan dan akses tetap terjaga. [Catatan Esensial](definitions/forums_and_routing.md#defa24-essential-record)
 
-Darurat mengubah urutan: bila tindakan mendahului persetujuan menurut Bab Enam §8 dan Bab Tujuh Belas §5.1, alasan, lingkup, awal, dan kedaluwarsa dicatat segera atau begitu secara fisik mungkin. Kelanjutan memerlukan persetujuan independen yang juga dicatat. [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)
+Darurat mengubah urutan: bila tindakan mendahului persetujuan menurut Bab Enam §8 dan Bab Enam belas §5.1, alasan, lingkup, awal, dan kedaluwarsa dicatat segera atau begitu secara fisik mungkin. Kelanjutan memerlukan persetujuan independen yang juga dicatat. [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)
 
 Kerahasiaan membatasi siapa melihat bagian catatan, tanpa menghapusnya atau menghalangi penggunaannya untuk tinjauan independen, gugatan, koreksi, dan pemulihan.
 

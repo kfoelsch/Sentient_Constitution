@@ -1,6 +1,6 @@
 <!-- locale: ru -->
 <!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
-<!-- canonical-section-sha256: 2894ce29f6ba1af8559ba2777a3d2e3e457285bc300ee21c3a7fac5dfef4f7ea -->
+<!-- canonical-section-sha256: 8e5c957801dfd655e8970ccb4c458544ebe6264de6dd3ebe3311b0a4dfca626b -->
 <!-- source-title: Article XXVIII-D: Procedural Reviewability of Gated-Pathway Restrictions -->
 <!-- source-anchor: #article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <summary><strong><span style="color: #2563eb;">Связи</span></strong></summary>
 
 - Основополагающие принципы: [глава вторая §7 Свобода](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) и [глава вторая §12.1.5 Принцип наименее ограничительного, ограниченного по времени и подлежащего проверке ограничения](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
-- Последующие положения: [глава одиннадцатая §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) (*Критерии компетентности и допуски*); [глава семнадцатая §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (17.000 §4) (*Временная защита*).
+- Последующие положения: [глава одиннадцатая §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) (*Критерии компетентности и допуски*); [глава шестнадцатая §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection) (16.000 §4) (*Временная защита*).
 - Читать вместе со статьями: [Article XXVIII-C](#article-xxviii-c-standing-forums-and-record-supervision) (*Постоянные форумы и надзор за записями*); [Article XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Вклад, критерии компетентности и право на регулируемый путь*); [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*Нарушения и блокировки статуса*); **Article XXIX-B** (*Минимальные пределы ограничений*).
 </details>
 
@@ -31,7 +31,7 @@
 
 - **Блокировка статуса после подтверждённого нарушения:** [блокировка статуса](definitions/standing.md#defa311-standing-lock) после подтверждённого вывода о нарушении ([Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*Нарушения и блокировки статуса*));
 - **Изменение возможностей без дисциплинарного основания:** допуск по компетентности ограничивают или отзывают после неудачной повторной проверки либо подтверждённого изменения возможностей, значимых для роли, если неправомерных действий не было ([Article XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Вклад, критерии компетентности и право на регулируемый путь*); [глава одиннадцатая §3.2 Критерии компетентности и допуски](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances));
-- **Временная промежуточная защита:** временные защитные ограничения на период открытого дела до подтверждения каких-либо обстоятельств ([глава семнадцатая §4 Временная защита](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection)); применительно к использованию регулируемого пути названным разумным существом это означает [временное удержание](definitions/accountability_and_redress.md#defa-s113-interim-hold) по [главе семнадцатой §4 о временном удержании на пути названного разумного существа](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
+- **Временная промежуточная защита:** временные защитные ограничения на период открытого дела до подтверждения каких-либо обстоятельств ([глава шестнадцатая §4 Временная защита](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection)); применительно к использованию регулируемого пути названным разумным существом это означает [временное удержание](definitions/accountability_and_redress.md#defa-s113-interim-hold) по [главе семнадцатой §4 о временном удержании на пути названного разумного существа](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
 
 В каждом случае система должна применять [**Принцип наименее ограничительного, ограниченного по времени и подлежащего проверке ограничения**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) и должна:
 

@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 58ad0dd390c35a7f48584357beee2da372545bfc1829c8aabf43b3a0d17afe79 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: cc2ce7e0e9cfc4ffebaf0ecc5be1eccefb6eef9cba4f690f6198e70fbd1d6315 -->
 <!-- source-title: SUBCORE 14-A: ANTI-CONSTITUTIONAL MISCONDUCT — PATTERN APPLICATIONS AND CRITERIA ROUTING -->
 <!-- source-anchor: #subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@
 > - **স্থানান্তর নিষেধের নিয়ম:** উপমূলপাঠ 14-A চতুর্দশ অধ্যায়ের ACMD মানদণ্ড, সংযুক্তির নিয়ম বা যথাযথ প্রক্রিয়ার সুরক্ষা পুনর্বর্ণনা করে না। ফোরাম, ব্যবস্থা ও প্রতিষ্ঠানের কার্যপ্রণালি তাদের নিজস্ব অধ্যায়ে থাকে।
 >
 > **পূর্বসূত্র:** [চতুর্দশ অধ্যায়](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*নির্ধারণের মানদণ্ড ও সুরক্ষা*); যেখানে উল্লিখিত সেখানে উপমূলপাঠ 10-F-এর প্রশ্ন 3 শর্তাধীন পথের লকের দ্বিস্তর প্রতিফলন।
-> **পরবর্তী সূত্র:** চূড়ান্ত ACMD-এর পরে উপমূলপাঠ 10-F-এর অবস্থান-প্রভাব একীকরণ এবং ষোড়শ অধ্যায়ের ফোরামে পাঠানো ও সনদ।
+> **পরবর্তী সূত্র:** চূড়ান্ত ACMD-এর পরে উপমূলপাঠ 10-F-এর অবস্থান-প্রভাব একীকরণ এবং পঞ্চদশ অধ্যায়ের ফোরামে পাঠানো ও সনদ।
 
 </details>
 

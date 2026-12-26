@@ -1,6 +1,6 @@
 <!-- locale: ur -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: d2b1ade9f6042e16fe46f76c165f4e682f6c37174bf75702b603c39d8f08ae3f -->
+<!-- canonical-section-sha256: 8df27c644a0ba4fd6f66ce9220c4a87fceb28dbdd5f97cff461da51846a2732e -->
 <!-- source-title: Article XIV: Stakeholder System Participation, Representation, and Due Process -->
 <!-- source-anchor: #article-xiv-stakeholder-system-participation-representation-and-due-process -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -58,4 +58,4 @@
 - **جوابدہی:** حکومتی ادارے رسمی شرکت، نمائندگی کی کمی یا بامعنی اختیار کو ناکام بنانے والی عملی خرابیوں کے جواب دہ ہیں۔
 - **بروقتی:** شرکت، نمائندگی یا منصفانہ عمل کے حقوق متنازع ہوں تو بروقت تدارک سے۔
 
-**بنیادی ووٹ محفوظ ہے:** اس آرٹیکل کی شعبہ جاتی سطح اختیار دینے والی سطح کے مساوی وزن کے قواعد کی جگہ نہیں لیتی۔ آرٹیکل X-B · [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+**بنیادی ووٹ محفوظ ہے:** اس آرٹیکل کی شعبہ جاتی سطح اختیار دینے والی سطح کے مساوی وزن کے قواعد کی جگہ نہیں لیتی۔ آرٹیکل X-B · [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)

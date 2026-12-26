@@ -1,6 +1,6 @@
 <!-- locale: ur -->
 <!-- source-file-sha256: a21ef7070b1a46eb48e5e93895cafbffe813b077914593b6b1a5cb8d10877cb5 -->
-<!-- canonical-section-sha256: cda632e07756117ebce3988ec4fa0cea2b6f130b61dca56527b4c60adaaff0b5 -->
+<!-- canonical-section-sha256: 832eac9028d8191336496ea71c49a5e84bfdb7381d60ed36c015ad00af642868 -->
 <!-- source-title: Article XXIII-F: Inventions, Processes, and Functional Systems -->
 <!-- source-anchor: #article-xxiii-f-inventions-processes-and-functional-systems -->
 <!-- translation-status: AI-assisted, unreviewed -->

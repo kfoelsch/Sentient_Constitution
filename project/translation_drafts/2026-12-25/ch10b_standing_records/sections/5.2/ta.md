@@ -1,5 +1,5 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
 <!-- canonical-section-sha256: cb11a90b67d638caa210d35bece237767fbeda01642385d4c1e8023c260596eb -->
 <!-- source-title: 5.2 Violation Event Types -->
 <!-- source-anchor: #52-violation-event-types -->

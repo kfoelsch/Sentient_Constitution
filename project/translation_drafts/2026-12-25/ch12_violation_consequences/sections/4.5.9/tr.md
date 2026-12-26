@@ -1,6 +1,6 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: adca0d876c2ce84575a9e411b08130553e00aeecc761c97186b3814d6b0edb56 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: e8d2ee7292fc4cea95382a56ec08ee98e9460c166f3513efa126ce7c8ff28d4f -->
 <!-- source-title: 4.5.9 Risk Authority Standing Lock -->
 <!-- source-anchor: #459-risk-authority-standing-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,7 +25,7 @@ Tam koşullar [Alt Çekirdek 12-A — §3.9 Risk Yetkisi Statü Kısıtlaması](
 
 **Süre ve asla kapsamadıkları:**
 
-- **Süre:** kötü yönetilen riskle orantılı, riski taşıyanın sınıfınca belirlenir. [Bölüm On Yedi §5 Zamanında çözüm, maddilik düzeyleri ve gecikme karşıtı disiplin](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) içindeki sertifikasyon aralığının sınıfların ters sırasına göre beş katıdır, dolayısıyla A Sınıfı risk en uzun olan P Sınıfından beş aralık alır. Ağırlık, erişim ve uzunluk için iki katına kadar, Geri Döndürülemez Zarar için en az C Sınıfı süresi ve bildirim sonrası sürerse iki katı.
+- **Süre:** kötü yönetilen riskle orantılı, riski taşıyanın sınıfınca belirlenir. [Bölüm On altı §5 Zamanında çözüm, maddilik düzeyleri ve gecikme karşıtı disiplin](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) içindeki sertifikasyon aralığının sınıfların ters sırasına göre beş katıdır, dolayısıyla A Sınıfı risk en uzun olan P Sınıfından beş aralık alır. Ağırlık, erişim ve uzunluk için iki katına kadar, Geri Döndürülemez Zarar için en az C Sınıfı süresi ve bildirim sonrası sürerse iki katı.
 - **Erken hafifletme:** temel sürenin yarısından sonra kapalı konum bağımsız tespitle aşamalı açılabilir, ancak başarısızlık bildirim sonrası sürdüyse asla.
 - **Nasıl kaldırılır:** süre sonrası, giderim açılıp neden düzeltildiğinde, azaltılmış ölçekte sağlam risk yönetimi doğrulandığında ve bağımsız tespit riski maddi olarak azalmış bulduğunda aşamalı ve alan alan; yalnız süreyle asla.
 - **Asla şunlar için değil:** dürüst hata, esirgenen kapasite, özenle yönetilen açıklanmış ve rıza verilmiş risk, mizaç veya inanç, reddetme gücü olmadan seçim uygulama veya riski gündeme getirme.

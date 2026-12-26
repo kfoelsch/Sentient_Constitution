@@ -1,6 +1,6 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: 0001dd51af3c357b0519d7ab8810c05abf9dd7ea2016bd9f60feb22237e1f736 -->
-<!-- canonical-section-sha256: c8f416cdfffa156775194419425c8a46a0663a5011e4c07e8d0fef290103af2d -->
+<!-- source-file-sha256: f3344c49915409bdf5b707fb699b18cd45f1fc4891649dc50d2cf7f55a3c4f89 -->
+<!-- canonical-section-sha256: c043da3c4bafdf0913a479d69d62b15a5ff3038a75b0b85aa51b39710ec64bfc -->
 <!-- source-title: 4. The Eight Evaluation Items -->
 <!-- source-anchor: #4-the-eight-evaluation-items -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -75,13 +75,13 @@ Cada passagem de certificação avalia estes oito itens segundo [Subnúcleo 9-B 
        - permanecer livre de conflitos, captura e corrupção segundo **CI-6.210** (*Integridade contra conflitos, prevenção de captura e corrupção*);
        - ser aberta e acessível segundo **CI-4.205** (*Transparência, participação e vias acessíveis de contestação e serviço*);
        - usar corretamente recursos e incentivos segundo **CI-4.215** (*Custódia de recursos e integridade de incentivos*); e
-       - poder reparar danos segundo **CI-19.210** (*Sistemas de reparação e capacidade institucional de ressarcimento*).
+       - poder reparar danos segundo **CI-18.210** (*Sistemas de reparação e capacidade institucional de ressarcimento*).
      - **Seus próprios processos:** cada processo operado fora de qualquer sistema é monitorado conforme sua classe de monitoramento exige em [Subnúcleo 2-A Monitoramento de processos e controle estatístico de processos](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), e seus sinais foram investigados e corrigidos. Monitoramento exigido ausente ou informado incorretamente constitui uma constatação. Um processo dentro de um sistema é testado na certificação desse sistema segundo [Subnúcleo 8-B §4.5 Deveres para a classe do sistema](subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class).
      - **Seu fluxo de auditoria:** uma instituição de Classe A, B ou C mantém o fluxo automático ao Escritório de Auditoria Pública exigido por [Subnúcleo 7-G §4.2 Informação automática de auditoria](subcore_07.070_public_audit_office.md#42-automatic-audit-information), completo e sem filtragem.
-     - **Seus deveres de custódia:** quando a instituição é Guardião de Sistema Crítico segundo [§6 Classificação como guardião](#6-classification-as-steward), cumpre na prática os deveres de [CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Custódia de sistemas críticos*) no seu [nível de custódia](#7-stewardship-criticality-levels). Uma instituição que satisfaz o teste de guardião e não se trata como tal constitui uma constatação.
+     - **Seus deveres de custódia:** quando a instituição é Guardião de Sistema Crítico segundo [§6 Classificação como guardião](#6-classification-as-steward), cumpre na prática os deveres de [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*Custódia de sistemas críticos*) no seu [nível de custódia](#7-stewardship-criticality-levels). Uma instituição que satisfaz o teste de guardião e não se trata como tal constitui uma constatação.
    - **Vias que funcionam:**
      - Para os deveres do texto institucional, o teste pergunta se as vias de supervisão, responsabilização, participação e tempestividade existem, podem ser usadas de fato e respondem nos prazos declarados pela instituição.
-     - Esses prazos não podem superar o prazo mínimo da classe institucional ([Artigo XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Resolução oportuna e piso contra atrasos*) e as metas do nível correspondente em [Subnúcleo 17-B §3 Metas por etapa e limites máximos](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)). Um prazo declarado maior constitui por si só uma constatação.
+     - Esses prazos não podem superar o prazo mínimo da classe institucional ([Artigo XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Resolução oportuna e piso contra atrasos*) e as metas do nível correspondente em [Subnúcleo 16-B §3 Metas por etapa e limites máximos](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)). Um prazo declarado maior constitui por si só uma constatação.
      - Uma via apenas no papel, uma inacessível e uma sem resposta em tempo hábil constituem, cada uma, uma constatação.
    - Os deveres permanecem nesses textos e são citados sem repetição. Um fato encontrado nos itens 3 a 5 não é encontrado novamente aqui.
 

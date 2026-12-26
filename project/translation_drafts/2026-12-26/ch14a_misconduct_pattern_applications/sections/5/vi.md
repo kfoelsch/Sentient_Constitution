@@ -1,5 +1,5 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
 <!-- canonical-section-sha256: 40406aaa803c04e5ba40aaa36ad0b9d5ea80fa342b7d939adf7dd83ebc2e7bbc -->
 <!-- source-title: 5. Corrupting and Commanding Duty-Holders -->
 <!-- source-anchor: #5-corrupting-and-commanding-duty-holders -->

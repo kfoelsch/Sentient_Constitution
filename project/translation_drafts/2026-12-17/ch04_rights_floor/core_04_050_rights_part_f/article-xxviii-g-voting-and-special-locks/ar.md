@@ -1,6 +1,6 @@
 <!-- locale: ar -->
 <!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
-<!-- canonical-section-sha256: d6c934517e021eca4d29e18f06adc0147ba1749c64ed4f54ca6be9e1b17638b3 -->
+<!-- canonical-section-sha256: 5ce6bd863f6332c59399b9d0b15490d4dc7b3077623b66ace5f59d4c2803efcb -->
 <!-- source-title: Article XXVIII-G: Voting and Special Locks -->
 <!-- source-anchor: #article-xxviii-g-voting-and-special-locks -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">التتبع</span></strong></summary>
 
 - [Chapter Two §7](core_02.000_values_principles.md#7-freedom-bounded-agency) · [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
-- [Chapter Twelve §4.5](core_12.000_violation_consequences.md#45-special-locks) · [Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- [Chapter Twelve §4.5](core_12.000_violation_consequences.md#45-special-locks) · [Chapter Nineteen §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) · XXVIII-F · X-B
 
 </details>
@@ -33,7 +33,7 @@
 - يؤثر القيد في المسار المحدد فقط. تصويت الحوكمة يجيز سلطة الحكم عبر آلية الشرعية. مشاركة أصحاب المصلحة هي التصويت المرجح والاختيار الملزم داخل نظام أو مؤسسة أو مجال مأذون به. لا يزيل أي قيد المسار الآخر بذاته، ولا يمحو قيد المشاركة صفة صاحب المصلحة. [§](definitions/collective_choice_and_association.md#defp-s61-stakeholder)
 - تقييد المشاركة في إجازة سلطة الحكم يتطلب نتيجة متحققة عن سلوك الكائن نفسه بإجراء عادل، لا عن انتمائه لجماعة. ويجب أن يراعي الضرورة والتناسب ويقتصر على فئة المخالفة المحددة ويتيح مسار استعادة حقيقياً. [§](definitions/community_and_fairness.md#defp-s31-procedural-fairness)
   - لا يجوز أن تحرم القيود الصوت السياسي طويلاً في الاختيار الدستوري الأساسي. فئات السلوك الخاطئ الواسعة والأنماط المرتبطة بالخصائص المحمية أو بدائلها المادية غير ممتثلة.
-  - الاستثناء الوحيد هو التصنيف النهائي لسوء السلوك المناهض للدستور في الفصل الرابع عشر، المخصص لأشد الهجمات المتحققة. يحجب التصويت الأساسي حتى التعويض الكامل. ليس قيد أهلية وضماناته في الفصل العشرين §6.1. [XIV](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) [§6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+  - الاستثناء الوحيد هو التصنيف النهائي لسوء السلوك المناهض للدستور في الفصل الرابع عشر، المخصص لأشد الهجمات المتحققة. يحجب التصويت الأساسي حتى التعويض الكامل. ليس قيد أهلية وضماناته في الفصل التاسع عشر §6.1. [XIV](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) [§6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - تحمي القيود الخاصة السلامة الدستورية والمؤسسية والمناصب ذات الثقة غير المتماثلة أو السلطة الكبيرة على الآخرين. تركها للتقدير أو رفعها بالاعتذار أو السداد أو السمعة أو عدم إمكان الاستبدال يدعو إلى الاستحواذ أو تكرار الضرر. [§4.5](core_12.000_violation_consequences.md#45-special-locks)
   - القائمة المغلقة ذات القيود العشرة في الفصل الثاني عشر §4.5 وحدها إلزامية. يتطلب كل قيد نتيجة متحققة محددة أو أمراً نهائياً، لا اتهاماً أو خطأ حسن النية أو حجزاً مؤقتاً.
   - يحدد كل قيد السلطة أو المسار الذي يغلقه وما يبقيه مفتوحاً، ويشمل الكيانات الصورية أو الوكلاء أو الخلفاء حيث ينص على ذلك. لا يمنع الوصول الضروري للبقاء أو الشهادة والدفاع المعتادين أو الأجور والأصول الشخصية أو الطعن والجبر اللذين يوجبهما الدستور.

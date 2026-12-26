@@ -1,6 +1,6 @@
 <!-- locale: zh -->
 <!-- source-file-sha256: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 -->
-<!-- canonical-section-sha256: a24e780bd8be26a6f1802d3c1b9e0e19196d26b4d1e6a4731b3a2105552dd8f3 -->
+<!-- canonical-section-sha256: 6a5d4b6cb9fc184905dc69369937e79a89dfff15c7b5628397d5f6334d89e602 -->
 <!-- source-title: Article XXXII-B: Periodic Revalidation and Transparent Change -->
 <!-- source-anchor: #article-xxxii-b-periodic-revalidation-and-transparent-change -->
 
@@ -30,5 +30,5 @@
 - **Article XXVI** (*武力使用、军事权力与自主强制系统*);
 - **Article XXVII** (*安全、情报、隐秘权力与反间谍*); and
 - **Article XXVIII** (*地位与参与*).
-- **Material-change record:** 重大变更必须有记录，载明公开理由、预期影响，以及在适用时与第二十一至第二十三章的相容性。
-- **Anti-bypass:** Under the [**Constitutional No-Bypass Principle**](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle), 根据宪法禁止绕行原则，不得利用变更绕过权利底线最低要求或合法修改宪法的规则；不得通过紧急、实施或托管机制输送实质性变更。这包括以有感知者为中心的教育权和平等基本权利、教育机会平等与禁止歧视的保障，以及在适用时第二十一至第二十三章的修正和批准规则。
+- **Material-change record:** 重大变更必须有记录，载明公开理由、预期影响，以及在适用时与第二十一至第二十二章的相容性。
+- **Anti-bypass:** Under the [**Constitutional No-Bypass Principle**](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle), 根据宪法禁止绕行原则，不得利用变更绕过权利底线最低要求或合法修改宪法的规则；不得通过紧急、实施或托管机制输送实质性变更。这包括以有感知者为中心的教育权和平等基本权利、教育机会平等与禁止歧视的保障，以及在适用时第二十一至第二十二章的修正和批准规则。

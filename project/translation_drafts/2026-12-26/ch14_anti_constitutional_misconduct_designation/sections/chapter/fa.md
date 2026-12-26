@@ -1,6 +1,6 @@
 <!-- locale: fa -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 232b7ca4d1afea00067bc09d43ba4806e55cad62726a8f9f992fbdfdb0082717 -->
+<!-- canonical-section-sha256: 584786a719f7dc30eeee5205240485c1031e3cdfb92135ba60834f2095681537 -->
 <!-- source-title: CHAPTER FOURTEEN: ANTI-CONSTITUTIONAL MISCONDUCT DESIGNATION -->
 <!-- source-anchor: #chapter-fourteen-anti-constitutional-misconduct-designation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,10 +15,10 @@
 > - **مرز سنجش:** تنها فصل دهم جایگاه عددی اثر را بر مقیاس تناسبی یکپارچه LEQU تعیین می‌کند. این فصل آن سنجش را جایگزین یا تغییر **نمی‌دهد**.
 > - **قاعده منع جابه‌جایی:** فصل چهاردهم فهرست الگوهای زیربخش 14-A، قفل‌های جایگاه فصل دهم یا قواعد اعتبار مسیر تغییر در فصل‌های بیست‌ویکم تا بیست‌وسوم را تکرار نمی‌کند.
 >
-> سوءرفتار ضد قانون اساسی (ACM) در **جایگاه ۷، ۸ یا ۹**، **تصرف در چهارگانه** در مقیاس بزرگ است — همراه با [هدف تداوم](core_00.000_preamble.md#continuity) ذیل [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims) خوانده شود. تعامل‌های اعتبار مسیر تغییر در [فصل‌های بیست‌ویکم تا بیست‌وسوم](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) ادامه دارد و محدودیت‌های عدالت در [فصل چهارم بخش F](core_04.050_rights_part_f.md) باقی می‌ماند.
+> سوءرفتار ضد قانون اساسی (ACM) در **جایگاه ۷، ۸ یا ۹**، **تصرف در چهارگانه** در مقیاس بزرگ است — همراه با [هدف تداوم](core_00.000_preamble.md#continuity) ذیل [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims) خوانده شود. تعامل‌های اعتبار مسیر تغییر در [فصل‌های بیست‌ویکم تا بیست‌وسوم](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) ادامه دارد و محدودیت‌های عدالت در [فصل چهارم بخش F](core_04.050_rights_part_f.md) باقی می‌ماند.
 >
 > **متن بالادست:** سنجش جایگاه در فصل دهم؛ ارجاع تعیین در فصل دهم.
-> **متن پایین‌دست:** [زیربخش 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) (*کاربرد الگوها*)؛ قفل اعتماد و یکپارچه‌سازی اثر جایگاه پس از ACMD نهایی در فصل شانزدهم؛ ارجاع مجمع در فصل شانزدهم؛ پیامدهای مشروعیت حکمرانی در فصل بیستم.
+> **متن پایین‌دست:** [زیربخش 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) (*کاربرد الگوها*)؛ قفل اعتماد و یکپارچه‌سازی اثر جایگاه پس از ACMD نهایی در فصل پانزدهم؛ ارجاع مجمع در فصل پانزدهم؛ پیامدهای مشروعیت حکمرانی در فصل نوزدهم.
 
 </details>
 
@@ -35,9 +35,9 @@
 > - **فصل دوازدهم:** برای هر نقض تأییدشده جبران و اصلاح، قفل‌های پیشگیری و بیان داوطلبانه پاسخ‌گویی عمومی را فراهم می‌کند ([§۳.۱ جبران و اصلاح](core_12.000_violation_consequences.md#31-remedy-and-correction)، [§3.2 پیشگیری — قفل‌های عمومی جایگاه](core_12.000_violation_consequences.md#32-prevention--general-standing-locks)، [§3.3 بیان داوطلبانه پاسخگویی عمومی](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression)). **بخش 7.1**، **بخش 7.2** (از جمله حبس در صورت الزام) و **بخش 7.3** در اینجا تنها لایه ACMD را بر آن قواعد می‌افزایند.
 > - **زیربخش‌های 3-A تا 3-C:** انضباط سابقه، نگهداری، ردیابی‌پذیری و راستی‌آزمایی شواهد اینجا را فراهم می‌کنند.
 > - **فصل دوم:** اصول مربوط به اختیار اضطراری، ضرورت، تمرکز و تصرف نظام را فراهم می‌کند.
-> - **فصل شانزدهم:** ارجاع مجمع، ارجاع پیش‌فرض به خانواده درستکاری، انتقال و انضباط گواهی را فراهم می‌کند.
+> - **فصل پانزدهم:** ارجاع مجمع، ارجاع پیش‌فرض به خانواده درستکاری، انتقال و انضباط گواهی را فراهم می‌کند.
 > - **فصل چهارم:** کف حقوق، الزامات مشترک **ماده XXIX-B** (*کف محدودیت‌ها*)، **مهار برای حفاظت از دیگران** و انضباط بازبینی، انضباط زمان‌بندی جبران در **ماده XXX-C** (*کف حل‌وفصل به‌موقع و منع تأخیر*) و تضمین‌های بازبینی و انتشار در **ماده XXIX-A** (*هدف و دامنه عدالت*) را فراهم می‌کند.
-> - **فصل بیستم:** پیامدهای مشروعیت حکمرانی مرتبط با تعیین نهایی فصل چهاردهم را فراهم می‌کند.
+> - **فصل نوزدهم:** پیامدهای مشروعیت حکمرانی مرتبط با تعیین نهایی فصل چهاردهم را فراهم می‌کند.
 > - **فصل‌های بیست‌ویکم تا بیست‌وسوم:** اعتبار مسیر تغییر، ارجاع، قواعد رویه و نگهداری را فراهم می‌کنند؛ تعیین نهایی فصل چهاردهم را صادر نمی‌کنند.
 >
 > **ترتیب خواندن**
@@ -57,8 +57,8 @@
 - متن بالادست: [زیربخش 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) (*پرسش ۲; سنجش جایگاه و جایگاه محور نقض*).
 - ارجاع بالادست: [زیربخش 10-F §4](subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continuity) (S10-F §4) یافته‌های واجد شرایط جایگاه‌های ۷ تا ۹ محور نقض را فقط برای ACMD به اینجا ارجاع می‌دهد.
 - این پرونده: هدف و نقش؛ ACMD نهایی برای جایگاه‌های ۷ تا ۹ محور نقض؛ ترتیب تصمیم؛ معیارهای ACMD؛ تضمین‌های دادرسی منصفانه؛ مرز فصل‌های بیست‌ویکم تا بیست‌وسوم. ارجاع الگوهای نام‌دار در [زیربخش 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) ادامه دارد.
-- پایین‌دست: [زیربخش 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*قفل اعتماد و یکپارچه‌سازی اثر جایگاه پس از تعیین نهایی سوءرفتار ضد قانون اساسی*); [فصل شانزدهم](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*ارجاع و گواهی مجمع*); [فصل بیستم](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000) (*پیامدهای مشروعیت حکمرانی*).
-- همراه بخوانید: [فصل یک §8.2 پیوستگی کل زنجیره](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [فصل‌های بیست‌ویکم تا بیست‌وسوم](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (*رفتار مسیر تغییر ممکن است معیارهای ۱ تا ۴ را درگیر کند* (*قصد فریب عمدی*; *جعل یا سرکوب آگاهانه*; *اثر عقب‌گرد مادی*; و *رفتار دارای اهمیت علّی*)).
+- پایین‌دست: [زیربخش 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*قفل اعتماد و یکپارچه‌سازی اثر جایگاه پس از تعیین نهایی سوءرفتار ضد قانون اساسی*); [فصل پانزدهم](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*ارجاع و گواهی مجمع*); [فصل نوزدهم](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) (*پیامدهای مشروعیت حکمرانی*).
+- همراه بخوانید: [فصل یک §8.2 پیوستگی کل زنجیره](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [فصل‌های بیست‌ویکم تا بیست‌وسوم](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (*رفتار مسیر تغییر ممکن است معیارهای ۱ تا ۴ را درگیر کند* (*قصد فریب عمدی*; *جعل یا سرکوب آگاهانه*; *اثر عقب‌گرد مادی*; و *رفتار دارای اهمیت علّی*)).
 - نمونه‌های کارشده (قاعده‌ای نمی‌افزایند): [نمونه‌های کاربردی CJS-14.105](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §5 تجاوز از ظرفیت فرایند و مجامع تهی از چهارگانه](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums) و [CJS-14.105 §10 الگوهای ارجاع پرسش ۳](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 </details>
 

@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 80f882366e7af8e54a02dc214412e200f01d8361a2a23592b048faf02b530c82 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: a9141b548310f3d3a1717c259f5b89dfd87f1df34169f0b35e520f1e18589fdf -->
 <!-- source-title: 4.7 Forum Boundary -->
 <!-- source-anchor: #47-forum-boundary -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -14,14 +14,14 @@
 
 Cette section régit une question : comment le travail du forum atteint un Registre. Les autres étapes relèvent des responsables nommés, dans cet ordre :
 
-1. Un différend est déposé et le forum garde un **dossier de cas de forum**, distinct du Registre. Responsable : [Chapitre Seize §5 Affaires de forum : admissions, sièges, registres et contestations](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) ; voir aussi [§4.7.1 Dossier de cas de forum](#471-forum-case-record).
+1. Un différend est déposé et le forum garde un **dossier de cas de forum**, distinct du Registre. Responsable : [Chapitre Quinze §5 Affaires de forum : admissions, sièges, registres et contestations](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) ; voir aussi [§4.7.1 Dossier de cas de forum](#471-forum-case-record).
 2. Le forum vérifie les faits selon [Sous-noyaux 3-A à 3-C](subcore_03.010_definition_structure.md).
 3. Les constats vérifiés passent le contrôle. Responsable : [§4.5 Contrôle des données vérifiées](#45-verified-input-gate).
 4. Une autorité nommée, éventuellement un forum, ouvre, actualise ou corrige le Registre, ou écarte un mauvais registre sur contestation. Responsables : [§6.1 Contenu minimal du registre](#61-minimum-record-contents) pour le contenu et [§7 Garde du registre et autorité d’ouverture](#7-record-custody-and-opening-authority) pour l’autorité d’agir.
 5. Le Registre ne contient que les faits vérifiés, mesurés ensuite par la Question 2. Responsables : [§4.6 Séparation des étapes](#46-stage-boundary) et [Sous-noyau 10-D §3 Question 2 — Dans quelle mesure était-ce bon ou mauvais ?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it).
 6. Un effet de statut, s’il existe, suit selon [Sous-noyau 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows), qui régit ces effets.
 
-Les familles de forums du [Chapitre Seize](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) **supervisent** le parcours des différends concrets. Elles fournissent ce qui suit selon [Chapitre Dix-sept §5 Résolution en temps utile, niveaux de matérialité et discipline anti-retard](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) et [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Résolution en temps utile et plancher anti-retard*) :
+Les familles de forums du [Chapitre Quinze](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) **supervisent** le parcours des différends concrets. Elles fournissent ce qui suit selon [Chapitre Seize §5 Résolution en temps utile, niveaux de matérialité et discipline anti-retard](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) et [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Résolution en temps utile et plancher anti-retard*) :
 
 - **Contestation et examen :**
   - contestation accessible ;

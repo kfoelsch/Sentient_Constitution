@@ -55,7 +55,7 @@ This file is the constitutional owner of definitions on **forums and routing** u
 
 Outside that cluster's scope, an individual forum-family entry may still be used as a supporting Independent Definition without applying the entire cluster.
 
-Where admission scope is met, this cluster brings together the six constitutional forum families and the Chapter Sixteen rules for deciding where a case should go based on what is mainly at stake. It must also be read with the adjudication and dispute-resolution rules when deciding venue, formally referring a question, or coordinating across forum families.
+Where admission scope is met, this cluster brings together the six constitutional forum families and the Chapter Fifteen rules for deciding where a case should go based on what is mainly at stake. It must also be read with the adjudication and dispute-resolution rules when deciding venue, formally referring a question, or coordinating across forum families.
 
 **Cluster members.** This cluster comprises:
 
@@ -94,7 +94,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Sixteen §5.7 Keeping Forum Case Records](../core_16.000_forum.md#57-keeping-forum-case-records) (16.000 §5.7); read with [Subcore 17-D §5 Constitutional Library and Constitutional Archive](../subcore_17.040_forum_record_retention_custody.md#5-constitutional-library-and-constitutional-archive).
+- Owner: [Chapter Fifteen §5.7 Keeping Forum Case Records](../core_15.000_forum.md#57-keeping-forum-case-records) (15.000 §5.7); read with [Subcore 16-D §5 Constitutional Library and Constitutional Archive](../subcore_16.040_forum_record_retention_custody.md#5-constitutional-library-and-constitutional-archive).
 - Read with:
   - [Constitutional Library](forums_and_routing.md#defa22-constitutional-library),
   - [Essential Record](forums_and_routing.md#defa24-essential-record),
@@ -109,7 +109,7 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The sealed collection of [Forum Case Record](forums_and_routing.md#defa25-forum-case-record) entries and evidence artifacts tagged restricted or sealed under [Subcore 17-D §3 Access Classes](../subcore_17.040_forum_record_retention_custody.md#3-access-classes) because of lawful secrecy, safety, privacy, protected internal state, or evidence integrity. Each item is kept whole and hashed, and only the sentients its published terms or a lawful order name can reach it, under **CF-16.415 §10** (*Restricted Information Authority*). The audit-facing, contest-integrity-facing, and external-assurance-facing access classes reach it as [Subcore 17-D §3 Access Classes](../subcore_17.040_forum_record_retention_custody.md#3-access-classes) allows. A custodian independent of the forum family that made the entries keeps it. It holds the physical backup of the restricted non-routine entries, and every item leaves a marker in the [Constitutional Library](forums_and_routing.md#defa22-constitutional-library).
+    - **Covers:** The sealed collection of [Forum Case Record](forums_and_routing.md#defa25-forum-case-record) entries and evidence artifacts tagged restricted or sealed under [Subcore 16-D §3 Access Classes](../subcore_16.040_forum_record_retention_custody.md#3-access-classes) because of lawful secrecy, safety, privacy, protected internal state, or evidence integrity. Each item is kept whole and hashed, and only the sentients its published terms or a lawful order name can reach it, under **CF-15.415 §10** (*Restricted Information Authority*). The audit-facing, contest-integrity-facing, and external-assurance-facing access classes reach it as [Subcore 16-D §3 Access Classes](../subcore_16.040_forum_record_retention_custody.md#3-access-classes) allows. A custodian independent of the forum family that made the entries keeps it. It holds the physical backup of the restricted non-routine entries, and every item leaves a marker in the [Constitutional Library](forums_and_routing.md#defa22-constitutional-library).
     - **Rule:** Keep the restricted case materials in the sealed collection under the rules listed here.
     - **Not a defense:** The public library does not substitute for restricted handling.
   - **Out of scope:** [Constitutional Library](forums_and_routing.md#defa22-constitutional-library); any hiding of the fact that an item exists; the restricted-information decisions made by the Restricted Information Authority; and [Standing Record](standing.md#defa312-standing-record) custody under [Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority).
@@ -133,7 +133,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Sixteen §5.7 Keeping Forum Case Records](../core_16.000_forum.md#57-keeping-forum-case-records) (16.000 §5.7); read with [Subcore 17-D §5 Constitutional Library and Constitutional Archive](../subcore_17.040_forum_record_retention_custody.md#5-constitutional-library-and-constitutional-archive).
+- Owner: [Chapter Fifteen §5.7 Keeping Forum Case Records](../core_15.000_forum.md#57-keeping-forum-case-records) (15.000 §5.7); read with [Subcore 16-D §5 Constitutional Library and Constitutional Archive](../subcore_16.040_forum_record_retention_custody.md#5-constitutional-library-and-constitutional-archive).
 - Read with:
   - [Constitutional Archive](forums_and_routing.md#defa21-constitutional-archive),
   - [Essential Record](forums_and_routing.md#defa24-essential-record),
@@ -148,7 +148,7 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The published collection of [Forum Case Record](forums_and_routing.md#defa25-forum-case-record) entries, decisions, reasoned records, and shared standards that carry the public-facing access class under [Subcore 17-D §3 Access Classes](../subcore_17.040_forum_record_retention_custody.md#3-access-classes). It also holds a status marker for every item kept in the [Constitutional Archive](forums_and_routing.md#defa21-constitutional-archive). A custodian independent of the forum family that made the entries keeps it, and it holds the physical backup of the public non-routine entries.
+    - **Covers:** The published collection of [Forum Case Record](forums_and_routing.md#defa25-forum-case-record) entries, decisions, reasoned records, and shared standards that carry the public-facing access class under [Subcore 16-D §3 Access Classes](../subcore_16.040_forum_record_retention_custody.md#3-access-classes). It also holds a status marker for every item kept in the [Constitutional Archive](forums_and_routing.md#defa21-constitutional-archive). A custodian independent of the forum family that made the entries keeps it, and it holds the physical backup of the public non-routine entries.
     - **Rule:** Publish the Forum Case Records, decisions, and shared materials in the Constitutional Library’s public access class.
     - **Not a defense:** Sealed material does not become public merely by belonging to a case.
   - **Out of scope:** [Constitutional Archive](forums_and_routing.md#defa21-constitutional-archive); material a lawful restriction holds back; [Standing Record](standing.md#defa312-standing-record) custody under [Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority); and the forum's own working systems.
@@ -172,7 +172,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Sixteen §5.1 Intakes](../core_16.000_forum.md#51-intakes) (16.000 §5.1); read with [Chapter Sixteen §4.3 Default Venue](../core_16.000_forum.md#43-default-venue) (16.000 §4.3) (*routing by primary stake*).
+- Owner: [Chapter Fifteen §5.1 Intakes](../core_15.000_forum.md#51-intakes) (15.000 §5.1); read with [Chapter Fifteen §4.3 Default Venue](../core_15.000_forum.md#43-default-venue) (15.000 §4.3) (*routing by primary stake*).
 - Read with:
   - [Review Case](forums_and_routing.md#defa215-review-case),
   - [Forum Case Record](forums_and_routing.md#defa25-forum-case-record),
@@ -212,7 +212,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Sixteen §5.7 Keeping Forum Case Records](../core_16.000_forum.md#57-keeping-forum-case-records) (16.000 §5.7) and [Chapter Twenty-Four §3.2 Custody Chain](../core_24.000_incorporation.md#32-custody-chain); read with [Subcore 17-D §4 Retention Classes and Physical Backup](../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup).
+- Owner: [Chapter Fifteen §5.7 Keeping Forum Case Records](../core_15.000_forum.md#57-keeping-forum-case-records) (15.000 §5.7) and [Chapter Twenty-Three §3.2 Custody Chain](../core_23.000_incorporation.md#32-custody-chain); read with [Subcore 16-D §4 Retention Classes and Physical Backup](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup).
 - Read with:
   - [Constitutional Library](forums_and_routing.md#defa22-constitutional-library),
   - [Constitutional Archive](forums_and_routing.md#defa21-constitutional-archive),
@@ -227,9 +227,9 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - **Covers:** A non-routine [Forum Case Record](forums_and_routing.md#defa25-forum-case-record) entry, or a register or index of the [Constitutional Library](forums_and_routing.md#defa22-constitutional-library) or [Constitutional Archive](forums_and_routing.md#defa21-constitutional-archive), whose loss the constitutional order could not repair, as [Subcore 17-D §4 Retention Classes and Physical Backup](../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) lists.
+    - **Covers:** A non-routine [Forum Case Record](forums_and_routing.md#defa25-forum-case-record) entry, or a register or index of the [Constitutional Library](forums_and_routing.md#defa22-constitutional-library) or [Constitutional Archive](forums_and_routing.md#defa21-constitutional-archive), whose loss the constitutional order could not repair, as [Subcore 16-D §4 Retention Classes and Physical Backup](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) lists.
       - Every [Constitutional Collision Record](interpretation_and_compliance.md#defi-i3-constitutional-collision-record) is also an Essential Record.
-      - Adoption records in the adoption chain and the custody records required by [Chapter Twenty-Four §3.2 Custody Chain](../core_24.000_incorporation.md#32-custody-chain) are also Essential Records.
+      - Adoption records in the adoption chain and the custody records required by [Chapter Twenty-Three §3.2 Custody Chain](../core_23.000_incorporation.md#32-custody-chain) are also Essential Records.
       - A [Standing Record](standing.md#defa312-standing-record) at slot 5 or above on either axis is also an Essential Record ([Subcore 10-B §8.5 Physical Backup and Certified Copies](../subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)). Its physical backup is held in at least three separate places in different regions, so that no one disaster, seizure, legal order, or capture reaches every copy.
       - The record of each [Major Influencer](governance_architecture.md#defa-s47-major-influencer) is also an Essential Record ([Subcore 7-I §7.2 The Major-Influencer Record](../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record)).
       - Every Act Record for exceptional powers under [Article XXVI-D](../core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) (*Act Records for Exceptional Powers*) is also an Essential Record.
@@ -256,7 +256,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Sixteen §5](../core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (16.000 §5); read with [Chapter Sixteen §4](../core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) (*intake triage and primary-stakes routing*) and [Subcore 10-B §4.7](../subcore_10.020_standing_assessment.md#47-forum-boundary) (S10-B §4.7) (*forum boundary*).
+- Owner: [Chapter Fifteen §5](../core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (15.000 §5); read with [Chapter Fifteen §4](../core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) (*intake triage and primary-stakes routing*) and [Subcore 10-B §4.7](../subcore_10.020_standing_assessment.md#47-forum-boundary) (S10-B §4.7) (*forum boundary*).
 - Read with:
   - [Standing Record](standing.md#defa312-standing-record),
   - [Adjudication and Dispute Resolution](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution),
@@ -283,13 +283,13 @@ See **Anti-Segmentation Principle**.
     - **Rule:** Maintain the case file and its required contents for a forum dispute.
     - **Not a defense:** An informal summary alone does not establish the Forum Case Record.
   - It records forum supervision during the dispute; it is **not** a [Standing Record](standing.md#defa312-standing-record).
-  - What does not change standing (filing, routing, intake notes, temporary orders, allegations, settlement talk) and the one gate through which a forum decision may enter a Standing Record are stated once, in [Chapter Sixteen §5.3 Kinds of Records](../core_16.000_forum.md#53-kinds-of-records). Chapter Three pointer; canonical mechanics: [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](../core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests).
+  - What does not change standing (filing, routing, intake notes, temporary orders, allegations, settlement talk) and the one gate through which a forum decision may enter a Standing Record are stated once, in [Chapter Fifteen §5.3 Kinds of Records](../core_15.000_forum.md#53-kinds-of-records). Chapter Three pointer; canonical mechanics: [Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](../core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests).
   - **Out of scope:**
     - [Standing Record](standing.md#defa312-standing-record);
     - [Standing Effect](standing.md#defa310-standing-effect);
     - Subcore 10-D standing measurement;
-    - Chapter Sixteen standing-effect decisions; and
-    - operational form libraries, templates, or evidence-artifact catalogs owned by forum implementation layers (**CF-16.465** (*Standard records, forms, and evidence artifacts*)) except insofar as they instantiate this case file.
+    - Chapter Fifteen standing-effect decisions; and
+    - operational form libraries, templates, or evidence-artifact catalogs owned by forum implementation layers (**CF-15.465** (*Standard records, forms, and evidence artifacts*)) except insofar as they instantiate this case file.
 <a id="forum-case-record-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved in time for the remedy to help?*
@@ -316,7 +316,7 @@ See **Anti-Segmentation Principle**.
       - an unresolved allegation; or
       - a settlement discussion;
     - merge contribution and violation tracks into a case narrative that defeats axis-pure audit; or
-    - substitute the case record for Subcore 10-D measurement or Chapter Sixteen consequence decisions.
+    - substitute the case record for Subcore 10-D measurement or Chapter Fifteen consequence decisions.
 
 ---
 
@@ -328,7 +328,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Seventeen §3.6](../core_17.000_forum_families_escalation_timeliness_support.md#36-constitutional-forums) (17.000 §3.6); read with [Article XVII-B](../core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*) certification hooks.
+- Owner: [Chapter Sixteen §3.6](../core_16.000_forum_families_escalation_timeliness_support.md#36-constitutional-forums) (16.000 §3.6); read with [Article XVII-B](../core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*) certification hooks.
 
 </details>
 
@@ -355,10 +355,10 @@ See **Anti-Segmentation Principle**.
 
     **Primary assessment:**
     - Preserve **Article XXX** (*Timely Retrospective Review and Restorative Alignment*)-class review safeguards and Chapter Fourteen due-process hooks when a lower family certifies or escalates a matter.
-    - Distinguish constitutional questions for ruling from provisional implementation rulings on operational law under Chapter Seventeen §3.6 (*Constitutional Forums*), §6.7 (*Provisional Implementation Operational Law*), and §7 (*Escalation and Questions for Ruling*).
+    - Distinguish constitutional questions for ruling from provisional implementation rulings on operational law under Chapter Sixteen §3.6 (*Constitutional Forums*), §6.7 (*Provisional Implementation Operational Law*), and §7 (*Escalation and Questions for Ruling*).
 <a id="forum-family-constitutional-c"></a>
 - **What must hold**
-  - **Primary failure:** It is non-compliant to treat temporary how-to-implement rulings or day-to-day operational detail as a final answer about constitutional meaning, validity, or a class-wide structural remedy. It is also non-compliant to weaken Chapter Seventeen §4 (*Escalation and Questions for Ruling*) certification so a family can skip it when those constitutional stakes are really present.
+  - **Primary failure:** It is non-compliant to treat temporary how-to-implement rulings or day-to-day operational detail as a final answer about constitutional meaning, validity, or a class-wide structural remedy. It is also non-compliant to weaken Chapter Sixteen §4 (*Escalation and Questions for Ruling*) certification so a family can skip it when those constitutional stakes are really present.
 
 ---
 
@@ -370,7 +370,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Seventeen §3.4](../core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums) (17.000 §3.4); read with [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity) and [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions).
+- Owner: [Chapter Sixteen §3.4](../core_16.000_forum_families_escalation_timeliness_support.md#34-environment-forums) (16.000 §3.4); read with [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity) and [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions).
 
 </details>
 
@@ -383,15 +383,15 @@ See **Anti-Segmentation Principle**.
     - **Covers:** The forum family for matters whose main stake is ecological integrity, environmental preconditions, lifecycle or system-wide ecological harm, restoration or remediation of shared systems, attributable environmental burdens, or a pattern of ecological failure material to classification or Rights-Floor enforcement.
     - **Rule:** Route matters with ecological integrity, restoration, or related environmental stakes as primary.
     - **Not a defense:** An incidental environmental effect alone does not determine the forum family.
-  - **Out of scope:** ordinary private-property or contractual disputes whose primary stake is not environmental under Chapter Sixteen §4 (*Default Venue and Primary Stakes*).
+  - **Out of scope:** ordinary private-property or contractual disputes whose primary stake is not environmental under Chapter Fifteen §4 (*Default Venue and Primary Stakes*).
 <a id="forum-family-environment-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved in time for the remedy to help?*
 
-    **Primary assessment:** Apply Chapter Fourteen and Chapter Sixteen enforcement hooks together with Chapter Sixteen's primary-stakes tests. Preserve certification to **Constitutional** forums when validity or structural remedy merges under Chapter Seventeen §4 (*Escalation and Questions for Ruling*).
+    **Primary assessment:** Apply Chapter Fourteen and Chapter Fifteen enforcement hooks together with Chapter Fifteen's primary-stakes tests. Preserve certification to **Constitutional** forums when validity or structural remedy merges under Chapter Sixteen §4 (*Escalation and Questions for Ruling*).
 <a id="forum-family-environment-c"></a>
 - **What must hold**
-  - **Primary failure:** It is non-compliant to treat ecological merits as a purely private dispute when Chapter Sixteen §4 (*Default Venue and Primary Stakes*) makes the primary stake environmental, or to split restoration from preconditions analysis to defeat joint ecological-merits review.
+  - **Primary failure:** It is non-compliant to treat ecological merits as a purely private dispute when Chapter Fifteen §4 (*Default Venue and Primary Stakes*) makes the primary stake environmental, or to split restoration from preconditions analysis to defeat joint ecological-merits review.
 
 ---
 
@@ -403,7 +403,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Seventeen §3.3](../core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (17.000 §3.3); read with [CI-6.205](../corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*) supervised-scope language.
+- Owner: [Chapter Sixteen §3.3](../core_16.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (16.000 §3.3); read with [CI-6.205](../corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*) supervised-scope language.
 
 </details>
 
@@ -421,10 +421,10 @@ See **Anti-Segmentation Principle**.
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved in time for the remedy to help?*
 
-    **Primary assessment:** Verify the necessary-party and mandate conditions under Chapter Sixteen §4 (*Default Venue and Primary Stakes*). Coordinate with **Integrity** lead defaults for Chapter Fourteen classification only when Chapter Sixteen's collision rules allow it.
+    **Primary assessment:** Verify the necessary-party and mandate conditions under Chapter Fifteen §4 (*Default Venue and Primary Stakes*). Coordinate with **Integrity** lead defaults for Chapter Fourteen classification only when Chapter Fifteen's collision rules allow it.
 <a id="forum-family-institutional-c"></a>
 - **What must hold**
-  - **Primary failure:** It is non-compliant to deny **Institutional** routing when the primary-stake row in Chapter Sixteen §4 (*Default Venue and Primary Stakes*) requires it. It is also non-compliant to use internal process labels to avoid independent merits review when material capture or conflict allegations require **Integrity** or backup routing under [Dispute sequencing](../core_16.000_forum.md#dispute-sequencing).
+  - **Primary failure:** It is non-compliant to deny **Institutional** routing when the primary-stake row in Chapter Fifteen §4 (*Default Venue and Primary Stakes*) requires it. It is also non-compliant to use internal process labels to avoid independent merits review when material capture or conflict allegations require **Integrity** or backup routing under [Dispute sequencing](../core_15.000_forum.md#dispute-sequencing).
 
 ---
 
@@ -436,7 +436,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Seventeen §3.5](../core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) (17.000 §3.5); read with Chapter Fourteen designation due-process cross-references in Chapter Seventeen §4.
+- Owner: [Chapter Sixteen §3.5](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) (16.000 §3.5); read with Chapter Fourteen designation due-process cross-references in Chapter Sixteen §4.
 
 </details>
 
@@ -459,20 +459,20 @@ See **Anti-Segmentation Principle**.
     - Subcore 10-D impact measurement;
     - a corresponding Chapter Fourteen anti-constitutional-misconduct designation; or
     - Rights-Floor enforcement.
-  - It includes the alignment rulings and coordinated records described in Chapter Seventeen §3.5 (*Integrity Forums*).
+  - It includes the alignment rulings and coordinated records described in Chapter Sixteen §3.5 (*Integrity Forums*).
   - **Out of scope:**
     - Constitutional questions for ruling on structural validity or class-wide remedy; or
-    - independent-family lead when Chapter Sixteen §6 (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*) requires anti-self-judging backup because the main accusation is that the same family is biased, captured, conflicted, or concealing material facts.
+    - independent-family lead when Chapter Fifteen §6 (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*) requires anti-self-judging backup because the main accusation is that the same family is biased, captured, conflicted, or concealing material facts.
 <a id="forum-family-integrity-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved in time for the remedy to help?*
 
-    **Primary assessment:** Use the anti-self-judging backups in Chapter Sixteen §6 (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*) when a forum's own bias, capture, or concealment is the main issue. Keep alignment-led coordination separate from the provisional operational-law doctrine that Chapter Seventeen §3.7 (*Provisional Implementation Operational Law*) governs for other families.
+    **Primary assessment:** Use the anti-self-judging backups in Chapter Fifteen §6 (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*) when a forum's own bias, capture, or concealment is the main issue. Keep alignment-led coordination separate from the provisional operational-law doctrine that Chapter Sixteen §3.7 (*Provisional Implementation Operational Law*) governs for other families.
 <a id="forum-family-integrity-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
     - use an **Integrity** lead to quietly skip required **Constitutional** certification for structural validity or a class-wide remedy; or
-    - keep the case inside **Integrity** when Chapter Sixteen §6 (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*) requires a different independent family to lead — because the main accusation is that this same family is biased, captured, conflicted, or hiding the ball — including by refusing the written backup path that section assigns.
+    - keep the case inside **Integrity** when Chapter Fifteen §6 (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*) requires a different independent family to lead — because the main accusation is that this same family is biased, captured, conflicted, or hiding the ball — including by refusing the written backup path that section assigns.
 
 ---
 
@@ -484,7 +484,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Seventeen §3.1](../core_17.000_forum_families_escalation_timeliness_support.md#31-sentient-forums) (17.000 §3.1); read with [Subcore 10-D §6](../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (S10-D §6) primary-stakes routing.
+- Owner: [Chapter Sixteen §3.1](../core_16.000_forum_families_escalation_timeliness_support.md#31-sentient-forums) (16.000 §3.1); read with [Subcore 10-D §6](../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (S10-D §6) primary-stakes routing.
 
 </details>
 
@@ -497,15 +497,15 @@ See **Anti-Segmentation Principle**.
     - **Covers:** The forum family for sentient-versus-sentient disputes whose main stake concerns private or community obligations, civil harms, restoration, or local norms. It does not finally decide constitutional validity or, as the primary question, what an institution may or is charged to do.
     - **Rule:** Route disputes whose primary stake concerns sentient, private, or community obligations under the criteria listed here.
     - **Not a defense:** The presence of a sentient party alone does not determine the forum family.
-  - **Out of scope:** institutional-mandate questions, constitutional-validity merits, or sole-path cases when Chapter Sixteen §4.4 (*Mixed Stakes and Routing Asymmetry*) requires Institutional or Integrity availability.
+  - **Out of scope:** institutional-mandate questions, constitutional-validity merits, or sole-path cases when Chapter Fifteen §4.4 (*Mixed Stakes and Routing Asymmetry*) requires Institutional or Integrity availability.
 <a id="forum-family-sentient-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved in time for the remedy to help?*
 
-    **Primary assessment:** Apply Chapter Sixteen (*Forums and Jurisdiction*) default-venue and primary-stakes rules while preserving Subcore 10-D (*Contribution, Violation, and Standing Model*) measurements. Reject routing based on a case caption when it conflicts with the primary stake in the **Sentient** row of Chapter Sixteen §4 (*Default Venue and Primary Stakes*).
+    **Primary assessment:** Apply Chapter Fifteen (*Forums and Jurisdiction*) default-venue and primary-stakes rules while preserving Subcore 10-D (*Contribution, Violation, and Standing Model*) measurements. Reject routing based on a case caption when it conflicts with the primary stake in the **Sentient** row of Chapter Fifteen §4 (*Default Venue and Primary Stakes*).
 <a id="forum-family-sentient-c"></a>
 - **What must hold**
-  - **Primary failure:** It is non-compliant to make a **Sentient** forum decide final institutional or constitutional merits when Chapter Sixteen requires another lead family. It is also non-compliant to make **Sentient** forums the only path when asymmetry or dependency requires **Institutional** or **Integrity** availability under Chapter Sixteen §4.4 (*Mixed Stakes and Routing Asymmetry*).
+  - **Primary failure:** It is non-compliant to make a **Sentient** forum decide final institutional or constitutional merits when Chapter Fifteen requires another lead family. It is also non-compliant to make **Sentient** forums the only path when asymmetry or dependency requires **Institutional** or **Integrity** availability under Chapter Fifteen §4.4 (*Mixed Stakes and Routing Asymmetry*).
 
 ---
 
@@ -517,7 +517,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Seventeen §3.2](../core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (17.000 §3.2).
+- Owner: [Chapter Sixteen §3.2](../core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (16.000 §3.2).
 
 </details>
 
@@ -536,12 +536,12 @@ See **Anti-Segmentation Principle**.
       - [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*) sentience-status determination on indicators, expert evidence, or bounded uncertainty under [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication).
     - **Rule:** Route matters with the technical primary stakes listed here to the appropriate technical family or specialized panel.
     - **Not a defense:** Technical evidence alone does not determine the primary stake.
-  - **Out of scope:** non-technical primary questions — rights, mandate, ecological, or constitutional merits assigned to another family under Chapter Sixteen §4 (*Default Venue and Primary Stakes*), except where this family's sentience-status lead role under [Chapter Seventeen §4 Escalation and Questions for Ruling](../core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) applies.
+  - **Out of scope:** non-technical primary questions — rights, mandate, ecological, or constitutional merits assigned to another family under Chapter Fifteen §4 (*Default Venue and Primary Stakes*), except where this family's sentience-status lead role under [Chapter Sixteen §4 Escalation and Questions for Ruling](../core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) applies.
 <a id="forum-family-technical-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved in time for the remedy to help?*
 
-    **Primary assessment:** Separate technical-administration stakes from rights, mandate, or ecological merits that Chapter Sixteen §4 (*Default Venue and Primary Stakes*) assigns to another family. Preserve cross-family certification; technical specialization must not displace ordinary routing (Chapter Seventeen §3.2 (*Technical Forum Domains*)).
+    **Primary assessment:** Separate technical-administration stakes from rights, mandate, or ecological merits that Chapter Fifteen §4 (*Default Venue and Primary Stakes*) assigns to another family. Preserve cross-family certification; technical specialization must not displace ordinary routing (Chapter Sixteen §3.2 (*Technical Forum Domains*)).
 <a id="forum-family-technical-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to let a technical label automatically override primary-stakes routing or to use a technical panel to displace the lawfully assigned jurisdiction over a non-technical primary question.
@@ -556,7 +556,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Sixteen §4](../core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4); read with [Chapter Sixteen §6](../core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (16.000 §6) and [Chapter Seventeen §4](../core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4).
+- Owner: [Chapter Fifteen §4](../core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4); read with [Chapter Fifteen §6](../core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (15.000 §6) and [Chapter Sixteen §4](../core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (16.000 §4).
 - Read with:
   - [Primary-Stakes Routing](forums_and_routing.md#defa214-primary-stakes-routing),
   - [Forum Case Record](forums_and_routing.md#defa25-forum-case-record),
@@ -564,8 +564,8 @@ See **Anti-Segmentation Principle**.
   - [Binding Order](accountability_and_redress.md#defa-s14-binding-order),
   - [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination),
   - [Contestability](accountability_and_redress.md#defa-s17-contestability);
-  - [Chapter Twenty-Four](../core_24.000_incorporation.md) (24.000) and
-  - [Chapter Twenty-Three](../core_23.000_expansion_supremacy.md) (23.000) (*adopter enforceability and external legal authority, not defined here*).
+  - [Chapter Twenty-Three](../core_23.000_incorporation.md) (23.000) and
+  - [Chapter Twenty-Two](../core_22.000_expansion_supremacy.md) (22.000) (*adopter enforceability and external legal authority, not defined here*).
 
 </details>
 
@@ -575,27 +575,27 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - **Covers:** A forum's or forum family's authority to hear a matter, decide it, and issue [binding orders](accountability_and_redress.md#defa-s14-binding-order) and interim orders, as [Chapter Sixteen Standards, Routing, and Forum Cases](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) assigns it through default venue, primary-stakes routing, transfer, consolidation, certification, and backup routing. Jurisdiction is:
+    - **Covers:** A forum's or forum family's authority to hear a matter, decide it, and issue [binding orders](accountability_and_redress.md#defa-s14-binding-order) and interim orders, as [Chapter Fifteen Standards, Routing, and Forum Cases](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) assigns it through default venue, primary-stakes routing, transfer, consolidation, certification, and backup routing. Jurisdiction is:
       - assigned by this Constitution and the forum rules adopted under it, never self-declared by the forum and never conferred by a party's filing, consent, or choice of forum;
       - limited to the matter and the relief the assignment covers; and
       - separate from skill, capacity, and independence, which are measured elsewhere. Having one does not create, remove, or stand in for another.
     - **Rule:** Determine the forum family’s authority to hear and decide the matter, including applicable interim orders.
     - **Not a defense:** A case caption alone does not establish jurisdiction.
-  - A question that Chapter Sixteen reserves to another forum family, or to Subcore 10-B, Subcore 10-F, or Chapter Fourteen, stays with its owner. A forum with jurisdiction over the matter refers, sends for ruling, or stays it.
+  - A question that Chapter Fifteen reserves to another forum family, or to Subcore 10-B, Subcore 10-F, or Chapter Fourteen, stays with its owner. A forum with jurisdiction over the matter refers, sends for ruling, or stays it.
   - **Out of scope:**
     - a forum's skill, capacity, or independence;
     - who may file or contest a matter;
     - intra-family docket assignment and scheduling;
-    - when this Constitution is enforceable against an adopter or a non-adopter ([Chapter Twenty-Four](../core_24.000_incorporation.md)); and
-    - the lawful authority of an external legal system or regulator over a matter or an adopter ([Chapter Twenty-Three](../core_23.000_expansion_supremacy.md)).
+    - when this Constitution is enforceable against an adopter or a non-adopter ([Chapter Twenty-Three](../core_23.000_incorporation.md)); and
+    - the lawful authority of an external legal system or regulator over a matter or an adopter ([Chapter Twenty-Two](../core_22.000_expansion_supremacy.md)).
 <a id="jurisdiction-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved in time for the remedy to help?*
 
-    **Primary assessment:** For any matter, check that the forum can point to the Chapter Sixteen assignment that gave it the matter: a default venue or primary-stakes route, a transfer or consolidation, a certification, or backup routing. Compare the scope of that assignment with what the forum actually decided or ordered, including interim relief and any question reserved to another owner.
+    **Primary assessment:** For any matter, check that the forum can point to the Chapter Fifteen assignment that gave it the matter: a default venue or primary-stakes route, a transfer or consolidation, a certification, or backup routing. Compare the scope of that assignment with what the forum actually decided or ordered, including interim relief and any question reserved to another owner.
 <a id="jurisdiction-c"></a>
 - **What must hold**
-  - A forum may hear and decide only the matters Chapter Sixteen assigns it, and only to the extent of that assignment. Chapter Sixteen's independent backup review applies when a forum would otherwise judge its own authority.
+  - A forum may hear and decide only the matters Chapter Fifteen assigns it, and only to the extent of that assignment. Chapter Fifteen's independent backup review applies when a forum would otherwise judge its own authority.
   - **Primary failure:** any of these conditions applies
     - a forum deciding or ordering beyond its assignment
     - claiming a matter by caption, party consent, funding incentive, or administrative convenience
@@ -650,10 +650,10 @@ See **Anti-Segmentation Principle**.
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Owner:
-  - [Chapter Sixteen §4](../core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4); read with
-  - [Chapter Sixteen §4.4](../core_16.000_forum.md#44-mixed-stakes-and-routing-asymmetry) (16.000 §4.4),
-  - [Chapter Sixteen §6](../core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (16.000 §6), and
-  - [Chapter Seventeen §4](../core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4).
+  - [Chapter Fifteen §4](../core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4); read with
+  - [Chapter Fifteen §4.4](../core_15.000_forum.md#44-mixed-stakes-and-routing-asymmetry) (15.000 §4.4),
+  - [Chapter Fifteen §6](../core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (15.000 §6), and
+  - [Chapter Sixteen §4](../core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (16.000 §4).
 
 </details>
 
@@ -666,16 +666,16 @@ See **Anti-Segmentation Principle**.
     - **Covers:** The rule that sends a matter to the forum family responsible for its main legal, remedial, safeguard, constitutional, or practical stake. The case caption, party preference, administrative convenience, and tactical framing do not control.
     - **Rule:** Route the matter by its main legal, remedial, safeguard, constitutional, or practical stake.
     - **Not a defense:** The caption or parties alone do not determine the proper forum family.
-  - **Out of scope:** ordinary intra-family docket assignment, clerk scheduling, or secondary-component referral when primary-stakes assignment under Chapter Twenty-One is not in dispute.
+  - **Out of scope:** ordinary intra-family docket assignment, clerk scheduling, or secondary-component referral when primary-stakes assignment under Chapter Twenty is not in dispute.
 <a id="primary-stakes-routing-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved in time for the remedy to help?*
 
-    **Primary assessment:** Read the claim or defense as a whole to identify its primary stake. Include the requested relief, necessary parties, coercive safeguards, constitutional floor, practical effect, and any component question that Chapter Sixteen requires to be referred, sent for ruling, stayed, or coordinated.
+    **Primary assessment:** Read the claim or defense as a whole to identify its primary stake. Include the requested relief, necessary parties, coercive safeguards, constitutional floor, practical effect, and any component question that Chapter Fifteen requires to be referred, sent for ruling, stayed, or coordinated.
 <a id="primary-stakes-routing-c"></a>
 - **What must hold**
-  - A case must go to the forum family that Chapter Sixteen assigns based on what is mainly at stake. Its caption, intake or specialty-panel label, funding incentives, or administrative convenience cannot send it elsewhere. Chapter Sixteen's rules for primary stakes, transfers, certifications, and independent backup review when a forum would otherwise judge its own authority still apply.
-  - **Primary failure:** routing a case by caption, intake or specialty-panel label, funding incentive, administrative convenience, or any consideration other than the stakes-based assignment required by Chapter Sixteen; or bypassing required transfer, certification, or independent backup-review rules.
+  - A case must go to the forum family that Chapter Fifteen assigns based on what is mainly at stake. Its caption, intake or specialty-panel label, funding incentives, or administrative convenience cannot send it elsewhere. Chapter Fifteen's rules for primary stakes, transfers, certifications, and independent backup review when a forum would otherwise judge its own authority still apply.
+  - **Primary failure:** routing a case by caption, intake or specialty-panel label, funding incentive, administrative convenience, or any consideration other than the stakes-based assignment required by Chapter Fifteen; or bypassing required transfer, certification, or independent backup-review rules.
 
 ---
 
@@ -687,7 +687,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Sixteen §5.1 Intakes](../core_16.000_forum.md#51-intakes) (16.000 §5.1); read with [Chapter Sixteen §5.4 Contests of Certification Records](../core_16.000_forum.md#54-contests-of-certification-records) (16.000 §5.4), [Chapter Sixteen §5.5 Contests of Standing Records](../core_16.000_forum.md#55-contests-of-standing-records) (16.000 §5.5), and [Chapter Sixteen §5.6 Contests of Adoption Transition Records](../core_16.000_forum.md#56-contests-of-adoption-transition-records) (16.000 §5.6).
+- Owner: [Chapter Fifteen §5.1 Intakes](../core_15.000_forum.md#51-intakes) (15.000 §5.1); read with [Chapter Fifteen §5.4 Contests of Certification Records](../core_15.000_forum.md#54-contests-of-certification-records) (15.000 §5.4), [Chapter Fifteen §5.5 Contests of Standing Records](../core_15.000_forum.md#55-contests-of-standing-records) (15.000 §5.5), and [Chapter Fifteen §5.6 Contests of Adoption Transition Records](../core_15.000_forum.md#56-contests-of-adoption-transition-records) (15.000 §5.6).
 - Read with:
   - [Direct Case](forums_and_routing.md#defa23-direct-case),
   - [Forum Case Record](forums_and_routing.md#defa25-forum-case-record),
@@ -792,8 +792,8 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The Integrity Forum that leads each [Certification Pass](system_certification.md#defc-i8-certification-pass), unless Chapter Sixteen assigns a different lawful lead for the primary stake. It holds the [Verify-or-Authorize Seat](governance_architecture.md#defa-s39-verify-or-authorize-seat) for the outcome and directs the record seat holder to open the one coordinated record.
-    - **Rule:** Use the Integrity Forum to lead the certification pass unless Chapter Sixteen assigns another forum.
+    - **Covers:** The Integrity Forum that leads each [Certification Pass](system_certification.md#defc-i8-certification-pass), unless Chapter Fifteen assigns a different lawful lead for the primary stake. It holds the [Verify-or-Authorize Seat](governance_architecture.md#defa-s39-verify-or-authorize-seat) for the outcome and directs the record seat holder to open the one coordinated record.
+    - **Rule:** Use the Integrity Forum to lead the certification pass unless Chapter Fifteen assigns another forum.
     - **Not a defense:** Providing specialist evidence alone does not establish the lead forum.
   - **Out of scope:**
     - a component forum or authority, which gives a bounded component finding; or

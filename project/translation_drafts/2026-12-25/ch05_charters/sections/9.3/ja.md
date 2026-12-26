@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 8e4df3023a6b11572b8bb4f1ebae7a6d9a9b1df8069bb2e1ac745e2f057eb260 -->
+<!-- canonical-section-sha256: 333f7e89fabfcc80651f72faa493c9392e41775dc538bead434284a8b0014268 -->
 <!-- source-title: 9.3 Regular Review -->
 <!-- source-anchor: #93-regular-review -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -8,7 +8,7 @@
 #### 9.3 定期審査
 
 憲章主体は予定に従ってシステム憲章または機関憲章を審査し、問題があれば予定を待たずに審査する：
-- **頻度：**級に応じて[章 17 §5](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence)（*審査頻度*）が定める周期で行う。
+- **頻度：**級に応じて[章 17 §5](core_15.000_forum_families_escalation_timeliness_support.md#review-cadence)（*審査頻度*）が定める周期で行う。
 - **早期審査の契機：**
   - 実際または予測上の危害が適用義務を変えるほど重大な事件、または関連事件の連続が発生した（[重要性](definitions/materiality_and_scrutiny.md#defo-s16-materiality)）。
   - 依存関係が増えた。

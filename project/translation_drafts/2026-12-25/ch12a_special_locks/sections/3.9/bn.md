@@ -1,6 +1,6 @@
 <!-- locale: bn -->
 <!-- source-file-sha256: 77b0b809e112e26ceb9f823c89818268b3ef9e450f6a0cca8a246be5fd80e108 -->
-<!-- canonical-section-sha256: a2ee44e8451737d2910f4d8d99cb9abdc02a46051efb96ac08e4245e2c01e64d -->
+<!-- canonical-section-sha256: e86ebe879a9b6ecc556c7ccf6887fd7a6b68eae884e5d209386f8883677a5962 -->
 <!-- source-title: 3.9 Risk Authority Standing Lock -->
 <!-- source-anchor: #39-risk-authority-standing-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -56,7 +56,7 @@
 **মেয়াদ:**
 
 - **মেয়াদ নির্ধারণ:**
-  - **মূল মেয়াদ শ্রেণি অনুসরণ করে:** [সপ্তদশ অধ্যায় §5 সময়মতো নিষ্পত্তি, গুরুত্বের স্তর ও বিলম্ববিরোধী শৃঙ্খলা](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*পর্যালোচনার সময়সূচি*)-এর সনদ ব্যবধানের পাঁচ গুণ, শ্রেণির বিপরীত ক্রমে। ঝুঁকিবাহক ব্যবস্থা বা প্রতিষ্ঠান যত গুরুত্বপূর্ণ, মেয়াদ তত দীর্ঘ। গ্রহণকারীর নির্ধারিত ছোট সনদ ব্যবধান তা কমায় না।
+  - **মূল মেয়াদ শ্রেণি অনুসরণ করে:** [ষোড়শ অধ্যায় §5 সময়মতো নিষ্পত্তি, গুরুত্বের স্তর ও বিলম্ববিরোধী শৃঙ্খলা](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*পর্যালোচনার সময়সূচি*)-এর সনদ ব্যবধানের পাঁচ গুণ, শ্রেণির বিপরীত ক্রমে। ঝুঁকিবাহক ব্যবস্থা বা প্রতিষ্ঠান যত গুরুত্বপূর্ণ, মেয়াদ তত দীর্ঘ। গ্রহণকারীর নির্ধারিত ছোট সনদ ব্যবধান তা কমায় না।
     - **A, B ও C শ্রেণি:**
       - **A শ্রেণি:** P শ্রেণির পাঁচটি সনদ ব্যবধান;
       - **B শ্রেণি:** L শ্রেণির পাঁচটি সনদ ব্যবধান;

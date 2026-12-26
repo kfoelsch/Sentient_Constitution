@@ -1,6 +1,6 @@
 <!-- locale: ru -->
 <!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
-<!-- canonical-section-sha256: f7e40a7efa6a7c5d849129fd7dd9d2cb868f90cfa8bf915da21bbeaa48895e23 -->
+<!-- canonical-section-sha256: 38380419e2acc79f173148473dc505e09a52c83e2a7f0c7be32a7d4199aab1d1 -->
 <!-- source-title: Article XXVIII: Standing and Participation Status -->
 <!-- source-anchor: #article-xxviii-standing-and-participation-status -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -41,7 +41,7 @@
 [§](core_00.000_preamble.md#two-constitutional-aims)
 
 - Процветание. Существа могут сохранять и оспаривать допуск через действительные, множественные и проверяемые пути. Записи, эффекты и блокировки не заменяют достоинство, Минимум прав или статус заинтересованной стороны. Пути основаны на текущих наблюдаемых и оспоримых доказательствах, а не только бренде, масштабе или прошлой славе. [P-S6.1](definitions/collective_choice_and_association.md#defp-s61-stakeholder)
-- Непрерывность. Правила статуса остаются пересматриваемыми, соразмерными и восстановимыми после исправления. Они не должны стать постоянным исключением из основополагающего конституционного голоса, кроме признания антиконституционного проступка по главе четырнадцать и 20 §6.1, удерживающего голос до полного возмещения. [A3.11](definitions/standing.md#defa311-standing-lock) [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- Непрерывность. Правила статуса остаются пересматриваемыми, соразмерными и восстановимыми после исправления. Они не должны стать постоянным исключением из основополагающего конституционного голоса, кроме признания антиконституционного проступка по главе четырнадцать и 20 §6.1, удерживающего голос до полного возмещения. [A3.11](definitions/standing.md#defa311-standing-lock) [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 
 [§](core_00.000_preamble.md#constitutional-tetrad) · [§](core_00.000_preamble.md#material-stake)
 

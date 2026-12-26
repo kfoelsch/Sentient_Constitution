@@ -5,8 +5,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Rastreio</span></strong></summary>
 
-- Responsável canônico: [Subcore 19-A §3.1 Decidir se deve agir](../subcore_19.010_special_enforcement.md#enforcement-record) (26.000 §3.1) (*Registro de Execução*).
-- Origem: **Artigo XXIX** (*Justiça após Violação Verificada*); [Capítulo Dezenove §8 Encaminhamento à Execução Especial](../core_19.000_enforcement.md#8-routing-to-special-enforcement) (19.000 §8).
+- Responsável canônico: [Subcore 17-A §3.1 Decidir se deve agir](../subcore_18.010_special_enforcement.md#enforcement-record) (26.000 §3.1) (*Registro de Execução*).
+- Origem: **Artigo XXIX** (*Justiça após Violação Verificada*); [Capítulo Dezoito §8 Encaminhamento à Execução Especial](../core_17.000_enforcement.md#8-routing-to-special-enforcement) (18.000 §8).
 - Componente do conjunto: nenhum.
 - Ler com:
   - [Registro de Caso do Fórum](forums_and_routing.md#defa25-forum-case-record),
@@ -36,9 +36,9 @@
   - **Fora do escopo:**
     - o resultado e as conclusões que a medida executa, definidos pela decisão sobre o mérito;
     - uma [Suspensão Provisória](accountability_and_redress.md#defa-s112-interim-hold), que limita uma autoridade enquanto os fatos ainda estão sendo verificados; e
-    - os limites mínimos de cada medida, definidos pelo [Subcore 19-A](../subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) — esses temas pertencem às respectivas seções, não a esta entrada.
-  - A contestação deve ser dirigida ao Registro de Legitimidade que fundamenta a medida, conforme [Capítulo Dezesseis §5.5 Contestações de Registros de Legitimidade](../core_16.000_forum.md#55-contests-of-standing-records), e não ao Registro de Execução nem a uma medida específica.
-  - A regra consta em [Subcore 19-A §3.1 Decidir se deve agir](../subcore_19.010_special_enforcement.md#enforcement-record); esta entrada expressa somente o significado no Capítulo Três.
+    - os limites mínimos de cada medida, definidos pelo [Subcore 17-A](../subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement) — esses temas pertencem às respectivas seções, não a esta entrada.
+  - A contestação deve ser dirigida ao Registro de Legitimidade que fundamenta a medida, conforme [Capítulo Quinze §5.5 Contestações de Registros de Legitimidade](../core_15.000_forum.md#55-contests-of-standing-records), e não ao Registro de Execução nem a uma medida específica.
+  - A regra consta em [Subcore 17-A §3.1 Decidir se deve agir](../subcore_18.010_special_enforcement.md#enforcement-record); esta entrada expressa somente o significado no Capítulo Três.
 <a id="enforcement-record-a"></a>
 - **Como medir e avaliar**
   - **Medida principal:** [Família de medição de responsabilização](apex_accountability_leg.md#measuring-accountability) — *As estruturas de recompensa, o poder de mercado e a obrigação de prestar contas mantêm os deveres efetivos?*

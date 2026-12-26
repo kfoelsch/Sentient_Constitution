@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
-<!-- canonical-section-sha256: 85a28183cb21c0f1803ad212545c07511ea17fdec4a5b649bf8b31cc8ea36ca4 -->
+<!-- canonical-section-sha256: d666bb4a285daed72fdb42830f3029e4f72dc8dfead34a47657def41dfa5e081 -->
 <!-- source-title: Article XXIII-C: Step-Up to Higher-Obligation Regimes -->
 <!-- source-anchor: #article-xxiii-c-step-up-to-higher-obligation-regimes -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -33,5 +33,5 @@
 - 段階移行では、**第XIX-A条**（*ライフサイクル・ガバナンスと環境分離*）および**CS-4.345 §7**（*非実験システム*）の完全な要件に向けて進まなければならない。
 - 移行中は、現在のリスクに比例した暫定的な安全措置を適用する。
 - 現実世界への影響がサンドボックス条件を実質的に超える機能について、サンドボックス扱いを継続してはならない。
-- 移行は、システムのクラスに対応する階層の上限期限内に完了しなければならない（クラスAは7日、Bは14日、Cは30日、Lは60日、Pは90日）。システムの現在のクラス、または異議申立人もしくはフォーラムが初期証拠を信頼できる形で示した、より高いクラスのうち、より厳しい期限を適用する（[第十七章 §5 迅速な解決、重大性階層、および遅延防止規律](core_17.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale)（*緊急性分類と時間尺度*））。
+- 移行は、システムのクラスに対応する階層の上限期限内に完了しなければならない（クラスAは7日、Bは14日、Cは30日、Lは60日、Pは90日）。システムの現在のクラス、または異議申立人もしくはフォーラムが初期証拠を信頼できる形で示した、より高いクラスのうち、より厳しい期限を適用する（[第十六章 §5 迅速な解決、重大性階層、および遅延防止規律](core_15.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale)（*緊急性分類と時間尺度*））。
 - システムにクラスがない場合、クラスが争われている場合、または現在のクラスを超えている場合、移行は**14日**（階層Bの上限期限）以内に完了しなければならない。

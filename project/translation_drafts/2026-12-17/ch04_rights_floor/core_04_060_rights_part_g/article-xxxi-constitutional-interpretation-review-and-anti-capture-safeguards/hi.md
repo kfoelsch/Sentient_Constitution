@@ -1,6 +1,6 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 152e7f0021e04049645c0e52a8daf48992018b1261d1d2ca05f49e030de6218f -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
+<!-- canonical-section-sha256: d1118281e4eef67e51b50e55413d086aecf78aa169c1452b691b1eab53f92d33 -->
 <!-- source-title: Article XXXI: Constitutional Interpretation, Review, and Anti-Capture Safeguards -->
 <!-- source-anchor: #article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
-- **Forum supervision:** [अध्याय सोलह](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) — Constitutional Forum-family routing and supervision implement this Article without substituting forum process for the interpretive floors stated here.
+- **Forum supervision:** [अध्याय पंद्रह](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) — Constitutional Forum-family routing and supervision implement this Article without substituting forum process for the interpretive floors stated here.
 - **General anti-capture floor:** [**Article XV-A** (*Non-Capture Structure*)](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure), [**Article XV-B** (*Procedural Integrity and External Review*)](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review), and [**Article XV-C** (*Removal for Cause and Revalidation*)](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) — the independence and anti-capture safeguards for all governance bodies.
 - **Challenge and justice:** Read with **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and [**Article XXIX** (*Justice After Verified Violation*)](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation).
 - **Non-entrenchment:** [**अनुच्छेद XXXII-A** (*स्थायी जड़ जमाने पर रोक और संशोधन-योग्यता*)](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) — periodic revalidation under **Article XXXI-D** (*उचित कारण से हटाना और जड़ जमाने पर रोक*) read with non-entrenchment discipline.
@@ -52,7 +52,7 @@
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
 - [Conflict Integrity, Anti-Capture, and Anti-Corruption](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)
-- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal)
+- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal)
 
 </details>
 
@@ -60,7 +60,7 @@
 
 *सरल शब्दों में: **अनुच्छेद XXXI** (*संवैधानिक व्याख्या, समीक्षा और कब्ज़े-विरोधी सुरक्षा*) यह तय करता है कि संविधान का अर्थ कौन बता सकता है। संवैधानिक प्रश्न उठें तो उत्तर नामित संवैधानिक मंचों से आना चाहिए — सबसे मुखर, सबसे शक्तिशाली या संस्था के लिए सबसे सुविधाजनक पक्ष से नहीं। उनके निर्णय वास्तविक कारणों के साथ लिखे जाएँ, स्वतंत्र चुनौती के लिए खुले हों और किसी एक गुट के कब्ज़े से सुरक्षित रहें। वे अपनी शक्ति बढ़ा नहीं सकते, समीक्षा बंद नहीं कर सकते या असहमति को दंडित करने के लिए “पुनर्गठन” का उपयोग नहीं कर सकते।*
 
-अंतिम **संवैधानिक** व्याख्या प्राधिकृत, सीमित, लेखापरीक्षा-योग्य और चुनौती-योग्य बनी रहे। व्याख्यात्मक प्राधिकार केवल इस अनुच्छेद, [सोलहवाँ अध्याय](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) और **प्राधिकार-क्रम और आंतरिक पदानुक्रम** समूह की सीमाओं के भीतर **संवैधानिक** मंचों को प्रत्यायोजित है। उनका आधार बताए गए **संवैधानिक** कारण हों — स्वयं-घोषित आवश्यकता, संस्थागत सुविधा या विशिष्ट विशेषज्ञता के दावे नहीं — और वे कभी समीक्षा-असंभव शक्ति-संकेंद्रण का आधार न बनें।
+अंतिम **संवैधानिक** व्याख्या प्राधिकृत, सीमित, लेखापरीक्षा-योग्य और चुनौती-योग्य बनी रहे। व्याख्यात्मक प्राधिकार केवल इस अनुच्छेद, [सोलहवाँ अध्याय](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) और **प्राधिकार-क्रम और आंतरिक पदानुक्रम** समूह की सीमाओं के भीतर **संवैधानिक** मंचों को प्रत्यायोजित है। उनका आधार बताए गए **संवैधानिक** कारण हों — स्वयं-घोषित आवश्यकता, संस्थागत सुविधा या विशिष्ट विशेषज्ञता के दावे नहीं — और वे कभी समीक्षा-असंभव शक्ति-संकेंद्रण का आधार न बनें।
 
 यह अनुच्छेद [दो संवैधानिक उद्देश्यों](core_00.000_preamble.md#two-constitutional-aims) के तहत व्याख्यात्मक प्राधिकार, समीक्षा और कब्ज़े-विरोधी सुरक्षा के **संवैधानिक न्यूनतम मानक** बताता है:
 

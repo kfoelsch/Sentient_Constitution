@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
-<!-- canonical-section-sha256: 2894ce29f6ba1af8559ba2777a3d2e3e457285bc300ee21c3a7fac5dfef4f7ea -->
+<!-- canonical-section-sha256: 8e5c957801dfd655e8970ccb4c458544ebe6264de6dd3ebe3311b0a4dfca626b -->
 <!-- source-title: Article XXVIII-D: Procedural Reviewability of Gated-Pathway Restrictions -->
 <!-- source-anchor: #article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions -->
 
@@ -9,7 +9,7 @@
 <summary><strong><span style="color: #2563eb;">Trazabilidad</span></strong></summary>
 
 - Fundamento: principios del capítulo dos [§7 Libertad](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) y [§12.1.5 Principio de restricciones menos restrictivas, limitadas en el tiempo y revisables](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
-- Aplicación posterior: [capítulo once §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) (*Umbrales y autorizaciones de competencia*); [capítulo diecisiete §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (17.000 §4) (*Protección provisional*).
+- Aplicación posterior: [capítulo once §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) (*Umbrales y autorizaciones de competencia*); [capítulo dieciséis §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection) (16.000 §4) (*Protección provisional*).
 - Leer junto con: [Artículo XXVIII-C](#article-xxviii-c-standing-forums-and-record-supervision) (*Foros de estatus y supervisión de registros*); [Artículo XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribución, umbrales de competencia y elegibilidad para vías con requisitos*); [Artículo XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*Infracciones y bloqueos de estatus*); **Artículo XXIX-B** (*Límites mínimos a las restricciones*).
 </details>
 
@@ -30,7 +30,7 @@ Las restricciones de estatus (bloqueos de estatus) solo se derivan de infraccion
 
 - **Bloqueo de estatus tras una infracción verificada:** bloqueo de [estatus](definitions/standing.md#defa311-standing-lock) tras constatar una infracción ([Artículo XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*Infracciones y bloqueos de estatus*));
 - **Cambio de capacidad no disciplinario:** limitación o retirada de una autorización de competencia tras no superar una nueva prueba o tras verificarse un cambio en la capacidad pertinente para la función, sin que exista conducta indebida ([Artículo XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribución, umbrales de competencia y elegibilidad para vías con requisitos*); [capítulo once §3.2 Umbrales y autorizaciones de competencia](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances));
-- **Protección provisional temporal:** límites protectores temporales mientras el caso siga abierto y antes de verificar nada ([capítulo diecisiete §4 Protección provisional](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection)); cuando se refieren al uso de una vía con requisitos por parte de un ser sintiente identificado, constituyen una [retención provisional](definitions/accountability_and_redress.md#defa-s113-interim-hold) conforme al [capítulo diecisiete §4 Retención provisional de la vía de un ser sintiente identificado](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
+- **Protección provisional temporal:** límites protectores temporales mientras el caso siga abierto y antes de verificar nada ([capítulo dieciséis §4 Protección provisional](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection)); cuando se refieren al uso de una vía con requisitos por parte de un ser sintiente identificado, constituyen una [retención provisional](definitions/accountability_and_redress.md#defa-s113-interim-hold) conforme al [capítulo dieciséis §4 Retención provisional de la vía de un ser sintiente identificado](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
 
 En cada caso, el sistema debe aplicar el [**Principio de restricciones menos restrictivas, limitadas en el tiempo y revisables**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) y debe:
 

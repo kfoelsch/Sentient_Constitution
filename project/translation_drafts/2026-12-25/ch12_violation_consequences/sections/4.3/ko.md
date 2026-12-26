@@ -1,5 +1,5 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
 <!-- canonical-section-sha256: 18c32c737b46915586e0a170f4cbf87876be961572e13e3826a81e957370eab7 -->
 <!-- source-title: 4.3 Record Visibility and Escalation -->
 <!-- source-anchor: #43-record-visibility-and-escalation -->

@@ -1,6 +1,6 @@
 <!-- locale: fa -->
 <!-- source-file-sha256: 9903fc88da961ae819b4f796b650031de4a5e93c86a34eca3aef6463a8ac7b65 -->
-<!-- canonical-section-sha256: 3914ec473361ec753529520e013c66cc8e392e67a69b3926c09666e514dbc666 -->
+<!-- canonical-section-sha256: abf8727b38ca354ec26b75f7d6c8132ef2f6255c78788a2b6cadf3222f6a8b22 -->
 <!-- source-title: Article XXV-E: Recognized Sentients and Non-Territorial Participation -->
 <!-- source-anchor: #article-xxv-e-recognized-sentients-and-non-territorial-participation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
 - مبانی: اصول: [فصل دوم §7 آزادی](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) و [فصل دوم §16.4 خودسازمان‌دهی همسو](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) (2.040 §16.4).
-- همراه با این موارد خوانده شود: [ماده XXV-C](#article-xxv-c-non-statelessness) (*منع بی‌تابعیتی*) برای حد جلوگیری از نبود نظام؛ [ماده XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) (*مسئولیت شناسایی، تداوم موقت و وضعیت محدود*) برای شناسایی اصلی/پشتیبان و وضعیت محدود؛ [ماده X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*مشارکت در حکمرانی و حق رأی*) و [زیرمجموعه 20-C حق رأی](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) برای قواعد حق رأی؛ [ماده XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*وضعیت و مشارکت*) برای جایگاه مشارکت و مجوزهای صلاحیت؛ [زیرمجموعه 4-A انواع داده](subcore_04.010_data_types.md#subcore-4-a-data-types) برای حریم خصوصی و حمایت از هویت.
+- همراه با این موارد خوانده شود: [ماده XXV-C](#article-xxv-c-non-statelessness) (*منع بی‌تابعیتی*) برای حد جلوگیری از نبود نظام؛ [ماده XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) (*مسئولیت شناسایی، تداوم موقت و وضعیت محدود*) برای شناسایی اصلی/پشتیبان و وضعیت محدود؛ [ماده X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*مشارکت در حکمرانی و حق رأی*) و [زیرمجموعه 19-C حق رأی](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement) برای قواعد حق رأی؛ [ماده XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*وضعیت و مشارکت*) برای جایگاه مشارکت و مجوزهای صلاحیت؛ [زیرمجموعه 4-A انواع داده](subcore_04.010_data_types.md#subcore-4-a-data-types) برای حریم خصوصی و حمایت از هویت.
 </details>
 
 <details>
@@ -35,7 +35,7 @@
   - به مراجع رسیدگی مستقل و [جبران و اصلاح](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) دسترسی داشته باشد.
 
   مرز فیزیکی، شهروندی یک کشور دیگر، نداشتن اقامت فیزیکی یا بستر نباید برای جلوگیری از درخواست شناسایی، مشارکت یا همکاری یک موجود حساس در جامعه پذیرنده مجازی یا غیرسرزمینی به کار رود.
-- **مشارکت غیرسرزمینی در برابر حق رأی محلی سرزمینی:** شناسایی، جایگاه حداقل حقوق، مسیر مشارکت و حضور در جامعه غیرسرزمینی را تضمین می‌کند. اگر نظام پذیرنده قلمروی فیزیکی (مانند زمین، زیرساخت محلی یا اقامت فیزیکی) را نیز اداره کند، می‌تواند رأی‌دادن صرفاً محلی سرزمینی یا میزبانی فیزیکی را طبق **ماده X-B** (*مشارکت در حکمرانی و حق رأی*) و [زیرمجموعه 20-C حق رأی](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) به منفعت محلی یا اقامت پیوند دهد، بی‌آنکه حقوق پایه، اعتبار مشارکت یا حضور غیرسرزمینی موجود حساسِ به‌رسمیت‌شناخته‌شده را کاهش دهد.
+- **مشارکت غیرسرزمینی در برابر حق رأی محلی سرزمینی:** شناسایی، جایگاه حداقل حقوق، مسیر مشارکت و حضور در جامعه غیرسرزمینی را تضمین می‌کند. اگر نظام پذیرنده قلمروی فیزیکی (مانند زمین، زیرساخت محلی یا اقامت فیزیکی) را نیز اداره کند، می‌تواند رأی‌دادن صرفاً محلی سرزمینی یا میزبانی فیزیکی را طبق **ماده X-B** (*مشارکت در حکمرانی و حق رأی*) و [زیرمجموعه 19-C حق رأی](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement) به منفعت محلی یا اقامت پیوند دهد، بی‌آنکه حقوق پایه، اعتبار مشارکت یا حضور غیرسرزمینی موجود حساسِ به‌رسمیت‌شناخته‌شده را کاهش دهد.
 
 **ایمنی فرامرزی و تکثرگرایی:**
 

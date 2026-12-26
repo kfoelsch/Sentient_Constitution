@@ -1,6 +1,6 @@
 <!-- locale: id -->
 <!-- source-file-sha256: 9afd6b9242c04da1b47bbc495a89a8182bc279127cc66e6f36f213d09c10ed8d -->
-<!-- canonical-section-sha256: b928aae95232d0127bdae90b183685e33be0ed26c3f4d7c34bf4c030c618c891 -->
+<!-- canonical-section-sha256: 31b3468f3fa56cec21f13e994d92081a4f5168789915cb1355e7eaedbb5c5be2 -->
 <!-- source-title: 5.1 Capacity Figures and Thresholds -->
 <!-- source-anchor: #51-capacity-figures-and-thresholds -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,6 +22,6 @@ Setiap Badan Independen menerbitkan kapasitas kerjanya dengan ketentuan berikut.
 - **Yang dimulai:**
   - **Staf pinjaman:** Kantor Pendukung Publik meminjamkan anggota korps cadangannya ketika angka mendekati ambang kapasitas, menurut [Subinti 7-M §6.2 Pemantauan Staf](subcore_07.130_public_backup_office.md#62-watching-staffing);
   - **Lonjakan:** lonjakan menurut [§5 Kapasitas Darurat dan Lonjakan](#5-emergency-capacity-and-surge) dimulai ketika angka melampaui ambang kapasitas dan berakhir ketika turun di bawah ambang siaga bawah; dan
-  - **Serah terima:** serah terima dimulai menurut *Melampaui kapasitas* dalam [Subinti 20-G §4 Memulai Serah Terima](subcore_20.070_public_function_handover.md#4-starting-a-handover) jika staf pinjaman maupun lonjakan tidak mampu menjaga badan dalam ambang kapasitasnya.
+  - **Serah terima:** serah terima dimulai menurut *Melampaui kapasitas* dalam [Subinti 19-G §4 Memulai Serah Terima](subcore_19.070_public_function_handover.md#4-starting-a-handover) jika staf pinjaman maupun lonjakan tidak mampu menjaga badan dalam ambang kapasitasnya.
 
 Penyajian angka kapasitas yang keliru ditangani menurut *Keberatan dan pencegahan manipulasi* dalam [§5.2 Memulai dan Mengakhiri Lonjakan](#52-starting-and-ending-a-surge).

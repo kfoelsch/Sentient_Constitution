@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 8afae92e6364054d51cf191363e35329dc8bea3febbda574bdeaac8e0506aa22 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: 7c3cbc71c91ae8746ca2da5713022ae32455015d0f108395c4c073caf763cca3 -->
 <!-- source-title: 6.1.2 Inspectable Attributable Action -->
 <!-- source-anchor: #612-inspectable-attributable-action -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 归属行为证据与地位记录关系如下。
 
 - **归属行为证据：**
-  - 对行使关键系统管理或实质运营权的人员和代理，[CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) 规定可重建的归属行为证据为混合团队默认日志约定。
+  - 对行使关键系统管理或实质运营权的人员和代理，[CS-19.305 §10 inspectable attributable action](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) 规定可重建的归属行为证据为混合团队默认日志约定。
   - 该证据可输入本地位记录。
   - 其不替代本地位记录。
 - **模型内部与隐私：**

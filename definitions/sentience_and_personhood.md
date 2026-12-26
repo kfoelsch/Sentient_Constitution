@@ -109,12 +109,12 @@ This file is the constitutional owner of definitions on **sentience and personho
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: [Chapter Seventeen §3.4 Environment Forums](../core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums) (17.000 §3.4) (*representative filing for continuity and integrity interests*).
+- Downstream: [Chapter Sixteen §3.4 Environment Forums](../core_16.000_forum_families_escalation_timeliness_support.md#34-environment-forums) (16.000 §3.4) (*representative filing for continuity and integrity interests*).
 - Read with:
   - [Indigenous Continuity](living_conditions_and_belonging.md#defc-s11-indigenous-continuity) (*indigenous-continuity holder as a published-representative class*);
   - [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity);
   - [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions);
-  - **[CF-16.415](../corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)** (*Routing operations, transfer, questions for ruling, and representative treatment*) (*appointment, recusal, and publication of natural-systems representatives*).
+  - **[CF-15.415](../corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)** (*Routing operations, transfer, questions for ruling, and representative treatment*) (*appointment, recusal, and publication of natural-systems representatives*).
 
 </details>
 
@@ -132,7 +132,7 @@ This file is the constitutional owner of definitions on **sentience and personho
 - **How to measure and assess**
   - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether life-supporting natural systems' continuity and integrity interests are counted in interpretation and governance — not dismissed as scenery or stockpile — and whether a published representative may bring those interests to an Environment Forum in the system's own interest.
 
-    **Primary assessment:** Align with [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity), [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions), [Harm](harm_and_proportionality.md#defa15-harm), and [Risk](safety_resilience_emergency.md#defc-s65-risk). **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and implementation protocols supply operational measures and must not narrow this recognition. [Chapter Seventeen §3.4 Environment Forums](../core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums) states the Environment-forum filing floor; **CF-16.415** — Routing operations, transfer, questions for ruling, and representative treatment, recusal, and publication rules must implement, not narrow, that floor.
+    **Primary assessment:** Align with [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity), [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions), [Harm](harm_and_proportionality.md#defa15-harm), and [Risk](safety_resilience_emergency.md#defc-s65-risk). **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and implementation protocols supply operational measures and must not narrow this recognition. [Chapter Sixteen §3.4 Environment Forums](../core_16.000_forum_families_escalation_timeliness_support.md#34-environment-forums) states the Environment-forum filing floor; **CF-15.415** — Routing operations, transfer, questions for ruling, and representative treatment, recusal, and publication rules must implement, not narrow, that floor.
 <a id="natural-systems-standing-c"></a>
 - **What must hold**
   - **Primary failure:**
@@ -179,7 +179,7 @@ This file is the constitutional owner of definitions on **sentience and personho
   - **Boundary — capability:** [Graduated Capability](development_family_care.md#defp33-graduated-capability) and **Developing Sentient** rules may scale how rights are exercised. They do not scale, suspend, or divide personhood.
   - **Out of scope:**
     - legal personality or entity status that an external legal order gives institutions, corporations, systems, or other organizational forms so they can operate — that status is governed by applicable law and this Constitution's institutional rules, and does not make the entity a Chapter Four rights-holder;
-    - natural systems and ecosystems, whose interests are protected under [Natural Systems Standing](sentience_and_personhood.md#defp-i8-natural-systems-standing) rather than through personhood — extending personhood to them is a question for additive expansion under [Chapter Twenty-Three §3 Additive Expansion Permitted](../core_23.000_expansion_supremacy.md#3-additive-expansion-permitted), not for interpretation;
+    - natural systems and ecosystems, whose interests are protected under [Natural Systems Standing](sentience_and_personhood.md#defp-i8-natural-systems-standing) rather than through personhood — extending personhood to them is a question for additive expansion under [Chapter Twenty-Two §3 Additive Expansion Permitted](../core_22.000_expansion_supremacy.md#3-additive-expansion-permitted), not for interpretation;
     - [Animal Life](sentience_and_personhood.md#defp11-animal-life) and [Elevated Communicative Life](sentience_and_personhood.md#defp13-elevated-communicative-life) cases with no affirmed-sentience attachment, which keep the protections of those protection levels;
     - [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life) cases while status remains open — those protections apply until [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication) closes status; or
     - everyday, philosophical, or religious uses of the word "personhood" that are not about constitutional standing.
@@ -246,7 +246,7 @@ This file is the constitutional owner of definitions on **sentience and personho
 **Admission scope.** This cluster applies whenever treatment of an entity turns on:
 
 - animal-life classification, welfare, cruelty, stewardship, or exploitation;
-- an entity's status as a sentient for Chapter Twenty-One purposes;
+- an entity's status as a sentient for Chapter Twenty purposes;
 - material uncertainty or contestation about sentience;
 - withholding, narrowing, or restoration of sentience protection; or
 - classification, standing, Rights-Floor, derived-sentient, developing-sentient, or contested-sentient treatment.
@@ -710,14 +710,14 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
 
 - Owner floor: [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*).
 - Cluster component: [*Treatment of Life by Status*](sentience_and_personhood.md#treatment-of-life-by-status) nested sub-block within [Animal Life, Sentient Life, and Sentience Status](sentience_and_personhood.md#defp1-animal-life-sentient-life-and-sentience-status).
-- Venue: [Forum Family, Technical](forums_and_routing.md#defa211-forum-family-technical) / [Chapter Seventeen §3.2 Technical Forum Domains](../core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (17.000 §3.2) as default lead; read with [Chapter Seventeen §4](../core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) (*Sentience-status adjudication* hook).
+- Venue: [Forum Family, Technical](forums_and_routing.md#defa211-forum-family-technical) / [Chapter Sixteen §3.2 Technical Forum Domains](../core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (16.000 §3.2) as default lead; read with [Chapter Sixteen §4](../core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (16.000 §4) (*Sentience-status adjudication* hook).
 - Read with:
   - [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion),
   - [Substrate Class](sentience_and_personhood.md#substrate-class),
   - [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life),
   - [Sentience-Status Adjudication Record](sentience_and_personhood.md#defp16-sentience-status-adjudication-record),
-  - [Chapter Sixteen](../core_16.000_forum.md) (16.000), and
-  - [Chapter Twenty-Four](../core_24.000_incorporation.md) (24.000) incorporated implementation text.
+  - [Chapter Fifteen](../core_15.000_forum.md) (15.000), and
+  - [Chapter Twenty-Three](../core_23.000_incorporation.md) (23.000) incorporated implementation text.
 
 </details>
 
@@ -733,7 +733,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
       - narrowed; or
       - restored.
     - **Rule:** Use a reviewable process with default inclusion under uncertainty and the burden on those seeking to withhold or narrow protection.
-      - **Venue:** Default lead venue is [Forum Family, Technical](forums_and_routing.md#defa211-forum-family-technical) under [Chapter Seventeen §3.2 Technical Forum Domains](../core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), because the primary stake is indicator evaluation, expert evidence, and bounded uncertainty — not ordinary sentient-versus-sentient private dispute. [Chapter Seventeen §4 Escalation and Questions for Ruling](../core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) preserves:
+      - **Venue:** Default lead venue is [Forum Family, Technical](forums_and_routing.md#defa211-forum-family-technical) under [Chapter Sixteen §3.2 Technical Forum Domains](../core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), because the primary stake is indicator evaluation, expert evidence, and bounded uncertainty — not ordinary sentient-versus-sentient private dispute. [Chapter Sixteen §4 Escalation and Questions for Ruling](../core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) preserves:
         - **Constitutional** certification where a structural or validity question cannot be separated;
         - **Integrity** routing where capture or taxonomy-of-convenience is material; and
         - **Institutional** routing where an institution's classification practice is the primary stake.
@@ -760,7 +760,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
     - appointment mechanics;
     - filing conditions; and
     - sequencing —
-    routes through [Chapter Sixteen](../core_16.000_forum.md) and [Chapter Twenty-Four](../core_24.000_incorporation.md)-incorporated implementation text and must not narrow this entry. When adjudication runs, it must produce or update a [Sentience-Status Adjudication Record](sentience_and_personhood.md#defp16-sentience-status-adjudication-record).
+    routes through [Chapter Fifteen](../core_15.000_forum.md) and [Chapter Twenty-Three](../core_23.000_incorporation.md)-incorporated implementation text and must not narrow this entry. When adjudication runs, it must produce or update a [Sentience-Status Adjudication Record](sentience_and_personhood.md#defp16-sentience-status-adjudication-record).
   - **Out of scope:**
     - [Animal Life](sentience_and_personhood.md#defp11-animal-life) welfare-floor cases with no material contested-sentience record;
     - [Elevated Communicative Life](sentience_and_personhood.md#defp13-elevated-communicative-life) cases with no material contested-sentience record; or
@@ -779,7 +779,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
       - any declassification:
         - is stated in the shortest necessary terms;
         - carries a declared expected-closure timeline; and
-        - is subject to mandatory periodic review under [Forum Family, Technical](forums_and_routing.md#defa211-forum-family-technical) ([Chapter Seventeen §3.2 Technical Forum Domains](../core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)) and anti-capture safeguards consistent with [System Capture](capture_and_resistance.md#defc-s102-system-capture);
+        - is subject to mandatory periodic review under [Forum Family, Technical](forums_and_routing.md#defa211-forum-family-technical) ([Chapter Sixteen §3.2 Technical Forum Domains](../core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)) and anti-capture safeguards consistent with [System Capture](capture_and_resistance.md#defc-s102-system-capture);
       - new verified evidence triggers reopening or review, not only the periodic-review calendar;
       - wrongful determinations remain reversible with [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation) for the interim period; and
       - the process:
@@ -788,11 +788,11 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
 <a id="sentience-status-adjudication-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** The process fails when it:
-    - substitutes unreviewable classification, paper records, or taxonomy-of-convenience for a contestable [Forum Family, Technical](forums_and_routing.md#defa211-forum-family-technical) determination — or routes away from that family without a Chapter Sixteen–warranted Integrity, Institutional, or Constitutional special route to evade indicator-based review;
+    - substitutes unreviewable classification, paper records, or taxonomy-of-convenience for a contestable [Forum Family, Technical](forums_and_routing.md#defa211-forum-family-technical) determination — or routes away from that family without a Chapter Fifteen–warranted Integrity, Institutional, or Constitutional special route to evade indicator-based review;
     - excludes candidates on [Substrate Class](sentience_and_personhood.md#substrate-class) grounds contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion);
     - withholds, narrows, or revokes Chapter Four protection on unresolved uncertainty alone;
     - uses the filing-integrity opening gate to withhold, narrow, or delay protection after a status case is lawfully open, or requires certainty of sentience before opening;
-    - declines filings at intake without logging the indicator cited and the reason, or leaves the decline log outside [Forum Family, Integrity](forums_and_routing.md#defa29-forum-family-integrity) sampling under [Chapter Seventeen §4 Escalation and Questions for Ruling](../core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling);
+    - declines filings at intake without logging the indicator cited and the reason, or leaves the decline log outside [Forum Family, Integrity](forums_and_routing.md#defa29-forum-family-integrity) sampling under [Chapter Sixteen §4 Escalation and Questions for Ruling](../core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling);
     - proceeds to merits on a request to withhold, narrow, or revoke without an independent representative for the entity, or on indicator evidence sourced solely from the parent system, operator, or another party with an ownership or dependency interest;
     - treats contested or affirmed status as a shield for the operator's deployment against compatible system-level containment, or credits the operator's Contribution Axis for the entity's status — the inclusion-direction taxonomy-of-convenience failure under [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*);
     - narrows status without a declared end-date and mandatory periodic review; or
@@ -811,8 +811,8 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
 
 - Owner floor: [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*).
 - Process owner: [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication).
-- Venue / minimum fields: [Chapter Seventeen §4](../core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) (*Sentience-status adjudication* hook).
-- Incorporation: [Chapter Twenty-Four](../core_24.000_incorporation.md) (24.000) (*dedicated record format enumerated this edition*).
+- Venue / minimum fields: [Chapter Sixteen §4](../core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (16.000 §4) (*Sentience-status adjudication* hook).
+- Incorporation: [Chapter Twenty-Three](../core_23.000_incorporation.md) (23.000) (*dedicated record format enumerated this edition*).
 - Cluster component: [*Treatment of Life by Status*](sentience_and_personhood.md#treatment-of-life-by-status) nested sub-block within [Animal Life, Sentient Life, and Sentience Status](sentience_and_personhood.md#defp1-animal-life-sentient-life-and-sentience-status).
 - Read with:
   - [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life),
@@ -837,7 +837,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
         - revoked;
         - restored; or
         - still contested;
-      - the lead forum family and any Chapter Sixteen–warranted special route;
+      - the lead forum family and any Chapter Fifteen–warranted special route;
       - the indicators and expert evidence relied on, with material uncertainty noted;
       - the subject count where it was in question, the basis for it, and any branches treated as part of a subject, with the facts relied on;
       - interim [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life) treatment while status remains live;
@@ -854,7 +854,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
         - the published floor set of indicators.
     - **Rule:** Produce or update the bounded, reviewable Sentience-Status Adjudication Record when adjudication runs.
     - **Not a defense:** An unsupported status label does not replace the required Sentience-Status Adjudication Record.
-  - This edition lists [`corpus_forum/cf_16.475_sentience_status_record.md`](../corpus_forum/cf_16.475_sentience_status_record.md) and [`implementation/schemas/sentience_status_adjudication_record.schema.json`](../implementation/schemas/sentience_status_adjudication_record.schema.json) as the dedicated record format under [Chapter Twenty-Four](../core_24.000_incorporation.md). They implement, and do **not** narrow, **Article VI-B** (*Sentience-Status Adjudication Floor*). The minimum fields in [Chapter Seventeen §4 Escalation and Questions for Ruling](../core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (*Sentience-status adjudication* hook) still govern record contents. That hook is **not** a full appointments or filing statute.
+  - This edition lists [`corpus_forum/cf_15.475_sentience_status_record.md`](../corpus_forum/cf_15.475_sentience_status_record.md) and [`implementation/schemas/sentience_status_adjudication_record.schema.json`](../implementation/schemas/sentience_status_adjudication_record.schema.json) as the dedicated record format under [Chapter Twenty-Three](../core_23.000_incorporation.md). They implement, and do **not** narrow, **Article VI-B** (*Sentience-Status Adjudication Floor*). The minimum fields in [Chapter Sixteen §4 Escalation and Questions for Ruling](../core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (*Sentience-status adjudication* hook) still govern record contents. That hook is **not** a full appointments or filing statute.
   - **Depends on:** [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication); [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*).
   - **Out of scope:**
     - [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication) as the process itself;
@@ -885,7 +885,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
       - an incomplete case note; or
     - using the Sentience-Status Adjudication Record to withhold, narrow, or revoke Chapter Four protection on unresolved uncertainty alone;
   - **Secondary failure:**
-    - missing required minimum fields under [Chapter Seventeen §4 Escalation and Questions for Ruling](../core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) when adjudication has run;
+    - missing required minimum fields under [Chapter Sixteen §4 Escalation and Questions for Ruling](../core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) when adjudication has run;
     - concealed, non-contestable, or non-inspectable status findings; or
     - treating the Sentience-Status Adjudication Record as a [Standing Record](standing.md#defa312-standing-record) or as the whole [Forum Case Record](forums_and_routing.md#defa25-forum-case-record);
   - **Tertiary failure:**

@@ -1,5 +1,5 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: ea0ca0b79dfa47394eda875aa282c7e9e457e98ac85f36c69b6e38b8ea17ac8c -->
+<!-- source-file-sha256: b490b6dd860c73c0e127655e13b1c8c8f4dbb6d538b1011ab719b62659459dac -->
 <!-- canonical-section-sha256: 37af4942c71a551f9fd67805851f769ddeed0315504790cb5373ac8b9cd38c4c -->
 <!-- source-title: 5.1 Contribution Route Descriptor Catalog and Measurement Roles -->
 <!-- source-anchor: #51-contribution-route-descriptor-catalog-and-measurement-roles -->

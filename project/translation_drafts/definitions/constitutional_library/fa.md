@@ -5,7 +5,7 @@
 <details>
 <summary><strong>ارجاع</strong></summary>
 
-- متولی: [فصل شانزدهم §5.7 نگهداری سوابق پرونده‌های انجمن رسیدگی](../core_16.000_forum.md#57-keeping-forum-case-records)؛ همراه با [زیرمجموعهٔ 17-D §5 کتابخانهٔ قانون اساسی و بایگانی قانون اساسی](../subcore_17.040_forum_record_retention_custody.md#5-constitutional-library-and-constitutional-archive) خوانده شود.
+- متولی: [فصل پانزدهم §5.7 نگهداری سوابق پرونده‌های انجمن رسیدگی](../core_15.000_forum.md#57-keeping-forum-case-records)؛ همراه با [زیرمجموعهٔ 16-D §5 کتابخانهٔ قانون اساسی و بایگانی قانون اساسی](../subcore_16.040_forum_record_retention_custody.md#5-constitutional-library-and-constitutional-archive) خوانده شود.
 - همراه با این موارد خوانده شود:
   - [بایگانی قانون اساسی](forums_and_routing.md#defa21-constitutional-archive)،
   - [سابقهٔ ضروری](forums_and_routing.md#defa24-essential-record)،
@@ -17,7 +17,7 @@
 
 - **چیستی**
   - **در محدوده:**
-    - **شامل می‌شود:** مجموعهٔ منتشرشدهٔ مدخل‌های [سابقهٔ پروندهٔ انجمن رسیدگی](forums_and_routing.md#defa25-forum-case-record)، تصمیم‌ها، سوابق مستدل و معیارهای مشترکی که طبق [زیرمجموعهٔ 17-D §3 طبقات دسترسی](../subcore_17.040_forum_record_retention_custody.md#3-access-classes) در طبقهٔ دسترسی عمومی قرار دارند. همچنین برای هر مورد نگهداری‌شده در [بایگانی قانون اساسی](forums_and_routing.md#defa21-constitutional-archive) نشانگر وضعیت دارد. متولی‌ای مستقل از خانوادهٔ انجمن رسیدگی که مدخل‌ها را ایجاد کرده آن را نگهداری می‌کند و نسخهٔ پشتیبان فیزیکی مدخل‌های عمومی غیرروتین را دربر می‌گیرد.
+    - **شامل می‌شود:** مجموعهٔ منتشرشدهٔ مدخل‌های [سابقهٔ پروندهٔ انجمن رسیدگی](forums_and_routing.md#defa25-forum-case-record)، تصمیم‌ها، سوابق مستدل و معیارهای مشترکی که طبق [زیرمجموعهٔ 16-D §3 طبقات دسترسی](../subcore_16.040_forum_record_retention_custody.md#3-access-classes) در طبقهٔ دسترسی عمومی قرار دارند. همچنین برای هر مورد نگهداری‌شده در [بایگانی قانون اساسی](forums_and_routing.md#defa21-constitutional-archive) نشانگر وضعیت دارد. متولی‌ای مستقل از خانوادهٔ انجمن رسیدگی که مدخل‌ها را ایجاد کرده آن را نگهداری می‌کند و نسخهٔ پشتیبان فیزیکی مدخل‌های عمومی غیرروتین را دربر می‌گیرد.
     - **قاعده:** سوابق پرونده‌های انجمن رسیدگی، تصمیم‌ها و مطالب مشترک را در طبقهٔ دسترسی عمومی کتابخانهٔ قانون اساسی منتشر کنید.
     - **دفاع محسوب نمی‌شود:** صرف تعلق مطالب مهروموم‌شده به یک پرونده، آن را عمومی نمی‌کند.
   - **خارج از محدوده:** [بایگانی قانون اساسی](forums_and_routing.md#defa21-constitutional-archive)؛ مطالبی که محدودیت قانونی مانع انتشارشان است؛ نگهداری [سابقهٔ پایا](standing.md#defa312-standing-record) طبق [زیرمجموعهٔ 10-B §7 نگهداری سوابق و اختیار گشودن](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)؛ و سامانه‌های کاری خود انجمن رسیدگی.

@@ -7,7 +7,7 @@
 > **Corpus edition pin:** `SC-Corpus-2026.11.25`
 > **Status:** draft / current
 >
-> This page is a **reader handbook**. It is **not** the Constitution itself and **cannot change** the core. **Pre-release.** Reading it is not [adopting this Constitution](../../../core_22.000_amendment_ratification.md#12-ratification-and-adoption). It does **not** override local, national, or international law ([Chapter Twenty-Three §7](../../../core_23.000_expansion_supremacy.md#7-relation-to-applicable-external-law)). It does not create a new legal type. It is not an official record of verified help or harm. If this page and the core disagree, the core wins.
+> This page is a **reader handbook**. It is **not** the Constitution itself and **cannot change** the core. **Pre-release.** Reading it is not [adopting this Constitution](../../../core_21.000_amendment_ratification.md#12-ratification-and-adoption). It does **not** override local, national, or international law ([Chapter Twenty-Two §7](../../../core_22.000_expansion_supremacy.md#7-relation-to-applicable-external-law)). It does not create a new legal type. It is not an official record of verified help or harm. If this page and the core disagree, the core wins.
 >
 > If you were invited to use the [lived-situation packets](../../../evaluation/lived_situations), do **not** treat this page as an answer key.
 
@@ -54,7 +54,7 @@ See: …
 ## What this will not pretend to give you
 
 - (Honest non-support — a preference, a control claim, or a wish this Constitution refuses, delays, or leaves to a body that has agreed to follow it.)
-- Enforcement against a hospital, platform, lab, or host that has not adopted it ([Chapter Twenty-Four §5](../../../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority)).
+- Enforcement against a hospital, platform, lab, or host that has not adopted it ([Chapter Twenty-Three §5](../../../core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority)).
 
 ## If you want to look further
 

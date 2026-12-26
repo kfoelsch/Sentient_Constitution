@@ -1,6 +1,6 @@
 <!-- locale: zh -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 855b9613b6f972c34ef0707fe27387015586b224599c5fe9bada8efdc3d0b25a -->
+<!-- canonical-section-sha256: cd946dd5998dc7346552bf02826cb474261e632790b896e7783f680a31c488ed -->
 <!-- source-title: Article X-C: Stakeholder Role and Participation Rights -->
 <!-- source-anchor: #article-x-c-stakeholder-role-and-participation-rights -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -47,6 +47,6 @@
   - 根据**第四章第X-B条**（*治理参与与投票资格*）实施的治理投票冻结，本身不会限制利益相关者的发言权。暂停或限制利益相关者参与，须实施**利益相关者参与**冻结，例如在满足适用条件时，依照[第十章第5.5节 特殊冻结](core_12.000_violation_consequences.md#45-special-locks)实施**利益相关者参与资格冻结**。
 - **独立审计与质疑：** 不得仅由其适用对象系统自行定义或限制利益相关者的能动性、地位及参与权。这些权利仍须依照已采纳的实施文本接受独立审计并可受质疑。
 - **对排斥提出异议：** 对排斥或权重不足提出异议的机制，遵循本章开篇的**解释枢纽**——质疑与救济；审计与核验——以及已采纳的实施文本。
-  - 跨领域实施协调通过有感知能力者宪法[第二十四章](core_24.000_incorporation.md)纳入，包括.
-    - **CJS-24.110 §3** (跨实施信任完整性（联合运行模型）);
+  - 跨领域实施协调通过有感知能力者宪法[第二十三章](core_22.000_incorporation.md)纳入，包括.
+    - **CJS-23.110 §3** (跨实施信任完整性（联合运行模型）);
     - [CJS-3.105 运行集群库](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) → [CJS-3.135 跨路径综合运行](corpus_joint_structure/cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23).

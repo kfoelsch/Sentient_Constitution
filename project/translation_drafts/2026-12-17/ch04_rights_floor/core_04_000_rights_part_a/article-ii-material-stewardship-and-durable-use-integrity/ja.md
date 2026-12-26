@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc -->
-<!-- canonical-section-sha256: b1f49c0d9a9e37c3e514dc8416b1dd5258aa95123033cbf55a744bf812f6842b -->
+<!-- canonical-section-sha256: a8205c6b03a7de8b98010bf0e8d60f90a0080035c549db75f36f3ed9b1f5947e -->
 <!-- source-title: Article II: Material Stewardship and Durable-Use Integrity -->
 <!-- source-anchor: #article-ii-material-stewardship-and-durable-use-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,4 +34,4 @@
 
 **認証：** システムや機関の行為が本条を適用させる場合、整合認証は[サブコア 8-B §6.7 物的管理と長期使用の評価](subcore_08.020_system_alignment_certification_evaluation.md#67-material-stewardship-and-durable-use-evaluation)に基づき評価する。認証はこの最低基準を適用し、狭めない。
 
-**実施文書に委ねる事項：** **第II条**（*物的管理と長期使用の完全性*）の対象製品、修理・保守の資格、義務が発生する閾値、終了製品のエスクローと停止の措置は、[第二十四章](core_24.000_incorporation.md)に基づき採用される実施文書に委ねる。
+**実施文書に委ねる事項：** **第II条**（*物的管理と長期使用の完全性*）の対象製品、修理・保守の資格、義務が発生する閾値、終了製品のエスクローと停止の措置は、[第二十三章](core_22.000_incorporation.md)に基づき採用される実施文書に委ねる。

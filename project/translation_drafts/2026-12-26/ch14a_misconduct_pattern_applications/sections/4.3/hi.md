@@ -1,6 +1,6 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 88e6bcfff7ef145edd821f934e665d551bd132fb87ca80b85c4e5bb2a07c0798 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 76ad255e2641c9f659043dd72cdbb10b8a5217b7947c39bf89342ec2d164dd49 -->
 <!-- source-title: 4.3 Info-Sphere Zone Flooding -->
 <!-- source-anchor: #43-info-sphere-zone-flooding -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -30,7 +30,7 @@
       - **अध्याय तीन**।
 - **अधिकार और कार्यान्वयन संदर्भ:**
   - अधिकार और सत्यापन: **अध्याय चार** में [अनुच्छेद XI-B: सामान्य अभिव्यक्ति](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) और [अनुच्छेद XVIII: लेखापरीक्षा, पारदर्शिता और स्वतंत्र सत्यापन](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification)। ये पदनाम समीक्षा हटाए बिना अधिकार-न्यूनतम और सत्यापन अनुशासन देते हैं।
-  - कार्यान्वयन संदर्भ: सारगत रूप से प्रासंगिक होने पर अंगीकृत **[उपमूल 4-A — डेटा प्रकार](subcore_04.010_data_types.md#subcore-4-a-data-types) और [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*सूचना प्रकार और संचालन*)** तथा **अध्याय चौबीस** के अंतर्गत संस्थागत कार्यान्वयन।
+  - कार्यान्वयन संदर्भ: सारगत रूप से प्रासंगिक होने पर अंगीकृत **[उपमूल 4-A — डेटा प्रकार](subcore_04.010_data_types.md#subcore-4-a-data-types) और [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*सूचना प्रकार और संचालन*)** तथा **अध्याय तेईस** के अंतर्गत संस्थागत कार्यान्वयन।
 
 </details>
 
@@ -97,7 +97,7 @@
 - **अध्याय चार** के अंतर्गत अधिकार-न्यूनतम कार्यान्वयन;
 - **अनुच्छेद XVIII** (*लेखापरीक्षा, पारदर्शिता और स्वतंत्र सत्यापन*) की सत्यापन और लेखापरीक्षण-योग्यता अनुशासन;
 - निर्दिष्ट होने पर **[उपमूल 4-A — डेटा प्रकार](subcore_04.010_data_types.md#subcore-4-a-data-types) और [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*सूचना प्रकार और संचालन*)** का संचालन; और
-- **अध्याय चौबीस** के अंतर्गत संस्थागत शासन।
+- **अध्याय तेईस** के अंतर्गत संस्थागत शासन।
 
 यह उपखंड बताता है कि ऐसा आचरण कब इस फ़ाइल के अंतर्गत अंतिम ACMD से संबंधित हो सकता है। संचालन नियम इस फ़ाइल में नहीं लाए जाते।
 

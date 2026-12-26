@@ -1,6 +1,6 @@
 <!-- locale: mr -->
 <!-- source-file-sha256: 98d8ee26b96fa0925607c6109c8a1fd87e67d37e6685cd93db6e244364c81778 -->
-<!-- canonical-section-sha256: e72cd91607bdf296fff54e9f13a0546babb19101c61fb785db087aa0d1a1e1eb -->
+<!-- canonical-section-sha256: cf5141b2fad774055de41e2977774dd492aef996224b5eca50d5b3d416c0950d -->
 <!-- source-title: 10. Relationship to Later Processes -->
 <!-- source-anchor: #10-relationship-to-later-processes -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -16,8 +16,8 @@
 - पुढील उपयोग:
   - [S8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation);
   - [S10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
-  - [अध्याय 16](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000);
-  - [अध्याय 20](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000).
+  - [अध्याय 15](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000);
+  - [अध्याय 19](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000).
 - सोबत वाचा: [अधिकार-स्तर आणि अंतर्गत श्रेणी](definitions/corpus_and_authority.md#owner-non-relocation); [पहिल्या अध्यायातील जबाबदारी नोंदणी](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
 </details>
 

@@ -1,6 +1,6 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: 49f645030920b11f2b721a885aff1d23f1fb3adb6e56fcbc25ca1f2389e8038b -->
-<!-- canonical-section-sha256: 3db473e6600765c097db93deb06e23fcb8497587d12ad4c544cc5e9d9edb75c5 -->
+<!-- source-file-sha256: b0e50d974aad8a2dca24f0a82fd224d9bcecdc653fed7e81e84ce673043bfbe8 -->
+<!-- canonical-section-sha256: 2554df40a87f4e8a6eae4e04967353d200da97cecf724766ab9a3638e807e029 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -35,7 +35,7 @@
   - [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) अंतिम प्रस्थिति प्रभाव, पुनर्स्थापन और प्रवर्तन बताता है।
 - योग्य उल्लंघन अक्ष स्लॉट 7–9 का प्रस्थिति अभिलेख [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) जाता है, जो केवल संविधान-विरोधी कदाचार नामांकन (ACMD) तय करता है।
   - मामला [Subcore 14-A §3 Pattern applications and criteria routing](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity) में किसी हमले के प्रकार जैसा लगे तो यह फ़ाइल सत्यापित प्रस्थिति अभिलेख के आधार पर केवल यह तय करती है कि प्राणी को नियंत्रित मार्ग से बाहर रखा जाए या नहीं। अध्याय चौदह ACMD अलग से तय करता है।
-- [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) मंच इन निर्णयों की निगरानी करते हैं। त्रुटि या महत्वपूर्ण नए तथ्य सत्यापित करने वाला मंच अभिलेख को अलग रख सकता है या उसके अद्यतन, सुधार अथवा प्रतिस्थापन की मांग कर सकता है ([§3.5 Changes Come Only through Chapter Ten](#35-changes-come-only-through-chapter-ten))।
+- [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) मंच इन निर्णयों की निगरानी करते हैं। त्रुटि या महत्वपूर्ण नए तथ्य सत्यापित करने वाला मंच अभिलेख को अलग रख सकता है या उसके अद्यतन, सुधार अथवा प्रतिस्थापन की मांग कर सकता है ([§3.5 Changes Come Only through Chapter Ten](#35-changes-come-only-through-chapter-ten))।
 
 **दायरा:** यह फ़ाइल इस क्रम में काम करती है और [§4.4 Processing Order](#44-processing-order) पूरा क्रम बताता है:
 

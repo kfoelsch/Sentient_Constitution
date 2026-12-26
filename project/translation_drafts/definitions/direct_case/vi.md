@@ -5,7 +5,7 @@ Nguồn tiếng Anh: `definitions/forums_and_routing.md`, SHA-256 `ac7eb1f244b3e
 <details>
 <summary><strong>Dấu vết</strong></summary>
 
-- Chủ thể phụ trách: [Chương Mười Sáu §5.1 Tiếp nhận](../core_16.000_forum.md#51-intakes) (16.000 §5.1); đọc cùng [Chương Mười Sáu §4.3 Diễn đàn mặc định](../core_16.000_forum.md#43-default-venue) (16.000 §4.3) (định tuyến theo lợi ích chính bị đặt cược).
+- Chủ thể phụ trách: [Chương Mười lăm §5.1 Tiếp nhận](../core_15.000_forum.md#51-intakes) (15.000 §5.1); đọc cùng [Chương Mười lăm §4.3 Diễn đàn mặc định](../core_15.000_forum.md#43-default-venue) (15.000 §4.3) (định tuyến theo lợi ích chính bị đặt cược).
 - Đọc cùng:
   - [Vụ việc Rà soát](forums_and_routing.md#defa215-review-case),
   - [Hồ sơ Vụ việc của Diễn đàn](forums_and_routing.md#defa25-forum-case-record),

@@ -5,7 +5,7 @@
 <details>
 <summary><strong>سراغ</strong></summary>
 
-- مستند ماخذ: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5)۔
+- مستند ماخذ: [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5)۔
 - کلسٹر کا جزو: کوئی نہیں۔
 - [Tier Window](../timing_and_urgency.md#defc-i41-tier-window) اور [Intake Target](../timing_and_urgency.md#defc-i24-intake-target) کے ساتھ پڑھیں۔
 
@@ -25,7 +25,7 @@
     - نافذ اقدام کا جائزہ، اندراج اور اطلاع، جن کے لیے ذمہ دار متن الگ مدت مقرر کرتا ہے؛ یا
     - ایسی ریکارڈ ذمہ داریاں جو عمل کا ریکارڈ “عمل کے وقت” مانگتی ہیں۔ یہ ریکارڈ کے لیے ڈیزائن کے اصول [Chapter Two §15.4 Document at Action](../core_02.040_stewardship_capacity_principles.md#154-document-at-action) کے تابع ہیں، کسی مدت کے نہیں۔
   - **انحصار:** کوئی نہیں۔
-  - درجے، مدتیں اور تاخیر کے خلاف نظم [Chapter Seventeen §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) میں بیان ہیں۔ یہ اندراج صرف Chapter Three کا مفہوم بتاتا ہے۔
+  - درجے، مدتیں اور تاخیر کے خلاف نظم [Chapter Sixteen §5](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) میں بیان ہیں۔ یہ اندراج صرف Chapter Three کا مفہوم بتاتا ہے۔
 
 <a id="promptly-a"></a>
 - **پیمائش اور جائزہ**

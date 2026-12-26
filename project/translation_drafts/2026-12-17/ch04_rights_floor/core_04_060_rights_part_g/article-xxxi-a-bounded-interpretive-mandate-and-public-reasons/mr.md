@@ -1,4 +1,4 @@
-<!-- Locale: mr | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: a3507e5686198f85ed2ddb26dbc8a0748609f718825cc9c1faab71f2d397c597 | Source title: Article XXXI-A: Bounded Interpretive Mandate and Public Reasons | Source anchor: #article-xxxi-a-bounded-interpretive-mandate-and-public-reasons | AI-assisted, unreviewed -->
+<!-- Locale: mr | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: 49f357d9da328008566df77acc661e6ed4215781038b73023d37157fc77c6a06 | Source title: Article XXXI-A: Bounded Interpretive Mandate and Public Reasons | Source anchor: #article-xxxi-a-bounded-interpretive-mandate-and-public-reasons | AI-assisted, unreviewed -->
 
 #### अनुच्छेद XXXI-A: मर्यादित अर्थलावणीचे अधिकारक्षेत्र आणि सार्वजनिक कारणे
 
@@ -14,7 +14,7 @@
 
 या अनुच्छेदात Constitutional Forums चे मर्यादित अधिकारक्षेत्र आणि त्याच्या सीमा निश्चित केल्या आहेत:
 
-- **मर्यादित अधिकारक्षेत्र:** Constitutional Forums फक्त मर्यादित विषयांवर बंधनकारक अर्थलावणीचे निर्णय देऊ शकतात: घटनात्मक व्याप्ती; Rights-Floor शी सुसंगतता; प्रस्तावित दुरुस्ती या संविधानाच्या मूलभूत संरक्षणांना कमकुवत करते का हा प्रश्न ( [Chapter Twenty-One §4](core_21.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) मधील Substantive Test 1 नुसार), सार्वजनिक टिप्पणीची मुदत [Chapter Twenty-Two §3.2](core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) नुसार संपल्यानंतर; आणि Chapters One through Fourteen मधील संघर्षांचे निराकरण, त्यात Chapter Four मधील Foundational Rights यांचा समावेश.
+- **मर्यादित अधिकारक्षेत्र:** Constitutional Forums फक्त मर्यादित विषयांवर बंधनकारक अर्थलावणीचे निर्णय देऊ शकतात: घटनात्मक व्याप्ती; Rights-Floor शी सुसंगतता; प्रस्तावित दुरुस्ती या संविधानाच्या मूलभूत संरक्षणांना कमकुवत करते का हा प्रश्न ( [Chapter Twenty §4](core_19.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) मधील Substantive Test 1 नुसार), सार्वजनिक टिप्पणीची मुदत [Chapter Twenty-One §3.2](core_20.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) नुसार संपल्यानंतर; आणि Chapters One through Fourteen मधील संघर्षांचे निराकरण, त्यात Chapter Four मधील Foundational Rights यांचा समावेश.
 - **मर्यादा:** Constitutional Forums किंवा त्यांच्या पॅनेलनी खुल्या टोकाचे धोरण-नियंत्रण किंवा कार्यकारी आदेश स्वीकारू नयेत; अपरिवर्तनीय संरक्षणे कमी करू नयेत; स्वतःचे अधिकारक्षेत्र अंतिमरीत्या वाढवू नये; आव्हानाचे मार्ग स्थगित करू नयेत; किंवा नियुक्त अंमलबजावणी जबाबदारांना बाजूला करू नये—जोपर्यंत घटनात्मक प्रश्नासाठी [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#authority-stack-c) अंतर्गत असा निर्णय आवश्यक नाही.
 - **सार्वजनिक कारणे आणि लेखापरीक्षणक्षमता:** बंधनकारक अर्थलावणीचे निर्णय अर्थपूर्ण आव्हानासाठी वेळेत प्रकाशित केले पाहिजेत. प्रकाशनात घटनात्मक तर्क, पुराव्याचा आधार, अनिश्चिततेची हाताळणी आणि स्वतंत्र पुनरावलोकनासाठी आवश्यकरीत्या नाकारलेले पर्याय असले पाहिजेत.
 

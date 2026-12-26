@@ -40,11 +40,11 @@
 未通过通常限制测试的高影响或稳定性说法不能为压制受保护活动辩护。
 
 - 金钱不是言论。为影响选任、决定或决策机构而给予或花费金钱、信贷或实物支持属于行为。每个存在有完整的自身发声权，但无权无限花钱放大声音。
-  - 影响选任的捐助和支出限制获准且受期待，不按内容或发言者限制审查。包括20 §3.2.4的上限、合格来源及第三方支出，以及XVI-B/C的礼物和资金底线。 [20 §3.2.4](core_20.000_governance.md#324-selection-funding-boundaries) · [XVI-B](#article-xvi-b-conflicts-of-interest-gifts-and-benefits) · [XVI-C](#article-xvi-c-funding-integrity)
+  - 影响选任的捐助和支出限制获准且受期待，不按内容或发言者限制审查。包括20 §3.2.4的上限、合格来源及第三方支出，以及XVI-B/C的礼物和资金底线。 [20 §3.2.4](core_18.000_governance.md#324-selection-funding-boundaries) · [XVI-B](#article-xvi-b-conflicts-of-interest-gifts-and-benefits) · [XVI-C](#article-xvi-c-funding-integrity)
   - 限制须观点中立，对所有候选人、目标和政党一视同仁，不得压制反对者。上限和披露不得阻止普通资源者参与。
 - 表达不是行为的护盾。讲话、出版、设计或政策若实施伤害、骚扰和霸凌、残酷或歧视，应按其所述、所要求或所为裁断。个体和机构适用同一测试。依2 §7.5，批评不是伤害。 [2 §7.5](core_02.000_values_principles.md#75-expression-and-the-harm-line)
   - 自身表达若为经核实的骚扰、虐待、心理操纵、威胁或欺诈等违规手段，可依12 §4.4.8锁定重复行为。须最高审查并以行为命名，不以观点或主题命名。不得涉及批评、异议、和平抗议、新闻、请愿、证言、辩护或举报。 [12 §4.4.8](core_12.000_violation_consequences.md#448-expression-locks)
 
-XI-B、XI-C、XI-E和XII-A规定宪法底线，涵盖平台、广播和新闻编辑室的规则并不完整。第24章规定许可、认证、广播、内容管理和数字集会，不得削减底线。 [24](core_24.000_incorporation.md)
+XI-B、XI-C、XI-E和XII-A规定宪法底线，涵盖平台、广播和新闻编辑室的规则并不完整。第23章规定许可、认证、广播、内容管理和数字集会，不得削减底线。 [24](core_22.000_incorporation.md)
 
 可能与XII-B同意、XIV参与、XXII信息完整性、XVIII-A可审计性和XXVII-E受保护活动冲突。依2 §12.1.5解决，不得削弱任何底线。

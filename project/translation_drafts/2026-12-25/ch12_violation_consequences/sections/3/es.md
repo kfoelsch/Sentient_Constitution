@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: 17b54543e9e55b6a17ffd8b074db935bc0fad067f3bba9ea7e1af611a46da1b5 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: cba6a11ebc82e16a594d4356dbead42f8389fb9541974eb369eeb1a406bf31ab -->
 <!-- source-title: 3. Violation, Correction, and Prevention -->
 <!-- source-anchor: #3-violation-correction-and-prevention -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,4 +11,4 @@
 
 Esta sección es la vertiente de infracción de la Pregunta 3. Parte de un registro de posición de infracción que [Subnúcleo 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) ha verificado y [Subnúcleo 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) ha medido, y decide las consecuencias de la infracción (reparación, corrección y prevención) solo a partir de ese registro ([Subnúcleo 10-F §4.4 Orden de procesamiento](subcore_10.060_standing_integration.md#44-processing-order), paso 4). **Independencia:** la contribución, tratada en [§3 Consecuencias de la contribución](core_11.000_contribution_consequences.md#3-contribution-consequences), no es una entrada para reparación, corrección, salvaguardia, asignación de bloqueos o expresión pública voluntaria de responsabilidad. Puede mostrar capacidad para cumplir una obligación, pero no cambiarla ni alterar el estado no resuelto que la sustenta. La única excepción es la ayuda posterior a la infracción, que puede contar como restitución según [§3.1.2 Reparación](#312-remedy); la ayuda anterior nunca cuenta.
 
-Los foros del [Capítulo Dieciséis](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) supervisan la aplicación lícita, la impugnación, el alivio provisional y la tramitación oportuna de estas decisiones. No sustituyen el deber de este capítulo de decidir reparación, corrección y prevención a partir del registro verificado. Cómo llega el trabajo de un foro al propio registro de posición se explica en [Subnúcleo 10-B §4.7 Límite del foro](subcore_10.020_standing_assessment.md#47-forum-boundary).
+Los foros del [Capítulo Quince](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) supervisan la aplicación lícita, la impugnación, el alivio provisional y la tramitación oportuna de estas decisiones. No sustituyen el deber de este capítulo de decidir reparación, corrección y prevención a partir del registro verificado. Cómo llega el trabajo de un foro al propio registro de posición se explica en [Subnúcleo 10-B §4.7 Límite del foro](subcore_10.020_standing_assessment.md#47-forum-boundary).

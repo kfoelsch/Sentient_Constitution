@@ -1,6 +1,6 @@
 <!-- locale: ta -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: 8561d2e947cbe3bf1682a4cd0b346d31d0f256050e7f6d03972c54c63301841d -->
+<!-- canonical-section-sha256: 07291aac78e073cc3e164614b6d074ccab00f01e4ba2f16a6a8cd1fadf1aa969 -->
 <!-- source-title: Article XVI-C: Funding Integrity -->
 <!-- source-anchor: #article-xvi-c-funding-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <summary><strong><span style="color: #2563eb;">தடமறிதல்</span></strong></summary>
 
 - மூலங்கள்: கொள்கைகள், அத்தியாயம் 2 · [§19 ஊக்க ஒத்திசைவும் அமைப்பு கைப்பற்றலும்](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [கட்டுரை XVI செல்வாக்கும் ஊழல் எதிர்ப்புப் பாதுகாப்புகளும்](#article-xvi-influence-and-anti-corruption-safeguards)
-- உடன் படிக்கவும்: [துணை மையம் 4-F §6 பரிசுகள், தோற்றமளிக்கும் முரண்பாடுகள் மற்றும் நிதி நேர்மை](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [அத்தியாயம் 13 §5.2 தீர்வு அமைப்பின் நீடித்த தன்மை](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) · [அத்தியாயம் 16 §3.2.2 ஊக்கங்களும் மாற்றீடு செய்யாமையும்](core_16.000_forum.md#322-incentives-and-non-substitution)
+- உடன் படிக்கவும்: [துணை மையம் 4-F §6 பரிசுகள், தோற்றமளிக்கும் முரண்பாடுகள் மற்றும் நிதி நேர்மை](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [அத்தியாயம் 13 §5.2 தீர்வு அமைப்பின் நீடித்த தன்மை](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) · [அத்தியாயம் 15 §3.2.2 ஊக்கங்களும் மாற்றீடு செய்யாமையும்](core_15.000_forum.md#322-incentives-and-non-substitution)
 </details>
 
 <br>

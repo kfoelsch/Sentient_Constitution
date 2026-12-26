@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: 2f4538fae925cf5bbde5f2a3dd3737a4fcabbcd8c7afca9ff9c72aec8b62048b -->
-<!-- canonical-section-sha256: b1b0ab9e1e7bdbf10772cc11c2ef545f1be049d6ca1322239a8260d95ecb081a -->
+<!-- canonical-section-sha256: f0c8bf463243ca9cd40787889fc2b8d9d089d4a34b6e73e5a79d3934b396b4eb -->
 <!-- source-title: Article IV-C: Lifelong and Adaptive Learning and Contestability -->
 <!-- source-anchor: #article-iv-c-lifelong-and-adaptive-learning-and-contestability -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -35,7 +35,7 @@
   - đào tạo lại;
   - được hỗ trợ trong quá trình chuyển đổi.
 
-  Các cơ hội đó phải ngăn việc năng lực tự chủ bị vô hiệu hóa do sự lỗi thời hoặc tình trạng bị trói buộc áp đặt. Chúng cũng phải bao gồm các lộ trình phát triển công bằng để đảm nhận trách nhiệm giám hộ có ý nghĩa hiến định theo **Chương Hai mươi, mục 7** — *Vai trò được ủy quyền, phát triển năng lực và đóng góp*.
+  Các cơ hội đó phải ngăn việc năng lực tự chủ bị vô hiệu hóa do sự lỗi thời hoặc tình trạng bị trói buộc áp đặt. Chúng cũng phải bao gồm các lộ trình phát triển công bằng để đảm nhận trách nhiệm giám hộ có ý nghĩa hiến định theo **Chương Mười chín, mục 7** — *Vai trò được ủy quyền, phát triển năng lực và đóng góp*.
 - **Minh bạch và quyền tranh nghị trong hệ thống học tập:** Khi trường học, nền tảng hoặc hệ thống đào tạo có thể ảnh hưởng đáng kể đến tương lai của một hữu thể có tri giác thông qua điểm số, xếp hạng, đề xuất hoặc phân bổ vị trí, người đó phải có thể biết các quyết định được đưa ra như thế nào, yêu cầu kiểm tra chúng và tranh nghị nếu chúng sai.
 
   Các hệ thống đó không được núp sau những quy tắc bí mật không thể bị xem xét. Chúng cũng không được gây sức ép hoặc lừa dối các hữu thể có tri giác để họ chọn điều mà họ sẽ không tự do lựa chọn.

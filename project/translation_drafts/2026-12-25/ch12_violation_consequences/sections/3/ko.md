@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: 17b54543e9e55b6a17ffd8b074db935bc0fad067f3bba9ea7e1af611a46da1b5 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: cba6a11ebc82e16a594d4356dbead42f8389fb9541974eb369eeb1a406bf31ab -->
 <!-- source-title: 3. Violation, Correction, and Prevention -->
 <!-- source-anchor: #3-violation-correction-and-prevention -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,4 +11,4 @@
 
 이 절은 질문 3의 위반 측이다. [하위 본문 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)가 검증하고 [하위 본문 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it)가 측정한 위반 지위 기록에서 시작하여 그 기록만으로 구제, 시정, 예방을 결정한다([하위 본문 10-F §4.4 처리 순서](subcore_10.060_standing_integration.md#44-processing-order), 단계 4). **독립성:** [§3 기여의 결과](core_11.000_contribution_consequences.md#3-contribution-consequences)가 다루는 기여는 구제, 시정, 보호, 잠금 배정 또는 자발적 공개 책임 표현의 입력이 아니다. 의무 이행 역량을 보여 줄 수 있어도 의무나 이를 뒷받침하는 미해결 상태를 바꾸지 못한다. 유일한 예외는 위반 후의 도움으로, [§3.1.2 구제](#312-remedy)에 따라 반환으로 인정될 수 있다. 위반 전의 도움은 인정되지 않는다.
 
-[제16장](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)에 따른 포럼은 결정의 적법한 이행, 이의제기, 임시 구제, 적시 이송을 감독한다. 검증된 지위 기록에서 구제, 시정, 예방을 결정하는 이 장의 의무를 대신하지 않는다. 포럼의 업무가 지위 기록 자체에 미치는 범위는 [하위 본문 10-B §4.7 포럼 경계](subcore_10.020_standing_assessment.md#47-forum-boundary)에 있다.
+[제15장](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)에 따른 포럼은 결정의 적법한 이행, 이의제기, 임시 구제, 적시 이송을 감독한다. 검증된 지위 기록에서 구제, 시정, 예방을 결정하는 이 장의 의무를 대신하지 않는다. 포럼의 업무가 지위 기록 자체에 미치는 범위는 [하위 본문 10-B §4.7 포럼 경계](subcore_10.020_standing_assessment.md#47-forum-boundary)에 있다.

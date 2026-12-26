@@ -1,6 +1,6 @@
 <!-- locale: tr -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 0cf9c5e71b579266f3a9a2b72cda61a3b3ebd2a2616fc0d14008472efb4680c4 -->
+<!-- canonical-section-sha256: 4964522c13795926bc98f76b369069feee807be5609e44e9b8ff33faa50b3602 -->
 <!-- source-title: 7. Due-Process Safeguards, Remedy, and Prevention -->
 <!-- source-anchor: #7-due-process-safeguards-remedy-and-prevention -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -23,7 +23,7 @@
   - [Alt Çekirdek 14-A — §7.2](subcore_14.010_misconduct_pattern_applications.md#72-infrastructure-denial-destruction-or-dependency-cutoff-conduct) (*Altyapıyı reddetme, yok etme veya bağımlılığı kesme davranışı*);
   - [Alt Çekirdek 14-A — §8](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction) (*Hesap verebilirliğin engellenmesi*).
 - Sonraki: [§7.1](#71-remedy-and-correction-anti-constitutional) (*Giderim ve Düzeltme (Anayasa Karşıtı)*); [§7.2](#72-prevention--anti-constitutional-locks) (*Önleme — Anayasa Karşıtı Kilitler*); [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*Gönüllü Kamusal Hesap Verebilirlik İfadesi (Anayasa Karşıtı)*).
-- Forum kuralları: [On Altıncı Bölüm §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) ve [On Yedinci Bölüm §4 Üst mercie taşıma ve karara bağlanacak sorular](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) varsayılan Bütünlük liderliğini, forum ailesinin usul uygulamasını, devri ve sertifikasyonu kapsar. **Bölüm 7**’yi **Dördüncü Bölümdeki XXIX Maddesi** (*Doğrulanmış İhlal Sonrası Adalet*) ile okuyun.
+- Forum kuralları: [On beşinci Bölüm §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) ve [On altıncı Bölüm §4 Üst mercie taşıma ve karara bağlanacak sorular](core_15.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (16.000 §4) varsayılan Bütünlük liderliğini, forum ailesinin usul uygulamasını, devri ve sertifikasyonu kapsar. **Bölüm 7**’yi **Dördüncü Bölümdeki XXIX Maddesi** (*Doğrulanmış İhlal Sonrası Adalet*) ile okuyun.
 - Şunlarla okuyun: inceleme ve yayımlama güvenceleri için [XXIX-A Maddesi: Adaletin Amacı ve Kapsamı](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope); yayımlama standartları için [3-A ile 3-C Alt Çekirdekleri](subcore_03.010_definition_structure.md); burada özelleştirilen giderim → kilitler → ifade genel kuralları için [On İkinci Bölüm §3](core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (12.000 §3) (*İhlal, Düzeltme ve Önleme*).
 </details>
 

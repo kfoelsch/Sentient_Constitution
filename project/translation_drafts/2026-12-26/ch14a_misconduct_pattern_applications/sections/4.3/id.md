@@ -1,6 +1,6 @@
 <!-- locale: id -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 88e6bcfff7ef145edd821f934e665d551bd132fb87ca80b85c4e5bb2a07c0798 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 76ad255e2641c9f659043dd72cdbb10b8a5217b7947c39bf89342ec2d164dd49 -->
 <!-- source-title: 4.3 Info-Sphere Zone Flooding -->
 <!-- source-anchor: #43-info-sphere-zone-flooding -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -30,7 +30,7 @@
       - **Bab Tiga**.
 - **Konteks hak dan pelaksanaan:**
   - Hak dan verifikasi: [Pasal XI-B: Ekspresi Biasa](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) dan [Pasal XVIII: Audit, Transparansi, dan Verifikasi Independen](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) dalam **Bab Empat**. Keduanya menyediakan Lantai Hak dan disiplin verifikasi tanpa memindahkan tinjauan penetapan.
-  - Konteks pelaksanaan: **[Subinti 4-A — Jenis Data](subcore_04.010_data_types.md#subcore-4-a-data-types) dan [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*jenis dan penanganan informasi*)** yang diadopsi serta pelaksanaan institusional menurut **Bab Dua Puluh Empat** jika relevan secara material.
+  - Konteks pelaksanaan: **[Subinti 4-A — Jenis Data](subcore_04.010_data_types.md#subcore-4-a-data-types) dan [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*jenis dan penanganan informasi*)** yang diadopsi serta pelaksanaan institusional menurut **Bab Dua puluh tiga** jika relevan secara material.
 
 </details>
 
@@ -97,7 +97,7 @@ Berikut contoh cara dalam cakupan yang tidak terbatas pada daftar ini:
 - pelaksanaan Lantai Hak menurut **Bab Empat**;
 - disiplin verifikasi dan kemampuan audit **Pasal XVIII** (*Audit, Transparansi, dan Verifikasi Independen*);
 - **penanganan menurut [Subinti 4-A — Jenis Data](subcore_04.010_data_types.md#subcore-4-a-data-types) dan [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*jenis dan penanganan informasi*)** jika ditetapkan; dan
-- tata kelola institusional menurut **Bab Dua Puluh Empat**.
+- tata kelola institusional menurut **Bab Dua puluh tiga**.
 
 Subbagian ini menyatakan kapan perilaku demikian dapat terkait dengan ACMD final dalam berkas ini. Aturan operasional tidak dipindahkan ke berkas ini.
 

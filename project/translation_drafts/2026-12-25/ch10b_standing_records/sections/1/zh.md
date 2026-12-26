@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 5617f91cafead8f2b99a488e4c409fcf4d43614c56bc292ead825663fa647212 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: c044fd50da27463799900fc7260f8d7828ec94dcb92c193238c8ef35046204cf -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -46,6 +46,6 @@
 
 - 核实事实好坏程度（问题 2）交由 [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it)；
 - 后续事项交由 [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)；以及
-- 地位记录的论坛监督交由 [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)（**第 4.7 节**，*论坛边界*）。
+- 地位记录的论坛监督交由 [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)（**第 4.7 节**，*论坛边界*）。
 
 

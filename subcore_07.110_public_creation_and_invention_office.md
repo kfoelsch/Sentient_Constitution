@@ -21,7 +21,7 @@ Subcore 7-K is the constitutional owner of **unified public registration of expr
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
 - Read with: [Article XXIII-D](core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*).
 
 </details>
@@ -36,7 +36,7 @@ Subcore 7-K is the constitutional owner of **unified public registration of expr
 
 - **What it does:**
   - **One office, two registries:** holding both the Expressive Works Registry (§4 *Expressive Works Registry*) and the Functional Works Registry (§5 *Functional Works Examination, Prior Art, and Disclosure Registry*) inside one Independent Body stops claimants from gaming the boundary between creative works and functional works.
-  - **Registers and examines, never adjudicates:** it examines functional claims, verifies disclosure and novelty, maintains public expiry schedules, and publishes open-licensing fee schedules. Infringement disputes, injunctions, remedies, and misconduct proceedings belong to independent Chapter Seventeen forums.
+  - **Registers and examines, never adjudicates:** it examines functional claims, verifies disclosure and novelty, maintains public expiry schedules, and publishes open-licensing fee schedules. Infringement disputes, injunctions, remedies, and misconduct proceedings belong to independent Chapter Sixteen forums.
 - **What it requires:**
   - **Voluntary for expressive works, disclosure-first for functional works:**
     - **Expressive works:** creators hold copyright-like rights and attribution under **Article XXIII-E** (*Creative and Expressive Works*) without having to register. Voluntary registration gives them an open provenance and timestamp record.
@@ -61,7 +61,7 @@ Subcore 7-K is the constitutional owner of **unified public registration of expr
 - **Stand in the way of creation:**
   - **Gatekeep:** block, delay, or require prior approval for creating, publishing, sharing, repairing, researching, or experimenting with any expressive or functional work; or
   - **Narrow always-open uses:** let a registration, an examination decision, or a fee schedule narrow or price out repair, safety work, interoperability, archiving, research, education, or migration under **Article XXIII-F** (*Inventions, Processes, and Functional Systems*), or interfere with an independent prior user's continued use;
-- **Judge or punish:** decide infringement disputes, order injunctions, seize goods, impose fines, or sanction claimants or users. It refers the documented record of these to the relevant [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) or [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums):
+- **Judge or punish:** decide infringement disputes, order injunctions, seize goods, impose fines, or sanction claimants or users. It refers the documented record of these to the relevant [Technical Forum Domain](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) or [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums):
   - suspected intentional withholding of known prior art;
   - fraudulent filings; and
   - refusals to honor open-licensing duties;
@@ -83,7 +83,7 @@ Subcore 7-K is the constitutional owner of **unified public registration of expr
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXIII-D](core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*).
-- Read with: [Chapter Two §19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
+- Read with: [Chapter Two §19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) (2.050 §19).
 
 </details>
 
@@ -122,8 +122,8 @@ Subcore 7-K is the constitutional owner of **unified public registration of expr
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
-- Read with: [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Read with: [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2).
 
 </details>
 
@@ -252,7 +252,7 @@ To administer [Article XXIII-G](core_04.030_rights_part_d.md#article-xxiii-g-ope
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
 - Read with: [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here).
 
 </details>
@@ -275,7 +275,7 @@ The office works with these bodies, and with the Independent Bodies among them o
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
 - Read with: [Article XXIII-D](core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*).
 
 </details>
@@ -288,7 +288,7 @@ These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
 - *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
-- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+- the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
 
@@ -302,8 +302,8 @@ For this office:
   - its disclosure-sufficiency standards and conflict screening; and
   - its LEQU fee calculations.
 - **Challenge:** any claimant, user, community, or affected sentient may challenge a classification, grant, denial, prior-art re-examination outcome, fee schedule, or reclassification:
-  - **Technical disputes:** before a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the dispute is technical, novelty-based, or valuation-based; or
-  - **Capture or conflict:** before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) where capture, conflict, or procedural violation is alleged.
+  - **Technical disputes:** before a [Technical Forum Domain](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the dispute is technical, novelty-based, or valuation-based; or
+  - **Capture or conflict:** before an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) where capture, conflict, or procedural violation is alleged.
 - **Scaling:** a shared office keeps its independence from filing fees and its open prior-art channel.
 
 <a id="9-statistical-process-control"></a>

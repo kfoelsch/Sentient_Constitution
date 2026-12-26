@@ -11,7 +11,7 @@
 
 - 上流：適時性測定群（*憲法上の測定としての迅速な解決と遅延防止規律*）；[第1章 §8.2 全体の連鎖の仕組み](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together)（1.000 §8.2）（*地位、統合、審理機関調整の過程*）。
 - 原則：第2章 [§9.2 憲法上の効率性](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency)、[第2章 §12.3 回避可能な負担の最小化](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden)（2.020 §12.3）、[第2章 §12.1.5 権利衝突手続](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test)（2.020 §12.1.5）。
-- 下流：[第17章 §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)（17.000 §5）（*重要性区分、過程の節目、遅延防止規律*）；[第17章 §5.1 緊急措置と継続の立証負担](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)（17.000 §5.1）（*緊急封じ込め後の通常の回復・異議申立期間と同じ外枠*）。
+- 下流：[第16章 §5](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)（16.000 §5）（*重要性区分、過程の節目、遅延防止規律*）；[第16章 §5.1 緊急措置と継続の立証負担](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)（16.000 §5.1）（*緊急封じ込め後の通常の回復・異議申立期間と同じ外枠*）。
 - スチュワード案内（運用規範ではない）：次の手順カード：[遅延](implementation/STEWARD_ENTRY_DOORS.md#delay)。
 </details>
 
@@ -27,7 +27,7 @@
 
 </details>
 
-<strong><span style="color: #2563eb;">実施：</span></strong>[指標登録簿と報告分類](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-5-metric-registry-and-reporting-taxonomy)。
+<strong><span style="color: #2563eb;">実施：</span></strong>[指標登録簿と報告分類](corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-5-metric-registry-and-reporting-taxonomy)。
 
 *平易な言葉で言えば、憲法上の問題解決は、迅速で効率的かつ公正な調整・回復の制度であり、害を何年も放置する倉庫ではない。重要な紛争は、受付、検証、地位測定、統合、救済を期限内に進めなければならない。迅速さを理由に事実確認を省き、誤った当事者を罰し、害に合わない修正を提示し、異議申立てや上訴を断つことはできない。*
 
@@ -42,15 +42,15 @@
     - 誤った当事者を罰する。
     - 害に合わない修正を提示する。
     - 異議申立てや上訴を断つ。
-- **審理機関と過程の監督：****第14章から第21章**を通じて付託される紛争について、以下は、本条の迅速・効率的・公正という最低基準に従い、[第17章 §5 迅速な解決、重要性区分、遅延防止規律](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)により統治される。
+- **審理機関と過程の監督：****第14章から第20章**を通じて付託される紛争について、以下は、本条の迅速・効率的・公正という最低基準に従い、[第16章 §5 迅速な解決、重要性区分、遅延防止規律](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)により統治される。
   - 重要性区分の分類
   - 過程段階の節目
   - 統合解決の外枠
   - 超過の審査
   - 遅延防止規律
 
-  分野別の例：[第14章〜第21章の適用事例](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes)。
-- **緊急事態後の通知と異議申立ての回復：**緊急事態により通常の通知または異議申立権が停止された場合、両方を[**第17章 §5.1 緊急措置と継続の立証負担**](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)に定める同じ区分期限内に回復しなければならない。それらの期限を超えて制限を維持するには、同節が求める必要性の書面による立証が必要である。本条は緊急時計を遅くしない。
+  分野別の例：[第14章〜第20章の適用事例](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes)。
+- **緊急事態後の通知と異議申立ての回復：**緊急事態により通常の通知または異議申立権が停止された場合、両方を[**第16章 §5.1 緊急措置と継続の立証負担**](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)に定める同じ区分期限内に回復しなければならない。それらの期限を超えて制限を維持するには、同節が求める必要性の書面による立証が必要である。本条は緊急時計を遅くしない。
 
 ---
 

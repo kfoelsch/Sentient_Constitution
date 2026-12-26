@@ -1,5 +1,5 @@
 <!-- locale: mr -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
 <!-- canonical-section-sha256: c733e7becf2bdf70db00196b75f08c8cd55db8db63803c068ea3a27cd0c814b7 -->
 <!-- source-title: 4.5.2 Stakeholder-Participation Standing Lock -->
 <!-- source-anchor: #452-stakeholder-participation-standing-lock -->

@@ -1,6 +1,6 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 952c3f71fdd22e38754bf2080912d1ee08d558738884fef1c73b6c5d005fa190 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 742706d910cf45821fa771932f88c7e5b1491b7fd5bcdb0c8193476a1c69b556 -->
 <!-- source-title: 7.2 Infrastructure Denial, Destruction, or Dependency Cutoff Conduct -->
 <!-- source-anchor: #72-infrastructure-denial-destruction-or-dependency-cutoff-conduct -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -24,7 +24,7 @@
       - [มาตรา XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*พื้นฐานความเชื่อถือได้และไว้วางใจได้*);
       - [มาตรา XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*การตรวจสอบ ความโปร่งใส และการยืนยันอิสระ*) และที่รับรองแล้ว
     - **หน้าที่ดูแล:**
-      - **[CS-20.305 — การดูแลระบบสำคัญ](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)**, **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*วงจรชีวิตระบบ*) และ **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*กลไกจำแนกระบบ*) และ [ซับคอร์ 8-A — การจำแนกระบบ](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** รวมการควบคุมโครงสร้างพื้นฐาน การพึ่งพา ความน่าเชื่อถือ และการจำแนกที่เกี่ยวข้องอย่างมีสาระสำคัญ
+      - **[CS-19.305 — การดูแลระบบสำคัญ](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)**, **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*วงจรชีวิตระบบ*) และ **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*กลไกจำแนกระบบ*) และ [ซับคอร์ 8-A — การจำแนกระบบ](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** รวมการควบคุมโครงสร้างพื้นฐาน การพึ่งพา ความน่าเชื่อถือ และการจำแนกที่เกี่ยวข้องอย่างมีสาระสำคัญ
 - **รูปแบบและการจัดส่งที่เกี่ยวข้อง:**
   - รูปแบบที่เกี่ยวข้อง [§7.1](#71-concentration-based-subversion-criteria-interaction) เมื่อการควบคุมโครงสร้างพื้นฐานทำให้ครอบงำหรือใช้การพึ่งพาในทางมิชอบ [§5.2](#52-unlawful-or-unconstitutional-command-conduct) เมื่อสั่งการ ทำอัตโนมัติ หรือบังคับทางเทคนิค และ [§6.2](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) เมื่อกดความรับผิดต่อการกระทำนั้น
   - การจัดส่งตามหัวข้อ (ต้องอ่านร่วม) [บทที่สิบสอง §4.5 ข้อจำกัดพิเศษ](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*การจัดส่งข้อจำกัดช่องทางตามคำถาม 3 สำหรับปฏิเสธโครงสร้างพื้นฐานหรือตัดการพึ่งพา — ข้อจำกัดทั่วไปเท่านั้น*)
@@ -227,6 +227,6 @@
 หัวข้อนี้ **ไม่** ทำดังนี้
 - สร้างกฎทั่วไปเรื่องเจ้าของสาธารณูปโภค;
 - ห้ามการกีดกันหรือควบคุมความปลอดภัยทั้งหมด; หรือ
-- ย้ายการดำเนินงานโครงสร้างพื้นฐานจากบทที่สี่ บทที่สิบหก ระเบียบระบบที่รับรอง หรือกฎหมายดำเนินงาน
+- ย้ายการดำเนินงานโครงสร้างพื้นฐานจากบทที่สี่ บทที่สิบห้า ระเบียบระบบที่รับรอง หรือกฎหมายดำเนินงาน
 
 ส่งการประเมินรูปแบบที่ระบุเข้าสู่เกณฑ์ ACMD และมาตรการคุ้มครองกระบวนการที่ชอบที่มีอยู่ในไฟล์นี้

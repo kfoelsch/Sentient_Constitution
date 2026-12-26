@@ -1,6 +1,6 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 953f4602ad8071d7ee14d3e55a79bc73ff7d2f61624296cb624cdc062eb9bd8b -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: 4c1789471079723f4af9d58dc67ad2ccc898d0664b7772ffc750cc87ccb126c1 -->
 <!-- source-title: 7.4 No Self-Custody -->
 <!-- source-anchor: #74-no-self-custody -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -17,7 +17,7 @@
 
 علاوه بر این استثنا:
 
-- **متولیان درون موضوع:** متولی‌ای که بخشی از موضوع سابقه است (در طرف، محدودهٔ منشور یا سامانهٔ مورد سابقه کار می‌کند) و مدیریت سامانهٔ حیاتی یا اختیار عملیاتی مؤثر دارد، همهٔ وظایف [فصل دوم §16.5 وظیفهٔ مقاومت](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) و [CS-20.305 §10 عمل قابل انتساب و بازرسی](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) را حفظ می‌کند: توقف آنچه کنترل می‌کند، ثبت مجموعهٔ بازسازی‌پذیر، حفظ شواهد در اختیار، اطلاع و ارجاع. هیچ‌یک از این اعمال راستی‌آزمایی واقعیت‌ها یا ثبت سابقه نیست.
+- **متولیان درون موضوع:** متولی‌ای که بخشی از موضوع سابقه است (در طرف، محدودهٔ منشور یا سامانهٔ مورد سابقه کار می‌کند) و مدیریت سامانهٔ حیاتی یا اختیار عملیاتی مؤثر دارد، همهٔ وظایف [فصل دوم §16.5 وظیفهٔ مقاومت](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) و [CS-19.305 §10 عمل قابل انتساب و بازرسی](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) را حفظ می‌کند: توقف آنچه کنترل می‌کند، ثبت مجموعهٔ بازسازی‌پذیر، حفظ شواهد در اختیار، اطلاع و ارجاع. هیچ‌یک از این اعمال راستی‌آزمایی واقعیت‌ها یا ثبت سابقه نیست.
   - **Verifikasi independen:** Jika otoritas pembuka biasa adalah subjek atau berada dalam garis itu, catatan diarahkan ke verifikasi independen: forum menurut **bagian 4.7**, layanan investigasi independen menurut [زیربخش 6-A §9 منع تحقیق از خود](subcore_06.010_constitutional_lanes.md#9-no-self-investigation), atau badan cadangan yang telah ditunjuk dengan wewenang terbitan, mana yang pertama disebut Piagam Sistem, Piagam Institusi, atau penunjukan cadangan.
 - **پیش‌فرض‌ها:** اگر کسی نام برده نشده باشد، مرجع پشتیبان سابقه ([§9.3 مرجع پشتیبان سابقه](#93-backup-record-authority)) مرجع پیش‌فرض گشایش و متولی پشتیبان سابقه ([§9.4 متولی پشتیبان سابقه](#94-backup-record-custodian)) متولی پیش‌فرض است.
 - **نبود مسیر نام‌برده:** نبود هرگونه مسیر نام‌برده‌شده، خلأیی است که سرپرست باید در گزارش ثبت کند؛ دلیلی برای ثبت شخصیِ سابقهٔ جایگاه نیست.

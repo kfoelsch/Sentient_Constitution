@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: 3a256a1039d7152d7e9a5b13341424b4338407bf67b32913c839dfc6b5ac737f -->
-<!-- canonical-section-sha256: 7b051f208bb8ada5f0b86918e1eb8c3b6030b990a1e56f197d1656f8639ae4cf -->
+<!-- canonical-section-sha256: aea884b5185b4e5cd050bb02aaa5e137fe2bf8b9700e8b1125b9b905b64cb879 -->
 <!-- source-title: 4. Certification Outcomes -->
 <!-- source-anchor: #4-certification-outcomes -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -20,13 +20,13 @@
     - [Subnúcleo 8-B §4.1 Disciplina de gobernanza, incentivos e impugnabilidad](subcore_08.020_system_alignment_certification_evaluation.md#41-governance-incentive-and-contestability-discipline);
   - **Constitución, bloqueos y suspensiones:**
     - [Capítulo Cinco §8 Cuando un titular no supera la comprobación de constitución](core_05.000_charters.md#8-when-a-holder-fails-the-formation-check) (5.000 §8);
-    - [Capítulo Doce §4.5 Bloqueos especiales](core_12.000_violation_consequences.md#45-special-locks) (18.000 §4.5);
-    - [Capítulo Diecisiete §4 Suspensión provisional de la vía de un ser sintiente identificado](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) (17.000 §4).
+    - [Capítulo Doce §4.5 Bloqueos especiales](core_12.000_violation_consequences.md#45-special-locks) (17.000 §4.5);
+    - [Capítulo Dieciséis §4 Suspensión provisional de la vía de un ser sintiente identificado](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) (16.000 §4).
 - Desarrollos posteriores: [Subnúcleo 9-F §3 Registro de Certificación Institucional](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record); [Subnúcleo 9-F §4](subcore_09.060_institutional_alignment_certification_records_recertification.md#4-recertification-and-reopening); [Subnúcleo 9-F §6 Relación con la posición](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing).
 - Leer junto con:
   - [Subnúcleo 12-C Órdenes de consecuencias y disolución](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution);
   - **CI-6.205 §3** (*Cadena de autoridad y controles de delegación*);
-  - **CI-20.205 §1** (*Requisitos compartidos de personal y competencia*);
+  - **CI-19.205 §1** (*Requisitos compartidos de personal y competencia*);
   - [Artículo XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Formación institucional y creación de empresas*).
 
 </details>

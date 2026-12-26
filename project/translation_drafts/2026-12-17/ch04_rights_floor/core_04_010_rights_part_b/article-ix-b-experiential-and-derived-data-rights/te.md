@@ -1,6 +1,6 @@
 <!-- locale: te -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 7f7c20e3d0ef7347849c5a797811d961187430a08048ea6ee704963ee5717fcd -->
+<!-- canonical-section-sha256: d168860d4e8d4a537b5b61ee8adf25f4e628a2ed47763e4dd818d7cba28af713 -->
 <!-- source-title: Article IX-B: Experiential and Derived Data Rights -->
 <!-- source-anchor: #article-ix-b-experiential-and-derived-data-rights -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -58,4 +58,4 @@
 - **[డేటా రకాలు](subcore_04.010_data_types.md#subcore-4-a-data-types) / [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*సమాచార రకాలు మరియు నిర్వహణ*)**లోని డేటా వర్గీకరణ అవసరాలు;
 - అనుపాతబద్ధత (**అధ్యాయం ఒకటి**, *రాజ్యాంగ సంఘర్షణ పరిష్కార ప్రక్రియ*; మరియు ఆమోదించిన పాలనా అమలు);
 - డేటా సమాచార పరిధిలోకి వచ్చినప్పుడు **ఆర్టికల్ IX-C** (*సత్యనిష్ఠ ప్రచురణ మరియు అధిక-ప్రభావ ప్రచురణ పరిమితులు*) కింద ప్రచురణ సత్యనిష్ఠ, ఆపాదన, సందర్భ పరిరక్షణ బాధ్యతలు;
-- ఆమోదించిన అమలు పాఠ్యం, [ఇరవై నాలుగవ అధ్యాయం](core_24.000_incorporation.md)లోని విలీనం నియమాల కింద ఆడిట్ చేయగలగడం, జవాబుదారీతనం పరిమితులు. 
+- ఆమోదించిన అమలు పాఠ్యం, [ఇరవై మూడవ అధ్యాయం](core_22.000_incorporation.md)లోని విలీనం నియమాల కింద ఆడిట్ చేయగలగడం, జవాబుదారీతనం పరిమితులు. 

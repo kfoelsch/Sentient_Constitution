@@ -1,5 +1,5 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
 <!-- canonical-section-sha256: dc14b451b9931cd212f6bedd37b874a239c30c9c5cfd220100741c30036b07e3 -->
 <!-- source-title: SUBCORE 9-C: INSTITUTIONAL CERTIFICATION SEATS, SEQUENCE, AND READINESS -->
 <!-- source-anchor: #subcore-9-c-institutional-certification-seats-sequence-and-readiness -->

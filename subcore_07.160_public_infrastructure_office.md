@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-P**. It was added on 2026-12-14.
 >
 > **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Infrastructure Office*); [Chapter Two §9.1 Productive Capacity](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good).
-> **Read with:** [Chapter Eighteen §4 Dividing Work Between Tiers](core_18.000_assemblies.md#4-dividing-work-between-tiers), [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do), [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here), [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office), [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office), and [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office).
+> **Read with:** [Chapter Seventeen §4 Dividing Work Between Tiers](core_17.000_assemblies.md#4-dividing-work-between-tiers), [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do), [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here), [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office), [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office), and [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office).
 > **Downstream:** adopted implementation text that sets the countercyclical throttle curve, the reserve target, asset-condition grading scales, and shelf-readiness checklists.
 
 </details>
@@ -21,7 +21,7 @@ Subcore 7-P is the constitutional owner of the **public asset-condition register
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
 - Read with: [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession).
 
 </details>
@@ -39,7 +39,7 @@ Subcore 7-P is the constitutional owner of the **public asset-condition register
   - [Subcore 7-C §4 Long-Term Outlook](subcore_07.030_public_stewardship_office.md#4-long-term-outlook) tracks maintenance left undone as an obligation passed to future generations; and
   - [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession) preserves fiscal headroom for downturns.
 - **What stays elsewhere:**
-  - deciding strategic infrastructure priorities, approving the ranked project pipeline, and enacting the baseline funding formula belong to assemblies at the lowest capable tier under [Chapter Eighteen §4 Dividing Work Between Tiers](core_18.000_assemblies.md#4-dividing-work-between-tiers);
+  - deciding strategic infrastructure priorities, approving the ranked project pipeline, and enacting the baseline funding formula belong to assemblies at the lowest capable tier under [Chapter Seventeen §4 Dividing Work Between Tiers](core_17.000_assemblies.md#4-dividing-work-between-tiers);
   - evaluating the material effects of major project proposals belongs to the Public Policy Office ([Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do));
   - publishing official labor, output, and median-income statistics belongs to the Public Information Office ([Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office)); and
   - verifying economic triggers, debt headroom, and accounts belongs to the Public Audit Office ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)) and the Public Tax Office ([Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office)).
@@ -59,9 +59,9 @@ Subcore 7-P is the constitutional owner of the **public asset-condition register
 
 - **Choose political priorities:** invent its own capital priorities, or fund a capital project outside the pipeline enacted by assemblies, except:
   - urgent safety-critical maintenance under §5.1 (*Steady Baseline Floor*); or
-  - [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies): emergency restoration under a declared critical-infrastructure emergency;
+  - [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies): emergency restoration under a declared critical-infrastructure emergency;
 - **Tax or borrow unilaterally:** set tax rates, raise revenue, or borrow outside pre-authorized countercyclical headroom verified by the Public Tax Office ([Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office)); or
-- **Decide cases or enforce regulations:** decide procurement or land-use disputes, exercise eminent domain on its own say-so, or impose sanctions or penalties. It refers suspected bid-rigging or misconduct to an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
+- **Decide cases or enforce regulations:** decide procurement or land-use disputes, exercise eminent domain on its own say-so, or impose sanctions or penalties. It refers suspected bid-rigging or misconduct to an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
@@ -77,7 +77,7 @@ Subcore 7-P is the constitutional owner of the **public asset-condition register
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §2 Why Independent Bodies Exist](core_07.000_independent_bodies.md#2-why-independent-bodies-exist); [Chapter Two §9.1 Productive Capacity](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good).
+- Upstream: [Chapter Seven §2 Why Independent Bodies Exist](core_07.000_independent_bodies.md#2-why-independent-bodies-exist) (7.000 §2); [Chapter Two §9.1 Productive Capacity](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good) (2.010 §9.1).
 - Read with: [Subcore 7-H §7 The Debt Ceiling and the Fiscal Brake](subcore_07.080_public_tax_office.md#7-the-debt-ceiling-and-the-fiscal-brake).
 
 </details>
@@ -108,7 +108,7 @@ Elected assemblies face strong pressure to spend pro-cyclically: flush boom-time
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
 - Read with: [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
 
 </details>
@@ -129,7 +129,7 @@ The Public Infrastructure Office is an Independent Body and meets [Chapter Seven
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
 - Read with: [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do); [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here).
 
 </details>
@@ -150,7 +150,7 @@ The office prepares projects continuously across all phases of the economic cycl
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
 - Read with: [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office); [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office).
 
 </details>
@@ -199,7 +199,7 @@ The office holds a dedicated **Countercyclical Infrastructure Reserve**, kept se
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Eighteen §4 Dividing Work Between Tiers](core_18.000_assemblies.md#4-dividing-work-between-tiers); [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure).
+- Upstream: [Chapter Seventeen §4 Dividing Work Between Tiers](core_17.000_assemblies.md#4-dividing-work-between-tiers) (17.000 §4); [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) (2.010 §11).
 - Read with: [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*).
 
 </details>
@@ -210,7 +210,7 @@ The office holds a dedicated **Countercyclical Infrastructure Reserve**, kept se
 
 The office separates democratic priority-setting from execution integrity:
 
-- **Assemblies set the pipeline:** each tier's assembly (local, regional, or national under [Chapter Eighteen §4 Dividing Work Between Tiers](core_18.000_assemblies.md#4-dividing-work-between-tiers)) approves and ranks the capital projects eligible for its share of the shelf. The office may advise on asset urgency and lifecycle cost, and may decline to place a project on the shelf only if it fails published safety, technical-standard, or Rights-Floor compliance checks (publishing its reasons).
+- **Assemblies set the pipeline:** each tier's assembly (local, regional, or national under [Chapter Seventeen §4 Dividing Work Between Tiers](core_17.000_assemblies.md#4-dividing-work-between-tiers)) approves and ranks the capital projects eligible for its share of the shelf. The office may advise on asset urgency and lifecycle cost, and may decline to place a project on the shelf only if it fails published safety, technical-standard, or Rights-Floor compliance checks (publishing its reasons).
 - **Open competitive procurement:** every material contract is competed openly on published unit-cost benchmarks, lifecycle durability criteria, and verified past cost and quality performance, with per-contractor concentration caps consistent with [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure).
 - **Fair labor floor:** every project funded by the office meets the Fair Compensation and Safe Working Conditions floors of [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*) and [Article III-D](core_04.000_rights_part_a.md#article-iii-d-safe-working-conditions) (*Safe Working Conditions*).
 - **No permanent builder monopoly:** the office funds and contracts public works rather than building a permanent monopoly workforce that crowds out local capacity or cannot scale down during booms.
@@ -221,7 +221,7 @@ The office separates democratic priority-setting from execution integrity:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
 - Read with: [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office); [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office).
 
 </details>
@@ -246,7 +246,7 @@ The office works with other bodies as follows:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
 - Read with: [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications).
 
 </details>
@@ -259,7 +259,7 @@ These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
 - *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
-- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+- the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
 

@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 903fe1d652efba2a5972bc582ec50d534b982b0e49315996385d1cde58748c6e -->
+<!-- canonical-section-sha256: c42a4f6887c3f92cfee3415c3954776a70d6dc152d78d039687c044feb90cb3a -->
 <!-- source-title: 5. Criteria Set (for Anti-Constitutional-Misconduct Designation) — Accountability at Constitutional Scale -->
 <!-- source-anchor: #5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <summary><strong><span style="color: #2563eb;">追跡</span></strong></summary>
 
 - 上流：[§3](#3-how-designation-decisions-work--continuity-and-tetrad-capture-frame)（*指定判断の仕組み*）。
-- 緊急権限：[第2章](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role)（2.040）の緊急事態および必要性の規律。[第17章§6：緊急措置と継続の立証負担](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)（17.000 §6）では**基準5**と**6**（*反乱または実質的な武力転覆*と*実効的無効化*）を限定された緊急権限に照らして読む。
+- 緊急権限：[第2章](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role)（2.040）の緊急事態および必要性の規律。[第16章§6：緊急措置と継続の立証負担](core_15.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)（16.000 §6）では**基準5**と**6**（*反乱または実質的な武力転覆*と*実効的無効化*）を限定された緊急権限に照らして読む。
 - 下流の指定判断：[§6](#6-violation-axis-slot-79-anti-constitutional-designation)。
 - 下流の保障と規律：[§7](#7-due-process-safeguards-remedy-and-prevention)。
 - 本節：ACMD基準一式、統一事案規則、修正済みの基準1～4（*故意の欺瞞的意図*、*認識ある改ざんまたは隠蔽*、*実質的な後退効果*、*因果的に重要な行為*）に関する変更・記録上の誤りへの**誠実な起草の適用除外**。

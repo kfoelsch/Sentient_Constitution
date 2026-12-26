@@ -1,6 +1,6 @@
 <!-- locale: bn -->
 <!-- source-file-sha256: 77b0b809e112e26ceb9f823c89818268b3ef9e450f6a0cca8a246be5fd80e108 -->
-<!-- canonical-section-sha256: 898f28e3d5fada0414d8c81d392e7b0dbcb005ee3777adb393b8336eb528a02b -->
+<!-- canonical-section-sha256: 0f7754fd15c778a57adeb6c8c6dfef0fa0a7c62ea50b59536b348768062dad5c -->
 <!-- source-title: 2. Why the Locks Are the Same for Every Adopter -->
 <!-- source-anchor: #2-why-the-locks-are-the-same-for-every-adopter -->
 <!-- translation-status: AI-assisted, unreviewed -->

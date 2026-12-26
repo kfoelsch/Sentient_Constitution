@@ -86,7 +86,7 @@ Beyond the sitting’s bounded reading path, open:
 - [Article XXX-C](../../../core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) — a file that never finishes is still a refusal
 - [Article III-A](../../../core_04.000_rights_part_a.md#article-iii-a-survival) where water is essential shelter access
 - [Article III-C](../../../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) where the wage-deduction is used to defeat survival
-- If you conclude a **forum family** is in play, [Chapter Sixteen §6](../../../core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) and capacity-failure heard outside the starved body. Do not assume a municipal contest desk is already a forum family.
+- If you conclude a **forum family** is in play, [Chapter Fifteen §6](../../../core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) and capacity-failure heard outside the starved body. Do not assume a municipal contest desk is already a forum family.
 
 Adopted implementation text cannot narrow core. If a pointer and core diverge, core wins.
 

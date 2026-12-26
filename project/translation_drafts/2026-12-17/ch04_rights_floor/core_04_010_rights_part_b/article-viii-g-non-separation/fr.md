@@ -1,6 +1,6 @@
 <!-- locale: fr -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: fbb7981ea0db8eed3253de79c38136a9314978ee84f68ca3c558da08a6913b81 -->
+<!-- canonical-section-sha256: cf4d3d788aaceae4854a6898dc04aeb2750772d44f8be50e036cf6b4be97afa9 -->
 <!-- source-title: Article VIII-G: Non-Separation -->
 <!-- source-anchor: #article-viii-g-non-separation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
 - En amont : Principes : [Chapitre Deux §7.1 Discipline des limitations](core_02.000_values_principles.md#71-limitation-discipline), [§12.1.3 Proportionnalité](core_02.020_interaction_interpretation.md#1213-proportionality) (réversibilité en situation d’incertitude) et [§12.1.5 Principe de contrainte la moins restrictive, limitée dans le temps et révisable](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
-- En aval : **VIII-A** (*Relations familiales et de soins*); **VIII-E** (*Êtres sentients dérivés et relation au système parent*); **VIII-F** (*Êtres sentients en développement, intérêt supérieur et capacité graduelle*); **XVII-E / XVII-F**; Chapitre Vingt et un.
+- En aval : **VIII-A** (*Relations familiales et de soins*); **VIII-E** (*Êtres sentients dérivés et relation au système parent*); **VIII-F** (*Êtres sentients en développement, intérêt supérieur et capacité graduelle*); **XVII-E / XVII-F**; Chapitre Vingt.
 - À lire avec : [Famille, soins, autonomie reproductive et instanciation](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) (regroupement thématique) ; Chapitre Trois *Non-séparation*.
 
 </details>
@@ -43,5 +43,5 @@ Le présent Article établit le plancher de non-séparation. Il protège les rel
   - Une séparation présentée comme une dépréciation, un retrait, un retour arrière ou une reconfiguration opérationnelle relève également de la continuité du Plancher des droits des **Articles XVII-E** (*Systèmes à forte autonomie et intégrité des processus médiés par des outils*) / **XVII-F** (*Résilience et plancher d’autoréparation*) et ne permet pas d’échapper au présent Article.
 - **Charge et preuves :** Toute séparation invoquant la sécurité ou la gestion du risque relève des mêmes critères ; la charge incombe à la partie qui la demande et les preuves doivent être compatibles avec l’auditabilité.
 - **Examen et réparation :**
-  - Toute séparation durable ou prolongée est soumise à un examen périodique obligatoire conformément à **Chapitre Vingt et un**.
+  - Toute séparation durable ou prolongée est soumise à un examen périodique obligatoire conformément à **Chapitre Vingt**.
   - Une séparation injustifiée ouvre droit à **Réparation et remédiation** au titre du **Chapitre Trois**.

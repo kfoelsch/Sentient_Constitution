@@ -5,7 +5,7 @@
 <details>
 <summary>অনুসরণসূত্র</summary>
 
-- প্রামাণ্য মালিক: [অধ্যায় সতেরো §5 সময়মতো নিষ্পত্তি, বস্তুগততার স্তর এবং বিলম্ব-বিরোধী শৃঙ্খলা](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); সময়সীমার সংখ্যাগুলি [সাবকোর 17-B §3](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)-এ।
+- প্রামাণ্য মালিক: [অধ্যায় ষোলো §5 সময়মতো নিষ্পত্তি, বস্তুগততার স্তর এবং বিলম্ব-বিরোধী শৃঙ্খলা](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); সময়সীমার সংখ্যাগুলি [সাবকোর 16-B §3](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)-এ।
 - এর সঙ্গে পড়ুন: [বস্তুগততার স্তর](materiality_and_scrutiny.md#defc-i27-materiality-tier) এবং [স্তর-সময়সীমা](timing_and_urgency.md#defc-i41-tier-window)।
 
 </details>
@@ -17,9 +17,9 @@
     - **আওতাভুক্ত:** বিষয়টি যে বস্তুগততার স্তরে রাখা হয়েছে, সেই স্তরের ফোরামে প্রবেশ ও গ্রহণের স্বীকৃতির পর্যায়-লক্ষ্য। এর মধ্যেই প্রমাণ সংরক্ষণ শুরু হবে এবং সংশ্লিষ্ট স্তরের গ্রহণ-লক্ষ্যের মধ্যে দ্রুত পর্যালোচনা শুরু হবে।
     - **নিয়ম:** ফোরামে প্রবেশ ও গ্রহণের স্বীকৃতির জন্য বস্তুগততার স্তরের লক্ষ্য প্রয়োগ করুন এবং তার মধ্যেই প্রমাণ সংরক্ষণ শুরু করুন।
     - **প্রতিরক্ষা নয়:** গ্রহণের লক্ষ্য সমন্বিত নিষ্পত্তির সীমা প্রতিস্থাপন করে না।
-  - **পরিধির বাইরে:** পরবর্তী পর্যায়ের লক্ষ্য ও স্তরের সমন্বিত নিষ্পত্তি-সীমা, এবং সময়সীমার সংখ্যাগুলি, যা [সাবকোর 17-B §3](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)-এর নিজস্ব বিষয়।
+  - **পরিধির বাইরে:** পরবর্তী পর্যায়ের লক্ষ্য ও স্তরের সমন্বিত নিষ্পত্তি-সীমা, এবং সময়সীমার সংখ্যাগুলি, যা [সাবকোর 16-B §3](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)-এর নিজস্ব বিষয়।
   - **নির্ভর করে:** [বস্তুগততার স্তর](materiality_and_scrutiny.md#defc-i27-materiality-tier)।
-  - নিয়মটি [অধ্যায় সতেরো §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)-এ আছে; এই সংজ্ঞাটি শুধু অধ্যায় তিনের অর্থ নির্ধারণ করে।
+  - নিয়মটি [অধ্যায় ষোলো §5](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)-এ আছে; এই সংজ্ঞাটি শুধু অধ্যায় তিনের অর্থ নির্ধারণ করে।
 <a id="intake-target-a"></a>
 - **কীভাবে মাপা ও মূল্যায়ন করা হবে**
   - **প্রাথমিক পরিমাপ:** [ধারাবাহিকতা পরিমাপ পরিবার](apex_continuity_leg.md#measuring-continuity-preamble-measurement-family)।

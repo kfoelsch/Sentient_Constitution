@@ -581,7 +581,7 @@ This file is the constitutional owner of definitions on **system certification**
 
 - Canonical owner: [Subcore 8-D §4 Certification Outcomes](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*outcomes, certification interval, and reopening*); read with [Subcore 8-B §3 System Class Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) (S8-B §3) (*class-scaled assurance and recertification*) and [CS-4.345 §10](../corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-10-recertification-regression-testing-and-certification-defects) (*recertification, regression testing, and certification defects*).
 - Cluster component: none. This entry stands beside the [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification) topic group and does not join it.
-- Downstream: [Chapter Sixteen](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*forum supervision of certification and recertification records*).
+- Downstream: [Chapter Fifteen](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*forum supervision of certification and recertification records*).
 - Read with:
   - [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification),
   - [System Certification Record](system_certification.md#defc-s82-system-certification-record),
@@ -745,7 +745,7 @@ This file is the constitutional owner of definitions on **system certification**
 - Downstream:
   - **Process and records:**
     - [Subcore 10-B — Standing Records and verified-input gate](../subcore_10.020_standing_assessment.md#4-question-1--what-happened) (S10-B);
-    - [Chapter Sixteen](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*forum supervision*).
+    - [Chapter Fifteen](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*forum supervision*).
   - **Rights and shared-resource floors:**
     - [Article III-A](../core_04.000_rights_part_a.md#article-iii-a-survival) (*survival-essential access floor where certification gates delivery or continued operation*);
     - [Article V-A](../core_04.000_rights_part_a.md#article-v-a-dependency-mapping-and-resource-flow-transparency) (*Dependency Mapping and Resource-Flow Transparency*); and
@@ -823,7 +823,7 @@ This file is the constitutional owner of definitions on **system certification**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
     **Primary assessment:** Evaluate whether:
-    1. materially impactful alignment review ran through forum-supervised process under [Subcore 8-B](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) and applicable [Chapter Sixteen](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) routing;
+    1. materially impactful alignment review ran through forum-supervised process under [Subcore 8-B](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) and applicable [Chapter Fifteen](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) routing;
     2. the resulting [System Certification Record](system_certification.md#defc-s82-system-certification-record) satisfies that entry's record-contents and integrity assessment;
     3. the following were actually evaluated rather than asserted:
        - class-scaled assurance;
@@ -836,7 +836,7 @@ This file is the constitutional owner of definitions on **system certification**
     5. any feed into [Subcore 10-B](../subcore_10.020_standing_assessment.md#4-question-1--what-happened) Standing Records satisfies [Verified Inputs for Standing](standing.md#defa316-verified-inputs-for-standing) and does not substitute certification for standing measurement or standing effects.
 <a id="system-alignment-certification-constitutional-c"></a>
 - **What must hold**
-  - **Primary failure:** any of the following offered as a substitute for forum-supervised System Alignment Certification where Chapter Eight requires it, contrary to [Dispute sequencing](../core_16.000_forum.md#dispute-sequencing):
+  - **Primary failure:** any of the following offered as a substitute for forum-supervised System Alignment Certification where Chapter Eight requires it, contrary to [Dispute sequencing](../core_15.000_forum.md#dispute-sequencing):
     - vendor attestation;
     - internal operator review;
     - technical sign-off;
@@ -877,7 +877,7 @@ This file is the constitutional owner of definitions on **system certification**
   - [Subcore 8-D §4](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (*outcomes, reopening, and non-evasion*); and
   - [Subcore 8-F §6 Standing-Record bridge](../subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing).
 - Cluster component: [System Alignment Certification, System Certification Record, System Classification Record, and System Data Types Record](system_certification.md#defc-s8-system-alignment-certification-system-certification-record-system-classification-record-and-system-data-types-record).
-- Downstream: [Subcore 10-B — Standing Records and verified-input gate](../subcore_10.020_standing_assessment.md#4-question-1--what-happened) (S10-B); [Chapter Sixteen](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*forum supervision and reopening*).
+- Downstream: [Subcore 10-B — Standing Records and verified-input gate](../subcore_10.020_standing_assessment.md#4-question-1--what-happened) (S10-B); [Chapter Fifteen](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*forum supervision and reopening*).
 - Read with:
   - Certification process:
     - [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification); and
@@ -989,8 +989,8 @@ This file is the constitutional owner of definitions on **system certification**
 - Cluster component: [System Alignment Certification, System Certification Record, System Classification Record, and System Data Types Record](system_certification.md#defc-s8-system-alignment-certification-system-certification-record-system-classification-record-and-system-data-types-record).
 - Downstream:
   - [System Certification Record](system_certification.md#defc-s82-system-certification-record);
-  - [Chapter Sixteen](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) and
-  - **CF-16.425 §4** (*Constitutional Alignment Certification and Review*).
+  - [Chapter Fifteen](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) and
+  - **CF-15.425 §4** (*Constitutional Alignment Certification and Review*).
 - Read with:
   - The System Certification Record and related files:
     - [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification); and
@@ -1074,8 +1074,8 @@ This file is the constitutional owner of definitions on **system certification**
 - Cluster component: [System Alignment Certification, System Certification Record, System Classification Record, and System Data Types Record](system_certification.md#defc-s8-system-alignment-certification-system-certification-record-system-classification-record-and-system-data-types-record).
 - Downstream:
   - [System Certification Record](system_certification.md#defc-s82-system-certification-record);
-  - [Chapter Sixteen](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) and
-  - **CF-16.425 §4** (*Constitutional Alignment Certification and Review*).
+  - [Chapter Fifteen](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) and
+  - **CF-15.425 §4** (*Constitutional Alignment Certification and Review*).
 - Read with:
   - Certification and classification:
     - [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification); and

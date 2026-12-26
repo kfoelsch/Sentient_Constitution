@@ -1,6 +1,6 @@
 <!-- locale: bn -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: d536f59dc86dea30ad075224394aaa84e9ee71f344830b57ab2e6783a7a8d82f -->
+<!-- canonical-section-sha256: f2fabdeda1ec1a676d870447fcea57dd18dd4bce97afd0932a02d6a0359ae4d4 -->
 <!-- source-title: Article VIII-A: Family and Care Relationships -->
 <!-- source-anchor: #article-viii-a-family-and-care-relationships -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">অনুসরণ</span></strong></summary>
 
 - ঊর্ধ্বসূত্র: নীতি: [অধ্যায় এক §7 স্বাধীনতা](core_02.000_values_principles.md#7-freedom-bounded-agency), [§7.1 সীমাবদ্ধতার শৃঙ্খলা](core_02.000_values_principles.md#71-limitation-discipline), এবং [§5 সত্য](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint)।
-- অধঃসূত্র: **VI-A** (*মর্যাদা ও সমান নৈতিক অবস্থান*); **VIII-B** (*প্রজনন ও বংশপরম্পরার স্বায়ত্তশাসন*); **VIII-E** (*উদ্ভূত সেন্টিয়েন্ট ও মূল সিস্টেমের সম্পর্ক*); **VIII-F** (*বিকাশমান সেন্টিয়েন্ট, সর্বোত্তম স্বার্থ ও ক্রমবিকাশমান সক্ষমতা*); **VIII-G** (*বিচ্ছিন্ন না করা*); **VII-A** (*দেহের আত্মস্বত্ব*); **VII-B** (*মনের স্ব-মালিকানা*); [চব্বিশতম অধ্যায়](core_24.000_incorporation.md).
+- অধঃসূত্র: **VI-A** (*মর্যাদা ও সমান নৈতিক অবস্থান*); **VIII-B** (*প্রজনন ও বংশপরম্পরার স্বায়ত্তশাসন*); **VIII-E** (*উদ্ভূত সেন্টিয়েন্ট ও মূল সিস্টেমের সম্পর্ক*); **VIII-F** (*বিকাশমান সেন্টিয়েন্ট, সর্বোত্তম স্বার্থ ও ক্রমবিকাশমান সক্ষমতা*); **VIII-G** (*বিচ্ছিন্ন না করা*); **VII-A** (*দেহের আত্মস্বত্ব*); **VII-B** (*মনের স্ব-মালিকানা*); [চব্বিশতম অধ্যায়](core_22.000_incorporation.md).
 - সঙ্গে পড়ুন: [পরিবার, যত্ন, প্রজনন-স্বায়ত্তশাসন ও ইনস্ট্যান্সিয়েশন](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) (বিষয়গুচ্ছের মূল স্থান); উদ্ভূত সংজ্ঞ প্রাণী ও মূল-ব্যবস্থার সীমা নিয়ে **অনুচ্ছেদ VIII-E** (*উদ্ভব, ইনস্ট্যান্সিয়েশন ও মূল-ব্যবস্থার সম্পর্ক*); বিকাশমান সংজ্ঞ প্রাণীর আচরণ নিয়ে [**Def.P3** *বিকাশমান সংজ্ঞ প্রাণী, সর্বোত্তম স্বার্থের মানদণ্ড ও ক্রমবর্ধমান সক্ষমতা*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability); অধ্যায় পাঁচ *পরিবার ও যত্নের সম্পর্ক*; সুরক্ষিত যত্নের সম্পর্ক থেকে বিচ্ছিন্ন করা নিয়ে **অনুচ্ছেদ VIII-G** (*বিচ্ছিন্ন না করা*)।
 
 </details>

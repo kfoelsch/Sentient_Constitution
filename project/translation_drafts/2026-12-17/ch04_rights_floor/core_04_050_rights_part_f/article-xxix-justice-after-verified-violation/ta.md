@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">உடன் படிக்கவும்</span></strong></summary>
 
 - [**Article XXX** (*Timely Retrospective Review and Restorative Alignment*)](core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment)
-- [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXIX-B
+- [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXIX-B
 - [**Article XXVIII** (*Standing and Participation Status*)](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)
 - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) · XVII-B
 
@@ -38,7 +38,7 @@
 
 <br>
 
-*எளிய சொற்களில், XXIX பிரிவு நீதிக்கான உரிமைக் குறைந்தபட்சமாகும். மீறல் உறுதியான பின், நியாயமான நடைமுறை மீறலைக் கையாள்ந்து திருத்தி, தீங்கை நிறுத்தி ஈடுசெய்து, பங்கின் முக்கியத்துவத்துக்கு ஏற்ப மீண்டும் நிகழ்வதைக் குறைக்கும். கடுமையான கட்டுப்பாட்டுக்கு நிரூபிக்கப்பட்ட பாதுகாப்புத் தேவை, காலவரம்பு, திரும்பும் வழி வேண்டும். நீதி நடவடிக்கையாகக் கொல்லுதல் ஒருபோதும் கூடாது. தகராறுகள், மேல்முறையீடு, மறுஆய்வு மற்றும் சரியான நேரத் தீர்வு XXX பிரிவிலும் அவசர நடவடிக்கைகள் அத்தியாயம் பதினேழு §5.1 இலும் உள்ளன.*
+*எளிய சொற்களில், XXIX பிரிவு நீதிக்கான உரிமைக் குறைந்தபட்சமாகும். மீறல் உறுதியான பின், நியாயமான நடைமுறை மீறலைக் கையாள்ந்து திருத்தி, தீங்கை நிறுத்தி ஈடுசெய்து, பங்கின் முக்கியத்துவத்துக்கு ஏற்ப மீண்டும் நிகழ்வதைக் குறைக்கும். கடுமையான கட்டுப்பாட்டுக்கு நிரூபிக்கப்பட்ட பாதுகாப்புத் தேவை, காலவரம்பு, திரும்பும் வழி வேண்டும். நீதி நடவடிக்கையாகக் கொல்லுதல் ஒருபோதும் கூடாது. தகராறுகள், மேல்முறையீடு, மறுஆய்வு மற்றும் சரியான நேரத் தீர்வு XXX பிரிவிலும் அவசர நடவடிக்கைகள் அத்தியாயம் பதினாறு §5.1 இலும் உள்ளன.*
 
 மீறல் உறுதிசெய்யப்பட்ட பின் பொருந்தும் நீதியின் குறைந்தபட்சங்களை இப்பிரிவு வகுக்கிறது.
 

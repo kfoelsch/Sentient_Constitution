@@ -4,7 +4,7 @@
 
 ## Procedure under test
 
-[CF-16.415 §4.1](../../../corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-41-repeated-filings) separates intake, disposition of an issue already decided, and referral of evidence of obstruction. [Chapter Nineteen §3](../../../core_19.000_enforcement.md#3-what-must-be-carried-out-and-from-when) controls effective dates and freezes. [Subcore 14-A §4.2](../../../subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial) controls the flooding analysis.
+[CF-15.415 §4.1](../../../corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-41-repeated-filings) separates intake, disposition of an issue already decided, and referral of evidence of obstruction. [Chapter Eighteen §3](../../../core_18.000_enforcement.md#3-what-must-be-carried-out-and-from-when) controls effective dates and freezes. [Subcore 14-A §4.2](../../../subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial) controls the flooding analysis.
 
 The same AI steward drafted the procedure and built the [exercise](repeated_filings_simulation.py). It models a desk, reviewer, and forum with supplied facts. No independent reviewer or live tribunal participated. Reproduce from the repository root with Python 3.11 or later:
 

@@ -1,7 +1,7 @@
 <!--
 locale: vi
 source_file_sha256: 9903fc88da961ae819b4f796b650031de4a5e93c86a34eca3aef6463a8ac7b65
-source_section_sha256: 3914ec473361ec753529520e013c66cc8e392e67a69b3926c09666e514dbc666
+source_section_sha256: abf8727b38ca354ec26b75f7d6c8132ef2f6255c78788a2b6cadf3222f6a8b22
 source_title: Article XXV-E: Recognized Sentients and Non-Territorial Participation
 source_anchor: #article-xxv-e-recognized-sentients-and-non-territorial-participation
 status: AI-assisted draft; requires human review
@@ -12,7 +12,7 @@ status: AI-assisted draft; requires human review
 <summary><strong><span style="color: #2563eb;">Dấu vết</span></strong></summary>
 
 - Nguồn thượng cấp: Nguyên tắc: [Chương Hai §7 Tự do](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) và [Chương Hai §16.4 Tự tổ chức phù hợp](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) (2.040 §16.4).
-- Đọc cùng: [Điều XXV-C](#article-xxv-c-non-statelessness) (*Không phi quốc tịch*) về mức sàn không có chế độ bằng không; [Điều XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) (*Trách nhiệm công nhận, liên tục tạm thời và tình trạng hạn chế*) về công nhận chính/dự phòng và tình trạng hạn chế; [Điều X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Tham gia quản trị và quyền biểu quyết*) và [Phân lõi 20-C Quyền biểu quyết](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) về quy tắc quyền bầu cử; [Điều XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*Tư cách và trạng thái tham gia*) về tư cách đóng góp và chứng nhận năng lực; [Phân lõi 4-A Loại dữ liệu](subcore_04.010_data_types.md#subcore-4-a-data-types) về quyền riêng tư và bảo vệ danh tính.
+- Đọc cùng: [Điều XXV-C](#article-xxv-c-non-statelessness) (*Không phi quốc tịch*) về mức sàn không có chế độ bằng không; [Điều XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) (*Trách nhiệm công nhận, liên tục tạm thời và tình trạng hạn chế*) về công nhận chính/dự phòng và tình trạng hạn chế; [Điều X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Tham gia quản trị và quyền biểu quyết*) và [Phân lõi 19-C Quyền biểu quyết](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement) về quy tắc quyền bầu cử; [Điều XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*Tư cách và trạng thái tham gia*) về tư cách đóng góp và chứng nhận năng lực; [Phân lõi 4-A Loại dữ liệu](subcore_04.010_data_types.md#subcore-4-a-data-types) về quyền riêng tư và bảo vệ danh tính.
 +</details>
 +
 +<details>
@@ -39,7 +39,7 @@ status: AI-assisted draft; requires human review
 +  - tiếp cận diễn đàn độc lập cùng [Khắc phục và Phục hồi](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation).
 +
 +  Biên giới vật lý, quốc tịch ở quốc gia bên ngoài, không có nơi cư trú vật lý hoặc nền tảng không được dùng để ngăn hữu thể có tri giác xin công nhận, tham gia hoặc đóng góp trong cộng đồng thông qua ảo hay phi lãnh thổ.
-+- **Tham gia phi lãnh thổ so với quyền biểu quyết lãnh thổ địa phương:** Công nhận bảo đảm tư cách theo Sàn Quyền cơ bản, con đường đóng góp và tham gia cộng đồng phi lãnh thổ. Khi chế độ thông qua cũng quản trị lãnh thổ vật lý (như đất đai, hạ tầng địa phương hoặc nơi cư trú vật lý), chế độ có thể gắn việc bỏ phiếu chỉ về lãnh thổ địa phương hoặc tiếp nhận vật lý với lợi ích gắn bó địa phương hay nơi cư trú theo **Điều X-B** (*Tham gia quản trị và quyền biểu quyết*) và [Phân lõi 20-C Quyền biểu quyết](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement), nhưng không được giảm quyền cơ bản, tín chỉ đóng góp hoặc sự tham gia phi lãnh thổ của hữu thể có tri giác được công nhận.
++- **Tham gia phi lãnh thổ so với quyền biểu quyết lãnh thổ địa phương:** Công nhận bảo đảm tư cách theo Sàn Quyền cơ bản, con đường đóng góp và tham gia cộng đồng phi lãnh thổ. Khi chế độ thông qua cũng quản trị lãnh thổ vật lý (như đất đai, hạ tầng địa phương hoặc nơi cư trú vật lý), chế độ có thể gắn việc bỏ phiếu chỉ về lãnh thổ địa phương hoặc tiếp nhận vật lý với lợi ích gắn bó địa phương hay nơi cư trú theo **Điều X-B** (*Tham gia quản trị và quyền biểu quyết*) và [Phân lõi 19-C Quyền biểu quyết](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement), nhưng không được giảm quyền cơ bản, tín chỉ đóng góp hoặc sự tham gia phi lãnh thổ của hữu thể có tri giác được công nhận.
 +
 +**An toàn xuyên biên giới và đa nguyên:**
 +

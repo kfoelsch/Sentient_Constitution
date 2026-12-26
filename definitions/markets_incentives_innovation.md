@@ -715,7 +715,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
 <details>
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
-- [Critical System Stewardship](../corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)
+- [Critical System Stewardship](../corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)
 - [Resource Stewardship and Incentive Integrity](../corpus_institutions/ci_04.215_resource_stewardship_incentive_integrity.md#ci-4215-resource-stewardship-and-incentive-integrity)
 
 </details>
@@ -732,7 +732,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
       - governance signals; and
       - other mechanisms that work the same way.
     - **Rule:** incentives must push toward real constitutional outcomes, not toward proxy scores, loopholes, or capture.
-      - **the full analysis:** the system-level analysis follows the adopted implementation requirements on incentive alignment and mechanism integrity, adopted under Chapter Twenty-Two and incorporated through [Chapter Twenty-Four](../core_24.000_incorporation.md);
+      - **the full analysis:** the system-level analysis follows the adopted implementation requirements on incentive alignment and mechanism integrity, adopted under Chapter Twenty-One and incorporated through [Chapter Twenty-Three](../core_23.000_incorporation.md);
       - **this entry's job:** it links compliance findings to those requirements and does not restate them.
     - **Not a defense:** meeting a proxy score or compliance indicator while the incentives still undermine constitutional outcomes.
   - **Out of scope:** ordinary pay or targets that do not predictably shape how stewards, operators, or system parts behave.

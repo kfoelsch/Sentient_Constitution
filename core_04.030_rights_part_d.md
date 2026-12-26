@@ -226,7 +226,7 @@ The two guarantees are two sides of ongoing trust: the trust guarantee makes rel
   - [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) where system failure or misalignment defeats survival-essential access;
   - [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2) (*verified classification and timely remedy*);
   - [Chapter Thirteen §5](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (13.000 §5)(*Enforcement Realism and Remedy Systems*);
-  - [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*).
+  - [CI-18.210](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*).
 </details>
 
 <details>
@@ -256,7 +256,7 @@ This Article sets out the right to redress and remedy and what makes it usable i
   - acknowledgment; and
   - proportionate interim relief where ongoing harm is material under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*).
 
-  A claim may not be left open with no end date unless the delay has written reasons. The reasons must fit the claim's materiality tier, which sorts claims by how serious the harm is and sets their time limits ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)).
+  A claim may not be left open with no end date unless the delay has written reasons. The reasons must fit the claim's materiality tier, which sorts claims by how serious the harm is and sets their time limits ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)).
 
 #### Article XVII-C: Prohibition of False Trust and Misleading Reliance
 <details>
@@ -708,7 +708,7 @@ This Article sets out the floor for verification accessibility:
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
 - Upstream: parent [Article XVIII](#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
-- Read with: [**Article XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*), whose protections apply to every duty here; **Article XI-B** (*Ordinary Expression*); [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs); [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office).
+- Read with: [**Article XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*), whose protections apply to every duty here; **Article XI-B** (*Ordinary Expression*); [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) (6.000 §9); [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office).
 </details>
 
 <details>
@@ -808,7 +808,7 @@ This sub-Article draws the line between the protection of sentients in [**Articl
 
 **When an institution refuses:**
 
-- **Forum order, not force:** inspectors do not force their way in. The inspecting body asks a forum, which begins its review inside the Tier A [prompt-review window](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) (24 hours) and orders the inspection if it is lawful under this sub-Article. No showing of a violation is needed. An enforcement body carries out the order.
+- **Forum order, not force:** inspectors do not force their way in. The inspecting body asks a forum, which begins its review inside the Tier A [prompt-review window](core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (24 hours) and orders the inspection if it is lawful under this sub-Article. No showing of a violation is needed. An enforcement body carries out the order.
 - **Refusal has consequences:** the refusal is published, and may count against the institution in its certification and its risk rating. No sentient is punished for relying on their own rights under **Article VII-F** (*Freedom from Unreasonable Search and Seizure*) or **Article XI-D** (*Right of Silence*).
 
 **No back door to a search:**
@@ -1572,7 +1572,7 @@ They must not be organized for prestige hoarding, opaque gatekeeping, or manufac
   - [Article XVIII](#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) for disclosure and verification of containment, step-up, and reward claims;
   - [Article XIX](#article-xix-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*) when impact, dependency, or integration outgrows sandbox conditions;
   - [Article XXIV-C](#article-xxiv-c-anti-lock-in-rule) (*Anti-Lock-In Rule*) where exclusivity threatens lock-in.
-- Read with: [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (*how risk is assessed, weighed, and borne*).
+- Read with: [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (2.000 §4.1) (*how risk is assessed, weighed, and borne*).
 </details>
 
 <details>
@@ -1706,7 +1706,7 @@ When impact, dependency, irreversibility, or integration with shared systems gro
 - The step-up must move toward the full requirements of **Article XIX-A** (*Lifecycle Governance and Environment Separation*) and **CS-4.345 §7** (*Non-Experimental Systems*).
 - Interim safeguards proportionate to current risk apply during the step-up.
 - Sandbox treatment may not continue for functions whose real-world effects materially exceed sandbox conditions.
-- The step-up must be completed within the outer bound of the Tier that matches the system's class (7 days for Class A, 14 for B, 30 for C, 60 for L, 90 for P), using whichever class carries the stricter deadline — the system's current class, or a higher class that a challenger or forum presents credible initial evidence for ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Urgency classification and time-scale*)).
+- The step-up must be completed within the outer bound of the Tier that matches the system's class (7 days for Class A, 14 for B, 30 for C, 60 for L, 90 for P), using whichever class carries the stricter deadline — the system's current class, or a higher class that a challenger or forum presents credible initial evidence for ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Urgency classification and time-scale*)).
 - Where the system holds no class, where its class is disputed, or where it has outgrown the class it holds, the step-up must be completed within **14 days** (the Tier B outer bound).
 #### Article XXIII-D: Innovation Reward, Disclosure, and Anti-Enclosure
 <details>
@@ -1804,7 +1804,11 @@ This Article governs copyright-like protection for creative and expressive works
   - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7),
   - [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and
   - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
-- Read with: [Article XXIII-D](#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*) for the shared reward rules and the expressive-or-functional test; [Article XXIII-G](#article-xxiii-g-open-licensing-fees-for-functional-works) (*Open-Licensing Fees for Functional Works*) for how open-licensing fees are set, capped, published, and challenged; [Article XXIV-C](#article-xxiv-c-anti-lock-in-rule) (*Anti-Lock-In Rule*) where exclusivity threatens lock-in; [Article XIX](#article-xix-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*) where an invention becomes part of a deployed system.
+- Read with:
+  - [Article XIX](#article-xix-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*) where an invention becomes part of a deployed system;
+  - [Article XXIII-D](#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*) for the shared reward rules and the expressive-or-functional test;
+  - [Article XXIII-G](#article-xxiii-g-open-licensing-fees-for-functional-works) (*Open-Licensing Fees for Functional Works*) for how open-licensing fees are set, capped, published, and challenged;
+  - [Article XXIV-C](#article-xxiv-c-anti-lock-in-rule) (*Anti-Lock-In Rule*) where exclusivity threatens lock-in.
 </details>
 
 <details>
@@ -1915,7 +1919,7 @@ During the open-licensing phase under **Article XXIII-F** (*Inventions, Processe
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
 - **Movement and refuge floor:** **Article XXV** (*Movement, Migration, Refuge, and Non-Statelessness*) states the Rights-Floor counterpart for physical, jurisdictional, and regime-to-regime movement.
-- **Implementation layer:** Interoperability, portability, and exit procedure are left to adopted implementation text under [Chapter Twenty-Four](core_24.000_incorporation.md).
+- **Implementation layer:** Interoperability, portability, and exit procedure are left to adopted implementation text under [Chapter Twenty-Three](core_23.000_incorporation.md).
 
 </details>
 
@@ -2126,7 +2130,7 @@ This Article sets out the open-formats floor for systems:
 
   Convenience, operator cost savings, or incumbency do not by themselves justify a closed format. A closed format whose primary effect is to foreclose exit or switching contravenes **Article XXIV-C** (*Anti-Lock-In Rule*).
 - **Adoption Transition:** A system already in operation when this sub-article first applies to it must disclose a migration plan and meet the interoperability, internal-format, and public-data duties within **one year** by default.
-  - Adopters may set a different Adoption Transition period for classes of systems, with published justification, through [Chapter Twenty-Four](core_24.000_incorporation.md) incorporation.
+  - Adopters may set a different Adoption Transition period for classes of systems, with published justification, through [Chapter Twenty-Three](core_23.000_incorporation.md) incorporation.
   - A system may receive an extension in extenuating circumstances only through documented, reviewable, time-bound justification under applicable burden-of-justification requirements.
   - The exit duty is not subject to the Adoption Transition.
 - **Scope and limits:**

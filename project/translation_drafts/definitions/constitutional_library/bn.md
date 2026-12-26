@@ -5,7 +5,7 @@ AI-সহায়তায় তৈরি, অreviewed ও অপ্রকা�
 <details>
 <summary><strong>রেফারেন্স</strong></summary>
 
-- দায়িত্বপ্রাপ্ত: [অধ্যায় ষোলো §5.7 ফোরাম মামলার নথি সংরক্ষণ](../core_16.000_forum.md#57-keeping-forum-case-records); [সাবকোর 17-D §5 সাংবিধানিক গ্রন্থাগার ও সাংবিধানিক আর্কাইভ](../subcore_17.040_forum_record_retention_custody.md#5-constitutional-library-and-constitutional-archive)-এর সঙ্গে পড়ুন।
+- দায়িত্বপ্রাপ্ত: [অধ্যায় পনেরো §5.7 ফোরাম মামলার নথি সংরক্ষণ](../core_15.000_forum.md#57-keeping-forum-case-records); [সাবকোর 16-D §5 সাংবিধানিক গ্রন্থাগার ও সাংবিধানিক আর্কাইভ](../subcore_16.040_forum_record_retention_custody.md#5-constitutional-library-and-constitutional-archive)-এর সঙ্গে পড়ুন।
 - সঙ্গে পড়ুন:
   - [সাংবিধানিক আর্কাইভ](forums_and_routing.md#defa21-constitutional-archive),
   - [অপরিহার্য নথি](forums_and_routing.md#defa24-essential-record),
@@ -17,7 +17,7 @@ AI-সহায়তায় তৈরি, অreviewed ও অপ্রকা�
 
 - **এটি কী**
   - **পরিধির মধ্যে:**
-    - **অন্তর্ভুক্ত:** [সাবকোর 17-D §3 প্রবেশাধিকার শ্রেণি](../subcore_17.040_forum_record_retention_custody.md#3-access-classes) অনুযায়ী প্রকাশ্য প্রবেশাধিকার শ্রেণির [ফোরাম মামলার নথি](forums_and_routing.md#defa25-forum-case-record), সিদ্ধান্ত, যুক্তিসহ নথি ও যৌথ মানদণ্ডের প্রকাশিত সংকলন। [সাংবিধানিক আর্কাইভ](forums_and_routing.md#defa21-constitutional-archive)-এ রাখা প্রতিটি বিষয়ের অবস্থান-চিহ্নও এতে থাকে। নথি তৈরি করা ফোরাম-পরিবার থেকে স্বাধীন একজন রক্ষক এটি পরিচালনা করেন। এতে অ-নিয়মিত প্রকাশ্য নথির ভৌত ব্যাকআপ থাকে।
+    - **অন্তর্ভুক্ত:** [সাবকোর 16-D §3 প্রবেশাধিকার শ্রেণি](../subcore_16.040_forum_record_retention_custody.md#3-access-classes) অনুযায়ী প্রকাশ্য প্রবেশাধিকার শ্রেণির [ফোরাম মামলার নথি](forums_and_routing.md#defa25-forum-case-record), সিদ্ধান্ত, যুক্তিসহ নথি ও যৌথ মানদণ্ডের প্রকাশিত সংকলন। [সাংবিধানিক আর্কাইভ](forums_and_routing.md#defa21-constitutional-archive)-এ রাখা প্রতিটি বিষয়ের অবস্থান-চিহ্নও এতে থাকে। নথি তৈরি করা ফোরাম-পরিবার থেকে স্বাধীন একজন রক্ষক এটি পরিচালনা করেন। এতে অ-নিয়মিত প্রকাশ্য নথির ভৌত ব্যাকআপ থাকে।
     - **বিধি:** ফোরাম মামলার নথি, সিদ্ধান্ত এবং যৌথ উপকরণ সাংবিধানিক গ্রন্থাগারের প্রকাশ্য প্রবেশাধিকার শ্রেণিতে প্রকাশ করতে হবে।
     - **এটি কোনো প্রতিরক্ষা নয়:** কোনো মামলার অংশ হলেই সিলমোহরযুক্ত উপকরণ প্রকাশ্য হয়ে যায় না।
   - **পরিধির বাইরে:** [সাংবিধানিক আর্কাইভ](forums_and_routing.md#defa21-constitutional-archive); আইনসম্মত নিষেধাজ্ঞায় আটকে রাখা উপকরণ; [স্থায়ী নথি](standing.md#defa312-standing-record)-এর হেফাজত, যা [সাবকোর 10-B §7 নথির হেফাজত ও খোলার কর্তৃত্ব](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)-এর অধীন; এবং ফোরামের নিজস্ব কাজের ব্যবস্থা।

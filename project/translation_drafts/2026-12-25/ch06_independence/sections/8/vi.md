@@ -12,7 +12,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Dấu vết</span></strong></summary>
 
-- Căn cứ trước: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [Chương 17 §5.1 — Biện pháp khẩn cấp và nghĩa vụ chứng minh việc tiếp tục](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [tư thế tạm thời mặc định](core_02.020_interaction_interpretation.md#default-interim-posture).
+- Căn cứ trước: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [Chương 16 §5.1 — Biện pháp khẩn cấp và nghĩa vụ chứng minh việc tiếp tục](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [tư thế tạm thời mặc định](core_02.020_interaction_interpretation.md#default-interim-posture).
 - Hạ nguồn: quy trình xử lý sự cố, ngăn chặn, phát hành, tiếp tục và rà soát sau sự kiện trong văn bản triển khai được chỉ định.
 - Đọc cùng:
   - [Tính Kịp thời](definitions/apex_timeliness_leg.md#timeliness-constitutional);

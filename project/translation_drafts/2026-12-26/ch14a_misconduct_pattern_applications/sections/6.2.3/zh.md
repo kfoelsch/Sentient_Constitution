@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 47e988b78087fab60a96580a2a272f1a0229ad776b8a90f8e8f1e2461f5582bc -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 87e6f3ddab6b2a469bb480f8a1a20402f48d74afc69c9901ef35f68c9f019d52 -->
 <!-- source-title: 6.2.3 Material Links -->
 <!-- source-anchor: #623-material-links -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -18,4 +18,4 @@
   - 系统俘获、依赖利益冲突、腐败利益交换、不当命令压力或机构自保；
 - **阻断权利与拒绝调查：**
   - 阻断质疑权、拖延纠正至无法实际救济、权利底线退化、使受保护报告退缩或选择性削弱执法或救济；
-  - 第十六章、**CF-16.435**（*独立调查服务与起诉接口*）或已采纳实施措施要求时，拒绝启动独立调查、移交、共同指派、外部参与或防止自审的备用机制。
+  - 第十五章、**CF-15.435**（*独立调查服务与起诉接口*）或已采纳实施措施要求时，拒绝启动独立调查、移交、共同指派、外部参与或防止自审的备用机制。

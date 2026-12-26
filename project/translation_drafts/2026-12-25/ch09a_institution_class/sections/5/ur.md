@@ -1,5 +1,5 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: 0001dd51af3c357b0519d7ab8810c05abf9dd7ea2016bd9f60feb22237e1f736 -->
+<!-- source-file-sha256: f3344c49915409bdf5b707fb699b18cd45f1fc4891649dc50d2cf7f55a3c4f89 -->
 <!-- canonical-section-sha256: 0c3d3779758199b0aa4caedcab36e6afe145dd87060bb86fd482d91c9438997e -->
 <!-- source-title: 5. Rights-Floor and Domain Triggers -->
 <!-- source-anchor: #5-rights-floor-and-domain-triggers -->

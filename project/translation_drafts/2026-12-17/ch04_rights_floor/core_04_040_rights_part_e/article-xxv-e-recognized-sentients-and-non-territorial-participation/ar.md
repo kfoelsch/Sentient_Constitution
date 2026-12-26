@@ -1,6 +1,6 @@
 <!-- locale: ar -->
 <!-- source-file-sha256: 9903fc88da961ae819b4f796b650031de4a5e93c86a34eca3aef6463a8ac7b65 -->
-<!-- canonical-section-sha256: 3914ec473361ec753529520e013c66cc8e392e67a69b3926c09666e514dbc666 -->
+<!-- canonical-section-sha256: abf8727b38ca354ec26b75f7d6c8132ef2f6255c78788a2b6cadf3222f6a8b22 -->
 <!-- source-title: Article XXV-E: Recognized Sentients and Non-Territorial Participation -->
 <!-- source-anchor: #article-xxv-e-recognized-sentients-and-non-territorial-participation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <summary><strong><span style="color: #2563eb;">التتبّع</span></strong></summary>
 
 - الأساس: المبادئ: [الفصل الثاني §7 الحرية](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) و[الفصل الثاني §16.4 التنظيم الذاتي المتوافق](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) (2.040 §16.4).
-- يُقرأ مع: [المادة XXV-C](#article-xxv-c-non-statelessness) (*حظر انعدام الصفة*) لضمان عدم غياب النظام المسؤول؛ [المادة XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) (*مسؤولية الاعتراف والاستمرارية المؤقتة والصفة المقيّدة*) بشأن الاعتراف الأصلي والاحتياطي والصفة المقيّدة؛ [المادة X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*المشاركة في الحكم واستحقاق التصويت*) و[الفصل الفرعي 20-C استحقاق التصويت](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) بشأن قواعد حق التصويت؛ [المادة XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*الصفة والمشاركة*) بشأن صفة المساهمة وتصاريح الكفاءة؛ [الفصل الفرعي 4-A أنواع البيانات](subcore_04.010_data_types.md#subcore-4-a-data-types) لحماية الخصوصية والهوية.
+- يُقرأ مع: [المادة XXV-C](#article-xxv-c-non-statelessness) (*حظر انعدام الصفة*) لضمان عدم غياب النظام المسؤول؛ [المادة XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) (*مسؤولية الاعتراف والاستمرارية المؤقتة والصفة المقيّدة*) بشأن الاعتراف الأصلي والاحتياطي والصفة المقيّدة؛ [المادة X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*المشاركة في الحكم واستحقاق التصويت*) و[الفصل الفرعي 19-C استحقاق التصويت](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement) بشأن قواعد حق التصويت؛ [المادة XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*الصفة والمشاركة*) بشأن صفة المساهمة وتصاريح الكفاءة؛ [الفصل الفرعي 4-A أنواع البيانات](subcore_04.010_data_types.md#subcore-4-a-data-types) لحماية الخصوصية والهوية.
 </details>
 
 <details>
@@ -35,7 +35,7 @@
   - يصل إلى منتديات مستقلة وإلى [جبر الضرر والمعالجة](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation).
 
   لا يجوز استخدام الحدود المادية أو مواطنة دولة خارجية أو غياب الإقامة المادية أو الركيزة لمنع كائن حساس من طلب الاعتراف أو المشاركة أو المساهمة في جماعة افتراضية أو غير إقليمية متبنية.
-- **المشاركة غير الإقليمية مقابل حق التصويت الإقليمي المحلي:** يضمن الاعتراف الصفة الأساسية لحد الحقوق ومسارات المساهمة والمشاركة في الجماعة غير الإقليمية. وإذا كان النظام المتبني يحكم أيضًا إقليمًا ماديًا (مثل الأرض أو البنية التحتية المحلية أو الإقامة المادية)، جاز له ربط التصويت الإقليمي المحلي البحت أو الاستضافة المادية بالمصلحة أو الإقامة المحلية وفق **المادة X-B** (*المشاركة في الحكم واستحقاق التصويت*) و[الفصل الفرعي 20-C استحقاق التصويت](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement)، دون خفض الحقوق الأساسية أو رصيد المساهمة أو المشاركة غير الإقليمية للكائن الحساس المعترف به.
+- **المشاركة غير الإقليمية مقابل حق التصويت الإقليمي المحلي:** يضمن الاعتراف الصفة الأساسية لحد الحقوق ومسارات المساهمة والمشاركة في الجماعة غير الإقليمية. وإذا كان النظام المتبني يحكم أيضًا إقليمًا ماديًا (مثل الأرض أو البنية التحتية المحلية أو الإقامة المادية)، جاز له ربط التصويت الإقليمي المحلي البحت أو الاستضافة المادية بالمصلحة أو الإقامة المحلية وفق **المادة X-B** (*المشاركة في الحكم واستحقاق التصويت*) و[الفصل الفرعي 19-C استحقاق التصويت](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement)، دون خفض الحقوق الأساسية أو رصيد المساهمة أو المشاركة غير الإقليمية للكائن الحساس المعترف به.
 
 **السلامة عبر الحدود والتعددية:**
 

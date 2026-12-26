@@ -1,6 +1,6 @@
 <!-- locale: fr -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: ad761b73af6f7c802bc039719b4caa991e4315bfa6df62424648c92889908a7e -->
+<!-- canonical-section-sha256: 008023ac72a05d4109be5fed7bced785bf0dffff8f4e08aaa4a5ce022476e299 -->
 <!-- source-title: 5.3 The Six Criteria -->
 <!-- source-anchor: #53-the-six-criteria -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -17,10 +17,10 @@
 - Les **critères 5** et **6** couvrent la prise forcée d’autorité constitutionnelle et l’inutilisation pratique du processus constitutionnel ou des recours :
   - 5. **Insurrection ou subversion forcée substantielle :**
        - Action organisée ou substantielle **illicite** utilisant la **force**, la **coercition** ou l’**usurpation** pour **renverser**, **suspendre** ou **remplacer** l’autorité constitutionnelle effective de cette Constitution.
-       - Cela exclut les conduites justifiées au titre du **chapitre deux** et du **chapitre dix-sept §6** (*Mesures d’urgence et charge de continuation*) ou d’une autorité d’urgence équivalente limitée par la **Nécessité**.
+       - Cela exclut les conduites justifiées au titre du **chapitre deux** et du **chapitre seize §6** (*Mesures d’urgence et charge de continuation*) ou d’une autorité d’urgence équivalente limitée par la **Nécessité**.
   - 6. **Annulation opérationnelle:**
        - Conduite qui rend le **processus** constitutionnel ou les **recours** inutilisables en pratique.
-       - Cela exclut les conduites justifiées au titre du **chapitre deux** et du **chapitre dix-sept §6** (*Mesures d’urgence et charge de continuation*) ou d’une autorité d’urgence équivalente limitée par la **Nécessité**.
+       - Cela exclut les conduites justifiées au titre du **chapitre deux** et du **chapitre seize §6** (*Mesures d’urgence et charge de continuation*) ou d’une autorité d’urgence équivalente limitée par la **Nécessité**.
 
 Ne comptez pas la même conduite à la fois comme **critère 5** (*Insurrection ou subversion forcée substantielle*) et **critère 6** (*Annulation opérationnelle*) sans preuve indépendante pour chacun. Le Registre permanent doit montrer, par exemple, des actes de force distincts et des moyens distincts de rendre processus ou recours inutilisables.
 

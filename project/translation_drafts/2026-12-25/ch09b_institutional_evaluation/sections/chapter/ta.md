@@ -1,6 +1,6 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: 7f665ed36c7dac273d11a814461ee7debb2a77c7df98e6e1736f2f6a31491961 -->
-<!-- canonical-section-sha256: 55cf26759e806fffb0a0c0e1b9556225f58975b3c4fdc92d22a941059e11b238 -->
+<!-- source-file-sha256: 6cb8f8dddc6ac7e990564b14b443487af3d736dd69a61c1f05da45344415d567 -->
+<!-- canonical-section-sha256: 2e355ae35b0a2cef042c7656acb9e28f866ae3466769ff6e9940595217b1cec3 -->
 <!-- source-title: SUBCORE 9-B: INSTITUTIONAL ALIGNMENT CERTIFICATION — EVALUATION -->
 <!-- source-anchor: #subcore-9-b-institutional-alignment-certification--evaluation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -52,12 +52,12 @@
 - பிந்தைய தொடர்புகள்:
   - [§1](#1-purpose-role-and-scope) முதல் [துணைப்பிரிவு 9-F §6](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing);
   - [துணைப்பிரிவு 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (10.020);
-  - [அத்தியாயம் 16](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000).
+  - [அத்தியாயம் 15](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000).
 - உடன் படிக்கவும்:
   - [நிறுவன ஒத்திசைவு சான்றளிப்பு](definitions/institutional_certification.md#defc-i21-institutional-alignment-certification) மற்றும்
   - [நிறுவன சான்றளிப்புப் பதிவு](definitions/institutional_certification.md#defc-i22-institutional-certification-record) (*மூன்றாம் அத்தியாயப் பொருள்கள்*);
   - **CI-6.205 §6** (*அமைப்பு மற்றும் நிறுவனச் சாசன உள்ளடக்கம், ஆய்வு, உருவாக்க வார்ப்புரு*);
-  - **CF-16.425** (*ஒருமைப்பாட்டுப் பாதுகாப்புகள், கைப்பற்றல் எதிர்ப்பு செயல்பாடுகள், சுயத் தீர்ப்பளிப்பு எதிர்ப்பு ஆதரவு*).
+  - **CF-15.425** (*ஒருமைப்பாட்டுப் பாதுகாப்புகள், கைப்பற்றல் எதிர்ப்பு செயல்பாடுகள், சுயத் தீர்ப்பளிப்பு எதிர்ப்பு ஆதரவு*).
 - எடுத்துக்காட்டுகள் (புதிய விதி சேர்க்கவில்லை): [CS-8.320 §12 நிறுவன விளக்க நடைப்பயணங்கள்](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-12-illustrative-institution-walkthroughs) (*இக்கோப்பில் மூன்று கற்பனை நிறுவனங்களின் வழிகாட்டிகள்*).
 
 </details>

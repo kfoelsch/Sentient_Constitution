@@ -80,7 +80,7 @@ class Lockstep(unittest.TestCase):
         return (self.root / name).read_text(encoding="utf-8")
 
     def test_unregistered_copies_in_both_layers_are_checked(self):
-        for name in ("core_19.000_enforcement.md", "subcore_19.020_demo.md"):
+        for name in ("core_18.000_enforcement.md", "subcore_19.020_demo.md"):
             self.write(name, CF.replace("24 hours for Tier A", "36 hours for Tier A"))
             self.assertNotEqual(audit.run(self.root, fix=False), 0)
             self.write(name, CF)

@@ -11,7 +11,7 @@
 <summary><strong>Rastreabilidade</strong></summary>
 
 - Upstream: Principles: [§7.1](core_02.000_values_principles.md#71-limitation-discipline) and [§12.1.3 Proporcionalidade](core_02.020_interaction_interpretation.md#1213-proportionality).
-- Read with: [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIX-B** (*Restriction Floors*), and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIX-B** (*Restriction Floors*), and **Chapter Sixteen §5.1** (*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -36,6 +36,6 @@ Restrições a movimento, migração ou refúgio devem cumprir necessidade, prop
 
 - **Status não é fronteira:** XXVIII regula a elegibilidade para vias condicionadas por status, barreiras, autorizações de competência e travas. Risco verificado pode justificar separação de ambientes, redes ou seres específicos dentro do capítulo doze §4.1. Nenhum registro, efeito, trava de status ou separação limita sozinho movimento, migração, refúgio, portabilidade, saída ou não apatridia. Separação não será exílio geral, recusa de refúgio, apatridia, confinamento ou aprisionamento sistêmico, nem substituirá justiça individual. Uma trava sozinha não autoriza prisão, detenção ou restrição de liberdade. Ambos os processos podem coexistir se cada um cumprir o capítulo doze §3.2 e este artigo. [Limites de separação](core_12.000_violation_consequences.md#415-separation-limits) · [Travas gerais de status](core_12.000_violation_consequences.md#32-prevention--general-standing-locks)
 
-- **Emergência:** O capítulo dezessete §5.1 exige prazo, fundamento individual, revisão proporcional e restauração. Alegações gerais de segurança fronteiriça ou capacidade não justificam restrição duradoura. Necessidade e proporcionalidade devem ser demonstradas e registradas independentemente.
+- **Emergência:** O capítulo dezesseis §5.1 exige prazo, fundamento individual, revisão proporcional e restauração. Alegações gerais de segurança fronteiriça ou capacidade não justificam restrição duradoura. Necessidade e proporcionalidade devem ser demonstradas e registradas independentemente.
 
 - **Sem negação indireta:** Mecanismos burocráticos, administrativos ou de alocação são avaliados pelo efeito real. Atrasos para exaurir, exclusão por credenciais contrária à não exclusão de seres sencientes e encaminhamento a serviços não equivalentes são incompatíveis. [Não exclusão de seres sencientes](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)

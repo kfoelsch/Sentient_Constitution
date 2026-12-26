@@ -1,6 +1,6 @@
 <!-- locale: fa -->
 <!-- source-file-sha256: 3a256a1039d7152d7e9a5b13341424b4338407bf67b32913c839dfc6b5ac737f -->
-<!-- canonical-section-sha256: 95d86e5a6a2f10358bcd523bf5e54cf856546ca4613644238ea725afa3f97fd9 -->
+<!-- canonical-section-sha256: e933fedf65c401a588551424fd26cb2032e4c158648ed4b0000183e1b28b8f45 -->
 <!-- source-title: 4.5 Effects of Denial and Revocation for an Institution -->
 <!-- source-anchor: #45-effects-of-denial-and-revocation-for-an-institution -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,7 +28,7 @@
 
      فقط آن انجمن درباره هرگونه تعلیق، اداره تحت سرپرستی، جدایی ساختاری یا انحلال تصمیم می‌گیرد. این پرونده هیچ‌یک را ایجاد نمی‌کند.
    - **به انجمن صاحب صلاحیت درباره موجود دارای احساس نام‌برده:** اگر یافته گواهی بر صاحب منصب غیرمعتبر یا استفاده موجود دارای احساس از نهاد برای ارتکاب تخلف استوار باشد، انجمن راهبر واقعیت‌ها را به انجمن صاحب صلاحیت درباره او نیز ارجاع می‌دهد.
-   - **به قفل یا توقف موقت:** در صورت یافته تأییدشده تخلف، موضوع طبق [فصل 12 §4.5 قفل‌های ویژه](core_12.000_violation_consequences.md#45-special-locks) به قفل جایگاه اختیار نهادی می‌رود. تنها اگر پرونده نهادی دلایل [توقف موقت](definitions/accountability_and_redress.md#defa-s113-interim-hold) را برآورده کند، از فرایند [فصل 17 §4 توقف موقت مسیر موجود دارای احساس نام‌برده](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) استفاده کنید. توقف بر اختیار آن موجود دارای احساس قرار دارد، هرگز بر نهاد.
+   - **به قفل یا توقف موقت:** در صورت یافته تأییدشده تخلف، موضوع طبق [فصل 12 §4.5 قفل‌های ویژه](core_12.000_violation_consequences.md#45-special-locks) به قفل جایگاه اختیار نهادی می‌رود. تنها اگر پرونده نهادی دلایل [توقف موقت](definitions/accountability_and_redress.md#defa-s113-interim-hold) را برآورده کند، از فرایند [فصل 16 §4 توقف موقت مسیر موجود دارای احساس نام‌برده](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) استفاده کنید. توقف بر اختیار آن موجود دارای احساس قرار دارد، هرگز بر نهاد.
 6. **اهلیت:** فقط از راه [زیربخش 9-F §6 رابطه با جایگاه](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing). این امر دربارهٔ رد نخستین گواهی نیز صدق می‌کند: یافته‌های پشتوانهٔ آن می‌توانند بر همان شرایطِ هر پیامد دیگری، ورودی‌ای بر اساس [زیربخش 9-F §6.2 هر نتیجه گواهی‌دهی](subcore_09.060_institutional_alignment_certification_records_recertification.md#62-every-certification-outcome) فراهم کنند.
 
 نهاد فاقد گواهی می‌تواند به وجود و فعالیت ادامه دهد، منشور خود را منتشر کند و طبق شرایط زیرهسته 8-D §4.4.5 (*ممنوعیت دائمی نیست*) دوباره درخواست دهد. تا گواهی مجدد اختیار ماهوی جدید را تأیید نکند، نهاد نمی‌تواند آن را اعمال کند ([زیربخش 9-F §4.2.2 گواهی مجدد برای اختیار ماهوی جدید](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority)).

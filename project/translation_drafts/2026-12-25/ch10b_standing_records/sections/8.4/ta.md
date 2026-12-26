@@ -1,6 +1,6 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: adc92ecda4488d2f31f86d453e3fd152bede3bf14b1000eeec0316a7c9e59eef -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: e3feb57f902168b55492f668a8c7cba3f0f29dbfdfeeedda1929eeadaa97bf85 -->
 <!-- source-title: 8.4 Custody Is Not Delay, and Custody Is Not Ownership -->
 <!-- source-anchor: #84-custody-is-not-delay-and-custody-is-not-ownership -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 பதிவை யார் காப்பது, அதுகுறித்த பிணக்கு ஆகியவை இந்நிபந்தனைகளின்படி கையாளப்படுகின்றன
 
 - **காத்திருக்காமல் அனுப்பிவை:** யார் பதிவைக் காக்க வேண்டும் அல்லது நடவடிக்கை எடுக்க வேண்டும் என்பது தெளிவில்லாவிட்டால், பெயரிடப்பட்ட அதிகாரத்திற்கோ சுயாதீன அதிகாரத்திற்கோ விவகாரத்தை அனுப்பிவை. கேள்வி முதலில் தீரும் வரை காத்திருக்காதே.
-- **தாமதிக்கக்கூடாது:** [பதினேழாம் அத்தியாயம் §5 காலமான தீர்வு, முக்கியத்துவ நிலைகள், தாமதத் தடுப்பு ஒழுங்கு](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) மற்றும் [உறுப்புரை XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*காலத்தே தீர்வும் தாமதத் தடைக் குறைந்தபட்சமும்*) காலவரம்புகளுக்கு அப்பால் பதிவைத் திறந்தோ மூடியோ திருத்தாமலோ வைத்திருக்க இம்மூன்றையும் பயன்படுத்தக்கூடாது
+- **தாமதிக்கக்கூடாது:** [பதினாறாம் அத்தியாயம் §5 காலமான தீர்வு, முக்கியத்துவ நிலைகள், தாமதத் தடுப்பு ஒழுங்கு](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) மற்றும் [உறுப்புரை XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*காலத்தே தீர்வும் தாமதத் தடைக் குறைந்தபட்சமும்*) காலவரம்புகளுக்கு அப்பால் பதிவைத் திறந்தோ மூடியோ திருத்தாமலோ வைத்திருக்க இம்மூன்றையும் பயன்படுத்தக்கூடாது
   - **காவல் சர்ச்சை:** பதிவை யார் காப்பது என்ற சர்ச்சை;
   - **பதிவாளர் இல்லை:** அணுக முடியாத முந்தைய பதிவாளர்; அல்லது
   - **பெயரிடப்படாத இருக்கை:** பதிவு-திறப்பு அதிகாரம், பதிவுக் காப்பாளர் அல்லது சவால் இருக்கை பெயரிடப்படவில்லை; அமைப்பு சாசனம் அல்லது நிறுவன சாசனம் அதை பெயரிடாமல் விட்டிருக்கலாம் ([§7.7 அமைப்பு சாசனம் அல்லது நிறுவன சாசனம் ஒரு இருக்கையைப் பெயரிடாமல் விடும்போது](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)), அல்லது எந்தச் சாசனமும் பதிவை அடையாமல் இருக்கலாம் ([§7.8 எந்த அமைப்பு சாசனமும் நிறுவன சாசனமும் நிலைத்தடப் பதிவை அடையாதபோதான மாற்று விதி](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)).

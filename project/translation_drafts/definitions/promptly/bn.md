@@ -5,7 +5,7 @@
 <details>
 <summary>সূত্র</summary>
 
-- প্রামাণ্য মালিক: [অধ্যায় সতেরো §5 সময়মতো নিষ্পত্তি, বস্তুগততার স্তর এবং বিলম্ববিরোধী শৃঙ্খলা](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)।
+- প্রামাণ্য মালিক: [অধ্যায় ষোলো §5 সময়মতো নিষ্পত্তি, বস্তুগততার স্তর এবং বিলম্ববিরোধী শৃঙ্খলা](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)।
 - [স্তরভিত্তিক সময়সীমা](timing_and_urgency.md#defc-i41-tier-window) এবং [গ্রহণের লক্ষ্য](timing_and_urgency.md#defc-i24-intake-target)-এর সঙ্গে পড়ুন।
 
 </details>
@@ -18,7 +18,7 @@
   - **এটি কোনো প্রতিরক্ষা নয়:** শব্দটি নির্দিষ্ট সময়কাল স্থির করে না।
 - **পরিধির বাইরে:** এমন কোনো সময়সীমা, স্তর বা সেটিং যা শব্দটি বোঝায় না; কার্যকর কোনো ব্যবস্থার পর্যালোচনা, গ্রহণ এবং নোটিশ, যেখানে দায়িত্বশীল পাঠ্য নিজেই সময়সীমা বলে; এবং “কাজের সময়ে” তৈরি করতে বলা Act Record, যা রেকর্ডের নকশাগত পূর্বধারণা হিসেবে [অধ্যায় দুই §15.4 কাজের সময়ে নথিভুক্তকরণ](../core_02.040_stewardship_capacity_principles.md#154-document-at-action) অনুসরণ করে, সময়কাল হিসেবে নয়। এগুলো নিজ নিজ বিধানে থাকে।
 - **নির্ভরতা:** নেই।
-- [অধ্যায় সতেরো §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)-এ স্তর, সময়সীমা ও বিলম্ববিরোধী শৃঙ্খলা নির্ধারিত। এই এন্ট্রি শুধু অধ্যায় তিনের অর্থ জানায়।
+- [অধ্যায় ষোলো §5](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)-এ স্তর, সময়সীমা ও বিলম্ববিরোধী শৃঙ্খলা নির্ধারিত। এই এন্ট্রি শুধু অধ্যায় তিনের অর্থ জানায়।
 <a id="promptly-a"></a>
 - **কীভাবে পরিমাপ ও মূল্যায়ন করবেন**
   - **প্রধান পরিমাপ:** [ধারাবাহিকতা পরিমাপ পরিবার](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family)।

@@ -1,5 +1,5 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
 <!-- canonical-section-sha256: f8ef7949fb2d559ebb8af9a0b1b002303830bbc46bbcb1629bf19a329797af0f -->
 <!-- source-title: Article XXXIII-B: Restraint Duties, Delivery Duties, and Enforcement Readiness -->
 <!-- source-anchor: #article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness -->

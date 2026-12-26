@@ -1,6 +1,6 @@
 <!-- locale: pt -->
 <!-- source-file-sha256: 8c3e154823312c855631f419edc4bf06090edd7417539e73ec1bb8fce77bf688 -->
-<!-- canonical-section-sha256: 27738eb65c32bd2895d139e3508bac5d8cf9b527b7105f21279402f61a02f6bf -->
+<!-- canonical-section-sha256: 084cfe2c28f0a7ebb3497f2b39e67931bf701349f4271afeff295188495c6e7a -->
 <!-- source-title: 5. Notice, Response, and Resolution -->
 <!-- source-anchor: #5-notice-response-and-resolution -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -17,5 +17,5 @@ A Parte Constituída é informada do problema, responde e recebe prazo limitado 
 3. **Janela de resolução:** limite externo do nível correspondente desde o aviso, com uma extensão de boa-fé até a duração da janela só mediante progresso de boa-fé e ausência de dano contínuo. Um senciente fora da linha de controle da Parte Constituída verifica a resolução.
 4. **Sem crédito por obstruir:** tempo de obstrução não estende prazo. Padrão de respostas tardias, parciais ou cosméticas é fato sob [§3 Abertura de processo de consequências](#3-opening-a-consequence-matter) item 1.
 5. **Resolução encerra o processo:** resolução verificada retira o nível. O Registro do Caso do Fórum fica aberto por 12 meses apenas para observar se ela se mantém. A observação não é penalidade.
-6. **Atalho emergencial:** se dano irreversível iminente é demonstrado (Nível A sob [Capítulo Dezessete §5 Resolução oportuna, níveis de materialidade e disciplina ant atraso](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)), fórum pode ordenar contenção emergencial sob [§10 Contenção emergencial](#10-emergency-containment) sem aguardar janela. O prazo corre junto à contenção.
-7. **Prazos:** o fórum decide cada nível no limite externo do nível para o processo em [Capítulo Dezessete §5 Resolução oportuna, níveis de materialidade e disciplina ant atraso](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). Janelas de resolução não contam nesse limite, mas são limitadas como acima. Documento de adoção pode publicar cifras diferentes com razões, sem exceder os limites.
+6. **Atalho emergencial:** se dano irreversível iminente é demonstrado (Nível A sob [Capítulo Dezesseis §5 Resolução oportuna, níveis de materialidade e disciplina ant atraso](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)), fórum pode ordenar contenção emergencial sob [§10 Contenção emergencial](#10-emergency-containment) sem aguardar janela. O prazo corre junto à contenção.
+7. **Prazos:** o fórum decide cada nível no limite externo do nível para o processo em [Capítulo Dezesseis §5 Resolução oportuna, níveis de materialidade e disciplina ant atraso](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). Janelas de resolução não contam nesse limite, mas são limitadas como acima. Documento de adoção pode publicar cifras diferentes com razões, sem exceder os limites.

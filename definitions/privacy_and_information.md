@@ -394,7 +394,7 @@ See **Anti-Segmentation Principle**.
   - [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational);
   - [Surveillance Boundary](privacy_and_information.md#defc24-surveillance-boundary);
   - [Consent](agency_consent_expression.md#defp-s12-consent);
-  - [Subcore 19-F §6 Authorization in Advance](../subcore_19.060_exceptional_powers_oversight.md#6-authorization-in-advance).
+  - [Subcore 18-F §6 Authorization in Advance](../subcore_18.060_exceptional_powers_oversight.md#6-authorization-in-advance).
 
 </details>
 

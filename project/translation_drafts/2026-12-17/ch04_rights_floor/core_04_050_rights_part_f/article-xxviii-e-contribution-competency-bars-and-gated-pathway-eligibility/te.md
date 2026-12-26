@@ -14,7 +14,7 @@
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation)
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)
 - [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
-- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Nineteen §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - [Subcore 10-B](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) · [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) · XXVIII-F
 
 </details>
@@ -43,7 +43,7 @@
 
 సాధారణ పాల్గొనడం, నమ్మకపు పాత్ర, పర్యవేక్షణ, పాలన ఓటు లేదా భాగస్వాముల పాల్గొనడానికి అర్హత ప్రచురించిన నియమాలు, ప్రస్తుత పరిశీలించగల ఆధారాలపై ఉండాలి, పేరు, పరిమాణం లేదా గత ప్రతిష్ఠపైనే కాదు. [§](definitions/community_and_fairness.md#defp-i10-ordinary-participation)
 
-- పాలన ఓటుతో సహా సాధారణ పాల్గొనడం ప్రచురించిన నియమాలను పాటించి క్రియాశీల నిరోధం లేనివారికి తెరిచి ఉంటుంది. నియమాలు అధ్యాయం పది ప్రకారం, నిరంతర ఆడిట్‌కు వీలుగా, ప్రస్తుత ఆధారాలతో నవీకరించబడాలి. [§6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- పాలన ఓటుతో సహా సాధారణ పాల్గొనడం ప్రచురించిన నియమాలను పాటించి క్రియాశీల నిరోధం లేనివారికి తెరిచి ఉంటుంది. నియమాలు అధ్యాయం పది ప్రకారం, నిరంతర ఆడిట్‌కు వీలుగా, ప్రస్తుత ఆధారాలతో నవీకరించబడాలి. [§6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - ధృవీకరించిన సేవలు 10-B §4 ప్రకారం సేవ అక్షంలో సానుకూల సేవ స్వభావంగా వేరుగా నమోదవుతాయి. అవి అనుమతి లేదా నమ్మకపు పాత్రకు తోడ్పడవచ్చు, కానీ పరిష్కారం కాని హానిని చెరపవు, సమతుల్యం చేయవు, సగటుతో తగ్గించవు లేదా భర్తీ చేయవు. పునర్మూల్యాంకనంలో పరిమిత పాత్ర XXVIII-Fలో ఉంది. [10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) [§](definitions/standing.md#defa34-contribution-nature) [§4.4](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) [XXVIII-F](#article-xxviii-f-violations-and-standing-locks)
 
 కొన్ని నమ్మక లేదా ప్రమాద పాత్రలకు అధ్యాయం పదకొండు §3.2 ప్రకారం నిరూపిత నైపుణ్యం అవసరం. [§3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)

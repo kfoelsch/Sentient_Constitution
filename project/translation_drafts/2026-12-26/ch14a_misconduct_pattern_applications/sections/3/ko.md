@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 32ec0ae6e903401b8fd69268fd459ce695da5806ca10d04868d3c57a8246208a -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 9b5b421a7f86cbdf780c3f159c485ced598c44d3ac929f858ef71fde05b4b770 -->
 <!-- source-title: 3. Pattern Applications and Criteria Routing — Participation and Accountability-Pathway Integrity -->
 <!-- source-anchor: #3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -44,7 +44,7 @@
   - **함께 평가:** **제14장 제5절**에 따라 실질적으로 관련된 모든 유형을 **통합 사건 기록**에서 함께 평가한다.
   - **지정 결정:** **제14장 제6절**에 따라 지정을 판단한다.
 - **보호와 결과:**
-  - **보호와 경계 유지:** **제14장 제7절** 보호와 **제14장 제3.2절**의 제21장부터 제23장과의 경계를 유지한다.
+  - **보호와 경계 유지:** **제14장 제7절** 보호와 **제14장 제3.2절**의 제20장부터 제22장과의 경계를 유지한다.
   - **결과는 제12장에 남는다:** 유형별 유일한 제한 연결은 [§6.3](#63-forum-recusal-failure-and-biased-panel-participation)(*포럼 회피 실패와 편향된 패널 참여*)의 필수 회피 실패에 대한 **포럼 서비스 지위 제한**이다.
 - **새 기준 없음:**
   - **새 기준 없음:** 아래 어느 항도 **제14장 제5절** 집합 외에 ACMD 기준을 추가하지 않으며 각 명명 유형의 평가를 그 집합으로 배정한다.

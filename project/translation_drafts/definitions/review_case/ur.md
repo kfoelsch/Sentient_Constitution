@@ -5,7 +5,7 @@ AI کی مدد سے تیار کردہ غیر نظرثانی شدہ ترجمہ۔ 
 <details>
 <summary><strong>سراغ</strong></summary>
 
-- ذمہ دار باب سولہ §5.1 [درخواستیں](../core_16.000_forum.md#51-intakes) (16.000 §5.1) ہے۔ اسے باب سولہ §5.4 [سرٹیفیکیشن ریکارڈز پر اعتراضات](../core_16.000_forum.md#54-contests-of-certification-records)، §5.5 [اسٹینڈنگ ریکارڈز پر اعتراضات](../core_16.000_forum.md#55-contests-of-standing-records)، اور §5.6 [اپنانے کی منتقلی کے ریکارڈز پر اعتراضات](../core_16.000_forum.md#56-contests-of-adoption-transition-records) کے ساتھ پڑھیں۔
+- ذمہ دار باب پندرہ §5.1 [درخواستیں](../core_15.000_forum.md#51-intakes) (15.000 §5.1) ہے۔ اسے باب پندرہ §5.4 [سرٹیفیکیشن ریکارڈز پر اعتراضات](../core_15.000_forum.md#54-contests-of-certification-records)، §5.5 [اسٹینڈنگ ریکارڈز پر اعتراضات](../core_15.000_forum.md#55-contests-of-standing-records)، اور §5.6 [اپنانے کی منتقلی کے ریکارڈز پر اعتراضات](../core_15.000_forum.md#56-contests-of-adoption-transition-records) کے ساتھ پڑھیں۔
 - ساتھ پڑھیں: [براہ راست مقدمہ](forums_and_routing.md#defa23-direct-case)، [فورم مقدمے کا ریکارڈ](forums_and_routing.md#defa25-forum-case-record)، [اسٹینڈنگ ریکارڈ](standing.md#defa312-standing-record)، [اپنانے کی منتقلی کا ریکارڈ](adoption_and_transition.md#defc-i3-adoption-transition-record)، [اعتراض کی نشست](governance_architecture.md#defa-s31-contest-seat)، اور [قابلِ اعتراض ہونا](accountability_and_redress.md#defa-s16-contestability)۔
 
 </details>

@@ -16,7 +16,7 @@
 > - নীতির উৎস কার্যগত স্বাধীনতা রক্ষা করতে বলে এবং এখানকার আসন কাঠামোতে নির্দেশ করে। [2 §17.3](core_02.050_governance_incentive_application.md#173-separation-of-duties)
 > - এটি সনদের ভূমিকা মানচিত্রে প্রাতিষ্ঠানিক আসন, কর্মীসংখ্যার সীমা, নয় ধরনের আসন, অর্পিত সংস্থার গঠন ও তদন্তের পৃথকীকরণ নির্ধারণ করে। [6-A](subcore_06.010_constitutional_lanes.md#subcore-6-a-seats-and-functional-separation)
 > - বাস্তবায়ন পাঠ আসন নির্ধারণ ও কার্যকর করে। কঠোর শর্ত ও সীমিত বিশেষ ক্ষমতার আসন যোগ করা যায়, এই অধ্যায় সংকুচিত করা যায় না। [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) · [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries)
-> - অষ্টম অধ্যায় সিস্টেম ও প্রতিষ্ঠানের সামঞ্জস্য প্রত্যয়নে শর্ত প্রয়োগ করে, 10-B বৈধতার নথিতে এবং ষোড়শ অধ্যায় ও ফোরাম পাঠ ফোরাম প্রক্রিয়ায় প্রয়োগ করে। বিষয়ভিত্তিক সুরক্ষা যোগ করা যায়, দুর্বল বিকল্প নয়। [10-B §7.1](subcore_10.020_standing_assessment.md#71-separation-of-duties) · [corpus_forum.md](corpus_forum.md)
+> - অষ্টম অধ্যায় সিস্টেম ও প্রতিষ্ঠানের সামঞ্জস্য প্রত্যয়নে শর্ত প্রয়োগ করে, 10-B বৈধতার নথিতে এবং পঞ্চদশ অধ্যায় ও ফোরাম পাঠ ফোরাম প্রক্রিয়ায় প্রয়োগ করে। বিষয়ভিত্তিক সুরক্ষা যোগ করা যায়, দুর্বল বিকল্প নয়। [10-B §7.1](subcore_10.020_standing_assessment.md#71-separation-of-duties) · [corpus_forum.md](corpus_forum.md)
 >
 > পাঠের ক্রম: [§1](#1-purpose-role-and-scope) → [§2](#2-why-the-jobs-are-separated) → [§3](#3-four-seat-constitutional-requirement) → [§4](#4-independence-conflict-and-control-lines) → [§5](#5-wrong-seat-routing) → [§6](#6-published-placement-vacancy-and-substitution) → [§7](#7-proportional-scaling-and-merged-hosting) → [§8](#8-emergency-and-urgent-action) → [§9](#9-act-records-and-attributable-handoffs) → [§10](#10-relationship-to-later-processes)
 
@@ -44,8 +44,8 @@
 - পরবর্তী:
   - [8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation);
   - [10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
-  - [16](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases);
-  - [20](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship);
+  - [16](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases);
+  - [20](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship);
 - একসঙ্গে পড়ুন:
   - [2 §19.3](core_02.050_governance_incentive_application.md#193-misalignment-detection);
   - [দায় আরোপযোগ্য কাজ](definitions/accountability_and_redress.md#defa-s12-attributable-action);

@@ -16,7 +16,7 @@
   - [§6 Confiança](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
   - [§7.1](core_02.000_values_principles.md#71-limitation-discipline), and
   - [§12.1.5](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
-- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)(*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (16.000 §5.1)(*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -44,7 +44,7 @@ Todo uso de força se rege pelo Artigo XXVI-A e toda ferramenta autônoma pelo X
 
 Cada instituição competente deve publicar, antes de precisar dele, um protocolo de resposta aprovado por processo independente. O protocolo especifica os fatos suficientes para abrir investigação, as medidas permitidas e quem aprova cada uma, os prazos e o momento de encerramento, como o suspeito é informado e pode contestar medidas, e como se restauram o acesso, a posição e o registro do ser senciente exonerado. Os limites devem ser públicos. O sigilo pode ocultar métodos específicos e operações em curso, mas não as regras vinculantes.
 
-- Sem improvisação fora das regras. Uma medida não autorizada pelo protocolo só pode ser usada como medida de emergência conforme [Capítulo Seis §8 e Capítulo Dezessete §5.1](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) Deve ser a mínima necessária, reversível quando possível, registrada de imediato e revisada independentemente. Termina automaticamente salvo aprovação independente.
+- Sem improvisação fora das regras. Uma medida não autorizada pelo protocolo só pode ser usada como medida de emergência conforme [Capítulo Seis §8 e Capítulo Dezesseis §5.1](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) Deve ser a mínima necessária, reversível quando possível, registrada de imediato e revisada independentemente. Termina automaticamente salvo aprovação independente.
 
 - A emergência não reescreve as regras. Alterar o protocolo exige a mesma aprovação independente e só vale para o futuro.
 

@@ -1,6 +1,6 @@
 <!-- locale: te -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: 8561d2e947cbe3bf1682a4cd0b346d31d0f256050e7f6d03972c54c63301841d -->
+<!-- canonical-section-sha256: 07291aac78e073cc3e164614b6d074ccab00f01e4ba2f16a6a8cd1fadf1aa969 -->
 <!-- source-title: Article XVI-C: Funding Integrity -->
 <!-- source-anchor: #article-xvi-c-funding-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <summary><strong><span style="color: #2563eb;">అనుసరణ</span></strong></summary>
 
 - మూలాలు: సూత్రాలు, అధ్యాయం 2 · [§19 ప్రోత్సాహకాల అనుసరణ మరియు వ్యవస్థ స్వాధీనం](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [ఆర్టికల్ XVI ప్రభావం మరియు అవినీతి నిరోధక రక్షణలు](#article-xvi-influence-and-anti-corruption-safeguards)
-- కలిపి చదవండి: [ఉపకేంద్రం 4-F §6 బహుమతులు, కనిపించే సంఘర్షణలు మరియు నిధుల సమగ్రత](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [అధ్యాయం 13 §5.2 పరిహార వ్యవస్థ స్థిరత్వం](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) · [అధ్యాయం 16 §3.2.2 ప్రోత్సాహకాలు మరియు ప్రత్యామ్నాయం చేయకపోవడం](core_16.000_forum.md#322-incentives-and-non-substitution)
+- కలిపి చదవండి: [ఉపకేంద్రం 4-F §6 బహుమతులు, కనిపించే సంఘర్షణలు మరియు నిధుల సమగ్రత](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [అధ్యాయం 13 §5.2 పరిహార వ్యవస్థ స్థిరత్వం](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) · [అధ్యాయం 15 §3.2.2 ప్రోత్సాహకాలు మరియు ప్రత్యామ్నాయం చేయకపోవడం](core_15.000_forum.md#322-incentives-and-non-substitution)
 </details>
 
 <br>

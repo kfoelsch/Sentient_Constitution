@@ -1,6 +1,6 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: 7f665ed36c7dac273d11a814461ee7debb2a77c7df98e6e1736f2f6a31491961 -->
-<!-- canonical-section-sha256: 52ae251c9894be3c3efe1a2a06b747a1d77828beddc2472c9b848f53408fa165 -->
+<!-- source-file-sha256: 6cb8f8dddc6ac7e990564b14b443487af3d736dd69a61c1f05da45344415d567 -->
+<!-- canonical-section-sha256: e692a2cc0171d94f2a5704d29ba7d055d1267adb7a0d8466e23061dc70d5ca35 -->
 <!-- source-title: 4. Whole-Institution Certification Evaluation -->
 <!-- source-anchor: #4-whole-institution-certification-evaluation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,7 +25,7 @@
 - Birlikte okuyun
   - **CI-6.205 §3** (*Yetki zinciri ve yetki devri kontrolleri*) and **CI-6.205 §6** (*Sistem ve Kurum Şartlarının İçeriği, İncelenmesi ve Kuruluş Şablonu*);
   - **CI-4.215** (*Kaynak gözetimi ve teşvik bütünlüğü*);
-  - **CI-6.210** (*Çatışma bütünlüğü, ele geçirme ve yolsuzluğu önleme*), **CI-4.205** (*Saydamlık, katılım ve erişilebilir itiraz ve hizmet yolları*), and **CI-19.210** (*Giderim sistemleri ve kurumsal telafi kapasitesi*), madde 8 için.
+  - **CI-6.210** (*Çatışma bütünlüğü, ele geçirme ve yolsuzluğu önleme*), **CI-4.205** (*Saydamlık, katılım ve erişilebilir itiraz ve hizmet yolları*), and **CI-18.210** (*Giderim sistemleri ve kurumsal telafi kapasitesi*), madde 8 için.
 
 </details>
 

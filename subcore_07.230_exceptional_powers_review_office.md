@@ -3,10 +3,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-W**. It was added on 2026-12-21, and takes over and widens the duties of the Enforcement Review Office that [Subcore 19-A §5.1 Enforcement Review Office](subcore_19.010_special_enforcement.md#51-exceptional-powers-review-office) first set.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-W**. It was added on 2026-12-21, and takes over and widens the duties of the Enforcement Review Office that [Subcore 18-A §5.1 Enforcement Review Office](subcore_18.010_special_enforcement.md#51-exceptional-powers-review-office) first set.
 >
-> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Exceptional Powers Review Office*); [Subcore 19-F Exceptional Powers Oversight](subcore_19.060_exceptional_powers_oversight.md#subcore-19-f-exceptional-powers-oversight).
-> **Read with:** [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation) and [CF-16.435](corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md#cf-16435-independent-investigative-service-and-prosecution-interface) (*Independent Investigative Service and Prosecution Interface*).
+> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Exceptional Powers Review Office*); [Subcore 18-F Exceptional Powers Oversight](subcore_18.060_exceptional_powers_oversight.md#subcore-18-f-exceptional-powers-oversight).
+> **Read with:** [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation) and [CF-15.435](corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md#cf-15435-independent-investigative-service-and-prosecution-interface) (*Independent Investigative Service and Prosecution Interface*).
 > **Downstream:** adopted implementation text that sets the complaint routes, the sampling plan for covert measures, and the investigators' assignment rules.
 
 </details>
@@ -24,7 +24,7 @@ Subcore 7-W is the constitutional owner of the **independent review of how every
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
-- Read with: [Subcore 19-F §7 Independent Review](subcore_19.060_exceptional_powers_oversight.md#7-independent-review).
+- Read with: [Subcore 18-F §7 Independent Review](subcore_18.060_exceptional_powers_oversight.md#7-independent-review).
 
 </details>
 
@@ -36,8 +36,8 @@ Subcore 7-W is the constitutional owner of the **independent review of how every
 
 **Role:** Where it sits:
 
-- **The standard:** [Subcore 19-F Exceptional Powers Oversight](subcore_19.060_exceptional_powers_oversight.md#subcore-19-f-exceptional-powers-oversight) sets which bodies are covered and how they are commanded and overseen. This office carries out the independent review that Subcore 19-F §7 (*Independent Review*) requires.
-- **The procedure:** [Subcore 19-B §4.8 When Someone Dies](subcore_19.020_special_enforcement_procedure.md#48-when-someone-dies) and §4.9 (*Record, Review, and Care*) of that Subcore set the steps after a death or a use of force in enforcement. The office applies them, and their equivalents in each covered body's subcore.
+- **The standard:** [Subcore 18-F Exceptional Powers Oversight](subcore_18.060_exceptional_powers_oversight.md#subcore-18-f-exceptional-powers-oversight) sets which bodies are covered and how they are commanded and overseen. This office carries out the independent review that Subcore 18-F §7 (*Independent Review*) requires.
+- **The procedure:** [Subcore 18-B §4.8 When Someone Dies](subcore_18.020_special_enforcement_procedure.md#48-when-someone-dies) and §4.9 (*Record, Review, and Care*) of that Subcore set the steps after a death or a use of force in enforcement. The office applies them, and their equivalents in each covered body's subcore.
 - **The forums:** forums decide whether a violation took place and what follows. The office investigates and reports, and does not decide.
 
 **Subcore scope:** The office:
@@ -55,7 +55,7 @@ Subcore 7-W is the constitutional owner of the **independent review of how every
 
 - **Decide or punish:** decide whether a violation occurred or any other case, impose a sanction, or bring a charge;
 - **Command:** direct, approve, start, stop, or change any operation of a covered body. It may report an urgent risk to the forum and the commanding authority at once;
-- **Authorize:** approve any covert or intrusive measure, which belongs to a forum under [Subcore 19-F §6 Authorization in Advance](subcore_19.060_exceptional_powers_oversight.md#6-authorization-in-advance); or
+- **Authorize:** approve any covert or intrusive measure, which belongs to a forum under [Subcore 18-F §6 Authorization in Advance](subcore_18.060_exceptional_powers_oversight.md#6-authorization-in-advance); or
 - **Turn witnesses' words against them:** let what a member of a covered body tells the office as a witness be used against that member, except as the forum's rules on evidence allow.
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
@@ -98,7 +98,7 @@ Bodies that use force or secret powers have every reason to clear themselves, an
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
-- Read with: [Subcore 19-F §7.3 Who Reviews the Reviewer](subcore_19.060_exceptional_powers_oversight.md#73-who-reviews-the-reviewer).
+- Read with: [Subcore 18-F §7.3 Who Reviews the Reviewer](subcore_18.060_exceptional_powers_oversight.md#73-who-reviews-the-reviewer).
 
 </details>
 
@@ -124,7 +124,7 @@ These rules cover who may sit, and whom they must stay independent of:
 These rules are special to this office:
 
 - **Kept apart:** the office shares no budget, staff, systems, or premises with any covered body, with any office that brings charges, or with the forum deciding a case it investigated.
-- **Substitute when implicated:** where the office itself is implicated or conflicted, an independent substitute takes over under Subcore 6-A §9 (*No Self-Investigation*), and Subcore 19-F §7.3 (*Who Reviews the Reviewer*) applies.
+- **Substitute when implicated:** where the office itself is implicated or conflicted, an independent substitute takes over under Subcore 6-A §9 (*No Self-Investigation*), and Subcore 18-F §7.3 (*Who Reviews the Reviewer*) applies.
 
 <a id="4-what-it-reviews"></a>
 ### 4. What It Reviews
@@ -132,7 +132,7 @@ These rules are special to this office:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 19-F §7.1 The Review Office](subcore_19.060_exceptional_powers_oversight.md#71-the-review-office).
+- Upstream: [Subcore 18-F §7.1 The Review Office](subcore_18.060_exceptional_powers_oversight.md#71-the-review-office).
 - Read with: [Article XXVI-D](core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) (*Act Records for Exceptional Powers*).
 
 </details>
@@ -150,16 +150,16 @@ The office reviews force and its worst outcomes:
 
 - **Every use of force:** it reviews the Act Record of every use or threat of force by a covered body, and opens an investigation where the Act Record shows a possible violation;
 - **Every death or serious injury:** it investigates every death or serious bodily injury caused by a covered body's acts, and every death in a covered body's custody, starting without waiting for a complaint; and
-- **Families:** it tells the family of a sentient who died, supports it, and keeps it informed, as Subcore 19-B §4.8 (*When Someone Dies*) requires.
+- **Families:** it tells the family of a sentient who died, supports it, and keeps it informed, as Subcore 18-B §4.8 (*When Someone Dies*) requires.
 
 <a id="42-covert-measures-and-detention"></a>
 #### 4.2 Covert Measures and Detention
 
 The office reviews secret and custodial work:
 
-- **Covert measures:** it reviews every act on the list of [Subcore 19-F §12 Acts Watched Most Closely](subcore_19.060_exceptional_powers_oversight.md#12-acts-watched-most-closely), a published share of other covert measures each funding cycle chosen at random and by risk, and every measure that a forum or the oversight panel refers;
+- **Covert measures:** it reviews every act on the list of [Subcore 18-F §12 Acts Watched Most Closely](subcore_18.060_exceptional_powers_oversight.md#12-acts-watched-most-closely), a published share of other covert measures each funding cycle chosen at random and by risk, and every measure that a forum or the oversight panel refers;
 - **Places of detention and custody:** it conducts routine, unannounced inspections of every prison, detention center, holding cell, and involuntary-care facility against [Article XXIX-D](core_04.050_rights_part_f.md#article-xxix-d-conditions-of-custody-and-restriction) (*Conditions of Custody and Restriction*) and [Article VII-C](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*), holds private unmonitored interviews with detained sentients, and publishes custodial-conditions reports; and
-- **Acting first:** it reviews every measure taken before authorization under Subcore 19-F §6 (*Authorization in Advance*).
+- **Acting first:** it reviews every measure taken before authorization under Subcore 18-F §6 (*Authorization in Advance*).
 
 <a id="43-complaints"></a>
 #### 4.3 Complaints
@@ -167,7 +167,7 @@ The office reviews secret and custodial work:
 The office hears complaints on these terms:
 
 - **Anyone may complain:** any sentient may complain about a covered body's use of force, detention, or covert power, free, directly or through a trusted sentient, and in a form it can use;
-- **Safe to complain:** a complainant is protected from retaliation on the terms of [Subcore 19-F §9 Protected Reporting](subcore_19.060_exceptional_powers_oversight.md#9-protected-reporting); and
+- **Safe to complain:** a complainant is protected from retaliation on the terms of [Subcore 18-F §9 Protected Reporting](subcore_18.060_exceptional_powers_oversight.md#9-protected-reporting); and
 - **An answer:** every complaint gets a reasoned answer within a published time, even where the detail of the answer must wait for a release date.
 
 <a id="5-how-it-investigates"></a>
@@ -176,8 +176,8 @@ The office hears complaints on these terms:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 19-F §5.2 What It May See](subcore_19.060_exceptional_powers_oversight.md#52-what-it-may-see).
-- Read with: [CF-16.435](corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md#cf-16435-independent-investigative-service-and-prosecution-interface) (*Independent Investigative Service and Prosecution Interface*).
+- Upstream: [Subcore 18-F §5.2 What It May See](subcore_18.060_exceptional_powers_oversight.md#52-what-it-may-see).
+- Read with: [CF-15.435](corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md#cf-15435-independent-investigative-service-and-prosecution-interface) (*Independent Investigative Service and Prosecution Interface*).
 
 </details>
 
@@ -189,7 +189,7 @@ The office investigates on these terms:
 
 - **Full access:** it has the same access to a covered body's Act Records, files, systems, premises, and members as the oversight panel;
 - **Evidence first:** a covered body preserves all evidence of an event under review from the moment it occurs, and the office takes custody of it as soon as it can;
-- **Assignment:** investigators are assigned under the assignment rules of CF-16.435 (*Independent Investigative Service and Prosecution Interface*), with conflicts declared before work starts; and
+- **Assignment:** investigators are assigned under the assignment rules of CF-15.435 (*Independent Investigative Service and Prosecution Interface*), with conflicts declared before work starts; and
 - **Its own limits:** where the office itself uses a covert or intrusive step in an investigation, it needs a forum's authorization and keeps an Act Record like any covered body.
 
 <a id="6-findings-and-referral"></a>
@@ -211,7 +211,7 @@ The office reports its findings on these terms:
 
 - **To the forums:** it reports each finding to the forum the matter belongs to, with the evidence and its confidence, and the issuing forum keeps its own review duties;
 - **To the panel:** it reports each finding to the Exceptional Powers Oversight Panel;
-- **To the public:** it publishes each finding with privacy protections, withholding only details that [Subcore 19-F §8 Act Records and Expiring Secrecy](subcore_19.060_exceptional_powers_oversight.md#8-act-records-and-expiring-secrecy) allows to be withheld; and
+- **To the public:** it publishes each finding with privacy protections, withholding only details that [Subcore 18-F §8 Act Records and Expiring Secrecy](subcore_18.060_exceptional_powers_oversight.md#8-act-records-and-expiring-secrecy) allows to be withheld; and
 - **Recurring failures:** it refers recurring failures to the Public Root-Cause Evaluation Office.
 
 <a id="7-working-with-other-bodies"></a>
@@ -231,7 +231,7 @@ The office reports its findings on these terms:
 
 The office works with other bodies as follows:
 
-- **The oversight panel:** it shares its findings with the Exceptional Powers Oversight Panel of [Subcore 19-F §5 The Oversight Panel](subcore_19.060_exceptional_powers_oversight.md#5-the-oversight-panel), which also oversees the office.
+- **The oversight panel:** it shares its findings with the Exceptional Powers Oversight Panel of [Subcore 18-F §5 The Oversight Panel](subcore_18.060_exceptional_powers_oversight.md#5-the-oversight-panel), which also oversees the office.
 - **Audit:** [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) audits the covered bodies' figures and the office's own.
 - **Remedy:** [Subcore 7-L Public Remedy and Restoration Office](subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) tracks remedies ordered on the office's findings.
 - **Lessons:** [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office) leads the analysis of recurring failures the office refers.
@@ -256,12 +256,12 @@ These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
 - *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
-- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+- the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
 
 - **Public trail:** the number of reviews, investigations, and complaints by covered body and kind; time to finish each; findings and referrals; and what the forums did with them.
-- **Challenge:** a complainant, a family, a covered body, or any sentient affected by the office's acts may challenge them before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
+- **Challenge:** a complainant, a family, a covered body, or any sentient affected by the office's acts may challenge them before an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
 
 <a id="9-statistical-process-control"></a>
 ### 9. Statistical Process Control
@@ -269,7 +269,7 @@ For this office:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
-- Read with: [Subcore 19-F §13 Statistical Process Control](subcore_19.060_exceptional_powers_oversight.md#13-statistical-process-control).
+- Read with: [Subcore 18-F §13 Statistical Process Control](subcore_18.060_exceptional_powers_oversight.md#13-statistical-process-control).
 
 </details>
 
@@ -281,7 +281,7 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 
 - **Time to finish:** time from an event or complaint to a finding, by kind;
 - **Outcomes of findings:** the share of findings a forum upheld, and the share of complaints closed without finding;
-- **Covered bodies' charts:** signals on the charts of Subcore 19-F §13 (*Statistical Process Control*), each of which it reviews; and
+- **Covered bodies' charts:** signals on the charts of Subcore 18-F §13 (*Statistical Process Control*), each of which it reviews; and
 - **Families and complainants:** time to first contact with a family or complainant, and their complaints about the office.
 
 A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why some units or kinds of operation use more force than others, and which training or rules lower it.

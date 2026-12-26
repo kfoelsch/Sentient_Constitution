@@ -1,6 +1,6 @@
 # Procedure: Structural Migrations (Chapters, Parts, and Subcores)
 
-**Status:** standing procedure, consolidated on 2026-12-25 from the completed November–December 2026 migration plans (Chapter Four Part splits, Chapter Four subcore renumbering, Chapter Twenty demotion to Subcore 19-A/B, and Certification/Standing consolidation). It is process support: it binds no one and cannot narrow a numbered `core_*` file.
+**Status:** standing procedure, consolidated on 2026-12-25 from the completed November–December 2026 migration plans (Chapter Four Part splits, Chapter Four subcore renumbering, Chapter Nineteen demotion to Subcore 18-A/B, and Certification/Standing consolidation). It is process support: it binds no one and cannot narrow a numbered `core_*` file.
 
 For **Article** renumbering or reordering inside Chapter Four, use [article_renumbering_procedure.md](../plans/article_renumbering_procedure.md) (**ARTICLE-RENUMBER-CHECK-01**).
 

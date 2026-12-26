@@ -1,6 +1,6 @@
 <!-- locale: tr -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 855b9613b6f972c34ef0707fe27387015586b224599c5fe9bada8efdc3d0b25a -->
+<!-- canonical-section-sha256: cd946dd5998dc7346552bf02826cb474261e632790b896e7783f680a31c488ed -->
 <!-- source-title: Article X-C: Stakeholder Role and Participation Rights -->
 <!-- source-anchor: #article-x-c-stakeholder-role-and-participation-rights -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -47,6 +47,6 @@
   - **Madde X-B** (*Yönetişime Katılım ve Oy Hakkı*) uyarınca yönetişim oylaması kilidi, tek başına paydaşın söz hakkını sınırlamaz. Paydaş katılımını askıya almak veya sınırlamak için, koşulları karşılandığında [12 §4.5](core_12.000_violation_consequences.md#45-special-locks) içindeki **Paydaş Katılımı Ehliyet Kilidi** gibi bir **paydaş katılımı** kilidi gerekir.
 - **Bağımsız denetim ve itiraz:** Paydaşların faillik, statü ve katılım hakları yalnızca uygulandıkları sistemler tarafından tanımlanamaz veya kısıtlanamaz. Kabul edilmiş uygulama metni uyarınca bağımsız denetim ve itiraza tabidirler.
 - **Dışlanmaya itiraz:** Dışlanmaya veya söz hakkının düşük ağırlıklandırılmasına itiraz mekanizmaları, bu bölümün başındaki **yorumlama merkezlerini** — itiraz ve giderim; denetim ve doğrulama — ve kabul edilmiş uygulama metnini izler.
-  - Alanlar arası uygulama koordinasyonu Duyumsayanlar Anayasasının [Yirmi Dördüncü Bölüm](core_24.000_incorporation.md) yoluyla dahil edilir, buna şunlar dahildir.
-    - **CJS-24.110 §3** (Uygulamalar arası güven bütünlüğü (ortak operasyon modeli));
+  - Alanlar arası uygulama koordinasyonu Duyumsayanlar Anayasasının [Yirmi üçüncü Bölüm](core_22.000_incorporation.md) yoluyla dahil edilir, buna şunlar dahildir.
+    - **CJS-23.110 §3** (Uygulamalar arası güven bütünlüğü (ortak operasyon modeli));
     - [CJS-3.105 Operasyonel küme kütüphanesi](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) → [CJS-3.135 Yollar arası bütünleştirici operasyonlar](corpus_joint_structure/cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23).

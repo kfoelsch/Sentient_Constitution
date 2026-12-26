@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This page is **process / operations-guide support**, **not** binding constitutional or incorporated text. It selects and orders steps for one adopter size. It **cannot narrow core text**, and following it is not [Chapter Twenty-Two §12](../../core_22.000_amendment_ratification.md#12-ratification-and-adoption) adoption, whole or partial. If this page and the core disagree, the core wins.
+> This page is **process / operations-guide support**, **not** binding constitutional or incorporated text. It selects and orders steps for one adopter size. It **cannot narrow core text**, and following it is not [Chapter Twenty-One §12](../../core_21.000_amendment_ratification.md#12-ratification-and-adoption) adoption, whole or partial. If this page and the core disagree, the core wins.
 >
 > **Pinned to corpus edition:** `SC-Corpus-2026.11.25` (effective 2026-11-25; [README.md](../../README.md)). This corpus is **pre-release**.
 >
@@ -28,7 +28,7 @@
 
 Most small groups can stop at Phase 4. If any of the nine answers becomes "yes," go to [When you outgrow this guide](#when-you-outgrow-this-guide).
 
-**What binds you.** Because you have not adopted the Constitution, nobody can enforce it against you on that basis ([Chapter Twenty-Four §5](../../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority)). You are choosing to work this way. The law where you live still applies in full. Being small also does not soften what the text says: Safety, Truth, and the Rights Floor cover the smallest group as fully as the largest. What gets lighter is the paperwork.
+**What binds you.** Because you have not adopted the Constitution, nobody can enforce it against you on that basis ([Chapter Twenty-Three §5](../../core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority)). You are choosing to work this way. The law where you live still applies in full. Being small also does not soften what the text says: Safety, Truth, and the Rights Floor cover the smallest group as fully as the largest. What gets lighter is the paperwork.
 
 **Who does the work.** You need three jobs filled. One member can do the first two.
 
@@ -53,7 +53,7 @@ The [sizing page](MINIMUM_VIABLE_ADOPTER.md#61-profile-1--operations-guide-crew)
 |---|---|---|
 | [Domain-Specific Materiality](../../definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) | 2,250 | The nine questions, with what counts and what does not |
 | [Chapter Five §§3.3–3.4](../../core_05.000_charters.md#33-what-class-p-is) | 540 | What the smallest class ("Class P") is, and what ends it |
-| [Chapter Twenty-Four §5](../../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority) | 470 | What adopting means, and what not adopting means |
+| [Chapter Twenty-Three §5](../../core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) | 470 | What adopting means, and what not adopting means |
 
 **Do this:**
 
@@ -138,7 +138,7 @@ Whoever takes the fitness screen in step 3 also reads its [instructions](../../e
    Who approved it, and in what role:
    ```
 
-   These are the first four items of the [full log standard](../../corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action). The fifth concerns official Standing Records, which your group cannot create.
+   These are the first four items of the [full log standard](../../corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action). The fifth concerns official Standing Records, which your group cannot create.
 2. **Agree on three refusals.** Nobody accepts a reward for hiding a problem, skips the log to meet a deadline, or breaks the rules because someone offers to take the blame. This covers people and AI assistants alike.
 3. **Take the fitness screen.** Everyone who acts for the group answers it separately. It asks whether this Constitution is worth using. Anyone who answers "yes" or "mixed" can write a declaration about **their own** conduct. Several declarations together are still not adoption. Keep the answers with your own records.
 4. **Answer every complaint in writing.** Where you can, have someone who did not make the decision reply.
@@ -164,7 +164,7 @@ Whoever takes the fitness screen in step 3 also reads its [instructions](../../e
 
 1. **Find a reviewer.** Someone from a neighboring group can do it. The test is control. The reviewer should be able to rule against you without losing money, access, or a position, and should have no stake in the outcome.
 2. **Get a written yes**, using the forum kit form. Cover what they will review, what you will do if they find a mistake, and who steps in if they are away or have a conflict.
-3. **Publish the route.** People must be able to reach the reviewer without going through you, and pay nothing. A reasonable promise is to acknowledge a complaint within 4 days and answer it within 30. Those figures match the Constitution's [middle urgency tier](../../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds). Here they are your own promise, not an official deadline. If someone may be in danger, act at once and use emergency services.
+3. **Publish the route.** People must be able to reach the reviewer without going through you, and pay nothing. A reasonable promise is to acknowledge a complaint within 4 days and answer it within 30. Those figures match the Constitution's [middle urgency tier](../../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds). Here they are your own promise, not an official deadline. If someone may be in danger, act at once and use emergency services.
 4. **Protect the person who complains.** No penalty for a good-faith complaint, even if it turns out to be wrong.
 5. **Fix what was wrong**, and log the fix.
 

@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 952c3f71fdd22e38754bf2080912d1ee08d558738884fef1c73b6c5d005fa190 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 742706d910cf45821fa771932f88c7e5b1491b7fd5bcdb0c8193476a1c69b556 -->
 <!-- source-title: 7.2 Infrastructure Denial, Destruction, or Dependency Cutoff Conduct -->
 <!-- source-anchor: #72-infrastructure-denial-destruction-or-dependency-cutoff-conduct -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -24,7 +24,7 @@
       - [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Socle de fiabilité et de confiance*),
       - [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, transparence et vérification indépendante*), et la mise en œuvre adoptée
     - **Gestion :**
-      - **[CS-20.305 — Gestion des systèmes critiques](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)**, **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*Cycle de vie du système*), et **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery)** (*Mécanisme de classification des systèmes*) et **[Sous-noyau 8-A — Classification des systèmes](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** contrôles d’infrastructure, de dépendance, de fiabilité et de classification si substantiellement pertinents.
+      - **[CS-19.305 — Gestion des systèmes critiques](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)**, **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*Cycle de vie du système*), et **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery)** (*Mécanisme de classification des systèmes*) et **[Sous-noyau 8-A — Classification des systèmes](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** contrôles d’infrastructure, de dépendance, de fiabilité et de classification si substantiellement pertinents.
 - **Schémas et orientation connexes :**
   - Schémas connexes : [§7.1](#71-concentration-based-subversion-criteria-interaction) si le contrôle des infrastructures produit capture ou abus de dépendance ; [§5.2](#52-unlawful-or-unconstitutional-command-conduct) si la conduite est ordonnée, automatisée ou techniquement imposée ; [§6.2](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) si la mise en cause de la conduite infrastructurelle est supprimée.
   - Orientation thématique (lecture conjointe obligatoire) : [Chapitre Douze §4.5 Verrous spéciaux](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Question 3 : orientation des verrouillages de voies conditionnelles pour refus d’infrastructure ou coupure de dépendance, verrous généraux seulement*).
@@ -227,6 +227,6 @@ Les étiquettes de sécurité, maintenance, propriété, budget ou urgence ne do
 Cette sous-section **ne** :
 - crée pas de règle générale de propriété des services publics ;
 - n’interdit pas toute exclusion ou tout contrôle de sécurité ; ni
-- ne déplace les opérations d’infrastructure du chapitre quatre, du chapitre seize, des protocoles de systèmes adoptés ou du droit de mise en œuvre.
+- ne déplace les opérations d’infrastructure du chapitre quatre, du chapitre quinze, des protocoles de systèmes adoptés ou du droit de mise en œuvre.
 
 Il oriente l’évaluation du schéma vers les critères ACMD et les garanties procédurales existantes de ce fichier.

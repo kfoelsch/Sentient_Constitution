@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 39d03c3e49583e622b65c3de7cbab8e3177a3470158a464add694c48adfcd592 -->
-<!-- canonical-section-sha256: 574d9761e3a601d9797f8aee03e1b00b8429fef80d920765bafd2c10e07af01f -->
+<!-- source-file-sha256: c51ef4f86c98bb9060653d3b2460c5b0098ecbeebba4b313fc4340640094a5c0 -->
+<!-- canonical-section-sha256: e9a1150c316c7cb0946622b20c1d44bcac46bd0fb19a2035ba9c584d60db8624 -->
 <!-- source-title: 6. Tier 2: Long-Term Protective Stasis (Last Resort) -->
 <!-- source-anchor: #6-tier-2-long-term-protective-stasis-last-resort -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
 - 상위 참조: [§5 1단계: 역량 한정 공기 차단 가동 구금](#5-tier-1-capability-bounded-air-gapped-running-custody).
-- 함께 읽기: [기술 포럼 영역](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
+- 함께 읽기: [기술 포럼 영역](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
 
 </details>
 
@@ -22,7 +22,7 @@
 
 **장기 보호 정지 보존**은 본안 후 최후의 격리 수단이며, 1단계 물리 차단 가동 구금이 안전하지 않거나 타인에게 중대한 피해 없이 지속 불가능하다고 검증된 경우에만 허가된다.
 
-- **공동 독립 검증 필요:** 본안 판단 후 [기술 포럼 영역](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)과 주된 이해관계 포럼 계열이 다음을 **공동으로 공개 판단**한 경우에만 장기 보호 정지 보존을 명령할 수 있다.
+- **공동 독립 검증 필요:** 본안 판단 후 [기술 포럼 영역](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)과 주된 이해관계 포럼 계열이 다음을 **공동으로 공개 판단**한 경우에만 장기 보호 정지 보존을 명령할 수 있다.
   - 검증된 위험이 여전히 존재한다.
   - 1단계 역량 한정 물리 차단 가동 구금은 타인에 대한 심각한 피해를 안전하게 막을 수 없거나 다른 지성체에게 중대한 피해 없이 지속할 수 없다. 그리고
   - 덜 제한적인 조치로는 타인을 보호할 수 없다.

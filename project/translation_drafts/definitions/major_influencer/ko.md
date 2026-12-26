@@ -8,7 +8,7 @@ AI 보조 번역 초안, 미검토. 영어 원문: `definitions/governance_archi
 - 상위 출처: [Subcore 7-I §7.1 주요 영향력 행사자는 누구인가](../../../../../../../subcore_07.090_public_disclosure_office.md#71-who-is-a-major-influencer) (S7-I §7.1). 기준값을 정한다.
 - 하위 연결:
   - [Subcore 7-I §7.2 주요 영향력 행사자 기록](../../../../../../../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record) (S7-I §7.2); 그리고
-  - [Subcore 17-D §4 보존 등급과 물리적 백업](../../../../../../../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup). 주요 영향력 행사자 기록을 필수 기록으로 열거한다.
+  - [Subcore 15-D §4 보존 등급과 물리적 백업](../../../../../../../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup). 주요 영향력 행사자 기록을 필수 기록으로 열거한다.
 - 클러스터 구성요소: [거버넌스 구조, 분권화, 집중](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - 함께 읽을 항목:
   - [이해관계 당사자](../../../../definitions/governance_architecture.md#defa-s46-interested-party),

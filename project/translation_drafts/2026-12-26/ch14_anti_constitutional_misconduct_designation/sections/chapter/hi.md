@@ -1,6 +1,6 @@
 <!-- locale: hi -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 232b7ca4d1afea00067bc09d43ba4806e55cad62726a8f9f992fbdfdb0082717 -->
+<!-- canonical-section-sha256: 584786a719f7dc30eeee5205240485c1031e3cdfb92135ba60834f2095681537 -->
 <!-- source-title: CHAPTER FOURTEEN: ANTI-CONSTITUTIONAL MISCONDUCT DESIGNATION -->
 <!-- source-anchor: #chapter-fourteen-anti-constitutional-misconduct-designation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,12 +13,12 @@
 >
 > - **संवैधानिक जिम्मेदारी (उपमूल 14-A के साथ):** उल्लंघन अक्ष के स्तर 7, 8 या 9 के निष्कर्षों के लिए अंतिम ACMD। ACMD निर्णय मॉडल अध्याय चौदह के अधीन है; उपमूल 14-A बिना नए मानदंड जोड़े नामित प्रतिरूपों को उस मॉडल में भेजता है।
 > - **मापन की सीमा:** केवल अध्याय दस अपने एकीकृत आनुपातिक LEQU पैमाने के तहत संख्यात्मक प्रभाव स्तर निर्धारित करता है। यह अध्याय उस मापन को **प्रतिस्थापित या परिवर्तित नहीं करता**।
-> - **पुनर्स्थापन-निषेध नियम:** अध्याय चौदह उपमूल 14-A के प्रतिरूप संग्रह, अध्याय दस के स्थिति प्रतिबंध या अध्याय इक्कीस से तेईस के परिवर्तन-पथ वैधता नियमों को दोहराता नहीं है।
+> - **पुनर्स्थापन-निषेध नियम:** अध्याय चौदह उपमूल 14-A के प्रतिरूप संग्रह, अध्याय दस के स्थिति प्रतिबंध या अध्याय बीस से तेईस के परिवर्तन-पथ वैधता नियमों को दोहराता नहीं है।
 >
-> **स्तर 7, 8 या 9** पर असंवैधानिक कदाचार (ACM) व्यापक स्तर पर **चतुष्टय पर कब्जा** है — [निरंतरता का उद्देश्य](core_00.000_preamble.md#continuity) के अंतर्गत [दो संवैधानिक उद्देश्य](core_00.000_preamble.md#two-constitutional-aims) के साथ पढ़ें। परिवर्तन-पथ वैधता की अंतःक्रियाएँ [अध्याय इक्कीस से तेईस](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) में जारी हैं, न्याय संबंधी सीमाएँ [अध्याय चार भाग F](core_04.050_rights_part_f.md) में रहती हैं।
+> **स्तर 7, 8 या 9** पर असंवैधानिक कदाचार (ACM) व्यापक स्तर पर **चतुष्टय पर कब्जा** है — [निरंतरता का उद्देश्य](core_00.000_preamble.md#continuity) के अंतर्गत [दो संवैधानिक उद्देश्य](core_00.000_preamble.md#two-constitutional-aims) के साथ पढ़ें। परिवर्तन-पथ वैधता की अंतःक्रियाएँ [अध्याय बीस से तेईस](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) में जारी हैं, न्याय संबंधी सीमाएँ [अध्याय चार भाग F](core_04.050_rights_part_f.md) में रहती हैं।
 >
 > **ऊपरी पाठ:** अध्याय दस की स्थिति माप और अध्याय दस का पदनाम संकेत।
-> **निचला पाठ:** [उपमूल 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) (*प्रतिरूप अनुप्रयोग*); अंतिम ACMD के बाद विश्वास प्रतिबंध और स्थिति प्रभाव एकीकरण पर अध्याय सोलह; अध्याय सोलह का मंच मार्गनिर्देशन; अध्याय बीस के शासन वैधता परिणाम।
+> **निचला पाठ:** [उपमूल 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) (*प्रतिरूप अनुप्रयोग*); अंतिम ACMD के बाद विश्वास प्रतिबंध और स्थिति प्रभाव एकीकरण पर अध्याय पंद्रह; अध्याय पंद्रह का मंच मार्गनिर्देशन; अध्याय उन्नीस के शासन वैधता परिणाम।
 
 </details>
 
@@ -35,10 +35,10 @@
 > - **अध्याय बारह:** हर सत्यापित उल्लंघन के लिए उपचार और सुधार, रोकथाम प्रतिबंध और स्वैच्छिक सार्वजनिक जवाबदेही अभिव्यक्ति देता है ([§3.1 उपचार और सुधार](core_12.000_violation_consequences.md#31-remedy-and-correction), [§3.2 रोकथाम — सामान्य स्थिति प्रतिबंध](core_12.000_violation_consequences.md#32-prevention--general-standing-locks), [§3.3 स्वैच्छिक सार्वजनिक जवाबदेही अभिव्यक्ति](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression))। यहाँ **अनुभाग 7.1**, **अनुभाग 7.2** (जहाँ आवश्यक हो कारावास सहित) और **अनुभाग 7.3** केवल ACMD की परत जोड़ते हैं।
 > - **उपमूल 3-A से 3-C:** यहाँ प्रयुक्त साक्ष्य के लिए अभिलेख, अभिरक्षा, पता लगाने की क्षमता और सत्यापन का अनुशासन देते हैं।
 > - **अध्याय दो:** आपात अधिकार, आवश्यकता, संकेंद्रण और व्यवस्था पर कब्जे से संबंधित सिद्धांत देता है।
-> - **अध्याय सोलह:** मंच मार्गनिर्देशन, सत्यनिष्ठा परिवार का डिफ़ॉल्ट मार्ग, हस्तांतरण और प्रमाणीकरण अनुशासन देता है।
+> - **अध्याय पंद्रह:** मंच मार्गनिर्देशन, सत्यनिष्ठा परिवार का डिफ़ॉल्ट मार्ग, हस्तांतरण और प्रमाणीकरण अनुशासन देता है।
 > - **अध्याय चार:** अधिकार न्यूनतम, **अनुच्छेद XXIX-B** (*प्रतिबंध न्यूनतम*) की संयुक्त आवश्यकताएँ, **दूसरों की रक्षा के लिए संयम** और समीक्षा अनुशासन, **अनुच्छेद XXX-C** (*समयबद्ध समाधान और विलंब-रोधी न्यूनतम*) का उपचार समय अनुशासन तथा **अनुच्छेद XXIX-A** (*न्याय का उद्देश्य और दायरा*) की समीक्षा और प्रकाशन सुरक्षा देता है।
-> - **अध्याय बीस:** अंतिम अध्याय चौदह पदनाम से जुड़े शासन वैधता के परिणाम देता है।
-> - **अध्याय इक्कीस से तेईस:** परिवर्तन-पथ वैधता, संदर्भण, प्रक्रिया और अभिरक्षा के नियम देते हैं; वे अध्याय चौदह का अंतिम पदनाम जारी नहीं करते।
+> - **अध्याय उन्नीस:** अंतिम अध्याय चौदह पदनाम से जुड़े शासन वैधता के परिणाम देता है।
+> - **अध्याय बीस से तेईस:** परिवर्तन-पथ वैधता, संदर्भण, प्रक्रिया और अभिरक्षा के नियम देते हैं; वे अध्याय चौदह का अंतिम पदनाम जारी नहीं करते।
 >
 > **पढ़ने का क्रम**
 >
@@ -56,12 +56,12 @@
 - ऊपरी पाठ: [उपमूल 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*प्रश्न 1, सत्यापित स्थिति अभिलेख*)।
 - ऊपरी पाठ: [उपमूल 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) (*प्रश्न 2, योगदान और उल्लंघन अक्ष, एकीकृत आनुपातिक LEQU पैमाना और संख्यात्मक प्रभाव स्तर*)।
 - ऊपरी संकेतक: [उपमूल 10-F §4](subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continuity) (S10-F §4) योग्य उल्लंघन अक्ष स्तर 7–9 के निष्कर्ष केवल ACMD के लिए यहाँ भेजता है।
-- यह फ़ाइल: उद्देश्य और भूमिका, उल्लंघन अक्ष स्तर 7–9 के लिए अंतिम ACMD, निर्णय क्रम, ACMD मानदंड, उचित प्रक्रिया की सुरक्षा, अध्याय इक्कीस से तेईस की सीमा। नामित प्रतिरूपों का मार्गनिर्देशन [उपमूल 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) में जारी है।
-- निचला पाठ: [उपमूल 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*अंतिम असंवैधानिक कदाचार पदनाम के बाद विश्वास प्रतिबंध और स्थिति प्रभाव का एकीकरण*); [अध्याय सोलह](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*मंच मार्गनिर्देशन और प्रमाणीकरण*); [अध्याय बीस](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000) (*शासन वैधता के परिणाम*)।
-- इसके साथ पढ़ें: [अध्याय एक §8.2 पूरी शृंखला का जुड़ाव](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [अध्याय इक्कीस से तेईस](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (*परिवर्तन-पथ आचरण मानदंड 1–4 से संबंधित हो सकता है* (*जानबूझकर धोखे का आशय*; *जानते हुए मिथ्याकरण या दमन*; *महत्त्वपूर्ण प्रतिगमन प्रभाव*; और *कारणगत रूप से महत्त्वपूर्ण आचरण*))।
+- यह फ़ाइल: उद्देश्य और भूमिका, उल्लंघन अक्ष स्तर 7–9 के लिए अंतिम ACMD, निर्णय क्रम, ACMD मानदंड, उचित प्रक्रिया की सुरक्षा, अध्याय बीस से तेईस की सीमा। नामित प्रतिरूपों का मार्गनिर्देशन [उपमूल 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) में जारी है।
+- निचला पाठ: [उपमूल 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*अंतिम असंवैधानिक कदाचार पदनाम के बाद विश्वास प्रतिबंध और स्थिति प्रभाव का एकीकरण*); [अध्याय पंद्रह](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*मंच मार्गनिर्देशन और प्रमाणीकरण*); [अध्याय उन्नीस](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) (*शासन वैधता के परिणाम*)।
+- इसके साथ पढ़ें: [अध्याय एक §8.2 पूरी शृंखला का जुड़ाव](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [अध्याय बीस से तेईस](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (*परिवर्तन-पथ आचरण मानदंड 1–4 से संबंधित हो सकता है* (*जानबूझकर धोखे का आशय*; *जानते हुए मिथ्याकरण या दमन*; *महत्त्वपूर्ण प्रतिगमन प्रभाव*; और *कारणगत रूप से महत्त्वपूर्ण आचरण*))।
 - व्याख्यायित उदाहरण (ये कोई नया नियम नहीं जोड़ते): [CJS-14.105 अनुप्रयोग उदाहरण](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §5 प्रक्रिया अतिक्रमण और चतुष्टय खोखला करने वाले मंच](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums) और [CJS-14.105 §10 प्रश्न 3 मार्गनिर्देशन प्रतिरूप](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns)।
 </details>
 
 <br>
 
-अध्याय चौदह **उल्लंघन अक्ष के स्तर 7, 8 और 9 के निष्कर्षों के लिए अंतिम असंवैधानिक कदाचार पदनाम (ACMD), ACMD मानदंड, उचित प्रक्रिया की सुरक्षा और अध्याय इक्कीस से तेईस की ACMD सीमा** का संवैधानिक स्वामी है।
+अध्याय चौदह **उल्लंघन अक्ष के स्तर 7, 8 और 9 के निष्कर्षों के लिए अंतिम असंवैधानिक कदाचार पदनाम (ACMD), ACMD मानदंड, उचित प्रक्रिया की सुरक्षा और अध्याय बीस से तेईस की ACMD सीमा** का संवैधानिक स्वामी है।

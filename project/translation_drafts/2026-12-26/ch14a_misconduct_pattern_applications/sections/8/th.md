@@ -1,6 +1,6 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: ebd0ab50089fe75ba7c268ffa29346d38465ad58d94bd38c067ce507b6250745 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: eeba55143466ee12a5dccfb9e55b59e98e416f59568c8187cd532f03f77d4e8f -->
 <!-- source-title: 8. Obstruction of Accountability: Criteria Interaction -->
 <!-- source-anchor: #8-obstruction-of-accountability-criteria-interaction -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -96,7 +96,7 @@
 ส่วนนี้ **ไม่** ทำดังนี้
 - ทำให้ข้อวินิจฉัยการขัดขวางทุกเรื่องเป็นเรื่องทบทวนการประพฤติมิชอบต่อต้านรัฐธรรมนูญ;
 - ถือการขัดขวางความรับผิดเท่ากับ ACMD; หรือ
-- ย้ายการวัดถาวร ข้อจำกัดปกติ หรือกำกับเวทีจากซับคอร์ 10-D บทที่สิบสอง หรือบทที่สิบหก
+- ย้ายการวัดถาวร ข้อจำกัดปกติ หรือกำกับเวทีจากซับคอร์ 10-D บทที่สิบสอง หรือบทที่สิบห้า
 
 ส่งการประเมินรูปแบบโดยรวมเข้าสู่เกณฑ์ ACMD และมาตรการคุ้มครองกระบวนการที่ชอบที่มีอยู่ในไฟล์นี้
 
@@ -106,4 +106,4 @@
 
 **ไฟล์ก่อนหน้า:** [core_14.000_misconduct_designation.md](core_14.000_misconduct_designation.md)
 
-**ไฟล์ถัดไป:** [core_16.000_forum.md](core_16.000_forum.md)
+**ไฟล์ถัดไป:** [core_15.000_forum.md](core_15.000_forum.md)

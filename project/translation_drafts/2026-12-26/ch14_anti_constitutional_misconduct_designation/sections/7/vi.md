@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 0cf9c5e71b579266f3a9a2b72cda61a3b3ebd2a2616fc0d14008472efb4680c4 -->
+<!-- canonical-section-sha256: 4964522c13795926bc98f76b369069feee807be5609e44e9b8ff33faa50b3602 -->
 <!-- source-title: 7. Due-Process Safeguards, Remedy, and Prevention -->
 <!-- source-anchor: #7-due-process-safeguards-remedy-and-prevention -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -23,7 +23,7 @@
   - [Tiểu lõi 14-A — §7.2](subcore_14.010_misconduct_pattern_applications.md#72-infrastructure-denial-destruction-or-dependency-cutoff-conduct) (*Hành vi từ chối hoặc phá hủy hạ tầng hay cắt sự phụ thuộc*);
   - [Tiểu lõi 14-A — §8](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction) (*Cản trở trách nhiệm giải trình*).
 - Hạ nguồn: [§7.1](#71-remedy-and-correction-anti-constitutional) (*Khắc phục và sửa chữa (phản hiến pháp)*); [§7.2](#72-prevention--anti-constitutional-locks) (*Phòng ngừa — khóa phản hiến pháp*); [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*Biểu đạt trách nhiệm giải trình công khai tự nguyện (phản hiến pháp)*).
-- Quy tắc diễn đàn: [Chương Mười Sáu §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) và [Chương Mười Bảy §4 Chuyển cấp và các câu hỏi cần phán quyết](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) bao gồm vai trò dẫn đầu mặc định của Liêm chính, áp dụng thủ tục công bằng theo họ diễn đàn, chuyển giao và chứng nhận. Đọc **mục 7** cùng **Điều XXIX** (*Công lý Sau Vi phạm đã Xác minh*) trong **Chương Bốn**.
+- Quy tắc diễn đàn: [Chương Mười lăm §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) và [Chương Mười sáu §4 Chuyển cấp và các câu hỏi cần phán quyết](core_15.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (16.000 §4) bao gồm vai trò dẫn đầu mặc định của Liêm chính, áp dụng thủ tục công bằng theo họ diễn đàn, chuyển giao và chứng nhận. Đọc **mục 7** cùng **Điều XXIX** (*Công lý Sau Vi phạm đã Xác minh*) trong **Chương Bốn**.
 - Đọc cùng [Điều XXIX-A: Mục tiêu và Phạm vi Công lý](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) về bảo đảm xem xét và công bố; [Tiểu lõi 3-A đến 3-C](subcore_03.010_definition_structure.md) về chuẩn công bố; [Chương Mười Hai §3](core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (12.000 §3) (*Vi phạm, Sửa chữa và Phòng ngừa*) về quy tắc chung khắc phục → khóa → biểu đạt được mục này cụ thể hóa.
 </details>
 

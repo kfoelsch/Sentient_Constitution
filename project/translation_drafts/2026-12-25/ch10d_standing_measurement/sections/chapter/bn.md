@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: ea0ca0b79dfa47394eda875aa282c7e9e457e98ac85f36c69b6e38b8ea17ac8c -->
-<!-- canonical-section-sha256: 53044f6d2a308d8eabfca4bc98f6f82e7a94d8cc73c5855576f981c057ebe832 -->
+<!-- source-file-sha256: b490b6dd860c73c0e127655e13b1c8c8f4dbb6d538b1011ab719b62659459dac -->
+<!-- canonical-section-sha256: 44b88cb8e1411c14d85601936cceb532e075f890a9640f1e4abeb0141b760f5e -->
 <!-- source-title: SUBCORE 10-D: STANDING MEASUREMENT — QUESTION 2, HOW GOOD OR BAD WAS IT? -->
 <!-- source-anchor: #subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -20,7 +20,7 @@
   - পূর্ববর্তী:
     - [উপমূল 10-B §3](subcore_10.020_standing_assessment.md#3-the-three-questions) (*তিন প্রশ্নের কাঠামো*);
     - [উপমূল 10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) থেকে [উপমূল 10-B §8 প্রশ্ন 1 — যাচাইকৃত তথ্য, অবস্থান নথি, হেফাজত ও পরিচালনা](subcore_10.020_standing_assessment.md#8-handling-a-standing-record);
-    - [প্রথম অধ্যায় §8 প্রধান ব্যবহারিক প্রক্রিয়ার ধারা](core_01.000_constitutional_map.md#8-key-practical-process-pipelines) (*অষ্টম থেকে ষোড়শ অধ্যায়ের ধারা*).
+    - [প্রথম অধ্যায় §8 প্রধান ব্যবহারিক প্রক্রিয়ার ধারা](core_01.000_constitutional_map.md#8-key-practical-process-pipelines) (*অষ্টম থেকে পঞ্চদশ অধ্যায়ের ধারা*).
   - এই ফাইলের উপবিভাগ:
     - **পরিমাপের নিয়ম:**
       - [§3](#3-question-2--how-good-or-bad-was-it) (*প্রশ্ন 2 — LEQU ভিত্তি, মর্যাদার সংযোগ, সীমা ও পরিসর*);

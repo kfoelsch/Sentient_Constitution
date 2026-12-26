@@ -1,6 +1,6 @@
 <!-- locale: bn -->
 <!-- source-file-sha256: 9afd6b9242c04da1b47bbc495a89a8182bc279127cc66e6f36f213d09c10ed8d -->
-<!-- canonical-section-sha256: ba05f58cd66dc6f5cb05d53b0a17d17076d50fc0c9a47b0d8795267614dee36b -->
+<!-- canonical-section-sha256: 4991867b13c111786c9c7a8acd70223486b5707db420684131f5444905c7d36c -->
 <!-- source-title: 7. The Bodies This Constitution Creates -->
 <!-- source-anchor: #7-the-bodies-this-constitution-creates -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,5 +13,5 @@
 
 **সংস্থা যোগ করা:**
 
-- **প্রত্যেক গ্রহণকারীর আবশ্যক সংস্থা যোগ:** [Chapter Twenty-Two](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) অনুযায়ী সংশোধনের মাধ্যমে, এখানে ভুক্তি ও এই অধ্যায়ে সংযুক্ত উপকোর নথিসহ।
+- **প্রত্যেক গ্রহণকারীর আবশ্যক সংস্থা যোগ:** [Chapter Twenty-One](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) অনুযায়ী সংশোধনের মাধ্যমে, এখানে ভুক্তি ও এই অধ্যায়ে সংযুক্ত উপকোর নথিসহ।
 - **এক গ্রহণকারীর নিজস্ব সংস্থা:** স্বাধীন সংস্থা হিসেবে নাম দিলে [§3 কোনো সংস্থাকে কী স্বাধীন করে](#3-what-makes-a-body-independent) অনুসরণ করে এবং তার পরিচালনবিধি গৃহীত বাস্তবায়ন পাঠ।

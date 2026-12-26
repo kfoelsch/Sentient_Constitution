@@ -25,7 +25,7 @@
 **관문 확인과 신뢰 수준:**
 
 - **관리자와 신뢰 확인:**
-  - **관리자 찾기:** 한 채택자의 관문 관리자는 [제13장 §3.1 제한 경로 효과 합산 방지](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects)에 따라 효과를 보유한 채택자의 기록 관리자에게 확인을 보낸다. 해당 채택자의 [채택 헌장](definitions/adoption_and_transition.md#defc-i1-adoption-charter) 또는 게시 전까지 [채택 전환 기록](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record)에 명시된 사무실 연락처를 사용한다([제22장 §12.4 채택 전환 기록과 채택 헌장](core_22.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter)).
+  - **관리자 찾기:** 한 채택자의 관문 관리자는 [제13장 §3.1 제한 경로 효과 합산 방지](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects)에 따라 효과를 보유한 채택자의 기록 관리자에게 확인을 보낸다. 해당 채택자의 [채택 헌장](definitions/adoption_and_transition.md#defc-i1-adoption-charter) 또는 게시 전까지 [채택 전환 기록](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record)에 명시된 사무실 연락처를 사용한다([제21장 §12.4 채택 전환 기록과 채택 헌장](core_20.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter)).
   - **신뢰 수준:** 각 채택자는 다른 채택자별로 부여할 신뢰 수준을 정한다. 기본은 공개 수준이다. 신뢰 수준은 다음과 같다.
     - **공개 수준:** 채택자는 [제13장 §3.3 위반 판정 공개 공지](core_13.000_final_effect_restoration_enforcement.md#33-public-notice-of-violation-findings)에 따른 상대 공개 공지를 읽고 아래 잠금 최저선에 따라 잠금 확인에 답할 뿐이다. 다른 관문 확인은 보내거나 받지 않는다.
     - **공지 수준:** 공개 수준에 더해 [CS-4.320 §9 관할 간 집행과 회피 방지 통제](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-9-cross-jurisdiction-execution-and-anti-evasion-controls)에 따라 상대 채택자의 결정 묶음을 인정하여 잠금이나 구제를 인식하고 조치할 수 있다.
@@ -47,13 +47,13 @@
   - **누가 결정하는가:**
     - 채택자의 기관 포럼은 채택 헌장 또는 전환 기록에 명시된 권한 배정에 따라 결정한다. 해당 포럼은 결정 대상 지위 기록의 기록 관리자 자리와 분리되어야 한다. 잠정 배정도 없는 채택자는 공개 수준만 부여한다. 항목이 아직 잠정적인 채택자는 공지 수준을 넘지 않는다.
     - 기술 포럼 분야는 보관 관행, 열쇠 처리, 감사를 포함한 개인정보 보호와 보안에 관해 기관 포럼에 조언한다. 조언은 결정과 함께 공개한다.
-    - 그 조언에서 벗어난 결정은 [강화된 심사](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny)을 충족해야 한다. 조언에 답하는 서면 이유, 공개, 결정 기관 포럼과 분리된 채택자 자체 [청렴 포럼](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums)의 심사가 필요하다. 그 포럼이 독립적으로 심리할 수 없다면 [제16장 §6 이관, 통합과 자기판단 방지 — 연속성과 포획 방지](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture)의 포럼 간 자기심사 방지 규칙을 적용하고 대체 경로는 같은 채택자의 포럼을 사용한다.
+    - 그 조언에서 벗어난 결정은 [강화된 심사](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny)을 충족해야 한다. 조언에 답하는 서면 이유, 공개, 결정 기관 포럼과 분리된 채택자 자체 [청렴 포럼](core_15.000_forum_families_escalation_timeliness_support.md#35-integrity-forums)의 심사가 필요하다. 그 포럼이 독립적으로 심리할 수 없다면 [제15장 §6 이관, 통합과 자기판단 방지 — 연속성과 포획 방지](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture)의 포럼 간 자기심사 방지 규칙을 적용하고 대체 경로는 같은 채택자의 포럼을 사용한다.
     - **심사는 채택자 내부에 머문다:** 신뢰 수준 결정이나 심사를 다른 채택자 포럼 또는 결정 채택자 외부 포럼에 회부하지 않는다.
   - **이해 충돌과 공개:**
-    - **공유 포럼:** [제7장 §3 기구의 독립성 요건](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(*확장*)에 따라 다른 채택자와 공유하는 포럼은 공개된 공유 합의가 정한 경우에만 자체 포럼으로 본다. 자신이 봉사하는 다른 채택자에 대한 신뢰 수준은 결정하지 않는다. [제16장 §6 이관, 통합과 자기판단 방지 — 연속성과 포획 방지](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture)의 자기심사 방지 규칙에 따라 상대에게 봉사하지 않는 결정 채택자의 포럼으로 보낸다. 그 구성원에 [CF-16.410 §7 회피 사유](corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md#cf-16410-7-recusal-triggers)의 회피가 적용된다.
+    - **공유 포럼:** [제7장 §3 기구의 독립성 요건](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(*확장*)에 따라 다른 채택자와 공유하는 포럼은 공개된 공유 합의가 정한 경우에만 자체 포럼으로 본다. 자신이 봉사하는 다른 채택자에 대한 신뢰 수준은 결정하지 않는다. [제15장 §6 이관, 통합과 자기판단 방지 — 연속성과 포획 방지](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture)의 자기심사 방지 규칙에 따라 상대에게 봉사하지 않는 결정 채택자의 포럼으로 보낸다. 그 구성원에 [CF-15.410 §7 회피 사유](corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md#cf-15410-7-recusal-triggers)의 회피가 적용된다.
     - 결정, 이유, 조언은 채택 헌장에 공개한다. 신뢰 수준 상향 또는 하향은 날짜가 있는 새 버전이다.
 - **신뢰 수준 하향:** 채택자는 관문 답변 전달, 감사 거부, 기록 보관 또는 열쇠 관행 실패 등의 공개된 이유로 수준을 낮추고 상대에게 통지한다. 기관 포럼은 긴급성을 결정하고 이유에 밝힌다. 긴급 하향은 통지 시 발효한다. 그 외에는 통지 후 달력일 14일인 **하향 통지 기간**이 끝날 때 발효한다. 하향은 이미 발효한 잠금을 끝내지 않으며 [제13장 §5.3 관할 간 연속성](core_13.000_final_effect_restoration_enforcement.md#53-cross-jurisdiction-continuity)은 포럼과 법을 통해 계속 적용된다.
-- **누구의 결정인가:** 신뢰 수준은 결정 채택자 자체의 결정이다. 상대 채택자는 다툴 권리가 없고 그 신청을 심리하는 포럼도 없다. 두 확인은 결정 채택자 내부에 남는다. 그 권한 아래 지성체는 자체 포럼 절차로 결정에 이의를 제기할 수 있고 기술 조언 이탈은 위의 강화 심사를 받는다. 결정 포럼 자체가 편향되거나 포획되거나 이해 충돌이 있다고 주장하면 [제16장 §6 이관, 통합과 자기판단 방지 — 연속성과 포획 방지](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture)의 포럼 간 자기심사 방지 규칙이 적용된다.
+- **누구의 결정인가:** 신뢰 수준은 결정 채택자 자체의 결정이다. 상대 채택자는 다툴 권리가 없고 그 신청을 심리하는 포럼도 없다. 두 확인은 결정 채택자 내부에 남는다. 그 권한 아래 지성체는 자체 포럼 절차로 결정에 이의를 제기할 수 있고 기술 조언 이탈은 위의 강화 심사를 받는다. 결정 포럼 자체가 편향되거나 포획되거나 이해 충돌이 있다고 주장하면 [제15장 §6 이관, 통합과 자기판단 방지 — 연속성과 포획 방지](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture)의 포럼 간 자기심사 방지 규칙이 적용된다.
 
 **열쇠와 탈출:**
 

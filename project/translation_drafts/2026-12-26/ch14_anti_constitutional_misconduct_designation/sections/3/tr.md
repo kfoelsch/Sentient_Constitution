@@ -1,6 +1,6 @@
 <!-- locale: tr -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 1683bc0efd0c50b5c8beb48203d92707d2967e4bc1473a43757530c6dee48c63 -->
+<!-- canonical-section-sha256: c13dfd66d4e71e8d3bcee586a04887863dead8a99e8930dd40479667e8d5415d -->
 <!-- source-title: 3. How Designation Decisions Work — Continuity and Tetrad-Capture Frame -->
 <!-- source-anchor: #3-how-designation-decisions-work--continuity-and-tetrad-capture-frame -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*Gönüllü Kamusal Hesap Verebilirlik İfadesi (Anayasa Karşıtı)*).
 - Örüntü uygulamaları: [Alt Çekirdek 14-A — §3](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity) (*adlandırılmış örüntüler aynı anayasa karşıtı kusurlu davranış nitelendirmesi ölçütlerine yönlendirilir*).
 - Değişiklik yolu sınırı: [§3.2](#32-exclusive-authority-to-issue-a-final-acmd) (*Nihai ACMD Verme Yetkisi Yalnızca Bu Bölüme Aittir*).
-- Birlikte okuyun: [Yirmi Birinci ile Yirmi Üçüncü Bölümler](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) where **geriletici aldatma** ve değişiklik yolu davranışı şunları ilgilendirebilir **1–4 ölçütü** (*Kasıtlı aldatma niyeti*; *Bilerek tahrif veya bastırma*; *Maddi geri alma etkisi*; ve *Nedensel açıdan önemli davranış*).
+- Birlikte okuyun: [Yirmi Birinci ile Yirmi Üçüncü Bölümler](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) where **geriletici aldatma** ve değişiklik yolu davranışı şunları ilgilendirebilir **1–4 ölçütü** (*Kasıtlı aldatma niyeti*; *Bilerek tahrif veya bastırma*; *Maddi geri alma etkisi*; ve *Nedensel açıdan önemli davranış*).
 - Dörtlünün bileşenleri: **katılım**, **gözetim**, **hesap verebilirlik**, **zamanındalık** (dörtlünün geniş ölçekte ele geçirilmesi). Birincil amaçlar: **Süreklilik**  (birincil), **Serpilme**. [Maddi Mesele](core_00.000_preamble.md#material-stake) ölçek güvencelere ve ağırlığa uygulanır.
 </details>
 

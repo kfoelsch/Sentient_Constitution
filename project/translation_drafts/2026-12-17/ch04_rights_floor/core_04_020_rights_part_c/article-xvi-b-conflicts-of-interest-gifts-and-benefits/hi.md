@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
 
-- [§19.1.2](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) · [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries)
+- [§19.1.2](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) · [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [19-E §3](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries)
 </details>
 
 <br>
@@ -31,4 +31,4 @@
 - निकाय भौतिक हित के अनुसार सेवा-पश्चात नियम प्रकाशित करें। संभाले मामले से जुड़ी भूमिका या लाभ प्रतीक्षा अवधि या प्रकाशित स्वतंत्र मंजूरी से पहले न लें।
 - सामान्य अवधि अंतिम भागीदारी से पाँच वर्ष है। लंबी अवधि या कम हित में प्रकाशित कारण से छोटी संभव है। सार्वजनिक प्राथमिक भूमिका छोड़कर C या उच्च निजी संस्था में सवेतन या अवैतनिक प्राथमिक भूमिका के लिए प्रस्थान से पाँच वर्ष प्रतीक्षा, मामला संभाला हो या नहीं। लंबी अवधि लागू है और इसे छोटा नहीं किया जा सकता। [2 §17.9](core_02.050_governance_incentive_application.md#179-private-primary-roles)
 
-18 §10.2 में सभा सदस्य के वेतन हेतु अनिवार्य सार्वजनिक बॉन्ड सार्वजनिक वित्त में संघर्ष नहीं। अन्य सार्वजनिक ऋण धारिता पर यह उप-अनुच्छेद लागू है। [18 §10.2](core_18.000_assemblies.md#102-the-bond-part)
+18 §10.2 में सभा सदस्य के वेतन हेतु अनिवार्य सार्वजनिक बॉन्ड सार्वजनिक वित्त में संघर्ष नहीं। अन्य सार्वजनिक ऋण धारिता पर यह उप-अनुच्छेद लागू है। [18 §10.2](core_16.000_assemblies.md#102-the-bond-part)

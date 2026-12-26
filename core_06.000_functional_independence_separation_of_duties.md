@@ -9,7 +9,7 @@
 > - **Principle-layer source:** [Chapter Two §17.3](core_02.050_governance_incentive_application.md#173-separation-of-duties) requires governance to preserve functional independence and routes the operative seat architecture here.
 > - **Seats and functional separation:** [Subcore 6-A Seats and Functional Separation](subcore_06.010_constitutional_lanes.md#subcore-6-a-seats-and-functional-separation), attached to this chapter, states institutional seat placement on the Charter Role Map, seat staffing floors, the nine seat types, delegated body composition, and investigation separations.
 > - **Implementation owner:** [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*Functional Separation and Seat Placement*), and [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries) place and operationalize the seats. They may be stricter and may add bounded special-authority seat types; they may not narrow this chapter.
-> - **Process-specific application remains downstream:** Chapter Eight applies this requirement to system alignment certification and to institutional alignment certification; [Subcore 10-B §7.1](subcore_10.020_standing_assessment.md#71-separation-of-duties) applies it to Standing Records; Chapter Sixteen and [corpus_forum.md](corpus_forum.md) apply it to forum process. Those chapters may add safeguards required by their subject matter; they may not create a weaker substitute.
+> - **Process-specific application remains downstream:** Chapter Eight applies this requirement to system alignment certification and to institutional alignment certification; [Subcore 10-B §7.1](subcore_10.020_standing_assessment.md#71-separation-of-duties) applies it to Standing Records; Chapter Fifteen and [corpus_forum.md](corpus_forum.md) apply it to forum process. Those chapters may add safeguards required by their subject matter; they may not create a weaker substitute.
 >
 > Reading order: §1 purpose and scope → §2 why the jobs are separated → §3 Four-Seat Requirement → §4 independence and conflicts → §5 wrong-seat routing → §6 published placement, substitutes, and delegation → §7 proportional scaling → §8 emergencies → §9 Act Records and handoffs → §10 downstream application.
 
@@ -37,8 +37,8 @@
 - Downstream:
   - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B);
   - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B);
-  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000)
-  - [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000) designated implementation text named above.
+  - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000)
+  - [Chapter Nineteen](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) designated implementation text named above.
 - Read with:
   - [Chapter Two §19.3 Misalignment Detection](core_02.050_governance_incentive_application.md#193-misalignment-detection) (2.050 §19.3) (*plural detection and review*);
   - [Attributable Action](definitions/accountability_and_redress.md#defa-s12-attributable-action);
@@ -260,8 +260,8 @@ Where scope is mixed or classification is uncertain, apply the highest applicabl
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [§3](#3-four-seat-constitutional-requirement); [Authority-scaled answerability](core_02.050_governance_incentive_application.md#171-governance-as-authorized-structure); [Article XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
-- Downstream: [§5](#5-wrong-seat-routing); [§6](#6-published-placement-vacancy-and-substitution); [§9](#9-act-records-and-attributable-handoffs); Chapter Eight certification component roles; Chapter Fourteen record custody; Chapter Sixteen forum anti-self-judging.
-- Read with: [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line); [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*) and [CF-16.425](corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-16425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support) (*Integrity safeguards, anti-capture operations, and anti-self-judging support*) for operational conflict and anti-self-judging safeguards.
+- Downstream: [§5](#5-wrong-seat-routing); [§6](#6-published-placement-vacancy-and-substitution); [§9](#9-act-records-and-attributable-handoffs); Chapter Eight certification component roles; Chapter Fourteen record custody; Chapter Fifteen forum anti-self-judging.
+- Read with: [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line); [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*) and [CF-15.425](corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support) (*Integrity safeguards, anti-capture operations, and anti-self-judging support*) for operational conflict and anti-self-judging safeguards.
 </details>
 
 <br>
@@ -332,12 +332,12 @@ That response is performance of duty, not abandonment of the act. The act procee
   - [§4](#4-independence-conflict-and-control-lines);
   - [Transparency](definitions/transparency_and_audit.md#defo17-transparency);
   - [Auditability](definitions/transparency_and_audit.md#defo11-auditability).
-- Downstream: [§9](#9-act-records-and-attributable-handoffs); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*Functional Separation and Seat Placement*); [CI-20.205 §5](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-5-authorized-roles-and-accountability-chains) (*Authorized Roles and Accountability Chains*); Chapter Eight and Chapter Fourteen records.
+- Downstream: [§9](#9-act-records-and-attributable-handoffs); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*Functional Separation and Seat Placement*); [CI-19.205 §5](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-5-authorized-roles-and-accountability-chains) (*Authorized Roles and Accountability Chains*); Chapter Eight and Chapter Fourteen records.
 - Read with:
   - [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter),
   - [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter);
   - [Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6); and
-  - [Chapter Twenty §7](core_20.000_governance.md#7-authorized-roles-competency-development-and-contribution) (20.000 §7)
+  - [Chapter Nineteen §7](core_19.000_governance.md#7-authorized-roles-competency-development-and-contribution) (19.000 §7)
 </details>
 
 <br>
@@ -372,7 +372,7 @@ An unplaced seat, or a holder who is absent, excluded, captured, or conflicted, 
 
 - The seat does not pass automatically to the initiating seat, an interested party, an operator, or a superior in their [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line).
 - Until corrected, the act routes to the published substitute or independent path, however urgent the act.
-- <a id="63-general-seat-vacancy-rule"></a>**General seat-vacancy rule:** Every seat that falls vacant or whose holder cannot serve, whatever the cause, is filled, and the Charter Role Map or other published document that names it is updated, within the [Class Repair Window](definitions/accountability_and_redress.md#defa-s15-class-repair-window) of the System's, Institution's, or adopter's class ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#class-repair-window)), counted from the logged notice of the vacancy, unless a more specific rule below or elsewhere sets its own window.
+- <a id="63-general-seat-vacancy-rule"></a>**General seat-vacancy rule:** Every seat that falls vacant or whose holder cannot serve, whatever the cause, is filled, and the Charter Role Map or other published document that names it is updated, within the [Class Repair Window](definitions/accountability_and_redress.md#defa-s15-class-repair-window) of the System's, Institution's, or adopter's class ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#class-repair-window)), counted from the logged notice of the vacancy, unless a more specific rule below or elsewhere sets its own window.
 - For a certification seat that the Charter Role Map leaves unplaced, the correction must meet the response and resolution windows, counted from the logged notice of the gap, as set out in [Chapter Five §6.7.4 Certification Seats](core_05.000_charters.md#674-certification-seats).
 
 <a id="64-delegation"></a>
@@ -407,7 +407,7 @@ A holder may use staff or tools to help with the seat's work, such as gathering 
   - [material stake](core_00.000_preamble.md#material-stake);
   - [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity);
   - [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality).
-- Downstream: [Subcore 10-B §7.9](subcore_10.020_standing_assessment.md#79-informal-and-small-scope-records) (S10-B §7.9); [CJS-24.110 §4](corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md#cjs-24110-4-class-scaled-seat-staffing-and-competency-redundancy) (*Class-Scaled Seat Staffing and Competency Redundancy*); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*Functional Separation and Seat Placement*).
+- Downstream: [Subcore 10-B §7.9](subcore_10.020_standing_assessment.md#79-informal-and-small-scope-records) (S10-B §7.9); [CJS-23.110 §4](corpus_joint_structure/cjs_23.110_specific_joint_interlocks.md#cjs-23110-4-class-scaled-seat-staffing-and-competency-redundancy) (*Class-Scaled Seat Staffing and Competency Redundancy*); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*Functional Separation and Seat Placement*).
 - Read with: [Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) and Chapter Two [§3.3 Anti-Degrading Process](core_02.000_values_principles.md#33-anti-degrading-process).
 </details>
 
@@ -515,7 +515,7 @@ The more harm that could follow and the more others depend on the work, the hard
 - Upstream:
   - [§3](#3-four-seat-constitutional-requirement);
   - [§7](#7-proportional-scaling-and-merged-hosting);
-  - [Chapter Seventeen §6 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6)
+  - [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (16.000 §6)
   - [default interim posture](core_02.020_interaction_interpretation.md#default-interim-posture).
 - Downstream: incident, containment, release, continuation, and post-event review processes in designated implementation text.
 - Read with:
@@ -566,7 +566,7 @@ None of the following is by itself an emergency:
   - [Attributable Action](definitions/accountability_and_redress.md#defa-s12-attributable-action);
   - [Attribution Integrity](definitions/accountability_and_redress.md#defa-s13-attribution-integrity);
   - [Record Integrity](definitions/accountability_and_redress.md#defa-s118-record-integrity).
-- Downstream: [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action); [Subcore 6-A §6 shared seat rules](subcore_06.010_constitutional_lanes.md#ci-46-shared-seat-rules); every process record governed by §9; [`materially_binding_act_record.schema.json`](implementation/schemas/materially_binding_act_record.schema.json) (*base machine-checkable form; process support, not a second definition*).
+- Downstream: [CS-19.305 §10 inspectable attributable action](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action); [Subcore 6-A §6 shared seat rules](subcore_06.010_constitutional_lanes.md#ci-46-shared-seat-rules); every process record governed by §9; [`materially_binding_act_record.schema.json`](implementation/schemas/materially_binding_act_record.schema.json) (*base machine-checkable form; process support, not a second definition*).
 - Read with: [§5 Wrong-Seat Routing](#5-wrong-seat-routing) and [Subcore 3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C §7).
 </details>
 
@@ -606,8 +606,8 @@ Logs show who did what, but they do not by themselves prove that the action was 
 - Downstream:
   - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B);
   - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B);
-  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000)
-  - [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000)
+  - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000)
+  - [Chapter Nineteen](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000)
 - Read with: [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#owner-non-relocation) and the [Chapter One owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
 </details>
 

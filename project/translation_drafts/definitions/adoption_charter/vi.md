@@ -11,7 +11,7 @@
 - Nguồn cấp dưới:
   - [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (13.000 §3.1) (*kiểm tra viên cổng hỏi người lưu giữ hồ sơ; Hiến chương tiếp nhận nêu người lưu giữ đó và cơ quan cần liên hệ*);
   - [Subcore 10-B §7](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7) (*quyền lưu giữ và mở hồ sơ*); và
-  - [Chapter Twenty-Two §12.2](../core_22.000_amendment_ratification.md#122-adoption-document) (22.000 §12.2) (*văn kiện tiếp nhận ghi lại hành vi tiếp nhận và là một văn kiện khác*).
+  - [Chapter Twenty-One §12.2](../core_20.000_amendment_ratification.md#122-adoption-document) (21.000 §12.2) (*văn kiện tiếp nhận ghi lại hành vi tiếp nhận và là một văn kiện khác*).
 - Thành phần cụm: không có. Mục này đứng riêng trong dải Continuity.
 - Đọc cùng:
   - [Adoption Transition Record](adoption_and_transition.md#defc-i3-adoption-transition-record),
@@ -63,7 +63,7 @@
     - đưa Adoption Charter làm bằng chứng về việc tiếp nhận, chứng nhận hoặc hoàn tất Adoption Transition; hoặc
     - công bố thông tin liên lạc của một sentient được nêu tên thay cho đầu mối của cơ quan hay vai trò.
   - **Sai phạm thứ cấp:**
-    - Adoption Charter không được công bố, không thể tìm thấy, không còn hoạt động hoặc lỗi thời vì không được xác nhận trong kỳ rà soát theo [Chapter Twenty-Two §12.4 Adoption Transition Record and Adoption Charter](../core_22.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter).
+    - Adoption Charter không được công bố, không thể tìm thấy, không còn hoạt động hoặc lỗi thời vì không được xác nhận trong kỳ rà soát theo [Chapter Twenty-One §12.4 Adoption Transition Record and Adoption Charter](../core_20.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter).
     - Người lưu giữ hoặc đầu mối được nêu không trả lời trong thời hạn phản hồi kiểm tra.
     - Các mục mâu thuẫn với Charter Role Map.
     - Mức tin cậy không có lý do được công bố.

@@ -1,6 +1,6 @@
 <!-- locale: ta -->
 <!-- source-file-sha256: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 -->
-<!-- canonical-section-sha256: a24e780bd8be26a6f1802d3c1b9e0e19196d26b4d1e6a4731b3a2105552dd8f3 -->
+<!-- canonical-section-sha256: 6a5d4b6cb9fc184905dc69369937e79a89dfff15c7b5628397d5f6334d89e602 -->
 <!-- source-title: Article XXXII-B: Periodic Revalidation and Transparent Change -->
 <!-- source-anchor: #article-xxxii-b-periodic-revalidation-and-transparent-change -->
 

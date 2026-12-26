@@ -1,6 +1,6 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 49f645030920b11f2b721a885aff1d23f1fb3adb6e56fcbc25ca1f2389e8038b -->
-<!-- canonical-section-sha256: 3db473e6600765c097db93deb06e23fcb8497587d12ad4c544cc5e9d9edb75c5 -->
+<!-- source-file-sha256: b0e50d974aad8a2dca24f0a82fd224d9bcecdc653fed7e81e84ce673043bfbe8 -->
+<!-- canonical-section-sha256: 2554df40a87f4e8a6eae4e04967353d200da97cecf724766ab9a3638e807e029 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -35,7 +35,7 @@
   - [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) తుది స్థితి ప్రభావం, పునరుద్ధరణ, అమలును వివరిస్తుంది.
 - అర్హమైన ఉల్లంఘన అక్షం స్థాయి 7–9 రికార్డు [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) కు వెళ్తుంది, అది రాజ్యాంగ వ్యతిరేక దుష్ప్రవర్తన నిర్ధారణ (ACMD) మాత్రమే నిర్ణయిస్తుంది.
   - కేసు [Subcore 14-A §3 Pattern applications and criteria routing](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity) లోని దాడి రకంలా కనిపిస్తే ఈ ఫైల్ ధ్రువీకరించిన స్థితి రికార్డు ఆధారంగా సంవేదనాశీలుని నియంత్రిత మార్గం నుండి దూరంగా ఉంచాలా అనేదే నిర్ణయిస్తుంది. పద్నాలుగవ అధ్యాయం ACMDని విడిగా నిర్ణయిస్తుంది.
-- [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) వేదికలు ఈ నిర్ణయాలను పర్యవేక్షిస్తాయి. లోపం లేదా ముఖ్యమైన కొత్త వాస్తవాలను ధ్రువీకరించిన వేదిక రికార్డును పక్కన పెట్టవచ్చు లేదా నవీకరణ, సవరణ, భర్తీ కోరవచ్చు ([§3.5 Changes Come Only through Chapter Ten](#35-changes-come-only-through-chapter-ten)).
+- [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) వేదికలు ఈ నిర్ణయాలను పర్యవేక్షిస్తాయి. లోపం లేదా ముఖ్యమైన కొత్త వాస్తవాలను ధ్రువీకరించిన వేదిక రికార్డును పక్కన పెట్టవచ్చు లేదా నవీకరణ, సవరణ, భర్తీ కోరవచ్చు ([§3.5 Changes Come Only through Chapter Ten](#35-changes-come-only-through-chapter-ten)).
 
 **పరిధి:** ఈ ఫైల్ ఈ క్రమంలో పనిచేస్తుంది, [§4.4 Processing Order](#44-processing-order) పూర్తి క్రమాన్ని నిర్దేశిస్తుంది:
 

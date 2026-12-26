@@ -1,6 +1,6 @@
 <!-- locale: tr -->
 <!-- source-file-sha256: 4a3e6f7c8aaa6fca7f25228f78a1c47eae1da4619e7437e114749a367da0d0ef -->
-<!-- canonical-section-sha256: 25628e8472ab45796f0fd7bb62e8493b1d783a50d90047954d0f5e14b1cd753e -->
+<!-- canonical-section-sha256: 9889f1ed871e2e54ab821c09f14dc2dfc988d761027c1eb4bd95935133f263ec -->
 <!-- source-title: 3.3 Public Notice of Violation Findings -->
 <!-- source-anchor: #33-public-notice-of-violation-findings -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -17,7 +17,7 @@ Bu alt kısım neyin açık, neyin özel olduğunu ve kamu duyurusunun sınırla
 - **Yayımlananlar:** kayıt sorumlusu, özne duyarlı varlık, kurum veya sistem olsa da İhlal Ekseninin **5 veya üstü** düzeyindeki her doğrulanmış ihlal için duyuru yayımlar.
   - **1–4** düzeylerindeki ihlaller özeldir. Konum kaydında, forum işlemlerinde, zarar gören varlıklara ve [§3.1 Koşullu Yol Etkilerinin Birleştirilmemesi](#31-anti-aggregation-of-gated-pathway-effects) kapsamındaki denetçi yanıtında yer alır.
   - Katkı her düzeyde özeldir. Katkı sahibi kendi kaydını yayımlamayı seçip seçimini geri çekebilir. Kimse yayımlamayı zorlayamaz veya isteyemez; yayımlamamak asla olumsuz olgu değildir ([Alt Çekirdek 10-B §4.2 Varsayılan Sessizlik](subcore_10.020_standing_assessment.md#42-silence-is-the-default)).
-- **Ne zaman yayımlanır:** yalnızca bulgu kesinleşince, [Bölüm On Yedi §5 Zamanında çözüm, maddilik düzeyleri ve gecikme karşıtı disiplin](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) uyarınca inceleme veya itiraz süresi dolunca ya da inceleme bulguyu koruyarak bitince.
+- **Ne zaman yayımlanır:** yalnızca bulgu kesinleşince, [Bölüm On altı §5 Zamanında çözüm, maddilik düzeyleri ve gecikme karşıtı disiplin](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) uyarınca inceleme veya itiraz süresi dolunca ya da inceleme bulguyu koruyarak bitince.
   - Bekletme, iddia veya halen incelenen ihlal bulgusu asla yayımlanmaz.
   - Yayımlanan bulgu sonradan kaldırılır veya düzeltilirse sorumlu düzeltmeyi aynı yerde ve aynı görünürlükte yayımlar, asıl duyuruyu kaldırır.
 - **Duyuru içeriği:** olay veya örüntü, sorumlu bulunan özne, ihlal edilen görev, bulgu, İhlal Ekseni düzeyi, emredilen telafi ve yerine getirilip getirilmediği, uygulanan kilidin adı ve kapattığı yol.

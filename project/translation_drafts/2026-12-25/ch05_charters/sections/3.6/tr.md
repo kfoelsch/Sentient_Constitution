@@ -1,6 +1,6 @@
 <!-- locale: tr -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: b97616bc66b64c92b44eee274d093d84c30ce2ca91064c0a5b97794a8a2832f0 -->
+<!-- canonical-section-sha256: 5161d7d65b4478a229c1ca16bc540d2aea632d1807b33dfb32c54865319541f4 -->
 <!-- source-title: 3.6 If a System Charter or Institutional Charter Is Missing -->
 <!-- source-anchor: #36-if-a-system-charter-or-institutional-charter-is-missing -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -18,12 +18,12 @@ Sistem Şartını veya Kurumsal Şartını yayınlamamış, yeni veya yeni, L S�
 | C Sınıfı, C Seviyesi | 4 takvim günü | 30 takvim günü |
 | L Sınıfı, L Seviyesi | 8 takvim günü | 60 takvim günü |
 
-Rakamlar geliyor [Subcore 17-B §3](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds), farklı olup olmadıklarını yönetir. Kendi sınıfına itiraz eden bir Yeminli Taraf, sorun çözülene kadar, Sistem Sınıflandırma Kaydında tuttuğu sınıfın ve soruyu soran kişinin veya forumun ilk bakışta gösterdiği herhangi bir sınıfın daha kritik olanının Seviyesinde sayılır. Kayıtlı hiçbir sınıfı bulunmayan veya sınıfı söz konusuyken P Sınıfına sahip olan bir Yeminli Taraf, Seviye C olarak sayılır.
+Rakamlar geliyor [Subcore 15-B §3](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds), farklı olup olmadıklarını yönetir. Kendi sınıfına itiraz eden bir Yeminli Taraf, sorun çözülene kadar, Sistem Sınıflandırma Kaydında tuttuğu sınıfın ve soruyu soran kişinin veya forumun ilk bakışta gösterdiği herhangi bir sınıfın daha kritik olanının Seviyesinde sayılır. Kayıtlı hiçbir sınıfı bulunmayan veya sınıfı söz konusuyken P Sınıfına sahip olan bir Yeminli Taraf, Seviye C olarak sayılır.
 
 Pencereler şu şekilde çalışır:
 
-- **Yanıt penceresi:** Chartered Party, eşleşen kademenin alım hedefi olan yanıt penceresi içinde yanıt verir. [Subcore 17-B §3](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds), istekten sayılır. Sistem Şartını veya Kurumsal Şartını yayınlar veya yayınlayacağı tarihi verir veya daha önce yayınlamış olduğunu işaret eder veya her satırının altında olduğunu yanıtlar. [Alana Özel Önemlilik](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) ve girişin gerektirdiği yazılıyı verir.
-- **Çözünürlük penceresi:** Sistem Sözleşmesi veya Kurumsal Sözleşme, eşleşen katmanın dış sınırı olan çözüm penceresi içinde teslim edilecektir. [Subcore 17-B §3](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds), istekten sayılır ve onunla birlikte gelen formasyon kontrol ifadesi ([§7 Formasyon Kontrolü: Ofis Sahibinin Duruşu ve Özgünlük](#7-formation-check-office-holder-standing-and-authenticity)). Bağımsız sandalyesi olmayan bir Sözleşmeli Taraf, bu bölümün öngördüğü gibi, beyanı kanıtlarıyla birlikte bir deklarasyon olarak sunar.
+- **Yanıt penceresi:** Chartered Party, eşleşen kademenin alım hedefi olan yanıt penceresi içinde yanıt verir. [Subcore 15-B §3](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds), istekten sayılır. Sistem Şartını veya Kurumsal Şartını yayınlar veya yayınlayacağı tarihi verir veya daha önce yayınlamış olduğunu işaret eder veya her satırının altında olduğunu yanıtlar. [Alana Özel Önemlilik](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) ve girişin gerektirdiği yazılıyı verir.
+- **Çözünürlük penceresi:** Sistem Sözleşmesi veya Kurumsal Sözleşme, eşleşen katmanın dış sınırı olan çözüm penceresi içinde teslim edilecektir. [Subcore 15-B §3](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds), istekten sayılır ve onunla birlikte gelen formasyon kontrol ifadesi ([§7 Formasyon Kontrolü: Ofis Sahibinin Duruşu ve Özgünlük](#7-formation-check-office-holder-standing-and-authenticity)). Bağımsız sandalyesi olmayan bir Sözleşmeli Taraf, bu bölümün öngördüğü gibi, beyanı kanıtlarıyla birlikte bir deklarasyon olarak sunar.
 - **Çizginin altında olduğunu söyleyen bir Operasyon Partisi:** Bu durumda istek aynı zamanda o girişin rotasındaki bir sınıflandırma sorgulamasıdır. *Mücadele rotası*:
   - **Pencereyi çalıştırma:** Sorun beklemedeyken çözüm penceresi çalışmaya devam eder.
   - **Mücadele uzantısı:** Yargı yetkisine sahip forum, itirazın incelemeye değer olduğuna karar verirse, son tarih uzatılır ve itiraza karar verildiğinde yeni bir çözüm penceresi başlar. Forum, eşleşen kademenin dış sınırı içindeki mücadeleye karar verir.

@@ -5,7 +5,7 @@
 <details>
 <summary><strong>الأثر</strong></summary>
 
-- الجهة المالكة: [الفصل السادس عشر §5.1 حالات الإحالة](../core_16.000_forum.md#51-intakes)؛ ويُقرأ مع [الفصل السادس عشر §5.4 الطعون في سجلات الاعتماد](../core_16.000_forum.md#54-contests-of-certification-records)، و[§5.5 الطعون في سجلات المكانة](../core_16.000_forum.md#55-contests-of-standing-records)، و[§5.6 الطعون في سجلات الانتقال عند التبني](../core_16.000_forum.md#56-contests-of-adoption-transition-records).
+- الجهة المالكة: [الفصل الخامس عشر §5.1 حالات الإحالة](../core_15.000_forum.md#51-intakes)؛ ويُقرأ مع [الفصل الخامس عشر §5.4 الطعون في سجلات الاعتماد](../core_15.000_forum.md#54-contests-of-certification-records)، و[§5.5 الطعون في سجلات المكانة](../core_15.000_forum.md#55-contests-of-standing-records)، و[§5.6 الطعون في سجلات الانتقال عند التبني](../core_15.000_forum.md#56-contests-of-adoption-transition-records).
 - يُقرأ مع [القضية المباشرة](forums_and_routing.md#defa23-direct-case)، و[سجل قضية المنتدى](forums_and_routing.md#defa25-forum-case-record)، و[سجل المكانة](standing.md#defa312-standing-record)، و[سجل الانتقال عند التبني](adoption_and_transition.md#defc-i3-adoption-transition-record)، و[مقعد الطعن](governance_architecture.md#defa-s31-contest-seat)، و[قابلية الطعن](accountability_and_redress.md#defa-s16-contestability).
 </details>
 

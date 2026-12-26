@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: 77b0b809e112e26ceb9f823c89818268b3ef9e450f6a0cca8a246be5fd80e108 -->
-<!-- canonical-section-sha256: a2ee44e8451737d2910f4d8d99cb9abdc02a46051efb96ac08e4245e2c01e64d -->
+<!-- canonical-section-sha256: e86ebe879a9b6ecc556c7ccf6887fd7a6b68eae884e5d209386f8883677a5962 -->
 <!-- source-title: 3.9 Risk Authority Standing Lock -->
 <!-- source-anchor: #39-risk-authority-standing-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -56,7 +56,7 @@
 **지속 기간:**
 
 - **기간 설정:**
-  - **기본 기간은 등급을 따른다:** [제17장 §5 적시 해결, 중대성 등급과 지연 방지 규율](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)(*심사 주기*)의 인증 간격 다섯 배를 등급 역순으로 적용하여 위험을 수반한 시스템이나 기관이 중요할수록 길어진다. 채택자가 정한 짧은 인증 간격은 이를 단축하지 않는다.
+  - **기본 기간은 등급을 따른다:** [제16장 §5 적시 해결, 중대성 등급과 지연 방지 규율](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)(*심사 주기*)의 인증 간격 다섯 배를 등급 역순으로 적용하여 위험을 수반한 시스템이나 기관이 중요할수록 길어진다. 채택자가 정한 짧은 인증 간격은 이를 단축하지 않는다.
     - **A·B·C급:**
       - **A급:** P급 인증 간격 다섯 배,
       - **B급:** L급 인증 간격 다섯 배,

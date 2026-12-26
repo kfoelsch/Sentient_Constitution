@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: a65cee7fa5f3886c663598e35f2f2561e5b6ab90cadc4ed5ee58dd8c35b1412f -->
-<!-- canonical-section-sha256: 0879c91b0476429d6f426e21e753ea9db7612e125b0b00e57b4ea59f9a796226 -->
+<!-- source-file-sha256: 9ffb8721f5749e24001a2a2d6a1cfe664ff0c7f0f5e081d97b2040032968904e -->
+<!-- canonical-section-sha256: 96697e184208164cb5dc1f729969b81762c71e07fa63b6ad5e958db96c8dfa11 -->
 <!-- source-title: 4.5 Practice Licenses and Practice Clearances -->
 <!-- source-anchor: #45-practice-licenses-and-practice-clearances -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,14 +19,14 @@
   - **危険認定（公共リスク局）：**
     - **認定の根拠：**
       - [副編7-E 公共リスク局](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office)は指定された行為群の危険認定を公表した。
-      - 認定は[第17章 §3.2 技術フォーラムの領域](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)が**CF-16.440**（*技術専門フォーラムと専門部会*）の下で維持する共通測定基準を適用する。
+      - 認定は[第16章 §3.2 技術フォーラムの領域](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)が**CF-15.440**（*技術専門フォーラムと専門部会*）の下で維持する共通測定基準を適用する。
       - 認定は[副編7-D §5 確信度の段階](subcore_07.040_public_information_office.md#5-the-confidence-ladder)で局の確信度を示す。
     - **認定が示し行うこと：**
       - 認定は、危険を判断または回避できないセンティエントへの害に至る、信頼できる因果経路（行為から害への信じうる追跡可能な道）があることと、害の重大さを示す。
       - 認定は各掲載行為と実務水準について、開示、登録、保護名称、受入れまたは雇用する運営主体の義務、学習者の監督が危険にさらされる者を守れるか評価する。
       - 認定は評価であり、それ自体は何も要求せず、誰も制限しない。
   - **能力と実務水準（技術フォーラム）：**
-    - [第17章 §3.2 技術フォーラムの領域](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)の技術専門フォーラムは行為に必要な能力を示し、実務水準を指定する。
+    - [第16章 §3.2 技術フォーラムの領域](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)の技術専門フォーラムは行為に必要な能力を示し、実務水準を指定する。
     - 重大または不可逆な身体的害を認定が示す場合、例えば手術や電気作業に限り免許を指定する。
     - 美容での化学熱傷や感染、食品取扱いでの食中毒など、現実だが比較的軽い害には認定を指定する。
 - **試験と審査：**
@@ -45,7 +45,7 @@
     - **審査の遅延と変更：**
       - **審査漏れ：** 要件は終了も引下げも自動更新もされない（[第2章 §15.7 期限超過時の上位移行](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate)）。
         - 要件は現状のままで、拘束される者はその間に争える。
-        - 審査は[第20章 §8 公共機能の継続と引継ぎ](core_20.000_governance.md#8-continuity-of-public-functions-and-handover)に基づき命令なしで直ちに局の引継ぎ経路を進む。
+        - 審査は[第19章 §8 公共機能の継続と引継ぎ](core_18.000_governance.md#8-continuity-of-public-functions-and-handover)に基づき命令なしで直ちに局の引継ぎ経路を進む。
         - 免許や認定を要する者を含む影響を受ける者は審査漏れを指摘でき、引継ぎの争いはフォーラムに付される。
         - 審査漏れを公表し、怠慢その他の不正が認められれば局と責任ある役割保持者に地位上の帰結が生じる。
       - 害が軽い、または軽い措置で保護できるため新認定が低ければ、要件を認定まで、認定資格または不要まで引き下げる。高ければ採用機関は公表経路でのみ引き上げられる。

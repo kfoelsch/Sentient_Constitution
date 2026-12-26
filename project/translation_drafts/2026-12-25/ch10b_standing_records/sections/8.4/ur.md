@@ -1,6 +1,6 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: adc92ecda4488d2f31f86d453e3fd152bede3bf14b1000eeec0316a7c9e59eef -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: e3feb57f902168b55492f668a8c7cba3f0f29dbfdfeeedda1929eeadaa97bf85 -->
 <!-- source-title: 8.4 Custody Is Not Delay, and Custody Is Not Ownership -->
 <!-- source-anchor: #84-custody-is-not-delay-and-custody-is-not-ownership -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 ریکارڈ کی تحویل اور اس پر اختلاف ان شرائط کے تحت سنبھالے جاتے ہیں
 
 - **آگے بھیجیں، انتظار نہ کریں:** اگر واضح نہ ہو کہ ریکارڈ کس کو رکھنا یا اس پر کارروائی کرنی چاہیے تو معاملہ نامزد مجاز ادارے یا کسی آزاد ادارے کو بھیجیں۔ پہلے سوال کے حل ہونے کا انتظار نہ کریں۔
-- **تاخیر نہیں:** [سترھواں باب §5 بروقت حل، اہمیت کے درجے اور تاخیر مخالف نظم](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) اور [آرٹیکل XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*بروقت تصفیے اور تاخیر کی روک تھام کا معیار*) کی مدت سے آگے ریکارڈ کھلا، بند یا غیر درست رکھنے کے لیے ان تین باتوں کو استعمال نہیں کیا جا سکتا
+- **تاخیر نہیں:** [سترھواں باب §5 بروقت حل، اہمیت کے درجے اور تاخیر مخالف نظم](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) اور [آرٹیکل XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*بروقت تصفیے اور تاخیر کی روک تھام کا معیار*) کی مدت سے آگے ریکارڈ کھلا، بند یا غیر درست رکھنے کے لیے ان تین باتوں کو استعمال نہیں کیا جا سکتا
   - **تحویل کا تنازع:** کیفیتی ریکارڈ کس کے پاس ہے، اس پر اختلاف؛
   - **ریکارڈ نویس غائب:** سابقہ ریکارڈ نویس تک رسائی ممکن نہ ہو؛ یا
   - **غیر نامزد نشست:** کیفیتی ریکارڈ کا ریکارڈ کھولنے والا مجاز ادارہ، محافظ یا تنازع کی نشست نامزد نہ ہو، خواہ نظامی یا ادارہ جاتی چارٹر نے نام نہ دیا ہو ([§7.7 جب نظامی چارٹر یا ادارہ جاتی چارٹر کسی نشست کا نام نہ دے](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)) یا کوئی ایسا چارٹر کیفیتی ریکارڈ تک نہ پہنچتا ہو ([§7.8 جب کوئی نظامی چارٹر یا ادارہ جاتی چارٹر کیفیتی ریکارڈ تک نہ پہنچے تو متبادل راستہ](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record))۔

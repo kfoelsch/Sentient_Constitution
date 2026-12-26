@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 0c1ff0d394dd110732e2a5a0dcfcf96a11ad45acefc6bf2c9f4c0e79efa0763f -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: d955fcdd77d8cf935bafc6978548020f43d6593f6b0b79b2304363bdae3810cc -->
 <!-- source-title: SUBCORE 10-B: STANDING RECORDS — QUESTION 1, WHAT HAPPENED -->
 <!-- source-anchor: #subcore-10-b-standing-records--question-1-what-happened -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -20,7 +20,7 @@
   - 상위 참조:
     - **절차 틀:**
       - [material stake](core_00.000_preamble.md#material-stake);
-      - [Chapter One §8 Key Practical Process Pipelines](core_01.000_constitutional_map.md#8-key-practical-process-pipelines)(*제8장부터 제16장까지의 연결*).
+      - [Chapter One §8 Key Practical Process Pipelines](core_01.000_constitutional_map.md#8-key-practical-process-pipelines)(*제8장부터 제15장까지의 연결*).
     - **원칙과 정의:**
       - [Chapter Two](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role)(2.040)(*절별 설명에 반영된 쉬운 언어 접근성 관리*);
       - [Chapter Two §15 — Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth)(2.040 §15)(*역량 연계 추적 가능한 지위의 원칙 기반, 신뢰, 역할, 인정*);
@@ -48,7 +48,7 @@
     - **절차와 포럼:**
       - [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it)(S10-D)(*질문 2, LEQU 기준, 측정 차원, 경로 설명, 슬롯 문법, 헌법 입력, LEQU 척도, 표준 기여 측정, 예시와 질문 3 인계*);
       - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)(*지정만 하며 질문 2 측정은 재개하지 않음*);
-      - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)(16.000)(*포럼 감독과 전달*);
+      - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)(15.000)(*포럼 감독과 전달*);
     - **정의 조항:**
       - [Article XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope)(*정의 제약*);
       - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)(*적시 해결*).

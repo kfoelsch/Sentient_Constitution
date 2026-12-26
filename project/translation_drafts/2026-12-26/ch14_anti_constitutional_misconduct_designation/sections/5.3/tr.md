@@ -1,6 +1,6 @@
 <!-- locale: tr -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: ad761b73af6f7c802bc039719b4caa991e4315bfa6df62424648c92889908a7e -->
+<!-- canonical-section-sha256: 008023ac72a05d4109be5fed7bced785bf0dffff8f4e08aaa4a5ce022476e299 -->
 <!-- source-title: 5.3 The Six Criteria -->
 <!-- source-anchor: #53-the-six-criteria -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -17,10 +17,10 @@ Olguların gerçekten desteklediği tüm ölçütleri aynı **birleşik olay kay
 - **Ölçüt 5** ve **6**, anayasal yetkinin zorla ele geçirilmesini ve anayasal süreç ya da giderimlerin uygulamada kullanılamaz kılınmasını kapsar:
   - 5. **Ayaklanma veya esaslı zorla yıkma:**
        - Bu Anayasanın işler anayasal yetkisini **devirmek**, **askıya almak** veya **değiştirmek** için **güç**, **zorlama** veya **yetki gaspı** kullanan örgütlü ya da esaslı **hukuka aykırı** eylem.
-       - Bu, **İkinci Bölüm** ve **On Yedinci Bölüm §6** (*Acil Önlemler ve Sürdürme Yükü*) veya **Gereklilik** ile sınırlı eşdeğer acil durum yetkisi kapsamında gerekçelendirilen davranışı dışarıda bırakır.
+       - Bu, **İkinci Bölüm** ve **On altıncı Bölüm §6** (*Acil Önlemler ve Sürdürme Yükü*) veya **Gereklilik** ile sınırlı eşdeğer acil durum yetkisi kapsamında gerekçelendirilen davranışı dışarıda bırakır.
   - 6. **İşlevsel hükümsüzleştirme:**
        - Anayasal **süreci** veya **giderim yollarını** uygulamada kullanılamaz kılan davranış.
-       - Bu, **İkinci Bölüm** ve **On Yedinci Bölüm §6** (*Acil Önlemler ve Sürdürme Yükü*) veya **Gereklilik** ile sınırlı eşdeğer acil durum yetkisi kapsamında gerekçelendirilen davranışı dışarıda bırakır.
+       - Bu, **İkinci Bölüm** ve **On altıncı Bölüm §6** (*Acil Önlemler ve Sürdürme Yükü*) veya **Gereklilik** ile sınırlı eşdeğer acil durum yetkisi kapsamında gerekçelendirilen davranışı dışarıda bırakır.
 
 Her biri için bağımsız kanıt yoksa aynı davranışı hem **ölçüt 5** (*Ayaklanma veya esaslı zorla yıkma*) hem **ölçüt 6** (*İşlevsel hükümsüzleştirme*) olarak saymayın. Daimî Kayıt, örneğin ayrı zor kullanma eylemlerini ve süreç ya da giderimleri kullanılamaz kılmanın ayrı yollarını göstermelidir.
 

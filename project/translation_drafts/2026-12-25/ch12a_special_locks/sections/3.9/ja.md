@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 77b0b809e112e26ceb9f823c89818268b3ef9e450f6a0cca8a246be5fd80e108 -->
-<!-- canonical-section-sha256: a2ee44e8451737d2910f4d8d99cb9abdc02a46051efb96ac08e4245e2c01e64d -->
+<!-- canonical-section-sha256: e86ebe879a9b6ecc556c7ccf6887fd7a6b68eae884e5d209386f8883677a5962 -->
 <!-- source-title: 3.9 Risk Authority Standing Lock -->
 <!-- source-anchor: #39-risk-authority-standing-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -56,7 +56,7 @@
 **期間：**
 
 - **期間の設定：**
-  - **基本期間はクラスに従う:** [第17章§5 迅速な解決、重要性区分、遅延防止規律](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)（*審査周期*）の認証間隔の五倍をクラスの逆順で用い、リスクを担ったシステムや機関が重要なほど長くする。採用者が短い認証間隔を定めても短縮しない。
+  - **基本期間はクラスに従う:** [第16章§5 迅速な解決、重要性区分、遅延防止規律](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)（*審査周期*）の認証間隔の五倍をクラスの逆順で用い、リスクを担ったシステムや機関が重要なほど長くする。採用者が短い認証間隔を定めても短縮しない。
     - **クラスA、B、C：**
       - **クラスA:** クラスPの認証間隔の五倍。
       - **クラスB:** クラスLの認証間隔の五倍。

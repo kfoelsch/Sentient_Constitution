@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 207e553efe3f5cc822236b18346d5cf6bbdf52c2368071dd0f6b07a4f9afda60 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 610fb07049793f54a1e416b8bddde527d6f383905233a83d0fb71d7b6e139c0d -->
 <!-- source-title: 6.2.6 Criteria Routing -->
 <!-- source-anchor: #626-criteria-routing -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -20,6 +20,6 @@ Les évaluateurs examinent ces schémas comme suit :
 
 [§6.2 Refus d’application, suppression ou absence de poursuites](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) **ne** :
 - crée une règle de poursuites obligatoires ; ni
-- déplace les opérations de poursuite, d’enquête ou d’interface du forum du chapitre seize, **CF-16.435** (*Service d’enquête indépendant et interface des poursuites*), ou de la mise en œuvre adoptée.
+- déplace les opérations de poursuite, d’enquête ou d’interface du forum du chapitre quinze, **CF-15.435** (*Service d’enquête indépendant et interface des poursuites*), ou de la mise en œuvre adoptée.
 
 Il oriente l’évaluation du schéma nommé vers les critères ACMD et les garanties procédurales existantes de ce fichier.

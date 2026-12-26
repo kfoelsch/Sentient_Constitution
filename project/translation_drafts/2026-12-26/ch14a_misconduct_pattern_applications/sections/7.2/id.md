@@ -1,6 +1,6 @@
 <!-- locale: id -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 952c3f71fdd22e38754bf2080912d1ee08d558738884fef1c73b6c5d005fa190 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 742706d910cf45821fa771932f88c7e5b1491b7fd5bcdb0c8193476a1c69b556 -->
 <!-- source-title: 7.2 Infrastructure Denial, Destruction, or Dependency Cutoff Conduct -->
 <!-- source-anchor: #72-infrastructure-denial-destruction-or-dependency-cutoff-conduct -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -24,7 +24,7 @@
       - [Pasal XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Dasar Keandalan dan Keterpercayaan*),
       - [Pasal XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparansi, dan Verifikasi Independen*), dan yang diadopsi
     - **Penatalayanan:**
-      - **[CS-20.305 — Penatalayanan sistem kritis](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)**, **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*Siklus hidup sistem*), dan **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*Mekanisme klasifikasi sistem*) dan [Subinti 8-A — Klasifikasi Sistem](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** kontrol infrastruktur, ketergantungan, keandalan, dan klasifikasi jika relevan secara material.
+      - **[CS-19.305 — Penatalayanan sistem kritis](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)**, **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*Siklus hidup sistem*), dan **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*Mekanisme klasifikasi sistem*) dan [Subinti 8-A — Klasifikasi Sistem](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** kontrol infrastruktur, ketergantungan, keandalan, dan klasifikasi jika relevan secara material.
 - **Pola terkait dan pengarahan:**
   - Pola terkait: [§7.1](#71-concentration-based-subversion-criteria-interaction) jika kendali infrastruktur menghasilkan penguasaan atau penyalahgunaan ketergantungan; [§5.2](#52-unlawful-or-unconstitutional-command-conduct) jika perilaku diperintahkan, diotomatisasi, atau ditegakkan secara teknis; [§6.2](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) jika akuntabilitas atas perilaku infrastruktur ditekan.
   - Pengarahan topik (wajib dibaca bersama): [Bab Dua Belas §4.5 Kunci Khusus](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Pengarahan kunci jalur berpagar Pertanyaan 3 untuk penolakan infrastruktur atau pemutusan ketergantungan — hanya kunci umum*).
@@ -227,6 +227,6 @@ Label keamanan, pemeliharaan, kepemilikan, anggaran, atau darurat tidak boleh di
 Subbagian ini **tidak**:
 - menciptakan aturan umum kepemilikan utilitas publik;
 - melarang semua pengecualian atau kontrol keamanan; atau
-- memindahkan operasi infrastruktur dari Bab Empat, Bab Enam Belas, protokol sistem yang diadopsi, atau hukum pelaksanaan.
+- memindahkan operasi infrastruktur dari Bab Empat, Bab Lima belas, protokol sistem yang diadopsi, atau hukum pelaksanaan.
 
 Ini mengarahkan penilaian pola tersebut ke kriteria ACMD dan perlindungan proses hukum yang sudah ada dalam berkas ini.

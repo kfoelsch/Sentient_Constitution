@@ -11,7 +11,7 @@
 <summary><strong>关联</strong></summary>
 
 - Upstream: Principles: [§7.1 限制纪律](core_02.000_values_principles.md#71-limitation-discipline) and [§12.1.3 比例性](core_02.020_interaction_interpretation.md#1213-proportionality).
-- Read with: [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIX-B** (*Restriction Floors*), and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIX-B** (*Restriction Floors*), and **Chapter Sixteen §5.1** (*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -36,6 +36,6 @@
 
 - **地位不是边界：** XXVIII 下的地位、能力障碍、许可和锁定规定受控路径的资格。经核实的风险可依第十二章 §4.1 要求与特定场所、网络或存在分离。地位记录、效果、地位锁或分离锁本身均不限制行动、迁移、庇护、可携带性、退出或免于无国籍的权利。分离不得成为普遍流放、拒绝庇护、无国籍、拘禁或系统性锁定，也不得取代个别司法程序。锁本身绝不授权监禁、拘留或限制自由。两种程序各自符合第十二章 §3.2 和本条的要求时可并行。 [分离限度](core_12.000_violation_consequences.md#415-separation-limits) · [一般地位锁](core_12.000_violation_consequences.md#32-prevention--general-standing-locks)
 
-- **紧急限制：** 第十七章 §5.1 要求期限、个别依据、相称审查及恢复。笼统的边境安全或容量主张不能证明持久限制正当。必要性和相称性须独立证明并记录。
+- **紧急限制：** 第十六章 §5.1 要求期限、个别依据、相称审查及恢复。笼统的边境安全或容量主张不能证明持久限制正当。必要性和相称性须独立证明并记录。
 
 - **禁止间接拒绝：** 官僚、行政或分配机制应按实际效果评价。旨在耗尽申请人精力的拖延、违反有感知能力者不排除原则的证件排除，以及将申请人导向不等同服务，均不合规。 [有感知能力者不排除](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)

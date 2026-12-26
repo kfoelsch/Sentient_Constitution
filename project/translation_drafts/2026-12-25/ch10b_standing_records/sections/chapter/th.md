@@ -1,6 +1,6 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 0c1ff0d394dd110732e2a5a0dcfcf96a11ad45acefc6bf2c9f4c0e79efa0763f -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: d955fcdd77d8cf935bafc6978548020f43d6593f6b0b79b2304363bdae3810cc -->
 <!-- source-title: SUBCORE 10-B: STANDING RECORDS — QUESTION 1, WHAT HAPPENED -->
 <!-- source-anchor: #subcore-10-b-standing-records--question-1-what-happened -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -48,7 +48,7 @@
     - **กระบวนการและเวที:**
       - [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) (*คำถาม 2 ฐาน LEQU มิติการวัด คำอธิบายเส้นทาง ไวยากรณ์ช่อง ข้อมูลรัฐธรรมนูญ มาตรา LEQU มาตรวัดผลงาน ตัวอย่าง และส่งต่อคำถาม 3*);
       - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*กำหนดเท่านั้น ไม่เปิดการวัดคำถาม 2 ใหม่*);
-      - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*กำกับเวทีและส่งต่อ*);
+      - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*กำกับเวทีและส่งต่อ*);
     - **มาตราความยุติธรรม:**
       - [Article XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*ข้อจำกัดความยุติธรรม*);
       - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*การแก้ไขทันเวลา*)

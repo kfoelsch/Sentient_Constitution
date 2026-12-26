@@ -10,7 +10,7 @@
 
 - स्रोत: समय-मापन परिवार (*समय पर समाधान और विलंब-विरोधी अनुशासन संवैधानिक माप के रूप में*); [अध्याय एक §8.2 पूरी शृंखला कैसे एक साथ काम करती है](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2) (*दर्जा, एकीकरण और मंच समन्वय प्रक्रिया*)।
 - सिद्धांत: अध्याय दो [§9.2 संवैधानिक दक्षता](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency), [अध्याय दो §12.3 टाले जा सकने वाले बोझ को कम करना](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3), और [अध्याय दो §12.1.5 अधिकार-संघर्ष प्रक्रिया](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5)।
-- आगे: [अध्याय सत्रह §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5)(*महत्त्व स्तर, प्रक्रिया के पड़ाव और विलंब-विरोधी अनुशासन*); [अध्याय सत्रह §5.1 आपात उपाय और जारी रखने का भार](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)(*आपातकालीन रोकथाम के बाद बहाली-चुनौती की सामान्य समय-सीमाओं जैसी ही बाहरी सीमाएँ*)।
+- आगे: [अध्याय सोलह §5](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5)(*महत्त्व स्तर, प्रक्रिया के पड़ाव और विलंब-विरोधी अनुशासन*); [अध्याय सोलह §5.1 आपात उपाय और जारी रखने का भार](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (16.000 §5.1)(*आपातकालीन रोकथाम के बाद बहाली-चुनौती की सामान्य समय-सीमाओं जैसी ही बाहरी सीमाएँ*)।
 - संरक्षक प्रवेश-द्वार (गैर-प्रचालनात्मक): अगले कदम का कार्ड: [विलंब](implementation/STEWARD_ENTRY_DOORS.md#delay)।
 </details>
 
@@ -26,7 +26,7 @@
 
 </details>
 
-<strong><span style="color: #2563eb;">कार्यान्वयन:</span></strong> [मापदंड रजिस्ट्री और रिपोर्टिंग वर्गीकरण](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-5-metric-registry-and-reporting-taxonomy)।
+<strong><span style="color: #2563eb;">कार्यान्वयन:</span></strong> [मापदंड रजिस्ट्री और रिपोर्टिंग वर्गीकरण](corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-5-metric-registry-and-reporting-taxonomy)।
 
 *सरल शब्दों में: संवैधानिक समस्या-समाधान समन्वय और पुनर्स्थापन की व्यवस्था है—त्वरित, दक्ष और न्यायपूर्ण—न कि ऐसा गोदाम जहाँ हानि वर्षों पड़ी रहे। महत्त्वपूर्ण विवादों को सीमित समय-सीमाओं के भीतर दाखिले, सत्यापन, दर्जा-मापन, एकीकरण और उपचार से आगे बढ़ना चाहिए। तेज़ी तथ्यों की जाँच छोड़ने, गलत पक्ष को दंडित करने, हानि से मेल न खाने वाला समाधान देने या चुनौती और अपील रोकने का बहाना नहीं है।*
 
@@ -41,7 +41,7 @@
     - गलत पक्ष को दंडित करना;
     - हानि से मेल न खाने वाला समाधान देना; या
     - चुनौती और अपील रोकना।
-- **मंच और प्रक्रिया की निगरानी:** **अध्याय चौदह से इक्कीस** के माध्यम से भेजे गए विवादों के लिए निम्न बातें [अध्याय सत्रह §5 समय पर समाधान, महत्त्व स्तर और विलंब-विरोधी अनुशासन](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) द्वारा नियंत्रित होंगी, इस अनुच्छेद के समयबद्ध, दक्ष और न्यायपूर्ण न्यूनतम मानक के अधीन:
+- **मंच और प्रक्रिया की निगरानी:** **अध्याय चौदह से इक्कीस** के माध्यम से भेजे गए विवादों के लिए निम्न बातें [अध्याय सोलह §5 समय पर समाधान, महत्त्व स्तर और विलंब-विरोधी अनुशासन](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) द्वारा नियंत्रित होंगी, इस अनुच्छेद के समयबद्ध, दक्ष और न्यायपूर्ण न्यूनतम मानक के अधीन:
   - महत्त्व-स्तर वर्गीकरण;
   - प्रक्रिया के चरणों के पड़ाव;
   - एकीकृत समाधान की बाहरी सीमाएँ;
@@ -49,7 +49,7 @@
   - विलंब-विरोधी अनुशासन।
 
   क्षेत्रवार अनुप्रयोग उदाहरण: [अध्याय चौदह–इक्कीस अनुप्रयोग दृष्टांत](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes)।
-- **आपात स्थिति के बाद सूचना और चुनौती बहाल करना:** आपात स्थिति सामान्य सूचना या चुनौती के अधिकार को रोक दे, तो दोनों को [**अध्याय सत्रह §5.1 आपात उपाय और जारी रखने का भार**](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) के अंतर्गत तय उसी स्तर की समय-सीमा में बहाल करना होगा। उन समय-सीमाओं के बाद प्रतिबंध जारी रखने के लिए उस धारा में अपेक्षित लिखित आवश्यकता-प्रमाण देना होगा। यह अनुच्छेद कभी भी धीमी आपातकालीन समय-सीमा नहीं बनाता।
+- **आपात स्थिति के बाद सूचना और चुनौती बहाल करना:** आपात स्थिति सामान्य सूचना या चुनौती के अधिकार को रोक दे, तो दोनों को [**अध्याय सोलह §5.1 आपात उपाय और जारी रखने का भार**](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) के अंतर्गत तय उसी स्तर की समय-सीमा में बहाल करना होगा। उन समय-सीमाओं के बाद प्रतिबंध जारी रखने के लिए उस धारा में अपेक्षित लिखित आवश्यकता-प्रमाण देना होगा। यह अनुच्छेद कभी भी धीमी आपातकालीन समय-सीमा नहीं बनाता।
 
 ---
 

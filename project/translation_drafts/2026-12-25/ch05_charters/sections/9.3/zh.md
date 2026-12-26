@@ -1,6 +1,6 @@
 <!-- locale: zh -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 8e4df3023a6b11572b8bb4f1ebae7a6d9a9b1df8069bb2e1ac745e2f057eb260 -->
+<!-- canonical-section-sha256: 333f7e89fabfcc80651f72faa493c9392e41775dc538bead434284a8b0014268 -->
 <!-- source-title: 9.3 Regular Review -->
 <!-- source-anchor: #93-regular-review -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -8,7 +8,7 @@
 #### 9.3 定期审查
 
 章程方须按计划审查系统章程或机构章程；出现问题时，应提前审查：
-- **审查频率：**依照章程方类别适用的[章 17 §5](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence)（*审查频率*）进行。
+- **审查频率：**依照章程方类别适用的[章 17 §5](core_15.000_forum_families_escalation_timeliness_support.md#review-cadence)（*审查频率*）进行。
 - **提前审查情形：**
   - 发生重大事件，即其实际或可能造成的伤害足以改变适用义务的事件或相关事件系列（[实质性](definitions/materiality_and_scrutiny.md#defo-s16-materiality)）；
   - 依赖关系增加；

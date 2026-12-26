@@ -181,7 +181,7 @@ def main() -> int:
         temp_root = Path(temp_name)
         for folder in router_sync.CORPUS_FOLDERS:
             shutil.copytree(root / folder, temp_root / folder)
-        probe = temp_root / "corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md"
+        probe = temp_root / "corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md"
         before = probe.read_text(encoding="utf-8")
         routes = router_sync.route_entries(before)
         assert len(routes) >= 3

@@ -1,6 +1,6 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 8107d879e454c9a6626b47dab274e0c04454026281bb43e46ced0b9c65d0da02 -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
+<!-- canonical-section-sha256: 2f794a79d4997b966e0697655d19b4e5284a7440bad4db5d6b31d108e933c945 -->
 <!-- source-title: Article XXXIII-G: Non-Compliant Property and Systems; Voluntary Turnover Incentives -->
 <!-- source-anchor: #article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -42,7 +42,7 @@
 
 - நிரூபிக்கக்கூடிய **Necessity**, **Proportionality** உடன் மிகக் குறைவாகக் கட்டுப்படுத்தும், காலவரையுள்ள, மறுஆய்வுக்குட்படும் கட்டுப்பாட்டுக் கொள்கையை பின்பற்றுதல்;
 - நடவடிக்கையுடன் அறிவிப்பும் கூறப்பட்ட காரணங்களும் வழங்கப்படுதல்; ஒத்திவைப்பு கண்டிப்பாகத் தேவைப்பட்டால் restore-challenge காலவரம்புக்குள் அவற்றை மீட்டளித்தல் (அத்தியாயம் பதின்மூன்று §5); நடைமுறையில் பயன்படுத்தக்கூடிய சவால் வழியும் இருத்தல்;
-- கட்டுரைகள் VI-C, V-B மற்றும் Substantive Fairness கீழ் **பாகுபாடான**, **சாக்குப்போக்கான**, அல்லது **தேர்ந்தெடுத்த** அமலாக்கத்துக்கு எதிரான பாதுகாப்புகள். · [குறைந்த கட்டுப்பாடு, காலவரம்பு மற்றும் மறுஆய்வு கொள்கை](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) · [17 §5 சரியான நேரத் தீர்வு](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) · [பொருண்மை நியாயம்](definitions/community_and_fairness.md#defp-s35-substantive-fairness)
+- கட்டுரைகள் VI-C, V-B மற்றும் Substantive Fairness கீழ் **பாகுபாடான**, **சாக்குப்போக்கான**, அல்லது **தேர்ந்தெடுத்த** அமலாக்கத்துக்கு எதிரான பாதுகாப்புகள். · [குறைந்த கட்டுப்பாடு, காலவரம்பு மற்றும் மறுஆய்வு கொள்கை](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) · [17 §5 சரியான நேரத் தீர்வு](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) · [பொருண்மை நியாயம்](definitions/community_and_fairness.md#defp-s35-substantive-fairness)
 
 ஒரு உரிமைப் பறிப்பு அல்லது கட்டுப்பாட்டின் முதன்மை விளைவு சீரமைப்பு, மீளளித்தல், பாதுகாத்தல் அல்லது எதிர்காலப் பாதுகாப்பை மீறினால் கட்டுரை XXIX-B (*Restriction Floors*) பொருந்தும்.
 

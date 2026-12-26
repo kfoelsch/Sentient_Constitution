@@ -1,6 +1,6 @@
 <!-- locale: bn -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: 8561d2e947cbe3bf1682a4cd0b346d31d0f256050e7f6d03972c54c63301841d -->
+<!-- canonical-section-sha256: 07291aac78e073cc3e164614b6d074ccab00f01e4ba2f16a6a8cd1fadf1aa969 -->
 <!-- source-title: Article XVI-C: Funding Integrity -->
 <!-- source-anchor: #article-xvi-c-funding-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <summary><strong><span style="color: #2563eb;">উৎস-অনুসরণ</span></strong></summary>
 
 - উৎস: নীতি, অধ্যায় 2 · [§19 প্রণোদনার সামঞ্জস্য ও ব্যবস্থা দখল](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [অনুচ্ছেদ XVI প্রভাব ও দুর্নীতি প্রতিরোধ সুরক্ষা](#article-xvi-influence-and-anti-corruption-safeguards)
-- সঙ্গে পড়ুন: [উপকোর 4-F §6 উপহার, আপাত স্বার্থসংঘাত ও অর্থায়নের সততা](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [অধ্যায় 13 §5.2 প্রতিকার ব্যবস্থার স্থায়িত্ব](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) · [অধ্যায় 16 §3.2.2 প্রণোদনা ও প্রতিস্থাপন নিষেধ](core_16.000_forum.md#322-incentives-and-non-substitution)
+- সঙ্গে পড়ুন: [উপকোর 4-F §6 উপহার, আপাত স্বার্থসংঘাত ও অর্থায়নের সততা](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [অধ্যায় 13 §5.2 প্রতিকার ব্যবস্থার স্থায়িত্ব](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) · [অধ্যায় 15 §3.2.2 প্রণোদনা ও প্রতিস্থাপন নিষেধ](core_15.000_forum.md#322-incentives-and-non-substitution)
 </details>
 
 <br>

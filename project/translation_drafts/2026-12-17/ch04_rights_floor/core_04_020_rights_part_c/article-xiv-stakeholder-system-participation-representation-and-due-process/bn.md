@@ -1,6 +1,6 @@
 <!-- locale: bn -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: d2b1ade9f6042e16fe46f76c165f4e682f6c37174bf75702b603c39d8f08ae3f -->
+<!-- canonical-section-sha256: 8df27c644a0ba4fd6f66ce9220c4a87fceb28dbdd5f97cff461da51846a2732e -->
 <!-- source-title: Article XIV: Stakeholder System Participation, Representation, and Due Process -->
 <!-- source-anchor: #article-xiv-stakeholder-system-participation-representation-and-due-process -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -58,4 +58,4 @@
 - **জবাবদিহি:** শাসন সংস্থা প্রতীকী অংশগ্রহণ, অনুপস্থিত প্রতিনিধিত্ব বা অর্থপূর্ণ স্বায়ত্ততার ক্ষতিকর প্রক্রিয়াগত ব্যর্থতার জন্য জবাব দেয়।
 - **সময়ানুবর্তিতা:** অংশগ্রহণ, প্রতিনিধিত্ব বা যথাযথ প্রক্রিয়ার অধিকার বিতর্কিত হলে সময়মতো প্রতিকার।
 
-**মৌলিক ভোট সংরক্ষিত:** এই অনুচ্ছেদের ক্ষেত্র স্তর অনুমোদন স্তরের সমান ওজনের নিয়ম প্রতিস্থাপন করে না। অনুচ্ছেদ X-B · [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+**মৌলিক ভোট সংরক্ষিত:** এই অনুচ্ছেদের ক্ষেত্র স্তর অনুমোদন স্তরের সমান ওজনের নিয়ম প্রতিস্থাপন করে না। অনুচ্ছেদ X-B · [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)

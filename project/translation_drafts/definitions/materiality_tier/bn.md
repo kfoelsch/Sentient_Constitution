@@ -7,7 +7,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">অনুসরণ-সূত্র</span></strong></summary>
 
-- প্রামাণ্য মালিক: [অধ্যায় সতেরো §5 সময়মতো নিষ্পত্তি, বস্তুগত গুরুত্বের স্তর এবং বিলম্ব-বিরোধী শৃঙ্খলা](../../../../../../../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*সময়মতো নিষ্পত্তি, বস্তুগত গুরুত্বের স্তর এবং বিলম্ব-বিরোধী শৃঙ্খলা*); সংখ্যাগুলি রয়েছে [সাবকোর 17-B §3 পর্যায়ের লক্ষ্য ও সর্বোচ্চ সীমা](../../../../../../../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)-এ।
+- প্রামাণ্য মালিক: [অধ্যায় ষোলো §5 সময়মতো নিষ্পত্তি, বস্তুগত গুরুত্বের স্তর এবং বিলম্ব-বিরোধী শৃঙ্খলা](../../../../../../../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*সময়মতো নিষ্পত্তি, বস্তুগত গুরুত্বের স্তর এবং বিলম্ব-বিরোধী শৃঙ্খলা*); সংখ্যাগুলি রয়েছে [সাবকোর 16-B §3 পর্যায়ের লক্ষ্য ও সর্বোচ্চ সীমা](../../../../../../../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)-এ।
 - গুচ্ছের উপাদান: নেই।
 - সঙ্গে পড়ুন:
   - [বস্তুগত গুরুত্ব](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality),
@@ -27,9 +27,9 @@
     - **প্রতিরক্ষা নয়:** প্রত্যয়ন-সংক্রান্ত বিষয়ের স্তর সাধারণত তার শ্রেণির সঙ্গে মেলে বলে ধরে নেওয়া হয়।
   - **এর আওতার বাইরে:**
     - সিস্টেম বা প্রতিষ্ঠানের শ্রেণি নিজেই, যার নিজস্ব সংজ্ঞাস্থান আছে; অথবা
-    - প্রতিটি স্তরের সংখ্যাগত মান, যা [সাবকোর 17-B §3 পর্যায়ের লক্ষ্য ও সর্বোচ্চ সীমা](../../../../../../../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)-তে বলা হয়েছে—সেগুলি এই এন্ট্রির নয়, নিজ নিজ সংজ্ঞাস্থানের বিষয়।
+    - প্রতিটি স্তরের সংখ্যাগত মান, যা [সাবকোর 16-B §3 পর্যায়ের লক্ষ্য ও সর্বোচ্চ সীমা](../../../../../../../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)-তে বলা হয়েছে—সেগুলি এই এন্ট্রির নয়, নিজ নিজ সংজ্ঞাস্থানের বিষয়।
   - **নির্ভরশীল:** [বস্তুগত গুরুত্ব](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality)।
-  - স্তরগুলি বলা হয়েছে [অধ্যায় সতেরো §5 সময়মতো নিষ্পত্তি, বস্তুগত গুরুত্বের স্তর এবং বিলম্ব-বিরোধী শৃঙ্খলা](../../../../../../../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)-এ; এই এন্ট্রি কেবল অধ্যায় তিনের অর্থ নির্ধারণ করে।
+  - স্তরগুলি বলা হয়েছে [অধ্যায় ষোলো §5 সময়মতো নিষ্পত্তি, বস্তুগত গুরুত্বের স্তর এবং বিলম্ব-বিরোধী শৃঙ্খলা](../../../../../../../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)-এ; এই এন্ট্রি কেবল অধ্যায় তিনের অর্থ নির্ধারণ করে।
 <a id="materiality-tier-a"></a>
 - **পরিমাপ ও মূল্যায়নের পদ্ধতি**
   - **প্রধান পরিমাপ:** [ধারাবাহিকতা পরিমাপ পরিবার](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *সংবেদনশীল সত্তা ও ব্যবস্থা কি পরিবেশগতভাবে, নির্ভরযোগ্যভাবে এবং ব্যর্থতার মধ্য দিয়েও টিকে থাকতে পারে?*

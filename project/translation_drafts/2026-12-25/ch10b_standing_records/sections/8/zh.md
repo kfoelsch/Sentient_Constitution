@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 60c7491a897a97b7bfdc274b8c25e086ab5ccb7522ce3afd34dadf53b21feae5 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: f7393408e3393d210dc9575f56d7a3cfc955af67c53c8843609be3ec356517af -->
 <!-- source-title: 8. Handling a Standing Record -->
 <!-- source-anchor: #8-handling-a-standing-record -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,12 +28,12 @@
   - **质疑：**
     - [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability)和
     - [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline)（*地位记录上的质疑在任何备案前记录并转送*）；
-    - [Chapter Sixteen §5](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)（16.000 §5）（*地位记录到达论坛后的争议*）；
+    - [Chapter Fifteen §5](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)（15.000 §5）（*地位记录到达论坛后的争议*）；
   - **时限与副本：**
-    - [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)（*保管不得延长的分级时限*）和
+    - [Chapter Sixteen §5](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)（*保管不得延长的分级时限*）和
     - [Article XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity)（*互操作性、可携性与退出完整性*）（*本人地位记录副本可省略的内容*）；
     - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)（*及时解决与防拖延底线*）和
-    - [Subcore 17-D §4 Retention Classes and Physical Backup](subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)（*必要记录及其实体备份存放地*）。
+    - [Subcore 15-D §4 Retention Classes and Physical Backup](subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)（*必要记录及其实体备份存放地*）。
 - 下游：[Subcore 10-D §3 Question 2 measures only Standing Records entered under §7 and this section](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it)；[Subcore 10-F Standing Integration](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)（S10-F）（*问题 3 效果可追溯至注明归属的记录*）。
 
 </details>

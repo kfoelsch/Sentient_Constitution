@@ -5,7 +5,7 @@ AI-सहाय्यित, अप्रतिसमीक्षित अन�
 <details>
 <summary><strong>मागोवा</strong></summary>
 
-- प्रमाणित स्वामी: [अध्याय सतरावा §5 वेळेत निराकरण, महत्त्वाच्या पातळ्या आणि विलंबविरोधी शिस्त](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); आकडे [उपमूल 17-B §3 टप्प्यांची लक्ष्ये आणि बाह्य मर्यादा](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) येथे आहेत.
+- प्रमाणित स्वामी: [अध्याय सोळावा §5 वेळेत निराकरण, महत्त्वाच्या पातळ्या आणि विलंबविरोधी शिस्त](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); आकडे [उपमूल 16-B §3 टप्प्यांची लक्ष्ये आणि बाह्य मर्यादा](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) येथे आहेत.
 - समूह घटक: नाही.
 - यासह वाचा:
   - [भौतिकतेची पातळी](../materiality_and_scrutiny.md#defc-i27-materiality-tier), आणि
@@ -24,9 +24,9 @@ AI-सहाय्यित, अप्रतिसमीक्षित अन�
     - **बचाव नाही:** आगमनाचे लक्ष्य एकत्रित निराकरणाच्या बंधनकारक बाह्य मर्यादेची जागा घेत नाही.
   - **व्याप्तीबाहेर:**
     - पातळीची पुढील टप्पा-लक्ष्ये आणि एकत्रित निराकरणाची बाह्य मर्यादा; किंवा
-    - [उपमूल 17-B §3](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) मध्ये नमूद केलेले आकडे. ते या नोंदीऐवजी त्यांच्या स्वतःच्या ठिकाणी येतात.
+    - [उपमूल 16-B §3](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) मध्ये नमूद केलेले आकडे. ते या नोंदीऐवजी त्यांच्या स्वतःच्या ठिकाणी येतात.
   - **अवलंबून:** [भौतिकतेची पातळी](../materiality_and_scrutiny.md#defc-i27-materiality-tier).
-  - हा नियम [अध्याय सतरावा §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) मध्ये नमूद आहे; येथे अध्याय तीनमधील अर्थ दिला आहे.
+  - हा नियम [अध्याय सोळावा §5](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) मध्ये नमूद आहे; येथे अध्याय तीनमधील अर्थ दिला आहे.
 <a id="intake-target-a"></a>
 - **मोजमाप आणि मूल्यांकन कसे करावे**
   - **प्राथमिक मोजमाप:** [सातत्य मापन-कुटुंब](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *संवेदनक्षम जीव आणि व्यवस्था पर्यावरणीयदृष्ट्या, विश्वासार्हपणे आणि अपयशातूनही टिकू शकतात का?*

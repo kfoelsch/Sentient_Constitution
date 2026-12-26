@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 74e14dd30c436d57888250cd8ad1101c3c82d2bc7d6d589148420585a5e12fad -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: e28eabc595fa339fe83357b32d1efeba94d5f0185193448dfd1234f0cd31360e -->
 <!-- source-title: 6.3.4 Criteria Routing -->
 <!-- source-anchor: #634-criteria-routing -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -17,6 +17,6 @@ Quienes evalúan examinan estos patrones del siguiente modo:
 
 [§6.3 Falta de recusación del foro y participación parcial en paneles](#63-forum-recusal-failure-and-biased-panel-participation) **no**:
 - convierte toda disputa de recusación en asunto de Revisión de Conducta Indebida Anticonstitucional; ni
-- traslada los mecanismos de formación de paneles de **CF-16.410** (*Formación, divulgación, recusación y constitución lícita del panel*), del **Capítulo Dieciséis** o del **artículo XXXI-C** (*Independencia del Foro Constitucional y revisión externa*).
+- traslada los mecanismos de formación de paneles de **CF-15.410** (*Formación, divulgación, recusación y constitución lícita del panel*), del **Capítulo Quince** o del **artículo XXXI-C** (*Independencia del Foro Constitucional y revisión externa*).
 
-Remite la evaluación del patrón a los criterios ACMD, las salvaguardias procesales y la remisión prioritaria a **Integridad** existentes de este archivo y del **Capítulo Dieciséis**.
+Remite la evaluación del patrón a los criterios ACMD, las salvaguardias procesales y la remisión prioritaria a **Integridad** existentes de este archivo y del **Capítulo Quince**.

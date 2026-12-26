@@ -1,6 +1,6 @@
 <!-- locale: ur -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 7f7c20e3d0ef7347849c5a797811d961187430a08048ea6ee704963ee5717fcd -->
+<!-- canonical-section-sha256: d168860d4e8d4a537b5b61ee8adf25f4e628a2ed47763e4dd818d7cba28af713 -->
 <!-- source-title: Article IX-B: Experiential and Derived Data Rights -->
 <!-- source-anchor: #article-ix-b-experiential-and-derived-data-rights -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -58,4 +58,4 @@
 - **[ڈیٹا کی اقسام](subcore_04.010_data_types.md#subcore-4-a-data-types) / [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*معلومات کی اقسام اور ان کی نگہداشت*)** کے ڈیٹا درجہ بندی تقاضے؛
 - تناسب (**باب اول**، *آئینی تصادم حل کرنے کا عمل*؛ اور اختیار کردہ حکمرانی کا نفاذ)؛
 - جب ڈیٹا معلوماتی دائرے میں داخل ہو تو **آرٹیکل IX-C** (*سچی اشاعت اور بلند اثر اشاعت کی حدود*) کے تحت اشاعت کی سچائی، انتساب اور سیاق محفوظ رکھنے کے فرائض؛
-- اختیار کردہ نفاذی متن اور [چوبیسواں باب](core_24.000_incorporation.md) کے شمولیتی قواعد میں قابلِ آڈٹ ہونے اور جواب دہی کی پابندیاں۔ 
+- اختیار کردہ نفاذی متن اور [چوبیسواں باب](core_22.000_incorporation.md) کے شمولیتی قواعد میں قابلِ آڈٹ ہونے اور جواب دہی کی پابندیاں۔ 

@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: a65cee7fa5f3886c663598e35f2f2561e5b6ab90cadc4ed5ee58dd8c35b1412f -->
-<!-- canonical-section-sha256: 08f8de6764b6de611c0915075b96ca79f7511eb5d0ddd40f8ba1edc4016735c2 -->
+<!-- source-file-sha256: 9ffb8721f5749e24001a2a2d6a1cfe664ff0c7f0f5e081d97b2040032968904e -->
+<!-- canonical-section-sha256: 8a00efd001993689990e5eedddf3b5c0644321c27314ea480eb306d9666c5522 -->
 <!-- source-title: 4.3 Continuity, Retesting, and Capacity Change -->
 <!-- source-anchor: #43-continuity-retesting-and-capacity-change -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 
 **原則として継続。** 能力認定が与えられ該当経路が開いていれば、認定は原則有効であり続ける。永久の権利ではない。公表済み再試験、役割に関係する能力の実質的変化、適用される地位ロック、本ファイルの他の再評価契機により再開、制限、撤回できる。
 
-**定期再試験。** 定期再試験を要する能力も要しない能力もある。どの経路で、どの頻度、どの方法で行うかは、合法な範囲の専門技術フォーラムを含む[技術フォーラムの領域](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)の公表基準が定める。基準は役割に比例し、検査と異議申立てが可能でなければならない。
+**定期再試験。** 定期再試験を要する能力も要しない能力もある。どの経路で、どの頻度、どの方法で行うかは、合法な範囲の専門技術フォーラムを含む[技術フォーラムの領域](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)の公表基準が定める。基準は役割に比例し、検査と異議申立てが可能でなければならない。
 
 **実質的な能力変化。** 経路が実際に要する能力に実質的変化があると検証済み事実が示す場合、認定を再評価できる。例として脳卒中後の運動や言語の喪失、役割に必要な判断を損なう精神的健康状態がある。再評価は次を満たす。
 

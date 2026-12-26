@@ -5,9 +5,9 @@
 <details>
 <summary><strong>الأثر المرجعي</strong></summary>
 
-- المالك المعتمد: [الفصل العشرون §8 استمرارية الوظائف العامة وتسليمها](../core_20.000_governance.md#8-continuity-of-public-functions-and-handover) (20.000 §8) (*دورة تمويل المؤسسات العامة*).
+- المالك المعتمد: [الفصل التاسع عشر §8 استمرارية الوظائف العامة وتسليمها](../core_18.000_governance.md#8-continuity-of-public-functions-and-handover) (19.000 §8) (*دورة تمويل المؤسسات العامة*).
 - مكوّن المجموعة: لا يوجد.
-- يُقرأ مع [الفصل السابع §3 ما الذي يجعل الهيئة مستقلة](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*المال*) و[القسم الفرعي 20-G](../subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover) (*تسليم الوظائف العامة*).
+- يُقرأ مع [الفصل السابع §3 ما الذي يجعل الهيئة مستقلة](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*المال*) و[القسم الفرعي 19-G](../subcore_19.070_public_function_handover.md#subcore-19-g-public-function-handover) (*تسليم الوظائف العامة*).
 
 </details>
 
@@ -19,7 +19,7 @@
   - **ليس دفاعًا:** لا تثبت فترة محاسبية اعتباطية دورة تمويل الجهة المعتمِدة.
 - **خارج النطاق:** تاريخ بدء السنة المالية الذي تحدده نصوص التنفيذ المعتمدة؛ ومقدار أي حد أدنى للتمويل أو احتياطي، فلهما موضعهما في الفصل السابع §3 والنصوص المعتمدة.
 - **يعتمد على:** لا شيء.
-- ترد القاعدة في [الفصل العشرون §8 استمرارية الوظائف العامة وتسليمها](../core_20.000_governance.md#8-continuity-of-public-functions-and-handover). وهذا المدخل يقرر معنى الفصل الثالث فقط.
+- ترد القاعدة في [الفصل التاسع عشر §8 استمرارية الوظائف العامة وتسليمها](../core_18.000_governance.md#8-continuity-of-public-functions-and-handover). وهذا المدخل يقرر معنى الفصل الثالث فقط.
 
 <a id="funding-cycle-a"></a>
 - **القياس والتقييم**

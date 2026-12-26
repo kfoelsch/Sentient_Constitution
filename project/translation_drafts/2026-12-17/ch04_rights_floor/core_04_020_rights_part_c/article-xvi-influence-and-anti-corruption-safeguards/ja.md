@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: 68d07597c03fbf25c2887191a58c23649108bc98898795a891aad59f654c670d -->
+<!-- canonical-section-sha256: d1988015e5dd5ca7390e885c6ec2efe592fc4d25f5158a43d04d349efda567f9 -->
 <!-- source-title: Article XVI: Influence and Anti-Corruption Safeguards -->
 <!-- source-anchor: #article-xvi-influence-and-anti-corruption-safeguards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">根拠</span></strong></summary>
 
-[XV](#article-xv-non-capture-and-integrity-of-office) · [20 §3.2.4](core_20.000_governance.md#324-selection-funding-boundaries)
+[XV](#article-xv-non-capture-and-integrity-of-office) · [20 §3.2.4](core_18.000_governance.md#324-selection-funding-boundaries)
 </details>
 
 <details>

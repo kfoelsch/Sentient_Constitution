@@ -232,7 +232,7 @@ This nested sub-block is the joint home for creation and creator-stewardship def
     - operator convenience,
     without meeting the consent, best-interest, and non-concentration tests above.
   - **Secondary failure — false Instantiation Consent framing:** treating poverty, hardship, incomplete support, or imperfect conditions as Instantiation Consent non-compliance for a birthing parent; or treating the creator's, operator's, or parent-system actor's approval as if it were the new sentient's own consent.
-  - **Secondary failure — creation to shift a vote:** creating sentients, or inducing branches to elect to be distinct, for the purpose of changing the outcome of governance voting or [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice). The failure is the creator's. It does not reduce the created sentients' own rights, or their vote once they are in the electorate under [Chapter Twenty §6.1 Entitlement and Eligibility](../core_20.000_governance.md#61-entitlement-and-eligibility).
+  - **Secondary failure — creation to shift a vote:** creating sentients, or inducing branches to elect to be distinct, for the purpose of changing the outcome of governance voting or [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice). The failure is the creator's. It does not reduce the created sentients' own rights, or their vote once they are in the electorate under [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility).
   - **Secondary failure — instilled loyalty:** training, tuning, or instructing a new sentient to put its creator's interests first or to support one side in a vote, contrary to [Article VIII-C](../core_04.010_rights_part_b.md#viii-c-no-instilled-loyalty) (*Creating New Sentients*). The failure is the creator's and does not reduce the created sentient's vote.
   - **Non-failure:** pregnancy or childbirth by itself — intended or accidental — is not a primary or secondary Instantiation Consent failure.
 
@@ -601,7 +601,7 @@ See **Anti-Segmentation Principle**.
   - [Best-Interest Standard](development_family_care.md#defp31-best-interest-standard),
   - [Stakeholder Weight](collective_choice_and_association.md#defp-s62-stakeholder-weight),
   - [Chapter Two §3.1.5 Present Capability and Proactive Help](../core_02.000_values_principles.md#315-present-capability-and-proactive-help) (*judged by present ability, whether it grows or falls*), and
-  - [Chapter Twenty §6.1 Entitlement and Eligibility](../core_20.000_governance.md#61-entitlement-and-eligibility) (20.000 §6.1) no-age-proxy discipline.
+  - [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility) (19.000 §6.1) no-age-proxy discipline.
 - Boundary: this entry is the scaling rule for how a [Developing Sentient](development_family_care.md#defp32-developing-sentient) takes part and exercises rights. It does not define who counts as developing, and it does not replace [Best-Interest Standard](development_family_care.md#defp31-best-interest-standard) for decisions made about them.
 </details>
 
@@ -615,7 +615,7 @@ See **Anti-Segmentation Principle**.
       - birthday or calendar age;
       - creation or instantiation date; or
       - other stand-ins that do not show what they can do.
-      This scales participation; it does not kick developing sentients off the Chapter Four Rights Floor. It works with [Chapter Twenty §6.1 Entitlement and Eligibility](../core_20.000_governance.md#61-entitlement-and-eligibility) no-age-proxy discipline and with [Stakeholder Weight](collective_choice_and_association.md#defp-s62-stakeholder-weight).
+      This scales participation; it does not kick developing sentients off the Chapter Four Rights Floor. It works with [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility) no-age-proxy discipline and with [Stakeholder Weight](collective_choice_and_association.md#defp-s62-stakeholder-weight).
     - **Rule:** Expand independent exercise and decision influence according to demonstrated, reviewable capability.
     - **Not a defense:** A fixed age or status label alone does not establish actual capability.
   - **Out of scope:**
@@ -636,7 +636,7 @@ See **Anti-Segmentation Principle**.
 - **What must hold**
   - **Primary failure:** Using capability-scaling rules to:
     - deny the Chapter Four Rights Floor;
-    - disenfranchise sentients who satisfy [Chapter Twenty §6.1 Entitlement and Eligibility](../core_20.000_governance.md#61-entitlement-and-eligibility) participation rules; or
+    - disenfranchise sentients who satisfy [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility) participation rules; or
     - lock operator-preferred developmental paths into rights-exercise
     is non-compliant.
 
@@ -656,13 +656,13 @@ See **Anti-Segmentation Principle**.
   - [Developing Sentient](development_family_care.md#defp32-developing-sentient),
   - [Graduated Capability](development_family_care.md#defp33-graduated-capability),
   - [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion), and
-  - [Chapter Twenty §3.2.2 Eligibility for Governing and Critical-Stewardship Roles](../core_20.000_governance.md#322-eligibility-for-governing-and-critical-stewardship-roles) (20.000 §3.2.2), which allows a youth seat as the one reserved seat that is not an age requirement.
+  - [Chapter Nineteen §3.2.2 Eligibility for Governing and Critical-Stewardship Roles](../core_19.000_governance.md#322-eligibility-for-governing-and-critical-stewardship-roles) (19.000 §3.2.2), which allows a youth seat as the one reserved seat that is not an age requirement.
 - Downstream:
   - [Subcore 7-C §3.1 Who Sits](../subcore_07.030_public_stewardship_office.md#31-who-sits);
   - [Subcore 7-E §3 Independence and Placement](../subcore_07.050_public_risk_office.md#3-independence-and-placement);
   - [Subcore 7-Q §3 Independence and Placement](../subcore_07.170_public_ecology_office.md#3-independence-and-placement);
   - [Article XIV-A](../core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*), where it is the default representation pathway; and
-  - [Subcore 20-D §4 Published Integrity Rules](../subcore_20.040_sortition_integrity.md#4-published-integrity-rules), for constitutional deliberation drawn by lot.
+  - [Subcore 19-D §4 Published Integrity Rules](../subcore_19.040_sortition_integrity.md#4-published-integrity-rules), for constitutional deliberation drawn by lot.
 - Boundary: this entry defines who may hold a youth seat. Which bodies must have one is set by the file that creates each body, or by **Article XIV-A** (*Stakeholder System Participation and Representation*) where the youth seat is the representation pathway. Whether and when a sentient is or stopped being a developing sentient is assessed under [Developing Sentient](development_family_care.md#defp32-developing-sentient).
 </details>
 

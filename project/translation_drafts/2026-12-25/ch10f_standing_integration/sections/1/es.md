@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 49f645030920b11f2b721a885aff1d23f1fb3adb6e56fcbc25ca1f2389e8038b -->
-<!-- canonical-section-sha256: 3db473e6600765c097db93deb06e23fcb8497587d12ad4c544cc5e9d9edb75c5 -->
+<!-- source-file-sha256: b0e50d974aad8a2dca24f0a82fd224d9bcecdc653fed7e81e84ce673043bfbe8 -->
+<!-- canonical-section-sha256: 2554df40a87f4e8a6eae4e04967353d200da97cecf724766ab9a3638e807e029 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -35,7 +35,7 @@ Una **[vía restringida](definitions/standing.md#defa35-gated-pathway)** es una 
   - [Capítulo Trece](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) contiene el efecto final, la restauración y la ejecución.
 - Un Registro de Posición elegible del eje de Infracción en los puestos 7–9 va al [Capítulo Catorce](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), que decide solo la designación de conducta anticonstitucional (ACMD).
   - Si un caso parece una familia de ataques de [Subnúcleo 14-A §3 Aplicaciones de patrones y derivación de criterios](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity), este archivo decide solo si el ser consciente queda excluido de una vía restringida según su Registro de Posición verificado. El Capítulo Catorce decide por separado la ACMD.
-- Los foros del [Capítulo Dieciséis](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) supervisan estas decisiones. Un foro que verifique un error del proceso o hechos nuevos materiales puede dejar sin efecto un Registro de Posición o exigir su actualización, corrección o sustitución ([§3.5 Los cambios solo proceden del Capítulo Diez](#35-changes-come-only-through-chapter-ten)).
+- Los foros del [Capítulo Quince](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) supervisan estas decisiones. Un foro que verifique un error del proceso o hechos nuevos materiales puede dejar sin efecto un Registro de Posición o exigir su actualización, corrección o sustitución ([§3.5 Los cambios solo proceden del Capítulo Diez](#35-changes-come-only-through-chapter-ten)).
 
 **Alcance:** Este archivo sigue este orden y [§4.4 Orden de procesamiento](#44-processing-order) establece la secuencia completa:
 

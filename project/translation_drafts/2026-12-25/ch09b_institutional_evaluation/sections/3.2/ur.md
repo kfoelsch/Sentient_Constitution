@@ -1,6 +1,6 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: 7f665ed36c7dac273d11a814461ee7debb2a77c7df98e6e1736f2f6a31491961 -->
-<!-- canonical-section-sha256: 4285e5696d4dcdaa0166c9ed25198a2bffc4ef144666f54c5ce60d768580fc45 -->
+<!-- source-file-sha256: 6cb8f8dddc6ac7e990564b14b443487af3d736dd69a61c1f05da45344415d567 -->
+<!-- canonical-section-sha256: 8f4930a3813b13dce86a5455f668d90e5802d99a9823989786f87c6b9c2a9184 -->
 <!-- source-title: 3.2 Scaling by Class -->
 <!-- source-anchor: #32-scaling-by-class -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -9,7 +9,7 @@
 
 #### 3.2 درجے کے مطابق پیمانہ
 
-ادارے کا درجہ ثبوت کی گہرائی، جائزے کی آزادی، توثیق کا طے شدہ وقفہ اور توثیقی ریکارڈ میں انکشاف طے کرتا ہے، جیسے [ذیلی باب 8-B §3.2 نظام کا درجہ ہر جانچ کا پیمانہ کیسے طے کرتا ہے](subcore_08.020_system_alignment_certification_evaluation.md#32-how-system-class-scales-every-evaluation) میں ہے۔ وقفے [باب 17 §5 بروقت حل، مادی اہمیت کی سطحیں اور تاخیر روکنے کا نظم](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (*جائزے کی باقاعدگی*) میں ہیں۔ منظور کرنے والی دستاویز مختصر وقفے مقرر کر سکتی ہے اور بے نتیجہ عارضی دوبارہ توثیقوں کی تعداد طے کرتی ہے۔
+ادارے کا درجہ ثبوت کی گہرائی، جائزے کی آزادی، توثیق کا طے شدہ وقفہ اور توثیقی ریکارڈ میں انکشاف طے کرتا ہے، جیسے [ذیلی باب 8-B §3.2 نظام کا درجہ ہر جانچ کا پیمانہ کیسے طے کرتا ہے](subcore_08.020_system_alignment_certification_evaluation.md#32-how-system-class-scales-every-evaluation) میں ہے۔ وقفے [باب 16 §5 بروقت حل، مادی اہمیت کی سطحیں اور تاخیر روکنے کا نظم](core_15.000_forum_families_escalation_timeliness_support.md#review-cadence) (*جائزے کی باقاعدگی*) میں ہیں۔ منظور کرنے والی دستاویز مختصر وقفے مقرر کر سکتی ہے اور بے نتیجہ عارضی دوبارہ توثیقوں کی تعداد طے کرتی ہے۔
 
 - **درجے A، B اور C:** [§4 پورے ادارے کی توثیق کی جانچ](#4-whole-institution-certification-evaluation) کے آٹھوں امور، درجے کے تناسب سے ثبوت اور آزادی کے ساتھ۔
 - **درجہ L:** وہی آٹھ امور آسان صورت میں، آسان ریکارڈ اور طویل طے شدہ وقفے کے ساتھ جہاں [درجہ بندی کے مطابق حکمرانی](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) اجازت دے۔ درجہ L کی جانچ کی بنیاد منشور کا عملی موازنے، کرداروں کا نقشہ، تشکیل کی جانچ کا بیان اور حوالہ دیے گئے نظاموں کی توثیق کا تازہ ہونا ہے۔ کوئی امر حذف نہیں ہو سکتا، اور جس میں کچھ نہ ملے اسے ایک سطر میں بتایا جاتا ہے۔

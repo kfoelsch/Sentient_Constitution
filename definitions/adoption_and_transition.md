@@ -35,7 +35,7 @@ This file is the constitutional owner of definitions on **adoption and transitio
 - Downstream:
   - [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (13.000 §3.1) (*a gatekeeper check asks the record custodian; the Adoption Charter is where an adopter names that custodian and the office to ask*);
   - [Subcore 10-B §7](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7) (*record custody and opening authority*); and
-  - [Chapter Twenty-Two §12.2](../core_22.000_amendment_ratification.md#122-adoption-document) (22.000 §12.2) (*the adoption document records the act of adoption and is a different document*).
+  - [Chapter Twenty-One §12.2](../core_21.000_amendment_ratification.md#122-adoption-document) (21.000 §12.2) (*the adoption document records the act of adoption and is a different document*).
 - Cluster component: none. This entry stands alone in the Continuity band.
 - Read with:
   - [Adoption Transition Record](adoption_and_transition.md#defc-i3-adoption-transition-record),
@@ -96,7 +96,7 @@ This file is the constitutional owner of definitions on **adoption and transitio
     - offering an Adoption Charter as proof of adoption, of certification, or that the Adoption Transition is complete; or
     - publishing a named sentient's contact details in place of an office or role contact.
   - **Secondary failure:**
-    - The Adoption Charter is unpublished, unfindable, dead, or stale because it was not confirmed within the Adoption Charter review interval of [Chapter Twenty-Two §12.4 Adoption Transition Record and Adoption Charter](../core_22.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter).
+    - The Adoption Charter is unpublished, unfindable, dead, or stale because it was not confirmed within the Adoption Charter review interval of [Chapter Twenty-One §12.4 Adoption Transition Record and Adoption Charter](../core_21.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter).
     - Other adopters cannot reach an office the Adoption Charter names, or get no answer from it in time.
     - The institutions roster omits a required Independent Body, or lists one as shared or borrowed without a published sharing agreement.
     - An entry is missing, or contradicts a Charter Role Map.
@@ -184,7 +184,7 @@ This file is the constitutional owner of definitions on **adoption and transitio
   - [Article XXXIII-A](../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*);
   - [**CS-4.350**](../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (*Adoption Transition constitution and migration governance*);
   - [**CI-4.275**](../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (*Adoption Transition governance and institutional evolution*); and
-  - [Chapter Sixteen §5.6 Contests of Adoption Transition Records](../core_16.000_forum.md#56-contests-of-adoption-transition-records) (16.000 §5.6) (*how a forum hears a contest of the Adoption Transition Record*).
+  - [Chapter Fifteen §5.6 Contests of Adoption Transition Records](../core_15.000_forum.md#56-contests-of-adoption-transition-records) (15.000 §5.6) (*how a forum hears a contest of the Adoption Transition Record*).
 - Read with:
   - **Transition and handover:**
     - [Adoption Transition](adoption_and_transition.md#defc-i2-adoption-transition)
@@ -294,7 +294,7 @@ This file is the constitutional owner of definitions on **adoption and transitio
         - **competency gates** for Independent Bodies and public roles ([Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) and [Chapter Eleven §3.2 Competency Bars and Clearances](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)).
       - **Decisions and standing:**
         - **verified-input gates** for Standing Records ([Subcore 10-B Standing Records](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened));
-        - **legitimacy and binding-effect gates** ([Chapter Twenty §6.2 Records, Gates, and Method Neutrality](../core_20.000_governance.md#62-records-gates-and-method-neutrality)); and
+        - **legitimacy and binding-effect gates** ([Chapter Nineteen §6.2 Records, Gates, and Method Neutrality](../core_19.000_governance.md#62-records-gates-and-method-neutrality)); and
         - **standing and outstanding-lock gates** ([Chapter Twelve](../core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks)).
 <a id="adoption-transition-gate-a"></a>
 - **How to measure and assess**

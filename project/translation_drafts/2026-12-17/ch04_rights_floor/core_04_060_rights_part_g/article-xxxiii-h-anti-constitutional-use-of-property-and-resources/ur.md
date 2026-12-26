@@ -1,6 +1,6 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 88713d4afdb038ccb3fa8f80d7d2a4cd246fbf05f1910e77ae9efc4e36eead35 -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
+<!-- canonical-section-sha256: f588dc529b91fe29fe987939831f64b774939627cf97fd75277c5eb409f2b650 -->
 <!-- source-title: Article XXXIII-H: Anti-Constitutional Use of Property and Resources -->
 <!-- source-anchor: #article-xxxiii-h-anti-constitutional-use-of-property-and-resources -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -29,7 +29,7 @@
 
 *املاک، رقوم یا نظام کی ملکیت انہیں تب تحفظ نہیں دیتی جب وہ حقیقت میں خلافِ آئین عمل انجام دینے، مالی مدد دینے یا جاری رکھنے کے لیے استعمال ہوں۔ یہ تحفظ مستقل طور پر ہٹتا ہے، مگر تصدیق شدہ نتیجہ، کم سے کم پابندی اور بے قصور فریقوں اور پُرامن اختلاف کا مکمل تحفظ لازم ہے۔*
 
-قبضے کا تحفظ رکھنے والوں کو بچاتا ہے، غلط استعمال کو نہیں۔ یہ ایسی جائیداد، رقوم، نظام یا دوسرے وسائل کو تحفظ نہیں دیتا جو آئین مخالف طرزِعمل کرنے، اس کی مالی معاونت، سازوسامان، پردہ پوشی یا اسے برقرار رکھنے کے لیے استعمال ہوں۔ یہ عدمِ تعمیل سے مختلف معاملہ ہے: اثاثے کا خراب ہونا ضروری نہیں؛ سوال یہ ہے کہ اسے کس کام میں لایا جا رہا ہے۔ یہ وضاحت ایک ڈھال ہٹاتی ہے، ضبطی کا نیا اختیار نہیں بناتی؛ ہر اقدام کے لیے باب 14، باب 16 اور آرٹیکل XXIX-B (*Restriction Floors*) کے تحت اختیار درکار ہے۔ · [دفعہ XXXIII-G](#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) · [14 خلافِ آئین بدعملی](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
+قبضے کا تحفظ رکھنے والوں کو بچاتا ہے، غلط استعمال کو نہیں۔ یہ ایسی جائیداد، رقوم، نظام یا دوسرے وسائل کو تحفظ نہیں دیتا جو آئین مخالف طرزِعمل کرنے، اس کی مالی معاونت، سازوسامان، پردہ پوشی یا اسے برقرار رکھنے کے لیے استعمال ہوں۔ یہ عدمِ تعمیل سے مختلف معاملہ ہے: اثاثے کا خراب ہونا ضروری نہیں؛ سوال یہ ہے کہ اسے کس کام میں لایا جا رہا ہے۔ یہ وضاحت ایک ڈھال ہٹاتی ہے، ضبطی کا نیا اختیار نہیں بناتی؛ ہر اقدام کے لیے باب 14، باب 15 اور آرٹیکل XXIX-B (*Restriction Floors*) کے تحت اختیار درکار ہے۔ · [دفعہ XXXIII-G](#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) · [14 خلافِ آئین بدعملی](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
 
 استعمال کا تعلق باب 14 کے حتمی designation میں درج طرزِعمل یا باب 10 کے Violation Axis پر s = 7، 8 یا 9 کی حتمی finding سے ہونا لازم ہے۔ حتمی ریکارڈ سے پہلے صرف قانونی عبوری تحفظ دستیاب ہے—تحفظ، escrow، روک، رسائی بحال کرنا، یا باب 14 §7.1 کے تحت اسی نوعیت کی ضمانت۔ اسے ریکارڈ پر، محدود مدت کے لیے، اور قابلِ نظرثانی ہونا چاہیے؛ صرف وہاں استعمال کیا جائے جہاں انتظار سے تلافی ناکام ہو یا نقصان جاری رہے۔ · [14 خلافِ آئین بدعملی](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) · [10-B تعمیل، خلاف ورزی اور استحقاق](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) · [14 §7.1 تلافی اور اصلاح](core_14.000_misconduct_designation.md#71-remedy-and-correction-anti-constitutional)
 

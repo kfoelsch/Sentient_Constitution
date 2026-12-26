@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 8c3e154823312c855631f419edc4bf06090edd7417539e73ec1bb8fce77bf688 -->
-<!-- canonical-section-sha256: ef11cb9cba819fdfcc30100d7763302cfc905c14e39cf50593f9e945a3462c04 -->
+<!-- canonical-section-sha256: ba87a983a0109a809cda6a0527fdf82db0d644e58db94977f1b1c9877a03ab83 -->
 <!-- source-title: 7. Contraction Order -->
 <!-- source-anchor: #7-contraction-order -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -36,4 +36,4 @@
 **期間、審査、再拡大：**
 
 - 命令の標準**命令期間**は24か月で、少なくとも6か月ごとに審査する。縮小完了だけではなく原因の解決が検証されれば早期終了する。更新には新たな認定が必要で、同じ審査の下、一命令期間を超えない。
-- 運営当事者はいつでも活動を再開できる。これは免許ではない。再拡大には、独立検証に基づく原因解決のフォーラム認定が必要で、再拡大の日からクラスLの義務が適用される。フォーラムは対応段階の外側期限内に請求を決定する。期限を過ぎれば暫定保護を続け、当事者は[第17章§4 自己審査防止規則に基づく代替経路](core_17.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule)の代替フォーラムに請求できる。認定なしの再拡大は[§12 審査、公平、執行](#12-review-fairness-and-enforcement)に基づく命令への違反である。
+- 運営当事者はいつでも活動を再開できる。これは免許ではない。再拡大には、独立検証に基づく原因解決のフォーラム認定が必要で、再拡大の日からクラスLの義務が適用される。フォーラムは対応段階の外側期限内に請求を決定する。期限を過ぎれば暫定保護を続け、当事者は[第16章§4 自己審査防止規則に基づく代替経路](core_15.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule)の代替フォーラムに請求できる。認定なしの再拡大は[§12 審査、公平、執行](#12-review-fairness-and-enforcement)に基づく命令への違反である。

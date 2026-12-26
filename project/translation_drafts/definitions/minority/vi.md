@@ -8,7 +8,7 @@
 <summary><strong><span style="color: #2563eb;">Dấu vết / liên kết nguồn</span></strong></summary>
 
 - Nguồn cấp trên: Nguyên tắc: [Chapter Two §3.1 Fairness](../core_02.000_values_principles.md#31-fairness) (2.000 §3.1) — đặc biệt là [Chapter Two §3.1.2 Benefits and Burdens](../core_02.000_values_principles.md#312-benefits-and-burdens) (2.000 §3.1.2).
-- Nguồn cấp dưới: [Chapter Twenty-One §3 Non-Regression Floor](../core_21.000_non_regression.md#3-non-regression-floor) (21.000 §3) (*đánh đổi giữa các nhóm*).
+- Nguồn cấp dưới: [Chapter Twenty §3 Non-Regression Floor](../core_19.000_non_regression.md#3-non-regression-floor) (20.000 §3) (*đánh đổi giữa các nhóm*).
 - Đọc cùng:
   - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics),
   - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness),

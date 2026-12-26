@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 152e7f0021e04049645c0e52a8daf48992018b1261d1d2ca05f49e030de6218f -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
+<!-- canonical-section-sha256: d1118281e4eef67e51b50e55413d086aecf78aa169c1452b691b1eab53f92d33 -->
 <!-- source-title: Article XXXI: Constitutional Interpretation, Review, and Anti-Capture Safeguards -->
 <!-- source-anchor: #article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
-- **Forum supervision:** [অধ্যায় ষোলো](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) — Constitutional Forum-family routing and supervision implement this Article without substituting forum process for the interpretive floors stated here.
+- **Forum supervision:** [অধ্যায় পনেরো](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) — Constitutional Forum-family routing and supervision implement this Article without substituting forum process for the interpretive floors stated here.
 - **General anti-capture floor:** [**Article XV-A** (*Non-Capture Structure*)](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure), [**Article XV-B** (*Procedural Integrity and External Review*)](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review), and [**Article XV-C** (*Removal for Cause and Revalidation*)](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) — the independence and anti-capture safeguards for all governance bodies.
 - **Challenge and justice:** Read with **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and [**Article XXIX** (*Justice After Verified Violation*)](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation).
 - **Non-entrenchment:** [**অনুচ্ছেদ XXXII-A** (*প্রোথিতকরণ-নিষেধ ও পুনর্বিবেচনাযোগ্যতা*)](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) — periodic revalidation under **Article XXXI-D** (*যথার্থ কারণে অপসারণ ও প্রোথিতকরণ-নিষেধ*) read with non-entrenchment discipline.
@@ -52,7 +52,7 @@
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
 - [Conflict Integrity, Anti-Capture, and Anti-Corruption](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)
-- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal)
+- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal)
 
 </details>
 
@@ -60,7 +60,7 @@
 
 *সহজ ভাষায়: **অনুচ্ছেদ XXXI** (*সাংবিধানিক ব্যাখ্যা, পর্যালোচনা ও দখল প্রতিরোধের সুরক্ষা*) নির্ধারণ করে সংবিধানের অর্থ কে বলবে। সাংবিধানিক প্রশ্ন উঠলে সিদ্ধান্ত আসতে হবে নির্দিষ্ট সাংবিধানিক ফোরাম থেকে—যে সবচেয়ে উচ্চস্বরে, ক্ষমতাবান বা প্রতিষ্ঠানের জন্য সুবিধাজনক তার কাছ থেকে নয়। তাদের রায় বাস্তব কারণসহ লিখিত, স্বাধীন আপত্তির জন্য উন্মুক্ত এবং কোনো একক গোষ্ঠীর দখল থেকে সুরক্ষিত হতে হবে। তারা নিজেদের ক্ষমতা বাড়াতে, পর্যালোচনা বন্ধ করতে বা ভিন্নমত শাস্তি দিতে “পুনর্গঠন” ব্যবহার করতে পারবে না।*
 
-চূড়ান্ত **সাংবিধানিক** ব্যাখ্যা কর্তৃত্বপূর্ণ, সীমাবদ্ধ, নিরীক্ষাযোগ্য ও আপত্তিযোগ্য থাকতে হবে। ব্যাখ্যার কর্তৃত্ব কেবল **সাংবিধানিক** ফোরামকে, এই অনুচ্ছেদ, [ষোড়শ অধ্যায়](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) এবং **কর্তৃত্বের স্তরবিন্যাস ও অভ্যন্তরীণ শ্রেণিবিন্যাস** ক্লাস্টারের সীমার মধ্যে অর্পণ করা হয়। তা ঘোষিত **সাংবিধানিক** কারণের ভিত্তিতে থাকতে হবে—স্বঘোষিত প্রয়োজন, প্রাতিষ্ঠানিক সুবিধা বা একচ্ছত্র বিশেষজ্ঞতার দাবিতে নয়—এবং কখনো অনিরীক্ষণযোগ্য ক্ষমতা-কেন্দ্রীকরণের ভিত্তি হতে পারবে না।
+চূড়ান্ত **সাংবিধানিক** ব্যাখ্যা কর্তৃত্বপূর্ণ, সীমাবদ্ধ, নিরীক্ষাযোগ্য ও আপত্তিযোগ্য থাকতে হবে। ব্যাখ্যার কর্তৃত্ব কেবল **সাংবিধানিক** ফোরামকে, এই অনুচ্ছেদ, [পঞ্চদশ অধ্যায়](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) এবং **কর্তৃত্বের স্তরবিন্যাস ও অভ্যন্তরীণ শ্রেণিবিন্যাস** ক্লাস্টারের সীমার মধ্যে অর্পণ করা হয়। তা ঘোষিত **সাংবিধানিক** কারণের ভিত্তিতে থাকতে হবে—স্বঘোষিত প্রয়োজন, প্রাতিষ্ঠানিক সুবিধা বা একচ্ছত্র বিশেষজ্ঞতার দাবিতে নয়—এবং কখনো অনিরীক্ষণযোগ্য ক্ষমতা-কেন্দ্রীকরণের ভিত্তি হতে পারবে না।
 
 [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims) অনুসারে ব্যাখ্যামূলক কর্তৃত্ব, পর্যালোচনা ও দখল-প্রতিরোধ সুরক্ষার **সাংবিধানিক ন্যূনতম মান** এই অনুচ্ছেদে নির্ধারিত:
 

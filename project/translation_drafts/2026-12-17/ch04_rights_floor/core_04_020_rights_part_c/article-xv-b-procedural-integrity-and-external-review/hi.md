@@ -1,6 +1,6 @@
 <!-- locale: hi -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: 9e7be0722de609af9ad50dacf94c8900941bb0856fad1be4cc69b2b4226122e5 -->
+<!-- canonical-section-sha256: 92c12f0f7fe81bc98f4aaeb2fb5e3e533b52af9a1b40adc2a00bdd483f72a94a -->
 <!-- source-title: Article XV-B: Procedural Integrity and External Review -->
 <!-- source-anchor: #article-xv-b-procedural-integrity-and-external-review -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 
 - Upstream: Principles: Chapter Two [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline); parent [अनुच्छेद XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*).
 - Read with:
-  - [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4)(*Default Venue and Primary Stakes*) and [§6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (16.000 §6)(*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*);
+  - [Chapter Fifteen §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4)(*Default Venue and Primary Stakes*) and [§6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (15.000 §6)(*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*);
   - [Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*), its heightened application to **Constitutional** forums;
   - [§7](subcore_04.060_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing).
 </details>
@@ -28,7 +28,7 @@
 - **स्वतंत्र बाहरी समीक्षा:**
   - **आवश्यकता:** निर्धारित अंतराल पर स्वतंत्र बाहरी समीक्षा अनिवार्य है। उसकी गहराई और आवृत्ति भौतिक हित तथा निर्भरता के अनुरूप होंगी।
   - **नियुक्ति प्राधिकारी और अपनाने वाली संस्थाएँ:** उनकी समीक्षा में उन निकायों की बनावट, सदस्य-स्थापना, चक्रण और हटाना शामिल है जिनमें वे नियुक्ति करते हैं। उनके अन्य कार्य इसमें शामिल नहीं हैं।
-  - **सामान्य समीक्षक:** सत्यनिष्ठा मंच इसे [अध्याय 16 §4 डिफ़ॉल्ट स्थान और प्राथमिक हित](core_16.000_forum.md#4-default-venue-and-primary-stakes) और [अध्याय 16 §6 स्थानांतरण, समेकन और आत्म-निर्णय रोक](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) के अनुसार करते हैं।
+  - **सामान्य समीक्षक:** सत्यनिष्ठा मंच इसे [अध्याय 15 §4 डिफ़ॉल्ट स्थान और प्राथमिक हित](core_15.000_forum.md#4-default-venue-and-primary-stakes) और [अध्याय 15 §6 स्थानांतरण, समेकन और आत्म-निर्णय रोक](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) के अनुसार करते हैं।
   - **समीक्षक की स्वतंत्रता:** समीक्षक
     - समीक्षित निकाय से संरचनात्मक रूप से अलग हो;
     - उसके हाल के पैनलों के निर्णयकर्ताओं को शामिल न करे और कोई समीक्षक उस निकाय में प्राथमिक भूमिका न रखे, [अध्याय 2 §17.8 एक सार्वजनिक प्राथमिक भूमिका](core_02.050_governance_incentive_application.md#178-one-public-primary-role) के अनुसार।

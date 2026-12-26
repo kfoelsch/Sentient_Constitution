@@ -1,6 +1,6 @@
 <!-- locale: ar -->
 <!-- source-file-sha256: 65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc -->
-<!-- canonical-section-sha256: 86cea456977b81d439c3d8b328e3e5fc3d1fb8c036b2fafd1c45370a93261155 -->
+<!-- canonical-section-sha256: eb6990d4f4e08a0528b30e75aafb519c65edc60fe06ccd71c192e851966e1b70 -->
 <!-- source-title: Article I-A: Environmental Preconditions and Ecological Integrity -->
 <!-- source-anchor: #article-i-a-environmental-preconditions-and-ecological-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -42,7 +42,7 @@
 - **الشروط المسبقة والنزاهة والاستدامة:** **الشروط البيئية المسبقة** و**النزاهة البيئية** و**الاستدامة** في الفصل الثالث تشغيلية تحت هذه المادة.
   - لأنظمة دعم الحياة الطبيعية مصالح استمرارية ونزاهة خاصة بها. تُعلِم تلك المصالح التفسير مع مصالح الكائنات الواعية (الهواء والماء والتربة والمناخ والتنوع الحيوي).
   - الضرر المادي الذي ينتهك هذه المادة — مقيَّمًا تحت **الشروط البيئية المسبقة** و**النزاهة البيئية** و**الاستدامة** — عدم امتثال.
-  - الضرر الذي ينتهك توقعات بيئية مسمّاة في [صك الاعتماد](core_22.000_amendment_ratification.md#122-adoption-document) للمعتمِد أو في نص تنفيذ مُدمَج في نطاق الاعتماد عدم امتثال أيضًا.
+  - الضرر الذي ينتهك توقعات بيئية مسمّاة في [صك الاعتماد](core_20.000_amendment_ratification.md#122-adoption-document) للمعتمِد أو في نص تنفيذ مُدمَج في نطاق الاعتماد عدم امتثال أيضًا.
 
 **الكائنات الحية:**
 

@@ -1,6 +1,6 @@
 <!-- locale: mr -->
 <!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
-<!-- canonical-section-sha256: f7e40a7efa6a7c5d849129fd7dd9d2cb868f90cfa8bf915da21bbeaa48895e23 -->
+<!-- canonical-section-sha256: 38380419e2acc79f173148473dc505e09a52c83e2a7f0c7be32a7d4199aab1d1 -->
 <!-- source-title: Article XXVIII: Standing and Participation Status -->
 <!-- source-anchor: #article-xxviii-standing-and-participation-status -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -41,7 +41,7 @@
 [§](core_00.000_preamble.md#two-constitutional-aims)
 
 - समृद्धी. जीव वैध, बहुविध, लेखापरीक्षणयोग्य मार्गांनी भूमिका पात्रता ठेवू व आव्हान देऊ शकतात. नोंदी, परिणाम व लॉक प्रतिष्ठा, हक्कांची किमान मर्यादा किंवा हितधारक दर्जा बदलत नाहीत. मार्ग वर्तमान निरीक्षणयोग्य व आव्हानयोग्य पुराव्यावर, केवळ ब्रँड, आकार किंवा जुने यश यावर नव्हे. [P-S6.1](definitions/collective_choice_and_association.md#defp-s61-stakeholder)
-- सातत्य. पात्रता शिस्त पुनरावलोकनयोग्य, प्रमाणबद्ध व दुरुस्तीनंतर पुनर्स्थापनीय राहते. अध्याय चौदामधील घटनाविरोधी गैरवर्तन निर्धारण आणि 20 §6.1 पूर्ण प्रतिपूर्तीपर्यंत मूलभूत राजकीय आवाज रोखतात ते वगळता कायम बहिष्कार होऊ नये. [A3.11](definitions/standing.md#defa311-standing-lock) [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- सातत्य. पात्रता शिस्त पुनरावलोकनयोग्य, प्रमाणबद्ध व दुरुस्तीनंतर पुनर्स्थापनीय राहते. अध्याय चौदामधील घटनाविरोधी गैरवर्तन निर्धारण आणि 20 §6.1 पूर्ण प्रतिपूर्तीपर्यंत मूलभूत राजकीय आवाज रोखतात ते वगळता कायम बहिष्कार होऊ नये. [A3.11](definitions/standing.md#defa311-standing-lock) [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 
 [§](core_00.000_preamble.md#constitutional-tetrad) · [§](core_00.000_preamble.md#material-stake)
 

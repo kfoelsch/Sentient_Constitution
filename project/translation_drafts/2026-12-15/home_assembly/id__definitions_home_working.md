@@ -747,7 +747,7 @@ Klaster dependen menambahkan kepala sebelum para anggotanya. Kepala tersebut men
 <details>
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
-- Batas minimum pemilik: [Bab Dua Puluh §6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
+- Batas minimum pemilik: [Bab Sembilan belas §6.3](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (19.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
 - Baca bersama:
   - [Pembukaan §3.2 disiplin lapisan tata kelola](../../../../core_00.000_preamble.md#32-governance-layers);
   - [Piagam Sistem](../../../../subcore_03.075_band_continuity_3.md#system-charter),
@@ -796,7 +796,7 @@ Jika cakupan penerapan terpenuhi, klaster ini menyatukan aturan tersebut di dala
 Ini tidak menggantikan:
 
 - [Pilihan Konstitusional Mendasar](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice);
-- equal-weight authorization rules under **[Bab Dua Puluh §6.1 Hak dan Kelayakan](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**; or
+- equal-weight authorization rules under **[Bab Sembilan belas §6.1 Hak dan Kelayakan](../../../../core_18.000_governance.md#61-entitlement-and-eligibility)**; or
 - emergency exception controls under [Emergency Pre-Deliberation Action (Binding Collective Choice)](../../../../subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice).
 
 Jika salah satu persoalan pilihan pemangku kepentingan itu muncul, baca semua anggota klaster bersama dan jangan menganggap satu anggota saja sudah cukup.
@@ -819,7 +819,7 @@ Jika salah satu persoalan pilihan pemangku kepentingan itu muncul, baca semua an
 - [Pilihan Pemangku Kepentingan yang Mengikat — Persyaratan Penyelesaian Keputusan](../../../../subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process);
 - [Representasi dan Batas Bobot Pemangku Kepentingan (Pilihan yang Mengikat)](../../../../subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice);
 - [Catatan Konflik Hak Pemangku Kepentingan (Pilihan yang Mengikat)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
-- [Bab Dua Puluh §6.3 Persyaratan Penyelesaian Keputusan bagi Pilihan Pemangku Kepentingan yang Mengikat](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
+- [Bab Sembilan belas §6.3 Persyaratan Penyelesaian Keputusan bagi Pilihan Pemangku Kepentingan yang Mengikat](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
 
 **Pencegahan pengelakan. Bagiannya meliputi deliberasi, perwakilan, pembobotan, catatan, dan benturan hak. Memeriksa satu bagian ketika bagian lain gagal merupakan ketidakpatuhan. Tidak satu pun contoh berikut cukup untuk menunjukkan kepatuhan**
 
@@ -882,7 +882,7 @@ Lihat **Prinsip Antisegmentasi**.
     - musyawarah semu;
     - peninjauan majemuk yang sekadar menyetujui; atau
     - menutup keberatan atau pembukaan kembali yang sah ketika diwajibkan.
-  - Batas minimum pemilik: [Bab Dua Puluh §6.3 Persyaratan Penyelesaian Keputusan bagi Pilihan Pemangku Kepentingan yang Mengikat](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - Batas minimum pemilik: [Bab Sembilan belas §6.3 Persyaratan Penyelesaian Keputusan bagi Pilihan Pemangku Kepentingan yang Mengikat](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 ---
 
@@ -897,7 +897,7 @@ Lihat **Prinsip Antisegmentasi**.
       - [Ketergantungan](../../../../subcore_03.075_band_continuity_3.md#dependency);
       - **standing**; or
       - faktor serupa.
-      Batas ini **tidak** menggantikan aturan satu orang satu suara [Pilihan Konstitusional Mendasar](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice) aturan. Baca [Pembukaan §3.2 disiplin lapisan tata kelola](../../../../core_00.000_preamble.md#32-governance-layers) untuk menentukan kumpulan aturan yang berlaku (**[Bab Dua Puluh §6.1 Hak dan Kelayakan](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**).
+      Batas ini **tidak** menggantikan aturan satu orang satu suara [Pilihan Konstitusional Mendasar](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice) aturan. Baca [Pembukaan §3.2 disiplin lapisan tata kelola](../../../../core_00.000_preamble.md#32-governance-layers) untuk menentukan kumpulan aturan yang berlaku (**[Bab Sembilan belas §6.1 Hak dan Kelayakan](../../../../core_18.000_governance.md#61-entitlement-and-eligibility)**).
     - **Aturan:** Batasi representasi dan bobot dalam tata kelola yang telah disahkan menurut faktor yang tercantum di sini.
     - **Bukan pembelaan:** Bobot pemangku kepentingan tidak menciptakan wewenang di luar ranah yang disahkan.
   - **Di luar lingkup:**
@@ -919,7 +919,7 @@ Lihat **Prinsip Antisegmentasi**.
     - bobot yang tidak dipublikasikan;
     - dominasi satu faktor tanpa kendali; or
     - ketiadaan keberatan atau validasi ulang ketika peninjauan berkala diwajibkan untuk kelas mekanisme itu.
-  - Batas minimum pemilik: [Bab Dua Puluh §6.3 Persyaratan Penyelesaian Keputusan bagi Pilihan Pemangku Kepentingan yang Mengikat](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - Batas minimum pemilik: [Bab Sembilan belas §6.3 Persyaratan Penyelesaian Keputusan bagi Pilihan Pemangku Kepentingan yang Mengikat](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 ---
 
@@ -962,7 +962,7 @@ Lihat **Prinsip Antisegmentasi**.
   - **Kegagalan utama:**
     - pilihan pemangku kepentingan yang mengikat ditetapkan tanpa uraian tertulis yang jelas tentang penyelesaian konflik hak ketika dampak hak itu material; or
     - unsur Catatan Konflik Hak Pemangku Kepentingan yang diwajibkan tidak ada ketika konflik hak nyata terjadi.
-  - Batas minimum pemilik: [Bab Dua Puluh §6.3 Persyaratan Penyelesaian Keputusan bagi Pilihan Pemangku Kepentingan yang Mengikat](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - Batas minimum pemilik: [Bab Sembilan belas §6.3 Persyaratan Penyelesaian Keputusan bagi Pilihan Pemangku Kepentingan yang Mengikat](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 <!-- ch3-example:end -->
 
 <!-- EN source navigation fallback. -->

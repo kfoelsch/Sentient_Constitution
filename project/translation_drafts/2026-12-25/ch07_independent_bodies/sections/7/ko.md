@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: 9afd6b9242c04da1b47bbc495a89a8182bc279127cc66e6f36f213d09c10ed8d -->
-<!-- canonical-section-sha256: ba05f58cd66dc6f5cb05d53b0a17d17076d50fc0c9a47b0d8795267614dee36b -->
+<!-- canonical-section-sha256: 4991867b13c111786c9c7a8acd70223486b5707db420684131f5444905c7d36c -->
 <!-- source-title: 7. The Bodies This Constitution Creates -->
 <!-- source-anchor: #7-the-bodies-this-constitution-creates -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,5 +13,5 @@
 
 **기관 추가:**
 
-- **모든 채택 주체에 필요한 기관 추가:** [제22장](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity)에 따른 개정으로 여기 항목을 만들고 이 장에 하위 기본법 파일을 붙인다.
+- **모든 채택 주체에 필요한 기관 추가:** [제21장](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity)에 따른 개정으로 여기 항목을 만들고 이 장에 하위 기본법 파일을 붙인다.
 - **한 채택 주체가 자체로 만드는 기관:** 독립기관으로 명명하면 [§3 기관의 독립성 요건](#3-what-makes-a-body-independent)를 따르고 운영 규칙은 채택된 이행 문서가 된다.

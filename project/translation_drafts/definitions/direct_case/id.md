@@ -4,7 +4,7 @@ Status: Draf terjemahan belum ditinjau. Sumber Inggris `definitions/forums_and_r
 
 <details><summary>Jejak</summary>
 
-- Pemilik: [Bab Enam Belas §5.1 Intake](../core_16.000_forum.md#51-intakes); baca bersama [Bab Enam Belas §4.3 Tempat Default](../core_16.000_forum.md#43-default-venue).
+- Pemilik: [Bab Lima belas §5.1 Intake](../core_15.000_forum.md#51-intakes); baca bersama [Bab Lima belas §4.3 Tempat Default](../core_15.000_forum.md#43-default-venue).
 - Baca bersama [Kasus Peninjauan](forums_and_routing.md#defa215-review-case), [Catatan Kasus Forum](forums_and_routing.md#defa25-forum-case-record), [Perutean Berdasarkan Kepentingan Utama](forums_and_routing.md#defa214-primary-stakes-routing), [Yurisdiksi](forums_and_routing.md#defa212-jurisdiction), dan [Kursi Pemrakarsa](governance_architecture.md#defa-s32-initiating-seat).
 </details>
 

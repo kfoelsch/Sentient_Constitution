@@ -1,5 +1,5 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: ea0ca0b79dfa47394eda875aa282c7e9e457e98ac85f36c69b6e38b8ea17ac8c -->
+<!-- source-file-sha256: b490b6dd860c73c0e127655e13b1c8c8f4dbb6d538b1011ab719b62659459dac -->
 <!-- canonical-section-sha256: 33b0d9fec10c5431514207c1a14b846616b02c417068b751d2fe8cdccb4fbd2b -->
 <!-- source-title: 3.1 LEQU Baseline -->
 <!-- source-anchor: #31-lequ-baseline -->

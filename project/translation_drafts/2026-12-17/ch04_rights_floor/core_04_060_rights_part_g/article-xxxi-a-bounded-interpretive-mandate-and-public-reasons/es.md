@@ -1,4 +1,4 @@
-<!-- Locale: es | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: a3507e5686198f85ed2ddb26dbc8a0748609f718825cc9c1faab71f2d397c597 | Source title: Article XXXI-A: Bounded Interpretive Mandate and Public Reasons | Source anchor: #article-xxxi-a-bounded-interpretive-mandate-and-public-reasons | AI-assisted, unreviewed -->
+<!-- Locale: es | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: 49f357d9da328008566df77acc661e6ed4215781038b73023d37157fc77c6a06 | Source title: Article XXXI-A: Bounded Interpretive Mandate and Public Reasons | Source anchor: #article-xxxi-a-bounded-interpretive-mandate-and-public-reasons | AI-assisted, unreviewed -->
 
 #### Artículo XXXI-A: Mandato interpretativo limitado y razones públicas
 
@@ -17,7 +17,7 @@ Este Artículo establece el mandato limitado de los Foros Constitucionales y sus
 - **Mandato limitado:** los foros constitucionales solo pueden emitir determinaciones interpretativas vinculantes sobre un conjunto acotado de temas:
   - alcance constitucional;
   - compatibilidad con el Umbral de Derechos;
-  - si una enmienda propuesta debilita las protecciones fundamentales de esta Constitución (incumplimiento de la Prueba Sustantiva 1), cuestión que se decide después de cerrar el período de comentarios públicos ([Chapter Twenty-One §4](core_21.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity), *Substantive Test 1 — Substantive Non-Regression Validity*; [Chapter Twenty-Two §3.2](core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window), *Proposal, Hearing, and Comment Window*);
+  - si una enmienda propuesta debilita las protecciones fundamentales de esta Constitución (incumplimiento de la Prueba Sustantiva 1), cuestión que se decide después de cerrar el período de comentarios públicos ([Chapter Twenty §4](core_19.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity), *Substantive Test 1 — Substantive Non-Regression Validity*; [Chapter Twenty-One §3.2](core_20.000_amendment_ratification.md#32-proposal-hearing-and-comment-window), *Proposal, Hearing, and Comment Window*);
   - resolución de conflictos conforme a los Capítulos Uno a Catorce, incluidos los Derechos Fundamentales del Capítulo Cuatro.
 - **Límites:** los Foros Constitucionales y sus paneles no deben:
   - asumir un control abierto de las políticas;

@@ -1,6 +1,6 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 80f882366e7af8e54a02dc214412e200f01d8361a2a23592b048faf02b530c82 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: a9141b548310f3d3a1717c259f5b89dfd87f1df34169f0b35e520f1e18589fdf -->
 <!-- source-title: 4.7 Forum Boundary -->
 <!-- source-anchor: #47-forum-boundary -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -14,14 +14,14 @@
 
 यह खंड एक प्रश्न का स्वामी है कि मंच का काम प्रस्थिति अभिलेख तक कैसे पहुँचता है। शृंखला के अन्य चरण यहाँ नामित स्वामियों के हैं और क्रम यह है:
 
-1. विवाद दाखिल होता है और मंच **मंच मामला अभिलेख** रखता है, जो प्रस्थिति अभिलेख नहीं है। स्वामी: [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests); [§4.7.1 मंच मामला अभिलेख](#471-forum-case-record) भी देखें।
+1. विवाद दाखिल होता है और मंच **मंच मामला अभिलेख** रखता है, जो प्रस्थिति अभिलेख नहीं है। स्वामी: [Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests); [§4.7.1 मंच मामला अभिलेख](#471-forum-case-record) भी देखें।
 2. मंच [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) के तहत तथ्य सत्यापित करता है।
 3. सत्यापित निष्कर्ष सत्यापित-निवेश द्वार से गुजरते हैं। स्वामी: [§4.5 सत्यापित-निवेश द्वार](#45-verified-input-gate)।
 4. नामित अभिलेख-खोलने वाला प्राधिकारी, जो मंच हो सकता है, अभिलेख खोलता, अद्यतन या सुधारता है या चुनौती पर गलत अभिलेख अलग रखता है। अभिलेख में क्या है इसका स्वामी [§6.1 न्यूनतम अभिलेख सामग्री](#61-minimum-record-contents) और कौन कार्य कर सकता है इसका [§7 अभिलेख अभिरक्षा और खोलने का अधिकार](#7-record-custody-and-opening-authority) है।
 5. प्रस्थिति अभिलेख केवल सत्यापित तथ्य रखता है और प्रश्न 2 बाद में उन्हें मापता है। स्वामी: [§4.6 चरण सीमा](#46-stage-boundary) और [Subcore 10-D §3 Question 2 — How Good or Bad Was It?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it)।
 6. यदि कोई प्रस्थिति प्रभाव हो तो वह [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) के तहत आता है, जो प्रस्थिति प्रभावों का स्वामी है।
 
-[Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) के तहत मंच परिवार ठोस विवादों की प्रस्थिति प्रक्रिया में यात्रा की **निगरानी** करते हैं। [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) और [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*समयबद्ध समाधान और विलंब-विरोधी तल*) के तहत मंच ये देते हैं:
+[Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) के तहत मंच परिवार ठोस विवादों की प्रस्थिति प्रक्रिया में यात्रा की **निगरानी** करते हैं। [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) और [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*समयबद्ध समाधान और विलंब-विरोधी तल*) के तहत मंच ये देते हैं:
 
 - **चुनौती और समीक्षा:**
   - सुलभ चुनौती;

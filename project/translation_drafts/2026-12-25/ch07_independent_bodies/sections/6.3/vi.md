@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: 9afd6b9242c04da1b47bbc495a89a8182bc279127cc66e6f36f213d09c10ed8d -->
-<!-- canonical-section-sha256: 7220368544a367a3fb7d85066f51511d9185d3effd75543a0925c2ebe80b606d -->
+<!-- canonical-section-sha256: 0f88ed46742ff64c4470c8b143a417e82952a408017989ecdab3ab716c8b3dc4 -->
 <!-- source-title: 6.3 Open Work and Corrections -->
 <!-- source-anchor: #63-open-work-and-corrections -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -9,7 +9,7 @@
 
 *Nói đơn giản, cơ quan công bố căn cứ công việc, sửa lỗi công khai và giữ phiên bản trước để xem, đồng thời hằng năm cho thấy công việc trước đây đứng vững đến đâu.*
 
-Người khác có thể kiểm tra công việc của Cơ quan Độc lập, và sai sót được sửa công khai theo mức sàn dành cho cơ quan công trong [Tiểu lõi 20-A §3.2 Cơ quan Công: Căn cứ Công khai, Phản hồi Công khai và Kết quả Qua thời gian](subcore_20.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record):
+Người khác có thể kiểm tra công việc của Cơ quan Độc lập, và sai sót được sửa công khai theo mức sàn dành cho cơ quan công trong [Tiểu lõi 19-A §3.2 Cơ quan Công: Căn cứ Công khai, Phản hồi Công khai và Kết quả Qua thời gian](subcore_19.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record):
 
 - **Căn cứ, phản hồi và kết quả qua thời gian:**
   - **Công bố cùng căn cứ:** mỗi kết quả, kết luận, xếp hạng hay bản công bố đều kèm chứng cứ, dữ liệu, phương pháp, giả định và mức bất định, theo [§6.1 Xử lý Thông tin và Quyền riêng tư](#61-information-handling-and-privacy). *Giữ kín nhưng vẫn kiểm tra được* trong [§6.1 Xử lý Thông tin và Quyền riêng tư](#61-information-handling-and-privacy) áp dụng cho phần không thể công khai;

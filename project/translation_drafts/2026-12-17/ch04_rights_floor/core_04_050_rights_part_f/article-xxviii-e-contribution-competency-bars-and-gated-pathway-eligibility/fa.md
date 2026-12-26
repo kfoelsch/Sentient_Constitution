@@ -14,7 +14,7 @@
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation)
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)
 - [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
-- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Nineteen §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - [Subcore 10-B](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) · [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) · XXVIII-F
 
 </details>
@@ -43,7 +43,7 @@
 
 اهلیت مشارکت عادی، نقش اعتماد، نظارت، رأی حکمرانی یا مشارکت ذی‌نفعان باید بر قواعد منتشرشده و شواهد کنونی قابل بررسی استوار باشد، نه فقط شهرت، اندازه یا اعتبار گذشته. [§](definitions/community_and_fairness.md#defp-i10-ordinary-participation)
 
-- مشارکت عادی از جمله رأی حکمرانی برای هر کس که قواعد منتشرشده را رعایت کند و قفل فعال نداشته باشد باز است. قواعد از فصل دهم پیروی می‌کنند، پیوسته حسابرسی‌پذیرند و با شواهد کنونی به‌روز می‌شوند. [§6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- مشارکت عادی از جمله رأی حکمرانی برای هر کس که قواعد منتشرشده را رعایت کند و قفل فعال نداشته باشد باز است. قواعد از فصل دهم پیروی می‌کنند، پیوسته حسابرسی‌پذیرند و با شواهد کنونی به‌روز می‌شوند. [§6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - مشارکت‌های تأییدشده طبق 10-B §4 جداگانه به‌عنوان ماهیت مشارکت صرفاً مثبت در محور مشارکت ثبت می‌شوند. می‌توانند مجوز یا نقش اعتماد را پشتیبانی کنند اما آسیب حل‌نشده را پاک، جبران، میانگین‌گیری یا جایگزین نمی‌کنند. نقش محدود در ارزیابی مجدد در XXVIII-F است. [10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) [§](definitions/standing.md#defa34-contribution-nature) [§4.4](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) [XXVIII-F](#article-xxviii-f-violations-and-standing-locks)
 
 برخی نقش‌های اعتماد یا خطر طبق فصل یازدهم §3.2 به مهارت اثبات‌شده نیاز دارند. [§3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)

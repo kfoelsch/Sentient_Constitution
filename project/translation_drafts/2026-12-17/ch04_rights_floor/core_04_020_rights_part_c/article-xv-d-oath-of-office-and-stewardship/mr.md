@@ -1,6 +1,6 @@
 <!-- locale: mr -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: 72b4fbc37d409b71ad4c5cc4a1c57c552956668234e6da7e79e49721d304d43f -->
+<!-- canonical-section-sha256: 90c2e32b68ca06d5ed29a207b5d170df4de81da694edd08d798547565adbd1fa -->
 <!-- source-title: Article XV-D: Oath of Office and Stewardship -->
 <!-- source-anchor: #article-xv-d-oath-of-office-and-stewardship -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">संदर्भ</span></strong></summary>
 
-- [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) · [§19](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [XV](#article-xv-non-capture-and-integrity-of-office) · [19 §4](core_19.000_enforcement.md#4-who-carries-out-binding-orders) · [2 §16.7](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests) · [2 §17.9](core_02.050_governance_incentive_application.md#179-private-primary-roles) · [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [XI-D](#article-xi-d-right-of-silence) · [2 §12.1.5](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)
+- [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) · [§19](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [XV](#article-xv-non-capture-and-integrity-of-office) · [19 §4](core_17.000_enforcement.md#4-who-carries-out-binding-orders) · [2 §16.7](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests) · [2 §17.9](core_02.050_governance_incentive_application.md#179-private-primary-roles) · [19-E §3](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [XI-D](#article-xi-d-right-of-silence) · [2 §12.1.5](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)
 </details>
 
 <details>
@@ -36,7 +36,7 @@
 - भूमिकेतील आचरणाचे वचन आहे, श्रद्धा, मत किंवा ओळख जाहीर करणे नाही.
 - धार्मिक वा श्रद्धेचा आशय नसलेली प्रतिज्ञा आणि अतिरिक्त विधीसाठी स्वतःचे शब्द निवडता येतात.
 - निष्ठा फक्त संविधान व भूमिकेच्या कर्तव्यांना आहे, व्यक्ती, मालक, पक्ष, गट किंवा सरकारला नाही.
-- संविधान किंवा धोरण योग्य असल्याचा विश्वास आवश्यक नाही, टीका, असहमती वा अध्याय 22 नुसार दुरुस्ती प्रस्ताव रोखले जात नाहीत. [22](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity)
+- संविधान किंवा धोरण योग्य असल्याचा विश्वास आवश्यक नाही, टीका, असहमती वा अध्याय 21 नुसार दुरुस्ती प्रस्ताव रोखले जात नाहीत. [22](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity)
 - शपथ नाकारणे म्हणजे पद नाकारणे, अन्य दंड नाही.
 - पालन भूमिकेच्या नियमानुसार आचरणावरून ठरते, श्रद्धेच्या चौकशीने नाही.
 

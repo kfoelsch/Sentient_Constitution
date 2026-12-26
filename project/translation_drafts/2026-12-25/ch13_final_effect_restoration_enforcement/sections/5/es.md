@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: 4a3e6f7c8aaa6fca7f25228f78a1c47eae1da4619e7437e114749a367da0d0ef -->
-<!-- canonical-section-sha256: 5f7a48f2a109234ee9bea0a703bc49fe210b71c649916d08a3b6559bc5726883 -->
+<!-- canonical-section-sha256: 8e3c7a199633cc3cc929ade56d40a7c2f005f576bdcc35f3eca6014ebd00cbf6 -->
 <!-- source-title: 5. Enforcement Realism and Remedy Systems -->
 <!-- source-anchor: #5-enforcement-realism-and-remedy-systems -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -8,7 +8,7 @@
 <a id="5-enforcement-realism-and-remedy-systems"></a>
 ### 5. Realismo de la aplicación y sistemas de reparación
 
-<strong><span style="color: #2563eb;">Implementación:</span></strong> [Sistemas de reparación y capacidad institucional de resarcimiento](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+<strong><span style="color: #2563eb;">Implementación:</span></strong> [Sistemas de reparación y capacidad institucional de resarcimiento](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity).
 
 *En términos sencillos: las consecuencias de situación y la reparación cuentan solo si instituciones reales pueden cumplirlas. Esta sección aplica el principio de [Capítulo Dos §6.1 Corrección y reparación](core_02.000_values_principles.md#61-correction-and-remedy) a esos mecanismos. Las reglas cotidianas de personal, financiación, atrasos y sucesión pertenecen a la capa institucional.*
 
@@ -22,7 +22,7 @@ Las consecuencias de este capítulo solo cuentan si instituciones reales pueden 
   - vigilar el cumplimiento;
   - hacer cumplir salvaguardias; y
   - revisar bloqueos.
-- **Leer con:** **Artículo XVII-B** (*Derecho a Reparación y Remedio*), y [Capítulo Dieciséis](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) para la supervisión de foros.
+- **Leer con:** **Artículo XVII-B** (*Derecho a Reparación y Remedio*), y [Capítulo Quince](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) para la supervisión de foros.
 
 La integración de situación falla si las consecuencias existen solo en papel. Los adoptantes deben mantener capacidad práctica y oportuna para:
 

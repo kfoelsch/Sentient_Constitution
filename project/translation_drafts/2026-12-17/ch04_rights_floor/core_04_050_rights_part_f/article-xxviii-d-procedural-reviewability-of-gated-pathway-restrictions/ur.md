@@ -1,7 +1,7 @@
 <!--
 locale: ur
 source_file_sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5
-source_section_sha256: 2894ce29f6ba1af8559ba2777a3d2e3e457285bc300ee21c3a7fac5dfef4f7ea
+source_section_sha256: 8e5c957801dfd655e8970ccb4c458544ebe6264de6dd3ebe3311b0a4dfca626b
 source_title: Article XXVIII-D: Procedural Reviewability of Gated-Pathway Restrictions
 source_anchor: #article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions
 status: AI-assisted draft; requires human review
@@ -11,7 +11,7 @@ status: AI-assisted draft; requires human review
 <summary><strong><span style="color: #2563eb;">ماخذ</span></strong></summary>
 
 - بالادست اصول: [باب دوم §7 آزادی](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) اور [باب دوم §12.1.5 کم سے کم پابندی، وقت کی حد، اور قابلِ نظرثانی پابندی کا اصول](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)۔
-- ماتحت: [باب گیارہ §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) (*اہلیت کی حدیں اور اجازتیں*)؛ [باب سترہ §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (17.000 §4) (*عبوری تحفظ*)۔
+- ماتحت: [باب گیارہ §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) (*اہلیت کی حدیں اور اجازتیں*)؛ [باب سولہ §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection) (16.000 §4) (*عبوری تحفظ*)۔
 - ساتھ پڑھیں: [آرٹیکل XXVIII-C](#article-xxviii-c-standing-forums-and-record-supervision) (*حیثیت کے فورمز اور ریکارڈ کی نگرانی*)؛ [آرٹیکل XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*تعاون، اہلیت کی حدیں، اور محدود راستے کی اہلیت*)؛ [آرٹیکل XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*خلاف ورزیاں اور حیثیت کے تالے*)؛ **آرٹیکل XXIX-B** (*پابندیوں کی کم از کم سطح*)۔
 +</details>
 +
@@ -32,7 +32,7 @@ status: AI-assisted draft; requires human review
 +
 +- **تصدیق شدہ خلاف ورزی کے بعد حیثیت کا تالا:** خلاف ورزی کی تصدیق کے فیصلے کے بعد [حیثیت کا تالا](definitions/standing.md#defa311-standing-lock) ([آرٹیکل XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*خلاف ورزیاں اور حیثیت کے تالے*));
 +- **غیر تادیبی صلاحیت کی تبدیلی:** دوبارہ جانچ میں ناکامی یا کردار سے متعلق صلاحیت میں تصدیق شدہ تبدیلی کے بعد اہلیتی اجازت محدود یا واپس لینا، جہاں کوئی غلط کام شامل نہ ہو ([آرٹیکل XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*تعاون، اہلیت کی حدیں، اور محدود راستے کی اہلیت*); [باب گیارہ §3.2 اہلیت کی حدیں اور اجازتیں](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances));
-+- **عارضی عبوری تحفظ:** مقدمہ کھلا رہنے کے دوران عارضی حفاظتی حدود، اس سے پہلے کہ کوئی بات تصدیق شدہ ہو ([باب سترہ §4 عبوری تحفظ](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection))؛ کسی نامزد باشعور ہستی کے محدود راستے کے استعمال کے لیے یہ [عبوری روک](definitions/accountability_and_redress.md#defa-s113-interim-hold) ہے، جو [باب سترہ §4 نامزد باشعور ہستی کے راستے پر عبوری روک](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) کے تحت ہوگی۔
++- **عارضی عبوری تحفظ:** مقدمہ کھلا رہنے کے دوران عارضی حفاظتی حدود، اس سے پہلے کہ کوئی بات تصدیق شدہ ہو ([باب سولہ §4 عبوری تحفظ](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection))؛ کسی نامزد باشعور ہستی کے محدود راستے کے استعمال کے لیے یہ [عبوری روک](definitions/accountability_and_redress.md#defa-s113-interim-hold) ہے، جو [باب سولہ §4 نامزد باشعور ہستی کے راستے پر عبوری روک](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) کے تحت ہوگی۔
 +
 +ہر معاملے میں نظام کو [**کم سے کم پابندی، وقت کی حد، اور قابلِ نظرثانی پابندی کا اصول**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) نافذ کرنا ہوگا اور:
 +

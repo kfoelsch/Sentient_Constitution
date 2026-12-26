@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 49f645030920b11f2b721a885aff1d23f1fb3adb6e56fcbc25ca1f2389e8038b -->
-<!-- canonical-section-sha256: 3db473e6600765c097db93deb06e23fcb8497587d12ad4c544cc5e9d9edb75c5 -->
+<!-- source-file-sha256: b0e50d974aad8a2dca24f0a82fd224d9bcecdc653fed7e81e84ce673043bfbe8 -->
+<!-- canonical-section-sha256: 2554df40a87f4e8a6eae4e04967353d200da97cecf724766ab9a3638e807e029 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -35,7 +35,7 @@
   - [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement)은 최종 지위 효과, 복원과 집행을 다룬다.
 - 해당 위반 축 슬롯 7~9 지위 기록은 [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)으로 가며 헌법 반대 위법행위 지정(ACMD)만 결정한다.
   - 사건이 [Subcore 14-A §3 Pattern applications and criteria routing](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity)의 공격 유형에 해당해 보이면 이 파일은 검증된 지위 기록에 따라 존재를 제한 경로에서 배제할지만 결정한다. 제14장은 ACMD를 별도로 결정한다.
-- [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) 포럼은 이 결정을 감독한다. 처리 오류나 중대한 새 사실을 검증한 포럼은 지위 기록을 보류하거나 갱신, 정정, 대체하도록 요구할 수 있다([§3.5 Changes Come Only through Chapter Ten](#35-changes-come-only-through-chapter-ten)).
+- [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) 포럼은 이 결정을 감독한다. 처리 오류나 중대한 새 사실을 검증한 포럼은 지위 기록을 보류하거나 갱신, 정정, 대체하도록 요구할 수 있다([§3.5 Changes Come Only through Chapter Ten](#35-changes-come-only-through-chapter-ten)).
 
 **범위:** 이 파일은 다음 순서로 작동하며 [§4.4 Processing Order](#44-processing-order)이 전체 순서를 정한다.
 

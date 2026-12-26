@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: c187b2c4294d8d54838f726841e9abff7958bc0287c7c4ed449f665aab10ef0e -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: 344cf0d0dc9dd4d4fbb6ad9540f768cd8fe5a2a8f5227c8d5478cb5912c96a08 -->
 <!-- source-title: 4.7.1 Forum Case Record -->
 <!-- source-anchor: #471-forum-case-record -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -9,5 +9,5 @@
 
 ##### 4.7.1 ফোরাম মামলার নথি
 
-খোলা বিরোধে ফোরামের নিজস্ব ফাইল হলো [**forum case record**](definitions/forums_and_routing.md#defa25-forum-case-record), যা [ষোড়শ অধ্যায় §5 ফোরাম মামলা: গ্রহণ, আসন, নথি ও চ্যালেঞ্জ](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)-এ সংজ্ঞায়িত। এটি **অবস্থান নথি নয়**।
+খোলা বিরোধে ফোরামের নিজস্ব ফাইল হলো [**forum case record**](definitions/forums_and_routing.md#defa25-forum-case-record), যা [পঞ্চদশ অধ্যায় §5 ফোরাম মামলা: গ্রহণ, আসন, নথি ও চ্যালেঞ্জ](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)-এ সংজ্ঞায়িত। এটি **অবস্থান নথি নয়**।
 

@@ -1,6 +1,6 @@
 <!-- locale: ur -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 100dbb04de398eb8e959d9ef41ae1e0b1dbd56a4f4158cde908b0b015775ae9e -->
+<!-- canonical-section-sha256: 40ca36cd83f4f7009716cac74ba12afa074b79fcc3e94d0ce5d161b69c017972 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
   - [§6](#6-violation-axis-slot-79-anti-constitutional-designation) (*خلاف ورزی محور کے درجوں 7–9 کا تعین*);
   - [§7](#7-due-process-safeguards-remedy-and-prevention) (*منصفانہ عمل کی ضمانتیں، تلافی اور روک تھام*);
   - [ذیلی متن 14-A §3 نمونوں کا اطلاق اور criteria routing](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity).
-- ساتھ پڑھیں: [باب ایک §8.2 پوری زنجیر کا باہمی ربط](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [ابواب اکیس تا تئیس](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (*تبدیلی کے راستے کا طرز عمل معیارات 1–4 سے متعلق ہو سکتا ہے* (*دانستہ دھوکے کا ارادہ*; *جان بوجھ کر جعل سازی یا دبانا*; *مادی پسپائی کا اثر*; اور *علّی طور پر اہم طرز عمل*)).
+- ساتھ پڑھیں: [باب ایک §8.2 پوری زنجیر کا باہمی ربط](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [ابواب اکیس تا تئیس](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (*تبدیلی کے راستے کا طرز عمل معیارات 1–4 سے متعلق ہو سکتا ہے* (*دانستہ دھوکے کا ارادہ*; *جان بوجھ کر جعل سازی یا دبانا*; *مادی پسپائی کا اثر*; اور *علّی طور پر اہم طرز عمل*)).
 - چار اصولوں کے اجزا: **شرکت**, **نگرانی**, **جواب دہی**, **بروقتی** (بڑے پیمانے پر چار اصولوں پر قبضہ). بنیادی مقاصد: **تسلسل** (بنیادی), **فروغ**.
 </details>
 
@@ -43,11 +43,11 @@
 **کردار:** اس باب کا مقام۔
 
 - یہ تصدیق شدہ حیثیت کے ریکارڈ اور باب دہم کے درجے کو طے شدہ مانتا ہے (**دفعہ 3.1**)۔
-- حتمی ACMD کے بعد [ذیلی باب 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) اعتماد کا لاک اور حتمی حیثیتی اثر لاگو کرتا ہے، [باب بیسویں](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) حکمرانی کی مشروعیت کے نتائج جوڑتا ہے، اور [سولھواں باب](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) مقدمے کی رہنمائی اور فورم کی تصدیق کرتا ہے۔ جہاں حتمی ACMD بنیادی معاملہ ہو وہاں دیانت کا فورم طے شدہ قیادت کرتا ہے۔
+- حتمی ACMD کے بعد [ذیلی باب 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) اعتماد کا لاک اور حتمی حیثیتی اثر لاگو کرتا ہے، [باب انیسویں](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) حکمرانی کی مشروعیت کے نتائج جوڑتا ہے، اور [سولھواں باب](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) مقدمے کی رہنمائی اور فورم کی تصدیق کرتا ہے۔ جہاں حتمی ACMD بنیادی معاملہ ہو وہاں دیانت کا فورم طے شدہ قیادت کرتا ہے۔
 - یہاں تلافی اور روک تھام کے قواعد [باب چہارم](core_04.000_rights_part_a.md#chapter-four-foundational-rights) میں حقوق کی کم از کم حد اور انصاف کے آرٹیکلز کے ساتھ پڑھے جاتے ہیں۔
 
 **باب کا دائرہ:** یہ باب صرف تب استعمال ہوتا ہے جب تصدیق شدہ خلاف ورزی پہلے ہی خلاف ورزی کے محور کے درجے 7، 8 یا 9 میں ہو اور ACM کا مادی طور پر الزام ہو۔ اس میں فیصلہ جاتی ڈھانچہ اور ترتیب (**دفعہ 3**، مکمل ترتیب **دفعہ 4**)، معیارات (**دفعہ 5**)، درجے سے ACMD کا تعلق (**دفعہ 6**) اور منصفانہ عمل کی ضمانتیں اور ACM کی تخصیصات (**دفعہ 7**) شامل ہیں۔ یہ درج ذیل امور دوسروں پر چھوڑتا ہے۔
 
 - اثر کا عددی درجہ اور اس کی پیمائش باب دہم کو؛
 - نام زد نمونے [ذیلی متن 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) کو، جو ہر ایک کو اسی ترتیب میں بھیجتا ہے اور کوئی معیار نہیں بڑھاتا؛ اور
-- آئینی تبدیلی یا اس کے عمل کی صحت [باب اکیسویں](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) اور [باب بائیسویں](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) کو (**دفعہ 3.2**)۔
+- آئینی تبدیلی یا اس کے عمل کی صحت [باب بیسویں](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) اور [باب اکیسویں](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) کو (**دفعہ 3.2**)۔

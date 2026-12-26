@@ -4,9 +4,9 @@ Generated from current English sources and recorded draft coverage. Refresh with
 
 ## At a glance
 
-- Source files: 133 · Complete 30 · Partial 25 · Recheck 0 · No tracked draft 78
-- Current complete draft units: 17290/52478 (32.9%; heading × language); partial 19, stale 1387, invalid 0, missing 33782, other/duplicate 0
-- Files with source or draft reconciliation flags: 21
+- Source files: 133 · Complete 30 · Partial 26 · Recheck 0 · No tracked draft 77
+- Current complete draft units: 17917/52478 (34.1%; heading × language); partial 19, stale 1387, invalid 0, missing 33155, other/duplicate 0
+- Files with source or draft reconciliation flags: 22
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
 
@@ -35,39 +35,39 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 12 · Chapter Twelve: Violation Consequences — Remedy, Correction, And Locks | 4 | 2 | 2 | 0 | 0 | 1596/1767 | 2 |
 | 13 · Chapter Thirteen: Final Standing Effect, Restoration, And Enforcement | 2 | 0 | 2 | 0 | 0 | 361/437 | 2 |
 | 14 · Chapter Fourteen: Anti-Constitutional Misconduct Designation | 2 | 1 | 1 | 0 | 0 | 1292/1311 | 1 |
-| 16 · Chapter Sixteen: Standards, Routing, And Forum Cases | 3 | 2 | 1 | 0 | 0 | 988/1007 | 1 |
-| 17 · Chapter Seventeen: Forum Families, Escalation, Timely Resolution, And Support | 5 | 2 | 3 | 0 | 0 | 1311/1539 | 3 |
-| 18 · Chapter Eighteen: Assemblies | 2 | 2 | 0 | 0 | 0 | 1007/1007 | 0 |
-| 19 · Chapter Nineteen: Enforcement | 8 | 1 | 1 | 0 | 6 | 361/2717 | 0 |
-| 20 · Chapter Twenty: Constitutional Contract, Legitimacy, Authorization, And Stewardship | 8 | 8 | 0 | 0 | 0 | 1786/1786 | 0 |
-| 21 · Chapter Twenty-One: Non-Regression And Substantive Amendment Validity | 2 | 2 | 0 | 0 | 0 | 323/323 | 0 |
-| 22 · Chapter Twenty-Two: Amendment, Ratification, And Procedural Validity | 1 | 0 | 0 | 0 | 1 | 0/646 | 0 |
-| 23 · Chapter Twenty-Three: Expansion, Supremacy, And External Legal Orders | 1 | 0 | 0 | 0 | 1 | 0/285 | 0 |
-| 24 · Chapter Twenty-Four: Incorporation Bridge | 1 | 0 | 0 | 0 | 1 | 0/266 | 0 |
+| 15 · Chapter Fifteen: Standards, Routing, And Forum Cases | 3 | 2 | 1 | 0 | 0 | 988/1007 | 1 |
+| 16 · Chapter Sixteen: Forum Families, Escalation, Timely Resolution, And Support | 5 | 2 | 3 | 0 | 0 | 1311/1539 | 3 |
+| 17 · Chapter Seventeen: Assemblies | 2 | 2 | 0 | 0 | 0 | 1007/1007 | 0 |
+| 18 · Chapter Eighteen: Enforcement | 8 | 1 | 1 | 0 | 6 | 361/2717 | 0 |
+| 19 · Chapter Nineteen: Constitutional Contract, Legitimacy, Authorization, And Stewardship | 8 | 8 | 0 | 0 | 0 | 1786/1786 | 0 |
+| 20 · Chapter Twenty: Non-Regression And Substantive Amendment Validity | 2 | 1 | 1 | 0 | 0 | 304/323 | 1 |
+| 21 · Chapter Twenty-One: Amendment, Ratification, And Procedural Validity | 1 | 1 | 0 | 0 | 0 | 646/646 | 0 |
+| 22 · Chapter Twenty-Two: Expansion, Supremacy, And External Legal Orders | 1 | 0 | 0 | 0 | 1 | 0/285 | 0 |
+| 23 · Chapter Twenty-Three: Incorporation Bridge | 1 | 0 | 0 | 0 | 1 | 0/266 | 0 |
 
 ## Languages
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 910 | 1 | 73 | 1778 | 0 |
-| Bengali (bn) | 910 | 1 | 73 | 1778 | 0 |
-| Spanish (es) | 910 | 1 | 73 | 1778 | 0 |
-| Persian (fa) | 910 | 1 | 73 | 1778 | 0 |
-| French (fr) | 910 | 1 | 73 | 1778 | 0 |
-| Hindi (hi) | 910 | 1 | 73 | 1778 | 0 |
-| Indonesian (id) | 910 | 1 | 73 | 1778 | 0 |
-| Japanese (ja) | 910 | 1 | 73 | 1778 | 0 |
-| Korean (ko) | 910 | 1 | 73 | 1778 | 0 |
-| Marathi (mr) | 910 | 1 | 73 | 1778 | 0 |
-| Portuguese (pt) | 910 | 1 | 73 | 1778 | 0 |
-| Russian (ru) | 910 | 1 | 73 | 1778 | 0 |
-| Tamil (ta) | 910 | 1 | 73 | 1778 | 0 |
-| Telugu (te) | 910 | 1 | 73 | 1778 | 0 |
-| Thai (th) | 910 | 1 | 73 | 1778 | 0 |
-| Turkish (tr) | 910 | 1 | 73 | 1778 | 0 |
-| Urdu (ur) | 910 | 1 | 73 | 1778 | 0 |
-| Vietnamese (vi) | 910 | 1 | 73 | 1778 | 0 |
-| Chinese (zh) | 910 | 1 | 73 | 1778 | 0 |
+| Arabic (ar) | 943 | 1 | 73 | 1745 | 0 |
+| Bengali (bn) | 943 | 1 | 73 | 1745 | 0 |
+| Spanish (es) | 943 | 1 | 73 | 1745 | 0 |
+| Persian (fa) | 943 | 1 | 73 | 1745 | 0 |
+| French (fr) | 943 | 1 | 73 | 1745 | 0 |
+| Hindi (hi) | 943 | 1 | 73 | 1745 | 0 |
+| Indonesian (id) | 943 | 1 | 73 | 1745 | 0 |
+| Japanese (ja) | 943 | 1 | 73 | 1745 | 0 |
+| Korean (ko) | 943 | 1 | 73 | 1745 | 0 |
+| Marathi (mr) | 943 | 1 | 73 | 1745 | 0 |
+| Portuguese (pt) | 943 | 1 | 73 | 1745 | 0 |
+| Russian (ru) | 943 | 1 | 73 | 1745 | 0 |
+| Tamil (ta) | 943 | 1 | 73 | 1745 | 0 |
+| Telugu (te) | 943 | 1 | 73 | 1745 | 0 |
+| Thai (th) | 943 | 1 | 73 | 1745 | 0 |
+| Turkish (tr) | 943 | 1 | 73 | 1745 | 0 |
+| Urdu (ur) | 943 | 1 | 73 | 1745 | 0 |
+| Vietnamese (vi) | 943 | 1 | 73 | 1745 | 0 |
+| Chinese (zh) | 943 | 1 | 73 | 1745 | 0 |
 
 ## Published translations and review
 
@@ -288,96 +288,96 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 </details>
 
-<details><summary>Chapter 16 · Chapter Sixteen: Standards, Routing, And Forum Cases · 3 source files</summary>
+<details><summary>Chapter 15 · Chapter Fifteen: Standards, Routing, And Forum Cases · 3 source files</summary>
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER SIXTEEN: STANDARDS, ROUTING, AND FORUM CASES](../../core_16.000_forum.md) | complete | 646/646 | [coverage](2026-12-26/ch16_forum_standards_routing_cases/coverage.json) |
-| [SUBCORE 16-A: FORUM INTAKE AND DEFAULT VENUE](../../subcore_16.010_forum_intake_default_venue.md) | partial · pin changed | 152/171 | [coverage](2026-12-26/ch16a_forum_intake_default_venue/coverage.json) |
-| [SUBCORE 16-B: FORUM CASE SEATS AND CONTEST ROUTING](../../subcore_16.020_forum_case_seats_contest_routing.md) | complete | 190/190 | [coverage](2026-12-26/ch16b_forum_case_seats_contest_routing/coverage.json) |
+| [CHAPTER FIFTEEN: STANDARDS, ROUTING, AND FORUM CASES](../../core_15.000_forum.md) | complete | 646/646 | [coverage](2026-12-26/ch15_forum_standards_routing_cases/coverage.json) |
+| [SUBCORE 15-A: FORUM INTAKE AND DEFAULT VENUE](../../subcore_15.010_forum_intake_default_venue.md) | partial · pin changed | 152/171 | [coverage](2026-12-26/ch15a_forum_intake_default_venue/coverage.json) |
+| [SUBCORE 15-B: FORUM CASE SEATS AND CONTEST ROUTING](../../subcore_15.020_forum_case_seats_contest_routing.md) | complete | 190/190 | [coverage](2026-12-26/ch15b_forum_case_seats_contest_routing/coverage.json) |
 
 </details>
 
-<details><summary>Chapter 17 · Chapter Seventeen: Forum Families, Escalation, Timely Resolution, And Support · 5 source files</summary>
+<details><summary>Chapter 16 · Chapter Sixteen: Forum Families, Escalation, Timely Resolution, And Support · 5 source files</summary>
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT](../../core_17.000_forum_families_escalation_timeliness_support.md) | partial · pin changed | 722/912 | [coverage](2026-12-26/ch17_forum_families_escalation_timeliness_support/coverage.json) |
-| [SUBCORE 17-A: SHARED TECHNICAL STANDARDS](../../subcore_17.010_shared_technical_standards.md) | complete | 133/133 | [coverage](2026-12-26/ch17a_shared_technical_standards/coverage.json) |
-| [SUBCORE 17-B: STAGE TARGETS AND OUTER BOUNDS](../../subcore_17.020_stage_targets_outer_bounds.md) | partial · pin changed | 95/114 | [coverage](2026-12-26/ch17b_stage_targets_outer_bounds/coverage.json) |
-| [SUBCORE 17-C: FORUM CONTINUITY](../../subcore_17.030_forum_continuity.md) | complete | 266/266 | [coverage](2026-12-26/ch17c_forum_continuity/coverage.json) |
-| [SUBCORE 17-D: FORUM RECORD RETENTION AND CUSTODY](../../subcore_17.040_forum_record_retention_custody.md) | partial · pin changed | 95/114 | [coverage](2026-12-26/ch17d_forum_record_retention_custody/coverage.json) |
+| [CHAPTER SIXTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT](../../core_16.000_forum_families_escalation_timeliness_support.md) | partial · pin changed | 722/912 | [coverage](2026-12-26/ch16_forum_families_escalation_timeliness_support/coverage.json) |
+| [SUBCORE 16-A: SHARED TECHNICAL STANDARDS](../../subcore_16.010_shared_technical_standards.md) | complete | 133/133 | [coverage](2026-12-26/ch16a_shared_technical_standards/coverage.json) |
+| [SUBCORE 16-B: STAGE TARGETS AND OUTER BOUNDS](../../subcore_16.020_stage_targets_outer_bounds.md) | partial · pin changed | 95/114 | [coverage](2026-12-26/ch16b_stage_targets_outer_bounds/coverage.json) |
+| [SUBCORE 16-C: FORUM CONTINUITY](../../subcore_16.030_forum_continuity.md) | complete | 266/266 | [coverage](2026-12-26/ch16c_forum_continuity/coverage.json) |
+| [SUBCORE 16-D: FORUM RECORD RETENTION AND CUSTODY](../../subcore_16.040_forum_record_retention_custody.md) | partial · pin changed | 95/114 | [coverage](2026-12-26/ch16d_forum_record_retention_custody/coverage.json) |
 
 </details>
 
-<details><summary>Chapter 18 · Chapter Eighteen: Assemblies · 2 source files</summary>
+<details><summary>Chapter 17 · Chapter Seventeen: Assemblies · 2 source files</summary>
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER EIGHTEEN: ASSEMBLIES](../../core_18.000_assemblies.md) | complete | 532/532 | [coverage](2026-12-26/ch18_assemblies/coverage.json) |
-| [SUBCORE 18-A: TAXATION](../../subcore_18.010_taxation.md) | complete | 475/475 | [coverage](2026-12-26/ch18a_taxation/coverage.json) |
+| [CHAPTER SEVENTEEN: ASSEMBLIES](../../core_17.000_assemblies.md) | complete | 532/532 | [coverage](2026-12-26/ch17_assemblies/coverage.json) |
+| [SUBCORE 17-A: TAXATION](../../subcore_17.010_taxation.md) | complete | 475/475 | [coverage](2026-12-26/ch17a_taxation/coverage.json) |
 
 </details>
 
-<details><summary>Chapter 19 · Chapter Nineteen: Enforcement · 8 source files</summary>
+<details><summary>Chapter 18 · Chapter Eighteen: Enforcement · 8 source files</summary>
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER NINETEEN: ENFORCEMENT](../../core_19.000_enforcement.md) | complete | 247/247 | [coverage](2026-12-26/ch19_enforcement/coverage.json) |
-| [SUBCORE 19-A: SPECIAL ENFORCEMENT](../../subcore_19.010_special_enforcement.md) | partial | 114/437 | [coverage](2026-12-26/ch19a_special_enforcement/coverage.json) |
-| [SUBCORE 19-B: SPECIAL ENFORCEMENT PROCEDURE](../../subcore_19.020_special_enforcement_procedure.md) | untracked | 0/399 | — |
-| [SUBCORE 19-C: DOMESTIC VIOLENCE AND COERCIVE CONTROL](../../subcore_19.030_domestic_violence_and_coercive_control.md) | untracked | 0/342 | — |
-| [SUBCORE 19-D: SAFEGUARDS FOR THOSE AT RISK OF VIOLENCE AND SURVIVORS](../../subcore_19.040_violence_risk_and_survivor_safeguards.md) | untracked | 0/285 | — |
-| [SUBCORE 19-E: TRAUMA-INFORMED PARTICIPATION, SAFE CONTACT, AND DATA PROTECTION](../../subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md) | untracked | 0/247 | — |
-| [SUBCORE 19-F: EXCEPTIONAL POWERS OVERSIGHT](../../subcore_19.060_exceptional_powers_oversight.md) | untracked | 0/513 | — |
-| [SUBCORE 19-G: DEFENSE](../../subcore_19.070_defense.md) | untracked | 0/247 | — |
+| [CHAPTER EIGHTEEN: ENFORCEMENT](../../core_18.000_enforcement.md) | complete | 247/247 | [coverage](2026-12-26/ch18_enforcement/coverage.json) |
+| [SUBCORE 18-A: SPECIAL ENFORCEMENT](../../subcore_18.010_special_enforcement.md) | partial | 114/437 | [coverage](2026-12-26/ch18a_special_enforcement/coverage.json) |
+| [SUBCORE 18-B: SPECIAL ENFORCEMENT PROCEDURE](../../subcore_18.020_special_enforcement_procedure.md) | untracked | 0/399 | — |
+| [SUBCORE 18-C: DOMESTIC VIOLENCE AND COERCIVE CONTROL](../../subcore_18.030_domestic_violence_and_coercive_control.md) | untracked | 0/342 | — |
+| [SUBCORE 18-D: SAFEGUARDS FOR THOSE AT RISK OF VIOLENCE AND SURVIVORS](../../subcore_18.040_violence_risk_and_survivor_safeguards.md) | untracked | 0/285 | — |
+| [SUBCORE 18-E: TRAUMA-INFORMED PARTICIPATION, SAFE CONTACT, AND DATA PROTECTION](../../subcore_18.050_trauma_informed_participation_safe_contact_and_data_protection.md) | untracked | 0/247 | — |
+| [SUBCORE 18-F: EXCEPTIONAL POWERS OVERSIGHT](../../subcore_18.060_exceptional_powers_oversight.md) | untracked | 0/513 | — |
+| [SUBCORE 18-G: DEFENSE](../../subcore_18.070_defense.md) | untracked | 0/247 | — |
 
 </details>
 
-<details><summary>Chapter 20 · Chapter Twenty: Constitutional Contract, Legitimacy, Authorization, And Stewardship · 8 source files</summary>
+<details><summary>Chapter 19 · Chapter Nineteen: Constitutional Contract, Legitimacy, Authorization, And Stewardship · 8 source files</summary>
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER TWENTY: CONSTITUTIONAL CONTRACT, LEGITIMACY, AUTHORIZATION, AND STEWARDSHIP](../../core_20.000_governance.md) | complete | 627/627 | [coverage](2026-12-26/ch20_governance/coverage.json) |
-| [SUBCORE 20-A: GOVERNANCE DISCLOSURE](../../subcore_20.010_governance_disclosure.md) | complete | 114/114 | [coverage](2026-12-26/ch20a_governance_disclosure/coverage.json) |
-| [SUBCORE 20-B: SELECTION FUNDING](../../subcore_20.020_selection_funding.md) | complete | 171/171 | [coverage](2026-12-26/ch20b_selection_funding/coverage.json) |
-| [SUBCORE 20-C: VOTING ENTITLEMENT](../../subcore_20.030_voting_entitlement.md) | complete | 209/209 | [coverage](2026-12-26/ch20c_voting_entitlement/coverage.json) |
-| [SUBCORE 20-D: SORTITION INTEGRITY](../../subcore_20.040_sortition_integrity.md) | complete | 133/133 | [coverage](2026-12-26/ch20d_sortition_integrity/coverage.json) |
-| [SUBCORE 20-E: ROLE HOLDERS AND INTERPRETIVE BODIES](../../subcore_20.050_role_holders_interpretive_bodies.md) | complete | 114/114 | [coverage](2026-12-26/ch20e_role_holders_interpretive_bodies/coverage.json) |
-| [SUBCORE 20-F: BINDING COLLECTIVE CHOICE](../../subcore_20.060_binding_collective_choice.md) | complete | 133/133 | [coverage](2026-12-26/ch20f_binding_collective_choice/coverage.json) |
-| [SUBCORE 20-G: PUBLIC FUNCTION HANDOVER](../../subcore_20.070_public_function_handover.md) | complete | 285/285 | [coverage](2026-12-26/ch20g_public_function_handover/coverage.json) |
+| [CHAPTER NINETEEN: CONSTITUTIONAL CONTRACT, LEGITIMACY, AUTHORIZATION, AND STEWARDSHIP](../../core_19.000_governance.md) | complete | 627/627 | [coverage](2026-12-26/ch19_governance/coverage.json) |
+| [SUBCORE 19-A: GOVERNANCE DISCLOSURE](../../subcore_19.010_governance_disclosure.md) | complete | 114/114 | [coverage](2026-12-26/ch19a_governance_disclosure/coverage.json) |
+| [SUBCORE 19-B: SELECTION FUNDING](../../subcore_19.020_selection_funding.md) | complete | 171/171 | [coverage](2026-12-26/ch19b_selection_funding/coverage.json) |
+| [SUBCORE 19-C: VOTING ENTITLEMENT](../../subcore_19.030_voting_entitlement.md) | complete | 209/209 | [coverage](2026-12-26/ch19c_voting_entitlement/coverage.json) |
+| [SUBCORE 19-D: SORTITION INTEGRITY](../../subcore_19.040_sortition_integrity.md) | complete | 133/133 | [coverage](2026-12-26/ch19d_sortition_integrity/coverage.json) |
+| [SUBCORE 19-E: ROLE HOLDERS AND INTERPRETIVE BODIES](../../subcore_19.050_role_holders_interpretive_bodies.md) | complete | 114/114 | [coverage](2026-12-26/ch19e_role_holders_interpretive_bodies/coverage.json) |
+| [SUBCORE 19-F: BINDING COLLECTIVE CHOICE](../../subcore_19.060_binding_collective_choice.md) | complete | 133/133 | [coverage](2026-12-26/ch19f_binding_collective_choice/coverage.json) |
+| [SUBCORE 19-G: PUBLIC FUNCTION HANDOVER](../../subcore_19.070_public_function_handover.md) | complete | 285/285 | [coverage](2026-12-26/ch19g_public_function_handover/coverage.json) |
 
 </details>
 
-<details><summary>Chapter 21 · Chapter Twenty-One: Non-Regression And Substantive Amendment Validity · 2 source files</summary>
+<details><summary>Chapter 20 · Chapter Twenty: Non-Regression And Substantive Amendment Validity · 2 source files</summary>
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER TWENTY-ONE: NON-REGRESSION AND SUBSTANTIVE AMENDMENT VALIDITY](../../core_21.000_non_regression.md) | complete | 152/152 | [coverage](2026-12-26/ch21_non_regression/coverage.json) |
-| [SUBCORE 21-A: NON-REGRESSION DETERMINATIONS](../../subcore_21.010_non_regression_determinations.md) | complete | 171/171 | [coverage](2026-12-26/ch21a_non_regression_determinations/coverage.json) |
+| [CHAPTER TWENTY: NON-REGRESSION AND SUBSTANTIVE AMENDMENT VALIDITY](../../core_20.000_non_regression.md) | complete | 152/152 | [coverage](2026-12-26/ch20_non_regression/coverage.json) |
+| [SUBCORE 20-A: NON-REGRESSION DETERMINATIONS](../../subcore_20.010_non_regression_determinations.md) | partial · 1 unmatched headings | 152/171 | [coverage](2026-12-26/ch20a_non_regression_determinations/coverage.json) |
 
 </details>
 
-<details><summary>Chapter 22 · Chapter Twenty-Two: Amendment, Ratification, And Procedural Validity · 1 source files</summary>
+<details><summary>Chapter 21 · Chapter Twenty-One: Amendment, Ratification, And Procedural Validity · 1 source files</summary>
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER TWENTY-TWO: AMENDMENT, RATIFICATION, AND PROCEDURAL VALIDITY](../../core_22.000_amendment_ratification.md) | untracked | 0/646 | — |
+| [CHAPTER TWENTY-ONE: AMENDMENT, RATIFICATION, AND PROCEDURAL VALIDITY](../../core_21.000_amendment_ratification.md) | complete | 646/646 | [coverage](2026-12-26/ch21_amendment_ratification/coverage.json) |
 
 </details>
 
-<details><summary>Chapter 23 · Chapter Twenty-Three: Expansion, Supremacy, And External Legal Orders · 1 source files</summary>
+<details><summary>Chapter 22 · Chapter Twenty-Two: Expansion, Supremacy, And External Legal Orders · 1 source files</summary>
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER TWENTY-THREE: EXPANSION, SUPREMACY, AND EXTERNAL LEGAL ORDERS](../../core_23.000_expansion_supremacy.md) | untracked | 0/285 | — |
+| [CHAPTER TWENTY-TWO: EXPANSION, SUPREMACY, AND EXTERNAL LEGAL ORDERS](../../core_22.000_expansion_supremacy.md) | untracked | 0/285 | — |
 
 </details>
 
-<details><summary>Chapter 24 · Chapter Twenty-Four: Incorporation Bridge · 1 source files</summary>
+<details><summary>Chapter 23 · Chapter Twenty-Three: Incorporation Bridge · 1 source files</summary>
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER TWENTY-FOUR: INCORPORATION BRIDGE](../../core_24.000_incorporation.md) | untracked | 0/266 | — |
+| [CHAPTER TWENTY-THREE: INCORPORATION BRIDGE](../../core_23.000_incorporation.md) | untracked | 0/266 | — |
 
 </details>

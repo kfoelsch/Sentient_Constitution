@@ -1,6 +1,6 @@
 <!-- locale: ur -->
 <!-- source-file-sha256: 3a256a1039d7152d7e9a5b13341424b4338407bf67b32913c839dfc6b5ac737f -->
-<!-- canonical-section-sha256: 95d86e5a6a2f10358bcd523bf5e54cf856546ca4613644238ea725afa3f97fd9 -->
+<!-- canonical-section-sha256: e933fedf65c401a588551424fd26cb2032e4c158648ed4b0000183e1b28b8f45 -->
 <!-- source-title: 4.5 Effects of Denial and Revocation for an Institution -->
 <!-- source-anchor: #45-effects-of-denial-and-revocation-for-an-institution -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,7 +28,7 @@
 
      صرف وہ فورم کسی معطلی، نگران انتظام، ساختی علیحدگی یا تحلیل کا فیصلہ کرتا ہے۔ یہ فائل ان میں سے کچھ پیدا نہیں کرتی۔
    - **نامزد صاحبِ احساس ہستی پر اختیار رکھنے والے فورم کو:** اگر تصدیقی نتیجہ غیر مستند عہدے دار یا خلاف ورزی کے لیے کسی ہستی کے ادارے کے استعمال پر مبنی ہو تو قائد فورم حقائق اس ہستی پر اختیار رکھنے والے فورم کو بھی بھیجتا ہے۔
-   - **قفل یا عبوری روک کو:** خلاف ورزی کے تصدیق شدہ نتیجے پر معاملہ [باب 12 §4.5 خصوصی قفل](core_12.000_violation_consequences.md#45-special-locks) کے تحت ادارہ جاتی اختیار کی حیثیت کے قفل کو جاتا ہے۔ اگر ادارہ جاتی معاملہ صرف [عارضی روک](definitions/accountability_and_redress.md#defa-s113-interim-hold) کی وجوہ پوری کرے تو [باب 17 §4 نامزد صاحبِ احساس ہستی کے راستے پر عارضی روک](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) کا طریقہ استعمال کریں۔ روک اس صاحبِ احساس ہستی کے اختیار پر ہے، ادارے پر کبھی نہیں۔
+   - **قفل یا عبوری روک کو:** خلاف ورزی کے تصدیق شدہ نتیجے پر معاملہ [باب 12 §4.5 خصوصی قفل](core_12.000_violation_consequences.md#45-special-locks) کے تحت ادارہ جاتی اختیار کی حیثیت کے قفل کو جاتا ہے۔ اگر ادارہ جاتی معاملہ صرف [عارضی روک](definitions/accountability_and_redress.md#defa-s113-interim-hold) کی وجوہ پوری کرے تو [باب 16 §4 نامزد صاحبِ احساس ہستی کے راستے پر عارضی روک](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) کا طریقہ استعمال کریں۔ روک اس صاحبِ احساس ہستی کے اختیار پر ہے، ادارے پر کبھی نہیں۔
 6. **کیفیت:** صرف [ذیلی باب 9-F §6 حیثیت سے تعلق](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing) کے ذریعے۔ یہ پہلی توثیق کے انکار پر بھی لاگو ہوتا ہے: اس کے پس پشت نتائج [ذیلی باب 9-F §6.2 توثیق کا ہر نتیجہ](subcore_09.060_institutional_alignment_certification_records_recertification.md#62-every-certification-outcome) کے تحت معلومات فراہم کر سکتے ہیں، دوسرے ہر نتیجے جیسی شرائط پر۔
 
 غیر تصدیق شدہ ادارہ وجود رکھ سکتا ہے، اپنا منشور شائع کر سکتا ہے، کام کر سکتا ہے اور ذیلی بنیادی حصہ 8-D §4.4.5 (*مستقل پابندی نہیں*) کی شرائط پر دوبارہ درخواست دے سکتا ہے۔ دوبارہ توثیق سے منظوری تک وہ نیا مادی اختیار استعمال نہیں کر سکتا ([ذیلی باب 9-F §4.2.2 نئے مادی اختیار کی دوبارہ توثیق](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority))۔

@@ -1,5 +1,5 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
 <!-- canonical-section-sha256: 9bdf25b02070876e0cf1f5f820f0afa61c3a7ee4e732303d08041cc00224b587 -->
 <!-- source-title: Article XXXIII-A: Phased Adoption and Rights-Floor Continuity -->
 <!-- source-anchor: #article-xxxiii-a-phased-adoption-and-rights-floor-continuity -->
@@ -45,4 +45,4 @@
 - 阶段推进必须基于已记录的公开标准达成情况，包括该阶段的权利底线达成和执法准备里程碑，并由经核验的台账数据证明，不能仅凭声明。单靠时间经过、便利或政治压力不得作为依据。必须公布标准、达成证据和关口决定；受影响的利益相关方可在标准采纳前发表评论并质疑决定。
 - 标准内容、责任方指派和核验材料由CI-4.275与CS-4.350 §3规定。 · [CI-4.275 采纳过渡治理与制度演进](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) · [CS-4.350 §3 采纳过渡宪法与迁移治理](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-3-gate-criteria-and-advancement-rules)
 
-自采纳文件生效之日起，采纳方须维护、公布并更新采纳过渡记录。记录包括计划、各关口的标准、结果和证据、权利底线达成台账、责任人、临时权限和所需退出路径。论坛权限分配、记录保管人、把关者核查的办公室联系人及授予的信任等级须标为临时，直至章程确认或替换。章程公布前不得通过最终关口，稳态阶段不得开始。开始时须将记录连同完整历史关闭归档，不得删除或隐匿任何条目。临时条目不得呈现为已确定。 · [采纳过渡记录](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) · [采纳章程](definitions/adoption_and_transition.md#defc-i1-adoption-charter) · [Chapter Twenty-Two §12.4 Adoption Transition Record and Adoption Charter](core_22.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter)
+自采纳文件生效之日起，采纳方须维护、公布并更新采纳过渡记录。记录包括计划、各关口的标准、结果和证据、权利底线达成台账、责任人、临时权限和所需退出路径。论坛权限分配、记录保管人、把关者核查的办公室联系人及授予的信任等级须标为临时，直至章程确认或替换。章程公布前不得通过最终关口，稳态阶段不得开始。开始时须将记录连同完整历史关闭归档，不得删除或隐匿任何条目。临时条目不得呈现为已确定。 · [采纳过渡记录](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) · [采纳章程](definitions/adoption_and_transition.md#defc-i1-adoption-charter) · [Chapter Twenty-One §12.4 Adoption Transition Record and Adoption Charter](core_20.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter)

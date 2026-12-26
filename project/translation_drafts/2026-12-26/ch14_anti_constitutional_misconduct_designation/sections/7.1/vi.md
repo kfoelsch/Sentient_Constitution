@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: ea8ece1767e340f73e1c0ef118f255fb8cc84da05336960cc1ea026f4a78c029 -->
+<!-- canonical-section-sha256: d2d112f1113a779d20c101ccbc272e575128ea79484f08f313d16e4df71adedc -->
 <!-- source-title: 7.1 Remedy and Correction (Anti-Constitutional) -->
 <!-- source-anchor: #71-remedy-and-correction-anti-constitutional -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@
   - [§7.2](#72-prevention--anti-constitutional-locks) (*Phòng ngừa — khóa phản hiến pháp*);
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*Biểu đạt trách nhiệm giải trình công khai tự nguyện (phản hiến pháp)*);
   - [Tiểu lõi 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) tích hợp hiệu lực và khóa địa vị;
-  - [Chương Mười sáu](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000)Định tuyến và chứng nhận diễn đàn.
+  - [Chương Mười lăm](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000)Định tuyến và chứng nhận diễn đàn.
 - Đọc cùng:
   - [Chương Mười Hai §3.1](core_12.000_violation_consequences.md#31-remedy-and-correction) (12.000 §3.1)(*Khắc phục và sửa chữa*);
   - [Điều XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*Mục tiêu và Phạm vi Công lý*);
@@ -41,7 +41,7 @@ Sau xác định cuối cùng theo **mục 6** khi các bảo đảm **mục 7**
 
 - **Toàn bộ sự việc thống nhất:** Hồ sơ khắc phục bao gồm toàn bộ **sự việc thống nhất** ([§5.1 Sự việc thống nhất](#51-unified-incident)), kể cả tổn hại đến các lộ trình phản đối, tham gia và khắc phục hiến định.
 - **Quản trị, hồ sơ và quyết định bị vấy nhiễm:** Với mỗi hành vi, hệ thống, hồ sơ hoặc quyết định quản trị bị hành vi ACMD làm sai lệch, phương án xử lý phải nêu việc sửa, làm lại, hủy hay tiếp tục giám sát và lý do.
-  - Việc một thay đổi hiến định có hiệu lực hay không được quyết định theo [Chương Hai Mươi Mốt](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) và [Chương Hai Mươi Hai](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity).
+  - Việc một thay đổi hiến định có hiệu lực hay không được quyết định theo [Chương Hai mươi](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) và [Chương Hai mươi mốt](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity).
   - Việc sửa chữa cấu trúc này cũng là điều kiện khôi phục của **Khóa Lòng tin Phản hiến pháp** ([Chương Mười Hai §4.5.5 Khóa lòng tin phản hiến pháp](core_12.000_violation_consequences.md#455-anti-constitutional-trust-lock)).
 - **Nghĩa vụ tích hợp hậu quả:** Đưa mọi hậu quả áp dụng — phạt tù, hiệu lực địa vị, chế tài, giải thể thể chế, hủy thay đổi hiến định trái luật, sửa chữa cấu trúc và những gì phải trả cho bên bị hại — vào một gói có thể xem xét. Không phân tán chúng vào các Hồ sơ Địa vị riêng lẻ không ai có thể kiểm tra cùng nhau.
-- **Ranh giới:** Mục này không chuyển hoạt động diễn đàn, giải thể thể chế, thiết kế cơ quan khắc phục hay mẫu triển khai vào Chương Mười Bốn. Chúng vẫn thuộc [Chương Mười sáu](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) và các văn bản được đưa vào về diễn đàn, hệ thống, thể chế và cấu trúc chung, theo Sàn Quyền của Chương Bốn.
+- **Ranh giới:** Mục này không chuyển hoạt động diễn đàn, giải thể thể chế, thiết kế cơ quan khắc phục hay mẫu triển khai vào Chương Mười Bốn. Chúng vẫn thuộc [Chương Mười lăm](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) và các văn bản được đưa vào về diễn đàn, hệ thống, thể chế và cấu trúc chung, theo Sàn Quyền của Chương Bốn.

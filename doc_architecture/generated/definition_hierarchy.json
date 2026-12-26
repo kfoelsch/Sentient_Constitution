@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:21:54+00:00",
+  "generated_at": "2026-12-26T18:13:08+00:00",
   "source": "ai_corpus/indexes/definition_registry.json",
   "overrides": "tools/architecture/hierarchy_overrides.json",
   "entry_count": 351,
@@ -313,7 +313,7 @@
       "term": "Authority Stack and Internal Hierarchy",
       "canonical_file": "definitions/corpus_and_authority.md",
       "anchor": "#authority-stack",
-      "line_start": 302,
+      "line_start": 308,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Integrative",
       "primary_aim": "Flourishing",
@@ -987,15 +987,16 @@
       "term": "Constitutional Constraint",
       "canonical_file": "definitions/corpus_and_authority.md",
       "anchor": "#constitutional-constraint",
-      "line_start": 439,
+      "line_start": 448,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Integrative",
-      "primary_aim": "cross-cutting",
+      "primary_aim": "Flourishing",
       "aim_role": "cluster_member",
       "ch00_measurement": [
+        "3.5 Oversight",
         "3.6 Accountability"
       ],
-      "cluster_id": null,
+      "cluster_id": "Def.I1 Corpus and Authority Stack",
       "notes": ""
     },
     {
@@ -1156,7 +1157,7 @@
       "term": "Corpus",
       "canonical_file": "definitions/corpus_and_authority.md",
       "anchor": "#corpus",
-      "line_start": 521,
+      "line_start": 533,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Integrative",
       "primary_aim": "Flourishing",

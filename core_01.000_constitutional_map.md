@@ -122,7 +122,7 @@ The following points introduce the paths:
 - **Correction and remedy** ([Chapter Twelve §3.1 (*Remedy and Correction*)](core_12.000_violation_consequences.md#31-remedy-and-correction)):
   - After a verified violation, assess both what must be done to address its cause and stop it from continuing (**correction**) and what is owed to those harmed (**remedy**).
   - Remedy includes acknowledgment, repair, or restoration, and also compensation, substitute safeguards where literal repair is impossible, or comparable redress, as applicable. Fixing the cause does not replace remedy; remedy does not replace fixing the cause.
-- **Forum review** ([Chapter Sixteen](core_16.000_forum.md#1-purpose-role-and-scope))
+- **Forum review** ([Chapter Fifteen](core_15.000_forum.md#1-purpose-role-and-scope))
   - Ordinary disputes within already-authorized systems use the published [Stakeholder System Participation](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) challenge path first.
   - If that path remains contested, is missing or captured, or cannot grant relief, route the dispute by primary stake through supervised forums.
   - Those forums support evidence, lawful transfer, and timely windows under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*).
@@ -198,7 +198,7 @@ Chapter Four owns and produces the following:
   - timeliness under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*); and
   - Adoption Transition rules.
   The four parts organize these protections for planet-first reading.
-- **What it produces:** Non-negotiable rights protections and remedy hooks that Chapters Five through Nineteen, forums, governance, and amendment rules must respect and not narrow, bypass, or hollow through procedure or proxy metrics.
+- **What it produces:** Non-negotiable rights protections and remedy hooks that Chapters Five through Eighteen, forums, governance, and amendment rules must respect and not narrow, bypass, or hollow through procedure or proxy metrics.
 
 ### 7. System and Institutional Charters, Functional Independence, and Separation of Duties
 
@@ -273,7 +273,7 @@ flowchart TB
 
 ### 8. Key Practical Process Pipelines
 
-*In plain terms: Chapters Eight through Twenty-One apply Chapter Six's separation-of-duties requirement in one chain: certify systems and institutions, measure help and harm on two separate tracks, apply real effects and remedy, and prevent a forum from being the sole final home for a claim against itself. The chain keeps constitutional duties real in daily life.*
+*In plain terms: Chapters Eight through Twenty apply Chapter Six's separation-of-duties requirement in one chain: certify systems and institutions, measure help and harm on two separate tracks, apply real effects and remedy, and prevent a forum from being the sole final home for a claim against itself. The chain keeps constitutional duties real in daily life.*
 
 Two chapters establish the basis for the process pipeline:
 
@@ -293,7 +293,7 @@ The processes below apply that architecture. Each produces a distinct, reviewabl
   - The violation track includes standing locks, correction, and remedy.
 - **Misconduct review** asks a separate question under Chapter Fourteen.
   - After Chapter Ten has measured a high-level violation, it decides whether the conduct independently meets the criteria for a final anti-constitutional-misconduct designation (ACMD), after due-process safeguards.
-- **Forum supervision** supports review and correction under Chapters Sixteen and Seventeen.
+- **Forum supervision** supports review and correction under Chapters Fifteen and Sixteen.
   - Forums supervise routing, evidence, transfer, forum independence, and timely resolution. Records and effects can be challenged, corrected, and enforced without allowing a captured forum to be the sole final judge of its own conduct.
 
 The chapter summaries in Sections 6 through 11 identify the owner of each area and what it produces.
@@ -319,8 +319,8 @@ flowchart TB
     end
     M["Chapter Fourteen<br/><br/>Anti-constitutional misconduct review"]
     L["Chapter Twelve<br/><br/>Anti-Constitutional Trust Lock"]
-    F["Chapters Sixteen and Seventeen forums<br/><br/>Supervision, challenge and timely review"]
-    X["Chapters Nineteen and Twenty<br/><br/>Enforcement: carrying out binding orders,<br/>special enforcement within limits"]
+    F["Chapters Fifteen and Sixteen forums<br/><br/>Supervision, challenge and timely review"]
+    X["Chapters Eighteen and Nineteen<br/><br/>Enforcement: carrying out binding orders,<br/>special enforcement within limits"]
     D -.->|separates authority in the published seat map| H
     H -->|publishes institutional scope and seats| I
     H -->|publishes scope and seats for certification| S
@@ -377,8 +377,8 @@ The full chain runs in the following order:
    - **Violation nature:** Open a **violation Standing Record** — a bounded, challengeable case file for verified harm and accountability failures — and classify **violation nature** on the Violation Axis. Help and harm never fold into one net score; linked Standing Records cross-reference but stay separate.
 4. **Apply standing effects on each track** ([Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)) — verified contribution may grant competency clearance and must support proportionate recognition and material rewards; verified violation may trigger standing locks, correction, and [remedy for those harmed](core_12.000_violation_consequences.md#31-remedy-and-correction).
 5. **Conduct anti-constitutional designation review** ([Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)) — if a highest-impact violation finding may also satisfy anti-constitutional criteria, Chapter Fourteen must decide whether the corresponding ACMD attaches. That ACMD does not change how serious Chapter Ten already found the harm to be. Ordinary Chapter Ten effects continue in parallel until a final ACMD triggers the Anti-Constitutional Trust Lock.
-6. **Route disputes and keep remedy timely** ([Chapter Sixteen](core_16.000_forum.md#1-purpose-role-and-scope) and [Chapter Seventeen](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support)) — forums must supervise how cases move, which track handles them, and whether windows under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*) are met so remedy does not die in delay. Ordinary disputes follow [Dispute sequencing](core_16.000_forum.md#dispute-sequencing). Forums must also classify disputes into five [materiality tiers](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (A/B/C/L/P) mirroring the system classification alphabet — from survival-critical urgency through private/contained matters. Integrity-family default routing applies when final Chapter Fourteen designation is the primary stake.
-7. **Carry out binding orders** ([Chapter Nineteen — Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement) and [Subcore 19-A — Special Enforcement](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement)) — a final effect, lock, remedy, or forum order is carried out by a named party within its window, and is not dodged, delayed, or quietly dropped. Where the bound actor resists, special enforcement applies within its shared floors: seizure of money and assets with a protected minimum, a standard surrender-pressure ladder, a non-lethal-first force ladder, and root-cause evaluation so the same failure is not repeated.
+6. **Route disputes and keep remedy timely** ([Chapter Fifteen](core_15.000_forum.md#1-purpose-role-and-scope) and [Chapter Sixteen](core_16.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support)) — forums must supervise how cases move, which track handles them, and whether windows under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*) are met so remedy does not die in delay. Ordinary disputes follow [Dispute sequencing](core_15.000_forum.md#dispute-sequencing). Forums must also classify disputes into five [materiality tiers](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (A/B/C/L/P) mirroring the system classification alphabet — from survival-critical urgency through private/contained matters. Integrity-family default routing applies when final Chapter Fourteen designation is the primary stake.
+7. **Carry out binding orders** ([Chapter Eighteen — Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement) and [Subcore 18-A — Special Enforcement](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement)) — a final effect, lock, remedy, or forum order is carried out by a named party within its window, and is not dodged, delayed, or quietly dropped. Where the bound actor resists, special enforcement applies within its shared floors: seizure of money and assets with a protected minimum, a standard surrender-pressure ladder, a non-lethal-first force ladder, and root-cause evaluation so the same failure is not repeated.
 
 Each stage above links to its owner chapter, so the chain can be walked from here — including Chapter Eight’s potential verified inputs into standing measurement.
 
@@ -442,17 +442,17 @@ Each step below states what the chapter owns and what it produces, filling in th
 - **What it owns:** Handles only the most serious verified violations — conduct that may have captured or hollowed out constitutional duties at scale. When Chapter Ten has already measured a highest-impact violation finding, and anti-constitutional misconduct is materially alleged, this chapter runs designation review as a gateway track in parallel with ordinary Chapter Ten standing effects.
 - **What it produces:** A final ACMD — or rejection — for that existing highest-impact finding, but only after the required criteria and due-process safeguards are met. Chapter Ten still measures how serious the harm was. Only a final ACMD triggers the Chapter Ten **Anti-Constitutional Trust Lock**.
 
-**[Chapter Sixteen — Standards, Routing, and Forum Cases](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)**
+**[Chapter Fifteen — Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)**
 
 - **What it owns:** Supervises how disputes and certification matters actually move.
-  - [Dispute sequencing](core_16.000_forum.md#dispute-sequencing) from the published Stakeholder System Participation challenge path to forum routing;
+  - [Dispute sequencing](core_15.000_forum.md#dispute-sequencing) from the published Stakeholder System Participation challenge path to forum routing;
   - which forum family handles each matter and where a case ordinarily starts;
   - how forum cases are opened and kept;
   - how matters transfer or consolidate; and
   - how anti-self-judging rules prevent captured forums from being the sole final home.
 - **What it produces:** **Standing findings** that may open or update Standing Records, plus lawful routing toward remedy and [timely resolution](definitions/accountability_and_redress.md#defa-s123-timely-resolution). Forums supervise the pipeline; they do not replace Chapter Ten standing measurement.
 
-**[Chapter Seventeen — Forum families, escalation, timely resolution, and support](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support)**
+**[Chapter Sixteen — Forum families, escalation, timely resolution, and support](core_16.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support)**
 
 - **What it owns:** Who the forums are and how a matter keeps moving once a forum has it.
   - the forum families and their shared standards;
@@ -462,52 +462,52 @@ Each step below states what the chapter owns and what it produces, filling in th
   - how evidence and the sentients taking part are supported before, during, and after review.
 - **What it produces:** Forum families able to hear each class of matter, and resolution within the time that keeps remedy meaningful.
 
-**[Chapter Nineteen — Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement)**
+**[Chapter Eighteen — Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement)**
 
 - **What it owns:** Who carries out a [binding order](definitions/accountability_and_redress.md#defa-s14-binding-order) from the standing pipeline, a forum, or a certification process, within what time, and what stops it from being dodged, delayed, or quietly dropped.
-- **What it produces:** Binding orders carried out in practice. It adds no new kind of consequence; it governs how the consequences set in [Chapter Ten — Standing Assessment](core_10.000_standing_assessment.md#chapter-ten-standing-assessment) through [Chapter Seventeen — Forum Families, Escalation, Timely Resolution, and Support](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support) are carried out.
+- **What it produces:** Binding orders carried out in practice. It adds no new kind of consequence; it governs how the consequences set in [Chapter Ten — Standing Assessment](core_10.000_standing_assessment.md#chapter-ten-standing-assessment) through [Chapter Sixteen — Forum Families, Escalation, Timely Resolution, and Support](core_16.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support) are carried out.
 
-**[Subcore 19-A — Special Enforcement](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement)**
+**[Subcore 18-A — Special Enforcement](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement)**
 
 - **What it owns:** The added safeguards when carrying out a binding order means freezing or seizing money or assets, when force is used or could be, and when enforcement keeps failing in the same way.
 - **What it produces:** Enforcement that carries out the binding order with as little lasting harm as possible, and root causes of enforcement failure found and removed rather than repeated.
 
 ### 10. Governance, Change, and Incorporation
 
-*In plain terms: Chapters Twenty through Twenty-Four close this Constitution: who may govern, how the text may change without rolling back protections, how it relates to other law, and how adopted how-to files stay bound to this source.*
+*In plain terms: Chapters Nineteen through Twenty-Three close this Constitution: who may govern, how the text may change without rolling back protections, how it relates to other law, and how adopted how-to files stay bound to this source.*
 
-Chapters **Twenty through Twenty-Four** (*Governance, Change, and Incorporation*) close this Constitution. Together they complete the [constitutional owner register](#6-principles-definitions-and-rights) for governance, change validity, and incorporation: who may govern legitimately, how the Constitution may lawfully change, and how adopted implementation text stays bound to constitutional source without silent drift.
+Chapters **Nineteen through Twenty-Three** (*Governance, Change, and Incorporation*) close this Constitution. Together they complete the [constitutional owner register](#6-principles-definitions-and-rights) for governance, change validity, and incorporation: who may govern legitimately, how the Constitution may lawfully change, and how adopted implementation text stays bound to constitutional source without silent drift.
 
 Each summary below states what the chapter owns and what it produces.
 
-[Chapter Eighteen Assemblies](core_18.000_assemblies.md#chapter-eighteen-assemblies) follows the forum chapters in reading order but belongs with governance: [Chapter Twenty Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) says how governing authority is authorized, and Chapter Eighteen Assemblies says what an assembly does with it.
+[Chapter Seventeen Assemblies](core_17.000_assemblies.md#chapter-seventeen-assemblies) follows the forum chapters in reading order but belongs with governance: [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) says how governing authority is authorized, and Chapter Seventeen Assemblies says what an assembly does with it.
 
-**[Chapter Eighteen — Assemblies](core_18.000_assemblies.md#chapter-eighteen-assemblies)**
+**[Chapter Seventeen — Assemblies](core_17.000_assemblies.md#chapter-seventeen-assemblies)**
 
 - **What it owns:** What an assembly of a polity decides, how it decides, and what limits it: tax policy and budgets, the division of work between local, regional, and national tiers, the majorities each kind of act needs, the executive each assembly chooses and may remove, community referendums, and typed emergencies.
 - **What it produces:** General rules and budgets made in public by an accountable body, executives that answer to it, and emergency powers that are typed, confirmed quickly, revocable at any time, and never touch the Rights Floor.
 
-**[Chapter Twenty — Constitutional contract, legitimacy, and stewardship](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship)**
+**[Chapter Nineteen — Constitutional contract, legitimacy, and stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship)**
 
 - **What it owns:** The [**Constitutional Contract Layer**](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) — who may govern, by what legitimacy mechanism, under what scope and durable terms, and what stewardship character must be maintained.
 - **What it produces:** Authorization and legitimacy requirements distinct from [**Stakeholder System Participation**](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) in already-authorized systems. These are rules for governing authority itself, not just for participation inside it.
 
-**[Chapter Twenty-One — Non-regression](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity)**
+**[Chapter Twenty — Non-regression](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity)**
 
 - **What it owns:** The substantive floor against regressive change. Amendments and workarounds cannot roll back core protections, hollow the Tetrad below material stake, or disguise regression as technical cleanup.
 - **What it produces:** The **first constitutional guardrail** on any proposed change: if a change would weaken core protections in practice, it is not valid — even when the procedure looks fine. Suspected workarounds or disguised rollbacks are stopped, or sent to the proper review paths, instead of slipping through quietly.
 
-**[Chapter Twenty-Two — Amendment, ratification, and adoption](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity)**
+**[Chapter Twenty-One — Amendment, ratification, and adoption](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity)**
 
-- **What it owns:** How this Constitution may lawfully change — amendment procedure, ratification, and adoption — plus the **procedural guardrails** that follow Chapter Twenty-One's substantive one: changes must be published openly, traceable to authoritative custody, and remain meaningfully contestable with independent review where required.
+- **What it owns:** How this Constitution may lawfully change — amendment procedure, ratification, and adoption — plus the **procedural guardrails** that follow Chapter Twenty's substantive one: changes must be published openly, traceable to authoritative custody, and remain meaningfully contestable with independent review where required.
 - **What it produces:** A complete lawful change path. Only amendments and adoptions that clear both the **non-regression guardrail** and the **procedural guardrails** count as valid constitutional updates.
 
-**[Chapter Twenty-Three — Supremacy and external orders](core_23.000_expansion_supremacy.md#chapter-twenty-three-expansion-supremacy-and-external-legal-orders)**
+**[Chapter Twenty-Two — Supremacy and external orders](core_22.000_expansion_supremacy.md#chapter-twenty-two-expansion-supremacy-and-external-legal-orders)**
 
 - **What it owns:** How this Constitution relates to other norms: expansion of protection where lawful, supremacy within its valid source, adoption, and governance-layer scope, non-displacement of applicable external law of its own force, and disciplined interaction with external legal orders without silent subordination or capture.
 - **What it produces:** Hierarchy and conflict-order rules. Publication or use is not treated as repealing applicable external law, and adopters cannot treat incorporated procedure, weaker external norms, or convenience metrics as overriding Sentient Constitution meaning within valid adoption scope.
 
-**[Chapter Twenty-Four — Incorporation bridge](core_24.000_incorporation.md)**
+**[Chapter Twenty-Three — Incorporation bridge](core_23.000_incorporation.md)**
 
 - **What it owns:** Which implementation files count as binding incorporated text when adopted. It pins editions, maintains custody chains, and forbids silent drift between constitutional source and operational detail.
 - **What it produces:** A single incorporation boundary: designated implementation text binds when adopted, but adopted corpora implement the Constitution without becoming a second source that narrows it. [Section 11](#11-adopted-implementation-corpus) summarizes those corpora at a high level.
@@ -523,9 +523,9 @@ Beyond the core chapters, four adopted corpora complete the [constitutional owne
 - **[corpus_institutions](corpus_institutions.md)** — institutional formation, governance, oversight, proportionality, and dissolution discipline.
 - **[corpus_forum](corpus_forum.md)** — forum operations: panel formation, recusal, review lanes, routing detail, and forensic support.
 
-When an adopter validly incorporates them under [Chapter Twenty-Four](core_24.000_incorporation.md), these files bind as implementation text within the adoption scope. Sentient Constitution meaning still controls — they **implement, not narrow**, the chapters above. Edition pinning, custody chains, and the no-silent-drift rule keep adopted text traceable to what was actually ratified. The canonical list and boundary rules live in [Corpus](definitions/corpus_and_authority.md#defi13-corpus).
+When an adopter validly incorporates them under [Chapter Twenty-Three](core_23.000_incorporation.md), these files bind as implementation text within the adoption scope. Sentient Constitution meaning still controls — they **implement, not narrow**, the chapters above. Edition pinning, custody chains, and the no-silent-drift rule keep adopted text traceable to what was actually ratified. The canonical list and boundary rules live in [Corpus](definitions/corpus_and_authority.md#defi13-corpus).
 
-Between the chapters and the adopted corpora sits the [**subcore**](definitions/corpus_and_authority.md#subcore): the files that hold the full detail of guarantees and procedure that must be the same for every adopter. Each belongs to one chapter, binds as that chapter does, and changes only by amendment under [Chapter Twenty-Two](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity). The chapter states each guarantee in plain words; its subcore file gives the full rule. Cites show which layer they point to: a cite that begins "Chapter Ten" points to fixed guarantee text, one that begins "Subcore 8-E" points to standardized detail, and the two have the same force. Chapter Three's definitions are cited by the defined term.
+Between the chapters and the adopted corpora sits the [**subcore**](definitions/corpus_and_authority.md#subcore): the files that hold the full detail of guarantees and procedure that must be the same for every adopter. Each belongs to one chapter, binds as that chapter does, and changes only by amendment under [Chapter Twenty-One](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity). The chapter states each guarantee in plain words; its subcore file gives the full rule. Cites show which layer they point to: a cite that begins "Chapter Ten" points to fixed guarantee text, one that begins "Subcore 8-E" points to standardized detail, and the two have the same force. Chapter Three's definitions are cited by the defined term.
 
 Principles, definitions, rights, process pipelines, governance, amendment rules, the subcore, and incorporated implementation must be read together to preserve the Constitution's protective purpose.
 

@@ -15,7 +15,7 @@
   - [Standing Lock](standing.md#defa311-standing-lock)،
   - [Stakeholder](collective_choice_and_association.md#defp-s61-stakeholder)،
   - [Recognized Sentient](living_conditions_and_belonging.md#defp-s53-recognized-sentient)، اور
-  - [Chapter Twenty §6.1](../core_20.000_governance.md#61-entitlement-and-eligibility) (*استحقاق اور اہلیت*)۔
+  - [Chapter Nineteen §6.1](../core_18.000_governance.md#61-entitlement-and-eligibility) (*استحقاق اور اہلیت*)۔
 
 </details>
 
@@ -27,13 +27,13 @@
   - **دائرۂ کار میں:**
     - **شامل ہے:** روزمرہ آئینی اور سماجی شرکت، جو ہر اہل sentient کے لیے اصولاً کھلی رہے اور جس کے لیے [Competency Bar](standing.md#defa32-competency-bar)، [Competency Clearance](standing.md#defa33-competency-clearance) یا پہلے سے Contribution Standing Record ([Subcore 10-B §4.2](../subcore_10.020_standing_assessment.md#42-silence-is-the-default) (*خاموشی بنیادی اصول ہے*)) لازم نہ ہو۔ اس میں شامل ہیں:
       - عمومی سماجی زندگی، عوامی اظہار، غور و مشاورت، پُرامن اجتماع اور اختلاف، رضاکارانہ انجمن، روزمرہ تجارت یا خدمات کا استعمال؛
-      - شائع شدہ، سب پر یکساں اہلیتی قواعد کے تحت **حکمرانی کا ووٹ** ([Chapter Twenty §6.1](../core_20.000_governance.md#61-entitlement-and-eligibility) (*استحقاق اور اہلیت*));
+      - شائع شدہ، سب پر یکساں اہلیتی قواعد کے تحت **حکمرانی کا ووٹ** ([Chapter Nineteen §6.1](../core_18.000_governance.md#61-entitlement-and-eligibility) (*استحقاق اور اہلیت*));
       - نظام کے فیصلوں سے متاثرہ فریق کی حیثیت سے **متعلقہ فریق کی شرکت** ([Article XIV](../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*نظام میں متعلقہ فریق کی شرکت، نمائندگی اور منصفانہ کارروائی*)); اور
       - اطلاع، تصدیق، اعتراض، تنازع کے حل اور تدارک تک معمول کی رسائی — Direct Case دائر کرنے سے پہلے تنازعات کی معمول کی ترتیب کے راستے بھی شامل ہیں۔
     - **قاعدہ:** اہل sentients کے لیے معمول کی شرکت کو اصولاً کھلا رکھیں، بغیر اہلیت کی منظوری یا سابقہ شراکتی حیثیت کے۔
     - **دفاع نہیں:** معمول کی شرکت کو اعتماد سے حساس کردار کا نیا نام دینا پابندی لگانے کا جواز نہیں۔
   - **پابندی کی حد:** Competency Bar، اسناد کی اجارہ داری، سماجی درجہ بندی یا Standing Record کی عدم موجودگی کی بنا پر معمول کی شرکت بند نہیں کی جا سکتی۔ اسے صرف ان طریقوں سے محدود یا معطل کیا جا سکتا ہے:
-    - مصدقہ خلاف ورزی کے فیصلے پر قائم فعال [Standing Lock](standing.md#defa311-standing-lock) (یا [Chapter Twenty §6.1](../core_20.000_governance.md#61-entitlement-and-eligibility) (*استحقاق اور اہلیت*) کے تحت بنیادی حکمرانی کے ووٹ کو روکنے کا Chapter Fourteen کا حتمی **آئین مخالف بدعملی** کا فیصلہ)؛ یا
+    - مصدقہ خلاف ورزی کے فیصلے پر قائم فعال [Standing Lock](standing.md#defa311-standing-lock) (یا [Chapter Nineteen §6.1](../core_18.000_governance.md#61-entitlement-and-eligibility) (*استحقاق اور اہلیت*) کے تحت بنیادی حکمرانی کے ووٹ کو روکنے کا Chapter Fourteen کا حتمی **آئین مخالف بدعملی** کا فیصلہ)؛ یا
     - محدود، مدت بند **Interim Hold** یا قانونی حفاظتی پابندی جو [Article XXVIII-D](../core_04.050_rights_part_f.md#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions) (*مشروط راستے کی پابندیوں کا طریقۂ کار کے تحت قابلِ جائزہ ہونا*) اور [Article XXIX-B](../core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*پابندیوں کی کم از کم حدیں*) کے تابع ہو۔
     معمول کی شرکت پر کوئی پابندی **Article III-A** (*بقا*) کی ضروریات یا اعتراض اور تدارک تک آئینی طور پر محفوظ رسائی ختم نہیں کر سکتی۔
   - **دائرۂ کار سے باہر:**

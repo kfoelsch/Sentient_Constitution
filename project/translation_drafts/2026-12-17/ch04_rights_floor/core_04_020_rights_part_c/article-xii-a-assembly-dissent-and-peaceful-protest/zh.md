@@ -47,7 +47,7 @@
 本权利适用于公共和共有空间、开放或形成依赖的空间以及私人或封闭空间，依照公共与共享空间规定行使。 [公共与共享空间](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces)
 
 <a id="xi-d-dissent-and-peaceful-protest"></a>**异议与和平抗议底线：**所有有感知者均有权单独或共同，在实体、数字与联网空间，以及共享计算与运行环境中表达异议并和平抗议。 **自由（有界能动性）** [第二章 §7.3](core_02.000_values_principles.md#73-dissent-and-peaceful-protest)
-  - <a id="xi-d-what-dissent-includes"></a>异议包括不同意、批评、反对、组织抵制及开展改变活动，针对机构、权力、运营者或管理者，政策、决定、系统或论坛裁决，乃至宪法本身，包括依第二十二章倡议修宪。
+  - <a id="xi-d-what-dissent-includes"></a>异议包括不同意、批评、反对、组织抵制及开展改变活动，针对机构、权力、运营者或管理者，政策、决定、系统或论坛裁决，乃至宪法本身，包括依第二十一章倡议修宪。
   - <a id="xi-d-what-peaceful-protest-includes"></a>和平抗议包括：
     - 示威、游行、守夜与静坐；
     - 请愿与公开信；

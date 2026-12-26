@@ -9,7 +9,7 @@
 <summary><strong><span style="color: #2563eb;">ร่องรอยแหล่งที่มา</span></strong></summary>
 
 - แหล่งปลายน้ำ:
-  - [Chapter Twenty-Two §6 Procedural Test 2](../core_22.000_amendment_ratification.md#6-procedural-test-2--procedural-validity-and-publication-integrity) (22.000 §6) (*การแก้ไขที่เสนอ*) และ [§3.2 Proposal, Hearing, and Comment Window](../core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (29.000 §3.2);
+  - [Chapter Twenty-One §6 Procedural Test 2](../core_20.000_amendment_ratification.md#6-procedural-test-2--procedural-validity-and-publication-integrity) (21.000 §6) (*การแก้ไขที่เสนอ*) และ [§3.2 Proposal, Hearing, and Comment Window](../core_20.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (29.000 §3.2);
   - [Subcore 7-B §6 Timing, Response, and No Veto](../subcore_07.020_public_policy_office.md#6-timing-response-and-no-veto) (*การประเมินที่เผยแพร่ก่อนตัดสินใจ*); และ
   - กระบวนการอื่นใดที่ตัดสินการเสนอ [materially binding act](governance_architecture.md#defa-s33-materially-binding-act) หลังเปิดรับความเห็นสาธารณะ
 - อ่านควบคู่กับ:
@@ -32,7 +32,7 @@
       - **ครบถ้วน:** สิ่งเผยแพร่ระบุ:
         - **ข้อเสนอและการเปลี่ยนแปลง:** ข้อความหรือเงื่อนไขที่เสนออย่างแม่นยำ ขอบเขตของข้อเสนอ และข้อกำหนดหรือกฎที่จะเปลี่ยน;
         - **ผลกระทบและการตอบ:** ผู้ที่น่าจะได้รับผลและผลอย่างไร ผลที่คาด และช่องทางตอบหรือคัดค้าน; และ
-        - **ส่วนเพิ่มเติมเฉพาะกระบวนการ:** องค์ประกอบเพิ่มเติมที่กระบวนการเจ้าของกำหนด (สำหรับการแก้ไข รวมถึงเหตุผลตาม [Chapter Twenty-Two §5 Burden of Justification and Public Traceability](../core_22.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability))
+        - **ส่วนเพิ่มเติมเฉพาะกระบวนการ:** องค์ประกอบเพิ่มเติมที่กระบวนการเจ้าของกำหนด (สำหรับการแก้ไข รวมถึงเหตุผลตาม [Chapter Twenty-One §5 Burden of Justification and Public Traceability](../core_20.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability))
       - **เฉพาะเจาะจง:** มีรายละเอียดพอให้ผู้อ่านที่ได้รับผลเข้าใจว่าจะเปลี่ยนอะไรสำหรับตนและยกข้อคัดค้านที่เป็นรูปธรรมได้
       - **ทันเวลา:** เผยแพร่ล่วงหน้าอย่างน้อยเท่ากับช่วงเวลาตอบที่ระบุไว้ก่อนตัดสินใจ กระบวนการเจ้าของเป็นผู้กำหนดช่วงเวลาและปรับตามความสำคัญของผลกระทบ ช่วงเวลาดังกล่าวต้องไม่น้อยกว่าระยะขั้นต่ำที่กระบวนการเจ้าของหรือ [CJS-0.105 §4 Time-Window Names](../corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names) กำหนด
       - **อยู่บนเส้นทางบันทึกทางการ:** เผยแพร่บน[เส้นทางบันทึกทางการ](accountability_and_redress.md#defa-s117-record-integrity)ที่ใช้รองรับคำตัดสิน และเก็บรักษาตาม [Record Integrity](accountability_and_redress.md#defa-s117-record-integrity) เพื่อให้สร้างย้อนหลังได้ว่าเสนออะไร เมื่อใด และใช้ถ้อยคำอย่างไร
@@ -42,7 +42,7 @@
   - ระดับความระมัดระวังปรับตามสาระสำคัญของการกระทำ เรื่องที่มีสาระสำคัญต่ำอาจใช้ประกาศและช่วงเวลาสั้นได้ แต่ไม่มีระดับใดตัดข้อความที่แน่นอน การเปลี่ยนแปลงที่บันทึก หรือช่องทางตอบสำหรับการกระทำที่มีผลผูกพันอย่างมีสาระสำคัญ
   - **อยู่นอกขอบเขต:**
     - **เนื้อหาสาระและอำนาจตัดสิน:** ข้อเสนอถูกต้องในเนื้อหาหรือไม่ ใครมีอำนาจตัดสิน และให้น้ำหนักความเห็นอย่างไร ยังคงเป็นเรื่องของกระบวนการเจ้าของ;
-    - **มาตรการฉุกเฉินเริ่มแรก:** มาตรการฉุกเฉินใช้กฎของตน ([Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)) แต่ความครบถ้วนของการเผยแพร่ใช้เต็มที่กับคำตัดสินว่าจะดำเนินมาตรการต่อหรือทำให้ถาวร; และ
+    - **มาตรการฉุกเฉินเริ่มแรก:** มาตรการฉุกเฉินใช้กฎของตน ([Chapter Sixteen §5.1 Emergency Measures and Continuation Burden](../core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)) แต่ความครบถ้วนของการเผยแพร่ใช้เต็มที่กับคำตัดสินว่าจะดำเนินมาตรการต่อหรือทำให้ถาวร; และ
     - **ข้อมูลที่ระงับไว้เพื่อคุ้มครอง:** ให้อธิบายข้อมูลที่ระงับตามกฎความเป็นส่วนตัว ความปลอดภัย หรือความมั่นคงแทนการแสดง ตามที่ [Record Integrity](accountability_and_redress.md#defa-s117-record-integrity) กำหนดสำหรับมุมมองบันทึกทางการ
 <a id="publication-integrity-constitutional-a"></a>
 - **วิธีวัดและประเมิน**

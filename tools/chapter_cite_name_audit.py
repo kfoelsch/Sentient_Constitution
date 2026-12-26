@@ -23,10 +23,10 @@ Headings, fenced code, inline code spans, link URLs, footer navigation lines,
 and ``doc_architecture.md`` are out of scope.
 
 CHAPTER-LINK-NUMBER-01 (no baseline): a link that names one chapter must point at that
-chapter's file. ``[Chapter Twenty-Eight](core_21.000_non_regression.md#…)`` and
+chapter's file. ``[Chapter Twenty-Eight](core_20.000_non_regression.md#…)`` and
 ``Chapters [Seventeen](core_11.000_….md) and [Eighteen](core_12.000_….md)`` are stale numbers
 left by a renumbering. Chapter numbers come from ``tools/architecture/chapter_numbers.json``.
-A range such as ``[Chapters Ten through Seventeen](core_01.000_constitutional_map.md#…)`` names
+A range such as ``[Chapters Ten through Sixteen](core_01.000_constitutional_map.md#…)`` names
 no single chapter and is out of scope.
 
 Rule IDs: CHAPTER-CITE-NAME-01, CHAPTER-LINK-NUMBER-01
@@ -57,7 +57,7 @@ CHAPTER_WORD = (
     r"Nineteen|Eighteen|Seventeen|Sixteen|Fifteen|Fourteen|Thirteen|Twelve|Eleven|Ten|"
     r"Nine|Eight|Seven|Six|Five|Four|Three|Two|One"
 )
-CHAPTER_RE = re.compile(rf"\bChapters?\s+(?:{CHAPTER_WORD})\b")
+CHAPTER_RE = re.compile(rf"\bChapters?\s+(?:{CHAPTER_WORD})(?![-\w])")
 LINK_RULE = "CHAPTER-LINK-NUMBER-01"
 _ONES = ["One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine"]
 WORD_NUMBER = {

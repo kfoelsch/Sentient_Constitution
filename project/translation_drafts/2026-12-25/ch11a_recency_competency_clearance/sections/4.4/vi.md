@@ -1,5 +1,5 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: a65cee7fa5f3886c663598e35f2f2561e5b6ab90cadc4ed5ee58dd8c35b1412f -->
+<!-- source-file-sha256: 9ffb8721f5749e24001a2a2d6a1cfe664ff0c7f0f5e081d97b2040032968904e -->
 <!-- canonical-section-sha256: c331aebef002c96389f989a4d10e278b99543d3ab4979bee5fe494dcf49926be -->
 <!-- source-title: 4.4 What the Clearance Record Must Say -->
 <!-- source-anchor: #44-what-the-clearance-record-must-say -->

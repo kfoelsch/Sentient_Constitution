@@ -1,6 +1,6 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: 7f665ed36c7dac273d11a814461ee7debb2a77c7df98e6e1736f2f6a31491961 -->
-<!-- canonical-section-sha256: 55cf26759e806fffb0a0c0e1b9556225f58975b3c4fdc92d22a941059e11b238 -->
+<!-- source-file-sha256: 6cb8f8dddc6ac7e990564b14b443487af3d736dd69a61c1f05da45344415d567 -->
+<!-- canonical-section-sha256: 2e355ae35b0a2cef042c7656acb9e28f866ae3466769ff6e9940595217b1cec3 -->
 <!-- source-title: SUBCORE 9-B: INSTITUTIONAL ALIGNMENT CERTIFICATION — EVALUATION -->
 <!-- source-anchor: #subcore-9-b-institutional-alignment-certification--evaluation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -31,7 +31,7 @@
 > - **संवैधानिक स्वामी (अध्याय आठ और नौ के साथ):** मंच की निगरानी में संरेखण प्रमाणन और संबंधित प्रणाली तथा संस्थागत प्रमाणन अभिलेख। अध्याय नौ संस्थागत विषय जोड़ता है। यह कोई नया मंच समूह, सीट या परिणाम शब्द नहीं जोड़ता।
 > - **स्थानांतरण-रोधी नियम:** उपमूल 9-B प्रणाली के लिए उपमूल 8-B की मूल्यांकन विधि, अध्याय पाँच के प्रणाली और संस्थागत चार्टर क्षेत्र, अध्याय छह की चार-सीट आवश्यकता, [corpus_institutions](corpus_institutions.md) के संस्थागत कर्तव्य, अध्याय दस का स्थिति मापन या स्थिति प्रभाव दोबारा नहीं बताता।
 >
-> **पूर्ववर्ती:** [Chapter Five](core_05.000_charters.md#chapter-five-system-and-institutional-charters) के चार्टर, [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) की कार्यात्मक स्वतंत्रता, [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (जारी रखने वाले [Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes) और [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing)), तथा अध्याय सोलह का मंच पर्यवेक्षण।
+> **पूर्ववर्ती:** [Chapter Five](core_05.000_charters.md#chapter-five-system-and-institutional-charters) के चार्टर, [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) की कार्यात्मक स्वतंत्रता, [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (जारी रखने वाले [Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes) और [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing)), तथा अध्याय पंद्रह का मंच पर्यवेक्षण।
 > **परवर्ती:** अध्याय दस के स्थिति अभिलेख और सत्यापित इनपुट तथा स्थिति प्रभाव।
 
 </details>
@@ -52,12 +52,12 @@
 - परवर्ती:
   - [§1](#1-purpose-role-and-scope) → [Subcore 9-F §6](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing);
   - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (10.020);
-  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000).
+  - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000).
 - साथ पढ़ें:
   - [Institutional Alignment Certification](definitions/institutional_certification.md#defc-i21-institutional-alignment-certification) और
   - [Institutional Certification Record](definitions/institutional_certification.md#defc-i22-institutional-certification-record) (*तीन अध्याय के अर्थ*);
   - **CI-6.205 §6** (*प्रणाली और संस्थागत चार्टर सामग्री, समीक्षा और गठन नमूना*);
-  - **CF-16.425** (*अखंडता सुरक्षा, कब्ज़ा-रोधी प्रक्रियाएँ और स्वयं निर्णय देने से रोकने का समर्थन*).
+  - **CF-15.425** (*अखंडता सुरक्षा, कब्ज़ा-रोधी प्रक्रियाएँ और स्वयं निर्णय देने से रोकने का समर्थन*).
 - कार्य किए हुए उदाहरण (कोई नियम नहीं जोड़ते): [CS-8.320 §12 Illustrative Institution Walkthroughs](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-12-illustrative-institution-walkthroughs) (*तीन काल्पनिक संस्थाओं पर इस फ़ाइल का प्रयोग*).
 
 </details>

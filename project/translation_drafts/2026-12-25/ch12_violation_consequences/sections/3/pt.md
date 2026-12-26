@@ -1,6 +1,6 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: 17b54543e9e55b6a17ffd8b074db935bc0fad067f3bba9ea7e1af611a46da1b5 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: cba6a11ebc82e16a594d4356dbead42f8389fb9541974eb369eeb1a406bf31ab -->
 <!-- source-title: 3. Violation, Correction, and Prevention -->
 <!-- source-anchor: #3-violation-correction-and-prevention -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,4 +11,4 @@
 
 Esta seção é a vertente de violação da Pergunta 3. Parte de um registro de posição da violação verificado por [Subnúcleo 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) e medido por [Subnúcleo 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it), e decide as consequências da violação (reparação, correção e prevenção) apenas desse registro ([Subnúcleo 10-F §4.4 Ordem de processamento](subcore_10.060_standing_integration.md#44-processing-order), passo 4). **Independência:** a contribuição, tratada em [§3 Consequências da contribuição](core_11.000_contribution_consequences.md#3-contribution-consequences), não é entrada para reparação, correção, salvaguarda, atribuição de bloqueios ou expressão pública voluntária de responsabilização. Pode mostrar capacidade de cumprir obrigação, mas não alterar a obrigação ou a posição não resolvida que a sustenta. A única exceção é ajuda após a violação, que pode contar como restituição sob [§3.1.2 Reparação](#312-remedy); ajuda anterior nunca conta.
 
-Os fóruns do [Capítulo Dezesseis](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) supervisionam a aplicação lícita, contestação, proteção provisória e tramitação tempestiva dessas decisões. Não substituem o dever deste capítulo de decidir reparação, correção e prevenção a partir do registro verificado. Como o trabalho de um fórum chega ao próprio registro de posição consta em [Subnúcleo 10-B §4.7 Limite do fórum](subcore_10.020_standing_assessment.md#47-forum-boundary).
+Os fóruns do [Capítulo Quinze](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) supervisionam a aplicação lícita, contestação, proteção provisória e tramitação tempestiva dessas decisões. Não substituem o dever deste capítulo de decidir reparação, correção e prevenção a partir do registro verificado. Como o trabalho de um fórum chega ao próprio registro de posição consta em [Subnúcleo 10-B §4.7 Limite do fórum](subcore_10.020_standing_assessment.md#47-forum-boundary).

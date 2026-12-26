@@ -1,4 +1,4 @@
-<!-- Locale: vi | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: a3507e5686198f85ed2ddb26dbc8a0748609f718825cc9c1faab71f2d397c597 | Source title: Article XXXI-A: Bounded Interpretive Mandate and Public Reasons | Source anchor: #article-xxxi-a-bounded-interpretive-mandate-and-public-reasons | AI-assisted, unreviewed -->
+<!-- Locale: vi | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: 49f357d9da328008566df77acc661e6ed4215781038b73023d37157fc77c6a06 | Source title: Article XXXI-A: Bounded Interpretive Mandate and Public Reasons | Source anchor: #article-xxxi-a-bounded-interpretive-mandate-and-public-reasons | AI-assisted, unreviewed -->
 
 #### Điều XXXI-A: Thẩm quyền diễn giải có giới hạn và lý do công khai
 
@@ -28,7 +28,7 @@
 - **Thẩm quyền có giới hạn:** Các diễn đàn **Hiến pháp** chỉ được đưa ra quyết định diễn giải có tính ràng buộc về một phạm vi chủ đề giới hạn:
   - phạm vi **hiến pháp**;
   - tính tương thích với Quyền Cơ bản;
-  - liệu một sửa đổi được đề xuất có làm suy yếu các bảo vệ cốt lõi của Hiến pháp này hay không (không đạt Phép thử Thực chất 1 theo [Chương Hai mươi mốt §4](core_21.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (*Phép thử Thực chất 1 — Tính hợp lệ không thụt lùi về thực chất*)), được quyết định sau khi thời hạn lấy ý kiến công chúng kết thúc ([Chương Hai mươi hai §3.2](core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (*Đề xuất, phiên điều trần và thời hạn góp ý*));
+  - liệu một sửa đổi được đề xuất có làm suy yếu các bảo vệ cốt lõi của Hiến pháp này hay không (không đạt Phép thử Thực chất 1 theo [Chương Hai mươi §4](core_19.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (*Phép thử Thực chất 1 — Tính hợp lệ không thụt lùi về thực chất*)), được quyết định sau khi thời hạn lấy ý kiến công chúng kết thúc ([Chương Hai mươi mốt §3.2](core_20.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (*Đề xuất, phiên điều trần và thời hạn góp ý*));
   - giải quyết xung đột theo **Chương Một đến Chương Mười bốn**, bao gồm các Quyền Cơ bản trong **Chương Bốn**.
 - **Giới hạn:** Các Diễn đàn Hiến pháp và hội đồng của họ không được:
   - nắm quyền kiểm soát chính sách vô hạn định;

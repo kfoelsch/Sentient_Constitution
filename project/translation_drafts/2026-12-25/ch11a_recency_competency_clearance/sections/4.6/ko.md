@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: a65cee7fa5f3886c663598e35f2f2561e5b6ab90cadc4ed5ee58dd8c35b1412f -->
-<!-- canonical-section-sha256: e6da309d0febabed9fb9a64bbd4c8f0a47c7104c4a932a634b027e6e96c249b1 -->
+<!-- source-file-sha256: 9ffb8721f5749e24001a2a2d6a1cfe664ff0c7f0f5e081d97b2040032968904e -->
+<!-- canonical-section-sha256: e37ff99e002a945d07368f4ae8732cd33fb8fc967bb1fd11475ca1d0dba70dec -->
 <!-- source-title: 4.6 Practice License, Practice Clearance, and Joint Professional Practice -->
 <!-- source-anchor: #46-practice-license-practice-clearance-and-joint-professional-practice -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,8 +15,8 @@
   - [제XIII-D조](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances)(*실무 면허와 승인*) 실무 면허와 승인,
   - [§4.5 실무 면허 및 승인](#45-practice-licenses-and-practice-clearances) 면허나 승인의 취득과 사용,
   - [제11장 §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)(11.000 §3.2) 역량 기준과 승인,
-  - [제17장 §3.2 기술 포럼 영역](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)(17.000 §3.2) 기술 포럼 판단,
-  - **CF-16.440**(*기술 전문 포럼*),
+  - [제16장 §3.2 기술 포럼 영역](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)(16.000 §3.2) 기술 포럼 판단,
+  - **CF-15.440**(*기술 전문 포럼*),
   - [제6장 §7](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)(6.000 §7) *공동 보유 자리*.
 - 함께 읽기: [제5장 §3.1 공개 의무자](core_05.000_charters.md#31-who-must-publish)(5.000 §3.1)(*사업체와 유사 형태*), [영역별 중요성](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), [하위 본문 9-B §3.2 등급별 조정](subcore_09.020_institutional_alignment_certification_evaluation.md#32-scaling-by-class)(S9-B §3.2).
 </details>
@@ -76,10 +76,10 @@
 - **수용 기관이 맡는 것:** 실무 행위의 검증 또는 승인, 기록, 이의 자리를 실무자의 [실질 통제선](definitions/governance_architecture.md#defa-s48-material-control-line) 밖에서 맡는다. 개시 자리는 실무자가 유지한다. 회원이 떠나면 행위 기록을 돌려주고 기록 자리를 인계한다. [제6장 §7 비례 조정과 통합 수용](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)(*공동 보유 자리*, *탈퇴*)에 따른다.
 - **수용 기관도 적용 대상:** L급 이상 기관으로 자체 기관 헌장을 공개하고 주요 직위자는 형성 검사를 통과한다. 회원 수용, 징계, 제명 시 외부 독립 경로와 함께 네 자리를 맡는다([제6장 §7 비례 조정과 통합 수용](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting), *단체 자체 행위*).
 - **기준은 수용 기관이 정하지 않는다:** 기재 행위의 역량 기준은 기술 포럼 판단에서 나온다. 수용 기관은 승인이나 인증 발급자일 수 있지만 기준을 쓰지 않으며 현 회원은 기준 위원회를 통제할 수 없다.
- - **기술 포럼의 결정:** 기재 행위에 필요한 역량, 실무 수준, 수용 기관이 적용할 검사는 [제17장 §3.2 기술 포럼 영역](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) 및 **CF-16.440 §4**(*핵심 기능*)에 따른 기술 포럼에서 온다. 공유 기준은 채택 범위에서 수용 기관을 구속하며 기록된 편차로만 벗어날 수 있다([하위 본문 17-A §4 이탈과 편차](subcore_17.010_shared_technical_standards.md#4-departure-and-variance)).
+ - **기술 포럼의 결정:** 기재 행위에 필요한 역량, 실무 수준, 수용 기관이 적용할 검사는 [제16장 §3.2 기술 포럼 영역](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) 및 **CF-15.440 §4**(*핵심 기능*)에 따른 기술 포럼에서 온다. 공유 기준은 채택 범위에서 수용 기관을 구속하며 기록된 편차로만 벗어날 수 있다([하위 본문 16-A §4 이탈과 편차](subcore_16.010_shared_technical_standards.md#4-departure-and-variance)).
   - 위험 판단은 기술 포럼이 아닌 [§4.5 실무 면허 및 승인](#45-practice-licenses-and-practice-clearances)에 따른 공공위험사무소가 한다.
-  - 기술 포럼은 기준을 유지하고(**CF-16.440 §9** *공유 기준과 분산 집행*) 유효성 이의를 심리하며 수용 기관의 요건이 기준에 맞는지에 관한 주도 포럼의 기술 질문에 답하고 관련 수용 기관과 독립된 위원회로 참여한다(**CF-16.440 §14** *독립성과 구성*).
- - **기관 포럼의 결정:** 수용 기관 행위, 수용 거부, 징계나 제명, 회비, 폐쇄적 가입 관행 또는 실패에 관한 분쟁은 기관 포럼 계열이 주도하며 해당 기술 기준을 사실에 적용한다(**CF-16.440 §10** *기관 포럼 연계*). 기술 포럼은 수용 기관을 인증하거나 회원을 수용·제명하거나 회비를 정하거나 일상 분쟁을 심리하지 않으며 면허 기구로 쓰일 수 없다([하위 본문 17-A §3 기준 설정 제약](subcore_17.010_shared_technical_standards.md#3-standard-setting-constraints)).
+  - 기술 포럼은 기준을 유지하고(**CF-15.440 §9** *공유 기준과 분산 집행*) 유효성 이의를 심리하며 수용 기관의 요건이 기준에 맞는지에 관한 주도 포럼의 기술 질문에 답하고 관련 수용 기관과 독립된 위원회로 참여한다(**CF-15.440 §14** *독립성과 구성*).
+ - **기관 포럼의 결정:** 수용 기관 행위, 수용 거부, 징계나 제명, 회비, 폐쇄적 가입 관행 또는 실패에 관한 분쟁은 기관 포럼 계열이 주도하며 해당 기술 기준을 사실에 적용한다(**CF-15.440 §10** *기관 포럼 연계*). 기술 포럼은 수용 기관을 인증하거나 회원을 수용·제명하거나 회비를 정하거나 일상 분쟁을 심리하지 않으며 면허 기구로 쓰일 수 없다([하위 본문 16-A §3 기준 설정 제약](subcore_16.010_shared_technical_standards.md#3-standard-setting-constraints)).
 
 *포획 방지.* 수용 기관의 조건과 행위를 다음에 따라 검사한다.
 
@@ -105,7 +105,7 @@
 - **수용 기관 실패:** 해산, 인증 상실 또는 축소 명령 시 회원에게 기본 90일의 **수용 기관 대체 기간**을 주어 지위 공백 없이 다른 기관이나 직접 경로를 채택하게 한다. 채택 문서는 이유와 함께 다른 기간을 공개할 수 있다.
 - **표본 검사:** [하위 본문 9-B §3.2 등급별 조정](subcore_09.020_institutional_alignment_certification_evaluation.md#32-scaling-by-class)에 따른 수용 기관 인증은 기관이 맡은 자리와 대조해 회원 행위를 표본 검사한다.
 
-**참조 사례.** [하위 본문 10-B §7.1 직무 분리](subcore_10.020_standing_assessment.md#71-separation-of-duties)의 지위 기록 수명주기인 요청(자리 1) → 검증(자리 2) → 입력 및 보관(자리 3) → 이의(자리 4)는 네 핵심 자리의 사례다. [제17장 §6 긴급 조치와 지속 입증 부담](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)의 억제 계획인 억제(자리 6), 참여 조건(자리 7), 지속 입증(자리 2)은 시간 제한 자리의 사례다. 이 목록과 원 소관 본문이 다르면 원 본문이 우선한다.
+**참조 사례.** [하위 본문 10-B §7.1 직무 분리](subcore_10.020_standing_assessment.md#71-separation-of-duties)의 지위 기록 수명주기인 요청(자리 1) → 검증(자리 2) → 입력 및 보관(자리 3) → 이의(자리 4)는 네 핵심 자리의 사례다. [제16장 §6 긴급 조치와 지속 입증 부담](core_15.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)의 억제 계획인 억제(자리 6), 참여 조건(자리 7), 지속 입증(자리 2)은 시간 제한 자리의 사례다. 이 목록과 원 소관 본문이 다르면 원 본문이 우선한다.
 
 ---
 

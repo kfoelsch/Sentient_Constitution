@@ -8,7 +8,7 @@
 <summary><strong><span style="color: #2563eb;">অনুসরণ-সূত্র</span></strong></summary>
 
 - ঊর্ধ্বতন উৎস: নীতিমালা: [অধ্যায় দুই §3.1 ন্যায্যতা](../../../../../../../core_02.000_values_principles.md#31-fairness) (2.000 §3.1), বিশেষত [অধ্যায় দুই §3.1.2 সুবিধা ও বোঝা](../../../../../../../core_02.000_values_principles.md#312-benefits-and-burdens) (2.000 §3.1.2)।
-- নিম্নতন উৎস: [অধ্যায় একুশ §3 পশ্চাদ্‌গমন-নিষেধের ন্যূনতম সীমা](../../../../../../../core_21.000_non_regression.md#3-non-regression-floor) (21.000 §3) (*শ্রেণিগুলোর মধ্যে আপস*)।
+- নিম্নতন উৎস: [অধ্যায় বিশ §3 পশ্চাদ্‌গমন-নিষেধের ন্যূনতম সীমা](../../../../../../../core_19.000_non_regression.md#3-non-regression-floor) (20.000 §3) (*শ্রেণিগুলোর মধ্যে আপস*)।
 - এর সঙ্গে পড়ুন:
   - [সুরক্ষিত বৈশিষ্ট্য](../../../../definitions/community_and_fairness.md#defp-s33-protected-characteristics),
   - [মূলগত ন্যায্যতা](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness),

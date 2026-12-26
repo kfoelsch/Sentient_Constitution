@@ -1,7 +1,7 @@
 <!--
 locale: tr
 source_file_sha256: 9903fc88da961ae819b4f796b650031de4a5e93c86a34eca3aef6463a8ac7b65
-source_section_sha256: 3914ec473361ec753529520e013c66cc8e392e67a69b3926c09666e514dbc666
+source_section_sha256: abf8727b38ca354ec26b75f7d6c8132ef2f6255c78788a2b6cadf3222f6a8b22
 source_title: Article XXV-E: Recognized Sentients and Non-Territorial Participation
 source_anchor: #article-xxv-e-recognized-sentients-and-non-territorial-participation
 status: AI-assisted draft; requires human review
@@ -12,7 +12,7 @@ status: AI-assisted draft; requires human review
 <summary><strong><span style="color: #2563eb;">İz</span></strong></summary>
 
 - Üst kaynak: İlkeler: [İkinci Bölüm §7 Özgürlük](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) ve [İkinci Bölüm §16.4 Uyumlu Öz-Örgütlenme](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) (2.040 §16.4).
-- Birlikte okuyun: sıfır rejim olmaması asgari güvencesi için [Madde XXV-C](#article-xxv-c-non-statelessness) (*Vatansız Olmama*); birincil/yedek tanıma ve kısıtlı statü için [Madde XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) (*Tanıma Sorumluluğu, Geçici Süreklilik ve Kısıtlı Statü*); oy hakkı kuralları için [Madde X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Yönetime Katılım ve Oy Hakkı*) ve [Alt Çekirdek 20-C Oy Hakkı](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement); katkı statüsü ve yeterlilik izinleri için [Madde XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*Statü ve Katılım Durumu*); mahremiyet ve kimlik koruması için [Alt Çekirdek 4-A Veri Türleri](subcore_04.010_data_types.md#subcore-4-a-data-types).
+- Birlikte okuyun: sıfır rejim olmaması asgari güvencesi için [Madde XXV-C](#article-xxv-c-non-statelessness) (*Vatansız Olmama*); birincil/yedek tanıma ve kısıtlı statü için [Madde XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) (*Tanıma Sorumluluğu, Geçici Süreklilik ve Kısıtlı Statü*); oy hakkı kuralları için [Madde X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Yönetime Katılım ve Oy Hakkı*) ve [Alt Çekirdek 19-C Oy Hakkı](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement); katkı statüsü ve yeterlilik izinleri için [Madde XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*Statü ve Katılım Durumu*); mahremiyet ve kimlik koruması için [Alt Çekirdek 4-A Veri Türleri](subcore_04.010_data_types.md#subcore-4-a-data-types).
 +</details>
 +
 +<details>
@@ -39,7 +39,7 @@ status: AI-assisted draft; requires human review
 +  - bağımsız forumlara ve [Giderim ve Onarıma](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) erişmek.
 +
 +  Fiziksel sınırlar, dış devlet vatandaşlığı, fiziksel ikametin bulunmaması veya altyapı; sanal ya da bölge dışı bir benimseyen toplulukta tanınma istemesini, katılmasını veya katkıda bulunmasını engellemek için kullanılamaz.
-+- **Bölge dışı katılım ile yerel bölgesel oy hakkı:** Tanınma, temel Haklar Tabanı statüsünü, katkı yollarını ve bölge dışı topluluk katılımını güvence altına alır. Benimseyen rejim fiziksel bir bölgeyi de yönetiyorsa (arazi, yerel altyapı veya fiziksel ikamet gibi), yalnızca yerel bölgesel oylamayı veya fiziksel ev sahipliğini **Madde X-B** (*Yönetime Katılım ve Oy Hakkı*) ve [Alt Çekirdek 20-C Oy Hakkı](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) uyarınca yerel paya veya ikamete bağlayabilir; tanınan bir duyarlı varlığın temel haklarını, katkı kredisini veya bölge dışı katılımını azaltamaz.
++- **Bölge dışı katılım ile yerel bölgesel oy hakkı:** Tanınma, temel Haklar Tabanı statüsünü, katkı yollarını ve bölge dışı topluluk katılımını güvence altına alır. Benimseyen rejim fiziksel bir bölgeyi de yönetiyorsa (arazi, yerel altyapı veya fiziksel ikamet gibi), yalnızca yerel bölgesel oylamayı veya fiziksel ev sahipliğini **Madde X-B** (*Yönetime Katılım ve Oy Hakkı*) ve [Alt Çekirdek 19-C Oy Hakkı](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement) uyarınca yerel paya veya ikamete bağlayabilir; tanınan bir duyarlı varlığın temel haklarını, katkı kredisini veya bölge dışı katılımını azaltamaz.
 +
 +**Sınır ötesi güvenlik ve çoğulculuk:**
 +

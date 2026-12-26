@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-G**. Until 2026-12-18 it was Subcore 4-C, in `subcore_04.090_adoption_transition_architecture.md`.
 >
 > **Upstream:** [Article XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*) and its subarticles **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*) through **Article XXXIII-H** (*Anti-Constitutional Use of Property and Resources*), plus [Article XXV-E](core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*Recognized Sentients and Non-Territorial Participation*) and [Article XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*).
-> **Downstream:** [CI-4.275](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (*Adoption Transition governance and institutional evolution*); [CS-4.350](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (*Adoption Transition constitution and migration governance*); [CF-16.450](corpus_forum/cf_16.450_forum_continuity.md#cf-16450-forum-continuity) (*Forum continuity*).
+> **Downstream:** [CI-4.275](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (*Adoption Transition governance and institutional evolution*); [CS-4.350](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (*Adoption Transition constitution and migration governance*); [CF-15.450](corpus_forum/cf_15.450_forum_continuity.md#cf-15450-forum-continuity) (*Forum continuity*).
 
 </details>
 
@@ -218,7 +218,7 @@ Push 2 solves the staffing bottleneck across Push 3, Push 4, and Push 5 without 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*) and [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies).
+- Upstream: [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*) and [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies) (7.000).
 
 </details>
 
@@ -228,7 +228,7 @@ Push 2 solves the staffing bottleneck across Push 3, Push 4, and Push 5 without 
 
 Push 3 stands up the core constitutional machinery that every later floor depends on:
 
-- **Enablers first:** prioritize building the independent public offices in [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies) and the six forum families in [Chapter Seventeen §3 Forum Family Definitions](core_17.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication), starting with:
+- **Enablers first:** prioritize building the independent public offices in [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies) and the six forum families in [Chapter Sixteen §3 Forum Family Definitions](core_16.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication), starting with:
   - **challenges and checks:**
     - contest and review intake and interim restraint enforcement;
     - independent audit, verification, and disclosure custody;
@@ -262,7 +262,7 @@ Push 4 executes the prioritized migration of the legacy landscape mapped in Push
 - **Order and continuity:**
   - **Priority order:** sequence legacy institutions under **CI-4.275 §5** (*Prioritizing institutional Adoption Transition targets*) and legacy systems under **CS-4.350 §7** (*Prioritizing System Adoption Transition Targets*) — highest Rights-Floor exposure and enabling roles first, with ease ordering work only within an exposure group.
   - **No gap year in essentials:** legacy institutions delivering **Article III-A** (*Survival*) essentials or comparable core services must maintain uninterrupted continuity of service during cutover:
-    - use pilots, staged cutovers, or fallback continuity arrangements under **CF-16.450** (*Forum continuity*) and **CS-4.350 §5** (*Failure Handling, Off-Ramps, and Re-Baselining*).
+    - use pilots, staged cutovers, or fallback continuity arrangements under **CF-15.450** (*Forum continuity*) and **CS-4.350 §5** (*Failure Handling, Off-Ramps, and Re-Baselining*).
 - **Bringing each one in:**
   - **Re-chartering and certification:**
     - **institutions:** each migrating institution adopts a compliant Institutional Charter and enters certification review under Chapter Nine; and

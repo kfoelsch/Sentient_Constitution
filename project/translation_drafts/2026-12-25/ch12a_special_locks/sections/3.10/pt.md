@@ -1,6 +1,6 @@
 <!-- locale: pt -->
 <!-- source-file-sha256: 77b0b809e112e26ceb9f823c89818268b3ef9e450f6a0cca8a246be5fd80e108 -->
-<!-- canonical-section-sha256: 6b46b352c7c2cb40dd1c24ee227d3eaf77ad81c45e96a51411429b4af445e9db -->
+<!-- canonical-section-sha256: 3751be51ff1d61ca36dc4346efdb3cca6b6e6aafb287cd34e08e9852c7cbef99 -->
 <!-- source-title: 3.10 Creation Lock -->
 <!-- source-anchor: #310-creation-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,7 +34,7 @@ Esta regra preenche os campos de aplicação de [Capítulo Doze §4.5.10 Bloquei
 
 - **Condições corretivas:**
   - financiamento integral de contenção e reparação para sencientes existentes afetados é garantido e entregue ([Capítulo Treze §5.1 Capacidade e financiamento de remediação](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding));
-  - defeitos estruturais de segurança e governança são corrigidos e verificados por auditoria independente de [Domínio de Fórum Técnico](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains); e
+  - defeitos estruturais de segurança e governança são corrigidos e verificados por auditoria independente de [Domínio de Fórum Técnico](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains); e
   - constatação independente de restauração verifica que o risco de repetição foi materialmente reduzido.
 - **Indispensabilidade nunca o retira:** desculpa, tempo, capital, escala de mercado ou alegações de indispensabilidade tecnológica ou econômica não retiram por si o bloqueio.
 - **Em etapas:** a restauração começa com testes estritamente limitados e auditados independentemente antes de retomar autoridade mais ampla de instanciação.

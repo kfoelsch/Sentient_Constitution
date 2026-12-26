@@ -40,11 +40,11 @@
 Viện dẫn tác động cao hoặc ổn định mà không qua phép thử giới hạn thông thường không biện minh cho việc làm nản hoạt động được bảo vệ.
 
 - Tiền không phải lời nói. Cho hay chi tiền, tín dụng hoặc hỗ trợ hiện vật nhằm ảnh hưởng lựa chọn, quyết định hay cơ quan quyết định là hành vi. Mỗi hữu thể có toàn quyền dùng tiếng nói mình, không có quyền chi bất kỳ số tiền nào để khuếch đại.
-  - Giới hạn đóng góp và chi tiêu ảnh hưởng lựa chọn được phép và được dự liệu, không xét như giới hạn nội dung hay người nói. Gồm trần, nguồn hợp lệ, chi bên thứ ba ở 20 §3.2.4 và sàn quà, tài trợ ở XVI-B/C. [20 §3.2.4](core_20.000_governance.md#324-selection-funding-boundaries) · [XVI-B](#article-xvi-b-conflicts-of-interest-gifts-and-benefits) · [XVI-C](#article-xvi-c-funding-integrity)
+  - Giới hạn đóng góp và chi tiêu ảnh hưởng lựa chọn được phép và được dự liệu, không xét như giới hạn nội dung hay người nói. Gồm trần, nguồn hợp lệ, chi bên thứ ba ở 20 §3.2.4 và sàn quà, tài trợ ở XVI-B/C. [20 §3.2.4](core_18.000_governance.md#324-selection-funding-boundaries) · [XVI-B](#article-xvi-b-conflicts-of-interest-gifts-and-benefits) · [XVI-C](#article-xvi-c-funding-integrity)
   - Giới hạn phải trung lập quan điểm, áp dụng như nhau cho ứng viên, mục tiêu và đảng, không bịt tiếng đối lập. Trần và công bố không được ngăn hữu thể có phương tiện thông thường tham gia.
 - Biểu đạt không che chở hành vi. Khi lời nói, xuất bản, thiết kế hay chính sách thực hiện gây hại, quấy rối và bắt nạt, tàn ác hoặc phân biệt, xét theo điều nói, kêu gọi hay làm. Cá nhân và tổ chức cùng phép thử. Phê bình không là hại theo 2 §7.5. [2 §7.5](core_02.000_values_principles.md#75-expression-and-the-harm-line)
   - Nếu biểu đạt của mình là phương tiện vi phạm đã xác minh như quấy rối, lạm dụng, thao túng tâm lý, đe dọa hay gian lận, có thể khóa lặp lại theo 12 §4.4.8. Phải chịu kiểm tra cao nhất và gọi theo hành vi, không theo quan điểm hay chủ đề. Phê bình, bất đồng, biểu tình hòa bình, báo chí, kiến nghị, lời chứng, bào chữa và tố giác vẫn được bảo vệ. [12 §4.4.8](core_12.000_violation_consequences.md#448-expression-locks)
 
-XI-B, XI-C, XI-E và XII-A đặt sàn hiến pháp, chưa phải toàn bộ luật cho nền tảng, nhà đài hay phòng tin. Chương 24 điều chỉnh cấp phép, công nhận, phát sóng, điều tiết và hội họp số mà không hạ sàn. [24](core_24.000_incorporation.md)
+XI-B, XI-C, XI-E và XII-A đặt sàn hiến pháp, chưa phải toàn bộ luật cho nền tảng, nhà đài hay phòng tin. Chương 23 điều chỉnh cấp phép, công nhận, phát sóng, điều tiết và hội họp số mà không hạ sàn. [24](core_22.000_incorporation.md)
 
 Có thể xung đột với đồng thuận XII-B, tham gia XIV, liêm chính thông tin XXII, kiểm toán XVIII-A và hoạt động bảo vệ XXVII-E. Giải quyết theo 2 §12.1.5 mà không làm yếu sàn nào.

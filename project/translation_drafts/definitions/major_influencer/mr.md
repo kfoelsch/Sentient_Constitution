@@ -8,7 +8,7 @@ AI-सहाय्यित भाषांतराचा मसुदा, अ�
 - उच्चस्तरीय स्रोत: [Subcore 7-I §7.1 प्रमुख प्रभावकर्ता कोण आहे](../../../../../../../subcore_07.090_public_disclosure_office.md#71-who-is-a-major-influencer) (S7-I §7.1), जे मर्यादा ठरवते.
 - पुढील संदर्भ:
   - [Subcore 7-I §7.2 प्रमुख प्रभावकर्त्याची नोंद](../../../../../../../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record) (S7-I §7.2); आणि
-  - [Subcore 17-D §4 जतन वर्ग आणि भौतिक बॅकअप](../../../../../../../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup), ज्यात प्रमुख प्रभावकर्त्याची नोंद अत्यावश्यक नोंद म्हणून नमूद आहे.
+  - [Subcore 15-D §4 जतन वर्ग आणि भौतिक बॅकअप](../../../../../../../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup), ज्यात प्रमुख प्रभावकर्त्याची नोंद अत्यावश्यक नोंद म्हणून नमूद आहे.
 - समूह घटक: [शासन रचना, विकेंद्रीकरण आणि केंद्रीकरण](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - यांच्यासह वाचा:
   - [हितसंबंधित पक्ष](../../../../definitions/governance_architecture.md#defa-s46-interested-party),

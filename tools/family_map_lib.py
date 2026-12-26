@@ -27,7 +27,7 @@ def iter_entries(data: dict[str, Any]) -> Iterator[dict[str, Any]]:
 
 
 def family_files(data: dict[str, Any]) -> dict[str, str]:
-    """Map canonical family IDs (CI-16.210, CS-20.305, CJS-24.110, CF-16.405) to repo-relative files."""
+    """Map canonical family IDs (CI-15.210, CS-19.305, CJS-23.110, CF-15.405) to repo-relative files."""
     mapping: dict[str, str] = dict(CS_PART_DEFAULTS)
     for entry in iter_entries(data):
         if entry.get("status") == "reserved":
@@ -76,7 +76,7 @@ def cs_section_home(data: dict[str, Any], section_id: str) -> str | None:
 
 
 def resolve_section_file(data: dict[str, Any], section_id: str) -> str | None:
-    """Resolve CI-8.210 §3 / CJS-3.120 §8 / CS-4.345 §8 / CF-16.450 to a subfile."""
+    """Resolve CI-8.210 §3 / CJS-3.120 §8 / CS-4.345 §8 / CF-15.450 to a subfile."""
     text = section_id.strip().strip("*")
     files = family_files(data)
     # Exact map ids such as CS-5A are not dotted reader-facing chapter numbers.

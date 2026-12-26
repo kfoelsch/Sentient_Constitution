@@ -1,6 +1,6 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 60c7491a897a97b7bfdc274b8c25e086ab5ccb7522ce3afd34dadf53b21feae5 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: f7393408e3393d210dc9575f56d7a3cfc955af67c53c8843609be3ec356517af -->
 <!-- source-title: 8. Handling a Standing Record -->
 <!-- source-anchor: #8-handling-a-standing-record -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,12 +28,12 @@
   - **సవాలు:**
     - [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) మరియు
     - [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*స్థితి రికార్డుపై సవాలు దాఖలుకు ముందే నమోదు చేసి పంపాలి*);
-    - [Chapter Sixteen §5](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (16.000 §5) (*వేదిక చేరిన తర్వాత స్థితి రికార్డు వివాదాలు*);
+    - [Chapter Fifteen §5](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (15.000 §5) (*వేదిక చేరిన తర్వాత స్థితి రికార్డు వివాదాలు*);
   - **కాలం, ప్రతులు:**
-    - [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*సంరక్షణ పొడిగించలేని స్థాయి గడువులు*), అలాగే
+    - [Chapter Sixteen §5](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*సంరక్షణ పొడిగించలేని స్థాయి గడువులు*), అలాగే
     - [Article XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*పరస్పర కార్యాచరణ, బదిలీ సామర్థ్యం, నిష్క్రమణ సమగ్రత*) (*వ్యక్తి స్వంత రికార్డు ప్రతిలో వదలగలవి*);
     - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*సకాల పరిష్కారం, ఆలస్య నిరోధ కనీసం*), అలాగే
-    - [Subcore 17-D §4 Retention Classes and Physical Backup](subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) (*ఆవశ్యక రికార్డులు, భౌతిక బ్యాకప్‌ల స్థలాలు*).
+    - [Subcore 15-D §4 Retention Classes and Physical Backup](subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) (*ఆవశ్యక రికార్డులు, భౌతిక బ్యాకప్‌ల స్థలాలు*).
 - దిగువ సూచనలు: [Subcore 10-D §3 Question 2 measures only Standing Records entered under §7 and this section](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it); [Subcore 10-F Standing Integration](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*ప్రశ్న 3 ప్రభావాల జాడ సంబంధిత రికార్డు వరకు తెలుస్తుంది*).
 
 </details>

@@ -1,6 +1,6 @@
 <!-- locale: zh -->
 <!-- source-file-sha256: 4a3e6f7c8aaa6fca7f25228f78a1c47eae1da4619e7437e114749a367da0d0ef -->
-<!-- canonical-section-sha256: b534dc7b0720e62ae7f7b0e74da8440a864f0d4d61518c26163a04eff958a4a1 -->
+<!-- canonical-section-sha256: c0349158959d584597f7aaca0c2dc29d268614237caaac09144298762950b575 -->
 <!-- source-title: CHAPTER THIRTEEN: FINAL STANDING EFFECT, RESTORATION, AND ENFORCEMENT -->
 <!-- source-anchor: #chapter-thirteen-final-standing-effect-restoration-and-enforcement -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
 
 - 上游：[第十一章](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences)（11.000）（*贡献结果*）；[第十二章](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks)（12.000）（*违规结果与限制*）；[副编10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)（*决策顺序*）。
 - 本文件：问题3的最终地位影响、恢复与重新评估、执行实效与救济系统。
-- 下游：[第十四章](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)（14.000）（*仅认定*）；[第十六章](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)（16.000）（*论坛监督*）；[CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity)（*救济系统与机构救济能力*）。
+- 下游：[第十四章](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)（14.000）（*仅认定*）；[第十五章](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)（15.000）（*论坛监督*）；[CI-18.210](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity)（*救济系统与机构救济能力*）。
 - 应用示例（不增加规则）：[CJS-14.105 应用实例](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes)：[CJS-14.105 §10 问题 3 路由模式](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns)。
 </details>
 

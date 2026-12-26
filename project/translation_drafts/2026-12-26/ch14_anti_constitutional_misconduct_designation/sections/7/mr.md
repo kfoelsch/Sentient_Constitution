@@ -1,6 +1,6 @@
 <!-- locale: mr -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 0cf9c5e71b579266f3a9a2b72cda61a3b3ebd2a2616fc0d14008472efb4680c4 -->
+<!-- canonical-section-sha256: 4964522c13795926bc98f76b369069feee807be5609e44e9b8ff33faa50b3602 -->
 <!-- source-title: 7. Due-Process Safeguards, Remedy, and Prevention -->
 <!-- source-anchor: #7-due-process-safeguards-remedy-and-prevention -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -23,7 +23,7 @@
   - [उपप्रकरण 14-A — §7.2](subcore_14.010_misconduct_pattern_applications.md#72-infrastructure-denial-destruction-or-dependency-cutoff-conduct) (*पायाभूत सुविधा नाकारणे, नाश किंवा अवलंबित्व तोडणे*);
   - [उपप्रकरण 14-A — §8](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction) (*उत्तरदायित्वात अडथळा*).
 - उत्तरवर्ती: [§7.1](#71-remedy-and-correction-anti-constitutional) (*भरपाई व दुरुस्ती (संविधानविरोधी)*); [§7.2](#72-prevention--anti-constitutional-locks) (*प्रतिबंध — संविधानविरोधी लॉक*); [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*ऐच्छिक सार्वजनिक उत्तरदायित्व अभिव्यक्ती (संविधानविरोधी)*).
-- मंच शिस्त: [प्रकरण सोळा §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) व [प्रकरण सतरा §4 पुढील स्तरावर संदर्भ व निर्णयासाठी प्रश्न](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) मूलभूत अखंडता नेतृत्व, मंच कुटुंबातील योग्य प्रक्रिया, हस्तांतरण व प्रमाणन समाविष्ट करतात. **विभाग ७** हा **चौथ्या प्रकरणातील** **अनुच्छेद XXIX** (*सत्यापित उल्लंघनानंतर न्याय*) सोबत वाचा.
+- मंच शिस्त: [प्रकरण पंधरा §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) व [प्रकरण सोळा §4 पुढील स्तरावर संदर्भ व निर्णयासाठी प्रश्न](core_15.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (16.000 §4) मूलभूत अखंडता नेतृत्व, मंच कुटुंबातील योग्य प्रक्रिया, हस्तांतरण व प्रमाणन समाविष्ट करतात. **विभाग ७** हा **चौथ्या प्रकरणातील** **अनुच्छेद XXIX** (*सत्यापित उल्लंघनानंतर न्याय*) सोबत वाचा.
 - सोबत वाचा: [अनुच्छेद XXIX-A: न्यायाचे उद्दिष्ट व व्याप्ती](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) समीक्षा व प्रकाशन हमींसाठी; [उपप्रकरण 3-A to 3-C](subcore_03.010_definition_structure.md) प्रकाशनासाठी मानके शोधणे; [प्रकरण बारा §3](core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (12.000 §3)(*Violation, Correction, आणि Prevention*) या विभागाने विशेष केलेल्या सर्वसाधारण भरपाई → कुलपे → अभिव्यक्ती नियमांसाठी.
 </details>
 

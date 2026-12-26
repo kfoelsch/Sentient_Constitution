@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 7f665ed36c7dac273d11a814461ee7debb2a77c7df98e6e1736f2f6a31491961 -->
-<!-- canonical-section-sha256: 52ae251c9894be3c3efe1a2a06b747a1d77828beddc2472c9b848f53408fa165 -->
+<!-- source-file-sha256: 6cb8f8dddc6ac7e990564b14b443487af3d736dd69a61c1f05da45344415d567 -->
+<!-- canonical-section-sha256: e692a2cc0171d94f2a5704d29ba7d055d1267adb7a0d8466e23061dc70d5ca35 -->
 <!-- source-title: 4. Whole-Institution Certification Evaluation -->
 <!-- source-anchor: #4-whole-institution-certification-evaluation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,7 +25,7 @@
 - 结合阅读:
   - **CI-6.205 §3** (*权限链与授权控制*) and **CI-6.205 §6** (*系统和机构章程内容、审查及成立模板*);
   - **CI-4.215** (*资源管理与激励健全性*);
-  - **CI-6.210** (*利益冲突健全性、防控制与防腐败*), **CI-4.205** (*透明度、参与及可及的质疑和服务渠道*), and **CI-19.210** (*救济系统与机构纠正能力*), 问题 8.
+  - **CI-6.210** (*利益冲突健全性、防控制与防腐败*), **CI-4.205** (*透明度、参与及可及的质疑和服务渠道*), and **CI-18.210** (*救济系统与机构纠正能力*), 问题 8.
 
 </details>
 

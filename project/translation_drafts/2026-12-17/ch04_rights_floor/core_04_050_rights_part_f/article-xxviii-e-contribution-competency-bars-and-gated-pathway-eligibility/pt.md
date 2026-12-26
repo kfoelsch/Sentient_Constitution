@@ -14,7 +14,7 @@
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation)
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)
 - [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
-- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Nineteen §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - [Subcore 10-B](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) · [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) · XXVIII-F
 
 </details>
@@ -43,7 +43,7 @@
 
 A elegibilidade para participação comum, função de confiança, supervisão, voto de governança ou participação de partes interessadas deve basear-se em regras publicadas e provas atuais verificáveis, nunca só em reputação, tamanho ou prestígio passado. [§](definitions/community_and_fairness.md#defp-i10-ordinary-participation)
 
-- A participação comum, inclusive voto de governança, permanece aberta a quem cumpre as regras publicadas e não tem bloqueio ativo. As regras seguem o Capítulo Dez, ficam sob auditoria contínua e mudam com a prova atual. [§6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- A participação comum, inclusive voto de governança, permanece aberta a quem cumpre as regras publicadas e não tem bloqueio ativo. As regras seguem o Capítulo Dez, ficam sob auditoria contínua e mudam com a prova atual. [§6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - Contribuições verificadas são registradas separadamente como Natureza da Contribuição exclusivamente positiva no eixo de contribuição segundo 10-B §4. Podem apoiar habilitação ou função de confiança. Nunca apagam, compensam, reduzem por média ou substituem dano pendente; seu papel limitado na reavaliação está em XXVIII-F. [10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) [§](definitions/standing.md#defa34-contribution-nature) [§4.4](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) [XXVIII-F](#article-xxviii-f-violations-and-standing-locks)
 
 Algumas funções de confiança ou risco exigem competência demonstrada segundo o Capítulo Onze §3.2. [§3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)

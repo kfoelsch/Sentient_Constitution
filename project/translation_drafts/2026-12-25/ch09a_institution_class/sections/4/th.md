@@ -1,6 +1,6 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 0001dd51af3c357b0519d7ab8810c05abf9dd7ea2016bd9f60feb22237e1f736 -->
-<!-- canonical-section-sha256: c8f416cdfffa156775194419425c8a46a0663a5011e4c07e8d0fef290103af2d -->
+<!-- source-file-sha256: f3344c49915409bdf5b707fb699b18cd45f1fc4891649dc50d2cf7f55a3c4f89 -->
+<!-- canonical-section-sha256: c043da3c4bafdf0913a479d69d62b15a5ff3038a75b0b85aa51b39710ec64bfc -->
 <!-- source-title: 4. The Eight Evaluation Items -->
 <!-- source-anchor: #4-the-eight-evaluation-items -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -75,13 +75,13 @@
        - ปลอดจากผลประโยชน์ทับซ้อน การครอบงำ และการทุจริต ตาม **CI-6.210** (*ความซื่อตรงด้านผลประโยชน์ทับซ้อน การป้องกันการครอบงำและทุจริต*)
        - เปิดเผยและเข้าถึงได้ ตาม **CI-4.205** (*ความโปร่งใส การมีส่วนร่วม และช่องทางคัดค้านและบริการที่เข้าถึงได้*)
        - ใช้ทรัพยากรและแรงจูงใจอย่างเหมาะสม ตาม **CI-4.215** (*การดูแลทรัพยากรและความซื่อตรงของแรงจูงใจ*) และ
-       - สามารถแก้ไขอันตรายได้ ตาม **CI-19.210** (*ระบบเยียวยาและความสามารถแก้ไขของสถาบัน*)
+       - สามารถแก้ไขอันตรายได้ ตาม **CI-18.210** (*ระบบเยียวยาและความสามารถแก้ไขของสถาบัน*)
      - **กระบวนการของตน:** เฝ้าติดตามทุกกระบวนการที่สถาบันดำเนินการนอกระบบตามที่ [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires) กำหนดสำหรับประเภทการติดตาม และสอบสวนและแก้ไขสัญญาณ การขาดหรือรายงานผิดในการติดตามที่จำเป็นเป็นข้อค้นพบ กระบวนการในระบบทดสอบในการรับรองระบบนั้นตาม [Subcore 8-B §4.5 Duties for the System's Class](subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class)
      - **ข้อมูลตรวจสอบ:** สถาบันประเภท A, B หรือ C ต้องรักษาการส่งข้อมูลอัตโนมัติไปยังสำนักงานตรวจสอบสาธารณะตาม [Subcore 7-G §4.2 Automatic Audit Information](subcore_07.070_public_audit_office.md#42-automatic-audit-information) โดยครบถ้วนและไม่กรอง
-     - **หน้าที่ผู้ดูแล:** หากสถาบันเป็นผู้ดูแลระบบสำคัญตาม [§6 Classification as Steward](#6-classification-as-steward) ต้องปฏิบัติหน้าที่ตาม [CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*การดูแลระบบสำคัญ*) ในระดับ [stewardship level](#7-stewardship-criticality-levels) ของตนจริง สถาบันที่เข้าเกณฑ์แต่ไม่ถือว่าตนเป็นผู้ดูแลเป็นข้อค้นพบ
+     - **หน้าที่ผู้ดูแล:** หากสถาบันเป็นผู้ดูแลระบบสำคัญตาม [§6 Classification as Steward](#6-classification-as-steward) ต้องปฏิบัติหน้าที่ตาม [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*การดูแลระบบสำคัญ*) ในระดับ [stewardship level](#7-stewardship-criticality-levels) ของตนจริง สถาบันที่เข้าเกณฑ์แต่ไม่ถือว่าตนเป็นผู้ดูแลเป็นข้อค้นพบ
    - **ช่องทางที่ใช้ได้จริง:**
      - สำหรับหน้าที่จากข้อความสถาบัน ทดสอบว่าช่องทางกำกับดูแล รับผิด มีส่วนร่วม และความทันเวลามีอยู่ ใช้ได้จริง และตอบภายในเวลาที่สถาบันระบุหรือไม่
-     - เวลาดังกล่าวต้องไม่เกินขอบเขตขั้นต่ำของประเภทสถาบัน ([Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*พื้นการแก้ไขทันเวลาและป้องกันความล่าช้า*) และเป้าหมายระดับที่ตรงกันใน [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)) การระบุเวลานานกว่านั้นเป็นข้อค้นพบเอง
+     - เวลาดังกล่าวต้องไม่เกินขอบเขตขั้นต่ำของประเภทสถาบัน ([Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*พื้นการแก้ไขทันเวลาและป้องกันความล่าช้า*) และเป้าหมายระดับที่ตรงกันใน [Subcore 15-B §3 Stage Targets and Outer Bounds](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)) การระบุเวลานานกว่านั้นเป็นข้อค้นพบเอง
      - ช่องทางที่มีแต่บนกระดาษ เข้าไม่ถึง หรือไม่ตอบทันเวลา แต่ละอย่างเป็นข้อค้นพบ
    - หน้าที่ยังคงอยู่ในข้อความเดิม ให้อ้างถึงโดยไม่กล่าวซ้ำ ข้อเท็จจริงที่พบในรายการ 3 ถึง 5 ไม่นำมาวินิจฉัยซ้ำในข้อนี้
 

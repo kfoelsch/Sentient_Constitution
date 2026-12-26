@@ -34,7 +34,7 @@ La conscription, les déploiements d’urgence et la responsabilité de la force
   - Elle ne peut dépendre des caractéristiques protégées ou de leurs substituts matériels.
   - L’objection de conscience, les visions du monde comparables et le refus de conscience sont protégés selon l’article XI-A (*Liberté de conscience, de religion et de vision du monde comparable*).
   - La contrainte fondée sur la seule classe de substrat, par exemple l’affectation de sentients synthétiques au combat pour ce seul motif, viole la non-exclusion liée à la sentience.
-- **Normalisation sous couvert d’urgence :** les cadres d’urgence qui normalisent effectivement la force ouverte sont non conformes au chapitre 17 §5.1 (*Mesures d’urgence et charge de leur maintien*) et aux dispositions d’autorisation et de proportionnalité de l’article XXVI-A (*Usage de la force, conflit armé et limites du pouvoir militaire*). Exemples
+- **Normalisation sous couvert d’urgence :** les cadres d’urgence qui normalisent effectivement la force ouverte sont non conformes au chapitre 16 §5.1 (*Mesures d’urgence et charge de leur maintien*) et aux dispositions d’autorisation et de proportionnalité de l’article XXVI-A (*Usage de la force, conflit armé et limites du pouvoir militaire*). Exemples
   - prolongation indéfinie ;
   - réautorisation routinière sans examen substantiel ;
   - extension à des actes non urgents.

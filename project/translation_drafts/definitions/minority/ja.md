@@ -8,7 +8,7 @@ AI 支援による翻訳草案、未レビュー。英語原文 `definitions/com
 <summary><strong><span style="color: #2563eb;">追跡情報</span></strong></summary>
 
 - 上流の根拠：原則：[第2章 §3.1 公正](../../../../../../../core_02.000_values_principles.md#31-fairness)（2.000 §3.1）、特に[第2章 §3.1.2 利益と負担](../../../../../../../core_02.000_values_principles.md#312-benefits-and-burdens)（2.000 §3.1.2）。
-- 下流の根拠：[第21章 §3 非後退の下限](../../../../../../../core_21.000_non_regression.md#3-non-regression-floor)（21.000 §3）（*クラス間のトレードオフ*）。
+- 下流の根拠：[第20章 §3 非後退の下限](../../../../../../../core_19.000_non_regression.md#3-non-regression-floor)（20.000 §3）（*クラス間のトレードオフ*）。
 - 以下と併せて読む：
   - [保護される特性](../../../../definitions/community_and_fairness.md#defp-s33-protected-characteristics)、
   - [実質的公正](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness)、

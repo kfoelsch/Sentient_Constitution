@@ -1,6 +1,6 @@
 <!-- locale: ur -->
 <!-- source-file-sha256: 77b0b809e112e26ceb9f823c89818268b3ef9e450f6a0cca8a246be5fd80e108 -->
-<!-- canonical-section-sha256: a2ee44e8451737d2910f4d8d99cb9abdc02a46051efb96ac08e4245e2c01e64d -->
+<!-- canonical-section-sha256: e86ebe879a9b6ecc556c7ccf6887fd7a6b68eae884e5d209386f8883677a5962 -->
 <!-- source-title: 3.9 Risk Authority Standing Lock -->
 <!-- source-anchor: #39-risk-authority-standing-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -56,7 +56,7 @@
 **مدت:**
 
 - **مدت کا تعین:**
-  - **بنیادی مدت درجے کے مطابق:** [باب ہفدہم §5 بروقت حل، اہمیت کے درجے اور تاخیر مخالف نظم](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*جائزے کا وقفہ*) کے سرٹیفکیشن وقفے کا پانچ گنا، درجوں کی الٹی ترتیب سے، تاکہ خطرہ اٹھانے والا نظام یا ادارہ جتنا اہم ہو مدت اتنی طویل ہو۔ اپنانے والے کا مقرر کردہ مختصر وقفہ اسے کم نہیں کرتا:
+  - **بنیادی مدت درجے کے مطابق:** [باب شانزدہم §5 بروقت حل، اہمیت کے درجے اور تاخیر مخالف نظم](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*جائزے کا وقفہ*) کے سرٹیفکیشن وقفے کا پانچ گنا، درجوں کی الٹی ترتیب سے، تاکہ خطرہ اٹھانے والا نظام یا ادارہ جتنا اہم ہو مدت اتنی طویل ہو۔ اپنانے والے کا مقرر کردہ مختصر وقفہ اسے کم نہیں کرتا:
     - **درجے A، B اور C:**
       - **درجہ A:** درجہ P کے پانچ تصدیقی وقفے؛
       - **درجہ B:** درجہ L کے پانچ تصدیقی وقفے؛

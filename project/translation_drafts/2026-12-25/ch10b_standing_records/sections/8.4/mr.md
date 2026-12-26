@@ -1,6 +1,6 @@
 <!-- locale: mr -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: adc92ecda4488d2f31f86d453e3fd152bede3bf14b1000eeec0316a7c9e59eef -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: e3feb57f902168b55492f668a8c7cba3f0f29dbfdfeeedda1929eeadaa97bf85 -->
 <!-- source-title: 8.4 Custody Is Not Delay, and Custody Is Not Ownership -->
 <!-- source-anchor: #84-custody-is-not-delay-and-custody-is-not-ownership -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 नोंदीचा ताबा आणि त्यावरील वाद पुढील अटींनुसार हाताळले जातात
 
 - **थांबू नका, पुढे पाठवा:** अभिलेख कोणी धारण करावा किंवा त्यावर कृती करावी हे स्पष्ट नसेल तर नामित प्राधिकाऱ्याकडे किंवा स्वतंत्र प्राधिकाऱ्याकडे बाब पाठवा. आधी प्रश्न सुटण्याची वाट पाहू नका.
-- **विलंब नको:** [सतरावे प्रकरण §5 वेळेत निराकरण, महत्त्व स्तर व विलंबविरोधी शिस्त](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) व [अनुच्छेद XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*वेळेत निराकरण व विलंबविरोधी किमान मर्यादा*) मधील कालमर्यादांपलीकडे नोंद उघडी, बंद किंवा अदुरुस्त ठेवण्यासाठी या तीन गोष्टी वापरता येत नाहीत
+- **विलंब नको:** [सोळावे प्रकरण §5 वेळेत निराकरण, महत्त्व स्तर व विलंबविरोधी शिस्त](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) व [अनुच्छेद XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*वेळेत निराकरण व विलंबविरोधी किमान मर्यादा*) मधील कालमर्यादांपलीकडे नोंद उघडी, बंद किंवा अदुरुस्त ठेवण्यासाठी या तीन गोष्टी वापरता येत नाहीत
   - **अभिरक्षण-विवाद:** प्रस्थिति अभिलेख कोण धारण करतो यावरील विवाद;
   - **अनुपलब्ध नोंदकर्ता:** संपर्क न होऊ शकणारा आधीचा नोंदकर्ता; किंवा
   - **अनामित आसन:** अभिलेख-उघडण्याचा प्राधिकारी, अभिलेख अभिरक्षक किंवा आव्हान-आसन नामित केलेले नाही — प्रणाली सनद किंवा संस्थात्मक सनदेत ते अनामित असल्यामुळे ([§7.7 प्रणाली सनद किंवा संस्थात्मक सनदेत आसन अनामित राहिल्यास](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)) किंवा अशी सनद अभिलेखापर्यंत पोहोचत नसल्यामुळे ([§7.8 कोणतीही प्रणाली सनद किंवा संस्थात्मक सनद प्रस्थिति अभिलेखापर्यंत पोहोचत नसल्यास पर्यायी व्यवस्था](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)).

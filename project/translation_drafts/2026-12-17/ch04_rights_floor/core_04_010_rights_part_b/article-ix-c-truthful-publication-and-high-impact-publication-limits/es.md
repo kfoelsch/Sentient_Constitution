@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: d5cfde52f38b965dcc8b763d05e7907dd09dc92eaa504c60d3e7956205a5f41f -->
+<!-- canonical-section-sha256: 5946325f28bfe1fecc1469f28735cf75faa39d371f16851b54c48cccf11ebbc9 -->
 <!-- source-title: Article IX-C: Truthful Publication and High-Impact Publication Limits -->
 <!-- source-anchor: #article-ix-c-truthful-publication-and-high-impact-publication-limits -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,7 +34,7 @@ Este Artículo establece la libertad de publicar de buena fe y sus límites:
   - La publicación debe cumplir la **[Buena fe](definitions/truth_and_publication.md#defa-i4-good-faith)** del **Capítulo Tres**.
   - La **imagen** identificable —incluida la voz y una representación sintética atribuida de manera creíble— sigue sujeta a las reglas por defecto del **Artículo IX-A** (*Autopropiedad de la imagen y la reputación*) y a su excepción de **información factual**.
   - El ejercicio de esta libertad debe preservar la integridad epistémica, incluida la representación exacta de la incertidumbre, las limitaciones y el contexto.
-  - Debe ajustarse a las expectativas de transparencia e integridad del texto de implementación adoptado e incorporado por el [Capítulo Veinticuatro](core_24.000_incorporation.md).
+  - Debe ajustarse a las expectativas de transparencia e integridad del texto de implementación adoptado e incorporado por el [Capítulo Veintitrés](core_22.000_incorporation.md).
   - Los seres sintientes pueden compartir observaciones, pruebas e interpretaciones de buena fe que no presenten como hechos estados internos inferidos.
 - **Límites (agrupados):** La publicación fuera de esta libertad queda limitada por [Publicación y comunicación de alto impacto](definitions/truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · Verdad e integridad epistémica).
   - veracidad e imprudencia;

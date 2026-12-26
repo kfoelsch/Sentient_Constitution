@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 5db5d6afd71815375ea3b1e0aa84709f4d77442a04b82dd11707ed62637ebc76 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: 510c8e147dd75d64fdbf5447182895a0d10263efe0a0dacf13c04936a7b57a07 -->
 <!-- source-title: 7. Record Custody and Opening Authority -->
 <!-- source-anchor: #7-record-custody-and-opening-authority -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -38,10 +38,10 @@
     - [Subnúcleo 6-A §7 Catálogo de puestos — arquetipos de funciones y límites operativos](subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries) — los cuatro puestos de registro como tipos 1–4, con la regla de puesto incorrecto.
   - **Investigación y respaldo:**
     - [Subnúcleo 6-A §9 Sin autoinvestigación](subcore_06.010_constitutional_lanes.md#9-no-self-investigation) y
-    - **CF-16.435 §9** (*Registros, derivaciones y rutas de respaldo*) para transmitir hallazgos verificados;
-    - [Subnúcleo 16-A — §6 Límites de la competencia inicial predeterminada](subcore_16.010_forum_intake_default_venue.md#6-lead-default-limits) (S16-A §7) (*respaldo contra juzgarse a sí mismo*);
+    - **CF-15.435 §9** (*Registros, derivaciones y rutas de respaldo*) para transmitir hallazgos verificados;
+    - [Subnúcleo 15-A — §6 Límites de la competencia inicial predeterminada](subcore_15.010_forum_intake_default_venue.md#6-lead-default-limits) (S15-A §7) (*respaldo contra juzgarse a sí mismo*);
   - **Custodia:**
-    - [CS-20.305 §10 Acción atribuible inspeccionable](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) (*quién autorizó; el registro de actividad no es el Registro de Posición*);
+    - [CS-19.305 §10 Acción atribuible inspeccionable](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) (*quién autorizó; el registro de actividad no es el Registro de Posición*);
     - [Capítulo Dos §16.5](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) (2.040 §16.5) (*detener, rechazar, documentar, elevar*).
 - Desarrollos posteriores: [§8](#8-handling-a-standing-record) (*qué hacen los titulares una vez resuelta la custodia*); [Subnúcleo 10-D §3 Pregunta 2 mide solo Registros ingresados según esta sección y §8](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it); [Subnúcleo 10-F Integración de la posición](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*efectos de Pregunta 3 trazables a un registro atribuido*).
 

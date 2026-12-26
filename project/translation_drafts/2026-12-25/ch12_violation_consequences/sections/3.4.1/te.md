@@ -1,6 +1,6 @@
 <!-- locale: te -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: 654d625104f48fcc1582863af7b19510bde92053e9c358f00267159696ec3414 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: aa4d14eeda669d6f471cc715306523953a8bd05da0063c1a4e4852d7757adda3 -->
 <!-- source-title: 3.4.1 Opened-Remedy Precondition -->
 <!-- source-anchor: #341-opened-remedy-precondition -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,6 +19,6 @@
   - నిధుల మూలం; మరియు
   - ప్రారంభ తేదీ.
 - **అవసరం లేనిది:** పరిహారం పూర్తి కావడం. తెరిచిన పరిహార రికార్డు అవసరం.
-- **వర్తించనిది:** [అధ్యాయం పదిహేడు §4 మధ్యంతర రక్షణ](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection)లోని మధ్యంతర రక్షణ చర్యలకు, [మధ్యంతర నిలుపుదల](definitions/accountability_and_redress.md#defa-s113-interim-hold)తో సహా, తెరిచిన పరిహార రికార్డు అవసరం లేదు, ఎందుకంటే అది నిరోధం కాదు.
-- <a id="341-special-locks-urgency-bridge"></a>**ప్రత్యేక నిరోధాలు:** [§4.5 ప్రత్యేక నిరోధాలు](#45-special-locks)లోని ప్రత్యేక నిరోధాలకూ ఈ షరతు వర్తిస్తుంది. పరిహార రికార్డు కోసం వేచి ఉండటం తీవ్రమైన హానికి దారితీస్తే ముందుగా నిరోధం విధించవచ్చు. అదే ధృవీకరించిన ఉల్లంఘన నిర్ధారణ పరిహార రికార్డు **తక్షణ సమీక్ష వ్యవధి** ([అధ్యాయం పదిహేడు §5 సకాల పరిష్కారం, ప్రాముఖ్యత స్థాయులు, ఆలస్య నిరోధం](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)) లో తెరవాలి. లేకపోతే తదుపరి నిబంధన ప్రకారం నిరోధం లోపభూయిష్టం. వేచి ఉండలేని హానిని నిర్ణయం నమోదు చేస్తుంది.
-- **లోపభూయిష్ట నిరోధం:** తెరిచిన పరిహార రికార్డు లేక విధించిన నిరోధం లోపభూయిష్టం. [అధ్యాయం పదిహేడు §5 సకాల పరిష్కారం, ప్రాముఖ్యత స్థాయులు, ఆలస్య నిరోధం](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) స్థాయి కాలంలో దాన్ని సరిచేయాలి లేదా మధ్యంతర రక్షణ పరిధికి తగ్గించాలి.
+- **వర్తించనిది:** [అధ్యాయం పదహారు §4 మధ్యంతర రక్షణ](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection)లోని మధ్యంతర రక్షణ చర్యలకు, [మధ్యంతర నిలుపుదల](definitions/accountability_and_redress.md#defa-s113-interim-hold)తో సహా, తెరిచిన పరిహార రికార్డు అవసరం లేదు, ఎందుకంటే అది నిరోధం కాదు.
+- <a id="341-special-locks-urgency-bridge"></a>**ప్రత్యేక నిరోధాలు:** [§4.5 ప్రత్యేక నిరోధాలు](#45-special-locks)లోని ప్రత్యేక నిరోధాలకూ ఈ షరతు వర్తిస్తుంది. పరిహార రికార్డు కోసం వేచి ఉండటం తీవ్రమైన హానికి దారితీస్తే ముందుగా నిరోధం విధించవచ్చు. అదే ధృవీకరించిన ఉల్లంఘన నిర్ధారణ పరిహార రికార్డు **తక్షణ సమీక్ష వ్యవధి** ([అధ్యాయం పదహారు §5 సకాల పరిష్కారం, ప్రాముఖ్యత స్థాయులు, ఆలస్య నిరోధం](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review)) లో తెరవాలి. లేకపోతే తదుపరి నిబంధన ప్రకారం నిరోధం లోపభూయిష్టం. వేచి ఉండలేని హానిని నిర్ణయం నమోదు చేస్తుంది.
+- **లోపభూయిష్ట నిరోధం:** తెరిచిన పరిహార రికార్డు లేక విధించిన నిరోధం లోపభూయిష్టం. [అధ్యాయం పదహారు §5 సకాల పరిష్కారం, ప్రాముఖ్యత స్థాయులు, ఆలస్య నిరోధం](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) స్థాయి కాలంలో దాన్ని సరిచేయాలి లేదా మధ్యంతర రక్షణ పరిధికి తగ్గించాలి.

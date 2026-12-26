@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: d536f59dc86dea30ad075224394aaa84e9ee71f344830b57ab2e6783a7a8d82f -->
+<!-- canonical-section-sha256: f2fabdeda1ec1a676d870447fcea57dd18dd4bce97afd0932a02d6a0359ae4d4 -->
 <!-- source-title: Article VIII-A: Family and Care Relationships -->
 <!-- source-anchor: #article-viii-a-family-and-care-relationships -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">追跡関係</span></strong></summary>
 
 - 上流：原則：[第一章 §7 自由](core_02.000_values_principles.md#7-freedom-bounded-agency)、[§7.1 制限の規律](core_02.000_values_principles.md#71-limitation-discipline)、[§5 真実](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint)。
-- 下流への接続: **VI-A** (*尊厳と道徳的地位の平等*); **VIII-B** (*生殖および系譜の自律*); **VIII-E** (*派生したセンティエントと親システムの関係*); **VIII-F** (*発達中のセンティエント、最善の利益、段階的能力*); **VIII-G** (*分離の禁止*); **VII-A** (*身体の自己所有*); **VII-B** (*心の自己所有*); [第24章](core_24.000_incorporation.md).
+- 下流への接続: **VI-A** (*尊厳と道徳的地位の平等*); **VIII-B** (*生殖および系譜の自律*); **VIII-E** (*派生したセンティエントと親システムの関係*); **VIII-F** (*発達中のセンティエント、最善の利益、段階的能力*); **VIII-G** (*分離の禁止*); **VII-A** (*身体の自己所有*); **VII-B** (*心の自己所有*); [第23章](core_22.000_incorporation.md).
 - 関連して読む：[家族、ケア、生殖の自律、インスタンス化](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation)（トピック群の中心）；派生した感知者と親システムの限界について**第VIII-E条**（*派生、インスタンス化、親システムとの関係*）；発達中の感知者の扱いについて[**Def.P3** *発達中の感知者、最善の利益基準、段階的能力*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability)；第五章 *家族関係とケア関係*；保護されたケア関係からの分離について**第VIII-G条**（*分離の禁止*）。
 
 </details>

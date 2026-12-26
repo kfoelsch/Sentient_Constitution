@@ -1,6 +1,6 @@
 <!-- locale: zh -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: d536f59dc86dea30ad075224394aaa84e9ee71f344830b57ab2e6783a7a8d82f -->
+<!-- canonical-section-sha256: f2fabdeda1ec1a676d870447fcea57dd18dd4bce97afd0932a02d6a0359ae4d4 -->
 <!-- source-title: Article VIII-A: Family and Care Relationships -->
 <!-- source-anchor: #article-viii-a-family-and-care-relationships -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">追溯关系</span></strong></summary>
 
 - 上游：原则：[第二章§7自由](core_02.000_values_principles.md#7-freedom-bounded-agency)、[§7.1限制纪律](core_02.000_values_principles.md#71-limitation-discipline)和[§5真理](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint)。
-- 下游: **VI-A** (*尊严与平等道德地位*); **VIII-B** (*生育与谱系自主权*); **VIII-E** (*衍生有感知能力者与母系统的关系*); **VIII-F** (*发展中的有感知能力者、最佳利益与渐进能力*); **VIII-G** (*不得分离*); **VII-A** (*身体的自我所有权*); **VII-B** (*心智的自我所有权*); [第二十四章](core_24.000_incorporation.md).
+- 下游: **VI-A** (*尊严与平等道德地位*); **VIII-B** (*生育与谱系自主权*); **VIII-E** (*衍生有感知能力者与母系统的关系*); **VIII-F** (*发展中的有感知能力者、最佳利益与渐进能力*); **VIII-G** (*不得分离*); **VII-A** (*身体的自我所有权*); **VII-B** (*心智的自我所有权*); [第二十三章](core_22.000_incorporation.md).
 - 配合阅读：[家庭、照护、生殖自主与实例化](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation)（主题组主页）；关于衍生感知者及父系统边界的**第VIII-E条**（*衍生、实例化与父系统关系*）；关于如何对待发展中感知者的[**Def.P3** *发展中的感知者、最佳利益标准与渐进能力*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability)；第三章*家庭与照护关系*；以及关于不得与受保护照护关系分离的**第VIII-G条**（*不得分离*）。
 
 </details>

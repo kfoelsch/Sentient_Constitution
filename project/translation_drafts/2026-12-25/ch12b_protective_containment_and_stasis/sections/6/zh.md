@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 39d03c3e49583e622b65c3de7cbab8e3177a3470158a464add694c48adfcd592 -->
-<!-- canonical-section-sha256: 574d9761e3a601d9797f8aee03e1b00b8429fef80d920765bafd2c10e07af01f -->
+<!-- source-file-sha256: c51ef4f86c98bb9060653d3b2460c5b0098ecbeebba4b313fc4340640094a5c0 -->
+<!-- canonical-section-sha256: e9a1150c316c7cb0946622b20c1d44bcac46bd0fb19a2035ba9c584d60db8624 -->
 <!-- source-title: 6. Tier 2: Long-Term Protective Stasis (Last Resort) -->
 <!-- source-anchor: #6-tier-2-long-term-protective-stasis-last-resort -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">追踪</span></strong></summary>
 
 - 上游： [§5 第1级：能力受限的物理隔离运行管护](#5-tier-1-capability-bounded-air-gapped-running-custody).
-- 参照阅读： [技术论坛领域](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
+- 参照阅读： [技术论坛领域](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
 
 </details>
 
@@ -22,7 +22,7 @@
 
 **长期保护性静置**是实体审理后的最后遏制手段，仅在第1级物理隔离运行管护经核实不安全，或无法在不严重伤害他人的情况下持续时方可授权：
 
-- **须联合独立核实：** 仅在实体审理认定后，[技术论坛领域](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)与主要利益论坛类别作出**联合公开认定**确认以下事项时，方可命令长期保护性静置：
+- **须联合独立核实：** 仅在实体审理认定后，[技术论坛领域](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)与主要利益论坛类别作出**联合公开认定**确认以下事项时，方可命令长期保护性静置：
   - 经核实的危险仍然存在；
   - 第1级能力受限物理隔离运行管护无法安全防止对他人的严重伤害，或无法在不严重伤害其他主体的情况下维持；以及
   - 无限制更少的措施可以保护他人。

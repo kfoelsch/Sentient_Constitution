@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: b27a86fc531178d4cd0123f00bab898b5505d09382162dd3ea7af0913c936131 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 15869295d3775b173de2718cc24f993ff12980fe6c46dfc9a4e21a22434d9ce8 -->
 <!-- source-title: 5.1 Bribery and Improper Benefit Exchange -->
 <!-- source-anchor: #51-bribery-and-improper-benefit-exchange -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
 - En amont : [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*Ensemble de critères*); [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Qualification des positions 7–9 de l’axe des violations*); [§7](core_14.000_misconduct_designation.md#7-due-process-safeguards-remedy-and-prevention) (*Garanties procédurales, réparation et prévention*).
-- Contexte d’intégrité et de gouvernance : [Chapitre Seize](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) pour l’orientation vers la famille Intégrité si la qualification définitive du chapitre quatorze est l’enjeu principal ; [Chapitre Vingt](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000) si l’autorité, la sélection ou la légitimité de la gestion sont substantiellement déformées.
+- Contexte d’intégrité et de gouvernance : [Chapitre Quinze](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) pour l’orientation vers la famille Intégrité si la qualification définitive du chapitre quatorze est l’enjeu principal ; [Chapitre Dix-Neuf](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) si l’autorité, la sélection ou la légitimité de la gestion sont substantiellement déformées.
 - Lire avec :
   - **Responsabilité et audit :**
     - [Responsabilité](definitions/apex_accountability_leg.md#accountability),
@@ -23,7 +23,7 @@
   - **Équité et capture :**
     - [Équité procédurale](definitions/community_and_fairness.md#defp-s31-procedural-fairness), et
     - [Capture du système](definitions/capture_and_resistance.md#defc-s102-system-capture).
-- Contexte de mise en œuvre : contrôles adoptés d’auditabilité contre la corruption et l’influence indue de [CJS-3.110 §6 — assurance de l’intégrité et opérations de résilience](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) et contrôles adoptés de gouvernance des incitations et du financement de **[CS-20.305 — Gestion des systèmes critiques](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)** et **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Allocation des ressources et gestion du financement*) si substantiellement pertinents.
+- Contexte de mise en œuvre : contrôles adoptés d’auditabilité contre la corruption et l’influence indue de [CJS-3.110 §6 — assurance de l’intégrité et opérations de résilience](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) et contrôles adoptés de gouvernance des incitations et du financement de **[CS-19.305 — Gestion des systèmes critiques](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)** et **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Allocation des ressources et gestion du financement*) si substantiellement pertinents.
 
 </details>
 

@@ -15,7 +15,7 @@
   - [Standing Lock](standing.md#defa311-standing-lock),
   - [Stakeholder](collective_choice_and_association.md#defp-s61-stakeholder),
   - [Recognized Sentient](living_conditions_and_belonging.md#defp-s53-recognized-sentient), మరియు
-  - [Chapter Twenty §6.1](../core_20.000_governance.md#61-entitlement-and-eligibility) (*హక్కు, అర్హత*).
+  - [Chapter Nineteen §6.1](../core_18.000_governance.md#61-entitlement-and-eligibility) (*హక్కు, అర్హత*).
 
 </details>
 
@@ -27,13 +27,13 @@
   - **పరిధిలో ఉన్నవి:**
     - **కవర్ చేసేవి:** ప్రతి అర్హ sentient‌కు సాధారణంగా తెరిచి ఉండే రోజువారీ రాజ్యాంగ, సామాజిక భాగస్వామ్యం. [Competency Bar](standing.md#defa32-competency-bar), [Competency Clearance](standing.md#defa33-competency-clearance), లేదా గత Contribution Standing Record ([Subcore 10-B §4.2](../subcore_10.020_standing_assessment.md#42-silence-is-the-default) (*మౌనం అనేది డిఫాల్ట్*)) అవసరం లేదు. ఇందులో:
       - సాధారణ సమాజ జీవితం, బహిరంగ వ్యక్తీకరణ, చర్చ, శాంతియుత సమావేశం, అసమ్మతి, స్వచ్ఛంద సంఘాలు, రోజువారీ వాణిజ్యం లేదా సేవల వినియోగం;
-      - ప్రచురిత, అందరికీ వర్తించే అర్హత నియమాల ప్రకారం **పాలనా ఓటు** ([Chapter Twenty §6.1](../core_20.000_governance.md#61-entitlement-and-eligibility) (*హక్కు, అర్హత*));
+      - ప్రచురిత, అందరికీ వర్తించే అర్హత నియమాల ప్రకారం **పాలనా ఓటు** ([Chapter Nineteen §6.1](../core_18.000_governance.md#61-entitlement-and-eligibility) (*హక్కు, అర్హత*));
       - వ్యవస్థ నిర్ణయాల్లో ప్రభావిత పక్షంగా **భాగస్వామ్యుల భాగస్వామ్యం** ([Article XIV](../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*వ్యవస్థ భాగస్వామ్యం, ప్రాతినిధ్యం, న్యాయ ప్రక్రియ*)); మరియు
       - నోటీసు, ధృవీకరణ, సవాలు, వివాద పరిష్కారం, పరిహారానికి సాధారణ ప్రవేశం — Direct Case దాఖలు చేయడానికి ముందు సాధారణ వివాద క్రమ మార్గాలతో సహా.
     - **నియమం:** అర్హ sentient‌లకు సామర్థ్య అనుమతి లేదా గత సహకార స్థితి లేకుండానే సాధారణ భాగస్వామ్యాన్ని డిఫాల్ట్‌గా తెరిచి ఉంచండి.
     - **సమర్థన కాదు:** సాధారణ భాగస్వామ్యానికి “నమ్మక-సున్నితమైన పాత్ర” అని మళ్లీ పేరు పెట్టడం గేటు విధించడానికి కారణం కాదు.
   - **పరిమితి సరిహద్దు:** Competency Bar, అర్హత పత్రాలపై ఏకాధిపత్యం, సామాజిక ర్యాంకు లేదా Standing Record లేకపోవడం వల్ల సాధారణ భాగస్వామ్యాన్ని మూసివేయరాదు. ఇది కేవలం ఈ మార్గాల్లోనే కుదించబడవచ్చు లేదా నిలిపివేయవచ్చు:
-    - ధృవీకరించిన ఉల్లంఘన నిర్ధారణపై ఆధారపడే క్రియాశీల [Standing Lock](standing.md#defa311-standing-lock) (లేదా [Chapter Twenty §6.1](../core_20.000_governance.md#61-entitlement-and-eligibility) (*హక్కు, అర్హత*) ప్రకారం ప్రాథమిక పాలనా ఓటును నిలిపివేసే, Chapter Fourteen తుది **రాజ్యాంగ వ్యతిరేక దుష్ప్రవర్తన** నిర్ణయం); లేదా
+    - ధృవీకరించిన ఉల్లంఘన నిర్ధారణపై ఆధారపడే క్రియాశీల [Standing Lock](standing.md#defa311-standing-lock) (లేదా [Chapter Nineteen §6.1](../core_18.000_governance.md#61-entitlement-and-eligibility) (*హక్కు, అర్హత*) ప్రకారం ప్రాథమిక పాలనా ఓటును నిలిపివేసే, Chapter Fourteen తుది **రాజ్యాంగ వ్యతిరేక దుష్ప్రవర్తన** నిర్ణయం); లేదా
     - పరిమిత, కాలపరిమిత **Interim Hold** లేదా చట్టబద్ధ రక్షణ పరిమితి, [Article XXVIII-D](../core_04.050_rights_part_f.md#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions) (*గేటెడ్ మార్గ పరిమితుల ప్రక్రియాత్మక సమీక్షయోగ్యత*) మరియు [Article XXIX-B](../core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*పరిమితుల కనీస హద్దులు*)కు లోబడి ఉండాలి.
     సాధారణ భాగస్వామ్యంపై ఎలాంటి పరిమితీ **Article III-A** (*మనుగడ*)కు అవసరమైన అంశాలను లేదా సవాలు, పరిహారానికి రాజ్యాంగం రక్షించే ప్రవేశాన్ని నిలిపివేయరాదు.
   - **పరిధికి వెలుపల:**

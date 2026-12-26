@@ -12,7 +12,7 @@ status: AI-assisted draft; requires human review
 
 - Nguồn: Nhóm đo lường tính kịp thời (*giải quyết kịp thời và kỷ luật chống trì hoãn như phép đo hiến pháp*); [Chương Một §8.2 Toàn bộ chuỗi kết nối với nhau như thế nào](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2) (*tư cách, tích hợp và quy trình phối hợp diễn đàn*).
 - Nguyên tắc: Chương Hai [§9.2 Hiệu quả Hiến pháp](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency), [§12.3 Giảm gánh nặng có thể tránh](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3), và [§12.1.5 Thủ tục xung đột quyền](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
-- Hạ nguồn: [Chương Mười Bảy §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5)(*các bậc trọng yếu, mốc quy trình và kỷ luật chống trì hoãn*); [Chương Mười Bảy §5.1 Biện pháp khẩn cấp và gánh nặng tiếp tục](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)(*giới hạn ngoài tương tự thời hạn khôi phục-thách thức mặc định sau khi khống chế khẩn cấp*).
+- Hạ nguồn: [Chương Mười sáu §5](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5)(*các bậc trọng yếu, mốc quy trình và kỷ luật chống trì hoãn*); [Chương Mười sáu §5.1 Biện pháp khẩn cấp và gánh nặng tiếp tục](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (16.000 §5.1)(*giới hạn ngoài tương tự thời hạn khôi phục-thách thức mặc định sau khi khống chế khẩn cấp*).
 - Cửa dành cho người quản thủ (không có tính vận hành): Thẻ bước tiếp theo: [Trì hoãn](implementation/STEWARD_ENTRY_DOORS.md#delay).
 +</details>
 +
@@ -28,7 +28,7 @@ status: AI-assisted draft; requires human review
 +
 +</details>
 +
-+<strong><span style="color: #2563eb;">Triển khai:</span></strong> [Sổ đăng ký chỉ số và phân loại báo cáo](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-5-metric-registry-and-reporting-taxonomy).
++<strong><span style="color: #2563eb;">Triển khai:</span></strong> [Sổ đăng ký chỉ số và phân loại báo cáo](corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-5-metric-registry-and-reporting-taxonomy).
 +
 +*Nói đơn giản: giải quyết vấn đề hiến pháp là hệ thống phối hợp và phục hồi—nhanh, hiệu quả và công bằng—không phải nhà kho để tổn hại nằm đó nhiều năm. Tranh chấp trọng yếu phải đi qua tiếp nhận, xác minh, đo lường tư cách, tích hợp và khắc phục theo thời hạn có giới hạn. Xử lý nhanh không phải lý do bỏ qua kiểm tra sự kiện, phạt nhầm bên, đưa ra biện pháp không phù hợp với tổn hại, hoặc cắt quyền phản đối và kháng cáo.*
 +
@@ -43,7 +43,7 @@ status: AI-assisted draft; requires human review
 +    - phạt nhầm bên;
 +    - đưa ra biện pháp không phù hợp với tổn hại; hoặc
 +    - cắt quyền phản đối và kháng cáo.
-+- **Giám sát diễn đàn và quy trình:** Với tranh chấp được chuyển qua **Chương Mười Bốn đến Hai Mươi Mốt**, các nội dung sau do [Chương Mười Bảy §5 Giải quyết kịp thời, bậc trọng yếu và kỷ luật chống trì hoãn](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) điều chỉnh, tùy thuộc mức sàn kịp thời, hiệu quả và công bằng của Điều này:
++- **Giám sát diễn đàn và quy trình:** Với tranh chấp được chuyển qua **Chương Mười Bốn đến Hai Mươi Mốt**, các nội dung sau do [Chương Mười sáu §5 Giải quyết kịp thời, bậc trọng yếu và kỷ luật chống trì hoãn](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) điều chỉnh, tùy thuộc mức sàn kịp thời, hiệu quả và công bằng của Điều này:
 +  - phân loại bậc trọng yếu;
 +  - mốc từng giai đoạn quy trình;
 +  - giới hạn ngoài của giải quyết tích hợp;
@@ -51,7 +51,7 @@ status: AI-assisted draft; requires human review
 +  - kỷ luật chống trì hoãn.
 +
 +  Ví dụ theo lĩnh vực: [Các tình huống áp dụng Chương Mười Bốn–Hai Mươi Mốt](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes).
-+- **Khôi phục thông báo và quyền phản đối sau tình trạng khẩn cấp:** Khi tình trạng khẩn cấp tạm dừng thông báo thông thường hoặc quyền phản đối, phải khôi phục cả hai trong cùng thời hạn theo bậc quy định tại [**Chương Mười Bảy §5.1 Biện pháp khẩn cấp và gánh nặng tiếp tục**](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden). Duy trì hạn chế sau các thời hạn đó cần có bằng chứng bằng văn bản về sự cần thiết theo yêu cầu của mục đó. Điều này không tạo ra đồng hồ khẩn cấp chậm hơn.
++- **Khôi phục thông báo và quyền phản đối sau tình trạng khẩn cấp:** Khi tình trạng khẩn cấp tạm dừng thông báo thông thường hoặc quyền phản đối, phải khôi phục cả hai trong cùng thời hạn theo bậc quy định tại [**Chương Mười sáu §5.1 Biện pháp khẩn cấp và gánh nặng tiếp tục**](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden). Duy trì hạn chế sau các thời hạn đó cần có bằng chứng bằng văn bản về sự cần thiết theo yêu cầu của mục đó. Điều này không tạo ra đồng hồ khẩn cấp chậm hơn.
 +
 +---
 +

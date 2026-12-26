@@ -1,6 +1,6 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 9046d3165fbb1837713e4e0eb49b04b6f33a729e95597bfcdb7d67f2a22d5c16 -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
+<!-- canonical-section-sha256: c20135a999d351343a0cafe01fd720b80669d6b1ea609b08ced275a79823ff68 -->
 <!-- source-title: Article XXXIII-D: Existing Instantiations, Preservation, and Misaligned-Rewards Exception -->
 <!-- source-anchor: #article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception -->
 <!-- translation-status: AI-assisted, unreviewed -->

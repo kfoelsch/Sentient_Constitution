@@ -8,7 +8,7 @@ AI-सहाय्यित भाषांतराचा मसुदा, अ�
 <summary><strong><span style="color: #2563eb;">संदर्भ मागोवा</span></strong></summary>
 
 - वरचा स्रोत: तत्त्वे: [प्रकरण दोन §3.1 न्याय्यता](../../../../../../../core_02.000_values_principles.md#31-fairness) (2.000 §3.1), विशेषतः [प्रकरण दोन §3.1.2 लाभ आणि भार](../../../../../../../core_02.000_values_principles.md#312-benefits-and-burdens) (2.000 §3.1.2).
-- खालचा स्रोत: [प्रकरण एकवीस §3 प्रतिगमनविरोधी किमान मर्यादा](../../../../../../../core_21.000_non_regression.md#3-non-regression-floor) (21.000 §3) (*वर्गांमधील तडजोडी*).
+- खालचा स्रोत: [प्रकरण वीस §3 प्रतिगमनविरोधी किमान मर्यादा](../../../../../../../core_19.000_non_regression.md#3-non-regression-floor) (20.000 §3) (*वर्गांमधील तडजोडी*).
 - यांच्यासह वाचा:
   - [संरक्षित वैशिष्ट्ये](../../../../definitions/community_and_fairness.md#defp-s33-protected-characteristics),
   - [वास्तविक न्याय्यता](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness),

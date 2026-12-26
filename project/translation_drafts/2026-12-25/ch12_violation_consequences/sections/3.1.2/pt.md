@@ -1,6 +1,6 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: 6738cf883371d6e32d325d493bb76158308bcfb077b7f5444a21c8052b05a042 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: 27f81dff128c06538c482f06252acea43b91696dd08adc16957da0ca851c38a2 -->
 <!-- source-title: 3.1.2 Remedy -->
 <!-- source-anchor: #312-remedy -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -26,7 +26,7 @@ A reparação segue ainda estas quatro regras:
 - **Prioridade:** primeiro as partes afetadas e a restauração prática, antes da reparação de reputação, conveniência institucional ou ordem administrativa comum.
 - **Proteção provisória:** se esperar provavelmente frustrar a reparação, prolongar dano de dependência, destruir provas ou permitir dano contínuo, medidas provisórias lícitas devem ser consideradas, cada uma ordenada ou rejeitada no registro de posição.
   - Consideram-se proteção, preservação, custódia em garantia, retenção, restauração de acesso, continuidade de serviços ou salvaguarda comparável.
-  - A proteção provisória durante a tramitação permanece sob [Capítulo Dezessete §4 Proteção provisória](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection).
+  - A proteção provisória durante a tramitação permanece sob [Capítulo Dezesseis §4 Proteção provisória](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection).
 - **Ajuda posterior como restituição:** ajuda anterior à violação não conta para a reparação. Ajuda verificada dada pela parte devedora após a conduta em que se baseia a constatação (se continuar, após cessar) conta como restituição na medida em que repara, compensa, restaura ou cobre a perda dos sencientes e interesses afetados.
   - O registro de integração credita a ajuda à reparação devida e indica quanto ela cobre.
   - O crédito reduz a reparação ainda devida. Não altera a constatação da violação, a faixa do Capítulo Dez, os deveres de correção ou qualquer bloqueio.

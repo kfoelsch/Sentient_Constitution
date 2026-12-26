@@ -4,7 +4,7 @@ Status: rascunho de IA, ainda não revisado nem publicado. Fonte em inglês `def
 
 #### Def.A2.4 Registro Essencial
 
-**Rastreabilidade:** Responsáveis: [Capítulo Dezesseis §5.7 Manutenção dos Registros de Casos do Fórum](../core_16.000_forum.md#57-keeping-forum-case-records) (16.000 §5.7) e [Capítulo Vinte e Quatro §3.2 Cadeia de Custódia](../core_24.000_incorporation.md#32-custody-chain); ler junto com [Subcore 17-D §4 Classes de Retenção e Backup Físico](../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup).
+**Rastreabilidade:** Responsáveis: [Capítulo Quinze §5.7 Manutenção dos Registros de Casos do Fórum](../core_15.000_forum.md#57-keeping-forum-case-records) (15.000 §5.7) e [Capítulo Vinte e três §3.2 Cadeia de Custódia](../core_22.000_incorporation.md#32-custody-chain); ler junto com [Subcore 15-D §4 Classes de Retenção e Backup Físico](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup).
 
 Ler também com:
 - [Biblioteca Constitucional](forums_and_routing.md#defa22-constitutional-library),
@@ -15,9 +15,9 @@ Ler também com:
 *Em termos simples: um Registro Essencial preserva informações sem as quais a ordem constitucional não poderia ser reconstruída, incluindo registros de adoção e custódia. Seu backup físico é mantido em mais de uma região, para que um único desastre, confisco ou tomada de controle não possa apagá-lo.*
 
 - **O que é**
-  - **Abrangido:** Uma entrada não rotineira de [Registro de Caso do Fórum](forums_and_routing.md#defa25-forum-case-record), ou um cadastro ou índice da [Biblioteca Constitucional](forums_and_routing.md#defa22-constitutional-library) ou do [Arquivo Constitucional](forums_and_routing.md#defa21-constitutional-archive), cuja perda a ordem constitucional não poderia reparar, conforme listado em [Subcore 17-D §4 Classes de Retenção e Backup Físico](../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup).
+  - **Abrangido:** Uma entrada não rotineira de [Registro de Caso do Fórum](forums_and_routing.md#defa25-forum-case-record), ou um cadastro ou índice da [Biblioteca Constitucional](forums_and_routing.md#defa22-constitutional-library) ou do [Arquivo Constitucional](forums_and_routing.md#defa21-constitutional-archive), cuja perda a ordem constitucional não poderia reparar, conforme listado em [Subcore 15-D §4 Classes de Retenção e Backup Físico](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup).
     - Todo [Registro de Colisão Constitucional](interpretation_and_compliance.md#defi-i3-constitutional-collision-record) também é um Registro Essencial.
-    - Os registros de adoção na cadeia de adoção e os registros de custódia exigidos pelo [Capítulo Vinte e Quatro §3.2 Cadeia de Custódia](../core_24.000_incorporation.md#32-custody-chain) também são Registros Essenciais.
+    - Os registros de adoção na cadeia de adoção e os registros de custódia exigidos pelo [Capítulo Vinte e três §3.2 Cadeia de Custódia](../core_22.000_incorporation.md#32-custody-chain) também são Registros Essenciais.
     - Um [Registro Permanente](standing.md#defa312-standing-record) no nível 5 ou acima em qualquer eixo também é um Registro Essencial ([Subcore 10-B §8.5 Backup Físico e Cópias Certificadas](../subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)). Seu backup físico é mantido em pelo menos três locais distintos em regiões diferentes, de modo que um único desastre, confisco, ordem legal ou tomada de controle não alcance todas as cópias.
     - O registro de cada [Influenciador Principal](governance_architecture.md#defa-s47-major-influencer) também é um Registro Essencial ([Subcore 7-I §7.2 O Registro de Influenciador Principal](../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record)).
     - Todo Registro de Ato relativo a poderes excepcionais nos termos do [Artigo XXVI-D](../core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) (*Registros de Atos para Poderes Excepcionais*) também é um Registro Essencial.

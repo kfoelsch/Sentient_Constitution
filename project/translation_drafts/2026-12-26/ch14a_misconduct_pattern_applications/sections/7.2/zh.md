@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 952c3f71fdd22e38754bf2080912d1ee08d558738884fef1c73b6c5d005fa190 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 742706d910cf45821fa771932f88c7e5b1491b7fd5bcdb0c8193476a1c69b556 -->
 <!-- source-title: 7.2 Infrastructure Denial, Destruction, or Dependency Cutoff Conduct -->
 <!-- source-anchor: #72-infrastructure-denial-destruction-or-dependency-cutoff-conduct -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -24,7 +24,7 @@
       - [第XVII-A条](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline)（*可靠性与可信赖性基线*）；
       - [第XVIII条](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification)（*审计、透明度与独立核实*），以及已采纳的
     - **管理责任：**
-      - **[CS-20.305——关键系统管理](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)**、**[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)**（*系统生命周期*）及**[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery)（*系统分类机制*）和[子核心8-A——系统分类](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**中具有实质关联的基础设施、依赖、可靠性与分类控制。
+      - **[CS-19.305——关键系统管理](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)**、**[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)**（*系统生命周期*）及**[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery)（*系统分类机制*）和[子核心8-A——系统分类](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**中具有实质关联的基础设施、依赖、可靠性与分类控制。
 - **相关模式与分流：**
   - 相关模式包括[§7.1](#71-concentration-based-subversion-criteria-interaction)，当基础设施控制导致俘获或依赖滥用时；[§5.2](#52-unlawful-or-unconstitutional-command-conduct)，当行为受命令、自动化或技术执行时；[§6.2](#62-enforcement-refusal-suppression-or-non-prosecution-conduct)，当基础设施行为的问责受压制时。
   - 主题分流（必须参读）参见[第十二章 §4.5 特别限制](core_12.000_violation_consequences.md#45-special-locks)（12.000 §4.5）（*基础设施拒供或依赖切断的问题3受限路径锁定分流——仅一般锁定*）。
@@ -227,6 +227,6 @@
 本小节**不会**：
 - 建立一般公用事业所有权规则；
 - 禁止所有排斥或安全控制；或
-- 将基础设施运作从第四章、第十六章、已采纳系统协议或实施法中移走。
+- 将基础设施运作从第四章、第十五章、已采纳系统协议或实施法中移走。
 
 它将所述模式的评估导向本文件现有的ACMD标准和正当程序保障。

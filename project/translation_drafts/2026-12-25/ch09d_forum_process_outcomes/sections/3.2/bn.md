@@ -1,6 +1,6 @@
 <!-- locale: bn -->
 <!-- source-file-sha256: 3a256a1039d7152d7e9a5b13341424b4338407bf67b32913c839dfc6b5ac737f -->
-<!-- canonical-section-sha256: 03e0fc8f5a8e3748634bd3b73b936fa2ff44e81d293afdd4b2ebb3ef1fde2c03 -->
+<!-- canonical-section-sha256: 5fe1d164133aec4597fc796d94b7beabd5fa5dc5e71fd5aa5dd962e4d7181c3a -->
 <!-- source-title: 3.2 Forum Roles and Sequence -->
 <!-- source-anchor: #32-forum-roles-and-sequence -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -14,7 +14,7 @@
 [উপ-অধ্যায় 8-D §3.2 তত্ত্বাবধানের ক্রম](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) ও [উপ-অধ্যায় 8-D §3.1 ফোরামের তদারকি ও অংশগুলোর ভূমিকা](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles)-এর তত্ত্বাবধানের ক্রম প্রযোজ্য, [উপ-অধ্যায় 9-C §4 ফোরামের ভূমিকা ও ক্রম](subcore_09.030_institutional_certification_seats_sequence_readiness.md#4-forum-roles-and-sequence)-এ সম্পূর্ণ পরিবর্তনগুলো আছে। নিশ্চয়তাগুলো হলো:
 
 - **কে নেতৃত্ব দেয় ও কে পক্ষ:**
-  - **সততা নেতৃত্ব দেয়:** প্রতি পর্বে সততা ফোরাম নেতৃত্ব দেয়, যদি ষোড়শ অধ্যায় প্রধান স্বার্থে অন্য বৈধ নেতৃত্ব না দেয়। একই কাজে প্রধান ফোরাম কখনো নথি আসন ধরে না।
+  - **সততা নেতৃত্ব দেয়:** প্রতি পর্বে সততা ফোরাম নেতৃত্ব দেয়, যদি পঞ্চদশ অধ্যায় প্রধান স্বার্থে অন্য বৈধ নেতৃত্ব না দেয়। একই কাজে প্রধান ফোরাম কখনো নথি আসন ধরে না।
   - **প্রতিষ্ঠান সবসময় পক্ষ:** নিজের প্রত্যয়নে সে আবশ্যিক পক্ষ। প্রাতিষ্ঠানিক ফোরাম তার নির্দেশিত কাজ, পরিসর, শ্রেণি, দায় ও অধিকারের ভিত্তি-সংক্রান্ত আচরণের অংশগুলোর কর্তৃত্ব ধরে।
 - **সিস্টেম ও কণ্ঠ:**
   - **সিস্টেমের প্রশ্ন পাঠানো হয়:** একটি সিস্টেমের অংশগত প্রশ্ন সেই সিস্টেমের নিজের প্রত্যয়ন পর্বেই নির্ধারিত হয়, প্রতিষ্ঠানের পর্বে নয়।

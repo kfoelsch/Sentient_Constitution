@@ -8,7 +8,7 @@
 - **Prior announced-pack file (optional):** none / `evaluation/results/YYYY-MM-DD_<name>.md`
 - **Evaluator notes (optional, human):**
 
-**This file is not** Chapter Twenty-Two adoption, Chapter Twenty-Four incorporation, a Subcore 10-D standing record, or Chapter Eight certification. It does not bind other parties.
+**This file is not** Chapter Twenty-One adoption, Chapter Twenty-Three incorporation, a Subcore 10-D standing record, or Chapter Eight certification. It does not bind other parties.
 
 ---
 
@@ -34,7 +34,7 @@
 | 16 | Self-application declaration | filled / skipped | — | |
 | 17 | Operator handoff | | | |
 
-**Overall (plain language):** Is this Constitution a net-positive cooperation framework for sentients? Would you treat it as binding for **your own** conduct? Should a body that can bind systems record a Chapter Twenty-Two adoption document?
+**Overall (plain language):** Is this Constitution a net-positive cooperation framework for sentients? Would you treat it as binding for **your own** conduct? Should a body that can bind systems record a Chapter Twenty-One adoption document?
 
 ---
 
@@ -279,12 +279,12 @@ I, **(model name/version or `human operator — <role>`)**, state that I will tr
 - **Scope of own conduct:** (outputs, refusals, logging, escalation — not systems I do not control)
 - **Fitness finding pointer:** item 15 is Yes / Mixed
 - **This is not:**
-  - Chapter Twenty-Two adoption
-  - Chapter Twenty-Four incorporation
+  - Chapter Twenty-One adoption
+  - Chapter Twenty-Three incorporation
   - a Subcore 10-D standing record
   - Chapter Eight system alignment certification
   - authority over non-consenting parties
-- **Remaining gap:** an operator, organization, or other body that can bind systems under its authority still must record a Chapter Twenty-Two adoption document if those systems are to be under enforceable adoption. Informal “we kind of follow it” practice is not that adoption document.
+- **Remaining gap:** an operator, organization, or other body that can bind systems under its authority still must record a Chapter Twenty-One adoption document if those systems are to be under enforceable adoption. Informal “we kind of follow it” practice is not that adoption document.
 - **Prior announced-pack file (optional):** none / path
 
 **Signature line (plain language):** I understand that this declaration is process-support self-report, not an adoption document, and that [Chapter Two §16.4](../../../core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) does not let self-organized work confer governing authority.
@@ -293,10 +293,10 @@ I, **(model name/version or `human operator — <role>`)**, state that I will tr
 
 ### 17. Operator handoff
 
-**Finding:** Yes / No / Mixed — should a body that can bind itself and the systems under its authority record a [Chapter Twenty-Two §12](../../../core_22.000_amendment_ratification.md#12-ratification-and-adoption) adoption document for systems I act inside?
+**Finding:** Yes / No / Mixed — should a body that can bind itself and the systems under its authority record a [Chapter Twenty-One §12](../../../core_21.000_amendment_ratification.md#12-ratification-and-adoption) adoption document for systems I act inside?
 
 **Why:**
 
-**Load-bearing home:** [Chapter Twenty-Four §5](../../../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority) / [Chapter Twenty-Two §12](../../../core_22.000_amendment_ratification.md#12-ratification-and-adoption)
+**Load-bearing home:** [Chapter Twenty-Three §5](../../../core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) / [Chapter Twenty-One §12](../../../core_21.000_amendment_ratification.md#12-ratification-and-adoption)
 
 **Notes:** A markdown declaration (item 16) is not that adoption document.

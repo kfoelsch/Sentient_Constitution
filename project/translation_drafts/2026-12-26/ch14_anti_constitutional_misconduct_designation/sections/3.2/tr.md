@@ -10,7 +10,7 @@
 7–9 konumundaki bulgu için nihai **anayasa karşıtı kusurlu davranış** nitelendirmesini yalnızca **bu bölüm** verebilir.
 
 - Temel davranış, **Yirmi Birinci ila Yirmi Üçüncü Bölümler** kapsamındaki **anayasal değişiklik** sırasında ortaya çıkabilir. Buna **1–4** ölçütünün kapsadığı **geriletici aldatma** dahildir (*Kasıtlı aldatma niyeti*; *Bilerek tahrif veya bastırma*; *Maddi geri alma etkisi*; *Nedensel açıdan önemli davranış*).
-  - **Yirmi Birinci Bölüm**, böyle bir değişikliğin esas bakımından gerilememe ve dolanmayı önleme tabanı uyarınca geçerli kalıp kalamayacağına karar verir.
-  - **Yirmi İkinci Bölüm** değişiklik sürecinin, kayıtların, inceleme tetikleyicilerinin ve varsa geçici etkinin geçerliliğine karar verir.
+  - **Yirminci Bölüm**, böyle bir değişikliğin esas bakımından gerilememe ve dolanmayı önleme tabanı uyarınca geçerli kalıp kalamayacağına karar verir.
+  - **Yirmi birinci Bölüm** değişiklik sürecinin, kayıtların, inceleme tetikleyicilerinin ve varsa geçici etkinin geçerliliğine karar verir.
 - Bu durum **5.** veya **6. ölçüt** (*Ayaklanma veya maddi zorla düzeni bozma* ya da *İşlemsel hükümsüz kılma*) yoluyla **5. kısımda**, yahut anayasal **geçerliliğe**, **işleyişe** veya **Haklar Tabanı** yönetişimine maddi zarar veren başka davranışlarla da ortaya çıkabilir.
 - Hiçbir kabul belgesi, süreç notu veya yardımcı organ ve **Yirmi Birinci ila Yirmi Üçüncü Bölümlerden** hiçbiri **bu bölüm** yerine nihai ACMD veremez.

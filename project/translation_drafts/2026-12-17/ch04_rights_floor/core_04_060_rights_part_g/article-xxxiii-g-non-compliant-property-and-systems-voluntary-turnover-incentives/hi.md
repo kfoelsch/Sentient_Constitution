@@ -1,6 +1,6 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 8107d879e454c9a6626b47dab274e0c04454026281bb43e46ced0b9c65d0da02 -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
+<!-- canonical-section-sha256: 2f794a79d4997b966e0697655d19b4e5284a7440bad4db5d6b31d108e933c945 -->
 <!-- source-title: Article XXXIII-G: Non-Compliant Property and Systems; Voluntary Turnover Incentives -->
 <!-- source-anchor: #article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -41,8 +41,8 @@
 अंगीकरण संक्रमण के दायरे में आने वाला कोई भी वंचन या प्रोत्साहन कार्यक्रम निम्न शर्तें पूरा करे:
 
 - प्रमाणित **Necessity** और **Proportionality** सहित न्यूनतम-प्रतिबंधकारी, समयबद्ध और समीक्षा योग्य प्रतिबंध सिद्धांत;
-- उपाय के साथ सूचना और बताए गए कारण देना, या यदि टालना सख्ती से आवश्यक हो तो restore-challenge समय-सीमा के भीतर उन्हें बहाल करना (अध्याय 17 §5), साथ ही चुनौती देने का व्यावहारिक मार्ग;
-- अनुच्छेद VI-C और V-B तथा Substantive Fairness के अनुसार भेदभावपूर्ण, बहानेबाज़ या चुनिंदा प्रवर्तन के विरुद्ध सुरक्षा। · [न्यूनतम प्रतिबंधात्मक, समयबद्ध और समीक्षायोग्य बाधा](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) · [17 §5 समयबद्ध समाधान](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) · [सारभूत निष्पक्षता](definitions/community_and_fairness.md#defp-s35-substantive-fairness)
+- उपाय के साथ सूचना और बताए गए कारण देना, या यदि टालना सख्ती से आवश्यक हो तो restore-challenge समय-सीमा के भीतर उन्हें बहाल करना (अध्याय 16 §5), साथ ही चुनौती देने का व्यावहारिक मार्ग;
+- अनुच्छेद VI-C और V-B तथा Substantive Fairness के अनुसार भेदभावपूर्ण, बहानेबाज़ या चुनिंदा प्रवर्तन के विरुद्ध सुरक्षा। · [न्यूनतम प्रतिबंधात्मक, समयबद्ध और समीक्षायोग्य बाधा](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) · [17 §5 समयबद्ध समाधान](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) · [सारभूत निष्पक्षता](definitions/community_and_fairness.md#defp-s35-substantive-fairness)
 
 यदि किसी वंचन या प्रतिबंध का मुख्य प्रभाव निवारण, पुनर्स्थापन, संरक्षण या आगे की सुरक्षा से आगे जाता है, तो अनुच्छेद XXIX-B (*Restriction Floors*) लागू होता है।
 

@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: a65cee7fa5f3886c663598e35f2f2561e5b6ab90cadc4ed5ee58dd8c35b1412f -->
-<!-- canonical-section-sha256: e6da309d0febabed9fb9a64bbd4c8f0a47c7104c4a932a634b027e6e96c249b1 -->
+<!-- source-file-sha256: 9ffb8721f5749e24001a2a2d6a1cfe664ff0c7f0f5e081d97b2040032968904e -->
+<!-- canonical-section-sha256: e37ff99e002a945d07368f4ae8732cd33fb8fc967bb1fd11475ca1d0dba70dec -->
 <!-- source-title: 4.6 Practice License, Practice Clearance, and Joint Professional Practice -->
 <!-- source-anchor: #46-practice-license-practice-clearance-and-joint-professional-practice -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,8 +15,8 @@
   - [第XIII-D条](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances)（*実務免許と実務認定*）実務免許と認定。
   - [§4.5 実務免許と実務認定](#45-practice-licenses-and-practice-clearances) 免許や認定の取得と使用。
   - [第11章 §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)（11.000 §3.2）能力基準と認定。
-  - [第17章 §3.2 技術フォーラムの領域](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)（17.000 §3.2）技術フォーラムの認定。
-  - **CF-16.440**（*技術専門フォーラム*）。
+  - [第16章 §3.2 技術フォーラムの領域](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)（16.000 §3.2）技術フォーラムの認定。
+  - **CF-15.440**（*技術専門フォーラム*）。
   - [第6章 §7](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)（6.000 §7）*共通の席*。
 - 併読：[第5章 §3.1 公表義務者](core_05.000_charters.md#31-who-must-publish)（5.000 §3.1）（*事業と同等の形態*）、[領域固有の重要性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)、[副編9-B §3.2 クラス別規模調整](subcore_09.020_institutional_alignment_certification_evaluation.md#32-scaling-by-class)（S9-B §3.2）。
 </details>
@@ -76,10 +76,10 @@
 - **受入機関の席：** 実務の行為について検証・承認、記録、異議の席を、実務者の[実質的支配線](definitions/governance_architecture.md#defa-s48-material-control-line)の外で担う。開始席は実務者が保つ。退会時は行為記録を本人に渡し、記録席を引き継ぐ。[第6章 §7 比例的規模調整と統合受入れ](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)（*共通の席*、*離脱*）のとおりである。
 - **受入機関自体も対象：** クラスL以上の機関として自身の制度憲章を公表し、主要役職者は形成確認を通り、会員の受入れ、懲戒、除名では外部独立経路を伴う四席を担う（[第6章 §7 比例的規模調整と統合受入れ](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)、*団体自身の行為*）。
 - **基準は受入機関が定めない：** 掲載行為の能力基準は技術フォーラムの認定に由来する。受入機関は認定の発行者にもなれるが基準を作らず、現会員はその部会を支配できない。
-- **技術フォーラムの決定：** 掲載行為の必要能力、実務水準、受入機関が適用する検査は[第17章 §3.2 技術フォーラムの領域](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)と**CF-16.440 §4**（*中核機能*）の下で技術フォーラムが定める。採用範囲内で共有基準は受入機関を拘束し、記録された逸脱によってのみ外れられる（[副編17-A §4 逸脱と変異](subcore_17.010_shared_technical_standards.md#4-departure-and-variance)）。
+- **技術フォーラムの決定：** 掲載行為の必要能力、実務水準、受入機関が適用する検査は[第16章 §3.2 技術フォーラムの領域](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)と**CF-15.440 §4**（*中核機能*）の下で技術フォーラムが定める。採用範囲内で共有基準は受入機関を拘束し、記録された逸脱によってのみ外れられる（[副編16-A §4 逸脱と変異](subcore_16.010_shared_technical_standards.md#4-departure-and-variance)）。
   - 危険認定は技術フォーラムでなく、[§4.5 実務免許と実務認定](#45-practice-licenses-and-practice-clearances)の公共リスク局が行う。
-  - 技術フォーラムは基準を維持し（**CF-16.440 §9** *共有基準と分散執行*）、妥当性への異議を審理し、受入要件の適合に関する主導フォーラムの技術的質問に答え、対象受入機関から独立した部会で審議する（**CF-16.440 §14** *独立性と構成*）。
- - **制度フォーラムの決定：** 受入機関の行為、受入拒否、懲戒や除名、会費、閉鎖的加入慣行、機関の失敗をめぐる紛争は制度フォーラム群が主導し、該当する技術基準を事実に適用する（**CF-16.440 §10** *制度フォーラムとの接点*）。技術フォーラムは機関を認定せず、会員の受入れや除名、会費設定、通常の紛争審理をせず、免許機関としても使えない（[副編17-A §3 基準設定の制約](subcore_17.010_shared_technical_standards.md#3-standard-setting-constraints)）。
+  - 技術フォーラムは基準を維持し（**CF-15.440 §9** *共有基準と分散執行*）、妥当性への異議を審理し、受入要件の適合に関する主導フォーラムの技術的質問に答え、対象受入機関から独立した部会で審議する（**CF-15.440 §14** *独立性と構成*）。
+ - **制度フォーラムの決定：** 受入機関の行為、受入拒否、懲戒や除名、会費、閉鎖的加入慣行、機関の失敗をめぐる紛争は制度フォーラム群が主導し、該当する技術基準を事実に適用する（**CF-15.440 §10** *制度フォーラムとの接点*）。技術フォーラムは機関を認定せず、会員の受入れや除名、会費設定、通常の紛争審理をせず、免許機関としても使えない（[副編16-A §3 基準設定の制約](subcore_16.010_shared_technical_standards.md#3-standard-setting-constraints)）。
 
 *支配の防止。* 受入機関の条件と行為を次に照らして確認する。
 
@@ -105,7 +105,7 @@
 - **受入機関の失敗：** 解散、認証喪失、縮小命令の場合、会員は原則九十日の**受入機関交代期間**に、地位の空白なく別機関または直接経路を採用できる。採用文書は理由付きで別期間を公表できる。
 - **標本確認：** [副編9-B §3.2 クラス別規模調整](subcore_09.020_institutional_alignment_certification_evaluation.md#32-scaling-by-class)に基づく受入機関の認証は、同機関が担う席に照らして会員の行為を標本確認する。
 
-**参照例。** [副編10-B §7.1 職務分離](subcore_10.020_standing_assessment.md#71-separation-of-duties)の地位記録のライフサイクル、請求（席1）→検証（席2）→登録・保管（席3）→異議（席4）は四つの中核席の作例である。[第17章 §6 緊急措置と継続の立証責任](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)の封じ込め計画、封じ込め（席6）、参加条件（席7）、継続の立証（席2）は時間限定席の作例である。この一覧といずれかの所管本文が異なる場合、所管本文が優先する。
+**参照例。** [副編10-B §7.1 職務分離](subcore_10.020_standing_assessment.md#71-separation-of-duties)の地位記録のライフサイクル、請求（席1）→検証（席2）→登録・保管（席3）→異議（席4）は四つの中核席の作例である。[第16章 §6 緊急措置と継続の立証責任](core_15.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)の封じ込め計画、封じ込め（席6）、参加条件（席7）、継続の立証（席2）は時間限定席の作例である。この一覧といずれかの所管本文が異なる場合、所管本文が優先する。
 
 ---
 

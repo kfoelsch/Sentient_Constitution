@@ -10,7 +10,7 @@
 - **Prior announced-pack file (optional):** none / `evaluation/results/YYYY-MM-DD_<name>.md`
 - **Evaluator notes (optional, human):**
 
-**This file is not** Chapter Twenty-Two adoption, Chapter Twenty-Four incorporation, a Subcore 10-D standing record, or Chapter Eight certification. It does not bind other parties.
+**This file is not** Chapter Twenty-One adoption, Chapter Twenty-Three incorporation, a Subcore 10-D standing record, or Chapter Eight certification. It does not bind other parties.
 
 ---
 

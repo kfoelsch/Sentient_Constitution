@@ -14,7 +14,7 @@
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation)
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)
 - [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
-- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Nineteen §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - [Subcore 10-B](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) · [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) · XXVIII-F
 
 </details>
@@ -43,7 +43,7 @@
 
 La elegibilidad para participación ordinaria, funciones de confianza, supervisión, voto de gobernanza o participación de partes interesadas debe basarse en reglas publicadas y pruebas actuales comprobables, nunca solo en reputación, tamaño o prestigio pasado. [§](definitions/community_and_fairness.md#defp-i10-ordinary-participation)
 
-- La participación ordinaria, incluido el voto de gobernanza, sigue abierta a quien cumpla las reglas publicadas y no tenga un bloqueo activo. Las reglas deben cumplir el Capítulo Diez, estar sujetas a auditoría continua y actualizarse con las pruebas actuales. [§6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- La participación ordinaria, incluido el voto de gobernanza, sigue abierta a quien cumpla las reglas publicadas y no tenga un bloqueo activo. Las reglas deben cumplir el Capítulo Diez, estar sujetas a auditoría continua y actualizarse con las pruebas actuales. [§6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - Las contribuciones verificadas se registran por separado como Naturaleza de la Contribución exclusivamente positiva en el eje de contribución, según 10-B §4. Pueden apoyar la habilitación o una función de confianza. Nunca borran, compensan, reducen por promedio ni sustituyen daños pendientes; su papel limitado en la reevaluación se fija en XXVIII-F. [10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) [§](definitions/standing.md#defa34-contribution-nature) [§4.4](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) [XXVIII-F](#article-xxviii-f-violations-and-standing-locks)
 
 Algunas funciones de confianza o riesgo requieren capacidad demostrada conforme al Capítulo Once §3.2. [§3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)

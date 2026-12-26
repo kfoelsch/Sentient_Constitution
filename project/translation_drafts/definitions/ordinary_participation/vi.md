@@ -15,7 +15,7 @@
   - [Standing Lock](standing.md#defa311-standing-lock),
   - [Stakeholder](collective_choice_and_association.md#defp-s61-stakeholder),
   - [Recognized Sentient](living_conditions_and_belonging.md#defp-s53-recognized-sentient), và
-  - [Chapter Twenty §6.1](../core_20.000_governance.md#61-entitlement-and-eligibility) (*Quyền và điều kiện đủ*).
+  - [Chapter Nineteen §6.1](../core_18.000_governance.md#61-entitlement-and-eligibility) (*Quyền và điều kiện đủ*).
 
 </details>
 
@@ -27,13 +27,13 @@
   - **Trong phạm vi:**
     - **Bao gồm:** Sự tham gia thường nhật vào cộng đồng và hiến định, mặc định mở cho mọi sentient đủ điều kiện mà không yêu cầu [Competency Bar](standing.md#defa32-competency-bar), [Competency Clearance](standing.md#defa33-competency-clearance) hoặc Contribution Standing Record trước đó ([Subcore 10-B §4.2](../subcore_10.020_standing_assessment.md#42-silence-is-the-default) (*Im lặng là mặc định*)). Bao gồm:
       - đời sống cộng đồng nói chung, biểu đạt công khai, thảo luận, hội họp ôn hòa và bất đồng, tự nguyện liên kết, thương mại hoặc sử dụng dịch vụ thường nhật;
-      - **bỏ phiếu quản trị** theo các quy tắc đủ điều kiện phổ quát đã công bố ([Chapter Twenty §6.1](../core_20.000_governance.md#61-entitlement-and-eligibility) (*Quyền và điều kiện đủ*));
+      - **bỏ phiếu quản trị** theo các quy tắc đủ điều kiện phổ quát đã công bố ([Chapter Nineteen §6.1](../core_18.000_governance.md#61-entitlement-and-eligibility) (*Quyền và điều kiện đủ*));
       - **sự tham gia của bên liên quan** với tư cách bên chịu ảnh hưởng trong các quyết định của hệ thống ([Article XIV](../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Sự tham gia, đại diện của bên liên quan trong hệ thống và thủ tục chính đáng*)); và
       - quyền tiếp cận thông thường đối với thông báo, xác minh, phản đối, giải quyết tranh chấp và khắc phục — kể cả các bước xử lý tranh chấp thông thường trước khi nộp Direct Case.
     - **Quy tắc:** Mặc định để ngỏ sự tham gia thông thường cho sentient đủ điều kiện mà không cần chứng nhận năng lực hoặc tình trạng đóng góp trước đó.
     - **Không phải căn cứ biện hộ:** Đổi tên sự tham gia thông thường thành một vai trò nhạy cảm về tín nhiệm không biện minh cho việc đặt cổng.
   - **Ranh giới hạn chế:** Không được đóng sự tham gia thông thường bằng Competency Bar, độc quyền chứng chỉ, xếp hạng xã hội hoặc việc không có Standing Record. Chỉ được thu hẹp hoặc đình chỉ thông qua:
-    - [Standing Lock](standing.md#defa311-standing-lock) còn hiệu lực dựa trên kết luận vi phạm đã được xác minh (hoặc quyết định cuối cùng của Chapter Fourteen về **hành vi sai trái chống hiến định** nhằm tước quyền bỏ phiếu quản trị nền tảng theo [Chapter Twenty §6.1](../core_20.000_governance.md#61-entitlement-and-eligibility) (*Quyền và điều kiện đủ*)); hoặc
+    - [Standing Lock](standing.md#defa311-standing-lock) còn hiệu lực dựa trên kết luận vi phạm đã được xác minh (hoặc quyết định cuối cùng của Chapter Fourteen về **hành vi sai trái chống hiến định** nhằm tước quyền bỏ phiếu quản trị nền tảng theo [Chapter Nineteen §6.1](../core_18.000_governance.md#61-entitlement-and-eligibility) (*Quyền và điều kiện đủ*)); hoặc
     - **Interim Hold** hẹp, có thời hạn hoặc hạn chế bảo vệ hợp pháp, tuân theo [Article XXVIII-D](../core_04.050_rights_part_f.md#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions) (*Khả năng xem xét theo thủ tục đối với hạn chế lộ trình có cổng*) và [Article XXIX-B](../core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Mức sàn hạn chế*).
     Không hạn chế sự tham gia thông thường nào được cắt đứt các điều kiện thiết yếu của **Article III-A** (*Sự sống còn*) hoặc quyền tiếp cận việc phản đối và khắc phục được hiến định bảo vệ.
   - **Ngoài phạm vi:**

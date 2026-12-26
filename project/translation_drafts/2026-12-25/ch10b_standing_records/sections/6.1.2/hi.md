@@ -1,6 +1,6 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 8afae92e6364054d51cf191363e35329dc8bea3febbda574bdeaac8e0506aa22 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: 7c3cbc71c91ae8746ca2da5713022ae32455015d0f108395c4c073caf763cca3 -->
 <!-- source-title: 6.1.2 Inspectable Attributable Action -->
 <!-- source-anchor: #612-inspectable-attributable-action -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 आरोपणीय कार्रवाई का साक्ष्य प्रस्थिति अभिलेख से इस प्रकार जुड़ता है:
 
 - **आरोपणीय कार्रवाई का साक्ष्य:**
-  - निर्णायक प्रणाली संरक्षण या महत्त्वपूर्ण संचालन अधिकार का प्रयोग करने वाले कर्मियों/एजेंटों के लिए पुनर्निर्माण योग्य आरोपणीय कार्रवाई साक्ष्य [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) में मिश्रित दलों के डिफ़ॉल्ट लॉगिंग अनुबंध के रूप में निर्दिष्ट है।
+  - निर्णायक प्रणाली संरक्षण या महत्त्वपूर्ण संचालन अधिकार का प्रयोग करने वाले कर्मियों/एजेंटों के लिए पुनर्निर्माण योग्य आरोपणीय कार्रवाई साक्ष्य [CS-19.305 §10 inspectable attributable action](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) में मिश्रित दलों के डिफ़ॉल्ट लॉगिंग अनुबंध के रूप में निर्दिष्ट है।
   - वह साक्ष्य इस प्रस्थिति अभिलेख में निवेश हो सकता है।
   - वह इस प्रस्थिति अभिलेख का प्रतिस्थापन नहीं करता।
 - **मॉडल के आंतरिक भाग और निजता:**

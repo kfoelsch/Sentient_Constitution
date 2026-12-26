@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: f137d49408b79b7688e3483e8a4a6ea510d1f38833eccd71cc266a65d2303c89 -->
+<!-- canonical-section-sha256: a78db295297c040c126a2465e58e2616fbaa6988d852d7654b5adae0204d51aa -->
 <!-- source-title: Article XIV-B: Weighted Participation and Anti-Token Constraints -->
 <!-- source-anchor: #article-xiv-b-weighted-participation-and-anti-token-constraints -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,7 +34,7 @@
 
 - **Phạm vi:** áp dụng cùng với **Điều X-B** (*Tham gia quản trị và Quyền bỏ phiếu*). Quy tắc tính trọng số tại Điều này:
   - **áp dụng** khi **[Trọng số bên liên quan](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight)** là quy tắc điều chỉnh — tức các quyết định ảnh hưởng vật chất đến quyền *trong phạm vi* **các cấu trúc, quy tắc, phân bổ thẩm quyền và quy trình [Quản trị](definitions/governance_architecture.md#defa-s43-governance)** đã được cho phép đối với **hệ thống, thể chế hoặc lĩnh vực quyết định giới hạn có liên quan**;
-  - **không** cho phép **trọng số phiếu bầu** tỷ lệ với tác động, sự phụ thuộc hoặc lợi ích trong **[Lựa chọn Hiến pháp Nền tảng](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)** (**Điều X-B** (*Tham gia quản trị và Quyền bỏ phiếu*); [**20 §6.1 Tư cách và điều kiện**](core_20.000_governance.md#61-entitlement-and-eligibility)).
+  - **không** cho phép **trọng số phiếu bầu** tỷ lệ với tác động, sự phụ thuộc hoặc lợi ích trong **[Lựa chọn Hiến pháp Nền tảng](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)** (**Điều X-B** (*Tham gia quản trị và Quyền bỏ phiếu*); [**20 §6.1 Tư cách và điều kiện**](core_18.000_governance.md#61-entitlement-and-eligibility)).
 - **Ràng buộc về tham gia có trọng số:** Việc tính trọng số tham gia có thể xét đến:
   - tác động;
   - sự phụ thuộc;

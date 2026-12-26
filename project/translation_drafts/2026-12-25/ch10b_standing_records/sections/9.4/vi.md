@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 0f913da07a9f9f06ed769c4f8df9481cb73f7ae2391829f70a9285be0a367ab8 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: 4f1bf8b0bbfe13ca4bb3a83166a979f17160fdb68442de1f0ec750bec863873e -->
 <!-- source-title: 9.4 Backup Record Custodian -->
 <!-- source-anchor: #94-backup-record-custodian -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,9 +10,9 @@
 
 *Nếu Bên không có người lưu không xung đột, người bên ngoài phải giữ Hồ sơ. **Người Lưu Dự phòng** nhập và lưu Hồ sơ đã được phép. Không xác minh sự kiện, việc của Thẩm quyền Dự phòng hay thẩm quyền mở khác, và không nghe khiếu nại. Nếu chậm, Hồ sơ đến diễn đàn để lưu hay chỉ định người lưu.*
 
-Tiểu mục thực hiện và không thu hẹp [Tiểu lõi 10-B §7 Lưu giữ và Thẩm quyền Mở Hồ sơ](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (*Người Lưu Hồ sơ*; *Người Lưu xung đột trên một Hồ sơ*; *Không tự lưu giữ*) và [Chương Năm §6 Bản đồ Vai trò Điều lệ và Lưu giữ Hồ sơ](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody). Theo mẫu [§9.3 Thẩm quyền Hồ sơ Dự phòng](#93-backup-record-authority). Nằm ngoài phân tuyến (**CF-16.415 §4** (*Cơ quan Phân tuyến Tiếp nhận*)), các nơi đăng ký ([§9.1 Cơ quan Đăng ký Tổ chức và Địa phương](#91-institutional-and-local-registrars), [§9.2 Cơ quan Đăng ký Liêm chính](#92-integrity-registrar)), hội đồng xét nội dung và Thẩm quyền Dự phòng.
+Tiểu mục thực hiện và không thu hẹp [Tiểu lõi 10-B §7 Lưu giữ và Thẩm quyền Mở Hồ sơ](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (*Người Lưu Hồ sơ*; *Người Lưu xung đột trên một Hồ sơ*; *Không tự lưu giữ*) và [Chương Năm §6 Bản đồ Vai trò Điều lệ và Lưu giữ Hồ sơ](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody). Theo mẫu [§9.3 Thẩm quyền Hồ sơ Dự phòng](#93-backup-record-authority). Nằm ngoài phân tuyến (**CF-15.415 §4** (*Cơ quan Phân tuyến Tiếp nhận*)), các nơi đăng ký ([§9.1 Cơ quan Đăng ký Tổ chức và Địa phương](#91-institutional-and-local-registrars), [§9.2 Cơ quan Đăng ký Liêm chính](#92-integrity-registrar)), hội đồng xét nội dung và Thẩm quyền Dự phòng.
 
-**Vị trí:** Họ **Tổ chức** hay diễn đàn địa phương nơi Bên hoạt động và người bị ảnh hưởng sống duy trì Người Lưu Dự phòng hay tương đương với yêu cầu độc lập và khiếu nại như cơ quan phân tuyến. Tách khỏi Thẩm quyền Dự phòng. Không dùng chung nhân sự hay người giám sát cả hai trên cùng Hồ sơ, vì không cơ quan nào vừa xác minh vừa nhập. Chịu quy tắc hồi tỵ theo **CF-16.425** (*Bảo đảm liêm chính, hoạt động chống chi phối và hỗ trợ chống tự xét*) và công bố lý do.
+**Vị trí:** Họ **Tổ chức** hay diễn đàn địa phương nơi Bên hoạt động và người bị ảnh hưởng sống duy trì Người Lưu Dự phòng hay tương đương với yêu cầu độc lập và khiếu nại như cơ quan phân tuyến. Tách khỏi Thẩm quyền Dự phòng. Không dùng chung nhân sự hay người giám sát cả hai trên cùng Hồ sơ, vì không cơ quan nào vừa xác minh vừa nhập. Chịu quy tắc hồi tỵ theo **CF-15.425** (*Bảo đảm liêm chính, hoạt động chống chi phối và hỗ trợ chống tự xét*) và công bố lý do.
 
 **Khi hành động và nhận gì:**
 - **Khoảng trống Điều lệ:** Từ ngày ghi khoảng trống, với Hồ sơ nhà vận hành trong phạm vi bị ảnh hưởng, nhập và lưu mỗi phiên bản thẩm quyền mở cho phép cho Hồ sơ mình lưu. Mỗi Hồ sơ nguyên vẹn với một người lưu.
@@ -33,7 +33,7 @@ Tiểu mục thực hiện và không thu hẹp [Tiểu lõi 10-B §7 Lưu giữ
 - Trả lưu giữ qua chuyển có ghi khi xung đột hay khoảng trống kết thúc.
 
 **Không làm gì:**
-- Không xác minh hay cho phép Hồ sơ và không nghe khiếu nại Hồ sơ mình lưu. Khiếu nại đến vị trí khiếu nại hay diễn đàn theo [Tiểu lõi 10-B §4.7 Ranh giới Diễn đàn](subcore_10.020_standing_assessment.md#47-forum-boundary) và **CF-16.420** (*Kháng cáo, xem xét thứ cấp và lộ trình sử dụng hết*) ngoài họ duy trì cơ quan, như họ Liêm chính, không đến hội đồng của họ đó.
+- Không xác minh hay cho phép Hồ sơ và không nghe khiếu nại Hồ sơ mình lưu. Khiếu nại đến vị trí khiếu nại hay diễn đàn theo [Tiểu lõi 10-B §4.7 Ranh giới Diễn đàn](subcore_10.020_standing_assessment.md#47-forum-boundary) và **CF-15.420** (*Kháng cáo, xem xét thứ cấp và lộ trình sử dụng hết*) ngoài họ duy trì cơ quan, như họ Liêm chính, không đến hội đồng của họ đó.
 - Không tiếp quản toàn kho của Bên. Chỉ nhận các Hồ sơ được nêu, phần còn lại giữ nguyên. Không nhận một phần, mỗi Hồ sơ chuyển nguyên vẹn cùng dấu.
 - Không áp dụng tác động địa vị Chương Mười, phán nội dung hay đo chất lượng Hồ sơ.
 - Không phán loại, phạm vi hay hiệu lực Điều lệ Hệ thống hoặc Tổ chức.
@@ -47,21 +47,21 @@ Tiểu mục thực hiện và không thu hẹp [Tiểu lõi 10-B §7 Lưu giữ
 
 **Thời hạn và dự phòng:**
 - **Trả lời:** Nhận lưu giữ hay chuyển Hồ sơ trong mục tiêu tiếp nhận Mức tương ứng loại Bên (A, B, C, L hay P), từ ngày nhận cho phép hay yêu cầu chuyển. Hạn của Thẩm quyền Dự phòng chạy trước rồi đến hạn này, cả hai nằm trong hạn mức vụ việc, không cộng thêm.
-- **Im lặng:** Nếu chưa trả lời, Hồ sơ đến diễn đàn theo [Tiểu lõi 10-B §4.7 Ranh giới Diễn đàn](subcore_10.020_standing_assessment.md#47-forum-boundary), diễn đàn lưu hay chỉ định người đạt phép thử [Tiểu lõi 10-B §7.10 Ai có thể Giữ Ghế Hồ sơ](subcore_10.020_standing_assessment.md#710-who-may-hold-a-standing-record-seat). Đối tượng, người yêu cầu hay khiếu nại có thể đưa ngay đến đó. Diễn đàn lưu hay chỉ định người lưu không nghe khiếu nại. Mục tiêu lỡ được ghi và công bố là thất bại riêng theo **CF-16.445** (*Hiệu suất diễn đàn, tồn đọng, công bố đúng hạn và tiếp cận*).
-- **Quá tải:** Nếu yêu cầu vượt khả năng trong hạn, báo ngay ngày biết, công bố thiếu hụt và chuyển ngay phần dư đến diễn đàn theo [Tiểu lõi 10-B §4.7 Ranh giới Diễn đàn](subcore_10.020_standing_assessment.md#47-forum-boundary). Thiếu hụt kéo dài là hỏng năng lực theo **CF-16.415 §6** (*Chuyển tuyến khi Hỏng Năng lực*), và **CI-19.210** (*Hệ thống khắc phục và năng lực bồi hoàn tổ chức*) quy định mức tài trợ tối thiểu.
-- **Không sẵn:** Nếu không liên hệ được Người lưu hay hỏng năng lực theo **CF-16.415 §6** (*Chuyển tuyến khi Hỏng Năng lực*), Hồ sơ đến diễn đàn theo [Tiểu lõi 10-B §4.7 Ranh giới Diễn đàn](subcore_10.020_standing_assessment.md#47-forum-boundary).
+- **Im lặng:** Nếu chưa trả lời, Hồ sơ đến diễn đàn theo [Tiểu lõi 10-B §4.7 Ranh giới Diễn đàn](subcore_10.020_standing_assessment.md#47-forum-boundary), diễn đàn lưu hay chỉ định người đạt phép thử [Tiểu lõi 10-B §7.10 Ai có thể Giữ Ghế Hồ sơ](subcore_10.020_standing_assessment.md#710-who-may-hold-a-standing-record-seat). Đối tượng, người yêu cầu hay khiếu nại có thể đưa ngay đến đó. Diễn đàn lưu hay chỉ định người lưu không nghe khiếu nại. Mục tiêu lỡ được ghi và công bố là thất bại riêng theo **CF-15.445** (*Hiệu suất diễn đàn, tồn đọng, công bố đúng hạn và tiếp cận*).
+- **Quá tải:** Nếu yêu cầu vượt khả năng trong hạn, báo ngay ngày biết, công bố thiếu hụt và chuyển ngay phần dư đến diễn đàn theo [Tiểu lõi 10-B §4.7 Ranh giới Diễn đàn](subcore_10.020_standing_assessment.md#47-forum-boundary). Thiếu hụt kéo dài là hỏng năng lực theo **CF-15.415 §6** (*Chuyển tuyến khi Hỏng Năng lực*), và **CI-18.210** (*Hệ thống khắc phục và năng lực bồi hoàn tổ chức*) quy định mức tài trợ tối thiểu.
+- **Không sẵn:** Nếu không liên hệ được Người lưu hay hỏng năng lực theo **CF-15.415 §6** (*Chuyển tuyến khi Hỏng Năng lực*), Hồ sơ đến diễn đàn theo [Tiểu lõi 10-B §4.7 Ranh giới Diễn đàn](subcore_10.020_standing_assessment.md#47-forum-boundary).
 - **Xung đột riêng:** Nếu có lợi ích trong Hồ sơ, từ chối vị trí, ghi xung đột và chuyển Hồ sơ đến diễn đàn.
-- **Chi phối họ:** Nếu **CF-16.425 §5.8** (*Kích hoạt khi Chi phối cấp Họ*) thay họ duy trì, họ không bổ nhiệm, cấp nhân sự, tài trợ hay chỉ đạo. Cơ quan hồ sơ liên tục nêu để giám sát kích hoạt ([Tiểu lõi 17-C §8 Vận hành Dự phòng khi Họ bị Chi phối](subcore_17.030_forum_continuity.md#8-family-capture-fallback-operation)) chỉ định nơi duy trì đến khi phục hồi, và người lưu tiếp tục trả lời.
+- **Chi phối họ:** Nếu **CF-15.425 §5.8** (*Kích hoạt khi Chi phối cấp Họ*) thay họ duy trì, họ không bổ nhiệm, cấp nhân sự, tài trợ hay chỉ đạo. Cơ quan hồ sơ liên tục nêu để giám sát kích hoạt ([Tiểu lõi 16-C §8 Vận hành Dự phòng khi Họ bị Chi phối](subcore_16.030_forum_continuity.md#8-family-capture-fallback-operation)) chỉ định nơi duy trì đến khi phục hồi, và người lưu tiếp tục trả lời.
 
 **Bảo đảm:**
 - **Ngoài tuyến:** Bên không thể chọn, bổ nhiệm hay tài trợ qua kênh mình kiểm soát hoặc đổi thẩm quyền. <!-- structure-density: keep -->
 - **Không là xác nhận:** Lưu Hồ sơ không nói Điều lệ có vững chắc không.
-- **Không chặn:** Chậm, lỗi hay từ chối không dừng hoạt động hay kéo dài chờ thẩm quyền trọng yếu mới theo **Điều XIII-C** (*Chứng nhận lại Thẩm quyền Trọng yếu Mới*). Đây là lỗi cần ghi và sửa, Bên, đối tượng hay người yêu cầu có thể khiếu nại theo **CF-16.415 §4** (*Cơ quan Phân tuyến Tiếp nhận*).
+- **Không chặn:** Chậm, lỗi hay từ chối không dừng hoạt động hay kéo dài chờ thẩm quyền trọng yếu mới theo **Điều XIII-C** (*Chứng nhận lại Thẩm quyền Trọng yếu Mới*). Đây là lỗi cần ghi và sửa, Bên, đối tượng hay người yêu cầu có thể khiếu nại theo **CF-15.415 §4** (*Cơ quan Phân tuyến Tiếp nhận*).
 - **Không lái hướng:** Không dùng tài trợ, phí hay phân loại để đẩy hồ sơ đến diễn đàn ưu ái.
-- **Không tự xét:** Nhân viên lưu Hồ sơ không ngồi hội đồng xét nội dung tranh chấp (**CF-16.425** (*Bảo đảm liêm chính, hoạt động chống chi phối và hỗ trợ chống tự xét*)).
+- **Không tự xét:** Nhân viên lưu Hồ sơ không ngồi hội đồng xét nội dung tranh chấp (**CF-15.425** (*Bảo đảm liêm chính, hoạt động chống chi phối và hỗ trợ chống tự xét*)).
 - **Giám sát:** Cơ quan Liêm chính hay bảo đảm độc lập theo [Tiểu lõi 6-A §8 Vai trò Điều tra và Phân tách Bắt buộc](subcore_06.010_constitutional_lanes.md#8-investigation-roles-and-required-separations) theo dõi sự chi phối và chậm trễ.
 - **Bản sao thứ hai:** Ghi mã băm cùng mỗi phiên bản và giữ bản sao thứ hai của mỗi Hồ sơ với cơ quan độc lập theo [Tiểu lõi 6-A §8 Vai trò Điều tra và Phân tách Bắt buộc](subcore_06.010_constitutional_lanes.md#8-investigation-roles-and-required-separations) để phát hiện mất hay sửa.
-- **Thông tin hạn chế:** Xử lý theo **CF-16.415 §10** (*Thẩm quyền Thông tin Hạn chế*) và chỉ người điều khoản công bố của Hồ sơ cho phép được tiếp cận.
+- **Thông tin hạn chế:** Xử lý theo **CF-15.415 §10** (*Thẩm quyền Thông tin Hạn chế*) và chỉ người điều khoản công bố của Hồ sơ cho phép được tiếp cận.
 - **Tập trung:** Cùng họ duy trì cơ quan này và Thẩm quyền Dự phòng nên không ai giám sát cả hai trên một Hồ sơ, và khiếu nại đi ngoài họ đó.
 
 ---

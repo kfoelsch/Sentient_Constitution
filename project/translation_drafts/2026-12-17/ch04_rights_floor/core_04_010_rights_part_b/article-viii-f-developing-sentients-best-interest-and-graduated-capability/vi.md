@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: fdeccfc00d89e04a6111797071cefa441ec98e7cd2c558e8cee7bf699789b620 -->
+<!-- canonical-section-sha256: 53f0e526f59631a11ac4140f34cf714ef05467f6afb222fc0f7d6e2f25fd88a2 -->
 <!-- source-title: Article VIII-F: Developing Sentients, Best-Interest, and Graduated Capability -->
 <!-- source-anchor: #article-viii-f-developing-sentients-best-interest-and-graduated-capability -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Truy nguyên</span></strong></summary>
 
 - Thượng nguồn: Các nguyên tắc: [Chương Hai §5 Sự thật](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chương Hai §7 Tự do](core_02.000_values_principles.md#7-freedom-bounded-agency), [§12.1.3 Tính tương xứng](core_02.020_interaction_interpretation.md#1213-proportionality).
-- Hạ nguồn: nền tảng phẩm giá theo **Điều VI-A** (*Phẩm giá và địa vị đạo đức bình đẳng*), quyền tự chủ và ranh giới trạng thái nội tại theo **Điều VII-A / VII-B** (*Tự chủ thân thể* / *Tự chủ tâm trí*), quan hệ gia đình và chăm sóc theo **Điều VIII-A** (*Quan hệ gia đình và chăm sóc*), không chia tách theo **Điều VIII-E** (*Không chia tách*), và [**Chương Mười Ba §6.1**](core_20.000_governance.md#61-entitlement-and-eligibility) không dùng tuổi làm đại diện để loại tư cách.
+- Hạ nguồn: nền tảng phẩm giá theo **Điều VI-A** (*Phẩm giá và địa vị đạo đức bình đẳng*), quyền tự chủ và ranh giới trạng thái nội tại theo **Điều VII-A / VII-B** (*Tự chủ thân thể* / *Tự chủ tâm trí*), quan hệ gia đình và chăm sóc theo **Điều VIII-A** (*Quan hệ gia đình và chăm sóc*), không chia tách theo **Điều VIII-E** (*Không chia tách*), và [**Chương Mười Ba §6.1**](core_18.000_governance.md#61-entitlement-and-eligibility) không dùng tuổi làm đại diện để loại tư cách.
 - Đọc cùng: [*Định nghĩa P4: Hữu tri đang phát triển, Chuẩn lợi ích tốt nhất và Năng lực tăng tiến*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) (nơi viện dẫn chung cho tình trạng đang phát triển, lợi ích tốt nhất và năng lực tăng tiến); [*Hữu tri phái sinh và đang phát triển, Khởi tạo và Thẩm quyền chăm sóc*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) khi việc phái sinh hoặc chăm sóc trong giai đoạn khởi tạo ban đầu có ảnh hưởng vật chất; các khái niệm *Hữu tri đang phát triển*, *Chuẩn lợi ích tốt nhất*, *Năng lực tăng tiến* trong Chương Ba; các điều khoản liên quan: **Điều VI-B** (*Chuẩn nền tảng xét xử địa vị hữu tri*) về địa vị hữu tri tại ngưỡng; **Điều VIII-A** (*Quan hệ gia đình và chăm sóc*) về quan hệ gia đình và chăm sóc; **Điều VIII-C** (*Sự phái sinh, khởi tạo và quan hệ với hệ thống cha*) về phái sinh, khởi tạo và giới hạn đối với hệ thống cha; **Điều VIII-E** (*Không chia tách*) về việc tách khỏi người chăm sóc hoặc gia đình; **Điều VII-A / VII-B** (*Tự chủ thân thể* / *Tự chủ tâm trí*) về quyền tự chủ; và **Điều VII-B** cùng **CS-2 — Các loại thông tin và cách xử lý** về bảo vệ trạng thái nội tại.
 
 </details>
@@ -51,10 +51,10 @@
   - Các quyết định phải đáp ứng **Tính cần thiết**, **Tính tương xứng** và **Công bằng thủ tục**.
 - **Năng lực tăng tiến trong quản trị và thực hiện quyền:** Mức độ tham gia vào quyết định ảnh hưởng đến hữu tri đang phát triển, cũng như việc tự mình thực hiện quyền tự chủ và quyền về năng lực hành động, tăng theo năng lực có thể chứng minh theo *Năng lực tăng tiến* tại **Chương Ba**.
   - Việc tăng quyền **không** dựa trên tuổi theo lịch, ngày khởi tạo theo thời gian hoặc bất kỳ chỉ dấu thay thế nào khác không thể chứng minh.
-  - Đây là quy tắc riêng về gia nhập cử tri đoàn, không đo năng lực. [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility).
+  - Đây là quy tắc riêng về gia nhập cử tri đoàn, không đo năng lực. [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility).
   - Quy tắc này minh thị bảo toàn và được bảo toàn bởi:
     - **20 §3** (*Ủy quyền và tính chính danh của thẩm quyền quản trị*) (không bắt buộc một cấu trúc chính thể duy nhất);
-    - [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility) (không loại khỏi tham gia vào lựa chọn hiến định nền tảng chỉ vì tuổi, khi đã đáp ứng nền tảng quyền).
+    - [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility) (không loại khỏi tham gia vào lựa chọn hiến định nền tảng chỉ vì tuổi, khi đã đáp ứng nền tảng quyền).
   - Đánh giá năng lực phải có lý do rõ ràng, tương thích với **Khả năng kiểm toán** và **Khả năng tranh biện**. Không được dùng chúng như công cụ tước quyền tham gia.
 **Bảo vệ khỏi lạm quyền và ngược đãi:**
 
@@ -67,4 +67,4 @@
 
 **Những gì văn bản khác quy định:**
 
-- **Giới hạn của Điều này:** Điều này quy định Sàn Quyền cho hữu tri đang phát triển. Cơ chế vận hành — chỉ định người chăm sóc, thủ tục đánh giá năng lực và chu kỳ rà soát định kỳ — được để cho văn bản triển khai được thông qua theo [Chương Hai mươi bốn](core_24.000_incorporation.md).
+- **Giới hạn của Điều này:** Điều này quy định Sàn Quyền cho hữu tri đang phát triển. Cơ chế vận hành — chỉ định người chăm sóc, thủ tục đánh giá năng lực và chu kỳ rà soát định kỳ — được để cho văn bản triển khai được thông qua theo [Chương Hai mươi ba](core_22.000_incorporation.md).

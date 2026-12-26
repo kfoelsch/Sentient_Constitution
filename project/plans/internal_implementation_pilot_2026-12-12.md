@@ -12,7 +12,7 @@ The [gap analysis](../analysis/faster_cheaper_better_gap_analysis_2026-12-12.md)
 
 **Current draft.** An ordinary wording request can start the pilot directly. Use the reader's words as the report. Check the source, make a meaning-preserving edit in the draft, run the usual checks, and show the exact replacement. Ask for a decision if the change would alter meaning. Let the reader continue in the same conversation. The rehearsal below is optional for this case.
 
-**After adoption.** Record the applicable edition and the reported problem. Keep the proposed wording separate from the authoritative text while the adopter follows the [Chapter Twenty-Two amendment procedure](../../core_22.000_amendment_ratification.md#3-amendment-procedure-requirements). A repository edit alone cannot amend an adopted text.
+**After adoption.** Record the applicable edition and the reported problem. Keep the proposed wording separate from the authoritative text while the adopter follows the [Chapter Twenty-Two amendment procedure](../../core_21.000_amendment_ratification.md#3-amendment-procedure-requirements). A repository edit alone cannot amend an adopted text.
 
 **First live case, December 13, 2026.** The custodian found the [Public Safety Office purpose](../../subcore_07.060_public_safety_office.md#1-purpose-role-and-scope) hard to read. Move 1558 records the draft edit. The reader supplied one passage and one request. No second filing or rehearsal was needed. The reader test is whether someone can tell what the office protects, what it publishes, and why. Reader confirmation and independent review remain open. No comparison of time or cost was made.
 

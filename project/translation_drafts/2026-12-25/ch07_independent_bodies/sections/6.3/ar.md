@@ -1,6 +1,6 @@
 <!-- locale: ar -->
 <!-- source-file-sha256: 9afd6b9242c04da1b47bbc495a89a8182bc279127cc66e6f36f213d09c10ed8d -->
-<!-- canonical-section-sha256: 7220368544a367a3fb7d85066f51511d9185d3effd75543a0925c2ebe80b606d -->
+<!-- canonical-section-sha256: 0f88ed46742ff64c4470c8b143a417e82952a408017989ecdab3ab716c8b3dc4 -->
 <!-- source-title: 6.3 Open Work and Corrections -->
 <!-- source-anchor: #63-open-work-and-corrections -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -9,7 +9,7 @@
 
 *بعبارات بسيطة: تنشر الهيئة أساس عملها وتصحح الأخطاء علنًا مع إبقاء النسخة السابقة ظاهرة، وتبين كل عام مدى صمود عملها السابق.*
 
-يمكن للآخرين فحص عمل الهيئة المستقلة وتُصحح أخطاؤها علنًا وفق الحد الأدنى للمؤسسات العامة في [الأساس الفرعي 20-A §3.2 المؤسسات العامة: الأساس العلني والرد العلني والسجل](subcore_20.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record).
+يمكن للآخرين فحص عمل الهيئة المستقلة وتُصحح أخطاؤها علنًا وفق الحد الأدنى للمؤسسات العامة في [الأساس الفرعي 19-A §3.2 المؤسسات العامة: الأساس العلني والرد العلني والسجل](subcore_19.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record).
 
 - **الأساس والرد والسجل:**
   - **النشر مع الأساس:** تُنشر كل نتيجة أو خلاصة أو تصنيف أو مادة مع الأدلة والبيانات والأساليب والافتراضات وعدم اليقين، مع مراعاة [§6.1 معالجة المعلومات والخصوصية](#61-information-handling-and-privacy). وينطبق *محجوبة وقابلة للتحقق* في [§6.1 معالجة المعلومات والخصوصية](#61-information-handling-and-privacy) على ما لا يمكن نشره.

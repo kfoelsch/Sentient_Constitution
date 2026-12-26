@@ -1,4 +1,4 @@
-<!-- Locale: fa; source-file-sha256: 2f4538fae925cf5bbde5f2a3dd3737a4fcabbcd8c7afca9ff9c72aec8b62048b; canonical-section-sha256: b1b0ab9e1e7bdbf10772cc11c2ef545f1be049d6ca1322239a8260d95ecb081a; source-title: Article IV-C: Lifelong and Adaptive Learning and Contestability; source-anchor: #article-iv-c-lifelong-and-adaptive-learning-and-contestability; translation-status: AI-assisted, unreviewed. -->
+<!-- Locale: fa; source-file-sha256: 2f4538fae925cf5bbde5f2a3dd3737a4fcabbcd8c7afca9ff9c72aec8b62048b; canonical-section-sha256: f0c8bf463243ca9cd40787889fc2b8d9d089d4a34b6e73e5a79d3934b396b4eb; source-title: Article IV-C: Lifelong and Adaptive Learning and Contestability; source-anchor: #article-iv-c-lifelong-and-adaptive-learning-and-contestability; translation-status: AI-assisted, unreviewed. -->
 
 #### مادهٔ IV-C: یادگیری مادام‌العمر و سازگارشونده و امکان اعتراض
 <details>

@@ -5,7 +5,7 @@ AI 辅助翻译草稿，尚未审校。英文来源为 `definitions/forums_and_r
 <details>
 <summary><strong>追溯</strong></summary>
 
-- 主管条文：[第十六章 §5.7 保存论坛案件记录](../core_16.000_forum.md#57-keeping-forum-case-records)（16.000 §5.7）；并读[次核心 17-D §5 宪法图书馆与宪法档案馆](../subcore_17.040_forum_record_retention_custody.md#5-constitutional-library-and-constitutional-archive)。
+- 主管条文：[第十五章 §5.7 保存论坛案件记录](../core_15.000_forum.md#57-keeping-forum-case-records)（15.000 §5.7）；并读[次核心 16-D §5 宪法图书馆与宪法档案馆](../subcore_16.040_forum_record_retention_custody.md#5-constitutional-library-and-constitutional-archive)。
 - 并读：
   - [宪法档案馆](../forums_and_routing.md#defa21-constitutional-archive)
   - [基本记录](../forums_and_routing.md#defa24-essential-record)
@@ -20,7 +20,7 @@ AI 辅助翻译草稿，尚未审校。英文来源为 `definitions/forums_and_r
 
 - **定义**
   - **范围内**
-    - **涵盖：** 论坛案件记录条目、裁决、附有理由的记录，以及依照[次核心 17-D §3 访问类别](../subcore_17.040_forum_record_retention_custody.md#3-access-classes)归入公开访问类别的共同标准。图书馆还为[宪法档案馆](../forums_and_routing.md#defa21-constitutional-archive)保存的每项内容保留状态标记。由独立于制作这些条目的论坛家族的保管人管理，并保存公开的非例行条目的实体备份。
+    - **涵盖：** 论坛案件记录条目、裁决、附有理由的记录，以及依照[次核心 16-D §3 访问类别](../subcore_16.040_forum_record_retention_custody.md#3-access-classes)归入公开访问类别的共同标准。图书馆还为[宪法档案馆](../forums_and_routing.md#defa21-constitutional-archive)保存的每项内容保留状态标记。由独立于制作这些条目的论坛家族的保管人管理，并保存公开的非例行条目的实体备份。
     - **规则：** 将论坛案件记录、裁决和共同材料发布在宪法图书馆的公开访问类别中。
     - **不构成抗辩：** 材料被封存，不会仅因其属于某个案件而变成公开内容。
   - **范围之外：** 宪法档案馆；依法限制公开的材料；依照[次核心 10-B §7 记录保管与开启权限](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)保管的站立记录；以及论坛自身的工作系统。

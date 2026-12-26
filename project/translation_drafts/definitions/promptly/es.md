@@ -5,7 +5,7 @@
 <details>
 <summary>Traza</summary>
 
-- Responsable canónico: [Capítulo Diecisiete §5 Resolución oportuna, niveles de materialidad y disciplina contra la demora](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
+- Responsable canónico: [Capítulo Dieciséis §5 Resolución oportuna, niveles de materialidad y disciplina contra la demora](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
 - Leer junto con [Ventana de nivel](timing_and_urgency.md#defc-i41-tier-window) y [Objetivo de admisión](timing_and_urgency.md#defc-i24-intake-target).
 
 </details>
@@ -18,7 +18,7 @@
   - **No es una defensa:** La palabra no fija una duración.
 - **Fuera de ámbito:** cualquier plazo, nivel o configuración, que la palabra no implica; la revisión de una medida vigente, la admisión y la notificación cuando el texto responsable nombra el plazo; y los registros del acto que se exigen «en el momento del acto», que siguen [Capítulo Dos §15.4, Documentar al actuar](../core_02.040_stewardship_capacity_principles.md#154-document-at-action) como pauta de diseño y no como duración. Esos asuntos tienen sus propios lugares.
 - **Depende de:** ninguno.
-- El [Capítulo Diecisiete §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) establece los niveles, plazos y la disciplina contra la demora. Esta entrada solo define el significado en el Capítulo Tres.
+- El [Capítulo Dieciséis §5](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) establece los niveles, plazos y la disciplina contra la demora. Esta entrada solo define el significado en el Capítulo Tres.
 <a id="promptly-a"></a>
 - **Cómo medir y evaluar**
   - **Medida principal:** [Familia de medición de continuidad](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family).

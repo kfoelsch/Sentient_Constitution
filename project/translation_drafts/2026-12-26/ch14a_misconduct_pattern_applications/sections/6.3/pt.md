@@ -1,6 +1,6 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: c3735f6e9c01e31aa3814699c1db32410191bbd703b5e4d8cffbf72891f17d8b -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: ea1258bd9591508b3409c89b64d2fdc392fea7d78d8a995a6dd74bb6f78309fc -->
 <!-- source-title: 6.3 Forum Recusal Failure and Biased Panel Participation -->
 <!-- source-anchor: #63-forum-recusal-failure-and-biased-panel-participation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,8 +15,8 @@
   - [Capítulo Doze §4.5](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*omissão de divulgação do foro e impacto no processo de impedimento*);
   - [Artigo XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Estrutura sem captura*), o piso geral;
   - [Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*Impedimento no Foro Constitucional e encaminhamento de execução*), que aplica esse piso;
-  - **CF-16.410** (*formação do painel, divulgação, impedimento e constituição lícita do tribunal*).
-- Encaminhamento ao foro: [Capítulo Dezesseis §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) (*Sede padrão e interesses primários*); [Capítulo Dezesseis §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (16.000 §6) (*regra contra autojulgamento entre foros*).
+  - **CF-15.410** (*formação do painel, divulgação, impedimento e constituição lícita do tribunal*).
+- Encaminhamento ao foro: [Capítulo Quinze §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) (*Sede padrão e interesses primários*); [Capítulo Quinze §6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (15.000 §6) (*regra contra autojulgamento entre foros*).
 - Ler com:
   - [Equidade processual](definitions/community_and_fairness.md#defp-s31-procedural-fairness),
   - [Contestabilidade](definitions/accountability_and_redress.md#defa-s17-contestability),

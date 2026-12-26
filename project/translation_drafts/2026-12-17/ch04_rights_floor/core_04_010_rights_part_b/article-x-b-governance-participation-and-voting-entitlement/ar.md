@@ -1,6 +1,6 @@
 <!-- locale: ar -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 615df6d405441b9e68f7037efb3bbf2db7fd416dba3bd03c4a3bbb32c9a925b7 -->
+<!-- canonical-section-sha256: a898923932c144356064cf378dbceeab69cc5c371ada4db0c865b1be629d2a62 -->
 <!-- source-title: Article X-B: Governance Participation and Voting Entitlement -->
 <!-- source-anchor: #article-x-b-governance-participation-and-voting-entitlement -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 
 - المنابع: المبادئ: [الفصل الثاني §7 الحرية](core_02.000_values_principles.md#7-freedom-bounded-agency)، [الفصل الثاني §12.1.5 إجراء تعارض الحقوق](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test)، و[§20 التطبيق المتكامل](core_02.050_governance_incentive_application.md#20-integrated-application).
 
-- [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 </details>
 
 <details>
@@ -30,9 +30,9 @@
 
 تتناول هذه المادة أمرين: من يحق له التصويت، وقاعدة المساواة في وزن الأصوات بشأن أهم المسائل.
 
-- **حق التصويت:** يحق للكائنات الواعية التصويت في **اقتراعات الحوكمة** وغيرها من **الاختيارات الجماعية الملزمة** التي تقرر كيفية منح السلطة. وترد التفاصيل في [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility).
+- **حق التصويت:** يحق للكائنات الواعية التصويت في **اقتراعات الحوكمة** وغيرها من **الاختيارات الجماعية الملزمة** التي تقرر كيفية منح السلطة. وترد التفاصيل في [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility).
   - **من يحق له التصويت:** يجوز لكل من يستوفي معايير الأهلية المنشورة التصويت. والاستثناء الوحيد هو [قفل الصفة](definitions/standing.md#defa311-standing-lock) الذي يمنع تحديدًا التصويت في الحوكمة، ويُطبّق بموجب **Article XXVIII-F** (*المخالفات وأقفال الصفة*) و**Article XXVIII-G** (*التصويت والأقفال الخاصة*).
-  - تدخل الكائنات الواعية الهيئة الناخبة بعد إقامة متصلة لمدة سنة في المجتمع. المدة واحدة للجميع مهما كان العمر أو الركيزة أو الأصل، ولا تؤخر أي حق آخر. [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility).
+  - تدخل الكائنات الواعية الهيئة الناخبة بعد إقامة متصلة لمدة سنة في المجتمع. المدة واحدة للجميع مهما كان العمر أو الركيزة أو الأصل، ولا تؤخر أي حق آخر. [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility).
   - **ليس هو نفسه رأي الطرف المعني:** هذا التصويت منفصل عن رأي الطرف المعني في كيفية إدارة نظام قائم بالفعل، وهو ما تنظمه [**Article X-C**](#article-x-c-stakeholder-role-and-participation-rights) (*دور الطرف المعني وحقوق المشاركة*). ولا يؤدي القفل على أحدهما إلى قفل الآخر.
   - **القواعد المحلية:** تسري إلى جانب هذا الحق إجراءات كل جهة متبنّية المسجلة لديها لمنح السلطة (أي [آلية الشرعية الموثقة](definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism))، وأي معايير إضافية يضعها أصحاب الاختصاص المعينون لديها. ولا يجوز لهذه القواعد أن تنتقص من الحق.
 - **تساوي الأصوات في المسائل الكبرى:** ترسي بعض القرارات الأسس — من يتولى سلطة الحكم، وكيف تُمنح تلك السلطة على نحو مشروع، وما نطاقها وشروطها الدائمة. ويسمي **الفصل الثالث** هذه القرارات [الاختيار الدستوري التأسيسي](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice). وتسري عليها **أرضية المساواة السياسية**:

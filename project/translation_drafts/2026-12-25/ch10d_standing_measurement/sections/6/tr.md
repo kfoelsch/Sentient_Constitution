@@ -1,5 +1,5 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: ea0ca0b79dfa47394eda875aa282c7e9e457e98ac85f36c69b6e38b8ea17ac8c -->
+<!-- source-file-sha256: b490b6dd860c73c0e127655e13b1c8c8f4dbb6d538b1011ab719b62659459dac -->
 <!-- canonical-section-sha256: 9431bc9dfd87607870e1ef359e60bd34c21e51880a82db829558af29df5bde03 -->
 <!-- source-title: 6. Slot Grammar and Shared Scaling -->
 <!-- source-anchor: #6-slot-grammar-and-shared-scaling -->

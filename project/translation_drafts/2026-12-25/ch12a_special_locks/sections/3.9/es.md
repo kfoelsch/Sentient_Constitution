@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: 77b0b809e112e26ceb9f823c89818268b3ef9e450f6a0cca8a246be5fd80e108 -->
-<!-- canonical-section-sha256: a2ee44e8451737d2910f4d8d99cb9abdc02a46051efb96ac08e4245e2c01e64d -->
+<!-- canonical-section-sha256: e86ebe879a9b6ecc556c7ccf6887fd7a6b68eae884e5d209386f8883677a5962 -->
 <!-- source-title: 3.9 Risk Authority Standing Lock -->
 <!-- source-anchor: #39-risk-authority-standing-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -56,7 +56,7 @@ El bloqueo es obligatorio al cumplirse su activación y se aplica igual a todo s
 **Duración:**
 
 - **Fijación del plazo:**
-  - **El plazo base sigue la clase:** es cinco veces un intervalo de certificación de [Capítulo Diecisiete §5 Resolución oportuna, tramos de materialidad y disciplina contra demoras](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*Cadencia de revisión*), en orden inverso de clase, de modo que cuanto más crítico el sistema o institución que conllevó el riesgo, más largo el plazo. Un intervalo menor fijado por un adoptante no lo acorta:
+  - **El plazo base sigue la clase:** es cinco veces un intervalo de certificación de [Capítulo Dieciséis §5 Resolución oportuna, tramos de materialidad y disciplina contra demoras](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*Cadencia de revisión*), en orden inverso de clase, de modo que cuanto más crítico el sistema o institución que conllevó el riesgo, más largo el plazo. Un intervalo menor fijado por un adoptante no lo acorta:
     - **Clases A, B y C:**
       - **Clase A:** cinco intervalos de certificación de Clase P;
       - **Clase B:** cinco intervalos de certificación de Clase L;

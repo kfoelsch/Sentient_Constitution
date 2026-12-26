@@ -1,6 +1,6 @@
 <!-- locale: te -->
 <!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
-<!-- canonical-section-sha256: f7e40a7efa6a7c5d849129fd7dd9d2cb868f90cfa8bf915da21bbeaa48895e23 -->
+<!-- canonical-section-sha256: 38380419e2acc79f173148473dc505e09a52c83e2a7f0c7be32a7d4199aab1d1 -->
 <!-- source-title: Article XXVIII: Standing and Participation Status -->
 <!-- source-anchor: #article-xxviii-standing-and-participation-status -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -41,7 +41,7 @@
 [§](core_00.000_preamble.md#two-constitutional-aims)
 
 - సమృద్ధి. జీవులు చెల్లుబాటు అయ్యే, బహుళ, ఆడిట్ చేయగల మార్గాల్లో పాత్ర అర్హతను కలిగి ఉండి సవాలు చేయవచ్చు. రికార్డులు, ప్రభావాలు, నిరోధాలు గౌరవం, హక్కుల కనీసం లేదా భాగస్వామి హోదాను భర్తీ చేయవు. మార్గాలు ప్రస్తుత పరిశీలించగల, సవాలు చేయగల ఆధారాలపై ఉంటాయి, బ్రాండ్, పరిమాణం లేదా పాత పేరు మాత్రమే కాదు. [P-S6.1](definitions/collective_choice_and_association.md#defp-s61-stakeholder)
-- కొనసాగింపు. హోదా నియమాలు సమీక్షించగలవి, అనుపాతమైనవి, సవరణ తర్వాత పునరుద్ధరించగలవి కావాలి. అధ్యాయం పద్నాలుగు రాజ్యాంగ వ్యతిరేక తప్పు నిర్ధారణ, 20 §6.1 పూర్తి పరిహారం వరకు ప్రాథమిక రాజకీయ స్వరాన్ని నిలిపే సందర్భం తప్ప శాశ్వత మినహాయింపుగా మారరాదు. [A3.11](definitions/standing.md#defa311-standing-lock) [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- కొనసాగింపు. హోదా నియమాలు సమీక్షించగలవి, అనుపాతమైనవి, సవరణ తర్వాత పునరుద్ధరించగలవి కావాలి. అధ్యాయం పద్నాలుగు రాజ్యాంగ వ్యతిరేక తప్పు నిర్ధారణ, 20 §6.1 పూర్తి పరిహారం వరకు ప్రాథమిక రాజకీయ స్వరాన్ని నిలిపే సందర్భం తప్ప శాశ్వత మినహాయింపుగా మారరాదు. [A3.11](definitions/standing.md#defa311-standing-lock) [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 
 [§](core_00.000_preamble.md#constitutional-tetrad) · [§](core_00.000_preamble.md#material-stake)
 

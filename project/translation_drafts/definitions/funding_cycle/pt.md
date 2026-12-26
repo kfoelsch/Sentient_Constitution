@@ -5,9 +5,9 @@
 <details>
 <summary><strong>Rastreio</strong></summary>
 
-- Responsável canônico: [Capítulo Vinte §8 Continuidade das Funções Públicas e Transição](../core_20.000_governance.md#8-continuity-of-public-functions-and-handover) (*ciclo de financiamento das instituições públicas*).
+- Responsável canônico: [Capítulo Dezenove §8 Continuidade das Funções Públicas e Transição](../core_18.000_governance.md#8-continuity-of-public-functions-and-handover) (*ciclo de financiamento das instituições públicas*).
 - Componente do agrupamento: nenhum.
-- Ler junto com [Capítulo Sete §3 O que Torna um Órgão Independente](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Dinheiro*) e [Subcore 20-G](../subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover).
+- Ler junto com [Capítulo Sete §3 O que Torna um Órgão Independente](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Dinheiro*) e [Subcore 18-G](../subcore_19.070_public_function_handover.md#subcore-19-g-public-function-handover).
 
 </details>
 
@@ -19,7 +19,7 @@
   - **Não é defesa:** Um período contábil arbitrário não estabelece o ciclo de financiamento do adotante.
   - **Fora do escopo:** A data de início do exercício fiscal, definida pelo texto de implementação adotado; e o valor de qualquer piso de financiamento ou reserva, definido pelo [Capítulo Sete §3 O que Torna um Órgão Independente](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) e pelo texto adotado. Esses assuntos pertencem a suas próprias disposições.
   - **Dependências:** nenhuma.
-  - A regra consta do [Capítulo Vinte §8 Continuidade das Funções Públicas e Transição](../core_20.000_governance.md#8-continuity-of-public-functions-and-handover). Este verbete apresenta somente o significado no Capítulo Três.
+  - A regra consta do [Capítulo Dezenove §8 Continuidade das Funções Públicas e Transição](../core_18.000_governance.md#8-continuity-of-public-functions-and-handover). Este verbete apresenta somente o significado no Capítulo Três.
 
 <a id="funding-cycle-a"></a>
 - **Como medir e avaliar**

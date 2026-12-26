@@ -1,6 +1,6 @@
 <!-- locale: tr -->
 <!-- source-file-sha256: 77b0b809e112e26ceb9f823c89818268b3ef9e450f6a0cca8a246be5fd80e108 -->
-<!-- canonical-section-sha256: a21412e592dffd73c9c02577d612d7046698834e25960b687692e6c300992845 -->
+<!-- canonical-section-sha256: 012eb69ebf9152b4591c9e28529af8e414b8b81c1308c757b69b385916898214 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->

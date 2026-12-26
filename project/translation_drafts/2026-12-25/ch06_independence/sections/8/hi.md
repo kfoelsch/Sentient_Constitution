@@ -12,7 +12,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">संदर्भ-पथ</span></strong></summary>
 
-- पूर्ववर्ती: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [अध्याय 17 §5.1 — आपात उपाय और जारी रखने का भार](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [डिफ़ॉल्ट अंतरिम स्थिति](core_02.020_interaction_interpretation.md#default-interim-posture).
+- पूर्ववर्ती: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [अध्याय 16 §5.1 — आपात उपाय और जारी रखने का भार](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [डिफ़ॉल्ट अंतरिम स्थिति](core_02.020_interaction_interpretation.md#default-interim-posture).
 - अनुवर्ती: निर्दिष्ट कार्यान्वयन-पाठ में घटना, नियंत्रण, विमोचन, निरंतरता और घटना-पश्चात समीक्षा प्रक्रियाएँ।
 - साथ पढ़ें:
   - [समयबद्धता](definitions/apex_timeliness_leg.md#timeliness-constitutional);

@@ -15,7 +15,7 @@ Brouillon de traduction assistée par IA, non révisé. Source anglaise `definit
   - [Verrou de qualité pour agir](../../../../definitions/standing.md#defa311-standing-lock),
   - [Partie prenante](../../../../definitions/collective_choice_and_association.md#defp-s61-stakeholder),
   - [Être sentient reconnu](../../../../definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient), et
-  - [Chapitre Vingt §6.1](../../../../../../../core_20.000_governance.md#61-entitlement-and-eligibility) (*Droits et admissibilité*).
+  - [Chapitre Dix-Neuf §6.1](../../../../../../../core_18.000_governance.md#61-entitlement-and-eligibility) (*Droits et admissibilité*).
 
 </details>
 
@@ -27,13 +27,13 @@ Brouillon de traduction assistée par IA, non révisé. Source anglaise `definit
   - **Dans le champ d’application :**
     - **Comprend :** La participation constitutionnelle et communautaire quotidienne qui reste ouverte par défaut à tout être sentient admissible, sans exiger de [Seuil de compétence](../../../../definitions/standing.md#defa32-competency-bar), de [Validation des compétences](../../../../definitions/standing.md#defa33-competency-clearance) ni de Relevé antérieur de qualité pour contribution ([Sous-core 10-B §4.2](../../../../../../../subcore_10.020_standing_assessment.md#42-silence-is-the-default) (*Le silence est la règle par défaut*)). Elle comprend :
       - la vie communautaire générale, l’expression publique, la délibération, les rassemblements et la dissidence pacifiques, l’association volontaire, ainsi que le commerce ou l’usage de services au quotidien ;
-      - le **vote de gouvernance** selon des règles universelles d’admissibilité publiées ([Chapitre Vingt §6.1](../../../../../../../core_20.000_governance.md#61-entitlement-and-eligibility) (*Droits et admissibilité*)) ;
+      - le **vote de gouvernance** selon des règles universelles d’admissibilité publiées ([Chapitre Dix-Neuf §6.1](../../../../../../../core_18.000_governance.md#61-entitlement-and-eligibility) (*Droits et admissibilité*)) ;
       - la **participation des parties prenantes** en tant que partie affectée aux décisions d’un système ([Article XIV](../../../../../../../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Participation, représentation et procédure régulière des parties prenantes du système*)) ; et
       - l’accès ordinaire aux avis, à la vérification, à la contestation, au règlement des différends et aux réparations, y compris les voies ordinaires de séquencement des différends avant le dépôt d’une Affaire directe.
     - **Règle :** Maintenir la participation ordinaire ouverte par défaut aux êtres sentients admissibles, sans validation des compétences ni qualité préalable pour contribution.
     - **Ne constitue pas un moyen de défense :** Rebaptiser la participation ordinaire en fonction sensible à la confiance ne justifie pas de lui imposer un filtre.
   - **Limite aux restrictions :** La participation ordinaire ne peut être fermée par un Seuil de compétence, un monopole de titres, un classement social ou l’absence d’un Relevé de qualité pour agir. Elle ne peut être réduite ou suspendue que par :
-    - un Verrou de qualité pour agir en vigueur, fondé sur une constatation vérifiée de violation (ou le retrait définitif du vote fondamental de gouvernance pour **inconduite anticonstitutionnelle** au titre du Chapitre Quatorze, conformément au [Chapitre Vingt §6.1](../../../../../../../core_20.000_governance.md#61-entitlement-and-eligibility) (*Droits et admissibilité*)) ; ou
+    - un Verrou de qualité pour agir en vigueur, fondé sur une constatation vérifiée de violation (ou le retrait définitif du vote fondamental de gouvernance pour **inconduite anticonstitutionnelle** au titre du Chapitre Quatorze, conformément au [Chapitre Dix-Neuf §6.1](../../../../../../../core_18.000_governance.md#61-entitlement-and-eligibility) (*Droits et admissibilité*)) ; ou
     - une **Suspension provisoire** limitée et temporaire, ou une restriction protectrice licite, soumise à l’[Article XXVIII-D](../../../../../../../core_04.050_rights_part_f.md#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions) (*Contrôle procédural des restrictions aux voies à accès conditionnel*) et à l’[Article XXIX-B](../../../../../../../core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Planchers des restrictions*).
     Aucune restriction de la participation ordinaire ne peut supprimer les éléments essentiels de l’[Article III-A](../../../../../../../core_04.020_rights_part_c.md#article-iii-a-survival) (*Survie*) ni l’accès, protégé par la Constitution, à la contestation et aux réparations.
   - **Hors champ :**

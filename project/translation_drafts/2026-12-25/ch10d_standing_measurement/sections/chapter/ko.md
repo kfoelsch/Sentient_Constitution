@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: ea0ca0b79dfa47394eda875aa282c7e9e457e98ac85f36c69b6e38b8ea17ac8c -->
-<!-- canonical-section-sha256: 53044f6d2a308d8eabfca4bc98f6f82e7a94d8cc73c5855576f981c057ebe832 -->
+<!-- source-file-sha256: b490b6dd860c73c0e127655e13b1c8c8f4dbb6d538b1011ab719b62659459dac -->
+<!-- canonical-section-sha256: 44b88cb8e1411c14d85601936cceb532e075f890a9640f1e4abeb0141b760f5e -->
 <!-- source-title: SUBCORE 10-D: STANDING MEASUREMENT — QUESTION 2, HOW GOOD OR BAD WAS IT? -->
 <!-- source-anchor: #subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -20,7 +20,7 @@
   - 상위 근거:
     - [Subcore 10-B §3](subcore_10.020_standing_assessment.md#3-the-three-questions) (*세 질문의 틀*);
     - [Subcore 10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) 부터 [Subcore 10-B §8 Question 1 — verified facts, Standing Records, custody, and handling](subcore_10.020_standing_assessment.md#8-handling-a-standing-record);
-    - [Chapter One §8 Key Practical Process Pipelines](core_01.000_constitutional_map.md#8-key-practical-process-pipelines) (*제8장부터 제16장까지의 연결*).
+    - [Chapter One §8 Key Practical Process Pipelines](core_01.000_constitutional_map.md#8-key-practical-process-pipelines) (*제8장부터 제15장까지의 연결*).
   - 이 파일의 하위 절:
     - **측정 규칙:**
       - [§3](#3-question-2--how-good-or-bad-was-it) (*질문 2, LEQU 기준, 지위 연결, 한계와 범위*);

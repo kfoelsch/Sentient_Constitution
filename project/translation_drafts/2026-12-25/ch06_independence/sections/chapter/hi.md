@@ -16,7 +16,7 @@
 > - सिद्धांत स्रोत कार्यात्मक स्वतंत्रता बनाए रखने का निर्देश देता है और यहाँ आसन संरचना बताता है। [2 §17.3](core_02.050_governance_incentive_application.md#173-separation-of-duties)
 > - यह चार्टर भूमिका मानचित्र पर संस्थागत आसन, न्यूनतम कर्मचारी, नौ आसन प्रकार, प्रत्यायोजित निकायों की संरचना और जाँच का पृथक्करण तय करता है। [6-A](subcore_06.010_constitutional_lanes.md#subcore-6-a-seats-and-functional-separation)
 > - कार्यान्वयन पाठ आसनों को निर्धारित और क्रियान्वित करते हैं। वे कठोर शर्तें और सीमित विशेष अधिकार के प्रकार जोड़ सकते हैं, इस अध्याय को सीमित नहीं कर सकते। [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) · [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries)
-> - अध्याय आठ प्रणाली और संस्था प्रमाणन में इसे लागू करता है, 10-B वैधता अभिलेखों में और अध्याय सोलह व फोरम पाठ फोरम प्रक्रिया में। विषयगत सुरक्षा जोड़ी जा सकती है, कमजोर विकल्प नहीं। [10-B §7.1](subcore_10.020_standing_assessment.md#71-separation-of-duties) · [corpus_forum.md](corpus_forum.md)
+> - अध्याय आठ प्रणाली और संस्था प्रमाणन में इसे लागू करता है, 10-B वैधता अभिलेखों में और अध्याय पंद्रह व फोरम पाठ फोरम प्रक्रिया में। विषयगत सुरक्षा जोड़ी जा सकती है, कमजोर विकल्प नहीं। [10-B §7.1](subcore_10.020_standing_assessment.md#71-separation-of-duties) · [corpus_forum.md](corpus_forum.md)
 >
 > पढ़ने का क्रम: [§1](#1-purpose-role-and-scope) → [§2](#2-why-the-jobs-are-separated) → [§3](#3-four-seat-constitutional-requirement) → [§4](#4-independence-conflict-and-control-lines) → [§5](#5-wrong-seat-routing) → [§6](#6-published-placement-vacancy-and-substitution) → [§7](#7-proportional-scaling-and-merged-hosting) → [§8](#8-emergency-and-urgent-action) → [§9](#9-act-records-and-attributable-handoffs) → [§10](#10-relationship-to-later-processes)
 
@@ -44,8 +44,8 @@
 - परिणाम:
   - [8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation);
   - [10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
-  - [16](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases);
-  - [20](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship);
+  - [16](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases);
+  - [20](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship);
 - साथ पढ़ें:
   - [2 §19.3](core_02.050_governance_incentive_application.md#193-misalignment-detection);
   - [उत्तरदायी कार्रवाई](definitions/accountability_and_redress.md#defa-s12-attributable-action);

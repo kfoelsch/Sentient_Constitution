@@ -1,6 +1,6 @@
 <!-- locale: pt -->
 <!-- source-file-sha256: 3a256a1039d7152d7e9a5b13341424b4338407bf67b32913c839dfc6b5ac737f -->
-<!-- canonical-section-sha256: 95d86e5a6a2f10358bcd523bf5e54cf856546ca4613644238ea725afa3f97fd9 -->
+<!-- canonical-section-sha256: e933fedf65c401a588551424fd26cb2032e4c158648ed4b0000183e1b28b8f45 -->
 <!-- source-title: 4.5 Effects of Denial and Revocation for an Institution -->
 <!-- source-anchor: #45-effects-of-denial-and-revocation-for-an-institution -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,7 +28,7 @@
 
      Só esse fórum decide qualquer suspensão, administração judicial, separação estrutural ou dissolução. Este arquivo não cria nenhuma.
    - **Ao fórum competente sobre um ser senciente nomeado:** se o achado se basear em um titular não autêntico ou no uso da instituição por um ser senciente para cometer infração, o fórum líder também remete os fatos ao fórum competente sobre esse ser.
-   - **A um bloqueio ou suspensão provisória:** para um achado verificado de violação, o assunto vai ao Bloqueio de Status da Autoridade Institucional conforme [Capítulo Doze §4.5 Bloqueios especiais](core_12.000_violation_consequences.md#45-special-locks). Se o caso institucional só satisfizer os fundamentos de [Suspensão provisória](definitions/accountability_and_redress.md#defa-s113-interim-hold), usar o procedimento de [Capítulo Dezessete §4 Suspensão provisória do percurso de um ser senciente nomeado](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). A suspensão repousa na autoridade daquele ser senciente, nunca na instituição.
+   - **A um bloqueio ou suspensão provisória:** para um achado verificado de violação, o assunto vai ao Bloqueio de Status da Autoridade Institucional conforme [Capítulo Doze §4.5 Bloqueios especiais](core_12.000_violation_consequences.md#45-special-locks). Se o caso institucional só satisfizer os fundamentos de [Suspensão provisória](definitions/accountability_and_redress.md#defa-s113-interim-hold), usar o procedimento de [Capítulo Dezesseis §4 Suspensão provisória do percurso de um ser senciente nomeado](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). A suspensão repousa na autoridade daquele ser senciente, nunca na instituição.
 6. **Status:** apenas por [Subnúcleo 9-F §6 Relação com o status](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing). Isso vale também para a negação de uma primeira certificação: os achados podem fornecer dados conforme [Subnúcleo 9-F §6.2 Cada resultado de certificação](subcore_09.060_institutional_alignment_certification_records_recertification.md#62-every-certification-outcome), nos mesmos termos de qualquer outro resultado.
 
 Uma instituição Não Certificada pode continuar existindo, publicar sua Carta Institucional, operar e solicitar novamente conforme o Subnúcleo 8-D §4.4.5 (*Não é impedimento permanente*). Não pode exercer nova autoridade material até que uma recertificação a autorize ([Subnúcleo 9-F §4.2.2 Recertificação por nova autoridade material](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority)).

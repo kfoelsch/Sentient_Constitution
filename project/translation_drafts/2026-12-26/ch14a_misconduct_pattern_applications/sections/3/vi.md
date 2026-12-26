@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 32ec0ae6e903401b8fd69268fd459ce695da5806ca10d04868d3c57a8246208a -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 9b5b421a7f86cbdf780c3f159c485ced598c44d3ac929f858ef71fde05b4b770 -->
 <!-- source-title: 3. Pattern Applications and Criteria Routing — Participation and Accountability-Pathway Integrity -->
 <!-- source-anchor: #3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -44,7 +44,7 @@ Mỗi mô thức trong các mục dưới đây định tuyến hành vi đượ
   - **Đánh giá cùng nhau:** Đánh giá mọi mô thức liên quan trọng yếu trên **hồ sơ sự việc thống nhất** theo **mục 5 Chương Mười Bốn**.
   - **Quyết định xác định:** Quyết định theo **mục 6 Chương Mười Bốn**.
 - **Bảo đảm và hậu quả:**
-  - **Giữ bảo đảm và ranh giới:** Giữ bảo đảm của **mục 7 Chương Mười Bốn** và ranh giới của **mục 3.2 Chương Mười Bốn** với Chương Hai Mươi Mốt đến Hai Mươi Ba.
+  - **Giữ bảo đảm và ranh giới:** Giữ bảo đảm của **mục 7 Chương Mười Bốn** và ranh giới của **mục 3.2 Chương Mười Bốn** với Chương Hai mươi đến Hai Mươi Ba.
   - **Hậu quả vẫn thuộc Chương Mười Hai:** Liên kết khóa riêng duy nhất cho mô thức là **Khóa Địa vị Phục vụ Diễn đàn** khi không rút lui theo yêu cầu tại [§6.3](#63-forum-recusal-failure-and-biased-panel-participation) (*Không rút lui ở Diễn đàn và Tham gia Hội đồng Thiên vị*).
 - **Không có tiêu chí mới:**
   - **Không có tiêu chí mới:** Không tiểu mục nào thêm tiêu chí ACMD vào bộ tiêu chí **mục 5 Chương Mười Bốn**. Mỗi tiểu mục định tuyến việc đánh giá mô thức của mình vào bộ đó.

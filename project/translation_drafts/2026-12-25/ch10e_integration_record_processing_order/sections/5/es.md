@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 6d548d329a1f705a2f33831897260896bd62d655c7ba9557921717d1699ab55d -->
-<!-- canonical-section-sha256: b17ac70a61f1468977f3bee0e187882c95b8abd51ce50b3db9d3d78e35e4cabe -->
+<!-- source-file-sha256: 0584beb20e897e18b90222a0f3681c4e2a0ca1f7d15c8a90312db09272520a5d -->
+<!-- canonical-section-sha256: 315f3629308f8bcce4ddfe32ed7fb771a2e9bec382143dbbe8e03585d560f888 -->
 <!-- source-title: 5. Processing Order -->
 <!-- source-anchor: #5-processing-order -->
 <!-- translation-status: AI-assisted, unreviewed -->

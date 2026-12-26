@@ -1,5 +1,5 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
 <!-- canonical-section-sha256: 6340704e758b9dc97b74ea9c574168e9b115be8cccbb762f83ba3e5d3c69adf1 -->
 <!-- source-title: 6.1.4 Additional Fields for Contribution Standing Records -->
 <!-- source-anchor: #614-additional-fields-for-contribution-standing-records -->

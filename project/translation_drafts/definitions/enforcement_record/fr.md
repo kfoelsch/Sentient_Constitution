@@ -4,8 +4,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
-- Responsable canonique : [Sous-core 19-A §3.1 Décider d’agir ou non](../subcore_19.010_special_enforcement.md#enforcement-record) (26.000 §3.1) (*Registre d’exécution*).
-- Source supérieure : **Article XXIX** (*Justice après une violation vérifiée*) ; [Chapitre Dix-neuf §8 Renvoi à l’exécution spéciale](../core_19.000_enforcement.md#8-routing-to-special-enforcement) (19.000 §8).
+- Responsable canonique : [Sous-core 18-A §3.1 Décider d’agir ou non](../subcore_18.010_special_enforcement.md#enforcement-record) (26.000 §3.1) (*Registre d’exécution*).
+- Source supérieure : **Article XXIX** (*Justice après une violation vérifiée*) ; [Chapitre Dix-Huit §8 Renvoi à l’exécution spéciale](../core_17.000_enforcement.md#8-routing-to-special-enforcement) (18.000 §8).
 - Composant du groupe : aucun.
 - À lire avec :
   - [Registre de l’affaire du forum](forums_and_routing.md#defa25-forum-case-record),
@@ -35,10 +35,10 @@
   - **Hors du champ :**
     - le résultat et les conclusions mis en œuvre, définis par la décision au fond ;
     - une [Suspension provisoire](accountability_and_redress.md#defa-s112-interim-hold), qui limite une autorité pendant la vérification des faits ; et
-    - les garanties minimales de chaque mesure, définies par le [Sous-core 19-A](../subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) —
+    - les garanties minimales de chaque mesure, définies par le [Sous-core 18-A](../subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement) —
     ces éléments relèvent de leurs propres entrées, et non de celle-ci.
-  - Une contestation vise le Registre de statut sur lequel la mesure repose, conformément au [Chapitre Seize §5.5 Contestations des Registres de statut](../core_16.000_forum.md#55-contests-of-standing-records), et non le Registre d’exécution ni une mesure isolée.
-  - La règle figure dans [Sous-core 19-A §3.1 Décider d’agir ou non](../subcore_19.010_special_enforcement.md#enforcement-record) ; cette entrée ne définit que le sens retenu au Chapitre Trois.
+  - Une contestation vise le Registre de statut sur lequel la mesure repose, conformément au [Chapitre Quinze §5.5 Contestations des Registres de statut](../core_15.000_forum.md#55-contests-of-standing-records), et non le Registre d’exécution ni une mesure isolée.
+  - La règle figure dans [Sous-core 18-A §3.1 Décider d’agir ou non](../subcore_18.010_special_enforcement.md#enforcement-record) ; cette entrée ne définit que le sens retenu au Chapitre Trois.
 <a id="enforcement-record-a"></a>
 - **Comment mesurer et évaluer**
   - **Mesure principale :** [Famille de mesure de la responsabilité](apex_accountability_leg.md#measuring-accountability) — *Les structures de récompense, le pouvoir de marché et l’obligation de répondre permettent-ils de maintenir les devoirs effectifs ?*

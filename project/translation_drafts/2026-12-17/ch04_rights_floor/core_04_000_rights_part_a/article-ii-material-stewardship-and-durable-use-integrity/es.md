@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: 65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc -->
-<!-- canonical-section-sha256: b1f49c0d9a9e37c3e514dc8416b1dd5258aa95123033cbf55a744bf812f6842b -->
+<!-- canonical-section-sha256: a8205c6b03a7de8b98010bf0e8d60f90a0080035c549db75f36f3ed9b1f5947e -->
 <!-- source-title: Article II: Material Stewardship and Durable-Use Integrity -->
 <!-- source-anchor: #article-ii-material-stewardship-and-durable-use-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,4 +34,4 @@ La búsqueda legítima se realiza mediante [Tétrada Constitucional](core_00.000
 
 **Certificación:** cuando la conducta de un sistema o institución activa este artículo, la certificación de alineación la evalúa conforme a [Subnúcleo 8-B §6.7 Evaluación de Custodia de Recursos Materiales y Uso Duradero](subcore_08.020_system_alignment_certification_evaluation.md#67-material-stewardship-and-durable-use-evaluation). La certificación aplica este piso y no lo estrecha.
 
-**Se deja al texto de implementación:** los productos cubiertos por el **Artículo II** (*Custodia de Recursos Materiales e Integridad del Uso Duradero*), quién puede reparar y mantener, los umbrales que activan los deberes y los arreglos de custodia y cierre para productos descontinuados quedan al texto de implementación adoptado según [Capítulo Veinticuatro](core_24.000_incorporation.md).
+**Se deja al texto de implementación:** los productos cubiertos por el **Artículo II** (*Custodia de Recursos Materiales e Integridad del Uso Duradero*), quién puede reparar y mantener, los umbrales que activan los deberes y los arreglos de custodia y cierre para productos descontinuados quedan al texto de implementación adoptado según [Capítulo Veintitrés](core_22.000_incorporation.md).

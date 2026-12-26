@@ -34,7 +34,7 @@ Cưỡng bách, triển khai vũ lực khẩn cấp và trách nhiệm về vũ 
   - Không được cưỡng bách dựa vào đặc điểm được bảo vệ hay đại diện thực chất của chúng.
   - Phản đối theo lương tâm, thế giới quan tương đương và từ chối theo lương tâm được bảo vệ theo XI-A (*Tự do lương tâm, tôn giáo và thế giới quan tương đương*).
   - Cưỡng bách chỉ theo loại nền tảng, như giao chức năng chiến đấu cho thực thể tổng hợp chỉ vì loại đó, vi phạm nguyên tắc không loại trừ theo cảm nhận.
-- **Bình thường hóa dưới nhãn khẩn cấp:** khuôn khổ khẩn cấp thực tế bình thường hóa vũ lực công khai vi phạm Chương 17 §5.1 (*Biện pháp khẩn cấp và gánh nặng tiếp tục*) và quy định cho phép, tương xứng của XXVI-A (*Sử dụng vũ lực, xung đột vũ trang và giới hạn quyền lực quân sự*). Ví dụ
+- **Bình thường hóa dưới nhãn khẩn cấp:** khuôn khổ khẩn cấp thực tế bình thường hóa vũ lực công khai vi phạm Chương 16 §5.1 (*Biện pháp khẩn cấp và gánh nặng tiếp tục*) và quy định cho phép, tương xứng của XXVI-A (*Sử dụng vũ lực, xung đột vũ trang và giới hạn quyền lực quân sự*). Ví dụ
   - kéo dài vô hạn;
   - tái cho phép thường lệ không rà soát thực chất;
   - mở rộng sang hành vi không khẩn cấp.

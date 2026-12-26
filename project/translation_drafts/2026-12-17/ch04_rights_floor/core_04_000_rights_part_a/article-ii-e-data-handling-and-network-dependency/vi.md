@@ -48,7 +48,7 @@
 
 - **Quyền xóa:** Thực thể có tri giác có thể yêu cầu xóa dữ liệu về mình, bao gồm dữ liệu được suy ra hoặc phát sinh từ dữ liệu đó. Khi nhận yêu cầu, đơn vị vận hành phải:
   - xóa dữ liệu trong thời hạn đã công bố:
-    - **Giới hạn tối đa:** không quá **14 ngày**, giới hạn ngoài của Bậc B trong [Chương Mười bảy §5 Giải quyết kịp thời, các bậc trọng yếu và kỷ luật chống trì hoãn](core_17.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Phân loại mức khẩn cấp và thang thời gian*), bất kể lớp của bên vận hành hay hệ thống. Thời hạn này là mức trần, không phải mục tiêu;
+    - **Giới hạn tối đa:** không quá **14 ngày**, giới hạn ngoài của Bậc B trong [Chương Mười sáu §5 Giải quyết kịp thời, các bậc trọng yếu và kỷ luật chống trì hoãn](core_15.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Phân loại mức khẩn cấp và thang thời gian*), bất kể lớp của bên vận hành hay hệ thống. Thời hạn này là mức trần, không phải mục tiêu;
     - **Nhanh hơn khi thiệt hại tiếp diễn:** nếu chính sự tồn tại tiếp tục của dữ liệu gây hại trong vụ việc Bậc A hoặc B, mục tiêu tiếp nhận của bậc tương ứng được áp dụng;
     - **Tạm giữ:** nếu lệnh lưu giữ hợp pháp bao trùm dữ liệu hoặc dữ liệu liên quan đến vụ việc còn mở, đồng hồ xóa tạm dừng và tiếp tục từ chỗ đã dừng khi lệnh kết thúc hoặc vụ việc khép lại. Bên vận hành phải báo cho người yêu cầu về việc tạm dừng và lý do trong mục tiêu tiếp nhận của bậc tương ứng.
 - chuyển tiếp yêu cầu đến tất cả những người đã được chia sẻ dữ liệu; và

@@ -1,6 +1,6 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: 17b54543e9e55b6a17ffd8b074db935bc0fad067f3bba9ea7e1af611a46da1b5 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: cba6a11ebc82e16a594d4356dbead42f8389fb9541974eb369eeb1a406bf31ab -->
 <!-- source-title: 3. Violation, Correction, and Prevention -->
 <!-- source-anchor: #3-violation-correction-and-prevention -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,4 +11,4 @@
 
 هذا القسم هو جانب الانتهاك في السؤال الثالث. يبدأ بسجل مكانة انتهاك تحقق منه [المتن الفرعي 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) وقاسه [المتن الفرعي 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it)، ويقرر عواقب الانتهاك، أي الجبر والتصحيح والوقاية، من ذلك السجل وحده ([المتن الفرعي 10-F §4.4 ترتيب المعالجة](subcore_10.060_standing_integration.md#44-processing-order)، الخطوة 4). **الاستقلال:** المساهمة التي يتناولها [§3 عواقب المساهمة](core_11.000_contribution_consequences.md#3-contribution-consequences) ليست مدخلًا للجبر أو التصحيح أو الضمان أو إسناد القيد أو التعبير الطوعي عن المساءلة العامة. قد تدل على القدرة على أداء التزام لكنها لا تغير الالتزام أو الحالة غير المحلولة التي تسنده. والاستثناء الوحيد هو المساعدة بعد الانتهاك التي قد تحتسب ردًا للحق بموجب [§3.1.2 الجبر](#312-remedy)؛ أما المساعدة قبله فلا تحتسب أبدًا.
 
-تشرف المنتديات بموجب [الفصل السادس عشر](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) على التنفيذ المشروع والطعن والإغاثة المؤقتة والسير في الوقت المناسب لهذه القرارات. ولا تحل محل واجب الفصل في تقرير الجبر والتصحيح والوقاية من سجل المكانة المتحقق منه. ويبين [المتن الفرعي 10-B §4.7 حدود المنتدى](subcore_10.020_standing_assessment.md#47-forum-boundary) كيف يصل عمل المنتدى إلى سجل المكانة نفسه.
+تشرف المنتديات بموجب [الفصل الخامس عشر](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) على التنفيذ المشروع والطعن والإغاثة المؤقتة والسير في الوقت المناسب لهذه القرارات. ولا تحل محل واجب الفصل في تقرير الجبر والتصحيح والوقاية من سجل المكانة المتحقق منه. ويبين [المتن الفرعي 10-B §4.7 حدود المنتدى](subcore_10.020_standing_assessment.md#47-forum-boundary) كيف يصل عمل المنتدى إلى سجل المكانة نفسه.

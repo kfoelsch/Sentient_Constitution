@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: d5cfde52f38b965dcc8b763d05e7907dd09dc92eaa504c60d3e7956205a5f41f -->
+<!-- canonical-section-sha256: 5946325f28bfe1fecc1469f28735cf75faa39d371f16851b54c48cccf11ebbc9 -->
 <!-- source-title: Article IX-C: Truthful Publication and High-Impact Publication Limits -->
 <!-- source-anchor: #article-ix-c-truthful-publication-and-high-impact-publication-limits -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -35,7 +35,7 @@
   - Việc công bố phải đáp ứng *[Thiện chí](definitions/truth_and_publication.md#defa-i4-good-faith)* tại **Chương Ba**.
   - **Hình ảnh nhận diện** — bao gồm giọng nói và hình ảnh tổng hợp được quy thuộc một cách đáng tin — vẫn chịu các quy tắc mặc định tại **Điều IX-A** (*Quyền tự chủ đối với hình ảnh nhận diện và danh tiếng*) và ngoại lệ **đưa tin thực tế** tại điều đó.
   - Việc thực hiện quyền tự do này phải bảo toàn tính toàn vẹn nhận thức, trong đó có việc thể hiện chính xác sự bất định, giới hạn và ngữ cảnh.
-  - Việc này phải nhất quán với các kỳ vọng về minh bạch và tính toàn vẹn trong văn bản triển khai được thông qua theo cơ chế tiếp nhận tại [Chương Hai mươi bốn](core_24.000_incorporation.md).
+  - Việc này phải nhất quán với các kỳ vọng về minh bạch và tính toàn vẹn trong văn bản triển khai được thông qua theo cơ chế tiếp nhận tại [Chương Hai mươi ba](core_22.000_incorporation.md).
   - Hữu tri có thể chia sẻ quan sát, chứng cứ và cách diễn giải thiện chí, miễn là không trình bày trạng thái nội tại được suy luận như sự thật.
 - **Các giới hạn (theo cụm):** Xuất bản ngoài tự do này chịu các giới hạn sau [Xuất bản và giao tiếp tác động cao](definitions/truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · Sự thật và toàn vẹn nhận thức).
   - tính chân thực và sự liều lĩnh;

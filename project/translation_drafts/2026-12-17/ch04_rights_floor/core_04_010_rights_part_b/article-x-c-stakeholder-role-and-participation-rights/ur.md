@@ -1,6 +1,6 @@
 <!-- locale: ur -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 855b9613b6f972c34ef0707fe27387015586b224599c5fe9bada8efdc3d0b25a -->
+<!-- canonical-section-sha256: cd946dd5998dc7346552bf02826cb474261e632790b896e7783f680a31c488ed -->
 <!-- source-title: Article X-C: Stakeholder Role and Participation Rights -->
 <!-- source-anchor: #article-x-c-stakeholder-role-and-participation-rights -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -47,6 +47,6 @@
   - **آرٹیکل X-B** (*حکمرانی میں شرکت اور ووٹ دینے کا حق*) کے تحت حکمرانی ووٹ کا تالا بذاتِ خود فریقِ متاثرہ کی رائے محدود نہیں کرتا۔ فریقِ متاثرہ کی شرکت معطل یا محدود کرنے کے لیے **فریقِ متاثرہ کی شرکت** کا تالا درکار ہے — مثلاً [12 §4.5](core_12.000_violation_consequences.md#45-special-locks) میں موجود **فریقِ متاثرہ کی شرکت کا اہلیتی تالا**، جب اس کی شرائط پوری ہوں۔
 - **آزادانہ آڈٹ اور چیلنج:** فریقِ متاثرہ کی ایجنسی، حیثیت اور شرکت کے حقوق کی تعریف یا تحدید صرف انہی نظاموں کے ذریعے نہیں ہو سکتی جن پر وہ لاگو ہوتے ہیں۔ اختیار کردہ نفاذی متن کے تحت وہ آزادانہ آڈٹ اور چیلنج کے تابع رہتے ہیں۔
 - **اخراج کو چیلنج کرنا:** اخراج یا کم وزن کے خلاف چیلنج کے طریقۂ کار اس باب کے آغاز میں موجود **تشریحی مراکز** — چیلنج اور ازالہ؛ آڈٹ اور تصدیق — اور اختیار کردہ نفاذی متن کی پیروی کرتے ہیں۔
-  - شعبوں کے درمیان نفاذ کا ربط صاحبِ احساس ہستیوں کے آئین کے [چوبیسواں باب](core_24.000_incorporation.md) کے ذریعے شامل ہے، جس میں.
-    - **CJS-24.110 §3** (نفاذ کے طریقوں میں اعتماد کی سالمیت (مشترکہ عمل کا نمونہ));
+  - شعبوں کے درمیان نفاذ کا ربط صاحبِ احساس ہستیوں کے آئین کے [چوبیسواں باب](core_22.000_incorporation.md) کے ذریعے شامل ہے، جس میں.
+    - **CJS-23.110 §3** (نفاذ کے طریقوں میں اعتماد کی سالمیت (مشترکہ عمل کا نمونہ));
     - [CJS-3.105 عملی گروہوں کی فہرست](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) → [CJS-3.135 راستوں کے مابین مربوط کارروائیاں](corpus_joint_structure/cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23).

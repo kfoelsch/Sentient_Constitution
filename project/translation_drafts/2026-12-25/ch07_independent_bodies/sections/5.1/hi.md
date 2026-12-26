@@ -1,6 +1,6 @@
 <!-- locale: hi -->
 <!-- source-file-sha256: 9afd6b9242c04da1b47bbc495a89a8182bc279127cc66e6f36f213d09c10ed8d -->
-<!-- canonical-section-sha256: b928aae95232d0127bdae90b183685e33be0ed26c3f4d7c34bf4c030c618c891 -->
+<!-- canonical-section-sha256: 31b3468f3fa56cec21f13e994d92081a4f5168789915cb1355e7eaedbb5c5be2 -->
 <!-- source-title: 5.1 Capacity Figures and Thresholds -->
 <!-- source-anchor: #51-capacity-figures-and-thresholds -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,6 +22,6 @@
 - **ये क्या शुरू करती हैं:**
   - **उधार कर्मचारी:** आँकड़े क्षमता सीमा के निकट आने पर सार्वजनिक सहायता कार्यालय [उपमूल 7-M §6.2 कर्मचारी स्थिति की निगरानी](subcore_07.130_public_backup_office.md#62-watching-staffing) के तहत अपने आरक्षित दल के सदस्य उधार देता है;
   - **बढ़ोतरी:** [§5 आपात क्षमता और अचानक बढ़ा काम](#5-emergency-capacity-and-surge) के तहत आँकड़े क्षमता सीमा पार करने पर बढ़ोतरी शुरू होती है और निचली चेतावनी सीमा से नीचे आने पर समाप्त होती है; और
-  - **हस्तांतरण:** उधार कर्मचारी या बढ़ी क्षमता निकाय को क्षमता सीमा में न रख सकें तो [उपमूल 20-G §4 हस्तांतरण शुरू करना](subcore_20.070_public_function_handover.md#4-starting-a-handover) के *क्षमता से बाहर है* प्रावधान के तहत हस्तांतरण शुरू होता है।
+  - **हस्तांतरण:** उधार कर्मचारी या बढ़ी क्षमता निकाय को क्षमता सीमा में न रख सकें तो [उपमूल 19-G §4 हस्तांतरण शुरू करना](subcore_19.070_public_function_handover.md#4-starting-a-handover) के *क्षमता से बाहर है* प्रावधान के तहत हस्तांतरण शुरू होता है।
 
 क्षमता आँकड़े गलत बताने का निपटारा [§5.2 बढ़ोतरी शुरू और समाप्त करना](#52-starting-and-ending-a-surge) के *चुनौती और हेरफेर की रोकथाम* के तहत होता है।

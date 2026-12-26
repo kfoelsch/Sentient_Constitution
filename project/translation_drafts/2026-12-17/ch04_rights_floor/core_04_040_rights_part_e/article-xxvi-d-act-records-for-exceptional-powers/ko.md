@@ -37,7 +37,7 @@ XXVI와 XXVII의 예외 권한 사용을 승인, 실행, 연장 또는 종료하
 
 필수 기록: 독립 보관자가 별도 지역에 물리적 백업을 두어 단일 재난, 압수, 법적 명령, 포획으로 지워지지 않게 하고 비밀과 접근 제한을 유지한다. [필수 기록](definitions/forums_and_routing.md#defa24-essential-record)
 
-긴급 시 순서 변경: 제6장 §8과 제17장 §5.1에 따라 승인 전 행동하면 이유, 범위, 시작, 만료를 즉시 또는 물리적으로 가능한 즉시 기록한다. 지속에는 독립 승인이 필요하며 그 승인도 기록한다. [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)
+긴급 시 순서 변경: 제6장 §8과 제16장 §5.1에 따라 승인 전 행동하면 이유, 범위, 시작, 만료를 즉시 또는 물리적으로 가능한 즉시 기록한다. 지속에는 독립 승인이 필요하며 그 승인도 기록한다. [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)
 
 비밀은 기록 일부의 열람자만 제한할 수 있으며 기록을 없애거나 독립 심사, 이의, 수정, 구제에 활용하지 못하게 할 수 없다.
 

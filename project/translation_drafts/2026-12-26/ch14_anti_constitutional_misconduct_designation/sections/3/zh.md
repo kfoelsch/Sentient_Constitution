@@ -1,6 +1,6 @@
 <!-- locale: zh -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 1683bc0efd0c50b5c8beb48203d92707d2967e4bc1473a43757530c6dee48c63 -->
+<!-- canonical-section-sha256: c13dfd66d4e71e8d3bcee586a04887863dead8a99e8930dd40479667e8d5415d -->
 <!-- source-title: 3. How Designation Decisions Work — Continuity and Tetrad-Capture Frame -->
 <!-- source-anchor: #3-how-designation-decisions-work--continuity-and-tetrad-capture-frame -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional)（*自愿公开问责表达（反宪法）*）。
 - 模式应用：[Subcore 14-A — §3](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity)（*列名模式归入同一反宪法不当行为认定标准*）。
 - 变更路径边界：[§3.2](#32-exclusive-authority-to-issue-a-final-acmd)（*发布最终ACMD的专属权限*）。
-- 并读：[第二十一至二十三章](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity)，其中**倒退性欺骗**和变更路径行为可能涉及**标准1–4**（*故意欺骗意图*；*明知而伪造或压制*；*实质倒退影响*；*有重大因果作用的行为*）。
+- 并读：[第二十一至二十三章](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity)，其中**倒退性欺骗**和变更路径行为可能涉及**标准1–4**（*故意欺骗意图*；*明知而伪造或压制*；*实质倒退影响*；*有重大因果作用的行为*）。
 - 四元要素为**参与**、**监督**、**问责**和**及时性**（大规模俘获四元体系）。主要目标为**延续**（首要）和**繁荣**。保障和严重程度按[实质利害](core_00.000_preamble.md#material-stake)调整。
 </details>
 

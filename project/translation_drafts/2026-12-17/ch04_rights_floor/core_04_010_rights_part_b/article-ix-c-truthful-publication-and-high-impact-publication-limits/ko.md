@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: d5cfde52f38b965dcc8b763d05e7907dd09dc92eaa504c60d3e7956205a5f41f -->
+<!-- canonical-section-sha256: 5946325f28bfe1fecc1469f28735cf75faa39d371f16851b54c48cccf11ebbc9 -->
 <!-- source-title: Article IX-C: Truthful Publication and High-Impact Publication Limits -->
 <!-- source-anchor: #article-ix-c-truthful-publication-and-high-impact-publication-limits -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -36,7 +36,7 @@
   - 출판은 **제3장**의 *[선의](definitions/truth_and_publication.md#defa-i4-good-faith)*를 충족해야 한다.
   - 알아볼 수 있게 식별되는 **초상** — 목소리와 신빙성 있게 귀속된 합성 묘사 포함 — 은 **제IX-A조** (*초상과 평판의 자기소유*)의 기본 규칙 및 그 조항의 **사실 보도** 예외를 계속 따른다.
   - 이 자유의 행사는 불확실성, 한계, 맥락을 정확히 표현하는 것을 포함해 인식론적 무결성을 보존해야 한다.
-  - [제24장](core_24.000_incorporation.md)을 통해 편입된 채택 시행 문서의 투명성과 무결성 기대에 계속 부합해야 한다.
+  - [제23장](core_22.000_incorporation.md)을 통해 편입된 채택 시행 문서의 투명성과 무결성 기대에 계속 부합해야 한다.
   - 감지자는 추론된 내적 상태를 사실로 제시하지 않는 관찰, 증거, 선의의 해석을 공유할 수 있다.
 - **제한(묶음 규율):** 이 자유의 범위를 벗어난 출판에는 다음 제약이 적용된다 [출판과 고영향 소통](definitions/truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · 진실과 인식적 무결성).
   - 진실성과 무모함;

@@ -1,0 +1,15 @@
+<!-- locale: id -->
+<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
+<!-- canonical-section-sha256: be45a3d24a7d78fc8c56d00c6646edc494c4a11d032adb9688e67489dfc7b694 -->
+<!-- source-title: 8.8 Ending, Challenge, and Afterward -->
+<!-- source-anchor: #88-ending-challenge-and-afterward -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="88-ending-challenge-and-afterward"></a>
+#### 8.8 Pengakhiran, Gugatan, dan Sesudahnya
+
+Setiap keadaan darurat dapat diakhiri, digugat, dan dipertanggungjawabkan:
+
+- **Dapat dicabut majelis:** majelis tingkat yang menyatakan dapat kapan saja mencabut seluruh deklarasi atau satu kewenangan yang digunakan dengan mayoritas anggota. Pencabutan berlaku segera.
+- **Dapat ditinjau kapan saja:** siapa pun yang terdampak dapat menggugat deklarasi atau tindakan di forum menurut [Bab Enam belas §6 Tindakan Darurat dan Beban Kelanjutannya](core_15.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
+- **Sesudahnya:** eksekutif memublikasikan laporan, mengganti semua yang diambil, dan mencabut setiap tindakan yang bergantung pada keadaan darurat.

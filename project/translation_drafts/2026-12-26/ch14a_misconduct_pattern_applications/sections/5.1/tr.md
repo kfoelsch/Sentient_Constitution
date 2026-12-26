@@ -1,6 +1,6 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: b27a86fc531178d4cd0123f00bab898b5505d09382162dd3ea7af0913c936131 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 15869295d3775b173de2718cc24f993ff12980fe6c46dfc9a4e21a22434d9ce8 -->
 <!-- source-title: 5.1 Bribery and Improper Benefit Exchange -->
 <!-- source-anchor: #51-bribery-and-improper-benefit-exchange -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">İzleme</span></strong></summary>
 
 - Önceki: [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*Ölçütler kümesi*); [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*İhlal Ekseni 7–9 konumu nitelendirmesi*); [§7](core_14.000_misconduct_designation.md#7-due-process-safeguards-remedy-and-prevention) (*Usul Güvenceleri, Giderim ve Önleme*).
-- Bütünlük ve yönetişim bağlamı: nihai On Dördüncü Bölüm nitelendirmesi temel mesele olduğunda Bütünlük ailesi yönlendirmesi için [On Altıncı Bölüm](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000); yönetim yetkisi, seçim veya gözeticilik meşruiyeti esaslı biçimde çarpıtıldığında [Yirminci Bölüm](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000).
+- Bütünlük ve yönetişim bağlamı: nihai On Dördüncü Bölüm nitelendirmesi temel mesele olduğunda Bütünlük ailesi yönlendirmesi için [On beşinci Bölüm](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000); yönetim yetkisi, seçim veya gözeticilik meşruiyeti esaslı biçimde çarpıtıldığında [On dokuzuncu Bölüm](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000).
 - Şunlarla okuyun:
   - **Hesap verebilirlik ve denetim:**
     - [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability),
@@ -23,7 +23,7 @@
   - **Adalet ve ele geçirme:**
     - [Usuli Adalet](definitions/community_and_fairness.md#defp-s31-procedural-fairness), ve
     - [Sistemin Ele Geçirilmesi](definitions/capture_and_resistance.md#defc-s102-system-capture).
-- Uygulama bağlamı: esaslı biçimde ilgili olduğunda [CJS-3.110 §6 — bütünlük güvencesi ve dayanıklılık işlemleri](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) kapsamındaki benimsenmiş yolsuzluk ve uygunsuz etki karşıtı denetlenebilirlik kontrolleri ile **[CS-20.305 — Kritik sistem gözeticiliği](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)** ve **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Kaynak tahsisi ve finansman gözeticiliği*) kapsamındaki teşvik yönetişimi ve finansman gözeticiliği kontrolleri.
+- Uygulama bağlamı: esaslı biçimde ilgili olduğunda [CJS-3.110 §6 — bütünlük güvencesi ve dayanıklılık işlemleri](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) kapsamındaki benimsenmiş yolsuzluk ve uygunsuz etki karşıtı denetlenebilirlik kontrolleri ile **[CS-19.305 — Kritik sistem gözeticiliği](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)** ve **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Kaynak tahsisi ve finansman gözeticiliği*) kapsamındaki teşvik yönetişimi ve finansman gözeticiliği kontrolleri.
 
 </details>
 

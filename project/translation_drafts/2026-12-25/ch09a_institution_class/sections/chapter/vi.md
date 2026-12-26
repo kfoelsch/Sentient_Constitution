@@ -1,5 +1,5 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 0001dd51af3c357b0519d7ab8810c05abf9dd7ea2016bd9f60feb22237e1f736 -->
+<!-- source-file-sha256: f3344c49915409bdf5b707fb699b18cd45f1fc4891649dc50d2cf7f55a3c4f89 -->
 <!-- canonical-section-sha256: 974f1ab1b7bb71039679dcf1c1462ff9ba51458549536edbd2b974b53fee918d -->
 <!-- source-title: SUBCORE 9-A: INSTITUTION CLASS AND EVALUATION ITEMS -->
 <!-- source-anchor: #subcore-9-a-institution-class-and-evaluation-items -->

@@ -47,7 +47,7 @@
 権利は公共・共有空間、開放的または依存を生じる空間、私的または閉鎖空間で、公共・共有空間の規定に従い行使される。 [公共・共有空間](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces)
 
 <a id="xi-d-dissent-and-peaceful-protest"></a>**異議および平和的抗議の最低保障：**すべてのセンティエントは、単独または共同で、物理空間、デジタルおよびネットワーク空間、共有計算環境およびランタイム環境において、異議を唱え平和的に抗議する権利を有する。 **自由（境界づけられた行為主体性）** [第2章 §7.3](core_02.000_values_principles.md#73-dissent-and-peaceful-protest)
-  - <a id="xi-d-what-dissent-includes"></a>異議には、機関、権限、運営者や管理者、政策、決定、システム、フォーラムの裁定、憲法自体への不同意、批判、異議、組織的反対、変更運動を含み、第二十二章による改正提案も含む。
+  - <a id="xi-d-what-dissent-includes"></a>異議には、機関、権限、運営者や管理者、政策、決定、システム、フォーラムの裁定、憲法自体への不同意、批判、異議、組織的反対、変更運動を含み、第二十一章による改正提案も含む。
   - <a id="xi-d-what-peaceful-protest-includes"></a>平和的抗議には次を含む。
     - デモ、行進、集会、座り込み。
     - 請願および公開書簡。

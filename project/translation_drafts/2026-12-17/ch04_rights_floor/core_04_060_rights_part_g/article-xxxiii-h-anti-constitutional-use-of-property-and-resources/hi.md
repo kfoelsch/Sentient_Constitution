@@ -1,6 +1,6 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 88713d4afdb038ccb3fa8f80d7d2a4cd246fbf05f1910e77ae9efc4e36eead35 -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
+<!-- canonical-section-sha256: f588dc529b91fe29fe987939831f64b774939627cf97fd75277c5eb409f2b650 -->
 <!-- source-title: Article XXXIII-H: Anti-Constitutional Use of Property and Resources -->
 <!-- source-anchor: #article-xxxiii-h-anti-constitutional-use-of-property-and-resources -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -29,7 +29,7 @@
 
 *संपत्ति, धन या प्रणालियों का स्वामित्व उन्हें तब सुरक्षा नहीं देता जब उनका वास्तविक उपयोग संविधान-विरोधी आचरण चलाने, वित्तपोषित करने या बनाए रखने में हो। यह सुरक्षा स्थायी रूप से हटती है, पर सत्यापित निष्कर्ष, न्यूनतम प्रतिबंध और निर्दोष पक्षों व शांतिपूर्ण असहमति की पूर्ण सुरक्षा आवश्यक है।*
 
-कब्जे का संरक्षण धारकों की रक्षा करता है, दुरुपयोग की नहीं। यह ऐसी संपत्ति, धन, प्रणालियों या अन्य संसाधनों को नहीं बचाता जिनका उपयोग असंवैधानिक आचरण करने, वित्तपोषित करने, साधन देने, छिपाने या बनाए रखने में हो रहा हो। यह गैर-अनुपालन से अलग मामला है: संपत्ति का दोषपूर्ण होना आवश्यक नहीं; प्रश्न यह है कि उसका उपयोग किस लिए हो रहा है। यह अपवाद एक ढाल हटाता है, नई जब्ती-शक्ति नहीं बनाता; किसी भी उपाय का अधिकार अध्याय 14, अध्याय 16 और अनुच्छेद XXIX-B (*Restriction Floors*) से ही आना चाहिए। · [अनुच्छेद XXXIII-G](#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) · [14 संविधान-विरोधी कदाचार](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
+कब्जे का संरक्षण धारकों की रक्षा करता है, दुरुपयोग की नहीं। यह ऐसी संपत्ति, धन, प्रणालियों या अन्य संसाधनों को नहीं बचाता जिनका उपयोग असंवैधानिक आचरण करने, वित्तपोषित करने, साधन देने, छिपाने या बनाए रखने में हो रहा हो। यह गैर-अनुपालन से अलग मामला है: संपत्ति का दोषपूर्ण होना आवश्यक नहीं; प्रश्न यह है कि उसका उपयोग किस लिए हो रहा है। यह अपवाद एक ढाल हटाता है, नई जब्ती-शक्ति नहीं बनाता; किसी भी उपाय का अधिकार अध्याय 14, अध्याय 15 और अनुच्छेद XXIX-B (*Restriction Floors*) से ही आना चाहिए। · [अनुच्छेद XXXIII-G](#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) · [14 संविधान-विरोधी कदाचार](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
 
 उपयोग का संबंध अध्याय 14 के अंतिम designation में शामिल आचरण से, या अध्याय 10 के Violation Axis पर s = 7, 8 या 9 की अंतिम finding से होना चाहिए। अंतिम अभिलेख से पहले केवल वैध अंतरिम सुरक्षा उपलब्ध है—संरक्षण, एस्क्रो, रोककर रखना, पहुँच बहाल करना, या अध्याय 14 §7.1 के तहत तुलनीय सुरक्षा। इसे अभिलेखित, समय-सीमित और समीक्षा योग्य होना चाहिए, और केवल वहीं उपयोग किया जा सकता है जहाँ प्रतीक्षा से उपचार विफल हो या हानि जारी रहे। · [14 संविधान-विरोधी कदाचार](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) · [10-B अनुपालन, उल्लंघन और पात्रता](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) · [14 §7.1 उपचार और सुधार](core_14.000_misconduct_designation.md#71-remedy-and-correction-anti-constitutional)
 

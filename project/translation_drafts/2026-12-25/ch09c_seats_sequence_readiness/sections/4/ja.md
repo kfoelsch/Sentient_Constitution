@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
-<!-- canonical-section-sha256: 0f71b9dae9481d91684e584f85bc85407172a8bcd34687192e68436783a78c3c -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
+<!-- canonical-section-sha256: 3ba9593b01fb1007dc6478a5516312b7bc9b8406d62311b9819cfac4e7973b57 -->
 <!-- source-title: 4. Forum Roles and Sequence -->
 <!-- source-anchor: #4-forum-roles-and-sequence -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,12 +25,12 @@
 **各部分を決める者**
 
 - **主導:** 各認証手続を**完全性**審議機関が主導する。
-  - **例外:** 第16章により主要な利害について別の適法な主導機関を指定できる。
+  - **例外:** 第15章により主要な利害について別の適法な主導機関を指定できる。
   - **記録席:** 主導審議機関は記録席担当者を指揮し、同一の行為について自ら記録席を担当しない。
 - **機関審議機関が主要構成要素を担当**
   - **必要当事者:** 機関は常に自身の認証の必要当事者である。
   - **構成要素とは:** 認証の一部分であり、**構成要素の権限**を持つ審議機関が、その部分の証拠と権限を統治基準に照らして確認し、権限内で独自の認定を出す。その部分が**構成要素評価**である（[Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles)）。
-  - **機関審議機関の担当:** 機関審議機関は機関の任務、監督範囲、分類、機関義務の遵守（[Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation)、項目8）、機関自身の行為に関する権利最低保障の構成要素を担当する（[Chapter Seventeen §3.3 Institutional Forums](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums)、[Subcore 8-D §3.1.6 Institutional Forums](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#316-institutional-forums)）。
+  - **機関審議機関の担当:** 機関審議機関は機関の任務、監督範囲、分類、機関義務の遵守（[Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation)、項目8）、機関自身の行為に関する権利最低保障の構成要素を担当する（[Chapter Sixteen §3.3 Institutional Forums](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums)、[Subcore 8-D §3.1.6 Institutional Forums](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#316-institutional-forums)）。
 - **その他の構成要素**
   - **証拠と環境**
     - **技術審議機関:** 証拠基準と、誘因や集約的認定に必要な測定を提供する。

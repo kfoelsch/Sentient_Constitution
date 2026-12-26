@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
-<!-- canonical-section-sha256: 85a28183cb21c0f1803ad212545c07511ea17fdec4a5b649bf8b31cc8ea36ca4 -->
+<!-- canonical-section-sha256: d666bb4a285daed72fdb42830f3029e4f72dc8dfead34a47657def41dfa5e081 -->
 <!-- source-title: Article XXIII-C: Step-Up to Higher-Obligation Regimes -->
 <!-- source-anchor: #article-xxiii-c-step-up-to-higher-obligation-regimes -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,5 +34,5 @@ Khi tác động, sự phụ thuộc, tính không thể đảo ngược hoặc 
 - Việc chuyển cấp phải hướng tới các yêu cầu đầy đủ của **Article XIX-A** (*Lifecycle Governance and Environment Separation*) và **CS-4.345 §7** (*Non-Experimental Systems*).
 - Trong thời gian chuyển cấp, áp dụng các biện pháp bảo vệ tạm thời tương xứng với rủi ro hiện tại.
 - Không được tiếp tục áp dụng chế độ thử nghiệm cho các chức năng có tác động thực tế vượt đáng kể điều kiện thử nghiệm.
-- Việc chuyển cấp phải hoàn tất trong giới hạn tối đa của cấp độ phù hợp với loại hệ thống (7 ngày đối với Class A, 14 ngày đối với B, 30 ngày đối với C, 60 ngày đối với L, 90 ngày đối với P), áp dụng thời hạn nghiêm ngặt hơn trong hai thời hạn: loại hiện tại của hệ thống hoặc loại cao hơn mà bên phản đối hay diễn đàn đưa ra bằng chứng ban đầu đáng tin cậy ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Urgency classification and time-scale*).
+- Việc chuyển cấp phải hoàn tất trong giới hạn tối đa của cấp độ phù hợp với loại hệ thống (7 ngày đối với Class A, 14 ngày đối với B, 30 ngày đối với C, 60 ngày đối với L, 90 ngày đối với P), áp dụng thời hạn nghiêm ngặt hơn trong hai thời hạn: loại hiện tại của hệ thống hoặc loại cao hơn mà bên phản đối hay diễn đàn đưa ra bằng chứng ban đầu đáng tin cậy ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_15.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Urgency classification and time-scale*).
 - Nếu hệ thống chưa có loại, loại đang bị tranh chấp hoặc hệ thống đã vượt quá loại được gán, việc chuyển cấp phải hoàn tất trong **14 ngày** (giới hạn tối đa của Tier B).

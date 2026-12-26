@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
-<!-- canonical-section-sha256: 2123d15a0fa343832e1f4a3f4ddd205a449fccf44818ed5048145dc6fe626621 -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
+<!-- canonical-section-sha256: fb420f450a67379957eec486b1ab53157a083e696a293195de1369bd4d172cd5 -->
 <!-- source-title: 5. Remediation Readiness Factors -->
 <!-- source-anchor: #5-remediation-readiness-factors -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -37,7 +37,7 @@
     - chịu trách nhiệm về mọi hệ thống có nguyên nhân được xác định bắt nguồn từ thể chế ([Tiểu lõi 9-F §4.5 Lan truyền từ Chứng nhận Hệ thống](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications)).
 - **Năng lực:** Ngoài các yếu tố tại [Tiểu lõi 8-D §4.3.2 Năng lực](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity), các diễn đàn xem xét liệu:
   - các văn phòng phải hành động có thẩm quyền để làm việc đó hay không (**CI-6.205 §3** (*Chuỗi thẩm quyền và kiểm soát việc ủy quyền*));
-  - Tổ chức có kinh phí, nhân sự và kế hoạch kế nhiệm để thực hiện công việc hay không (**CI-20.205 §1** (*Yêu cầu về nhân sự dùng chung và năng lực chuyên môn*); **CI-19.210** (*Các hệ thống khắc phục và năng lực bồi hoàn của tổ chức*)); và
+  - Tổ chức có kinh phí, nhân sự và kế hoạch kế nhiệm để thực hiện công việc hay không (**CI-19.205 §1** (*Yêu cầu về nhân sự dùng chung và năng lực chuyên môn*); **CI-18.210** (*Các hệ thống khắc phục và năng lực bồi hoàn của tổ chức*)); và
   - cơ quan xác minh độc lập có thể kiểm tra việc khắc phục với quyền tiếp cận và thời gian thực tế được cấp hay không ([Tiểu lõi 8-D §4.3.2 Năng lực](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity), *Khả năng xác minh*). Việc khắc phục mà không ai có thể xác minh không phải là năng lực.
 - **Một Hệ thống:** Tổ chức chỉ vận hành đúng một Hệ thống chỉ được kiểm tra mức độ sẵn sàng một lần, trong đánh giá dành cho Tổ chức một Hệ thống. Việc kiểm tra nêu riêng căn cứ từ chối đối với Hệ thống và đối với Tổ chức, theo yêu cầu tại [Tiểu lõi 9-D §4.4 Denial and Revocation for an Thể chế](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution).
 

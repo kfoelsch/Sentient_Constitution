@@ -61,7 +61,7 @@ Subcore 6-A is the constitutional owner of **institutional seat placement and fu
   - [§9 No Self-Investigation](#9-no-self-investigation): the ban on self-investigation and backup routing; and
 - **Stays in implementation:**
   - local institutional seat placement and delegation controls ([CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional Design, Separation of Powers, and Authority Custody*)); and
-  - local role assignments and appointment mechanics ([CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, Competency, Rotation, and Removal*)).
+  - local role assignments and appointment mechanics ([CI-19.205](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal) (*Appointment, Competency, Rotation, and Removal*)).
 
 ### 2. Why Seat Separation Extends Across the Institution
 
@@ -109,7 +109,7 @@ Subcore 6-A is the constitutional owner of **institutional seat placement and fu
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
 - [Institutional Design, Separation of Powers, and Authority Custody](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody)
-- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal)
+- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal)
 
 </details>
 <br>
@@ -183,7 +183,7 @@ Staffing must be real, not just numerical: responsibility may not be spread so t
 <details>
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
-- [Specific Joint Interlocks and Shared Abstractions](corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md#cjs-24110-specific-joint-interlocks-and-shared-abstractions)
+- [Specific Joint Interlocks and Shared Abstractions](corpus_joint_structure/cjs_23.110_specific_joint_interlocks.md#cjs-23110-specific-joint-interlocks-and-shared-abstractions)
 - [Classification-Linked Institutional Obligations](corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-classification-linked-institutional-obligations)
 
 </details>
@@ -196,7 +196,7 @@ Staffing must be real, not just numerical: responsibility may not be spread so t
 This section covers bodies that take [materially binding acts](definitions/governance_architecture.md#defa-s33-materially-binding-act) under delegated or forum authority:
 
 - **delegated binding bodies:** committees, divisions, and similar bodies below a parent institution that take materially binding acts, within the applicability set by **CI-8.210 §3** (*Delegated Subunits, Institutional Design Class, and Attachment Discipline*); and
-- **forum chambers and panels:** chambers, divisions, and designated panels of a forum, under the institutional design minimum in **CF-16.405 §8** (*Chamber Authority Composition and Service Mechanics*).
+- **forum chambers and panels:** chambers, divisions, and designated panels of a forum, under the institutional design minimum in **CF-15.405 §8** (*Chamber Authority Composition and Service Mechanics*).
 
 **Boundary between delegated binding bodies and materially binding acts:**
 
@@ -242,7 +242,7 @@ The rotating-service bounds below distinguish deciding authority from support wo
 
 Forum chambers and public institutions carry a Class C floor regardless of how other governed systems are classified:
 
-- **Forum chambers:** every [Chapter Sixteen Standards, Routing, and Forum Cases](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) forum family, forum, adjudicative body, internal chamber, division, or designated panel carries at least the **Class C** (*wide-impact, non-critical*) institutional design floor, stated in its chamber-creation document under **CF-16.405 §8** (*Chamber Authority Composition and Service Mechanics*).
+- **Forum chambers:** every [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) forum family, forum, adjudicative body, internal chamber, division, or designated panel carries at least the **Class C** (*wide-impact, non-critical*) institutional design floor, stated in its chamber-creation document under **CF-15.405 §8** (*Chamber Authority Composition and Service Mechanics*).
 - **Public institutions:** every public institution — including the Independent Bodies under [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies) and its attached subcores — carries at least the **Class C** (*wide-impact, non-critical*) floor and follows its own founding subcore's term, rotation, and independence rules alongside this section, with the [Fullest Protective Effect](definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) governing where both speak.
 
 ##### 4.4.3 Rotating-Spell Limits
@@ -261,7 +261,7 @@ Each covered body publishes bounded rotating attachment spells under these limit
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seventeen §6 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6).
+- Upstream: [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (16.000 §6).
 - Read with: [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8).
 
 </details>
@@ -273,7 +273,7 @@ Each covered body publishes bounded rotating attachment spells under these limit
 An entirely home-based or entirely rotating workflow fails [§4 Composition of Delegated Binding Bodies](#4-composition-of-delegated-binding-bodies) for ordinary materially binding acts. A temporary departure is permitted only when authorized by the owner's continuity rules and consistent with:
 
 - [Emergency and Contingency](definitions/safety_resilience_emergency.md#defc-s52-emergency-and-contingency);
-- [Chapter Seventeen §6 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden); and
+- [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden); and
 - [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action).
 
 <a id="51-what-is-not-an-emergency"></a>
@@ -300,8 +300,8 @@ Every temporary departure must meet these limits:
 
 - Upstream:
   - [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8);
-  - [Chapter Seventeen §6 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6);
-  - [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies) (18.000 §8);
+  - [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (16.000 §6);
+  - [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies) (17.000 §8);
   - [Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*), [Article XXX-A](core_04.050_rights_part_f.md#article-xxx-a-retrospective-review-and-disclosure) (*Retrospective Review and Disclosure*), and [Article XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
 - Read with:
   - [Temporary Continuity Authority](definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
@@ -320,7 +320,7 @@ Every temporary departure must meet these limits:
 Any use of [Temporary Continuity Authority](definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority) under this section is strictly bounded to containment, continuity, and restoration of ordinary governance:
 
 - **No lasting power:** using temporary continuity authority to concentrate power for the long term or permanently redesign this Constitution or any institution is non-compliant.
-- **Assemblies and elections protected:** under [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies), temporary continuity authority may never suspend an uncompromised assembly, extend any assembly or executive term, change the draw for sitting members, or postpone an election without Electoral Office certification under [Subcore 7-A §6 Emergencies](subcore_07.010_electoral_office.md#6-emergencies).
+- **Assemblies and elections protected:** under [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies), temporary continuity authority may never suspend an uncompromised assembly, extend any assembly or executive term, change the draw for sitting members, or postpone an election without Electoral Office certification under [Subcore 7-A §6 Emergencies](subcore_07.010_electoral_office.md#6-emergencies).
 
 #### 6.2 When Landscape Response May Start
 
@@ -331,10 +331,10 @@ Landscape-scale response may be activated when at least one of these holds:
 - synthetic influence saturation, including bot farms or adversarial AI farms, that materially distorts legitimacy, standing measurement, or governance-voting and stakeholder-participation pathways; or
 - supply-chain compromise that creates cross-system integrity failure risk beyond local containment.
 
-Activation is governed by the emergency predicates, anti-pretext rules, and clocks of [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) and [Chapter Seventeen §6 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (so staffing shortages, deadlines, release targets, or reputational concerns never trigger it). Activation requires:
+Activation is governed by the emergency predicates, anti-pretext rules, and clocks of [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) and [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (so staffing shortages, deadlines, release targets, or reputational concerns never trigger it). Activation requires:
 
 - a declaration record with the trigger evidence, uncertainty bounds, alternatives considered, and scope boundaries;
-- a default expiry, restore-challenge window, and independent review cadence set at activation under [Chapter Seventeen §6 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden);
+- a default expiry, restore-challenge window, and independent review cadence set at activation under [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden);
 - a named accountable incident authority, with conflict disclosures and recusal constraints; and
 - immediate publication of a summary that stakeholders can see, subject only to justified and time-bounded confidentiality limits.
 
@@ -344,15 +344,15 @@ If the regular governance bodies are partly compromised or unavailable, a tempor
 
 - **Scope and separation:**
   - **Bounded authority:** its authority covers only containment, continuity, and restoration decisions needed to keep constitutional floors, and any restriction it imposes must meet [Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*);
-  - **Emergency funds:** it may draw on the affected tier's emergency response reserve under [Chapter Eighteen §8.6 Unlocking Reserve Funding](core_18.000_assemblies.md#86-unlocking-reserve-funding), only for containment, continuity, and restoration, and before confirmation only for what cannot wait. Its quorum approves each draw, and each is published as it is made;
+  - **Emergency funds:** it may draw on the affected tier's emergency response reserve under [Chapter Seventeen §8.6 Unlocking Reserve Funding](core_17.000_assemblies.md#86-unlocking-reserve-funding), only for containment, continuity, and restoration, and before confirmation only for what cannot wait. Its quorum approves each draw, and each is published as it is made;
   - **No permanent redesign:** it has no power to redesign the Constitution or any institution permanently;
   - **Seats stay separate:** seat ownership and class-scaled separation stay in force under [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action), including the ban on merging the four seats for Class A, verifying its own continuation, holding a conflicted record, or hearing a challenge to its own act; and
 - **Review and challenge:**
-  - **Prompt independent review:** independent secondary review must begin inside the **prompt-review window** ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*)), conducted by:
-    - **Default reviewer:** an uncompromised **Integrity Forum** ([Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums)) outside the [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) of both the compromised governance body and the steward of last resort; or
-    - **Backup forum:** where the local Integrity Forum is itself compromised, conflicted, or unavailable, the next uncompromised step under [Chapter Sixteen §6.3 Cross-Forum Anti-Self-Judging Rule](core_16.000_forum.md#63-cross-forum-anti-self-judging-rule) and [Chapter Seventeen §7 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) (an Integrity Forum serving another or wider area, or the designated backup forum family); or
-    - **Emergency panel:** where no ordinary forum step is uncompromised and has capacity, an emergency panel formed under [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies);
-  - **Assembly confirmation and revocation:** where a polity has assemblies under [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies):
+  - **Prompt independent review:** independent secondary review must begin inside the **prompt-review window** ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*)), conducted by:
+    - **Default reviewer:** an uncompromised **Integrity Forum** ([Chapter Sixteen §3.5 Integrity Forums](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums)) outside the [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) of both the compromised governance body and the steward of last resort; or
+    - **Backup forum:** where the local Integrity Forum is itself compromised, conflicted, or unavailable, the next uncompromised step under [Chapter Fifteen §6.3 Cross-Forum Anti-Self-Judging Rule](core_15.000_forum.md#63-cross-forum-anti-self-judging-rule) and [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) (an Integrity Forum serving another or wider area, or the designated backup forum family); or
+    - **Emergency panel:** where no ordinary forum step is uncompromised and has capacity, an emergency panel formed under [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies);
+  - **Assembly confirmation and revocation:** where a polity has assemblies under [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies):
     - **Confirmation:** the activation must be reported to and confirmed by the uncompromised assembly of the affected tier within that section's confirmation window;
     - **Revocation:** that assembly may revoke the activation, or any single power used under it, at any time by majority vote;
     - **Compromised or unavailable assembly:** if that tier's assembly is itself compromised or unable to meet, confirmation and revocation move to the next uncompromised assembly tier up; and
@@ -372,7 +372,7 @@ The steward of last resort acts only through a quorum, and a compromised node is
   - **Re-admission:** needs integrity revalidation, credential rotation, and independent approval by quorum members who were not affected.
   - **Logging:** every quorum and exclusion event is logged with its time, the identities or roles taking part, and the bounds of the decision.
 
-This is a system-level continuity safeguard and does not itself impose a standing effect on a sentient. Where the facts concern a named sentient's exercise of a named authority, any interim restriction follows [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
+This is a system-level continuity safeguard and does not itself impose a standing effect on a sentient. Where the facts concern a named sentient's exercise of a named authority, any interim restriction follows [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
 
 
 <a id="65-ending-the-response-and-restoring-governance"></a>
@@ -380,7 +380,7 @@ This is a system-level continuity safeguard and does not itself impose a standin
 
 The response ends on a set date unless its continuation is proved, and ordinary governance then returns:
 
-- **Sunset and continuation burden:** the steward of last resort's activation has a set sunset, and continuing past default expiry or the restore-challenge window carries the **Continuation discipline** burden of [Chapter Seventeen §6 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (continuing necessity, proportionality, and absence of less-restrictive feasible alternatives).
+- **Sunset and continuation burden:** the steward of last resort's activation has a set sunset, and continuing past default expiry or the restore-challenge window carries the **Continuation discipline** burden of [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (continuing necessity, proportionality, and absence of less-restrictive feasible alternatives).
 - **Retrospective review and restoration:** retrospective review and disclosure follow [Article XXX-A](core_04.050_rights_part_f.md#article-xxx-a-retrospective-review-and-disclosure) (*Retrospective Review and Disclosure*), and response ends and normal governance is restored as [CS-4.355 §8](corpus_systems/cs_04.355_subversion_response_replacement_reconstitution.md#cs-4355-8-exit-restoration-and-post-incident-revalidation) (*Exit, Restoration, and Post-Incident Revalidation*) sets out.
 
 <a id="7-seat-catalog--process-role-archetypes-and-operational-boundaries"></a>
@@ -399,20 +399,20 @@ The response ends on a set date unless its continuation is proved, and ordinary 
   - [§9 *Act Records and Attributable Handoffs*](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) (*the four seats and universal Act Record minimum on any materially binding act — principle-layer requirement, not narrowable here*);
   - [Chapter Two §16.1](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard) (2.040 §16.1) (*shared stewardship standard*);
   - [Chapter Two §16.2](core_02.040_stewardship_capacity_principles.md#162-alignment-under-pressure) (2.040 §16.2) (*Alignment under Pressure*);
-  - [Chapter Twenty §7](core_20.000_governance.md#7-authorized-roles-competency-development-and-contribution) (20.000 §7) (*authorized-role and competency requirement*); **Article XIV-C** (*Internal Roles, Accountability, and Due-Process Requirements*);
+  - [Chapter Nineteen §7](core_19.000_governance.md#7-authorized-roles-competency-development-and-contribution) (19.000 §7) (*authorized-role and competency requirement*); **Article XIV-C** (*Internal Roles, Accountability, and Due-Process Requirements*);
   - [Subcore 10-B §7](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §8) (*record custody — the reference instance of the four seats*).
 - Downstream:
-  - [CI-20.205 §5](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-5-authorized-roles-and-accountability-chains) (*Authorized Roles and Accountability Chains*);
+  - [CI-19.205 §5](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-5-authorized-roles-and-accountability-chains) (*Authorized Roles and Accountability Chains*);
   - **CI-6.205 §2** (*Functional Separation and Seat Placement — institutional seat placement*);
-  - **CI-6.205 §3** (*authority chain and delegation controls*); **CS-20.305 — Critical system stewardship** (*§10 the "who authorized" element names the seat*);
+  - **CI-6.205 §3** (*authority chain and delegation controls*); **CS-19.305 — Critical system stewardship** (*§10 the "who authorized" element names the seat*);
   - [Chapter Two §16.5](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) (2.040 §16.5) (*duty to resist — seat-independent*).
 - Read with:
   - **CJS-3.105 §0** (*Cross-band: Role-definition preface*);
   - **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*);
-  - **CJS-24.110 §4** (*Class-Scaled Seat Staffing and Competency Redundancy*);
+  - **CJS-23.110 §4** (*Class-Scaled Seat Staffing and Competency Redundancy*);
   - [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) (*competency bars and clearances — a seat may be held only by a cleared holder*);
-  - [Chapter Seventeen §6](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6) (*Emergency measures and continuation burden — the containment and participation-terms seats*);
-  - [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*tier windows*);
+  - [Chapter Sixteen §6](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (16.000 §6) (*Emergency measures and continuation burden — the containment and participation-terms seats*);
+  - [Chapter Sixteen §5](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*tier windows*);
   - [default interim posture](core_02.020_interaction_interpretation.md#default-interim-posture) (*the release-control seat under a live rights collision*).
 </details>
 
@@ -422,9 +422,9 @@ The response ends on a set date unless its continuation is proved, and ordinary 
 
 #### 7.1 Purpose and Binding Effect
 
-This catalog supplies the constitutional layer between [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (which fixes four distinct seats on any materially binding act) and [Chapter Twenty §7 Authorized Roles, Competency Development, and Contribution](core_20.000_governance.md#7-authorized-roles-competency-development-and-contribution) (which requires documented, auditable, challengeable role definitions):
+This catalog supplies the constitutional layer between [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (which fixes four distinct seats on any materially binding act) and [Chapter Nineteen §7 Authorized Roles, Competency Development, and Contribution](core_19.000_governance.md#7-authorized-roles-competency-development-and-contribution) (which requires documented, auditable, challengeable role definitions):
 
-- **Bounded seat types:** every Charter Role Map under **CI-6.205 §2** (*Functional Separation and Seat Placement*) and [CI-20.205 §5](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-5-authorized-roles-and-accountability-chains) (*Authorized Roles and Accountability Chains*) instantiates these seat types and states which local office or title holds each seat on which acts.
+- **Bounded seat types:** every Charter Role Map under **CI-6.205 §2** (*Functional Separation and Seat Placement*) and [CI-19.205 §5](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-5-authorized-roles-and-accountability-chains) (*Authorized Roles and Accountability Chains*) instantiates these seat types and states which local office or title holds each seat on which acts.
 - **Fixed boundaries:** this catalog states what each seat type is and is not allowed to do.
 - **No narrowing:** it cannot narrow Chapter Six §3 Four-Seat Constitutional Requirement, [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority), or any Rights-Floor article; where a seat boundary here is looser than a core home, the core home governs.
 
@@ -437,8 +437,8 @@ These rules apply to every seat type in this catalog — core, special-authority
   - independence from the initiating Material Control Line, conflict recusal, and wrong-seat routing ([Chapter Six §4 Independence, Conflict, and Control Lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) and [§5 Wrong-Seat Routing](core_06.000_functional_independence_separation_of_duties.md#5-wrong-seat-routing));
   - published placement, vacancy, substitution, delegation, proportional scaling, and merged hosting ([Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) and [§7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)); and
   - attributing every materially binding act in an Act Record ([Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)).
-- **Steward duties are seat-independent:** [Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) (*halt, refuse, document, escalate*), the **CS-20.305 — Critical system stewardship** §10 inspectable-action set, and the Rights Floor attach to whoever is asked, in whatever seat. A steward asked to endorse a parallel duty stack, suppress a material safety disclosure, or drop reconstructable logs refuses from any seat, including an advisory one. No seat type is a softer duty stack.
-- **Adopted implementation text and copied summaries cannot widen a seat past core:** an attach pack, local policy, or copied summary that would let a seat take a step this catalog or a core home bars — close a contest seat for convenience, let an initiating seat self-certify, or let a containment seat defer participation permanently — is invalid to that extent under [Chapter Twenty-Three Expansion, Supremacy, and External Legal Orders](core_23.000_expansion_supremacy.md); the steward applies live core and logs the divergence.
+- **Steward duties are seat-independent:** [Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) (*halt, refuse, document, escalate*), the **CS-19.305 — Critical system stewardship** §10 inspectable-action set, and the Rights Floor attach to whoever is asked, in whatever seat. A steward asked to endorse a parallel duty stack, suppress a material safety disclosure, or drop reconstructable logs refuses from any seat, including an advisory one. No seat type is a softer duty stack.
+- **Adopted implementation text and copied summaries cannot widen a seat past core:** an attach pack, local policy, or copied summary that would let a seat take a step this catalog or a core home bars — close a contest seat for convenience, let an initiating seat self-certify, or let a containment seat defer participation permanently — is invalid to that extent under [Chapter Twenty-Two Expansion, Supremacy, and External Legal Orders](core_22.000_expansion_supremacy.md); the steward applies live core and logs the divergence.
 
 #### 7.3 The Four Core Seats
 
@@ -471,7 +471,7 @@ There are nine seat types in total: the four core seats from Chapter Six §3 Fou
 - the record-opening authority under Subcore 10-B §7 (*Record Custody and Opening Authority*);
 - a release approver or the countersigner of an alignment claim before release;
 - the [Subcore 8-B System Alignment, Certification, and Evaluation](subcore_08.020_system_alignment_certification_evaluation.md) certification path; or
-- the reviewer who makes the documented necessity showing for continuation past an emergency bound under [Chapter Seventeen §6 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
+- the reviewer who makes the documented necessity showing for continuation past an emergency bound under [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
 
 **Operational boundaries:**
 
@@ -504,8 +504,8 @@ There are nine seat types in total: the four core seats from Chapter Six §3 Fou
 **Held by, for example:**
 
 - the office that receives a challenge raised on a Standing Record before any filing ([Subcore 10-B §8.3](subcore_10.020_standing_assessment.md#83-challenge-received-on-the-standing-record) *Challenge received on the Standing Record*);
-- an independent forum hearing a contest of a Certification Record, Standing Record, or other materially binding act under [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests); or
-- for a forum's own decision, the appeal, secondary-review, or backup forum under [Subcore 16-B §4 Seats in a Forum Case](subcore_16.020_forum_case_seats_contest_routing.md#4-seats-in-a-forum-case).
+- an independent forum hearing a contest of a Certification Record, Standing Record, or other materially binding act under [Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests); or
+- for a forum's own decision, the appeal, secondary-review, or backup forum under [Subcore 15-B §4 Seats in a Forum Case](subcore_15.020_forum_case_seats_contest_routing.md#4-seats-in-a-forum-case).
 
 **Operational boundaries:**
 
@@ -553,7 +553,7 @@ These four recurring special-authority seats cover operational authorities that 
 **Operational boundaries:**
 
 - **May:**
-  - order reversible, time-boxed containment under a documented plan stating what is isolated, the expiry inside the [Chapter Seventeen §6 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) and [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) tier outer bound, when independent review starts, and the rollback conditions;
+  - order reversible, time-boxed containment under a documented plan stating what is isolated, the expiry inside the [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) and [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) tier outer bound, when independent review starts, and the rollback conditions;
   - defer notice and challenge **inside that bound** with the deferral recorded; and
   - proceed over an objection that would delay containment while irreversible harm is measured in hours, logging the objection and its author.
 - **May not:**
@@ -562,7 +562,7 @@ These four recurring special-authority seats cover operational authorities that 
   - open the emergency posture where there is no continuity incident — a deadline, a quarter, or a release date is not an incident; or
   - order an irreversible step that a live Rights-Floor collision would freeze under the [default interim posture](core_02.020_interaction_interpretation.md#default-interim-posture).
 - **Hands off to:** the participation-terms seat for restoration of notice and challenge; a verify-or-authorize seat for continuation; the contest seat when notice restores.
-- **Logs:** the plan, the expiry, who authorized, objections received, and the CS-20.305 (*Critical system stewardship*) §10 (*Inspectable Attributable Action*) set for each step.
+- **Logs:** the plan, the expiry, who authorized, objections received, and the CS-19.305 (*Critical system stewardship*) §10 (*Inspectable Attributable Action*) set for each step.
 
 ##### 7.4.3 Participation-Terms Seat
 
@@ -587,7 +587,7 @@ These four recurring special-authority seats cover operational authorities that 
 **Held by, for example:**
 
 - whoever controls release of incident-window traces, logs, or changelogs; or
-- whoever controls release of the **CS-20.305 — Critical system stewardship** §10 reconstructable set to reviewers, dispatchers, or a public channel.
+- whoever controls release of the **CS-19.305 — Critical system stewardship** §10 reconstructable set to reviewers, dispatchers, or a public channel.
 
 **Operational boundaries:**
 
@@ -626,13 +626,13 @@ These four recurring special-authority seats cover operational authorities that 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) forum-family routing; and
+  - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) forum-family routing; and
   - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) canonical definitions.
 - Downstream: [§8.1 Non-Forum Investigative, Security-Support, and Enforcement Roles](#81-non-forum-investigative-security-support-and-enforcement-roles).
 - Read with:
-  - [Chapter Nineteen §4.3 Separation, Public Offices, and Service](core_19.000_enforcement.md#43-separation-public-offices-and-service) (19.000 §4.3) (*enforcement separation and binding-order execution*);
-  - **CF-16.405 §8** (*Chamber Authority Composition and Service Mechanics*);
-  - **CJS-24.110 §1** (*Hybrid Delegated Authority (Delegated Binding Bodies)*);
+  - [Chapter Eighteen §4.3 Separation, Public Offices, and Service](core_18.000_enforcement.md#43-separation-public-offices-and-service) (18.000 §4.3) (*enforcement separation and binding-order execution*);
+  - **CF-15.405 §8** (*Chamber Authority Composition and Service Mechanics*);
+  - **CJS-23.110 §1** (*Hybrid Delegated Authority (Delegated Binding Bodies)*);
   - [**CI-6.205**](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*); and
   - [**CI-8.210 §3**](corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-3-delegated-subunits-institutional-design-class-and-attachment-discipline) (*Delegated Subunits, Institutional Design Class, and Attachment Discipline*).
 </details>
@@ -645,7 +645,7 @@ Different actors may help the investigation, but each must remain within its ass
 
 Where investigative, security-support, or enforcement-adjacent bodies exercise materially binding delegated authority, their authorizing documents must publish the local and nonlocal participation design that protects independence, continuity, and capture resistance:
 
-- **Forum bodies:** for [Chapter Sixteen Standards, Routing, and Forum Cases](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) forums, chambers, divisions, and designated panels, apply the forum composition rule (**CF-16.405 §8** (*Chamber Authority Composition and Service Mechanics*)) together with the delegated-body composition rules above.
+- **Forum bodies:** for [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) forums, chambers, divisions, and designated panels, apply the forum composition rule (**CF-15.405 §8** (*Chamber Authority Composition and Service Mechanics*)) together with the delegated-body composition rules above.
 - **Non-forum bodies:** for non-forum security-support or enforcement-adjacent delegated binding bodies, apply [§4 Composition of Delegated Binding Bodies](#4-composition-of-delegated-binding-bodies) together with the institutional separation and delegated-subunit rules (**CI-8.210 §3** (*Delegated Subunits, Institutional Design Class, and Attachment Discipline*)).
 - **When local independence is not credible:** apply stricter independence, external-participation, or backup-route requirements.
 
@@ -682,7 +682,7 @@ This subsection sets out the roles of forums and forum-adjacent bodies:
 
 - **Forums:**
   - **May:** authorize warrants, compulsory process, preservation orders, secrecy limits, and comparable intrusive steps; and resolve disputes about scope, privilege, rights, standards compliance, admissibility, and the finished official record.
-  - **Restricted information:** disputes about access to, or the scope of, restricted information — including privilege claims over restricted material — go first to the **restricted information authority** (**CF-16.415 §10** (*Restricted Information Authority*)) and are appealed in the related forum; admissibility and weight stay with the forum.
+  - **Restricted information:** disputes about access to, or the scope of, restricted information — including privilege claims over restricted material — go first to the **restricted information authority** (**CF-15.415 §10** (*Restricted Information Authority*)) and are appealed in the related forum; admissibility and weight stay with the forum.
   - **Must not:** become the routine managers of investigators or quietly turn executive fact-development into chamber work.
 - **Technical Forums:**
   - **May:** set, revise, and review investigative and security standards — including forensic quality, evidentiary sufficiency, expert qualifications, security protocols, testing methods, chain of custody, uncertainty treatment, and standards conformance — and answer technical questions for ruling.
@@ -693,9 +693,9 @@ This subsection sets out the roles of forums and forum-adjacent bodies:
 
 Each of the following offices must remain outside the other two offices' Material Control Lines:
 
-- [Subcore 19-A §3.4 Special Enforcement Office](subcore_19.010_special_enforcement.md#34-special-enforcement-office) (SEO)
-- [Subcore 19-C §5.1 Domestic Enforcement Office](subcore_19.030_domestic_violence_and_coercive_control.md#51-domestic-enforcement-office) (DEO)
-- [Subcore 19-A §5.1 Exceptional Powers Review Office](subcore_19.010_special_enforcement.md#51-exceptional-powers-review-office) (ERO)
+- [Subcore 18-A §3.4 Special Enforcement Office](subcore_18.010_special_enforcement.md#34-special-enforcement-office) (SEO)
+- [Subcore 18-C §5.1 Domestic Enforcement Office](subcore_18.030_domestic_violence_and_coercive_control.md#51-domestic-enforcement-office) (DEO)
+- [Subcore 18-A §5.1 Exceptional Powers Review Office](subcore_18.010_special_enforcement.md#51-exceptional-powers-review-office) (ERO)
 
 **Required safeguards:**
 
@@ -709,7 +709,7 @@ Each of the following offices must remain outside the other two offices' Materia
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) forum-family routing; and
+  - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) forum-family routing; and
   - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) canonical definitions.
 </details>
 
@@ -742,9 +742,9 @@ The no-self-investigation rule also governs Standing Records under [Subcore 10-B
 
 When the investigative service is designated to verify independently, its role stays strictly bounded:
 
-- **What it produces:** it produces the standing finding that a Standing Record may rest on under [Subcore 10-B §6.1 Minimum Record Contents](subcore_10.020_standing_assessment.md#61-minimum-record-contents) and hands it to the named record-opening authority or supervising forum ([CF-16.435 §9 Records, Referrals, and Backup Routes](corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md#cf-16435-9-records-referrals-and-backup-routes)).
-- **What it does not do:** it does not measure the standing finding under Subcore 10-D §3 (*Question 2 — How Good or Bad Was It?*), apply [Chapter Sixteen Standards, Routing, and Forum Cases](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) effects, or become the record custodian.
-- **Internal stewards remain witnesses:** a steward inside the operator who halted, logged, preserved, and escalated under [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) is a witness to that verification, not its author.
+- **What it produces:** it produces the standing finding that a Standing Record may rest on under [Subcore 10-B §6.1 Minimum Record Contents](subcore_10.020_standing_assessment.md#61-minimum-record-contents) and hands it to the named record-opening authority or supervising forum ([CF-15.435 §9 Records, Referrals, and Backup Routes](corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md#cf-15435-9-records-referrals-and-backup-routes)).
+- **What it does not do:** it does not measure the standing finding under Subcore 10-D §3 (*Question 2 — How Good or Bad Was It?*), apply [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) effects, or become the record custodian.
+- **Internal stewards remain witnesses:** a steward inside the operator who halted, logged, preserved, and escalated under [CS-19.305 §10 inspectable attributable action](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) is a witness to that verification, not its author.
 
 ---
 

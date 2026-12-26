@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">추적 정보</span></strong></summary>
 
-- [§19.1.2](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) · [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries)
+- [§19.1.2](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) · [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [19-E §3](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries)
 </details>
 
 <br>
@@ -31,4 +31,4 @@
 - 기구는 실질 이해에 비례한 퇴임 후 규칙을 공개한다. 맡은 사건에 관련된 역할이나 혜택은 냉각 기간 종료 또는 독립적 공개 승인 전 받지 못한다.
 - 기본은 마지막 관여부터 5년이다. 연장 가능하며 낮은 실질 이해에서만 사유 공개 후 단축한다. 공적 주요 역할을 떠나면 사건을 맡지 않았어도 C급 이상 사적 기관의 유급·무급 주요 역할에 5년간 갈 수 없다. 둘 중 긴 기간이 적용되고 후자는 단축하지 못한다. [2 §17.9](core_02.050_governance_incentive_application.md#179-private-primary-roles)
 
-18 §10.2에 따라 의원이 급여로 의무 보유한 공채는 공공재정 사안의 충돌이 아니다. 다른 국가 채무 보유는 이 항에 따른다. [18 §10.2](core_18.000_assemblies.md#102-the-bond-part)
+18 §10.2에 따라 의원이 급여로 의무 보유한 공채는 공공재정 사안의 충돌이 아니다. 다른 국가 채무 보유는 이 항에 따른다. [18 §10.2](core_16.000_assemblies.md#102-the-bond-part)

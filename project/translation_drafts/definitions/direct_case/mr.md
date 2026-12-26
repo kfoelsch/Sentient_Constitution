@@ -5,7 +5,7 @@
 <details>
 <summary><strong>मागोवा</strong></summary>
 
-- मालक: [अध्याय सोळा §5.1 अर्जस्वीकार](../core_16.000_forum.md#51-intakes) (16.000 §5.1); [अध्याय सोळा §4.3 डिफॉल्ट मंच](../core_16.000_forum.md#43-default-venue) (16.000 §4.3) सोबत वाचा (*मुख्य दांवावरून मार्गनिर्धारण*).
+- मालक: [अध्याय पंधरा §5.1 अर्जस्वीकार](../core_15.000_forum.md#51-intakes) (15.000 §5.1); [अध्याय पंधरा §4.3 डिफॉल्ट मंच](../core_15.000_forum.md#43-default-venue) (15.000 §4.3) सोबत वाचा (*मुख्य दांवावरून मार्गनिर्धारण*).
 - सोबत वाचा:
   - [पुनरावलोकन प्रकरण](forums_and_routing.md#defa215-review-case)
   - [मंच प्रकरण नोंद](forums_and_routing.md#defa25-forum-case-record)

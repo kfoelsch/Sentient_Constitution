@@ -8,7 +8,7 @@
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
 - منبع بالادستی: اصول: [فصل دوم §3.1 انصاف](../../../../../../../core_02.000_values_principles.md#31-fairness) (2.000 §3.1)، به‌ویژه [فصل دوم §3.1.2 منافع و بارها](../../../../../../../core_02.000_values_principles.md#312-benefits-and-burdens) (2.000 §3.1.2).
-- منبع پایین‌دستی: [فصل بیست‌ویکم §3 کف عدم پس‌رفت](../../../../../../../core_21.000_non_regression.md#3-non-regression-floor) (21.000 §3) (*موازنه میان طبقات*).
+- منبع پایین‌دستی: [فصل بیستم §3 کف عدم پس‌رفت](../../../../../../../core_19.000_non_regression.md#3-non-regression-floor) (20.000 §3) (*موازنه میان طبقات*).
 - همراه با این موارد خوانده شود:
   - [ویژگی‌های حمایت‌شده](../../../../definitions/community_and_fairness.md#defp-s33-protected-characteristics)،
   - [انصاف ماهوی](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness)،

@@ -5,8 +5,8 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-B**. It was added on 2026-11-23.
 >
-> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Policy Office*); [Chapter Twenty §5.3 Public Institutions Supporting Stewardship](core_20.000_governance.md#53-public-institutions-supporting-stewardship).
-> **Read with:** [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here), which prepares the long-horizon section of an evaluation; [Chapter Twenty-Two §5 Burden of Justification and Public Traceability](core_22.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability), which this office's evaluation of a proposed amendment serves (§4.6 *Proposed Amendments*).
+> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Policy Office*); [Chapter Nineteen §5.3 Public Institutions Supporting Stewardship](core_19.000_governance.md#53-public-institutions-supporting-stewardship).
+> **Read with:** [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here), which prepares the long-horizon section of an evaluation; [Chapter Twenty-One §5 Burden of Justification and Public Traceability](core_21.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability), which this office's evaluation of a proposed amendment serves (§4.6 *Proposed Amendments*).
 > **Downstream:** adopted implementation text that sets the evaluation template, the materiality threshold, the fee schedule for evaluation at cost, and the intake forms; the template and forms are in [CI-7.205](corpus_institutions/ci_07.205_public_policy_office_templates_forms.md) (*Public Policy Office templates and forms*).
 
 </details>
@@ -25,8 +25,8 @@ Subcore 7-B is the constitutional owner of **policy impact evaluation**: the eva
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
-- Read with: [Chapter Twenty §5.3 Public Institutions Supporting Stewardship](core_20.000_governance.md#53-public-institutions-supporting-stewardship).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Read with: [Chapter Nineteen §5.3 Public Institutions Supporting Stewardship](core_19.000_governance.md#53-public-institutions-supporting-stewardship) (19.000 §5.3).
 
 </details>
 
@@ -38,7 +38,7 @@ Subcore 7-B is the constitutional owner of **policy impact evaluation**: the eva
 
 **Role:** Where it sits:
 
-- [Chapter Twenty Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) keeps the power to decide. This office advises and publishes. It decides nothing.
+- [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) keeps the power to decide. This office advises and publishes. It decides nothing.
 - Official statistics come from the [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office). This office relies on them but does not produce official statistics.
 - The [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) looks decades ahead across all policy. This office looks at one proposal at a time. For a proposal with long-horizon or irreversible effects, the two publish one combined evaluation (§6.1 *Contents*).
 - The governing authority pays for the office under [Chapter Seven §4 Protected Funding](core_07.000_independent_bodies.md#4-protected-funding) and does not direct it.
@@ -84,7 +84,7 @@ Subcore 7-B is the constitutional owner of **policy impact evaluation**: the eva
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Twenty §5.1 Stewardship Direction](core_20.000_governance.md#51-stewardship-direction).
+- Upstream: [Chapter Nineteen §5.1 Stewardship Direction](core_19.000_governance.md#51-stewardship-direction) (19.000 §5.1).
 - Read with: [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 
 </details>
@@ -105,9 +105,9 @@ Policies are often adopted on predictions that no one checks: who will benefit, 
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims:
     - [Flourishing](core_00.000_preamble.md#flourishing): policies are judged by what they do for wellbeing, not by what they claim;
     - [Continuity](core_00.000_preamble.md#continuity): policies that fail are found and corrected;
-- [Chapter Twenty Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship):
-  - [§5.1 Stewardship Direction](core_20.000_governance.md#51-stewardship-direction), which requires direction to be outcome-oriented and contestable;
-  - [§5.2 Ecosystem Value Orientation](core_20.000_governance.md#52-ecosystem-value-orientation), which lets proxy indicators inform decisions only while they stay traceable to real outcomes;
+- [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship):
+  - [§5.1 Stewardship Direction](core_19.000_governance.md#51-stewardship-direction), which requires direction to be outcome-oriented and contestable;
+  - [§5.2 Ecosystem Value Orientation](core_19.000_governance.md#52-ecosystem-value-orientation), which lets proxy indicators inform decisions only while they stay traceable to real outcomes;
 - Chapter Four Articles:
   - [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
   - [Article XXXII-A](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*).
@@ -119,8 +119,8 @@ Policies are often adopted on predictions that no one checks: who will benefit, 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
-- Read with: [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Read with: [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 
 </details>
 
@@ -137,7 +137,7 @@ The office adds these rules for its seats, staff cooling-off, and evaluation fee
 
 - **Competency gate:** the gate covers evaluation methods, statistics, economics, and the social and ecological sciences, and at least one seat is held by a sentient with lived experience of the effects of public policy on those with least power.
 - **Named parties:** sponsors of consequential proposals before the office, public agencies whose programs it evaluates, and trade or advocacy groups with a direct stake in evaluated proposals.
-- **After leaving:** members and staff are bound by the cooling-off rules of [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) for any sponsor of a proposal they evaluated.
+- **After leaving:** members and staff are bound by the cooling-off rules of [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) for any sponsor of a proposal they evaluated.
 - **Not paid for a result:** any fee it charges follows §4.4 (*Evaluation at Cost*), so paying buys an evaluation, never a finding.
 
 <a id="32-access-to-information"></a>
@@ -161,8 +161,8 @@ The office has the right of access in *Access to information* in [Chapter Seven 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Twenty §5.3 Public Institutions Supporting Stewardship](core_20.000_governance.md#53-public-institutions-supporting-stewardship).
-- Read with: [Chapter Seventeen §6 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6).
+- Upstream: [Chapter Nineteen §5.3 Public Institutions Supporting Stewardship](core_19.000_governance.md#53-public-institutions-supporting-stewardship) (19.000 §5.3).
+- Read with: [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (16.000 §6).
 
 </details>
 
@@ -259,7 +259,7 @@ Before any full evaluation, the office screens each proposal against this Consti
     - **In doubt:** a conflict is arguable. The evaluation goes ahead and includes an alignment section that names each provision at issue and the question it raises; and
     - **Not aligned:** the proposal plainly conflicts with binding text on any reasonable reading. The office declines a full evaluation and publishes a screening finding that names each provision and explains the conflict.
 - **Part of a proposal:** where only part of a proposal is not aligned, the office says which part, and may evaluate the rest.
-- **Not a ruling:** a screening finding is the office's published view, not an interpretation of the Constitution. Final interpretation belongs to the Constitutional Forums under [Chapter Seventeen §3.6 Constitutional Forums](core_17.000_forum_families_escalation_timeliness_support.md#36-constitutional-forums) and [Article XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
+- **Not a ruling:** a screening finding is the office's published view, not an interpretation of the Constitution. Final interpretation belongs to the Constitutional Forums under [Chapter Sixteen §3.6 Constitutional Forums](core_16.000_forum_families_escalation_timeliness_support.md#36-constitutional-forums) and [Article XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
 - **After a finding of not aligned:**
     - **Revise:** the sponsor may revise the proposal and submit it again for a fresh screen;
     - **Contest:** the sponsor, or any sentient with a [material stake](core_00.000_preamble.md#material-stake) in the proposal, may bring the finding before a Constitutional Forum. If the forum finds the proposal aligned or in doubt, the office evaluates it, and its time limit under §7 (*Timing, Response, and No Veto*) starts from the forum's decision; and
@@ -275,15 +275,15 @@ Before any full evaluation, the office screens each proposal against this Consti
 
 #### 4.6 Proposed Amendments
 
-A proposed amendment to this Constitution is a proposal for binding policy under this section. The office's evaluation is how the justification required by [Chapter Twenty-Two §5 Burden of Justification and Public Traceability](core_22.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability) is tested in public:
+A proposed amendment to this Constitution is a proposal for binding policy under this section. The office's evaluation is how the justification required by [Chapter Twenty-One §5 Burden of Justification and Public Traceability](core_21.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability) is tested in public:
 
 - **What is evaluated:**
   - **When:** an amendment is evaluated when it meets the threshold in §4.1 (*The Materiality Threshold*) or is asked for under §4.2 (*Evaluation on Request*). An amendment that restricts or conditions a right under the Chapter Four Rights Floor always meets the threshold.
-  - **The proposer's justification:** the justification required by Chapter Twenty-Two §5 (*Burden of Justification and Public Traceability*) serves as the sponsor's impact statement under §6.2 (*The Sponsor's Impact Statement*), and is rated in the same way.
-  - **What it adds:** besides the contents in §6.1 (*Contents*), the evaluation states the office's view of the evidence for the proposer's claims of necessity and feasibility, and of the effects bearing on the non-regression constraints of [Chapter Twenty-One Non-Regression and Substantive Amendment Validity](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity).
+  - **The proposer's justification:** the justification required by Chapter Twenty-One §5 (*Burden of Justification and Public Traceability*) serves as the sponsor's impact statement under §6.2 (*The Sponsor's Impact Statement*), and is rated in the same way.
+  - **What it adds:** besides the contents in §6.1 (*Contents*), the evaluation states the office's view of the evidence for the proposer's claims of necessity and feasibility, and of the effects bearing on the non-regression constraints of [Chapter Twenty Non-Regression and Substantive Amendment Validity](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity).
 - **Limits:**
   - **Screen:** the screen in §4.5 (*Constitutional Alignment Screen*) tests the amendment against the text it would leave in force, never against the text it proposes to change.
-  - **Not a ruling on validity:** whether an amendment is valid under [Chapter Twenty-One Non-Regression and Substantive Amendment Validity](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) or [Chapter Twenty-Two Amendment, Ratification, and Procedural Validity](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) is decided as those chapters set out. The evaluation is evidence for that decision, and §7 (*Timing, Response, and No Veto*) applies to it in full.
+  - **Not a ruling on validity:** whether an amendment is valid under [Chapter Twenty Non-Regression and Substantive Amendment Validity](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) or [Chapter Twenty-One Amendment, Ratification, and Procedural Validity](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) is decided as those chapters set out. The evaluation is evidence for that decision, and §7 (*Timing, Response, and No Veto*) applies to it in full.
 
 <a id="47-similar-proposals"></a>
 
@@ -311,7 +311,7 @@ Where proposals before the office share elements that would be evaluated the sam
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seventeen §6 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6).
+- Upstream: [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (16.000 §6).
 - Read with: [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8).
 
 </details>
@@ -320,15 +320,15 @@ Where proposals before the office share elements that would be evaluated the sam
 
 *In plain terms: an emergency measure can start before the office has studied it, but it cannot keep going, or become permanent, without a published study.*
 
-The emergency rules of [Chapter Seventeen §6 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) and [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) govern every emergency measure. This office adds evidence to them; it does not replace their review or their clocks.
+The emergency rules of [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) and [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) govern every emergency measure. This office adds evidence to them; it does not replace their review or their clocks.
 
 <a id="51-while-the-measure-runs"></a>
 #### 5.1 While the Measure Runs
 
 The measure may start first, and the evidence must catch up before it continues:
 
-- **Before evaluation:** a measure taken under those rules may take effect before the office evaluates it. Its default expiry, independent review, and restore-challenge window run as Chapter Seventeen §6 (*Emergency Measures and Continuation Burden*) sets them.
-- **Evaluation before any continuation:** a measure that would continue past its default expiry must carry the continuation burden of Chapter Seventeen §6 (*Emergency Measures and Continuation Burden*). The office publishes an evaluation before the decision to continue is made:
+- **Before evaluation:** a measure taken under those rules may take effect before the office evaluates it. Its default expiry, independent review, and restore-challenge window run as Chapter Sixteen §6 (*Emergency Measures and Continuation Burden*) sets them.
+- **Evaluation before any continuation:** a measure that would continue past its default expiry must carry the continuation burden of Chapter Sixteen §6 (*Emergency Measures and Continuation Burden*). The office publishes an evaluation before the decision to continue is made:
   - **What it addresses:** the three parts of that burden:
     - continuing necessity;
     - proportionality; and
@@ -352,7 +352,7 @@ The office checks what the measure did, and an expired measure gets no shortcut 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Twenty §5.3 Public Institutions Supporting Stewardship](core_20.000_governance.md#53-public-institutions-supporting-stewardship).
+- Upstream: [Chapter Nineteen §5.3 Public Institutions Supporting Stewardship](core_19.000_governance.md#53-public-institutions-supporting-stewardship) (19.000 §5.3).
 - Read with: [Subcore 7-D §5 The Confidence Ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder).
 
 </details>
@@ -406,7 +406,7 @@ A proposal above the threshold comes with its sponsor's own account of what it w
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
+- Upstream: [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) (2.040 §15.7).
 - Read with: [Proposal Publication Integrity](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity).
 
 </details>
@@ -464,7 +464,7 @@ What the office finds never decides the outcome, but the steps of this section m
 
 - **Findings do not bind:** no evaluation, update, or screening finding blocks a decision or makes it invalid because of what it says. The governing authority may decide against every finding, so long as it answers each one under §7.4 (*Response*).
 - **The steps do bind:** the governing authority must wait for each required evaluation or update until it is published or its time limit has passed, and must publish its response. These waits are fixed in advance and short. If the office is late, the decision goes ahead only as §7.2 (*Late Evaluation*) allows.
-- **Skipping a step:** a decision taken without a required step, such as deciding before the time limit has passed, or without a response, may be challenged as a procedural failure under [Chapter Twenty §3.1.4 Contestation, Correction, and Pluralism](core_20.000_governance.md#314-contestation-correction-and-pluralism).
+- **Skipping a step:** a decision taken without a required step, such as deciding before the time limit has passed, or without a response, may be challenged as a procedural failure under [Chapter Nineteen §3.1.4 Contestation, Correction, and Pluralism](core_19.000_governance.md#314-contestation-correction-and-pluralism).
     - **What the challenge is about:** the challenge is about the missing step, never about whether the office's findings were right, and the usual remedy is to have the step carried out.
 
 <a id="8-review-after-adoption"></a>
@@ -474,7 +474,7 @@ What the office finds never decides the outcome, but the steps of this section m
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Twenty §5.3 Public Institutions Supporting Stewardship](core_20.000_governance.md#53-public-institutions-supporting-stewardship).
+- Upstream: [Chapter Nineteen §5.3 Public Institutions Supporting Stewardship](core_19.000_governance.md#53-public-institutions-supporting-stewardship) (19.000 §5.3).
 - Read with: [Review and Correction Duty](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty).
 
 </details>
@@ -488,7 +488,7 @@ Every evaluated policy is checked again after it takes effect:
 - **Review date:** every policy evaluated under §4 (*What Must Be Evaluated*) carries a review date, set at adoption. If none is set, it falls at the end of the **default review interval**, which is five years after adoption.
 - **The review:** compares what happened with what the evaluation and the sponsor predicted, using the indicators named in §6 (*What an Evaluation Contains*), and states whether the evidence supports keeping, changing, or ending the policy.
 - **Response:** the governing authority publishes a reasoned response to the review, as in §7 (*Timing, Response, and No Veto*).
-- **Link to stewardship:** reviews are an input to the [Review and Correction Duty](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty) under [Chapter Twenty §5.3 Public Institutions Supporting Stewardship](core_20.000_governance.md#53-public-institutions-supporting-stewardship).
+- **Link to stewardship:** reviews are an input to the [Review and Correction Duty](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty) under [Chapter Nineteen §5.3 Public Institutions Supporting Stewardship](core_19.000_governance.md#53-public-institutions-supporting-stewardship).
 
 <a id="9-even-handedness-and-no-steering"></a>
 
@@ -497,8 +497,8 @@ Every evaluated policy is checked again after it takes effect:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
-- Read with: [Chapter Twenty §3.2 Eligibility, Contested Selection, and Democratic Minimums](core_20.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Read with: [Chapter Nineteen §3.2 Eligibility, Contested Selection, and Democratic Minimums](core_19.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) (19.000 §3.2).
 
 </details>
 
@@ -528,7 +528,7 @@ The office applies the same tests to every proposal and takes no side:
 
 #### 9.2 Platform Costing Before Contested Selections
 
-Before a contested selection under [Chapter Twenty §3.2 Eligibility, Contested Selection, and Democratic Minimums](core_20.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums), the office offers to evaluate the main proposals of every candidate or slate:
+Before a contested selection under [Chapter Nineteen §3.2 Eligibility, Contested Selection, and Democratic Minimums](core_19.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums), the office offers to evaluate the main proposals of every candidate or slate:
 
 - **Voluntary:** no candidate is required to take part, and the office does not comment on anyone who does not.
 - **Equal terms:** every submission is evaluated by the same methods, on the same timetable, with a submission deadline published in advance.
@@ -565,7 +565,7 @@ Wherever it can, the office evaluates a proposal without its evaluators knowing 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
 - Read with: [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications).
 
 </details>
@@ -642,7 +642,7 @@ A model's output informs an evaluation but never binds a decision, and the evalu
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
 - Read with: [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 
 </details>
@@ -655,7 +655,7 @@ These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
 - *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
-- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+- the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
 
@@ -673,7 +673,7 @@ For this office:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
 - Read with: [Subcore 7-C §15 Proportional Scaling](subcore_07.030_public_stewardship_office.md#15-proportional-scaling).
 
 </details>

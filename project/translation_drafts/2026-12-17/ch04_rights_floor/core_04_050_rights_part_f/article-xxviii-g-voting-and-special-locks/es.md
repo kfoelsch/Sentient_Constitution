@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
-<!-- canonical-section-sha256: d6c934517e021eca4d29e18f06adc0147ba1749c64ed4f54ca6be9e1b17638b3 -->
+<!-- canonical-section-sha256: 5ce6bd863f6332c59399b9d0b15490d4dc7b3077623b66ace5f59d4c2803efcb -->
 <!-- source-title: Article XXVIII-G: Voting and Special Locks -->
 <!-- source-anchor: #article-xxviii-g-voting-and-special-locks -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Rastro</span></strong></summary>
 
 - [Chapter Two §7](core_02.000_values_principles.md#7-freedom-bounded-agency) · [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
-- [Chapter Twelve §4.5](core_12.000_violation_consequences.md#45-special-locks) · [Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- [Chapter Twelve §4.5](core_12.000_violation_consequences.md#45-special-locks) · [Chapter Nineteen §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) · XXVIII-F · X-B
 
 </details>
@@ -33,7 +33,7 @@
 - Un bloqueo solo afecta la vía nombrada. El voto de gobernanza autoriza la autoridad de gobierno mediante el mecanismo de legitimidad. La participación de partes interesadas es el voto ponderado y la elección vinculante dentro de un sistema, institución o ámbito ya autorizado. Ningún bloqueo elimina por sí solo la otra vía, y el segundo nunca borra la condición de parte interesada. [§](definitions/collective_choice_and_association.md#defp-s61-stakeholder)
 - Restringir la autorización de la autoridad de gobierno exige un hallazgo verificado sobre la conducta propia del ser sintiente, obtenido mediante un proceso justo, nunca por pertenencia grupal. Debe cumplir necesidad y proporcionalidad, limitarse a la categoría concreta de conducta y ofrecer restauración real. [§](definitions/community_and_fairness.md#defp-s31-procedural-fairness)
   - Los bloqueos no pueden descalificar duraderamente la voz política en la elección constitucional fundamental. Las categorías amplias de conducta indebida y los patrones ligados a características protegidas o sus sustitutos materiales incumplen la norma.
-  - La única excepción es la designación final de conducta anticonstitucional del Capítulo Catorce, reservada para los ataques verificados más graves. Suspende el voto básico hasta la restitución íntegra. No es un bloqueo de legitimación; sus garantías figuran en el Capítulo Veinte §6.1. [XIV](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) [§6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+  - La única excepción es la designación final de conducta anticonstitucional del Capítulo Catorce, reservada para los ataques verificados más graves. Suspende el voto básico hasta la restitución íntegra. No es un bloqueo de legitimación; sus garantías figuran en el Capítulo Diecinueve §6.1. [XIV](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) [§6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - Los bloqueos especiales protegen la integridad constitucional e institucional y puestos de confianza asimétrica o autoridad de gran influencia sobre otros, donde la discreción o el levantamiento por disculpa, pago, reputación o indispensabilidad favorecería captura o daño repetido. [§4.5](core_12.000_violation_consequences.md#45-special-locks)
   - Solo la lista cerrada de diez bloqueos del Capítulo Doce §4.5 es obligatoria. Cada uno exige su hallazgo verificado específico u orden final, nunca acusación, error honesto o medida provisional.
   - Cada bloqueo fija la autoridad o vía que cierra, incluida la extensión a entidades pantalla, representantes o sucesores cuando proceda, y lo que deja abierto. Nunca puede impedir acceso vital, testimonio o defensa ordinarios, salarios o bienes personales, ni impugnación y remedio constitucionalmente exigidos.

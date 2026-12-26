@@ -37,7 +37,7 @@ Um registro oficial existente pode servir se contiver tudo isso, dispensando dup
 
 Registro Essencial: cada registro tem cópias físicas em regiões separadas com guardiões independentes para resistir a desastre, apreensão, ordem legal ou captura, preservados sigilo e acesso. [Registro Essencial](definitions/forums_and_routing.md#defa24-essential-record)
 
-A emergência muda a ordem: se a ação preceder a aprovação conforme Capítulo Seis §8 e Capítulo Dezessete §5.1, motivo, alcance, início e expiração são registrados imediatamente ou assim que fisicamente possível. Continuar exige aprovação independente, também registrada. [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)
+A emergência muda a ordem: se a ação preceder a aprovação conforme Capítulo Seis §8 e Capítulo Dezesseis §5.1, motivo, alcance, início e expiração são registrados imediatamente ou assim que fisicamente possível. Continuar exige aprovação independente, também registrada. [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)
 
 O sigilo limita quem vê partes do registro, sem apagá-lo nem impedir seu uso para revisão independente, contestação, correção ou reparação.
 

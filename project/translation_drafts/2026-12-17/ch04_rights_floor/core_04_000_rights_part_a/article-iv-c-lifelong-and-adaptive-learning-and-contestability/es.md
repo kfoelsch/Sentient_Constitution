@@ -1,4 +1,4 @@
-<!-- Locale: es; source-file-sha256: 2f4538fae925cf5bbde5f2a3dd3737a4fcabbcd8c7afca9ff9c72aec8b62048b; canonical-section-sha256: b1b0ab9e1e7bdbf10772cc11c2ef545f1be049d6ca1322239a8260d95ecb081a; source-title: Article IV-C: Lifelong and Adaptive Learning and Contestability; source-anchor: #article-iv-c-lifelong-and-adaptive-learning-and-contestability; translation-status: AI-assisted, unreviewed. -->
+<!-- Locale: es; source-file-sha256: 2f4538fae925cf5bbde5f2a3dd3737a4fcabbcd8c7afca9ff9c72aec8b62048b; canonical-section-sha256: f0c8bf463243ca9cd40787889fc2b8d9d089d4a34b6e73e5a79d3934b396b4eb; source-title: Article IV-C: Lifelong and Adaptive Learning and Contestability; source-anchor: #article-iv-c-lifelong-and-adaptive-learning-and-contestability; translation-status: AI-assisted, unreviewed. -->
 
 #### Artículo IV-C: Aprendizaje permanente y adaptativo, y posibilidad de impugnación
 <details>
@@ -30,7 +30,7 @@ Este Artículo establece los mínimos para el aprendizaje permanente y para que 
   - la recapacitación;
   - el apoyo durante la transición.
 
-  Esas oportunidades deben impedir que la obsolescencia impuesta o el bloqueo anulen la agencia. También deben incluir vías equitativas de desarrollo de tutela que conduzcan a responsabilidades de tutela pertinentes para la Constitución, conforme al **Capítulo Veinte, sección 7** — *Funciones autorizadas, desarrollo de competencias y contribución*.
+  Esas oportunidades deben impedir que la obsolescencia impuesta o el bloqueo anulen la agencia. También deben incluir vías equitativas de desarrollo de tutela que conduzcan a responsabilidades de tutela pertinentes para la Constitución, conforme al **Capítulo Diecinueve, sección 7** — *Funciones autorizadas, desarrollo de competencias y contribución*.
 - **Transparencia y posibilidad de impugnación en los sistemas de aprendizaje:** Cuando una escuela, plataforma o sistema de capacitación pueda afectar sustancialmente el futuro de un sintiente —mediante calificaciones, clasificaciones, recomendaciones o asignaciones—, los sintientes deben poder ver cómo se toman esas decisiones, solicitar que se revisen y cuestionarlas si son incorrectas.
 
   Estos sistemas no pueden ampararse en reglas secretas que no puedan revisarse. Tampoco pueden presionar ni engañar a los sintientes para que elijan algo que no elegirían libremente.

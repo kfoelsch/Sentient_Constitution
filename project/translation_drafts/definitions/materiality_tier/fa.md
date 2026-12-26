@@ -7,7 +7,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
-- مالک مرجع: [فصل هفدهم §5 حل‌وفصل به‌موقع، سطوح اهمیت مادی و انضباط ضدتأخیر](../../../../../../../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*حل‌وفصل به‌موقع، سطوح اهمیت مادی و انضباط ضدتأخیر*)؛ ارقام در [زیرمجموعهٔ 17-B §3 اهداف مرحله‌ای و حدود نهایی](../../../../../../../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) آمده‌اند.
+- مالک مرجع: [فصل شانزدهم §5 حل‌وفصل به‌موقع، سطوح اهمیت مادی و انضباط ضدتأخیر](../../../../../../../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*حل‌وفصل به‌موقع، سطوح اهمیت مادی و انضباط ضدتأخیر*)؛ ارقام در [زیرمجموعهٔ 16-B §3 اهداف مرحله‌ای و حدود نهایی](../../../../../../../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) آمده‌اند.
 - مؤلفهٔ خوشه: ندارد.
 - همراه با این موارد خوانده شود:
   - [اهمیت مادی](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality)،
@@ -27,9 +27,9 @@
     - **دفاع محسوب نمی‌شود:** فرض بر این است که سطح موضوع گواهی با طبقهٔ آن مطابقت دارد.
   - **بیرون از دامنه:**
     - خودِ طبقهٔ سامانه یا نهاد که جایگاه مستقل خود را دارد؛ یا
-    - ارقام هر سطح که [زیرمجموعهٔ 17-B §3 اهداف مرحله‌ای و حدود نهایی](../../../../../../../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) بیان می‌کند؛ آن ارقام به جایگاه‌های خود تعلق دارند، نه این مدخل.
+    - ارقام هر سطح که [زیرمجموعهٔ 16-B §3 اهداف مرحله‌ای و حدود نهایی](../../../../../../../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) بیان می‌کند؛ آن ارقام به جایگاه‌های خود تعلق دارند، نه این مدخل.
   - **وابسته به:** [اهمیت مادی](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
-  - سطوح در [فصل هفدهم §5 حل‌وفصل به‌موقع، سطوح اهمیت مادی و انضباط ضدتأخیر](../../../../../../../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) بیان شده‌اند؛ این مدخل فقط معنای فصل سوم را مشخص می‌کند.
+  - سطوح در [فصل شانزدهم §5 حل‌وفصل به‌موقع، سطوح اهمیت مادی و انضباط ضدتأخیر](../../../../../../../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) بیان شده‌اند؛ این مدخل فقط معنای فصل سوم را مشخص می‌کند.
 <a id="materiality-tier-a"></a>
 - **روش اندازه‌گیری و ارزیابی**
   - **معیار اصلی:** [خانوادهٔ سنجش تداوم](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *آیا موجودات ذی‌شعور و سامانه‌ها می‌توانند از نظر بوم‌شناختی، به‌طور قابل‌اتکا و در برابر شکست دوام بیاورند؟*

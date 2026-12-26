@@ -1,6 +1,6 @@
 <!-- locale: zh -->
 <!-- source-file-sha256: 77b0b809e112e26ceb9f823c89818268b3ef9e450f6a0cca8a246be5fd80e108 -->
-<!-- canonical-section-sha256: e5dc73963a552c0d9399340d2437ac07048716f91a780e3bd5540dbefca72adb -->
+<!-- canonical-section-sha256: d71cbe01fb4beff121e2dc5ca29c728471c59695e34626d0f03b8a9e94a68ff2 -->
 <!-- source-title: 3.6 Dissolution Reformation Lock -->
 <!-- source-anchor: #36-dissolution-reformation-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,7 +13,7 @@
 
 **触发条件：** 以下任一种最终命令设立锁定：
 
-- 依[子核心12-C §9 解散](subcore_12.030_consequence_orders_dissolution.md#9-dissolution)作出的最终解散命令，包括论坛超过 **CF-16.445 §6**（*绩效阈值与警报*）解散或撤销门槛时的结束命令；或
+- 依[子核心12-C §9 解散](subcore_12.030_consequence_orders_dissolution.md#9-dissolution)作出的最终解散命令，包括论坛超过 **CF-15.445 §6**（*绩效阈值与警报*）解散或撤销门槛时的结束命令；或
 - 依[子核心12-C §11 后果命令下的系统](subcore_12.030_consequence_orders_dissolution.md#11-systems-under-consequence-orders)作出的系统退役命令。
 
 **锁定针对谁：**

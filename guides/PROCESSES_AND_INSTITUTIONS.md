@@ -92,7 +92,7 @@ The twelve processes are grouped under six topics. Within each topic they keep c
 
 #### 1.4.1 Bringing and deciding a forum case
 
-- **Where:** [Chapters Sixteen](../core_16.000_forum.md) and [Seventeen](../core_17.000_forum_families_escalation_timeliness_support.md), [Subcores 16-A](../subcore_16.010_forum_intake_default_venue.md), [16-B](../subcore_16.020_forum_case_seats_contest_routing.md), [17-A to 17-D](../subcore_17.010_shared_technical_standards.md).
+- **Where:** [Chapters Fifteen](../core_15.000_forum.md) and [Sixteen](../core_16.000_forum_families_escalation_timeliness_support.md), [Subcores 15-A](../subcore_15.010_forum_intake_default_venue.md), [16-B](../subcore_15.020_forum_case_seats_contest_routing.md), [17-A to 17-D](../subcore_16.010_shared_technical_standards.md).
 - **What happens:** A matter is filed free of charge, routed by its primary stakes to one forum family, heard inside the window for its tier, and decided with published reasons.
 - **Principles that bear most:**
   - [Chapter Two §3.1.1](../core_02.000_values_principles.md#311-access-and-opportunity) (access paths must be usable in practice);
@@ -104,7 +104,7 @@ The twelve processes are grouped under six topics. Within each topic they keep c
 
 #### 1.4.2 Enforcing an outcome
 
-- **Where:** [Chapter Nineteen](../core_19.000_enforcement.md), [Subcores 19-A](../subcore_19.010_special_enforcement.md), [19-B](../subcore_19.020_special_enforcement_procedure.md), [19-C](../subcore_19.030_domestic_violence_and_coercive_control.md), [19-D](../subcore_19.040_violence_risk_and_survivor_safeguards.md), [19-E](../subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md).
+- **Where:** [Chapter Eighteen](../core_18.000_enforcement.md), [Subcores 18-A](../subcore_18.010_special_enforcement.md), [19-B](../subcore_18.020_special_enforcement_procedure.md), [19-C](../subcore_18.030_domestic_violence_and_coercive_control.md), [19-D](../subcore_18.040_violence_risk_and_survivor_safeguards.md), [19-E](../subcore_18.050_trauma_informed_participation_safe_contact_and_data_protection.md).
 - **What happens:** An outcome is served, carried out by the least restrictive step that works, and reviewed. Special enforcement covers capture and resistance.
 - **Principles that bear most:**
   - [Chapter Two §7.1](../core_02.000_values_principles.md#71-limitation-discipline) (a restriction must be needed, proved, proportionate, and overseen);
@@ -117,7 +117,7 @@ The twelve processes are grouped under six topics. Within each topic they keep c
 
 #### 1.5.1 Making binding collective choices: assemblies, referendums, and taxation
 
-- **Where:** [Chapter Eighteen](../core_18.000_assemblies.md), [Subcore 18-A](../subcore_18.010_taxation.md), [Subcore 20-F](../subcore_20.060_binding_collective_choice.md).
+- **Where:** [Chapter Seventeen](../core_17.000_assemblies.md), [Subcore 17-A](../subcore_17.010_taxation.md), [Subcore 19-F](../subcore_19.060_binding_collective_choice.md).
 - **What happens:** Assemblies make binding rules, communities can petition for a referendum, and taxes follow published rules.
 - **Principles that bear most:**
   - [Chapter Two §3.1.1](../core_02.000_values_principles.md#311-access-and-opportunity) (access paths must be usable in practice);
@@ -127,7 +127,7 @@ The twelve processes are grouped under six topics. Within each topic they keep c
 
 #### 1.5.2 Authorizing and steering a governing authority
 
-- **Where:** [Chapter Twenty](../core_20.000_governance.md), [Subcores 20-A to 20-G](../subcore_20.010_governance_disclosure.md).
+- **Where:** [Chapter Nineteen](../core_19.000_governance.md), [Subcores 19-A to 20-G](../subcore_19.010_governance_disclosure.md).
 - **What happens:** Authority comes from a legitimate selection, can be recalled, sets stewardship direction in public, and answers the independent offices.
 - **Principles that bear most:**
   - [Chapter Two §17.3](../core_02.050_governance_incentive_application.md#173-separation-of-duties) (the actor is never the independent check on its own act);
@@ -140,7 +140,7 @@ The twelve processes are grouped under six topics. Within each topic they keep c
 
 #### 1.6.1 Changing the Constitution
 
-- **Where:** [Chapter Twenty-One](../core_21.000_non_regression.md), [Subcore 21-A](../subcore_21.010_non_regression_determinations.md), [Chapter Twenty-Two](../core_22.000_amendment_ratification.md).
+- **Where:** [Chapter Twenty](../core_20.000_non_regression.md), [Subcore 20-A](../subcore_20.010_non_regression_determinations.md), [Chapter Twenty-One](../core_21.000_amendment_ratification.md).
 - **What happens:** Anyone may propose. A change must pass the substantive non-regression test, decided by the Constitutional Forum, and the three procedural tests.
 - **Principles that bear most:**
   - [Chapter Two §14.1](../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (relabeling or rerouting an act does not escape its duties);
@@ -150,19 +150,19 @@ The twelve processes are grouped under six topics. Within each topic they keep c
 
 #### 1.6.2 Expanding, ranking against other law, and incorporating
 
-- **Where:** [Chapters Twenty-Three](../core_23.000_expansion_supremacy.md) and [Twenty-Four](../core_24.000_incorporation.md).
+- **Where:** [Chapters Twenty-Two](../core_22.000_expansion_supremacy.md) and [Twenty-Three](../core_23.000_incorporation.md).
 - **What happens:** Protection may be added freely; these chapters set how this Constitution sits beside other legal orders and how an adopter incorporates it.
 - **Principles that bear most:**
   - [Chapter Two §14.1](../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (relabeling or rerouting an act does not escape its duties); and
   - [Chapter Two §12](../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (when two constitutional duties pull apart, the steps for deciding which gives way, and how far).
 
-**Under pressure, in every process:** [Chapter Six §8](../core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (an emergency changes the order of steps, not who owns each seat), and [Chapter Two §16.5](../core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) (refuse, document, and escalate an unconstitutional order). Emergency measures keep the outer bounds of [Chapter Seventeen §6](../core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
+**Under pressure, in every process:** [Chapter Six §8](../core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (an emergency changes the order of steps, not who owns each seat), and [Chapter Two §16.5](../core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) (refuse, document, and escalate an unconstitutional order). Emergency measures keep the outer bounds of [Chapter Sixteen §6](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
 
 ## Part 2. By institution
 
 ### 2.1 Forum families
 
-- **What it is:** the six forum families: Sentient, Technical, Institutional, Environment, Integrity, and Constitutional ([Chapter Seventeen](../core_17.000_forum_families_escalation_timeliness_support.md), [Chapter Seven](../core_07.000_independent_bodies.md)).
+- **What it is:** the six forum families: Sentient, Technical, Institutional, Environment, Integrity, and Constitutional ([Chapter Sixteen](../core_16.000_forum_families_escalation_timeliness_support.md), [Chapter Seven](../core_07.000_independent_bodies.md)).
 - **Processes it runs or answers to:** [Bringing and deciding a forum case](#141-bringing-and-deciding-a-forum-case); [Certifying a system](#121-certifying-a-system); [Certifying an institution](#122-certifying-an-institution); [Recording and weighing what happened (standing)](#131-recording-and-weighing-what-happened-standing); [Designating anti-constitutional misconduct](#132-designating-anti-constitutional-misconduct); [Changing the Constitution](#161-changing-the-constitution).
 - **Principles that bear most on its own conduct:**
   - [Chapter Two §3.1.3](../core_02.000_values_principles.md#313-fair-treatment);
@@ -199,7 +199,7 @@ The twelve processes are grouped under six topics. Within each topic they keep c
 
 ### 2.5 Governing authority and assemblies
 
-- **What it is:** the bodies that hold authorized power and make binding rules ([Chapter Twenty](../core_20.000_governance.md), [Chapter Eighteen](../core_18.000_assemblies.md)).
+- **What it is:** the bodies that hold authorized power and make binding rules ([Chapter Nineteen](../core_19.000_governance.md), [Chapter Seventeen](../core_17.000_assemblies.md)).
 - **Processes it runs or answers to:** [Authorizing and steering a governing authority](#152-authorizing-and-steering-a-governing-authority); [Making binding collective choices: assemblies, referendums, and taxation](#151-making-binding-collective-choices-assemblies-referendums-and-taxation); [Enforcing an outcome](#142-enforcing-an-outcome); [Changing the Constitution](#161-changing-the-constitution).
 - **Principles that bear most on its own conduct:**
   - [Chapter Two §16.5](../core_02.040_stewardship_capacity_principles.md#165-duty-to-resist);

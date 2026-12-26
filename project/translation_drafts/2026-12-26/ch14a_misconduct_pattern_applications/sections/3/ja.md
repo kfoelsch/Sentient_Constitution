@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 32ec0ae6e903401b8fd69268fd459ce695da5806ca10d04868d3c57a8246208a -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 9b5b421a7f86cbdf780c3f159c485ced598c44d3ac929f858ef71fde05b4b770 -->
 <!-- source-title: 3. Pattern Applications and Criteria Routing — Participation and Accountability-Pathway Integrity -->
 <!-- source-anchor: #3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -44,7 +44,7 @@
   - **まとめて評価：****第14章第5節**に従い、実質的に関係する全パターンを**統一事案記録**で共に評価する。
   - **指定を判断：****第14章第6節**に従い指定を判断する。
 - **保障と帰結：**
-  - **保障と境界を維持：****第14章第7節**の保障と、**第14章第3.2節**の第21章から第23章との境界を維持する。
+  - **保障と境界を維持：****第14章第7節**の保障と、**第14章第3.2節**の第20章から第22章との境界を維持する。
   - **帰結は第12章に残る：**パターン固有の唯一のロック接続は、[§6.3](#63-forum-recusal-failure-and-biased-panel-participation)（*フォーラムの忌避不履行と偏った合議参加*）における必要な忌避の不履行に対する**フォーラム奉仕地位ロック**である。
 - **新基準なし：**
   - **新基準なし：**以下の各項は**第14章第5節**の一式を超えるACMD基準を加えず、名称付きパターンの評価をその一式へ送る。

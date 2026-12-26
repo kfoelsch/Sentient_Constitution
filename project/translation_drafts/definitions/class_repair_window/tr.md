@@ -10,7 +10,7 @@ Kaynak satırı: 233
 <details>
 <summary><strong><span style="color: #2563eb;">İz</span></strong></summary>
 
-- Yetkili kaynak: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#class-repair-window) (17.000 §5) (*sınıf onarım süresi*).
+- Yetkili kaynak: [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_15.000_forum_families_escalation_timeliness_support.md#class-repair-window) (16.000 §5) (*sınıf onarım süresi*).
 - Üst kaynak: [Timeliness](apex_timeliness_leg.md#timeliness-constitutional) (anayasal süreçlerin onarımına zamanlılık ayağını uygular); **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*).
 - Küme bileşeni: yok.
 - Birlikte okuyun:
@@ -33,11 +33,11 @@ Kaynak satırı: 233
   - **Kapsam dışında:**
     - bir konunun esasına ilişkin uyuşmazlıklar; bunlar konunun önem derecesine göre işler;
     - daha özel bir kuralın kendi süresini belirlediği aksaklıklar; veya
-    - [Subcore 17-B §3 Stage Targets and Outer Bounds](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) tarafından belirtilen süre değerleri; bunlar bu tanım yerine kendi konularının altında yer alır.
+    - [Subcore 15-B §3 Stage Targets and Outer Bounds](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) tarafından belirtilen süre değerleri; bunlar bu tanım yerine kendi konularının altında yer alır.
   - **Bağlı olduğu:**
     - [Timely Resolution](accountability_and_redress.md#defa-s121-timely-resolution)
     - [Materiality Tier](materiality_and_scrutiny.md#defc-i27-materiality-tier)
-  - Kural [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#class-repair-window) içinde belirtilir; bu kayıt yalnızca Chapter Three'deki anlamı açıklar.
+  - Kural [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_15.000_forum_families_escalation_timeliness_support.md#class-repair-window) içinde belirtilir; bu kayıt yalnızca Chapter Three'deki anlamı açıklar.
 <a id="class-repair-window-a"></a>
 - **Ölçüm ve değerlendirme**
   - **Birincil ölçüt:** [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — konunun önem ve aciliyetine uygun sürede çözüme ilerleyip karara bağlanıp bağlanmadığını denetler.

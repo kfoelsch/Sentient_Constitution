@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 49f645030920b11f2b721a885aff1d23f1fb3adb6e56fcbc25ca1f2389e8038b -->
-<!-- canonical-section-sha256: 3db473e6600765c097db93deb06e23fcb8497587d12ad4c544cc5e9d9edb75c5 -->
+<!-- source-file-sha256: b0e50d974aad8a2dca24f0a82fd224d9bcecdc653fed7e81e84ce673043bfbe8 -->
+<!-- canonical-section-sha256: 2554df40a87f4e8a6eae4e04967353d200da97cecf724766ab9a3638e807e029 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -35,7 +35,7 @@
   - [Chương Mười Ba](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) chứa tác động cuối, phục hồi và thực thi.
 - Hồ sơ Địa vị đủ điều kiện ở vị trí 7–9 Trục Vi phạm được chuyển đến [Chương Mười Bốn](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), nơi chỉ quyết định xác định sai phạm chống Hiến pháp (ACMD).
   - Nếu một vụ giống nhóm tấn công ở [Tiểu lõi 14-A §3 Áp dụng Mẫu và Chuyển Tiêu chí](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity), tệp chỉ quyết định liệu sinh thể có ý thức có bị loại khỏi lộ trình có điều kiện dựa trên Hồ sơ Địa vị đã xác minh hay không. Chương Mười Bốn quyết định ACMD riêng.
-- Các diễn đàn của [Chương Mười Sáu](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) giám sát quyết định. Diễn đàn xác minh lỗi quy trình hoặc sự kiện mới quan trọng có thể gác Hồ sơ Địa vị hoặc yêu cầu cập nhật, sửa hay thay thế ([§3.5 Thay đổi Chỉ qua Chương Mười](#35-changes-come-only-through-chapter-ten)).
+- Các diễn đàn của [Chương Mười lăm](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) giám sát quyết định. Diễn đàn xác minh lỗi quy trình hoặc sự kiện mới quan trọng có thể gác Hồ sơ Địa vị hoặc yêu cầu cập nhật, sửa hay thay thế ([§3.5 Thay đổi Chỉ qua Chương Mười](#35-changes-come-only-through-chapter-ten)).
 
 **Phạm vi:** Tệp làm việc theo thứ tự này và [§4.4 Thứ tự Xử lý](#44-processing-order) đặt toàn bộ trình tự:
 

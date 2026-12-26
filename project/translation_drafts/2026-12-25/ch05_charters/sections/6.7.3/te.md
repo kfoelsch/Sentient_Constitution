@@ -1,6 +1,6 @@
 <!-- locale: te -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 1eaf951ef48be27056dee64aac2deb37a5692be322f2ab38b5019922efddad78 -->
+<!-- canonical-section-sha256: af05efbf1acde4d68463dd670a129c32313ff135e8497204da1045bad70e7bc8 -->
 <!-- source-title: 6.7.3 If Events Remove the Last Qualified Substitute -->
 <!-- source-anchor: #673-if-events-remove-the-last-qualified-substitute -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,6 +19,6 @@
 
   - **గరిష్టాలు:** టైర్ Aకి 7 రోజులు, టైర్ Bకి 14, టైర్ Cకి 30, మరియు టైర్ Lకి 60 (రిజల్యూషన్ విండోస్‌లో [§3.6](#36-if-a-system-charter-or-institutional-charter-is-missing) పట్టిక).
 
-  - **టైర్ ఎ ఎమర్జెన్సీ:** జీవితం లేదా తీవ్రమైన హక్కులు ప్రమాదంలో ఉన్న టైర్ A ఎమర్జెన్సీలో, డిఫాల్ట్ చెక్ విండో 3 రోజులు, రక్షణ దశ కట్టుబడి ఉంటుంది [17 §5](core_17.000_forum_families_escalation_timeliness_support.md#time-scale-settings) (*సమయ-స్థాయి స్థాయిలు*)
+  - **టైర్ ఎ ఎమర్జెన్సీ:** జీవితం లేదా తీవ్రమైన హక్కులు ప్రమాదంలో ఉన్న టైర్ A ఎమర్జెన్సీలో, డిఫాల్ట్ చెక్ విండో 3 రోజులు, రక్షణ దశ కట్టుబడి ఉంటుంది [17 §5](core_15.000_forum_families_escalation_timeliness_support.md#time-scale-settings) (*సమయ-స్థాయి స్థాయిలు*)
 
   - **ఏర్పాటు తనిఖీ పూర్తయ్యే వరకు:** ప్రత్యామ్నాయం ఒంటరిగా ఎటువంటి కట్టుబడి చర్య తీసుకోదు.

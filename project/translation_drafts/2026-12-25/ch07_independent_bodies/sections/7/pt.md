@@ -1,6 +1,6 @@
 <!-- locale: pt -->
 <!-- source-file-sha256: 9afd6b9242c04da1b47bbc495a89a8182bc279127cc66e6f36f213d09c10ed8d -->
-<!-- canonical-section-sha256: ba05f58cd66dc6f5cb05d53b0a17d17076d50fc0c9a47b0d8795267614dee36b -->
+<!-- canonical-section-sha256: 4991867b13c111786c9c7a8acd70223486b5707db420684131f5444905c7d36c -->
 <!-- source-title: 7. The Bodies This Constitution Creates -->
 <!-- source-anchor: #7-the-bodies-this-constitution-creates -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,5 +13,5 @@ Cada entrada nomeia um órgão independente exigido de todo adotante, diz em uma
 
 **Adicionar órgãos:**
 
-- **Órgão obrigatório para todos:** por emenda segundo [Chapter Twenty-Two](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity), com entrada aqui e arquivo de subnúcleo anexado ao capítulo.
+- **Órgão obrigatório para todos:** por emenda segundo [Chapter Twenty-One](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity), com entrada aqui e arquivo de subnúcleo anexado ao capítulo.
 - **Órgão próprio de um adotante:** se nomeado independente segue [§3 O Que Torna um Órgão Independente](#3-what-makes-a-body-independent), e suas regras operacionais são texto de implementação adotado.

@@ -48,7 +48,7 @@ Bu madde ürün verilerinin işlenmesi, toplama bildirimi, silme ve ağ bağıml
 
 - **Silme hakkı:** Duyarlı varlıklar, kendileri hakkındaki verilerin, bu verilerden türetilen veya çıkarılanlar dâhil, silinmesini isteyebilir. İstek üzerine işletmeci:
   - verileri bildirilen süre içinde silmek:
-    - **Üst sınır:** İşletmecinin veya sistemin sınıfı ne olursa olsun, [On Yedinci Bölüm §5 Zamanında Çözüm, Önem Düzeyleri ve Gecikme Karşıtı Disiplin](core_17.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Aciliyet sınıflandırması ve zaman ölçeği*) içindeki B Düzeyinin dış sınırı olan **14 günü** aşmadan. Bu süre üst sınırdır, hedef değildir;
+    - **Üst sınır:** İşletmecinin veya sistemin sınıfı ne olursa olsun, [On altıncı Bölüm §5 Zamanında Çözüm, Önem Düzeyleri ve Gecikme Karşıtı Disiplin](core_15.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Aciliyet sınıflandırması ve zaman ölçeği*) içindeki B Düzeyinin dış sınırı olan **14 günü** aşmadan. Bu süre üst sınırdır, hedef değildir;
     - **Zarar sürüyorsa daha hızlı:** A veya B Düzeyindeki bir konuda verinin varlığını sürdürmesi bizzat zarara yol açıyorsa ilgili düzeyin kabul hedefi uygulanır;
     - **Muhafaza:** Hukuka uygun bir muhafaza veriyi kapsıyorsa veya veri hâlâ açık bir konuyla ilgiliyse silme süresi durur ve muhafaza sona erdiğinde ya da konu kapandığında kaldığı yerden devam eder. İşletmeci ilgili düzeyin kabul hedefi içinde başvurana duraklamayı ve nedenini bildirmelidir.
 - isteği verileri paylaştığı herkese iletmelidir; ve

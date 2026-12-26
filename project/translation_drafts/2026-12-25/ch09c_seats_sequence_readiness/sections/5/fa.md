@@ -1,6 +1,6 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
-<!-- canonical-section-sha256: 2123d15a0fa343832e1f4a3f4ddd205a449fccf44818ed5048145dc6fe626621 -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
+<!-- canonical-section-sha256: fb420f450a67379957eec486b1ab53157a083e696a293195de1369bd4d172cd5 -->
 <!-- source-title: 5. Remediation Readiness Factors -->
 <!-- source-anchor: #5-remediation-readiness-factors -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -37,7 +37,7 @@
     - در قبال هر سیستمی پاسخ می‌دهد که یافتهٔ مربوط به علت آن به نهاد بازمی‌گردد ([زیربخش 9-F §4.5 سرایت از گواهی‌های سیستم](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications)).
 - **توان:** افزون بر عوامل [زیربخش 8-D §4.3.2 توان](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity)، مجمع‌ها بررسی می‌کنند که آیا:
   - منصب‌هایی که باید اقدام کنند اختیار این کار را دارند (**CI-8.205 §3** (*زنجیرهٔ اختیار و کنترل‌های تفویض*))؛
-  - نهاد برای این کار بودجه، کارکنان و برنامهٔ جانشینی دارد (**CI-16.205 §1** (*الزام نیروی انسانی مشترک و صلاحیت*)؛ **CI-13.205** (*سامانه‌های جبران و ظرفیت دادخواهی نهادی*)); و
+  - نهاد برای این کار بودجه، کارکنان و برنامهٔ جانشینی دارد (**CI-15.205 §1** (*الزام نیروی انسانی مشترک و صلاحیت*)؛ **CI-13.205** (*سامانه‌های جبران و ظرفیت دادخواهی نهادی*)); و
   - مرجع راستی‌آزمایی مستقل می‌تواند اصلاح را با دسترسی و زمانی که واقعاً در اختیارش گذاشته شده بیازماید ([زیربخش 8-D §4.3.2 توان](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity)، *راستی‌آزمایی‌پذیری*). اصلاحی که هیچ‌کس نتواند راستی‌آزمایی کند نشانهٔ توان نیست.
 - **یک سیستم:** نهادی که دقیقاً یک سیستم را اداره می‌کند، در ارزیابی تک‌سیستمی فقط یک بررسی آمادگی می‌گیرد. بررسی آمادگی، طبق الزام [زیربخش 9-D §4.4 رد و لغو گواهی برای نهاد](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution)، مبانی رد را جداگانه برای سیستم و نهاد بیان می‌کند.
 

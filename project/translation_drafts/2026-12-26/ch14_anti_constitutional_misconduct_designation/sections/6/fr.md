@@ -1,6 +1,6 @@
 <!-- locale: fr -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 7af76ce428e6942775609ea5b79aa7de58378d290c5327b787f17dc8b62ff9c2 -->
+<!-- canonical-section-sha256: 58e05ff00735aeba055b8687eac2186ddcce9b786646a131d5e8691e9bc0e79a -->
 <!-- source-title: 6. Violation Axis Slot 7–9 Anti-Constitutional Designation -->
 <!-- source-anchor: #6-violation-axis-slot-79-anti-constitutional-designation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,7 +28,7 @@
   - [§7.1](#71-remedy-and-correction-anti-constitutional) (*Réparation et correction (anticonstitutionnel)*),
   - [§7.2](#72-prevention--anti-constitutional-locks) (*Prévention — verrouillages anticonstitutionnels*), et
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*Expression publique volontaire de responsabilité (anticonstitutionnel)*).
-- Forums en aval : [Chapitre Seize](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) [§4](core_16.000_forum.md#4-default-venue-and-primary-stakes) attribue par défaut la direction à l’Intégrité lorsque la qualification définitive du Chapitre Quatorze constitue l’enjeu principal. [Chapitre Dix-Sept §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) couvre la certification des forums et l’examen indépendant de l’ACMD définitive.
+- Forums en aval : [Chapitre Quinze](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) [§4](core_15.000_forum.md#4-default-venue-and-primary-stakes) attribue par défaut la direction à l’Intégrité lorsque la qualification définitive du Chapitre Quatorze constitue l’enjeu principal. [Chapitre Seize §4](core_15.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (16.000 §4) couvre la certification des forums et l’examen indépendant de l’ACMD définitive.
 - À lire avec : [Sous-noyau 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) — son échelle LEQU proportionnelle unifiée fournit la position d’impact fixe, cette section ne fournissant que la qualification; [§3.2](#32-exclusive-authority-to-issue-a-final-acmd) (*Compétence exclusive pour prononcer une ACMD définitive*).
 </details>
 

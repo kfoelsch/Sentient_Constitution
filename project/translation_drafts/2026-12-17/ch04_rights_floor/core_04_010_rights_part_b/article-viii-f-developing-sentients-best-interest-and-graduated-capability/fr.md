@@ -1,6 +1,6 @@
 <!-- locale: fr -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: fdeccfc00d89e04a6111797071cefa441ec98e7cd2c558e8cee7bf699789b620 -->
+<!-- canonical-section-sha256: 53f0e526f59631a11ac4140f34cf714ef05467f6afb222fc0f7d6e2f25fd88a2 -->
 <!-- source-title: Article VIII-F: Developing Sentients, Best-Interest, and Graduated Capability -->
 <!-- source-anchor: #article-viii-f-developing-sentients-best-interest-and-graduated-capability -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
 - En amont : Principes : Chapitre Deux [§5 Vérité](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapitre Deux §7 Liberté](core_02.000_values_principles.md#7-freedom-bounded-agency), [§12.1.3 Proportionnalité](core_02.020_interaction_interpretation.md#1213-proportionality).
-- En aval : socle de dignité de **Article VI-A** (*Dignité et égalité de statut moral*), autonomie corporelle et frontière des états internes de **Article VII-A / VII-B** (*Autonomie corporelle* / *Autonomie de l’esprit*), relations familiales et de soin de **Article VIII-A** (*Relations familiales et de soin*), non-séparation de **Article VIII-E** (*Non-séparation*), [**Chapter Sixteen §6.1 Droit et conditions d’éligibilité**](core_20.000_governance.md#61-entitlement-and-eligibility) (16.000 §6.1), sans exclusion fondée sur l’âge.
+- En aval : socle de dignité de **Article VI-A** (*Dignité et égalité de statut moral*), autonomie corporelle et frontière des états internes de **Article VII-A / VII-B** (*Autonomie corporelle* / *Autonomie de l’esprit*), relations familiales et de soin de **Article VIII-A** (*Relations familiales et de soin*), non-séparation de **Article VIII-E** (*Non-séparation*), [**Chapter Fifteen §6.1 Droit et conditions d’éligibilité**](core_18.000_governance.md#61-entitlement-and-eligibility) (15.000 §6.1), sans exclusion fondée sur l’âge.
 - À lire avec : [*Def.P3 Être sentient en développement, norme de l’intérêt supérieur et capacité graduée*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) (référence conjointe pour le statut de développement, l’intérêt supérieur et la capacité graduée) ; [*Êtres sentients dérivés et en développement, instanciation et autorité de soins*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) lorsque la dérivation ou les soins d’instanciation précoce sont matériellement concernés ; Chapitre Trois *Être sentient en développement*, *Norme de l’intérêt supérieur*, *Capacité graduée* ; thèmes voisins : **Article VI-B** (*Plancher de décision sur le statut de sentience*) pour la détermination initiale du statut, **Article VIII-A** (*Relations familiales et de soins*), **Article VIII-C** (*Dérivation, instanciation et relation au système parent*), **Article VIII-E** (*Non-séparation*) pour la séparation des personnes qui prennent soin ou de la famille, **Articles VII-A / VII-B** (*Autopropriété du corps* / *Autopropriété de l’esprit*) pour l’autopropriété, et **Article VII-B** avec **CS-2 — Types et traitement de l’information** pour la protection de l’état interne.
 
 </details>
@@ -51,10 +51,10 @@ Le présent Article établit le plancher applicable aux êtres sentients en dév
   - Les décisions doivent satisfaire à la **Nécessité**, à la **Proportionnalité** et à l’**Équité procédurale**.
 - **Capacité graduée dans la gouvernance et l’exercice des droits :** La participation aux décisions touchant un être sentient en développement, ainsi que l’exercice indépendant des droits d’autopropriété et d’agentivité, évoluent selon la capacité démontrée au titre de la *Capacité graduée* du **Chapitre Trois**.
   - Cette progression ne dépend **pas** de l’âge civil, de la date chronologique d’instanciation ni d’un autre indicateur indirect non démontrable.
-  - Cette règle distincte d’entrée dans le corps électoral ne mesure pas la capacité. [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility).
+  - Cette règle distincte d’entrée dans le corps électoral ne mesure pas la capacité. [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility).
   - Cette règle préserve expressément, et est préservée par :
     - **20 §3** (*Autorisation et légitimité de l’autorité gouvernante*) (aucune structure politique unique n’est imposée) ;
-    - [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility) (aucune exclusion fondée sur l’âge de la participation aux choix constitutionnels fondamentaux lorsque le socle est satisfait).
+    - [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility) (aucune exclusion fondée sur l’âge de la participation aux choix constitutionnels fondamentaux lorsque le socle est satisfait).
   - Les évaluations de capacité doivent être motivées et compatibles avec l’**Auditabilité** et la possibilité de **contestation**. Elles ne doivent pas servir à priver du droit de vote.
 **Protection contre les excès et les abus:**
 
@@ -67,4 +67,4 @@ Le présent Article établit le plancher applicable aux êtres sentients en dév
 
 **Ce qui relève d’autres textes:**
 
-- **Limites du présent Article :** il énonce le Rights Floor des sentients en développement. Les modalités opérationnelles — désignation du soignant, procédures d’évaluation des capacités et périodicité des examens — relèvent des textes d’application adoptés sous [Chapitre Vingt-quatre](core_24.000_incorporation.md).
+- **Limites du présent Article :** il énonce le Rights Floor des sentients en développement. Les modalités opérationnelles — désignation du soignant, procédures d’évaluation des capacités et périodicité des examens — relèvent des textes d’application adoptés sous [Chapitre Vingt-Trois](core_22.000_incorporation.md).

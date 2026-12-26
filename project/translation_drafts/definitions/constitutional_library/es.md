@@ -5,7 +5,7 @@ Borrador de traducción no revisado y no publicado. Fuente inglesa `definitions/
 <details>
 <summary><strong>Referencia</strong></summary>
 
-- Responsable: [Capítulo Dieciséis §5.7 Conservación de los registros de casos del foro](../core_16.000_forum.md#57-keeping-forum-case-records); léase junto con [Subcore 17-D §5 Biblioteca Constitucional y Archivo Constitucional](../subcore_17.040_forum_record_retention_custody.md#5-constitutional-library-and-constitutional-archive).
+- Responsable: [Capítulo Quince §5.7 Conservación de los registros de casos del foro](../core_15.000_forum.md#57-keeping-forum-case-records); léase junto con [Subcore 15-D §5 Biblioteca Constitucional y Archivo Constitucional](../subcore_16.040_forum_record_retention_custody.md#5-constitutional-library-and-constitutional-archive).
 - Léase junto con:
   - [Archivo Constitucional](forums_and_routing.md#defa21-constitutional-archive),
   - [Registro esencial](forums_and_routing.md#defa24-essential-record),
@@ -17,7 +17,7 @@ Borrador de traducción no revisado y no publicado. Fuente inglesa `definitions/
 
 - **Qué es**
   - **Dentro del ámbito:**
-    - **Abarca:** La colección publicada de entradas del [Registro de caso del foro](forums_and_routing.md#defa25-forum-case-record), decisiones, registros razonados y normas compartidas que tienen la clase de acceso público conforme a [Subcore 17-D §3 Clases de acceso](../subcore_17.040_forum_record_retention_custody.md#3-access-classes). También contiene un indicador de estado para cada elemento del [Archivo Constitucional](forums_and_routing.md#defa21-constitutional-archive). La custodia una persona independiente de la familia de foros que creó las entradas, y contiene la copia de seguridad física de las entradas públicas no rutinarias.
+    - **Abarca:** La colección publicada de entradas del [Registro de caso del foro](forums_and_routing.md#defa25-forum-case-record), decisiones, registros razonados y normas compartidas que tienen la clase de acceso público conforme a [Subcore 15-D §3 Clases de acceso](../subcore_16.040_forum_record_retention_custody.md#3-access-classes). También contiene un indicador de estado para cada elemento del [Archivo Constitucional](forums_and_routing.md#defa21-constitutional-archive). La custodia una persona independiente de la familia de foros que creó las entradas, y contiene la copia de seguridad física de las entradas públicas no rutinarias.
     - **Regla:** Publicar los registros de casos del foro, las decisiones y los materiales compartidos en la clase de acceso público de la Biblioteca Constitucional.
     - **No es una defensa:** El material sellado no se vuelve público por pertenecer a un caso.
   - **Fuera del ámbito:** El [Archivo Constitucional](forums_and_routing.md#defa21-constitutional-archive); el material reservado por una restricción legal; la custodia del [Registro Permanente](standing.md#defa312-standing-record) conforme a [Subcore 10-B §7 Custodia de registros y autoridad de apertura](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority); y los sistemas internos de trabajo del foro.

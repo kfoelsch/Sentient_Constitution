@@ -47,7 +47,7 @@
 이 권리는 공공 및 공동 공간, 개방되거나 의존성을 낳는 공간, 사적 또는 폐쇄 공간에서 공공 및 공유 공간 규정에 따라 행사된다. [공공 및 공유 공간](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces)
 
 <a id="xi-d-dissent-and-peaceful-protest"></a>**반대 의견 및 평화적 항의 권리 바닥:** 모든 감지자는 혼자 또는 함께 물리적 공간, 디지털·네트워크 공간, 공유 연산 및 실행 환경에서 반대 의견을 내고 평화적으로 항의할 권리가 있다. **자유(한정된 행위 주체성)** [제2장 §7.3](core_02.000_values_principles.md#73-dissent-and-peaceful-protest)
-  - <a id="xi-d-what-dissent-includes"></a>반대는 기관, 권위자, 운영자나 관리인, 정책, 결정, 시스템이나 포럼 판정, 헌법 자체에 대한 불일치, 비판, 이의, 조직적 반대와 변경 운동을 포함하며 제22장에 따른 개정 주장도 포함한다.
+  - <a id="xi-d-what-dissent-includes"></a>반대는 기관, 권위자, 운영자나 관리인, 정책, 결정, 시스템이나 포럼 판정, 헌법 자체에 대한 불일치, 비판, 이의, 조직적 반대와 변경 운동을 포함하며 제21장에 따른 개정 주장도 포함한다.
   - <a id="xi-d-what-peaceful-protest-includes"></a>평화적 항의에는 다음이 포함된다:
     - 시위, 행진, 촛불 집회, 연좌 농성;
     - 청원 및 공개 서한;

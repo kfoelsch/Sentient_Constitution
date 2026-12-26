@@ -1,6 +1,6 @@
 <!-- locale: th -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: f151efad63545e71954246698f5b8d0f37afc16ded328677e3a8a716fbc2533a -->
+<!-- canonical-section-sha256: 60b445f5df69b120740b07ad6184cf7c69ab693cb416d70ca535de30ffbdd564 -->
 <!-- source-title: Article XV-C: Removal for Cause and Revalidation -->
 <!-- source-anchor: #article-xv-c-removal-for-cause-and-revalidation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,7 +13,7 @@
 - Read with:
   - [Article XXXI-D](core_04.060_rights_part_g.md#article-xxxi-d-removal-for-cause-and-non-entrenchment) (*Removal for Cause and Non-Entrenchment*), its heightened application to **Constitutional** forums;
   - [Article XXXII-A (การห้ามฝังรากอำนาจและการตรวจสอบแก้ไขได้)](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*);
-  - [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*).
+  - [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*).
 </details>
 
 <br>
@@ -36,5 +36,5 @@
 
 ผู้แต่งตั้งสมาชิกของหน่วยงานแต่งตั้งอาจถอดถอนสมาชิกเหล่านั้นด้วยเหตุและกระบวนการเดียวกัน
 
-- **การพักชั่วคราว:** ระหว่างรอการถอดถอนด้วยเหตุหรือคำวินิจฉัยล็อกสถานะการรับใช้เวที สมาชิกอาจถูก [พักชั่วคราว](definitions/accountability_and_redress.md#defa-s113-interim-hold) ได้ตาม CF-16.410 §17 (*การพักชั่วคราวของกรรมการหรือผู้ดำรงตำแหน่ง*) และ [บทที่ 17 §4 การพักชั่วคราวเส้นทางของผู้ที่ระบุ](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) เท่านั้น คำสั่งออกจากภายนอกทั้งผู้แต่งตั้งและครอบครัวเวทีของสมาชิก เริ่มจากการถอนตัวจากเรื่องเดียวและไม่ยกเลิกหรือยุติการทบทวนที่สมาชิกมีส่วนร่วม
+- **การพักชั่วคราว:** ระหว่างรอการถอดถอนด้วยเหตุหรือคำวินิจฉัยล็อกสถานะการรับใช้เวที สมาชิกอาจถูก [พักชั่วคราว](definitions/accountability_and_redress.md#defa-s113-interim-hold) ได้ตาม CF-15.410 §17 (*การพักชั่วคราวของกรรมการหรือผู้ดำรงตำแหน่ง*) และ [บทที่ 16 §4 การพักชั่วคราวเส้นทางของผู้ที่ระบุ](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) เท่านั้น คำสั่งออกจากภายนอกทั้งผู้แต่งตั้งและครอบครัวเวทีของสมาชิก เริ่มจากการถอนตัวจากเรื่องเดียวและไม่ยกเลิกหรือยุติการทบทวนที่สมาชิกมีส่วนร่วม
 - **การตรวจยืนยันเป็นระยะ:** ต้องตรวจยืนยันการออกแบบสถาบันขององค์กรในขอบเขต รวมถึงการจัดองค์ประกอบ การดำเนินงาน และการคัดค้าน ตาม [มาตรา XXXII-A](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*ป้องกันการฝังรากและเปิดให้ทบทวนได้*) สถาบันผู้รับรองต้องแก้ไขการออกแบบเมื่อมีหลักฐานที่มีสาระสำคัญถึงความเสี่ยงการครอบงำหรือความล้มเหลวของสิทธิคัดค้าน

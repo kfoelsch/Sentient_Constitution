@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: 9afd6b9242c04da1b47bbc495a89a8182bc279127cc66e6f36f213d09c10ed8d -->
-<!-- canonical-section-sha256: b928aae95232d0127bdae90b183685e33be0ed26c3f4d7c34bf4c030c618c891 -->
+<!-- canonical-section-sha256: 31b3468f3fa56cec21f13e994d92081a4f5168789915cb1355e7eaedbb5c5be2 -->
 <!-- source-title: 5.1 Capacity Figures and Thresholds -->
 <!-- source-anchor: #51-capacity-figures-and-thresholds -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,6 +22,6 @@
 - **시작되는 조치**
   - **직원 대여:** 수치가 역량 임계값에 가까워지면 공공지원청이 [하위 기본법 7-M §6.2 인력 감시](subcore_07.130_public_backup_office.md#62-watching-staffing)에 따라 예비단 구성원을 대여한다.
   - **급증 대응:** [§5 비상 역량과 업무 급증](#5-emergency-capacity-and-surge)에 따라 수치가 역량 임계값을 넘으면 시작되고 하위 경보 임계값 아래로 내려가면 끝난다.
-  - **인계:** 대여 직원이나 급증 대응으로도 기관을 역량 임계값 안에 유지할 수 없으면 [하위 기본법 20-G §4 인계 시작](subcore_20.070_public_function_handover.md#4-starting-a-handover)의 *역량 초과*에 따라 인계가 시작된다.
+  - **인계:** 대여 직원이나 급증 대응으로도 기관을 역량 임계값 안에 유지할 수 없으면 [하위 기본법 19-G §4 인계 시작](subcore_19.070_public_function_handover.md#4-starting-a-handover)의 *역량 초과*에 따라 인계가 시작된다.
 
 역량 수치를 잘못 표시하는 일은 [§5.2 급증 대응의 시작과 종료](#52-starting-and-ending-a-surge)의 *이의 제기와 조작 방지*에 따라 다룬다.

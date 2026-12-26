@@ -1,6 +1,6 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 88713d4afdb038ccb3fa8f80d7d2a4cd246fbf05f1910e77ae9efc4e36eead35 -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
+<!-- canonical-section-sha256: f588dc529b91fe29fe987939831f64b774939627cf97fd75277c5eb409f2b650 -->
 <!-- source-title: Article XXXIII-H: Anti-Constitutional Use of Property and Resources -->
 <!-- source-anchor: #article-xxxiii-h-anti-constitutional-use-of-property-and-resources -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -29,7 +29,7 @@
 
 *ملكية الممتلكات أو الأموال أو الأنظمة لا تحميها عندما تستخدم فعلياً لتنفيذ سلوك مناهض للدستور أو تمويله أو استدامته. تزول هذه الحماية بصورة دائمة، مع اشتراط إثبات موثق وأقل الخطوات تقييداً وحماية الأبرياء والمعارضة السلمية.*
 
-يحمي حدّ الحيازة الحائزين، لا إساءة الاستخدام. ولا يحمي الممتلكات أو الأموال أو الأنظمة أو الموارد الأخرى المستخدمة في ارتكاب سلوك مخالف للدستور أو تمويله أو تجهيزه أو إخفائه أو استدامته. وهذه حالة تختلف عن عدم الامتثال: لا يلزم أن يكون الأصل معيبًا؛ بل يُنظر إلى الغرض من استخدامه. يزيل هذا الاستثناء درعًا ولا ينشئ سلطة مصادرة جديدة؛ ويظل كل إجراء محتاجًا إلى سند سلطته بموجب الفصل 14، والفصل 16، والمادة XXIX-B (*قيود التقييد*). · [المادة XXXIII-G](#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) · [14 سوء السلوك المناهض للدستور](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
+يحمي حدّ الحيازة الحائزين، لا إساءة الاستخدام. ولا يحمي الممتلكات أو الأموال أو الأنظمة أو الموارد الأخرى المستخدمة في ارتكاب سلوك مخالف للدستور أو تمويله أو تجهيزه أو إخفائه أو استدامته. وهذه حالة تختلف عن عدم الامتثال: لا يلزم أن يكون الأصل معيبًا؛ بل يُنظر إلى الغرض من استخدامه. يزيل هذا الاستثناء درعًا ولا ينشئ سلطة مصادرة جديدة؛ ويظل كل إجراء محتاجًا إلى سند سلطته بموجب الفصل 14، والفصل 15، والمادة XXIX-B (*قيود التقييد*). · [المادة XXXIII-G](#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) · [14 سوء السلوك المناهض للدستور](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
 
 يجب ربط الاستخدام بسلوك وارد في قرار نهائي بتصنيف الفصل 14 أو بنتيجة نهائية على محور المخالفة s = 7 أو 8 أو 9 بموجب الفصل 10. قبل وجود سجل نهائي، لا يُتاح إلا تدبير حماية مؤقت مشروع — كالحفظ أو الإيداع في حساب ضمان أو الحجز الجزئي أو إعادة إتاحة الوصول أو ضمان مماثل وفق الفصل 14 §7.1. ويجب تسجيله، وتحديد مدته، وإخضاعه للمراجعة، وألا يُستخدم إلا حيث يؤدي الانتظار إلى إفشال الانتصاف أو استمرار الضرر. · [14 سوء السلوك المناهض للدستور](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) · [10-B الامتثال والانتهاك والأهلية](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) · [14 §7.1 الإنصاف والتصحيح](core_14.000_misconduct_designation.md#71-remedy-and-correction-anti-constitutional)
 

@@ -1,6 +1,6 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
-<!-- canonical-section-sha256: 0f71b9dae9481d91684e584f85bc85407172a8bcd34687192e68436783a78c3c -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
+<!-- canonical-section-sha256: 3ba9593b01fb1007dc6478a5516312b7bc9b8406d62311b9819cfac4e7973b57 -->
 <!-- source-title: 4. Forum Roles and Sequence -->
 <!-- source-anchor: #4-forum-roles-and-sequence -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -30,7 +30,7 @@
 - **ادارہ جاتی فورم بنیادی اجزا سنبھالتے ہیں:**
   - **ضروری فریق:** ادارہ اپنی توثیق میں ہمیشہ ضروری فریق ہوتا ہے۔
   - **جزو کیا ہے:** جزو توثیق کا ایک حصہ ہے؛ اس پر **جزوی اتھارٹی** رکھنے والا فورم اس حصے کے شواہد اور اختیار کو حاکم معیار کے مقابل جانچتا ہے، اپنے اختیار کے اندر اپنا نتیجہ جاری کرتا ہے۔ اس فورم کا توثیقی دور میں حصہ **جزوی جائزہ** ہے ([ذیلی باب 8-D §3.1 فورم کی نگرانی اور اجزا کے کردار](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles))۔
-  - **ادارہ جاتی فورم کے زیرِ اختیار:** ادارہ جاتی فورم ادارہ جاتی دائرۂ اختیار، زیرِ نگرانی دائرۂ کار، ادارہ جاتی جماعت، ادارہ جاتی فرائض کی تعمیل ([ذیلی باب 9-B §4 پورے ادارے کی توثیق کی جانچ](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation)، نکتہ 8)، اور ادارے کے اپنے طرزِ عمل کے لیے حقوق کی تہہ کے جزو پر جزوی اتھارٹی رکھتے ہیں ([باب 17 §3.3 ادارہ جاتی فورم](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums)، [ذیلی باب 8-D §3.1.6 ادارہ جاتی فورم](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#316-institutional-forums))۔
+  - **ادارہ جاتی فورم کے زیرِ اختیار:** ادارہ جاتی فورم ادارہ جاتی دائرۂ اختیار، زیرِ نگرانی دائرۂ کار، ادارہ جاتی جماعت، ادارہ جاتی فرائض کی تعمیل ([ذیلی باب 9-B §4 پورے ادارے کی توثیق کی جانچ](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation)، نکتہ 8)، اور ادارے کے اپنے طرزِ عمل کے لیے حقوق کی تہہ کے جزو پر جزوی اتھارٹی رکھتے ہیں ([باب 16 §3.3 ادارہ جاتی فورم](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums)، [ذیلی باب 8-D §3.1.6 ادارہ جاتی فورم](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#316-institutional-forums))۔
 - **دوسرے اجزا:**
   - **ثبوت اور ماحول:**
     - **تکنیکی فورم:** شواہد کے معیار اور ترغیبات یا مجموعی اثر کے نتائج کے لیے درکار پیمائش فراہم کرتے ہیں۔

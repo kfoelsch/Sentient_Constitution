@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 0c1ff0d394dd110732e2a5a0dcfcf96a11ad45acefc6bf2c9f4c0e79efa0763f -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: d955fcdd77d8cf935bafc6978548020f43d6593f6b0b79b2304363bdae3810cc -->
 <!-- source-title: SUBCORE 10-B: STANDING RECORDS — QUESTION 1, WHAT HAPPENED -->
 <!-- source-anchor: #subcore-10-b-standing-records--question-1-what-happened -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -20,7 +20,7 @@
   - পূর্ববর্তী:
     - **ধারার কাঠামো:**
       - [বাস্তব স্বার্থ](core_00.000_preamble.md#material-stake);
-      - [প্রথম অধ্যায় §8 প্রধান ব্যবহারিক প্রক্রিয়ার ধারা](core_01.000_constitutional_map.md#8-key-practical-process-pipelines) (*অষ্টম থেকে ষোড়শ অধ্যায়ের ধারা*).
+      - [প্রথম অধ্যায় §8 প্রধান ব্যবহারিক প্রক্রিয়ার ধারা](core_01.000_constitutional_map.md#8-key-practical-process-pipelines) (*অষ্টম থেকে পঞ্চদশ অধ্যায়ের ধারা*).
     - **নীতি ও সংজ্ঞা:**
       - [দ্বিতীয় অধ্যায়](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) (*সহজ ভাষায় প্রবেশযোগ্যতা* বিভাগের ব্যাখ্যায় তত্ত্বাবধান প্রতিফলিত);
       - [দ্বিতীয় অধ্যায় §15 — গভীর তত্ত্বাবধান](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) (2.040 §15) (*দক্ষতাসংযুক্ত অনুসরণযোগ্য অবস্থানের নীতিগত ভিত্তি — আস্থা, ভূমিকা ও স্বীকৃতি*);
@@ -48,7 +48,7 @@
     - **ধারা ও ফোরাম:**
       - [উপমূল 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) (*প্রশ্ন 2 — LEQU ভিত্তি, পরিমাপের মাত্রা, পথ নির্দেশক, স্তরের ব্যাকরণ, সাংবিধানিক উপকরণ, LEQU স্কেল, অবদানের মানক পরিমাপ, উদাহরণ ও প্রশ্ন 3-এ হস্তান্তর*);
       - [চতুর্দশ অধ্যায়](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*শুধু উপাধি — প্রশ্ন 2-এর পরিমাপ পুনরায় খোলে না*);
-      - [ষোড়শ অধ্যায়](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*ফোরাম তত্ত্বাবধান ও প্রেরণ*);
+      - [পঞ্চদশ অধ্যায়](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*ফোরাম তত্ত্বাবধান ও প্রেরণ*);
     - **ন্যায়বিচারের অনুচ্ছেদ:**
       - [অনুচ্ছেদ XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*ন্যায়বিচারের সীমা*);
       - [অনুচ্ছেদ XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*সময়মতো সমাধান*).

@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: 9903fc88da961ae819b4f796b650031de4a5e93c86a34eca3aef6463a8ac7b65 -->
-<!-- canonical-section-sha256: 3914ec473361ec753529520e013c66cc8e392e67a69b3926c09666e514dbc666 -->
+<!-- canonical-section-sha256: abf8727b38ca354ec26b75f7d6c8132ef2f6255c78788a2b6cadf3222f6a8b22 -->
 <!-- source-title: Article XXV-E: Recognized Sentients and Non-Territorial Participation -->
 <!-- source-anchor: #article-xxv-e-recognized-sentients-and-non-territorial-participation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
 - 상위 근거: [제2장 §7 자유](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), [제2장 §16.4 조화로운 자기 조직화](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) (2.040 §16.4).
-- 함께 읽기: 책임 체제 0개 금지 최저선은 [제XXV-C조](#article-xxv-c-non-statelessness) (*무국적 방지*); 책임 주체, 구조적 단절 중 잠정 인정의 지속 및 제한 지위는 [제XXV-D조](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) (*인정 책임, 임시 연속성 및 제한된 지위*); 참정권 규칙은 [제X-B조](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*거버넌스 참여와 투표 자격*) 및 [하위핵심 20-C 투표 자격](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement); 기여 지위 및 역량 인가는 [제XXVIII조](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*지위 및 참여 상태*); 프라이버시와 신원 보호는 [하위핵심 4-A 데이터 유형](subcore_04.010_data_types.md#subcore-4-a-data-types) 참조.
+- 함께 읽기: 책임 체제 0개 금지 최저선은 [제XXV-C조](#article-xxv-c-non-statelessness) (*무국적 방지*); 책임 주체, 구조적 단절 중 잠정 인정의 지속 및 제한 지위는 [제XXV-D조](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) (*인정 책임, 임시 연속성 및 제한된 지위*); 참정권 규칙은 [제X-B조](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*거버넌스 참여와 투표 자격*) 및 [하위핵심 19-C 투표 자격](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement); 기여 지위 및 역량 인가는 [제XXVIII조](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*지위 및 참여 상태*); 프라이버시와 신원 보호는 [하위핵심 4-A 데이터 유형](subcore_04.010_data_types.md#subcore-4-a-data-types) 참조.
 </details>
 
 <details>
@@ -38,7 +38,7 @@
   - 독립 포럼과 [구제 및 시정](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation)을 이용한다.
 
   물리적 국경, 외국 국적, 실제 거주 부재, 기반을 이유로 가상 또는 비영토 채택 공동체에서 인정 신청, 참여, 기여를 막을 수 없다.
-- **비영토 참여와 지역 영토 참정권의 구별:** 인정은 기본 권리 최저선의 지위, 기여 경로, 비영토 공동체 참여를 보장한다. 채택 체제가 토지, 지역 기반시설 또는 물리적 거주 같은 영토도 다스리는 경우, **제X-B조** (*거버넌스 참여와 투표 자격*) 및 [하위핵심 20-C 투표 자격](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement)에 따라 순수한 지역 투표권이나 물리적 수용을 지역 이해관계 또는 거주와 연결할 수 있다. 다만 인정된 sentient의 기본 권리, 기여 인정, 비영토 참여를 줄일 수 없다.
+- **비영토 참여와 지역 영토 참정권의 구별:** 인정은 기본 권리 최저선의 지위, 기여 경로, 비영토 공동체 참여를 보장한다. 채택 체제가 토지, 지역 기반시설 또는 물리적 거주 같은 영토도 다스리는 경우, **제X-B조** (*거버넌스 참여와 투표 자격*) 및 [하위핵심 19-C 투표 자격](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement)에 따라 순수한 지역 투표권이나 물리적 수용을 지역 이해관계 또는 거주와 연결할 수 있다. 다만 인정된 sentient의 기본 권리, 기여 인정, 비영토 참여를 줄일 수 없다.
 
 **국경을 넘는 안전과 다원성:**
 

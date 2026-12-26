@@ -12,7 +12,7 @@ status: AI-assisted draft; requires human review
 
 - Üst kaynak: Zamanlılık ölçüm ailesi (*anayasal ölçüm olarak zamanında çözüm ve gecikme karşıtı disiplin*); [Birinci Bölüm §8.2 Tam Zincirin Birbirine Bağlanması](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2) (*statü, bütünleşme ve forum koordinasyon hattı*).
 - İlkeler: İkinci Bölüm [§9.2 Anayasal Verimlilik](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency), [İkinci Bölüm §12.3 Önlenebilir Yükün Azaltılması](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3) ve [İkinci Bölüm §12.1.5 Hak Çatışması Usulü](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
-- Alt kaynak: [On Yedinci Bölüm §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5)(*önem düzeyleri, süreç kilometre taşları ve gecikme karşıtı disiplin*); [On Yedinci Bölüm §5.1 Acil Önlemler ve Devam Yükümlülüğü](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)(*acil durumun kontrol altına alınmasından sonra olağan eski hale getirme-itiraz süreleriyle aynı dış sınırlar*).
+- Alt kaynak: [On altıncı Bölüm §5](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5)(*önem düzeyleri, süreç kilometre taşları ve gecikme karşıtı disiplin*); [On altıncı Bölüm §5.1 Acil Önlemler ve Devam Yükümlülüğü](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (16.000 §5.1)(*acil durumun kontrol altına alınmasından sonra olağan eski hale getirme-itiraz süreleriyle aynı dış sınırlar*).
 - Gözetmen kapısı (işletimsel değil): Sonraki adım kartı: [Gecikme](implementation/STEWARD_ENTRY_DOORS.md#delay).
 +</details>
 +
@@ -28,7 +28,7 @@ status: AI-assisted draft; requires human review
 +
 +</details>
 +
-+<strong><span style="color: #2563eb;">Uygulama:</span></strong> [Metrik Sicili ve Raporlama Taksonomisi](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-5-metric-registry-and-reporting-taxonomy).
++<strong><span style="color: #2563eb;">Uygulama:</span></strong> [Metrik Sicili ve Raporlama Taksonomisi](corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-5-metric-registry-and-reporting-taxonomy).
 +
 +*Basitçe: Anayasal sorun çözümü; hızlı, verimli ve adil bir koordinasyon ve onarım sistemidir, zararın yıllarca beklediği bir depo değildir. Önemli uyuşmazlıklar; başvuru, doğrulama, statü ölçümü, bütünleştirme ve giderim aşamalarından belirli sürelerle geçmelidir. Hızlı ilerlemek olguları denetlemeyi atlama, yanlış tarafı cezalandırma, zarara uymayan çözüm sunma veya itiraz ve temyizi kesme bahanesi değildir.*
 +
@@ -43,7 +43,7 @@ status: AI-assisted draft; requires human review
 +    - yanlış tarafı cezalandırmak;
 +    - zarara uymayan çözüm sunmak; veya
 +    - itiraz ve temyizi kesmek.
-+- **Forum ve süreç gözetimi:** **On Dördüncü ila Yirmi Birinci Bölümler** üzerinden yönlendirilen uyuşmazlıklarda aşağıdakiler, bu Maddenin zamanında, verimli ve adil tabanına tabi olarak [On Yedinci Bölüm §5 Zamanında Çözüm, Önem Düzeyleri ve Gecikme Karşıtı Disiplin](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) tarafından yönetilir:
++- **Forum ve süreç gözetimi:** **On Dördüncü ila Yirmi Birinci Bölümler** üzerinden yönlendirilen uyuşmazlıklarda aşağıdakiler, bu Maddenin zamanında, verimli ve adil tabanına tabi olarak [On altıncı Bölüm §5 Zamanında Çözüm, Önem Düzeyleri ve Gecikme Karşıtı Disiplin](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) tarafından yönetilir:
 +  - önem düzeyine göre sınıflandırma;
 +  - süreç aşaması kilometre taşları;
 +  - bütünleşik çözüm dış süreleri;
@@ -51,7 +51,7 @@ status: AI-assisted draft; requires human review
 +  - gecikme karşıtı disiplin.
 +
 +  Alan örnekleri: [On Dördüncü–Yirmi Birinci Bölümler uygulama örnekleri](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes).
-+- **Acil durumdan sonra bildirim ve itirazı geri getirme:** Acil durum olağan bildirimi veya itiraz hakkını durdurduğunda, her ikisi de [**On Yedinci Bölüm §5.1 Acil Önlemler ve Devam Yükümlülüğü**](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) uyarınca belirlenen aynı düzey süreleri içinde geri getirilmelidir. Bu sürelerden sonra kısıtlamayı sürdürmek, ilgili bölümün istediği yazılı gereklilik kanıtını gerektirir. Bu Madde daha yavaş bir acil durum süresi yaratmaz.
++- **Acil durumdan sonra bildirim ve itirazı geri getirme:** Acil durum olağan bildirimi veya itiraz hakkını durdurduğunda, her ikisi de [**On altıncı Bölüm §5.1 Acil Önlemler ve Devam Yükümlülüğü**](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) uyarınca belirlenen aynı düzey süreleri içinde geri getirilmelidir. Bu sürelerden sonra kısıtlamayı sürdürmek, ilgili bölümün istediği yazılı gereklilik kanıtını gerektirir. Bu Madde daha yavaş bir acil durum süresi yaratmaz.
 +
 +---
 +

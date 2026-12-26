@@ -22,8 +22,8 @@
     - [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) (*Question 2; standing measurement and every slot*).
   - This file (Subcore 10-F): Question 3 purpose and role, fixed inputs, the integration record and decision order, and descriptor and attachment normalization.
 - **Continues and downstream:**
-  - Continues in: [Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) (*contribution consequences*); [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (*remedy, correction, and locks*); [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) (*final standing effect, restoration, and enforcement realism*).
-  - Downstream: [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*designation only*); [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*forum supervision*); [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*).
+  - Continues in: [Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) (11.000) (*contribution consequences*); [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (12.000) (*remedy, correction, and locks*); [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) (13.000) (*final standing effect, restoration, and enforcement realism*).
+  - Downstream: [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) (*designation only*); [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*forum supervision*); [CI-18.210](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*).
 - **Worked examples:**
   - Worked examples (they add no rule), within the [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes):
     - [CJS-14.105 §10 Question 3 Routing Patterns](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns); and
@@ -65,7 +65,7 @@ A **[gated pathway](definitions/standing.md#defa35-gated-pathway)** is a specifi
   - [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) holds the final standing effect, restoration, and enforcement.
 - A qualifying Violation Axis slot 7–9 Standing Record goes to [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), which decides only the anti-constitutional-misconduct designation (ACMD).
   - Where a case looks like an attack family in [Subcore 14-A §3 Pattern applications and criteria routing](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity), this file decides only whether the sentient is kept out of a gated pathway, based on the sentient's verified Standing Record. Chapter Fourteen separately decides the ACMD.
-- [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) forums supervise these decisions. A forum that verifies a pipeline error or material new facts may set a Standing Record aside or require it to be updated, corrected, or superseded ([§3.5 Changes Come Only through Chapter Ten](#35-changes-come-only-through-chapter-ten)).
+- [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) forums supervise these decisions. A forum that verifies a pipeline error or material new facts may set a Standing Record aside or require it to be updated, corrected, or superseded ([§3.5 Changes Come Only through Chapter Ten](#35-changes-come-only-through-chapter-ten)).
 
 **Scope:** This file works in this order, and [§4.4 Processing Order](#44-processing-order) sets the full sequence:
 
@@ -98,7 +98,7 @@ Worked examples of Question 3 are kept with the other application vignettes in [
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: **Article XXVIII** (*Standing and Participation Status*).
-- Read with: [Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences).
+- Read with: [Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) (11.000).
 
 </details>
 
@@ -142,7 +142,7 @@ Subcore 10-B and Subcore 10-D settle what happened and how much it mattered. Som
 
 *In plain terms: this is the first step of the decision order. Consequences are worked out from the verified Standing Records that Subcore 10-B and Subcore 10-D already made, so Question 3 never changes the facts or the measurement. This file may not reopen the facts, guess a missing track, or pick a rating to get a preferred result.*
 
-The chart shows the same path as [§1 Purpose, Role, and Scope](#1-purpose-role-and-scope), with the two tracks side by side. They stay separate and are never merged into a net score. Neither track waits for the other. They meet only at the final standing effect, where a lock controls: a gated pathway a lock blocks stays closed, whatever the contribution track found. The two dashed lines at the bottom lead out of this file: a qualifying Violation Axis slot 7–9 Standing Record goes to Chapter Fourteen, and Chapter Sixteen forums supervise these decisions and can send a Standing Record back to Subcore 10-B.
+The chart shows the same path as [§1 Purpose, Role, and Scope](#1-purpose-role-and-scope), with the two tracks side by side. They stay separate and are never merged into a net score. Neither track waits for the other. They meet only at the final standing effect, where a lock controls: a gated pathway a lock blocks stays closed, whatever the contribution track found. The two dashed lines at the bottom lead out of this file: a qualifying Violation Axis slot 7–9 Standing Record goes to Chapter Fourteen, and Chapter Fifteen forums supervise these decisions and can send a Standing Record back to Subcore 10-B.
 
 ```mermaid
 flowchart TB
@@ -165,7 +165,7 @@ flowchart TB
     S8["Chapter Thirteen §3 Final standing effect<br/><br/>One effect for each applicable gated pathway:<br/>open, open with safeguards, limited,<br/>blocked, restoration-only, or no effect"]
     S9["Chapter Thirteen §4–Chapter Thirteen §5 After the effect is stated<br/><br/>Chapter Thirteen §4 Restoration and reassessment<br/>Chapter Thirteen §5 Enforcement realism and remedy systems"]
     X14[["Chapter Fourteen<br/><br/>Outside this file<br/><br/>Decides only the anti-constitutional-misconduct<br/>designation (ACMD)"]]
-    X15[["Chapter Sixteen<br/><br/>Outside this file<br/><br/>Forum supervision<br/>Set aside, update,<br/>correct, or supersede<br/>a Standing Record"]]
+    X15[["Chapter Fifteen<br/><br/>Outside this file<br/><br/>Forum supervision<br/>Set aside, update,<br/>correct, or supersede<br/>a Standing Record"]]
     I --> S2
     S2 --> S3
     S3 --> S4
@@ -281,7 +281,7 @@ The [Rights Floor](core_04.000_rights_part_a.md#chapter-four-foundational-rights
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 10-E Integration Record and Processing Order](subcore_10.050_integration_record_processing_order.md#subcore-10-e-integration-record-and-processing-order).
-- Read with: [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (*forum supervision*).
+- Read with: [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*forum supervision*).
 
 </details>
 

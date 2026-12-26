@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: 77b0b809e112e26ceb9f823c89818268b3ef9e450f6a0cca8a246be5fd80e108 -->
-<!-- canonical-section-sha256: e5dc73963a552c0d9399340d2437ac07048716f91a780e3bd5540dbefca72adb -->
+<!-- canonical-section-sha256: d71cbe01fb4beff121e2dc5ca29c728471c59695e34626d0f03b8a9e94a68ff2 -->
 <!-- source-title: 3.6 Dissolution Reformation Lock -->
 <!-- source-anchor: #36-dissolution-reformation-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,7 +13,7 @@
 
 **Kích hoạt:** khóa được đặt bởi lệnh cuối cùng thuộc một trong các loại sau:
 
-- lệnh giải thể cuối cùng theo [Tiểu lõi 12-C §9 Giải thể](subcore_12.030_consequence_orders_dissolution.md#9-dissolution), gồm lệnh kết thúc của diễn đàn đã vượt ngưỡng giải thể hay giải tán theo **CF-16.445 §6** (*Ngưỡng hiệu suất và cảnh báo*); hoặc
+- lệnh giải thể cuối cùng theo [Tiểu lõi 12-C §9 Giải thể](subcore_12.030_consequence_orders_dissolution.md#9-dissolution), gồm lệnh kết thúc của diễn đàn đã vượt ngưỡng giải thể hay giải tán theo **CF-15.445 §6** (*Ngưỡng hiệu suất và cảnh báo*); hoặc
 - lệnh cho Hệ thống ngừng hoạt động theo [Tiểu lõi 12-C §11 Hệ thống theo Lệnh Hậu quả](subcore_12.030_consequence_orders_dissolution.md#11-systems-under-consequence-orders).
 
 **Khóa nhắm đến ai:**

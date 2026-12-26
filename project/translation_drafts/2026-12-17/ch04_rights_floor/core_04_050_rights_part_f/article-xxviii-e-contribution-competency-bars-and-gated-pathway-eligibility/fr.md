@@ -14,7 +14,7 @@
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation)
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)
 - [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
-- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Nineteen §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - [Subcore 10-B](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) · [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) · XXVIII-F
 
 </details>
@@ -43,7 +43,7 @@
 
 L’admissibilité à la participation ordinaire, aux fonctions de confiance, à la surveillance, au vote de gouvernance ou à la participation des parties prenantes repose sur des règles publiées et des preuves actuelles vérifiables, jamais sur la seule réputation, taille ou gloire passée. [§](definitions/community_and_fairness.md#defp-i10-ordinary-participation)
 
-- La participation ordinaire, y compris le vote de gouvernance, reste ouverte à qui satisfait aux règles publiées sans verrou actif. Les règles doivent suivre le Chapitre Dix, rester auditables en continu et évoluer avec les preuves actuelles. [§6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- La participation ordinaire, y compris le vote de gouvernance, reste ouverte à qui satisfait aux règles publiées sans verrou actif. Les règles doivent suivre le Chapitre Dix, rester auditables en continu et évoluer avec les preuves actuelles. [§6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - Les contributions vérifiées sont enregistrées séparément comme Nature de contribution exclusivement positive sur l’axe des contributions selon 10-B §4. Elles peuvent soutenir l’habilitation ou une fonction de confiance. Elles n’effacent, ne compensent, ne réduisent par moyenne ni ne remplacent un préjudice irrésolu. Leur rôle limité en réévaluation figure à XXVIII-F. [10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) [§](definitions/standing.md#defa34-contribution-nature) [§4.4](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) [XXVIII-F](#article-xxviii-f-violations-and-standing-locks)
 
 Certaines fonctions de confiance ou à risque exigent une compétence prouvée selon le Chapitre Onze §3.2. [§3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)

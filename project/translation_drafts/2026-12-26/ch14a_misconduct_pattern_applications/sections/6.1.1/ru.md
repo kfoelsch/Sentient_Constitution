@@ -1,5 +1,5 @@
 <!-- locale: ru -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
 <!-- canonical-section-sha256: 714f14826a11a42d93bf7e8b68791a66ad2422a7bbb9d811d084fb8e3083ec97 -->
 <!-- source-title: 6.1.1 Covered Acts -->
 <!-- source-anchor: #611-covered-acts -->

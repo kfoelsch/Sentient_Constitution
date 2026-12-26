@@ -1,6 +1,6 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
-<!-- canonical-section-sha256: 2123d15a0fa343832e1f4a3f4ddd205a449fccf44818ed5048145dc6fe626621 -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
+<!-- canonical-section-sha256: fb420f450a67379957eec486b1ab53157a083e696a293195de1369bd4d172cd5 -->
 <!-- source-title: 5. Remediation Readiness Factors -->
 <!-- source-anchor: #5-remediation-readiness-factors -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -37,7 +37,7 @@
     - neden bulgusu kuruma uzanan her sistem için hesap veriyor ([Alt çekirdek 9-F §4.5 Sistem Sertifikasyonlarından Yayılma](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications)).
 - **Kapasite:** [Alt öz 8-D §4.3.2 Kapasite](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity) kapsamındaki etkenlere ek olarak forumlar şunlara bakar:
   - harekete geçmesi gereken makamların bunu yapmaya yetkisi olup olmadığı (**CI-6.205 §3** (*Yetki zinciri ve yetki devri kontrolleri*));
-  - Kurumun bu iş için fonu, personeli ve halefiyet planı olup olmadığı (**CI-20.205 §1** (*Ortak personel ve yeterlilik gerekliliği*); **CI-19.210** (*Telafi sistemleri ve kurumsal giderim kapasitesi*)); ve
+  - Kurumun bu iş için fonu, personeli ve halefiyet planı olup olmadığı (**CI-19.205 §1** (*Ortak personel ve yeterlilik gerekliliği*); **CI-18.210** (*Telafi sistemleri ve kurumsal giderim kapasitesi*)); ve
   - bağımsız bir doğrulama makamının, gerçekten kendisine verilen erişim ve süre içinde düzeltmeyi sınayıp sınayamayacağı ([Alt öz 8-D §4.3.2 Kapasite](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity), *Doğrulanabilirlik*). Kimsenin doğrulayamadığı bir düzeltme kapasite değildir.
 - **Tek Sistem:** Tam olarak bir Sistem işleten Kurum, tek Sistem değerlendirmesinde tek hazırlık denetiminden geçer. [Alt öz 9-D §4.4 Denial and Revocation for an Kurum](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution) uyarınca hazırlık denetimi, ret gerekçelerini Sistem ve Kurum için ayrı ayrı belirtir.
 

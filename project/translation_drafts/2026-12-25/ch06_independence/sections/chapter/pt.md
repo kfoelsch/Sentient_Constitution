@@ -16,7 +16,7 @@
 > - A fonte de princípios exige preservar a independência funcional e remete à arquitetura de assentos aqui. [2 §17.3](core_02.050_governance_incentive_application.md#173-separation-of-duties)
 > - Define a alocação institucional no Mapa de Funções da Carta, mínimos de pessoal, nove tipos de assentos, composição de órgãos delegados e separação de investigações. [6-A](subcore_06.010_constitutional_lanes.md#subcore-6-a-seats-and-functional-separation)
 > - Os textos de implementação alocam e operacionalizam os assentos. Podem ser mais rigorosos e acrescentar tipos limitados de autoridade especial sem restringir este capítulo. [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) · [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries)
-> - O Capítulo Oito aplica a exigência à certificação de sistemas e instituições, 10-B aos registros de legitimidade e o Capítulo Dezesseis e o texto de fóruns ao processo de fórum. Podem acrescentar garantias específicas sem substituto mais fraco. [10-B §7.1](subcore_10.020_standing_assessment.md#71-separation-of-duties) · [corpus_forum.md](corpus_forum.md)
+> - O Capítulo Oito aplica a exigência à certificação de sistemas e instituições, 10-B aos registros de legitimidade e o Capítulo Quinze e o texto de fóruns ao processo de fórum. Podem acrescentar garantias específicas sem substituto mais fraco. [10-B §7.1](subcore_10.020_standing_assessment.md#71-separation-of-duties) · [corpus_forum.md](corpus_forum.md)
 >
 > Ordem de leitura: [§1](#1-purpose-role-and-scope) → [§2](#2-why-the-jobs-are-separated) → [§3](#3-four-seat-constitutional-requirement) → [§4](#4-independence-conflict-and-control-lines) → [§5](#5-wrong-seat-routing) → [§6](#6-published-placement-vacancy-and-substitution) → [§7](#7-proportional-scaling-and-merged-hosting) → [§8](#8-emergency-and-urgent-action) → [§9](#9-act-records-and-attributable-handoffs) → [§10](#10-relationship-to-later-processes)
 
@@ -44,8 +44,8 @@
 - Consequências:
   - [8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation);
   - [10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
-  - [16](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases);
-  - [20](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship);
+  - [16](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases);
+  - [20](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship);
 - Ler com:
   - [2 §19.3](core_02.050_governance_incentive_application.md#193-misalignment-detection);
   - [Ação Atribuível](definitions/accountability_and_redress.md#defa-s12-attributable-action);

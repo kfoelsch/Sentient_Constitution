@@ -1,6 +1,6 @@
 <!-- locale: mr -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: c3735f6e9c01e31aa3814699c1db32410191bbd703b5e4d8cffbf72891f17d8b -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: ea1258bd9591508b3409c89b64d2fdc392fea7d78d8a995a6dd74bb6f78309fc -->
 <!-- source-title: 6.3 Forum Recusal Failure and Biased Panel Participation -->
 <!-- source-anchor: #63-forum-recusal-failure-and-biased-panel-participation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,8 +15,8 @@
   - [बारावे प्रकरण §4.5](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*मंच खुलासा वगळणे व माघार प्रक्रियेवरील परिणाम*);
   - [अनुच्छेद XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*ताबा प्रतिबंधक रचना*), सर्वसाधारण किमान पातळी;
   - [अनुच्छेद XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*घटनात्मक मंचाची माघार व अंमलबजावणी मार्गनिर्देशन*), जी ती किमान पातळी लागू करते;
-  - **CF-16.410** (*मंडळ गठन, खुलासा, माघार व कायदेशीर न्यायपीठ रचना*).
-- मंच मार्गनिर्देशन: [सोळावे प्रकरण §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) (*अखंडतेचे पूर्वनिर्धारित नेतृत्व*); [सोळावे प्रकरण §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (16.000 §6) (*मंचांदरम्यान स्वन्यायप्रतिबंध नियम*).
+  - **CF-15.410** (*मंडळ गठन, खुलासा, माघार व कायदेशीर न्यायपीठ रचना*).
+- मंच मार्गनिर्देशन: [पंधरावे प्रकरण §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) (*अखंडतेचे पूर्वनिर्धारित नेतृत्व*); [पंधरावे प्रकरण §6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (15.000 §6) (*मंचांदरम्यान स्वन्यायप्रतिबंध नियम*).
 - सोबत वाचा:
   - [प्रक्रियात्मक न्याय्यता](definitions/community_and_fairness.md#defp-s31-procedural-fairness),
   - [आव्हानक्षमता](definitions/accountability_and_redress.md#defa-s17-contestability),

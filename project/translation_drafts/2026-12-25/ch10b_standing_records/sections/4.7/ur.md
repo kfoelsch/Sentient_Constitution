@@ -1,6 +1,6 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 80f882366e7af8e54a02dc214412e200f01d8361a2a23592b048faf02b530c82 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: a9141b548310f3d3a1717c259f5b89dfd87f1df34169f0b35e520f1e18589fdf -->
 <!-- source-title: 4.7 Forum Boundary -->
 <!-- source-anchor: #47-forum-boundary -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -14,14 +14,14 @@
 
 یہ حصہ ایک سوال کا اختیار رکھتا ہے کہ فورم کا کام حیثیتی ریکارڈ تک کیسے پہنچتا ہے۔ دوسرے مراحل یہاں نامزد اختیارات کے ہیں اور ترتیب یہ ہے:
 
-1. تنازع دائر ہوتا ہے اور فورم **فورم مقدمے کا ریکارڈ** رکھتا ہے جو حیثیتی ریکارڈ نہیں۔ اختیار [سولہواں باب §5 فورم مقدمات: اندراج، نشستیں، ریکارڈ اور اعتراضات](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) کا ہے، [§4.7.1 فورم مقدمے کا ریکارڈ](#471-forum-case-record) بھی دیکھیں۔
+1. تنازع دائر ہوتا ہے اور فورم **فورم مقدمے کا ریکارڈ** رکھتا ہے جو حیثیتی ریکارڈ نہیں۔ اختیار [سولہواں باب §5 فورم مقدمات: اندراج، نشستیں، ریکارڈ اور اعتراضات](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) کا ہے، [§4.7.1 فورم مقدمے کا ریکارڈ](#471-forum-case-record) بھی دیکھیں۔
 2. فورم [ذیلی ابواب 3-A تا 3-C](subcore_03.010_definition_structure.md) کے تحت حقائق کی تصدیق کرتا ہے۔
 3. تصدیق شدہ نتائج تصدیق شدہ ان پٹ کے دروازے سے گزرتے ہیں۔ اختیار [§4.5 تصدیق شدہ ان پٹ کا دروازہ](#45-verified-input-gate) ہے۔
 4. نامزد ریکارڈ کھولنے کا اختیار، جو فورم بھی ہو سکتا ہے، ریکارڈ کھولتا، تازہ یا درست کرتا یا اعتراض پر غلط ریکارڈ الگ رکھتا ہے۔ [§6.1 ریکارڈ کے کم از کم مندرجات](#61-minimum-record-contents) ریکارڈ کے مندرجات اور [§7 ریکارڈ کی تحویل اور کھولنے کا اختیار](#7-record-custody-and-opening-authority) عمل کے اختیار کو طے کرتا ہے۔
 5. حیثیتی ریکارڈ صرف تصدیق شدہ حقائق رکھتا ہے اور سوال ۲ بعد میں انہیں ناپتا ہے۔ اختیارات [§4.6 مراحل کی حد](#46-stage-boundary) اور [ذیلی باب 10-D §3 سوال ۲ — کتنا اچھا یا برا تھا؟](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it) ہیں۔
 6. حیثیتی اثر اگر ہو تو [ذیلی باب 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) کے تحت آتا ہے جسے حیثیتی اثرات کا اختیار ہے۔
 
-[سولہواں باب](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) کے تحت فورم خاندان مخصوص تنازعات کے حیثیتی عمل سے گزرنے کی **نگرانی** کرتے ہیں۔ [سترھواں باب §5 بروقت حل، اہمیت کے درجے اور تاخیر مخالف نظم](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) اور [آرٹیکل XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*بروقت حل اور تاخیر مخالف کم از کم حد*) کے تحت فورم یہ فراہم کرتے ہیں:
+[سولہواں باب](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) کے تحت فورم خاندان مخصوص تنازعات کے حیثیتی عمل سے گزرنے کی **نگرانی** کرتے ہیں۔ [سترھواں باب §5 بروقت حل، اہمیت کے درجے اور تاخیر مخالف نظم](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) اور [آرٹیکل XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*بروقت حل اور تاخیر مخالف کم از کم حد*) کے تحت فورم یہ فراہم کرتے ہیں:
 
 - **اعتراض اور جائزہ:**
   - قابل رسائی اعتراض؛

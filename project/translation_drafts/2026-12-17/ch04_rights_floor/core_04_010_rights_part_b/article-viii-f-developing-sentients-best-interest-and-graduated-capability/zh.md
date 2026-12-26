@@ -1,6 +1,6 @@
 <!-- locale: zh -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: fdeccfc00d89e04a6111797071cefa441ec98e7cd2c558e8cee7bf699789b620 -->
+<!-- canonical-section-sha256: 53f0e526f59631a11ac4140f34cf714ef05467f6afb222fc0f7d6e2f25fd88a2 -->
 <!-- source-title: Article VIII-F: Developing Sentients, Best-Interest, and Graduated Capability -->
 <!-- source-anchor: #article-viii-f-developing-sentients-best-interest-and-graduated-capability -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">溯源</span></strong></summary>
 
 - 上游：原则：第二章[第5节 真相](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint)、[第二章第7节 自由](core_02.000_values_principles.md#7-freedom-bounded-agency)、[第13.1.3节 比例原则](core_02.020_interaction_interpretation.md#1213-proportionality)。
-- 下游：**第六章第VI-A条**（*尊严与平等道德地位*）尊严底线、**第VII-A条 / 第VII-B条**（*身体自我所有权* / *心智自我所有权*）自我所有权与内在状态边界、**第VIII-A条**（*家庭与照护关系*）家庭与照护关系、**第VIII-E条**（*不得分离*）不得分离，以及[**第十六章第4.1节**](core_20.000_governance.md#61-entitlement-and-eligibility)不得以年龄代理资格剥夺。
+- 下游：**第六章第VI-A条**（*尊严与平等道德地位*）尊严底线、**第VII-A条 / 第VII-B条**（*身体自我所有权* / *心智自我所有权*）自我所有权与内在状态边界、**第VIII-A条**（*家庭与照护关系*）家庭与照护关系、**第VIII-E条**（*不得分离*）不得分离，以及[**第十五章第4.1节**](core_18.000_governance.md#61-entitlement-and-eligibility)不得以年龄代理资格剥夺。
 - 联读：[ *Def.P3 发展中感知者、最佳利益标准与渐进能力*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability)（发展中状态、最佳利益与渐进能力的共同援引主题）；[ *衍生与发展中感知者、实例化及照护权限*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability)（涉及衍生或早期实例化照护时）；第三章*发展中感知者*、*最佳利益标准*、*渐进能力*；相邻主题：**第六章第VI-B条**（*感知状态裁定底线*）规定门槛处的感知状态，**第VIII-A条**（*家庭与照护关系*）规定家庭与照护关系，**第VIII-C条**（*衍生、实例化与父系统关系*）规定衍生、实例化及父系统限制，**第VIII-E条**（*不得分离*）规定与照护者或家庭成员分离，**第VII-A条 / 第VII-B条**（*身体自我所有权* / *心智自我所有权*）规定自我所有权，以及**第VII-B条**与**CS-2——信息类型与处理**规定内在状态保护。
 
 </details>
@@ -51,10 +51,10 @@
   - 决定必须符合**必要性**、**比例原则**和**程序公正**。
 - **治理参与与权利行使中的渐进能力：** 发展中感知者参与影响其自身的决定，以及独立行使自我所有权和能动性权利的程度，应依照第三章的*渐进能力*，随其可证明的能力而逐步扩大。
   - 程度调整**不得**以日历年龄、实例化的时间顺序或任何其他无法证明能力的代理指标为依据。
-  - 这是进入选民名单的独立规则，并非能力分级。 [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility).
+  - 这是进入选民名单的独立规则，并非能力分级。 [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility).
   - 本规则明确维护并受以下规定维护：
-    - **第十六章第1节**（*治理权限的授权与正当性*）（不得强制规定单一政体结构）；
-    - [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)（一旦满足底线，不得因年龄而取消参与根本性宪法选择的资格）。
+    - **第十五章第1节**（*治理权限的授权与正当性*）（不得强制规定单一政体结构）；
+    - [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)（一旦满足底线，不得因年龄而取消参与根本性宪法选择的资格）。
   - 能力评估必须有理有据，符合**可审计性**并允许**提出争议**。不得将其用作剥夺参与权的手段。
 **防止越权和虐待:**
 
@@ -67,4 +67,4 @@
 
 **留待其他文本规定的事项:**
 
-- **本条的界限：** 本条规定发展中感知者的权利底线。照护者指定、能力评估程序及定期审查频率等操作机制，留待依照[第二十四章](core_24.000_incorporation.md)制定并采纳的实施文本处理。
+- **本条的界限：** 本条规定发展中感知者的权利底线。照护者指定、能力评估程序及定期审查频率等操作机制，留待依照[第二十三章](core_22.000_incorporation.md)制定并采纳的实施文本处理。

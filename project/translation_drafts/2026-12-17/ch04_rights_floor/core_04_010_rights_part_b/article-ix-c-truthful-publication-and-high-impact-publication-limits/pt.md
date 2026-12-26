@@ -1,6 +1,6 @@
 <!-- locale: pt -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: d5cfde52f38b965dcc8b763d05e7907dd09dc92eaa504c60d3e7956205a5f41f -->
+<!-- canonical-section-sha256: 5946325f28bfe1fecc1469f28735cf75faa39d371f16851b54c48cccf11ebbc9 -->
 <!-- source-title: Article IX-C: Truthful Publication and High-Impact Publication Limits -->
 <!-- source-anchor: #article-ix-c-truthful-publication-and-high-impact-publication-limits -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,7 +34,7 @@ Este Artigo estabelece a liberdade de publicar de boa-fé e seus limites:
   - A publicação deve satisfazer os requisitos de *[Boa-fé](definitions/truth_and_publication.md#defa-i4-good-faith)* do **Capítulo Três**.
   - A **imagem** reconhecidamente identificável — inclusive voz e representação sintética atribuída de modo plausível — continua sujeita às regras padrão do **Artigo IX-A** (*Autopropriedade da Imagem e da Reputação*) e à exceção para **relatos factuais** prevista ali.
   - O exercício dessa liberdade deve preservar a integridade epistêmica, inclusive por meio da representação precisa de incertezas, limitações e contexto.
-  - Deve permanecer em conformidade com as expectativas de transparência e integridade do texto de implementação adotado, incorporado por meio do [Capítulo Vinte e Quatro](core_24.000_incorporation.md).
+  - Deve permanecer em conformidade com as expectativas de transparência e integridade do texto de implementação adotado, incorporado por meio do [Capítulo Vinte e três](core_22.000_incorporation.md).
   - Sentientes podem compartilhar observações, provas e interpretações de boa-fé que não apresentem estados internos inferidos como fatos.
 - **Limites (agrupados):** A publicação fora desta liberdade está sujeita aos limites de [Publicação e comunicação de alto impacto](definitions/truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · Verdade e integridade epistêmica).
   - veracidade e imprudência;

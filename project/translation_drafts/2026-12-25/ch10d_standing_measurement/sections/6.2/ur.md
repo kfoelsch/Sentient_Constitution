@@ -1,5 +1,5 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: ea0ca0b79dfa47394eda875aa282c7e9e457e98ac85f36c69b6e38b8ea17ac8c -->
+<!-- source-file-sha256: b490b6dd860c73c0e127655e13b1c8c8f4dbb6d538b1011ab719b62659459dac -->
 <!-- canonical-section-sha256: 26e3584ccd5854f8e42794eed4ef2fbcd226462ad49832a4bb8807e6068a79e8 -->
 <!-- source-title: 6.2 Shared Impact-Scaling Rules -->
 <!-- source-anchor: #62-shared-impact-scaling-rules -->

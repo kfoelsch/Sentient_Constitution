@@ -34,7 +34,7 @@ A conscrição, os desdobramentos emergenciais de força e a responsabilidade pe
   - A coerção não pode depender de características protegidas ou seus indicadores materiais.
   - A objeção de consciência, a visão de mundo comparável e a recusa de consciência são protegidas conforme o artigo XI-A (*Liberdade de consciência, religião e visão de mundo comparável*).
   - A coerção por classe de substrato, como atribuir seres sintéticos a funções de combate apenas por essa classe, viola a não exclusão por senciência.
-- **Normalização sob rótulo de emergência:** enquadramentos emergenciais que normalizam de fato a força aberta violam o capítulo 17 §5.1 (*Medidas emergenciais e ônus da continuidade*) e a disposição de autorização e proporcionalidade do artigo XXVI-A (*Uso da força, conflito armado e limites do poder militar*). Exemplos
+- **Normalização sob rótulo de emergência:** enquadramentos emergenciais que normalizam de fato a força aberta violam o capítulo 16 §5.1 (*Medidas emergenciais e ônus da continuidade*) e a disposição de autorização e proporcionalidade do artigo XXVI-A (*Uso da força, conflito armado e limites do poder militar*). Exemplos
   - extensão indefinida;
   - reautorização rotineira sem revisão substantiva;
   - ampliação a condutas não emergenciais.

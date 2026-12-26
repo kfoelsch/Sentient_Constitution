@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 855b9613b6f972c34ef0707fe27387015586b224599c5fe9bada8efdc3d0b25a -->
+<!-- canonical-section-sha256: cd946dd5998dc7346552bf02826cb474261e632790b896e7783f680a31c488ed -->
 <!-- source-title: Article X-C: Stakeholder Role and Participation Rights -->
 <!-- source-anchor: #article-x-c-stakeholder-role-and-participation-rights -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -47,6 +47,6 @@
   - Một khóa quyền bỏ phiếu quản trị theo **Điều X-B** (*Tham gia quản trị và Quyền bỏ phiếu*) tự nó không hạn chế tiếng nói của bên liên quan. Việc đình chỉ hoặc giới hạn sự tham gia của bên liên quan cần có khóa **tư cách tham gia của bên liên quan** — chẳng hạn **Khóa Tư cách tham gia của Bên liên quan** tại [12 §4.5](core_12.000_violation_consequences.md#45-special-locks), khi các điều kiện được đáp ứng.
 - **Kiểm toán độc lập và quyền phản đối:** Năng lực hành động, tình trạng và quyền tham gia của bên liên quan không được chỉ do chính các hệ thống chịu sự điều chỉnh xác định hoặc hạn chế. Các quyền này vẫn chịu sự kiểm toán và phản đối độc lập theo văn bản triển khai đã được thông qua.
 - **Phản đối việc loại trừ:** Cơ chế phản đối việc loại trừ hoặc giảm trọng số tuân theo các **trung tâm diễn giải** ở phần mở đầu chương này — phản đối và khắc phục; kiểm toán và xác minh — cùng với văn bản triển khai đã được thông qua.
-  - Việc phối hợp thực hiện giữa các lĩnh vực được đưa vào qua [Chương Hai mươi bốn](core_24.000_incorporation.md) của Hiến pháp Hữu thể có cảm nhận, gồm.
-    - **CJS-24.110 §3** (Tính toàn vẹn của niềm tin giữa các triển khai (mô hình vận hành chung));
+  - Việc phối hợp thực hiện giữa các lĩnh vực được đưa vào qua [Chương Hai mươi ba](core_22.000_incorporation.md) của Hiến pháp Hữu thể có cảm nhận, gồm.
+    - **CJS-23.110 §3** (Tính toàn vẹn của niềm tin giữa các triển khai (mô hình vận hành chung));
     - [CJS-3.105 Thư viện cụm vận hành](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) → [CJS-3.135 Hoạt động tích hợp liên tuyến](corpus_joint_structure/cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23).

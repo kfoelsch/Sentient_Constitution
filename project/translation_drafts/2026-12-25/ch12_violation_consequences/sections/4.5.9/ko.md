@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: adca0d876c2ce84575a9e411b08130553e00aeecc761c97186b3814d6b0edb56 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: e8d2ee7292fc4cea95382a56ec08ee98e9460c166f3513efa126ce7c8ff28d4f -->
 <!-- source-title: 4.5.9 Risk Authority Standing Lock -->
 <!-- source-anchor: #459-risk-authority-standing-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,7 +25,7 @@
 
 **기간과 제외 범위:**
 
-- **기간:** 잘못 관리한 위험에 비례하며 위험을 담은 것의 분류에 따라 정한다. [제17장 §5 적시 해결, 중대성 등급과 지연 방지 규율](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)의 인증 간격 다섯 배를 분류 역순으로 적용하므로 A급 위험에는 가장 긴 P급 간격 다섯 개가 적용된다. 심각성, 범위, 길이에 따라 두 배까지, 비가역 피해에는 최소 C급 기간이며 통지 후 지속되면 두 배다.
+- **기간:** 잘못 관리한 위험에 비례하며 위험을 담은 것의 분류에 따라 정한다. [제16장 §5 적시 해결, 중대성 등급과 지연 방지 규율](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)의 인증 간격 다섯 배를 분류 역순으로 적용하므로 A급 위험에는 가장 긴 P급 간격 다섯 개가 적용된다. 심각성, 범위, 길이에 따라 두 배까지, 비가역 피해에는 최소 C급 기간이며 통지 후 지속되면 두 배다.
 - **조기 완화:** 기본 기간 절반이 지나면 독립 판단으로 제한 직위를 단계적으로 열 수 있다. 통지 후 실패가 계속된 경우는 불가하다.
 - **해제:** 기간 후 구제 개설, 원인 시정, 축소 규모에서 적절한 위험 관리 검증, 실질 위험 감소의 독립 판단을 거쳐 분야별로 단계적으로 한다. 시간만으로는 안 된다.
 - **적용 안 됨:** 정직한 오류, 제공되지 않은 역량, 공개·동의되고 주의 깊게 관리된 위험, 기질이나 신념, 거부 권한 없이 선택을 실행함, 위험 제기.

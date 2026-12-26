@@ -1,6 +1,6 @@
 <!-- locale: tr -->
 <!-- source-file-sha256: 65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc -->
-<!-- canonical-section-sha256: 86cea456977b81d439c3d8b328e3e5fc3d1fb8c036b2fafd1c45370a93261155 -->
+<!-- canonical-section-sha256: eb6990d4f4e08a0528b30e75aafb519c65edc60fe06ccd71c192e851966e1b70 -->
 <!-- source-title: Article I-A: Environmental Preconditions and Ecological Integrity -->
 <!-- source-anchor: #article-i-a-environmental-preconditions-and-ecological-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -42,7 +42,7 @@ Bu Madde, ekosistem bütünlüğünden tartışmalı duyarlı yaşama kadar çev
 - **Önkoşullar, bütünlük ve sürdürülebilirlik:** Üçüncü Bölümdeki **Çevresel önkoşullar**, **Ekolojik bütünlük** ve **Sürdürülebilirlik** bu Madde altında işlemseldir.
   - Yaşamı destekleyen doğal sistemler kendi süreklilik ve bütünlük çıkarlarını tutar. O çıkarlar algılayan çıkarlarının yanında yorumu bilgilendirir (hava, su, toprak, iklim, biyolojik çeşitlilik).
   - Bu Maddeyi ihlal eden maddi zarar — **Çevresel önkoşullar**, **Ekolojik bütünlük** ve **Sürdürülebilirlik** altında yargılanır — uyumsuzdur.
-  - Benimseyenin [benimseme aracı](core_22.000_amendment_ratification.md#122-adoption-document)nda ya da benimseme kapsamındaki içerilmiş uygulama metninde adlandırılmış çevresel gerekleri ihlal eden zarar da uyumsuzdur.
+  - Benimseyenin [benimseme aracı](core_20.000_amendment_ratification.md#122-adoption-document)nda ya da benimseme kapsamındaki içerilmiş uygulama metninde adlandırılmış çevresel gerekleri ihlal eden zarar da uyumsuzdur.
 
 **Canlılar:**
 

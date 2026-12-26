@@ -7,7 +7,7 @@ Brouillon de traduction assistée par IA, non révisé. Source anglaise `definit
 <details>
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
-- Responsable canonique : [Chapitre dix-sept §5 Résolution en temps utile, niveaux de matérialité et discipline contre les retards](../../../../../../../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*résolution en temps utile, niveaux de matérialité et discipline contre les retards*) ; les chiffres figurent dans le [Sous-core 17-B §3 Objectifs par étape et limites maximales](../../../../../../../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds).
+- Responsable canonique : [Chapitre seize §5 Résolution en temps utile, niveaux de matérialité et discipline contre les retards](../../../../../../../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*résolution en temps utile, niveaux de matérialité et discipline contre les retards*) ; les chiffres figurent dans le [Sous-core 16-B §3 Objectifs par étape et limites maximales](../../../../../../../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds).
 - Composante du groupe : aucune.
 - À lire avec :
   - [Matérialité](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality),
@@ -27,9 +27,9 @@ Brouillon de traduction assistée par IA, non révisé. Source anglaise `definit
     - **Ne constitue pas une défense :** Le niveau d’une affaire de certification est présumé correspondre à sa classe.
   - **Hors du champ :**
     - la classe du Système ou de l’Institution elle-même, qui a son propre emplacement ; ou
-    - les chiffres propres à chaque niveau, énoncés dans le [Sous-core 17-B §3 Objectifs par étape et limites maximales](../../../../../../../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) — ils relèvent de leurs propres emplacements, et non de cette entrée.
+    - les chiffres propres à chaque niveau, énoncés dans le [Sous-core 16-B §3 Objectifs par étape et limites maximales](../../../../../../../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) — ils relèvent de leurs propres emplacements, et non de cette entrée.
   - **Dépend de :** [Matérialité](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
-  - Les niveaux sont énoncés dans le [Chapitre dix-sept §5 Résolution en temps utile, niveaux de matérialité et discipline contre les retards](../../../../../../../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) ; cette entrée définit uniquement le sens du Chapitre Trois.
+  - Les niveaux sont énoncés dans le [Chapitre seize §5 Résolution en temps utile, niveaux de matérialité et discipline contre les retards](../../../../../../../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) ; cette entrée définit uniquement le sens du Chapitre Trois.
 <a id="materiality-tier-a"></a>
 - **Mesure et évaluation**
   - **Mesure principale :** [Famille de mesure de la continuité](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Les êtres sensibles et les systèmes peuvent-ils durer — sur le plan écologique, de manière fiable et malgré les défaillances ?*

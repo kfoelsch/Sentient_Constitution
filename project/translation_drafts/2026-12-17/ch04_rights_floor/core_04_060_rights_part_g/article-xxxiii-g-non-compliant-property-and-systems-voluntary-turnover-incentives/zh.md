@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 8107d879e454c9a6626b47dab274e0c04454026281bb43e46ced0b9c65d0da02 -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
+<!-- canonical-section-sha256: 2f794a79d4997b966e0697655d19b4e5284a7440bad4db5d6b31d108e933c945 -->
 <!-- source-title: Article XXXIII-G: Non-Compliant Property and Systems; Voluntary Turnover Incentives -->
 <!-- source-anchor: #article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -42,7 +42,7 @@
 
 - 遵循限制最少、有期限且可复审的约束原则，并能证明必要性与比例性；
 - 随措施一并提供通知和说明理由；若延期确属严格必要，则须在恢复质疑的期限内补回通知和理由（章 17§5），并提供切实可行的质疑渠道；
-- 依据VI-C条、V-B条和实质公平，防止**歧视性**、**借口性**或**选择性**执法。 · [限制最少、限时且可审查的约束原则](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) · [17 §5 及时解决](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) · [实质公平](definitions/community_and_fairness.md#defp-s35-substantive-fairness)
+- 依据VI-C条、V-B条和实质公平，防止**歧视性**、**借口性**或**选择性**执法。 · [限制最少、限时且可审查的约束原则](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) · [17 §5 及时解决](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) · [实质公平](definitions/community_and_fairness.md#defp-s35-substantive-fairness)
 
 剥夺或限制的主要效果若超出补救、返还、保全或前瞻性保护的范围，即触发XXIX-B条（“限制底线”）。
 

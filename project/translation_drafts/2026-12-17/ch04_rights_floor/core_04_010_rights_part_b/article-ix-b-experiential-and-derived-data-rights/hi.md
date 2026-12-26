@@ -1,6 +1,6 @@
 <!-- locale: hi -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 7f7c20e3d0ef7347849c5a797811d961187430a08048ea6ee704963ee5717fcd -->
+<!-- canonical-section-sha256: d168860d4e8d4a537b5b61ee8adf25f4e628a2ed47763e4dd818d7cba28af713 -->
 <!-- source-title: Article IX-B: Experiential and Derived Data Rights -->
 <!-- source-anchor: #article-ix-b-experiential-and-derived-data-rights -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -59,4 +59,4 @@
 - **[डेटा के प्रकार](subcore_04.010_data_types.md#subcore-4-a-data-types) / [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*सूचना के प्रकार और प्रबंधन*)** की डेटा-वर्गीकरण आवश्यकताएँ;
 - आनुपातिकता (**अध्याय एक**, *संवैधानिक संघर्ष-समाधान प्रक्रिया*; तथा अपनाया गया शासन-कार्यान्वयन);
 - जहाँ डेटा सूचना-जगत में जाता है, वहाँ **अनुच्छेद IX-C** (*सत्यनिष्ठ प्रकाशन और उच्च-प्रभाव प्रकाशन की सीमाएँ*) के प्रकाशन-सत्यनिष्ठा, श्रेय-निर्धारण और संदर्भ-संरक्षण के दायित्व;
-- दत्तक कार्यान्वयन पाठ और [चौबीसवाँ अध्याय](core_24.000_incorporation.md) के समावेशन नियमों में लेखापरीक्षण-योग्यता तथा जवाबदेही की सीमाएँ। 
+- दत्तक कार्यान्वयन पाठ और [चौबीसवाँ अध्याय](core_22.000_incorporation.md) के समावेशन नियमों में लेखापरीक्षण-योग्यता तथा जवाबदेही की सीमाएँ। 

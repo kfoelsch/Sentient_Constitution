@@ -19,15 +19,15 @@
 - **Ch 12:** [core_12.000_violation_consequences.md](core_12.000_violation_consequences.md)
 - **Ch 13:** [core_13.000_final_effect_restoration_enforcement.md](core_13.000_final_effect_restoration_enforcement.md)
 - **Ch 14:** [core_14.000_misconduct_designation.md](core_14.000_misconduct_designation.md)
-- **Ch 16:** [core_16.000_forum.md](core_16.000_forum.md)
-- **Ch 17:** [core_17.000_forum_families_escalation_timeliness_support.md](core_17.000_forum_families_escalation_timeliness_support.md)
-- **Ch 18:** [core_18.000_assemblies.md](core_18.000_assemblies.md)
-- **Ch 19:** [core_19.000_enforcement.md](core_19.000_enforcement.md)
-- **Ch 20:** [core_20.000_governance.md](core_20.000_governance.md)
-- **Ch 21:** [core_21.000_non_regression.md](core_21.000_non_regression.md)
-- **Ch 22:** [core_22.000_amendment_ratification.md](core_22.000_amendment_ratification.md)
-- **Ch 23:** [core_23.000_expansion_supremacy.md](core_23.000_expansion_supremacy.md)
-- **Ch 24:** [core_24.000_incorporation.md](core_24.000_incorporation.md)
+- **Ch 16:** [core_15.000_forum.md](core_15.000_forum.md)
+- **Ch 17:** [core_16.000_forum_families_escalation_timeliness_support.md](core_16.000_forum_families_escalation_timeliness_support.md)
+- **Ch 18:** [core_17.000_assemblies.md](core_17.000_assemblies.md)
+- **Ch 19:** [core_18.000_enforcement.md](core_18.000_enforcement.md)
+- **Ch 20:** [core_19.000_governance.md](core_19.000_governance.md)
+- **Ch 21:** [core_20.000_non_regression.md](core_20.000_non_regression.md)
+- **Ch 22:** [core_21.000_amendment_ratification.md](core_21.000_amendment_ratification.md)
+- **Ch 23:** [core_22.000_expansion_supremacy.md](core_22.000_expansion_supremacy.md)
+- **Ch 24:** [core_23.000_incorporation.md](core_23.000_incorporation.md)
 
 ## Open Backlog
 
@@ -40,7 +40,7 @@
 
 Decided by the custodian and entered 2026-12-23 (2194th move): testing before an AI system gets any power to act, reliability evidence for high-harm roles, no forced inspection of a mind, no change to a recognized mind without consent, review before large-scale creation, no instilled loyalty, and a second vote after fast growth.
 
-- [ ] Test the default figures before the announcement (both sets are adopter-tunable): 1% of the electorate and ten sentients for large-scale creation ([Article VIII-D](core_04.010_rights_part_b.md#viii-d-review-before-large-scale-creation)), and 10% and one hundred sentients for the second vote ([Subcore 20-C §7.2 Second Vote after Fast Growth (Adopter-Tunable)](subcore_20.030_voting_entitlement.md#72-second-vote-after-fast-growth-adopter-tunable)). Try them on a small community and a very large one.
+- [ ] Test the default figures before the announcement (both sets are adopter-tunable): 1% of the electorate and ten sentients for large-scale creation ([Article VIII-D](core_04.010_rights_part_b.md#viii-d-review-before-large-scale-creation)), and 10% and one hundred sentients for the second vote ([Subcore 19-C §7.2 Second Vote after Fast Growth (Adopter-Tunable)](subcore_19.030_voting_entitlement.md#72-second-vote-after-fast-growth-adopter-tunable)). Try them on a small community and a very large one.
 
 ### Everyday reader improvements
 
@@ -54,7 +54,7 @@ These remain optional planning questions, not decisions. The prior notes are in 
 
 The crosswalk is complete within its stated frame: all 88 second-level Chapter Two/Chapter Six headings and all 50 third-level Chapter Two subsections are tagged. The remaining corpus is outside this principles-and-duties comparison; a broader inventory would be separate work. The 70 added tags remain provisional for independent human review. See the [crosswalk](project/PROCESS_SYSTEM_INSTITUTION_CROSSWALK.md).
 
-The custodian's process-ownership design directions for the supporting proposal are recorded in [the resolved-work archive](archive/TODO_RESOLVED_2026-11-02.md). Exact core placement, wording and scope, human editing, and whether CI-16.205 needs a companion change-record template remain open.
+The custodian's process-ownership design directions for the supporting proposal are recorded in [the resolved-work archive](archive/TODO_RESOLVED_2026-11-02.md). Exact core placement, wording and scope, human editing, and whether CI-15.205 needs a companion change-record template remain open.
 
 ### Project cleanup — open decisions (carried from the archived move log, 2026-11-15)
 
@@ -89,7 +89,7 @@ Items the custodian has set aside are in [project/SHELVED.md](project/SHELVED.md
 - **2026-11-19 archive runs (base commits `4c22ddff` and `86987dd`):** [archive/DOC_ARCHITECTURE_MOVES_664-764_ARCHIVED_2026-11-19.md](archive/DOC_ARCHITECTURE_MOVES_664-764_ARCHIVED_2026-11-19.md) (moves 664–764); three open items carried into the backlog in the second run.
 - **2026-11-18 archive run (base commit `026b4f96`):** [archive/DOC_ARCHITECTURE_MOVES_650-651_ARCHIVED_2026-11-18.md](archive/DOC_ARCHITECTURE_MOVES_650-651_ARCHIVED_2026-11-18.md) (moves 650–651), [archive/TODO_RESOLVED_2026-11-18.md](archive/TODO_RESOLVED_2026-11-18.md) (four TODO items complete); no MEMLOG entry was complete.
 - **2026-11-18 second archive run (base commit `3a89bdaf`):** [archive/DOC_ARCHITECTURE_MOVES_652-663_ARCHIVED_2026-11-18.md](archive/DOC_ARCHITECTURE_MOVES_652-663_ARCHIVED_2026-11-18.md) (moves 652–663), [archive/TODO_RESOLVED_2026-11-18.md](archive/TODO_RESOLVED_2026-11-18.md) (two more TODO items complete, second-run section); no MEMLOG entry was complete.
-- **2026-11-17 archive runs (base commits `7c20c972`, `e6ba6a3e`, `83044229`, `a79a82c3` and `00243dd9`):** [archive/DOC_ARCHITECTURE_MOVES_569-649_ARCHIVED_2026-11-17.md](archive/DOC_ARCHITECTURE_MOVES_569-649_ARCHIVED_2026-11-17.md) (moves 569–649; the numbers 588 and 589 are unused); [archive/TODO_RESOLVED_2026-11-17.md](archive/TODO_RESOLVED_2026-11-17.md) (nine completed TODO items: define IAC, the retaliation case, the Chapter Twenty verified-input wording, the Chapter Thirty and Thirty-One owner boxes, the measurement seeds, the Subcore 10-D §11 table, the Chapter Twenty catch-all, the corpus homes, and the definitions map). Open items from those entries are carried in the entries above and in the section *Carried from the archived move log, 2026-11-17 run (moves 608–649)*; moves 650 onward remain active.
+- **2026-11-17 archive runs (base commits `7c20c972`, `e6ba6a3e`, `83044229`, `a79a82c3` and `00243dd9`):** [archive/DOC_ARCHITECTURE_MOVES_569-649_ARCHIVED_2026-11-17.md](archive/DOC_ARCHITECTURE_MOVES_569-649_ARCHIVED_2026-11-17.md) (moves 569–649; the numbers 588 and 589 are unused); [archive/TODO_RESOLVED_2026-11-17.md](archive/TODO_RESOLVED_2026-11-17.md) (nine completed TODO items: define IAC, the retaliation case, the Chapter Nineteen verified-input wording, the Chapter Thirty and Thirty-One owner boxes, the measurement seeds, the Subcore 10-D §11 table, the Chapter Nineteen catch-all, the corpus homes, and the definitions map). Open items from those entries are carried in the entries above and in the section *Carried from the archived move log, 2026-11-17 run (moves 608–649)*; moves 650 onward remain active.
 - **2026-11-16 archive run, extended twice (base commits `77652691`, `e877bce6`, then `f343a6a0`):** [archive/DOC_ARCHITECTURE_MOVES_544-568_ARCHIVED_2026-11-16.md](archive/DOC_ARCHITECTURE_MOVES_544-568_ARCHIVED_2026-11-16.md) (moves 544–568); no TODO item was complete, so none moved. Open items from those entries are carried in the standing-records and cross-adopter entries above.
 - **2026-11-15 archive run, extended four times (base commits `ea06617f`, `1927b0f8`, `daac5100`, `08bb1c03`, then `d6df68b0`):** [archive/DOC_ARCHITECTURE_MOVES_504-543_ARCHIVED_2026-11-15.md](archive/DOC_ARCHITECTURE_MOVES_504-543_ARCHIVED_2026-11-15.md) (moves 504–543; three open items carried into the heading above, two owner-statement follow-ups added under *Chapter structure*, and two more under *Carried from the archived move log, second 2026-11-15 run*), and [archive/TODO_RESOLVED_2026-11-15.md](archive/TODO_RESOLVED_2026-11-15.md) (the completed entrenched-policy hesitation; its shelved reads are in [project/SHELVED.md](project/SHELVED.md))
 - **2026-11-14 second archive run (no TODO or MEMLOG item was complete):** [archive/TODO_SNAPSHOT_2026-11-14b.md](archive/TODO_SNAPSHOT_2026-11-14b.md), [archive/MEMLOG_SNAPSHOT_2026-11-14b.md](archive/MEMLOG_SNAPSHOT_2026-11-14b.md), [archive/DOC_ARCHITECTURE_MOVES_498-503_ARCHIVED_2026-11-14.md](archive/DOC_ARCHITECTURE_MOVES_498-503_ARCHIVED_2026-11-14.md) (moves 498–503)

@@ -72,7 +72,7 @@ The right is for a sentient who is authentically aligned with the stated purpose
   - [**Article XIII-C**](../core_04.020_rights_part_c.md#article-xiii-c-recertification-for-new-material-authority) (*Recertification for New Material Authority*): the recertification wait for new material authority; and
   - [**Article XIII-D**](../core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*): practice licenses or clearances for named acts.
 
-**Operational mechanics.** The implementation owners listed above govern operational mechanics under [Chapter Twenty-Four Incorporation Bridge](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) incorporation discipline, and none of them may narrow these floors:
+**Operational mechanics.** The implementation owners listed above govern operational mechanics under [Chapter Twenty-Three Incorporation Bridge](../core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge) incorporation discipline, and none of them may narrow these floors:
 
 - **Formation and scope:** registration, and [System Charter](systems_institutions_charters.md#defc-s911-system-charter) or [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter) adoption and chartered-scope limitation;
 - **Finance and liability:** fiscal treatment, liability frameworks, and securities regulation; and
@@ -477,7 +477,7 @@ The right is for a sentient who is authentically aligned with the stated purpose
         - *Consent boundary:* the assembly floor shields willing participants from outside interference, but never creates a right to enter or remain without consent under [Article XII-B](../core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*).
     - **Not a defense:** Calling a dominant digital platform or shared-compute hub "private property" does not excuse denial-by-proxy of civic gathering or dissent where sentients have no practical alternative.
   - **Out of scope:** this entry does not govern:
-    - detailed platform moderation or broadcast procedures left to [Chapter Twenty-Four Incorporation Bridge](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) implementation text; or
+    - detailed platform moderation or broadcast procedures left to [Chapter Twenty-Three Incorporation Bridge](../core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge) implementation text; or
     - commercial offers of goods or services governed under [Commercial Compliance](collective_choice_and_association.md#defp-s24-commercial-compliance).
 <a id="public-and-shared-spaces-a"></a>
 - **How to measure and assess**
@@ -741,7 +741,7 @@ The right is for a sentient who is authentically aligned with the stated purpose
   - **Boundary — restrictive consequences:**
     - **Right tool for gaming:** Verified corruption, capture, faking a stake, or coercive gaming of stake-weighted participation is answered with a **stakeholder-participation** lock (including a [Stakeholder-Participation Standing Lock](../core_12.000_violation_consequences.md#452-stakeholder-participation-standing-lock)) — not automatically with a general **governance-voting** lock.
     - **Limits say, not status:** That lock only reduces or pauses how much stake-weighted say someone gets; it never erases their status as a [Stakeholder](collective_choice_and_association.md#defp-s61-stakeholder).
-    - **Broader status changes go elsewhere:** Any verified anti-constitutional misconduct or standing ruling that lawfully changes someone's status runs through [Chapter Fourteen Anti-Constitutional Misconduct Designation](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) and [Chapter Sixteen Standards, Routing, and Forum Cases](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) — never through this weight definition alone.
+    - **Broader status changes go elsewhere:** Any verified anti-constitutional misconduct or standing ruling that lawfully changes someone's status runs through [Chapter Fourteen Anti-Constitutional Misconduct Designation](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) and [Chapter Fifteen Standards, Routing, and Forum Cases](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) — never through this weight definition alone.
   - **Out of scope:** this entry does not govern:
     - participation **weights** for [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice), where the political-equality floor applies to the entitled community; or
     - informal straw polls that do not set binding stakeholder weights.
@@ -779,7 +779,7 @@ The right is for a sentient who is authentically aligned with the stated purpose
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner floor: [Chapter Twenty §6.3](../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
+- Owner floor: [Chapter Nineteen §6.3](../core_19.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (19.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
 - Constitutional frame:
   - Layer: **Stakeholder System Participation (SSP)** — voice inside already-authorized systems, distinct from **Constitutional Contract Layer (CCL)** authorization.
   - Leg and aim: **Participation** leg and **Flourishing** aim (primary), integrative with **Accountability** procedural integrity, scaling with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
@@ -835,7 +835,7 @@ Where admission scope is met, this cluster is the place those rules live togethe
 It does not replace:
 
 - [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice);
-- equal-weight authorization rules under [Chapter Twenty §6.1 Entitlement and Eligibility](../core_20.000_governance.md#61-entitlement-and-eligibility); or
+- equal-weight authorization rules under [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility); or
 - emergency exception controls under [Emergency Pre-Deliberation Action (Binding Collective Choice)](safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice).
 
 When any of those stakeholder-choice questions is in play, read the cluster members together rather than treating one as enough on its own.
@@ -856,7 +856,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 - [Binding Stakeholder Choice — Decision-Resolution Requirements](collective_choice_and_association.md#binding-collective-choice-decision-resolution-process);
 - [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice);
 - [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](collective_choice_and_association.md#rights-collision-record-binding-stakeholder-choice);
-- [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
+- [Chapter Nineteen §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_19.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
 
 **Anti-bypass.** Compartments: deliberation, representation, weighting, record, and rights-collision. Checking one while the others fail is non-compliant; none of these counts as compliance on its own:
 
@@ -880,13 +880,13 @@ Read together with [Chapter Two §14.1.1 Anti-Segmentation Principle](../core_02
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner floor: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3).
+- Owner floor: [Chapter Nineteen §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_19.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (19.000 §6.3).
 - Cluster component: [Def.P2 Binding Stakeholder Choice](collective_choice_and_association.md#defp2-binding-stakeholder-choice).
 - Read with:
   - [Contestability](accountability_and_redress.md#defa-s17-contestability);
   - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency);
   - [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice);
-  - [Subcore 20-F §4 Decision-Resolution Requirements for Binding Stakeholder Choice](../subcore_20.060_binding_collective_choice.md#4-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - [Subcore 19-F §4 Decision-Resolution Requirements for Binding Stakeholder Choice](../subcore_19.060_binding_collective_choice.md#4-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 </details>
 
@@ -951,11 +951,11 @@ Read together with [Chapter Two §14.1.1 Anti-Segmentation Principle](../core_02
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner floor: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3).
+- Owner floor: [Chapter Nineteen §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_19.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (19.000 §6.3).
 - Cluster component: [Def.P2 Binding Stakeholder Choice](collective_choice_and_association.md#defp2-binding-stakeholder-choice).
 - Read with:
   - [Article XIV](../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*);
-  - [Chapter Twenty §6.1 Entitlement and Eligibility](../core_20.000_governance.md#61-entitlement-and-eligibility) (20.000 §6.1);
+  - [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility) (19.000 §6.1);
   - [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice);
   - [Stakeholder Weight](collective_choice_and_association.md#defp-s62-stakeholder-weight).
 
@@ -972,7 +972,7 @@ Read together with [Chapter Two §14.1.1 Anti-Segmentation Principle](../core_02
       - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency);
       - **standing**; or
       - similar factors.
-      These limits do **not** replace one-person-one-vote [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice) rules. Read [Preamble §3.2 governance-layer discipline](../core_00.000_preamble.md#32-governance-layers) to tell which set of rules applies ([Chapter Twenty §6.1 Entitlement and Eligibility](../core_20.000_governance.md#61-entitlement-and-eligibility)).
+      These limits do **not** replace one-person-one-vote [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice) rules. Read [Preamble §3.2 governance-layer discipline](../core_00.000_preamble.md#32-governance-layers) to tell which set of rules applies ([Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility)).
     - **Rule:** Limit representation and weighting within already-authorized governance according to the factors listed here.
     - **Not a defense:** Stakeholder weight does not create authority outside the authorized domain.
   - **Out of scope:** this entry does not govern:
@@ -1007,7 +1007,7 @@ Read together with [Chapter Two §14.1.1 Anti-Segmentation Principle](../core_02
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner floor: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3).
+- Owner floor: [Chapter Nineteen §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_19.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (19.000 §6.3).
 - Cluster component: [Def.P2 Binding Stakeholder Choice](collective_choice_and_association.md#defp2-binding-stakeholder-choice).
 - Read with:
   - Record and collision definitions:

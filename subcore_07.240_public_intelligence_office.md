@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-X**. It was added on 2026-12-21.
 >
 > **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Intelligence Office*); [Article XXVII-A](core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*).
-> **Read with:** [Subcore 19-F Exceptional Powers Oversight](subcore_19.060_exceptional_powers_oversight.md#subcore-19-f-exceptional-powers-oversight) and [Article XXVII-C](core_04.040_rights_part_e.md#article-xxvii-c-counter-espionage-investigation-thresholds-risk-profiles-and-vetting) (*Counter-Espionage Investigation Thresholds, Risk Profiles, and Vetting*).
+> **Read with:** [Subcore 18-F Exceptional Powers Oversight](subcore_18.060_exceptional_powers_oversight.md#subcore-18-f-exceptional-powers-oversight) and [Article XXVII-C](core_04.040_rights_part_e.md#article-xxvii-c-counter-espionage-investigation-thresholds-risk-profiles-and-vetting) (*Counter-Espionage Investigation Thresholds, Risk Profiles, and Vetting*).
 > **Downstream:** adopted implementation text that sets the assessment topics, the publication schedule, the vetting tiers, and the security standards.
 
 </details>
@@ -37,7 +37,7 @@ Subcore 7-X is the constitutional owner of **open-source intelligence assessment
 **Role:** Where it sits:
 
 - **The limits:** [Article XXVII](core_04.040_rights_part_e.md#article-xxvii-security-intelligence-covert-power-and-counter-espionage) (*Security, Intelligence, Covert Power, and Counter-Espionage*) sets the limits on intelligence and security work. The office works well inside them: it uses no covert measures.
-- **Oversight:** its protective-security work makes it an exceptional-powers body for that work, and [Subcore 19-F Exceptional Powers Oversight](subcore_19.060_exceptional_powers_oversight.md#subcore-19-f-exceptional-powers-oversight) applies to it. For its assessments, the oversight panel takes the place of a commanding authority.
+- **Oversight:** its protective-security work makes it an exceptional-powers body for that work, and [Subcore 18-F Exceptional Powers Oversight](subcore_18.060_exceptional_powers_oversight.md#subcore-18-f-exceptional-powers-oversight) applies to it. For its assessments, the oversight panel takes the place of a commanding authority.
 - **Investigations:** suspected espionage is investigated by a body with a counter-espionage function under **Article XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*)-B (*Counter-Espionage Scope and Pre-Crisis Protocols*), never by this office.
 
 **Subcore scope:** The office:
@@ -56,7 +56,7 @@ Subcore 7-X is the constitutional owner of **open-source intelligence assessment
 - **Collect in secret:** intercept, infiltrate, run sources, or use any other covert measure. No designating text may give it a covert power, and a grant that tries to is void;
 - **Act against anyone:**
   - **Investigate or enforce:** investigate suspected espionage, arrest, detain, search, or sanction anyone, or order any body to act; or
-  - **Authorize others to act:** let an assessment by itself authorize force, a covert measure, or a sanction against anyone. Those follow only the procedures of Subcore 19-F (*Exceptional Powers Oversight*) and **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*);
+  - **Authorize others to act:** let an assessment by itself authorize force, a covert measure, or a sanction against anyone. Those follow only the procedures of Subcore 18-F (*Exceptional Powers Oversight*) and **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*);
 - **Set policy:** decide foreign or defense policy, or recommend a political choice; or
 - **Watch the adopter's own sentients:** assess the lawful activity of the adopter's own sentients.
 
@@ -168,7 +168,7 @@ Each assessment is made on these terms:
 
 The office publishes on these terms:
 
-- **Public by default:** each assessment is published, with only the details withheld that [Subcore 19-F §8 Act Records and Expiring Secrecy](subcore_19.060_exceptional_powers_oversight.md#8-act-records-and-expiring-secrecy) allows, each with a release date;
+- **Public by default:** each assessment is published, with only the details withheld that [Subcore 18-F §8 Act Records and Expiring Secrecy](subcore_18.060_exceptional_powers_oversight.md#8-act-records-and-expiring-secrecy) allows, each with a release date;
 - **Yearly threat outlook:** the office publishes a yearly outlook of threats from outside the adopter, with its confidence; and
 - **Same to all decision-makers:** the full assessment goes at the same time to the executive, the oversight panel, and the assembly's leaders from inside and outside the governing majority.
 
@@ -234,7 +234,7 @@ The office keeps its work away from the adopter's own sentients:
 
 The office works with other bodies as follows:
 
-- **Defense:** the defense forces plan their size and readiness against its assessments under [Subcore 19-G §6 Readiness and Procurement](subcore_19.070_defense.md#6-readiness-and-procurement).
+- **Defense:** the defense forces plan their size and readiness against its assessments under [Subcore 18-G §6 Readiness and Procurement](subcore_18.070_defense.md#6-readiness-and-procurement).
 - **Risk:** [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) takes its assessments into the Public Risk Register.
 - **Foreign affairs:** [Subcore 7-O Public Consular and Treaty Office](subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office) receives its assessments of threats to sentients abroad.
 - **Influence:** [Subcore 7-I Public Disclosure Office](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office) receives its assessments of foreign influence campaigns, and shares its register with the office.
@@ -260,12 +260,12 @@ These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
 - *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
-- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+- the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
 
 - **Public trail:** assessments and their scores; withheld details and their release dates; vetting standards and outcomes by kind; and every recorded request to reach a particular finding.
-- **Challenge:** a sentient refused clearance, a body, or any sentient affected by the office's acts may challenge them before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
+- **Challenge:** a sentient refused clearance, a body, or any sentient affected by the office's acts may challenge them before an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
 
 <a id="9-statistical-process-control"></a>
 ### 9. Statistical Process Control
@@ -273,7 +273,7 @@ For this office:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
-- Read with: [Subcore 19-F §13 Statistical Process Control](subcore_19.060_exceptional_powers_oversight.md#13-statistical-process-control).
+- Read with: [Subcore 18-F §13 Statistical Process Control](subcore_18.060_exceptional_powers_oversight.md#13-statistical-process-control).
 
 </details>
 

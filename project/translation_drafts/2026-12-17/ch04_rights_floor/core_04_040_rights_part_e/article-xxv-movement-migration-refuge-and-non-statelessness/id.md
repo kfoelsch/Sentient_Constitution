@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
 - XXIV adalah pasangan Lantai Hak untuk gerakan fisik, yurisdiksi dan antarrejim.
-- Prosedur operasional diserahkan pada teks pelaksanaan yang diadopsi menurut Bab Dua Puluh Empat. [24](core_24.000_incorporation.md)
+- Prosedur operasional diserahkan pada teks pelaksanaan yang diadopsi menurut Bab Dua puluh tiga. [24](core_22.000_incorporation.md)
 </details>
 
 <details>

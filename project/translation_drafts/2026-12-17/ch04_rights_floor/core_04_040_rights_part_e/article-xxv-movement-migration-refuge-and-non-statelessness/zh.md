@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">痕迹</span></strong></summary>
 
 - XXIV是物理、辖区和跨政权移动的权利底线对应规定。
-- 操作程序由第二十四章下采纳的实施文本规定。 [24](core_24.000_incorporation.md)
+- 操作程序由第二十三章下采纳的实施文本规定。 [24](core_22.000_incorporation.md)
 </details>
 
 <details>

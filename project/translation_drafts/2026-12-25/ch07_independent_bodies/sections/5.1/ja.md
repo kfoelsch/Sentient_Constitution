@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 9afd6b9242c04da1b47bbc495a89a8182bc279127cc66e6f36f213d09c10ed8d -->
-<!-- canonical-section-sha256: b928aae95232d0127bdae90b183685e33be0ed26c3f4d7c34bf4c030c618c891 -->
+<!-- canonical-section-sha256: 31b3468f3fa56cec21f13e994d92081a4f5168789915cb1355e7eaedbb5c5be2 -->
 <!-- source-title: 5.1 Capacity Figures and Thresholds -->
 <!-- source-anchor: #51-capacity-figures-and-thresholds -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,6 +22,6 @@
 - **開始されるもの：**
   - **職員の貸出し：** 数値が能力閾値に近づくと、公共支援局は [下位基本法7-M §6.2 人員配置の監視](subcore_07.130_public_backup_office.md#62-watching-staffing) に従い予備職員を貸し出す。
   - **急増対応：** [§5 緊急対応能力と業務急増](#5-emergency-capacity-and-surge) に基づき、数値が能力閾値を超えると開始し、下位警戒閾値を下回ると終了する。
-  - **引継ぎ：** 貸出職員も急増対応も機関を能力閾値内に保てない場合、[下位基本法20-G §4 引継ぎの開始](subcore_20.070_public_function_handover.md#4-starting-a-handover) の *能力超過* に従い引継ぎを開始する。
+  - **引継ぎ：** 貸出職員も急増対応も機関を能力閾値内に保てない場合、[下位基本法19-G §4 引継ぎの開始](subcore_19.070_public_function_handover.md#4-starting-a-handover) の *能力超過* に従い引継ぎを開始する。
 
 能力数値の虚偽表示は、[§5.2 急増対応の開始と終了](#52-starting-and-ending-a-surge) の *異議申立てと操作防止* に従って扱う。

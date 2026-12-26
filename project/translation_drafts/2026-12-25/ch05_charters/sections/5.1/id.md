@@ -1,6 +1,6 @@
 <!-- locale: id -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 22184d917bd6e7e2f69a6f979b93c6e555f3e59acb87c0a4d3f2a0333457fd9e -->
+<!-- canonical-section-sha256: 1ab80760ff364fb026bd682bc7ac24d4e0ded274651b38bf377762f9b65a0ba4 -->
 <!-- source-title: 5.1 What a System Charter States -->
 <!-- source-anchor: #51-what-a-system-charter-states -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@ Piagam Sistem menyatakan hal-hal berikut dalam bahasa lugas yang dapat dibaca ma
 
 3. **Kegiatan dalam lingkup:** fungsi, layanan, kewenangan, dan ranah yang diklaim.
 
-   - **Klaim, bukan pemberian:** Dokumen ini menyatakan kewenangan yang telah dimiliki Pihak Berpiagam dan tidak memberikan kewenangan apa pun. Apakah kewenangan itu sah, termasuk jika didasarkan pada Piagam Konstitusional, diputuskan berdasarkan 20 §3 Otorisasi dan legitimasi kewenangan pemerintahan. [20 §3](core_20.000_governance.md#3-authorization-and-legitimacy-of-governing-authority)
+   - **Klaim, bukan pemberian:** Dokumen ini menyatakan kewenangan yang telah dimiliki Pihak Berpiagam dan tidak memberikan kewenangan apa pun. Apakah kewenangan itu sah, termasuk jika didasarkan pada Piagam Konstitusional, diputuskan berdasarkan 20 §3 Otorisasi dan legitimasi kewenangan pemerintahan. [20 §3](core_18.000_governance.md#3-authorization-and-legitimacy-of-governing-authority)
 
 4. **Batas di luar lingkup:** kegiatan, kewenangan, dan ranah material yang tidak diizinkan untuk dijalankan.
 
@@ -23,7 +23,7 @@ Piagam Sistem menyatakan hal-hal berikut dalam bahasa lugas yang dapat dibaca ma
 
    - **Bukan cara untuk mengecualikan:** tidak mencantumkan suatu kelompok tidak mengeluarkannya dari lingkup. Makhluk sadar yang terdampak secara material tetap mendapatkan seluruh perlindungan Ambang Hak meski tidak disebutkan; daftar yang lebih sempit daripada ketergantungan nyata ditafsirkan sesuai ketergantungan nyata.
 
-6. **Asumsi klasifikasi:** Kelas atau tingkat pengelolaan yang dijadikan dasar, dengan [Penunjuk Piagam](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) ke **CS-8.305** (mekanisme klasifikasi sistem), **8-A** (klasifikasi sistem), dan **CS-20.305** (pengelolaan sistem kritis) jika berlaku.
+6. **Asumsi klasifikasi:** Kelas atau tingkat pengelolaan yang dijadikan dasar, dengan [Penunjuk Piagam](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) ke **CS-8.305** (mekanisme klasifikasi sistem), **8-A** (klasifikasi sistem), dan **CS-19.305** (pengelolaan sistem kritis) jika berlaku.
 
 7. **[Peta Peran Piagam](definitions/systems_institutions_charters.md#defc-s92-charter-role-map):** Peta Peran Piagam, atau Penunjuk Piagam ke dokumen terbitan yang menjadi Peta Peran Piagam ([§6](#6-the-charter-role-map-and-standing-record-custody)).
 

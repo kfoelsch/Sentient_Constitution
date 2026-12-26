@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Đọc cùng</span></strong></summary>
 
 - [**Article XXX** (*Timely Retrospective Review and Restorative Alignment*)](core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment)
-- [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXIX-B
+- [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXIX-B
 - [**Article XXVIII** (*Standing and Participation Status*)](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)
 - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) · XVII-B
 
@@ -38,7 +38,7 @@
 
 <br>
 
-*Nói đơn giản, Điều XXIX là Sàn Quyền về công lý. Sau khi xác minh vi phạm, quy trình công bằng xử lý vi phạm, sửa chữa và phòng ngừa, dừng và khắc phục tổn hại, giảm tái diễn theo mức độ hệ trọng. Hạn chế nghiêm trọng cần nhu cầu an toàn đã chứng minh, thời hạn và đường trở lại. Không bao giờ được giết như một biện pháp công lý. Tranh chấp, chuyển cấp, rà soát và giải quyết kịp thời thuộc Điều XXX. Biện pháp khẩn cấp thuộc Chương mười bảy §5.1.*
+*Nói đơn giản, Điều XXIX là Sàn Quyền về công lý. Sau khi xác minh vi phạm, quy trình công bằng xử lý vi phạm, sửa chữa và phòng ngừa, dừng và khắc phục tổn hại, giảm tái diễn theo mức độ hệ trọng. Hạn chế nghiêm trọng cần nhu cầu an toàn đã chứng minh, thời hạn và đường trở lại. Không bao giờ được giết như một biện pháp công lý. Tranh chấp, chuyển cấp, rà soát và giải quyết kịp thời thuộc Điều XXX. Biện pháp khẩn cấp thuộc Chương mười sáu §5.1.*
 
 Điều này đặt ra các mức tối thiểu về công lý áp dụng sau khi xác minh vi phạm.
 

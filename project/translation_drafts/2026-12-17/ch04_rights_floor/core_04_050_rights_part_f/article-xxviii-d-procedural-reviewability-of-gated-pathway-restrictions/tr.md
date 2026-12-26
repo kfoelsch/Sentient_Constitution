@@ -1,7 +1,7 @@
 <!--
 locale: tr
 source_file_sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5
-source_section_sha256: 2894ce29f6ba1af8559ba2777a3d2e3e457285bc300ee21c3a7fac5dfef4f7ea
+source_section_sha256: 8e5c957801dfd655e8970ccb4c458544ebe6264de6dd3ebe3311b0a4dfca626b
 source_title: Article XXVIII-D: Procedural Reviewability of Gated-Pathway Restrictions
 source_anchor: #article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions
 status: AI-assisted draft; requires human review
@@ -11,7 +11,7 @@ status: AI-assisted draft; requires human review
 <summary><strong><span style="color: #2563eb;">İz</span></strong></summary>
 
 - Üst kaynak: İlkeler: [İkinci Bölüm §7 Özgürlük](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) ve [İkinci Bölüm §12.1.5 En Az Kısıtlayıcı, Süre Sınırlı ve İncelenebilir Kısıtlama İlkesi](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
-- Alt kaynak: [On Birinci Bölüm §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) (*Yetkinlik Eşikleri ve İzinler*); [On Yedinci Bölüm §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (17.000 §4) (*Geçici Koruma*).
+- Alt kaynak: [On Birinci Bölüm §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) (*Yetkinlik Eşikleri ve İzinler*); [On altıncı Bölüm §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection) (16.000 §4) (*Geçici Koruma*).
 - Birlikte okuyun: [Madde XXVIII-C](#article-xxviii-c-standing-forums-and-record-supervision) (*Statü Forumları ve Kayıt Gözetimi*); [Madde XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Katkı, Yetkinlik Eşikleri ve Kapılı Yol Uygunluğu*); [Madde XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*İhlaller ve Statü Kilitleri*); **Madde XXIX-B** (*Kısıtlama Tabanları*).
 +</details>
 +
@@ -32,7 +32,7 @@ status: AI-assisted draft; requires human review
 +
 +- **Doğrulanmış ihlalden sonra statü kilidi:** doğrulanmış ihlal bulgusunun ardından [statü kilidi](definitions/standing.md#defa311-standing-lock) ([Madde XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*İhlaller ve Statü Kilitleri*));
 +- **Disiplin dışı kapasite değişikliği:** yeniden sınamada başarısızlık veya rolle ilgili kapasitede doğrulanmış değişiklik sonrasında, herhangi bir yanlış davranış olmaksızın, yetkinlik izninin sınırlandırılması ya da geri alınması ([Madde XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Katkı, Yetkinlik Eşikleri ve Kapılı Yol Uygunluğu*); [On Birinci Bölüm §3.2 Yetkinlik Eşikleri ve İzinler](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances));
-+- **Geçici ara koruma:** herhangi bir şey doğrulanmadan, dava açıkken geçici koruma sınırları ([On Yedinci Bölüm §4 Geçici Koruma](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection)); adı belirtilen bir duyarlı varlığın kapılı yolu kullanması bakımından bu, [adı belirtilen bir duyarlının yolunda geçici bekletme](definitions/accountability_and_redress.md#defa-s113-interim-hold) olup [On Yedinci Bölüm §4 Adı Belirtilen Duyarlı Varlığın Yolunda Geçici Bekletme](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) uyarınca uygulanır.
++- **Geçici ara koruma:** herhangi bir şey doğrulanmadan, dava açıkken geçici koruma sınırları ([On altıncı Bölüm §4 Geçici Koruma](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection)); adı belirtilen bir duyarlı varlığın kapılı yolu kullanması bakımından bu, [adı belirtilen bir duyarlının yolunda geçici bekletme](definitions/accountability_and_redress.md#defa-s113-interim-hold) olup [On altıncı Bölüm §4 Adı Belirtilen Duyarlı Varlığın Yolunda Geçici Bekletme](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) uyarınca uygulanır.
 +
 +Her durumda sistem [**En Az Kısıtlayıcı, Süre Sınırlı ve İncelenebilir Kısıtlama İlkesi**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)'ni uygulamalı ve:
 +

@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 47e988b78087fab60a96580a2a272f1a0229ad776b8a90f8e8f1e2461f5582bc -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 87e6f3ddab6b2a469bb480f8a1a20402f48d74afc69c9901ef35f68c9f019d52 -->
 <!-- source-title: 6.2.3 Material Links -->
 <!-- source-anchor: #623-material-links -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -18,4 +18,4 @@
   - 制度の取り込み、利益相反への依存、腐敗した利益交換、不適切な命令圧力、組織の自己保護；
 - **権利阻害と調査拒否：**
   - 異議申立権の阻害、実際の救済を超える是正遅延、権利の最低水準の劣化、保護対象の報告の萎縮、選択的な執行や救済の弱体化；
-  - 第16章、**CF-16.435**（*独立調査機関と訴追の接点*）または採用された実施措置が求める場合の、独立調査、移送、共同担当、外部参加、自己審判防止の予備措置の起動拒否。
+  - 第15章、**CF-15.435**（*独立調査機関と訴追の接点*）または採用された実施措置が求める場合の、独立調査、移送、共同担当、外部参加、自己審判防止の予備措置の起動拒否。

@@ -12,7 +12,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">مسار الإحالات</span></strong></summary>
 
-- المصادر السابقة: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [الفصل 17 §5.1 — إجراءات الطوارئ وعبء استمرارها](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [الوضع المؤقت الافتراضي](core_02.020_interaction_interpretation.md#default-interim-posture).
+- المصادر السابقة: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [الفصل 16 §5.1 — إجراءات الطوارئ وعبء استمرارها](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [الوضع المؤقت الافتراضي](core_02.020_interaction_interpretation.md#default-interim-posture).
 - اللاحق: إجراءات الحوادث والاحتواء والإصدار والاستمرار والمراجعة اللاحقة للحدث في نصوص التنفيذ المحددة.
 - يُقرأ مع:
   - [الالتزام بالمواعيد](definitions/apex_timeliness_leg.md#timeliness-constitutional);

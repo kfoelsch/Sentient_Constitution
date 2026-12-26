@@ -219,7 +219,7 @@ Where that baseline applies, **Type O** also carries — at public-baseline fide
 - **For institutions:**
   - the governing [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter)
   - the [Institutional Certification Record](definitions/institutional_certification.md#defc-i22-institutional-certification-record) (including institution class and institutional data-types handling under [Subcore 9-F §3.1 Minimum Record Contents](subcore_09.060_institutional_alignment_certification_records_recertification.md#31-minimum-record-contents))
-  - the recurring Governance Disclosure Report under [Subcore 20-A — Governance Disclosure](subcore_20.010_governance_disclosure.md#subcore-20-a-governance-disclosure)
+  - the recurring Governance Disclosure Report under [Subcore 19-A — Governance Disclosure](subcore_19.010_governance_disclosure.md#subcore-19-a-governance-disclosure)
 
 Baseline visibility into purpose, operational status, material risk, performance, failures, and stakeholder effects may be satisfied through those System Classification, System Data Types, and System Certification Records, or the Institutional Certification Record and Governance Disclosure Report, [Risk Disclosure](definitions/transparency_and_audit.md#defo16-risk-disclosure) where systemic risk is in scope, and other lawful **Type O** summaries or substitutes — not by omitting the topics.
 

@@ -4,7 +4,7 @@
 
 <details>
 <summary>Прослеживаемость</summary>
-- Канонический владелец: [Глава Семнадцать §5 Своевременное разрешение, уровни материальности и дисциплина против задержек](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); числовые значения указаны в [Субкоре 17-B §3](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds).
+- Канонический владелец: [Глава Шестнадцать §5 Своевременное разрешение, уровни материальности и дисциплина против задержек](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); числовые значения указаны в [Субкоре 16-B §3](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds).
 - Компонент кластера: отсутствует.
 - Читать вместе с [Уровнем материальности](materiality_and_scrutiny.md#defc-i27-materiality-tier) и [Окном уровня](timing_and_urgency.md#defc-i41-tier-window).
 </details>
@@ -14,8 +14,8 @@
 - **Охватывает:** Этапную цель доступа к форуму и подтверждения приема на присвоенном делу уровне. Сохранение доказательств начинается в этот срок, а **оперативное рассмотрение** — не позднее целевого срока приема соответствующего уровня.
 - **Правило:** Применять цель уровня к доступу в форум и подтверждению приема, начав сохранение доказательств в этот срок.
 - **Не является защитой:** Целевой срок приема не заменяет совокупный предел разрешения.
-- **Вне охвата:** Цели последующих этапов, общий внешний предел разрешения и значения из [Субкора 17-B §3](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds), относящиеся к своим определениям.
-- **Зависит от:** [Уровня материальности](materiality_and_scrutiny.md#defc-i27-materiality-tier). Правило приведено в [Главе Семнадцать §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). Здесь передается только смысл Главы Третьей.
+- **Вне охвата:** Цели последующих этапов, общий внешний предел разрешения и значения из [Субкора 16-B §3](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds), относящиеся к своим определениям.
+- **Зависит от:** [Уровня материальности](materiality_and_scrutiny.md#defc-i27-materiality-tier). Правило приведено в [Главе Шестнадцать §5](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). Здесь передается только смысл Главы Третьей.
 <a id="intake-target-a"></a>
 - **Измерение:** По [семейству измерения непрерывности](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) оценить, подтвержден ли прием и начато ли сохранение доказательств в срок, а также началось ли оперативное рассмотрение не позднее него.
 <a id="intake-target-c"></a>

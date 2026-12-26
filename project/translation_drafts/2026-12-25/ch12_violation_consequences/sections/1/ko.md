@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: 8c956f5cd1cae5af96c1b1ea3860df9b0c4c77e92e79249dc1aa729c336c68ce -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: c54087fd8caa85505600f3fe46875f76b180ace4782163535c4af83cbc216081 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,5 +28,5 @@
 이 장은 다음을 다른 곳에 맡긴다.
 
 - 기여의 결과는 [제11장](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences)에.
-- 결정 순서는 [하위 본문 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)에, 최종 지위 효과는 제19장에 맡긴다.
+- 결정 순서는 [하위 본문 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)에, 최종 지위 효과는 제18장에 맡긴다.
 - 등급 7~9의 해당 판단에 대한 반헌법적 비행 지정은 [제14장](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)에 맡긴다.

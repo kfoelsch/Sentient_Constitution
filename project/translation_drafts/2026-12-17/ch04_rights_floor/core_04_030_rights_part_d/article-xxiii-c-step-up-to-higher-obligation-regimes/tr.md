@@ -1,6 +1,6 @@
 <!-- locale: tr -->
 <!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
-<!-- canonical-section-sha256: 85a28183cb21c0f1803ad212545c07511ea17fdec4a5b649bf8b31cc8ea36ca4 -->
+<!-- canonical-section-sha256: d666bb4a285daed72fdb42830f3029e4f72dc8dfead34a47657def41dfa5e081 -->
 <!-- source-title: Article XXIII-C: Step-Up to Higher-Obligation Regimes -->
 <!-- source-anchor: #article-xxiii-c-step-up-to-higher-obligation-regimes -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,5 +34,5 @@ Etki, bağımlılık, geri döndürülemezlik veya ortak sistemlerle bütünleş
 - Geçiş, Madde XIX-A (*Yaşam Döngüsü Yönetişimi ve Ortamların Ayrılması*) ile CS-4.345 §7 (*Deneysel Olmayan Sistemler*) tam gerekliliklerine doğru ilerlemelidir.
 - Geçiş sırasında mevcut riskle orantılı geçici korumalar uygulanır.
 - Gerçek dünya etkileri sandbox koşullarını önemli ölçüde aşan işlevler için sandbox muamelesi sürdürülemez.
-- Geçiş, sistemin sınıfına uyan Kademenin dış sınırı içinde tamamlanmalıdır (A Sınıfı için 7 gün, B için 14, C için 30, L için 60, P için 90); daha sıkı süreyi doğuran sınıf, mevcut sınıf veya itiraz eden ya da forumun güvenilir başlangıç kanıtı sunduğu daha yüksek sınıftır ([On Yedinci Bölüm §5 Zamanında Çözüm, Önemlilik Kademeleri ve Gecikme Karşıtı Disiplin](core_17.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Aciliyet sınıflandırması ve zaman ölçeği*)).
+- Geçiş, sistemin sınıfına uyan Kademenin dış sınırı içinde tamamlanmalıdır (A Sınıfı için 7 gün, B için 14, C için 30, L için 60, P için 90); daha sıkı süreyi doğuran sınıf, mevcut sınıf veya itiraz eden ya da forumun güvenilir başlangıç kanıtı sunduğu daha yüksek sınıftır ([On altıncı Bölüm §5 Zamanında Çözüm, Önemlilik Kademeleri ve Gecikme Karşıtı Disiplin](core_15.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Aciliyet sınıflandırması ve zaman ölçeği*)).
 - Sistemin sınıfı yoksa, sınıfı ihtilaflıysa veya mevcut sınıfını aşmışsa geçiş **14 gün** içinde tamamlanmalıdır (B Kademesinin dış sınırı).

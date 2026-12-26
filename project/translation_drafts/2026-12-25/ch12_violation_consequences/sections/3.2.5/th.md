@@ -1,5 +1,5 @@
 <!-- locale: th -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
 <!-- canonical-section-sha256: 9f64b9fe3559ef55702c4a99188b4d92e1ba41effeadf1f0ade9e0562e410025 -->
 <!-- source-title: 3.2.5 What Every Lock Must Meet -->
 <!-- source-anchor: #325-what-every-lock-must-meet -->

@@ -1,6 +1,6 @@
 <!-- locale: pt -->
 <!-- source-file-sha256: 9afd6b9242c04da1b47bbc495a89a8182bc279127cc66e6f36f213d09c10ed8d -->
-<!-- canonical-section-sha256: b928aae95232d0127bdae90b183685e33be0ed26c3f4d7c34bf4c030c618c891 -->
+<!-- canonical-section-sha256: 31b3468f3fa56cec21f13e994d92081a4f5168789915cb1355e7eaedbb5c5be2 -->
 <!-- source-title: 5.1 Capacity Figures and Thresholds -->
 <!-- source-anchor: #51-capacity-figures-and-thresholds -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,6 +22,6 @@ Todo órgão independente publica sua capacidade nos seguintes termos.
 - **O que iniciam:**
   - **Pessoal emprestado:** o Escritório Público de Apoio empresta membros do corpo de reserva quando os números se aproximam do limite, segundo [Subnúcleo 7-M §6.2 Monitoramento de pessoal](subcore_07.130_public_backup_office.md#62-watching-staffing);
   - **Aumento:** segundo [§5 Capacidade de emergência e aumento](#5-emergency-capacity-and-surge) começa ao ultrapassar o limite e termina abaixo do limite inferior de alerta; e
-  - **Transferência:** começa sob *Acima da capacidade* em [Subnúcleo 20-G §4 Início de transferência](subcore_20.070_public_function_handover.md#4-starting-a-handover) quando nem pessoal emprestado nem aumento mantêm o órgão dentro do limite.
+  - **Transferência:** começa sob *Acima da capacidade* em [Subnúcleo 19-G §4 Início de transferência](subcore_19.070_public_function_handover.md#4-starting-a-handover) quando nem pessoal emprestado nem aumento mantêm o órgão dentro do limite.
 
 Números falsos são tratados sob *Contestação e antimanipulação* em [§5.2 Início e fim de um aumento](#52-starting-and-ending-a-surge).

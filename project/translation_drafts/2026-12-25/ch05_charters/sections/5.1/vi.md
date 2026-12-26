@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 22184d917bd6e7e2f69a6f979b93c6e555f3e59acb87c0a4d3f2a0333457fd9e -->
+<!-- canonical-section-sha256: 1ab80760ff364fb026bd682bc7ac24d4e0ded274651b38bf377762f9b65a0ba4 -->
 <!-- source-title: 5.1 What a System Charter States -->
 <!-- source-anchor: #51-what-a-system-charter-states -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@
 
 3. **Các hoạt động trong phạm vi:** các chức năng, dịch vụ, quyền hạn và lĩnh vực mà nó yêu cầu.
 
-   - **Một yêu cầu, không phải một khoản trợ cấp:** Tài liệu nêu rõ quyền lực mà Đảng Hiến chương đã nắm giữ và không trao quyền đó. Liệu thẩm quyền đó có hợp pháp hay không, kể cả khi nó nằm trong Hiến chương Hiến pháp, được quyết định theo 20 §3 Sự ủy quyền và tính hợp pháp của cơ quan quản lý. [20 §3](core_20.000_governance.md#3-authorization-and-legitimacy-of-governing-authority)
+   - **Một yêu cầu, không phải một khoản trợ cấp:** Tài liệu nêu rõ quyền lực mà Đảng Hiến chương đã nắm giữ và không trao quyền đó. Liệu thẩm quyền đó có hợp pháp hay không, kể cả khi nó nằm trong Hiến chương Hiến pháp, được quyết định theo 20 §3 Sự ủy quyền và tính hợp pháp của cơ quan quản lý. [20 §3](core_18.000_governance.md#3-authorization-and-legitimacy-of-governing-authority)
 
 4. **Giới hạn ngoài phạm vi:** các hoạt động vật chất, quyền hạn và lĩnh vực không được phép thực hiện.
 
@@ -23,7 +23,7 @@
 
    - **Không phải là từ chối:** Việc loại bỏ một nhóm khỏi danh sách này không có nghĩa là nó nằm ngoài phạm vi áp dụng. Một người có tri giác mà Đảng đặc quyền ảnh hưởng nghiêm trọng sẽ được mọi Sàn Quyền bảo vệ cho dù tài liệu có nêu tên nó hay không và một danh sách hẹp hơn mức độ tin cậy thực sự sẽ được đọc so với mức độ tin cậy thực sự.
 
-6. **Giả định phân loại:** Lớp hoặc cấp quản lý có trách nhiệm được dựa vào, với [Con trỏ điều lệ](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) tới **CS-8.305** (cơ chế phân loại hệ thống), **8-A** (phân loại hệ thống) và **CS-20.305** (quản lý có trách nhiệm các hệ thống thiết yếu) khi áp dụng.
+6. **Giả định phân loại:** Lớp hoặc cấp quản lý có trách nhiệm được dựa vào, với [Con trỏ điều lệ](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) tới **CS-8.305** (cơ chế phân loại hệ thống), **8-A** (phân loại hệ thống) và **CS-19.305** (quản lý có trách nhiệm các hệ thống thiết yếu) khi áp dụng.
 
 7. **[Bản đồ vai trò điều lệ](definitions/systems_institutions_charters.md#defc-s92-charter-role-map):** cái Bản đồ vai trò điều lệ, hoặc Con trỏ điều lệ tới tài liệu đã xuất bản là Bản đồ vai trò điều lệ ([§6](#6-the-charter-role-map-and-standing-record-custody)).
 

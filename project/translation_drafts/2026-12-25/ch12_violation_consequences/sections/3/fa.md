@@ -1,6 +1,6 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: 17b54543e9e55b6a17ffd8b074db935bc0fad067f3bba9ea7e1af611a46da1b5 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: cba6a11ebc82e16a594d4356dbead42f8389fb9541974eb369eeb1a406bf31ab -->
 <!-- source-title: 3. Violation, Correction, and Prevention -->
 <!-- source-anchor: #3-violation-correction-and-prevention -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,4 +11,4 @@
 
 این بخش سوی نقضِ پرسش ۳ است. از سابقه جایگاه نقض آغاز می‌کند که [زیربخش 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) تأیید و [زیربخش 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) اندازه‌گیری کرده‌اند و پیامدهای سوی نقض (جبران، اصلاح و پیشگیری) را تنها از همان سابقه تعیین می‌کند ([زیربخش 10-F §4.4 ترتیب پردازش](subcore_10.060_standing_integration.md#44-processing-order)، گام ۴). **استقلال:** مشارکت که [§3 پیامدهای مشارکت](core_11.000_contribution_consequences.md#3-contribution-consequences) پوشش می‌دهد ورودی جبران، اصلاح، حفاظت، تخصیص قفل یا بیان داوطلبانه پاسخگویی عمومی نیست. ممکن است توان انجام تعهد را نشان دهد، اما تعهد یا وضعیت حل‌نشده پشتیبان آن را تغییر نمی‌دهد. تنها استثنا کمک پس از نقض است که می‌تواند طبق [§3.1.2 جبران](#312-remedy) استرداد محسوب شود؛ کمک پیش از نقض هرگز چنین نیست.
 
-مجامع [فصل شانزدهم](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) بر اجرای قانونی، اعتراض، حمایت موقت و پیشرفت به‌موقع این تصمیم‌ها نظارت می‌کنند. آن‌ها وظیفه این فصل را برای تعیین جبران، اصلاح و پیشگیری از سابقه تأییدشده جایگزین نمی‌کنند. نحوه رسیدن کار مجمع به خود سابقه جایگاه در [زیربخش 10-B §4.7 مرز مجمع](subcore_10.020_standing_assessment.md#47-forum-boundary) است.
+مجامع [فصل پانزدهم](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) بر اجرای قانونی، اعتراض، حمایت موقت و پیشرفت به‌موقع این تصمیم‌ها نظارت می‌کنند. آن‌ها وظیفه این فصل را برای تعیین جبران، اصلاح و پیشگیری از سابقه تأییدشده جایگزین نمی‌کنند. نحوه رسیدن کار مجمع به خود سابقه جایگاه در [زیربخش 10-B §4.7 مرز مجمع](subcore_10.020_standing_assessment.md#47-forum-boundary) است.

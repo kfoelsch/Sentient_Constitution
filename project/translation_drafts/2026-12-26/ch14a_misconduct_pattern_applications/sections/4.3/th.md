@@ -1,6 +1,6 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 88e6bcfff7ef145edd821f934e665d551bd132fb87ca80b85c4e5bb2a07c0798 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 76ad255e2641c9f659043dd72cdbb10b8a5217b7947c39bf89342ec2d164dd49 -->
 <!-- source-title: 4.3 Info-Sphere Zone Flooding -->
 <!-- source-anchor: #43-info-sphere-zone-flooding -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -30,7 +30,7 @@
       - **บทที่สาม**
 - **บริบทสิทธิและการดำเนินงาน:**
   - สิทธิและการตรวจสอบ: [มาตรา XI-B: การแสดงออกปกติ](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) และ [มาตรา XVIII: การตรวจสอบ ความโปร่งใส และการตรวจสอบอิสระ](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) ใน**บทที่สี่** ให้พื้นสิทธิและวินัยการตรวจสอบโดยไม่ย้ายการทบทวนการกำหนด
-  - บริบทการดำเนินงาน: **[แกนย่อย 4-A — ประเภทข้อมูล](subcore_04.010_data_types.md#subcore-4-a-data-types) และ [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*ประเภทและการจัดการข้อมูล*)** ที่รับรองแล้ว และการดำเนินงานสถาบันตาม**บทที่ยี่สิบสี่** เมื่อเกี่ยวข้องสำคัญ
+  - บริบทการดำเนินงาน: **[แกนย่อย 4-A — ประเภทข้อมูล](subcore_04.010_data_types.md#subcore-4-a-data-types) และ [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*ประเภทและการจัดการข้อมูล*)** ที่รับรองแล้ว และการดำเนินงานสถาบันตาม**บทที่ยี่สิบสาม** เมื่อเกี่ยวข้องสำคัญ
 
 </details>
 
@@ -97,7 +97,7 @@
 - การใช้พื้นสิทธิตาม**บทที่สี่**;
 - วินัยตรวจสอบยืนยันและความสามารถตรวจสอบตาม**มาตรา XVIII** (*การตรวจสอบ ความโปร่งใส และการตรวจสอบอิสระ*);
 - การจัดการตาม **[แกนย่อย 4-A — ประเภทข้อมูล](subcore_04.010_data_types.md#subcore-4-a-data-types) และ [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*ประเภทและการจัดการข้อมูล*)** เมื่อกำหนด และ
-- ธรรมาภิบาลสถาบันตาม**บทที่ยี่สิบสี่**
+- ธรรมาภิบาลสถาบันตาม**บทที่ยี่สิบสาม**
 
 หัวข้อนี้ระบุเมื่อการกระทำดังกล่าวอาจเกี่ยวกับ ACMD ขั้นสุดท้ายตามไฟล์นี้ โดยไม่ย้ายกฎปฏิบัติงานมาไฟล์นี้
 

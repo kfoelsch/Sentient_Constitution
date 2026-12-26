@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: 873e7a6b7b7c364683f8e3ce4eb64ea201887940c256bc839e3e407656b262c8 -->
+<!-- canonical-section-sha256: fbed5db14cd5b0f3448225e4cd60a0869b2bb791f8f273f44b64b11bd3791105 -->
 <!-- source-title: Article XIII-A: Locks and Holds on Institutional Authority -->
 <!-- source-anchor: #article-xiii-a-locks-and-holds-on-institutional-authority -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">根拠</span></strong></summary>
 
-- [§7](core_02.000_values_principles.md#7-freedom-bounded-agency) · [§7.1](core_02.000_values_principles.md#71-limitation-discipline) · [§7.2](core_02.000_values_principles.md#72-assembly-collective-organization-and-institutional-formation) · [XIII-B](#article-xiii-b-institutional-formation-and-business-creation) · [5 §7](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) · [12 §4.5](core_12.000_violation_consequences.md#45-special-locks) · [12-C §9](subcore_12.030_consequence_orders_dissolution.md#9-dissolution) · [17 §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) · [XIII-B](#article-xiii-b-institutional-formation-and-business-creation) · [5 §4](core_05.000_charters.md#4-the-right-to-form-and-five-narrow-limits)
+- [§7](core_02.000_values_principles.md#7-freedom-bounded-agency) · [§7.1](core_02.000_values_principles.md#71-limitation-discipline) · [§7.2](core_02.000_values_principles.md#72-assembly-collective-organization-and-institutional-formation) · [XIII-B](#article-xiii-b-institutional-formation-and-business-creation) · [5 §7](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) · [12 §4.5](core_12.000_violation_consequences.md#45-special-locks) · [12-C §9](subcore_12.030_consequence_orders_dissolution.md#9-dissolution) · [17 §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) · [XIII-B](#article-xiii-b-institutional-formation-and-business-creation) · [5 §4](core_05.000_charters.md#4-the-right-to-form-and-five-narrow-limits)
 </details>
 
 <details>
@@ -31,7 +31,7 @@
 - ロック対象経路で権限を取得、行使してはならない。自らまたは他者を通じた承継者設立は、資金提供、設計、指揮を含め権限取得に当たる。
 - 解除または縮小で終了し、ロックの範囲を超えない。
 
-- 暫定停止：第17章§4により管轄フォーラムが指定者に命じる。組織の公称目的または憲法上の制約との不一致、設立・運営時の欺罔や加害の意図がより確からしい場合に限る。 [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [17 §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
+- 暫定停止：第16章§4により管轄フォーラムが指定者に命じる。組織の公称目的または憲法上の制約との不一致、設立・運営時の欺罔や加害の意図がより確からしい場合に限る。 [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [17 §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
 - 指定組織の指定権限の取得や新組織への移転を禁じるが、設立全般を禁じない。
 - 同節に従い終了し、違反認定、ロック、資格記録や資格上の効果ではない。
 

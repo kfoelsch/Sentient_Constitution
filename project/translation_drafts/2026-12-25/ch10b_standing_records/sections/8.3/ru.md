@@ -1,6 +1,6 @@
 <!-- locale: ru -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: a10edb3df8581919f4d23d1051f069eac095b81e223f278636ea80f42b881b19 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: b97205db47c29c475f920f0957edd07e7e7a7d8871693a25d2e580d2c232bbcc -->
 <!-- source-title: 8.3 Challenge Received on the Standing Record -->
 <!-- source-anchor: #83-challenge-received-on-the-standing-record -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,12 +19,12 @@
     - **Уведомить:** уведомляет субъекта и любого заявителя; и
     - **Направить:** направляет к месту оспаривания, названному опубликованным путем Реестра:
       - **Место оспаривания:** орган, занимающий его по **CI-6.205 §2** (*Функциональное разделение и размещение мест*); или
-      - **Forum:** a forum with jurisdiction under **section 4.7** and [Глава Шестнадцать §5 Дела форумов: приём, места, записи и оспаривания](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (*Contests of Standing Records*).
-  - **Сначала опубликованный путь:** Следование опубликованному пути — обычный первый шаг по [Порядок споров](core_16.000_forum.md#dispute-sequencing). Компетентный форум доступен, если путь оспаривается, отсутствует, захвачен или не дает нужной защиты.
+      - **Forum:** a forum with jurisdiction under **section 4.7** and [Глава Пятнадцать §5 Дела форумов: приём, места, записи и оспаривания](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (*Contests of Standing Records*).
+  - **Сначала опубликованный путь:** Следование опубликованному пути — обычный первый шаг по [Порядок споров](core_15.000_forum.md#dispute-sequencing). Компетентный форум доступен, если путь оспаривается, отсутствует, захвачен или не дает нужной защиты.
 - **Кто решает:**
   - **Кто решает:** Хранитель и орган не решают спор ни на опубликованном пути, ни в форуме. Решает место оспаривания, занимающий его орган или форум, как указано выше.
   - **Оспаривание не есть запрос исправления:** Оно не запрашивает и не замораживает исправление. Рассказ оспаривающего, как и заявителя, — материал проверки по правилу *Заявления регистратора служат входными данными* и **разделу 6.1**, не проверка. Нельзя ссылаться на незавершенный спор, чтобы внести или отказать во внесении уже проверенной органом открытия версии.
 - **Срок и пробелы:**
-  - **Clock:** The tier windows under [Глава Семнадцать §5 Своевременное разрешение, уровни существенности и меры против задержек](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) and [Статья XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Своевременное разрешение и порог против задержек*) run from receipt.
+  - **Clock:** The tier windows under [Глава Шестнадцать §5 Своевременное разрешение, уровни существенности и меры против задержек](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) and [Статья XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Своевременное разрешение и порог против задержек*) run from receipt.
   - **Нет названного места:** Если орган для рассмотрения оспариваний не назван, спор не отбрасывается. Это дефект Устава системы или учреждения, поле 10 **CI-6.205 §6** (*Содержание, пересмотр и шаблон формирования уставов*). Дефект записывают, спор направляют надзорному форуму по **разделу 4.7**. Закрытие из-за отсутствия адресата — препятствование по [Статья XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) и **разделу 5.2** (*Препятствование подотчетности*).
 

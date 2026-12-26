@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 4a3e6f7c8aaa6fca7f25228f78a1c47eae1da4619e7437e114749a367da0d0ef -->
-<!-- canonical-section-sha256: 5f7a48f2a109234ee9bea0a703bc49fe210b71c649916d08a3b6559bc5726883 -->
+<!-- canonical-section-sha256: 8e3c7a199633cc3cc929ade56d40a7c2f005f576bdcc35f3eca6014ebd00cbf6 -->
 <!-- source-title: 5. Enforcement Realism and Remedy Systems -->
 <!-- source-anchor: #5-enforcement-realism-and-remedy-systems -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -8,7 +8,7 @@
 <a id="5-enforcement-realism-and-remedy-systems"></a>
 ### 5. 執行の実効性と救済制度
 
-<strong><span style="color: #2563eb;">実施：</span></strong> [救済制度と機関の救済能力](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+<strong><span style="color: #2563eb;">実施：</span></strong> [救済制度と機関の救済能力](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity).
 
 *平たく言えば、地位上の帰結と救済は現実の機関が実行できて初めて意味を持つ。本節は[第2章 §6.1 是正と救済](core_02.000_values_principles.md#61-correction-and-remedy)の原則をその仕組みに適用する。日々の人員、資金、滞留案件、承継の規則は機関の層にある。*
 
@@ -22,7 +22,7 @@
   - 履行を監視する。
   - 保護措置を執行する。
   - ロックを審査する。
-- **併読：** **第XVII-B条**（*救済と是正を受ける権利*）、およびフォーラム監督について[第16章](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)。
+- **併読：** **第XVII-B条**（*救済と是正を受ける権利*）、およびフォーラム監督について[第15章](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)。
 
 帰結が紙上だけなら地位統合は失敗する。採用者は適時に次を行う実務能力を維持しなければならない。
 

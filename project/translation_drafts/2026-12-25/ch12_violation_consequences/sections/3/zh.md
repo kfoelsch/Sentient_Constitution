@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: 17b54543e9e55b6a17ffd8b074db935bc0fad067f3bba9ea7e1af611a46da1b5 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: cba6a11ebc82e16a594d4356dbead42f8389fb9541974eb369eeb1a406bf31ab -->
 <!-- source-title: 3. Violation, Correction, and Prevention -->
 <!-- source-anchor: #3-violation-correction-and-prevention -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,4 +11,4 @@
 
 本节是问题3的违规一侧。起点是[副编10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)核实、[副编10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it)衡量的违规地位记录，仅据该记录决定救济、纠正和预防（[副编10-F §4.4 处理顺序](subcore_10.060_standing_integration.md#44-processing-order)，步骤4）。**独立性：** [§3 贡献后果](core_11.000_contribution_consequences.md#3-contribution-consequences)所述贡献不作为救济、纠正、保障、锁定分配或自愿公开承担责任表达的输入。它可以表明履行义务的能力，但不能改变义务或支持义务的未解决状态。唯一例外是违规后提供的帮助，可按[§3.1.2 救济](#312-remedy)计为返还性补偿；违规前的帮助从不计入。
 
-[第十六章](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)下的论坛监督这些决定的合法实施、异议、临时救济与及时移送。它们不替代本章依据经核实地位记录决定救济、纠正与预防的职责。论坛工作如何涉及地位记录本身见[副编10-B §4.7 论坛边界](subcore_10.020_standing_assessment.md#47-forum-boundary)。
+[第十五章](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)下的论坛监督这些决定的合法实施、异议、临时救济与及时移送。它们不替代本章依据经核实地位记录决定救济、纠正与预防的职责。论坛工作如何涉及地位记录本身见[副编10-B §4.7 论坛边界](subcore_10.020_standing_assessment.md#47-forum-boundary)。

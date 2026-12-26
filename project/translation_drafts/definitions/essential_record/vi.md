@@ -7,7 +7,7 @@ Unreviewed draft from Def.A2.4, source SHA-256 `0df54c7d7bca8ab04794d6ff358e7395
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Đơn vị chịu trách nhiệm: [Chapter Sixteen §5.7 Keeping Forum Case Records](../core_16.000_forum.md#57-keeping-forum-case-records) (16.000 §5.7) và [Chapter Twenty-Four §3.2 Custody Chain](../core_24.000_incorporation.md#32-custody-chain); đọc cùng [Subcore 17-D §4 Retention Classes and Physical Backup](../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup).
+- Đơn vị chịu trách nhiệm: [Chapter Fifteen §5.7 Keeping Forum Case Records](../core_15.000_forum.md#57-keeping-forum-case-records) (15.000 §5.7) và [Chapter Twenty-Three §3.2 Custody Chain](../core_22.000_incorporation.md#32-custody-chain); đọc cùng [Subcore 15-D §4 Retention Classes and Physical Backup](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup).
 - Đọc cùng:
   - [Constitutional Library](forums_and_routing.md#defa22-constitutional-library),
   - [Constitutional Archive](forums_and_routing.md#defa21-constitutional-archive),
@@ -21,9 +21,9 @@ Unreviewed draft from Def.A2.4, source SHA-256 `0df54c7d7bca8ab04794d6ff358e7395
 *Nói đơn giản: Hồ sơ thiết yếu lưu giữ thông tin mà trật tự hiến định không thể được tái lập nếu thiếu, bao gồm hồ sơ thông qua và bảo quản. Bản sao vật lý được giữ ở nhiều vùng để một thảm họa, vụ tịch thu hoặc sự chiếm đoạt đơn lẻ không thể xóa sạch chúng.*
 
 - **Đây là gì**
-  - **Trong phạm vi:** Một mục [Forum Case Record](forums_and_routing.md#defa25-forum-case-record) không thường lệ, hoặc một sổ đăng ký hay chỉ mục của [Constitutional Library](forums_and_routing.md#defa22-constitutional-library) hoặc [Constitutional Archive](forums_and_routing.md#defa21-constitutional-archive), mà trật tự hiến định không thể khắc phục nếu bị mất, như [Subcore 17-D §4 Retention Classes and Physical Backup](../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) liệt kê.
+  - **Trong phạm vi:** Một mục [Forum Case Record](forums_and_routing.md#defa25-forum-case-record) không thường lệ, hoặc một sổ đăng ký hay chỉ mục của [Constitutional Library](forums_and_routing.md#defa22-constitutional-library) hoặc [Constitutional Archive](forums_and_routing.md#defa21-constitutional-archive), mà trật tự hiến định không thể khắc phục nếu bị mất, như [Subcore 15-D §4 Retention Classes and Physical Backup](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) liệt kê.
       - Mọi [Constitutional Collision Record](interpretation_and_compliance.md#defi-i3-constitutional-collision-record) cũng là Hồ sơ thiết yếu.
-      - Hồ sơ thông qua trong chuỗi thông qua và hồ sơ bảo quản mà [Chapter Twenty-Four §3.2 Custody Chain](../core_24.000_incorporation.md#32-custody-chain) yêu cầu cũng là Hồ sơ thiết yếu.
+      - Hồ sơ thông qua trong chuỗi thông qua và hồ sơ bảo quản mà [Chapter Twenty-Three §3.2 Custody Chain](../core_22.000_incorporation.md#32-custody-chain) yêu cầu cũng là Hồ sơ thiết yếu.
       - [Standing Record](standing.md#defa312-standing-record) ở mức 5 trở lên trên một trong hai trục cũng là Hồ sơ thiết yếu ([Subcore 10-B §8.5 Physical Backup and Certified Copies](../subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)). Bản sao vật lý của hồ sơ này phải được giữ tại ít nhất ba địa điểm riêng biệt ở các vùng khác nhau, để không một thảm họa, vụ tịch thu, lệnh pháp lý hay sự chiếm đoạt nào tiếp cận được mọi bản sao.
       - Hồ sơ của từng [Major Influencer](governance_architecture.md#defa-s47-major-influencer) cũng là Hồ sơ thiết yếu ([Subcore 7-I §7.2 The Major-Influencer Record](../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record)).
       - Mọi Act Record về quyền hạn đặc biệt theo [Article XXVI-D](../core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) cũng là Hồ sơ thiết yếu (*Act Records for Exceptional Powers*).

@@ -33,7 +33,7 @@ Toda medida clandestina sob XXVII-A deve cumprir estas salvaguardas.
 
 - **Autorização independente:** Medidas intrusivas e etapas investigativas sigilosas exigem autorização legal independente prévia. A ação imediata para impedir dano material iminente é excepcionalmente permitida quando a demora frustraria o objetivo. A revisão posterior começa no prazo de revisão pronta, as provas são preservadas e a medida expira automaticamente sem reautorização tempestiva. A ação urgente e toda reautorização são registradas conforme XXVI-D.
 
-- **Sem evasão:** Nenhuma instituição pode obter, solicitar, comprar, receber, lavar ou usar informações por parceiros estrangeiros, intermediários, atores privados ou órgãos domésticos paralelos para evitar os limites constitucionais da coleta ou derivação direta. [Revisão pronta](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) · [Preservação de provas](definitions/transparency_and_audit.md#defo13-evidence-preservation)
+- **Sem evasão:** Nenhuma instituição pode obter, solicitar, comprar, receber, lavar ou usar informações por parceiros estrangeiros, intermediários, atores privados ou órgãos domésticos paralelos para evitar os limites constitucionais da coleta ou derivação direta. [Revisão pronta](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review) · [Preservação de provas](definitions/transparency_and_audit.md#defo13-evidence-preservation)
 
 - **Estados internos:** Segurança e inteligência só podem inferir, reconstruir, simular ou representar estados internos protegidos sob limites constitucionais iguais ou mais rigorosos que os do acesso direto. Modelos comportamentais, preditivos ou analíticos não podem contornar a proteção por inferência indireta.
 

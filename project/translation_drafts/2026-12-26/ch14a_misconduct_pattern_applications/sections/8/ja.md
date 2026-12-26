@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: ebd0ab50089fe75ba7c268ffa29346d38465ad58d94bd38c067ce507b6250745 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: eeba55143466ee12a5dccfb9e55b59e98e416f59568c8187cd532f03f77d4e8f -->
 <!-- source-title: 8. Obstruction of Accountability: Criteria Interaction -->
 <!-- source-anchor: #8-obstruction-of-accountability-criteria-interaction -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -96,7 +96,7 @@
 本節は次を**行わない**。
 - すべての妨害認定を反憲法的不正行為審査の対象にすること；
 - 説明責任妨害をACMDと同一視すること；または
-- 常設測定、通常のロック、審理の場の監督をサブコア10-D、第12章、第16章から移すこと。
+- 常設測定、通常のロック、審理の場の監督をサブコア10-D、第12章、第15章から移すこと。
 
 包括的類型の評価を、本ファイルの既存のACMD基準と適正手続の保護措置に付す。
 
@@ -106,4 +106,4 @@
 
 **前のファイル：** [core_14.000_misconduct_designation.md](core_14.000_misconduct_designation.md)
 
-**次のファイル：** [core_16.000_forum.md](core_16.000_forum.md)
+**次のファイル：** [core_15.000_forum.md](core_15.000_forum.md)

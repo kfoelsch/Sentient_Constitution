@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 15417de324d3f6a69f49a6f81a970bc50b27d0d811f7d649b274f57a91e31cf9 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: edce84461773a66d173b072183870b517c7aa630a495cf4dc38a3b80f29d2e9c -->
 <!-- source-title: 4.1.1 Rights-Floor Waiver Conduct -->
 <!-- source-anchor: #411-rights-floor-waiver-conduct -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -17,4 +17,4 @@
   - 헌법이 요구하는 **감사 가능성** 또는 **이의 제기 가능성**; లేదా
   - 그 보호를 실현하는 데 필요한 **지위**.
 - 조건이 보호를 무력화하거나 좁히거나 사용을 위축시키며 **필요성**과 **비례성**으로 정당화되지 않으면 포함된다(**제2장**과 **제3장** 참조).
-- 채택 문서 자체는 제외된다. **제22장**이 그 유효성 규칙을 정한다.
+- 채택 문서 자체는 제외된다. **제21장**이 그 유효성 규칙을 정한다.

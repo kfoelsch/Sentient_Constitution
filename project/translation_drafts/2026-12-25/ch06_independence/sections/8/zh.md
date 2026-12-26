@@ -12,7 +12,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">溯源</span></strong></summary>
 
-- 上游依据: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [第17章 §5.1 — 紧急措施与继续行动的举证责任](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [默认临时立场](core_02.020_interaction_interpretation.md#default-interim-posture).
+- 上游依据: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [第16章 §5.1 — 紧急措施与继续行动的举证责任](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [默认临时立场](core_02.020_interaction_interpretation.md#default-interim-posture).
 - 下游：指定实施文本中的事件、遏制、发布、持续及事后审查流程。
 - 参阅:
   - [及时性](definitions/apex_timeliness_leg.md#timeliness-constitutional);

@@ -1,6 +1,6 @@
 <!-- locale: id -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 60c7491a897a97b7bfdc274b8c25e086ab5ccb7522ce3afd34dadf53b21feae5 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: f7393408e3393d210dc9575f56d7a3cfc955af67c53c8843609be3ec356517af -->
 <!-- source-title: 8. Handling a Standing Record -->
 <!-- source-anchor: #8-handling-a-standing-record -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,12 +28,12 @@
   - **Keberatan:**
     - [Dapat digugat](definitions/accountability_and_redress.md#defa-s17-contestability) dan
     - [Pasal XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*keberatan pada catatan dicatat dan diteruskan sebelum pengajuan apa pun*)
-    - [Bab Enam Belas §5](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (16.000 §5) (*keberatan atas catatan setelah tiba di forum*)
+    - [Bab Lima belas §5](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (15.000 §5) (*keberatan atas catatan setelah tiba di forum*)
   - **Waktu dan salinan:**
-    - [Bab Tujuh Belas §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*jangka tingkat yang tidak boleh diperpanjang oleh penguasaan*) dan
+    - [Bab Enam belas §5](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*jangka tingkat yang tidak boleh diperpanjang oleh penguasaan*) dan
     - [Pasal XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperabilitas, Portabilitas, dan Integritas Keluar*) (*yang boleh dihilangkan dari salinan catatan sendiri*)
     - [Pasal XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Batas Minimum Penyelesaian Tepat Waktu dan Anti-Penundaan*); dan
-    - [Subkor 17-D §4 Kelas Retensi dan Cadangan Fisik](subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) (*Catatan Esensial dan tempat cadangan fisiknya*)
+    - [Subkor 16-D §4 Kelas Retensi dan Cadangan Fisik](subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) (*Catatan Esensial dan tempat cadangan fisiknya*)
 - Hilir: [Subkor 10-D §3 Pertanyaan 2 hanya mengukur catatan yang dimasukkan menurut §7 dan bagian ini](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it); [Subkor 10-F Integrasi Status](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*dampak Pertanyaan 3 terlacak ke catatan teratribusi*).
 
 </details>

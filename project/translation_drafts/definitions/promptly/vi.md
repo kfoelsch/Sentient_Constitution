@@ -5,7 +5,7 @@ Bản dịch dự thảo chưa được rà soát. Nguồn tiếng Anh: `definit
 <details>
 <summary><strong>Dấu vết</strong></summary>
 
-- Nguồn có thẩm quyền: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5).
+- Nguồn có thẩm quyền: [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5).
 - Thành phần cụm: không có.
 - Đọc cùng [Tier Window](../timing_and_urgency.md#defc-i41-tier-window) và [Intake Target](../timing_and_urgency.md#defc-i24-intake-target).
 
@@ -25,7 +25,7 @@ Bản dịch dự thảo chưa được rà soát. Nguồn tiếng Anh: `definit
     - Việc rà soát biện pháp đang có hiệu lực, tiếp nhận và thông báo, vì văn bản quy định trách nhiệm nêu thời hạn cụ thể;
     - Nghĩa vụ lập hồ sơ hành động “tại thời điểm hành động”. Các nghĩa vụ này theo [Chapter Two §15.4 Document at Action](../core_02.040_stewardship_capacity_principles.md#154-document-at-action) như mặc định thiết kế hồ sơ, chứ không phải một thời hạn.
   - **Phụ thuộc:** Không có.
-  - Các cấp độ, thời hạn và kỷ luật chống trì hoãn được nêu tại [Chapter Seventeen §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). Mục này chỉ nêu ý nghĩa trong Chapter Three.
+  - Các cấp độ, thời hạn và kỷ luật chống trì hoãn được nêu tại [Chapter Sixteen §5](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). Mục này chỉ nêu ý nghĩa trong Chapter Three.
 
 <a id="promptly-a"></a>
 - **Đo lường và đánh giá**

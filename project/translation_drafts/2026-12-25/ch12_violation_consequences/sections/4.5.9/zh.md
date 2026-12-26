@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: adca0d876c2ce84575a9e411b08130553e00aeecc761c97186b3814d6b0edb56 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: e8d2ee7292fc4cea95382a56ec08ee98e9460c166f3513efa126ce7c8ff28d4f -->
 <!-- source-title: 4.5.9 Risk Authority Standing Lock -->
 <!-- source-anchor: #459-risk-authority-standing-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,7 +25,7 @@
 
 **期限及排除事项：**
 
-- **期限：**与误管风险相称，按承载风险者的类别确定，取[第十七章§5 及时解决、重要性分级与防拖延纪律](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)认证间隔的五倍并倒序对应类别，故 A 类风险采用最长的 P 类间隔五次。按严重性、范围和持续时间可至两倍，不可逆伤害至少为 C 类期限，通知后仍持续则加倍。
+- **期限：**与误管风险相称，按承载风险者的类别确定，取[第十六章§5 及时解决、重要性分级与防拖延纪律](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)认证间隔的五倍并倒序对应类别，故 A 类风险采用最长的 P 类间隔五次。按严重性、范围和持续时间可至两倍，不可逆伤害至少为 C 类期限，通知后仍持续则加倍。
 - **提前放宽：**基础期限过半后，可依独立认定分阶段重新开放职位；通知后仍持续失败者不得如此。
 - **解除方式：**期限后，在补救开启、原因纠正、缩减规模下的妥善风险管理经核实且独立认定风险实质降低时，分领域分阶段解除。绝不单凭时间。
 - **绝不适用于：**诚实错误、未提供的能力、已披露同意且谨慎管理的风险、性情或信念、无权拒绝却执行选择，或提出风险。

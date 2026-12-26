@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Truy vết</span></strong></summary>
 
-- [§19.1.2](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) · [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries)
+- [§19.1.2](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) · [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [19-E §3](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries)
 </details>
 
 <br>
@@ -31,4 +31,4 @@ Lợi ích mua ảnh hưởng: thành viên, người xét, quan chức và nhâ
 - Cơ quan công bố quy tắc sau phục vụ theo lợi ích thực chất. Cấm nhận vai trò hay lợi ích gắn với vụ đã xử lý đến hết thời gian chờ hoặc có chấp thuận độc lập công bố.
 - Mặc định năm năm từ lần tham gia cuối. Có thể dài hơn, ngắn hơn chỉ khi lợi ích thấp và công bố lý do. Rời Vai trò Chính công thì không nhận Vai trò Chính tư có lương hay không tại tổ chức C trở lên trong năm năm từ ngày rời, dù chưa xử lý vụ của nó. Dùng thời gian dài hơn và không rút ngắn thời gian sau. [2 §17.9](core_02.050_governance_incentive_application.md#179-private-primary-roles)
 
-Trái phiếu công bắt buộc thành viên hội đồng giữ làm lương theo 18 §10.2 không là xung đột về tài chính công. Việc giữ nợ công khác theo tiểu điều này. [18 §10.2](core_18.000_assemblies.md#102-the-bond-part)
+Trái phiếu công bắt buộc thành viên hội đồng giữ làm lương theo 18 §10.2 không là xung đột về tài chính công. Việc giữ nợ công khác theo tiểu điều này. [18 §10.2](core_16.000_assemblies.md#102-the-bond-part)

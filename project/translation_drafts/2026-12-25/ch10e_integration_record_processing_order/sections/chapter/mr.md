@@ -1,6 +1,6 @@
 <!-- locale: mr -->
-<!-- source-file-sha256: 6d548d329a1f705a2f33831897260896bd62d655c7ba9557921717d1699ab55d -->
-<!-- canonical-section-sha256: be79688fabd04e9fb18f89b95cee603b4bca12f0edfe670b419df61a7a71cbab -->
+<!-- source-file-sha256: 0584beb20e897e18b90222a0f3681c4e2a0ca1f7d15c8a90312db09272520a5d -->
+<!-- canonical-section-sha256: b6d7c481f7f66bd4ae78b097f5c956ce49073c445bdd2ea04d6c313e3ef724a3 -->
 <!-- source-title: SUBCORE 10-E: INTEGRATION RECORD AND PROCESSING ORDER -->
 <!-- source-anchor: #subcore-10-e-integration-record-and-processing-order -->
 <!-- translation-status: AI-assisted, unreviewed -->

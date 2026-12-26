@@ -1,6 +1,6 @@
 <!-- locale: id -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 0cf9c5e71b579266f3a9a2b72cda61a3b3ebd2a2616fc0d14008472efb4680c4 -->
+<!-- canonical-section-sha256: 4964522c13795926bc98f76b369069feee807be5609e44e9b8ff33faa50b3602 -->
 <!-- source-title: 7. Due-Process Safeguards, Remedy, and Prevention -->
 <!-- source-anchor: #7-due-process-safeguards-remedy-and-prevention -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -23,7 +23,7 @@
   - [Subinti 14-A — §7.2](subcore_14.010_misconduct_pattern_applications.md#72-infrastructure-denial-destruction-or-dependency-cutoff-conduct) (*Penolakan infrastruktur, penghancuran, atau pemutusan ketergantungan*);
   - [Subinti 14-A — §8](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction) (*Penghalangan akuntabilitas*).
 - Jalur bawah: [§7.1](#71-remedy-and-correction-anti-constitutional) (*Perbaikan dan Koreksi (Anti-Konstitusional)*); [§7.2](#72-prevention--anti-constitutional-locks) (*Pencegahan — Kunci Anti-Konstitusional*); [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*Ekspresi Akuntabilitas Publik Sukarela (Anti-Konstitusional)*).
-- Disiplin forum: [Bab Enam Belas §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) dan [Bab Tujuh Belas §4 Eskalasi dan Pertanyaan untuk Putusan](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) mencakup pimpinan bawaan Integritas, penerapan proses hukum dalam keluarga forum, pemindahan, dan sertifikasi. Baca **bagian 7** bersama **Pasal XXIX** (*Keadilan Setelah Pelanggaran Terverifikasi*) dalam **Bab Empat**.
+- Disiplin forum: [Bab Lima belas §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) dan [Bab Enam belas §4 Eskalasi dan Pertanyaan untuk Putusan](core_15.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (16.000 §4) mencakup pimpinan bawaan Integritas, penerapan proses hukum dalam keluarga forum, pemindahan, dan sertifikasi. Baca **bagian 7** bersama **Pasal XXIX** (*Keadilan Setelah Pelanggaran Terverifikasi*) dalam **Bab Empat**.
 - Baca dengan: [Artikel XXIX-A: Tujuan dan Cakupan Keadilan](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) untuk perlindungan tinjauan dan publikasi; [Subcore 3-A hingga 3-C](subcore_03.010_definition_structure.md) standar pelacakan untuk publikasi; [Bab Dua Belas §3](core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (12.000 §3)(*Pelanggaran, Koreksi, dan Pencegahan*) untuk perbaikan umum → kunci → tata bahasa ekspresi bagian ini berspesialisasi.
 </details>
 

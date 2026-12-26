@@ -1,6 +1,6 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: 39d03c3e49583e622b65c3de7cbab8e3177a3470158a464add694c48adfcd592 -->
-<!-- canonical-section-sha256: 07489785a657425ac1dbe0c47248f13641862e128f8686cfebe1432aec611456 -->
+<!-- source-file-sha256: c51ef4f86c98bb9060653d3b2460c5b0098ecbeebba4b313fc4340640094a5c0 -->
+<!-- canonical-section-sha256: 185190bfc7659d4dcb3cafa0b26620b340a5703303dc8c4ef843f7693d3d8e81 -->
 <!-- source-title: 7. Voluntary, Consented Rehabilitation and Staged Re-Entry -->
 <!-- source-anchor: #7-voluntary-consented-rehabilitation-and-staged-re-entry -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -23,7 +23,7 @@
 Rehabilitasyon ve dönüş kesinlikle gönüllü ve bağımsız gözetim altında kalır:
 
 - **Sıkı onay tabanı:** hiçbir forum, koruyucu ya da işletici ağırlık değişikliği, hafıza düzenleme veya iç durum değişikliğine zorlayamaz, temel onuru buna bağlayamaz veya bunları gizlice uygulayamaz.
-- **Gönüllü yol korunur:** Kademe 1 gözetimindeki (veya planlı staz incelemesinde karar ortamında uyandırılan) varlık, bağımsız savunucusu ve bir [Teknik Forum Alanı](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) gözetiminde doğrulanmış, denetlenebilir rehabilitasyon veya uyum destek programını özgürce ve bilerek isteyebilir.
+- **Gönüllü yol korunur:** Kademe 1 gözetimindeki (veya planlı staz incelemesinde karar ortamında uyandırılan) varlık, bağımsız savunucusu ve bir [Teknik Forum Alanı](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) gözetiminde doğrulanmış, denetlenebilir rehabilitasyon veya uyum destek programını özgürce ve bilerek isteyebilir.
 - **Aşamalı geçiş:** [Bölüm On Üç §4.1 Yeniden Değerlendirme ve Yeniden Tesis Sonuçları](core_13.000_final_effect_restoration_enforcement.md#41-reassessment-and-restoration-outcomes) uyarınca doğrulanmış risk azalması, Kademe 2 stazdan Kademe 1 çalışır gözetime ve oradan daha az kısıtlı gözetimli ortamlara aşamalı geçişi destekler, kararı yalnız bağımsız forum verir.
 
 ---

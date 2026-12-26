@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: 30aaee79b095b24cbd057860d84040a195bccddc41fef8d7cb3a85d30ee36501 -->
-<!-- canonical-section-sha256: b7f81fa4093649afedb1449f73a318b649e120f09691ad4b4ba5bb2f9c4ab0a9 -->
+<!-- canonical-section-sha256: 1214656add031928ceb02b4a24561889a28a36feaf97d0ef1d5a22353ed3e632 -->
 <!-- source-title: Article XXIV-D: Open Formats and Standards -->
 <!-- source-anchor: #article-xxiv-d-open-formats-and-standards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -55,7 +55,7 @@
 
   Sự tiện lợi, tiết kiệm chi phí cho người vận hành hoặc vị thế đã có không tự nó biện minh cho định dạng đóng. Định dạng đóng mà tác động chủ yếu là ngăn thoát ra hoặc chuyển đổi vi phạm **Article XXIV-C** (*Anti-Lock-In Rule*).
 - **Chuyển tiếp áp dụng:** Hệ thống đã hoạt động khi tiểu điều khoản này lần đầu áp dụng phải công bố kế hoạch di chuyển và mặc định đáp ứng các nghĩa vụ về tương tác, định dạng nội bộ và dữ liệu công khai trong vòng **một năm**.
-  - Bên áp dụng có thể đặt thời hạn chuyển tiếp áp dụng khác nhau cho các lớp hệ thống, kèm lý do công bố, thông qua việc đưa vào áp dụng theo [Chapter Twenty-Four](core_24.000_incorporation.md).
+  - Bên áp dụng có thể đặt thời hạn chuyển tiếp áp dụng khác nhau cho các lớp hệ thống, kèm lý do công bố, thông qua việc đưa vào áp dụng theo [Chapter Twenty-Three](core_22.000_incorporation.md).
   - Chỉ có thể gia hạn trong hoàn cảnh đặc biệt thông qua lý do có tài liệu, có thể xem xét và giới hạn thời gian, theo các yêu cầu về gánh nặng biện minh hiện hành.
   - Nghĩa vụ thoát khỏi hệ thống không thuộc diện chuyển tiếp áp dụng.
 - **Phạm vi và giới hạn:**

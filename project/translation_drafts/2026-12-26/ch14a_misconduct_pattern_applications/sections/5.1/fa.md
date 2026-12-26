@@ -1,6 +1,6 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: b27a86fc531178d4cd0123f00bab898b5505d09382162dd3ea7af0913c936131 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 15869295d3775b173de2718cc24f993ff12980fe6c46dfc9a4e21a22434d9ce8 -->
 <!-- source-title: 5.1 Bribery and Improper Benefit Exchange -->
 <!-- source-anchor: #51-bribery-and-improper-benefit-exchange -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
 - متن بالادست: [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*مجموعه معیارها*); [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*تعیین جایگاه ۷–۹ محور نقض*); [§7](core_14.000_misconduct_designation.md#7-due-process-safeguards-remedy-and-prevention) (*تضمین‌های دادرسی منصفانه، جبران و پیشگیری*).
-- زمینه یکپارچگی و حکمرانی: [فصل شانزدهم](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) برای ارجاع خانواده یکپارچگی، وقتی تعیین نهایی فصل چهاردهم موضوع اصلی است، و [فصل بیستم](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000) وقتی اقتدار حکمرانی، انتخاب یا مشروعیت امانت‌داری به‌طور مادی تحریف شده است.
+- زمینه یکپارچگی و حکمرانی: [فصل پانزدهم](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) برای ارجاع خانواده یکپارچگی، وقتی تعیین نهایی فصل چهاردهم موضوع اصلی است، و [فصل نوزدهم](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) وقتی اقتدار حکمرانی، انتخاب یا مشروعیت امانت‌داری به‌طور مادی تحریف شده است.
 - همراه بخوانید:
   - **پاسخ‌گویی و ممیزی:**
     - [پاسخگویی](definitions/apex_accountability_leg.md#accountability),
@@ -23,7 +23,7 @@
   - **انصاف و تصرف:**
     - [انصاف رویه‌ای](definitions/community_and_fairness.md#defp-s31-procedural-fairness), و
     - [تصرف سامانه](definitions/capture_and_resistance.md#defc-s102-system-capture).
-- زمینه اجرا: کنترل‌های ممیزی‌پذیری مبارزه با فساد و نفوذ ناموجه در [CJS-3.110 §6 — تضمین یکپارچگی و عملیات تاب‌آوری](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) و کنترل‌های پذیرفته‌شده حکمرانی مشوق‌ها و امانت‌داری مالی در **[CS-20.305 — امانت‌داری سامانه حیاتی](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)** و **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*تخصیص منابع و امانت‌داری مالی*)، هرگاه ارتباط اساسی داشته باشند.
+- زمینه اجرا: کنترل‌های ممیزی‌پذیری مبارزه با فساد و نفوذ ناموجه در [CJS-3.110 §6 — تضمین یکپارچگی و عملیات تاب‌آوری](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) و کنترل‌های پذیرفته‌شده حکمرانی مشوق‌ها و امانت‌داری مالی در **[CS-19.305 — امانت‌داری سامانه حیاتی](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)** و **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*تخصیص منابع و امانت‌داری مالی*)، هرگاه ارتباط اساسی داشته باشند.
 
 </details>
 

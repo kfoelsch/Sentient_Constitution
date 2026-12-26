@@ -1,5 +1,5 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
 <!-- canonical-section-sha256: 3905a1f9432747044d569f812ecaa9de02784ca9db6352064cb0eeb1aad76bc5 -->
 <!-- source-title: 6.2.1 Covered Conduct -->
 <!-- source-anchor: #621-covered-conduct -->

@@ -1,4 +1,4 @@
-<!-- Locale: ko | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: a3507e5686198f85ed2ddb26dbc8a0748609f718825cc9c1faab71f2d397c597 | Source title: Article XXXI-A: Bounded Interpretive Mandate and Public Reasons | Source anchor: #article-xxxi-a-bounded-interpretive-mandate-and-public-reasons | AI-assisted, unreviewed -->
+<!-- Locale: ko | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: 49f357d9da328008566df77acc661e6ed4215781038b73023d37157fc77c6a06 | Source title: Article XXXI-A: Bounded Interpretive Mandate and Public Reasons | Source anchor: #article-xxxi-a-bounded-interpretive-mandate-and-public-reasons | AI-assisted, unreviewed -->
 
 #### 제XXXI-A조: 제한된 해석 권한과 공개 이유
 
@@ -27,7 +27,7 @@
 - **제한된 권한:** **헌법** 포럼은 한정된 주제에 대해서만 구속력 있는 해석 결정을 내릴 수 있다.
   - **헌법적** 범위;
   - 권리 최저선과의 양립성;
-  - 제안된 개정안이 이 헌법의 핵심 보호를 약화하는지 여부([제21장 §4](core_21.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity)의 실질 시험 1 — 실질적 비퇴행 유효성에 실패하는지 여부). 이 판단은 공개 의견 기간이 끝난 뒤 내려야 한다([제22장 §3.2](core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (*제안, 청문 및 의견 제출 기간*));
+  - 제안된 개정안이 이 헌법의 핵심 보호를 약화하는지 여부([제20장 §4](core_19.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity)의 실질 시험 1 — 실질적 비퇴행 유효성에 실패하는지 여부). 이 판단은 공개 의견 기간이 끝난 뒤 내려야 한다([제21장 §3.2](core_20.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (*제안, 청문 및 의견 제출 기간*));
   - **제1장부터 제14장까지**의 충돌 해결. 여기에는 **제4장**의 기초적 권리가 포함된다.
 - **한계:** 헌법 포럼과 그 패널은 다음을 해서는 안 된다.
   - 무제한 정책 통제권을 취한다고 간주하는 행위;

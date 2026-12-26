@@ -1,5 +1,5 @@
 <!-- locale: es -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
 <!-- canonical-section-sha256: 8e2f8bfbd049f653cc8cb1dfc201a4d1a5dad4133df127f4ff82109a993fcce7 -->
 <!-- source-title: 4.4.3 Duty to Resist -->
 <!-- source-anchor: #443-duty-to-resist -->

@@ -1,5 +1,5 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
 <!-- canonical-section-sha256: e897b573a9b2b8eac3a8f6932a60856693f148f61d8c338c39470fffcfd4482c -->
 <!-- source-title: 6.1 Reward, Protection, or Normalization of Anti-Constitutional Conduct -->
 <!-- source-anchor: #61-reward-protection-or-normalization-of-anti-constitutional-conduct -->

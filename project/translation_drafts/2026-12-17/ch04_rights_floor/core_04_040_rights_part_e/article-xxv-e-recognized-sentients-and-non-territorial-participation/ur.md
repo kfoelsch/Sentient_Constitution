@@ -1,7 +1,7 @@
 <!--
 locale: ur
 source_file_sha256: 9903fc88da961ae819b4f796b650031de4a5e93c86a34eca3aef6463a8ac7b65
-source_section_sha256: 3914ec473361ec753529520e013c66cc8e392e67a69b3926c09666e514dbc666
+source_section_sha256: abf8727b38ca354ec26b75f7d6c8132ef2f6255c78788a2b6cadf3222f6a8b22
 source_title: Article XXV-E: Recognized Sentients and Non-Territorial Participation
 source_anchor: #article-xxv-e-recognized-sentients-and-non-territorial-participation
 status: AI-assisted draft; requires human review
@@ -12,7 +12,7 @@ status: AI-assisted draft; requires human review
 <summary><strong><span style="color: #2563eb;">ماخذ</span></strong></summary>
 
 - بالادست اصول: [باب دوم §7 آزادی](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) اور [باب دوم §16.4 ہم آہنگ خود تنظیم](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) (2.040 §16.4)۔
-- ساتھ پڑھیں: صفر نظام نہ ہونے کی کم از کم ضمانت کے لیے [آرٹیکل XXV-C](#article-xxv-c-non-statelessness) (*بے ریاست نہ ہونا*)؛ بنیادی/متبادل شناخت اور محدود حیثیت کے لیے [آرٹیکل XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) (*شناخت کی ذمہ داری، عبوری تسلسل، اور محدود حیثیت*)؛ حقِ رائے دہی کے قواعد کے لیے [آرٹیکل X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*حکمرانی میں شرکت اور ووٹ کا استحقاق*) اور [ذیلی کور 20-C ووٹ کا استحقاق](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement)؛ تعاون کی حیثیت اور اہلیتی اجازتوں کے لیے [آرٹیکل XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*حیثیت اور شرکت کی حالت*)؛ رازداری اور شناخت کے تحفظ کے لیے [ذیلی کور 4-A ڈیٹا کی اقسام](subcore_04.010_data_types.md#subcore-4-a-data-types)۔
+- ساتھ پڑھیں: صفر نظام نہ ہونے کی کم از کم ضمانت کے لیے [آرٹیکل XXV-C](#article-xxv-c-non-statelessness) (*بے ریاست نہ ہونا*)؛ بنیادی/متبادل شناخت اور محدود حیثیت کے لیے [آرٹیکل XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) (*شناخت کی ذمہ داری، عبوری تسلسل، اور محدود حیثیت*)؛ حقِ رائے دہی کے قواعد کے لیے [آرٹیکل X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*حکمرانی میں شرکت اور ووٹ کا استحقاق*) اور [ذیلی کور 19-C ووٹ کا استحقاق](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement)؛ تعاون کی حیثیت اور اہلیتی اجازتوں کے لیے [آرٹیکل XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*حیثیت اور شرکت کی حالت*)؛ رازداری اور شناخت کے تحفظ کے لیے [ذیلی کور 4-A ڈیٹا کی اقسام](subcore_04.010_data_types.md#subcore-4-a-data-types)۔
 +</details>
 +
 +<details>
@@ -39,7 +39,7 @@ status: AI-assisted draft; requires human review
 +  - آزاد فورمز اور [تلافی اور ازالہ](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) تک رسائی حاصل کرے۔
 +
 +  جسمانی سرحدیں، بیرونی ریاست کی شہریت، جسمانی رہائش نہ ہونا، یا بنیادی نظام کسی باشعور ہستی کو مجازی یا غیر علاقائی اختیار کرنے والی برادری میں شناخت مانگنے، شرکت کرنے، یا تعاون کرنے سے روکنے کے لیے استعمال نہیں کیے جا سکتے۔
-+- **غیر علاقائی شرکت بمقابلہ مقامی علاقائی ووٹ کا حق:** شناخت بنیادی حقوق کی منزل کی حیثیت، تعاون کے راستوں، اور غیر علاقائی برادری میں شرکت کو یقینی بناتی ہے۔ جہاں اختیار کرنے والا نظام جسمانی علاقے (مثلاً زمین، مقامی بنیادی ڈھانچے، یا جسمانی رہائش) پر بھی حکمرانی کرے، وہاں وہ **آرٹیکل X-B** (*حکمرانی میں شرکت اور ووٹ کا استحقاق*) اور [ذیلی کور 20-C ووٹ کا استحقاق](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) کے تحت صرف مقامی علاقائی ووٹ یا جسمانی میزبانی کو مقامی مفاد یا رہائش سے وابستہ کر سکتا ہے، مگر تسلیم شدہ باشعور ہستی کے بنیادی حقوق، تعاون کے کریڈٹ، یا غیر علاقائی شرکت کو کم نہیں کر سکتا۔
++- **غیر علاقائی شرکت بمقابلہ مقامی علاقائی ووٹ کا حق:** شناخت بنیادی حقوق کی منزل کی حیثیت، تعاون کے راستوں، اور غیر علاقائی برادری میں شرکت کو یقینی بناتی ہے۔ جہاں اختیار کرنے والا نظام جسمانی علاقے (مثلاً زمین، مقامی بنیادی ڈھانچے، یا جسمانی رہائش) پر بھی حکمرانی کرے، وہاں وہ **آرٹیکل X-B** (*حکمرانی میں شرکت اور ووٹ کا استحقاق*) اور [ذیلی کور 19-C ووٹ کا استحقاق](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement) کے تحت صرف مقامی علاقائی ووٹ یا جسمانی میزبانی کو مقامی مفاد یا رہائش سے وابستہ کر سکتا ہے، مگر تسلیم شدہ باشعور ہستی کے بنیادی حقوق، تعاون کے کریڈٹ، یا غیر علاقائی شرکت کو کم نہیں کر سکتا۔
 +
 +**سرحد پار تحفظ اور تکثیریت:**
 +

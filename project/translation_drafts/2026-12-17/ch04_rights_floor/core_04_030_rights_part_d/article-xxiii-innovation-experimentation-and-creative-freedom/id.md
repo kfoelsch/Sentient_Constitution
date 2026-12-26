@@ -1,6 +1,6 @@
 <!-- locale: id -->
 <!-- source-file-sha256: 0d34e32fcc8524dad424611771ebf93da4791e53c68b6d9eee7882a72db2bb6b -->
-<!-- canonical-section-sha256: 4231cdcd793c09c55b942a7c7c3ee3a220ecc2c071fd82d53df8841968a5a516 -->
+<!-- canonical-section-sha256: 0b90cf6fdb19aa170f294de3a62804ac74e8f7dceca74178be2a8b8b3dd5dac5 -->
 <!-- source-title: Article XXIII: Innovation, Experimentation, and Creative Freedom -->
 <!-- source-anchor: #article-xxiii-innovation-experimentation-and-creative-freedom -->
 <!-- translation-status: AI-assisted, unreviewed -->

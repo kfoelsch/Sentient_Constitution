@@ -8,7 +8,7 @@ Rascunho de tradução assistida por IA, não revisado. Fonte inglesa `definitio
 <summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
 - Fonte a montante: Princípios: [Capítulo Dois §3.1 Justiça](../../../../../../../core_02.000_values_principles.md#31-fairness) (2.000 §3.1), especialmente [Capítulo Dois §3.1.2 Benefícios e Encargos](../../../../../../../core_02.000_values_principles.md#312-benefits-and-burdens) (2.000 §3.1.2).
-- Fonte a jusante: [Capítulo Vinte e Um §3 Piso de Não Regressão](../../../../../../../core_21.000_non_regression.md#3-non-regression-floor) (21.000 §3) (*compensações entre classes*).
+- Fonte a jusante: [Capítulo Vinte §3 Piso de Não Regressão](../../../../../../../core_19.000_non_regression.md#3-non-regression-floor) (20.000 §3) (*compensações entre classes*).
 - Ler em conjunto com:
   - [Características Protegidas](../../../../definitions/community_and_fairness.md#defp-s33-protected-characteristics),
   - [Justiça Substantiva](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness),

@@ -1,5 +1,5 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 0001dd51af3c357b0519d7ab8810c05abf9dd7ea2016bd9f60feb22237e1f736 -->
+<!-- source-file-sha256: f3344c49915409bdf5b707fb699b18cd45f1fc4891649dc50d2cf7f55a3c4f89 -->
 <!-- canonical-section-sha256: b31ee97f94c713acf50a5801c768666e141656ec82e67d535304fe6af227b380 -->
 <!-- source-title: 9.2 Entries to Publish -->
 <!-- source-anchor: #92-entries-to-publish -->

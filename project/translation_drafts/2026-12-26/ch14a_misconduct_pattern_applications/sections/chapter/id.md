@@ -1,6 +1,6 @@
 <!-- locale: id -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 58ad0dd390c35a7f48584357beee2da372545bfc1829c8aabf43b3a0d17afe79 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: cc2ce7e0e9cfc4ffebaf0ecc5be1eccefb6eef9cba4f690f6198e70fbd1d6315 -->
 <!-- source-title: SUBCORE 14-A: ANTI-CONSTITUTIONAL MISCONDUCT — PATTERN APPLICATIONS AND CRITERIA ROUTING -->
 <!-- source-anchor: #subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@
 > - **Aturan anti-pemindahan:** Subinti 14-A tidak mengulang kriteria ACMD, aturan penerapan, atau perlindungan proses hukum Bab Empat Belas. Mekanisme operasional forum, sistem, dan institusi tetap berada dalam bab pemiliknya.
 >
 > **Hulu:** [Bab Empat Belas](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*kriteria dan perlindungan penetapan*); Subinti 10-F Pertanyaan 3 tentang cerminan dua lapis kunci jalur terbatas jika disebutkan.
-> **Hilir:** integrasi dampak status Subinti 10-F setelah ACMD final; penyaluran kasus dan sertifikasi forum Bab Enam Belas.
+> **Hilir:** integrasi dampak status Subinti 10-F setelah ACMD final; penyaluran kasus dan sertifikasi forum Bab Lima belas.
 
 </details>
 

@@ -1,6 +1,6 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
-<!-- canonical-section-sha256: 0f71b9dae9481d91684e584f85bc85407172a8bcd34687192e68436783a78c3c -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
+<!-- canonical-section-sha256: 3ba9593b01fb1007dc6478a5516312b7bc9b8406d62311b9819cfac4e7973b57 -->
 <!-- source-title: 4. Forum Roles and Sequence -->
 <!-- source-anchor: #4-forum-roles-and-sequence -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,12 +25,12 @@
 **हर भाग का निर्णय कौन करता है**
 
 - **नेतृत्व:** हर प्रमाणन दौर का नेतृत्व **अखंडता** मंच करता है।
-  - **अपवाद:** अध्याय सोलह प्राथमिक हित के लिए कोई अन्य वैध प्रमुख मंच नियुक्त कर सकता है।
+  - **अपवाद:** अध्याय पंद्रह प्राथमिक हित के लिए कोई अन्य वैध प्रमुख मंच नियुक्त कर सकता है।
   - **अभिलेख सीट:** प्रमुख मंच अभिलेख सीट के धारक को निर्देश देता है और उसी कृत्य पर स्वयं वह सीट नहीं रखता।
 - **संस्थागत मंच मूल घटक सँभालते हैं**
   - **आवश्यक पक्ष:** संस्था अपने प्रमाणन में हमेशा आवश्यक पक्ष है।
   - **घटक क्या है:** घटक प्रमाणन का एक भाग है। उस पर **घटक प्राधिकार** रखने वाला मंच उस भाग के साक्ष्य और अधिकार को शासी मानक के विरुद्ध जाँचता है और अपने अधिकार की सीमा में अपना निष्कर्ष देता है। प्रमाणन दौर में उस मंच का भाग **घटक मूल्यांकन** है ([Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles))।
-  - **संस्थागत मंचों के पास:** संस्थागत मंच संस्थागत अधिदेश, पर्यवेक्षित दायरे, संस्था वर्ग, संस्थागत कर्तव्य अनुपालन ([Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), मद 8) और संस्था के अपने आचरण के अधिकार-न्यूनतम घटक का प्राधिकार रखते हैं ([Chapter Seventeen §3.3 Institutional Forums](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums), [Subcore 8-D §3.1.6 Institutional Forums](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#316-institutional-forums))।
+  - **संस्थागत मंचों के पास:** संस्थागत मंच संस्थागत अधिदेश, पर्यवेक्षित दायरे, संस्था वर्ग, संस्थागत कर्तव्य अनुपालन ([Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), मद 8) और संस्था के अपने आचरण के अधिकार-न्यूनतम घटक का प्राधिकार रखते हैं ([Chapter Sixteen §3.3 Institutional Forums](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums), [Subcore 8-D §3.1.6 Institutional Forums](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#316-institutional-forums))।
 - **अन्य घटक**
   - **साक्ष्य और पर्यावरण**
     - **तकनीकी मंच:** साक्ष्य मानक और प्रोत्साहन या समग्र निष्कर्षों के लिए आवश्यक मापन देते हैं।

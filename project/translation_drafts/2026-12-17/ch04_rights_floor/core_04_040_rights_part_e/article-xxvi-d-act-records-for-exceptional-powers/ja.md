@@ -37,7 +37,7 @@
 
 必須記録：各記録は独立した保管者が別地域に物理的バックアップを持ち、単一の災害、押収、法的命令、捕捉で消えないようにする。秘密とアクセスの制限は守る。 [必須記録](definitions/forums_and_routing.md#defa24-essential-record)
 
-緊急時の順序：第6章§8と第17章§5.1により承認前に行動した場合、理由、範囲、開始、期限を直ちに、または物理的に可能になり次第記録する。継続には独立承認が必要で、それも記録する。 [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)
+緊急時の順序：第6章§8と第16章§5.1により承認前に行動した場合、理由、範囲、開始、期限を直ちに、または物理的に可能になり次第記録する。継続には独立承認が必要で、それも記録する。 [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)
 
 秘密は記録の一部の閲覧者を制限できるが、記録を消したり独立審査、異議申立て、訂正、救済への利用を妨げたりできない。
 

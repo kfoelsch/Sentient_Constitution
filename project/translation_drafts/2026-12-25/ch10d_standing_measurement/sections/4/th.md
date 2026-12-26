@@ -1,5 +1,5 @@
 <!-- locale: th -->
-<!-- source-file-sha256: ea0ca0b79dfa47394eda875aa282c7e9e457e98ac85f36c69b6e38b8ea17ac8c -->
+<!-- source-file-sha256: b490b6dd860c73c0e127655e13b1c8c8f4dbb6d538b1011ab719b62659459dac -->
 <!-- canonical-section-sha256: 2d18ae40c75644beb66e98abaaf7c02d1023fe7b11cda202b70f1592b6c3e75e -->
 <!-- source-title: 4. Magnitude and Severity Input Dimensions -->
 <!-- source-anchor: #4-magnitude-and-severity-input-dimensions -->

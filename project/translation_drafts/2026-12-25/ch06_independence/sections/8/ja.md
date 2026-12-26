@@ -12,7 +12,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">トレース</span></strong></summary>
 
-- 上流: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [第17章 §5.1 — 緊急措置と継続の立証負担](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [既定の暫定方針](core_02.020_interaction_interpretation.md#default-interim-posture).
+- 上流: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [第16章 §5.1 — 緊急措置と継続の立証負担](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [既定の暫定方針](core_02.020_interaction_interpretation.md#default-interim-posture).
 - 下流：指定実施文書におけるインシデント、封じ込め、公開、継続および事後審査のプロセス。
 - 併読:
   - [適時性](definitions/apex_timeliness_leg.md#timeliness-constitutional);

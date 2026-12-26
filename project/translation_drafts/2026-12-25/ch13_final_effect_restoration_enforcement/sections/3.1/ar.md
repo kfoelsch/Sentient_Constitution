@@ -43,11 +43,11 @@
 
 **الاستثناءات والعرض العام:**
 
-- **استثناءات محدودة:** لا يجوز الاطلاع على سجلات عبر المسارات إلا للإجراءات التالية، وفق قواعد التنحي ومواعيد [الفصل السابع عشر §5 البت في الوقت المناسب وطبقات الأهمية وضوابط منع التأخير](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)، ولغرض الإجراء وحده:
-  - [منتديات النزاهة](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) التي تفحص ادعاءات الاستحواذ أو النمط؛
+- **استثناءات محدودة:** لا يجوز الاطلاع على سجلات عبر المسارات إلا للإجراءات التالية، وفق قواعد التنحي ومواعيد [الفصل السادس عشر §5 البت في الوقت المناسب وطبقات الأهمية وضوابط منع التأخير](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)، ولغرض الإجراء وحده:
+  - [منتديات النزاهة](core_15.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) التي تفحص ادعاءات الاستحواذ أو النمط؛
   - مراجعة التصنيف في [الفصل الرابع عشر](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)؛
   - تتبع السيطرة الفعلية بموجب [§5.4 منع التهرب وسلطة تتبع السيطرة الفعلية](#54-anti-evasion-and-look-through-authority)؛ و
-  - إجراءات أوامر الحماية أو قيد الفصل أو السيطرة القسرية بموجب [المتن الفرعي 19-C العنف المنزلي والسيطرة القسرية](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control).
+  - إجراءات أوامر الحماية أو قيد الفصل أو السيطرة القسرية بموجب [المتن الفرعي 18-C العنف المنزلي والسيطرة القسرية](subcore_18.030_domestic_violence_and_coercive_control.md#subcore-18-c-domestic-violence-and-coercive-control).
 
-  يبقى موقع الناجي وتفاصيل اتصاله وإجراءات الحماية مختومة بموجب [المتن الفرعي 19-D ضمانات المعرضين للعنف والناجين منه](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors). وتبقى الإحالات بين سجلات المكانة المرتبطة بموجب [المتن الفرعي 10-B §6.2 الإحالات المتبادلة لسجلات المكانة المرتبطة](subcore_10.020_standing_assessment.md#62-related-standing-record-cross-references)، فهي روابط سجلات وليست درجة مدمجة.
+  يبقى موقع الناجي وتفاصيل اتصاله وإجراءات الحماية مختومة بموجب [المتن الفرعي 18-D ضمانات المعرضين للعنف والناجين منه](subcore_18.040_violence_risk_and_survivor_safeguards.md#subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors). وتبقى الإحالات بين سجلات المكانة المرتبطة بموجب [المتن الفرعي 10-B §6.2 الإحالات المتبادلة لسجلات المكانة المرتبطة](subcore_10.020_standing_assessment.md#62-related-standing-record-cross-references)، فهي روابط سجلات وليست درجة مدمجة.
 - **عرض LEQU العام:** لا تنشر خانات محور الانتهاك ومحور المساهمة كصفة عامة للكائن. تظهر في سجل المكانة وإجراءات المنتدى والإفصاح لحارس المسار إذا كانت الخانة مدخلًا مشروعًا له، وفي حالة انتهاك بالخانة 5 أو أعلى في إشعار عام عن تلك الواقعة بموجب [§3.3 الإشعار العام بنتائج الانتهاك](#33-public-notice-of-violation-findings).

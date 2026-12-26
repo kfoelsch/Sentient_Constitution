@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 32ec0ae6e903401b8fd69268fd459ce695da5806ca10d04868d3c57a8246208a -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 9b5b421a7f86cbdf780c3f159c485ced598c44d3ac929f858ef71fde05b4b770 -->
 <!-- source-title: 3. Pattern Applications and Criteria Routing — Participation and Accountability-Pathway Integrity -->
 <!-- source-anchor: #3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -44,7 +44,7 @@ Chaque schéma des sections suivantes oriente la conduite nommée vers la séque
   - **Évaluer ensemble :** Évaluez tous les schémas substantiellement concernés dans le **dossier d’incident unifié** au titre de la **section 5 du chapitre quatorze**.
   - **Décider de la qualification :** Décidez de la qualification au titre de la **section 6 du chapitre quatorze**.
 - **Garanties et conséquences :**
-  - **Préserver garanties et limite :** Préservez les garanties de la **section 7 du chapitre quatorze** et la limite de la **section 3.2 du chapitre quatorze** avec les chapitres vingt et un à vingt-trois.
+  - **Préserver garanties et limite :** Préservez les garanties de la **section 7 du chapitre quatorze** et la limite de la **section 3.2 du chapitre quatorze** avec les chapitres vingt à vingt-trois.
   - **Les conséquences restent au chapitre douze :** Le seul verrouillage propre à un schéma est le **Verrouillage de situation pour le service en forum** en cas de défaut de récusation obligatoire au titre de [§6.3](#63-forum-recusal-failure-and-biased-panel-participation) (*Défaut de récusation en forum et participation à un panel biaisé*).
 - **Aucun nouveau critère :**
   - **Aucun nouveau critère :** Aucune sous-section n’ajoute de critère ACMD à ceux de la **section 5 du chapitre quatorze** ; chacune oriente vers cet ensemble l’évaluation de son schéma.

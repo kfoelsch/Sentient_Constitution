@@ -1,6 +1,6 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: 0001dd51af3c357b0519d7ab8810c05abf9dd7ea2016bd9f60feb22237e1f736 -->
-<!-- canonical-section-sha256: 7a73702052caeaec2cddd2e88748c0e3aa11af6b67f8c8ba88a9df8989fb174b -->
+<!-- source-file-sha256: f3344c49915409bdf5b707fb699b18cd45f1fc4891649dc50d2cf7f55a3c4f89 -->
+<!-- canonical-section-sha256: a637aa36dd432f4ad17233c3979fc304c48338d344f0b2b2e6acdb5c6b555c58 -->
 <!-- source-title: 2. Why the Tests Are the Same for Every Adopter -->
 <!-- source-anchor: #2-why-the-tests-are-the-same-for-every-adopter -->
 <!-- translation-status: AI-assisted, unreviewed -->

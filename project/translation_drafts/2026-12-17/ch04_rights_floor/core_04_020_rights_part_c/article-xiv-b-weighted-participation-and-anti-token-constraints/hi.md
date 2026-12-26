@@ -1,6 +1,6 @@
 <!-- locale: hi -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: f137d49408b79b7688e3483e8a4a6ea510d1f38833eccd71cc266a65d2303c89 -->
+<!-- canonical-section-sha256: a78db295297c040c126a2465e58e2616fbaa6988d852d7654b5adae0204d51aa -->
 <!-- source-title: Article XIV-B: Weighted Participation and Anti-Token Constraints -->
 <!-- source-anchor: #article-xiv-b-weighted-participation-and-anti-token-constraints -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,7 +34,7 @@
 
 - **दायरा:** **अनुच्छेद X-B** (*शासन में भागीदारी और मतदान का अधिकार*) के साथ परतबद्ध। इस अनुच्छेद के भार-नियम:
   - वहाँ **लागू होते हैं** जहाँ **[हितधारक भार](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight)** शासक नियम है — **प्रासंगिक प्रणाली, संस्था या सीमित निर्णय-क्षेत्र** के लिए पहले से अधिकृत **[शासन](definitions/governance_architecture.md#defa-s43-governance) की संरचनाओं, नियमों, प्राधिकार के आवंटन और प्रक्रियाओं के भीतर** अधिकारों को महत्वपूर्ण रूप से प्रभावित करने वाले निर्णय;
-  - **बुनियादी संवैधानिक विकल्प** के लिए प्रभाव, निर्भरता या हित के अनुपात में **मत-वजन** देने की अनुमति **नहीं** है (../../[Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)) (**अनुच्छेद X-B** (*शासन में भागीदारी और मतदान पात्रता*); [**20 §6.1 पात्रता और योग्यता**](core_20.000_governance.md#61-entitlement-and-eligibility)).
+  - **बुनियादी संवैधानिक विकल्प** के लिए प्रभाव, निर्भरता या हित के अनुपात में **मत-वजन** देने की अनुमति **नहीं** है (../../[Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)) (**अनुच्छेद X-B** (*शासन में भागीदारी और मतदान पात्रता*); [**20 §6.1 पात्रता और योग्यता**](core_18.000_governance.md#61-entitlement-and-eligibility)).
 - **भारित भागीदारी की सीमाएँ:** भागीदारी का भार निम्नलिखित का हिसाब रख सकता है:
   - प्रभाव;
   - निर्भरता;

@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 58ad0dd390c35a7f48584357beee2da372545bfc1829c8aabf43b3a0d17afe79 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: cc2ce7e0e9cfc4ffebaf0ecc5be1eccefb6eef9cba4f690f6198e70fbd1d6315 -->
 <!-- source-title: SUBCORE 14-A: ANTI-CONSTITUTIONAL MISCONDUCT — PATTERN APPLICATIONS AND CRITERIA ROUTING -->
 <!-- source-anchor: #subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@
 > - **소관 이전 방지 규칙:** 하위핵심 14-A는 제14장 ACMD 기준, 적용 규칙, 적법절차 보호를 반복하지 않는다. 포럼, 체계, 기관의 운영 방식은 소관 장에 남는다.
 >
 > **상위 내용:** [제14장](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)(*지정 기준과 보호*), 명시된 곳에서는 하위핵심 10-F 질문 3의 제한 경로 제한 이중층 반영.
-> **하위 내용:** 최종 ACMD 후 하위핵심 10-F의 지위 효과 통합, 제16장의 포럼 배정과 인증.
+> **하위 내용:** 최종 ACMD 후 하위핵심 10-F의 지위 효과 통합, 제15장의 포럼 배정과 인증.
 
 </details>
 

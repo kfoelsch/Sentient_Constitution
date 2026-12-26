@@ -11,7 +11,7 @@ Rascunho de tradução assistida por IA, não revisado. Fonte inglesa `definitio
 - Fontes a jusante:
   - [Capítulo Treze §3.1 Proibição de Agregar Efeitos de Vias com Acesso Restrito](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (13.000 §3.1) (*uma verificação do controlador da barreira consulta o custodiante do registro; a Carta de Adoção identifica esse custodiante e o órgão a consultar*);
   - [Subcore 10-B §7](../../../../../../../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7) (*custódia de registros e autoridade para abri-los*); e
-  - [Capítulo Vinte e Dois §12.2](../../../../../../../core_22.000_amendment_ratification.md#122-adoption-document) (22.000 §12.2) (*o documento de adoção registra o ato de adoção e é um documento diferente*).
+  - [Capítulo Vinte e um §12.2](../../../../../../../core_20.000_amendment_ratification.md#122-adoption-document) (21.000 §12.2) (*o documento de adoção registra o ato de adoção e é um documento diferente*).
 - Componente do grupo: nenhum. Esta definição é independente na faixa de Continuidade.
 - Ler em conjunto com:
   - [Registro da Transição de Adoção](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record),
@@ -63,7 +63,7 @@ Rascunho de tradução assistida por IA, não revisado. Fonte inglesa `definitio
     - apresentar uma Carta de Adoção como prova de adoção, certificação ou conclusão da Transição de Adoção; ou
     - publicar dados de contato de um senciente identificado em vez de contato de órgão ou função.
   - **Falha secundária:**
-    - a Carta de Adoção não foi publicada, não pode ser localizada, está inativa ou desatualizada por não ter sido confirmada no intervalo de revisão previsto em [Capítulo Vinte e Dois §12.4 Registro da Transição de Adoção e Carta de Adoção](../../../../../../../core_22.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter);
+    - a Carta de Adoção não foi publicada, não pode ser localizada, está inativa ou desatualizada por não ter sido confirmada no intervalo de revisão previsto em [Capítulo Vinte e um §12.4 Registro da Transição de Adoção e Carta de Adoção](../../../../../../../core_20.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter);
     - o custodiante ou contato indicado não responde dentro do prazo de resposta;
     - as entradas contradizem um Mapa de Funções da Carta;
     - o nível de confiança estendido não tem razões publicadas; ou

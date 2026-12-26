@@ -1,6 +1,6 @@
 <!-- locale: hi -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 7af76ce428e6942775609ea5b79aa7de58378d290c5327b787f17dc8b62ff9c2 -->
+<!-- canonical-section-sha256: 58e05ff00735aeba055b8687eac2186ddcce9b786646a131d5e8691e9bc0e79a -->
 <!-- source-title: 6. Violation Axis Slot 7–9 Anti-Constitutional Designation -->
 <!-- source-anchor: #6-violation-axis-slot-79-anti-constitutional-designation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,7 +28,7 @@
   - [§7.1](#71-remedy-and-correction-anti-constitutional) (*उपचार और सुधार (असंवैधानिक)*),
   - [§7.2](#72-prevention--anti-constitutional-locks) (*रोकथाम — असंवैधानिक लॉक*), और
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*स्वैच्छिक सार्वजनिक जवाबदेही अभिव्यक्ति (असंवैधानिक)*)।
-- अधोप्रवाह मंच: [अध्याय सोलह](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) में [§4](core_16.000_forum.md#4-default-venue-and-primary-stakes) वहाँ सत्यनिष्ठा के सामान्य नेतृत्व का प्रावधान करता है जहाँ अध्याय चौदह का अंतिम पदनाम मुख्य हित है। [अध्याय सत्रह §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) अंतिम ACMD के लिए मंच प्रमाणीकरण और स्वतंत्र समीक्षा को समेटता है।
+- अधोप्रवाह मंच: [अध्याय पंद्रह](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) में [§4](core_15.000_forum.md#4-default-venue-and-primary-stakes) वहाँ सत्यनिष्ठा के सामान्य नेतृत्व का प्रावधान करता है जहाँ अध्याय चौदह का अंतिम पदनाम मुख्य हित है। [अध्याय सोलह §4](core_15.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (16.000 §4) अंतिम ACMD के लिए मंच प्रमाणीकरण और स्वतंत्र समीक्षा को समेटता है।
 - इसके साथ पढ़ें: [उपमूल 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) — उसका एकीकृत आनुपातिक LEQU पैमाना निश्चित प्रभाव स्तर देता है, यह खंड केवल पदनाम देता है; [§3.2](#32-exclusive-authority-to-issue-a-final-acmd) (*अंतिम ACMD जारी करने का विशेष अधिकार*)।
 </details>
 

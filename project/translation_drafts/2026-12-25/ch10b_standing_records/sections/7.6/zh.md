@@ -1,5 +1,5 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
 <!-- canonical-section-sha256: 9a08ce2804ef5224fba373c8cf29ee50fe2c1b473e84e8c0516ba74878744cad -->
 <!-- source-title: 7.6 Conflicted Custodian on a Single Standing Record -->
 <!-- source-anchor: #76-conflicted-custodian-on-a-single-standing-record -->

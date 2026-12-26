@@ -16,7 +16,7 @@
   - [§6 Доверие](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
   - [§7.1 Дисциплина ограничений](core_02.000_values_principles.md#71-limitation-discipline), and
   - [§12.1.5](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
-- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)(*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (16.000 §5.1)(*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -44,7 +44,7 @@
 
 Каждое учреждение обязано заранее опубликовать протокол реагирования, утвержденный независимой процедурой. Он определяет факты, достаточные для начала расследования, допустимые меры и кто утверждает каждую из них, сроки и условия закрытия, порядок уведомления и обжалования для подозреваемого, а также восстановления доступа, положения и записи оправданного чувствующего существа. Сами ограничения должны быть публичными. Тайна может скрывать конкретные методы и текущие операции, но не обязательные правила.
 
-- Никаких импровизаций вне правил. Не разрешенная протоколом мера допустима лишь как чрезвычайная мера по [главе Шесть §8 и главе Семнадцать §5.1](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) Она должна быть минимально необходимой, по возможности обратимой, немедленно записанной и независимо проверенной; без независимого утверждения она прекращается автоматически.
+- Никаких импровизаций вне правил. Не разрешенная протоколом мера допустима лишь как чрезвычайная мера по [главе Шесть §8 и главе Шестнадцать §5.1](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) Она должна быть минимально необходимой, по возможности обратимой, немедленно записанной и независимо проверенной; без независимого утверждения она прекращается автоматически.
 
 - Чрезвычайность не переписывает правила. Изменение протокола требует такого же независимого утверждения и действует только в будущем.
 

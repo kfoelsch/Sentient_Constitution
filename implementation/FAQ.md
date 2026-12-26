@@ -9,15 +9,15 @@
 
 ### 1. Does reading this bind me?
 
-No. Opening this repository, [START_HERE.md](../START_HERE.md), or a kit is not adoption. A qualifying body becomes bound only after a Chapter Twenty-Two adoption document exists in **that body’s** custody.
+No. Opening this repository, [START_HERE.md](../START_HERE.md), or a kit is not adoption. A qualifying body becomes bound only after a Chapter Twenty-One adoption document exists in **that body’s** custody.
 
-See: [Chapter Twenty-Two §12](../core_22.000_amendment_ratification.md#12-ratification-and-adoption); [Chapter Twenty-Four §5](../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority).
+See: [Chapter Twenty-One §12](../core_21.000_amendment_ratification.md#12-ratification-and-adoption); [Chapter Twenty-Three §5](../core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority).
 
 ### 2. Does it override my country’s laws?
 
 No. It does not supersede local, national, or international law. Where it is used inside an existing legal framework, its processes must stay consistent with that framework.
 
-See: [Chapter Twenty-Three §7](../core_23.000_expansion_supremacy.md#7-relation-to-applicable-external-law).
+See: [Chapter Twenty-Two §7](../core_22.000_expansion_supremacy.md#7-relation-to-applicable-external-law).
 
 ### 3. Who counts, and who decides?
 
@@ -27,7 +27,7 @@ See: [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-statu
 
 ### 4. What is the difference between using it as a handbook and a body agreeing to follow it?
 
-Using the ideas as a handbook is **operations-guide** use. “We adopted” is honest only after a qualifying body records a Chapter Twenty-Two adoption document. Attach the non-adoption banner when that is the actual situation.
+Using the ideas as a handbook is **operations-guide** use. “We adopted” is honest only after a qualifying body records a Chapter Twenty-One adoption document. Attach the non-adoption banner when that is the actual situation.
 
 See: [START_HERE.md §2](../START_HERE.md#2-two-ways-to-use-it); [FIT_SITUATIONS.md §2](adoption/FIT_SITUATIONS.md#2-two-modes); [non-adoption banner](adoption/FIRST_ADOPTER_KIT.md#6-non-adoption-banner).
 
@@ -89,11 +89,11 @@ See: [Subcore 10-B §4.2](../subcore_10.020_standing_assessment.md#42-silence-is
 
 ### 14. Can I oppose this Constitution and work to replace it peacefully?
 
-Yes. Dissent, advocacy for amending or replacing authority by lawful means, peaceful protest, and protected nonviolent civil disobedience are not misconduct, and they cannot count against you for any gated pathway. Any body that claims governing authority must allow contested selection, protect the opposition's freedom to organize and speak without retaliation, and hand power over peacefully on its stated terms. Anyone can file a proposal to change the text, and Chapter Twenty-Two sets the backing it needs and the public process it goes through.
+Yes. Dissent, advocacy for amending or replacing authority by lawful means, peaceful protest, and protected nonviolent civil disobedience are not misconduct, and they cannot count against you for any gated pathway. Any body that claims governing authority must allow contested selection, protect the opposition's freedom to organize and speak without retaliation, and hand power over peacefully on its stated terms. Anyone can file a proposal to change the text, and Chapter Twenty-One sets the backing it needs and the public process it goes through.
 
-One limit applies to every change, whoever proposes it: Chapter Twenty-One makes a change that weakens the protections the Constitution depends on invalid, however it is made. And nobody is bound in the first place unless their body has adopted it (question 1).
+One limit applies to every change, whoever proposes it: Chapter Twenty makes a change that weakens the protections the Constitution depends on invalid, however it is made. And nobody is bound in the first place unless their body has adopted it (question 1).
 
-See: [Chapter Fourteen §5.5](../core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out); [Article XII-A](../core_04.020_rights_part_c.md#article-xii-a-assembly-dissent-and-peaceful-protest); [Chapter Twenty §3.2.3](../core_20.000_governance.md#323-contested-selection-opposition-protection-and-peaceful-succession); [Chapter Twenty-Two §3.2](../core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window); [Chapter Twenty-One](../core_21.000_non_regression.md#2-why-non-regression-exists).
+See: [Chapter Fourteen §5.5](../core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out); [Article XII-A](../core_04.020_rights_part_c.md#article-xii-a-assembly-dissent-and-peaceful-protest); [Chapter Nineteen §3.2.3](../core_19.000_governance.md#323-contested-selection-opposition-protection-and-peaceful-succession); [Chapter Twenty-One §3.2](../core_21.000_amendment_ratification.md#32-proposal-hearing-and-comment-window); [Chapter Twenty](../core_20.000_non_regression.md#2-why-non-regression-exists).
 
 ### 15. Who reviews the overseers?
 

@@ -1,6 +1,6 @@
 <!-- locale: fr -->
 <!-- source-file-sha256: 3a256a1039d7152d7e9a5b13341424b4338407bf67b32913c839dfc6b5ac737f -->
-<!-- canonical-section-sha256: 95d86e5a6a2f10358bcd523bf5e54cf856546ca4613644238ea725afa3f97fd9 -->
+<!-- canonical-section-sha256: e933fedf65c401a588551424fd26cb2032e4c158648ed4b0000183e1b28b8f45 -->
 <!-- source-title: 4.5 Effects of Denial and Revocation for an Institution -->
 <!-- source-anchor: #45-effects-of-denial-and-revocation-for-an-institution -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,7 +28,7 @@
 
      Seul ce forum décide de toute suspension, mise sous administration, séparation structurelle ou dissolution. Ce fichier n’en crée aucune.
    - **Au forum compétent pour un être sentient nommé :** si le constat repose sur un titulaire non authentique ou sur l’utilisation de l’institution par un être sentient pour commettre une violation, le forum directeur renvoie aussi les faits au forum compétent pour cet être.
-   - **À un verrou ou à une suspension provisoire :** pour un constat de violation vérifié, l’affaire va au verrou de statut de l’autorité institutionnelle selon [Chapitre douze §4.5 Verrous spéciaux](core_12.000_violation_consequences.md#45-special-locks). Si le cas institutionnel ne remplit que les motifs de [Suspension provisoire](definitions/accountability_and_redress.md#defa-s113-interim-hold), suivre la procédure de [Chapitre dix-sept §4 Suspension provisoire du parcours d’un être sentient nommé](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). La suspension repose sur l’autorité de cet être sentient, jamais sur l’institution.
+   - **À un verrou ou à une suspension provisoire :** pour un constat de violation vérifié, l’affaire va au verrou de statut de l’autorité institutionnelle selon [Chapitre douze §4.5 Verrous spéciaux](core_12.000_violation_consequences.md#45-special-locks). Si le cas institutionnel ne remplit que les motifs de [Suspension provisoire](definitions/accountability_and_redress.md#defa-s113-interim-hold), suivre la procédure de [Chapitre seize §4 Suspension provisoire du parcours d’un être sentient nommé](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). La suspension repose sur l’autorité de cet être sentient, jamais sur l’institution.
 6. **Statut :** uniquement par [Sous-noyau 9-F §6 Rapport au statut](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing). Cela vaut aussi pour le refus d’une première certification : les constats peuvent fournir des données selon [Sous-noyau 9-F §6.2 Chaque résultat de certification](subcore_09.060_institutional_alignment_certification_records_recertification.md#62-every-certification-outcome), aux mêmes conditions que tout autre résultat.
 
 Une institution non certifiée peut continuer d’exister, publier sa charte institutionnelle, fonctionner et présenter une nouvelle demande selon le Sous-noyau 8-D §4.4.5 (*Pas d’interdiction permanente*). Elle ne peut exercer de nouvelle autorité matérielle avant qu’une recertification l’ait autorisée ([Sous-noyau 9-F §4.2.2 Recertification pour une nouvelle autorité matérielle](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority)).

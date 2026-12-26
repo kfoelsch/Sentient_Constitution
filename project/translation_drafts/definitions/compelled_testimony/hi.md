@@ -11,7 +11,7 @@
 - स्वामित्व का आधार: [**अनुच्छेद XI-D**](../core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*मौन रहने का अधिकार*) और [**अनुच्छेद XVIII-D**](../core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*तथ्य देने के कर्तव्य*)।
 - आगे की निर्भरताएँ:
   - [उप-कोर 12-A §3.4 झूठी गवाही में पक्षकार-स्थिति लॉक](../subcore_12.010_special_locks.md#34-perjury-standing-lock);
-  - [CF-16.420](../corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*अपील, द्वितीयक समीक्षा और उपायों के समापन के रास्ते*)।
+  - [CF-15.420](../corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways) (*अपील, द्वितीयक समीक्षा और उपायों के समापन के रास्ते*)।
 - इनके साथ पढ़ें:
   - [उचित प्रक्रिया](accountability_and_redress.md#defa-s17-due-process),
   - [अभिव्यक्ति](agency_consent_expression.md#defp42-expression), और

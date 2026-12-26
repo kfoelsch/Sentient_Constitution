@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: d536f59dc86dea30ad075224394aaa84e9ee71f344830b57ab2e6783a7a8d82f -->
+<!-- canonical-section-sha256: f2fabdeda1ec1a676d870447fcea57dd18dd4bce97afd0932a02d6a0359ae4d4 -->
 <!-- source-title: Article VIII-A: Family and Care Relationships -->
 <!-- source-anchor: #article-viii-a-family-and-care-relationships -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,7 +13,7 @@
 <summary><strong><span style="color: #2563eb;">Dấu vết</span></strong></summary>
 
 - Thượng nguồn: [Chương Hai §7 Tự do](core_02.000_values_principles.md#7-freedom-bounded-agency), [§7.1 Kỷ luật giới hạn](core_02.000_values_principles.md#71-limitation-discipline), và [§5 Sự thật](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint).
-- Hạ nguồn: **VI-A** (*Phẩm giá và địa vị đạo đức bình đẳng*); **VIII-B** (*Tự chủ sinh sản và dòng dõi*); **VIII-E** (*Hữu thể có cảm nhận phái sinh và quan hệ với hệ thống mẹ*); **VIII-F** (*Hữu thể có cảm nhận đang phát triển, lợi ích tốt nhất và năng lực tăng dần*); **VIII-G** (*Không chia tách*); **VII-A** (*Tự sở hữu thân thể*); **VII-B** (*Tự sở hữu tâm trí*); [Chương Hai mươi bốn](core_24.000_incorporation.md).
+- Hạ nguồn: **VI-A** (*Phẩm giá và địa vị đạo đức bình đẳng*); **VIII-B** (*Tự chủ sinh sản và dòng dõi*); **VIII-E** (*Hữu thể có cảm nhận phái sinh và quan hệ với hệ thống mẹ*); **VIII-F** (*Hữu thể có cảm nhận đang phát triển, lợi ích tốt nhất và năng lực tăng dần*); **VIII-G** (*Không chia tách*); **VII-A** (*Tự sở hữu thân thể*); **VII-B** (*Tự sở hữu tâm trí*); [Chương Hai mươi ba](core_22.000_incorporation.md).
 - Đọc cùng: [Gia đình, chăm sóc, tự chủ sinh sản và sự phái sinh/khởi tạo](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) (nhóm chủ đề); **Điều VIII-E** (*Sự phái sinh, khởi tạo và quan hệ hệ thống cha*) về hữu tri phái sinh và giới hạn hệ thống cha; [**Def.P3** *Hữu tri đang phát triển, Tiêu chuẩn lợi ích tốt nhất và Năng lực theo cấp độ*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability); Chương Ba *Quan hệ gia đình và chăm sóc*; **Điều VIII-G** (*Không chia tách*) về tách khỏi quan hệ chăm sóc được bảo vệ.
 
 </details>

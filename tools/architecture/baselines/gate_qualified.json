@@ -59,16 +59,16 @@
       "snippet": "- **Touch protected things:** a gate may not bar:"
     },
     {
-      "key": "core_04.060_rights_part_g.md::022a736b0107",
-      "snippet": "- **Adoption Transition Record:** The adopter keeps its [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) "
-    },
-    {
       "key": "core_04.060_rights_part_g.md::2e434900b88d",
       "snippet": "- the highest-exposure groups receive the strictest gate criteria, verification, and rollback readiness;"
     },
     {
       "key": "core_04.060_rights_part_g.md::8ecbe11bde7d",
       "snippet": "- **Gate advancement:** Phase advancement must rest on documented satisfaction of published gate criteria, including the phase's Rights-Floor attainment and enf"
+    },
+    {
+      "key": "core_04.060_rights_part_g.md::ac9ed1e214ff",
+      "snippet": "- **Adoption Transition Record:** The adopter keeps its [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) "
     },
     {
       "key": "core_04.060_rights_part_g.md::f2d4b4284e6e",
@@ -111,44 +111,44 @@
       "snippet": "This test applies wherever a lock, or a gate or limit on a lock, speaks of a successor, including the gates in **Article XIII-A** (*Locks and Holds on Instituti"
     },
     {
-      "key": "core_16.000_forum.md::8111ef186480",
+      "key": "core_15.000_forum.md::8111ef186480",
       "snippet": "- An **Adoption Transition Record** is an adopter's published, running record of its Adoption Transition: its gates, Rights-Floor ledger, and interim authority."
     },
     {
-      "key": "core_16.000_forum.md::a85c889a669d",
+      "key": "core_15.000_forum.md::a85c889a669d",
       "snippet": "- **What the forum may and may not do:** it may confirm, correct, reopen a gate, order a declaration, limit reliance, refer, or send a question for ruling. It m"
     },
     {
-      "key": "core_16.000_forum.md::f48716e26ab6",
+      "key": "core_15.000_forum.md::f48716e26ab6",
       "snippet": "- **What may be contested:** an affected sentient, institution, community, or oversight body may contest a gate decision, an enforcement-readiness declaration, "
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::b8e9eb8dcadb",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::b8e9eb8dcadb",
       "snippet": "- **Filing integrity:** A filing to confirm inclusion requires the **Article VI-B** (*Sentience-Status Adjudication Floor*) filing-integrity showing — a credibl"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::c89d54a4bd02",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::c89d54a4bd02",
       "snippet": "- A pattern of declines concentrated on any of the following is itself a credible indicator that the gate is being used as a withholding device, and opens Integ"
     },
     {
-      "key": "core_22.000_amendment_ratification.md::1e4e4c306ded",
-      "snippet": "When the gate is met and the window has run, the **Constitutional Forum** decides whether the proposal fails Substantive Test 1 under [Chapter Twenty-One §4 Sub"
-    },
-    {
-      "key": "core_22.000_amendment_ratification.md::4d96ce6230ab",
+      "key": "core_21.000_amendment_ratification.md::4d96ce6230ab",
       "snippet": "The Adoption Charter is published at the final gate:"
     },
     {
-      "key": "core_22.000_amendment_ratification.md::c15558fd5c4f",
+      "key": "core_21.000_amendment_ratification.md::c15558fd5c4f",
       "snippet": "- **The final gate:** When the adopter passes the final gate into the steady-state phase, it publishes an [Adoption Charter](definitions/adoption_and_transition"
     },
     {
-      "key": "core_22.000_amendment_ratification.md::cefa927518f6",
+      "key": "core_21.000_amendment_ratification.md::cefa927518f6",
       "snippet": "- Sign-off may be gathered while the window runs. The forum may not decide until the gate is met and the window has run."
     },
     {
-      "key": "core_22.000_amendment_ratification.md::e03321298c87",
+      "key": "core_21.000_amendment_ratification.md::e03321298c87",
       "snippet": "- Downstream: [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor C"
+    },
+    {
+      "key": "core_21.000_amendment_ratification.md::e881aa7e0ed6",
+      "snippet": "When the gate is met and the window has run, the **Constitutional Forum** decides whether the proposal fails Substantive Test 1 under [Chapter Twenty §4 Substan"
     },
     {
       "key": "corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md::40dd525dfd0c",
@@ -203,7 +203,7 @@
       "snippet": "- landlord–tenant and address-history rules that gate access;"
     },
     {
-      "key": "corpus_systems/cs_20.305_critical_system_stewardship.md::f137cef1286a",
+      "key": "corpus_systems/cs_19.305_critical_system_stewardship.md::f137cef1286a",
       "snippet": "- Make succession mandatory for roles that gate intervention or audit."
     },
     {
@@ -223,7 +223,7 @@
       "snippet": "- **Not a defense:** Relabeling ordinary participation as a trust-sensitive role does not justify a gate."
     },
     {
-      "key": "definitions/forums_and_routing.md::61423b57e88c",
+      "key": "definitions/forums_and_routing.md::f947e618f3b3",
       "snippet": "- What does not change standing (filing, routing, intake notes, temporary orders, allegations, settlement talk) and the one gate through which a forum decision "
     },
     {
@@ -335,28 +335,28 @@
       "snippet": "It requires that verified forum findings enter standing through the same gate as other verified inputs — not around it."
     },
     {
+      "key": "subcore_10.020_standing_assessment.md::2440aeead264",
+      "snippet": "- **No gate:** Its delay, error, or refusal never stops a Chartered Party from operating, and it never extends the wait for new material authority under **Artic"
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::2440aeead264#2",
+      "snippet": "- **No gate:** Its delay, error, or refusal never stops a Chartered Party from operating, and it never extends the wait for new material authority under **Artic"
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::2e1beaa78951",
+      "snippet": "- **No gate:** A registrar's delay, error, or refusal never stops a Chartered Party from forming, publishing, or operating, and it never extends the wait for ne"
+    },
+    {
       "key": "subcore_10.020_standing_assessment.md::438a7acd4e6a",
       "snippet": "- Certification outcomes reach it only as verified inputs, through the gate in [Subcore 8-F §6 Relationship to Standing](subcore_08.060_system_alignment_certifi"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::59b9f4c25d00",
-      "snippet": "- **No gate:** Its delay, error, or refusal never stops a Chartered Party from operating, and it never extends the wait for new material authority under **Artic"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::59b9f4c25d00#2",
-      "snippet": "- **No gate:** Its delay, error, or refusal never stops a Chartered Party from operating, and it never extends the wait for new material authority under **Artic"
     },
     {
       "key": "subcore_10.020_standing_assessment.md::6139e486ad6a",
       "snippet": "The gate works as follows:"
     },
     {
-      "key": "subcore_10.020_standing_assessment.md::af6d0db1ee3a",
+      "key": "subcore_10.020_standing_assessment.md::7cdabd63b3f9",
       "snippet": "- **No gate:** A registrar's delay, error, or refusal never stops the audited party from operating, and a missing or late audit is a defect to log and correct. "
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::cbb7db52eb0e",
-      "snippet": "- **No gate:** A registrar's delay, error, or refusal never stops a Chartered Party from forming, publishing, or operating, and it never extends the wait for ne"
     },
     {
       "key": "subcore_11.010_recency_competency_clearance.md::ca0468b7b9ac",
@@ -367,39 +367,39 @@
       "snippet": "- **Gate effect:** while the lock is outstanding, the gates in [Article XIII-A](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-aut"
     },
     {
-      "key": "subcore_12.030_consequence_orders_dissolution.md::3f163cb793d8",
-      "snippet": "5. **A forum performance trigger** under **CF-16.445** (*Forum performance, backlog requirements, publication timeliness, and accessibility*). A forum whose dis"
+      "key": "subcore_12.030_consequence_orders_dissolution.md::868462cfe48e",
+      "snippet": "5. **A forum performance trigger** under **CF-15.445** (*Forum performance, backlog requirements, publication timeliness, and accessibility*). A forum whose dis"
     },
     {
       "key": "subcore_12.030_consequence_orders_dissolution.md::afc836fadcb5",
       "snippet": "This section, [§4 Findings Before Any Order](#4-findings-before-any-order), [§5 Notice, Response, and Resolution](#5-notice-response-and-resolution), [§6 Correc"
     },
     {
-      "key": "subcore_16.020_forum_case_seats_contest_routing.md::5866ade4434d",
+      "key": "subcore_15.020_forum_case_seats_contest_routing.md::23835b5ac5b2",
       "snippet": "The forum must **not** set the plan, its gate criteria, or its target, lower the fixed Rights-Floor target, or rerun the Adoption Transition. A pending contest "
     },
     {
-      "key": "subcore_16.020_forum_case_seats_contest_routing.md::77e0750a2baa",
+      "key": "subcore_15.020_forum_case_seats_contest_routing.md::77e0750a2baa",
       "snippet": "- For the earlier act (the certification, the opening of the Standing Record, or the gate decision or declaration on the Adoption Transition Record), the forum "
     },
     {
-      "key": "subcore_16.020_forum_case_seats_contest_routing.md::c773a8f6c673",
+      "key": "subcore_15.020_forum_case_seats_contest_routing.md::c773a8f6c673",
       "snippet": "- order a gate reopened or a declaration issued;"
     },
     {
-      "key": "subcore_16.020_forum_case_seats_contest_routing.md::e3010aa23a02",
+      "key": "subcore_15.020_forum_case_seats_contest_routing.md::e3010aa23a02",
       "snippet": "- a gate decision, its criteria, or the evidence it rested on;"
     },
     {
-      "key": "subcore_16.020_forum_case_seats_contest_routing.md::e7c0da287de5",
+      "key": "subcore_15.020_forum_case_seats_contest_routing.md::e7c0da287de5",
       "snippet": "| **Adoption Transition Record contest** (a [Review Case](definitions/forums_and_routing.md#defa215-review-case)) | A challenge to an adopter's [Adoption Transi"
     },
     {
-      "key": "subcore_20.050_role_holders_interpretive_bodies.md::dea205a3a263",
+      "key": "subcore_19.050_role_holders_interpretive_bodies.md::dea205a3a263",
       "snippet": "**Independent Bodies.** For a decision seat in an Independent Body, the role criteria and qualification standards published under this section are the competenc"
     },
     {
-      "key": "subcore_20.060_binding_collective_choice.md::1cf68af01e66",
+      "key": "subcore_19.060_binding_collective_choice.md::1cf68af01e66",
       "snippet": "- [§3 Records, Gates, and Method Neutrality](#3-records-gates-and-method-neutrality): what must be published in advance, how outcomes are verified, the gate bef"
     }
   ]

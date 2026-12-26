@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: c3735f6e9c01e31aa3814699c1db32410191bbd703b5e4d8cffbf72891f17d8b -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: ea1258bd9591508b3409c89b64d2fdc392fea7d78d8a995a6dd74bb6f78309fc -->
 <!-- source-title: 6.3 Forum Recusal Failure and Biased Panel Participation -->
 <!-- source-anchor: #63-forum-recusal-failure-and-biased-panel-participation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,8 +15,8 @@
   - [第12章 §4.5](core_12.000_violation_consequences.md#45-special-locks)（12.000 §4.5）（*審理の場での開示欠落と忌避手続への影響*）；
   - [第XV-A条](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure)（*取り込み防止構造*）、一般的な最低水準；
   - [第XXXI-C条](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review)（*憲法フォーラムの忌避と執行の振り分け*）、その最低水準を適用する；
-  - **CF-16.410**（*合議体の形成、開示、忌避、適法な裁判体の構成*）。
-- 審理の場の振り分けは、[第16章 §4](core_16.000_forum.md#4-default-venue-and-primary-stakes)（16.000 §4）（*廉潔性の原則的主担当*）；[第16章§6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture)（16.000 §6）（*審理の場をまたぐ自己審判防止規則*）。
+  - **CF-15.410**（*合議体の形成、開示、忌避、適法な裁判体の構成*）。
+- 審理の場の振り分けは、[第15章 §4](core_15.000_forum.md#4-default-venue-and-primary-stakes)（15.000 §4）（*廉潔性の原則的主担当*）；[第15章§6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture)（15.000 §6）（*審理の場をまたぐ自己審判防止規則*）。
 - 併読：
   - [手続的公正](definitions/community_and_fairness.md#defp-s31-procedural-fairness),
   - [異議申立て可能性](definitions/accountability_and_redress.md#defa-s17-contestability),

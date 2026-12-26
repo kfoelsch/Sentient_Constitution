@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
-- [§19.1.2](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) · [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries)
+- [§19.1.2](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) · [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [19-E §3](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries)
 </details>
 
 <br>
@@ -31,4 +31,4 @@ Avantages achetant l’influence : membres, panélistes, responsables et personn
 - Les organes publient des règles après service proportionnées à l’enjeu matériel. Elles interdisent rôle ou avantage lié à une affaire traitée avant le délai ou une décision indépendante publiée.
 - Délai par défaut de cinq ans depuis la dernière intervention. Plus long possible, plus court seulement à faible enjeu avec motifs publiés. Après un rôle principal public, aucun rôle principal privé rémunéré ou non en institution C ou supérieure avant cinq ans du départ, même sans affaire traitée. Le délai le plus long prévaut et celui-ci ne peut être réduit. [2 §17.9](core_02.050_governance_incentive_application.md#179-private-primary-roles)
 
-Les obligations publiques détenues au titre de la rémunération des membres d’assemblée selon 18 §10.2 ne créent pas de conflit en finances publiques. Toute autre détention de dette relève de ce sous-article. [18 §10.2](core_18.000_assemblies.md#102-the-bond-part)
+Les obligations publiques détenues au titre de la rémunération des membres d’assemblée selon 18 §10.2 ne créent pas de conflit en finances publiques. Toute autre détention de dette relève de ce sous-article. [18 §10.2](core_16.000_assemblies.md#102-the-bond-part)

@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Rastro</span></strong></summary>
 
 - El artículo XXIV es la contraparte del Piso de Derechos para el movimiento físico, jurisdiccional y entre regímenes.
-- Los procedimientos operativos quedan al texto de implementación adoptado bajo el capítulo veinticuatro. [24](core_24.000_incorporation.md)
+- Los procedimientos operativos quedan al texto de implementación adoptado bajo el capítulo veintitrés. [24](core_22.000_incorporation.md)
 </details>
 
 <details>

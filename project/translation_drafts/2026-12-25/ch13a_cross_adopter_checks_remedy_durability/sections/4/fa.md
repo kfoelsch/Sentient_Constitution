@@ -1,6 +1,6 @@
 <!-- locale: fa -->
 <!-- source-file-sha256: 3040c5f0ddd783ee134dfdb4412189759d9653276fd314579ca0ce9de5eb8b03 -->
-<!-- canonical-section-sha256: 109c90f77e2380ae16344a654068f69b3eac3eea682bb89ba3c6c489dbbef5fd -->
+<!-- canonical-section-sha256: 57bdb30dbe3d1d5fa1330cb41795e63e51c8bfabf3a2e6741ba1b238bddc8042 -->
 <!-- source-title: 4. Remedy-System Durability and Parity -->
 <!-- source-anchor: #4-remedy-system-durability-and-parity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -16,7 +16,7 @@
 
 </details>
 
-[نظام‌های جبران و ظرفیت نهادی رفع آسیب](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+[نظام‌های جبران و ظرفیت نهادی رفع آسیب](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity).
 
 *به زبان ساده: نهادهای جبران به کارکنان، پول و استقلال واقعی نیاز دارند و جبران باید دست‌کم به اندازه قفل و اجرا تأمین مالی شود.*
 
@@ -48,11 +48,11 @@
 
 این نظام‌ها باید معیارهای زیر را برآورده کنند و هر نهاد نقش خود را دارد:
 
-- **زمان‌بندی:** نقاط عطف رده و بازه‌های مرحله مسیر پردازش طبق [فصل هفدهم §۵ حل‌وفصل به‌موقع، رده‌های اهمیت و انضباط ضدتأخیر](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
-- **ظرفیت و سنجش:** معیارهای منتشرشده ظرفیت، سنجش و نقاط عطف طبق [حوزه‌های مجمع فنی](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) هستند. فوروم‌های فنی این معیارها را تعیین و حفظ می‌کنند و سلسله فرمان نظام‌های جبران یا نهادها نیستند.
-- **چه کسی پاسخگوی عملکرد است:** پاسخگویی کارکنان، بودجه، عقب‌ماندگی، جانشینی و عملکرد با خانواده فوروم [منافع اصلی](core_16.000_forum.md#4-default-venue-and-primary-stakes) می‌ماند:
-  - معمولاً فوروم‌های [نهادی](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums)؛ یا
-  - فوروم‌های [تمامیت](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) هنگامی که تسخیر، شکست فرایند یا فروپاشی هم‌راستایی سامانه اصلی است.
+- **زمان‌بندی:** نقاط عطف رده و بازه‌های مرحله مسیر پردازش طبق [فصل شانزدهم §۵ حل‌وفصل به‌موقع، رده‌های اهمیت و انضباط ضدتأخیر](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
+- **ظرفیت و سنجش:** معیارهای منتشرشده ظرفیت، سنجش و نقاط عطف طبق [حوزه‌های مجمع فنی](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) هستند. فوروم‌های فنی این معیارها را تعیین و حفظ می‌کنند و سلسله فرمان نظام‌های جبران یا نهادها نیستند.
+- **چه کسی پاسخگوی عملکرد است:** پاسخگویی کارکنان، بودجه، عقب‌ماندگی، جانشینی و عملکرد با خانواده فوروم [منافع اصلی](core_15.000_forum.md#4-default-venue-and-primary-stakes) می‌ماند:
+  - معمولاً فوروم‌های [نهادی](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums)؛ یا
+  - فوروم‌های [تمامیت](core_15.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) هنگامی که تسخیر، شکست فرایند یا فروپاشی هم‌راستایی سامانه اصلی است.
 
 موارد زیر هرگاه به‌طور قابل پیش‌بینی چالش یا جبران را بی‌اثر کنند ناقض این قاعده‌اند:
 
@@ -64,7 +64,7 @@
   - وابستگی به یک دفتر شکننده؛ یا
   - شکست مزمن در نقاط عطف.
 
-کم بودن اعضای هیئت‌های **تمامیت**، **قانون اساسی** یا **محیط‌زیست**، یا هیئت‌های **فوروم فنی** که درباره وضعیت حس‌مندی داوری می‌کنند، طبق این بخش شکست پایداری است، همراه با [فصل بیستم §3.2.5 الزام استقلال انتصاب فوروم](core_20.000_governance.md#325-forum-appointment-independence-requirement) خوانده شود.
+کم بودن اعضای هیئت‌های **تمامیت**، **قانون اساسی** یا **محیط‌زیست**، یا هیئت‌های **فوروم فنی** که درباره وضعیت حس‌مندی داوری می‌کنند، طبق این بخش شکست پایداری است، همراه با [فصل نوزدهم §3.2.5 الزام استقلال انتصاب فوروم](core_18.000_governance.md#325-forum-appointment-independence-requirement) خوانده شود.
 
 <a id="remedy-parity-funding-minimum"></a>
 **حداقل تأمین مالی برابری جبران.** برای هر رده سامانه که پذیرنده اداره می‌کند:
@@ -74,7 +74,7 @@
   - **ارقام عمومی:** نسبت باید همراه ارقام هشدار [فصل دوازدهم §۳.۴ برابری جبران و پیش‌شرط‌های قفل](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) منتشر شود.
 - **انحراف و آستانه هشدار:**
   - **انحراف از برابری:** پذیرنده‌ای که از برابری منحرف می‌شود باید:
-    - دلایل را طبق [فصل بیستم §5.1 جهت‌دهی سرپرستی](core_20.000_governance.md#51-stewardship-direction) ثبت کند؛ و
+    - دلایل را طبق [فصل نوزدهم §5.1 جهت‌دهی سرپرستی](core_18.000_governance.md#51-stewardship-direction) ثبت کند؛ و
     - در رکورد ادغام نشان دهد که با این حال آغاز جبران و بازبینی بحالی در بازه‌های رده خود هستند.
   - **برابری و آستانه هشدار جدا می‌مانند:**
     - برابری بودجه هشدار فعال‌شده [فصل دوازدهم §۳.۴ برابری جبران و پیش‌شرط‌های قفل](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) را توجیه نمی‌کند؛ و

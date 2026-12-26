@@ -1,6 +1,6 @@
 <!-- locale: id -->
-<!-- source-file-sha256: a65cee7fa5f3886c663598e35f2f2561e5b6ab90cadc4ed5ee58dd8c35b1412f -->
-<!-- canonical-section-sha256: 0879c91b0476429d6f426e21e753ea9db7612e125b0b00e57b4ea59f9a796226 -->
+<!-- source-file-sha256: 9ffb8721f5749e24001a2a2d6a1cfe664ff0c7f0f5e081d97b2040032968904e -->
+<!-- canonical-section-sha256: 96697e184208164cb5dc1f729969b81762c71e07fa63b6ad5e958db96c8dfa11 -->
 <!-- source-title: 4.5 Practice Licenses and Practice Clearances -->
 <!-- source-anchor: #45-practice-licenses-and-practice-clearances -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,14 +19,14 @@
   - **Temuan risiko (Kantor Risiko Publik):**
     - **Dasar temuan:**
       - [Subinti 7-E Kantor Risiko Publik](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) telah menerbitkan temuan risiko bagi keluarga tindakan tertentu.
-      - Temuan menerapkan standar pengukuran bersama yang dipelihara [Bab Tujuh Belas §3.2 Ranah Forum Teknis](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) menurut **CF-16.440** (*forum spesialis teknis dan kamar spesialis*).
+      - Temuan menerapkan standar pengukuran bersama yang dipelihara [Bab Enam belas §3.2 Ranah Forum Teknis](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) menurut **CF-15.440** (*forum spesialis teknis dan kamar spesialis*).
       - Temuan menyatakan tingkat keyakinan kantor menurut [Subinti 7-D §5 tangga keyakinan](subcore_07.040_public_information_office.md#5-the-confidence-ladder).
     - **Isi dan fungsi temuan:**
       - Temuan menyatakan bahwa tindakan memiliki jalur sebab yang masuk akal dan dapat dilacak menuju kerugian bagi makhluk yang tak dapat menilai atau menghindari risiko, serta menyatakan berat kerugian itu.
       - Untuk setiap tindakan terdaftar dan tingkat praktik, temuan menilai apakah pengungkapan, pendaftaran, gelar terlindungi, kewajiban pihak pengoperasi yang menaungi atau mempekerjakan, atau pengawasan pelajar akan melindungi mereka yang berisiko.
       - Temuan adalah penilaian, dengan sendirinya tidak mewajibkan apa pun atau membatasi siapa pun.
   - **Kompetensi dan tingkat praktik (forum teknis):**
-    - Forum spesialis teknis menurut [Bab Tujuh Belas §3.2 Ranah Forum Teknis](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) menyatakan kompetensi yang diperlukan tindakan dan menamai tingkat praktik.
+    - Forum spesialis teknis menurut [Bab Enam belas §3.2 Ranah Forum Teknis](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) menyatakan kompetensi yang diperlukan tindakan dan menamai tingkat praktik.
     - Forum menamai lisensi hanya jika temuan menunjukkan cedera tubuh serius atau tak terpulihkan, seperti pada pembedahan atau pekerjaan listrik.
     - Forum menamai izin bila temuan menunjukkan kerugian nyata tetapi lebih ringan, seperti luka bakar kimia atau infeksi dalam kosmetologi atau penyakit bawaan makanan dalam penanganan pangan.
 - **Pengujian dan peninjauan:**
@@ -45,7 +45,7 @@
       - **Peninjauan terlewat dan berubah:**
         - **Peninjauan terlewat:** peninjauan yang terlewat tidak pernah mengakhiri, menurunkan, atau otomatis memperbarui syarat ([Bab Dua §15.7 Jendela Terlewat Dieskalasikan](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate))
         - syarat tetap seperti semula dan setiap makhluk yang terikat dapat menggugatnya sementara itu;
-        - peninjauan segera berpindah sepanjang jalur serah terima kantor menurut [Bab Dua Puluh §8 Kelangsungan Fungsi Publik dan Serah Terima](core_20.000_governance.md#8-continuity-of-public-functions-and-handover), tanpa memerlukan perintah;
+        - peninjauan segera berpindah sepanjang jalur serah terima kantor menurut [Bab Sembilan belas §8 Kelangsungan Fungsi Publik dan Serah Terima](core_18.000_governance.md#8-continuity-of-public-functions-and-handover), tanpa memerlukan perintah;
         - setiap makhluk terdampak, termasuk yang harus memegang lisensi atau izin, dapat menunjukkan kelalaian, dan sengketa serah terima dibawa ke forum; dan
         - kelalaian diterbitkan, dan jika ditemukan pengabaian atau pelanggaran lain, konsekuensi kedudukan berlaku bagi kantor dan pemegang peran yang bertanggung jawab.
       - Bila temuan baru lebih rendah karena kerugian lebih ringan atau langkah ringan kini melindungi pihak berisiko, syarat diturunkan menjadi izin atau tidak ada. Bila lebih tinggi, badan pengadopsi hanya boleh menaikkan syarat melalui jalur terbit.

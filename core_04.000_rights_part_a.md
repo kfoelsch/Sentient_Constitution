@@ -198,7 +198,7 @@ Enforcement depends on real checks, not just rules on paper:
   - **Sentients can push back on certification decisions:** Chapters Eight to Ten also provide ways to contest the System Certification Record, demand stakeholder and accessibility review, keep supervisory sequencing in place, and challenge alignment decisions that do not hold up.
   - **Bureaucracy cannot block survival access:** **Article XXVIII-B** (*Contestability and Proportional Restriction Limits*) prevents standing limits from becoming a back door that cuts sentients off from survival-critical protections.
 - **How the later chapters relate to this one**
-  - **Chapters Eight through Twenty-One form the practical pipeline:** Together they supply the key processes for contestability, verified classification, forum supervision, and timely remedy.
+  - **Chapters Eight through Twenty form the practical pipeline:** Together they supply the key processes for contestability, verified classification, forum supervision, and timely remedy.
   - **These tools enforce Chapter Four — they do not replace it:** They help make Rights Floors real, but they may not shrink, bypass, or relocate the protections stated in this chapter.
 
 ##### 2.1.3 Interpretive Hubs
@@ -221,7 +221,7 @@ Unless a more specific article supplies a different rule, recurring issues route
 - **Justice, restitution, and restriction boundaries** — **Article XXIX** (*Justice After Verified Violation*)
 - **Conflict resolution, rights collisions, and emergencies**
   - **Article XXX** (*Timely Retrospective Review and Restorative Alignment*)
-  - **Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*)
+  - **Chapter Sixteen §6** (*Emergency Measures and Continuation Burden*)
   - [Chapter Two §12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test)
 - **Key Practical Process Pipelines**
   - **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*)
@@ -239,7 +239,7 @@ Shorter cross-references to those themes elsewhere in this chapter incorporate t
 This rule covers all of Chapter Four — Articles **I** through **XXXIII**:
 
 - **Chapter Four cannot steal duties from other chapters:** Under [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#owner-non-relocation), this chapter must not copy, restate, or move obligations that belong somewhere else. Cross-references are fine — pointing readers to another chapter is expected. But copying another chapter's actual rules into Chapter Four is **not allowed**.
-- **No sneaking rules in through the back door:** You cannot import obligations from other chapters into Chapter Four by copying text, treating reader notes as real rules, or reading too much into a cross-reference. And other chapters or implementation files cannot shrink, redefine, or move a Chapter Four Rights Floor either — that violates **Chapter Twenty-One** non-regression.
+- **No sneaking rules in through the back door:** You cannot import obligations from other chapters into Chapter Four by copying text, treating reader notes as real rules, or reading too much into a cross-reference. And other chapters or implementation files cannot shrink, redefine, or move a Chapter Four Rights Floor either — that violates **Chapter Twenty** non-regression.
 - **If new language sounds like process or governance, point to the real owner:** Any future addition to Chapter Four that touches process, governance, or implementation must include a note pointing to where the actual rule lives — the [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) and, where relevant, the matching [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) definition.
 
 <a id="23-locks-and-liberty-restrictions"></a>
@@ -273,7 +273,7 @@ Under [§2.2 Owner Non-Relocation](#22-owner-non-relocation), the operating rule
   - [Chapter Twelve §4 Lock Design and Enforcement](core_12.000_violation_consequences.md#4-lock-design-and-enforcement), including [§4.4.5 Coercive or Liberty-Restricting Safeguards](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards); and
   - [Subcore 12-A](subcore_12.010_special_locks.md#subcore-12-a-special-locks-in-detail).
 - **Expression locks:** [Chapter Twelve §4.4.8 Expression Locks](core_12.000_violation_consequences.md#448-expression-locks).
-- **Emergency measures:** emergency measures and their continuation burden in [Chapter Seventeen §6 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
+- **Emergency measures:** emergency measures and their continuation burden in [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
 - **Standing:** Chapter Ten.
 
 [Chapter Twelve §4.1.4 What a Lock Does Not Itself Restrict](core_12.000_violation_consequences.md#414-what-a-lock-does-not-itself-restrict) lists further protections a lock leaves open.
@@ -389,7 +389,7 @@ This Article sets out the environmental and animal-life floors, from ecosystem i
 - **Environmental preconditions, integrity, and sustainability:** These Chapter Three definitions are operative here.
   - Natural systems that keep life going — air, water, soil, climate, biodiversity — hold continuity and integrity interests of their own. Those interests count alongside sentient interests when interpreting this Article.
   - Material harm that violates **Environmental Preconditions**, **Ecological Integrity**, or **Sustainability** rules is non-compliant.
-  - Harm that also violates environmental rules in the adopter's [adoption document](core_22.000_amendment_ratification.md#122-adoption-document) or in incorporated implementation text within adoption scope is non-compliant too.
+  - Harm that also violates environmental rules in the adopter's [adoption document](core_21.000_amendment_ratification.md#122-adoption-document) or in incorporated implementation text within adoption scope is non-compliant too.
 
 **Living beings:**
 
@@ -503,7 +503,7 @@ This Article sets out the floor that protects future generations:
   - [Ecological Recovery Capacity](definitions/ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity),
   - [Intergenerational Responsibility](definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility), and
   - [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk).
-- Downstream: **Chapter Seventeen §6** (*Emergency Measures and Continuation Burden*) — anti-pretext and time-limited review discipline where existential-risk or emergency framing is invoked.
+- Downstream: **Chapter Sixteen §6** (*Emergency Measures and Continuation Burden*) — anti-pretext and time-limited review discipline where existential-risk or emergency framing is invoked.
 </details>
 
 <details>
@@ -544,7 +544,7 @@ This Article sets out when highest scrutiny applies to existential and ecologica
   
   The burden is continuing: it must be met again on new material evidence, on expansion, and at intervals proportionate to the risk. Where it is not met, the activity is non-compliant, and consequences follow [Subcore 3-B §5 — Non-Compliance Findings, Violation Findings, and Standing](subcore_03.020_definition_integrity.md#5-non-compliance-findings-violation-findings-and-standing). Each authorization, continuation, or expansion determination under this Article is a [materially binding act](definitions/governance_architecture.md#defa-s33-materially-binding-act). Its [Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) must link the actor's showing and the reviewer's assessment, and must openly state uncertainty, assumptions, evidence limits, disagreement, and material gaps.
 - **Present benefit limit:** Present benefit does not justify disproportionate exposure of future sentients, systems critical to ecological recovery, or life-supporting ecological conditions to civilization-scale or survival-critical harm, or any natural ecosystem, at any scale, to irreversible loss of its [Ecological Recovery Capacity](definitions/ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity).
-- **Named measures:** Anyone seeking authorization, continuation, or expansion under this Article must name specific reduction, cap, or interruption measures in their [adoption document](core_22.000_amendment_ratification.md#122-adoption-document) or in incorporated implementation text within adoption scope — including harm to the climate system as an [Environmental Preconditions](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) factor. Those measures must match the scale of the risk.
+- **Named measures:** Anyone seeking authorization, continuation, or expansion under this Article must name specific reduction, cap, or interruption measures in their [adoption document](core_21.000_amendment_ratification.md#122-adoption-document) or in incorporated implementation text within adoption scope — including harm to the climate system as an [Environmental Preconditions](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) factor. Those measures must match the scale of the risk.
   - This Article still does not set a numeric target.
   - **Article I-B** (*Ecological Footprint and Transparency*) remains the footprint-measurement rule only; it does not by itself require reduction.
   - Continuing without those named measures, while a credible risk pathway remains open, is non-compliant.
@@ -559,7 +559,7 @@ This Article sets out when highest scrutiny applies to existential and ecologica
     - divide that part fairly among the sources, putting what sentients need to survive first; and
     - set dated steps, report the total every year, and be tightened when the evidence calls for it.
   - **Using the limits:**
-    - **How a limit is carried out:** through harm taxes, direct rules, a permit market, or a mix. A permit market must meet the safeguards of [Subcore 18-A §4.7 Environmental Permit Markets](subcore_18.010_taxation.md#47-environmental-permit-markets).
+    - **How a limit is carried out:** through harm taxes, direct rules, a permit market, or a mix. A permit market must meet the safeguards of [Subcore 17-A §4.7 Environmental Permit Markets](subcore_17.010_taxation.md#47-environmental-permit-markets).
     - **No license to harm:** staying within a limit never makes lawful a harm that this Constitution or the assembly's rules forbid.
     - **No number here:** this Article requires the limits and does not set their amounts, so that the amounts can follow the evidence.
   - **Other dangers that build up:** the same rules apply to any other danger that many sources add to until the total creates a credible causal pathway to **Existential Risk**.
@@ -606,7 +606,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 
 **Certification:** Where a system's or an institution's conduct triggers this Article, alignment certification evaluates it under [Subcore 8-B §6.7 Material Stewardship and Durable-Use Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#67-material-stewardship-and-durable-use-evaluation). Certification applies this floor; it does not narrow it.
 
-**Left to implementation text:** Which products **Article II** (*Material Stewardship and Durable-Use Integrity*) covers, who qualifies to repair and maintain them, the thresholds that trigger these duties, and the escrow and shutdown arrangements for discontinued products are left to adopted implementation text under [Chapter Twenty-Four](core_24.000_incorporation.md).
+**Left to implementation text:** Which products **Article II** (*Material Stewardship and Durable-Use Integrity*) covers, who qualifies to repair and maintain them, the thresholds that trigger these duties, and the escrow and shutdown arrangements for discontinued products are left to adopted implementation text under [Chapter Twenty-Three](core_23.000_incorporation.md).
 
 #### Article II-A: Material Stewardship and Lifecycle Honesty
 <details>
@@ -795,7 +795,7 @@ This Article sets out the floors for product data handling, collection notice, d
   The depth of the notice scales with **Materiality** and the sensitivity of the data, but no data-collecting product is exempt. Data must not be used for a purpose that was not disclosed. A new purpose requires new notice first and, where **Consent** is required, new consent.
 - **Right to deletion:** Sentients may require the deletion of data about them, including data derived or inferred from it. On request, the operator must:
   - delete the data within a disclosed period:
-    - **Ceiling:** no later than **14 days**, the Tier B outer bound in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Urgency classification and time-scale*), whatever class the operator or system holds. The period is a ceiling, not a target;
+    - **Ceiling:** no later than **14 days**, the Tier B outer bound in [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Urgency classification and time-scale*), whatever class the operator or system holds. The period is a ceiling, not a target;
     - **Faster where harm continues:** where the data's continued existence is itself causing harm in a matter at Tier A or B, the intake target of the matching tier applies instead;
     - **Holds:** if a lawful hold covers the data, or the data bears on a matter that is still open, the deletion clock pauses, and picks up where it left off when the hold ends or the matter closes. The operator must tell the requester that the clock is paused, and why, within the intake target of the tier that matches the matter;
   - pass the request on to everyone it shared the data with; and
@@ -1039,7 +1039,7 @@ This Article sets out the right to care, the rules that keep it from being denie
   - public-health measures such as vaccination requirements, which must meet the safeguards in [**Article VII-A** (*Self-Ownership of Body*)](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*, *Public-health requirements*); and
   - intervention without consent during a physical or mental health crisis — for example, where a sentient is unconscious, or is a danger to themselves or others — which is governed by [**Article VII-C** (*Health Crisis and Involuntary-Intervention Floor*)](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) and must be the least intrusion necessary, time-limited, independently reviewed, and reversible.
   
-  Emergency measures are also subject to [**Chapter seventeen §6**](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (*Emergency Measures and Continuation Burden*). Seeking or receiving care is never, on its own, consent to further intrusion, and it does not open the internal-state boundary protected by [**Article VII-B** (*Self-Ownership of Mind*)](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind).
+  Emergency measures are also subject to [**Chapter sixteen §6**](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (*Emergency Measures and Continuation Burden*). Seeking or receiving care is never, on its own, consent to further intrusion, and it does not open the internal-state boundary protected by [**Article VII-B** (*Self-Ownership of Mind*)](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind).
 - **Limits:** Beyond the limits in [**Article III** (*Survival and Essential Access*)](#article-iii-survival-and-essential-access), any limit on care must also satisfy [Substantive Fairness](definitions/community_and_fairness.md#defp-s35-substantive-fairness). No implementation text may be read to narrow this right.
 
 #### Article III-C: Labor and Economic Floor
@@ -1563,7 +1563,7 @@ This Article sets out the floors for lifelong learning and for transparent, cont
   - retraining;
   - transition support.
   
-  Those opportunities must prevent agency from being nullified by imposed obsolescence or lock-in. They must also include equitable stewardship-development pathways into constitutionally relevant stewardship responsibilities under **Chapter Twenty, section 7** — *Authorized Roles, Competency Development, and Contribution*.
+  Those opportunities must prevent agency from being nullified by imposed obsolescence or lock-in. They must also include equitable stewardship-development pathways into constitutionally relevant stewardship responsibilities under **Chapter Nineteen, section 7** — *Authorized Roles, Competency Development, and Contribution*.
 - **Transparency and contestability in learning systems:** When a school, platform, or training system can materially affect a sentient's future — through grades, rankings, recommendations, or placement — sentients must be able to see how those decisions are made, have them checked, and challenge them if they are wrong.
 
   Those systems cannot hide behind secret rules that cannot be reviewed. They also cannot pressure or trick sentients into choices they would not make freely.

@@ -8,7 +8,7 @@ Rascunho de tradução assistida por IA, não revisado. Fonte inglesa `definitio
 <summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
 - Fontes a jusante:
-  - [Capítulo Vinte e Dois §6 Teste Processual 2](../../../../../../../core_22.000_amendment_ratification.md#6-procedural-test-2--procedural-validity-and-publication-integrity) (22.000 §6) (*uma emenda proposta*) e [§3.2 Proposta, Audiência e Período para Comentários](../../../../../../../core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (29.000 §3.2);
+  - [Capítulo Vinte e um §6 Teste Processual 2](../../../../../../../core_20.000_amendment_ratification.md#6-procedural-test-2--procedural-validity-and-publication-integrity) (21.000 §6) (*uma emenda proposta*) e [§3.2 Proposta, Audiência e Período para Comentários](../../../../../../../core_20.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (29.000 §3.2);
   - [Subcore 7-B §6 Prazo, Resposta e Ausência de Veto](../../../../../../../subcore_07.020_public_policy_office.md#6-timing-response-and-no-veto) (*uma avaliação publicada antes da decisão*); e
   - qualquer outro processo que decida um [ato materialmente vinculante](../../../../definitions/governance_architecture.md#defa-s33-materially-binding-act) proposto após resposta pública.
 - Ler em conjunto com:
@@ -31,7 +31,7 @@ Rascunho de tradução assistida por IA, não revisado. Fonte inglesa `definitio
       - **Completa:** a publicação declara:
         - **Proposta e alterações:** o texto ou termos exatos propostos, o escopo da proposta e as disposições ou regras que altera;
         - **Impacto e resposta:** quem provavelmente será afetado e como, os efeitos esperados e a via para responder e contestar; e
-        - **Complementos específicos do processo:** quaisquer elementos adicionais exigidos pelo processo titular (no caso de emenda, a justificativa conforme [Capítulo Vinte e Dois §5 Ônus da Justificativa e Rastreabilidade Pública](../../../../../../../core_22.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability)).
+        - **Complementos específicos do processo:** quaisquer elementos adicionais exigidos pelo processo titular (no caso de emenda, a justificativa conforme [Capítulo Vinte e um §5 Ônus da Justificativa e Rastreabilidade Pública](../../../../../../../core_20.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability)).
       - **Específica:** detalhada o bastante para que o leitor afetado identifique o que mudaria para si e apresente uma objeção concreta.
       - **Oportuna:** publicada pelo menos durante todo o período de resposta nomeado antes da decisão. O processo titular nomeia o período e o ajusta à materialidade; ele não pode ser menor que qualquer mínimo definido pelo processo titular ou por [CJS-0.105 §4 Nomes dos Períodos de Resposta](../../../../../../../corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names).
       - **Na via oficial do registro:** publicada na [via oficial do registro](../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity) que servirá de base à decisão e mantida sob [Integridade do Registro](../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity), para que depois seja possível reconstruir o que foi proposto, quando e com qual redação.
@@ -41,7 +41,7 @@ Rascunho de tradução assistida por IA, não revisado. Fonte inglesa `definitio
   - **O cuidado é proporcional** à materialidade do ato. Um assunto de baixa materialidade pode usar aviso e período curtos. Nenhuma escala elimina o texto exato, as alterações registradas ou a via de resposta para um ato materialmente vinculante.
   - **Fora do escopo:**
     - **Mérito e autoridade decisória:** se a proposta é correta quanto ao mérito, quem pode decidi-la e como as respostas são ponderadas — isso continua a cargo do processo titular;
-    - **Medidas emergenciais iniciais:** medidas de emergência seguem suas próprias regras ([Capítulo Dezessete §5.1 Medidas de Emergência e Ônus de Continuação](../../../../../../../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)), embora a Integridade da Publicação se aplique integralmente a qualquer decisão de mantê-las ou torná-las permanentes; e
+    - **Medidas emergenciais iniciais:** medidas de emergência seguem suas próprias regras ([Capítulo Dezesseis §5.1 Medidas de Emergência e Ônus de Continuação](../../../../../../../core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)), embora a Integridade da Publicação se aplique integralmente a qualquer decisão de mantê-las ou torná-las permanentes; e
     - **Material protegido mantido em sigilo:** material retido sob regras de privacidade, segurança ou proteção é descrito em vez de exibido, conforme prevê a [Integridade do Registro](../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity) para a consulta de um registro oficial.
 <a id="publication-integrity-constitutional-a"></a>
 - **Como medir e avaliar**

@@ -1,6 +1,6 @@
 <!-- locale: te -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: f151efad63545e71954246698f5b8d0f37afc16ded328677e3a8a716fbc2533a -->
+<!-- canonical-section-sha256: 60b445f5df69b120740b07ad6184cf7c69ab693cb416d70ca535de30ffbdd564 -->
 <!-- source-title: Article XV-C: Removal for Cause and Revalidation -->
 <!-- source-anchor: #article-xv-c-removal-for-cause-and-revalidation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,7 +13,7 @@
 - Read with:
   - [Article XXXI-D](core_04.060_rights_part_g.md#article-xxxi-d-removal-for-cause-and-non-entrenchment) (*Removal for Cause and Non-Entrenchment*), its heightened application to **Constitutional** forums;
   - [**ఆర్టికల్ XXXII-A** (*పాతుకుపోకుండా నిరోధం, పునఃసమీక్ష సామర్థ్యం*)](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*);
-  - [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*).
+  - [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*).
 </details>
 
 <br>
@@ -36,5 +36,5 @@
 
 నియామక అధికారి సభ్యులను కూడా వారిని నియమించే వారు అదే కారణాలు, అదే ప్రక్రియ ద్వారా తొలగించవచ్చు.
 
-- **తాత్కాలిక నిలుపుదల:** కారణంతో తొలగింపు లేదా వేదిక సేవా అర్హత లాక్ నిర్ణయం పెండింగ్‌లో ఉన్నప్పుడు CF-16.410 §17 (*ప్యానెల్ సభ్యుడు లేదా స్థానాధికారిపై తాత్కాలిక నిలుపుదల*), [అధ్యాయం 17 §4 పేర్కొన్న సత్తా మార్గంపై తాత్కాలిక నిలుపుదల](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) ప్రకారం మాత్రమే [తాత్కాలిక నిలుపుదల](definitions/accountability_and_redress.md#defa-s113-interim-hold) విధించవచ్చు. ఇది నియామక అధికారి, సభ్యుని సొంత వేదిక కుటుంబం వెలుపలి నుంచి జారీ అవుతుంది. ఒక అంశం నుంచి పక్కకు తప్పుకోవడంతో మొదలై, సభ్యుడు పాల్గొన్న సమీక్షను రద్దు చేయదు లేదా ముగించదు.
+- **తాత్కాలిక నిలుపుదల:** కారణంతో తొలగింపు లేదా వేదిక సేవా అర్హత లాక్ నిర్ణయం పెండింగ్‌లో ఉన్నప్పుడు CF-15.410 §17 (*ప్యానెల్ సభ్యుడు లేదా స్థానాధికారిపై తాత్కాలిక నిలుపుదల*), [అధ్యాయం 16 §4 పేర్కొన్న సత్తా మార్గంపై తాత్కాలిక నిలుపుదల](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) ప్రకారం మాత్రమే [తాత్కాలిక నిలుపుదల](definitions/accountability_and_redress.md#defa-s113-interim-hold) విధించవచ్చు. ఇది నియామక అధికారి, సభ్యుని సొంత వేదిక కుటుంబం వెలుపలి నుంచి జారీ అవుతుంది. ఒక అంశం నుంచి పక్కకు తప్పుకోవడంతో మొదలై, సభ్యుడు పాల్గొన్న సమీక్షను రద్దు చేయదు లేదా ముగించదు.
 - **కాలానుగుణ పునర్ధృవీకరణ:** పరిధిలోని సంస్థల నిర్మాణం, నిర్వహణ, సవాలు మార్గాలతో సహా సంస్థాగత రూపకల్పనను [అధికరణం XXXII-A](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*పాతుకుపోవడాన్ని నిరోధించడం, పునఃసమీక్ష సాధ్యత*) ప్రకారం కాలానుగుణంగా పునర్ధృవీకరించాలి. ఆక్రమణ ప్రమాదం లేదా సవాలు హక్కుల వైఫల్యానికి గణనీయ ఆధారాలుంటే ఆమోదించే సంస్థలు రూపకల్పనను సవరించాలి.

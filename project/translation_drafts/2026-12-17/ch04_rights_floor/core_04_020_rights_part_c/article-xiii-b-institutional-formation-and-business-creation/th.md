@@ -1,6 +1,6 @@
 <!-- locale: th -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: 4cd83724df9aeafb7aecb16f3fe8017627e4910af8f47c5a0bc9a3620ae62789 -->
+<!-- canonical-section-sha256: 132318d07d8978f5c2e4a30caccb90a17d974d2b9e6d3fe68f7cf4d3208f7151 -->
 <!-- source-title: Article XIII-B: Institutional Formation and Business Creation -->
 <!-- source-anchor: #article-xiii-b-institutional-formation-and-business-creation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,7 +28,7 @@
   - [§7](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity)
   - [§4.5](core_12.000_violation_consequences.md#45-special-locks)
   - [§9](subcore_12.030_consequence_orders_dissolution.md#9-dissolution)
-  - [§4](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
+  - [§4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
   - [มาตรา XIII-C](#article-xiii-c-recertification-for-new-material-authority)
   - [มาตรา XIII-D](#article-xiii-d-practice-licenses-and-practice-clearances)
 - ปลายทาง: [มาตรา X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) · [มาตรา XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) · [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
@@ -116,7 +116,7 @@
 
 มาตรา X-C · XIV
 
-**การดำเนินการ:** การจดทะเบียน การรับกฎบัตรระบบหรือสถาบัน การปฏิบัติทางการคลัง ความรับผิด การกำกับหลักทรัพย์ และวิธียุบให้เป็นเรื่องของข้อความดำเนินการตามหลักการผนวกในบทสิบสี่บวกสิบ ข้อความนั้นจำกัดสิทธิไม่ได้เกินสามอุปสรรคของ XIII-A การรอความพร้อม การรับรองใหม่ใน XIII-C และใบอนุญาตกับการรับรองใน XIII-D [กฎบัตรระบบ](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [กฎบัตรสถาบัน](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [core_24.000_incorporation.md](core_24.000_incorporation.md)
+**การดำเนินการ:** การจดทะเบียน การรับกฎบัตรระบบหรือสถาบัน การปฏิบัติทางการคลัง ความรับผิด การกำกับหลักทรัพย์ และวิธียุบให้เป็นเรื่องของข้อความดำเนินการตามหลักการผนวกในบทสิบสี่บวกสิบ ข้อความนั้นจำกัดสิทธิไม่ได้เกินสามอุปสรรคของ XIII-A การรอความพร้อม การรับรองใหม่ใน XIII-C และใบอนุญาตกับการรับรองใน XIII-D [กฎบัตรระบบ](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [กฎบัตรสถาบัน](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [core_22.000_incorporation.md](core_22.000_incorporation.md)
 
 - มาตรา XIII-A · XIII-C · XIII-D
 

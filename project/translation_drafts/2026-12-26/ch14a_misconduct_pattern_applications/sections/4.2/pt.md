@@ -1,6 +1,6 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: e75a9751a2c33e992150ee1a234b8946c9f859703b2ff7effe81cf19c18ad5cb -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 6efb80b179dd225c5643a78eab554bafb6448645b646d95d814a9328d9c2f60c -->
 <!-- source-title: 4.2 Flooding the Zone and Contest-Pathway Denial -->
 <!-- source-anchor: #42-flooding-the-zone-and-contest-pathway-denial -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,12 +12,12 @@
 <summary><strong><span style="color: #2563eb;">Rastreamento</span></strong></summary>
 
 - **Fontes:**
-  - Anterior: [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*Conjunto de critérios*); [Capítulo Dezesseis](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*foro padrão, triagem de entrada, transferência e consolidação, prevenção de abuso e reparação provisória — resposta operacional sem deslocar a revisão da designação*).
+  - Anterior: [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*Conjunto de critérios*); [Capítulo Quinze](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*foro padrão, triagem de entrada, transferência e consolidação, prevenção de abuso e reparação provisória — resposta operacional sem deslocar a revisão da designação*).
   - Posterior: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Designação de posições 7–9 do Eixo de Violação*); [§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd) (*Autoridade exclusiva para emitir ACMD final*).
 - **Encaminhamento e leitura:**
   - Encaminhamento temático (leitura conjunta obrigatória): [Capítulo Doze §4.5 Bloqueios especiais](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Encaminhamento de bloqueios de vias controladas da Pergunta 3 para inundação de vias de contestação ou da infosfera — apenas bloqueios gerais*).
   - Leia com: [Contestabilidade](definitions/accountability_and_redress.md#defa-s17-contestability) e [Transparência](definitions/transparency_and_audit.md#defo17-transparency) no **Capítulo Três** quando a utilidade das vias de contestação e a publicação forem materiais.
-  - Operações de fórum: de [Capítulo Dezesseis §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) a [§6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) para triagem de entrada, consolidação e tratamento representativo.
+  - Operações de fórum: de [Capítulo Quinze §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) a [§6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) para triagem de entrada, consolidação e tratamento representativo.
 - **Padrão distinto:**
   - Padrão distinto: [§4.3](#43-info-sphere-zone-flooding) abrange a inundação da infosfera.
 

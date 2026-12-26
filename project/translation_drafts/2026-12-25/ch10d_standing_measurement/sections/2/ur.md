@@ -1,5 +1,5 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: ea0ca0b79dfa47394eda875aa282c7e9e457e98ac85f36c69b6e38b8ea17ac8c -->
+<!-- source-file-sha256: b490b6dd860c73c0e127655e13b1c8c8f4dbb6d538b1011ab719b62659459dac -->
 <!-- canonical-section-sha256: df5935877df7d1852bf5457a7c09a61a3fb87ad3d2867858a0774e16be5f25c9 -->
 <!-- source-title: 2. Why Standing Measurement Exists -->
 <!-- source-anchor: #2-why-standing-measurement-exists -->

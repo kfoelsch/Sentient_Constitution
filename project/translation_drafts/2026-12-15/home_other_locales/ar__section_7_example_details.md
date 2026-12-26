@@ -12,7 +12,7 @@
 
 <!-- §7.2 canonical home and owner floor -->
 
-الموطن المعتمد لهذا العنقود هو فرع المشاركة 3-O. يحدد §6.3 من الفصل العشرين الحد الأدنى للحوكمة للمتطلب المركب. [3-O](../../../../subcore_03.090_band_participation.md#subcore-3-o-participation-definitions) · [§6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice)
+الموطن المعتمد لهذا العنقود هو فرع المشاركة 3-O. يحدد §6.3 من الفصل التاسع عشر الحد الأدنى للحوكمة للمتطلب المركب. [3-O](../../../../subcore_03.090_band_participation.md#subcore-3-o-participation-definitions) · [§6.3](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice)
 
 <!-- §7.2 Anti-bypass. Current-source candidate, unreviewed. -->
 

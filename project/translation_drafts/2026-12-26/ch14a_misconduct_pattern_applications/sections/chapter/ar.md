@@ -1,6 +1,6 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 58ad0dd390c35a7f48584357beee2da372545bfc1829c8aabf43b3a0d17afe79 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: cc2ce7e0e9cfc4ffebaf0ecc5be1eccefb6eef9cba4f690f6198e70fbd1d6315 -->
 <!-- source-title: SUBCORE 14-A: ANTI-CONSTITUTIONAL MISCONDUCT — PATTERN APPLICATIONS AND CRITERIA ROUTING -->
 <!-- source-anchor: #subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@
 > - **قاعدة منع النقل:** لا يعيد المتن الفرعي 14-A عرض معايير ACMD أو قواعد إلحاقه أو ضمانات الإجراءات الواجبة في الفصل الرابع عشر. تبقى آليات المنتديات والنظم والمؤسسات التشغيلية في الفصول المالكة لها.
 >
 > **المصدر الأعلى:** [الفصل الرابع عشر](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*معايير التوصيف وضماناته*)؛ ومرآة القفل مزدوجة الطبقة لمسار السؤال 3 المشروط في المتن الفرعي 10-F حيث يشار إليها.
-> **المصدر اللاحق:** دمج أثر المكانة في المتن الفرعي 10-F بعد ACMD النهائي؛ وتوجيه المنتدى واعتماده في الفصل السادس عشر.
+> **المصدر اللاحق:** دمج أثر المكانة في المتن الفرعي 10-F بعد ACMD النهائي؛ وتوجيه المنتدى واعتماده في الفصل الخامس عشر.
 
 </details>
 

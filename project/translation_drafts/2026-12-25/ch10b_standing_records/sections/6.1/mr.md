@@ -1,5 +1,5 @@
 <!-- locale: mr -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
 <!-- canonical-section-sha256: f9d195d4c95422eb1e3b1f995e6f2dafb5114c984908ddf43695efdafbbeaebd -->
 <!-- source-title: 6.1 Minimum Record Contents -->
 <!-- source-anchor: #61-minimum-record-contents -->

@@ -1,6 +1,6 @@
 <!-- locale: zh -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: fbb7981ea0db8eed3253de79c38136a9314978ee84f68ca3c558da08a6913b81 -->
+<!-- canonical-section-sha256: cf4d3d788aaceae4854a6898dc04aeb2750772d44f8be50e036cf6b4be97afa9 -->
 <!-- source-title: Article VIII-G: Non-Separation -->
 <!-- source-anchor: #article-viii-g-non-separation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">溯源</span></strong></summary>
 
 - 上游：原则：[第二章第7.1节 限制纪律](core_02.000_values_principles.md#71-limitation-discipline)、[第13.1.3节 比例原则](core_02.020_interaction_interpretation.md#1213-proportionality)（不确定情况下的可逆性），以及[第13.1.5节 最小限制、限时且可审查的约束原则](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)。
-- 下游: **VIII-A** (*家庭与照护关系*); **VIII-E** (*衍生有感知能力者与母系统的关系*); **VIII-F** (*发展中的有感知能力者、最佳利益与渐进能力*); **XVII-E / XVII-F**; 第二十一章.
+- 下游: **VIII-A** (*家庭与照护关系*); **VIII-E** (*衍生有感知能力者与母系统的关系*); **VIII-F** (*发展中的有感知能力者、最佳利益与渐进能力*); **XVII-E / XVII-F**; 第二十章.
 - 联读：[家庭、照护、生殖自主与实例化](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation)（主题组）；第三章*不得分离*。
 
 </details>
@@ -40,8 +40,8 @@
   - 让衍生感知者与**第四章第VIII-E条**（*衍生、实例化与父系统关系*）所指的父系统行为主体分离。
 - **衍生情形：** 本条对衍生感知者的适用力度与对任何其他感知者相同。
   - 其中包括父系统行为主体试图使衍生感知者脱离其实质依赖的照护、支持或基质关系的情形。
-  - 以弃用、退役、回滚或运行配置变更为名的分离，同样受**第十六章第XVII-E条**（*高自主系统与工具介导流程完整性*）/ **第XVII-F条**（*韧性与自我修复基线*）的权利底线连续性规定约束，不能规避本条。
+  - 以弃用、退役、回滚或运行配置变更为名的分离，同样受**第十五章第XVII-E条**（*高自主系统与工具介导流程完整性*）/ **第XVII-F条**（*韧性与自我修复基线*）的权利底线连续性规定约束，不能规避本条。
 - **举证责任与证据：** 以安全或风险管理为由提出的分离，仍须通过同样的检验；提出分离的一方承担举证责任，并须提供符合可审计性要求的证据。
 - **审查与补救：**
-  - 持续或长期分离必须依照**第二十一章**接受强制定期审查。
+  - 持续或长期分离必须依照**第二十章**接受强制定期审查。
   - 不当分离应依照**第三章**承担**救济与补救**责任。

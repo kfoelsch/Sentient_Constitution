@@ -11,9 +11,9 @@
     - **不构成抗辩：** 认证事项的等级推定与其类别相同。
   - **范围外：**
     - 系统或机构类别本身，该类别有其专属条目；或
-    - 各等级的具体数字，由[子核心 17-B §3 阶段目标和上限](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)规定——这些数字归其自身条目，不属于本条目。
+    - 各等级的具体数字，由[子核心 16-B §3 阶段目标和上限](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)规定——这些数字归其自身条目，不属于本条目。
   - **依赖：**[重要性](materiality_and_scrutiny.md#defo-s16-materiality)。
-  - 各等级载于[第十七章 §5 及时解决、重要性等级与防止拖延纪律](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)；本条目仅给出第三章中的含义。
+  - 各等级载于[第十六章 §5 及时解决、重要性等级与防止拖延纪律](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)；本条目仅给出第三章中的含义。
 <a id="materiality-tier-a"></a>
 - **如何衡量和评估**
   - **主要衡量体系：**[连续性衡量体系](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *有情众生和系统能否在生态层面、可靠地并在故障期间持续存在？*

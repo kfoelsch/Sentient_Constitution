@@ -11,9 +11,9 @@
     - **సమర్థన కాదు:** ధృవీకరణ వ్యవహార స్థాయి సాధారణంగా దాని తరగతికి సరిపోతుంది.
   - **పరిధిలో లేనివి:**
     - తనకంటూ ప్రత్యేక నిర్వచనం ఉన్న వ్యవస్థ లేదా సంస్థ తరగతి; లేదా
-    - ప్రతి స్థాయికి సంబంధించిన గణాంకాలు; వాటిని [సబ్‌కోర్ 17-B §3 దశ లక్ష్యాలు మరియు గరిష్ఠ పరిమితులు](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) నిర్దేశిస్తుంది — అవి ఈ అంశం కింద కాకుండా తమ స్వంత నిర్వచనాల కింద ఉంటాయి.
+    - ప్రతి స్థాయికి సంబంధించిన గణాంకాలు; వాటిని [సబ్‌కోర్ 16-B §3 దశ లక్ష్యాలు మరియు గరిష్ఠ పరిమితులు](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) నిర్దేశిస్తుంది — అవి ఈ అంశం కింద కాకుండా తమ స్వంత నిర్వచనాల కింద ఉంటాయి.
   - **ఆధారపడేది:** [భౌతికత](materiality_and_scrutiny.md#defo-s16-materiality).
-  - స్థాయిలను [అధ్యాయం పదిహేడు §5 సకాలిక పరిష్కారం, భౌతికత స్థాయిలు మరియు ఆలస్య నిరోధక క్రమశిక్షణ](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) పేర్కొంటుంది; ఈ అంశం అధ్యాయం మూడు అర్థాన్ని మాత్రమే ఇస్తుంది.
+  - స్థాయిలను [అధ్యాయం పదహారు §5 సకాలిక పరిష్కారం, భౌతికత స్థాయిలు మరియు ఆలస్య నిరోధక క్రమశిక్షణ](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) పేర్కొంటుంది; ఈ అంశం అధ్యాయం మూడు అర్థాన్ని మాత్రమే ఇస్తుంది.
 <a id="materiality-tier-a"></a>
 - **కొలత మరియు అంచనా**
   - **ప్రధాన కొలత:** [నిరంతరత కొలత కుటుంబం](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *జీవులు, పర్యావరణ వ్యవస్థలు నిలకడగా, ఆధారపడదగిన రీతిలో, వైఫల్యాల మధ్య కూడా కొనసాగగలవా?*

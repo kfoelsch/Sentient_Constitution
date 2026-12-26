@@ -1,6 +1,6 @@
 <!-- locale: th -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: 17b54543e9e55b6a17ffd8b074db935bc0fad067f3bba9ea7e1af611a46da1b5 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: cba6a11ebc82e16a594d4356dbead42f8389fb9541974eb369eeb1a406bf31ab -->
 <!-- source-title: 3. Violation, Correction, and Prevention -->
 <!-- source-anchor: #3-violation-correction-and-prevention -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,4 +11,4 @@
 
 ส่วนนี้คือด้านการละเมิดของคำถาม 3 เริ่มจากบันทึกสถานะการละเมิดที่ [ส่วนย่อย 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) ตรวจสอบและ [ส่วนย่อย 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) วัด แล้วตัดสินการเยียวยา แก้ไข และป้องกันจากบันทึกนั้นเพียงอย่างเดียว ([ส่วนย่อย 10-F §4.4 ลำดับดำเนินการ](subcore_10.060_standing_integration.md#44-processing-order) ขั้น 4) **ความเป็นอิสระ:** การมีส่วนร่วมใน [§3 ผลของการมีส่วนร่วม](core_11.000_contribution_consequences.md#3-contribution-consequences) ไม่ใช่ข้อมูลนำเข้าของการเยียวยา แก้ไข คุ้มครอง กำหนดข้อจำกัด หรือการแสดงความรับผิดชอบต่อสาธารณะโดยสมัครใจ อาจแสดงความสามารถทำหน้าที่ แต่เปลี่ยนหน้าที่หรือสถานะที่ยังไม่คลี่คลายไม่ได้ ข้อยกเว้นเดียวคือความช่วยเหลือหลังละเมิดซึ่งอาจนับเป็นการชดใช้คืนตาม [§3.1.2 การเยียวยา](#312-remedy) ความช่วยเหลือก่อนละเมิดไม่นับ
 
-เวทีภายใต้ [บทที่สิบหก](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) กำกับการดำเนินการโดยชอบ การคัดค้าน การบรรเทาชั่วคราว และการส่งต่อการตัดสินอย่างทันท่วงที ไม่แทนหน้าที่ของบทนี้ในการตัดสินเยียวยา แก้ไข และป้องกันจากบันทึกที่ตรวจสอบแล้ว ขอบเขตที่งานเวทีถึงบันทึกสถานะเองอยู่ใน [ส่วนย่อย 10-B §4.7 ขอบเขตเวที](subcore_10.020_standing_assessment.md#47-forum-boundary)
+เวทีภายใต้ [บทที่สิบห้า](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) กำกับการดำเนินการโดยชอบ การคัดค้าน การบรรเทาชั่วคราว และการส่งต่อการตัดสินอย่างทันท่วงที ไม่แทนหน้าที่ของบทนี้ในการตัดสินเยียวยา แก้ไข และป้องกันจากบันทึกที่ตรวจสอบแล้ว ขอบเขตที่งานเวทีถึงบันทึกสถานะเองอยู่ใน [ส่วนย่อย 10-B §4.7 ขอบเขตเวที](subcore_10.020_standing_assessment.md#47-forum-boundary)

@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 22184d917bd6e7e2f69a6f979b93c6e555f3e59acb87c0a4d3f2a0333457fd9e -->
+<!-- canonical-section-sha256: 1ab80760ff364fb026bd682bc7ac24d4e0ded274651b38bf377762f9b65a0ba4 -->
 <!-- source-title: 5.1 What a System Charter States -->
 <!-- source-anchor: #51-what-a-system-charter-states -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@
 
 3. **対象範囲内の活動：**主張する機能、サービス、権限、領域。
 
-   - **付与ではなく主張：**この文書は憲章主体が既に持つ権限を記載するもので、権限を付与しない。その権限が正当かどうかは、憲法憲章に基づく場合も含め、20 §3 統治権限の授権と正当性に従って判断される。 [20 §3](core_20.000_governance.md#3-authorization-and-legitimacy-of-governing-authority)
+   - **付与ではなく主張：**この文書は憲章主体が既に持つ権限を記載するもので、権限を付与しない。その権限が正当かどうかは、憲法憲章に基づく場合も含め、20 §3 統治権限の授権と正当性に従って判断される。 [20 §3](core_18.000_governance.md#3-authorization-and-legitimacy-of-governing-authority)
 
 4. **対象範囲外の限界：**行使を認められていない重要な活動、権限、領域。
 
@@ -23,7 +23,7 @@
 
    - **除外しても対象外にはならない：**一覧から集団を省いても、範囲外にはならない。憲章主体が重大な影響を与える感知者は、文書に名前があるかにかかわらず権利の床による保護をすべて保持する。実際の依存関係より狭い一覧は、実際の依存関係に照らして解釈する。
 
-6. **分類上の前提：** 依拠するクラスまたは責務ある管理の水準と、該当する場合は[憲章ポインター](definitions/systems_institutions_charters.md#defc-s91-charter-pointer)で示す**CS-8.305**（システム分類機構）、**8-A**（システム分類）、**CS-20.305**（重要システムの責務ある管理）。
+6. **分類上の前提：** 依拠するクラスまたは責務ある管理の水準と、該当する場合は[憲章ポインター](definitions/systems_institutions_charters.md#defc-s91-charter-pointer)で示す**CS-8.305**（システム分類機構）、**8-A**（システム分類）、**CS-19.305**（重要システムの責務ある管理）。
 
 7. **[憲章役割図](definitions/systems_institutions_charters.md#defc-s92-charter-role-map)：**憲章役割図、または同図となる公開文書への憲章ポインター（[§6](#6-the-charter-role-map-and-standing-record-custody)）。
 

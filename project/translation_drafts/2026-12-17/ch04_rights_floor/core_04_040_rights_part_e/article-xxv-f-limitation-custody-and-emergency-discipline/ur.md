@@ -11,7 +11,7 @@
 <summary><strong>رابطے</strong></summary>
 
 - Upstream: Principles: [§7.1](core_02.000_values_principles.md#71-limitation-discipline) and [§12.1.3 تناسبیت](core_02.020_interaction_interpretation.md#1213-proportionality).
-- Read with: [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIX-B** (*Restriction Floors*), and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIX-B** (*Restriction Floors*), and **Chapter Sixteen §5.1** (*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -36,6 +36,6 @@
 
 - **حیثیت سرحد نہیں:** XXVIII میں حیثیت، اہلیت کی رکاوٹیں، اجازتیں اور قفل مشروط راستوں کی اہلیت طے کرتے ہیں۔ تصدیق شدہ خطرے پر باب بارہ §4.1 کے تحت مخصوص ماحول، نیٹ ورک یا ہستیوں سے علیحدگی ممکن ہے۔ حیثیت کا ریکارڈ، اثر، قفل یا علیحدگی اکیلے حرکت، ہجرت، پناہ، منتقلی، خروج یا بے ریاست نہ ہونے کے حق کو محدود نہیں کرتے۔ علیحدگی عام جلاوطنی، پناہ سے انکار، بے ریاستی، قید یا نظامی گرفت نہ بنے اور انفرادی انصاف کی جگہ نہ لے۔ قفل اکیلا قید، حراست یا آزادی کی پابندی کی اجازت نہیں دیتا۔ دونوں عمل باب بارہ §3.2 اور اس دفعہ کی الگ شرائط پوری کر کے ساتھ چل سکتے ہیں۔ [علیحدگی کی حدود](core_12.000_violation_consequences.md#415-separation-limits) · [عمومی حیثیت کے قفل](core_12.000_violation_consequences.md#32-prevention--general-standing-locks)
 
-- **ہنگامی حدود:** باب سترہ §5.1 وقت کی حد، انفرادی بنیاد، متناسب جائزہ اور بحالی چاہتا ہے۔ سرحدی سلامتی یا گنجائش کے عمومی دعوے دیرپا پابندی کا جواز نہیں۔ ضرورت اور تناسب آزادانہ ثابت اور درج کیے جائیں۔
+- **ہنگامی حدود:** باب سولہ §5.1 وقت کی حد، انفرادی بنیاد، متناسب جائزہ اور بحالی چاہتا ہے۔ سرحدی سلامتی یا گنجائش کے عمومی دعوے دیرپا پابندی کا جواز نہیں۔ ضرورت اور تناسب آزادانہ ثابت اور درج کیے جائیں۔
 
 - **بالواسطہ انکار کی ممانعت:** دفتری، انتظامی اور تخصیصی طریقوں کو حقیقی اثر پر جانچا جائے۔ دعوے داروں کو تھکانے والی تاخیر، حساس ہستیوں کو خارج نہ کرنے کے اصول کے خلاف اسناد سے اخراج اور غیر مساوی خدمات کی طرف بھیجنا ناقابل قبول ہے۔ [حساس ہستیوں کو خارج نہ کرنا](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)

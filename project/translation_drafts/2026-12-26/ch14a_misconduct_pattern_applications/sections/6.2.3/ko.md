@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 47e988b78087fab60a96580a2a272f1a0229ad776b8a90f8e8f1e2461f5582bc -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 87e6f3ddab6b2a469bb480f8a1a20402f48d74afc69c9901ef35f68c9f019d52 -->
 <!-- source-title: 6.2.3 Material Links -->
 <!-- source-anchor: #623-material-links -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -18,4 +18,4 @@
   - 체계 장악, 이해충돌 의존, 부패한 이익 교환, 부당한 명령 압력 또는 기관의 자기 보호;
 - **권리 차단과 조사 거부:**
   - 이의 제기권 차단, 실질적 구제 기회를 넘긴 시정 지연, 권리 최저선 저하, 보호 신고 위축 또는 선택적 집행·구제 약화;
-  - 제16장, **CF-16.435**(*독립 조사기관과 기소의 접점*) 또는 채택된 이행 조치가 요구하는 독립 조사, 이송, 공동 배정, 외부 참여 또는 자기 심판 방지 대안의 가동 거부.
+  - 제15장, **CF-15.435**(*독립 조사기관과 기소의 접점*) 또는 채택된 이행 조치가 요구하는 독립 조사, 이송, 공동 배정, 외부 참여 또는 자기 심판 방지 대안의 가동 거부.

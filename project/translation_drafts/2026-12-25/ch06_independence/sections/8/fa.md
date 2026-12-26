@@ -12,7 +12,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
-- پیشینه: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [فصل 17 §5.1 — اقدامات اضطراری و بار اثبات تداوم](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [موضع موقت پیش‌فرض](core_02.020_interaction_interpretation.md#default-interim-posture).
+- پیشینه: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [فصل 16 §5.1 — اقدامات اضطراری و بار اثبات تداوم](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [موضع موقت پیش‌فرض](core_02.020_interaction_interpretation.md#default-interim-posture).
 - پایین‌دست: فرایندهای رخداد، مهار، انتشار، ادامه و بازبینی پس از رخداد در متن اجراییِ تعیین‌شده.
 - همراه بخوانید:
   - [به‌موقع‌بودن](definitions/apex_timeliness_leg.md#timeliness-constitutional);

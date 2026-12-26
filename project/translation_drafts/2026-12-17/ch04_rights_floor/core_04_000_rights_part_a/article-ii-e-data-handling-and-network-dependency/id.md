@@ -48,7 +48,7 @@ Pasal ini menetapkan batas minimum penanganan data produk, pemberitahuan pengump
 
 - **Hak penghapusan:** Sentien dapat meminta penghapusan data tentang dirinya, termasuk data yang diturunkan atau disimpulkan darinya. Setelah permintaan diajukan, operator wajib:
   - hapus data dalam jangka waktu yang diumumkan:
-    - **Batas maksimum:** selambat-lambatnya **14 hari**, batas luar Tingkat B dalam [Bab Tujuh Belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Antipenundaan](core_17.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Klasifikasi urgensi dan skala waktu*), apa pun kelas operator atau sistemnya. Jangka ini batas maksimum, bukan sasaran;
+    - **Batas maksimum:** selambat-lambatnya **14 hari**, batas luar Tingkat B dalam [Bab Enam belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Antipenundaan](core_15.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Klasifikasi urgensi dan skala waktu*), apa pun kelas operator atau sistemnya. Jangka ini batas maksimum, bukan sasaran;
     - **Lebih cepat bila dampak buruk berlanjut:** jika keberadaan data itu sendiri menimbulkan dampak buruk dalam perkara Tingkat A atau B, sasaran penerimaan tingkat yang sesuai berlaku;
     - **Penahanan:** jika penahanan yang sah mencakup data, atau data terkait perkara yang masih terbuka, waktu penghapusan berhenti dan dilanjutkan dari titik sebelumnya saat penahanan berakhir atau perkara ditutup. Operator harus memberi tahu pemohon tentang penghentian dan alasannya dalam sasaran penerimaan tingkat yang sesuai.
 - meneruskan permintaan kepada semua pihak yang menerima data; dan

@@ -1,4 +1,4 @@
-<!-- Locale: ur | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: a3507e5686198f85ed2ddb26dbc8a0748609f718825cc9c1faab71f2d397c597 | Source title: Article XXXI-A: Bounded Interpretive Mandate and Public Reasons | Source anchor: #article-xxxi-a-bounded-interpretive-mandate-and-public-reasons | AI-assisted, unreviewed -->
+<!-- Locale: ur | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: 49f357d9da328008566df77acc661e6ed4215781038b73023d37157fc77c6a06 | Source title: Article XXXI-A: Bounded Interpretive Mandate and Public Reasons | Source anchor: #article-xxxi-a-bounded-interpretive-mandate-and-public-reasons | AI-assisted, unreviewed -->
 
 #### آرٹیکل XXXI-A: محدود تشریحی اختیار اور عوامی وجوہات
 
@@ -17,7 +17,7 @@
 - **محدود اختیار:** **آئینی** فورمز صرف محدود موضوعات پر پابند تشریحی فیصلے جاری کر سکتے ہیں:
   - **آئینی** دائرۂ کار؛
   - حقوق کے کم از کم معیار سے مطابقت؛
-  - آیا مجوزہ ترمیم اس آئین کے بنیادی تحفظات کو کمزور کرتی ہے (یعنی [Chapter Twenty-One §4](core_21.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (*Substantive Test 1 — Substantive Non-Regression Validity*) میں ناکام ہوتی ہے)، جس کا فیصلہ عوامی تبصرے کی مدت ختم ہونے کے بعد کیا جائے گا ([Chapter Twenty-Two §3.2](core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (*Proposal, Hearing, and Comment Window*));
+  - آیا مجوزہ ترمیم اس آئین کے بنیادی تحفظات کو کمزور کرتی ہے (یعنی [Chapter Twenty §4](core_19.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (*Substantive Test 1 — Substantive Non-Regression Validity*) میں ناکام ہوتی ہے)، جس کا فیصلہ عوامی تبصرے کی مدت ختم ہونے کے بعد کیا جائے گا ([Chapter Twenty-One §3.2](core_20.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (*Proposal, Hearing, and Comment Window*));
   - **Chapters One through Fourteen** کے تحت تنازعات کا حل، بشمول **Chapter Four** کے بنیادی حقوق۔
 - **حدود:** آئینی فورمز اور ان کے پینل یہ کام نہیں کر سکتے:
   - کھلا پالیسی کنٹرول سنبھالنا؛

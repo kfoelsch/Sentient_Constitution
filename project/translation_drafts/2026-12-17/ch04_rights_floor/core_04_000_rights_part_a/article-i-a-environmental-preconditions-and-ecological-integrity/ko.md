@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: 65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc -->
-<!-- canonical-section-sha256: 86cea456977b81d439c3d8b328e3e5fc3d1fb8c036b2fafd1c45370a93261155 -->
+<!-- canonical-section-sha256: eb6990d4f4e08a0528b30e75aafb519c65edc60fe06ccd71c192e851966e1b70 -->
 <!-- source-title: Article I-A: Environmental Preconditions and Ecological Integrity -->
 <!-- source-anchor: #article-i-a-environmental-preconditions-and-ecological-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -42,7 +42,7 @@
 - **전제, 완전성, 지속가능성:** 제3장의 **환경 전제**, **생태 완전성**, **지속가능성**은 이 조 아래에서 운영된다.
   - 생명을 받치는 자연 체계는 자신의 연속과 완전성 이익을 가진다. 그 이익은 감지자 이익과 함께 해석을 알린다 (공기, 물, 토양, 기후, 생물다양성).
   - 이 조를 어기는 실질 해 — **환경 전제**, **생태 완전성**, **지속가능성** 아래에서 판단 — 는 비준수다.
-  - 채택 주체의 [채택 문서](core_22.000_amendment_ratification.md#122-adoption-document) 또는 채택 범위 안의 편입된 시행 텍스트가 이름 붙인 환경 요건을 어기는 해도 비준수다.
+  - 채택 주체의 [채택 문서](core_20.000_amendment_ratification.md#122-adoption-document) 또는 채택 범위 안의 편입된 시행 텍스트가 이름 붙인 환경 요건을 어기는 해도 비준수다.
 
 **살아 있는 존재:**
 

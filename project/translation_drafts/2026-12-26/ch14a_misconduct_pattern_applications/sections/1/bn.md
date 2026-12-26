@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 8f44f383e31992ba6ade8603ad7e250755f6c524fe58660a3aa6ef2c2430238f -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 587a98a7ea078abb0cea9fec76c99314a877d3bec43401d583ec1619101f8c46 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -23,7 +23,7 @@
 **ভূমিকা:** এই ফাইলের মালিকানা চতুর্দশ অধ্যায়ের সঙ্গে যৌথ, যা লঙ্ঘন অক্ষের 7, 8 বা 9 ঘরের ফলের চূড়ান্ত ACMD-এর মালিক।
 
 - এটি চতুর্দশ অধ্যায়ের ACMD মানদণ্ড ও সুরক্ষাকে স্থির ধরে।
-- চূড়ান্ত ACMD-এর পরে [উপখণ্ড 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) অবস্থান-প্রভাব একীভূত করে এবং [ষোড়শ অধ্যায়](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) মামলা পাঠিয়ে ফোরামের সনদ দেয়।
+- চূড়ান্ত ACMD-এর পরে [উপখণ্ড 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) অবস্থান-প্রভাব একীভূত করে এবং [পঞ্চদশ অধ্যায়](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) মামলা পাঠিয়ে ফোরামের সনদ দেয়।
 
 **পরিসর:** এই ফাইলে নামকৃত ধরনগুলো রয়েছে।
 

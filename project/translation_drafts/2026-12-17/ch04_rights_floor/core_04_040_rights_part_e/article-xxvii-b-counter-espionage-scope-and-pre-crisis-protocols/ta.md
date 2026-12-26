@@ -16,7 +16,7 @@
   - [§6 நம்பிக்கை](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
   - [§7.1](core_02.000_values_principles.md#71-limitation-discipline), and
   - [அத்தியாயம் இரண்டு §12.1.5 உரிமை மோதல் நடைமுறை](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
-- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)(*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (16.000 §5.1)(*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -44,7 +44,7 @@
 
 ஒவ்வொரு நிறுவனமும் தேவைப்படுவதற்கு முன் சுயாதீன முறையில் அங்கீகரிக்கப்பட்ட பதில் நடைமுறையை வெளியிட வேண்டும். விசாரணைக்குப் போதுமான உண்மைகள், அனுமதிக்கப்பட்ட நடவடிக்கைகள் மற்றும் அவற்றை அங்கீகரிப்பவர், காலவரம்பும் முடிக்கும் நேரமும், சந்தேக நபருக்கு அறிவிப்பும் மறுப்புத் தெரிவிக்கும் வழியும், விடுவிக்கப்பட்ட இருப்பின் அணுகல், நிலை, பதிவு ஆகியவற்றை மீட்டமைக்கும் வழியும் அதில் இருக்க வேண்டும். வரம்புகள் பொதுவில் இருக்க வேண்டும். ரகசியம் குறிப்பிட்ட முறைகளையும் நடப்பு நடவடிக்கைகளையும் மறைக்கலாம்; கட்டுப்படுத்தும் விதிகளை மறைக்கக் கூடாது.
 
-- விதிகளுக்கு வெளியே தன்னிச்சை நடவடிக்கை இல்லை. நடைமுறை அனுமதிக்காத நடவடிக்கை அவசர நடவடிக்கையாக மட்டுமே இதன்படி பயன்படுத்தலாம் [ஆறாம் அத்தியாயம் §8 மற்றும் பதினேழாம் அத்தியாயம் §5.1](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) அது தேவையான குறைந்த அளவில், இயன்றால் மீளக்கூடியதாக, உடனே பதிவுசெய்யப்பட்டு சுயாதீனமாக மதிப்பாய்வு செய்யப்பட்டதாக இருக்க வேண்டும். சுயாதீன அங்கீகாரம் இல்லையேல் தானாக முடியும்.
+- விதிகளுக்கு வெளியே தன்னிச்சை நடவடிக்கை இல்லை. நடைமுறை அனுமதிக்காத நடவடிக்கை அவசர நடவடிக்கையாக மட்டுமே இதன்படி பயன்படுத்தலாம் [ஆறாம் அத்தியாயம் §8 மற்றும் பதினாறாம் அத்தியாயம் §5.1](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) அது தேவையான குறைந்த அளவில், இயன்றால் மீளக்கூடியதாக, உடனே பதிவுசெய்யப்பட்டு சுயாதீனமாக மதிப்பாய்வு செய்யப்பட்டதாக இருக்க வேண்டும். சுயாதீன அங்கீகாரம் இல்லையேல் தானாக முடியும்.
 
 - அவசரம் விதிகளை மாற்றி எழுதாது. நடைமுறை மாற்றத்திற்கும் அதே சுயாதீன அங்கீகாரம் தேவை; அது எதிர்காலத்துக்கு மட்டுமே பொருந்தும்.
 

@@ -1,6 +1,6 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 53832a1511ba3c8e35f91d1446950ddcb0348ff6795759991992eef84b7cc224 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: dfbae532949e5dae9b75774a8548e0c25c7ca4aa7400e1c81dc2ebc7b6676d48 -->
 <!-- source-title: 5.2 Unlawful or Unconstitutional Command Conduct -->
 <!-- source-anchor: #52-unlawful-or-unconstitutional-command-conduct -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,7 +19,7 @@
   - **పన్నెండో అధ్యాయం:**
     - [పన్నెండో అధ్యాయం §4.4.4](core_12.000_violation_consequences.md#444-collective-accountability) (12.000 §4.4.4) (*సామూహిక జవాబుదారీతనం, మౌన భాగస్వామ్యం*);
     - [పన్నెండో అధ్యాయం §4.4.3](core_12.000_violation_consequences.md#443-duty-to-resist) (12.000 §4.4.3) (*చట్టవిరుద్ధ లేదా రాజ్యాంగవిరుద్ధ ఆదేశాలను ప్రతిఘటించే విధి*).
-- సమగ్రత, పాలన సందర్భం: పద్నాలుగో అధ్యాయం తుది నిర్ధారణ ప్రధాన అంశమైతే సమగ్రత కుటుంబ మార్గనిర్దేశానికి [పదహారో అధ్యాయం](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000); పాలన అధికారం, సంరక్షణ లేదా పాత్ర చెల్లుబాటు గణనీయంగా వక్రీకృతమైతే [ఇరవయ్యో అధ్యాయం](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000); చట్టవిరుద్ధ లేదా రాజ్యాంగవిరుద్ధ ఆదేశం రక్షిత హక్కులు, సవాలు, సమీక్ష లేదా పరిహారాన్ని ప్రభావితం చేస్తే [నాలుగో అధ్యాయం](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) హక్కుల కనీస స్థాయి.
+- సమగ్రత, పాలన సందర్భం: పద్నాలుగో అధ్యాయం తుది నిర్ధారణ ప్రధాన అంశమైతే సమగ్రత కుటుంబ మార్గనిర్దేశానికి [పదిహేనో అధ్యాయం](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000); పాలన అధికారం, సంరక్షణ లేదా పాత్ర చెల్లుబాటు గణనీయంగా వక్రీకృతమైతే [ఇరవయ్యో అధ్యాయం](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000); చట్టవిరుద్ధ లేదా రాజ్యాంగవిరుద్ధ ఆదేశం రక్షిత హక్కులు, సవాలు, సమీక్ష లేదా పరిహారాన్ని ప్రభావితం చేస్తే [నాలుగో అధ్యాయం](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) హక్కుల కనీస స్థాయి.
 - వీటితో చదవండి:
   - **జవాబుదారీతనం:**
     - [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability),

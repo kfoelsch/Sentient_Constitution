@@ -5,7 +5,7 @@ Rascunho de tradução assistida por IA, não revisado. SHA-256 da fonte em ingl
 <details>
 <summary><strong>Rastreabilidade</strong></summary>
 
-- Responsável canônico: [Capítulo Dezessete §5 Resolução Oportuna, Níveis de Materialidade e Disciplina contra Atrasos](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5); os valores constam do [Subcore 17-B §3 Metas por Etapa e Limites Externos](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds).
+- Responsável canônico: [Capítulo Dezesseis §5 Resolução Oportuna, Níveis de Materialidade e Disciplina contra Atrasos](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5); os valores constam do [Subcore 15-B §3 Metas por Etapa e Limites Externos](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds).
 - Componente do agrupamento: nenhum.
 - Leia também:
   - [Materialidade](materiality_and_scrutiny.md#defo-s16-materiality),
@@ -25,10 +25,10 @@ Rascunho de tradução assistida por IA, não revisado. SHA-256 da fonte em ingl
     - **Não é defesa:** Presume-se que o nível de uma questão de certificação corresponda à sua classe.
   - **Fora do escopo:**
     - a própria classe de System ou Institution, que tem sua própria definição; ou
-    - os valores de cada nível, estabelecidos no [Subcore 17-B §3 Metas por Etapa e Limites Externos](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) —
+    - os valores de cada nível, estabelecidos no [Subcore 15-B §3 Metas por Etapa e Limites Externos](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) —
     esses elementos pertencem às respectivas definições, não a esta entrada.
   - **Depende de:** [Materialidade](materiality_and_scrutiny.md#defo-s16-materiality).
-  - Os níveis estão definidos no [Capítulo Dezessete §5 Resolução Oportuna, Níveis de Materialidade e Disciplina contra Atrasos](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); esta entrada apresenta apenas o significado no Capítulo Três.
+  - Os níveis estão definidos no [Capítulo Dezesseis §5 Resolução Oportuna, Níveis de Materialidade e Disciplina contra Atrasos](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); esta entrada apresenta apenas o significado no Capítulo Três.
 <a id="materiality-tier-a"></a>
 - **Como medir e avaliar**
   - **Medida principal:** [Família de medição de continuidade](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Seres sencientes e sistemas conseguem persistir — ecologicamente, de modo confiável e diante de falhas?*

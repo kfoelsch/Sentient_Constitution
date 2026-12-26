@@ -61,4 +61,4 @@
   - **ข้อจำกัดการบังคับใช้:**
     - ห้ามใช้กำลังทางกายตามกฎสาธารณสุขนี้เพื่อให้มาตรการแก่ร่างกาย sentient คนใด
     - ข้อจำกัดสัมผัสเชื้ออาจเปลี่ยนสถานที่หรือวิธีทำงาน/เข้าร่วมได้ แต่ห้ามตัดหลักประกันการอยู่รอด สุขภาพ หรือการทำงานตาม [**มาตรา III** (*การอยู่รอดและการเข้าถึงสิ่งจำเป็น*)](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) หรือหลักประกันการศึกษาตาม [**มาตรา IV** (*สิทธิในการศึกษาที่ให้ sentient เป็นศูนย์กลาง*)](core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education); ต้องเข้าถึงสิ่งจำเป็นผ่านช่องทางอื่นได้
-    - ใช้กำลังทางกายบังคับการแยกหรือกักกันได้เฉพาะตามเกณฑ์ฉุกเฉินของ [**บทที่สิบเจ็ด §5.1 มาตรการฉุกเฉินและภาระต่อเนื่อง**](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)
+    - ใช้กำลังทางกายบังคับการแยกหรือกักกันได้เฉพาะตามเกณฑ์ฉุกเฉินของ [**บทที่สิบหก §5.1 มาตรการฉุกเฉินและภาระต่อเนื่อง**](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)

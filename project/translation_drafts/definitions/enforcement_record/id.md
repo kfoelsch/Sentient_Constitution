@@ -5,8 +5,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
-- Pemilik kanonis: [Subcore 19-A §3.1 Apakah Akan Bertindak](../subcore_19.010_special_enforcement.md#enforcement-record) (26.000 §3.1) (*Catatan Penegakan*).
-- Sumber hulu: **Artikel XXIX** (*Keadilan Setelah Pelanggaran Terverifikasi*); [Bab Sembilan Belas §8 Pengarahan ke Penegakan Khusus](../core_19.000_enforcement.md#8-routing-to-special-enforcement) (19.000 §8).
+- Pemilik kanonis: [Subcore 17-A §3.1 Apakah Akan Bertindak](../subcore_18.010_special_enforcement.md#enforcement-record) (26.000 §3.1) (*Catatan Penegakan*).
+- Sumber hulu: **Artikel XXIX** (*Keadilan Setelah Pelanggaran Terverifikasi*); [Bab Delapan belas §8 Pengarahan ke Penegakan Khusus](../core_17.000_enforcement.md#8-routing-to-special-enforcement) (18.000 §8).
 - Komponen klaster: tidak ada.
 - Baca bersama:
   - [Catatan Perkara Forum](forums_and_routing.md#defa25-forum-case-record),
@@ -36,9 +36,9 @@
   - **Di luar cakupan:**
     - hasil dan temuan yang dilaksanakan, yang ditetapkan oleh keputusan pokok perkara;
     - [Penangguhan Sementara](accountability_and_redress.md#defa-s112-interim-hold), yang membatasi kewenangan selagi fakta masih diverifikasi; dan
-    - batas minimum untuk setiap langkah, yang dinyatakan [Subcore 19-A](../subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) — semua itu berada di bawah bagian masing-masing, bukan entri ini.
-  - Gugatan ditujukan kepada Catatan Kedudukan yang menjadi dasarnya, menurut [Bab Enam Belas §5.5 Gugatan atas Catatan Kedudukan](../core_16.000_forum.md#55-contests-of-standing-records), bukan kepada Catatan Penegakan atau satu langkah tertentu.
-  - Aturan ini dinyatakan dalam [Subcore 19-A §3.1 Apakah Akan Bertindak](../subcore_19.010_special_enforcement.md#enforcement-record); entri ini hanya memuat makna Bab Tiga.
+    - batas minimum untuk setiap langkah, yang dinyatakan [Subcore 17-A](../subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement) — semua itu berada di bawah bagian masing-masing, bukan entri ini.
+  - Gugatan ditujukan kepada Catatan Kedudukan yang menjadi dasarnya, menurut [Bab Lima belas §5.5 Gugatan atas Catatan Kedudukan](../core_15.000_forum.md#55-contests-of-standing-records), bukan kepada Catatan Penegakan atau satu langkah tertentu.
+  - Aturan ini dinyatakan dalam [Subcore 17-A §3.1 Apakah Akan Bertindak](../subcore_18.010_special_enforcement.md#enforcement-record); entri ini hanya memuat makna Bab Tiga.
 <a id="enforcement-record-a"></a>
 - **Cara mengukur dan menilai**
   - **Ukuran utama:** [Keluarga pengukuran akuntabilitas](apex_accountability_leg.md#measuring-accountability) — *Apakah struktur imbalan, kekuatan pasar, dan kewajiban menjawab membuat kewajiban tetap nyata?*

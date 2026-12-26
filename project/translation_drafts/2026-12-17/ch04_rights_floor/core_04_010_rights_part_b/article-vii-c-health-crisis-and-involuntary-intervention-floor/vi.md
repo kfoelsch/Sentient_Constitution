@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 9c56d8bc3e4f10287e5f15a5394d594da2e76fb18034fbbfd5bf180c01311238 -->
+<!-- canonical-section-sha256: 048e5c9bcd3d8bb005c0054be1458ed75aad1eea79f73b30842f30e19baaca8e -->
 <!-- source-title: Article VII-C: Health Crisis and Involuntary-Intervention Floor -->
 <!-- source-anchor: #article-vii-c-health-crisis-and-involuntary-intervention-floor -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -54,7 +54,7 @@ Sàn này áp dụng trước khi các ngưỡng tước đoạt không tự ngu
   - trao lại quyết định cho hữu tri ngay khi họ có thể tự quyết; mọi việc vượt quá chăm sóc khẩn cấp phải chờ sự đồng thuận của họ.
 - **Khi hữu tri từ chối:** Vượt qua quyết định từ chối chăm sóc của hữu tri có thể thể hiện lựa chọn là bước nghiêm trọng hơn hành động thay người không thể quyết định.
   - Chỉ được phép khi cần thiết để ngăn tổn hại nghiêm trọng và đáp ứng **Tính cần thiết**, **Tính tương xứng**, ngoài sàn nêu trên.
-  - Việc rà soát độc lập nêu trên phải diễn ra nhanh chóng. Việc rà soát độc lập phải bắt đầu trong thời hạn rà soát kịp thời theo [17 §5](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review), là 24 giờ nếu vụ việc chưa được phân loại.
+  - Việc rà soát độc lập nêu trên phải diễn ra nhanh chóng. Việc rà soát độc lập phải bắt đầu trong thời hạn rà soát kịp thời theo [17 §5](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review), là 24 giờ nếu vụ việc chưa được phân loại.
 - **Trước tiên kiểm tra nguyên nhân y tế:** Khi hành vi hoặc tình trạng của hữu tri có thể do khủng hoảng sức khỏe — chẳng hạn có vẻ say, lú lẫn, hung hăng hoặc không phản ứng — người ngăn chặn, tạm giữ, khống chế hoặc tiếp nhận họ vào nơi giam giữ phải:
   - kiểm tra các nguyên nhân y tế phổ biến có thể điều trị như hạ đường huyết, chấn thương đầu, đột quỵ, co giật hoặc dùng thuốc quá liều trước khi coi hành vi đó là sai phạm;
   - cung cấp chăm sóc kịp thời khi phát hiện nguyên nhân y tế hoặc không thể loại trừ;
@@ -71,8 +71,8 @@ Việc kiểm tra tuân theo quy tắc của Điều này dành cho hữu tri kh
 
 - **Hữu tri đang phát triển:** Khi hữu tri vẫn đang phát triển, *Tiêu chuẩn lợi ích tốt nhất* và *Năng lực theo cấp độ* của **Điều VIII-F** (*Hữu tri đang phát triển, lợi ích tốt nhất và năng lực theo cấp độ*) chi phối lập luận cho can thiệp.
   - Người chăm sóc, thành viên gia đình và chủ thể thuộc hệ thống cha chịu sự ràng buộc của **Điều VIII-F**, **Điều VIII-A** (*Quan hệ gia đình và chăm sóc*) và **Điều VIII-G** (*Không chia tách*); họ không được dùng khủng hoảng để gạt bỏ sở thích riêng của hữu tri khi có thể xác định những sở thích đó.
-- **Rà soát và khắc phục:** Can thiệp kéo dài hoặc liên tục phải được họ diễn đàn được chỉ định (**Chương Mười sáu**) rà soát độc lập định kỳ.
+- **Rà soát và khắc phục:** Can thiệp kéo dài hoặc liên tục phải được họ diễn đàn được chỉ định (**Chương Mười lăm**) rà soát độc lập định kỳ.
   - Ai phải chịu can thiệp sai trái hoặc thiếu căn cứ đầy đủ đều có quyền **Khắc phục và sửa chữa**, kể cả đối với ảnh hưởng phát sinh trong chính thời gian can thiệp.
 - **Giới hạn của Điều này:** Điều này đặt ra Sàn Quyền cho can thiệp không tự nguyện.
-  - Thủ tục lâm sàng và vận hành do văn bản thực thi được thông qua theo [Chương Hai mươi bốn](core_24.000_incorporation.md) quy định.
+  - Thủ tục lâm sàng và vận hành do văn bản thực thi được thông qua theo [Chương Hai mươi ba](core_22.000_incorporation.md) quy định.
   - Điều này không cho phép điều trị cưỡng ép ngoài các điều khoản của chính nó; quyền tiếp cận chăm sóc thuộc **Điều III-B** (*Duy trì cơ thể và tiếp cận chăm sóc sức khỏe*).

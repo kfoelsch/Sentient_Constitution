@@ -1,6 +1,6 @@
 <!-- locale: fa -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: ea8ece1767e340f73e1c0ef118f255fb8cc84da05336960cc1ea026f4a78c029 -->
+<!-- canonical-section-sha256: d2d112f1113a779d20c101ccbc272e575128ea79484f08f313d16e4df71adedc -->
 <!-- source-title: 7.1 Remedy and Correction (Anti-Constitutional) -->
 <!-- source-anchor: #71-remedy-and-correction-anti-constitutional -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@
   - [§7.2](#72-prevention--anti-constitutional-locks) (*پیشگیری — قفل‌های ضد قانون اساسی*);
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*بیان داوطلبانه پاسخ‌گویی عمومی (ضد قانون اساسی)*);
   - [زیربخش 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) یکپارچگی اثر و قفل جایگاه;
-  - [فصل شانزدهم](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000)ارجاع و گواهی مجمع.
+  - [فصل پانزدهم](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000)ارجاع و گواهی مجمع.
 - همراه بخوانید:
   - [فصل دوازدهم §3.1](core_12.000_violation_consequences.md#31-remedy-and-correction) (12.000 §3.1)(*Remedy و Correction*);
   - [ماده XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*هدف و دامنه عدالت*);
@@ -41,7 +41,7 @@
 
 - **کل رویداد یکپارچه:** سابقه جبران تمام **رویداد یکپارچه** ([§5.1 رویداد یکپارچه](#51-unified-incident)) از جمله آسیب به اعتراض قانون اساسی، مشارکت و مسیرهای جبران را پوشش می‌دهد.
 - **حکمرانی، سوابق و تصمیم‌های آلوده:** برای هر عمل حکمرانی، سامانه، سابقه یا تصمیم که رفتار ACMD آن را آلوده کرده، تصمیم نهایی باید بگوید آیا اصلاح، بازساخته، باطل یا زیر نظارت نگه داشته می‌شود و چرا.
-  - اینکه خود تغییر قانون اساسی معتبر می‌ماند طبق [فصل بیست‌ویکم](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) و [فصل بیست‌ودوم](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) تعیین می‌شود.
+  - اینکه خود تغییر قانون اساسی معتبر می‌ماند طبق [فصل بیستم](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) و [فصل بیست‌ویکم](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) تعیین می‌شود.
   - این گونه اصلاح ساختاری شرط بازیابی **قفل اعتماد ضد قانون اساسی** نیز هست ([فصل دوازدهم §4.5.5 قفل اعتماد ضد قانون اساسی](core_12.000_violation_consequences.md#455-anti-constitutional-trust-lock)).
 - **وظیفه یکپارچه‌سازی پیامدها:** همه پیامدهای قابل اعمال، شامل زندان، آثار جایگاه، ضمانت اجرا، انحلال نهاد، ابطال تغییر غیرقانونی قانون اساسی، اصلاح ساختاری و آنچه به زیان‌دیدگان بدهکاریم، را در یک بسته قابل بازبینی بگذارید. آن‌ها را در سوابق جداگانه جایگاه که نمی‌توان با هم بررسی کرد پراکنده نکنید.
-- **مرز:** این بخش عملیات مجمع، انحلال نهادی، طراحی نهاد جبران یا الگوهای اجرا را به فصل چهاردهم منتقل نمی‌کند. آن‌ها در [فصل شانزدهم](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) و متن‌های گنجانده‌شده مجمع، سامانه‌ها، نهادها و ساختار مشترک، تابع کف حقوق فصل چهارم، باقی می‌مانند.
+- **مرز:** این بخش عملیات مجمع، انحلال نهادی، طراحی نهاد جبران یا الگوهای اجرا را به فصل چهاردهم منتقل نمی‌کند. آن‌ها در [فصل پانزدهم](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) و متن‌های گنجانده‌شده مجمع، سامانه‌ها، نهادها و ساختار مشترک، تابع کف حقوق فصل چهارم، باقی می‌مانند.

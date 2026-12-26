@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: a65cee7fa5f3886c663598e35f2f2561e5b6ab90cadc4ed5ee58dd8c35b1412f -->
-<!-- canonical-section-sha256: 0879c91b0476429d6f426e21e753ea9db7612e125b0b00e57b4ea59f9a796226 -->
+<!-- source-file-sha256: 9ffb8721f5749e24001a2a2d6a1cfe664ff0c7f0f5e081d97b2040032968904e -->
+<!-- canonical-section-sha256: 96697e184208164cb5dc1f729969b81762c71e07fa63b6ad5e958db96c8dfa11 -->
 <!-- source-title: 4.5 Practice Licenses and Practice Clearances -->
 <!-- source-anchor: #45-practice-licenses-and-practice-clearances -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,14 +19,14 @@
   - **Hallazgo de riesgo (Oficina de Riesgo Público):**
     - **En qué se basa el hallazgo:**
       - [Subnúcleo 7-E Oficina de Riesgo Público](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) ha publicado un hallazgo de riesgo para una familia determinada de actos.
-      - El hallazgo aplica las normas compartidas de medición que mantiene [Capítulo Diecisiete §3.2 Ámbitos de los foros técnicos](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) bajo **CF-16.440** (*foros técnicos especializados y cámaras especializadas*).
+      - El hallazgo aplica las normas compartidas de medición que mantiene [Capítulo Dieciséis §3.2 Ámbitos de los foros técnicos](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) bajo **CF-15.440** (*foros técnicos especializados y cámaras especializadas*).
       - El hallazgo indica la confianza de la oficina según [Subnúcleo 7-D §5 escala de confianza](subcore_07.040_public_information_office.md#5-the-confidence-ladder).
     - **Qué dice y hace el hallazgo:**
       - Indica que los actos presentan una vía causal creíble (una ruta verosímil y trazable del acto al daño) hacia el daño de un sintiente que no puede juzgar el riesgo ni evitarlo, y señala su gravedad.
       - Evalúa, para cada acto listado y nivel de práctica, si la divulgación, el registro, un título protegido, un deber del operador que aloja o emplea, o la supervisión de aprendices protegerían a quienes están en riesgo.
       - El hallazgo es una evaluación, por sí solo no exige nada ni restringe a nadie.
   - **Competencia y nivel de práctica (foro técnico):**
-    - Un foro técnico especializado bajo [Capítulo Diecisiete §3.2 Ámbitos de los foros técnicos](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) indica la competencia que requieren los actos y nombra el nivel de práctica.
+    - Un foro técnico especializado bajo [Capítulo Dieciséis §3.2 Ámbitos de los foros técnicos](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) indica la competencia que requieren los actos y nombra el nivel de práctica.
     - Solo señala una licencia cuando el hallazgo muestra daño corporal grave o irreversible, como en cirugía o trabajos eléctricos.
     - Señala una autorización cuando el hallazgo muestra daño real pero menor, como quemaduras químicas o infección en cosmetología o enfermedades transmitidas por alimentos en su manipulación.
 - **Las pruebas y la revisión:**
@@ -45,7 +45,7 @@
     - **Revisiones omitidas y cambiadas:**
       - **Revisión omitida:** Una revisión omitida nunca termina ni reduce el requisito, ni lo renueva por defecto ([Capítulo Dos §15.7 Escalamiento de plazos vencidos](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate)):
         - el requisito se mantiene y cualquier sintiente sujeto a él puede impugnarlo mientras tanto;
-        - la revisión pasa de inmediato por la cadena de entrega de la oficina según [Capítulo Veinte §8 Continuidad de funciones públicas y entrega](core_20.000_governance.md#8-continuity-of-public-functions-and-handover), sin necesidad de orden;
+        - la revisión pasa de inmediato por la cadena de entrega de la oficina según [Capítulo Diecinueve §8 Continuidad de funciones públicas y entrega](core_18.000_governance.md#8-continuity-of-public-functions-and-handover), sin necesidad de orden;
         - cualquier sintiente afectado, incluido quien deba tener la licencia o autorización, puede señalar la omisión, y una disputa sobre la entrega va a un foro, y
         - la omisión se publica y, si se descubre negligencia u otra conducta indebida, siguen consecuencias de posición para la oficina y los titulares responsables.
       - Si el nuevo hallazgo es menor porque el daño es menos grave o una medida más ligera protegería ahora a quienes están en riesgo, el requisito se reduce en consonancia, a autorización o a ninguno. Si es mayor, la entidad solo puede elevarlo por la vía publicada.

@@ -53,7 +53,7 @@ Subcore 4-F is the constitutional owner of:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Two §19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
+- Upstream: [Chapter Two §19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) (2.050 §19).
 - Read with: [Anti-Capture](definitions/capture_and_resistance.md#defc-s101-anti-capture).
 
 </details>
@@ -186,7 +186,7 @@ These categories cover benefits and funding used as influence:
   - [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*): offering, giving, or routing a gift, benefit, or future role tied to a matter; and
   - [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*): accepting or routing a gift, benefit, or future role tied to a matter;
 - **Funding steering** ([Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*)): using funding, budget, or payment to steer a covered body; and
-- **Selection-funding circumvention** ([Chapter Twenty §3.2.4 Selection-Funding Boundaries](core_20.000_governance.md#324-selection-funding-boundaries)): breaking or evading the limits on money given or spent to influence who is selected for office, such as giving more than the cap, giving in another's name, or passing on money from a source that may not give.
+- **Selection-funding circumvention** ([Chapter Nineteen §3.2.4 Selection-Funding Boundaries](core_19.000_governance.md#324-selection-funding-boundaries)): breaking or evading the limits on money given or spent to influence who is selected for office, such as giving more than the cap, giving in another's name, or passing on money from a source that may not give.
 
 <a id="322-barred-approaches"></a>
 
@@ -230,7 +230,7 @@ The Institutional Charter points to the current map ([Chapter Five §5.3 What an
 These rules apply to every map:
 
 - **One set of categories:** an institution may add categories. It may not drop, merge, or rename the ones in this section.
-- **Kept current:** the map is reviewed on the institution's class-based [Chapter Seventeen §5 review cadence](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence), and corrected whenever a verified finding shows that a safeguard failed or was missing.
+- **Kept current:** the map is reviewed on the institution's class-based [Chapter Sixteen §5 review cadence](core_16.000_forum_families_escalation_timeliness_support.md#review-cadence), and corrected whenever a verified finding shows that a safeguard failed or was missing.
 - **What may be withheld:** only details that would expose a reporter or show how to get around a safeguard. The map says that something was withheld, and auditors and Integrity Forums see it in full.
 - **Scale:** the detail scales with [material stake](core_00.000_preamble.md#material-stake). A small institution's map may be a single page.
 
@@ -292,10 +292,10 @@ Leaving a trigger out of the log, or altering an entry, to hide it is itself an 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties); and
-  - [Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
+  - [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (6.000); and
+  - [Chapter Sixteen §3.5 Integrity Forums](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) (16.000 §3.5).
 - Downstream:
-  - [Chapter Twelve §3 Violation, Correction, and Prevention](core_12.000_violation_consequences.md#3-violation-correction-and-prevention); and
+  - [Chapter Twelve §3 Violation, Correction, and Prevention](core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (12.000 §3); and
   - [Subcore 10-B Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
 
 </details>
@@ -306,8 +306,8 @@ Leaving a trigger out of the log, or altering an entry, to hide it is itself an 
 - [Conflict Integrity, Anti-Capture, and Anti-Corruption](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)
 - [Oversight, Assurance, Controls, and Evidence](corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md#ci-6215-oversight-assurance-controls-and-evidence)
 - [Institutional Design, Separation of Powers, and Authority Custody](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody)
-- [Procedure Integrity, Contestability, and Secondary Review](corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md#ci-16205-procedure-integrity-contestability-and-secondary-review)
-- [Cross-Institution Coordination and Escalation](corpus_institutions/ci_16.210_cross_institution_coordination_escalation.md#ci-16210-cross-institution-coordination-and-escalation)
+- [Procedure Integrity, Contestability, and Secondary Review](corpus_institutions/ci_15.205_procedure_integrity_contestability_secondary_review.md#ci-15205-procedure-integrity-contestability-and-secondary-review)
+- [Cross-Institution Coordination and Escalation](corpus_institutions/ci_15.210_cross_institution_coordination_escalation.md#ci-15210-cross-institution-coordination-and-escalation)
 - [Institutional Failure and Dissolution](corpus_institutions/ci_12.210_institutional_failure_dissolution.md#ci-12210-institutional-failure-and-dissolution)
 - [Oversight: Integrity Assurance and Resilience Operations](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations)
 
@@ -327,7 +327,7 @@ These floors apply to every integrity trigger, whoever reports it and whichever 
 A trigger is investigated by one of these:
 
 - **Independent seat by default:** The integrity seat of the body concerned investigates. That seat is outside the [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) of every sentient and body the trigger concerns and kept apart under [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties).
-- **Integrity Forum:** The matter goes to an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) instead where anyone involved contests the seat's handling or result, or where the body has no seat independent of those the trigger concerns. Where the trigger concerns an Integrity Forum or its panelist, the backup routing of [§7 Recusal Failures and Review Routing](#7-recusal-failures-and-review-routing) applies instead.
+- **Integrity Forum:** The matter goes to an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) instead where anyone involved contests the seat's handling or result, or where the body has no seat independent of those the trigger concerns. Where the trigger concerns an Integrity Forum or its panelist, the backup routing of [§7 Recusal Failures and Review Routing](#7-recusal-failures-and-review-routing) applies instead.
 
 <a id="42-urgent-notice"></a>
 
@@ -370,7 +370,7 @@ Every investigation follows these process floors:
 These process floors apply to every decision on a trigger:
 
 - **No self-judging:** No body may be the only final forum deciding an integrity trigger about its own members or staff, including whether its own member should have stepped aside and whether its own members or staff were improperly approached.
-- **Contest and review:** A finding can be contested under [Chapter Sixteen §4 Default Venue and Primary Stakes](core_16.000_forum.md#4-default-venue-and-primary-stakes), and review follows [§7 Recusal Failures and Review Routing](#7-recusal-failures-and-review-routing).
+- **Contest and review:** A finding can be contested under [Chapter Fifteen §4 Default Venue and Primary Stakes](core_15.000_forum.md#4-default-venue-and-primary-stakes), and review follows [§7 Recusal Failures and Review Routing](#7-recusal-failures-and-review-routing).
 
 <a id="45-before-a-verified-finding"></a>
 
@@ -401,7 +401,7 @@ A verified finding has one or more of these outcomes:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - [Chapter Fourteen §5 Criteria Set](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale); and
+  - [Chapter Fourteen §5 Criteria Set](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (14.000 §5); and
   - [Chapter Two §17.7 Disclosure and Recusal](core_02.050_governance_incentive_application.md#177-disclosure-and-recusal) (2.050 §17.7).
 - Downstream: [Subcore 14-A Pattern Applications and Criteria Routing](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing).
 
@@ -567,7 +567,7 @@ A violation of these rules:
   - [Chapter Two §17.7 Disclosure and Recusal](core_02.050_governance_incentive_application.md#177-disclosure-and-recusal) (2.050 §17.7);
   - [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*); and
   - [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*).
-- Read with: [Chapter Sixteen §6 Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture).
+- Read with: [Chapter Fifteen §6 Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (15.000 §6).
 
 </details>
 
@@ -587,11 +587,11 @@ The rules are as follows:
   - a recusal failure; or
   - a final serious misconduct finding that comes from a recusal failure.
 
-  The routing follows [Chapter Sixteen §4 Default Venue and Primary Stakes](core_16.000_forum.md#4-default-venue-and-primary-stakes) and the anti-self-judging rule in [Chapter Sixteen §6 Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture).
+  The routing follows [Chapter Fifteen §4 Default Venue and Primary Stakes](core_15.000_forum.md#4-default-venue-and-primary-stakes) and the anti-self-judging rule in [Chapter Fifteen §6 Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture).
 - **Misconduct route:** A recusal failure reaches misconduct designation only under [§5 When a Trigger Becomes Misconduct](#5-when-a-trigger-becomes-misconduct).
 - **Improper approach:** The integrity-first routing above and the backup routing below also apply when the dispute is mainly about whether members or staff of a covered body were improperly approached under [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
 - **Backup routing:** Where the integrity of an **Integrity** forum is itself materially at issue, including a recusal failure by its own panelist, the matter does not go to **Integrity** forums first:
-  - **Where it goes:** the dispute, and any required external review, go to **Institutional** forums first, with **Constitutional** forums as backup, under [Chapter Sixteen §6.3 Cross-Forum Anti-Self-Judging Rule](core_16.000_forum.md#63-cross-forum-anti-self-judging-rule).
+  - **Where it goes:** the dispute, and any required external review, go to **Institutional** forums first, with **Constitutional** forums as backup, under [Chapter Fifteen §6.3 Cross-Forum Anti-Self-Judging Rule](core_15.000_forum.md#63-cross-forum-anti-self-judging-rule).
   - **Review stays owed:** this never narrows the duty to review.
 
 <a id="8-disclosure-audits"></a>

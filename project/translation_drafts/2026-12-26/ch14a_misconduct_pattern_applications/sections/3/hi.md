@@ -1,6 +1,6 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 32ec0ae6e903401b8fd69268fd459ce695da5806ca10d04868d3c57a8246208a -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 9b5b421a7f86cbdf780c3f159c485ced598c44d3ac929f858ef71fde05b4b770 -->
 <!-- source-title: 3. Pattern Applications and Criteria Routing — Participation and Accountability-Pathway Integrity -->
 <!-- source-anchor: #3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -44,7 +44,7 @@
   - **साथ आकलन:** **अध्याय चौदह खंड 5** के अंतर्गत **एकीकृत घटना अभिलेख** पर सारगत रूप से जुड़े सभी प्रतिरूपों का साथ आकलन करें।
   - **पदनाम तय करें:** **अध्याय चौदह खंड 6** के अंतर्गत पदनाम तय करें।
 - **सुरक्षा और परिणाम:**
-  - **सुरक्षा और सीमा बनाए रखें:** **अध्याय चौदह खंड 7** की सुरक्षा और **अध्याय चौदह खंड 3.2** की अध्याय इक्कीस से तेईस के साथ सीमा बनाए रखें।
+  - **सुरक्षा और सीमा बनाए रखें:** **अध्याय चौदह खंड 7** की सुरक्षा और **अध्याय चौदह खंड 3.2** की अध्याय बीस से तेईस के साथ सीमा बनाए रखें।
   - **परिणाम अध्याय बारह में रहते हैं:** एकमात्र प्रतिरूप-विशिष्ट लॉक संबंध [§6.3](#63-forum-recusal-failure-and-biased-panel-participation) (*मंच में अलग न होना और पक्षपाती पैनल सहभागिता*) के अंतर्गत आवश्यक अलगाव में विफलता के लिए **मंच-सेवा स्थिति लॉक** है।
 - **नया मानदंड नहीं:**
   - **नया मानदंड नहीं:** नीचे कोई उपखंड **अध्याय चौदह खंड 5** के समूह के अतिरिक्त ACMD मानदंड नहीं जोड़ता। प्रत्येक नामित प्रतिरूप के आकलन को उसी समूह में भेजता है।

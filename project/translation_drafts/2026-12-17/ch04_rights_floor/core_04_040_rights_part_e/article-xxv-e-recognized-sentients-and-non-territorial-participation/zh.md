@@ -1,7 +1,7 @@
 <!--
 locale: zh
 source_file_sha256: 9903fc88da961ae819b4f796b650031de4a5e93c86a34eca3aef6463a8ac7b65
-source_section_sha256: 3914ec473361ec753529520e013c66cc8e392e67a69b3926c09666e514dbc666
+source_section_sha256: abf8727b38ca354ec26b75f7d6c8132ef2f6255c78788a2b6cadf3222f6a8b22
 source_title: Article XXV-E: Recognized Sentients and Non-Territorial Participation
 source_anchor: #article-xxv-e-recognized-sentients-and-non-territorial-participation
 status: AI-assisted draft; requires human review
@@ -12,7 +12,7 @@ status: AI-assisted draft; requires human review
 <summary><strong><span style="color: #2563eb;">溯源</span></strong></summary>
 
 - 上游原则：[第二章 §7 自由](core_02.000_values_principles.md#7-freedom-bounded-agency)（2.000 §7）以及[第二章 §16.4 协调一致的自我组织](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization)（2.040 §16.4）。
-- 应结合阅读：[第二十五-C条](#article-xxv-c-non-statelessness)（*非无国籍状态*），了解无零制度底线；[第二十五-D条](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status)（*承认责任、临时连续性与受限状态*），了解主要/备用承认和受限状态；[第十-B条](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)（*治理参与与投票资格*）以及[子核心 20-C 投票资格](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement)，了解选举权规则；[第二十八条](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)（*资格地位与参与状态*），了解贡献资格和能力许可；[子核心 4-A 数据类型](subcore_04.010_data_types.md#subcore-4-a-data-types)，了解隐私和身份保护。
+- 应结合阅读：[第二十五-C条](#article-xxv-c-non-statelessness)（*非无国籍状态*），了解无零制度底线；[第二十五-D条](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status)（*承认责任、临时连续性与受限状态*），了解主要/备用承认和受限状态；[第十-B条](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)（*治理参与与投票资格*）以及[子核心 19-C 投票资格](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement)，了解选举权规则；[第二十八条](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)（*资格地位与参与状态*），了解贡献资格和能力许可；[子核心 4-A 数据类型](subcore_04.010_data_types.md#subcore-4-a-data-types)，了解隐私和身份保护。
 +</details>
 +
 +<details>
@@ -39,7 +39,7 @@ status: AI-assisted draft; requires human review
 +  - 使用独立论坛和[补救与修复](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation)。
 +
 +  不得以物理边界、外部国家公民身份、没有物理居所或承载基础为由，阻止有感知者在虚拟或非领土采纳社区寻求承认、参与或贡献。
-+- **非领土参与与地方领土选举权：**承认保障基本权利底线资格地位、贡献途径和非领土社区参与。如果采纳制度也治理物理领土（例如土地、地方基础设施或物理居住地），可依**第十-B条**（*治理参与与投票资格*）和[子核心 20-C 投票资格](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement)，将仅限地方领土事务的投票或物理接待与地方利益关系或居住联系起来，但不得削减获承认有感知者的基本权利、贡献信用或非领土参与。
++- **非领土参与与地方领土选举权：**承认保障基本权利底线资格地位、贡献途径和非领土社区参与。如果采纳制度也治理物理领土（例如土地、地方基础设施或物理居住地），可依**第十-B条**（*治理参与与投票资格*）和[子核心 19-C 投票资格](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement)，将仅限地方领土事务的投票或物理接待与地方利益关系或居住联系起来，但不得削减获承认有感知者的基本权利、贡献信用或非领土参与。
 +
 +**跨境安全与多元共存：**
 +

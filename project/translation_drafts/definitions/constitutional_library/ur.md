@@ -5,7 +5,7 @@ AI کی مدد سے تیار کردہ، غیر نظرثانی شدہ ترجمے 
 <details>
 <summary><strong>سراغ</strong></summary>
 
-- مالک: [باب سولہ §5.7 فورم کے مقدماتی ریکارڈ محفوظ رکھنا](../core_16.000_forum.md#57-keeping-forum-case-records) (16.000 §5.7)؛ اسے [ذیلی کور 17-D §5 آئینی کتب خانہ اور آئینی آرکائیو](../subcore_17.040_forum_record_retention_custody.md#5-constitutional-library-and-constitutional-archive) کے ساتھ پڑھیں۔
+- مالک: [باب پندرہ §5.7 فورم کے مقدماتی ریکارڈ محفوظ رکھنا](../core_15.000_forum.md#57-keeping-forum-case-records) (15.000 §5.7)؛ اسے [ذیلی کور 16-D §5 آئینی کتب خانہ اور آئینی آرکائیو](../subcore_16.040_forum_record_retention_custody.md#5-constitutional-library-and-constitutional-archive) کے ساتھ پڑھیں۔
 - ساتھ پڑھیں:
   - [آئینی آرکائیو](../forums_and_routing.md#defa21-constitutional-archive)
   - [ضروری ریکارڈ](../forums_and_routing.md#defa24-essential-record)
@@ -20,7 +20,7 @@ AI کی مدد سے تیار کردہ، غیر نظرثانی شدہ ترجمے 
 
 - **مفہوم**
   - **دائرے میں شامل**
-    - **احاطہ:** [فورم کے مقدماتی ریکارڈ](../forums_and_routing.md#defa25-forum-case-record) کے اندراجات، فیصلے، وجوہات پر مبنی ریکارڈ، اور مشترکہ معیاروں کا شائع شدہ مجموعہ، جو [ذیلی کور 17-D §3 رسائی کی اقسام](../subcore_17.040_forum_record_retention_custody.md#3-access-classes) کے تحت عوامی رسائی کی قسم میں آتے ہیں۔ کتب خانہ [آئینی آرکائیو](../forums_and_routing.md#defa21-constitutional-archive) میں رکھی ہر شے کے لیے حالت کا نشان بھی محفوظ کرتا ہے۔ اسے ایسا نگران چلاتا ہے جو اندراجات بنانے والے فورم خاندان سے آزاد ہو، اور اس میں غیر معمول کے عوامی اندراجات کی طبعی بیک اپ نقل رکھی جاتی ہے۔
+    - **احاطہ:** [فورم کے مقدماتی ریکارڈ](../forums_and_routing.md#defa25-forum-case-record) کے اندراجات، فیصلے، وجوہات پر مبنی ریکارڈ، اور مشترکہ معیاروں کا شائع شدہ مجموعہ، جو [ذیلی کور 16-D §3 رسائی کی اقسام](../subcore_16.040_forum_record_retention_custody.md#3-access-classes) کے تحت عوامی رسائی کی قسم میں آتے ہیں۔ کتب خانہ [آئینی آرکائیو](../forums_and_routing.md#defa21-constitutional-archive) میں رکھی ہر شے کے لیے حالت کا نشان بھی محفوظ کرتا ہے۔ اسے ایسا نگران چلاتا ہے جو اندراجات بنانے والے فورم خاندان سے آزاد ہو، اور اس میں غیر معمول کے عوامی اندراجات کی طبعی بیک اپ نقل رکھی جاتی ہے۔
     - **قاعدہ:** فورم کے مقدماتی ریکارڈ، فیصلے اور مشترکہ مواد آئینی کتب خانے کی عوامی رسائی کی قسم میں شائع کریں۔
     - **دفاع نہیں:** مہر بند مواد محض کسی مقدمے کا حصہ ہونے سے عوامی نہیں ہو جاتا۔
   - **دائرے سے باہر:** [آئینی آرکائیو](../forums_and_routing.md#defa21-constitutional-archive)؛ قانوناً جائز پابندی کے تحت روکا گیا مواد؛ [ذیلی کور 10-B §7 ریکارڈ کی نگہداشت اور کھولنے کا اختیار](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) کے تحت [مقام کا ریکارڈ](../standing.md#defa312-standing-record)؛ اور فورم کے اپنے داخلی عملی نظام۔

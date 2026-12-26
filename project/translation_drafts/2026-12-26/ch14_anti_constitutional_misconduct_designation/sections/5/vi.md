@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 903fe1d652efba2a5972bc582ec50d534b982b0e49315996385d1cde58748c6e -->
+<!-- canonical-section-sha256: c42a4f6887c3f92cfee3415c3954776a70d6dc152d78d039687c044feb90cb3a -->
 <!-- source-title: 5. Criteria Set (for Anti-Constitutional-Misconduct Designation) — Accountability at Constitutional Scale -->
 <!-- source-anchor: #5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <summary><strong><span style="color: #2563eb;">Theo dõi</span></strong></summary>
 
 - Thượng nguồn: [§3](#3-how-designation-decisions-work--continuity-and-tetrad-capture-frame) (*Cách quyết định xác định hoạt động*).
-- Thẩm quyền khẩn cấp: [Chương Hai](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040), quy tắc về khẩn cấp và sự cần thiết; [Chương Mười Bảy §6: Biện pháp khẩn cấp và nghĩa vụ chứng minh việc tiếp tục](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6), nơi **tiêu chí 5** và **6** (*Nổi loạn hoặc phá hoại bằng vũ lực ở mức trọng yếu* và *Vô hiệu hóa trong thực tế*) được đọc trong phạm vi thẩm quyền khẩn cấp có giới hạn.
+- Thẩm quyền khẩn cấp: [Chương Hai](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040), quy tắc về khẩn cấp và sự cần thiết; [Chương Mười sáu §6: Biện pháp khẩn cấp và nghĩa vụ chứng minh việc tiếp tục](core_15.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (16.000 §6), nơi **tiêu chí 5** và **6** (*Nổi loạn hoặc phá hoại bằng vũ lực ở mức trọng yếu* và *Vô hiệu hóa trong thực tế*) được đọc trong phạm vi thẩm quyền khẩn cấp có giới hạn.
 - Quyết định xác định tiếp theo: [§6](#6-violation-axis-slot-79-anti-constitutional-designation).
 - Bảo đảm và quy tắc tiếp theo: [§7](#7-due-process-safeguards-remedy-and-prevention).
 - Mục này gồm bộ tiêu chí ACMD; quy tắc sự việc thống nhất; **ngoại lệ soạn thảo thiện chí** cho tiêu chí 1–4 đã sửa (*Ý định lừa dối có chủ ý*; *Cố ý làm giả hoặc che giấu*; *Tác động đảo ngược trọng yếu*; và *Hành vi có ý nghĩa nhân quả*) trong lỗi thay đổi hoặc hồ sơ.

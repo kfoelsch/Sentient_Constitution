@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: 3a256a1039d7152d7e9a5b13341424b4338407bf67b32913c839dfc6b5ac737f -->
-<!-- canonical-section-sha256: 95d86e5a6a2f10358bcd523bf5e54cf856546ca4613644238ea725afa3f97fd9 -->
+<!-- canonical-section-sha256: e933fedf65c401a588551424fd26cb2032e4c158648ed4b0000183e1b28b8f45 -->
 <!-- source-title: 4.5 Effects of Denial and Revocation for an Institution -->
 <!-- source-anchor: #45-effects-of-denial-and-revocation-for-an-institution -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,7 +28,7 @@
 
      Chỉ diễn đàn đó quyết định việc đình chỉ, quản trị tiếp quản, tách cơ cấu hay giải thể. Tệp này không tạo ra biện pháp nào.
    - **Đến diễn đàn có thẩm quyền đối với chủ thể có cảm nhận được nêu tên:** nếu nhận định dựa vào người giữ chức không xác thực hoặc việc chủ thể dùng thể chế để vi phạm, diễn đàn chủ trì cũng chuyển sự kiện đến diễn đàn có thẩm quyền đối với chủ thể đó.
-   - **Đến một khóa hoặc Tạm dừng:** với nhận định vi phạm đã xác minh, vụ việc chuyển đến Khóa Địa vị Thẩm quyền Thể chế theo [Chương Mười Hai §4.5 Các khóa đặc biệt](core_12.000_violation_consequences.md#45-special-locks). Nếu vụ việc thể chế chỉ đáp ứng căn cứ của [Tạm dừng](definitions/accountability_and_redress.md#defa-s113-interim-hold), dùng quy trình trong [Chương Mười Bảy §4 Tạm dừng trên lộ trình của chủ thể có cảm nhận được nêu tên](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). Việc tạm dừng dựa vào thẩm quyền của chủ thể có cảm nhận đó, không phải thể chế.
+   - **Đến một khóa hoặc Tạm dừng:** với nhận định vi phạm đã xác minh, vụ việc chuyển đến Khóa Địa vị Thẩm quyền Thể chế theo [Chương Mười Hai §4.5 Các khóa đặc biệt](core_12.000_violation_consequences.md#45-special-locks). Nếu vụ việc thể chế chỉ đáp ứng căn cứ của [Tạm dừng](definitions/accountability_and_redress.md#defa-s113-interim-hold), dùng quy trình trong [Chương Mười sáu §4 Tạm dừng trên lộ trình của chủ thể có cảm nhận được nêu tên](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). Việc tạm dừng dựa vào thẩm quyền của chủ thể có cảm nhận đó, không phải thể chế.
 6. **Địa vị:** chỉ qua [Tiểu lõi 9-F §6 Quan hệ với địa vị](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing). Điều này cũng đúng khi từ chối chứng nhận đầu tiên. Các nhận định có thể cung cấp đầu vào theo [Tiểu lõi 9-F §6.2 Mỗi kết quả chứng nhận](subcore_09.060_institutional_alignment_certification_records_recertification.md#62-every-certification-outcome) với cùng điều kiện như mọi kết quả khác.
 
 Thể chế Chưa được Chứng nhận có thể tiếp tục tồn tại, công bố Điều lệ, hoạt động và xin lại theo Tiểu lõi 8-D §4.4.5 (*Không phải lệnh cấm vĩnh viễn*). Không được thực thi thẩm quyền thực chất mới đến khi tái chứng nhận cho phép ([Tiểu lõi 9-F §4.2.2 Tái chứng nhận khi có thẩm quyền thực chất mới](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority)).

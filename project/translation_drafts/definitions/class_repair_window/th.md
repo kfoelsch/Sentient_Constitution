@@ -8,7 +8,7 @@ Unreviewed draft. English source SHA-256: 7ca6a125b02789787c1be11756abdd72df3956
 
 ## ร่องรอย
 
-- เจ้าของหลัก: [บทที่สิบเจ็ด §5](../../../../core_17.000_forum_families_escalation_timeliness_support.md#class-repair-window).
+- เจ้าของหลัก: [บทที่สิบหก §5](../../../../core_15.000_forum_families_escalation_timeliness_support.md#class-repair-window).
 - ต้นทาง: [ความตรงต่อเวลา](../../../../definitions/apex_timeliness_leg.md#timeliness-constitutional); **Article XXX-C**.
 - องค์ประกอบกลุ่ม: ไม่มี
 - อ่านร่วมกับ [การแก้ไขอย่างทันท่วงที](../../../../definitions/accountability_and_redress.md#defa-s121-timely-resolution), [ระดับความมีนัยสำคัญ](../../../../definitions/materiality_and_scrutiny.md#defc-i27-materiality-tier), [เป้าหมายการรับเรื่อง](../../../../definitions/timing_and_urgency.md#defc-i24-intake-target) และ [แผนผังบทบาทตามกฎบัตร](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map).
@@ -19,8 +19,8 @@ Unreviewed draft. English source SHA-256: 7ca6a125b02789787c1be11756abdd72df3956
   - **ครอบคลุม:** กรอบเวลาสองส่วน คือ การตอบสนองและการแก้ไข ซึ่งฝ่ายหนึ่งต้องตอบและแก้ความขัดข้องของกระบวนการตามรัฐธรรมนูญที่ตนรับผิดชอบ โดยใช้ระดับที่มีอักษรเดียวกับชั้นของฝ่ายนั้นและเริ่มนับจากการแจ้งเหตุที่บันทึกไว้ ความขัดข้องรวมถึงตำแหน่งที่จำเป็นว่างหรือปฏิบัติหน้าที่ไม่ได้ Charter Role Map, System Charter หรือ Institutional Charter ที่จำเป็น การเปิดเผยข้อมูลหรือเอกสารเผยแพร่อื่นที่ขาดหายหรือล้าสมัย หรือขั้นตอนที่จำเป็นหยุดชะงัก
   - **กฎ:** นับกรอบเวลาตอบสนองและแก้ไขจากการแจ้งเหตุที่บันทึกไว้ โดยใช้ระดับที่ตรงกับชั้นของฝ่ายรับผิดชอบ
   - **ไม่ใช่ข้อต่อสู้:** กำหนดเวลาที่ไม่บันทึกหรือไม่ระบุไว้ไม่สร้างกรอบเวลาซ่อมแซมตามชั้น
-  - **ไม่ครอบคลุม:** ข้อโต้แย้งเกี่ยวกับเนื้อหาของเรื่องซึ่งใช้ระดับความมีนัยสำคัญของเรื่องนั้น ความขัดข้องที่มีกฎเฉพาะกำหนดกรอบเวลาเอง และตัวเลขกรอบเวลาซึ่ง [Subcore 17-B §3](../../../../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) ระบุไว้ ณ ที่หลักของตน
-  - **ขึ้นอยู่กับ:** [การแก้ไขอย่างทันท่วงที](../../../../definitions/accountability_and_redress.md#defa-s121-timely-resolution) และ [ระดับความมีนัยสำคัญ](../../../../definitions/materiality_and_scrutiny.md#defc-i27-materiality-tier). กฎอยู่ใน [บทที่สิบเจ็ด §5](../../../../core_17.000_forum_families_escalation_timeliness_support.md#class-repair-window); รายการนี้ให้ความหมายในบทที่สาม
+  - **ไม่ครอบคลุม:** ข้อโต้แย้งเกี่ยวกับเนื้อหาของเรื่องซึ่งใช้ระดับความมีนัยสำคัญของเรื่องนั้น ความขัดข้องที่มีกฎเฉพาะกำหนดกรอบเวลาเอง และตัวเลขกรอบเวลาซึ่ง [Subcore 15-B §3](../../../../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) ระบุไว้ ณ ที่หลักของตน
+  - **ขึ้นอยู่กับ:** [การแก้ไขอย่างทันท่วงที](../../../../definitions/accountability_and_redress.md#defa-s121-timely-resolution) และ [ระดับความมีนัยสำคัญ](../../../../definitions/materiality_and_scrutiny.md#defc-i27-materiality-tier). กฎอยู่ใน [บทที่สิบหก §5](../../../../core_15.000_forum_families_escalation_timeliness_support.md#class-repair-window); รายการนี้ให้ความหมายในบทที่สาม
 <a id="class-repair-window-a"></a>
 - **การวัดและประเมิน**
   - **มาตรวัดหลัก:** [ตระกูลการวัดความตรงต่อเวลา](../../../../definitions/apex_timeliness_leg.md#measuring-timeliness).

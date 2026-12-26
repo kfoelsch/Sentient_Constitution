@@ -33,7 +33,7 @@ XXVII-A에 따른 모든 비밀 조치는 다음 보호장치를 준수한다.
 
 - **독립 승인:** 비밀 수사 단계를 포함한 침해적 비밀 조치에는 적법한 독립 절차를 통한 사전 승인이 필요하다. 지연이 목적을 좌절시키고 임박한 실질적 피해를 막기 위해 즉시 행동해야 할 때는 예외다. 사후 심사는 신속 심사 기간 내에 시작하고 증거를 보존하며 적시 재승인이 없으면 조치는 자동 종료된다. 긴급 행위와 재승인은 XXVI-D에 따라 행위 기록에 남긴다.
 
-- **우회 금지:** 기관은 직접 수집하거나 도출할 때 적용될 헌법적 제한을 피하려고 외국 협력자, 중개자, 민간 주체, 병렬 국내 기관을 통해 정보를 획득, 요청, 구매, 수령, 세탁 또는 사용해서는 안 된다. [신속 심사](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) · [증거 보존](definitions/transparency_and_audit.md#defo13-evidence-preservation)
+- **우회 금지:** 기관은 직접 수집하거나 도출할 때 적용될 헌법적 제한을 피하려고 외국 협력자, 중개자, 민간 주체, 병렬 국내 기관을 통해 정보를 획득, 요청, 구매, 수령, 세탁 또는 사용해서는 안 된다. [신속 심사](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review) · [증거 보존](definitions/transparency_and_audit.md#defo13-evidence-preservation)
 
 - **내적 상태:** 보안과 정보 기능은 직접 접근과 같거나 더 엄격한 헌법적 제한 아래에서만 보호되는 내적 상태를 추론, 재구성, 모의 또는 표현할 수 있다. 행동, 예측, 분석 모델도 대리 추론으로 보호를 우회해서는 안 된다.
 

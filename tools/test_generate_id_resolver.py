@@ -27,20 +27,20 @@ class IdResolverTests(unittest.TestCase):
     def test_family_and_section_ids_resolve(self) -> None:
         ids = self.payload["ids"]
         self.assertEqual(
-            ids["CF-16.440"]["file"],
-            "corpus_forum/cf_16.440_technical_specialist_forums_specialist_chambers.md",
+            ids["CF-15.440"]["file"],
+            "corpus_forum/cf_15.440_technical_specialist_forums_specialist_chambers.md",
         )
         self.assertEqual(
             ids["CJS-3.125 §13"]["file"],
             "corpus_joint_structure/cjs_03.125_accountability_operations.md",
         )
         self.assertEqual(
-            ids["CS-20.305"]["file"],
-            "corpus_systems/cs_20.305_critical_system_stewardship.md",
+            ids["CS-19.305"]["file"],
+            "corpus_systems/cs_19.305_critical_system_stewardship.md",
         )
         self.assertEqual(
-            ids["CI-16.210"]["file"],
-            "corpus_institutions/ci_16.210_cross_institution_coordination_escalation.md",
+            ids["CI-15.210"]["file"],
+            "corpus_institutions/ci_15.210_cross_institution_coordination_escalation.md",
         )
         self.assertEqual(
             ids["Def.P1"]["file"],
@@ -64,8 +64,8 @@ class IdResolverTests(unittest.TestCase):
         self.assertEqual(actual, expected)
 
     def test_subsection_does_not_inherit_file_gloss(self) -> None:
-        family = self.payload["ids"]["CF-16.440"]
-        subsection = self.payload["ids"]["CF-16.440 §3"]
+        family = self.payload["ids"]["CF-15.440"]
+        subsection = self.payload["ids"]["CF-15.440 §3"]
         self.assertIn("gloss", family)
         if "gloss" in subsection:
             self.assertNotEqual(subsection["gloss"], family["gloss"])
@@ -73,7 +73,7 @@ class IdResolverTests(unittest.TestCase):
     def test_topic_row_resolves_owner_and_read_with(self) -> None:
         row = next(item for item in self.payload["topics"] if item["id"] == "CJS-R09")
         owners = [item["id"] for item in row["primary_owners"]]
-        self.assertIn("CF-16.440", owners)
+        self.assertIn("CF-15.440", owners)
         self.assertTrue(any(item.get("file") for item in row["primary_owners"]))
         read_ids = [item["id"] for item in row["read_with"]]
         self.assertTrue(read_ids)
@@ -105,7 +105,7 @@ class SectionCrossrefTests(unittest.TestCase):
             edge
             for edge in expand_edges(payload)
             if edge["source_file"].endswith(
-                "cf_16.440_technical_specialist_forums_specialist_chambers.md"
+                "cf_15.440_technical_specialist_forums_specialist_chambers.md"
             )
             and edge.get("target_anchor")
         )
@@ -120,7 +120,7 @@ class SectionCrossrefTests(unittest.TestCase):
             second = build_payload(ROOT)
         first.pop("generated_at", None)
         second.pop("generated_at", None)
-        self.assertEqual(first["ids"]["CF-16.440"], second["ids"]["CF-16.440"])
+        self.assertEqual(first["ids"]["CF-15.440"], second["ids"]["CF-15.440"])
 
 
 if __name__ == "__main__":

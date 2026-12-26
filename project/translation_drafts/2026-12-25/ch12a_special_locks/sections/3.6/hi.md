@@ -1,6 +1,6 @@
 <!-- locale: hi -->
 <!-- source-file-sha256: 77b0b809e112e26ceb9f823c89818268b3ef9e450f6a0cca8a246be5fd80e108 -->
-<!-- canonical-section-sha256: e5dc73963a552c0d9399340d2437ac07048716f91a780e3bd5540dbefca72adb -->
+<!-- canonical-section-sha256: d71cbe01fb4beff121e2dc5ca29c728471c59695e34626d0f03b8a9e94a68ff2 -->
 <!-- source-title: 3.6 Dissolution Reformation Lock -->
 <!-- source-anchor: #36-dissolution-reformation-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,7 +13,7 @@
 
 **आरंभ की शर्त:** इन दोनों में से किसी प्रकार का अंतिम आदेश रोक स्थापित करता है:
 
-- [उपमूल 12-C §9 विघटन](subcore_12.030_consequence_orders_dissolution.md#9-dissolution) के तहत अंतिम विघटन आदेश, जिसमें उस मंच का समापन आदेश शामिल है जिसकी विघटन या भंग करने की सीमा **CF-16.445 §6** (*प्रदर्शन सीमाएँ और चेतावनियाँ*) के तहत पार हुई है; या
+- [उपमूल 12-C §9 विघटन](subcore_12.030_consequence_orders_dissolution.md#9-dissolution) के तहत अंतिम विघटन आदेश, जिसमें उस मंच का समापन आदेश शामिल है जिसकी विघटन या भंग करने की सीमा **CF-15.445 §6** (*प्रदर्शन सीमाएँ और चेतावनियाँ*) के तहत पार हुई है; या
 - [उपमूल 12-C §11 परिणाम आदेशों के तहत प्रणालियाँ](subcore_12.030_consequence_orders_dissolution.md#11-systems-under-consequence-orders) के तहत प्रणाली का सेवानिवृत्ति आदेश।
 
 **रोक किस पर लागू है**

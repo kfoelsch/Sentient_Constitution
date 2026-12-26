@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 139b1da93a438ea373481ee17b49433c6a4fd4326ec023f5be3a5496b0585031 -->
+<!-- canonical-section-sha256: 9e0177d086f9f4be21aa652a1066942d5081a1bd2326855e918211756ed599c9 -->
 <!-- source-title: 4. The Right to Form, and Five Narrow Limits -->
 <!-- source-anchor: #4-the-right-to-form-and-five-narrow-limits -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,7 +28,7 @@
   - [臨時留保](definitions/accountability_and_redress.md#defa-s113-interim-hold);
   - [12 §3.2](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (12.000 §3.2)
   - [12 §4.5](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5)
-  - [17 §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) (17.000 §4)
+  - [17 §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) (16.000 §4)
 </details>
 
 <br>

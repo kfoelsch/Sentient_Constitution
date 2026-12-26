@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 3b0519cbb7041e3d9c563b5a77afa3ddea70216db869aa6ec3284f12d195e367 -->
+<!-- canonical-section-sha256: 0d40b5d3fff64c01e009b2ba718e8443b86ba563a7a798ced31d37bef8ec58e4 -->
 <!-- source-title: Article VIII-D: Large-Scale Creation -->
 <!-- source-anchor: #article-viii-d-large-scale-creation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -43,5 +43,5 @@
   - ケア、エネルギー、計算資源、住居、教育を含め、各者の必要に応じて権利の下限を満たす方法。
   - 創出者が失敗または撤退しても支援を継続し、創出された者が生存や稼働を創出者に依存しない方法。
   - 価値観と能力がどう形成され、誰が独立して代表するか。
-- 審査者:創出者の[実質的支配線](definitions/governance_architecture.md#defa-s48-material-control-line)の外にあり、第16章（基準、経路指定および審理機関の事件）により案件を扱う機関が任命する。決定はそこで争うことができる。
+- 審査者:創出者の[実質的支配線](definitions/governance_architecture.md#defa-s48-material-control-line)の外にあり、第15章（基準、経路指定および審理機関の事件）により案件を扱う機関が任命する。決定はそこで争うことができる。
 - 審査の考慮事項:創出される者の権利、支援、独立性のみを考慮し、要件を満たす計画を承認しなければならない。誰の投票についても予測、質問、評価をしてはならず、政治的均衡を守るために創出を制限してはならない。

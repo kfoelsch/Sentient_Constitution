@@ -7,7 +7,7 @@ Bản dịch dự thảo chưa được rà soát. Nguồn tiếng Anh `definiti
 - Nguồn cấp trên: [Subcore 7-I §7.1 Ai là Chủ thể gây ảnh hưởng lớn](../../../../../../../subcore_07.090_public_disclosure_office.md#71-who-is-a-major-influencer) (S7-I §7.1), quy định các ngưỡng.
 - Nguồn cấp dưới:
   - [Subcore 7-I §7.2 Hồ sơ Chủ thể gây ảnh hưởng lớn](../../../../../../../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record) (S7-I §7.2); và
-  - [Subcore 17-D §4 Các loại lưu giữ và bản sao lưu vật lý](../../../../../../../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup), liệt kê hồ sơ về chủ thể gây ảnh hưởng lớn trong Hồ sơ Thiết yếu.
+  - [Subcore 15-D §4 Các loại lưu giữ và bản sao lưu vật lý](../../../../../../../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup), liệt kê hồ sơ về chủ thể gây ảnh hưởng lớn trong Hồ sơ Thiết yếu.
 - Thành phần cụm: [Kiến trúc Quản trị, Phân quyền và Tập trung quyền lực](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Đọc cùng:
   - [Bên có lợi ích liên quan](../../../../definitions/governance_architecture.md#defa-s46-interested-party),

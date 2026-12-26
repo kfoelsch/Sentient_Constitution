@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 4feb348564eb886f31a2f1fefa914f04dbb82e06456f8e4e292eb55aa457e3cd -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 0d4773394bb53405cd28cc574b91b20755f482e5d66a64a42356411147085d2e -->
 <!-- source-title: 4.1 Rights-Floor Waivers and Unconstitutional Contract Terms -->
 <!-- source-anchor: #41-rights-floor-waivers-and-unconstitutional-contract-terms -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -17,7 +17,7 @@
   - [第12章§4.4.3](core_12.000_violation_consequences.md#443-duty-to-resist)（12.000 §4.4.3）（*違法または反憲法的指示に抵抗する義務*）は、[§4.1.2](#412-unconstitutional-contract-term-conduct)に示す反憲法的指示の経路を扱う。
 - 下流：[§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd)（*最終ACMDを発行する専属権限*）；放棄の仕組みが妨げてはならない審査経路は[第XXIX-A条：正義の目的と範囲](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope)。
 - 主題別経路（必須併読）：[第12章 §4.5 特別ロック](core_12.000_violation_consequences.md#45-special-locks)（12.000 §4.5）（*同じ事実群の問い3制限経路ロック、一般ロックのみ*）。
-- 併読：採択文書の手続的有効性規則は[第22章](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity)（22.000）、通常の結社条件と比較する。
+- 併読：採択文書の手続的有効性規則は[第21章](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity)（21.000）、通常の結社条件と比較する。
 
 </details>
 

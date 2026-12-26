@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: adca0d876c2ce84575a9e411b08130553e00aeecc761c97186b3814d6b0edb56 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: e8d2ee7292fc4cea95382a56ec08ee98e9460c166f3513efa126ce7c8ff28d4f -->
 <!-- source-title: 4.5.9 Risk Authority Standing Lock -->
 <!-- source-anchor: #459-risk-authority-standing-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,7 +25,7 @@
 
 **期間と対象外：**
 
-- **期間：**誤管理リスクに比例し、リスクを担ったものの類型で定める。[第17章§5 迅速な解決、重要性区分、遅延防止規律](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)の認証間隔の五倍を類型の逆順で用い、A級リスクには最長のP級間隔を五つ適用する。重大性、範囲、長さにより倍まで、不可逆的害では最低C級期間、通知後も続けば倍とする。
+- **期間：**誤管理リスクに比例し、リスクを担ったものの類型で定める。[第16章§5 迅速な解決、重要性区分、遅延防止規律](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)の認証間隔の五倍を類型の逆順で用い、A級リスクには最長のP級間隔を五つ適用する。重大性、範囲、長さにより倍まで、不可逆的害では最低C級期間、通知後も続けば倍とする。
 - **早期緩和：**基本期間の半分経過後、独立認定で遮断職位を段階的に再開できる。ただし通知後も失敗が続いた場合は不可。
 - **解除：**期間後、救済開始、原因是正、縮小規模での適切なリスク管理の検証、実質的リスク低下の独立認定を経て、分野ごとに段階的に行う。時間のみでは解除しない。
 - **対象外：**誠実な誤り、与えられなかった能力、開示・同意され慎重に管理されたリスク、気質や信念、拒否権なく選択を実行したこと、リスクの指摘。

@@ -1,5 +1,5 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: 49f645030920b11f2b721a885aff1d23f1fb3adb6e56fcbc25ca1f2389e8038b -->
+<!-- source-file-sha256: b0e50d974aad8a2dca24f0a82fd224d9bcecdc653fed7e81e84ce673043bfbe8 -->
 <!-- canonical-section-sha256: 91e4fc68b10b78504da7ee3e714e930d254b7148e8830d91d4328e3cbab7cd05 -->
 <!-- source-title: 4.5 Inspection and Outage Continuity -->
 <!-- source-anchor: #45-inspection-and-outage-continuity -->

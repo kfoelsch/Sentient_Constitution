@@ -1,6 +1,6 @@
 <!-- locale: zh -->
 <!-- source-file-sha256: 65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc -->
-<!-- canonical-section-sha256: b1f49c0d9a9e37c3e514dc8416b1dd5258aa95123033cbf55a744bf812f6842b -->
+<!-- canonical-section-sha256: a8205c6b03a7de8b98010bf0e8d60f90a0080035c549db75f36f3ed9b1f5947e -->
 <!-- source-title: Article II: Material Stewardship and Durable-Use Integrity -->
 <!-- source-anchor: #article-ii-material-stewardship-and-durable-use-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,4 +34,4 @@
 
 **认证：**系统或机构的行为触发本条时，对齐认证依据[子核心 8-B §6.7 物质资源管护与持久使用评估](subcore_08.020_system_alignment_certification_evaluation.md#67-material-stewardship-and-durable-use-evaluation)进行评估。认证适用此底线，不得缩窄。
 
-**交由实施文本规定：** **第二条**（*物质资源管护与持久使用完整性*）涵盖哪些产品、谁有资格维修和保养、触发这些义务的阈值，以及停产产品的托管和停运安排，均交由依据[第二十四章](core_24.000_incorporation.md)采纳的实施文本规定。
+**交由实施文本规定：** **第二条**（*物质资源管护与持久使用完整性*）涵盖哪些产品、谁有资格维修和保养、触发这些义务的阈值，以及停产产品的托管和停运安排，均交由依据[第二十三章](core_22.000_incorporation.md)采纳的实施文本规定。

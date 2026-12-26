@@ -1,6 +1,6 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
-<!-- canonical-section-sha256: 2123d15a0fa343832e1f4a3f4ddd205a449fccf44818ed5048145dc6fe626621 -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
+<!-- canonical-section-sha256: fb420f450a67379957eec486b1ab53157a083e696a293195de1369bd4d172cd5 -->
 <!-- source-title: 5. Remediation Readiness Factors -->
 <!-- source-anchor: #5-remediation-readiness-factors -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -37,7 +37,7 @@
     - उस हर प्रणाली का उत्तर देना जिसका कारण निष्कर्ष संस्था तक पहुँचा ([Subcore 9-F §4.5 Cascade from System Certifications](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications))।
 - **क्षमता:** [Subcore 8-D §4.3.2 Capacity](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity) के कारकों के अतिरिक्त मंच देखते हैं कि क्या
   - कार्य करने वाले कार्यालयों के पास ऐसा करने का अधिकार है (**CI-6.205 §3** (*अधिकार शृंखला और प्रत्यायोजन नियंत्रण*));
-  - संस्था के पास कार्य के लिए धन, कर्मचारी और उत्तराधिकार योजना है (**CI-20.205 §1** (*साझा कर्मचारी और दक्षता आवश्यकता*); **CI-19.210** (*उपचार प्रणालियाँ और संस्थागत प्रतिकार क्षमता*)); और
+  - संस्था के पास कार्य के लिए धन, कर्मचारी और उत्तराधिकार योजना है (**CI-19.205 §1** (*साझा कर्मचारी और दक्षता आवश्यकता*); **CI-18.210** (*उपचार प्रणालियाँ और संस्थागत प्रतिकार क्षमता*)); और
   - स्वतंत्र सत्यापन प्राधिकार वास्तव में दी गई पहुँच और समय में सुधार जाँच सकता है ([Subcore 8-D §4.3.2 Capacity](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity), *सत्यापनयोग्यता*)। जिस सुधार का कोई सत्यापन नहीं कर सकता वह क्षमता नहीं है।
 - **एक प्रणाली:** ठीक एक प्रणाली चलाने वाली संस्था को एक-प्रणाली मूल्यांकन में एक तत्परता जाँच मिलती है। जाँच अस्वीकृति के आधार प्रणाली और संस्था के लिए अलग बताती है, जैसा [Subcore 9-D §4.4 Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution) अपेक्षा करता है।
 

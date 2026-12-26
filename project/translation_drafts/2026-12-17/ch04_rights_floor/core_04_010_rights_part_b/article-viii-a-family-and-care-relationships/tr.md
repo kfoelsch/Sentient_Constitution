@@ -1,6 +1,6 @@
 <!-- locale: tr -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: d536f59dc86dea30ad075224394aaa84e9ee71f344830b57ab2e6783a7a8d82f -->
+<!-- canonical-section-sha256: f2fabdeda1ec1a676d870447fcea57dd18dd4bce97afd0932a02d6a0359ae4d4 -->
 <!-- source-title: Article VIII-A: Family and Care Relationships -->
 <!-- source-anchor: #article-viii-a-family-and-care-relationships -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">İzleme</span></strong></summary>
 
 - Üst kaynaklar: İlk Bölüm İlkeleri: [§7 Özgürlük](core_02.000_values_principles.md#7-freedom-bounded-agency), [§7.1 Sınırlama Disiplini](core_02.000_values_principles.md#71-limitation-discipline) ve [§5 Hakikat](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint).
-- Alt kaynaklar: **VI-A** (*Onur ve Eşit Ahlaki Statü*); **VIII-B** (*Üreme ve Soy Özerkliği*); **VIII-E** (*Türetilmiş hissedenler ve ana sistem ilişkisi*); **VIII-F** (*Gelişmekte olan hissedenler, üstün yarar ve aşamalı kapasite*); **VIII-G** (*Ayrılmama*); **VII-A** (*Beden Öz-Sahipliği*); **VII-B** (*Zihin Öz-Sahipliği*); [Yirmi Dördüncü Bölüm](core_24.000_incorporation.md).
+- Alt kaynaklar: **VI-A** (*Onur ve Eşit Ahlaki Statü*); **VIII-B** (*Üreme ve Soy Özerkliği*); **VIII-E** (*Türetilmiş hissedenler ve ana sistem ilişkisi*); **VIII-F** (*Gelişmekte olan hissedenler, üstün yarar ve aşamalı kapasite*); **VIII-G** (*Ayrılmama*); **VII-A** (*Beden Öz-Sahipliği*); **VII-B** (*Zihin Öz-Sahipliği*); [Yirmi üçüncü Bölüm](core_22.000_incorporation.md).
 - Birlikte okuyun: [Aile, bakım, üreme özerkliği ve örnekleme](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) (konu grubu ana sayfası); türetilmiş algılayanlar ve ebeveyn sistem sınırları için **VIII-E. Madde** (*Türetim, Örnekleme ve Ebeveyn Sistem İlişkisi*); gelişmekte olan algılayanların ele alınması için [**Def.P3** *Gelişmekte Olan Algılayan, En Yüksek Yarar Standardı ve Kademeli Kapasite*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability); Üçüncü Bölüm *Aile ve Bakım İlişkileri*; korunan bakım ilişkilerinden ayrılma için **VIII-G. Madde** (*Ayrılmama*).
 
 </details>

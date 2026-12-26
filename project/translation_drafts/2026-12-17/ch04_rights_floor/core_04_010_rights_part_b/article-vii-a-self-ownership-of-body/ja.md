@@ -60,4 +60,4 @@
   - **執行の限界：**
     - この公衆衛生規則に基づき、sentientの身体に措置を施すために物理的な力を使ってはならない。
     - 接触制限はsentientの働く場所や参加方法を変え得るが、[**第III条**（*生存と必須アクセス*）](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access)の生存、医療、就労の保障、または[**第IV条**（*sentient中心の教育を受ける権利*）](core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education)の教育保障を奪えない。必需サービスには別経路で引き続きアクセスできる。
-    - 物理的な力で隔離・検疫を執行できるのは[**第十七章§5.1 緊急措置と継続の立証責任**](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)の緊急基準に従う場合だけである。
+    - 物理的な力で隔離・検疫を執行できるのは[**第十六章§5.1 緊急措置と継続の立証責任**](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)の緊急基準に従う場合だけである。

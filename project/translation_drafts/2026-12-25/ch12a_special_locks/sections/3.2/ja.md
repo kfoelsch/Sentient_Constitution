@@ -22,7 +22,7 @@
   - [利害関係者の重み](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight)と[拘束的な利害関係者の選択](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice)に基づく、対象システム、機関、限定された決定領域内の同等の利害関係者参加経路。
 - **これだけでは制限されないもの：**
   - [利害関係者](definitions/collective_choice_and_association.md#defp-s61-stakeholder)としての地位、または重大な影響を受けるとの認定。
-  - [第20章§6.1 権利と適格性](core_20.000_governance.md#61-entitlement-and-eligibility)に基づく**統治投票**の経路、**基礎的憲法選択**、または同等の正統性機構による拘束力ある集団選択。
+  - [第19章§6.1 権利と適格性](core_18.000_governance.md#61-entitlement-and-eligibility)に基づく**統治投票**の経路、**基礎的憲法選択**、または同等の正統性機構による拘束力ある集団選択。
   - 権利の最低保障、生存に不可欠なアクセス、または憲法上必要な監査、異議申立て、救済の経路。
 
 **リスクと保護される利益**

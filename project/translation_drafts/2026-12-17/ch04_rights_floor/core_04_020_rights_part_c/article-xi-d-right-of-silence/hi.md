@@ -1,6 +1,6 @@
 <!-- locale: hi -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: 738c5621e180c77f207406989f1a4302695196cc91b949f30301f80b6e79ec9e -->
+<!-- canonical-section-sha256: 6b2241042c4b9cac3b0331e47d5fd6cc057a2a62814329a8d2a7d9393c4d1d4c -->
 <!-- source-title: Article XI-D: Right of Silence -->
 <!-- source-anchor: #article-xi-d-right-of-silence -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
 
-- [§5](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§7](core_02.000_values_principles.md#7-freedom-bounded-agency) · [§7.1](core_02.000_values_principles.md#71-limitation-discipline) · [7 §6.2](core_07.000_independent_bodies.md#62-access-to-information) · [12-A §3.4](subcore_12.010_special_locks.md#34-perjury-standing-lock) · [14-A §8](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction) · [CF-16.420](corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) · [CF-16.435](corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md#cf-16435-independent-investigative-service-and-prosecution-interface) · [12 §3.3](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression)
+- [§5](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§7](core_02.000_values_principles.md#7-freedom-bounded-agency) · [§7.1](core_02.000_values_principles.md#71-limitation-discipline) · [7 §6.2](core_07.000_independent_bodies.md#62-access-to-information) · [12-A §3.4](subcore_12.010_special_locks.md#34-perjury-standing-lock) · [14-A §8](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction) · [CF-15.420](corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways) · [CF-15.435](corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md#cf-15435-independent-investigative-service-and-prosecution-interface) · [12 §3.3](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression)
 </details>
 
 <details>

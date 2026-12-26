@@ -72,7 +72,7 @@ Every protection in this Constitution can be defeated by delay: a review that ne
 - Chapter Four Articles:
   - [Article XXX](../core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment) (*Timely Retrospective Review and Restorative Alignment*);
   - [Article XXX-C](../core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*);
-- Chapter Seventeen: [§5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
+- Chapter Sixteen: [§5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
 
 ---
 
@@ -83,7 +83,7 @@ Every protection in this Constitution can be defeated by delay: a review that ne
 <a id="timeliness-constitutional"></a>
 <a id="timeliness"></a>
 
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [Forum Performance, Backlog Requirements, Publication Timeliness, and Accessibility](../corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-forum-performance-backlog-requirements-publication-timeliness-and-accessibility).
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Forum Performance, Backlog Requirements, Publication Timeliness, and Accessibility](../corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-forum-performance-backlog-requirements-publication-timeliness-and-accessibility).
 
 - **What it is**
   - **Timeliness** is the Tetrad leg that makes problems move in time.
@@ -162,7 +162,7 @@ Subcore 3-I is the home of the Timeliness measurement family. [Preamble §2 Meas
 
 The detailed how-to-measure rules live on each definition:
 
-- **Resolution:** [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution), read with [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline);
+- **Resolution:** [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution), read with [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline);
 - **Detection and repair:**
   - [Review and Correction Duty](stewardship_and_trust.md#defc34-review-and-correction-duty)
   - [Stewardship Failure](stewardship_and_trust.md#defc37-stewardship-failure)

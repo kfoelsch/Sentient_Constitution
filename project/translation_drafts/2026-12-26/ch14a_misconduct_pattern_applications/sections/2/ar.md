@@ -1,6 +1,6 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 11ac68dc80d6940497789d8db1890513979377a8949f5f32afef60936761b2d4 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: d3489ef908a75687bd6ddbcce5d74d8b42b1f7f3b8f52859d746984fa0891377 -->
 <!-- source-title: 2. Why Named Misconduct Patterns Exist -->
 <!-- source-anchor: #2-why-named-misconduct-patterns-exist -->
 <!-- translation-status: AI-assisted, unreviewed -->

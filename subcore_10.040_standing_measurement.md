@@ -13,7 +13,7 @@
   - Upstream:
     - [Subcore 10-B §3](subcore_10.020_standing_assessment.md#3-the-three-questions) (*three-question frame*);
     - [Subcore 10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) through [Subcore 10-B §8 Question 1 — verified facts, Standing Records, custody, and handling](subcore_10.020_standing_assessment.md#8-handling-a-standing-record);
-    - [Chapter One §8 Key Practical Process Pipelines](core_01.000_constitutional_map.md#8-key-practical-process-pipelines) (*Chapters Eight through Sixteen chain*).
+    - [Chapter One §8 Key Practical Process Pipelines](core_01.000_constitutional_map.md#8-key-practical-process-pipelines) (1.000 §8) (*Chapters Eight through Fifteen chain*).
   - Subsections in this file:
     - **Measurement rules:**
       - [§3](#3-question-2--how-good-or-bad-was-it) (*Question 2 — LEQU baseline, status bridge, limits, and scope*);
@@ -30,7 +30,7 @@
 - **Downstream and reading:**
   - Downstream:
     - [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*Question 3 effects and integration*);
-    - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*designation only — does not reopen Question 2 measurement*).
+    - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) (*designation only — does not reopen Question 2 measurement*).
   - Read with: [*Standing State, Contribution, and Violation*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*canonical definition routing*).
   - Worked examples (they add no rule), within the [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) (see [§10 Measurement Illustrations](#10-measurement-illustrations)):
     - [CJS-14.105 §8 Riparian Cooperative Restoration (Contribution Measurement)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) measures a verified contribution; and
@@ -503,7 +503,7 @@ Do not count that danger as harm that has already happened (LEQU loss). It count
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 10-C §5 Constitutional Input Tables](subcore_10.030_route_descriptor_constitutional_input_tables.md#5-constitutional-input-tables).
-- Read with: [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights).
+- Read with: [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000).
 
 </details>
 

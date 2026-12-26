@@ -1,6 +1,6 @@
 <!-- locale: id -->
-<!-- source-file-sha256: 0001dd51af3c357b0519d7ab8810c05abf9dd7ea2016bd9f60feb22237e1f736 -->
-<!-- canonical-section-sha256: c8f416cdfffa156775194419425c8a46a0663a5011e4c07e8d0fef290103af2d -->
+<!-- source-file-sha256: f3344c49915409bdf5b707fb699b18cd45f1fc4891649dc50d2cf7f55a3c4f89 -->
+<!-- canonical-section-sha256: c043da3c4bafdf0913a479d69d62b15a5ff3038a75b0b85aa51b39710ec64bfc -->
 <!-- source-title: 4. The Eight Evaluation Items -->
 <!-- source-anchor: #4-the-eight-evaluation-items -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -75,13 +75,13 @@ Setiap tahap sertifikasi mengevaluasi delapan butir ini menurut [Subinti 9-B §4
        - bebas dari konflik, penguasaan kepentingan, dan korupsi, menurut **CI-6.210** (*integritas konflik, antipenguasaan, dan antikorupsi*);
        - terbuka dan dapat dijangkau, menurut **CI-4.205** (*transparansi, partisipasi, serta jalur keberatan dan layanan yang dapat diakses*);
        - menggunakan sumber daya dan insentif dengan baik, menurut **CI-4.215** (*pengampuan sumber daya dan integritas insentif*); dan
-       - mampu memulihkan kerugian, menurut **CI-19.210** (*sistem pemulihan dan kapasitas ganti rugi institusional*).
+       - mampu memulihkan kerugian, menurut **CI-18.210** (*sistem pemulihan dan kapasitas ganti rugi institusional*).
      - **Prosesnya sendiri:** setiap proses yang dijalankan Institusi di luar Sistem dipantau sebagaimana diwajibkan [Subinti 2-A Pemantauan Proses dan Pengendalian Proses Statistik](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires) untuk kelas pemantauannya, dan sinyalnya telah diselidiki serta diperbaiki. Pemantauan wajib yang hilang atau dilaporkan secara keliru merupakan temuan. Proses di dalam Sistem diuji dalam sertifikasi Sistem itu, menurut [Subinti 8-B §4.5 Kewajiban menurut Kelas Sistem](subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class).
      - **Aliran auditnya:** Institusi Kelas A, B, atau C mempertahankan aliran otomatis ke Kantor Audit Publik yang diwajibkan [Subinti 7-G §4.2 Informasi Audit Otomatis](subcore_07.070_public_audit_office.md#42-automatic-audit-information), dan aliran itu lengkap serta tidak disaring.
-     - **Kewajibannya sebagai pengampu:** jika Institusi merupakan Pengampu Sistem Kritis menurut [§6 Klasifikasi sebagai Pengampu](#6-classification-as-steward), Institusi memenuhi kewajiban [CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Pengampuan Sistem Kritis*) dalam praktik, pada [tingkat pengampuan](#7-stewardship-criticality-levels) yang berlaku. Institusi yang memenuhi pengujian pengampu tetapi tidak memperlakukan dirinya sebagai pengampu merupakan temuan.
+     - **Kewajibannya sebagai pengampu:** jika Institusi merupakan Pengampu Sistem Kritis menurut [§6 Klasifikasi sebagai Pengampu](#6-classification-as-steward), Institusi memenuhi kewajiban [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*Pengampuan Sistem Kritis*) dalam praktik, pada [tingkat pengampuan](#7-stewardship-criticality-levels) yang berlaku. Institusi yang memenuhi pengujian pengampu tetapi tidak memperlakukan dirinya sebagai pengampu merupakan temuan.
    - **Jalur yang berfungsi:**
      - Untuk kewajiban dari teks institusional, pengujian menanyakan apakah jalur pengawasan, akuntabilitas, partisipasi, dan ketepatan waktu Institusi tersedia, benar-benar dapat digunakan, dan memberikan jawaban dalam tenggat yang dinyatakan Institusi sendiri.
-     - Tenggat itu tidak boleh lebih lama dari tenggat minimum perlindungan bagi kelas Institusi ([Pasal XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Lantai Penyelesaian Tepat Waktu dan Antipenundaan*) dan sasaran tingkat yang sesuai dalam [Subinti 17-B §3 Sasaran Tahap dan Batas Luar](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)). Tenggat yang dinyatakan lebih lama itu sendiri merupakan temuan.
+     - Tenggat itu tidak boleh lebih lama dari tenggat minimum perlindungan bagi kelas Institusi ([Pasal XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Lantai Penyelesaian Tepat Waktu dan Antipenundaan*) dan sasaran tingkat yang sesuai dalam [Subinti 16-B §3 Sasaran Tahap dan Batas Luar](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)). Tenggat yang dinyatakan lebih lama itu sendiri merupakan temuan.
      - Jalur yang hanya ada di atas kertas, yang tidak dapat dijangkau, atau yang tidak dijawab tepat waktu masing-masing merupakan temuan.
    - Kewajiban tetap berada dalam teks-teks tersebut dan dikutip tanpa dinyatakan ulang. Fakta yang ditemukan di bawah butir 3 hingga 5 tidak ditemukan lagi di bawah butir ini.
 

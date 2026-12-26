@@ -1,6 +1,6 @@
 <!-- locale: bn -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: dab9f42128b780349b089b58fd2394234ccbdf9cd0161b6c833f5cc2c2eda4d3 -->
+<!-- canonical-section-sha256: 5730331cd9d0280774eab0d6c1d5a80594998250b588adf566eefcc94340bda8 -->
 <!-- source-title: Article XIV-C: Internal Roles, Accountability, and Due-Process Requirements -->
 <!-- source-anchor: #article-xiv-c-internal-roles-accountability-and-due-process-requirements -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -27,8 +27,8 @@
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
 - [স্বচ্ছতা, অংশগ্রহণ এবং প্রবেশগম্য চ্যালেঞ্জ ও পরিষেবা-পথ](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways)
-- [Procedure Integrity, Contestability, and Secondary Review](corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md#ci-16205-procedure-integrity-contestability-and-secondary-review)
-- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal)
+- [Procedure Integrity, Contestability, and Secondary Review](corpus_institutions/ci_15.205_procedure_integrity_contestability_secondary_review.md#ci-15205-procedure-integrity-contestability-and-secondary-review)
+- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal)
 
 </details>
 <br>
@@ -48,6 +48,6 @@
   - কথা বলার অর্থবহ সুযোগ;
   - ক্ষতির ঝুঁকির অনুপাতে সিদ্ধান্তের সময় নির্ধারণ;
   - যেখানে বিচারিক নিষ্পত্তি প্রযোজ্য, সেখানে নিরপেক্ষ সিদ্ধান্ত-গ্রহণ কাঠামো;
-  - আপত্তি বা দ্বিতীয় পর্যালোচনা, বিরোধের ক্রমের সঙ্গে পাঠ করতে হবে · [বিরোধ নিষ্পত্তির ক্রম](core_16.000_forum.md#dispute-sequencing) (16 §4 · ডিফল্ট স্থান ও প্রধান স্বার্থ).
+  - আপত্তি বা দ্বিতীয় পর্যালোচনা, বিরোধের ক্রমের সঙ্গে পাঠ করতে হবে · [বিরোধ নিষ্পত্তির ক্রম](core_15.000_forum.md#dispute-sequencing) (16 §4 · ডিফল্ট স্থান ও প্রধান স্বার্থ).
   
   ফলাফল ঘোষিত কারণ ও 3-A থেকে 3-C অনুযায়ী পর্যালোচনার জন্য যথেষ্ট প্রমাণের সঙ্গে অনুসরণযোগ্য থাকতে হবে।

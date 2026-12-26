@@ -1,5 +1,5 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
 <!-- canonical-section-sha256: 793caf5fe49c103494c7989c0c990d2b33d6dbc528130ecab1879eecbf6188ac -->
 <!-- source-title: 4.1.6 Carry-through to Special Rules and Special Locks -->
 <!-- source-anchor: #416-carry-through-to-special-rules-and-special-locks -->

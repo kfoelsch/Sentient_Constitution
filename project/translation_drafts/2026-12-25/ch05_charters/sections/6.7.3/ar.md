@@ -1,6 +1,6 @@
 <!-- locale: ar -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 1eaf951ef48be27056dee64aac2deb37a5692be322f2ab38b5019922efddad78 -->
+<!-- canonical-section-sha256: af05efbf1acde4d68463dd670a129c32313ff135e8497204da1045bad70e7bc8 -->
 <!-- source-title: 6.7.3 If Events Remove the Last Qualified Substitute -->
 <!-- source-anchor: #673-if-events-remove-the-last-qualified-substitute -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,6 +19,6 @@
 
   - **الحدود القصوى:** 7 أيام للدرجة A، و14 للدرجة B، و30 للدرجة C، و60 للدرجة L (وهي مهل الحل في جدول [§3.6](#36-if-a-system-charter-or-institutional-charter-is-missing)).
 
-  - **طوارئ الدرجة A:** في طوارئ الدرجة A التي تكون فيها حياة أو حقوق جسيمة على المحك، تكون مهلة التحقق الافتراضية 3 أيام، وهي حد الخطوة الوقائية في [17 §5](core_17.000_forum_families_escalation_timeliness_support.md#time-scale-settings)، *مستويات المقاييس الزمنية*.
+  - **طوارئ الدرجة A:** في طوارئ الدرجة A التي تكون فيها حياة أو حقوق جسيمة على المحك، تكون مهلة التحقق الافتراضية 3 أيام، وهي حد الخطوة الوقائية في [17 §5](core_15.000_forum_families_escalation_timeliness_support.md#time-scale-settings)، *مستويات المقاييس الزمنية*.
 
   - **قبل إتمام فحص التأسيس:** لا يجوز للبديل اتخاذ أي إجراء ملزم منفرداً.

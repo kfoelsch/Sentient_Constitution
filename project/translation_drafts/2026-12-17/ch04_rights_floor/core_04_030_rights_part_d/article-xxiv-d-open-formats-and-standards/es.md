@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: 30aaee79b095b24cbd057860d84040a195bccddc41fef8d7cb3a85d30ee36501 -->
-<!-- canonical-section-sha256: b7f81fa4093649afedb1449f73a318b649e120f09691ad4b4ba5bb2f9c4ab0a9 -->
+<!-- canonical-section-sha256: 1214656add031928ceb02b4a24561889a28a36feaf97d0ef1d5a22353ed3e632 -->
 <!-- source-title: Article XXIV-D: Open Formats and Standards -->
 <!-- source-anchor: #article-xxiv-d-open-formats-and-standards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -54,7 +54,7 @@ Este Artículo establece el mínimo exigible de formatos abiertos para los siste
 
   La conveniencia, el ahorro de costos para operadores o la posición dominante no justifican por sí solos un formato cerrado. Un formato cerrado cuyo efecto principal sea impedir la salida o el cambio de proveedor infringe el **Artículo XXIV-C** (*Regla contra el bloqueo de salida*).
 - **Transición de adopción:** Un sistema que ya esté en funcionamiento cuando este subartículo se le aplique por primera vez debe divulgar un plan de migración y cumplir las obligaciones de interoperabilidad, formatos internos y datos públicos en el plazo predeterminado de **un año**.
-  - Quienes adopten la norma pueden fijar, mediante incorporación conforme al [Capítulo Veinticuatro](core_24.000_incorporation.md), un período distinto de Transición de adopción para clases de sistemas, con justificación publicada.
+  - Quienes adopten la norma pueden fijar, mediante incorporación conforme al [Capítulo Veintitrés](core_22.000_incorporation.md), un período distinto de Transición de adopción para clases de sistemas, con justificación publicada.
   - Solo podrá concederse una prórroga por circunstancias atenuantes mediante una justificación documentada, revisable y limitada en el tiempo, conforme a los requisitos aplicables de carga de la justificación.
   - La obligación de salida no está sujeta a la Transición de adopción.
 - **Alcance y límites:**

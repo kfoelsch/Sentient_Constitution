@@ -1,6 +1,6 @@
 <!-- locale: ta -->
 <!-- source-file-sha256: 77b0b809e112e26ceb9f823c89818268b3ef9e450f6a0cca8a246be5fd80e108 -->
-<!-- canonical-section-sha256: e5dc73963a552c0d9399340d2437ac07048716f91a780e3bd5540dbefca72adb -->
+<!-- canonical-section-sha256: d71cbe01fb4beff121e2dc5ca29c728471c59695e34626d0f03b8a9e94a68ff2 -->
 <!-- source-title: 3.6 Dissolution Reformation Lock -->
 <!-- source-anchor: #36-dissolution-reformation-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,7 +13,7 @@
 
 **தூண்டுதல்:** பின்வரும் இருவகை இறுதி ஆணைகளில் ஒன்று தடையை ஏற்படுத்துகிறது.
 
-- [துணைமூலம் 12-C §9 கலைப்பு](subcore_12.030_consequence_orders_dissolution.md#9-dissolution) இன் கீழ் இறுதிக் கலைப்பு ஆணை, **CF-16.445 §6** (*செயல்திறன் வரம்புகளும் எச்சரிக்கைகளும்*) கீழ் கலைப்பு அல்லது பிரிப்பின் வரம்பைக் கடந்த மன்றத்தின் முடிப்பாணையும் உட்பட; அல்லது
+- [துணைமூலம் 12-C §9 கலைப்பு](subcore_12.030_consequence_orders_dissolution.md#9-dissolution) இன் கீழ் இறுதிக் கலைப்பு ஆணை, **CF-15.445 §6** (*செயல்திறன் வரம்புகளும் எச்சரிக்கைகளும்*) கீழ் கலைப்பு அல்லது பிரிப்பின் வரம்பைக் கடந்த மன்றத்தின் முடிப்பாணையும் உட்பட; அல்லது
 - [துணைமூலம் 12-C §11 விளைவு ஆணைகளின் கீழ் அமைப்புகள்](subcore_12.030_consequence_orders_dissolution.md#11-systems-under-consequence-orders) இன் கீழ் அமைப்பை ஓய்வுபடுத்தும் ஆணை.
 
 **தடை யாரைப் பற்றியது:**

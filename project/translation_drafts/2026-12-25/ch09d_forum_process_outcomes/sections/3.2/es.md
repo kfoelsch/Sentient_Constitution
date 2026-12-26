@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: 3a256a1039d7152d7e9a5b13341424b4338407bf67b32913c839dfc6b5ac737f -->
-<!-- canonical-section-sha256: 03e0fc8f5a8e3748634bd3b73b936fa2ff44e81d293afdd4b2ebb3ef1fde2c03 -->
+<!-- canonical-section-sha256: 5fe1d164133aec4597fc796d94b7beabd5fa5dc5e71fd5aa5dd962e4d7181c3a -->
 <!-- source-title: 3.2 Forum Roles and Sequence -->
 <!-- source-anchor: #32-forum-roles-and-sequence -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -14,7 +14,7 @@
 La secuencia de supervisión de [Subnúcleo 8-D §3.2 Secuencia de supervisión](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) y [Subnúcleo 8-D §3.1 Supervisión del foro y funciones de los componentes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) se aplica con los cambios expuestos íntegramente en [Subnúcleo 9-C §4 Funciones y secuencia del foro](subcore_09.030_institutional_certification_seats_sequence_readiness.md#4-forum-roles-and-sequence). Sus garantías son:
 
 - **Quién dirige y quién es parte:**
-  - **Integridad dirige:** un Foro de Integridad dirige cada ciclo de certificación, salvo que el capítulo dieciséis asigne otra dirección lícita para el interés principal. El foro director nunca ocupa el puesto de registro en el mismo acto.
+  - **Integridad dirige:** un Foro de Integridad dirige cada ciclo de certificación, salvo que el capítulo quince asigne otra dirección lícita para el interés principal. El foro director nunca ocupa el puesto de registro en el mismo acto.
   - **La institución siempre es parte:** es parte necesaria de su propia certificación y los Foros Institucionales tienen autoridad sobre los componentes relativos a su mandato, alcance, clase, deberes y conducta respecto del Piso de Derechos.
 - **Sistemas y voces:**
   - **Los sistemas se remiten, no se deciden:** una cuestión de componente que pertenezca a un sistema se decide en su propio ciclo de certificación, nunca en el de la institución.

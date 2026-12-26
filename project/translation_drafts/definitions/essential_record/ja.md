@@ -4,7 +4,7 @@
 
 #### Def.A2.4 必須記録
 
-**追跡情報:** 所管は[第十六章 §5.7 フォーラム事件記録の保存](../core_16.000_forum.md#57-keeping-forum-case-records)（16.000 §5.7）および[第二十四章 §3.2 保管連鎖](../core_24.000_incorporation.md#32-custody-chain)。[サブコア17-D §4 保存区分と物理バックアップ](../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)と併せて読む。
+**追跡情報:** 所管は[第十五章 §5.7 フォーラム事件記録の保存](../core_15.000_forum.md#57-keeping-forum-case-records)（15.000 §5.7）および[第二十三章 §3.2 保管連鎖](../core_22.000_incorporation.md#32-custody-chain)。[サブコア16-D §4 保存区分と物理バックアップ](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)と併せて読む。
 
 併せて読む:
 - [憲法図書館](forums_and_routing.md#defa22-constitutional-library)、
@@ -15,9 +15,9 @@
 *平易に言えば、必須記録は、採択記録や保管記録を含め、憲法秩序を再構築するために不可欠な情報を保存する。その物理的バックアップは複数の地域に保管され、単一の災害、押収、または掌握によって消去されない。*
 
 - **これは何か**
-  - **対象:** [サブコア17-D §4 保存区分と物理バックアップ](../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)に列挙されるとおり、失われれば憲法秩序が修復できない、非定例の[フォーラム事件記録](forums_and_routing.md#defa25-forum-case-record)の項目、または[憲法図書館](forums_and_routing.md#defa22-constitutional-library)もしくは[憲法アーカイブ](forums_and_routing.md#defa21-constitutional-archive)の台帳・索引。
+  - **対象:** [サブコア16-D §4 保存区分と物理バックアップ](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)に列挙されるとおり、失われれば憲法秩序が修復できない、非定例の[フォーラム事件記録](forums_and_routing.md#defa25-forum-case-record)の項目、または[憲法図書館](forums_and_routing.md#defa22-constitutional-library)もしくは[憲法アーカイブ](forums_and_routing.md#defa21-constitutional-archive)の台帳・索引。
     - すべての[憲法衝突記録](interpretation_and_compliance.md#defi-i3-constitutional-collision-record)も必須記録である。
-    - 採択連鎖における採択記録、および[第二十四章 §3.2 保管連鎖](../core_24.000_incorporation.md#32-custody-chain)が求める保管記録も必須記録である。
+    - 採択連鎖における採択記録、および[第二十三章 §3.2 保管連鎖](../core_22.000_incorporation.md#32-custody-chain)が求める保管記録も必須記録である。
     - いずれかの軸でスロット5以上にある[常設記録](standing.md#defa312-standing-record)も必須記録である（[サブコア10-B §8.5 物理バックアップと認証済み写し](../subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)）。物理バックアップは異なる地域の少なくとも三つの別個の場所に保管し、単一の災害、押収、法的命令、または掌握が全ての写しに及ばないようにする。
     - 各[主要影響者](governance_architecture.md#defa-s47-major-influencer)の記録も必須記録である（[サブコア7-I §7.2 主要影響者記録](../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record)）。
     - [第XXVI-D条](../core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers)（*例外的権限に関する行為記録*）に基づく例外的権限の各行為記録も必須記録である。

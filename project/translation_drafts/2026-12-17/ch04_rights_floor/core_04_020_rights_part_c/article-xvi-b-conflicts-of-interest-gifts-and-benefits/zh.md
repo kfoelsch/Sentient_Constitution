@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">痕迹</span></strong></summary>
 
-- [§19.1.2](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) · [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries)
+- [§19.1.2](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) · [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [19-E §3](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries)
 </details>
 
 <br>
@@ -31,4 +31,4 @@
 - 机构须公布按实质利害调整的离职后规则。与经手事项有关的职位或利益须待冷却期结束或独立席位以公布决定批准后接受。
 - 默认自最后参与起五年。可延长，只有实质利害较低时可缩短并公布理由。离开公共主要角色者，自离开日起五年内不得在C级以上私人机构担任有薪或无薪主要角色，即使未处理其事项。两期并用时取较长者，后一期间不得缩短。 [2 §17.9](core_02.050_governance_incentive_application.md#179-private-primary-roles)
 
-依18 §10.2议会成员作为报酬须持有的公共债券，在公共财政事项上不构成冲突。其他政府债务持有适用本款。 [18 §10.2](core_18.000_assemblies.md#102-the-bond-part)
+依18 §10.2议会成员作为报酬须持有的公共债券，在公共财政事项上不构成冲突。其他政府债务持有适用本款。 [18 §10.2](core_16.000_assemblies.md#102-the-bond-part)

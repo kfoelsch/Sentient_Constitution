@@ -5,7 +5,7 @@ Status: Rascunho assistido por IA, ainda não revisado nem integrado. Fonte ingl
 <details>
 <summary>Rastreabilidade</summary>
 
-- Responsável canônico: [Capítulo Dezessete §5 Resolução Oportuna, Níveis de Materialidade e Disciplina contra Atrasos](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
+- Responsável canônico: [Capítulo Dezesseis §5 Resolução Oportuna, Níveis de Materialidade e Disciplina contra Atrasos](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
 - Componente do agrupamento: nenhum.
 - Ler junto com:
   - [Prazo do Nível](timing_and_urgency.md#defc-i41-tier-window); e
@@ -25,7 +25,7 @@ Status: Rascunho assistido por IA, ainda não revisado nem integrado. Fonte ingl
     - revisão de uma medida em vigor, recebimento e notificação, quando o texto responsável indicar o prazo; ou
     - deveres de registro que exijam um Registro de Ato “no momento do ato”. Esses seguem [Capítulo Dois §15.4 Documentação no Momento da Ação](../core_02.040_stewardship_capacity_principles.md#154-document-at-action) como padrão de projeto para registros, e não como duração. Esses assuntos pertencem às suas próprias regras.
   - **Dependências:** nenhuma.
-  - Os níveis, prazos e a disciplina contra atrasos estão em [Capítulo Dezessete §5 Resolução Oportuna, Níveis de Materialidade e Disciplina contra Atrasos](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). Esta entrada define apenas o significado no Capítulo Três.
+  - Os níveis, prazos e a disciplina contra atrasos estão em [Capítulo Dezesseis §5 Resolução Oportuna, Níveis de Materialidade e Disciplina contra Atrasos](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). Esta entrada define apenas o significado no Capítulo Três.
 
 <a id="promptly-a"></a>
 - **Como medir e avaliar**

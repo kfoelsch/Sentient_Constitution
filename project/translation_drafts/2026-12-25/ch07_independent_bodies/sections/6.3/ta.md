@@ -1,6 +1,6 @@
 <!-- locale: ta -->
 <!-- source-file-sha256: 9afd6b9242c04da1b47bbc495a89a8182bc279127cc66e6f36f213d09c10ed8d -->
-<!-- canonical-section-sha256: 7220368544a367a3fb7d85066f51511d9185d3effd75543a0925c2ebe80b606d -->
+<!-- canonical-section-sha256: 0f88ed46742ff64c4470c8b143a417e82952a408017989ecdab3ab716c8b3dc4 -->
 <!-- source-title: 6.3 Open Work and Corrections -->
 <!-- source-anchor: #63-open-work-and-corrections -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -9,7 +9,7 @@
 
 *எளிய சொற்களில்: அமைப்பு பணியின் அடிப்படையை வெளியிடுகிறது, பழைய பதிப்பைக் காணவைத்து தவறுகளை வெளிப்படையாகத் திருத்துகிறது, ஆண்டுதோறும் கடந்த பணி எவ்வளவு சரியாக இருந்தது எனக் காட்டுகிறது.*
 
-பிறர் சுயாதீன அமைப்பின் பணியைச் சரிபார்க்கலாம், அதன் தவறுகள் வெளிப்படையாகத் திருத்தப்படுகின்றன, [Subcore 20-A §3.2 Public Institutions: Open Basis, Public Reply, and Track Record](subcore_20.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record) இன் பொது நிறுவனக் குறைந்தபட்ச விதிப்படி.
+பிறர் சுயாதீன அமைப்பின் பணியைச் சரிபார்க்கலாம், அதன் தவறுகள் வெளிப்படையாகத் திருத்தப்படுகின்றன, [Subcore 18-A §3.2 Public Institutions: Open Basis, Public Reply, and Track Record](subcore_19.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record) இன் பொது நிறுவனக் குறைந்தபட்ச விதிப்படி.
 
 - **அடிப்படை, பதில், பணிவரலாறு:**
   - **அடிப்படையுடன் வெளியீடு:** ஒவ்வொரு விளைவு, கண்டறிதல், மதிப்பீடு அல்லது வெளியீடும் அதன் சான்றுகள், தரவு, முறைகள், ஊகங்கள், நிச்சயமின்மை ஆகியவற்றுடன் [§6.1 தகவல் கையாளுதலும் தனியுரிமையும்](#61-information-handling-and-privacy) படி வெளியிடப்படுகிறது. பொதுவில் வெளியிட முடியாதவற்றுக்கு [§6.1 தகவல் கையாளுதலும் தனியுரிமையும்](#61-information-handling-and-privacy) இன் *வெளியிடப்படாவிட்டாலும் சரிபார்க்கத்தக்கது* பொருந்தும்.

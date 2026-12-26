@@ -16,7 +16,7 @@
   - [§6 Niềm tin](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
   - [§7.1 Kỷ luật giới hạn](core_02.000_values_principles.md#71-limitation-discipline), and
   - [§12.1.5](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
-- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)(*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (16.000 §5.1)(*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -44,7 +44,7 @@ Mọi sử dụng vũ lực tuân theo XXVI-A và mọi công cụ tự chủ th
 
 Mỗi tổ chức liên quan phải công bố quy trình ứng phó được phê duyệt độc lập trước khi cần dùng. Quy trình phải nêu sự kiện đủ để mở điều tra, biện pháp được phép và người phê duyệt từng biện pháp, thời hạn và lúc kết thúc, cách thông báo và khiếu nại của đối tượng, và cách khôi phục quyền truy cập, vị thế, hồ sơ của chủ thể được minh oan. Các giới hạn phải công khai. Bí mật có thể che phương pháp cụ thể và hoạt động đang diễn ra, nhưng không được che quy tắc ràng buộc.
 
-- Không tùy tiện ngoài quy tắc. Biện pháp không được quy trình cho phép chỉ có thể dùng như biện pháp khẩn cấp theo [Chương Sáu §8 và Chương Mười Bảy §5.1](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) Biện pháp phải ở mức tối thiểu cần thiết, có thể đảo ngược khi khả thi, được ghi ngay và xem xét độc lập. Nó tự chấm dứt nếu không được phê duyệt độc lập.
+- Không tùy tiện ngoài quy tắc. Biện pháp không được quy trình cho phép chỉ có thể dùng như biện pháp khẩn cấp theo [Chương Sáu §8 và Chương Mười sáu §5.1](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) Biện pháp phải ở mức tối thiểu cần thiết, có thể đảo ngược khi khả thi, được ghi ngay và xem xét độc lập. Nó tự chấm dứt nếu không được phê duyệt độc lập.
 
 - Khẩn cấp không viết lại quy tắc. Thay đổi quy trình cần cùng sự phê duyệt độc lập và chỉ có hiệu lực về sau.
 

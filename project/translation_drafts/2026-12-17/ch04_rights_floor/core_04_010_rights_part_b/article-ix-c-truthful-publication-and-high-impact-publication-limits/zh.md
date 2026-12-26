@@ -1,6 +1,6 @@
 <!-- locale: zh -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: d5cfde52f38b965dcc8b763d05e7907dd09dc92eaa504c60d3e7956205a5f41f -->
+<!-- canonical-section-sha256: 5946325f28bfe1fecc1469f28735cf75faa39d371f16851b54c48cccf11ebbc9 -->
 <!-- source-title: Article IX-C: Truthful Publication and High-Impact Publication Limits -->
 <!-- source-anchor: #article-ix-c-truthful-publication-and-high-impact-publication-limits -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,7 +34,7 @@
   - 发布必须符合**第三章**的*[善意](definitions/truth_and_publication.md#defa-i4-good-faith)*要求。
   - 可明确识别个人身份的**肖像**——包括声音及有可信依据归属于本人的合成描绘——仍受**第四章第IX-A条**（*肖像与声誉的自我所有权*）所定原则及该条中的**事实报道**例外约束。
   - 行使此自由时必须维护认识论完整性，包括准确呈现不确定性、局限性和语境。
-  - 必须符合已采纳的实施文本中的透明度与完整性要求；这些要求依照[第二十四章](core_24.000_incorporation.md)纳入适用。
+  - 必须符合已采纳的实施文本中的透明度与完整性要求；这些要求依照[第二十三章](core_22.000_incorporation.md)纳入适用。
   - 感知者可以分享观察、证据及善意解读，但不得将推断出的内在状态说成事实。
 - **限制（关联规则组）：** 超出此自由范围的发布受以下规定约束 [发布与高影响传播](definitions/truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · 真相与认识完整性).
   - 真实性与鲁莽行事；

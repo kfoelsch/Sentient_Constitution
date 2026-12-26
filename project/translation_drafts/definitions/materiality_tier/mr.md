@@ -5,7 +5,7 @@
 <details>
 <summary><strong>अनुसरण</strong></summary>
 
-- अधिकृत मालक: [अध्याय सतरा §5 वेळेवर निवारण, महत्त्वता स्तर आणि विलंबविरोधी शिस्त](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5); आकडे [सबकोर 17-B §3 टप्पा लक्ष्ये आणि बाह्य मर्यादा](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) येथे आहेत.
+- अधिकृत मालक: [अध्याय सोळा §5 वेळेवर निवारण, महत्त्वता स्तर आणि विलंबविरोधी शिस्त](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5); आकडे [सबकोर 16-B §3 टप्पा लक्ष्ये आणि बाह्य मर्यादा](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) येथे आहेत.
 - समूह घटक: नाही.
 - यांसह वाचा:
   - [महत्त्वता](materiality_and_scrutiny.md#defo-s16-materiality),
@@ -25,10 +25,10 @@
     - **बचाव ठरत नाही:** प्रमाणन विषयाचा स्तर अनुमानतः त्याच्या वर्गाशी जुळतो.
   - **व्याप्तीबाहेर:**
     - स्वतःचे स्वतंत्र स्थान असलेला System किंवा Institution वर्ग; किंवा
-    - प्रत्येक स्तरासाठीची आकडेवारी, जी [सबकोर 17-B §3 टप्पा लक्ष्ये आणि बाह्य मर्यादा](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) सांगते —
+    - प्रत्येक स्तरासाठीची आकडेवारी, जी [सबकोर 16-B §3 टप्पा लक्ष्ये आणि बाह्य मर्यादा](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) सांगते —
     हे या नोंदीऐवजी त्यांच्या स्वतंत्र व्याख्यांखाली येतात.
   - **अवलंबून:** [महत्त्वता](materiality_and_scrutiny.md#defo-s16-materiality).
-  - स्तर [अध्याय सतरा §5 वेळेवर निवारण, महत्त्वता स्तर आणि विलंबविरोधी शिस्त](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) येथे नमूद आहेत; ही नोंद केवळ अध्याय तीनमधील अर्थ देते.
+  - स्तर [अध्याय सोळा §5 वेळेवर निवारण, महत्त्वता स्तर आणि विलंबविरोधी शिस्त](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) येथे नमूद आहेत; ही नोंद केवळ अध्याय तीनमधील अर्थ देते.
 <a id="materiality-tier-a"></a>
 - **मापन आणि मूल्यांकन**
   - **प्राथमिक मापन:** [सातत्य मापन परिवार](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *sentients आणि प्रणाली पर्यावरणीयदृष्ट्या, विश्वासार्हपणे आणि अपयशाच्या वेळीही टिकू शकतात का?*

@@ -11,7 +11,7 @@
 <summary><strong>অনুসরণ</strong></summary>
 
 - Upstream: Principles: [§7.1 সীমাবদ্ধতার শৃঙ্খলা](core_02.000_values_principles.md#71-limitation-discipline) and [§12.1.3 আনুপাতিকতা](core_02.020_interaction_interpretation.md#1213-proportionality).
-- Read with: [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIX-B** (*Restriction Floors*), and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIX-B** (*Restriction Floors*), and **Chapter Sixteen §5.1** (*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -36,6 +36,6 @@
 
 - **যোগ্যতা সীমান্ত নয়:** XXVIII-এর মর্যাদা, দক্ষতার বাধা, ছাড়পত্র ও লক শর্তাধীন পথে প্রবেশ নিয়ন্ত্রণ করে। যাচাইকৃত ঝুঁকিতে অধ্যায় বারো §4.1-এর সীমায় নির্দিষ্ট স্থান, নেটওয়ার্ক বা সত্তা থেকে পৃথক করা যায়। কোনো রেকর্ড, প্রভাব, লক বা পৃথকীকরণ একাই চলাচল, অভিবাসন, আশ্রয়, বহনযোগ্যতা, প্রস্থান বা রাষ্ট্রহীন না হওয়ার অধিকার সীমিত করে না। পৃথকীকরণ সাধারণ নির্বাসন, আশ্রয় অস্বীকার, রাষ্ট্রহীনতা, বন্দিত্ব বা ব্যবস্থাগত আটকে রাখা হবে না, এবং ব্যক্তিভিত্তিক বিচার প্রতিস্থাপন করবে না। লক একা কারাবাস বা আটক অনুমোদন করে না। অধ্যায় বারো §3.2 ও এই অনুচ্ছেদের পৃথক শর্ত মানলে দুটো পাশাপাশি চলতে পারে। [পৃথকীকরণের সীমা](core_12.000_violation_consequences.md#415-separation-limits) · [সাধারণ যোগ্যতা লক](core_12.000_violation_consequences.md#32-prevention--general-standing-locks)
 
-- **জরুরি সীমা:** অধ্যায় সতেরো §5.1 অনুযায়ী সময়সীমা, ব্যক্তিগত ভিত্তি, আনুপাতিক পর্যালোচনা ও পুনরুদ্ধার প্রয়োজন। সীমান্ত নিরাপত্তা বা সক্ষমতার সাধারণ দাবি স্থায়ী সীমার যথেষ্ট কারণ নয়। স্বাধীনভাবে প্রমাণিত ও নথিভুক্ত প্রয়োজনীয়তা ও আনুপাতিকতায় তা টিকতে পারে।
+- **জরুরি সীমা:** অধ্যায় ষোলো §5.1 অনুযায়ী সময়সীমা, ব্যক্তিগত ভিত্তি, আনুপাতিক পর্যালোচনা ও পুনরুদ্ধার প্রয়োজন। সীমান্ত নিরাপত্তা বা সক্ষমতার সাধারণ দাবি স্থায়ী সীমার যথেষ্ট কারণ নয়। স্বাধীনভাবে প্রমাণিত ও নথিভুক্ত প্রয়োজনীয়তা ও আনুপাতিকতায় তা টিকতে পারে।
 
 - **পরোক্ষ প্রত্যাখ্যান নিষিদ্ধ:** প্রশাসনিক ও বরাদ্দের ব্যবস্থাকে প্রকৃত প্রভাবে বিচার করতে হবে। আবেদনকারীকে ক্লান্ত করার বিলম্ব, সত্তা-বর্জন না করার নীতি ভেঙে সনদভিত্তিক বর্জন এবং অসম সেবায় পাঠানো অগ্রহণযোগ্য। [সচেতন সত্তাকে বাদ না দেওয়া](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)

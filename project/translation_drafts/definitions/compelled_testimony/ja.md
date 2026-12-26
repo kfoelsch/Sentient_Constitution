@@ -4,7 +4,7 @@
 
 **トレース**
 - 権利の基礎：[**第XI-D条**](../core_04.020_rights_part_c.md#article-xi-d-right-of-silence)（*沈黙の権利*）および[**第XVIII-D条**](../core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts)（*事実を提供する義務*）。
-- 後続適用：[サブコア12-A §3.4 偽証の当事者適格ロック](../subcore_12.010_special_locks.md#34-perjury-standing-lock)、[CF-16.420](../corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways)（*上訴、二次審査および救済手段の尽くし方*）。
+- 後続適用：[サブコア12-A §3.4 偽証の当事者適格ロック](../subcore_12.010_special_locks.md#34-perjury-standing-lock)、[CF-15.420](../corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways)（*上訴、二次審査および救済手段の尽くし方*）。
 - [適正手続](accountability_and_redress.md#defa-s17-due-process)、[表現](agency_consent_expression.md#defp42-expression)、[商業上の遵守](collective_choice_and_association.md#defp-s24-commercial-compliance)と併せて読む。
 
 *平易に言えば、これは意識ある存在が自ら選んで述べるのではなく、述べるよう強制される証言や回答である。信念ではなく事実に関するため、強制された言論ではない。事実を提供する義務が認める場合に限り、沈黙の権利の保護を伴ってのみ要求できる。*

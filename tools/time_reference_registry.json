@@ -40,11 +40,11 @@
   "fixed_periods": [
     {
       "name": "handover payment window",
-      "owner": "Subcore 20-G §7"
+      "owner": "Subcore 19-G §7"
     },
     {
       "name": "funding cycle",
-      "owner": "Chapter Twenty §8"
+      "owner": "Chapter Nineteen §8"
     },
     {
       "name": "watch period",
@@ -60,15 +60,15 @@
     },
     {
       "name": "cooling-off period",
-      "owner": "Article XVI-B and CI-20.205 §2"
+      "owner": "Article XVI-B and CI-19.205 §2"
     },
     {
       "name": "half-life",
-      "owner": "Chapter Seventeen §3.1"
+      "owner": "Chapter Sixteen §3.1"
     },
     {
       "name": "currentness cutoff",
-      "owner": "Chapter Seventeen §3.1"
+      "owner": "Chapter Sixteen §3.1"
     },
     {
       "name": "exclusivity term",
@@ -84,7 +84,7 @@
     },
     {
       "name": "confirmation period",
-      "owner": "Subcore 20-C §7.2"
+      "owner": "Subcore 19-C §7.2"
     },
     {
       "name": "creation counting period",
@@ -92,11 +92,11 @@
     },
     {
       "name": "check-answer window",
-      "owner": "Chapter Nineteen §3.1"
+      "owner": "Chapter Eighteen §3.1"
     },
     {
       "name": "lowering notice period",
-      "owner": "Chapter Nineteen §3.4"
+      "owner": "Chapter Eighteen §3.4"
     },
     {
       "name": "suspension escalation point",
@@ -104,7 +104,7 @@
     },
     {
       "name": "root-cause review period",
-      "owner": "Subcore 19-B §5"
+      "owner": "Subcore 18-B §5"
     },
     {
       "name": "Adoption Charter review interval",
@@ -160,31 +160,31 @@
     },
     {
       "name": "assembly term",
-      "owner": "CI-20.205 §8"
+      "owner": "CI-19.205 §8"
     },
     {
       "name": "tax-break lapse period",
-      "owner": "Subcore 18-A §4.4"
+      "owner": "Subcore 17-A §4.4"
     },
     {
       "name": "payable-credit period",
-      "owner": "Subcore 18-A §4.5"
+      "owner": "Subcore 17-A §4.5"
     },
     {
       "name": "amnesty interval",
-      "owner": "Subcore 18-A §5.2"
+      "owner": "Subcore 17-A §5.2"
     },
     {
       "name": "reassessment period",
-      "owner": "Subcore 18-A §7.4"
+      "owner": "Subcore 17-A §7.4"
     },
     {
       "name": "tax notice period",
-      "owner": "Subcore 18-A §8"
+      "owner": "Subcore 17-A §8"
     },
     {
       "name": "bond lock period",
-      "owner": "Chapter Eighteen §10.2"
+      "owner": "Chapter Seventeen §10.2"
     },
     {
       "name": "seat choice period",
@@ -292,15 +292,15 @@
     },
     {
       "name": "covert-power term",
-      "owner": "Subcore 19-F §11"
+      "owner": "Subcore 18-F §11"
     },
     {
       "name": "emergency reserve minimum",
-      "owner": "Chapter Eighteen §8.6"
+      "owner": "Chapter Seventeen §8.6"
     },
     {
       "name": "deployment confirmation window",
-      "owner": "Subcore 19-G §4.2"
+      "owner": "Subcore 18-G §4.2"
     },
     {
       "name": "upkeep notice period",
@@ -312,11 +312,11 @@
     },
     {
       "name": "case-opening period",
-      "owner": "Chapter Seventeen §5.5"
+      "owner": "Chapter Sixteen §5.5"
     },
     {
       "name": "evidence-keeping period",
-      "owner": "Chapter Seventeen §5.5"
+      "owner": "Chapter Sixteen §5.5"
     },
     {
       "name": "survey identity period",

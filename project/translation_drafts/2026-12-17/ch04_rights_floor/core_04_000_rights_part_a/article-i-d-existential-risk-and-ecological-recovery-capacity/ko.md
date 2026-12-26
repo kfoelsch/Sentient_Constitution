@@ -11,7 +11,7 @@
 
 - 상류: 원칙: 제2장 [§4 안전](core_02.000_values_principles.md#4-safety-harm-constraint), [§13.1 핵심 교환 원칙](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), [§12 체계 평가 요건](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement).
 - 함께 읽기: [안전(제약)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), [진실(헌법 제약)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint), [환경 전제](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions), [생태 회복 능력](definitions/ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity), [세대 간 책임](definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility), [존재 위험](definitions/safety_resilience_emergency.md#defc-s63-existential-risk).
-- 하류: **제17장 §5.1** (*비상 조치와 계속 부담*) — 존재 위험이나 비상 틀이 호출되는 곳의 구실 금지와 시한 있는 검토 규율.
+- 하류: **제16장 §5.1** (*비상 조치와 계속 부담*) — 존재 위험이나 비상 틀이 호출되는 곳의 구실 금지와 시한 있는 검토 규율.
 
 </details>
 
@@ -51,7 +51,7 @@
   - 감시는 해가 비가역적이 되기 전에 경로를 끊을 수 있을 만큼 일찍 인과 경로를 탐지해야 하며, 명시된 행위자가 이를 중단할 권한과 실질 능력을 모두 보유해야 한다.
   부담은 계속된다. 새로운 중대한 증거, 확대, 위험에 비례하는 간격에 다시 충족해야 한다. 충족하지 못하면 활동은 비준수이며 결과는 [비준수 판정, 위반 판정 및 적격](subcore_03.020_definition_integrity.md#5-non-compliance-findings-violation-findings-and-standing)를 따른다. 이 조항의 인가, 계속, 확대 결정은 각각 [실질적으로 구속하는 행위](definitions/governance_architecture.md#defa-s33-materially-binding-act)다. 그 [행위 기록](definitions/governance_architecture.md#defa-s34-materially-binding-act-record)는 행위자의 입증과 검토자의 평가를 연결하고 불확실성, 가정, 증거의 한계, 이견, 중대한 공백을 공개해야 한다.
 - 현재 이익의 한계: 현재 이익은 미래의 감각 있는 존재, 생태 회복에 중요한 시스템, 생명을 지탱하는 생태 조건을 문명 규모 또는 생존에 치명적인 해에 불균형하게 노출하는 것을 정당화하지 않는다. 어떤 규모의 자연 생태계도 [생태 회복 능력](definitions/ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity)의 비가역적 상실에 노출해서는 안 된다.
-- 명시된 조치: 인가, 계속 또는 확대를 구하는 자는 [채택 문서](core_22.000_amendment_ratification.md#122-adoption-document) 또는 채택 범위에 편입된 시행 문서에 구체적인 감축, 상한 또는 중단 조치를 명시해야 한다. [환경 전제 조건](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions)의 요인인 기후 시스템 피해도 포함한다. 조치는 위험의 규모에 맞아야 한다.
+- 명시된 조치: 인가, 계속 또는 확대를 구하는 자는 [채택 문서](core_20.000_amendment_ratification.md#122-adoption-document) 또는 채택 범위에 편입된 시행 문서에 구체적인 감축, 상한 또는 중단 조치를 명시해야 한다. [환경 전제 조건](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions)의 요인인 기후 시스템 피해도 포함한다. 조치는 위험의 규모에 맞아야 한다.
   - 이 조항은 수치 목표를 정하지 않는다.
   - 제I-B조는 발자국 측정 규칙이며 그 자체로 감축을 요구하지 않는다.
   - 믿을 만한 위험 경로가 열린 채 이런 조치 없이 계속하면 비준수다.
@@ -66,7 +66,7 @@
     - 그 몫을 발생원 사이에 공정하게 배분하되 감각 있는 존재의 생존에 필요한 것을 우선해야 한다.
     - 날짜가 정해진 단계를 마련하고 매년 총량을 보고하며 증거가 요구하면 강화해야 한다.
   - 한계의 사용
-    - 한계는 피해세, 직접 규칙, 허가 시장 또는 그 조합으로 시행한다. 허가 시장은 [환경 허가 시장](subcore_18.010_taxation.md#47-environmental-permit-markets)의 보호 조치를 충족해야 한다.
+    - 한계는 피해세, 직접 규칙, 허가 시장 또는 그 조합으로 시행한다. 허가 시장은 [환경 허가 시장](subcore_17.010_taxation.md#47-environmental-permit-markets)의 보호 조치를 충족해야 한다.
     - 해악 허가가 아님. 한계 안에 있어도 헌법이나 의회 규칙이 금지한 해악이 합법화되지는 않는다.
     - 여기에는 수치가 없다. 이 조항은 한계를 요구하되 증거에 따라 양을 정할 수 있도록 수치를 정하지 않는다.
   - 다른 누적 위험. 여러 발생원이 더해져 존재 위험에 이르는 신뢰할 만한 인과 경로를 만드는 다른 위험에도 같은 규칙을 적용한다.

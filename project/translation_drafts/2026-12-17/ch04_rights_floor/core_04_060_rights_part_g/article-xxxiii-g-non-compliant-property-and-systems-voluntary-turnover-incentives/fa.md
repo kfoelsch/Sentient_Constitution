@@ -1,6 +1,6 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 8107d879e454c9a6626b47dab274e0c04454026281bb43e46ced0b9c65d0da02 -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
+<!-- canonical-section-sha256: 2f794a79d4997b966e0697655d19b4e5284a7440bad4db5d6b31d108e933c945 -->
 <!-- source-title: Article XXXIII-G: Non-Compliant Property and Systems; Voluntary Turnover Incentives -->
 <!-- source-anchor: #article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -41,8 +41,8 @@
 هرگونه محروم‌سازی یا برنامهٔ تشویقی در محدودهٔ گذارِ پذیرش باید این شرایط را برآورده کند:
 
 - اصلِ محدودیتِ کم‌محدودیت‌تر، زمان‌مند و قابل بازبینی، با ضرورت و تناسبِ قابل اثبات؛
-- ابلاغ اطلاعیه و دلایل هم‌زمان با اقدام، یا در صورت ضرورت دقیقِ تعویق، بازگرداندن آن‌ها در مهلت استردادِ امکان اعتراض (فصل 17 §5)، همراه با راه عملی برای اعتراض؛
-- تضمین‌هایی برای جلوگیری از اجرای تبعیض‌آمیز، بهانه‌جویانه یا گزینشی طبق مواد VI-C و V-B و انصاف ماهوی. · [محدودیت کمینه، زمان‌دار و قابل بازبینی](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) · [17 §5 حل به‌موقع](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) · [انصاف ماهوی](definitions/community_and_fairness.md#defp-s35-substantive-fairness)
+- ابلاغ اطلاعیه و دلایل هم‌زمان با اقدام، یا در صورت ضرورت دقیقِ تعویق، بازگرداندن آن‌ها در مهلت استردادِ امکان اعتراض (فصل 16 §5)، همراه با راه عملی برای اعتراض؛
+- تضمین‌هایی برای جلوگیری از اجرای تبعیض‌آمیز، بهانه‌جویانه یا گزینشی طبق مواد VI-C و V-B و انصاف ماهوی. · [محدودیت کمینه، زمان‌دار و قابل بازبینی](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) · [17 §5 حل به‌موقع](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) · [انصاف ماهوی](definitions/community_and_fairness.md#defp-s35-substantive-fairness)
 
 اگر اثر اصلی محرومیت یا محدودیت از اصلاح، جبران، حفظ یا حفاظت پیش‌نگر فراتر رود، مادهٔ XXIX-B (*کف‌های محدودیت*) اعمال می‌شود.
 

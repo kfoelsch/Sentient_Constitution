@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: ebd0ab50089fe75ba7c268ffa29346d38465ad58d94bd38c067ce507b6250745 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: eeba55143466ee12a5dccfb9e55b59e98e416f59568c8187cd532f03f77d4e8f -->
 <!-- source-title: 8. Obstruction of Accountability: Criteria Interaction -->
 <!-- source-anchor: #8-obstruction-of-accountability-criteria-interaction -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -96,7 +96,7 @@ Deux autres chapitres conservent leurs fonctions :
 Cette section **ne** :
 - transforme tout constat d’entrave en affaire d’examen des fautes anticonstitutionnelles ;
 - assimile l’entrave à la mise en cause à l’ACMD ; ni
-- déplace la mesure de qualité pour agir, les verrous ordinaires ou la supervision du forum du Sous-noyau 10-D, du chapitre douze ou du chapitre seize.
+- déplace la mesure de qualité pour agir, les verrous ordinaires ou la supervision du forum du Sous-noyau 10-D, du chapitre douze ou du chapitre quinze.
 
 Il oriente l’évaluation du schéma général vers les critères ACMD et les garanties procédurales existantes de ce fichier.
 
@@ -106,4 +106,4 @@ Il oriente l’évaluation du schéma général vers les critères ACMD et les g
 
 **Fichier précédent :** [core_14.000_misconduct_designation.md](core_14.000_misconduct_designation.md)
 
-**Fichier suivant :** [core_16.000_forum.md](core_16.000_forum.md)
+**Fichier suivant :** [core_15.000_forum.md](core_15.000_forum.md)

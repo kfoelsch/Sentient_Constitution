@@ -1,6 +1,6 @@
 <!-- locale: ur -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 232b7ca4d1afea00067bc09d43ba4806e55cad62726a8f9f992fbdfdb0082717 -->
+<!-- canonical-section-sha256: 584786a719f7dc30eeee5205240485c1031e3cdfb92135ba60834f2095681537 -->
 <!-- source-title: CHAPTER FOURTEEN: ANTI-CONSTITUTIONAL MISCONDUCT DESIGNATION -->
 <!-- source-anchor: #chapter-fourteen-anti-constitutional-misconduct-designation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,12 +13,12 @@
 >
 > - **آئینی ذمہ داری (ذیلی متن 14-A کے ساتھ):** خلاف ورزی کے محور کے درجے 7، 8 یا 9 کے نتائج کا حتمی ACMD۔ باب چہاردہم ACMD کے فیصلہ جاتی نمونے کا ذمہ دار ہے اور ذیلی متن 14-A نام زد نمونوں کو کوئی معیار بڑھائے بغیر اس میں بھیجتا ہے۔
 > - **پیمائش کی حد:** متحد متناسب LEQU پیمانے پر اثر کا عددی درجہ صرف باب دہم مقرر کرتا ہے۔ یہ باب اس پیمائش کی جگہ **نہیں** لیتا اور نہ اسے بدلتا ہے۔
-> - **منتقلی مخالف قاعدہ:** باب چہاردہم ذیلی متن 14-A کے نمونوں کی فہرست، باب دہم کے حیثیتی لاک یا باب اکیس تا تئیس کے تبدیلی کے راستے کی صحت کے قواعد نہیں دہراتا۔
+> - **منتقلی مخالف قاعدہ:** باب چہاردہم ذیلی متن 14-A کے نمونوں کی فہرست، باب دہم کے حیثیتی لاک یا باب بیس تا تئیس کے تبدیلی کے راستے کی صحت کے قواعد نہیں دہراتا۔
 >
-> **درجے 7، 8 یا 9** پر آئین مخالف بدعملی (ACM) بڑے پیمانے پر **چار اصولوں پر قبضہ** ہے — [تسلسل کا مقصد](core_00.000_preamble.md#continuity) کو [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims) کے تحت پڑھیں۔ تبدیلی کے راستے کی صحت کے باہمی تعلقات [ابواب اکیس تا تئیس](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) میں اور انصاف کی حدود [باب چہارم حصہ F](core_04.050_rights_part_f.md) میں رہتی ہیں۔
+> **درجے 7، 8 یا 9** پر آئین مخالف بدعملی (ACM) بڑے پیمانے پر **چار اصولوں پر قبضہ** ہے — [تسلسل کا مقصد](core_00.000_preamble.md#continuity) کو [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims) کے تحت پڑھیں۔ تبدیلی کے راستے کی صحت کے باہمی تعلقات [ابواب اکیس تا تئیس](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) میں اور انصاف کی حدود [باب چہارم حصہ F](core_04.050_rights_part_f.md) میں رہتی ہیں۔
 >
 > **بالائی متن:** باب دہم کی حیثیت کی پیمائش اور تعین کا اشارہ۔
-> **زیریں متن:** [ذیلی متن 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) (*نمونوں کا اطلاق*)؛ حتمی ACMD کے بعد اعتماد کا لاک اور حیثیتی اثر کا انضمام باب شانزدہم میں؛ فورم کی رہنمائی باب شانزدہم میں؛ حکمرانی کی مشروعیت کے نتائج باب بیستم میں۔
+> **زیریں متن:** [ذیلی متن 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) (*نمونوں کا اطلاق*)؛ حتمی ACMD کے بعد اعتماد کا لاک اور حیثیتی اثر کا انضمام باب پانزدہم میں؛ فورم کی رہنمائی باب پانزدہم میں؛ حکمرانی کی مشروعیت کے نتائج باب انیستم میں۔
 
 </details>
 
@@ -35,9 +35,9 @@
 > - **باب دوازدہم:** ہر تصدیق شدہ خلاف ورزی کے لیے تلافی اور اصلاح، روک تھام کے لاک اور رضاکارانہ عوامی جواب دہی کا اظہار فراہم کرتا ہے ([§3.1 تلافی اور اصلاح](core_12.000_violation_consequences.md#31-remedy-and-correction)، [§3.2 روک تھام — عمومی حیثیتی قفل](core_12.000_violation_consequences.md#32-prevention--general-standing-locks)، [§3.3 رضاکارانہ عوامی جواب دہی کا اظہار](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression))۔ یہاں **دفعہ 7.1**، **دفعہ 7.2** (جہاں لازم ہو قید سمیت) اور **دفعہ 7.3** ان قواعد پر صرف ACMD کی تہہ بڑھاتے ہیں۔
 > - **ذیلی متون 3-A تا 3-C:** یہاں استعمال ہونے والے شواہد کے لیے ریکارڈ، تحویل، سراغ پذیری اور تصدیق کا نظم فراہم کرتے ہیں.
 > - **باب دوم:** ہنگامی اختیار، ضرورت، ارتکاز اور نظام پر قبضے سے متعلق اصول فراہم کرتا ہے۔
-> - **باب شانزدہم:** فورم کی رہنمائی، دیانت کے خاندان کی طے شدہ رہنمائی، منتقلی اور تصدیق کا نظم فراہم کرتا ہے۔
+> - **باب پانزدہم:** فورم کی رہنمائی، دیانت کے خاندان کی طے شدہ رہنمائی، منتقلی اور تصدیق کا نظم فراہم کرتا ہے۔
 > - **باب چہارم:** حقوق کی کم از کم حد، **آرٹیکل XXIX-B** کی مشترک شرائط (*پابندیوں کی کم از کم حدود*)، **دوسروں کی حفاظت کے لیے ضبط** اور جائزے کا نظم، **آرٹیکل XXX-C** میں تلافی کے وقت کا نظم (*بروقت تصفیے اور تاخیر مخالف حد*) اور **آرٹیکل XXIX-A** میں جائزے اور اشاعت کی ضمانتیں (*انصاف کا مقصد اور دائرہ*) فراہم کرتا ہے۔
-> - **باب بیستم:** باب چہاردہم کے حتمی تعین سے متعلق حکمرانی کی مشروعیت کے نتائج فراہم کرتا ہے۔
+> - **باب انیستم:** باب چہاردہم کے حتمی تعین سے متعلق حکمرانی کی مشروعیت کے نتائج فراہم کرتا ہے۔
 > - **ابواب اکیس تا تئیس:** تبدیلی کے راستے کی صحت، حوالگی، طریقۂ کار اور تحویل کے قواعد فراہم کرتے ہیں۔ باب چہاردہم کا حتمی تعین جاری نہیں کرتے۔
 >
 > **پڑھنے کی ترتیب**
@@ -57,8 +57,8 @@
 - بالائی متن: [ذیلی باب 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) (*سوال 2; حیثیت کی پیمائش اور خلاف ورزی محور کا درجہ*).
 - بالائی اشارہ: [ذیلی متن 10-F §4](subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continuity) (S10-F §4) خلاف ورزی کے محور کے درجے 7 تا 9 کے اہل نتائج صرف ACMD کے لیے یہاں بھیجتا ہے۔
 - یہ فائل: مقصد اور کردار، خلاف ورزی کے محور کے درجے 7–9 کے لیے حتمی ACMD، فیصلے کی ترتیب، ACMD معیارات، منصفانہ عمل کی ضمانتیں اور ابواب اکیس تا تئیس کی ACMD حد۔ نام زد نمونوں کی رہنمائی [ذیلی متن 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) میں جاری ہے۔
-- زیریں متن: [ذیلی باب 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*حتمی آئین مخالف بدعملی کے تعین کے بعد اعتماد کا لاک اور حیثیتی اثر کا انضمام*); [سولھواں باب](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*فورم کی رہنمائی اور تصدیق*); [باب بیسویں](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000) (*حکمرانی کی مشروعیت کے نتائج*).
-- ساتھ پڑھیں: [باب ایک §8.2 پوری زنجیر کا باہمی ربط](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [ابواب اکیس تا تئیس](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (*تبدیلی کے راستے کا طرز عمل معیارات 1–4 سے متعلق ہو سکتا ہے* (*دانستہ دھوکے کا ارادہ*; *جان بوجھ کر جعل سازی یا دبانا*; *مادی پسپائی کا اثر*; اور *علّی طور پر اہم طرز عمل*)).
+- زیریں متن: [ذیلی باب 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*حتمی آئین مخالف بدعملی کے تعین کے بعد اعتماد کا لاک اور حیثیتی اثر کا انضمام*); [سولھواں باب](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*فورم کی رہنمائی اور تصدیق*); [باب انیسویں](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) (*حکمرانی کی مشروعیت کے نتائج*).
+- ساتھ پڑھیں: [باب ایک §8.2 پوری زنجیر کا باہمی ربط](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [ابواب اکیس تا تئیس](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (*تبدیلی کے راستے کا طرز عمل معیارات 1–4 سے متعلق ہو سکتا ہے* (*دانستہ دھوکے کا ارادہ*; *جان بوجھ کر جعل سازی یا دبانا*; *مادی پسپائی کا اثر*; اور *علّی طور پر اہم طرز عمل*)).
 - عملی مثالیں (کوئی قاعدہ نہیں بڑھاتیں): [CJS-14.105 اطلاقی مثالیں](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §5 عملی سلسلے سے تجاوز اور چار اصولوں سے خالی فورم](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums) اور [CJS-14.105 §10 سوال 3 کے راستہ بندی کے نمونے](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 </details>
 

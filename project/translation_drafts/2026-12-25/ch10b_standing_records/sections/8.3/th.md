@@ -1,6 +1,6 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: a10edb3df8581919f4d23d1051f069eac095b81e223f278636ea80f42b881b19 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: b97205db47c29c475f920f0957edd07e7e7a7d8871693a25d2e580d2c232bbcc -->
 <!-- source-title: 8.3 Challenge Received on the Standing Record -->
 <!-- source-anchor: #83-challenge-received-on-the-standing-record -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,12 +19,12 @@
     - **แจ้ง:** แจ้งผู้ถูกบันทึกและผู้เรียกร้องถ้ามี และ
     - **ส่งต่อ:** ส่งไปยังที่นั่งข้อพิพาทที่เส้นทางทักท้วงซึ่งเผยแพร่ไว้ระบุไว้ดังต่อไปนี้
       - **ที่นั่งข้อพิพาท:** สำนักงานที่ถือที่นั่งตาม **CI-6.205 §2** (*การแยกหน้าที่และการจัดที่นั่ง*) หรือ
-      - **เวที:** เวทีที่มีเขตอำนาจตาม **ข้อ 4.7** และ [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (*ข้อพิพาทบันทึกสถานะ*)
-  - **ใช้เส้นทางที่เผยแพร่ก่อน:** การเดินตามเส้นทางทักท้วงที่บันทึกเผยแพร่เป็นขั้นแรกตามปกติภายใต้ [Dispute sequencing](core_16.000_forum.md#dispute-sequencing) หากเส้นทางนั้นถูกโต้แย้ง ขาดหาย ถูกครอบงำ หรือให้การเยียวยาที่ต้องการไม่ได้ ยังใช้เวทีที่มีเขตอำนาจได้
+      - **เวที:** เวทีที่มีเขตอำนาจตาม **ข้อ 4.7** และ [Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (*ข้อพิพาทบันทึกสถานะ*)
+  - **ใช้เส้นทางที่เผยแพร่ก่อน:** การเดินตามเส้นทางทักท้วงที่บันทึกเผยแพร่เป็นขั้นแรกตามปกติภายใต้ [Dispute sequencing](core_15.000_forum.md#dispute-sequencing) หากเส้นทางนั้นถูกโต้แย้ง ขาดหาย ถูกครอบงำ หรือให้การเยียวยาที่ต้องการไม่ได้ ยังใช้เวทีที่มีเขตอำนาจได้
 - **ใครตัดสิน:**
   - **ผู้ตัดสิน:** ผู้เก็บและผู้มีอำนาจไม่ตัดสินข้อทักท้วง ไม่ว่าจะไปตามเส้นทางเผยแพร่หรือเวที ที่นั่งข้อพิพาทเป็นผู้ตัดสิน คือสำนักงานที่ถือที่นั่งหรือเวทีดังกล่าว
   - **ข้อทักท้วงไม่ใช่คำขอแก้ไข:** ข้อทักท้วงไม่ใช่คำขอแก้ไขและไม่ระงับคำขอ คำอธิบายของผู้ทักท้วงเช่นเดียวกับผู้เรียกร้องเป็นข้อมูลเข้าการตรวจสอบตาม *คำกล่าวผู้บันทึกเป็นข้อมูลนำเข้า* และ **ข้อ 6.1** มิใช่การตรวจสอบเอง ไม่มีฝ่ายใดใช้ข้อทักท้วงที่ค้างเป็นเหตุลงหรือปฏิเสธรุ่นที่ตรวจสอบแล้วได้
 - **เวลาและช่องว่าง:**
-  - **เวลา:** กำหนดเวลาตามระดับภายใต้ [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) และ [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) เริ่มเมื่อได้รับ
+  - **เวลา:** กำหนดเวลาตามระดับภายใต้ [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) และ [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) เริ่มเมื่อได้รับ
   - **ไม่ระบุที่นั่งข้อพิพาท:** หากไม่ระบุสำนักงานรับฟังข้อทักท้วง ห้ามทิ้งข้อทักท้วง ที่นั่งที่ขาดเป็นข้อบกพร่องของกฎบัตรระบบหรือสถาบันในช่อง 10 ของ **CI-6.205 §6** (*เนื้อหา การทบทวน และแบบจัดตั้งกฎบัตร*) ให้เขียนข้อบกพร่องในบันทึกและส่งข้อทักท้วงไปเวทีกำกับตาม **ข้อ 4.7** การปิดข้อทักท้วงเพราะไม่มีที่ส่งเป็นการขัดขวางตาม [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*เกณฑ์ความเชื่อถือได้*) และ **ข้อ 5.2** (*ขัดขวางความรับผิดชอบ*)
 

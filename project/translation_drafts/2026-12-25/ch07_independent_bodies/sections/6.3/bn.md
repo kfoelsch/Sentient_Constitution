@@ -1,6 +1,6 @@
 <!-- locale: bn -->
 <!-- source-file-sha256: 9afd6b9242c04da1b47bbc495a89a8182bc279127cc66e6f36f213d09c10ed8d -->
-<!-- canonical-section-sha256: 7220368544a367a3fb7d85066f51511d9185d3effd75543a0925c2ebe80b606d -->
+<!-- canonical-section-sha256: 0f88ed46742ff64c4470c8b143a417e82952a408017989ecdab3ab716c8b3dc4 -->
 <!-- source-title: 6.3 Open Work and Corrections -->
 <!-- source-anchor: #63-open-work-and-corrections -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -9,7 +9,7 @@
 
 *সহজ কথায়: সংস্থা কাজের ভিত্তি প্রকাশ করে, আগের সংস্করণ দৃশ্যমান রেখে প্রকাশ্যে ভুল সংশোধন করে এবং প্রতি বছর আগের কাজ কেমন ছিল দেখায়।*
 
-অন্যরা স্বাধীন সংস্থার কাজ যাচাই করতে পারে এবং তার ভুল প্রকাশ্যে সংশোধন হয় ([Subcore 20-A §3.2 Public Institutions: Open Basis, Public Reply, and Track Record](subcore_20.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record)-এর সরকারি প্রতিষ্ঠানের ন্যূনতম মান প্রয়োগ করে)।
+অন্যরা স্বাধীন সংস্থার কাজ যাচাই করতে পারে এবং তার ভুল প্রকাশ্যে সংশোধন হয় ([Subcore 18-A §3.2 Public Institutions: Open Basis, Public Reply, and Track Record](subcore_19.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record)-এর সরকারি প্রতিষ্ঠানের ন্যূনতম মান প্রয়োগ করে)।
 
 - **ভিত্তি, জবাব ও কাজের ইতিহাস:**
   - **ভিত্তিসহ প্রকাশ:** প্রতিটি ফল, সিদ্ধান্ত, মূল্যায়ন বা প্রকাশের সঙ্গে প্রমাণ, তথ্য, পদ্ধতি, অনুমান ও অনিশ্চয়তা প্রকাশ করা হয়, [§6.1 তথ্য ব্যবস্থাপনা ও গোপনীয়তা](#61-information-handling-and-privacy) সাপেক্ষে। যা প্রকাশ করা যায় না তার ক্ষেত্রে [§6.1 তথ্য ব্যবস্থাপনা ও গোপনীয়তা](#61-information-handling-and-privacy)-এর *গোপন থাকলেও যাচাইযোগ্য* প্রযোজ্য।

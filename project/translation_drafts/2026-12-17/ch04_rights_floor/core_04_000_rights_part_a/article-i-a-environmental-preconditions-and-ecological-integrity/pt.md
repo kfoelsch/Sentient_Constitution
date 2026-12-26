@@ -1,6 +1,6 @@
 <!-- locale: pt -->
 <!-- source-file-sha256: 65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc -->
-<!-- canonical-section-sha256: 86cea456977b81d439c3d8b328e3e5fc3d1fb8c036b2fafd1c45370a93261155 -->
+<!-- canonical-section-sha256: eb6990d4f4e08a0528b30e75aafb519c65edc60fe06ccd71c192e851966e1b70 -->
 <!-- source-title: Article I-A: Environmental Preconditions and Ecological Integrity -->
 <!-- source-anchor: #article-i-a-environmental-preconditions-and-ecological-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -42,7 +42,7 @@ Este Artigo estabelece os mínimos ambientais e da vida animal, da integridade d
 - **Pré-condições, integridade e sustentabilidade:** as **Pré-condições ambientais**, a **Integridade ecológica** e a **Sustentabilidade** do Capítulo Três são operativas sob este Artigo.
   - Os sistemas naturais que sustentam a vida têm interesses de continuidade e de integridade próprios. Esses interesses informam a interpretação junto com os interesses dos sencientes (ar, água, solo, clima, biodiversidade).
   - O dano material que viola este Artigo — julgado sob **Pré-condições ambientais**, **Integridade ecológica** e **Sustentabilidade** — é não conforme.
-  - O dano que viola requisitos ambientais nomeados no [instrumento de adoção](core_22.000_amendment_ratification.md#122-adoption-document) de quem adota ou em texto de implementação incorporado dentro do alcance de adoção também é não conforme.
+  - O dano que viola requisitos ambientais nomeados no [instrumento de adoção](core_20.000_amendment_ratification.md#122-adoption-document) de quem adota ou em texto de implementação incorporado dentro do alcance de adoção também é não conforme.
 
 **Seres vivos:**
 

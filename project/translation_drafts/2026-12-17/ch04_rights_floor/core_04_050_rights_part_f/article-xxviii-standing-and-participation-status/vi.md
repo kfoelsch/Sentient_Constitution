@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
-<!-- canonical-section-sha256: f7e40a7efa6a7c5d849129fd7dd9d2cb868f90cfa8bf915da21bbeaa48895e23 -->
+<!-- canonical-section-sha256: 38380419e2acc79f173148473dc505e09a52c83e2a7f0c7be32a7d4199aab1d1 -->
 <!-- source-title: Article XXVIII: Standing and Participation Status -->
 <!-- source-anchor: #article-xxviii-standing-and-participation-status -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -41,7 +41,7 @@
 [§](core_00.000_preamble.md#two-constitutional-aims)
 
 - Phát triển. Chủ thể có thể giữ và tranh tụng tư cách vai trò qua lộ trình hợp lệ, đa nguyên, kiểm toán được. Hồ sơ, hiệu ứng và khóa không thay phẩm giá, Sàn Quyền hay tư cách bên liên quan. Lộ trình dựa trên bằng chứng hiện tại quan sát và phản đối được, không chỉ thương hiệu, quy mô hay uy tín cũ. [P-S6.1](definitions/collective_choice_and_association.md#defp-s61-stakeholder)
-- Liên tục. Quy tắc tư cách phải luôn xem xét được, tương xứng và phục hồi được sau sửa chữa. Không thành loại trừ vĩnh viễn tiếng nói hiến pháp nền tảng, trừ quyết định sai phạm chống hiến pháp ở Chương Mười Bốn và 20 §6.1 giữ lại tiếng nói đó đến khi bồi hoàn đầy đủ. [A3.11](definitions/standing.md#defa311-standing-lock) [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- Liên tục. Quy tắc tư cách phải luôn xem xét được, tương xứng và phục hồi được sau sửa chữa. Không thành loại trừ vĩnh viễn tiếng nói hiến pháp nền tảng, trừ quyết định sai phạm chống hiến pháp ở Chương Mười Bốn và 20 §6.1 giữ lại tiếng nói đó đến khi bồi hoàn đầy đủ. [A3.11](definitions/standing.md#defa311-standing-lock) [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 
 [§](core_00.000_preamble.md#constitutional-tetrad) · [§](core_00.000_preamble.md#material-stake)
 

@@ -1,4 +1,4 @@
-<!-- Locale: bn | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: 8639437a14e843f23dcc7181888ed34f1baa0f2d9a4a041752c389bafc26bcc6 | Source title: Article XXXI-D: Removal for Cause and Non-Entrenchment | Source anchor: #article-xxxi-d-removal-for-cause-and-non-entrenchment | AI-assisted, unreviewed -->
+<!-- Locale: bn | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: 6af2c749196e71eac9e2629a7b63714cdec155803748d515709ce02b74267aea | Source title: Article XXXI-D: Removal for Cause and Non-Entrenchment | Source anchor: #article-xxxi-d-removal-for-cause-and-non-entrenchment | AI-assisted, unreviewed -->
 
 <a id="article-xxxi-d-removal-for-cause-and-non-entrenchment"></a>
 
@@ -27,6 +27,6 @@
 
 - **যথার্থ কারণে অপসারণ ও অজুহাত-প্রতিরোধ:** **সাংবিধানিক ফোরাম**-এর সদস্য ও প্যানেল সদস্যদের কেবল [**অনুচ্ছেদ XV-C** (*যথার্থ কারণে অপসারণ ও পুনঃযাচাই*)](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation)-এর **যথার্থ কারণে অপসারণ** ভিত্তি অনুযায়ী অপসারণ করা যাবে; সেই অনুচ্ছেদের **অজুহাত-প্রতিরোধ** ভিত্তিও তাদের ক্ষেত্রে সম্পূর্ণ প্রযোজ্য। বিশেষত, **সাংবিধানিক ফোরাম**-এর প্যানেল বা প্রতিষ্ঠান অপসারণ, পুনর্গঠন বা নতুনভাবে নকশা করার মাধ্যমে স্বাধীনতা নষ্ট করা, চলমান পর্যালোচনা বন্ধ করা, সদ্ভাবপূর্ণ ব্যাখ্যাগত ভিন্নমতের জন্য প্রতিশোধ নেওয়া বা চ্যালেঞ্জের অধিকার সংকুচিত করা যাবে না।
 - **পর্যায়ক্রমিক পুনঃযাচাই:** **সাংবিধানিক ফোরাম**-এর প্রাতিষ্ঠানিক নকশা—এবং এর গঠন, কার্যক্রম ও চ্যালেঞ্জের পথ পরিচালনাকারী **গ্রহণকারী প্রতিষ্ঠানগুলো**—প্রকাশিত সময়সূচি অনুসারে পুনঃযাচাই করতে হবে; অনির্দিষ্টকালের জন্য ফেলে রাখা যাবে না:
-  - **কার্যগত অনুবর্তিতা:** [অধ্যায় সতেরো §5 পর্যালোচনার সময়চক্র](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence)-এ শ্রেণি A-এর জন্য নির্ধারিত সময়চক্রে যাচাই করতে হবে (সার্টিফিকেশন ব্যবধান 3 মাস এবং 45 দিনের মাথায় মধ্যবর্তী নিরীক্ষা);
+  - **কার্যগত অনুবর্তিতা:** [অধ্যায় ষোলো §5 পর্যালোচনার সময়চক্র](core_15.000_forum_families_escalation_timeliness_support.md#review-cadence)-এ শ্রেণি A-এর জন্য নির্ধারিত সময়চক্রে যাচাই করতে হবে (সার্টিফিকেশন ব্যবধান 3 মাস এবং 45 দিনের মাথায় মধ্যবর্তী নিরীক্ষা);
   - **প্রাতিষ্ঠানিক নকশা ও পদ্ধতি:** [অধ্যায় সাত §6.4 নিরীক্ষা ও চ্যালেঞ্জ](core_07.000_independent_bodies.md#64-audit-and-challenge) অনুযায়ী প্রতিটি **পদ্ধতি-পর্যালোচনা ব্যবধানের** মধ্যে পর্যালোচনা করতে হবে; এবং
   - **দ্রুত পুনঃযাচাই ও সংশোধন:** [**অনুচ্ছেদ XXXII-A** (*প্রোথিতকরণ-নিষেধ ও পুনর্বিবেচনাযোগ্যতা*)](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability)-এর অধীনে দখলের ঝুঁকি বা চ্যালেঞ্জের অধিকারের ব্যর্থতার বস্তুগত প্রমাণ পাওয়া মাত্র পুনঃযাচাই দ্রুত করতে হবে; তা নিশ্চিত হলে নকশা সংশোধন বাধ্যতামূলক।

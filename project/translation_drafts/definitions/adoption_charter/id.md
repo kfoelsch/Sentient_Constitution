@@ -11,7 +11,7 @@ Draf terjemahan berbantuan AI, belum ditinjau. Sumber bahasa Inggris `definition
 - Sumber hilir:
   - [Bab Tiga Belas §3.1 Anti-Penggabungan Dampak Jalur Berpintu](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (13.000 §3.1) (*pemeriksaan penjaga gerbang menanyakan kustodian catatan; Piagam Adopsi adalah tempat pengadopsi menetapkan kustodian dan kantor yang harus ditanya*);
   - [Subcore 10-B §7](../../../../../../../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7) (*kustodi catatan dan kewenangan membuka*); dan
-  - [Bab Dua Puluh Dua §12.2](../../../../../../../core_22.000_amendment_ratification.md#122-adoption-document) (22.000 §12.2) (*dokumen adopsi mencatat tindakan adopsi dan merupakan dokumen berbeda*).
+  - [Bab Dua puluh satu §12.2](../../../../../../../core_20.000_amendment_ratification.md#122-adoption-document) (21.000 §12.2) (*dokumen adopsi mencatat tindakan adopsi dan merupakan dokumen berbeda*).
 - Komponen klaster: tidak ada. Entri ini berdiri sendiri pada ranah Kontinuitas.
 - Baca bersama:
   - [Catatan Transisi Adopsi](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record),
@@ -63,7 +63,7 @@ Draf terjemahan berbantuan AI, belum ditinjau. Sumber bahasa Inggris `definition
     - menawarkan Piagam Adopsi sebagai bukti adopsi, sertifikasi, atau bahwa Transisi Adopsi selesai; atau
     - menerbitkan detail kontak sentien bernama sebagai pengganti kontak kantor atau peran.
   - **Kegagalan sekunder:**
-    - Piagam Adopsi tidak diterbitkan, tidak dapat ditemukan, tidak aktif, atau kedaluwarsa karena belum dikonfirmasi dalam interval peninjauan Piagam Adopsi menurut [Bab Dua Puluh Dua §12.4 Catatan Transisi Adopsi dan Piagam Adopsi](../../../../../../../core_22.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter);
+    - Piagam Adopsi tidak diterbitkan, tidak dapat ditemukan, tidak aktif, atau kedaluwarsa karena belum dikonfirmasi dalam interval peninjauan Piagam Adopsi menurut [Bab Dua puluh satu §12.4 Catatan Transisi Adopsi dan Piagam Adopsi](../../../../../../../core_20.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter);
     - kustodian atau kontak yang disebut tidak menjawab dalam jendela jawaban pemeriksaan;
     - entri bertentangan dengan Peta Peran Piagam;
     - tingkat kepercayaan yang diberikan tidak memiliki alasan yang dipublikasikan; atau

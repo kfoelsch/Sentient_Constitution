@@ -1,6 +1,6 @@
 <!-- locale: th -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 0cf9c5e71b579266f3a9a2b72cda61a3b3ebd2a2616fc0d14008472efb4680c4 -->
+<!-- canonical-section-sha256: 4964522c13795926bc98f76b369069feee807be5609e44e9b8ff33faa50b3602 -->
 <!-- source-title: 7. Due-Process Safeguards, Remedy, and Prevention -->
 <!-- source-anchor: #7-due-process-safeguards-remedy-and-prevention -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -23,7 +23,7 @@
   - [แกนย่อย 14-A — §7.2](subcore_14.010_misconduct_pattern_applications.md#72-infrastructure-denial-destruction-or-dependency-cutoff-conduct) (*การปฏิเสธหรือทำลายโครงสร้างพื้นฐาน หรือตัดการพึ่งพา*);
   - [แกนย่อย 14-A — §8](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction) (*การขัดขวางความรับผิดชอบ*).
 - ปลายทาง [§7.1](#71-remedy-and-correction-anti-constitutional) (*การเยียวยาและแก้ไข (ขัดรัฐธรรมนูญ)*); [§7.2](#72-prevention--anti-constitutional-locks) (*การป้องกัน — ข้อจำกัดที่ขัดรัฐธรรมนูญ*); [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*การแสดงความรับผิดชอบต่อสาธารณะโดยสมัครใจ (ขัดรัฐธรรมนูญ)*).
-- วินัยเวที: [บทที่สิบหก §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) และ [บทที่สิบเจ็ด §4 การส่งต่อและคำถามเพื่อวินิจฉัย](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) ครอบคลุมการนำด้านความสุจริตโดยปริยาย การใช้กระบวนการที่เป็นธรรมของกลุ่มเวที การโอน และการรับรอง อ่าน**ส่วนที่ 7**กับ**มาตรา XXIX** (*ความยุติธรรมหลังการละเมิดที่ตรวจสอบแล้ว*) ใน**บทที่สี่**
+- วินัยเวที: [บทที่สิบห้า §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) และ [บทที่สิบหก §4 การส่งต่อและคำถามเพื่อวินิจฉัย](core_15.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (16.000 §4) ครอบคลุมการนำด้านความสุจริตโดยปริยาย การใช้กระบวนการที่เป็นธรรมของกลุ่มเวที การโอน และการรับรอง อ่าน**ส่วนที่ 7**กับ**มาตรา XXIX** (*ความยุติธรรมหลังการละเมิดที่ตรวจสอบแล้ว*) ใน**บทที่สี่**
 - อ่านร่วมกับ: [มาตรา XXIX-A: วัตถุประสงค์และขอบเขตความยุติธรรม](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) สำหรับการคุ้มครองการทบทวนและเผยแพร่; [แกนย่อย 3-A ถึง 3-C](subcore_03.010_definition_structure.md) สำหรับมาตรฐานการติดตามการเผยแพร่; [บทที่สิบสอง §3](core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (12.000 §3) (*การละเมิด การแก้ไข และการป้องกัน*) สำหรับหลักทั่วไปการเยียวยา → ข้อจำกัด → การแสดงออกที่ส่วนนี้ปรับเฉพาะ
 </details>
 

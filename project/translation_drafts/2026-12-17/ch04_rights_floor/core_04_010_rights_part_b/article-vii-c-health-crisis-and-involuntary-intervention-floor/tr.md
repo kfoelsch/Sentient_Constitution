@@ -1,6 +1,6 @@
 <!-- locale: tr -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 9c56d8bc3e4f10287e5f15a5394d594da2e76fb18034fbbfd5bf180c01311238 -->
+<!-- canonical-section-sha256: 048e5c9bcd3d8bb005c0054be1458ed75aad1eea79f73b30842f30e19baaca8e -->
 <!-- source-title: Article VII-C: Health Crisis and Involuntary-Intervention Floor -->
 <!-- source-anchor: #article-vii-c-health-crisis-and-involuntary-intervention-floor -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -52,7 +52,7 @@ Bu Madde, fiziksel veya zihinsel sağlık krizi sırasında algılayanın rızas
   - kararları verebilir olur olmaz yetki algılayana geri verilmeli, acil kriz bakımı ötesindeki her şey rızasını beklemelidir.
 - **Algılayan reddediyorsa:** Kararını ifade edebilen bir algılayanın bakımı reddetmesini geçersiz kılmak, karar veremeyen biri adına hareket etmekten daha ciddi bir adımdır.
   - Yalnızca ciddi zararı önlemek için gerekliyse ve yukarıdaki tabana ek olarak **Gereklilik** ile **Orantılılık** koşullarını karşılıyorsa izin verilir.
-  - Yukarıdaki bağımsız inceleme gecikmeden yapılmalıdır. Bağımsız inceleme [17 §5](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) kapsamındaki hızlı inceleme süresinde başlamalıdır; konu sınıflandırılmamışsa süre 24 saattir.
+  - Yukarıdaki bağımsız inceleme gecikmeden yapılmalıdır. Bağımsız inceleme [17 §5](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review) kapsamındaki hızlı inceleme süresinde başlamalıdır; konu sınıflandırılmamışsa süre 24 saattir.
 - **Önce tıbbi nedeni kontrol edin:** Algılayanın davranışı veya durumu bir sağlık krizinden kaynaklanabiliyorsa — örneğin sarhoş, şaşkın, saldırgan veya tepkisiz görünüyorsa — onu durduran, alıkoyan, kısıtlayan ya da gözetim altına alan kişi:
   - davranışı kusur saymadan önce düşük kan şekeri, kafa travması, inme, nöbet veya aşırı doz gibi yaygın ve tedavi edilebilir tıbbi nedenleri kontrol etmeli;
   - tıbbi neden bulunursa veya dışlanamazsa zamanında bakım sağlamalı; ve
@@ -69,8 +69,8 @@ Bu Madde, fiziksel veya zihinsel sağlık krizi sırasında algılayanın rızas
 
 - **Gelişmekte olan algılayanlar:** Algılayan hâlâ gelişiyorsa müdahalenin gerekçesi, **Madde VIII-F** (*Gelişmekte Olan Algılayanlar, En İyi Çıkar ve Kademeli Kapasite*) içindeki *En İyi Çıkar Standardı* ve *Kademeli Kapasite* uyarınca belirlenir.
   - Bakım verenler, aile üyeleri ve ana sistem aktörleri **Madde VIII-F**, **Madde VIII-A** (*Aile ve Bakım İlişkileri*) ve **Madde VIII-G** (*Ayrılmama*) ile bağlıdır; algılayanın kendi tercihleri belirlenebiliyorsa kriz gerekçesiyle bunları geçersiz kılamazlar.
-- **İnceleme ve giderim:** Uzun veya devam eden müdahaleler, belirlenmiş bir forum ailesi (**On Altıncı Bölüm**) tarafından düzenli aralıklarla bağımsız biçimde yeniden incelenmelidir.
+- **İnceleme ve giderim:** Uzun veya devam eden müdahaleler, belirlenmiş bir forum ailesi (**On beşinci Bölüm**) tarafından düzenli aralıklarla bağımsız biçimde yeniden incelenmelidir.
   - Haksız veya yetersiz dayanaklı müdahaleye maruz kalan herkes, müdahalenin kendisi sırasındaki etkiler dâhil, **Giderim ve Telafi** hakkına sahiptir.
 - **Bu Maddenin sınırları:** Bu Madde irade dışı müdahaleler için Hak Tabanı belirler.
-  - Klinik ve operasyonel usuller [Yirmi Dördüncü Bölüm](core_24.000_incorporation.md) kapsamında kabul edilen uygulama metinlerine bırakılmıştır.
+  - Klinik ve operasyonel usuller [Yirmi üçüncü Bölüm](core_22.000_incorporation.md) kapsamında kabul edilen uygulama metinlerine bırakılmıştır.
   - Bu Madde kendi koşullarının ötesinde zorunlu tedaviye izin vermez; bakıma erişim hakkı **Madde III-B** (*Bedensel Sürdürüm ve Sağlık Hizmetlerine Erişim*) içindedir.

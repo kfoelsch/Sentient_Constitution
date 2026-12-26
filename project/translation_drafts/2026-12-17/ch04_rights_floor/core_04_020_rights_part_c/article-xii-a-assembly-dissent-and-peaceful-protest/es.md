@@ -47,7 +47,7 @@ Este Artículo establece los niveles mínimos de reunión, disidencia y protesta
 El derecho se ejerce en espacios públicos y comunes, espacios abiertos o de los que se depende y espacios privados o cerrados conforme a los Espacios públicos y compartidos. [Espacios públicos y compartidos](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces)
 
 <a id="xi-d-dissent-and-peaceful-protest"></a>**Nivel mínimo de disidencia y protesta pacífica:** todos los sentientes tienen derecho a disentir y protestar pacíficamente, individual o colectivamente, en espacios físicos, digitales y conectados, y en entornos compartidos de cómputo y ejecución. **Libertad (Agencia acotada)** [Capítulo Dos §7.3](core_02.000_values_principles.md#73-dissent-and-peaceful-protest)
-  - <a id="xi-d-what-dissent-includes"></a>Disentir incluye discrepar, criticar, objetar, organizarse contra y hacer campaña para cambiar una institución, autoridad, operador o administrador; una política, decisión, sistema o resolución de foro; o la propia Constitución, incluida la defensa de enmiendas conforme al Capítulo Veintidós.
+  - <a id="xi-d-what-dissent-includes"></a>Disentir incluye discrepar, criticar, objetar, organizarse contra y hacer campaña para cambiar una institución, autoridad, operador o administrador; una política, decisión, sistema o resolución de foro; o la propia Constitución, incluida la defensa de enmiendas conforme al Capítulo Veintiuno.
   - <a id="xi-d-what-peaceful-protest-includes"></a>La protesta pacífica incluye:
     - manifestaciones, marchas, vigilias y sentadas;
     - peticiones y cartas abiertas;

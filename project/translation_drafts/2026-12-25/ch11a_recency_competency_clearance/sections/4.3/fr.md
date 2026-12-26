@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: a65cee7fa5f3886c663598e35f2f2561e5b6ab90cadc4ed5ee58dd8c35b1412f -->
-<!-- canonical-section-sha256: 08f8de6764b6de611c0915075b96ca79f7511eb5d0ddd40f8ba1edc4016735c2 -->
+<!-- source-file-sha256: 9ffb8721f5749e24001a2a2d6a1cfe664ff0c7f0f5e081d97b2040032968904e -->
+<!-- canonical-section-sha256: 8a00efd001993689990e5eedddf3b5c0644321c27314ea480eb306d9666c5522 -->
 <!-- source-title: 4.3 Continuity, Retesting, and Capacity Change -->
 <!-- source-anchor: #43-continuity-retesting-and-capacity-change -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 
 **Continuité par défaut.** Une fois l’habilitation accordée et le parcours concerné ouvert, elle demeure en vigueur par défaut. Ce n’est pas un droit permanent. Des tests publiés, un changement important de capacité pertinente au rôle, un verrou de statut applicable ou un autre motif de réévaluation prévu ici peuvent rouvrir, limiter ou retirer l’habilitation.
 
-**Nouveaux tests périodiques.** Certaines compétences les exigent, d’autres non. Les normes publiées au titre de [Domaines des forums techniques](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) déterminent quels parcours les exigent, à quelle fréquence et par quelle méthode, y compris les forums techniques spécialisés dans leur champ légal. Ces normes doivent être proportionnées au rôle, consultables et contestables.
+**Nouveaux tests périodiques.** Certaines compétences les exigent, d’autres non. Les normes publiées au titre de [Domaines des forums techniques](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) déterminent quels parcours les exigent, à quelle fréquence et par quelle méthode, y compris les forums techniques spécialisés dans leur champ légal. Ces normes doivent être proportionnées au rôle, consultables et contestables.
 
 **Changement important de capacité.** L’habilitation peut aussi être réévaluée lorsque des faits vérifiés montrent un changement important de la capacité réellement requise par le parcours, par exemple une perte de mouvement ou de langage après un AVC, ou une affection mentale altérant le jugement nécessaire au rôle. La réévaluation doit :
 

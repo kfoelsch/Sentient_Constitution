@@ -1,6 +1,6 @@
 <!-- locale: mr -->
-<!-- source-file-sha256: 7f665ed36c7dac273d11a814461ee7debb2a77c7df98e6e1736f2f6a31491961 -->
-<!-- canonical-section-sha256: 55cf26759e806fffb0a0c0e1b9556225f58975b3c4fdc92d22a941059e11b238 -->
+<!-- source-file-sha256: 6cb8f8dddc6ac7e990564b14b443487af3d736dd69a61c1f05da45344415d567 -->
+<!-- canonical-section-sha256: 2e355ae35b0a2cef042c7656acb9e28f866ae3466769ff6e9940595217b1cec3 -->
 <!-- source-title: SUBCORE 9-B: INSTITUTIONAL ALIGNMENT CERTIFICATION — EVALUATION -->
 <!-- source-anchor: #subcore-9-b-institutional-alignment-certification--evaluation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -52,12 +52,12 @@
 - पुढील संदर्भ:
   - [§1](#1-purpose-role-and-scope) ते [उपप्रकरण 9-F §6](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing);
   - [उपप्रकरण 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (10.020);
-  - [प्रकरण 16](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000).
+  - [प्रकरण 15](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000).
 - सोबत वाचा:
   - [संस्थात्मक संरेखन प्रमाणन](definitions/institutional_certification.md#defc-i21-institutional-alignment-certification) आणि
   - [संस्थात्मक प्रमाणन नोंद](definitions/institutional_certification.md#defc-i22-institutional-certification-record) (*तिसऱ्या प्रकरणातील अर्थ*);
   - **CI-6.205 §6** (*प्रणाली व संस्थेच्या सनदेतील मजकूर, आढावा आणि स्थापनेचा नमुना*);
-  - **CF-16.425** (*अखंडता सुरक्षा-उपाय, कब्जा-प्रतिबंधक कार्यपद्धती आणि स्व-निर्णयविरोधी सहाय्य*).
+  - **CF-15.425** (*अखंडता सुरक्षा-उपाय, कब्जा-प्रतिबंधक कार्यपद्धती आणि स्व-निर्णयविरोधी सहाय्य*).
 - उदाहरणे (नवा नियम जोडत नाहीत): [CS-8.320 §12 संस्थेची उदाहरणात्मक मार्गक्रमणे](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-12-illustrative-institution-walkthroughs) (*या फाइलमधून तीन काल्पनिक संस्था*).
 
 </details>

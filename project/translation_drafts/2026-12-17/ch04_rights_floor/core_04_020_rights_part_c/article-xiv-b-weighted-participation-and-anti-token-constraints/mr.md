@@ -1,6 +1,6 @@
 <!-- locale: mr -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: f137d49408b79b7688e3483e8a4a6ea510d1f38833eccd71cc266a65d2303c89 -->
+<!-- canonical-section-sha256: a78db295297c040c126a2465e58e2616fbaa6988d852d7654b5adae0204d51aa -->
 <!-- source-title: Article XIV-B: Weighted Participation and Anti-Token Constraints -->
 <!-- source-anchor: #article-xiv-b-weighted-participation-and-anti-token-constraints -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,7 +34,7 @@
 
 - **व्याप्ती:** **Article X-B** (*Governance Participation and Voting Entitlement*) सोबत लागू होतो. या अनुच्छेदातील वजनाचे नियम:
   - **[Stakeholder Weight](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight)** हा नियामक नियम असेल तेथे **लागू होतात** — संबंधित **प्रणाली, संस्था किंवा मर्यादित निर्णय-क्षेत्रासाठी** आधीच अधिकृत **[Governance](definitions/governance_architecture.md#defa-s43-governance) संरचना, नियम, अधिकार-वाटप आणि प्रक्रियांमध्ये** अधिकारांवर महत्त्वपूर्ण परिणाम करणारे निर्णय;
-  - **[Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)** साठी परिणाम, अवलंबित्व किंवा हिताच्या प्रमाणात **मतांचे वजन** देण्यास **परवानगी देत नाहीत** (**Article X-B** (*Governance Participation and Voting Entitlement*); [**20 §6.1 Entitlement and eligibility**](core_20.000_governance.md#61-entitlement-and-eligibility)).
+  - **[Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)** साठी परिणाम, अवलंबित्व किंवा हिताच्या प्रमाणात **मतांचे वजन** देण्यास **परवानगी देत नाहीत** (**Article X-B** (*Governance Participation and Voting Entitlement*); [**20 §6.1 Entitlement and eligibility**](core_18.000_governance.md#61-entitlement-and-eligibility)).
 - **भारित सहभागावरील मर्यादा:** वजन देताना पुढील घटक विचारात घेता येतात:
   - परिणाम;
   - अवलंबित्व;

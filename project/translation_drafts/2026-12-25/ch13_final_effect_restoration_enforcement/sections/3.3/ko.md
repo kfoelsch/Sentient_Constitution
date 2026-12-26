@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: 4a3e6f7c8aaa6fca7f25228f78a1c47eae1da4619e7437e114749a367da0d0ef -->
-<!-- canonical-section-sha256: 25628e8472ab45796f0fd7bb62e8493b1d783a50d90047954d0f5e14b1cd753e -->
+<!-- canonical-section-sha256: 9889f1ed871e2e54ab821c09f14dc2dfc988d761027c1eb4bd95935133f263ec -->
 <!-- source-title: 3.3 Public Notice of Violation Findings -->
 <!-- source-anchor: #33-public-notice-of-violation-findings -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -17,7 +17,7 @@
 - **공개 대상:** 당사자가 지성체, 기관, 시스템 중 무엇이든 위반 축 **5단계 이상**의 검증된 판단마다 기록 관리인이 공지한다.
   - **1~4단계** 위반 판단은 비공개다. 지위 기록, 포럼 절차, 피해 지성체 및 [§3.1 제한 경로 효과 합산 금지](#31-anti-aggregation-of-gated-pathway-effects)에 따른 관문 답변에 나타난다.
   - 기여는 모든 단계에서 비공개다. 기여자는 자신의 기록 공개를 선택하고 철회할 수 있다. 누구도 공개를 요구하거나 압박할 수 없고 비공개는 불리한 사실이 아니다([하위 본문 10-B §4.2 침묵이 기본값](subcore_10.020_standing_assessment.md#42-silence-is-the-default)).
-- **공개 시점:** 위반 판단이 최종일 때만 공개한다. [제17장 §5 적시 해결, 중대성 등급과 지연 방지 규율](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)에 따른 검토나 이의 기간이 지났거나 판단을 유지한 채 검토가 끝나야 한다.
+- **공개 시점:** 위반 판단이 최종일 때만 공개한다. [제16장 §5 적시 해결, 중대성 등급과 지연 방지 규율](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)에 따른 검토나 이의 기간이 지났거나 판단을 유지한 채 검토가 끝나야 한다.
   - 보류, 혐의 또는 아직 검토 중인 위반 판단은 공개하지 않는다.
   - 공개 판단이 나중에 취소되거나 시정되면 관리인은 같은 곳에 같은 비중으로 정정을 공개하고 원본을 내린다.
 - **공지 내용:** 사건이나 패턴, 책임 판단 대상, 위반 의무, 판단 내용, 사건의 위반 축 단계, 명령된 구제와 이행 여부, 부과된 제한과 차단 경로의 명칭.

@@ -11,8 +11,8 @@
 <summary><strong><span style="color: #2563eb;">연계 추적</span></strong></summary>
 
 - 상위 원칙: 제2장 원칙: [§3.1 공정성](core_02.000_values_principles.md#31-fairness), [제2장 §7 자유](core_02.000_values_principles.md#7-freedom-bounded-agency), [§12.1 핵심 상충 원칙](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), [제2장 §12.1.5 권리 충돌 절차](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test).
-- 후속 참조: 참여 측정군 (*실질적 공정성, 보호 특성의 대리 지표 사용 및 차별적 영향*); [8-B §6.4](subcore_08.020_system_alignment_certification_evaluation.md#64-nondiscrimination-evaluation) (9.000 §6.4) (*인증이 분류, 순위, 가격 책정, 접근 통제 또는 부담 배분을 좌우하는 경우의 차별 금지 평가*); [제16장](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (15.000)의 포럼·행정·집행 절차 (*판정 및 운영 의무*).
-- 함께 읽을 조항: 제3장 [보호 특성](definitions/community_and_fairness.md#defp-s33-protected-characteristics), [언어·문화·유산](definitions/living_conditions_and_belonging.md#defc-s12-language-culture-and-heritage); 토착민 및 영토의 연속성에 관한 쟁점은 제3장 [토착민의 연속성](definitions/living_conditions_and_belonging.md#defc-s11-indigenous-continuity) (*공동체에 뿌리를 둔 권리 바닥; 이를 담당하는 조항은 **제VI-C조**(차별 금지)와 **제I-A조**(환경적 전제조건 및 생태계 온전성)*)을 따르며, [제I-A조](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*생태계 온전성의 전제조건*)와 [제24장](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (*채택 관할권의 규율*)로 연결됩니다.
+- 후속 참조: 참여 측정군 (*실질적 공정성, 보호 특성의 대리 지표 사용 및 차별적 영향*); [8-B §6.4](subcore_08.020_system_alignment_certification_evaluation.md#64-nondiscrimination-evaluation) (9.000 §6.4) (*인증이 분류, 순위, 가격 책정, 접근 통제 또는 부담 배분을 좌우하는 경우의 차별 금지 평가*); [제15장](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000)의 포럼·행정·집행 절차 (*판정 및 운영 의무*).
+- 함께 읽을 조항: 제3장 [보호 특성](definitions/community_and_fairness.md#defp-s33-protected-characteristics), [언어·문화·유산](definitions/living_conditions_and_belonging.md#defc-s12-language-culture-and-heritage); 토착민 및 영토의 연속성에 관한 쟁점은 제3장 [토착민의 연속성](definitions/living_conditions_and_belonging.md#defc-s11-indigenous-continuity) (*공동체에 뿌리를 둔 권리 바닥; 이를 담당하는 조항은 **제VI-C조**(차별 금지)와 **제I-A조**(환경적 전제조건 및 생태계 온전성)*)을 따르며, [제I-A조](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*생태계 온전성의 전제조건*)와 [제23장](core_22.000_incorporation.md#chapter-twenty-three-incorporation-bridge) (*채택 관할권의 규율*)로 연결됩니다.
 
 </details>
 
@@ -57,7 +57,7 @@
   - 권리에 영향을 주는 오류나 피해가 발생하면 **제XVII-A조** (*신뢰성과 믿을 수 있음의 기준*) 및 **제XVII-B조** (*구제와 시정에 대한 권리*)에 따라 적시에 이의를 제기할 수 있는 심사를 받고 비례적인 구제를 제공할 것.
 - **결정뿐 아니라 양상:** 해당되는 경우 부담과 혜택의 배분 양상은 제3장 [실질적 공정성](definitions/community_and_fairness.md#defp-s35-substantive-fairness)을 충족해야 합니다.
 - **언어·문화·유산:** 차별 금지 규칙은 언어, 문화적 소속, 유산, 전통 및 이와 유사한 문화 정체성 특성을 보호합니다. 언어 사용, 문화적 실천, 유산 전승, 그리고 이를 유지하는 체계에 참여할 권리도 포함됩니다. 효율성, 상호운용성, 플랫폼 통합, 접근성 비용 또는 번역 부담이라는 설명만으로는 필요성과 비례성이 충족되지 않습니다.
-- **토착민 및 영토의 연속성:** 토착민의 연속성 및 영토 연속성 문제를 **Article I-A** (*환경적 선결 조건 및 생태적 완전성*)와 [제24장](core_24.000_incorporation.md)으로 보내는 일이, 채택자가 자국 법률이나 구속력 있는 외부 문서에 따라 이미 부담하는 토지, 협의 또는 자유롭고 사전적이며 충분한 정보에 기초한 동의 의무를 축소하는 데 이용되어서는 안 된다. 이 헌법은 역사적 토지 소유권을 판정하거나 그 자체로 반환을 요구하지 않는다.
+- **토착민 및 영토의 연속성:** 토착민의 연속성 및 영토 연속성 문제를 **Article I-A** (*환경적 선결 조건 및 생태적 완전성*)와 [제23장](core_22.000_incorporation.md)으로 보내는 일이, 채택자가 자국 법률이나 구속력 있는 외부 문서에 따라 이미 부담하는 토지, 협의 또는 자유롭고 사전적이며 충분한 정보에 기초한 동의 의무를 축소하는 데 이용되어서는 안 된다. 이 헌법은 역사적 토지 소유권을 판정하거나 그 자체로 반환을 요구하지 않는다.
 - **포럼, 행정기관, 집행기관:** 포럼이나 행정기관 또는 집행기관이 사안을 처리할 때에는 다음 각 조항 중 해당 사안에 적용되는 조항을 준수하는지 확인해야 한다.
   - **VI** — 제VI조: 동등한 기본권;
   - **X** — 제X장: 자기결정, 행위 능력 및 참여;

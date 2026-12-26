@@ -1,6 +1,6 @@
 <!-- locale: pt -->
 <!-- source-file-sha256: 9903fc88da961ae819b4f796b650031de4a5e93c86a34eca3aef6463a8ac7b65 -->
-<!-- canonical-section-sha256: 3914ec473361ec753529520e013c66cc8e392e67a69b3926c09666e514dbc666 -->
+<!-- canonical-section-sha256: abf8727b38ca354ec26b75f7d6c8132ef2f6255c78788a2b6cadf3222f6a8b22 -->
 <!-- source-title: Article XXV-E: Recognized Sentients and Non-Territorial Participation -->
 <!-- source-anchor: #article-xxv-e-recognized-sentients-and-non-territorial-participation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
 - Origem: [Capítulo Dois §7 Liberdade](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) e [Capítulo Dois §16.4 Auto-organização Alinhada](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) (2.040 §16.4).
-- Ler em conjunto com: [Artigo XXV-C](#article-xxv-c-non-statelessness) (*Proibição da Apatridia*) para o piso contra zero regimes; [Artigo XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) (*Responsabilidade de Reconhecimento, Continuidade Provisória e Status Restrito*) para responsáveis, reconhecimento provisório e status restrito; [Artigo X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Participação na Governança e Direito de Voto*) e [Subcore 20-C Direito de Voto](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) para franquia; [Artigo XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*Status de Participação e de Status*) para posição de contribuição e credenciais de competência; [Subcore 4-A Tipos de Dados](subcore_04.010_data_types.md#subcore-4-a-data-types) para privacidade e proteção de identidade.
+- Ler em conjunto com: [Artigo XXV-C](#article-xxv-c-non-statelessness) (*Proibição da Apatridia*) para o piso contra zero regimes; [Artigo XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) (*Responsabilidade de Reconhecimento, Continuidade Provisória e Status Restrito*) para responsáveis, reconhecimento provisório e status restrito; [Artigo X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Participação na Governança e Direito de Voto*) e [Subcore 18-C Direito de Voto](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement) para franquia; [Artigo XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*Status de Participação e de Status*) para posição de contribuição e credenciais de competência; [Subcore 4-A Tipos de Dados](subcore_04.010_data_types.md#subcore-4-a-data-types) para privacidade e proteção de identidade.
 </details>
 
 <details>
@@ -38,7 +38,7 @@ Um [Sentient Reconhecido](definitions/living_conditions_and_belonging.md#defp-s5
   - acessar fóruns independentes e [Reparação e Remediação](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation).
 
   Fronteiras físicas, cidadania de Estado externo, falta de residência física ou substrato não podem impedir um sentient de pedir reconhecimento, participar ou contribuir em uma comunidade adotante virtual ou não territorial.
-- **Participação não territorial versus franquia territorial local:** O reconhecimento garante posição no Piso de Direitos, vias de contribuição e participação comunitária não territorial. Quando o regime adotante também governa território físico (como terras, infraestrutura local ou residência física), pode vincular votação puramente local ou acolhimento físico a interesse local ou residência segundo o **Artigo X-B** (*Participação na Governança e Direito de Voto*) e o [Subcore 20-C Direito de Voto](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement), sem reduzir direitos básicos, crédito por contribuição ou participação não territorial de um sentient reconhecido.
+- **Participação não territorial versus franquia territorial local:** O reconhecimento garante posição no Piso de Direitos, vias de contribuição e participação comunitária não territorial. Quando o regime adotante também governa território físico (como terras, infraestrutura local ou residência física), pode vincular votação puramente local ou acolhimento físico a interesse local ou residência segundo o **Artigo X-B** (*Participação na Governança e Direito de Voto*) e o [Subcore 18-C Direito de Voto](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement), sem reduzir direitos básicos, crédito por contribuição ou participação não territorial de um sentient reconhecido.
 
 **Segurança transfronteiriça e pluralismo:**
 

@@ -7,7 +7,7 @@ Unreviewed draft from Def.A2.4, source SHA-256 `0df54c7d7bca8ab04794d6ff358e7395
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- యజమాని: [Chapter Sixteen §5.7 Keeping Forum Case Records](../core_16.000_forum.md#57-keeping-forum-case-records) (16.000 §5.7), మరియు [Chapter Twenty-Four §3.2 Custody Chain](../core_24.000_incorporation.md#32-custody-chain); [Subcore 17-D §4 Retention Classes and Physical Backup](../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)తో కలిపి చదవండి.
+- యజమాని: [Chapter Fifteen §5.7 Keeping Forum Case Records](../core_15.000_forum.md#57-keeping-forum-case-records) (15.000 §5.7), మరియు [Chapter Twenty-Three §3.2 Custody Chain](../core_22.000_incorporation.md#32-custody-chain); [Subcore 15-D §4 Retention Classes and Physical Backup](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)తో కలిపి చదవండి.
 - దీనితో చదవండి:
   - [Constitutional Library](forums_and_routing.md#defa22-constitutional-library),
   - [Constitutional Archive](forums_and_routing.md#defa21-constitutional-archive),
@@ -21,9 +21,9 @@ Unreviewed draft from Def.A2.4, source SHA-256 `0df54c7d7bca8ab04794d6ff358e7395
 *సరళంగా చెప్పాలంటే: రాజ్యాంగ క్రమాన్ని తిరిగి నిర్మించడానికి తప్పనిసరిగా అవసరమైన సమాచారాన్ని—దత్తత మరియు సంరక్షణ రికార్డులతో సహా—అవసరమైన రికార్డు కాపాడుతుంది. ఒకే విపత్తు, స్వాధీనం లేదా ఆక్రమణ దానిని చెరిపివేయలేని విధంగా దాని భౌతిక ప్రతులు ఒకటి కంటే ఎక్కువ ప్రాంతాల్లో ఉంచబడతాయి.*
 
 - **ఇది ఏమిటి**
-  - **పరిధిలో ఉన్నవి:** [Subcore 17-D §4 Retention Classes and Physical Backup](../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) జాబితా చేసినట్లుగా, నష్టాన్ని రాజ్యాంగ క్రమం పూడ్చలేని, సాధారణం కాని [Forum Case Record](forums_and_routing.md#defa25-forum-case-record) నమోదు, లేదా [Constitutional Library](forums_and_routing.md#defa22-constitutional-library) లేదా [Constitutional Archive](forums_and_routing.md#defa21-constitutional-archive) యొక్క రిజిస్టర్ లేదా సూచిక.
+  - **పరిధిలో ఉన్నవి:** [Subcore 15-D §4 Retention Classes and Physical Backup](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) జాబితా చేసినట్లుగా, నష్టాన్ని రాజ్యాంగ క్రమం పూడ్చలేని, సాధారణం కాని [Forum Case Record](forums_and_routing.md#defa25-forum-case-record) నమోదు, లేదా [Constitutional Library](forums_and_routing.md#defa22-constitutional-library) లేదా [Constitutional Archive](forums_and_routing.md#defa21-constitutional-archive) యొక్క రిజిస్టర్ లేదా సూచిక.
       - ప్రతి [Constitutional Collision Record](interpretation_and_compliance.md#defi-i3-constitutional-collision-record) కూడా అవసరమైన రికార్డే.
-      - దత్తత శ్రేణిలోని దత్తత రికార్డులు, అలాగే [Chapter Twenty-Four §3.2 Custody Chain](../core_24.000_incorporation.md#32-custody-chain) కోరే సంరక్షణ రికార్డులు కూడా అవసరమైన రికార్డులే.
+      - దత్తత శ్రేణిలోని దత్తత రికార్డులు, అలాగే [Chapter Twenty-Three §3.2 Custody Chain](../core_22.000_incorporation.md#32-custody-chain) కోరే సంరక్షణ రికార్డులు కూడా అవసరమైన రికార్డులే.
       - ఏ అక్షంలోనైనా 5 లేదా అంతకంటే ఎక్కువ స్థానం కలిగిన [Standing Record](standing.md#defa312-standing-record) కూడా అవసరమైన రికార్డే ([Subcore 10-B §8.5 Physical Backup and Certified Copies](../subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)). దాని భౌతిక ప్రతులు వేర్వేరు ప్రాంతాల్లో కనీసం మూడు వేర్వేరు ప్రదేశాల్లో ఉంచాలి; తద్వారా ఒక విపత్తు, స్వాధీనం, చట్టపరమైన ఆదేశం లేదా ఆక్రమణ అన్ని ప్రతులనూ చేరుకోలేవు.
       - ప్రతి [Major Influencer](governance_architecture.md#defa-s47-major-influencer) యొక్క రికార్డు కూడా అవసరమైన రికార్డే ([Subcore 7-I §7.2 The Major-Influencer Record](../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record)).
       - [Article XXVI-D](../core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) (*అసాధారణ అధికారాల చట్ట రికార్డులు*) కింద అసాధారణ అధికారాల ప్రతి Act Record కూడా అవసరమైన రికార్డే.

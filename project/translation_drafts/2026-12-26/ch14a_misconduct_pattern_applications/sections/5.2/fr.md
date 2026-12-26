@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 53832a1511ba3c8e35f91d1446950ddcb0348ff6795759991992eef84b7cc224 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: dfbae532949e5dae9b75774a8548e0c25c7ca4aa7400e1c81dc2ebc7b6676d48 -->
 <!-- source-title: 5.2 Unlawful or Unconstitutional Command Conduct -->
 <!-- source-anchor: #52-unlawful-or-unconstitutional-command-conduct -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,7 +19,7 @@
   - **Chapitre douze :**
     - [Chapitre douze §4.4.4](core_12.000_violation_consequences.md#444-collective-accountability) (12.000 §4.4.4) (*Responsabilité collective et participation par acquiescement*);
     - [Chapitre douze §4.4.3](core_12.000_violation_consequences.md#443-duty-to-resist) (12.000 §4.4.3) (*Devoir de résister aux instructions illicites ou inconstitutionnelles*).
-- Contexte d’intégrité et de gouvernance : [Chapitre Seize](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) pour l’orientation vers la famille Intégrité si la qualification définitive du chapitre quatorze est l’enjeu principal ; [Chapitre Vingt](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000) si l’autorité, la gestion ou la légitimité du rôle sont substantiellement déformées ; [Chapitre Quatre](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Plancher des droits si les ordres illicites ou inconstitutionnels touchent les droits protégés, la contestation, l’examen ou la réparation.
+- Contexte d’intégrité et de gouvernance : [Chapitre Quinze](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) pour l’orientation vers la famille Intégrité si la qualification définitive du chapitre quatorze est l’enjeu principal ; [Chapitre Dix-Neuf](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) si l’autorité, la gestion ou la légitimité du rôle sont substantiellement déformées ; [Chapitre Quatre](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Plancher des droits si les ordres illicites ou inconstitutionnels touchent les droits protégés, la contestation, l’examen ou la réparation.
 - Lire avec :
   - **Responsabilité:**
     - [Responsabilité](definitions/apex_accountability_leg.md#accountability),

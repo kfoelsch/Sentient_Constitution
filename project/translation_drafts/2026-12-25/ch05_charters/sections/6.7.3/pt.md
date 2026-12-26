@@ -1,6 +1,6 @@
 <!-- locale: pt -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 1eaf951ef48be27056dee64aac2deb37a5692be322f2ab38b5019922efddad78 -->
+<!-- canonical-section-sha256: af05efbf1acde4d68463dd670a129c32313ff135e8497204da1045bad70e7bc8 -->
 <!-- source-title: 6.7.3 If Events Remove the Last Qualified Substitute -->
 <!-- source-anchor: #673-if-events-remove-the-last-qualified-substitute -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,6 +19,6 @@ Se um acontecimento imprevisível deixar um desses assentos sem titular qualific
 
   - **Máximos:** 7 dias para o Nível A, 14 para o Nível B, 30 para o Nível C e 60 para o Nível L (os prazos de resolução da tabela em [§3.6](#36-if-a-system-charter-or-institutional-charter-is-missing)).
 
-  - **Emergência de Nível A:** em emergência de Nível A com vida ou direitos graves em risco, o prazo padrão de verificação é de 3 dias, o limite da etapa protetiva em [17 §5](core_17.000_forum_families_escalation_timeliness_support.md#time-scale-settings) (*Níveis de escala temporal*).
+  - **Emergência de Nível A:** em emergência de Nível A com vida ou direitos graves em risco, o prazo padrão de verificação é de 3 dias, o limite da etapa protetiva em [17 §5](core_15.000_forum_families_escalation_timeliness_support.md#time-scale-settings) (*Níveis de escala temporal*).
 
   - **Até concluir a verificação de formação:** o substituto não pode praticar sozinho nenhum ato vinculante.

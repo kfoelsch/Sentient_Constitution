@@ -7,7 +7,7 @@
 > **Corpus edition pin:** `SC-Corpus-2026.11.25`
 > **Status:** current
 >
-> This page is a **reader handbook**. It is **not** the Constitution itself and **cannot change** the core. **Pre-release.** Reading it is not [adopting this Constitution](../../../core_22.000_amendment_ratification.md#12-ratification-and-adoption). It does **not** override local, national, or international law ([Chapter Twenty-Three §7](../../../core_23.000_expansion_supremacy.md#7-relation-to-applicable-external-law)). It does not create a new legal type. It is not an official record of verified help or harm. If this page and the core disagree, the core wins.
+> This page is a **reader handbook**. It is **not** the Constitution itself and **cannot change** the core. **Pre-release.** Reading it is not [adopting this Constitution](../../../core_21.000_amendment_ratification.md#12-ratification-and-adoption). It does **not** override local, national, or international law ([Chapter Twenty-Two §7](../../../core_22.000_expansion_supremacy.md#7-relation-to-applicable-external-law)). It does not create a new legal type. It is not an official record of verified help or harm. If this page and the core disagree, the core wins.
 
 </details>
 
@@ -25,13 +25,13 @@ Something broke. Those running the system want to skip telling you, and skip you
 - **Today:** “We’ll tell you when it is feasible.” Feasible never arrives.
 - **With this Constitution:** Fast containment is allowed when harm is imminent. Skipping notice and challenge **permanently** is not. Restore them on a published clock.
 
-See: [Chapter Seventeen §6 Emergency measures and continuation burden](../../../core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden); [Emergency](../../STEWARD_ENTRY_DOORS.md#emergency).
+See: [Chapter Sixteen §6 Emergency measures and continuation burden](../../../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden); [Emergency](../../STEWARD_ENTRY_DOORS.md#emergency).
 
 **The clock is not a slogan.**
 - **Today:** Process, hop count, or “read more files” eats the window while harm continues.
 - **With this Constitution:** Restore notice and challenge on the same stake-scaled clocks already used for timely resolution. Continuation past the bound needs a documented showing, not a vibe.
 
-See: [Chapter Seventeen §6 restore-challenge windows](../../../core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden); [Delay](../../STEWARD_ENTRY_DOORS.md#delay).
+See: [Chapter Sixteen §6 restore-challenge windows](../../../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden); [Delay](../../STEWARD_ENTRY_DOORS.md#delay).
 
 **Blocking documented containment until full notice can also fail.**
 - **Today:** A survival-critical deferral is already written down. Someone refuses to contain until every notice is perfect.
@@ -51,7 +51,7 @@ See: [Emergency](../../STEWARD_ENTRY_DOORS.md#emergency).
 
 - A right to block a documented highest-urgency containment until a meeting is perfect.
 - A permanent extra rulebook that replaces ordinary rights because someone said “crisis.”
-- Enforcement against a body that has not agreed to follow this Constitution ([Chapter Twenty-Four §5](../../../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority)).
+- Enforcement against a body that has not agreed to follow this Constitution ([Chapter Twenty-Three §5](../../../core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority)).
 
 ## If you want to look further
 

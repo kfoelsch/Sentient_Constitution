@@ -1,6 +1,6 @@
 <!-- locale: mr -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 1683bc0efd0c50b5c8beb48203d92707d2967e4bc1473a43757530c6dee48c63 -->
+<!-- canonical-section-sha256: c13dfd66d4e71e8d3bcee586a04887863dead8a99e8930dd40479667e8d5415d -->
 <!-- source-title: 3. How Designation Decisions Work — Continuity and Tetrad-Capture Frame -->
 <!-- source-anchor: #3-how-designation-decisions-work--continuity-and-tetrad-capture-frame -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*ऐच्छिक सार्वजनिक उत्तरदायित्व अभिव्यक्ती (संविधानविरोधी)*).
 - नमुन्यांचे उपयोग: [उपप्रकरण 14-A — §3](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity) (*नामनिर्दिष्ट नमुने त्याच संविधानविरोधी गैरवर्तन निर्धारण निकषांकडे पाठवले जातात*).
 - बदलमार्गाची सीमा: [§3.2](#32-exclusive-authority-to-issue-a-final-acmd) (*अंतिम ACMD जारी करण्याचा एकमेव अधिकार*).
-- सोबत वाचा: [प्रकरणे एकवीस ते तेवीस](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) जेथे **प्रतिगामी फसवणूक** व बदलमार्गाचे वर्तन लागू करू शकते **निकष १–४** (*जाणूनबुजून फसवण्याचा हेतू*; *जाणूनबुजून बनावटपणा किंवा दडपशाही*; *महत्त्वपूर्ण मागे नेणारा परिणाम*; आणि *कारणात्मकदृष्ट्या महत्त्वाचे वर्तन*).
+- सोबत वाचा: [प्रकरणे एकवीस ते तेवीस](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) जेथे **प्रतिगामी फसवणूक** व बदलमार्गाचे वर्तन लागू करू शकते **निकष १–४** (*जाणूनबुजून फसवण्याचा हेतू*; *जाणूनबुजून बनावटपणा किंवा दडपशाही*; *महत्त्वपूर्ण मागे नेणारा परिणाम*; आणि *कारणात्मकदृष्ट्या महत्त्वाचे वर्तन*).
 - चतुष्टयाचे घटक: **सहभाग**, **निरीक्षण**, **उत्तरदायित्व**, **वेळबद्धता** (मोठ्या प्रमाणावर चतुष्टयाचा ताबा). प्रमुख ध्येये: **सातत्य** (प्रमुख), **भरभराट**. [महत्त्वपूर्ण हित](core_00.000_preamble.md#material-stake) चे प्रमाण हमी व गंभीरतेला लागू होते.
 </details>
 

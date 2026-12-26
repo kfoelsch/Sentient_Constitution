@@ -1,6 +1,6 @@
 <!-- locale: ru -->
 <!-- source-file-sha256: 3a256a1039d7152d7e9a5b13341424b4338407bf67b32913c839dfc6b5ac737f -->
-<!-- canonical-section-sha256: 95d86e5a6a2f10358bcd523bf5e54cf856546ca4613644238ea725afa3f97fd9 -->
+<!-- canonical-section-sha256: e933fedf65c401a588551424fd26cb2032e4c158648ed4b0000183e1b28b8f45 -->
 <!-- source-title: 4.5 Effects of Denial and Revocation for an Institution -->
 <!-- source-anchor: #45-effects-of-denial-and-revocation-for-an-institution -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,7 +28,7 @@
 
      Только этот форум решает вопрос о приостановке, внешнем управлении, структурном разделении или роспуске. Этот файл их не создает.
    - **Форуму, компетентному в отношении названного существа:** если вывод основан на ненастоящем должностном лице или использовании института существом для нарушения, ведущий форум также передает факты компетентному форуму.
-   - **К блокировке или временной приостановке:** при подтвержденном выводе о нарушении дело передается к Блокировке статуса полномочий института по [Глава Двенадцать §4.5 Специальные блокировки](core_12.000_violation_consequences.md#45-special-locks). Если дело отвечает только основаниям [Временная приостановка](definitions/accountability_and_redress.md#defa-s113-interim-hold), применяется процедура [Глава Семнадцать §4 Временная приостановка пути названного обладающего чувствительностью существа](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). Приостановка опирается на полномочия этого существа, а не института.
+   - **К блокировке или временной приостановке:** при подтвержденном выводе о нарушении дело передается к Блокировке статуса полномочий института по [Глава Двенадцать §4.5 Специальные блокировки](core_12.000_violation_consequences.md#45-special-locks). Если дело отвечает только основаниям [Временная приостановка](definitions/accountability_and_redress.md#defa-s113-interim-hold), применяется процедура [Глава Шестнадцать §4 Временная приостановка пути названного обладающего чувствительностью существа](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). Приостановка опирается на полномочия этого существа, а не института.
 6. **Статус:** только через [Подкорпус 9-F §6 Связь со статусом](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing). Это относится и к отказу в первой сертификации: выводы могут служить входными данными по [Подкорпус 9-F §6.2 Каждый результат сертификации](subcore_09.060_institutional_alignment_certification_records_recertification.md#62-every-certification-outcome) на тех же условиях, что и любой иной результат.
 
 Нецертифицированный институт может существовать, публиковать Хартию, работать и подавать новую заявку по Подкорпусу 8-D §4.4.5 (*Не постоянный запрет*). Новые существенные полномочия нельзя осуществлять до их подтверждения повторной сертификацией ([Подкорпус 9-F §4.2.2 Повторная сертификация при новых существенных полномочиях](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority)).

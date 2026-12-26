@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: 9903fc88da961ae819b4f796b650031de4a5e93c86a34eca3aef6463a8ac7b65 -->
-<!-- canonical-section-sha256: 1e057d3b133ba74691154e53ba012e2e875fc2d7c4aca5d1ec14f7fe9d0123d1 -->
+<!-- canonical-section-sha256: 716b5656cb9f968f7a98b7f36e54d905993fdaa2d5a001ebf9c34dff5fce1234 -->
 <!-- source-title: Article XXV-B: Refuge from Non-Compliance -->
 <!-- source-anchor: #article-xxv-b-refuge-from-non-compliance -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -43,4 +43,4 @@
   - **제I-A조**(*환경적 전제 조건과 생태적 완전성*)를 축소해서는 안 된다.
   - 계속 머무르는 것이 생존, 존엄성, 권리 기본선 접근, 조작으로부터의 자유를 중대하게 해치는 경우 **이동과 이전**을 없애서는 안 된다.
 
-[XXIV](core_24.000_incorporation.md)
+[XXIV](core_22.000_incorporation.md)

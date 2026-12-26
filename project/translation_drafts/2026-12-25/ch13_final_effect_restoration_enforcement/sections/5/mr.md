@@ -1,6 +1,6 @@
 <!-- locale: mr -->
 <!-- source-file-sha256: 4a3e6f7c8aaa6fca7f25228f78a1c47eae1da4619e7437e114749a367da0d0ef -->
-<!-- canonical-section-sha256: 5f7a48f2a109234ee9bea0a703bc49fe210b71c649916d08a3b6559bc5726883 -->
+<!-- canonical-section-sha256: 8e3c7a199633cc3cc929ade56d40a7c2f005f576bdcc35f3eca6014ebd00cbf6 -->
 <!-- source-title: 5. Enforcement Realism and Remedy Systems -->
 <!-- source-anchor: #5-enforcement-realism-and-remedy-systems -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -8,7 +8,7 @@
 <a id="5-enforcement-realism-and-remedy-systems"></a>
 ### 5. अंमलबजावणीतील वास्तववाद आणि निवारण प्रणाली
 
-<strong><span style="color: #2563eb;">अंमलबजावणी:</span></strong> [निवारण व्यवस्था व संस्थात्मक दाद देण्याची क्षमता](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+<strong><span style="color: #2563eb;">अंमलबजावणी:</span></strong> [निवारण व्यवस्था व संस्थात्मक दाद देण्याची क्षमता](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity).
 
 *सोप्या शब्दांत, स्थायी परिणाम व निवारण प्रत्यक्ष संस्था ते पुरवू शकतात तेव्हाच अर्थपूर्ण ठरतात. हा विभाग त्या यंत्रणेला [प्रकरण दोन §6.1 सुधारणा व निवारण](core_02.000_values_principles.md#61-correction-and-remedy) चे तत्त्व लागू करतो. दैनंदिन कर्मचारी, निधी, प्रलंबित काम आणि उत्तराधिकाराचे नियम संस्थांच्या स्तरात आहेत.*
 
@@ -22,7 +22,7 @@
   - पुढील अंमलबजावणीवर देखरेख करणे,
   - संरक्षणांची अंमलबजावणी करणे, आणि
   - कुलपांचे पुनरावलोकन करणे.
-- **यासोबत वाचा:** **अनुच्छेद XVII-B** (*निवारण व भरपाईचा हक्क*), आणि मंचाच्या पर्यवेक्षणासाठी [सोळावे प्रकरण](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases).
+- **यासोबत वाचा:** **अनुच्छेद XVII-B** (*निवारण व भरपाईचा हक्क*), आणि मंचाच्या पर्यवेक्षणासाठी [पंधरावे प्रकरण](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases).
 
 स्थायी एकत्रीकरण अपयशी ठरते जेव्हा परिणाम केवळ कागदावर असतात. स्वीकारकर्त्यांनी पुढील गोष्टींसाठी व्यावहारिक व वेळेवर उपलब्ध क्षमता राखावी
 

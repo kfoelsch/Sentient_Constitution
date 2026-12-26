@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 8107d879e454c9a6626b47dab274e0c04454026281bb43e46ced0b9c65d0da02 -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
+<!-- canonical-section-sha256: 2f794a79d4997b966e0697655d19b4e5284a7440bad4db5d6b31d108e933c945 -->
 <!-- source-title: Article XXXIII-G: Non-Compliant Property and Systems; Voluntary Turnover Incentives -->
 <!-- source-anchor: #article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -42,7 +42,7 @@
 
 - 입증 가능한 **필요성**과 **비례성**을 갖추고 최소 제한·기간 한정·심사 가능 제약 원칙을 준수할 것.
 - 조치와 함께 통지와 명시된 사유를 제공하고, 연기가 엄격히 필요한 경우에는 restore-challenge 기간 안에 이를 복구할 것(장 17 §5). 실행 가능한 이의제기 경로도 제공할 것.
-- 제VI-C조와 V-B조 및 실질적 공정성에 따라 **차별적**, **구실을 위한**, **선택적** 집행을 방지할 것. · [최소 제한, 기한 및 심사 가능한 제약 원칙](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) · [17 §5 적시 해결](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) · [실질적 공정성](definitions/community_and_fairness.md#defp-s35-substantive-fairness)
+- 제VI-C조와 V-B조 및 실질적 공정성에 따라 **차별적**, **구실을 위한**, **선택적** 집행을 방지할 것. · [최소 제한, 기한 및 심사 가능한 제약 원칙](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) · [17 §5 적시 해결](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) · [실질적 공정성](definitions/community_and_fairness.md#defp-s35-substantive-fairness)
 
 박탈 또는 제한의 주된 효과가 시정, 원상회복, 보존 또는 장래 보호를 초과하면 제XXIX-B조(“제한의 하한”)가 적용된다.
 

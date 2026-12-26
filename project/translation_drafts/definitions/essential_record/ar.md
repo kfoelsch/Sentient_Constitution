@@ -4,7 +4,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">التتبّع</span></strong></summary>
 
-- الجهة المالكة: [الفصل السادس عشر §5.7 حفظ سجلات قضايا المنتدى](../core_16.000_forum.md#57-keeping-forum-case-records) (16.000 §5.7) و[الفصل الرابع والعشرون §3.2 سلسلة الحيازة](../core_24.000_incorporation.md#32-custody-chain)؛ يُقرأ مع [الجزء الفرعي 17-D §4 فئات الاحتفاظ والنسخ الاحتياطي المادي](../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup).
+- الجهة المالكة: [الفصل الخامس عشر §5.7 حفظ سجلات قضايا المنتدى](../core_15.000_forum.md#57-keeping-forum-case-records) (15.000 §5.7) و[الفصل الثالث والعشرون §3.2 سلسلة الحيازة](../core_22.000_incorporation.md#32-custody-chain)؛ يُقرأ مع [الجزء الفرعي 16-D §4 فئات الاحتفاظ والنسخ الاحتياطي المادي](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup).
 - يُقرأ مع:
   - [المكتبة الدستورية](forums_and_routing.md#defa22-constitutional-library)،
   - [الأرشيف الدستوري](forums_and_routing.md#defa21-constitutional-archive)،
@@ -19,9 +19,9 @@
 
 - **ماهيته**
   - **ضمن النطاق:**
-    - **يشمل:** قيدًا غير اعتيادي في [سجل قضية المنتدى](forums_and_routing.md#defa25-forum-case-record)، أو سجلًا أو فهرسًا في [المكتبة الدستورية](forums_and_routing.md#defa22-constitutional-library) أو [الأرشيف الدستوري](forums_and_routing.md#defa21-constitutional-archive)، بحيث لا يستطيع النظام الدستوري إصلاح فقدانه، كما يبيّن [الجزء الفرعي 17-D §4 فئات الاحتفاظ والنسخ الاحتياطي المادي](../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup).
+    - **يشمل:** قيدًا غير اعتيادي في [سجل قضية المنتدى](forums_and_routing.md#defa25-forum-case-record)، أو سجلًا أو فهرسًا في [المكتبة الدستورية](forums_and_routing.md#defa22-constitutional-library) أو [الأرشيف الدستوري](forums_and_routing.md#defa21-constitutional-archive)، بحيث لا يستطيع النظام الدستوري إصلاح فقدانه، كما يبيّن [الجزء الفرعي 16-D §4 فئات الاحتفاظ والنسخ الاحتياطي المادي](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup).
       - كل [سجل تصادم دستوري](interpretation_and_compliance.md#defi-i3-constitutional-collision-record) هو أيضًا سجل أساسي.
-      - سجلات الاعتماد في سلسلة الاعتماد وسجلات الحيازة التي يقتضيها [الفصل الرابع والعشرون §3.2 سلسلة الحيازة](../core_24.000_incorporation.md#32-custody-chain) هي أيضًا سجلات أساسية.
+      - سجلات الاعتماد في سلسلة الاعتماد وسجلات الحيازة التي يقتضيها [الفصل الثالث والعشرون §3.2 سلسلة الحيازة](../core_22.000_incorporation.md#32-custody-chain) هي أيضًا سجلات أساسية.
       - [السجل الدائم](standing.md#defa312-standing-record) الذي يبلغ موضعه 5 أو أكثر على أي من المحورين هو أيضًا سجل أساسي ([الجزء الفرعي 10-B §8.5 النسخ الاحتياطية المادية والنسخ المعتمدة](../subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)). وتُحفظ نسخته الاحتياطية المادية في ثلاثة أماكن منفصلة على الأقل وفي مناطق مختلفة، كي لا تصل كارثة أو مصادرة أو أمر قانوني أو استيلاء واحد إلى جميع النسخ.
       - سجل كل [مؤثر رئيسي](governance_architecture.md#defa-s47-major-influencer) هو أيضًا سجل أساسي ([الجزء الفرعي 7-I §7.2 سجل المؤثر الرئيسي](../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record)).
       - كل سجل قانون للسلطات الاستثنائية بموجب [المادة XXVI-D](../core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) (*سجلات القوانين للسلطات الاستثنائية*) هو أيضًا سجل أساسي.

@@ -1,6 +1,6 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 8107d879e454c9a6626b47dab274e0c04454026281bb43e46ced0b9c65d0da02 -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
+<!-- canonical-section-sha256: 2f794a79d4997b966e0697655d19b4e5284a7440bad4db5d6b31d108e933c945 -->
 <!-- source-title: Article XXXIII-G: Non-Compliant Property and Systems; Voluntary Turnover Incentives -->
 <!-- source-anchor: #article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -41,8 +41,8 @@ Um plano documentado de Transição de Adoção conforme o Artigo XXXIII-A (*Ado
 Toda privação ou programa de incentivos no âmbito da Transição de Adoção deve cumprir o seguinte:
 
 - o Princípio da Restrição Menos Restritiva, Limitada no Tempo e Revisável, com **Necessidade** e **Proporcionalidade** demonstráveis;
-- aviso e razões declaradas junto com a medida ou, se o adiamento for estritamente necessário, sua restauração dentro do prazo de restauração da contestação (Capítulo 17 §5), além de um caminho praticável para contestar;
-- salvaguardas contra aplicação **discriminatória**, **pretextual** ou **seletiva** nos termos dos Artigos VI-C e V-B e da Equidade Substantiva. · [Restrição menos restritiva, limitada no tempo e revisável](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) · [17 §5 Resolução Oportuna](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) · [Equidade Substantiva](definitions/community_and_fairness.md#defp-s35-substantive-fairness)
+- aviso e razões declaradas junto com a medida ou, se o adiamento for estritamente necessário, sua restauração dentro do prazo de restauração da contestação (Capítulo 16 §5), além de um caminho praticável para contestar;
+- salvaguardas contra aplicação **discriminatória**, **pretextual** ou **seletiva** nos termos dos Artigos VI-C e V-B e da Equidade Substantiva. · [Restrição menos restritiva, limitada no tempo e revisável](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) · [17 §5 Resolução Oportuna](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) · [Equidade Substantiva](definitions/community_and_fairness.md#defp-s35-substantive-fairness)
 
 Uma privação ou restrição cujo efeito principal exceda correção, restituição, preservação ou proteção futura aciona o Artigo XXIX-B (*Pisos de Restrição*).
 

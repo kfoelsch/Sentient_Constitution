@@ -1,6 +1,6 @@
 <!-- locale: ru -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 1683bc0efd0c50b5c8beb48203d92707d2967e4bc1473a43757530c6dee48c63 -->
+<!-- canonical-section-sha256: c13dfd66d4e71e8d3bcee586a04887863dead8a99e8930dd40479667e8d5415d -->
 <!-- source-title: 3. How Designation Decisions Work — Continuity and Tetrad-Capture Frame -->
 <!-- source-anchor: #3-how-designation-decisions-work--continuity-and-tetrad-capture-frame -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*Добровольное публичное выражение подотчетности (антиконституционное)*).
 - Применение моделей: [Подъядерный раздел 14-A — §3](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity) (*названные модели направляются к тем же критериям квалификации антиконституционного проступка*).
 - Граница процедуры изменения: [§3.2](#32-exclusive-authority-to-issue-a-final-acmd) (*Исключительное полномочие выносить окончательную ACMD*).
-- Читать вместе с: [Главы с Двадцать первой по Двадцать третью](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) where **регрессивный обман** и поведение при изменении может затрагивать **критерии 1–4** (*Намеренное введение в заблуждение*; *Заведомая фальсификация или сокрытие*; *Существенный эффект отката*; и *Причинно значимое поведение*).
+- Читать вместе с: [Главы с Двадцать первой по Двадцать третью](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) where **регрессивный обман** и поведение при изменении может затрагивать **критерии 1–4** (*Намеренное введение в заблуждение*; *Заведомая фальсификация или сокрытие*; *Существенный эффект отката*; и *Причинно значимое поведение*).
 - Звенья тетрады: **участие**, **надзор**, **подотчетность**, **своевременность** (масштабный захват тетрады). Основные цели: **Преемственность**  (основная), **Процветание**. [существенная ставка](core_00.000_preamble.md#material-stake) масштаб применяется к гарантиям и тяжести.
 </details>
 

@@ -1,6 +1,6 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 0f913da07a9f9f06ed769c4f8df9481cb73f7ae2391829f70a9285be0a367ab8 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: 4f1bf8b0bbfe13ca4bb3a83166a979f17160fdb68442de1f0ec750bec863873e -->
 <!-- source-title: 9.4 Backup Record Custodian -->
 <!-- source-anchor: #94-backup-record-custodian -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,9 +10,9 @@
 
 *Tarafın çatışmasız muhafızı yoksa dışarıdan biri Kaydı tutmalıdır. **Yedek Kayıt Muhafızı** onaylanan Kaydı girip tutar. Olguları doğrulamaz, bunu Yedek Kayıt Yetkilisi veya başka açma yetkilisi yapar, itiraz dinlemez. Gecikirse Kayıt onu tutan veya muhafız atayan foruma gider.*
 
-Bu alt bölüm [Alt öz 10-B §7 Kayıt Muhafazası ve Açma Yetkisi](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (*Kayıt Muhafızı*; *Tek Kayıtta Çatışan Muhafız*; *Öz muhafaza yok*) ve [Bölüm Beş §6 Şart Rol Haritası ve Statü Kaydı Muhafazası](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) hükümlerini daraltmadan uygular. [§9.3 Yedek Kayıt Yetkilisi](#93-backup-record-authority) örnek alınır. Giriş triyajı (**CF-16.415 §4** (*Giriş Triyaj Kuruluşu*)), sicil yetkilileri ([§9.1 Kurumsal ve Yerel Sicil Yetkilileri](#91-institutional-and-local-registrars), [§9.2 Dürüstlük Sicil Yetkilisi](#92-integrity-registrar)), esas kurulları ve Yedek Kayıt Yetkilisi dışında kalır.
+Bu alt bölüm [Alt öz 10-B §7 Kayıt Muhafazası ve Açma Yetkisi](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (*Kayıt Muhafızı*; *Tek Kayıtta Çatışan Muhafız*; *Öz muhafaza yok*) ve [Bölüm Beş §6 Şart Rol Haritası ve Statü Kaydı Muhafazası](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) hükümlerini daraltmadan uygular. [§9.3 Yedek Kayıt Yetkilisi](#93-backup-record-authority) örnek alınır. Giriş triyajı (**CF-15.415 §4** (*Giriş Triyaj Kuruluşu*)), sicil yetkilileri ([§9.1 Kurumsal ve Yerel Sicil Yetkilileri](#91-institutional-and-local-registrars), [§9.2 Dürüstlük Sicil Yetkilisi](#92-integrity-registrar)), esas kurulları ve Yedek Kayıt Yetkilisi dışında kalır.
 
-**Konumu:** **Kurumsal** aile veya Tarafın çalıştığı ve etkilenenlerin yaşadığı yerel forum aynı bağımsızlık ve itiraz beklentileriyle Yedek Kayıt Muhafızı veya eşdeğerini tutar. Yedek Kayıt Yetkilisinden ayrıdır. Personel paylaşmazlar, aynı Kayıtta ikisini birden kimse gözetmez, çünkü hiçbir kuruluş hem doğrulayıp hem giremez. **CF-16.425** (*Dürüstlük güvenceleri, ele geçirmeye karşı işlemler ve kendi davasına bakmamaya destek*) çekilme kuralları bağlar ve gerekçelerini yayımlar.
+**Konumu:** **Kurumsal** aile veya Tarafın çalıştığı ve etkilenenlerin yaşadığı yerel forum aynı bağımsızlık ve itiraz beklentileriyle Yedek Kayıt Muhafızı veya eşdeğerini tutar. Yedek Kayıt Yetkilisinden ayrıdır. Personel paylaşmazlar, aynı Kayıtta ikisini birden kimse gözetmez, çünkü hiçbir kuruluş hem doğrulayıp hem giremez. **CF-15.425** (*Dürüstlük güvenceleri, ele geçirmeye karşı işlemler ve kendi davasına bakmamaya destek*) çekilme kuralları bağlar ve gerekçelerini yayımlar.
 
 **Ne zaman işler, neyi alır:**
 - **Şart boşluğu:** Boşluğun kaydından itibaren etkilenen kapsamdaki işletici Kayıtlarında tuttuğu Kayıt için açma yetkilisinin onayladığı her sürümü girip tutar. Her Kayıt bir muhafızda bütün kalır.
@@ -33,7 +33,7 @@ Bu alt bölüm [Alt öz 10-B §7 Kayıt Muhafazası ve Açma Yetkisi](subcore_10
 - Çatışma veya boşluk bitince muhafazayı kayıtlı devirle geri verir.
 
 **Yapmadıkları:**
-- Kaydı doğrulamaz veya onaylamaz ve tuttuğu Kayda itirazı dinlemez. İtiraz [Alt öz 10-B §4.7 Forum Sınırı](subcore_10.020_standing_assessment.md#47-forum-boundary) ve **CF-16.420** (*Temyiz, ikincil inceleme ve tüketme yolları*) uyarınca itiraz koltuğuna ya da ailesi dışındaki, örneğin Dürüstlük forumuna gider, ailesinin kuruluna gitmez.
+- Kaydı doğrulamaz veya onaylamaz ve tuttuğu Kayda itirazı dinlemez. İtiraz [Alt öz 10-B §4.7 Forum Sınırı](subcore_10.020_standing_assessment.md#47-forum-boundary) ve **CF-15.420** (*Temyiz, ikincil inceleme ve tüketme yolları*) uyarınca itiraz koltuğuna ya da ailesi dışındaki, örneğin Dürüstlük forumuna gider, ailesinin kuruluna gitmez.
 - Tarafın tüm deposunu almaz. Yalnız adlandırılan Kayıtları alır, kalanı değişmeden korunur. Parça almaz, Kayıt iziyle bütün geçer.
 - Bölüm On statü etkisi uygulamaz, esas sorunu çözmez veya Kaydın kalitesini ölçmez.
 - Sınıfı, kapsamı veya Sistem ya da Kurum Şartının geçerliliğini karara bağlamaz.
@@ -47,21 +47,21 @@ Bu alt bölüm [Alt öz 10-B §7 Kayıt Muhafazası ve Açma Yetkisi](subcore_10
 
 **Süre ve yedek:**
 - **Yanıt:** Tarafın sınıfına uygun A, B, C, L veya P giriş hedefinde muhafazayı kabul eder ya da Kaydı iletir, onay veya devir talebinden itibaren sayılır. Önce Yedek Kayıt Yetkilisinin süresi, sonra bu süre işler, ikisi de konu kademe süresinin içindedir, üzerine eklenmez.
-- **Sessizlik:** Yanıt yoksa Kayıt [Alt öz 10-B §4.7 Forum Sınırı](subcore_10.020_standing_assessment.md#47-forum-boundary) uyarınca foruma gider, forum tutar veya [Alt öz 10-B §7.10 Statü Kaydı Koltuğunu Kim Tutabilir](subcore_10.020_standing_assessment.md#710-who-may-hold-a-standing-record-seat) testlerini geçen muhafız atar. Özne, talepçi veya itirazcı hemen götürebilir. Kaydı tutan ya da muhafız atayan forum itirazı dinlemez. Kaçan hedef **CF-16.445** (*Forum performansı, birikim, yayın zamanlaması ve erişilebilirlik*) uyarınca kendi başarısızlığı olarak kaydedilip yayımlanır.
-- **Yoğunluk:** Açık talepler hedef kapasitesini aşarsa öğrendiği gün bildirir, açığı yayımlar ve fazlayı [Alt öz 10-B §4.7 Forum Sınırı](subcore_10.020_standing_assessment.md#47-forum-boundary) uyarınca hemen foruma yollar. Süren açık **CF-16.415 §6** (*Kapasite Arızası Yönlendirmesi*) kapsamında arızadır, **CI-19.210** (*Giderim sistemleri ve kurumsal telafi kapasitesi*) finansman asgarisini belirler.
-- **Erişilemez:** Muhafıza ulaşılamazsa ya da **CF-16.415 §6** (*Kapasite Arızası Yönlendirmesi*) uyarınca kapasite arızasındaysa Kayıt [Alt öz 10-B §4.7 Forum Sınırı](subcore_10.020_standing_assessment.md#47-forum-boundary) uyarınca foruma gider.
+- **Sessizlik:** Yanıt yoksa Kayıt [Alt öz 10-B §4.7 Forum Sınırı](subcore_10.020_standing_assessment.md#47-forum-boundary) uyarınca foruma gider, forum tutar veya [Alt öz 10-B §7.10 Statü Kaydı Koltuğunu Kim Tutabilir](subcore_10.020_standing_assessment.md#710-who-may-hold-a-standing-record-seat) testlerini geçen muhafız atar. Özne, talepçi veya itirazcı hemen götürebilir. Kaydı tutan ya da muhafız atayan forum itirazı dinlemez. Kaçan hedef **CF-15.445** (*Forum performansı, birikim, yayın zamanlaması ve erişilebilirlik*) uyarınca kendi başarısızlığı olarak kaydedilip yayımlanır.
+- **Yoğunluk:** Açık talepler hedef kapasitesini aşarsa öğrendiği gün bildirir, açığı yayımlar ve fazlayı [Alt öz 10-B §4.7 Forum Sınırı](subcore_10.020_standing_assessment.md#47-forum-boundary) uyarınca hemen foruma yollar. Süren açık **CF-15.415 §6** (*Kapasite Arızası Yönlendirmesi*) kapsamında arızadır, **CI-18.210** (*Giderim sistemleri ve kurumsal telafi kapasitesi*) finansman asgarisini belirler.
+- **Erişilemez:** Muhafıza ulaşılamazsa ya da **CF-15.415 §6** (*Kapasite Arızası Yönlendirmesi*) uyarınca kapasite arızasındaysa Kayıt [Alt öz 10-B §4.7 Forum Sınırı](subcore_10.020_standing_assessment.md#47-forum-boundary) uyarınca foruma gider.
 - **Kendi çatışması:** Kayıtta çıkarı varsa koltuğu reddeder, çatışmayı kaydeder ve Kaydı foruma yönlendirir.
-- **Ailenin ele geçirilmesi:** **CF-16.425 §5.8** (*Aile Düzeyinde Ele Geçirme Aktivasyonu*) ailesini devre dışı bırakırsa aile atamaz, personel sağlamaz, finanse etmez veya talimat vermez. Süreklilik kaydının gözetim için adlandırdığı kuruluş ([Alt öz 17-C §8 Aile Ele Geçirilmesinde Yedek İşleyiş](subcore_17.030_forum_continuity.md#8-family-capture-fallback-operation)) düzelmeye dek sürdüreni belirler, muhafız yanıt vermeyi sürdürür.
+- **Ailenin ele geçirilmesi:** **CF-15.425 §5.8** (*Aile Düzeyinde Ele Geçirme Aktivasyonu*) ailesini devre dışı bırakırsa aile atamaz, personel sağlamaz, finanse etmez veya talimat vermez. Süreklilik kaydının gözetim için adlandırdığı kuruluş ([Alt öz 16-C §8 Aile Ele Geçirilmesinde Yedek İşleyiş](subcore_16.030_forum_continuity.md#8-family-capture-fallback-operation)) düzelmeye dek sürdüreni belirler, muhafız yanıt vermeyi sürdürür.
 
 **Güvenceler:**
 - **Hat dışında:** Taraf onu kontrol ettiği kanaldan seçemez, atayamaz, finanse edemez veya yetkisini değiştiremez. <!-- structure-density: keep -->
 - **Onay değildir:** Kaydı tutmak Şartın sağlamlığı hakkında bir şey söylemez.
-- **Engel yok:** Gecikme, hata veya ret işleyişi durdurmaz ve **Madde XIII-C** (*Yeni Maddi Yetki İçin Yeniden Belgelendirme*) bekleyişini uzatmaz. Taraf, özne veya talepçi kaydedilip düzeltilen kusura **CF-16.415 §4** (*Giriş Triyaj Kuruluşu*) yoluyla itiraz edebilir.
+- **Engel yok:** Gecikme, hata veya ret işleyişi durdurmaz ve **Madde XIII-C** (*Yeni Maddi Yetki İçin Yeniden Belgelendirme*) bekleyişini uzatmaz. Taraf, özne veya talepçi kaydedilip düzeltilen kusura **CF-15.415 §4** (*Giriş Triyaj Kuruluşu*) yoluyla itiraz edebilir.
 - **Yönlendirme yok:** Finansman, ücret veya ayırmayı kayıtları tercih edilen foruma itmek için kullanamaz.
-- **Kendi davasına bakmama:** Kaydı tutan personel uyuşmazlığın esas kurulunda oturmaz (**CF-16.425** (*Dürüstlük güvenceleri, ele geçirmeye karşı işlemler ve kendi davasına bakmamaya destek*)).
+- **Kendi davasına bakmama:** Kaydı tutan personel uyuşmazlığın esas kurulunda oturmaz (**CF-15.425** (*Dürüstlük güvenceleri, ele geçirmeye karşı işlemler ve kendi davasına bakmamaya destek*)).
 - **Gözetim:** [Alt öz 6-A §8 Soruşturma Rolleri ve Gerekli Ayrımlar](subcore_06.010_constitutional_lanes.md#8-investigation-roles-and-required-separations) uyarınca Dürüstlük veya bağımsız güvence kuruluşları ele geçirme ve gecikmeyi izler.
 - **İkinci kopya:** Her sürümle özet kaydeder ve kayıp veya değişiklik görülsün diye [Alt öz 6-A §8 Soruşturma Rolleri ve Gerekli Ayrımlar](subcore_06.010_constitutional_lanes.md#8-investigation-roles-and-required-separations) uyarınca bağımsız kuruluşta her Kaydın ikinci kopyasını tutar.
-- **Kısıtlı bilgi:** **CF-16.415 §10** (*Kısıtlı Bilgi Yetkisi*) uyarınca işlenir, erişim Kaydın yayımlanmış koşullarının izin verdikleriyle sınırlıdır.
+- **Kısıtlı bilgi:** **CF-15.415 §10** (*Kısıtlı Bilgi Yetkisi*) uyarınca işlenir, erişim Kaydın yayımlanmış koşullarının izin verdikleriyle sınırlıdır.
 - **Yoğunlaşma:** Aynı aile bu kuruluşu ve Yedek Kayıt Yetkilisini tutar, bu yüzden kimse bir Kayıtta ikisini gözetemez ve itiraz aile dışına gider.
 
 ---

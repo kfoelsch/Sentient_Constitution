@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 609939527533807076d12c451dd3a6bd4e096dc3b72db3d46c891e6650bc75b0 -->
+<!-- canonical-section-sha256: c564312d878ccccf1f060a064feaef06b2747dbfc474be0f7dfd0eee23642ae2 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
 - 第3章が定義するシステム章程、機関章程、章程役割図、設立当事者、運営当事者という用語を適用し、再定義はしない ([3.000](core_03.000_definitions_home.md#chapter-three-foundational-definitions)).
 - 第6章 §6 は本章の章程役割図を要求する (*配置の公表、欠員、代替*).
 - [8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) は範囲と境界の判断にシステム章程を読み、[9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) は機関の設立確認書を検証する.
-- Subcore 10-B §7 は役割図を資格記録に適用し、第22章 §3.3 は機関章程の紛争を扱う.
+- Subcore 10-B §7 は役割図を資格記録に適用し、第21章 §3.3 は機関章程の紛争を扱う.
 - **CI-6.205 §7** (*機関設計、権力分立、権限の保管*) は全項目の様式、審査チェックリスト、設立手順を収める。より厳格にできるが、本章を狭めることはできない。
 
 三つの章が一つの連鎖をなす:
@@ -42,4 +42,4 @@
 - 保有者が確認に不合格の場合 (**§8**);
 - 改正、審査、範囲の不一致 (**§9**).
 
-席と職務分離は第6章、定義は第3章、機関章程の紛争は第22章 §3.3 に委ねる。
+席と職務分離は第6章、定義は第3章、機関章程の紛争は第21章 §3.3 に委ねる。

@@ -7,7 +7,7 @@
 >
 > **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Remedy and Restoration Office*); [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*); [Article XXVIII-D](core_04.050_rights_part_f.md#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions) (*Procedural Reviewability of Gated-Pathway Restrictions*); [Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment); [Chapter Thirteen §5 Enforcement Realism and Remedy Systems](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems).
 > **Read with:** [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office), [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office), [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions), and [Subcore 13-A Remedy-System Durability and Parity](subcore_13.010_cross_adopter_checks_remedy_durability.md#4-remedy-system-durability-and-parity).
-> **Downstream:** institutional capacity, backlog, and parity duties sit in [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*); adopted implementation text sets disbursement procedures, insolvency-bridge accounting, and supervised re-entry logistics.
+> **Downstream:** institutional capacity, backlog, and parity duties sit in [CI-18.210](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*); adopted implementation text sets disbursement procedures, insolvency-bridge accounting, and supervised re-entry logistics.
 
 </details>
 
@@ -21,12 +21,12 @@ Subcore 7-L is the constitutional owner of **public administration of ordered re
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
 - Read with: [Subcore 13-A §4 Remedy-System Durability and Parity](subcore_13.010_cross_adopter_checks_remedy_durability.md#4-remedy-system-durability-and-parity).
 
 </details>
 
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [Remedy Systems and Institutional Redress Capacity](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Remedy Systems and Institutional Redress Capacity](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity).
 
 *In plain terms: a forum order means nothing if repair never reaches the harmed sentient or if a locked sentient has no real way to show they fixed the harm. This independent public office administers ordered remedies and restitution, runs the practical intake and verification route for restoration and staged re-entry, and publishes lock-to-remedy parity figures. It never decides a case, imposing a lock, lifting a lock on its own, or exercising coercive force.*
 
@@ -35,9 +35,9 @@ Subcore 7-L is the constitutional owner of **public administration of ordered re
 **Role:** Where it sits:
 
 - **Administers and verifies delivery, never adjudicates:**
-  - **What forums decide:** independent Chapter Seventeen forums decide every verified violation finding, impose every standing lock, order every remedy, and decide whether a lock is narrowed or lifted.
+  - **What forums decide:** independent Chapter Sixteen forums decide every verified violation finding, impose every standing lock, order every remedy, and decide whether a lock is narrowed or lifted.
   - **What this office does:** it carries out the administrative follow-through after an order and prepares verified completion files for the deciding forum.
-- **Kept apart from coercive enforcement:** it has no police, detention, seizure, or coercive-compliance powers. When a liable party refuses or evades an ordered remedy, this office refers the documented default to the supervising forum and [Chapter Nineteen Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement) authorities.
+- **Kept apart from coercive enforcement:** it has no police, detention, seizure, or coercive-compliance powers. When a liable party refuses or evades an ordered remedy, this office refers the documented default to the supervising forum and [Chapter Eighteen Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement) authorities.
 - **Baseline and fallback, never a single-office monopoly:** [Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) bars dependence on one fragile office. This office coordinates with and backs up domain-specific remedy systems (dependent care, environmental, benefits, survivor support, and sector systems) rather than replacing them.
 - **Protected parity budget:** its funding gives an explicit institutional home to the [Chapter Thirteen §5.2 Remedy-Parity Funding Minimum](core_13.000_final_effect_restoration_enforcement.md#52-remedy-parity-funding-minimum), so restoration and repair capacity cannot be quietly starved while lock and enforcement machinery grows.
 
@@ -59,15 +59,15 @@ Subcore 7-L is the constitutional owner of **public administration of ordered re
   - **Lock or unlock:** impose, modify, or lift standing locks; or
   - **Forgive or erase:** grant forgiveness or expunge Standing Records;
 - **Use force or stand in the way:**
-  - **Use force:** detain sentients, enter premises by force, seize assets, impose fines or penalties, or exercise any other coercive enforcement. It refers suspected evasion, asset concealment, or refusal to comply, with the documented record, to the supervising forum and [Chapter Nineteen Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement) authorities; or
+  - **Use force:** detain sentients, enter premises by force, seize assets, impose fines or penalties, or exercise any other coercive enforcement. It refers suspected evasion, asset concealment, or refusal to comply, with the documented record, to the supervising forum and [Chapter Eighteen Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement) authorities; or
   - **Block other redress:** keep an affected sentient from going directly to an independent forum, a domain remedy system, or a federated fallback body when this office is delayed or contested; or
 - **Expose or profile:**
-  - **Override survivor safety:** override survivor-privacy safeguards under [Subcore 19-D Safeguards for Those at Risk of Violence and Survivors](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors), or disclose protected survivor or dependent data; or
+  - **Override survivor safety:** override survivor-privacy safeguards under [Subcore 18-D Safeguards for Those at Risk of Violence and Survivors](subcore_18.040_violence_risk_and_survivor_safeguards.md#subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors), or disclose protected survivor or dependent data; or
   - **Profile:** assemble gated-pathway effects into a profile, ranking, or screening product under [Article XXVIII-H](core_04.050_rights_part_f.md#article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation) (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*).
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
-- ordered remedies and restitution are tracked through to actual delivery without shifting administrative fees onto harmed sentients, with survivor-safe handling under [Subcore 19-D Safeguards for Those at Risk of Violence and Survivors](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors);
+- ordered remedies and restitution are tracked through to actual delivery without shifting administrative fees onto harmed sentients, with survivor-safe handling under [Subcore 18-D Safeguards for Those at Risk of Violence and Survivors](subcore_18.040_violence_risk_and_survivor_safeguards.md#subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors);
 - locked sentients have an accessible, free intake route to verify completed corrective conditions and coordinate required staged re-entry for independent forum review;
 - lock-to-remedy parity funding ratios and backlog tripwires are published openly by system class, and shortfalls are formally referred to forums and the Public Audit Office;
 - it serves as public baseline and fallback alongside domain-specific remedy systems rather than a single-office monopoly; and
@@ -80,7 +80,7 @@ Subcore 7-L is the constitutional owner of **public administration of ordered re
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*).
-- Read with: [Chapter Thirteen §5 Enforcement Realism and Remedy Systems](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems).
+- Read with: [Chapter Thirteen §5 Enforcement Realism and Remedy Systems](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (13.000 §5).
 
 </details>
 
@@ -120,8 +120,8 @@ Subcore 7-L is the constitutional owner of **public administration of ordered re
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
-- Read with: [Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Read with: [Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) (13.000 §5.2).
 
 </details>
 
@@ -149,7 +149,7 @@ These rules cover who may sit, and whom they must stay independent of:
 These rules are special to this office:
 
 - **Not paid by volume:** its budget is funded on a protected public track governed by the [Chapter Thirteen §5.2 Remedy-Parity Funding Minimum](core_13.000_final_effect_restoration_enforcement.md#52-remedy-parity-funding-minimum), including a starting reserve whenever lock machinery is stood up. No part of its budget or staff pay may depend on the volume of locks imposed, fines collected, or restoration denials.
-- **Kept apart from enforcement:** the office shares no decision-makers, line supervision, or operational budget with [Chapter Nineteen Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement) agencies, or the adjudicative benches that review its files.
+- **Kept apart from enforcement:** the office shares no decision-makers, line supervision, or operational budget with [Chapter Eighteen Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement) agencies, or the adjudicative benches that review its files.
 
 <a id="4-post-order-remedy-execution-and-restitution-administration"></a>
 ### 4. Post-Order Remedy Execution and Restitution Administration
@@ -157,8 +157,8 @@ These rules are special to this office:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding).
-- Read with: [Subcore 19-D Safeguards for Those at Risk of Violence and Survivors](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors).
+- Upstream: [Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding) (13.000 §5.1).
+- Read with: [Subcore 18-D Safeguards for Those at Risk of Violence and Survivors](subcore_18.040_violence_risk_and_survivor_safeguards.md#subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors).
 
 </details>
 
@@ -178,7 +178,7 @@ To carry out [Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.0
     - **Bridge:** the office may advance urgent bridge redress from a published public remediation reserve; and
     - **Recovery:** it refers recovery claims against successors, estates, receivers, or transferees under **Chapter Thirteen §5.1** (*Remediation Capacity and Funding*).
 - **Keeping it safe and on time:**
-  - **Survivor-safe delivery:** apply [Subcore 19-E — Trauma-Informed Participation, Safe Contact, and Data Protection](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#subcore-19-e-trauma-informed-participation-safe-contact-and-data-protection) during intake, contact, and remedy delivery. In cases involving domestic violence, coercive control, or violence risk, keep survivor locations, accounts, and protective details strictly shielded from the liable party under [Subcore 19-D Safeguards for Those at Risk of Violence and Survivors](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors).
+  - **Survivor-safe delivery:** apply [Subcore 18-E — Trauma-Informed Participation, Safe Contact, and Data Protection](subcore_18.050_trauma_informed_participation_safe_contact_and_data_protection.md#subcore-18-e-trauma-informed-participation-safe-contact-and-data-protection) during intake, contact, and remedy delivery. In cases involving domestic violence, coercive control, or violence risk, keep survivor locations, accounts, and protective details strictly shielded from the liable party under [Subcore 18-D Safeguards for Those at Risk of Violence and Survivors](subcore_18.040_violence_risk_and_survivor_safeguards.md#subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors).
   - **Default escalation:** where a liable party misses a milestone, conceals assets, or attempts evasion through restructuring, the office documents the default and refers it to the supervising forum and [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority) processes.
 
 <a id="5-restoration-reassessment-intake-and-staged-re-entry-administration"></a>
@@ -187,8 +187,8 @@ To carry out [Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.0
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment).
-- Read with: [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks).
+- Upstream: [Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment) (13.000 §4).
+- Read with: [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5).
 
 </details>
 
@@ -222,18 +222,18 @@ To support [Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability).
+- Upstream: [Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) (13.000 §5.2).
 - Read with: [Subcore 13-A §4 Remedy-System Durability and Parity](subcore_13.010_cross_adopter_checks_remedy_durability.md#4-remedy-system-durability-and-parity).
 
 </details>
 
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [Forum Performance, Backlog Requirements, Publication Timeliness, and Accessibility](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-forum-performance-backlog-requirements-publication-timeliness-and-accessibility).
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Forum Performance, Backlog Requirements, Publication Timeliness, and Accessibility](corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-forum-performance-backlog-requirements-publication-timeliness-and-accessibility).
 
 *In plain terms: this office publishes the exact numbers showing whether remedies and restorations are keeping pace with locks, and it backs up domain-specific remedy offices so no single fragile office becomes a bottleneck.*
 
 To enforce [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) and [Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability):
 
-- **Published parity tripwires:** on a schedule compatible with **CF-16.445** (*Forum performance, backlog requirements, publication timeliness, and accessibility*), the office publishes by system class:
+- **Published parity tripwires:** on a schedule compatible with **CF-15.445** (*Forum performance, backlog requirements, publication timeliness, and accessibility*), the office publishes by system class:
   - general and special locks issued;
   - remedies commenced and remedies verified complete;
   - reassessment intakes opened, restorations decided, and reassessments pending; and
@@ -252,7 +252,7 @@ To enforce [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.0
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
 - Read with: [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
 
 </details>
@@ -263,9 +263,9 @@ To enforce [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.0
 
 The office works with these bodies as follows:
 
-- **Chapter Seventeen forums:** forums issue remedy and lock orders and decide every restoration petition. This office administers post-order delivery and supplies neutral completion-verification files without directing forum outcomes.
+- **Chapter Sixteen forums:** forums issue remedy and lock orders and decide every restoration petition. This office administers post-order delivery and supplies neutral completion-verification files without directing forum outcomes.
 - **Enforcement and safety data:**
-  - **Enforcement bodies:** the enforcement body named in the binding order under [Chapter Nineteen §4.2 Naming Who Acts](core_19.000_enforcement.md#42-naming-who-acts) handles protective and coercive compliance. This office refers verified defaults to it and shares no budget or decision-makers with it.
+  - **Enforcement bodies:** the enforcement body named in the binding order under [Chapter Eighteen §4.2 Naming Who Acts](core_18.000_enforcement.md#42-naming-who-acts) handles protective and coercive compliance. This office refers verified defaults to it and shares no budget or decision-makers with it.
   - **The Public Safety Office:** this office may use the published safety statistics of [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office), such as whether a kind of harm recurs. That office carries out no binding orders, and the default in [Subcore 4-B §5.5 Sharing between Public Institutions](subcore_04.020_data_governance_and_control.md#55-sharing-between-public-institutions) applies between them.
 - **The Public Audit Office:** [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) audits this office's escrow accounts, insolvency-bridge reserves, parity calculations, and backlog reports, without directing individual case files.
 - **Reports of evasion, capture, or underfunding:** a report of hidden evasion or capture of a remedy system is an [integrity trigger](definitions/governance_architecture.md#defa-s45-integrity-trigger), and goes to the investigating seat under [Subcore 4-F §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off). Underfunding goes through the parity alert of §6 (*Remedy-Parity Reporting, Backlog Tracking, and Anti-Monopoly Coordination*).
@@ -276,8 +276,8 @@ The office works with these bodies as follows:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
-- Read with: [Subcore 19-D Safeguards for Those at Risk of Violence and Survivors](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Read with: [Subcore 18-D Safeguards for Those at Risk of Violence and Survivors](subcore_18.040_violence_risk_and_survivor_safeguards.md#subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors).
 
 </details>
 
@@ -289,16 +289,16 @@ These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
 - *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
-- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+- the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
 
-- **Public trail:** aggregate delivery rates, disbursement turnaround times, backlog age distributions, insolvency-bridge accounting, and remedy-parity ratios stay open and machine-readable. Individual case files, survivor locations, and protected personal data stay restricted under [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [Subcore 19-D Safeguards for Those at Risk of Violence and Survivors](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors).
-- **Yearly report:** its milestone compliance against [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), the share of ordered remedies verified delivered on time, and reassessment intake wait times.
+- **Public trail:** aggregate delivery rates, disbursement turnaround times, backlog age distributions, insolvency-bridge accounting, and remedy-parity ratios stay open and machine-readable. Individual case files, survivor locations, and protected personal data stay restricted under [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [Subcore 18-D Safeguards for Those at Risk of Violence and Survivors](subcore_18.040_violence_risk_and_survivor_safeguards.md#subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors).
+- **Yearly report:** its milestone compliance against [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), the share of ordered remedies verified delivered on time, and reassessment intake wait times.
 - **Audit:** the reviewer audits its escrow accounts, verification accuracy, survivor-privacy controls, conflict screening, and parity reporting.
 - **Challenge:** any harmed sentient, locked sentient, Chartered Party, or affected community may challenge administrative delay, refusal of intake, disbursement error, inaccurate completion verification, or parity-funding shortfalls:
-  - **Usual route:** before the supervising [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) or the primary-stakes forum family; or
-  - **Technical disputes:** before a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the dispute is purely technical.
+  - **Usual route:** before the supervising [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) or the primary-stakes forum family; or
+  - **Technical disputes:** before a [Technical Forum Domain](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the dispute is purely technical.
 - **Scaling:** a small adopter may use a federated office, which keeps its parity-funding floor.
 
 <a id="9-statistical-process-control"></a>

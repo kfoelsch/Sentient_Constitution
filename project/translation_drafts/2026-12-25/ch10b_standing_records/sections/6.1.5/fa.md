@@ -1,5 +1,5 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
 <!-- canonical-section-sha256: 3529c0fa6181ada907f611ade618a482de12a16f4e916579543cd2b5d07f11c6 -->
 <!-- source-title: 6.1.5 Additional Fields for Violation Standing Records -->
 <!-- source-anchor: #615-additional-fields-for-violation-standing-records -->

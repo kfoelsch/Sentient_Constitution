@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: 9afd6b9242c04da1b47bbc495a89a8182bc279127cc66e6f36f213d09c10ed8d -->
-<!-- canonical-section-sha256: 7220368544a367a3fb7d85066f51511d9185d3effd75543a0925c2ebe80b606d -->
+<!-- canonical-section-sha256: 0f88ed46742ff64c4470c8b143a417e82952a408017989ecdab3ab716c8b3dc4 -->
 <!-- source-title: 6.3 Open Work and Corrections -->
 <!-- source-anchor: #63-open-work-and-corrections -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -9,7 +9,7 @@
 
 *쉽게 말해, 기관은 업무의 근거를 공개하고 이전 판을 보이게 남겨 두어 실수를 공개적으로 고치며 과거 업무가 어땠는지 매년 보여 줍니다.*
 
-다른 이들은 독립기관의 업무를 점검할 수 있고 실수는 공개적으로 시정된다([하위 기본법 20-A §3.2 공공기관의 공개 근거, 공개 답변과 실적](subcore_20.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record)의 공공기관 최소 기준 적용).
+다른 이들은 독립기관의 업무를 점검할 수 있고 실수는 공개적으로 시정된다([하위 기본법 19-A §3.2 공공기관의 공개 근거, 공개 답변과 실적](subcore_19.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record)의 공공기관 최소 기준 적용).
 
 - **근거, 답변 및 실적:**
   - **근거와 함께 공개:** 각 결과, 판단, 평가, 공개물은 [§6.1 정보 취급과 사생활](#61-information-handling-and-privacy)에 따라 뒷받침하는 증거, 데이터, 방법, 가정 및 불확실성과 함께 공개한다. 공개할 수 없는 것은 [§6.1 정보 취급과 사생활](#61-information-handling-and-privacy)의 *비공개라도 점검 가능*에 따른다.

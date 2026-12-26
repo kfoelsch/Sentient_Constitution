@@ -5,7 +5,7 @@
 <details>
 <summary>追跡情報</summary>
 
-- 正式な所管：[第十七章 §5 適時の解決、重要度区分、遅延防止規律](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)。
+- 正式な所管：[第十六章 §5 適時の解決、重要度区分、遅延防止規律](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)。
 - クラスター構成要素：なし。
 - 関連項目：
   - [区分別期間](timing_and_urgency.md#defc-i41-tier-window)
@@ -25,7 +25,7 @@
     - 所管する条文が期間を明示する、効力中の措置の審査、受付、通知。
     - 「行為時に」行為記録を求める記録義務。これは期間の長さではなく、記録設計の既定として[第二章 §15.4 行為時の記録](../core_02.040_stewardship_capacity_principles.md#154-document-at-action)に従う。これらの事項は各自の規定に属する。
   - **依存関係:** なし。
-  - 区分、期間、および遅延防止規律は[第十七章 §5 適時の解決、重要度区分、遅延防止規律](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)に定める。この項目は第三章における意味のみを示す。
+  - 区分、期間、および遅延防止規律は[第十六章 §5 適時の解決、重要度区分、遅延防止規律](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)に定める。この項目は第三章における意味のみを示す。
 
 <a id="promptly-a"></a>
 - **測定と評価**

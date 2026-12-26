@@ -118,8 +118,8 @@ This file is the constitutional owner of definitions on **community and fairness
   - [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion)
   - [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing)
   - [Self-Determination](agency_consent_expression.md#defp44-self-determination)
-  - [Chapter Twenty §6.1 Entitlement and Eligibility](../core_20.000_governance.md#61-entitlement-and-eligibility)
-  - [Subcore 20-C §6 Joining the Electorate](../subcore_20.030_voting_entitlement.md#6-joining-the-electorate)
+  - [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility)
+  - [Subcore 19-C §6 Joining the Electorate](../subcore_19.030_voting_entitlement.md#6-joining-the-electorate)
   - [Subcore 7-A §4 The Electorate Roll](../subcore_07.010_electoral_office.md#4-the-electorate-roll)
 
 </details>
@@ -133,7 +133,7 @@ This file is the constitutional owner of definitions on **community and fairness
     - **Covers:** The collective of sentients governed by this Constitution. Chapter Four Rights Floors and **Article XII-B** (*Non-Imposition and Consent in Association*) cooperative norms apply inside this community, consistent with [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing).
     - **Rule:** Rights Floors and applicable cooperative norms cover the sentients this Constitution governs.
     - **Community and electorate:** The electorate is the part of the community that may vote. Belonging to the community does not depend on being in the electorate.
-      - **Residence period:** A sentient enters the electorate for **governance voting** after one continuous year in the community, under [Subcore 20-C §6 Joining the Electorate](../subcore_20.030_voting_entitlement.md#6-joining-the-electorate). The wait delays no other right.
+      - **Residence period:** A sentient enters the electorate for **governance voting** after one continuous year in the community, under [Subcore 19-C §6 Joining the Electorate](../subcore_19.030_voting_entitlement.md#6-joining-the-electorate). The wait delays no other right.
       - **Electorate roll:** The Electoral Office keeps the roll and counts the residence period, under [Subcore 7-A §4 The Electorate Roll](../subcore_07.010_electoral_office.md#4-the-electorate-roll). The roll records who may vote, not who belongs to the community.
     - **Not a defense:** A private membership list does not define constitutional community membership. Neither does an unfinished residence period or a missing entry on the electorate roll.
   - **Out of scope:** private clubs, brands, guest lists, or other social circles that are not the set of sentients this Constitution actually governs.
@@ -145,11 +145,11 @@ This file is the constitutional owner of definitions on **community and fairness
     - **Barred grounds:** The reading fails if it leaves a sentient outside the community, or gives it less Rights-Floor protection, because of:
       - its origin, substrate, architecture, or embodiment, contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion); or
       - its form, capability, function, association, or status, contrary to [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing).
-    - **Voting limits:** A limit on **governance voting** that follows [Subcore 20-C Voting Entitlement](../subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement), such as the residence period or a standing lock, is not by itself a denial of membership. The reading fails if it treats that limit as putting the sentient outside the community.
+    - **Voting limits:** A limit on **governance voting** that follows [Subcore 19-C Voting Entitlement](../subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement), such as the residence period or a standing lock, is not by itself a denial of membership. The reading fails if it treats that limit as putting the sentient outside the community.
 <a id="constitutional-community-c"></a>
 - **What must hold**
   - **Primary failure:** Denying constitutional protections to a sentient by arbitrary or discriminatory redefinition of community membership is non-compliant under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion) and [Self-Determination](agency_consent_expression.md#defp44-self-determination).
-  - **Secondary failure — voter eligibility:** Under [Subcore 20-C Voting Entitlement](../subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement), it is non-compliant to:
+  - **Secondary failure — voter eligibility:** Under [Subcore 19-C Voting Entitlement](../subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement), it is non-compliant to:
     - keep a sentient out of the electorate when it meets the published eligibility criteria and has completed its residence period, unless a standing lock on **governance voting** or a withholding of durable political voice under that file applies;
     - lengthen or shorten the one-year residence period, or set a different one by age, substrate, or origin; or
     - use an unfinished residence period to delay or narrow any right other than the governance vote.
@@ -165,7 +165,7 @@ This file is the constitutional owner of definitions on **community and fairness
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [Chapter Two §3.1 Fairness](../core_02.000_values_principles.md#31-fairness) (2.000 §3.1) — especially [Chapter Two §3.1.2 Benefits and Burdens](../core_02.000_values_principles.md#312-benefits-and-burdens) (2.000 §3.1.2).
-- Downstream: [Chapter Twenty-One §3 Non-Regression Floor](../core_21.000_non_regression.md#3-non-regression-floor) (21.000 §3) (*trade-offs between classes*).
+- Downstream: [Chapter Twenty §3 Non-Regression Floor](../core_20.000_non_regression.md#3-non-regression-floor) (20.000 §3) (*trade-offs between classes*).
 - Read with:
   - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics),
   - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness),
@@ -220,7 +220,7 @@ This file is the constitutional owner of definitions on **community and fairness
   - [Standing Lock](standing.md#defa311-standing-lock),
   - [Stakeholder](collective_choice_and_association.md#defp-s61-stakeholder),
   - [Recognized Sentient](living_conditions_and_belonging.md#defp-s53-recognized-sentient), and
-  - [Chapter Twenty §6.1 Entitlement and Eligibility](../core_20.000_governance.md#61-entitlement-and-eligibility).
+  - [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility).
 
 </details>
 
@@ -232,13 +232,13 @@ This file is the constitutional owner of definitions on **community and fairness
   - **In scope:**
     - **Covers:** Everyday constitutional and community participation that remains open by default to every eligible sentient without requiring a [Competency Bar](standing.md#defa32-competency-bar), a [Competency Clearance](standing.md#defa33-competency-clearance), or a prior Contribution Standing Record ([Subcore 10-B §4.2 Silence Is the Default](../subcore_10.020_standing_assessment.md#42-silence-is-the-default)). It includes:
       - general community life, public expression, deliberation, peaceful assembly and dissent, voluntary association, and everyday commerce or service use;
-      - **governance-voting** under published, universal eligibility rules ([Chapter Twenty §6.1 Entitlement and Eligibility](../core_20.000_governance.md#61-entitlement-and-eligibility));
+      - **governance-voting** under published, universal eligibility rules ([Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility));
       - **stakeholder-participation** as an affected party in a system's decisions ([Article XIV](../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*)); and
       - ordinary access to notice, verification, challenge, dispute resolution, and remedy — including ordinary dispute-sequencing routes before filing a Direct Case.
     - **Rule:** Keep ordinary participation open by default to eligible sentients without competency clearance or prior contribution standing.
     - **Not a defense:** Relabeling ordinary participation as a trust-sensitive role does not justify a gate.
   - **Restriction boundary:** Ordinary participation may not be closed by a Competency Bar, credential monopoly, social ranking, or the absence of a Standing Record. It may be narrowed or suspended only through:
-    - an active [Standing Lock](standing.md#defa311-standing-lock) resting on a verified violation finding (or a final Chapter Fourteen **anti-constitutional misconduct** withholding of foundational governance vote under [Chapter Twenty §6.1 Entitlement and Eligibility](../core_20.000_governance.md#61-entitlement-and-eligibility)); or
+    - an active [Standing Lock](standing.md#defa311-standing-lock) resting on a verified violation finding (or a final Chapter Fourteen **anti-constitutional misconduct** withholding of foundational governance vote under [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility)); or
     - a narrow, time-bounded **Interim Hold** or lawful protective restriction subject to [Article XXVIII-D](../core_04.050_rights_part_f.md#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions) (*Procedural Reviewability of Gated-Pathway Restrictions*) and [Article XXIX-B](../core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*).
     No restriction on ordinary participation may cut off **Article III-A** (*Survival*) essentials or constitutionally protected access to challenge and remedy.
   - **Out of scope:**

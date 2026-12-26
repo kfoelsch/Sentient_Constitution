@@ -1,6 +1,6 @@
 <!-- locale: tr -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 615df6d405441b9e68f7037efb3bbf2db7fd416dba3bd03c4a3bbb32c9a925b7 -->
+<!-- canonical-section-sha256: a898923932c144356064cf378dbceeab69cc5c371ada4db0c865b1be629d2a62 -->
 <!-- source-title: Article X-B: Governance Participation and Voting Entitlement -->
 <!-- source-anchor: #article-x-b-governance-participation-and-voting-entitlement -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 
 - Üst kaynak: İlkeler: [İkinci Bölüm §7 Özgürlük](core_02.000_values_principles.md#7-freedom-bounded-agency), [İkinci Bölüm §12.1.5 Hak Çatışması Usulü](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) ve [§20 Bütünleşik Uygulama](core_02.050_governance_incentive_application.md#20-integrated-application).
 
-- [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 </details>
 
 <details>
@@ -30,9 +30,9 @@
 
 Bu Madde iki konuyu kapsar: kimin oy kullanabileceği ve en büyük sorulardaki oyların eşit sayılması kuralı.
 
-- **Oy kullanma hakkı:** Algılayanlar, yetkinin nasıl verileceğini belirleyen **yönetişim oylamalarında** ve diğer **bağlayıcı kolektif seçimlerde** oy kullanma hakkına sahiptir. Ayrıntılar [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility) içinde yer alır.
+- **Oy kullanma hakkı:** Algılayanlar, yetkinin nasıl verileceğini belirleyen **yönetişim oylamalarında** ve diğer **bağlayıcı kolektif seçimlerde** oy kullanma hakkına sahiptir. Ayrıntılar [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility) içinde yer alır.
   - **Kim oy kullanabilir:** Yayımlanmış uygunluk ölçütlerini karşılayan herkes oy kullanabilir. Tek istisna, yönetişim oylamasını özellikle engelleyen ve **Madde XXVIII-F** (*İhlaller ve statü kilitleri*) ile **Madde XXVIII-G** (*Oylama ve özel kilitler*) uyarınca uygulanan bir [Ehliyet Kilidi](definitions/standing.md#defa311-standing-lock) olabilir.
-  - Bir hisseden, toplulukta kesintisiz bir yıl ikamet ettikten sonra seçmen olur. Süre yaş, alt tabaka veya kökenden bağımsız olarak herkes için aynıdır ve başka hiçbir hakkı geciktirmez. [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility).
+  - Bir hisseden, toplulukta kesintisiz bir yıl ikamet ettikten sonra seçmen olur. Süre yaş, alt tabaka veya kökenden bağımsız olarak herkes için aynıdır ve başka hiçbir hakkı geciktirmez. [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility).
   - **Paydaşın söz hakkıyla aynı değildir:** Bu oy, kurulmuş bir sistemin nasıl işletileceği konusunda paydaşın söz hakkından ayrıdır; bu konu [**Madde X-C**](#article-x-c-stakeholder-role-and-participation-rights) (*Paydaş Rolü ve Katılım Hakları*) kapsamındadır. Birindeki kilit diğerini kilitlemez.
   - **Yerel kurallar:** Her benimseyenin yetki verme konusundaki kayıtlı süreci ([belgelenmiş meşruiyet mekanizması](definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism)) ve atanmış sahiplerinin belirlediği ek ölçütler bu hakla birlikte uygulanır. Bu hakkı daraltamazlar.
 - **En büyük sorularda eşit oy:** Bazı kararlar temelleri belirler: yönetim yetkisini kimin elinde tutacağı, yetkinin meşru olarak nasıl verileceği, kapsamı ve kalıcı koşulları. **Üçüncü Bölüm** bunlara [Temel Anayasal Seçim](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) der. Bu kararlar için **siyasi eşitlik tabanı** geçerlidir:

@@ -1,6 +1,6 @@
 <!-- locale: pt -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: f137d49408b79b7688e3483e8a4a6ea510d1f38833eccd71cc266a65d2303c89 -->
+<!-- canonical-section-sha256: a78db295297c040c126a2465e58e2616fbaa6988d852d7654b5adae0204d51aa -->
 <!-- source-title: Article XIV-B: Weighted Participation and Anti-Token Constraints -->
 <!-- source-anchor: #article-xiv-b-weighted-participation-and-anti-token-constraints -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,7 +34,7 @@ Este Artigo estabelece o escopo da ponderação da participação, suas restriç
 
 - **Escopo:** em camadas com o **Artigo X-B** (*Participação na Governança e Direito de Voto*). As regras de ponderação deste Artigo:
   - **aplicam-se** quando o **[Peso da Parte Interessada](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight)** for a regra aplicável — em decisões que afetem materialmente direitos *dentro das* **[estruturas, regras, alocação de autoridade e processos](definitions/governance_architecture.md#defa-s43-governance)** de **[Governança](definitions/governance_architecture.md#defa-s43-governance)** já autorizados para o **sistema, instituição ou domínio decisório delimitado pertinente**;
-  - **não** autorizam **pesos de voto** proporcionais ao impacto, à dependência ou ao interesse na [Escolha Constitucional Fundamental](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) (**Artigo X-B** (*Participação na Governança e Direito de Voto*); [**20 §6.1 Titularidade e elegibilidade**](core_20.000_governance.md#61-entitlement-and-eligibility)).
+  - **não** autorizam **pesos de voto** proporcionais ao impacto, à dependência ou ao interesse na [Escolha Constitucional Fundamental](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) (**Artigo X-B** (*Participação na Governança e Direito de Voto*); [**20 §6.1 Titularidade e elegibilidade**](core_18.000_governance.md#61-entitlement-and-eligibility)).
 - **Restrições à ponderação da participação:** A ponderação da participação pode levar em conta:
   - impacto;
   - dependência;

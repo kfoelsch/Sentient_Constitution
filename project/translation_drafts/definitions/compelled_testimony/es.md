@@ -11,7 +11,7 @@
 - Base de titularidad: [**Artículo XI-D**](../core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Derecho a guardar silencio*) y [**Artículo XVIII-D**](../core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Deberes de proporcionar hechos*).
 - Dependencias posteriores:
   - [Subcore 12-A §3.4 Bloqueo de legitimación por perjurio](../subcore_12.010_special_locks.md#34-perjury-standing-lock);
-  - [CF-16.420](../corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*Vías de apelación, revisión secundaria y agotamiento*).
+  - [CF-15.420](../corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways) (*Vías de apelación, revisión secundaria y agotamiento*).
 - Leer junto con:
   - [Debido proceso](accountability_and_redress.md#defa-s17-due-process),
   - [Expresión](agency_consent_expression.md#defp42-expression), y

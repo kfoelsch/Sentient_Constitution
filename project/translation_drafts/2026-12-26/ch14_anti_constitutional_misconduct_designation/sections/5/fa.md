@@ -1,6 +1,6 @@
 <!-- locale: fa -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 903fe1d652efba2a5972bc582ec50d534b982b0e49315996385d1cde58748c6e -->
+<!-- canonical-section-sha256: c42a4f6887c3f92cfee3415c3954776a70d6dc152d78d039687c044feb90cb3a -->
 <!-- source-title: 5. Criteria Set (for Anti-Constitutional-Misconduct Designation) — Accountability at Constitutional Scale -->
 <!-- source-anchor: #5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
 - متن بالادست: [§3](#3-how-designation-decisions-work--continuity-and-tetrad-capture-frame) (*چگونگی تصمیم‌های تعیین*).
-- اختیار اضطراری: [فصل دو](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) انضباط اضطرار و ضرورت; [فصل هفدهم §6: اقدامات اضطراری و بار اثبات تداوم](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6) که در آن **معیارهای ۵** و **۶** (*شورش یا واژگونی قهری مادی* و *بی‌اثر کردن عملی*) در برابر اختیار اضطراری محدود خوانده می‌شوند.
+- اختیار اضطراری: [فصل دو](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) انضباط اضطرار و ضرورت; [فصل شانزدهم §6: اقدامات اضطراری و بار اثبات تداوم](core_15.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (16.000 §6) که در آن **معیارهای ۵** و **۶** (*شورش یا واژگونی قهری مادی* و *بی‌اثر کردن عملی*) در برابر اختیار اضطراری محدود خوانده می‌شوند.
 - تصمیم تعیین در پایین‌دست: [§6](#6-violation-axis-slot-79-anti-constitutional-designation).
 - تضمین‌ها و انضباط بعدی: [§7](#7-due-process-safeguards-remedy-and-prevention).
 - این بخش: مجموعه معیارهای ACMD; قاعده رویداد یکپارچه; **استثنای نگارش با حسن نیت** for معیارهای اصلاح‌شده ۱–۴ (*قصد فریب عمدی*; *جعل یا سرکوب آگاهانه*; *اثر عقب‌گرد مادی*; و *رفتار دارای اهمیت علّی*) خطاهای تغییر یا سابقه.

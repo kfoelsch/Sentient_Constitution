@@ -7,8 +7,8 @@
       "snippet": "ungrouped | 1. The Model | - **participation** — affected sentients get a real voice, fair representation, a fair chance to cha"
     },
     {
-      "key": "core_01.000_constitutional_map.md::01fa53ebbd72",
-      "snippet": "ungrouped | 9. Process Ownership and Outputs | - [Dispute sequencing](core_16.000_forum.md#dispute-sequencing) from the published Stakeholder Syste"
+      "key": "core_01.000_constitutional_map.md::169ed6c0a4ad",
+      "snippet": "ungrouped | 9. Process Ownership and Outputs | - [Dispute sequencing](core_15.000_forum.md#dispute-sequencing) from the published Stakeholder Syste"
     },
     {
       "key": "core_01.000_constitutional_map.md::2230de6dfef0",
@@ -17,10 +17,6 @@
     {
       "key": "core_01.000_constitutional_map.md::5cc51b7d54de",
       "snippet": "overlong-prose | 11. Adopted Implementation Corpus | Between the chapters and the adopted corpora sits the [**subcore**](definitions/corpus_and_authority"
-    },
-    {
-      "key": "core_01.000_constitutional_map.md::611e89f29674",
-      "snippet": "overlong | 8.2 How the Full Chain Fits Together | 6. **Route disputes and keep remedy timely** ([Chapter Sixteen](core_16.000_forum.md#1-purpose-role-"
     },
     {
       "key": "core_01.000_constitutional_map.md::66c403eacf6b",
@@ -55,8 +51,8 @@
       "snippet": "ungrouped | 9. Process Ownership and Outputs | - whether the system respects survival essentials;"
     },
     {
-      "key": "core_01.000_constitutional_map.md::c0dd3ba98193",
-      "snippet": "overlong | 8.2 How the Full Chain Fits Together | 7. **Carry out binding orders** ([Chapter Nineteen — Enforcement](core_19.000_enforcement.md#chapter"
+      "key": "core_01.000_constitutional_map.md::d2d853976c14",
+      "snippet": "overlong | 8.2 How the Full Chain Fits Together | 6. **Route disputes and keep remedy timely** ([Chapter Fifteen](core_15.000_forum.md#1-purpose-role-"
     },
     {
       "key": "core_01.000_constitutional_map.md::d5733fd41948",
@@ -65,6 +61,10 @@
     {
       "key": "core_01.000_constitutional_map.md::dcaa61d1a504",
       "snippet": "ungrouped | 4. Foundations for the Chapters That Follow | - [Chapter Five's System Charter or Institutional Charter requirement, Chapter Six's separation-of-d"
+    },
+    {
+      "key": "core_01.000_constitutional_map.md::eb445a92aa3f",
+      "snippet": "overlong | 8.2 How the Full Chain Fits Together | 7. **Carry out binding orders** ([Chapter Eighteen — Enforcement](core_18.000_enforcement.md#chapter"
     },
     {
       "key": "core_01.000_constitutional_map.md::f7daad91e65a",
@@ -1223,12 +1223,12 @@
       "snippet": "ungrouped | 8.7 If a Failure Is Not Resolved | - directed correction;"
     },
     {
-      "key": "core_05.000_charters.md::39b350d4dd61",
-      "snippet": "overlong | 3.6 If a System Charter or Institutional Charter Is Missing | - **Response window:** The Chartered Party responds inside the response window, which i"
+      "key": "core_05.000_charters.md::30518997c651",
+      "snippet": "ungrouped | 9.3 Regular Review | - **How often:** On the cadence its class sets in [Chapter Sixteen §5 Timely Resolution, Materiality"
     },
     {
-      "key": "core_05.000_charters.md::473c866f39e6",
-      "snippet": "ungrouped | 9.3 Regular Review | - **How often:** On the cadence its class sets in [Chapter Seventeen §5 Timely Resolution, Materiali"
+      "key": "core_05.000_charters.md::39b350d4dd61",
+      "snippet": "overlong | 3.6 If a System Charter or Institutional Charter Is Missing | - **Response window:** The Chartered Party responds inside the response window, which i"
     },
     {
       "key": "core_05.000_charters.md::54c6d7affd7a",
@@ -1399,10 +1399,6 @@
       "snippet": "ungrouped | 7.3 Seats Held in Common | - is stated in the group's System Charter or Institutional Charter ([Chapter Five §5.1 What a System"
     },
     {
-      "key": "core_07.000_independent_bodies.md::037bc4e55df6",
-      "snippet": "overlong | 7.2 The Forum Families | - **The forum families:** the six forum families of [Chapter Seventeen §3 Forum Family Definitions]("
-    },
-    {
       "key": "core_07.000_independent_bodies.md::24e60f4bd292",
       "snippet": "ungrouped | 6.1.3 One-Way Statistics | - **Constitutional alignment:** measuring how well public work serves the [Two Constitutional Aims]("
     },
@@ -1429,6 +1425,10 @@
     {
       "key": "core_07.000_independent_bodies.md::7d5ac2789e41",
       "snippet": "ungrouped | 3.3 Appointment by Sortition | - **Who runs it:** the Electoral Office runs the draw from the pool the body certifies, under [Subco"
+    },
+    {
+      "key": "core_07.000_independent_bodies.md::87a3a71d323b",
+      "snippet": "overlong | 7.2 The Forum Families | - **The forum families:** the six forum families of [Chapter Sixteen §3 Forum Family Definitions](co"
     },
     {
       "key": "core_07.000_independent_bodies.md::8b926937ee3c",
@@ -1477,6 +1477,10 @@
     {
       "key": "core_12.000_violation_consequences.md::04c296b3c2f9",
       "snippet": "ungrouped | 4.4.2 Misaligned Rewards | - how the system was abused;"
+    },
+    {
+      "key": "core_12.000_violation_consequences.md::0e9a624f9dff",
+      "snippet": "ungrouped | 4.6 Interim Holds and Locks | - **Different trigger:** A hold rests on the Interim Hold grounds in [Chapter Sixteen §4 Interim Hol"
     },
     {
       "key": "core_12.000_violation_consequences.md::15e9f0ecd84f",
@@ -1577,10 +1581,6 @@
     {
       "key": "core_12.000_violation_consequences.md::7c3698e98092",
       "snippet": "ungrouped | 4.4.4 Collective Accountability | - taking part in the conduct that caused the violation;"
-    },
-    {
-      "key": "core_12.000_violation_consequences.md::8221c69a48fb",
-      "snippet": "ungrouped | 4.6 Interim Holds and Locks | - **Different trigger:** A hold rests on the Interim Hold grounds in [Chapter Seventeen §4 Interim H"
     },
     {
       "key": "core_12.000_violation_consequences.md::8b27de836dc7",
@@ -1747,487 +1747,487 @@
       "snippet": "overlong | 7.2 Prevention — Anti-Constitutional Locks | - **Permanence:** The Trust Lock is not permanent, and restoration under it stays exceptional. Perva"
     },
     {
+      "key": "core_14.000_misconduct_designation.md::bff1fa2a5636",
+      "snippet": "inline-list | 3.2 Exclusive Authority to Issue a Final ACMD | - The underlying conduct may arise during **constitutional change** under **Chapters Twenty throug"
+    },
+    {
       "key": "core_14.000_misconduct_designation.md::c49de042f82f",
       "snippet": "ungrouped | 5.2 Single Catastrophic Incident and Sustained High-Gravity Pattern | - material weakening of constitutional protections;"
     },
     {
-      "key": "core_14.000_misconduct_designation.md::fa710f042fd7",
-      "snippet": "inline-list | 3.2 Exclusive Authority to Issue a Final ACMD | - The underlying conduct may arise during **constitutional change** under **Chapters Twenty-One th"
-    },
-    {
-      "key": "core_16.000_forum.md::07272e0fbbaf",
+      "key": "core_15.000_forum.md::07272e0fbbaf",
       "snippet": "ungrouped | 3.2.2 Incentives and Non-Substitution | - proper forum routing;"
     },
     {
-      "key": "core_16.000_forum.md::1ff023a82a8d",
+      "key": "core_15.000_forum.md::1ff023a82a8d",
       "snippet": "ungrouped | 5.3 Kinds of Records | - the claims;"
     },
     {
-      "key": "core_16.000_forum.md::4a8deb4dfe18",
+      "key": "core_15.000_forum.md::4a8deb4dfe18",
       "snippet": "ungrouped | 2. Why Forums Exist | - [Article XIV-C](core_04.020_rights_part_c.md#article-xiv-c-internal-roles-accountability-and-due-p"
     },
     {
-      "key": "core_16.000_forum.md::5286850966ab",
+      "key": "core_15.000_forum.md::5286850966ab",
       "snippet": "inline-list | 5.4 Contests of Certification Records | - **While it is pending:** the Integrity Forum stays lead unless a question is placed elsewhere; an "
     },
     {
-      "key": "core_16.000_forum.md::5f80c051fe8d",
+      "key": "core_15.000_forum.md::5f80c051fe8d",
       "snippet": "ungrouped | 5.2 Seats in a Forum Case | - **Four seats, no fifth:** a forum case is a materially binding act with the four seats of [Chapter"
     },
     {
-      "key": "core_16.000_forum.md::84877037ffed",
+      "key": "core_15.000_forum.md::84877037ffed",
       "snippet": "ungrouped | 5.3 Kinds of Records | - filing a case;"
     },
     {
-      "key": "core_16.000_forum.md::9aff142a9ae4",
+      "key": "core_15.000_forum.md::9aff142a9ae4",
       "snippet": "ungrouped | 6.1 Scope Expansion and Representative Treatment | - a shared injury that matters;"
     },
     {
-      "key": "core_16.000_forum.md::aea89c6ce160",
+      "key": "core_15.000_forum.md::aea89c6ce160",
       "snippet": "ungrouped | 3.2.1 Independence, Contestability, and Tracing | - carry a proactive governance role, in alignment with **Chapter Two** principles including **Safe"
     },
     {
-      "key": "core_16.000_forum.md::c7016a8966d8",
+      "key": "core_15.000_forum.md::c7016a8966d8",
       "snippet": "ungrouped | 5.5 Contests of Standing Records | - **Any time, from receipt:** a Standing Record may be contested before or after any filing; the cha"
     },
     {
-      "key": "core_16.000_forum.md::ce66ce6ff8f1",
+      "key": "core_15.000_forum.md::ce66ce6ff8f1",
       "snippet": "ungrouped | 5.6 Contests of Adoption Transition Records | - **What may be contested:** an affected sentient, institution, community, or oversight body may con"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::0426b6fd7ecc",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::0426b6fd7ecc",
       "snippet": "ungrouped | 3.5 Integrity Forums | - integrity of office;"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::0928290adaad",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::0928290adaad",
       "snippet": "overlong | 7.5 What an Institutional Emergency Also Unlocks | - **Reserve spent:** when a body's emergency capacity reserve is spent while the emergency continu"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::099bac9bf1c2",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::099bac9bf1c2",
       "snippet": "overlong | 7.5 What an Institutional Emergency Also Unlocks | - **Reserve funds:** each body that decides matters holds a published emergency capacity reserve, "
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::0a532a0c3ca6",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::0a532a0c3ca6",
       "snippet": "ungrouped | 5.3 Windows for Particular Steps | - **Default window:** A required step that states no window of its own takes the default window unde"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::0b4550bd0e88",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::0b4550bd0e88",
       "snippet": "ungrouped | Sending Questions to **Constitutional** Forums for Ruling | - the system scope;"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::0d748db60117",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::0d748db60117",
       "snippet": "ungrouped | 7.1 The Escalation Chain | 1. **The named backup:** the backup that the rule governing the matter names."
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::18c5d89665f7",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::18c5d89665f7",
       "snippet": "ungrouped | 3.5 Integrity Forums | - office, process, or contest-pathway integrity;"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::2b226dbb606e",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::2b226dbb606e",
       "snippet": "overlong | 6.2 Review, Continuation, and Ending | - **Review and notice:** Contain now; restore notice and challenge later; never skip participation p"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::2ed4c10fa48d",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::2ed4c10fa48d",
       "snippet": "ungrouped | 3.5 Integrity Forums | - They apply technical-forum specifications, methods, and expert evidence where material, but their "
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::3581b5c028fa",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::3581b5c028fa",
       "snippet": "ungrouped | 7.2 Capacity | - **Published measure:** a backup has capacity when its published figures are below its serious back"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::369ee289efae",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::369ee289efae",
       "snippet": "overlong | 5.2 Stages and Outer Bounds | - **Overrun review:** If a matter blows past its tier window without a written, tier-appropriate ext"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::39cd81caaa1b",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::39cd81caaa1b",
       "snippet": "overlong | 5.4 Review Cadence and Delay | - **Audit midpoint:** a financial, resource, or special audit, enforced by the forum, falls halfway "
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::3b4d1bcea78d",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::3b4d1bcea78d",
       "snippet": "ungrouped | 5.4 Review Cadence and Delay | - designed backlog, chronic underfunding, or inaccessible intake that defeats **Article XVII-B** (*R"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::419e9ed1b1fb",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::419e9ed1b1fb",
       "snippet": "ungrouped | 3.2 Technical Forum Domains | - technical-governance procedure;"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::47319d0e63c6",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::47319d0e63c6",
       "snippet": "ungrouped | 3.4 Environment Forums | - **ecological integrity**;"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::4ae085839744",
-      "snippet": "overlong | 7.3 Starting and Ending a Capacity Emergency | - **Too long:** a capacity emergency that continues past three consecutive reviews under [Subcore 17"
-    },
-    {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::4f6d78d0c451",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::4f6d78d0c451",
       "snippet": "overlong | Chapter Ten Designation and Independent Review | - The numeric **Violation Axis** slot still comes only from verified impact on the **Subcore 10-D §8"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::55b5c84b3c18",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::55b5c84b3c18",
       "snippet": "ungrouped | 3.5 Integrity Forums | - certification;"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::5654dc3dd93b",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::5654dc3dd93b",
       "snippet": "ungrouped | 3.4 Environment Forums | - ecological integrity or environmental-precondition baselines and violations;"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::5e05fe52c688",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::5e05fe52c688",
       "snippet": "overlong | 7.4 Emergency Panels | - **What a preliminary ruling does:** it takes effect at once and binds until a final ruling replace"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::609e629ae2e9",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::609e629ae2e9",
       "snippet": "ungrouped | 3.2 Technical Forum Domains | - measurement methods;"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::61362f911fbd",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::61362f911fbd",
       "snippet": "ungrouped | 3.3 Institutional Forums | - institutional mandate, permitted action, or charged function;"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::62ed1c41ed17",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::62ed1c41ed17",
       "snippet": "overlong | Sentience-Status Adjudication (**Article VI-B** (*Sentience-Status Adjudication Floor*) Implementation Hook) | - **Filing integrity:** A filing to co"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::6923d8bbc926",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::6923d8bbc926",
       "snippet": "overlong | Interim Hold on a Named Sentient's Pathway | - **Duration:** A hold lapses at the outer bound of the tier window in [§5 Timely Resolution, Materi"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::69b8f579acd9",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::69b8f579acd9",
       "snippet": "ungrouped | 5.2 Stages and Outer Bounds | - **Tier A:** at most **7 days** (1 week);"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::6a8023ce99a1",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::6a8023ce99a1",
       "snippet": "ungrouped | 3.1 Sentient Forums | - community-level exclusion;"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::6b6262ce202f",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::6b6262ce202f",
       "snippet": "overlong | 7.4 Emergency Panels | - **Who sits:** the panel draws as many qualified seat holders as can be found, in the order of §7.6"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::700680dbcd55",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::700680dbcd55",
       "snippet": "overlong | 3.5 Integrity Forums | - Where the system has material ecological exposure, environmental-precondition dependency, lifecycl"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::71ce36a49d1e",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::71ce36a49d1e",
       "snippet": "overlong | 5.3 Windows for Particular Steps | - <a id=\"class-repair-window\"></a>**Class repair window:** When a constitutional process breaks down"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::74f8ba2ac46c",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::74f8ba2ac46c",
       "snippet": "ungrouped | 3.5 Integrity Forums | - Rights-Floor urgency;"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::7f21b96d028f",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::7f21b96d028f",
       "snippet": "overlong-prose | 3.3 Institutional Forums | When a certification review finds misalignment or a defect, the **Integrity** lead routes the remedi"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::88299f889cdb",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::88299f889cdb",
       "snippet": "ungrouped | 5.2 Stages and Outer Bounds | 1. forum access and intake;"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::8dba393c0d83",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::8dba393c0d83",
       "snippet": "ungrouped | 3.3 Institutional Forums | - what an institution is allowed to do;"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::9e0a28458afd",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::8fdf06a8c14d",
+      "snippet": "overlong | 7.3 Starting and Ending a Capacity Emergency | - **Too long:** a capacity emergency that continues past three consecutive reviews under [Subcore 16"
+    },
+    {
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::9e0a28458afd",
       "snippet": "ungrouped | Backup Routing under the Anti-Self-Judging Rule | - **recusal**;"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::9fba46ec3b17",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::9fba46ec3b17",
       "snippet": "ungrouped | Sentience-Status Adjudication (**Article VI-B** (*Sentience-Status Adjudication Floor*) Implementation Hook) | - Claims governed by **Article VI-B**"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::a3a7eba53ca2",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::a3a7eba53ca2",
       "snippet": "ungrouped | 6.1 What Every Measure Must Carry | - time-limited;"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::a57f03786407",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::a57f03786407",
       "snippet": "ungrouped | 3.4 Environment Forums | - environmental-alignment approval;"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::aa9c2cb1a4c1",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::aa9c2cb1a4c1",
       "snippet": "ungrouped | 7.4 Emergency Panels | - **Grade of the emergency:** the emergency is graded by the most urgent tier, under *Materiality ti"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::ad14d2624ccd",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::ad14d2624ccd",
       "snippet": "overlong | 5.3 Windows for Particular Steps | - **Prompt review:** Where this Constitution requires a measure, [binding order](definitions/account"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::ae7a74418171",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::ae7a74418171",
       "snippet": "ungrouped | 7.5 What an Institutional Emergency Also Unlocks | - the competence is shown by the ordinary standard, and only the time is shortened;"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::b05159003e83",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::b05159003e83",
       "snippet": "ungrouped | 5.3 Windows for Particular Steps | - **Response:** inside the intake target, the party logs the breakdown, names the stand-in that acts"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::b41b1996f68a",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::b41b1996f68a",
       "snippet": "ungrouped | Interim Hold on a Named Sentient's Pathway | - liberty or physical separation, including detention and the separation of a protected care relatio"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::b4c391f3b3ca",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::b4c391f3b3ca",
       "snippet": "overlong | 5.1 Tiers and Time Scale | - **Time-scale settings:** A matter's time scale is set once, at routing, by the routing body and no"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::b5142bc25ab8",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::b5142bc25ab8",
       "snippet": "ungrouped | 3.1 Sentient Forums | - **private** or **community** obligations;"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::b594ea7683eb",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::b594ea7683eb",
       "snippet": "ungrouped | Interim Hold on a Named Sentient's Pathway | - the named sentient;"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::b94990357e5b",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::b94990357e5b",
       "snippet": "ungrouped | Interim Hold on a Named Sentient's Pathway | - **Ground:** A forum with jurisdiction may issue a hold only where all of these are shown:"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::c10fe6eb7cb0",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::c10fe6eb7cb0",
       "snippet": "ungrouped | 5.3 Windows for Particular Steps | - Unlike a stage target, it is a compliance line, because the measure is already in force against so"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::c2311be7b51a",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::c2311be7b51a",
       "snippet": "overlong | Sentience-Status Adjudication (**Article VI-B** (*Sentience-Status Adjudication Floor*) Implementation Hook) | - Detailed institutional design, appoi"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::c5c93e160fd1",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::c5c93e160fd1",
       "snippet": "overlong | 5.1 Tiers and Time Scale | - **Slower for complexity (Tier A and Tier B only):** a matter that needs multi-party, cross-border,"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::c7aa8b9ae6c6",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::c7aa8b9ae6c6",
       "snippet": "ungrouped | 5.1 Tiers and Time Scale | - **Tier A — imminent or dependency-vulnerable ongoing harm, or final high-impact review**"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::cbf122a1e28d",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::cbf122a1e28d",
       "snippet": "overlong | Interim Hold on a Named Sentient's Pathway | - **Publication:** For each application and each period, the adopter publishes the holds issued, the"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::cc3acf579b62",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::cc3acf579b62",
       "snippet": "ungrouped | Interim Hold on a Named Sentient's Pathway | - disclosure and monitoring;"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::ce5840a7e679",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::ce5840a7e679",
       "snippet": "ungrouped | Sentience-Status Adjudication (**Article VI-B** (*Sentience-Status Adjudication Floor*) Implementation Hook) | - **lead family** — Technical Forum D"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::d08108a959ef",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::d08108a959ef",
       "snippet": "ungrouped | 5.1 Tiers and Time Scale | - acute care-duty failure;"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::ebcf9bf51986",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::ebcf9bf51986",
       "snippet": "ungrouped | Backup Routing under the Anti-Self-Judging Rule | - the affected family-wide functions;"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::f049d6cbe029",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::f049d6cbe029",
       "snippet": "ungrouped | Interim Protection | - prevent imminent irreversible harm;"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::f30bc952397c",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::f30bc952397c",
       "snippet": "overlong | 7.4 Emergency Panels | - **What it may hear:** once formed, the panel gives preliminary rulings on the matter that triggere"
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::f9c628cf3549",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::f9c628cf3549",
       "snippet": "ungrouped | 5.4 Review Cadence and Delay | - **Certification interval:** full certification or recertification at least every **3 months** for "
     },
     {
-      "key": "core_17.000_forum_families_escalation_timeliness_support.md::fca274bf7a64",
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::fca274bf7a64",
       "snippet": "overlong | 7.1 The Escalation Chain | 2. **A forum with jurisdiction:** where the late body is not a forum and no backup is named, the for"
     },
     {
-      "key": "core_18.000_assemblies.md::0170a2b7c8ac",
+      "key": "core_17.000_assemblies.md::0170a2b7c8ac",
       "snippet": "ungrouped | 5. How Assemblies Decide | - **In public:** sessions and their papers are public, except narrow, time-limited operational secre"
     },
     {
-      "key": "core_18.000_assemblies.md::13d1d4baffc9",
+      "key": "core_17.000_assemblies.md::13d1d4baffc9",
       "snippet": "ungrouped | 6. Executives | - **Chosen by the assembly:** the executive at each tier (local, regional, and national) is chosen d"
     },
     {
-      "key": "core_18.000_assemblies.md::177aec1b9250",
+      "key": "core_17.000_assemblies.md::177aec1b9250",
       "snippet": "ungrouped | 5. How Assemblies Decide | - any act that limits a right;"
     },
     {
-      "key": "core_18.000_assemblies.md::388695a2189a",
+      "key": "core_17.000_assemblies.md::388695a2189a",
       "snippet": "overlong | 3. What Assemblies Decide | - **Sets tax policy:** decides the tier's tax policy by general rule: what is taxed, at what rates, "
     },
     {
-      "key": "core_18.000_assemblies.md::453d7f4fe03d",
+      "key": "core_17.000_assemblies.md::453d7f4fe03d",
       "snippet": "ungrouped | 8.7 What Is Never Allowed | - suspending the Rights Floor of Chapter Four;"
     },
     {
-      "key": "core_18.000_assemblies.md::80d9c45eaef8",
+      "key": "core_17.000_assemblies.md::80d9c45eaef8",
       "snippet": "ungrouped | 10.2 The Bond Part | - **Ordinary bonds:** they pay a fixed amount and are not protected against inflation, at the intere"
     },
     {
-      "key": "core_18.000_assemblies.md::83fe374217f2",
+      "key": "core_17.000_assemblies.md::83fe374217f2",
       "snippet": "ungrouped | 4. Dividing Work Between Tiers | - **Lowest capable tier:** a matter is decided at the lowest tier that can handle it."
     },
     {
-      "key": "core_18.000_assemblies.md::aa80b179642e",
+      "key": "core_17.000_assemblies.md::aa80b179642e",
       "snippet": "ungrouped | 1. Purpose, Role, and Scope | - what assemblies decide (**section 3**);"
     },
     {
-      "key": "core_18.000_assemblies.md::ae2771569ae3",
+      "key": "core_17.000_assemblies.md::ae2771569ae3",
       "snippet": "ungrouped | 11.2 Treaties and International Agreements | - **No secret treaties:** the full text of every negotiated treaty or binding international agreemen"
     },
     {
-      "key": "core_18.000_assemblies.md::ceb6b6ef872b",
+      "key": "core_17.000_assemblies.md::ceb6b6ef872b",
       "snippet": "ungrouped | 3. What Assemblies Decide | - **Makes general rules:** enacts binding general rules that implement, and never narrow, this Const"
     },
     {
-      "key": "core_18.000_assemblies.md::e8391c94628a",
+      "key": "core_17.000_assemblies.md::e8391c94628a",
       "snippet": "ungrouped | 7. Community Referendums | - **Petition:** a referendum goes on the ballot of a tier when sentients making up 2% of that tier's"
     },
     {
-      "key": "core_20.000_governance.md::05c33df9e967",
+      "key": "core_19.000_governance.md::05c33df9e967",
       "snippet": "overlong | 3.1.1 Mechanism Families | - **lot drawn from an elected pool**, in which the seats of a wider body are filled by lot from the "
     },
     {
-      "key": "core_20.000_governance.md::17211060484c",
+      "key": "core_19.000_governance.md::17211060484c",
       "snippet": "overlong-prose | 8. Continuity of Public Functions and Handover | A public function never lapses because the institution that holds it cannot carry it out. A **"
     },
     {
-      "key": "core_20.000_governance.md::2d688c47f488",
+      "key": "core_19.000_governance.md::2d688c47f488",
       "snippet": "ungrouped | 3.2.4 Selection-Funding Boundaries | - **What the boundaries are and where they apply:**"
     },
     {
-      "key": "core_20.000_governance.md::4f8607a6255a",
+      "key": "core_19.000_governance.md::4f8607a6255a",
       "snippet": "ungrouped | 5.3 Public Institutions Supporting Stewardship | - **Long-horizon outlook and guidance:** the body that publishes the long-term outlook and stewards"
     },
     {
-      "key": "core_20.000_governance.md::504f60b6aaa2",
+      "key": "core_19.000_governance.md::504f60b6aaa2",
       "snippet": "ungrouped | 6.3 Decision-Resolution Requirements for Binding Stakeholder Choice | - **Structured process:** deliberation starts locally, options are evaluated i"
     },
     {
-      "key": "core_20.000_governance.md::575cf6b8f34f",
+      "key": "core_19.000_governance.md::575cf6b8f34f",
       "snippet": "overlong | 3.1.2 Sortition Integrity and Anti-Capture Use | - Private contact with selected members about the matter is barred except through the open briefing "
     },
     {
-      "key": "core_20.000_governance.md::5b2570373567",
+      "key": "core_19.000_governance.md::5b2570373567",
       "snippet": "ungrouped | 3.2.3 Contested Selection, Opposition Protection, and Peaceful Succession | - **Article X-A** (*Freedom from Manipulation*);"
     },
     {
-      "key": "core_20.000_governance.md::5f70c5b38eed",
+      "key": "core_19.000_governance.md::5f70c5b38eed",
       "snippet": "ungrouped | 6.2 Records, Gates, and Method Neutrality | - **Rules in advance:** the scope of the decision, the electorate or weighting model, and the quorum"
     },
     {
-      "key": "core_20.000_governance.md::70f093a83437",
+      "key": "core_19.000_governance.md::70f093a83437",
       "snippet": "ungrouped | 3.1.2 Sortition Integrity and Anti-Capture Use | - the agenda;"
     },
     {
-      "key": "core_20.000_governance.md::7373b4f23669",
+      "key": "core_19.000_governance.md::7373b4f23669",
       "snippet": "ungrouped | 3.3 Recall-Class Pathways and Mid-Cycle Transfer Guardrails | - **Temporal proportionality (petition and procedure):** The sooner a recall is tried "
     },
     {
-      "key": "core_20.000_governance.md::7f53c5bc5196",
+      "key": "core_19.000_governance.md::7f53c5bc5196",
       "snippet": "overlong | 3.2.2 Eligibility for Governing and Critical-Stewardship Roles | - **Youth seat:** a body may keep a [Youth Seat](definitions/development_family_care"
     },
     {
-      "key": "core_20.000_governance.md::895cd1caf998",
+      "key": "core_19.000_governance.md::895cd1caf998",
       "snippet": "overlong | 3.2.4 Selection-Funding Boundaries | - **Mechanism-neutral:** These boundaries require a contribution cap but do not require a candidate "
     },
     {
-      "key": "core_20.000_governance.md::8c8e165d98bc",
+      "key": "core_19.000_governance.md::8c8e165d98bc",
       "snippet": "ungrouped | 6.1 Entitlement and Eligibility | - **The only ground for withholding:** only a final designation of anti-constitutional misconduct fo"
     },
     {
-      "key": "core_20.000_governance.md::acd48f062930",
+      "key": "core_19.000_governance.md::acd48f062930",
       "snippet": "ungrouped | 3.2.2 Eligibility for Governing and Critical-Stewardship Roles | - Roles that exercise **governing authority** under this chapter must not impose a "
     },
     {
-      "key": "core_20.000_governance.md::cfa7d3ab4bd8",
+      "key": "core_19.000_governance.md::cfa7d3ab4bd8",
       "snippet": "ungrouped | 7.1 Authorized Roles and Competency | - request;"
     },
     {
-      "key": "core_20.000_governance.md::dc2de3aa90bd",
+      "key": "core_19.000_governance.md::dc2de3aa90bd",
       "snippet": "ungrouped | 3.1.2 Sortition Integrity and Anti-Capture Use | - **Anti-capture function:** Sortition may be used as an anti-corruption and anti-capture mechanism"
     },
     {
-      "key": "core_20.000_governance.md::de626c578744",
+      "key": "core_19.000_governance.md::de626c578744",
       "snippet": "ungrouped | 3.3 Recall-Class Pathways and Mid-Cycle Transfer Guardrails | - the applicable **Chapter Four** requirements of the **Article XIV** (*Stakeholder Sy"
     },
     {
-      "key": "core_20.000_governance.md::eba7932e5d4f",
+      "key": "core_19.000_governance.md::eba7932e5d4f",
       "snippet": "ungrouped | 7. Authorized Roles, Competency Development, and Contribution | - [§7.1 Authorized Roles and Competency](#71-authorized-roles-and-competency): docum"
     },
     {
-      "key": "core_20.000_governance.md::ec6e40e7ae50",
+      "key": "core_19.000_governance.md::ec6e40e7ae50",
       "snippet": "ungrouped | 3.3 Recall-Class Pathways and Mid-Cycle Transfer Guardrails | - the number of sponsors or signatures a petition needs;"
     },
     {
-      "key": "core_21.000_non_regression.md::5499b7bfe22c",
+      "key": "core_20.000_non_regression.md::5499b7bfe22c",
       "snippet": "ungrouped | 3. Non-Regression Floor | - definitions;"
     },
     {
-      "key": "core_21.000_non_regression.md::6e515e9b6bda",
+      "key": "core_20.000_non_regression.md::6e515e9b6bda",
       "snippet": "ungrouped | 4. Substantive Test 1 — Substantive Non-Regression Validity | - definitions;"
     },
     {
-      "key": "core_21.000_non_regression.md::e2004c0676aa",
+      "key": "core_20.000_non_regression.md::e2004c0676aa",
       "snippet": "ungrouped | 3. Non-Regression Floor | - Safety (Constitutional Constraint);"
     },
     {
-      "key": "core_22.000_amendment_ratification.md::040c96aa8954",
+      "key": "core_21.000_amendment_ratification.md::040c96aa8954",
       "snippet": "ungrouped | 1. Purpose, Role, and Scope | - amendment procedure requirements (**section 3**);"
     },
     {
-      "key": "core_22.000_amendment_ratification.md::3496e0fe5b30",
+      "key": "core_21.000_amendment_ratification.md::3496e0fe5b30",
       "snippet": "ungrouped | 1. Purpose, Role, and Scope | - numeric Contribution and Violation slots to [Subcore 10-D](subcore_10.040_standing_measurement.md#"
     },
     {
-      "key": "core_22.000_amendment_ratification.md::43b0df115954",
+      "key": "core_21.000_amendment_ratification.md::43b0df115954",
       "snippet": "ungrouped | 1. Purpose, Role, and Scope | - **How a change is made:** the one procedure by which a change is proposed, heard, answered, decide"
     },
     {
-      "key": "core_22.000_amendment_ratification.md::64a13046ee1d",
+      "key": "core_21.000_amendment_ratification.md::64a13046ee1d",
       "snippet": "overlong | 12.4.3 Changes, Vacancies, and Review | - **An unplanned vacancy:** If the record custodian or the office-level contact becomes vacant or ca"
     },
     {
-      "key": "core_22.000_amendment_ratification.md::a26ba7c6d4c3",
+      "key": "core_21.000_amendment_ratification.md::a26ba7c6d4c3",
       "snippet": "ungrouped | 12.4.2 Adoption Charter | - the [Forum Authority Assignment](definitions/inter_adopter_relations.md#defc-s111-forum-authority-"
     },
     {
-      "key": "core_22.000_amendment_ratification.md::a3b8e0baa98b",
+      "key": "core_21.000_amendment_ratification.md::a3b8e0baa98b",
       "snippet": "ungrouped | 12.2 Adoption Document | - identify the custodian of the authoritative edition of this Constitution and its integrated implem"
     },
     {
-      "key": "core_22.000_amendment_ratification.md::a9ddbc8e2280",
+      "key": "core_21.000_amendment_ratification.md::a9ddbc8e2280",
       "snippet": "ungrouped | 12.1 Deliberate Adoption | - **Auditable to scale:** auditability must meet a standard proportionate to system class, material "
     },
     {
-      "key": "core_22.000_amendment_ratification.md::cc1389b603df",
+      "key": "core_21.000_amendment_ratification.md::cc1389b603df",
       "snippet": "ungrouped | 9. Review Triggers | - rights (**Chapter Four**)"
     },
     {
-      "key": "core_22.000_amendment_ratification.md::ea957a6b0f30",
+      "key": "core_21.000_amendment_ratification.md::ea957a6b0f30",
       "snippet": "overlong | 12.4.2 Adoption Charter | - **The gatekeeper contact:** The office-level contact for gatekeeper checks is a routing contact. I"
     },
     {
-      "key": "core_23.000_expansion_supremacy.md::0be4b82b7d75",
+      "key": "core_22.000_expansion_supremacy.md::0be4b82b7d75",
       "snippet": "overlong-prose | 5.3 Conflict Disclosure and Mitigation | **Exposure risk from external prohibitions.** Where an external prohibition or penalty targeting a p"
     },
     {
-      "key": "core_23.000_expansion_supremacy.md::21fdf03855c8",
+      "key": "core_22.000_expansion_supremacy.md::21fdf03855c8",
       "snippet": "ungrouped | 1. Purpose, Role, and Scope | - additive expansion, which is permitted (**section 3**);"
     },
     {
-      "key": "core_23.000_expansion_supremacy.md::a9308da9c997",
+      "key": "core_22.000_expansion_supremacy.md::a9308da9c997",
       "snippet": "ungrouped | 1. Purpose, Role, and Scope | - additive expansion (**section 3**);"
     },
     {
-      "key": "core_23.000_expansion_supremacy.md::f84a124aaab0",
+      "key": "core_22.000_expansion_supremacy.md::f84a124aaab0",
       "snippet": "overlong-prose | 5.3 Conflict Disclosure and Mitigation | An adopter must not voluntarily discriminate against, punish, report, or assist external enforcement"
     },
     {
-      "key": "core_24.000_incorporation.md::01bbd37cd9e3",
+      "key": "core_23.000_incorporation.md::01bbd37cd9e3",
       "snippet": "ungrouped | 4. Safeguards | - “clarification”;"
     },
     {
-      "key": "core_24.000_incorporation.md::4fa7af466aa7",
+      "key": "core_23.000_incorporation.md::4fa7af466aa7",
       "snippet": "ungrouped | 3.3 Implementation-File Scope | - [corpus_systems.md](corpus_systems.md) (*systems implementation file*)"
     },
     {
-      "key": "core_24.000_incorporation.md::63a010bf6060",
+      "key": "core_23.000_incorporation.md::63a010bf6060",
       "snippet": "ungrouped | 1. Purpose, Role, and Scope | - The designated **implementation text** files listed in the [**Corpus**](definitions/corpus_and_aut"
     },
     {
-      "key": "core_24.000_incorporation.md::e9ec903d16d6",
+      "key": "core_23.000_incorporation.md::e9ec903d16d6",
       "snippet": "ungrouped | 5.2 Who May Adopt | - Valid adopters may include — without limitation — constitutional federations, polities, sovereign "
     },
     {
@@ -2235,419 +2235,419 @@
       "snippet": "overlong-prose | Forums Identifier and Article-Reference Rules | Apply **CJS-0.110 §1** (*Section Identifiers and Article References*) as the shared implementat"
     },
     {
-      "key": "corpus_forum/cf_00.410_scope_authority_boundary_rules.md::0464782a4450",
-      "snippet": "ungrouped | CF-0.410 §3 Scope and Authority Boundaries | - which forum family decides which primary question, and why — that remains in Chapter Sixteen;"
+      "key": "corpus_forum/cf_00.410_scope_authority_boundary_rules.md::9a2b392ed85a",
+      "snippet": "ungrouped | CF-0.410 §3 Scope and Authority Boundaries | - which forum family decides which primary question, and why — that remains in Chapter Fifteen;"
     },
     {
-      "key": "corpus_forum/cf_00.410_scope_authority_boundary_rules.md::6562446ac1b0",
-      "snippet": "ungrouped | CF-0.410 §3 Scope and Authority Boundaries | - forum formation, chamber structure, panel formation, disclosure, and recusal (**CF-16.405** (*Foru"
+      "key": "corpus_forum/cf_00.410_scope_authority_boundary_rules.md::e240e0e4221b",
+      "snippet": "ungrouped | CF-0.410 §3 Scope and Authority Boundaries | - forum formation, chamber structure, panel formation, disclosure, and recusal (**CF-15.405** (*Foru"
     },
     {
-      "key": "corpus_forum/cf_16.405_forum_formation_chamber_structure.md::848f284dfecc",
-      "snippet": "ungrouped | CF-16.405 §3 Core Structural Rule | - **Sentient** forums."
+      "key": "corpus_forum/cf_15.405_forum_formation_chamber_structure.md::53ad5db8c6b6",
+      "snippet": "ungrouped | CF-15.405 §4 Family-to-Forum-Structure Translation Map | - which forum, bench, panel, or set of adjudicative bodies performs the work of each consti"
     },
     {
-      "key": "corpus_forum/cf_16.405_forum_formation_chamber_structure.md::f6c838950b92",
-      "snippet": "ungrouped | CF-16.405 §4 Family-to-Forum-Structure Translation Map | - which forum, bench, panel, or set of adjudicative bodies performs the work of each consti"
+      "key": "corpus_forum/cf_15.405_forum_formation_chamber_structure.md::99fcaec78d97",
+      "snippet": "ungrouped | CF-15.405 §3 Core Structural Rule | - **Sentient** forums."
     },
     {
-      "key": "corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md::04758c7d842a",
-      "snippet": "ungrouped | CF-16.410 §3 Lawful Panel Definitions | - `adjudicator` has the Chapter Three meaning. In this section, an adjudicator becomes a `panel memb"
+      "key": "corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::0945e1fe3737",
+      "snippet": "ungrouped | CF-15.410 §13 Backup-Forum Activation | - published unless a narrower lawful restriction is temporarily necessary;"
     },
     {
-      "key": "corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md::11d38d35faf4",
-      "snippet": "overlong-prose | CF-16.410 §6 Mandatory Disclosures Before Merits Participation | A knowing, reckless, or materially dishonest omission from a forum disclosure "
+      "key": "corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::0a1b08e90e01",
+      "snippet": "ungrouped | CF-15.410 §15 Required Records for Panel Formation and Recusal | - panel-formation record;"
     },
     {
-      "key": "corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md::23b1b73ea2aa",
-      "snippet": "ungrouped | CF-16.410 §7 Recusal Triggers | - conflict is material under [**CI-6.210**](../corpus_institutions/ci_06.210_conflict_integrity_anti"
+      "key": "corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::0cc4d91d1bc2",
+      "snippet": "ungrouped | CF-15.410 §17 Interim Hold on a Panel Member or Seat Holder | - **Verified basis:** The hold requires specific verified facts that show a conflict, "
     },
     {
-      "key": "corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md::241bcddd9a03",
-      "snippet": "ungrouped | CF-16.410 §1 Purpose, Role, and Scope | - selection of a lawful and independent panel;"
+      "key": "corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::0d23695b5be7",
+      "snippet": "ungrouped | CF-15.410 §7 Recusal Triggers | - conflict is material under [**CI-6.210**](../corpus_institutions/ci_06.210_conflict_integrity_anti"
     },
     {
-      "key": "corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md::2f696ad905ec",
-      "snippet": "ungrouped | CF-16.410 §17 Interim Hold on a Panel Member or Seat Holder | - **Verified basis:** The hold requires specific verified facts that show a conflict, "
+      "key": "corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::103517332e2c",
+      "snippet": "overlong-prose | CF-15.410 §6 Mandatory Disclosures Before Merits Participation | A knowing, reckless, or materially dishonest omission from a forum disclosure "
     },
     {
-      "key": "corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md::35e64d0f585b",
-      "snippet": "ungrouped | CF-16.410 §6 Mandatory Disclosures Before Merits Participation | - financial or professional interest in the outcome;"
+      "key": "corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::10961871ba6d",
+      "snippet": "ungrouped | CF-15.410 §5 Publication and Pre-Assignment Transparency | - how members are drawn or assigned;"
     },
     {
-      "key": "corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md::3ac51d544e02",
-      "snippet": "overlong-prose | CF-16.410 §7 Recusal Triggers | Where a forum with jurisdiction or an adopting process verifies intentional recusal-process failure,"
+      "key": "corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::1cff56e5012e",
+      "snippet": "ungrouped | CF-15.410 §10 Replacement and Substitute Selection | - preserves family and chamber competence;"
     },
     {
-      "key": "corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md::3c7a0bfef64a",
-      "snippet": "ungrouped | CF-16.410 §11 Inability to Form an Independent Panel | - material conflict concentration;"
+      "key": "corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::23b0003766f2",
+      "snippet": "ungrouped | CF-15.410 §6 Mandatory Disclosures Before Merits Participation | - financial or professional interest in the outcome;"
     },
     {
-      "key": "corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md::67726fb0d6f7",
-      "snippet": "ungrouped | CF-16.410 §15 Required Records for Panel Formation and Recusal | - panel-formation record;"
+      "key": "corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::32acb64168a2",
+      "snippet": "ungrouped | CF-15.410 §4 Minimum Lawful-Panel Requirements | - the minimum and ordinary panel size by matter type;"
     },
     {
-      "key": "corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md::6e4da10e4ca7",
-      "snippet": "ungrouped | CF-16.410 §10 Replacement and Substitute Selection | - preserves family and chamber competence;"
+      "key": "corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::74148a82e1dc",
+      "snippet": "ungrouped | CF-15.410 §8 Recusal Challenge Workflow | - non-disclosed conflict,"
     },
     {
-      "key": "corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md::8f881a5217e1",
-      "snippet": "overlong-prose | CF-16.410 §7 Recusal Triggers | A knowing or intentional failure to follow a required recusal process may receive the Chapter Fourte"
+      "key": "corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::8b2635689e20",
+      "snippet": "ungrouped | CF-15.410 §8 Recusal Challenge Workflow | - a short filing path in plain language accessible to everyday sentients;"
     },
     {
-      "key": "corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md::9e0182ea29d0",
-      "snippet": "ungrouped | CF-16.410 §5 Publication and Pre-Assignment Transparency | - how members are drawn or assigned;"
+      "key": "corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::8d2748416b76",
+      "snippet": "ungrouped | CF-15.410 §11 Inability to Form an Independent Panel | - the matter and designated lead family;"
     },
     {
-      "key": "corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md::a579a81244cd",
-      "snippet": "ungrouped | CF-16.410 §8 Recusal Challenge Workflow | - a short filing path in plain language accessible to everyday sentients;"
+      "key": "corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::9752a0e6dbf3",
+      "snippet": "overlong-prose | CF-15.410 §7 Recusal Triggers | A knowing or intentional failure to follow a required recusal process may receive the Chapter Fourte"
     },
     {
-      "key": "corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md::b34849e2dbd0",
-      "snippet": "ungrouped | CF-16.410 §13 Backup-Forum Activation | - published unless a narrower lawful restriction is temporarily necessary;"
+      "key": "corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::a79f3d95f825",
+      "snippet": "ungrouped | CF-15.410 §9 Strategic or Abusive Recusal | - outcome shopping,"
     },
     {
-      "key": "corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md::b510a46695c7",
-      "snippet": "ungrouped | CF-16.410 §4 Minimum Lawful-Panel Requirements | - the minimum and ordinary panel size by matter type;"
+      "key": "corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::bfa29e50d04f",
+      "snippet": "overlong-prose | CF-15.410 §7 Recusal Triggers | Where a forum with jurisdiction or an adopting process verifies intentional recusal-process failure,"
     },
     {
-      "key": "corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md::b94d4babfe77",
-      "snippet": "ungrouped | CF-16.410 §8 Recusal Challenge Workflow | - non-disclosed conflict,"
+      "key": "corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::c95636e30077",
+      "snippet": "ungrouped | CF-15.410 §1 Purpose, Role, and Scope | - selection of a lawful and independent panel;"
     },
     {
-      "key": "corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md::bded980e1a21",
-      "snippet": "ungrouped | CF-16.410 §16 Independent Representative Appointment | - is a sentient or body with no material dependence on, ownership interest in, or employment "
+      "key": "corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::cc75e8424087",
+      "snippet": "ungrouped | CF-15.410 §16 Independent Representative Appointment | - is a sentient or body with no material dependence on, ownership interest in, or employment "
     },
     {
-      "key": "corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md::d28a805d088f",
-      "snippet": "ungrouped | CF-16.410 §11 Inability to Form an Independent Panel | - the matter and designated lead family;"
+      "key": "corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::d1cdc88386c4",
+      "snippet": "ungrouped | CF-15.410 §3 Lawful Panel Definitions | - `adjudicator` has the Chapter Three meaning. In this section, an adjudicator becomes a `panel memb"
     },
     {
-      "key": "corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md::da65fafb7f18",
-      "snippet": "ungrouped | CF-16.410 §9 Strategic or Abusive Recusal | - outcome shopping,"
+      "key": "corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::f05c66ce31e9",
+      "snippet": "ungrouped | CF-15.410 §11 Inability to Form an Independent Panel | - material conflict concentration;"
     },
     {
-      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::4566474433f9",
-      "snippet": "ungrouped | CF-16.415 §12 Transfer Procedure | - **Complete or not done:** The move is not complete until the docket portal shows it and the alerts"
+      "key": "corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md::310f617a8d4f",
+      "snippet": "overlong | CF-15.415 §12 Transfer Procedure | - **A failed step is a defect, not a delay the parties carry:** If the step fails, the sending forum"
     },
     {
-      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::7165cd462aba",
-      "snippet": "ungrouped | CF-16.415 §1 Purpose, Role, and Scope | - published intake classes and intake triage (**CF-16.415 §3** (*Published Intake Classes*), **CF-16"
+      "key": "corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md::349623349eb4",
+      "snippet": "ungrouped | CF-15.415 §12 Transfer Procedure | - **Complete or not done:** The move is not complete until the docket portal shows it and the alerts"
     },
     {
-      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::773f9816b8ff",
-      "snippet": "overlong | CF-16.415 §12 Transfer Procedure | - **A failed step is a defect, not a delay the parties carry:** If the step fails, the sending forum"
+      "key": "corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md::4a0096447168",
+      "snippet": "overlong-prose | CF-15.415 §1 Purpose, Role, and Scope | **Constitutional linkage.** Each forum family must have an intake triage body — its first-touch desk"
     },
     {
-      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::a43a7134cb15",
-      "snippet": "overlong | CF-16.415 §10 Restricted Information Authority | - **Silence:** If the authority has not answered by then, the forum proceeds on the lawful evidence "
+      "key": "corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md::4fe7c805ef4a",
+      "snippet": "ungrouped | CF-15.415 §6 Capacity-Failure Routing | - The **Integrity** family is the default lead. Where Integrity is itself the body in question, the "
     },
     {
-      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::ada1c33f5be9",
-      "snippet": "ungrouped | CF-16.415 §6 Capacity-Failure Routing | - The **Integrity** family is the default lead. Where Integrity is itself the body in question, the "
+      "key": "corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md::8398fc39f5a5",
+      "snippet": "overlong | CF-15.415 §10 Restricted Information Authority | - **Silence:** If the authority has not answered by then, the forum proceeds on the lawful evidence "
     },
     {
-      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::d0c73f05229b",
-      "snippet": "ungrouped | CF-16.415 §12 Transfer Procedure | - The matter keeps its intake kind, its case identifier, and its [Forum Case Record](../definitions/"
+      "key": "corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md::b2c488b99332",
+      "snippet": "ungrouped | CF-15.415 §10 Restricted Information Authority | - It does not decide the merits, admissibility, or weight. Those stay with forums."
     },
     {
-      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::eedaa448667a",
-      "snippet": "ungrouped | CF-16.415 §10 Restricted Information Authority | - It does not decide the merits, admissibility, or weight. Those stay with forums."
+      "key": "corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md::b506958c7dd9",
+      "snippet": "ungrouped | CF-15.415 §1 Purpose, Role, and Scope | - published intake classes and intake triage (**CF-15.415 §3** (*Published Intake Classes*), **CF-15"
     },
     {
-      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::f20d56def8e2",
-      "snippet": "overlong-prose | CF-16.415 §1 Purpose, Role, and Scope | **Constitutional linkage.** Each forum family must have an intake triage body — its first-touch desk"
+      "key": "corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md::c3bf820f6565",
+      "snippet": "ungrouped | CF-15.415 §12 Transfer Procedure | - The matter keeps its intake kind, its case identifier, and its [Forum Case Record](../definitions/"
     },
     {
-      "key": "corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md::00130386ee20",
-      "snippet": "inline-list | CF-16.420 §1 Purpose, Role, and Scope | When an adopting system permits depositions, the rules must define at least: who may authorize, requ"
+      "key": "corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md::0356a6ba1dc0",
+      "snippet": "ungrouped | CF-15.420 §1 Purpose, Role, and Scope | - ordinary appeal or secondary-review lanes;"
     },
     {
-      "key": "corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md::0a6befcb810a",
-      "snippet": "ungrouped | CF-16.420 §4.3 Rights-Collision Records | - the rights, constraints, or protections in tension;"
+      "key": "corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md::08116f205ce9",
+      "snippet": "inline-list | CF-15.420 §1 Purpose, Role, and Scope | When an adopting system permits depositions, the rules must define at least: who may authorize, requ"
     },
     {
-      "key": "corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md::884ec01e81fc",
-      "snippet": "ungrouped | CF-16.420 §4.6 Non-Compliant Patterns | - makes materially impactful decisions effectively unreviewable;"
+      "key": "corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md::1376fcc81691",
+      "snippet": "overlong-prose | CF-15.420 §3.3 Published Panel-Rule Disposition Effect | The determination publishes an **intra-family** rule, or an expressly stated **cross-f"
     },
     {
-      "key": "corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md::a592cf35012f",
-      "snippet": "ungrouped | CF-16.420 §1 Purpose, Role, and Scope | - ordinary appeal or secondary-review lanes;"
+      "key": "corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md::552caf3ff4c3",
+      "snippet": "overlong-prose | CF-15.420 §3 Disposition-Effect Categories and Record Labels | **Usage.** Adopting documents should use the categories in this subsection when "
     },
     {
-      "key": "corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md::c0e94c4e8f99",
-      "snippet": "overlong-prose | CF-16.420 §3.3 Published Panel-Rule Disposition Effect | The determination publishes an **intra-family** rule, or an expressly stated **cross-f"
+      "key": "corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md::6cd402ff91c9",
+      "snippet": "ungrouped | CF-15.420 §4.4 Sanctions, Restrictions, and Corrective Measures | - freeze, vacate, narrow, suspend, or time-limit the sanction, exclusion, restrict"
     },
     {
-      "key": "corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md::c70f5edbbfc4",
-      "snippet": "ungrouped | CF-16.420 §4.3 Rights-Collision Records | - freeze, narrow, suspend, or time-limit the challenged restriction to the extent needed to prevent "
+      "key": "corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md::7c6e0c5e7018",
+      "snippet": "ungrouped | CF-15.420 §4.3 Rights-Collision Records | - freeze, narrow, suspend, or time-limit the challenged restriction to the extent needed to prevent "
     },
     {
-      "key": "corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md::d56a034c2bb6",
-      "snippet": "overlong-prose | CF-16.420 §3 Disposition-Effect Categories and Record Labels | **Usage.** Adopting documents should use the categories in this subsection when "
+      "key": "corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md::d9412610d62a",
+      "snippet": "overlong-prose | CF-15.420 §1 Purpose, Role, and Scope | When an adopting system permits depositions, the rules must define at least: who may authorize, requ"
     },
     {
-      "key": "corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md::de0fc79b2805",
-      "snippet": "overlong-prose | CF-16.420 §3.4 Technical Shared-Standard Disposition Effect | The ruling's force runs through a **shared technical or expert-evidence standard*"
+      "key": "corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md::db77c616dd9e",
+      "snippet": "ungrouped | CF-15.420 §4.3 Rights-Collision Records | - the rights, constraints, or protections in tension;"
     },
     {
-      "key": "corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md::ec5a8ab0a3fb",
-      "snippet": "overlong-prose | CF-16.420 §1 Purpose, Role, and Scope | When an adopting system permits depositions, the rules must define at least: who may authorize, requ"
+      "key": "corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md::dd25a6125f00",
+      "snippet": "ungrouped | CF-15.420 §4.1 Review-Lane Architecture | - irreversible or hard-to-reverse harm risk;"
     },
     {
-      "key": "corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md::f202af17a2e5",
-      "snippet": "ungrouped | CF-16.420 §4.4 Sanctions, Restrictions, and Corrective Measures | - freeze, vacate, narrow, suspend, or time-limit the sanction, exclusion, restrict"
+      "key": "corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md::ee9c47bad687",
+      "snippet": "ungrouped | CF-15.420 §4.6 Non-Compliant Patterns | - makes materially impactful decisions effectively unreviewable;"
     },
     {
-      "key": "corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md::fd1673c05f2d",
-      "snippet": "ungrouped | CF-16.420 §4.1 Review-Lane Architecture | - irreversible or hard-to-reverse harm risk;"
+      "key": "corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md::ef79a622fa8c",
+      "snippet": "overlong-prose | CF-15.420 §3.4 Technical Shared-Standard Disposition Effect | The ruling's force runs through a **shared technical or expert-evidence standard*"
     },
     {
-      "key": "corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md::10d0b3390d35",
-      "snippet": "ungrouped | CF-16.425 §5.8 Family-Level Capture Activation | - the affected family-wide functions, including intake, panel formation, merits adjudication, quest"
+      "key": "corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md::210914057309",
+      "snippet": "ungrouped | CF-15.425 §5.1 Activation Threshold | - credible allegations of capture, conflict, concealed dependency, retaliatory routing, recusal fail"
     },
     {
-      "key": "corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md::19dde933b260",
-      "snippet": "ungrouped | CF-16.425 §4.3 Minimum System Certification Record | - the system, operator or steward, claimed scope, deployment context, and affected stakeholder "
+      "key": "corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md::8b24521c5afa",
+      "snippet": "ungrouped | CF-15.425 §4.3 Minimum System Certification Record | - the system, operator or steward, claimed scope, deployment context, and affected stakeholder "
     },
     {
-      "key": "corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md::5c11ce3acf21",
-      "snippet": "ungrouped | CF-16.425 §4.4 Permitted Dispositions | - **certification** for the stated scope and cadence;"
+      "key": "corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md::94437cb4316a",
+      "snippet": "ungrouped | CF-15.425 §4.4 Permitted Dispositions | - **certification** for the stated scope and cadence;"
     },
     {
-      "key": "corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md::5ed2b0c4b232",
-      "snippet": "ungrouped | CF-16.425 §3.1 Alignment Ruling Record | - the integrity findings that bind the matter before the Integrity Forum;"
+      "key": "corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md::ad364161c76f",
+      "snippet": "ungrouped | CF-15.425 §3.1 Alignment Ruling Record | - the integrity findings that bind the matter before the Integrity Forum;"
     },
     {
-      "key": "corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md::7333224dc558",
-      "snippet": "ungrouped | CF-16.425 §4.2 Triggering Events | - a new system seeks constitutional certification, incorporation, deployment approval, reliance by a"
+      "key": "corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md::ae15a5cd70d0",
+      "snippet": "ungrouped | CF-15.425 §5.2 Anti-Self-Judging Activation Record | - the ordinary lead family, panel, institution, steward, or integrity process that would otherw"
     },
     {
-      "key": "corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md::c344d86c2ab4",
-      "snippet": "ungrouped | CF-16.425 §5.8 Family-Level Capture Activation | - repeated inability to form independent panels across a material class of cases;"
+      "key": "corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md::b6c9c93bae5b",
+      "snippet": "ungrouped | CF-15.425 §4.2 Triggering Events | - a new system seeks constitutional certification, incorporation, deployment approval, reliance by a"
     },
     {
-      "key": "corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md::c5d6d7b55f17",
-      "snippet": "ungrouped | CF-16.425 §5.2 Anti-Self-Judging Activation Record | - the ordinary lead family, panel, institution, steward, or integrity process that would otherw"
+      "key": "corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md::c46abdff5964",
+      "snippet": "ungrouped | CF-15.425 §5.8 Family-Level Capture Activation | - the affected family-wide functions, including intake, panel formation, merits adjudication, quest"
     },
     {
-      "key": "corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md::dfc6dae279c3",
-      "snippet": "ungrouped | CF-16.425 §5.7 Recusal-Abuse and Routing-Abuse Detection | - repeated recusals or substitutions that predictably remove independent members from a d"
+      "key": "corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md::cd5e206a419f",
+      "snippet": "ungrouped | CF-15.425 §5.5 Internal Integrity Process and Forum Access | - the internal chain is itself materially implicated;"
     },
     {
-      "key": "corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md::ed26963b3554",
-      "snippet": "ungrouped | CF-16.425 §5.1 Activation Threshold | - credible allegations of capture, conflict, concealed dependency, retaliatory routing, recusal fail"
+      "key": "corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md::e0c0000873a1",
+      "snippet": "ungrouped | CF-15.425 §5.8 Family-Level Capture Activation | - repeated inability to form independent panels across a material class of cases;"
     },
     {
-      "key": "corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md::f2e00480f3e0",
-      "snippet": "ungrouped | CF-16.425 §5.5 Internal Integrity Process and Forum Access | - the internal chain is itself materially implicated;"
+      "key": "corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md::eba3332caa2c",
+      "snippet": "overlong-prose | CF-15.425 §5 Anti-Self-Judging Activation, Capture-Sensitive Routing, Contest-Integrity Interfaces, and Family-Level Capture | **Purpose.** Pro"
     },
     {
-      "key": "corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md::fc447c62dd50",
-      "snippet": "overlong-prose | CF-16.425 §5 Anti-Self-Judging Activation, Capture-Sensitive Routing, Contest-Integrity Interfaces, and Family-Level Capture | **Purpose.** Pro"
+      "key": "corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md::ecc8f457d0d5",
+      "snippet": "ungrouped | CF-15.425 §5.7 Recusal-Abuse and Routing-Abuse Detection | - repeated recusals or substitutions that predictably remove independent members from a d"
     },
     {
-      "key": "corpus_forum/cf_16.430_forum_forensic_analytical_support.md::15b9c072814e",
-      "snippet": "ungrouped | CF-16.430 §6 Evidence Custody and Method Records | - chain-of-custody documentation;"
+      "key": "corpus_forum/cf_15.430_forum_forensic_analytical_support.md::b888f364427c",
+      "snippet": "ungrouped | CF-15.430 §3 When Forensic or Analytical Support Is Required | - uncertainty that could change the outcome, remedy, or protected status of a sentien"
     },
     {
-      "key": "corpus_forum/cf_16.430_forum_forensic_analytical_support.md::7e8cbbe66fd5",
-      "snippet": "ungrouped | CF-16.430 §3 When Forensic or Analytical Support Is Required | - uncertainty that could change the outcome, remedy, or protected status of a sentien"
+      "key": "corpus_forum/cf_15.430_forum_forensic_analytical_support.md::d7fcf3c76c1f",
+      "snippet": "ungrouped | CF-15.430 §4 What Support Personnel May Do | - identify and preserve relevant evidence;"
     },
     {
-      "key": "corpus_forum/cf_16.430_forum_forensic_analytical_support.md::edc2738c300e",
-      "snippet": "ungrouped | CF-16.430 §4 What Support Personnel May Do | - identify and preserve relevant evidence;"
+      "key": "corpus_forum/cf_15.430_forum_forensic_analytical_support.md::eb6aa33bf57c",
+      "snippet": "ungrouped | CF-15.430 §6 Evidence Custody and Method Records | - chain-of-custody documentation;"
     },
     {
-      "key": "corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md::5999a1ef8524",
-      "snippet": "ungrouped | CF-16.435 §8 Rights, Secrecy, and Protected Activity | - the lawful objective;"
+      "key": "corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md::07f2a6c9f649",
+      "snippet": "ungrouped | CF-15.435 §4 Where the Investigative Service Belongs | - independence and conflict control;"
     },
     {
-      "key": "corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md::8a0c4f4aa1c2",
-      "snippet": "ungrouped | CF-16.435 §4 Where the Investigative Service Belongs | - independence and conflict control;"
+      "key": "corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md::116f3fc1426b",
+      "snippet": "overlong | CF-15.435 §9 Records, Referrals, and Backup Routes | - a verified-finding handoff sufficient for a Chapter Ten Standing Record where the investigativ"
     },
     {
-      "key": "corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md::90c5a7f39812",
-      "snippet": "ungrouped | CF-16.435 §5 What Investigators May Do | - exercise arrest, detention, search, seizure, surveillance, force, compulsory-process, or secrecy-c"
+      "key": "corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md::4096aec0a3e4",
+      "snippet": "ungrouped | CF-15.435 §5 What Investigators May Do | - receive complaints, protected disclosures, referrals, and self-initiated matters within lawful sco"
     },
     {
-      "key": "corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md::9b1c71887d87",
-      "snippet": "overlong | CF-16.435 §9 Records, Referrals, and Backup Routes | - a verified-finding handoff sufficient for a Chapter Ten Standing Record where the investigativ"
+      "key": "corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md::423c2010952b",
+      "snippet": "ungrouped | CF-15.435 §8 Rights, Secrecy, and Protected Activity | - the lawful objective;"
     },
     {
-      "key": "corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md::d3119443610c",
-      "snippet": "ungrouped | CF-16.435 §5 What Investigators May Do | - receive complaints, protected disclosures, referrals, and self-initiated matters within lawful sco"
+      "key": "corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md::db8737bee5b0",
+      "snippet": "ungrouped | CF-15.435 §5 What Investigators May Do | - exercise arrest, detention, search, seizure, surveillance, force, compulsory-process, or secrecy-c"
     },
     {
-      "key": "corpus_forum/cf_16.440_technical_specialist_forums_specialist_chambers.md::428e2a96042a",
-      "snippet": "ungrouped | CF-16.440 §4 Core Functions | - expert administrative procedure;"
+      "key": "corpus_forum/cf_15.440_technical_specialist_forums_specialist_chambers.md::0c73687c733b",
+      "snippet": "ungrouped | CF-15.440 §6 Optional Additional Chambers | - ecology and climate;"
     },
     {
-      "key": "corpus_forum/cf_16.440_technical_specialist_forums_specialist_chambers.md::6d0bf438a12d",
-      "snippet": "ungrouped | CF-16.440 §6 Optional Additional Chambers | - ecology and climate;"
+      "key": "corpus_forum/cf_15.440_technical_specialist_forums_specialist_chambers.md::37b712acabf7",
+      "snippet": "ungrouped | CF-15.440 §4 Core Functions | - expert administrative procedure;"
     },
     {
-      "key": "corpus_forum/cf_16.440_technical_specialist_forums_specialist_chambers.md::9c5d16d9c315",
-      "snippet": "ungrouped | CF-16.440 §4 Core Functions | - reproducibility and replication status;"
+      "key": "corpus_forum/cf_15.440_technical_specialist_forums_specialist_chambers.md::614fef6abb02",
+      "snippet": "ungrouped | CF-15.440 §4 Core Functions | - reproducibility and replication status;"
     },
     {
-      "key": "corpus_forum/cf_16.440_technical_specialist_forums_specialist_chambers.md::c29826887461",
-      "snippet": "ungrouped | CF-16.440 §5 Required Chamber Coverage | - clinical-evidence hierarchy and trial governance;"
+      "key": "corpus_forum/cf_15.440_technical_specialist_forums_specialist_chambers.md::923339a3ef08",
+      "snippet": "ungrouped | CF-15.440 §5 Required Chamber Coverage | - clinical-evidence hierarchy and trial governance;"
     },
     {
-      "key": "corpus_forum/cf_16.440_technical_specialist_forums_specialist_chambers.md::ca9436462536",
-      "snippet": "ungrouped | CF-16.440 §4 Core Functions | - publish and periodically revise the expert-evidence standards other specialist forums use, includi"
+      "key": "corpus_forum/cf_15.440_technical_specialist_forums_specialist_chambers.md::d06117812b16",
+      "snippet": "ungrouped | CF-15.440 §4 Core Functions | - publish and periodically revise the expert-evidence standards other specialist forums use, includi"
     },
     {
-      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::0b3f68d76372",
-      "snippet": "overlong | CF-16.445 §6 Performance Thresholds and Alerts | - dissolution or disbandment trigger threshold requires suspension of ordinary forum authority, afte"
+      "key": "corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::0ae1a67c254c",
+      "snippet": "ungrouped | CF-15.445 §11 Non-Compliant Performance Patterns | - chronic delay concentrated in Rights-Floor or emergency matters;"
     },
     {
-      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::1238dd271eae",
-      "snippet": "ungrouped | CF-16.445 §9 Governance Disclosure Fields, Supporting Records, Accessibility, and Challenge-Pathway Usability | - a forum-performance dashboard or e"
+      "key": "corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::0c6ddd98bded",
+      "snippet": "ungrouped | CF-15.445 §9 Governance Disclosure Fields, Supporting Records, Accessibility, and Challenge-Pathway Usability | - current performance by forum famil"
     },
     {
-      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::1e9615a23f39",
-      "snippet": "inline-list | CF-16.445 §4.1 Purpose and Owner Boundary | The **CF-16.445** (*Forum performance, backlog requirements, publication timeliness, and accessibili"
+      "key": "corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::1c1ea92ef3d1",
+      "snippet": "ungrouped | CF-15.445 §10 Contest-Integrity Monitoring Interface | - persistent delay by family, **CF-15.445 §4** (*Urgency-Scaled Service Requirements (Notice "
     },
     {
-      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::1fcb9d0ad3fb",
-      "snippet": "ungrouped | CF-16.445 §7 Required Remediation Actions for Threshold Crossings | - temporary reassignment;"
+      "key": "corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::2271db3efff1",
+      "snippet": "overlong | CF-15.445 §6 Performance Thresholds and Alerts | - dissolution or disbandment trigger threshold requires suspension of ordinary forum authority, afte"
     },
     {
-      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::27a7dffbc6fc",
-      "snippet": "ungrouped | CF-16.445 §7 Required Remediation Actions for Threshold Crossings | - the affected **CF-16.445 §4** (*Urgency-Scaled Service Requirements (Notice th"
+      "key": "corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::5acdd17a32f6",
+      "snippet": "ungrouped | CF-15.445 §9 Governance Disclosure Fields, Supporting Records, Accessibility, and Challenge-Pathway Usability | - ease of filing and challenge initi"
     },
     {
-      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::312ba7121378",
-      "snippet": "ungrouped | CF-16.445 §4.2 Service Lifecycle Traceability | - intake acknowledgement and urgency designation;"
+      "key": "corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::6137ad675e38",
+      "snippet": "ungrouped | CF-15.445 §6 Performance Thresholds and Alerts | - an aging alert threshold;"
     },
     {
-      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::5eb3e17e201d",
-      "snippet": "ungrouped | CF-16.445 §6 Performance Thresholds and Alerts | - aging alert threshold triggers internal review and scheduling explanation;"
+      "key": "corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::64f90aee9cf6",
+      "snippet": "overlong-prose | CF-15.445 §5.2 Publication Timeliness | Reasoned records for routing, recusal, transfer, certification, interim relief, and merits outcomes "
     },
     {
-      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::75ff7aab7ff0",
-      "snippet": "ungrouped | CF-16.445 §6 Performance Thresholds and Alerts | - an aging alert threshold;"
+      "key": "corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::6a5a04b506dc",
+      "snippet": "ungrouped | CF-15.445 §8.1 Assurance Scenarios | - **Delayed notice:** confirm that missed acknowledgement, routing, panel, or delay-notice windows a"
     },
     {
-      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::7ba40ac059f3",
-      "snippet": "ungrouped | CF-16.445 §8 Forum-Performance Review Cadence | - emergency and high-impact metrics should be reviewed more frequently than ordinary matters;"
+      "key": "corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::6aeb8afd0972",
+      "snippet": "ungrouped | CF-15.445 §9 Governance Disclosure Fields, Supporting Records, Accessibility, and Challenge-Pathway Usability | - a forum-performance dashboard or e"
     },
     {
-      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::90685612eb06",
-      "snippet": "ungrouped | CF-16.445 §9 Governance Disclosure Fields, Supporting Records, Accessibility, and Challenge-Pathway Usability | - ease of filing and challenge initi"
+      "key": "corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::6c848e247185",
+      "snippet": "ungrouped | CF-15.445 §7 Required Remediation Actions for Threshold Crossings | - the affected **CF-15.445 §4** (*Urgency-Scaled Service Requirements (Notice th"
     },
     {
-      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::a5a844278b92",
-      "snippet": "ungrouped | CF-16.445 §11 Non-Compliant Performance Patterns | - chronic delay concentrated in Rights-Floor or emergency matters;"
+      "key": "corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::77b435963a1d",
+      "snippet": "ungrouped | CF-15.445 §4.2 Service Lifecycle Traceability | - intake acknowledgement and urgency designation;"
     },
     {
-      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::a98467017905",
-      "snippet": "overlong | CF-16.445 §4.3 Minimum Urgency Categories | - **Structural or class-wide** — matters affecting forum design, class-wide treatment, repeated chal"
+      "key": "corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::7e89de6ef9ca",
+      "snippet": "inline-list | CF-15.445 §4.1 Purpose and Owner Boundary | The **CF-15.445** (*Forum performance, backlog requirements, publication timeliness, and accessibili"
     },
     {
-      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::ae53ff1af959",
-      "snippet": "ungrouped | CF-16.445 §8.1 Assurance Scenarios | - **Delayed notice:** confirm that missed acknowledgement, routing, panel, or delay-notice windows a"
+      "key": "corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::9195b65aa21a",
+      "snippet": "ungrouped | CF-15.445 §6 Performance Thresholds and Alerts | - aging alert threshold triggers internal review and scheduling explanation;"
     },
     {
-      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::baa227fcfbd2",
-      "snippet": "ungrouped | CF-16.445 §9 Governance Disclosure Fields, Supporting Records, Accessibility, and Challenge-Pathway Usability | - current performance by forum famil"
+      "key": "corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::95046e0037c9",
+      "snippet": "overlong | CF-15.445 §4.3 Minimum Urgency Categories | - **Structural or class-wide** — matters affecting forum design, class-wide treatment, repeated chal"
     },
     {
-      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::d2ce6c3baa42",
-      "snippet": "overlong-prose | CF-16.445 §5.2 Publication Timeliness | Reasoned records for routing, recusal, transfer, certification, interim relief, and merits outcomes "
+      "key": "corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::9a2d9c25d315",
+      "snippet": "overlong | CF-15.445 §4.3 Minimum Urgency Categories | - **Emergency / imminent harm** — hours to a small number of days for initial responsive action wher"
     },
     {
-      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::d761df72881f",
-      "snippet": "ungrouped | CF-16.445 §4.3 Minimum Urgency Categories | - **Emergency / imminent harm** — hours to a small number of days for initial responsive action wher"
+      "key": "corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::a016065e50ee",
+      "snippet": "ungrouped | CF-15.445 §8 Forum-Performance Review Cadence | - emergency and high-impact metrics should be reviewed more frequently than ordinary matters;"
     },
     {
-      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::e2ad5a44465d",
-      "snippet": "overlong | CF-16.445 §4.3 Minimum Urgency Categories | - **Emergency / imminent harm** — hours to a small number of days for initial responsive action wher"
+      "key": "corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::b90a32348d76",
+      "snippet": "ungrouped | CF-15.445 §4.3 Minimum Urgency Categories | - **Emergency / imminent harm** — hours to a small number of days for initial responsive action wher"
     },
     {
-      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::f3b2c683186c",
-      "snippet": "ungrouped | CF-16.445 §10 Contest-Integrity Monitoring Interface | - persistent delay by family, **CF-16.445 §4** (*Urgency-Scaled Service Requirements (Notice "
+      "key": "corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::be82c4cfe833",
+      "snippet": "ungrouped | CF-15.445 §7 Required Remediation Actions for Threshold Crossings | - temporary reassignment;"
     },
     {
-      "key": "corpus_forum/cf_16.450_forum_continuity.md::22301c036771",
-      "snippet": "ungrouped | CF-16.450 §4 Continuity Modes | - Normal"
+      "key": "corpus_forum/cf_15.450_forum_continuity.md::1625b35a6d2a",
+      "snippet": "ungrouped | CF-15.450 §9 Cross-System and Cross-Institution Coordination | - accountability for the continuity decision;"
     },
     {
-      "key": "corpus_forum/cf_16.450_forum_continuity.md::69ad8a5f1fb5",
-      "snippet": "ungrouped | CF-16.450 §8 Communication Duties | - the active mode;"
+      "key": "corpus_forum/cf_15.450_forum_continuity.md::36f13dbf1430",
+      "snippet": "ungrouped | CF-15.450 §4 Continuity Modes | - Normal"
     },
     {
-      "key": "corpus_forum/cf_16.450_forum_continuity.md::bf57007a9180",
-      "snippet": "overlong-prose | CF-16.450 §8 Communication Duties | During continuity-mode operation, forum-facing communications must apply [**CS-4.345**](../corpus_sy"
+      "key": "corpus_forum/cf_15.450_forum_continuity.md::cf5a1f66790b",
+      "snippet": "ungrouped | CF-15.450 §8 Communication Duties | - the active mode;"
     },
     {
-      "key": "corpus_forum/cf_16.450_forum_continuity.md::cedd5ce1c2c3",
-      "snippet": "ungrouped | CF-16.450 §7 Record Continuity and Custody | - docket identity;"
+      "key": "corpus_forum/cf_15.450_forum_continuity.md::d2e2bc636d89",
+      "snippet": "ungrouped | CF-15.450 §10 Exercises and Testing | - inability to form an independent panel;"
     },
     {
-      "key": "corpus_forum/cf_16.450_forum_continuity.md::d5869f94b393",
-      "snippet": "ungrouped | CF-16.450 §9 Cross-System and Cross-Institution Coordination | - accountability for the continuity decision;"
+      "key": "corpus_forum/cf_15.450_forum_continuity.md::dbc88974d769",
+      "snippet": "ungrouped | CF-15.450 §7 Record Continuity and Custody | - docket identity;"
     },
     {
-      "key": "corpus_forum/cf_16.450_forum_continuity.md::f16acd380568",
-      "snippet": "ungrouped | CF-16.450 §1 Purpose, Role, and Scope | - emergency conditions;"
+      "key": "corpus_forum/cf_15.450_forum_continuity.md::e307f2440f6a",
+      "snippet": "overlong-prose | CF-15.450 §8 Communication Duties | During continuity-mode operation, forum-facing communications must apply [**CS-4.345**](../corpus_sy"
     },
     {
-      "key": "corpus_forum/cf_16.450_forum_continuity.md::fabdaeb18519",
-      "snippet": "ungrouped | CF-16.450 §10 Exercises and Testing | - inability to form an independent panel;"
+      "key": "corpus_forum/cf_15.450_forum_continuity.md::e4564a7b0a13",
+      "snippet": "ungrouped | CF-15.450 §1 Purpose, Role, and Scope | - emergency conditions;"
     },
     {
-      "key": "corpus_forum/cf_16.460_emergency_adjudication.md::8c209e0f8ff9",
-      "snippet": "ungrouped | CF-16.460 §6 Post-Incident Review | - what triggered the continuity mode;"
+      "key": "corpus_forum/cf_15.460_emergency_adjudication.md::c12c036547d9",
+      "snippet": "ungrouped | CF-15.460 §6 Post-Incident Review | - what triggered the continuity mode;"
     },
     {
-      "key": "corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md::0b242e30a28b",
-      "snippet": "ungrouped | CF-16.465 §3 Minimum Record Set | - filing intake and routing decision;"
+      "key": "corpus_forum/cf_15.465_standard_records_forms_evidence_artifacts.md::00b00e81bc7b",
+      "snippet": "ungrouped | CF-15.465 §8 Non-Compliant Record Patterns | - material forum action with no attributable Forum Case Record;"
     },
     {
-      "key": "corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md::6c9f1813715c",
-      "snippet": "ungrouped | CF-16.465 §8 Non-Compliant Record Patterns | - material forum action with no attributable Forum Case Record;"
+      "key": "corpus_forum/cf_15.465_standard_records_forms_evidence_artifacts.md::5842067cb7f5",
+      "snippet": "ungrouped | CF-15.465 §3 Minimum Record Set | - filing intake and routing decision;"
     },
     {
-      "key": "corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md::6cb96245c0f4",
-      "snippet": "ungrouped | CF-16.465 §4 Required Fields | - forum family, chamber or panel, and docket identity;"
+      "key": "corpus_forum/cf_15.465_standard_records_forms_evidence_artifacts.md::c26f0e80c130",
+      "snippet": "overlong-prose | CF-15.465 §1 Purpose, Role, and Scope | This section is the forum-operational home for standard forum records, forms, and evidence artifacts"
     },
     {
-      "key": "corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md::980d8350f341",
-      "snippet": "overlong-prose | CF-16.465 §1 Purpose, Role, and Scope | This section is the forum-operational home for standard forum records, forms, and evidence artifacts"
+      "key": "corpus_forum/cf_15.465_standard_records_forms_evidence_artifacts.md::d84c39f335cd",
+      "snippet": "ungrouped | CF-15.465 §4 Required Fields | - forum family, chamber or panel, and docket identity;"
     },
     {
-      "key": "corpus_forum/cf_16.470_staffing_reserve_capacity_structural_records.md::2b35be3aa824",
-      "snippet": "ungrouped | CF-16.470 §1 Purpose, Role, and Scope | - **CF-16.405** — forum-structure map, family boundaries, chambers, and minimum bench-support availa"
+      "key": "corpus_forum/cf_15.470_staffing_reserve_capacity_structural_records.md::4c6c4f2fec01",
+      "snippet": "ungrouped | CF-15.470 §6 Prohibited Staffing, Capacity, and Governance Patterns | - chronic use of acting, temporary, or emergency arrangements as the ordinary "
     },
     {
-      "key": "corpus_forum/cf_16.470_staffing_reserve_capacity_structural_records.md::86e4104eb926",
-      "snippet": "ungrouped | CF-16.470 §1 Purpose, Role, and Scope | - **staffing and competence frameworks**;"
+      "key": "corpus_forum/cf_15.470_staffing_reserve_capacity_structural_records.md::783d4b561c98",
+      "snippet": "ungrouped | CF-15.470 §3.1 Support-Role-to-Adjudicator Pathways | - transparent readiness criteria tied to the family or chamber's published competence framewor"
     },
     {
-      "key": "corpus_forum/cf_16.470_staffing_reserve_capacity_structural_records.md::d46177780e7a",
-      "snippet": "ungrouped | CF-16.470 §3 Composition and Competence Requirements | - specifies the qualifications, experience, and competence expected for ordinary service in t"
+      "key": "corpus_forum/cf_15.470_staffing_reserve_capacity_structural_records.md::b7125af06cca",
+      "snippet": "ungrouped | CF-15.470 §1 Purpose, Role, and Scope | - **staffing and competence frameworks**;"
     },
     {
-      "key": "corpus_forum/cf_16.470_staffing_reserve_capacity_structural_records.md::e02c8408c1bb",
-      "snippet": "ungrouped | CF-16.470 §3.1 Support-Role-to-Adjudicator Pathways | - transparent readiness criteria tied to the family or chamber's published competence framewor"
+      "key": "corpus_forum/cf_15.470_staffing_reserve_capacity_structural_records.md::cbd8b115ecd1",
+      "snippet": "ungrouped | CF-15.470 §3.1 Support-Role-to-Adjudicator Pathways | - clerical forum workers and panel coordinators;"
     },
     {
-      "key": "corpus_forum/cf_16.470_staffing_reserve_capacity_structural_records.md::e4e355a75b2d",
-      "snippet": "ungrouped | CF-16.470 §6 Prohibited Staffing, Capacity, and Governance Patterns | - chronic use of acting, temporary, or emergency arrangements as the ordinary "
+      "key": "corpus_forum/cf_15.470_staffing_reserve_capacity_structural_records.md::d99e0a3c1180",
+      "snippet": "ungrouped | CF-15.470 §8 Required Structural Records and Artifacts | - the public forum-structure map required by **CF-15.405 §4** (*Family-to-Forum-Structure T"
     },
     {
-      "key": "corpus_forum/cf_16.470_staffing_reserve_capacity_structural_records.md::edf3a0b1e032",
-      "snippet": "ungrouped | CF-16.470 §8 Required Structural Records and Artifacts | - the public forum-structure map required by **CF-16.405 §4** (*Family-to-Forum-Structure T"
+      "key": "corpus_forum/cf_15.470_staffing_reserve_capacity_structural_records.md::de886d1cd67e",
+      "snippet": "ungrouped | CF-15.470 §3 Composition and Competence Requirements | - specifies the qualifications, experience, and competence expected for ordinary service in t"
     },
     {
-      "key": "corpus_forum/cf_16.470_staffing_reserve_capacity_structural_records.md::f2e592b6a2b9",
-      "snippet": "ungrouped | CF-16.470 §3.1 Support-Role-to-Adjudicator Pathways | - clerical forum workers and panel coordinators;"
+      "key": "corpus_forum/cf_15.470_staffing_reserve_capacity_structural_records.md::fadd90b25bba",
+      "snippet": "ungrouped | CF-15.470 §1 Purpose, Role, and Scope | - **CF-15.405** — forum-structure map, family boundaries, chambers, and minimum bench-support availa"
     },
     {
-      "key": "corpus_forum/cf_16.475_sentience_status_record.md::5aef5918332b",
+      "key": "corpus_forum/cf_15.475_sentience_status_record.md::5aef5918332b",
       "snippet": "ungrouped | 3. Record Format and Boundaries | - the subject entity;"
     },
     {
@@ -2755,8 +2755,8 @@
       "snippet": "inline-list | CI-4.240 §3: Institutional Interfaces and Local Duties | - [**Article VII-E**](../core_04.010_rights_part_b.md#article-vii-e-adult-consensual-comm"
     },
     {
-      "key": "corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md::7f7db7580c72",
-      "snippet": "inline-list | CI-4.240 §1: Purpose, Role, and Scope | - **Read with** — **CI-16.205** (*Procedure integrity, contestability, and secondary review*) for lo"
+      "key": "corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md::6226fb5b5a37",
+      "snippet": "inline-list | CI-4.240 §1: Purpose, Role, and Scope | - **Read with** — **CI-15.205** (*Procedure integrity, contestability, and secondary review*) for lo"
     },
     {
       "key": "corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md::8bbef536476b",
@@ -2767,20 +2767,16 @@
       "snippet": "ungrouped | CI-4.240 §1: Purpose, Role, and Scope | - **The basic idea** — implement **Article VII-E** (*Adult consensual commercial sexual services and"
     },
     {
+      "key": "corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md::0426bbe8fac2",
+      "snippet": "inline-list | CI-4.245 §3: Institutional Interfaces and Local Duties | - **CI-15.205** (*Procedure integrity, contestability, and secondary review*); **CI-4.205"
+    },
+    {
       "key": "corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md::5a2a6882e274",
       "snippet": "ungrouped | CI-4.245 §1: Purpose, Role, and Scope | - **The basic idea** — when dependency chokepoints can defeat exit, reporting, or remedy, institutio"
     },
     {
-      "key": "corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md::6900ffdb240c",
-      "snippet": "inline-list | CI-4.245 §3: Institutional Interfaces and Local Duties | - **CI-16.205** (*Procedure integrity, contestability, and secondary review*); **CI-4.205"
-    },
-    {
       "key": "corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md::a84c30dc0952",
       "snippet": "inline-list | CI-4.245 §3: Institutional Interfaces and Local Duties | - [**Article X-A**](../core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-m"
-    },
-    {
-      "key": "corpus_institutions/ci_04.250_community_life_voluntary_association_non_instrumental_time.md::16fdc699db11",
-      "snippet": "ungrouped | CI-4.250 §5: Referral and Escalation Interfaces | - **local procedure map** — published routing under **CI-16.205** (*Procedure integrity, contestab"
     },
     {
       "key": "corpus_institutions/ci_04.250_community_life_voluntary_association_non_instrumental_time.md::83bd2390835d",
@@ -2793,6 +2789,10 @@
     {
       "key": "corpus_institutions/ci_04.250_community_life_voluntary_association_non_instrumental_time.md::d7fd82b63bab",
       "snippet": "overlong | CI-4.250 §1: Purpose, Role, and Scope | - **Read with** — **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*) for integri"
+    },
+    {
+      "key": "corpus_institutions/ci_04.250_community_life_voluntary_association_non_instrumental_time.md::e3ad2ef25090",
+      "snippet": "ungrouped | CI-4.250 §5: Referral and Escalation Interfaces | - **local procedure map** — published routing under **CI-15.205** (*Procedure integrity, contestab"
     },
     {
       "key": "corpus_institutions/ci_04.250_community_life_voluntary_association_non_instrumental_time.md::eb0785490406",
@@ -2855,12 +2855,12 @@
       "snippet": "ungrouped | CI-4.265 §3: Institutional Interfaces and Local Duties | - **published expiry schedule** — when each claim or exclusivity term is scheduled to end o"
     },
     {
-      "key": "corpus_institutions/ci_04.265_innovation_reward_disclosure_anti_enclosure.md::42de1dda4585",
-      "snippet": "inline-list | CI-4.265 §1: Purpose, Role, and Scope | - **Read with** — **CI-16.205** (*Procedure integrity, contestability, and secondary review*) for lo"
-    },
-    {
       "key": "corpus_institutions/ci_04.265_innovation_reward_disclosure_anti_enclosure.md::db498f770f61",
       "snippet": "ungrouped | CI-4.265 §1: Purpose, Role, and Scope | - **The basic idea** — reward real contribution and disclosure, but do not let reward become durable"
+    },
+    {
+      "key": "corpus_institutions/ci_04.265_innovation_reward_disclosure_anti_enclosure.md::f429b1894ca0",
+      "snippet": "inline-list | CI-4.265 §1: Purpose, Role, and Scope | - **Read with** — **CI-15.205** (*Procedure integrity, contestability, and secondary review*) for lo"
     },
     {
       "key": "corpus_institutions/ci_04.270_scientific_publication_peer_review_replication_evidence_stewardship.md::de13709d4de3",
@@ -3087,60 +3087,60 @@
       "snippet": "ungrouped | CI-12.210: Institutional Failure and Dissolution | - a designated **consequence liaison**, who is a contact and not the sole owner of the Forum Case"
     },
     {
-      "key": "corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md::2c8ce07c0e2d",
-      "snippet": "inline-list | CI-16.205: Procedure Integrity, Contestability, and Secondary Review | *In plain terms: **CI-16.205** (*Procedure integrity, contestability, and s"
+      "key": "corpus_institutions/ci_15.205_procedure_integrity_contestability_secondary_review.md::18436f5788b5",
+      "snippet": "ungrouped | CI-15.205: Procedure Integrity, Contestability, and Secondary Review | - **What a procedure map is** — a published guide to how the institution make"
     },
     {
-      "key": "corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md::2f6cdddc501e",
-      "snippet": "ungrouped | CI-16.205: Procedure Integrity, Contestability, and Secondary Review | - **What a procedure map is** — a published guide to how the institution make"
+      "key": "corpus_institutions/ci_15.205_procedure_integrity_contestability_secondary_review.md::87b33e24bebd",
+      "snippet": "inline-list | CI-15.205: Procedure Integrity, Contestability, and Secondary Review | - **What each map must name** — who owns each required step; which official"
     },
     {
-      "key": "corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md::4c48dd875418",
-      "snippet": "ungrouped | CI-16.205: Procedure Integrity, Contestability, and Secondary Review | - who owns the procedure map;"
+      "key": "corpus_institutions/ci_15.205_procedure_integrity_contestability_secondary_review.md::97875444f05f",
+      "snippet": "ungrouped | CI-15.205: Procedure Integrity, Contestability, and Secondary Review | - who owns the procedure map;"
     },
     {
-      "key": "corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md::8ebd8eab3f38",
-      "snippet": "inline-list | CI-16.205: Procedure Integrity, Contestability, and Secondary Review | - **What each map must name** — who owns each required step; which official"
+      "key": "corpus_institutions/ci_15.205_procedure_integrity_contestability_secondary_review.md::de8ce1e038ca",
+      "snippet": "inline-list | CI-15.205: Procedure Integrity, Contestability, and Secondary Review | *In plain terms: **CI-15.205** (*Procedure integrity, contestability, and s"
     },
     {
-      "key": "corpus_institutions/ci_16.210_cross_institution_coordination_escalation.md::03ca4de5ed88",
-      "snippet": "inline-list | CI-16.210: Cross-Institution Coordination and Escalation | - **What each institution must publish** — who owns the coordination protocol; a role m"
+      "key": "corpus_institutions/ci_15.210_cross_institution_coordination_escalation.md::a84f7ce3b952",
+      "snippet": "ungrouped | CI-15.210: Cross-Institution Coordination and Escalation | - who owns the local coordination and escalation protocol;"
     },
     {
-      "key": "corpus_institutions/ci_16.210_cross_institution_coordination_escalation.md::ea93d69549db",
-      "snippet": "ungrouped | CI-16.210: Cross-Institution Coordination and Escalation | - who owns the local coordination and escalation protocol;"
+      "key": "corpus_institutions/ci_15.210_cross_institution_coordination_escalation.md::ebdf8cb82e59",
+      "snippet": "inline-list | CI-15.210: Cross-Institution Coordination and Escalation | - **What each institution must publish** — who owns the coordination protocol; a role m"
     },
     {
-      "key": "corpus_institutions/ci_19.205_institutional_accountability_sanctions.md::b11a04318a35",
-      "snippet": "overlong-prose | CI-19.205: Institutional Accountability and Sanctions | *Shared rules live elsewhere.* The grounds for opening a matter, the pre-order findings"
+      "key": "corpus_institutions/ci_18.205_institutional_accountability_sanctions.md::0f761b30794f",
+      "snippet": "overlong-prose | CI-18.205: Institutional Accountability and Sanctions | *Shared rules live elsewhere.* The grounds for opening a matter, the pre-order findings"
     },
     {
-      "key": "corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md::8c847b649231",
-      "snippet": "ungrouped | CI-19.210 §5: High-Impact Remedy Domains | - child protection;"
+      "key": "corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md::56dffb6b56b4",
+      "snippet": "overlong | CI-18.210 §1: Purpose, Role, and Scope | - **Read with** — [Subcore 7-L Public Remedy and Restoration Office](../subcore_07.120_public_remedy"
     },
     {
-      "key": "corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md::c05bd531d93e",
-      "snippet": "overlong | CI-19.210 §1: Purpose, Role, and Scope | - **Read with** — [Subcore 7-L Public Remedy and Restoration Office](../subcore_07.120_public_remedy"
+      "key": "corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md::c32af83d73f6",
+      "snippet": "inline-list | CI-18.210 §1: Purpose, Role, and Scope | - **Read with** — [Subcore 7-L Public Remedy and Restoration Office](../subcore_07.120_public_remedy"
     },
     {
-      "key": "corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md::ef56169553c6",
-      "snippet": "inline-list | CI-19.210 §1: Purpose, Role, and Scope | - **Read with** — [Subcore 7-L Public Remedy and Restoration Office](../subcore_07.120_public_remedy"
+      "key": "corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md::fdc3a3b8ff8e",
+      "snippet": "ungrouped | CI-18.210 §5: High-Impact Remedy Domains | - child protection;"
     },
     {
-      "key": "corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md::7512ff28e160",
-      "snippet": "ungrouped | CI-20.205: Appointment, Competency, Rotation, and Removal | - **CI-20.205 §1** — shared minimum for seat staffing, competency backup, and succession"
+      "key": "corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md::0dc38e7c9de4",
+      "snippet": "ungrouped | CI-19.205 §8: Reference Design: Tiered Assemblies | - **Local elections:** Local members are elected by ranked voting in multi-member districts, so "
     },
     {
-      "key": "corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md::7e6471c4616d",
-      "snippet": "overlong-prose | CI-20.205 §5: Authorized Roles and Accountability Chains | **Charter Role Map.** The authorized-role and accountability-chain map required here"
+      "key": "corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md::3151c89b4de7",
+      "snippet": "ungrouped | CI-19.205: Appointment, Competency, Rotation, and Removal | - **CI-19.205 §1** — shared minimum for seat staffing, competency backup, and succession"
     },
     {
-      "key": "corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md::822c04973730",
-      "snippet": "ungrouped | CI-20.205 §5: Authorized Roles and Accountability Chains | - scope and limits,"
+      "key": "corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md::55ea06e38ced",
+      "snippet": "overlong-prose | CI-19.205 §5: Authorized Roles and Accountability Chains | **Charter Role Map.** The authorized-role and accountability-chain map required here"
     },
     {
-      "key": "corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md::84be717bcedc",
-      "snippet": "ungrouped | CI-20.205 §8: Reference Design: Tiered Assemblies | - **Local elections:** Local members are elected by ranked voting in multi-member districts, so "
+      "key": "corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md::925cf98eca6c",
+      "snippet": "ungrouped | CI-19.205 §5: Authorized Roles and Accountability Chains | - scope and limits,"
     },
     {
       "key": "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md::2b20f164c30a",
@@ -3391,16 +3391,16 @@
       "snippet": "ungrouped | Purpose, Role, and Scope | - **Subcore 10-B** (the verified factual record);"
     },
     {
-      "key": "corpus_joint_structure/cjs_24.105_drafting_contracts.md::124ef7da89fa",
-      "snippet": "overlong-prose | CJS-24.105 §8: Two-Layer Definition Contract (Binding Abstraction + Owner Detail) | Do not use a broad reading of CJS to change, shrink, expand"
+      "key": "corpus_joint_structure/cjs_23.105_drafting_contracts.md::33a8c486fde1",
+      "snippet": "overlong-prose | CJS-23.105 §8: Two-Layer Definition Contract (Binding Abstraction + Owner Detail) | Do not use a broad reading of CJS to change, shrink, expand"
     },
     {
-      "key": "corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md::0c6afc2b963a",
-      "snippet": "ungrouped | CJS-24.110 §3 Cross-Implementation Trust Integrity (Joint Operation Model) | - **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms"
+      "key": "corpus_joint_structure/cjs_23.110_specific_joint_interlocks.md::3dfbb1aea3b8",
+      "snippet": "ungrouped | CJS-23.110 §3 Cross-Implementation Trust Integrity (Joint Operation Model) | - **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms"
     },
     {
-      "key": "corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md::4accc1ff04e1",
-      "snippet": "overlong-prose | CJS-24.110 §3 Cross-Implementation Trust Integrity (Joint Operation Model) | For implementation routing, **Class A**, **Class B**, and **Class "
+      "key": "corpus_joint_structure/cjs_23.110_specific_joint_interlocks.md::eb64dd27e3fb",
+      "snippet": "overlong-prose | CJS-23.110 §3 Cross-Implementation Trust Integrity (Joint Operation Model) | For implementation routing, **Class A**, **Class B**, and **Class "
     },
     {
       "key": "corpus_systems/cs_00.310_scope_purpose_identifier_rules.md::28547538d744",
@@ -3895,56 +3895,56 @@
       "snippet": "overlong | CS-8.320: System Alignment Certification Illustrations | - **Binding text stays in Subcore 8-B:** system class scaling, including participation and p"
     },
     {
-      "key": "corpus_systems/cs_20.305_critical_system_stewardship.md::2227965bb80c",
-      "snippet": "ungrouped | CS-20.305 §9 Continuity, Transfer, and Exit Integrity | - Keep continuity of function at or above the required level."
+      "key": "corpus_systems/cs_19.305_critical_system_stewardship.md::103e4ebdc61d",
+      "snippet": "overlong | CS-19.305 §10.3 Inspectable Attributable Action | - A [System Charter](../definitions/systems_institutions_charters.md#defc-s911-system-charter) or ["
     },
     {
-      "key": "corpus_systems/cs_20.305_critical_system_stewardship.md::272af6d635d0",
-      "snippet": "ungrouped | CS-20.305 §8 Conduct, Conflicts of Interest, and Independence | - **Conflict registers:** Keep current registers of material financial, governance, "
+      "key": "corpus_systems/cs_19.305_critical_system_stewardship.md::15b664b8ee44",
+      "snippet": "ungrouped | CS-19.305 §10.3 Inspectable Attributable Action | - Producing this set, including the *who authorized* element, does not verify facts, create an Act"
     },
     {
-      "key": "corpus_systems/cs_20.305_critical_system_stewardship.md::2da7ca02726e",
-      "snippet": "overlong | CS-20.305: Critical System Stewardship | - **What stewards must do:** [§5 Comprehensibility and Complexity Stewardship](#cs-20305-5-comprehen"
+      "key": "corpus_systems/cs_19.305_critical_system_stewardship.md::196fe9223a04",
+      "snippet": "overlong | CS-19.305 §11 Integrated Risk Governance (Class A/B) | - **Risk appetite and tolerance:** Publish clear, reviewable statements of how much leftover r"
     },
     {
-      "key": "corpus_systems/cs_20.305_critical_system_stewardship.md::2f915c7f40f8",
-      "snippet": "overlong | CS-20.305 §10.3 Inspectable Attributable Action | - A [System Charter](../definitions/systems_institutions_charters.md#defc-s911-system-charter) or ["
+      "key": "corpus_systems/cs_19.305_critical_system_stewardship.md::1e2cfd9dd294",
+      "snippet": "ungrouped | CS-19.305 §8 Conduct, Conflicts of Interest, and Independence | - **Conflict registers:** Keep current registers of material financial, governance, "
     },
     {
-      "key": "corpus_systems/cs_20.305_critical_system_stewardship.md::4341538946ec",
-      "snippet": "overlong-prose | CS-20.305 §8 Conduct, Conflicts of Interest, and Independence | **Cross-reference:** **Articles X** (*Self-Determination, Agency, and Participa"
+      "key": "corpus_systems/cs_19.305_critical_system_stewardship.md::1e8cff303418",
+      "snippet": "overlong | CS-19.305: Critical System Stewardship | - **What stewards must do:** [§5 Comprehensibility and Complexity Stewardship](#cs-19305-5-comprehen"
     },
     {
-      "key": "corpus_systems/cs_20.305_critical_system_stewardship.md::52853307124c",
-      "snippet": "ungrouped | CS-20.305 §10.3 Inspectable Attributable Action | - **Machine-checkable form:** [`implementation/schemas/cs4_inspectable_action_log.schema.json`](.."
+      "key": "corpus_systems/cs_19.305_critical_system_stewardship.md::418a02d46406",
+      "snippet": "ungrouped | CS-19.305 §10.3 Inspectable Attributable Action | - **Machine-checkable form:** [`implementation/schemas/cs4_inspectable_action_log.schema.json`](.."
     },
     {
-      "key": "corpus_systems/cs_20.305_critical_system_stewardship.md::5ce084e95017",
-      "snippet": "ungrouped | CS-20.305 §15 Core Characteristics (Typical) | - **Dependency concentration:** A large share of continuity or recovery sits in one organization."
+      "key": "corpus_systems/cs_19.305_critical_system_stewardship.md::50ccbada2a84",
+      "snippet": "ungrouped | CS-19.305 §16 Substitutability and Dependency Reduction | - disclose the nature, scope, and duration of the dependency"
     },
     {
-      "key": "corpus_systems/cs_20.305_critical_system_stewardship.md::8f5e53c31097",
-      "snippet": "ungrouped | CS-20.305 §14 Private Chokepoints Sentients Depend on (Access Continuity and Non-Capture) | - Publish acceptance criteria and refusal reasons in pla"
+      "key": "corpus_systems/cs_19.305_critical_system_stewardship.md::51c571b19e36",
+      "snippet": "ungrouped | CS-19.305 §10.3 Inspectable Attributable Action | - what was **decided**"
     },
     {
-      "key": "corpus_systems/cs_20.305_critical_system_stewardship.md::ade69812cd97",
-      "snippet": "ungrouped | CS-20.305 §10.3 Inspectable Attributable Action | - The log's scope and inspectability must be disclosed before the role is taken up."
+      "key": "corpus_systems/cs_19.305_critical_system_stewardship.md::58b09ae0ce8c",
+      "snippet": "ungrouped | CS-19.305 §10.3 Inspectable Attributable Action | - The log's scope and inspectability must be disclosed before the role is taken up."
     },
     {
-      "key": "corpus_systems/cs_20.305_critical_system_stewardship.md::b4e425cf130d",
-      "snippet": "overlong | CS-20.305 §11 Integrated Risk Governance (Class A/B) | - **Risk appetite and tolerance:** Publish clear, reviewable statements of how much leftover r"
+      "key": "corpus_systems/cs_19.305_critical_system_stewardship.md::746c22cdd414",
+      "snippet": "ungrouped | CS-19.305 §15 Core Characteristics (Typical) | - **Dependency concentration:** A large share of continuity or recovery sits in one organization."
     },
     {
-      "key": "corpus_systems/cs_20.305_critical_system_stewardship.md::e000a7f97224",
-      "snippet": "ungrouped | CS-20.305 §10.3 Inspectable Attributable Action | - what was **decided**"
+      "key": "corpus_systems/cs_19.305_critical_system_stewardship.md::8727ae8882cc",
+      "snippet": "ungrouped | CS-19.305 §14 Private Chokepoints Sentients Depend on (Access Continuity and Non-Capture) | - Publish acceptance criteria and refusal reasons in pla"
     },
     {
-      "key": "corpus_systems/cs_20.305_critical_system_stewardship.md::e9017649fd94",
-      "snippet": "ungrouped | CS-20.305 §10.3 Inspectable Attributable Action | - Producing this set, including the *who authorized* element, does not verify facts, create an Act"
+      "key": "corpus_systems/cs_19.305_critical_system_stewardship.md::d9c8022643e6",
+      "snippet": "ungrouped | CS-19.305 §9 Continuity, Transfer, and Exit Integrity | - Keep continuity of function at or above the required level."
     },
     {
-      "key": "corpus_systems/cs_20.305_critical_system_stewardship.md::f7f8e0c543cf",
-      "snippet": "ungrouped | CS-20.305 §16 Substitutability and Dependency Reduction | - disclose the nature, scope, and duration of the dependency"
+      "key": "corpus_systems/cs_19.305_critical_system_stewardship.md::f645f759a85b",
+      "snippet": "overlong-prose | CS-19.305 §8 Conduct, Conflicts of Interest, and Independence | **Cross-reference:** **Articles X** (*Self-Determination, Agency, and Participa"
     },
     {
       "key": "definitions/accountability_and_redress.md::12c6a06e1c6b",
@@ -6655,6 +6655,10 @@
       "snippet": "overlong | 3. Opening a Consequence Matter | 8. **No reasonable plan for its risks:** a ground for dissolution under [Subcore 9-E §3.5 Readiness "
     },
     {
+      "key": "subcore_12.030_consequence_orders_dissolution.md::1386fcfbe176",
+      "snippet": "overlong | 3. Opening a Consequence Matter | 5. **A forum performance trigger** under **CF-15.445** (*Forum performance, backlog requirements, pu"
+    },
+    {
       "key": "subcore_12.030_consequence_orders_dissolution.md::1ec1aba19f0d",
       "snippet": "overlong-prose | 6. Correction and Constrained Authority | Each rung carries a duration limit, a review cadence, restoration conditions, stated reasons, and a "
     },
@@ -6681,10 +6685,6 @@
     {
       "key": "subcore_12.030_consequence_orders_dissolution.md::75556ecd9fda",
       "snippet": "overlong | 5. Notice, Response, and Resolution | 2. **Response:** the Chartered Party has the response window to answer, contest the facts, or propos"
-    },
-    {
-      "key": "subcore_12.030_consequence_orders_dissolution.md::83edd1416911",
-      "snippet": "overlong | 3. Opening a Consequence Matter | 5. **A forum performance trigger** under **CF-16.445** (*Forum performance, backlog requirements, pu"
     },
     {
       "key": "subcore_12.030_consequence_orders_dissolution.md::85782cfdbb2d",
@@ -6775,275 +6775,275 @@
       "snippet": "ungrouped | 6.1.2 Actors in Scope | - **Givers and receivers:**"
     },
     {
-      "key": "subcore_16.010_forum_intake_default_venue.md::4a34c82f7edb",
+      "key": "subcore_15.010_forum_intake_default_venue.md::182aafc2afcd",
+      "snippet": "overlong-prose | 1. Purpose, Role, and Scope | Subcore 15-A is the constitutional owner of **forum intake and default venue**: what each forum fami"
+    },
+    {
+      "key": "subcore_15.010_forum_intake_default_venue.md::4a34c82f7edb",
       "snippet": "overlong | 7. Special Routing Rules | - **Forum-bias disputes:** If the fight is mainly about a panelist who should have stepped aside, bi"
     },
     {
-      "key": "subcore_16.010_forum_intake_default_venue.md::b1dbd8e7293e",
-      "snippet": "overlong-prose | 1. Purpose, Role, and Scope | Subcore 16-A is the constitutional owner of **forum intake and default venue**: what each forum fami"
-    },
-    {
-      "key": "subcore_16.020_forum_case_seats_contest_routing.md::1e712ed3d2b1",
+      "key": "subcore_15.020_forum_case_seats_contest_routing.md::1e712ed3d2b1",
       "snippet": "overlong | 4. Seats in a Forum Case | - **A system or institution that has a [System Charter](definitions/systems_institutions_charters.md"
     },
     {
-      "key": "subcore_16.020_forum_case_seats_contest_routing.md::623795f8993b",
+      "key": "subcore_15.020_forum_case_seats_contest_routing.md::623795f8993b",
       "snippet": "ungrouped | 5. Certification Contest Paths | - The **published record challenge path** is the ordinary first step for an ordinary dispute about t"
     },
     {
-      "key": "subcore_16.020_forum_case_seats_contest_routing.md::8a985f167b8d",
+      "key": "subcore_15.020_forum_case_seats_contest_routing.md::8a985f167b8d",
       "snippet": "ungrouped | 8. Review-Body Assignment and the Constitutional Review Panel | - be selected through a published, auditable, multi-source appointment, rotation, or"
     },
     {
-      "key": "subcore_16.020_forum_case_seats_contest_routing.md::8f7e35298d1f",
+      "key": "subcore_15.020_forum_case_seats_contest_routing.md::8f7e35298d1f",
       "snippet": "ungrouped | 8. Review-Body Assignment and the Constitutional Review Panel | - ordinary party-bound appeals may be heard by a conflict-screened appellate or seco"
     },
     {
-      "key": "subcore_16.020_forum_case_seats_contest_routing.md::b11c91633411",
+      "key": "subcore_15.020_forum_case_seats_contest_routing.md::b11c91633411",
       "snippet": "ungrouped | 8. Review-Body Assignment and the Constitutional Review Panel | - retry ordinary facts, credibility, sanctions, technical standards, ecological meri"
     },
     {
-      "key": "subcore_16.020_forum_case_seats_contest_routing.md::ebc78f408d2b",
+      "key": "subcore_15.020_forum_case_seats_contest_routing.md::ebc78f408d2b",
       "snippet": "overlong | 6. Standing-Record Contests | - A challenge raised on a Standing Record before any filing — to the custodian, the record-opening a"
     },
     {
-      "key": "subcore_17.010_shared_technical_standards.md::e69700e896e0",
+      "key": "subcore_16.010_shared_technical_standards.md::e69700e896e0",
       "snippet": "ungrouped | 6. Research and Uncertainty-Reduction Authority | - independent research;"
     },
     {
-      "key": "subcore_17.020_stage_targets_outer_bounds.md::0eb3823675e6",
+      "key": "subcore_16.020_stage_targets_outer_bounds.md::0eb3823675e6",
       "snippet": "overlong-prose | 3. Stage Targets and Outer Bounds | **Complexity-extended later stages.** Where a classified **Tier A** or **Tier B** matter requires mu"
     },
     {
-      "key": "subcore_17.020_stage_targets_outer_bounds.md::77d9a4b803d3",
+      "key": "subcore_16.020_stage_targets_outer_bounds.md::77d9a4b803d3",
       "snippet": "overlong-prose | 3. Stage Targets and Outer Bounds | **Outer-bound rule.** The stage targets run in order, and evidence preservation runs inside the inta"
     },
     {
-      "key": "subcore_17.020_stage_targets_outer_bounds.md::80b81a6b0bfb",
+      "key": "subcore_16.020_stage_targets_outer_bounds.md::80b81a6b0bfb",
       "snippet": "ungrouped | 4. Restricted-Evidence Timing | - time to secure authorized access;"
     },
     {
-      "key": "subcore_17.020_stage_targets_outer_bounds.md::9677bcfa8fe3",
+      "key": "subcore_16.020_stage_targets_outer_bounds.md::9677bcfa8fe3",
       "snippet": "overlong-prose | 3. Stage Targets and Outer Bounds | The Emergency setting never combines with Setting 2 or 3, and the matter returns to its Tier A colum"
     },
     {
-      "key": "subcore_17.020_stage_targets_outer_bounds.md::98da3d8a4c79",
+      "key": "subcore_16.020_stage_targets_outer_bounds.md::98da3d8a4c79",
       "snippet": "overlong-prose | 3. Stage Targets and Outer Bounds | **Emergency setting.** Where loss of life, serious injury, or irreversible rights loss is imminent, "
     },
     {
-      "key": "subcore_17.020_stage_targets_outer_bounds.md::dbc17c65ef00",
+      "key": "subcore_16.020_stage_targets_outer_bounds.md::dbc17c65ef00",
       "snippet": "overlong-prose | 4. Restricted-Evidence Timing | **Restricted evidence does not slow the clock.** A matter whose evidence is restricted runs on the s"
     },
     {
-      "key": "subcore_17.020_stage_targets_outer_bounds.md::df679f58008b",
+      "key": "subcore_16.020_stage_targets_outer_bounds.md::df679f58008b",
       "snippet": "overlong-prose | 3. Stage Targets and Outer Bounds | **Prompt review.** The **prompt-review window** is the intake-target row of the table above: 24 hour"
     },
     {
-      "key": "subcore_17.030_forum_continuity.md::1425a31aa162",
+      "key": "subcore_16.030_forum_continuity.md::1425a31aa162",
       "snippet": "ungrouped | 11. Restoration and Reconciliation | - return to ordinary panel-formation and routing rules;"
     },
     {
-      "key": "subcore_17.030_forum_continuity.md::23df6ce16867",
+      "key": "subcore_16.030_forum_continuity.md::23df6ce16867",
       "snippet": "ungrouped | 13. Reserve, Substitute, and Surge Capacity | - substitute or reserve adjudicators qualified to serve when ordinary members are unavailable, recus"
     },
     {
-      "key": "subcore_17.030_forum_continuity.md::336294081631",
-      "snippet": "overlong-prose | 8. Family-Capture Fallback Operation | The restricted information authority (**CF-16.415 §10** (*Restricted Information Authority*)) keeps "
-    },
-    {
-      "key": "subcore_17.030_forum_continuity.md::44858b6aee45",
+      "key": "subcore_16.030_forum_continuity.md::44858b6aee45",
       "snippet": "ungrouped | 9. Emergency Triage Hierarchy | - matters involving imminent loss of life or irreversible harm;"
     },
     {
-      "key": "subcore_17.030_forum_continuity.md::66b46653ffcc",
+      "key": "subcore_16.030_forum_continuity.md::66b46653ffcc",
       "snippet": "ungrouped | 4. Activation Triggers | - the trigger condition;"
     },
     {
-      "key": "subcore_17.030_forum_continuity.md::789714aec835",
+      "key": "subcore_16.030_forum_continuity.md::789714aec835",
       "snippet": "ungrouped | 3. Rights-Floor Continuity Rule | - baseline challenge rights;"
     },
     {
-      "key": "subcore_17.030_forum_continuity.md::7ca8494ed57c",
+      "key": "subcore_16.030_forum_continuity.md::7ca8494ed57c",
       "snippet": "ungrouped | 4. Activation Triggers | - inability to constitute lawful independent panels at ordinary scale;"
     },
     {
-      "key": "subcore_17.030_forum_continuity.md::db18d8bd8d03",
+      "key": "subcore_16.030_forum_continuity.md::db18d8bd8d03",
       "snippet": "ungrouped | 8. Family-Capture Fallback Operation | - the affected forum family and functions;"
     },
     {
-      "key": "subcore_17.030_forum_continuity.md::e9e6db2db6c6",
+      "key": "subcore_16.030_forum_continuity.md::e0f4778b2c0c",
+      "snippet": "overlong-prose | 8. Family-Capture Fallback Operation | The restricted information authority (**CF-15.415 §10** (*Restricted Information Authority*)) keeps "
+    },
+    {
+      "key": "subcore_16.030_forum_continuity.md::e9e6db2db6c6",
       "snippet": "ungrouped | 5. Continuity Minimum Functions | - intake for urgent matters;"
     },
     {
-      "key": "subcore_17.030_forum_continuity.md::f93be8c74ab3",
+      "key": "subcore_16.030_forum_continuity.md::f93be8c74ab3",
       "snippet": "ungrouped | 12. Non-Compliant Emergency Patterns | - indefinite emergency forum mode without reauthorization;"
     },
     {
-      "key": "subcore_17.040_forum_record_retention_custody.md::2a7a7a8bb5a5",
+      "key": "subcore_16.040_forum_record_retention_custody.md::2a7a7a8bb5a5",
       "snippet": "ungrouped | 5. Constitutional Library and Constitutional Archive | - **Library:** It holds every entry tagged public-facing. Entries are published when the acti"
     },
     {
-      "key": "subcore_17.040_forum_record_retention_custody.md::66206f57a0f7",
+      "key": "subcore_16.040_forum_record_retention_custody.md::66206f57a0f7",
       "snippet": "ungrouped | 4. Retention Classes and Physical Backup | - **When:** at closing, which is final disposition with no review pending, the system makes one phys"
     },
     {
-      "key": "subcore_17.040_forum_record_retention_custody.md::9bcf11e8e6b5",
+      "key": "subcore_16.040_forum_record_retention_custody.md::9bcf11e8e6b5",
       "snippet": "ungrouped | 4. Retention Classes and Physical Backup | - a decision, order, or reasoned record that ends or shapes the merits of a matter;"
     },
     {
-      "key": "subcore_17.040_forum_record_retention_custody.md::9d49d8fb37d9",
+      "key": "subcore_16.040_forum_record_retention_custody.md::9d49d8fb37d9",
       "snippet": "ungrouped | 3. Access Classes | - **party-facing** — available to parties or affected sentients subject to lawful privacy, safety, a"
     },
     {
-      "key": "subcore_17.040_forum_record_retention_custody.md::d8ef43124eaf",
+      "key": "subcore_16.040_forum_record_retention_custody.md::d8ef43124eaf",
       "snippet": "ungrouped | 4. Retention Classes and Physical Backup | - constitutional holdings and general doctrine, including alignment rulings that set doctrine and qu"
     },
     {
-      "key": "subcore_17.040_forum_record_retention_custody.md::e7f03484907e",
+      "key": "subcore_16.040_forum_record_retention_custody.md::e7f03484907e",
       "snippet": "overlong | 5. Constitutional Library and Constitutional Archive | - **Library:** It holds every entry tagged public-facing. Entries are published when the actio"
     },
     {
-      "key": "subcore_18.010_taxation.md::50f5072b9419",
+      "key": "subcore_17.010_taxation.md::50f5072b9419",
       "snippet": "ungrouped | 4.6 Tax Incentives | - **Strategic purpose only:**"
     },
     {
-      "key": "subcore_18.010_taxation.md::7da25805a19c",
+      "key": "subcore_17.010_taxation.md::7da25805a19c",
       "snippet": "overlong-prose | 2. Why the Tax Rules Are the Same for Every Adopter | A tax is the most common way a polity takes something from the sentients it serves withou"
     },
     {
-      "key": "subcore_18.010_taxation.md::8deaa07f079a",
+      "key": "subcore_17.010_taxation.md::8deaa07f079a",
       "snippet": "overlong | 5.1 Never Allowed | - **Tax without a general rule:** levy a tax, or set or change a rate, base, or tax break, other tha"
     },
     {
-      "key": "subcore_19.010_special_enforcement.md::ecc1d84b61f4",
+      "key": "subcore_18.010_special_enforcement.md::ecc1d84b61f4",
       "snippet": "inline-list | 3.2 How to Act | - **What may be agreed:** the time, place, and manner of surrender or payment; a payment schedule in"
     },
     {
-      "key": "subcore_19.020_special_enforcement_procedure.md::22c6df1980b5",
+      "key": "subcore_18.020_special_enforcement_procedure.md::22c6df1980b5",
       "snippet": "overlong | 4.6 Protecting Life and Others | - **Welfare examinations:** from the power cut onward, the sentient's health and welfare are examine"
     },
     {
-      "key": "subcore_19.020_special_enforcement_procedure.md::3631125dd3b7",
+      "key": "subcore_18.020_special_enforcement_procedure.md::3631125dd3b7",
       "snippet": "ungrouped | 4.4 The Force Ladder | 1. **Presence and containment:** a visible, trained presence, a perimeter, time, and distance, so th"
     },
     {
-      "key": "subcore_19.020_special_enforcement_procedure.md::4631e57ee47f",
+      "key": "subcore_18.020_special_enforcement_procedure.md::4631e57ee47f",
       "snippet": "overlong | 4.5 Pace: Active Attack and Standoff | - **One Enforcement Record, standard steps:** a single Enforcement Record with reasons authorizes th"
     },
     {
-      "key": "subcore_19.020_special_enforcement_procedure.md::4bbb3ab991fb",
+      "key": "subcore_18.020_special_enforcement_procedure.md::4bbb3ab991fb",
       "snippet": "overlong | 4.1 Who May Use Force | - **An adopter under another sovereign's law:** where the adopting body is subject to the law of a n"
     },
     {
-      "key": "subcore_19.020_special_enforcement_procedure.md::7159964c101d",
+      "key": "subcore_18.020_special_enforcement_procedure.md::7159964c101d",
       "snippet": "overlong | 4.4 The Force Ladder | 2. **Indirect means:** steps that act on the surroundings rather than the body, such as barriers, ne"
     },
     {
-      "key": "subcore_19.020_special_enforcement_procedure.md::73b7dc25c866",
+      "key": "subcore_18.020_special_enforcement_procedure.md::73b7dc25c866",
       "snippet": "overlong | 4.5 Pace: Active Attack and Standoff | - <a id=\"active-attack\"></a>**Active attack:** where the sentient is attacking, or tries to take oth"
     },
     {
-      "key": "subcore_19.020_special_enforcement_procedure.md::b21679f59480",
+      "key": "subcore_18.020_special_enforcement_procedure.md::b21679f59480",
       "snippet": "overlong | 4.7 How It Ends | - <a id=\"surrender-is-unarmed\"></a>**Surrender is unarmed:** a sentient surrenders only by coming un"
     },
     {
-      "key": "subcore_19.020_special_enforcement_procedure.md::b7dd27440804",
+      "key": "subcore_18.020_special_enforcement_procedure.md::b7dd27440804",
       "snippet": "overlong | 4.3 Limits on Force | - **No killing:** no one is killed to carry out a binding order, and killing is never a justice meas"
     },
     {
-      "key": "subcore_19.020_special_enforcement_procedure.md::d10fa5d7853c",
+      "key": "subcore_18.020_special_enforcement_procedure.md::d10fa5d7853c",
       "snippet": "ungrouped | 4.4 The Force Ladder | 1. **Containment:** isolating the sentient so they cannot act on others, while communication continu"
     },
     {
-      "key": "subcore_19.020_special_enforcement_procedure.md::deff8cfe022f",
+      "key": "subcore_18.020_special_enforcement_procedure.md::deff8cfe022f",
       "snippet": "overlong | 4.5 Pace: Active Attack and Standoff | - <a id=\"standoff\"></a>**Standoff:** where a forum has found that a sentient is an active safety thr"
     },
     {
-      "key": "subcore_19.030_domestic_violence_and_coercive_control.md::5f486429072a",
+      "key": "subcore_18.030_domestic_violence_and_coercive_control.md::5f486429072a",
       "snippet": "overlong | 6.3 Statistical Process Control and Correction | - **Security incidents:** count, for its own cases, the exposures of protection data, unsafe contact"
     },
     {
-      "key": "subcore_19.060_exceptional_powers_oversight.md::05e15552abe8",
+      "key": "subcore_18.060_exceptional_powers_oversight.md::05e15552abe8",
       "snippet": "ungrouped | 12.1 The List | - **Holding sentients:**"
     },
     {
-      "key": "subcore_19.060_exceptional_powers_oversight.md::318507133cc1",
+      "key": "subcore_18.060_exceptional_powers_oversight.md::318507133cc1",
       "snippet": "ungrouped | 12.1 The List | - detention, arrest, and imprisonment;"
     },
     {
-      "key": "subcore_19.060_exceptional_powers_oversight.md::5b917dcd0df0",
+      "key": "subcore_18.060_exceptional_powers_oversight.md::5b917dcd0df0",
       "snippet": "ungrouped | 8. Act Records and Expiring Secrecy | - **Act Records:** each covered body keeps an Act Record of each use of an exceptional power as **Ar"
     },
     {
-      "key": "subcore_19.060_exceptional_powers_oversight.md::91cdc199a2b2",
+      "key": "subcore_18.060_exceptional_powers_oversight.md::91cdc199a2b2",
       "snippet": "ungrouped | 12.1 The List | - surveillance of any kind;"
     },
     {
-      "key": "subcore_19.060_exceptional_powers_oversight.md::ad357575a945",
+      "key": "subcore_18.060_exceptional_powers_oversight.md::ad357575a945",
       "snippet": "ungrouped | 13. Statistical Process Control | - **Use:** uses of force, detentions, and covert measures, by kind and by region;"
     },
     {
-      "key": "subcore_19.060_exceptional_powers_oversight.md::c905b9447610",
+      "key": "subcore_18.060_exceptional_powers_oversight.md::c905b9447610",
       "snippet": "ungrouped | 12.2 What Closer Attention Means | - **Every case reviewed:** the Exceptional Powers Review Office reviews every case, not a sample;"
     },
     {
-      "key": "subcore_19.060_exceptional_powers_oversight.md::f6837dd167cd",
+      "key": "subcore_18.060_exceptional_powers_oversight.md::f6837dd167cd",
       "snippet": "ungrouped | 1. Purpose, Role, and Scope | - **Coverage:** which bodies are covered (§3 *Which Bodies It Covers*);"
     },
     {
-      "key": "subcore_19.070_defense.md::799258275f83",
+      "key": "subcore_18.070_defense.md::799258275f83",
       "snippet": "ungrouped | 1. Purpose, Role, and Scope | - **Mission:** what the forces are for and what they may never do (§3 *Mission and Limits*);"
     },
     {
-      "key": "subcore_19.070_defense.md::ccb35f61aef8",
+      "key": "subcore_18.070_defense.md::ccb35f61aef8",
       "snippet": "ungrouped | 5. Service | - **Volunteers first:** the forces are staffed by volunteers. Compulsory service is allowed only as "
     },
     {
-      "key": "subcore_20.020_selection_funding.md::327056e29c5d",
-      "snippet": "inline-list | 1. Purpose, Role, and Scope | Subcore 20-B is the constitutional owner of the **standard detail of the selection-funding boundarie"
+      "key": "subcore_19.020_selection_funding.md::7b1e4d615ae0",
+      "snippet": "inline-list | 1. Purpose, Role, and Scope | Subcore 19-B is the constitutional owner of the **standard detail of the selection-funding boundarie"
     },
     {
-      "key": "subcore_20.030_voting_entitlement.md::3c8b1b94a031",
+      "key": "subcore_19.030_voting_entitlement.md::3c8b1b94a031",
       "snippet": "ungrouped | 8. Durable Political-Voice Floor and Restoration | - **Hardship:**"
     },
     {
-      "key": "subcore_20.030_voting_entitlement.md::7253c93cb515",
+      "key": "subcore_19.030_voting_entitlement.md::7253c93cb515",
       "snippet": "overlong | 8. Durable Political-Voice Floor and Restoration | - **Partial and conditional restoration:** Where **full** discharge is **impossible** after **good"
     },
     {
-      "key": "subcore_20.030_voting_entitlement.md::95b380309f93",
+      "key": "subcore_19.030_voting_entitlement.md::95b380309f93",
       "snippet": "overlong | 8. Durable Political-Voice Floor and Restoration | - **Anti-constitutional misconduct — restitution precondition:** A **final designation** of **anti"
     },
     {
-      "key": "subcore_20.040_sortition_integrity.md::af360f35e1a1",
-      "snippet": "overlong-prose | 1. Purpose, Role, and Scope | Subcore 20-D is the constitutional owner of the **standard detail of sortition integrity**: the bodi"
+      "key": "subcore_19.040_sortition_integrity.md::1da55cc941cc",
+      "snippet": "overlong-prose | 1. Purpose, Role, and Scope | Subcore 19-D is the constitutional owner of the **standard detail of sortition integrity**: the bodi"
     },
     {
-      "key": "subcore_20.050_role_holders_interpretive_bodies.md::4065cffbd6d0",
+      "key": "subcore_19.050_role_holders_interpretive_bodies.md::4065cffbd6d0",
       "snippet": "ungrouped | 5. Private Primary Roles: Registers, Thresholds, and Vacating a Seat | - **Seat register:** each Institution of Class C or higher publishes, and kee"
     },
     {
-      "key": "subcore_20.050_role_holders_interpretive_bodies.md::4a35ac9afdc9",
+      "key": "subcore_19.050_role_holders_interpretive_bodies.md::4a35ac9afdc9",
       "snippet": "overlong-prose | 3. Role Criteria, Appointment Standards, and Removal Pathways | **Oath of office.** For each public office, the role criteria include the oath "
     },
     {
-      "key": "subcore_20.050_role_holders_interpretive_bodies.md::a6ad8b401144",
-      "snippet": "overlong-prose | 1. Purpose, Role, and Scope | Subcore 20-E is the constitutional owner of the **published rules for role holders** (who qualifies "
-    },
-    {
-      "key": "subcore_20.050_role_holders_interpretive_bodies.md::b97af7b128a8",
+      "key": "subcore_19.050_role_holders_interpretive_bodies.md::b97af7b128a8",
       "snippet": "overlong-prose | 3. Role Criteria, Appointment Standards, and Removal Pathways | **Interim hold in the removal pathway.** The removal pathway must say that, whi"
     },
     {
-      "key": "subcore_20.060_binding_collective_choice.md::e045c473a98f",
+      "key": "subcore_19.050_role_holders_interpretive_bodies.md::c3ca53f33454",
+      "snippet": "overlong-prose | 1. Purpose, Role, and Scope | Subcore 19-E is the constitutional owner of the **published rules for role holders** (who qualifies "
+    },
+    {
+      "key": "subcore_19.060_binding_collective_choice.md::e045c473a98f",
       "snippet": "ungrouped | 3. Records, Gates, and Method Neutrality | - single-mark;"
     },
     {
-      "key": "subcore_20.070_public_function_handover.md::1fee6065cf68",
+      "key": "subcore_19.070_public_function_handover.md::1fee6065cf68",
       "snippet": "overlong-prose | 4. Starting a Handover | **Backup Office help first:** before any trigger is met, the Public Backup Office acts on its standi"
     },
     {
-      "key": "subcore_20.070_public_function_handover.md::f38302c8b629",
+      "key": "subcore_19.070_public_function_handover.md::f38302c8b629",
       "snippet": "overlong | 10.1 Handover Measures and Tolerances | - **Tolerance:** each governing authority publishes, for each kind of public function, the range of "
     }
   ]

@@ -5,7 +5,7 @@ AI-सहायता से तैयार, अभी समीक्षा �
 <details>
 <summary><strong>अनुसरण</strong></summary>
 
-- स्वामी: [अध्याय सोलह §5.1 दाखिले](../core_16.000_forum.md#51-intakes); [§5.4 प्रमाणन अभिलेखों की चुनौतियाँ](../core_16.000_forum.md#54-contests-of-certification-records), [§5.5 स्थिति अभिलेखों की चुनौतियाँ](../core_16.000_forum.md#55-contests-of-standing-records), और [§5.6 अंगीकरण संक्रमण अभिलेखों की चुनौतियाँ](../core_16.000_forum.md#56-contests-of-adoption-transition-records) के साथ पढ़ें।
+- स्वामी: [अध्याय पंद्रह §5.1 दाखिले](../core_15.000_forum.md#51-intakes); [§5.4 प्रमाणन अभिलेखों की चुनौतियाँ](../core_15.000_forum.md#54-contests-of-certification-records), [§5.5 स्थिति अभिलेखों की चुनौतियाँ](../core_15.000_forum.md#55-contests-of-standing-records), और [§5.6 अंगीकरण संक्रमण अभिलेखों की चुनौतियाँ](../core_15.000_forum.md#56-contests-of-adoption-transition-records) के साथ पढ़ें।
 - साथ में पढ़ें:
   - [प्रत्यक्ष मामला](forums_and_routing.md#defa23-direct-case),
   - [फोरम मामला अभिलेख](forums_and_routing.md#defa25-forum-case-record),

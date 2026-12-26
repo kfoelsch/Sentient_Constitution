@@ -10,7 +10,7 @@
 - ऊपरी स्रोत: [Subcore 7-I §7.1 प्रमुख प्रभावक कौन है](../../../../../../../subcore_07.090_public_disclosure_office.md#71-who-is-a-major-influencer) (S7-I §7.1), जो सीमाएँ तय करता है।
 - निचले स्रोत:
   - [Subcore 7-I §7.2 प्रमुख प्रभावक का अभिलेख](../../../../../../../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record) (S7-I §7.2); और
-  - [Subcore 17-D §4 प्रतिधारण वर्ग और भौतिक बैकअप](../../../../../../../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup), जिसमें प्रमुख प्रभावक का अभिलेख आवश्यक अभिलेखों में शामिल है।
+  - [Subcore 15-D §4 प्रतिधारण वर्ग और भौतिक बैकअप](../../../../../../../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup), जिसमें प्रमुख प्रभावक का अभिलेख आवश्यक अभिलेखों में शामिल है।
 - समूह घटक: [शासन संरचना, विकेंद्रीकरण और संकेंद्रण](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)।
 - इनके साथ पढ़ें:
   - [हितधारी पक्ष](../../../../definitions/governance_architecture.md#defa-s46-interested-party),

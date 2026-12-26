@@ -8,7 +8,7 @@
 <summary><strong><span style="color: #2563eb;">Связи и источники</span></strong></summary>
 
 - Источник выше по иерархии: Принципы: [Глава вторая §3.1 Справедливость](../../../../../../../core_02.000_values_principles.md#31-fairness) (2.000 §3.1), особенно [Глава вторая §3.1.2 Выгоды и бремя](../../../../../../../core_02.000_values_principles.md#312-benefits-and-burdens) (2.000 §3.1.2).
-- Источник ниже по иерархии: [Глава двадцать первая §3 Минимальный уровень недопущения регресса](../../../../../../../core_21.000_non_regression.md#3-non-regression-floor) (21.000 §3) (*компромиссы между классами*).
+- Источник ниже по иерархии: [Глава двадцатая §3 Минимальный уровень недопущения регресса](../../../../../../../core_19.000_non_regression.md#3-non-regression-floor) (20.000 §3) (*компромиссы между классами*).
 - Читать вместе с:
   - [Защищаемые признаки](../../../../definitions/community_and_fairness.md#defp-s33-protected-characteristics),
   - [Содержательная справедливость](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness),

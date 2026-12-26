@@ -16,19 +16,19 @@ Sign-off status comes from `tools/architecture/custodian_signoff.json` on Decemb
 | 2 | [subcore_08.010_system_classification.md](../../subcore_08.010_system_classification.md#84-insider-reporting-of-a-domain-crossing) (Subcore 8-A) | What keeps a group in Class P, and reports that it has crossed a line | Phase 4 and the exit change |
 | 3 | [definitions/systems_institutions_charters.md](../../definitions/systems_institutions_charters.md#defc-s911-system-charter) | What a System Charter and an Institutional Charter are | The exit changes |
 | 4 | [definitions/governance_architecture.md](../../definitions/governance_architecture.md#defa-s48-material-control-line) | Material Control Line, the test behind "someone you do not control" | Phase 3 changes |
-| 5 | [subcore_17.020_stage_targets_outer_bounds.md](../../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) (Subcore 17-B) | The 4-day and 30-day figures | One sentence in Phase 3 changes |
+| 5 | [subcore_16.020_stage_targets_outer_bounds.md](../../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) (Subcore 17-B) | The 4-day and 30-day figures | One sentence in Phase 3 changes |
 | 6 | [definitions/corpus_and_authority.md](../../definitions/corpus_and_authority.md#defi12-constitutional-constraint) | Constitutional Constraint, which binds at every size | One sentence near the top changes |
 
 The first two carry most of the guide.
 
 ### Signed off
 
-- **Core:** the [Preamble](../../core_00.000_preamble.md), [Chapter Two §16](../../core_02.040_stewardship_capacity_principles.md#16-consequential-stewardship-the-steward-role), [Chapter Four Part D](../../core_04.030_rights_part_d.md) (Articles XVII-A and XVII-B), [Chapter Five](../../core_05.000_charters.md), [Chapter Six](../../core_06.000_functional_independence_separation_of_duties.md), [Chapter Twenty-Two](../../core_22.000_amendment_ratification.md), and [Chapter Twenty-Four](../../core_24.000_incorporation.md).
+- **Core:** the [Preamble](../../core_00.000_preamble.md), [Chapter Two §16](../../core_02.040_stewardship_capacity_principles.md#16-consequential-stewardship-the-steward-role), [Chapter Four Part D](../../core_04.030_rights_part_d.md) (Articles XVII-A and XVII-B), [Chapter Five](../../core_05.000_charters.md), [Chapter Six](../../core_06.000_functional_independence_separation_of_duties.md), [Chapter Twenty-Two](../../core_21.000_amendment_ratification.md), and [Chapter Twenty-Four](../../core_23.000_incorporation.md).
 - **Definitions:** [accountability_and_redress.md](../../definitions/accountability_and_redress.md) (protected reporting).
 
 ### Implementation and support files
 
-The guide also uses [CS-20.305 §10.3](../../corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) for the log, the adoption kits, and the self-application screen.
+The guide also uses [CS-20.305 §10.3](../../corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) for the log, the adoption kits, and the self-application screen.
 
 ## First-reader trial
 

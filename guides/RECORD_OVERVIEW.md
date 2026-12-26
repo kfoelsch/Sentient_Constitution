@@ -69,7 +69,7 @@ The [System Certification Record](../subcore_08.060_system_alignment_certificati
 
 ### 3. Forum Case Records
 
-A [Forum Case Record](../core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) is the file a forum keeps for a dispute: claims, evidence, routing, temporary orders, certified questions, and final findings in that case. It documents supervision and review while the dispute is being handled.
+A [Forum Case Record](../core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) is the file a forum keeps for a dispute: claims, evidence, routing, temporary orders, certified questions, and final findings in that case. It documents supervision and review while the dispute is being handled.
 
 Its boundary is crucial. Filing a case, choosing a forum, making intake notes, issuing a temporary order, recording an unresolved allegation, discussing settlement, or applying a provisional routing label does **not** by itself create a Standing Record or change standing, role eligibility, trust status, recognition, or a final standing effect. A forum outcome can feed a Standing Record only through the applicable verified, bounded, traceable, and contestable route.
 
@@ -122,14 +122,14 @@ For Standing Records, the [custody and opening rules](../subcore_10.020_standing
 
 The official trail must let an affected party and an authorized reviewer reconstruct what was relied on, what changed, why it changed, who acted under what authority, and where a challenge goes. This includes material evidence links, handoffs, refusals, clocks, superseded versions, and corrections—not simply the latest result ([Chapter Six §9](../core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)).
 
-Correction and contest are not afterthoughts. A forum reviewing a Standing Record may confirm it, require correction, order a new version, limit or pause reliance, or route the underlying issue; the record remains a bounded matter rather than a general reputation trial ([Chapter Sixteen §5](../core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)). For integration, an outage does not permit silent overwrite: manual continuity preserves the applicable fields, evidence custody, review rights, time limits, and both audit trails when electronic operation returns ([Subcore 10-F §4](../subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continuity)).
+Correction and contest are not afterthoughts. A forum reviewing a Standing Record may confirm it, require correction, order a new version, limit or pause reliance, or route the underlying issue; the record remains a bounded matter rather than a general reputation trial ([Chapter Fifteen §5](../core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)). For integration, an outage does not permit silent overwrite: manual continuity preserves the applicable fields, evidence custody, review rights, time limits, and both audit trails when electronic operation returns ([Subcore 10-F §4](../subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continuity)).
 
 ## The Boundaries Worth Remembering
 
 - **Evidence, logs, and attestations are inputs, not automatically official records or valid determinations** ([Act Record](../definitions/governance_architecture.md#defa-s34-materially-binding-act-record)).
 - **An Act Record is an accountability trail, not a substitute for a process-specific record’s independent requirements** ([Chapter Six §9](../core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)).
 - **A system classification or data-types record is not the full certification file, a Standing Record, or an operator’s self-label** ([System Classification Record](../definitions/system_certification.md#defc-s83-system-classification-record)).
-- **A Forum Case Record is not a Standing Record and does not by itself create a standing effect** ([Chapter Sixteen §5](../core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)).
+- **A Forum Case Record is not a Standing Record and does not by itself create a standing effect** ([Chapter Fifteen §5](../core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)).
 - **Contribution and violation records remain separately auditable** ([Subcore 10-B §4](../subcore_10.020_standing_assessment.md#4-question-1--what-happened)).
 - **An integration record links its source records and states gated-pathway-specific effects; it does not silently reclassify or rewrite them** ([Subcore 10-F §4](../subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continuity)).
 - **No record route may be used to diminish the Rights Floor, evade challenge, or treat ordinary life as conditional on a standing file** ([silence is the default](../subcore_10.020_standing_assessment.md#42-silence-is-the-default); [Subcore 10-F](../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)).

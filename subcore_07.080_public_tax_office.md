@@ -5,8 +5,8 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-H**. It was added on 2026-12-06.
 >
-> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Tax Office*); [Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide) (*Sets tax policy*, *Adopts the budget*).
-> **Read with:** [Subcore 18-A Taxation](subcore_18.010_taxation.md#subcore-18-a-taxation), [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office), [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here), and [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
+> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Tax Office*); [Chapter Seventeen §3 What Assemblies Decide](core_17.000_assemblies.md#3-what-assemblies-decide) (*Sets tax policy*, *Adopts the budget*).
+> **Read with:** [Subcore 17-A Taxation](subcore_17.010_taxation.md#subcore-17-a-taxation), [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office), [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here), and [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
 > **Downstream:** adopted implementation text that sets the fiscal year, the published measure of trend output and of a recession, the first standby tax schedule, and the division of the debt ceiling among tiers.
 
 </details>
@@ -21,8 +21,8 @@ Subcore 7-H is the constitutional owner of **revenue administration**, **fiscal 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
-- Read with: [Subcore 18-A Taxation](subcore_18.010_taxation.md#subcore-18-a-taxation).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Read with: [Subcore 17-A Taxation](subcore_17.010_taxation.md#subcore-17-a-taxation).
 
 </details>
 
@@ -34,10 +34,10 @@ Subcore 7-H is the constitutional owner of **revenue administration**, **fiscal 
 
 **Role:** Where it sits:
 
-- **The revenue office:** it is the revenue office of [Subcore 18-A Taxation](subcore_18.010_taxation.md#subcore-18-a-taxation), and assesses and collects the taxes the assembly enacts. It works under:
-  - the separate seats of Subcore 18-A §7.5 (*Separate Seats*); and
-  - the taxpayer rights of Subcore 18-A §9 (*Taxpayer Rights*).
-- **Not the taxing power:** only an assembly sets taxes, by general rule under [Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide). The office applies rules and chooses no rate, base, or taxpayer.
+- **The revenue office:** it is the revenue office of [Subcore 17-A Taxation](subcore_17.010_taxation.md#subcore-17-a-taxation), and assesses and collects the taxes the assembly enacts. It works under:
+  - the separate seats of Subcore 17-A §7.5 (*Separate Seats*); and
+  - the taxpayer rights of Subcore 17-A §9 (*Taxpayer Rights*).
+- **Not the taxing power:** only an assembly sets taxes, by general rule under [Chapter Seventeen §3 What Assemblies Decide](core_17.000_assemblies.md#3-what-assemblies-decide). The office applies rules and chooses no rate, base, or taxpayer.
 - **Certifies, does not verify itself:** the office certifies fiscal figures, and the [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies those that carry a consequence.
 
 **Scope:** The office:
@@ -56,7 +56,7 @@ Subcore 7-H is the constitutional owner of **revenue administration**, **fiscal 
 
 - **Tax:** set any rate, base, tax break, or threshold, or who pays. It switches on only steps the assembly enacted, in the order enacted;
 - **Spend:** adopt or amend budgets, borrow, or choose spending; or
-- **Judge:** decide whether a violation took place, or decide tax appeals, which go to a forum under Subcore 18-A §7.5 (*Separate Seats*).
+- **Judge:** decide whether a violation took place, or decide tax appeals, which go to a forum under Subcore 17-A §7.5 (*Separate Seats*).
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
@@ -72,8 +72,8 @@ Subcore 7-H is the constitutional owner of **revenue administration**, **fiscal 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
-- Read with: [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Read with: [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) (2.040 §15.7).
 
 </details>
 
@@ -113,7 +113,7 @@ An assembly decides taxes and spending, and that does not change. Without an ind
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
 - Read with: [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
 
 </details>
@@ -127,7 +127,7 @@ The Public Tax Office is an Independent Body and meets [Chapter Seven §3 What M
 - **Competency gate:** the gate covers tax law, public finance, economic forecasting, and the rights of taxpayers.
 - **Named parties:** every firm that advises taxpayers on tax.
 - **No tax advice:** no decision-maker or senior staff member may advise taxpayers on tax, while serving or during the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
-- **No pay by results:** Subcore 18-A §5.1 *Never Allowed* (*Pay collectors by results*) applies to every decision-maker, staff member, contractor, and system of the office.
+- **No pay by results:** Subcore 17-A §5.1 *Never Allowed* (*Pay collectors by results*) applies to every decision-maker, staff member, contractor, and system of the office.
 
 <a id="4-revenue-administration"></a>
 ### 4. Revenue Administration
@@ -135,8 +135,8 @@ The Public Tax Office is an Independent Body and meets [Chapter Seven §3 What M
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 18-A Taxation](subcore_18.010_taxation.md#subcore-18-a-taxation).
-- Read with: [Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide).
+- Upstream: [Subcore 17-A Taxation](subcore_17.010_taxation.md#subcore-17-a-taxation).
+- Read with: [Chapter Seventeen §3 What Assemblies Decide](core_17.000_assemblies.md#3-what-assemblies-decide) (17.000 §3).
 
 </details>
 
@@ -144,17 +144,17 @@ The Public Tax Office is an Independent Body and meets [Chapter Seven §3 What M
 
 *In plain terms: the office collects the taxes the law sets, the same way for everyone, and keeps taxpayers' rights.*
 
-The office assesses and collects every tax an assembly enacts, under [Subcore 18-A Taxation](subcore_18.010_taxation.md#subcore-18-a-taxation):
+The office assesses and collects every tax an assembly enacts, under [Subcore 17-A Taxation](subcore_17.010_taxation.md#subcore-17-a-taxation):
 
 - **Applying the rules:**
-  - **By the rule only:** it applies the enacted rule as written, and publishes every ruling it gives one taxpayer under Subcore 18-A §5.1 *Never Allowed* (*Make secret deals*).
-  - **Even enforcement:** it enforces under Subcore 18-A §7 (*Enforcement*), including the graduated response and the limits on collection.
+  - **By the rule only:** it applies the enacted rule as written, and publishes every ruling it gives one taxpayer under Subcore 17-A §5.1 *Never Allowed* (*Make secret deals*).
+  - **Even enforcement:** it enforces under Subcore 17-A §7 (*Enforcement*), including the graduated response and the limits on collection.
   - **Same for all:** it may not use collection, audit, or forecasts to favor or pursue any sentient, party, or viewpoint.
 - **Serving taxpayers:**
-  - **Taxpayer rights:** it publishes and keeps the rights of Subcore 18-A §9 (*Taxpayer Rights*). The taxpayer advocate stays independent of the office, and appeals go to a forum.
-  - **Proportion:** it obtains only the taxpayer information a tax rule requires, and keeps it under Subcore 18-A §9 (*To privacy*) and [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy).
-  - **Ease of use:** it meets the duties of Subcore 18-A §6 (*Ease of Use*).
-  - **Every tier:** where more than one tier taxes the same base, it collects for each through one channel where feasible, under Subcore 18-A §8 (*Coordinated tiers*), and passes each tier its share of the revenue.
+  - **Taxpayer rights:** it publishes and keeps the rights of Subcore 17-A §9 (*Taxpayer Rights*). The taxpayer advocate stays independent of the office, and appeals go to a forum.
+  - **Proportion:** it obtains only the taxpayer information a tax rule requires, and keeps it under Subcore 17-A §9 (*To privacy*) and [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy).
+  - **Ease of use:** it meets the duties of Subcore 17-A §6 (*Ease of Use*).
+  - **Every tier:** where more than one tier taxes the same base, it collects for each through one channel where feasible, under Subcore 17-A §8 (*Coordinated tiers*), and passes each tier its share of the revenue.
 
 <a id="5-forecasts-and-certified-figures"></a>
 ### 5. Forecasts and Certified Figures
@@ -162,7 +162,7 @@ The office assesses and collects every tax an assembly enacts, under [Subcore 18
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
 - Read with: [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies).
 
 </details>
@@ -175,7 +175,7 @@ The office publishes these, each with its method and how sure it is:
 
 - **Revenue forecast:** before each budget is adopted, a forecast of revenue under the rules in force and under the draft budget.
 - **Debt path:** the forecast path of public debt against output, and of the cyclically adjusted balance, over at least the next budget and the medium term.
-- **Costing:** on request of any member of the assembly, the expected revenue of a draft tax rule under Subcore 18-A §8 (*Statements with the draft*).
+- **Costing:** on request of any member of the assembly, the expected revenue of a draft tax rule under Subcore 17-A §8 (*Statements with the draft*).
 - **Certified figures:** at the close of each fiscal year, the certified figures of §7.2 (*How debt is measured*): public debt, trend output, and the cyclically adjusted balance.
 
 **Verification:** every certified figure that carries a consequence under this file is verified by the Public Audit Office under [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies) before the consequence follows. A figure the Public Audit Office cannot verify is read as [Subcore 7-G §6 Figures It Cannot Verify](subcore_07.070_public_audit_office.md#6-figures-it-cannot-verify) provides: debt that cannot be verified is not treated as below the ceiling.
@@ -187,7 +187,7 @@ The office publishes these, each with its method and how sure it is:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*).
-- Read with: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Read with: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
 
 </details>
 
@@ -201,12 +201,12 @@ The office pays revenue into the governing authority's accounts under the enacte
 2. **Protected floors:** the protected funding floors of Independent Bodies, and the scheduled contributions and refills of their reserves, under [Chapter Seven §4 Protected Funding](core_07.000_independent_bodies.md#4-protected-funding), and the funding of forums.
 3. **Emergency capacity:** these three commitments:
    - the surge funding that [Chapter Seven §5 Emergency Capacity and Surge](core_07.000_independent_bodies.md#5-emergency-capacity-and-surge) calls for once a body's reserve is at its minimum;
-   - the reserves of [Chapter Seventeen §7 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), including the funding a spent reserve calls for (*Reserve spent*); and
-   - the scheduled contributions to and refills of each tier's emergency response reserve under [Chapter Eighteen §8.6 Unlocking Reserve Funding](core_18.000_assemblies.md#86-unlocking-reserve-funding).
+   - the reserves of [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), including the funding a spent reserve calls for (*Reserve spent*); and
+   - the scheduled contributions to and refills of each tier's emergency response reserve under [Chapter Seventeen §8.6 Unlocking Reserve Funding](core_17.000_assemblies.md#86-unlocking-reserve-funding).
 4. **Debt service:** interest and repayment due on public debt.
 5. **Everything else,** reduced in equal proportion unless the assembly enacts another order.
 
-**Shortfall reported:** the office publishes each shortfall, the lines reduced, and by how much. The governing authority must cover a shortfall in the first three lines within the Tier A outer bound of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), and a failure is a missed window under Chapter Two §15.7 (*Missed Windows Escalate*).
+**Shortfall reported:** the office publishes each shortfall, the lines reduced, and by how much. The governing authority must cover a shortfall in the first three lines within the Tier A outer bound of [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), and a failure is a missed window under Chapter Two §15.7 (*Missed Windows Escalate*).
 
 <a id="61-raising-the-money"></a>
 #### 6.1 Raising the Money
@@ -216,7 +216,7 @@ The office pays revenue into the governing authority's accounts under the enacte
 Where a shortfall in the protected floors or reserve contributions of line 2 is not covered by measures the assembly enacts within the Tier A outer bound, the office acts without discretion:
 
 - **Steps switch on:** it switches on steps of the standby tax schedule of §7.4 (*The Standby Tax Schedule*), lowest-numbered first, enough to cover the shortfall and to refill, on the published schedule, what the bodies' reserves paid in the meantime. This applies whether or not public debt has passed the ceiling of §7.1 (*The Ceiling*).
-- **Notice:** the steps take effect when the tax notice period of Subcore 18-A §8 (*Notice before effect*) ends. The bodies' reserves keep their floors paid until then, under [Chapter Seven §4.3 Shortfalls](core_07.000_independent_bodies.md#43-shortfalls).
+- **Notice:** the steps take effect when the tax notice period of Subcore 17-A §8 (*Notice before effect*) ends. The bodies' reserves keep their floors paid until then, under [Chapter Seven §4.3 Shortfalls](core_07.000_independent_bodies.md#43-shortfalls).
 - **In an emergency or recession:** while the brake is paused under §8 (*Pause in an Emergency or Recession*), the governing authority covers the shortfall by borrowing within the ceiling instead, and steps switch on only if it does not.
 - **No more than needed:** the office collects for a body's reserves no more than its published schedule calls for, and nothing for a reserve already at its target under [Chapter Seven §4.2 The Reserve](core_07.000_independent_bodies.md#42-the-reserve). Steps switched on under this subsection raise no more than the shortfall and the refills.
 - **Replaced or ended:** steps switched on under this subsection switch off, highest-numbered first, when the assembly enacts measures that the office certifies cover the same amount, or when the shortfall and the refills are fully paid.
@@ -227,8 +227,8 @@ Where a shortfall in the protected floors or reserve contributions of line 2 is 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
-- Read with: [Subcore 18-A Taxation](subcore_18.010_taxation.md#subcore-18-a-taxation).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Read with: [Subcore 17-A Taxation](subcore_17.010_taxation.md#subcore-17-a-taxation).
 
 </details>
 
@@ -264,22 +264,22 @@ The office publishes an **early warning** when both of these hold:
 
 The warning names the year in which debt is forecast to pass the ceiling, the standby steps that would switch on, and how large a measure would avoid them. With it:
 
-- **Notice to taxpayers:** the office serves on taxpayers, in public and widely, the tax notice of Subcore 18-A §8 (*Notice before effect*) for those steps. The notice names each step, who it would fall on, and the forecast date, and states that the steps take effect when debt passes the ceiling unless the assembly acts first.
+- **Notice to taxpayers:** the office serves on taxpayers, in public and widely, the tax notice of Subcore 17-A §8 (*Notice before effect*) for those steps. The notice names each step, who it would fall on, and the forecast date, and states that the steps take effect when debt passes the ceiling unless the assembly acts first.
 - **Kept current:** the office renews the notice at each forecast update, and withdraws it once the forecast no longer shows debt passing the ceiling.
 - **The assembly answers:** each assembly that borrows answers the warning in public before it adopts its next budget.
 
 <a id="74-the-standby-tax-schedule"></a>
 #### 7.4 The Standby Tax Schedule
 
-Every assembly that sets taxes keeps a **standby tax schedule** enacted at all times. It is a general rule, adopted, published, and challengeable like any tax rule under Subcore 18-A §8 (*Making and Changing Tax Rules*), that sets out tax increases in numbered steps, to take effect only as this section and §6.1 (*Raising the Money*) provide. It must meet these terms:
+Every assembly that sets taxes keeps a **standby tax schedule** enacted at all times. It is a general rule, adopted, published, and challengeable like any tax rule under Subcore 17-A §8 (*Making and Changing Tax Rules*), that sets out tax increases in numbered steps, to take effect only as this section and §6.1 (*Raising the Money*) provide. It must meet these terms:
 
 - **Who pays:**
-  - **Most able to pay:** each step raises revenue only from sources in the first four groups of Subcore 18-A §4.1 (*Revenue Priorities*), drawn in that order as far as practicable.
+  - **Most able to pay:** each step raises revenue only from sources in the first four groups of Subcore 17-A §4.1 (*Revenue Priorities*), drawn in that order as far as practicable.
       - **The fourth group:** an increase in the fourth group falls only on income or spending above a published threshold, set so that sentients with lower incomes pay no more.
       - **The last group:** no step uses a source in the last group.
-  - **No one pushed below survival:** no step may leave a sentient below the [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) floor, and the offset of Subcore 18-A §4.3 (*Taxes on Harm*) applies to every harm tax raised.
+  - **No one pushed below survival:** no step may leave a sentient below the [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) floor, and the offset of Subcore 17-A §4.3 (*Taxes on Harm*) applies to every harm tax raised.
 - **Rules every step meets:**
-  - **Every test met:** each step passes the tests of Subcore 18-A §3 (*Tests Every Tax Must Pass*) and uses no design barred by Subcore 18-A §5 (*Barred Tax Policies*).
+  - **Every test met:** each step passes the tests of Subcore 17-A §3 (*Tests Every Tax Must Pass*) and uses no design barred by Subcore 17-A §5 (*Barred Tax Policies*).
 - **Always ready:**
   - **Enough steps:** the schedule as a whole must be able to bring the cyclically adjusted balance into surplus from any deficit the office has forecast in the last five fiscal years.
   - **Never none:** an adopter's implementation text includes a first standby schedule from incorporation. An assembly may replace its schedule, but never leave itself without one.
@@ -291,9 +291,9 @@ The office applies the schedule as written, without discretion:
 
 - **On at once:** when certified public debt passes the ceiling, the office publishes a **ceiling notice** and, with it, switches on the steps needed to bring the forecast cyclically adjusted balance into surplus, lowest-numbered first. No window for the assembly comes first.
     - **With early notice:** where the early warning served notice of those steps at least a full tax notice period before, they take effect on the day of the ceiling notice.
-    - **Without it:** otherwise they take effect when the tax notice period of Subcore 18-A §8 (*Notice before effect*) ends, counted from the first notice of them.
+    - **Without it:** otherwise they take effect when the tax notice period of Subcore 17-A §8 (*Notice before effect*) ends, counted from the first notice of them.
 - **More if needed:** at each later certification, if debt is still above the ceiling and the forecast balance is still in deficit, the office switches on the next step.
-- **Replaced by the assembly:** at any time, the assembly may enact measures of its own, by spending, by taxes it enacts under [Subcore 18-A Taxation](subcore_18.010_taxation.md#subcore-18-a-taxation), or both.
+- **Replaced by the assembly:** at any time, the assembly may enact measures of its own, by spending, by taxes it enacts under [Subcore 17-A Taxation](subcore_17.010_taxation.md#subcore-17-a-taxation), or both.
     - **When steps switch off:** where the office certifies, and the Public Audit Office verifies, that they improve the cyclically adjusted balance by at least as much as switched-on steps, those steps switch off, highest-numbered first, when the measures take effect.
 - **Off:** the steps still on switch off only once both of these are certified:
     - **Debt down:** public debt is back below four fifths of the ceiling, which is twenty percent of trend output under the ceiling of §7.1 (*The Ceiling*); and
@@ -316,7 +316,7 @@ To meet the ceiling or the surplus, no assembly, executive, or office may:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies) (18.000 §8).
+- Upstream: [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies) (17.000 §8).
 - Read with: [Subcore 7-C §6.3 Recession Test](subcore_07.030_public_stewardship_office.md#63-recession-test).
 
 </details>
@@ -327,12 +327,12 @@ To meet the ceiling or the surplus, no assembly, executive, or office may:
 
 The fiscal brake of §7 (*The Debt Ceiling and the Fiscal Brake*) pauses, and no step switches on, while either of these holds:
 
-- **Declared emergency:** an emergency declared under [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies), for as long as it lasts under that section; or
+- **Declared emergency:** an emergency declared under [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies), for as long as it lasts under that section; or
 - **Recession:** the economy is in recession under the **recession test** that the Public Stewardship Office sets under [Subcore 7-C §6.3 Recession Test](subcore_07.030_public_stewardship_office.md#63-recession-test). The test looks at how the median sentient is faring, not at output alone, and gains at the top count only after the rest of the population. This office certifies whether it is met, and the Public Audit Office verifies it.
 
 During a pause:
 
-- **Reserve before borrowing:** in a declared emergency, the costs of the response are paid first from the emergency response reserve under [Chapter Eighteen §8.6 Unlocking Reserve Funding](core_18.000_assemblies.md#86-unlocking-reserve-funding), and borrowing covers what is left.
+- **Reserve before borrowing:** in a declared emergency, the costs of the response are paid first from the emergency response reserve under [Chapter Seventeen §8.6 Unlocking Reserve Funding](core_17.000_assemblies.md#86-unlocking-reserve-funding), and borrowing covers what is left.
 - **Borrowing published:** the office publishes the debt taken on during the pause and its purpose.
 - **Path back:** at the first certification after the pause ends, if debt is still above the ceiling, the steps switch on under §7.5 (*Switching On and Off*), unless the assembly has already enacted measures that replace them.
 - **Floors still first:** the order of §6 (*Protected Commitments Paid First*) still applies.
@@ -343,8 +343,8 @@ During a pause:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
-- Read with: [Chapter Eighteen §10 Members' Pay](core_18.000_assemblies.md#10-members-pay).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Read with: [Chapter Seventeen §10 Members' Pay](core_17.000_assemblies.md#10-members-pay) (17.000 §10).
 
 </details>
 
@@ -359,7 +359,7 @@ The office works with the other bodies as follows:
 - **The Public Policy Office:** the office's costings are available to [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do) evaluations of tax rules.
 - **The Public Infrastructure Office:** coordinates reserve accounting, debt-ceiling headroom, and recession-pause borrowing limits with [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office).
 - **The Public Ecology Office:** routes the dedicated harm-tax share into the Countercyclical Ecology Reserve and coordinates recession-pause borrowing headroom with [Subcore 7-Q Public Ecology Office](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office).
-- **Assemblies and governing authorities:** the office pays assembly members' pay, including the bond part, under [Chapter Eighteen §10 Members' Pay](core_18.000_assemblies.md#10-members-pay). It answers an assembly's questions on revenue, forecasts, and the brake, and takes no direction from them on any of those.
+- **Assemblies and governing authorities:** the office pays assembly members' pay, including the bond part, under [Chapter Seventeen §10 Members' Pay](core_17.000_assemblies.md#10-members-pay). It answers an assembly's questions on revenue, forecasts, and the brake, and takes no direction from them on any of those.
 
 <a id="10-records-audit-and-challenge"></a>
 ### 10. Records, Audit, and Challenge
@@ -367,7 +367,7 @@ The office works with the other bodies as follows:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
 - Read with: [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
 
 </details>
@@ -380,11 +380,11 @@ These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
 - *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
-- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+- the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
 
-- **Public trail:** its forecasting and certification methods, published before it uses them, and each forecast and certified figure, early warning, ceiling notice, step switched on or off, shortfall and the lines reduced, and pause, subject to Subcore 18-A §9 (*To privacy*).
+- **Public trail:** its forecasting and certification methods, published before it uses them, and each forecast and certified figure, early warning, ceiling notice, step switched on or off, shortfall and the lines reduced, and pause, subject to Subcore 17-A §9 (*To privacy*).
 - **Yearly report:** revenue collected, the cost of collection and of complying, and the state of the brake.
 - **Audit:** its certified figures are also verified by the Public Audit Office.
 - **Challenge:** an assembly, a governing authority, a taxpayer, or any sentient affected by a certified figure, an early warning, a ceiling notice, or a step switched on may challenge it. A step stays in effect during the challenge unless the forum orders otherwise.

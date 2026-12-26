@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">संदर्भ</span></strong></summary>
 
-- [§19.1.2](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) · [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries)
+- [§19.1.2](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) · [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [19-E §3](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries)
 </details>
 
 <br>
@@ -31,4 +31,4 @@
 - संस्थांनी भौतिक हितानुसार सेवोत्तर नियम प्रकाशित करावेत. हाताळलेल्या प्रकरणाशी संबंधित भूमिका वा लाभ प्रतीक्षाकाळ किंवा प्रकाशित स्वतंत्र मंजुरीपूर्वी निषिद्ध.
 - सामान्य काळ शेवटच्या सहभागापासून पाच वर्षे. अधिक शक्य, कमी केवळ कमी हितासाठी प्रकाशित कारणांनी. सार्वजनिक प्राथमिक भूमिका सोडल्यानंतर C किंवा उच्च खाजगी संस्थेतील सवेतन वा अवैतनिक प्राथमिक भूमिका पाच वर्षे घेऊ नये, प्रकरण हाताळले नसले तरी. मोठा काळ लागू आणि दुसरा कमी होत नाही. [2 §17.9](core_02.050_governance_incentive_application.md#179-private-primary-roles)
 
-18 §10.2 नुसार सभासदांच्या वेतनातील अनिवार्य सार्वजनिक रोखे सार्वजनिक वित्तात संघर्ष नाहीत. इतर सरकारी कर्जधारणा या उपलेखाखाली येते. [18 §10.2](core_18.000_assemblies.md#102-the-bond-part)
+18 §10.2 नुसार सभासदांच्या वेतनातील अनिवार्य सार्वजनिक रोखे सार्वजनिक वित्तात संघर्ष नाहीत. इतर सरकारी कर्जधारणा या उपलेखाखाली येते. [18 §10.2](core_16.000_assemblies.md#102-the-bond-part)

@@ -47,7 +47,7 @@ Bu Madde, toplanma, muhalefet ve barışçıl protesto tabanlarını ve bunları
 Hak, Kamusal ve Paylaşılan Alanlar uyarınca kamusal ve ortak, açık ve bağımlılık yaratan, özel ve kapalı alanlarda kullanılır. [Kamusal ve Paylaşılan Alanlar](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces)
 
 <a id="xi-d-dissent-and-peaceful-protest"></a>**Muhalefet ve barışçıl protesto tabanı:** Tüm algılayanlar, tek başına veya birlikte; fiziksel, dijital ve ağ bağlantılı alanlarda ve ortak hesaplama ve çalışma ortamlarında muhalefet etme ve barışçıl protesto hakkına sahiptir. **Özgürlük (Sınırlı Özerklik)** [İkinci Bölüm §7.3](core_02.000_values_principles.md#73-dissent-and-peaceful-protest)
-  - <a id="xi-d-what-dissent-includes"></a>Muhalefet; kurum, otorite, işletici veya yöneticiye, politika, karar, sistem veya forum kararına ya da anayasanın kendisine karşı çıkmayı, eleştirmeyi, örgütlenmeyi ve değişim için kampanya yürütmeyi kapsar. Bölüm Yirmi İki uyarınca değişiklik savunusu da dahildir.
+  - <a id="xi-d-what-dissent-includes"></a>Muhalefet; kurum, otorite, işletici veya yöneticiye, politika, karar, sistem veya forum kararına ya da anayasanın kendisine karşı çıkmayı, eleştirmeyi, örgütlenmeyi ve değişim için kampanya yürütmeyi kapsar. Bölüm Yirmi bir uyarınca değişiklik savunusu da dahildir.
   - <a id="xi-d-what-peaceful-protest-includes"></a>Barışçıl protesto şunları içerir:
     - gösteriler, yürüyüşler, nöbetler ve oturma eylemleri;
     - dilekçeler ve açık mektuplar;

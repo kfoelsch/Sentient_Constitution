@@ -2,86 +2,86 @@
   "_comment": "NAV-IMPL-WIDGET-01. Each unit is a core section or Article and the implementation files that own its detail, listed in the order the widget shows them (file order). Two or more owners: a collapsed Implementation widget. One owner: an inline 'Implementation:' line. tools/implementation_widget_audit.py reads this file. Owners are keyed by ID here; readers see titles. 'why' is only for an owner whose Core home is a different chapter than the unit's file.",
   "units": [
     {
-      "file": "core_16.000_forum.md",
+      "file": "core_15.000_forum.md",
       "heading": "3. Forum Family Supervision and Standards",
       "owners": [
-        "CF-16.405",
-        "CF-16.415"
+        "CF-15.405",
+        "CF-15.415"
       ]
     },
     {
-      "file": "core_16.000_forum.md",
+      "file": "core_15.000_forum.md",
       "heading": "4. Default Venue and Primary Stakes",
       "owners": [
-        "CF-16.415",
-        "CF-16.445"
+        "CF-15.415",
+        "CF-15.445"
       ]
     },
     {
-      "file": "core_16.000_forum.md",
+      "file": "core_15.000_forum.md",
       "heading": "5. Forum Cases: Intakes, Seats, Records, and Contests",
       "owners": [
-        "CF-16.415",
-        "CF-16.425"
+        "CF-15.415",
+        "CF-15.425"
       ]
     },
     {
-      "file": "core_16.000_forum.md",
+      "file": "core_15.000_forum.md",
       "heading": "6. Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture",
       "owners": [
-        "CF-16.415",
-        "CF-16.425",
-        "CF-16.450",
-        "CF-16.455"
+        "CF-15.415",
+        "CF-15.425",
+        "CF-15.450",
+        "CF-15.455"
       ]
     },
     {
-      "file": "core_17.000_forum_families_escalation_timeliness_support.md",
+      "file": "core_16.000_forum_families_escalation_timeliness_support.md",
       "heading": "3. Forum Family Definitions — Accountability through Adjudication",
       "owners": [
-        "CF-16.405",
-        "CF-16.410",
-        "CF-16.440",
-        "CF-16.465"
+        "CF-15.405",
+        "CF-15.410",
+        "CF-15.440",
+        "CF-15.465"
       ],
-      "why": "The forum companion files keep Core home 22 for both forum chapters, Twenty-Two and Twenty-Three."
+      "why": "The forum companion files keep Core home 21 for both forum chapters, Twenty-Two and Twenty-Three."
     },
     {
-      "file": "core_17.000_forum_families_escalation_timeliness_support.md",
+      "file": "core_16.000_forum_families_escalation_timeliness_support.md",
       "heading": "4. Escalation and Questions for Ruling",
       "owners": [
-        "CF-16.415",
-        "CF-16.420",
-        "CF-16.475"
+        "CF-15.415",
+        "CF-15.420",
+        "CF-15.475"
       ],
-      "why": "The forum companion files keep Core home 22 for both forum chapters, Twenty-Two and Twenty-Three."
+      "why": "The forum companion files keep Core home 21 for both forum chapters, Twenty-Two and Twenty-Three."
     },
     {
-      "file": "core_17.000_forum_families_escalation_timeliness_support.md",
+      "file": "core_16.000_forum_families_escalation_timeliness_support.md",
       "heading": "5. Timely Resolution, Materiality Tiers, and Anti-Delay Discipline",
       "owners": [
-        "CF-16.445 §5"
+        "CF-15.445 §5"
       ],
-      "why": "The forum companion files keep Core home 22 for both forum chapters, Twenty-Two and Twenty-Three."
+      "why": "The forum companion files keep Core home 21 for both forum chapters, Twenty-Two and Twenty-Three."
     },
     {
-      "file": "core_17.000_forum_families_escalation_timeliness_support.md",
+      "file": "core_16.000_forum_families_escalation_timeliness_support.md",
       "heading": "6. Emergency Measures and Continuation Burden",
       "owners": [
-        "CF-16.450",
-        "CF-16.460"
+        "CF-15.450",
+        "CF-15.460"
       ],
-      "why": "The forum companion files keep Core home 22 for both forum chapters, Twenty-Two and Twenty-Three."
+      "why": "The forum companion files keep Core home 21 for both forum chapters, Twenty-Two and Twenty-Three."
     },
     {
-      "file": "core_17.000_forum_families_escalation_timeliness_support.md",
+      "file": "core_16.000_forum_families_escalation_timeliness_support.md",
       "heading": "8. Forum Support Before, during, and After Review — Oversight Architecture",
       "owners": [
-        "CF-16.430",
-        "CF-16.435",
-        "CF-16.470"
+        "CF-15.430",
+        "CF-15.435",
+        "CF-15.470"
       ],
-      "why": "The forum companion files keep Core home 22 for both forum chapters, Twenty-Two and Twenty-Three."
+      "why": "The forum companion files keep Core home 21 for both forum chapters, Twenty-Two and Twenty-Three."
     },
     {
       "file": "core_04.010_rights_part_b.md",
@@ -118,9 +118,9 @@
       "heading": "19.5.4 Proportionate Controls and Implementation Custody",
       "owners": [
         "CS-8.305",
-        "CS-20.305",
+        "CS-19.305",
         "CI-6.210",
-        "CI-16.205"
+        "CI-15.205"
       ],
       "why": "Chapter Two states principles and keeps no implementation file of its own; these files carry out its gambling and contingent-settlement custody."
     },
@@ -157,7 +157,7 @@
       ]
     },
     {
-      "file": "core_20.000_governance.md",
+      "file": "core_19.000_governance.md",
       "heading": "3.1.2 Sortition Integrity and Anti-Capture Use",
       "owners": [
         "CI-6.210"
@@ -168,7 +168,7 @@
       "file": "subcore_13.010_cross_adopter_checks_remedy_durability.md",
       "heading": "4. Remedy-System Durability and Parity",
       "owners": [
-        "CI-19.210"
+        "CI-18.210"
       ],
       "why": "Subcore files have no Core home of their own; the owner carries out this unit's detail."
     },
@@ -184,8 +184,8 @@
       "file": "core_02.040_stewardship_capacity_principles.md",
       "heading": "15. Stewardship in Depth",
       "owners": [
-        "CF-16.405",
-        "CF-16.415"
+        "CF-15.405",
+        "CF-15.415"
       ],
       "why": "How the forums that take unresolved disputes run is set out in the forum companion files."
     },
@@ -193,19 +193,19 @@
       "file": "core_02.040_stewardship_capacity_principles.md",
       "heading": "16.6 Portable Competence",
       "owners": [
-        "CI-20.205 §1",
-        "CJS-24.110 §4",
-        "CS-20.305 §10"
+        "CI-19.205 §1",
+        "CJS-23.110 §4",
+        "CS-19.305 §10"
       ],
-      "why": "Staffing minimums, backup depth, and succession mechanics are carried out with Chapter Twenty's appointment and stewardship files and the joint staffing interlock."
+      "why": "Staffing minimums, backup depth, and succession mechanics are carried out with Chapter Nineteen's appointment and stewardship files and the joint staffing interlock."
     },
     {
       "file": "core_02.050_governance_incentive_application.md",
       "heading": "19.1.4 Role-Depth and Material-Responsibility Pathways",
       "owners": [
-        "CS-20.305"
+        "CS-19.305"
       ],
-      "why": "Critical system stewardship is carried out in Chapter Twenty's systems file."
+      "why": "Critical system stewardship is carried out in Chapter Nineteen's systems file."
     },
     {
       "file": "core_04.000_rights_part_a.md",
@@ -260,15 +260,15 @@
       "file": "core_13.000_final_effect_restoration_enforcement.md",
       "heading": "5. Enforcement Realism and Remedy Systems",
       "owners": [
-        "CI-19.210"
+        "CI-18.210"
       ],
-      "why": "Remedy systems are carried out in Chapter Nineteen's institutional redress file."
+      "why": "Remedy systems are carried out in Chapter Eighteen's institutional redress file."
     },
     {
-      "file": "core_16.000_forum.md",
+      "file": "core_15.000_forum.md",
       "heading": "5.7 Keeping Forum Case Records",
       "owners": [
-        "CF-16.465"
+        "CF-15.465"
       ]
     },
     {
@@ -346,20 +346,20 @@
       ]
     },
     {
-      "file": "core_17.000_forum_families_escalation_timeliness_support.md",
+      "file": "core_16.000_forum_families_escalation_timeliness_support.md",
       "heading": "3.4 Environment Forums",
       "owners": [
-        "CF-16.415"
+        "CF-15.415"
       ],
-      "why": "The forum companion files keep Core home 22 for both forum chapters, Twenty-Two and Twenty-Three."
+      "why": "The forum companion files keep Core home 21 for both forum chapters, Twenty-Two and Twenty-Three."
     },
     {
-      "file": "core_19.000_enforcement.md",
+      "file": "core_18.000_enforcement.md",
       "heading": "4. Who Carries Out Binding Orders",
       "owners": [
         "CI-12.210",
-        "CI-19.205",
-        "CI-19.210"
+        "CI-18.205",
+        "CI-18.210"
       ],
       "why": "Consequence orders against a Chartered Party are set in Chapter Twelve and Subcore 12-C; the institution's own duties while an order is carried out stay in the institutions file with Core home 12."
     },
@@ -422,10 +422,10 @@
       "heading": "Article XIV-C: Internal Roles, Accountability, and Due-Process Requirements",
       "owners": [
         "CI-4.205",
-        "CI-16.205",
-        "CI-20.205"
+        "CI-15.205",
+        "CI-19.205"
       ],
-      "why": "Due-process procedure (Chapter Sixteen) and role, appointment, and accountability-chain rules (Chapter Twenty) carry out these floors."
+      "why": "Due-process procedure (Chapter Fifteen) and role, appointment, and accountability-chain rules (Chapter Nineteen) carry out these floors."
     },
     {
       "file": "subcore_04.060_integrity_triggers_enforcement.md",
@@ -443,8 +443,8 @@
         "CI-6.210",
         "CI-6.215",
         "CI-6.205",
-        "CI-16.205",
-        "CI-16.210",
+        "CI-15.205",
+        "CI-15.210",
         "CI-12.210",
         "CJS-3.110 §6"
       ],
@@ -456,8 +456,8 @@
       "owners": [
         "CI-6.210",
         "CJS-3.110 §6",
-        "CF-16.410",
-        "CF-16.425"
+        "CF-15.410",
+        "CF-15.425"
       ],
       "why": "Conflict integrity (Chapter Six), integrity assurance (the joint implementation corpus), and forum panel integrity (the forum files) carry out these boundaries."
     },
@@ -466,18 +466,18 @@
       "heading": "Article XXXI: Constitutional Interpretation, Review, and Anti-Capture Safeguards",
       "owners": [
         "CI-6.210",
-        "CI-20.205"
+        "CI-19.205"
       ],
-      "why": "Conflict integrity (Chapter Six) and appointment, rotation, and removal (Chapter Twenty) carry out the composition and conflict controls."
+      "why": "Conflict integrity (Chapter Six) and appointment, rotation, and removal (Chapter Nineteen) carry out the composition and conflict controls."
     },
     {
       "file": "core_04.060_rights_part_g.md",
       "heading": "Article XXXI-C: Constitutional Forum Independence and External Review",
       "owners": [
         "CI-6.210",
-        "CI-20.205"
+        "CI-19.205"
       ],
-      "why": "Conflict integrity (Chapter Six) and appointment, rotation, and removal (Chapter Twenty) carry out the composition and conflict controls."
+      "why": "Conflict integrity (Chapter Six) and appointment, rotation, and removal (Chapter Nineteen) carry out the composition and conflict controls."
     },
     {
       "file": "subcore_09.020_institutional_alignment_certification_evaluation.md",
@@ -486,12 +486,12 @@
         "CI-4.205",
         "CI-4.215",
         "CI-6.210",
-        "CI-19.210"
+        "CI-18.210"
       ],
       "why": "Subcore files have no Core home of their own; these institutions files own the institutional duties the evaluations test."
     },
     {
-      "file": "subcore_20.060_binding_collective_choice.md",
+      "file": "subcore_19.060_binding_collective_choice.md",
       "heading": "5. Charter Pointer Rule",
       "owners": [
         "CI-4.205 §1",
@@ -573,9 +573,9 @@
       "file": "core_04.050_rights_part_f.md",
       "heading": "Article XXX-C: Timely Resolution and Anti-Delay Floor",
       "owners": [
-        "CF-16.445 §5"
+        "CF-15.445 §5"
       ],
-      "why": "The metrics that track the tier windows live in Chapter Sixteen's forum performance file."
+      "why": "The metrics that track the tier windows live in Chapter Fifteen's forum performance file."
     },
     {
       "file": "core_04.060_rights_part_g.md",
@@ -621,7 +621,7 @@
       "file": "definitions/apex_timeliness_leg.md",
       "heading": "Def.T^ Timeliness: Head Definition",
       "owners": [
-        "CF-16.445"
+        "CF-15.445"
       ],
       "why": "Subcore files have no Core home of their own; the forum corpus sets the performance, backlog, and publication-timeliness requirements that put this leg into practice."
     },
@@ -629,7 +629,7 @@
       "file": "definitions/markets_incentives_innovation.md",
       "heading": "Def.I-S1.1 Incentive Alignment",
       "owners": [
-        "CS-20.305",
+        "CS-19.305",
         "CI-4.215"
       ],
       "why": "The systems and institutions corpora set the operational expectations for incentive-scaled governance and institutional incentive integrity that put this definition into practice."
@@ -723,7 +723,7 @@
       "heading": "3. Seat Placement and Functional Separation",
       "owners": [
         "CI-6.205",
-        "CI-20.205"
+        "CI-19.205"
       ],
       "why": "Subcore files have no Core home of their own; each institution's published lane map, its authority custody and delegation controls, and the seat catalog are carried out in the institutions implementation files."
     },
@@ -731,7 +731,7 @@
       "file": "subcore_06.010_constitutional_lanes.md",
       "heading": "4. Composition of Delegated Binding Bodies",
       "owners": [
-        "CJS-24.110",
+        "CJS-23.110",
         "CI-8.210"
       ],
       "why": "Subcore files have no Core home of their own; routing of the composition rule to institutions and forums, and institutional attachment detail, are carried out in the joint-structure interlocks file and the institutions classification file."
@@ -772,7 +772,7 @@
       "file": "subcore_07.120_public_remedy_and_restoration_office.md",
       "heading": "1. Purpose, Role, and Scope",
       "owners": [
-        "CI-19.210"
+        "CI-18.210"
       ],
       "why": "Subcore files have no Core home of their own; institutions' remedy systems and redress capacity are carried out in the institutions implementation file."
     },
@@ -780,7 +780,7 @@
       "file": "subcore_07.120_public_remedy_and_restoration_office.md",
       "heading": "6. Remedy-Parity Reporting, Backlog Tracking, and Anti-Monopoly Coordination",
       "owners": [
-        "CF-16.445"
+        "CF-15.445"
       ],
       "why": "Subcore files have no Core home of their own; the reporting schedule and backlog publication that parity tripwires follow are set in the forum performance file."
     },

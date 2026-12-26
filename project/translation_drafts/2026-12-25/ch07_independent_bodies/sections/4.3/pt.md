@@ -11,7 +11,7 @@ Se faltar dinheiro para o piso, o pagador o obtém antes que a reserva suporte a
 
 1. **Publicada:** o pagador publica a insuficiência e a causa.
 2. **Ponte:** a reserva paga imediatamente o piso para que o trabalho continue enquanto se obtém dinheiro.
-3. **Arrecadado:** a autoridade cobre a falta e repõe o pago pela reserva dentro do limite externo da Faixa A de [Capítulo Dezessete §5 Resolução oportuna, faixas de materialidade e disciplina contra atraso](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). Se a assembleia não agir a tempo, o Escritório Público de Tributos ativa medidas fiscais de contingência segundo [Subnúcleo 7-H §6.1 Arrecadação](subcore_07.080_public_tax_office.md#61-raising-the-money).
+3. **Arrecadado:** a autoridade cobre a falta e repõe o pago pela reserva dentro do limite externo da Faixa A de [Capítulo Dezesseis §5 Resolução oportuna, faixas de materialidade e disciplina contra atraso](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). Se a assembleia não agir a tempo, o Escritório Público de Tributos ativa medidas fiscais de contingência segundo [Subnúcleo 7-H §6.1 Arrecadação](subcore_07.080_public_tax_office.md#61-raising-the-money).
 4. **Último recurso:** o piso só cai quando a reserva chega a zero e a tabela de tributos de contingência está plenamente ativa e ainda insuficiente. Toda redução:
    - segue regra publicada previamente igual para todo órgão pago pela mesma fonte, nunca caso a caso;
    - preserva até o fim as funções que o texto designador nomeia mais urgentes; e

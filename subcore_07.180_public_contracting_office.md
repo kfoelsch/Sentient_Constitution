@@ -21,8 +21,8 @@ Subcore 7-R is the constitutional owner of **open public bidding rules**, the **
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
-- Read with: [Subcore 4-F §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories); [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Read with: [Subcore 4-F §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories); [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) (2.010 §11).
 
 </details>
 
@@ -39,9 +39,9 @@ Subcore 7-R is the constitutional owner of **open public bidding rules**, the **
   - [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do) requires rewards to track real long-term outcomes rather than short-term proxies; and
   - [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) prevents durable vendor concentration and lock-in.
 - **What stays elsewhere:**
-  - adopting budgets and deciding what projects or services to fund belong to assemblies and authorized spending bodies under [Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide);
+  - adopting budgets and deciding what projects or services to fund belong to assemblies and authorized spending bodies under [Chapter Seventeen §3 What Assemblies Decide](core_17.000_assemblies.md#3-what-assemblies-decide);
   - setting public employee pay belongs to the Public Compensation Office ([Subcore 7-N](subcore_07.140_public_compensation_office.md#subcore-7-n-public-compensation-office));
-  - deciding whether bid-rigging, fraud, or misconduct occurred and imposing debarment or standing locks belong to [Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums); and
+  - deciding whether bid-rigging, fraud, or misconduct occurred and imposing debarment or standing locks belong to [Integrity Forums](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums); and
   - auditing accounts, change orders, and unit-cost figures belongs to the Public Audit Office ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)).
 
 **Scope:** The office:
@@ -58,7 +58,7 @@ Subcore 7-R is the constitutional owner of **open public bidding rules**, the **
 **Out of scope:** The office runs fair bidding and tracks contractor performance. It does not:
 
 - **Decide budgets or projects:** choose what public bodies buy or how much they spend, or override a buying body's lawful functional requirements. It may reject specifications that violate anti-tailoring, safety, or Rights-Floor rules, and publishes its reasons;
-- **Debar or sanction on its own:** bar a contractor from bidding on its own say-so, or impose fines. It publishes a report on suspected bid-rigging, fraud, shell-company concealment, or procurement capture, and refers it to an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) for a verified violation finding and any standing lock; or
+- **Debar or sanction on its own:** bar a contractor from bidding on its own say-so, or impose fines. It publishes a report on suspected bid-rigging, fraud, shell-company concealment, or procurement capture, and refers it to an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) for a verified violation finding and any standing lock; or
 - **Set private contracts:** dictate commercial terms between private parties.
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
@@ -75,7 +75,7 @@ Subcore 7-R is the constitutional owner of **open public bidding rules**, the **
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §2 Why Independent Bodies Exist](core_07.000_independent_bodies.md#2-why-independent-bodies-exist); [Subcore 20-D Sortition Integrity](subcore_20.040_sortition_integrity.md#subcore-20-d-sortition-integrity).
+- Upstream: [Chapter Seven §2 Why Independent Bodies Exist](core_07.000_independent_bodies.md#2-why-independent-bodies-exist) (7.000 §2); [Subcore 19-D Sortition Integrity](subcore_19.040_sortition_integrity.md#subcore-19-d-sortition-integrity).
 - Read with: [Subcore 7-N §2 Why the Public Compensation Office Exists](subcore_07.140_public_compensation_office.md#2-why-the-public-compensation-office-exists).
 
 </details>
@@ -105,7 +105,7 @@ When each spending body runs its own procurement rules, specifications are easil
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
 - Read with: [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
 
 </details>
@@ -125,8 +125,8 @@ The Public Contracting Office is an Independent Body and meets [Chapter Seven §
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
-- Read with: [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Read with: [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies) (17.000 §8).
 
 </details>
 
@@ -141,8 +141,8 @@ The office runs one open public bidding platform serving all public institutions
 - **Three materiality tiers:**
   - **Routine small purchases:** below a published materiality threshold, buying bodies purchase directly off open standard catalogs and price benchmarks, with automatic public logging and random audit;
   - **Material contracts:** above the threshold, contracts run through full open bidding under this section; and
-  - **Declared emergencies:** for emergencies under [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies), the office maintains **pre-competed emergency standby contracts** (competed in calm times and activated rapidly in a crisis), with every emergency award entered in the Act Record and audited afterward by the Public Audit Office ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)).
-    Standby contracts include reserve production capacity for goods an emergency may call for, so that an order under [Chapter Eighteen §8.5 Emergency Production Orders](core_18.000_assemblies.md#85-emergency-production-orders) is rarely needed.
+  - **Declared emergencies:** for emergencies under [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies), the office maintains **pre-competed emergency standby contracts** (competed in calm times and activated rapidly in a crisis), with every emergency award entered in the Act Record and audited afterward by the Public Audit Office ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)).
+    Standby contracts include reserve production capacity for goods an emergency may call for, so that an order under [Chapter Seventeen §8.5 Emergency Production Orders](core_17.000_assemblies.md#85-emergency-production-orders) is rarely needed.
 - **Vendor-concentration caps:** the office monitors market share across public contracts and enforces per-contractor concentration limits consistent with [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) so no single supplier captures essential public supply.
 
 <a id="41-standing-contracts"></a>
@@ -170,7 +170,7 @@ Emergency standby contracts under *Three materiality tiers* above are one kind o
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
 - Read with: [Subcore 7-C §10 Basic Research](subcore_07.030_public_stewardship_office.md#10-basic-research) (*New teams and institutions*).
 
 </details>
@@ -192,7 +192,7 @@ The office maintains one cross-agency **Contractor Performance and Ownership Led
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do).
+- Upstream: [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do) (2.050 §19.1.1).
 - Read with: [Subcore 7-N §5 Outcome Rewards](subcore_07.140_public_compensation_office.md#5-outcome-rewards).
 
 </details>
@@ -213,7 +213,7 @@ The office publishes standard outcome-based contract templates that public bodie
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates).
+- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
 - Read with: [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office); [Subcore 7-Q Public Ecology Office](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office).
 
 </details>
@@ -237,7 +237,7 @@ The office works with other bodies as follows:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent); [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3); [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 - Read with: [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications).
 
 </details>
@@ -250,7 +250,7 @@ These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
 - *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
-- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+- the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
 

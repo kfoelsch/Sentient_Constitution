@@ -147,7 +147,7 @@ This subsection owns **retype mechanics**. [§8 System Data Types Record Governa
 
 Data access must satisfy **CJS-3.110 §4** (*transparency levels and audit-access terms*) for balancing transparency, auditability, and protected-boundary constraints. Public-baseline transparency duties also run through [Transparency](definitions/transparency_and_audit.md#defo17-transparency) and **Article XVIII** (*Audit, Transparency, and Independent Verification*).
 
-It must also balance protection of internal states and sensitive data (**Sentient Constitution Chapter Four, **Article VII-B** (*Self-Ownership of Mind*)**; Types **H**, **I**, **N**, and **S** in this section). That protection includes cross-implementation trust integrity under **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*) where incorporated via [Chapter Twenty-Four](core_24.000_incorporation.md). Where applicable based on [Material Impact](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) and [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality), systems must support:
+It must also balance protection of internal states and sensitive data (**Sentient Constitution Chapter Four, **Article VII-B** (*Self-Ownership of Mind*)**; Types **H**, **I**, **N**, and **S** in this section). That protection includes cross-implementation trust integrity under **CJS-23.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*) where incorporated via [Chapter Twenty-Three](core_23.000_incorporation.md). Where applicable based on [Material Impact](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) and [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality), systems must support:
 
 - **Identity and baseline visibility:**
   - **Identity Data Protection:** [Identity Data Protection](definitions/privacy_and_information.md#defc21-identity-data-protection) governs the restricted-linkages ban (Type H/I → Type N) in this subsection. See [§5.1 Separation of data domains](#51-separation-of-data-domains) for the domain-separation mechanics.
@@ -181,7 +181,7 @@ Where **Type S** restricts disclosure for safety, security, or protected investi
 - remain **time-bound** and **review-bound**; and
 - stay open to challenge.
 
-A dispute about who may see the restricted item goes first to the restricted information authority (**CF-16.415 §10** (*Restricted Information Authority*)), and any other challenge goes under **CJS-3.125 §13** (*procedural integrity and adjudication terms*).
+A dispute about who may see the restricted item goes first to the restricted information authority (**CF-15.415 §10** (*Restricted Information Authority*)), and any other challenge goes under **CJS-3.125 §13** (*procedural integrity and adjudication terms*).
 
 <a id="43-integrity-of-data-handling-and-transformation"></a>
 
@@ -311,7 +311,7 @@ This subsection applies [Attribution Integrity](definitions/accountability_and_r
 - All actions affecting **sentients**, **shared infrastructure**, **resource systems**, or the **info-sphere** must satisfy [Attributable Action](definitions/accountability_and_redress.md#defa-s12-attributable-action) through identifiable systems, agents, or sentients
 - Attribution must satisfy [Attribution Integrity](definitions/accountability_and_redress.md#defa-s13-attribution-integrity), including **auditability (CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3 (*Audit Process Home (oDef.3)*))** and resistance to tampering, repudiation, or ambiguity
 
-For personnel/agents exercising **Critical System Stewardship** or **material** operational authority, the inspectable attributable-action surface of **[CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action)** applies as the default logging contract for mixed crews. This subsection remains the system-action attribution home.
+For personnel/agents exercising **Critical System Stewardship** or **material** operational authority, the inspectable attributable-action surface of **[CS-19.305 §10 inspectable attributable action](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action)** applies as the default logging contract for mixed crews. This subsection remains the system-action attribution home.
 
 **Step-up to full attribution.** Where systems **increase in impact**, they must step up to **full attribution**. The same applies when they:
 - **introduce persistent value, identity, or resource transfer**

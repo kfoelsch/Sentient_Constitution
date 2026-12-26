@@ -1,6 +1,6 @@
 <!-- locale: fr -->
 <!-- source-file-sha256: 2f4538fae925cf5bbde5f2a3dd3737a4fcabbcd8c7afca9ff9c72aec8b62048b -->
-<!-- canonical-section-sha256: b1b0ab9e1e7bdbf10772cc11c2ef545f1be049d6ca1322239a8260d95ecb081a -->
+<!-- canonical-section-sha256: f0c8bf463243ca9cd40787889fc2b8d9d089d4a34b6e73e5a79d3934b396b4eb -->
 <!-- source-title: Article IV-C: Lifelong and Adaptive Learning and Contestability -->
 <!-- source-anchor: #article-iv-c-lifelong-and-adaptive-learning-and-contestability -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -35,7 +35,7 @@ Le présent Article fixe les garanties minimales pour l’apprentissage tout au 
   - se reconvertir ;
   - recevoir un soutien pendant la transition.
   
-  Ces possibilités doivent empêcher que l’obsolescence imposée ou l’enfermement dans un système n’annule leur agency. Elles doivent également comprendre des parcours équitables de développement des compétences en matière de gestion responsable, menant à des responsabilités de gestion pertinentes au regard de la Constitution, conformément au **Chapitre Vingt, section 7** — *Rôles autorisés, développement des compétences et contribution*.
+  Ces possibilités doivent empêcher que l’obsolescence imposée ou l’enfermement dans un système n’annule leur agency. Elles doivent également comprendre des parcours équitables de développement des compétences en matière de gestion responsable, menant à des responsabilités de gestion pertinentes au regard de la Constitution, conformément au **Chapitre Dix-Neuf, section 7** — *Rôles autorisés, développement des compétences et contribution*.
 - **Transparence et possibilité de contestation dans les systèmes d’apprentissage :** Lorsqu’une école, une plateforme ou un système de formation peut avoir une incidence importante sur l’avenir d’un être sentient — au moyen de notes, de classements, de recommandations ou d’affectations — les êtres sentients doivent pouvoir comprendre comment ces décisions sont prises, les faire vérifier et les contester si elles sont erronées.
 
   Ces systèmes ne peuvent invoquer des règles secrètes impossibles à examiner. Ils ne peuvent pas non plus faire pression sur les êtres sentients ni les tromper pour les amener à des choix qu’ils ne feraient pas librement.

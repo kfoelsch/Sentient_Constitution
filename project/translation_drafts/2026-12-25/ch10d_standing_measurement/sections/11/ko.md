@@ -1,5 +1,5 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: ea0ca0b79dfa47394eda875aa282c7e9e457e98ac85f36c69b6e38b8ea17ac8c -->
+<!-- source-file-sha256: b490b6dd860c73c0e127655e13b1c8c8f4dbb6d538b1011ab719b62659459dac -->
 <!-- canonical-section-sha256: 3f5671708673734daecfb2c35cc9490b87c7dec232afab29b4d978d1d7531f1b -->
 <!-- source-title: 11. Hand-Off to Question 3 — Cross-Question Measurement Hooks -->
 <!-- source-anchor: #11-hand-off-to-question-3--cross-question-measurement-hooks -->

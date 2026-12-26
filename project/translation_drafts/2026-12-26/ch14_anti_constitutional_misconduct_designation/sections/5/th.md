@@ -1,6 +1,6 @@
 <!-- locale: th -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 903fe1d652efba2a5972bc582ec50d534b982b0e49315996385d1cde58748c6e -->
+<!-- canonical-section-sha256: c42a4f6887c3f92cfee3415c3954776a70d6dc152d78d039687c044feb90cb3a -->
 <!-- source-title: 5. Criteria Set (for Anti-Constitutional-Misconduct Designation) — Accountability at Constitutional Scale -->
 <!-- source-anchor: #5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <summary><strong><span style="color: #2563eb;">การติดตาม</span></strong></summary>
 
 - ต้นทาง: [ข้อ 3](#3-how-designation-decisions-work--continuity-and-tetrad-capture-frame) (*วิธีตัดสินการกำหนด*)
-- อำนาจฉุกเฉิน: [บทที่สอง](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) วินัยด้านเหตุฉุกเฉินและความจำเป็น; [บทที่สิบเจ็ด §6: มาตรการฉุกเฉินและภาระการดำเนินต่อ](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6) ซึ่งอ่าน**เกณฑ์ 5** และ **6** (*การกบฏหรือการล้มล้างด้วยกำลังอย่างมีนัยสำคัญ* และ *การทำให้ไร้ผลในทางปฏิบัติ*) เทียบกับอำนาจฉุกเฉินที่มีขอบเขต
+- อำนาจฉุกเฉิน: [บทที่สอง](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) วินัยด้านเหตุฉุกเฉินและความจำเป็น; [บทที่สิบหก §6: มาตรการฉุกเฉินและภาระการดำเนินต่อ](core_15.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (16.000 §6) ซึ่งอ่าน**เกณฑ์ 5** และ **6** (*การกบฏหรือการล้มล้างด้วยกำลังอย่างมีนัยสำคัญ* และ *การทำให้ไร้ผลในทางปฏิบัติ*) เทียบกับอำนาจฉุกเฉินที่มีขอบเขต
 - การตัดสินกำหนดปลายทาง: [ข้อ 6](#6-violation-axis-slot-79-anti-constitutional-designation)
 - การคุ้มครองและวินัยปลายทาง: [ข้อ 7](#7-due-process-safeguards-remedy-and-prevention)
 - ส่วนนี้: ชุดเกณฑ์ ACMD กฎเหตุการณ์รวม และ**ข้อยกเว้นการร่างโดยสุจริต**สำหรับข้อผิดพลาดด้านการเปลี่ยนแปลงหรือบันทึกตามเกณฑ์ 1–4 ที่แก้ไขแล้ว (*เจตนาหลอกลวงโดยจงใจ* *การปลอมหรือปกปิดทั้งที่รู้* *ผลถดถอยอย่างมีนัยสำคัญ* และ *การกระทำสำคัญเชิงเหตุ*)

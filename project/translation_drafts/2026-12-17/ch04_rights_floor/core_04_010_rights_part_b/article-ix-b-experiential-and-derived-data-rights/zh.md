@@ -1,6 +1,6 @@
 <!-- locale: zh -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 7f7c20e3d0ef7347849c5a797811d961187430a08048ea6ee704963ee5717fcd -->
+<!-- canonical-section-sha256: d168860d4e8d4a537b5b61ee8adf25f4e628a2ed47763e4dd818d7cba28af713 -->
 <!-- source-title: Article IX-B: Experiential and Derived Data Rights -->
 <!-- source-anchor: #article-ix-b-experiential-and-derived-data-rights -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -58,4 +58,4 @@
 - **[数据类型](subcore_04.010_data_types.md#subcore-4-a-data-types) / [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*信息类型与处理*)**中的数据分类要求；
 - 比例原则（**第二章**的*宪法冲突解决程序*以及已采纳的治理实施规则）；
 - 当数据进入信息圈时，**第四章第IX-C条**（*真实发布与高影响发布限制*）规定的发布真实性、归属和保留语境义务；
-- 已采纳实施文本及[第二十四章](core_24.000_incorporation.md)纳入规则中的可审计性与问责限制。 
+- 已采纳实施文本及[第二十三章](core_22.000_incorporation.md)纳入规则中的可审计性与问责限制。 

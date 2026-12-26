@@ -7,7 +7,7 @@ Borrador de traducción asistida por IA, sin revisar. Fuente inglesa `definition
 <details>
 <summary><strong><span style="color: #2563eb;">Trazabilidad</span></strong></summary>
 
-- Responsable canónico: [Capítulo Diecisiete §5 Resolución oportuna, niveles de materialidad y disciplina contra las demoras](../../../../../../../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*resolución oportuna, niveles de materialidad y disciplina contra las demoras*); las cifras figuran en [Subcore 17-B §3 Objetivos por etapa y límites máximos](../../../../../../../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds).
+- Responsable canónico: [Capítulo Dieciséis §5 Resolución oportuna, niveles de materialidad y disciplina contra las demoras](../../../../../../../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*resolución oportuna, niveles de materialidad y disciplina contra las demoras*); las cifras figuran en [Subcore 15-B §3 Objetivos por etapa y límites máximos](../../../../../../../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds).
 - Componente del grupo: ninguno.
 - Leer junto con:
   - [Materialidad](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality),
@@ -27,9 +27,9 @@ Borrador de traducción asistida por IA, sin revisar. Fuente inglesa `definition
     - **No es una defensa:** Se presume que el nivel de un asunto de certificación coincide con su clase.
   - **Fuera del ámbito:**
     - la clase del Sistema o de la Institución en sí, que tiene su propio lugar; o
-    - las cifras de cada nivel, que establece [Subcore 17-B §3 Objetivos por etapa y límites máximos](../../../../../../../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds); esas corresponden a sus propios lugares, no a esta entrada.
+    - las cifras de cada nivel, que establece [Subcore 15-B §3 Objetivos por etapa y límites máximos](../../../../../../../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds); esas corresponden a sus propios lugares, no a esta entrada.
   - **Depende de:** [Materialidad](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
-  - Los niveles se enuncian en [Capítulo Diecisiete §5 Resolución oportuna, niveles de materialidad y disciplina contra las demoras](../../../../../../../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); esta entrada solo recoge el significado del Capítulo Tres.
+  - Los niveles se enuncian en [Capítulo Dieciséis §5 Resolución oportuna, niveles de materialidad y disciplina contra las demoras](../../../../../../../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); esta entrada solo recoge el significado del Capítulo Tres.
 <a id="materiality-tier-a"></a>
 - **Cómo medir y evaluar**
   - **Medida principal:** [Familia de medición de continuidad](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *¿Pueden perdurar los seres sintientes y los sistemas — ecológicamente, de manera confiable y a través de los fallos?*

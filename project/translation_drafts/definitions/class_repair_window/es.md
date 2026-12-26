@@ -5,7 +5,7 @@
 <details>
 <summary><strong>Traza</strong></summary>
 
-- Responsable canónico: [Capítulo Diecisiete §5 Resolución oportuna, niveles de materialidad y disciplina contra demoras](../../../../core_17.000_forum_families_escalation_timeliness_support.md#class-repair-window) (17.000 §5) (*plazo de reparación según la clase*).
+- Responsable canónico: [Capítulo Dieciséis §5 Resolución oportuna, niveles de materialidad y disciplina contra demoras](../../../../core_15.000_forum_families_escalation_timeliness_support.md#class-repair-window) (16.000 §5) (*plazo de reparación según la clase*).
 - Fuente superior: [Puntualidad](../../apex_timeliness_leg.md#timeliness-constitutional) (*aplica el componente de puntualidad a la reparación de procesos constitucionales*); **Artículo XXX-C** (*piso de resolución oportuna y contra las demoras*).
 - Componente del conjunto: ninguno.
 - Leer junto con:
@@ -28,11 +28,11 @@
   - **Fuera del alcance:**
     - las disputas sobre el fondo de un asunto, que se rigen por el nivel de materialidad del asunto;
     - una falla para la que una regla más específica establece su propio plazo; o
-    - las cifras mismas, que establece [Subcore 17-B §3 Objetivos por etapa y límites máximos](../../../../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds). Esas cifras pertenecen a su propio lugar, no a esta entrada.
+    - las cifras mismas, que establece [Subcore 15-B §3 Objetivos por etapa y límites máximos](../../../../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds). Esas cifras pertenecen a su propio lugar, no a esta entrada.
   - **Depende de:**
     - [Resolución oportuna](../accountability_and_redress.md#defa-s121-timely-resolution)
     - [Nivel de materialidad](../materiality_and_scrutiny.md#defc-i27-materiality-tier)
-  - La regla aparece en [Capítulo Diecisiete §5 Resolución oportuna, niveles de materialidad y disciplina contra demoras](../../../../core_17.000_forum_families_escalation_timeliness_support.md#class-repair-window). Esta entrada define únicamente el significado en el Capítulo Tres.
+  - La regla aparece en [Capítulo Dieciséis §5 Resolución oportuna, niveles de materialidad y disciplina contra demoras](../../../../core_15.000_forum_families_escalation_timeliness_support.md#class-repair-window). Esta entrada define únicamente el significado en el Capítulo Tres.
 <a id="class-repair-window-a"></a>
 - **Cómo medir y evaluar**
   - **Medida primaria:** [Familia de medición de puntualidad](../../apex_timeliness_leg.md#measuring-timeliness) — comprueba si un asunto avanza hacia su resolución y se decide dentro del tiempo que exigen su importancia y urgencia.

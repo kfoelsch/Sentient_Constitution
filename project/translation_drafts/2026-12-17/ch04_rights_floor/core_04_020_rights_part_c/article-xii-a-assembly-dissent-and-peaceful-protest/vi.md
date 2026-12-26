@@ -47,7 +47,7 @@
 Quyền được thực hiện trong không gian công cộng và chung, mở hoặc tạo sự phụ thuộc, và riêng tư hoặc đóng theo quy định về Không gian Công cộng và Chung. [Không gian Công cộng và Chung](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces)
 
 <a id="xi-d-dissent-and-peaceful-protest"></a>**Mức sàn về bất đồng và phản đối ôn hòa:** Mọi hữu tri có quyền bất đồng và phản đối ôn hòa, một mình hoặc cùng nhau, trong không gian vật lý, không gian kỹ thuật số và nối mạng, cũng như môi trường tính toán và thời gian chạy dùng chung. **Tự do (Năng lực hành động có giới hạn)** [Chương Hai §7.3](core_02.000_values_principles.md#73-dissent-and-peaceful-protest)
-  - <a id="xi-d-what-dissent-includes"></a>Bất đồng gồm phản đối, phê bình, khiếu nại, tổ chức chống lại và vận động thay đổi thiết chế, thẩm quyền, bên vận hành hay quản lý, chính sách, quyết định, hệ thống hoặc phán quyết diễn đàn, hay chính Hiến pháp, kể cả vận động sửa đổi theo Chương Hai mươi hai.
+  - <a id="xi-d-what-dissent-includes"></a>Bất đồng gồm phản đối, phê bình, khiếu nại, tổ chức chống lại và vận động thay đổi thiết chế, thẩm quyền, bên vận hành hay quản lý, chính sách, quyết định, hệ thống hoặc phán quyết diễn đàn, hay chính Hiến pháp, kể cả vận động sửa đổi theo Chương Hai mươi mốt.
   - <a id="xi-d-what-peaceful-protest-includes"></a>Phản đối ôn hòa bao gồm:
     - biểu tình, tuần hành, canh thức và ngồi phản đối;
     - kiến nghị và thư ngỏ;

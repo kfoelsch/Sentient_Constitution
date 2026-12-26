@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: 6738cf883371d6e32d325d493bb76158308bcfb077b7f5444a21c8052b05a042 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: 27f81dff128c06538c482f06252acea43b91696dd08adc16957da0ca851c38a2 -->
 <!-- source-title: 3.1.2 Remedy -->
 <!-- source-anchor: #312-remedy -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -26,7 +26,7 @@
 - **우선순위:** 평판 회복, 기관 편의, 통상 행정 질서보다 영향받은 당사자와 실질적 복원을 우선한다.
 - **임시 보호:** 대기로 구제가 무산되거나 의존 피해가 연장되거나 증거가 파괴되거나 피해가 계속될 가능성이 크면 적법한 임시 조치를 고려하고 각각 지위 기록에 따라 명령하거나 거부해야 한다.
   - 고려할 조치에는 보호, 보존, 에스크로, 지급 보류, 접근 복원, 서비스 유지 또는 상응하는 보호가 포함된다.
-  - 사건 진행 중 임시 구제는 [제17장 §4 임시 보호](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection)에 따른다.
+  - 사건 진행 중 임시 구제는 [제16장 §4 임시 보호](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection)에 따른다.
 - **사후 도움의 반환 인정:** 위반 전 도움은 구제에 산입하지 않는다. 구제 의무자가 위반 판단의 근거가 된 행위 후(지속 행위라면 중단 후) 제공한 검증된 도움은 영향받은 존재와 이익의 복구, 보상, 복원 또는 손실 보전에 기여한 범위에서 반환으로 인정된다.
   - 통합 기록은 도움을 구제 의무에 반영하고 그 범위를 밝힌다.
   - 반영은 남은 구제 의무를 줄인다. 위반 판단, 제10장 등급, 시정 의무 또는 잠금은 바꾸지 않는다.

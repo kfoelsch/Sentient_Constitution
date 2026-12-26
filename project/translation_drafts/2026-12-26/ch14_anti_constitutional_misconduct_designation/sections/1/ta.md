@@ -1,6 +1,6 @@
 <!-- locale: ta -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 100dbb04de398eb8e959d9ef41ae1e0b1dbd56a4f4158cde908b0b015775ae9e -->
+<!-- canonical-section-sha256: 40ca36cd83f4f7009716cac74ba12afa074b79fcc3e94d0ce5d161b69c017972 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
   - [§6](#6-violation-axis-slot-79-anti-constitutional-designation) (*மீறல் அச்சின் 7–9 இடத் தீர்மானம்*);
   - [§7](#7-due-process-safeguards-remedy-and-prevention) (*உரிய நடைமுறைப் பாதுகாப்புகள், நிவாரணம் மற்றும் தடுப்பு*);
   - [துணைமையம் 14-A §3 முறைப் பயன்பாடுகள் மற்றும் criteria routing](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity).
-- உடன் வாசிக்கவும்: [ஒன்று அத்தியாயம் §8.2 முழுச் சங்கிலியின் இணைப்பு](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [இருபத்தொன்று முதல் இருபத்துமூன்றாம் அத்தியாயங்கள்](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (*மாற்றப் பாதை நடத்தை 1–4 அளவுகோல்களைச் சாரலாம்* (*வேண்டுமென்றே ஏமாற்றும் நோக்கம்*; *அறிந்தே பொய்யாக்குதல் அல்லது மறைத்தல்*; *கணிசமான பின்னடைவு விளைவு*; மற்றும் *காரணரீதியாக முக்கிய நடத்தை*)).
+- உடன் வாசிக்கவும்: [ஒன்று அத்தியாயம் §8.2 முழுச் சங்கிலியின் இணைப்பு](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [இருபத்தொன்று முதல் இருபத்துமூன்றாம் அத்தியாயங்கள்](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (*மாற்றப் பாதை நடத்தை 1–4 அளவுகோல்களைச் சாரலாம்* (*வேண்டுமென்றே ஏமாற்றும் நோக்கம்*; *அறிந்தே பொய்யாக்குதல் அல்லது மறைத்தல்*; *கணிசமான பின்னடைவு விளைவு*; மற்றும் *காரணரீதியாக முக்கிய நடத்தை*)).
 - நான்குறுப்பின் கூறுகள்: **பங்கேற்பு**, **கண்காணிப்பு**, **பொறுப்புக்கூறல்**, **காலத்தன்மை** (பெருமளவிலான நான்குறுப்புக் கைப்பற்றல்). முதன்மை நோக்கங்கள்: **தொடர்ச்சி** (முதன்மை), **செழிப்பு**.
 </details>
 
@@ -43,11 +43,11 @@
 **பங்கு:** இவ்வத்தியாயத்தின் இடம்:
 
 - சரிபார்க்கப்பட்ட நிலைப் பதிவையும் பத்தாம் அத்தியாயத்தின் இடத்தையும் மாறாததாக ஏற்கிறது (**பிரிவு 3.1**).
-- இறுதி ACMDக்குப் பின் [துணைப்பிரிவு 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) நம்பிக்கைப் பூட்டையும் இறுதி நிலை விளைவையும் செயல்படுத்துகிறது, [இருபது அத்தியாயம்](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) ஆட்சி நியாயத்தன்மை விளைவுகளை இணைக்கிறது, [பதினாறாம் அத்தியாயம்](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) வழக்கை வழிமாற்றி மன்றத்துக்குச் சான்றளிக்கிறது. இறுதி ACMD முதன்மை அம்சமாக இருக்கும்போது நேர்மை மன்றம் இயல்புநிலைத் தலைமையை வகிக்கிறது.
+- இறுதி ACMDக்குப் பின் [துணைப்பிரிவு 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) நம்பிக்கைப் பூட்டையும் இறுதி நிலை விளைவையும் செயல்படுத்துகிறது, [இருபது அத்தியாயம்](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) ஆட்சி நியாயத்தன்மை விளைவுகளை இணைக்கிறது, [பதினைந்தாம் அத்தியாயம்](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) வழக்கை வழிமாற்றி மன்றத்துக்குச் சான்றளிக்கிறது. இறுதி ACMD முதன்மை அம்சமாக இருக்கும்போது நேர்மை மன்றம் இயல்புநிலைத் தலைமையை வகிக்கிறது.
 - இங்குள்ள நிவாரண மற்றும் தடுப்பு விதிகள் [நான்கு அத்தியாயம்](core_04.000_rights_part_a.md#chapter-four-foundational-rights) இல் உள்ள உரிமைக் குறைந்தபட்சம் மற்றும் நீதி உறுப்புரைகளுடன் வாசிக்கப்படுகின்றன.
 
 **அத்தியாயத்தின் வரம்பு:** சரிபார்க்கப்பட்ட மீறல் ஏற்கெனவே மீறல் அச்சின் 7, 8 அல்லது 9 இடத்தில் இருந்து ACM குறிப்பிடத்தக்க வகையில் குற்றஞ்சாட்டப்பட்டால் மட்டுமே இது பயன்படும். முடிவுக் கட்டமைப்பும் வரிசையும் (**பிரிவு 3**, முழு வரிசை **பிரிவு 4**), அளவுகோல்கள் (**பிரிவு 5**), ACMD ஐ இடத்துடன் இணைத்தல் (**பிரிவு 6**), பின்வரும் உரிய நடைமுறைப் பாதுகாப்புகளும் ACM சிறப்புகளும் (**பிரிவு 7**) இதில் அடங்கும். பின்வருவன பிறவற்றிடம் விடப்படுகின்றன.
 
 - எண்ணியல் விளைவு இடமும் அதன் அளவீடும் பத்தாம் அத்தியாயத்திடம்,
 - பெயரிடப்பட்ட முறைகளை [துணைமையம் 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) இடம் விடுகிறது. அது ஒவ்வொன்றையும் இதே வரிசைக்கு வழிமாற்றுகிறது, அளவுகோல் சேர்ப்பதில்லை. மேலும்
-- அரசியலமைப்பு மாற்றத்தின் அல்லது அதன் செயல்முறையின் செல்லுபடியை [இருபத்தொன்று அத்தியாயம்](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) மற்றும் [இருபத்திரண்டு அத்தியாயம்](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) இடம் (**பிரிவு 3.2**).
+- அரசியலமைப்பு மாற்றத்தின் அல்லது அதன் செயல்முறையின் செல்லுபடியை [இருபத்தொன்று அத்தியாயம்](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) மற்றும் [இருபத்திரண்டு அத்தியாயம்](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) இடம் (**பிரிவு 3.2**).

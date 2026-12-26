@@ -1,4 +1,4 @@
-<!-- Locale: ta | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: a3507e5686198f85ed2ddb26dbc8a0748609f718825cc9c1faab71f2d397c597 | Source title: Article XXXI-A: Bounded Interpretive Mandate and Public Reasons | Source anchor: #article-xxxi-a-bounded-interpretive-mandate-and-public-reasons | AI-assisted, unreviewed -->
+<!-- Locale: ta | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: 49f357d9da328008566df77acc661e6ed4215781038b73023d37157fc77c6a06 | Source title: Article XXXI-A: Bounded Interpretive Mandate and Public Reasons | Source anchor: #article-xxxi-a-bounded-interpretive-mandate-and-public-reasons | AI-assisted, unreviewed -->
 
 #### கட்டுரை XXXI-A: வரையறுக்கப்பட்ட விளக்க அதிகாரமும் பொது காரணங்களும்
 
@@ -27,7 +27,7 @@
 - **வரையறுக்கப்பட்ட அதிகாரம்:** **அரசியலமைப்பு** மன்றங்கள் வரையறுக்கப்பட்ட தலைப்புகளில் மட்டுமே கட்டுப்படுத்தும் விளக்கத் தீர்மானங்களை வழங்கலாம்:
   - **அரசியலமைப்பு** வரம்பு;
   - உரிமைகள் அடித்தளத்துடன் பொருந்துதல்;
-  - முன்மொழியப்பட்ட திருத்தம் இந்த அரசியலமைப்பின் அடிப்படைப் பாதுகாப்புகளைப் பலவீனப்படுத்துகிறதா என்பது ([அத்தியாயம் இருபத்தொன்று §4](core_21.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) இன் கீழ் உள்ள பொருளடக்கச் சோதனை 1 இல் தோல்வி); பொது கருத்துக் காலம் முடிந்த பின் தீர்மானிக்கப்படும் ([அத்தியாயம் இருபத்திரண்டு §3.2](core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window));
+  - முன்மொழியப்பட்ட திருத்தம் இந்த அரசியலமைப்பின் அடிப்படைப் பாதுகாப்புகளைப் பலவீனப்படுத்துகிறதா என்பது ([அத்தியாயம் இருபது §4](core_19.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) இன் கீழ் உள்ள பொருளடக்கச் சோதனை 1 இல் தோல்வி); பொது கருத்துக் காலம் முடிந்த பின் தீர்மானிக்கப்படும் ([அத்தியாயம் இருபத்திரண்டு §3.2](core_20.000_amendment_ratification.md#32-proposal-hearing-and-comment-window));
   - **அத்தியாயங்கள் ஒன்று முதல் பதினான்கு** வரை உள்ள முரண்பாடுகளைத் தீர்த்தல்; இதில் **அத்தியாயம் நான்கின்** அடிப்படை உரிமைகளும் அடங்கும்.
 - **வரம்புகள்:** அரசியலமைப்பு மன்றங்களும் அவற்றின் குழுக்களும் பின்வருவன செய்யக்கூடாது:
   - வரம்பற்ற கொள்கைக் கட்டுப்பாட்டை ஏற்குதல்;

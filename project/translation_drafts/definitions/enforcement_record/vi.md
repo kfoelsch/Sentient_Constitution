@@ -5,8 +5,8 @@ Bản dịch có hỗ trợ AI, chưa được rà soát. Nguồn tiếng Anh: `
 <details>
 <summary><strong>Dấu vết</strong></summary>
 
-- Chủ trì chuẩn tắc: [Tiểu bộ luật 19-A §3.1 Có hành động hay không](../subcore_19.010_special_enforcement.md#enforcement-record) (26.000 §3.1) (*Hồ sơ thực thi*).
-- Nguồn cấp trên: **Điều XXIX** (*Công lý sau vi phạm đã được xác minh*); [Chương Mười Chín §8 Chuyển đến thực thi đặc biệt](../core_19.000_enforcement.md#8-routing-to-special-enforcement) (19.000 §8).
+- Chủ trì chuẩn tắc: [Tiểu bộ luật 18-A §3.1 Có hành động hay không](../subcore_18.010_special_enforcement.md#enforcement-record) (26.000 §3.1) (*Hồ sơ thực thi*).
+- Nguồn cấp trên: **Điều XXIX** (*Công lý sau vi phạm đã được xác minh*); [Chương Mười tám §8 Chuyển đến thực thi đặc biệt](../core_17.000_enforcement.md#8-routing-to-special-enforcement) (18.000 §8).
 - Thành phần cụm: không có.
 - Đọc cùng:
   - [Hồ sơ vụ việc của diễn đàn](forums_and_routing.md#defa25-forum-case-record),
@@ -36,10 +36,10 @@ Bản dịch có hỗ trợ AI, chưa được rà soát. Nguồn tiếng Anh: `
   - **Ngoài phạm vi:**
     - kết quả và các phát hiện mà hồ sơ thực hiện; quyết định về nội dung vụ việc xác lập chúng;
     - [Tạm đình chỉ](accountability_and_redress.md#defa-s112-interim-hold), vốn giới hạn một thẩm quyền khi sự kiện vẫn đang được xác minh; và
-    - các ngưỡng tối thiểu cho từng bước, do [Tiểu bộ luật 19-A](../subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) quy định —
+    - các ngưỡng tối thiểu cho từng bước, do [Tiểu bộ luật 18-A](../subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement) quy định —
     các nội dung đó thuộc phần riêng của chúng, không thuộc mục này.
-  - Khiếu nại phải nhắm vào Hồ sơ tư cách làm căn cứ theo [Chương Mười Sáu §5.5 Khiếu nại hồ sơ tư cách](../core_16.000_forum.md#55-contests-of-standing-records), không nhắm vào Hồ sơ thực thi hay một bước riêng lẻ.
-  - Quy tắc được nêu tại [Tiểu bộ luật 19-A §3.1 Có hành động hay không](../subcore_19.010_special_enforcement.md#enforcement-record); mục này chỉ nêu ý nghĩa trong Chương Ba.
+  - Khiếu nại phải nhắm vào Hồ sơ tư cách làm căn cứ theo [Chương Mười lăm §5.5 Khiếu nại hồ sơ tư cách](../core_15.000_forum.md#55-contests-of-standing-records), không nhắm vào Hồ sơ thực thi hay một bước riêng lẻ.
+  - Quy tắc được nêu tại [Tiểu bộ luật 18-A §3.1 Có hành động hay không](../subcore_18.010_special_enforcement.md#enforcement-record); mục này chỉ nêu ý nghĩa trong Chương Ba.
 <a id="enforcement-record-a"></a>
 - **Cách đo lường và đánh giá**
   - **Phép đo chính:** [Họ phép đo trách nhiệm giải trình](apex_accountability_leg.md#measuring-accountability) — *Cơ cấu khen thưởng, quyền lực thị trường và trách nhiệm giải trình có duy trì hiệu lực thực tế của các nghĩa vụ không?*

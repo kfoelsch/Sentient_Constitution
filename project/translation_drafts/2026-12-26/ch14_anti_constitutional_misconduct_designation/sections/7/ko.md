@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 0cf9c5e71b579266f3a9a2b72cda61a3b3ebd2a2616fc0d14008472efb4680c4 -->
+<!-- canonical-section-sha256: 4964522c13795926bc98f76b369069feee807be5609e44e9b8ff33faa50b3602 -->
 <!-- source-title: 7. Due-Process Safeguards, Remedy, and Prevention -->
 <!-- source-anchor: #7-due-process-safeguards-remedy-and-prevention -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -23,7 +23,7 @@
   - [하위핵심 14-A — §7.2](subcore_14.010_misconduct_pattern_applications.md#72-infrastructure-denial-destruction-or-dependency-cutoff-conduct) (*기반시설 거부, 파괴 또는 의존 차단 행위*);
   - [하위핵심 14-A — §8](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction) (*책임 방해*).
 - 하위 내용: [§7.1](#71-remedy-and-correction-anti-constitutional) (*구제 및 시정(반헌법적)*); [§7.2](#72-prevention--anti-constitutional-locks) (*예방 — 반헌법적 제한*); [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*자발적 공개 책임 표현(반헌법적)*).
-- 포럼 규율: [제16장 §4](core_16.000_forum.md#4-default-venue-and-primary-stakes)(16.000 §4)과 [제17장 §4 상향 회부와 결정 질문](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling)(17.000 §4)는 무결성 기본 주도, 포럼 계열의 적법절차 적용, 이관 및 인증을 다룬다. **제7절**은 **제4장**의 **제XXIX조**(*검증된 위반 후의 정의*)와 함께 읽는다.
+- 포럼 규율: [제15장 §4](core_15.000_forum.md#4-default-venue-and-primary-stakes)(15.000 §4)과 [제16장 §4 상향 회부와 결정 질문](core_15.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling)(16.000 §4)는 무결성 기본 주도, 포럼 계열의 적법절차 적용, 이관 및 인증을 다룬다. **제7절**은 **제4장**의 **제XXIX조**(*검증된 위반 후의 정의*)와 함께 읽는다.
 - 함께 읽기: 심사와 공표 보호는 [제XXIX-A조: 정의 목적과 범위](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope), 공표 추적 기준은 [하위핵심 3-A부터 3-C](subcore_03.010_definition_structure.md), 이 절이 구체화하는 일반 구제 → 제한 → 표현 규칙은 [제12장 §3](core_12.000_violation_consequences.md#3-violation-correction-and-prevention)(12.000 §3)(*위반, 시정 및 예방*).
 </details>
 

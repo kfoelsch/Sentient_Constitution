@@ -1,6 +1,6 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: 0ee63d4902799b08dccd3ef43eebfee275b96f2810ce479dd3c6c5fc53d1c261 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: 3f36ade372c3a775f22b368984c28038c7ecc3d52816cd80ffa34ead8ee67ef5 -->
 <!-- source-title: 3.4.2 Remedy-Parity Tripwire -->
 <!-- source-anchor: #342-remedy-parity-tripwire -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -18,8 +18,8 @@
 - முடிவு செய்யப்பட்ட மீட்புகள்; மற்றும்
 - நிலுவையிலுள்ள மறுமதிப்பீடுகள்.
 
-ஒரு தடை வகைக்கான நிவாரணத் தொடக்கம் அல்லது மீட்பு மறுஆய்வு [பதினேழாம் அத்தியாயம் §5 உரிய நேரத் தீர்வு, முக்கியத்துவ நிலைகள் மற்றும் தாமதத் தடுப்பு ஒழுங்கு](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) இன் நிலைக் காலத்தின் வெளிவரம்பை மீறினால்,
+ஒரு தடை வகைக்கான நிவாரணத் தொடக்கம் அல்லது மீட்பு மறுஆய்வு [பதினாறாம் அத்தியாயம் §5 உரிய நேரத் தீர்வு, முக்கியத்துவ நிலைகள் மற்றும் தாமதத் தடுப்பு ஒழுங்கு](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) இன் நிலைக் காலத்தின் வெளிவரம்பை மீறினால்,
 
 - அந்த வகையின் புதிய பொதுத் தடைகள் [§3 இறுதி நிலைப்பாட்டு விளைவு](core_13.000_final_effect_restoration_enforcement.md#3-final-standing-effect) இன் கீழ் இயல்பாக **பாதுகாப்புகளுடன் திறந்திருக்கும்**. **தடுக்கப்பட்டது** என இருப்பதைத் தேவைப்படுத்தும் குறிப்பிட்ட மீளமுடியாத தீங்கு அல்லது பாதுகாப்பு இடரை ஒருங்கிணைப்புப் பதிவு ஆவணப்படுத்தினால் மட்டும் விதிவிலக்கு;
 - அந்த வகையின் தற்போதைய பொதுத் தடைகள் [§4 மீட்டமைப்பும் மறுமதிப்பீடும்](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment) இன் கீழ் அதே நிலைக் காலத்திற்குள் கட்டாய மறுமதிப்பீட்டுக்கு உட்படும்; மற்றும்
-- திறன் தோல்வி [§5.2 நிவாரண அமைப்பின் நீடித்தன்மை](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) இன் கீழ் நீடித்தன்மைத் தோல்வியாகப் பதிவாகி, [பதினாறாம் அத்தியாயம் §6 மாற்றம், ஒருங்கிணைப்பு மற்றும் சுயதீர்ப்புத் தடை — தொடர்ச்சி மற்றும் கைப்பற்றல் தடுப்பு](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) இன் திறன் தோல்வி விதிப்படி திறன் கேள்விக்குள்ளான குடும்பம் அல்லது அமைப்புக்கு வெளியே அனுப்பப்படுகிறது.
+- திறன் தோல்வி [§5.2 நிவாரண அமைப்பின் நீடித்தன்மை](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) இன் கீழ் நீடித்தன்மைத் தோல்வியாகப் பதிவாகி, [பதினைந்தாம் அத்தியாயம் §6 மாற்றம், ஒருங்கிணைப்பு மற்றும் சுயதீர்ப்புத் தடை — தொடர்ச்சி மற்றும் கைப்பற்றல் தடுப்பு](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) இன் திறன் தோல்வி விதிப்படி திறன் கேள்விக்குள்ளான குடும்பம் அல்லது அமைப்புக்கு வெளியே அனுப்பப்படுகிறது.

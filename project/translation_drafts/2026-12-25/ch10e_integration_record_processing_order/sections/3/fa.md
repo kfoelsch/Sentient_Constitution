@@ -1,5 +1,5 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 6d548d329a1f705a2f33831897260896bd62d655c7ba9557921717d1699ab55d -->
+<!-- source-file-sha256: 0584beb20e897e18b90222a0f3681c4e2a0ca1f7d15c8a90312db09272520a5d -->
 <!-- canonical-section-sha256: 8f234af7916f8c81567928b1117f8c006348d1f0e64f6cdda7a98bfb450e4c66 -->
 <!-- source-title: 3. Contents of the Standing Records Used -->
 <!-- source-anchor: #3-contents-of-the-standing-records-used -->

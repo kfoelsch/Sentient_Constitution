@@ -16,7 +16,7 @@
   - [§6](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
   - [§7.1 పరిమితుల క్రమశిక్షణ](core_02.000_values_principles.md#71-limitation-discipline), and
   - [§12.1.5](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
-- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)(*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (16.000 §5.1)(*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -44,7 +44,7 @@
 
 ప్రతి సంస్థ అవసరానికి ముందే స్వతంత్ర ప్రక్రియతో ఆమోదించిన ప్రతిస్పందన విధానాన్ని ప్రచురించాలి. దర్యాప్తు ప్రారంభానికి సరిపడే వాస్తవాలు, అనుమతించే చర్యలు, ప్రతి ఆమోదకర్త, గడువులు, ముగింపు సమయం, అనుమానితుడికి తెలియజేసే మరియు సవాలు చేసే విధానం, నిర్దోషిగా తేలిన జీవి ప్రవేశం, స్థానం, రికార్డు పునరుద్ధరణ అందులో ఉండాలి. పరిమితులు బహిరంగం కావాలి. గోప్యత నిర్దిష్ట పద్ధతులు, కొనసాగుతున్న చర్యలను దాచవచ్చు, బంధించే నియమాలను కాదు.
 
-- నియమాల వెలుపల తాత్కాలిక చర్యలు వద్దు. విధానం అనుమతించని చర్యను అత్యవసర చర్యగా మాత్రమే దీని ప్రకారం ఉపయోగించవచ్చు [ఆరవ అధ్యాయం §8 మరియు పదిహేడవ అధ్యాయం §5.1](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) అది కనీస అవసరమైనదిగా, సాధ్యమైతే వెనక్కి తీసుకోగలిగేదిగా ఉండాలి, వెంటనే నమోదు చేసి స్వతంత్రంగా సమీక్షించాలి. స్వతంత్ర ఆమోదం లేకపోతే స్వయంగా ముగుస్తుంది.
+- నియమాల వెలుపల తాత్కాలిక చర్యలు వద్దు. విధానం అనుమతించని చర్యను అత్యవసర చర్యగా మాత్రమే దీని ప్రకారం ఉపయోగించవచ్చు [ఆరవ అధ్యాయం §8 మరియు పదహారవ అధ్యాయం §5.1](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) అది కనీస అవసరమైనదిగా, సాధ్యమైతే వెనక్కి తీసుకోగలిగేదిగా ఉండాలి, వెంటనే నమోదు చేసి స్వతంత్రంగా సమీక్షించాలి. స్వతంత్ర ఆమోదం లేకపోతే స్వయంగా ముగుస్తుంది.
 
 - అత్యవసర పరిస్థితి నియమాలను మార్చదు. విధాన మార్పుకు అదే స్వతంత్ర ఆమోదం అవసరం, అది భవిష్యత్తుకే వర్తిస్తుంది.
 

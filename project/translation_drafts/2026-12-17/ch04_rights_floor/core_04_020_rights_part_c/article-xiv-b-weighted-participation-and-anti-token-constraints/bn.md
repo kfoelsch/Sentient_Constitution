@@ -1,6 +1,6 @@
 <!-- locale: bn -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: f137d49408b79b7688e3483e8a4a6ea510d1f38833eccd71cc266a65d2303c89 -->
+<!-- canonical-section-sha256: a78db295297c040c126a2465e58e2616fbaa6988d852d7654b5adae0204d51aa -->
 <!-- source-title: Article XIV-B: Weighted Participation and Anti-Token Constraints -->
 <!-- source-anchor: #article-xiv-b-weighted-participation-and-anti-token-constraints -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,7 +34,7 @@
 
 - **পরিধি:** **অনুচ্ছেদ X-B** (*শাসনে অংশগ্রহণ ও ভোটাধিকার*)-এর পাশাপাশি প্রযোজ্য। এই অনুচ্ছেদের ভার-নির্ধারণের নিয়ম:
   - প্রযোজ্য হবে যেখানে **[অংশীজনের ভার](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight)** পরিচালনাকারী নিয়ম — অর্থাৎ **[শাসন](definitions/governance_architecture.md#defa-s43-governance)**-এর কাঠামো, নিয়ম, কর্তৃত্ব বণ্টন ও প্রক্রিয়ার *ভেতরে* অধিকারকে বস্তুগতভাবে প্রভাবিত করা সিদ্ধান্ত, যা ইতিমধ্যে **সংশ্লিষ্ট ব্যবস্থা, প্রতিষ্ঠান বা সীমাবদ্ধ সিদ্ধান্ত-ক্ষেত্রের** জন্য অনুমোদিত;
-  - প্রভাব, নির্ভরতা বা স্বার্থের অনুপাতে **ভোটের ভার** নির্ধারণের অনুমোদন দেবে না — **[মৌলিক সাংবিধানিক পছন্দ](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)**-এর ক্ষেত্রে (**অনুচ্ছেদ X-B** (*শাসনে অংশগ্রহণ ও ভোটাধিকার*); [**20 §6.1 অধিকার ও যোগ্যতা**](core_20.000_governance.md#61-entitlement-and-eligibility)).
+  - প্রভাব, নির্ভরতা বা স্বার্থের অনুপাতে **ভোটের ভার** নির্ধারণের অনুমোদন দেবে না — **[মৌলিক সাংবিধানিক পছন্দ](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)**-এর ক্ষেত্রে (**অনুচ্ছেদ X-B** (*শাসনে অংশগ্রহণ ও ভোটাধিকার*); [**20 §6.1 অধিকার ও যোগ্যতা**](core_18.000_governance.md#61-entitlement-and-eligibility)).
 - **ভার-নির্ধারিত অংশগ্রহণের সীমা:** অংশগ্রহণের ভার-নির্ধারণে বিবেচনা করা যেতে পারে:
   - প্রভাব;
   - নির্ভরতা;

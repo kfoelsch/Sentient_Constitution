@@ -7,7 +7,7 @@ Unreviewed draft from Def.A2.4, source SHA-256 `0df54c7d7bca8ab04794d6ff358e7395
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Sorumlu: [Chapter Sixteen §5.7 Keeping Forum Case Records](../core_16.000_forum.md#57-keeping-forum-case-records) (16.000 §5.7) ve [Chapter Twenty-Four §3.2 Custody Chain](../core_24.000_incorporation.md#32-custody-chain); [Subcore 17-D §4 Retention Classes and Physical Backup](../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) ile birlikte okuyun.
+- Sorumlu: [Chapter Fifteen §5.7 Keeping Forum Case Records](../core_15.000_forum.md#57-keeping-forum-case-records) (15.000 §5.7) ve [Chapter Twenty-Three §3.2 Custody Chain](../core_22.000_incorporation.md#32-custody-chain); [Subcore 15-D §4 Retention Classes and Physical Backup](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) ile birlikte okuyun.
 - Şunlarla birlikte okuyun:
   - [Constitutional Library](forums_and_routing.md#defa22-constitutional-library),
   - [Constitutional Archive](forums_and_routing.md#defa21-constitutional-archive),
@@ -21,9 +21,9 @@ Unreviewed draft from Def.A2.4, source SHA-256 `0df54c7d7bca8ab04794d6ff358e7395
 *Basitçe: Temel Kayıt, anayasal düzenin yeniden kurulamayacağı bilgileri, kabul ve muhafaza kayıtları dahil, korur. Fiziksel yedekleri birden fazla bölgede tutulur; böylece tek bir felaket, el koyma veya ele geçirme hepsini silemez.*
 
 - **Bu nedir**
-  - **Kapsam dahilinde:** [Subcore 17-D §4 Retention Classes and Physical Backup](../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) listesinde belirtildiği üzere, kaybı anayasal düzenin telafi edemeyeceği rutin olmayan bir [Forum Case Record](forums_and_routing.md#defa25-forum-case-record) girdisi veya [Constitutional Library](forums_and_routing.md#defa22-constitutional-library) ya da [Constitutional Archive](forums_and_routing.md#defa21-constitutional-archive) sicili veya dizini.
+  - **Kapsam dahilinde:** [Subcore 15-D §4 Retention Classes and Physical Backup](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) listesinde belirtildiği üzere, kaybı anayasal düzenin telafi edemeyeceği rutin olmayan bir [Forum Case Record](forums_and_routing.md#defa25-forum-case-record) girdisi veya [Constitutional Library](forums_and_routing.md#defa22-constitutional-library) ya da [Constitutional Archive](forums_and_routing.md#defa21-constitutional-archive) sicili veya dizini.
       - Her [Constitutional Collision Record](interpretation_and_compliance.md#defi-i3-constitutional-collision-record) aynı zamanda Temel Kayıttır.
-      - Kabul zincirindeki kabul kayıtları ve [Chapter Twenty-Four §3.2 Custody Chain](../core_24.000_incorporation.md#32-custody-chain) tarafından gerekli görülen muhafaza kayıtları da Temel Kayıttır.
+      - Kabul zincirindeki kabul kayıtları ve [Chapter Twenty-Three §3.2 Custody Chain](../core_22.000_incorporation.md#32-custody-chain) tarafından gerekli görülen muhafaza kayıtları da Temel Kayıttır.
       - Herhangi bir eksende 5 veya üzeri sıradaki [Standing Record](standing.md#defa312-standing-record) de Temel Kayıttır ([Subcore 10-B §8.5 Physical Backup and Certified Copies](../subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)). Fiziksel yedekleri farklı bölgelerde en az üç ayrı yerde tutulur; böylece tek bir felaket, el koyma, yasal emir veya ele geçirme tüm kopyalara ulaşamaz.
       - Her [Major Influencer](governance_architecture.md#defa-s47-major-influencer) kaydı da Temel Kayıttır ([Subcore 7-I §7.2 The Major-Influencer Record](../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record)).
       - [Article XXVI-D](../core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) kapsamındaki istisnai yetkilere ilişkin her Act Record da Temel Kayıttır (*Act Records for Exceptional Powers*).

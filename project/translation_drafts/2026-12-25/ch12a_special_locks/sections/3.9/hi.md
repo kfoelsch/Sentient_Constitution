@@ -1,6 +1,6 @@
 <!-- locale: hi -->
 <!-- source-file-sha256: 77b0b809e112e26ceb9f823c89818268b3ef9e450f6a0cca8a246be5fd80e108 -->
-<!-- canonical-section-sha256: a2ee44e8451737d2910f4d8d99cb9abdc02a46051efb96ac08e4245e2c01e64d -->
+<!-- canonical-section-sha256: e86ebe879a9b6ecc556c7ccf6887fd7a6b68eae884e5d209386f8883677a5962 -->
 <!-- source-title: 3.9 Risk Authority Standing Lock -->
 <!-- source-anchor: #39-risk-authority-standing-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -56,7 +56,7 @@
 **यह कितने समय तक रहती है:**
 
 - **अवधि तय करना:**
-  - **मूल अवधि वर्ग के अनुसार:** यह [अध्याय सत्रह §5 समयबद्ध समाधान, सारभूतता स्तर और विलंब-रोधी अनुशासन](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*समीक्षा की आवृत्ति*) के प्रमाणन अंतराल का पाँच गुना है, वर्गों के उलटे क्रम में, ताकि जोखिम वहन करने वाली प्रणाली या संस्था जितनी महत्वपूर्ण हो अवधि उतनी लंबी हो। किसी अपनाने वाले द्वारा तय छोटा प्रमाणन अंतराल इसे छोटा नहीं करता:
+  - **मूल अवधि वर्ग के अनुसार:** यह [अध्याय सोलह §5 समयबद्ध समाधान, सारभूतता स्तर और विलंब-रोधी अनुशासन](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*समीक्षा की आवृत्ति*) के प्रमाणन अंतराल का पाँच गुना है, वर्गों के उलटे क्रम में, ताकि जोखिम वहन करने वाली प्रणाली या संस्था जितनी महत्वपूर्ण हो अवधि उतनी लंबी हो। किसी अपनाने वाले द्वारा तय छोटा प्रमाणन अंतराल इसे छोटा नहीं करता:
     - **वर्ग A, B और C:**
       - **वर्ग A:** वर्ग P के पाँच प्रमाणन अंतराल;
       - **वर्ग B:** वर्ग L के पाँच प्रमाणन अंतराल;

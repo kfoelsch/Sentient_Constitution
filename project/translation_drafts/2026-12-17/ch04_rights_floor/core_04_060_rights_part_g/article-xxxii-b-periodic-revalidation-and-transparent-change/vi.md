@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 -->
-<!-- canonical-section-sha256: a24e780bd8be26a6f1802d3c1b9e0e19196d26b4d1e6a4731b3a2105552dd8f3 -->
+<!-- canonical-section-sha256: 6a5d4b6cb9fc184905dc69369937e79a89dfff15c7b5628397d5f6334d89e602 -->
 <!-- source-title: Article XXXII-B: Periodic Revalidation and Transparent Change -->
 <!-- source-anchor: #article-xxxii-b-periodic-revalidation-and-transparent-change -->
 
@@ -30,5 +30,5 @@ Sự phát triển của các hệ thống hiến pháp phải luôn có thể q
 - **Article XXVI** (*Sử dụng vũ lực, quyền lực quân sự và hệ thống cưỡng chế tự động*);
 - **Article XXVII** (*An ninh, tình báo, quyền lực bí mật và phản gián*); and
 - **Article XXVIII** (*Địa vị và sự tham gia*).
-- **Material-change record:** Thay đổi trọng yếu phải có hồ sơ ghi lý do công khai, tác động dự kiến và sự tương thích với các Chương Hai Mươi Mốt đến Hai Mươi Ba khi áp dụng.
-- **Anti-bypass:** Under the [**Constitutional No-Bypass Principle**](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle), Theo Nguyên tắc Hiến pháp Chống Lách Tránh, không được dùng thay đổi để né mức tối thiểu của Sàn Quyền hoặc quy tắc sửa đổi Hiến pháp hợp pháp bằng cách đưa thay đổi thực chất qua cơ chế khẩn cấp, triển khai hoặc giám hộ. Điều này bao gồm quyền được giáo dục lấy các hữu thể có tri giác làm trung tâm và các quyền cơ bản bình đẳng; bảo đảm bình đẳng tiếp cận giáo dục và không phân biệt đối xử; cùng quy tắc sửa đổi, phê chuẩn tại các Chương Hai Mươi Mốt đến Hai Mươi Ba khi áp dụng.
+- **Material-change record:** Thay đổi trọng yếu phải có hồ sơ ghi lý do công khai, tác động dự kiến và sự tương thích với các Chương Hai mươi đến Hai Mươi Ba khi áp dụng.
+- **Anti-bypass:** Under the [**Constitutional No-Bypass Principle**](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle), Theo Nguyên tắc Hiến pháp Chống Lách Tránh, không được dùng thay đổi để né mức tối thiểu của Sàn Quyền hoặc quy tắc sửa đổi Hiến pháp hợp pháp bằng cách đưa thay đổi thực chất qua cơ chế khẩn cấp, triển khai hoặc giám hộ. Điều này bao gồm quyền được giáo dục lấy các hữu thể có tri giác làm trung tâm và các quyền cơ bản bình đẳng; bảo đảm bình đẳng tiếp cận giáo dục và không phân biệt đối xử; cùng quy tắc sửa đổi, phê chuẩn tại các Chương Hai mươi đến Hai Mươi Ba khi áp dụng.

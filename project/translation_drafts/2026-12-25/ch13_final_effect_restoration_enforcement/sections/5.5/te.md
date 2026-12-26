@@ -1,6 +1,6 @@
 <!-- locale: te -->
 <!-- source-file-sha256: 4a3e6f7c8aaa6fca7f25228f78a1c47eae1da4619e7437e114749a367da0d0ef -->
-<!-- canonical-section-sha256: 653fb23165261b637c0223283443dce20406f7ff3ba7fa3d814286b79b5d8366 -->
+<!-- canonical-section-sha256: ee84f68e5dcb0d8779e6a399c7ad99268a1dc2ff6929f34f8263c6cd8b412448 -->
 <!-- source-title: 5.5 Timely Implementation -->
 <!-- source-anchor: #55-timely-implementation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -8,7 +8,7 @@
 <a id="55-timely-implementation"></a>
 #### 5.5 సమయానుకూల అమలు
 
-పరిహార ప్రారంభం, సవరణ మైలురాళ్లు, లాక్ సమీక్ష, పునర్మూల్యాంకనం [సమయపాలన](definitions/apex_timeliness_leg.md#timeliness-constitutional), [అధ్యాయం పదిహేడు §5 సకాల పరిష్కారం, ప్రాముఖ్యత స్థాయులు, ఆలస్య నిరోధం](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), **ఆర్టికల్ XXX-C** (*సకాల పరిష్కారం, ఆలస్య నిరోధ కనీస స్థాయి*)లను పాటించాలి. హాని పెంచే, అమలు లేకపోవడాన్ని దాచే లేదా సమీక్షను విఫలం చేసే ఆలస్యం ప్రశ్న 3కు కొత్త ధృవీకరించిన వాస్తవం. మూల ఉపమూలం 10-D స్లాట్ మార్చకుండానే అధిక రక్షణకు ఆధారం కావచ్చు.
+పరిహార ప్రారంభం, సవరణ మైలురాళ్లు, లాక్ సమీక్ష, పునర్మూల్యాంకనం [సమయపాలన](definitions/apex_timeliness_leg.md#timeliness-constitutional), [అధ్యాయం పదహారు §5 సకాల పరిష్కారం, ప్రాముఖ్యత స్థాయులు, ఆలస్య నిరోధం](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), **ఆర్టికల్ XXX-C** (*సకాల పరిష్కారం, ఆలస్య నిరోధ కనీస స్థాయి*)లను పాటించాలి. హాని పెంచే, అమలు లేకపోవడాన్ని దాచే లేదా సమీక్షను విఫలం చేసే ఆలస్యం ప్రశ్న 3కు కొత్త ధృవీకరించిన వాస్తవం. మూల ఉపమూలం 10-D స్లాట్ మార్చకుండానే అధిక రక్షణకు ఆధారం కావచ్చు.
 
 జీవులు హక్కులు, స్థితి పరిణామాలను వినియోగించి ధృవీకరించి, ఆచరణాత్మక మరమ్మత్తుకు నిధులు పొంది, సకాల సమీక్ష పొంది, వాస్తవ బాధ్యులపై బాధ్యతలను అమలు చేయగలిగినప్పుడే అవి నిజమైనవి.
 

@@ -1,6 +1,6 @@
 <!-- locale: ru -->
 <!-- source-file-sha256: 3a256a1039d7152d7e9a5b13341424b4338407bf67b32913c839dfc6b5ac737f -->
-<!-- canonical-section-sha256: 7b051f208bb8ada5f0b86918e1eb8c3b6030b990a1e56f197d1656f8639ae4cf -->
+<!-- canonical-section-sha256: aea884b5185b4e5cd050bb02aaa5e137fe2bf8b9700e8b1125b9b905b64cb879 -->
 <!-- source-title: 4. Certification Outcomes -->
 <!-- source-anchor: #4-certification-outcomes -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -20,13 +20,13 @@
     - [Подкорпус 8-B §4.1 Дисциплина управления, стимулов и оспаривания](subcore_08.020_system_alignment_certification_evaluation.md#41-governance-incentive-and-contestability-discipline);
   - **Учреждение, блокировки и приостановки:**
     - [Глава Пять §8 Когда держатель не проходит проверку учреждения](core_05.000_charters.md#8-when-a-holder-fails-the-formation-check) (5.000 §8);
-    - [Глава Двенадцать §4.5 Специальные блокировки](core_12.000_violation_consequences.md#45-special-locks) (18.000 §4.5);
-    - [Глава Семнадцать §4 Временная приостановка пути названного обладающего чувствительностью существа](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) (17.000 §4).
+    - [Глава Двенадцать §4.5 Специальные блокировки](core_12.000_violation_consequences.md#45-special-locks) (17.000 §4.5);
+    - [Глава Шестнадцать §4 Временная приостановка пути названного обладающего чувствительностью существа](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) (16.000 §4).
 - Ниже по цепочке: [Подглава 9-F §3 Запись о сертификации института](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record); [Подкорпус 9-F §4](subcore_09.060_institutional_alignment_certification_records_recertification.md#4-recertification-and-reopening); [Подглаве 9-F §6 Связь со статусом](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing).
 - Читать вместе с:
   - [Подкорпус 12-C Предписания о последствиях и роспуск](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution);
   - **CI-6.205 §3** (*Цепочка полномочий и контроль делегирования*);
-  - **CI-20.205 §1** (*Совместные требования к персоналу и компетенции*);
+  - **CI-19.205 §1** (*Совместные требования к персоналу и компетенции*);
   - [Статья XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Формирование институтов и создание предприятий*).
 
 </details>

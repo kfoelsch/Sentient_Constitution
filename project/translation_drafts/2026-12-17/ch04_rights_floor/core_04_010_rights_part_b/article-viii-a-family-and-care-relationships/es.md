@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: d536f59dc86dea30ad075224394aaa84e9ee71f344830b57ab2e6783a7a8d82f -->
+<!-- canonical-section-sha256: f2fabdeda1ec1a676d870447fcea57dd18dd4bce97afd0932a02d6a0359ae4d4 -->
 <!-- source-title: Article VIII-A: Family and Care Relationships -->
 <!-- source-anchor: #article-viii-a-family-and-care-relationships -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Trazabilidad</span></strong></summary>
 
 - Origen: Principios: [Capítulo Dos §7 Libertad](core_02.000_values_principles.md#7-freedom-bounded-agency), [§7.1 Disciplina de las limitaciones](core_02.000_values_principles.md#71-limitation-discipline) y [§5 Verdad](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint).
-- Destino: **VI-A** (*Dignidad e igual posición moral*); **VIII-B** (*Autonomía reproductiva y de linaje*); **VIII-E** (*Seres sintientes derivados y relación con el sistema progenitor*); **VIII-F** (*Seres sintientes en desarrollo, interés superior y capacidad gradual*); **VIII-G** (*No separación*); **VII-A** (*Autopropiedad del cuerpo*); **VII-B** (*Autopropiedad de la mente*); [Capítulo Veinticuatro](core_24.000_incorporation.md).
+- Destino: **VI-A** (*Dignidad e igual posición moral*); **VIII-B** (*Autonomía reproductiva y de linaje*); **VIII-E** (*Seres sintientes derivados y relación con el sistema progenitor*); **VIII-F** (*Seres sintientes en desarrollo, interés superior y capacidad gradual*); **VIII-G** (*No separación*); **VII-A** (*Autopropiedad del cuerpo*); **VII-B** (*Autopropiedad de la mente*); [Capítulo Veintitrés](core_22.000_incorporation.md).
 - Léase junto con: [Familia, cuidados, autonomía reproductiva e instanciación](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) (tema principal); **Artículo VIII-E** (*Derivación, instanciación y relación con el sistema progenitor*) para seres sintientes derivados y límites del sistema progenitor; [**Def.P3** *Ser sintiente en desarrollo, estándar del interés superior y capacidad gradual*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) para su tratamiento; Capítulo Tres *Relaciones familiares y de cuidado*; **Artículo VIII-G** (*No separación*) para la separación de relaciones de cuidado protegidas.
 
 </details>

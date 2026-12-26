@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 53832a1511ba3c8e35f91d1446950ddcb0348ff6795759991992eef84b7cc224 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: dfbae532949e5dae9b75774a8548e0c25c7ca4aa7400e1c81dc2ebc7b6676d48 -->
 <!-- source-title: 5.2 Unlawful or Unconstitutional Command Conduct -->
 <!-- source-anchor: #52-unlawful-or-unconstitutional-command-conduct -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,7 +19,7 @@
   - **第12章：**
     - [第12章§4.4.4](core_12.000_violation_consequences.md#444-collective-accountability)（12.000 §4.4.4）（*集団的説明責任と黙認参加*）；
     - [第12章§4.4.3](core_12.000_violation_consequences.md#443-duty-to-resist)（12.000 §4.4.3）（*違法または反憲法的指示に抵抗する義務*）。
-- 公正性と統治の文脈：第14章の最終指定が主な利害なら公正性系統の経路は[第16章](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)（16.000）、統治権限、管理または役割の正当性が実質的に歪む場合は[第20章](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship)（20.000）、違法または反憲法的命令が保護権利、異議、審査、救済に影響する場合は[第4章](core_04.000_rights_part_a.md#chapter-four-foundational-rights)（4.000）の権利最低基準。
+- 公正性と統治の文脈：第14章の最終指定が主な利害なら公正性系統の経路は[第15章](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)（15.000）、統治権限、管理または役割の正当性が実質的に歪む場合は[第19章](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship)（19.000）、違法または反憲法的命令が保護権利、異議、審査、救済に影響する場合は[第4章](core_04.000_rights_part_a.md#chapter-four-foundational-rights)（4.000）の権利最低基準。
 - 併読：
   - **説明責任：**
     - [説明責任](definitions/apex_accountability_leg.md#accountability)、

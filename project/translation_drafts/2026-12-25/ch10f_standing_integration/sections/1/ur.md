@@ -1,6 +1,6 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: 49f645030920b11f2b721a885aff1d23f1fb3adb6e56fcbc25ca1f2389e8038b -->
-<!-- canonical-section-sha256: 3db473e6600765c097db93deb06e23fcb8497587d12ad4c544cc5e9d9edb75c5 -->
+<!-- source-file-sha256: b0e50d974aad8a2dca24f0a82fd224d9bcecdc653fed7e81e84ce673043bfbe8 -->
+<!-- canonical-section-sha256: 2554df40a87f4e8a6eae4e04967353d200da97cecf724766ab9a3638e807e029 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -35,7 +35,7 @@
   - [تیرھواں باب](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) حتمی حیثیتی اثر، بحالی اور نفاذ رکھتا ہے۔
 - اہل ۷–۹ خلاف ورزی محور کا حیثیتی ریکارڈ [چودھواں باب](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) کو جاتا ہے، جو صرف خلاف آئین بدعملی کی نامزدگی (ACMD) طے کرتا ہے۔
   - اگر معاملہ [ذیلی باب 14-A §3 نمونے کے اطلاقات اور معیار کی ترسیل](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity) میں کسی حملے کی قسم سے ملتا ہو تو یہ فائل تصدیق شدہ حیثیت کے ریکارڈ کی بنیاد پر صرف یہ طے کرتی ہے کہ ذی شعور کو مشروط راستے سے باہر رکھا جائے یا نہیں۔ چودھواں باب ACMD کا الگ فیصلہ کرتا ہے۔
-- [سولہواں باب](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) کے فورم ان فیصلوں کی نگرانی کرتے ہیں۔ عمل کی غلطی یا اہم نئے حقائق کی تصدیق کرنے والا فورم حیثیت کا ریکارڈ الگ رکھ سکتا ہے یا اسے تازہ کرنے، درست کرنے یا بدلنے کا تقاضا کر سکتا ہے ([§3.5 تبدیلی صرف دسویں باب کے ذریعے](#35-changes-come-only-through-chapter-ten))۔
+- [سولہواں باب](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) کے فورم ان فیصلوں کی نگرانی کرتے ہیں۔ عمل کی غلطی یا اہم نئے حقائق کی تصدیق کرنے والا فورم حیثیت کا ریکارڈ الگ رکھ سکتا ہے یا اسے تازہ کرنے، درست کرنے یا بدلنے کا تقاضا کر سکتا ہے ([§3.5 تبدیلی صرف دسویں باب کے ذریعے](#35-changes-come-only-through-chapter-ten))۔
 
 **دائرہ:** یہ فائل اس ترتیب سے کام کرتی ہے اور [§4.4 کارروائی کی ترتیب](#44-processing-order) مکمل ترتیب طے کرتا ہے۔
 

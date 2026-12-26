@@ -8,7 +8,7 @@ AI 지원 번역 초안, 미검토. 영어 원문 `definitions/accountability_an
 <summary><strong><span style="color: #2563eb;">추적 정보</span></strong></summary>
 
 - 하위 근거:
-  - [제22장 §6 절차 시험 2](../../../../../../../core_22.000_amendment_ratification.md#6-procedural-test-2--procedural-validity-and-publication-integrity) (22.000 §6) (*제안된 개정안*) 및 [§3.2 제안, 청문 및 의견 제출 기간](../../../../../../../core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (29.000 §3.2);
+  - [제21장 §6 절차 시험 2](../../../../../../../core_20.000_amendment_ratification.md#6-procedural-test-2--procedural-validity-and-publication-integrity) (21.000 §6) (*제안된 개정안*) 및 [§3.2 제안, 청문 및 의견 제출 기간](../../../../../../../core_20.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (29.000 §3.2);
   - [Subcore 7-B §6 시점, 응답 및 거부권 없음](../../../../../../../subcore_07.020_public_policy_office.md#6-timing-response-and-no-veto) (*결정 전에 공개된 평가*); 그리고
   - 공개 응답 후 제안된 [실질적 구속 행위](../../../../definitions/governance_architecture.md#defa-s33-materially-binding-act)를 결정하는 기타 절차.
 - 다음 항목과 함께 읽기:
@@ -31,7 +31,7 @@ AI 지원 번역 초안, 미검토. 영어 원문 `definitions/accountability_an
       - **완전성:** 공표에는 다음이 명시됩니다.
         - **제안 및 변경 사항:** 제안된 정확한 문구 또는 조건, 제안의 범위, 변경되는 조항이나 규칙;
         - **영향 및 응답:** 영향을 받을 가능성이 있는 대상과 방식, 예상 효과, 응답 및 이의 제기 경로; 그리고
-        - **절차별 추가 사항:** 담당 절차가 요구하는 추가 항목(개정안은 [제22장 §5 정당화 입증 책임 및 공개 추적성](../../../../../../../core_22.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability)에 따른 정당화 포함).
+        - **절차별 추가 사항:** 담당 절차가 요구하는 추가 항목(개정안은 [제21장 §5 정당화 입증 책임 및 공개 추적성](../../../../../../../core_20.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability)에 따른 정당화 포함).
       - **구체성:** 영향을 받는 독자가 자신에게 무엇이 바뀌는지 알 수 있고 구체적으로 이의를 제기할 수 있을 만큼 상세합니다.
       - **적시성:** 결정 전 지정된 응답 기간 이상으로 공표합니다. 담당 절차가 그 기간을 정하고 중요도에 맞게 조정하되, 담당 절차 또는 [CJS-0.105 §4 응답 기간 명칭](../../../../../../../corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names)이 정한 최저 기간보다 짧아서는 안 됩니다.
       - **공식 기록 경로에 게시:** 결정의 근거가 될 [공식 기록 경로](../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity)에 게시하고 [기록 무결성](../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity)에 따라 보존하여, 무엇이 언제 어떤 문구로 제안되었는지 나중에 재구성할 수 있게 합니다.
@@ -41,7 +41,7 @@ AI 지원 번역 초안, 미검토. 영어 원문 `definitions/accountability_an
   - **주의 수준은** 행위의 중요도에 비례합니다. 중요도가 낮은 사안에는 짧은 공지와 기간을 사용할 수 있습니다. 실질적 구속 행위에 필요한 정확한 문구, 기록된 변경사항 또는 응답 경로는 어떤 수준 조정으로도 생략할 수 없습니다.
   - **범위 밖:**
     - **본안 및 결정 권한:** 제안이 본안상 옳은지, 누가 결정할 수 있는지, 응답을 어떻게 반영할지는 담당 절차가 정합니다;
-    - **초기 비상 조치:** 비상 조치에는 자체 규칙([제17장 §5.1 비상 조치 및 지속 입증 책임](../../../../../../../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden))이 적용됩니다. 다만 이를 지속하거나 영구화하는 결정에는 공표 무결성이 전면 적용됩니다; 그리고
+    - **초기 비상 조치:** 비상 조치에는 자체 규칙([제16장 §5.1 비상 조치 및 지속 입증 책임](../../../../../../../core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden))이 적용됩니다. 다만 이를 지속하거나 영구화하는 결정에는 공표 무결성이 전면 적용됩니다; 그리고
     - **보호를 위해 비공개된 자료:** 사생활, 안전 또는 보안 규칙에 따라 보류된 자료는 공식 기록 열람에 관한 [기록 무결성](../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity)의 규정대로 공개하는 대신 설명합니다.
 <a id="publication-integrity-constitutional-a"></a>
 - **측정 및 평가 방법**

@@ -9,7 +9,7 @@
 <summary><strong><span style="color: #2563eb;">Dấu vết / liên kết nguồn</span></strong></summary>
 
 - Nguồn cấp dưới:
-  - [Chapter Twenty-Two §6 Procedural Test 2](../core_22.000_amendment_ratification.md#6-procedural-test-2--procedural-validity-and-publication-integrity) (22.000 §6) (*một đề xuất sửa đổi*) và [§3.2 Proposal, Hearing, and Comment Window](../core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (29.000 §3.2);
+  - [Chapter Twenty-One §6 Procedural Test 2](../core_20.000_amendment_ratification.md#6-procedural-test-2--procedural-validity-and-publication-integrity) (21.000 §6) (*một đề xuất sửa đổi*) và [§3.2 Proposal, Hearing, and Comment Window](../core_20.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (29.000 §3.2);
   - [Subcore 7-B §6 Timing, Response, and No Veto](../subcore_07.020_public_policy_office.md#6-timing-response-and-no-veto) (*đánh giá được công bố trước quyết định*); và
   - mọi quy trình khác quyết định một [materially binding act](governance_architecture.md#defa-s33-materially-binding-act) được đề xuất sau khi đã nhận phản hồi công khai.
 - Đọc cùng:
@@ -32,7 +32,7 @@
       - **Đầy đủ:** Nội dung công bố nêu:
         - **Đề xuất và thay đổi:** Nguyên văn hoặc điều khoản chính xác được đề xuất, phạm vi đề xuất và các điều khoản hoặc quy tắc mà nó sửa đổi;
         - **Tác động và phản hồi:** Ai có khả năng bị ảnh hưởng và theo cách nào, tác động dự kiến, cùng con đường phản hồi và phản đối; và
-        - **Phần bổ sung riêng của quy trình:** Các yếu tố bổ sung mà quy trình chủ trì yêu cầu (đối với sửa đổi, gồm căn cứ theo [Chapter Twenty-Two §5 Burden of Justification and Public Traceability](../core_22.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability)).
+        - **Phần bổ sung riêng của quy trình:** Các yếu tố bổ sung mà quy trình chủ trì yêu cầu (đối với sửa đổi, gồm căn cứ theo [Chapter Twenty-One §5 Burden of Justification and Public Traceability](../core_20.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability)).
       - **Cụ thể:** Đủ chi tiết để người đọc chịu ảnh hưởng biết điều gì sẽ đổi với mình và nêu được phản đối cụ thể.
       - **Kịp thời:** Công bố trước quyết định ít nhất bằng khoảng thời gian phản hồi đã nêu. Quy trình chủ trì xác định thời hạn và điều chỉnh theo mức độ trọng yếu; thời hạn không được ngắn hơn mức sàn do quy trình chủ trì hoặc [CJS-0.105 §4 Time-Window Names](../corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names) đặt ra.
       - **Trên đường dẫn hồ sơ chính thức:** Công bố trên [đường dẫn hồ sơ chính thức](accountability_and_redress.md#defa-s117-record-integrity) làm căn cứ cho quyết định và lưu theo [Record Integrity](accountability_and_redress.md#defa-s117-record-integrity), để sau này có thể tái dựng điều gì được đề xuất, khi nào và bằng câu chữ nào.
@@ -42,7 +42,7 @@
   - Mức độ cẩn trọng tỷ lệ với tính trọng yếu của hành vi. Việc ít trọng yếu có thể dùng thông báo và thời hạn ngắn. Không mức độ nào loại bỏ nguyên văn, thay đổi đã ghi nhận hoặc con đường phản hồi đối với hành vi ràng buộc trọng yếu.
   - **Ngoài phạm vi:**
     - **Nội dung thực chất và thẩm quyền quyết định:** đề xuất đúng về nội dung hay không, ai có thể quyết định và cân nhắc phản hồi ra sao thuộc quy trình chủ trì;
-    - **Biện pháp khẩn cấp ban đầu:** biện pháp khẩn cấp tuân theo quy tắc riêng ([Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)), dù Tính toàn vẹn của việc công bố áp dụng đầy đủ cho quyết định tiếp tục hoặc làm chúng thành vĩnh viễn; và
+    - **Biện pháp khẩn cấp ban đầu:** biện pháp khẩn cấp tuân theo quy tắc riêng ([Chapter Sixteen §5.1 Emergency Measures and Continuation Burden](../core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)), dù Tính toàn vẹn của việc công bố áp dụng đầy đủ cho quyết định tiếp tục hoặc làm chúng thành vĩnh viễn; và
     - **Tài liệu được giữ lại để bảo vệ:** tài liệu bị giữ theo quy tắc quyền riêng tư, an toàn hoặc an ninh được mô tả thay vì hiển thị, theo quy định về chế độ xem hồ sơ chính thức tại [Record Integrity](accountability_and_redress.md#defa-s117-record-integrity).
 <a id="publication-integrity-constitutional-a"></a>
 - **Cách đo lường và đánh giá**

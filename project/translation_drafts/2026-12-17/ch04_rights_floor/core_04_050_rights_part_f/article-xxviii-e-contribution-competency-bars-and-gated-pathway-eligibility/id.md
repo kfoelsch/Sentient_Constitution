@@ -14,7 +14,7 @@
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation)
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)
 - [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
-- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Nineteen §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - [Subcore 10-B](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) · [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) · XXVIII-F
 
 </details>
@@ -43,7 +43,7 @@
 
 Kelayakan partisipasi biasa, peran tepercaya, pengawasan, suara tata kelola atau partisipasi pemangku kepentingan harus berdasar aturan terbit dan bukti kini yang dapat diperiksa, bukan reputasi, ukuran atau prestise lalu saja. [§](definitions/community_and_fairness.md#defp-i10-ordinary-participation)
 
-- Partisipasi biasa termasuk suara tata kelola tetap terbuka bagi yang memenuhi aturan terbit dan tidak terkunci aktif. Aturan mengikuti Bab Sepuluh, terus dapat diaudit dan diperbarui saat bukti kini berubah. [§6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- Partisipasi biasa termasuk suara tata kelola tetap terbuka bagi yang memenuhi aturan terbit dan tidak terkunci aktif. Aturan mengikuti Bab Sepuluh, terus dapat diaudit dan diperbarui saat bukti kini berubah. [§6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - Kontribusi terverifikasi dicatat terpisah sebagai Sifat Kontribusi positif saja pada Sumbu Kontribusi menurut 10-B §4. Ini dapat mendukung izin atau peran tepercaya. Tidak pernah menghapus, mengimbangi, merata-ratakan atau mengganti temuan kerugian yang belum selesai; peran terbatas saat penilaian ulang ada di XXVIII-F. [10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) [§](definitions/standing.md#defa34-contribution-nature) [§4.4](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) [XXVIII-F](#article-xxviii-f-violations-and-standing-locks)
 
 Sebagian peran tepercaya atau berisiko memerlukan keterampilan terbukti menurut Bab Sebelas §3.2. [§3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)

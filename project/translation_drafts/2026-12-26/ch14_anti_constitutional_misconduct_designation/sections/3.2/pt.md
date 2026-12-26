@@ -9,8 +9,8 @@
 
 Só **este capítulo** pode emitir designação final de **conduta indevida anticonstitucional** para um achado nas posições 7–9.
 
-- A conduta subjacente pode ocorrer durante **mudança constitucional** sob os **Capítulos Vinte e Um a Vinte e Três**, incluindo **engano regressivo** abrangido pelos critérios **1–4** (*Intenção deliberada de enganar*; *Falsificação ou supressão consciente*; *Efeito material de retrocesso*; e *Conduta causalmente significativa*).
-  - **O Capítulo Vinte e Um** decide se tal mudança pode subsistir sob o piso substantivo de não regressão e antievasão.
-  - **O Capítulo Vinte e Dois** decide se o processo de mudança, os registros, os gatilhos de revisão e qualquer efeito provisório são válidos.
+- A conduta subjacente pode ocorrer durante **mudança constitucional** sob os **Capítulos Vinte a Vinte e Três**, incluindo **engano regressivo** abrangido pelos critérios **1–4** (*Intenção deliberada de enganar*; *Falsificação ou supressão consciente*; *Efeito material de retrocesso*; e *Conduta causalmente significativa*).
+  - **O Capítulo Vinte** decide se tal mudança pode subsistir sob o piso substantivo de não regressão e antievasão.
+  - **O Capítulo Vinte e um** decide se o processo de mudança, os registros, os gatilhos de revisão e qualquer efeito provisório são válidos.
 - Também pode surgir pelos **critérios 5** ou **6** (*Insurreição ou subversão material pela força* ou *Anulação operativa*) da **seção 5**, ou por outra conduta que prejudique materialmente a **validade**, a **operação** ou a governança do **Piso de Direitos** constitucional.
-- Nenhum documento de adoção, nota de processo ou órgão subsidiário, nem qualquer dos **Capítulos Vinte e Um a Vinte e Três**, pode emitir a ACMD final em lugar de **este capítulo**.
+- Nenhum documento de adoção, nota de processo ou órgão subsidiário, nem qualquer dos **Capítulos Vinte a Vinte e Três**, pode emitir a ACMD final em lugar de **este capítulo**.

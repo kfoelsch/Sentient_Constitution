@@ -5,7 +5,7 @@ Projet de traduction assistée par IA, non révisé et non publié. Source angla
 <details>
 <summary><strong>Trace</strong></summary>
 
-- Responsable : [Chapitre Seize §5.1 Saisines](../core_16.000_forum.md#51-intakes) ; à lire avec [§5.4 Contestations des dossiers de certification](../core_16.000_forum.md#54-contests-of-certification-records), [§5.5 Contestations des dossiers de qualité pour agir](../core_16.000_forum.md#55-contests-of-standing-records) et [§5.6 Contestations des dossiers de transition d’adoption](../core_16.000_forum.md#56-contests-of-adoption-transition-records).
+- Responsable : [Chapitre Quinze §5.1 Saisines](../core_15.000_forum.md#51-intakes) ; à lire avec [§5.4 Contestations des dossiers de certification](../core_15.000_forum.md#54-contests-of-certification-records), [§5.5 Contestations des dossiers de qualité pour agir](../core_15.000_forum.md#55-contests-of-standing-records) et [§5.6 Contestations des dossiers de transition d’adoption](../core_15.000_forum.md#56-contests-of-adoption-transition-records).
 - À lire avec [Affaire directe](forums_and_routing.md#defa23-direct-case), [Dossier d’affaire du forum](forums_and_routing.md#defa25-forum-case-record), [Dossier de qualité pour agir](standing.md#defa312-standing-record), [Dossier de transition d’adoption](adoption_and_transition.md#defc-i3-adoption-transition-record), [Siège de contestation](governance_architecture.md#defa-s31-contest-seat) et [Contestabilité](accountability_and_redress.md#defa-s16-contestability).
 </details>
 

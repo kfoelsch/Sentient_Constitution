@@ -3,10 +3,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Thirteen Final Standing Effect, Restoration, and Enforcement](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 13-A**. Until 2026-11-21 its text was in the former Chapter Nineteen, now Chapter Thirteen: §3 was the body of §3.4 (*Gatekeeper Checks Across Adopters and Levels of Trust*), and §4 was the body of §5.2 (*Remedy-System Durability*), including the remedy-parity funding minimum. Chapter Thirteen keeps one line for each guarantee and links the full text here.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Thirteen Final Standing Effect, Restoration, and Enforcement](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 13-A**. Until 2026-11-21 its text was in the former Chapter Nineteen (*Final Standing Effect, Restoration, and Enforcement*), now Chapter Thirteen: §3 was the body of §3.4 (*Gatekeeper Checks Across Adopters and Levels of Trust*), and §4 was the body of §5.2 (*Remedy-System Durability*), including the remedy-parity funding minimum. Chapter Thirteen keeps one line for each guarantee and links the full text here.
 >
 > **Upstream:** [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement), which keeps the final standing effect, anti-aggregation, the plain statement of effect, public notice, restoration, and the other enforcement-realism rules whole, and one line for each guarantee in this file.
-> **Downstream:** [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*); [CS-4.320 §9](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-9-cross-jurisdiction-execution-and-anti-evasion-controls) (*Cross-jurisdiction execution and anti-evasion controls*).
+> **Downstream:** [CI-18.210](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*); [CS-4.320 §9](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-9-cross-jurisdiction-execution-and-anti-evasion-controls) (*Cross-jurisdiction execution and anti-evasion controls*).
 
 </details>
 
@@ -19,7 +19,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Thirteen Final Standing Effect, Restoration, and Enforcement](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement).
+- Upstream: [Chapter Thirteen Final Standing Effect, Restoration, and Enforcement](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) (13.000).
 - Read with: [Subcore 12-A Special Locks in Detail](subcore_12.010_special_locks.md#subcore-12-a-special-locks-in-detail).
 
 </details>
@@ -35,8 +35,8 @@ Subcore 13-A is the constitutional owner of two sets of detail that Chapter Thir
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Thirteen Final Standing Effect, Restoration, and Enforcement](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement).
-- Read with: [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions).
+- Upstream: [Chapter Thirteen Final Standing Effect, Restoration, and Enforcement](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) (13.000).
+- Read with: [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) (12.000 §3.4).
 
 </details>
 
@@ -67,8 +67,8 @@ Two adopters that trust each other are tempted to share more than they should, a
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects).
-- Read with: [Chapter Thirteen §5.3 Cross-Jurisdiction Continuity](core_13.000_final_effect_restoration_enforcement.md#53-cross-jurisdiction-continuity).
+- Upstream: [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (13.000 §3.1).
+- Read with: [Chapter Thirteen §5.3 Cross-Jurisdiction Continuity](core_13.000_final_effect_restoration_enforcement.md#53-cross-jurisdiction-continuity) (13.000 §5.3).
 
 </details>
 
@@ -81,7 +81,7 @@ This section sets out how a [Gatekeeper Check](definitions/inter_adopter_relatio
 **The gatekeeper check and the levels of trust:**
 
 - **Finding the custodian and trust:**
-  - **Finding the custodian:** A gatekeeper at one adopter sends a gatekeeper check under [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) to the record custodian of the adopter that holds the effect. It uses the office-level contact named in that adopter's [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter) or, until the Adoption Charter is published, in its [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) ([Chapter Twenty-Two §12.4 Adoption Transition Record and Adoption Charter](core_22.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter)).
+  - **Finding the custodian:** A gatekeeper at one adopter sends a gatekeeper check under [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) to the record custodian of the adopter that holds the effect. It uses the office-level contact named in that adopter's [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter) or, until the Adoption Charter is published, in its [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) ([Chapter Twenty-One §12.4 Adoption Transition Record and Adoption Charter](core_21.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter)).
   - **Levels of trust:** Each adopter decides the level of trust it extends to each other adopter. The default is the public level. The levels of trust are:
     - **Public level:** the adopter reads the other's public notices under [Chapter Thirteen §3.3 Public Notice of Violation Findings](core_13.000_final_effect_restoration_enforcement.md#33-public-notice-of-violation-findings) and answers lock checks under the lock floor below, and nothing more. It sends and receives no other gatekeeper checks.
     - **Notice level:** the public level, plus recognition of the other adopter's decision packages under [CS-4.320 §9 Cross-Jurisdiction Execution and Anti-Evasion Controls](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-9-cross-jurisdiction-execution-and-anti-evasion-controls), so that a lock or remedy can be recognized and acted on.
@@ -103,13 +103,13 @@ This section sets out how a [Gatekeeper Check](definitions/inter_adopter_relatio
   - **Who decides:**
     - The adopter's Institutional Forum decides, under the forum authority assignment named in its Adoption Charter or Adoption Transition Record. That forum must be separate from the record custodian seat for the Standing Records it decides about. An adopter with no forum authority assignment, even a provisional one, extends only the public level. An adopter whose entries are still provisional extends no more than the notice level.
     - Technical Forum Domains advise the Institutional Forum on privacy and security, including custody practice, key handling, and audit. Their advice is published with the decision.
-    - A decision that departs from that advice must meet [High Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny): written reasons that answer the advice, publication, and review by the adopter's own [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), which is separate from the Institutional Forum that decided. Where that Integrity Forum cannot sit independently, the cross-forum anti-self-judging rule in [Chapter Sixteen §6 Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) applies, and its backup routing uses a forum of the same adopter.
+    - A decision that departs from that advice must meet [High Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny): written reasons that answer the advice, publication, and review by the adopter's own [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), which is separate from the Institutional Forum that decided. Where that Integrity Forum cannot sit independently, the cross-forum anti-self-judging rule in [Chapter Fifteen §6 Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) applies, and its backup routing uses a forum of the same adopter.
     - **Review stays inside the adopter:** No decision on a level of trust, and no review of one, is referred to a forum of another adopter or to any forum outside the deciding adopter.
   - **Conflicts and publication:**
-    - **Shared forums:** A forum shared with other adopters under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*) counts as the adopter's own only where the published sharing agreement says so. It never decides the level of trust toward an adopter it also serves. That decision goes, under the anti-self-judging rule in [Chapter Sixteen §6 Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture), to a forum of the deciding adopter that does not serve the other adopter. Recusal under [CF-16.410 §7 Recusal Triggers](corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md#cf-16410-7-recusal-triggers) applies to its members.
+    - **Shared forums:** A forum shared with other adopters under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*) counts as the adopter's own only where the published sharing agreement says so. It never decides the level of trust toward an adopter it also serves. That decision goes, under the anti-self-judging rule in [Chapter Fifteen §6 Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture), to a forum of the deciding adopter that does not serve the other adopter. Recusal under [CF-15.410 §7 Recusal Triggers](corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md#cf-15410-7-recusal-triggers) applies to its members.
     - The decision, its reasons, and the advice are published in the Adoption Charter. Raising or lowering a level of trust is a new dated version.
 - **Lowering a level of trust:** An adopter lowers a level of trust on published reasons, for example passing a gatekeeper answer on, refusing an audit, or a failure in record custody or key practice, and gives notice to the other adopter. The Institutional Forum decides whether the lowering is urgent and says so in its reasons. An urgent lowering takes effect on notice. Any other lowering takes effect at the end of the **lowering notice period**, which is fourteen calendar days from the notice. Lowering a level of trust does not end a lock already in force; [Chapter Thirteen §5.3 Cross-Jurisdiction Continuity](core_13.000_final_effect_restoration_enforcement.md#53-cross-jurisdiction-continuity) still applies through forums and law.
-- **Whose decision it is:** A level of trust is the deciding adopter's own decision. The adopter on the other side has no right to contest it, and no forum hears it on that adopter's application. Two checks stay inside the deciding adopter: a sentient under that adopter's authority may challenge the decision through that adopter's own forum process, and a departure from technical advice meets High Scrutiny as set out above. Where a challenge alleges that the deciding forum was itself biased, captured, or conflicted, the cross-forum anti-self-judging rule in [Chapter Sixteen §6 Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) applies.
+- **Whose decision it is:** A level of trust is the deciding adopter's own decision. The adopter on the other side has no right to contest it, and no forum hears it on that adopter's application. Two checks stay inside the deciding adopter: a sentient under that adopter's authority may challenge the decision through that adopter's own forum process, and a departure from technical advice meets High Scrutiny as set out above. Where a challenge alleges that the deciding forum was itself biased, captured, or conflicted, the cross-forum anti-self-judging rule in [Chapter Fifteen §6 Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) applies.
 
 **Keys and escape:**
 
@@ -122,12 +122,12 @@ This section sets out how a [Gatekeeper Check](definitions/inter_adopter_relatio
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Thirteen §5 Enforcement Realism and Remedy Systems](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems).
-- Read with: [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions).
+- Upstream: [Chapter Thirteen §5 Enforcement Realism and Remedy Systems](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (13.000 §5).
+- Read with: [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) (12.000 §3.4).
 
 </details>
 
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [Remedy Systems and Institutional Redress Capacity](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Remedy Systems and Institutional Redress Capacity](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity).
 
 *In plain terms: remedy bodies need real staff, money, and independence, and remedies must be funded at least as well as locks and enforcement.*
 
@@ -159,11 +159,11 @@ Child protection, environmental enforcement, benefits administration, detention 
 
 Those systems must meet the standards below, and each body has its own role:
 
-- **Timing:** the [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) tier milestones and pipeline-stage windows.
-- **Capacity and measurement:** the published capacity, measurement, and milestone standards under [Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains). Technical Forums set and maintain those standards; they are not the command hierarchy for remedy systems or institutions.
-- **Who answers for performance:** accountability for staffing, funding, backlog, succession, and performance remains with the [primary-stakes](core_16.000_forum.md#4-default-venue-and-primary-stakes) forum family:
-  - ordinarily [Institutional](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) forums; or
-  - [Integrity](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) forums where capture, process failure, or system-alignment collapse is primary.
+- **Timing:** the [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) tier milestones and pipeline-stage windows.
+- **Capacity and measurement:** the published capacity, measurement, and milestone standards under [Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains). Technical Forums set and maintain those standards; they are not the command hierarchy for remedy systems or institutions.
+- **Who answers for performance:** accountability for staffing, funding, backlog, succession, and performance remains with the [primary-stakes](core_15.000_forum.md#4-default-venue-and-primary-stakes) forum family:
+  - ordinarily [Institutional](core_16.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) forums; or
+  - [Integrity](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) forums where capture, process failure, or system-alignment collapse is primary.
 
 The following violate this rule where they foreseeably nullify challenge or remedy:
 
@@ -175,7 +175,7 @@ The following violate this rule where they foreseeably nullify challenge or reme
   - dependence on a single fragile office; or
   - chronic milestone failure.
 
-Under-appointment of **Integrity**, **Constitutional**, or **Environment** forum benches, or of **Technical Forum Domains** benches that hear sentience-status adjudication, is a durability failure under this section, read with [Chapter Twenty §3.2.5 Forum Appointment Independence Requirement](core_20.000_governance.md#325-forum-appointment-independence-requirement).
+Under-appointment of **Integrity**, **Constitutional**, or **Environment** forum benches, or of **Technical Forum Domains** benches that hear sentience-status adjudication, is a durability failure under this section, read with [Chapter Nineteen §3.2.5 Forum Appointment Independence Requirement](core_19.000_governance.md#325-forum-appointment-independence-requirement).
 
 <a id="remedy-parity-funding-minimum"></a>
 **Remedy-parity funding minimum.** For each system class an adopter administers:
@@ -185,7 +185,7 @@ Under-appointment of **Integrity**, **Constitutional**, or **Environment** forum
   - **Public figures:** the ratio must be published with the [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) tripwire figures.
 - **Departures and the tripwire:**
   - **Departing from parity:** an adopter that departs from parity must:
-    - record the reasons under [Chapter Twenty §5.1 Stewardship Direction](core_20.000_governance.md#51-stewardship-direction); and
+    - record the reasons under [Chapter Nineteen §5.1 Stewardship Direction](core_19.000_governance.md#51-stewardship-direction); and
     - show, on the integration record, that remedy commencement and restoration review are nonetheless meeting their tier windows.
   - **Parity and the tripwire stay separate:**
     - budget parity does not excuse a tripped [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) tripwire; and

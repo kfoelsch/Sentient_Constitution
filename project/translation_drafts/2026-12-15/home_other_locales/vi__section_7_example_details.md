@@ -12,7 +12,7 @@ So sánh hành vi theo cách mô tả với bản chất thực của nó. Yêu 
 
 <!-- §7.2 canonical home and owner floor -->
 
-Nơi chuẩn của cụm này là tiểu lõi Tham gia 3-O. Chương Hai mươi §6.3 đặt mức sàn quản trị cho yêu cầu tổng hợp. [3-O](../../../../subcore_03.090_band_participation.md#subcore-3-o-participation-definitions) · [§6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice)
+Nơi chuẩn của cụm này là tiểu lõi Tham gia 3-O. Chương Mười chín §6.3 đặt mức sàn quản trị cho yêu cầu tổng hợp. [3-O](../../../../subcore_03.090_band_participation.md#subcore-3-o-participation-definitions) · [§6.3](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice)
 
 <!-- §7.2 Anti-bypass. Current-source candidate, unreviewed. -->
 

@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: 8561d2e947cbe3bf1682a4cd0b346d31d0f256050e7f6d03972c54c63301841d -->
+<!-- canonical-section-sha256: 07291aac78e073cc3e164614b6d074ccab00f01e4ba2f16a6a8cd1fadf1aa969 -->
 <!-- source-title: Article XVI-C: Funding Integrity -->
 <!-- source-anchor: #article-xvi-c-funding-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <summary><strong><span style="color: #2563eb;">追跡</span></strong></summary>
 
 - 上流の根拠: 原則, 章 2 · [§19 インセンティブ整合とシステムの乗っ取り](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [条 XVI 影響と腐敗防止保障](#article-xvi-influence-and-anti-corruption-safeguards)
-- 併読: [サブコア 4-F §6 贈与、外見上の利益相反と資金調達の廉潔性](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [章 13 §5.2 救済制度の耐久性](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) · [章 16 §3.2.2 インセンティブと代替禁止](core_16.000_forum.md#322-incentives-and-non-substitution)
+- 併読: [サブコア 4-F §6 贈与、外見上の利益相反と資金調達の廉潔性](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [章 13 §5.2 救済制度の耐久性](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) · [章 16 §3.2.2 インセンティブと代替禁止](core_15.000_forum.md#322-incentives-and-non-substitution)
 </details>
 
 <br>

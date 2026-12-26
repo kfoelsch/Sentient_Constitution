@@ -1,6 +1,6 @@
 <!-- locale: tr -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 609939527533807076d12c451dd3a6bd4e096dc3b72db3d46c891e6650bc75b0 -->
+<!-- canonical-section-sha256: c564312d878ccccf1f060a064feaef06b2747dbfc474be0f7dfd0eee23642ae2 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
 - Üçüncü Bölümün tanımladığı Sistem Şartı, Kurum Şartı, Şart Rol Haritası, Kurulmuş Taraf ve İşleten Taraf terimlerini uygular. Bunları yeniden tanımlamaz ([3.000](core_03.000_definitions_home.md#chapter-three-foundational-definitions)).
 - Altıncı Bölüm §6 burada anlatılan Şart Rol Haritasını gerektirir (*Yayımlanan Yerleşim, Boşluk ve Yerine Geçme*).
 - [8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) kapsam ve sınır tespitleri için Sistem Şartını okur, [9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) bir kurumun kuruluş denetimi beyanını sınar.
-- Subcore 10-B §7 rol haritasını statü kayıtlarına uygular, Yirmi İkinci Bölüm §3.3 Kurum Şartı uyuşmazlıklarını ele alır.
+- Subcore 10-B §7 rol haritasını statü kayıtlarına uygular, Yirmi birinci Bölüm §3.3 Kurum Şartı uyuşmazlıklarını ele alır.
 - **CI-6.205 §7** (*Kurumsal Tasarım, Güçler Ayrılığı ve Yetki Muhafazası*) tam alan şablonunu, inceleme listesini ve kuruluş usulünü içerir. Daha sıkı olabilir, bu bölümü daraltamaz.
 
 Üç bölüm tek bir zincir olarak çalışır:
@@ -42,4 +42,4 @@ Diğer bölümler burada atıf yapılan tanımları, koltuk kurallarını, stat�
 - bir görev sahibinin denetimde başarısız olması (**§8**);
 - değişiklik, inceleme ve kapsam uyumsuzluğu (**§9**).
 
-Koltukları ve görev ayrılığını Altıncı Bölüme, tanımları Üçüncü Bölüme, Kurum Şartı uyuşmazlıklarını Yirmi İkinci Bölüm §3.3'e bırakır.
+Koltukları ve görev ayrılığını Altıncı Bölüme, tanımları Üçüncü Bölüme, Kurum Şartı uyuşmazlıklarını Yirmi birinci Bölüm §3.3'e bırakır.

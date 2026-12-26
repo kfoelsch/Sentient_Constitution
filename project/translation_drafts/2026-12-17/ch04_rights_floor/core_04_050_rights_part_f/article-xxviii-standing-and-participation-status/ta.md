@@ -1,6 +1,6 @@
 <!-- locale: ta -->
 <!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
-<!-- canonical-section-sha256: f7e40a7efa6a7c5d849129fd7dd9d2cb868f90cfa8bf915da21bbeaa48895e23 -->
+<!-- canonical-section-sha256: 38380419e2acc79f173148473dc505e09a52c83e2a7f0c7be32a7d4199aab1d1 -->
 <!-- source-title: Article XXVIII: Standing and Participation Status -->
 <!-- source-anchor: #article-xxviii-standing-and-participation-status -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -41,7 +41,7 @@
 [§](core_00.000_preamble.md#two-constitutional-aims)
 
 - செழிப்பு. உயிர்கள் செல்லுபடியான, பல்வகை, தணிக்கை செய்யக்கூடிய பாதைகளில் பணித் தகுதியைப் பெறவும் எதிர்க்கவும் முடியும். பதிவுகள், விளைவுகள், பூட்டுகள் கண்ணியம், உரிமைக் குறைந்தபட்சம் அல்லது பங்குதாரர் நிலையை மாற்றாது. பாதைகள் தற்போதைய காணக்கூடிய எதிர்க்கக்கூடிய ஆதாரத்தைச் சாரும், பெயர், அளவு அல்லது பழைய புகழை மட்டும் அல்ல. [P-S6.1](definitions/collective_choice_and_association.md#defp-s61-stakeholder)
-- தொடர்ச்சி. தகுதி விதிகள் மறுஆய்வுக்குரிய, விகிதாசாரமான, திருத்தத்திற்குப் பின் மீட்டமைக்கக்கூடியவையாக இருக்க வேண்டும். பதினான்காம் அத்தியாயத்தின் அரசியலமைப்புவிரோதத் தவறு அறிவிப்பும் 20 §6.1 உம் முழு ஈடு வரை அடிப்படை அரசியல் குரலை நிறுத்தும் நிலை தவிர, அடிப்படை அரசியலமைப்புக் குரலிலிருந்து நிரந்தர விலக்காக மாறக்கூடாது. [A3.11](definitions/standing.md#defa311-standing-lock) [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- தொடர்ச்சி. தகுதி விதிகள் மறுஆய்வுக்குரிய, விகிதாசாரமான, திருத்தத்திற்குப் பின் மீட்டமைக்கக்கூடியவையாக இருக்க வேண்டும். பதினான்காம் அத்தியாயத்தின் அரசியலமைப்புவிரோதத் தவறு அறிவிப்பும் 20 §6.1 உம் முழு ஈடு வரை அடிப்படை அரசியல் குரலை நிறுத்தும் நிலை தவிர, அடிப்படை அரசியலமைப்புக் குரலிலிருந்து நிரந்தர விலக்காக மாறக்கூடாது. [A3.11](definitions/standing.md#defa311-standing-lock) [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 
 [§](core_00.000_preamble.md#constitutional-tetrad) · [§](core_00.000_preamble.md#material-stake)
 

@@ -1,6 +1,6 @@
 <!-- locale: zh -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 903fe1d652efba2a5972bc582ec50d534b982b0e49315996385d1cde58748c6e -->
+<!-- canonical-section-sha256: c42a4f6887c3f92cfee3415c3954776a70d6dc152d78d039687c044feb90cb3a -->
 <!-- source-title: 5. Criteria Set (for Anti-Constitutional-Misconduct Designation) — Accountability at Constitutional Scale -->
 <!-- source-anchor: #5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <summary><strong><span style="color: #2563eb;">追踪</span></strong></summary>
 
 - 上游：[§3](#3-how-designation-decisions-work--continuity-and-tetrad-capture-frame)（*认定决策如何运作*）。
-- 紧急权力：[第二章](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role)（2.040）的紧急与必要性规范；[第十七章§6：紧急措施与继续负担](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)（17.000 §6）将**标准5**和**6**（*叛乱或实质性武力颠覆*和*实际无效化*）与受限紧急权力对照解读。
+- 紧急权力：[第二章](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role)（2.040）的紧急与必要性规范；[第十六章§6：紧急措施与继续负担](core_15.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)（16.000 §6）将**标准5**和**6**（*叛乱或实质性武力颠覆*和*实际无效化*）与受限紧急权力对照解读。
 - 下游认定决定：[§6](#6-violation-axis-slot-79-anti-constitutional-designation)。
 - 下游保障与规范：[§7](#7-due-process-safeguards-remedy-and-prevention)。
 - 本节涵盖ACMD标准集、统一事件规则，以及标准1–4（*故意欺骗意图*、*明知而伪造或压制*、*实质性倒退影响*及*具有因果重要性的行为*）中已纠正的变更或记录错误的**善意起草例外**。

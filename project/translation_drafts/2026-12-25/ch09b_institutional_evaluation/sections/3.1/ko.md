@@ -1,5 +1,5 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 7f665ed36c7dac273d11a814461ee7debb2a77c7df98e6e1736f2f6a31491961 -->
+<!-- source-file-sha256: 6cb8f8dddc6ac7e990564b14b443487af3d736dd69a61c1f05da45344415d567 -->
 <!-- canonical-section-sha256: 3722197ac750e30f2f544a540cf6e4b03fd3200729280255786ed45b96844ec8 -->
 <!-- source-title: 3.1 Institution Class -->
 <!-- source-anchor: #31-institution-class -->

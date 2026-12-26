@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: d5cfde52f38b965dcc8b763d05e7907dd09dc92eaa504c60d3e7956205a5f41f -->
+<!-- canonical-section-sha256: 5946325f28bfe1fecc1469f28735cf75faa39d371f16851b54c48cccf11ebbc9 -->
 <!-- source-title: Article IX-C: Truthful Publication and High-Impact Publication Limits -->
 <!-- source-anchor: #article-ix-c-truthful-publication-and-high-impact-publication-limits -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,7 +34,7 @@
   - 公開は[第3章](definitions/truth_and_publication.md#defa-i4-good-faith)の*誠実性*を満たさなければなりません。
   - 本人と識別できる**肖像**（声、および本人に信頼できる形で帰属させた合成描写を含む）は、引き続き**第IX-A条**（*肖像および評判に対する自己所有権*）の原則と、同条の**事実報道**の例外に従います。
   - この自由の行使では、確実性の程度、限界、文脈を正確に表現するなど、認識上の完全性を保たなければなりません。
-  - [第24章](core_24.000_incorporation.md)を通じて組み込まれた、採択済み実施文書の透明性および完全性に関する期待にも沿う必要があります。
+  - [第23章](core_22.000_incorporation.md)を通じて組み込まれた、採択済み実施文書の透明性および完全性に関する期待にも沿う必要があります。
   - 感覚ある存在は、推論された内的状態を事実として示さずに、観察、証拠、誠実な解釈を共有できます。
 - **制限（複合）：** この自由の範囲外の出版は次の制約を受ける [出版と重大な影響を伴う通信](definitions/truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · 真実と認識上の完全性).
   - 真実性および無謀さ

@@ -4,7 +4,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
 
-- उत्तरदायी: [अध्याय सोलह §5.7 फोरम मामले के अभिलेखों का संरक्षण](../core_16.000_forum.md#57-keeping-forum-case-records) (16.000 §5.7) और [अध्याय चौबीस §3.2 अभिरक्षा श्रृंखला](../core_24.000_incorporation.md#32-custody-chain); इसे [सबकोर 17-D §4 संरक्षण वर्ग और भौतिक बैकअप](../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) के साथ पढ़ें।
+- उत्तरदायी: [अध्याय पंद्रह §5.7 फोरम मामले के अभिलेखों का संरक्षण](../core_15.000_forum.md#57-keeping-forum-case-records) (15.000 §5.7) और [अध्याय तेईस §3.2 अभिरक्षा श्रृंखला](../core_22.000_incorporation.md#32-custody-chain); इसे [सबकोर 16-D §4 संरक्षण वर्ग और भौतिक बैकअप](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) के साथ पढ़ें।
 - इनके साथ पढ़ें:
   - [संवैधानिक पुस्तकालय](forums_and_routing.md#defa22-constitutional-library),
   - [संवैधानिक अभिलेखागार](forums_and_routing.md#defa21-constitutional-archive),
@@ -19,9 +19,9 @@
 
 - **यह क्या है**
   - **दायरे में:**
-    - **इसमें शामिल:** [फोरम मामला अभिलेख](forums_and_routing.md#defa25-forum-case-record) की कोई गैर-नियमित प्रविष्टि, या [संवैधानिक पुस्तकालय](forums_and_routing.md#defa22-constitutional-library) अथवा [संवैधानिक अभिलेखागार](forums_and_routing.md#defa21-constitutional-archive) का कोई रजिस्टर या अनुक्रमणिका, जिसकी हानि की भरपाई संवैधानिक व्यवस्था नहीं कर सकती, जैसा कि [सबकोर 17-D §4 संरक्षण वर्ग और भौतिक बैकअप](../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) में सूचीबद्ध है।
+    - **इसमें शामिल:** [फोरम मामला अभिलेख](forums_and_routing.md#defa25-forum-case-record) की कोई गैर-नियमित प्रविष्टि, या [संवैधानिक पुस्तकालय](forums_and_routing.md#defa22-constitutional-library) अथवा [संवैधानिक अभिलेखागार](forums_and_routing.md#defa21-constitutional-archive) का कोई रजिस्टर या अनुक्रमणिका, जिसकी हानि की भरपाई संवैधानिक व्यवस्था नहीं कर सकती, जैसा कि [सबकोर 16-D §4 संरक्षण वर्ग और भौतिक बैकअप](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) में सूचीबद्ध है।
       - प्रत्येक [संवैधानिक टकराव अभिलेख](interpretation_and_compliance.md#defi-i3-constitutional-collision-record) भी आवश्यक अभिलेख है।
-      - अंगीकरण श्रृंखला के अंगीकरण अभिलेख और [अध्याय चौबीस §3.2 अभिरक्षा श्रृंखला](../core_24.000_incorporation.md#32-custody-chain) द्वारा आवश्यक अभिरक्षा अभिलेख भी आवश्यक अभिलेख हैं।
+      - अंगीकरण श्रृंखला के अंगीकरण अभिलेख और [अध्याय तेईस §3.2 अभिरक्षा श्रृंखला](../core_22.000_incorporation.md#32-custody-chain) द्वारा आवश्यक अभिरक्षा अभिलेख भी आवश्यक अभिलेख हैं।
       - दोनों में से किसी भी अक्ष पर स्थान 5 या उससे ऊपर का [स्थायी अभिलेख](standing.md#defa312-standing-record) भी आवश्यक अभिलेख है ([सबकोर 10-B §8.5 भौतिक बैकअप और प्रमाणित प्रतियां](../subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies))। इसकी भौतिक बैकअप प्रति अलग-अलग क्षेत्रों के कम-से-कम तीन अलग स्थानों में रखी जाती है, ताकि कोई एक आपदा, जब्ती, कानूनी आदेश या कब्ज़ा हर प्रति तक न पहुँच सके।
       - प्रत्येक [प्रमुख प्रभावक](governance_architecture.md#defa-s47-major-influencer) का अभिलेख भी आवश्यक अभिलेख है ([सबकोर 7-I §7.2 प्रमुख प्रभावक अभिलेख](../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record))।
       - [अनुच्छेद XXVI-D](../core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) के अंतर्गत असाधारण शक्तियों का प्रत्येक अधिनियम अभिलेख (*असाधारण शक्तियों के अधिनियम अभिलेख*) भी आवश्यक अभिलेख है।

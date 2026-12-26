@@ -1,6 +1,6 @@
 <!-- locale: id -->
 <!-- source-file-sha256: 9903fc88da961ae819b4f796b650031de4a5e93c86a34eca3aef6463a8ac7b65 -->
-<!-- canonical-section-sha256: 3914ec473361ec753529520e013c66cc8e392e67a69b3926c09666e514dbc666 -->
+<!-- canonical-section-sha256: abf8727b38ca354ec26b75f7d6c8132ef2f6255c78788a2b6cadf3222f6a8b22 -->
 <!-- source-title: Article XXV-E: Recognized Sentients and Non-Territorial Participation -->
 <!-- source-anchor: #article-xxv-e-recognized-sentients-and-non-territorial-participation -->
 
@@ -10,7 +10,7 @@
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
 - Dasar prinsip: [Bab Dua §7 Kebebasan](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) dan [Bab Dua §16.4 Pengorganisasian Diri yang Selaras](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) (2.040 §16.4).
-- Baca bersama: [Pasal XXV-C](#article-xxv-c-non-statelessness) (*Non-Statelessness*) untuk batas minimum tanpa rezim-nol; [Pasal XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) (*Tanggung Jawab Pengakuan, Keberlanjutan Interim, dan Status Terbatas*) untuk pengakuan utama/cadangan dan status terbatas; [Pasal X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Partisipasi Pemerintahan dan Hak Memilih*) dan [Subcore 20-C Hak Memilih](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) untuk aturan hak suara; [Pasal XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*Kedudukan dan Status Partisipasi*) untuk kedudukan kontribusi dan izin kompetensi; [Subcore 4-A Jenis Data](subcore_04.010_data_types.md#subcore-4-a-data-types) untuk perlindungan privasi dan identitas.
+- Baca bersama: [Pasal XXV-C](#article-xxv-c-non-statelessness) (*Non-Statelessness*) untuk batas minimum tanpa rezim-nol; [Pasal XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) (*Tanggung Jawab Pengakuan, Keberlanjutan Interim, dan Status Terbatas*) untuk pengakuan utama/cadangan dan status terbatas; [Pasal X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Partisipasi Pemerintahan dan Hak Memilih*) dan [Subcore 18-C Hak Memilih](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement) untuk aturan hak suara; [Pasal XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*Kedudukan dan Status Partisipasi*) untuk kedudukan kontribusi dan izin kompetensi; [Subcore 4-A Jenis Data](subcore_04.010_data_types.md#subcore-4-a-data-types) untuk perlindungan privasi dan identitas.
 </details>
 
 <details>
@@ -37,7 +37,7 @@
   - mengakses forum independen serta [Pemulihan dan Remediasi](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation).
 
   Batas fisik, kewarganegaraan negara luar, ketiadaan tempat tinggal fisik, atau substrat tidak boleh digunakan untuk menghalangi sentien meminta pengakuan, berpartisipasi, atau berkontribusi dalam komunitas pengadopsi virtual atau nonteritorial.
-- **Partisipasi nonteritorial dibanding hak suara teritorial lokal:** Pengakuan menjamin kedudukan Lantai Hak dasar, jalur kontribusi, dan partisipasi komunitas nonteritorial. Jika rezim pengadopsi juga mengatur wilayah fisik (seperti tanah, infrastruktur lokal, atau tempat tinggal fisik), rezim tersebut boleh mengaitkan pemungutan suara teritorial yang murni lokal atau penyelenggaraan fisik dengan kepentingan lokal atau tempat tinggal berdasarkan **Pasal X-B** (*Partisipasi Pemerintahan dan Hak Memilih*) dan [Subcore 20-C Hak Memilih](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement), tanpa mengurangi hak dasar, kredit kontribusi, atau partisipasi nonteritorial sentien yang diakui.
+- **Partisipasi nonteritorial dibanding hak suara teritorial lokal:** Pengakuan menjamin kedudukan Lantai Hak dasar, jalur kontribusi, dan partisipasi komunitas nonteritorial. Jika rezim pengadopsi juga mengatur wilayah fisik (seperti tanah, infrastruktur lokal, atau tempat tinggal fisik), rezim tersebut boleh mengaitkan pemungutan suara teritorial yang murni lokal atau penyelenggaraan fisik dengan kepentingan lokal atau tempat tinggal berdasarkan **Pasal X-B** (*Partisipasi Pemerintahan dan Hak Memilih*) dan [Subcore 18-C Hak Memilih](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement), tanpa mengurangi hak dasar, kredit kontribusi, atau partisipasi nonteritorial sentien yang diakui.
 
 **Keselamatan lintas batas dan pluralisme:**
 

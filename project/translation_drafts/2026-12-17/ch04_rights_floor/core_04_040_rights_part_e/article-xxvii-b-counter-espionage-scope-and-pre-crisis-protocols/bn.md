@@ -16,7 +16,7 @@
   - [§6 আস্থা](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
   - [§7.1 সীমাবদ্ধতার শৃঙ্খলা](core_02.000_values_principles.md#71-limitation-discipline), and
   - [অধ্যায় দুই §12.1.5 অধিকার-সংঘাত পদ্ধতি](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
-- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)(*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (16.000 §5.1)(*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -44,7 +44,7 @@
 
 প্রতিটি সংশ্লিষ্ট প্রতিষ্ঠান প্রয়োজনের আগেই স্বাধীন প্রক্রিয়ায় অনুমোদিত প্রতিক্রিয়া প্রোটোকল প্রকাশ করবে। এতে তদন্ত শুরুর যথেষ্ট তথ্য, অনুমোদিত ব্যবস্থা ও প্রতিটির অনুমোদনকারী, সময়সীমা ও বন্ধের শর্ত, সন্দেহভাজনকে জানানোর ও আপত্তি জানানোর পদ্ধতি এবং নির্দোষ প্রমাণিত সত্তার প্রবেশাধিকার, মর্যাদা ও নথি পুনর্বহালের পদ্ধতি থাকবে। সীমাগুলো প্রকাশ্য থাকবে। গোপনীয়তা নির্দিষ্ট পদ্ধতি ও চলমান অভিযান আড়াল করতে পারে, বাধ্যতামূলক নিয়ম নয়।
 
-- নিয়মের বাইরে তাৎক্ষণিক ব্যবস্থা নয়: প্রোটোকলে অননুমোদিত ব্যবস্থা কেবল জরুরি ব্যবস্থা হিসেবে নেওয়া যাবে [ষষ্ঠ অধ্যায় §8 এবং সপ্তদশ অধ্যায় §5.1](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) অনুসারে। তা ন্যূনতম প্রয়োজনীয়, সম্ভব হলে প্রত্যাবর্তনযোগ্য, অবিলম্বে নথিভুক্ত ও স্বাধীনভাবে পর্যালোচিত হবে এবং স্বাধীন অনুমোদন না পেলে স্বয়ংক্রিয়ভাবে শেষ হবে।
+- নিয়মের বাইরে তাৎক্ষণিক ব্যবস্থা নয়: প্রোটোকলে অননুমোদিত ব্যবস্থা কেবল জরুরি ব্যবস্থা হিসেবে নেওয়া যাবে [ষষ্ঠ অধ্যায় §8 এবং ষোড়শ অধ্যায় §5.1](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) অনুসারে। তা ন্যূনতম প্রয়োজনীয়, সম্ভব হলে প্রত্যাবর্তনযোগ্য, অবিলম্বে নথিভুক্ত ও স্বাধীনভাবে পর্যালোচিত হবে এবং স্বাধীন অনুমোদন না পেলে স্বয়ংক্রিয়ভাবে শেষ হবে।
 
 - জরুরি অবস্থা নিয়ম বদলায় না: প্রোটোকল বদলাতে একই স্বাধীন অনুমোদন লাগে এবং পরিবর্তন শুধু ভবিষ্যতে প্রযোজ্য।
 

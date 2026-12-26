@@ -1,6 +1,6 @@
 <!-- locale: te -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: 17b54543e9e55b6a17ffd8b074db935bc0fad067f3bba9ea7e1af611a46da1b5 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: cba6a11ebc82e16a594d4356dbead42f8389fb9541974eb369eeb1a406bf31ab -->
 <!-- source-title: 3. Violation, Correction, and Prevention -->
 <!-- source-anchor: #3-violation-correction-and-prevention -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,4 +11,4 @@
 
 ఈ విభాగం ప్రశ్న 3లో ఉల్లంఘన వైపు. [ఉపమూలం 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) ధృవీకరించి [ఉపమూలం 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) కొలిచిన ఉల్లంఘన స్థితి రికార్డుతో మొదలై, దాని ఆధారంగానే పరిహారం, సవరణ, నివారణను నిర్ణయిస్తుంది ([ఉపమూలం 10-F §4.4 ప్రాసెసింగ్ క్రమం](subcore_10.060_standing_integration.md#44-processing-order), దశ 4). **స్వతంత్రత:** [§3 సహకార పరిణామాలు](core_11.000_contribution_consequences.md#3-contribution-consequences) పేర్కొనే సహకారం పరిహారం, సవరణ, రక్షణ, నిరోధ కేటాయింపు లేదా స్వచ్ఛంద బహిరంగ జవాబుదారీ వ్యక్తీకరణకు ఇన్‌పుట్ కాదు. బాధ్యత నెరవేర్చగల సామర్థ్యాన్ని చూపవచ్చు, కానీ బాధ్యతను లేదా దానికి ఆధారమైన అపరిష్కృత స్థితిని మార్చదు. ఉల్లంఘన తర్వాత ఇచ్చిన సహాయం [§3.1.2 పరిహారం](#312-remedy) కింద తిరిగి చెల్లింపుగా లెక్కించవచ్చు. ముందరి సహాయం ఎన్నడూ కాదు.
 
-[అధ్యాయం పదహారు](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) కింద వేదికలు చట్టబద్ధ అమలు, సవాలు, మధ్యంతర ఉపశమనం, సకాల బదిలీని పర్యవేక్షిస్తాయి. ధృవీకరించిన స్థితి రికార్డు నుంచి పరిహారం, సవరణ, నివారణ నిర్ణయించే ఈ అధ్యాయ బాధ్యతను అవి భర్తీ చేయవు. వేదిక పని స్థితి రికార్డుకు ఎలా చేరుతుందో [ఉపమూలం 10-B §4.7 వేదిక పరిధి](subcore_10.020_standing_assessment.md#47-forum-boundary)లో ఉంది.
+[అధ్యాయం పదిహేను](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) కింద వేదికలు చట్టబద్ధ అమలు, సవాలు, మధ్యంతర ఉపశమనం, సకాల బదిలీని పర్యవేక్షిస్తాయి. ధృవీకరించిన స్థితి రికార్డు నుంచి పరిహారం, సవరణ, నివారణ నిర్ణయించే ఈ అధ్యాయ బాధ్యతను అవి భర్తీ చేయవు. వేదిక పని స్థితి రికార్డుకు ఎలా చేరుతుందో [ఉపమూలం 10-B §4.7 వేదిక పరిధి](subcore_10.020_standing_assessment.md#47-forum-boundary)లో ఉంది.

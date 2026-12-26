@@ -5,7 +5,7 @@ Draf terjemahan berbantuan AI, belum ditinjau. SHA-256 sumber bahasa Inggris: `f
 <details>
 <summary><strong>Jejak</strong></summary>
 
-- Pemilik kanonis: [Bab Tujuh Belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Anti-Penundaan](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*penyelesaian tepat waktu, tingkat materialitas, dan disiplin anti-penundaan*); angka-angkanya terdapat dalam [Subcore 17-B §3 Target Tahapan dan Batas Terluar](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds).
+- Pemilik kanonis: [Bab Enam belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Anti-Penundaan](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*penyelesaian tepat waktu, tingkat materialitas, dan disiplin anti-penundaan*); angka-angkanya terdapat dalam [Subcore 15-B §3 Target Tahapan dan Batas Terluar](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds).
 - Komponen klaster: tidak ada.
 - Baca bersama:
   - [Materialitas](materiality_and_scrutiny.md#defo-s16-materiality),
@@ -25,10 +25,10 @@ Draf terjemahan berbantuan AI, belum ditinjau. SHA-256 sumber bahasa Inggris: `f
     - **Bukan pembelaan:** Tingkat perkara sertifikasi secara praduga sesuai dengan kelasnya.
   - **Di luar cakupan:**
     - kelas Sistem atau Institusi itu sendiri, yang memiliki tempat tersendiri; atau
-    - angka untuk tiap tingkat, yang ditetapkan dalam [Subcore 17-B §3 Target Tahapan dan Batas Terluar](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) —
+    - angka untuk tiap tingkat, yang ditetapkan dalam [Subcore 15-B §3 Target Tahapan dan Batas Terluar](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) —
     hal-hal tersebut berada di bawah definisinya sendiri, bukan di bawah entri ini.
   - **Bergantung pada:** [Materialitas](materiality_and_scrutiny.md#defo-s16-materiality).
-  - Tingkat-tingkat tersebut dinyatakan dalam [Bab Tujuh Belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Anti-Penundaan](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); entri ini hanya memuat makna dalam Bab Tiga.
+  - Tingkat-tingkat tersebut dinyatakan dalam [Bab Enam belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Anti-Penundaan](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); entri ini hanya memuat makna dalam Bab Tiga.
 <a id="materiality-tier-a"></a>
 - **Cara mengukur dan menilai**
   - **Ukuran utama:** [Rumpun pengukuran kontinuitas](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Dapatkah makhluk berkesadaran dan sistem bertahan — secara ekologis, andal, dan saat terjadi kegagalan?*

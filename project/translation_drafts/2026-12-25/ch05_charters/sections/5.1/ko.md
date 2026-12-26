@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 22184d917bd6e7e2f69a6f979b93c6e555f3e59acb87c0a4d3f2a0333457fd9e -->
+<!-- canonical-section-sha256: 1ab80760ff364fb026bd682bc7ac24d4e0ded274651b38bf377762f9b65a0ba4 -->
 <!-- source-title: 5.1 What a System Charter States -->
 <!-- source-anchor: #51-what-a-system-charter-states -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@
 
 3. **적용 범위 내 활동:** 헌장 당사자가 주장하는 기능·서비스·권한·영역.
 
-   - **부여가 아닌 주장:** 이 문서는 헌장 당사자가 이미 보유한 권한을 진술할 뿐, 권한을 부여하지 않는다. 그 권한의 정당성은 헌법 헌장에 근거한 경우를 포함하여 20 §3 통치 권한의 수권 및 정당성에 따라 결정된다. [20 §3](core_20.000_governance.md#3-authorization-and-legitimacy-of-governing-authority)
+   - **부여가 아닌 주장:** 이 문서는 헌장 당사자가 이미 보유한 권한을 진술할 뿐, 권한을 부여하지 않는다. 그 권한의 정당성은 헌법 헌장에 근거한 경우를 포함하여 20 §3 통치 권한의 수권 및 정당성에 따라 결정된다. [20 §3](core_18.000_governance.md#3-authorization-and-legitimacy-of-governing-authority)
 
 4. **적용 범위 밖의 한계:** 헌장 당사자가 행사할 권한이 없는 중대한 활동·권한·영역.
 
@@ -23,7 +23,7 @@
 
    - **적용 제외가 아님:** 목록에서 집단을 빠뜨려도 그 집단이 적용 범위 밖으로 제외되지 않는다. 헌장 당사자가 중대한 영향을 주는 감지자는 문서에 이름이 있든 없든 모든 권리 최저선 보호를 받으며, 실제 의존 관계보다 좁은 목록은 실제 관계에 맞춰 해석한다.
 
-6. **분류 전제:** 의존하는 등급 또는 책임 있는 관리 수준과, 해당되는 경우 [헌장 포인터](definitions/systems_institutions_charters.md#defc-s91-charter-pointer)로 가리키는 **CS-8.305**(시스템 분류 기제), **8-A**(시스템 분류), **CS-20.305**(중요 시스템 책임 관리).
+6. **분류 전제:** 의존하는 등급 또는 책임 있는 관리 수준과, 해당되는 경우 [헌장 포인터](definitions/systems_institutions_charters.md#defc-s91-charter-pointer)로 가리키는 **CS-8.305**(시스템 분류 기제), **8-A**(시스템 분류), **CS-19.305**(중요 시스템 책임 관리).
 
 7. **[헌장 역할 지도](definitions/systems_institutions_charters.md#defc-s92-charter-role-map):** 헌장 역할 지도 또는 이를 구성하는 공개 문서를 가리키는 헌장 포인터([§6](#6-the-charter-role-map-and-standing-record-custody)).
 

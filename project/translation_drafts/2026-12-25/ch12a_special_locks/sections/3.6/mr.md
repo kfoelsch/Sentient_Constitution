@@ -1,6 +1,6 @@
 <!-- locale: mr -->
 <!-- source-file-sha256: 77b0b809e112e26ceb9f823c89818268b3ef9e450f6a0cca8a246be5fd80e108 -->
-<!-- canonical-section-sha256: e5dc73963a552c0d9399340d2437ac07048716f91a780e3bd5540dbefca72adb -->
+<!-- canonical-section-sha256: d71cbe01fb4beff121e2dc5ca29c728471c59695e34626d0f03b8a9e94a68ff2 -->
 <!-- source-title: 3.6 Dissolution Reformation Lock -->
 <!-- source-anchor: #36-dissolution-reformation-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,7 +13,7 @@
 
 **प्रारंभाची अट:** पुढील दोन प्रकारांपैकी अंतिम आदेशाने कुलूप लागू होते:
 
-- [उपमूल 12-C §9 विसर्जन](subcore_12.030_consequence_orders_dissolution.md#9-dissolution) नुसार अंतिम विसर्जन आदेश, ज्यात **CF-16.445 §6** (*कामगिरीच्या मर्यादा व सूचना*) नुसार विसर्जन किंवा विघटन मर्यादा ओलांडलेल्या मंचाचा कामकाज संपवण्याचा आदेशही येतो; किंवा
+- [उपमूल 12-C §9 विसर्जन](subcore_12.030_consequence_orders_dissolution.md#9-dissolution) नुसार अंतिम विसर्जन आदेश, ज्यात **CF-15.445 §6** (*कामगिरीच्या मर्यादा व सूचना*) नुसार विसर्जन किंवा विघटन मर्यादा ओलांडलेल्या मंचाचा कामकाज संपवण्याचा आदेशही येतो; किंवा
 - [उपमूल 12-C §11 परिणाम आदेशांखालील प्रणाली](subcore_12.030_consequence_orders_dissolution.md#11-systems-under-consequence-orders) नुसार प्रणालीचा निवृत्ती आदेश.
 
 **कुलूप कोणाविषयी आहे:**

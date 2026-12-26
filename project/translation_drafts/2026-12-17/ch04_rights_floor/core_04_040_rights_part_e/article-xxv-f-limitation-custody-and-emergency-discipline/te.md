@@ -11,7 +11,7 @@
 <summary><strong>సంబంధాలు</strong></summary>
 
 - Upstream: Principles: [§7.1 పరిమితుల క్రమశిక్షణ](core_02.000_values_principles.md#71-limitation-discipline) and [§12.1.3 అనుపాతబద్ధత](core_02.020_interaction_interpretation.md#1213-proportionality).
-- Read with: [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIX-B** (*Restriction Floors*), and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIX-B** (*Restriction Floors*), and **Chapter Sixteen §5.1** (*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -36,6 +36,6 @@
 
 - **స్థితి సరిహద్దు కాదు:** XXVIII లో స్థితి, సామర్థ్య అడ్డంకులు, అనుమతులు, లాక్‌లు షరతులతో కూడిన మార్గాల అర్హతను నియంత్రిస్తాయి. నిర్ధారిత ప్రమాదంలో పన్నెండవ అధ్యాయం §4.1 ప్రకారం నిర్దిష్ట ప్రదేశాలు, నెట్‌వర్క్‌లు లేదా జీవుల నుండి విడదీయవచ్చు. రికార్డు, ప్రభావం, స్థితి లేదా విభజన లాక్ ఒక్కటే కదలిక, వలస, ఆశ్రయం, పోర్టబిలిటీ, నిష్క్రమణ లేదా రాజ్యహీనత లేని హక్కును పరిమితం చేయదు. విభజన సాధారణ బహిష్కరణ, ఆశ్రయ నిరాకరణ, రాజ్యహీనత, నిర్బంధం లేదా వ్యవస్థాగత బంధనం కాకూడదు, వ్యక్తిగత న్యాయ ప్రక్రియను భర్తీ చేయకూడదు. లాక్ ఒక్కటే జైలు, నిర్బంధం లేదా స్వేచ్ఛ పరిమితిని అనుమతించదు. పన్నెండవ అధ్యాయం §3.2 మరియు ఈ అధికరణం వేర్వేరు షరతులను నెరవేరిస్తే రెండూ సమాంతరంగా కొనసాగవచ్చు. [విభజన పరిమితులు](core_12.000_violation_consequences.md#415-separation-limits) · [సాధారణ స్థితి లాక్‌లు](core_12.000_violation_consequences.md#32-prevention--general-standing-locks)
 
-- **అత్యవసర పరిమితులు:** పదిహేడవ అధ్యాయం §5.1 ప్రకారం కాలపరిమితి, వ్యక్తిగత ఆధారం, అనుపాత సమీక్ష, పునరుద్ధరణ అవసరం. సాధారణ సరిహద్దు భద్రత లేదా సామర్థ్య వాదనలు దీర్ఘ పరిమితిని సమర్థించవు. అవసరం, అనుపాతం స్వతంత్రంగా నిరూపించి నమోదు చేయాలి.
+- **అత్యవసర పరిమితులు:** పదహారవ అధ్యాయం §5.1 ప్రకారం కాలపరిమితి, వ్యక్తిగత ఆధారం, అనుపాత సమీక్ష, పునరుద్ధరణ అవసరం. సాధారణ సరిహద్దు భద్రత లేదా సామర్థ్య వాదనలు దీర్ఘ పరిమితిని సమర్థించవు. అవసరం, అనుపాతం స్వతంత్రంగా నిరూపించి నమోదు చేయాలి.
 
 - **పరోక్ష నిరాకరణ నిషేధం:** పరిపాలన, కేటాయింపు పద్ధతులను వాస్తవ ప్రభావంతో అంచనా వేయాలి. దరఖాస్తుదారులను అలసించే ఆలస్యం, చైతన్యజీవుల బహిష్కరణ నిరోధానికి విరుద్ధమైన ధ్రువపత్రాల బహిష్కరణ, సమానంగా లేని సేవలకు పంపడం అనుమతించరాదు. [చైతన్యజీవుల బహిష్కరణ నిషేధం](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)

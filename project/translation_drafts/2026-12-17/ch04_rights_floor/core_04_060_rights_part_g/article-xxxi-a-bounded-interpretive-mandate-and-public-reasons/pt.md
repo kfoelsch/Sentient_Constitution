@@ -1,4 +1,4 @@
-<!-- Locale: pt | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: a3507e5686198f85ed2ddb26dbc8a0748609f718825cc9c1faab71f2d397c597 | Source title: Article XXXI-A: Bounded Interpretive Mandate and Public Reasons | Source anchor: #article-xxxi-a-bounded-interpretive-mandate-and-public-reasons | AI-assisted, unreviewed -->
+<!-- Locale: pt | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: 49f357d9da328008566df77acc661e6ed4215781038b73023d37157fc77c6a06 | Source title: Article XXXI-A: Bounded Interpretive Mandate and Public Reasons | Source anchor: #article-xxxi-a-bounded-interpretive-mandate-and-public-reasons | AI-assisted, unreviewed -->
 
 #### Artigo XXXI-A: Mandato interpretativo delimitado e razões públicas
 
@@ -27,7 +27,7 @@ Este Artigo estabelece o mandato delimitado dos Fóruns Constitucionais e seus l
 - **Mandato delimitado:** os fóruns **Constitucionais** só podem emitir determinações interpretativas vinculantes sobre um conjunto limitado de temas:
   - escopo **constitucional**;
   - compatibilidade com o Piso de Direitos;
-  - se uma emenda proposta enfraquece as proteções centrais desta Constituição (reprovando o Teste Substantivo 1 nos termos de [Capítulo Vinte e Um §4](core_21.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (*Teste Substantivo 1 — Validade de Não Regressão Substantiva*)), decidido após o encerramento do período de comentários públicos ([Capítulo Vinte e Dois §3.2](core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (*Proposta, Audiência e Período de Comentários*));
+  - se uma emenda proposta enfraquece as proteções centrais desta Constituição (reprovando o Teste Substantivo 1 nos termos de [Capítulo Vinte §4](core_19.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (*Teste Substantivo 1 — Validade de Não Regressão Substantiva*)), decidido após o encerramento do período de comentários públicos ([Capítulo Vinte e um §3.2](core_20.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (*Proposta, Audiência e Período de Comentários*));
   - resolução de conflitos nos termos dos **Capítulos Um a Quatorze**, inclusive os Direitos Fundamentais do **Capítulo Quatro**.
 - **Limites:** os Fóruns Constitucionais e seus painéis não devem:
   - assumir controle irrestrito sobre políticas;

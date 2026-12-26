@@ -108,7 +108,7 @@ class SectionLabelAnchorTests(unittest.TestCase):
     def test_section_label_mismatch_is_reported(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
             root = Path(temp_dir)
-            (root / "core_23.000_expansion_supremacy.md").write_text(
+            (root / "core_22.000_expansion_supremacy.md").write_text(
                 "### 3. Anti-Evasion Clause and Constitutional-Misconduct Referral\n\n"
                 "[§11](#3-anti-evasion-clause-and-constitutional-misconduct-referral)\n",
                 encoding="utf-8",
@@ -122,7 +122,7 @@ class SectionLabelAnchorTests(unittest.TestCase):
     def test_matching_section_label_passes(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
             root = Path(temp_dir)
-            (root / "core_23.000_expansion_supremacy.md").write_text(
+            (root / "core_22.000_expansion_supremacy.md").write_text(
                 "### 3. Anti-Evasion Clause and Constitutional-Misconduct Referral\n\n"
                 "[§3](#3-anti-evasion-clause-and-constitutional-misconduct-referral)\n",
                 encoding="utf-8",
@@ -137,7 +137,7 @@ class SectionLabelAnchorTests(unittest.TestCase):
     def test_missing_fragment_is_reported(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
             root = Path(temp_dir)
-            (root / "core_23.000_expansion_supremacy.md").write_text(
+            (root / "core_22.000_expansion_supremacy.md").write_text(
                 "### 3. Anti-Evasion Clause\n\n"
                 "[§3](#3-does-not-exist)\n",
                 encoding="utf-8",
@@ -151,7 +151,7 @@ class SectionLabelAnchorTests(unittest.TestCase):
     def test_core_and_subcore_duplicate_numbers_fail_the_gate(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            names = ["core_19.000_enforcement.md", "subcore_19.020_test.md"]
+            names = ["core_18.000_enforcement.md", "subcore_19.020_test.md"]
             for name in names:
                 (root / name).write_text("### 1. First\n### 1. Repeated\n", encoding="utf-8")
             errors = audit(root)
@@ -165,7 +165,7 @@ class SectionLabelAnchorTests(unittest.TestCase):
             "#### 3.16 Stricter External\n"
             "#### 3.3 Conflict Disclosure\n"
         )
-        errors = heading_sequence_errors("core_23.000_expansion_supremacy.md", numbered)
+        errors = heading_sequence_errors("core_22.000_expansion_supremacy.md", numbered)
         self.assertTrue(
             any("duplicate heading §3.16" in err and RULE_SEQ in err for err in errors),
             msg="\n".join(errors),
@@ -182,7 +182,7 @@ class SectionLabelAnchorTests(unittest.TestCase):
             "#### 3.2 Stricter External Protections\n"
             "#### 3.3 Conflict Disclosure and Mitigation\n"
         )
-        errors = heading_sequence_errors("core_23.000_expansion_supremacy.md", numbered)
+        errors = heading_sequence_errors("core_22.000_expansion_supremacy.md", numbered)
         self.assertEqual(errors, [], msg="\n".join(errors))
 
     def test_front_door_pages_are_checked_but_other_implementation_files_are_not(self) -> None:

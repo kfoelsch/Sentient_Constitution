@@ -1,6 +1,6 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 952c3f71fdd22e38754bf2080912d1ee08d558738884fef1c73b6c5d005fa190 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 742706d910cf45821fa771932f88c7e5b1491b7fd5bcdb0c8193476a1c69b556 -->
 <!-- source-title: 7.2 Infrastructure Denial, Destruction, or Dependency Cutoff Conduct -->
 <!-- source-anchor: #72-infrastructure-denial-destruction-or-dependency-cutoff-conduct -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -24,7 +24,7 @@
       - [XVII-A Maddesi](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Güvenilirlik ve İtimat Edilebilirlik Temeli*),
       - [XVIII Maddesi](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Denetim, Şeffaflık ve Bağımsız Doğrulama*) ve benimsenen uygulama
     - **Gözeticilik:**
-      - **[CS-20.305 — Kritik sistem gözeticiliği](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)**, **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*Sistem yaşam döngüsü*) ve **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery)** (*Sistem sınıflandırma mekanizması*) ile **[Alt Çekirdek 8-A — Sistem Sınıflandırması](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** esaslı biçimde ilgili olduğunda altyapı, bağımlılık, güvenilirlik ve sınıflandırma kontrolleri.
+      - **[CS-19.305 — Kritik sistem gözeticiliği](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)**, **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*Sistem yaşam döngüsü*) ve **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery)** (*Sistem sınıflandırma mekanizması*) ile **[Alt Çekirdek 8-A — Sistem Sınıflandırması](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** esaslı biçimde ilgili olduğunda altyapı, bağımlılık, güvenilirlik ve sınıflandırma kontrolleri.
 - **İlgili örüntüler ve yönlendirme:**
   - İlgili örüntüler: [§7.1](#71-concentration-based-subversion-criteria-interaction) altyapı kontrolü ele geçirme veya bağımlılık istismarı doğurduğunda; [§5.2](#52-unlawful-or-unconstitutional-command-conduct) davranış emredildiğinde, otomatikleştirildiğinde veya teknik olarak uygulandığında; [§6.2](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) altyapı davranışının hesap verebilirliği bastırıldığında.
   - Konu yönlendirmesi (birlikte okuma zorunlu): [Bölüm On İki §4.5 Özel kısıtlamalar](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Soru 3: altyapı reddi veya bağımlılık kesilmesinde koşullu yol kilidi yönlendirmesi, yalnızca genel kilitler*).
@@ -227,6 +227,6 @@ Güvenlik, bakım, mülkiyet, bütçe veya acil durum etiketleri şunlara bahane
 Bu alt bölüm şunları **yapmaz**:
 - genel kamu hizmeti mülkiyeti kuralı oluşturmaz; veya
 - tüm dışlama veya güvenlik kontrolünü yasaklamaz;
-- altyapı işlemlerini Dördüncü Bölüm, On Altıncı Bölüm, benimsenen sistem protokolleri veya uygulama hukukundan taşımaz.
+- altyapı işlemlerini Dördüncü Bölüm, On beşinci Bölüm, benimsenen sistem protokolleri veya uygulama hukukundan taşımaz.
 
 Örüntünün değerlendirmesini bu dosyanın mevcut ACMD ölçütlerine ve usul güvencelerine yönlendirir.

@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 88e6bcfff7ef145edd821f934e665d551bd132fb87ca80b85c4e5bb2a07c0798 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 76ad255e2641c9f659043dd72cdbb10b8a5217b7947c39bf89342ec2d164dd49 -->
 <!-- source-title: 4.3 Info-Sphere Zone Flooding -->
 <!-- source-anchor: #43-info-sphere-zone-flooding -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -30,7 +30,7 @@
       - **Capítulo Tres**.
 - **Contexto de derechos e implementación:**
   - Derechos y verificación: [Artículo XI-B: Expresión ordinaria](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) y [Artículo XVIII: Auditoría, transparencia y verificación independiente](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) en el **Capítulo Cuatro**. Aportan Pisos de Derechos y disciplina de verificación sin trasladar la revisión de designación.
-  - Contexto de implementación: **[Subnúcleo 4-A — Tipos de datos](subcore_04.010_data_types.md#subcore-4-a-data-types) y [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)** (*Tipos de información y manejo*) adoptados e implementación institucional bajo el **Capítulo Veinticuatro** cuando sean materialmente pertinentes.
+  - Contexto de implementación: **[Subnúcleo 4-A — Tipos de datos](subcore_04.010_data_types.md#subcore-4-a-data-types) y [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)** (*Tipos de información y manejo*) adoptados e implementación institucional bajo el **Capítulo Veintitrés** cuando sean materialmente pertinentes.
 
 </details>
 
@@ -97,7 +97,7 @@ Los siguientes son ejemplos no exhaustivos de medios incluidos:
 - implementación del Piso de Derechos bajo el **Capítulo Cuatro**;
 - disciplina de verificación y auditabilidad del **Artículo XVIII** (*Auditoría, transparencia y verificación independiente*);
 - manejo según designación bajo **[Subnúcleo 4-A — Tipos de datos](subcore_04.010_data_types.md#subcore-4-a-data-types) y [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)** (*Tipos de información y manejo*); y
-- gobernanza institucional bajo el **Capítulo Veinticuatro**.
+- gobernanza institucional bajo el **Capítulo Veintitrés**.
 
 Esta subsección establece cuándo tal conducta puede implicar una ACMD final bajo este archivo; no traslada aquí las reglas operativas.
 

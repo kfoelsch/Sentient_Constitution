@@ -1,6 +1,6 @@
 <!-- locale: ur -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: e882ddc5d66c418d4481e5e4f3a14a4dec9db9db71546ce4220c986d31bb1b74 -->
+<!-- canonical-section-sha256: 06d20628064467c8aaa9e4f34652684b253fea95ae1a683eaf10ccc7bd8b2b83 -->
 <!-- source-title: Article XIII-D: Practice Licenses and Practice Clearances -->
 <!-- source-anchor: #article-xiii-d-practice-licenses-and-practice-clearances -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -18,7 +18,7 @@
   - [آرٹیکل XIII-B](#article-xiii-b-institutional-formation-and-business-creation)
   - [11 §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)
   - [11-A §4.5](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances)
-  - [17 §3.2](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)
+  - [17 §3.2](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)
   - [7-E §4.3](subcore_07.050_public_risk_office.md#43-practice-license-and-clearance-findings)
 - آگے: [11-A §4.6](subcore_11.010_recency_competency_clearance.md#46-practice-license-practice-clearance-and-joint-professional-practice)
 

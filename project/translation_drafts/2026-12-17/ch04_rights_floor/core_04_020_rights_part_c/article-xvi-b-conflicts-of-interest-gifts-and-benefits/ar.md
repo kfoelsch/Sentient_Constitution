@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">التتبع</span></strong></summary>
 
-- [§19.1.2](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) · [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries)
+- [§19.1.2](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) · [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [19-E §3](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries)
 </details>
 
 <br>
@@ -31,4 +31,4 @@
 - تنشر الهيئات قواعد لاحقة للخدمة تناسب المصلحة المادية وتمنع دورًا أو منفعة متصلة بقضية عولجت حتى انتهاء فترة التهدئة أو إجازة مستقلة منشورة.
 - الافتراضي خمس سنوات من آخر مشاركة. يجوز للمؤسسة مدة أطول وأقصر فقط للمصلحة المنخفضة مع نشر الأسباب. ومن يترك دورًا عامًا رئيسيًا ينتظر خمس سنوات من المغادرة قبل دور رئيسي خاص في مؤسسة C فأعلى مدفوع أو لا، ولو لم يتناول قضيتها. تحكم المدة الأطول ولا تقصر الثانية. [2 §17.9](core_02.050_governance_incentive_application.md#179-private-primary-roles)
 
-السندات العامة التي يلزم عضو الجمعية بحيازتها كأجر وفق 18 §10.2 ليست تعارضًا في المالية العامة. وتخضع حيازات الدين الأخرى لهذا القسم. [18 §10.2](core_18.000_assemblies.md#102-the-bond-part)
+السندات العامة التي يلزم عضو الجمعية بحيازتها كأجر وفق 18 §10.2 ليست تعارضًا في المالية العامة. وتخضع حيازات الدين الأخرى لهذا القسم. [18 §10.2](core_16.000_assemblies.md#102-the-bond-part)

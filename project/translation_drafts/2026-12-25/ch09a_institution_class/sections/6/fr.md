@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 0001dd51af3c357b0519d7ab8810c05abf9dd7ea2016bd9f60feb22237e1f736 -->
-<!-- canonical-section-sha256: 7be97f9e2a6518de4b8ce409b5b154b939205c3c8e409aec6c382a822ba635d8 -->
+<!-- source-file-sha256: f3344c49915409bdf5b707fb699b18cd45f1fc4891649dc50d2cf7f55a3c4f89 -->
+<!-- canonical-section-sha256: 7fd47c7ab5be843b2abac64e9f74980656296a16ad22135da6b491b2d083076a -->
 <!-- source-title: 6. Classification as Steward -->
 <!-- source-anchor: #6-classification-as-steward -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,14 +13,14 @@
 
 - En amont:
   - **Rédaction et rôles:**
-    - [CJS-24.105 §8](corpus_joint_structure/cjs_24.105_drafting_contracts.md#cjs-24105-8-two-layer-definition-contract-binding-abstraction--owner-detail) (*Contrat de définition à deux niveaux (abstraction contraignante et détail du responsable)*);
+    - [CJS-23.105 §8](corpus_joint_structure/cjs_23.105_drafting_contracts.md#cjs-23105-8-two-layer-definition-contract-binding-abstraction--owner-detail) (*Contrat de définition à deux niveaux (abstraction contraignante et détail du responsable)*);
     - [CJS-3.105 §0](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-0-cross-band-role-definition-preface-and-standing-competency-bar-and-clearance-interface) (*Préface de définition des rôles*);
     - [Responsable de système critique](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward);
     - [Rôle de gestion responsable](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#stewardship-role);
   - **Classes:**
     - [Sous-noyau 8-A §6 Types de dépendance](subcore_08.010_system_classification.md#6-dependency-types-dep-ap);
     - [Sous-noyau 8-A §4 Détermination de la classe du système](subcore_08.010_system_classification.md#4-finding-the-system-class).
-- En aval: [§7 Niveaux de criticité de gestion responsable](#7-stewardship-criticality-levels); [CS-20.305 §13 Rapport aux classes de systèmes](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-13-relationship-to-system-classes).
+- En aval: [§7 Niveaux de criticité de gestion responsable](#7-stewardship-criticality-levels); [CS-19.305 §13 Rapport aux classes de systèmes](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes).
 - À lire avec:
   - [Sous-noyau 8-A §3.3 Délais de survie](subcore_08.010_system_classification.md#33-survival-timeframes), [Sous-noyau 8-G §9.1 Défaillance et résilience](subcore_08.070_duties_by_system_class.md#91-failure-and-resilience), et [Continuité](subcore_08.070_duties_by_system_class.md#92-continuity);
   - **CJS-3.130 §16** (*intégrité et divulgation des dépendances*);
@@ -34,7 +34,7 @@
 
 Le rôle de [Responsable de système critique](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward) détermine qui est responsable. Cette section ajoute les tests au niveau des systèmes qui précisent ce rôle. [§7 Niveaux de criticité de gestion responsable](#7-stewardship-criticality-levels) fixe l’exigence des obligations.
 
-Les tests utilisent le [Registre de classification du système](definitions/system_certification.md#defc-s83-system-classification-record) du système concerné, sa **classe d’impact** ([Sous-noyau 8-A §4 Détermination de la classe du système](subcore_08.010_system_classification.md#4-finding-the-system-class)) et ses **types de dépendance** ([Sous-noyau 8-A §6 Types de dépendance](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)). Ils ne créent pas une échelle distincte de classes de systèmes. Les règles de propriété et de chaîne figurent dans [CS-20.305 §13 Rapport aux classes de systèmes](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-13-relationship-to-system-classes).
+Les tests utilisent le [Registre de classification du système](definitions/system_certification.md#defc-s83-system-classification-record) du système concerné, sa **classe d’impact** ([Sous-noyau 8-A §4 Détermination de la classe du système](subcore_08.010_system_classification.md#4-finding-the-system-class)) et ses **types de dépendance** ([Sous-noyau 8-A §6 Types de dépendance](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)). Ils ne créent pas une échelle distincte de classes de systèmes. Les règles de propriété et de chaîne figurent dans [CS-19.305 §13 Rapport aux classes de systèmes](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes).
 
 Une organisation est un **Responsable de système critique** si l’une des conditions suivantes est vraie :
 
@@ -46,7 +46,7 @@ Une organisation est un **Responsable de système critique** si l’une des cond
 
 Autres règles qui en découlent :
 
-- Un opérateur de classe C ne satisfaisant aucun indicateur reste soumis aux obligations ordinaires de sa classe dans [Sous-noyau 8-G Duties Obligations par classe de système](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class), sans les obligations supplémentaires de **CS-20.305** (*Gestion responsable des systèmes critiques*).
+- Un opérateur de classe C ne satisfaisant aucun indicateur reste soumis aux obligations ordinaires de sa classe dans [Sous-noyau 8-G Duties Obligations par classe de système](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class), sans les obligations supplémentaires de **CS-19.305** (*Gestion responsable des systèmes critiques*).
 - Si une couche de classe C est devenue indispensable à une fonction de classe A ou B, reclasser le système selon [Sous-noyau 8-A §5.2 Classe B](subcore_08.010_system_classification.md#52-class-b-critical-high-dependency-systemically-significant-systems) et appliquer la présomption de classe A ou B.
 - Les classes L et P ne font pas à elles seules d’une organisation un responsable.
 

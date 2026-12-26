@@ -1,6 +1,6 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: e75a9751a2c33e992150ee1a234b8946c9f859703b2ff7effe81cf19c18ad5cb -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 6efb80b179dd225c5643a78eab554bafb6448645b646d95d814a9328d9c2f60c -->
 <!-- source-title: 4.2 Flooding the Zone and Contest-Pathway Denial -->
 <!-- source-anchor: #42-flooding-the-zone-and-contest-pathway-denial -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,12 +12,12 @@
 <summary><strong><span style="color: #2563eb;">అనుసరణ</span></strong></summary>
 
 - **మూలాలు:**
-  - ఎగువ పాఠ్యం: [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*ప్రమాణాల సమితి*); [పదహారో అధ్యాయం](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*సాధారణ వేదిక, స్వీకరణ వర్గీకరణ, బదిలీ, ఏకీకరణ, దుర్వినియోగ నిరోధం, తాత్కాలిక ఉపశమనం, నిర్ధారణ సమీక్షను మార్చని నిర్వహణ స్పందన*).
+  - ఎగువ పాఠ్యం: [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*ప్రమాణాల సమితి*); [పదిహేనో అధ్యాయం](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*సాధారణ వేదిక, స్వీకరణ వర్గీకరణ, బదిలీ, ఏకీకరణ, దుర్వినియోగ నిరోధం, తాత్కాలిక ఉపశమనం, నిర్ధారణ సమీక్షను మార్చని నిర్వహణ స్పందన*).
   - దిగువ పాఠ్యం: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*ఉల్లంఘన అక్షం 7–9 స్థాయి నిర్ధారణ*); [§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd) (*తుది ACMD జారీ ప్రత్యేక అధికారం*).
 - మార్గనిర్దేశం, పఠనం:
   - అంశ మార్గనిర్దేశం (తప్పనిసరి సహపఠనం): [పన్నెండో అధ్యాయం §4.5 ప్రత్యేక లాకులు](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*సవాలు మార్గం లేదా సమాచార క్షేత్ర ముంపునకు ప్రశ్న 3 నియంత్రిత మార్గ లాకు మార్గనిర్దేశం, సాధారణ లాకులు మాత్రమే*).
   - సవాలు మార్గ వినియోగం, ప్రచురణ గణనీయమైనప్పుడు **మూడో అధ్యాయం**లో [సవాలు చేయగలగడం](definitions/accountability_and_redress.md#defa-s17-contestability), [పారదర్శకత](definitions/transparency_and_audit.md#defo17-transparency)తో చదవాలి.
-  - వేదిక నిర్వహణ: స్వీకరణ వర్గీకరణ, ఏకీకరణ, ప్రాతినిధ్య చికిత్సకు [పదహారో అధ్యాయం §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) నుంచి [§6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) వరకు.
+  - వేదిక నిర్వహణ: స్వీకరణ వర్గీకరణ, ఏకీకరణ, ప్రాతినిధ్య చికిత్సకు [పదిహేనో అధ్యాయం §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) నుంచి [§6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) వరకు.
 - **ప్రత్యేక నమూనా:**
   - ప్రత్యేక నమూనా: [§4.3](#43-info-sphere-zone-flooding) సమాచార క్షేత్ర ముంపును కవర్ చేస్తుంది.
 

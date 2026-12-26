@@ -1,6 +1,6 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 88713d4afdb038ccb3fa8f80d7d2a4cd246fbf05f1910e77ae9efc4e36eead35 -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
+<!-- canonical-section-sha256: f588dc529b91fe29fe987939831f64b774939627cf97fd75277c5eb409f2b650 -->
 <!-- source-title: Article XXXIII-H: Anti-Constitutional Use of Property and Resources -->
 <!-- source-anchor: #article-xxxiii-h-anti-constitutional-use-of-property-and-resources -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -29,7 +29,7 @@
 
 *مالکیت دارایی، وجوه یا سامانه‌ها هنگام استفاده واقعی برای اجرا، تأمین مالی یا تداوم رفتار ضد قانون اساسی از آنها محافظت نمی‌کند. این سپر دائماً برداشته می‌شود و یافته تأییدشده، کم‌محدودیت‌ترین اقدامات و حفاظت کامل از اشخاص بی‌تقصیر و مخالفت مسالمت‌آمیز لازم است.*
 
-کفِ تصرف از دارنده حمایت می‌کند، نه از سوءاستفاده. این کف از اموال، وجوه، سامانه‌ها یا منابع دیگری که برای ارتکاب، تأمین مالی، تجهیز، پنهان‌سازی یا تداوم رفتار ناقض قانون اساسی به کار می‌روند حمایت نمی‌کند. این مورد با عدم‌انطباق متفاوت است: لازم نیست دارایی معیوب باشد؛ مسئله این است که برای چه منظوری استفاده می‌شود. این قید سپر را برمی‌دارد اما اختیار جدیدی برای توقیف ایجاد نمی‌کند؛ هر اقدام همچنان باید مستند به اختیار خود در فصل 14م، فصل 16 و ماده XXIX-B (*کف‌های محدودیت*) باشد. · [ماده XXXIII-G](#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) · [14 تخلف ضد قانون اساسی](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
+کفِ تصرف از دارنده حمایت می‌کند، نه از سوءاستفاده. این کف از اموال، وجوه، سامانه‌ها یا منابع دیگری که برای ارتکاب، تأمین مالی، تجهیز، پنهان‌سازی یا تداوم رفتار ناقض قانون اساسی به کار می‌روند حمایت نمی‌کند. این مورد با عدم‌انطباق متفاوت است: لازم نیست دارایی معیوب باشد؛ مسئله این است که برای چه منظوری استفاده می‌شود. این قید سپر را برمی‌دارد اما اختیار جدیدی برای توقیف ایجاد نمی‌کند؛ هر اقدام همچنان باید مستند به اختیار خود در فصل 14م، فصل 15 و ماده XXIX-B (*کف‌های محدودیت*) باشد. · [ماده XXXIII-G](#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) · [14 تخلف ضد قانون اساسی](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
 
 استفاده باید به رفتاری پیوند داشته باشد که در تعیین نهایی فصل 14م آمده، یا در یافتهٔ نهایی محور نقضِ فصل 10 با s = 7، 8 یا 9 قرار گرفته باشد. پیش از ثبت نهایی، فقط حمایت موقتِ قانونی مجاز است: حفظ، سپردن به حساب امانی، نگهداشت موقت، بازگرداندن دسترسی یا تضمینی مشابه طبق فصل 14م §7.1. این حمایت باید ثبت‌شده، مدت‌دار و قابل بازبینی باشد و تنها وقتی به کار رود که انتظار، جبران را ناممکن کند یا موجب ادامهٔ زیان شود. · [14 تخلف ضد قانون اساسی](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) · [10-B انطباق، تخلف و اهلیت](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) · [14 §7.1 جبران و اصلاح](core_14.000_misconduct_designation.md#71-remedy-and-correction-anti-constitutional)
 

@@ -1,6 +1,6 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 207e553efe3f5cc822236b18346d5cf6bbdf52c2368071dd0f6b07a4f9afda60 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 610fb07049793f54a1e416b8bddde527d6f383905233a83d0fb71d7b6e139c0d -->
 <!-- source-title: 6.2.6 Criteria Routing -->
 <!-- source-anchor: #626-criteria-routing -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -20,6 +20,6 @@
 
 **لا** يقوم [§6.2 رفض الإنفاذ أو قمعه أو عدم الملاحقة](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) بما يلي:
 - إنشاء قاعدة تلزم بالملاحقة؛ أو
-- نقل عمليات الادعاء أو التحقيق أو الاتصال بالمنتدى من الفصل السادس عشر أو **CF-16.435** (*واجهة خدمة التحقيق المستقلة والملاحقة*) أو التنفيذ المعتمد.
+- نقل عمليات الادعاء أو التحقيق أو الاتصال بالمنتدى من الفصل الخامس عشر أو **CF-15.435** (*واجهة خدمة التحقيق المستقلة والملاحقة*) أو التنفيذ المعتمد.
 
 يوجه تقييم النمط المسمى إلى معايير ACMD وضمانات الإجراءات الواجبة القائمة في هذا الملف.

@@ -1,6 +1,6 @@
 <!-- locale: hi -->
 <!-- source-file-sha256: 9afd6b9242c04da1b47bbc495a89a8182bc279127cc66e6f36f213d09c10ed8d -->
-<!-- canonical-section-sha256: 7220368544a367a3fb7d85066f51511d9185d3effd75543a0925c2ebe80b606d -->
+<!-- canonical-section-sha256: 0f88ed46742ff64c4470c8b143a417e82952a408017989ecdab3ab716c8b3dc4 -->
 <!-- source-title: 6.3 Open Work and Corrections -->
 <!-- source-anchor: #63-open-work-and-corrections -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -9,7 +9,7 @@
 
 *सरल शब्दों में: निकाय अपने काम का आधार प्रकाशित करता है, पुराना संस्करण दिखाते हुए गलतियां सार्वजनिक रूप से सुधारता है और हर साल पिछले काम की विश्वसनीयता दिखाता है।*
 
-अन्य लोग स्वतंत्र निकाय का काम जांच सकते हैं और उसकी गलतियां खुले तौर पर सुधारी जाती हैं, [Subcore 20-A §3.2 Public Institutions: Open Basis, Public Reply, and Track Record](subcore_20.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record) के सार्वजनिक संस्थान न्यूनतम मान के अनुसार।
+अन्य लोग स्वतंत्र निकाय का काम जांच सकते हैं और उसकी गलतियां खुले तौर पर सुधारी जाती हैं, [Subcore 18-A §3.2 Public Institutions: Open Basis, Public Reply, and Track Record](subcore_19.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record) के सार्वजनिक संस्थान न्यूनतम मान के अनुसार।
 
 - **आधार, जवाब और पिछला प्रदर्शन:**
   - **आधार सहित प्रकाशित:** हर परिणाम, निष्कर्ष, रेटिंग या प्रकाशन के साथ उसके साक्ष्य, डेटा, विधियां, मान्यताएं और अनिश्चितता [§6.1 सूचना का प्रबंधन और निजता](#61-information-handling-and-privacy) के अधीन प्रकाशित होते हैं। जो सार्वजनिक नहीं हो सकता उस पर [§6.1 सूचना का प्रबंधन और निजता](#61-information-handling-and-privacy) का *रोका गया पर जांच योग्य* लागू होता है।

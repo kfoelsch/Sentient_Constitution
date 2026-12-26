@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc -->
-<!-- canonical-section-sha256: 86cea456977b81d439c3d8b328e3e5fc3d1fb8c036b2fafd1c45370a93261155 -->
+<!-- canonical-section-sha256: eb6990d4f4e08a0528b30e75aafb519c65edc60fe06ccd71c192e851966e1b70 -->
 <!-- source-title: Article I-A: Environmental Preconditions and Ecological Integrity -->
 <!-- source-anchor: #article-i-a-environmental-preconditions-and-ecological-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -42,7 +42,7 @@
 - **前提条件、誠実性、持続可能性：** 第五章の**環境的前提条件**、**生態的誠実性**、**持続可能性**は本条のもとで操作性である。
   - 生命を支える自然システムはそれ自身の継続と誠実性の利益を持つ。それらの利益は感知者の利益と並べて解釈を知らせる (空気、水、土壌、気候、生物多様性).
   - 本条に違反する実質的危害 — **環境的前提条件**、**生態的誠実性**、**持続可能性**のもとで判断される — は不遵守である。
-  - 採択者の[採択文書](core_22.000_amendment_ratification.md#122-adoption-document)または採択範囲内の編入された実施本文に名指された環境要件に違反する危害も不遵守である。
+  - 採択者の[採択文書](core_20.000_amendment_ratification.md#122-adoption-document)または採択範囲内の編入された実施本文に名指された環境要件に違反する危害も不遵守である。
 
 **生き物:**
 

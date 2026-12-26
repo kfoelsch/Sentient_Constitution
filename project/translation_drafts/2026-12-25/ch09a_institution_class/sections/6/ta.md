@@ -1,6 +1,6 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: 0001dd51af3c357b0519d7ab8810c05abf9dd7ea2016bd9f60feb22237e1f736 -->
-<!-- canonical-section-sha256: 7be97f9e2a6518de4b8ce409b5b154b939205c3c8e409aec6c382a822ba635d8 -->
+<!-- source-file-sha256: f3344c49915409bdf5b707fb699b18cd45f1fc4891649dc50d2cf7f55a3c4f89 -->
+<!-- canonical-section-sha256: 7fd47c7ab5be843b2abac64e9f74980656296a16ad22135da6b491b2d083076a -->
 <!-- source-title: 6. Classification as Steward -->
 <!-- source-anchor: #6-classification-as-steward -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -14,14 +14,14 @@
 
 - முன்னோடி:
   - **வரைவு மற்றும் பங்குகள்:**
-    - [CJS-24.105 §8](corpus_joint_structure/cjs_24.105_drafting_contracts.md#cjs-24105-8-two-layer-definition-contract-binding-abstraction--owner-detail) (*வரைவு மற்றும் பங்குகள்*);
+    - [CJS-23.105 §8](corpus_joint_structure/cjs_23.105_drafting_contracts.md#cjs-23105-8-two-layer-definition-contract-binding-abstraction--owner-detail) (*வரைவு மற்றும் பங்குகள்*);
     - [CJS-3.105 §0](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-0-cross-band-role-definition-preface-and-standing-competency-bar-and-clearance-interface) (*வரைவு மற்றும் பங்குகள்*);
     - [முக்கிய அமைப்பின் பொறுப்பாளர்](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward);
     - [பொறுப்பாண்மைப் பங்கு](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#stewardship-role);
   - **வகுப்புகள்:**
     - [துணை அத்தியாயம் 8-A §6 சார்பு வகைகள்](subcore_08.010_system_classification.md#6-dependency-types-dep-ap);
     - [துணை அத்தியாயம் 8-A §4 அமைப்பு வகுப்பைக் கண்டறிதல்](subcore_08.010_system_classification.md#4-finding-the-system-class).
-- பின்தொடர்பு: [§7 பொறுப்பாண்மையின் முக்கியத்துவ நிலைகள்](#7-stewardship-criticality-levels); [அமைப்பு வகுப்புகளுடனான தொடர்பு](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-13-relationship-to-system-classes).
+- பின்தொடர்பு: [§7 பொறுப்பாண்மையின் முக்கியத்துவ நிலைகள்](#7-stewardship-criticality-levels); [அமைப்பு வகுப்புகளுடனான தொடர்பு](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes).
 - உடன் வாசிக்கவும்:
   - [துணை அத்தியாயம் 8-A §3.3 உயிர்வாழ்வுக் காலவரம்புகள்](subcore_08.010_system_classification.md#33-survival-timeframes), [துணை அத்தியாயம் 8-G §9.1 தோல்வியும் மீள்திறனும்](subcore_08.070_duties_by_system_class.md#91-failure-and-resilience)، மற்றும் [துணை அத்தியாயம் 8-G §9.2 தொடர்ச்சி](subcore_08.070_duties_by_system_class.md#92-continuity);
   - **CJS-3.130 §16** (*வகுப்புகள்*);
@@ -35,7 +35,7 @@
 
 யார் பொறுப்பாளர் என்பதை [முக்கிய அமைப்பின் பொறுப்பாளர்](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward) பங்கு தீர்மானிக்கிறது. இப்பகுதி அந்தப் பங்கிற்கான அமைப்பளவுச் சோதனைகளைச் சேர்க்கிறது. கடமைகள் எவ்வளவு கடினம் என்பது [பொறுப்பாண்மையின் முக்கியத்துவ நிலைகள்](#7-stewardship-criticality-levels) இல் கூறப்படுகிறது.
 
-சோதனைகள் பாதிக்கப்பட்ட அமைப்பின் [அமைப்பு வகைப்பாட்டுப் பதிவு](definitions/system_certification.md#defc-s83-system-classification-record) ஐப் பயன்படுத்துகின்றன. அதன் **தாக்க வகுப்பும்** ([அமைப்பு வகுப்பைக் கண்டறிதல்](subcore_08.010_system_classification.md#4-finding-the-system-class)) **சார்பு வகைகளும்** ([சார்பு வகைகள்](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)) இதில் அடங்கும். அவை தனியான அமைப்பு வகுப்பு அளவுகோலை உருவாக்குவதில்லை. உரிமை மற்றும் சங்கிலி விதிகள் [அமைப்பு வகுப்புகளுடனான தொடர்பு](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-13-relationship-to-system-classes) இல் உள்ளன.
+சோதனைகள் பாதிக்கப்பட்ட அமைப்பின் [அமைப்பு வகைப்பாட்டுப் பதிவு](definitions/system_certification.md#defc-s83-system-classification-record) ஐப் பயன்படுத்துகின்றன. அதன் **தாக்க வகுப்பும்** ([அமைப்பு வகுப்பைக் கண்டறிதல்](subcore_08.010_system_classification.md#4-finding-the-system-class)) **சார்பு வகைகளும்** ([சார்பு வகைகள்](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)) இதில் அடங்கும். அவை தனியான அமைப்பு வகுப்பு அளவுகோலை உருவாக்குவதில்லை. உரிமை மற்றும் சங்கிலி விதிகள் [அமைப்பு வகுப்புகளுடனான தொடர்பு](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes) இல் உள்ளன.
 
 பின்வருவனவற்றில் ஏதேனும் ஒன்று உண்மையானால் அமைப்பு **முக்கிய அமைப்பின் பொறுப்பாளர்** ஆகும்:
 
@@ -47,7 +47,7 @@
 
 இதிலிருந்து வரும் பிற விதிகள்:
 
-- தொடர்புக் குறியைப் பூர்த்தி செய்யாத C வகுப்பு இயக்குநர் [அமைப்பு வகுப்பு சார்ந்த கடமைகள்](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class) இல் உள்ள இயல்பான கடமைகளுக்கு உட்பட்டவர். **CS-20.305** (*முக்கிய அமைப்பின் பொறுப்பாண்மை*) கூடுதலாகப் பொருந்தாது.
+- தொடர்புக் குறியைப் பூர்த்தி செய்யாத C வகுப்பு இயக்குநர் [அமைப்பு வகுப்பு சார்ந்த கடமைகள்](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class) இல் உள்ள இயல்பான கடமைகளுக்கு உட்பட்டவர். **CS-19.305** (*முக்கிய அமைப்பின் பொறுப்பாண்மை*) கூடுதலாகப் பொருந்தாது.
 - A அல்லது B வகுப்பின் செயல்பாடு இல்லாமல் இயங்க முடியாத அடுக்காக C வகுப்பு மாறியிருந்தால் [வகுப்பு B](subcore_08.010_system_classification.md#52-class-b-critical-high-dependency-systemically-significant-systems) படி அமைப்பை மறுவகைப்படுத்தி A அல்லது B வகுப்பின் முன்னனுமானத்தைப் பயன்படுத்துங்கள்.
 - L மற்றும் P வகுப்புகள் மட்டும் ஓர் அமைப்பைப் பொறுப்பாளராக்குவதில்லை.
 

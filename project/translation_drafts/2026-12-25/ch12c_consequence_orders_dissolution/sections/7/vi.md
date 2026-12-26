@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: 8c3e154823312c855631f419edc4bf06090edd7417539e73ec1bb8fce77bf688 -->
-<!-- canonical-section-sha256: ef11cb9cba819fdfcc30100d7763302cfc905c14e39cf50593f9e945a3462c04 -->
+<!-- canonical-section-sha256: ba87a983a0109a809cda6a0527fdf82db0d644e58db94977f1b1c9877a03ab83 -->
 <!-- source-title: 7. Contraction Order -->
 <!-- source-anchor: #7-contraction-order -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -36,4 +36,4 @@
 **Thời hạn, xem xét và mở rộng lại:**
 
 - Lệnh có **thời hạn mặc định** 24 tháng và được xem xét ít nhất mỗi 6 tháng. Lệnh kết thúc sớm khi nguyên nhân được xác minh đã giải quyết, không chỉ khi thu hẹp hoàn tất. Gia hạn cần kết luận mới và kéo dài tối đa một thời hạn lệnh với cùng kỳ xem xét.
-- Bên vận hành có thể tiếp tục hoạt động bất cứ lúc nào. Điều đó không phải giấy phép. Mở rộng lại cần kết luận của diễn đàn, dựa trên xác minh độc lập, rằng nguyên nhân đã giải quyết, và nghĩa vụ Loại L áp dụng từ ngày mở rộng. Diễn đàn quyết định yêu cầu trong giới hạn ngoài của bậc cho vụ việc. Nếu quá hạn, bảo vệ tạm thời tiếp tục và Bên có thể đến diễn đàn dự phòng theo [Chương Mười Bảy §4 Chuyển dự phòng theo Quy tắc Chống Tự xét xử](core_17.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule). Mở rộng lại thiếu kết luận đó là chống lệnh theo [§12 Xem xét, Công bằng và Thực thi](#12-review-fairness-and-enforcement).
+- Bên vận hành có thể tiếp tục hoạt động bất cứ lúc nào. Điều đó không phải giấy phép. Mở rộng lại cần kết luận của diễn đàn, dựa trên xác minh độc lập, rằng nguyên nhân đã giải quyết, và nghĩa vụ Loại L áp dụng từ ngày mở rộng. Diễn đàn quyết định yêu cầu trong giới hạn ngoài của bậc cho vụ việc. Nếu quá hạn, bảo vệ tạm thời tiếp tục và Bên có thể đến diễn đàn dự phòng theo [Chương Mười sáu §4 Chuyển dự phòng theo Quy tắc Chống Tự xét xử](core_15.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule). Mở rộng lại thiếu kết luận đó là chống lệnh theo [§12 Xem xét, Công bằng và Thực thi](#12-review-fairness-and-enforcement).

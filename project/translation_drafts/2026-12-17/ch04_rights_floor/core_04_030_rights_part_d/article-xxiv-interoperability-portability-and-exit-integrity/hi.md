@@ -1,6 +1,6 @@
 <!-- locale: hi -->
 <!-- source-file-sha256: a21ef7070b1a46eb48e5e93895cafbffe813b077914593b6b1a5cb8d10877cb5 -->
-<!-- canonical-section-sha256: 3244a72b5b9bf401654d0bdff5f44c750caf253c49978246f213d1a5a16dbe23 -->
+<!-- canonical-section-sha256: 17197047955a767e0bf1b4b32835bc99e0800a2020e809ab4a2c2eafad11e9ca -->
 <!-- source-title: Article XXIV: Interoperability, Portability, and Exit Integrity -->
 <!-- source-anchor: #article-xxiv-interoperability-portability-and-exit-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
 
 - XXV भौतिक, न्यायक्षेत्रीय और व्यवस्थाओं के बीच आवागमन के अधिकार आधार का समकक्ष है।
-- परिचालन प्रक्रियाएँ अध्याय चौबीस के अंतर्गत अपनाए गए कार्यान्वयन पाठ पर छोड़ी जाती हैं। [24](core_24.000_incorporation.md)
+- परिचालन प्रक्रियाएँ अध्याय तेईस के अंतर्गत अपनाए गए कार्यान्वयन पाठ पर छोड़ी जाती हैं। [24](core_22.000_incorporation.md)
 </details>
 
 <details>

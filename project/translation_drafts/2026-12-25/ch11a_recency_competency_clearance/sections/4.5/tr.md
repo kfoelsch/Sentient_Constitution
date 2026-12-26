@@ -1,6 +1,6 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: a65cee7fa5f3886c663598e35f2f2561e5b6ab90cadc4ed5ee58dd8c35b1412f -->
-<!-- canonical-section-sha256: 0879c91b0476429d6f426e21e753ea9db7612e125b0b00e57b4ea59f9a796226 -->
+<!-- source-file-sha256: 9ffb8721f5749e24001a2a2d6a1cfe664ff0c7f0f5e081d97b2040032968904e -->
+<!-- canonical-section-sha256: 96697e184208164cb5dc1f729969b81762c71e07fa63b6ad5e958db96c8dfa11 -->
 <!-- source-title: 4.5 Practice Licenses and Practice Clearances -->
 <!-- source-anchor: #45-practice-licenses-and-practice-clearances -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,14 +19,14 @@
   - **Risk bulgusu (Kamu Risk Ofisi):**
     - **Bulgunun dayanağı:**
       - [Alt çekirdek 7-E Kamu Risk Ofisi](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) adı belirtilen eylem ailesi için risk bulgusu yayımlamıştır.
-      - Bulgu, [On Yedinci Bölüm §3.2 Teknik Forum Alanları](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) tarafından **CF-16.440** (*uzman teknik forumlar ve uzman odaları*) kapsamında korunan ortak ölçüm standartlarını uygular.
+      - Bulgu, [On altıncı Bölüm §3.2 Teknik Forum Alanları](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) tarafından **CF-15.440** (*uzman teknik forumlar ve uzman odaları*) kapsamında korunan ortak ölçüm standartlarını uygular.
       - Bulgu, ofisin güven düzeyini [Alt çekirdek 7-D §5 güven basamakları](subcore_07.040_public_information_office.md#5-the-confidence-ladder) üzerinde belirtir.
     - **Bulgunun söylediği ve yaptığı:**
       - Bulgu, eylemlerin riski değerlendiremeyen veya önleyemeyen duyarlı varlığa zarar veren inandırıcı nedensel yol (eylemden zarara izlenebilir yol) taşıdığını ve zararın ciddiyetini belirtir.
       - Bulgu, listelenen her eylem ve uygulama düzeyi için açıklama, kayıt, korunan unvan, ev sahipliği yapan veya işe alan İşleten Tarafın görevi ya da öğrencilerin gözetiminin risk altındakileri koruyup korumayacağını değerlendirir.
       - Bulgu bir değerlendirmedir: tek başına hiçbir şey istemez ve kimseyi sınırlamaz.
   - **Yetkinlik ve uygulama düzeyi (teknik forum):**
-    - [On Yedinci Bölüm §3.2 Teknik Forum Alanları](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) kapsamındaki uzman teknik forum, eylemlerin gerektirdiği yetkinliği ve uygulama düzeyini belirtir.
+    - [On altıncı Bölüm §3.2 Teknik Forum Alanları](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) kapsamındaki uzman teknik forum, eylemlerin gerektirdiği yetkinliği ve uygulama düzeyini belirtir.
     - Yalnızca bulgu cerrahi veya elektrik işlerinde olduğu gibi ciddi ya da geri döndürülemez bedensel zarar gösteriyorsa lisans belirtir.
     - Zarar gerçek ama daha azsa, örneğin kozmetolojide kimyasal yanık veya enfeksiyon ya da gıda işlemede gıda kaynaklı hastalık varsa onay belirtir.
 - **Sınamalar ve inceleme:**
@@ -45,7 +45,7 @@
     - **Kaçırılan ve değişen incelemeler:**
       - **Kaçırılan inceleme:** gerekliliği asla bitirmez, azaltmaz veya varsayılan olarak yenilemez ([İkinci Bölüm §15.7 Kaçırılan Sürelerin Üst Hatta Aktarılması](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate)):
         - gereklilik olduğu gibi kalır ve ona bağlı her duyarlı varlık bu sırada itiraz edebilir;
-        - inceleme emir gerekmeksizin [Yirminci Bölüm §8 Kamu İşlevlerinin Sürekliliği ve Devir](core_20.000_governance.md#8-continuity-of-public-functions-and-handover) uyarınca ofisin devir hattına hemen geçer;
+        - inceleme emir gerekmeksizin [On dokuzuncu Bölüm §8 Kamu İşlevlerinin Sürekliliği ve Devir](core_18.000_governance.md#8-continuity-of-public-functions-and-handover) uyarınca ofisin devir hattına hemen geçer;
         - lisans veya onayı tutması gereken dahil etkilenen her duyarlı varlık gecikmeyi bildirebilir, devir uyuşmazlığı foruma gider; ve
         - gecikme yayımlanır ve ihmal veya başka kusur bulunursa ofis ile sorumlu rol sahipleri için statü sonuçları doğar.
       - Yeni bulgu daha düşükse, zarar daha az ciddi olduğu veya hafif önlem artık risk altındakileri koruduğu için gereklilik onaya indirilir ya da kaldırılır. Daha yüksekse organ yalnızca yayımlanmış yolla artırabilir.

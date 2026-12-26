@@ -1,6 +1,6 @@
 <!-- locale: hi -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: 6258c3a8a2b5b63daac8273c3ee07623ecfa36a5aa6b80b2ea9dd8c02abb6036 -->
+<!-- canonical-section-sha256: 7e2ab6309b4e9c98226ea7e08226b107b703299a2d39670fdb7ae56955a84069 -->
 <!-- source-title: Article XV: Non-Capture and Integrity of Office -->
 <!-- source-anchor: #article-xv-non-capture-and-integrity-of-office -->
 <!-- translation-status: AI-assisted, unreviewed -->

@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 -->
-<!-- canonical-section-sha256: a24e780bd8be26a6f1802d3c1b9e0e19196d26b4d1e6a4731b3a2105552dd8f3 -->
+<!-- canonical-section-sha256: 6a5d4b6cb9fc184905dc69369937e79a89dfff15c7b5628397d5f6334d89e602 -->
 <!-- source-title: Article XXXII-B: Periodic Revalidation and Transparent Change -->
 <!-- source-anchor: #article-xxxii-b-periodic-revalidation-and-transparent-change -->
 
@@ -30,5 +30,5 @@
 - **Article XXVI** (*무력 사용, 군사력 및 자율 강압 시스템*);
 - **Article XXVII** (*안보, 정보, 비밀 권력 및 방첩*); and
 - **Article XXVIII** (*지위 및 참여*).
-- **Material-change record:** 중대한 변경은 공개 이유, 예상 효과, 해당하는 경우 제21장부터 제23장까지와의 양립성을 기록해야 한다.
-- **Anti-bypass:** Under the [**Constitutional No-Bypass Principle**](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle), 헌법상 우회 금지 원칙에 따라, 권리 바닥의 최소 기준이나 헌법의 적법한 변경 규칙을 우회하도록 변경을 이용해서는 안 된다. 실질적 변경을 비상·이행·관리 장치로 돌리는 것도 금지된다. 여기에는 감각 있는 존재 중심 교육을 받을 권리와 동등한 기본권, 교육 기회의 평등 및 차별 금지 보장, 해당하는 경우 제21장부터 제23장까지의 개정·비준 규칙이 포함된다.
+- **Material-change record:** 중대한 변경은 공개 이유, 예상 효과, 해당하는 경우 제20장부터 제22장까지와의 양립성을 기록해야 한다.
+- **Anti-bypass:** Under the [**Constitutional No-Bypass Principle**](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle), 헌법상 우회 금지 원칙에 따라, 권리 바닥의 최소 기준이나 헌법의 적법한 변경 규칙을 우회하도록 변경을 이용해서는 안 된다. 실질적 변경을 비상·이행·관리 장치로 돌리는 것도 금지된다. 여기에는 감각 있는 존재 중심 교육을 받을 권리와 동등한 기본권, 교육 기회의 평등 및 차별 금지 보장, 해당하는 경우 제20장부터 제22장까지의 개정·비준 규칙이 포함된다.

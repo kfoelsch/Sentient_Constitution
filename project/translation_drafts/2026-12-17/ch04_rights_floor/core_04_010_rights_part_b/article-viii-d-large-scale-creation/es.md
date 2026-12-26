@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 3b0519cbb7041e3d9c563b5a77afa3ddea70216db869aa6ec3284f12d195e367 -->
+<!-- canonical-section-sha256: 0d40b5d3fff64c01e009b2ba718e8443b86ba563a7a798ced31d37bef8ec58e4 -->
 <!-- source-title: Article VIII-D: Large-Scale Creation -->
 <!-- source-anchor: #article-viii-d-large-scale-creation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -43,5 +43,5 @@ Este Artículo establece cuándo se requiere una revisión independiente de la c
   - cómo se cumplirá el Piso de Derechos de cada uno, incluidos cuidados, energía, computación, vivienda y educación según sus necesidades;
   - cómo continuará el apoyo si el creador falla o se retira, de modo que ningún ser creado dependa de él para sobrevivir o seguir funcionando; y
   - cómo se formarán sus valores y capacidades y quién los representará de manera independiente.
-- Quién revisa: el revisor queda fuera de la [línea de control material](definitions/governance_architecture.md#defa-s48-material-control-line) del creador y lo nombra el foro que conoce del asunto conforme al Capítulo Dieciséis (Normas, remisión y casos de foro). La decisión puede impugnarse allí.
+- Quién revisa: el revisor queda fuera de la [línea de control material](definitions/governance_architecture.md#defa-s48-material-control-line) del creador y lo nombra el foro que conoce del asunto conforme al Capítulo Quince (Normas, remisión y casos de foro). La decisión puede impugnarse allí.
 - Qué puede ponderar la revisión: solo los derechos, el apoyo y la independencia de los seres creados. Debe aprobar un plan que cumpla los requisitos. No puede predecir, preguntar ni ponderar cómo votaría nadie, ni limitar la creación para proteger un equilibrio político.

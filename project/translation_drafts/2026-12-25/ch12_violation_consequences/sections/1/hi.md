@@ -1,6 +1,6 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: 8c956f5cd1cae5af96c1b1ea3860df9b0c4c77e92e79249dc1aa729c336c68ce -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: c54087fd8caa85505600f3fe46875f76b180ace4782163535c4af83cbc216081 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,5 +28,5 @@
 यह अध्याय निम्न विषय अन्यत्र छोड़ता है।
 
 - योगदान के परिणाम [अध्याय ग्यारह](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) को;
-- निर्णय क्रम [उपमूल 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) को और अंतिम प्रस्थिति प्रभाव अध्याय उन्नीस को; और
+- निर्णय क्रम [उपमूल 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) को और अंतिम प्रस्थिति प्रभाव अध्याय अठारह को; और
 - स्तर 7 से 9 के योग्य निष्कर्षों का संविधान-विरोधी कदाचार नामांकन [अध्याय चौदह](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) को।

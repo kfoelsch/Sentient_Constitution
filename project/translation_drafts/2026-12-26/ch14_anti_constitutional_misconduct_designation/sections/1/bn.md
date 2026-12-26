@@ -1,6 +1,6 @@
 <!-- locale: bn -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 100dbb04de398eb8e959d9ef41ae1e0b1dbd56a4f4158cde908b0b015775ae9e -->
+<!-- canonical-section-sha256: 40ca36cd83f4f7009716cac74ba12afa074b79fcc3e94d0ce5d161b69c017972 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
   - [§6](#6-violation-axis-slot-79-anti-constitutional-designation) (*লঙ্ঘন অক্ষের 7–9 ঘরের নির্ধারণ*);
   - [§7](#7-due-process-safeguards-remedy-and-prevention) (*যথাযথ প্রক্রিয়ার সুরক্ষা, প্রতিকার ও প্রতিরোধ*);
   - [উপমূল 14-A §3 ধরনের প্রয়োগ ও মানদণ্ড প্রেরণ](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity).
-- সঙ্গে পড়ুন: [প্রথম অধ্যায় §8.2 সম্পূর্ণ শৃঙ্খল কীভাবে যুক্ত হয়](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [একবিংশ থেকে ত্রয়োবিংশ অধ্যায়](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (*পরিবর্তনপথের আচরণ 1–4 মানদণ্ডে পড়তে পারে*, *ইচ্ছাকৃত প্রতারণার অভিপ্রায়*, *জ্ঞাতসারে জালিয়াতি বা গোপন*, *গুরুত্বপূর্ণ পশ্চাদপসরণের প্রভাব* ও *কারণগতভাবে গুরুত্বপূর্ণ আচরণ*)।
+- সঙ্গে পড়ুন: [প্রথম অধ্যায় §8.2 সম্পূর্ণ শৃঙ্খল কীভাবে যুক্ত হয়](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [একবিংশ থেকে দ্বাবিংশ অধ্যায়](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (*পরিবর্তনপথের আচরণ 1–4 মানদণ্ডে পড়তে পারে*, *ইচ্ছাকৃত প্রতারণার অভিপ্রায়*, *জ্ঞাতসারে জালিয়াতি বা গোপন*, *গুরুত্বপূর্ণ পশ্চাদপসরণের প্রভাব* ও *কারণগতভাবে গুরুত্বপূর্ণ আচরণ*)।
 - চার স্তম্ভ হলো **অংশগ্রহণ**, **তদারকি**, **জবাবদিহি**, **সময়ানুবর্তিতা** (বৃহৎ পরিসরে চার স্তম্ভ দখল)। প্রধান লক্ষ্য **ধারাবাহিকতা** (প্রাথমিক) ও **বিকাশ**।
 </details>
 
@@ -43,11 +43,11 @@
 **ভূমিকা:** এই অধ্যায়ের অবস্থান
 
 - এটি যাচাইকৃত অবস্থান নথি ও দশম অধ্যায়ের ঘরকে স্থির ধরে (**ধারা 3.1**)।
-- চূড়ান্ত ACMD-এর পরে [উপখণ্ড 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) আস্থার লক ও চূড়ান্ত অবস্থান-প্রভাব প্রয়োগ করে, [বিংশ অধ্যায়](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) শাসনের বৈধতার পরিণতি যুক্ত করে এবং [ষোড়শ অধ্যায়](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) মামলা ফোরামে পাঠিয়ে সনদ দেয়। চূড়ান্ত ACMD মুখ্য স্বার্থ হলে সততা ফোরাম সাধারণত নেতৃত্ব দেয়।
+- চূড়ান্ত ACMD-এর পরে [উপখণ্ড 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) আস্থার লক ও চূড়ান্ত অবস্থান-প্রভাব প্রয়োগ করে, [ঊনবিংশ অধ্যায়](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) শাসনের বৈধতার পরিণতি যুক্ত করে এবং [পঞ্চদশ অধ্যায়](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) মামলা ফোরামে পাঠিয়ে সনদ দেয়। চূড়ান্ত ACMD মুখ্য স্বার্থ হলে সততা ফোরাম সাধারণত নেতৃত্ব দেয়।
 - এখানকার প্রতিকার ও প্রতিরোধের নিয়ম [চতুর্থ অধ্যায়](core_04.000_rights_part_a.md#chapter-four-foundational-rights)-এর অধিকারের ন্যূনতম সীমা ও ন্যায়বিচারের অনুচ্ছেদের সঙ্গে পড়তে হবে।
 
 **অধ্যায়ের পরিসর:** যাচাইকৃত লঙ্ঘন ইতিমধ্যে লঙ্ঘন অক্ষের 7, 8 বা 9 ঘরে থাকলে এবং ACM গুরুত্বপূর্ণভাবে অভিযোগ করা হলেই এটি ব্যবহৃত হয়। এতে সিদ্ধান্ত কাঠামো ও ক্রম (**ধারা 3**, পূর্ণ ক্রম **ধারা 4**), মানদণ্ড (**ধারা 5**), ঘরে ACMD সংযুক্তি (**ধারা 6**) এবং পরবর্তী যথাযথ প্রক্রিয়ার সুরক্ষা ও ACM-নির্দিষ্ট বিধান (**ধারা 7**) রয়েছে। এটি ছেড়ে দেয়
 
 - সংখ্যাগত প্রভাবের ঘর ও পরিমাপ দশম অধ্যায়ের কাছে;
 - নামকৃত ধরনগুলো [উপমূলপাঠ 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing)-এর কাছে, যা প্রতিটিকে একই ক্রমে পাঠায় এবং কোনো মানদণ্ড যোগ করে না, এবং
-- কোনো সাংবিধানিক পরিবর্তন বা তা ঘটানোর প্রক্রিয়ার বৈধতা [একবিংশ অধ্যায়](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) ও [দ্বাবিংশ অধ্যায়](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity)-এর কাছে (**ধারা 3.2**)।
+- কোনো সাংবিধানিক পরিবর্তন বা তা ঘটানোর প্রক্রিয়ার বৈধতা [বিংশ অধ্যায়](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) ও [একবিংশ অধ্যায়](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity)-এর কাছে (**ধারা 3.2**)।

@@ -1,6 +1,6 @@
 <!-- locale: id -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 1683bc0efd0c50b5c8beb48203d92707d2967e4bc1473a43757530c6dee48c63 -->
+<!-- canonical-section-sha256: c13dfd66d4e71e8d3bcee586a04887863dead8a99e8930dd40479667e8d5415d -->
 <!-- source-title: 3. How Designation Decisions Work — Continuity and Tetrad-Capture Frame -->
 <!-- source-anchor: #3-how-designation-decisions-work--continuity-and-tetrad-capture-frame -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*Ekspresi Akuntabilitas Publik Sukarela (Anti-Konstitusional)*).
 - Permohonan pola: [Subinti 14-A — §3](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity) (*pola yang dinamai masuk ke dalam kriteria penandaan perilaku anti-konstitusional yang sama*).
 - Batas jalur perubahan: [§3.2](#32-exclusive-authority-to-issue-a-final-acmd) (*Otoritas Eksklusif untuk Menetapkan ACMD Akhir*).
-- Baca dengan: [Bab Dua Puluh Satu hingga Dua Puluh Tiga](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) di mana **penipuan regresif** dan perilaku pada jalur perubahan dapat mengimplikasikan **kriteria 1–4** (*Niat penipuan yang disengaja*; *Pemalsuan atau penutupan yang disadari*; *Efek pembatalan material*; dan *Perilaku yang signifikan secara kausal*).
+- Baca dengan: [Bab Dua puluh hingga Dua Puluh Tiga](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) di mana **penipuan regresif** dan perilaku pada jalur perubahan dapat mengimplikasikan **kriteria 1–4** (*Niat penipuan yang disengaja*; *Pemalsuan atau penutupan yang disadari*; *Efek pembatalan material*; dan *Perilaku yang signifikan secara kausal*).
 - Kaki tetrad: **partisipasi**, **pengawasan**, **kewajiban**, **ketepatan waktu** (pengambilan tetrad pada skala). Tujuan utama: **Kontinuitas** (utama), **Pertumbuhan**. [stake materi](core_00.000_preamble.md#material-stake) skalabelitas berlaku untuk perlindungan dan gravitasi.
 </details>
 

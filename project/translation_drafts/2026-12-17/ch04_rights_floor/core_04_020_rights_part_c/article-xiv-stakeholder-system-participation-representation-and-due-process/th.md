@@ -1,6 +1,6 @@
 <!-- locale: th -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: d2b1ade9f6042e16fe46f76c165f4e682f6c37174bf75702b603c39d8f08ae3f -->
+<!-- canonical-section-sha256: 8df27c644a0ba4fd6f66ce9220c4a87fceb28dbdd5f97cff461da51846a2732e -->
 <!-- source-title: Article XIV: Stakeholder System Participation, Representation, and Due Process -->
 <!-- source-anchor: #article-xiv-stakeholder-system-participation-representation-and-due-process -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -58,4 +58,4 @@
 - **ความรับผิดชอบ:** องค์กรกำกับต้องรับผิดชอบต่อการมีส่วนร่วมเชิงสัญลักษณ์ การขาดตัวแทน หรือกระบวนการล้มเหลวที่ทำลายความสามารถกำหนดตนเองอย่างแท้จริง
 - **ความทันท่วงที:** ผ่านการเยียวยาทันเวลาเมื่อสิทธิการมีส่วนร่วม การเป็นตัวแทน หรือกระบวนการถูกโต้แย้ง
 
-**คงการลงคะแนนขั้นพื้นฐาน:** ชั้นขอบเขตของมาตรานี้ไม่แทนกฎน้ำหนักเท่ากันของชั้นการให้อำนาจ มาตรา X-B · [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+**คงการลงคะแนนขั้นพื้นฐาน:** ชั้นขอบเขตของมาตรานี้ไม่แทนกฎน้ำหนักเท่ากันของชั้นการให้อำนาจ มาตรา X-B · [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)

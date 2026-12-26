@@ -1,6 +1,6 @@
 <!-- locale: bn -->
 <!-- source-file-sha256: 4a3e6f7c8aaa6fca7f25228f78a1c47eae1da4619e7437e114749a367da0d0ef -->
-<!-- canonical-section-sha256: b534dc7b0720e62ae7f7b0e74da8440a864f0d4d61518c26163a04eff958a4a1 -->
+<!-- canonical-section-sha256: c0349158959d584597f7aaca0c2dc29d268614237caaac09144298762950b575 -->
 <!-- source-title: CHAPTER THIRTEEN: FINAL STANDING EFFECT, RESTORATION, AND ENFORCEMENT -->
 <!-- source-anchor: #chapter-thirteen-final-standing-effect-restoration-and-enforcement -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
 
 - পূর্ববর্তী উৎস: [একাদশ অধ্যায়](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) (11.000) (*অবদানের ফলাফল*); [দ্বাদশ অধ্যায়](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (12.000) (*লঙ্ঘনের ফল ও বিধিনিষেধ*); [উপখণ্ড 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (*সিদ্ধান্তক্রম*)।
 - এই ফাইল প্রশ্ন 3-এর অবস্থানের চূড়ান্ত প্রভাব, পুনর্বহাল ও পুনর্মূল্যায়ন এবং প্রয়োগের বাস্তবতা ও প্রতিকার ব্যবস্থা নিয়ে।
-- পরবর্তী উৎস: [চতুর্দশ অধ্যায়](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) (*কেবল নির্ধারণ*); [ষোড়শ অধ্যায়](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*ফোরাম তত্ত্বাবধান*); [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*প্রতিকার ব্যবস্থা ও প্রাতিষ্ঠানিক প্রতিকারের সক্ষমতা*)।
+- পরবর্তী উৎস: [চতুর্দশ অধ্যায়](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) (*কেবল নির্ধারণ*); [পঞ্চদশ অধ্যায়](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*ফোরাম তত্ত্বাবধান*); [CI-18.210](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity) (*প্রতিকার ব্যবস্থা ও প্রাতিষ্ঠানিক প্রতিকারের সক্ষমতা*)।
 - প্রয়োগের উদাহরণ, যা কোনো বিধি যোগ করে না: [CJS-14.105 প্রয়োগের দৃষ্টান্ত](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §10 প্রশ্ন 3 পাঠানোর ধরন](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns)।
 </details>
 

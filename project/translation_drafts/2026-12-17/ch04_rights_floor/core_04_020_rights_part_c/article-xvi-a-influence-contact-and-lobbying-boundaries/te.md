@@ -17,7 +17,7 @@
 - [అనుచ్ఛేదం XVI-D](#article-xvi-d-authentic-voices-and-system-mediated-influence)
 - [అనుచ్ఛేదం XVII-E](core_04.030_rights_part_d.md#article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity)
 - [అనుచ్ఛేదం XXII](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity)
-- [20 §3.2.4](core_20.000_governance.md#324-selection-funding-boundaries)
+- [20 §3.2.4](core_18.000_governance.md#324-selection-funding-boundaries)
 
 </details>
 
@@ -26,7 +26,7 @@
 
 - [§5](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) · [§19](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture)
 - [అనుచ్ఛేదం IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) · [అనుచ్ఛేదం X-A](core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) · [అనుచ్ఛేదం XIV-B](#article-xiv-b-weighted-participation-and-anti-token-constraints) · [అనుచ్ఛేదం XV-A](#article-xv-a-non-capture-structure) · [అనుచ్ఛేదం XVII-E](core_04.030_rights_part_d.md#article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity) · [అనుచ్ఛేదం XXII](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity)
-- [14-A §4.2](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial) · [14-A §4.3](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [6](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) · [20 §3.2](core_20.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) · [4-F §3](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories) · [4-F §4](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off) · [4-F §5](subcore_04.060_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct)
+- [14-A §4.2](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial) · [14-A §4.3](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [6](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) · [20 §3.2](core_18.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) · [4-F §3](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories) · [4-F §4](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off) · [4-F §5](subcore_04.060_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct)
 - [అనుచ్ఛేదం XVI](#article-xvi-influence-and-anti-corruption-safeguards)
 
 - **వికాసం:** ప్రభావిత సంజ్ఞాసత్త్వాలకు వినిపించుకునే నిజమైన, బహిరంగ మార్గం ఉండాలి; డబ్బు, సిబ్బంది లేదా సాధనాలు లేనివారికి కూడా ఇది వర్తిస్తుంది. నిర్ణయాలు వ్యక్తిగత ప్రవేశంపై కాకుండా బహిరంగ రికార్డుపై ఆధారపడాలి.
@@ -54,7 +54,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">అమలు</span></strong></summary>
 
-- [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) · [CJS-3.110](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) · [CF-16.410](corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md#cf-16410-panel-formation-disclosure-recusal-and-lawful-bench-constitution) · [CF-16.425](corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-16425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)
+- [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) · [CJS-3.110](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) · [CF-15.410](corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md#cf-15410-panel-formation-disclosure-recusal-and-lawful-bench-constitution) · [CF-15.425](corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)
 
 </details>
 
@@ -77,5 +77,5 @@
 - **ముగింపు కాలం:** నిర్ణయానికి ముందు ఏడు రోజుల ముగింపు కాలంలో ప్రభావ సంపర్కం చేయరాదు, అన్నీ ముందుగా ప్రచురించేందుకు. సంపర్కం నమోదవుతుంది, నిర్ణయం దానిపై ఆధారపడరాదు, కార్యాలయం Subcore 7-I §6 ప్రకారం సమగ్రత సంకేతంగా పంపుతుంది. [7-I §6](subcore_07.090_public_disclosure_office.md#6-reconciliation-and-pattern-flags)
 
 **ప్రత్యేక సందర్భాలు:**
-- **లాటరీ ద్వారా ఎంపికైన సభ్యులు:** లాటరీ ద్వారా ఎంపికైన సభ్యులకు అత్యంత కఠిన స్థాయి వర్తిస్తుంది. అధ్యాయం ఇరవై §3.1.2 ప్రకారం బహిరంగ వివరణ రికార్డు తప్ప వ్యక్తిగత సంపర్కం నిషేధం. ఎన్నికైన సమూహం నుండి లాటరీతో ఏర్పడిన శాశ్వత సభలో నిషేధం ఆసక్తి పక్షానికి వర్తిస్తుంది. అధికారం ఇచ్చిన సమాజ సభ్యుడు తన తరఫున సంప్రదించవచ్చు, Subcore 20-D §6 ప్రకారం బహిరంగంగా నమోదవుతుంది. [20 §3.1.2](core_20.000_governance.md#312-sortition-integrity-and-anti-capture-use) · [20-D §6](subcore_20.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool)
+- **లాటరీ ద్వారా ఎంపికైన సభ్యులు:** లాటరీ ద్వారా ఎంపికైన సభ్యులకు అత్యంత కఠిన స్థాయి వర్తిస్తుంది. అధ్యాయం పంతొమ్మిది §3.1.2 ప్రకారం బహిరంగ వివరణ రికార్డు తప్ప వ్యక్తిగత సంపర్కం నిషేధం. ఎన్నికైన సమూహం నుండి లాటరీతో ఏర్పడిన శాశ్వత సభలో నిషేధం ఆసక్తి పక్షానికి వర్తిస్తుంది. అధికారం ఇచ్చిన సమాజ సభ్యుడు తన తరఫున సంప్రదించవచ్చు, Subcore 18-D §6 ప్రకారం బహిరంగంగా నమోదవుతుంది. [20 §3.1.2](core_18.000_governance.md#312-sortition-integrity-and-anti-capture-use) · [19-D §6](subcore_19.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool)
 - ఆసక్తి పక్షంతో తరువాతి పాత్ర, ఉద్యోగం, ఒప్పందం లేదా ప్రయోజనం చర్చించడం లేదా స్వీకరించడం XVI-B, దాని నిరీక్షణ కాలానికి లోబడి ఉంటుంది. [అనుచ్ఛేదం XVI-B](#article-xvi-b-conflicts-of-interest-gifts-and-benefits)

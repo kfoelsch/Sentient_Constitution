@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 0001dd51af3c357b0519d7ab8810c05abf9dd7ea2016bd9f60feb22237e1f736 -->
-<!-- canonical-section-sha256: 7be97f9e2a6518de4b8ce409b5b154b939205c3c8e409aec6c382a822ba635d8 -->
+<!-- source-file-sha256: f3344c49915409bdf5b707fb699b18cd45f1fc4891649dc50d2cf7f55a3c4f89 -->
+<!-- canonical-section-sha256: 7fd47c7ab5be843b2abac64e9f74980656296a16ad22135da6b491b2d083076a -->
 <!-- source-title: 6. Classification as Steward -->
 <!-- source-anchor: #6-classification-as-steward -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,14 +13,14 @@
 
 - 上流:
   - **起草と役割:**
-    - [CJS-24.105 §8](corpus_joint_structure/cjs_24.105_drafting_contracts.md#cjs-24105-8-two-layer-definition-contract-binding-abstraction--owner-detail) (*二層定義契約（拘束的抽象化＋所管の詳細）*);
+    - [CJS-23.105 §8](corpus_joint_structure/cjs_23.105_drafting_contracts.md#cjs-23105-8-two-layer-definition-contract-binding-abstraction--owner-detail) (*二層定義契約（拘束的抽象化＋所管の詳細）*);
     - [CJS-3.105 §0](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-0-cross-band-role-definition-preface-and-standing-competency-bar-and-clearance-interface) (*役割定義の前文*);
     - [Critical system steward](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward);
     - [Stewardship role](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#stewardship-role);
   - **分類:**
     - [Subcore 8-A §6 Dependency Types (Dep-A–P)](subcore_08.010_system_classification.md#6-dependency-types-dep-ap);
     - [Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class).
-- 下流: [§7 Stewardship Criticality Levels](#7-stewardship-criticality-levels); [CS-20.305 §13 Relationship to System Classes](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-13-relationship-to-system-classes).
+- 下流: [§7 Stewardship Criticality Levels](#7-stewardship-criticality-levels); [CS-19.305 §13 Relationship to System Classes](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes).
 - 併読:
   - [Subcore 8-A §3.3 Survival Timeframes](subcore_08.010_system_classification.md#33-survival-timeframes), [Subcore 8-G §9.1 Failure and Resilience](subcore_08.070_duties_by_system_class.md#91-failure-and-resilience) および [Subcore 8-G §9.2 Continuity](subcore_08.070_duties_by_system_class.md#92-continuity);
   - **CJS-3.130 §16** (*依存関係の健全性と開示の用語*);
@@ -34,7 +34,7 @@
 
 誰がスチュワードとなるかは[Critical system steward](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward)の役割が定める。本節はその役割を具体化するシステム水準の試験を加える。義務の厳格さは[§7 Stewardship Criticality Levels](#7-stewardship-criticality-levels)が定める。
 
-試験は影響を受けるシステムの[System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record)にある**影響分類**（[Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class)）と**依存関係の種類**（[Subcore 8-A §6 Dependency Types (Dep-A–P)](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)）を使う。別のシステム分類尺度を作らない。所有と連鎖の規則は[CS-20.305 §13 Relationship to System Classes](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-13-relationship-to-system-classes)にある。
+試験は影響を受けるシステムの[System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record)にある**影響分類**（[Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class)）と**依存関係の種類**（[Subcore 8-A §6 Dependency Types (Dep-A–P)](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)）を使う。別のシステム分類尺度を作らない。所有と連鎖の規則は[CS-19.305 §13 Relationship to System Classes](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes)にある。
 
 次のいずれかが真なら、組織は**重要システムのスチュワード**である。
 
@@ -46,7 +46,7 @@
 
 これに伴う他の規則は次のとおりである。
 
-- 関係指標を満たさない分類Cの運用者には、[Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class)の当該分類の通常義務が適用され、**CS-20.305**（*重要システム管理*）の追加義務は適用されない。
+- 関係指標を満たさない分類Cの運用者には、[Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class)の当該分類の通常義務が適用され、**CS-19.305**（*重要システム管理*）の追加義務は適用されない。
 - 分類Cの層が分類A・Bの機能に不可欠になった場合、[Subcore 8-A §5.2 Class B](subcore_08.010_system_classification.md#52-class-b-critical-high-dependency-systemically-significant-systems)に従いシステムを再分類し、分類AまたはBの推定を適用する。
 - 分類LとPだけでは組織はスチュワードにならない。
 

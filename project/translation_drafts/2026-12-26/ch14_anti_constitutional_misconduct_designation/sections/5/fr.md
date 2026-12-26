@@ -1,6 +1,6 @@
 <!-- locale: fr -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 903fe1d652efba2a5972bc582ec50d534b982b0e49315996385d1cde58748c6e -->
+<!-- canonical-section-sha256: c42a4f6887c3f92cfee3415c3954776a70d6dc152d78d039687c044feb90cb3a -->
 <!-- source-title: 5. Criteria Set (for Anti-Constitutional-Misconduct Designation) — Accountability at Constitutional Scale -->
 <!-- source-anchor: #5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
 - En amont : [§3](#3-how-designation-decisions-work--continuity-and-tetrad-capture-frame) (*Fonctionnement des décisions de qualification*).
-- Autorité d’urgence : [Chapitre Deux](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040), discipline d’urgence et de nécessité ; [Chapitre Dix-Sept §6 : Mesures d’urgence et charge de continuation](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6), où les **critères 5** et **6** (*Insurrection ou subversion forcée substantielle* et *Annulation opérationnelle*) s’interprètent au regard de l’autorité d’urgence limitée.
+- Autorité d’urgence : [Chapitre Deux](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040), discipline d’urgence et de nécessité ; [Chapitre Seize §6 : Mesures d’urgence et charge de continuation](core_15.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (16.000 §6), où les **critères 5** et **6** (*Insurrection ou subversion forcée substantielle* et *Annulation opérationnelle*) s’interprètent au regard de l’autorité d’urgence limitée.
 - Décision de qualification en aval : [§6](#6-violation-axis-slot-79-anti-constitutional-designation).
 - Garanties et discipline en aval : [§7](#7-due-process-safeguards-remedy-and-prevention).
 - Cette section : critères ACMD ; règle de l’incident unifié ; **exception de rédaction de bonne foi** pour les critères 1–4 corrigés (*Intention délibérée de tromper* ; *Falsification ou suppression consciente* ; *Effet substantiel de recul* ; et *Conduite causalement significative*) pour les erreurs de modification ou de dossier.

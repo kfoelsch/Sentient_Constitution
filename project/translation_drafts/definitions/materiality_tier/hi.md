@@ -7,7 +7,7 @@ AI-सहायता से तैयार अनुवाद मसौदा,
 <details>
 <summary><strong><span style="color: #2563eb;">संदर्भ-श्रृंखला</span></strong></summary>
 
-- आधिकारिक स्वामी: [अध्याय सत्रह §5 समयबद्ध समाधान, भौतिकता स्तर और विलंब-विरोधी अनुशासन](../../../../../../../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*समयबद्ध समाधान, भौतिकता स्तर और विलंब-विरोधी अनुशासन*); संख्याएँ [सबकोर 17-B §3 चरण लक्ष्य और बाहरी सीमाएँ](../../../../../../../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) में हैं।
+- आधिकारिक स्वामी: [अध्याय सोलह §5 समयबद्ध समाधान, भौतिकता स्तर और विलंब-विरोधी अनुशासन](../../../../../../../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*समयबद्ध समाधान, भौतिकता स्तर और विलंब-विरोधी अनुशासन*); संख्याएँ [सबकोर 16-B §3 चरण लक्ष्य और बाहरी सीमाएँ](../../../../../../../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) में हैं।
 - समूह घटक: कोई नहीं।
 - इनके साथ पढ़ें:
   - [भौतिकता](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality),
@@ -27,9 +27,9 @@ AI-सहायता से तैयार अनुवाद मसौदा,
     - **बचाव नहीं:** प्रमाणन मामले का स्तर सामान्यतः उसके वर्ग से मेल खाता माना जाता है।
   - **दायरे से बाहर:**
     - सिस्टम या संस्था का वर्ग स्वयं, जिसका अपना अलग स्थान है; या
-    - प्रत्येक स्तर की संख्याएँ, जिन्हें [सबकोर 17-B §3 चरण लक्ष्य और बाहरी सीमाएँ](../../../../../../../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) बताता है—वे अपने अलग स्थानों के अंतर्गत हैं, इस प्रविष्टि के अंतर्गत नहीं।
+    - प्रत्येक स्तर की संख्याएँ, जिन्हें [सबकोर 16-B §3 चरण लक्ष्य और बाहरी सीमाएँ](../../../../../../../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) बताता है—वे अपने अलग स्थानों के अंतर्गत हैं, इस प्रविष्टि के अंतर्गत नहीं।
   - **निर्भरता:** [भौतिकता](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality)।
-  - स्तर [अध्याय सत्रह §5 समयबद्ध समाधान, भौतिकता स्तर और विलंब-विरोधी अनुशासन](../../../../../../../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) में बताए गए हैं; यह प्रविष्टि केवल अध्याय तीन का अर्थ देती है।
+  - स्तर [अध्याय सोलह §5 समयबद्ध समाधान, भौतिकता स्तर और विलंब-विरोधी अनुशासन](../../../../../../../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) में बताए गए हैं; यह प्रविष्टि केवल अध्याय तीन का अर्थ देती है।
 <a id="materiality-tier-a"></a>
 - **मापन और आकलन कैसे करें**
   - **प्राथमिक माप:** [निरंतरता मापन परिवार](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *क्या संवेदनशील प्राणी और प्रणालियाँ पारिस्थितिक रूप से, भरोसेमंद ढंग से और विफलता के बावजूद टिक सकते हैं?*

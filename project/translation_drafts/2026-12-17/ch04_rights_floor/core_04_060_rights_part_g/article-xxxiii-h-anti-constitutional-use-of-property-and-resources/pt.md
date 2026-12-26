@@ -1,6 +1,6 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 88713d4afdb038ccb3fa8f80d7d2a4cd246fbf05f1910e77ae9efc4e36eead35 -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
+<!-- canonical-section-sha256: f588dc529b91fe29fe987939831f64b774939627cf97fd75277c5eb409f2b650 -->
 <!-- source-title: Article XXXIII-H: Anti-Constitutional Use of Property and Resources -->
 <!-- source-anchor: #article-xxxiii-h-anti-constitutional-use-of-property-and-resources -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -29,7 +29,7 @@
 
 *A propriedade de bens, fundos ou sistemas não os protege quando são efetivamente usados para executar, financiar ou sustentar conduta anticonstitucional. Essa proteção é removida permanentemente, com constatação verificada, medidas menos restritivas e proteção integral de terceiros inocentes e da dissidência pacífica.*
 
-A proteção da posse protege quem detém, não o uso indevido. Ela não protege bens, fundos, sistemas ou outros recursos usados para praticar, financiar, equipar, ocultar ou sustentar conduta anticonstitucional. Trata-se de caso distinto da não conformidade: o ativo não precisa ter defeito; importa para que está sendo usado. Essa qualificação remove uma proteção, mas não cria novo poder de apreensão; qualquer medida ainda precisa ter autoridade com base no Capítulo 14, no Capítulo 16 e no Artigo XXIX-B (*Pisos de Restrição*). · [Artigo XXXIII-G](#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) · [14 Má Conduta Anticonstitucional](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
+A proteção da posse protege quem detém, não o uso indevido. Ela não protege bens, fundos, sistemas ou outros recursos usados para praticar, financiar, equipar, ocultar ou sustentar conduta anticonstitucional. Trata-se de caso distinto da não conformidade: o ativo não precisa ter defeito; importa para que está sendo usado. Essa qualificação remove uma proteção, mas não cria novo poder de apreensão; qualquer medida ainda precisa ter autoridade com base no Capítulo 14, no Capítulo 15 e no Artigo XXIX-B (*Pisos de Restrição*). · [Artigo XXXIII-G](#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) · [14 Má Conduta Anticonstitucional](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
 
 O uso deve estar ligado a uma conduta incluída em designação final do Capítulo 14 ou a uma conclusão final s = 7, 8 ou 9 no Eixo de Violação do Capítulo 10. Antes de um registro final, só cabe proteção provisória lícita —preservação, depósito em garantia, retenção, restauração do acesso ou salvaguarda comparável conforme o Capítulo 14 §7.1. Ela deve ser registrada, ter prazo e ser revisável, e só pode ser usada quando esperar frustraria o remédio ou permitiria a continuidade do dano. · [14 Má Conduta Anticonstitucional](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) · [10-B Conformidade, Violação e Legitimidade](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) · [14 §7.1 Reparação e Correção](core_14.000_misconduct_designation.md#71-remedy-and-correction-anti-constitutional)
 

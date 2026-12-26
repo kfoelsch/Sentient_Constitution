@@ -35,7 +35,7 @@ Subcore 8-E is the constitutional owner of the **minimum contents of a System Ce
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad); [Chapter Two §6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy).
+- Upstream: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad); [Chapter Two §6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy) (2.000 §6.1).
 - Read with: **Article XVII** (*Right to Reliable and Trustworthy Systems*).
 
 </details>
@@ -261,7 +261,7 @@ The System Certification Record must also contain a concise **operating plan**, 
 
 - **Scope and dates:**
   - the certified scope, population, and duration of any authorized operation;
-  - where the system is certified, the certification expiry, the next recertification due date, and the date by which the midpoint audit under [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Review cadence*) must be completed;
+  - where the system is certified, the certification expiry, the next recertification due date, and the date by which the midpoint audit under [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Review cadence*) must be completed;
   - for a first go-live or material expansion, the earliest permitted go-live, the notice interval, and its justification under [Subcore 8-D §4.1 Go-Live Gate](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate);
 - **Conditions and monitoring:**
   - each certification condition's timing, responsible owner, evidence of completion or continuing compliance, independent verifying authority, and consequence of violation under [Subcore 8-D §4.1 Go-Live Gate](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate);

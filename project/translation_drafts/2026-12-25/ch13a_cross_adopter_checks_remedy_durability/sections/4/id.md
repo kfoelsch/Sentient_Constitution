@@ -1,6 +1,6 @@
 <!-- locale: id -->
 <!-- source-file-sha256: 3040c5f0ddd783ee134dfdb4412189759d9653276fd314579ca0ce9de5eb8b03 -->
-<!-- canonical-section-sha256: 109c90f77e2380ae16344a654068f69b3eac3eea682bb89ba3c6c489dbbef5fd -->
+<!-- canonical-section-sha256: 57bdb30dbe3d1d5fa1330cb41795e63e51c8bfabf3a2e6741ba1b238bddc8042 -->
 <!-- source-title: 4. Remedy-System Durability and Parity -->
 <!-- source-anchor: #4-remedy-system-durability-and-parity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -16,7 +16,7 @@
 
 </details>
 
-[Sistem Pemulihan dan Kapasitas Ganti Rugi Kelembagaan](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+[Sistem Pemulihan dan Kapasitas Ganti Rugi Kelembagaan](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity).
 
 *Singkatnya, badan pemulihan memerlukan staf, dana, dan independensi nyata, dan pemulihan harus didanai setidaknya setara kunci dan penegakan.*
 
@@ -48,11 +48,11 @@ Perlindungan anak, penegakan lingkungan, administrasi manfaat, pengawasan tahana
 
 Sistem itu harus memenuhi standar di bawah, dan tiap badan memiliki perannya sendiri
 
-- **Waktu.** Tonggak tingkat dan jendela tahap alur mengikuti [Bab Tujuh Belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Anti-Penundaan](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
-- **Kapasitas dan pengukuran.** Standar kapasitas, pengukuran, dan tonggak terbit mengikuti [Ranah Forum Teknis](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains). Forum Teknis menetapkan dan menjaga standar itu dan bukan hierarki komando sistem pemulihan atau lembaga.
-- **Siapa bertanggung jawab atas kinerja.** Akuntabilitas staf, dana, tunggakan, suksesi, dan kinerja tetap pada keluarga forum [kepentingan utama](core_16.000_forum.md#4-default-venue-and-primary-stakes):
-  - biasanya forum [Kelembagaan](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums), atau
-  - forum [Integritas](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) jika penguasaan, kegagalan proses, atau keruntuhan keselarasan sistem menjadi yang utama.
+- **Waktu.** Tonggak tingkat dan jendela tahap alur mengikuti [Bab Enam belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Anti-Penundaan](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
+- **Kapasitas dan pengukuran.** Standar kapasitas, pengukuran, dan tonggak terbit mengikuti [Ranah Forum Teknis](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains). Forum Teknis menetapkan dan menjaga standar itu dan bukan hierarki komando sistem pemulihan atau lembaga.
+- **Siapa bertanggung jawab atas kinerja.** Akuntabilitas staf, dana, tunggakan, suksesi, dan kinerja tetap pada keluarga forum [kepentingan utama](core_15.000_forum.md#4-default-venue-and-primary-stakes):
+  - biasanya forum [Kelembagaan](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums), atau
+  - forum [Integritas](core_15.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) jika penguasaan, kegagalan proses, atau keruntuhan keselarasan sistem menjadi yang utama.
 
 Hal berikut melanggar aturan ini jika dapat diperkirakan meniadakan gugatan atau pemulihan
 
@@ -64,7 +64,7 @@ Hal berikut melanggar aturan ini jika dapat diperkirakan meniadakan gugatan atau
   - ketergantungan pada satu kantor rapuh, atau
   - kegagalan tonggak kronis.
 
-Kurangnya anggota majelis **Integritas**, **Konstitusional**, atau **Lingkungan**, atau majelis **Forum Teknis** yang mengadili status sentiens, adalah kegagalan ketahanan menurut bagian ini, dibaca bersama [Bab Dua Puluh §3.2.5 Persyaratan Independensi Pengangkatan Forum](core_20.000_governance.md#325-forum-appointment-independence-requirement).
+Kurangnya anggota majelis **Integritas**, **Konstitusional**, atau **Lingkungan**, atau majelis **Forum Teknis** yang mengadili status sentiens, adalah kegagalan ketahanan menurut bagian ini, dibaca bersama [Bab Sembilan belas §3.2.5 Persyaratan Independensi Pengangkatan Forum](core_18.000_governance.md#325-forum-appointment-independence-requirement).
 
 <a id="remedy-parity-funding-minimum"></a>
 **Minimum pendanaan setara pemulihan.** Untuk setiap kelas sistem yang dikelola pengadopsi
@@ -74,7 +74,7 @@ Kurangnya anggota majelis **Integritas**, **Konstitusional**, atau **Lingkungan*
   - **Angka publik.** Rasio harus diterbitkan bersama angka pemicu [Bab Dua Belas §3.4 Kesetaraan Pemulihan dan Prasyarat Kunci](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions).
 - **Penyimpangan dan pemicu**
   - **Menyimpang dari kesetaraan.** Pengadopsi yang menyimpang dari kesetaraan harus
-    - mencatat alasan menurut [Bab Dua Puluh §5.1 Arahan Penatalayanan](core_20.000_governance.md#51-stewardship-direction), dan
+    - mencatat alasan menurut [Bab Sembilan belas §5.1 Arahan Penatalayanan](core_18.000_governance.md#51-stewardship-direction), dan
     - menunjukkan dalam catatan integrasi bahwa dimulainya pemulihan dan peninjauan restorasi tetap memenuhi jendela tingkatnya.
   - **Kesetaraan dan pemicu tetap terpisah**
     - kesetaraan anggaran tidak membenarkan pemicu [Bab Dua Belas §3.4 Kesetaraan Pemulihan dan Prasyarat Kunci](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) yang terpicu, dan

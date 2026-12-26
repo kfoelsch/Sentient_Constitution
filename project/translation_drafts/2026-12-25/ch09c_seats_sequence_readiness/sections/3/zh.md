@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
-<!-- canonical-section-sha256: aa44168f67ce69884668670b38d5c1fef782e2902c24190e149baee2b46b84c1 -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
+<!-- canonical-section-sha256: 0b399b11024a3f53005f93a458fd3481d625da55f480081f3a84cb8db7feed62 -->
 <!-- source-title: 3. Four Seats in an Institutional Certification -->
 <!-- source-anchor: #3-four-seats-in-an-institutional-certification -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,7 +25,7 @@
 - **[Initiating Seat](definitions/governance_architecture.md#defa-s32-initiating-seat):** 机构的治理权力机关。
   - **角色:** 申请认证，或作为必须提供证据的提议方。
   - **由触发条件启动的认证轮次:** 由牵头论坛命令启动，治理权力机关仍为提议方。
-- **[Verify-or-Authorize Seat](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat):** 负责结果的牵头论坛，以及负责各自认定的各组成部分权力机关，依[Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence)和第十六章指定。
+- **[Verify-or-Authorize Seat](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat):** 负责结果的牵头论坛，以及负责各自认定的各组成部分权力机关，依[Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence)和第十五章指定。
   - **席位安排:** [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map)不安排此席位。
   - **机构不得做的事:** 选择、任命、通过其控制的渠道资助或撤除自身的核验机关。
   - **谁可担任:** 为机构工作、由其拥有或向其负责的人均不得担任该机构认证的此席位。所有担任者均不得有由结果决定的利益。

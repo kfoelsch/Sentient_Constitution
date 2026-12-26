@@ -11,9 +11,9 @@ Bản dịch nháp chưa được rà soát. Nguồn tiếng Anh `definitions/ma
     - **Không phải là biện hộ:** Cấp của vấn đề chứng nhận theo mặc định tương ứng với lớp của nó.
   - **Ngoài phạm vi:**
     - chính lớp Hệ thống hoặc Thể chế, vốn có mục riêng; hoặc
-    - các con số của từng cấp, được nêu tại [Tiểu lõi 17-B §3 Mục tiêu theo giai đoạn và Giới hạn trên](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) — các con số đó thuộc mục riêng, không thuộc mục này.
+    - các con số của từng cấp, được nêu tại [Tiểu lõi 16-B §3 Mục tiêu theo giai đoạn và Giới hạn trên](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) — các con số đó thuộc mục riêng, không thuộc mục này.
   - **Phụ thuộc vào:** [Tính trọng yếu](materiality_and_scrutiny.md#defo-s16-materiality).
-  - Các cấp được nêu tại [Chương Mười bảy §5 Giải quyết kịp thời, các cấp độ trọng yếu và kỷ luật chống trì hoãn](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); mục này chỉ nêu ý nghĩa trong Chương Ba.
+  - Các cấp được nêu tại [Chương Mười sáu §5 Giải quyết kịp thời, các cấp độ trọng yếu và kỷ luật chống trì hoãn](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); mục này chỉ nêu ý nghĩa trong Chương Ba.
 <a id="materiality-tier-a"></a>
 - **Cách đo lường và đánh giá**
   - **Nhóm phép đo chính:** [Nhóm phép đo tính liên tục](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Các sinh thể và hệ thống có thể tồn tại — về mặt sinh thái, một cách đáng tin cậy và qua cả khi xảy ra sự cố — hay không?*

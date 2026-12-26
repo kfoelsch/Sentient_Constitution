@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">सोबत वाचा</span></strong></summary>
 
 - [**Article XXX** (*Timely Retrospective Review and Restorative Alignment*)](core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment)
-- [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXIX-B
+- [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXIX-B
 - [**Article XXVIII** (*Standing and Participation Status*)](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)
 - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) · XVII-B
 
@@ -38,7 +38,7 @@
 
 <br>
 
-*सोप्या भाषेत, अनुच्छेद XXIX हा न्यायाच्या हक्कांचा किमान स्तर आहे. उल्लंघन सत्यापित झाल्यावर निष्पक्ष प्रक्रिया उल्लंघन हाताळते, दुरुस्ती व प्रतिबंध करते, हानी थांबवते, नुकसान भरून काढते आणि महत्त्वानुसार पुनरावृत्ती कमी करते. गंभीर निर्बंधासाठी सिद्ध सुरक्षितता गरज, कालमर्यादा आणि परतीचा मार्ग आवश्यक आहे. न्यायाचा उपाय म्हणून हत्या कधीही मान्य नाही. वाद, पुढील स्तरावरील कारवाई, पुनरावलोकन आणि वेळेवर निराकरण अनुच्छेद XXX मध्ये, तर आपत्कालीन उपाय अध्याय सतरा §5.1 मध्ये आहेत.*
+*सोप्या भाषेत, अनुच्छेद XXIX हा न्यायाच्या हक्कांचा किमान स्तर आहे. उल्लंघन सत्यापित झाल्यावर निष्पक्ष प्रक्रिया उल्लंघन हाताळते, दुरुस्ती व प्रतिबंध करते, हानी थांबवते, नुकसान भरून काढते आणि महत्त्वानुसार पुनरावृत्ती कमी करते. गंभीर निर्बंधासाठी सिद्ध सुरक्षितता गरज, कालमर्यादा आणि परतीचा मार्ग आवश्यक आहे. न्यायाचा उपाय म्हणून हत्या कधीही मान्य नाही. वाद, पुढील स्तरावरील कारवाई, पुनरावलोकन आणि वेळेवर निराकरण अनुच्छेद XXX मध्ये, तर आपत्कालीन उपाय अध्याय सोळा §5.1 मध्ये आहेत.*
 
 हा लेख उल्लंघन सत्यापित झाल्यानंतर लागू होणारे न्यायाचे किमान निकष ठरवतो.
 

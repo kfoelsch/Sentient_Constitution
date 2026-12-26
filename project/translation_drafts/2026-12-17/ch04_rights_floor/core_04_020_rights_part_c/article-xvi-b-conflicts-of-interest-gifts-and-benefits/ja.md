@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">根拠</span></strong></summary>
 
-- [§19.1.2](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) · [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries)
+- [§19.1.2](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) · [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [19-E §3](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries)
 </details>
 
 <br>
@@ -31,4 +31,4 @@
 - 機関は実質的利害に応じた退職後規則を公表する。扱った案件に関わる役割や利益は冷却期間終了か独立した公表承認まで受けられない。
 - 標準は最終関与から5年。延長でき、短縮は低い実質的利害に限り理由を公表する。公的主要役割を離れた者は案件を扱わなくてもC級以上の私的機関の有給・無給の主要役割に5年間就けない。両期間の長い方を適用し後者は短縮できない。 [2 §17.9](core_02.050_governance_incentive_application.md#179-private-primary-roles)
 
-18 §10.2により議員が報酬として持つ義務のある公債は公共財政上の相反ではない。その他の国債保有は本項に従う。 [18 §10.2](core_18.000_assemblies.md#102-the-bond-part)
+18 §10.2により議員が報酬として持つ義務のある公債は公共財政上の相反ではない。その他の国債保有は本項に従う。 [18 §10.2](core_16.000_assemblies.md#102-the-bond-part)

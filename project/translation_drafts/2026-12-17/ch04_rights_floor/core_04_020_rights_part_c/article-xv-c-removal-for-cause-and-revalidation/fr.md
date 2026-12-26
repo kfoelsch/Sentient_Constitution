@@ -1,6 +1,6 @@
 <!-- locale: fr -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: f151efad63545e71954246698f5b8d0f37afc16ded328677e3a8a716fbc2533a -->
+<!-- canonical-section-sha256: 60b445f5df69b120740b07ad6184cf7c69ab693cb416d70ca535de30ffbdd564 -->
 <!-- source-title: Article XV-C: Removal for Cause and Revalidation -->
 <!-- source-anchor: #article-xv-c-removal-for-cause-and-revalidation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,7 +13,7 @@
 - Read with:
   - [Article XXXI-D](core_04.060_rights_part_g.md#article-xxxi-d-removal-for-cause-and-non-entrenchment) (*Removal for Cause and Non-Entrenchment*), its heightened application to **Constitutional** forums;
   - [**Article XXXII-A** (*Absence de verrouillage et révisabilité*)](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*);
-  - [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*).
+  - [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*).
 </details>
 
 <br>
@@ -36,5 +36,5 @@ Ce sous-article s’applique aux organismes couverts nommés à [l’article XV]
 
 Les membres d’une autorité de nomination sont révocables pour les mêmes motifs et selon la même procédure par ceux qui les désignent.
 
-- **Suspension provisoire :** dans l’attente d’une révocation pour motif valable ou d’une décision de verrouillage de l’aptitude au service en Forum, un membre ne peut être placé en [suspension provisoire](definitions/accountability_and_redress.md#defa-s113-interim-hold) que selon CF-16.410 §17 (*Suspension provisoire d’un membre de panel ou titulaire de siège*) et [chapitre 17 §4 suspension provisoire du parcours d’un être nommé](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). Elle est prononcée hors de l’autorité de nomination et de la famille de forums du membre. Elle commence par un retrait d’une seule affaire et n’annule ni ne termine l’examen auquel il participait.
+- **Suspension provisoire :** dans l’attente d’une révocation pour motif valable ou d’une décision de verrouillage de l’aptitude au service en Forum, un membre ne peut être placé en [suspension provisoire](definitions/accountability_and_redress.md#defa-s113-interim-hold) que selon CF-15.410 §17 (*Suspension provisoire d’un membre de panel ou titulaire de siège*) et [chapitre 16 §4 suspension provisoire du parcours d’un être nommé](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). Elle est prononcée hors de l’autorité de nomination et de la famille de forums du membre. Elle commence par un retrait d’une seule affaire et n’annule ni ne termine l’examen auquel il participait.
 - **Revalidation périodique :** la conception institutionnelle des organismes couverts, leur composition, leur fonctionnement et leurs voies de contestation doivent être revalidés selon [l’article XXXII-A](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-enracinement et révisabilité*). Les institutions adoptantes doivent la réviser si des éléments substantiels attestent un risque de captation ou un échec des droits de contestation.

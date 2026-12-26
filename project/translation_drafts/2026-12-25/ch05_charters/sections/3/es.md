@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 4449385a9c13a4f743a89ccb51921fec100db2f57e390ac4b4d9c9baf8264edd -->
+<!-- canonical-section-sha256: 7d322b7c6d809ae1ec7d0bf524b31cc0fb39af2145fbc351e0a2b37eab790aac -->
 <!-- source-title: 3. When System and Institutional Charters Are Required -->
 <!-- source-anchor: #3-when-system-and-institutional-charters-are-required -->
 <!-- translation-status: AI-assisted, unreviewed -->

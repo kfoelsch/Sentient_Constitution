@@ -12,7 +12,7 @@
 
 **何时可用：** 仅当论坛案卷显示[§6 纠正与受限权力](#6-correction-and-constrained-authority)第1至5级已尝试失败，或显然会失败或无法安全执行，且章程方继续存在本身维持风险时适用，例如抗拒收缩命令或以规避为目的的结构。论坛说明收缩或分离为何不能保护他人。第5或6级提案来自决定论坛以外的机构，如[子核心6-A §9 禁止自行调查](subcore_06.010_constitutional_lanes.md#9-no-self-investigation)的独立调查服务或其他转介机构，命令记录已考虑并拒绝的较轻级别及理由。依[§3 后果事项立案](#3-opening-a-consequence-matter)第8项，定向纠正令（第1级）的解决期限届满时机构仍无合理风险计划，即视为较轻级别失败。
 
-**双钥：** 解散须有主责诚信论坛决定和第二独立论坛同意。第二钥须在主责论坛的系列、控制链、资助及案卷利益之外，其独立性须在同意前核查并公布。双钥均须在C级上限内到位，否则不解散。提出宪法问题时依[第十七章§4 上报与裁决问题](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling)认证。
+**双钥：** 解散须有主责诚信论坛决定和第二独立论坛同意。第二钥须在主责论坛的系列、控制链、资助及案卷利益之外，其独立性须在同意前核查并公布。双钥均须在C级上限内到位，否则不解散。提出宪法问题时依[第十六章§4 上报与裁决问题](core_15.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling)认证。
 
 **命令内容：** 解散命令须
 
@@ -25,7 +25,7 @@
    - 依[§12 审查、公平与执行](#12-review-fairness-and-enforcement)*执行*第7项顺序支付终止费用；
    - 无过错债权人、依赖者和善意第三方，享有[Article XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives)的保护；
    - 无过错所有者及成员按份额受偿；以及
-   - 被认定有过错的所有者或内部人，或第10项限制所及实体的份额，转用于未付救济，再交论坛指定的救济系统或接收方（CI-19.210）：
+   - 被认定有过错的所有者或内部人，或第10项限制所及实体的份额，转用于未付救济，再交论坛指定的救济系统或接收方（CI-18.210）：
      - 对每名指定所有者或内部人依Article XXIX-B标准分别认定过错，并通知及听证；
      - *内部人*指职员、控制性持有人或章程方的关联方；且
      - 普通工人的工资请求绝不排除。

@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: 9e7be0722de609af9ad50dacf94c8900941bb0856fad1be4cc69b2b4226122e5 -->
+<!-- canonical-section-sha256: 92c12f0f7fe81bc98f4aaeb2fb5e3e533b52af9a1b40adc2a00bdd483f72a94a -->
 <!-- source-title: Article XV-B: Procedural Integrity and External Review -->
 <!-- source-anchor: #article-xv-b-procedural-integrity-and-external-review -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 
 - Upstream: Principles: Chapter Two [§17 Gobernanza bajo disciplina de custodia](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline); parent [Artículo XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*).
 - Read with:
-  - [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4)(*Default Venue and Primary Stakes*) and [§6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (16.000 §6)(*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*);
+  - [Chapter Fifteen §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4)(*Default Venue and Primary Stakes*) and [§6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (15.000 §6)(*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*);
   - [Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*), its heightened application to **Constitutional** forums;
   - [§7](subcore_04.060_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing).
 </details>
@@ -28,7 +28,7 @@ Este subartículo se aplica a los órganos cubiertos nombrados en el [artículo 
 - **Revisión externa independiente:**
   - **Requisito:** la revisión externa independiente de los órganos cubiertos es obligatoria a intervalos definidos, con profundidad y frecuencia proporcionales al interés material y la dependencia.
   - **Autoridades nominadoras e instituciones adoptantes:** su revisión abarca cómo diseñan, integran, rotan y destituyen a los miembros de los órganos que designan, y excluye sus demás funciones.
-  - **Revisor predeterminado:** los foros de Integridad la realizan conforme al [capítulo 16 §4 sede predeterminada e intereses principales](core_16.000_forum.md#4-default-venue-and-primary-stakes) y la regla entre foros contra juzgarse a sí mismos del [capítulo 16 §6 transferencia, consolidación y prevención del autojuicio](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture).
+  - **Revisor predeterminado:** los foros de Integridad la realizan conforme al [capítulo 15 §4 sede predeterminada e intereses principales](core_15.000_forum.md#4-default-venue-and-primary-stakes) y la regla entre foros contra juzgarse a sí mismos del [capítulo 15 §6 transferencia, consolidación y prevención del autojuicio](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture).
   - **Independencia del revisor:** el revisor
     - debe ser estructuralmente independiente del órgano revisado;
     - no debe incluir decisores de sus paneles recientes, y ningún revisor puede ocupar un papel principal en el órgano revisado, conforme al [capítulo 2 §17.8 un solo papel principal público](core_02.050_governance_incentive_application.md#178-one-public-primary-role).

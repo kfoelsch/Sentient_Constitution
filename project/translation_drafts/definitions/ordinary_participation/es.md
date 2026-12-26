@@ -15,7 +15,7 @@ Borrador de traducción asistida por IA, sin revisar. Fuente inglesa `definition
   - [Bloqueo de legitimación](../../../../definitions/standing.md#defa311-standing-lock),
   - [Parte interesada](../../../../definitions/collective_choice_and_association.md#defp-s61-stakeholder),
   - [Ser sintiente reconocido](../../../../definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient), y
-  - [Capítulo Veinte §6.1](../../../../../../../core_20.000_governance.md#61-entitlement-and-eligibility) (*Derecho y elegibilidad*).
+  - [Capítulo Diecinueve §6.1](../../../../../../../core_18.000_governance.md#61-entitlement-and-eligibility) (*Derecho y elegibilidad*).
 
 </details>
 
@@ -27,13 +27,13 @@ Borrador de traducción asistida por IA, sin revisar. Fuente inglesa `definition
   - **Dentro del ámbito:**
     - **Abarca:** La participación cotidiana constitucional y comunitaria que permanece abierta por defecto a todo ser sintiente elegible, sin exigir un [Requisito de competencia](../../../../definitions/standing.md#defa32-competency-bar), una [Acreditación de competencia](../../../../definitions/standing.md#defa33-competency-clearance) ni un Registro previo de legitimación por contribución ([Subcore 10-B §4.2](../../../../../../../subcore_10.020_standing_assessment.md#42-silence-is-the-default) (*El silencio es la regla predeterminada*)). Incluye:
       - la vida comunitaria general, la expresión pública, la deliberación, la reunión y la disidencia pacíficas, la asociación voluntaria y el comercio cotidiano o el uso de servicios;
-      - el **voto de gobernanza** conforme a reglas universales de elegibilidad publicadas ([Capítulo Veinte §6.1](../../../../../../../core_20.000_governance.md#61-entitlement-and-eligibility) (*Derecho y elegibilidad*));
+      - el **voto de gobernanza** conforme a reglas universales de elegibilidad publicadas ([Capítulo Diecinueve §6.1](../../../../../../../core_18.000_governance.md#61-entitlement-and-eligibility) (*Derecho y elegibilidad*));
       - la **participación de partes interesadas** como parte afectada en las decisiones de un sistema ([Artículo XIV](../../../../../../../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Participación, representación y debido proceso de las partes interesadas en el sistema*)); y
       - el acceso ordinario a notificaciones, verificación, impugnación, resolución de disputas y reparación, incluidas las vías ordinarias de secuenciación de disputas antes de presentar un Caso Directo.
     - **Regla:** Mantener abierta por defecto la participación ordinaria para los seres sintientes elegibles, sin acreditación de competencia ni legitimación previa por contribución.
     - **No es una defensa:** Cambiar la denominación de la participación ordinaria para llamarla función sensible a la confianza no justifica imponerle un filtro.
   - **Límite de las restricciones:** Un Requisito de competencia, un monopolio de credenciales, una clasificación social o la ausencia de un Registro de legitimación no pueden cerrar la participación ordinaria. Solo se podrá restringir o suspender mediante:
-    - un Bloqueo de legitimación vigente basado en una determinación verificada de una infracción (o la retención definitiva del voto fundacional de gobernanza por **conducta indebida anticonstitucional** conforme al Capítulo Catorce, de acuerdo con el [Capítulo Veinte §6.1](../../../../../../../core_20.000_governance.md#61-entitlement-and-eligibility) (*Derecho y elegibilidad*)); o
+    - un Bloqueo de legitimación vigente basado en una determinación verificada de una infracción (o la retención definitiva del voto fundacional de gobernanza por **conducta indebida anticonstitucional** conforme al Capítulo Catorce, de acuerdo con el [Capítulo Diecinueve §6.1](../../../../../../../core_18.000_governance.md#61-entitlement-and-eligibility) (*Derecho y elegibilidad*)); o
     - una **Suspensión provisional** acotada y por tiempo limitado, o una restricción protectora lícita sujeta al [Artículo XXVIII-D](../../../../../../../core_04.050_rights_part_f.md#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions) (*Revisabilidad procesal de las restricciones a vías restringidas*) y al [Artículo XXIX-B](../../../../../../../core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Pisos de restricción*).
     Ninguna restricción de la participación ordinaria puede cortar los elementos esenciales de [Artículo III-A](../../../../../../../core_04.020_rights_part_c.md#article-iii-a-survival) (*Supervivencia*) ni el acceso a la impugnación y reparación protegido por la Constitución.
   - **Fuera del ámbito:**

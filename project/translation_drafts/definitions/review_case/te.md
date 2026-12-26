@@ -5,7 +5,7 @@ AI సహాయంతో రూపొందించిన, ఇంకా సమ�
 <details>
 <summary><strong>జాడ</strong></summary>
 
-- యజమాని: [అధ్యాయం పదహారు §5.1 స్వీకరణలు](../core_16.000_forum.md#51-intakes); [§5.4 ధృవీకరణ రికార్డులపై వివాదాలు](../core_16.000_forum.md#54-contests-of-certification-records), [§5.5 స్థితి రికార్డులపై వివాదాలు](../core_16.000_forum.md#55-contests-of-standing-records), [§5.6 స్వీకరణ మార్పిడి రికార్డులపై వివాదాలు](../core_16.000_forum.md#56-contests-of-adoption-transition-records)తో చదవండి.
+- యజమాని: [అధ్యాయం పదిహేను §5.1 స్వీకరణలు](../core_15.000_forum.md#51-intakes); [§5.4 ధృవీకరణ రికార్డులపై వివాదాలు](../core_15.000_forum.md#54-contests-of-certification-records), [§5.5 స్థితి రికార్డులపై వివాదాలు](../core_15.000_forum.md#55-contests-of-standing-records), [§5.6 స్వీకరణ మార్పిడి రికార్డులపై వివాదాలు](../core_15.000_forum.md#56-contests-of-adoption-transition-records)తో చదవండి.
 - వీటితో చదవండి:
   - [ప్రత్యక్ష కేసు](forums_and_routing.md#defa23-direct-case),
   - [ఫోరమ్ కేసు రికార్డు](forums_and_routing.md#defa25-forum-case-record),

@@ -16,7 +16,7 @@
   - [§6 اعتماد](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
   - [§7.1 انضباط محدودیت](core_02.000_values_principles.md#71-limitation-discipline), and
   - [فصل دوم §12.1.5 رویه تعارض حقوق](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
-- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)(*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (16.000 §5.1)(*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -44,7 +44,7 @@
 
 هر نهاد دارای وظیفه ضدجاسوسی باید پیش از نیاز، پروتکل پاسخ تأییدشده از طریق فرایندی مستقل را منتشر کند. پروتکل باید واقعیات کافی برای آغاز تحقیق، اقدامات مجاز و مرجع تصویب هر یک، مهلت‌ها و زمان خاتمه، شیوه اطلاع دادن به مظنون و اعتراض او، و شیوه بازگرداندن دسترسی، جایگاه و سابقه موجود تبرئه‌شده را مشخص کند. خود محدودیت‌ها باید علنی باشند. محرمانگی می‌تواند روش‌های مشخص و عملیات جاری را پنهان کند، اما نه قواعد الزام‌آور را.
 
-- اقدام خودسرانه بیرون از قواعد ممنوع است. اقدامی که پروتکل اجازه نمی‌دهد فقط به‌عنوان اقدام اضطراری طبق [فصل ششم §8 و فصل هفدهم §5.1](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) مجاز است. باید حداقل لازم، در صورت امکان برگشت‌پذیر، فوراً ثبت و مستقلاً بررسی شود و بدون تصویب مستقل خودکار پایان یابد.
+- اقدام خودسرانه بیرون از قواعد ممنوع است. اقدامی که پروتکل اجازه نمی‌دهد فقط به‌عنوان اقدام اضطراری طبق [فصل ششم §8 و فصل شانزدهم §5.1](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) مجاز است. باید حداقل لازم، در صورت امکان برگشت‌پذیر، فوراً ثبت و مستقلاً بررسی شود و بدون تصویب مستقل خودکار پایان یابد.
 
 - اضطرار قواعد را بازنویسی نمی‌کند. تغییر پروتکل نیازمند همان تصویب مستقل است و فقط در آینده اعمال می‌شود.
 

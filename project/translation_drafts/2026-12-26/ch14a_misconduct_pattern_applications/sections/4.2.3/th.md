@@ -1,5 +1,5 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
 <!-- canonical-section-sha256: e23ac1feb2f5ff162de6c603277bbb2c8881ac85a15e8b50b78b4868100ed713 -->
 <!-- source-title: 4.2.3 In-Scope Means -->
 <!-- source-anchor: #423-in-scope-means -->

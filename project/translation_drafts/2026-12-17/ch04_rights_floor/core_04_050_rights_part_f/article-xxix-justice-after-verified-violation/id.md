@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Baca bersama</span></strong></summary>
 
 - [**Article XXX** (*Timely Retrospective Review and Restorative Alignment*)](core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment)
-- [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXIX-B
+- [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXIX-B
 - [**Article XXVIII** (*Standing and Participation Status*)](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)
 - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) · XVII-B
 
@@ -38,7 +38,7 @@
 
 <br>
 
-*Singkatnya, Pasal XXIX adalah batas minimum hak keadilan. Setelah pelanggaran terverifikasi, proses yang adil menangani pelanggaran, koreksi, dan pencegahan untuk menghentikan serta memperbaiki bahaya dan mengurangi pengulangan sesuai besar taruhannya. Pembatasan serius memerlukan kebutuhan keselamatan yang terbukti, batas waktu, dan jalan kembali. Membunuh tidak pernah menjadi langkah keadilan. Sengketa, eskalasi, peninjauan, dan penyelesaian tepat waktu diatur Pasal XXX, serta tindakan darurat di Bab tujuh belas §5.1.*
+*Singkatnya, Pasal XXIX adalah batas minimum hak keadilan. Setelah pelanggaran terverifikasi, proses yang adil menangani pelanggaran, koreksi, dan pencegahan untuk menghentikan serta memperbaiki bahaya dan mengurangi pengulangan sesuai besar taruhannya. Pembatasan serius memerlukan kebutuhan keselamatan yang terbukti, batas waktu, dan jalan kembali. Membunuh tidak pernah menjadi langkah keadilan. Sengketa, eskalasi, peninjauan, dan penyelesaian tepat waktu diatur Pasal XXX, serta tindakan darurat di Bab enam belas §5.1.*
 
 Pasal ini menetapkan batas minimum keadilan setelah pelanggaran terverifikasi.
 

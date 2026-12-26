@@ -1,6 +1,6 @@
 <!-- locale: ru -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 8107d879e454c9a6626b47dab274e0c04454026281bb43e46ced0b9c65d0da02 -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
+<!-- canonical-section-sha256: 2f794a79d4997b966e0697655d19b4e5284a7440bad4db5d6b31d108e933c945 -->
 <!-- source-title: Article XXXIII-G: Non-Compliant Property and Systems; Voluntary Turnover Incentives -->
 <!-- source-anchor: #article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -41,8 +41,8 @@
 Любое лишение права или программа стимулов в рамках перехода к принятию должны отвечать следующим требованиям:
 
 - соблюдение принципа наименее ограничительного, ограниченного сроком и подлежащего пересмотру ограничения с доказуемыми **необходимостью** и **соразмерностью**;
-- уведомление и изложение причин одновременно с мерой либо их восстановление в срок для возобновления оспаривания, если отсрочка строго необходима (Глава 17 §5); также необходим практически доступный путь оспаривания;
-- гарантии против **дискриминационного**, **предлогового** или **выборочного** применения по Статьям VI-C и V-B и принципу содержательной справедливости. · [Наименее ограничительный, срочный и проверяемый принцип ограничений](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) · [17 §5 Своевременное разрешение](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) · [Содержательная справедливость](definitions/community_and_fairness.md#defp-s35-substantive-fairness)
+- уведомление и изложение причин одновременно с мерой либо их восстановление в срок для возобновления оспаривания, если отсрочка строго необходима (Глава 16 §5); также необходим практически доступный путь оспаривания;
+- гарантии против **дискриминационного**, **предлогового** или **выборочного** применения по Статьям VI-C и V-B и принципу содержательной справедливости. · [Наименее ограничительный, срочный и проверяемый принцип ограничений](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) · [17 §5 Своевременное разрешение](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) · [Содержательная справедливость](definitions/community_and_fairness.md#defp-s35-substantive-fairness)
 
 Лишение права или ограничение, основной эффект которого выходит за рамки устранения нарушения, возмещения, сохранения или защиты на будущее, подпадает под Статью XXIX-B («Пределы ограничений»).
 

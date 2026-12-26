@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
-<!-- canonical-section-sha256: 2123d15a0fa343832e1f4a3f4ddd205a449fccf44818ed5048145dc6fe626621 -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
+<!-- canonical-section-sha256: fb420f450a67379957eec486b1ab53157a083e696a293195de1369bd4d172cd5 -->
 <!-- source-title: 5. Remediation Readiness Factors -->
 <!-- source-anchor: #5-remediation-readiness-factors -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -37,7 +37,7 @@
     - responder por cualquier sistema cuya causa hallada se remonte a la institución ([Subnúcleo 9-F §4.5 Propagación desde las certificaciones de sistemas](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications)).
 - **Capacidad:** además de los factores de [Subnúcleo 8-D §4.3.2 Capacidad](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity), los foros examinan si:
   - las oficinas que deban actuar tienen autoridad para hacerlo (**CI-6.205 §3** (*Cadena de autoridad y controles de delegación*));
-  - la Institución cuenta con fondos, personal y un plan de sucesión para el trabajo (**CI-20.205 §1** (*Requisito de competencias y personal compartido*); **CI-19.210** (*Sistemas de reparación y capacidad institucional de resarcimiento*)); y
+  - la Institución cuenta con fondos, personal y un plan de sucesión para el trabajo (**CI-19.205 §1** (*Requisito de competencias y personal compartido*); **CI-18.210** (*Sistemas de reparación y capacidad institucional de resarcimiento*)); y
   - una autoridad verificadora independiente puede comprobar la corrección con el acceso y el tiempo que realmente se le concedan ([Subnúcleo 8-D §4.3.2 Capacidad](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity), *Verificabilidad*). Una corrección que nadie puede verificar no demuestra capacidad.
 - **Un Sistema:** una Institución que opere exactamente un Sistema tiene una sola comprobación de preparación, dentro de la evaluación de un solo Sistema. La comprobación indica por separado los motivos de denegación del Sistema y de la Institución, como exige [Subnúcleo 9-D §4.4 Denial and Revocation for an Institución](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution).
 

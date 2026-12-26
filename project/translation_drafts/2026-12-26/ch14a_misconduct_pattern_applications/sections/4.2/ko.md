@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: e75a9751a2c33e992150ee1a234b8946c9f859703b2ff7effe81cf19c18ad5cb -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 6efb80b179dd225c5643a78eab554bafb6448645b646d95d814a9328d9c2f60c -->
 <!-- source-title: 4.2 Flooding the Zone and Contest-Pathway Denial -->
 <!-- source-anchor: #42-flooding-the-zone-and-contest-pathway-denial -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,12 +12,12 @@
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
 - **출처:**
-  - 상위 내용: [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale)(*기준 집합*), [제16장](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)(16.000)(*기본 포럼, 접수 분류, 이관과 통합, 악용 방지, 임시 구제, 지정 심사를 옮기지 않는 운영 대응*).
+  - 상위 내용: [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale)(*기준 집합*), [제15장](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)(15.000)(*기본 포럼, 접수 분류, 이관과 통합, 악용 방지, 임시 구제, 지정 심사를 옮기지 않는 운영 대응*).
   - 하위 내용: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation)(*위반 축 7–9단계 지정*), [§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd)(*최종 ACMD 발행 전속 권한*).
 - 배정과 읽기:
   - 주제 배정(필수 함께 읽기): [제12장 §4.5 특별 제한](core_12.000_violation_consequences.md#45-special-locks)(12.000 §4.5)(*이의 경로 또는 정보 영역 범람의 질문 3 제한 경로 제한 배정, 일반 제한만*).
   - 이의 경로의 사용 가능성과 공표가 중요하면 **제3장**의 [다툴 수 있음](definitions/accountability_and_redress.md#defa-s17-contestability) 및 [투명성](definitions/transparency_and_audit.md#defo17-transparency)과 함께 읽는다.
-  - 포럼 운영: 접수 분류, 통합, 대표 처리에 관해 [제16장 §4](core_16.000_forum.md#4-default-venue-and-primary-stakes)(16.000 §4)부터 [§6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture)까지.
+  - 포럼 운영: 접수 분류, 통합, 대표 처리에 관해 [제15장 §4](core_15.000_forum.md#4-default-venue-and-primary-stakes)(15.000 §4)부터 [§6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture)까지.
 - **별도 유형:**
   - 별도 유형: [§4.3](#43-info-sphere-zone-flooding)은 정보 영역 범람을 다룬다.
 

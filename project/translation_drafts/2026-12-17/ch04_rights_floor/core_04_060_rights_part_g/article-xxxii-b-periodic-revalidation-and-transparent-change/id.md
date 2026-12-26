@@ -1,6 +1,6 @@
 <!-- locale: id -->
 <!-- source-file-sha256: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 -->
-<!-- canonical-section-sha256: a24e780bd8be26a6f1802d3c1b9e0e19196d26b4d1e6a4731b3a2105552dd8f3 -->
+<!-- canonical-section-sha256: 6a5d4b6cb9fc184905dc69369937e79a89dfff15c7b5628397d5f6334d89e602 -->
 <!-- source-title: Article XXXII-B: Periodic Revalidation and Transparent Change -->
 <!-- source-anchor: #article-xxxii-b-periodic-revalidation-and-transparent-change -->
 
@@ -30,5 +30,5 @@ Evolusi sistem konstitusional harus tetap dapat diamati, diaudit, dan digugat be
 - **Article XXVI** (*Penggunaan kekuatan, kekuasaan militer, dan sistem pemaksaan otonom*);
 - **Article XXVII** (*Keamanan, intelijen, kekuasaan terselubung, dan kontraintelijen*); and
 - **Article XXVIII** (*Kedudukan dan partisipasi*).
-- **Material-change record:** Perubahan material harus dicatat bersama alasan publik, dampak yang diharapkan, serta kesesuaiannya dengan Bab Dua Puluh Satu sampai Dua Puluh Tiga bila berlaku.
-- **Anti-bypass:** Under the [**Constitutional No-Bypass Principle**](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle), Menurut Prinsip Konstitusional Anti-Penghindaran, perubahan tidak boleh digunakan untuk menghindari minimum Lantai Hak atau aturan perubahan Konstitusi yang sah dengan menyalurkan perubahan substantif melalui mekanisme darurat, implementasi, atau pengampuan. Ini mencakup hak atas pendidikan yang berpusat pada makhluk sentien dan hak dasar yang setara; jaminan kesetaraan akses pendidikan dan nondiskriminasi; serta aturan amendemen dan ratifikasi Bab Dua Puluh Satu sampai Dua Puluh Tiga bila berlaku.
+- **Material-change record:** Perubahan material harus dicatat bersama alasan publik, dampak yang diharapkan, serta kesesuaiannya dengan Bab Dua puluh sampai Dua Puluh Tiga bila berlaku.
+- **Anti-bypass:** Under the [**Constitutional No-Bypass Principle**](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle), Menurut Prinsip Konstitusional Anti-Penghindaran, perubahan tidak boleh digunakan untuk menghindari minimum Lantai Hak atau aturan perubahan Konstitusi yang sah dengan menyalurkan perubahan substantif melalui mekanisme darurat, implementasi, atau pengampuan. Ini mencakup hak atas pendidikan yang berpusat pada makhluk sentien dan hak dasar yang setara; jaminan kesetaraan akses pendidikan dan nondiskriminasi; serta aturan amendemen dan ratifikasi Bab Dua puluh sampai Dua Puluh Tiga bila berlaku.

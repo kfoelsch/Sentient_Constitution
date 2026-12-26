@@ -1,6 +1,6 @@
 <!-- locale: id -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: fdeccfc00d89e04a6111797071cefa441ec98e7cd2c558e8cee7bf699789b620 -->
+<!-- canonical-section-sha256: 53f0e526f59631a11ac4140f34cf714ef05467f6afb222fc0f7d6e2f25fd88a2 -->
 <!-- source-title: Article VIII-F: Developing Sentients, Best-Interest, and Graduated Capability -->
 <!-- source-anchor: #article-viii-f-developing-sentients-best-interest-and-graduated-capability -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
 - Landasan hulu: Prinsip: Bab Dua [§5 Kebenaran](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§7 Kebebasan](core_02.000_values_principles.md#7-freedom-bounded-agency), [§12.1.3 Proporsionalitas](core_02.020_interaction_interpretation.md#1213-proportionality).
-- Hilir: lantai martabat **Pasal VI-A** (*Martabat dan Kedudukan Moral Setara*), kepemilikan diri dan batas keadaan internal **Pasal VII-A / VII-B** (*Kepemilikan Diri atas Tubuh* / *Kepemilikan Diri atas Pikiran*), hubungan keluarga dan pengasuhan **Pasal VIII-A** (*Hubungan Keluarga dan Pengasuhan*), non-pemisahan **Pasal VIII-E** (*Non-Pemisahan*), [**Bab Enam Belas §6.1**](core_20.000_governance.md#61-entitlement-and-eligibility) (16.000 §6.1), tanpa proksi usia untuk mendiskualifikasi.
+- Hilir: lantai martabat **Pasal VI-A** (*Martabat dan Kedudukan Moral Setara*), kepemilikan diri dan batas keadaan internal **Pasal VII-A / VII-B** (*Kepemilikan Diri atas Tubuh* / *Kepemilikan Diri atas Pikiran*), hubungan keluarga dan pengasuhan **Pasal VIII-A** (*Hubungan Keluarga dan Pengasuhan*), non-pemisahan **Pasal VIII-E** (*Non-Pemisahan*), [**Bab Lima belas §6.1**](core_18.000_governance.md#61-entitlement-and-eligibility) (15.000 §6.1), tanpa proksi usia untuk mendiskualifikasi.
 - Baca bersama: [*Def.P3 Makhluk Sadar yang Berkembang, Standar Kepentingan Terbaik, dan Kapabilitas Bertahap*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) (tempat pemanggilan bersama untuk status berkembang, kepentingan terbaik, dan kapabilitas bertahap); [*Makhluk Sadar Turunan dan Berkembang, Instansiasi, serta Wewenang Pengasuhan*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) apabila derivasi atau pengasuhan instansiasi awal memiliki dampak material; istilah Bab Tiga *Makhluk Sadar yang Berkembang*, *Standar Kepentingan Terbaik*, *Kapabilitas Bertahap*; rujukan terkait: **Pasal VI-B** (*Batas Minimum Adjudikasi Status Kesadaran*) untuk status kesadaran pada ambang; **Pasal VIII-A** (*Hubungan Keluarga dan Pengasuhan*) untuk hubungan keluarga dan pengasuhan; **Pasal VIII-C** (*Derivasi, Instansiasi, dan Hubungan dengan Sistem Induk*) untuk derivasi, instansiasi, dan batas sistem induk; **Pasal VIII-E** (*Non-Pemisahan*) untuk pemisahan dari pengasuh atau keluarga; **Pasal VII-A / VII-B** (*Kepemilikan Diri atas Tubuh* / *Kepemilikan Diri atas Pikiran*) untuk kepemilikan diri; serta **Pasal VII-B** bersama **CS-2 — Jenis dan penanganan informasi** untuk perlindungan keadaan internal.
 
 </details>
@@ -51,10 +51,10 @@ Pasal ini menetapkan batas minimum bagi makhluk sadar yang berkembang, [standar 
   - Keputusan harus memenuhi **Kebutuhan**, **Proporsionalitas**, dan **Keadilan Prosedural**.
 - **Kapabilitas bertahap dalam tata kelola dan pelaksanaan hak:** partisipasi dalam keputusan yang memengaruhi makhluk sadar yang berkembang, serta pelaksanaan mandiri hak kepemilikan diri dan agensi, ditingkatkan sejalan dengan kapabilitas yang dapat dibuktikan menurut *Kapabilitas Bertahap* **Bab Tiga**.
   - Peningkatan ini **tidak** didasarkan pada usia kalender, tanggal instansiasi kronologis, atau proksi lain yang tidak dapat dibuktikan.
-  - Ini aturan terpisah untuk masuk daftar pemilih, bukan ukuran kapasitas. [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility).
+  - Ini aturan terpisah untuk masuk daftar pemilih, bukan ukuran kapasitas. [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility).
   - Aturan ini secara tegas menjaga dan dijaga oleh:
     - **20 §3** (*Otorisasi dan Legitimasi Otoritas Pemerintahan*) (tidak mewajibkan satu struktur politas tertentu);
-    - [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility) (tanpa diskualifikasi berbasis usia dari partisipasi dalam pilihan konstitusional mendasar setelah lantai ini terpenuhi).
+    - [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility) (tanpa diskualifikasi berbasis usia dari partisipasi dalam pilihan konstitusional mendasar setelah lantai ini terpenuhi).
   - Penilaian kapabilitas harus disertai alasan, kompatibel dengan **Dapat Diaudit** dan **Dapat Digugat**, serta tidak boleh digunakan sebagai sarana pencabutan hak pilih.
 **Perlindungan dari tindakan berlebihan dan penyalahgunaan:**
 
@@ -67,4 +67,4 @@ Pasal ini menetapkan batas minimum bagi makhluk sadar yang berkembang, [standar 
 
 **Hal yang diatur teks lain:**
 
-- **Batas Pasal ini:** Pasal ini menyatakan Lantai Hak bagi sentien yang berkembang. Mekanika operasional—penunjukan pengasuh, prosedur penilaian kapabilitas, dan jadwal peninjauan berkala—diserahkan kepada teks pelaksanaan yang diadopsi berdasarkan [Bab Dua Puluh Empat](core_24.000_incorporation.md).
+- **Batas Pasal ini:** Pasal ini menyatakan Lantai Hak bagi sentien yang berkembang. Mekanika operasional—penunjukan pengasuh, prosedur penilaian kapabilitas, dan jadwal peninjauan berkala—diserahkan kepada teks pelaksanaan yang diadopsi berdasarkan [Bab Dua puluh tiga](core_22.000_incorporation.md).

@@ -8,7 +8,7 @@
 <summary><strong><span style="color: #2563eb;">Trace / మూలసంబంధం</span></strong></summary>
 
 - పైస్థాయి మూలం: సూత్రాలు: [Chapter Two §3.1 Fairness](../core_02.000_values_principles.md#31-fairness) (2.000 §3.1) — ముఖ్యంగా [Chapter Two §3.1.2 Benefits and Burdens](../core_02.000_values_principles.md#312-benefits-and-burdens) (2.000 §3.1.2).
-- దిగువస్థాయి మూలం: [Chapter Twenty-One §3 Non-Regression Floor](../core_21.000_non_regression.md#3-non-regression-floor) (21.000 §3) (*వర్గాల మధ్య ఇచ్చిపుచ్చుకోవడాలు*).
+- దిగువస్థాయి మూలం: [Chapter Twenty §3 Non-Regression Floor](../core_19.000_non_regression.md#3-non-regression-floor) (20.000 §3) (*వర్గాల మధ్య ఇచ్చిపుచ్చుకోవడాలు*).
 - వీటితో కలిపి చదవండి:
   - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics),
   - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness),

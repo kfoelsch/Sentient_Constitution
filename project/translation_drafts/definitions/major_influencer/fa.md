@@ -10,7 +10,7 @@
 - منبع بالادستی: [Subcore 7-I §7.1 اثرگذار عمده کیست](../../../../../../../subcore_07.090_public_disclosure_office.md#71-who-is-a-major-influencer) (S7-I §7.1)، که آستانه‌ها را تعیین می‌کند.
 - منابع پایین‌دستی:
   - [Subcore 7-I §7.2 سابقه اثرگذار عمده](../../../../../../../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record) (S7-I §7.2)؛ و
-  - [Subcore 17-D §4 طبقه‌های نگهداری و پشتیبان فیزیکی](../../../../../../../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)، که سابقه اثرگذار عمده را در میان سوابق ضروری فهرست می‌کند.
+  - [Subcore 15-D §4 طبقه‌های نگهداری و پشتیبان فیزیکی](../../../../../../../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)، که سابقه اثرگذار عمده را در میان سوابق ضروری فهرست می‌کند.
 - مؤلفه خوشه: [معماری حکمرانی، تمرکززدایی و تمرکز](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - همراه با این موارد خوانده شود:
   - [طرف ذی‌نفع](../../../../definitions/governance_architecture.md#defa-s46-interested-party)،

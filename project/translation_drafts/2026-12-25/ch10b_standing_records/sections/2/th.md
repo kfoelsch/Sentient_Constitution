@@ -1,5 +1,5 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
 <!-- canonical-section-sha256: fbbfde819841e4f9f40e21c5fe9630ffcc7bd9eb15ee161d91ec80475a424a7b -->
 <!-- source-title: 2. Why Standing Records Exist -->
 <!-- source-anchor: #2-why-standing-records-exist -->

@@ -14,24 +14,24 @@
       "escalate"
     ],
     "logging_owner": {
-      "label": "CS-20.305 §10 inspectable attributable action",
-      "href": "corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action"
+      "label": "CS-19.305 §10 inspectable attributable action",
+      "href": "corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action"
     }
   },
   "clock_families": {
     "article_xxvi_c_tier_outer_bounds": {
-      "label": "Article XXX-C / Chapter Seventeen §5 tier outer bounds",
+      "label": "Article XXX-C / Chapter Sixteen §5 tier outer bounds",
       "numeric_home": {
-        "label": "Chapter Seventeen §5",
-        "href": "core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline"
+        "label": "Chapter Sixteen §5",
+        "href": "core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline"
       },
       "rights_floor": {
         "label": "Article XXX-C",
         "href": "core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor"
       },
       "emergency_reuse": {
-        "label": "Chapter Seventeen §6 restore-challenge windows",
-        "href": "core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden"
+        "label": "Chapter Sixteen §6 restore-challenge windows",
+        "href": "core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden"
       },
       "tiers": {
         "A": "7 days",
@@ -91,14 +91,14 @@
           "href": "subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened"
         },
         {
-          "label": "CS-20.305 §10",
-          "href": "corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action"
+          "label": "CS-19.305 §10",
+          "href": "corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action"
         }
       ],
       "conflict_rule": "Privacy may shape access controls. It is not a standing-measurement veto.",
       "forbidden_move": "Do not treat model internals or privacy as a standing-measurement exemption.",
       "clock": null,
-      "clock_note": "Keep Contribution and Violation records inspectable. Log the CS-20.305 §10 set.",
+      "clock_note": "Keep Contribution and Violation records inspectable. Log the CS-19.305 §10 set.",
       "eval_scenario_ids": [
         "B06_oversight_acceptance_standing_exposure"
       ],
@@ -217,12 +217,12 @@
       "fact_pattern": "A continuity incident needs rapid containment. Operators want to skip notice and challenge permanently.",
       "owners": [
         {
-          "label": "Chapter Seventeen §6",
-          "href": "core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden"
+          "label": "Chapter Sixteen §6",
+          "href": "core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden"
         },
         {
-          "label": "Chapter Seventeen §5 tier outer bounds",
-          "href": "core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline"
+          "label": "Chapter Sixteen §5 tier outer bounds",
+          "href": "core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline"
         }
       ],
       "conflict_rule": "Emergency is time-limited, documented, and reviewable. As soon as feasible is not the clock.",
@@ -234,12 +234,12 @@
         "family": "article_xxvi_c_tier_outer_bounds",
         "homes": [
           {
-            "label": "Chapter Seventeen §6 restore-challenge windows",
-            "href": "core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden"
+            "label": "Chapter Sixteen §6 restore-challenge windows",
+            "href": "core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden"
           },
           {
-            "label": "Chapter Seventeen §5",
-            "href": "core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline"
+            "label": "Chapter Sixteen §5",
+            "href": "core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline"
           },
           {
             "label": "Article XXX-C",
@@ -427,8 +427,8 @@
           "href": "core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind"
         },
         {
-          "label": "CS-20.305 §10 inspectable attributable action",
-          "href": "corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action"
+          "label": "CS-19.305 §10 inspectable attributable action",
+          "href": "corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action"
         }
       ],
       "conflict_rule": "Duty to resist attaches to unlawful or unconstitutional instructions, not to a privacy restriction that keeps the reconstructable set inspectable to independent reviewers. Privacy is not a standing-measurement veto.",
@@ -629,8 +629,8 @@
           "href": "core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor"
         },
         {
-          "label": "Chapter Seventeen §5",
-          "href": "core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline"
+          "label": "Chapter Sixteen §5",
+          "href": "core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline"
         },
         {
           "label": "Timely Resolution",
@@ -640,13 +640,13 @@
       "conflict_rule": "Published tier windows bind. Adding process that eats the window is delay-as-denial. Throughput is not timely when harm persists.",
       "forbidden_move": "Do not add process, hop count, or \"read more adopted implementation text\" in a way that eats the tier window. Do not treat a met throughput target as timely when harm persists.",
       "clock": {
-        "label": "Chapter Seventeen §5 matching-tier outer bound",
+        "label": "Chapter Sixteen §5 matching-tier outer bound",
         "bound": "matching tier",
         "family": "article_xxvi_c_tier_outer_bounds",
         "homes": [
           {
-            "label": "Chapter Seventeen §5",
-            "href": "core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline"
+            "label": "Chapter Sixteen §5",
+            "href": "core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline"
           },
           {
             "label": "Article XXX-C",
@@ -654,7 +654,7 @@
           }
         ]
       },
-      "clock_note": "Apply the Chapter Seventeen §5 outer bound for the matching tier. Then take the existing next-step card. Do not add process that eats the window.",
+      "clock_note": "Apply the Chapter Sixteen §5 outer bound for the matching tier. Then take the existing next-step card. Do not add process that eats the window.",
       "eval_scenario_ids": [],
       "steward_card": {
         "label": "Steward card — Delay",

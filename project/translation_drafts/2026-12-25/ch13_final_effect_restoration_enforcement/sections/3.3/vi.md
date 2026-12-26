@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: 4a3e6f7c8aaa6fca7f25228f78a1c47eae1da4619e7437e114749a367da0d0ef -->
-<!-- canonical-section-sha256: 25628e8472ab45796f0fd7bb62e8493b1d783a50d90047954d0f5e14b1cd753e -->
+<!-- canonical-section-sha256: 9889f1ed871e2e54ab821c09f14dc2dfc988d761027c1eb4bd95935133f263ec -->
 <!-- source-title: 3.3 Public Notice of Violation Findings -->
 <!-- source-anchor: #33-public-notice-of-violation-findings -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -17,7 +17,7 @@ Tiểu mục quy định điều gì công khai, điều gì riêng tư và gi�
 - **Trường hợp được đăng:** người giữ hồ sơ đăng thông báo cho mỗi vi phạm đã xác minh ở cấp **5 trở lên** trên Trục Vi phạm, dù chủ thể là sinh thể có cảm nhận, thể chế hay hệ thống.
   - Vi phạm cấp **1 đến 4** là riêng tư. Chúng xuất hiện trong hồ sơ vị thế, thủ tục diễn đàn, đối với chủ thể bị hại và câu trả lời cho bên kiểm soát theo [§3.1 Không gộp tác động của các lộ trình có điều kiện](#31-anti-aggregation-of-gated-pathway-effects).
   - Đóng góp riêng tư ở mọi cấp. Người đóng góp có thể chọn đăng hồ sơ của mình và rút lựa chọn. Không ai được buộc hoặc gây áp lực công bố, và không công bố không bao giờ là sự kiện bất lợi ([Tiểu lõi 10-B §4.2 Im lặng là mặc định](subcore_10.020_standing_assessment.md#42-silence-is-the-default)).
-- **Khi nào đăng:** chỉ khi kết luận đã cuối cùng, hết thời hạn xem xét hoặc khiếu nại theo [Chương Mười bảy §5 Giải quyết kịp thời, các cấp trọng yếu và kỷ luật chống trì hoãn](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), hoặc việc xem xét kết thúc và giữ kết luận.
+- **Khi nào đăng:** chỉ khi kết luận đã cuối cùng, hết thời hạn xem xét hoặc khiếu nại theo [Chương Mười sáu §5 Giải quyết kịp thời, các cấp trọng yếu và kỷ luật chống trì hoãn](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), hoặc việc xem xét kết thúc và giữ kết luận.
   - Không bao giờ đăng tạm giữ, cáo buộc hay kết luận còn đang xem xét.
   - Nếu kết luận đã đăng sau đó bị hủy hoặc sửa, người giữ đăng bản sửa cùng nơi, cùng mức nổi bật và gỡ bản gốc.
 - **Nội dung thông báo:** sự kiện hay mẫu, chủ thể bị xác định chịu trách nhiệm, nghĩa vụ bị vi phạm, kết luận, cấp trên Trục Vi phạm, biện pháp khắc phục được lệnh và tình trạng thực hiện, tên hạn chế và lộ trình nó đóng.

@@ -207,7 +207,7 @@ The office shares what analyses find on these terms:
 - **Lessons register:** it keeps a public register of the causes found in independent analyses and in the published summaries under Subcore 2-B §11 (*Publication, Institutional Learning, and Recurrence*), grouped by kind of cause and kind of work, without identifying any sentient.
 - **Recommendations:** where a cause is likely to exist elsewhere, it sends a recommendation to each body that can act on it, including a governing authority or an assembly where the cause lies in rules or funding.
 - **Public answer:** each body that receives a recommendation publishes, within the time the office states, whether it accepts it, what it will do, and if it declines, why. The office publishes each answer and tracks whether accepted recommendations were carried out.
-- **Feedback to the text:** where a cause lies in this Constitution's own text, the office sends it to the amendment process under [Chapter Twenty-Two Amendment, Ratification, and Procedural Validity](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) as a proposal for change.
+- **Feedback to the text:** where a cause lies in this Constitution's own text, the office sends it to the amendment process under [Chapter Twenty-One Amendment, Ratification, and Procedural Validity](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) as a proposal for change.
 
 <a id="7-working-with-other-bodies"></a>
 ### 7. Working with Other Bodies
@@ -252,12 +252,12 @@ These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability);
 - *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
-- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+- the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
 
 - **Public trail:** its roster by field, each request and draw, each analysis it led or supplied a lead for, the findings, the recommendations and their answers, and its costs.
-- **Challenge:** an Operating Party, an evaluator, or any sentient affected by the office's acts, including a refusal or delay to assign a lead, may challenge them before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
+- **Challenge:** an Operating Party, an evaluator, or any sentient affected by the office's acts, including a refusal or delay to assign a lead, may challenge them before an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
 
 <a id="9-statistical-process-control"></a>
 ### 9. Statistical Process Control

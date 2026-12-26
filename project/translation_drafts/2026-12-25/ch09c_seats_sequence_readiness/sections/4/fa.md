@@ -1,6 +1,6 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
-<!-- canonical-section-sha256: 0f71b9dae9481d91684e584f85bc85407172a8bcd34687192e68436783a78c3c -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
+<!-- canonical-section-sha256: 3ba9593b01fb1007dc6478a5516312b7bc9b8406d62311b9819cfac4e7973b57 -->
 <!-- source-title: 4. Forum Roles and Sequence -->
 <!-- source-anchor: #4-forum-roles-and-sequence -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,12 +25,12 @@
 **چه کسی هر بخش را تعیین می‌کند:**
 
 - **مجمع اصلی:** یک مجمع **یکپارچگی** رهبری هر دور گواهی را بر عهده دارد.
-  - **استثنا:** فصل شانزدهم می‌تواند برای منفعت اصلی راهبر قانونی دیگری تعیین کند.
+  - **استثنا:** فصل پانزدهم می‌تواند برای منفعت اصلی راهبر قانونی دیگری تعیین کند.
   - **جایگاه ثبت:** مجمع اصلی، متصدی جایگاه ثبت را هدایت می‌کند و در همان عمل جایگاه ثبت را در اختیار ندارد.
 - **مجمع‌های نهادی مؤلفه‌های اصلی را در اختیار دارند:**
   - **طرف لازم:** نهاد همواره طرف لازم در گواهی خودش است.
   - **مؤلفه چیست:** مؤلفه بخشی از گواهی است؛ مجمعی که **اختیار مؤلفه‌ای** بر آن دارد، شواهد و اختیار مربوط به آن بخش را با معیار حاکم می‌سنجد و در حدود همان اختیار یافتهٔ خود را صادر می‌کند. بخش متعلق به آن مجمع در دور گواهی، **ارزیابی مؤلفه‌ای** است ([زیربخش 8-D §3.1 نظارت مجمع و نقش اجزا](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles)).
-  - **در اختیار مجامع نهادی:** مجامع نهادی دربارهٔ مأموریت نهادی، دامنهٔ نظارت‌شده، کلاس نهاد، انطباق با تکالیف نهادی ([زیربخش 9-B §4 ارزیابی گواهی کل نهاد](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation)، مورد 8) و مؤلفهٔ کف حقوق در رفتار خود نهاد صلاحیت مؤلفه‌ای دارند ([فصل 17 §3.3 مجامع نهادی](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums)، [زیربخش 8-D §3.1.6 مجامع نهادی](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#316-institutional-forums)).
+  - **در اختیار مجامع نهادی:** مجامع نهادی دربارهٔ مأموریت نهادی، دامنهٔ نظارت‌شده، کلاس نهاد، انطباق با تکالیف نهادی ([زیربخش 9-B §4 ارزیابی گواهی کل نهاد](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation)، مورد 8) و مؤلفهٔ کف حقوق در رفتار خود نهاد صلاحیت مؤلفه‌ای دارند ([فصل 16 §3.3 مجامع نهادی](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums)، [زیربخش 8-D §3.1.6 مجامع نهادی](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#316-institutional-forums)).
 - **مؤلفه‌های دیگر:**
   - **شواهد و محیط زیست:**
     - **مجمع‌های فنی:** استانداردهای شواهد و هر سنجهٔ موردنیاز یافته‌های انگیزه یا تجمیع را فراهم می‌کنند.

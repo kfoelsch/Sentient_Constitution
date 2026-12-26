@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 855b9613b6f972c34ef0707fe27387015586b224599c5fe9bada8efdc3d0b25a -->
+<!-- canonical-section-sha256: cd946dd5998dc7346552bf02826cb474261e632790b896e7783f680a31c488ed -->
 <!-- source-title: Article X-C: Stakeholder Role and Participation Rights -->
 <!-- source-anchor: #article-x-c-stakeholder-role-and-participation-rights -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -44,9 +44,9 @@
 - **새 기관과 사업체의 설립:** 새 기관과 사업체를 설립할 권리는 [**제XIII-B조**](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*기관 설립 및 사업 창설*)에 정해져 있다. 설립된 기관이나 사업체가 다른 사람에게 실질적으로 영향을 주면 이 조항의 이해관계자 권리가 적용된다. [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 - **상시 기록 또는 역할 기준에 따른 자격:** 상시 기록 기반 기준 또는 [역량 기준선](definitions/standing.md#defa32-competency-bar)이 참여 지위나 역할 자격에 영향을 미치는 경우 **참여자 지위**가 적용된다. 제한적 결과는 접근 통제 경로에서 [지위 잠금](definitions/standing.md#defa311-standing-lock)을 통해 부과된다.
   - 시행은 절차적 공정성(제3장 — *절차적 공정성*)과 조작에 대한 저항을 보존해야 한다.
-  - **Article X-B** (*통치 참여 및 투표 자격*)에 따른 통치 투표 잠금만으로는 이해당사자의 발언권을 제한하지 않는다. 이해당사자 참여를 정지하거나 제한하려면 해당 조건을 충족할 때 [제16장 §6.5 특별 잠금](core_12.000_violation_consequences.md#45-special-locks)의 **이해당사자 참여 지위 잠금**과 같은 **이해당사자 참여** 잠금이 필요하다.
+  - **Article X-B** (*통치 참여 및 투표 자격*)에 따른 통치 투표 잠금만으로는 이해당사자의 발언권을 제한하지 않는다. 이해당사자 참여를 정지하거나 제한하려면 해당 조건을 충족할 때 [제15장 §6.5 특별 잠금](core_12.000_violation_consequences.md#45-special-locks)의 **이해당사자 참여 지위 잠금**과 같은 **이해당사자 참여** 잠금이 필요하다.
 - **독립 감사 및 이의 제기:** 이해관계자의 행위 능력, 지위, 참여 권리는 그 권리가 적용되는 시스템만으로 정의하거나 제한해서는 안 된다. 채택된 시행 문서에 따른 독립 감사와 이의 제기가 계속 가능해야 한다.
 - **배제에 대한 이의 제기:** 배제 또는 낮은 비중에 이의를 제기하는 메커니즘은 이 장 서두의 **해석 허브** — 이의 제기와 구제, 감사와 검증 — 및 채택된 시행 문서를 따른다.
-  - 영역 간 이행 조정은 감응자 헌법 [제24장](core_24.000_incorporation.md)에 따라 통합되며 다음을 포함한다.
-    - **CJS-24.110 §3** (이행 간 신뢰 무결성(공동 운영 모델));
+  - 영역 간 이행 조정은 감응자 헌법 [제23장](core_22.000_incorporation.md)에 따라 통합되며 다음을 포함한다.
+    - **CJS-23.110 §3** (이행 간 신뢰 무결성(공동 운영 모델));
     - [CJS-3.105 운영 군집 목록](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) → [CJS-3.135 경로 간 통합 운영](corpus_joint_structure/cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23).

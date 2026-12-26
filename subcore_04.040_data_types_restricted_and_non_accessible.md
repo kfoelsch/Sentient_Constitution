@@ -135,7 +135,11 @@ Type H is non-personal, so the personal-data privacy homes do not attach to it a
 
 - Topic routing (mandatory read-with): [Subcore 4-A §4](subcore_04.010_data_types.md#4-access-posture-bands) (*Access-posture bands* — restricted by default; shared anti-abuse limits; shared consent integrity; Type H, Type I, and Type K anti-capture limits).
 - Topic routing (mandatory read-with): [Subcore 4-B §3 Proportional access and handling](subcore_04.020_data_governance_and_control.md#3-proportional-access-and-handling)–[Subcore 4-B §4.5 Proportional attribution and retention](subcore_04.020_data_governance_and_control.md#45-proportional-attribution-and-retention) (*proportional access, fidelity, retention / reversibility*).
-- Read with: [§7 Type N](#7-type-n-neurocognitive-and-internal-data); [§5 Type I](#5-type-i-personal-data); **CJS-3.130 §18** (*data-retention and lifecycle-integrity terms*); **CJS-3.130 §20** (*reversibility and containment terms*).
+- Read with:
+  - [§7 Type N](#7-type-n-neurocognitive-and-internal-data);
+  - [§5 Type I](#5-type-i-personal-data);
+  - **CJS-3.130 §18** (*data-retention and lifecycle-integrity terms*);
+  - **CJS-3.130 §20** (*reversibility and containment terms*).
 
 </details>
 
@@ -331,7 +335,7 @@ Being discoverable, leaked, copied, or previously exposed does not by itself aut
 
 - Topic routing (mandatory read-with): [Subcore 4-A §4](subcore_04.010_data_types.md#4-access-posture-bands) (*Access-posture bands* — non-accessible by default; shared consent integrity; shared security- and intelligence-use records).
 - Topic routing (mandatory read-with): [Subcore 4-B §4.2](subcore_04.020_data_governance_and_control.md#42-transparency-levels-and-audit-access) (*Transparency levels and audit access* — Type N / protected-boundary balance).
-- Read with: **Article VII-B** (*Self-Ownership of Mind*); **CJS-3.125 §12** (*burden-of-justification and constraint terms*); **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*) via [Chapter Twenty-Four](core_24.000_incorporation.md).
+- Read with: **Article VII-B** (*Self-Ownership of Mind*); **CJS-3.125 §12** (*burden-of-justification and constraint terms*); **CJS-23.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*) via [Chapter Twenty-Three](core_23.000_incorporation.md) (23.000).
 
 </details>
 

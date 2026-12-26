@@ -1,6 +1,6 @@
 <!-- locale: pt -->
 <!-- source-file-sha256: 2f4538fae925cf5bbde5f2a3dd3737a4fcabbcd8c7afca9ff9c72aec8b62048b -->
-<!-- canonical-section-sha256: b1b0ab9e1e7bdbf10772cc11c2ef545f1be049d6ca1322239a8260d95ecb081a -->
+<!-- canonical-section-sha256: f0c8bf463243ca9cd40787889fc2b8d9d089d4a34b6e73e5a79d3934b396b4eb -->
 <!-- source-title: Article IV-C: Lifelong and Adaptive Learning and Contestability -->
 <!-- source-anchor: #article-iv-c-lifelong-and-adaptive-learning-and-contestability -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -35,7 +35,7 @@ Este Artigo estabelece os patamares mínimos para a aprendizagem ao longo da vid
   - requalificação;
   - apoio à transição.
   
-  Essas oportunidades devem impedir que a agência seja anulada pela obsolescência imposta ou pelo aprisionamento tecnológico. Devem também incluir vias equitativas de desenvolvimento de tutela para assumir responsabilidades de tutela relevantes constitucionalmente, conforme o **Capítulo Vinte, seção 7** — *Funções Autorizadas, Desenvolvimento de Competências e Contribuição*.
+  Essas oportunidades devem impedir que a agência seja anulada pela obsolescência imposta ou pelo aprisionamento tecnológico. Devem também incluir vias equitativas de desenvolvimento de tutela para assumir responsabilidades de tutela relevantes constitucionalmente, conforme o **Capítulo Dezenove, seção 7** — *Funções Autorizadas, Desenvolvimento de Competências e Contribuição*.
 - **Transparência e contestabilidade nos sistemas de aprendizagem:** Quando uma escola, plataforma ou sistema de formação puder afetar significativamente o futuro de um senciente — por meio de notas, classificações, recomendações ou encaminhamento — os sencientes devem poder ver como essas decisões são tomadas, solicitar sua verificação e contestá-las quando estiverem erradas.
 
   Esses sistemas não podem se esconder atrás de regras secretas impossíveis de revisar. Também não podem pressionar ou enganar os sencientes para que façam escolhas que não fariam livremente.

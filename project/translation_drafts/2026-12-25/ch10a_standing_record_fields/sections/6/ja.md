@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 91fbdf61b7abce40fe838e9117096d3a56d0be8d10939f610b21fe26e9fafe95 -->
-<!-- canonical-section-sha256: 198df8c3bf620a74f0382eb2d129afe31e3d99b694e9dbec45a826927b40ad49 -->
+<!-- source-file-sha256: 5f194132075c7287bbb6b5addb41b374c2fd3487810bb17f0456ce014658c603 -->
+<!-- canonical-section-sha256: 2db713be35bbaf5e5723aafb88b62d681c8030efaf54278ae6cc37fa369a379b -->
 <!-- source-title: 6. Informal and Small-Scope Records -->
 <!-- source-anchor: #6-informal-and-small-scope-records -->
 <!-- translation-status: AI-assisted, unreviewed -->

@@ -1,4 +1,4 @@
-<!-- Locale: te | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: 8639437a14e843f23dcc7181888ed34f1baa0f2d9a4a041752c389bafc26bcc6 | Source title: Article XXXI-D: Removal for Cause and Non-Entrenchment | Source anchor: #article-xxxi-d-removal-for-cause-and-non-entrenchment | AI-assisted, unreviewed -->
+<!-- Locale: te | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: 6af2c749196e71eac9e2629a7b63714cdec155803748d515709ce02b74267aea | Source title: Article XXXI-D: Removal for Cause and Non-Entrenchment | Source anchor: #article-xxxi-d-removal-for-cause-and-non-entrenchment | AI-assisted, unreviewed -->
 
 <a id="article-xxxi-d-removal-for-cause-and-non-entrenchment"></a>
 
@@ -27,6 +27,6 @@
 
 - **న్యాయమైన కారణంతో తొలగింపు, సాకుల నిరోధం:** **రాజ్యాంగ ఫోరమ్** సభ్యులు, ప్యానెల్ సభ్యులను [**ఆర్టికల్ XV-C** (*న్యాయమైన కారణంతో తొలగింపు మరియు పునఃధృవీకరణ*)](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation)లోని **న్యాయమైన కారణంతో తొలగింపు** ప్రమాణం ప్రకారమే తొలగించవచ్చు; ఆ ఆర్టికల్‌లోని **సాకుల నిరోధం** ప్రమాణం వారికి పూర్తిగా వర్తిస్తుంది. ముఖ్యంగా, **రాజ్యాంగ ఫోరమ్** ప్యానెల్లు లేదా సంస్థలను తొలగించడం, పునర్వ్యవస్థీకరించడం లేదా పునఃరూపకల్పన చేయడం ద్వారా స్వతంత్రతను దెబ్బతీయడం, పెండింగ్ సమీక్షను ముగించడం, సదుద్దేశ వ్యాఖ్యాన భిన్నాభిప్రాయానికి ప్రతీకారం తీర్చుకోవడం లేదా సవాలు హక్కులను కుదించడం జరగకూడదు.
 - **ఆవర్తన పునఃధృవీకరణ:** **రాజ్యాంగ ఫోరమ్** సంస్థాగత రూపకల్పనను—దాని కూర్పు, కార్యకలాపాలు, సవాలు మార్గాలను నిర్వహించే **స్వీకర్త సంస్థలతో సహా**—ప్రచురిత షెడ్యూళ్ల ప్రకారం పునఃధృవీకరించాలి; నిరవధికంగా వదలకూడదు:
-  - **కార్యాచరణ అనుసరణ:** [అధ్యాయం పదిహేడు §5 సమీక్ష కాలవ్యవధి](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) ప్రకారం తరగతి A సమీక్ష కాలవ్యవధిలో తనిఖీ చేయాలి (3 నెలల ధృవీకరణ వ్యవధి, 45వ రోజున మధ్యంతర ఆడిట్);
+  - **కార్యాచరణ అనుసరణ:** [అధ్యాయం పదహారు §5 సమీక్ష కాలవ్యవధి](core_15.000_forum_families_escalation_timeliness_support.md#review-cadence) ప్రకారం తరగతి A సమీక్ష కాలవ్యవధిలో తనిఖీ చేయాలి (3 నెలల ధృవీకరణ వ్యవధి, 45వ రోజున మధ్యంతర ఆడిట్);
   - **సంస్థాగత రూపకల్పన, పద్ధతులు:** [అధ్యాయం ఏడు §6.4 ఆడిట్, సవాలు](core_07.000_independent_bodies.md#64-audit-and-challenge) కింద ప్రతి **పద్ధతి-సమీక్ష వ్యవధిలో** సమీక్షించాలి; మరియు
   - **వేగవంతమైన పునఃధృవీకరణ, సవరణ:** ఆక్రమణ ప్రమాదం లేదా సవాలు హక్కుల వైఫల్యానికి సంబంధించిన ముఖ్యమైన ఆధారాలు కనిపించినప్పుడల్లా [**ఆర్టికల్ XXXII-A** (*పాతుకుపోకుండా నిరోధం, పునఃసమీక్ష సామర్థ్యం*)](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) ప్రకారం వెంటనే వేగవంతం చేయాలి; ధృవీకరణ అయితే రూపకల్పన సవరణ తప్పనిసరి.

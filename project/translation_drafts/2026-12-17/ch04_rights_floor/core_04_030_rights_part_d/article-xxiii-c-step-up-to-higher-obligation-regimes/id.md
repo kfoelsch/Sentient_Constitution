@@ -1,6 +1,6 @@
 <!-- locale: id -->
 <!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
-<!-- canonical-section-sha256: 85a28183cb21c0f1803ad212545c07511ea17fdec4a5b649bf8b31cc8ea36ca4 -->
+<!-- canonical-section-sha256: d666bb4a285daed72fdb42830f3029e4f72dc8dfead34a47657def41dfa5e081 -->
 <!-- source-title: Article XXIII-C: Step-Up to Higher-Obligation Regimes -->
 <!-- source-anchor: #article-xxiii-c-step-up-to-higher-obligation-regimes -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -32,5 +32,5 @@ Ketika dampak, ketergantungan, ketakterbalikan, atau integrasi dengan sistem ber
 - Peningkatan harus bergerak menuju persyaratan penuh **Pasal XIX-A** (*Tata Kelola Siklus Hidup dan Pemisahan Lingkungan*) dan **CS-4.345 §7** (*Sistem Non-Eksperimental*).
 - Selama peningkatan, perlindungan sementara yang sebanding dengan risiko saat ini berlaku.
 - Perlakuan sandbox tidak boleh berlanjut untuk fungsi yang dampak dunia nyatanya secara material melampaui kondisi sandbox.
-- Peningkatan harus selesai dalam batas terluar tingkat yang sesuai dengan kelas sistem (7 hari untuk Kelas A, 14 untuk B, 30 untuk C, 60 untuk L, 90 untuk P), dengan tenggat yang lebih ketat yang berlaku—kelas sistem saat ini atau kelas lebih tinggi yang didukung bukti awal yang kredibel oleh penantang atau forum ([Bab Tujuh Belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Anti-Penundaan](core_17.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Klasifikasi urgensi dan skala waktu*)).
+- Peningkatan harus selesai dalam batas terluar tingkat yang sesuai dengan kelas sistem (7 hari untuk Kelas A, 14 untuk B, 30 untuk C, 60 untuk L, 90 untuk P), dengan tenggat yang lebih ketat yang berlaku—kelas sistem saat ini atau kelas lebih tinggi yang didukung bukti awal yang kredibel oleh penantang atau forum ([Bab Enam belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Anti-Penundaan](core_15.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Klasifikasi urgensi dan skala waktu*)).
 - Jika sistem tidak memiliki kelas, kelasnya disengketakan, atau sistem telah melampaui kelasnya, peningkatan harus selesai dalam **14 hari** (batas terluar Tingkat B).

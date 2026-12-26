@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 15417de324d3f6a69f49a6f81a970bc50b27d0d811f7d649b274f57a91e31cf9 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: edce84461773a66d173b072183870b517c7aa630a495cf4dc38a3b80f29d2e9c -->
 <!-- source-title: 4.1.1 Rights-Floor Waiver Conduct -->
 <!-- source-anchor: #411-rights-floor-waiver-conduct -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -17,4 +17,4 @@
   - **possibilité d’audit** ou **de contestation** constitutionnellement requise ; ou
   - la **situation** nécessaire pour faire valoir ces protections.
 - La condition est visée lorsqu’elle empêche, réduit ou décourage l’usage de ces protections sans être justifiée par la **Nécessité** et la **Proportionnalité** (voir **chapitres deux** et **trois**).
-- Les documents d’adoption eux-mêmes sont exclus. Le **chapitre vingt-deux** fixe leurs règles de validité.
+- Les documents d’adoption eux-mêmes sont exclus. Le **chapitre vingt et un** fixe leurs règles de validité.

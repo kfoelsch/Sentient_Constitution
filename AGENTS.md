@@ -39,7 +39,7 @@ All commands and lookup patterns: [ai_corpus/AI_NAVIGATION_GUIDE.md](ai_corpus/A
 - **Adding or changing an audit:** it covers the whole corpus, with no file lists (**AUDIT-SCOPE-01**). Categories: `python3 tools/audit_report.py --root . --list` (**AUDIT-REGISTRY-01**).
 - **Changing something the front doors count or quote** (README, START_HERE, ANNOUNCEMENT, `llms.txt`, `docs/index.md`): update them in the same commit and run `make front-door-audit` (**FRONT-DOOR-01**). Move the edition only with `make edition-bump`, at a merge or release.
 - **Renumbering Articles:** follow [the procedure](project/plans/article_renumbering_procedure.md) (**ARTICLE-RENUMBER-CHECK-01**, **VIS-CHART-SYNC-03**).
-- **Renumbering chapters:** `tools/architecture/chapter_numbers.json` is the source; never split filename digits (**CHAPTER-NUMBER-01**).
+- **Renumbering chapters:** follow [the procedure](project/plans/chapter_renumbering_procedure.md); `tools/architecture/chapter_numbers.json` is the source; never split filename digits (**CHAPTER-NUMBER-01**).
 - **Adding files:** drafts and working files go under `project/`, not the root (**ROOT-LAYOUT-01**), and none may exceed 1 MB (**FILE-SIZE-01**). Files ending in ` 2` are copy artifacts (**FILE-COPY-SUFFIX-01**).
 - **Creating a branch other than `work`:** name it for its work (**GIT-BRANCH-NAME-01**).
 

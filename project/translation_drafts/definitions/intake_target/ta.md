@@ -5,7 +5,7 @@ AI உதவியுடன் தயாரிக்கப்பட்ட, இ�
 <details>
 <summary>தடமறிதல்</summary>
 
-- நியமிக்கப்பட்ட உரிமையாளர்: [அத்தியாயம் பதினேழு §5 காலத்திற்கேற்ற தீர்வு, பொருள்முக்கியத்துவ நிலைகள் மற்றும் தாமத எதிர்ப்பு ஒழுங்கு](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). எண்ணியல் இலக்குகள் [துணைஅடிப்படை 17-B §3](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) இல் உள்ளன.
+- நியமிக்கப்பட்ட உரிமையாளர்: [அத்தியாயம் பதினாறு §5 காலத்திற்கேற்ற தீர்வு, பொருள்முக்கியத்துவ நிலைகள் மற்றும் தாமத எதிர்ப்பு ஒழுங்கு](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). எண்ணியல் இலக்குகள் [துணைஅடிப்படை 16-B §3](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) இல் உள்ளன.
 - குழுத் தொகுதி: இல்லை.
 - [பொருள்முக்கியத்துவ நிலை](materiality_and_scrutiny.md#defc-i27-materiality-tier), [நிலை காலவரம்பு](timing_and_urgency.md#defc-i41-tier-window) ஆகியவற்றுடன் படிக்கவும்.
 
@@ -17,8 +17,8 @@ AI உதவியுடன் தயாரிக்கப்பட்ட, இ�
   - **உள்ளடக்கம்:** வழக்குக்குக் கொடுக்கப்பட்ட பொருள்முக்கியத்துவ நிலையில் மன்ற அணுகலுக்கும் உள்வாங்கல் ஒப்புதலுக்கும் உள்ள கட்ட இலக்கு. சான்றுப் பாதுகாப்பு இந்தக் காலத்திற்குள் தொடங்க வேண்டும்; பொருந்தும் நிலையின் உள்வாங்கல் இலக்கிற்குள் **விரைவான மதிப்பாய்வு** தொடங்க வேண்டும்.
   - **விதி:** மன்ற அணுகலுக்கும் உள்வாங்கல் ஒப்புதலுக்கும் பொருள்முக்கியத்துவ நிலை இலக்கைப் பயன்படுத்தி, அந்தக் காலத்திற்குள் சான்றுப் பாதுகாப்பைத் தொடங்கவும்.
   - **பாதுகாப்பாகாது:** உள்வாங்கல் இலக்கு ஒருங்கிணைந்த தீர்வு வரம்பை மாற்றாது.
-- **வரம்புக்கு வெளியே:** பின்னர் வரும் கட்ட இலக்குகள், நிலையின் ஒருங்கிணைந்த தீர்வு வெளிவரம்பு, மேலும் [துணைஅடிப்படை 17-B §3](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) கூறும் எண்ணிக்கைகள். அவை தத்தம் வரையறை இடங்களில் உள்ளன.
-- **சார்ந்திருப்பது:** [பொருள்முக்கியத்துவ நிலை](materiality_and_scrutiny.md#defc-i27-materiality-tier). விதி [அத்தியாயம் பதினேழு §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) இல் உள்ளது. இந்தப் பதிவு அத்தியாயம் மூன்றின் பொருளை மட்டுமே தருகிறது.
+- **வரம்புக்கு வெளியே:** பின்னர் வரும் கட்ட இலக்குகள், நிலையின் ஒருங்கிணைந்த தீர்வு வெளிவரம்பு, மேலும் [துணைஅடிப்படை 16-B §3](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) கூறும் எண்ணிக்கைகள். அவை தத்தம் வரையறை இடங்களில் உள்ளன.
+- **சார்ந்திருப்பது:** [பொருள்முக்கியத்துவ நிலை](materiality_and_scrutiny.md#defc-i27-materiality-tier). விதி [அத்தியாயம் பதினாறு §5](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) இல் உள்ளது. இந்தப் பதிவு அத்தியாயம் மூன்றின் பொருளை மட்டுமே தருகிறது.
 <a id="intake-target-a"></a>
 - **அளவீடும் மதிப்பீடும்:** [தொடர்ச்சித் தன்மை அளவீட்டுக் குடும்பம்](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) மூலம் அளவிடவும். (1) வழக்கின் நிலை இலக்கிற்குள் உள்வாங்கல் உறுதிசெய்யப்பட்டு சான்றுப் பாதுகாப்பு தொடங்குகிறதா, (2) அந்த இலக்கிற்குள் விரைவான மதிப்பாய்வு தொடங்குகிறதா என்பதை மதிப்பிடவும்.
 <a id="intake-target-c"></a>

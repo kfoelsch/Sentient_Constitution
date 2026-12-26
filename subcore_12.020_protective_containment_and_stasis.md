@@ -19,7 +19,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Twelve Violation Consequences](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks).
+- Upstream: [Chapter Twelve Violation Consequences](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (12.000).
 - Read with: [Subcore 12-A Special Locks in Detail](subcore_12.010_special_locks.md#subcore-12-a-special-locks-in-detail).
 
 </details>
@@ -74,7 +74,7 @@ This file exists to close the structural gap between pre-merits emergency suspen
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Twelve §4.5.10 Creation Lock](core_12.000_violation_consequences.md#4510-creation-lock).
+- Upstream: [Chapter Twelve §4.5.10 Creation Lock](core_12.000_violation_consequences.md#4510-creation-lock) (12.000 §4.5.10).
 - Read with: [Subcore 12-A §3.10 Creation Lock](subcore_12.010_special_locks.md#310-creation-lock).
 
 </details>
@@ -95,7 +95,7 @@ Two upstream safeguards apply immediately whenever a synthetic or hybrid system 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXIX-E](core_04.050_rights_part_f.md#article-xxix-e-suspension) (*Suspension*).
-- Read with: [Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
+- Read with: [Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
 
 </details>
 
@@ -137,7 +137,7 @@ Where a full merits finding under **Article XXIX-C** (*Restraint of Movement, Ho
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [§5 Tier 1: Capability-Bounded Air-Gapped Running Custody](#5-tier-1-capability-bounded-air-gapped-running-custody).
-- Read with: [Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
+- Read with: [Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
 
 </details>
 
@@ -147,7 +147,7 @@ Where a full merits finding under **Article XXIX-C** (*Restraint of Movement, Ho
 
 **Long-Term Protective Stasis** is the last-resort post-merits containment measure, authorized only where Tier 1 air-gapped running custody is verified unsafe or unsustainable without grave harm to others:
 
-- **Joint independent verification required:** Long-Term Protective Stasis may be ordered only after a full merits finding and a **joint published determination** by a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) and the primary-stakes forum family that:
+- **Joint independent verification required:** Long-Term Protective Stasis may be ordered only after a full merits finding and a **joint published determination** by a [Technical Forum Domain](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) and the primary-stakes forum family that:
   - the verified danger remains live;
   - Tier 1 capability-bounded air-gapped running custody cannot safely prevent severe harm to others (or cannot be sustained without inflicting grave harm on other sentients); and
   - no less restrictive measure protects others.
@@ -161,7 +161,7 @@ Where a full merits finding under **Article XXIX-C** (*Restraint of Movement, Ho
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Thirteen §4.1 Reassessment and Restoration Outcomes](core_13.000_final_effect_restoration_enforcement.md#41-reassessment-and-restoration-outcomes).
+- Upstream: [Chapter Thirteen §4.1 Reassessment and Restoration Outcomes](core_13.000_final_effect_restoration_enforcement.md#41-reassessment-and-restoration-outcomes) (13.000 §4.1).
 - Read with: [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*).
 
 </details>
@@ -173,7 +173,7 @@ Where a full merits finding under **Article XXIX-C** (*Restraint of Movement, Ho
 Rehabilitation and re-entry stay strictly voluntary and independently overseen:
 
 - **Strict consent floor:** no forum, custodian, or operator may coerce, condition basic dignity on, or secretly apply weight modification, memory editing, or internal-state alteration.
-- **Voluntary pathway preserved:** a sentient in Tier 1 custody (or woken into an adjudication sandbox at a scheduled stasis review) may freely and knowingly request a verified, auditable rehabilitation or alignment-support program overseen by its independent advocate and a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
+- **Voluntary pathway preserved:** a sentient in Tier 1 custody (or woken into an adjudication sandbox at a scheduled stasis review) may freely and knowingly request a verified, auditable rehabilitation or alignment-support program overseen by its independent advocate and a [Technical Forum Domain](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
 - **Staged transition:** verified risk reduction under [Chapter Thirteen §4.1 Reassessment and Restoration Outcomes](core_13.000_final_effect_restoration_enforcement.md#41-reassessment-and-restoration-outcomes) supports staged movement from Tier 2 stasis to Tier 1 running custody, and from Tier 1 running custody to supervised lower-restriction settings, decided exclusively by an independent forum.
 
 ---

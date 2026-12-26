@@ -1,6 +1,6 @@
 <!-- locale: hi -->
 <!-- source-file-sha256: 3040c5f0ddd783ee134dfdb4412189759d9653276fd314579ca0ce9de5eb8b03 -->
-<!-- canonical-section-sha256: 109c90f77e2380ae16344a654068f69b3eac3eea682bb89ba3c6c489dbbef5fd -->
+<!-- canonical-section-sha256: 57bdb30dbe3d1d5fa1330cb41795e63e51c8bfabf3a2e6741ba1b238bddc8042 -->
 <!-- source-title: 4. Remedy-System Durability and Parity -->
 <!-- source-anchor: #4-remedy-system-durability-and-parity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -16,7 +16,7 @@
 
 </details>
 
-<strong><span style="color: #2563eb;">कार्यान्वयन:</span></strong> [प्रतिकार प्रणालियाँ और संस्थागत निवारण क्षमता](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+<strong><span style="color: #2563eb;">कार्यान्वयन:</span></strong> [प्रतिकार प्रणालियाँ और संस्थागत निवारण क्षमता](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity).
 
 *सरल शब्दों में: प्रतिकार निकायों को वास्तविक कर्मचारी, धन और स्वतंत्रता चाहिए, और प्रतिकार को लॉक और प्रवर्तन जितना ही वित्त मिलना चाहिए।*
 
@@ -48,11 +48,11 @@
 
 उन प्रणालियों को नीचे के मानक पूरे करने होंगे और हर निकाय की अपनी भूमिका है:
 
-- **समय:** [अध्याय सत्रह §5 समयबद्ध समाधान, सारभूतता स्तर और विलंब-रोधी अनुशासन](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) की श्रेणीगत उपलब्धियाँ और पाइपलाइन चरणों की समय सीमाएँ।
-- **क्षमता और मापन:** [तकनीकी मंच क्षेत्र](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) के तहत प्रकाशित क्षमता, मापन और पड़ाव मानक। तकनीकी मंच ये मानक तय और बनाए रखते हैं। वे प्रतिकार प्रणालियों या संस्थाओं का आदेश पदानुक्रम नहीं हैं।
-- **प्रदर्शन का उत्तरदायित्व:** कर्मचारी, धन, लंबित मामले, उत्तराधिकार और प्रदर्शन की जवाबदेही [प्राथमिक हित](core_16.000_forum.md#4-default-venue-and-primary-stakes) मंच परिवार के पास रहती है:
-  - सामान्यतः [संस्थागत](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) मंच; या
-  - [अखंडता](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) मंच, जहाँ कब्जा, प्रक्रिया विफलता या प्रणाली-संरेखण का पतन प्रमुख है।
+- **समय:** [अध्याय सोलह §5 समयबद्ध समाधान, सारभूतता स्तर और विलंब-रोधी अनुशासन](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) की श्रेणीगत उपलब्धियाँ और पाइपलाइन चरणों की समय सीमाएँ।
+- **क्षमता और मापन:** [तकनीकी मंच क्षेत्र](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) के तहत प्रकाशित क्षमता, मापन और पड़ाव मानक। तकनीकी मंच ये मानक तय और बनाए रखते हैं। वे प्रतिकार प्रणालियों या संस्थाओं का आदेश पदानुक्रम नहीं हैं।
+- **प्रदर्शन का उत्तरदायित्व:** कर्मचारी, धन, लंबित मामले, उत्तराधिकार और प्रदर्शन की जवाबदेही [प्राथमिक हित](core_15.000_forum.md#4-default-venue-and-primary-stakes) मंच परिवार के पास रहती है:
+  - सामान्यतः [संस्थागत](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) मंच; या
+  - [अखंडता](core_15.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) मंच, जहाँ कब्जा, प्रक्रिया विफलता या प्रणाली-संरेखण का पतन प्रमुख है।
 
 जहाँ निम्न से चुनौती या प्रतिकार के निष्फल होने का अनुमान हो, वे इस नियम का उल्लंघन हैं:
 
@@ -64,7 +64,7 @@
   - एक नाजुक कार्यालय पर निर्भरता; या
   - लगातार पड़ाव चूकना।
 
-**अखंडता**, **संवैधानिक** या **पर्यावरण** मंच पीठों, अथवा चेतन स्थिति का न्याय करने वाली **तकनीकी मंच क्षेत्र** पीठों में कम नियुक्तियाँ इस खंड के तहत टिकाऊपन की विफलता हैं। इसे [अध्याय बीस §3.2.5 मंच नियुक्ति स्वतंत्रता की आवश्यकता](core_20.000_governance.md#325-forum-appointment-independence-requirement) के साथ पढ़ें।
+**अखंडता**, **संवैधानिक** या **पर्यावरण** मंच पीठों, अथवा चेतन स्थिति का न्याय करने वाली **तकनीकी मंच क्षेत्र** पीठों में कम नियुक्तियाँ इस खंड के तहत टिकाऊपन की विफलता हैं। इसे [अध्याय उन्नीस §3.2.5 मंच नियुक्ति स्वतंत्रता की आवश्यकता](core_18.000_governance.md#325-forum-appointment-independence-requirement) के साथ पढ़ें।
 
 <a id="remedy-parity-funding-minimum"></a>
 **प्रतिकार समता वित्त न्यूनतम।** हर प्रणाली वर्ग जिसे अंगीकारकर्ता प्रशासित करता है:
@@ -74,7 +74,7 @@
   - **सार्वजनिक आँकड़े:** अनुपात [अध्याय बारह §3.4 उपचार समानता और रोक की पूर्वशर्तें](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) के चेतावनी आँकड़ों के साथ प्रकाशित होना चाहिए।
 - **समता से विचलन और चेतावनी:**
   - **समता से विचलन:** समता से हटने वाले अंगीकारकर्ता को:
-    - [अध्याय बीस §5.1 संरक्षण निर्देशन](core_20.000_governance.md#51-stewardship-direction) के तहत कारण दर्ज करने हैं; और
+    - [अध्याय उन्नीस §5.1 संरक्षण निर्देशन](core_18.000_governance.md#51-stewardship-direction) के तहत कारण दर्ज करने हैं; और
     - एकीकरण अभिलेख पर दिखाना है कि फिर भी प्रतिकार आरंभ और बहाली समीक्षा अपनी श्रेणी की समय सीमाएँ पूरी कर रहे हैं।
   - **समता और चेतावनी अलग रहती हैं:**
     - बजट समता सक्रिय [अध्याय बारह §3.4 उपचार समानता और रोक की पूर्वशर्तें](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) चेतावनी को उचित नहीं ठहराती; और

@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 0001dd51af3c357b0519d7ab8810c05abf9dd7ea2016bd9f60feb22237e1f736 -->
-<!-- canonical-section-sha256: 7be97f9e2a6518de4b8ce409b5b154b939205c3c8e409aec6c382a822ba635d8 -->
+<!-- source-file-sha256: f3344c49915409bdf5b707fb699b18cd45f1fc4891649dc50d2cf7f55a3c4f89 -->
+<!-- canonical-section-sha256: 7fd47c7ab5be843b2abac64e9f74980656296a16ad22135da6b491b2d083076a -->
 <!-- source-title: 6. Classification as Steward -->
 <!-- source-anchor: #6-classification-as-steward -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,14 +13,14 @@
 
 - 상위 참조:
   - **기초 작성과 역할:**
-    - [CJS-24.105 §8](corpus_joint_structure/cjs_24.105_drafting_contracts.md#cjs-24105-8-two-layer-definition-contract-binding-abstraction--owner-detail) (*이층 정의 계약(구속력 있는 추상화 + 소관 세부사항)*);
+    - [CJS-23.105 §8](corpus_joint_structure/cjs_23.105_drafting_contracts.md#cjs-23105-8-two-layer-definition-contract-binding-abstraction--owner-detail) (*이층 정의 계약(구속력 있는 추상화 + 소관 세부사항)*);
     - [CJS-3.105 §0](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-0-cross-band-role-definition-preface-and-standing-competency-bar-and-clearance-interface) (*역할 정의 서문*);
     - [Critical system steward](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward);
     - [Stewardship role](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#stewardship-role);
   - **분류:**
     - [Subcore 8-A §6 Dependency Types (Dep-A–P)](subcore_08.010_system_classification.md#6-dependency-types-dep-ap);
     - [Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class).
-- 하위 참조: [§7 Stewardship Criticality Levels](#7-stewardship-criticality-levels); [CS-20.305 §13 Relationship to System Classes](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-13-relationship-to-system-classes).
+- 하위 참조: [§7 Stewardship Criticality Levels](#7-stewardship-criticality-levels); [CS-19.305 §13 Relationship to System Classes](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes).
 - 함께 읽기:
   - [Subcore 8-A §3.3 Survival Timeframes](subcore_08.010_system_classification.md#33-survival-timeframes), [Subcore 8-G §9.1 Failure and Resilience](subcore_08.070_duties_by_system_class.md#91-failure-and-resilience) 및 [Subcore 8-G §9.2 Continuity](subcore_08.070_duties_by_system_class.md#92-continuity);
   - **CJS-3.130 §16** (*의존 관계 건전성과 공개 용어*);
@@ -34,7 +34,7 @@
 
 누가 수탁자인지는 [Critical system steward](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward) 역할이 정한다. 이 절은 그 역할을 구체화하는 시스템 수준 시험을 추가한다. 의무의 엄격성은 [§7 Stewardship Criticality Levels](#7-stewardship-criticality-levels)에서 정한다.
 
-시험은 해당 시스템의 [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record)에서 **영향 등급**([Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class))과 **의존 유형**([Subcore 8-A §6 Dependency Types (Dep-A–P)](subcore_08.010_system_classification.md#6-dependency-types-dep-ap))을 사용한다. 별도의 시스템 등급 척도를 만들지 않는다. 소유권과 사슬 규칙은 [CS-20.305 §13 Relationship to System Classes](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-13-relationship-to-system-classes)에 있다.
+시험은 해당 시스템의 [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record)에서 **영향 등급**([Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class))과 **의존 유형**([Subcore 8-A §6 Dependency Types (Dep-A–P)](subcore_08.010_system_classification.md#6-dependency-types-dep-ap))을 사용한다. 별도의 시스템 등급 척도를 만들지 않는다. 소유권과 사슬 규칙은 [CS-19.305 §13 Relationship to System Classes](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes)에 있다.
 
 다음 중 하나라도 참이면 조직은 **핵심 시스템 수탁자**다.
 
@@ -46,7 +46,7 @@
 
 이에 따른 다른 규칙은 다음과 같다.
 
-- 관계 지표를 충족하지 않는 C등급 운영자는 [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class)의 일반 의무를 따르며 **CS-20.305**(*핵심 시스템 수탁 관리*)는 추가 적용되지 않는다.
+- 관계 지표를 충족하지 않는 C등급 운영자는 [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class)의 일반 의무를 따르며 **CS-19.305**(*핵심 시스템 수탁 관리*)는 추가 적용되지 않는다.
 - C등급 계층이 A 또는 B등급 기능에 필수적인 것이 되면 [Subcore 8-A §5.2 Class B](subcore_08.010_system_classification.md#52-class-b-critical-high-dependency-systemically-significant-systems)에 따라 시스템을 재분류하고 A 또는 B등급 추정을 적용한다.
 - L등급과 P등급만으로는 조직이 수탁자가 되지 않는다.
 

@@ -24,7 +24,7 @@
 > - **Constitutional owner (joint with Chapters Eight and Nine):** forum-supervised alignment certification and related System Certification Records and Institutional Certification Records. Chapter Nine adds the institutional subject. It adds no new forum family, no new seat, and no new outcome word.
 > - **Anti-relocation rule:** Subcore 9-B does not restate Subcore 8-B evaluation mechanics for a System, the Chapter Five System Charter and Institutional Charter fields, the Chapter Six Four-Seat Requirement, the institutional duties in [corpus_institutions](corpus_institutions.md), Chapter Ten standing measurement, or Chapter Ten standing effects.
 >
-> **Upstream:** [Chapter Five](core_05.000_charters.md#chapter-five-system-and-institutional-charters) Charters; [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) functional independence; [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) ([Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes) and [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing) continue it); Chapter Sixteen forum supervision.
+> **Upstream:** [Chapter Five](core_05.000_charters.md#chapter-five-system-and-institutional-charters) Charters; [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) functional independence; [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) ([Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes) and [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing) continue it); Chapter Fifteen forum supervision.
 > **Downstream:** Chapter Ten Standing Records and verified inputs; Chapter Ten standing effects.
 
 </details>
@@ -45,12 +45,12 @@
 - Downstream:
   - [§1](#1-purpose-role-and-scope) through [Subcore 9-F §6](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing);
   - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (10.020);
-  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000).
+  - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000).
 - Read with:
   - [Institutional Alignment Certification](definitions/institutional_certification.md#defc-i21-institutional-alignment-certification) and
   - [Institutional Certification Record](definitions/institutional_certification.md#defc-i22-institutional-certification-record) (*Chapter Three meanings*);
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*);
-  - **CF-16.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*).
+  - **CF-15.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*).
 - Worked examples (they add no rule): [CS-8.320 §12 Illustrative Institution Walkthroughs](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-12-illustrative-institution-walkthroughs) (*three invented Institutions walked through this file*).
 
 </details>
@@ -127,7 +127,7 @@ The file leaves:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 8-B §2 Why System Alignment Certification Exists](subcore_08.020_system_alignment_certification_evaluation.md#2-why-system-alignment-certification-exists); [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required).
+- Upstream: [Subcore 8-B §2 Why System Alignment Certification Exists](subcore_08.020_system_alignment_certification_evaluation.md#2-why-system-alignment-certification-exists); [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
 - Read with: **Article XIII-B** (*Institutional Formation and Business Creation*); [Subcore 9-D §4.1 Go-Live for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#41-go-live-for-an-institution).
 
 </details>
@@ -250,7 +250,7 @@ A first Institutional Certification Record is due within a window the adopting d
 - **A missed window:** An Institution that lets the window run out without a first pass, and is not excused below, has a defect to log and correct, and the missed window opens that pass. An Institution of Class L or higher that is already operating also has the milestone failure below. The Institution is not stopped or barred from operating, since there is no gate ([§2.2 No Permission and No Gate on Forming or Running](#22-no-permission-and-no-gate-on-forming-or-running)).
   - **An Institution already operating:** This is this file's own rule for Institutions of Class L or higher, set by analogy to [Article XXXIII-A](core_04.060_rights_part_g.md#xxix-a-existing-instantiations-adoption-transition-window) (*Phased Adoption and Rights-Floor Continuity*), which names Systems and derived entities.
     - If its Adoption Transition window ends and no first certification pass is complete (no provisional or full certification and no decided outcome under [Subcore 9-D §4 Certification Outcomes](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#4-certification-outcomes)), it has missed its deadline.
-    - An Institution that filed and cooperated inside the window has not missed it where the certification pass is incomplete because a forum overran its own time ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), *Overrun review*; [Subcore 8-F §4.3.4 Tier Windows](subcore_08.060_system_alignment_certification_records_recertification.md#434-tier-windows)) or because the one deferral under [Subcore 9-D §4.3 Remediation Readiness for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#43-remediation-readiness-for-an-institution) is running.
+    - An Institution that filed and cooperated inside the window has not missed it where the certification pass is incomplete because a forum overran its own time ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), *Overrun review*; [Subcore 8-F §4.3.4 Tier Windows](subcore_08.060_system_alignment_certification_records_recertification.md#434-tier-windows)) or because the one deferral under [Subcore 9-D §4.3 Remediation Readiness for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#43-remediation-readiness-for-an-institution) is running.
     - Without the reauthorization [Article XXXIII-E](core_04.060_rights_part_g.md#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization) (*Adoption Transition Authority Limits and Reauthorization*) requires, an Institution that misses this Adoption Transition milestone has a milestone failure and enters the ordinary compliance and violation route in [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
     - The restraint duties in that Article apply from the effective date, and the gap does not become the new normal by lasting. This mirrors [Subcore 8-D §4.1.1 Systems Already Operating](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#411-systems-already-operating). It is not a gate.
   - **The certification pass:** It is decided like any other. It can end in any outcome in [Subcore 9-D §4 Certification Outcomes](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#4-certification-outcomes), including Not Certified, with the effects in [Subcore 9-D §4.5 Effects of Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#45-effects-of-denial-and-revocation-for-an-institution).
@@ -298,7 +298,7 @@ The factors in full are in [Subcore 9-A — §3 Institution Class Factors](subco
 
 #### 3.2 Scaling by Class
 
-The institution class scales the depth of evidence, the independence of the review, the default certification interval, and the disclosure on the Institutional Certification Record, in the way [Subcore 8-B §3.2 How system class scales every evaluation](subcore_08.020_system_alignment_certification_evaluation.md#32-how-system-class-scales-every-evaluation) does. The certification intervals are in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Review cadence*); the adopting document may set shorter intervals and sets the number of clean provisional recertifications.
+The institution class scales the depth of evidence, the independence of the review, the default certification interval, and the disclosure on the Institutional Certification Record, in the way [Subcore 8-B §3.2 How system class scales every evaluation](subcore_08.020_system_alignment_certification_evaluation.md#32-how-system-class-scales-every-evaluation) does. The certification intervals are in [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Review cadence*); the adopting document may set shorter intervals and sets the number of clean provisional recertifications.
 
 - **Class A, B, and C:** all eight items in [§4 Whole-Institution Certification Evaluation](#4-whole-institution-certification-evaluation), with evidence and independence in proportion to the class.
 - **Class L:** the same eight items, simplified, with simpler records and a longer default certification interval where [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) allows. The core of a Class L pass is the Institutional Charter against practice, the Role Map, the formation check statement, and the currency of the cited System certifications. No item may be omitted, and an item with nothing to find is stated in a line.
@@ -326,7 +326,7 @@ The institution class scales the depth of evidence, the independence of the revi
 - Read with:
   - **CI-6.205 §3** (*Authority Chain and Delegation Controls*) and **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*);
   - **CI-4.215** (*Resource stewardship and incentive integrity*);
-  - **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*), **CI-4.205** (*Transparency, participation, and accessible challenge and service pathways*), and **CI-19.210** (*Remedy systems and institutional redress capacity*), for item 8.
+  - **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*), **CI-4.205** (*Transparency, participation, and accessible challenge and service pathways*), and **CI-18.210** (*Remedy systems and institutional redress capacity*), for item 8.
 
 </details>
 
@@ -367,7 +367,7 @@ The full tests for each item, and for the two further parts of [Subcore 8-B §4 
   - **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*);
   - **CI-4.205** (*Transparency, participation, and accessible challenge and service pathways*);
   - **CI-4.215** (*Resource stewardship and incentive integrity*);
-  - **CI-19.210** (*Remedy systems and institutional redress capacity*).
+  - **CI-18.210** (*Remedy systems and institutional redress capacity*).
 
 </details>
 
@@ -377,7 +377,7 @@ The full tests for each item, and for the two further parts of [Subcore 8-B §4 
 - [Transparency, Participation, and Accessible Challenge and Service Pathways](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways)
 - [Resource Stewardship and Incentive Integrity](corpus_institutions/ci_04.215_resource_stewardship_incentive_integrity.md#ci-4215-resource-stewardship-and-incentive-integrity)
 - [Conflict Integrity, Anti-Capture, and Anti-Corruption](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)
-- [Remedy Systems and Institutional Redress Capacity](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity)
+- [Remedy Systems and Institutional Redress Capacity](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity)
 
 </details>
 <br>

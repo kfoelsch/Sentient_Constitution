@@ -1,6 +1,6 @@
 <!-- locale: ru -->
 <!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
-<!-- canonical-section-sha256: 85a28183cb21c0f1803ad212545c07511ea17fdec4a5b649bf8b31cc8ea36ca4 -->
+<!-- canonical-section-sha256: d666bb4a285daed72fdb42830f3029e4f72dc8dfead34a47657def41dfa5e081 -->
 <!-- source-title: Article XXIII-C: Step-Up to Higher-Obligation Regimes -->
 <!-- source-anchor: #article-xxiii-c-step-up-to-higher-obligation-regimes -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,5 +34,5 @@
 - Переход должен вести к полным требованиям **Article XIX-A** (*Lifecycle Governance and Environment Separation*) и **CS-4.345 §7** (*Non-Experimental Systems*).
 - Во время перехода применяются промежуточные меры защиты, соразмерные текущему риску.
 - Песочный режим не может продолжаться для функций, чьи последствия в реальном мире существенно выходят за пределы условий песочницы.
-- Переход должен завершиться в пределах внешнего срока уровня, соответствующего классу системы (7 дней для Class A, 14 для B, 30 для C, 60 для L, 90 для P), применяя более строгий срок: для текущего класса системы или для более высокого класса, по которому оспаривающая сторона или форум представили достоверные первоначальные доказательства ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Urgency classification and time-scale*).
+- Переход должен завершиться в пределах внешнего срока уровня, соответствующего классу системы (7 дней для Class A, 14 для B, 30 для C, 60 для L, 90 для P), применяя более строгий срок: для текущего класса системы или для более высокого класса, по которому оспаривающая сторона или форум представили достоверные первоначальные доказательства ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_15.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Urgency classification and time-scale*).
 - Если класс системе не присвоен, оспаривается или система переросла присвоенный класс, переход должен завершиться в течение **14 дней** (внешний срок Tier B).

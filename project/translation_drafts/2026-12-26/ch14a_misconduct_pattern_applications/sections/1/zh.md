@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 8f44f383e31992ba6ade8603ad7e250755f6c524fe58660a3aa6ef2c2430238f -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 587a98a7ea078abb0cea9fec76c99314a877d3bec43401d583ec1619101f8c46 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -23,7 +23,7 @@
 **作用：**本文件与第十四章共同主管此事项，第十四章负责违规轴第7、8或9级认定的最终ACMD。
 
 - 将第十四章的ACMD标准和保障视为固定。
-- 最终ACMD后，[子核心10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)整合地位影响，[第十六章](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)将案件归路并认证论坛。
+- 最终ACMD后，[子核心10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)整合地位影响，[第十五章](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)将案件归路并认证论坛。
 
 **范围：**本文件涵盖具名模式。
 

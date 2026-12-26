@@ -246,7 +246,7 @@ Every Standing Record must include, at minimum:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Five §6.7 Gaps in the Map for Operator Standing Records](core_05.000_charters.md#67-gaps-in-the-map-for-operator-standing-records).
+- Upstream: [Chapter Five §6.7 Gaps in the Map for Operator Standing Records](core_05.000_charters.md#67-gaps-in-the-map-for-operator-standing-records) (5.000 §6.7).
 - Read with: [Subcore 10-B §7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed](subcore_10.020_standing_assessment.md#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed).
 
 </details>
@@ -286,7 +286,7 @@ For Standing Records, this section adds:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 10-B §7.9 Informal and Small-Scope Records](subcore_10.020_standing_assessment.md#79-informal-and-small-scope-records).
-- Read with: [Chapter Eleven §3 Contribution Consequences](core_11.000_contribution_consequences.md#3-contribution-consequences); **CI-4.255** (*Commons, cooperatives, mutual aid, and non-market community governance*).
+- Read with: [Chapter Eleven §3 Contribution Consequences](core_11.000_contribution_consequences.md#3-contribution-consequences) (11.000 §3); **CI-4.255** (*Commons, cooperatives, mutual aid, and non-market community governance*).
 
 </details>
 

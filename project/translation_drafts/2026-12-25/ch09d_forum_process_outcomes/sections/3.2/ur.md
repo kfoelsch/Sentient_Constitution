@@ -1,6 +1,6 @@
 <!-- locale: ur -->
 <!-- source-file-sha256: 3a256a1039d7152d7e9a5b13341424b4338407bf67b32913c839dfc6b5ac737f -->
-<!-- canonical-section-sha256: 03e0fc8f5a8e3748634bd3b73b936fa2ff44e81d293afdd4b2ebb3ef1fde2c03 -->
+<!-- canonical-section-sha256: 5fe1d164133aec4597fc796d94b7beabd5fa5dc5e71fd5aa5dd962e4d7181c3a -->
 <!-- source-title: 3.2 Forum Roles and Sequence -->
 <!-- source-anchor: #32-forum-roles-and-sequence -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -14,7 +14,7 @@
 [ذیلی باب 8-D §3.2 نگرانی کی ترتیب](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) اور [ذیلی باب 8-D §3.1 فورم کی نگرانی اور اجزا کے کردار](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) کی نگرانی کی ترتیب [ذیلی باب 9-C §4 فورموں کے کردار اور ترتیب](subcore_09.030_institutional_certification_seats_sequence_readiness.md#4-forum-roles-and-sequence) میں پوری طرح بیان کردہ تبدیلیوں کے ساتھ لاگو ہوتی ہے۔ اس کی ضمانتیں یہ ہیں:
 
 - **قیادت کون کرتا ہے اور فریق کون ہے:**
-  - **دیانت قیادت کرتی ہے:** دیانت کا فورم ہر تصدیقی دور کی قیادت کرتا ہے، الا یہ کہ باب سولہ بنیادی مفاد کے لیے دوسری قانونی قیادت مقرر کرے۔ قائد فورم اسی عمل کی ریکارڈ نشست کبھی نہیں رکھتا۔
+  - **دیانت قیادت کرتی ہے:** دیانت کا فورم ہر تصدیقی دور کی قیادت کرتا ہے، الا یہ کہ باب پندرہ بنیادی مفاد کے لیے دوسری قانونی قیادت مقرر کرے۔ قائد فورم اسی عمل کی ریکارڈ نشست کبھی نہیں رکھتا۔
   - **ادارہ ہمیشہ فریق ہے:** وہ اپنی تصدیق کا لازمی فریق ہے اور ادارہ جاتی فورم اس کے مینڈیٹ، دائرے، طبقے، فرائض اور حقوق کی کم از کم حد سے متعلق طرز عمل پر جزوی اختیار رکھتے ہیں۔
 - **نظام اور آوازیں:**
   - **نظاموں کو معاملہ بھیجا جاتا ہے:** کسی ایک نظام کا جزوی سوال اسی نظام کے تصدیقی دور میں طے ہوتا ہے، ادارے کے دور میں کبھی نہیں۔

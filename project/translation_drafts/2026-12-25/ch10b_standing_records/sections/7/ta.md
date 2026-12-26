@@ -1,6 +1,6 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 5db5d6afd71815375ea3b1e0aa84709f4d77442a04b82dd11707ed62637ebc76 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: 510c8e147dd75d64fdbf5447182895a0d10263efe0a0dacf13c04936a7b57a07 -->
 <!-- source-title: 7. Record Custody and Opening Authority -->
 <!-- source-anchor: #7-record-custody-and-opening-authority -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -38,10 +38,10 @@
     - [துணைப்பிரிவு 6-A §7 இடப் பட்டியல் — செயல்முறைப் பங்கு மாதிரிகளும் செயல்பாட்டு எல்லைகளும்](subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries) — தவறான இட விதியுடன் 1–4 வகைகளாக நான்கு பதிவிடங்கள்;
   - **விசாரணையும் மாற்று ஏற்பாடும்:**
     - [துணைப்பிரிவு 6-A §9 சுயவிசாரணை இல்லை](subcore_06.010_constitutional_lanes.md#9-no-self-investigation) மற்றும்
-    - **CF-16.435 §9** (*பதிவுகள், பரிந்துரைகள், மாற்று வழிகள்*) சரிபார்க்கப்பட்ட முடிவை ஒப்படைப்பதற்கு;
-    - [துணைப்பிரிவு 16-A — §6 முதன்மை இயல்புநிலை வரம்புகள்](subcore_16.010_forum_intake_default_venue.md#6-lead-default-limits) (S16-A §7) (*சுயவிசாரணைத் தடுப்பு மாற்று*);
+    - **CF-15.435 §9** (*பதிவுகள், பரிந்துரைகள், மாற்று வழிகள்*) சரிபார்க்கப்பட்ட முடிவை ஒப்படைப்பதற்கு;
+    - [துணைப்பிரிவு 15-A — §6 முதன்மை இயல்புநிலை வரம்புகள்](subcore_15.010_forum_intake_default_venue.md#6-lead-default-limits) (S15-A §7) (*சுயவிசாரணைத் தடுப்பு மாற்று*);
   - **பொறுப்பாளர் நடைமுறை:**
-    - [CS-20.305 §10 ஆய்வுக்குரிய பொறுப்புக் குறிப்பிடத்தக்க செயல்](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) (*யார் அங்கீகரித்தார், பதிவேடு நிலைப் பதிவு அல்ல*);
+    - [CS-19.305 §10 ஆய்வுக்குரிய பொறுப்புக் குறிப்பிடத்தக்க செயல்](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) (*யார் அங்கீகரித்தார், பதிவேடு நிலைப் பதிவு அல்ல*);
     - [இரண்டாம் அத்தியாயம் §16.5](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) (2.040 §16.5) (*நிறுத்தல், மறுத்தல், ஆவணப்படுத்தல், மேல்நிலைக்கு அனுப்பல்*).
 - பிந்தைய தொடர்புகள்: [§8](#8-handling-a-standing-record) (*பாதுகாப்பு தீர்ந்த பின் காவலரின் பணி*); [துணைப்பிரிவு 10-D §3 கேள்வி 2 இப்பகுதி மற்றும் §8 இன் கீழ் பதிவானவற்றை மட்டுமே அளவிடுகிறது](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it); [துணைப்பிரிவு 10-F நிலை ஒருங்கிணைப்பு](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*கேள்வி 3 விளைவுகள் பொறுப்புக் குறிப்பிடப்பட்ட பதிவுக்குத் தடமறியப்படுகின்றன*).
 

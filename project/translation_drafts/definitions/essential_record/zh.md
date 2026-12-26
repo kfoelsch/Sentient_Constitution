@@ -7,7 +7,7 @@ Unreviewed draft from Def.A2.4, source SHA-256 `0df54c7d7bca8ab04794d6ff358e7395
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- 责任方：[Chapter Sixteen §5.7 Keeping Forum Case Records](../core_16.000_forum.md#57-keeping-forum-case-records)（16.000 §5.7）和 [Chapter Twenty-Four §3.2 Custody Chain](../core_24.000_incorporation.md#32-custody-chain)；与 [Subcore 17-D §4 Retention Classes and Physical Backup](../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) 一并阅读。
+- 责任方：[Chapter Fifteen §5.7 Keeping Forum Case Records](../core_15.000_forum.md#57-keeping-forum-case-records)（15.000 §5.7）和 [Chapter Twenty-Three §3.2 Custody Chain](../core_22.000_incorporation.md#32-custody-chain)；与 [Subcore 15-D §4 Retention Classes and Physical Backup](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) 一并阅读。
 - 与以下内容一并阅读：
   - [Constitutional Library](forums_and_routing.md#defa22-constitutional-library)，
   - [Constitutional Archive](forums_and_routing.md#defa21-constitutional-archive)，
@@ -21,9 +21,9 @@ Unreviewed draft from Def.A2.4, source SHA-256 `0df54c7d7bca8ab04794d6ff358e7395
 *简言之：必要记录保存重建宪制秩序不可或缺的信息，包括采纳和保管记录。其实体备份存放在多个区域，因此单一灾害、扣押或控制都无法将其全部抹去。*
 
 - **定义**
-  - **范围内：** [Subcore 17-D §4 Retention Classes and Physical Backup](../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) 所列的非例行 [Forum Case Record](forums_and_routing.md#defa25-forum-case-record) 条目，或 [Constitutional Library](forums_and_routing.md#defa22-constitutional-library) 或 [Constitutional Archive](forums_and_routing.md#defa21-constitutional-archive) 的登记册或索引；其丢失是宪制秩序无法补救的。
+  - **范围内：** [Subcore 15-D §4 Retention Classes and Physical Backup](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) 所列的非例行 [Forum Case Record](forums_and_routing.md#defa25-forum-case-record) 条目，或 [Constitutional Library](forums_and_routing.md#defa22-constitutional-library) 或 [Constitutional Archive](forums_and_routing.md#defa21-constitutional-archive) 的登记册或索引；其丢失是宪制秩序无法补救的。
       - 每一份 [Constitutional Collision Record](interpretation_and_compliance.md#defi-i3-constitutional-collision-record) 也属于必要记录。
-      - 采纳链中的采纳记录，以及 [Chapter Twenty-Four §3.2 Custody Chain](../core_24.000_incorporation.md#32-custody-chain) 要求的保管记录，也属于必要记录。
+      - 采纳链中的采纳记录，以及 [Chapter Twenty-Three §3.2 Custody Chain](../core_22.000_incorporation.md#32-custody-chain) 要求的保管记录，也属于必要记录。
       - 任一轴上等级为 5 或更高的 [Standing Record](standing.md#defa312-standing-record) 也属于必要记录（[Subcore 10-B §8.5 Physical Backup and Certified Copies](../subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)）。其实体备份须存放在不同区域的至少三个独立地点，确保任何单一灾害、扣押、法律命令或控制都无法触及所有副本。
       - 每位 [Major Influencer](governance_architecture.md#defa-s47-major-influencer) 的记录也属于必要记录（[Subcore 7-I §7.2 The Major-Influencer Record](../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record)）。
       - [Article XXVI-D](../core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) 下关于特殊权力的每份 Act Record 也属于必要记录（*Act Records for Exceptional Powers*）。

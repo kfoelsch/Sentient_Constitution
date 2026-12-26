@@ -12,7 +12,7 @@
 
 <!-- §7.2 canonical home and owner floor -->
 
-इस समूह का प्रामाणिक स्थान भागीदारी उप-कोर 3-O है। अध्याय बीस §6.3 संयुक्त आवश्यकता का शासन न्यूनतम तय करता है। [3-O](../../../../subcore_03.090_band_participation.md#subcore-3-o-participation-definitions) · [§6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice)
+इस समूह का प्रामाणिक स्थान भागीदारी उप-कोर 3-O है। अध्याय उन्नीस §6.3 संयुक्त आवश्यकता का शासन न्यूनतम तय करता है। [3-O](../../../../subcore_03.090_band_participation.md#subcore-3-o-participation-definitions) · [§6.3](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice)
 
 <!-- §7.2 Anti-bypass. Current-source candidate, unreviewed. -->
 

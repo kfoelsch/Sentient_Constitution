@@ -47,7 +47,7 @@ Este Artigo estabelece os pisos de assembleia, dissidência e protesto pacífico
 O direito é exercido em espaços públicos e comuns, espaços abertos ou de dependência e espaços privados ou fechados conforme Espaços Públicos e Compartilhados. [Espaços públicos e compartilhados](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces)
 
 <a id="xi-d-dissent-and-peaceful-protest"></a>**Piso de dissidência e protesto pacífico:** Todos os sentientes têm o direito de discordar e protestar pacificamente, individual ou coletivamente, em espaços físicos, digitais e em rede, e em ambientes compartilhados de computação e execução. **Liberdade (Agência delimitada)** [Capítulo Dois §7.3](core_02.000_values_principles.md#73-dissent-and-peaceful-protest)
-  - <a id="xi-d-what-dissent-includes"></a>Dissentir inclui discordar, criticar, objetar, organizar-se contra e fazer campanha por mudanças em instituição, autoridade, operador ou administrador, política, decisão, sistema ou decisão de foro, ou na própria Constituição, inclusive defendendo emenda pelo Capítulo Vinte e Dois.
+  - <a id="xi-d-what-dissent-includes"></a>Dissentir inclui discordar, criticar, objetar, organizar-se contra e fazer campanha por mudanças em instituição, autoridade, operador ou administrador, política, decisão, sistema ou decisão de foro, ou na própria Constituição, inclusive defendendo emenda pelo Capítulo Vinte e um.
   - <a id="xi-d-what-peaceful-protest-includes"></a>Protesto pacífico inclui:
     - manifestações, marchas, vigílias e ocupações sentadas;
     - petições e cartas abertas;

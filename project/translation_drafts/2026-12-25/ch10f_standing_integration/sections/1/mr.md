@@ -1,6 +1,6 @@
 <!-- locale: mr -->
-<!-- source-file-sha256: 49f645030920b11f2b721a885aff1d23f1fb3adb6e56fcbc25ca1f2389e8038b -->
-<!-- canonical-section-sha256: 3db473e6600765c097db93deb06e23fcb8497587d12ad4c544cc5e9d9edb75c5 -->
+<!-- source-file-sha256: b0e50d974aad8a2dca24f0a82fd224d9bcecdc653fed7e81e84ce673043bfbe8 -->
+<!-- canonical-section-sha256: 2554df40a87f4e8a6eae4e04967353d200da97cecf724766ab9a3638e807e029 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -35,7 +35,7 @@
   - [प्रकरण तेरावे](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) मध्ये अंतिम स्थान परिणाम, पुनर्स्थापना व अंमलबजावणी आहेत.
 - पात्र ७–९ उल्लंघन अक्ष स्थान नोंद [प्रकरण चौदावे](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) कडे जाते, जे फक्त घटनाविरोधी गैरवर्तन नामनिर्देशन (ACMD) ठरवते.
   - प्रकरण [उपप्रकरण 14-A §3 नमुना उपयोग व निकष मार्गनिर्देशन](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity) मधील आक्रमण प्रकारासारखे असल्यास, सत्यापित स्थान नोंदीवरून संवेदनक्षम व्यक्तीला प्रवेश-नियंत्रित मार्गाबाहेर ठेवायचे का एवढाच निर्णय ही फाइल घेते. चौदावे प्रकरण ACMD ठरवते.
-- [सोळावे प्रकरण](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) मधील मंच या निर्णयांचे पर्यवेक्षण करतात. प्रक्रियेतील चूक किंवा महत्त्वाची नवी तथ्ये सत्यापित करणारा मंच स्थान नोंद बाजूला ठेवू शकतो किंवा तिचे अद्ययावतीकरण, दुरुस्ती वा प्रतिस्थापन मागू शकतो ([§3.5 बदल फक्त दहाव्या प्रकरणातून](#35-changes-come-only-through-chapter-ten)).
+- [पंधरावे प्रकरण](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) मधील मंच या निर्णयांचे पर्यवेक्षण करतात. प्रक्रियेतील चूक किंवा महत्त्वाची नवी तथ्ये सत्यापित करणारा मंच स्थान नोंद बाजूला ठेवू शकतो किंवा तिचे अद्ययावतीकरण, दुरुस्ती वा प्रतिस्थापन मागू शकतो ([§3.5 बदल फक्त दहाव्या प्रकरणातून](#35-changes-come-only-through-chapter-ten)).
 
 **व्याप्ती:** ही फाइल या क्रमाने काम करते आणि [§4.4 प्रक्रिया क्रम](#44-processing-order) पूर्ण क्रम ठरवतो:
 

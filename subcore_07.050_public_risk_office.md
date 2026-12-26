@@ -39,7 +39,7 @@ Subcore 7-E is the constitutional owner of the **Public Risk Register**, **publi
 **Role:** Where it sits:
 
 - [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) states how every actor engages risk. Each actor still assesses its own risks, as [Subcore 9-E §3.4 Risks of New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#34-risks-of-new-material-authority) and its own governing text require. This office watches from outside and does not take over that duty.
-- [Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) keep the shared standards for measuring risk and decide technical questions. The office applies those standards and refers questions to those forums. It does not set standards or decide.
+- [Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) keep the shared standards for measuring risk and decide technical questions. The office applies those standards and refers questions to those forums. It does not set standards or decide.
 - Other offices work beside it, as [§7 Working with the Other Offices](#7-working-with-the-other-offices) sets out:
   - the Public Information Office ([Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office)) produces official statistics and measures constitutional results;
   - the Public Stewardship Office ([Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here)) keeps the Long-Term Risk Register;
@@ -67,7 +67,7 @@ Subcore 7-E is the constitutional owner of the **Public Risk Register**, **publi
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
 - **Openness and honesty:**
-  - every finding, warning, public reply, and scored track record follows the shared public-institution and Independent Body openness floors ([Subcore 20-A §3.2 Public Institutions: Open Basis, Public Reply, and Track Record](subcore_20.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record) and [Chapter Seven §6.3 Open Work and Corrections](core_07.000_independent_bodies.md#63-open-work-and-corrections));
+  - every finding, warning, public reply, and scored track record follows the shared public-institution and Independent Body openness floors ([Subcore 19-A §3.2 Public Institutions: Open Basis, Public Reply, and Track Record](subcore_19.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record) and [Chapter Seven §6.3 Open Work and Corrections](core_07.000_independent_bodies.md#63-open-work-and-corrections));
   - each risk assessment maps root causes and interdependent risk factors and compares candidate mitigation strategies — including the risks of restricting, delaying, or not acting; and
   - the office says just as plainly when a feared risk is small.
 - **Protection and limits:**
@@ -178,7 +178,7 @@ The office informs and refers; it holds no coercive or adjudicative power, and i
 - Read with:
   - [Subcore 7-D §5 The Confidence Ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder);
   - [Subcore 11-A §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances); and
-  - [Subcore 20-G Public Function Handover](subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover).
+  - [Subcore 19-G Public Function Handover](subcore_19.070_public_function_handover.md#subcore-19-g-public-function-handover).
 
 </details>
 
@@ -250,11 +250,11 @@ The office makes the risk finding on which a practice license or practice cleara
   - for each listed act and practice level, whether a lighter measure would protect those at risk: disclosure, registration, a protected title, a duty on the Operating Party that hosts or hires, or supervision of learners.
 - **How it is made:** the office applies the measurement standards the Technical Forum Domains keep and states its confidence as [§4.2 How It Assesses Risk](#42-how-it-assesses-risk) requires.
 - **Review:** each finding carries a review date within the practice review interval, no more than three years after it for a license and five years for a clearance. The office reviews it by then, and sooner when new evidence suggests the risk has changed or any sentient asks.
-- **Missed review:** a missed review never ends, lowers, or renews the requirement. The review is handed over under [Subcore 20-G Public Function Handover](subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover):
+- **Missed review:** a missed review never ends, lowers, or renews the requirement. The review is handed over under [Subcore 19-G Public Function Handover](subcore_19.070_public_function_handover.md#subcore-19-g-public-function-handover):
   - **Automatic:** when the office misses the review date, or sees that it will, the review moves at once down its published handover line, with no order needed: another Public Risk Office at the same adopter, the Public Backup Office, or a Public Risk Office at another adopter under a standing agreement.
   - **Cost and independence:** this office pays the receiver at the published rate, and the receiver takes no direction from this office or from whoever pays.
   - **Return:** new reviews return to this office once the cause of the miss has ended.
-  - **Chronic misses:** the Public Backup Office measures this office's handovers against a published tolerance. Where they are chronic, because they stay out of tolerance or a found cause is not fixed or keeps returning, an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) finds where the problem lies and orders it fixed, under [Subcore 20-G §10 Watching Handover Patterns](subcore_20.070_public_function_handover.md#10-watching-handover-patterns).
+  - **Chronic misses:** the Public Backup Office measures this office's handovers against a published tolerance. Where they are chronic, because they stay out of tolerance or a found cause is not fixed or keeps returning, an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) finds where the problem lies and orders it fixed, under [Subcore 19-G §10 Watching Handover Patterns](subcore_19.070_public_function_handover.md#10-watching-handover-patterns).
 
 <a id="44-where-its-information-comes-from"></a>
 #### 4.4 Where Its Information Comes From
@@ -281,7 +281,7 @@ Monitoring environmental stress, the combined load that [Article I-D](core_04.00
 - **What it publishes:**
   - **A yearly report:** an **Environmental Stress Report**, published every year, with the total, its trend, and the figures per unit of [§4.2 How It Assesses Risk](#42-how-it-assesses-risk)
   - **A finding on the limits:** whether each polity's limits exist, are being met, and are tight enough for the evidence
-  - **A finding on permit markets:** where a polity uses one under [Subcore 18-A §4.7 Environmental Permit Markets](subcore_18.010_taxation.md#47-environmental-permit-markets), where harm is concentrated, whether trading moves it toward particular places or communities, and whether the concentration charge is high enough to prevent that
+  - **A finding on permit markets:** where a polity uses one under [Subcore 17-A §4.7 Environmental Permit Markets](subcore_17.010_taxation.md#47-environmental-permit-markets), where harm is concentrated, whether trading moves it toward particular places or communities, and whether the concentration charge is high enough to prevent that
   - **An early warning:** a warning under [§5.2 Warnings and Naming](#52-warnings-and-naming) where the total is over a limit or heading there, or where a limit is missing or too loose
 - **How it works with others:**
   - **The Public Ecology Office:** [Subcore 7-Q Public Ecology Office](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office) measures the condition of ecosystems on the ground. This office uses those measurements, adds up the stress from all sources, and judges the risk. Neither directs the other
@@ -364,11 +364,11 @@ Information held or published by the office follows [Subcore 4-A §7 Data Classi
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - [Chapter Sixteen §4 Default Venue and Primary Stakes](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4); and
-  - [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (17.000 §3.2).
+  - [Chapter Fifteen §4 Default Venue and Primary Stakes](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4); and
+  - [Chapter Sixteen §3.2 Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (16.000 §3.2).
 - Read with:
   - [Subcore 9-E §3.4.2 When Silence Does Not Clear](subcore_09.050_new_material_authority_system_reopening.md#342-when-silence-does-not-clear); and
-  - [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5).
+  - [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5).
 
 </details>
 
@@ -382,14 +382,14 @@ The office refers a risk to the body whose duty it is to act on it.
 
 The office refers matters to forums in three situations:
 
-- **Technical questions:** to a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), to ask:
+- **Technical questions:** to a [Technical Forum Domain](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), to ask:
   - for a standard where none exists;
   - whether a method is verified for a kind of risk; or
   - once the office has made its risk finding, for the competence and the practice level that a practice license or practice clearance needs under [Article XIII-D](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*);
 - **New material authority:**
   - filing evidence under [Subcore 9-E §3.4.2 When Silence Does Not Clear](subcore_09.050_new_material_authority_system_reopening.md#342-when-silence-does-not-clear) that new material authority risks Irreversible Harm or catastrophic harm; and
   - before an Institution begins operations, putting evidence about its risks to the forum, or referring the Institution to it, under [Subcore 9-E §3.5 Readiness Before an Institution Begins Operations](subcore_09.050_new_material_authority_system_reopening.md#35-readiness-before-an-institution-begins-operations);
-- **Other matters:** to the forum family that [Chapter Sixteen §4 Default Venue and Primary Stakes](core_16.000_forum.md#4-default-venue-and-primary-stakes) assigns, where a risk raises a question that forum may decide.
+- **Other matters:** to the forum family that [Chapter Fifteen §4 Default Venue and Primary Stakes](core_15.000_forum.md#4-default-venue-and-primary-stakes) assigns, where a risk raises a question that forum may decide.
 
 #### 6.2 Referrals to Other Bodies
 
@@ -405,7 +405,7 @@ A referral sends the office's finding and evidence to the receiving body on thes
 
 - **Non-binding:** it does not bind the receiving body's decision;
 - **Not itself a filing:** it is not itself a filing against anyone unless the receiving body's own rules make it one;
-- **Published response:** the receiving body publishes, with reasons, whether and how it takes the matter up — on the timeliness rules of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) where it is a forum; and
+- **Published response:** the receiving body publishes, with reasons, whether and how it takes the matter up — on the timeliness rules of [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) where it is a forum; and
 - **Register trail:** the office publishes each referral and its outcome in the Public Risk Register.
 
 <a id="7-working-with-the-other-offices"></a>
@@ -471,7 +471,7 @@ These four offices handle standards gaps, recurring root causes, audit verificat
   - [Chapter Seven §6.3 Open Work and Corrections](core_07.000_independent_bodies.md#63-open-work-and-corrections) (7.000 §6.3);
   - [Chapter Seven §6.4 Audit and Challenge](core_07.000_independent_bodies.md#64-audit-and-challenge) (7.000 §6.4); and
   - [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies) (7.000 §3.8).
-- Read with: [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+- Read with: [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 </details>
 
@@ -483,7 +483,7 @@ These apply in full:
 
 - [Chapter Seven §6.3 Open Work and Corrections](core_07.000_independent_bodies.md#63-open-work-and-corrections) and [Chapter Seven §6.4 Audit and Challenge](core_07.000_independent_bodies.md#64-audit-and-challenge);
 - [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
-- the yearly report of [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+- the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
 
