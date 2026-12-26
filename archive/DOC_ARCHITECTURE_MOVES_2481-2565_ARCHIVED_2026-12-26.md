@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2564
+# Archived doc_architecture move history: moves 2481–2565
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -155,3 +155,5 @@ Dated records, archives, and translations keep their wording.
 **Two thousand five hundred and sixty-third move (Public Safety Office counts combined causes and shared exposures, custodian, asked in session, 2026-12-26).** Wider scope for [Subcore 7-F](../subcore_07.060_public_safety_office.md#43-combined-causes-and-shared-exposures). New §4.3 covers harm from several causes at once (such as intoxication with equipment), shared exposures (second-hand smoke, wildfire smoke, and indoor air and ventilation hazards), and slow harm with no single incident. Each safety record lists every known or suspected factor, harm with several causes is counted once in the overall total, and listing a factor is not a finding of fault. Matching edits: §1 *Fields*, §4.4 (exposures collected), §4.5 (the reports that public bodies and Class C or higher bodies make include §4.3), §4.6, §5, §7 (combinations shown), and §8.2. The former §§4.3 to 4.5 are now §§4.4 to 4.6, and §7 is split into §§7.1 and 7.2 (layout only).
 
 **Two thousand five hundred and sixty-fourth move (Name combined causes and shared exposures in Subcore 7-F §1, custodian, asked in session, 2026-12-26, wording and layout only).** The *Fields* entry in §1 of [Subcore 7-F](../subcore_07.060_public_safety_office.md#1-purpose-role-and-scope) is now a list of three kinds of coverage, and the third names combined causes and shared exposures with examples. It summarizes §4.3 and changes no scope.
+
+**Two thousand five hundred and sixty-fifth move (Clarify the statistics limit in Subcore 7-F §1, custodian, asked in session, 2026-12-26, wording only).** *Out of scope* in §1 of [Subcore 7-F](../subcore_07.060_public_safety_office.md#1-purpose-role-and-scope) said the office does not "produce the general official statistics". It now says that official statistics on subjects other than safety, such as the census, and the measurement of how well the principles work belong to the Public Information Office, that technical standards belong to the Public Standards Office, and that safety statistics are this office's own work. No change of scope.

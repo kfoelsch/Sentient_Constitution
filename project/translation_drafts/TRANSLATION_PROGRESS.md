@@ -1,5 +1,11 @@
 # Translation progress
 
+For a current overview, see the generated [translation status report](TRANSLATION_STATUS.md).
+Run `make translation-status-report` for the terminal summary or
+`make translation-status-update` to refresh the report. Use
+`make translation-status-report TRANSLATION_ARGS="--chapter 18 --details"`
+for a chapter’s source files. This ledger retains the history and evidence.
+
 The numbered move log in [doc_architecture.md](../../doc_architecture.md)
 records decisions and commits. This ledger records source-file passes, their
 evidence and remaining work. Drafts retain source hashes and locale labels.
