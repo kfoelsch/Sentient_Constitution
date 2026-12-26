@@ -4,8 +4,8 @@ Generated from current English sources and recorded draft coverage. Refresh with
 
 ## At a glance
 
-- Source files: 128 · Complete 21 · Partial 25 · Recheck 0 · No tracked draft 82
-- Current complete draft units: 15808/50882 (31.1%; heading × language); partial 19, stale 1387, invalid 0, missing 33668, other/duplicate 0
+- Source files: 128 · Complete 22 · Partial 25 · Recheck 0 · No tracked draft 81
+- Current complete draft units: 15922/50882 (31.3%; heading × language); partial 19, stale 1387, invalid 0, missing 33554, other/duplicate 0
 - Files with source or draft reconciliation flags: 21
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -39,7 +39,7 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 17 · Chapter Seventeen: Forum Families, Escalation, Timely Resolution, And Support | 5 | 2 | 3 | 0 | 0 | 1311/1539 | 3 |
 | 18 · Chapter Eighteen: Assemblies | 2 | 2 | 0 | 0 | 0 | 1007/1007 | 0 |
 | 19 · Chapter Nineteen: Enforcement | 8 | 1 | 1 | 0 | 6 | 361/2717 | 0 |
-| 20 · Chapter Twenty: Constitutional Contract, Legitimacy, Authorization, And Stewardship | 8 | 1 | 0 | 0 | 7 | 627/1786 | 0 |
+| 20 · Chapter Twenty: Constitutional Contract, Legitimacy, Authorization, And Stewardship | 8 | 2 | 0 | 0 | 6 | 741/1786 | 0 |
 | 21 · Chapter Twenty-One: Non-Regression And Substantive Amendment Validity | 2 | 0 | 0 | 0 | 2 | 0/323 | 0 |
 | 22 · Chapter Twenty-Two: Amendment, Ratification, And Procedural Validity | 1 | 0 | 0 | 0 | 1 | 0/646 | 0 |
 | 23 · Chapter Twenty-Three: Expansion, Supremacy, And External Legal Orders | 1 | 0 | 0 | 0 | 1 | 0/285 | 0 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 832 | 1 | 73 | 1772 | 0 |
-| Bengali (bn) | 832 | 1 | 73 | 1772 | 0 |
-| Spanish (es) | 832 | 1 | 73 | 1772 | 0 |
-| Persian (fa) | 832 | 1 | 73 | 1772 | 0 |
-| French (fr) | 832 | 1 | 73 | 1772 | 0 |
-| Hindi (hi) | 832 | 1 | 73 | 1772 | 0 |
-| Indonesian (id) | 832 | 1 | 73 | 1772 | 0 |
-| Japanese (ja) | 832 | 1 | 73 | 1772 | 0 |
-| Korean (ko) | 832 | 1 | 73 | 1772 | 0 |
-| Marathi (mr) | 832 | 1 | 73 | 1772 | 0 |
-| Portuguese (pt) | 832 | 1 | 73 | 1772 | 0 |
-| Russian (ru) | 832 | 1 | 73 | 1772 | 0 |
-| Tamil (ta) | 832 | 1 | 73 | 1772 | 0 |
-| Telugu (te) | 832 | 1 | 73 | 1772 | 0 |
-| Thai (th) | 832 | 1 | 73 | 1772 | 0 |
-| Turkish (tr) | 832 | 1 | 73 | 1772 | 0 |
-| Urdu (ur) | 832 | 1 | 73 | 1772 | 0 |
-| Vietnamese (vi) | 832 | 1 | 73 | 1772 | 0 |
-| Chinese (zh) | 832 | 1 | 73 | 1772 | 0 |
+| Arabic (ar) | 838 | 1 | 73 | 1766 | 0 |
+| Bengali (bn) | 838 | 1 | 73 | 1766 | 0 |
+| Spanish (es) | 838 | 1 | 73 | 1766 | 0 |
+| Persian (fa) | 838 | 1 | 73 | 1766 | 0 |
+| French (fr) | 838 | 1 | 73 | 1766 | 0 |
+| Hindi (hi) | 838 | 1 | 73 | 1766 | 0 |
+| Indonesian (id) | 838 | 1 | 73 | 1766 | 0 |
+| Japanese (ja) | 838 | 1 | 73 | 1766 | 0 |
+| Korean (ko) | 838 | 1 | 73 | 1766 | 0 |
+| Marathi (mr) | 838 | 1 | 73 | 1766 | 0 |
+| Portuguese (pt) | 838 | 1 | 73 | 1766 | 0 |
+| Russian (ru) | 838 | 1 | 73 | 1766 | 0 |
+| Tamil (ta) | 838 | 1 | 73 | 1766 | 0 |
+| Telugu (te) | 838 | 1 | 73 | 1766 | 0 |
+| Thai (th) | 838 | 1 | 73 | 1766 | 0 |
+| Turkish (tr) | 838 | 1 | 73 | 1766 | 0 |
+| Urdu (ur) | 838 | 1 | 73 | 1766 | 0 |
+| Vietnamese (vi) | 838 | 1 | 73 | 1766 | 0 |
+| Chinese (zh) | 838 | 1 | 73 | 1766 | 0 |
 
 ## Published translations and review
 
@@ -334,7 +334,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
 | [CHAPTER TWENTY: CONSTITUTIONAL CONTRACT, LEGITIMACY, AUTHORIZATION, AND STEWARDSHIP](../../core_20.000_governance.md) | complete | 627/627 | [coverage](2026-12-26/ch20_governance/coverage.json) |
-| [SUBCORE 20-A: GOVERNANCE DISCLOSURE](../../subcore_20.010_governance_disclosure.md) | untracked | 0/114 | — |
+| [SUBCORE 20-A: GOVERNANCE DISCLOSURE](../../subcore_20.010_governance_disclosure.md) | complete | 114/114 | [coverage](2026-12-26/ch20a_governance_disclosure/coverage.json) |
 | [SUBCORE 20-B: SELECTION FUNDING](../../subcore_20.020_selection_funding.md) | untracked | 0/171 | — |
 | [SUBCORE 20-C: VOTING ENTITLEMENT](../../subcore_20.030_voting_entitlement.md) | untracked | 0/209 | — |
 | [SUBCORE 20-D: SORTITION INTEGRITY](../../subcore_20.040_sortition_integrity.md) | untracked | 0/133 | — |

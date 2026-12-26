@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2583
+# Archived doc_architecture move history: moves 2481–2584
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -212,3 +212,12 @@ Committed.
 **Two thousand five hundred and eighty-second move (Draft Chapter Seventeen forum families, escalation, timely resolution, and support, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 5.2, 5.3, 5.4 of [Chapter Seventeen forum families, escalation, timely resolution, and support](../project/translation_drafts/2026-12-26/ch17_forum_families_escalation_timeliness_support/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand five hundred and eighty-third move (Draft Chapter Seventeen forum families, escalation, timely resolution, and support, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 6, 6.1, 6.2 of [Chapter Seventeen forum families, escalation, timely resolution, and support](../project/translation_drafts/2026-12-26/ch17_forum_families_escalation_timeliness_support/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and eighty-fourth move (Lower bar for dissolving an institution with a proven pattern of abuse, custodian, asked in session, 2026-12-26, changes meaning).** The custodian approved high scrutiny for an institution's own repeated pattern and asked for a lower bar for dissolution in that case.
+
+- **[Subcore 12-C §3 Opening a Consequence Matter](../subcore_12.030_consequence_orders_dissolution.md#3-opening-a-consequence-matter):** new item 9 opens a matter on a final violation finding of a pattern of abuse or repeated targeted attacks attributable to the Chartered Party.
+- **[Subcore 12-C §9.2 A Lower Bar Where Abuse Is Proven](../subcore_12.030_consequence_orders_dissolution.md#92-a-lower-bar-where-abuse-is-proven):** new; §9 is now in four subsections. The lighter rungs count as having failed where the abuse outlasts one correction order, or where the leaders directed it, hid it, or punished those who reported it. Notice, hearing, two keys, and continuity transfer are unchanged. A body this Constitution requires is rebuilt under an independent successor instead.
+- **Link:** Subcore 19-D §5.2.3 points to the lower bar.
+- **Clearer counting:** at the custodian's request, Subcore 7-F §4.2 lists patterns of abuse and targeted attacks as two entries that each say what is counted.
+
+Committed.

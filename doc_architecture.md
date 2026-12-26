@@ -1754,16 +1754,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2511:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md) (base commit `38bc5a907`). Entries retain their original wording.
 
-**Historical moves 2481–2583:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2583_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2583_ARCHIVED_2026-12-26.md) (base commit `ad565411b`). Entries retain their original wording.
-
-**Two thousand five hundred and eighty-fourth move (Lower bar for dissolving an institution with a proven pattern of abuse, custodian, asked in session, 2026-12-26, changes meaning).** The custodian approved high scrutiny for an institution's own repeated pattern and asked for a lower bar for dissolution in that case.
-
-- **[Subcore 12-C §3 Opening a Consequence Matter](subcore_12.030_consequence_orders_dissolution.md#3-opening-a-consequence-matter):** new item 9 opens a matter on a final violation finding of a pattern of abuse or repeated targeted attacks attributable to the Chartered Party.
-- **[Subcore 12-C §9.2 A Lower Bar Where Abuse Is Proven](subcore_12.030_consequence_orders_dissolution.md#92-a-lower-bar-where-abuse-is-proven):** new; §9 is now in four subsections. The lighter rungs count as having failed where the abuse outlasts one correction order, or where the leaders directed it, hid it, or punished those who reported it. Notice, hearing, two keys, and continuity transfer are unchanged. A body this Constitution requires is rebuilt under an independent successor instead.
-- **Link:** Subcore 19-D §5.2.3 points to the lower bar.
-- **Clearer counting:** at the custodian's request, Subcore 7-F §4.2 lists patterns of abuse and targeted attacks as two entries that each say what is counted.
-
-Committed.
+**Historical moves 2481–2584:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2584_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2584_ARCHIVED_2026-12-26.md) (base commit `768837283`). Entries retain their original wording.
 
 **Two thousand five hundred and eighty-fifth move (Exposure, weather, and disasters in the Public Safety Office, custodian, asked in session, 2026-12-26, changes meaning).** The custodian asked that the entry on excess deaths in emergencies also cover exposure, weather, and natural and sentient-made disasters. [Subcore 7-F §4.2 Harm Whatever the Cause](subcore_07.060_public_safety_office.md#42-harm-whatever-the-cause) now names each. Deaths from cold and exposure among sentients without shelter moved into it from the entry above, and are shown separately. Committed.
 
@@ -1870,5 +1861,7 @@ Committed.
 **Two thousand six hundred and thirty-second move (Create the Public Labor Office, Subcore 7-AG, custodian, asked in session, 2026-12-26, changes meaning).** Created [Subcore 7-AG Public Labor Office](subcore_07.330_public_labor_office.md#subcore-7-ag-public-labor-office) to investigate labor-standards compliance across private and public employers under Articles III-C, III-E, VI-C, VI-D, and XII-B: risk-weighted and random-draw payroll and scheduling audits, worker-status verification, forced-labor and retaliation escalation, neutral secret-ballot workplace-association elections, and forum referrals for back pay and remedies without imposing unilateral fines. Registered Subcore 7-AG in Chapter Seven, Subcore 7-AF, README, `tools/architecture/chapter_numbers.json`, `tools/footer_audit.py`, and `tools/owner_line_audit.py`, and updated Prev/Next footers on Subcore 7-AF and Chapter Eight. Committed.
 
 **Two thousand six hundred and thirty-third move (Draft Chapter Twenty governance, custodian, asked in session, 2026-12-26).** Drafted all 33 headings of the current English core in 19 languages. Recorded source and draft hashes in the translation tracker. The drafts remain unreviewed and unpublished. Committed.
+
+**Two thousand six hundred and thirty-fourth move (Draft Subcore 20-A governance disclosure, custodian, asked in session, 2026-12-26).** Drafted all six headings of the current English subcore in 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
 
 **Next file:** [README.md](README.md)
