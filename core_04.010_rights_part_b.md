@@ -795,7 +795,7 @@ This Article is a boundary on every power in this Constitution. A rule that lets
 
 **When a search or seizure is allowed:**
 
-- **Three search grounds only:** it is unreasonable, and barred, unless it rests on one of these or is one of the two limited safety searches below:
+- **Only for one of three reasons:** no one may search or take anything unless one of these three reasons applies. The only exceptions are the two limited safety searches described below:
   - **Consent:** the sentient freely gives informed [Consent](definitions/agency_consent_expression.md#defp-s12-consent), and may limit or withdraw it at any time. Consent is not free when it is the price of housing, work, care, or another essential. One resident's consent does not open another resident's private space or belongings.
   - **A forum's approval in advance:** an independent forum approves it on the terms below.
   - **Immediate danger:** a sentient faces death or serious injury unless someone acts before a forum could. The search or seizure goes no further than ending the danger. Independent review begins inside the Tier A [prompt-review window](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review), which is 24 hours. The risk of losing evidence is not by itself immediate danger.
@@ -808,7 +808,7 @@ This Article is a boundary on every power in this Constitution. A rule that lets
 
 **Entry to protect or maintain property:**
 
-Entry for upkeep is not a search, and it needs none of the three search grounds. It is allowed only on the terms here and in the next group:
+Entry for upkeep is not a search, and it needs none of the three reasons above. It is allowed only on the terms here and in the next group:
 
 - **Who and why:** those responsible for the upkeep of a place, its utilities, or a neighboring place may enter, or send a qualified worker, to prevent or repair damage or to keep the place safe and livable. For a digital sentient, this covers upkeep of the system that hosts its private operating environment.
 - **Urgent damage:** they may enter at once where damage is happening or about to happen and waiting to reach the resident would make it worse.
@@ -844,7 +844,7 @@ Upkeep may not be used for [Harassment and Bullying](definitions/harm_and_propor
 - **What is taken:**
   - **Limited and listed:** only what the approval names or the danger requires is taken. The sentient gets a written list at once and may challenge the taking before a forum. Private information outside the approval is not read, copied, or kept.
   - **Returned:** everything is given back when the reason ends. The one exception is a means of harm that [Subcore 19-B §3.3 Seizure, Third Parties, and Return](subcore_19.020_special_enforcement_procedure.md#33-seizure-third-parties-and-return) never returns to the sentient who used it.
-- **Recorded:** the search ground, scope, and result go into a [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record).
+- **Recorded:** the reason for the search, what it covered, and its result go into a [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record).
 
 **Refusal and remedy:**
 
@@ -861,9 +861,9 @@ Upkeep may not be used for [Harassment and Bullying](definitions/harm_and_propor
 **How this Article fits with other rules:**
 
 - **Taking to carry out a binding order:** freezing or seizing money and assets to repair harm also follows [Subcore 19-A §4 Money, Assets, and Seizure](subcore_19.010_special_enforcement.md#4-money-assets-and-seizure), including the protected minimum. The binding order is the forum's approval for the assets it names. It does not approve entry to a home unless it says so.
-- **Required disclosures:** giving a fact or filing that **Article XVIII-D** (*Duties to Give Facts*) requires is not a search. An order to hand over a sentient's private papers, messages, or devices is, and needs one of the three search grounds.
+- **Required disclosures:** giving a fact or filing that **Article XVIII-D** (*Duties to Give Facts*) requires is not a search. An order to hand over a sentient's private papers, messages, or devices is, and needs one of the three reasons for a search.
 - **Holding a sentient:** detention is not a seizure under this Article. It must meet **Article XXIX-B** (*Restriction Floors*).
-- **No emergency suspends it:** an emergency declaration adds no search ground to the three above, and does not widen entry for upkeep.
+- **No emergency suspends it:** an emergency declaration adds no new reason to the three above, and does not widen entry for upkeep.
 
 ### Article VIII: Family, Care, and Developing Sentients
 

@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2565
+# Archived doc_architecture move history: moves 2481–2566
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -157,3 +157,10 @@ Dated records, archives, and translations keep their wording.
 **Two thousand five hundred and sixty-fourth move (Name combined causes and shared exposures in Subcore 7-F §1, custodian, asked in session, 2026-12-26, wording and layout only).** The *Fields* entry in §1 of [Subcore 7-F](../subcore_07.060_public_safety_office.md#1-purpose-role-and-scope) is now a list of three kinds of coverage, and the third names combined causes and shared exposures with examples. It summarizes §4.3 and changes no scope.
 
 **Two thousand five hundred and sixty-fifth move (Clarify the statistics limit in Subcore 7-F §1, custodian, asked in session, 2026-12-26, wording only).** *Out of scope* in §1 of [Subcore 7-F](../subcore_07.060_public_safety_office.md#1-purpose-role-and-scope) said the office does not "produce the general official statistics". It now says that official statistics on subjects other than safety, such as the census, and the measurement of how well the principles work belong to the Public Information Office, that technical standards belong to the Public Standards Office, and that safety statistics are this office's own work. No change of scope.
+
+**Two thousand five hundred and sixty-sixth move (The Public Safety Office inspects for safety and may stop an immediate danger, custodian, chosen in session, 2026-12-26).** No office did routine safety inspections, and Subcore 7-F barred this one from them. The custodian chose inspection with a brief power to stop danger, and asked that the Public Risk Office work with it on schedules and random sampling. New authority in [Subcore 7-AA Public Inspection Office](../subcore_07.270_public_inspection_office.md#subcore-7-aa-public-inspection-office):
+- **Inspection division:** it has its own staff and head, kept apart from those who count, and the Public Audit Office verifies its figures.
+- **Inspection program:** the Public Safety and Public Risk Offices prepare it together each year, by risk and by random sample. The Public Safety Office decides. The Public Risk Office directs no inspection (Subcore 7-E §7.1).
+- **Entry limits:** homes need consent, a forum's order, or a life in immediate danger. Inspectors use no force, and never inspect a sentient's body or mind.
+- **Danger stop (new restriction power):** only for a danger that could kill or cause serious injury before a forum could act, and only the dangerous machine, area, activity, or product. A forum starts review within 24 hours, and the stop ends within three days unless the forum continues it. These are the existing Tier A Emergency-setting clocks of Subcore 17-B §3.
+- **Matching edits:** Chapter Two §4.1 and Chapter Seven §7.3 describe the new role; Article III-D's Trace, Subcore 7-L §7, and Subcore 7-S §1 follow it; scenario RS-CH2-RISK-010 is updated. In 7-F, §§1, 2, 3, 5, and the later sections follow the new role, and the former §§8 to 10 are now §§9 to 11 (Subcore 7-J's cite is updated).

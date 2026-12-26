@@ -136,7 +136,7 @@ Any sentient who believes they face domestic violence or coercive control has th
 
 - **Help on request:** the DEO must respond immediately. It cannot require corroboration, a formal complaint, an investigation, or a binding order. Help remains available while an investigation is pending.
 - **Choice:** the sentient may accept, decline, or stop any part of the assistance. They need not agree to mediation, confront anyone, or participate in an investigation to receive help.
-- **Limits:** the request creates no presumption of wrongdoing. Voluntary assistance requires no Enforcement Record. The request alone authorizes no entry without permission, seizure, force, or restriction on another sentient. Where someone in the home is about to be killed or badly hurt, the *Immediate danger* search ground in [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*) allows entry at once.
+- **Limits:** the request creates no presumption of wrongdoing. Voluntary assistance requires no Enforcement Record. The request alone authorizes no entry without permission, seizure, force, or restriction on another sentient. Where someone in the home is about to be killed or badly hurt, the *Immediate danger* reason in [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*) allows entry at once.
 
 #### 4.2 Protective Escort and Safe Relocation
 
