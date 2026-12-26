@@ -407,7 +407,7 @@ A safety record that identifies a sentient is released only on these terms, and 
 <a id="64-sharing-with-enforcement-offices"></a>
 #### 6.4 Sharing with Enforcement Offices
 
-This office and the enforcement offices of [§9.6 Enforcement Offices](#96-enforcement-offices) give each other what helps prevent harm, on these terms:
+This office and the enforcement offices of [§9.4 Enforcement Offices](#94-enforcement-offices) give each other what helps prevent harm, on these terms:
 
 - **What passes, both ways:**
   - **From the enforcement offices:** on the published schedule of [§4.5 Where Its Data Comes From](#45-where-its-data-comes-from), totals on the violence, abuse, injuries, deaths, and near misses they meet, with the factors involved. They also send totals on their own uses of force, and on harm to their staff, to those they act on, and to bystanders.
@@ -493,16 +493,17 @@ Safety inspections and danger stops belong to [Subcore 7-AA Public Inspection Of
 
 The default for every public institution in [Subcore 4-B §5.5 Sharing between Public Institutions](subcore_04.020_data_governance_and_control.md#55-sharing-between-public-institutions) applies: other bodies may use its published statistics, and neither side passes the other identifiable data unless this Subcore says otherwise.
 
-<a id="91-risk-and-information-offices"></a>
-#### 9.1 Risk and Information Offices
+<a id="91-risk-information-and-remedy-offices"></a>
+#### 9.1 Risk, Information, and Remedy Offices
 
-These two offices rely on the numbers this office publishes:
+These three offices rely on the numbers this office publishes:
 
 - **The Public Risk Office:**
   - The Public Safety Office gives the Public Risk Office the data it needs for findings and reviews. It sends totals unless [§6 Protecting and Sharing Safety Data](#6-protecting-and-sharing-safety-data) allows more.
   - If new data suggests that a risk covered by a practice license or practice clearance has changed, the Public Safety Office sends it to the Public Risk Office at once. This allows early reopening under [Subcore 11-A §4.5 Reviewed regularly](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances).
   - The Public Risk Office's past warnings may be scored against the Public Safety Office's outcome data.
 - **The Public Information Office:** it uses this office's published safety statistics in its own work.
+- **The Public Remedy and Restoration Office:** [Subcore 7-L Public Remedy and Restoration Office](subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) may use them too, such as to see whether a kind of harm recurs.
 
 <a id="92-health-housing-and-exceptional-powers-review-offices"></a>
 <a id="92-health-and-exceptional-powers-review-offices"></a>
@@ -516,35 +517,13 @@ These three offices look at some of the same deaths and harm, each for its own p
 - **The Public Housing Office:** this office gives [Subcore 7-Z Public Housing Office](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office) totals on harm and hazards in homes. That office arranges treatment of a whole building or area. Who pays follows [Subcore 7-Z §6.4 Who Pays](subcore_07.260_public_housing_office.md#64-who-pays).
 - **The Exceptional Powers Review Office:** the Public Safety Office counts deaths in custody and uses of force. [Subcore 7-W Exceptional Powers Review Office](subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office) reviews and investigates them. This office does not investigate a case.
 
-<a id="93-root-cause-standards-and-remedy-offices"></a>
-#### 9.3 Root-Cause, Standards, and Remedy Offices
-
-These three offices use safety data to learn from harm and prevent it:
-
-- **The Public Root-Cause Evaluation Office:** this office gives [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office) the incident and near-miss data its analyses need, in totals, and receives the causes it finds that bear on safety statistics.
-- **The Public Standards Office:** this office gives [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office) incident and failure trends, so that it can update its standards.
-- **The Public Remedy and Restoration Office:** [Subcore 7-L Public Remedy and Restoration Office](subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) may use this office's published safety statistics, such as whether a kind of harm recurs.
-
-<a id="94-research-requests"></a>
-#### 9.4 Research Requests
-
-Where its data show deaths or serious harm that may be preventable, including clusters that may have environmental triggers such as polluted air or water, toxic substances, heat, or noise, the office may publish a **research request**, on these terms:
-
-- **What it holds:** the pattern, the data behind it in totals, why the deaths or harm may be preventable, and the questions research would need to answer;
-- **Where it goes:**
-  - to the Public Risk Office;
-  - to the Public Research Evaluation Office ([Subcore 7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office)), where published claims about the cause need evaluation or replication; and
-  - to the adopter's public research funders, including the basic-research share of the Stewardship Fund under [Subcore 7-C §10 Basic Research](subcore_07.030_public_stewardship_office.md#10-basic-research) where the question is basic;
-- **Answered in public:** each body that receives a request weighs it under its published priority rules and publishes whether it will act and why; and
-- **Data for the research:** researchers on a funded study may receive this office's data in totals that identify no sentient.
-
-<a id="95-forums-and-certifiers"></a>
-#### 9.5 Forums and Certifiers
+<a id="93-forums-and-certifiers"></a>
+#### 9.3 Forums and Certifiers
 
 Where its safety records show a pattern, this office refers it, in totals, to a forum or to the body that certifies the system or Institution. A forum may receive a named safety record only under [§6.3 When a Safety Record Identifies a Sentient](#63-when-a-safety-record-identifies-a-sentient). A certifier receives totals only.
 
-<a id="96-enforcement-offices"></a>
-#### 9.6 Enforcement Offices
+<a id="94-enforcement-offices"></a>
+#### 9.4 Enforcement Offices
 
 These are the Special Enforcement Office of [Subcore 19-A §3.4](subcore_19.010_special_enforcement.md#34-special-enforcement-office) and the Domestic Enforcement Office of [Subcore 19-C §5.1](subcore_19.030_domestic_violence_and_coercive_control.md#51-domestic-enforcement-office):
 
@@ -591,7 +570,7 @@ For this office:
 
 <br>
 
-*In plain terms: the office that counts what goes wrong everywhere also counts what goes wrong in its own handling of reports.*
+*In plain terms: the office that counts what goes wrong everywhere also counts what goes wrong in its own handling of reports. When its charts show harm rising, it tells the offices that can find the cause and fix it, and asks for research where no one knows why.*
 
 The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
 
@@ -632,6 +611,28 @@ The office also charts, under [Subcore 2-A — Process Monitoring and Statistica
 - **The comparison:** it compares harm over time at inspected and uninspected places. The random sample of [Subcore 7-AA §4.2 Planned Inspections](subcore_07.270_public_inspection_office.md#42-planned-inspections) makes the comparison fair, because the riskiest places are inspected most.
 - **Published:** it publishes the charts with their uncertainty. The Public Inspection Office may answer them and may not change them.
 - **A signal:** a rise in harm, or no improvement, goes to both offices and to the Public Risk Office automatically. It is a reason to find the cause and improve the program, and blames no inspector.
+
+<a id="115-where-a-signal-goes"></a>
+#### 11.5 Where a Signal Goes
+
+When the office's charts show harm rising, or not falling as expected, the signal goes automatically, in totals, to the offices that can act on it:
+
+- **To judge the risk:** the Public Risk Office, under [§9.1 Risk, Information, and Remedy Offices](#91-risk-information-and-remedy-offices).
+- **To find the cause:** [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office), with the incident and near-miss data its analyses need. It sends back the causes it finds that bear on safety statistics.
+- **To update a standard:** [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office), with incident and failure trends.
+
+<a id="116-research-requests"></a>
+#### 11.6 Research Requests
+
+Where its data show deaths or serious harm that may be preventable, including clusters that may have environmental triggers such as polluted air or water, toxic substances, heat, or noise, the office may publish a **research request**, on these terms:
+
+- **What it holds:** the pattern, the data behind it in totals, why the deaths or harm may be preventable, and the questions research would need to answer;
+- **Where it goes:**
+  - to the Public Risk Office;
+  - to the Public Research Evaluation Office ([Subcore 7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office)), where published claims about the cause need evaluation or replication; and
+  - to the adopter's public research funders, including the basic-research share of the Stewardship Fund under [Subcore 7-C §10 Basic Research](subcore_07.030_public_stewardship_office.md#10-basic-research) where the question is basic;
+- **Answered in public:** each body that receives a request weighs it under its published priority rules and publishes whether it will act and why; and
+- **Data for the research:** researchers on a funded study may receive this office's data in totals that identify no sentient.
 
 ---
 
