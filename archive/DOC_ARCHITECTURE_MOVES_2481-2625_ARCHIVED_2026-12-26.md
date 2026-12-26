@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2624
+# Archived doc_architecture move history: moves 2481–2625
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -309,3 +309,5 @@ Committed.
 **Two thousand six hundred and twenty-third move (Custodian sign-off renewed for Chapter Four, Parts A and B, custodian, asked in session, 2026-12-26, sign-off record only).** The custodian signed off on `core_04.000_rights_part_a.md` and `core_04.010_rights_part_b.md`. The renewed sign-off covers both whole files as of move 2621, including new Articles III-G, III-H, VII-G, and VII-H and the revised Article VII-F. Recorded in `tools/architecture/custodian_signoff.json`. Committed.
 
 **Two thousand six hundred and twenty-fourth move (Custodian sign-off renewed for Chapter Four, Part E, custodian, asked in session, 2026-12-26, sign-off record only).** The custodian signed off on `core_04.040_rights_part_e.md`. The renewed sign-off covers the whole file as of move 2616. Recorded in `tools/architecture/custodian_signoff.json`. Committed.
+
+**Two thousand six hundred and twenty-fifth move (Draft Chapter Nineteen enforcement, custodian, asked in session, 2026-12-26).** Drafted all 13 headings of the current English core in 19 languages with subagents. Verified source and draft hashes and link destinations, updated the translation ledger and status report, and left all drafts unreviewed and unpublished. Committed.
