@@ -30,6 +30,8 @@ Subcore 17-B stage targets and outer bounds is fully drafted in [Subcore 17-B st
 
 Subcore 17-C forum continuity is fully drafted in [Subcore 17-C forum continuity](2026-12-26/ch17c_forum_continuity/README.md).
 
+Subcore 17-D forum record retention and custody is fully drafted in [Subcore 17-D forum record retention and custody](2026-12-26/ch17d_forum_record_retention_custody/README.md).
+
 Subcore 16-B forum case seats and contest routing is fully drafted in [Subcore 16-B forum case seats and contest routing](2026-12-26/ch16b_forum_case_seats_contest_routing/README.md).
 
 Subcore 16-A forum intake and default venue is fully drafted in [Subcore 16-A forum intake and default venue](2026-12-26/ch16a_forum_intake_default_venue/README.md).

@@ -1754,9 +1754,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2511:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md) (base commit `38bc5a907`). Entries retain their original wording.
 
-**Historical moves 2481–2526:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2526_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2526_ARCHIVED_2026-12-26.md) (base commit `ac6e32b32`). Entries retain their original wording.
-
-**Two thousand five hundred and twenty-seventh move (Number the groups in Subcore 4-F §6, custodian, asked in session, 2026-12-25, layout only).** [Subcore 4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) now has numbered subsections: §6.1 *Gift Register*, §6.2 *Gift Threshold*, §6.3 *What Is Not a Gift*, §6.4 *Apparent-Conflict Clearance*, §6.5 *Funding-Change Log*, §6.6 *Filing with the Public Disclosure Office*, and §6.7 *When These Rules Are Violated*, each with a plain-terms line. The rules are unchanged. Committed.
+**Historical moves 2481–2527:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2527_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2527_ARCHIVED_2026-12-26.md) (base commit `1f656da9d`). Entries retain their original wording.
 
 **Two thousand five hundred and twenty-eighth move (Draft Chapter Thirteen final effect restoration and enforcement, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 3.2, 3.3, 3.4 of [Chapter Thirteen final effect restoration and enforcement](project/translation_drafts/2026-12-25/ch13_final_effect_restoration_enforcement/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Also corrected 6 untranslated link labels in Chapter Thirteen §2 and their draft hashes. Published translations and rules remain unchanged. Committed.
 
@@ -1886,5 +1884,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 - **Matching parts:** entries in [Chapter Seven §7.3 The Offices](core_07.000_independent_bodies.md#73-the-offices) and its chart; healthy-home standards in Subcore 7-S §5.3; pests and carbon dioxide buildup among the exposures Subcore 7-F §4.3.1 counts; working entries in Subcores 7-F, 7-P, 7-R, 7-S, and 7-Y; and a line in Article VII-F that whole-building treatment follows the same entry terms in each home.
 
 Committed.
+
+**Two thousand five hundred and seventy-seventh move (Draft Subcore 17-D forum record retention and custody, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings chapter, 1, 2, 3, 4, 5 of [Subcore 17-D forum record retention and custody](project/translation_drafts/2026-12-26/ch17d_forum_record_retention_custody/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Next file:** [README.md](README.md)
