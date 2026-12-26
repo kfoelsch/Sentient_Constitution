@@ -242,7 +242,7 @@ This file is the constitutional owner of definitions on **inter-adopter relation
   - [Gatekeeper Check](inter_adopter_relations.md#defc-s112-gatekeeper-check),
   - [Forum Authority Assignment](inter_adopter_relations.md#defc-s111-forum-authority-assignment),
   - [Inter-Adopter Standard](inter_adopter_relations.md#defc-s113-inter-adopter-standard), and
-  - [Heightened Scrutiny](materiality_and_scrutiny.md#defo-i6-heightened-scrutiny).
+  - [High Scrutiny](materiality_and_scrutiny.md#defo-i6-high-scrutiny).
 - Distinguish: a level of trust is not [Trust and Trustworthiness](stewardship_and_trust.md#defc4-trust-and-trustworthiness) in the general sense. It is a published setting between two adopters that decides who may ask and what kind of answer is given.
 
 </details>

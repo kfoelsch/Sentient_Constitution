@@ -1113,6 +1113,34 @@
       "ordinal_name": "7-Y"
     },
     {
+      "old_id": "Subcore 7-Z (new)",
+      "original_file": "subcore_07.260_public_housing_office.md",
+      "machine_id": "SUB-07260",
+      "display_id": "S7-Z",
+      "layer": "SUBCORE",
+      "core_home": "07",
+      "title": "7-Z",
+      "destination_file": "subcore_07.260_public_housing_office.md",
+      "status": "active",
+      "machine_number": "07260",
+      "layer_digit": "0",
+      "ordinal_name": "7-Z"
+    },
+    {
+      "old_id": "Subcore 7-AA (new)",
+      "original_file": "subcore_07.270_public_inspection_office.md",
+      "machine_id": "SUB-07270",
+      "display_id": "S7-AA",
+      "layer": "SUBCORE",
+      "core_home": "07",
+      "title": "7-AA",
+      "destination_file": "subcore_07.270_public_inspection_office.md",
+      "status": "active",
+      "machine_number": "07270",
+      "layer_digit": "0",
+      "ordinal_name": "7-AA"
+    },
+    {
       "old_id": "Subcore 8-B",
       "original_file": "core_08.000_system_alignment_certification_evaluation.md",
       "machine_id": "SUB-08020",

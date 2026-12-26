@@ -179,7 +179,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Hard Content | *(no plain-terms gloss in source)* | [Source](../../definitions/agency_consent_expression.md#defp43-hard-content) |
 | Harm | *(no plain-terms gloss in source)* | [Source](../../definitions/harm_and_proportionality.md#defa15-harm) |
 | Harm Minimization (Tradeoff Selection) | *(no plain-terms gloss in source)* | [Source](../../definitions/harm_and_proportionality.md#defa-i5-harm-minimization-tradeoff-selection) |
-| Heightened Scrutiny | *(no plain-terms gloss in source)* | [Source](../../definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) |
+| High Scrutiny | *(no plain-terms gloss in source)* | [Source](../../definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny) |
 | High-Impact and Systemic Harm Publication Constraint | *(no plain-terms gloss in source)* | [Source](../../definitions/truth_and_publication.md#defo23-high-impact-and-systemic-harm-publication-constraint) |
 | Identity Data Protection | *(no plain-terms gloss in source)* | [Source](../../definitions/privacy_and_information.md#defc21-identity-data-protection) |
 | Incentive Alignment | *(no plain-terms gloss in source)* | [Source](../../definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) |

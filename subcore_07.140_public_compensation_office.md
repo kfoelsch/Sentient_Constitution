@@ -49,7 +49,7 @@ Subcore 7-N is the constitutional owner of the **public pay schedule**, the **ou
   - holds deferred rewards until outcomes are known (§6 *Deferred Rewards*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies as an equal (§7 *Working with Other Bodies*); and
+  - works with other bodies (§7 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Who it covers:** every decision seat and staff role of a public institution, as [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover) defines public institution, including members of the Public Backup Office's reserve corps when they answer a call.
@@ -284,6 +284,8 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Formula results:** whether outcomes tied to pay move as the formula expected, charted over time.
 
 **Not a ranking:** these measures describe the office's processes. They never rank individual role holders, under [Subcore 2-A §7 Comparable Measures and Guardrails](subcore_02.010_process_monitoring_statistical_process_control.md#7-comparable-measures-and-guardrails).
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include how pay affects the quality of public work, and why a reward sometimes moves a measure without improving the result.
 
 **Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 

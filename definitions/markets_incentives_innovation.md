@@ -63,10 +63,10 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The adopter-set early-warning trigger for heightened review, intervention, or structural remedy before consolidation produces the impairments in [Chapter Two §11.3.1 Consolidation Risk (Pre-Lock-In Impairment)](../core_02.010_values_principles_continuity_aim.md#1131-consolidation-risk-pre-lock-in-impairment).
-      - **Duty to set and act:** Adopters must define domain-specific consolidation ceilings, following evidence about how the domain actually works, with distinct horizontal and vertical triggers where material. They must activate heightened review, intervention, or structural remedy when a ceiling is crossed or credibly approached.
+    - **Covers:** The adopter-set early-warning trigger for high scrutiny, intervention, or structural remedy before consolidation produces the impairments in [Chapter Two §11.3.1 Consolidation Risk (Pre-Lock-In Impairment)](../core_02.010_values_principles_continuity_aim.md#1131-consolidation-risk-pre-lock-in-impairment).
+      - **Duty to set and act:** Adopters must define domain-specific consolidation ceilings, following evidence about how the domain actually works, with distinct horizontal and vertical triggers where material. They must activate high scrutiny, intervention, or structural remedy when a ceiling is crossed or credibly approached.
       - **What a ceiling must account for:** dependency density, switching costs, lock-in, practical substitutes, and, where materially relevant, ecological burden concentration or control over environmental preconditions.
-      - **Presumption on crossing:** Crossing an adopted ceiling creates a rebuttable presumption of non-compliance and triggers heightened review.
+      - **Presumption on crossing:** Crossing an adopted ceiling creates a rebuttable presumption of non-compliance and triggers high scrutiny.
       - **Rebuttal:** The presumption may be rebutted only with clear, reviewable evidence that the consolidation is necessary, proportionate, and consistent with the evidence duties of [Subcore 3-C — Burden of Proof, Traceability, and Verification](../subcore_03.030_burden_traceability_verification.md); that any scale benefit traces to constitutional outcomes; and that the consolidation does not materially degrade contestability, Rights-Floor protections, labor mobility, fair bargaining, ecological integrity, interoperability, exit, or constitutional accountability. Where feasible, a rebuttal includes time bounds, periodic revalidation, and analysis of less-consolidating alternatives.
       - **Remedies:** Remedies for crossing a ceiling must be proportionate and may include merger limits, acquisition standstill, and structural separation, drawn from **CJS-3.125 §11.2 — Anti-domination conduct and remediation catalog**.
       - **Anti-nullification:** Ceilings may vary by domain and jurisdiction, but may not be set so high, measured so narrowly, or enforced so weakly that they nullify the Chapter Two §11 (*Market Structure*) requirements, the [Market Concentration Threshold](markets_incentives_innovation.md#defa-s52-market-concentration-threshold), or the Chapter Two §11.2 (*Pro-Competition and Anti-Domination*) discipline.
@@ -80,7 +80,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
 
     **Primary assessment:** Evaluate whether:
     1. ceilings exist for the covered domains, with horizontal and vertical triggers where material;
-    2. crossing a ceiling actually led to heightened review and, absent a valid rebuttal, to a remedy; and
+    2. crossing a ceiling actually led to high scrutiny and, absent a valid rebuttal, to a remedy; and
     3. any rebuttal met the evidence standard above.
 <a id="consolidation-ceiling-c"></a>
 - **What must hold**
@@ -124,7 +124,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The operational trigger for when material concentration in a covered domain requires heightened review, intervention, or structural remedy.
+    - **Covers:** The operational trigger for when material concentration in a covered domain requires high scrutiny, intervention, or structural remedy.
       - **Covered domains:** jurisdictional authority, capability, markets, platforms, infrastructure, labor, suppliers, data, compute, credentialing, access to capital, control of resources, and the information sphere.
       - **Adopter tuning:** Adopters may tune the threshold to context.
       - **Principle-layer owner:** [Chapter Two §11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](../core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable).
@@ -132,14 +132,17 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
       - **Duty to set and act:** Adopters must define concentration indicators and thresholds, and must activate mitigation when a threshold is crossed or credibly approached.
       - **Requirement preservation:** No adopter-set threshold may sit above the point at which material concentration would predictably degrade wellbeing, agency, dignity, or ecological integrity for other sentients. A threshold above that point is non-compliant whatever the justification, including efficiency, competitiveness, productive capacity, scale economies, or emergency.
       - **Substance over form:** Thresholds judge substantive concentration, not the number of legal entities. Federated structures, shell entities, interlocking directorates, cross-platform integration, information-sphere control, capture of high-autonomy stewardship under **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*), and comparable indirection count where they produce concentrated material effect. Aggregating through federated structures to evade a threshold is non-compliant.
-      - **Heightened scrutiny:** When concentration materially touches **Article I-D** (*Existential Risk and Ecological Recovery Capacity*), **Article XVII-A** (*Reliability and Trustworthiness Baseline*), or **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*), that Article's tougher standards apply even when the ordinary threshold has not been crossed.
+      - **High scrutiny:** When concentration materially touches one of these Articles, that Article's tougher standards apply even when the ordinary threshold has not been crossed:
+        - **Article I-D** (*Existential Risk and Ecological Recovery Capacity*);
+        - **Article XVII-A** (*Reliability and Trustworthiness Baseline*); or
+        - **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*).
       - **Working terms:** the indicators and how review applies them are in **CJS-3.125 §11.1 — Market concentration threshold-setting discipline (adopter-tunable)**.
       - **Rights-layer pointer:** [Article V](../core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding) (*Resource Allocation, Dependencies, and Ecosystem Funding*).
       - **Anti-nullification:** Adopter-tunable does not mean adopter-optional. Adopter-tunable thresholds and ceilings cannot nullify the Chapter Two §11 (*Market Structure*) requirements against concentration that predictably degrades wellbeing, agency, dignity, or ecological integrity. Under [Chapter Two §12.2.4 Proxy-Divergence Invalidation](../core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation), the failures listed under *What must hold* are nullifications.
       - **Application:** This definition applies across substrates and jurisdictions.
-    - **Rule:** Apply heightened review, intervention, or structural remedy when the operational trigger is met in a covered domain.
+    - **Rule:** Apply high scrutiny, intervention, or structural remedy when the operational trigger is met in a covered domain.
     - **Not a defense:** Firm size or a temporary innovation lead alone does not establish the trigger.
-  - **Out of scope:** ordinary firm size, temporary innovation lead, or lawful scale below the operational trigger for heightened review.
+  - **Out of scope:** ordinary firm size, temporary innovation lead, or lawful scale below the operational trigger for high scrutiny.
 <a id="market-concentration-threshold-constitutional-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?*
@@ -176,7 +179,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
     - **Evade through structure:** aggregate control through federated structures while still producing real concentration;
     - **Evade across domains:** substitute control in one domain for control in another to avoid a threshold;
     - **Ignore durable power:** design thresholds that disregard lasting domination, coercive dependency, or gatekeeper self-preferencing when those conditions materially degrade Contestability; or
-    - **Delay heightened review:** design ceiling regimes that fail to trigger heightened review before consolidation predictably harms Contestability ([Consolidation Ceiling](markets_incentives_innovation.md#defa-s51-consolidation-ceiling)).
+    - **Delay high scrutiny:** design a [Consolidation Ceiling](markets_incentives_innovation.md#defa-s51-consolidation-ceiling) that fails to trigger high scrutiny before consolidation predictably harms Contestability.
 
 ---
 

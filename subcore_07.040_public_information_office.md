@@ -41,7 +41,7 @@ Subcore 7-D is the constitutional owner of **public constitutional measurement**
   - The [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) may use its published statistics, and its past warnings are scored against this office's outcome data.
   - The [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) evaluates external scientific and empirical claims on this office's nine-rung confidence ladder ([§5 The Confidence Ladder](#5-the-confidence-ladder)).
 - **Figures it uses:** it may use the published safety statistics of the [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office).
-- **Kept apart:** each of these offices is a separate Independent Body, kept apart from this one under *Apart from other Independent Bodies* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- **Kept apart:** each of these offices is a separate Independent Body, kept apart from this one under [Chapter Seven §3.5 Equal and Separate Bodies](core_07.000_independent_bodies.md#35-equal-and-separate-bodies).
 
 **Scope:** The office:
 
@@ -365,6 +365,8 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Census coverage:** estimated undercount and overcount, by place and by group.
 
 **Methods kept apart:** the office applies to its own figures the same statistical methods it publishes for others, and does not certify its own monitoring.
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why some groups are undercounted, and which ways of asking bring the most accurate answers.
 
 **Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 

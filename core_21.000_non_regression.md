@@ -211,7 +211,7 @@ Serious bad-faith conduct in amendment or adoption is referred under [Chapter Tw
 
 *In plain terms: while it is in doubt whether a change is valid, this chapter can order extra review, keep the evidence safe, pause the change where that is truly needed, and require the fix to be published.*
 
-While it is in doubt whether a change is valid, this chapter may impose immediate validity-protection controls, such as heightened review, provisional suspension, and evidence preservation, under [Subcore 21-A — §7](subcore_21.010_non_regression_determinations.md#7-protective-steps-while-a-change-is-in-doubt) (*Protective Steps While a Change Is in Doubt*).
+While it is in doubt whether a change is valid, this chapter may impose immediate validity-protection controls, such as high scrutiny, provisional suspension, and evidence preservation, under [Subcore 21-A — §7](subcore_21.010_non_regression_determinations.md#7-protective-steps-while-a-change-is-in-doubt) (*Protective Steps While a Change Is in Doubt*).
 
 <a id="7-work-this-chapter-leaves-to-other-chapters"></a>
 

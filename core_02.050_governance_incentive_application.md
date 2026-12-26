@@ -1068,7 +1068,7 @@ Such conditions are **escalation triggers**, not ordinary operating states. They
 **Further escalation:** When in-system mitigation is infeasible, or when capture persists after proportionate correction, escalation must also route through:
 
 - **Periodic review and correction:** [Review and Correction Duty](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty).
-- **Heightened review:** [§11.1 Market Concentration Threshold Mechanism](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) and [§11.2 Pro-Competition and Anti-Domination](core_02.010_values_principles_continuity_aim.md#112-pro-competition-and-anti-domination), where concentration or domination is material.
+- **High scrutiny:** [§11.1 Market Concentration Threshold Mechanism](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) and [§11.2 Pro-Competition and Anti-Domination](core_02.010_values_principles_continuity_aim.md#112-pro-competition-and-anti-domination), where concentration or domination is material.
 - **Standing and violation mechanics:** [Subcore 10-B — Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened), where standing findings are at stake.
 - **Anti-constitutional misconduct:** [Subcore 14-A §7.1 Concentration-Based Subversion: Criteria Interaction](subcore_14.010_misconduct_pattern_applications.md#71-concentration-based-subversion-criteria-interaction), where concentration or process capture constitutes anti-constitutional misconduct.
 

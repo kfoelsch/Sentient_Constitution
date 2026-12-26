@@ -52,7 +52,7 @@ Subcore 7-Q is the constitutional owner of **public ecological baseline monitori
   - verifies real ecological survival outcomes and upholds fair-pay, voluntary conservation work (§6 *Ecological Integrity, Local Consultation, and Fair Work*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies as an equal (§7 *Working with Other Bodies*); and
+  - works with other bodies (§7 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office measures ecosystems and runs public restoration. It does not:
@@ -228,7 +228,7 @@ Every restoration project meets three substantive integrity floors:
 
 *In plain terms: the office coordinates with the Infrastructure Office on countercyclical timing, feeds ecological data to the Stewardship and Risk offices, and relies on independent audits and scientific evaluation.*
 
-The office works with other bodies as equals, in two groups.
+The office works with other bodies in the two groups below.
 
 #### 8.1 Risk and Restoration Work
 
@@ -237,7 +237,7 @@ These bodies share its measurements and its restoration work:
 - **The Public Risk Office:** sends its field measurements to [Subcore 7-E §4.5 Environmental Stress](subcore_07.050_public_risk_office.md#45-environmental-stress), which adds up the stress from all sources and warns when it is too much. Neither office directs the other.
 - **The Public Stewardship Office:** shares ecological baseline data with [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) and draws on its Long-Term Risk Register to prioritize restoration, while leaving century-scale outlooks, basic research grants, and innovation prizes with Subcore 7-C.
 - **The Public Infrastructure Office:** coordinates regional slack releases and shared natural-infrastructure projects (such as floodplains and green stormwater systems) with [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office).
-- **The Public Contracting Office:** material restoration contracts are competed, scored, and tracked through [Subcore 7-R Public Contracting Office](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office).
+- **The Public Contracting Office:** material restoration contracts are competed, scored, and tracked through [Subcore 7-R Public Contracting Office](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office). Repeated and urgent work may use [Subcore 7-R §4.1 Standing Contracts](subcore_07.180_public_contracting_office.md#41-standing-contracts).
 
 #### 8.2 Standards, Checks, and Funding
 
@@ -297,6 +297,8 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Monitoring coverage:** gaps in ecological monitoring data, by place.
 - **Response time:** time from a threshold signal to protective action.
 - **Restoration results:** restored sites that hold, and those that fail, over time.
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why some restored sites hold and others fail, and which early signs come before an ecosystem collapses.
 
 **Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 

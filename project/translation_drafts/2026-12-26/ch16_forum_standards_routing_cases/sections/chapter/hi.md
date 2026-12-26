@@ -1,0 +1,70 @@
+<!-- locale: hi -->
+<!-- source-file-sha256: b63d3fc34ba0e3ddd4a70d5641b1508867792ffecb3c22da21b863d4f8f04824 -->
+<!-- canonical-section-sha256: 14c35c3b40c4eaad8f5acfb3aa04b781c1b9795bba567de1715677367f8b5b39 -->
+<!-- source-title: CHAPTER SIXTEEN: STANDARDS, ROUTING, AND FORUM CASES -->
+<!-- source-anchor: #chapter-sixteen-standards-routing-and-forum-cases -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+# # अध्याय सोलह: मानक, मार्ग निर्धारण और मंच के मामले
+<details>
+<summary><strong><span style="color: #2563eb;">पाठ का स्थान (गैर-प्रवर्तनकारी): फ़ाइल संरचना और पठन नियम</span></strong></summary>
+
+> यह फ़ाइल **सेंटिएंट संविधान का भाग** है और शेष मूल पाठ के साथ एक पाठ के रूप में पढ़े जाने पर ही **बाध्यकारी** है। इसमें **अध्याय सोलह** (§§1–6) है, जिसमें उद्देश्य, भूमिका और दायरा, मंच परिवारों की निगरानी और मानक, सामान्य मंच, मुख्य विषय के अनुसार मार्ग और प्रारंभिक छँटाई, मंच के मामले (प्रवेश, पीठें, अभिलेख और चुनौतियाँ), तथा हस्तांतरण, समेकन और स्वयं निर्णय रोकना शामिल हैं। इसका साथी [अध्याय सत्रह](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support) मंच परिवारों की परिभाषाएँ, आगे भेजना और निर्णय के प्रश्न, समय पर समाधान और न्यायवैज्ञानिक सहायता सहित मंच सहायता रखता है। मंच [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad) के **भागीदारी**, **निगरानी** और **समयबद्धता** अंगों के तहत विवाद संचालन की **निगरानी** करते हैं, जो [महत्त्वपूर्ण हित](core_00.000_preamble.md#material-stake) के अनुपात में है। तथ्य सत्यापित होने पर वे [उपखंड 10-B §6](subcore_10.020_standing_assessment.md#6-verification-and-record-requirements) के तहत स्थायी अभिलेख **खोल, अद्यतन या सुधार** सकते हैं या **चुनौती पर गलत अभिलेख अलग रख** सकते हैं। मामला दर्ज होना अपने आप में स्थायी स्थिति नहीं है और मंच का वर्णन अध्याय दस के स्थायी मापन का विकल्प नहीं होना चाहिए ([उपखंड 10-B §4.7](subcore_10.020_standing_assessment.md#47-forum-boundary))। प्रक्रिया की मार्गदर्शिका के लिए [अध्याय 1 §8.2 पूरी शृंखला कैसे जुड़ती है](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) देखें। संचालन की प्रक्रियाएँ निर्दिष्ट कार्यान्वयन फ़ाइलों में रहती हैं। अध्याय संख्या और संदर्भ समेकित पाठ से मेल खाते हैं। पठन क्रम, बाध्यकारी और सहायक पाठ का विभाजन तथा संस्करण विवरण [README.md](README.md) में रखे जाते हैं।
+>
+> **ऊपरी स्रोत:** [उपखंड 14-A — subcore_14.010_misconduct_pattern_applications.md](subcore_14.010_misconduct_pattern_applications.md) (उपखंड 10-D)
+> **अगला:** [core_17.000_forum_families_escalation_timeliness_support.md](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support) (अध्याय सत्रह)<br>
+> **पठन क्रम:** §1 उद्देश्य, भूमिका और दायरा → §3 निगरानी और मानक → §4 सामान्य मंच और मुख्य विषय → §5 मंच के मामले → **§6 हस्तांतरण, समेकन और स्वयं निर्णय रोकना** (अध्याय का अंत) → [अध्याय सत्रह](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support) मंच परिवार, आगे भेजना, समय पर समाधान और सहायता।
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">पाठक मार्गदर्शन (गैर-प्रवर्तनकारी): अध्याय सोलह का स्थान और यहाँ क्या रहता है</span></strong></summary>
+
+> यह कहाँ है (मार्गदर्शन):
+> - **सहचर अध्याय:** [अध्याय सत्रह](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support) में मंच परिवारों की परिभाषाएँ, आगे भेजना और निर्णय के प्रश्न, समय पर समाधान और मंच सहायता हैं।
+> - **संलग्न उपखंड फ़ाइल:** [उपखंड 16-A मंच प्रवेश और सामान्य मंच](subcore_16.010_forum_intake_default_venue.md#subcore-16-a-forum-intake-and-default-venue) में प्रारंभिक छँटाई निकाय का कार्य, दाखिले पर मार्ग क्रम, सामान्य मंच तालिका, प्रमुख मंच की सामान्य सीमाएँ, विशेष मार्ग नियम और अंतर-संस्था समन्वय की सीमाएँ (§8) हैं।
+> - **संवैधानिक स्वामित्व:** **धारा 1** (*उद्देश्य*, *भूमिका* और *अध्याय का दायरा*); इस अध्याय द्वारा आवंटित मानकों का **प्रमुख न्यायिक अनुप्रयोग**, नियमित **कार्यकारी प्रशासन** से **अलग**, और **जवाबदेही** आवश्यकताएँ (**धारा 3**); अधिकृत प्रणालियों के साधारण विवादों का **क्रम**, **प्रकाशित**, **अनुमेय** **सीमा** निर्धारण, **सामान्य आरंभिक मंच**, **मुख्य विषय** के अनुसार मार्ग, **प्रवेश छँटाई निकाय** (**पहला संपर्क डेस्क**), मिश्रित विषय, असममिति, स्थायी अभिलेख की चुनौतियाँ, **सद्भावपूर्ण वर्णन और हेरफेर की रोक**, तथा **सेंटिएंट के लिए सुलभ** **सीमा** **पहुँच** अपेक्षाएँ (**धारा 4**, **साथ पढ़ें** **`corpus_forum.md`**); **हस्तांतरण**, **समेकन**, **समन्वय** (**धारा 6**, साथ पढ़ें अध्याय सत्रह की धारा 4 के प्रमाणन और वैकल्पिक व्यवस्था के साथ); **स्वयं निर्णय रोकने** का वैकल्पिक मार्ग; तथा **अध्याय दस**, **अध्याय दस** और **अध्याय चार** के न्याय और चुनौती अधिकारों से जुड़े आगे भेजने के प्रावधान।
+> - **प्रक्रिया मार्गदर्शन:** [अध्याय 1 §8.2 पूरी शृंखला कैसे जुड़ती है](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) — इस अध्याय में [§§1–6](#1-purpose-role-and-scope); मंच परिवार, आगे भेजना, समय पर समाधान और सहायता [अध्याय सत्रह](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support) में हैं।
+> - **अध्याय दस–तेरह की स्थायी अभिलेख और परिणाम प्रक्रिया:** अध्याय दस की **धाराएँ 4–6** सत्यापित, अक्ष-शुद्ध अभिलेखों से प्रश्न 1 (*क्या हुआ?*) का उत्तर देती हैं। [उपखंड 10-D §3](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it) और [उपखंड 10-D §8 एकीकृत आनुपातिक LEQU पैमाना](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) मूल्यांकन आयामों, साझा पाँच-गुना LEQU पट्टियों और साझा **s** = 1...9 व्याकरण से प्रश्न 2 (*यह कितना अच्छा या बुरा था?*) का उत्तर देते हैं, योगदान और उल्लंघन अभिलेख अलग रखते हैं। [उपखंड 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) उपचारों, सुरक्षा उपायों, योग्यता प्रतिबंधों और मंजूरियों तथा स्थायी अवरोधों से प्रश्न 3 (*इसके परिणामस्वरूप क्या होता है?*) का उत्तर देता है। उल्लंघन अक्ष का स्थान केवल सत्यापित प्रभाव से तय होता है, लापरवाही, छिपाना, दबाव, प्रतिक्रिया और तुलनीय चरित्र विवरण उसे नहीं बदलते। [अध्याय चौदह](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) अध्याय दस के स्थान 7, 8 या 9 के अभिलेख में अनुरूप संविधान-विरोधी कदाचार नामकरण जोड़ सकता है, पर संख्यात्मक स्थान तय नहीं करता।
+> - **मंच (गैर-प्रवर्तनकारी व्याख्या):** इस अध्याय के **मंच परिवार** प्रमुख **मंच** हैं जो [उपखंड 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) के वर्गीकरण ठोस विवादों पर लागू करते हैं। इनमें वे मामले भी हैं जिनमें अलग दर्ज **योगदान का स्वरूप**, **उल्लंघन अक्ष का प्रभाव स्थान** और प्रक्रिया या प्रतिक्रिया का स्वरूप **साथ उपस्थित** हों और **अध्याय दस** के संयुक्त मूल्यांकन तथा गैर-प्रतिस्थापन नियमों से संभाले जाएँ। न्यायिक प्रक्रिया से बाहर **अनुसंधान वित्तपोषण**, **वित्त व्यवस्था** और **प्रोत्साहन** तंत्र अंगीकृत कार्यान्वयन और **[corpus_systems.md](corpus_systems.md)** में रहते हैं (देखें **अध्याय दस** का पाठक मार्गदर्शन)। वे रोकथाम और मूल कारण की जाँच में सहायक हो सकते हैं, पर **सीमा** मार्ग निर्धारण, **गुण-दोष** निर्णय, अध्याय दस के प्रामाणिक संख्यात्मक स्थान, अनुरूप **अध्याय चौदह** नामकरण या **अनुच्छेद XXIX** (*सत्यापित उल्लंघन के बाद न्याय*) की बाधाओं का स्थान **नहीं** ले सकते। **धारा 3** हर परिवार के **अपने** **क्षेत्र** में **मुख्यतः** **प्रोत्साहन** संरचनाओं की **प्राथमिक** जिम्मेदारी आवंटित करती है (विवरण **कॉर्पस** और कार्यान्वयन में हैं)। यह **आवंटन** [अध्याय 20](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) और **[corpus_systems.md](corpus_systems.md)** के लिए आरक्षित **प्रणाली-व्यापी** **बजट** या **शासन-स्तरीय** विकल्पों को **नहीं** हटाता।
+> - **कार्यान्वयन स्वामी:** प्रकाशित प्रवेश **वर्ग**, दैनिक मामले के नियम, कर्मचारी, बजट, विस्तृत प्रक्रिया, परिचालन आगे भेजने के तंत्र और मंच सहायता की परिचालन आवश्यकताएँ अंगीकृत कार्यान्वयन पाठ और **[corpus_forum.md](corpus_forum.md)** में हैं (**CF-16.415** (*मार्ग संचालन, हस्तांतरण, निर्णय के प्रश्न और प्रतिनिधिक व्यवहार*), **CF-16.430** (*मंच की न्यायवैज्ञानिक और विश्लेषणात्मक सहायता*), **CF-16.435** (*स्वतंत्र जाँच सेवा और अभियोजन संपर्क*) तथा संबंधित धाराएँ)।
+> - **स्थानांतरण-निषेध नियम:** अंगीकार करने वाले दस्तावेज अलग मंच कार्यों को मिलाने, **स्वतंत्रता** या **वास्तविक समीक्षा** हटाने या सत्यनिष्ठा चुनौतियों को उसी कब्जे वाले मंच में लौटाने वाली प्रक्रियाओं से इस अध्याय को पूरा नहीं कर सकते। यह अध्याय उस मंच को एकमात्र अंतिम गुण-दोष मंच होने से रोकता है।
+>
+> **संरचना — *सरल शब्दों में* का स्थान:** हर *सरल शब्दों में* पंक्ति Trace मार्गदर्शन खंड (और उसके बाद का `<br>`, यदि हो) के तुरंत बाद तथा उस धारा के प्रवर्तनकारी अनुच्छेदों और सूचियों से **पहले** आती है। यह केवल पाठक हेतु व्याख्या है।
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
+
+- ऊपरी स्रोत:
+  - [उपखंड 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*प्रश्न 1 के अभिलेख और प्रश्न 2 का मापन जिनसे यह अध्याय विवादों का मार्ग तय करता है*);
+  - [उपमूल 10-D §6](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (S10-D §6) (*स्थायी स्थान के नियम*);
+  - [उपखंड 10-D §8 एकीकृत पैमाना](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (S10-D §8) (*साझी पाँच-गुना LEQU पट्टियाँ और अलग अक्ष अभिलेख*);
+  - [उपखंड 10-D §§5.1–5.2](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) (S10-D §5.1) (*अक्षों के बीच मानकीकृत वर्णन सूची, जिसमें स्थान न बदलने वाले योगदान और उल्लंघन अक्ष विवरण हैं*);
+  - [अध्याय चौदह](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) (*योग्य अध्याय दस के स्थान 7–9 के लिए अनुरूप संविधान-विरोधी कदाचार नामकरण*);
+  - [उपखंड 3-A से 3-C](subcore_03.010_definition_structure.md) (*अभिलेख, सत्यापन और पता लगाने की अपेक्षाएँ*);
+  - [अध्याय 3](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) (*आधारभूत परिभाषाएँ*);
+  - [अध्याय 2](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) (*व्याख्या की सीमाएँ*);
+  - [अध्याय चार — मौलिक अधिकार](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) से
+  - [अध्याय चार भाग G](core_04.060_rights_part_g.md) (4.060) (*चुनौती, लेखापरीक्षा और न्याय अनुच्छेद से संबंध*).
+- उपखंड:
+  - [§1](#1-purpose-role-and-scope);
+  - [§3](#3-forum-family-supervision-and-standards);
+  - [§4](#4-default-venue-and-primary-stakes);
+  - [§5](#5-forum-cases-intakes-seats-records-and-contests);
+  - [§6](#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture).
+- **सहचर अध्याय:** [अध्याय सत्रह](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support) (17.000) (*मंच परिवारों की परिभाषाएँ, आगे भेजना, समय पर समाधान और मंच सहायता*)।
+- **साथ पढ़ें:** [अध्याय 1 §8.2 पूरी शृंखला कैसे जुड़ती है](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2)।
+- अधोप्रवाह:
+  - [CF-16.405](corpus_forum/cf_16.405_forum_formation_chamber_structure.md#cf-16405-forum-formation-forum-structure-mapping-and-chamber-structure) (*मंच गठन, मंच संरचना मानचित्रण और कक्ष संरचना*), [CF-16.415](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*मार्ग संचालन, हस्तांतरण, निर्णय के प्रश्न और प्रतिनिधिक व्यवहार*), और [CF-16.420](corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*अपील, दूसरी समीक्षा और मार्गों का पूरा उपयोग*) परिचालन मंच सिद्धांत के लिए;
+  - [अध्याय 20](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000) जहाँ शासन की वैधता न्यायिक भूमिका से जुड़ती है;
+  - [अध्याय 24](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000) (*समावेशन नियम* अंगीकृत प्रक्रिया स्तरों के लिए)।
+- **साथ पढ़ें:** [उपमूल 10-D §6](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (S10-D §6) (*स्थायी स्थान के नियम*); [उपखंड 10-D §§5.1–5.2](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) (S10-D §5.1) (*योगदान और उल्लंघन अक्षों के सामान्यीकृत विवरणक*)।
+- **साथ में यह भी पढ़ें:** [उपखंड 10-F §5 वर्णन एकीकरण और संलग्नक मानकीकरण](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization) (S10-F §5), साथ ही मुख्य विषय के अनुसार उसका धारा 3 मार्ग निर्धारण; [README.md](README.md) (*पठन क्रम और पाठ-संग्रह का संगठन*); [doc_architecture.md](doc_architecture.md) (*अंगीकार के बिना बाध्यकारी न होने वाले संपादकीय मानचित्र*)।
+- **कार्य किए गए उदाहरण (ये कोई नियम नहीं जोड़ते):** [CJS-14.105 अनुप्रयोग उदाहरण](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): मंच मार्ग और स्तर समय-सीमाएँ हर पूर्ण उदाहरण में हैं, जैसे [CJS-14.105 §5 प्रक्रिया सीमा से अधिक और चार तत्वों से विहीन मंच](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums) और [CJS-14.105 §6 चेतना के विश्वसनीय संकेत के साथ गैर-अनुपालक तैनाती (श्रेणी A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-6-non-compliant-deployment-with-a-credible-sentience-indicator-tier-a)।
+</details>
+
+<br>
+
+अध्याय सोलह स्थायी अभिलेख प्रक्रिया और अधिकार-न्यूनतम के तहत विवादों में **मंच पर्यवेक्षण और मानक, सामान्य मंच और अधिकार-क्षेत्र, न्यायिक मार्ग निर्धारण, मंच प्रकरण अभिलेख और उसकी चुनौतियों सहित मंच के मामले, तथा हस्तांतरण और स्वयं निर्णय रोकने** का संवैधानिक स्वामी है। [अध्याय सत्रह](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support) मंच परिवारों की परिभाषाओं, आगे भेजने, समय पर समाधान और मंच सहायता का स्वामी है।

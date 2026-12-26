@@ -36,7 +36,7 @@ Subcore 2-A is the constitutional owner of the **general rules for process monit
 
 **Institutions' own sections:** each institution this Constitution creates has a *Statistical Process Control* section in its own text that names the processes it watches and any rules it adds:
 
-- **Independent Bodies:** each Subcore 7-A through 7-Y, under [Chapter Seven §3.6 Monitoring Its Own Work](core_07.000_independent_bodies.md#36-monitoring-its-own-work);
+- **Independent Bodies:** each office subcore from 7-A through 7-AA, under [Chapter Seven §3.6 Monitoring Its Own Work](core_07.000_independent_bodies.md#36-monitoring-its-own-work);
 - **Forums:** [Subcore 17-B §5 Statistical Process Control in Forums](subcore_17.020_stage_targets_outer_bounds.md#5-statistical-process-control-in-forums);
 - **Assemblies:** [Chapter Eighteen §12 Statistical Process Control in Assemblies](core_18.000_assemblies.md#12-statistical-process-control-in-assemblies); and
 - **Enforcement:** [Chapter Nineteen §9 Statistical Process Control in Enforcement](core_19.000_enforcement.md#9-statistical-process-control-in-enforcement), with the special-enforcement and handover rules it names.
@@ -229,7 +229,7 @@ The duties are cumulative. Each class carries every duty of the classes below it
 
 <br>
 
-*In plain terms: leave ordinary ups and downs alone, fix what a signal points to, and send problems built into the system to those who built it.*
+*In plain terms: leave ordinary ups and downs alone, fix what a signal points to, and send problems built into the system to those who built it. Where no one knows the cause or the fix, ask for research.*
 
 Where [Subcore 2-B §4 Mandatory and Discretionary Triggers](subcore_02.020_root_cause_analysis_and_corrective_action.md#4-mandatory-and-discretionary-triggers) requires a formal analysis, the Operating Party must follow that procedure alongside the monitoring duties here. A lower monitoring class or the absence of a signal does not excuse a required analysis.
 
@@ -238,6 +238,14 @@ Each reading leads to one of these responses:
 - **Ordinary variation:** results within the control limits, with no signal, need no change to the process on their own. Reacting to each as if it were a signal makes the process worse.
 - **Special-cause signal:** the Operating Party investigates, finds the cause, fixes it, and publishes the cause and fix under [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) within one funding cycle, or sooner where the institution's own section or the harm requires.
 - **In control but out of tolerance:** the process is steady, but it causes too much harm or too many failures. Nothing went wrong in any one period: the way the process is staffed, funded, designed, or run produces the result. The fix goes to the Operating Party's leadership, or to the governing authority that funds it, not to the staff who carry out the work.
+
+Where no one can find the cause or a fix, the question is published under [§9 Turning Patterns into Research](#9-turning-patterns-into-research).
+
+A material signal in a public institution's results also goes automatically, in totals, to each office that can act on it:
+
+- **To judge the risk:** the [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office), where others may be at risk.
+- **To find the cause:** the [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office), where the institution cannot find it or the problem returns.
+- **To update a standard:** the [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office), where a standard, design, or method may be part of the cause.
 
 **Automatic flow:** a System or Institution of Class A, B, or C also sends its monitoring results to the Public Audit Office as they arise, under [Subcore 7-G §4.2 Automatic Audit Information](subcore_07.070_public_audit_office.md#42-automatic-audit-information).
 
@@ -305,6 +313,51 @@ Statistical process control is learned at every point where it is used:
 - **Those who keep and read the charts:** staff who keep or read control charts for a Class B or Class A process are trained and assessed in statistical process control, including telling common-cause from special-cause variation and not reacting to ordinary variation. Competence is shown by performance in realistic exercises and in the work, not by attendance alone.
 - **Those who work in a process:** staff in a monitored process learn enough to read its charts and to raise a suspected special cause. Raising one in good faith is never held against them.
 - **Everyone:** reading variation over time is a capability that education must build under [**Article IV-B**](core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*), so that every sentient can improve their own work and judge the measures used about them.
+
+<a id="9-turning-patterns-into-research"></a>
+### 9. Turning Patterns into Research
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) (2.040 §15.2).
+- Read with: [Subcore 7-C §10 Basic Research](subcore_07.030_public_stewardship_office.md#10-basic-research); [Subcore 7-J §6 Public Registry of Replications, Null Results, and Corrections](subcore_07.100_public_research_evaluation_office.md#6-public-registry-of-replications-null-results-and-corrections).
+
+</details>
+
+<br>
+
+*In plain terms: a good chart often shows that something is happening before anyone knows why. Those open questions are published in one place, so that researchers can find them and funders can weigh them.*
+
+A **research request** is a published question that monitoring has raised and has not answered. Every public institution, and every Operating Party of a System or Institution of Class C or higher, publishes one in the cases below.
+
+<a id="91-when-a-pattern-calls-for-research"></a>
+#### 9.1 When a Pattern Calls for Research
+
+A research request is due where the pattern is material and one of these is true:
+
+- **Cause unknown:** an investigation of a signal ends without finding the cause.
+- **No known fix:** a process is in control but out of tolerance, and no known method would bring it into tolerance.
+- **Better than expected:** results improve, or one place does far better than others like it, and no one knows why.
+
+<a id="92-what-it-says-and-where-it-goes"></a>
+#### 9.2 What It Says and Where It Goes
+
+Each research request is made and answered in the open:
+
+- **What it says:** the pattern, the data behind it in totals, what has been ruled out, and what research would need to answer.
+- **Where it goes:** to the open list that the [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) keeps, and from there to the adopter's public research funders. Similar requests are joined, so that a pattern seen in many places shows as one question.
+- **How it is answered:** each public funder weighs the requests under its published priority rules, and says in public which it will support and why. No funder has to support one.
+- **What comes back:** results go to everyone who raised the question, and they weigh whether to change the process.
+
+<a id="93-using-patterns-with-care"></a>
+#### 9.3 Using Patterns with Care
+
+A pattern is where research starts, not what it proves:
+
+- **Tested on new data:** a pattern found by looking through many charts may be chance. It is labeled as a question until new data confirm it.
+- **No waiting:** a research request never delays a fix, a warning, or care that is already due.
+- **No blame:** it is not a finding against anyone, and publishing one is never held against the staff or the institution that did so.
+- **Privacy kept:** researchers receive totals that identify no sentient. Anything more needs consent or a rule that already allows it.
 
 ---
 

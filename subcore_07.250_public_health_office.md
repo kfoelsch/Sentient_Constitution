@@ -52,7 +52,7 @@ Subcore 7-Y is the constitutional owner of **population health monitoring and ea
   - offers every sentient mental health education (§9 *Mental Health Education*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies as an equal (§10 *Working with Other Bodies*); and
+  - works with other bodies (§10 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§11 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office watches, certifies, buys, prices, funds, teaches, and advises. It does not:
@@ -180,7 +180,7 @@ The office keeps a continuous watch on:
 
 - **Disease:** infectious disease, outbreaks, and resistance to treatment;
 - **Lasting conditions:** chronic disease, mental health, and substance use and its harms;
-- **Exposures:** contaminated food, water, and air, and other environmental exposures, with the Public Ecology Office;
+- **Exposures:** contaminated food, water, and air, and other environmental exposures, with the Public Ecology Office, and illness linked to homes, with the Public Housing Office;
 - **Access and gaps:** access to care and medicines, and gaps in health between groups and places; and
 - **Supply:** stocks and shortages of essential medicines and countermeasures.
 
@@ -321,7 +321,7 @@ The office handles vaccines and countermeasures under the three subsections belo
 The office buys and holds countermeasures on these terms:
 
 - **What it buys:** vaccines, antivirals, tests, protective equipment, and other countermeasures on its published list;
-- **Open buying:** it buys through the Public Contracting Office, and may join pooled purchasing with other adopters on the same open terms;
+- **Open buying:** it buys through the Public Contracting Office, including by standing contracts under [Subcore 7-R §4.1 Standing Contracts](subcore_07.180_public_contracting_office.md#41-standing-contracts), and may join pooled purchasing with other adopters on the same open terms;
 - **Ready stocks:** it keeps published reserve stocks for the threats its watch shows most likely, rotates them before they expire, and publishes how much it holds; and
 - **Ready supply:** it keeps standby agreements so that supply can grow quickly in an emergency without new contracts.
 
@@ -612,9 +612,12 @@ The office draws on these bodies:
 
 It supplies and shares with these:
 
-- **Statistics:** [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) publishes health statistics from the office's data.
-- **Risk:** [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) takes its warnings into the Public Risk Register.
-- **Learning:** [Subcore 7-V Public Education Office](subcore_07.220_public_education_office.md#subcore-7-v-public-education-office) may carry its health guidance into learning frameworks, and builds the mental-health learning framework with it under §9 (*Mental Health Education*).
+- **For figures and risk:**
+  - **Statistics:** [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) publishes health statistics from the office's data.
+  - **Risk:** [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) takes its warnings into the Public Risk Register.
+- **For learning and homes:**
+  - **Learning:** [Subcore 7-V Public Education Office](subcore_07.220_public_education_office.md#subcore-7-v-public-education-office) may carry its health guidance into learning frameworks, and builds the mental-health learning framework with it under §9 (*Mental Health Education*).
+  - **Healthy homes:** [Subcore 7-Z Public Housing Office](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office) takes its warnings of illness linked to homes, and its advice on when a home hazard needs action. That office arranges the treatment, and the cost is divided under [Subcore 7-Z §6.4 Who Pays](subcore_07.260_public_housing_office.md#64-who-pays).
 - **Other adopters:** adopters may share one office under [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies), and offices may pool purchasing and share warnings.
 
 <a id="11-records-audit-and-challenge"></a>
@@ -676,6 +679,8 @@ For its services:
 - **Shortages:** shortages of listed medicines, and time to restore supply; and
 - **Crisis response:** time to answer the crisis line, time for a crisis team to arrive, and how often enforcement attends a mental-health crisis.
 
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why an illness rises or falls in some places and groups, and which kinds of prevention work best.
+
 **Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 **Security incidents:** the office also watches these incidents, counting near misses beside incidents:
@@ -689,4 +694,4 @@ For its services:
 
 **Previous file:** [subcore_07.240_public_intelligence_office.md](subcore_07.240_public_intelligence_office.md)
 
-**Next file:** [core_08.000_system_alignment_certification_evaluation.md](core_08.000_system_alignment_certification_evaluation.md)
+**Next file:** [subcore_07.260_public_housing_office.md](subcore_07.260_public_housing_office.md)

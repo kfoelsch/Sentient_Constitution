@@ -174,6 +174,7 @@ Only **this chapter** may issue a final **anti-constitutional misconduct** desig
   - **Chapter Twenty-Two** decides whether the change process, records, review triggers, and any provisional effect are valid.
 - It may also arise through **criteria 5** or **6** (*Insurrection or material forcible subversion* or *Operative nullification*) in **section 5**, or through other conduct that materially harms constitutional **validity**, **operation**, or **Rights-Floor** governance.
 - No adopting document, process note, or subsidiary body, and none of **Chapters Twenty-One through Twenty-Three**, may issue the final ACMD instead of **this chapter**.
+- A case about anti-constitutional misconduct may be opened at any time, under [Chapter Seventeen §5.5.2 Harms with No Time Limit](core_17.000_forum_families_escalation_timeliness_support.md#552-harms-with-no-time-limit).
 
 ### 4. Decision Sequence
 <details>

@@ -173,7 +173,7 @@ These rules limit how the table's default leads interact. They do not replace [C
 
 <br>
 
-*In plain terms: a few kinds of case have their own lead forum: misconduct designations, forum-bias disputes, technical questions, and system-alignment sign-off.*
+*In plain terms: a few kinds of case have their own lead forum: misconduct designations, forum-bias disputes, technical questions, danger stops, unsafe homes, and system-alignment sign-off.*
 
 These rules apply on top of the default venue table in **section 5**. **Section 6** limits how the table's default leads interact.
 
@@ -183,7 +183,7 @@ These rules apply on top of the default venue table in **section 5**. **Section 
   - institutional-party rules; and
   - anti-self-judging backup under [Chapter Sixteen §6 Transfer, Consolidation, and Anti-Self-Judging](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) and **Chapter Seventeen section 4**.
 - **Forum-bias disputes:** If the fight is mainly about a panelist who should have stepped aside, biased panel participation, or a comparable forum-integrity violation — including on a **Constitutional** forum panel under **[Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*)** — route it to **Integrity** forums first. Under **Chapter Sixteen section 6**, a forum cannot be the sole final judge of its own bias: a **Constitutional** forum cannot be the only final forum deciding whether its own panelist should have recused. Standing-lock discipline: **[Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks)**. Named misconduct pattern: **[Subcore 14-A §6.3 Forum Recusal Failure and Biased Panel Participation](subcore_14.010_misconduct_pattern_applications.md#63-forum-recusal-failure-and-biased-panel-participation)**.
-- **Technical how-to questions:** Specifications, methods, measurement, testing, and expert-evidence questions go to **Technical Forum Domains** when those are the primary stake or component questions for ruling.
+- **Technical how-to questions and danger stops:** Specifications, methods, measurement, testing, and expert-evidence questions go to **Technical Forum Domains** when those are the primary stake or component questions for ruling. So does review of a danger stop, under [Subcore 7-AA §7.3 Which Forum Reviews It](subcore_07.270_public_inspection_office.md#73-which-forum-reviews-it). So do the review of a condemned home and the science behind a viability ruling, under [Subcore 7-Z §7 Homes That Cannot Stay in Use](subcore_07.260_public_housing_office.md#7-homes-that-cannot-stay-in-use).
 - **System-alignment sign-off:**
   - Official **constitutional alignment certification** for new materially impactful systems, and **ongoing alignment validation** for existing ones, default to **Integrity** as lead. So does institutional alignment certification of an Institution, which keeps **Institutional** forums as holders of the institutional mandate and duty-compliance components.
   - Integrity uses technical-forum inputs plus constitutional, institutional, ecological, rights, and anti-capture requirements.

@@ -334,7 +334,7 @@ How the risks of new material authority are handled is stated in full in [Subcor
 
 - **Readiness:** the Institution has a credible assessment of the foreseeable harms, a plan for them, a way to stop, and the capacity to carry it, in proportion to class and to the harm at stake.
 - **Silence does not clear grave risk:** authority credibly shown to risk Irreversible Harm or catastrophic harm is not cleared by silence: another forum decides it inside the Tier A windows.
-- **Unorthodox risk plans:** a plan that relies on a method not independently verified for that kind of risk gets heightened scrutiny, is approved only by a technical specialist forum, only on probation, and only with ongoing audit until the probationary period the forum sets is over. Being unorthodox is never by itself a blocker.
+- **Unorthodox risk plans:** a plan that relies on a method not independently verified for that kind of risk gets high scrutiny, is approved only by a technical specialist forum, only on probation, and only with ongoing audit until the probationary period the forum sets is over. Being unorthodox is never by itself a blocker.
 - **Checked in practice:** from the moment the authority is claimed or put into use, the lead forum checks whether the plan for the risks works in practice, and may add or tighten certification conditions or reopen review.
 
 <a id="43-provisional-and-full-certification"></a>

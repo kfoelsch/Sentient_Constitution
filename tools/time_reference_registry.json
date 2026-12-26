@@ -301,6 +301,22 @@
     {
       "name": "deployment confirmation window",
       "owner": "Subcore 19-G §4.2"
+    },
+    {
+      "name": "upkeep notice period",
+      "owner": "Article VII-F"
+    },
+    {
+      "name": "case-opening period",
+      "owner": "Chapter Seventeen §5.5"
+    },
+    {
+      "name": "evidence-keeping period",
+      "owner": "Chapter Seventeen §5.5"
+    },
+    {
+      "name": "survey identity period",
+      "owner": "Subcore 7-F §6.2"
     }
   ],
   "scaled_windows": [

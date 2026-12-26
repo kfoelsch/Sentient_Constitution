@@ -614,7 +614,7 @@ class NestedListCandidateTests(unittest.TestCase):
         text = """#### 4. Layer scope
 
 - **Validity-protection controls:** This chapter may impose:
-  - heightened review;
+  - high scrutiny;
   - provisional suspension where materially necessary; and
   - remediation publication.
 """

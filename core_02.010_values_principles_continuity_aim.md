@@ -596,7 +596,7 @@ Operative detail — recovery detection, containment, safe-failure preference, r
 
 *In plain terms: adopters may tune the numerical triggers to their context — domain, population size, dependency density — but there is no one global number, and the requirements still hold. The detailed threshold-setting rules are in the implementation text listed for this subsection.*
 
-**Concentration thresholds** are quantitative triggers that mark when concentration has reached a level requiring heightened review, intervention, or structural remedy. They cover material, jurisdictional, capability, platform, and information-sphere concentration. Adopters may tune these triggers **within the constitutional requirements**.
+**Concentration thresholds** are quantitative triggers that mark when concentration has reached a level requiring high scrutiny, intervention, or structural remedy. They cover material, jurisdictional, capability, platform, and information-sphere concentration. Adopters may tune these triggers **within the constitutional requirements**.
 
 Adopters may set different thresholds by:
 - domain (material, jurisdictional, capability, platform, information-sphere);
@@ -606,7 +606,7 @@ Adopters may set different thresholds by:
 
 This provision does not impose one global number. Different constitutional federations may set different thresholds without that alone constituting non-compliance, provided the requirements hold. See [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) for the definitional anchor.
 
-Operative threshold-setting discipline — requirement preservation, substance-over-form review, anti-nullification, and heightened-scrutiny triggers — lives in the Chapter Three definition [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold), with working terms in **CJS-3.125 §11.1 — Market concentration threshold-setting discipline (adopter-tunable)**.
+Operative threshold-setting discipline — requirement preservation, substance-over-form review, anti-nullification, and high-scrutiny triggers — lives in the Chapter Three definition [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold), with working terms in **CJS-3.125 §11.1 — Market concentration threshold-setting discipline (adopter-tunable)**.
 
 <a id="112-pro-competition-and-anti-domination"></a>
 #### 11.2 Pro-Competition and Anti-Domination
@@ -917,7 +917,7 @@ The following remain in scope where they preserve effective consolidation while 
 
 *In plain terms: adopters must set evidence-based ceilings that trigger scrutiny before consolidation risks in **§11.3.1** (*Consolidation Risk, Pre-Lock-In Impairment*) materialize into lock-in — with separate horizontal and vertical triggers where the domain requires it.*
 
-**Consolidation ceilings** are adopter-tunable early-warning triggers for heightened review, intervention, or structural remedy when consolidation reaches a level at which the impairments in **§11.3.1** (*Consolidation Risk, Pre-Lock-In Impairment*) are predictably imminent. They sit under the **§11** (*Market Structure*) non-concentration discipline and **§11.2** (*Pro-Competition and Anti-Domination*) anti-domination rules; they are not a ban on scale.
+**Consolidation ceilings** are adopter-tunable early-warning triggers for high scrutiny, intervention, or structural remedy when consolidation reaches a level at which the impairments in **§11.3.1** (*Consolidation Risk, Pre-Lock-In Impairment*) are predictably imminent. They sit under the **§11** (*Market Structure*) non-concentration discipline and **§11.2** (*Pro-Competition and Anti-Domination*) anti-domination rules; they are not a ban on scale.
 
 Adopters must define consolidation ceilings for:
 - markets;
@@ -1018,12 +1018,12 @@ Adopters must define [Market Concentration Threshold](definitions/markets_incent
 
 - **From real flows:** base the thresholds on the dependency maps and resource-flow records that [Article V-A](core_04.000_rights_part_a.md#article-v-a-dependency-mapping-and-resource-flow-transparency) (*Dependency Mapping and Resource-Flow Transparency*) requires, not on operator labels or one-off transfers.
 - **By context:** thresholds may differ by domain, population size, and dependency density, as in [§11.1.1 Concentration Threshold Triggers (Adopter-Tunable)](#1111-concentration-threshold-triggers-adopter-tunable).
-- **Under the same discipline:** the requirement-preservation, substance-over-form, anti-nullification, and heightened-scrutiny rules of [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) apply in full. No threshold may be set so high that it never bites, and concentration hidden behind shell, federated, or split-up structures still counts.
+- **Under the same discipline:** the requirement-preservation, substance-over-form, anti-nullification, and high-scrutiny rules of [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) apply in full. No threshold may be set so high that it never bites, and concentration hidden behind shell, federated, or split-up structures still counts.
 - **In the open:** the thresholds, and the reasons for them, must be written down and open to challenge, in line with [Article V](core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding) (*Resource Allocation, Dependencies, and Ecosystem Funding*), which requires resource flows to be visible, checkable, and open to challenge.
 
 **When a threshold is crossed:**
 
-- Crossing a threshold calls for heightened review and mitigation under [§11.1.1 Concentration Threshold Triggers (Adopter-Tunable)](#1111-concentration-threshold-triggers-adopter-tunable). It is not, by itself, a finding of misconduct ([§11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](#111-market-concentration-threshold-mechanism-adopter-tunable)).
+- Crossing a threshold calls for high scrutiny and mitigation under [§11.1.1 Concentration Threshold Triggers (Adopter-Tunable)](#1111-concentration-threshold-triggers-adopter-tunable). It is not, by itself, a finding of misconduct ([§11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](#111-market-concentration-threshold-mechanism-adopter-tunable)).
 - Where the same arrangement also falls short of [Article V-A](core_04.000_rights_part_a.md#article-v-a-dependency-mapping-and-resource-flow-transparency) (*Dependency Mapping and Resource-Flow Transparency*) or [Article V-B](core_04.000_rights_part_a.md#article-v-b-cross-system-fairness-and-sustainability) (*Cross-System Fairness and Sustainability*), both apply: concentration scrutiny is added on top of **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) and does not replace it.
 - In system alignment certification, a system that becomes a choke point for dependents who cannot realistically switch is stepped up on those facts under [Subcore 8-B §6.3.5 System Class Scaling and Escalation](subcore_08.020_system_alignment_certification_evaluation.md#635-system-class-scaling-and-escalation) and [Subcore 8-B §3.2 How system class scales every evaluation](subcore_08.020_system_alignment_certification_evaluation.md#32-how-system-class-scales-every-evaluation). A crossed threshold there is further evidence, and a threshold that is unset or set too high does not delay the step-up.
 

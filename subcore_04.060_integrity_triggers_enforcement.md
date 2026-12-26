@@ -411,18 +411,38 @@ A verified finding has one or more of these outcomes:
 
 *In plain terms: most integrity failures are dealt with as ordinary violations. Some are serious enough to be anti-constitutional misconduct. A verified trigger finding that may be that serious is sent to the misconduct process, which decides it separately.*
 
-**Referral:**
+Most triggers end with [§4 What a Trigger Sets Off](#4-what-a-trigger-sets-off). This section covers the ones that may be anti-constitutional misconduct.
+
+<a id="51-referral"></a>
+
+#### 5.1 Referral
+
+*In plain terms: a serious proven trigger is passed to the misconduct process, and nothing else waits for it.*
+
+Referral works as follows:
 
 - **When:** A verified trigger finding that may meet the [Chapter Fourteen §5 Criteria Set](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) is referred for anti-constitutional-misconduct assessment under Chapter Fourteen.
 - **Separate decision:** The trigger finding is not itself an anti-constitutional-misconduct designation, and the outcomes of [§4 What a Trigger Sets Off](#4-what-a-trigger-sets-off) do not wait for it.
 
-**Named floors:** These may be alleged as **anti-constitutional misconduct**:
+<a id="52-named-floors"></a>
+
+#### 5.2 Named Floors
+
+*In plain terms: these three acts can be put to the misconduct process.*
+
+These may be alleged as **anti-constitutional misconduct**:
 
 - **Recusal failure:** a verified failure to recuse while impartiality was materially compromised;
 - **Flooding:** purposeful or reckless flooding with inauthentic voices; and
 - **Bribery:** bribery or improper benefit exchange.
 
-**Map from trigger category to misconduct pattern:**
+<a id="53-map-from-trigger-category-to-misconduct-pattern"></a>
+
+#### 5.3 Map from Trigger Category to Misconduct Pattern
+
+*In plain terms: this table shows which misconduct pattern to read first for each kind of trigger.*
+
+Each trigger category has a starting pattern:
 
 | Trigger category | Starting pattern in [Subcore 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) |
 |---|---|

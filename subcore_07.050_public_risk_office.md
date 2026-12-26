@@ -40,7 +40,7 @@ Subcore 7-E is the constitutional owner of the **Public Risk Register**, **publi
 
 - [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) states how every actor engages risk. Each actor still assesses its own risks, as [Subcore 9-E §3.4 Risks of New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#34-risks-of-new-material-authority) and its own governing text require. This office watches from outside and does not take over that duty.
 - [Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) keep the shared standards for measuring risk and decide technical questions. The office applies those standards and refers questions to those forums. It does not set standards or decide.
-- Other offices work beside it as equals, as [§7 Working with the Other Offices](#7-working-with-the-other-offices) sets out:
+- Other offices work beside it, as [§7 Working with the Other Offices](#7-working-with-the-other-offices) sets out:
   - the Public Information Office ([Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office)) produces official statistics and measures constitutional results;
   - the Public Stewardship Office ([Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here)) keeps the Long-Term Risk Register;
   - the Public Policy Office ([Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do)) evaluates proposals; and
@@ -55,7 +55,7 @@ Subcore 7-E is the constitutional owner of the **Public Risk Register**, **publi
   - refers risks to the forums and other bodies that can act on them ([§6 Referral](#6-referral)).
 - **Its bounds:**
   - works within firm limits on its power and accuracy-based incentives ([§3.3 Limits on Power and Accuracy Incentives](#33-limits-on-power-and-accuracy-incentives));
-  - works with the other offices as an equal ([§7 Working with the Other Offices](#7-working-with-the-other-offices)); and
+  - [§7 Working with the Other Offices](#7-working-with-the-other-offices): works with the other offices; and
   - keeps a public trail of its work, including its track record of past warnings against what happened, and can be audited and challenged ([§8 Records, Audit, and Challenge](#8-records-audit-and-challenge)).
 
 **Out of scope:**
@@ -116,7 +116,7 @@ Subcore 7-E is the constitutional owner of the **Public Risk Register**, **publi
 
 - Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
 - Read with:
-  - [Chapter Seven §3.5 Separation from Other Independent Bodies](core_07.000_independent_bodies.md#35-separation-from-other-independent-bodies) (7.000 §3.5);
+  - [Chapter Seven §3.5 Equal and Separate Bodies](core_07.000_independent_bodies.md#35-equal-and-separate-bodies) (7.000 §3.5);
   - [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies) (7.000 §3.8); and
   - [Subcore 7-F §3 Independence and Placement](subcore_07.060_public_safety_office.md#3-independence-and-placement).
 
@@ -147,7 +147,7 @@ The competency gate, youth seat, and terms are set for risk assessment:
 The office adds these safeguards for warnings and separation from the statistics offices:
 
 - **Market-moving information:** [Chapter Seven §6.6 Market-Moving Information, Gifts, and Conflicts](core_07.000_independent_bodies.md#66-market-moving-information-gifts-and-conflicts) applies in full, because a warning can move prices.
-- **Kept apart:** under [Chapter Seven §3.5 Separation from Other Independent Bodies](core_07.000_independent_bodies.md#35-separation-from-other-independent-bodies), its decision-makers stay separate from those of the Public Information Office and the Public Safety Office, whose outcome data scores its warnings, even where [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies) applies.
+- **Kept apart:** under [Chapter Seven §3.5 Equal and Separate Bodies](core_07.000_independent_bodies.md#35-equal-and-separate-bodies), its decision-makers stay separate from those of the Public Information Office and the Public Safety Office, whose outcome data scores its warnings, even where [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies) applies.
 
 <a id="33-limits-on-power-and-accuracy-incentives"></a>
 #### 3.3 Limits on Power and Accuracy Incentives
@@ -427,9 +427,9 @@ A referral sends the office's finding and evidence to the receiving body on thes
 
 #### 7.1 Information, Stewardship, and Safety Offices
 
-These three offices supply outcome data, long-horizon coordination, and safety records as equals:
+These three offices supply outcome data, long-horizon coordination, and safety records:
 
-- **The Public Information Office:** the two offices are equals, and neither is under the other:
+- **The Public Information Office:** each office uses the other's work:
   - **What this office uses:** the Public Information Office's published statistics and its confidence ladder;
   - **What it gives back:** the Public Information Office measures constitutional results, which include how risk to others has changed over time, and this office publishes its register so that measurement can use it; and
   - **How warnings are scored:** this office's past warnings are scored against outcome data that the Public Information Office publishes, under [§8 Records, Audit, and Challenge](#8-records-audit-and-challenge). Where no such data exists, this office says so.
@@ -438,15 +438,19 @@ These three offices supply outcome data, long-horizon coordination, and safety r
   - **The Public Stewardship Office:** longer-term risks, in its Long-Term Risk Register;
   - **Environmental stress:** this office monitors it at every horizon, under [§4.5 Environmental Stress](#45-environmental-stress); and
   - **Shared risks:** where a risk is in both registers, each entry links the other, and each office keeps its own findings. A risk that moves from one horizon to the other is passed on with its history.
-- **The Public Safety Office:** [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) records what happened, and this office judges what may happen. This office uses its safety data — in totals unless that office's rules allow more — for its findings and for practice-license and clearance reviews, and may score its past warnings against that office's outcome data.
+- **The Public Safety Office:**
+  - **Different work:** [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) records what happened, and this office judges what may happen.
+  - **Safety data:** this office uses that office's safety data, in totals unless that office's rules allow more, for its findings and for practice-license and clearance reviews, and may score its past warnings against that office's outcome data.
+- **The Public Inspection Office:** the two offices prepare the yearly safety-inspection program and its random sample together under [Subcore 7-AA §4 Choosing What to Inspect](subcore_07.270_public_inspection_office.md#4-choosing-what-to-inspect). This office supplies its view of where risk is highest, uses the results to correct its ratings, and directs no inspection.
 
-#### 7.2 Policy, Research, and Public Health Offices
+#### 7.2 Policy, Research, Health, and Housing Offices
 
-These three offices exchange proposal inputs, scientific evaluations, and health warnings without directing one another:
+These four offices exchange proposal inputs, scientific evaluations, health warnings, and danger forecasts without directing one another:
 
 - **The Public Policy Office:** where a proposal bears on a risk in the register — or where the Public Policy Office, an assembly, or a governing authority requests a risk analysis — this office provides an open, independent risk finding for that evaluation ([Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do)). It does not replace the Public Policy Office's overall evaluation of the proposal.
 - **The Public Research Evaluation Office:** this office may ask [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) for priority evaluations of scientific claims material to its findings, and may use that office's published ratings and registry, as [Subcore 7-J §7 Working with the Other Offices](subcore_07.100_public_research_evaluation_office.md#7-working-with-the-other-offices) provides. It does not direct that office's methods or findings.
 - **The Public Health Office:** [Subcore 7-Y Public Health Office](subcore_07.250_public_health_office.md#subcore-7-y-public-health-office) notifies this office when it publishes public-health warnings so this office can record cross-domain health risks in the Public Risk Register without duplicating health-specific alerts.
+- **The Public Housing Office:** this office supplies its forecasts of flood, wildfire, and similar dangers for rulings under [Subcore 7-Z §7.2 Ruling on Long-Term Viability](subcore_07.260_public_housing_office.md#72-ruling-on-long-term-viability). It does not make the ruling.
 
 #### 7.3 Standards, Root-Cause, Audit, and Compensation Offices
 
@@ -507,6 +511,8 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Calibration:** whether findings stated at a given confidence prove right about as often as that confidence says.
 - **Environmental stress:** how closely its past estimates of the total and its trend match what was later measured.
 - **Timeliness:** time from a report or referral to a published finding, and findings overturned on challenge.
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include which early signs come before harm, and why some risks rise together.
 
 **Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 

@@ -49,7 +49,7 @@ Subcore 7-U is the constitutional owner of the **custody of every Independent Bo
   - releases reserve funds to a body by rule (§6 *Releasing Funds*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies as an equal (§7 *Working with Other Bodies*); and
+  - works with other bodies (§7 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office holds and pays out money it does not own. It does not:
@@ -230,10 +230,10 @@ The office watches whether each tier could pay for an emergency today, on these 
 The office releases reserve funds on these terms:
 
 - **What it checks:** on a body's request, the office checks only that:
-  - the draw is of a kind that Chapter Seven §4 (*Protected Funding*) allows, shown by a published shortfall or a late budget, or by the body's published surge figures for a draw that leaves the reserve at or above its minimum; and
+  - the draw is of a kind that Chapter Seven §4 (*Protected Funding*) allows, shown by a published shortfall or a late budget, or by the body's published surge figures or program costs for a draw that leaves the reserve at or above its minimum; and
   - the account holds enough.
 - **Emergency response reserves:** on a tier's request, the office checks only that a declaration is in force, that the draw is of a kind [Chapter Eighteen §8.6 Unlocking Reserve Funding](core_18.000_assemblies.md#86-unlocking-reserve-funding) allows, and that the account holds enough. It pays on the day it is asked, and does not hold the payment back while the Public Audit Office verifies it.
-- **How fast:** for every other draw, it pays by the payment date the body names, and never later than the Tier A outer bound of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). A surge draw is paid on the body's published figures and is not held back while the Public Audit Office verifies them.
+- **How fast:** for every other draw, it pays by the payment date the body names, and never later than the Tier A outer bound of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). A draw for a surge or for program costs is paid on the body's published figures and is not held back while the Public Audit Office verifies them.
 - **No conditions:** it may not refuse, delay, reduce, or attach any condition to a release that meets these terms, and may not ask about or weigh the body's decisions or work.
 - **Wrongful draws:** where verified figures later show that a draw was not of an allowed kind, the office publishes the finding and the body restores the amount on a published schedule. Misstated figures are dealt with under *Challenge and anti-manipulation* in [Chapter Seven §5.2 Starting and Ending a Surge](core_07.000_independent_bodies.md#52-starting-and-ending-a-surge).
 - **When a body ends:** where a body is dissolved or merged, its accounts pass to the body that takes over its duties, or, where none does, return to whoever paid them, by a rule published in advance.
@@ -307,6 +307,8 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Contributions:** the share of scheduled contributions that arrive late, short, or as lump sums, by payer;
 - **Ready money:** the share of each account held in ready form against the draws it may face; and
 - **Kept value:** the pool's purchasing power after costs, against the published policy.
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why some payers contribute late, and how money held in reserve best keeps its value.
 
 **Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 

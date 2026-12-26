@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core and the subcore, read as one text. It contains **Chapter Seven**, *Independent Bodies*: its purpose (§1), why it exists (§2), what makes a body independent (§3), how such a body is funded (§4), how it adds capacity in a surge (§5), how it handles information and answers for its work (§6), and the bodies this Constitution creates (§7). Until 2026-11-20, §3 was Chapter Six §11.
 >
 > **Upstream:** [core_06.000_functional_independence_separation_of_duties.md](core_06.000_functional_independence_separation_of_duties.md) (Chapter Six)
-> **Attached subcore files:** [Subcore 7-A Electoral Office](subcore_07.010_electoral_office.md#subcore-7-a-electoral-office), [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do), [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here), [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office), [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office), [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office), [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office), [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office), [Subcore 7-I Public Disclosure Office](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office), [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office), [Subcore 7-K Public Creation and Invention Office](subcore_07.110_public_creation_and_invention_office.md#subcore-7-k-public-creation-and-invention-office), [Subcore 7-L Public Remedy and Restoration Office](subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office), [Subcore 7-M Public Backup Office](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office), [Subcore 7-N Public Compensation Office](subcore_07.140_public_compensation_office.md#subcore-7-n-public-compensation-office), [Subcore 7-O Public Consular and Treaty Office](subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office), [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office), [Subcore 7-Q Public Ecology Office](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office), [Subcore 7-R Public Contracting Office](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office), [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office), [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office), [Subcore 7-U Public Reserve Office](subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office), [Subcore 7-V Public Education Office](subcore_07.220_public_education_office.md#subcore-7-v-public-education-office), [Subcore 7-W Exceptional Powers Review Office](subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office), [Subcore 7-X Public Intelligence Office](subcore_07.240_public_intelligence_office.md#subcore-7-x-public-intelligence-office), and [Subcore 7-Y Public Health Office](subcore_07.250_public_health_office.md#subcore-7-y-public-health-office) hold the operating rules of the offices listed in §7.
+> **Attached subcore files:** [Subcore 7-A Electoral Office](subcore_07.010_electoral_office.md#subcore-7-a-electoral-office), [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do), [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here), [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office), [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office), [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office), [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office), [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office), [Subcore 7-I Public Disclosure Office](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office), [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office), [Subcore 7-K Public Creation and Invention Office](subcore_07.110_public_creation_and_invention_office.md#subcore-7-k-public-creation-and-invention-office), [Subcore 7-L Public Remedy and Restoration Office](subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office), [Subcore 7-M Public Backup Office](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office), [Subcore 7-N Public Compensation Office](subcore_07.140_public_compensation_office.md#subcore-7-n-public-compensation-office), [Subcore 7-O Public Consular and Treaty Office](subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office), [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office), [Subcore 7-Q Public Ecology Office](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office), [Subcore 7-R Public Contracting Office](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office), [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office), [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office), [Subcore 7-U Public Reserve Office](subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office), [Subcore 7-V Public Education Office](subcore_07.220_public_education_office.md#subcore-7-v-public-education-office), [Subcore 7-W Exceptional Powers Review Office](subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office), [Subcore 7-X Public Intelligence Office](subcore_07.240_public_intelligence_office.md#subcore-7-x-public-intelligence-office), [Subcore 7-Y Public Health Office](subcore_07.250_public_health_office.md#subcore-7-y-public-health-office), [Subcore 7-Z Public Housing Office](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office), and [Subcore 7-AA Public Inspection Office](subcore_07.270_public_inspection_office.md#subcore-7-aa-public-inspection-office) hold the operating rules of the offices listed in §7.
 > **Next:** [subcore_07.010_electoral_office.md](subcore_07.010_electoral_office.md) (Subcore 7-A)
 
 </details>
@@ -48,8 +48,10 @@
   - [Subcore 7-U Public Reserve Office](subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office);
   - [Subcore 7-V Public Education Office](subcore_07.220_public_education_office.md#subcore-7-v-public-education-office);
   - [Subcore 7-W Exceptional Powers Review Office](subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office);
-  - [Subcore 7-X Public Intelligence Office](subcore_07.240_public_intelligence_office.md#subcore-7-x-public-intelligence-office); and
-  - [Subcore 7-Y Public Health Office](subcore_07.250_public_health_office.md#subcore-7-y-public-health-office).
+  - [Subcore 7-X Public Intelligence Office](subcore_07.240_public_intelligence_office.md#subcore-7-x-public-intelligence-office);
+  - [Subcore 7-Y Public Health Office](subcore_07.250_public_health_office.md#subcore-7-y-public-health-office);
+  - [Subcore 7-Z Public Housing Office](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office); and
+  - [Subcore 7-AA Public Inspection Office](subcore_07.270_public_inspection_office.md#subcore-7-aa-public-inspection-office).
 </details>
 
 <br>
@@ -211,19 +213,23 @@ Once seated, an Independent Body's decision-makers are protected and kept free o
 - **Seats:** it publishes a seat map that places all four seats under [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) and [Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) for each of its materially binding acts.
 - **No dual roles:** under [Chapter Two §17.8 One Public Primary Role](core_02.050_governance_incentive_application.md#178-one-public-primary-role), no holder of a decision seat in the body may at the same time hold a Primary Role in another public institution, and never in a body it funds, checks, or measures, or hold a [material stake](core_00.000_preamble.md#material-stake) in a matter before it. No one may at the same time hold a seat in the Independent Body and a seat in any assembly, executive, or forum whose members are elected or drawn by that body.
 
-<a id="35-separation-from-other-independent-bodies"></a>
-#### 3.5 Separation from Other Independent Bodies
+<a id="35-equal-and-separate-bodies"></a>
+#### 3.5 Equal and Separate Bodies
 
-*In plain terms: independent bodies share no decision-makers or money, none directs another, and none passes another personal data gathered for statistics, though each may use what the others publish.*
+*In plain terms: independent bodies work together as equals. None is above another or gives it orders. They share no decision-makers or money, and none passes another personal data gathered for statistics, though each may use what the others publish.*
 
-Each Independent Body is separate from every other, so that none can bend another's work, and a designating text need not list the bodies it is kept apart from:
+Independent Bodies work with one another as equals. None ranks above another, whatever its size, budget, or subject, and a designating text need not repeat this. Where one body's duty is to check, inspect, or fund another, it uses only the powers its own rules give it for that duty, and gains no other say over that body. If two bodies disagree and cannot settle it, each publishes its reasons, and a forum decides any question of duty or power between them.
 
-- **Own seats:** each has its own competency gate, pool, and draw, and *No dual roles* in [§3.4 Removal, Seats, and Dual Roles](#34-removal-seats-and-dual-roles) bars holding a decision seat in one and a Primary Role in another;
-- **Own money:** each has its own funding floor and reserve under [§4 Protected Funding](#4-protected-funding). None sets, reduces, delays, or attaches conditions to another's funding, and a body that pays another does so only by the published formula under *Own track* in [§4 Protected Funding](#4-protected-funding);
-- **No direction either way:** none directs another's methods, records, findings, warnings, ratings, or releases;
-- **No personal data across:** personal data that a body collected for statistics, research, or a census never passes to another body. Other personal data passes only under *Not passed on* in [§6.1 Information Handling and Privacy](#61-information-handling-and-privacy), and each such transfer is logged;
-- **Published work is open:** each may use what another publishes, such as its statistics, ratings, registers, and methods. That use gives it no say over that work; and
-- **Separate when shared:** where [§3.8 Scaling and Shared Bodies](#38-scaling-and-shared-bodies) lets a small adopter share buildings, clerks, or systems between bodies, each still keeps its own decision seats, competency gate, funding floor, and release calendar, and the data rules above still hold.
+Each Independent Body is also separate from every other, so that none can bend another's work, and a designating text need not list the bodies it is kept apart from:
+
+- **Kept apart:**
+  - **Own seats:** each has its own competency gate, pool, and draw, and *No dual roles* in [§3.4 Removal, Seats, and Dual Roles](#34-removal-seats-and-dual-roles) bars holding a decision seat in one and a Primary Role in another;
+  - **Own money:** each has its own funding floor and reserve under [§4 Protected Funding](#4-protected-funding). None sets, reduces, delays, or attaches conditions to another's funding, and a body that pays another does so only by the published formula under *Own track* in [§4 Protected Funding](#4-protected-funding); and
+  - **Separate when shared:** where [§3.8 Scaling and Shared Bodies](#38-scaling-and-shared-bodies) lets a small adopter share buildings, clerks, or systems between bodies, each still keeps its own decision seats, competency gate, funding floor, and release calendar, and the data rules below still hold; and
+- **What passes between them:**
+  - **No direction either way:** none directs another's methods, records, findings, warnings, ratings, or releases;
+  - **No personal data across:** personal data that a body collected for statistics, research, or a census never passes to another body. Other personal data passes only under *Not passed on* in [§6.1 Information Handling and Privacy](#61-information-handling-and-privacy), and each such transfer is logged; and
+  - **Published work is open:** each may use what another publishes, such as its statistics, ratings, registers, and methods. That use gives it no say over that work.
 
 <a id="36-monitoring-its-own-work"></a>
 #### 3.6 Monitoring Its Own Work
@@ -233,7 +239,8 @@ Each Independent Body is separate from every other, so that none can bend anothe
 Each Independent Body applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own processes, on these terms:
 
 - **Its own section:** its governing text has a section that says which processes it watches;
-- **Capacity always watched:** that section always includes its capacity figures under [§5.1 Capacity Figures and Thresholds](#51-capacity-figures-and-thresholds); and
+- **Capacity always watched:** that section always includes its capacity figures under [§5.1 Capacity Figures and Thresholds](#51-capacity-figures-and-thresholds);
+- **Leads to research:** where its data raise a question that it cannot answer, it publishes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research); and
 - **Verified:** the Public Audit Office verifies its monitoring under Subcore 2-A, except the Public Audit Office's own, which an independent auditor verifies.
 
 <a id="37-forum-families"></a>
@@ -288,7 +295,7 @@ These protections apply without reduction:
 <a id="4-protected-funding"></a>
 ### 4. Protected Funding
 
-*In plain terms: whoever pays a body could steer it, so its funding floor is set by a published formula for each yearly funding cycle (the adopter's fiscal year). A change to the formula takes effect only in the next cycle. One reserve, of at least one cycle's floor and built up to three by default, keeps the body paid in a shortfall while the payer raises the money, by standby taxes if the assembly does not act, and also pays for surges in its work, down to its minimum. The floor is cut during a cycle only as a last resort, under a rule published in advance that applies to every funded body alike. The Public Reserve Office holds every body's reserve, out of reach of whoever pays it.*
+*In plain terms: whoever pays a body could steer it, so its funding floor is set by a published formula for each yearly funding cycle (the adopter's fiscal year). A change to the formula takes effect only in the next cycle. One reserve covers everything the body spends, its own costs and its programs alike. It holds at least one cycle's spending and is built up to three by default. It keeps the body and its programs paid in a shortfall while the payer raises the money, by standby taxes if the assembly does not act. It also pays for surges in its work and for years when a program costs more than planned, down to its minimum. The floor is cut during a cycle only as a last resort, under a rule published in advance that applies to every funded body alike. The Public Reserve Office holds every body's reserve, out of reach of whoever pays it.*
 
 Every Independent Body named under [§3 What Makes a Body Independent](#3-what-makes-a-body-independent) meets the three subsections below, in addition to the rest of the standard requirements. Its funding is adequate to its duties and is protected so that whoever pays it cannot steer it.
 
@@ -308,12 +315,12 @@ The floor is set on its own track, apart from those the body checks:
 <a id="42-the-reserve"></a>
 #### 4.2 The Reserve
 
-The body holds one reserve, which buffers it against the fiscal failures of whoever pays it and pays for surges in its work:
+The body holds one reserve, which buffers it against the fiscal failures of whoever pays it and pays for surges in its work. It is measured against the body's **full yearly spending**, which is all that the body spends in a [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) on its own costs and on the programs it runs or funds. Money that the body only collects, holds, or passes on for others does not count.
 
 - **How much:**
-  - **Minimum:** the reserve holds at least the body's floor for one [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle). Once the reserve has first reached its minimum, a reserve below it is a shortfall in the body's funding;
-  - **Target:** the published target is, by default, the body's floor for three funding cycles. A designating text may set a higher target, never a lower one; and
-  - **At target:** once the reserve reaches its target, scheduled contributions stop. They resume only to restore the reserve after a draw, or to bring it up to a higher target when the floor rises, and returns earned on the reserve stay in it.
+  - **Minimum:** the reserve holds at least the body's full yearly spending for one funding cycle. Once the reserve has first reached its minimum, a reserve below it is a shortfall in the body's funding;
+  - **Target:** the published target is, by default, the body's full yearly spending for three funding cycles, counting rare and severe years in what its programs are expected to cost. A separate program reserve that a designating text sets up counts toward it. A designating text may set a higher target, never a lower one; and
+  - **At target:** once the reserve reaches its target, scheduled contributions stop. They resume only to restore the reserve after a draw, or to bring it up to a higher target when the spending rises, and returns earned on the reserve stay in it.
 - **Building and restoring it:**
   - **Building up:** from the time the body begins its work, whoever pays it makes a contribution to the Public Reserve Office every month, in equal monthly amounts on a published schedule that reaches the minimum by the end of the third funding cycle and the target by the end of the eighth;
   - **No lump sums:** the monthly amount may be raised only by a published change that holds for a whole funding cycle, never by a one-off lump sum, and a missed month is not made good by a later lump sum alone;
@@ -324,7 +331,8 @@ The body holds one reserve, which buffers it against the fiscal failures of whoe
   - **Value kept:** it is held in safe and readily available form chosen to keep its purchasing power, never in assets issued by anyone the body funds, checks, measures, or decides about;
   - **Published:** its balance, minimum, target, schedule, contributions, and every draw are published.
 - **What it may pay for:**
-  - **The floor in a shortfall:** keeping the body's floor paid during a shortfall or a late budget, under [§4.3 Shortfalls](#43-shortfalls), down to zero if needed;
+  - **A shortfall:** keeping the body's floor paid first, and then its programs, during a shortfall or a late budget, under [§4.3 Shortfalls](#43-shortfalls). The floor may draw the reserve down to zero. Programs may draw it down to one cycle's floor;
+  - **Costly program years:** paying what the body's programs owe under its published rules when that costs more than planned, down to the reserve's minimum;
   - **Surge capacity:** paying for surge capacity under [§5.3 Paying for a Surge](#53-paying-for-a-surge), down to the reserve's minimum and no further, so that a surge never spends the part that buffers a fiscal failure. Surge capacity means called-in members of the body's emergency reserve roster under [Chapter Two §15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster), temporary qualified staff or cross-adopter surge assistance, and accelerated reserve training; and
   - **Nothing else:** it may not be lent, pledged as security, used to reward or penalize anyone, or spent on unrelated capital projects, perks, or any other purpose.
 
@@ -337,10 +345,10 @@ Taking money from the reserve for a purpose these rules do not allow, or holding
 <a id="43-shortfalls"></a>
 #### 4.3 Shortfalls
 
-Where the money for its floor falls short, the payer raises the money before the reserve bears the loss, in this order:
+Where the money for its floor or its programs falls short, the payer raises the money before the reserve bears the loss, in this order:
 
 1. **Published:** whoever pays the body publishes the shortfall and its cause.
-2. **Bridged:** the reserve keeps the floor paid at once, so that the body's work does not stop while money is raised.
+2. **Bridged:** the reserve keeps the floor and the body's programs paid at once, so that its work does not stop while money is raised.
 3. **Raised:** the governing authority covers the shortfall, and refills what the reserve paid, within the Tier A outer bound of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). Where the assembly does not act in time, the Public Tax Office switches on standby tax steps to cover it under [Subcore 7-H §6.1 Raising the Money](subcore_07.080_public_tax_office.md#61-raising-the-money).
 4. **Last resort:** the floor is reduced only where the reserve has fallen to zero and the standby tax schedule is fully switched on and still falls short. Any reduction:
    - is made by a rule published in advance that applies alike to every body paid from the same source, never case by case;
@@ -411,6 +419,8 @@ A surge adds qualified staff quickly without lowering the bar or packing the bod
   - **Surge experience counts:** time served in a temporary promotion, and the competence shown in it, is recorded under Chapter Eleven §3.2 (*Competency Bars and Clearances*) and counts toward the ordinary route. Among candidates who meet the same published bar for that role, a sentient whose surge service in it met the published standard is considered first for the next opening. This priority never applies to a decision seat, which is filled only by the body's own draw; and
 - **Forum-specific additions:** for forum families, [Chapter Seventeen §7 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) adds emergency panels and preliminary rulings on top of this floor.
 
+**Contracted work:** an institution that needs outside work at short notice uses standing contracts agreed in advance under [Subcore 7-R §4.1 Standing Contracts](subcore_07.180_public_contracting_office.md#41-standing-contracts).
+
 <a id="55-persistent-surge"></a>
 #### 5.5 Persistent Surge
 
@@ -443,7 +453,7 @@ The body takes in and gives out personal data only as follows:
 - **Typed on intake:** it types each item of data it collects under [Subcore 4-A §3 Determination of Classification](subcore_04.010_data_types.md#3-determination-of-classification), and handles each type by the access, storage, and transfer rules of its band under [Subcore 4-A §4 Access-posture bands](subcore_04.010_data_types.md#4-access-posture-bands);
 - **Only what its duties need:** it collects only the personal data its published duties need, keeps it no longer than a published retention period, and uses it only for the duty it was collected for;
 - **Clear notice:** when it collects personal data from a sentient, it explains the purpose and handling of the information when it collects it; and
-- **Not passed on:** it does not give personal data to the governing authority, to any body or party it serves, funds, checks, measures, or decides about, or to anyone else, except where its designating text or a published lawful exception requires it, and each such transfer is logged and its kind and number published.
+- **Not passed on:** beyond the default for every public institution in [Subcore 4-B §5.5 Sharing between Public Institutions](subcore_04.020_data_governance_and_control.md#55-sharing-between-public-institutions), it does not give personal data to the governing authority, to any body or party it serves, funds, checks, measures, or decides about, or to anyone else, except where its designating text or a published lawful exception requires it, and each such transfer is logged and its kind and number published.
 
 <a id="612-publishing"></a>
 ##### 6.1.2 Publishing
@@ -620,6 +630,7 @@ flowchart TB
         V["Education"]
         O["Consular and Treaty"]
         L["Remedy and Restoration"]
+        Z["Housing"]
     end
     subgraph IS["Information services"]
         D["Information"]
@@ -631,6 +642,7 @@ flowchart TB
         C["Stewardship"]
         B["Policy"]
         G["Audit"]
+        AA["Inspection"]
         M["Backup"]
         W["Exceptional Powers Review"]
     end
@@ -696,12 +708,13 @@ Every adopter has these offices, grouped as in the chart:
 - **Public Education Office** ([Subcore 7-V](subcore_07.220_public_education_office.md#subcore-7-v-public-education-office)): publishes open learning guidance and gives free, equal competency testing to learners in group settings and to individual, self-paced learners. *Works with:* Stewardship, Information, Research Evaluation, Backup, Standards.
 - **Public Consular and Treaty Office** ([Subcore 7-O](subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office)): gives consular protection and travel credentials on equal rules and keeps the public Treaty and External-Obligations Register. *Works with:* Policy, Disclosure.
 - **Public Remedy and Restoration Office** ([Subcore 7-L](subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office)): tracks ordered remedies and restitution through to delivery, and runs reassessment intake and staged re-entry. *Works with:* Safety, Audit, and the forums whose orders it tracks.
+- **Public Housing Office** ([Subcore 7-Z](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office)): watches housing need and cost, helps every sentient get and keep a home, treats shared home hazards such as pests, radon, and bad air for a whole building or area, closes homes that are too dangerous, and rules with a technical forum on where homes can last. *Works with:* Information, Safety, Inspection, Health, Standards, Contracting, Infrastructure.
 
 **Information services:**
 
-- **Public Information Office** ([Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office)): measures constitutional results and produces official statistics, including the census. *Works with:* Electoral, Policy, Stewardship, Risk, Safety, Disclosure, Research Evaluation, Compensation, Infrastructure, Education.
+- **Public Information Office** ([Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office)): measures constitutional results and produces official statistics, including the census. *Works with:* Electoral, Policy, Stewardship, Risk, Safety, Disclosure, Research Evaluation, Compensation, Infrastructure, Education, Housing.
 - **Public Disclosure Office** ([Subcore 7-I](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office)): keeps one public register of who tries to influence the bodies that decide for others, and checks declarations against records. *Works with:* Electoral, Information, Consular and Treaty, Contracting.
-- **Public Safety Office** ([Subcore 7-F](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office)): collects and publishes incident, injury, near-miss, and outcome data, and runs the public incident-reporting route. *Works with:* Stewardship, Information, Risk, Research Evaluation, Remedy and Restoration, Standards, Root-Cause Evaluation.
+- **Public Safety Office** ([Subcore 7-F](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office)): collects and publishes incident, injury, near-miss, and outcome data, and runs the public incident-reporting route, which passes every immediate danger to the inspectors automatically. *Works with:* Audit, Inspection, Stewardship, Information, Risk, Research Evaluation, Remedy and Restoration, Standards, Root-Cause Evaluation, Health, Housing.
 - **Public Intelligence Office** ([Subcore 7-X](subcore_07.240_public_intelligence_office.md#subcore-7-x-public-intelligence-office)): assesses threats from outside the adopter using open sources only, and sets vetting standards and gives security advice to public bodies. *Works with:* Risk, Consular and Treaty, Disclosure, Exceptional Powers Review, and the defense forces.
 
 **Governance and oversight:**
@@ -709,6 +722,7 @@ Every adopter has these offices, grouped as in the chart:
 - **Public Stewardship Office** ([Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here)): looks decades ahead, publishes the Long-Term Outlook, reviews stewardship plans, and runs the Stewardship Fund. *Works with:* Policy, Information, Risk, Safety, Tax, Research Evaluation, Creation and Invention, Compensation, Infrastructure, Ecology, Education.
 - **Public Policy Office** ([Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do)): evaluates what a consequential proposal is likely to do before the decision, and reviews it after. *Works with:* Stewardship, Information, Tax, Research Evaluation, Consular and Treaty, Infrastructure.
 - **Public Audit Office** ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)): verifies the figures this Constitution attaches consequences to, and is the auditor of last resort. *Works with:* every body.
+- **Public Inspection Office** ([Subcore 7-AA](subcore_07.270_public_inspection_office.md#subcore-7-aa-public-inspection-office)): inspects workplaces and public places for safety, by risk and by random draw, and can stop an immediate danger until it is made safe, with every stop reviewed by a technical forum. *Works with:* Safety, Risk, Audit, Standards, Housing.
 - **Public Backup Office** ([Subcore 7-M](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office)): lends trained sentients to public institutions that cannot keep up, runs open cross-training, and keeps the public register of handovers. *Works with:* Compensation, Reserve, Education, and every public institution.
 - **Exceptional Powers Review Office** ([Subcore 7-W](subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office)): reviews every use of force, detention, and covert measures by an exceptional-powers body, and investigates deaths, serious injuries, and complaints of abuse. *Works with:* Audit, Remedy and Restoration, Root-Cause Evaluation, Intelligence, and every exceptional-powers body.
 
@@ -716,20 +730,20 @@ Every adopter has these offices, grouped as in the chart:
 
 - **Public Tax Office** ([Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office)): assesses and collects the taxes assemblies enact, forecasts revenue and debt, pays protected commitments first, and runs the fiscal brake. *Works with:* Policy, Stewardship, Infrastructure, Ecology, Reserve, and every body whose floor it pays.
 - **Public Compensation Office** ([Subcore 7-N](subcore_07.140_public_compensation_office.md#subcore-7-n-public-compensation-office)): sets the pay of public roles by published formula and holds deferred outcome rewards. *Works with:* Stewardship, Information, Risk, Backup, Contracting.
-- **Public Contracting Office** ([Subcore 7-R](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office)): runs open public bidding and keeps the public record of each contractor's owners and past performance. *Works with:* Disclosure, Compensation, Infrastructure, Ecology, Standards.
+- **Public Contracting Office** ([Subcore 7-R](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office)): runs open public bidding, sets up standing contracts for any public institution, and keeps the public record of each contractor's owners and past performance. *Works with:* Disclosure, Compensation, Infrastructure, Ecology, Standards, Housing.
 - **Public Reserve Office** ([Subcore 7-U](subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office)): holds every Independent Body's reserve in its own account and releases funds by rule. *Works with:* Tax, Audit, Backup, and every body whose reserve it holds.
 
 **Technical:**
 
-- **Public Risk Office** ([Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office)): watches material risks to others in every field, monitors environmental stress as a primary responsibility, keeps the Public Risk Register, and warns early. *Works with:* Stewardship, Information, Safety, Policy, Research Evaluation, Compensation, Standards, Root-Cause Evaluation, Ecology, Health.
+- **Public Risk Office** ([Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office)): watches material risks to others in every field, monitors environmental stress as a primary responsibility, keeps the Public Risk Register, and warns early. *Works with:* Stewardship, Information, Safety, Inspection, Policy, Research Evaluation, Compensation, Standards, Root-Cause Evaluation, Ecology, Health.
 - **Public Research Evaluation Office** ([Subcore 7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office)): rates the research claims that public decisions rely on, commissions replications, and keeps the public registry of replications and corrections. *Works with:* Policy, Stewardship, Information, Risk, Safety, Creation and Invention, Ecology, Standards, Education.
 - **Public Root-Cause Evaluation Office** ([Subcore 7-T](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office)): assigns independent leads for root-cause analyses and keeps the public register of lessons across bodies. *Works with:* Risk, Safety, and any body whose failure it analyzes.
-- **Public Standards Office** ([Subcore 7-S](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office)): publishes free, open, vendor-neutral technical standards, reference designs, and verification registries. *Works with:* Risk, Safety, Research Evaluation, Infrastructure, Ecology, Contracting, Education.
-- **Public Health Office** ([Subcore 7-Y](subcore_07.250_public_health_office.md#subcore-7-y-public-health-office)): watches population health, distributes vaccines free, keeps essential medicines affordable, puts prevention first, treats mental health as health, and advises in health emergencies. *Works with:* Information, Risk, Safety, Research Evaluation, Standards, Contracting, Creation and Invention, Ecology, Education.
+- **Public Standards Office** ([Subcore 7-S](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office)): publishes free, open, vendor-neutral technical standards, reference designs, and verification registries. *Works with:* Risk, Safety, Inspection, Research Evaluation, Infrastructure, Ecology, Contracting, Education, Housing.
+- **Public Health Office** ([Subcore 7-Y](subcore_07.250_public_health_office.md#subcore-7-y-public-health-office)): watches population health, distributes vaccines free, keeps essential medicines affordable, puts prevention first, treats mental health as health, and advises in health emergencies. *Works with:* Information, Risk, Safety, Research Evaluation, Standards, Contracting, Creation and Invention, Ecology, Education, Housing.
 
 **Infrastructure and ecology:**
 
-- **Public Infrastructure Office** ([Subcore 7-P](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office)): keeps the asset-condition register and a ready project shelf, and runs the countercyclical capital-spending throttle. *Works with:* Policy, Stewardship, Information, Tax, Contracting, Ecology, Standards.
+- **Public Infrastructure Office** ([Subcore 7-P](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office)): keeps the asset-condition register and a ready project shelf, and runs the countercyclical capital-spending throttle. *Works with:* Policy, Stewardship, Information, Tax, Contracting, Ecology, Standards, Housing.
 - **Public Ecology Office** ([Subcore 7-Q](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office)): monitors ecological baselines, protects urgent thresholds, and runs a countercyclical restoration shelf. *Works with:* Stewardship, Risk, Tax, Research Evaluation, Infrastructure, Contracting, Standards.
 
 ---

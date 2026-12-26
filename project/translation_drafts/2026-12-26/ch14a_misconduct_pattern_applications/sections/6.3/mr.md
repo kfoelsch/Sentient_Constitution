@@ -1,0 +1,49 @@
+<!-- locale: mr -->
+<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
+<!-- canonical-section-sha256: c3735f6e9c01e31aa3814699c1db32410191bbd703b5e4d8cffbf72891f17d8b -->
+<!-- source-title: 6.3 Forum Recusal Failure and Biased Panel Participation -->
+<!-- source-anchor: #63-forum-recusal-failure-and-biased-panel-participation -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="63-forum-recusal-failure-and-biased-panel-participation"></a>
+
+#### 6.3 मंचातून माघार न घेणे व पक्षपाती मंडळाचा सहभाग
+<details>
+<summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
+
+- पूर्वसंदर्भ:
+  - [बारावे प्रकरण §4.5](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*मंच खुलासा वगळणे व माघार प्रक्रियेवरील परिणाम*);
+  - [अनुच्छेद XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*ताबा प्रतिबंधक रचना*), सर्वसाधारण किमान पातळी;
+  - [अनुच्छेद XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*घटनात्मक मंचाची माघार व अंमलबजावणी मार्गनिर्देशन*), जी ती किमान पातळी लागू करते;
+  - **CF-16.410** (*मंडळ गठन, खुलासा, माघार व कायदेशीर न्यायपीठ रचना*).
+- मंच मार्गनिर्देशन: [सोळावे प्रकरण §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) (*अखंडतेचे पूर्वनिर्धारित नेतृत्व*); [सोळावे प्रकरण §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (16.000 §6) (*मंचांदरम्यान स्वन्यायप्रतिबंध नियम*).
+- सोबत वाचा:
+  - [प्रक्रियात्मक न्याय्यता](definitions/community_and_fairness.md#defp-s31-procedural-fairness),
+  - [आव्हानक्षमता](definitions/accountability_and_redress.md#defa-s17-contestability),
+  - [प्रणाली ताबा](definitions/capture_and_resistance.md#defc-s102-system-capture), आणि
+  - [मंच गट, घटनात्मक](definitions/forums_and_routing.md#defa26-forum-family-constitutional).
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">व्याख्या (O · M · A · C)</span></strong></summary>
+
+- [प्रक्रियात्मक न्याय्यता](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [आव्हानक्षमता](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [प्रणाली ताबा](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
+- [मंच गट, घटनात्मक](definitions/forums_and_routing.md#defa26-forum-family-constitutional) · [O](definitions/forums_and_routing.md#defa26-forum-family-constitutional) · [M](definitions/forums_and_routing.md#forum-family-constitutional-a) · [A](definitions/forums_and_routing.md#forum-family-constitutional-a) · [C](definitions/forums_and_routing.md#forum-family-constitutional-c)
+
+</details>
+
+<br>
+
+*सोप्या शब्दांत: घटनात्मक मंडळावरील न्यायाधीशाची निष्पक्षता ठोसपणे बाधित असूनही तो प्रकरणात राहतो किंवा हितसंघर्ष स्पष्ट झाल्यानंतरही निर्णय देतो, तर ती सामान्य कागदपत्रांची चूक नाही. त्यामुळे मंचच भ्रष्ट होऊ शकतो. अशी प्रकरणे पूर्वनिर्धारितपणे **अखंडता** मंचात जातात आणि हानी पुरेशी गंभीर असल्यास संविधानविरोधी गैरवर्तन ठरू शकतात.*
+
+[उपप्रकरण 10-B §4.5 सत्यापित इनपुट द्वार](subcore_10.020_standing_assessment.md#45-verified-input-gate) नुसार पडताळणी झाल्यास, **उपमूल 3-A ते 3-C** यांच्या पडताळणी निकषांनुसार पुरावा असल्यास आणि संभाव्य संविधानविरोधी गैरवर्तन ठरवण्यासाठी **चौदाव्या प्रकरणातील विभाग 5** नुसार मूल्यांकन झाल्यास **मंचातून माघार न घेणे व पक्षपाती मंडळाचा सहभाग** हे **या फाइलच्या व्याप्तीतील संविधानविरोधी गैरवर्तन** आहे.
+
+पुढील उपविभाग सांगतात:
+
+- गणले जाणारे वर्तन ([§6.3.1 व्याप्तीतील वर्तन](#631-covered-conduct)),
+- घटनात्मक मंचावरील मंडळांची अधिक काटेकोर छाननी का होते ([§6.3.2 घटनात्मक मंचाची मंडळे](#632-constitutional-forum-panels)),
+- ही प्रकरणे कुठे ऐकली जातात ([§6.3.3 मंच मार्गनिर्देशन](#633-forum-routing)), आणि
+- नमुना कसा तपासला जातो ([§6.3.4 निकषांचे मार्गनिर्देशन](#634-criteria-routing)).

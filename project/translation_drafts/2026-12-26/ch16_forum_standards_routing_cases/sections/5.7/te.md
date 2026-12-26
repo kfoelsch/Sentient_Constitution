@@ -1,0 +1,19 @@
+<!-- locale: te -->
+<!-- source-file-sha256: b63d3fc34ba0e3ddd4a70d5641b1508867792ffecb3c22da21b863d4f8f04824 -->
+<!-- canonical-section-sha256: 0085b6e1f05b9ef6bf45a58aebf6fa6c9917e55688f17e93f17ed43987644e42 -->
+<!-- source-title: 5.7 Keeping Forum Case Records -->
+<!-- source-anchor: #57-keeping-forum-case-records -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="57-keeping-forum-case-records"></a>
+
+#### 5.7 వేదిక కేసు రికార్డుల నిర్వహణ
+
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [ప్రామాణిక రికార్డులు, ఫారాలు, సాక్ష్య సామగ్రి](corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md#cf-16465-standard-records-forms-and-evidence-artifacts).
+
+వేదిక కేసు రికార్డులు అవసరమైన సంవేదనశీలులకు అందుబాటులో ఉండే, ఒక్క వైఫల్యం చెరపలేని చోట ఉంచాలి.
+
+- వేదిక కేసు రికార్డు బహిరంగ భాగం [రాజ్యాంగ గ్రంథాలయం](definitions/forums_and_routing.md#defa22-constitutional-library)లో ఉంటుంది. పరిమిత భాగం పూర్తిగా [రాజ్యాంగ భాండాగారం](definitions/forums_and_routing.md#defa21-constitutional-archive)లో ఉంటుంది, ప్రతి ముద్రిత అంశం గ్రంథాలయంలో గుర్తు వదులుతుంది.
+- నమోదులు చేసిన వేదికకు స్వతంత్ర సంరక్షకుడు గ్రంథాలయం, భాండాగారాన్ని నిర్వహిస్తాడు.
+- విషయం ముగిసినప్పుడు ప్రతి అసాధారణ నమోదుకు భౌతిక బ్యాకప్‌ను వేదిక సొంత వ్యవస్థల నుంచి వేరుగా ఆఫ్‌లైన్‌లో ఉంచాలి. సాధారణ నమోదులకు అవసరం లేదు, సందేహంలో అసాధారణంగా పరిగణించాలి.
+- [అత్యవసర రికార్డు](definitions/forums_and_routing.md#defa24-essential-record) భౌతిక బ్యాకప్ వేర్వేరు ప్రాంతాల్లో కనీసం మూడు వేరు చోట్ల ఉంటుంది. స్థానం 5, పైన శాశ్వత రికార్డులు అత్యవసర రికార్డులు ([ఉపమూలం 10-B §8.5 భౌతిక బ్యాకప్, ధృవీకృత ప్రతులు](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)).

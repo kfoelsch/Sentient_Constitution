@@ -52,7 +52,7 @@ Subcore 7-P is the constitutional owner of the **public asset-condition register
   - carries out assembly-approved priorities through open, anti-capture procurement (§6 *Assembly Priorities and Anti-Capture Procurement*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies as an equal (§7 *Working with Other Bodies*); and
+  - works with other bodies (§7 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office runs the readiness shelf and the countercyclical throttle. It does not:
@@ -236,7 +236,8 @@ The office works with other bodies as follows:
 - **The Public Audit Office:** [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies the throttle triggers, reserve balances, unit-cost benchmarks, and post-completion project audits.
 - **The Public Tax Office:** [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) coordinates reserve accounts, debt-ceiling compliance, and recession-pause borrowing headroom.
 - **The Public Policy Office and Public Stewardship Office:** [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do) evaluates material shelf projects before approval, and the office's asset-condition register feeds the long-term productive-capacity outlook of [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here).
-- **The Public Contracting Office:** material construction and engineering contracts are competed, scored, and tracked through [Subcore 7-R Public Contracting Office](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office).
+- **The Public Contracting Office:** material construction and engineering contracts are competed, scored, and tracked through [Subcore 7-R Public Contracting Office](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office). Repeated and urgent work may use [Subcore 7-R §4.1 Standing Contracts](subcore_07.180_public_contracting_office.md#41-standing-contracts).
+- **The Public Housing Office:** the office plans water, power, and transport works with the housing needs that [Subcore 7-Z Public Housing Office](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office) publishes in view. It plans no new works for homes where a ruling under [Subcore 7-Z §7.2 Ruling on Long-Term Viability](subcore_07.260_public_housing_office.md#72-ruling-on-long-term-viability) finds the place not viable.
 - **The Public Standards Office:** shelf project designs are verified against open civil-engineering standards and reference designs maintained by [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office).
 
 <a id="8-records-audit-and-challenge"></a>
@@ -291,6 +292,8 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Projects:** cost and schedule variance of each project against its approved plan.
 
 **Safety first:** where an asset's failure could cause irreversible or catastrophic harm, the rule on rare and catastrophic events in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires) applies to it.
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why some assets fail early, and which materials, designs, and upkeep last longest.
 
 **Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 

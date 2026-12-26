@@ -48,7 +48,7 @@ Subcore 7-T is the constitutional owner of the **independent evaluator roster**,
   - keeps the public lessons register and makes recommendations (§6 *Lessons Across Bodies*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies as an equal (§7 *Working with Other Bodies*); and
+  - works with other bodies (§7 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office finds causes and says what would help. It does not:
@@ -224,6 +224,8 @@ The office shares what analyses find on these terms:
 
 *In plain terms: the office works for every body that needs an independent inquiry and is under none of them.*
 
+Every public institution sends the office signals whose cause it cannot find, or that return, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures).
+
 The office works with other bodies as follows:
 
 - **The Public Safety Office:** [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) gives it the incident and near-miss data its analyses need, in totals unless more is allowed, and the office sends back causes that bear on safety statistics.
@@ -277,6 +279,8 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Analysis time:** time from assignment to published findings, by kind of analysis;
 - **Audit verdicts:** the share of audited corrections found verified, not yet shown, or failed, and of spot checks that find a correction failed; and
 - **Lessons that hold:** recurrence of a cause after the recommendation addressing it was accepted and carried out.
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why some causes return after they are fixed, and which kinds of fix last.
 
 **Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 

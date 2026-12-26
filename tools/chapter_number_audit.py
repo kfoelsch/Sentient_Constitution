@@ -96,7 +96,7 @@ def run(root: Path, fail: bool, *, shrink: bool = False) -> int:
             # Subcore files (2026-11-20): numbered inside their chapter's home, displayed as S<chapter>-<letter>.
             if machine_id != f"SUB-{number}":
                 problems.append(f"{number}: subcore machine id should be SUB-{number}")
-            if not re.fullmatch(rf"S{int(number[:2])}-[A-Z]", row.get("display_id", "")):
+            if not re.fullmatch(rf"S{int(number[:2])}-[A-Z]{{1,2}}", row.get("display_id", "")):
                 problems.append(f"{machine_id}: subcore display id must be S<chapter>-<letter>")
             band = row.get("definition_band")
             apex = row.get("apex_id")

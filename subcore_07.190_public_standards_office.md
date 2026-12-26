@@ -52,13 +52,13 @@ Subcore 7-S is the constitutional owner of **proactive public technical standard
   - lets adopters open additional technical divisions under the same constitutional safeguards without amendment (§6 *Extensible Technical Divisions*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies as an equal (§7 *Working with Other Bodies*); and
+  - works with other bodies (§7 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office writes open technical standards and verifies technical data. It does not:
 
 - **Enact private mandates or bans:** ban a product, shut down a facility, seize goods, impose fines, or restrict private conduct or impose a private legal mandate on its own authority;
-- **License practitioners or inspect facilities:** issue practice licenses or exercise police inspection powers;
+- **License practitioners or inspect facilities:** issue practice licenses or inspect facilities for safety, which belongs to [Subcore 7-AA Public Inspection Office](subcore_07.270_public_inspection_office.md#subcore-7-aa-public-inspection-office);
 - **Judge disputes:** decide infringement, liability, certification, or any other legal or technical dispute, or displace the adjudicative standards custody of [Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains); or
 - **Suppress dissent:** stop independent researchers, engineers, or affected sentients from freely publishing critiques, counter-tests, and equivalency submissions. Material technical objections are published alongside each standard.
 
@@ -188,6 +188,7 @@ These three divisions set open technical baselines for networks, autonomous syst
 These three divisions set open technical baselines for biological safety, medical products, and chemical safety across sentient and ecological lifecycles:
 
 - **Health, Food, Water, and Bio-Safety Technical Baselines:** publishes technical sanitation, drinking-water and food purity, medical-device interoperability and safety, and bio-safety containment standards.
+  - **Healthy homes:** it also publishes standards for fresh air, for limits on radon, carbon monoxide, carbon dioxide, and mold in homes, for pest-resistant building, and for the safest effective pest and hazard treatment.
 - **Pharmaceutical and Medical Products:** publishes open clinical-trial, manufacturing-purity, potency, bioequivalence, and adverse-event reporting standards; maintains an open pharmacopoeia and generic or biosimilar reference library; and verifies confidential manufacturing details while publishing safety, efficacy, raw trial data, null results, and untested gaps. This division respects [Article VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*) and [Article III-F](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) by separating open safety verification from blanket bans, allowing assemblies to set pre-market clearance for mass-marketed drugs while preserving informed-consent experimental access.
 - **Chemical Engineering and Ecological Chemistry:** applies a dual lifecycle test evaluating every chemical class for **both** sentient safety ([Article III-F](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*)) and ecological safety — persistence, bioaccumulation, breakdown products, soil and water mobility, and [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*). It sets class-based standards to prevent regrettable substitution of unstudied chemical analogues, enforces the rule that untested chemicals are explicitly labeled *untested* and never presumed safe, and maintains an open **Chemical Safety and Ecological Fate Registry** alongside safe-by-design reference benchmarks.
 
@@ -223,9 +224,21 @@ An adopter's assembly (or the office on a published risk-backed proposal approve
 
 *In plain terms: this office supplies open standards and design checks to the infrastructure, ecology, and contracting offices, and shares safety, research, and risk data across the oversight ecosystem.*
 
-The office works with other bodies as follows:
+The office works with other bodies under the two subsections below.
+
+<a id="71-what-gets-built-and-bought"></a>
+#### 7.1 What Gets Built and Bought
+
+For homes and public works, the office works with these bodies:
 
 - **The Public Infrastructure Office and Public Contracting Office:** verifies shelf project designs for [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office) and supplies post-build durability inspections to the performance ledger of [Subcore 7-R Public Contracting Office](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office).
+- **The Public Housing Office:** writes the healthy-home standards that the program of [Subcore 7-Z §6 The Healthy Homes Program](subcore_07.260_public_housing_office.md#6-the-healthy-homes-program) must meet, and receives its results so that the standards can improve. It does not fund, choose, or run that work.
+
+<a id="72-safety-ecology-and-evidence"></a>
+#### 7.2 Safety, Ecology, and Evidence
+
+For hazards and the evidence behind them, the office works with these bodies:
+
 - **The Public Ecology Office:** shares ecological-measurement protocols and the Chemical Safety and Ecological Fate Registry with [Subcore 7-Q Public Ecology Office](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office).
 - **The Public Risk Office and Public Safety Office:** receives real-world incident and failure trends from [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) to update standards, and refers uncovered systemic hazards to [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office).
 - **The Public Research Evaluation Office:** coordinates empirical evidence grading on pharmaceutical and chemical claims using the confidence ladder of [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office).
@@ -281,6 +294,8 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Standards in use:** field failures traced to a standard or reference design.
 - **Corrections:** errors found in published standards, and time to correct them.
 - **Timeliness:** time to publish or update a standard after a request.
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why designs that pass their tests still fail in use, and which tests best predict real results.
 
 **Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 

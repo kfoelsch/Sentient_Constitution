@@ -78,6 +78,7 @@ See **Anti-Segmentation Principle**.
 - **Constitutional rights articles:**
   - [Article VII-A](../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*);
   - [Article VII-B](../core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*);
+  - [Article VII-F](../core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*);
   - [Article IX](../core_04.010_rights_part_b.md#article-ix-likeness-experiential-data-and-publication-rights) (*Likeness, Experiential Data, and Publication Rights*);
   - [Article X-A](../core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*Agency and Freedom from Manipulation*);
   - [Article XXVII-A](../core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*).
@@ -343,7 +344,7 @@ See **Anti-Segmentation Principle**.
 
 <br>
 
-*In plain terms: journalism is what sentients do — gathering news, protecting sources, investigating, and publishing — not a badge, title, or press pass. Actions meant to shut that down get heightened scrutiny.*
+*In plain terms: journalism is what sentients do — gathering news, protecting sources, investigating, and publishing — not a badge, title, or press pass. Actions meant to shut that down get high scrutiny.*
 
 - **What it is**
   - **In scope:**
@@ -352,7 +353,7 @@ See **Anti-Segmentation Principle**.
       - source protection;
       - investigation; and
       - publication.
-    - **Rule:** sentients doing that work exercise the [Expression](agency_consent_expression.md#defp42-expression) and [Assembly](collective_choice_and_association.md#defp-s21-assembly) Rights Floor. [Article XI-E](../core_04.020_rights_part_c.md#article-xi-e-press-and-journalistic-activity) (*Press and Journalistic Activity*) protects them, under [heightened scrutiny](materiality_and_scrutiny.md#defo-i6-heightened-scrutiny), against state and operator actions meant to impair that activity.
+    - **Rule:** sentients doing that work exercise the [Expression](agency_consent_expression.md#defp42-expression) and [Assembly](collective_choice_and_association.md#defp-s21-assembly) Rights Floor. [Article XI-E](../core_04.020_rights_part_c.md#article-xi-e-press-and-journalistic-activity) (*Press and Journalistic Activity*) protects them, under [high scrutiny](materiality_and_scrutiny.md#defo-i6-high-scrutiny), against state and operator actions meant to impair that activity.
   - **Out of scope:** this entry does not govern:
     - press credentials or institutional titles; or
     - ordinary commercial speech that is not newsgathering, investigation, or publication functioning as journalism.
@@ -368,10 +369,10 @@ See **Anti-Segmentation Principle**.
       - investigation; or
       - publication that serves the information environment;
     - **how to spot impairment:** by its real effect. An action aimed at the press is an aggravating factor under **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) and **Article XI-E** (*Press and Journalistic Activity*);
-    - **how strict:** apply heightened [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) scrutiny, and keep any limit narrowly tailored.
+    - **how strict:** apply [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) at high scrutiny, and keep any limit narrowly tailored.
 <a id="press-and-journalistic-activity-constitutional-c"></a>
 - **What must hold**
-  - **Primary failure:** state or operator actions meant to impair journalistic activity that fail the heightened-scrutiny test.
+  - **Primary failure:** state or operator actions meant to impair journalistic activity that fail the high-scrutiny test.
   - **Secondary failure:** stretching [Good Faith](truth_and_publication.md#defa-i4-good-faith) or **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) so that they block lawful critical reporting, investigative publication, or dissent.
   - **Tertiary failure:** misapplying the test for journalism in either direction — denying press protection to real newsgathering, investigation, or journalistic publication because a sentient lacks a press pass or institutional title, or stretching press protection to cover ordinary commercial speech (such as advertising or marketing) that does no journalistic work.
 

@@ -52,7 +52,7 @@ Subcore 7-O is the constitutional owner of **neutral consular protection**, **tr
   - publishes neutral compliance reports and maintains cross-adopter liaison (§6 *Compliance Reporting and Cross-Adopter Liaison*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies as an equal (§7 *Working with Other Bodies*); and
+  - works with other bodies (§7 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Who it covers:** every national-tier polity adopter maintains a Public Consular and Treaty Office (or shares one under Chapter Seven §3 *Scaling*). Non-national or non-polity adopters that do not issue travel credentials apply §5 (*Public Treaty and External-Obligations Register*) and §6 (*Compliance Reporting and Cross-Adopter Liaison*) through a shared office or designated neutral register meeting Chapter Seven §3 (*What Makes a Body Independent*).
@@ -258,6 +258,8 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Credentials:** time to issue travel and identity credentials, and credentials issued wrongly or refused wrongly.
 - **Help abroad:** time from a request for consular help to a response, especially in emergencies.
 - **Treaty register:** time from a change in an obligation to its entry in the register.
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why sentients need help abroad more often in some places, and which checks stop false credentials without refusing true ones.
 
 **Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 

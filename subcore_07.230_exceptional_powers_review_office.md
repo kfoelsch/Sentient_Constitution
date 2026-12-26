@@ -48,7 +48,7 @@ Subcore 7-W is the constitutional owner of the **independent review of how every
   - reports findings, refers them, and publishes them (§6 *Findings and Referral*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies as an equal (§7 *Working with Other Bodies*); and
+  - works with other bodies (§7 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office finds facts. It does not:
@@ -282,6 +282,8 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Outcomes of findings:** the share of findings a forum upheld, and the share of complaints closed without finding;
 - **Covered bodies' charts:** signals on the charts of Subcore 19-F §13 (*Statistical Process Control*), each of which it reviews; and
 - **Families and complainants:** time to first contact with a family or complainant, and their complaints about the office.
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why some units or kinds of operation use more force than others, and which training or rules lower it.
 
 **Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 

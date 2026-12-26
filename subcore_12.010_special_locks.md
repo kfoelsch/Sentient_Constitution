@@ -127,7 +127,7 @@ The rules common to every special lock are in [Chapter Twelve §4.5 Special Lock
       - an independent finding that recurrence risk and public-trust injury have been materially reduced.
   - Expertise scarcity, staffing shortage, prior service, reputation, apology, or contribution cannot lift the lock by itself.
 - **Review route:** independent review outside the compromised forum pathway.
-- **Reassessment point:** the independent restoration finding above. Intentional, concealed, repeated, retaliatory, or outcome-affecting failure receives heightened scrutiny. Recurrence uncertainty and isolation from forum roles, networks, and environments that recreate the impartiality risk apply under [Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment).
+- **Reassessment point:** the independent restoration finding above. Intentional, concealed, repeated, retaliatory, or outcome-affecting failure receives high scrutiny. Recurrence uncertainty and isolation from forum roles, networks, and environments that recreate the impartiality risk apply under [Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment).
 
 <a id="32-stakeholder-participation-standing-lock"></a>
 
@@ -169,7 +169,7 @@ The rules common to every special lock are in [Chapter Twelve §4.5 Special Lock
       - an independent finding that stakeholder-pathway recurrence risk has been materially reduced.
   - Prior contribution, reputation, stake size, operator indispensability, or apology cannot lift the lock by itself.
 - **Review route:** independent review outside the captured stakeholder-participation pathway.
-- **Reassessment point:** the independent restoration finding above. Intentional, concealed, repeated, retaliatory, or outcome-affecting abuse receives heightened scrutiny. Recurrence uncertainty and isolation from proxy networks that recreate the capture risk apply under [Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment).
+- **Reassessment point:** the independent restoration finding above. Intentional, concealed, repeated, retaliatory, or outcome-affecting abuse receives high scrutiny. Recurrence uncertainty and isolation from proxy networks that recreate the capture risk apply under [Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment).
 - **Non-substitution:** A Stakeholder-Participation Standing Lock is not a substitute for a **governance-voting** lock, and a **governance-voting** lock is not a substitute for this lock.
 
 <a id="33-institutional-authority-standing-lock"></a>
@@ -327,7 +327,7 @@ The lock applies on the same terms as the Forum-Service Standing Lock, whether o
     - A subject who corrects the statement on their own, fully, before the Standing Record or a decision relied on it and before the falsity was found, triggers no lock. A correction after reliance does not remove the trigger and counts toward restoration.
 - **Review and reassessment:**
   - **Review route:** independent review outside the forum, verifying authority, certifier, or record in which the statement was given.
-  - **Reassessment point:** the independent restoration finding above. Intentional, concealed, repeated, retaliatory, witness-influencing, or outcome-affecting falsity receives heightened scrutiny. Recurrence uncertainty and isolation from the networks and settings that recreate the risk apply under [Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment).
+  - **Reassessment point:** the independent restoration finding above. Intentional, concealed, repeated, retaliatory, witness-influencing, or outcome-affecting falsity receives high scrutiny. Recurrence uncertainty and isolation from the networks and settings that recreate the risk apply under [Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment).
 - **What never triggers it:**
   - **No lock from doubt:** a statement that is doubted, contradicted, or unconvincing is weighed on the Standing Record and is not a violation finding ([Chapter Twelve §4.1.2 What a Lock Attaches To](core_12.000_violation_consequences.md#412-what-a-lock-attaches-to)).
 

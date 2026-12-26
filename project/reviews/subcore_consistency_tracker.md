@@ -9,8 +9,9 @@ Working file, not corpus text. Started 2026-12-11 for the custodian's pre-announ
 **What each check covers:**
 1. the finished core (`core_*`): the file's chapter, the Chapter One owner register, and any core text it cites or restates;
 2. its own chapter's subcore files and the rest of the subcore;
-3. the implementation corpora (CJS, CS, CI, CF) that cite it; and
-4. house style: placement block with Upstream/Downstream lines, §1 Purpose, Role, and Scope, plain-terms lines, Trace blocks, canonical anchors.
+3. the implementation corpora (CJS, CS, CI, CF) that cite it;
+4. house style: placement block with Upstream/Downstream lines, §1 Purpose, Role, and Scope, plain-terms lines, Trace blocks, canonical anchors; and
+5. layout: every section that `SECTION_SPLIT_FOCUS=<file> make section-split-audit-list` lists, and every sub-bullet that does not complete the line above it.
 
 **Report timing (custodian preference, 2026-12-11):** show the custodian only the report for the file being worked on. The next file is checked ahead, but its report is held until the custodian finishes the current file.
 
@@ -54,7 +55,7 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 16c | 4-C | [subcore_04.030_data_types_open_and_audit.md](../../subcore_04.030_data_types_open_and_audit.md) | Done 2026-12-19 (move 1998; custodian signed off) | Body text checked with 4-A on 2026-12-11 |
 | 16d | 4-D | [subcore_04.040_data_types_restricted_and_non_accessible.md](../../subcore_04.040_data_types_restricted_and_non_accessible.md) | Done 2026-12-19 (move 1998; custodian signed off) | Body text checked with 4-A on 2026-12-11 |
 | 16e | 4-E | [subcore_04.050_data_types_creative_works_and_grants.md](../../subcore_04.050_data_types_creative_works_and_grants.md) | Done 2026-12-19 (move 1998; custodian signed off) | Body text checked with 4-A on 2026-12-11 |
-| 17 | 4-F | [subcore_04.060_integrity_triggers_enforcement.md](../../subcore_04.060_integrity_triggers_enforcement.md) | Done 2026-12-13 (move 1566; custodian signed off); rechecked 2026-12-25 (moves 2499, 2501, 2503, 2507, 2510, 2511, 2513, 2516, 2519, 2524, 2525, 2527, 2531, 2532, 2535, 2536) | Seven meaning changes and cleanup applied at the custodian's request; custodian signed off 2026-12-25 (move 2537) |
+| 17 | 4-F | [subcore_04.060_integrity_triggers_enforcement.md](../../subcore_04.060_integrity_triggers_enforcement.md) | Done 2026-12-13 (move 1566; custodian signed off); rechecked 2026-12-25 (moves 2499, 2501, 2503, 2507, 2510, 2511, 2513, 2516, 2519, 2524, 2525, 2527, 2531, 2532, 2535, 2536, 2539) | Seven meaning changes and cleanup applied at the custodian's request; custodian signed off 2026-12-25 (move 2537) |
 | 18 | 4-G | [subcore_04.070_adoption_transition_architecture.md](../../subcore_04.070_adoption_transition_architecture.md) | Done 2026-12-13 (move 1567; custodian signed off) |  |
 | 19 | 6-A | [subcore_06.010_constitutional_lanes.md](../../subcore_06.010_constitutional_lanes.md) | Done 2026-12-13 (move 1568; custodian signed off) |  |
 | 20 | 7-A | [subcore_07.010_electoral_office.md](../../subcore_07.010_electoral_office.md) | Done 2026-12-19 (move 1992; custodian renewed sign-off) |  |
@@ -62,7 +63,7 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 22 | 7-C | [subcore_07.030_public_stewardship_office.md](../../subcore_07.030_public_stewardship_office.md) | Done 2026-12-19 (move 2026; custodian signed off) |  |
 | 23 | 7-D | [subcore_07.040_public_information_office.md](../../subcore_07.040_public_information_office.md) | Done 2026-12-13 (move 1572; custodian signed off) |  |
 | 24 | 7-E | [subcore_07.050_public_risk_office.md](../../subcore_07.050_public_risk_office.md) | Done 2026-12-13 (moves 1551, 1553–1555; custodian signed off) |  |
-| 25 | 7-F | [subcore_07.060_public_safety_office.md](../../subcore_07.060_public_safety_office.md) | Custodian editing | 2026-12-13. Purpose edit and readability pass (move 1558). Reader confirmation pending. |
+| 25 | 7-F | [subcore_07.060_public_safety_office.md](../../subcore_07.060_public_safety_office.md) | Checked 2026-12-26 (move 2562; eight meaning changes and cleanup applied; combined causes and shared exposures added in move 2563; inspections and danger stops added in move 2566; entry rules tied to Articles VII-F and XVIII-E in move 2571; further changes through move 2612; custodian signed off 2026-12-26 in move 2614) | Purpose edit and readability pass 2026-12-13 (move 1558). |
 | 26 | 7-G | [subcore_07.070_public_audit_office.md](../../subcore_07.070_public_audit_office.md) | Done 2026-12-13 (move 1574; custodian signed off); changed 2026-12-25 (move 2524) |  |
 | 27 | 7-H | [subcore_07.080_public_tax_office.md](../../subcore_07.080_public_tax_office.md) | Done 2026-12-13 (move 1575; custodian signed off) |  |
 | 28 | 7-I | [subcore_07.090_public_disclosure_office.md](../../subcore_07.090_public_disclosure_office.md) | Done |  |

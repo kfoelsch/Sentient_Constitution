@@ -1,0 +1,49 @@
+<!-- locale: fa -->
+<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
+<!-- canonical-section-sha256: c3735f6e9c01e31aa3814699c1db32410191bbd703b5e4d8cffbf72891f17d8b -->
+<!-- source-title: 6.3 Forum Recusal Failure and Biased Panel Participation -->
+<!-- source-anchor: #63-forum-recusal-failure-and-biased-panel-participation -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="63-forum-recusal-failure-and-biased-panel-participation"></a>
+
+#### 6.3 شکست کناره‌گیری از مرجع و مشارکت هیئت جانبدار
+<details>
+<summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
+
+- بالادست:
+  - [فصل دوازدهم §4.5](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*حذف افشای مرجع و اثر بر فرایند کناره‌گیری*);
+  - [ماده XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*ساختار منع تسخیر*), کف عمومی;
+  - [ماده XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*کناره‌گیری و ارجاع اجرا در مرجع قانون اساسی*), که آن کف را اعمال می‌کند;
+  - **CF-16.410** (*تشکیل هیئت، افشا، کناره‌گیری و ترکیب قانونی هیئت*).
+- ارجاع به مرجع: [فصل شانزدهم §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) (*رهبری پیش‌فرض یکپارچگی*); [فصل شانزدهم §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (16.000 §6) (*قاعده منع خودداوری میان مراجع*).
+- همراه بخوانید:
+  - [انصاف رویه‌ای](definitions/community_and_fairness.md#defp-s31-procedural-fairness),
+  - [اعتراض‌پذیری](definitions/accountability_and_redress.md#defa-s17-contestability),
+  - [تصرف سامانه](definitions/capture_and_resistance.md#defc-s102-system-capture), و
+  - [خانواده مرجع، قانون اساسی](definitions/forums_and_routing.md#defa26-forum-family-constitutional).
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">تعریف‌ها (O · M · A · C)</span></strong></summary>
+
+- [انصاف رویه‌ای](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [اعتراض‌پذیری](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [تصرف سامانه](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
+- [خانواده مرجع، قانون اساسی](definitions/forums_and_routing.md#defa26-forum-family-constitutional) · [O](definitions/forums_and_routing.md#defa26-forum-family-constitutional) · [M](definitions/forums_and_routing.md#forum-family-constitutional-a) · [A](definitions/forums_and_routing.md#forum-family-constitutional-a) · [C](definitions/forums_and_routing.md#forum-family-constitutional-c)
+
+</details>
+
+<br>
+
+*به زبان ساده: اگر داوری در هیئت قانون اساسی با وجود آسیب اساسی به بی‌طرفی‌اش در پرونده بماند، یا پس از آشکار شدن تعارض همچنان رأی صادر کند، این سهل‌انگاری معمول اداری نیست. می‌تواند خود مرجع را فاسد کند. این پرونده‌ها به‌طور پیش‌فرض در مراجع **یکپارچگی** رسیدگی می‌شوند و اگر آسیب به‌اندازه کافی جدی باشد می‌توانند سوءرفتار ضد قانون اساسی محسوب شوند.*
+
+**شکست کناره‌گیری از مرجع و مشارکت هیئت جانبدار** هنگامی **سوءرفتار ضد قانون اساسی در دامنه این پرونده** است که طبق [زیربخش 10-B §4.5 دروازه ورودی تأییدشده](subcore_10.020_standing_assessment.md#45-verified-input-gate) راستی‌آزمایی شده باشد، شواهد معیارهای راستی‌آزمایی **خرده‌هسته‌های ۳-A تا ۳-C** را برآورده کنند و معیارهای **بخش ۵ فصل چهاردهم** برای تعیین احتمالی سوءرفتار ضد قانون اساسی آن را ارزیابی کنند.
+
+زیربخش‌های زیر بیان می‌کنند:
+
+- رفتاری که محسوب می‌شود ([§6.3.1 رفتار مشمول](#631-covered-conduct))؛
+- چرا هیئت‌های مرجع قانون اساسی دقیق‌تر بررسی می‌شوند ([§6.3.2 هیئت‌های مرجع قانون اساسی](#632-constitutional-forum-panels))؛
+- این پرونده‌ها کجا رسیدگی می‌شوند ([§6.3.3 ارجاع به مرجع](#633-forum-routing))؛ و
+- چگونه الگو ارزیابی می‌شود ([§6.3.4 ارجاع معیارها](#634-criteria-routing)).

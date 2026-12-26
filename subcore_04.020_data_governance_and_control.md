@@ -353,6 +353,24 @@ It is permitted **only if** all of the following are true:
       - [Material Impact](definitions/materiality_and_scrutiny.md#defo-s14-material-impact)
   - participants are **not** exposed to **non-consensual** harm, coercion, or manipulation
 
+<a id="55-sharing-between-public-institutions"></a>
+
+#### 5.5 Sharing between Public Institutions
+
+*In plain terms: public institutions learn from each other's published numbers. They do not pass around files about you unless you agree, or a published rule or a forum's order allows it.*
+
+This is the default for every public institution, including every Independent Body, forum, and enforcement office:
+
+- **Published statistics are open to all:** any public institution may use what another publishes, without asking.
+- **Identifiable data stays where it is:** no public institution passes another any data that identifies a sentient, or could, unless one of these allows it:
+  - **Consent:** the sentient agrees freely, and may refuse without losing a service or a right.
+  - **A published rule:** this Constitution, or a law made under it, names the kind of data, who may receive it, and the purpose. A general power to cooperate or share is not enough.
+  - **A forum's order:** it covers one named matter, and no rule in this Constitution forbids the release.
+- **When data does pass:** only what the purpose needs is sent, and the receiver uses it for nothing else. Each transfer is logged, and the number and kinds are published. The sentient is told, unless a forum delays the notice for a stated time.
+- **Data held for statistics:** it never passes in a form that identifies anyone, except with that sentient's consent, under the [One-Way Statistics Rule](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule).
+
+A rule for one institution may be stricter than this default.
+
 ### 6. Type O Baseline for Class A/B/C Systems and Institutions
 
 *In plain terms: high-impact systems and institutions must publish [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) as Type O by default — scoped to what the System Charter or Institutional Charter claims, what class the system or institution is, and what it actually does; checked each certification cycle. Where Type G, Type E, or other raw protected or non-baseline data cannot be released as that disclosure, publish the strongest feasible public substitute; and holding data back must be narrow and challengeable.*

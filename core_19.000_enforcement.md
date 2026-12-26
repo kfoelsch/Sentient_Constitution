@@ -36,7 +36,6 @@
     - [Chapter Four §2.1](core_04.000_rights_part_a.md#21-practical-enforcement) (4.000 §2.1) (*practical enforcement of the Rights Floor*);
     - [Article XVII-B: Right to Redress and Remedy](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy).
   - **Public offices and evaluation standards:**
-    - [Subcore 7-F — Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*protective and coercive public-safety compliance under this chapter*);
     - [Subcore 7-L — Public Remedy and Restoration Office](subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) (*post-order remedy administration and default referrals to enforcement*);
     - [Subcore 3-C §3](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (*a different use of "enforcement": the exclusive pathway for the evaluation standards in Subcores 3-A to 3-C, not the carrying out of binding orders*).
 </details>
@@ -159,12 +158,13 @@ This subsection sets how the responsible enforcement body is named for each bind
 <a id="43-separation-public-offices-and-service"></a>
 #### 4.3 Separation, Public Offices, and Service
 
-This subsection keeps enforcement separate from adjudication, states how independent public offices participate, and says how binding orders are served.
+This subsection keeps enforcement separate from adjudication, states how public offices take part, and says how binding orders are served.
 
 - **Separate seats:** the enforcement body that carries a binding order out acts within that order. It is not the body that decided it, and it does not judge a challenge to its own performance ([Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)).
-- **Independent public offices:**
+  - **Entry, search, and seizure:** an enforcement body enters a home, searches, or takes anything only as [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*) allows. It carries out a forum's order for an inspection an institution has refused under [Article XVIII-E](core_04.030_rights_part_d.md#article-xviii-e-inspection-of-institutions-and-systems) (*Inspection of Institutions and Systems*).
+- **Public offices:**
   - [Subcore 7-L — Public Remedy and Restoration Office](subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) administers post-order remedy delivery and refers defaults to enforcement without holding coercive powers; and
-  - [Subcore 7-F — Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) handles protective and coercive public-safety compliance under this chapter and [Subcore 19-A — Special Enforcement](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement).
+  - the Special Enforcement Office of [Subcore 19-A §3.4 Special Enforcement Office](subcore_19.010_special_enforcement.md#34-special-enforcement-office) carries out or coordinates high-risk enforcement steps, within the limits of the binding order.
 - **Reaching the bound actor:** where the bound actor has a System Charter or Institutional Charter, the binding order is served through its published enforcement contact ([Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states), item 10), and serving it there counts as serving the bound actor.
 - **Institutional detail:** how institutions are sanctioned and supervised when they are the bound actor, and remedy-system capacity, are set out in the implementation text listed for this section.
 
@@ -268,6 +268,8 @@ Every body named to carry out binding orders under §4 (*Who Carries Out Binding
 
 - **Protection services:** [Subcore 19-D §6 Statistical Process Control in Protection Services](subcore_19.040_violence_risk_and_survivor_safeguards.md#6-statistical-process-control-in-protection-services); and
 - **Safe contact and data protection:** [Subcore 19-E §12 Statistical Process Control for Safe Contact and Data Protection](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#12-statistical-process-control-for-safe-contact-and-data-protection).
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For enforcement, questions worth asking include why some kinds of steps lead to injury more often, and which approaches complete an order without force.
 
 **Security incidents:** each such body also watches these incidents, counting near misses beside incidents:
 

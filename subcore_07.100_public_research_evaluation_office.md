@@ -172,7 +172,7 @@ The office evaluates external scientific and empirical claims under these rules:
     - a request from one of these offices:
       - the [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do);
       - the [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office); or
-      - the [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office), on a research request under [Subcore 7-F §8 Working with the Other Offices](subcore_07.060_public_safety_office.md#8-working-with-the-other-offices); or
+      - the [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office), on a research request under [Subcore 7-F §11.6 Research Requests](subcore_07.060_public_safety_office.md#116-research-requests); or
     - a public request or discrepancy in the registry (§6 *Public Registry of Replications, Null Results, and Corrections*) that meets the office's published priority rules.
   - **Applying the confidence ladder:** the office rates each evaluated claim on the nine-rung confidence ladder of [Subcore 7-D §5 The Confidence Ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder), assessing confirmation, method quality, and statistical strength together against the evidence-sufficiency standards of [Article XXII-D](core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*).
   - **Lower rungs are not violations:** early, exploratory, preliminary, or single-study work is labeled accurately on Rungs 1 to 4 with its limitations stated. A low rung reflects the current state of evidence, never a finding of misconduct or violation.
@@ -233,7 +233,7 @@ To fulfill the strong presumption of independent replication and adversarial rev
 
 <br>
 
-*In plain terms: one open, searchable place where anyone can check whether a study has been replicated, contradicted, corrected, or retracted, and where null results and good-faith corrections are never buried.*
+*In plain terms: one open, searchable place where anyone can check whether a study has been replicated, contradicted, corrected, or retracted, and where null results and good-faith corrections are never buried. It also lists open questions that institutions have found in their own data.*
 
 The office maintains a public, machine-readable, prestige-free registry linking scientific and empirical claims to their verification history:
 
@@ -241,6 +241,8 @@ The office maintains a public, machine-readable, prestige-free registry linking 
 - **Open submission without prestige gates:** any sentient or institution may submit a good-faith replication, null result, reanalysis, or correction request without journal-brand or affiliation barriers. The registry clearly distinguishes office-evaluated findings from unrated external submissions, as [Subcore 7-D §5 The Confidence Ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder) requires.
 - **Permanent correction trail:** earlier versions, ratings, and claims remain visible beside later corrections, amendments, and supersessions so the scientific record cannot be quietly altered or erased.
 - **Privacy and safety limits:** the registry respects [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy) and the narrow privacy, biosafety, and security limits of **Article XXII-D** (*Scientific Publication, Review, and Replication Integrity*).
+
+**Open questions:** the registry lists every research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research), joins similar ones, and links each to the studies that take it up and to their results.
 
 <a id="7-working-with-the-other-offices"></a>
 ### 7. Working with the Other Offices
@@ -257,7 +259,7 @@ The office maintains a public, machine-readable, prestige-free registry linking 
 
 *In plain terms: this office shares the confidence ladder with the Public Information Office, stays strictly apart from the Stewardship Office that funds basic research, and supplies evaluated evidence to policy and risk offices without taking orders from any of them.*
 
-The offices are equals, none is under another, and each is kept apart from this office under *Apart from other Independent Bodies* in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent):
+The office works with these offices, on the terms of [Chapter Seven §3.5 Equal and Separate Bodies](core_07.000_independent_bodies.md#35-equal-and-separate-bodies):
 
 - **The Public Information Office:**
   - **Shared ladder:** this office uses the nine-rung confidence ladder maintained by [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office), so evidentiary ratings stay consistent across official statistics and external scientific claims.
@@ -316,6 +318,8 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Evaluations that hold up:** its evaluations later contradicted by replication or correction.
 - **Turnaround:** time from a request to a published evaluation.
 - **Replications completed:** funded replications completed, abandoned, or late, and time to register null results and corrections.
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why results in some fields are repeated less often, and which research methods hold up best.
 
 **Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 

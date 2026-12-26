@@ -261,10 +261,12 @@ To enforce [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.0
 
 *In plain terms: this office links forums, enforcement, audit, and domain remedy bodies together cleanly while staying independent of every one of them.*
 
-The offices are equals, and none is under another:
+The office works with these bodies as follows:
 
 - **Chapter Seventeen forums:** forums issue remedy and lock orders and decide every restoration petition. This office administers post-order delivery and supplies neutral completion-verification files without directing forum outcomes.
-- **The Public Safety Office and Chapter Nineteen Enforcement:** [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) and [Chapter Nineteen Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement) bodies handle protective and coercive compliance. This office refers verified defaults to them and shares no budget or decision-makers with them.
+- **Enforcement and safety data:**
+  - **Enforcement bodies:** the enforcement body named in the binding order under [Chapter Nineteen §4.2 Naming Who Acts](core_19.000_enforcement.md#42-naming-who-acts) handles protective and coercive compliance. This office refers verified defaults to it and shares no budget or decision-makers with it.
+  - **The Public Safety Office:** this office may use the published safety statistics of [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office), such as whether a kind of harm recurs. That office carries out no binding orders, and the default in [Subcore 4-B §5.5 Sharing between Public Institutions](subcore_04.020_data_governance_and_control.md#55-sharing-between-public-institutions) applies between them.
 - **The Public Audit Office:** [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) audits this office's escrow accounts, insolvency-bridge reserves, parity calculations, and backlog reports, without directing individual case files.
 - **Reports of evasion, capture, or underfunding:** a report of hidden evasion or capture of a remedy system is an [integrity trigger](definitions/governance_architecture.md#defa-s45-integrity-trigger), and goes to the investigating seat under [Subcore 4-F §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off). Underfunding goes through the parity alert of §6 (*Remedy-Parity Reporting, Backlog Tracking, and Anti-Monopoly Coordination*).
 
@@ -320,6 +322,8 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 - **Backlog:** matters waiting, by kind and age, read with the reporting under §6 (*Remedy-Parity Reporting, Backlog Tracking, and Anti-Monopoly Coordination*).
 
 **Survivor privacy:** measures about survivors are published only as non-identifying totals.
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why some remedies do not last, and which kinds of support help harmed sentients recover soonest.
 
 **Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 

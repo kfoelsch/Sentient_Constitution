@@ -134,7 +134,7 @@ Replacing a mechanism, office, or body is not a weakening where the protection i
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Twenty-One §3 Non-Regression Floor](core_21.000_non_regression.md#3-non-regression-floor).
-- Read with: [Heightened Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny).
+- Read with: [High Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny).
 
 </details>
 
@@ -146,7 +146,7 @@ A change that narrows a Chapter Four protection is not a weakening where the **C
 
 - **Error and review:**
   - **Error shown:** The protection as written defeats its own purpose, either by harming the class it protects or by conflicting with another Rights Floor in the same case. The error is shown by recorded effects and not by argument alone;
-  - **Independent review:** The error was reviewed under [Heightened Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) by reviewers independent of the proposers;
+  - **Independent review:** The error was reviewed under [High Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny) by reviewers independent of the proposers;
 - **Limits on the change:**
   - **Narrowest change:** No narrower change would remove the error;
   - **Core kept:** The change keeps the core of the protection, takes no class below the minimum, and neither removes the protection nor reverses its direction; and
@@ -171,7 +171,7 @@ A change that is not found to be a correction is judged as any other change. A p
 
 While it is in doubt whether a change is valid, [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) may impose immediate validity-protection controls. Those controls include:
 
-- heightened review;
+- high scrutiny;
 - provisional suspension where materially necessary;
 - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation); and
 - remediation publication.

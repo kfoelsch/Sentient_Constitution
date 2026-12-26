@@ -492,7 +492,7 @@ This Article states the Rights-Floor for overt use of force, armed conflict, and
   - The distinction is substantive, not reducible to formal combatant-class assignment.
   - Generalized taxonomy-of-convenience reclassifications that sweep protected populations into combatant status are non-compliant.
   - Denial-of-quarter, collective retaliation, and targeting of sentients because of **Protected Characteristics** or their material proxies are non-compliant.
-- **Weapons of mass harm and existential-risk scrutiny:** Weapons whose use foreseeably causes casualty, ecological, informational, or infrastructural harm at a scale that materially implicates **Article I-A** (*Environmental Preconditions and Ecological Integrity*) environmental preconditions or **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) existential-risk scrutiny are subject to heightened review under those provisions.
+- **Weapons of mass harm and existential-risk scrutiny:** Weapons whose use foreseeably causes casualty, ecological, informational, or infrastructural harm at a scale that materially implicates **Article I-A** (*Environmental Preconditions and Ecological Integrity*) environmental preconditions or **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) existential-risk scrutiny are subject to high scrutiny under those provisions.
   - Possession, transfer, deployment, and use decisions must be reasoned against **Existential Risk** under **Chapter Three**.
   - Framings that treat such weapons as ordinary force-escalation tools rather than as **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) objects are non-compliant.
 
@@ -521,7 +521,7 @@ This Article states the Rights-Floor for overt use of force, armed conflict, and
 - [Autonomous Coercion Tool](definitions/force_and_coercion.md#defa41-autonomous-coercion-tool) · [O](definitions/force_and_coercion.md#defa41-autonomous-coercion-tool) · [M](definitions/force_and_coercion.md#autonomous-coercion-tool-constitutional-a) · [A](definitions/force_and_coercion.md#autonomous-coercion-tool-constitutional-a) · [C](definitions/force_and_coercion.md#autonomous-coercion-tool-constitutional-c)
 - [Coercion and Manipulation](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
 - [Adversarial, Scaled, and Exploited Conditions](definitions/materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions) · [O](definitions/materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions) · [M](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions-a) · [A](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions-a) · [C](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions-c)
-- [Heightened Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [O](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [M](definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [A](definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [C](definitions/materiality_and_scrutiny.md#heightened-scrutiny-c)
+- [High Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny) · [O](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny) · [M](definitions/materiality_and_scrutiny.md#high-scrutiny-a) · [A](definitions/materiality_and_scrutiny.md#high-scrutiny-a) · [C](definitions/materiality_and_scrutiny.md#high-scrutiny-c)
 
 </details>
 
@@ -529,9 +529,9 @@ This Article states the Rights-Floor for overt use of force, armed conflict, and
 
 *In plain terms: a machine may not decide to kill, injure, or coerce a sentient on its own. "Human control" means a human must actually decide, in real time, with real information — not rubber-stamp a result the system has already produced. Non-lethal autonomous coercion is in scope too.*
 
-This Article sets out the heightened-scrutiny floor for autonomous lethal and coercive systems:
+This Article sets out the high-scrutiny floor for autonomous lethal and coercive systems:
 
-- **Heightened-scrutiny floor:** Two system classes are subject to review under [Heightened Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny):
+- **High-scrutiny floor:** Two system classes are subject to review under [High Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny):
   - **autonomous lethal systems** — systems that select, engage, or materially direct force targeting without contemporaneous, substantively meaningful human judgment;
   - **autonomous coercion tools** — systems that apply coercive effects on sentients through autonomous adaptive behavior, even where the effects are non-lethal.
 
@@ -910,6 +910,7 @@ Being suspected of espionage never reduces anyone's rights — every counter-esp
 
 - Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
 - Read with: **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*), **Article XXVI-D** (*Act Records for Exceptional Powers*), and **Article XXVII-F** (*Covert-Power Accountability and Remedy*).
+- Read with: [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*), which bounds every search and seizure, including a covert one.
 </details>
 
 <details>
@@ -942,6 +943,7 @@ Every covert or secrecy-constrained measure under **Article XXVII-A** (*Security
   - investigation of materially serious unlawful conduct.
 - **Independent authorization:** Intrusive covert measures, including secrecy-constrained investigative steps, require prior authorization through a lawful independent process.
   - Exception: where immediate action is necessary to prevent imminent and material harm and delayed authorization would defeat that purpose.
+  - A search of a home, belongings, or private information also needs one of the three search grounds in [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*).
   - Emergency use must trigger post hoc review that begins inside the **prompt-review window** ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*)), record preservation under [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation), and automatic lapse absent timely reauthorization.
   - The emergency action, and any later reauthorization, must be entered in an Act Record as **Article XXVI-D** (*Act Records for Exceptional Powers*) requires.
 - **No anti-bypass evasion:** No institution may obtain, request, purchase, receive, launder, or use information through any of the following in order to evade constitutional limits that would have applied had it collected or derived the information directly:

@@ -1,0 +1,42 @@
+<!-- locale: hi -->
+<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
+<!-- canonical-section-sha256: bb2c801d597c81511a13fddec7430acd3b741fe420ba35947e19b9d29c9dace2 -->
+<!-- source-title: 12. Statistical Process Control in Assemblies -->
+<!-- source-anchor: #12-statistical-process-control-in-assemblies -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="12-statistical-process-control-in-assemblies"></a>
+### 12. सभाओं में सांख्यिकीय प्रक्रिया नियंत्रण
+<details>
+<summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
+
+- ऊपर: [उपमूल 2-A — प्रक्रिया निगरानी और सांख्यिकीय प्रक्रिया नियंत्रण](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control)।
+- साथ पढ़ें: [उपमूल 7-G §4 वह क्या सत्यापित करता है](subcore_07.070_public_audit_office.md#4-what-it-verifies)।
+
+</details>
+
+<br>
+
+*सरल शब्दों में, हर सभा समय के साथ यह देखती है कि वह संविधान के अपेक्षित काम समय पर करती है या नहीं, बिना अपने सदस्यों की श्रेणी बनाने के।*
+
+हर सभा अपने काम पर [उपमूल 2-A — प्रक्रिया निगरानी और सांख्यिकीय प्रक्रिया नियंत्रण](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) लागू करती है, उस निगरानी वर्ग में जो उसकी प्रत्येक प्रक्रिया को [उपमूल 2-A §4 निगरानी वर्ग](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class) के अंतर्गत मिलता है। वह कम से कम इन प्रक्रियाओं को देखती है:
+
+- **समय पर कर्तव्य:** संविधान द्वारा सभा को दिए गए समयबद्ध कर्तव्यों का देर से पूरा होना या छूटना;
+- **आपातस्थितियाँ:** धारा 8 (*आपातस्थितियाँ*) के अंतर्गत घोषणाओं और नवीकरणों की आवृत्ति तथा उनकी अवधि; और
+- **सदस्यों का वेतन:** धारा 10 (*सदस्यों का वेतन*) के अंतर्गत वेतन में त्रुटियाँ।
+
+**सदस्यों की रैंकिंग नहीं:** इस धारा का कोई माप किसी व्यक्तिगत सदस्य की रैंकिंग, पुरस्कार या दोषारोपण नहीं करता और सदस्य कैसे मतदान करते हैं, यह कभी माप नहीं है।
+
+**सुरक्षा घटनाएँ:** हर सभा इन घटनाओं को भी देखती है और निकट चूकों को घटनाओं के साथ गिनती है:
+
+- **दर्ज मत:** धारा 5 (*सभाएँ कैसे निर्णय करती हैं*) के अंतर्गत दर्ज मत जो सदस्यों के डाले मतों से अलग हों और उस सदस्य के नाम दर्ज मत जिसने उन्हें नहीं डाला;
+- **सदस्य और बैठकें:** सदस्यों या बैठकों के विरुद्ध धमकियाँ, डराना और हमले, तथा बाधित या रोकी गई बैठकें; और
+- **अधिनियमित पाठ:** अधिनियमन के बाद दर्ज सुधार के बाहर बदले गए अधिनियमित पाठ और कृत्य अभिलेख।
+
+**सुरक्षा विवरण:** समीक्षा में मिली कमजोरी का लाभ उठाने में सहायक विवरण केवल [अध्याय दो §5.1 विज्ञान-सूचित जाँच और निर्णय सहायता](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) के *सुरक्षा कमजोरियाँ* के अनुसार रोके जाते हैं और फिर प्रकाशित होते हैं।
+
+---
+
+**पिछली फ़ाइल:** [subcore_17.040_forum_record_retention_custody.md](subcore_17.040_forum_record_retention_custody.md)
+
+**अगली फ़ाइल:** [subcore_18.010_taxation.md](subcore_18.010_taxation.md)

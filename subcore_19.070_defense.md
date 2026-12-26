@@ -181,7 +181,7 @@ Readiness and procurement are set on these terms:
 
 - **Independent threat assessment:** the size and readiness of the forces are planned against the threat assessments of the Public Intelligence Office, and the forces' own assessments are published beside them;
 - **Readiness figures:** the forces publish readiness and capacity figures, verified by the Public Audit Office, withholding only details that [Subcore 19-F §8 Act Records and Expiring Secrecy](subcore_19.060_exceptional_powers_oversight.md#8-act-records-and-expiring-secrecy) allows to be withheld;
-- **Open procurement:** the forces buy through the Public Contracting Office, and a purchase may be kept from open bidding only where the oversight panel agrees that bidding would reveal a protected detail; and
+- **Open procurement:** the forces buy through the Public Contracting Office, including by [Subcore 7-R §4.1 Standing Contracts](subcore_07.180_public_contracting_office.md#41-standing-contracts), and a purchase may be kept from open bidding only where the oversight panel agrees that bidding would reveal a protected detail; and
 - **Arms transfers:** the adopter sells or gives arms abroad only by a published decision of the assembly, and never where the arms are likely to be used against **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*)-A (*Use of Force, Armed Conflict, and Military-Power Limits*).
 
 <a id="7-oversight"></a>

@@ -517,7 +517,14 @@ When verified Chapter Ten Standing Records are opened, updated, corrected, or su
   - The answer states only whether an effect applies there, what it opens, limits, or blocks, and when it expires or is next reviewed — never underlying facts, slots, descriptors, or effects on other gated pathways.
   - Every request is logged on the subject's Standing Record and visible to the subject.
 - **No onward sharing or forced disclosure:** A gatekeeper may use the answer only for that gated-pathway decision and must not pass it on to another institution, gated pathway, data service, or the public. Outside a lawful gatekeeper check, no one may require a subject to show, attest to, or consent to release a standing effect, Standing Record, or integration record.
-- **Bounded cross-pathway review exceptions:** Only named oversight, protective, and misconduct-designation proceedings — [Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) examining capture or pattern claims, **Chapter Fourteen** anti-constitutional-misconduct designation review, [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority), and protective-order, separation-lock, or coercive-control proceedings under [Subcore 19-C Domestic Violence and Coercive Control](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control) — may view cross-pathway records, strictly for that proceeding and under recusal and timeliness rules.
+- **Bounded cross-pathway review exceptions:** Only these proceedings may view cross-pathway records, strictly for that proceeding and under recusal and timeliness rules:
+  - **Oversight and misconduct:**
+    - [Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) examining capture or pattern claims;
+    - [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) review; and
+    - [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority).
+  - **Protection from abuse:**
+    - protective-order, separation-lock, or coercive-control proceedings under [Subcore 19-C Domestic Violence and Coercive Control](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control); and
+    - cases under [Subcore 19-D §5.2 Patterns of Abuse and Targeted Attacks](subcore_19.040_violence_risk_and_survivor_safeguards.md#52-patterns-of-abuse-and-targeted-attacks), limited to the linked violation findings.
 - **Public-notice and survivor-privacy boundary:** Where a final, severe verified violation triggers a public notice under [Chapter Thirteen §3.3 Public Notice of Violation Findings](core_13.000_final_effect_restoration_enforcement.md#33-public-notice-of-violation-findings), the notice states only the verified event and active remedy or lock status. It excludes developing sentients and unconsenting harmed sentients, carries no contact, location, or activity history, never leaks survivor location or protective-proceeding details under [Subcore 19-D Safeguards for Those at Risk of Violence and Survivors](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors), and never licenses scoring or screening products.
 
 ### Article XXIX: Justice After Verified Violation
@@ -1012,8 +1019,9 @@ This Article sets out the anti-delay floor for constitutional problem resolution
   - materiality-tier classification;
   - pipeline-stage milestones;
   - integrated-resolution outer bounds;
-  - overrun review; and
-  - anti-delay discipline.
+  - overrun review;
+  - anti-delay discipline; and
+  - the time limits for opening a case about a past act, in its [§5.5 Time Limits for Opening a Case](core_17.000_forum_families_escalation_timeliness_support.md#55-time-limits-for-opening-a-case).
   
   Domain walkthroughs: [Chapters Fourteen–Twenty-One application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes).
 - **Restoring notice and challenge after an emergency:** When an emergency pauses normal notice or the right to challenge, both must be restored within the same tier deadlines set under [**Chapter Seventeen §6 Emergency Measures and Continuation Burden**](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden). Keeping a restriction past those deadlines requires the written necessity proof that section demands. This Article never creates a slower emergency clock.

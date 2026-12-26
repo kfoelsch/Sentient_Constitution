@@ -151,10 +151,13 @@ This subsection sets out who may see gated-pathway effects, what a gatekeeper ma
 **Exceptions and public display:**
 
 - **Bounded exceptions:** Only the following proceedings may view cross-pathway records, under recusal rules and [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) clocks, strictly for that proceeding:
-  - [Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) examining capture or pattern claims;
-  - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) designation review;
-  - [§5.4 Anti-Evasion and Look-through Authority](#54-anti-evasion-and-look-through-authority) look-through; and
-  - protective-order, separation-lock, or coercive-control proceedings under [Subcore 19-C Domestic Violence and Coercive Control](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control).
+  - **Oversight and misconduct:**
+    - [Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) examining capture or pattern claims;
+    - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) designation review; and
+    - [§5.4 Anti-Evasion and Look-through Authority](#54-anti-evasion-and-look-through-authority) look-through.
+  - **Protection from abuse:**
+    - protective-order, separation-lock, or coercive-control proceedings under [Subcore 19-C Domestic Violence and Coercive Control](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control); and
+    - cases about a pattern of abuse or a targeted attack, limited to the linked violation findings that [Subcore 19-D §5.2 Patterns of Abuse and Targeted Attacks](subcore_19.040_violence_risk_and_survivor_safeguards.md#52-patterns-of-abuse-and-targeted-attacks) allows.
 
   Survivor location, contact details, and protective-proceeding details remain sealed under [Subcore 19-D Safeguards for Those at Risk of Violence and Survivors](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors). [Subcore 10-B §6.2 Related Standing Record Cross-References](subcore_10.020_standing_assessment.md#62-related-standing-record-cross-references) cross-references between linked Standing Records remain; they are record links, not a composite.
 - **Public LEQU display:** Violation Axis and Contribution Axis slots are not published as a general attribute of a sentient. They appear in the Standing Record, in forum proceedings, in the disclosure to the gated-pathway gatekeeper where the slot is a lawful input to that gated pathway, and, for a violation at slot 5 or higher, in a public notice about that event under [§3.3 Public Notice of Violation Findings](#33-public-notice-of-violation-findings).
@@ -230,7 +233,7 @@ The full rules are in [Subcore 13-A — §3 Gatekeeper Checks Across Adopters](s
 
 **How a level of trust is set:**
 
-- **Who decides, and how:** the adopter's Institutional Forum decides, separate from the record custodian seat, on published technical advice. A departure from that advice meets [Heightened Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny), and the decision is published in the Adoption Charter.
+- **Who decides, and how:** the adopter's Institutional Forum decides, separate from the record custodian seat, on published technical advice. A departure from that advice meets [High Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny), and the decision is published in the Adoption Charter.
 - **Lowering with notice:** a level of trust is lowered on published reasons and notice to the other adopter, at once if urgent and otherwise after the **lowering notice period** of fourteen calendar days, and lowering never ends a lock already in force.
 - **Own decision, own checks:** the other adopter cannot contest a level of trust, but a sentient under the deciding adopter's authority may challenge it in that adopter's own forums.
 

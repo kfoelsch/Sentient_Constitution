@@ -138,7 +138,7 @@ The sub-rules below apply that cluster minimum to specific anti-concentration, d
 
 *In plain terms: adopters may choose their own numbers and triggers, but not so high that concentration never matters, not so narrow that shell companies dodge the rule, and not so weak that review never happens.*
 
-The binding threshold rules (the duty to set and act, requirement preservation, substance over form, anti-nullification, and heightened scrutiny) are in the Chapter Three definition [Market Concentration Threshold](../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold). This section states how review applies them.
+The binding threshold rules (the duty to set and act, requirement preservation, substance over form, anti-nullification, and high scrutiny) are in the Chapter Three definition [Market Concentration Threshold](../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold). This section states how review applies them.
 
 <a id="market-concentration-threshold-activation"></a>
 Market-concentration threshold activation
@@ -146,7 +146,7 @@ Market-concentration threshold activation
 *In plain terms: define real concentration indicators, and act when they are crossed or clearly about to be — not after harm is locked in.*
 
 - **What it is**
-  - **In scope:** Systems must define concentration indicators and thresholds, and activate mitigation when thresholds are crossed or credibly approached, under the requirement-preservation, substance-over-form, anti-nullification, and heightened-scrutiny rules of [Market Concentration Threshold](../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold).
+  - **In scope:** Systems must define concentration indicators and thresholds, and activate mitigation when thresholds are crossed or credibly approached, under the requirement-preservation, substance-over-form, anti-nullification, and high-scrutiny rules of [Market Concentration Threshold](../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold).
   - **Out of scope:** ordinary market-share commentary or competitive analysis with no adopter threshold, mitigation trigger, or concentration-floor stake.
 <a id="market-concentration-threshold-activation-a"></a>
 - **How to measure and assess**
@@ -252,10 +252,10 @@ The presumption of non-compliance on crossing a ceiling, the standard for rebutt
 <a id="consolidation-ceiling-setting-discipline-adopter-tunable"></a>
 consolidation ceiling-setting discipline (adopter-tunable)
 
-*In plain terms: adopters must define domain-specific consolidation ceilings and activate heightened review, intervention, or structural remedy when a ceiling is crossed or credibly approached.*
+*In plain terms: adopters must define domain-specific consolidation ceilings and activate high scrutiny, intervention, or structural remedy when a ceiling is crossed or credibly approached.*
 
 - **What it is**
-  - **In scope:** Adopters must define domain-specific consolidation ceilings and activate heightened review, intervention, or structural remedy when a ceiling is crossed or credibly approached.
+  - **In scope:** Adopters must define domain-specific consolidation ceilings and activate high scrutiny, intervention, or structural remedy when a ceiling is crossed or credibly approached.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in consolidation ceiling-setting discipline (adopter-tunable).
 <a id="consolidation-ceiling-setting-discipline-adopter-tunable-a"></a>
 - **How to measure and assess**

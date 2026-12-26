@@ -243,7 +243,7 @@ The short form for **Constitutional Collision Record** in this Constitution is *
     - **Rule:** choose the reading or rule with the Fullest Protective Effect: the one that, taken as an integrated whole, preserves the strongest protective, safety, accountability, and traceability requirements for that obligation or risk.
   - **Out of scope:**
     - [Abstract Strictness](interpretation_and_compliance.md#defi-i1-abstract-strictness), which is severity with no added protection;
-    - the levels of review in [Heightened Scrutiny](materiality_and_scrutiny.md#defo-i6-heightened-scrutiny); and
+    - the levels of review in [High Scrutiny](materiality_and_scrutiny.md#defo-i6-high-scrutiny); and
     - the relation between this Constitution and stricter external law, which [Chapter Twenty-Three §5.2 Stricter External Protections](../core_23.000_expansion_supremacy.md#52-stricter-external-protections) governs.
 <a id="fullest-protective-effect-a"></a>
 - **How to measure and assess**

@@ -38,7 +38,7 @@
 
 <br>
 
-**Subcore 19-D** is the constitutional owner of **the general right to request protection, interim safety measures, and restorative support for sentients at risk of violence and survivors of violence**.
+**Subcore 19-D** is the constitutional owner of **the general right to request protection, interim safety measures, and restorative support for sentients at risk of violence and survivors of violence**, and of **how forums weigh patterns of abuse and targeted attacks**.
 
 ### 1. Purpose, Role, and Scope
 <details>
@@ -53,11 +53,11 @@
 
 *In plain terms: if you fear violence or are recovering from it — whether from a partner, a stalker, a criminal threat, trafficking, or retaliation — your safety and privacy come first. Forums and enforcers must act fast to protect you, seal your location and contact details so records never give you away, never force you into face-to-face confrontation, and keep survival essentials and fair remedies reachable.*
 
-**Purpose:** **Subcore 19-D** protects every sentient who seeks safety from threatened violence, faces a credible risk of violence, or has survived violence.
+**Purpose:** **Subcore 19-D** protects every sentient who seeks safety from threatened violence, faces a credible risk of violence, or has survived violence. It also makes sure that forums see patterns of abuse and targeted attacks for what they are, in fairness to everyone involved.
 
 **Role:** Where [Subcore 19-C Domestic Violence and Coercive Control](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control) addresses intimate and household coercive-control dynamics, **Subcore 19-D** covers the broader class of sentients at risk of violence or surviving violence across any setting — including domestic violence, stalking, targeted threats, violent crime, trafficking, and retaliation against protected reporters or witnesses.
 
-**Subcore scope:** Every forum, record custodian, institution, and enforcer acting under [Chapter Nineteen Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement) and [Subcore 19-A Special Enforcement](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) must protect requests from first contact. The safeguards below apply through post-proceeding safety and recovery.
+**Subcore scope:** Every forum, record custodian, institution, and enforcer acting under [Chapter Nineteen Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement) and [Subcore 19-A Special Enforcement](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) must protect requests from first contact. The safeguards below apply through post-proceeding safety and recovery. §5.2 (*Patterns of Abuse and Targeted Attacks*) also reaches abuse without violence.
 
 ### 2. Why At-Risk Sentients and Survivors Need Explicit Safeguards
 <details>
@@ -146,7 +146,12 @@ Every holder must protect requests, contacts, locations, and safety plans under 
 
 <br>
 
-*In plain terms: survivors get trauma-informed ways to take part, strong protection for evidence of what happened, and priority access to repair and basic needs.*
+*In plain terms: survivors get trauma-informed ways to take part, strong protection for evidence of what happened, and priority access to repair and basic needs. Forums look at linked acts of abuse together.*
+
+The two subsections below cover taking part and recovery, and how forums weigh patterns of abuse and targeted attacks.
+
+<a id="51-taking-part-and-recovery"></a>
+#### 5.1 Taking Part and Recovery
 
 Participation, evidence handling, and recovery after violence follow these rules:
 
@@ -154,6 +159,40 @@ Participation, evidence handling, and recovery after violence follow these rules
 - **Priority survival and restitution:** Continuity of survival essentials under **Article III-A** (*Survival*), medical and psychological care, safe housing, and enforceable restitution under [Chapter Thirteen §5 Enforcement Realism and Remedy Systems](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) take priority over administrative convenience.
   - Enforcement steps must also follow the minimal-trauma standard of [Subcore 19-A Special Enforcement](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement).
 
+<a id="52-patterns-of-abuse-and-targeted-attacks"></a>
+#### 5.2 Patterns of Abuse and Targeted Attacks
+
+*In plain terms: small acts of abuse can add up to serious harm, and an attack can be aimed at someone because of who they are. Forums must look at both. The rule protects everyone equally, and a sentient's past never proves a new accusation.*
+
+The rules below apply in every case about abuse, in any setting, whether or not there was physical violence.
+
+<a id="521-what-they-cover"></a>
+##### 5.2.1 What They Cover
+
+The two terms mean:
+
+- **Pattern of abuse:** [harassment or bullying](definitions/harm_and_proportionality.md#defa14-harassment-and-bullying), stalking, threats, coercion, or violence that repeats or combines, including online or through others.
+- **Targeted attack:** harm done to a sentient because of who they are or are believed to be, such as for a [protected characteristic](definitions/community_and_fairness.md#defp-s33-protected-characteristics). One act is enough. It protects every sentient alike, whatever group they or the attacker belong to.
+
+<a id="522-what-a-forum-must-do"></a>
+##### 5.2.2 What a Forum Must Do
+
+In such a case, the forum acts on these terms:
+
+- **Look at the whole:** it weighs linked acts together, even where each seems minor alone or was reported at a different time or place.
+- **Weigh earlier violations:** it considers final violation findings that are linked by the same harmed sentient, the same kind of conduct, or the same target.
+- **Use what it finds:** the pattern or the targeting guides protection, safeguards, and remedy. It does not raise the measured impact slot under [Subcore 10-D Standing Measurement](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes).
+- **Earlier Standing Records:** the forum may see only the linked violation findings, only for that case, and under the same limits as the bounded exception in [Subcore 19-C §3 Pattern Recognition and Bounded Cross-Pathway Review](subcore_19.030_domestic_violence_and_coercive_control.md#3-pattern-recognition-and-bounded-cross-pathway-review). The accused sentient sees them too and may answer them.
+
+<a id="523-what-keeps-it-fair"></a>
+##### 5.2.3 What Keeps It Fair
+
+These limits protect everyone involved:
+
+- **The past is not proof:** each new act must be proven on its own evidence. An earlier violation may help show a link, a purpose, or a risk, but never by itself that the new act happened.
+- **Only final violation findings:** accusations, dropped cases, and overturned violation findings do not count as earlier violations. Older ones weigh less where the sentient has since repaired the harm.
+- **Reasons must be shown:** targeting is proven by evidence of why the sentient was chosen. It is not assumed because the two differ, and an opinion, belief, or disagreement alone is not abuse.
+- **Institutions that repeat it:** where a public body or institution defends a repeated pattern of its own acts as legitimate, a forum reviews that defense under [high scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny). A proven pattern also lowers the bar for dissolving it, under [Subcore 12-C §9.2 A Lower Bar Where Abuse Is Proven](subcore_12.030_consequence_orders_dissolution.md#92-a-lower-bar-where-abuse-is-proven).
 
 <a id="6-statistical-process-control-in-protection-services"></a>
 ### 6. Statistical Process Control in Protection Services

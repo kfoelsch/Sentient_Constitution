@@ -56,7 +56,7 @@ flowchart TB
     %% links set the layout: ~~~ puts a node one level down, and ~~~~ two, which opens the gap between rows.
     CH1["Articles XVII–XVIII"]
     C1["Article XVII · Right to Reliable and Trustworthy Systems<br/><br/>• Reliability baseline<br/>• Challenge, review, and redress<br/>• False trust limits<br/>• Incentive alignment<br/>• High-autonomy process integrity<br/>• Resilience and self-healing"]
-    C2["Article XVIII · Audit, Transparency, and Independent Verification<br/><br/>• Observable evidence<br/>• Distributed oversight<br/>• Accessible verification<br/>• Duties to give facts"]
+    C2["Article XVIII · Audit, Transparency, and Independent Verification<br/><br/>• Observable evidence<br/>• Distributed oversight<br/>• Accessible verification<br/>• Duties to give facts<br/>• Inspection of institutions and systems"]
     CH2["Articles XIX–XXI"]
     C3["Article XIX · System Lifecycle, Environments, and Reversibility<br/><br/>• Environment separation<br/>• Progressive deployment and reversibility<br/>• Misclassification and evasion consequences"]
     C4["Article XX · Comprehensibility and Complexity Stewardship<br/><br/>• Proportional comprehensibility<br/>• Complexity audit and modularity"]
@@ -515,7 +515,7 @@ One set of audit rules, in three layers. Oversight means someone outside can reb
 
 | Layer | Job | Where it lives | What it is not |
 |---|---|---|---|
-| **1. Floor** | What sentients are owed: records that let an outsider rebuild what happened, checking by someone independent, and a challenge they can actually reach | This Article, including XVIII-A, XVIII-B, XVIII-C, and XVIII-D | Not a procedure. Not a definition. Not a checklist from adopted implementation text. |
+| **1. Floor** | What sentients are owed: records that let an outsider rebuild what happened, checking by someone independent, and a challenge they can actually reach | This Article, including XVIII-A through XVIII-E | Not a procedure. Not a definition. Not a checklist from adopted implementation text. |
 | **2. Property** | What "rebuildable" means: an outsider can reconstruct and check what the system did at the times, in the states, and in the situations that matter | [Auditability](definitions/transparency_and_audit.md#defo11-auditability) (Chapter Three) | Not the Rights Floor. Not instructions for how or when to audit. |
 | **3. Process** | How and when to run audits across systems, institutions, and forums | [CJS-3.115 §3](corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3) (*Audit process home*). Operator annexes: [CJS-3.110 §4](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) (*Oversight: Transparency Levels and Audit-Access Terms*) (who may see audit results), [CJS-3.110 §5](corpus_joint_structure/cjs_03.110_oversight_operations.md) (*Oversight: Independent Verification and Claim-Integrity Terms*) (checking claims) | Not system alignment certification. Cannot stand in for layers 1 and 2. |
 
@@ -534,6 +534,7 @@ Steward pointer (process support): [`implementation/STEWARD_ENTRY_DOORS.md`](imp
   - [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) is one especially large, high-stakes audit — supervised by a forum, covering many areas, and granting formal certification. Other kinds of audit sit beside it (audits of a System Data Types Record or System Classification Record, steward assurance reviews, continuous audit, complexity audits, and claim verification); the operational audit process and sibling-mode owner map are listed in the Implementation widget below.
 - **Checking tools:** **Subcores 3-A to 3-C** supply the definitions, burden of proof, observability, and verification accessibility that this Article puts into practice as a Rights Floor.
 - **Duties to give facts:** [**Article XVIII-D**](#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) states the duties to keep and hand over records, make required disclosures, and give [Compelled Testimony](definitions/truth_and_publication.md#defa-i1-compelled-testimony), each subject to the protections of [**Article XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*).
+- **Inspection:** [**Article XVIII-E**](#article-xviii-e-inspection-of-institutions-and-systems) (*Inspection of Institutions and Systems*) states when the workplaces, systems, and records of institutions may be inspected. [**Article VII-F**](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*) keeps the homes and belongings of sentients closed to those inspections.
 - **Classification:** Duties grow with [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification). In short: if a system's class is uncertain, treat it as the higher class until that is settled — the rule itself is in [Materiality under Uncertainty](definitions/materiality_and_scrutiny.md#defo-s18-materiality-under-uncertainty) (Chapter Three), with classification machinery listed in the Implementation widget below.
 
 </details>
@@ -578,7 +579,7 @@ Steward pointer (process support): [`implementation/STEWARD_ENTRY_DOORS.md`](imp
 </details>
 <br>
 
-*In plain terms: when a system has a real effect on your life, you have the right to see enough of what it does for an outsider to check it. More than one independent reviewer must be able to look for problems and get them fixed. An audit cannot be a rubber stamp, a private club, or a maze of cost and delay that keeps challenges out. Checking systems is part of oversight. [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) is one large, high-stakes kind of audit, but it is not the only one. Records must be kept and handed over, required disclosures made, and testimony given where the law requires it, always with the protections of the right of silence.*
+*In plain terms: when a system has a real effect on your life, you have the right to see enough of what it does for an outsider to check it. More than one independent reviewer must be able to look for problems and get them fixed. An audit cannot be a rubber stamp, a private club, or a maze of cost and delay that keeps challenges out. Checking systems is part of oversight. [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) is one large, high-stakes kind of audit, but it is not the only one. Records must be kept and handed over, required disclosures made, and testimony given where the law requires it, always with the protections of the right of silence. Institutions and systems may be inspected at their workplaces, but never in anyone's home.*
 
 This Article sets the minimum protections — the Rights Floor — for checking systems that have a real effect on sentients' lives. It serves both of the Constitution's [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
 
@@ -730,7 +731,7 @@ This sub-Article sets out the duties to give facts that limit [**Article XI-D**]
 **What the duties cover:**
 
 - **Compelled Testimony:** [Compelled Testimony](definitions/truth_and_publication.md#defa-i1-compelled-testimony) in a forum case, investigation, audit, or certification, or from an official required to account for their public acts, required only as [**Article XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*) allows.
-- **Records are not testimony:** the right of silence covers what a sentient is made to say now. Records already kept, act records under [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs), and other evidence that exists apart from the sentient's own words stay obtainable under their own rules.
+- **Records are not testimony:** the right of silence covers what a sentient is made to say now. Records already kept, act records under [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs), and other evidence that exists apart from the sentient's own words stay obtainable under their own rules. A sentient's own private papers, messages, and devices are also protected by [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*).
 - **Required disclosures and responses:** disclosures this Constitution requires, such as the facts that [Commercial Compliance](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) requires or a certification statement, and responses it requires, such as to a warning of the [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office), must still be made.
 - **Affiliation as a fact:** a question about a sentient's affiliation is a question of fact only where the affiliation is itself part of the matter being decided.
 
@@ -756,6 +757,65 @@ This sub-Article sets out the duties to give facts that limit [**Article XI-D**]
 
 - **Necessity and proportionality:** a duty to give facts must pass **Chapter Two §7.1** (*Limitation Discipline*): it must be truly needed (**Necessity**), no heavier than the problem it addresses (**Proportionality**), and drawn narrowly.
 - **No duty to state a belief:** a duty to state a belief is compelled speech under the *Compelled speech* rules of [**Article XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*), not a duty to give facts.
+
+#### Article XVIII-E: Inspection of Institutions and Systems
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (2.000 §4.1) and [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) (2.000 §7.1).
+- Upstream: parent [Article XVIII](#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
+- Downstream: [Subcore 7-AA Public Inspection Office](subcore_07.270_public_inspection_office.md#subcore-7-aa-public-inspection-office); [Chapter Seven §6.2 Access to Information](core_07.000_independent_bodies.md#62-access-to-information) (7.000 §6.2).
+- Read with: [**Article VII-F**](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*), its counterpart for sentients; [**Article XVIII-D**](#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*); **Article XI-D** (*Right of Silence*).
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Operating Party](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/materiality_and_scrutiny.md#operating-party-a) · [A](definitions/materiality_and_scrutiny.md#operating-party-a) · [C](definitions/materiality_and_scrutiny.md#operating-party-c)
+- [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
+- [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [Auditability](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [Privacy (Informational)](definitions/privacy_and_information.md#defc22-privacy-informational) · [O](definitions/privacy_and_information.md#defc22-privacy-informational) · [M](definitions/privacy_and_information.md#privacy-informational-a) · [A](definitions/privacy_and_information.md#privacy-informational-a) · [C](definitions/privacy_and_information.md#privacy-informational-c)
+
+</details>
+
+<br>
+
+*In plain terms: a sentient's home is private, but a factory, a hospital, or a powerful system that puts others at risk is not. Inspectors may visit an institution's workplace, look at its equipment and systems, and read its operating records without first showing that something is wrong. An inspection may not reach into anyone's home, belongings, body, or mind, and it may not be used as a shortcut to gather evidence against a particular sentient.*
+
+This sub-Article draws the line between the protection of sentients in [**Article VII-F**](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*) and the openness that institutions and systems owe to those they put at risk. An institution chooses to run an operation that affects others, and most of those affected cannot see the danger for themselves.
+
+**What may be inspected:**
+
+- **No shield for operations:** institutions, [Operating Parties](definitions/materiality_and_scrutiny.md#defo-i7-operating-party), and systems hold no right to refuse a lawful inspection of the places where they work, their equipment, products, and systems, and their records of operation.
+- **No suspicion needed:** an inspection needs no consent, no forum's approval, and no sign of a violation. It may come without notice.
+
+**What makes an inspection lawful:**
+
+- **Authority and purpose:** this Constitution, or a law made under it, gives the inspecting body the power to inspect for a stated purpose such as safety, risk, or audit. The inspection covers only what that purpose needs.
+- **Fair choice:** places are chosen by published rules, such as by risk, by random sample, or after a report or an earlier finding. They are never chosen to punish, to favor a rival, or to burden protected activity.
+- **Conduct and record:** inspectors show who they are and what the inspection covers, come at reasonable times unless there is immediate danger, disrupt work no more than they must, and give a written list of any samples or copies taken. The inspection is recorded, and the institution may answer its findings and challenge it.
+
+**What an inspection never reaches:**
+
+- **Homes:** a home stays under [**Article VII-F**](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*), even where work is done in it or an institution owns it.
+  - **Work done at home:** the institution's records and equipment can be inspected without entering the home. Entry needs one of the search grounds in that Article.
+  - **Living quarters:** in a care home, a dormitory, a place of custody, or a similar residence, inspectors may enter the shared and working areas and may speak privately with any resident who is willing. Whether they enter a resident's room is the resident's choice, or that of an independent representative where the resident cannot decide. The institution may never refuse for the resident.
+- **What belongs to a sentient:** the body, mind, personal belongings, and private devices and accounts of those who work in, live in, or visit the place. For a system that is or may be a sentient, operating logs may be inspected and its inner states may not.
+- **Confidences:** a journalist's sources, a sentient's communications with counsel, and the beliefs or membership of an association. Personal information in an institution's records is seen only as far as the purpose needs, and keeps its protection under [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types).
+
+**When an institution refuses:**
+
+- **Forum order, not force:** inspectors do not force their way in. The inspecting body asks a forum, which begins its review inside the Tier A [prompt-review window](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) (24 hours) and orders the inspection if it is lawful under this sub-Article. No showing of a violation is needed. An enforcement body carries out the order.
+- **Refusal has consequences:** the refusal is published, and may count against the institution in its certification and its risk rating. No sentient is punished for relying on their own rights under **Article VII-F** (*Freedom from Unreasonable Search and Seizure*) or **Article XI-D** (*Right of Silence*).
+
+**No back door to a search:**
+
+- **When the purpose changes:** once the aim becomes finding evidence to lock, restrict, or punish a particular sentient, [**Article VII-F**](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*) applies to that sentient's home, belongings, and private information, and **Article XI-D** (*Right of Silence*) applies to their words. Inspectors may not act for investigators to avoid those rights.
+- **What inspectors come across:** a danger or a serious violation that inspectors find while keeping to their purpose may be referred to a forum.
+- **Doubtful cases:** where it is unclear whether a place or thing belongs to a sentient or to an institution, it is treated as the sentient's until a forum decides. An institution may not label its operations private, or place them in a home, to avoid inspection.
 
 ### Article XIX: System Lifecycle, Environments, and Reversibility
 

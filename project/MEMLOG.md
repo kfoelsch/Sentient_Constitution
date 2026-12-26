@@ -48,7 +48,7 @@ Earlier completed session detail is preserved in [MEMLOG_SNAPSHOT_2026-10-21.md]
 
 **Regression scenarios:** active validation and dated evidence publication remain deferred unless reinstatement is requested. The open P1 validation is in [TODO.md](../TODO.md).
 
-**Architecture process:** [doc_architecture.md](../doc_architecture.md) remains the stable ownership and editing map. Optional AI corpus follow-ups remain in [plans/ai_corpus_optimization_plan.md](plans/ai_corpus_optimization_plan.md).
+**Architecture process:** [doc_architecture.md](../doc_architecture.md) remains the stable ownership and editing map. The AI navigation layer migration is complete.
 
 ## Archive Index
 

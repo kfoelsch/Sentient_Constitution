@@ -73,7 +73,7 @@ flowchart TB
     %% links set the layout: ~~~ puts a node one level down, and ~~~~ two, which opens the gap between rows.
     BH1["Articles VI–VII"]
     B1["Article VI · Equal Basic Rights<br/><br/>• Dignity and equal standing<br/>• Sentience-status adjudication<br/>• Nondiscrimination<br/>• Accessibility"]
-    B2["Article VII · Self-Ownership<br/><br/>• Self-ownership of body<br/>• Self-ownership of mind<br/>• Health crisis and involuntary intervention<br/>• Voluntary discontinuation of one's own existence<br/>• Commercial sexual services and sexual exploitation"]
+    B2["Article VII · Self-Ownership<br/><br/>• Self-ownership of body<br/>• Self-ownership of mind<br/>• Health crisis and involuntary intervention<br/>• Voluntary discontinuation of one's own existence<br/>• Commercial sexual services and sexual exploitation<br/>• Freedom from unreasonable search and seizure"]
     BH2["Articles VIII–IX"]
     B3["Article VIII · Family, Care, and Developing Sentients<br/><br/>• Family and care relationships<br/>• Reproductive and lineage autonomy<br/>• Creating new sentients<br/>• Large-scale creation<br/>• Derived sentients and parent-system limits<br/>• Developing sentients and best interest<br/>• Non-separation"]
     B4["Article IX · Likeness, Experiential Data, and Publication Rights<br/><br/>• Likeness and reputation<br/>• Experiential and derived data<br/>• Truthful and high-impact publication<br/>• Creative work and training data"]
@@ -389,6 +389,7 @@ Every sentient, on any substrate, has the right to accessible conditions for tak
 - **Family, care, and development:** **Article VIII** (*Family, Care, and Developing Sentients*) carries these protections into family and care relationships, derived sentients, and developing sentients without narrowing them.
 - **Likeness, data, and publication:** **Article IX** (*Likeness, Experiential Data, and Publication Rights*) addresses likeness, experiential and derived data, and truthful publication.
 - **Association and consent:** **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) is read with **Article XII-B** (*Non-Imposition and Consent in Association*) where services are offered through associations or intermediaries.
+- **Inspection of institutions:** [**Article VII-F**](#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*) protects sentients. [**Article XVIII-E**](core_04.030_rights_part_d.md#article-xviii-e-inspection-of-institutions-and-systems) (*Inspection of Institutions and Systems*) states what may be inspected in an institution or system.
 
 </details>
 
@@ -404,18 +405,18 @@ Every sentient, on any substrate, has the right to accessible conditions for tak
 
 <br>
 
-*In plain terms: **Article VII** (*Self-Ownership*) says every sentient is in charge of their own life. Once basic survival is secured, their body, mind, and attention belong to them — no one may use, change, or pry into them without consent — and they get to set healthy limits, both on what others can do to them and in how they care for themselves.*
+*In plain terms: **Article VII** (*Self-Ownership*) says every sentient is in charge of their own life. Once basic survival is secured, their body, mind, and attention belong to them — no one may use, change, or pry into them without consent, or enter and search their home and belongings without good cause that a forum has approved — and they get to set healthy limits, both on what others can do to them and in how they care for themselves.*
 
 This Article states **constitutional floors** for self-ownership under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
 
-- **Flourishing:** sentients retain practical authority over their bodies, minds, attention, and substrate-defining information — including consent-governed use, modification, and exposure, and adult consensual commercial sexual services free of exploitation — without unauthorized intrusion, reconstruction, or coercive capture.
+- **Flourishing:** sentients retain practical authority over their bodies, minds, attention, homes, belongings, and substrate-defining information — including consent-governed use, modification, and exposure, and adult consensual commercial sexual services free of exploitation — without unauthorized intrusion, reconstruction, or coercive capture.
 - **Continuity:** those self-ownership protections remain durable across changing relationships, substrates, and systems — including health-crisis and voluntary-discontinuation contexts — without quiet erosion, backdoor inference, or those Rights Floors being quietly rolled back over time.
 
 Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), scaled to [material stake](core_00.000_preamble.md#material-stake):
 
 - **Participation:** in decisions that materially affect embodiment, internal states, crisis intervention, and discontinuation choices.
 - **Oversight:** through auditable consent, boundary, and crisis-intervention records.
-- **Accountability:** those who touch bodies, minds, or personal boundaries must answer for unauthorized intrusion, reconstructing internal states, manipulative capture, or extraction that defeats self-ownership.
+- **Accountability:** those who touch bodies, minds, or personal boundaries must answer for unauthorized intrusion, unlawful searches or seizures, reconstructing internal states, manipulative capture, or extraction that defeats self-ownership.
 - **Timeliness:** in remedy when those floors are contested.
 
 #### Article VII-A: Self-Ownership of Body
@@ -750,6 +751,119 @@ This Article sets out the decriminalization floor for adult consensual sexual se
   - exploitation-focused enforcement and victim access;
   - Adoption Transition sequencing; and
   - general-market alignment.
+
+#### Article VII-F: Freedom from Unreasonable Search and Seizure
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) (2.000 §7.1) and [Chapter Two §12.2.3 Privacy and Informational Self-Determination](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination) (2.020 §12.2.3).
+- Downstream:
+  - [Chapter Nineteen §4 Who Carries Out Binding Orders](core_19.000_enforcement.md#4-who-carries-out-binding-orders) (19.000 §4);
+  - [Subcore 19-A §4 Money, Assets, and Seizure](subcore_19.010_special_enforcement.md#4-money-assets-and-seizure);
+  - [Subcore 19-F §6 Authorization in Advance](subcore_19.060_exceptional_powers_oversight.md#6-authorization-in-advance); and
+  - [Subcore 7-AA §5 Entry and Its Limits](subcore_07.270_public_inspection_office.md#5-entry-and-its-limits).
+- Read with: [**Article XVIII-E**](core_04.030_rights_part_d.md#article-xviii-e-inspection-of-institutions-and-systems) (*Inspection of Institutions and Systems*), its counterpart for institutions; **Article VII-A** (*Self-Ownership of Body*); **Article VII-B** (*Self-Ownership of Mind*); **Article XI-D** (*Right of Silence*).
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Consent](definitions/agency_consent_expression.md#defp-s12-consent) · [O](definitions/agency_consent_expression.md#defp-s12-consent) · [M](definitions/agency_consent_expression.md#consent-constitutional-a) · [A](definitions/agency_consent_expression.md#consent-constitutional-a) · [C](definitions/agency_consent_expression.md#consent-constitutional-c)
+- [Privacy (Informational)](definitions/privacy_and_information.md#defc22-privacy-informational) · [O](definitions/privacy_and_information.md#defc22-privacy-informational) · [M](definitions/privacy_and_information.md#privacy-informational-a) · [A](definitions/privacy_and_information.md#privacy-informational-a) · [C](definitions/privacy_and_information.md#privacy-informational-c)
+- [Surveillance Boundary](definitions/privacy_and_information.md#defc24-surveillance-boundary) · [O](definitions/privacy_and_information.md#defc24-surveillance-boundary) · [M](definitions/privacy_and_information.md#surveillance-boundary-a) · [A](definitions/privacy_and_information.md#surveillance-boundary-a) · [C](definitions/privacy_and_information.md#surveillance-boundary-c)
+- [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
+- [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [Due Process](definitions/accountability_and_redress.md#defa-s18-due-process) · [O](definitions/accountability_and_redress.md#defa-s18-due-process) · [M](definitions/accountability_and_redress.md#due-process-constitutional-a) · [A](definitions/accountability_and_redress.md#due-process-constitutional-a) · [C](definitions/accountability_and_redress.md#due-process-constitutional-c)
+- [Harassment and Bullying](definitions/harm_and_proportionality.md#defa14-harassment-and-bullying) · [O](definitions/harm_and_proportionality.md#defa14-harassment-and-bullying) · [M](definitions/harm_and_proportionality.md#harassment-and-bullying-a) · [A](definitions/harm_and_proportionality.md#harassment-and-bullying-a) · [C](definitions/harm_and_proportionality.md#harassment-and-bullying-c)
+- [High Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny) · [O](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny) · [M](definitions/materiality_and_scrutiny.md#high-scrutiny-a) · [A](definitions/materiality_and_scrutiny.md#high-scrutiny-a) · [C](definitions/materiality_and_scrutiny.md#high-scrutiny-c)
+
+</details>
+
+<br>
+
+*In plain terms: your home, your belongings, your devices, and your messages are yours. No one may enter, search, or take them unless you freely agree, a forum has approved it first for a specific reason, or someone is about to be badly hurt. Those who look after a building may come in to stop damage such as a gas leak or a burst pipe, or, with notice, for upkeep such as repairs and pest control, but not to look through your things, and never as an excuse to bully or harass you. Saying no is never held against you. What is taken by breaking these rules cannot be used against you. Institutions do not have this shield for their own workplaces and operations, which may be inspected.*
+
+This Article is a boundary on every power in this Constitution. A rule that lets anyone enter, search, inspect, collect, or take something is read within it, whatever the purpose and whoever acts.
+
+**What is protected:**
+
+- **Home:** the place where a sentient lives, including a rented room, a shared home, a temporary shelter, a room in a care home or other residence, and a digital sentient's private operating environment.
+- **Belongings and private information:** what a sentient carries, keeps, or stores, including devices, accounts, messages, and private papers and records. They stay protected when someone else holds them for the sentient.
+- **Body and mind:** a search of a sentient's body, including the system a digital sentient exists in, must also meet **Article VII-A** (*Self-Ownership of Body*). No search under this Article reaches the inner states that **Article VII-B** (*Self-Ownership of Mind*) protects.
+
+**When a search or seizure is allowed:**
+
+- **Three search grounds only:** it is unreasonable, and barred, unless it rests on one of these or is one of the two limited safety searches below:
+  - **Consent:** the sentient freely gives informed [Consent](definitions/agency_consent_expression.md#defp-s12-consent), and may limit or withdraw it at any time. Consent is not free when it is the price of housing, work, care, or another essential. One resident's consent does not open another resident's private space or belongings.
+  - **A forum's approval in advance:** an independent forum approves it on the terms below.
+  - **Immediate danger:** a sentient faces death or serious injury unless someone acts before a forum could. The search or seizure goes no further than ending the danger. Independent review begins inside the Tier A [prompt-review window](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review), which is 24 hours. The risk of losing evidence is not by itself immediate danger.
+- **What a forum's approval requires:**
+  - **Specific facts:** verified facts give good reason to believe that a named thing or sentient connected to a violation or a danger will be found in a named place. A rumor, a risk score, a group the sentient belongs to, or protected activity is never enough.
+  - **Narrow terms:** the approval names the place, who or what may be looked for or taken, who may act, and when it expires. Less intrusive means would not work. No approval is open-ended or covers a whole group or area.
+- **Two limited safety searches:** neither may be used to look for evidence, and each goes no further than finding weapons or other means of serious harm:
+  - **Lawful detention:** a sentient who is lawfully detained may be searched for them; and
+  - **Entry to a secured place:** visitors may be screened for them where the danger is documented and the rule is published and the same for everyone. A sentient may turn back instead.
+
+**Entry to protect or maintain property:**
+
+Entry for upkeep is not a search, and it needs none of the three search grounds. It is allowed only on the terms here and in the next group:
+
+- **Who and why:** those responsible for the upkeep of a place, its utilities, or a neighboring place may enter, or send a qualified worker, to prevent or repair damage or to keep the place safe and livable. For a digital sentient, this covers upkeep of the system that hosts its private operating environment.
+- **Urgent damage:** they may enter at once where damage is happening or about to happen and waiting to reach the resident would make it worse.
+  - **Examples:** a gas leak, a burst pipe, a fire risk, or running water during a freeze so that pipes do not burst.
+  - **Telling the resident:** they try to reach the resident first unless that would let the damage grow. Before leaving, they give or leave the resident a written note of what was done and why.
+- **Planned upkeep:** repairs, safety maintenance, pest control, and similar work need written notice at least the upkeep notice period ahead (by default, 24 hours). The notice states the work, the time, and any chemicals to be used.
+  - **The resident's part:** the resident may be present, may ask for another reasonable time, and may ask for a safer method where the work could harm someone living there.
+  - **If the resident refuses:** a forum may order needed work. No one forces entry for planned upkeep without that order.
+  - **Whole buildings and areas:** treatment arranged for many homes at once, as under [Subcore 7-Z §6 The Healthy Homes Program](subcore_07.260_public_housing_office.md#6-the-healthy-homes-program), follows the same terms in each home.
+- **Never a search in disguise:**
+  - **Only the work:** those who enter go only where the work requires, open or move belongings only as far as it requires, and leave the place secure.
+  - **No use as evidence:** they do not look for or record anything else, and do not bring or act for investigators. What they happen to see is not used against the resident, except to protect someone who faces death or serious injury.
+  - **Consequence:** an entry that breaks these terms is an unlawful search under this Article.
+
+**Upkeep is never a pretext for bullying or harassment:**
+
+Upkeep may not be used for [Harassment and Bullying](definitions/harm_and_proportionality.md#defa14-harassment-and-bullying), or to pressure, watch, punish, or drive out a resident.
+
+- **Warning signs:** any of these calls for a closer look:
+  - entries repeated without need, or timed to disturb;
+  - entries aimed at some residents and not others, or that follow a complaint or a dispute;
+  - claimed emergencies that were not real; and
+  - repairs or utilities withheld to force a resident to give way.
+- **Records and proof:** a record of each entry, its reason, and the work done is kept and given to the resident on request. Where a warning sign appears, those who entered must show that the upkeep was needed.
+- **Repeated patterns:** a repeated pattern of warning signs is reviewed under [high scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny).
+  - **Seen as a whole:** the forum looks at all the entries together, including those affecting other residents or places under the same or related control. That each entry had an excuse of its own does not answer the pattern.
+  - **Until it is answered:** the forum may limit further entries to urgent damage while it reviews the pattern.
+- **What a forum may do:** on a resident's request, it may stop further entries except for urgent damage, require a different worker or a witness of the resident's choice, order needed work done, and grant redress under **Article XVII-B** (*Right to Redress and Remedy*). A resident is never punished or evicted for asking.
+
+**How a search or seizure is carried out:**
+
+- **Openly and with care:** those who act say who they are, show the approval, and cause no more intrusion, damage, or fear than the task needs. Only covert measures that **Article XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*) allows may delay notice, and they still need approval under this Article.
+- **What is taken:**
+  - **Limited and listed:** only what the approval names or the danger requires is taken. The sentient gets a written list at once and may challenge the taking before a forum. Private information outside the approval is not read, copied, or kept.
+  - **Returned:** everything is given back when the reason ends. The one exception is a means of harm that [Subcore 19-B §3.3 Seizure, Third Parties, and Return](subcore_19.020_special_enforcement_procedure.md#33-seizure-third-parties-and-return) never returns to the sentient who used it.
+- **Recorded:** the search ground, scope, and result go into a [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record).
+
+**Refusal and remedy:**
+
+- **No penalty for refusing:** saying no, or asking to see the approval, is never evidence of a violation, a reason for a search, or obstruction.
+- **What an unlawful search finds:** nothing obtained by breaking this Article, and nothing found through it, may be used against the sentient whose protection was broken. It is returned, or deleted where it is a copy, once it is no longer needed for that sentient's own defense or remedy or to hold those responsible to account.
+- **Remedy:** the sentient has redress under **Article XVII-B** (*Right to Redress and Remedy*), and those who ordered or carried out the search or seizure answer for it.
+
+**Who is bound, and who is protected:**
+
+- **Everyone is bound:** every public body, institution, system, and sentient, including enforcement, defense, and intelligence bodies, landlords, employers, and platforms. No one may buy, request, or accept from anyone else what this Article bars them from taking directly.
+- **Sentients are protected:** the right belongs to individual sentients. An institution's workplaces, systems, and records of operation are open to inspection under [**Article XVIII-E**](core_04.030_rights_part_d.md#article-xviii-e-inspection-of-institutions-and-systems) (*Inspection of Institutions and Systems*). That sub-Article never opens a home or a sentient's own belongings.
+- **Developing sentients:** the right is theirs too. A carer's ordinary care is judged under **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*), not as a search.
+
+**How this Article fits with other rules:**
+
+- **Taking to carry out a binding order:** freezing or seizing money and assets to repair harm also follows [Subcore 19-A §4 Money, Assets, and Seizure](subcore_19.010_special_enforcement.md#4-money-assets-and-seizure), including the protected minimum. The binding order is the forum's approval for the assets it names. It does not approve entry to a home unless it says so.
+- **Required disclosures:** giving a fact or filing that **Article XVIII-D** (*Duties to Give Facts*) requires is not a search. An order to hand over a sentient's private papers, messages, or devices is, and needs one of the three search grounds.
+- **Holding a sentient:** detention is not a seizure under this Article. It must meet **Article XXIX-B** (*Restriction Floors*).
+- **No emergency suspends it:** an emergency declaration adds no search ground to the three above, and does not widen entry for upkeep.
 
 ### Article VIII: Family, Care, and Developing Sentients
 

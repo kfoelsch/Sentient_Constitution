@@ -22,6 +22,30 @@ Subcore 12-B protective containment and stasis is fully drafted in [Subcore 12-B
 
 Subcore 12-C consequence orders and dissolution is fully drafted in [Subcore 12-C consequence orders and dissolution](2026-12-25/ch12c_consequence_orders_dissolution/README.md).
 
+Chapter Eighteen assemblies is fully drafted in [Chapter Eighteen assemblies](2026-12-26/ch18_assemblies/README.md).
+
+Subcore 18-A taxation is fully drafted in [Subcore 18-A taxation](2026-12-26/ch18a_taxation/README.md).
+
+Chapter Seventeen forum families, escalation, timely resolution, and support is fully drafted in [Chapter Seventeen forum families, escalation, timely resolution, and support](2026-12-26/ch17_forum_families_escalation_timeliness_support/README.md).
+
+Subcore 17-A shared technical standards is fully drafted in [Subcore 17-A shared technical standards](2026-12-26/ch17a_shared_technical_standards/README.md).
+
+Subcore 17-B stage targets and outer bounds is fully drafted in [Subcore 17-B stage targets and outer bounds](2026-12-26/ch17b_stage_targets_outer_bounds/README.md).
+
+Subcore 17-C forum continuity is fully drafted in [Subcore 17-C forum continuity](2026-12-26/ch17c_forum_continuity/README.md).
+
+Subcore 17-D forum record retention and custody is fully drafted in [Subcore 17-D forum record retention and custody](2026-12-26/ch17d_forum_record_retention_custody/README.md).
+
+Subcore 16-B forum case seats and contest routing is fully drafted in [Subcore 16-B forum case seats and contest routing](2026-12-26/ch16b_forum_case_seats_contest_routing/README.md).
+
+Subcore 16-A forum intake and default venue is fully drafted in [Subcore 16-A forum intake and default venue](2026-12-26/ch16a_forum_intake_default_venue/README.md).
+
+Chapter Sixteen forum standards, routing, and cases is fully drafted in [Chapter Sixteen forum standards, routing, and cases](2026-12-26/ch16_forum_standards_routing_cases/README.md).
+
+Chapter Fourteen anti-constitutional misconduct designation is fully drafted in [Chapter Fourteen anti-constitutional misconduct designation](2026-12-26/ch14_anti_constitutional_misconduct_designation/README.md).
+
+Subcore 14-A misconduct pattern applications is fully drafted in [Subcore 14-A misconduct pattern applications](2026-12-26/ch14a_misconduct_pattern_applications/README.md).
+
 Chapter Thirteen final effect restoration and enforcement is fully drafted in [Chapter Thirteen final effect restoration and enforcement](2026-12-25/ch13_final_effect_restoration_enforcement/README.md).
 
 Subcore 13-A cross-adopter checks and remedy durability is fully drafted in [Subcore 13-A cross-adopter checks and remedy durability](2026-12-25/ch13a_cross_adopter_checks_remedy_durability/README.md).
