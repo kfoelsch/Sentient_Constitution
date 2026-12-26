@@ -112,7 +112,7 @@ flowchart TB
     T["Constitutional Tetrad<br/><br/>Participation · Oversight<br/>Accountability · Timeliness<br/>Scaled to material stake"]
     P["Chapter Two: principles<br/><br/>Values, constraints and interpretation"]
     R["Chapter Four: rights articles<br/><br/>Protections that must remain usable"]
-    D["Chapter Three: definitions<br/><br/>Shared constitutional meanings"]
+    D["Chapter Three · definitions/<br/><br/>Home rules, compass, and subcore<br/>definition files (shared meanings)"]
     V["Subcores 3-A to 3-C<br/><br/>Definition structure, integrity and verification"]
     X["Application to a real system or decision"]
     D -->|makes claims testable in| X
@@ -133,7 +133,7 @@ flowchart TB
     style X fill:#1e293b,stroke:#64748b,color:#ffffff
 ```
 
-Read this as a relationship between **direction, protection, and precision**. Principles guide choices; articles state rights; definitions let readers assess claims using the same meanings. Subcores 3-A to 3-C keep those meanings connected to verifiable behavior.
+Read this as a relationship between **direction, protection, and precision**. Principles guide choices; articles state rights; Chapter Three and its `definitions/` subcore files let readers assess claims using the same meanings. Subcores 3-A to 3-C keep those meanings connected to verifiable behavior.
 
 The **two aims** say what shared systems are for. The **Constitutional Tetrad** states the four duties through which their pursuit remains legitimate. **Chapter Two’s principles and Chapter Four’s rights** constrain the choices available along the way. A claimed improvement in outcomes therefore has to be examined together with how it was obtained and what protections remain available.
 
@@ -1151,12 +1151,12 @@ Together, these provisions connect everyday governance to its authorization and 
 ```mermaid
 flowchart TB
     subgraph Status["Source status"]
-        Core["Numbered core_* files<br/><br/>One integrated constitutional source"]
+        Core["core_*, subcore_*, and definitions/<br/><br/>One integrated constitutional source"]
         Impl["Designated incorporated implementation<br/><br/>Binding only within valid adoption scope"]
         Support["Indexes, maps, lookup, and reader guidance<br/><br/>Point to source; do not bind"]
     end
     Owner["Find the substantive owner<br/><br/>Chapter One register + chapter opening claim"]
-    Defs["Use canonical definitions<br/><br/>Chapter Three owns term meaning"]
+    Defs["Use canonical definitions<br/><br/>Chapter Three and definitions/ own term meaning"]
     Rules["Read the integrated Constitution<br/><br/>Principles, Rights Floor, non-regression,<br/>and no-bypass rules"]
     H["Internal Hierarchy<br/><br/>Last-resort residual conflict rule"]
     Result["Result<br/><br/>Owner-correct, bounded, contestable reading<br/>within valid source, adoption, and governance scope"]

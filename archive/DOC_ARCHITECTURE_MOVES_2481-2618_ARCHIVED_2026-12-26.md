@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2617
+# Archived doc_architecture move history: moves 2481–2618
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -295,3 +295,5 @@ Committed.
 **Two thousand six hundred and sixteenth move (Plain words for when a search is allowed, custodian, asked in session, 2026-12-26, wording only).** The custodian asked for a plainer version of the sentence that introduces the three search grounds in [Article VII-F](../core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*). It now says that no one may search or take anything unless one of three reasons applies, apart from the two limited safety searches. "Search grounds" becomes "reasons" in that Article and in the lines that cite it in Chapter Four Parts D and E and Subcores 7-AA and 19-C. No rule changed. Committed.
 
 **Two thousand six hundred and seventeenth move (Forum approval listed last among the reasons for a search, custodian, asked in session, 2026-12-26, order only).** In [Article VII-F](../core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*), *A forum's approval in advance* is now the last of the three reasons, so that it leads into the terms of approval that follow. No rule changed. Committed.
+
+**Two thousand six hundred and eighteenth move (Warrant, custodian, asked in session, 2026-12-26, changes meaning).** A forum's approval in advance for a search or seizure is now called a *warrant*. (1) New definition Def.O-I9 *Warrant* in `definitions/privacy_and_information.md`: a written, reasoned, and limited decision of an independent forum, made before the act, for one named search or seizure. It is judged by what it does and not by its name. (2) Article VII-F uses the word throughout, and what may be taken is now tied to the consent or warrant relied on. (3) Article XVIII-E, 7-Z, 7-AA §5.1, and 19-F §6 use it too. Approval for detention, force, and other covert measures, and a forum's order for upkeep work, keep their own names. Committed.
