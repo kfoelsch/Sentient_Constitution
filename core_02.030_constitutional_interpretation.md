@@ -287,7 +287,7 @@ flowchart TB
     T["Constitutional Tetrad<br/><br/>Participation · Oversight<br/>Accountability · Timeliness<br/>Scaled to material stake"]
     P["Chapter Two: principles<br/><br/>Values, constraints and interpretation"]
     R["Chapter Four: rights articles<br/><br/>Protections that must remain usable"]
-    D["Chapter Three: definitions<br/><br/>Shared constitutional meanings"]
+    D["Chapter Three · definitions/<br/><br/>Home rules, compass, and subcore<br/>definition files (shared meanings)"]
     V["Subcores 3-A to 3-C<br/><br/>Definition structure, integrity and verification"]
     X["Application to a real system or decision"]
     D -->|makes claims testable in| X
@@ -308,7 +308,7 @@ flowchart TB
     style X fill:#1e293b,stroke:#64748b,color:#ffffff
 ```
 
-*Definitions give precision to Chapter Two's principles and Chapter Four's rights; Subcores 3-A to 3-C govern the structure, integrity, and verification of those definitions. Neither layer competes with Chapter Two — precision and testability serve the principles, they do not substitute for them. Reproduced from the [Conceptual Overview](guides/CONCEPTUAL_OVERVIEW.md#principles-articles-and-definitions).*
+*Definitions in the `definitions/` subcore files of [Chapter Three Foundational Definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions) give precision to the principles and rights. Subcores 3-A to 3-C govern the structure, integrity, and verification of those definitions. Neither layer competes with this chapter — precision and testability serve the principles, they do not substitute for them. Reproduced from the [Conceptual Overview](guides/CONCEPTUAL_OVERVIEW.md#principles-articles-and-definitions).*
 
 No interpretation of Chapter Two is valid outside the definitions and evaluation constraints established in **Chapter Three, including its subcore**. Every application must also preserve and apply:
 - **proportionality**, **necessity**, and **systemic evaluation**

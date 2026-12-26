@@ -550,7 +550,7 @@ See **Anti-Segmentation Principle**.
   - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) — **oversight** leg;
   - [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims) — **Continuity** aim under incorporation and custody;
   - [14. Constitutional Interpretation](../core_02.030_constitutional_interpretation.md#14-constitutional-interpretation) (binding source identification).
-- Downstream: [Chapter Twenty-Three — Incorporation bridge](../core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge) (23.000) (*which adopted **implementation text** text is binding, edition pinning, custody chain, and anti-drift discipline*).
+- Downstream: [Chapter Twenty-Three — Incorporation bridge](../core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge) (23.000) (*which adopted **implementation text** is binding, edition pinning, custody chain, and anti-drift discipline*).
 - Read with:
   - [Authority Stack and Internal Hierarchy](corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)
   - [Constitutional Constraint](corpus_and_authority.md#defi12-constitutional-constraint)

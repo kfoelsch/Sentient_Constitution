@@ -32,6 +32,8 @@ Subcore 19-A special enforcement is partially drafted in [Subcore 19-A special e
 
 Subcore 20-A non-regression determinations is fully drafted in [Subcore 20-A non-regression determinations](2026-12-26/ch20a_non_regression_determinations/README.md). Drafts remain unreviewed and unpublished.
 
+Chapter Twenty-Two expansion and supremacy is fully drafted in [Chapter Twenty-Two expansion and supremacy](2026-12-26/ch22_expansion_supremacy/README.md). Drafts remain unreviewed and unpublished.
+
 Chapter Twenty-One amendment and ratification is fully drafted in [Chapter Twenty-One amendment and ratification](2026-12-26/ch21_amendment_ratification/README.md). Drafts remain unreviewed and unpublished.
 
 Chapter Twenty non-regression is fully drafted in [Chapter Twenty non-regression](2026-12-26/ch20_non_regression/README.md). Drafts remain unreviewed and unpublished. Hindi drafts corrected for language consistency against the current source.
@@ -247,6 +249,26 @@ aligned terminology and shared passages. Full remapping would require
 finding and verifying an earlier translation that is not in the tracker.
 The estimated source reading and drafting scope is 6,398 English words
 per locale across 19 locales, plus link and fidelity review. Drafts remain
+unreviewed and unpublished.
+
+## Chapter Twenty-Two expansion and supremacy evaluation (2026-12-26)
+
+Current source: `core_22.000_expansion_supremacy.md`, SHA-256
+`7bfea6f2ffa795a1b89b13b726076aa73a4ddc1de0790ead4b55e98ee3317fa7`.
+Before migration, `core_23.000_expansion_supremacy.md` at
+`5ab805561` had SHA-256
+`592538e856cdec9f700094c3b214a647e4e3c5855ec9f4140c64f54de3652e17`.
+Both have 3,328 words. A line comparison matches 273 of 313 lines.
+The 40 differing lines primarily update chapter numbers, cross-references,
+and navigation text. No coverage record for the former expansion source
+was found. Drafts for the historical Chapter Twenty-Two concern amendment
+and ratification, now Chapter Twenty-One.
+
+Choose fresh drafting against the current source, selectively reusing
+aligned terminology and shared passages. Remapping a whole translation
+would require locating and checking an earlier draft and its links.
+Estimated source reading and drafting scope is 3,328 English words per
+locale across 19 locales, plus link and fidelity review. Drafts remain
 unreviewed and unpublished.
 
 ## Required evaluation for each source
