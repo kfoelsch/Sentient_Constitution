@@ -343,9 +343,9 @@ See **Anti-Segmentation Principle**.
       - **the Internal Hierarchy** applies only after that, and only to a conflict between binding constitutional provisions that still remains once they are read together as one text; and
       - **the three source layers:**
         - **binding constitutional sources**, read together as one text:
-          - the [Preamble](../core_00.000_preamble.md), [Chapter Two](../core_02.000_values_principles.md), and the other numbered chapters of this Constitution;
+          - the [Preamble](../core_00.000_preamble.md), [Chapter Two Values and Principles](../core_02.000_values_principles.md), and the other numbered chapters of this Constitution;
           - the [subcore](corpus_and_authority.md#subcore) files each chapter lists; and
-          - the definition files, which are subcore files of Chapter Three and are listed in its [compass and definition map](../core_03.000_definitions_home.md#6-compass-and-definition-map);
+          - the definition files, which are subcore files of [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) and are listed in its [compass and definition map](../core_03.000_definitions_home.md#6-compass-and-definition-map);
         - **binding incorporated implementation sources** — designated obligations in adopted implementation text, within valid adoption and incorporation scope under [Chapter Twenty-Two](../core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) and [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge); and
         - **process and map support sources** — architecture maps, worklists, and regression or evidence records (including [doc_architecture.md](../doc_architecture.md)), unless a valid adopting document expressly incorporates them as binding.
 
