@@ -478,13 +478,16 @@ See **Anti-Segmentation Principle**.
         - whether a System Charter or Institutional Charter is published; and
       - **higher kinds control lower kinds:** a lower kind may not narrow, redefine, or displace a higher kind within its valid scope. This entry classifies and routes kinds; owner-layer obligations remain on their canonical homes. The kinds are ordered from highest controlling force to lowest:
         1. **Non-negotiable principle constraints** — [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) and [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint) as Chapter Two's non-negotiable boundaries.
-        2. **Rights-Floor constraints** — Chapter Four minimums and non-contraction rules that prevent implementation, process, governance, emergency, Adoption Transition, or private-ordering frames from narrowing protected Rights Floors.
-        3. **Restriction and limitation constraints** — [Necessity](harm_and_proportionality.md#defa-i6-necessity), [Proportionality](harm_and_proportionality.md#defa-i7-proportionality), least-restrictive effective selection, time-boundedness, reviewability, and burden-minimization disciplines that govern rights-affecting restrictions.
-        4. **Epistemic and disclosure constraints** — [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint), [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity), disclosure limits, publication limits, protected-data and internal-state limits, and security-sensitive disclosure balance.
-        5. **Evaluation constraints** — [Evaluation Completeness Constraint](transparency_and_audit.md#defo12-evaluation-completeness-constraint), [Materiality Integrity Constraint](materiality_and_scrutiny.md#defo-s17-materiality-integrity-constraint), time-consistency, proxy-divergence invalidation, and Subcore 3-C burden, traceability, and verification requirements.
-        6. **Operational and implementation constraints** — practical limits of capacity, feasibility, security, confidentiality, timing, technology, or resources:
+        2. **Other principle constraints** — the rest of the principles in [Chapter Two Values and Principles](../core_02.000_values_principles.md):
+           - **when they control an article:** only where a real conflict remains after the texts are read together, under [Chapter Two §14.4.2 Last-Resort Internal Hierarchy](../core_02.030_constitutional_interpretation.md#1442-last-resort-internal-hierarchy);
+           - **what they can never do:** shrink a Rights Floor except where Chapter Two (*Values and Principles*) expressly allows it, or cross the absolute floors in [Chapter Two §12.1.4 Constitutional Floors, Safety, and Anti-Degrading Process](../core_02.020_interaction_interpretation.md#1214-constitutional-floors-safety-and-anti-degrading-process).
+        3. **Rights-Floor constraints** — [Chapter Four Foundational Rights](../core_04.000_rights_part_a.md#chapter-four-foundational-rights) minimums and non-contraction rules that prevent implementation, process, governance, emergency, Adoption Transition, or private-ordering frames from narrowing protected Rights Floors.
+        4. **Restriction and limitation constraints** — [Necessity](harm_and_proportionality.md#defa-i6-necessity), [Proportionality](harm_and_proportionality.md#defa-i7-proportionality), least-restrictive effective selection, time-boundedness, reviewability, and burden-minimization disciplines that govern rights-affecting restrictions.
+        5. **Epistemic and disclosure constraints** — [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint), [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity), disclosure limits, publication limits, protected-data and internal-state limits, and security-sensitive disclosure balance.
+        6. **Evaluation constraints** — [Evaluation Completeness Constraint](transparency_and_audit.md#defo12-evaluation-completeness-constraint), [Materiality Integrity Constraint](materiality_and_scrutiny.md#defo-s17-materiality-integrity-constraint), time-consistency, proxy-divergence invalidation, and Subcore 3-C burden, traceability, and verification requirements.
+        7. **Operational and implementation constraints** — practical limits of capacity, feasibility, security, confidentiality, timing, technology, or resources:
            - **when it counts:** only if it was validly adopted and stays within its own source layer;
-           - **what it can never do:** weaken any of the five kinds above, for example by cutting short an evaluation or shrinking a Rights Floor because resources are tight.
+           - **what it can never do:** weaken any of the six kinds above, for example by cutting short an evaluation or shrinking a Rights Floor because resources are tight.
 
   - **Depends on:** [Authority Stack and Internal Hierarchy](corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) — constitutive frame.
     - **which constraint wins, and whether it is valid:** the Authority Stack decides which constraint controls when two conflict, and whether a claimed constraint is valid at all. Its rules for this cover:
@@ -516,7 +519,7 @@ See **Anti-Segmentation Principle**.
       - treat a paperwork-only violation (or bounded residual risk after mitigation that is not itself constraint degradation) as if it answered whether Safety, Truth, or another binding requirement was materially degraded;
     - **put a lower kind above a higher one:**
       - use a lower kind, including operational, implementation, source-layer, emergency, Adoption Transition, confidentiality, security, or feasibility constraints, to narrow a higher kind, including:
-        - **the principles:** Safety and Truth;
+        - **the principles:** Safety and Truth, and the other Chapter Two (*Values and Principles*) principles;
         - **the floors:** the Chapter Four Rights Floor and amendment validity; and
         - **the safeguards:** contestability, auditability, and remedy access;
       - apply one kind while splitting off another kind that materially applies; or
