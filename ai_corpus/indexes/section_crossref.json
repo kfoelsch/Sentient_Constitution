@@ -1,20 +1,12 @@
 {
   "$schema": "../schemas/section_crossref.schema.json",
-<<<<<<< HEAD
-  "generated_at": "2026-12-26T15:55:56+00:00",
-=======
-  "generated_at": "2026-12-26T15:56:21+00:00",
->>>>>>> 7780c684b (Create the Public Registry and Licensing Office, Subcore 7-AK (move 2640))
+  "generated_at": "2026-12-26T15:59:27+00:00",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
   "description": "Source-derived section-to-section Markdown reference graph.",
   "format": "interned-v1",
   "layout": {"sources": "[file_index, anchor, header]", "targets": "[file_index, anchor]", "edges": "[source_index, target_index, count]"},
-<<<<<<< HEAD
-  "edge_count": 33102,
-=======
-  "edge_count": 33174,
->>>>>>> 7780c684b (Create the Public Registry and Licensing Office, Subcore 7-AK (move 2640))
+  "edge_count": 33172,
   "files": [
     "core_00.000_preamble.md",
     "core_01.000_constitutional_map.md",

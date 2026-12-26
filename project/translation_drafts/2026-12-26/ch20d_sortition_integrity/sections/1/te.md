@@ -1,0 +1,22 @@
+<!-- locale: te -->
+<!-- source-file-sha256: db214a275db875f0690a42a8f33320e1bbfd20b845e29fd6dfe5e913dec807c9 -->
+<!-- canonical-section-sha256: 698b94e89f461fad7b8be2d998550120d8b5eb1bbf0f5a0d099f4dc19b940faf -->
+<!-- source-title: 1. Purpose, Role, and Scope -->
+<!-- source-anchor: #1-purpose-role-and-scope -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="1-purpose-role-and-scope"></a>
+### 1. ఉద్దేశం, పాత్ర, పరిధి
+<details>
+<summary><strong><span style="color: #2563eb;">సంబంధాల జాడ</span></strong></summary>
+
+- ఎగువ సూచన: [Chapter Twenty §3.1.2 Sortition Integrity and Anti-Capture Use](core_20.000_governance.md#312-sortition-integrity-and-anti-capture-use).
+- కలిపి చదవాలి: [Chapter Seven §3 Independent Bodies](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+
+</details>
+
+<br>
+
+*సరళంగా చెప్పాలంటే: చీటీల ఎంపికను ఎప్పుడు వాడవచ్చో, అది న్యాయంగా, బహిరంగంగా ఉండాలని ఇరవయ్యవ అధ్యాయం చెబుతుంది. ఈ ఫైలు న్యాయమైన ఎంపిక ప్రచురించి రక్షించాల్సిన అంశాలను ఇస్తుంది.*
+
+**చీటీల ఎంపిక సమగ్రత ప్రామాణిక వివరాలకు** ఉపకేంద్రం 20-D రాజ్యాంగ మూలం. ఎంపిక సేవ చేయగల సంస్థలు, నిరోధించే స్వాధీన మార్గాలు, ప్రచురించాల్సిన సమగ్రత నియమాలు, అమలు రక్షణలు, ఎన్నికైన సమూహం నుంచి ఎంపికకు అదనపు నియమాలు ఇందులో ఉన్నాయి. [Chapter Twenty §3.1.2 Sortition Integrity and Anti-Capture Use](core_20.000_governance.md#312-sortition-integrity-and-anti-capture-use) హామీలను పేర్కొంటుంది. స్వాధీనాన్ని నిరోధించడానికి చీటీలను వాడవచ్చు. స్వతంత్ర సంస్థలు వాటిని వాడాలి. విధానం నియమాలను ప్రచురించాలి. ఎంపికైన వారితో రహస్య సంప్రదింపులు నిషిద్ధం. చట్టబద్ధత నటనకు చీటీలను వాడరాదు.
