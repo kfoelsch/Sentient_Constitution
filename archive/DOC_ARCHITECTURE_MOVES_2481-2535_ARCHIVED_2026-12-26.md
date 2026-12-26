@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2534
+# Archived doc_architecture move history: moves 2481–2535
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -81,3 +81,5 @@ Dated records, archives, and translations keep their wording.
 **Two thousand five hundred and thirty-third move (Draft Subcore 13-A cross-adopter checks and remedy durability, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings chapter, 1, 2, 3 of [Subcore 13-A cross-adopter checks and remedy durability](../project/translation_drafts/2026-12-25/ch13a_cross_adopter_checks_remedy_durability/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Restored Markdown nesting and emphasis in 60 overview drafts after review. Also localized 12 overview labels found in review and updated the draft hashes. Published translations and rules remain unchanged. Committed.
 
 **Two thousand five hundred and thirty-fourth move (Draft Subcore 13-A cross-adopter checks and remedy durability, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 4 of [Subcore 13-A cross-adopter checks and remedy durability](../project/translation_drafts/2026-12-25/ch13a_cross_adopter_checks_remedy_durability/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Normalized list indentation in 13 Subcore 13-A drafts. Localized or corrected 21 overview captions found in review. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and thirty-fifth move (Sub-bullets of integrity-first routing in Subcore 4-F §7, custodian, asked in session, 2026-12-25, layout only).** In [Subcore 4-F §7](../subcore_04.060_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing), the sub-bullets under **Integrity-first routing** were two references that did not follow from their lead-in. They are now the two kinds of dispute the rule covers, and the Chapter Sixteen references follow in one sentence. The rule is unchanged. Committed.

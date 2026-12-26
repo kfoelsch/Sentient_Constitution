@@ -207,8 +207,11 @@ The office also counts deaths and harm that no single industry carries:
 - **Preventable deaths:**
   - deaths from preventable diseases, overdose, and suicide;
   - maternal and infant deaths;
-  - drowning, falls, poisoning, and deaths from cold and exposure among sentients without shelter; and
-  - excess deaths during pandemics, heat waves, and other emergencies.
+  - drowning, falls, and poisoning; and
+  - deaths from exposure, weather, disasters, and other emergencies, including deaths above the usual number that no one linked to the event at the time:
+    - **Exposure and weather:** heat, cold, storms, floods, and other severe weather, with deaths among sentients without shelter shown separately;
+    - **Natural disasters:** such as earthquakes, wildfires, and pandemics; and
+    - **Disasters sentients cause:** such as dam failures, chemical or radiation releases, large system failures, and armed conflict. A disaster with both natural and sentient causes is shown under each and counted once in the total.
 - **Property crime, fraud, and cybercrime:** theft and other property crime, fraud, and cybercrime, whether or not anyone is injured.
 - **Harm by public bodies:** deaths in custody, use of force by enforcers, and deaths and serious harm in public care, which the bodies involved are the worst placed to count.
 

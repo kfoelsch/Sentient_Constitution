@@ -1754,9 +1754,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2511:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md) (base commit `38bc5a907`). Entries retain their original wording.
 
-**Historical moves 2481–2534:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2534_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2534_ARCHIVED_2026-12-26.md) (base commit `07bbb1b01`). Entries retain their original wording.
-
-**Two thousand five hundred and thirty-fifth move (Sub-bullets of integrity-first routing in Subcore 4-F §7, custodian, asked in session, 2026-12-25, layout only).** In [Subcore 4-F §7](subcore_04.060_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing), the sub-bullets under **Integrity-first routing** were two references that did not follow from their lead-in. They are now the two kinds of dispute the rule covers, and the Chapter Sixteen references follow in one sentence. The rule is unchanged. Committed.
+**Historical moves 2481–2535:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2535_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2535_ARCHIVED_2026-12-26.md) (base commit `397c83ad3`). Entries retain their original wording.
 
 **Two thousand five hundred and thirty-sixth move (Number the groups in Subcore 4-F §8, custodian, asked in session, 2026-12-25, layout only).** [Subcore 4-F §8](subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits) now has numbered subsections: §8.1 *How Audits Are Chosen*, §8.2 *What Is Checked*, §8.3 *Reconciliation Audits*, and §8.4 *Who Does the Work, and What Follows*, each with a plain-terms line. The rules are unchanged. Committed.
 
@@ -1895,5 +1893,7 @@ Committed.
 - **Clearer counting:** at the custodian's request, Subcore 7-F §4.2 lists patterns of abuse and targeted attacks as two entries that each say what is counted.
 
 Committed.
+
+**Two thousand five hundred and eighty-fifth move (Exposure, weather, and disasters in the Public Safety Office, custodian, asked in session, 2026-12-26, changes meaning).** The custodian asked that the entry on excess deaths in emergencies also cover exposure, weather, and natural and sentient-made disasters. [Subcore 7-F §4.2 Harm Whatever the Cause](subcore_07.060_public_safety_office.md#42-harm-whatever-the-cause) now names each. Deaths from cold and exposure among sentients without shelter moved into it from the entry above, and are shown separately. Committed.
 
 **Next file:** [README.md](README.md)
