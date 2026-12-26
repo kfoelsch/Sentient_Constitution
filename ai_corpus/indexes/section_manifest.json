@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-26T11:51:31+00:00",
+  "generated_at": "2026-12-26T11:53:41+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2017,9 +2017,9 @@
       ]
     },
     "subcore_07.260_public_housing_office.md": {
-      "total_lines": 421,
+      "total_lines": 454,
       "sections": [
-        {"header":"SUBCORE 7-Z: PUBLIC HOUSING OFFICE","level":1,"line_start":2,"line_end":421,"anchor":"#subcore-7-z-public-housing-office"},
+        {"header":"SUBCORE 7-Z: PUBLIC HOUSING OFFICE","level":1,"line_start":2,"line_end":454,"anchor":"#subcore-7-z-public-housing-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":79,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Housing Office Exists","level":3,"line_start":80,"line_end":115,"anchor":"#2-why-the-public-housing-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":116,"line_end":150,"anchor":"#3-independence-and-placement"},
@@ -2032,19 +2032,23 @@
         {"header":"5.1 Shelter Now and a Home Soon","level":4,"line_start":207,"line_end":216,"anchor":"#51-shelter-now-and-a-home-soon"},
         {"header":"5.2 Keeping a Home","level":4,"line_start":217,"line_end":225,"anchor":"#52-keeping-a-home"},
         {"header":"5.3 Enough Homes at a Cost Sentients Can Bear","level":4,"line_start":226,"line_end":235,"anchor":"#53-enough-homes-at-a-cost-sentients-can-bear"},
-        {"header":"6. The Healthy Homes Program","level":3,"line_start":236,"line_end":302,"anchor":"#6-the-healthy-homes-program"},
+        {"header":"6. The Healthy Homes Program","level":3,"line_start":236,"line_end":335,"anchor":"#6-the-healthy-homes-program"},
         {"header":"6.1 What It Covers","level":4,"line_start":253,"line_end":264,"anchor":"#61-what-it-covers"},
         {"header":"6.2 When It Treats a Whole Building or Area","level":4,"line_start":265,"line_end":276,"anchor":"#62-when-it-treats-a-whole-building-or-area"},
         {"header":"6.3 How Treatment Is Done","level":4,"line_start":277,"line_end":290,"anchor":"#63-how-treatment-is-done"},
-        {"header":"6.4 Who Pays","level":4,"line_start":291,"line_end":302,"anchor":"#64-who-pays"},
-        {"header":"7. Working with Other Bodies","level":3,"line_start":303,"line_end":338,"anchor":"#7-working-with-other-bodies"},
-        {"header":"7.1 Standards, Safety, and Health","level":4,"line_start":320,"line_end":328,"anchor":"#71-standards-safety-and-health"},
-        {"header":"7.2 Building, Buying, Figures, and Emergencies","level":4,"line_start":329,"line_end":338,"anchor":"#72-building-buying-figures-and-emergencies"},
-        {"header":"8. Records, Audit, and Challenge","level":3,"line_start":339,"line_end":369,"anchor":"#8-records-audit-and-challenge"},
-        {"header":"9. Statistical Process Control","level":3,"line_start":370,"line_end":421,"anchor":"#9-statistical-process-control"},
-        {"header":"9.1 What It Tracks","level":4,"line_start":386,"line_end":402,"anchor":"#91-what-it-tracks"},
-        {"header":"9.2 Capacity","level":4,"line_start":403,"line_end":407,"anchor":"#92-capacity"},
-        {"header":"9.3 Security Incidents","level":4,"line_start":408,"line_end":421,"anchor":"#93-security-incidents"}
+        {"header":"6.4 Who Pays","level":4,"line_start":291,"line_end":335,"anchor":"#64-who-pays"},
+        {"header":"6.4.1 Treatment First","level":5,"line_start":296,"line_end":303,"anchor":"#641-treatment-first"},
+        {"header":"6.4.2 How the Cost Is Divided","level":5,"line_start":304,"line_end":316,"anchor":"#642-how-the-cost-is-divided"},
+        {"header":"6.4.3 Who Decides","level":5,"line_start":317,"line_end":326,"anchor":"#643-who-decides"},
+        {"header":"6.4.4 Who Is Protected","level":5,"line_start":327,"line_end":335,"anchor":"#644-who-is-protected"},
+        {"header":"7. Working with Other Bodies","level":3,"line_start":336,"line_end":371,"anchor":"#7-working-with-other-bodies"},
+        {"header":"7.1 Standards, Safety, and Health","level":4,"line_start":353,"line_end":361,"anchor":"#71-standards-safety-and-health"},
+        {"header":"7.2 Building, Buying, Figures, and Emergencies","level":4,"line_start":362,"line_end":371,"anchor":"#72-building-buying-figures-and-emergencies"},
+        {"header":"8. Records, Audit, and Challenge","level":3,"line_start":372,"line_end":402,"anchor":"#8-records-audit-and-challenge"},
+        {"header":"9. Statistical Process Control","level":3,"line_start":403,"line_end":454,"anchor":"#9-statistical-process-control"},
+        {"header":"9.1 What It Tracks","level":4,"line_start":419,"line_end":435,"anchor":"#91-what-it-tracks"},
+        {"header":"9.2 Capacity","level":4,"line_start":436,"line_end":440,"anchor":"#92-capacity"},
+        {"header":"9.3 Security Incidents","level":4,"line_start":441,"line_end":454,"anchor":"#93-security-incidents"}
       ]
     },
     "subcore_07.270_public_inspection_office.md": {

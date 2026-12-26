@@ -372,7 +372,7 @@ These two offices help it look in the right places and show whether it works:
 These bodies use its findings or check its work:
 
 - **The Public Standards Office:** receives inspection and failure trends, so that it can update its standards.
-- **The Public Housing Office:** this office may inspect the work that [Subcore 7-Z Public Housing Office](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office) pays for, as it would any other.
+- **The Public Housing Office:** this office may inspect the work that [Subcore 7-Z Public Housing Office](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office) arranges, as it would any other.
 - **The Public Audit Office:** [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies the figures this office publishes about its own inspections.
 - **Enforcement offices:** they and this office tell each other at once of a danger at a place. An inspection is never a search for them, and they carry out a forum's order when entry is refused or a stop is ignored.
 

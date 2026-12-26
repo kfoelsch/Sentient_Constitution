@@ -30,7 +30,7 @@ Subcore 7-Z is the constitutional owner of **the public watch over housing need,
 
 <br>
 
-*In plain terms: one independent office makes sure there are enough homes that sentients can afford, helps anyone without a home or about to lose one, and treats problems such as bedbugs, radon, and stale air for a whole building or area at once. It pays for and arranges this work. It does not own homes, evict anyone, or force its way in.*
+*In plain terms: one independent office makes sure there are enough homes that sentients can afford, helps anyone without a home or about to lose one, and treats problems such as bedbugs, radon, and stale air for a whole building or area at once. It arranges this work and makes sure it is paid for, by the owner, by the office, or by both. It does not own homes, evict anyone, or force its way in.*
 
 **Purpose:** The Public Housing Office makes sure that every sentient can get and keep a safe, healthy home at a cost they can bear, and that hazards no single household can fix alone are fixed together.
 
@@ -40,7 +40,7 @@ Subcore 7-Z is the constitutional owner of **the public watch over housing need,
 
 - **The right:** [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) guarantees stable shelter and protects against arbitrary eviction. The office serves that right and does not narrow it.
 - **The standards:** the Public Standards Office writes the technical standards for safe and healthy homes, and an assembly decides which of them bind owners and builders.
-- **The inspector:** the Public Safety Office counts harm, and the Public Inspection Office inspects. The office that pays for the repair is never the one that judges whether it was done safely.
+- **The inspector:** the Public Safety Office counts harm, and the Public Inspection Office inspects. The office that arranges or helps pay for the repair is never the one that judges whether it was done safely.
 - **The builders and owners:** builders, owners, cooperatives, and community associations build and run homes. The office funds and arranges; it is not a landlord.
 
 **Subcore scope:** The office:
@@ -245,7 +245,7 @@ The office funds homes that others build, buy, repair, or run, on these terms:
 
 <br>
 
-*In plain terms: some home hazards spread between homes or cost far too much to fix one home at a time. For those, the office pays for one treatment of the whole building or area. It uses the safest method that works, tells residents what will happen, and enters only on the terms the search article allows.*
+*In plain terms: some home hazards spread between homes or cost far too much to fix one home at a time. For those, the office arranges one treatment of the whole building or area. The cost is divided afterward by who was responsible, and residents pay nothing. It uses the safest method that works, tells residents what will happen, and enters only on the terms the search article allows.*
 
 The Healthy Homes Program treats shared home hazards under the four subsections below.
 
@@ -290,14 +290,47 @@ Treatment is done by qualified workers, on these terms:
 <a id="64-who-pays"></a>
 #### 6.4 Who Pays
 
-The office pays first, so that treatment never waits for an argument about cost. After that:
+Treatment comes first, and the bill is divided afterward by who was responsible. The owner may owe all of it, the office may bear all of it, or they may divide it.
 
-- **Residents:** pay nothing, and an owner may not pass the cost on to them in rent or fees.
-- **Owners who met their duties:** pay nothing for a hazard they did not cause and could not reasonably have prevented.
-- **Owners who neglected a duty:** repay the cost of the work their neglect made necessary. If an owner disputes this, a forum decides. An owner who lives in the home and cannot afford it pays over time or not at all.
-- **Makers and sellers:** where a faulty product or service caused the hazard, the office may ask a forum to make its maker or seller repay the cost.
+<a id="641-treatment-first"></a>
+##### 6.4.1 Treatment First
 
-**No reward for neglect:** the office publishes repeated neglect by the same owner, or by owners under the same control, once a forum has found it, and refers the pattern to the forums.
+No one waits in a dangerous home while others argue about cost:
+
+- **The office advances the money:** where the owner does not pay at once, the office pays for the work and settles the bill afterward. Advancing money accepts no fault and gives up no claim.
+- **An owner may act first:** an owner who has the work done in time, to the program's standards, keeps control of it and may ask the office for any part it owes.
+
+<a id="642-how-the-cost-is-divided"></a>
+##### 6.4.2 How the Cost Is Divided
+
+The division follows what caused the hazard:
+
+- **The owner pays all:** where the owner's neglect of a duty caused the hazard, or the work is ordinary upkeep that the owner owed anyway.
+- **The office pays all:** where the owner met every duty and could not reasonably have prevented the hazard.
+- **They divide it:** in every case between, each pays a part set by:
+  - **Fault:** how far neglect by the owner, or a delay or mistake by a public body, caused the hazard or made it worse;
+  - **Spread:** how much of the work protects other homes or the wider area; and
+  - **Lasting gain:** how much the work adds to the value of the owner's property.
+- **Others at fault:** a maker, seller, builder, or neighboring owner who caused part of the hazard pays for that part.
+
+<a id="643-who-decides"></a>
+##### 6.4.3 Who Decides
+
+The office never has the last word on a bill that it may have to pay:
+
+- **A published guide:** the office publishes the usual division for each kind of hazard and cause, and updates it whenever a forum's ruling changes it.
+- **A proposal with reasons:** the office proposes a division in each case. If everyone who would pay agrees, it stands and is published without naming the home.
+- **A forum if anyone disagrees:** the forum that [Subcore 16-A §5 Default Venue Table](subcore_16.010_forum_intake_default_venue.md#5-default-venue-table) names decides who was at fault and how the cost is divided. It follows earlier rulings in like cases, or explains why it departs from them.
+- **Corrected afterward:** if a later finding changes who was at fault, whoever paid too much is repaid.
+
+<a id="644-who-is-protected"></a>
+##### 6.4.4 Who Is Protected
+
+These protections hold however the cost is divided:
+
+- **Residents pay nothing:** an owner may not pass any part of the cost on to them in rent or fees.
+- **Owners who cannot afford it:** an owner who lives in the home pays over time, or not at all, and the office bears the rest.
+- **No reward for neglect:** once a forum has found repeated neglect by the same owner, or by owners under the same control, the office publishes it and refers the pattern to the forums.
 
 <a id="7-working-with-other-bodies"></a>
 ### 7. Working with Other Bodies
@@ -312,7 +345,7 @@ The office pays first, so that treatment never waits for an argument about cost.
 
 <br>
 
-*In plain terms: one office writes the standards, one inspects, one watches health, and this one pays for homes and treatment. None is under another.*
+*In plain terms: one office writes the standards, one inspects, one watches health, and this one funds homes and arranges treatment. None is under another.*
 
 The office works with other bodies as an equal under the two subsections below.
 

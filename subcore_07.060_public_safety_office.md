@@ -513,7 +513,7 @@ These three offices look at some of the same deaths and harm, each for its own p
 - **The Public Health Office:**
   - **Who does what:** the Public Safety Office counts deaths and harm, including from overdose, suicide, and preventable disease. [Subcore 7-Y Public Health Office](subcore_07.250_public_health_office.md#subcore-7-y-public-health-office) watches trends in health, including harmful exposures, and warns of them.
   - **What passes between them:** this office gives it adverse-event and incident data in totals. The two watch together for adverse effects of the countermeasures the Public Health Office supplies.
-- **The Public Housing Office:** this office gives [Subcore 7-Z Public Housing Office](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office) totals on harm and hazards in homes. That office pays for and arranges treatment of a whole building or area.
+- **The Public Housing Office:** this office gives [Subcore 7-Z Public Housing Office](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office) totals on harm and hazards in homes. That office arranges treatment of a whole building or area. Who pays follows [Subcore 7-Z §6.4 Who Pays](subcore_07.260_public_housing_office.md#64-who-pays).
 - **The Exceptional Powers Review Office:** the Public Safety Office counts deaths in custody and uses of force. [Subcore 7-W Exceptional Powers Review Office](subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office) reviews and investigates them. This office does not investigate a case.
 
 <a id="93-root-cause-standards-and-remedy-offices"></a>

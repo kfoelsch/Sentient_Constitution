@@ -617,7 +617,7 @@ It supplies and shares with these:
   - **Risk:** [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) takes its warnings into the Public Risk Register.
 - **For learning and homes:**
   - **Learning:** [Subcore 7-V Public Education Office](subcore_07.220_public_education_office.md#subcore-7-v-public-education-office) may carry its health guidance into learning frameworks, and builds the mental-health learning framework with it under §9 (*Mental Health Education*).
-  - **Healthy homes:** [Subcore 7-Z Public Housing Office](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office) takes its warnings of illness linked to homes, and its advice on when a home hazard needs action. That office pays for and arranges the treatment.
+  - **Healthy homes:** [Subcore 7-Z Public Housing Office](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office) takes its warnings of illness linked to homes, and its advice on when a home hazard needs action. That office arranges the treatment, and the cost is divided under [Subcore 7-Z §6.4 Who Pays](subcore_07.260_public_housing_office.md#64-who-pays).
 - **Other adopters:** adopters may share one office under [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies), and offices may pool purchasing and share warnings.
 
 <a id="11-records-audit-and-challenge"></a>
