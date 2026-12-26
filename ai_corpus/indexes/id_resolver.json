@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/id_resolver.schema.json",
-  "generated_at": "2026-12-26T18:41:22+00:00",
+  "generated_at": "2026-12-26T19:08:01+00:00",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
   "description": "Derived locator: family/section IDs, CJS-0.105 §1 topics, Chapter Three terms. Indexes point; source text binds. Pre-release: current heading anchors only; no fossil or legacy fragment aliases.",
@@ -1052,7 +1052,7 @@
     {"term":"Contingent Claim","file":"definitions/markets_incentives_innovation.md","anchor":"#contingent-claim","line_start":286,"line_end":328},
     {"term":"Continuity","file":"core_02.000_values_principles.md","anchor":"#continuity","line_start":127,"line_end":127},
     {"term":"Contribution Nature","file":"definitions/standing.md","anchor":"#contribution-nature","line_start":288,"line_end":359},
-    {"term":"Corpus","file":"definitions/corpus_and_authority.md","anchor":"#corpus","line_start":543,"line_end":611},
+    {"term":"Corpus","file":"definitions/corpus_and_authority.md","anchor":"#corpus","line_start":543,"line_end":612},
     {"term":"Correction Urgency","file":"definitions/timing_and_urgency.md","anchor":"#correction-urgency","line_start":29,"line_end":86},
     {"term":"Covered Body","file":"definitions/governance_architecture.md","anchor":"#covered-body","line_start":608,"line_end":653},
     {"term":"Creative Work Attribution","file":"definitions/labor_and_economic_floor.md","anchor":"#creative-work-attribution-constitutional","line_start":190,"line_end":276},

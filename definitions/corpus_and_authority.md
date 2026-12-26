@@ -560,19 +560,20 @@ See **Anti-Segmentation Principle**.
 
 <br>
 
-*In plain terms: the Corpus is the official, versioned set of binding constitutional texts — not drafts, notes, or unofficial copies. It has three tiers: the core chapters, written to be read; the subcore, which holds the full detail that must be the same for every adopter and binds exactly as the core does; and adopted implementation text, which may differ between adopters and binds only as adopted.*
+*In plain terms: the Corpus is the official, versioned set of binding constitutional texts — not drafts, notes, or unofficial copies. It has three tiers: the core chapters, written to be read; the subcore, which includes the definitions, holds the full detail that must be the same for every adopter, and binds exactly as the core does; and adopted implementation text, which may differ between adopters and binds only as adopted.*
 
 - **What it is**
   - **In scope:**
     - **Covers:** the official, integrated set of binding constitutional sources:
       - the core: the Preamble and the numbered chapters, read as one text;
-      - the subcore;
+      - the subcore, including the definition files;
       - any valid compatibility wrappers during a transition; and
       - adopted implementation text.
 
     <a id="subcore"></a>
     - **Subcore:** binding constitutional text kept outside the core, in separate files, so the chapters stay readable. The subcore works as follows:
       - **Part of this Constitution:** Each subcore file belongs to one numbered chapter, which lists it. It has the same force as that chapter and binds every adopter without separate incorporation.
+      - **Includes the definitions:** The definition files are subcore files of [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions). They hold the full definitions, and its [compass and definition map](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists them.
       - **Amended the same way:** A subcore file changes only by amendment under [Chapter Twenty-One](../core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity), including high scrutiny under its section 4 for a change that affects rights.
       - **Details, never narrows:**
         - the chapter states each guarantee at least in one plain line, and its subcore file gives the full rule and procedure;

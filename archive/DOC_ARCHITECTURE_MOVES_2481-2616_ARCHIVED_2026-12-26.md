@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2615
+# Archived doc_architecture move history: moves 2481–2616
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -291,3 +291,5 @@ Committed.
 **Two thousand six hundred and fourteenth move (Custodian sign-off for Subcore 7-F, custodian decision, 2026-12-26, sign-off only).** The custodian signed off on [Subcore 7-F Public Safety Office](../subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office), covering the whole file as of move 2612, including moves 2562–2566, 2571, 2576, 2579, 2584, 2585, 2587, 2589–2595, 2598, 2602, 2605–2607, and 2610–2612. Recorded in `tools/architecture/custodian_signoff.json` under SIGN-OFF-MERGE-01. The sign-off does not cover the matching changes those moves made in other files. No rule changed. Committed.
 
 **Two thousand six hundred and fifteenth move (Translation status report, custodian, asked in session, 2026-12-26).** Added a generated human-readable translation report with chapter, language, source-file, draft freshness, and separate publication-review views. Added terminal and refresh targets, linked the report from the work ledger, and tested coverage accounting against changed sources and missing or duplicate drafts. The report does not alter translations or mark drafts reviewed. Committed.
+
+**Two thousand six hundred and sixteenth move (Plain words for when a search is allowed, custodian, asked in session, 2026-12-26, wording only).** The custodian asked for a plainer version of the sentence that introduces the three search grounds in [Article VII-F](../core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*). It now says that no one may search or take anything unless one of three reasons applies, apart from the two limited safety searches. "Search grounds" becomes "reasons" in that Article and in the lines that cite it in Chapter Four Parts D and E and Subcores 7-AA and 19-C. No rule changed. Committed.
