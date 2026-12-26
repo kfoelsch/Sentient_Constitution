@@ -1,0 +1,15 @@
+<!-- locale: ta -->
+<!-- source-file-sha256: 7c9a761980c502898dd1b8b5635ba25d2242895369f7b4ccada09f8f268fc25c -->
+<!-- canonical-section-sha256: 1057603332c321efe2211be67e1a2ee136d842ce7d551d181803812bab0ab5e5 -->
+<!-- source-title: 5.1 Exceptional Powers Review Office -->
+<!-- source-anchor: #51-exceptional-powers-review-office -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="51-exceptional-powers-review-office"></a>
+#### 5.1 விதிவிலக்கு அதிகார மீளாய்வு அலுவலகம்
+
+அமலாக்கத்தில் வலிமைப் பயன்பாட்டை **விதிவிலக்கு அதிகார மீளாய்வு அலுவலகம் (ERO)** சுயாதீனமாக மீளாய்வு செய்யும். இது [Subcore 7-W Exceptional Powers Review Office](subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office) இன்படி சுயாதீன அமைப்பு, [Subcore 19-F Exceptional Powers Oversight](subcore_19.060_exceptional_powers_oversight.md#subcore-19-f-exceptional-powers-oversight) இன்படி ஒவ்வொரு விதிவிலக்கு அதிகார அமைப்பையும் மீளாய்வு செய்கிறது. அமலாக்கத்தில்:
+
+- **மீளாய்வு செய்வது:** வலிமையின் ஒவ்வொரு பயன்பாடு அல்லது மிரட்டல், அமலாக்கத்தின்போதான ஒவ்வொரு மரணம், அதனால் ஏற்பட்ட மரணம் அல்லது கடும் உடற்காயம், தவறான அமலாக்கம், மிகை வலிமை அல்லது உரிமை அடிப்படை வரம்பு மீறல் பற்றிய புகார்கள், [Subcore 19-C §7 Enforcement Personnel as Subjects of Allegations](subcore_19.030_domestic_violence_and_coercive_control.md#7-enforcement-personnel-as-subjects-of-allegations) இன்படியான குற்றச்சாட்டுகள், அதிகாரப்பூர்வ பணிக்கு வெளியிலான நடத்தையும் உட்பட;
+- **மன்றக் கடமைகள் தொடரும்:** ஆணையிட்ட மன்றம் [§3.3 Checks and Care](#33-checks-and-care) இன்படி தன் மீளாய்வுக் கடமைகளைத் தக்கவைக்கும்; மேலும்
+- **தடுப்பு:** மீண்டும் நிகழும் தோல்விகள் [§6 Root-Cause Evaluation](#6-root-cause-evaluation) க்கு அனுப்பப்படும்.

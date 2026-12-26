@@ -1754,14 +1754,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2511:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md) (base commit `38bc5a907`). Entries retain their original wording.
 
-**Historical moves 2481–2575:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2575_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2575_ARCHIVED_2026-12-26.md) (base commit `a4acc4eeb`). Entries retain their original wording.
-
-**Two thousand five hundred and seventy-sixth move (Public Housing Office created, custodian, asked in session, 2026-12-26, changes meaning).** The custodian asked who should handle systemic pests, radon, and carbon dioxide, where separate treatment costs households far too much. The custodian first chose a program in the Public Health Office, then asked for a housing office inside the Public Standards Office unless it would be better independent. It is independent, because writing standards for homes and paying for the work they judge are kept apart.
-
-- **New [Subcore 7-Z Public Housing Office](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office):** watches housing need, supply, cost, and condition (§4); funds shelter, early help, and lasting affordable homes (§5); and runs the Healthy Homes Program (§6), which treats pests, radon, carbon monoxide, carbon dioxide buildup, mold, and similar hazards for a whole building or area. Residents pay nothing, owners who neglected a duty repay, and no power to enter is added. The office may not evict, set rents, own homes, write the standards, or act as the inspector.
-- **Matching parts:** entries in [Chapter Seven §7.3 The Offices](core_07.000_independent_bodies.md#73-the-offices) and its chart; healthy-home standards in Subcore 7-S §5.3; pests and carbon dioxide buildup among the exposures Subcore 7-F §4.3.1 counts; working entries in Subcores 7-F, 7-P, 7-R, 7-S, and 7-Y; and a line in Article VII-F that whole-building treatment follows the same entry terms in each home.
-
-Committed.
+**Historical moves 2481–2576:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2576_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2576_ARCHIVED_2026-12-26.md) (base commit `f7ad6b075`). Entries retain their original wording.
 
 **Two thousand five hundred and seventy-seventh move (Draft Subcore 17-D forum record retention and custody, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings chapter, 1, 2, 3, 4, 5 of [Subcore 17-D forum record retention and custody](project/translation_drafts/2026-12-26/ch17d_forum_record_retention_custody/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
@@ -1881,5 +1874,7 @@ Committed.
 **Two thousand six hundred and twenty-fourth move (Custodian sign-off renewed for Chapter Four, Part E, custodian, asked in session, 2026-12-26, sign-off record only).** The custodian signed off on `core_04.040_rights_part_e.md`. The renewed sign-off covers the whole file as of move 2616. Recorded in `tools/architecture/custodian_signoff.json`. Committed.
 
 **Two thousand six hundred and twenty-fifth move (Draft Chapter Nineteen enforcement, custodian, asked in session, 2026-12-26).** Drafted all 13 headings of the current English core in 19 languages with subagents. Verified source and draft hashes and link destinations, updated the translation ledger and status report, and left all drafts unreviewed and unpublished. Committed.
+
+**Two thousand six hundred and twenty-sixth move (Partial Subcore 19-A special enforcement drafts, custodian, asked in session, 2026-12-26).** Drafted the introduction and §§1, 2, 3.4, 5.1, and 6 in all 19 languages against the current source. Verified source and draft hashes and link destinations. Updated the ledger and status report to show the remaining headings as pending. Drafts remain unreviewed and unpublished. Committed.
 
 **Next file:** [README.md](README.md)
