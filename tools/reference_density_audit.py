@@ -98,7 +98,7 @@ _NUMWORD = (
     r"Sixteen|Seventeen|Eighteen|Nineteen|Twenty(?:-(?:One|Two|Three|Four|Five|Six|Seven|Eight|Nine))?)"
 )
 _SECTION = re.compile(
-    rf"\b(?:Chapter\s+{_NUMWORD}\s*§\s*\d+(?:\.\d+)*|Subcore\s+\d+-[A-Z](?:\s*§\s*\d+(?:\.\d+)*)?|§\s*\d+(?:\.\d+)+)"
+    rf"\b(?:Chapter\s+{_NUMWORD}\s*§\s*\d+(?:\.\d+)*|Subcore\s+\d+-[A-Z]{{1,2}}(?:\s*§\s*\d+(?:\.\d+)*)?|§\s*\d+(?:\.\d+)+)"
 )
 _CORPUS_ID = re.compile(r"\b(?:CI|CS|CJS|CF)-\d+\.\d+\b(?:\s*(?:\*{1,2})?\s*§\s*\d+(?:\.\d+)*)?")
 # Link text that cites a part of the corpus: an Article, Chapter, Subcore, section sign,
@@ -151,7 +151,7 @@ def _norm(ref: str) -> str:
     return re.sub(r"[\s*]+", " ", ref).strip().lower()
 
 
-_OWN_SUBCORE = re.compile(r"^#\s+SUBCORE\s+(\d+-[A-Z])\b", re.MULTILINE | re.IGNORECASE)
+_OWN_SUBCORE = re.compile(r"^#\s+SUBCORE\s+(\d+-[A-Z]{1,2})\b", re.MULTILINE | re.IGNORECASE)
 
 
 def sentence_refs(sentence: str, own: str = "") -> list[str]:

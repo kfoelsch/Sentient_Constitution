@@ -202,7 +202,7 @@ The **subsections** **below** **follow** **section** **4**’s **default** **ven
 - advice to an Institutional Forum on the privacy and security of record custody, key handling, and audit when an adopter sets a level of trust ([Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust));
 - textbook or curriculum integrity;
 - standards governance;
-- review of a danger stop, under [Subcore 7-F §8.5.3 Which Forum Reviews It](subcore_07.060_public_safety_office.md#853-which-forum-reviews-it);
+- review of a danger stop, under [Subcore 7-AA §7.3 Which Forum Reviews It](subcore_07.270_public_inspection_office.md#73-which-forum-reviews-it);
 - bounded uncertainty-reduction relevant to adjudication or regulation;
 - **Article VI-B** (*Sentience-Status Adjudication Floor*) sentience-status determinations whose primary stake is indicator evaluation, expert evidence, or bounded uncertainty about whether an entity is a **sentient** under **Chapter Three** (*Sentience Status Adjudication*).
 
@@ -1033,7 +1033,7 @@ A measure is reviewed quickly, ends by default, and continues only on proof:
   - proportionality;
   - absence of less-restrictive feasible alternatives.
 - **Review and notice:** Contain now; restore notice and challenge later; never skip participation permanently. “As soon as feasible” is not the clock. The restore-challenge windows are the tier outer bounds in **Restore-challenge after emergency containment** in §5 (*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*) (3 days at the Emergency setting). Operators may restore earlier. They may not stretch past the tier default except through **Continuation discipline**. Full independent review of the measure must begin inside the **prompt-review window** of [§5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](#prompt-review) (*Prompt review*), which is never longer than the restore-challenge window. Stage tables in [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) must not slow these defaults.
-- **Danger stops:** a stop on a dangerous machine, area, activity, or product expires when the danger is removed, not on a date, as [Subcore 7-F §8.5.2 Review and Ending](subcore_07.060_public_safety_office.md#852-review-and-ending) provides. It holds a thing and never a sentient, and a forum reviews it at the start and while it lasts.
+- **Danger stops:** a stop on a dangerous machine, area, activity, or product expires when the danger is removed, not on a date, as [Subcore 7-AA §7.2 Review and Ending](subcore_07.270_public_inspection_office.md#72-review-and-ending) provides. It holds a thing and never a sentient, and a forum reviews it at the start and while it lasts.
 - **No normalization:** Emergency measures must not normalize into permanent governance without:
   - **Chapter Two**-consistent justification (**Necessity** and **Proportionality**);
   - **documented independent reauthorization**;

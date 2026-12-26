@@ -441,7 +441,7 @@ These three offices supply outcome data, long-horizon coordination, and safety r
 - **The Public Safety Office:**
   - **Different work:** [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) records what happened, and this office judges what may happen.
   - **Safety data:** this office uses that office's safety data, in totals unless that office's rules allow more, for its findings and for practice-license and clearance reviews, and may score its past warnings against that office's outcome data.
-  - **Inspections:** the two offices also prepare the yearly safety-inspection program and its random sample together under [Subcore 7-F §8.2 Choosing What to Inspect](subcore_07.060_public_safety_office.md#82-choosing-what-to-inspect). This office supplies its view of where risk is highest, uses the results to correct its ratings, and directs no inspection.
+- **The Public Inspection Office:** the two offices prepare the yearly safety-inspection program and its random sample together under [Subcore 7-AA §4 Choosing What to Inspect](subcore_07.270_public_inspection_office.md#4-choosing-what-to-inspect). This office supplies its view of where risk is highest, uses the results to correct its ratings, and directs no inspection.
 
 #### 7.2 Policy, Research, and Public Health Offices
 

@@ -40,7 +40,7 @@ Subcore 7-Z is the constitutional owner of **the public watch over housing need,
 
 - **The right:** [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) guarantees stable shelter and protects against arbitrary eviction. The office serves that right and does not narrow it.
 - **The standards:** the Public Standards Office writes the technical standards for safe and healthy homes, and an assembly decides which of them bind owners and builders.
-- **The inspector:** the Public Safety Office counts harm and inspects. The office that pays for the repair is never the one that judges whether it was done safely.
+- **The inspector:** the Public Safety Office counts harm, and the Public Inspection Office inspects. The office that pays for the repair is never the one that judges whether it was done safely.
 - **The builders and owners:** builders, owners, cooperatives, and community associations build and run homes. The office funds and arranges; it is not a landlord.
 
 **Subcore scope:** The office:
@@ -61,7 +61,7 @@ Subcore 7-Z is the constitutional owner of **the public watch over housing need,
 - **Take on another role:**
   - **Own or run homes:** act as a landlord or builder, or favor a provider;
   - **Set standards:** write the technical standards for homes, which the Public Standards Office does; or
-  - **Inspect for safety:** act as the safety inspector, which the Public Safety Office is.
+  - **Inspect for safety:** act as the safety inspector, which the Public Inspection Office is.
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
@@ -319,10 +319,10 @@ The office works with other bodies as an equal under the two subsections below.
 <a id="71-standards-safety-and-health"></a>
 #### 7.1 Standards, Safety, and Health
 
-These three offices help keep homes safe and healthy:
+These four offices help keep homes safe and healthy:
 
 - **Standards:** [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office) sets the healthy-home standards that the program's work must meet;
-- **Safety:** [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) gives it totals on harm and hazards in homes, and may inspect the program's own work; and
+- **Safety:** [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) gives it totals on harm and hazards in homes, and [Subcore 7-AA Public Inspection Office](subcore_07.270_public_inspection_office.md#subcore-7-aa-public-inspection-office) may inspect the program's own work; and
 - **Health:** [Subcore 7-Y Public Health Office](subcore_07.250_public_health_office.md#subcore-7-y-public-health-office) warns it of illness linked to homes, and advises on action levels.
 
 <a id="72-building-buying-figures-and-emergencies"></a>
@@ -418,4 +418,4 @@ Details that would help someone use a weakness found in a review wait only as *S
 
 **Previous file:** [subcore_07.250_public_health_office.md](subcore_07.250_public_health_office.md)
 
-**Next file:** [core_08.000_system_alignment_certification_evaluation.md](core_08.000_system_alignment_certification_evaluation.md)
+**Next file:** [subcore_07.270_public_inspection_office.md](subcore_07.270_public_inspection_office.md)

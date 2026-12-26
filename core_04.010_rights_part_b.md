@@ -762,7 +762,7 @@ This Article sets out the decriminalization floor for adult consensual sexual se
   - [Chapter Nineteen §4 Who Carries Out Binding Orders](core_19.000_enforcement.md#4-who-carries-out-binding-orders) (19.000 §4);
   - [Subcore 19-A §4 Money, Assets, and Seizure](subcore_19.010_special_enforcement.md#4-money-assets-and-seizure);
   - [Subcore 19-F §6 Authorization in Advance](subcore_19.060_exceptional_powers_oversight.md#6-authorization-in-advance); and
-  - [Subcore 7-F §8.3 Entry and Its Limits](subcore_07.060_public_safety_office.md#83-entry-and-its-limits).
+  - [Subcore 7-AA §5 Entry and Its Limits](subcore_07.270_public_inspection_office.md#5-entry-and-its-limits).
 - Read with: [**Article XVIII-E**](core_04.030_rights_part_d.md#article-xviii-e-inspection-of-institutions-and-systems) (*Inspection of Institutions and Systems*), its counterpart for institutions; **Article VII-A** (*Self-Ownership of Body*); **Article VII-B** (*Self-Ownership of Mind*); **Article XI-D** (*Right of Silence*).
 
 </details>

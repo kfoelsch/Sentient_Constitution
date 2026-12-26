@@ -58,7 +58,7 @@ Subcore 7-S is the constitutional owner of **proactive public technical standard
 **Out of scope:** The office writes open technical standards and verifies technical data. It does not:
 
 - **Enact private mandates or bans:** ban a product, shut down a facility, seize goods, impose fines, or restrict private conduct or impose a private legal mandate on its own authority;
-- **License practitioners or inspect facilities:** issue practice licenses or inspect facilities for safety, which belongs to the Public Safety Office under [Subcore 7-F §8 Safety Inspections and Danger Stops](subcore_07.060_public_safety_office.md#8-safety-inspections-and-danger-stops);
+- **License practitioners or inspect facilities:** issue practice licenses or inspect facilities for safety, which belongs to [Subcore 7-AA Public Inspection Office](subcore_07.270_public_inspection_office.md#subcore-7-aa-public-inspection-office);
 - **Judge disputes:** decide infringement, liability, certification, or any other legal or technical dispute, or displace the adjudicative standards custody of [Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains); or
 - **Suppress dissent:** stop independent researchers, engineers, or affected sentients from freely publishing critiques, counter-tests, and equivalency submissions. Material technical objections are published alongside each standard.
 

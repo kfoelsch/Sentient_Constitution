@@ -82,7 +82,7 @@ CHAPTER_WORD = (
 )
 # The cite label at the start of the link text, and any locator after it.
 LABEL_RE = re.compile(
-    rf"^(?P<open>[*_]*)(?P<label>(?:Chapters?\s+(?:{CHAPTER_WORD})|Subcores?\s+\d+-[A-Z]))"
+    rf"^(?P<open>[*_]*)(?P<label>(?:Chapters?\s+(?:{CHAPTER_WORD})|Subcores?\s+\d+-[A-Z]{{1,2}}))"
     r"(?P<loc>(?:\s*,?\s*(?:§+\s*[\d.]+[a-z]?|Part\s+[A-Z]\b|Articles?\s+[IVXL]+(?:\.\d+)*))*)"
     r"(?P<close>[*_]*)(?P<rest>.*)$",
     re.S,
