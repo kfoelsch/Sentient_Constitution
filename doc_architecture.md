@@ -1752,11 +1752,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2217–2344:** Archived 2026-12-24 in [archive/DOC_ARCHITECTURE_MOVES_2217-2344_ARCHIVED_2026-12-24.md](archive/DOC_ARCHITECTURE_MOVES_2217-2344_ARCHIVED_2026-12-24.md) (base commit `309c7c3f2`). Entries retain their original wording.
 
-**Historical moves 2296–2505:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2505_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2505_ARCHIVED_2026-12-25.md) (base commit `af47a68d0`). Entries retain their original wording.
+**Historical moves 2296–2506:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2506_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2506_ARCHIVED_2026-12-25.md) (base commit `7d6584fa4`). Entries retain their original wording.
 
 **Historical moves 2481–2489:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2489_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2489_ARCHIVED_2026-12-26.md) (base commit `13e99a471`). Entries retain their original wording.
-
-**Two thousand five hundred and sixth move (Draft Subcore 12-A special locks, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 3.3 of [Subcore 12-A special locks](project/translation_drafts/2026-12-25/ch12a_special_locks/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand five hundred and seventh move (Put references first in the Subcore 4-F category lists and extend CITE-FIRST-01, custodian, asked in session, 2026-12-25, layout and audit).** The custodian noted that the list in [Subcore 4-F §3.1.2](subcore_04.060_integrity_triggers_enforcement.md#312-capture-of-process) gave each reference after its description, and that the list audit had not caught it.
 
@@ -1879,5 +1877,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand five hundred and fifty-fourth move (Draft Subcore 14-A misconduct pattern applications, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 6.3, 6.3.1, 6.3.2, 6.3.3, 6.3.4 of [Subcore 14-A misconduct pattern applications](project/translation_drafts/2026-12-26/ch14a_misconduct_pattern_applications/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Also corrected labels and formatting in earlier Chapter 14 drafts and refreshed their recorded hashes. Committed.
 
 **Two thousand five hundred and fifty-fifth move (Draft Subcore 14-A misconduct pattern applications, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 7, 7.1, 7.2, 8 of [Subcore 14-A misconduct pattern applications](project/translation_drafts/2026-12-26/ch14a_misconduct_pattern_applications/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Also corrected labels and formatting in earlier Chapter 14 drafts and refreshed their recorded hashes. Committed.
+
+**Two thousand five hundred and fifty-sixth move (Draft Chapter Sixteen forum standards, routing, and cases, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings chapter, 1, 2 of [Chapter Sixteen forum standards, routing, and cases](project/translation_drafts/2026-12-26/ch16_forum_standards_routing_cases/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Next file:** [README.md](README.md)
