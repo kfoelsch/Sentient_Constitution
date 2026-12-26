@@ -1754,9 +1754,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2511:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md) (base commit `38bc5a907`). Entries retain their original wording.
 
-**Historical moves 2481–2529:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2529_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2529_ARCHIVED_2026-12-26.md) (base commit `4e2787c76`). Entries retain their original wording.
-
-**Two thousand five hundred and thirtieth move (Draft Chapter Thirteen final effect restoration and enforcement, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 5, 5.1, 5.2, 5.3, 5.4, 5.5 of [Chapter Thirteen final effect restoration and enforcement](project/translation_drafts/2026-12-25/ch13_final_effect_restoration_enforcement/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+**Historical moves 2481–2530:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2530_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2530_ARCHIVED_2026-12-26.md) (base commit `eaf4129cc`). Entries retain their original wording.
 
 **Two thousand five hundred and thirty-first move (Gift threshold set by the adopter, custodian, directed in session, 2026-12-25, changes rules).** [Subcore 4-F §6.2 Gift Threshold](subcore_04.060_integrity_triggers_enforcement.md#62-gift-threshold) let "the adopting institution" set the gift threshold and the nominal value. The custodian directed that the threshold be set at adopter level, with the median sentient's daily wage as the suggested figure.
 
@@ -1892,5 +1890,7 @@ Committed.
 - **Records:** Article XXVIII-H and Chapter Thirteen §3.1 (*Anti-Aggregation of Gated-Pathway Effects*) now let such a case see the linked final findings, and nothing more.
 
 Committed.
+
+**Two thousand five hundred and eightieth move (Draft Chapter Seventeen forum families, escalation, timely resolution, and support, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings backup-routing-under-the-anti-self-judging-rule, sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook, referral-distinguished-from-expansion, chapter-ten-designation-and-independent-review of [Chapter Seventeen forum families, escalation, timely resolution, and support](project/translation_drafts/2026-12-26/ch17_forum_families_escalation_timeliness_support/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Next file:** [README.md](README.md)

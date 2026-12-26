@@ -1984,6 +1984,418 @@
           "draft_sha256": "1853ffe4f84789ccd0d61c4e29ecabae9f0f11467137c6dfd9dba9d1dc057b29"
         }
       }
+    },
+    "backup-routing-under-the-anti-self-judging-rule": {
+      "source_title": "Backup Routing under the Anti-Self-Judging Rule",
+      "source_anchor": "backup-routing-under-the-anti-self-judging-rule",
+      "source_section_sha256": "5b73c065ac8f87b89c79aded6714bb0164652460050ad233f5289dd65e6c8889",
+      "status": "drafted_unreviewed",
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/backup-routing-under-the-anti-self-judging-rule/ar.md",
+          "draft_sha256": "efc08d5b418e9a5ae666e1e19d2cbbc9682c88905078db48f2385adfae5cff79"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/backup-routing-under-the-anti-self-judging-rule/bn.md",
+          "draft_sha256": "5c8ffe983cc6a18afc0c77d4dbc8fa657806acd2d1ddb0942ce2be59dc0d9dcb"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/backup-routing-under-the-anti-self-judging-rule/es.md",
+          "draft_sha256": "1870fbc8fd31a2ef96aa7afcc57ddc33078e12f358729898ca5a0642c397aaf7"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/backup-routing-under-the-anti-self-judging-rule/fa.md",
+          "draft_sha256": "b1fd5f69f009e8c999e307a851cc40223d18780ffdbf462cf5bea5c12bb01e62"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/backup-routing-under-the-anti-self-judging-rule/fr.md",
+          "draft_sha256": "2f153606abae3916c53eadc6f3c6fca68d75852514ddc3deb6452b746c242e76"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/backup-routing-under-the-anti-self-judging-rule/hi.md",
+          "draft_sha256": "6370e4112df735db1d08bd729a4fea58cf310a49042b9d479d76f1d80d68bc01"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/backup-routing-under-the-anti-self-judging-rule/id.md",
+          "draft_sha256": "f70ec3975f1be9f24ec4e0fbbf895cdebe61cb3b1a2856390a11f3b2b7e55ab7"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/backup-routing-under-the-anti-self-judging-rule/ja.md",
+          "draft_sha256": "be9f1d004ab6021f42be0d79b76513e833de741fd282e6e32798492c486ad549"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/backup-routing-under-the-anti-self-judging-rule/ko.md",
+          "draft_sha256": "7c537af1b402acbbf478a6133abb5a4a61c121a640f37cfff678c3093ebec233"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/backup-routing-under-the-anti-self-judging-rule/mr.md",
+          "draft_sha256": "5e4b7b9df3364bcb8cb50fe45238e4e533dc0ecbd64e99613a569feb3beb85fd"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/backup-routing-under-the-anti-self-judging-rule/pt.md",
+          "draft_sha256": "5c13283afec18b9130ceeb86f476e5a877f309442b3689b78d64d8cb04249e61"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/backup-routing-under-the-anti-self-judging-rule/ru.md",
+          "draft_sha256": "ba1b3aec2e1f240cb5eb4ec4f170f75486cc0e7bb92a48034047c20a1312c35a"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/backup-routing-under-the-anti-self-judging-rule/ta.md",
+          "draft_sha256": "3d114e170a750b0185355fc8e1e24625da38e8383bb4c6dcc29cb957ce7ea5d9"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/backup-routing-under-the-anti-self-judging-rule/te.md",
+          "draft_sha256": "3b256373e710af8ce1e6e11838b784aabc9efec373dbd78eb0f8a0edcd70f571"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/backup-routing-under-the-anti-self-judging-rule/th.md",
+          "draft_sha256": "97502fd947ce7bfe7030ddfa448fc42c6064fb4a526365748ff4bdd7936d1791"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/backup-routing-under-the-anti-self-judging-rule/tr.md",
+          "draft_sha256": "fabfd6c1ae5b14e080fd4eb231dd7261c916d6570b8d0bbe98d3112bae0c8101"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/backup-routing-under-the-anti-self-judging-rule/ur.md",
+          "draft_sha256": "2b27e656f19655d223e7aab8792c7450ce19031896fac58b50d6370990c97985"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/backup-routing-under-the-anti-self-judging-rule/vi.md",
+          "draft_sha256": "def084e2c1c498e971fec3f0014e6bd2a57e8e7412291a6c812c7a9c359833dd"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/backup-routing-under-the-anti-self-judging-rule/zh.md",
+          "draft_sha256": "ba9f7003dbc809471f79b9b8a9f7de987f58477b3b8c8ccbebf776be9ca58462"
+        }
+      }
+    },
+    "sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook": {
+      "source_title": "Sentience-Status Adjudication (**Article VI-B** (*Sentience-Status Adjudication Floor*) Implementation Hook)",
+      "source_anchor": "sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook",
+      "source_section_sha256": "c2ee79083ec494363f9de362a80b5893bb066b371a659fc39a3b7f3887f6095c",
+      "status": "drafted_unreviewed",
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook/ar.md",
+          "draft_sha256": "e1472f8d622bb88527d2b792a09f3d478af4dcc0c872cd6739ba2ecf42526396"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook/bn.md",
+          "draft_sha256": "68336553a4349378413175f2c11578b0ee16ea2a0b3475783f29276be0207302"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook/es.md",
+          "draft_sha256": "59171067141f054ef379d10765b6a0428c57f3349baca830c1f6efbbeac0f6c9"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook/fa.md",
+          "draft_sha256": "c67c85041665774273b5eed2f50752b242373421cce8136b5aeecdedcccffa06"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook/fr.md",
+          "draft_sha256": "8d0fee17f10c117db752e845ff7c8ddf4f5de99bd14bc119a7f88cec62551517"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook/hi.md",
+          "draft_sha256": "a437f79538d7c7c22add8430fd698ea544eade255c4c55e75dedc7926e838916"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook/id.md",
+          "draft_sha256": "a50bce13103ec8cdcfd8e97c5a435f5ed2ed44bf19d0cbb3271edc1b0fb515d5"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook/ja.md",
+          "draft_sha256": "ff56f70278db17d799cba8706e75db5f7985d33cde3f5fa70e201792947490c2"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook/ko.md",
+          "draft_sha256": "f28fc7ab65cbbf700e76c08aed3d47b5d6ae32add068d36974ab70bfeb92d1f9"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook/mr.md",
+          "draft_sha256": "67a3f1d67ce6c45715d0317cd2da9d1836b96f547e622bd5d0df112701efedb2"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook/pt.md",
+          "draft_sha256": "99f9260ad0c2b05cbf96b41a0aa0d9c0be1c18d3de4fbff641cbef0051b05805"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook/ru.md",
+          "draft_sha256": "f5c0bb6587e2fcaa9a4978ed816afd8b37ff381cb7dc1bf85ae9952596de209e"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook/ta.md",
+          "draft_sha256": "c7eebcc6be6990f44fcbc1f7da50ddd57fcc0edf804460585d8eba976eac1683"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook/te.md",
+          "draft_sha256": "e13ad0cfd142e483378ccf4ab00cc7d150b32a84dda44eeb3932298c8e53ad35"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook/th.md",
+          "draft_sha256": "5e11460d7b3b986d13b946911df982996fa2b9d4fa2602b883d54c2b1ed15faf"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook/tr.md",
+          "draft_sha256": "95ee74343105b3587c32e07e5d476a296d48bc2a8b94268740d57d2bec0a92e9"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook/ur.md",
+          "draft_sha256": "c85d70c86e40885b3bdd548d27c002110d6a4996ce85e4ebc63000be70b44853"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook/vi.md",
+          "draft_sha256": "ff63444a93ba4c392726087c7caf5c8b47d85d4b51d304b8873290761e5c5dab"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook/zh.md",
+          "draft_sha256": "f3e2c2b008a3ffd7cfd5b1a45be991203b778219d13a353830c449912864c850"
+        }
+      }
+    },
+    "referral-distinguished-from-expansion": {
+      "source_title": "Referral Distinguished from Expansion",
+      "source_anchor": "referral-distinguished-from-expansion",
+      "source_section_sha256": "33b250995e08aaf993a6a274e87c2cf3755306a14d3f8a95bc6089a575e914c6",
+      "status": "drafted_unreviewed",
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/referral-distinguished-from-expansion/ar.md",
+          "draft_sha256": "aa8acdc319db16dd448f7aa6594b523391e3c05c2a2582f562d64380d9345918"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/referral-distinguished-from-expansion/bn.md",
+          "draft_sha256": "f177162da09f9a255d10076aabba395fbfcb32062800cd70b89bdf63bcdba373"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/referral-distinguished-from-expansion/es.md",
+          "draft_sha256": "2f86b5dc2c129743547122fecc6baade932fc648edc9a7145140eb71e33fe6d4"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/referral-distinguished-from-expansion/fa.md",
+          "draft_sha256": "c8b4b3544f21887ce037f76f83deb21fab459e33e2d24e5d9c552429e24802fd"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/referral-distinguished-from-expansion/fr.md",
+          "draft_sha256": "bbb2f8030365ceef193f9bfb59344af65204cfa0961f43df54e2bae9b143dd1d"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/referral-distinguished-from-expansion/hi.md",
+          "draft_sha256": "1247689d42f043bd6230430752a556c94f9785c8dd79202357412ebb21902680"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/referral-distinguished-from-expansion/id.md",
+          "draft_sha256": "9eaa730f585cde7c6ec25a271add5c35a700061bf48b8cb15472735f36193cc7"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/referral-distinguished-from-expansion/ja.md",
+          "draft_sha256": "bb76748e0d8410876f2691624f8d89564c26302c3eba4f4e4c616ecca15c449e"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/referral-distinguished-from-expansion/ko.md",
+          "draft_sha256": "3b5c8446b1992af82f16122c400e95cc95225f8d48909ae741dc68ed2770fd2b"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/referral-distinguished-from-expansion/mr.md",
+          "draft_sha256": "c6cc606599f882c692b8c31dfa57d69fb76f408479741024550d486061bbf2c8"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/referral-distinguished-from-expansion/pt.md",
+          "draft_sha256": "2a2bf613ce93cc0a33dc6370d2cbbe10b6dd5f3d493c5a34b56704beaa1635a1"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/referral-distinguished-from-expansion/ru.md",
+          "draft_sha256": "7f73fa76bf879d6a2232b6ed1569107d1a7b37d3ed77578d4f45d88a861ce9f1"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/referral-distinguished-from-expansion/ta.md",
+          "draft_sha256": "66ede12d7b8cf4020f83ff0f9e0ea6a85951c4e0bf660babd9f32df730bdc7c3"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/referral-distinguished-from-expansion/te.md",
+          "draft_sha256": "e794d6e663a99bdc94472f2894304dd268766bb006e2b1cb1db8b3c9c5cafcde"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/referral-distinguished-from-expansion/th.md",
+          "draft_sha256": "a0296b1e85228ac418bd55b897057801d30f00b56d19c98e1ea20253b0677cb2"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/referral-distinguished-from-expansion/tr.md",
+          "draft_sha256": "04e69c308f0815fc9b585038ec0c09eedca13715a0134d1b494b6b6a017cd215"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/referral-distinguished-from-expansion/ur.md",
+          "draft_sha256": "d3cc5f95c3d609ad6128d06da18e308f280b0fd519e0cd8c08fd9db33b2ea9a7"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/referral-distinguished-from-expansion/vi.md",
+          "draft_sha256": "5ce132a3d77619dc1a9a5fccd5820f9fa06b817791c57f89809d7e704c348ae1"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/referral-distinguished-from-expansion/zh.md",
+          "draft_sha256": "0c3334110821c49156d3bbef9c8ae1d8acf9008d65e2c6fab2df09f3769230fc"
+        }
+      }
+    },
+    "chapter-ten-designation-and-independent-review": {
+      "source_title": "Chapter Ten Designation and Independent Review",
+      "source_anchor": "chapter-ten-designation-and-independent-review",
+      "source_section_sha256": "65b7d22f02a866a7e7a90d5f86a2b81677b3c96cf2cb35884fa27d569d9069d5",
+      "status": "drafted_unreviewed",
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter-ten-designation-and-independent-review/ar.md",
+          "draft_sha256": "6ea63abba5f0f6a574a3b47f6a67af183adea3eac5ae8f4257f618d5fb66d284"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter-ten-designation-and-independent-review/bn.md",
+          "draft_sha256": "f9f2e40f8dd8ef3457d67111b79834125702362748cd2cd16a6506747ba11005"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter-ten-designation-and-independent-review/es.md",
+          "draft_sha256": "15d9d0c11a348f0f29838c4662710b0b66d7438810d24c76d6c8b91686e02936"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter-ten-designation-and-independent-review/fa.md",
+          "draft_sha256": "7cb555e0e85adc6c347ae74145efe0303d6dd9e95f4d2491b9fd77baa28eaed2"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter-ten-designation-and-independent-review/fr.md",
+          "draft_sha256": "78335d979b05bd36d4e6f0d147ed5733a94244fe357e3a96249975f2f2dfffc5"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter-ten-designation-and-independent-review/hi.md",
+          "draft_sha256": "d13993378f1a553149f6f2b995de8a01846be83db4eaf3c383f985e83a72d43d"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter-ten-designation-and-independent-review/id.md",
+          "draft_sha256": "c5de4d97aed64bb555df8dbc07a854eab99987420026fbdeea359be31b01e3b3"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter-ten-designation-and-independent-review/ja.md",
+          "draft_sha256": "75a9210afe31fe4958bb751ea1d7a1d431394c41af80bcc06025b7dfa08cca05"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter-ten-designation-and-independent-review/ko.md",
+          "draft_sha256": "9b019c0933a45a61a2d2e77b8da841766284596d319198500f0c90fca9b4d068"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter-ten-designation-and-independent-review/mr.md",
+          "draft_sha256": "aafb567efc9188e816acd553e0178e4bdafd3115acbcafa9781debc47c646c39"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter-ten-designation-and-independent-review/pt.md",
+          "draft_sha256": "cb758a8da9c146b0a926a0101dde5b0d036c2cf84246bfd79394a32638723ead"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter-ten-designation-and-independent-review/ru.md",
+          "draft_sha256": "dddb23e6555318af65ce31cd756ae1767f0411488e380f542d059c618ace45c8"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter-ten-designation-and-independent-review/ta.md",
+          "draft_sha256": "3e2ccf3f022656438cfa88a353142ea7ece9917f9362c1b5ad46cf8740525a7b"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter-ten-designation-and-independent-review/te.md",
+          "draft_sha256": "cba2c6c704e84efb5d98ab6e29007eb43449f60bfcd2401842aa578e58af482a"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter-ten-designation-and-independent-review/th.md",
+          "draft_sha256": "fd9e75e11516ea016998999569f18a84bd34aa78b95734fb7cc925af29ff523f"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter-ten-designation-and-independent-review/tr.md",
+          "draft_sha256": "e31b8ba54af69e1c8c6a60f23ffab1aca4a36b11a914a2d37845bd62f5a384cb"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter-ten-designation-and-independent-review/ur.md",
+          "draft_sha256": "14053dc237f4dd77dabe2624c37bcc2b086e9e7baede09c903262378e4a6f1ac"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter-ten-designation-and-independent-review/vi.md",
+          "draft_sha256": "2912d4b115deff7017c0a343a0dee20dbb235e65f87011d4f30fcd04ab03ce9d"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/chapter-ten-designation-and-independent-review/zh.md",
+          "draft_sha256": "8a582e50f1ba3cf9e00746b344af2909709754a247a891b8a471abdf373f0c3a"
+        }
+      }
     }
   }
 }
