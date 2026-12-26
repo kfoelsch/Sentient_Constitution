@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2589
+# Archived doc_architecture move history: moves 2481–2590
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -231,3 +231,5 @@ Committed.
 **Two thousand five hundred and eighty-eighth move (Draft Chapter Seventeen forum families, escalation, timely resolution, and support, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 8, 8.1, 8.2, 8.3 of [Chapter Seventeen forum families, escalation, timely resolution, and support](../project/translation_drafts/2026-12-26/ch17_forum_families_escalation_timeliness_support/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Localized link labels and terminology were also refined in earlier drafts, and a link order was corrected. Published translations and rules remain unchanged. Committed.
 
 **Two thousand five hundred and eighty-ninth move (Medicine interactions in the Public Safety Office, custodian, asked in session, 2026-12-26, changes meaning).** The custodian asked that combined causes include medication interactions, including unwanted pregnancy. [Subcore 7-F §4.3.1 What Is Counted](../subcore_07.060_public_safety_office.md#431-what-is-counted) now lists medicine interactions and birth control that another medicine or supplement stops from working. [§4.3.2 How It Is Counted](../subcore_07.060_public_safety_office.md#432-how-it-is-counted) records whether a warning was given. It also keeps pregnancy private: only voluntary reports or totals are used, and nothing that identifies the sentient is released without consent, even on a forum order. Committed.
+
+**Two thousand five hundred and ninetieth move (Mosquitoes, flies, and cockroaches named as pests, custodian, asked in session, 2026-12-26).** [Subcore 7-F §4.3.1 What Is Counted](../subcore_07.060_public_safety_office.md#431-what-is-counted) and [Subcore 7-Z §6.1 What It Covers](../subcore_07.260_public_housing_office.md#61-what-it-covers) now name all three. The Healthy Homes Program also reaches the standing water and waste near homes where pests breed, because mosquitoes and flies cannot be controlled from inside a home alone. Committed.

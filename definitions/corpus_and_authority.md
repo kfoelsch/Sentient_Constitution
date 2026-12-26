@@ -205,9 +205,7 @@ This file is the constitutional owner of definitions on **corpus and authority**
       - **the political-equality floor:** [Chapter Twenty §6.1 Entitlement and Eligibility](../core_20.000_governance.md#61-entitlement-and-eligibility); and
       - **the matching right:** [Article X-B](../core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*).
   - **Out of scope:** this entry does not govern:
-    - everyday stakeholder decisions in an area that already has authorized governing bodies and processes. There, affected sentients get a say in proportion to how much they are affected, not by one-sentient-one-vote founding rules:
-      - **who counts and how much:** through [Stakeholder](collective_choice_and_association.md#defp-s61-stakeholder) identification and [Stakeholder Weight](collective_choice_and_association.md#defp-s62-stakeholder-weight);
-      - **limits:** within **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*); and
+    - everyday stakeholder decisions in an area that already has authorized governing bodies and processes. There, affected sentients get a say in proportion to how much they are affected, not by one-sentient-one-vote founding rules; and
     - routine operating or policy choices that neither set up that authority nor change it in a lasting way.
 <a id="foundational-constitutional-choice-a"></a>
 <a id="foundational-collective-choice-constitutional-a"></a>
