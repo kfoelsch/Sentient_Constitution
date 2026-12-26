@@ -28,6 +28,8 @@ Subcore 17-A shared technical standards is fully drafted in [Subcore 17-A shared
 
 Subcore 17-B stage targets and outer bounds is fully drafted in [Subcore 17-B stage targets and outer bounds](2026-12-26/ch17b_stage_targets_outer_bounds/README.md).
 
+Subcore 17-C forum continuity is fully drafted in [Subcore 17-C forum continuity](2026-12-26/ch17c_forum_continuity/README.md).
+
 Subcore 16-B forum case seats and contest routing is fully drafted in [Subcore 16-B forum case seats and contest routing](2026-12-26/ch16b_forum_case_seats_contest_routing/README.md).
 
 Subcore 16-A forum intake and default venue is fully drafted in [Subcore 16-A forum intake and default venue](2026-12-26/ch16a_forum_intake_default_venue/README.md).

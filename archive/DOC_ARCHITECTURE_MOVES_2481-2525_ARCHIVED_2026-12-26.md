@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2524
+# Archived doc_architecture move history: moves 2481–2525
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -57,3 +57,5 @@ Dated records, archives, and translations keep their wording.
 - **New [Subcore 4-F §3.6 Outside Checks](../subcore_04.060_integrity_triggers_enforcement.md#36-outside-checks):** names the offices that already look for some categories, and has the Public Audit Office audit maps and logs by lot and on a stated basis. It refers failures to an **Integrity** forum. Hiding a trigger from the log is itself an integrity trigger.
 - **[Subcore 7-G §4.1 Figures It Verifies](../subcore_07.070_public_audit_office.md#41-figures-it-verifies):** lists the new audits. The office's own map and log go to the panel that audits it.
 - **Unchanged:** who investigates and decides under Subcore 4-F §4 (*What a Trigger Sets Off*). CI-6.210 (*Conflict integrity, anti-capture, and anti-corruption*) now names who keeps the log. Committed.
+
+**Two thousand five hundred and twenty-fifth move (Number the groups in Subcore 4-F §4, custodian, asked in session, 2026-12-25, layout only).** [Subcore 4-F §4](../subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off) now has numbered subsections: §4.1 *Who Investigates*, §4.2 *Urgent Notice*, §4.3 *A Fair Hearing*, §4.4 *No Self-Judging, and Review*, §4.5 *Before a Verified Finding*, and §4.6 *After a Verified Finding*, each with a plain-terms line. The floors are unchanged. Committed.

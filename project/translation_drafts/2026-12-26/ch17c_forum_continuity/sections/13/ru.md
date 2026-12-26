@@ -1,0 +1,48 @@
+<!-- locale: ru -->
+<!-- source-file-sha256: b640d9515d452840fac84662aeeadfe133ae5b66aa153b276bd03cbf9440712c -->
+<!-- canonical-section-sha256: 68c30a4faefcf25ed793a132eb8b8964a3ae6e4d3778a55b319e6f1e2030addb -->
+<!-- source-title: 13. Reserve, Substitute, and Surge Capacity -->
+<!-- source-anchor: #13-reserve-substitute-and-surge-capacity -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="13-reserve-substitute-and-surge-capacity"></a>
+### 13. Резервные, замещающие и дополнительные ресурсы
+
+
+<details>
+<summary><strong><span style="color: #2563eb;">Определения (O · M · A · C)</span></strong></summary>
+
+- [Зависимость](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
+- [Разрешение споров и судебное рассмотрение](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [O](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [M](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
+- [Иерархия полномочий и внутренняя иерархия](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) · [O](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) · [M](definitions/corpus_and_authority.md#authority-stack-a) · [A](definitions/corpus_and_authority.md#authority-stack-a) · [C](definitions/corpus_and_authority.md#authority-stack-c)
+- [Управление](definitions/governance_architecture.md#defa-s43-governance) · [O](definitions/governance_architecture.md#defa-s43-governance) · [M](definitions/governance_architecture.md#governance-a) · [A](definitions/governance_architecture.md#governance-a) · [C](definitions/governance_architecture.md#governance-c)
+- [Подотчетность](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [Процедурная справедливость](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [Захват системы](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
+
+</details>
+
+<br>
+
+*Проще говоря: каждому семейству нужны квалифицированные заместители и дополнительные ресурсы на случай отсутствия или конфликта обычного персонала.*
+
+Каждое семейство поддерживает опубликованные правила резерва, достаточные для уменьшения захвата, тупика и операционного сбоя. Они должны охватывать:
+
+- квалифицированных резервных судей при отсутствии, отводе, неспособности или перегрузке обычных членов;
+- временную помощь между регионами, округами или подразделениями одного семейства;
+- законный доступ к резервному форуму при сбое независимости или состава;
+- дополнительные кадры при предсказуемом росте срочных подач, волнах оспаривания классификации после сдвига границы класса или переклассификации Операционной стороны общей системы, массовом вреде, избирательных спорах, каскадах институциональных сбоев или сходных нагрузках;
+- требования обучения, обновления компетенции и готовности резервного персонала;
+- административную поддержку преемственности подачи, хранения, расписания, публикации и иных существенно обязательных операционных путей.
+
+Для **Конституционного** семейства резерв включает список конституционного пересмотра по [Подкорпус 16-B §8 Назначение органа пересмотра и коллегия конституционного пересмотра](subcore_16.020_forum_case_seats_contest_routing.md#8-review-body-assignment-and-the-constitutional-review-panel) для явных конституционных ошибок. Он поддерживается как готовность к пересмотру, без отдельного семейства или общего апелляционного органа.
+
+Резерв нельзя проектировать столь узким, чтобы предсказуемые отводы, отсутствия или конфликты прекращали обычное рассмотрение политически чувствительных или важных дел.
+
+При проектировании резерва и замещения учитывается целостность при конфликтах. Семейство не должно полагаться на группу, настолько связанную конфликтами, зависимостями или покровительством, что резерв предсказуемо откажет в чувствительном споре.
+
+---
+
+**Предыдущий файл:** [subcore_17.020_stage_targets_outer_bounds.md](subcore_17.020_stage_targets_outer_bounds.md)
+
+**Следующий файл:** [subcore_17.040_forum_record_retention_custody.md](subcore_17.040_forum_record_retention_custody.md)
