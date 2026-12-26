@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-26T00:25:25+00:00",
+  "generated_at": "2026-12-26T00:47:49+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1261,9 +1261,9 @@
       ]
     },
     "subcore_04.060_integrity_triggers_enforcement.md": {
-      "total_lines": 648,
+      "total_lines": 668,
       "sections": [
-        {"header":"SUBCORE 4-F: INTEGRITY TRIGGERS AND ENFORCEMENT","level":1,"line_start":2,"line_end":648,"anchor":"#subcore-4-f-integrity-triggers-and-enforcement"},
+        {"header":"SUBCORE 4-F: INTEGRITY TRIGGERS AND ENFORCEMENT","level":1,"line_start":2,"line_end":668,"anchor":"#subcore-4-f-integrity-triggers-and-enforcement"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":50,"anchor":null},
         {"header":"2. Why Integrity Rules Are the Same Everywhere","level":3,"line_start":51,"line_end":90,"anchor":null},
         {"header":"3. Integrity Trigger Categories","level":3,"line_start":91,"line_end":288,"anchor":"#3-integrity-trigger-categories"},
@@ -1286,21 +1286,24 @@
         {"header":"4.4 No Self-Judging, and Review","level":4,"line_start":366,"line_end":376,"anchor":"#44-no-self-judging-and-review"},
         {"header":"4.5 Before a Verified Finding","level":4,"line_start":377,"line_end":384,"anchor":"#45-before-a-verified-finding"},
         {"header":"4.6 After a Verified Finding","level":4,"line_start":385,"line_end":397,"anchor":"#46-after-a-verified-finding"},
-        {"header":"5. When a Trigger Becomes Misconduct","level":3,"line_start":398,"line_end":439,"anchor":"#5-when-a-trigger-becomes-misconduct"},
-        {"header":"6. Gifts, Apparent Conflicts, and Funding Integrity","level":3,"line_start":440,"line_end":540,"anchor":"#6-gifts-apparent-conflicts-and-funding-integrity"},
-        {"header":"6.1 Gift Register","level":4,"line_start":460,"line_end":474,"anchor":"#61-gift-register"},
-        {"header":"6.2 Gift Threshold","level":4,"line_start":475,"line_end":486,"anchor":"#62-gift-threshold"},
-        {"header":"6.3 What Is Not a Gift","level":4,"line_start":487,"line_end":499,"anchor":"#63-what-is-not-a-gift"},
-        {"header":"6.4 Apparent-Conflict Clearance","level":4,"line_start":500,"line_end":510,"anchor":"#64-apparent-conflict-clearance"},
-        {"header":"6.5 Funding-Change Log","level":4,"line_start":511,"line_end":518,"anchor":"#65-funding-change-log"},
-        {"header":"6.6 Filing with the Public Disclosure Office","level":4,"line_start":519,"line_end":529,"anchor":"#66-filing-with-the-public-disclosure-office"},
-        {"header":"6.7 When These Rules Are Violated","level":4,"line_start":530,"line_end":540,"anchor":"#67-when-these-rules-are-violated"},
-        {"header":"7. Recusal Failures and Review Routing","level":3,"line_start":541,"line_end":577,"anchor":"#7-recusal-failures-and-review-routing"},
-        {"header":"8. Disclosure Audits","level":3,"line_start":578,"line_end":648,"anchor":"#8-disclosure-audits"},
-        {"header":"8.1 How Audits Are Chosen","level":4,"line_start":598,"line_end":614,"anchor":"#81-how-audits-are-chosen"},
-        {"header":"8.2 What Is Checked","level":4,"line_start":615,"line_end":622,"anchor":"#82-what-is-checked"},
-        {"header":"8.3 Reconciliation Audits","level":4,"line_start":623,"line_end":634,"anchor":"#83-reconciliation-audits"},
-        {"header":"8.4 Who Does the Work, and What Follows","level":4,"line_start":635,"line_end":648,"anchor":"#84-who-does-the-work-and-what-follows"}
+        {"header":"5. When a Trigger Becomes Misconduct","level":3,"line_start":398,"line_end":459,"anchor":"#5-when-a-trigger-becomes-misconduct"},
+        {"header":"5.1 Referral","level":4,"line_start":418,"line_end":428,"anchor":"#51-referral"},
+        {"header":"5.2 Named Floors","level":4,"line_start":429,"line_end":440,"anchor":"#52-named-floors"},
+        {"header":"5.3 Map from Trigger Category to Misconduct Pattern","level":4,"line_start":441,"line_end":459,"anchor":"#53-map-from-trigger-category-to-misconduct-pattern"},
+        {"header":"6. Gifts, Apparent Conflicts, and Funding Integrity","level":3,"line_start":460,"line_end":560,"anchor":"#6-gifts-apparent-conflicts-and-funding-integrity"},
+        {"header":"6.1 Gift Register","level":4,"line_start":480,"line_end":494,"anchor":"#61-gift-register"},
+        {"header":"6.2 Gift Threshold","level":4,"line_start":495,"line_end":506,"anchor":"#62-gift-threshold"},
+        {"header":"6.3 What Is Not a Gift","level":4,"line_start":507,"line_end":519,"anchor":"#63-what-is-not-a-gift"},
+        {"header":"6.4 Apparent-Conflict Clearance","level":4,"line_start":520,"line_end":530,"anchor":"#64-apparent-conflict-clearance"},
+        {"header":"6.5 Funding-Change Log","level":4,"line_start":531,"line_end":538,"anchor":"#65-funding-change-log"},
+        {"header":"6.6 Filing with the Public Disclosure Office","level":4,"line_start":539,"line_end":549,"anchor":"#66-filing-with-the-public-disclosure-office"},
+        {"header":"6.7 When These Rules Are Violated","level":4,"line_start":550,"line_end":560,"anchor":"#67-when-these-rules-are-violated"},
+        {"header":"7. Recusal Failures and Review Routing","level":3,"line_start":561,"line_end":597,"anchor":"#7-recusal-failures-and-review-routing"},
+        {"header":"8. Disclosure Audits","level":3,"line_start":598,"line_end":668,"anchor":"#8-disclosure-audits"},
+        {"header":"8.1 How Audits Are Chosen","level":4,"line_start":618,"line_end":634,"anchor":"#81-how-audits-are-chosen"},
+        {"header":"8.2 What Is Checked","level":4,"line_start":635,"line_end":642,"anchor":"#82-what-is-checked"},
+        {"header":"8.3 Reconciliation Audits","level":4,"line_start":643,"line_end":654,"anchor":"#83-reconciliation-audits"},
+        {"header":"8.4 Who Does the Work, and What Follows","level":4,"line_start":655,"line_end":668,"anchor":"#84-who-does-the-work-and-what-follows"}
       ]
     },
     "subcore_04.070_adoption_transition_architecture.md": {

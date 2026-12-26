@@ -852,7 +852,7 @@ section-split-audit:
 	$(PYTHON) tools/section_split_audit.py --root .
 
 section-split-audit-list:
-	$(PYTHON) tools/section_split_audit.py --root . --list
+	$(PYTHON) tools/section_split_audit.py --root . --list $(if $(SECTION_SPLIT_FOCUS),--focus $(SECTION_SPLIT_FOCUS))
 
 section-split-audit-test:
 	$(PYTHON) tools/test_section_split_audit.py

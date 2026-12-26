@@ -3,12 +3,116 @@
   "note": "Shrink-only backlog (AUDIT-SCOPE-01). Fix a finding, then delete its entry. Do not add entries by hand.",
   "entries": [
     {
+      "key": "core_02.000_values_principles.md::f158345fd240",
+      "snippet": "§4.1 Engaging Risk: 5 groups, 1 run-in"
+    },
+    {
       "key": "core_02.010_values_principles_continuity_aim.md::6a16fc1867b2",
       "snippet": "§8 Continuity Aim: Introduction: 3 groups"
     },
     {
-      "key": "core_19.000_enforcement.md::2221c0010dbb",
-      "snippet": "§9 Statistical Process Control in Enforcement: 2 groups"
+      "key": "core_02.010_values_principles_continuity_aim.md::ed8b237eb56e",
+      "snippet": "§11.4 Resource and Dependency Concentration (Adopter-Tunable): 3 groups"
+    },
+    {
+      "key": "core_02.040_stewardship_capacity_principles.md::02a17c5a67b4",
+      "snippet": "§15.2 Institutional Development: 3 groups, 1 run-in"
+    },
+    {
+      "key": "core_02.040_stewardship_capacity_principles.md::12e74ba3fb78",
+      "snippet": "§16.3 Logging the Role, Not the Steward: 4 groups, 1 run-in"
+    },
+    {
+      "key": "core_02.040_stewardship_capacity_principles.md::581a16d0b05c",
+      "snippet": "§16.4 Aligned Self-Organization: 7 groups"
+    },
+    {
+      "key": "core_02.040_stewardship_capacity_principles.md::83695508b3de",
+      "snippet": "§15.7 Missed Windows Escalate: 4 groups, 2 run-in"
+    },
+    {
+      "key": "core_02.040_stewardship_capacity_principles.md::8ce752234f3b",
+      "snippet": "§15.8 Emergency Reserve Roster: 4 groups, 1 run-in"
+    },
+    {
+      "key": "core_02.040_stewardship_capacity_principles.md::b59ad8f9e6a3",
+      "snippet": "§15.6 Default Window: 3 groups"
+    },
+    {
+      "key": "core_02.040_stewardship_capacity_principles.md::c808dcfa9ac7",
+      "snippet": "§15.4 Document at Action: 4 groups"
+    },
+    {
+      "key": "core_02.050_governance_incentive_application.md::9989b14d9cfa",
+      "snippet": "§17.8 One Public Primary Role: 4 groups, 2 run-in"
+    },
+    {
+      "key": "core_02.050_governance_incentive_application.md::9cdb58788191",
+      "snippet": "§17.9 Private Primary Roles: 6 groups, 4 run-in"
+    },
+    {
+      "key": "core_05.000_charters.md::cd3f593fa08e",
+      "snippet": "§9.3 Regular Review: 3 groups"
+    },
+    {
+      "key": "core_06.000_functional_independence_separation_of_duties.md::27c8e2fd4408",
+      "snippet": "§7.3 Seats Held in Common: 3 groups"
+    },
+    {
+      "key": "core_07.000_independent_bodies.md::0223525dd589",
+      "snippet": "§3.3 Appointment by Sortition: 3 groups"
+    },
+    {
+      "key": "core_07.000_independent_bodies.md::1114587f6bee",
+      "snippet": "§7.3 The Offices: 6 groups"
+    },
+    {
+      "key": "core_07.000_independent_bodies.md::24d9d33f4997",
+      "snippet": "§4.2 The Reserve: 4 groups"
+    },
+    {
+      "key": "core_07.000_independent_bodies.md::63e478fe0203",
+      "snippet": "§5.1 Capacity Figures and Thresholds: 3 groups"
+    },
+    {
+      "key": "core_11.000_contribution_consequences.md::0840ff0e949b",
+      "snippet": "§3.2 Competency Bars and Clearances: 3 groups"
+    },
+    {
+      "key": "core_13.000_final_effect_restoration_enforcement.md::0c0f8a41e491",
+      "snippet": "§3.3 Public Notice of Violation Findings: 3 groups"
+    },
+    {
+      "key": "core_13.000_final_effect_restoration_enforcement.md::637c82c971eb",
+      "snippet": "§3.4 Gatekeeper Checks Across Adopters and Levels of Trust: 3 groups"
+    },
+    {
+      "key": "core_13.000_final_effect_restoration_enforcement.md::b228c89439e6",
+      "snippet": "§4.1 Reassessment and Restoration Outcomes: 3 groups"
+    },
+    {
+      "key": "core_13.000_final_effect_restoration_enforcement.md::e2a2f0676be5",
+      "snippet": "§3.1 Anti-Aggregation of Gated-Pathway Effects: 3 groups"
+    },
+    {
+      "key": "core_17.000_forum_families_escalation_timeliness_support.md::ae4994310cca",
+      "snippet": "§7.3 Starting and Ending a Capacity Emergency: 3 groups"
+    },
+    {
+      "key": "core_18.000_assemblies.md::1af83f76543e",
+      "snippet": "§8.6 Unlocking Reserve Funding: 3 groups"
+    },
+    {
+      "key": "core_18.000_assemblies.md::34182b596ee7",
+      "snippet": "§8.5 Emergency Production Orders: 4 groups"
+    },
+    {
+      "key": "core_18.000_assemblies.md::9d458ca97d63",
+      "snippet": "§12 Statistical Process Control in Assemblies: 3 groups, 3 run-in"
+    },
+    {
+      "key": "core_19.000_enforcement.md::99051efa302c",
+      "snippet": "§9 Statistical Process Control in Enforcement: 4 groups, 2 run-in"
     },
     {
       "key": "core_19.000_enforcement.md::f0311beb05ef",
@@ -19,20 +123,40 @@
       "snippet": "§8 Routing to Special Enforcement: 3 groups"
     },
     {
-      "key": "core_20.000_governance.md::032c0fd2c1fa",
-      "snippet": "§8 Continuity of Public Functions and Handover: 5 groups"
+      "key": "core_20.000_governance.md::c803a382b348",
+      "snippet": "§8 Continuity of Public Functions and Handover: 8 groups, 3 run-in"
     },
     {
-      "key": "subcore_02.010_process_monitoring_statistical_process_control.md::ddc23549dedb",
-      "snippet": "§7 Comparable Measures and Guardrails: 3 groups"
+      "key": "subcore_02.010_process_monitoring_statistical_process_control.md::56f97705cb85",
+      "snippet": "§3.3 Environmental Stress: 3 groups"
     },
     {
-      "key": "subcore_02.010_process_monitoring_statistical_process_control.md::f6cdf776bf6c",
-      "snippet": "§5 What Each Class Requires: 5 groups"
+      "key": "subcore_02.010_process_monitoring_statistical_process_control.md::cbf62ffa5923",
+      "snippet": "§6 Reading the Measures: 2 groups, 2 run-in"
     },
     {
-      "key": "subcore_02.020_root_cause_analysis_and_corrective_action.md::b73bf39003b7",
-      "snippet": "§4 Mandatory and Discretionary Triggers: 2 groups"
+      "key": "subcore_02.010_process_monitoring_statistical_process_control.md::d39faa618550",
+      "snippet": "§7 Comparable Measures and Guardrails: 5 groups, 2 run-in"
+    },
+    {
+      "key": "subcore_02.010_process_monitoring_statistical_process_control.md::e8b826aff470",
+      "snippet": "§5 What Each Class Requires: 9 groups, 4 run-in"
+    },
+    {
+      "key": "subcore_02.020_root_cause_analysis_and_corrective_action.md::28e5e7f1a9b0",
+      "snippet": "§6 Investigation and Causal Analysis: 2 groups, 1 run-in"
+    },
+    {
+      "key": "subcore_02.020_root_cause_analysis_and_corrective_action.md::7b0f075bad3a",
+      "snippet": "§7 Independence and Conflicts of Interest: 6 groups, 6 run-in"
+    },
+    {
+      "key": "subcore_02.020_root_cause_analysis_and_corrective_action.md::c5dbc7254c05",
+      "snippet": "§4 Mandatory and Discretionary Triggers: 3 groups, 1 run-in"
+    },
+    {
+      "key": "subcore_02.020_root_cause_analysis_and_corrective_action.md::d1a6d2d84870",
+      "snippet": "§8 Corrective and Preventive Action: 4 groups, 3 run-in"
     },
     {
       "key": "subcore_03.030_burden_traceability_verification.md::10e2adc02868",
@@ -59,20 +183,44 @@
       "snippet": "§4 Cross-Domain Governance Principles: 4 groups"
     },
     {
-      "key": "subcore_04.020_data_governance_and_control.md::707ce97c4ea2",
-      "snippet": "§6 Type O Baseline for Class A/B/C Systems and Institutions: 4 groups"
+      "key": "subcore_04.020_data_governance_and_control.md::4c186db887fe",
+      "snippet": "§7 Sentients' Control over Their Own Data: 9 groups, 3 run-in"
     },
     {
-      "key": "subcore_04.020_data_governance_and_control.md::cbf79f31feb3",
-      "snippet": "§7 Sentients' Control over Their Own Data: 6 groups"
+      "key": "subcore_04.020_data_governance_and_control.md::707ce97c4ea2",
+      "snippet": "§6 Type O Baseline for Class A/B/C Systems and Institutions: 4 groups"
     },
     {
       "key": "subcore_04.020_data_governance_and_control.md::fe94877fec50",
       "snippet": "§5 Data Separation and Attribution: 3 groups"
     },
     {
-      "key": "subcore_04.060_integrity_triggers_enforcement.md::a5e663b8a6bf",
-      "snippet": "§5 When a Trigger Becomes Misconduct: 2 groups"
+      "key": "subcore_04.040_data_types_restricted_and_non_accessible.md::87ebd69056c8",
+      "snippet": "§4.1 Type H Access and Handling Duties: 3 groups"
+    },
+    {
+      "key": "subcore_04.050_data_types_creative_works_and_grants.md::188102d82331",
+      "snippet": "§3.1 Type Y Access and Handling Duties: 5 groups"
+    },
+    {
+      "key": "subcore_04.050_data_types_creative_works_and_grants.md::239e3615860e",
+      "snippet": "§8.1 What Can Be Granted: 3 groups"
+    },
+    {
+      "key": "subcore_04.050_data_types_creative_works_and_grants.md::50953141afd7",
+      "snippet": "§6.1 Type U Access and Handling Duties: 4 groups"
+    },
+    {
+      "key": "subcore_04.050_data_types_creative_works_and_grants.md::5b5d8195586a",
+      "snippet": "§7.1 Type T Access and Handling Duties: 3 groups"
+    },
+    {
+      "key": "subcore_04.050_data_types_creative_works_and_grants.md::beee083454cf",
+      "snippet": "§8.3 Reserved Rights: 3 groups"
+    },
+    {
+      "key": "subcore_04.070_adoption_transition_architecture.md::41a865c7d418",
+      "snippet": "§11.3 Enforcement-Readiness Declarations: 3 groups"
     },
     {
       "key": "subcore_04.070_adoption_transition_architecture.md::61f50a6cf2a2",
@@ -87,28 +235,116 @@
       "snippet": "§7 Push 4: Transition Legacy Institutions and Systems: 2 groups"
     },
     {
+      "key": "subcore_06.010_constitutional_lanes.md::f26a28f4096c",
+      "snippet": "§8.1 Non-Forum Investigative, Security-Support, and Enforcement Roles: 6 groups"
+    },
+    {
+      "key": "subcore_07.010_electoral_office.md::cbcab577c6fb",
+      "snippet": "§11.2 Security Incidents That Could Compromise the Vote: 5 groups, 3 run-in"
+    },
+    {
+      "key": "subcore_07.020_public_policy_office.md::1a239341ae54",
+      "snippet": "§13 Statistical Process Control: 4 groups, 4 run-in"
+    },
+    {
+      "key": "subcore_07.020_public_policy_office.md::2fca763d60b2",
+      "snippet": "§4.5 Constitutional Alignment Screen: 4 groups"
+    },
+    {
+      "key": "subcore_07.020_public_policy_office.md::462eb4f12eb3",
+      "snippet": "§4.7 Similar Proposals: 3 groups"
+    },
+    {
+      "key": "subcore_07.020_public_policy_office.md::a6307ee83ac2",
+      "snippet": "§4.4 Evaluation at Cost: 4 groups"
+    },
+    {
+      "key": "subcore_07.030_public_stewardship_office.md::323c613d162d",
+      "snippet": "§7.3 The Yearly Planning Cycle: 3 groups"
+    },
+    {
+      "key": "subcore_07.030_public_stewardship_office.md::3a22c86e9c32",
+      "snippet": "§10.5 Review of Results: 3 groups"
+    },
+    {
+      "key": "subcore_07.030_public_stewardship_office.md::3bdd3a82d4cb",
+      "snippet": "§6.3 Recession Test: 3 groups"
+    },
+    {
+      "key": "subcore_07.030_public_stewardship_office.md::53f32d1127d7",
+      "snippet": "§16 Statistical Process Control: 3 groups, 3 run-in"
+    },
+    {
+      "key": "subcore_07.030_public_stewardship_office.md::7ba60d82704e",
+      "snippet": "§4.3 What the Outlook Covers: 3 groups"
+    },
+    {
+      "key": "subcore_07.030_public_stewardship_office.md::c2aa5740d28e",
+      "snippet": "§9.2 Improvement Incentives: 3 groups"
+    },
+    {
       "key": "subcore_07.030_public_stewardship_office.md::d058333352fa",
       "snippet": "§13 Coordination Without Command: 2 groups"
+    },
+    {
+      "key": "subcore_07.030_public_stewardship_office.md::d0e7df913939",
+      "snippet": "§9.4 Fair Awards and Accountability: 4 groups"
+    },
+    {
+      "key": "subcore_07.040_public_information_office.md::6982e8b46783",
+      "snippet": "§9 Statistical Process Control: 4 groups, 4 run-in"
+    },
+    {
+      "key": "subcore_07.050_public_risk_office.md::5fe750a8c252",
+      "snippet": "§9 Statistical Process Control: 3 groups, 3 run-in"
+    },
+    {
+      "key": "subcore_07.050_public_risk_office.md::dfb623b83fba",
+      "snippet": "§4.5 Environmental Stress: 3 groups"
     },
     {
       "key": "subcore_07.050_public_risk_office.md::ffb341367a0e",
       "snippet": "§2 Why the Public Risk Office Exists: 2 groups"
     },
     {
-      "key": "subcore_07.060_public_safety_office.md::656649affb34",
-      "snippet": "§6 Protecting and Sharing Safety Data: 2 groups"
+      "key": "subcore_07.060_public_safety_office.md::52a589f55985",
+      "snippet": "§4 Collecting Safety Data: 4 groups, 2 run-in"
     },
     {
-      "key": "subcore_07.060_public_safety_office.md::6f48717528e1",
-      "snippet": "§4 Collecting Safety Data: 2 groups"
+      "key": "subcore_07.060_public_safety_office.md::656649affb34",
+      "snippet": "§6 Protecting and Sharing Safety Data: 2 groups"
     },
     {
       "key": "subcore_07.060_public_safety_office.md::7a385f5098f4",
       "snippet": "§2 Why the Public Safety Office Exists: 2 groups"
     },
     {
-      "key": "subcore_07.080_public_tax_office.md::165ebbeb7d15",
-      "snippet": "§2 Why the Public Tax Office Exists: 3 groups"
+      "key": "subcore_07.060_public_safety_office.md::df36836cf4d2",
+      "snippet": "§10 Statistical Process Control: 4 groups, 4 run-in"
+    },
+    {
+      "key": "subcore_07.070_public_audit_office.md::2f4b41c688a9",
+      "snippet": "§2 Why the Public Audit Office Exists: 2 groups, 1 run-in"
+    },
+    {
+      "key": "subcore_07.070_public_audit_office.md::b531e6c96c64",
+      "snippet": "§4.1 Figures It Verifies: 4 groups"
+    },
+    {
+      "key": "subcore_07.070_public_audit_office.md::df36836cf4d2",
+      "snippet": "§10 Statistical Process Control: 4 groups, 4 run-in"
+    },
+    {
+      "key": "subcore_07.080_public_tax_office.md::129226bfa435",
+      "snippet": "§7.4 The Standby Tax Schedule: 3 groups"
+    },
+    {
+      "key": "subcore_07.080_public_tax_office.md::45bb6eab4dcf",
+      "snippet": "§11 Statistical Process Control: 4 groups, 4 run-in"
+    },
+    {
+      "key": "subcore_07.080_public_tax_office.md::5be75e1baada",
+      "snippet": "§2 Why the Public Tax Office Exists: 4 groups, 1 run-in"
     },
     {
       "key": "subcore_07.080_public_tax_office.md::69380d706f70",
@@ -119,12 +355,28 @@
       "snippet": "§8 Privacy and What It Keeps: 3 groups"
     },
     {
+      "key": "subcore_07.090_public_disclosure_office.md::673761aa626e",
+      "snippet": "§4 What It Collects: 9 groups, 9 run-in"
+    },
+    {
+      "key": "subcore_07.090_public_disclosure_office.md::78eceff679ab",
+      "snippet": "§11 Statistical Process Control: 3 groups, 3 run-in"
+    },
+    {
+      "key": "subcore_07.090_public_disclosure_office.md::9742c6daa94d",
+      "snippet": "§6 Reconciliation and Pattern Flags: 5 groups, 5 run-in"
+    },
+    {
       "key": "subcore_07.090_public_disclosure_office.md::d1960138d061",
       "snippet": "§5 The Influence Register: 2 groups"
     },
     {
       "key": "subcore_07.090_public_disclosure_office.md::ea461ddeeea6",
       "snippet": "§2 Why the Public Disclosure Office Exists: 3 groups"
+    },
+    {
+      "key": "subcore_07.100_public_research_evaluation_office.md::5fe750a8c252",
+      "snippet": "§9 Statistical Process Control: 3 groups, 3 run-in"
     },
     {
       "key": "subcore_07.100_public_research_evaluation_office.md::c8705381cf76",
@@ -139,6 +391,10 @@
       "snippet": "§5 Functional Works Examination, Prior Art, and Disclosure Registry: 2 groups"
     },
     {
+      "key": "subcore_07.110_public_creation_and_invention_office.md::5fe750a8c252",
+      "snippet": "§9 Statistical Process Control: 3 groups, 3 run-in"
+    },
+    {
       "key": "subcore_07.120_public_remedy_and_restoration_office.md::626e0db6e792",
       "snippet": "§4 Post-Order Remedy Execution and Restitution Administration: 2 groups"
     },
@@ -147,16 +403,156 @@
       "snippet": "§5 Restoration, Reassessment Intake, and Staged Re-Entry Administration: 2 groups"
     },
     {
+      "key": "subcore_07.120_public_remedy_and_restoration_office.md::6982e8b46783",
+      "snippet": "§9 Statistical Process Control: 4 groups, 4 run-in"
+    },
+    {
       "key": "subcore_07.120_public_remedy_and_restoration_office.md::6e0522b8b870",
       "snippet": "§6 Remedy-Parity Reporting, Backlog Tracking, and Anti-Monopoly Coordination: 2 groups"
+    },
+    {
+      "key": "subcore_07.130_public_backup_office.md::6982e8b46783",
+      "snippet": "§9 Statistical Process Control: 4 groups, 4 run-in"
+    },
+    {
+      "key": "subcore_07.130_public_backup_office.md::d8c30c9b9239",
+      "snippet": "§4 General Reserve Capacity: 3 groups, 2 run-in"
+    },
+    {
+      "key": "subcore_07.140_public_compensation_office.md::6982e8b46783",
+      "snippet": "§9 Statistical Process Control: 4 groups, 4 run-in"
+    },
+    {
+      "key": "subcore_07.150_public_consular_and_treaty_office.md::5fe750a8c252",
+      "snippet": "§9 Statistical Process Control: 3 groups, 3 run-in"
+    },
+    {
+      "key": "subcore_07.160_public_infrastructure_office.md::40ea643b31d4",
+      "snippet": "§9 Statistical Process Control: 5 groups, 5 run-in"
+    },
+    {
+      "key": "subcore_07.170_public_ecology_office.md::5fe750a8c252",
+      "snippet": "§9 Statistical Process Control: 3 groups, 3 run-in"
+    },
+    {
+      "key": "subcore_07.180_public_contracting_office.md::5fe750a8c252",
+      "snippet": "§9 Statistical Process Control: 3 groups, 3 run-in"
+    },
+    {
+      "key": "subcore_07.190_public_standards_office.md::5fe750a8c252",
+      "snippet": "§9 Statistical Process Control: 3 groups, 3 run-in"
     },
     {
       "key": "subcore_07.200_public_root_cause_evaluation_office.md::1e0f4a5ef1bc",
       "snippet": "§4 The Evaluator Roster: 4 groups"
     },
     {
+      "key": "subcore_07.200_public_root_cause_evaluation_office.md::5fe750a8c252",
+      "snippet": "§9 Statistical Process Control: 3 groups, 3 run-in"
+    },
+    {
+      "key": "subcore_07.210_public_reserve_office.md::5fe750a8c252",
+      "snippet": "§9 Statistical Process Control: 3 groups, 3 run-in"
+    },
+    {
+      "key": "subcore_07.220_public_education_office.md::5fe750a8c252",
+      "snippet": "§9 Statistical Process Control: 3 groups, 3 run-in"
+    },
+    {
+      "key": "subcore_07.230_exceptional_powers_review_office.md::5fe750a8c252",
+      "snippet": "§9 Statistical Process Control: 3 groups, 3 run-in"
+    },
+    {
+      "key": "subcore_07.240_public_intelligence_office.md::5fe750a8c252",
+      "snippet": "§9 Statistical Process Control: 3 groups, 3 run-in"
+    },
+    {
+      "key": "subcore_07.250_public_health_office.md::414b0e2a9bd0",
+      "snippet": "§8.3 Community Programs: 3 groups"
+    },
+    {
+      "key": "subcore_07.250_public_health_office.md::5fa01efc036a",
+      "snippet": "§12 Statistical Process Control: 3 groups, 3 run-in"
+    },
+    {
+      "key": "subcore_07.250_public_health_office.md::7f1590d8cb4a",
+      "snippet": "§8.4 Mental Health: 3 groups"
+    },
+    {
+      "key": "subcore_08.010_system_classification.md::8bd05e489e8f",
+      "snippet": "§8.1 When to Reassess a System's Class: 3 groups"
+    },
+    {
+      "key": "subcore_08.010_system_classification.md::db6680d2c4e4",
+      "snippet": "§5.5 Class P: Personal, Private-Use, Isolated, and Experimental Systems: 4 groups, 1 run-in"
+    },
+    {
+      "key": "subcore_08.010_system_classification.md::e6ac0c19ebf8",
+      "snippet": "§5.2 Class B: Critical, High-Dependency, Systemically Significant Systems: 3 groups"
+    },
+    {
+      "key": "subcore_08.010_system_classification.md::f8661fd3020c",
+      "snippet": "§5.4 Class L: Local, Limited-Impact, and Non-Critical Systems: 5 groups, 1 run-in"
+    },
+    {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::1668dea293a8",
+      "snippet": "§5.1 Privacy (Informational) Joint Invocation: 4 groups"
+    },
+    {
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::daf6f6700d4b",
+      "snippet": "§4.5 Duties for the System's Class: 6 groups"
+    },
+    {
       "key": "subcore_08.030_certification_seats_forum_roles_sequence.md::85606ac01ee8",
       "snippet": "§3 Four Seats in a Certification: 4 groups"
+    },
+    {
+      "key": "subcore_08.030_certification_seats_forum_roles_sequence.md::95c460aa5295",
+      "snippet": "§4.1 Technical Forums: 3 groups"
+    },
+    {
+      "key": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md::6ed2e71bd887",
+      "snippet": "§4.5 Effects of Denial and Revocation: 3 groups"
+    },
+    {
+      "key": "subcore_08.050_system_certification_record_contents.md::266062c8136a",
+      "snippet": "§3.3 System Data Types Record: 3 groups"
+    },
+    {
+      "key": "subcore_08.050_system_certification_record_contents.md::5bc4bb82e539",
+      "snippet": "§3.4 Rights-Floor and Domain Findings: 3 groups"
+    },
+    {
+      "key": "subcore_08.050_system_certification_record_contents.md::e8a742a233f7",
+      "snippet": "§3.9 Operating Plan: 3 groups"
+    },
+    {
+      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::04a6207c612a",
+      "snippet": "§6.1 What a System Certification Record Can Pass on to Standing: 3 groups"
+    },
+    {
+      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::0f2d01f53302",
+      "snippet": "§3.2 Transparency and Auditability of the System Certification Record: 3 groups"
+    },
+    {
+      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::11025814769d",
+      "snippet": "§4.2 Reopening Triggers: 3 groups"
+    },
+    {
+      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::3e4c4a1fb6be",
+      "snippet": "§6.5 Violation Standing Record: 3 groups"
+    },
+    {
+      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::a94b0d77a540",
+      "snippet": "§5.1 When the Path Opens: 3 groups"
+    },
+    {
+      "key": "subcore_08.070_duties_by_system_class.md::b6b1b83dcae2",
+      "snippet": "§9.1 Failure and Resilience: 3 groups"
+    },
+    {
+      "key": "subcore_09.010_institution_class_evaluation_items.md::18f6078af63a",
+      "snippet": "§9.2 Entries to Publish: 4 groups"
     },
     {
       "key": "subcore_09.010_institution_class_evaluation_items.md::b1ba309caf72",
@@ -167,32 +563,160 @@
       "snippet": "§5 Rights-Floor and Domain Triggers: 4 groups"
     },
     {
+      "key": "subcore_09.020_institutional_alignment_certification_evaluation.md::e28c5e7542c0",
+      "snippet": "§2.2 No Permission and No Gate on Forming or Running: 3 groups"
+    },
+    {
       "key": "subcore_09.030_institutional_certification_seats_sequence_readiness.md::1970d3d9b1a8",
       "snippet": "§4 Forum Roles and Sequence: 5 groups"
+    },
+    {
+      "key": "subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md::1631ae8b6214",
+      "snippet": "§3.2 Forum Roles and Sequence: 3 groups"
+    },
+    {
+      "key": "subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md::fa98010e6193",
+      "snippet": "§4.4 Denial and Revocation for an Institution: 3 groups"
+    },
+    {
+      "key": "subcore_09.050_new_material_authority_system_reopening.md::1533959661fe",
+      "snippet": "§3.5 Readiness Before an Institution Begins Operations: 16 groups, 1 run-in"
     },
     {
       "key": "subcore_09.050_new_material_authority_system_reopening.md::5fae9977278d",
       "snippet": "§4 Reopening the Institution's Systems: 3 groups"
     },
     {
+      "key": "subcore_09.050_new_material_authority_system_reopening.md::623a288825c0",
+      "snippet": "§3.2 Recertification for New Material Authority: 6 groups"
+    },
+    {
+      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::3e4c4a1fb6be",
+      "snippet": "§6.5 Violation Standing Record: 3 groups"
+    },
+    {
+      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::c3571fe39aa4",
+      "snippet": "§3.1 Minimum Record Contents: 4 groups"
+    },
+    {
       "key": "subcore_10.010_standing_record_event_types_fields_custody.md::c6126d8a33b9",
       "snippet": "§6 Informal and Small-Scope Records: 4 groups"
+    },
+    {
+      "key": "subcore_10.010_standing_record_event_types_fields_custody.md::e6b4fdccbaeb",
+      "snippet": "§4.1 Fields Every Standing Record Must Carry: 4 groups"
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::15406c598907",
+      "snippet": "§9.3 Backup Record Authority: 7 groups, 1 run-in"
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::37c067889795",
+      "snippet": "§4.4 Linked Standing Records and No-Offset Bridge: 4 groups, 2 run-in"
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::3a13c774e96f",
+      "snippet": "§8.3 Challenge Received on the Standing Record: 3 groups"
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::723a2173109e",
+      "snippet": "§7.9 Informal and Small-Scope Records: 3 groups"
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::830f5aecbc13",
+      "snippet": "§6.3 Collective and Actor-Specific Records: 3 groups"
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::93f68afbcb39",
+      "snippet": "§4.2 Silence Is the Default: 3 groups"
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::a1a5ae350c0b",
+      "snippet": "§9.1 Institutional and Local Registrars: 5 groups, 1 run-in"
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::b2b43931b75a",
+      "snippet": "§9.4 Backup Record Custodian: 7 groups, 1 run-in"
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::b418fdebd09d",
+      "snippet": "§9.2 Integrity Registrar: 6 groups, 2 run-in"
     },
     {
       "key": "subcore_10.040_standing_measurement.md::010c982509c9",
       "snippet": "§8 Unified Proportional LEQU Scale — Contribution and Violation Axes: 2 groups"
     },
     {
+      "key": "subcore_10.040_standing_measurement.md::160fe1ff6eda",
+      "snippet": "§6.2 Shared Impact-Scaling Rules: 6 groups"
+    },
+    {
       "key": "subcore_10.050_integration_record_processing_order.md::a579d6c113c2",
       "snippet": "§5 Processing Order: 4 groups"
+    },
+    {
+      "key": "subcore_11.010_recency_competency_clearance.md::0bd02bfed121",
+      "snippet": "§4.2 Guarding against Gatekeeping: 3 groups"
+    },
+    {
+      "key": "subcore_11.010_recency_competency_clearance.md::10e4cd02c34b",
+      "snippet": "§4.6 Practice License, Practice Clearance, and Joint Professional Practice: 6 groups"
+    },
+    {
+      "key": "subcore_11.010_recency_competency_clearance.md::1c6e979830b0",
+      "snippet": "§4.5 Practice Licenses and Practice Clearances: 9 groups, 1 run-in"
     },
     {
       "key": "subcore_11.010_recency_competency_clearance.md::adbc48af8504",
       "snippet": "§3 Currentness Calculation: 2 groups"
     },
     {
-      "key": "subcore_12.030_consequence_orders_dissolution.md::0c0197074523",
-      "snippet": "§7 Contraction Order: 3 groups"
+      "key": "subcore_12.010_special_locks.md::2eaf80dc6f1f",
+      "snippet": "§3.7 Care and Stewardship Lock: 8 groups, 1 run-in"
+    },
+    {
+      "key": "subcore_12.010_special_locks.md::5318405ff194",
+      "snippet": "§3.8 Financial Authority Standing Lock: 12 groups, 1 run-in"
+    },
+    {
+      "key": "subcore_12.010_special_locks.md::5dde7c4d345f",
+      "snippet": "§3.2 Stakeholder-Participation Standing Lock: 7 groups, 1 run-in"
+    },
+    {
+      "key": "subcore_12.010_special_locks.md::763c03f8f99c",
+      "snippet": "§3.5 Anti-Constitutional Trust Lock: 7 groups, 1 run-in"
+    },
+    {
+      "key": "subcore_12.010_special_locks.md::80df59448489",
+      "snippet": "§3.3 Institutional Authority Standing Lock: 13 groups, 1 run-in"
+    },
+    {
+      "key": "subcore_12.010_special_locks.md::84cbbe21381e",
+      "snippet": "§3.10 Creation Lock: 5 groups"
+    },
+    {
+      "key": "subcore_12.010_special_locks.md::84d8d5853237",
+      "snippet": "§3.6 Dissolution Reformation Lock: 11 groups, 1 run-in"
+    },
+    {
+      "key": "subcore_12.010_special_locks.md::ab7e56f47d77",
+      "snippet": "§3.1 Forum-Service Standing Lock: 6 groups, 1 run-in"
+    },
+    {
+      "key": "subcore_12.010_special_locks.md::e09b2452ef5c",
+      "snippet": "§3.9 Risk Authority Standing Lock: 13 groups, 2 run-in"
+    },
+    {
+      "key": "subcore_12.010_special_locks.md::f2bb15dc96c8",
+      "snippet": "§3.4 Perjury Standing Lock: 9 groups, 1 run-in"
+    },
+    {
+      "key": "subcore_12.030_consequence_orders_dissolution.md::3727a1287037",
+      "snippet": "§7 Contraction Order: 5 groups, 2 run-in"
+    },
+    {
+      "key": "subcore_12.030_consequence_orders_dissolution.md::76fb3d9d6411",
+      "snippet": "§9 Dissolution: 5 groups, 5 run-in"
     },
     {
       "key": "subcore_12.030_consequence_orders_dissolution.md::892674dd7063",
@@ -207,24 +731,60 @@
       "snippet": "§3 Gatekeeper Checks Across Adopters: 7 groups"
     },
     {
+      "key": "subcore_14.010_misconduct_pattern_applications.md::7208df8fae4f",
+      "snippet": "§8 Obstruction of Accountability: Criteria Interaction: 5 groups, 1 run-in"
+    },
+    {
+      "key": "subcore_14.010_misconduct_pattern_applications.md::7600ad9dc082",
+      "snippet": "§5.1 Bribery and Improper Benefit Exchange: 16 groups"
+    },
+    {
+      "key": "subcore_14.010_misconduct_pattern_applications.md::afb8eb991bda",
+      "snippet": "§7.2 Infrastructure Denial, Destruction, or Dependency Cutoff Conduct: 38 groups"
+    },
+    {
       "key": "subcore_14.010_misconduct_pattern_applications.md::b86ab1f62992",
       "snippet": "§3 Pattern Applications and Criteria Routing — Participation and Accountability-Pathway Integrity: 5 groups"
     },
     {
-      "key": "subcore_14.010_misconduct_pattern_applications.md::ca39ef6620a4",
-      "snippet": "§8 Obstruction of Accountability: Criteria Interaction: 4 groups"
+      "key": "subcore_14.010_misconduct_pattern_applications.md::cda64981a262",
+      "snippet": "§4.3 Info-Sphere Zone Flooding: 9 groups"
     },
     {
-      "key": "subcore_16.020_forum_case_seats_contest_routing.md::2a18bed7d44f",
-      "snippet": "§7 Adoption Transition Record Contests: 5 groups"
+      "key": "subcore_16.020_forum_case_seats_contest_routing.md::4ccd96235cea",
+      "snippet": "§7 Adoption Transition Record Contests: 6 groups, 1 run-in"
     },
     {
       "key": "subcore_16.020_forum_case_seats_contest_routing.md::b66552b4130d",
       "snippet": "§6 Standing-Record Contests: 2 groups"
     },
     {
+      "key": "subcore_17.020_stage_targets_outer_bounds.md::1f88d763b6a9",
+      "snippet": "§5 Statistical Process Control in Forums: 4 groups, 4 run-in"
+    },
+    {
+      "key": "subcore_18.010_taxation.md::08115186b061",
+      "snippet": "§4.5 The Profits Tax Floor: 4 groups"
+    },
+    {
       "key": "subcore_18.010_taxation.md::08d52a005626",
       "snippet": "§10 Outcome Review Measures: 4 groups"
+    },
+    {
+      "key": "subcore_18.010_taxation.md::1ff22d2e75ce",
+      "snippet": "§7.3 Fair and Even Enforcement: 3 groups"
+    },
+    {
+      "key": "subcore_18.010_taxation.md::2cd5e644fb0d",
+      "snippet": "§4.7 Environmental Permit Markets: 5 groups"
+    },
+    {
+      "key": "subcore_18.010_taxation.md::37bb3d62cbec",
+      "snippet": "§4.6 Tax Incentives: 4 groups"
+    },
+    {
+      "key": "subcore_18.010_taxation.md::60dbb343602b",
+      "snippet": "§5.2 Allowed Only with Reasons and Review: 3 groups"
     },
     {
       "key": "subcore_18.010_taxation.md::88953ca89cba",
@@ -235,6 +795,14 @@
       "snippet": "§8 Making and Changing Tax Rules: 3 groups"
     },
     {
+      "key": "subcore_18.010_taxation.md::dff59f16d0b4",
+      "snippet": "§5.1 Never Allowed: 3 groups"
+    },
+    {
+      "key": "subcore_18.010_taxation.md::e7c37d46b1b7",
+      "snippet": "§4.2 Preferred Designs: 4 groups"
+    },
+    {
       "key": "subcore_18.010_taxation.md::f3fc4a71dec9",
       "snippet": "§6 Ease of Use: 3 groups"
     },
@@ -243,12 +811,36 @@
       "snippet": "§9 Taxpayer Rights: 4 groups"
     },
     {
+      "key": "subcore_18.010_taxation.md::f973b301a967",
+      "snippet": "§4.1 Revenue Priorities: 5 groups"
+    },
+    {
       "key": "subcore_19.010_special_enforcement.md::598e2ffbc8e1",
       "snippet": "§4 Money, Assets, and Seizure: 3 groups"
     },
     {
+      "key": "subcore_19.040_violence_risk_and_survivor_safeguards.md::9768598026a6",
+      "snippet": "§6 Statistical Process Control in Protection Services: 2 groups, 2 run-in"
+    },
+    {
+      "key": "subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md::1b111b006c5d",
+      "snippet": "§12 Statistical Process Control for Safe Contact and Data Protection: 2 groups, 2 run-in"
+    },
+    {
+      "key": "subcore_19.060_exceptional_powers_oversight.md::40d9a1cfb638",
+      "snippet": "§12.1 The List: 4 groups"
+    },
+    {
+      "key": "subcore_20.030_voting_entitlement.md::2cef3dde4a82",
+      "snippet": "§7.2 Second Vote after Fast Growth (Adopter-Tunable): 3 groups"
+    },
+    {
       "key": "subcore_20.030_voting_entitlement.md::d72252170ade",
       "snippet": "§8 Durable Political-Voice Floor and Restoration: 3 groups"
+    },
+    {
+      "key": "subcore_20.040_sortition_integrity.md::1d82e6f2544c",
+      "snippet": "§4 Published Integrity Rules: 5 groups, 1 run-in"
     },
     {
       "key": "subcore_20.040_sortition_integrity.md::57ea471985b9",
@@ -263,10 +855,6 @@
       "snippet": "§6 Lot Drawn from an Elected Pool: 2 groups"
     },
     {
-      "key": "subcore_20.040_sortition_integrity.md::e73fd8a78f69",
-      "snippet": "§4 Published Integrity Rules: 4 groups"
-    },
-    {
       "key": "subcore_20.050_role_holders_interpretive_bodies.md::c15ab37c179e",
       "snippet": "§4 Interpretive-Body Composition Controls: 2 groups"
     },
@@ -275,8 +863,28 @@
       "snippet": "§3 Records, Gates, and Method Neutrality: 3 groups"
     },
     {
-      "key": "subcore_20.070_public_function_handover.md::f3f04fa3fa49",
-      "snippet": "§7 Resources Follow the Work: 3 groups"
+      "key": "subcore_20.060_binding_collective_choice.md::a966c58f8de3",
+      "snippet": "§6 Related Rules Elsewhere: 2 groups, 2 run-in"
+    },
+    {
+      "key": "subcore_20.070_public_function_handover.md::3adf4e19b55b",
+      "snippet": "§5 The Handover Package: 3 groups, 2 run-in"
+    },
+    {
+      "key": "subcore_20.070_public_function_handover.md::81b8ed84a52b",
+      "snippet": "§4 Starting a Handover: 7 groups, 6 run-in"
+    },
+    {
+      "key": "subcore_20.070_public_function_handover.md::e06b9c682fb4",
+      "snippet": "§7 Resources Follow the Work: 4 groups, 1 run-in"
+    },
+    {
+      "key": "subcore_20.070_public_function_handover.md::e338baba701a",
+      "snippet": "§3 The Handover Line: 2 groups, 1 run-in"
+    },
+    {
+      "key": "subcore_20.070_public_function_handover.md::f8da3e0cbbb3",
+      "snippet": "§9 Ending a Handover: 2 groups, 1 run-in"
     },
     {
       "key": "subcore_21.010_non_regression_determinations.md::1cb77983a0db",

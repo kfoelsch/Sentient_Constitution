@@ -40,6 +40,32 @@ class SectionSplitTests(unittest.TestCase):
         body = "#### 3.1 Who Sits\n\nLead.\n\n**A:**\n\n- x\n\n**B:**\n\n- y\n"
         self.assertEqual(found(section(body)), [])
 
+    def test_run_in_labels_flagged(self):
+        body = "**Gift register:** Each body keeps one.\n\n- a\n\n**Gift threshold:** The adopter sets it.\n"
+        out = found(section(body, "6", "Gifts"))
+        self.assertEqual(len(out), 1)
+        self.assertIn("'Gift register', 'Gift threshold'", out[0])
+
+    def test_navigation_and_grounding_lines_are_not_groups(self):
+        body = "**Grounded in:** x.\n\n**Previous file:** [a](a.md)\n\n**Next file:** [b](b.md)\n"
+        self.assertEqual(found(section(body)), [])
+
+    def test_long_subsection_with_three_groups_flagged(self):
+        group = "- **{}:**\n  - " + "word " * 80 + "\n"
+        body = "#### 3.1 Inside a Body\n\nLead.\n\n" + "".join(group.format(g) for g in "ABC")
+        out = found(section(body))
+        self.assertEqual(len(out), 1)
+        self.assertIn("§3.1 Inside a Body has 3 major groups", out[0])
+        self.assertIn("§3.1.1", out[0])
+
+    def test_short_or_two_group_or_split_subsection_passes(self):
+        group = "- **{}:**\n  - " + "word " * 150 + "\n"
+        short = "#### 3.1 X\n\nLead.\n\n- **A:**\n  - a\n- **B:**\n  - b\n- **C:**\n  - c\n"
+        two = "#### 3.1 X\n\nLead.\n\n" + group.format("A") + group.format("B")
+        done = "#### 3.1 X\n\n" + "".join(f"##### 3.1.{i} T\n\n" + group.format("G") for i in (1, 2, 3))
+        for body in (short, two, done):
+            self.assertEqual(found(section(body)), [])
+
     def test_section_one_is_exempt(self):
         body = "**Scope:** The office:\n\n- **Looking ahead:**\n  - a;\n- **Plans:**\n  - b.\n"
         self.assertEqual(found(section(body, "1", "Purpose, Role, and Scope")), [])
