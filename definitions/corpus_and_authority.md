@@ -551,7 +551,7 @@ See **Anti-Segmentation Principle**.
     <a id="subcore"></a>
     - **Subcore:** binding constitutional text kept outside the core, in separate files, so the chapters stay readable. The subcore works as follows:
       - **Part of this Constitution:** Each subcore file belongs to one numbered chapter, which lists it. It has the same force as that chapter and binds every adopter without separate incorporation.
-      - **Amended the same way:** A subcore file changes only by amendment under [Chapter Twenty-Two](../core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity), including heightened review under its section 4 for a change that affects rights.
+      - **Amended the same way:** A subcore file changes only by amendment under [Chapter Twenty-Two](../core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity), including high scrutiny under its section 4 for a change that affects rights.
       - **Details, never narrows:**
         - the chapter states each guarantee at least in one plain line, and its subcore file gives the full rule and procedure;
         - a subcore file may not narrow its chapter; and

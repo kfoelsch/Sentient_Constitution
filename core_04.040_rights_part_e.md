@@ -492,7 +492,7 @@ This Article states the Rights-Floor for overt use of force, armed conflict, and
   - The distinction is substantive, not reducible to formal combatant-class assignment.
   - Generalized taxonomy-of-convenience reclassifications that sweep protected populations into combatant status are non-compliant.
   - Denial-of-quarter, collective retaliation, and targeting of sentients because of **Protected Characteristics** or their material proxies are non-compliant.
-- **Weapons of mass harm and existential-risk scrutiny:** Weapons whose use foreseeably causes casualty, ecological, informational, or infrastructural harm at a scale that materially implicates **Article I-A** (*Environmental Preconditions and Ecological Integrity*) environmental preconditions or **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) existential-risk scrutiny are subject to heightened review under those provisions.
+- **Weapons of mass harm and existential-risk scrutiny:** Weapons whose use foreseeably causes casualty, ecological, informational, or infrastructural harm at a scale that materially implicates **Article I-A** (*Environmental Preconditions and Ecological Integrity*) environmental preconditions or **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) existential-risk scrutiny are subject to high scrutiny under those provisions.
   - Possession, transfer, deployment, and use decisions must be reasoned against **Existential Risk** under **Chapter Three**.
   - Framings that treat such weapons as ordinary force-escalation tools rather than as **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) objects are non-compliant.
 
@@ -521,7 +521,7 @@ This Article states the Rights-Floor for overt use of force, armed conflict, and
 - [Autonomous Coercion Tool](definitions/force_and_coercion.md#defa41-autonomous-coercion-tool) · [O](definitions/force_and_coercion.md#defa41-autonomous-coercion-tool) · [M](definitions/force_and_coercion.md#autonomous-coercion-tool-constitutional-a) · [A](definitions/force_and_coercion.md#autonomous-coercion-tool-constitutional-a) · [C](definitions/force_and_coercion.md#autonomous-coercion-tool-constitutional-c)
 - [Coercion and Manipulation](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
 - [Adversarial, Scaled, and Exploited Conditions](definitions/materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions) · [O](definitions/materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions) · [M](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions-a) · [A](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions-a) · [C](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions-c)
-- [Heightened Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [O](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [M](definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [A](definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [C](definitions/materiality_and_scrutiny.md#heightened-scrutiny-c)
+- [High Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny) · [O](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny) · [M](definitions/materiality_and_scrutiny.md#high-scrutiny-a) · [A](definitions/materiality_and_scrutiny.md#high-scrutiny-a) · [C](definitions/materiality_and_scrutiny.md#high-scrutiny-c)
 
 </details>
 
@@ -529,9 +529,9 @@ This Article states the Rights-Floor for overt use of force, armed conflict, and
 
 *In plain terms: a machine may not decide to kill, injure, or coerce a sentient on its own. "Human control" means a human must actually decide, in real time, with real information — not rubber-stamp a result the system has already produced. Non-lethal autonomous coercion is in scope too.*
 
-This Article sets out the heightened-scrutiny floor for autonomous lethal and coercive systems:
+This Article sets out the high-scrutiny floor for autonomous lethal and coercive systems:
 
-- **Heightened-scrutiny floor:** Two system classes are subject to review under [Heightened Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny):
+- **High-scrutiny floor:** Two system classes are subject to review under [High Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny):
   - **autonomous lethal systems** — systems that select, engage, or materially direct force targeting without contemporaneous, substantively meaningful human judgment;
   - **autonomous coercion tools** — systems that apply coercive effects on sentients through autonomous adaptive behavior, even where the effects are non-lethal.
 

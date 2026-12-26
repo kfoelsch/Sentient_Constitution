@@ -170,7 +170,7 @@ This figure summarizes §3.2 Recertification for New Material Authority and §3.
 flowchart TD
     A["Institution decides to take on new material authority"] --> B["Notice of the Institutional Charter amendment to the lead forum<br/>Opens the recertification; a Class P Institution becomes at least Class L<br/>Affected sentients told; they may put risks to the forum"]
     B --> C["Screen: compare with the Institutional Charter and the Institutional Certification Record, look for blockers<br/>Automated where the forum's systems allow"]
-    C -->|"Unorthodox risk plan"| N["Technical specialist forum: heightened scrutiny<br/>Probationary approval with ongoing audit, or none"]
+    C -->|"Unorthodox risk plan"| N["Technical specialist forum: high scrutiny<br/>Probationary approval with ongoing audit, or none"]
     N -->|"Approved on probation"| H
     N -->|"Not approved"| I
     C --> D{"Official response by the intake target"}
@@ -262,7 +262,7 @@ A risk plan is unorthodox where it relies, for a material part of preventing, de
 
 **Scrutiny and approval:**
 
-- **Heightened scrutiny:** a sentient reviewer, and not an automated screen, examines the method, and the Institution shows on evidence why it is likely to work, how it could fail, and what protects others if it does.
+- **High scrutiny:** a sentient reviewer, and not an automated screen, examines the method, and the Institution shows on evidence why it is likely to work, how it could fail, and what protects others if it does.
 - **A Technical Forum decides:** a technical specialist forum under [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) decides whether to approve the method, inside the tier windows. Silence does not approve it: the question goes to another technical specialist forum on the same windows, and each missed window is a forum defect.
 - **Probationary approval only:** where it is approved, the authority is cleared with provisional certification, and the approval is a certification condition for a probationary period the forum sets, with reasons, in proportion to the Institution's class and to the harm at stake, and no shorter than one certification interval of that class. It may limit the scale at which the method is used.
 

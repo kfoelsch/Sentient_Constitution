@@ -777,7 +777,7 @@ This Article sets out the decriminalization floor for adult consensual sexual se
 - [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
 - [Due Process](definitions/accountability_and_redress.md#defa-s18-due-process) · [O](definitions/accountability_and_redress.md#defa-s18-due-process) · [M](definitions/accountability_and_redress.md#due-process-constitutional-a) · [A](definitions/accountability_and_redress.md#due-process-constitutional-a) · [C](definitions/accountability_and_redress.md#due-process-constitutional-c)
 - [Harassment and Bullying](definitions/harm_and_proportionality.md#defa14-harassment-and-bullying) · [O](definitions/harm_and_proportionality.md#defa14-harassment-and-bullying) · [M](definitions/harm_and_proportionality.md#harassment-and-bullying-a) · [A](definitions/harm_and_proportionality.md#harassment-and-bullying-a) · [C](definitions/harm_and_proportionality.md#harassment-and-bullying-c)
-- [Heightened Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [O](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [M](definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [A](definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [C](definitions/materiality_and_scrutiny.md#heightened-scrutiny-c)
+- [High Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny) · [O](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny) · [M](definitions/materiality_and_scrutiny.md#high-scrutiny-a) · [A](definitions/materiality_and_scrutiny.md#high-scrutiny-a) · [C](definitions/materiality_and_scrutiny.md#high-scrutiny-c)
 
 </details>
 
@@ -832,7 +832,7 @@ Upkeep may not be used for [Harassment and Bullying](definitions/harm_and_propor
   - claimed emergencies that were not real; and
   - repairs or utilities withheld to force a resident to give way.
 - **Records and proof:** a record of each entry, its reason, and the work done is kept and given to the resident on request. Where a warning sign appears, those who entered must show that the upkeep was needed.
-- **Repeated patterns:** a repeated pattern of warning signs is reviewed under [heightened scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny).
+- **Repeated patterns:** a repeated pattern of warning signs is reviewed under [high scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny).
   - **Seen as a whole:** the forum looks at all the entries together, including those affecting other residents or places under the same or related control. That each entry had an excuse of its own does not answer the pattern.
   - **Until it is answered:** the forum may limit further entries to urgent damage while it reviews the pattern.
 - **What a forum may do:** on a resident's request, it may stop further entries except for urgent damage, require a different worker or a witness of the resident's choice, order needed work done, and grant redress under **Article XVII-B** (*Right to Redress and Remedy*). A resident is never punished or evicted for asking.

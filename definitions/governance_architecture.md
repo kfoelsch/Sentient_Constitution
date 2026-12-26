@@ -37,7 +37,7 @@ This file is the constitutional owner of definitions on **governance architectur
   - [Public Figure](governance_architecture.md#defa-s49-public-figure) — a sentient who holds or has held public office, a Primary Role, or a seat in a covered body, or is a candidate for one, or who is widely known to the public, such as a celebrity.
 - **Market concentration controls:**
   - [Consolidation Ceiling](markets_incentives_innovation.md#defa-s51-consolidation-ceiling) — adopter-set early-warning trigger whose crossing presumes non-compliance until rebutted.
-  - [Market Concentration Threshold](markets_incentives_innovation.md#defa-s52-market-concentration-threshold) — operational trigger for heightened review when material concentration reaches problematic levels.
+  - [Market Concentration Threshold](markets_incentives_innovation.md#defa-s52-market-concentration-threshold) — operational trigger for high scrutiny when material concentration reaches problematic levels.
   - [Market Structure](markets_incentives_innovation.md#defa-s53-market-structure) — principle-layer discipline for contestable productive conditions.
 - **Required seats and roles:**
   - [Contest Seat](governance_architecture.md#defa-s31-contest-seat) — the role that receives and reviews a challenge, orders correction or limits where authorized, and routes issues outside its authority.

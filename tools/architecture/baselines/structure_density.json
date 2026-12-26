@@ -1003,6 +1003,10 @@
       "snippet": "ungrouped | Article XXV-F: Limitation, Custody, and Emergency Discipline | - **Individualized basis only:**"
     },
     {
+      "key": "core_04.040_rights_part_e.md::d56120cd3f7e",
+      "snippet": "ungrouped | Article XXVI-B: Autonomous Lethal Systems and Autonomous Coercion Tools | - **High-scrutiny floor:** Two system classes are subject to review under "
+    },
+    {
       "key": "core_04.040_rights_part_e.md::d6947baec11e",
       "snippet": "ungrouped | Article XXV-B: Refuge from Non-Compliance | 1. **Survival:** non-compliance threatens the claimant's life or continued existence."
     },
@@ -1021,10 +1025,6 @@
     {
       "key": "core_04.040_rights_part_e.md::f5710e284c9b",
       "snippet": "overlong | Article XXVII-F: Covert-Power Accountability and Remedy | - **Mandatory reporting of potential cruelty:** Any member, officer, contractor, operator, "
-    },
-    {
-      "key": "core_04.040_rights_part_e.md::f8fd60d09acb",
-      "snippet": "ungrouped | Article XXVI-B: Autonomous Lethal Systems and Autonomous Coercion Tools | - **Heightened-scrutiny floor:** Two system classes are subject to review "
     },
     {
       "key": "core_04.040_rights_part_e.md::ffecf042e243",
@@ -4855,10 +4855,6 @@
       "snippet": "ungrouped | Def.O-S1.8 Materiality under Uncertainty | - [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact)"
     },
     {
-      "key": "definitions/materiality_and_scrutiny.md::8dbc33c93a22",
-      "snippet": "ungrouped | Def.O-I6 Heightened Scrutiny | - **use it here to ask:** whether the harder review actually happened and can be checked by outsider"
-    },
-    {
       "key": "definitions/materiality_and_scrutiny.md::8f1c2704ecae",
       "snippet": "ungrouped | Def.O-I5 Classification-Scaled Governance | - **use it here to ask:** whether the depth of oversight and the burden of verification match the sy"
     },
@@ -4885,6 +4881,10 @@
     {
       "key": "definitions/materiality_and_scrutiny.md::db3d18d6f83f",
       "snippet": "ungrouped | Def.O-S1.4 Material Impact | - direct effects;"
+    },
+    {
+      "key": "definitions/materiality_and_scrutiny.md::db70544bfb67",
+      "snippet": "ungrouped | Def.O-I6 High Scrutiny | - **use it here to ask:** whether the harder review actually happened and can be checked by outsider"
     },
     {
       "key": "definitions/materiality_and_scrutiny.md::ead1258b6d9b",

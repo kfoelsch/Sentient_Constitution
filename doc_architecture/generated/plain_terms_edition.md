@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Twenty-Three](../../core_23.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **537** of **871** headings carry a gloss (62%).
+Coverage: **539** of **873** headings carry a gloss (62%).
 
 ## Contents
 
@@ -20,9 +20,9 @@ Coverage: **537** of **871** headings carry a gloss (62%).
 - [CHAPTER 02, PART F: GOVERNANCE, INCENTIVE ALIGNMENT, AND INTEGRATED APPLICATION](#chapter-02-part-f-governance-incentive-alignment-and-integrated-application) — `core_02.050_governance_incentive_application.md` (23/30 glossed)
 - [CHAPTER THREE: FOUNDATIONAL DEFINITIONS](#chapter-three-foundational-definitions) — `core_03.000_definitions_home.md` (18/28 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.000_rights_part_a.md` (29/36 glossed)
-- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.010_rights_part_b.md` (30/32 glossed)
+- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.010_rights_part_b.md` (31/33 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.020_rights_part_c.md` (30/32 glossed)
-- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.030_rights_part_d.md` (41/43 glossed)
+- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.030_rights_part_d.md` (42/44 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.040_rights_part_e.md` (20/22 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.050_rights_part_f.md` (21/23 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.060_rights_part_g.md` (18/20 glossed)
@@ -1426,7 +1426,7 @@ systems that lean heavily on shared foundations must put enough back to keep the
 
 ## CHAPTER FOUR: FOUNDATIONAL RIGHTS
 
-Source file: [`core_04.010_rights_part_b.md`](../../core_04.010_rights_part_b.md) · 30/32 headings glossed
+Source file: [`core_04.010_rights_part_b.md`](../../core_04.010_rights_part_b.md) · 31/33 headings glossed
 
 #### Part B: Personhood and Agency
 
@@ -1472,7 +1472,7 @@ every sentient has the right to genuine, not paper-only, access to participation
 
 #### Article VII: Self-Ownership
 
-**Article VII** (*Self-Ownership*) says every sentient is in charge of their own life. Once basic survival is secured, their body, mind, and attention belong to them — no one may use, change, or pry into them without consent — and they get to set healthy limits, both on what others can do to them and in how they care for themselves.
+**Article VII** (*Self-Ownership*) says every sentient is in charge of their own life. Once basic survival is secured, their body, mind, and attention belong to them — no one may use, change, or pry into them without consent, or enter and search their home and belongings without good cause that a forum has approved — and they get to set healthy limits, both on what others can do to them and in how they care for themselves.
 
 [Source](../../core_04.010_rights_part_b.md#article-vii-self-ownership)
 
@@ -1505,6 +1505,12 @@ a sentient has the right to choose to end their own life, but only if the choice
 adults who voluntarily buy or sell sexual services are not criminals, but exploitation — of minors, of **sentients** without **decision-making** **capacity**, or under coercion or trafficking — remains fully prohibited. Licensing, zoning, or civil rules cannot be used as a back door to re-criminalize the protected activity.
 
 [Source](../../core_04.010_rights_part_b.md#article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation)
+
+##### Article VII-F: Freedom from Unreasonable Search and Seizure
+
+your home, your belongings, your devices, and your messages are yours. No one may enter, search, or take them unless you freely agree, a forum has approved it first for a specific reason, or someone is about to be badly hurt. Those who look after a building may come in to stop damage such as a gas leak or a burst pipe, or, with notice, for upkeep such as repairs and pest control, but not to look through your things, and never as an excuse to bully or harass you. Saying no is never held against you. What is taken by breaking these rules cannot be used against you. Institutions do not have this shield for their own workplaces and operations, which may be inspected.
+
+[Source](../../core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure)
 
 #### Article VIII: Family, Care, and Developing Sentients
 
@@ -1662,7 +1668,7 @@ the freedom to speak includes the freedom not to. No sentient can be made to sta
 
 ##### Article XI-E: Press and Journalistic Activity
 
-journalism gets extra protection because of what it does, not who holds a press card. Actions aimed at newsgathering, sources, investigation, or publication face heightened scrutiny, and good-faith publishing standards cannot be turned into a shield against critical reporting, satire, or dissent.
+journalism gets extra protection because of what it does, not who holds a press card. Actions aimed at newsgathering, sources, investigation, or publication face high scrutiny, and good-faith publishing standards cannot be turned into a shield against critical reporting, satire, or dissent.
 
 [Source](../../core_04.020_rights_part_c.md#article-xi-e-press-and-journalistic-activity)
 
@@ -1806,7 +1812,7 @@ a message from a system must say it comes from a system and who it speaks for; n
 
 ## CHAPTER FOUR: FOUNDATIONAL RIGHTS
 
-Source file: [`core_04.030_rights_part_d.md`](../../core_04.030_rights_part_d.md) · 41/43 headings glossed
+Source file: [`core_04.030_rights_part_d.md`](../../core_04.030_rights_part_d.md) · 42/44 headings glossed
 
 #### Part D: Trustworthy Systems, Audit and Verification, Lifecycle, Comprehensibility, Root-Cause Review, Information Integrity, Innovation, and Interoperability
 
@@ -1864,7 +1870,7 @@ when something goes wrong, a system must notice it, stop the damage from spreadi
 
 #### Article XVIII: Audit, Transparency, and Independent Verification
 
-when a system has a real effect on your life, you have the right to see enough of what it does for an outsider to check it. More than one independent reviewer must be able to look for problems and get them fixed. An audit cannot be a rubber stamp, a private club, or a maze of cost and delay that keeps challenges out. Checking systems is part of oversight. [System Alignment Certification](../../definitions/system_certification.md#defc-s81-system-alignment-certification) is one large, high-stakes kind of audit, but it is not the only one. Records must be kept and handed over, required disclosures made, and testimony given where the law requires it, always with the protections of the right of silence.
+when a system has a real effect on your life, you have the right to see enough of what it does for an outsider to check it. More than one independent reviewer must be able to look for problems and get them fixed. An audit cannot be a rubber stamp, a private club, or a maze of cost and delay that keeps challenges out. Checking systems is part of oversight. [System Alignment Certification](../../definitions/system_certification.md#defc-s81-system-alignment-certification) is one large, high-stakes kind of audit, but it is not the only one. Records must be kept and handed over, required disclosures made, and testimony given where the law requires it, always with the protections of the right of silence. Institutions and systems may be inspected at their workplaces, but never in anyone's home.
 
 [Source](../../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification)
 
@@ -1891,6 +1897,12 @@ you must be able to actually get an audit or a challenge. Making checking too ex
 some duties to give facts stand even though every sentient has a right of silence. Records must be kept and handed over, required disclosures and responses must be made, and a forum, investigation, audit, or certification may require answers. Giving facts is not being made to carry a message, so these duties are not compelled speech. Each duty must be truly needed, no heavier than the problem, and narrowly drawn, and each stays subject to the protections of the right of silence.
 
 [Source](../../core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts)
+
+##### Article XVIII-E: Inspection of Institutions and Systems
+
+a sentient's home is private, but a factory, a hospital, or a powerful system that puts others at risk is not. Inspectors may visit an institution's workplace, look at its equipment and systems, and read its operating records without first showing that something is wrong. An inspection may not reach into anyone's home, belongings, body, or mind, and it may not be used as a shortcut to gather evidence against a particular sentient.
+
+[Source](../../core_04.030_rights_part_d.md#article-xviii-e-inspection-of-institutions-and-systems)
 
 #### Article XIX: System Lifecycle, Environments, and Reversibility
 
@@ -2558,7 +2570,7 @@ you do not need anyone's permission to form a system, institution, or business. 
 
 #### 5. What System and Institutional Charters Must State
 
-a System Charter has to be specific enough to test. It says what the system is for, what the system does and does not do, who relies on the system, who can amend the System Charter, who holds each seat, and where to find the binding decision rules. The System Charter points to those rules and does not replace them. An Institutional Charter says the same about the institution, then adds the System Charters it holds and the reason the institution runs those systems.
+a System Charter has to be specific enough to test. It says what the system is for, what the system does and does not do, who relies on the system, who can amend the System Charter, who holds each seat, and where to find the binding decision rules. The System Charter points to those rules and does not replace them. An Institutional Charter says the same about the institution, then adds the System Charters it holds, the reason the institution runs those systems, who owns or controls it, and where to find its integrity control map.
 
 [Source](../../core_05.000_charters.md#5-what-system-and-institutional-charters-must-state)
 
@@ -4912,7 +4924,7 @@ effect follows what is honestly recorded on a stated date or event — secret pa
 
 [Source](../../core_22.000_amendment_ratification.md#33-recorded-effectiveness)
 
-#### 4. Heightened Review for Rights-Affecting Changes
+#### 4. High Scrutiny for Rights-Affecting Changes
 
 if you are changing something that touches rights, forums' paths, or integrity rules, expect a harder lane — independent eyes and a public, contestable official record before it counts as adopted.
 

@@ -2,7 +2,7 @@
 
 Auto-generated. Do not edit by hand.
 
-Generated: 2026-12-25T21:05:25+00:00
+Generated: 2026-12-26T08:20:49+00:00
 
 Grouped by Preamble measurement category. **Approved** terms must carry guidepost O/M/A/C measurement and assessment tiers per [doc_architecture.md](../../doc_architecture.md) MEAS-DEF-01.
 Approved progress: **348/348** terms pass tier audit.
@@ -229,7 +229,7 @@ Approved progress: **348/348** terms pass tier audit.
 | Evaluation Completeness Constraint | approved | primary_only | cluster_member | `definitions/transparency_and_audit.md` | yes | pass |
 | Evidence Preservation | approved | primary_only | cluster_member | `definitions/transparency_and_audit.md` | yes | pass |
 | Foreseeability | approved | primary_only | cluster_member | `definitions/truth_and_publication.md` | yes | pass |
-| Heightened Scrutiny | approved | primary_secondary | independent | `definitions/materiality_and_scrutiny.md` | yes | pass |
+| High Scrutiny | approved | primary_secondary | independent | `definitions/materiality_and_scrutiny.md` | yes | pass |
 | High-Impact and Systemic Harm Publication Constraint | approved | primary_only | cluster_member | `definitions/truth_and_publication.md` | yes | pass |
 | Material | approved | primary_secondary | cluster_member | `definitions/materiality_and_scrutiny.md` | yes | pass |
 | Material Degradation | approved | primary_secondary | cluster_member | `definitions/materiality_and_scrutiny.md` | yes | pass |

@@ -59,7 +59,7 @@ Chapter Twenty-Two is the constitutional owner of **procedural and custody valid
 **Chapter scope:** The chapter covers:
 
 - amendment procedure requirements (**section 3**);
-- heightened review and the burden of justification (**section 4** and **section 5**), and the validity floor (*Validity floor* above);
+- high scrutiny and the burden of justification (**section 4** and **section 5**), and the validity floor (*Validity floor* above);
 - Procedural Tests 2 to 4 (**section 6** to **section 8**);
 - review triggers, the provisional effect rule, continuity of supremacy and challenge rights during amendment, invalid-change handling, and the referral of serious bad-faith conduct (**section 9** to **section 11**);
 - ratification and adoption (**section 12**), where a body binds itself to this Constitution only by adopting through this chapter (**Chapter Twenty-Three section 7**).
@@ -109,7 +109,7 @@ A constitution that cannot change will fail, and one that can be changed quietly
 
 - Upstream: [§1](#1-purpose-role-and-scope) *Purpose*; [§2](#2-why-amendment-procedure-exists) why the procedure exists.
 - Subsections: [§3.1](#31-scope-of-the-procedure); [§3.2](#32-proposal-hearing-and-comment-window); [§3.3](#33-recorded-effectiveness).
-- Downstream: [§4](#4-heightened-review-for-rights-affecting-changes)–[§8](#8-procedural-test-4--contestability-and-independent-review-validity) the review and validity tests a proposal must pass; [§12](#12-ratification-and-adoption) adoption documents.
+- Downstream: [§4](#4-high-scrutiny-for-rights-affecting-changes)–[§8](#8-procedural-test-4--contestability-and-independent-review-validity) the review and validity tests a proposal must pass; [§12](#12-ratification-and-adoption) adoption documents.
 - Read with: [Article XIV-A: Stakeholder System Participation and Representation](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) where cited for materially high-impact change record (operative cross-reference governs scope).
 </details>
 
@@ -139,7 +139,7 @@ This procedure amends every tier of this Constitution and its [Corpus](definitio
 - **Subcore files:** a change to a [subcore](definitions/corpus_and_authority.md#subcore) file is an amendment of this Constitution.
 - **Implementation text:** an implementation text file listed in the Corpus is amended by the same procedure.
 
-Every such change follows this chapter in full, including heightened review under **section 4** where it affects rights. A change to core or subcore text may not be made as an edit to implementation text.
+Every such change follows this chapter in full, including high scrutiny under **section 4** where it affects rights. A change to core or subcore text may not be made as an edit to implementation text.
 
 <a id="32-proposal-hearing-and-comment-window"></a>
 #### 3.2 Proposal, Hearing, and Comment Window
@@ -147,7 +147,7 @@ Every such change follows this chapter in full, including heightened review unde
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - [§4](#4-heightened-review-for-rights-affecting-changes) heightened review;
+  - [§4](#4-high-scrutiny-for-rights-affecting-changes) high scrutiny;
   - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) Procedural Test 2 and [Proposal Publication Integrity](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity);
   - [Chapter Two §16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests) (2.040 §16.7) (stewards' duty to those the system affects);
   - [Chapter Twenty-One §4](core_21.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (21.000 §4)Substantive Test 1 and who decides it.
@@ -225,7 +225,9 @@ A proposer may mark a proposal as a correction of a protection. The justificatio
 
 Amendments take effect only on a stated effective date or event recorded in the adoption chain. For implementation text, the adoption chain also records the new edition identifier under [Chapter Twenty-Four §3 Custody, Editions, and Operative Effect](core_24.000_incorporation.md#3-custody-editions-and-operative-effect); until both are recorded there, an adopter stays bound by the edition it holds. Amendments that are undisclosed to affected stakeholders in material scope, or that bypass recorded procedure, do not satisfy constitutional amendment requirements for supremacy purposes.
 
-### 4. Heightened Review for Rights-Affecting Changes
+<a id="4-heightened-review-for-rights-affecting-changes"></a>
+<a id="4-high-scrutiny-for-rights-affecting-changes"></a>
+### 4. High Scrutiny for Rights-Affecting Changes
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -238,13 +240,13 @@ Amendments take effect only on a stated effective date or event recorded in the 
 
 *In plain terms: if you are changing something that touches rights, forums' paths, or integrity rules, expect a harder lane — independent eyes and a public, contestable official record before it counts as adopted.*
 
-Any proposed amendment that materially affects Chapter Four Rights Floors, adjudication pathways, or integrity and oversight conditions must receive [Heightened Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny). It must receive independent review and contestable publication before adoption.
+Any proposed amendment that materially affects Chapter Four Rights Floors, adjudication pathways, or integrity and oversight conditions must receive [High Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny). It must receive independent review and contestable publication before adoption.
 
 ### 5. Burden of Justification and Public Traceability
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [§4](#4-heightened-review-for-rights-affecting-changes) heightened review gate.
+- Upstream: [§4](#4-high-scrutiny-for-rights-affecting-changes) high scrutiny.
 - Downstream: [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) Procedural Test 2 publication elements; [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C) traceability of definitions to results referenced in operative text.
 - Read with: [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (21.000)non-regression compatibility as required justification content; [Subcore 7-B §4.6 Proposed Amendments](subcore_07.020_public_policy_office.md#46-proposed-amendments) independent evaluation of a proposed amendment by the **Public Policy Office**.
 </details>
@@ -309,8 +311,8 @@ A proposed amendment is invalid unless the amendment records meet [Record Integr
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [§4](#4-heightened-review-for-rights-affecting-changes) independent review expectation; [§7](#7-procedural-test-3--authority-chain-and-custody-validity) custody baseline.
-- Downstream: [§9](#9-review-triggers) automatic heightened review; [§10](#10-provisional-effect-rule) irreversible effect timing.
+- Upstream: [§4](#4-high-scrutiny-for-rights-affecting-changes) independent review expectation; [§7](#7-procedural-test-3--authority-chain-and-custody-validity) custody baseline.
+- Downstream: [§9](#9-review-triggers) automatic high scrutiny; [§10](#10-provisional-effect-rule) irreversible effect timing.
 - Read with: [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) (*the general test this section applies*); [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) contest pathways; [Article XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) independent constitutional review.
 </details>
 
@@ -321,14 +323,14 @@ A proposed amendment is invalid unless the amendment records meet [Record Integr
 A proposed amendment is invalid unless the process that makes it meets [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability). For an amendment, that means the process does not:
 
 - foreclose meaningful contest of the proposal;
-- skip or suppress the independent review that **section 4** requires for heightened review; or
+- skip or suppress the independent review that **section 4** requires for high scrutiny; or
 - condition participation on a waiver of auditability, standing, or challenge rights protected by this Constitution.
 
 ### 9. Review Triggers
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [§4](#4-heightened-review-for-rights-affecting-changes)–[§8](#8-procedural-test-4--contestability-and-independent-review-validity) procedural tests and contestability floor.
+- Upstream: [§4](#4-high-scrutiny-for-rights-affecting-changes)–[§8](#8-procedural-test-4--contestability-and-independent-review-validity) procedural tests and contestability floor.
 - Downstream: [§10](#10-provisional-effect-rule) provisional effect and [§11](#11-invalid-change-handling-and-remediation-continuity) invalid-change handling.
 - Read with: [Chapter Thirteen §3 — *Final standing effect*](core_13.000_final_effect_restoration_enforcement.md#3-final-standing-effect) (13.000 §3) [Subcore 10-D §8 unified scale](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (S10-D §8) (*shared five-times LEQU measurement foundation for separate Contribution and Violation records*).
 </details>
@@ -337,7 +339,7 @@ A proposed amendment is invalid unless the process that makes it meets [Contesta
 
 *In plain terms: certain topics automatically deserve the harder review path — rights, foundational review safeguards, standing, emergencies, and cross-border enforcement hooks — because the downside of getting them wrong is structural.*
 
-Heightened review is automatically triggered for amendments that materially affect any of the following:
+High scrutiny is automatically triggered for amendments that materially affect any of the following:
 - rights (**Chapter Four**)
 - constitutional interpretation and review safeguards (**Article XXXI** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*))
 - standing effects ([Chapter Thirteen §3 — *Final standing effect*](core_13.000_final_effect_restoration_enforcement.md#3-final-standing-effect); read with the [Subcore 10-D §8 unified scale](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) — separate-axis measurement)
@@ -348,7 +350,7 @@ Heightened review is automatically triggered for amendments that materially affe
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [§9](#9-review-triggers) heightened review triggers.
+- Upstream: [§9](#9-review-triggers) high scrutiny triggers.
 - Downstream: [§11](#11-invalid-change-handling-and-remediation-continuity) invalidity handling; [§10.1](#101-continuity-of-supremacy-and-challenge-rights-during-amendment) continuity of challenge rights.
 - Read with: [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) rights materiality for what counts as "rights-affecting."
 </details>

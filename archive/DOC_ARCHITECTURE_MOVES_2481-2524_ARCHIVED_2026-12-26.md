@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2523
+# Archived doc_architecture move history: moves 2481–2524
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -50,3 +50,10 @@ Dated records, archives, and translations keep their wording.
 **Two thousand five hundred and twenty-second move (Draft Subcore 12-C consequence orders and dissolution, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 8, 9 of [Subcore 12-C consequence orders and dissolution](../project/translation_drafts/2026-12-25/ch12c_consequence_orders_dissolution/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand five hundred and twenty-third move (Draft Subcore 12-C consequence orders and dissolution, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 10, 11, 12 of [Subcore 12-C consequence orders and dissolution](../project/translation_drafts/2026-12-25/ch12c_consequence_orders_dissolution/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and twenty-fourth move (Integrity trigger log and Public Audit Office checks, custodian, asked in session, 2026-12-25, changes rules).** The custodian asked whether the trigger categories should connect to the Public Audit Office, chose to make it an outside checker, and directed that it be able to see the trigger log.
+
+- **New [Subcore 4-F §3.5 Integrity Trigger Log](../subcore_04.060_integrity_triggers_enforcement.md#35-integrity-trigger-log):** every institution of Class L or higher and every covered body logs each integrity trigger and its outcome. The log is not public and names neither reporter nor accused. The Public Audit Office sees all of it at any time through a feed the institution cannot edit, delay, or filter. A reporter who can be reached gets a receipt.
+- **New [Subcore 4-F §3.6 Outside Checks](../subcore_04.060_integrity_triggers_enforcement.md#36-outside-checks):** names the offices that already look for some categories, and has the Public Audit Office audit maps and logs by lot and on a stated basis. It refers failures to an **Integrity** forum. Hiding a trigger from the log is itself an integrity trigger.
+- **[Subcore 7-G §4.1 Figures It Verifies](../subcore_07.070_public_audit_office.md#41-figures-it-verifies):** lists the new audits. The office's own map and log go to the panel that audits it.
+- **Unchanged:** who investigates and decides under Subcore 4-F §4 (*What a Trigger Sets Off*). CI-6.210 (*Conflict integrity, anti-capture, and anti-corruption*) now names who keeps the log. Committed.

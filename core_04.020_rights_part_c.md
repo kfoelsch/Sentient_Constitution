@@ -218,7 +218,7 @@ This Article sets out the freedom of conscience, religion, and comparable worldv
 - [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
 - [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
 - [Protected Characteristics](definitions/community_and_fairness.md#defp-s33-protected-characteristics) · [O](definitions/community_and_fairness.md#defp-s33-protected-characteristics) · [M](definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [A](definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [C](definitions/community_and_fairness.md#protected-characteristics-constitutional-c)
-- [Heightened Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [O](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [M](definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [A](definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [C](definitions/materiality_and_scrutiny.md#heightened-scrutiny-c)
+- [High Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny) · [O](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny) · [M](definitions/materiality_and_scrutiny.md#high-scrutiny-a) · [A](definitions/materiality_and_scrutiny.md#high-scrutiny-a) · [C](definitions/materiality_and_scrutiny.md#high-scrutiny-c)
 
 </details>
 
@@ -425,14 +425,14 @@ This Article is the mirror of **Article XI-B** (*Ordinary Expression*). It sets 
   - **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) publication and reporting;
   - **Article XXII** (*Info-Sphere Integrity*) info-sphere / epistemic integrity; and
   - **Article XXVII-E** (*Safeguards on Covert Measures*) protected-activity shield.
-- Read with: Chapter Three *Press and Journalistic Activity*, *Heightened Scrutiny*; **Article XI-B** (*Ordinary Expression*).
+- Read with: Chapter Three *Press and Journalistic Activity*, *High Scrutiny*; **Article XI-B** (*Ordinary Expression*).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
 - [Press and Journalistic Activity](definitions/privacy_and_information.md#defo-i8-press-and-journalistic-activity) · [O](definitions/privacy_and_information.md#defo-i8-press-and-journalistic-activity) · [M](definitions/privacy_and_information.md#press-and-journalistic-activity-constitutional-a) · [A](definitions/privacy_and_information.md#press-and-journalistic-activity-constitutional-a) · [C](definitions/privacy_and_information.md#press-and-journalistic-activity-constitutional-c)
-- [Heightened Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [O](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [M](definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [A](definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [C](definitions/materiality_and_scrutiny.md#heightened-scrutiny-c)
+- [High Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny) · [O](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny) · [M](definitions/materiality_and_scrutiny.md#high-scrutiny-a) · [A](definitions/materiality_and_scrutiny.md#high-scrutiny-a) · [C](definitions/materiality_and_scrutiny.md#high-scrutiny-c)
 - [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
 - [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
 
@@ -440,14 +440,14 @@ This Article is the mirror of **Article XI-B** (*Ordinary Expression*). It sets 
 
 <br>
 
-*In plain terms: journalism gets extra protection because of what it does, not who holds a press card. Actions aimed at newsgathering, sources, investigation, or publication face heightened scrutiny, and good-faith publishing standards cannot be turned into a shield against critical reporting, satire, or dissent.*
+*In plain terms: journalism gets extra protection because of what it does, not who holds a press card. Actions aimed at newsgathering, sources, investigation, or publication face high scrutiny, and good-faith publishing standards cannot be turned into a shield against critical reporting, satire, or dissent.*
 
 This Article sets out heightened protection for journalistic activity and the critical-reporting floor:
 
-- **Press and journalistic activity (heightened scrutiny):** State and operator actions targeting journalistic activity — newsgathering, source protection, investigation, and publication that functions as journalism — are subject to [Heightened Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny).
+- **Press and journalistic activity (high scrutiny):** State and operator actions targeting journalistic activity — newsgathering, source protection, investigation, and publication that functions as journalism — are subject to [High Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny).
   - This provision does not create a separate Rights-Floor for sentients identified as journalists.
   - Where the function of an action is to impair journalistic activity:
-    - **Necessity** and **Proportionality** review is heightened;
+    - **Necessity** and **Proportionality** are reviewed at high scrutiny;
     - the **Article XXVII-E** (*Safeguards on Covert Measures*) *Protected Activity* shield applies, with the press-directed character treated as an aggravating factor.
   - Press and journalistic activity are governed by function, not by credential or institutional status.
 - **Good-faith framing and critical reporting:** **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) good-faith and truthfulness standards govern publication within the scope of those standards. They must not be read to bar lawful critical reporting, investigative publication, satire, or dissent.

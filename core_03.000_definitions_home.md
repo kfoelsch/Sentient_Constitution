@@ -464,7 +464,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Hard Content](definitions/agency_consent_expression.md#defp43-hard-content)
 - [Harm](definitions/harm_and_proportionality.md#defa15-harm)
 - [Harm Minimization (Tradeoff Selection)](definitions/harm_and_proportionality.md#defa-i5-harm-minimization-tradeoff-selection)
-- [Heightened Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny)
+- [High Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny)
 - [High-Impact and Systemic Harm Publication Constraint](definitions/truth_and_publication.md#defo23-high-impact-and-systemic-harm-publication-constraint)
 - [Identity Data Protection](definitions/privacy_and_information.md#defc21-identity-data-protection)
 - [Incentive Alignment](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment)

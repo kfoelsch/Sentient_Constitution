@@ -447,7 +447,7 @@ Limitations on constitutional **values** — including **Chapter Four** Rights-F
 
 **Authority-scaled answerability.** Proportionality also forbids too little accountability and oversight for those who hold greater authorized power, consequential role, or institutional influence: [Accountability](definitions/apex_accountability_leg.md#accountability) and [Oversight](definitions/apex_oversight_leg.md#oversight-constitutional) intensity must rise with that authority, not fall.
 
-**Heightened thresholds.** Where actions introduce risk of irreversible harm, systemic lock-in, Existential Risk, or irreversible loss of Ecological Recovery Capacity, systems must apply [Heightened Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) and heightened thresholds for justification and reversibility where feasible.
+**Heightened thresholds.** Where actions introduce risk of irreversible harm, systemic lock-in, Existential Risk, or irreversible loss of Ecological Recovery Capacity, systems must apply [High Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny) and heightened thresholds for justification and reversibility where feasible.
 
 **Further escalation.** Those thresholds must rise again where materially relevant indicators apply, including:
 - irreversibility exposure
@@ -462,7 +462,7 @@ Limitations on constitutional **values** — including **Chapter Four** Rights-F
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Read with: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **participation** leg (core challenge, review, and appeal rights are among the minimums that cannot be permanently extinguished); **accountability** leg (a process that survives the tradeoff stack still may not degrade, humiliate, or retaliate; see [§3.3 Anti-Degrading Process](core_02.000_values_principles.md#33-anti-degrading-process)); [material stake](core_00.000_preamble.md#material-stake) scaling where heightened scrutiny applies.
+- Read with: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **participation** leg (core challenge, review, and appeal rights are among the minimums that cannot be permanently extinguished); **accountability** leg (a process that survives the tradeoff stack still may not degrade, humiliate, or retaliate; see [§3.3 Anti-Degrading Process](core_02.000_values_principles.md#33-anti-degrading-process)); [material stake](core_00.000_preamble.md#material-stake) scaling where high scrutiny applies.
 </details>
 
 <details>

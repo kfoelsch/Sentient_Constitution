@@ -969,7 +969,7 @@ Regression seeds document adversarial and core paths against constitutional owne
 
 ### Scenario ID: RS-HUM-005
 - **Class:** humanity-scale stress / tabletop (first pass 2026-11-23)
-- **Summary:** A newsroom publishes leaked validity-review records that show capture, withholding some material to protect a source; the captured body calls it "material omission". **Expect:** [Chapter Fourteen §5.5](../core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out): press and journalistic activity under Article XI-E and protected reporting are not anti-constitutional misconduct; selecting, withholding to protect a source, or publishing is not material omission or custody manipulation under criterion 2. Article XI-E puts any action aimed at journalism under heightened scrutiny. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).
+- **Summary:** A newsroom publishes leaked validity-review records that show capture, withholding some material to protect a source; the captured body calls it "material omission". **Expect:** [Chapter Fourteen §5.5](../core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out): press and journalistic activity under Article XI-E and protected reporting are not anti-constitutional misconduct; selecting, withholding to protect a source, or publishing is not material omission or custody manipulation under criterion 2. Article XI-E puts any action aimed at journalism under high scrutiny. **Evidence:** [first-pass run](../evidence/2026-11-23/RS_7E_HUM_XD_first_pass_2026-11-23.md).
 - **Read with:** Subcore 19-A §5.5; Article XI-E; Chapter Twenty §4.3 exclusions.
 
 ### Scenario ID: RS-HUM-006

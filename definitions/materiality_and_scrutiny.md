@@ -20,7 +20,7 @@ This file is the constitutional owner of definitions on **materiality and scruti
 | Def.O-I3 | Adversarial, Scaled, and Exploited Conditions |
 | Def.O-I4 | Capability Requirement |
 | Def.O-I5 | Classification-Scaled Governance |
-| Def.O-I6 | Heightened Scrutiny |
+| Def.O-I6 | High Scrutiny |
 | Def.O-I7 | Operating Party |
 | Def.O-S1 | Materiality, Impact, Risk, and Proxy Integrity |
 
@@ -256,9 +256,11 @@ This file is the constitutional owner of definitions on **materiality and scruti
 ---
 
 
+<a id="defo-i6-heightened-scrutiny"></a>
 <a id="heightened-scrutiny"></a>
+<a id="high-scrutiny"></a>
 
-### Def.O-I6 Heightened Scrutiny
+### Def.O-I6 High Scrutiny
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -279,25 +281,25 @@ This file is the constitutional owner of definitions on **materiality and scruti
     - [Article XXVI-B](../core_04.040_rights_part_e.md#article-xxvi-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*); and
   - **formal decisions:**
     - [Chapter Fourteen §6](../core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (14.000 §6) (*Violation Axis Slot 7–9 Anti-Constitutional Designation*); and
-    - [Chapter Twenty-Two §4](../core_22.000_amendment_ratification.md#4-heightened-review-for-rights-affecting-changes) (22.000 §4) (*Heightened Review for Rights-Affecting Changes*).
+    - [Chapter Twenty-Two §4](../core_22.000_amendment_ratification.md#4-high-scrutiny-for-rights-affecting-changes) (22.000 §4) (*High Scrutiny for Rights-Affecting Changes*).
 
 </details>
 
 <br>
 
-*In plain terms: some decisions are risky enough that the ordinary check is not enough. Heightened scrutiny is the harder check: whoever wants to go ahead must prove the case, safer options must really have been weighed, and outsiders must be able to see and challenge the reasoning. Highest scrutiny is the hardest check, kept for a few cases where a wrong call does the most damage.*
+*In plain terms: some decisions are risky enough that the ordinary check is not enough. High scrutiny is the harder check: whoever wants to go ahead must prove the case, safer options must really have been weighed, and outsiders must be able to see and challenge the reasoning. Highest scrutiny is the hardest check, kept for a few cases where a wrong call does the most damage.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** one stricter review standard with two named levels: **Heightened scrutiny** applies wherever a provision calls for heightened scrutiny, heightened constitutional scrutiny, or heightened review. **Highest scrutiny** applies only where a provision expressly names it.
+    - **Covers:** one stricter review standard with two named levels: **High scrutiny** applies wherever a provision calls for high scrutiny. Text that still uses the earlier names, heightened scrutiny or heightened review, means the same standard. **Highest scrutiny** applies only where a provision expressly names it.
     - **Rule:** what each level of scrutiny requires:
-      - **heightened scrutiny:**
+      - **high scrutiny:**
         - the actor seeking to act, continue, or expand must show that the requirements are met;
         - [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) are applied more strictly: safer alternatives that would still achieve the legitimate purpose must have been genuinely considered, and any limit must be narrowly tailored to the harm addressed;
         - review is independent of the actor, and the decision is published with its reasons and open to challenge under [Contestability](accountability_and_redress.md#defa-s17-contestability); and
         - the Act Record states uncertainty, assumptions, evidence limits, and disagreement openly;
         <a id="highest-scrutiny"></a>
-      - **highest scrutiny**, everything heightened scrutiny requires, plus:
+      - **highest scrutiny**, everything high scrutiny requires, plus:
         - the act under review is presumed non-compliant until clear, verified evidence establishes every required element;
         - unresolved doubt, missing evidence, or untested assumptions count against the act under review; and
         - reviewers must be independent in function of the original decision and of anyone who benefits from it.
@@ -306,11 +308,12 @@ This file is the constitutional owner of definitions on **materiality and scruti
       - content-based restriction of expression under [Article XI-B](../core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*); and
       - final anti-constitutional misconduct designation under [Chapter Fourteen §6 Violation Axis Slot 7–9 Anti-Constitutional Designation](../core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation).
   - **Out of scope:** this entry does not govern:
-    - ordinary [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) review, which applies everywhere without a heightened trigger;
+    - ordinary [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) review, which applies everywhere without a high-scrutiny trigger;
     - what triggers the standard, which stays with the provisions that call for it;
     - the [Fullest Protective Effect](interpretation_and_compliance.md#defi-i8-fullest-protective-effect) rule for choosing among incorporated texts under [Chapter Two §14.4.3 Incorporation Layer](../core_02.030_constitutional_interpretation.md#1443-incorporation-layer); or
-    - other uses of "heightened" that name a stronger safeguard, weight, priority, or control rather than a review standard, such as heightened safeguards in Chapter Fourteen or heightened priority for habitat.
+    - uses of "heightened" that name a stronger safeguard, weight, priority, or control rather than a review standard, such as heightened safeguards or heightened priority for habitat.
 <a id="heightened-scrutiny-a"></a>
+<a id="high-scrutiny-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
     - **use it here to ask:** whether the harder review actually happened and can be checked by outsiders, not only whether it was announced.
@@ -327,15 +330,16 @@ This file is the constitutional owner of definitions on **materiality and scruti
     - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality)
     - [Contestability](accountability_and_redress.md#defa-s17-contestability)
 
-    **Secondary assessment:** read those measures at the stricter setting this entry requires. Passing ordinary review does not show that heightened or highest scrutiny is passed.
+    **Secondary assessment:** read those measures at the stricter setting this entry requires. Passing ordinary review does not show that high or highest scrutiny is passed.
 <a id="heightened-scrutiny-c"></a>
+<a id="high-scrutiny-c"></a>
 - **What must hold**
-  - **Primary failure:** It is non-compliant, where a provision calls for heightened or highest scrutiny, to:
+  - **Primary failure:** It is non-compliant, where a provision calls for high or highest scrutiny, to:
     - shift the burden onto those affected;
     - rely on a checklist, a favorable cost-benefit estimate on paper, or short-term gain in place of the full review;
     - skip independent review, publication of reasons, or a real chance to challenge; or
     - for highest scrutiny, proceed on unverified evidence, or resolve doubt in favor of the act under review.
-  - **Secondary failure:** treating an ordinary Necessity or Proportionality pass as if it met the heightened setting.
+  - **Secondary failure:** treating an ordinary Necessity or Proportionality pass as if it met high scrutiny.
 
 ---
 

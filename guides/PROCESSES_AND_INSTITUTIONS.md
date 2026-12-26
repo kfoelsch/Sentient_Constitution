@@ -333,7 +333,7 @@ These keep a system able to do its work without waste, judge it by what the whol
 
 - [Chapter Two §9.1.1 Preserve, Expand, and What Does Not Count](../core_02.010_values_principles_continuity_aim.md#911-preserve-expand-and-what-does-not-count): keep the capacity to get things done, and grow it where that saves time, but not by hoarding, faking numbers, or shifting harm.
 - [Chapter Two §9.2 Constitutional Efficiency](../core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency): more real benefit for each hour of sentient time and effort, without cutting corners on rights, truth, safety, or ecology.
-- [Chapter Two §11.1.1 Concentration Threshold Triggers (Adopter-Tunable)](../core_02.010_values_principles_continuity_aim.md#1111-concentration-threshold-triggers-adopter-tunable): published thresholds mark when concentration needs heightened review, intervention, or a structural remedy.
+- [Chapter Two §11.1.1 Concentration Threshold Triggers (Adopter-Tunable)](../core_02.010_values_principles_continuity_aim.md#1111-concentration-threshold-triggers-adopter-tunable): published thresholds mark when concentration needs high scrutiny, intervention, or a structural remedy.
 - [Chapter Two §18 Systemic Evaluation Requirement](../core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement): claims about a process are checked against what the whole system does over time, not a slogan or a snapshot.
 - [Chapter Two §17.6 Standardization](../core_02.050_governance_incentive_application.md#176-standardization): if there is no good reason to do a step differently, use the common, published way; a difference needs a reason.
 
