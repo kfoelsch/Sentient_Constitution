@@ -13,7 +13,7 @@ The full audit gate passed with all of these in the tree. So a renumbering needs
 
 ## 1. The plan (one per move)
 
-Write a dated plan under `project/plans/` with these sections. Reuse the Part D plan (`part_d_article_reorder_plan_2026-12-06.md`) as the worked example.
+Write a dated plan under `project/plans/` with these sections (the Chapter Four Part D reorder plan from moves 1345–1346 in git history is the original worked example):
 
 1. **The mapping.** One table: old number, new number, title, old anchor, new anchor. A reorder is a permutation, and the same numerals must appear on both sides. State it in the `--map` form too (`XX=XVIII,XXI=XIX,…`).
 2. **Counts by file.** Measure them with the counter in `tools/article_renumber_check.py` (`numeral_counts`). Do not count with a loose search: the Part D plan's first figure was wrong by a factor of eight.
@@ -32,7 +32,7 @@ Work in a worktree cut from a fresh `origin/work`, in one sitting, as one move.
 
 1. **Record the base.** `BASE=$(git rev-parse HEAD)`. Save the output of `make audit-report` and `make chapter-number-audit | sort`.
 2. **Move the blocks** in the Rights file. Only the order may change in this step: the multiset of lines must stay the same.
-3. **Renumber in one pass** over the live scope, using the single-regex lookup of move 1319. The Part D record is `tools/one_off/renumber_articles.py`. Read its notes before reusing it: its companion and history handling were wrong.
+3. **Renumber in one pass** over the live scope, using the single-regex lookup of move 1319 (see moves 1345–1346 in git history for the Part D script and its caveats on companion and history handling).
 4. **Do not rename companions** unless the inventory in §1, item 4 says they belong to their Article.
 5. **Leave dated history alone** (the move log, `project/MEMLOG.md`, `TODO.md`, `project/plans/`, `project/reviews/`, `project/analysis/`, `project/trials/`, `evaluation/results/`, `evaluation/external_audit*`). Then run `--remap-history` (§3). It retargets only the links that resolved at base, and it matches them by heading title, never by number.
 6. **Rewrite the reader-facing text** exactly as the plan gives it, and rebuild the charts by hand (VIS-CHART-SYNC-03).

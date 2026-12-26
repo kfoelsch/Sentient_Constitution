@@ -13,7 +13,7 @@ Working files for the people who maintain the Sentient Constitution. Readers do 
 | [trials/agent_cooperative_2026-10-20/CASE_PACKET.md](trials/agent_cooperative_2026-10-20/CASE_PACKET.md) | Fictional cooperative trial packet; separate desk walkthrough and dependency hashes; fresh-session execution pending |
 | [reviews/announcement_interlocks_B04_2026-10-20.md](reviews/announcement_interlocks_B04_2026-10-20.md) | First three full implementation-file reviews, source baseline, fixes and open hybrid-body question |
 | [plans/](plans/) | Working plans for larger changes |
-| [procedures/](procedures/) | Step-by-step procedures for agents, such as [pushing and merging from a Claude Code session](procedures/claude_code_git.md) |
+| [procedures/](procedures/) | Step-by-step procedures for agents, such as [pushing and merging from a Claude Code session](procedures/claude_code_git.md) and [structural migrations](procedures/structural_migration_procedure.md) |
 | [plain_language/](plain_language/) | Plain-language companion for each Article (`Article_<numeral>_plain_language.md`). Not binding; the `core_*` files are |
 
 How to contribute: [CONTRIBUTING.md](../CONTRIBUTING.md).

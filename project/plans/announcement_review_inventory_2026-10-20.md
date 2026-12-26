@@ -93,7 +93,6 @@ Pending means no full pass is claimed by this inventory; prior work may already 
 | [corpus_systems.md](../../corpus_systems.md) | Pending |
 | [doc_architecture.md](../../doc_architecture.md) | Pending |
 | [llms.txt](../../llms.txt) | Pending |
-| [steward_box_review.md](../../steward_box_review.md) | Pending |
 
 ## AI navigation and generated indexes
 
