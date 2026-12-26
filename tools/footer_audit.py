@@ -113,6 +113,7 @@ CORE_CHAIN = (
     "subcore_07.260_public_housing_office.md",
     "subcore_07.270_public_inspection_office.md",
     "subcore_07.280_public_monetary_office.md",
+    "subcore_07.290_public_financial_supervision_office.md",
     "core_08.000_system_alignment_certification_evaluation.md",
     "subcore_08.010_system_classification.md",
     "subcore_08.020_system_alignment_certification_evaluation.md",

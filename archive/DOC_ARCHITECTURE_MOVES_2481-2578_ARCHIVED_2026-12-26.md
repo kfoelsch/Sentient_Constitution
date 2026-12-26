@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2577
+# Archived doc_architecture move history: moves 2481–2578
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -194,3 +194,5 @@ Dated records, archives, and translations keep their wording.
 Committed.
 
 **Two thousand five hundred and seventy-seventh move (Draft Subcore 17-D forum record retention and custody, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings chapter, 1, 2, 3, 4, 5 of [Subcore 17-D forum record retention and custody](../project/translation_drafts/2026-12-26/ch17d_forum_record_retention_custody/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and seventy-eighth move (Draft Chapter Seventeen forum families, escalation, timely resolution, and support, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings existential-risk-and-uncertainty-on-the-forum-case-record, sending-questions-to-constitutional-forums-for-ruling, technical-support-and-preserved-integrity-escalation, interim-protection, interim-hold-on-a-named-sentients-pathway of [Chapter Seventeen forum families, escalation, timely resolution, and support](../project/translation_drafts/2026-12-26/ch17_forum_families_escalation_timeliness_support/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Corrected table cells in the earlier Arabic, Bengali, and Japanese drafts. Published translations and rules remain unchanged. Committed.

@@ -1155,6 +1155,20 @@
       "ordinal_name": "7-AB"
     },
     {
+      "old_id": "Subcore 7-AC (new)",
+      "original_file": "subcore_07.290_public_financial_supervision_office.md",
+      "machine_id": "SUB-07290",
+      "display_id": "S7-AC",
+      "layer": "SUBCORE",
+      "core_home": "07",
+      "title": "7-AC",
+      "destination_file": "subcore_07.290_public_financial_supervision_office.md",
+      "status": "active",
+      "machine_number": "07290",
+      "layer_digit": "0",
+      "ordinal_name": "7-AC"
+    },
+    {
       "old_id": "Subcore 8-B",
       "original_file": "core_08.000_system_alignment_certification_evaluation.md",
       "machine_id": "SUB-08020",

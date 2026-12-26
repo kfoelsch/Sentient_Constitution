@@ -55,7 +55,7 @@ Subcore 7-AB is the constitutional owner of **monetary stability**, **public pay
 **Out of scope:** The office keeps money and payment rails sound. It does not:
 
 - **Fund governments or pick winners:** buy government debt directly from the treasury, fund public spending, or subsidize selected private firms or sectors;
-- **Supervise banks or judge solvency alone:** conduct day-to-day prudential supervision of individual banks, insurers, or credit institutions, which belongs to an independent financial-supervision body;
+- **Supervise banks or judge solvency alone:** conduct day-to-day prudential supervision of individual banks, insurers, or credit institutions, which belongs to the [Subcore 7-AC Public Financial Supervision Office](subcore_07.290_public_financial_supervision_office.md#subcore-7-ac-public-financial-supervision-office);
 - **Compile its own scorecard:** produce official inflation, price, or labor statistics, which belongs to the Public Information Office; or
 - **Police or freeze sentients:** freeze, seize, or deny an individual sentient's payment access without a lawful forum order or a published, challengeable sanction rule enacted under this Constitution.
 
@@ -214,7 +214,7 @@ Public payment infrastructure protects everyday privacy and stays usable in an o
 
 The office may provide emergency liquidity only under strict published conditions:
 
-- **Solvent and collateralized:** lending goes only to an institution independently assessed as solvent by the prudential supervisor, against verifiable collateral valued with published haircuts and at a penalty rate above normal market terms.
+- **Solvent and collateralized:** lending goes only to an institution independently assessed as solvent by the [Subcore 7-AC Public Financial Supervision Office](subcore_07.290_public_financial_supervision_office.md#subcore-7-ac-public-financial-supervision-office), against verifiable collateral valued with published haircuts and at a penalty rate above normal market terms.
 - **No equity bailouts:** liquidity facilities never shield insolvent owners, creditors, or executives from loss. Resolution of an insolvent institution belongs to the prudential supervision and resolution process, not to monetary printing.
 - **Delayed full disclosure:** to avoid triggering a bank panic during an acute crisis, borrower identities may wait for a published emergency-disclosure lag set in adopted implementation text after facility closure, while aggregate facility volume is published weekly and the [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) sees every loan in full at once.
 
@@ -258,6 +258,7 @@ These offices supply official statistics or coordinate open fiscal and reserve r
 These offices watch systemic risk, set open payment standards, or audit this office's accounts:
 
 - **Public Risk Office and Public Standards Office:** [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) receives published systemic liquidity and payment-fragility indicators, and [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office) develops the open technical standards for payment interoperability and cybersecurity.
+- **Public Financial Supervision Office:** [Subcore 7-AC Public Financial Supervision Office](subcore_07.290_public_financial_supervision_office.md#subcore-7-ac-public-financial-supervision-office) provides independent solvency opinions before emergency liquidity is extended and coordinates payment continuity during an orderly resolution, while remaining strictly separate from monetary policy.
 - **Public Audit Office:** [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) audits the office's balance sheet, collateral valuations, emergency liquidity facilities, and surplus remittances.
 
 <a id="8-records-audit-and-challenge"></a>
@@ -339,4 +340,4 @@ A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading 
 
 **Previous file:** [subcore_07.270_public_inspection_office.md](subcore_07.270_public_inspection_office.md)
 
-**Next file:** [core_08.000_system_alignment_certification_evaluation.md](core_08.000_system_alignment_certification_evaluation.md)
+**Next file:** [subcore_07.290_public_financial_supervision_office.md](subcore_07.290_public_financial_supervision_office.md)
