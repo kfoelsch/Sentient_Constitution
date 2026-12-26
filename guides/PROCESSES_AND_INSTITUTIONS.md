@@ -92,7 +92,7 @@ The twelve processes are grouped under six topics. Within each topic they keep c
 
 #### 1.4.1 Bringing and deciding a forum case
 
-- **Where:** [Chapters Fifteen](../core_15.000_forum.md) and [Seventeen](../core_16.000_forum_families_escalation_timeliness_support.md), [Subcores 15-A](../subcore_15.010_forum_intake_default_venue.md), [16-B](../subcore_15.020_forum_case_seats_contest_routing.md), [17-A to 17-D](../subcore_16.010_shared_technical_standards.md).
+- **Where:** [Chapters Fifteen](../core_15.000_forum.md) and [Sixteen](../core_16.000_forum_families_escalation_timeliness_support.md), [Subcores 15-A](../subcore_15.010_forum_intake_default_venue.md), [16-B](../subcore_15.020_forum_case_seats_contest_routing.md), [17-A to 17-D](../subcore_16.010_shared_technical_standards.md).
 - **What happens:** A matter is filed free of charge, routed by its primary stakes to one forum family, heard inside the window for its tier, and decided with published reasons.
 - **Principles that bear most:**
   - [Chapter Two §3.1.1](../core_02.000_values_principles.md#311-access-and-opportunity) (access paths must be usable in practice);
@@ -150,7 +150,7 @@ The twelve processes are grouped under six topics. Within each topic they keep c
 
 #### 1.6.2 Expanding, ranking against other law, and incorporating
 
-- **Where:** [Chapters Twenty-Two](../core_22.000_expansion_supremacy.md) and [Twenty-Four](../core_23.000_incorporation.md).
+- **Where:** [Chapters Twenty-Two](../core_22.000_expansion_supremacy.md) and [Twenty-Three](../core_23.000_incorporation.md).
 - **What happens:** Protection may be added freely; these chapters set how this Constitution sits beside other legal orders and how an adopter incorporates it.
 - **Principles that bear most:**
   - [Chapter Two §14.1](../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (relabeling or rerouting an act does not escape its duties); and

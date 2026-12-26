@@ -23,8 +23,8 @@
 - This file covers purpose and why (§§1–2), binding orders and who carries them out (§§3–4), time limits and evasion (§§5–6), delivery limits (§7), and routing to special enforcement (§8).
 - Downstream:
   - **Enforcement subcores:**
-    - [Subcore 18-A — Special Enforcement](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement) (S17-A);
-    - [Subcore 18-B — Special Enforcement Procedure](subcore_18.020_special_enforcement_procedure.md#subcore-18-b-special-enforcement-procedure) (S17-B);
+    - [Subcore 18-A — Special Enforcement](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement) (S18-A);
+    - [Subcore 18-B — Special Enforcement Procedure](subcore_18.020_special_enforcement_procedure.md#subcore-18-b-special-enforcement-procedure) (S18-B);
     - [Subcore 18-C — Domestic Violence and Coercive Control](subcore_18.030_domestic_violence_and_coercive_control.md#subcore-18-c-domestic-violence-and-coercive-control);
     - [Subcore 18-D — Safeguards for Those at Risk of Violence and Survivors](subcore_18.040_violence_risk_and_survivor_safeguards.md#subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors).
   - **Shared safeguards:** [Subcore 18-E — Trauma-Informed Participation, Safe Contact, and Data Protection](subcore_18.050_trauma_informed_participation_safe_contact_and_data_protection.md#subcore-18-e-trauma-informed-participation-safe-contact-and-data-protection).

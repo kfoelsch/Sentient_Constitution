@@ -38,7 +38,7 @@ This file is the constitutional owner of definitions on **standing** under [Chap
   - [Adjudication and Dispute Resolution](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution),
   - [Subcore 10-D §6](../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (S10-D §6),
   - [Chapter Twelve §3.2](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (12.000 §3.2), and
-  - [Chapter Fourteen](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (S17-A) where materially implicated.
+  - [Chapter Fourteen](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) where materially implicated.
 - Downstream: [Chapter One §8.2 How the Full Chain Fits Together](../core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (*binding chain map for the Chapters Fourteen through Twenty pipeline*).
 
 </details>
@@ -107,7 +107,7 @@ See **Anti-Segmentation Principle**.
 
 - Canonical owner: numeric slot assignment remains with the
   - [Subcore 10-D §8 unified scale](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (S10-D §8), controlled only by verified impact.
-  - [Chapter Fourteen](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (S17-A), especially its
+  - [Chapter Fourteen](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000), especially its
   - [Chapter Fourteen §3](../core_14.000_misconduct_designation.md#3-how-designation-decisions-work--continuity-and-tetrad-capture-frame) (14.000 §3),
   - [criteria set](../core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale),
   - [designation analysis](../core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation), and
@@ -1164,7 +1164,7 @@ See **Anti-Segmentation Principle**.
   - [Auditability](transparency_and_audit.md#defo11-auditability),
   - [Contestability](accountability_and_redress.md#defa-s17-contestability), and
   - [Adjudication and Dispute Resolution](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution). For a Subcore 10-D Violation Axis slot 7, 8, or 9,
-  - [Chapter Fourteen](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (S17-A) may add the corresponding anti-constitutional-misconduct designation but does not assign the numeric slot.
+  - [Chapter Fourteen](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) may add the corresponding anti-constitutional-misconduct designation but does not assign the numeric slot.
 
 </details>
 

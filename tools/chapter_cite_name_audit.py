@@ -57,7 +57,7 @@ CHAPTER_WORD = (
     r"Nineteen|Eighteen|Seventeen|Sixteen|Fifteen|Fourteen|Thirteen|Twelve|Eleven|Ten|"
     r"Nine|Eight|Seven|Six|Five|Four|Three|Two|One"
 )
-CHAPTER_RE = re.compile(rf"\bChapters?\s+(?:{CHAPTER_WORD})\b")
+CHAPTER_RE = re.compile(rf"\bChapters?\s+(?:{CHAPTER_WORD})(?![-\w])")
 LINK_RULE = "CHAPTER-LINK-NUMBER-01"
 _ONES = ["One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine"]
 WORD_NUMBER = {

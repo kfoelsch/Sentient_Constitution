@@ -423,7 +423,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
   - [Chapter Six §8 Emergency and Urgent Action](../core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8) (*seat ownership and separation under emergency action*);
   - [Chapter Sixteen §6 Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (16.000 §6) and [§7 Escalation Chain, Capacity, and Emergency Succession](../core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) (16.000 §7) (*emergency clocks, continuation discipline, and emergency panels*);
   - [Chapter Seventeen §8 Emergencies](../core_17.000_assemblies.md#8-emergencies) (17.000 §8) (*assembly emergency rules*); and
-  - [Subcore 18-F §11 Powers That Expire](../subcore_18.060_exceptional_powers_oversight.md#11-powers-that-expire) (S17-F §11) (*expiring exceptional powers*).
+  - [Subcore 18-F §11 Powers That Expire](../subcore_18.060_exceptional_powers_oversight.md#11-powers-that-expire) (S18-F §11) (*expiring exceptional powers*).
 - Cluster component: [Emergency and Contingency Cluster](safety_resilience_emergency.md#defc-s5-emergency-and-contingency-cluster).
 - Read with:
   - [Emergency and Contingency](safety_resilience_emergency.md#defc-s52-emergency-and-contingency),
