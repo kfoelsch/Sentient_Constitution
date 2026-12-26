@@ -8,7 +8,7 @@ Unreviewed draft. English source SHA-256: 7ca6a125b02789787c1be11756abdd72df3956
 
 ## சுவடு
 
-- அதிகாரப்பூர்வ உரிமையாளர்: [அத்தியாயம் பதினேழு §5](../../../../core_17.000_forum_families_escalation_timeliness_support.md#class-repair-window).
+- அதிகாரப்பூர்வ உரிமையாளர்: [அத்தியாயம் பதினாறு §5](../../../../core_15.000_forum_families_escalation_timeliness_support.md#class-repair-window).
 - மேல்நிலை: [காலத்தன்மை](../../../../definitions/apex_timeliness_leg.md#timeliness-constitutional); **Article XXX-C**.
 - குழுக் கூறு: இல்லை.
 - இதனுடன் படிக்க: [சரியான நேரத் தீர்வு](../../../../definitions/accountability_and_redress.md#defa-s121-timely-resolution), [பொருள்தன்மை அடுக்கு](../../../../definitions/materiality_and_scrutiny.md#defc-i27-materiality-tier), [உள்வரவு இலக்கு](../../../../definitions/timing_and_urgency.md#defc-i24-intake-target), [சாசனப் பங்கு வரைபடம்](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map).
@@ -19,8 +19,8 @@ Unreviewed draft. English source SHA-256: 7ca6a125b02789787c1be11756abdd72df3956
   - **உள்ளடக்கம்:** பொறுப்பான தரப்பின் வகுப்புடன் பொருந்தும் அடுக்கிலிருந்து பெறப்படும் பதிலளிப்பு, தீர்வு ஆகிய இரு காலவரம்புகளுக்குள், அது பொறுப்பான அரசியலமைப்புச் செயல்முறை முறிவைச் சரிசெய்ய வேண்டிய காலம். முறிவு என்பது தேவையான பதவி காலியாகுதல் அல்லது செயல்பட இயலாமை; தேவையான Charter Role Map, System Charter அல்லது Institutional Charter; வெளிப்படுத்தல் அல்லது பிற வெளியிடப்பட்ட ஆவணம் காணாமற்போதல் அல்லது காலாவதியாகுதல்; அல்லது தேவையான படி நின்றுபோதல்.
   - **விதி:** பதிவுசெய்யப்பட்ட அறிவிப்பிலிருந்து காலவரம்புகளைக் கணக்கிட்டு, பொறுப்பான தரப்பின் வகுப்புக்குரிய அடுக்கைப் பயன்படுத்துக.
   - **தற்காப்பு அல்ல:** பதிவு செய்யப்படாத அல்லது குறிப்பிடப்படாத காலக்கெடு இந்தச் சாளரத்தை நிறுவாது.
-  - **வெளிவட்டம்:** விவகாரத்தின் merits குறித்த சர்ச்சைகள் அதன் பொருள்தன்மை அடுக்கைப் பின்பற்றும்; தனிப்பட்ட காலக்கெடு கொண்ட குறிப்பிட்ட விதி பொருந்தும் முறிவுகள்; மேலும் [Subcore 17-B §3](../../../../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) தனது அதிகாரப்பூர்வ இடத்தில் கூறும் கால அளவுகள்.
-  - **சார்புகள்:** [சரியான நேரத் தீர்வு](../../../../definitions/accountability_and_redress.md#defa-s121-timely-resolution), [பொருள்தன்மை அடுக்கு](../../../../definitions/materiality_and_scrutiny.md#defc-i27-materiality-tier). விதி [அத்தியாயம் பதினேழு §5](../../../../core_17.000_forum_families_escalation_timeliness_support.md#class-repair-window)-இல் உள்ளது; இங்கு அத்தியாயம் மூன்றின் பொருள் தரப்படுகிறது.
+  - **வெளிவட்டம்:** விவகாரத்தின் merits குறித்த சர்ச்சைகள் அதன் பொருள்தன்மை அடுக்கைப் பின்பற்றும்; தனிப்பட்ட காலக்கெடு கொண்ட குறிப்பிட்ட விதி பொருந்தும் முறிவுகள்; மேலும் [Subcore 15-B §3](../../../../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) தனது அதிகாரப்பூர்வ இடத்தில் கூறும் கால அளவுகள்.
+  - **சார்புகள்:** [சரியான நேரத் தீர்வு](../../../../definitions/accountability_and_redress.md#defa-s121-timely-resolution), [பொருள்தன்மை அடுக்கு](../../../../definitions/materiality_and_scrutiny.md#defc-i27-materiality-tier). விதி [அத்தியாயம் பதினாறு §5](../../../../core_15.000_forum_families_escalation_timeliness_support.md#class-repair-window)-இல் உள்ளது; இங்கு அத்தியாயம் மூன்றின் பொருள் தரப்படுகிறது.
 <a id="class-repair-window-a"></a>
 - **அளவிடலும் மதிப்பீடும்**
   - **முதன்மை அளவீடு:** [காலத்தன்மை அளவீட்டுக் குடும்பம்](../../../../definitions/apex_timeliness_leg.md#measuring-timeliness).

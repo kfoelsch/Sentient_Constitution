@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: 8c956f5cd1cae5af96c1b1ea3860df9b0c4c77e92e79249dc1aa729c336c68ce -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: c54087fd8caa85505600f3fe46875f76b180ace4782163535c4af83cbc216081 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,5 +28,5 @@
 Chương để lại:
 
 - hệ quả đóng góp cho [Chương Mười một](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences);
-- thứ tự quyết định cho [Tiểu lõi 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) và tác động tư cách cuối cùng cho Chương Mười chín, cùng với
+- thứ tự quyết định cho [Tiểu lõi 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) và tác động tư cách cuối cùng cho Chương Mười tám, cùng với
 - việc xác định hành vi chống hiến pháp cho các phát hiện đủ điều kiện ở mức 7 đến 9 cho [Chương Mười bốn](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation).

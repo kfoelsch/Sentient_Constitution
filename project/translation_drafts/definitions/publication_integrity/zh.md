@@ -9,7 +9,7 @@
 <summary><strong><span style="color: #2563eb;">溯源 / 来源关系</span></strong></summary>
 
 - 下游：
-  - [Chapter Twenty-Two §6 Procedural Test 2](../core_22.000_amendment_ratification.md#6-procedural-test-2--procedural-validity-and-publication-integrity) (22.000 §6)（*拟议修正案*）以及 [§3.2 Proposal, Hearing, and Comment Window](../core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (29.000 §3.2)；
+  - [Chapter Twenty-One §6 Procedural Test 2](../core_20.000_amendment_ratification.md#6-procedural-test-2--procedural-validity-and-publication-integrity) (21.000 §6)（*拟议修正案*）以及 [§3.2 Proposal, Hearing, and Comment Window](../core_20.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (29.000 §3.2)；
   - [Subcore 7-B §6 Timing, Response, and No Veto](../subcore_07.020_public_policy_office.md#6-timing-response-and-no-veto)（*决策前发布的评估*）；以及
   - 任何其他在公开征求意见后决定拟议[重大约束性行为](governance_architecture.md#defa-s33-materially-binding-act)的程序。
 - 与以下内容一并阅读：
@@ -32,7 +32,7 @@
       - **完整：**发布内容说明：
         - **提案与变更：**拟议的确切文本或条款、提案范围，以及其要变更的条款或规则；
         - **影响与回应：**可能受影响者及影响方式、预期效果，以及回应和提出异议的途径；以及
-        - **程序特定的补充内容：**主管程序要求的任何额外要素（修正案须包括 [Chapter Twenty-Two §5 Burden of Justification and Public Traceability](../core_22.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability) 所要求的理由）。
+        - **程序特定的补充内容：**主管程序要求的任何额外要素（修正案须包括 [Chapter Twenty-One §5 Burden of Justification and Public Traceability](../core_20.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability) 所要求的理由）。
       - **具体：**细节充分，使受影响读者能够判断自身将发生何种变化，并提出具体异议。
       - **及时：**须至少在决定前一个完整的指定回应期限发布。主管程序负责指定期限并根据重要性调整；期限不得短于主管程序或 [CJS-0.105 §4 Time-Window Names](../corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names) 规定的底线。
       - **位于正式记录路径：**发布在决定所依据的[正式记录路径](accountability_and_redress.md#defa-s117-record-integrity)上，并依照 [Record Integrity](accountability_and_redress.md#defa-s117-record-integrity) 保存，以便日后重建提案内容、发布时间及其具体措辞。
@@ -42,7 +42,7 @@
   - 所需谨慎程度随行为的重要性调整。重要性较低的事项可以采用简短通知和较短期限。对具有重大约束力的行为，任何调整都不得省略确切文本、有记录的变更或回应途径。
   - **范围外：**
     - **实体内容与决策权限：**提案在实体上是否正确、谁有权决定以及如何权衡回应，仍由主管程序负责；
-    - **最初的紧急措施：**紧急措施适用其自身规则（[Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)），但是否继续或永久化的任何决定均完整适用发布完整性；以及
+    - **最初的紧急措施：**紧急措施适用其自身规则（[Chapter Sixteen §5.1 Emergency Measures and Continuation Burden](../core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)），但是否继续或永久化的任何决定均完整适用发布完整性；以及
     - **为保护而扣留的材料：**根据隐私、安全或安保规则扣留的材料应予以描述而非展示，正式记录视图依 [Record Integrity](accountability_and_redress.md#defa-s117-record-integrity) 处理。
 <a id="publication-integrity-constitutional-a"></a>
 - **衡量与评估方式**

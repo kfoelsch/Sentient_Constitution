@@ -1,6 +1,6 @@
 <!-- locale: th -->
 <!-- source-file-sha256: 9afd6b9242c04da1b47bbc495a89a8182bc279127cc66e6f36f213d09c10ed8d -->
-<!-- canonical-section-sha256: b928aae95232d0127bdae90b183685e33be0ed26c3f4d7c34bf4c030c618c891 -->
+<!-- canonical-section-sha256: 31b3468f3fa56cec21f13e994d92081a4f5168789915cb1355e7eaedbb5c5be2 -->
 <!-- source-title: 5.1 Capacity Figures and Thresholds -->
 <!-- source-anchor: #51-capacity-figures-and-thresholds -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,6 +22,6 @@
 - **สิ่งที่เริ่ม:**
   - **เจ้าหน้าที่ยืม:** สำนักงานสำรองช่วยเหลือสาธารณะให้ยืมสมาชิกกองสำรองเมื่อตัวเลขใกล้เกณฑ์ตาม [อนุมูลย่อย 7-M §6.2 การติดตามบุคลากร](subcore_07.130_public_backup_office.md#62-watching-staffing)
   - **งานเพิ่ม:** ตาม [§5 กำลังฉุกเฉินและงานเพิ่ม](#5-emergency-capacity-and-surge) เริ่มเมื่อตัวเลขเกินเกณฑ์กำลังและจบเมื่อต่ำกว่าเกณฑ์เตือน และ
-  - **ส่งมอบ:** เริ่มตาม *เกินกำลัง* ใน [อนุมูลย่อย 20-G §4 การเริ่มส่งมอบ](subcore_20.070_public_function_handover.md#4-starting-a-handover) เมื่อทั้งเจ้าหน้าที่ยืมและงานเพิ่มไม่อาจรักษาองค์กรให้อยู่ในเกณฑ์กำลัง
+  - **ส่งมอบ:** เริ่มตาม *เกินกำลัง* ใน [อนุมูลย่อย 19-G §4 การเริ่มส่งมอบ](subcore_19.070_public_function_handover.md#4-starting-a-handover) เมื่อทั้งเจ้าหน้าที่ยืมและงานเพิ่มไม่อาจรักษาองค์กรให้อยู่ในเกณฑ์กำลัง
 
 การแสดงตัวเลขกำลังผิดจัดการตาม *การคัดค้านและต้านการบิดเบือน* ใน [§5.2 การเริ่มและจบงานเพิ่ม](#52-starting-and-ending-a-surge)

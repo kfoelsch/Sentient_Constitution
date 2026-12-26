@@ -1,6 +1,6 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 60c7491a897a97b7bfdc274b8c25e086ab5ccb7522ce3afd34dadf53b21feae5 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: f7393408e3393d210dc9575f56d7a3cfc955af67c53c8843609be3ec356517af -->
 <!-- source-title: 8. Handling a Standing Record -->
 <!-- source-anchor: #8-handling-a-standing-record -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,12 +28,12 @@
   - **முறையீடு:**
     - [சவால் செய்யக்கூடிய தன்மை](definitions/accountability_and_redress.md#defa-s17-contestability) மற்றும்
     - [உறுப்புரை XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*பதிவில் எழுப்பிய முறையீடு எந்தத் தாக்கலுக்கும் முன் பதிவு செய்யப்பட்டு அனுப்பப்படும்*)
-    - [பதினாறாம் அத்தியாயம் §5](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (16.000 §5) (*மன்றத்தை அடைந்த பதிவுகளின் முறையீடுகள்*)
+    - [பதினைந்தாம் அத்தியாயம் §5](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (15.000 §5) (*மன்றத்தை அடைந்த பதிவுகளின் முறையீடுகள்*)
   - **காலமும் பிரதிகளும்:**
-    - [பதினேழாம் அத்தியாயம் §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*காப்பால் நீட்டிக்க முடியாத அடுக்குக் காலங்கள்*) மற்றும்
+    - [பதினாறாம் அத்தியாயம் §5](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*காப்பால் நீட்டிக்க முடியாத அடுக்குக் காலங்கள்*) மற்றும்
     - [உறுப்புரை XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*இயங்கிணைவு, எடுத்துச் செல்லும் திறன், வெளியேற்ற ஒருமைப்பாடு*) (*ஒருவரின் பதிவுப் பிரதியில் விடக்கூடியவை*)
     - [உறுப்புரை XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*காலத்தே தீர்வும் தாமதத் தடைக் குறைந்தபட்சமும்*); மற்றும்
-    - [துணைப்பிரிவு 17-D §4 தக்கவைப்பு வகுப்புகளும் உடல் காப்பும்](subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) (*இன்றியமையாத பதிவுகளும் அவற்றின் உடல் பிரதிகள் உள்ள இடங்களும்*)
+    - [துணைப்பிரிவு 16-D §4 தக்கவைப்பு வகுப்புகளும் உடல் காப்பும்](subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) (*இன்றியமையாத பதிவுகளும் அவற்றின் உடல் பிரதிகள் உள்ள இடங்களும்*)
 - கீழ்நிலைச் சுட்டிகள்: [துணைப்பிரிவு 10-D §3 கேள்வி 2 §7 மற்றும் இப்பகுதியில் உள்ளிடப்பட்ட பதிவுகளை மட்டுமே அளவிடுகிறது](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it); [துணைப்பிரிவு 10-F நிலை ஒருங்கிணைப்பு](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*கேள்வி 3 விளைவுகள் பெயரிடப்பட்ட பதிவைச் சென்றடைகின்றன*).
 
 </details>

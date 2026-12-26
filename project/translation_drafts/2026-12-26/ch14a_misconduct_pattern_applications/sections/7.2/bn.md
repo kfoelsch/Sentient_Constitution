@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 952c3f71fdd22e38754bf2080912d1ee08d558738884fef1c73b6c5d005fa190 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 742706d910cf45821fa771932f88c7e5b1491b7fd5bcdb0c8193476a1c69b556 -->
 <!-- source-title: 7.2 Infrastructure Denial, Destruction, or Dependency Cutoff Conduct -->
 <!-- source-anchor: #72-infrastructure-denial-destruction-or-dependency-cutoff-conduct -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -24,7 +24,7 @@
       - [অনুচ্ছেদ XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*নির্ভরযোগ্যতা ও বিশ্বাসযোগ্যতার ভিত্তি*),
       - [অনুচ্ছেদ XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*নিরীক্ষা, স্বচ্ছতা ও স্বাধীন যাচাই*), এবংadopted
     - **তত্ত্বাবধান:**
-      - **[CS-20.305 — গুরুত্বপূর্ণ ব্যবস্থার তত্ত্বাবধান](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)**, **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*ব্যবস্থার জীবনচক্র*), ও **[**CS-8.305**](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery)** (*ব্যবস্থা শ্রেণিবিন্যাসের প্রক্রিয়া*) এবং **[উপখণ্ড 8-A — ব্যবস্থা শ্রেণিবিন্যাস](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** প্রাসঙ্গিক ক্ষেত্রে অবকাঠামো, নির্ভরতা, নির্ভরযোগ্যতা ও শ্রেণিবিন্যাসের নিয়ন্ত্রণের জন্য।
+      - **[CS-19.305 — গুরুত্বপূর্ণ ব্যবস্থার তত্ত্বাবধান](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)**, **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*ব্যবস্থার জীবনচক্র*), ও **[**CS-8.305**](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery)** (*ব্যবস্থা শ্রেণিবিন্যাসের প্রক্রিয়া*) এবং **[উপখণ্ড 8-A — ব্যবস্থা শ্রেণিবিন্যাস](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** প্রাসঙ্গিক ক্ষেত্রে অবকাঠামো, নির্ভরতা, নির্ভরযোগ্যতা ও শ্রেণিবিন্যাসের নিয়ন্ত্রণের জন্য।
 - **সংশ্লিষ্ট ধরন ও নির্দেশনা:**
   - সংশ্লিষ্ট ধরন: [§7.1](#71-concentration-based-subversion-criteria-interaction) যেখানে অবকাঠামো নিয়ন্ত্রণ দখল বা নির্ভরতার অপব্যবহার ঘটায়; [§5.2](#52-unlawful-or-unconstitutional-command-conduct) যেখানে আচরণ আদেশ, স্বয়ংক্রিয়তা বা প্রযুক্তির মাধ্যমে প্রয়োগ করা হয়; [§6.2](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) যেখানে অবকাঠামোসংক্রান্ত আচরণের জবাবদিহি দমন করা হয়।
   - বিষয় নির্দেশনা (একসঙ্গে পাঠ বাধ্যতামূলক): [দ্বাদশ অধ্যায় §4.5 বিশেষ বিধিনিষেধ](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*অবকাঠামো বঞ্চনা বা নির্ভরতা বিচ্ছিন্ন করার ক্ষেত্রে প্রশ্ন 3-এর শর্তাধীন পথের লকে পাঠানো, কেবল সাধারণ লক*)।
@@ -227,6 +227,6 @@
 এই উপধারা নিচের কাজগুলো করে **না**
 - জনসেবা প্রতিষ্ঠানের মালিকানার সাধারণ নিয়ম সৃষ্টি;
 - সব বর্জন বা নিরাপত্তা নিয়ন্ত্রণ নিষিদ্ধ করা; অথবা
-- চতুর্থ অধ্যায়, ষোড়শ অধ্যায়, গৃহীত ব্যবস্থার প্রোটোকল বা বাস্তবায়ন আইন থেকে অবকাঠামোর কার্যক্রম সরানো।
+- চতুর্থ অধ্যায়, পঞ্চদশ অধ্যায়, গৃহীত ব্যবস্থার প্রোটোকল বা বাস্তবায়ন আইন থেকে অবকাঠামোর কার্যক্রম সরানো।
 
 এটি নামকৃত ধরনটির মূল্যায়নকে এই ফাইলের বিদ্যমান ACMD মানদণ্ড ও যথাযথ প্রক্রিয়ার সুরক্ষায় পাঠায়।

@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: fbb7981ea0db8eed3253de79c38136a9314978ee84f68ca3c558da08a6913b81 -->
+<!-- canonical-section-sha256: cf4d3d788aaceae4854a6898dc04aeb2750772d44f8be50e036cf6b4be97afa9 -->
 <!-- source-title: Article VIII-G: Non-Separation -->
 <!-- source-anchor: #article-viii-g-non-separation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Truy nguyên</span></strong></summary>
 
 - Thượng nguồn: Các nguyên tắc: [Chương Hai §7.1 Kỷ luật giới hạn](core_02.000_values_principles.md#71-limitation-discipline), [§12.1.3 Tính tương xứng](core_02.020_interaction_interpretation.md#1213-proportionality) (khả năng đảo ngược khi có bất định), và [§12.1.5 Nguyên tắc hạn chế ít nhất, có giới hạn thời gian và có thể rà soát](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
-- Hạ nguồn: **VIII-A** (*Quan hệ gia đình và chăm sóc*); **VIII-E** (*Hữu thể có cảm nhận phái sinh và quan hệ với hệ thống mẹ*); **VIII-F** (*Hữu thể có cảm nhận đang phát triển, lợi ích tốt nhất và năng lực tăng dần*); **XVII-E / XVII-F**; Chương Hai mươi mốt.
+- Hạ nguồn: **VIII-A** (*Quan hệ gia đình và chăm sóc*); **VIII-E** (*Hữu thể có cảm nhận phái sinh và quan hệ với hệ thống mẹ*); **VIII-F** (*Hữu thể có cảm nhận đang phát triển, lợi ích tốt nhất và năng lực tăng dần*); **XVII-E / XVII-F**; Chương Hai mươi.
 - Đọc cùng: [Gia đình, chăm sóc, tự chủ sinh sản và khởi tạo](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) (chủ đề nhóm); khái niệm *Không chia tách* tại Chương Ba.
 
 </details>
@@ -43,5 +43,5 @@
   - Việc chia tách được ngụy trang dưới tên gọi ngừng hỗ trợ, cho nghỉ hưu, hoàn nguyên hoặc cấu hình lại vận hành cũng chịu sự điều chỉnh về tính liên tục của Sàn Quyền theo **Điều XVII-E** (*Hệ thống tự chủ cao và tính toàn vẹn của quy trình qua công cụ*) / **Điều XVII-F** (*Nền tảng khả năng phục hồi và tự sửa chữa*), và không thoát khỏi phạm vi Điều này.
 - **Gánh nặng chứng minh và chứng cứ:** Việc chia tách được trình bày dưới lý do an toàn hoặc quản lý rủi ro vẫn phải chịu cùng các phép thử; bên đề nghị chia tách chịu gánh nặng chứng minh và phải có chứng cứ tương thích với khả năng kiểm toán.
 - **Rà soát và khắc phục:**
-  - Việc chia tách kéo dài hoặc bền vững phải được rà soát định kỳ bắt buộc theo **Chương Hai mươi mốt**.
+  - Việc chia tách kéo dài hoặc bền vững phải được rà soát định kỳ bắt buộc theo **Chương Hai mươi**.
   - Việc chia tách sai trái làm phát sinh quyền **Khắc phục và sửa chữa** theo **Chương Ba**.

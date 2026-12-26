@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: 98d8ee26b96fa0925607c6109c8a1fd87e67d37e6685cd93db6e244364c81778 -->
-<!-- canonical-section-sha256: 645f0ce578a4dddf051cf5bc2cf5d264dbdd2a9a0a2ab4fc6b10753f86787091 -->
+<!-- canonical-section-sha256: b527f769d2dd92470028e69b4febce9dbc6a6e5e63adc6953a281ae7e81157e9 -->
 <!-- source-title: 9. Act Records and Attributable Handoffs -->
 <!-- source-anchor: #9-act-records-and-attributable-handoffs -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -18,7 +18,7 @@
   - [귀속 가능한 조치](definitions/accountability_and_redress.md#defa-s12-attributable-action);
   - [귀속 무결성](definitions/accountability_and_redress.md#defa-s13-attribution-integrity);
   - [기록 무결성](definitions/accountability_and_redress.md#defa-s118-record-integrity).
-- 후속 적용: [CS-20.305 §10 검사 가능하고 귀속 가능한 행위](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action); [S6-A §6 — 공유 좌석 규칙](subcore_06.010_constitutional_lanes.md#ci-46-shared-seat-rules); §9; [`materially_binding_act_record.schema.json`](implementation/schemas/materially_binding_act_record.schema.json) (*기계 검증이 가능한 기본 형식으로 절차를 지원하며 두 번째 정의는 아님*).
+- 후속 적용: [CS-19.305 §10 검사 가능하고 귀속 가능한 행위](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action); [S6-A §6 — 공유 좌석 규칙](subcore_06.010_constitutional_lanes.md#ci-46-shared-seat-rules); §9; [`materially_binding_act_record.schema.json`](implementation/schemas/materially_binding_act_record.schema.json) (*기계 검증이 가능한 기본 형식으로 절차를 지원하며 두 번째 정의는 아님*).
 - 함께 읽기: [§5 잘못된 좌석으로의 이관](#5-wrong-seat-routing); [S3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
 </details>
 

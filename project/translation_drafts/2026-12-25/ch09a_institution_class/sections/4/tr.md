@@ -1,6 +1,6 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: 0001dd51af3c357b0519d7ab8810c05abf9dd7ea2016bd9f60feb22237e1f736 -->
-<!-- canonical-section-sha256: c8f416cdfffa156775194419425c8a46a0663a5011e4c07e8d0fef290103af2d -->
+<!-- source-file-sha256: f3344c49915409bdf5b707fb699b18cd45f1fc4891649dc50d2cf7f55a3c4f89 -->
+<!-- canonical-section-sha256: c043da3c4bafdf0913a479d69d62b15a5ff3038a75b0b85aa51b39710ec64bfc -->
 <!-- source-title: 4. The Eight Evaluation Items -->
 <!-- source-anchor: #4-the-eight-evaluation-items -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -75,13 +75,13 @@ Her sertifikasyon geçişi, [Alt çekirdek 9-B §4 Tüm Kurum Sertifikasyonu De�
        - **CI-6.210** uyarınca çatışma, ele geçirme ve yolsuzluktan uzak kalmalı (*Çatışma bütünlüğü, ele geçirmeyi ve yolsuzluğu önleme*);
        - **CI-4.205** uyarınca açık ve erişilebilir olmalı (*Saydamlık, katılım ve erişilebilir itiraz ve hizmet yolları*);
        - **CI-4.215** uyarınca kaynak ve teşvikleri sağlam biçimde kullanmalı (*Kaynak gözetimi ve teşvik bütünlüğü*) ve
-       - **CI-19.210** uyarınca zararı giderebilmeli (*Giderim sistemleri ve kurumsal telafi kapasitesi*).
+       - **CI-18.210** uyarınca zararı giderebilmeli (*Giderim sistemleri ve kurumsal telafi kapasitesi*).
      - **Kendi süreçleri:** hiçbir sistem dışında işlettiği her süreç, [Alt çekirdek 2-A Süreç İzleme ve İstatistiksel Süreç Kontrolü](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires) içindeki izleme sınıfının gerektirdiği şekilde izlenir ve sinyalleri araştırılıp düzeltilmiştir. Gerekli izlemenin eksik veya yanlış bildirilmiş olması bulgudur. Sistem içindeki süreç, [Alt çekirdek 8-B §4.5 Sistem Sınıfına Göre Görevler](subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class) uyarınca o sistemin sertifikasyonunda test edilir.
      - **Denetim akışı:** A, B veya C Sınıfı kurum, [Alt çekirdek 7-G §4.2 Otomatik Denetim Bilgisi](subcore_07.070_public_audit_office.md#42-automatic-audit-information) uyarınca Kamu Denetim Ofisine gereken otomatik akışı sürdürür; akış eksiksiz ve filtresizdir.
-     - **Gözetici görevleri:** kurum [§6 Gözetici Olarak Sınıflandırma](#6-classification-as-steward) uyarınca Kritik Sistem Gözeticisi ise, [CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Kritik Sistem Gözetimi*) görevlerini kendi [gözetim düzeyinde](#7-stewardship-criticality-levels) fiilen yerine getirir. Gözetici testini karşılayıp kendisini öyle görmeyen kurum bulgudur.
+     - **Gözetici görevleri:** kurum [§6 Gözetici Olarak Sınıflandırma](#6-classification-as-steward) uyarınca Kritik Sistem Gözeticisi ise, [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*Kritik Sistem Gözetimi*) görevlerini kendi [gözetim düzeyinde](#7-stewardship-criticality-levels) fiilen yerine getirir. Gözetici testini karşılayıp kendisini öyle görmeyen kurum bulgudur.
    - **İşleyen yollar:**
      - Kurumsal metinden doğan görevler için test, kurumun gözetim, hesap verebilirlik, katılım ve zamanlılık yollarının var olup olmadığını, fiilen kullanılıp kullanılamadığını ve kurumun belirttiği sürelerde yanıt verip vermediğini sorar.
-     - Bu süreler kurum sınıfının taban sürelerinden ([Madde XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Zamanında Çözüm ve Gecikme Karşıtı Taban*) ve [Alt çekirdek 17-B §3 Aşama Hedefleri ve Üst Sınırlar](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) içindeki eşleşen düzey hedefleri) uzun olamaz. Daha uzun beyan edilen süre kendi başına bulgudur.
+     - Bu süreler kurum sınıfının taban sürelerinden ([Madde XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Zamanında Çözüm ve Gecikme Karşıtı Taban*) ve [Alt çekirdek 16-B §3 Aşama Hedefleri ve Üst Sınırlar](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) içindeki eşleşen düzey hedefleri) uzun olamaz. Daha uzun beyan edilen süre kendi başına bulgudur.
      - Yalnızca kâğıt üzerinde var olan, erişilemeyen ve zamanında yanıtlanmayan yolların her biri bulgudur.
    - Görevler ilgili metinlerde kalır ve tekrarlanmadan alıntılanır. 3 ila 5. maddelerde bulunan bir olgu burada yeniden bulunmaz.
 

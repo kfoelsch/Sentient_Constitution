@@ -12,7 +12,7 @@
 
 <!-- §7.2 canonical home and owner floor -->
 
-Bu kümenin kanonik yeri Katılım alt çekirdeği 3-O’dur. Yirminci Bölüm §6.3 birleşik gerekliliğin yönetişim tabanını belirler. [3-O](../../../../subcore_03.090_band_participation.md#subcore-3-o-participation-definitions) · [§6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice)
+Bu kümenin kanonik yeri Katılım alt çekirdeği 3-O’dur. On dokuzuncu Bölüm §6.3 birleşik gerekliliğin yönetişim tabanını belirler. [3-O](../../../../subcore_03.090_band_participation.md#subcore-3-o-participation-definitions) · [§6.3](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice)
 
 <!-- §7.2 Anti-bypass. Current-source candidate, unreviewed. -->
 

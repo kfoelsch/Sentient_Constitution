@@ -1,6 +1,6 @@
 <!-- locale: ur -->
 <!-- source-file-sha256: 77b0b809e112e26ceb9f823c89818268b3ef9e450f6a0cca8a246be5fd80e108 -->
-<!-- canonical-section-sha256: 6b46b352c7c2cb40dd1c24ee227d3eaf77ad81c45e96a51411429b4af445e9db -->
+<!-- canonical-section-sha256: 3751be51ff1d61ca36dc4346efdb3cca6b6e6aafb287cd34e08e9852c7cbef99 -->
 <!-- source-title: 3.10 Creation Lock -->
 <!-- source-anchor: #310-creation-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,7 +34,7 @@
 
 - **اصلاحی شرائط:**
   - مکمل تحفظی فنڈ اور ہر متاثرہ موجودہ حساس وجود کی تلافی یقینی بنائی گئی اور دی جا رہی ہے ([باب سیزدہم §5.1 تدارک کی صلاحیت اور فنڈنگ](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding))؛
-  - حفاظت اور حکمرانی کے ساختی نقائص درست اور آزاد [تکنیکی فورم کا شعبہ](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) آڈٹ سے تصدیق شدہ ہیں؛ اور
+  - حفاظت اور حکمرانی کے ساختی نقائص درست اور آزاد [تکنیکی فورم کا شعبہ](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) آڈٹ سے تصدیق شدہ ہیں؛ اور
   - آزاد بحالی کا نتیجہ تصدیق کرتا ہے کہ تکرار کا خطرہ بامعنی طور پر کم ہوا۔
 - **ناگزیر ہونا اسے نہیں ہٹاتا:** معافی، وقت، سرمایہ، منڈی کا حجم یا تکنیکی یا معاشی ناگزیریت کے دعوے اکیلے یہ پابندی نہیں ہٹاتے۔
 - **مرحلہ وار:** بحالی سخت محدود، آزاد آڈٹ شدہ آزمائش سے شروع ہوتی ہے، اس سے پہلے کہ وسیع تر تشکیل کا اختیار بحال ہو۔

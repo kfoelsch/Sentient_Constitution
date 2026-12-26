@@ -1,6 +1,6 @@
 <!-- locale: ru -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 952c3f71fdd22e38754bf2080912d1ee08d558738884fef1c73b6c5d005fa190 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 742706d910cf45821fa771932f88c7e5b1491b7fd5bcdb0c8193476a1c69b556 -->
 <!-- source-title: 7.2 Infrastructure Denial, Destruction, or Dependency Cutoff Conduct -->
 <!-- source-anchor: #72-infrastructure-denial-destruction-or-dependency-cutoff-conduct -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -24,7 +24,7 @@
       - [Статья XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Базовые требования надежности и доверия*),
       - [Статья XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Аудит, прозрачность и независимая проверка*), и принятая реализация
     - **Попечительство:**
-      - **[CS-20.305 — Попечительство критических систем](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)**, **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*Жизненный цикл системы*), и **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery)** (*Механизм классификации систем*) и **[Подъядро 8-A — Классификация систем](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** меры контроля инфраструктуры, зависимости, надежности и классификации при существенной применимости.
+      - **[CS-19.305 — Попечительство критических систем](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)**, **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*Жизненный цикл системы*), и **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery)** (*Механизм классификации систем*) и **[Подъядро 8-A — Классификация систем](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** меры контроля инфраструктуры, зависимости, надежности и классификации при существенной применимости.
 - **Связанные схемы и направление:**
   - Связанные схемы: [§7.1](#71-concentration-based-subversion-criteria-interaction) когда контроль инфраструктуры вызывает захват или злоупотребление зависимостью; [§5.2](#52-unlawful-or-unconstitutional-command-conduct) когда деяние приказано, автоматизировано или технически обеспечено; [§6.2](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) когда подотчетность за инфраструктурное деяние подавляется.
   - Тематическое направление (обязательное совместное чтение): [Глава Двенадцать §4.5 Специальные ограничения](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Вопрос 3: направление блокировок обусловленных путей при отказе в инфраструктуре или отключении зависимости, только общие блокировки*).

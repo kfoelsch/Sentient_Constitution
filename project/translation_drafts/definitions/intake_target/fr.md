@@ -5,7 +5,7 @@
 <details>
 <summary><strong>Trace</strong></summary>
 
-- Référence canonique : [Chapitre Dix-Sept, §5 Résolution en temps utile, niveaux de matérialité et discipline contre les retards](../../../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) ; les valeurs figurent dans [Sous-core 17-B §3 Objectifs par étape et limites supérieures](../../../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds).
+- Référence canonique : [Chapitre Seize, §5 Résolution en temps utile, niveaux de matérialité et discipline contre les retards](../../../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) ; les valeurs figurent dans [Sous-core 16-B §3 Objectifs par étape et limites supérieures](../../../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds).
 - Composant de groupe : aucun.
 - À lire avec [Niveau de matérialité](../materiality_and_scrutiny.md#defc-i27-materiality-tier) et [Fenêtre de niveau](./#defc-i41-tier-window).
 
@@ -22,9 +22,9 @@
     - **Ne constitue pas une défense :** la cible de prise en charge ne remplace pas la limite intégrée de résolution.
   - **Hors du champ :**
     - les objectifs des étapes ultérieures et la limite supérieure intégrée du niveau ; ou
-    - les valeurs elles-mêmes, que fixe [Sous-core 17-B §3 Objectifs par étape et limites supérieures](../../../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds). Elles relèvent de leurs propres définitions.
+    - les valeurs elles-mêmes, que fixe [Sous-core 16-B §3 Objectifs par étape et limites supérieures](../../../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds). Elles relèvent de leurs propres définitions.
   - **Dépend de :** [Niveau de matérialité](../materiality_and_scrutiny.md#defc-i27-materiality-tier).
-  - La règle figure au [Chapitre Dix-Sept §5 Résolution en temps utile, niveaux de matérialité et discipline contre les retards](../../../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). Cette entrée définit le sens au Chapitre Trois.
+  - La règle figure au [Chapitre Seize §5 Résolution en temps utile, niveaux de matérialité et discipline contre les retards](../../../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). Cette entrée définit le sens au Chapitre Trois.
 <a id="intake-target-a"></a>
 - **Comment mesurer et évaluer**
   - **Mesure principale :** la famille de mesure de la [Continuité](../apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — les sentients et les systèmes peuvent-ils durer sur les plans écologique, fiable et face aux défaillances ?

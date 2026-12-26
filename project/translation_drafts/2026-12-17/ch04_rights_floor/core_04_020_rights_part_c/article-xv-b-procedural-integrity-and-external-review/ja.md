@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: 9e7be0722de609af9ad50dacf94c8900941bb0856fad1be4cc69b2b4226122e5 -->
+<!-- canonical-section-sha256: 92c12f0f7fe81bc98f4aaeb2fb5e3e533b52af9a1b40adc2a00bdd483f72a94a -->
 <!-- source-title: Article XV-B: Procedural Integrity and External Review -->
 <!-- source-anchor: #article-xv-b-procedural-integrity-and-external-review -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 
 - Upstream: Principles: Chapter Two [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline); parent [条 XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*).
 - Read with:
-  - [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4)(*Default Venue and Primary Stakes*) and [§6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (16.000 §6)(*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*);
+  - [Chapter Fifteen §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4)(*Default Venue and Primary Stakes*) and [§6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (15.000 §6)(*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*);
   - [Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*), its heightened application to **Constitutional** forums;
   - [§7](subcore_04.060_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing).
 </details>
@@ -28,7 +28,7 @@
 - **独立した外部審査：**
   - **要件：** 定められた間隔で対象機関の独立した外部審査を行う。深度と頻度は実質的利害と依存度に応じる。
   - **任命権者と採用機関：** 審査は、任命する機関の設計、委員の配置、交代、解任の方法を対象とし、その他の機能は対象としない。
-  - **原則的な審査者：** 健全性フォーラムが[第16章 §4 既定の審理場所と主要な利害](core_16.000_forum.md#4-default-venue-and-primary-stakes)および[第16章 §6 移送、統合、自己審査の防止](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture)に従って行う。
+  - **原則的な審査者：** 健全性フォーラムが[第15章 §4 既定の審理場所と主要な利害](core_15.000_forum.md#4-default-venue-and-primary-stakes)および[第15章 §6 移送、統合、自己審査の防止](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture)に従って行う。
   - **審査者の独立性：** 審査者は
     - 対象機関から構造的に分離されなければならない。
     - 最近の委員会の意思決定者を含めてはならず、対象機関で主要な役割を担ってはならない。[第2章 §17.8 公的主要役割は一つ](core_02.050_governance_incentive_application.md#178-one-public-primary-role)による。

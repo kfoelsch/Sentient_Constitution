@@ -14,7 +14,7 @@
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation)
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)
 - [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
-- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Nineteen §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - [Subcore 10-B](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) · [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) · XXVIII-F
 
 </details>
@@ -43,7 +43,7 @@
 
 تستند أهلية المشاركة العادية أو دور الثقة أو الإشراف أو تصويت الحوكمة أو مشاركة أصحاب المصلحة إلى قواعد منشورة وأدلة حالية قابلة للفحص، لا إلى السمعة أو الحجم أو المكانة السابقة وحدها. [§](definitions/community_and_fairness.md#defp-i10-ordinary-participation)
 
-- تبقى المشاركة العادية، بما فيها تصويت الحوكمة، مفتوحة لمن يستوفي القواعد المنشورة ولا يخضع لقيد نشط. تتبع القواعد الفصل العاشر وتظل قابلة للتدقيق المستمر وتحدث مع تغير الأدلة الحالية. [§6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- تبقى المشاركة العادية، بما فيها تصويت الحوكمة، مفتوحة لمن يستوفي القواعد المنشورة ولا يخضع لقيد نشط. تتبع القواعد الفصل العاشر وتظل قابلة للتدقيق المستمر وتحدث مع تغير الأدلة الحالية. [§6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - تسجل المساهمات المتحققة منفصلة بوصفها طبيعة مساهمة إيجابية فقط على محور المساهمة وفق 10-B §4. قد تدعم الاعتماد أو دور الثقة، ولا تمحو أو تعوض أو تخفض بالمتوسط أو تستبدل ضرراً غير محسوم. يبين XXVIII-F دورها المحدود في إعادة التقييم. [10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) [§](definitions/standing.md#defa34-contribution-nature) [§4.4](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) [XXVIII-F](#article-xxviii-f-violations-and-standing-locks)
 
 تتطلب بعض أدوار الثقة أو المخاطر مهارة مثبتة وفق الفصل الحادي عشر §3.2. [§3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)

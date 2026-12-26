@@ -1,4 +1,4 @@
-<!-- Locale: ar | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: a3507e5686198f85ed2ddb26dbc8a0748609f718825cc9c1faab71f2d397c597 | Source title: Article XXXI-A: Bounded Interpretive Mandate and Public Reasons | Source anchor: #article-xxxi-a-bounded-interpretive-mandate-and-public-reasons | AI-assisted, unreviewed -->
+<!-- Locale: ar | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: 49f357d9da328008566df77acc661e6ed4215781038b73023d37157fc77c6a06 | Source title: Article XXXI-A: Bounded Interpretive Mandate and Public Reasons | Source anchor: #article-xxxi-a-bounded-interpretive-mandate-and-public-reasons | AI-assisted, unreviewed -->
 
 #### المادة XXXI-A: ولاية تفسيرية محدودة وأسباب علنية
 
@@ -17,7 +17,7 @@
 - **الولاية المحدودة:** لا يجوز للمحافل الدستورية إصدار قرارات تفسيرية ملزمة إلا في موضوعات محددة:
   - النطاق الدستوري؛
   - التوافق مع أرضية الحقوق؛
-  - ما إذا كان تعديل مقترح يضعف الحماية الأساسية لهذا الدستور (الإخفاق في الاختبار الموضوعي 1)، ويُحسم ذلك بعد انتهاء فترة التعليق العام ([Chapter Twenty-One §4](core_21.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity)؛ *Substantive Test 1 — Substantive Non-Regression Validity*) و[Chapter-Twenty-Two §3.2](core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window)؛ *Proposal, Hearing, and Comment Window*؛
+  - ما إذا كان تعديل مقترح يضعف الحماية الأساسية لهذا الدستور (الإخفاق في الاختبار الموضوعي 1)، ويُحسم ذلك بعد انتهاء فترة التعليق العام ([Chapter Twenty §4](core_19.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity)؛ *Substantive Test 1 — Substantive Non-Regression Validity*) و[Chapter-Twenty-Two §3.2](core_20.000_amendment_ratification.md#32-proposal-hearing-and-comment-window)؛ *Proposal, Hearing, and Comment Window*؛
   - حل التعارض بموجب الفصول من الأول إلى الرابع عشر، بما فيها الحقوق الأساسية في الفصل الرابع.
 - **الحدود:** يجب على المحافل الدستورية وهيئاتها ألا:
   - تتولى التحكم المفتوح في السياسات؛

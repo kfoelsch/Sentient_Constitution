@@ -1,6 +1,6 @@
 <!-- locale: mr -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 88713d4afdb038ccb3fa8f80d7d2a4cd246fbf05f1910e77ae9efc4e36eead35 -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
+<!-- canonical-section-sha256: f588dc529b91fe29fe987939831f64b774939627cf97fd75277c5eb409f2b650 -->
 <!-- source-title: Article XXXIII-H: Anti-Constitutional Use of Property and Resources -->
 <!-- source-anchor: #article-xxxiii-h-anti-constitutional-use-of-property-and-resources -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -29,7 +29,7 @@
 
 *मालमत्ता, निधी किंवा प्रणाली प्रत्यक्ष संविधानविरोधी कृत्ये करण्यासाठी, वित्तपुरवठ्यासाठी किंवा टिकवण्यासाठी वापरल्या जात असल्यास मालकी त्यांना संरक्षण देत नाही. हे संरक्षण कायमचे हटते, पण पडताळलेला निष्कर्ष, किमान निर्बंध आणि निर्दोष तृतीय पक्ष व शांततापूर्ण मतभेदांचे पूर्ण संरक्षण आवश्यक आहे.*
 
-ताब्याचे संरक्षण धारकांचे रक्षण करते, गैरवापराचे नाही. घटनाबाह्य वर्तन करण्यासाठी, वित्तपुरवठा करण्यासाठी, साधने पुरवण्यासाठी, लपवण्यासाठी किंवा टिकवण्यासाठी वापरली जाणारी मालमत्ता, निधी, प्रणाली किंवा इतर संसाधने त्यातून संरक्षित होत नाहीत. ही बाब अनुपालनभंगापेक्षा वेगळी आहे: मालमत्तेत दोष असणे आवश्यक नाही; तिचा वापर कशासाठी होतो हा प्रश्न आहे. हा अपवाद संरक्षणकवच काढतो, नवीन जप्ती-अधिकार निर्माण करत नाही; कोणत्याही उपायाचा अधिकार अध्याय 14, अध्याय 16 आणि अनुच्छेद XXIX-B (*Restriction Floors*) मधूनच असला पाहिजे. · [कलम XXXIII-G](#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) · [14 संविधानविरोधी गैरवर्तन](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
+ताब्याचे संरक्षण धारकांचे रक्षण करते, गैरवापराचे नाही. घटनाबाह्य वर्तन करण्यासाठी, वित्तपुरवठा करण्यासाठी, साधने पुरवण्यासाठी, लपवण्यासाठी किंवा टिकवण्यासाठी वापरली जाणारी मालमत्ता, निधी, प्रणाली किंवा इतर संसाधने त्यातून संरक्षित होत नाहीत. ही बाब अनुपालनभंगापेक्षा वेगळी आहे: मालमत्तेत दोष असणे आवश्यक नाही; तिचा वापर कशासाठी होतो हा प्रश्न आहे. हा अपवाद संरक्षणकवच काढतो, नवीन जप्ती-अधिकार निर्माण करत नाही; कोणत्याही उपायाचा अधिकार अध्याय 14, अध्याय 15 आणि अनुच्छेद XXIX-B (*Restriction Floors*) मधूनच असला पाहिजे. · [कलम XXXIII-G](#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) · [14 संविधानविरोधी गैरवर्तन](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
 
 वापराचा संबंध अध्याय 14 मधील अंतिम designation मध्ये नमूद वर्तनाशी किंवा अध्याय 10 च्या Violation Axis वरील s = 7, 8 किंवा 9 च्या अंतिम निष्कर्षाशी असला पाहिजे. अंतिम नोंदीपूर्वी केवळ कायदेशीर अंतरिम संरक्षण उपलब्ध आहे—जतन, एस्क्रो, रोखून ठेवणे, प्रवेश पुनर्स्थापित करणे किंवा अध्याय 14 §7.1 अंतर्गत तत्सम संरक्षण. ते नोंदवलेले, कालमर्यादित आणि पुनरावलोकनयोग्य असावे; प्रतीक्षा केल्यास उपाय निष्फळ होईल किंवा हानी सुरू राहील तेव्हाच वापरावे. · [14 संविधानविरोधी गैरवर्तन](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) · [10-B अनुपालन, उल्लंघन आणि पात्रता](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) · [14 §7.1 उपाय व दुरुस्ती](core_14.000_misconduct_designation.md#71-remedy-and-correction-anti-constitutional)
 

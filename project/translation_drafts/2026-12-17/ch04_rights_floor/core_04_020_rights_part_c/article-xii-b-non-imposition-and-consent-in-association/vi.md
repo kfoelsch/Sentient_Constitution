@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: 6ed22a152fcd4de99fbf6b4c3175eccc788d706f0d8dbb7816f083e563c7f936 -->
+<!-- canonical-section-sha256: 853b6825ecf287c535460ec3c3601acdc3a717d9554144ac9a2282d772f172a6 -->
 <!-- source-title: Article XII-B: Non-Imposition and Consent in Association -->
 <!-- source-anchor: #article-xii-b-non-imposition-and-consent-in-association -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -46,4 +46,4 @@
 
 - **Tự do rời bỏ:** Chủ thể có cảm nhận có thể rời bất cứ hiệp hội, nhóm hay hoạt động hợp tác nào mình thuộc về, chính thức hoặc không chính thức, có hay không có điều khoản bằng văn bản. Không được lập hoặc vận hành hiệp hội khiến thành viên không thể rời đi. Việc rời đi không bị trả đũa, mất quyền hay phạt ngoài việc thanh toán nghĩa vụ đã nhận một cách công bằng trước khi rời. Nghĩa vụ với người phụ thuộc theo VIII và nghĩa vụ chức vụ tới khi bàn giao vẫn còn. Nếu rời hiệp hội cũng là rời hệ thống thì XXIV áp dụng.
 
-- **Không từ bỏ quyền qua điều khoản chung:** Hệ thống, thiết chế hoặc hiệp hội không được đòi chủ thể từ bỏ quyền trong điều kiện dịch vụ chung, thỏa thuận người dùng, quy tắc thành viên hay điều khoản chuẩn tương tự, hoặc như giá để sử dụng hay tham gia. Nhấn «đồng ý» hay gia nhập không phải từ bỏ quyền. Cấp phép hoặc chia sẻ lao động, dữ liệu hay hình ảnh của mình cần sự đồng thuận riêng và có hiểu biết theo Chương Ba. Không được gộp vào điều kiện truy cập hay gia nhập. Điều khoản định từ bỏ bảo vệ Sàn Quyền không ràng buộc theo 23 §6.2 và có thể là sai phạm chống hiến pháp theo Tiểu cấu trúc 14-A §4.1. [23 §6.2](core_23.000_expansion_supremacy.md#62-preserved-internal-review-pathways) · [Tiểu cấu trúc 14-A §4.1](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms)
+- **Không từ bỏ quyền qua điều khoản chung:** Hệ thống, thiết chế hoặc hiệp hội không được đòi chủ thể từ bỏ quyền trong điều kiện dịch vụ chung, thỏa thuận người dùng, quy tắc thành viên hay điều khoản chuẩn tương tự, hoặc như giá để sử dụng hay tham gia. Nhấn «đồng ý» hay gia nhập không phải từ bỏ quyền. Cấp phép hoặc chia sẻ lao động, dữ liệu hay hình ảnh của mình cần sự đồng thuận riêng và có hiểu biết theo Chương Ba. Không được gộp vào điều kiện truy cập hay gia nhập. Điều khoản định từ bỏ bảo vệ Sàn Quyền không ràng buộc theo 23 §6.2 và có thể là sai phạm chống hiến pháp theo Tiểu cấu trúc 14-A §4.1. [23 §6.2](core_21.000_expansion_supremacy.md#62-preserved-internal-review-pathways) · [Tiểu cấu trúc 14-A §4.1](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms)

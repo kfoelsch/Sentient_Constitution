@@ -1,6 +1,6 @@
 <!-- locale: ru -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: e75a9751a2c33e992150ee1a234b8946c9f859703b2ff7effe81cf19c18ad5cb -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 6efb80b179dd225c5643a78eab554bafb6448645b646d95d814a9328d9c2f60c -->
 <!-- source-title: 4.2 Flooding the Zone and Contest-Pathway Denial -->
 <!-- source-anchor: #42-flooding-the-zone-and-contest-pathway-denial -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,12 +12,12 @@
 <summary><strong><span style="color: #2563eb;">Прослеживаемость</span></strong></summary>
 
 - **Источники:**
-  - Выше по тексту: [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*Критерии*); [Глава Шестнадцатая](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*форум по умолчанию, приемная сортировка, передача и объединение, противодействие злоупотреблениям и временная защита — оперативный ответ без переноса проверки квалификации*).
+  - Выше по тексту: [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*Критерии*); [Глава Пятнадцатая](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*форум по умолчанию, приемная сортировка, передача и объединение, противодействие злоупотреблениям и временная защита — оперативный ответ без переноса проверки квалификации*).
   - Далее: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Квалификация позиций 7–9 оси нарушений*); [§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd) (*Исключительное право вынести окончательную ACMD*).
 - **Направление и чтение:**
   - Тематическое направление (обязательное совместное чтение): [Глава Двенадцать §4.5 Специальные ограничения](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Направление блокировок контролируемых путей по Вопросу 3 при затоплении путей оспаривания или информационной сферы — только общие блокировки*).
   - Читайте с [Возможность оспаривания](definitions/accountability_and_redress.md#defa-s17-contestability) и [Прозрачность](definitions/transparency_and_audit.md#defo17-transparency) в **главе третьей**, когда существенны пригодность путей оспаривания и публикация.
-  - Работа форумов: от [Глава Шестнадцать §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) до [§6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) о приемной сортировке, объединении и представительном рассмотрении.
+  - Работа форумов: от [Глава Пятнадцать §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) до [§6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) о приемной сортировке, объединении и представительном рассмотрении.
 - **Отдельная схема:**
   - Отдельная схема: [§4.3](#43-info-sphere-zone-flooding) охватывает затопление информационной сферы.
 

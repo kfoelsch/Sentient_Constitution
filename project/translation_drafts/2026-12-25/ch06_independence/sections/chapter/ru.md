@@ -16,7 +16,7 @@
 > - Источник принципов требует сохранять функциональную независимость и направляет к архитектуре мест здесь. [2 §17.3](core_02.050_governance_incentive_application.md#173-separation-of-duties)
 > - Он определяет размещение институциональных мест на карте ролей устава, минимальный штат, девять типов мест, состав делегированных органов и разделение расследований. [6-A](subcore_06.010_constitutional_lanes.md#subcore-6-a-seats-and-functional-separation)
 > - Тексты реализации размещают места и определяют их работу. Они могут быть строже и добавлять ограниченные типы особых полномочий, но не сужать главу. [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) · [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries)
-> - Глава восемь применяет требование к сертификации системы и института, 10-B к записям легитимности, глава шестнадцать и текст форума к процессу форума. Дополнительные гарантии допустимы без ослабления. [10-B §7.1](subcore_10.020_standing_assessment.md#71-separation-of-duties) · [corpus_forum.md](corpus_forum.md)
+> - Глава восемь применяет требование к сертификации системы и института, 10-B к записям легитимности, глава пятнадцать и текст форума к процессу форума. Дополнительные гарантии допустимы без ослабления. [10-B §7.1](subcore_10.020_standing_assessment.md#71-separation-of-duties) · [corpus_forum.md](corpus_forum.md)
 >
 > Порядок чтения: [§1](#1-purpose-role-and-scope) → [§2](#2-why-the-jobs-are-separated) → [§3](#3-four-seat-constitutional-requirement) → [§4](#4-independence-conflict-and-control-lines) → [§5](#5-wrong-seat-routing) → [§6](#6-published-placement-vacancy-and-substitution) → [§7](#7-proportional-scaling-and-merged-hosting) → [§8](#8-emergency-and-urgent-action) → [§9](#9-act-records-and-attributable-handoffs) → [§10](#10-relationship-to-later-processes)
 
@@ -44,8 +44,8 @@
 - Последствия:
   - [8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation);
   - [10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
-  - [16](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases);
-  - [20](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship);
+  - [16](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases);
+  - [20](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship);
 - Читайте вместе:
   - [2 §19.3](core_02.050_governance_incentive_application.md#193-misalignment-detection);
   - [Атрибутируемое действие](definitions/accountability_and_redress.md#defa-s12-attributable-action);

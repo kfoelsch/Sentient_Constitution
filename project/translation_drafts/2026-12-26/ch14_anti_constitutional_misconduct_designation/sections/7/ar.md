@@ -1,6 +1,6 @@
 <!-- locale: ar -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 0cf9c5e71b579266f3a9a2b72cda61a3b3ebd2a2616fc0d14008472efb4680c4 -->
+<!-- canonical-section-sha256: 4964522c13795926bc98f76b369069feee807be5609e44e9b8ff33faa50b3602 -->
 <!-- source-title: 7. Due-Process Safeguards, Remedy, and Prevention -->
 <!-- source-anchor: #7-due-process-safeguards-remedy-and-prevention -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -23,7 +23,7 @@
   - [المتن الفرعي 14-A — §7.2](subcore_14.010_misconduct_pattern_applications.md#72-infrastructure-denial-destruction-or-dependency-cutoff-conduct) (*حرمان البنية التحتية أو تدميرها أو قطع الاعتماد*)؛
   - [المتن الفرعي 14-A — §8](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction) (*عرقلة المساءلة*).
 - المصدر اللاحق: [§7.1](#71-remedy-and-correction-anti-constitutional) (*الإنصاف والتصحيح المضادان للدستور*)؛ [§7.2](#72-prevention--anti-constitutional-locks) (*الوقاية — الأقفال المضادة للدستور*)؛ [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*التعبير العلني الطوعي عن المساءلة المضاد للدستور*).
-- ضوابط المنتدى: يغطي [الفصل السادس عشر §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) و[الفصل السابع عشر §4 التصعيد ومسائل الفصل](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) القيادة الافتراضية للنزاهة وتطبيق عائلات المنتديات للإجراءات الواجبة والنقل والاعتماد. اقرأ **المادة 7** مع **المادة XXIX** (*العدالة بعد المخالفة المتحقق منها*) في **الفصل الرابع**.
+- ضوابط المنتدى: يغطي [الفصل الخامس عشر §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) و[الفصل السادس عشر §4 التصعيد ومسائل الفصل](core_15.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (16.000 §4) القيادة الافتراضية للنزاهة وتطبيق عائلات المنتديات للإجراءات الواجبة والنقل والاعتماد. اقرأ **المادة 7** مع **المادة XXIX** (*العدالة بعد المخالفة المتحقق منها*) في **الفصل الرابع**.
 - يُقرأ مع: [المادة XXIX-A: هدف العدالة ونطاقها](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) لضمانات المراجعة والنشر؛ [المتون الفرعية 3-A إلى 3-C](subcore_03.010_definition_structure.md) لمعايير التتبع للنشر؛ [الفصل الثاني عشر §3](core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (12.000 §3) (*المخالفة والتصحيح والوقاية*) للقواعد العامة لتتابع الإنصاف ثم الأقفال ثم التعبير التي تخصصها هذه المادة.
 </details>
 

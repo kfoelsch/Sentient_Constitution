@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: 72b4fbc37d409b71ad4c5cc4a1c57c552956668234e6da7e79e49721d304d43f -->
+<!-- canonical-section-sha256: 90c2e32b68ca06d5ed29a207b5d170df4de81da694edd08d798547565adbd1fa -->
 <!-- source-title: Article XV-D: Oath of Office and Stewardship -->
 <!-- source-anchor: #article-xv-d-oath-of-office-and-stewardship -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">추적 정보</span></strong></summary>
 
-- [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) · [§19](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [XV](#article-xv-non-capture-and-integrity-of-office) · [19 §4](core_19.000_enforcement.md#4-who-carries-out-binding-orders) · [2 §16.7](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests) · [2 §17.9](core_02.050_governance_incentive_application.md#179-private-primary-roles) · [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [XI-D](#article-xi-d-right-of-silence) · [2 §12.1.5](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)
+- [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) · [§19](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [XV](#article-xv-non-capture-and-integrity-of-office) · [19 §4](core_17.000_enforcement.md#4-who-carries-out-binding-orders) · [2 §16.7](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests) · [2 §17.9](core_02.050_governance_incentive_application.md#179-private-primary-roles) · [19-E §3](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [XI-D](#article-xi-d-right-of-silence) · [2 §12.1.5](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)
 </details>
 
 <details>
@@ -36,7 +36,7 @@
 - 역할 내 행위에 대한 약속이며 믿음, 의견, 정체성 진술이 아니다.
 - 종교나 믿음 없는 확약과 추가 의식에 쓸 자신의 표현을 선택할 수 있다.
 - 충성은 헌법과 역할 의무에만 향하며 개인, 소유자, 정당, 파벌, 정부에 향하지 않는다.
-- 헌법이나 정책이 옳다는 믿음은 필요 없고 비판, 이견, 제22장에 따른 개정 제안을 금지하지 않는다. [22](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity)
+- 헌법이나 정책이 옳다는 믿음은 필요 없고 비판, 이견, 제21장에 따른 개정 제안을 금지하지 않는다. [22](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity)
 - 선서 거부는 직위 거절이며 다른 처벌은 없다.
 - 이행은 역할 규칙에 따른 행위로 판단하며 신념을 조사하지 않는다.
 

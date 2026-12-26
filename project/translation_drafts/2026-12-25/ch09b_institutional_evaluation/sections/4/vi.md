@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 7f665ed36c7dac273d11a814461ee7debb2a77c7df98e6e1736f2f6a31491961 -->
-<!-- canonical-section-sha256: 52ae251c9894be3c3efe1a2a06b747a1d77828beddc2472c9b848f53408fa165 -->
+<!-- source-file-sha256: 6cb8f8dddc6ac7e990564b14b443487af3d736dd69a61c1f05da45344415d567 -->
+<!-- canonical-section-sha256: e692a2cc0171d94f2a5704d29ba7d055d1267adb7a0d8466e23061dc70d5ca35 -->
 <!-- source-title: 4. Whole-Institution Certification Evaluation -->
 <!-- source-anchor: #4-whole-institution-certification-evaluation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,7 +25,7 @@
 - Đọc cùng
   - **CI-6.205 §3** (*Chuỗi thẩm quyền và kiểm soát ủy quyền*) and **CI-6.205 §6** (*Nội dung, xem xét và mẫu thành lập Điều lệ Hệ thống và Thể chế*);
   - **CI-4.215** (*Quản thủ nguồn lực và tính liêm chính của động lực*);
-  - **CI-6.210** (*Liêm chính trong xung đột, chống thâu tóm và chống tham nhũng*), **CI-4.205** (*Minh bạch, tham gia và các tuyến phản đối và dịch vụ dễ tiếp cận*), and **CI-19.210** (*Hệ thống khắc phục và năng lực bồi hoàn của thể chế*), cho mục 8.
+  - **CI-6.210** (*Liêm chính trong xung đột, chống thâu tóm và chống tham nhũng*), **CI-4.205** (*Minh bạch, tham gia và các tuyến phản đối và dịch vụ dễ tiếp cận*), and **CI-18.210** (*Hệ thống khắc phục và năng lực bồi hoàn của thể chế*), cho mục 8.
 
 </details>
 

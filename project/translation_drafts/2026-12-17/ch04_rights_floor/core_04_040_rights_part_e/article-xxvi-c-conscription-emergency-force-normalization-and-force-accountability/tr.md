@@ -34,7 +34,7 @@ XXVI-A (*Güç kullanımı, silahlı çatışma ve askerî güç sınırları*) 
   - Zorlama korunan özelliklere veya bunların maddi vekillerine dayanamaz.
   - Vicdani itiraz, karşılaştırılabilir dünya görüşü ve vicdana dayalı ret XI-A (*Vicdan, Din ve Karşılaştırılabilir Dünya Görüşü Özgürlüğü*) uyarınca korunur.
   - Sentetik duyarlı varlıkları yalnızca altyapı sınıfı nedeniyle muharebe işlevlerine atamak gibi zorlama, duyarlılık temelinde dışlamama kuralını ihlal eder.
-- **Acil durum adıyla olağanlaştırma:** Açık gücü fiilen olağanlaştıran acil çerçeveler Bölüm 17 §5.1 (*Acil tedbirler ve sürdürme yükü*) ve XXVI-A (*Güç kullanımı, silahlı çatışma ve askerî güç sınırları*) yetkilendirme ve orantılılık hükmüne aykırıdır. Örnekler
+- **Acil durum adıyla olağanlaştırma:** Açık gücü fiilen olağanlaştıran acil çerçeveler Bölüm 16 §5.1 (*Acil tedbirler ve sürdürme yükü*) ve XXVI-A (*Güç kullanımı, silahlı çatışma ve askerî güç sınırları*) yetkilendirme ve orantılılık hükmüne aykırıdır. Örnekler
   - süresiz uzatma;
   - esaslı inceleme olmadan rutin yeniden yetkilendirme;
   - acil olmayan davranışlara kapsam genişletme.

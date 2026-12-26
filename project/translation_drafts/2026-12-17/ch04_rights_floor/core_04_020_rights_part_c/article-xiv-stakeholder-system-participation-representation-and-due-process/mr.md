@@ -1,6 +1,6 @@
 <!-- locale: mr -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: d2b1ade9f6042e16fe46f76c165f4e682f6c37174bf75702b603c39d8f08ae3f -->
+<!-- canonical-section-sha256: 8df27c644a0ba4fd6f66ce9220c4a87fceb28dbdd5f97cff461da51846a2732e -->
 <!-- source-title: Article XIV: Stakeholder System Participation, Representation, and Due Process -->
 <!-- source-anchor: #article-xiv-stakeholder-system-participation-representation-and-due-process -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -58,4 +58,4 @@
 - **उत्तरदायित्व:** शासन संस्था दिखाऊ सहभाग, प्रतिनिधित्वाचा अभाव किंवा अर्थपूर्ण स्वायत्तता नष्ट करणाऱ्या प्रक्रियात्मक त्रुटींसाठी उत्तरदायी असतात.
 - **वेळेचे पालन:** सहभाग, प्रतिनिधित्व किंवा उचित प्रक्रियेचे हक्क वादग्रस्त झाल्यास वेळेत उपाय.
 
-**मूलभूत मतदान जपले आहे:** या अनुच्छेदाचा क्षेत्रीय स्तर प्राधिकरण स्तरावरील समान भार नियमांची जागा घेत नाही. अनुच्छेद X-B · [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+**मूलभूत मतदान जपले आहे:** या अनुच्छेदाचा क्षेत्रीय स्तर प्राधिकरण स्तरावरील समान भार नियमांची जागा घेत नाही. अनुच्छेद X-B · [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)

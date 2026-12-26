@@ -1,6 +1,6 @@
 <!-- locale: bn -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: 9e7be0722de609af9ad50dacf94c8900941bb0856fad1be4cc69b2b4226122e5 -->
+<!-- canonical-section-sha256: 92c12f0f7fe81bc98f4aaeb2fb5e3e533b52af9a1b40adc2a00bdd483f72a94a -->
 <!-- source-title: Article XV-B: Procedural Integrity and External Review -->
 <!-- source-anchor: #article-xv-b-procedural-integrity-and-external-review -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 
 - Upstream: Principles: Chapter Two [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline); parent [অনুচ্ছেদ XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*).
 - Read with:
-  - [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4)(*Default Venue and Primary Stakes*) and [§6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (16.000 §6)(*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*);
+  - [Chapter Fifteen §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4)(*Default Venue and Primary Stakes*) and [§6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (15.000 §6)(*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*);
   - [Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*), its heightened application to **Constitutional** forums;
   - [§7](subcore_04.060_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing).
 </details>
@@ -28,7 +28,7 @@
 - **স্বাধীন বাহ্যিক পর্যালোচনা:**
   - **আবশ্যকতা:** নির্ধারিত বিরতিতে স্বাধীন বাহ্যিক পর্যালোচনা বাধ্যতামূলক। এর গভীরতা ও ঘনত্ব বস্তুগত স্বার্থ ও নির্ভরতার অনুপাতে হবে।
   - **নিয়োগকারী কর্তৃপক্ষ ও গ্রহণকারী প্রতিষ্ঠান:** তাদের পর্যালোচনা তারা যেসব সংস্থার সদস্য নিয়োগ করে সেগুলোর নকশা, আসন পূরণ, আবর্তন ও অপসারণের মধ্যে সীমিত।
-  - **সাধারণ পর্যালোচক:** সততা ফোরাম [অধ্যায় 16 §4 নির্ধারিত স্থান ও প্রধান স্বার্থ](core_16.000_forum.md#4-default-venue-and-primary-stakes) এবং [অধ্যায় 16 §6 স্থানান্তর, একত্রীকরণ ও আত্মবিচার প্রতিরোধ](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) অনুযায়ী এটি পরিচালনা করে।
+  - **সাধারণ পর্যালোচক:** সততা ফোরাম [অধ্যায় 15 §4 নির্ধারিত স্থান ও প্রধান স্বার্থ](core_15.000_forum.md#4-default-venue-and-primary-stakes) এবং [অধ্যায় 15 §6 স্থানান্তর, একত্রীকরণ ও আত্মবিচার প্রতিরোধ](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) অনুযায়ী এটি পরিচালনা করে।
   - **পর্যালোচকের স্বাধীনতা:** পর্যালোচককে
     - পর্যালোচ্য সংস্থা থেকে কাঠামোগতভাবে পৃথক হতে হবে;
     - তার সাম্প্রতিক প্যানেলের সিদ্ধান্তকারীদের অন্তর্ভুক্ত করা যাবে না, এবং কোনো পর্যালোচক পর্যালোচ্য সংস্থায় প্রধান ভূমিকা রাখতে পারবেন না, [অধ্যায় 2 §17.8](core_02.050_governance_incentive_application.md#178-one-public-primary-role) অনুযায়ী।

@@ -1,6 +1,6 @@
 <!-- locale: zh -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: f137d49408b79b7688e3483e8a4a6ea510d1f38833eccd71cc266a65d2303c89 -->
+<!-- canonical-section-sha256: a78db295297c040c126a2465e58e2616fbaa6988d852d7654b5adae0204d51aa -->
 <!-- source-title: Article XIV-B: Weighted Participation and Anti-Token Constraints -->
 <!-- source-anchor: #article-xiv-b-weighted-participation-and-anti-token-constraints -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,7 +34,7 @@
 
 - **范围：**本条与**第十-B条**（*治理参与与投票资格*）分层适用。本条加权规则：
   - **适用于**由[利益相关方权重](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight)支配的情形——即在已获授权、适用于**相关系统、机构或有限决策领域**的[治理](definitions/governance_architecture.md#defa-s43-governance)**结构、规则、权力分配与流程之内**，作出实质影响权利的决定；
-  - **不授权**对[基础性宪法选择](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)按影响、依赖或利害关系比例**加权投票**（**第十-B条**（*治理参与与投票资格*）；[**20 §6.1 资格与认定**](core_20.000_governance.md#61-entitlement-and-eligibility)）。
+  - **不授权**对[基础性宪法选择](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)按影响、依赖或利害关系比例**加权投票**（**第十-B条**（*治理参与与投票资格*）；[**20 §6.1 资格与认定**](core_18.000_governance.md#61-entitlement-and-eligibility)）。
 - **加权参与限制：**参与加权可以考虑：
   - 影响；
   - 依赖关系；

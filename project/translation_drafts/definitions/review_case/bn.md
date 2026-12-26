@@ -5,7 +5,7 @@
 <details>
 <summary><strong>ট্রেস</strong></summary>
 
-- দায়িত্বপ্রাপ্ত: [Chapter Sixteen §5.1 Intake](../core_16.000_forum.md#51-intakes); একে [§5.4 Certification Record-এর আপত্তি](../core_16.000_forum.md#54-contests-of-certification-records), [§5.5 Standing Record-এর আপত্তি](../core_16.000_forum.md#55-contests-of-standing-records), এবং [§5.6 Adoption Transition Record-এর আপত্তি](../core_16.000_forum.md#56-contests-of-adoption-transition-records)-এর সঙ্গে পড়ুন।
+- দায়িত্বপ্রাপ্ত: [Chapter Fifteen §5.1 Intake](../core_15.000_forum.md#51-intakes); একে [§5.4 Certification Record-এর আপত্তি](../core_15.000_forum.md#54-contests-of-certification-records), [§5.5 Standing Record-এর আপত্তি](../core_15.000_forum.md#55-contests-of-standing-records), এবং [§5.6 Adoption Transition Record-এর আপত্তি](../core_15.000_forum.md#56-contests-of-adoption-transition-records)-এর সঙ্গে পড়ুন।
 - আরও পড়ুন: [Direct Case](forums_and_routing.md#defa23-direct-case), [Forum Case Record](forums_and_routing.md#defa25-forum-case-record), [Standing Record](standing.md#defa312-standing-record), [Adoption Transition Record](adoption_and_transition.md#defc-i3-adoption-transition-record), [Contest Seat](governance_architecture.md#defa-s31-contest-seat), এবং [Contestability](accountability_and_redress.md#defa-s16-contestability)।
 </details>
 

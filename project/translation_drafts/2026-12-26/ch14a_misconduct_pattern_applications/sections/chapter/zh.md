@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 58ad0dd390c35a7f48584357beee2da372545bfc1829c8aabf43b3a0d17afe79 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: cc2ce7e0e9cfc4ffebaf0ecc5be1eccefb6eef9cba4f690f6198e70fbd1d6315 -->
 <!-- source-title: SUBCORE 14-A: ANTI-CONSTITUTIONAL MISCONDUCT — PATTERN APPLICATIONS AND CRITERIA ROUTING -->
 <!-- source-anchor: #subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@
 > - **防转移规则：**子核心14-A不重述第十四章ACMD标准、适用规则或正当程序保障。论坛、系统和机构的运行机制仍在其主管章节。
 >
 > **上游：**[第十四章](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)（*认定标准和保障*）；在注明处对应子核心10-F问题3受限路径限制的双层安排。
-> **下游：**最终ACMD后的子核心10-F地位影响整合，以及第十六章论坛归路与认证。
+> **下游：**最终ACMD后的子核心10-F地位影响整合，以及第十五章论坛归路与认证。
 
 </details>
 

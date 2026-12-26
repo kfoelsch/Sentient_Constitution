@@ -1,6 +1,6 @@
 <!-- locale: ar -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 8e4df3023a6b11572b8bb4f1ebae7a6d9a9b1df8069bb2e1ac745e2f057eb260 -->
+<!-- canonical-section-sha256: 333f7e89fabfcc80651f72faa493c9392e41775dc538bead434284a8b0014268 -->
 <!-- source-title: 9.3 Regular Review -->
 <!-- source-anchor: #93-regular-review -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -8,7 +8,7 @@
 #### 9.3 المراجعة الدورية
 
 يراجع الطرف صاحب الميثاق ميثاق نظامه أو مؤسسته وفق جدول، وقبل الموعد إذا وقع خلل:
-- **التواتر:** وفق التواتر الذي تحدده فئته في [الفصل 17 §5](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence)، *وتيرة المراجعة*.
+- **التواتر:** وفق التواتر الذي تحدده فئته في [الفصل 16 §5](core_15.000_forum_families_escalation_timeliness_support.md#review-cadence)، *وتيرة المراجعة*.
 - **المراجعة المبكرة عند:**
   - وقوع حادث مادي، أي حدث أو سلسلة أحداث مترابطة يبلغ ضررها، الفعلي أو المحتمل، حداً يغير الواجبات المنطبقة ([المادية](definitions/materiality_and_scrutiny.md#defo-s16-materiality))؛
   - نمو التبعيات؛

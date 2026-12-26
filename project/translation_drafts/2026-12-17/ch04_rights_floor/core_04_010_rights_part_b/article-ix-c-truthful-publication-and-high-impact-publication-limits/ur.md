@@ -1,6 +1,6 @@
 <!-- locale: ur -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: d5cfde52f38b965dcc8b763d05e7907dd09dc92eaa504c60d3e7956205a5f41f -->
+<!-- canonical-section-sha256: 5946325f28bfe1fecc1469f28735cf75faa39d371f16851b54c48cccf11ebbc9 -->
 <!-- source-title: Article IX-C: Truthful Publication and High-Impact Publication Limits -->
 <!-- source-anchor: #article-ix-c-truthful-publication-and-high-impact-publication-limits -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,7 +34,7 @@
   - اشاعت کو **باب پانچ** کی *[نیک نیتی](definitions/truth_and_publication.md#defa-i4-good-faith)* کی شرط پوری کرنی ہوگی۔
   - واضح طور پر قابلِ شناخت **شبیہ** — بشمول آواز اور قابلِ اعتبار طور پر منسوب مصنوعی تصویر — **آرٹیکل IX-A** (*شبیہ اور شہرت پر خود ملکیت*) کے طے شدہ اصولوں اور وہاں موجود **حقائق پر مبنی رپورٹنگ** کے استثنا کے تابع رہتی ہے۔
   - اس آزادی کے استعمال میں علمی دیانت برقرار رکھنی ہوگی، جس میں غیر یقینی، حدود اور سیاق کی درست نمائندگی شامل ہے۔
-  - اسے [چوبیسواں باب](core_24.000_incorporation.md) کے ذریعے شامل کردہ اختیار کردہ نفاذی متن کی شفافیت اور دیانت کی توقعات سے ہم آہنگ رہنا ہوگا۔
+  - اسے [چوبیسواں باب](core_22.000_incorporation.md) کے ذریعے شامل کردہ اختیار کردہ نفاذی متن کی شفافیت اور دیانت کی توقعات سے ہم آہنگ رہنا ہوگا۔
   - ذی شعور مشاہدات، شواہد اور نیک نیتی پر مبنی تشریحات بانٹ سکتے ہیں، بشرطیکہ استنباط کردہ اندرونی حالتوں کو حقیقت کے طور پر پیش نہ کریں۔
 - **حدود (مجموعہ):** اس آزادی سے باہر اشاعت درج ذیل حدود کے تابع ہے [اشاعت اور زیادہ اثر والی ابلاغ](definitions/truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · سچائی اور علمی سالمیت).
   - سچائی اور بے پروائی؛

@@ -13,7 +13,7 @@
   - [Article XXXIII-A](../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*దశలవారీ స్వీకరణ, Rights-Floor కొనసాగింపు*);
   - [**CS-4.350**](../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (*స్వీకరణ పరివర్తన రాజ్యాంగం, వలస పాలన*);
   - [**CI-4.275**](../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (*స్వీకరణ పరివర్తన పాలన, సంస్థాగత పరిణామం*); మరియు
-  - [Chapter Sixteen §5.6 Contests of Adoption Transition Records](../core_16.000_forum.md#56-contests-of-adoption-transition-records) (16.000 §5.6) (*పరివర్తన రికార్డుపై ఫోరమ్‌లో సవాలు వినికిడి*).
+  - [Chapter Fifteen §5.6 Contests of Adoption Transition Records](../core_15.000_forum.md#56-contests-of-adoption-transition-records) (15.000 §5.6) (*పరివర్తన రికార్డుపై ఫోరమ్‌లో సవాలు వినికిడి*).
 - వీటితో కలిపి చదవండి:
   - [Adoption Transition](adoption_and_transition.md#defc-i2-adoption-transition),
   - [Adoption Charter](adoption_and_transition.md#defc-i1-adoption-charter),

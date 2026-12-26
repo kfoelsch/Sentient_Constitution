@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: ebd0ab50089fe75ba7c268ffa29346d38465ad58d94bd38c067ce507b6250745 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: eeba55143466ee12a5dccfb9e55b59e98e416f59568c8187cd532f03f77d4e8f -->
 <!-- source-title: 8. Obstruction of Accountability: Criteria Interaction -->
 <!-- source-anchor: #8-obstruction-of-accountability-criteria-interaction -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -96,7 +96,7 @@
 本节**不会**：
 - 将每项阻碍认定变为反宪法不当行为审查事项；
 - 将阻碍问责等同于ACMD；或
-- 将常设测量、普通锁定或审理场所监督从子核心10-D、第十二章或第十六章中移走。
+- 将常设测量、普通锁定或审理场所监督从子核心10-D、第十二章或第十五章中移走。
 
 它将总体模式的评估导向本文件现有的ACMD标准和正当程序保障。
 
@@ -106,4 +106,4 @@
 
 **前一文件：** [core_14.000_misconduct_designation.md](core_14.000_misconduct_designation.md)
 
-**下一文件：** [core_16.000_forum.md](core_16.000_forum.md)
+**下一文件：** [core_15.000_forum.md](core_15.000_forum.md)

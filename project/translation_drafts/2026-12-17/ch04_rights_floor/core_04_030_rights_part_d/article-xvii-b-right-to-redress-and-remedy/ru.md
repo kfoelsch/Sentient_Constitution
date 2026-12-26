@@ -1,6 +1,6 @@
 <!-- locale: ru -->
 <!-- source-file-sha256: a21ef7070b1a46eb48e5e93895cafbffe813b077914593b6b1a5cb8d10877cb5 -->
-<!-- canonical-section-sha256: 60addcb6b204ea4e3f618a66603f6c1c7efcb9b2e73dfbd1405e1f068957acab -->
+<!-- canonical-section-sha256: 8622ce023aa35616e7c7584c93d15fafec34868ed8432c53ef660707ae83d8f0 -->
 <!-- source-title: Article XVII-B: Right to Redress and Remedy -->
 <!-- source-anchor: #article-xvii-b-right-to-redress-and-remedy -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Основания</span></strong></summary>
 
-- [§6.1 Исправление и возмещение](core_02.000_values_principles.md#61-correction-and-remedy) · [§4 Безопасность](core_02.000_values_principles.md#4-safety-harm-constraint) · [§5 Истина](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§12.1.5](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) · [XVII-A](#article-xvii-a-reliability-and-trustworthiness-baseline) · [Сертификацией соответствия системы](definitions/system_certification.md#defc-s81-system-alignment-certification) · [§8.2](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) · [§5](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) · [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity)
+- [§6.1 Исправление и возмещение](core_02.000_values_principles.md#61-correction-and-remedy) · [§4 Безопасность](core_02.000_values_principles.md#4-safety-harm-constraint) · [§5 Истина](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§12.1.5](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) · [XVII-A](#article-xvii-a-reliability-and-trustworthiness-baseline) · [Сертификацией соответствия системы](definitions/system_certification.md#defc-s81-system-alignment-certification) · [§8.2](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) · [§5](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) · [CI-18.210](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity)
 </details>
 
 <details>
@@ -35,4 +35,4 @@
   - приём обращений в установленные сроки;
   - подтверждение их получения;
   - соразмерную временную защиту, если продолжающийся вред является существенным, согласно **Статье XXX-C** (*Своевременное разрешение и запрет затягивания*).
-  Нельзя оставлять требование открытым на неопределённый срок без письменного обоснования задержки. Причины должны соответствовать уровню существенности требования, который классифицирует требования по тяжести вреда и устанавливает сроки (глава семнадцатая §5, Своевременное разрешение, уровни существенности и дисциплина против задержек). [§5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)
+  Нельзя оставлять требование открытым на неопределённый срок без письменного обоснования задержки. Причины должны соответствовать уровню существенности требования, который классифицирует требования по тяжести вреда и устанавливает сроки (глава шестнадцатая §5, Своевременное разрешение, уровни существенности и дисциплина против задержек). [§5](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)

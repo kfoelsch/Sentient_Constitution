@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 152e7f0021e04049645c0e52a8daf48992018b1261d1d2ca05f49e030de6218f -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
+<!-- canonical-section-sha256: d1118281e4eef67e51b50e55413d086aecf78aa169c1452b691b1eab53f92d33 -->
 <!-- source-title: Article XXXI: Constitutional Interpretation, Review, and Anti-Capture Safeguards -->
 <!-- source-anchor: #article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
-- **Forum supervision:** [第十六章](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) — Constitutional Forum-family routing and supervision implement this Article without substituting forum process for the interpretive floors stated here.
+- **Forum supervision:** [第十五章](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) — Constitutional Forum-family routing and supervision implement this Article without substituting forum process for the interpretive floors stated here.
 - **General anti-capture floor:** [**Article XV-A** (*Non-Capture Structure*)](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure), [**Article XV-B** (*Procedural Integrity and External Review*)](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review), and [**Article XV-C** (*Removal for Cause and Revalidation*)](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) — the independence and anti-capture safeguards for all governance bodies.
 - **Challenge and justice:** Read with **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and [**Article XXIX**（*核实违规后的正义*）](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation).
 - **Non-entrenchment:** [Article XXXII-A（禁止固守权位与可审查性）](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) — periodic revalidation under **Article XXXI-D** (*Article XXXI-D：因正当理由免职与禁止固守权位*) read with non-entrenchment discipline.
@@ -52,7 +52,7 @@
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
 - [Conflict Integrity, Anti-Capture, and Anti-Corruption](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)
-- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal)
+- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal)
 
 </details>
 
@@ -60,7 +60,7 @@
 
 *简单来说： **第二十四条** （*宪法解释、审查和反俘获保障*）是谁有权说出宪法的含义。当出现宪法问题时，答案必须来自指定的宪法论坛，而不是来自对机构来说最响亮、最有权势或最方便的人。他们的裁决必须以真实的理由写下来，接受独立的挑战，并防止被任何单一集团捕获。他们不能扩大自己的权力，不能关闭审查，也不能用“重组”来惩罚异议。*
 
-最终的 **宪政的** 解释必须保持权威性、有限度、可审计性和可争议性。解释权被授予 **宪法** 仅在本条规定范围内的论坛， [第十六章](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)，以及 **权限堆栈和内部层次结构** 簇。他们必须保持锚定 **宪政的** 原因——而不是自称的必要性、机构便利性或专有专业知识主张——并且绝不能作为不可审查的权力集中的基础。
+最终的 **宪政的** 解释必须保持权威性、有限度、可审计性和可争议性。解释权被授予 **宪法** 仅在本条规定范围内的论坛， [第十五章](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)，以及 **权限堆栈和内部层次结构** 簇。他们必须保持锚定 **宪政的** 原因——而不是自称的必要性、机构便利性或专有专业知识主张——并且绝不能作为不可审查的权力集中的基础。
 
 这篇文章指出 **宪法楼层** 解释权、审查和反捕获保障措施 [两个宪法目标](core_00.000_preamble.md#two-constitutional-aims)：
 

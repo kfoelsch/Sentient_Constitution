@@ -1,6 +1,6 @@
 <!-- locale: fr -->
 <!-- source-file-sha256: 9afd6b9242c04da1b47bbc495a89a8182bc279127cc66e6f36f213d09c10ed8d -->
-<!-- canonical-section-sha256: 7220368544a367a3fb7d85066f51511d9185d3effd75543a0925c2ebe80b606d -->
+<!-- canonical-section-sha256: 0f88ed46742ff64c4470c8b143a417e82952a408017989ecdab3ab716c8b3dc4 -->
 <!-- source-title: 6.3 Open Work and Corrections -->
 <!-- source-anchor: #63-open-work-and-corrections -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -9,7 +9,7 @@
 
 *En termes simples : l'organisme publie les fondements de son travail, corrige publiquement ses erreurs en laissant visible la version antérieure et montre chaque année comment son travail passé a résisté à l'épreuve des faits.*
 
-D'autres peuvent vérifier le travail d'un organisme indépendant, et ses erreurs sont corrigées au grand jour selon le socle des institutions publiques de [Sous-noyau 20-A §3.2 Institutions publiques : fondement ouvert, réponse publique et bilan](subcore_20.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record).
+D'autres peuvent vérifier le travail d'un organisme indépendant, et ses erreurs sont corrigées au grand jour selon le socle des institutions publiques de [Sous-noyau 19-A §3.2 Institutions publiques : fondement ouvert, réponse publique et bilan](subcore_19.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record).
 
 - **Fondement, réponse et bilan :**
   - **Publication avec fondement :** chaque résultat, constat, évaluation ou publication est accompagné des preuves, données, méthodes, hypothèses et incertitudes qui le fondent, sous réserve de [§6.1 Traitement des informations et vie privée](#61-information-handling-and-privacy). *Données retenues mais vérifiables* dans [§6.1 Traitement des informations et vie privée](#61-information-handling-and-privacy) s'applique à ce qui ne peut être public;

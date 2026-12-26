@@ -12,7 +12,7 @@
 
 <!-- §7.2 canonical home and owner floor -->
 
-இக்குழுவின் அதிகாரப்பூர்வ இடம் பங்கேற்புத் துணைக்கோர் 3-O. அத்தியாயம் இருபது §6.3 கூட்டுத் தேவையின் ஆளுகைக் குறைந்தபட்சத்தை நிர்ணயிக்கிறது. [3-O](../../../../subcore_03.090_band_participation.md#subcore-3-o-participation-definitions) · [§6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice)
+இக்குழுவின் அதிகாரப்பூர்வ இடம் பங்கேற்புத் துணைக்கோர் 3-O. அத்தியாயம் பத்தொன்பது §6.3 கூட்டுத் தேவையின் ஆளுகைக் குறைந்தபட்சத்தை நிர்ணயிக்கிறது. [3-O](../../../../subcore_03.090_band_participation.md#subcore-3-o-participation-definitions) · [§6.3](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice)
 
 <!-- §7.2 Anti-bypass. Current-source candidate, unreviewed. -->
 

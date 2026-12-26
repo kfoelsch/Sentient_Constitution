@@ -16,7 +16,7 @@
   - [§6 信任](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
   - [§7.1 限制纪律](core_02.000_values_principles.md#71-limitation-discipline), and
   - [§12.1.5](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
-- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)(*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (16.000 §5.1)(*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -44,7 +44,7 @@
 
 每个相关机构都必须在需要之前公布经独立程序批准的应对规程。规程须明确启动调查所需的事实、允许的措施及各项措施的批准者、期限和结案时间、通知嫌疑人及其提出异议的方式，以及恢复已洗清嫌疑主体的访问权、地位和记录的方式。限制本身必须公开。保密可以隐去具体方法和正在进行的行动，但不能隐去具有约束力的规则。
 
-- 不得在规则之外临时行事。规程未允许的措施只能作为下列规定中的紧急措施使用 [第六章 §8 和第十七章 §5.1](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) 措施必须限于必要的最低程度，在可能时可逆，立即记录并接受独立审查。未经独立批准即自动终止。
+- 不得在规则之外临时行事。规程未允许的措施只能作为下列规定中的紧急措施使用 [第六章 §8 和第十六章 §5.1](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) 措施必须限于必要的最低程度，在可能时可逆，立即记录并接受独立审查。未经独立批准即自动终止。
 
 - 紧急情况不得改写规则。修改规程需要同样的独立批准，且仅适用于未来。
 

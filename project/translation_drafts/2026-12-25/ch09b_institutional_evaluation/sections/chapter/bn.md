@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 7f665ed36c7dac273d11a814461ee7debb2a77c7df98e6e1736f2f6a31491961 -->
-<!-- canonical-section-sha256: 55cf26759e806fffb0a0c0e1b9556225f58975b3c4fdc92d22a941059e11b238 -->
+<!-- source-file-sha256: 6cb8f8dddc6ac7e990564b14b443487af3d736dd69a61c1f05da45344415d567 -->
+<!-- canonical-section-sha256: 2e355ae35b0a2cef042c7656acb9e28f866ae3466769ff6e9940595217b1cec3 -->
 <!-- source-title: SUBCORE 9-B: INSTITUTIONAL ALIGNMENT CERTIFICATION — EVALUATION -->
 <!-- source-anchor: #subcore-9-b-institutional-alignment-certification--evaluation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -31,7 +31,7 @@
 > - **সাংবিধানিক কর্তৃত্ব (অষ্টম ও নবম অধ্যায়ের সঙ্গে যৌথভাবে):** ফোরাম-তত্ত্বাবধানে সামঞ্জস্য প্রত্যয়ন এবং সংশ্লিষ্ট সিস্টেম ও প্রাতিষ্ঠানিক প্রত্যয়ন নথি। নবম অধ্যায় প্রতিষ্ঠানকে বিষয় হিসেবে যোগ করে। নতুন ফোরাম পরিবার, আসন বা ফলাফলের শব্দ যোগ করে না।
 > - **বিধান স্থানান্তর রোধের নিয়ম:** 9-B সিস্টেমের জন্য 8-B-এর মূল্যায়ন পদ্ধতি, পঞ্চম অধ্যায়ের সিস্টেম ও প্রাতিষ্ঠানিক সনদের ক্ষেত্র, ষষ্ঠ অধ্যায়ের চার-আসনের শর্ত, [corpus_institutions](corpus_institutions.md)-এর প্রাতিষ্ঠানিক দায়, কিংবা দশম অধ্যায়ের অবস্থান পরিমাপ ও প্রভাব পুনর্বিবৃত্ত করে না।
 >
-> **পূর্বসূত্র:** পঞ্চম অধ্যায়ের সনদ; ষষ্ঠ অধ্যায়ের কার্যগত স্বাধীনতা; 8-D ও 8-F উপ-অধ্যায় 8-B-কে অব্যাহত রাখে; ষোড়শ অধ্যায়ের ফোরাম তত্ত্বাবধান। [অধ্যায় 5](core_05.000_charters.md#chapter-five-system-and-institutional-charters) · [অধ্যায় 6](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) · [উপ-অধ্যায় 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) · [উপ-অধ্যায় 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes) · [উপ-অধ্যায় 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing)
+> **পূর্বসূত্র:** পঞ্চম অধ্যায়ের সনদ; ষষ্ঠ অধ্যায়ের কার্যগত স্বাধীনতা; 8-D ও 8-F উপ-অধ্যায় 8-B-কে অব্যাহত রাখে; পঞ্চদশ অধ্যায়ের ফোরাম তত্ত্বাবধান। [অধ্যায় 5](core_05.000_charters.md#chapter-five-system-and-institutional-charters) · [অধ্যায় 6](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) · [উপ-অধ্যায় 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) · [উপ-অধ্যায় 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes) · [উপ-অধ্যায় 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing)
 > **পরবর্তী সূত্র:** দশম অধ্যায়ের অবস্থান নথি ও যাচাইকৃত উপাদান এবং অবস্থানের প্রভাব।
 
 </details>
@@ -52,12 +52,12 @@
 - পরবর্তী সূত্র:
   - [§1](#1-purpose-role-and-scope) থেকে [উপ-অধ্যায় 9-F §6](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing);
   - [উপ-অধ্যায় 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (10.020);
-  - [অধ্যায় 16](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000).
+  - [অধ্যায় 15](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000).
 - একসঙ্গে পড়ুন:
   - [প্রাতিষ্ঠানিক সামঞ্জস্য প্রত্যয়ন](definitions/institutional_certification.md#defc-i21-institutional-alignment-certification) এবং
   - [প্রাতিষ্ঠানিক প্রত্যয়ন নথি](definitions/institutional_certification.md#defc-i22-institutional-certification-record) (*তৃতীয় অধ্যায়ের অর্থ*);
   - **CI-6.205 §6** (*সিস্টেম ও প্রাতিষ্ঠানিক সনদের বিষয়বস্তু, পর্যালোচনা ও গঠন ছক*);
-  - **CF-16.425** (*অখণ্ডতার সুরক্ষা, দখল-রোধী কার্যক্রম, এবং নিজের বিচার নিজে করা রোধে সহায়তা*).
+  - **CF-15.425** (*অখণ্ডতার সুরক্ষা, দখল-রোধী কার্যক্রম, এবং নিজের বিচার নিজে করা রোধে সহায়তা*).
 - উদাহরণ (নতুন নিয়ম যোগ করে না): [CS-8.320 §12 প্রাতিষ্ঠানিক ব্যাখ্যামূলক উদাহরণ](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-12-illustrative-institution-walkthroughs) (*এই ফাইল ধরে তিনটি কাল্পনিক প্রতিষ্ঠান*).
 
 </details>

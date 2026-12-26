@@ -1,6 +1,6 @@
 <!-- locale: te -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: 4cd83724df9aeafb7aecb16f3fe8017627e4910af8f47c5a0bc9a3620ae62789 -->
+<!-- canonical-section-sha256: 132318d07d8978f5c2e4a30caccb90a17d974d2b9e6d3fe68f7cf4d3208f7151 -->
 <!-- source-title: Article XIII-B: Institutional Formation and Business Creation -->
 <!-- source-anchor: #article-xiii-b-institutional-formation-and-business-creation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,7 +28,7 @@
   - [§7](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity)
   - [§4.5](core_12.000_violation_consequences.md#45-special-locks)
   - [§9](subcore_12.030_consequence_orders_dissolution.md#9-dissolution)
-  - [§4](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
+  - [§4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
   - [అనుచ్ఛేదం XIII-C](#article-xiii-c-recertification-for-new-material-authority)
   - [అనుచ్ఛేదం XIII-D](#article-xiii-d-practice-licenses-and-practice-clearances)
 - తరువాత: [అనుచ్ఛేదం X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) · [అనుచ్ఛేదం XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) · [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
@@ -116,7 +116,7 @@ XIII-A అడ్డంకులు తాళం వర్తించని న�
 
 అనుచ్ఛేదం X-C · XIV
 
-**అమలు:** నమోదు, వ్యవస్థ లేదా సంస్థ చార్టర్ స్వీకరణ, ఆర్థిక వ్యవహారం, బాధ్యత, సెక్యూరిటీల నియంత్రణ, రద్దు మార్గం అధ్యాయం ఇరవై నాలుగు చేర్పు నియమాల ప్రకారం అమలు పాఠ్యాలకు వదిలివేయబడతాయి. ఇవి XIII-A మూడు అడ్డంకులు, సిద్ధత వేచి ఉండటం, XIII-C పునఃధ్రువీకరణ, XIII-D లైసెన్స్ మరియు అనుమతికి మించి హక్కును తగ్గించలేవు. [వ్యవస్థ చార్టర్](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [సంస్థ చార్టర్](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [core_24.000_incorporation.md](core_24.000_incorporation.md)
+**అమలు:** నమోదు, వ్యవస్థ లేదా సంస్థ చార్టర్ స్వీకరణ, ఆర్థిక వ్యవహారం, బాధ్యత, సెక్యూరిటీల నియంత్రణ, రద్దు మార్గం అధ్యాయం ఇరవై మూడు చేర్పు నియమాల ప్రకారం అమలు పాఠ్యాలకు వదిలివేయబడతాయి. ఇవి XIII-A మూడు అడ్డంకులు, సిద్ధత వేచి ఉండటం, XIII-C పునఃధ్రువీకరణ, XIII-D లైసెన్స్ మరియు అనుమతికి మించి హక్కును తగ్గించలేవు. [వ్యవస్థ చార్టర్](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [సంస్థ చార్టర్](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [core_22.000_incorporation.md](core_22.000_incorporation.md)
 
 - అనుచ్ఛేదం XIII-A · XIII-C · XIII-D
 

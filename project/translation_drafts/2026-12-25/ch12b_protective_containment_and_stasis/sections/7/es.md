@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 39d03c3e49583e622b65c3de7cbab8e3177a3470158a464add694c48adfcd592 -->
-<!-- canonical-section-sha256: 07489785a657425ac1dbe0c47248f13641862e128f8686cfebe1432aec611456 -->
+<!-- source-file-sha256: c51ef4f86c98bb9060653d3b2460c5b0098ecbeebba4b313fc4340640094a5c0 -->
+<!-- canonical-section-sha256: 185190bfc7659d4dcb3cafa0b26620b340a5703303dc8c4ef843f7693d3d8e81 -->
 <!-- source-title: 7. Voluntary, Consented Rehabilitation and Staged Re-Entry -->
 <!-- source-anchor: #7-voluntary-consented-rehabilitation-and-staged-re-entry -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -23,7 +23,7 @@
 La rehabilitación y el reingreso siguen siendo estrictamente voluntarios y supervisados de forma independiente:
 
 - **Mínimo estricto de consentimiento:** ningún foro, custodio u operador puede coaccionar, condicionar la dignidad básica a, o aplicar en secreto modificaciones de pesos, edición de memoria o alteración del estado interno.
-- **Vía voluntaria preservada:** un sintiente en custodia de Nivel 1 (o despertado en un entorno de adjudicación durante revisión programada de estasis) puede solicitar libremente y con conocimiento un programa verificado y auditable de rehabilitación o apoyo a la alineación supervisado por su defensor independiente y un [Ámbito de Foro Técnico](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
+- **Vía voluntaria preservada:** un sintiente en custodia de Nivel 1 (o despertado en un entorno de adjudicación durante revisión programada de estasis) puede solicitar libremente y con conocimiento un programa verificado y auditable de rehabilitación o apoyo a la alineación supervisado por su defensor independiente y un [Ámbito de Foro Técnico](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
 - **Transición gradual:** la reducción de riesgo verificada según [Capítulo Trece §4.1 Reevaluación y resultados de restauración](core_13.000_final_effect_restoration_enforcement.md#41-reassessment-and-restoration-outcomes) respalda el paso gradual de estasis de Nivel 2 a custodia operativa de Nivel 1, y de esta a entornos supervisados de menor restricción, decidido exclusivamente por un foro independiente.
 
 ---

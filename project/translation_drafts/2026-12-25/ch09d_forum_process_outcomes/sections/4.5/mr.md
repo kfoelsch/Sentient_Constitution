@@ -1,6 +1,6 @@
 <!-- locale: mr -->
 <!-- source-file-sha256: 3a256a1039d7152d7e9a5b13341424b4338407bf67b32913c839dfc6b5ac737f -->
-<!-- canonical-section-sha256: 95d86e5a6a2f10358bcd523bf5e54cf856546ca4613644238ea725afa3f97fd9 -->
+<!-- canonical-section-sha256: e933fedf65c401a588551424fd26cb2032e4c158648ed4b0000183e1b28b8f45 -->
 <!-- source-title: 4.5 Effects of Denial and Revocation for an Institution -->
 <!-- source-anchor: #45-effects-of-denial-and-revocation-for-an-institution -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,7 +28,7 @@
 
      तो मंचच निलंबन, प्रशासक नियुक्ती, संरचनात्मक विभाजन किंवा विसर्जन ठरवतो. ही फाइल त्यांपैकी काहीही निर्माण करत नाही.
    - **नामनिर्दिष्ट संवेदनक्षम जीवावरील मंचाकडे:** प्रमाणन निष्कर्ष अस्सल नसलेल्या पदाधिकाऱ्यावर किंवा उल्लंघनासाठी जीवाने संस्थेच्या वापरावर आधारित असल्यास प्रमुख मंच तथ्ये त्या जीवावर अधिकार असलेल्या मंचाकडेही पाठवतो.
-   - **स्थानाधिकार कुलूप किंवा अंतरिम स्थगितीकडे:** उल्लंघनाच्या पडताळलेल्या निष्कर्षासाठी प्रकरण [प्रकरण 12 §4.5 विशेष कुलपे](core_12.000_violation_consequences.md#45-special-locks) अंतर्गत संस्थात्मक अधिकार स्थानाधिकार कुलपाकडे जाते. संस्थात्मक प्रकरण फक्त [अंतरिम स्थगिती](definitions/accountability_and_redress.md#defa-s113-interim-hold) ची कारणे पूर्ण करत असेल तर [प्रकरण 17 §4 नामनिर्दिष्ट संवेदनक्षम जीवाच्या मार्गावरील अंतरिम स्थगिती](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) ची प्रक्रिया वापरा. स्थगिती त्या संवेदनक्षम जीवाच्या अधिकारावर असते, संस्थेवर कधीही नाही.
+   - **स्थानाधिकार कुलूप किंवा अंतरिम स्थगितीकडे:** उल्लंघनाच्या पडताळलेल्या निष्कर्षासाठी प्रकरण [प्रकरण 12 §4.5 विशेष कुलपे](core_12.000_violation_consequences.md#45-special-locks) अंतर्गत संस्थात्मक अधिकार स्थानाधिकार कुलपाकडे जाते. संस्थात्मक प्रकरण फक्त [अंतरिम स्थगिती](definitions/accountability_and_redress.md#defa-s113-interim-hold) ची कारणे पूर्ण करत असेल तर [प्रकरण 16 §4 नामनिर्दिष्ट संवेदनक्षम जीवाच्या मार्गावरील अंतरिम स्थगिती](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) ची प्रक्रिया वापरा. स्थगिती त्या संवेदनक्षम जीवाच्या अधिकारावर असते, संस्थेवर कधीही नाही.
 6. **स्थायी हक्क:** फक्त [उपप्रकरण 9-F §6 स्थानाधिकाराशी संबंध](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing) द्वारे. प्रथम प्रमाणन नाकारले गेले तरी हेच लागू होते: त्यामागील निष्कर्ष [उपप्रकरण 9-F §6.2 प्रत्येक प्रमाणन निष्कर्ष](subcore_09.060_institutional_alignment_certification_records_recertification.md#62-every-certification-outcome) अंतर्गत इतर कोणत्याही निकालाप्रमाणेच इनपुट पुरवू शकतात.
 
 अप्रमाणित संस्था अस्तित्वात राहू शकते, सनद प्रकाशित करू शकते, कार्य करू शकते आणि उपमूल 8-D §4.4.5 (*कायमची बंदी नाही*) च्या अटींवर पुन्हा अर्ज करू शकते. पुनर्प्रमाणनाने नवीन महत्त्वपूर्ण अधिकार मंजूर करेपर्यंत ती तो वापरू शकत नाही ([उपप्रकरण 9-F §4.2.2 नवीन महत्त्वपूर्ण अधिकाराचे पुनर्प्रमाणन](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority)).

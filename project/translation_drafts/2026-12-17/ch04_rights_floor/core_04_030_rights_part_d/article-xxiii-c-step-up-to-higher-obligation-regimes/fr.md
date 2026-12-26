@@ -1,6 +1,6 @@
 <!-- locale: fr -->
 <!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
-<!-- canonical-section-sha256: 85a28183cb21c0f1803ad212545c07511ea17fdec4a5b649bf8b31cc8ea36ca4 -->
+<!-- canonical-section-sha256: d666bb4a285daed72fdb42830f3029e4f72dc8dfead34a47657def41dfa5e081 -->
 <!-- source-title: Article XXIII-C: Step-Up to Higher-Obligation Regimes -->
 <!-- source-anchor: #article-xxiii-c-step-up-to-higher-obligation-regimes -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -33,5 +33,5 @@ Lorsque l’impact, la dépendance, l’irréversibilité ou l’intégration au
 - Le passage doit progresser vers les exigences complètes de **l’Article XIX-A** (*Gouvernance du cycle de vie et séparation des environnements*) et de **CS-4.345 §7** (*Systèmes non expérimentaux*).
 - Des garanties provisoires proportionnées au risque actuel s’appliquent pendant le passage.
 - Le traitement en bac à sable ne peut se poursuivre pour des fonctions dont les effets réels dépassent sensiblement les conditions du bac à sable.
-- Le passage doit être achevé dans le délai maximal du niveau correspondant à la classe du système (7 jours pour la classe A, 14 pour B, 30 pour C, 60 pour L, 90 pour P), en appliquant le délai le plus strict entre la classe actuelle du système et toute classe supérieure pour laquelle un contestataire ou un forum présente des éléments initiaux crédibles ([Chapitre Dix-Sept §5 Résolution rapide, niveaux de matérialité et discipline contre les retards](core_17.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Classification de l’urgence et échelle de temps*)).
+- Le passage doit être achevé dans le délai maximal du niveau correspondant à la classe du système (7 jours pour la classe A, 14 pour B, 30 pour C, 60 pour L, 90 pour P), en appliquant le délai le plus strict entre la classe actuelle du système et toute classe supérieure pour laquelle un contestataire ou un forum présente des éléments initiaux crédibles ([Chapitre Seize §5 Résolution rapide, niveaux de matérialité et discipline contre les retards](core_15.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Classification de l’urgence et échelle de temps*)).
 - Si le système n’a aucune classe, si sa classe est contestée ou s’il a dépassé sa classe, le passage doit être achevé dans les **14 jours** (délai maximal du niveau B).

@@ -1,5 +1,5 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
 <!-- canonical-section-sha256: cf58fd97e5fa46659d163db9c990f2113825750432faf727cf551ebae9586638 -->
 <!-- source-title: 6.3 Collective and Actor-Specific Records -->
 <!-- source-anchor: #63-collective-and-actor-specific-records -->

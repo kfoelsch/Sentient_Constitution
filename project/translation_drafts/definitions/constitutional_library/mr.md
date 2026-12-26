@@ -5,7 +5,7 @@
 <details>
 <summary><strong>अनुसरण</strong></summary>
 
-- मालक: [प्रकरण सोळा §5.7 मंच प्रकरण नोंदींचे जतन](../core_16.000_forum.md#57-keeping-forum-case-records). [उपगाभा 17-D §5 घटनात्मक ग्रंथालय आणि घटनात्मक संग्रहालय](../subcore_17.040_forum_record_retention_custody.md#5-constitutional-library-and-constitutional-archive) यासह वाचा.
+- मालक: [प्रकरण पंधरा §5.7 मंच प्रकरण नोंदींचे जतन](../core_15.000_forum.md#57-keeping-forum-case-records). [उपगाभा 16-D §5 घटनात्मक ग्रंथालय आणि घटनात्मक संग्रहालय](../subcore_16.040_forum_record_retention_custody.md#5-constitutional-library-and-constitutional-archive) यासह वाचा.
 - यांसह वाचा: [घटनात्मक संग्रहालय](forums_and_routing.md#defa21-constitutional-archive), [अत्यावश्यक नोंद](forums_and_routing.md#defa24-essential-record), [मंच प्रकरण नोंद](forums_and_routing.md#defa25-forum-case-record), [लेखापरीक्षणक्षमता](transparency_and_audit.md#defo11-auditability).
 
 </details>
@@ -16,7 +16,7 @@
 
 - **हे काय आहे**
   - **व्याप्तीत**
-    - **यात समाविष्ट:** [उपगाभा 17-D §3 प्रवेश-वर्ग](../subcore_17.040_forum_record_retention_custody.md#3-access-classes) अंतर्गत सार्वजनिक प्रवेश-वर्गात येणाऱ्या [मंच प्रकरण नोंदींचा](forums_and_routing.md#defa25-forum-case-record) प्रकाशित संग्रह, निर्णय, कारणमीमांसा असलेल्या नोंदी आणि सामायिक मानके. [घटनात्मक संग्रहालयात](forums_and_routing.md#defa21-constitutional-archive) ठेवलेल्या प्रत्येक बाबीची स्थिती-खूणही येथे असते. नोंदी निर्माण करणाऱ्या मंच-कुटुंबापासून स्वतंत्र अभिरक्षक ग्रंथालय चालवतो आणि सार्वजनिक, नियमित नसलेल्या नोंदींची भौतिक प्रत जतन करतो.
+    - **यात समाविष्ट:** [उपगाभा 16-D §3 प्रवेश-वर्ग](../subcore_16.040_forum_record_retention_custody.md#3-access-classes) अंतर्गत सार्वजनिक प्रवेश-वर्गात येणाऱ्या [मंच प्रकरण नोंदींचा](forums_and_routing.md#defa25-forum-case-record) प्रकाशित संग्रह, निर्णय, कारणमीमांसा असलेल्या नोंदी आणि सामायिक मानके. [घटनात्मक संग्रहालयात](forums_and_routing.md#defa21-constitutional-archive) ठेवलेल्या प्रत्येक बाबीची स्थिती-खूणही येथे असते. नोंदी निर्माण करणाऱ्या मंच-कुटुंबापासून स्वतंत्र अभिरक्षक ग्रंथालय चालवतो आणि सार्वजनिक, नियमित नसलेल्या नोंदींची भौतिक प्रत जतन करतो.
     - **नियम:** मंच प्रकरण नोंदी, निर्णय आणि सामायिक सामग्री घटनात्मक ग्रंथालयाच्या सार्वजनिक प्रवेश-वर्गात प्रकाशित करावी.
     - **बचाव नाही:** सीलबंद सामग्री केवळ प्रकरणाचा भाग आहे म्हणून सार्वजनिक होत नाही.
   - **व्याप्तीबाहेर:** घटनात्मक संग्रहालय; कायदेशीर निर्बंधामुळे रोखलेली सामग्री; [उपगाभा 10-B §7 नोंद अभिरक्षा आणि उघडण्याचा अधिकार](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) अंतर्गत [स्थायी नोंदींची](standing.md#defa312-standing-record) अभिरक्षा; आणि मंचाची अंतर्गत कार्यप्रणाली.

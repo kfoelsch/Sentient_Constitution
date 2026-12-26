@@ -1,6 +1,6 @@
 <!-- locale: ru -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: f151efad63545e71954246698f5b8d0f37afc16ded328677e3a8a716fbc2533a -->
+<!-- canonical-section-sha256: 60b445f5df69b120740b07ad6184cf7c69ab693cb416d70ca535de30ffbdd564 -->
 <!-- source-title: Article XV-C: Removal for Cause and Revalidation -->
 <!-- source-anchor: #article-xv-c-removal-for-cause-and-revalidation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,7 +13,7 @@
 - Read with:
   - [Article XXXI-D](core_04.060_rights_part_g.md#article-xxxi-d-removal-for-cause-and-non-entrenchment) (*Removal for Cause and Non-Entrenchment*), its heightened application to **Constitutional** forums;
   - [**Статье XXXII-A** (*Недопущение закрепления и возможность пересмотра*)](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*);
-  - [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*).
+  - [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*).
 </details>
 
 <br>
@@ -36,5 +36,5 @@
 
 Членов назначающего органа могут отстранить те, кто их назначает, по тем же основаниям и той же процедуре.
 
-- **Временное приостановление:** пока ожидается отстранение по основанию или решение о блокировке статуса службы в форуме, член может подпадать под [временное приостановление](definitions/accountability_and_redress.md#defa-s113-interim-hold) только по CF-16.410 §17 (*Временное приостановление для члена коллегии или обладателя места*) и [главе 17 §4 временное приостановление пути названного субъекта](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). Его назначают извне назначающего органа и семейства форумов самого члена. Оно начинается с отвода от одного дела и не отменяет и не завершает пересмотр, в котором он участвовал.
+- **Временное приостановление:** пока ожидается отстранение по основанию или решение о блокировке статуса службы в форуме, член может подпадать под [временное приостановление](definitions/accountability_and_redress.md#defa-s113-interim-hold) только по CF-15.410 §17 (*Временное приостановление для члена коллегии или обладателя места*) и [главе 16 §4 временное приостановление пути названного субъекта](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). Его назначают извне назначающего органа и семейства форумов самого члена. Оно начинается с отвода от одного дела и не отменяет и не завершает пересмотр, в котором он участвовал.
 - **Периодическая повторная проверка:** институциональное устройство охваченных органов, включая состав, работу и порядок оспаривания, должно периодически проверяться по [статье XXXII-A](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*недопущение закрепления и возможность пересмотра*). Принимающие учреждения должны изменить устройство при существенных доказательствах риска захвата или нарушения прав на оспаривание.

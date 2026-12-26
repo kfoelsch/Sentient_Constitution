@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: fbb7981ea0db8eed3253de79c38136a9314978ee84f68ca3c558da08a6913b81 -->
+<!-- canonical-section-sha256: cf4d3d788aaceae4854a6898dc04aeb2750772d44f8be50e036cf6b4be97afa9 -->
 <!-- source-title: Article VIII-G: Non-Separation -->
 <!-- source-anchor: #article-viii-g-non-separation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
 - 상위 근거: 원칙: [제2장 §7.1 제한 규율](core_02.000_values_principles.md#71-limitation-discipline), [§12.1.3 비례성](core_02.020_interaction_interpretation.md#1213-proportionality) (불확실성 아래에서의 가역성), [§12.1.5 최소 제한·기간 제한·검토 가능 제약 원칙](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
-- 후속 참조: **VIII-A** (*가족 및 돌봄 관계*); **VIII-E** (*파생 감응자와 모체 시스템의 관계*); **VIII-F** (*발달 중인 감응자, 최선의 이익 및 점진적 역량*); **XVII-E / XVII-F**; 제21장.
+- 후속 참조: **VIII-A** (*가족 및 돌봄 관계*); **VIII-E** (*파생 감응자와 모체 시스템의 관계*); **VIII-F** (*발달 중인 감응자, 최선의 이익 및 점진적 역량*); **XVII-E / XVII-F**; 제20장.
 - 함께 읽기: [가족, 돌봄, 재생산 자율성 및 인스턴스화](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) (주제 묶음 기준점); 제3장의 *분리 금지*.
 
 </details>
@@ -44,5 +44,5 @@
   - 지원 종료, 은퇴, 롤백 또는 운영상 재구성으로 포장된 분리도 **제XVII-E조** (*고자율 시스템 및 도구 매개 프로세스 무결성*) / **제XVII-F조** (*회복력 및 자기 복구 기준선*)의 권리 바닥 연속성 규율을 받으며, 이 조항을 회피하지 못한다.
 - **입증 책임과 증거:** 안전 또는 위험 관리의 표현으로 제시된 분리에도 동일한 기준이 적용되며, 분리를 요청하는 쪽이 입증 책임을 지고 감사 가능한 증거를 제시해야 한다.
 - **검토 및 구제:**
-  - 지속적이거나 장기화된 분리는 **제21장**에 따른 의무적 정기 검토를 받아야 한다.
+  - 지속적이거나 장기화된 분리는 **제20장**에 따른 의무적 정기 검토를 받아야 한다.
   - 부당한 분리는 **제3장**에 따른 **구제 및 시정**의 근거가 된다.

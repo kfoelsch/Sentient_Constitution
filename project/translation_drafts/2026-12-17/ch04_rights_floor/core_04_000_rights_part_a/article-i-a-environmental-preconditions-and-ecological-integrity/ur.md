@@ -1,6 +1,6 @@
 <!-- locale: ur -->
 <!-- source-file-sha256: 65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc -->
-<!-- canonical-section-sha256: 86cea456977b81d439c3d8b328e3e5fc3d1fb8c036b2fafd1c45370a93261155 -->
+<!-- canonical-section-sha256: eb6990d4f4e08a0528b30e75aafb519c65edc60fe06ccd71c192e851966e1b70 -->
 <!-- source-title: Article I-A: Environmental Preconditions and Ecological Integrity -->
 <!-- source-anchor: #article-i-a-environmental-preconditions-and-ecological-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -42,7 +42,7 @@
 - **پیش شرائط، دیانت، اور پائیداری:** باب پنجم کی **ماحولیاتی پیش شرائط**، **ماحولیاتی دیانت**، اور **پائیداری** اس دفعہ کے تحت عملی ہیں۔
   - حیات سہارا دینے والے قدرتی نظاموں کے اپنے استمرار اور دیانت کے مفادات ہیں۔ وہ مفادات شعوری وجود کے مفادات کے ساتھ تفسیر مطلع کرتے ہیں۔ (ہوا، پانی، مٹی، آب و ہوا، حیاتیاتی تنوع).
   - اس دفعہ کی خلاف ورزی کرنے والا مادی نقصان — **ماحولیاتی پیش شرائط**، **ماحولیاتی دیانت**، اور **پائیداری** کے تحت پرکھا — عدمِ اطاعت ہے۔
-  - اختیار کنندہ کی [اختیار کی دستاویز](core_22.000_amendment_ratification.md#122-adoption-document) یا اختیار کے دائرے میں شامل نفاذ متن میں نامزد ماحولیاتی تقاضوں کی خلاف ورزی بھی عدمِ اطاعت ہے۔
+  - اختیار کنندہ کی [اختیار کی دستاویز](core_20.000_amendment_ratification.md#122-adoption-document) یا اختیار کے دائرے میں شامل نفاذ متن میں نامزد ماحولیاتی تقاضوں کی خلاف ورزی بھی عدمِ اطاعت ہے۔
 
 **جاندار:**
 

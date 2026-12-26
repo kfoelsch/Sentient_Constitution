@@ -8,7 +8,7 @@ Unreviewed draft. English source SHA-256: 7ca6a125b02789787c1be11756abdd72df3956
 
 ## سراغ
 
-- بنیادی مالک: [باب سترہ §5](../../../../core_17.000_forum_families_escalation_timeliness_support.md#class-repair-window).
+- بنیادی مالک: [باب سولہ §5](../../../../core_15.000_forum_families_escalation_timeliness_support.md#class-repair-window).
 - بالائی ماخذ: [بروقتی](../../../../definitions/apex_timeliness_leg.md#timeliness-constitutional); **Article XXX-C**.
 - گروپ کا جزو: کوئی نہیں۔
 - ساتھ پڑھیں: [بروقت حل](../../../../definitions/accountability_and_redress.md#defa-s121-timely-resolution)، [مادّی اہمیت کا درجہ](../../../../definitions/materiality_and_scrutiny.md#defc-i27-materiality-tier)، [وصولی کا ہدف](../../../../definitions/timing_and_urgency.md#defc-i24-intake-target)، اور [چارٹر کردار کا نقشہ](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map)۔
@@ -19,8 +19,8 @@ Unreviewed draft. English source SHA-256: 7ca6a125b02789787c1be11756abdd72df3956
   - **دائرۂ کار:** جواب اور حل کی دو مدتیں جن کے اندر فریق اپنے ذمہ آئینی عمل کی خرابی کا جواب دے اور اسے درست کرے۔ مدت ذمہ دار فریق کے طبقے کے اسی حرف والے درجے سے لی جاتی ہے اور خرابی کے درج شدہ نوٹس سے شمار ہوتی ہے۔ خرابی میں ضروری عہدے کا خالی ہونا یا کام نہ کر سکنا، مطلوبہ Charter Role Map، System Charter یا Institutional Charter، انکشاف یا دوسری شائع شدہ دستاویز کا غائب یا پرانا ہونا، یا ضروری قدم کا رک جانا شامل ہے۔
   - **قاعدہ:** جواب اور حل کی حدیں درج شدہ نوٹس سے شمار کریں اور ذمہ دار فریق کے طبقے کے مطابق درجہ استعمال کریں۔
   - **قابلِ دفاع وجہ نہیں:** غیر درج یا غیر متعین آخری تاریخ طبقے کے مطابق مرمت کی مدت قائم نہیں کرتی۔
-  - **دائرے سے باہر:** معاملے کی اصل خوبیوں پر تنازعات، جو اس کے مادّی اہمیت کے درجے کے مطابق چلتے ہیں؛ وہ خرابی جس کے لیے زیادہ مخصوص قاعدہ اپنی مدت مقرر کرے؛ اور وہ اعداد جو [Subcore 17-B §3](../../../../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) اپنے بنیادی مقام پر بتاتا ہے۔
-  - **انحصار:** [بروقت حل](../../../../definitions/accountability_and_redress.md#defa-s121-timely-resolution) اور [مادّی اہمیت کا درجہ](../../../../definitions/materiality_and_scrutiny.md#defc-i27-materiality-tier). قاعدہ [باب سترہ §5](../../../../core_17.000_forum_families_escalation_timeliness_support.md#class-repair-window) میں ہے؛ یہ اندراج باب تین کا مفہوم دیتا ہے۔
+  - **دائرے سے باہر:** معاملے کی اصل خوبیوں پر تنازعات، جو اس کے مادّی اہمیت کے درجے کے مطابق چلتے ہیں؛ وہ خرابی جس کے لیے زیادہ مخصوص قاعدہ اپنی مدت مقرر کرے؛ اور وہ اعداد جو [Subcore 15-B §3](../../../../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) اپنے بنیادی مقام پر بتاتا ہے۔
+  - **انحصار:** [بروقت حل](../../../../definitions/accountability_and_redress.md#defa-s121-timely-resolution) اور [مادّی اہمیت کا درجہ](../../../../definitions/materiality_and_scrutiny.md#defc-i27-materiality-tier). قاعدہ [باب سولہ §5](../../../../core_15.000_forum_families_escalation_timeliness_support.md#class-repair-window) میں ہے؛ یہ اندراج باب تین کا مفہوم دیتا ہے۔
 <a id="class-repair-window-a"></a>
 - **پیمائش اور جائزہ**
   - **بنیادی پیمانہ:** [بروقتی کی پیمائشی خاندان](../../../../definitions/apex_timeliness_leg.md#measuring-timeliness).

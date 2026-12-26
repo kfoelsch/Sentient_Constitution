@@ -1,6 +1,6 @@
 <!-- locale: ar -->
 <!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
-<!-- canonical-section-sha256: f7e40a7efa6a7c5d849129fd7dd9d2cb868f90cfa8bf915da21bbeaa48895e23 -->
+<!-- canonical-section-sha256: 38380419e2acc79f173148473dc505e09a52c83e2a7f0c7be32a7d4199aab1d1 -->
 <!-- source-title: Article XXVIII: Standing and Participation Status -->
 <!-- source-anchor: #article-xxviii-standing-and-participation-status -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -41,7 +41,7 @@
 [المقصدان الدستوريان](core_00.000_preamble.md#two-constitutional-aims)
 
 - الازدهار. يمكن للكائنات ذات الإحساس حيازة أهلية الأدوار والطعن فيها عبر مسارات صحيحة ومتعددة وقابلة للتدقيق. لا تستبدل السجلات والآثار والقيود الكرامة أو حد الحقوق أو صفة صاحب المصلحة. تعتمد المسارات على أدلة حالية قابلة للملاحظة والطعن لا على العلامة أو الحجم أو التقدير السابق وحده. [P-S6.1](definitions/collective_choice_and_association.md#defp-s61-stakeholder)
-- الاستمرارية. تبقى ضوابط الأهلية قابلة للمراجعة ومتناسبة وقابلة للاستعادة بعد التصحيح. لا تتحول إلى حرمان دائم من الصوت الدستوري الأساسي إلا بتصنيف سوء السلوك المناهض للدستور في الفصل الرابع عشر و20 §6.1 الذي يحجبه حتى التعويض الكامل. [A3.11](definitions/standing.md#defa311-standing-lock) [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- الاستمرارية. تبقى ضوابط الأهلية قابلة للمراجعة ومتناسبة وقابلة للاستعادة بعد التصحيح. لا تتحول إلى حرمان دائم من الصوت الدستوري الأساسي إلا بتصنيف سوء السلوك المناهض للدستور في الفصل الرابع عشر و20 §6.1 الذي يحجبه حتى التعويض الكامل. [A3.11](definitions/standing.md#defa311-standing-lock) [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 
 [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad) · [الرهان المادي](core_00.000_preamble.md#material-stake)
 

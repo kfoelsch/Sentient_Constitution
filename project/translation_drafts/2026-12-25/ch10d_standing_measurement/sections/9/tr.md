@@ -1,5 +1,5 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: ea0ca0b79dfa47394eda875aa282c7e9e457e98ac85f36c69b6e38b8ea17ac8c -->
+<!-- source-file-sha256: b490b6dd860c73c0e127655e13b1c8c8f4dbb6d538b1011ab719b62659459dac -->
 <!-- canonical-section-sha256: a714cca1bd9adcdd07404f5918f6679518b9f696b3afa5f70704320c1011e926 -->
 <!-- source-title: 9. Standard Contribution Measures -->
 <!-- source-anchor: #9-standard-contribution-measures -->

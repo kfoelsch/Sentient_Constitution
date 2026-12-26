@@ -11,7 +11,7 @@
 
 1. **公表：** 資金提供者は不足とその原因を公表する。
 2. **即時補填：** 資金調達中も機関の業務が止まらないよう、準備金が直ちに最低額を支払う。
-3. **調達：** 統治当局は [第十七章§5 適時の解決、重要性の区分および遅延防止規律](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) のA区分の最終期限内に不足を補い、準備金の支払分を補充する。議会が間に合わなければ、公共税務局が [下位基本法7-H §6.1 資金調達](subcore_07.080_public_tax_office.md#61-raising-the-money) に従い待機税措置を発動して補う。
+3. **調達：** 統治当局は [第十六章§5 適時の解決、重要性の区分および遅延防止規律](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) のA区分の最終期限内に不足を補い、準備金の支払分を補充する。議会が間に合わなければ、公共税務局が [下位基本法7-H §6.1 資金調達](subcore_07.080_public_tax_office.md#61-raising-the-money) に従い待機税措置を発動して補う。
 4. **最後の手段：** 準備金がゼロとなり、待機税日程を全面発動しても不足する場合にのみ最低額を減らす。どの減額も、
    - 事前公表され、同じ財源の全機関に等しく適用される規則によって行い、個別に決めない。
    - 指定文書が最も緊急とする機能を最後に減らし、

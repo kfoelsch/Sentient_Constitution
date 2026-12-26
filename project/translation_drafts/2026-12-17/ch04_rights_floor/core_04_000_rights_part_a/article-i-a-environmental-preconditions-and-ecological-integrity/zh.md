@@ -1,6 +1,6 @@
 <!-- locale: zh -->
 <!-- source-file-sha256: 65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc -->
-<!-- canonical-section-sha256: 86cea456977b81d439c3d8b328e3e5fc3d1fb8c036b2fafd1c45370a93261155 -->
+<!-- canonical-section-sha256: eb6990d4f4e08a0528b30e75aafb519c65edc60fe06ccd71c192e851966e1b70 -->
 <!-- source-title: Article I-A: Environmental Preconditions and Ecological Integrity -->
 <!-- source-anchor: #article-i-a-environmental-preconditions-and-ecological-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -42,7 +42,7 @@
 - **先决条件、完整性与可持续性：** 第三章的**环境先决条件**、**生态完整性**与**可持续性**在本条下为操作性。
   - 生命支持自然系统有其自身的延续与完整性利益。那些利益与感知者利益一并告知解释 (空气、水、土壤、气候、生物多样性).
   - 违反本条的实质损害 — 在**环境先决条件**、**生态完整性**与**可持续性**下评估 — 是不合规定。
-  - 违反采纳者[采纳文书](core_22.000_amendment_ratification.md#122-adoption-document)或采纳范围内纳入实施文本中点名环境期望的损害，也是不合规定。
+  - 违反采纳者[采纳文书](core_20.000_amendment_ratification.md#122-adoption-document)或采纳范围内纳入实施文本中点名环境期望的损害，也是不合规定。
 
 **生物:**
 

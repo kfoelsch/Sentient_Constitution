@@ -1,6 +1,6 @@
 <!-- locale: te -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 1683bc0efd0c50b5c8beb48203d92707d2967e4bc1473a43757530c6dee48c63 -->
+<!-- canonical-section-sha256: c13dfd66d4e71e8d3bcee586a04887863dead8a99e8930dd40479667e8d5415d -->
 <!-- source-title: 3. How Designation Decisions Work — Continuity and Tetrad-Capture Frame -->
 <!-- source-anchor: #3-how-designation-decisions-work--continuity-and-tetrad-capture-frame -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*స్వచ్ఛంద బహిరంగ జవాబుదారీతన వ్యక్తీకరణ (రాజ్యాంగవిరుద్ధ)*).
 - నమూనాల అనువర్తనాలు: [ఉపమూలం 14-A — §3](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity) (*పేరున్న నమూనాలను అదే రాజ్యాంగవిరుద్ధ దుష్ప్రవర్తన నిర్ధారణ ప్రమాణాల్లోకి పంపుతుంది*).
 - మార్పు మార్గ సరిహద్దు: [§3.2](#32-exclusive-authority-to-issue-a-final-acmd) (*తుది ACMD జారీ చేయడానికి ప్రత్యేక అధికారం*).
-- దీనితో చదవండి: [ఇరవై ఒకటి నుంచి ఇరవై మూడు అధ్యాయాలు](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity), ఇక్కడ **వెనుకడుగు మోసం** మరియు మార్పు మార్గ ప్రవర్తన **1–4 ప్రమాణాలకు** సంబంధించినవి కావచ్చు (*ఉద్దేశపూర్వక మోసపు ఉద్దేశం*; *తెలిసి వక్రీకరించడం లేదా అణచడం*; *గణనీయ వెనుకడుగు ప్రభావం*; *కారణపరంగా ముఖ్యమైన ప్రవర్తన*).
+- దీనితో చదవండి: [ఇరవై ఒకటి నుంచి ఇరవై మూడు అధ్యాయాలు](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity), ఇక్కడ **వెనుకడుగు మోసం** మరియు మార్పు మార్గ ప్రవర్తన **1–4 ప్రమాణాలకు** సంబంధించినవి కావచ్చు (*ఉద్దేశపూర్వక మోసపు ఉద్దేశం*; *తెలిసి వక్రీకరించడం లేదా అణచడం*; *గణనీయ వెనుకడుగు ప్రభావం*; *కారణపరంగా ముఖ్యమైన ప్రవర్తన*).
 - చతుష్టయ భాగాలు: **పాల్గొనడం**, **పర్యవేక్షణ**, **జవాబుదారీతనం**, **సమయపాలన** (విస్తృతంగా చతుష్టయ స్వాధీనం). ప్రధాన లక్ష్యాలు: **కొనసాగింపు** (ప్రధానం), **వికాసం**. రక్షణలు, తీవ్రతకు [గణనీయ పణం](core_00.000_preamble.md#material-stake) స్థాయి సర్దుబాటు వర్తిస్తుంది.
 </details>
 

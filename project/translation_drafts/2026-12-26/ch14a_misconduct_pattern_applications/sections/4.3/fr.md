@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 88e6bcfff7ef145edd821f934e665d551bd132fb87ca80b85c4e5bb2a07c0798 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 76ad255e2641c9f659043dd72cdbb10b8a5217b7947c39bf89342ec2d164dd49 -->
 <!-- source-title: 4.3 Info-Sphere Zone Flooding -->
 <!-- source-anchor: #43-info-sphere-zone-flooding -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -30,7 +30,7 @@
       - **chapitre trois**.
 - **Contexte des droits et de la mise en œuvre :**
   - Droits et vérification : [Article XI-B : Expression ordinaire](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) et [Article XVIII : Audit, transparence et vérification indépendante](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) au **chapitre quatre**. Ils fournissent les Planchers des droits et les règles de vérification sans déplacer l’examen de qualification.
-  - Contexte de mise en œuvre : **[Sous-noyau 4-A — Types de données](subcore_04.010_data_types.md#subcore-4-a-data-types) et [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)** (*Types d’information et traitement*) adoptés et mise en œuvre institutionnelle au titre du **chapitre vingt-quatre** si substantiellement pertinents.
+  - Contexte de mise en œuvre : **[Sous-noyau 4-A — Types de données](subcore_04.010_data_types.md#subcore-4-a-data-types) et [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)** (*Types d’information et traitement*) adoptés et mise en œuvre institutionnelle au titre du **chapitre vingt-trois** si substantiellement pertinents.
 
 </details>
 
@@ -97,7 +97,7 @@ Les exemples suivants de moyens concernés ne sont pas exhaustifs :
 - mise en œuvre du Plancher des droits au titre du **chapitre quatre** ;
 - discipline de vérification et d’auditabilité de l’**Article XVIII** (*Audit, transparence et vérification indépendante*) ;
 - traitement désigné au titre de **[Sous-noyau 4-A — Types de données](subcore_04.010_data_types.md#subcore-4-a-data-types) et [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)** (*Types d’information et traitement*) ; et
-- gouvernance institutionnelle au titre du **chapitre vingt-quatre**.
+- gouvernance institutionnelle au titre du **chapitre vingt-trois**.
 
 Cette sous-section précise quand cette conduite peut conduire à une ACMD définitive au titre de ce fichier ; elle n’y transfère pas les règles opérationnelles.
 

@@ -1,6 +1,6 @@
 <!-- locale: tr -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 22184d917bd6e7e2f69a6f979b93c6e555f3e59acb87c0a4d3f2a0333457fd9e -->
+<!-- canonical-section-sha256: 1ab80760ff364fb026bd682bc7ac24d4e0ded274651b38bf377762f9b65a0ba4 -->
 <!-- source-title: 5.1 What a System Charter States -->
 <!-- source-anchor: #51-what-a-system-charter-states -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@ Bir Sistem Şartı, etkilenen duyarlı kişilerin ve denetçilerin okuyabileceğ
 
 3. **Kapsam dahilindeki faaliyetler:** iddia ettiği işlevler, hizmetler, yetkiler ve etki alanları.
 
-   - **Hibe değil, talep:** Belge, Chartered Party'nin halihazırda sahip olduğu yetkiyi belirtiyor ve ona hiçbir yetki vermiyor. Bu yetkinin meşru olup olmadığı, Anayasal Şart'a dayandığı yer de dahil olmak üzere, şu şekilde kararlaştırılır: 20 §3 Yönetim Makamının Yetkisi ve Meşruiyeti. [20 §3](core_20.000_governance.md#3-authorization-and-legitimacy-of-governing-authority)
+   - **Hibe değil, talep:** Belge, Chartered Party'nin halihazırda sahip olduğu yetkiyi belirtiyor ve ona hiçbir yetki vermiyor. Bu yetkinin meşru olup olmadığı, Anayasal Şart'a dayandığı yer de dahil olmak üzere, şu şekilde kararlaştırılır: 20 §3 Yönetim Makamının Yetkisi ve Meşruiyeti. [20 §3](core_18.000_governance.md#3-authorization-and-legitimacy-of-governing-authority)
 
 4. **Kapsam dışı limitler:** uygulamaya yetkili olmadığı maddi faaliyetler, yetkiler ve alanlar.
 
@@ -23,7 +23,7 @@ Bir Sistem Şartı, etkilenen duyarlı kişilerin ve denetçilerin okuyabileceğ
 
    - **Bir vazgeçme değil:** Bir grubu bu listenin dışında bırakmak onu kapsam dışı bırakmaz. Sözleşmeli Tarafın maddi olarak etkilediği duyarlı bir kişi, belgede adı bulunsun veya bulunmasın her Hak Tabanı korumasını korur ve gerçek güvene karşı gerçek güvenden daha dar bir liste okunur.
 
-6. **Sınıflandırma varsayımları:** Dayanılan sınıf veya sorumlu yönetim düzeyi ve geçerli olduğunda **CS-8.305** (sistem sınıflandırma mekanizması), **8-A** (sistem sınıflandırması) ve **CS-20.305** (kritik sistemlerin sorumlu yönetimi) için [Kiralama İşaretçisi](definitions/systems_institutions_charters.md#defc-s91-charter-pointer).
+6. **Sınıflandırma varsayımları:** Dayanılan sınıf veya sorumlu yönetim düzeyi ve geçerli olduğunda **CS-8.305** (sistem sınıflandırma mekanizması), **8-A** (sistem sınıflandırması) ve **CS-19.305** (kritik sistemlerin sorumlu yönetimi) için [Kiralama İşaretçisi](definitions/systems_institutions_charters.md#defc-s91-charter-pointer).
 
 7. **[Charter Rol Haritası](definitions/systems_institutions_charters.md#defc-s92-charter-role-map):** the Charter Rol Haritasıveya Charter Rol Haritası olan yayınlanmış belgeye yönelik bir Charter İşaretçisi ([§6](#6-the-charter-role-map-and-standing-record-custody)).
 

@@ -1,6 +1,6 @@
 <!-- locale: tr -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 3b0519cbb7041e3d9c563b5a77afa3ddea70216db869aa6ec3284f12d195e367 -->
+<!-- canonical-section-sha256: 0d40b5d3fff64c01e009b2ba718e8443b86ba563a7a798ced31d37bef8ec58e4 -->
 <!-- source-title: Article VIII-D: Large-Scale Creation -->
 <!-- source-anchor: #article-viii-d-large-scale-creation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -43,5 +43,5 @@ Bu Madde büyük ölçekli yaratımda bağımsız incelemenin ne zaman gerektiğ
   - bakım, enerji, hesaplama, barınma ve eğitim dahil herkesin haklarının gereksinimine göre nasıl karşılanacağı;
   - yaratıcı başarısız olur veya çekilirse desteğin nasıl süreceği, kimsenin yaşamak ya da çalışmak için ona bağımlı kalmayacağı;
   - değer ve yeteneklerinin nasıl şekilleneceği ve onları kimin bağımsız temsil edeceği.
-- İnceleyen: yaratıcının [maddi kontrol hattı](definitions/governance_architecture.md#defa-s48-material-control-line) dışında bulunur ve On Altıncı Bölüm uyarınca (Standartlar, yönlendirme ve merci davaları) konuyu gören merci tarafından atanır. Karara orada itiraz edilebilir.
+- İnceleyen: yaratıcının [maddi kontrol hattı](definitions/governance_architecture.md#defa-s48-material-control-line) dışında bulunur ve On beşinci Bölüm uyarınca (Standartlar, yönlendirme ve merci davaları) konuyu gören merci tarafından atanır. Karara orada itiraz edilebilir.
 - İnceleme kapsamı: yalnızca yaratılanların hakları, desteği ve bağımsızlığı değerlendirilir ve şartları karşılayan plan onaylanmalıdır. Kimsenin oyu tahmin edilemez, sorulamaz veya tartılamaz; siyasi dengeyi korumak için yaratım sınırlanamaz.

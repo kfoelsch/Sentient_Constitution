@@ -10,7 +10,7 @@
 
 - Fundamento: familia de medición de plazos (*Resolución oportuna y disciplina contra las demoras como medición constitucional*); [capítulo uno §8.2 Cómo encaja la cadena completa](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2) (*estatus, integración y coordinación de foros*).
 - Principios: capítulo dos [§9.2 Eficiencia constitucional](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency), [capítulo dos §12.3 Minimización de cargas evitables](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3) y [capítulo dos §12.1.5 Procedimiento para conflictos de derechos](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
-- Aplicación posterior: [capítulo diecisiete §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5)(*niveles de materialidad, hitos del proceso y disciplina contra las demoras*); [capítulo diecisiete §5.1 Medidas de emergencia y carga de continuidad](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)(*mismos límites externos que los plazos predeterminados de restablecimiento e impugnación tras la contención de emergencia*).
+- Aplicación posterior: [capítulo dieciséis §5](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5)(*niveles de materialidad, hitos del proceso y disciplina contra las demoras*); [capítulo dieciséis §5.1 Medidas de emergencia y carga de continuidad](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (16.000 §5.1)(*mismos límites externos que los plazos predeterminados de restablecimiento e impugnación tras la contención de emergencia*).
 - Acceso del responsable (no operativo): tarjeta del paso siguiente: [Demora](implementation/STEWARD_ENTRY_DOORS.md#delay).
 </details>
 
@@ -26,7 +26,7 @@
 
 </details>
 
-<strong><span style="color: #2563eb;">Implementación:</span></strong> [Registro de métricas y taxonomía de informes](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-5-metric-registry-and-reporting-taxonomy).
+<strong><span style="color: #2563eb;">Implementación:</span></strong> [Registro de métricas y taxonomía de informes](corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-5-metric-registry-and-reporting-taxonomy).
 
 *En términos sencillos: la resolución de problemas constitucionales es un sistema de coordinación y restauración —rápido, eficiente y justo—, no un almacén donde el daño permanece durante años. Las controversias materiales deben avanzar con plazos acotados por admisión, verificación, medición del estatus, integración y remedio. Actuar rápido no excusa omitir la comprobación de hechos, sancionar a la parte equivocada, ofrecer una solución inadecuada al daño ni impedir la impugnación o apelación.*
 
@@ -41,7 +41,7 @@ Este artículo establece el umbral contra las demoras en la resolución de probl
     - sancionar a la parte equivocada;
     - ofrecer una solución que no corresponda al daño; ni
     - impedir la impugnación y la apelación.
-- **Supervisión de foros y procesos:** para las controversias tramitadas conforme a los **capítulos catorce a veintiuno**, los siguientes aspectos se rigen por [capítulo diecisiete §5 Resolución oportuna, niveles de materialidad y disciplina contra las demoras](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), sujeto al umbral oportuno, eficiente y justo de este artículo:
+- **Supervisión de foros y procesos:** para las controversias tramitadas conforme a los **capítulos catorce a veintiuno**, los siguientes aspectos se rigen por [capítulo dieciséis §5 Resolución oportuna, niveles de materialidad y disciplina contra las demoras](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), sujeto al umbral oportuno, eficiente y justo de este artículo:
   - clasificación por nivel de materialidad;
   - hitos de las etapas del proceso;
   - límites externos de la resolución integrada;
@@ -49,7 +49,7 @@ Este artículo establece el umbral contra las demoras en la resolución de probl
   - disciplina contra las demoras.
 
   Ejemplos de aplicación por ámbito: [capítulos catorce a veintiuno](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes).
-- **Restablecimiento de la notificación e impugnación tras una emergencia:** si una emergencia suspende la notificación habitual o el derecho a impugnar, ambos deben restablecerse dentro de los mismos plazos por nivel fijados conforme a [**capítulo diecisiete §5.1 Medidas de emergencia y carga de continuidad**](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden). Mantener una restricción después de esos plazos exige la prueba escrita de necesidad que esa sección requiere. Este artículo nunca crea un plazo de emergencia más lento.
+- **Restablecimiento de la notificación e impugnación tras una emergencia:** si una emergencia suspende la notificación habitual o el derecho a impugnar, ambos deben restablecerse dentro de los mismos plazos por nivel fijados conforme a [**capítulo dieciséis §5.1 Medidas de emergencia y carga de continuidad**](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden). Mantener una restricción después de esos plazos exige la prueba escrita de necesidad que esa sección requiere. Este artículo nunca crea un plazo de emergencia más lento.
 
 ---
 

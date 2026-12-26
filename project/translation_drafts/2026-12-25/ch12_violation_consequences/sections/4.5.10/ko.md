@@ -1,5 +1,5 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
 <!-- canonical-section-sha256: e7f2b3452fb4e73a8aa3ec792a63db447bebaeddabb266ab4fe626a031a3d30a -->
 <!-- source-title: 4.5.10 Creation Lock -->
 <!-- source-anchor: #4510-creation-lock -->

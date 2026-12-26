@@ -4,7 +4,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
-- متولی: [فصل شانزدهم §5.7 نگهداری سوابق پرونده‌های انجمن](../core_16.000_forum.md#57-keeping-forum-case-records) (16.000 §5.7) و [فصل بیست‌وچهارم §3.2 زنجیرهٔ نگهداری](../core_24.000_incorporation.md#32-custody-chain)؛ همراه با [زیرمجموعهٔ 17-D §4 طبقه‌های نگهداری و پشتیبان فیزیکی](../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) خوانده شود.
+- متولی: [فصل پانزدهم §5.7 نگهداری سوابق پرونده‌های انجمن](../core_15.000_forum.md#57-keeping-forum-case-records) (15.000 §5.7) و [فصل بیست‌وسوم §3.2 زنجیرهٔ نگهداری](../core_22.000_incorporation.md#32-custody-chain)؛ همراه با [زیرمجموعهٔ 16-D §4 طبقه‌های نگهداری و پشتیبان فیزیکی](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) خوانده شود.
 - همراه با این موارد خوانده شود:
   - [کتابخانهٔ قانون اساسی](forums_and_routing.md#defa22-constitutional-library)،
   - [بایگانی قانون اساسی](forums_and_routing.md#defa21-constitutional-archive)،
@@ -19,9 +19,9 @@
 
 - **چیستی آن**
   - **در دامنه:**
-    - **شامل می‌شود:** یک مدخل غیرروتین از [سابقهٔ پروندهٔ انجمن](forums_and_routing.md#defa25-forum-case-record)، یا یک دفتر ثبت یا نمایه از [کتابخانهٔ قانون اساسی](forums_and_routing.md#defa22-constitutional-library) یا [بایگانی قانون اساسی](forums_and_routing.md#defa21-constitutional-archive)، که نظم قانون اساسی نمی‌تواند فقدان آن را جبران کند؛ همان‌طور که [زیرمجموعهٔ 17-D §4 طبقه‌های نگهداری و پشتیبان فیزیکی](../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) فهرست کرده است.
+    - **شامل می‌شود:** یک مدخل غیرروتین از [سابقهٔ پروندهٔ انجمن](forums_and_routing.md#defa25-forum-case-record)، یا یک دفتر ثبت یا نمایه از [کتابخانهٔ قانون اساسی](forums_and_routing.md#defa22-constitutional-library) یا [بایگانی قانون اساسی](forums_and_routing.md#defa21-constitutional-archive)، که نظم قانون اساسی نمی‌تواند فقدان آن را جبران کند؛ همان‌طور که [زیرمجموعهٔ 16-D §4 طبقه‌های نگهداری و پشتیبان فیزیکی](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) فهرست کرده است.
       - هر [سابقهٔ برخورد قانون اساسی](interpretation_and_compliance.md#defi-i3-constitutional-collision-record) نیز سابقهٔ ضروری است.
-      - سوابق تصویب در زنجیرهٔ تصویب و سوابق نگهداریِ مقرر در [فصل بیست‌وچهارم §3.2 زنجیرهٔ نگهداری](../core_24.000_incorporation.md#32-custody-chain) نیز سوابق ضروری هستند.
+      - سوابق تصویب در زنجیرهٔ تصویب و سوابق نگهداریِ مقرر در [فصل بیست‌وسوم §3.2 زنجیرهٔ نگهداری](../core_22.000_incorporation.md#32-custody-chain) نیز سوابق ضروری هستند.
       - [سابقهٔ جایگاه](standing.md#defa312-standing-record) در رتبهٔ 5 یا بالاتر در هر یک از دو محور نیز سابقهٔ ضروری است ([زیرمجموعهٔ 10-B §8.5 پشتیبان فیزیکی و نسخه‌های گواهی‌شده](../subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)). نسخهٔ پشتیبان فیزیکی آن در دست‌کم سه محل جداگانه در مناطق متفاوت نگهداری می‌شود تا هیچ فاجعه، توقیف، دستور قانونی یا تصرفی به همهٔ نسخه‌ها دسترسی پیدا نکند.
       - سابقهٔ هر [نفوذگر اصلی](governance_architecture.md#defa-s47-major-influencer) نیز سابقهٔ ضروری است ([زیرمجموعهٔ 7-I §7.2 سابقهٔ نفوذگر اصلی](../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record)).
       - هر سابقهٔ قانون برای اختیارات استثنایی ذیل [مادهٔ XXVI-D](../core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) (*سوابق قانون برای اختیارات استثنایی*) نیز سابقهٔ ضروری است.

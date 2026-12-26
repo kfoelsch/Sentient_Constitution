@@ -12,7 +12,7 @@
 
 <!-- §7.2 canonical home and owner floor -->
 
-এই গুচ্ছের প্রামাণ্য স্থান অংশগ্রহণের উপ-অংশ 3-O। অধ্যায় বিশ §6.3 যৌগিক শর্তের শাসনগত ন্যূনতম নির্ধারণ করে। [3-O](../../../../subcore_03.090_band_participation.md#subcore-3-o-participation-definitions) · [§6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice)
+এই গুচ্ছের প্রামাণ্য স্থান অংশগ্রহণের উপ-অংশ 3-O। অধ্যায় উনিশ §6.3 যৌগিক শর্তের শাসনগত ন্যূনতম নির্ধারণ করে। [3-O](../../../../subcore_03.090_band_participation.md#subcore-3-o-participation-definitions) · [§6.3](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice)
 
 <!-- §7.2 Anti-bypass. Current-source candidate, unreviewed. -->
 

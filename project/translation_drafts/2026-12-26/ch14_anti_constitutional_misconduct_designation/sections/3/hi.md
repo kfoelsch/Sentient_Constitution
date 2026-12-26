@@ -1,6 +1,6 @@
 <!-- locale: hi -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 1683bc0efd0c50b5c8beb48203d92707d2967e4bc1473a43757530c6dee48c63 -->
+<!-- canonical-section-sha256: c13dfd66d4e71e8d3bcee586a04887863dead8a99e8930dd40479667e8d5415d -->
 <!-- source-title: 3. How Designation Decisions Work — Continuity and Tetrad-Capture Frame -->
 <!-- source-anchor: #3-how-designation-decisions-work--continuity-and-tetrad-capture-frame -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*स्वैच्छिक सार्वजनिक जवाबदेही अभिव्यक्ति (असंवैधानिक)*)।
 - प्रतिरूप अनुप्रयोग: [Subcore 14-A — §3](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity) (*नामित प्रतिरूप उसी असंवैधानिक कदाचार पदनाम मानदंड में भेजे जाते हैं*)।
 - परिवर्तन-पथ सीमा: [§3.2](#32-exclusive-authority-to-issue-a-final-acmd) (*अंतिम ACMD जारी करने का विशेष अधिकार*)।
-- इसके साथ पढ़ें: [अध्याय इक्कीस से तेईस](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity), जहाँ **प्रतिगामी धोखा** और परिवर्तन-पथ आचरण **मानदंड 1–4** से संबंधित हो सकते हैं (*जानबूझकर धोखे का आशय*; *जानते हुए मिथ्याकरण या दमन*; *महत्त्वपूर्ण प्रतिगमन प्रभाव*; और *कारणगत रूप से महत्त्वपूर्ण आचरण*)।
+- इसके साथ पढ़ें: [अध्याय बीस से तेईस](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity), जहाँ **प्रतिगामी धोखा** और परिवर्तन-पथ आचरण **मानदंड 1–4** से संबंधित हो सकते हैं (*जानबूझकर धोखे का आशय*; *जानते हुए मिथ्याकरण या दमन*; *महत्त्वपूर्ण प्रतिगमन प्रभाव*; और *कारणगत रूप से महत्त्वपूर्ण आचरण*)।
 - चतुष्टय के अंग: **भागीदारी**, **निगरानी**, **जवाबदेही**, **समयबद्धता** (व्यापक स्तर पर चतुष्टय पर कब्जा)। प्राथमिक उद्देश्य: **निरंतरता** (प्राथमिक), **समृद्धि**। सुरक्षा और गंभीरता पर [महत्त्वपूर्ण हित](core_00.000_preamble.md#material-stake) के अनुसार आनुपातिकता लागू होती है।
 </details>
 

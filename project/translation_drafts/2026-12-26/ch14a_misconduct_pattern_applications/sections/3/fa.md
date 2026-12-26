@@ -1,6 +1,6 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 32ec0ae6e903401b8fd69268fd459ce695da5806ca10d04868d3c57a8246208a -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 9b5b421a7f86cbdf780c3f159c485ced598c44d3ac929f858ef71fde05b4b770 -->
 <!-- source-title: 3. Pattern Applications and Criteria Routing — Participation and Accountability-Pathway Integrity -->
 <!-- source-anchor: #3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->

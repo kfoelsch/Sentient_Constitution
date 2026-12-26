@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: 77b0b809e112e26ceb9f823c89818268b3ef9e450f6a0cca8a246be5fd80e108 -->
-<!-- canonical-section-sha256: 6b46b352c7c2cb40dd1c24ee227d3eaf77ad81c45e96a51411429b4af445e9db -->
+<!-- canonical-section-sha256: 3751be51ff1d61ca36dc4346efdb3cca6b6e6aafb287cd34e08e9852c7cbef99 -->
 <!-- source-title: 3.10 Creation Lock -->
 <!-- source-anchor: #310-creation-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,7 +34,7 @@ Quy tắc này điền các trường áp dụng của [Chương Mười Hai §4
 
 - **Điều kiện sửa chữa:**
   - tài trợ đầy đủ cho ngăn giữ và khắc phục với chủ thể hiện có bị ảnh hưởng được bảo đảm và thực hiện ([Chương Mười Ba §5.1 Năng lực và Tài trợ Khắc phục](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding));
-  - lỗi cơ cấu an toàn và quản trị được sửa và xác minh qua kiểm toán độc lập của [Lĩnh vực Diễn đàn Kỹ thuật](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains); và
+  - lỗi cơ cấu an toàn và quản trị được sửa và xác minh qua kiểm toán độc lập của [Lĩnh vực Diễn đàn Kỹ thuật](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains); và
   - kết luận phục hồi độc lập xác minh rủi ro tái diễn đã giảm đáng kể.
 - **Tính không thể thiếu không bao giờ gỡ khóa:** lời xin lỗi, thời gian, vốn, quy mô thị trường hay tuyên bố không thể thiếu về công nghệ hoặc kinh tế tự nó không gỡ khóa.
 - **Theo bước:** phục hồi bắt đầu bằng thử nghiệm giới hạn nghiêm ngặt, được kiểm toán độc lập trước khi quyền tạo hiện thân rộng hơn được nối lại.

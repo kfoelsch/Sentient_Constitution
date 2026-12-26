@@ -1,5 +1,5 @@
 <!-- locale: ru -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
 <!-- canonical-section-sha256: 51f86f3edb3fb4edb3e22cbd773573ae14f01fdcc84b02a8d5fcd4bc6b6cd42e -->
 <!-- source-title: 4.4 Linked Standing Records and No-Offset Bridge -->
 <!-- source-anchor: #44-linked-standing-records-and-no-offset-bridge -->

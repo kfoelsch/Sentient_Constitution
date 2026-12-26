@@ -1,6 +1,6 @@
 <!-- locale: ta -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 1683bc0efd0c50b5c8beb48203d92707d2967e4bc1473a43757530c6dee48c63 -->
+<!-- canonical-section-sha256: c13dfd66d4e71e8d3bcee586a04887863dead8a99e8930dd40479667e8d5415d -->
 <!-- source-title: 3. How Designation Decisions Work — Continuity and Tetrad-Capture Frame -->
 <!-- source-anchor: #3-how-designation-decisions-work--continuity-and-tetrad-capture-frame -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*தன்னார்வப் பொது பொறுப்புக்கூறல் வெளிப்பாடு (அரசியலமைப்புக்கு எதிரானது)*).
 - முறைப் பயன்பாடுகள்: [துணைமையம் 14-A — §3](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity) (*பெயரிடப்பட்ட முறைகள் அதே அரசியலமைப்புக்கு எதிரான தவறான நடத்தைத் தீர்மான அளவுகோல்களுக்கு வழிமாற்றப்படுகின்றன*).
 - மாற்றப் பாதை எல்லை: [§3.2](#32-exclusive-authority-to-issue-a-final-acmd) (*இறுதி ACMD வழங்கும் தனிப்பட்ட அதிகாரம்*).
-- இவற்றுடன் படிக்கவும்: [இருபத்தொன்று முதல் இருபத்துமூன்றாம் அத்தியாயங்கள்](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) இங்கு **பின்னடைவு ஏமாற்றம்** மற்றும் மாற்றப் பாதை நடத்தை தொடர்புபடுத்தலாம் **அளவுகோல்கள் 1–4** (*வேண்டுமென்றே ஏமாற்றும் நோக்கம்*; *அறிந்தே பொய்யாக்குதல் அல்லது மறைத்தல்*; *கணிசமான பின்னடைவு விளைவு*; மற்றும் *காரணரீதியாக முக்கிய நடத்தை*).
+- இவற்றுடன் படிக்கவும்: [இருபத்தொன்று முதல் இருபத்துமூன்றாம் அத்தியாயங்கள்](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) இங்கு **பின்னடைவு ஏமாற்றம்** மற்றும் மாற்றப் பாதை நடத்தை தொடர்புபடுத்தலாம் **அளவுகோல்கள் 1–4** (*வேண்டுமென்றே ஏமாற்றும் நோக்கம்*; *அறிந்தே பொய்யாக்குதல் அல்லது மறைத்தல்*; *கணிசமான பின்னடைவு விளைவு*; மற்றும் *காரணரீதியாக முக்கிய நடத்தை*).
 - நான்குறுப்பின் கூறுகள்: **பங்கேற்பு**, **கண்காணிப்பு**, **பொறுப்புக்கூறல்**, **காலத்தன்மை** (பெருமளவிலான நான்குறுப்புக் கைப்பற்றல்). முதன்மை நோக்கங்கள்: **தொடர்ச்சி** (முதன்மை), **செழிப்பு**. [கணிசமான நலன்](core_00.000_preamble.md#material-stake) இன் அளவாக்கம் பாதுகாப்புகளுக்கும் தீவிரத்திற்கும் பொருந்தும்.
 </details>
 

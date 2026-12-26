@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 207e553efe3f5cc822236b18346d5cf6bbdf52c2368071dd0f6b07a4f9afda60 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 610fb07049793f54a1e416b8bddde527d6f383905233a83d0fb71d7b6e139c0d -->
 <!-- source-title: 6.2.6 Criteria Routing -->
 <!-- source-anchor: #626-criteria-routing -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -20,6 +20,6 @@
 
 [§6.2 집행 거부, 억압 또는 불기소 행위](#62-enforcement-refusal-suppression-or-non-prosecution-conduct)은 다음을 **하지 않는다**.
 - 의무 기소 규칙을 만들기, 또는
-- 제16장, **CF-16.435**(*독립 조사기관과 기소의 접점*) 또는 채택된 이행 조치에서 기소, 조사 또는 심의기관 연계 운영을 이전하기.
+- 제15장, **CF-15.435**(*독립 조사기관과 기소의 접점*) 또는 채택된 이행 조치에서 기소, 조사 또는 심의기관 연계 운영을 이전하기.
 
 이는 해당 유형의 평가를 이 파일의 기존 ACMD 기준과 적법 절차 보호장치로 분류한다.

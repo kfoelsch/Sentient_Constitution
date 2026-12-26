@@ -1,6 +1,6 @@
 <!-- locale: fr -->
 <!-- source-file-sha256: 65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc -->
-<!-- canonical-section-sha256: 86cea456977b81d439c3d8b328e3e5fc3d1fb8c036b2fafd1c45370a93261155 -->
+<!-- canonical-section-sha256: eb6990d4f4e08a0528b30e75aafb519c65edc60fe06ccd71c192e851966e1b70 -->
 <!-- source-title: Article I-A: Environmental Preconditions and Ecological Integrity -->
 <!-- source-anchor: #article-i-a-environmental-preconditions-and-ecological-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -42,7 +42,7 @@ Cet article fixe les seuils environnementaux et de vie animale, de l’intégrit
 - **Préconditions, intégrité et durabilité :** les **Préconditions environnementales**, l’**Intégrité écologique** et la **Durabilité** du Chapitre cinq sont opératoires sous cet Article.
   - Les systèmes naturels qui soutiennent la vie portent des intérêts de continuité et d’intégrité qui leur sont propres. Ces intérêts informent l’interprétation aux côtés des intérêts des êtres sentients (air, eau, sol, climat, biodiversité).
   - Un préjudice matériel qui viole cet Article — jugé sous **Préconditions environnementales**, **Intégrité écologique** et **Durabilité** — est non conforme.
-  - Un préjudice qui enfreint aussi les règles environnementales du [document d’adoption](core_22.000_amendment_ratification.md#122-adoption-document) de l’adoptant ou du texte de mise en œuvre incorporé dans le champ de l’adoption constitue également une non-conformité.
+  - Un préjudice qui enfreint aussi les règles environnementales du [document d’adoption](core_20.000_amendment_ratification.md#122-adoption-document) de l’adoptant ou du texte de mise en œuvre incorporé dans le champ de l’adoption constitue également une non-conformité.
 
 **Êtres vivants:**
 

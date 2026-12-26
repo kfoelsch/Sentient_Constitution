@@ -1,6 +1,6 @@
 <!-- locale: bn -->
 <!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
-<!-- canonical-section-sha256: f7e40a7efa6a7c5d849129fd7dd9d2cb868f90cfa8bf915da21bbeaa48895e23 -->
+<!-- canonical-section-sha256: 38380419e2acc79f173148473dc505e09a52c83e2a7f0c7be32a7d4199aab1d1 -->
 <!-- source-title: Article XXVIII: Standing and Participation Status -->
 <!-- source-anchor: #article-xxviii-standing-and-participation-status -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -41,7 +41,7 @@
 [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims)
 
 - সমৃদ্ধি। সত্তারা বৈধ, বহুমুখী, নিরীক্ষাযোগ্য পথে ভূমিকার যোগ্যতা রাখতে ও চ্যালেঞ্জ করতে পারে। নথি, প্রভাব ও তালা মর্যাদা, অধিকার-সীমা বা অংশীজন অবস্থা প্রতিস্থাপন করে না। পথ বর্তমান পর্যবেক্ষণযোগ্য ও চ্যালেঞ্জযোগ্য প্রমাণে নির্ভর করে, শুধু ব্র্যান্ড, আকার বা অতীত সুনামে নয়। [P-S6.1](definitions/collective_choice_and_association.md#defp-s61-stakeholder)
-- ধারাবাহিকতা। যোগ্যতার বিধি পর্যালোচনাযোগ্য, আনুপাতিক ও সংশোধনের পর পুনর্বহালযোগ্য থাকে। মৌলিক সাংবিধানিক কণ্ঠ থেকে স্থায়ী বর্জন হবে না, কেবল অধ্যায় চৌদ্দের সংবিধানবিরোধী অসদাচরণ ঘোষণা ও 20 §6.1 পূর্ণ প্রতিদান পর্যন্ত কণ্ঠ আটকে রাখে। [A3.11](definitions/standing.md#defa311-standing-lock) [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- ধারাবাহিকতা। যোগ্যতার বিধি পর্যালোচনাযোগ্য, আনুপাতিক ও সংশোধনের পর পুনর্বহালযোগ্য থাকে। মৌলিক সাংবিধানিক কণ্ঠ থেকে স্থায়ী বর্জন হবে না, কেবল অধ্যায় চৌদ্দের সংবিধানবিরোধী অসদাচরণ ঘোষণা ও 20 §6.1 পূর্ণ প্রতিদান পর্যন্ত কণ্ঠ আটকে রাখে। [A3.11](definitions/standing.md#defa311-standing-lock) [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 
 [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad) · [বস্তুগত বাজি](core_00.000_preamble.md#material-stake)
 

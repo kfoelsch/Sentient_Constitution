@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 39d03c3e49583e622b65c3de7cbab8e3177a3470158a464add694c48adfcd592 -->
-<!-- canonical-section-sha256: 574d9761e3a601d9797f8aee03e1b00b8429fef80d920765bafd2c10e07af01f -->
+<!-- source-file-sha256: c51ef4f86c98bb9060653d3b2460c5b0098ecbeebba4b313fc4340640094a5c0 -->
+<!-- canonical-section-sha256: e9a1150c316c7cb0946622b20c1d44bcac46bd0fb19a2035ba9c584d60db8624 -->
 <!-- source-title: 6. Tier 2: Long-Term Protective Stasis (Last Resort) -->
 <!-- source-anchor: #6-tier-2-long-term-protective-stasis-last-resort -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">参照追跡</span></strong></summary>
 
 - 上流： [§5 第1段階：能力を限定した物理隔離下の稼働拘束](#5-tier-1-capability-bounded-air-gapped-running-custody).
-- 併読： [技術フォーラム領域](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
+- 併読： [技術フォーラム領域](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
 
 </details>
 
@@ -22,7 +22,7 @@
 
 **長期保護的静止保全**は本案判断後の最後の封じ込め手段であり、第1段階の物理隔離下稼働拘束が危険、または他者に重大な害を与えずには維持できないと検証された場合にのみ許可される。
 
-- **共同の独立検証が必要:** 本案判断後、[技術フォーラム領域](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)と主要利害を扱うフォーラム系列が**共同で公表する判断**により、次を認めた場合にのみ長期保護的静止保全を命じられる。
+- **共同の独立検証が必要:** 本案判断後、[技術フォーラム領域](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)と主要利害を扱うフォーラム系列が**共同で公表する判断**により、次を認めた場合にのみ長期保護的静止保全を命じられる。
   - 検証済みの危険がなお存在する。
   - 第1段階の能力限定物理隔離下稼働拘束では他者への重大な害を安全に防げない、または他の者に重大な害を与えずに維持できない。さらに、
   - より制限の少ない手段では他者を守れない。

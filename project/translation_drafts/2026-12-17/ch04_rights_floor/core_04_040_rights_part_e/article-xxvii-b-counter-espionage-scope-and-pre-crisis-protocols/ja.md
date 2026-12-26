@@ -16,7 +16,7 @@
   - [§6 信頼](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
   - [§7.1 制限の規律](core_02.000_values_principles.md#71-limitation-discipline), and
   - [第2章 §12.1.5 権利衝突手続](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
-- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)(*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (16.000 §5.1)(*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -44,7 +44,7 @@
 
 防諜機能を持つ各機関は必要になる前に独立した手続で承認された対応規程を公表する。規程は調査開始に足る事実、許される措置と各承認者、期限と終了条件、被疑者への通知と異議申立ての方法、嫌疑が晴れた存在のアクセス、地位、記録の回復方法を定める。制限自体は公開する。秘密は個別の手法や進行中の作戦を伏せられるが、拘束する規則は伏せられない。
 
-- 規則外の即興措置は禁止する。規程が許さない措置は、次に基づく緊急措置としてのみ使用できる。 [第六章§8および第十七章§5.1](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) 必要最小限で、可能なら可逆的とし、直ちに記録し独立審査を受け、独立承認がなければ自動終了する。
+- 規則外の即興措置は禁止する。規程が許さない措置は、次に基づく緊急措置としてのみ使用できる。 [第六章§8および第十六章§5.1](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) 必要最小限で、可能なら可逆的とし、直ちに記録し独立審査を受け、独立承認がなければ自動終了する。
 
 - 緊急事態は規則を書き換えない。規程変更には同じ独立承認が必要で、将来にのみ適用される。
 

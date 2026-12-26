@@ -1,0 +1,19 @@
+<!-- locale: mr -->
+<!-- source-file-sha256: 0b3511e87c1aa5a723aacc579ba1a6c2ef7c8467363037583b00f1e3e12891f2 -->
+<!-- canonical-section-sha256: 3dcbed627560e7346d742348d64f51e1563f06de9de6d66ac2f71cb4288bf7aa -->
+<!-- source-title: 4.3 Separation, Public Offices, and Service -->
+<!-- source-anchor: #43-separation-public-offices-and-service -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="43-separation-public-offices-and-service"></a>
+#### ४.३ विभाजन, सार्वजनिक कार्यालये आणि बजावणी
+
+हा उपविभाग अंमलबजावणी निर्णयापासून वेगळी ठेवतो, सार्वजनिक कार्यालयांचा सहभाग आणि आदेश बजावण्याची पद्धत सांगतो.
+
+- **स्वतंत्र स्थाने:** आदेश राबवणारे मंडळ त्याच्या मर्यादेत कार्य करते. ते निर्णय घेणारे मंडळ नसते आणि स्वतःच्या कामावरील आव्हान ठरवत नाही ([Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)).
+  - **प्रवेश, तपासणी आणि जप्ती:** मंडळ [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*अवाजवी तपासणी व जप्तीपासून स्वातंत्र्य*) अनुमती देतो तितकेच घरात प्रवेश करते, तपासते किंवा वस्तू घेते. संस्थेने नाकारलेल्या निरीक्षणाचा मंचाचा आदेश [Article XVIII-E](core_04.030_rights_part_d.md#article-xviii-e-inspection-of-institutions-and-systems) (*संस्था व प्रणालींचे निरीक्षण*) नुसार राबवते.
+- **सार्वजनिक कार्यालये:**
+  - [Subcore 7-L — Public Remedy and Restoration Office](subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) आदेशानंतरच्या उपायांची व्यवस्था करते व सक्तीचे अधिकार नसताना कसूर अंमलबजावणीकडे पाठवते; आणि
+  - [Subcore 17-A §3.4 Special Enforcement Office](subcore_18.010_special_enforcement.md#34-special-enforcement-office) मधील विशेष अंमलबजावणी कार्यालय आदेशाच्या मर्यादेत उच्च जोखमीची पावले राबवते किंवा समन्वयित करते.
+- **बांधील पक्षापर्यंत पोहोचणे:** बांधील पक्षाकडे प्रणाली किंवा संस्थेचे सनदपत्र असल्यास आदेश त्याच्या प्रकाशित अंमलबजावणी संपर्काद्वारे बजावला जातो ([Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states), बाब 10) आणि तीच त्या पक्षाला बजावणी मानली जाते.
+- **संस्थात्मक तपशील:** बांधील संस्था असताना त्यांच्यावर निर्बंध व देखरेख कशी होते आणि उपाय व्यवस्थेची क्षमता काय आहे हे या विभागासाठी दिलेल्या अंमलबजावणी मजकुरात आहे.

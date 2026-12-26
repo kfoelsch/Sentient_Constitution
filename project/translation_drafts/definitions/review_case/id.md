@@ -5,7 +5,7 @@ Draf terjemahan berbantuan AI, belum ditinjau. SHA-256 sumber bahasa Inggris `e3
 <details>
 <summary><strong>Jejak</strong></summary>
 
-- Pemilik: [Bab Enam Belas §5.1 Penerimaan Perkara](../core_16.000_forum.md#51-intakes) (16.000 §5.1); baca bersama [Bab Enam Belas §5.4 Sengketa atas Catatan Sertifikasi](../core_16.000_forum.md#54-contests-of-certification-records), [§5.5 Sengketa atas Catatan Kedudukan](../core_16.000_forum.md#55-contests-of-standing-records), dan [§5.6 Sengketa atas Catatan Transisi Adopsi](../core_16.000_forum.md#56-contests-of-adoption-transition-records).
+- Pemilik: [Bab Lima belas §5.1 Penerimaan Perkara](../core_15.000_forum.md#51-intakes) (15.000 §5.1); baca bersama [Bab Lima belas §5.4 Sengketa atas Catatan Sertifikasi](../core_15.000_forum.md#54-contests-of-certification-records), [§5.5 Sengketa atas Catatan Kedudukan](../core_15.000_forum.md#55-contests-of-standing-records), dan [§5.6 Sengketa atas Catatan Transisi Adopsi](../core_15.000_forum.md#56-contests-of-adoption-transition-records).
 - Baca bersama: [Perkara Langsung](forums_and_routing.md#defa23-direct-case), [Catatan Perkara Forum](forums_and_routing.md#defa25-forum-case-record), [Catatan Kedudukan](standing.md#defa312-standing-record), [Catatan Transisi Adopsi](adoption_and_transition.md#defc-i3-adoption-transition-record), [Kursi Sengketa](governance_architecture.md#defa-s31-contest-seat), dan [Keterujian](accountability_and_redress.md#defa-s16-contestability).
 
 </details>

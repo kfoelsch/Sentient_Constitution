@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">อ่านร่วมกับ</span></strong></summary>
 
 - [**Article XXX** (*Timely Retrospective Review and Restorative Alignment*)](core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment)
-- [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXIX-B
+- [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXIX-B
 - [**Article XXVIII** (*Standing and Participation Status*)](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)
 - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) · XVII-B
 
@@ -38,7 +38,7 @@
 
 <br>
 
-*กล่าวอย่างง่าย มาตรา XXIX เป็นเกณฑ์ขั้นต่ำของสิทธิด้านความยุติธรรม เมื่อยืนยันการละเมิดแล้ว กระบวนการที่เป็นธรรมต้องจัดการการละเมิด แก้ไขและป้องกัน โดยหยุดและซ่อมแซมความเสียหาย ลดการเกิดซ้ำตามความสำคัญ ข้อจำกัดร้ายแรงต้องมีความจำเป็นด้านความปลอดภัยที่พิสูจน์ได้ กรอบเวลา และทางกลับ ห้ามฆ่าเป็นมาตรการยุติธรรมโดยเด็ดขาด ข้อพิพาท การยกระดับ การทบทวน และการแก้ไขอย่างทันท่วงทีอยู่ในมาตรา XXX มาตรการฉุกเฉินอยู่ในบทที่สิบเจ็ด §5.1*
+*กล่าวอย่างง่าย มาตรา XXIX เป็นเกณฑ์ขั้นต่ำของสิทธิด้านความยุติธรรม เมื่อยืนยันการละเมิดแล้ว กระบวนการที่เป็นธรรมต้องจัดการการละเมิด แก้ไขและป้องกัน โดยหยุดและซ่อมแซมความเสียหาย ลดการเกิดซ้ำตามความสำคัญ ข้อจำกัดร้ายแรงต้องมีความจำเป็นด้านความปลอดภัยที่พิสูจน์ได้ กรอบเวลา และทางกลับ ห้ามฆ่าเป็นมาตรการยุติธรรมโดยเด็ดขาด ข้อพิพาท การยกระดับ การทบทวน และการแก้ไขอย่างทันท่วงทีอยู่ในมาตรา XXX มาตรการฉุกเฉินอยู่ในบทที่สิบหก §5.1*
 
 มาตรานี้กำหนดเกณฑ์ขั้นต่ำด้านความยุติธรรมที่ใช้เมื่อยืนยันการละเมิดแล้ว
 

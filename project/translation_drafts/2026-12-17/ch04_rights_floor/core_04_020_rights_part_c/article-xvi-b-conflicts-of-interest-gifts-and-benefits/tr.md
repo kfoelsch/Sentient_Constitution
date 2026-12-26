@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">İz</span></strong></summary>
 
-- [§19.1.2](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) · [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries)
+- [§19.1.2](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) · [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [19-E §3](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries)
 </details>
 
 <br>
@@ -31,4 +31,4 @@ Nüfuz satın alan yararlar: üyeler, görevliler ve personel nüfuz için veril
 - Organlar maddi paya göre hizmet sonrası kuralları yayımlar. Ele alınan işle ilgili rol veya yarar bekleme süresi bitene veya yayımlanmış bağımsız izne dek yasaktır.
 - Varsayılan son katılımdan beş yıldır. Uzatılabilir, yalnız düşük payda yayımlanmış gerekçeyle kısalır. Kamu Birincil Rolünden ayrılan, bir işini ele almasa da C veya üstü özel kurumda ücretli ya da ücretsiz Birincil Rolü beş yıl alamaz. Uzun süre geçerli ve ikinci kısaltılamaz. [2 §17.9](core_02.050_governance_incentive_application.md#179-private-primary-roles)
 
-18 §10.2 uyarınca meclis üyelerinin ücret olarak tutması gereken kamu tahvilleri kamu maliyesinde çatışma değildir. Diğer kamu borcu tutuşları bu alt maddeye tabidir. [18 §10.2](core_18.000_assemblies.md#102-the-bond-part)
+18 §10.2 uyarınca meclis üyelerinin ücret olarak tutması gereken kamu tahvilleri kamu maliyesinde çatışma değildir. Diğer kamu borcu tutuşları bu alt maddeye tabidir. [18 §10.2](core_16.000_assemblies.md#102-the-bond-part)

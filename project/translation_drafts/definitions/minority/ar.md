@@ -8,7 +8,7 @@
 <summary><strong><span style="color: #2563eb;">التتبّع</span></strong></summary>
 
 - المصدر الأعلى: المبادئ: [الفصل الثاني §3.1 الإنصاف](../../../../../../../core_02.000_values_principles.md#31-fairness) (2.000 §3.1)، ولا سيما [الفصل الثاني §3.1.2 المنافع والأعباء](../../../../../../../core_02.000_values_principles.md#312-benefits-and-burdens) (2.000 §3.1.2).
-- المصدر الأدنى: [الفصل الحادي والعشرون §3 أرضية عدم التراجع](../../../../../../../core_21.000_non_regression.md#3-non-regression-floor) (21.000 §3) (*المفاضلات بين الفئات*).
+- المصدر الأدنى: [الفصل العشرون §3 أرضية عدم التراجع](../../../../../../../core_19.000_non_regression.md#3-non-regression-floor) (20.000 §3) (*المفاضلات بين الفئات*).
 - يُقرأ مع:
   - [الخصائص المحمية](../../../../definitions/community_and_fairness.md#defp-s33-protected-characteristics)،
   - [الإنصاف الموضوعي](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness)،

@@ -1,6 +1,6 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: ae29c5a5e9bb8c12ab7935b078fb0bc19fa13319d10420bcfe902367efd4d80a -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: b59435053398b136d9bd085f0c97edce8b109b5b654a61e0aff7cee7a5dc1e8d -->
 <!-- source-title: 3.2.2 Governance-Voting and Stakeholder-Participation Pathways -->
 <!-- source-anchor: #322-governance-voting-and-stakeholder-participation-pathways -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,5 +12,5 @@
 
 دونوں نامزد راستے الگ ہیں۔
 
-- **حکمرانی میں ووٹنگ** میں [باب بیستم §6.1 استحقاق اور اہلیت](core_20.000_governance.md#61-entitlement-and-eligibility) کے تحت حکمرانی کی ووٹنگ اور جواز کے مماثل طریقے سے پابند اجتماعی انتخاب شامل ہیں، جن میں **بنیادی آئینی انتخاب** بھی ہے۔ اس میں پہلے سے مجاز نظام، ادارے یا محدود فیصلہ سازی میں مفاد کے وزن کے مطابق رائے شامل نہیں۔
+- **حکمرانی میں ووٹنگ** میں [باب انیستم §6.1 استحقاق اور اہلیت](core_18.000_governance.md#61-entitlement-and-eligibility) کے تحت حکمرانی کی ووٹنگ اور جواز کے مماثل طریقے سے پابند اجتماعی انتخاب شامل ہیں، جن میں **بنیادی آئینی انتخاب** بھی ہے۔ اس میں پہلے سے مجاز نظام، ادارے یا محدود فیصلہ سازی میں مفاد کے وزن کے مطابق رائے شامل نہیں۔
 - **مفاد رکھنے والوں کی شرکت** میں [مفاد رکھنے والے کا وزن](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) اور [مفاد رکھنے والوں کا پابند انتخاب](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice) کے تحت مفاد کے وزن کے مطابق ووٹ، پابند انتخاب اور نظام میں شرکت کے مماثل راستے شامل ہیں۔ یہ خود [مفاد رکھنے والا](definitions/collective_choice_and_association.md#defp-s61-stakeholder) کی حیثیت ختم نہیں کرتی اور **حکمرانی میں ووٹنگ** کی پابندی کا متبادل نہیں بنتی۔

@@ -1,6 +1,6 @@
 <!-- locale: mr -->
 <!-- source-file-sha256: 3040c5f0ddd783ee134dfdb4412189759d9653276fd314579ca0ce9de5eb8b03 -->
-<!-- canonical-section-sha256: 109c90f77e2380ae16344a654068f69b3eac3eea682bb89ba3c6c489dbbef5fd -->
+<!-- canonical-section-sha256: 57bdb30dbe3d1d5fa1330cb41795e63e51c8bfabf3a2e6741ba1b238bddc8042 -->
 <!-- source-title: 4. Remedy-System Durability and Parity -->
 <!-- source-anchor: #4-remedy-system-durability-and-parity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -16,7 +16,7 @@
 
 </details>
 
-[निवारण प्रणाली आणि संस्थात्मक भरपाई क्षमता](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+[निवारण प्रणाली आणि संस्थात्मक भरपाई क्षमता](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity).
 
 *सोप्या शब्दांत, निवारण संस्थांना खरे कर्मचारी, पैसा व स्वातंत्र्य हवे आणि निवारणाला कुलपे व अंमलबजावणीइतकाच निधी मिळावा.*
 
@@ -48,11 +48,11 @@
 
 या प्रणालींनी पुढील मानके पूर्ण करावी आणि प्रत्येक संस्थेची स्वतःची भूमिका आहे
 
-- **वेळ.** स्तरांचे टप्पे व प्रक्रियेच्या टप्प्यांच्या कालमर्यादा [प्रकरण सतरा §5 वेळेवर निराकरण, महत्त्वाचे स्तर व विलंबविरोधी शिस्त](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) नुसार असतात.
-- **क्षमता व मापन.** प्रकाशित क्षमता, मापन व टप्पा मानके [तांत्रिक मंच क्षेत्रे](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) अंतर्गत आहेत. तांत्रिक मंच ती ठरवतात व राखतात, ते निवारण प्रणालींची किंवा संस्थांची आदेशसाखळी नाहीत.
-- **कामगिरीला कोण उत्तरदायी.** कर्मचारी, निधी, प्रलंबित काम, उत्तराधिकार व कामगिरीची जबाबदारी [प्राथमिक हितसंबंध](core_16.000_forum.md#4-default-venue-and-primary-stakes) मंच कुटुंबाकडे राहते
-  - साधारणतः [संस्थात्मक](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) मंच, किंवा
-  - ताबा, प्रक्रिया अपयश किंवा प्रणाली सुसंगतीचा भंग मुख्य असता [अखंडता](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) मंच.
+- **वेळ.** स्तरांचे टप्पे व प्रक्रियेच्या टप्प्यांच्या कालमर्यादा [प्रकरण सोळा §5 वेळेवर निराकरण, महत्त्वाचे स्तर व विलंबविरोधी शिस्त](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) नुसार असतात.
+- **क्षमता व मापन.** प्रकाशित क्षमता, मापन व टप्पा मानके [तांत्रिक मंच क्षेत्रे](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) अंतर्गत आहेत. तांत्रिक मंच ती ठरवतात व राखतात, ते निवारण प्रणालींची किंवा संस्थांची आदेशसाखळी नाहीत.
+- **कामगिरीला कोण उत्तरदायी.** कर्मचारी, निधी, प्रलंबित काम, उत्तराधिकार व कामगिरीची जबाबदारी [प्राथमिक हितसंबंध](core_15.000_forum.md#4-default-venue-and-primary-stakes) मंच कुटुंबाकडे राहते
+  - साधारणतः [संस्थात्मक](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) मंच, किंवा
+  - ताबा, प्रक्रिया अपयश किंवा प्रणाली सुसंगतीचा भंग मुख्य असता [अखंडता](core_15.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) मंच.
 
 पुढील बाबींमुळे आव्हान किंवा निवारण निष्प्रभ होईल हे पूर्वानुमान करता येत असल्यास त्या हा नियम मोडतात
 
@@ -64,7 +64,7 @@
   - एका दुर्बल कार्यालयावर अवलंबित्व, किंवा
   - सतत टप्पे गाठण्यात अपयश.
 
-**अखंडता**, **घटनात्मक** किंवा **पर्यावरण** मंचांच्या पीठांवर, किंवा संवेदनशीलता दर्जाचा न्याय करणाऱ्या **तांत्रिक मंच** पीठांवर अपुरी नियुक्ती हे या विभागातील टिकाऊपणाचे अपयश आहे, [प्रकरण वीस §3.2.5 मंच नियुक्ती स्वातंत्र्य आवश्यकता](core_20.000_governance.md#325-forum-appointment-independence-requirement) सोबत वाचावे.
+**अखंडता**, **घटनात्मक** किंवा **पर्यावरण** मंचांच्या पीठांवर, किंवा संवेदनशीलता दर्जाचा न्याय करणाऱ्या **तांत्रिक मंच** पीठांवर अपुरी नियुक्ती हे या विभागातील टिकाऊपणाचे अपयश आहे, [प्रकरण एकोणीस §3.2.5 मंच नियुक्ती स्वातंत्र्य आवश्यकता](core_18.000_governance.md#325-forum-appointment-independence-requirement) सोबत वाचावे.
 
 <a id="remedy-parity-funding-minimum"></a>
 **निवारण समतेचा किमान निधी.** स्वीकारकर्ता चालवत असलेल्या प्रत्येक प्रणाली वर्गासाठी
@@ -74,7 +74,7 @@
   - **सार्वजनिक आकडे.** गुणोत्तर [प्रकरण बारा §3.4 निवारण समता व कुलूपाच्या पूर्वअटी](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) च्या इशारा आकड्यांसह प्रकाशित करावे.
 - **विचलन आणि इशारा मर्यादा**
   - **समतेपासून विचलन.** समतेपासून विचलित स्वीकारकर्त्याने
-    - [प्रकरण वीस §5.1 संरक्षकत्व दिशा](core_20.000_governance.md#51-stewardship-direction) अंतर्गत कारणे नोंदवावीत आणि
+    - [प्रकरण एकोणीस §5.1 संरक्षकत्व दिशा](core_18.000_governance.md#51-stewardship-direction) अंतर्गत कारणे नोंदवावीत आणि
     - एकत्रीकरण नोंदीत निवारणाची सुरुवात व पुनर्स्थापना पुनरावलोकन तरीही त्यांच्या स्तरांच्या कालमर्यादांत आहेत हे दाखवावे.
   - **समता आणि इशारा मर्यादा वेगळे राहतात**
     - अर्थसंकल्पीय समता [प्रकरण बारा §3.4 निवारण समता व कुलूपाच्या पूर्वअटी](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) चा सक्रिय इशारा समर्थनीय ठरवत नाही आणि

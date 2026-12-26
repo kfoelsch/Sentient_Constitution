@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: d2b1ade9f6042e16fe46f76c165f4e682f6c37174bf75702b603c39d8f08ae3f -->
+<!-- canonical-section-sha256: 8df27c644a0ba4fd6f66ce9220c4a87fceb28dbdd5f97cff461da51846a2732e -->
 <!-- source-title: Article XIV: Stakeholder System Participation, Representation, and Due Process -->
 <!-- source-anchor: #article-xiv-stakeholder-system-participation-representation-and-due-process -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -58,4 +58,4 @@
 - **説明責任：**統治機関は形式的参加、代表の欠如、意味ある主体性を損なう手続不備に責任を負う。
 - **適時性：**参加、代表、適正手続の権利が争われた際に適時に救済する。
 
-**基礎的投票の維持:** 本条の領域層は権限付与層の平等な重みの規則を置き換えない。 条 X-B · [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+**基礎的投票の維持:** 本条の領域層は権限付与層の平等な重みの規則を置き換えない。 条 X-B · [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)

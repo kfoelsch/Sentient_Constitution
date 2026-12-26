@@ -5,7 +5,7 @@ Projet de traduction assistée par IA, non révisé. Source anglaise : `definiti
 <details>
 <summary>Traçabilité</summary>
 
-- Référence canonique : [Chapitre dix-sept, §5 Résolution en temps utile, niveaux de matérialité et discipline contre les retards](../core_17.000_forum_families_escalation_timeliness_support.md#class-repair-window) (17.000 §5) (*délai de réparation selon la classe*).
+- Référence canonique : [Chapitre seize, §5 Résolution en temps utile, niveaux de matérialité et discipline contre les retards](../core_15.000_forum_families_escalation_timeliness_support.md#class-repair-window) (16.000 §5) (*délai de réparation selon la classe*).
 - En amont : [Rapidité](apex_timeliness_leg.md#timeliness-constitutional) (*application du volet de rapidité à la réparation des processus constitutionnels*) ; **Article XXX-C** (*Plancher de résolution en temps utile et contre les retards*).
 - Composante de groupe : aucune.
 - À lire avec :
@@ -28,11 +28,11 @@ Projet de traduction assistée par IA, non révisé. Source anglaise : `definiti
   - **Hors champ :**
     - les différends portant sur le fond d’une affaire, qui suivent le niveau de matérialité de cette affaire ;
     - une défaillance pour laquelle une règle plus précise fixe son propre délai ; ou
-    - les valeurs chiffrées elles-mêmes, définies par le [Sous-core 17-B, §3 Objectifs par étape et limites extérieures](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds). Elles relèvent de leurs propres références, pas de cette entrée.
+    - les valeurs chiffrées elles-mêmes, définies par le [Sous-core 16-B, §3 Objectifs par étape et limites extérieures](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds). Elles relèvent de leurs propres références, pas de cette entrée.
   - **Dépend de :**
     - [Résolution en temps utile](accountability_and_redress.md#defa-s121-timely-resolution)
     - [Niveau de matérialité](materiality_and_scrutiny.md#defc-i27-materiality-tier)
-  - La règle figure au [Chapitre dix-sept, §5 Résolution en temps utile, niveaux de matérialité et discipline contre les retards](../core_17.000_forum_families_escalation_timeliness_support.md#class-repair-window) ; cette entrée n’expose que le sens du Chapitre Trois.
+  - La règle figure au [Chapitre seize, §5 Résolution en temps utile, niveaux de matérialité et discipline contre les retards](../core_15.000_forum_families_escalation_timeliness_support.md#class-repair-window) ; cette entrée n’expose que le sens du Chapitre Trois.
 <a id="class-repair-window-a"></a>
 - **Comment mesurer et évaluer**
   - **Mesure principale :** la [famille de mesure de la rapidité](apex_timeliness_leg.md#measuring-timeliness) vérifie qu’une affaire progresse vers sa résolution et qu’une décision est prise dans un délai proportionné à son importance et à son urgence.

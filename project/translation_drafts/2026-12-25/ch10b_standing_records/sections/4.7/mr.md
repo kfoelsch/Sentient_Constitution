@@ -1,6 +1,6 @@
 <!-- locale: mr -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 80f882366e7af8e54a02dc214412e200f01d8361a2a23592b048faf02b530c82 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: a9141b548310f3d3a1717c259f5b89dfd87f1df34169f0b35e520f1e18589fdf -->
 <!-- source-title: 4.7 Forum Boundary -->
 <!-- source-anchor: #47-forum-boundary -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -14,14 +14,14 @@
 
 हा विभाग एका प्रश्नाचा प्राधिकारी आहे, मंचाचे काम स्थान नोंदीपर्यंत कसे पोहोचते. इतर टप्पे येथे नमूद प्राधिकरणांचे आहेत आणि क्रम पुढीलप्रमाणे:
 
-1. वाद दाखल होतो आणि मंच **मंच प्रकरण नोंद** ठेवतो, ती स्थान नोंद नाही. प्राधिकरण [सोळावे प्रकरण §5 मंच प्रकरणे: प्रवेश, स्थाने, नोंदी व आक्षेप](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) आहे, तसेच [§4.7.1 मंच प्रकरण नोंद](#471-forum-case-record) पहा.
+1. वाद दाखल होतो आणि मंच **मंच प्रकरण नोंद** ठेवतो, ती स्थान नोंद नाही. प्राधिकरण [पंधरावे प्रकरण §5 मंच प्रकरणे: प्रवेश, स्थाने, नोंदी व आक्षेप](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) आहे, तसेच [§4.7.1 मंच प्रकरण नोंद](#471-forum-case-record) पहा.
 2. मंच [उपप्रकरणे 3-A ते 3-C](subcore_03.010_definition_structure.md) अंतर्गत तथ्ये सत्यापित करतो.
 3. सत्यापित निष्कर्ष सत्यापित इनपुट द्वारातून जातात. प्राधिकरण [§4.5 सत्यापित इनपुट द्वार](#45-verified-input-gate) आहे.
 4. नामनिर्दिष्ट नोंद उघडण्याचे प्राधिकरण, जे मंच असू शकते, नोंद उघडते, अद्ययावत किंवा दुरुस्त करते किंवा आव्हानावर चुकीची नोंद बाजूला ठेवते. [§6.1 किमान नोंद सामग्री](#61-minimum-record-contents) नोंदीतील बाबी आणि [§7 नोंदीचा ताबा व उघडण्याचा अधिकार](#7-record-custody-and-opening-authority) कोण कृती करू शकते हे ठरवतात.
 5. स्थान नोंद फक्त सत्यापित तथ्ये ठेवते आणि प्रश्न २ नंतर त्यांचे मोजमाप करतो. प्राधिकरणे [§4.6 टप्प्यांची सीमा](#46-stage-boundary) व [उपप्रकरण 10-D §3 प्रश्न २ — ते किती चांगले किंवा वाईट होते?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it) आहेत.
 6. स्थान परिणाम असल्यास तो [उपप्रकरण 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) अंतर्गत येतो, ज्याच्याकडे स्थान परिणामांचे प्राधिकरण आहे.
 
-[सोळावे प्रकरण](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) अंतर्गत मंच कुटुंबे विशिष्ट वादांचा स्थान प्रक्रियेतील प्रवास **पाहतात**. [सतरावे प्रकरण §5 वेळेत निराकरण, महत्त्व स्तर व विलंबविरोधी शिस्त](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) व [अनुच्छेद XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*वेळेत निराकरण व विलंबविरोधी किमान स्तर*) अंतर्गत मंच पुढील बाबी पुरवतात:
+[पंधरावे प्रकरण](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) अंतर्गत मंच कुटुंबे विशिष्ट वादांचा स्थान प्रक्रियेतील प्रवास **पाहतात**. [सोळावे प्रकरण §5 वेळेत निराकरण, महत्त्व स्तर व विलंबविरोधी शिस्त](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) व [अनुच्छेद XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*वेळेत निराकरण व विलंबविरोधी किमान स्तर*) अंतर्गत मंच पुढील बाबी पुरवतात:
 
 - **आक्षेप व पुनरावलोकन:**
   - सुलभ आक्षेप;

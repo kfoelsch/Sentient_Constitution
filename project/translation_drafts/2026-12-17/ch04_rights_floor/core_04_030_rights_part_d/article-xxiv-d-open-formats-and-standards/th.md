@@ -1,6 +1,6 @@
 <!-- locale: th -->
 <!-- source-file-sha256: 30aaee79b095b24cbd057860d84040a195bccddc41fef8d7cb3a85d30ee36501 -->
-<!-- canonical-section-sha256: b7f81fa4093649afedb1449f73a318b649e120f09691ad4b4ba5bb2f9c4ab0a9 -->
+<!-- canonical-section-sha256: 1214656add031928ceb02b4a24561889a28a36feaf97d0ef1d5a22353ed3e632 -->
 <!-- source-title: Article XXIV-D: Open Formats and Standards -->
 <!-- source-anchor: #article-xxiv-d-open-formats-and-standards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,7 +25,7 @@
 - [Systemic Lock-In (O)](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [M](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [A](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [C](definitions/systems_institutions_charters.md#systemic-lock-in-c)
 - [Dependency (O)](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
 - [Proportionality (O)](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
-- [Chapter Twenty-Four](core_24.000_incorporation.md)
+- [Chapter Twenty-Three](core_22.000_incorporation.md)
 
 ระบบควรเลือกใช้รูปแบบ อินเทอร์เฟซ และโพรโทคอลแบบเปิด โดยหน้าที่นี้เข้มข้นขึ้นตามผลกระทบที่มีนัยสำคัญและระดับการพึ่งพา รูปแบบ อินเทอร์เฟซ หรือโพรโทคอลถือว่าเปิดเมื่อมีข้อกำหนดฉบับสมบูรณ์เผยแพร่ต่อสาธารณะ ทุกฝ่ายนำไปใช้ได้โดยไม่ต้องขออนุญาตหรือชำระค่าธรรมเนียมและค่าสิทธิ และไม่มีฝ่ายเดียวเปลี่ยนแปลงได้โดยลำพัง หรือผู้อื่นสามารถแยกสาขาและดูแลต่อได้โดยเสรีเมื่อผู้สนับสนุนถอนตัว รูปแบบที่มีเอกสารแต่ไม่ผ่านข้อใดข้อหนึ่งถือว่าปิดสำหรับบทบัญญัตินี้ แม้ยังดีกว่ารูปแบบที่ไม่มีเอกสาร
 
@@ -36,7 +36,7 @@
 
 ใช้รูปแบบปิดได้เฉพาะเมื่อไม่มีทางเลือกแบบเปิดที่ตอบสนองข้อกำหนดสำคัญ เช่น ความเที่ยงตรง ประสิทธิภาพ ความปลอดภัย ความมั่นคง การเข้าถึงได้ หรือหน้าที่เฉพาะ ระบบที่ใช้รูปแบบปิดต้องบันทึกเหตุผลในรูปแบบที่ตรวจสอบได้ ยังคงเสนอการส่งออกแบบเปิดที่ดีที่สุดพร้อมเปิดเผยสิ่งที่สูญเสีย จัดทำเอกสารเพียงพอให้ย้ายข้อมูลได้หรือฝากเอกสารไว้กับผู้รับฝากอิสระ และทบทวนเป็นระยะรวมทั้งเมื่อมีการรับรองหรือทบทวนใหม่ที่มีผลกระทบสำคัญ ความสะดวก การลดต้นทุนผู้ดำเนินงาน หรือการใช้มาแต่เดิมไม่ใช่เหตุผลเพียงพอ รูปแบบปิดที่มีผลหลักเพื่อขัดขวางการออกหรือเปลี่ยนระบบฝ่าฝืน Article XXIV-C
 
-ระบบที่ดำเนินงานอยู่แล้วเมื่อบทบัญญัตินี้เริ่มใช้ ต้องเปิดเผยแผนย้ายระบบและปฏิบัติตามหน้าที่เรื่องการทำงานร่วมกัน รูปแบบภายใน และข้อมูลสาธารณะภายในหนึ่งปีเป็นค่าเริ่มต้น ผู้รับรองอาจกำหนดระยะเปลี่ยนผ่านอื่นสำหรับระบบบางประเภทโดยให้เหตุผลเผยแพร่ผ่าน Chapter Twenty-Four การขยายเวลาในกรณีพิเศษต้องมีเหตุผลที่บันทึกไว้ ตรวจสอบได้ และจำกัดเวลา หน้าที่ด้านการส่งออกไม่อยู่ภายใต้ระยะเปลี่ยนผ่านนี้
+ระบบที่ดำเนินงานอยู่แล้วเมื่อบทบัญญัตินี้เริ่มใช้ ต้องเปิดเผยแผนย้ายระบบและปฏิบัติตามหน้าที่เรื่องการทำงานร่วมกัน รูปแบบภายใน และข้อมูลสาธารณะภายในหนึ่งปีเป็นค่าเริ่มต้น ผู้รับรองอาจกำหนดระยะเปลี่ยนผ่านอื่นสำหรับระบบบางประเภทโดยให้เหตุผลเผยแพร่ผ่าน Chapter Twenty-Three การขยายเวลาในกรณีพิเศษต้องมีเหตุผลที่บันทึกไว้ ตรวจสอบได้ และจำกัดเวลา หน้าที่ด้านการส่งออกไม่อยู่ภายใต้ระยะเปลี่ยนผ่านนี้
 
 บทบัญญัตินี้ผูกพันระบบ ไม่ได้สั่งให้บุคคลใช้รูปแบบใดในผลงานของตน แม้สนับสนุนให้เลือกรูปแบบเปิด ระบบต้องไม่บังคับให้บุคคลใช้รูปแบบปิดเมื่อมีรูปแบบเปิดที่ตอบสนองความต้องการได้ รูปแบบเปิดไม่ได้หมายความว่าเนื้อหาเปิดเผย การรักษาความลับ การเข้ารหัส และการคุ้มครองประเภทข้อมูลตาม Subcore 4-A ยังคงมีผล ความเปิดกว้างไม่อยู่เหนือความปลอดภัย ความจริง การรักษาความลับที่มีเหตุผล หรือข้อจำกัดด้านความมั่นคง ตาม Chapter Two §15.3
 

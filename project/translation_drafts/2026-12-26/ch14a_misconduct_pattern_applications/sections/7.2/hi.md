@@ -1,6 +1,6 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 952c3f71fdd22e38754bf2080912d1ee08d558738884fef1c73b6c5d005fa190 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 742706d910cf45821fa771932f88c7e5b1491b7fd5bcdb0c8193476a1c69b556 -->
 <!-- source-title: 7.2 Infrastructure Denial, Destruction, or Dependency Cutoff Conduct -->
 <!-- source-anchor: #72-infrastructure-denial-destruction-or-dependency-cutoff-conduct -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -24,7 +24,7 @@
       - [अनुच्छेद XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*विश्वसनीयता और भरोसे का आधार*);
       - [अनुच्छेद XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*लेखापरीक्षा, पारदर्शिता और स्वतंत्र सत्यापन*), और अंगीकृत
     - **संरक्षण दायित्व:**
-      - **[CS-20.305 — महत्वपूर्ण प्रणाली संरक्षण](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)**, **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*प्रणाली जीवनचक्र*), तथा **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*प्रणाली वर्गीकरण व्यवस्था*) और [उपखंड 8-A — प्रणाली वर्गीकरण](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** के बुनियादी ढाँचे, निर्भरता, विश्वसनीयता और वर्गीकरण नियंत्रण जहाँ महत्वपूर्ण हों।
+      - **[CS-19.305 — महत्वपूर्ण प्रणाली संरक्षण](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)**, **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*प्रणाली जीवनचक्र*), तथा **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*प्रणाली वर्गीकरण व्यवस्था*) और [उपखंड 8-A — प्रणाली वर्गीकरण](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** के बुनियादी ढाँचे, निर्भरता, विश्वसनीयता और वर्गीकरण नियंत्रण जहाँ महत्वपूर्ण हों।
 - **संबंधित प्रतिरूप और मार्ग:**
   - संबंधित प्रतिरूप: [§7.1](#71-concentration-based-subversion-criteria-interaction) जहाँ बुनियादी ढाँचे का नियंत्रण कब्जे या निर्भरता के दुरुपयोग का कारण है; [§5.2](#52-unlawful-or-unconstitutional-command-conduct) जहाँ आचरण आदेशित, स्वचालित या तकनीकी रूप से लागू हो; [§6.2](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) जहाँ बुनियादी ढाँचे के आचरण की जवाबदेही दबाई जाए।
   - विषय निर्धारण (अनिवार्य सहपाठ): [अध्याय बारह §4.5 विशेष लॉक](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*बुनियादी ढाँचे से वंचित करने या निर्भरता काटने के लिए प्रश्न 3 के नियंत्रित मार्ग के अवरोधों का निर्धारण — केवल सामान्य अवरोध*).
@@ -227,6 +227,6 @@
 यह उपखंड **नहीं** करता।
 - सार्वजनिक उपयोगिता स्वामित्व का सामान्य नियम बनाना;
 - सभी बहिष्करण या सुरक्षा नियंत्रण को रोकना; या
-- बुनियादी ढाँचे के संचालन को अध्याय चार, अध्याय सोलह, अंगीकृत प्रणाली प्रोटोकॉल या कार्यान्वयन कानून से हटाना।
+- बुनियादी ढाँचे के संचालन को अध्याय चार, अध्याय पंद्रह, अंगीकृत प्रणाली प्रोटोकॉल या कार्यान्वयन कानून से हटाना।
 
 यह नामित प्रतिरूप के आकलन को इस फ़ाइल के मौजूदा ACMD मानदंडों और उचित प्रक्रिया सुरक्षा उपायों में भेजता है।

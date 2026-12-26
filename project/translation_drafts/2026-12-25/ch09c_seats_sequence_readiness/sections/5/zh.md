@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
-<!-- canonical-section-sha256: 2123d15a0fa343832e1f4a3f4ddd205a449fccf44818ed5048145dc6fe626621 -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
+<!-- canonical-section-sha256: fb420f450a67379957eec486b1ab53157a083e696a293195de1369bd4d172cd5 -->
 <!-- source-title: 5. Remediation Readiness Factors -->
 <!-- source-anchor: #5-remediation-readiness-factors -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -37,7 +37,7 @@
     - 对原因认定追溯至机构的任何系统负责（[Subcore 9-F §4.5 Cascade from System Certifications](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications)）。
 - **能力:** 除[Subcore 8-D §4.3.2 Capacity](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity)中的因素外，论坛还考察：
   - 必须行动的办公室是否具有相应权限（**CI-6.205 §3**（*权限链与授权控制*））；
-  - 机构是否具有工作所需资金、人员和继任计划（**CI-20.205 §1**（*共享人员与能力要求*）；**CI-19.210**（*救济系统与机构纠正能力*））；以及
+  - 机构是否具有工作所需资金、人员和继任计划（**CI-19.205 §1**（*共享人员与能力要求*）；**CI-18.210**（*救济系统与机构纠正能力*））；以及
   - 独立核验机关能否利用实际获得的访问权限和时间检验纠正（[Subcore 8-D §4.3.2 Capacity](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity)，*可核验性*）。无人能核验的纠正不能证明能力。
 - **单一系统:** 恰好运营一个系统的机构在单一系统评估中接受一次准备度检查。依[Subcore 9-D §4.4 Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution)，检查分别说明系统和机构的拒绝理由。
 

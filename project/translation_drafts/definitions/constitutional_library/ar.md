@@ -5,7 +5,7 @@
 <details>
 <summary><strong>الأثر المرجعي</strong></summary>
 
-- المالك: [الفصل السادس عشر §5.7 حفظ سجلات قضايا المنتدى](../core_16.000_forum.md#57-keeping-forum-case-records)؛ وتُقرأ مع [المكوّن الفرعي 17-D §5 المكتبة الدستورية والأرشيف الدستوري](../subcore_17.040_forum_record_retention_custody.md#5-constitutional-library-and-constitutional-archive).
+- المالك: [الفصل الخامس عشر §5.7 حفظ سجلات قضايا المنتدى](../core_15.000_forum.md#57-keeping-forum-case-records)؛ وتُقرأ مع [المكوّن الفرعي 16-D §5 المكتبة الدستورية والأرشيف الدستوري](../subcore_16.040_forum_record_retention_custody.md#5-constitutional-library-and-constitutional-archive).
 - تُقرأ مع:
   - [الأرشيف الدستوري](forums_and_routing.md#defa21-constitutional-archive)،
   - [السجل الأساسي](forums_and_routing.md#defa24-essential-record)،
@@ -17,7 +17,7 @@
 
 - **ماهيتها**
   - **ضمن النطاق:**
-    - **تشمل:** المجموعة المنشورة من [سجلات قضايا المنتدى](forums_and_routing.md#defa25-forum-case-record) والقرارات والسجلات المسببة والمعايير المشتركة التي تحمل فئة الوصول العام وفق [المكوّن الفرعي 17-D §3 فئات الوصول](../subcore_17.040_forum_record_retention_custody.md#3-access-classes). كما تحتفظ بمؤشر حالة لكل عنصر في [الأرشيف الدستوري](forums_and_routing.md#defa21-constitutional-archive). ويحفظها أمين مستقل عن أسرة المنتدى التي أنشأت القيود، وتحتوي على النسخة الاحتياطية المادية للقيود العامة غير الروتينية.
+    - **تشمل:** المجموعة المنشورة من [سجلات قضايا المنتدى](forums_and_routing.md#defa25-forum-case-record) والقرارات والسجلات المسببة والمعايير المشتركة التي تحمل فئة الوصول العام وفق [المكوّن الفرعي 16-D §3 فئات الوصول](../subcore_16.040_forum_record_retention_custody.md#3-access-classes). كما تحتفظ بمؤشر حالة لكل عنصر في [الأرشيف الدستوري](forums_and_routing.md#defa21-constitutional-archive). ويحفظها أمين مستقل عن أسرة المنتدى التي أنشأت القيود، وتحتوي على النسخة الاحتياطية المادية للقيود العامة غير الروتينية.
     - **القاعدة:** انشر سجلات قضايا المنتدى والقرارات والمواد المشتركة ضمن فئة الوصول العام للمكتبة الدستورية.
     - **ليس دفاعًا:** لا تصبح المواد المختومة عامة لمجرد انتمائها إلى قضية.
   - **خارج النطاق:** [الأرشيف الدستوري](forums_and_routing.md#defa21-constitutional-archive)؛ والمواد التي يحجبها قيد قانوني؛ وحفظ [السجل الدائم](standing.md#defa312-standing-record) بموجب [المكوّن الفرعي 10-B §7 حفظ السجلات وسلطة فتحها](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)؛ وأنظمة العمل الداخلية للمنتدى.

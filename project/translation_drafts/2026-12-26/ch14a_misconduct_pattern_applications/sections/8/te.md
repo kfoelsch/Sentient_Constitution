@@ -1,6 +1,6 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: ebd0ab50089fe75ba7c268ffa29346d38465ad58d94bd38c067ce507b6250745 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: eeba55143466ee12a5dccfb9e55b59e98e416f59568c8187cd532f03f77d4e8f -->
 <!-- source-title: 8. Obstruction of Accountability: Criteria Interaction -->
 <!-- source-anchor: #8-obstruction-of-accountability-criteria-interaction -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -96,7 +96,7 @@
 ఈ విభాగం కింది వాటిని **చేయదు**.
 - ప్రతి అడ్డంకి నిర్ధారణను రాజ్యాంగ వ్యతిరేక దుష్ప్రవర్తన సమీక్ష విషయంగా చేయడం;
 - జవాబుదారీతన అడ్డంకిని ACMDతో సమానంగా చూడడం; లేదా
-- శాశ్వత కొలత, సాధారణ లాక్‌లు లేదా వేదిక పర్యవేక్షణను సబ్‌కోర్ 10-D, 12వ అధ్యాయం లేదా 16వ అధ్యాయం నుండి మార్చడం.
+- శాశ్వత కొలత, సాధారణ లాక్‌లు లేదా వేదిక పర్యవేక్షణను సబ్‌కోర్ 10-D, 12వ అధ్యాయం లేదా 15వ అధ్యాయం నుండి మార్చడం.
 
 ఇది విస్తృత నమూనా మదింపును ఈ ఫైలు ప్రస్తుత ACMD ప్రమాణాలు, తగిన ప్రక్రియ రక్షణలకు పంపుతుంది.
 
@@ -106,4 +106,4 @@
 
 **మునుపటి ఫైలు:** [core_14.000_misconduct_designation.md](core_14.000_misconduct_designation.md)
 
-**తదుపరి ఫైలు:** [core_16.000_forum.md](core_16.000_forum.md)
+**తదుపరి ఫైలు:** [core_15.000_forum.md](core_15.000_forum.md)

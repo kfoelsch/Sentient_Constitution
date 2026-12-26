@@ -5,7 +5,7 @@
 <details>
 <summary><strong>İz</strong></summary>
 
-- Yetkili kaynak: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5).
+- Yetkili kaynak: [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5).
 - Küme bileşeni: yok.
 - [Tier Window](../timing_and_urgency.md#defc-i41-tier-window) ve [Intake Target](../timing_and_urgency.md#defc-i24-intake-target) ile birlikte okuyun.
 
@@ -25,7 +25,7 @@
     - Yürürlükteki bir önlemin incelenmesi, kabul ve bildirim. Sorumlu metin bunlar için süreyi ayrıca belirtir;
     - Eylem Kaydı’nı “eylem sırasında” isteyen kayıt yükümlülükleri. Bunlar bir süreyi değil, kayıtlar için tasarım varsayılanı olan [Chapter Two §15.4 Document at Action](../core_02.040_stewardship_capacity_principles.md#154-document-at-action) kuralını izler.
   - **Dayandığı:** yok.
-  - Kademeler, süreler ve gecikme karşıtı disiplin [Chapter Seventeen §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) içinde belirtilmiştir. Bu madde yalnızca Chapter Three’deki anlamı açıklar.
+  - Kademeler, süreler ve gecikme karşıtı disiplin [Chapter Sixteen §5](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) içinde belirtilmiştir. Bu madde yalnızca Chapter Three’deki anlamı açıklar.
 
 <a id="promptly-a"></a>
 - **Ölçme ve değerlendirme**

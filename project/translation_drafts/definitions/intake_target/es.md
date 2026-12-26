@@ -5,7 +5,7 @@
 <details>
 <summary><strong>Traza</strong></summary>
 
-- Titular canónico: [Capítulo Diecisiete §5 Resolución oportuna, niveles de materialidad y disciplina contra las demoras](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5); las cifras están en [Subcore 17-B §3 Objetivos por etapa y límites externos](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds).
+- Titular canónico: [Capítulo Dieciséis §5 Resolución oportuna, niveles de materialidad y disciplina contra las demoras](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5); las cifras están en [Subcore 15-B §3 Objetivos por etapa y límites externos](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds).
 - Componente del grupo: ninguno.
 - Leer junto con:
   - [Nivel de materialidad](materiality_and_scrutiny.md#defc-i27-materiality-tier), y
@@ -24,9 +24,9 @@
     - **No es una defensa:** el objetivo de admisión no sustituye el límite integrado para resolver el asunto.
   - **Fuera del alcance:**
     - los objetivos posteriores por etapa y el límite externo integrado para resolver el asunto; o
-    - las cifras mismas, que establece [Subcore 17-B §3 Objetivos por etapa y límites externos](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds). Esas cifras tienen su propio lugar y no pertenecen a esta definición.
+    - las cifras mismas, que establece [Subcore 15-B §3 Objetivos por etapa y límites externos](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds). Esas cifras tienen su propio lugar y no pertenecen a esta definición.
   - **Depende de:** [Nivel de materialidad](materiality_and_scrutiny.md#defc-i27-materiality-tier).
-  - La regla se establece en [Capítulo Diecisiete §5 Resolución oportuna, niveles de materialidad y disciplina contra las demoras](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); esta entrada expresa únicamente el significado del Capítulo Tres.
+  - La regla se establece en [Capítulo Dieciséis §5 Resolución oportuna, niveles de materialidad y disciplina contra las demoras](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); esta entrada expresa únicamente el significado del Capítulo Tres.
 <a id="intake-target-a"></a>
 - **Cómo medir y evaluar**
   - **Medida primaria:** [Familia de medición de continuidad](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *¿Pueden perdurar los seres sintientes y los sistemas, en términos ecológicos, confiables y ante fallas?*

@@ -13,7 +13,7 @@ Unreviewed draft from Def.A-I1. English source SHA-256 `5c99350c2b9b16cf157c7876
 - యజమాని కనీస ఆధారం: [**Article XI-D**](../core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*మౌన హక్కు*) మరియు [**Article XVIII-D**](../core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*వాస్తవాలు అందించే విధులు*).
 - తదుపరి వినియోగం:
   - [Subcore 12-A §3.4 Perjury Standing Lock](../subcore_12.010_special_locks.md#34-perjury-standing-lock);
-  - [CF-16.420](../corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*అప్పీలు, ద్వితీయ సమీక్ష, పరిష్కార మార్గాల ముగింపు*).
+  - [CF-15.420](../corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways) (*అప్పీలు, ద్వితీయ సమీక్ష, పరిష్కార మార్గాల ముగింపు*).
 - వీటితో కలిసి చదవండి:
   - [Due Process](accountability_and_redress.md#defa-s17-due-process),
   - [Expression](agency_consent_expression.md#defp42-expression), మరియు

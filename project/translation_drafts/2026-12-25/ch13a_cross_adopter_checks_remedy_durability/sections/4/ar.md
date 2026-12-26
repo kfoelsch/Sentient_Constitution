@@ -1,6 +1,6 @@
 <!-- locale: ar -->
 <!-- source-file-sha256: 3040c5f0ddd783ee134dfdb4412189759d9653276fd314579ca0ce9de5eb8b03 -->
-<!-- canonical-section-sha256: 109c90f77e2380ae16344a654068f69b3eac3eea682bb89ba3c6c489dbbef5fd -->
+<!-- canonical-section-sha256: 57bdb30dbe3d1d5fa1330cb41795e63e51c8bfabf3a2e6741ba1b238bddc8042 -->
 <!-- source-title: 4. Remedy-System Durability and Parity -->
 <!-- source-anchor: #4-remedy-system-durability-and-parity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -16,7 +16,7 @@
 
 </details>
 
-<strong><span style="color: #2563eb;">التنفيذ:</span></strong> [أنظمة الجبر والقدرة المؤسسية على الإنصاف](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+<strong><span style="color: #2563eb;">التنفيذ:</span></strong> [أنظمة الجبر والقدرة المؤسسية على الإنصاف](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity).
 
 *بعبارة بسيطة، تحتاج هيئات الإنصاف إلى موظفين وتمويل واستقلال حقيقي، ويجب ألا يقل تمويل الإنصاف عن تمويل الأقفال والإنفاذ.*
 
@@ -48,11 +48,11 @@
 
 يجب أن تستوفي تلك النظم المعايير التالية، ولكل هيئة دورها الخاص:
 
-- **التوقيت:** مراحل الإنجاز ونوافذ مراحل المسار في مستويات [الفصل السابع عشر §5 البت في الوقت المناسب وطبقات الأهمية وضوابط منع التأخير](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
-- **القدرة والقياس:** معايير القدرة والقياس ومراحل الإنجاز المنشورة بموجب [مجالات المنتدى التقني](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains). تضع المنتديات التقنية هذه المعايير وتحافظ عليها، وليست هي التسلسل القيادي لنظم الإنصاف أو المؤسسات.
-- **المساءلة عن الأداء:** تظل المساءلة عن التوظيف والتمويل والتراكم والخلافة والأداء لدى عائلة المنتديات ذات [المصلحة الأساسية](core_16.000_forum.md#4-default-venue-and-primary-stakes):
-  - عادة منتديات [المؤسسية](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums)؛ أو
-  - منتديات [النزاهة](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) حيث يكون الاستحواذ أو فشل الإجراءات أو انهيار مواءمة النظام هو الأمر الأساسي.
+- **التوقيت:** مراحل الإنجاز ونوافذ مراحل المسار في مستويات [الفصل السادس عشر §5 البت في الوقت المناسب وطبقات الأهمية وضوابط منع التأخير](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
+- **القدرة والقياس:** معايير القدرة والقياس ومراحل الإنجاز المنشورة بموجب [مجالات المنتدى التقني](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains). تضع المنتديات التقنية هذه المعايير وتحافظ عليها، وليست هي التسلسل القيادي لنظم الإنصاف أو المؤسسات.
+- **المساءلة عن الأداء:** تظل المساءلة عن التوظيف والتمويل والتراكم والخلافة والأداء لدى عائلة المنتديات ذات [المصلحة الأساسية](core_15.000_forum.md#4-default-venue-and-primary-stakes):
+  - عادة منتديات [المؤسسية](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums)؛ أو
+  - منتديات [النزاهة](core_15.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) حيث يكون الاستحواذ أو فشل الإجراءات أو انهيار مواءمة النظام هو الأمر الأساسي.
 
 تخالف الأمور التالية هذه القاعدة حيث يُتوقع أن تبطل الطعن أو الإنصاف:
 
@@ -64,7 +64,7 @@
   - الاعتماد على مكتب واحد هش؛ أو
   - الإخفاق المزمن في بلوغ مراحل الإنجاز.
 
-نقص تعيين أعضاء هيئات منتديات **النزاهة** أو **الدستور** أو **البيئة**، أو هيئات **مجالات المنتديات التقنية** التي تنظر في الفصل في وضع الكائنات، إخفاق في المتانة بموجب هذا القسم، ويُقرأ مع [الفصل العشرون §3.2.5 شرط استقلال تعيين أعضاء المنتدى](core_20.000_governance.md#325-forum-appointment-independence-requirement).
+نقص تعيين أعضاء هيئات منتديات **النزاهة** أو **الدستور** أو **البيئة**، أو هيئات **مجالات المنتديات التقنية** التي تنظر في الفصل في وضع الكائنات، إخفاق في المتانة بموجب هذا القسم، ويُقرأ مع [الفصل التاسع عشر §3.2.5 شرط استقلال تعيين أعضاء المنتدى](core_18.000_governance.md#325-forum-appointment-independence-requirement).
 
 <a id="remedy-parity-funding-minimum"></a>
 **الحد الأدنى لتمويل تكافؤ الإنصاف.** لكل فئة نظم يديرها متبنٍ:
@@ -74,7 +74,7 @@
   - **الأرقام العامة:** يجب نشر النسبة مع أرقام مؤشر الإنذار في [الفصل الثاني عشر §3.4 تكافؤ الجبر وشروط القيود المسبقة](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions).
 - **الخروج عن التكافؤ ومؤشر الإنذار:**
   - **الخروج عن التكافؤ:** يجب على المتبني الذي يخرج عن التكافؤ أن:
-    - يسجل الأسباب بموجب [الفصل العشرون §5.1 توجيه الرعاية](core_20.000_governance.md#51-stewardship-direction)؛ و
+    - يسجل الأسباب بموجب [الفصل التاسع عشر §5.1 توجيه الرعاية](core_18.000_governance.md#51-stewardship-direction)؛ و
     - يبين في سجل التكامل أن بدء الإنصاف ومراجعة الاستعادة يظلان ضمن نوافذ مستوياتهما.
   - **يبقى التكافؤ ومؤشر الإنذار منفصلين:**
     - لا تبرر مساواة الميزانية تجاوز مؤشر الإنذار في [الفصل الثاني عشر §3.4 تكافؤ الجبر وشروط القيود المسبقة](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions)؛ و

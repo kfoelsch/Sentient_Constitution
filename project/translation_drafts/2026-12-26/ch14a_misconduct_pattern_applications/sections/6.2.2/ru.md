@@ -1,5 +1,5 @@
 <!-- locale: ru -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
 <!-- canonical-section-sha256: d3b7ec8b08fd4bef1a0cdf08fd30d462841d9764342e1c6898ca69927e67de81 -->
 <!-- source-title: 6.2.2 Actors in Scope -->
 <!-- source-anchor: #622-actors-in-scope -->

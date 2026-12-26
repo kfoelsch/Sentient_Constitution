@@ -10,7 +10,7 @@
 
 - **정의**
   - **포함 범위:**
-    - **포함 대상:** 타인에 대한 의사결정·재판·해석 권한을 행사하고 [제XV조](../core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office)의 적용을 받는 기관: **제16장**의 모든 포럼 계열, 모든 **Stakeholder System Participation** 기관, 그리고 해당 기관의 구성원을 설계·임명·순환·해임하는 **임명 권한 기관**과 **채택 기관**. 그 구성원, 패널 위원, 임원 및 직원은 해당 기관의 구성원, 패널 위원, 임원 및 직원으로서 구속된다.
+    - **포함 대상:** 타인에 대한 의사결정·재판·해석 권한을 행사하고 [제XV조](../core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office)의 적용을 받는 기관: **제15장**의 모든 포럼 계열, 모든 **Stakeholder System Participation** 기관, 그리고 해당 기관의 구성원을 설계·임명·순환·해임하는 **임명 권한 기관**과 **채택 기관**. 그 구성원, 패널 위원, 임원 및 직원은 해당 기관의 구성원, 패널 위원, 임원 및 직원으로서 구속된다.
     - **규칙:** 적용 대상인 의사결정·재판·해석 권한을 행사하는 기관에 [제XV조](../core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office)를 적용한다.
     - **항변 불가:** 그러한 기관 밖의 공직에도 해당하는 별도 의무가 계속 적용된다.
   - **제외 범위:** 적용 대상 기관 밖에서 공직 또는 집행 권한을 가진 지성체는 이 용어가 아니라 [제XV-D조](../core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*)와 제2장의 적용을 받는다.

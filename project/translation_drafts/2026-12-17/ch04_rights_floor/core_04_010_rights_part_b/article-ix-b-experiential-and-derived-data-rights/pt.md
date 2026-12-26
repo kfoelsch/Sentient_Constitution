@@ -1,6 +1,6 @@
 <!-- locale: pt -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 7f7c20e3d0ef7347849c5a797811d961187430a08048ea6ee704963ee5717fcd -->
+<!-- canonical-section-sha256: d168860d4e8d4a537b5b61ee8adf25f4e628a2ed47763e4dd818d7cba28af713 -->
 <!-- source-title: Article IX-B: Experiential and Derived Data Rights -->
 <!-- source-anchor: #article-ix-b-experiential-and-derived-data-rights -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -58,4 +58,4 @@ Todo uso, armazenamento, transformação e divulgação desses dados deve perman
 - requisitos de classificação de dados em **[Tipos de dados](subcore_04.010_data_types.md#subcore-4-a-data-types) / [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Tipos e tratamento da informação*)**;
 - proporcionalidade (**Capítulo Dois**, *Processo de Resolução de Conflitos Constitucionais*; e implementação de governança adotada);
 - deveres de veracidade na publicação, atribuição e preservação de contexto nos termos do **Artigo IX-C** (*Publicação Verídica e Limites à Publicação de Alto Impacto*) quando os dados ingressarem na infosfera;
-- restrições de auditabilidade e responsabilização previstas no texto de implementação adotado e nas regras de incorporação do [Capítulo Vinte e Quatro](core_24.000_incorporation.md). 
+- restrições de auditabilidade e responsabilização previstas no texto de implementação adotado e nas regras de incorporação do [Capítulo Vinte e três](core_22.000_incorporation.md). 

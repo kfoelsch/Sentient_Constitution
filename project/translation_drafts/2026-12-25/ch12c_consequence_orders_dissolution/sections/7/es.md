@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: 8c3e154823312c855631f419edc4bf06090edd7417539e73ec1bb8fce77bf688 -->
-<!-- canonical-section-sha256: ef11cb9cba819fdfcc30100d7763302cfc905c14e39cf50593f9e945a3462c04 -->
+<!-- canonical-section-sha256: ba87a983a0109a809cda6a0527fdf82db0d644e58db94977f1b1c9877a03ab83 -->
 <!-- source-title: 7. Contraction Order -->
 <!-- source-anchor: #7-contraction-order -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -36,4 +36,4 @@
 **Plazo, revisión y reexpansión:**
 
 - La orden tiene un **plazo de orden** predeterminado de 24 meses y se revisa al menos cada 6 meses. Termina antes por resolución verificada de la causa, no solo al completar la contracción. Renovarla exige nuevo hallazgo y dura como máximo otro plazo con igual revisión.
-- La Parte Operadora puede retomar actividad en cualquier momento. Eso no es licencia. Reexpandir requiere hallazgo del foro, con verificación independiente, de que la causa está resuelta, y los deberes de Clase L rigen desde el día de reexpansión. El foro decide la solicitud dentro del límite externo del nivel del asunto. Si lo incumple, continúa la protección provisional y la Parte puede acudir al foro de respaldo según [Capítulo Diecisiete §4 Remisión de respaldo según la regla contra el autojuzgamiento](core_17.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule). Reexpandir sin ese hallazgo desafía la orden según [§12 Revisión, equidad y ejecución](#12-review-fairness-and-enforcement).
+- La Parte Operadora puede retomar actividad en cualquier momento. Eso no es licencia. Reexpandir requiere hallazgo del foro, con verificación independiente, de que la causa está resuelta, y los deberes de Clase L rigen desde el día de reexpansión. El foro decide la solicitud dentro del límite externo del nivel del asunto. Si lo incumple, continúa la protección provisional y la Parte puede acudir al foro de respaldo según [Capítulo Dieciséis §4 Remisión de respaldo según la regla contra el autojuzgamiento](core_15.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule). Reexpandir sin ese hallazgo desafía la orden según [§12 Revisión, equidad y ejecución](#12-review-fairness-and-enforcement).

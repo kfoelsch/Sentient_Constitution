@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: e75a9751a2c33e992150ee1a234b8946c9f859703b2ff7effe81cf19c18ad5cb -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 6efb80b179dd225c5643a78eab554bafb6448645b646d95d814a9328d9c2f60c -->
 <!-- source-title: 4.2 Flooding the Zone and Contest-Pathway Denial -->
 <!-- source-anchor: #42-flooding-the-zone-and-contest-pathway-denial -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,12 +12,12 @@
 <summary><strong><span style="color: #2563eb;">অনুসরণ</span></strong></summary>
 
 - **সূত্র:**
-  - পূর্বসূত্র: [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*মানদণ্ডসমষ্টি*); [ষোড়শ অধ্যায়](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*সাধারণ এখতিয়ার, আবেদন বাছাই, স্থানান্তর ও একত্রীকরণ, কারসাজিরোধ ও অন্তর্বর্তী প্রতিকার, নির্ধারণের পর্যালোচনা না সরিয়ে কার্যকরী প্রতিক্রিয়া*)।
+  - পূর্বসূত্র: [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*মানদণ্ডসমষ্টি*); [পঞ্চদশ অধ্যায়](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*সাধারণ এখতিয়ার, আবেদন বাছাই, স্থানান্তর ও একত্রীকরণ, কারসাজিরোধ ও অন্তর্বর্তী প্রতিকার, নির্ধারণের পর্যালোচনা না সরিয়ে কার্যকরী প্রতিক্রিয়া*)।
   - পরবর্তী সূত্র: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*লঙ্ঘন অক্ষের 7–9 ঘরের নির্ধারণ*); [§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd) (*চূড়ান্ত ACMD জারির একচেটিয়া কর্তৃত্ব*)।
 - **পথনির্দেশ ও পাঠ:**
   - বিষয়ভিত্তিক বাধ্যতামূলক সহপাঠ: [দ্বাদশ অধ্যায় §4.5 বিশেষ বিধিনিষেধ](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*আপত্তির পথ বা তথ্যক্ষেত্র প্লাবনের প্রশ্ন 3 শর্তাধীন পথের লকে পাঠানো, কেবল সাধারণ লক*)।
   - সঙ্গে পড়ুন: আপত্তির পথের ব্যবহারযোগ্যতা ও প্রকাশ গুরুত্বপূর্ণ হলে **তৃতীয় অধ্যায়ের** [চ্যালেঞ্জযোগ্যতা](definitions/accountability_and_redress.md#defa-s17-contestability) ও [স্বচ্ছতা](definitions/transparency_and_audit.md#defo17-transparency)।
-  - ফোরামের কার্যক্রম: আবেদন বাছাই, একত্রীকরণ ও প্রতিনিধিত্বমূলক ব্যবস্থার জন্য [ষোড়শ অধ্যায় §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) থেকে [§6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture)।
+  - ফোরামের কার্যক্রম: আবেদন বাছাই, একত্রীকরণ ও প্রতিনিধিত্বমূলক ব্যবস্থার জন্য [পঞ্চদশ অধ্যায় §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) থেকে [§6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture)।
 - **পৃথক ধরন:**
   - পৃথক ধরন: [§4.3](#43-info-sphere-zone-flooding) তথ্যক্ষেত্র প্লাবিত করা নিয়ে।
 

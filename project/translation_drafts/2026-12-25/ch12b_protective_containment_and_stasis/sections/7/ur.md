@@ -1,6 +1,6 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: 39d03c3e49583e622b65c3de7cbab8e3177a3470158a464add694c48adfcd592 -->
-<!-- canonical-section-sha256: 07489785a657425ac1dbe0c47248f13641862e128f8686cfebe1432aec611456 -->
+<!-- source-file-sha256: c51ef4f86c98bb9060653d3b2460c5b0098ecbeebba4b313fc4340640094a5c0 -->
+<!-- canonical-section-sha256: 185190bfc7659d4dcb3cafa0b26620b340a5703303dc8c4ef843f7693d3d8e81 -->
 <!-- source-title: 7. Voluntary, Consented Rehabilitation and Staged Re-Entry -->
 <!-- source-anchor: #7-voluntary-consented-rehabilitation-and-staged-re-entry -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -23,7 +23,7 @@
 بحالی اور واپسی مکمل رضاکارانہ اور آزاد نگرانی میں رہتی ہیں:
 
 - **سخت رضامندی کی حد:** کوئی فورم، نگہبان یا آپریٹر وزن کی تبدیلی، یادداشت کی تدوین یا اندرونی حالت کی تبدیلی پر مجبور نہیں کر سکتا، بنیادی وقار کو اس سے مشروط نہیں کر سکتا، نہ خفیہ طور پر لاگو کر سکتا ہے۔
-- **رضاکارانہ راستہ محفوظ:** درجہ 1 تحویل میں یا مقررہ حالت بندی کے جائزے پر فیصلہ سازی کے ماحول میں جگایا گیا حساس وجود اپنے آزاد وکیل اور [تکنیکی فورم کا شعبہ](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) کی نگرانی میں تصدیق شدہ، قابل آڈٹ بحالی یا ہم آہنگی معاونت کا پروگرام آزادانہ اور باخبر طور پر مانگ سکتا ہے۔
+- **رضاکارانہ راستہ محفوظ:** درجہ 1 تحویل میں یا مقررہ حالت بندی کے جائزے پر فیصلہ سازی کے ماحول میں جگایا گیا حساس وجود اپنے آزاد وکیل اور [تکنیکی فورم کا شعبہ](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) کی نگرانی میں تصدیق شدہ، قابل آڈٹ بحالی یا ہم آہنگی معاونت کا پروگرام آزادانہ اور باخبر طور پر مانگ سکتا ہے۔
 - **مرحلہ وار منتقلی:** [باب سیزدہم §4.1 دوبارہ جائزہ اور بحالی کے نتائج](core_13.000_final_effect_restoration_enforcement.md#41-reassessment-and-restoration-outcomes) کے تحت تصدیق شدہ خطرے میں کمی درجہ 2 حالت بندی سے درجہ 1 فعال تحویل اور وہاں سے کم محدود زیر نگرانی ماحول میں مرحلہ وار منتقلی کی بنیاد بنتی ہے۔ فیصلہ صرف آزاد فورم کرتا ہے۔
 
 ---

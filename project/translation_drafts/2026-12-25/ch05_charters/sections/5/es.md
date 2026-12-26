@@ -29,7 +29,7 @@
   - **CI-6.205 §6** .
 - Leer junto con:
   - [§3.1.1](#311-a-scope-document-kept-under-another-name);
-  - [20 §6.3](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3)
+  - [20 §6.3](core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (19.000 §6.3)
   - **CI-4.205 §1** ;
   - **CI-4.205 §2** .
 </details>

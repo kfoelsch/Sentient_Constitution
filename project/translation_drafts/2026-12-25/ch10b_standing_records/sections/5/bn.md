@@ -1,5 +1,5 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
 <!-- canonical-section-sha256: d0a1e6e4a1a23cc18e10dee49287e334cc1972b33f0f5382a4ecc97fb477e767 -->
 <!-- source-title: 5. Question 1 Event-Type Guide — What Kind of Help or Harm Occurred? -->
 <!-- source-anchor: #5-question-1-event-type-guide--what-kind-of-help-or-harm-occurred -->

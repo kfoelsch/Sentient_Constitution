@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: 0ee63d4902799b08dccd3ef43eebfee275b96f2810ce479dd3c6c5fc53d1c261 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: 3f36ade372c3a775f22b368984c28038c7ecc3d52816cd80ffa34ead8ee67ef5 -->
 <!-- source-title: 3.4.2 Remedy-Parity Tripwire -->
 <!-- source-anchor: #342-remedy-parity-tripwire -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -18,8 +18,8 @@
 - পুনর্বহালের সিদ্ধান্ত; এবং
 - অপেক্ষমাণ পুনর্মূল্যায়ন।
 
-কোনো বিধিনিষেধ শ্রেণির প্রতিকার শুরু বা পুনর্বহাল পর্যালোচনা [সপ্তদশ অধ্যায় §5 সময়মতো নিষ্পত্তি, গুরুত্বের স্তর ও বিলম্ববিরোধী শৃঙ্খলা](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) অনুযায়ী সংশ্লিষ্ট স্তরের সর্বোচ্চ সীমা ছাড়ালে
+কোনো বিধিনিষেধ শ্রেণির প্রতিকার শুরু বা পুনর্বহাল পর্যালোচনা [ষোড়শ অধ্যায় §5 সময়মতো নিষ্পত্তি, গুরুত্বের স্তর ও বিলম্ববিরোধী শৃঙ্খলা](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) অনুযায়ী সংশ্লিষ্ট স্তরের সর্বোচ্চ সীমা ছাড়ালে
 
 - [§3 অবস্থানের চূড়ান্ত প্রভাব](core_13.000_final_effect_restoration_enforcement.md#3-final-standing-effect) অনুযায়ী সেই শ্রেণির নতুন সাধারণ বিধিনিষেধের ক্ষেত্রে **সুরক্ষাসহ উন্মুক্ত** অবস্থা প্রযোজ্য হবে, যদি না সমন্বয় নথিতে নির্দিষ্ট অপরিবর্তনীয় ক্ষতি বা নিরাপত্তার ঝুঁকি নথিভুক্ত থাকে যার জন্য **অবরুদ্ধ** অবস্থা আবশ্যক;
 - সেই শ্রেণির বিদ্যমান সাধারণ বিধিনিষেধ একই স্তরের সময়সীমায় [§4 পুনর্বহাল ও পুনর্মূল্যায়ন](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment) অনুযায়ী বাধ্যতামূলক পুনর্মূল্যায়নে যাবে; এবং
-- সক্ষমতার ব্যর্থতা [§5.2 প্রতিকার ব্যবস্থার স্থায়িত্ব](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) অনুযায়ী স্থায়িত্বের ব্যর্থতা হিসেবে নথিভুক্ত হবে এবং [ষোড়শ অধ্যায় §6 স্থানান্তর, একত্রীকরণ ও নিজের বিষয়ে বিচার প্রতিরোধ — ধারাবাহিকতা ও দখল প্রতিরোধ](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture)-এর সক্ষমতা ব্যর্থতার নিয়ম অনুযায়ী যে গোষ্ঠী বা ব্যবস্থার সক্ষমতা প্রশ্নাধীন তার বাইরে পাঠানো হবে।
+- সক্ষমতার ব্যর্থতা [§5.2 প্রতিকার ব্যবস্থার স্থায়িত্ব](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) অনুযায়ী স্থায়িত্বের ব্যর্থতা হিসেবে নথিভুক্ত হবে এবং [পঞ্চদশ অধ্যায় §6 স্থানান্তর, একত্রীকরণ ও নিজের বিষয়ে বিচার প্রতিরোধ — ধারাবাহিকতা ও দখল প্রতিরোধ](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture)-এর সক্ষমতা ব্যর্থতার নিয়ম অনুযায়ী যে গোষ্ঠী বা ব্যবস্থার সক্ষমতা প্রশ্নাধীন তার বাইরে পাঠানো হবে।

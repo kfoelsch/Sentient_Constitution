@@ -1,6 +1,6 @@
 <!-- locale: id -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: adca0d876c2ce84575a9e411b08130553e00aeecc761c97186b3814d6b0edb56 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: e8d2ee7292fc4cea95382a56ec08ee98e9460c166f3513efa126ce7c8ff28d4f -->
 <!-- source-title: 4.5.9 Risk Authority Standing Lock -->
 <!-- source-anchor: #459-risk-authority-standing-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,7 +25,7 @@ Ketentuan lengkap ada dalam [Subinti 12-A — §3.9 Kunci Tetap Wewenang Risiko]
 
 **Durasi dan yang tidak pernah tercakup:**
 
-- **Durasi:** sebanding dengan risiko yang salah dikelola, ditentukan menurut kelas pembawa risiko, lima kali interval sertifikasi [Bab Tujuh Belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Antipenundaan](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) dalam urutan kelas terbalik, sehingga risiko Kelas A mengambil lima interval Kelas P yang terpanjang, hingga dua kali untuk keparahan, jangkauan, dan lama, sekurangnya masa Kelas C untuk Kerugian Tak Terpulihkan, dan digandakan bila kegagalan berlanjut setelah pemberitahuan.
+- **Durasi:** sebanding dengan risiko yang salah dikelola, ditentukan menurut kelas pembawa risiko, lima kali interval sertifikasi [Bab Enam belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Antipenundaan](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) dalam urutan kelas terbalik, sehingga risiko Kelas A mengambil lima interval Kelas P yang terpanjang, hingga dua kali untuk keparahan, jangkauan, dan lama, sekurangnya masa Kelas C untuk Kerugian Tak Terpulihkan, dan digandakan bila kegagalan berlanjut setelah pemberitahuan.
 - **Pelonggaran dini:** setelah separuh masa dasar, posisi tertutup dapat dibuka bertahap atas temuan independen, dan tidak pernah bila kegagalan berlanjut setelah pemberitahuan.
 - **Cara dicabut:** setelah masa berlaku, bertahap dan menurut bidang, ketika pemulihan dibuka, sebab dikoreksi, penanganan risiko yang baik terverifikasi pada skala lebih kecil, dan temuan independen menunjukkan risiko berkurang secara material. Tidak pernah karena waktu saja.
 - **Tidak pernah untuk:** kesalahan jujur, kemampuan yang ditahan, risiko yang diungkapkan dan disetujui serta ditangani dengan hati-hati, temperamen atau keyakinan, menjalankan pilihan tanpa wewenang menolak, atau mengangkat risiko.

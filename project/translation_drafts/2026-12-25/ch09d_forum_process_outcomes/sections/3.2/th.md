@@ -1,6 +1,6 @@
 <!-- locale: th -->
 <!-- source-file-sha256: 3a256a1039d7152d7e9a5b13341424b4338407bf67b32913c839dfc6b5ac737f -->
-<!-- canonical-section-sha256: 03e0fc8f5a8e3748634bd3b73b936fa2ff44e81d293afdd4b2ebb3ef1fde2c03 -->
+<!-- canonical-section-sha256: 5fe1d164133aec4597fc796d94b7beabd5fa5dc5e71fd5aa5dd962e4d7181c3a -->
 <!-- source-title: 3.2 Forum Roles and Sequence -->
 <!-- source-anchor: #32-forum-roles-and-sequence -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -14,7 +14,7 @@
 ลำดับกำกับของ [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) และ [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) ใช้พร้อมการเปลี่ยนแปลงที่ระบุเต็มใน [Subcore 9-C §4 Forum Roles and Sequence](subcore_09.030_institutional_certification_seats_sequence_readiness.md#4-forum-roles-and-sequence) หลักประกันมีดังนี้
 
 - **ใครนำและใครเป็นคู่กรณี**
-  - **คณะความสมบูรณ์นำ:** คณะความสมบูรณ์นำทุกรอบรับรอง เว้นแต่บทที่สิบหกกำหนดผู้นำที่ชอบด้วยกฎหมายรายอื่นสำหรับส่วนได้เสียหลัก และคณะผู้นำไม่ครองที่นั่งบันทึกในเรื่องเดียวกัน
+  - **คณะความสมบูรณ์นำ:** คณะความสมบูรณ์นำทุกรอบรับรอง เว้นแต่บทที่สิบห้ากำหนดผู้นำที่ชอบด้วยกฎหมายรายอื่นสำหรับส่วนได้เสียหลัก และคณะผู้นำไม่ครองที่นั่งบันทึกในเรื่องเดียวกัน
   - **สถาบันเป็นคู่กรณีเสมอ:** สถาบันเป็นคู่กรณีจำเป็นในการรับรองตน คณะสถาบันมีอำนาจองค์ประกอบเหนือพันธกิจ ขอบเขต ระดับ หน้าที่ และการกระทำเกี่ยวกับพื้นสิทธิ
 - **ระบบและเสียงผู้ได้รับผลกระทบ**
   - **ส่งต่อคำถามระบบ:** คำถามองค์ประกอบของระบบหนึ่งตัดสินในรอบรับรองของระบบนั้น ไม่ใช่ของสถาบัน

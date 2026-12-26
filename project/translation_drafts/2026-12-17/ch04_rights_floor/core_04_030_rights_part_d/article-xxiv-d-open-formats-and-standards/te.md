@@ -1,6 +1,6 @@
 <!-- locale: te -->
 <!-- source-file-sha256: 30aaee79b095b24cbd057860d84040a195bccddc41fef8d7cb3a85d30ee36501 -->
-<!-- canonical-section-sha256: b7f81fa4093649afedb1449f73a318b649e120f09691ad4b4ba5bb2f9c4ab0a9 -->
+<!-- canonical-section-sha256: 1214656add031928ceb02b4a24561889a28a36feaf97d0ef1d5a22353ed3e632 -->
 <!-- source-title: Article XXIV-D: Open Formats and Standards -->
 <!-- source-anchor: #article-xxiv-d-open-formats-and-standards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -54,7 +54,7 @@
 
   సౌలభ్యం, నిర్వహణ వ్యయం తగ్గింపు లేదా ప్రస్తుత ఆధిపత్యం ఒక్కటే మూసివున్న ఫార్మాట్‌ను సమర్థించవు. నిష్క్రమణ లేదా మార్పిడిని అడ్డుకోవడమే ప్రధాన ప్రభావమైతే అది **Article XXIV-C** (*Anti-Lock-In Rule*) కు విరుద్ధం.
 - **Adoption Transition:** ఈ ఉప-ఆర్టికల్ మొదట వర్తించే సమయానికి ఇప్పటికే పనిచేస్తున్న వ్యవస్థ, వలస ప్రణాళికను వెల్లడించి, పరస్పర అనుసంధానం, అంతర్గత ఫార్మాట్లు, ప్రజా డేటా బాధ్యతలను సాధారణంగా **ఒక సంవత్సరంలో** నెరవేర్చాలి.
-  - స్వీకర్తలు వ్యవస్థల తరగతుల కోసం భిన్న కాలాన్ని, ప్రచురిత సమర్థనతో, [Chapter Twenty-Four](core_24.000_incorporation.md) ద్వారా నిర్ణయించవచ్చు.
+  - స్వీకర్తలు వ్యవస్థల తరగతుల కోసం భిన్న కాలాన్ని, ప్రచురిత సమర్థనతో, [Chapter Twenty-Three](core_22.000_incorporation.md) ద్వారా నిర్ణయించవచ్చు.
   - అసాధారణ పరిస్థితుల్లో పొడిగింపు ఇవ్వాలంటే వర్తించే సమర్థన భారం ప్రకారం పత్రబద్ధమైన, సమీక్షించగల, కాలపరిమిత సమర్థన ఉండాలి.
   - నిష్క్రమణ బాధ్యతకు Adoption Transition వర్తించదు.
 - **పరిధి మరియు పరిమితులు:**

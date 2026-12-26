@@ -5,7 +5,7 @@
 <details>
 <summary>ردیابی</summary>
 
-- مرجع اصلی: [فصل هفدهم §5 حل‌وفصل به‌موقع، رده‌های اهمیت و انضباط ضدتأخیر](../core_17.000_forum_families_escalation_timeliness_support.md#class-repair-window) (17.000 §5) (*پنجرهٔ اصلاح متناسب با رده*).
+- مرجع اصلی: [فصل شانزدهم §5 حل‌وفصل به‌موقع، رده‌های اهمیت و انضباط ضدتأخیر](../core_15.000_forum_families_escalation_timeliness_support.md#class-repair-window) (16.000 §5) (*پنجرهٔ اصلاح متناسب با رده*).
 - بالادست: [به‌موقع‌بودن](apex_timeliness_leg.md#timeliness-constitutional) (*اعمال بُعد به‌موقع‌بودن به اصلاح فرایندهای قانون اساسی*)؛ **مادهٔ XXX-C** (*کف حل‌وفصل به‌موقع و منع تأخیر*).
 - جزء خوشه: ندارد.
 - مطالعه همراه با:
@@ -28,11 +28,11 @@
   - **خارج از دامنه:**
     - اختلاف دربارهٔ ماهیت موضوع که تابع ردهٔ اهمیت همان موضوع است؛
     - اختلالی که قاعده‌ای مشخص‌تر برای آن مهلت جداگانه تعیین کرده است؛ یا
-    - خود اعداد و مقادیر که [زیر‌بخش 17-B §3 اهداف مرحله‌ای و حدود بیرونی](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) بیان می‌کند. این موارد در محل‌های مرجع خود قرار دارند، نه در این مدخل.
+    - خود اعداد و مقادیر که [زیر‌بخش 16-B §3 اهداف مرحله‌ای و حدود بیرونی](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) بیان می‌کند. این موارد در محل‌های مرجع خود قرار دارند، نه در این مدخل.
   - **وابستگی‌ها:**
     - [حل‌وفصل به‌موقع](accountability_and_redress.md#defa-s121-timely-resolution)
     - [ردهٔ اهمیت](materiality_and_scrutiny.md#defc-i27-materiality-tier)
-  - قاعده در [فصل هفدهم §5 حل‌وفصل به‌موقع، رده‌های اهمیت و انضباط ضدتأخیر](../core_17.000_forum_families_escalation_timeliness_support.md#class-repair-window) آمده است؛ این مدخل فقط معنای فصل سوم را بیان می‌کند.
+  - قاعده در [فصل شانزدهم §5 حل‌وفصل به‌موقع، رده‌های اهمیت و انضباط ضدتأخیر](../core_15.000_forum_families_escalation_timeliness_support.md#class-repair-window) آمده است؛ این مدخل فقط معنای فصل سوم را بیان می‌کند.
 <a id="class-repair-window-a"></a>
 - **چگونگی سنجش و ارزیابی**
   - **سنجش اصلی:** [خانوادهٔ سنجش به‌موقع‌بودن](apex_timeliness_leg.md#measuring-timeliness) بررسی می‌کند که موضوع به‌سوی حل‌وفصل پیش می‌رود و در مهلتی متناسب با اهمیت و فوریتش تصمیم‌گیری می‌شود.

@@ -5,7 +5,7 @@
 <details>
 <summary><strong>ردیابی</strong></summary>
 
-- مرجع اصلی: [فصل هفدهم §5 حل‌وفصل به‌موقع، سطوح اهمیت مادی و انضباط ضدتأخیر](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5)؛ ارقام در [زیر‌بخش 17-B §3 اهداف مراحل و حدود بیرونی](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) آمده‌اند.
+- مرجع اصلی: [فصل شانزدهم §5 حل‌وفصل به‌موقع، سطوح اهمیت مادی و انضباط ضدتأخیر](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5)؛ ارقام در [زیر‌بخش 16-B §3 اهداف مراحل و حدود بیرونی](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) آمده‌اند.
 - مؤلفه خوشه: ندارد.
 - همراه با این موارد خوانده شود:
   - [سطح اهمیت مادی](materiality_and_scrutiny.md#defc-i27-materiality-tier)، و
@@ -24,9 +24,9 @@
     - **دفاع محسوب نمی‌شود:** مهلت پذیرش جایگزین حد نهایی یکپارچه برای حل‌وفصل موضوع نیست.
   - **خارج از دامنه:**
     - اهداف مراحل بعدی و حد نهایی یکپارچه حل‌وفصل در آن سطح؛ یا
-    - خود ارقام که در [زیر‌بخش 17-B §3 اهداف مراحل و حدود بیرونی](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) تعیین شده‌اند. جایگاه آن ارقام همان بخش است، نه این مدخل.
+    - خود ارقام که در [زیر‌بخش 16-B §3 اهداف مراحل و حدود بیرونی](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) تعیین شده‌اند. جایگاه آن ارقام همان بخش است، نه این مدخل.
   - **وابسته به:** [سطح اهمیت مادی](materiality_and_scrutiny.md#defc-i27-materiality-tier).
-  - قاعده در [فصل هفدهم §5 حل‌وفصل به‌موقع، سطوح اهمیت مادی و انضباط ضدتأخیر](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) بیان شده است؛ این مدخل فقط معنای فصل سوم را بیان می‌کند.
+  - قاعده در [فصل شانزدهم §5 حل‌وفصل به‌موقع، سطوح اهمیت مادی و انضباط ضدتأخیر](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) بیان شده است؛ این مدخل فقط معنای فصل سوم را بیان می‌کند.
 <a id="intake-target-a"></a>
 - **سنجش و ارزیابی**
   - **سنجش اصلی:** [خانواده سنجش تداوم](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *آیا موجودات صاحب احساس و سامانه‌ها از نظر بوم‌شناختی، قابل اتکا و در برابر شکست پایدار می‌مانند؟*

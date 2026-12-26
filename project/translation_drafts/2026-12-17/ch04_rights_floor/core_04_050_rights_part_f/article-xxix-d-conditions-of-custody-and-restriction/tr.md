@@ -1,7 +1,7 @@
 <!--
 locale: tr
 source_file_sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5
-source_section_sha256: d52399c34e68affc86abc1f6fea24692c79e88c1a264c09751bb56e02e09f429
+source_section_sha256: b7e76acf3d1d42cd3ed2db46c690eb7be87a32945bf4b9e2283238abbce65158
 source_title: Article XXIX-D: Conditions of Custody and Restriction
 source_anchor: #article-xxix-d-conditions-of-custody-and-restriction
 status: AI-assisted draft; requires human review

@@ -37,7 +37,7 @@
 
 必要记录：每份记录须由独立保管者在不同地区保存实体备份，防止单一灾难、扣押、法律命令或俘获将其抹除，同时维持保密和访问限制。 [必要记录](definitions/forums_and_routing.md#defa24-essential-record)
 
-紧急情况改变顺序：依第六章§8和第十七章§5.1先行动后批准时，须立即或在物理上可行时记录原因、范围、开始和到期时间。继续行动须经独立批准并记录该批准。 [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)
+紧急情况改变顺序：依第六章§8和第十六章§5.1先行动后批准时，须立即或在物理上可行时记录原因、范围、开始和到期时间。继续行动须经独立批准并记录该批准。 [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)
 
 保密只能限制谁能看到记录的部分内容，不得抹除记录或阻止其用于独立审查、质疑、纠正或救济。
 

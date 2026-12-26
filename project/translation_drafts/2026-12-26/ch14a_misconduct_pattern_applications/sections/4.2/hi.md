@@ -1,6 +1,6 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: e75a9751a2c33e992150ee1a234b8946c9f859703b2ff7effe81cf19c18ad5cb -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 6efb80b179dd225c5643a78eab554bafb6448645b646d95d814a9328d9c2f60c -->
 <!-- source-title: 4.2 Flooding the Zone and Contest-Pathway Denial -->
 <!-- source-anchor: #42-flooding-the-zone-and-contest-pathway-denial -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,12 +12,12 @@
 <summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
 
 - **स्रोत:**
-  - ऊपरी पाठ: [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*मानदंड समूह*); [अध्याय सोलह](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*सामान्य मंच, प्रवेश छँटाई, स्थानांतरण और समेकन, दुरुपयोग विरोध तथा अंतरिम राहत, पदनाम समीक्षा हटाए बिना संचालन प्रतिक्रिया*)।
+  - ऊपरी पाठ: [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*मानदंड समूह*); [अध्याय पंद्रह](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*सामान्य मंच, प्रवेश छँटाई, स्थानांतरण और समेकन, दुरुपयोग विरोध तथा अंतरिम राहत, पदनाम समीक्षा हटाए बिना संचालन प्रतिक्रिया*)।
   - अधोप्रवाह: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*उल्लंघन अक्ष स्तर 7–9 पदनाम*); [§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd) (*अंतिम ACMD जारी करने का विशेष अधिकार*)।
 - मार्गनिर्देशन और पठन:
   - विषय मार्गनिर्देशन (अनिवार्य सहपठन): [अध्याय बारह §4.5 विशेष लॉक](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*चुनौती मार्ग या सूचना क्षेत्र भरने पर प्रश्न 3 नियंत्रित मार्ग लॉक मार्गनिर्देशन, केवल सामान्य लॉक*)।
   - जहाँ चुनौती मार्ग की उपयोगिता और प्रकाशन सारगत हैं, वहाँ **अध्याय तीन** के [प्रतिवाद की संभावना](definitions/accountability_and_redress.md#defa-s17-contestability) और [पारदर्शिता](definitions/transparency_and_audit.md#defo17-transparency) के साथ पढ़ें।
-  - मंच संचालन: प्रवेश छँटाई, समेकन और प्रतिनिधिक उपचार के लिए [अध्याय सोलह §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) से [§6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) तक।
+  - मंच संचालन: प्रवेश छँटाई, समेकन और प्रतिनिधिक उपचार के लिए [अध्याय पंद्रह §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) से [§6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) तक।
 - **अलग प्रतिरूप:**
   - अलग प्रतिरूप: [§4.3](#43-info-sphere-zone-flooding) सूचना क्षेत्र भरने को समेटता है।
 

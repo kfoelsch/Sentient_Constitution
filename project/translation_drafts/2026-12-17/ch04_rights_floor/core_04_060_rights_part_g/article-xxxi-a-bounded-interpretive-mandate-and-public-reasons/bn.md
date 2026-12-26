@@ -1,4 +1,4 @@
-<!-- Locale: bn | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: a3507e5686198f85ed2ddb26dbc8a0748609f718825cc9c1faab71f2d397c597 | Source title: Article XXXI-A: Bounded Interpretive Mandate and Public Reasons | Source anchor: #article-xxxi-a-bounded-interpretive-mandate-and-public-reasons | AI-assisted, unreviewed -->
+<!-- Locale: bn | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: 49f357d9da328008566df77acc661e6ed4215781038b73023d37157fc77c6a06 | Source title: Article XXXI-A: Bounded Interpretive Mandate and Public Reasons | Source anchor: #article-xxxi-a-bounded-interpretive-mandate-and-public-reasons | AI-assisted, unreviewed -->
 
 #### অনুচ্ছেদ XXXI-A: সীমাবদ্ধ ব্যাখ্যামূলক এখতিয়ার ও প্রকাশ্য কারণ
 
@@ -17,7 +17,7 @@
 - **সীমিত এখতিয়ার:** সাংবিধানিক ফোরাম কেবল নির্দিষ্ট বিষয়সমূহে বাধ্যতামূলক ব্যাখ্যামূলক সিদ্ধান্ত দিতে পারে:
   - সাংবিধানিক পরিসর;
   - অধিকার-ভিত্তির সঙ্গে সামঞ্জস্য;
-  - প্রস্তাবিত সংশোধনী এই সংবিধানের মূল সুরক্ষা দুর্বল করে কি না (মূলগত পরীক্ষা ১-এ ব্যর্থতা); জনমত দেওয়ার সময়সীমা শেষ হওয়ার পর এ বিষয়ে সিদ্ধান্ত হবে ([Chapter Twenty-One §4](core_21.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity), *Substantive Test 1 — Substantive Non-Regression Validity*; [Chapter Twenty-Two §3.2](core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window), *Proposal, Hearing, and Comment Window*);
+  - প্রস্তাবিত সংশোধনী এই সংবিধানের মূল সুরক্ষা দুর্বল করে কি না (মূলগত পরীক্ষা ১-এ ব্যর্থতা); জনমত দেওয়ার সময়সীমা শেষ হওয়ার পর এ বিষয়ে সিদ্ধান্ত হবে ([Chapter Twenty §4](core_19.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity), *Substantive Test 1 — Substantive Non-Regression Validity*; [Chapter Twenty-One §3.2](core_20.000_amendment_ratification.md#32-proposal-hearing-and-comment-window), *Proposal, Hearing, and Comment Window*);
   - প্রথম থেকে চতুর্দশ অধ্যায়ের অধীনে সংঘাত নিরসন, যার মধ্যে চতুর্থ অধ্যায়ের মৌলিক অধিকারও রয়েছে।
 - **সীমা:** সাংবিধানিক ফোরাম ও তাদের প্যানেলকে অবশ্যই বিরত থাকতে হবে:
   - সীমাহীন নীতি-নিয়ন্ত্রণ গ্রহণ থেকে;

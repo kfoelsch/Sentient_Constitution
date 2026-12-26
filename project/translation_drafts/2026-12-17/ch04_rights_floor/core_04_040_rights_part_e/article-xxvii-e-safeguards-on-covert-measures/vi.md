@@ -33,7 +33,7 @@ Mọi biện pháp bí mật theo XXVII-A phải đáp ứng các bảo đảm s
 
 - **Phê chuẩn độc lập:** Biện pháp bí mật mang tính xâm nhập, kể cả bước điều tra giữ kín, cần được phê chuẩn hợp pháp và độc lập trước. Ngoại lệ là hành động tức thời cần thiết để ngăn thiệt hại thực chất sắp xảy ra khi trì hoãn sẽ làm thất bại mục đích. Hậu kiểm phải bắt đầu trong thời hạn xem xét kịp thời, chứng cứ được bảo toàn và biện pháp tự hết hiệu lực nếu không được tái phê chuẩn đúng hạn. Hành động khẩn cấp và mọi tái phê chuẩn được ghi theo XXVI-D.
 
-- **Cấm né tránh:** Không cơ quan nào được lấy, yêu cầu, mua, nhận, hợp thức hóa hay sử dụng thông tin qua đối tác nước ngoài, trung gian, tư nhân hoặc cơ quan trong nước song song để né giới hạn hiến định áp dụng cho việc thu thập hoặc suy ra trực tiếp. [Xem xét kịp thời](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) · [Bảo toàn chứng cứ](definitions/transparency_and_audit.md#defo13-evidence-preservation)
+- **Cấm né tránh:** Không cơ quan nào được lấy, yêu cầu, mua, nhận, hợp thức hóa hay sử dụng thông tin qua đối tác nước ngoài, trung gian, tư nhân hoặc cơ quan trong nước song song để né giới hạn hiến định áp dụng cho việc thu thập hoặc suy ra trực tiếp. [Xem xét kịp thời](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review) · [Bảo toàn chứng cứ](definitions/transparency_and_audit.md#defo13-evidence-preservation)
 
 - **Trạng thái nội tâm:** Chức năng an ninh và tình báo chỉ được suy ra, tái dựng, mô phỏng hay biểu đạt trạng thái nội tâm được bảo vệ trong giới hạn hiến định ngang bằng hoặc chặt hơn truy cập trực tiếp. Mô hình hành vi, dự báo hoặc phân tích cũng không được lách bảo vệ bằng suy luận gián tiếp.
 

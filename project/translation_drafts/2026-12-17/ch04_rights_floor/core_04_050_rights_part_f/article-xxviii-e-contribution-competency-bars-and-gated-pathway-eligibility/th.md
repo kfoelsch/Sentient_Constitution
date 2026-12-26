@@ -14,7 +14,7 @@
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation)
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)
 - [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
-- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Nineteen §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - [Subcore 10-B](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) · [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) · XXVIII-F
 
 </details>
@@ -43,7 +43,7 @@
 
 คุณสมบัติการเข้าร่วมทั่วไป บทบาทที่ต้องไว้วางใจ การกำกับดูแล การลงคะแนนกำกับดูแล หรือการมีส่วนร่วมของผู้มีส่วนได้เสีย ต้องอิงกฎที่เผยแพร่และหลักฐานปัจจุบันที่ตรวจสอบได้ ไม่ใช่เพียงชื่อเสียง ขนาด หรือเกียรติในอดีต [§](definitions/community_and_fairness.md#defp-i10-ordinary-participation)
 
-- การเข้าร่วมทั่วไป รวมถึงคะแนนกำกับดูแล เปิดแก่ทุกคนที่ผ่านกฎเผยแพร่และไม่ถูกล็อกอยู่ กฎต้องตามบทที่สิบ ตรวจสอบต่อเนื่องได้ และปรับเมื่อหลักฐานปัจจุบันเปลี่ยน [§6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- การเข้าร่วมทั่วไป รวมถึงคะแนนกำกับดูแล เปิดแก่ทุกคนที่ผ่านกฎเผยแพร่และไม่ถูกล็อกอยู่ กฎต้องตามบทที่สิบ ตรวจสอบต่อเนื่องได้ และปรับเมื่อหลักฐานปัจจุบันเปลี่ยน [§6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - ผลงานที่ยืนยันแล้วบันทึกแยกเป็นลักษณะคุณูปการเชิงบวกเท่านั้นบนแกนคุณูปการตาม 10-B §4 อาจสนับสนุนการรับรองหรือบทบาทไว้วางใจ แต่ไม่ลบ หักล้าง เฉลี่ยลด หรือแทนความเสียหายที่ยังไม่ยุติ บทบาทจำกัดในการประเมินใหม่อยู่ใน XXVIII-F [10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) [§](definitions/standing.md#defa34-contribution-nature) [§4.4](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) [XXVIII-F](#article-xxviii-f-violations-and-standing-locks)
 
 บางบทบาทที่ต้องไว้วางใจหรือมีความเสี่ยงต้องมีทักษะพิสูจน์ได้ตามบทที่สิบเอ็ด §3.2 [§3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)

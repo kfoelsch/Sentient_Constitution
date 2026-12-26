@@ -1,6 +1,6 @@
 <!-- locale: ar -->
 <!-- source-file-sha256: 77b0b809e112e26ceb9f823c89818268b3ef9e450f6a0cca8a246be5fd80e108 -->
-<!-- canonical-section-sha256: 6b46b352c7c2cb40dd1c24ee227d3eaf77ad81c45e96a51411429b4af445e9db -->
+<!-- canonical-section-sha256: 3751be51ff1d61ca36dc4346efdb3cca6b6e6aafb287cd34e08e9852c7cbef99 -->
 <!-- source-title: 3.10 Creation Lock -->
 <!-- source-anchor: #310-creation-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,7 +34,7 @@
 
 - **الشروط التصحيحية:**
   - يؤمن التمويل الكامل للاحتواء والجبر لأي واع موجود متأثر ويجري تقديمهما ([الفصل الثالث عشر §5.1 القدرة على المعالجة وتمويلها](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding))؛
-  - تصحح عيوب السلامة البنيوية والحوكمة ويتحقق منها تدقيق مستقل في [مجال المنتدى التقني](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)؛ و
+  - تصحح عيوب السلامة البنيوية والحوكمة ويتحقق منها تدقيق مستقل في [مجال المنتدى التقني](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)؛ و
   - تتحقق نتيجة استعادة مستقلة من انخفاض خطر التكرار جوهريًا.
 - **لا يرفع بالضرورة:** لا يرفعه بذاته الاعتذار أو مرور الوقت أو رأس المال أو حجم السوق أو ادعاء الضرورة التقنية أو الاقتصادية.
 - **على مراحل:** تتم الاستعادة تدريجيًا بدءًا باختبار محدود بدقة ومدقق مستقلًا قبل استئناف أي سلطة إنشاء أوسع.

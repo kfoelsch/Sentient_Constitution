@@ -15,7 +15,7 @@ Rascunho de tradução assistida por IA, não revisado. Fonte inglesa `definitio
   - [Bloqueio de Status](../../../../definitions/standing.md#defa311-standing-lock),
   - [Parte Interessada](../../../../definitions/collective_choice_and_association.md#defp-s61-stakeholder),
   - [Senciente Reconhecido](../../../../definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient), e
-  - [Capítulo Vinte §6.1](../../../../../../../core_20.000_governance.md#61-entitlement-and-eligibility) (*Direito e Elegibilidade*).
+  - [Capítulo Dezenove §6.1](../../../../../../../core_18.000_governance.md#61-entitlement-and-eligibility) (*Direito e Elegibilidade*).
 
 </details>
 
@@ -27,13 +27,13 @@ Rascunho de tradução assistida por IA, não revisado. Fonte inglesa `definitio
   - **Incluído no escopo:**
     - **Abrange:** A participação constitucional e comunitária cotidiana que permanece aberta por padrão a todo senciente elegível sem exigir um [Critério de Competência](../../../../definitions/standing.md#defa32-competency-bar), uma [Certificação de Competência](../../../../definitions/standing.md#defa33-competency-clearance) ou um Registro de Status de Contribuição prévio ([Subcore 10-B §4.2](../../../../../../../subcore_10.020_standing_assessment.md#42-silence-is-the-default) (*O Silêncio É o Padrão*). Inclui:
       - vida comunitária geral, expressão pública, deliberação, reunião e dissenso pacíficos, associação voluntária e comércio ou uso de serviços cotidianos;
-      - **votação de governança** segundo regras de elegibilidade universais e publicadas ([Capítulo Vinte §6.1](../../../../../../../core_20.000_governance.md#61-entitlement-and-eligibility) (*Direito e Elegibilidade*));
+      - **votação de governança** segundo regras de elegibilidade universais e publicadas ([Capítulo Dezenove §6.1](../../../../../../../core_18.000_governance.md#61-entitlement-and-eligibility) (*Direito e Elegibilidade*));
       - **participação de partes interessadas** como parte afetada nas decisões de um sistema ([Artigo XIV](../../../../../../../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Participação, Representação e Devido Processo no Sistema de Partes Interessadas*)); e
       - acesso ordinário a aviso, verificação, contestação, resolução de disputas e reparação — inclusive vias ordinárias de sequenciamento de disputas antes da apresentação de um Caso Direto.
     - **Regra:** Manter a participação ordinária aberta por padrão aos sencientes elegíveis, sem certificação de competência nem status prévio de contribuição.
     - **Não é uma defesa:** Reclassificar a participação ordinária como função sensível à confiança não justifica criar uma barreira.
   - **Limite das restrições:** A participação ordinária não pode ser fechada por um Critério de Competência, monopólio de credenciais, classificação social ou ausência de Registro de Status. Só pode ser restringida ou suspensa por:
-    - um [Bloqueio de Status](../../../../definitions/standing.md#defa311-standing-lock) vigente, baseado em constatação verificada de violação (ou retenção final, no Capítulo Quatorze, do voto de governança fundamental por **conduta imprópria anticonstitucional**, nos termos do [Capítulo Vinte §6.1](../../../../../../../core_20.000_governance.md#61-entitlement-and-eligibility) (*Direito e Elegibilidade*)); ou
+    - um [Bloqueio de Status](../../../../definitions/standing.md#defa311-standing-lock) vigente, baseado em constatação verificada de violação (ou retenção final, no Capítulo Quatorze, do voto de governança fundamental por **conduta imprópria anticonstitucional**, nos termos do [Capítulo Dezenove §6.1](../../../../../../../core_18.000_governance.md#61-entitlement-and-eligibility) (*Direito e Elegibilidade*)); ou
     - uma **Suspensão Provisória** estrita e limitada no tempo, ou restrição protetiva lícita, sujeita ao [Artigo XXVIII-D](../../../../../../../core_04.050_rights_part_f.md#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions) (*Revisibilidade Processual das Restrições a Vias com Acesso Restrito*) e ao [Artigo XXIX-B](../../../../../../../core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Pisos das Restrições*).
     Nenhuma restrição à participação ordinária pode impedir o acesso a elementos essenciais do **Artigo III-A** (*Sobrevivência*) nem o acesso constitucionalmente protegido a contestação e reparação.
   - **Fora do escopo:**

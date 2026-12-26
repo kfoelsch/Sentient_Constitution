@@ -1,6 +1,6 @@
 <!-- locale: tr -->
 <!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
-<!-- canonical-section-sha256: d6c934517e021eca4d29e18f06adc0147ba1749c64ed4f54ca6be9e1b17638b3 -->
+<!-- canonical-section-sha256: 5ce6bd863f6332c59399b9d0b15490d4dc7b3077623b66ace5f59d4c2803efcb -->
 <!-- source-title: Article XXVIII-G: Voting and Special Locks -->
 <!-- source-anchor: #article-xxviii-g-voting-and-special-locks -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">İz</span></strong></summary>
 
 - [Chapter Two §7](core_02.000_values_principles.md#7-freedom-bounded-agency) · [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
-- [Chapter Twelve §4.5](core_12.000_violation_consequences.md#45-special-locks) · [Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- [Chapter Twelve §4.5](core_12.000_violation_consequences.md#45-special-locks) · [Chapter Nineteen §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) · XXVIII-F · X-B
 
 </details>
@@ -33,7 +33,7 @@
 - Kilit yalnızca belirtilen yolu etkiler. Yönetişim oyu meşruiyet mekanizmasıyla yönetme yetkisini onaylar. Paydaş katılımı önceden yetkilendirilmiş sistem, kurum veya alanda ağırlıklı oy ve bağlayıcı seçimdir. Hiçbir kilit tek başına öteki yolu kaldırmaz ve katılım kilidi paydaş statüsünü silmez. [§](definitions/collective_choice_and_association.md#defp-s61-stakeholder)
 - Yönetme yetkisini onaylamaya katılımı sınırlamak, grup üyeliği yerine varlığın kendi davranışı hakkında adil süreçte doğrulanmış bulgu gerektirir. Gereklilik, orantılılık, belirli ihlal kategorisiyle dar kapsam ve gerçek geri kazanım yolu gerekir. [§](definitions/community_and_fairness.md#defp-s31-procedural-fairness)
   - Kilitler temel anayasal seçimde siyasi sesi kalıcı biçimde dışlayamaz. Geniş ihlal kategorileri veya korunan özellikleri ya da maddi vekillerini izleyen örüntüler uyumsuzdur.
-  - Tek istisna en ağır doğrulanmış saldırılara ayrılan On Dördüncü Bölümdeki nihai anayasa karşıtı suistimal belirlemesidir. Tam tazmine kadar temel oy tutulur. Bu bir statü kilidi değildir ve güvenceleri Yirminci Bölüm §6.1’dedir. [XIV](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) [§6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+  - Tek istisna en ağır doğrulanmış saldırılara ayrılan On Dördüncü Bölümdeki nihai anayasa karşıtı suistimal belirlemesidir. Tam tazmine kadar temel oy tutulur. Bu bir statü kilidi değildir ve güvenceleri On dokuzuncu Bölüm §6.1’dedir. [XIV](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) [§6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - Özel kilitler anayasal ve kurumsal bütünlüğü, başkaları üzerinde asimetrik güven veya yüksek yetki içeren görevleri korur. Takdire bırakmak ya da özür, ödeme, itibar veya vazgeçilmezlikle kaldırmak ele geçirmeye veya tekrar zarara yol açabilir. [§4.5](core_12.000_violation_consequences.md#45-special-locks)
   - Yalnızca On İkinci Bölüm §4.5’teki on kilitlik kapalı liste zorunludur. Her biri özel doğrulanmış bulgu veya nihai emir gerektirir, suçlama, dürüst hata veya geçici tutma yeterli değildir.
   - Her kilit kapattığı yetki veya yolu ve açık kalacakları belirler, belirtilmişse paravanları, vekilleri veya halefleri kapsar. Yaşam için gerekli erişimi, olağan tanıklık veya savunmayı, kişisel ücret ve varlıkları ya da anayasal itiraz ve giderimi kaldıramaz.

@@ -1,6 +1,6 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 952c3f71fdd22e38754bf2080912d1ee08d558738884fef1c73b6c5d005fa190 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 742706d910cf45821fa771932f88c7e5b1491b7fd5bcdb0c8193476a1c69b556 -->
 <!-- source-title: 7.2 Infrastructure Denial, Destruction, or Dependency Cutoff Conduct -->
 <!-- source-anchor: #72-infrastructure-denial-destruction-or-dependency-cutoff-conduct -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -24,7 +24,7 @@
       - [உறுப்பு XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*நம்பகத்தன்மை அடிப்படை*),
       - [உறுப்பு XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*தணிக்கை, வெளிப்படைத்தன்மை மற்றும் சுயாதீனச் சரிபார்ப்பு*), மற்றும் ஏற்ற
     - **பொறுப்புக் காப்பு:**
-      - **[CS-20.305 — முக்கிய அமைப்புப் பொறுப்புக் காப்பு](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)**, **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*அமைப்பு வாழ்க்கைச் சுழற்சி*), மற்றும் **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*அமைப்பு வகைப்பாட்டு இயந்திரம்*) மற்றும் [துணைமையம் 8-A — அமைப்பு வகைப்பாடு](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** கணிசமாகத் தொடர்புள்ள இடங்களில் உள்கட்டமைப்பு, சார்பு, நம்பகத்தன்மை மற்றும் வகைப்பாட்டுக் கட்டுப்பாடுகள்.
+      - **[CS-19.305 — முக்கிய அமைப்புப் பொறுப்புக் காப்பு](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)**, **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*அமைப்பு வாழ்க்கைச் சுழற்சி*), மற்றும் **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*அமைப்பு வகைப்பாட்டு இயந்திரம்*) மற்றும் [துணைமையம் 8-A — அமைப்பு வகைப்பாடு](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** கணிசமாகத் தொடர்புள்ள இடங்களில் உள்கட்டமைப்பு, சார்பு, நம்பகத்தன்மை மற்றும் வகைப்பாட்டுக் கட்டுப்பாடுகள்.
 - **தொடர்புடைய வடிவங்களும் வழிநடத்தலும்:**
   - தொடர்புடைய வடிவங்கள்: [§7.1](#71-concentration-based-subversion-criteria-interaction) உள்கட்டுப்பாடு கைப்பற்றல் அல்லது சார்பின் துஷ்பயன்பாட்டை உருவாக்கும்போது; [§5.2](#52-unlawful-or-unconstitutional-command-conduct) நடத்தைக்கு ஆணையிடப்படும்போது, தானியக்கப்படும்போது அல்லது தொழில்நுட்பமாக அமல்படுத்தப்படும்போது; [§6.2](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) உள்கட்டமைப்பு நடத்தைக்கான பொறுப்பேற்பு ஒடுக்கப்படும்போது.
   - தலைப்பு வழிநடத்தல் (உடன் வாசித்தல் கட்டாயம்): [பன்னிரண்டாம் அத்தியாயம் §4.5 சிறப்புப் பூட்டுகள்](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*உள்கட்டமைப்பு மறுப்பு அல்லது சார்பு துண்டிப்புக்கான கேள்வி 3 கட்டுப்பட்ட பாதைப் பூட்டு வழிநடத்தல் — பொது பூட்டுகள் மட்டும்*).
@@ -227,6 +227,6 @@
 இத்துணைப்பிரிவு பின்வருவனவற்றைச் **செய்யாது**:
 - பொதுப் பயன்பாட்டுச் சேவை உரிமைக்கான பொது விதியை உருவாக்காது;
 - எல்லா விலக்குதல்களையும் பாதுகாப்புக் கட்டுப்பாட்டையும் தடை செய்யாது; அல்லது
-- உள்கட்டமைப்புச் செயல்பாடுகளை நான்காம் அத்தியாயம், பதினாறாம் அத்தியாயம், ஏற்ற அமைப்பு நெறிமுறைகள் அல்லது செயலாக்கச் சட்டத்திலிருந்து இடமாற்றாது.
+- உள்கட்டமைப்புச் செயல்பாடுகளை நான்காம் அத்தியாயம், பதினைந்தாம் அத்தியாயம், ஏற்ற அமைப்பு நெறிமுறைகள் அல்லது செயலாக்கச் சட்டத்திலிருந்து இடமாற்றாது.
 
 இது குறிப்பிடப்பட்ட வடிவத்தின் மதிப்பீட்டை இக்கோப்பின் தற்போதைய ACMD அளவுகோல்கள் மற்றும் உரிய நடைமுறைப் பாதுகாப்புகளுக்கு வழிநடத்துகிறது.

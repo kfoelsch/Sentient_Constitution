@@ -1,6 +1,6 @@
 <!-- locale: mr -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
-<!-- canonical-section-sha256: 0f71b9dae9481d91684e584f85bc85407172a8bcd34687192e68436783a78c3c -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
+<!-- canonical-section-sha256: 3ba9593b01fb1007dc6478a5516312b7bc9b8406d62311b9819cfac4e7973b57 -->
 <!-- source-title: 4. Forum Roles and Sequence -->
 <!-- source-anchor: #4-forum-roles-and-sequence -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,12 +25,12 @@
 **प्रत्येक भाग कोण ठरवतो:**
 
 - **प्रमुख:** प्रत्येक प्रमाणन फेरीचे नेतृत्व **अखंडता** मंच करतो.
-  - **अपवाद:** सोळावे प्रकरण मुख्य हितासाठी वेगळे वैध नेतृत्व नेमू शकते.
+  - **अपवाद:** पंधरावे प्रकरण मुख्य हितासाठी वेगळे वैध नेतृत्व नेमू शकते.
   - **नोंद-जागा:** प्रमुख मंच नोंद-जागा धारकाला निर्देश देतो; त्याच कृत्यात तो स्वतः नोंद-जागा धारण करत नाही.
 - **संस्थात्मक मंच मुख्य घटक सांभाळतात:**
   - **आवश्यक पक्ष:** संस्था स्वतःच्या प्रमाणनासाठी नेहमी आवश्यक पक्ष असते.
   - **घटक म्हणजे काय:** घटक म्हणजे प्रमाणनाचा एक भाग. त्यावर **घटक-अधिकार** असलेला मंच त्या भागातील पुरावा आणि अधिकार यांची लागू मानकाशी पडताळणी करतो आणि स्वतःच्या अधिकाराच्या मर्यादेत स्वतःचा निष्कर्ष देतो. प्रमाणन फेरीतील त्या मंचाचा भाग म्हणजे **घटक मूल्यांकन** ([उपप्रकरण 8-D §3.1 मंच देखरेख आणि घटकांच्या भूमिका](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles)).
-  - **संस्थात्मक मंचांकडील बाबी:** संस्थात्मक आदेश, देखरेखीखालील व्याप्ती, संस्थेचा वर्ग, संस्थात्मक कर्तव्यांचे अनुपालन ([उपप्रकरण 9-B §4 संपूर्ण-संस्था प्रमाणन मूल्यांकन](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), बाब 8) आणि संस्थेच्या स्वतःच्या आचरणासाठी अधिकार-तळ घटक यांवर संस्थात्मक मंचांचे घटक-अधिकार असतात ([प्रकरण 17 §3.3 संस्थात्मक मंच](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums), [उपप्रकरण 8-D §3.1.6 संस्थात्मक मंच](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#316-institutional-forums)).
+  - **संस्थात्मक मंचांकडील बाबी:** संस्थात्मक आदेश, देखरेखीखालील व्याप्ती, संस्थेचा वर्ग, संस्थात्मक कर्तव्यांचे अनुपालन ([उपप्रकरण 9-B §4 संपूर्ण-संस्था प्रमाणन मूल्यांकन](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), बाब 8) आणि संस्थेच्या स्वतःच्या आचरणासाठी अधिकार-तळ घटक यांवर संस्थात्मक मंचांचे घटक-अधिकार असतात ([प्रकरण 16 §3.3 संस्थात्मक मंच](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums), [उपप्रकरण 8-D §3.1.6 संस्थात्मक मंच](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#316-institutional-forums)).
 - **इतर घटक:**
   - **पुरावे आणि पर्यावरण:**
     - **तांत्रिक मंच:** पुराव्याचे मानक आणि प्रोत्साहन किंवा एकत्रित निष्कर्षांसाठी आवश्यक मापन पुरवतात.

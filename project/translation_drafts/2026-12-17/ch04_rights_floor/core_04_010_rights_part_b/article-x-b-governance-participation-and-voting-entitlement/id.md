@@ -1,6 +1,6 @@
 <!-- locale: id -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 615df6d405441b9e68f7037efb3bbf2db7fd416dba3bd03c4a3bbb32c9a925b7 -->
+<!-- canonical-section-sha256: a898923932c144356064cf378dbceeab69cc5c371ada4db0c865b1be629d2a62 -->
 <!-- source-title: Article X-B: Governance Participation and Voting Entitlement -->
 <!-- source-anchor: #article-x-b-governance-participation-and-voting-entitlement -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 
 - Landasan hulu: Prinsip: [Bab Dua §7 Kebebasan](core_02.000_values_principles.md#7-freedom-bounded-agency), [Bab Dua §12.1.5 Prosedur Benturan Hak](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test), dan [§20 Penerapan Terpadu](core_02.050_governance_incentive_application.md#20-integrated-application).
 
-- [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 </details>
 
 <details>
@@ -30,9 +30,9 @@
 
 Pasal ini mencakup dua hal: siapa yang berhak memilih dan aturan bahwa suara dalam keputusan terbesar memiliki bobot yang sama.
 
-- **Hak memilih:** Sentien berhak memberikan suara dalam **pemungutan suara pemerintahan** dan dalam **pilihan kolektif yang mengikat** lainnya yang menentukan cara pemberian wewenang. Rinciannya terdapat dalam [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility).
+- **Hak memilih:** Sentien berhak memberikan suara dalam **pemungutan suara pemerintahan** dan dalam **pilihan kolektif yang mengikat** lainnya yang menentukan cara pemberian wewenang. Rinciannya terdapat dalam [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility).
   - **Siapa yang dapat memilih:** siapa pun yang memenuhi kriteria kelayakan yang dipublikasikan dapat memilih. Satu-satunya pengecualian adalah [Penguncian Kedudukan](definitions/standing.md#defa311-standing-lock) yang secara khusus menghalangi pemungutan suara tata kelola dan diterapkan berdasarkan **Pasal XXVIII-F** (*Pelanggaran dan penguncian status*) serta **Pasal XXVIII-G** (*Pemungutan suara dan penguncian khusus*).
-  - Sentien masuk daftar pemilih setelah satu tahun tinggal terus-menerus dalam komunitas. Masa ini sama bagi semua tanpa memandang usia, substrat, atau asal dan tidak menunda hak lain. [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility).
+  - Sentien masuk daftar pemilih setelah satu tahun tinggal terus-menerus dalam komunitas. Masa ini sama bagi semua tanpa memandang usia, substrat, atau asal dan tidak menunda hak lain. [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility).
   - **Berbeda dari suara pemangku kepentingan:** hak pilih ini terpisah dari suara pemangku kepentingan mengenai pengelolaan sistem yang sudah dibentuk, yang diatur dalam [**Pasal X-C**](#article-x-c-stakeholder-role-and-participation-rights) (*Hak atas Peran dan Partisipasi Pemangku Kepentingan*). Penguncian salah satunya tidak mengunci yang lain.
   - **Aturan setempat:** proses pemberian wewenang yang dicatat oleh masing-masing pengadopsi (yakni [mekanisme legitimasi terdokumentasi](definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism)) dan kriteria tambahan yang ditetapkan pemilik yang ditunjuk berlaku bersama hak ini. Aturan tersebut tidak boleh mempersempitnya.
 - **Suara setara untuk pertanyaan terbesar:** Sejumlah keputusan menetapkan landasan—siapa yang memegang wewenang pemerintahan, bagaimana wewenang itu diberikan secara sah, serta cakupan dan ketentuan jangka panjangnya. **Bab Tiga** menyebut keputusan ini [Pilihan Konstitusional Mendasar](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice). Untuk keputusan tersebut berlaku **lantai kesetaraan politik**:

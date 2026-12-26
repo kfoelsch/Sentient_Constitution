@@ -1,6 +1,6 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: 6738cf883371d6e32d325d493bb76158308bcfb077b7f5444a21c8052b05a042 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: 27f81dff128c06538c482f06252acea43b91696dd08adc16957da0ca851c38a2 -->
 <!-- source-title: 3.1.2 Remedy -->
 <!-- source-anchor: #312-remedy -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -26,7 +26,7 @@ Giderim ayrıca şu dört kuralı izler:
 - **Öncelik:** etkilenen taraflar ve pratik onarım, itibar onarımı, kurumsal kolaylık veya olağan idari düzenden önce gelir.
 - **Geçici koruma:** beklemek giderimi boşa çıkaracak, bağımlılık zararını uzatacak, kanıtı yok edecek veya zararı sürdürecek gibiyse hukuka uygun geçici adımlar değerlendirilmeli ve her biri statü kaydında emredilmeli ya da reddedilmelidir.
   - Koruma, muhafaza, emanet hesabı, alıkoyma, erişimi geri sağlama, hizmetleri sürdürme veya karşılaştırılabilir güvence değerlendirilir.
-  - Konu sürerken geçici koruma [On Yedinci Bölüm §4 Geçici koruma](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) kapsamında kalır.
+  - Konu sürerken geçici koruma [On altıncı Bölüm §4 Geçici koruma](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection) kapsamında kalır.
 - **Sonraki yardım iade olarak:** ihlal öncesi yardım giderime sayılmaz. Giderim borçlusu tarafın bulguya dayanak davranıştan sonra (sürüyorsa durmasından sonra) verdiği doğrulanmış yardım, etkilenen varlık ve çıkarların kaybını onardığı, tazmin ettiği, geri yüklediği veya karşıladığı ölçüde iade sayılır.
   - Bütünleştirme kaydı yardımı borçlu olunan giderime sayar ve ne kadarını karşıladığını belirtir.
   - Mahsup kalan giderimi azaltır. İhlal bulgusunu, Onuncu Bölüm dilimini, düzeltme görevlerini veya herhangi bir kilidi değiştirmez.

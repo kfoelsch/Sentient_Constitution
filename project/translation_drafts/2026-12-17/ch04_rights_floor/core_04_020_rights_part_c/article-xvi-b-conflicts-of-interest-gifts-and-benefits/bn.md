@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">অনুসরণ ও উৎস</span></strong></summary>
 
-- [§19.1.2](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) · [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries)
+- [§19.1.2](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) · [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [19-E §3](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries)
 </details>
 
 <br>
@@ -31,4 +31,4 @@
 - সংস্থা বস্তুগত স্বার্থ অনুযায়ী পরবর্তী সেবার নিয়ম প্রকাশ করবে। সংশ্লিষ্ট বিষয়ে ভূমিকা বা সুবিধা অপেক্ষাকাল শেষ বা স্বাধীন আসনের প্রকাশিত ছাড়ের আগে গ্রহণ করা যাবে না।
 - সাধারণত শেষ সম্পৃক্ততার পর পাঁচ বছর। বেশি হতে পারে, কম শুধু কম স্বার্থে প্রকাশিত কারণে। সরকারি প্রধান ভূমিকা ছাড়লে C বা উচ্চতর বেসরকারি প্রতিষ্ঠানে বেতনসহ বা ছাড়া প্রধান ভূমিকায় পাঁচ বছর অপেক্ষা, বিষয় না সামলালেও। দুটো প্রযোজ্য হলে দীর্ঘতর, এই সময় কমানো যাবে না। [2 §17.9](core_02.050_governance_incentive_application.md#179-private-primary-roles)
 
-18 §10.2 অনুযায়ী সভাসদদের বেতনের বাধ্যতামূলক সরকারি বন্ড জনঅর্থে সংঘাত নয়। অন্য সরকারি ঋণধারণে এই অনুচ্ছেদ প্রযোজ্য। [18 §10.2](core_18.000_assemblies.md#102-the-bond-part)
+18 §10.2 অনুযায়ী সভাসদদের বেতনের বাধ্যতামূলক সরকারি বন্ড জনঅর্থে সংঘাত নয়। অন্য সরকারি ঋণধারণে এই অনুচ্ছেদ প্রযোজ্য। [18 §10.2](core_16.000_assemblies.md#102-the-bond-part)

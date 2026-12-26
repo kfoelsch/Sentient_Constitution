@@ -1,6 +1,6 @@
 <!-- locale: id -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 3b0519cbb7041e3d9c563b5a77afa3ddea70216db869aa6ec3284f12d195e367 -->
+<!-- canonical-section-sha256: 0d40b5d3fff64c01e009b2ba718e8443b86ba563a7a798ced31d37bef8ec58e4 -->
 <!-- source-title: Article VIII-D: Large-Scale Creation -->
 <!-- source-anchor: #article-viii-d-large-scale-creation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -43,5 +43,5 @@ Pasal ini menetapkan kapan penciptaan berskala besar memerlukan tinjauan indepen
   - cara memenuhi hak dasar masing-masing, termasuk perawatan, energi, komputasi, perumahan, dan pendidikan sesuai kebutuhan;
   - cara dukungan berlanjut jika pencipta gagal atau mundur sehingga tiada sentien bergantung padanya untuk bertahan atau tetap berjalan;
   - cara nilai dan kemampuan mereka dibentuk dan siapa yang mewakili mereka secara independen.
-- Peninjau: berada di luar [garis kendali material](definitions/governance_architecture.md#defa-s48-material-control-line) pencipta dan ditunjuk oleh forum yang menangani perkara menurut Bab Enam Belas (Standar, Rute, dan Perkara Forum). Putusan dapat digugat di sana.
+- Peninjau: berada di luar [garis kendali material](definitions/governance_architecture.md#defa-s48-material-control-line) pencipta dan ditunjuk oleh forum yang menangani perkara menurut Bab Lima belas (Standar, Rute, dan Perkara Forum). Putusan dapat digugat di sana.
 - Yang boleh dipertimbangkan: hanya hak, dukungan, dan kemandirian sentien yang diciptakan, dan rencana yang memenuhi syarat wajib disetujui. Tinjauan tidak boleh meramalkan, menanyakan, atau menimbang pilihan suara siapa pun maupun membatasi penciptaan demi keseimbangan politik.

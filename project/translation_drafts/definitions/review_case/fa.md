@@ -5,7 +5,7 @@
 <details>
 <summary><strong>ردیابی</strong></summary>
 
-- مرجع: [فصل شانزدهم §5.1 پذیرش پرونده‌ها](../core_16.000_forum.md#51-intakes)؛ همراه با [§5.4 اعتراض به سوابق گواهی](../core_16.000_forum.md#54-contests-of-certification-records)، [§5.5 اعتراض به سوابق جایگاه](../core_16.000_forum.md#55-contests-of-standing-records) و [§5.6 اعتراض به سوابق گذار پذیرش](../core_16.000_forum.md#56-contests-of-adoption-transition-records) خوانده شود.
+- مرجع: [فصل پانزدهم §5.1 پذیرش پرونده‌ها](../core_15.000_forum.md#51-intakes)؛ همراه با [§5.4 اعتراض به سوابق گواهی](../core_15.000_forum.md#54-contests-of-certification-records)، [§5.5 اعتراض به سوابق جایگاه](../core_15.000_forum.md#55-contests-of-standing-records) و [§5.6 اعتراض به سوابق گذار پذیرش](../core_15.000_forum.md#56-contests-of-adoption-transition-records) خوانده شود.
 - همراه با [پرونده مستقیم](forums_and_routing.md#defa23-direct-case)، [سجل پرونده انجمن](forums_and_routing.md#defa25-forum-case-record)، [سجل جایگاه](standing.md#defa312-standing-record)، [سجل گذار پذیرش](adoption_and_transition.md#defc-i3-adoption-transition-record)، [کرسی اعتراض](governance_architecture.md#defa-s31-contest-seat) و [اعتراض‌پذیری](accountability_and_redress.md#defa-s16-contestability) خوانده شود.
 </details>
 

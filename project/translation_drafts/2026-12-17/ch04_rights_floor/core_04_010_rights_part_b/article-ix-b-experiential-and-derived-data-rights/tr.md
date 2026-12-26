@@ -1,6 +1,6 @@
 <!-- locale: tr -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 7f7c20e3d0ef7347849c5a797811d961187430a08048ea6ee704963ee5717fcd -->
+<!-- canonical-section-sha256: d168860d4e8d4a537b5b61ee8adf25f4e628a2ed47763e4dd818d7cba28af713 -->
 <!-- source-title: Article IX-B: Experiential and Derived Data Rights -->
 <!-- source-anchor: #article-ix-b-experiential-and-derived-data-rights -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -58,4 +58,4 @@ Bu tür verilerin her türlü kullanımı, saklanması, dönüştürülmesi ve a
 - **[Veri Türleri](subcore_04.010_data_types.md#subcore-4-a-data-types) / [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Bilgi türleri ve işlenmesi*)** belgesindeki veri sınıflandırma gerekleri;
 - orantılılık (**İkinci Bölüm**, *Anayasal Çatışma Çözüm Süreci* ve kabul edilmiş yönetişim uygulaması);
 - veriler bilgi-küresine girdiğinde **Madde IX-C** (*Doğru Yayın ve Yüksek Etkili Yayın Sınırları*) kapsamındaki yayın doğruluğu, atıf ve bağlamı koruma yükümlülükleri;
-- kabul edilmiş uygulama metni ve [Yirmi Dördüncü Bölüm](core_24.000_incorporation.md) dahil etme kurallarındaki denetlenebilirlik ve hesap verebilirlik kısıtları. 
+- kabul edilmiş uygulama metni ve [Yirmi üçüncü Bölüm](core_22.000_incorporation.md) dahil etme kurallarındaki denetlenebilirlik ve hesap verebilirlik kısıtları. 

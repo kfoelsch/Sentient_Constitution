@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
-<!-- canonical-section-sha256: 2123d15a0fa343832e1f4a3f4ddd205a449fccf44818ed5048145dc6fe626621 -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
+<!-- canonical-section-sha256: fb420f450a67379957eec486b1ab53157a083e696a293195de1369bd4d172cd5 -->
 <!-- source-title: 5. Remediation Readiness Factors -->
 <!-- source-anchor: #5-remediation-readiness-factors -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -37,7 +37,7 @@
     - 原因が機関に遡ると認定されたシステムについて責任を負うこと（[Subcore 9-F §4.5 Cascade from System Certifications](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications)）。
 - **能力:** [Subcore 8-D §4.3.2 Capacity](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity)の要因に加え、審議機関は次を確認する。
   - 行動すべき事務所にその権限があること（**CI-6.205 §3**（*権限連鎖と委任管理*））。
-  - 機関が業務の資金、人員、継承計画を持つこと（**CI-20.205 §1**（*共同人員配置と能力要件*）；**CI-19.210**（*救済制度と機関の救済能力*））。
+  - 機関が業務の資金、人員、継承計画を持つこと（**CI-19.205 §1**（*共同人員配置と能力要件*）；**CI-18.210**（*救済制度と機関の救済能力*））。
   - 独立した検証権限者が実際に与えられたアクセスと時間で是正を検査できること（[Subcore 8-D §4.3.2 Capacity](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity)、*検証可能性*）。誰も検証できない是正は能力とはいえない。
 - **一システム:** 一つだけシステムを運営する機関には、一システム評価で一回の準備確認を行う。[Subcore 9-D §4.4 Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution)が求めるとおり、拒否事由はシステムと機関で別々に示す。
 

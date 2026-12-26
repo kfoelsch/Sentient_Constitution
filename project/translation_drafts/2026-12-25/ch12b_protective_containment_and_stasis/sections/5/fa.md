@@ -1,5 +1,5 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 39d03c3e49583e622b65c3de7cbab8e3177a3470158a464add694c48adfcd592 -->
+<!-- source-file-sha256: c51ef4f86c98bb9060653d3b2460c5b0098ecbeebba4b313fc4340640094a5c0 -->
 <!-- canonical-section-sha256: 2e02381ef688fb58b7b3bc878b9ef8924d0fc724baf97a1dc31ec73efdea6464 -->
 <!-- source-title: 5. Tier 1: Capability-Bounded Air-Gapped Running Custody -->
 <!-- source-anchor: #5-tier-1-capability-bounded-air-gapped-running-custody -->

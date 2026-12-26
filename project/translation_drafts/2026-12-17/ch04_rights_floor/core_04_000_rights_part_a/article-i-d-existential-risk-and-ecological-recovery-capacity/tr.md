@@ -11,7 +11,7 @@
 
 - Yukarı: İlkeler: İkinci Bölüm [§4 Güvenlik](core_02.000_values_principles.md#4-safety-harm-constraint), [§12.1 Temel ödün ilkeleri](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) ve [§18 Sistemik değerlendirme gereği](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement).
 - Birlikte oku: [Güvenlik (Kısıt)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), [Doğruluk (Anayasal kısıt)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint), [Çevresel önkoşullar](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions), [Ekolojik toparlanma kapasitesi](definitions/ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity), [Kuşaklar arası sorumluluk](definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility) ve [Varoluşsal risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk).
-- Aşağı: **On Yedinci Bölüm §5.1** (*Acil durum önlemleri ve sürdürme yükü*) — varoluşsal-risk ya da acil durum çerçevelemesi çağrıldığında bahane-karşıtı ve zaman-sınırlı inceleme disiplini.
+- Aşağı: **On altıncı Bölüm §5.1** (*Acil durum önlemleri ve sürdürme yükü*) — varoluşsal-risk ya da acil durum çerçevelemesi çağrıldığında bahane-karşıtı ve zaman-sınırlı inceleme disiplini.
 
 </details>
 
@@ -51,7 +51,7 @@ Bu Madde varoluşsal risk ve ekolojik toparlanma riski için en yüksek inceleme
   - izleme, zarar geri döndürülemez olmadan yolu kesecek kadar erken saptayabilir ve adı belirtilen aktörün hem yetkisi hem de kesme kapasitesi vardır.
   Yük süreklidir. Yeni maddi kanıtta, genişlemede ve riskle orantılı aralıklarla yeniden karşılanmalıdır. Karşılanmazsa faaliyet uyumsuzdur ve sonuçlar [Uyumsuzluk, İhlal Bulguları ve Hukuki Konum](subcore_03.020_definition_integrity.md#5-non-compliance-findings-violation-findings-and-standing) uyarınca doğar. Her yetki, devam veya genişleme kararı [maddi olarak bağlayıcı işlem](definitions/governance_architecture.md#defa-s33-materially-binding-act) niteliğindedir. [İşlem Kaydı](definitions/governance_architecture.md#defa-s34-materially-binding-act-record), aktörün gösterimini inceleyenin değerlendirmesine bağlamalı ve belirsizliği, varsayımları, kanıt sınırlarını, anlaşmazlığı ve önemli boşlukları açıkça belirtmelidir.
 - Bugünkü yarar sınırı: bugünkü yarar, gelecekteki duyumsayan varlıkların, ekolojik toparlanma için kritik sistemlerin veya yaşamı destekleyen ekolojik koşulların uygarlık ölçeğinde ya da hayati zarara orantısız maruz bırakılmasını haklı çıkarmaz. Herhangi ölçekte doğal ekosistemin [Ekolojik Toparlanma Kapasitesi](definitions/ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity) yetisini geri döndürülemez biçimde kaybetmesine maruz bırakılmasını da haklı çıkarmaz.
-- Belirtilen önlemler: yetki, devam veya genişleme isteyenler [benimseme belgesi](core_22.000_amendment_ratification.md#122-adoption-document) ya da benimseme kapsamındaki uygulama metninde belirli azaltma, tavan koyma veya kesme önlemlerini adlandırmalıdır. [Çevresel Önkoşullar](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) etkeni olarak iklim sistemine zarar da dahildir. Önlemler riskin ölçeğine uymalıdır.
+- Belirtilen önlemler: yetki, devam veya genişleme isteyenler [benimseme belgesi](core_20.000_amendment_ratification.md#122-adoption-document) ya da benimseme kapsamındaki uygulama metninde belirli azaltma, tavan koyma veya kesme önlemlerini adlandırmalıdır. [Çevresel Önkoşullar](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) etkeni olarak iklim sistemine zarar da dahildir. Önlemler riskin ölçeğine uymalıdır.
   - Bu Madde sayısal hedef koymaz.
   - Madde I-B yalnız ayak izi ölçüm kuralıdır ve tek başına azaltım gerektirmez.
   - Güvenilir risk yolu açıkken bu önlemler olmadan sürdürmek uyumsuzdur.
@@ -66,7 +66,7 @@ Bu Madde varoluşsal risk ve ekolojik toparlanma riski için en yüksek inceleme
     - bu payı kaynaklar arasında adil dağıtmalı ve duyumsayan varlıkların hayatta kalma ihtiyaçlarına öncelik vermelidir.
     - tarihli adımlar belirlemeli, toplamı her yıl bildirmeli ve kanıtlar gerektirdiğinde sıkılaştırılmalıdır.
   - Sınırların kullanımı
-    - Sınır zarar vergileri, doğrudan kurallar, izin piyasası veya bunların birleşimiyle uygulanır. İzin piyasası [Çevresel İzin Piyasaları](subcore_18.010_taxation.md#47-environmental-permit-markets) güvencelerini karşılamalıdır.
+    - Sınır zarar vergileri, doğrudan kurallar, izin piyasası veya bunların birleşimiyle uygulanır. İzin piyasası [Çevresel İzin Piyasaları](subcore_17.010_taxation.md#47-environmental-permit-markets) güvencelerini karşılamalıdır.
     - Zarar izni yok. Bir sınır içinde kalmak, Anayasanın veya meclis kurallarının yasakladığı zararı hiçbir zaman yasallaştırmaz.
     - Burada sayı yok. Bu Madde sınırları zorunlu kılar, miktarlar kanıtları izleyebilsin diye miktarlarını belirlemez.
   - Diğer birikimli tehlikeler. Çok sayıda kaynağın katkısıyla Varoluşsal Riske güvenilir bir nedensel yol oluşan başka tehlikelere de aynı kurallar uygulanır.

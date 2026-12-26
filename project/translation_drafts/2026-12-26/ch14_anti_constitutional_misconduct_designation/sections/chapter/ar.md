@@ -1,6 +1,6 @@
 <!-- locale: ar -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 232b7ca4d1afea00067bc09d43ba4806e55cad62726a8f9f992fbdfdb0082717 -->
+<!-- canonical-section-sha256: 584786a719f7dc30eeee5205240485c1031e3cdfb92135ba60834f2095681537 -->
 <!-- source-title: CHAPTER FOURTEEN: ANTI-CONSTITUTIONAL MISCONDUCT DESIGNATION -->
 <!-- source-anchor: #chapter-fourteen-anti-constitutional-misconduct-designation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,10 +15,10 @@
 > - **حدود القياس:** الفصل العاشر وحده يحدد خانة الأثر الرقمية وفق مقياس LEQU النسبي الموحد. **لا** يحل هذا الفصل محل ذلك القياس ولا يغيره.
 > - **قاعدة منع نقل الأحكام:** لا يعيد الفصل الرابع عشر عرض كتالوجات الأنماط في المتن الفرعي 14-A أو أقفال المكانة في الفصل العاشر أو قواعد صلاحية مسار التغيير في الفصول الحادي والعشرين إلى الثالث والعشرين.
 >
-> سوء السلوك المضاد للدستور (ACM) في **الخانة 7 أو 8 أو 9** هو **استحواذ على الركائز الأربع** على نطاق واسع، ويُقرأ مع [غاية الاستمرارية](core_00.000_preamble.md#continuity) في إطار [الهدفان الدستوريان](core_00.000_preamble.md#two-constitutional-aims). وتستمر تفاعلات صلاحية مسار التغيير في [الفصول الحادي والعشرون إلى الثالث والعشرين](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity)، وتبقى قيود العدالة في [الفصل الرابع الجزء F](core_04.050_rights_part_f.md).
+> سوء السلوك المضاد للدستور (ACM) في **الخانة 7 أو 8 أو 9** هو **استحواذ على الركائز الأربع** على نطاق واسع، ويُقرأ مع [غاية الاستمرارية](core_00.000_preamble.md#continuity) في إطار [الهدفان الدستوريان](core_00.000_preamble.md#two-constitutional-aims). وتستمر تفاعلات صلاحية مسار التغيير في [الفصول الحادي والعشرون إلى الثالث والعشرين](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity)، وتبقى قيود العدالة في [الفصل الرابع الجزء F](core_04.050_rights_part_f.md).
 >
 > **المصدر الأعلى:** قياس المكانة في الفصل العاشر؛ وإشارته إلى التوصيف.
-> **المصدر اللاحق:** [المتن الفرعي 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) (*تطبيقات الأنماط*)؛ قفل الثقة ودمج أثر المكانة بعد التوصيف النهائي في الفصل السادس عشر؛ توجيه المنتديات في الفصل السادس عشر؛ وعواقب شرعية الحوكمة في الفصل العشرين.
+> **المصدر اللاحق:** [المتن الفرعي 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) (*تطبيقات الأنماط*)؛ قفل الثقة ودمج أثر المكانة بعد التوصيف النهائي في الفصل الخامس عشر؛ توجيه المنتديات في الفصل الخامس عشر؛ وعواقب شرعية الحوكمة في الفصل التاسع عشر.
 
 </details>
 
@@ -35,9 +35,9 @@
 > - **الفصل الثاني عشر:** يوفر الإنصاف والتصحيح وأقفال الوقاية والتعبير العلني الطوعي عن المساءلة لكل مخالفة متحقق منها ([§3.1 الجبر والتصحيح](core_12.000_violation_consequences.md#31-remedy-and-correction)، [§3.2 الوقاية — القيود العامة على المكانة](core_12.000_violation_consequences.md#32-prevention--general-standing-locks)، [§3.3 التعبير الطوعي عن المساءلة العامة](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression)). وتضيف **المادة 7.1** و**المادة 7.2** (بما في ذلك السجن عند وجوبه) و**المادة 7.3** هنا طبقة ACMD فقط فوق تلك القواعد.
 > - **المتون الفرعية 3-A إلى 3-C:** توفر ضوابط السجل والحفظ وإمكانية التتبع والتحقق للأدلة المستخدمة هنا.
 > - **الفصل الثاني:** يوفر المبادئ المتعلقة بسلطة الطوارئ والضرورة والتركيز والاستحواذ على النظام.
-> - **الفصل السادس عشر:** يوفر توجيه المنتديات والمسار الافتراضي لعائلة النزاهة والنقل وضوابط الاعتماد.
+> - **الفصل الخامس عشر:** يوفر توجيه المنتديات والمسار الافتراضي لعائلة النزاهة والنقل وضوابط الاعتماد.
 > - **الفصل الرابع:** يوفر حد الحقوق والمتطلبات المشتركة في **المادة XXIX-B** (*حدود التقييد*) و**الضبط لحماية الآخرين** وضوابط المراجعة، وضوابط توقيت الإنصاف في **المادة XXX-C** (*حد الحسم في الوقت المناسب ومنع التأخير*) وضمانات المراجعة والنشر في **المادة XXIX-A** (*هدف العدالة ونطاقها*).
-> - **الفصل العشرون:** يوفر عواقب شرعية الحوكمة المرتبطة بتوصيف نهائي من الفصل الرابع عشر.
+> - **الفصل التاسع عشر:** يوفر عواقب شرعية الحوكمة المرتبطة بتوصيف نهائي من الفصل الرابع عشر.
 > - **الفصول الحادي والعشرون إلى الثالث والعشرين:** توفر قواعد صلاحية مسار التغيير والإحالة والإجراءات والحفظ، ولا تصدر التوصيف النهائي للفصل الرابع عشر.
 >
 > **ترتيب القراءة**
@@ -57,8 +57,8 @@
 - المصدر الأعلى: [المتن الفرعي 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) (*السؤال 2، قياس المكانة وخانة محور المخالفة*).
 - الإشارة السابقة: [المتن الفرعي 10-F §4](subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continuity) (S10-F §4) يوجه إلى هنا النتائج المؤهلة في خانات محور المخالفة 7–9 لأغراض ACMD فقط.
 - هذا الملف: الغرض والدور، ACMD النهائي لخانات محور المخالفة 7–9، تسلسل القرار، معايير ACMD، ضمانات الإجراءات الواجبة وحدود الفصول الحادي والعشرين إلى الثالث والعشرين. ويستمر توجيه الأنماط المسماة في [المتن الفرعي 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing).
-- المصدر اللاحق: [المتن الفرعي 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*دمج قفل الثقة وأثر المكانة بعد التوصيف النهائي لسوء السلوك المضاد للدستور*)؛ [الفصل السادس عشر](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*توجيه المنتديات واعتمادها*)؛ [الفصل العشرون](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000) (*عواقب شرعية الحوكمة*).
-- يُقرأ مع: [الفصل الأول §8.2 كيف تتصل السلسلة الكاملة](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2)؛ [الفصول الحادي والعشرون إلى الثالث والعشرين](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (*قد يمس سلوك مسار التغيير المعايير 1–4*، وهي *القصد الخادع المتعمد*، و*التزوير أو الإخفاء عن علم*، و*أثر التراجع الجوهري*، و*السلوك ذو الأهمية السببية*).
+- المصدر اللاحق: [المتن الفرعي 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*دمج قفل الثقة وأثر المكانة بعد التوصيف النهائي لسوء السلوك المضاد للدستور*)؛ [الفصل الخامس عشر](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*توجيه المنتديات واعتمادها*)؛ [الفصل التاسع عشر](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) (*عواقب شرعية الحوكمة*).
+- يُقرأ مع: [الفصل الأول §8.2 كيف تتصل السلسلة الكاملة](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2)؛ [الفصول الحادي والعشرون إلى الثالث والعشرين](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (*قد يمس سلوك مسار التغيير المعايير 1–4*، وهي *القصد الخادع المتعمد*، و*التزوير أو الإخفاء عن علم*، و*أثر التراجع الجوهري*، و*السلوك ذو الأهمية السببية*).
 - أمثلة محلولة (لا تضيف قاعدة): [CJS-14.105 أمثلة تطبيقية](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §5 تجاوز مسار المعالجة والمنتديات التي أُفرغت ركائزها الأربع](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums) و[CJS-14.105 §10 أنماط توجيه السؤال الثالث](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 </details>
 

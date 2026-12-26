@@ -5,7 +5,7 @@
 <details>
 <summary><strong>Трассировка</strong></summary>
 
-- Ответственный: [Глава Шестнадцатая §5.7 Хранение записей дел форума](../core_16.000_forum.md#57-keeping-forum-case-records). Читать с [Подкорпусом 17-D §5](../subcore_17.040_forum_record_retention_custody.md#5-constitutional-library-and-constitutional-archive).
+- Ответственный: [Глава Пятнадцатая §5.7 Хранение записей дел форума](../core_15.000_forum.md#57-keeping-forum-case-records). Читать с [Подкорпусом 16-D §5](../subcore_16.040_forum_record_retention_custody.md#5-constitutional-library-and-constitutional-archive).
 - Читать с [Конституционным архивом](forums_and_routing.md#defa21-constitutional-archive), [Основной записью](forums_and_routing.md#defa24-essential-record), [Записью дела форума](forums_and_routing.md#defa25-forum-case-record) и [Аудируемостью](transparency_and_audit.md#defo11-auditability).
 
 </details>
@@ -16,7 +16,7 @@
 
 - **Что это такое**
   - **Входит в охват**
-    - **Охватывает:** Опубликованное собрание записей [дел форума](forums_and_routing.md#defa25-forum-case-record), решений, обоснованных записей и общих стандартов класса публичного доступа по [Подкорпусу 17-D §3](../subcore_17.040_forum_record_retention_custody.md#3-access-classes). Для каждого материала в [Конституционном архиве](forums_and_routing.md#defa21-constitutional-archive) также хранится отметка о статусе. Библиотекой управляет хранитель, независимый от создавшего записи семейства форумов. Она хранит физическую резервную копию публичных нестандартных записей.
+    - **Охватывает:** Опубликованное собрание записей [дел форума](forums_and_routing.md#defa25-forum-case-record), решений, обоснованных записей и общих стандартов класса публичного доступа по [Подкорпусу 16-D §3](../subcore_16.040_forum_record_retention_custody.md#3-access-classes). Для каждого материала в [Конституционном архиве](forums_and_routing.md#defa21-constitutional-archive) также хранится отметка о статусе. Библиотекой управляет хранитель, независимый от создавшего записи семейства форумов. Она хранит физическую резервную копию публичных нестандартных записей.
     - **Правило:** Публиковать записи дел форума, решения и общие материалы в классе публичного доступа Конституционной библиотеки.
     - **Не является защитой:** Запечатанный материал не становится публичным лишь потому, что относится к делу.
   - **Не входит в охват:** Конституционный архив; материалы, закрытые на законном основании; хранение [Постоянной записи](standing.md#defa312-standing-record) по [Подкорпусу 10-B §7](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority); собственные рабочие системы форума.

@@ -1,5 +1,5 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 91fbdf61b7abce40fe838e9117096d3a56d0be8d10939f610b21fe26e9fafe95 -->
+<!-- source-file-sha256: 5f194132075c7287bbb6b5addb41b374c2fd3487810bb17f0456ce014658c603 -->
 <!-- canonical-section-sha256: 894ecbc4252233150bcddf3cd1a3082403e1fe2500b79a8997e321e182df26d9 -->
 <!-- source-title: SUBCORE 10-A: STANDING RECORD EVENT TYPES, FIELDS, AND CUSTODY GAPS -->
 <!-- source-anchor: #subcore-10-a-standing-record-event-types-fields-and-custody-gaps -->

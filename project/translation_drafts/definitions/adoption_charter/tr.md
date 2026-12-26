@@ -11,7 +11,7 @@
 - Alt kaynaklar:
   - [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (13.000 §3.1) (*kapı bekçisi kontrolü kayıt sorumlusuna sorar; Kabul Şartı bu sorumluyu ve iletişime geçilecek makamı adlandırır*);
   - [Subcore 10-B §7](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7) (*kayıtların gözetimi ve açma yetkisi*); ve
-  - [Chapter Twenty-Two §12.2](../core_22.000_amendment_ratification.md#122-adoption-document) (22.000 §12.2) (*kabul belgesi kabul işlemini kaydeder ve ayrı bir belgedir*).
+  - [Chapter Twenty-One §12.2](../core_20.000_amendment_ratification.md#122-adoption-document) (21.000 §12.2) (*kabul belgesi kabul işlemini kaydeder ve ayrı bir belgedir*).
 - Küme bileşeni: Yok. Bu kayıt Continuity bandında tek başına durur.
 - Şunlarla birlikte okuyun:
   - [Adoption Transition Record](adoption_and_transition.md#defc-i3-adoption-transition-record),
@@ -63,7 +63,7 @@
     - Adoption Charter'ı kabulün, sertifikasyonun veya Adoption Transition'ın tamamlandığının kanıtı olarak sunmak; ya da
     - makam veya rol iletişimi yerine adı belirtilmiş bir sentientin iletişim bilgilerini yayımlamak.
   - **İkincil ihlal:**
-    - Adoption Charter'ın yayımlanmaması, bulunamaması, işlevsiz veya eski olması ya da [Chapter Twenty-Two §12.4 Adoption Transition Record and Adoption Charter](../core_22.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter) kapsamındaki inceleme döneminde doğrulanmaması.
+    - Adoption Charter'ın yayımlanmaması, bulunamaması, işlevsiz veya eski olması ya da [Chapter Twenty-One §12.4 Adoption Transition Record and Adoption Charter](../core_20.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter) kapsamındaki inceleme döneminde doğrulanmaması.
     - Adı belirtilen sorumlu veya irtibatın kontrol-yanıt süresinde yanıt vermemesi.
     - Kayıtların Charter Role Map ile çelişmesi.
     - Tanınan güven düzeyinin yayımlanmış gerekçelerinin olmaması.

@@ -11,7 +11,7 @@
 <summary><strong>İzlek</strong></summary>
 
 - Upstream: Principles: [§7.1 Sınırlama Disiplini](core_02.000_values_principles.md#71-limitation-discipline) and [§12.1.3 Orantılılık](core_02.020_interaction_interpretation.md#1213-proportionality).
-- Read with: [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIX-B** (*Restriction Floors*), and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIX-B** (*Restriction Floors*), and **Chapter Sixteen §5.1** (*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -36,6 +36,6 @@ Hareket, göç veya sığınma sınırları İkinci Bölüm §7.1 uyarınca gere
 
 - **Statü sınır değildir:** XXVIII kapsamındaki statü, yeterlilik engelleri, izinler ve kilitler koşullu yollara uygunluğu düzenler. Doğrulanmış riskte On İkinci Bölüm §4.1 uyarınca belirli ortam, ağ veya varlıklardan ayrılma mümkündür. Kayıt, etki, statü veya ayrılma kilidi tek başına hareketi, göçü, sığınmayı, taşınabilirliği, çıkışı veya vatansız kalmama hakkını sınırlamaz. Ayrılma genel sürgün, sığınma reddi, vatansızlık, hapis ya da sistemsel kilitlenme olamaz ve bireysel adaletin yerini alamaz. Kilit tek başına hapse, gözaltına veya özgürlük kısıtına izin vermez. İkisi On İkinci Bölüm §3.2 ve bu maddenin ayrı koşullarını karşılayarak birlikte yürüyebilir. [Ayrılma sınırları](core_12.000_violation_consequences.md#415-separation-limits) · [Genel statü kilitleri](core_12.000_violation_consequences.md#32-prevention--general-standing-locks)
 
-- **Acil durum:** On Yedinci Bölüm §5.1 süre sınırı, bireysel temel, orantılı inceleme ve geri yükleme gerektirir. Genel sınır güvenliği veya kapasite iddiaları kalıcı kısıtları haklı çıkarmaz. Gereklilik ve orantılılık bağımsız kanıtlanıp kaydedilmelidir.
+- **Acil durum:** On altıncı Bölüm §5.1 süre sınırı, bireysel temel, orantılı inceleme ve geri yükleme gerektirir. Genel sınır güvenliği veya kapasite iddiaları kalıcı kısıtları haklı çıkarmaz. Gereklilik ve orantılılık bağımsız kanıtlanıp kaydedilmelidir.
 
 - **Dolaylı ret yasağı:** Bürokratik, idari ve tahsis mekanizmaları gerçek etkileriyle değerlendirilir. Başvuranları tüketen gecikmeler, duyarlı varlıkların dışlanmaması ilkesine aykırı belge engelleri ve eşdeğer olmayan hizmetlere yönlendirme uygun değildir. [Duyarlı varlıkların dışlanmaması](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)

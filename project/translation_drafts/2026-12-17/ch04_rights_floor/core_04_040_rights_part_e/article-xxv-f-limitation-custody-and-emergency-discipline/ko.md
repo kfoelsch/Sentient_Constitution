@@ -11,7 +11,7 @@
 <summary><strong>추적</strong></summary>
 
 - Upstream: Principles: [§7.1 제한 규율](core_02.000_values_principles.md#71-limitation-discipline) and [§12.1.3 비례성](core_02.020_interaction_interpretation.md#1213-proportionality).
-- Read with: [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIX-B** (*Restriction Floors*), and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIX-B** (*Restriction Floors*), and **Chapter Sixteen §5.1** (*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -36,6 +36,6 @@
 
 - **지위는 국경이 아니다:** XXVIII의 지위, 역량 장벽과 허가, 잠금은 조건부 경로의 자격을 규율한다. 확인된 위험은 제12장 §4.1에 따라 특정 환경, 네트워크, 존재와의 분리를 요구할 수 있다. 지위 기록, 효과, 잠금 또는 분리 잠금만으로 이동, 이주, 피난, 이식성, 이탈 또는 무국적 방지 권리를 제한할 수 없다. 분리는 일반 추방, 피난 거부, 무국적, 감금이나 체계적 고착이 되어서는 안 되며 개별 사법 절차를 대신할 수 없다. 잠금만으로 투옥, 구금 또는 자유 제한을 허용하지 않는다. 제12장 §3.2와 이 조의 각 요건을 충족하면 두 절차는 병행할 수 있다. [분리 한계](core_12.000_violation_consequences.md#415-separation-limits) · [일반 지위 잠금](core_12.000_violation_consequences.md#32-prevention--general-standing-locks)
 
-- **비상 제한:** 제17장 §5.1에 따른 기한, 개별 근거, 비례 심사, 복구가 필요하다. 일반적인 국경 안전이나 수용 능력 주장은 지속적 제한을 정당화하지 않는다. 필요성과 비례성을 독립적으로 입증하고 기록해야 한다.
+- **비상 제한:** 제16장 §5.1에 따른 기한, 개별 근거, 비례 심사, 복구가 필요하다. 일반적인 국경 안전이나 수용 능력 주장은 지속적 제한을 정당화하지 않는다. 필요성과 비례성을 독립적으로 입증하고 기록해야 한다.
 
 - **간접 거부 금지:** 관료적, 행정적, 배분 장치는 실제 효과로 평가한다. 청구인을 지치게 하는 지연, 감각 있는 존재의 비배제 원칙에 어긋나는 자격 배제, 동등하지 않은 서비스로의 배정은 허용되지 않는다. [감각 있는 존재 비배제](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)

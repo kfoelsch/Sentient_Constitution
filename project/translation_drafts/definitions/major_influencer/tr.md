@@ -7,7 +7,7 @@
 - Üst kaynak: Eşikleri belirleyen [Subcore 7-I §7.1 Büyük Etki Sahibi Kimdir](../../../../../../../subcore_07.090_public_disclosure_office.md#71-who-is-a-major-influencer) (S7-I §7.1).
 - Alt kaynaklar:
   - [Subcore 7-I §7.2 Büyük Etki Sahibi Kaydı](../../../../../../../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record) (S7-I §7.2); ve
-  - Büyük etki sahibi kaydını Temel Kayıtlar arasında sayan [Subcore 17-D §4 Saklama Sınıfları ve Fiziksel Yedekleme](../../../../../../../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup).
+  - Büyük etki sahibi kaydını Temel Kayıtlar arasında sayan [Subcore 15-D §4 Saklama Sınıfları ve Fiziksel Yedekleme](../../../../../../../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup).
 - Küme bileşeni: [Yönetişim Mimarisi, Yerinden Yönetim ve Yoğunlaşma](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Şunlarla birlikte okuyun:
   - [İlgili Taraf](../../../../definitions/governance_architecture.md#defa-s46-interested-party),

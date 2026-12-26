@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
-<!-- canonical-section-sha256: 0f71b9dae9481d91684e584f85bc85407172a8bcd34687192e68436783a78c3c -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
+<!-- canonical-section-sha256: 3ba9593b01fb1007dc6478a5516312b7bc9b8406d62311b9819cfac4e7973b57 -->
 <!-- source-title: 4. Forum Roles and Sequence -->
 <!-- source-anchor: #4-forum-roles-and-sequence -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,12 +25,12 @@ Se aplica la secuencia de supervisión de [Subnúcleo 8-D §3.2 Secuencia de sup
 **Quién decide cada parte:**
 
 - **Foro principal:** un foro de **Integridad** encabeza cada ciclo de certificación.
-  - **Excepción:** el capítulo dieciséis puede asignar una dirección lícita diferente para el interés principal.
+  - **Excepción:** el capítulo quince puede asignar una dirección lícita diferente para el interés principal.
   - **Puesto de Registro:** el foro principal dirige a quien ocupe el Puesto de Registro y no ocupa ese puesto en el mismo acto.
 - **Los Foros Institucionales ocupan los componentes centrales:**
   - **Parte necesaria:** la Institución siempre es parte necesaria de su propia certificación.
   - **Qué es un componente:** un componente es una parte de la certificación; el foro que tenga **autoridad sobre ese componente** verifica las pruebas y la autoridad de esa parte conforme a la norma rectora y emite su propia conclusión dentro de esa autoridad. Esa parte del ciclo de certificación es una **evaluación por componente** ([Subnúcleo 8-D §3.1 Supervisión del foro y funciones de los componentes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles)).
-  - **A cargo de los Foros Institucionales:** los Foros Institucionales tienen autoridad sobre los componentes del mandato institucional, alcance supervisado, clase institucional, cumplimiento de deberes institucionales ([Subnúcleo 9-B §4 Evaluación de certificación de toda la institución](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), punto 8) y Piso de Derechos para la conducta propia de la Institución ([Capítulo Diecisiete §3.3 Foros institucionales](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums), [Subnúcleo 8-D §3.1.6 Foros institucionales](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#316-institutional-forums)).
+  - **A cargo de los Foros Institucionales:** los Foros Institucionales tienen autoridad sobre los componentes del mandato institucional, alcance supervisado, clase institucional, cumplimiento de deberes institucionales ([Subnúcleo 9-B §4 Evaluación de certificación de toda la institución](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), punto 8) y Piso de Derechos para la conducta propia de la Institución ([Capítulo Dieciséis §3.3 Foros institucionales](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums), [Subnúcleo 8-D §3.1.6 Foros institucionales](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#316-institutional-forums)).
 - **Otros componentes:**
   - **Pruebas y medioambiente:**
     - **Foros técnicos:** aportan normas probatorias y las mediciones que requieran los hallazgos sobre incentivos o efectos agregados.

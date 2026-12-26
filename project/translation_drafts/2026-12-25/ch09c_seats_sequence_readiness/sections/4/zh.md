@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
-<!-- canonical-section-sha256: 0f71b9dae9481d91684e584f85bc85407172a8bcd34687192e68436783a78c3c -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
+<!-- canonical-section-sha256: 3ba9593b01fb1007dc6478a5516312b7bc9b8406d62311b9819cfac4e7973b57 -->
 <!-- source-title: 4. Forum Roles and Sequence -->
 <!-- source-anchor: #4-forum-roles-and-sequence -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,12 +25,12 @@
 **各部分由谁决定**
 
 - **牵头:** 每轮认证由**诚信**论坛牵头。
-  - **例外:** 第十六章可就主要利益指定其他合法牵头方。
+  - **例外:** 第十五章可就主要利益指定其他合法牵头方。
   - **记录席位:** 牵头论坛指挥记录席位担任者，自身不在同一行为上担任该席位。
 - **机构论坛负责核心组成部分**
   - **必要当事方:** 机构始终是自身认证的必要当事方。
   - **组成部分的含义:** 组成部分是认证的一部分。拥有**组成部分权限**的论坛按治理标准核查该部分的证据和权限，并在权限内作出自己的认定。该论坛负责的部分是**组成部分评估**（[Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles)）。
-  - **机构论坛负责的事项:** 机构论坛对机构使命、受监督范围、机构类别、机构义务遵守情况（[Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation)第8项）以及机构自身行为的权利底线部分拥有权限（[Chapter Seventeen §3.3 Institutional Forums](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums)、[Subcore 8-D §3.1.6 Institutional Forums](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#316-institutional-forums)）。
+  - **机构论坛负责的事项:** 机构论坛对机构使命、受监督范围、机构类别、机构义务遵守情况（[Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation)第8项）以及机构自身行为的权利底线部分拥有权限（[Chapter Sixteen §3.3 Institutional Forums](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums)、[Subcore 8-D §3.1.6 Institutional Forums](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#316-institutional-forums)）。
 - **其他组成部分**
   - **证据与环境**
     - **技术论坛:** 提供证据标准以及激励或综合认定所需的测量。

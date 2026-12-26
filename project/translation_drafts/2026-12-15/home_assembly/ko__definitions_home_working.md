@@ -741,7 +741,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 <details>
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
-- 소관 하한: [제20장 §6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
+- 소관 하한: [제19장 §6.3](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (19.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
 - 함께 읽기:
   - [전문 §3.2 거버넌스 층 규율](../../../../core_00.000_preamble.md#32-governance-layers);
   - [시스템 헌장](../../../../subcore_03.075_band_continuity_3.md#system-charter),
@@ -790,7 +790,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 다음을 대체하지 않는다.
 
 - [기초 헌법 선택](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice);
-- equal-weight authorization rules under **[제20장 §6.1 권리와 적격성](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**; or
+- equal-weight authorization rules under **[제19장 §6.1 권리와 적격성](../../../../core_18.000_governance.md#61-entitlement-and-eligibility)**; or
 - emergency exception controls under [Emergency Pre-Deliberation Action (Binding Collective Choice)](../../../../subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice).
 
 이해관계자 선택에 관한 질문이 하나라도 제기되면 클러스터의 모든 구성원을 함께 읽고 어느 한 구성원만으로 충분하다고 보지 않는다.
@@ -813,7 +813,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [구속력 있는 이해관계자 선택 — 결정 해결 요건](../../../../subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process);
 - [이해관계자 대표성과 가중치 한도 (구속력 있는 선택)](../../../../subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice);
 - [이해관계자 권리 충돌 기록 (구속력 있는 선택)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
-- [제20장 §6.3 구속력 있는 이해관계자 선택의 결정 해결 요건](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
+- [제19장 §6.3 구속력 있는 이해관계자 선택의 결정 해결 요건](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
 
 **우회 방지. 구성 부분은 숙의, 대표, 가중치, 기록, 권리 충돌이다. 다른 부분이 실패한 상태에서 하나만 확인하면 비준수이다. 다음 어느 것도 단독으로는 준수가 아니다**
 
@@ -876,7 +876,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
     - 형식적인 숙의,
     - 도장 찍기식 복수 검토 또는
     - 필요한 이의 제기나 적법한 재개를 막는 것.
-  - 소관 하한: [제20장 §6.3 구속력 있는 이해관계자 선택의 결정 해결 요건](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - 소관 하한: [제19장 §6.3 구속력 있는 이해관계자 선택의 결정 해결 요건](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 ---
 
@@ -891,7 +891,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
       - [의존](../../../../subcore_03.075_band_continuity_3.md#dependency);
       - **standing**; or
       - 유사한 요인.
-      이 한계는 일인 일표 규칙을 **대체하지 않는다** [기초 헌법 선택](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice) 규칙. 참조 [전문 §3.2 거버넌스 층 규율](../../../../core_00.000_preamble.md#32-governance-layers) 적용 규칙을 판단하기 위해 (**[제20장 §6.1 권리와 적격성](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**).
+      이 한계는 일인 일표 규칙을 **대체하지 않는다** [기초 헌법 선택](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice) 규칙. 참조 [전문 §3.2 거버넌스 층 규율](../../../../core_00.000_preamble.md#32-governance-layers) 적용 규칙을 판단하기 위해 (**[제19장 §6.1 권리와 적격성](../../../../core_18.000_governance.md#61-entitlement-and-eligibility)**).
     - **규칙:** 여기에 열거된 요소에 따라 이미 승인된 통치 내 대표와 가중치를 제한한다.
     - **항변이 되지 않는 것:** 이해관계자 가중치는 승인된 영역 밖의 권한을 만들지 않는다.
   - **범위 밖:**
@@ -913,7 +913,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
     - 공개되지 않은 가중치;
     - 통제되지 않은 단일 요인 지배; or
     - 해당 기제 유형에 정기 검토가 필요한데 이의제기나 재검증이 없음.
-  - 소관 하한: [제20장 §6.3 구속력 있는 이해관계자 선택의 결정 해결 요건](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - 소관 하한: [제19장 §6.3 구속력 있는 이해관계자 선택의 결정 해결 요건](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 ---
 
@@ -956,7 +956,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
   - **주요 실패:**
     - 권리 효과가 중요할 때 충돌하는 권리의 해결 방법을 명확히 서면으로 설명하지 않고 구속력 있는 선택을 확정함; or
     - 실제 권리 충돌이 있을 때 필요한 기록 요소가 빠짐.
-  - 소관 하한: [제20장 §6.3 구속력 있는 이해관계자 선택의 결정 해결 요건](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - 소관 하한: [제19장 §6.3 구속력 있는 이해관계자 선택의 결정 해결 요건](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 <!-- ch3-example:end -->
 
 <!-- EN source navigation fallback. -->

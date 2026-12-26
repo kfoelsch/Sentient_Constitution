@@ -1,6 +1,6 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: e75a9751a2c33e992150ee1a234b8946c9f859703b2ff7effe81cf19c18ad5cb -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 6efb80b179dd225c5643a78eab554bafb6448645b646d95d814a9328d9c2f60c -->
 <!-- source-title: 4.2 Flooding the Zone and Contest-Pathway Denial -->
 <!-- source-anchor: #42-flooding-the-zone-and-contest-pathway-denial -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,12 +12,12 @@
 <summary><strong><span style="color: #2563eb;">การติดตาม</span></strong></summary>
 
 - **แหล่งที่มา:**
-  - ต้นทาง: [ข้อ 5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*ชุดเกณฑ์*); [บทที่สิบหก](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*เวทีปริยาย การคัดแยกรับเรื่อง การโอนและรวม การป้องกันใช้ช่องโหว่ และการเยียวยาชั่วคราว การตอบสนองปฏิบัติงานโดยไม่ย้ายการทบทวนการกำหนด*)
+  - ต้นทาง: [ข้อ 5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*ชุดเกณฑ์*); [บทที่สิบห้า](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*เวทีปริยาย การคัดแยกรับเรื่อง การโอนและรวม การป้องกันใช้ช่องโหว่ และการเยียวยาชั่วคราว การตอบสนองปฏิบัติงานโดยไม่ย้ายการทบทวนการกำหนด*)
   - ปลายทาง: [ข้อ 6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*การกำหนดแกนการละเมิดระดับ 7–9*); [§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd) (*อำนาจแต่ผู้เดียวในการออก ACMD ขั้นสุดท้าย*)
 - การส่งต่อและอ่าน
   - การส่งต่อตามหัวข้อ (ต้องอ่านร่วมกัน): [บทที่สิบสอง §4.5 ข้อจำกัดพิเศษ](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*การส่งต่อข้อจำกัดเส้นทางคำถาม 3 สำหรับการท่วมเส้นทางโต้แย้งหรือพื้นที่ข้อมูล เฉพาะข้อจำกัดทั่วไป*)
   - อ่านร่วมกับ [ความสามารถโต้แย้ง](definitions/accountability_and_redress.md#defa-s17-contestability) และ [ความโปร่งใส](definitions/transparency_and_audit.md#defo17-transparency) ใน**บทที่สาม** เมื่อการใช้เส้นทางโต้แย้งและการเผยแพร่มีสาระสำคัญ
-  - การดำเนินงานเวที: [บทที่สิบหก §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) ถึง [ข้อ 6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) สำหรับคัดแยกรับเรื่อง รวม และปฏิบัติแบบตัวแทน
+  - การดำเนินงานเวที: [บทที่สิบห้า §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) ถึง [ข้อ 6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) สำหรับคัดแยกรับเรื่อง รวม และปฏิบัติแบบตัวแทน
 - **รูปแบบแยก:**
   - รูปแบบแยก: [§4.3](#43-info-sphere-zone-flooding) ครอบคลุมการท่วมพื้นที่ข้อมูล
 

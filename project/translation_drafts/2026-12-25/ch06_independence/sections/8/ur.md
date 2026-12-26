@@ -12,7 +12,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">سراغ رسانی</span></strong></summary>
 
-- سابقہ بنیادیں: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [باب 17 §5.1 — ہنگامی اقدامات اور تسلسل کا بوجھ](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [طے شدہ عبوری طرز عمل](core_02.020_interaction_interpretation.md#default-interim-posture).
+- سابقہ بنیادیں: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [باب 16 §5.1 — ہنگامی اقدامات اور تسلسل کا بوجھ](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [طے شدہ عبوری طرز عمل](core_02.020_interaction_interpretation.md#default-interim-posture).
 - مابعد: نامزد نفاذی متن میں واقعے، روک تھام، اجرا، تسلسل اور بعد از واقعہ جائزے کے طریقے۔
 - ساتھ پڑھیں:
   - [بروقت ہونا](definitions/apex_timeliness_leg.md#timeliness-constitutional);

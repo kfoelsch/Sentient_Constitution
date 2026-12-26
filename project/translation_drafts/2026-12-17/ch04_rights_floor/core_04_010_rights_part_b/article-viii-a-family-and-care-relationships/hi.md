@@ -1,6 +1,6 @@
 <!-- locale: hi -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: d536f59dc86dea30ad075224394aaa84e9ee71f344830b57ab2e6783a7a8d82f -->
+<!-- canonical-section-sha256: f2fabdeda1ec1a676d870447fcea57dd18dd4bce97afd0932a02d6a0359ae4d4 -->
 <!-- source-title: Article VIII-A: Family and Care Relationships -->
 <!-- source-anchor: #article-viii-a-family-and-care-relationships -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
 
 - ऊर्ध्व-स्रोत: सिद्धांत: [अध्याय एक §7 स्वतंत्रता](core_02.000_values_principles.md#7-freedom-bounded-agency), [§7.1 सीमाओं का अनुशासन](core_02.000_values_principles.md#71-limitation-discipline), और [§5 सत्य](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint)।
-- आगे का संबंध: **VI-A** (*गरिमा और समान नैतिक दर्जा*); **VIII-B** (*प्रजनन और वंश-स्वायत्तता*); **VIII-E** (*व्युत्पन्न संवेदनशील प्राणी और मूल प्रणाली का संबंध*); **VIII-F** (*विकासशील संवेदनशील प्राणी, सर्वोत्तम हित और क्रमिक क्षमता*); **VIII-G** (*अलग न करना*); **VII-A** (*शरीर का आत्म-स्वामित्व*); **VII-B** (*मन का आत्म-स्वामित्व*); [चौबीसवाँ अध्याय](core_24.000_incorporation.md).
+- आगे का संबंध: **VI-A** (*गरिमा और समान नैतिक दर्जा*); **VIII-B** (*प्रजनन और वंश-स्वायत्तता*); **VIII-E** (*व्युत्पन्न संवेदनशील प्राणी और मूल प्रणाली का संबंध*); **VIII-F** (*विकासशील संवेदनशील प्राणी, सर्वोत्तम हित और क्रमिक क्षमता*); **VIII-G** (*अलग न करना*); **VII-A** (*शरीर का आत्म-स्वामित्व*); **VII-B** (*मन का आत्म-स्वामित्व*); [चौबीसवाँ अध्याय](core_22.000_incorporation.md).
 - साथ पढ़ें: [परिवार, देखभाल, प्रजनन-स्वायत्तता और संस्थापन](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) (विषय-समूह का मुख्य स्थान); व्युत्पन्न संज्ञ प्राणियों और मूल-प्रणाली सीमाओं के लिए **अनुच्छेद VIII-E** (*व्युत्पत्ति, संस्थापन और मूल-प्रणाली संबंध*); विकासशील संज्ञ प्राणियों के व्यवहार के लिए [**Def.P3** *विकासशील संज्ञ प्राणी, सर्वोत्तम-हित मानक और क्रमिक क्षमता*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability); अध्याय पाँच *परिवार और देखभाल के संबंध*; संरक्षित देखभाल-संबंधों से अलगाव के लिए **अनुच्छेद VIII-G** (*अलग न करना*)।
 
 </details>

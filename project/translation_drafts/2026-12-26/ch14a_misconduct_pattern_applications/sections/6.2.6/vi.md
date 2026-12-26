@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 207e553efe3f5cc822236b18346d5cf6bbdf52c2368071dd0f6b07a4f9afda60 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 610fb07049793f54a1e416b8bddde527d6f383905233a83d0fb71d7b6e139c0d -->
 <!-- source-title: 6.2.6 Criteria Routing -->
 <!-- source-anchor: #626-criteria-routing -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -20,6 +20,6 @@ Người đánh giá xem xét các mô thức như sau:
 
 [§6.2 Hành vi Từ chối Thực thi, Đàn áp hoặc Không Truy tố](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) **không**:
 - tạo quy tắc truy tố bắt buộc; hoặc
-- di chuyển hoạt động truy tố, điều tra hay giao diện diễn đàn khỏi Chương Mười Sáu, **CF-16.435** (*Dịch vụ điều tra độc lập và giao diện truy tố*), hoặc việc triển khai đã thông qua.
+- di chuyển hoạt động truy tố, điều tra hay giao diện diễn đàn khỏi Chương Mười lăm, **CF-15.435** (*Dịch vụ điều tra độc lập và giao diện truy tố*), hoặc việc triển khai đã thông qua.
 
 Nó định tuyến việc đánh giá mô thức được nêu vào các tiêu chí ACMD và bảo đảm thủ tục hiện có của tệp này.

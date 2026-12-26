@@ -1,6 +1,6 @@
 <!-- locale: pt -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: 72b4fbc37d409b71ad4c5cc4a1c57c552956668234e6da7e79e49721d304d43f -->
+<!-- canonical-section-sha256: 90c2e32b68ca06d5ed29a207b5d170df4de81da694edd08d798547565adbd1fa -->
 <!-- source-title: Article XV-D: Oath of Office and Stewardship -->
 <!-- source-anchor: #article-xv-d-oath-of-office-and-stewardship -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
-- [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) · [§19](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [XV](#article-xv-non-capture-and-integrity-of-office) · [19 §4](core_19.000_enforcement.md#4-who-carries-out-binding-orders) · [2 §16.7](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests) · [2 §17.9](core_02.050_governance_incentive_application.md#179-private-primary-roles) · [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [XI-D](#article-xi-d-right-of-silence) · [2 §12.1.5](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)
+- [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) · [§19](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [XV](#article-xv-non-capture-and-integrity-of-office) · [19 §4](core_17.000_enforcement.md#4-who-carries-out-binding-orders) · [2 §16.7](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests) · [2 §17.9](core_02.050_governance_incentive_application.md#179-private-primary-roles) · [19-E §3](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [XI-D](#article-xi-d-right-of-silence) · [2 §12.1.5](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)
 </details>
 
 <details>
@@ -36,7 +36,7 @@ Natureza do juramento: as regras valem para cargo e guarda.
 - É promessa de conduta no papel, sem declaração de crença, opinião ou identidade.
 - Pode-se escolher afirmação sem conteúdo religioso ou de crença e palavras próprias para cerimônia adicional.
 - A lealdade é só à Constituição e aos deveres do papel, nunca a pessoa, proprietário, partido, facção ou governo.
-- Não se exige crer na correção da Constituição ou de política, nem se impede crítica, dissenso ou proposta de emenda pelo capítulo 22. [22](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity)
+- Não se exige crer na correção da Constituição ou de política, nem se impede crítica, dissenso ou proposta de emenda pelo capítulo 21. [22](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity)
 - Recusar o juramento é recusar o cargo, sem outra pena.
 - O cumprimento é julgado pela conduta segundo as regras do papel, sem investigar crenças.
 

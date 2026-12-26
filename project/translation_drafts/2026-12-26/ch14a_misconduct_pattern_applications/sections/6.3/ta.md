@@ -1,6 +1,6 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: c3735f6e9c01e31aa3814699c1db32410191bbd703b5e4d8cffbf72891f17d8b -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: ea1258bd9591508b3409c89b64d2fdc392fea7d78d8a995a6dd74bb6f78309fc -->
 <!-- source-title: 6.3 Forum Recusal Failure and Biased Panel Participation -->
 <!-- source-anchor: #63-forum-recusal-failure-and-biased-panel-participation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,8 +15,8 @@
   - [பன்னிரண்டாம் அத்தியாயம் §4.5](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*மன்ற வெளிப்படுத்தல் விடுபடுதலும் விலகல் நடைமுறை விளைவும்*);
   - [உறுப்பு XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*கைப்பற்றல் தடுப்பு அமைப்பு*), பொதுத் தளம்;
   - [உறுப்பு XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*அரசியலமைப்பு மன்ற விலகலும் அமலாக்க வழிநடத்தலும்*), அந்தத் தளத்தைப் பயன்படுத்துகிறது;
-  - **CF-16.410** (*குழு உருவாக்கம், வெளிப்படுத்தல், விலகல் மற்றும் சட்டபூர்வ அமர்வு அமைப்பு*).
-- மன்ற வழிநடத்தல்: [பதினாறாம் அத்தியாயம் §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) (*ஒருமைப்பாட்டின் இயல்புநிலைத் தலைமை*); [பதினாறாம் அத்தியாயம் §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (16.000 §6) (*மன்றங்களுக்கிடையிலான தன்னைத்தானே தீர்ப்பதைத் தடுக்கும் விதி*).
+  - **CF-15.410** (*குழு உருவாக்கம், வெளிப்படுத்தல், விலகல் மற்றும் சட்டபூர்வ அமர்வு அமைப்பு*).
+- மன்ற வழிநடத்தல்: [பதினைந்தாம் அத்தியாயம் §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) (*ஒருமைப்பாட்டின் இயல்புநிலைத் தலைமை*); [பதினைந்தாம் அத்தியாயம் §6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (15.000 §6) (*மன்றங்களுக்கிடையிலான தன்னைத்தானே தீர்ப்பதைத் தடுக்கும் விதி*).
 - இவற்றுடன் படிக்கவும்:
   - [நடைமுறை நியாயம்](definitions/community_and_fairness.md#defp-s31-procedural-fairness),
   - [எதிர்ப்புத் திறன்](definitions/accountability_and_redress.md#defa-s17-contestability),

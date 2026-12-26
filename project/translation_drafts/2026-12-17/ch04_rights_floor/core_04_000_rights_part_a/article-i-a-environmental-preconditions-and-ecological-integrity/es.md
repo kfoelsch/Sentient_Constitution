@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: 65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc -->
-<!-- canonical-section-sha256: 86cea456977b81d439c3d8b328e3e5fc3d1fb8c036b2fafd1c45370a93261155 -->
+<!-- canonical-section-sha256: eb6990d4f4e08a0528b30e75aafb519c65edc60fe06ccd71c192e851966e1b70 -->
 <!-- source-title: Article I-A: Environmental Preconditions and Ecological Integrity -->
 <!-- source-anchor: #article-i-a-environmental-preconditions-and-ecological-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -42,7 +42,7 @@ Este Artículo establece los mínimos ambientales y de vida animal, desde la int
 - **Precondiciones, integridad y sostenibilidad:** las **Precondiciones ambientales**, la **Integridad ecológica** y la **Sostenibilidad** del Capítulo Tres son operativas bajo este Artículo.
   - Los sistemas naturales que sostienen la vida tienen intereses de continuidad e integridad propios. Esos intereses informan la interpretación junto con los intereses de los sencientes (aire, agua, suelo, clima, biodiversidad).
   - El daño material que viola este Artículo — juzgado bajo **Precondiciones ambientales**, **Integridad ecológica** y **Sostenibilidad** — es incumplidor.
-  - El daño que viola requisitos ambientales nombrados en el [instrumento de adopción](core_22.000_amendment_ratification.md#122-adoption-document) de quien adopta o en texto de implementación incorporado dentro del alcance de adopción también es incumplidor.
+  - El daño que viola requisitos ambientales nombrados en el [instrumento de adopción](core_20.000_amendment_ratification.md#122-adoption-document) de quien adopta o en texto de implementación incorporado dentro del alcance de adopción también es incumplidor.
 
 **Seres vivos:**
 

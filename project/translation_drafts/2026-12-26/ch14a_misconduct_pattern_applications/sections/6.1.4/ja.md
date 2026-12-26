@@ -1,5 +1,5 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
 <!-- canonical-section-sha256: e99cc88caec6a91cc16b731d37ad064ca067d46d43900e7a112a6af319583d45 -->
 <!-- source-title: 6.1.4 Correction and Non-Recognition -->
 <!-- source-anchor: #614-correction-and-non-recognition -->

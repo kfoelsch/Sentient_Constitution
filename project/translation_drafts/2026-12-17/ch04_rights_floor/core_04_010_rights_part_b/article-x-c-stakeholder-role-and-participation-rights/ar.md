@@ -1,6 +1,6 @@
 <!-- locale: ar -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 855b9613b6f972c34ef0707fe27387015586b224599c5fe9bada8efdc3d0b25a -->
+<!-- canonical-section-sha256: cd946dd5998dc7346552bf02826cb474261e632790b896e7783f680a31c488ed -->
 <!-- source-title: Article X-C: Stakeholder Role and Participation Rights -->
 <!-- source-anchor: #article-x-c-stakeholder-role-and-participation-rights -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -47,6 +47,6 @@
   - لا يحد قفل التصويت في الحوكمة بموجب **Article X-B** (*المشاركة في الحوكمة واستحقاق التصويت*)، في حد ذاته، من رأي الطرف المعني. ويتطلب تعليق مشاركة الطرف المعني أو تقييدها قفلًا خاصًا بـ**مشاركة الأطراف المعنية** — مثل **قفل الصفة لمشاركة الأطراف المعنية** الوارد في [12 §4.5](core_12.000_violation_consequences.md#45-special-locks) عند استيفاء شروطه.
 - **التدقيق والاعتراض المستقلان:** لا يجوز للأنظمة التي تنطبق عليها حقوق الأطراف المعنية أن تحدد أو تقيد، وحدها، فاعلية الأطراف المعنية أو صفتها أو حقوق مشاركتها. وتظل هذه الحقوق خاضعة للتدقيق والاعتراض المستقلين بموجب نص التنفيذ المعتمد.
 - **الاعتراض على الاستبعاد:** تتبع آليات الاعتراض على الاستبعاد أو خفض وزن الصوت **المحاور التفسيرية** في مستهل هذا الفصل — الاعتراض والانتصاف؛ والتدقيق والتحقق — ونص التنفيذ المعتمد.
-  - تُدرج آليات التنسيق بين المجالات عبر [الفصل الرابع والعشرون](core_24.000_incorporation.md) من دستور الكائنات الواعية، بما فيها.
-    - **CJS-24.110 §3** (نزاهة الثقة بين التطبيقات (نموذج التشغيل المشترك));
+  - تُدرج آليات التنسيق بين المجالات عبر [الفصل الثالث والعشرون](core_22.000_incorporation.md) من دستور الكائنات الواعية، بما فيها.
+    - **CJS-23.110 §3** (نزاهة الثقة بين التطبيقات (نموذج التشغيل المشترك));
     - [CJS-3.105 مكتبة مجموعات التشغيل](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) → [CJS-3.135 العمليات التكاملية عبر المسارات](corpus_joint_structure/cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23).

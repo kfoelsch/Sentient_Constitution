@@ -7,7 +7,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">التتبّع</span></strong></summary>
 
-- المالك المرجعي: [الفصل السابع عشر §5 الحل في الوقت المناسب، ودرجات الأهمية المادية، والانضباط المناهض للتأخير](../../../../../../../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*الحل في الوقت المناسب، ودرجات الأهمية المادية، والانضباط المناهض للتأخير*)؛ وترد الأرقام في [القسم الفرعي 17-B §3 أهداف المراحل والحدود القصوى](../../../../../../../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds).
+- المالك المرجعي: [الفصل السادس عشر §5 الحل في الوقت المناسب، ودرجات الأهمية المادية، والانضباط المناهض للتأخير](../../../../../../../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*الحل في الوقت المناسب، ودرجات الأهمية المادية، والانضباط المناهض للتأخير*)؛ وترد الأرقام في [القسم الفرعي 16-B §3 أهداف المراحل والحدود القصوى](../../../../../../../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds).
 - مكوّن المجموعة: لا يوجد.
 - يُقرأ مع:
   - [الأهمية المادية](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality)،
@@ -27,9 +27,9 @@
     - **ليس دفاعًا:** يُفترض مبدئيًا أن تطابق درجة مسألة الاعتماد تصنيفها.
   - **خارج النطاق:**
     - تصنيف النظام أو المؤسسة نفسه، فله موضعه الخاص؛ أو
-    - الأرقام الخاصة بكل درجة، التي يحددها [القسم الفرعي 17-B §3 أهداف المراحل والحدود القصوى](../../../../../../../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)؛ فهذه تندرج تحت مواضعها الخاصة، لا تحت هذا المدخل.
+    - الأرقام الخاصة بكل درجة، التي يحددها [القسم الفرعي 16-B §3 أهداف المراحل والحدود القصوى](../../../../../../../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)؛ فهذه تندرج تحت مواضعها الخاصة، لا تحت هذا المدخل.
   - **يعتمد على:** [الأهمية المادية](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
-  - تُذكر الدرجات في [الفصل السابع عشر §5 الحل في الوقت المناسب، ودرجات الأهمية المادية، والانضباط المناهض للتأخير](../../../../../../../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)؛ وهذا المدخل يحدد معنى الفصل الثالث فقط.
+  - تُذكر الدرجات في [الفصل السادس عشر §5 الحل في الوقت المناسب، ودرجات الأهمية المادية، والانضباط المناهض للتأخير](../../../../../../../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)؛ وهذا المدخل يحدد معنى الفصل الثالث فقط.
 <a id="materiality-tier-a"></a>
 - **كيفية القياس والتقييم**
   - **المقياس الأساسي:** [عائلة قياس الاستمرارية](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *هل تستطيع الكائنات الحية والأنظمة الصمود — بيئيًا وباعتمادية وعبر الإخفاق؟*

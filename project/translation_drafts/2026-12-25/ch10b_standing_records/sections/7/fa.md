@@ -1,6 +1,6 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 5db5d6afd71815375ea3b1e0aa84709f4d77442a04b82dd11707ed62637ebc76 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: 510c8e147dd75d64fdbf5447182895a0d10263efe0a0dacf13c04936a7b57a07 -->
 <!-- source-title: 7. Record Custody and Opening Authority -->
 <!-- source-anchor: #7-record-custody-and-opening-authority -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -38,10 +38,10 @@
     - [زیربخش 6-A §7 فهرست جایگاه — الگوهای نقش فرایند و مرزهای عملیاتی](subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries) — چهار جایگاه سابقه به عنوان انواع ۱ تا ۴، با قاعدهٔ جایگاه نادرست؛
   - **تحقیق و پشتیبان:**
     - [زیربخش 6-A §9 منع تحقیق از خود](subcore_06.010_constitutional_lanes.md#9-no-self-investigation) و
-    - **CF-16.435 §9** (*سوابق، ارجاع‌ها و مسیرهای پشتیبان*) برای تحویل یافتهٔ تأییدشده؛
-    - [زیربخش 16-A — §6 حدود پیش‌فرض مرجع اصلی](subcore_16.010_forum_intake_default_venue.md#6-lead-default-limits) (S16-A §7) (*پشتیبان ضد خودداوری*)؛
+    - **CF-15.435 §9** (*سوابق، ارجاع‌ها و مسیرهای پشتیبان*) برای تحویل یافتهٔ تأییدشده؛
+    - [زیربخش 15-A — §6 حدود پیش‌فرض مرجع اصلی](subcore_15.010_forum_intake_default_venue.md#6-lead-default-limits) (S15-A §7) (*پشتیبان ضد خودداوری*)؛
   - **مدیریت مسئولانه:**
-    - [CS-20.305 §10 عمل قابل انتساب و بازرسی](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) (*چه کسی مجوز داد؛ گزارش سابقهٔ جایگاه نیست*)؛
+    - [CS-19.305 §10 عمل قابل انتساب و بازرسی](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) (*چه کسی مجوز داد؛ گزارش سابقهٔ جایگاه نیست*)؛
     - [فصل دوم §16.5](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) (2.040 §16.5) (*توقف، امتناع، مستندسازی، ارجاع*).
 - پایین‌دست: [§8](#8-handling-a-standing-record) (*کار متولیان پس از تعیین نگهداری*)؛ [زیربخش 10-D §3 پرسش ۲ تنها سوابق ثبت‌شده طبق این بخش و §8 را می‌سنجد](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it)؛ [زیربخش 10-F یکپارچه‌سازی جایگاه](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*آثار پرسش ۳ به سابقهٔ منتسب بازمی‌گردند*).
 

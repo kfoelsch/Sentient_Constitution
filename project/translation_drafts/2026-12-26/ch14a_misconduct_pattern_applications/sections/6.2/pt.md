@@ -1,6 +1,6 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 904a1dfb5380c1ed3781b9f13c9e10cd985bf34498e935047c55eeed103a402a -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 094bf74be1511face584067c8bd038cc6e4a6d5072d0d6def2b3c7240b95d74c -->
 <!-- source-title: 6.2 Enforcement Refusal, Suppression, or Non-Prosecution Conduct -->
 <!-- source-anchor: #62-enforcement-refusal-suppression-or-non-prosecution-conduct -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,7 +19,7 @@
   - **Padrões relacionados:**
     - [§6.1](#61-reward-protection-or-normalization-of-anti-constitutional-conduct) (*Recompensa, proteção ou normalização de conduta anticonstitucional*);
     - [§8](#8-obstruction-of-accountability-criteria-interaction) (*Obstrução da responsabilização: interação geral de critérios; esta subseção é a via de obstrução pela execução*).
-- Interface de foro e investigação: [Capítulo Dezesseis](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) para encaminhamento à família de Integridade, salvaguarda contra autojulgamento, transferência e certificação; **[CF-16.435](corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md#cf-16435-independent-investigative-service-and-prosecution-interface)** (*Serviço de investigação independente e interface de persecução*).
+- Interface de foro e investigação: [Capítulo Quinze](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) para encaminhamento à família de Integridade, salvaguarda contra autojulgamento, transferência e certificação; **[CF-15.435](corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md#cf-15435-independent-investigative-service-and-prosecution-interface)** (*Serviço de investigação independente e interface de persecução*).
 - Ler com:
   - **Responsabilização e audit:**
     - [Responsabilização](definitions/apex_accountability_leg.md#accountability),

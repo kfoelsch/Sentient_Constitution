@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
 
-- [§19.1.2](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) · [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries)
+- [§19.1.2](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) · [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [19-E §3](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries)
 </details>
 
 <br>
@@ -31,4 +31,4 @@
 - ادارے مادی مفاد کے مطابق بعد از خدمت قواعد شائع کریں۔ زیر غور معاملے سے متعلق کردار یا فائدہ انتظار ختم ہونے یا آزاد شائع شدہ اجازت تک ممنوع ہے۔
 - معمول آخری شرکت سے پانچ سال ہے۔ زیادہ ہو سکتا ہے، کم صرف کم مفاد پر شائع وجوہ سے۔ عوامی بنیادی کردار چھوڑنے پر C یا اعلیٰ نجی ادارے میں بامعاوضہ یا بلا معاوضہ بنیادی کردار پانچ سال ممنوع، چاہے معاملہ نہ سنبھالا ہو۔ طویل مدت لاگو ہے اور دوسری کم نہیں ہو سکتی۔ [2 §17.9](core_02.050_governance_incentive_application.md#179-private-primary-roles)
 
-18 §10.2 کے تحت اسمبلی ارکان کے معاوضے میں لازم عوامی بانڈ عوامی مالیات میں ٹکراؤ نہیں۔ دوسرے سرکاری قرض کے اثاثے اس دفعہ کے تابع ہیں۔ [18 §10.2](core_18.000_assemblies.md#102-the-bond-part)
+18 §10.2 کے تحت اسمبلی ارکان کے معاوضے میں لازم عوامی بانڈ عوامی مالیات میں ٹکراؤ نہیں۔ دوسرے سرکاری قرض کے اثاثے اس دفعہ کے تابع ہیں۔ [18 §10.2](core_16.000_assemblies.md#102-the-bond-part)

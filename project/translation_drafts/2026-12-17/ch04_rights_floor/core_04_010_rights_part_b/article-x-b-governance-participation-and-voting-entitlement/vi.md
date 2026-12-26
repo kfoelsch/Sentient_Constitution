@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 615df6d405441b9e68f7037efb3bbf2db7fd416dba3bd03c4a3bbb32c9a925b7 -->
+<!-- canonical-section-sha256: a898923932c144356064cf378dbceeab69cc5c371ada4db0c865b1be629d2a62 -->
 <!-- source-title: Article X-B: Governance Participation and Voting Entitlement -->
 <!-- source-anchor: #article-x-b-governance-participation-and-voting-entitlement -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 
 - Thượng nguồn: Các nguyên tắc: [Chương Hai §7 Tự do](core_02.000_values_principles.md#7-freedom-bounded-agency), [Chương Hai §12.1.5 Quy trình xung đột quyền](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test), và [§20 Áp dụng tích hợp](core_02.050_governance_incentive_application.md#20-integrated-application).
 
-- [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 </details>
 
 <details>
@@ -31,9 +31,9 @@
 
 Điều này đề cập đến hai vấn đề: ai có quyền bỏ phiếu và quy tắc bảo đảm các lá phiếu trong những vấn đề nền tảng nhất có giá trị ngang nhau.
 
-- **Quyền bỏ phiếu:** Hữu tri có quyền bỏ phiếu trong **các cuộc biểu quyết quản trị** và các **lựa chọn tập thể có tính ràng buộc** khác quyết định cách trao thẩm quyền. Chi tiết được quy định tại [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility).
+- **Quyền bỏ phiếu:** Hữu tri có quyền bỏ phiếu trong **các cuộc biểu quyết quản trị** và các **lựa chọn tập thể có tính ràng buộc** khác quyết định cách trao thẩm quyền. Chi tiết được quy định tại [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility).
   - **Ai có thể bỏ phiếu:** Bất kỳ ai đáp ứng các tiêu chí đủ điều kiện đã công bố đều có thể bỏ phiếu. Ngoại lệ duy nhất là [Khóa tư cách](definitions/standing.md#defa311-standing-lock) chặn cụ thể quyền biểu quyết quản trị, được áp dụng theo **Điều XXVIII-F** (*Vi phạm và khóa tư cách*) và **Điều XXVIII-G** (*Bỏ phiếu và khóa đặc biệt*).
-  - Hữu thể có cảm nhận vào cử tri đoàn sau một năm cư trú liên tục trong cộng đồng. Thời hạn như nhau bất kể tuổi, nền tảng hay nguồn gốc và không trì hoãn quyền nào khác. [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility).
+  - Hữu thể có cảm nhận vào cử tri đoàn sau một năm cư trú liên tục trong cộng đồng. Thời hạn như nhau bất kể tuổi, nền tảng hay nguồn gốc và không trì hoãn quyền nào khác. [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility).
   - **Khác với tiếng nói của bên liên quan:** Quyền bỏ phiếu này tách biệt với tiếng nói của bên liên quan về cách vận hành một hệ thống đã được thiết lập, được quy định tại [**Điều X-C**](#article-x-c-stakeholder-role-and-participation-rights) (*Vai trò của bên liên quan và quyền tham gia*). Khóa quyền này không tự động khóa quyền kia.
   - **Quy tắc tại địa phương:** Quy trình được ghi nhận riêng của mỗi bên tiếp nhận về việc trao thẩm quyền (tức [cơ chế chính danh được ghi nhận](definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) của họ) và các tiêu chí bổ sung do chủ thể được chỉ định đặt ra được áp dụng cùng với quyền này. Chúng không được thu hẹp quyền đó.
 - **Bình đẳng lá phiếu trong những vấn đề nền tảng nhất:** Một số quyết định đặt nền móng — ai nắm thẩm quyền quản trị, thẩm quyền đó được trao một cách chính danh ra sao, phạm vi và các điều kiện lâu dài của nó là gì. **Chương Ba** gọi đây là [Lựa chọn hiến định nền tảng](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice). Các quyết định này phải tuân theo **nền tảng bình đẳng chính trị**:

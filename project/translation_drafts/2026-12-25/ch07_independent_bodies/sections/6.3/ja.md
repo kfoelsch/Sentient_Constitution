@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 9afd6b9242c04da1b47bbc495a89a8182bc279127cc66e6f36f213d09c10ed8d -->
-<!-- canonical-section-sha256: 7220368544a367a3fb7d85066f51511d9185d3effd75543a0925c2ebe80b606d -->
+<!-- canonical-section-sha256: 0f88ed46742ff64c4470c8b143a417e82952a408017989ecdab3ab716c8b3dc4 -->
 <!-- source-title: 6.3 Open Work and Corrections -->
 <!-- source-anchor: #63-open-work-and-corrections -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -9,7 +9,7 @@
 
 *平たく言えば、機関は業務の根拠を公表し、旧版を見えるままにして誤りを公に訂正し、過去の業務の結果を毎年示します。*
 
-他者が独立機関の業務を検査でき、誤りは公開して訂正される（[下位基本法20-A §3.2 公共機関の公開根拠、公開回答、実績](subcore_20.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record) の公共機関最低基準を適用）。
+他者が独立機関の業務を検査でき、誤りは公開して訂正される（[下位基本法19-A §3.2 公共機関の公開根拠、公開回答、実績](subcore_19.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record) の公共機関最低基準を適用）。
 
 - **根拠、回答、実績：**
   - **根拠とともに公表：** 各結果、認定、評価、公開物を、その証拠、データ、方法、仮定、不確実性とともに [§6.1 情報の取扱いとプライバシー](#61-information-handling-and-privacy) に従い公表する。公開できないものには [§6.1 情報の取扱いとプライバシー](#61-information-handling-and-privacy) の *非公開でも検証可能* を適用する。

@@ -4,7 +4,7 @@
 
 **Rastreabilidade**
 - Fundamento dos direitos: [**Artigo XI-D**](../core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Direito ao Silêncio*) e [**Artigo XVIII-D**](../core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Deveres de Fornecer Fatos*).
-- Aplicações posteriores: [Subcore 12-A §3.4 Bloqueio de Legitimidade para Perjúrio](../subcore_12.010_special_locks.md#34-perjury-standing-lock); [CF-16.420](../corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*Vias de Recurso, Revisão Secundária e Esgotamento*).
+- Aplicações posteriores: [Subcore 12-A §3.4 Bloqueio de Legitimidade para Perjúrio](../subcore_12.010_special_locks.md#34-perjury-standing-lock); [CF-15.420](../corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways) (*Vias de Recurso, Revisão Secundária e Esgotamento*).
 - Ler em conjunto com [Devido Processo](accountability_and_redress.md#defa-s17-due-process), [Expressão](agency_consent_expression.md#defp42-expression) e [Conformidade Comercial](collective_choice_and_association.md#defp-s24-commercial-compliance).
 
 *Em termos simples: depoimento ou respostas que um ser senciente é obrigado a fornecer, em vez de escolher fornecer. Diz respeito a fatos, não a crenças, portanto não é fala compulsória. Só pode ser exigido quando permitido pelos Deveres de Fornecer Fatos e com as proteções do Direito ao Silêncio.*

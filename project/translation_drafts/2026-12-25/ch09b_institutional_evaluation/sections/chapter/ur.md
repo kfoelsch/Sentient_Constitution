@@ -1,6 +1,6 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: 7f665ed36c7dac273d11a814461ee7debb2a77c7df98e6e1736f2f6a31491961 -->
-<!-- canonical-section-sha256: 55cf26759e806fffb0a0c0e1b9556225f58975b3c4fdc92d22a941059e11b238 -->
+<!-- source-file-sha256: 6cb8f8dddc6ac7e990564b14b443487af3d736dd69a61c1f05da45344415d567 -->
+<!-- canonical-section-sha256: 2e355ae35b0a2cef042c7656acb9e28f866ae3466769ff6e9940595217b1cec3 -->
 <!-- source-title: SUBCORE 9-B: INSTITUTIONAL ALIGNMENT CERTIFICATION — EVALUATION -->
 <!-- source-anchor: #subcore-9-b-institutional-alignment-certification--evaluation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -52,12 +52,12 @@
 - بعد کے روابط:
   - [§1](#1-purpose-role-and-scope) سے [ذیلی باب 9-F §6](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing);
   - [ذیلی باب 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (10.020);
-  - [باب 16](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000).
+  - [باب 15](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000).
 - ساتھ پڑھیں:
   - [ادارہ جاتی ہم آہنگی کی توثیق](definitions/institutional_certification.md#defc-i21-institutional-alignment-certification) اور
   - [ادارہ جاتی توثیقی ریکارڈ](definitions/institutional_certification.md#defc-i22-institutional-certification-record) (*تیسرے باب کے معانی*);
   - **CI-6.205 §6** (*نظام اور ادارے کے منشور کا مواد، جائزہ اور تشکیل کا نمونہ*);
-  - **CF-16.425** (*دیانت کے تحفظات، قبضہ روکنے کے اعمال، اور خود فیصلہ کرنے کے خلاف معاونت*).
+  - **CF-15.425** (*دیانت کے تحفظات، قبضہ روکنے کے اعمال، اور خود فیصلہ کرنے کے خلاف معاونت*).
 - عملی مثالیں (کوئی قاعدہ شامل نہیں کرتیں): [CS-8.320 §12 ادارہ جاتی توضیحی مثالیں](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-12-illustrative-institution-walkthroughs) (*اس فائل میں تین فرضی اداروں کی مثالیں*).
 
 </details>

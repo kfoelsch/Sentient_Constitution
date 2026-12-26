@@ -1,6 +1,6 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
-<!-- canonical-section-sha256: aa44168f67ce69884668670b38d5c1fef782e2902c24190e149baee2b46b84c1 -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
+<!-- canonical-section-sha256: 0b399b11024a3f53005f93a458fd3481d625da55f480081f3a84cb8db7feed62 -->
 <!-- source-title: 3. Four Seats in an Institutional Certification -->
 <!-- source-anchor: #3-four-seats-in-an-institutional-certification -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,7 +25,7 @@
 - **[مقعد المبادرة](definitions/governance_architecture.md#defa-s32-initiating-seat):** سلطة الحوكمة في المؤسسة.
   - **الدور:** تطلب الاعتماد أو تكون صاحبة الاقتراح التي يتعين عليها تقديم الأدلة.
   - **جولة اعتماد تُفتح بسبب محفز:** يفتحها أمر المنتدى الرئيسي، وتظل سلطة الحوكمة صاحبة الاقتراح.
-- **[مقعد التحقق أو الإذن](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat):** المحفل القائد للنتيجة وكل صاحب سلطة مكون مسؤول عن نتيجته، وفق [الفرع 9-D §3.2 أدوار المنتدى وتسلسله](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) والفصل السادس عشر.
+- **[مقعد التحقق أو الإذن](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat):** المحفل القائد للنتيجة وكل صاحب سلطة مكون مسؤول عن نتيجته، وفق [الفرع 9-D §3.2 أدوار المنتدى وتسلسله](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) والفصل الخامس عشر.
   - **تحديد موضع المقعد:** لا تحدد [خريطة أدوار الميثاق](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) موضع هذا المقعد.
   - **ما لا يجوز للمؤسسة فعله:** اختيار سلطة التحقق الخاصة بها أو تعيينها أو تمويلها عبر قناة تسيطر عليها أو عزلها.
   - **من يجوز له شغله:** لا يجوز لمن يعمل لدى المؤسسة أو تملكه أو يخضع لها شغل هذا المقعد في اعتمادها، ويجب ألا تكون لأي شاغل مصلحة في الأمر الذي تحسمه النتيجة.

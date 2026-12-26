@@ -1,6 +1,6 @@
 <!-- locale: id -->
-<!-- source-file-sha256: 49f645030920b11f2b721a885aff1d23f1fb3adb6e56fcbc25ca1f2389e8038b -->
-<!-- canonical-section-sha256: 3db473e6600765c097db93deb06e23fcb8497587d12ad4c544cc5e9d9edb75c5 -->
+<!-- source-file-sha256: b0e50d974aad8a2dca24f0a82fd224d9bcecdc653fed7e81e84ce673043bfbe8 -->
+<!-- canonical-section-sha256: 2554df40a87f4e8a6eae4e04967353d200da97cecf724766ab9a3638e807e029 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -35,7 +35,7 @@
   - [Bab Tiga Belas](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) memuat dampak status akhir, pemulihan, dan penegakan.
 - Catatan Status yang memenuhi syarat pada sumbu pelanggaran tingkat 7–9 dikirim ke [Bab Empat Belas](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), yang hanya memutuskan penetapan pelanggaran perilaku antikonstitusional (ACMD).
   - Jika perkara menyerupai keluarga serangan dalam [Subkor 14-A §3 Penerapan pola dan penentuan jalur kriteria](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity), berkas ini hanya memutuskan apakah makhluk berkesadaran itu dikecualikan dari jalur bersyarat berdasarkan Catatan Status terverifikasinya. Bab Empat Belas memutuskan ACMD secara terpisah.
-- Forum dalam [Bab Enam Belas](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) mengawasi keputusan ini. Forum yang memverifikasi kesalahan alur atau fakta baru yang material dapat mengesampingkan Catatan Status atau meminta pembaruan, koreksi, atau penggantiannya ([§3.5 Perubahan Hanya melalui Bab Sepuluh](#35-changes-come-only-through-chapter-ten)).
+- Forum dalam [Bab Lima belas](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) mengawasi keputusan ini. Forum yang memverifikasi kesalahan alur atau fakta baru yang material dapat mengesampingkan Catatan Status atau meminta pembaruan, koreksi, atau penggantiannya ([§3.5 Perubahan Hanya melalui Bab Sepuluh](#35-changes-come-only-through-chapter-ten)).
 
 **Cakupan:** Berkas ini bekerja dalam urutan berikut, dan [§4.4 Urutan Pemrosesan](#44-processing-order) menetapkan urutan lengkap:
 

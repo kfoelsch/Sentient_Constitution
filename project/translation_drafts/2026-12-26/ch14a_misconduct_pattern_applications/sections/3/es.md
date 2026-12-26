@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 32ec0ae6e903401b8fd69268fd459ce695da5806ca10d04868d3c57a8246208a -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 9b5b421a7f86cbdf780c3f159c485ced598c44d3ac929f858ef71fde05b4b770 -->
 <!-- source-title: 3. Pattern Applications and Criteria Routing — Participation and Accountability-Pathway Integrity -->
 <!-- source-anchor: #3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -44,7 +44,7 @@ Cada patrón de las secciones siguientes remite la conducta identificada a la se
   - **Evaluar conjuntamente:** Evalúe todos los patrones materialmente implicados en el **registro de incidente unificado** bajo la **sección 5 del Capítulo Catorce**.
   - **Decidir la designación:** Decida la designación bajo la **sección 6 del Capítulo Catorce**.
 - **Salvaguardias y consecuencias:**
-  - **Preservar salvaguardias y límite:** Preserve las salvaguardias de la **sección 7 del Capítulo Catorce** y el límite de la **sección 3.2 del Capítulo Catorce** con los Capítulos Veintiuno a Veintitrés.
+  - **Preservar salvaguardias y límite:** Preserve las salvaguardias de la **sección 7 del Capítulo Catorce** y el límite de la **sección 3.2 del Capítulo Catorce** con los Capítulos Veinte a Veintitrés.
   - **Las consecuencias siguen en el Capítulo Doce:** El único vínculo específico de bloqueo por patrón es el **Bloqueo de Situación para el Servicio en Foros** por falta de recusación obligatoria bajo [§6.3](#63-forum-recusal-failure-and-biased-panel-participation) (*Falta de recusación en foros y participación de panel sesgado*).
 - **Ningún criterio nuevo:**
   - **Ningún criterio nuevo:** Ninguna subsección añade un criterio ACMD al conjunto de la **sección 5 del Capítulo Catorce**. Cada una remite la evaluación de su patrón a ese conjunto.

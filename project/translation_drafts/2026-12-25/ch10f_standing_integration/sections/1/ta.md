@@ -1,6 +1,6 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: 49f645030920b11f2b721a885aff1d23f1fb3adb6e56fcbc25ca1f2389e8038b -->
-<!-- canonical-section-sha256: 3db473e6600765c097db93deb06e23fcb8497587d12ad4c544cc5e9d9edb75c5 -->
+<!-- source-file-sha256: b0e50d974aad8a2dca24f0a82fd224d9bcecdc653fed7e81e84ce673043bfbe8 -->
+<!-- canonical-section-sha256: 2554df40a87f4e8a6eae4e04967353d200da97cecf724766ab9a3638e807e029 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -35,7 +35,7 @@
   - [பதின்மூன்றாம் அத்தியாயம்](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) இறுதி நிலை விளைவு, மீட்டமைப்பு, அமலாக்கத்தைக் கொண்டுள்ளது.
 - தகுதியான 7–9 மீறல் அச்சு நிலைப் பதிவு [பதினான்காம் அத்தியாயம்](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) க்குச் செல்கிறது, அது அரசியலமைப்புக்கு எதிரான தவறுநடத்தைப் பெயரிடலை (ACMD) மட்டுமே தீர்மானிக்கிறது.
   - வழக்கு [துணைப்பிரிவு 14-A §3 வடிவப் பயன்பாடுகளும் அளவுகோல் வழிப்படுத்தலும்](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity) இல் உள்ள தாக்குதல் வகையை ஒத்திருந்தால், உயிரியின் சரிபார்க்கப்பட்ட நிலைப் பதிவின் அடிப்படையில் நிபந்தனை வழியிலிருந்து விலக்க வேண்டுமா என்பதை மட்டுமே இக்கோப்பு தீர்மானிக்கிறது. பதினான்காம் அத்தியாயம் ACMD ஐத் தனியாகத் தீர்மானிக்கிறது.
-- [பதினாறாம் அத்தியாயம்](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) மன்றங்கள் இம்முடிவுகளை மேற்பார்வையிடுகின்றன. செயல்முறைப் பிழை அல்லது முக்கிய புதிய உண்மைகளைச் சரிபார்க்கும் மன்றம் நிலைப் பதிவை ஒதுக்கலாம் அல்லது புதுப்பிக்க, திருத்த, மாற்றக் கோரலாம் ([§3.5 மாற்றங்கள் பத்தாம் அத்தியாயம் வழியாக மட்டுமே](#35-changes-come-only-through-chapter-ten)).
+- [பதினைந்தாம் அத்தியாயம்](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) மன்றங்கள் இம்முடிவுகளை மேற்பார்வையிடுகின்றன. செயல்முறைப் பிழை அல்லது முக்கிய புதிய உண்மைகளைச் சரிபார்க்கும் மன்றம் நிலைப் பதிவை ஒதுக்கலாம் அல்லது புதுப்பிக்க, திருத்த, மாற்றக் கோரலாம் ([§3.5 மாற்றங்கள் பத்தாம் அத்தியாயம் வழியாக மட்டுமே](#35-changes-come-only-through-chapter-ten)).
 
 **வரம்பு:** இக்கோப்பு இவ்வரிசையில் செயல்படுகிறது, [§4.4 செயலாக்க வரிசை](#44-processing-order) முழு வரிசையை அமைக்கிறது:
 

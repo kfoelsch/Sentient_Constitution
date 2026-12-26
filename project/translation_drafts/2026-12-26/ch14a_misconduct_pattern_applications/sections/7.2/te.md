@@ -1,6 +1,6 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 952c3f71fdd22e38754bf2080912d1ee08d558738884fef1c73b6c5d005fa190 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 742706d910cf45821fa771932f88c7e5b1491b7fd5bcdb0c8193476a1c69b556 -->
 <!-- source-title: 7.2 Infrastructure Denial, Destruction, or Dependency Cutoff Conduct -->
 <!-- source-anchor: #72-infrastructure-denial-destruction-or-dependency-cutoff-conduct -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -24,7 +24,7 @@
       - [ఆర్టికల్ XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*విశ్వసనీయత, నమ్మకార్హత ప్రాథమిక స్థాయి*);
       - [ఆర్టికల్ XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*ఆడిట్, పారదర్శకత, స్వతంత్ర ధృవీకరణ*), స్వీకరించిన
     - **సంరక్షణ బాధ్యత:**
-      - **[CS-20.305 — కీలక వ్యవస్థ సంరక్షణ](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)**, **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*వ్యవస్థ జీవచక్రం*), **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*వ్యవస్థ వర్గీకరణ యంత్రాంగం*) మరియు [సబ్‌కోర్ 8-A — వ్యవస్థ వర్గీకరణ](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** లోని మౌలిక సదుపాయాలు, ఆధారాలు, విశ్వసనీయత, వర్గీకరణ నియంత్రణలు గణనీయంగా సంబంధించినప్పుడు.
+      - **[CS-19.305 — కీలక వ్యవస్థ సంరక్షణ](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)**, **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*వ్యవస్థ జీవచక్రం*), **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*వ్యవస్థ వర్గీకరణ యంత్రాంగం*) మరియు [సబ్‌కోర్ 8-A — వ్యవస్థ వర్గీకరణ](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** లోని మౌలిక సదుపాయాలు, ఆధారాలు, విశ్వసనీయత, వర్గీకరణ నియంత్రణలు గణనీయంగా సంబంధించినప్పుడు.
 - **సంబంధిత నమూనాలు, మార్గం:**
   - సంబంధిత నమూనాలు: మౌలిక సదుపాయాల నియంత్రణ స్వాధీనం లేదా ఆధారాల దుర్వినియోగానికి దారితీస్తే [§7.1](#71-concentration-based-subversion-criteria-interaction); చర్య ఆదేశిత, స్వయంచాలక లేదా సాంకేతికంగా అమలైతే [§5.2](#52-unlawful-or-unconstitutional-command-conduct); ఆ చర్యకు జవాబుదారీతనం అణచబడితే [§6.2](#62-enforcement-refusal-suppression-or-non-prosecution-conduct).
   - అంశ మార్గ నిర్ధారణ (తప్పనిసరి కలిపి చదవాలి): [పన్నెండో అధ్యాయం §4.5 ప్రత్యేక లాకులు](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*మౌలిక సదుపాయాల నిరాకరణ లేదా ఆధారం తెంచడానికి ప్రశ్న 3 నియంత్రిత మార్గ లాక్‌ల నిర్ధారణ — సాధారణ లాక్‌లే*).
@@ -227,6 +227,6 @@
 ఈ ఉపవిభాగం కిందివి **చేయదు**.
 - ప్రజోపయోగ సేవల యాజమాన్యానికి సాధారణ నియమం సృష్టించడం;
 - అన్ని మినహాయింపులు లేదా భద్రత నియంత్రణను నిషేధించడం; లేదా
-- మౌలిక సదుపాయాల నిర్వహణను నాలుగో అధ్యాయం, 16వ అధ్యాయం, స్వీకరించిన వ్యవస్థ ప్రోటోకాల్స్ లేదా అమలు చట్టం నుండి మార్చడం.
+- మౌలిక సదుపాయాల నిర్వహణను నాలుగో అధ్యాయం, 15వ అధ్యాయం, స్వీకరించిన వ్యవస్థ ప్రోటోకాల్స్ లేదా అమలు చట్టం నుండి మార్చడం.
 
 ఇది పేర్కొన్న నమూనా మదింపును ఈ ఫైలు ప్రస్తుత ACMD ప్రమాణాలు, తగిన ప్రక్రియ రక్షణలకు పంపుతుంది.

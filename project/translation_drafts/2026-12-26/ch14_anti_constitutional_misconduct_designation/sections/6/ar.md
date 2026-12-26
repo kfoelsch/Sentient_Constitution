@@ -1,6 +1,6 @@
 <!-- locale: ar -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 7af76ce428e6942775609ea5b79aa7de58378d290c5327b787f17dc8b62ff9c2 -->
+<!-- canonical-section-sha256: 58e05ff00735aeba055b8687eac2186ddcce9b786646a131d5e8691e9bc0e79a -->
 <!-- source-title: 6. Violation Axis Slot 7–9 Anti-Constitutional Designation -->
 <!-- source-anchor: #6-violation-axis-slot-79-anti-constitutional-designation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,7 +28,7 @@
   - [§7.1](#71-remedy-and-correction-anti-constitutional) (*الإنصاف والتصحيح المضادان للدستور*)،
   - [§7.2](#72-prevention--anti-constitutional-locks) (*الوقاية — الأقفال المضادة للدستور*)، و
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*التعبير العلني الطوعي عن المساءلة المضاد للدستور*).
-- المنتديات اللاحقة: [الفصل السادس عشر](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) و[§4](core_16.000_forum.md#4-default-venue-and-primary-stakes) يحددان منتدى النزاهة قائداً افتراضياً حيث يكون التوصيف النهائي للفصل الرابع عشر موضع المصلحة الأساسي. يغطي [الفصل السابع عشر §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) اعتماد المنتدى والمراجعة المستقلة لـ ACMD النهائي.
+- المنتديات اللاحقة: [الفصل الخامس عشر](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) و[§4](core_15.000_forum.md#4-default-venue-and-primary-stakes) يحددان منتدى النزاهة قائداً افتراضياً حيث يكون التوصيف النهائي للفصل الرابع عشر موضع المصلحة الأساسي. يغطي [الفصل السادس عشر §4](core_15.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (16.000 §4) اعتماد المنتدى والمراجعة المستقلة لـ ACMD النهائي.
 - يُقرأ مع: [المتن الفرعي 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D)، فمقياسه النسبي الموحد LEQU يوفر خانة الأثر الثابتة بينما توفر هذه المادة التوصيف فقط؛ [§3.2](#32-exclusive-authority-to-issue-a-final-acmd) (*السلطة الحصرية لإصدار ACMD نهائي*).
 </details>
 

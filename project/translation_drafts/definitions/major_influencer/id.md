@@ -8,7 +8,7 @@ Draf terjemahan berbantuan AI, belum ditinjau. Sumber Inggris: `definitions/gove
 - Hulu: [Subcore 7-I §7.1 Siapa yang Menjadi Influencer Utama](../../../../../../../subcore_07.090_public_disclosure_office.md#71-who-is-a-major-influencer) (S7-I §7.1), yang menetapkan ambang batas.
 - Hilir:
   - [Subcore 7-I §7.2 Catatan Influencer Utama](../../../../../../../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record) (S7-I §7.2); dan
-  - [Subcore 17-D §4 Kelas Retensi dan Pencadangan Fisik](../../../../../../../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup), yang mencantumkan catatan influencer utama sebagai Catatan Esensial.
+  - [Subcore 15-D §4 Kelas Retensi dan Pencadangan Fisik](../../../../../../../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup), yang mencantumkan catatan influencer utama sebagai Catatan Esensial.
 - Komponen kelompok: [Arsitektur Tata Kelola, Desentralisasi, dan Konsentrasi](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Baca bersama:
   - [Pihak Berkepentingan](../../../../definitions/governance_architecture.md#defa-s46-interested-party),

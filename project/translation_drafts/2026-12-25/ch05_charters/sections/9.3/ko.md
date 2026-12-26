@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 8e4df3023a6b11572b8bb4f1ebae7a6d9a9b1df8069bb2e1ac745e2f057eb260 -->
+<!-- canonical-section-sha256: 333f7e89fabfcc80651f72faa493c9392e41775dc538bead434284a8b0014268 -->
 <!-- source-title: 9.3 Regular Review -->
 <!-- source-anchor: #93-regular-review -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -8,7 +8,7 @@
 #### 9.3 정기 검토
 
 헌장 당사자는 정기적으로 시스템 헌장이나 기관 헌장을 검토하며 문제가 발생하면 예정일보다 일찍 검토한다.
-- **주기:** [장 17 §5](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence)(*검토 주기*)에 따라 등급별 주기로 한다.
+- **주기:** [장 17 §5](core_15.000_forum_families_escalation_timeliness_support.md#review-cadence)(*검토 주기*)에 따라 등급별 주기로 한다.
 - **조기 검토 사유:**
   - 실제 피해나 개연성 있는 피해가 적용 의무를 바꿀 만큼 큰 중대한 사건 또는 연속 사건([중대성](definitions/materiality_and_scrutiny.md#defo-s16-materiality));
   - 의존성 증가;

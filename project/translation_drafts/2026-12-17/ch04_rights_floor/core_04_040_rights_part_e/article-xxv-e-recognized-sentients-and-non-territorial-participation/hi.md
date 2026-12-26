@@ -1,6 +1,6 @@
 <!-- locale: hi -->
 <!-- source-file-sha256: 9903fc88da961ae819b4f796b650031de4a5e93c86a34eca3aef6463a8ac7b65 -->
-<!-- canonical-section-sha256: 3914ec473361ec753529520e013c66cc8e392e67a69b3926c09666e514dbc666 -->
+<!-- canonical-section-sha256: abf8727b38ca354ec26b75f7d6c8132ef2f6255c78788a2b6cadf3222f6a8b22 -->
 <!-- source-title: Article XXV-E: Recognized Sentients and Non-Territorial Participation -->
 <!-- source-anchor: #article-xxv-e-recognized-sentients-and-non-territorial-participation -->
 
@@ -10,7 +10,7 @@
 <summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
 
 - मूल सिद्धांत: [अध्याय दो §7 स्वतंत्रता](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) और [अध्याय दो §16.4 संरेखित स्व-संगठन](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) (2.040 §16.4)।
-- साथ पढ़ें: शून्य-व्यवस्था निषेध के न्यूनतम आधार के लिए [अनुच्छेद XXV-C](#article-xxv-c-non-statelessness) (*गैर-राज्यहीनता*); प्राथमिक/बैकअप मान्यता और प्रतिबंधित स्थिति के लिए [अनुच्छेद XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) (*मान्यता की जिम्मेदारी, अंतरिम निरंतरता और प्रतिबंधित स्थिति*); मताधिकार नियमों के लिए [अनुच्छेद X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*शासन में भागीदारी और मतदान का अधिकार*) और [उपकोर 20-C मतदान का अधिकार](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement); योगदान-आधारित दर्जे और योग्यता स्वीकृतियों के लिए [अनुच्छेद XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*दर्जा और भागीदारी की स्थिति*); गोपनीयता और पहचान की सुरक्षा के लिए [उपकोर 4-A डेटा प्रकार](subcore_04.010_data_types.md#subcore-4-a-data-types)।
+- साथ पढ़ें: शून्य-व्यवस्था निषेध के न्यूनतम आधार के लिए [अनुच्छेद XXV-C](#article-xxv-c-non-statelessness) (*गैर-राज्यहीनता*); प्राथमिक/बैकअप मान्यता और प्रतिबंधित स्थिति के लिए [अनुच्छेद XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) (*मान्यता की जिम्मेदारी, अंतरिम निरंतरता और प्रतिबंधित स्थिति*); मताधिकार नियमों के लिए [अनुच्छेद X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*शासन में भागीदारी और मतदान का अधिकार*) और [उपकोर 19-C मतदान का अधिकार](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement); योगदान-आधारित दर्जे और योग्यता स्वीकृतियों के लिए [अनुच्छेद XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*दर्जा और भागीदारी की स्थिति*); गोपनीयता और पहचान की सुरक्षा के लिए [उपकोर 4-A डेटा प्रकार](subcore_04.010_data_types.md#subcore-4-a-data-types)।
 </details>
 
 <details>
@@ -37,7 +37,7 @@
   - स्वतंत्र मंचों तथा [निवारण और सुधार](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) तक पहुँच पाए।
 
   भौतिक सीमाओं, किसी बाहरी राज्य की नागरिकता, भौतिक निवास के अभाव या आधार-तंत्र का उपयोग किसी चेतन प्राणी को किसी आभासी या गैर-क्षेत्रीय अंगीकार करने वाले समुदाय में मान्यता माँगने, भाग लेने या योगदान देने से रोकने के लिए नहीं किया जा सकता।
-- **गैर-क्षेत्रीय भागीदारी और स्थानीय क्षेत्रीय मताधिकार:** मान्यता आधारभूत अधिकार-तल दर्जे, योगदान के मार्गों और गैर-क्षेत्रीय सामुदायिक भागीदारी को सुनिश्चित करती है। जहाँ अंगीकार करने वाली व्यवस्था भौतिक क्षेत्र (जैसे भूमि, स्थानीय बुनियादी ढाँचे या भौतिक निवास) का भी शासन करती है, वहाँ वह **अनुच्छेद X-B** (*शासन में भागीदारी और मतदान का अधिकार*) और [उपकोर 20-C मतदान का अधिकार](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) के अधीन केवल स्थानीय क्षेत्रीय मतदान या भौतिक मेजबानी को स्थानीय हित या निवास से जोड़ सकती है, बशर्ते इससे मान्यता-प्राप्त चेतन प्राणी के आधारभूत अधिकार, योगदान-श्रेय या गैर-क्षेत्रीय भागीदारी कम न हों।
+- **गैर-क्षेत्रीय भागीदारी और स्थानीय क्षेत्रीय मताधिकार:** मान्यता आधारभूत अधिकार-तल दर्जे, योगदान के मार्गों और गैर-क्षेत्रीय सामुदायिक भागीदारी को सुनिश्चित करती है। जहाँ अंगीकार करने वाली व्यवस्था भौतिक क्षेत्र (जैसे भूमि, स्थानीय बुनियादी ढाँचे या भौतिक निवास) का भी शासन करती है, वहाँ वह **अनुच्छेद X-B** (*शासन में भागीदारी और मतदान का अधिकार*) और [उपकोर 19-C मतदान का अधिकार](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement) के अधीन केवल स्थानीय क्षेत्रीय मतदान या भौतिक मेजबानी को स्थानीय हित या निवास से जोड़ सकती है, बशर्ते इससे मान्यता-प्राप्त चेतन प्राणी के आधारभूत अधिकार, योगदान-श्रेय या गैर-क्षेत्रीय भागीदारी कम न हों।
 
 **सीमापार सुरक्षा और बहुलता:**
 

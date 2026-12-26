@@ -1,6 +1,6 @@
 <!-- locale: bn -->
 <!-- source-file-sha256: 77b0b809e112e26ceb9f823c89818268b3ef9e450f6a0cca8a246be5fd80e108 -->
-<!-- canonical-section-sha256: 80be00c0aac6114af5715ff942080d0ac9f2f25325850bed0d1f3daf93ef008e -->
+<!-- canonical-section-sha256: 14eb0773cac0437f5896aac285ebd8b97d0aab35cbf6a0963d7b641e99f6a142 -->
 <!-- source-title: SUBCORE 12-A: SPECIAL LOCKS IN DETAIL -->
 <!-- source-anchor: #subcore-12-a-special-locks-in-detail -->
 <!-- translation-status: AI-assisted, unreviewed -->

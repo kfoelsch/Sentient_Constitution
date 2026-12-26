@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Leer con</span></strong></summary>
 
 - [**Article XXX** (*Timely Retrospective Review and Restorative Alignment*)](core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment)
-- [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXIX-B
+- [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXIX-B
 - [**Article XXVIII** (*Standing and Participation Status*)](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)
 - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) · XVII-B
 
@@ -38,7 +38,7 @@
 
 <br>
 
-*En términos sencillos, el Artículo XXIX es el Piso de Derechos de Justicia. Una vez verificada una violación, la respuesta es un proceso justo de violación, corrección y prevención que detiene el daño, lo repara y reduce su recurrencia en proporción a lo que está en juego. Las restricciones graves requieren una necesidad de seguridad demostrada, un plazo y una vía de retorno. Nunca se permite matar como medida de justicia. Las disputas, la escalada, la revisión y la resolución oportuna se rigen por el Artículo XXX. Las medidas de emergencia se rigen por el Capítulo diecisiete §5.1.*
+*En términos sencillos, el Artículo XXIX es el Piso de Derechos de Justicia. Una vez verificada una violación, la respuesta es un proceso justo de violación, corrección y prevención que detiene el daño, lo repara y reduce su recurrencia en proporción a lo que está en juego. Las restricciones graves requieren una necesidad de seguridad demostrada, un plazo y una vía de retorno. Nunca se permite matar como medida de justicia. Las disputas, la escalada, la revisión y la resolución oportuna se rigen por el Artículo XXX. Las medidas de emergencia se rigen por el Capítulo dieciséis §5.1.*
 
 Este Artículo establece los pisos de justicia aplicables tras verificarse una violación.
 

@@ -5,7 +5,7 @@
 <details>
 <summary><strong>ट्रेस</strong></summary>
 
-- स्वामी: [अध्याय सोलह §5.1 दाखिले](../core_16.000_forum.md#51-intakes) (16.000 §5.1); [अध्याय सोलह §4.3 डिफ़ॉल्ट मंच](../core_16.000_forum.md#43-default-venue) (16.000 §4.3) के साथ पढ़ें (*मुख्य दांव के अनुसार मार्ग-निर्धारण*)।
+- स्वामी: [अध्याय पंद्रह §5.1 दाखिले](../core_15.000_forum.md#51-intakes) (15.000 §5.1); [अध्याय पंद्रह §4.3 डिफ़ॉल्ट मंच](../core_15.000_forum.md#43-default-venue) (15.000 §4.3) के साथ पढ़ें (*मुख्य दांव के अनुसार मार्ग-निर्धारण*)।
 - साथ में पढ़ें: [समीक्षा मामला](forums_and_routing.md#defa215-review-case), [मंच मामला अभिलेख](forums_and_routing.md#defa25-forum-case-record), [मुख्य-दांव मार्ग-निर्धारण](forums_and_routing.md#defa214-primary-stakes-routing), [अधिकार-क्षेत्र](forums_and_routing.md#defa212-jurisdiction), और [आरंभकारी सीट](governance_architecture.md#defa-s32-initiating-seat)।
 
 </details>

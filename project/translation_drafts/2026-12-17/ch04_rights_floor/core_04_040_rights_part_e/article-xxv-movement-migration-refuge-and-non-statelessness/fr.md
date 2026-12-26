@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
 - L’article XXIV est le pendant du socle des droits pour les mouvements physiques, juridictionnels et entre régimes.
-- Les procédures opérationnelles relèvent du texte de mise en œuvre adopté au chapitre vingt-quatre. [24](core_24.000_incorporation.md)
+- Les procédures opérationnelles relèvent du texte de mise en œuvre adopté au chapitre vingt-trois. [24](core_22.000_incorporation.md)
 </details>
 
 <details>

@@ -1,6 +1,6 @@
 <!-- locale: bn -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: ea8ece1767e340f73e1c0ef118f255fb8cc84da05336960cc1ea026f4a78c029 -->
+<!-- canonical-section-sha256: d2d112f1113a779d20c101ccbc272e575128ea79484f08f313d16e4df71adedc -->
 <!-- source-title: 7.1 Remedy and Correction (Anti-Constitutional) -->
 <!-- source-anchor: #71-remedy-and-correction-anti-constitutional -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@
   - [§7.2](#72-prevention--anti-constitutional-locks) (*প্রতিরোধ — সংবিধানবিরোধী লক*);
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*সংবিধানবিরোধী অসদাচরণে স্বেচ্ছামূলক প্রকাশ্য জবাবদিহির অভিব্যক্তি*);
   - অবস্থান-প্রভাব ও লক একীকরণের জন্য [উপখণ্ড 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F);
-  - ফোরামে পাঠানো ও সনদের জন্য [ষোড়শ অধ্যায়](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000)।
+  - ফোরামে পাঠানো ও সনদের জন্য [পঞ্চদশ অধ্যায়](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000)।
 - সঙ্গে পড়ুন:
   - [দ্বাদশ অধ্যায় §3.1](core_12.000_violation_consequences.md#31-remedy-and-correction) (12.000 §3.1) (*প্রতিকার ও সংশোধন*);
   - [অনুচ্ছেদ XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*ন্যায়বিচারের লক্ষ্য ও পরিসর*);
@@ -41,7 +41,7 @@
 
 - **সম্পূর্ণ একীভূত ঘটনা:** প্রতিকারের নথি পুরো **একীভূত ঘটনা** ([§5.1 একীভূত ঘটনা](#51-unified-incident)) জুড়ে থাকে, যার মধ্যে সাংবিধানিক আপত্তি, অংশগ্রহণ ও প্রতিকারের পথে ক্ষতিও রয়েছে।
 - **কলুষিত শাসন, নথি ও সিদ্ধান্ত:** ACMD-র আচরণে কলুষিত প্রতিটি শাসনকাজ, ব্যবস্থা, নথি বা সিদ্ধান্ত সংশোধন, পুনর্নির্মাণ, বাতিল বা তদারকিতে রাখা হবে কি না এবং কেন, তা নিষ্পত্তিতে বলতে হবে।
-  - সাংবিধানিক পরিবর্তন নিজে টিকে থাকবে কি না [একবিংশ অধ্যায়](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) ও [দ্বাবিংশ অধ্যায়](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity)-এর অধীনে নির্ধারিত হয়, এখানে নয়।
+  - সাংবিধানিক পরিবর্তন নিজে টিকে থাকবে কি না [বিংশ অধ্যায়](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) ও [একবিংশ অধ্যায়](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity)-এর অধীনে নির্ধারিত হয়, এখানে নয়।
   - এ ধরনের কাঠামোগত সংশোধন **সংবিধানবিরোধী আস্থার লক**-এর ([দ্বাদশ অধ্যায় §4.5.5 সংবিধানবিরোধী আস্থার লক](core_12.000_violation_consequences.md#455-anti-constitutional-trust-lock)) পুনরুদ্ধারের শর্তও।
 - **পরিণতি একীকরণের দায়:** প্রযোজ্য প্রতিটি পরিণতি, কারাদণ্ড, অবস্থান-প্রভাব, নিষেধাজ্ঞা, প্রতিষ্ঠান বিলুপ্তি, বেআইনি সাংবিধানিক পরিবর্তন বাতিল, কাঠামোগত সংশোধন ও ক্ষতিগ্রস্তদের প্রাপ্য, এক পর্যালোচনাযোগ্য প্যাকেজে রাখুন। একসঙ্গে পরীক্ষা করা যায় না এমন পৃথক অবস্থান নথিতে ছড়াবেন না।
-- **সীমা:** এই ধারা ফোরামের কাজ, প্রতিষ্ঠান বিলুপ্তি, প্রতিকার সংস্থার নকশা বা বাস্তবায়নের ছক চতুর্দশ অধ্যায়ে আনে না। সেগুলো [ষোড়শ অধ্যায়](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) এবং অন্তর্ভুক্ত ফোরাম, ব্যবস্থা, প্রতিষ্ঠান ও যৌথ কাঠামোর পাঠে থাকে, চতুর্থ অধ্যায়ের অধিকারের ন্যূনতম সীমার অধীন।
+- **সীমা:** এই ধারা ফোরামের কাজ, প্রতিষ্ঠান বিলুপ্তি, প্রতিকার সংস্থার নকশা বা বাস্তবায়নের ছক চতুর্দশ অধ্যায়ে আনে না। সেগুলো [পঞ্চদশ অধ্যায়](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) এবং অন্তর্ভুক্ত ফোরাম, ব্যবস্থা, প্রতিষ্ঠান ও যৌথ কাঠামোর পাঠে থাকে, চতুর্থ অধ্যায়ের অধিকারের ন্যূনতম সীমার অধীন।

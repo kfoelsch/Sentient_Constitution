@@ -1,6 +1,6 @@
 <!-- locale: fr -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 8e4df3023a6b11572b8bb4f1ebae7a6d9a9b1df8069bb2e1ac745e2f057eb260 -->
+<!-- canonical-section-sha256: 333f7e89fabfcc80651f72faa493c9392e41775dc538bead434284a8b0014268 -->
 <!-- source-title: 9.3 Regular Review -->
 <!-- source-anchor: #93-regular-review -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -8,7 +8,7 @@
 #### 9.3 Révision périodique
 
 La Partie titulaire d’une charte révise sa Charte de système ou sa Charte institutionnelle selon un calendrier et sans attendre si un problème survient :
-- **Fréquence :** selon la cadence fixée par sa classe dans [Chapitre 17 §5](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Cadence d’examen*).
+- **Fréquence :** selon la cadence fixée par sa classe dans [Chapitre 16 §5](core_15.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Cadence d’examen*).
 - **Révision anticipée en cas de :**
   - incident matériel, c’est-à-dire événement, ou série d’événements liés, dont le préjudice réel ou probable est assez important pour modifier les obligations applicables ([Matérialité](definitions/materiality_and_scrutiny.md#defo-s16-materiality)) ;
   - croissance des dépendances ;

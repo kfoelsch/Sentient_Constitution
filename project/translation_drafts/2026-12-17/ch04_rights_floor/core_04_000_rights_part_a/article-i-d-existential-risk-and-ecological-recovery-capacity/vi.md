@@ -11,7 +11,7 @@
 
 - Thượng nguồn: Nguyên tắc: Chương Hai [§4 An toàn](core_02.000_values_principles.md#4-safety-harm-constraint), [§12.1 Nguyên tắc đánh đổi cốt lõi](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), và [§18 Yêu cầu đánh giá hệ thống](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement).
 - Đọc cùng: [An toàn (Ràng buộc)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), [Sự thật (Ràng buộc hiến pháp)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint), [Tiền điều kiện môi trường](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions), [Năng lực phục hồi sinh thái](definitions/ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity), [Trách nhiệm liên thế hệ](definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility), và [Rủi ro tồn vong](definitions/safety_resilience_emergency.md#defc-s63-existential-risk).
-- Hạ nguồn: **Chương Mười bảy §5.1** (*Biện pháp khẩn cấp và gánh tiếp tục*) — kỷ luật chống cớ và rà soát có hạn thời gian nơi khung rủi ro tồn vong hoặc khẩn cấp được viện.
+- Hạ nguồn: **Chương Mười sáu §5.1** (*Biện pháp khẩn cấp và gánh tiếp tục*) — kỷ luật chống cớ và rà soát có hạn thời gian nơi khung rủi ro tồn vong hoặc khẩn cấp được viện.
 
 </details>
 
@@ -51,7 +51,7 @@
   - giám sát phát hiện đường nhân quả đủ sớm để ngắt trước khi thiệt hại không thể đảo ngược, và chủ thể được nêu có cả thẩm quyền lẫn năng lực thực tế để ngắt.
   Gánh nặng liên tục và phải được đáp ứng lại khi có bằng chứng quan trọng mới, khi mở rộng và theo khoảng tương xứng với rủi ro. Nếu không, hoạt động không tuân thủ và hệ quả theo [Kết luận Không Tuân thủ, Vi phạm và Tư cách](subcore_03.020_definition_integrity.md#5-non-compliance-findings-violation-findings-and-standing). Mỗi quyết định cho phép, tiếp tục hay mở rộng là [hành vi ràng buộc đáng kể](definitions/governance_architecture.md#defa-s33-materially-binding-act). [Hồ sơ Hành vi](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) của nó phải nối chứng minh của chủ thể với đánh giá của người xét và công khai bất định, giả định, giới hạn bằng chứng, bất đồng và thiếu sót quan trọng.
 - Giới hạn lợi ích hiện tại: lợi ích hiện tại không biện minh cho việc đặt các thực thể có cảm nhận trong tương lai, hệ thống thiết yếu cho phục hồi sinh thái hoặc điều kiện sinh thái nâng đỡ sự sống vào mức phơi nhiễm bất tương xứng với thiệt hại quy mô văn minh hay thiết yếu cho sinh tồn. Cũng không biện minh cho việc để bất kỳ hệ sinh thái tự nhiên nào, ở mọi quy mô, mất [Năng lực Phục hồi Sinh thái](definitions/ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity) không thể đảo ngược.
-- Biện pháp được nêu: bên xin cho phép, tiếp tục hay mở rộng phải nêu biện pháp giảm, đặt trần hoặc ngắt cụ thể trong [văn bản chấp nhận](core_22.000_amendment_ratification.md#122-adoption-document) hoặc văn bản thực hiện được nhập trong phạm vi chấp nhận, gồm tổn hại hệ khí hậu như yếu tố của [Tiền đề Môi trường](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions). Biện pháp phải tương ứng quy mô rủi ro.
+- Biện pháp được nêu: bên xin cho phép, tiếp tục hay mở rộng phải nêu biện pháp giảm, đặt trần hoặc ngắt cụ thể trong [văn bản chấp nhận](core_20.000_amendment_ratification.md#122-adoption-document) hoặc văn bản thực hiện được nhập trong phạm vi chấp nhận, gồm tổn hại hệ khí hậu như yếu tố của [Tiền đề Môi trường](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions). Biện pháp phải tương ứng quy mô rủi ro.
   - Điều này không đặt mục tiêu bằng số.
   - Điều I-B chỉ là quy tắc đo dấu chân và tự nó không yêu cầu giảm.
   - Tiếp tục mà thiếu các biện pháp này khi đường rủi ro đáng tin còn mở là không tuân thủ.
@@ -66,7 +66,7 @@
     - chia phần đó công bằng giữa các nguồn, ưu tiên nhu cầu sống còn của các thực thể có cảm nhận.
     - đặt các bước có ngày tháng, báo cáo tổng hằng năm và siết chặt khi bằng chứng đòi hỏi.
   - Áp dụng giới hạn
-    - Giới hạn được thực thi bằng thuế thiệt hại, quy tắc trực tiếp, thị trường giấy phép hoặc kết hợp các cách đó. Thị trường giấy phép phải đáp ứng các bảo đảm của [Thị trường Giấy phép Môi trường](subcore_18.010_taxation.md#47-environmental-permit-markets).
+    - Giới hạn được thực thi bằng thuế thiệt hại, quy tắc trực tiếp, thị trường giấy phép hoặc kết hợp các cách đó. Thị trường giấy phép phải đáp ứng các bảo đảm của [Thị trường Giấy phép Môi trường](subcore_17.010_taxation.md#47-environmental-permit-markets).
     - Không cấp phép gây hại. Nằm trong giới hạn không bao giờ hợp pháp hóa tổn hại bị Hiến pháp hoặc quy tắc của hội đồng cấm.
     - Không có con số ở đây. Điều này đòi hỏi có giới hạn mà không ấn định lượng, để lượng có thể theo bằng chứng.
   - Các nguy hiểm tích lũy khác. Các quy tắc tương tự áp dụng cho mọi nguy hiểm khác mà nhiều nguồn đóng góp đến mức tạo con đường nhân quả đáng tin cậy dẫn tới Rủi ro Tồn vong.

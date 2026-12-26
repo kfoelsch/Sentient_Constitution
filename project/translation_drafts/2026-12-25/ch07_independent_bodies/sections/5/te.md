@@ -1,6 +1,6 @@
 <!-- locale: te -->
 <!-- source-file-sha256: 9afd6b9242c04da1b47bbc495a89a8182bc279127cc66e6f36f213d09c10ed8d -->
-<!-- canonical-section-sha256: c1b887f666ddebfd98b18f515cd4bd02e83c8cc7f66961dd9c435b2b969096c2 -->
+<!-- canonical-section-sha256: 8ba4929514e598afa64cb6bd55d9299fa5f01846479b62a07ca105f05a99dc11 -->
 <!-- source-title: 5. Emergency Capacity and Surge -->
 <!-- source-anchor: #5-emergency-capacity-and-surge -->
 <!-- translation-status: AI-assisted, unreviewed -->

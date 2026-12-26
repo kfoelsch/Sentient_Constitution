@@ -12,7 +12,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
-- पूर्वाधार: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [अध्याय 17 §5.1 — आपत्कालीन उपाय आणि सातत्याचा भार](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [डिफॉल्ट अंतरिम भूमिका](core_02.020_interaction_interpretation.md#default-interim-posture).
+- पूर्वाधार: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [अध्याय 16 §5.1 — आपत्कालीन उपाय आणि सातत्याचा भार](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [डिफॉल्ट अंतरिम भूमिका](core_02.020_interaction_interpretation.md#default-interim-posture).
 - पुढील: नियुक्त अंमलबजावणी-मजकुरातील घटना, नियंत्रण, प्रसिद्धी, सातत्य आणि घटना-पश्चात पुनरावलोकन प्रक्रिया.
 - सोबत वाचा:
   - [वेळेचे पालन](definitions/apex_timeliness_leg.md#timeliness-constitutional);

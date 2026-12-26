@@ -11,7 +11,7 @@
 <summary><strong>ความเชื่อมโยง</strong></summary>
 
 - Upstream: Principles: [§7.1](core_02.000_values_principles.md#71-limitation-discipline) and [§12.1.3 ความได้สัดส่วน](core_02.020_interaction_interpretation.md#1213-proportionality).
-- Read with: [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIX-B** (*Restriction Floors*), and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIX-B** (*Restriction Floors*), and **Chapter Sixteen §5.1** (*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -36,6 +36,6 @@
 
 - **สถานะไม่ใช่พรมแดน:** สถานะ อุปสรรคและใบอนุญาตด้านสมรรถนะ และการล็อกตาม XXVIII กำกับคุณสมบัติของเส้นทางที่มีเงื่อนไข ความเสี่ยงที่ยืนยันแล้วอาจให้แยกจากสถานที่ เครือข่าย หรือสิ่งมีความรู้สึกเฉพาะตามบทที่สิบสอง §4.1 บันทึก ผล หรือการล็อกสถานะหรือการแยกเพียงอย่างเดียวไม่จำกัดการเคลื่อนย้าย การย้ายถิ่น ที่ลี้ภัย การโอนย้าย การออก หรือสิทธิไม่ให้ไร้รัฐ การแยกต้องไม่เป็นการเนรเทศทั่วไป ปฏิเสธที่ลี้ภัย ทำให้ไร้รัฐ กักขัง หรือติดล็อกเชิงระบบ และไม่แทนกระบวนการยุติธรรมรายบุคคล การล็อกอย่างเดียวไม่อนุญาตให้จำคุก กัก หรือจำกัดเสรีภาพ ทั้งสองกระบวนการดำเนินพร้อมกันได้หากแต่ละอย่างผ่านเงื่อนไขของบทที่สิบสอง §3.2 และมาตรานี้ [ขีดจำกัดการแยก](core_12.000_violation_consequences.md#415-separation-limits) · [การล็อกสถานะทั่วไป](core_12.000_violation_consequences.md#32-prevention--general-standing-locks)
 
-- **ภาวะฉุกเฉิน:** บทที่สิบเจ็ด §5.1 ต้องการกรอบเวลา ฐานรายบุคคล การทบทวนตามสัดส่วน และการฟื้นฟู การอ้างความมั่นคงชายแดนหรือขีดความสามารถโดยทั่วไปไม่รองรับข้อจำกัดยั่งยืน ต้องพิสูจน์และบันทึกความจำเป็นกับความได้สัดส่วนอย่างอิสระ
+- **ภาวะฉุกเฉิน:** บทที่สิบหก §5.1 ต้องการกรอบเวลา ฐานรายบุคคล การทบทวนตามสัดส่วน และการฟื้นฟู การอ้างความมั่นคงชายแดนหรือขีดความสามารถโดยทั่วไปไม่รองรับข้อจำกัดยั่งยืน ต้องพิสูจน์และบันทึกความจำเป็นกับความได้สัดส่วนอย่างอิสระ
 
 - **ห้ามปฏิเสธทางอ้อม:** ประเมินกลไกธุรการ การบริหาร และการจัดสรรจากผลจริง ความล่าช้าที่ทำให้หมดแรง การกีดกันด้วยใบรับรองที่ขัดหลักไม่กีดกันสิ่งมีความรู้สึก และการส่งไปบริการที่ไม่เท่าเทียมเป็นสิ่งไม่สอดคล้อง [การไม่กีดกันสิ่งมีความรู้สึก](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)

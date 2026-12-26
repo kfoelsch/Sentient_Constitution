@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 7f665ed36c7dac273d11a814461ee7debb2a77c7df98e6e1736f2f6a31491961 -->
-<!-- canonical-section-sha256: 9e52d74f5c0bdb774c8c2e01e480452cbdcf2ea66c62bd2130c15b37e42df621 -->
+<!-- source-file-sha256: 6cb8f8dddc6ac7e990564b14b443487af3d736dd69a61c1f05da45344415d567 -->
+<!-- canonical-section-sha256: af83d288c660a7474779dc3bb479c486a57153ba651896d3248b861de0dd8217 -->
 <!-- source-title: 5. Evaluations Where Implicated -->
 <!-- source-anchor: #5-evaluations-where-implicated -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,7 +19,7 @@
   - **CI-6.210** (*利益相反の健全性、支配防止、腐敗防止*);
   - **CI-4.205** (*透明性、参加、利用可能な異議申立てとサービス経路*);
   - **CI-4.215** (*資源管理とインセンティブの健全性*);
-  - **CI-19.210** (*救済制度と機関の救済能力*).
+  - **CI-18.210** (*救済制度と機関の救済能力*).
 
 </details>
 
@@ -29,7 +29,7 @@
 - [Transparency, Participation, and Accessible Challenge and Service Pathways](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways)
 - [Resource Stewardship and Incentive Integrity](corpus_institutions/ci_04.215_resource_stewardship_incentive_integrity.md#ci-4215-resource-stewardship-and-incentive-integrity)
 - [Conflict Integrity, Anti-Capture, and Anti-Corruption](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)
-- [Remedy Systems and Institutional Redress Capacity](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity)
+- [Remedy Systems and Institutional Redress Capacity](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity)
 
 </details>
 <br>

@@ -10,7 +10,7 @@
 
 - En amont : famille de mesure des délais (*Résolution dans les délais et discipline anti-retard comme mesure constitutionnelle*) ; [chapitre un §8.2 Comment s’articule la chaîne complète](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2) (*statut, intégration et coordination des forums*).
 - Principes : chapitre deux [§9.2 Efficacité constitutionnelle](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency), [chapitre deux §12.3 Réduction des charges évitables](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3) et [chapitre deux §12.1.5 Procédure de conflit de droits](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
-- En aval : [chapitre dix-sept §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5)(*niveaux d’importance, jalons du processus et discipline anti-retard*) ; [chapitre dix-sept §5.1 Mesures d’urgence et charge de continuation](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)(*mêmes limites extérieures que les délais par défaut de rétablissement et de contestation après le confinement d’urgence*).
+- En aval : [chapitre seize §5](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5)(*niveaux d’importance, jalons du processus et discipline anti-retard*) ; [chapitre seize §5.1 Mesures d’urgence et charge de continuation](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (16.000 §5.1)(*mêmes limites extérieures que les délais par défaut de rétablissement et de contestation après le confinement d’urgence*).
 - Accès du responsable (sans effet opératoire) : carte de l’étape suivante : [Retard](implementation/STEWARD_ENTRY_DOORS.md#delay).
 </details>
 
@@ -26,7 +26,7 @@
 
 </details>
 
-<strong><span style="color: #2563eb;">Mise en œuvre :</span></strong> [Registre des indicateurs et taxonomie des rapports](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-5-metric-registry-and-reporting-taxonomy).
+<strong><span style="color: #2563eb;">Mise en œuvre :</span></strong> [Registre des indicateurs et taxonomie des rapports](corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-5-metric-registry-and-reporting-taxonomy).
 
 *En termes simples : la résolution des problèmes constitutionnels est un système de coordination et de restauration — rapide, efficace et juste — et non un entrepôt où les préjudices s’accumulent pendant des années. Les différends importants doivent avancer selon des délais bornés, de la réception à la vérification, la mesure du statut, l’intégration et le recours. La rapidité ne justifie ni l’absence de vérification des faits, ni la sanction de la mauvaise partie, ni une réparation inadaptée au préjudice, ni la suppression du recours et de l’appel.*
 
@@ -41,7 +41,7 @@ Le présent article fixe le seuil anti-retard applicable à la résolution des p
     - sanctionner la mauvaise partie ;
     - proposer une solution inadaptée au préjudice ; ou
     - supprimer le droit de contester et d’interjeter appel.
-- **Supervision des forums et du processus :** pour les différends acheminés par les **chapitres quatorze à vingt et un**, les éléments suivants sont régis par le [chapitre dix-sept §5 Résolution dans les délais, niveaux d’importance et discipline anti-retard](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), sous réserve du seuil de rapidité, d’efficacité et d’équité fixé par le présent article :
+- **Supervision des forums et du processus :** pour les différends acheminés par les **chapitres quatorze à vingt et un**, les éléments suivants sont régis par le [chapitre seize §5 Résolution dans les délais, niveaux d’importance et discipline anti-retard](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), sous réserve du seuil de rapidité, d’efficacité et d’équité fixé par le présent article :
   - classification par niveau d’importance ;
   - jalons des étapes du processus ;
   - limites extérieures de la résolution intégrée ;
@@ -49,7 +49,7 @@ Le présent article fixe le seuil anti-retard applicable à la résolution des p
   - discipline anti-retard.
 
   Exemples d’application par domaine : [chapitres quatorze à vingt et un](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes).
-- **Rétablissement de l’avis et du droit de contester après une urgence :** si une urgence suspend l’avis habituel ou le droit de contester, les deux doivent être rétablis dans les mêmes délais de niveau fixés au titre du [**chapitre dix-sept §5.1 Mesures d’urgence et charge de continuation**](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden). Le maintien d’une restriction au-delà de ces délais exige la preuve écrite de nécessité prévue par cette section. Le présent article ne crée jamais un délai d’urgence plus lent.
+- **Rétablissement de l’avis et du droit de contester après une urgence :** si une urgence suspend l’avis habituel ou le droit de contester, les deux doivent être rétablis dans les mêmes délais de niveau fixés au titre du [**chapitre seize §5.1 Mesures d’urgence et charge de continuation**](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden). Le maintien d’une restriction au-delà de ces délais exige la preuve écrite de nécessité prévue par cette section. Le présent article ne crée jamais un délai d’urgence plus lent.
 
 ---
 

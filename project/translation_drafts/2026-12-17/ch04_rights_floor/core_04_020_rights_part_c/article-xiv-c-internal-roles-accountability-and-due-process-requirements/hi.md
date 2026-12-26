@@ -1,6 +1,6 @@
 <!-- locale: hi -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: dab9f42128b780349b089b58fd2394234ccbdf9cd0161b6c833f5cc2c2eda4d3 -->
+<!-- canonical-section-sha256: 5730331cd9d0280774eab0d6c1d5a80594998250b588adf566eefcc94340bda8 -->
 <!-- source-title: Article XIV-C: Internal Roles, Accountability, and Due-Process Requirements -->
 <!-- source-anchor: #article-xiv-c-internal-roles-accountability-and-due-process-requirements -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -27,8 +27,8 @@
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
 - [पारदर्शिता, भागीदारी और सुगम चुनौती तथा सेवा मार्ग](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways)
-- [Procedure Integrity, Contestability, and Secondary Review](corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md#ci-16205-procedure-integrity-contestability-and-secondary-review)
-- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal)
+- [Procedure Integrity, Contestability, and Secondary Review](corpus_institutions/ci_15.205_procedure_integrity_contestability_secondary_review.md#ci-15205-procedure-integrity-contestability-and-secondary-review)
+- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal)
 
 </details>
 <br>
@@ -48,6 +48,6 @@
   - अपनी बात रखने का सार्थक अवसर;
   - हानि के जोखिम के अनुपात में निर्णय का समय;
   - जहाँ निर्णय-निर्धारण लागू हो, वहाँ निष्पक्ष निर्णय-संरचनाएँ;
-  - आपत्ति या द्वितीयक समीक्षा, विवाद क्रम के साथ पढ़ें · [विवाद अनुक्रमण](core_16.000_forum.md#dispute-sequencing) (16 §4 · डिफ़ॉल्ट स्थान और प्राथमिक हित).
+  - आपत्ति या द्वितीयक समीक्षा, विवाद क्रम के साथ पढ़ें · [विवाद अनुक्रमण](core_15.000_forum.md#dispute-sequencing) (16 §4 · डिफ़ॉल्ट स्थान और प्राथमिक हित).
 
   परिणाम घोषित कारणों और 3-A से 3-C के तहत समीक्षा के लिए पर्याप्त साक्ष्य तक पता लगाने योग्य रहने चाहिए।

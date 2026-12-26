@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: adca0d876c2ce84575a9e411b08130553e00aeecc761c97186b3814d6b0edb56 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: e8d2ee7292fc4cea95382a56ec08ee98e9460c166f3513efa126ce7c8ff28d4f -->
 <!-- source-title: 4.5.9 Risk Authority Standing Lock -->
 <!-- source-anchor: #459-risk-authority-standing-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,7 +25,7 @@ Los términos completos figuran en [Subnúcleo 12-A — §3.9 Bloqueo de posici�
 
 **Duración y lo que nunca alcanza:**
 
-- **Duración:** proporcional al riesgo mal gestionado, fijada por la clase de lo que lo portó (cinco veces un intervalo de certificación de [Capítulo Diecisiete §5 Resolución oportuna, tramos de materialidad y disciplina contra demoras](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) en orden inverso de clase, por lo que el riesgo Clase A toma cinco intervalos Clase P, el más largo), hasta el doble por gravedad, alcance y duración, al menos el plazo de Clase C para Daño Irreversible y el doble si el fallo siguió tras aviso.
+- **Duración:** proporcional al riesgo mal gestionado, fijada por la clase de lo que lo portó (cinco veces un intervalo de certificación de [Capítulo Dieciséis §5 Resolución oportuna, tramos de materialidad y disciplina contra demoras](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) en orden inverso de clase, por lo que el riesgo Clase A toma cinco intervalos Clase P, el más largo), hasta el doble por gravedad, alcance y duración, al menos el plazo de Clase C para Daño Irreversible y el doble si el fallo siguió tras aviso.
 - **Alivio temprano:** transcurrida la mitad del plazo base, un puesto cerrado puede reabrirse por etapas tras hallazgo independiente, nunca si el fallo continuó tras aviso.
 - **Cómo se levanta:** tras el plazo, por etapas y por campo, cuando se abre reparación, se corrige la causa, se verifica gestión adecuada del riesgo a escala reducida y un hallazgo independiente muestra reducción material del riesgo; nunca solo por tiempo.
 - **Nunca por:** error honesto, capacidad denegada, riesgo divulgado y consentido gestionado con cuidado, temperamento o creencia, ejecutar una elección sin poder negarse o señalar el riesgo.

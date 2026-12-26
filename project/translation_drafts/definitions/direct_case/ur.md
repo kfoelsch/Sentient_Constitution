@@ -5,7 +5,7 @@
 <details>
 <summary><strong>سراغ</strong></summary>
 
-- مالک: [باب سولہ §5.1 درخواستوں کی وصولی](../core_16.000_forum.md#51-intakes) (16.000 §5.1)؛ [باب سولہ §4.3 طے شدہ فورم](../core_16.000_forum.md#43-default-venue) (16.000 §4.3) کے ساتھ پڑھیں (بنیادی داؤ کے مطابق راستہ بندی)۔
+- مالک: [باب پندرہ §5.1 درخواستوں کی وصولی](../core_15.000_forum.md#51-intakes) (15.000 §5.1)؛ [باب پندرہ §4.3 طے شدہ فورم](../core_15.000_forum.md#43-default-venue) (15.000 §4.3) کے ساتھ پڑھیں (بنیادی داؤ کے مطابق راستہ بندی)۔
 - ساتھ پڑھیں:
   - [نظرثانی مقدمہ](forums_and_routing.md#defa215-review-case)،
   - [فورم مقدمہ ریکارڈ](forums_and_routing.md#defa25-forum-case-record)،

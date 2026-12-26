@@ -4,7 +4,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
-- Responsable : [Chapitre Seize §5.7 Conservation des dossiers d’affaires du forum](../core_16.000_forum.md#57-keeping-forum-case-records) (16.000 §5.7) et [Chapitre Vingt-Quatre §3.2 Chaîne de garde](../core_24.000_incorporation.md#32-custody-chain) ; à lire avec [Sous-core 17-D §4 Classes de conservation et sauvegarde physique](../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup).
+- Responsable : [Chapitre Quinze §5.7 Conservation des dossiers d’affaires du forum](../core_15.000_forum.md#57-keeping-forum-case-records) (15.000 §5.7) et [Chapitre Vingt-Trois §3.2 Chaîne de garde](../core_22.000_incorporation.md#32-custody-chain) ; à lire avec [Sous-core 16-D §4 Classes de conservation et sauvegarde physique](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup).
 - À lire avec :
   - [Bibliothèque constitutionnelle](forums_and_routing.md#defa22-constitutional-library),
   - [Archives constitutionnelles](forums_and_routing.md#defa21-constitutional-archive),
@@ -19,9 +19,9 @@
 
 - **Ce que c’est**
   - **Dans le champ :**
-    - **Couvre :** Une entrée non courante d’un [Dossier d’affaire du forum](forums_and_routing.md#defa25-forum-case-record), ou un registre ou index de la [Bibliothèque constitutionnelle](forums_and_routing.md#defa22-constitutional-library) ou des [Archives constitutionnelles](forums_and_routing.md#defa21-constitutional-archive), dont la perte ne pourrait être réparée par l’ordre constitutionnel, comme l’énumère [Sous-core 17-D §4 Classes de conservation et sauvegarde physique](../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup).
+    - **Couvre :** Une entrée non courante d’un [Dossier d’affaire du forum](forums_and_routing.md#defa25-forum-case-record), ou un registre ou index de la [Bibliothèque constitutionnelle](forums_and_routing.md#defa22-constitutional-library) ou des [Archives constitutionnelles](forums_and_routing.md#defa21-constitutional-archive), dont la perte ne pourrait être réparée par l’ordre constitutionnel, comme l’énumère [Sous-core 16-D §4 Classes de conservation et sauvegarde physique](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup).
       - Chaque [Registre de collision constitutionnelle](interpretation_and_compliance.md#defi-i3-constitutional-collision-record) est également un Registre essentiel.
-      - Les registres d’adoption de la chaîne d’adoption et les registres de garde requis par [Chapitre Vingt-Quatre §3.2 Chaîne de garde](../core_24.000_incorporation.md#32-custody-chain) sont également des Registres essentiels.
+      - Les registres d’adoption de la chaîne d’adoption et les registres de garde requis par [Chapitre Vingt-Trois §3.2 Chaîne de garde](../core_22.000_incorporation.md#32-custody-chain) sont également des Registres essentiels.
       - Un [Registre de statut](standing.md#defa312-standing-record) au rang 5 ou supérieur sur l’un ou l’autre axe est également un Registre essentiel ([Sous-core 10-B §8.5 Sauvegardes physiques et copies certifiées](../subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)). Sa sauvegarde physique est conservée dans au moins trois lieux distincts de régions différentes, afin qu’aucune catastrophe, saisie, ordonnance légale ou capture ne puisse atteindre toutes les copies.
       - Le registre de chaque [Influenceur majeur](governance_architecture.md#defa-s47-major-influencer) est également un Registre essentiel ([Sous-core 7-I §7.2 Registre des Influenceurs majeurs](../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record)).
       - Chaque Registre de loi relatif aux pouvoirs exceptionnels en vertu de l’[Article XXVI-D](../core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) (*Registres de loi relatifs aux pouvoirs exceptionnels*) est également un Registre essentiel.

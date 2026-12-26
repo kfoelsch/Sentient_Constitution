@@ -1,4 +1,4 @@
-<!-- Locale: ja | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: a3507e5686198f85ed2ddb26dbc8a0748609f718825cc9c1faab71f2d397c597 | Source title: Article XXXI-A: Bounded Interpretive Mandate and Public Reasons | Source anchor: #article-xxxi-a-bounded-interpretive-mandate-and-public-reasons | AI-assisted, unreviewed -->
+<!-- Locale: ja | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: 49f357d9da328008566df77acc661e6ed4215781038b73023d37157fc77c6a06 | Source title: Article XXXI-A: Bounded Interpretive Mandate and Public Reasons | Source anchor: #article-xxxi-a-bounded-interpretive-mandate-and-public-reasons | AI-assisted, unreviewed -->
 
 #### 第XXXI-A条：限定された解釈権限と公開理由
 
@@ -27,7 +27,7 @@
 - **限定された権限：** **憲法**フォーラムが拘束力のある解釈判断を下せるのは、限定された事項に限られます。
   - **憲法上の**範囲。
   - 権利の最低保障との適合性。
-  - 提案された改正が本憲法の中核的保護を弱めるかどうか（[第21章 §4](core_21.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity)に基づく実質テスト1――実質的非後退の有効性に不合格となるか）。これは公開意見募集期間の終了後に判断します（[第22章 §3.2](core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window)――提案、公聴会、意見募集期間）。
+  - 提案された改正が本憲法の中核的保護を弱めるかどうか（[第20章 §4](core_19.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity)に基づく実質テスト1――実質的非後退の有効性に不合格となるか）。これは公開意見募集期間の終了後に判断します（[第21章 §3.2](core_20.000_amendment_ratification.md#32-proposal-hearing-and-comment-window)――提案、公聴会、意見募集期間）。
   - **第1章から第14章**に基づく紛争の解決。**第4章**の基本的権利を含みます。
 - **限界：** 憲法フォーラムおよびその審査体は、次のことをしてはなりません。
   - 無制限の政策統制を引き受けること。

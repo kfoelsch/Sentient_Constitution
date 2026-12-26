@@ -1,6 +1,6 @@
 <!-- locale: fr -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 3b0519cbb7041e3d9c563b5a77afa3ddea70216db869aa6ec3284f12d195e367 -->
+<!-- canonical-section-sha256: 0d40b5d3fff64c01e009b2ba718e8443b86ba563a7a798ced31d37bef8ec58e4 -->
 <!-- source-title: Article VIII-D: Large-Scale Creation -->
 <!-- source-anchor: #article-viii-d-large-scale-creation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -43,5 +43,5 @@ Le présent article établit quand la création à grande échelle exige un rée
   - comment le socle de droits de chacun sera assuré, y compris soins, énergie, calcul, logement et éducation selon ses besoins ;
   - comment le soutien continuera si le créateur échoue ou se retire, pour qu’aucun être ne dépende de lui pour survivre ou fonctionner ;
   - comment leurs valeurs et capacités seront formées et qui les représentera indépendamment.
-- Qui réexamine : le réviseur est extérieur à la [ligne de contrôle matériel](definitions/governance_architecture.md#defa-s48-material-control-line) du créateur et nommé par l’instance saisie selon le chapitre Seize (Normes, orientation et affaires des instances). La décision peut y être contestée.
+- Qui réexamine : le réviseur est extérieur à la [ligne de contrôle matériel](definitions/governance_architecture.md#defa-s48-material-control-line) du créateur et nommé par l’instance saisie selon le chapitre Quinze (Normes, orientation et affaires des instances). La décision peut y être contestée.
 - Ce que le réexamen peut peser : seuls les droits, le soutien et l’indépendance des êtres créés comptent, et un plan conforme doit être approuvé. Il ne peut prédire, demander ou peser le vote de quiconque ni limiter la création pour préserver un équilibre politique.

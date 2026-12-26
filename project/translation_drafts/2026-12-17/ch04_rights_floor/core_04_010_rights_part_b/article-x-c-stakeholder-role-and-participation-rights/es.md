@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 855b9613b6f972c34ef0707fe27387015586b224599c5fe9bada8efdc3d0b25a -->
+<!-- canonical-section-sha256: cd946dd5998dc7346552bf02826cb474261e632790b896e7783f680a31c488ed -->
 <!-- source-title: Article X-C: Stakeholder Role and Participation Rights -->
 <!-- source-anchor: #article-x-c-stakeholder-role-and-participation-rights -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -47,6 +47,6 @@
   - Un bloqueo del voto de gobernanza conforme al **Artículo X-B** (*Participación en la gobernanza y derecho de voto*) no limita por sí mismo la voz de una parte interesada. Para suspender o limitar su participación se requiere un bloqueo de **participación de las partes interesadas**, como el **Bloqueo de legitimación de participación de las partes interesadas** de [12 §4.5](core_12.000_violation_consequences.md#45-special-locks), cuando se cumplan sus condiciones.
 - **Auditoría y recurso independientes:** Los sistemas a los que se aplican los derechos de agencia, condición y participación de las partes interesadas no pueden definirlos ni restringirlos por sí solos. Esos derechos siguen sujetos a auditoría y recurso independientes conforme al texto de implementación adoptado.
 - **Impugnación de la exclusión:** Los mecanismos para impugnar la exclusión o la reducción del peso de una voz siguen los **centros interpretativos** al inicio de este capítulo —impugnación y reparación; auditoría y verificación— y el texto de implementación adoptado.
-  - La coordinación de implementación entre ámbitos se incorpora mediante [Capítulo Veinticuatro](core_24.000_incorporation.md) de la Constitución de los Seres Sintientes, incluidos.
-    - **CJS-24.110 §3** (Integridad de confianza entre implementaciones (modelo de operación conjunta));
+  - La coordinación de implementación entre ámbitos se incorpora mediante [Capítulo Veintitrés](core_22.000_incorporation.md) de la Constitución de los Seres Sintientes, incluidos.
+    - **CJS-23.110 §3** (Integridad de confianza entre implementaciones (modelo de operación conjunta));
     - [CJS-3.105 Biblioteca de grupos operativos](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) → [CJS-3.135 Operaciones integradoras entre vías](corpus_joint_structure/cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23).

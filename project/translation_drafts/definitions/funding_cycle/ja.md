@@ -5,9 +5,9 @@
 <details>
 <summary><strong>出典と関連規定</strong></summary>
 
-- 正式な所管：[第20章§8 公的機能の継続と引継ぎ](../core_20.000_governance.md#8-continuity-of-public-functions-and-handover)（公的機関の資金サイクル）。
+- 正式な所管：[第19章§8 公的機能の継続と引継ぎ](../core_18.000_governance.md#8-continuity-of-public-functions-and-handover)（公的機関の資金サイクル）。
 - クラスター構成要素：なし。
-- [第7章§3 機関の独立性を支える条件](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent)（資金）および[サブコア20-G](../subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover)と併せて読む。
+- [第7章§3 機関の独立性を支える条件](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent)（資金）および[サブコア19-G](../subcore_19.070_public_function_handover.md#subcore-19-g-public-function-handover)と併せて読む。
 
 </details>
 
@@ -19,7 +19,7 @@
   - **抗弁にならない事項：** 任意に選んだ会計期間は、採用主体の資金サイクルを定めない。
   - **対象外：** 会計年度の開始日は採用された実施文書が定める。資金最低額や準備金の額は[第7章§3 機関の独立性を支える条件](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent)および採用文書が定める。これらはそれぞれの所管に属する。
   - **依存関係：** なし。
-  - 規則は[第20章§8 公的機能の継続と引継ぎ](../core_20.000_governance.md#8-continuity-of-public-functions-and-handover)に定める。この項目は第3章における意味のみを示す。
+  - 規則は[第19章§8 公的機能の継続と引継ぎ](../core_18.000_governance.md#8-continuity-of-public-functions-and-handover)に定める。この項目は第3章における意味のみを示す。
 
 <a id="funding-cycle-a"></a>
 - **測定と評価**

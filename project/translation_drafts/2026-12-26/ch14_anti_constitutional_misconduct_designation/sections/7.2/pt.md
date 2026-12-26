@@ -1,6 +1,6 @@
 <!-- locale: pt -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 692a8420d3842f78fea64495a798fa1e2239617d2b0d72c72707ef1fd7f8fa4f -->
+<!-- canonical-section-sha256: 2ca80fee3615b807756d4a2bc43c81a3ec9246c1cfcc7504ac43b463a9e9e3e5 -->
 <!-- source-title: 7.2 Prevention — Anti-Constitutional Locks -->
 <!-- source-anchor: #72-prevention--anti-constitutional-locks -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -26,7 +26,7 @@
 
 Após a designação final sob a **seção 6**, cumpridas as salvaguardas da **seção 7**:
 
-- **Bloqueio especial obrigatório:** O Subnúcleo 10-F deve anexar o **Bloqueio de Confiança Anticonstitucional** sob [Capítulo Doze §4.5 Bloqueios especiais](core_12.000_violation_consequences.md#45-special-locks). Este capítulo não repete listas de vias, condições corretivas ou regras de restauração do bloqueio; permanecem nos capítulos Dezesseis a Dezenove sobre efeitos de situação, a partir dessa seção.
+- **Bloqueio especial obrigatório:** O Subnúcleo 10-F deve anexar o **Bloqueio de Confiança Anticonstitucional** sob [Capítulo Doze §4.5 Bloqueios especiais](core_12.000_violation_consequences.md#45-special-locks). Este capítulo não repete listas de vias, condições corretivas ou regras de restauração do bloqueio; permanecem nos capítulos Quinze a Dezenove sobre efeitos de situação, a partir dessa seção.
 - **Permanência:** O Bloqueio de Confiança não é permanente e a restauração sob ele continua excepcional. Conduta anticonstitucional disseminada é um dos dois fundamentos de bloqueio permanente sob [Capítulo Treze §4 Restauração e reavaliação](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment). Quando uma ACMD final se baseia nela e uma ordem de dissolução encerra uma Parte com Carta, a ordem registra esse fundamento e o Bloqueio de Reformação por Dissolução sob [Capítulo Doze §4.5 Bloqueios especiais](core_12.000_violation_consequences.md#45-special-locks) é permanente. Este capítulo não acrescenta outro bloqueio permanente.
 - **Expressão:** Se a própria expressão do senciente foi o meio da conduta indevida, um bloqueio de expressão sob [Capítulo Doze §4.4.8 Bloqueios de expressão](core_12.000_violation_consequences.md#448-expression-locks) também pode aplicar-se. Nunca alcança o que [§5.5 Exceção para dissenso e protesto pacífico](#55-dissent-and-peaceful-protest-carve-out) protege.
 - **Prisão:** [Capítulo Doze §4.4.5 Salvaguardas coercitivas ou restritivas da liberdade](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards) rege a prisão, inclusive os requisitos do **Artigo XXIX-B** (*Pisos de Restrição*) e os campos de aplicação do bloqueio. Para conduta indevida anticonstitucional verificada, acrescenta esta condição: sencientes devem ser presos quando a prisão for necessária para impedir mais dano constitucional, inclusive conduta que funcione como insurgência na população geral.

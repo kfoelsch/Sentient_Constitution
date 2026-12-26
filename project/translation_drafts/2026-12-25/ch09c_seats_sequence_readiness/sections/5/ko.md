@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
-<!-- canonical-section-sha256: 2123d15a0fa343832e1f4a3f4ddd205a449fccf44818ed5048145dc6fe626621 -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
+<!-- canonical-section-sha256: fb420f450a67379957eec486b1ab53157a083e696a293195de1369bd4d172cd5 -->
 <!-- source-title: 5. Remediation Readiness Factors -->
 <!-- source-anchor: #5-remediation-readiness-factors -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -37,7 +37,7 @@
     - 원인 지적 사항이 기관으로 거슬러 올라간 시스템에 대해 책임지는 일([Subcore 9-F §4.5 Cascade from System Certifications](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications)).
 - **능력:** [Subcore 8-D §4.3.2 Capacity](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity)의 요인 외에도 심의기구는 다음을 살핀다.
   - 행동해야 하는 사무소에 그 권한이 있는지(**CI-6.205 §3** (*권한 연쇄와 위임 통제*)).
-  - 기관에 업무 자금, 직원, 승계 계획이 있는지(**CI-20.205 §1** (*공유 인력과 역량 요건*), **CI-19.210** (*구제 시스템과 기관 구제 역량*)).
+  - 기관에 업무 자금, 직원, 승계 계획이 있는지(**CI-19.205 §1** (*공유 인력과 역량 요건*), **CI-18.210** (*구제 시스템과 기관 구제 역량*)).
   - 독립 검증 권한자가 실제 제공된 접근과 시간으로 시정을 시험할 수 있는지([Subcore 8-D §4.3.2 Capacity](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity), *검증 가능성*). 누구도 검증할 수 없는 시정은 능력이 아니다.
 - **한 시스템:** 정확히 한 시스템을 운영하는 기관은 단일 시스템 평가에서 한 번의 준비도 확인을 받는다. [Subcore 9-D §4.4 Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution)의 요구에 따라 거부 사유를 시스템과 기관에 대해 따로 명시한다.
 

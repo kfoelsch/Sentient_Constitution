@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: 9afd6b9242c04da1b47bbc495a89a8182bc279127cc66e6f36f213d09c10ed8d -->
-<!-- canonical-section-sha256: b928aae95232d0127bdae90b183685e33be0ed26c3f4d7c34bf4c030c618c891 -->
+<!-- canonical-section-sha256: 31b3468f3fa56cec21f13e994d92081a4f5168789915cb1355e7eaedbb5c5be2 -->
 <!-- source-title: 5.1 Capacity Figures and Thresholds -->
 <!-- source-anchor: #51-capacity-figures-and-thresholds -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,6 +22,6 @@ Mỗi cơ quan độc lập công bố năng lực theo các điều kiện sau.
 - **Những gì được khởi động:**
   - **Nhân sự cho mượn:** Văn phòng Dự phòng Công cho mượn thành viên dự bị khi số liệu gần ngưỡng theo [Tiểu nguồn 7-M §6.2 Theo dõi nhân sự](subcore_07.130_public_backup_office.md#62-watching-staffing);
   - **Tăng cường:** theo [§5 Năng lực khẩn cấp và tăng đột biến](#5-emergency-capacity-and-surge) bắt đầu khi số liệu vượt ngưỡng năng lực và kết thúc khi dưới ngưỡng cảnh báo thấp; và
-  - **Bàn giao:** bắt đầu theo *Quá năng lực* trong [Tiểu nguồn 20-G §4 Bắt đầu bàn giao](subcore_20.070_public_function_handover.md#4-starting-a-handover) khi nhân sự mượn lẫn tăng cường đều không giữ được cơ quan trong ngưỡng.
+  - **Bàn giao:** bắt đầu theo *Quá năng lực* trong [Tiểu nguồn 19-G §4 Bắt đầu bàn giao](subcore_19.070_public_function_handover.md#4-starting-a-handover) khi nhân sự mượn lẫn tăng cường đều không giữ được cơ quan trong ngưỡng.
 
 Khai sai số liệu năng lực được xử lý theo *Khiếu kiện và chống thao túng* tại [§5.2 Bắt đầu và kết thúc tăng đột biến](#52-starting-and-ending-a-surge).

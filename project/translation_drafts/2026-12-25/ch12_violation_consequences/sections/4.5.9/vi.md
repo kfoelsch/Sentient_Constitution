@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: adca0d876c2ce84575a9e411b08130553e00aeecc761c97186b3814d6b0edb56 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: e8d2ee7292fc4cea95382a56ec08ee98e9460c166f3513efa126ce7c8ff28d4f -->
 <!-- source-title: 4.5.9 Risk Authority Standing Lock -->
 <!-- source-anchor: #459-risk-authority-standing-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,7 +25,7 @@
 
 **Thời hạn và điều không bao trùm:**
 
-- **Thời hạn:** tương xứng với rủi ro quản lý sai, do hạng của bên mang rủi ro xác định (năm lần khoảng chứng nhận tại [Chương Mười bảy §5 Giải quyết kịp thời, các cấp trọng yếu và kỷ luật chống trì hoãn](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) theo thứ tự hạng đảo ngược, nên rủi ro Hạng A có năm khoảng Hạng P, dài nhất), tối đa gấp đôi vì mức nghiêm trọng, phạm vi và độ dài, ít nhất bằng thời hạn Hạng C cho Tổn hại Không thể đảo ngược và gấp đôi nếu thất bại tiếp tục sau thông báo.
+- **Thời hạn:** tương xứng với rủi ro quản lý sai, do hạng của bên mang rủi ro xác định (năm lần khoảng chứng nhận tại [Chương Mười sáu §5 Giải quyết kịp thời, các cấp trọng yếu và kỷ luật chống trì hoãn](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) theo thứ tự hạng đảo ngược, nên rủi ro Hạng A có năm khoảng Hạng P, dài nhất), tối đa gấp đôi vì mức nghiêm trọng, phạm vi và độ dài, ít nhất bằng thời hạn Hạng C cho Tổn hại Không thể đảo ngược và gấp đôi nếu thất bại tiếp tục sau thông báo.
 - **Giảm nhẹ sớm:** sau nửa thời hạn cơ bản, vị trí bị đóng có thể mở lại theo giai đoạn qua kết luận độc lập, không bao giờ nếu thất bại tiếp tục sau thông báo.
 - **Cách gỡ:** sau thời hạn, theo giai đoạn và lĩnh vực, khi mở khắc phục, sửa nguyên nhân, xác minh quản lý rủi ro đúng ở quy mô giảm và kết luận độc lập cho thấy rủi ro giảm đáng kể; không bao giờ chỉ theo thời gian.
 - **Không bao giờ vì:** sai sót thành thật, năng lực bị tước, rủi ro đã công bố và đồng thuận được quản lý cẩn trọng, tính khí hay niềm tin, thực hiện lựa chọn khi không thể từ chối hoặc nêu rủi ro.

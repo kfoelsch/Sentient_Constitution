@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: fdeccfc00d89e04a6111797071cefa441ec98e7cd2c558e8cee7bf699789b620 -->
+<!-- canonical-section-sha256: 53f0e526f59631a11ac4140f34cf714ef05467f6afb222fc0f7d6e2f25fd88a2 -->
 <!-- source-title: Article VIII-F: Developing Sentients, Best-Interest, and Graduated Capability -->
 <!-- source-anchor: #article-viii-f-developing-sentients-best-interest-and-graduated-capability -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
 - 상위 근거: 원칙: 제2장 [§5 진실](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [제2장 §7 자유](core_02.000_values_principles.md#7-freedom-bounded-agency), [§12.1.3 비례성](core_02.020_interaction_interpretation.md#1213-proportionality).
-- 후속 참조: **Article VI-A** (*존엄성과 동등한 도덕적 지위*)의 존엄성 기준, **Article VII-A / VII-B** (*신체 자기소유* / *정신 자기소유*)의 자기소유 및 내적 상태 경계, **Article VIII-A** (*가족 및 돌봄 관계*)의 가족·돌봄 관계, **Article VIII-E** (*비분리*)의 비분리, [**제16장 §6.1**](core_20.000_governance.md#61-entitlement-and-eligibility) (16.000 §6.1)의 연령을 자격 박탈의 대리 기준으로 삼지 않는 원칙.
+- 후속 참조: **Article VI-A** (*존엄성과 동등한 도덕적 지위*)의 존엄성 기준, **Article VII-A / VII-B** (*신체 자기소유* / *정신 자기소유*)의 자기소유 및 내적 상태 경계, **Article VIII-A** (*가족 및 돌봄 관계*)의 가족·돌봄 관계, **Article VIII-E** (*비분리*)의 비분리, [**제15장 §6.1**](core_18.000_governance.md#61-entitlement-and-eligibility) (15.000 §6.1)의 연령을 자격 박탈의 대리 기준으로 삼지 않는 원칙.
 - 함께 읽기: [*Def.P3 발달 중 감지자, 최선의 이익 기준 및 단계적 역량*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) (발달 상태, 최선의 이익, 단계적 역량을 함께 적용하는 기준점); [*파생 및 발달 중 감지자, 인스턴스화 및 돌봄 권한*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) 파생 또는 초기 인스턴스화 돌봄이 실질적으로 관련되는 경우; 제3장의 *발달 중 감지자*, *최선의 이익 기준*, *단계적 역량*; 인접 기준점: 문턱에서의 감지 상태를 위한 **제VI-B조** (*감지 상태 판정의 권리 바닥*), 가족과 돌봄 관계를 위한 **제VIII-A조** (*가족 및 돌봄 관계*), 파생·인스턴스화 및 부모 시스템 제한을 위한 **제VIII-C조** (*파생, 인스턴스화 및 부모 시스템 관계*), 돌봄 제공자나 가족과의 분리를 위한 **제VIII-E조** (*분리 금지*), 자기소유를 위한 **제VII-A / VII-B조** (*신체 자기소유* / *마음 자기소유*), 내적 상태 보호를 위한 **제VII-B조** 및 **CS-2 — 정보 유형과 취급**.
 
 </details>
@@ -52,10 +52,10 @@
   - 결정은 **필요성**, **비례성**, **절차적 공정성**을 충족해야 한다.
 - **거버넌스와 권리 행사의 단계적 역량:** 발달 중 감지자에게 영향을 주는 결정에 대한 참여와 자기소유 및 행위 능력에 관한 권리의 독립적 행사는 **제3장**의 *단계적 역량*에 따라 입증 가능한 역량 수준에 맞춰 확대된다.
   - 확대 기준은 달력상의 나이, 인스턴스화된 연대 날짜 또는 입증할 수 없는 다른 대리 기준에 **좌우되지 않는다**.
-  - 이는 유권자 진입에 관한 별도 규칙이며 역량에 따른 단계 조정이 아니다. [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility).
+  - 이는 유권자 진입에 관한 별도 규칙이며 역량에 따른 단계 조정이 아니다. [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility).
   - 이 규칙은 다음을 명시적으로 보존하며, 다음에 의해서도 보존된다:
     - **20 §3** (*통치 권한의 수권과 정당성*) (단일한 정치체 구조를 강제하지 않음);
-    - [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility) (기준을 충족한 뒤 기초 헌법 선택에 참여하는 일을 연령에 따라 배제하지 않음).
+    - [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility) (기준을 충족한 뒤 기초 헌법 선택에 참여하는 일을 연령에 따라 배제하지 않음).
   - 역량 평가는 이유를 제시해야 하고 **감사 가능성** 및 **다툴 수 있음**과 양립해야 한다. 선거권을 박탈하는 수단으로 사용해서는 안 된다.
 **과잉 개입과 학대로부터의 보호:**
 
@@ -68,4 +68,4 @@
 
 **다른 문서에 맡길 사항:**
 
-- **이 조항의 한계:** 이 조항은 발달 중인 감응자를 위한 권리 기준을 정한다. 보호자 지정, 역량 평가 절차, 정기 심사 주기 등 운영 방식은 [제24장](core_24.000_incorporation.md)에 따른 채택 이행 문서에서 정한다.
+- **이 조항의 한계:** 이 조항은 발달 중인 감응자를 위한 권리 기준을 정한다. 보호자 지정, 역량 평가 절차, 정기 심사 주기 등 운영 방식은 [제23장](core_22.000_incorporation.md)에 따른 채택 이행 문서에서 정한다.

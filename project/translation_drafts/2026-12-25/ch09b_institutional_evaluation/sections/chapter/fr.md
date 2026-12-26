@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 7f665ed36c7dac273d11a814461ee7debb2a77c7df98e6e1736f2f6a31491961 -->
-<!-- canonical-section-sha256: 55cf26759e806fffb0a0c0e1b9556225f58975b3c4fdc92d22a941059e11b238 -->
+<!-- source-file-sha256: 6cb8f8dddc6ac7e990564b14b443487af3d736dd69a61c1f05da45344415d567 -->
+<!-- canonical-section-sha256: 2e355ae35b0a2cef042c7656acb9e28f866ae3466769ff6e9940595217b1cec3 -->
 <!-- source-title: SUBCORE 9-B: INSTITUTIONAL ALIGNMENT CERTIFICATION — EVALUATION -->
 <!-- source-anchor: #subcore-9-b-institutional-alignment-certification--evaluation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -31,7 +31,7 @@
 > - **Siège constitutionnel (avec les chapitres huit et neuf) :** certification d’alignement supervisée par les forums et Registres de certification des systèmes et institutionnels associés. Le chapitre neuf ajoute le sujet institutionnel. Il n’ajoute aucune famille de forums, aucun siège ni aucun terme de résultat nouveau.
 > - **Règle contre la relocalisation :** le Sous-noyau 9-B ne répète pas les mécanismes d’évaluation des systèmes du Sous-noyau 8-B, les champs des chartes des systèmes et institutions du chapitre cinq, l’exigence des quatre sièges du chapitre six, les obligations institutionnelles de [corpus_institutions](corpus_institutions.md), la mesure du statut ou les effets du statut du chapitre dix.
 >
-> **En amont :** [Chapitre Cinq](core_05.000_charters.md#chapter-five-system-and-institutional-charters) Chartes ; [Chapitre six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) indépendance fonctionnelle ; [Sous-noyau 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) ([Sous-noyau 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes) et [Sous-noyau 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing) le poursuivent) ; supervision des forums au chapitre seize.
+> **En amont :** [Chapitre Cinq](core_05.000_charters.md#chapter-five-system-and-institutional-charters) Chartes ; [Chapitre six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) indépendance fonctionnelle ; [Sous-noyau 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) ([Sous-noyau 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes) et [Sous-noyau 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing) le poursuivent) ; supervision des forums au chapitre quinze.
 > **En aval :** Registres de statut et données vérifiées du chapitre dix ; effets du statut du chapitre dix.
 
 </details>
@@ -52,12 +52,12 @@
 - En aval
   - [§1](#1-purpose-role-and-scope) → [Sous-noyau 9-F §6 Rapport au statut](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing);
   - [Sous-noyau 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (10.020);
-  - [Chapitre Seize](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000).
+  - [Chapitre Quinze](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000).
 - À lire avec
   - [Certification de l’alignement institutionnel](definitions/institutional_certification.md#defc-i21-institutional-alignment-certification) et
   - [Registre de certification institutionnelle](definitions/institutional_certification.md#defc-i22-institutional-certification-record) (*sens du chapitre trois*);
   - **CI-6.205 §6** (*Contenu, examen et modèle de constitution des chartes des systèmes et institutions*);
-  - **CF-16.425** (*Garanties d’intégrité, opérations anti-captation et soutien contre l’auto-jugement*).
+  - **CF-15.425** (*Garanties d’intégrité, opérations anti-captation et soutien contre l’auto-jugement*).
 - Exemples détaillés (sans ajout de règle): [CS-8.320 §12 Parcours institutionnels illustratifs](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-12-illustrative-institution-walkthroughs) (*trois institutions fictives illustrent ce fichier*).
 
 </details>

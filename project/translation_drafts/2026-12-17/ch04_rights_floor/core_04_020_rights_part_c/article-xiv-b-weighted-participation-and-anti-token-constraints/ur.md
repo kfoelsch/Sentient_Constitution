@@ -1,6 +1,6 @@
 <!-- locale: ur -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: f137d49408b79b7688e3483e8a4a6ea510d1f38833eccd71cc266a65d2303c89 -->
+<!-- canonical-section-sha256: a78db295297c040c126a2465e58e2616fbaa6988d852d7654b5adae0204d51aa -->
 <!-- source-title: Article XIV-B: Weighted Participation and Anti-Token Constraints -->
 <!-- source-anchor: #article-xiv-b-weighted-participation-and-anti-token-constraints -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,7 +34,7 @@
 
 - **دائرہ:** اسے **Article X-B** (*Governance Participation and Voting Entitlement*) کے ساتھ لاگو کیا جاتا ہے۔ اس آرٹیکل کے وزن کے قواعد:
   - **لاگو ہوتے ہیں** جہاں **[Stakeholder Weight](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight)** حکمرانی کا اصول ہو — یعنی متعلقہ **نظام، ادارے یا محدود فیصلہ جاتی دائرے** کے لیے پہلے ہی مجاز **[Governance](definitions/governance_architecture.md#defa-s43-governance) کے ڈھانچوں، قواعد، اختیار کی تقسیم اور طریقۂ کار کے اندر** حقوق پر مادی اثر ڈالنے والے فیصلے؛
-  - **اجازت نہیں دیتے** کہ **[Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)** میں اثر، انحصار یا مفاد کے تناسب سے **ووٹ کا وزن** مقرر ہو (**Article X-B** (*Governance Participation and Voting Entitlement*)؛ [**20 §6.1 Entitlement and eligibility**](core_20.000_governance.md#61-entitlement-and-eligibility))۔
+  - **اجازت نہیں دیتے** کہ **[Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)** میں اثر، انحصار یا مفاد کے تناسب سے **ووٹ کا وزن** مقرر ہو (**Article X-B** (*Governance Participation and Voting Entitlement*)؛ [**20 §6.1 Entitlement and eligibility**](core_18.000_governance.md#61-entitlement-and-eligibility))۔
 - **وزنی شرکت کی پابندیاں:** شرکت کا وزن ان عوامل کو ملحوظ رکھ سکتا ہے:
   - اثر؛
   - انحصار؛

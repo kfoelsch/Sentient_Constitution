@@ -12,7 +12,7 @@
 
 <!-- §7.2 canonical home and owner floor -->
 
-ఈ సమూహ ప్రామాణిక స్థానం భాగస్వామ్య ఉపకోర్ 3-O. అధ్యాయం ఇరవై §6.3 సంయుక్త అవసరానికి పాలనా కనీసాన్ని నిర్దేశిస్తుంది. [3-O](../../../../subcore_03.090_band_participation.md#subcore-3-o-participation-definitions) · [§6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice)
+ఈ సమూహ ప్రామాణిక స్థానం భాగస్వామ్య ఉపకోర్ 3-O. అధ్యాయం పంతొమ్మిది §6.3 సంయుక్త అవసరానికి పాలనా కనీసాన్ని నిర్దేశిస్తుంది. [3-O](../../../../subcore_03.090_band_participation.md#subcore-3-o-participation-definitions) · [§6.3](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice)
 
 <!-- §7.2 Anti-bypass. Current-source candidate, unreviewed. -->
 

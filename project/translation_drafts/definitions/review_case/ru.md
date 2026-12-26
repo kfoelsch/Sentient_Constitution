@@ -5,7 +5,7 @@
 <details>
 <summary><strong>Связи</strong></summary>
 
-- Ответственный раздел: [Глава шестнадцатая §5.1 Приём дел](../core_16.000_forum.md#51-intakes); читать вместе с [§5.4 Оспаривание записей о сертификации](../core_16.000_forum.md#54-contests-of-certification-records), [§5.5 Оспаривание записей о статусе](../core_16.000_forum.md#55-contests-of-standing-records) и [§5.6 Оспаривание записей о переходе при принятии](../core_16.000_forum.md#56-contests-of-adoption-transition-records).
+- Ответственный раздел: [Глава пятнадцатая §5.1 Приём дел](../core_15.000_forum.md#51-intakes); читать вместе с [§5.4 Оспаривание записей о сертификации](../core_15.000_forum.md#54-contests-of-certification-records), [§5.5 Оспаривание записей о статусе](../core_15.000_forum.md#55-contests-of-standing-records) и [§5.6 Оспаривание записей о переходе при принятии](../core_15.000_forum.md#56-contests-of-adoption-transition-records).
 - См. также [Прямое дело](forums_and_routing.md#defa23-direct-case), [Запись дела форума](forums_and_routing.md#defa25-forum-case-record), [Запись о статусе](standing.md#defa312-standing-record), [Запись о переходе при принятии](adoption_and_transition.md#defc-i3-adoption-transition-record), [Место для оспаривания](governance_architecture.md#defa-s31-contest-seat) и [Оспоримость](accountability_and_redress.md#defa-s16-contestability).
 </details>
 

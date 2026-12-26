@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 8f44f383e31992ba6ade8603ad7e250755f6c524fe58660a3aa6ef2c2430238f -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 587a98a7ea078abb0cea9fec76c99314a877d3bec43401d583ec1619101f8c46 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -23,7 +23,7 @@
 **Rôle :** Ce fichier partage la responsabilité avec le chapitre quatorze, responsable de l’ACMD définitive pour les constatations aux positions 7, 8 ou 9 de l’axe des violations :
 
 - Il prend comme fixes les critères et garanties ACMD du chapitre quatorze.
-- Après une ACMD définitive, [Sous-noyau 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) intègre l’effet de situation, et [Chapitre Seize](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) oriente l’affaire et certifie le forum.
+- Après une ACMD définitive, [Sous-noyau 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) intègre l’effet de situation, et [Chapitre Quinze](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) oriente l’affaire et certifie le forum.
 
 **Portée :** Ce fichier couvre les schémas nommés :
 

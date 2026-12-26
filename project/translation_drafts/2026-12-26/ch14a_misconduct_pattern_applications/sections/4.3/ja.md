@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 88e6bcfff7ef145edd821f934e665d551bd132fb87ca80b85c4e5bb2a07c0798 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 76ad255e2641c9f659043dd72cdbb10b8a5217b7947c39bf89342ec2d164dd49 -->
 <!-- source-title: 4.3 Info-Sphere Zone Flooding -->
 <!-- source-anchor: #43-info-sphere-zone-flooding -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -30,7 +30,7 @@
       - **第3章**。
 - **権利と実施の文脈：**
   - 権利と検証：**第4章**の[第XI-B条：通常の表明](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression)と[第XVIII条：監査、透明性、独立検証](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification)。指定審査を移さず権利最低基準と検証規律を定める。
-  - 実施の文脈：実質的に関係する場合、採択済みの**[副中核4-A — データ種類](subcore_04.010_data_types.md#subcore-4-a-data-types)と[CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)（*情報の種類と取扱い*）**および**第24章**の制度的実施。
+  - 実施の文脈：実質的に関係する場合、採択済みの**[副中核4-A — データ種類](subcore_04.010_data_types.md#subcore-4-a-data-types)と[CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)（*情報の種類と取扱い*）**および**第23章**の制度的実施。
 
 </details>
 
@@ -97,7 +97,7 @@
 - **第4章**による権利最低基準の実施；
 - **第XVIII条**（*監査、透明性、独立検証*）の検証と監査可能性の規律；
 - 指定された場合の**[副中核4-A — データ種類](subcore_04.010_data_types.md#subcore-4-a-data-types)と[CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)（*情報の種類と取扱い*）**の取扱い。および
-- **第24章**による制度的統治。
+- **第23章**による制度的統治。
 
 本項はその行為が本ファイルの最終ACMDに関わり得る場合を示す。運用規則を本ファイルに移さない。
 

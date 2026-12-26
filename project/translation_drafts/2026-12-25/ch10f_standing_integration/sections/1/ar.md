@@ -1,6 +1,6 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: 49f645030920b11f2b721a885aff1d23f1fb3adb6e56fcbc25ca1f2389e8038b -->
-<!-- canonical-section-sha256: 3db473e6600765c097db93deb06e23fcb8497587d12ad4c544cc5e9d9edb75c5 -->
+<!-- source-file-sha256: b0e50d974aad8a2dca24f0a82fd224d9bcecdc653fed7e81e84ce673043bfbe8 -->
+<!-- canonical-section-sha256: 2554df40a87f4e8a6eae4e04967353d200da97cecf724766ab9a3638e807e029 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -35,7 +35,7 @@
   - يتناول [الفصل الثالث عشر](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) أثر المكانة النهائي والاستعادة والإنفاذ.
 - يذهب سجل مكانة مؤهل في خانة محور الانتهاك 7–9 إلى [الفصل الرابع عشر](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)، الذي يقرر فقط تصنيف سوء السلوك المناهض للدستور (ACMD).
   - حين تشبه القضية فئة هجوم في [المتن الفرعي 14-A §3 تطبيقات الأنماط وتوجيه المعايير](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity)، يقرر هذا الملف فقط ما إذا كان الكائن الواعي يُمنع من مسار مقيد بناء على سجله المتحقق منه. ويقرر الفصل الرابع عشر التصنيف بصورة منفصلة.
-- تشرف منتديات [الفصل السادس عشر](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) على هذه القرارات. يجوز لمنتدى يتحقق من خطأ في المسار أو وقائع جديدة جوهرية تنحية سجل المكانة أو طلب تحديثه أو تصحيحه أو استبداله ([§3.5 التغييرات لا تأتي إلا عبر الفصل العاشر](#35-changes-come-only-through-chapter-ten)).
+- تشرف منتديات [الفصل الخامس عشر](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) على هذه القرارات. يجوز لمنتدى يتحقق من خطأ في المسار أو وقائع جديدة جوهرية تنحية سجل المكانة أو طلب تحديثه أو تصحيحه أو استبداله ([§3.5 التغييرات لا تأتي إلا عبر الفصل العاشر](#35-changes-come-only-through-chapter-ten)).
 
 **النطاق:** يعمل الملف بهذا الترتيب ويحدد [§4.4 ترتيب المعالجة](#44-processing-order) التسلسل الكامل.
 

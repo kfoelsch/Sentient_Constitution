@@ -8,7 +8,7 @@ AI 지원 번역 초안, 미검토. 영어 원문 `definitions/community_and_fai
 <summary><strong><span style="color: #2563eb;">추적 정보</span></strong></summary>
 
 - 상위 근거: 원칙: [제2장 §3.1 공정성](../../../../../../../core_02.000_values_principles.md#31-fairness) (2.000 §3.1), 특히 [제2장 §3.1.2 편익과 부담](../../../../../../../core_02.000_values_principles.md#312-benefits-and-burdens) (2.000 §3.1.2).
-- 하위 근거: [제21장 §3 비퇴행 기준선](../../../../../../../core_21.000_non_regression.md#3-non-regression-floor) (21.000 §3) (*집단 간 상충관계*).
+- 하위 근거: [제20장 §3 비퇴행 기준선](../../../../../../../core_19.000_non_regression.md#3-non-regression-floor) (20.000 §3) (*집단 간 상충관계*).
 - 다음 항목과 함께 읽기:
   - [보호 특성](../../../../definitions/community_and_fairness.md#defp-s33-protected-characteristics),
   - [실질적 공정성](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness),

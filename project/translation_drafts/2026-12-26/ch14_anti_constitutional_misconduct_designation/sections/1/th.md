@@ -1,6 +1,6 @@
 <!-- locale: th -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 100dbb04de398eb8e959d9ef41ae1e0b1dbd56a4f4158cde908b0b015775ae9e -->
+<!-- canonical-section-sha256: 40ca36cd83f4f7009716cac74ba12afa074b79fcc3e94d0ce5d161b69c017972 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
   - [ข้อ 6](#6-violation-axis-slot-79-anti-constitutional-designation) (*การกำหนดแกนการละเมิดระดับ 7–9*);
   - [ข้อ 7](#7-due-process-safeguards-remedy-and-prevention) (*การคุ้มครองกระบวนการที่เป็นธรรม การเยียวยาและการป้องกัน*);
   - [แกนย่อย 14-A §3 การใช้รูปแบบและการส่งตามเกณฑ์](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity) (*รูปแบบที่ระบุชื่อถูกส่งเข้าสู่เกณฑ์การกำหนดความประพฤติมิชอบที่ขัดรัฐธรรมนูญเดียวกัน*)
-- อ่านร่วมกับ: [บทที่หนึ่ง §8.2 ห่วงโซ่ทั้งหมดเชื่อมกันอย่างไร](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [บทที่ยี่สิบเอ็ดถึงยี่สิบสาม](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (*การกระทำในเส้นทางเปลี่ยนแปลงอาจเกี่ยวกับเกณฑ์ 1–4* (*เจตนาหลอกลวงโดยจงใจ*; *รู้ว่าปลอมหรือปกปิด*; *ผลถดถอยที่มีสาระสำคัญ*; และ *การกระทำสำคัญเชิงเหตุผล*))
+- อ่านร่วมกับ: [บทที่หนึ่ง §8.2 ห่วงโซ่ทั้งหมดเชื่อมกันอย่างไร](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [บทที่ยี่สิบถึงยี่สิบสาม](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (*การกระทำในเส้นทางเปลี่ยนแปลงอาจเกี่ยวกับเกณฑ์ 1–4* (*เจตนาหลอกลวงโดยจงใจ*; *รู้ว่าปลอมหรือปกปิด*; *ผลถดถอยที่มีสาระสำคัญ*; และ *การกระทำสำคัญเชิงเหตุผล*))
 - องค์ประกอบทั้งสี่ ได้แก่ **การมีส่วนร่วม** **การกำกับดูแล** **ความรับผิดชอบ** **ความทันเวลา** (การครอบงำองค์ประกอบทั้งสี่ในวงกว้าง) เป้าหมายหลักคือ **ความต่อเนื่อง** (หลัก) และ **ความเจริญงอกงาม** ใช้การปรับสัดส่วนตาม
 </details>
 
@@ -43,11 +43,11 @@
 **บทบาท:** ตำแหน่งของบทนี้
 
 - ถือว่าบันทึกสถานะที่ตรวจสอบแล้วและระดับบทที่สิบเป็นข้อยุติ (**ข้อ 3.1**)
-- หลัง ACMD ขั้นสุดท้าย [แกนย่อย 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) ใช้ข้อจำกัดความไว้วางใจและผลสถานะสุดท้าย [บทที่ยี่สิบ](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) เพิ่มผลต่อความชอบธรรมของธรรมาภิบาล และ [บทที่สิบหก](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) ส่งคดีและรับรองเวที โดยปกติความสุจริตเป็นผู้นำเมื่อ ACMD ขั้นสุดท้ายเป็นส่วนได้เสียหลัก
+- หลัง ACMD ขั้นสุดท้าย [แกนย่อย 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) ใช้ข้อจำกัดความไว้วางใจและผลสถานะสุดท้าย [บทที่สิบเก้า](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) เพิ่มผลต่อความชอบธรรมของธรรมาภิบาล และ [บทที่สิบห้า](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) ส่งคดีและรับรองเวที โดยปกติความสุจริตเป็นผู้นำเมื่อ ACMD ขั้นสุดท้ายเป็นส่วนได้เสียหลัก
 - ให้อ่านกฎเยียวยาและป้องกันที่นี่ร่วมกับฐานสิทธิและบทบัญญัติความยุติธรรมใน [บทที่สี่](core_04.000_rights_part_a.md#chapter-four-foundational-rights)
 
 **ขอบเขตบท:** ใช้บทนี้เฉพาะเมื่อการละเมิดที่ตรวจสอบแล้วอยู่ในแกนระดับ 7, 8 หรือ 9 และมีข้อกล่าวหา ACM ที่มีสาระสำคัญ ครอบคลุมกรอบและลำดับตัดสิน (**ข้อ 3** ลำดับเต็มใน **ข้อ 4**) เกณฑ์ (**ข้อ 5**) การแนบ ACMD กับระดับ (**ข้อ 6**) และการคุ้มครองกระบวนการที่เป็นธรรมกับกฎเฉพาะ ACM ที่ตามมา (**ข้อ 7**) โดยปล่อยเรื่องต่อไปนี้ไว้แก่ส่วนอื่น
 
 - ระดับผลกระทบเชิงตัวเลขและการวัดให้บทที่สิบ
 - รูปแบบที่ระบุชื่อให้ [แกนย่อย 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) ซึ่งส่งแต่ละรูปแบบเข้าลำดับเดียวกันโดยไม่เพิ่มเกณฑ์ และ
-- ความสมบูรณ์ของการเปลี่ยนรัฐธรรมนูญหรือกระบวนการที่ทำให้เกิดขึ้นให้ [บทที่ยี่สิบเอ็ด](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) และ [บทที่ยี่สิบสอง](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) (**ข้อ 3.2**)
+- ความสมบูรณ์ของการเปลี่ยนรัฐธรรมนูญหรือกระบวนการที่ทำให้เกิดขึ้นให้ [บทที่ยี่สิบ](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) และ [บทที่ยี่สิบเอ็ด](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (**ข้อ 3.2**)

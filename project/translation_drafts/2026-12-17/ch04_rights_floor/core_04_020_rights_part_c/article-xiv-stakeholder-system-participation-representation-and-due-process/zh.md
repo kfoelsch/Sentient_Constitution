@@ -1,6 +1,6 @@
 <!-- locale: zh -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: d2b1ade9f6042e16fe46f76c165f4e682f6c37174bf75702b603c39d8f08ae3f -->
+<!-- canonical-section-sha256: 8df27c644a0ba4fd6f66ce9220c4a87fceb28dbdd5f97cff461da51846a2732e -->
 <!-- source-title: Article XIV: Stakeholder System Participation, Representation, and Due Process -->
 <!-- source-anchor: #article-xiv-stakeholder-system-participation-representation-and-due-process -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -58,4 +58,4 @@
 - **问责：**治理机构须为象征性参与、缺少代表或使有意义自主能力落空的正当程序失误负责。
 - **及时性：**参与、代表或正当程序权利受到争议时及时提供救济。
 
-**保留基础投票:** 本条涉及领域层，不能替代授权层的等权规则。 条 X-B · [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+**保留基础投票:** 本条涉及领域层，不能替代授权层的等权规则。 条 X-B · [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)

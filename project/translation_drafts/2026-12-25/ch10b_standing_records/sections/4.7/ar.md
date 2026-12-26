@@ -1,6 +1,6 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 80f882366e7af8e54a02dc214412e200f01d8361a2a23592b048faf02b530c82 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: a9141b548310f3d3a1717c259f5b89dfd87f1df34169f0b35e520f1e18589fdf -->
 <!-- source-title: 4.7 Forum Boundary -->
 <!-- source-anchor: #47-forum-boundary -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -14,14 +14,14 @@
 
 يختص هذا القسم بسؤال واحد، كيف يصل عمل المنتدى إلى سجل المكانة. تعود الخطوات الأخرى إلى المراجع المسماة هنا، وتسير السلسلة بهذا الترتيب:
 
-1. يسجل النزاع ويحتفظ المنتدى **بسجل قضية المنتدى**، وهو ليس سجل مكانة. المرجع [الفصل السادس عشر §5 قضايا المنتدى: الاستقبال والمقاعد والسجلات والطعون](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)؛ انظر أيضًا [§4.7.1 سجل قضية المنتدى](#471-forum-case-record).
+1. يسجل النزاع ويحتفظ المنتدى **بسجل قضية المنتدى**، وهو ليس سجل مكانة. المرجع [الفصل الخامس عشر §5 قضايا المنتدى: الاستقبال والمقاعد والسجلات والطعون](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)؛ انظر أيضًا [§4.7.1 سجل قضية المنتدى](#471-forum-case-record).
 2. يتحقق المنتدى من الوقائع وفق [المتون الفرعية 3-A إلى 3-C](subcore_03.010_definition_structure.md).
 3. تمر النتائج المتحقق منها ببوابة المدخلات المتحقق منها. المرجع [§4.5 بوابة المدخلات المتحقق منها](#45-verified-input-gate).
 4. تفتح سلطة مسماة لفتح السجل، قد تكون منتدى، سجل المكانة أو تحدثه أو تصححه أو تنحي سجلًا خاطئًا عند الطعن. يحدد [§6.1 الحد الأدنى لمحتويات السجل](#61-minimum-record-contents) محتوى السجل و[§7 حفظ السجل وسلطة فتحه](#7-record-custody-and-opening-authority) من يجوز له العمل.
 5. لا يحفظ سجل المكانة إلا الوقائع المتحقق منها، ويقيسها السؤال 2 بعد ذلك. المرجعان [§4.6 حدود المرحلة](#46-stage-boundary) و[المتن الفرعي 10-D §3 السؤال 2 — ما مدى الجودة أو السوء؟](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it).
 6. يتبع أثر المكانة، إن وجد، وفق [المتن الفرعي 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)، المرجع المختص بآثار المكانة.
 
-**تشرف** فئات المنتديات بموجب [الفصل السادس عشر](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) على انتقال النزاعات المحددة عبر مسار المكانة. توفر المنتديات ما يلي وفق [الفصل السابع عشر §5 الحل في الوقت المناسب ودرجات الأهمية وضوابط منع التأخير](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) و[Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*البت في الوقت المناسب والحد الأدنى لمنع التأخير*):
+**تشرف** فئات المنتديات بموجب [الفصل الخامس عشر](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) على انتقال النزاعات المحددة عبر مسار المكانة. توفر المنتديات ما يلي وفق [الفصل السادس عشر §5 الحل في الوقت المناسب ودرجات الأهمية وضوابط منع التأخير](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) و[Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*البت في الوقت المناسب والحد الأدنى لمنع التأخير*):
 
 - **الطعن والمراجعة:**
   - طعنًا ميسرًا؛

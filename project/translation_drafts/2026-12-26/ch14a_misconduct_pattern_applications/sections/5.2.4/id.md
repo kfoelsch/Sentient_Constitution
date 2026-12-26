@@ -1,6 +1,6 @@
 <!-- locale: id -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 4495b1aad167401e8aa81c3fd5361517b6096f209cf23de700746cf5dd449f38 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 0c882868c4979062002b81bff228386e2b6df2021985c967acf12eb9b4b77293 -->
 <!-- source-title: 5.2.4 Exclusions -->
 <!-- source-anchor: #524-exclusions -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -29,4 +29,4 @@ Agar tercakup oleh [§5.2 Perilaku Perintah Melawan Hukum atau Inkonstitusional]
 - ia memiliki salah satu dampak material dalam [§5.2 Perilaku Perintah Melawan Hukum atau Inkonstitusional](#52-unlawful-or-unconstitutional-command-conduct) di atas, dan
 - Catatan Status mendukung pertanggungjawaban makhluk berkesadaran, peran, atau komponen sistem tertentu.
 
-Kewenangan darurat yang nyata berbeda. Kewenangan itu terbatas pada yang benar-benar perlu dan tetap menurut **Bab Dua** dan **Bab Tujuh Belas §6** (*Tindakan Darurat dan Beban Kelanjutan*). Tak seorang pun boleh memakainya sebagai dalih perintah inkonstitusional.
+Kewenangan darurat yang nyata berbeda. Kewenangan itu terbatas pada yang benar-benar perlu dan tetap menurut **Bab Dua** dan **Bab Enam belas §6** (*Tindakan Darurat dan Beban Kelanjutan*). Tak seorang pun boleh memakainya sebagai dalih perintah inkonstitusional.

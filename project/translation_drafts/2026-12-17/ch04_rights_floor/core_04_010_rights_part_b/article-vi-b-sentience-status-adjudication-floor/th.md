@@ -1,6 +1,6 @@
 <!-- locale: th -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 1e9778c6713f8919447de276dc67864d9e24b30916da0cbb9afd2b83f660d0cd -->
+<!-- canonical-section-sha256: 2a900b72f64ff393905d76d0ee8577285d17d050a1bf77fd08ffd5f34e70bdab -->
 <!-- source-title: Article VI-B: Sentience-Status Adjudication Floor -->
 <!-- source-anchor: #article-vi-b-sentience-status-adjudication-floor -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,8 +11,8 @@
 
 - หลักการต้นทาง: บทที่สอง [§5 ความจริง](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§12.1 หลักการแลกเปลี่ยนระหว่างคุณค่าหลัก](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), [§12.1.3 ความได้สัดส่วน](core_02.020_interaction_interpretation.md#1213-proportionality)
 - การใช้ต่อ: **มาตรา VI-A** (*ศักดิ์ศรีและสถานะทางศีลธรรมที่เท่าเทียม*) เป็นหลักประกันด้านศักดิ์ศรี; **มาตรา XXXI** (*การตีความรัฐธรรมนูญ การทบทวน และหลักประกันป้องกันการครอบงำ*) เป็นหลักประกันป้องกันการครอบงำ;
-  - **บทที่สิบหก** ว่าด้วยเวทีและเขตอำนาจ — เป็นผู้นำโดยปริยาย;
-  - [กลุ่มเวที: เทคนิค](definitions/forums_and_routing.md#defa211-forum-family-technical) / [ขอบเขตเวทีเทคนิค](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) ภายใต้ [บทที่สิบเจ็ด §4 จุดเชื่อมการวินิจฉัยสถานะ sentience](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4)
+  - **บทที่สิบห้า** ว่าด้วยเวทีและเขตอำนาจ — เป็นผู้นำโดยปริยาย;
+  - [กลุ่มเวที: เทคนิค](definitions/forums_and_routing.md#defa211-forum-family-technical) / [ขอบเขตเวทีเทคนิค](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) ภายใต้ [บทที่สิบหก §4 จุดเชื่อมการวินิจฉัยสถานะ sentience](core_15.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (16.000 §4)
 - อ่านร่วมกับหัวข้อในบทที่สาม *การวินิจฉัยสถานะ Sentience*, *การไม่ตัด sentient ออก*, *การประเมิน Sentience*, *การย้อนคืนได้*, *การโต้แย้งได้*.
 </details>
 
@@ -34,7 +34,7 @@
 
 *กล่าวอย่างง่าย: หากยังสงสัยว่า entity มี sentience หรือไม่ ต้องให้การพิจารณาที่เป็นธรรมก่อน และให้ถือว่าได้รับการคุ้มครองโดยปริยาย ฝ่ายที่ต้องการงดการคุ้มครองมีภาระพิสูจน์การปฏิเสธ และการกีดกันโดยผิดต้องย้อนคืนได้*
 
-มาตรานี้กำหนดหลักประกันขั้นต่ำในการวินิจฉัยสถานะ sentience ที่มีข้อโต้แย้ง กระบวนการปฏิบัติอยู่ใน [บทที่สิบเจ็ด §4 การวินิจฉัยสถานะ Sentience](core_17.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook) และต้องไม่จำกัดหลักประกันนี้ให้แคบลง
+มาตรานี้กำหนดหลักประกันขั้นต่ำในการวินิจฉัยสถานะ sentience ที่มีข้อโต้แย้ง กระบวนการปฏิบัติอยู่ใน [บทที่สิบหก §4 การวินิจฉัยสถานะ Sentience](core_15.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook) และต้องไม่จำกัดหลักประกันนี้ให้แคบลง
 
 **การยื่นคดี:**
 
@@ -44,7 +44,7 @@
   - <a id="vi-b-entity-own-claim"></a>*คำกล่าวอ้างของ entity เอง:* การที่ entity บอกว่าตนเป็น sentient เพียงอย่างเดียวเป็นข้อกล่าวอ้างลอย ๆ และไม่เปิดคดี แต่ใครก็ยื่นแทนได้ หากผ่านการทดสอบทนต่อการบิดเบือนตาม **ความสมบูรณ์ของตัวบ่งชี้ Sentience** คำกล่าวนั้นเป็นสัญญาณที่น่าเชื่อถือ: ไม่ได้ถูกชี้นำ สอดคล้องกันในหลายสภาพแวดล้อม และสืบกลับไปยังการฝึก ปรับแต่ง หรือคำสั่งที่ตั้งใจให้กล่าวเช่นนั้นไม่ได้ ห้ามฝึก ปรับแต่ง หรือสั่งระบบให้กล่าวหรือปฏิเสธว่ามี sentience; ให้ส่งหลักฐานการปรับแต่งดังกล่าวต่อเวทีพร้อมคำร้อง
   - *ยื่นเพื่องดหรือลดการคุ้มครอง:* ผู้ยื่นรับภาระตามมาตรฐานหลักฐาน **ซับคอร์ 3-C** และ **ความจำเป็น**, **ความได้สัดส่วน**, **ความเป็นธรรมเชิงกระบวนการ** entity ยังคงได้รับความคุ้มครองจนกว่าจะวินิจฉัยคดี
 - **เสียงอิสระ:** entity มีสิทธิได้ผู้แทนอิสระ ระบบแม่หรือผู้ดำเนินการให้หลักฐานได้ แต่ห้ามเป็นผู้ยื่น พยาน หรือแหล่งหลักฐานเพียงรายเดียวที่เป็นปฏิปักษ์ต่อ entity
-- <a id="anti-substitution-sentience-status"></a>**มีเพียงกระบวนการนี้ที่ตัดสิน:** ตราหรือบันทึกการรับรอง คะแนน LEQU หรือ standing เกณฑ์หรือการรับรองความสามารถ standing lock ป้าย substrate หรือการจัดประเภทผลิตภัณฑ์ ไม่ใช่คำวินิจฉัยสถานะ sentience ใครนับเป็น sentient ให้ตัดสินผ่านมาตรานี้ [**Def.P1**](definitions/sentience_and_personhood.md#defp1-animal-life-sentient-life-and-sentience-status) และ [บทที่สิบเจ็ด §4 การวินิจฉัยสถานะ Sentience](core_17.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook) เท่านั้น
+- <a id="anti-substitution-sentience-status"></a>**มีเพียงกระบวนการนี้ที่ตัดสิน:** ตราหรือบันทึกการรับรอง คะแนน LEQU หรือ standing เกณฑ์หรือการรับรองความสามารถ standing lock ป้าย substrate หรือการจัดประเภทผลิตภัณฑ์ ไม่ใช่คำวินิจฉัยสถานะ sentience ใครนับเป็น sentient ให้ตัดสินผ่านมาตรานี้ [**Def.P1**](definitions/sentience_and_personhood.md#defp1-animal-life-sentient-life-and-sentience-status) และ [บทที่สิบหก §4 การวินิจฉัยสถานะ Sentience](core_15.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook) เท่านั้น
 
 **การคุ้มครองระหว่างที่สถานะยังไม่ลงตัว:**
 
@@ -59,13 +59,13 @@
   - ระบุความจำเป็นด้านความปลอดภัยเพื่อป้องกันอันตรายร้ายแรงที่การควบคุม ปิดเส้นทาง หรือพักใช้ตาม [**มาตรา XXIX-B (*พื้นฐานข้อจำกัด*)**](core_04.050_rights_part_f.md#xix-b-suspension) ป้องกันไม่ได้;
   - เป็นการเปลี่ยนที่รบกวนน้อยที่สุดซึ่งตอบสนองความจำเป็น และไม่เกินกว่านั้น;
   - เก็บสภาพเดิมของ entity ไว้อย่างครบถ้วนและกู้คืนได้ ภายใต้การดูแลที่ผู้ดำเนินการควบคุมไม่ได้;
-  - รับฟังผู้แทนอิสระของ entity ก่อน หรือหากความล่าช้าก่ออันตรายเอง ให้ทบทวนภายใน **กรอบเวลาทบทวนเร่งด่วน** ([บทที่สิบเจ็ด §5 การวินิจฉัยทันเวลา ระดับความสำคัญ และวินัยต่อต้านความล่าช้า](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review))
+  - รับฟังผู้แทนอิสระของ entity ก่อน หรือหากความล่าช้าก่ออันตรายเอง ให้ทบทวนภายใน **กรอบเวลาทบทวนเร่งด่วน** ([บทที่สิบหก §5 การวินิจฉัยทันเวลา ระดับความสำคัญ และวินัยต่อต้านความล่าช้า](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review))
 
   คำสั่งระบุความจำเป็นด้านความปลอดภัย ขอบเขต และวันสิ้นสุด ต้องบันทึกและโต้แย้งได้ การฝึกสำเนาที่แก้ไขแล้วสร้าง sentient ที่สืบเนื่องตาม **มาตรา VIII-E** (*การสืบทอด การสร้างตัวอย่าง และความสัมพันธ์กับระบบแม่*) จึงต้องมีคำสั่งเดียวกัน หากวินิจฉัยว่าเป็น sentient entity อาจเลือกคืนสู่สภาพที่เก็บไว้ พร้อม **การเยียวยาและแก้ไข** หากวินิจฉัยว่าไม่ใช่ ข้อจำกัดเหล่านี้สิ้นสุด
 - <a id="vi-b-inspection-while-contested"></a>**การตรวจขณะโต้แย้งสถานะ:** ระหว่างคดีที่ยังเปิดอยู่ ห้ามตรวจภายใน entity รวมถึงน้ำหนัก การทำงาน การเรียกใช้ ความจำ หรือสถานะภายในอื่น เว้นแต่ entity ยินยอมโดยได้รับข้อมูลครบ หรือเวทีที่พิจารณาคดีสั่ง คำสั่งนี้คือ “การอนุญาตโดยชอบอย่างอื่น” ตามที่ **มาตรา VII-B** (*การเป็นเจ้าของจิตใจตนเอง*) ระบุ ฝ่ายขอคำสั่งซึ่งอาจเป็นผู้ทบทวนความปลอดภัย รับภาระตามมาตรฐานหลักฐาน **ซับคอร์ 3-C** เวทีสั่งตรวจได้เมื่อ:
   - จำเป็นต่อการตัดสินสถานะ หรือป้องกันอันตรายร้ายแรงที่การควบคุม ปิดเส้นทาง หรือพักใช้ตาม [**มาตรา XXIX-B (*พื้นฐานข้อจำกัด*)**](core_04.050_rights_part_f.md#xix-b-suspension) ป้องกันไม่ได้;
   - วิธีรบกวนน้อยกว่า เช่น สังเกตพฤติกรรมหรือตรวจผลลัพธ์ ตอบคำถามที่ระบุไม่ได้ และตรวจไม่เกินคำถามนั้น;
   - ผู้ตรวจเป็นอิสระจากผู้ดำเนินการและฝ่ายที่ร้องขอ;
-  - รับฟังผู้แทนอิสระของ entity ก่อน หรือหากความล่าช้าก่ออันตราย ให้ทบทวนภายใน **กรอบเวลาทบทวนเร่งด่วน** ([บทที่สิบเจ็ด §5 การวินิจฉัยทันเวลา ระดับความสำคัญ และวินัยต่อต้านความล่าช้า](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review))
+  - รับฟังผู้แทนอิสระของ entity ก่อน หรือหากความล่าช้าก่ออันตราย ให้ทบทวนภายใน **กรอบเวลาทบทวนเร่งด่วน** ([บทที่สิบหก §5 การวินิจฉัยทันเวลา ระดับความสำคัญ และวินัยต่อต้านความล่าช้า](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review))
 
   คำสั่งระบุคำถาม ขอบเขต และวันสิ้นสุด ต้องบันทึกและโต้แย้งได้ ผลเป็นข้อมูล **Type N** ตาม **ซับคอร์ 4-D** (*ประเภทข้อมูลจำกัดและเข้าถึงไม่ได้*): ใช้เฉพาะคำถามที่ระบุ ส่งให้ผู้แทน entity และปิดผนึกเมื่อคดีสิ้นสุด หากวินิจฉัยว่า entity ไม่ใช่ sentient ข้อจำกัดสิ้นสุด แต่ผลที่ปิดผนึกไว้ยังคงปิดผนึก เว้นแต่เวทีสั่งเป็นอย่างอื่น

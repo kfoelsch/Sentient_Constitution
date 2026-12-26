@@ -14,7 +14,7 @@
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation)
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)
 - [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
-- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Nineteen §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - [Subcore 10-B](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) · [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) · XXVIII-F
 
 </details>
@@ -43,7 +43,7 @@
 
 சாதாரண பங்கேற்பு, நம்பிக்கைப் பணி, மேற்பார்வை, ஆட்சி வாக்கு அல்லது பங்குதாரர் பங்கேற்புத் தகுதி வெளியிடப்பட்ட விதிகளும் தற்போதைய சரிபார்க்கக்கூடிய ஆதாரமும் சார்ந்திருக்க வேண்டும், நற்பெயர், அளவு அல்லது பழைய புகழ் மட்டும் அல்ல. [§](definitions/community_and_fairness.md#defp-i10-ordinary-participation)
 
-- ஆட்சி வாக்கு உள்ளிட்ட சாதாரண பங்கேற்பு வெளியிடப்பட்ட விதிகளைப் பூர்த்திசெய்து செயலில் உள்ள பூட்டு இல்லாத அனைவருக்கும் திறந்திருக்கும். விதிகள் பத்தாம் அத்தியாயத்தைப் பின்பற்றி தொடர்ந்து தணிக்கை செய்யக்கூடியதாகவும் தற்போதைய ஆதாரத்துடன் புதுப்பிக்கப்படுவதாகவும் இருக்க வேண்டும். [§6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- ஆட்சி வாக்கு உள்ளிட்ட சாதாரண பங்கேற்பு வெளியிடப்பட்ட விதிகளைப் பூர்த்திசெய்து செயலில் உள்ள பூட்டு இல்லாத அனைவருக்கும் திறந்திருக்கும். விதிகள் பத்தாம் அத்தியாயத்தைப் பின்பற்றி தொடர்ந்து தணிக்கை செய்யக்கூடியதாகவும் தற்போதைய ஆதாரத்துடன் புதுப்பிக்கப்படுவதாகவும் இருக்க வேண்டும். [§6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - உறுதிப்படுத்தப்பட்ட பங்களிப்புகள் 10-B §4 படி பங்களிப்பு அச்சில் நேர்மறைப் பங்களிப்பு இயல்பாகத் தனியே பதிவாகும். அவை அனுமதி அல்லது நம்பிக்கைப் பணியை ஆதரிக்கலாம், தீராத தீங்கை அழிக்கவோ ஈடுசெய்யவோ சராசரியால் குறைக்கவோ மாற்றீடு செய்யவோ முடியாது. மறுமதிப்பீட்டின் வரையறுக்கப்பட்ட பங்கு XXVIII-F இல் உள்ளது. [10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) [§](definitions/standing.md#defa34-contribution-nature) [§4.4](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) [XXVIII-F](#article-xxviii-f-violations-and-standing-locks)
 
 சில நம்பிக்கை அல்லது அபாயப் பணிகளுக்கு பதினொன்றாம் அத்தியாயம் §3.2 படி நிரூபிக்கப்பட்ட திறன் தேவை. [§3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)

@@ -12,7 +12,7 @@
 Bağımsız organın karar vericileri yeterlik eşiğini geçen duyarlı varlıklar arasından kurayla seçilir. Organı yönlendirmek isteyen kimse üyeleri seçemesin diye seçim veya yetkili tercihi kullanılmaz.
 
 - **Havuza giriş:**
-  - **Yeterlik eşiği:** organ her karar koltuğu için [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) uyarınca rol ölçütlerini ve yeterlik standartlarını yayımlar
+  - **Yeterlik eşiği:** organ her karar koltuğu için [19-E §3](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) uyarınca rol ölçütlerini ve yeterlik standartlarını yayımlar
     - **Eşiği geçmek:** aday aynı alt bölümün gerektirdiği statü kilidi kontrolünden sonra o koltuk için [11 §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) standardını karşılar.
     - **Yalnız hazırlık:** eşik yalnız hazırlığı ölçer, sponsorluk, itibar veya [11-A §4.2](subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping) tarafından yasaklanan herhangi bir nedenle dışlayamaz.
     - **Göreve özgü alanlar:** her bağımsız organın alt çekirdeği §3 içindeki standart yeterlik kaydında görev alanlarını belirtir.
@@ -26,7 +26,7 @@ Bağımsız organın karar vericileri yeterlik eşiğini geçen duyarlı varlık
   - **Kura:** herkesin denetleyebileceği açık kura
     - **Yürüten:** Seçim Bürosu [7-A §7](subcore_07.010_electoral_office.md#7-public-draws) uyarınca organın onayladığı havuzdan kura çeker, havuzu değiştiremez.
     - **Diğer kuralar:** Büronun kendi kurası ve başka organa verilen kura alt çekirdek 7-A §3 veya ilgili metne göre yapılır.
-    - **Bütünlük:** kura [20 §3.1](core_20.000_governance.md#31-mechanism-families-auditability-and-pluralism) şartını karşılar.
+    - **Bütünlük:** kura [20 §3.1](core_18.000_governance.md#31-mechanism-families-auditability-and-pluralism) şartını karşılar.
     - **Önceden yöntem:** yöntem ve rastgelelik kaynağı havuz kapanmadan yayımlanır.
     - **Açık ve tekrarlanabilir:** gözlemciler katılabilir, herkes tekrarlayıp aynı sonucu alabilir.
     - **Sonuç yayımlanır:** havuz büyüklüğü ve sonuç birlikte yayımlanır.
@@ -36,7 +36,7 @@ Bağımsız organın karar vericileri yeterlik eşiğini geçen duyarlı varlık
     - **Açığa eğitim:** Kamu Yedek Bürosu sürekli personel sayılarını izleyerek açığı görür ve bildirim beklemeden [7-M §5.4](subcore_07.130_public_backup_office.md#54-thin-candidate-pools) uyarınca eğitimi o alanlara yöneltir.
     - **Kestirme yok:** eşik düşürülemez veya doğrudan atama yapılamaz.
     - **Geçici karşılama:** koltuk [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) uyarınca karşılanır.
-  - **Diğer yöntemler:** belirleyen metin ancak kuranın neden koltuğu dolduramadığını yayımlarsa, örneğin havuz çok küçükse, başka yöntem kullanabilir. [20 §3.2](core_20.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) uyarınca alternatif atama yayımlanır, itiraza ve rotasyona açık olur ve diğer tüm şartları karşılar.
+  - **Diğer yöntemler:** belirleyen metin ancak kuranın neden koltuğu dolduramadığını yayımlarsa, örneğin havuz çok küçükse, başka yöntem kullanabilir. [20 §3.2](core_18.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) uyarınca alternatif atama yayımlanır, itiraza ve rotasyona açık olur ve diğer tüm şartları karşılar.
 - **Kuradan sonra:**
   - **Süreler:** sabit, kademeli ve yenilenemez. Eski üye tam bir süre geçince havuza dönebilir.
   - **Boşluk:** güncel havuzdan yeni kurayla doldurulur, atamayla değil.

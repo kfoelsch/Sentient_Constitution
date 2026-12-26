@@ -11,7 +11,7 @@ AI 지원 번역 초안, 미검토. 영어 원문 `definitions/adoption_and_tran
 - 하위 근거:
   - [제13장 §3.1 게이트 경로 효과의 합산 금지](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (13.000 §3.1) (*게이트키퍼 확인은 기록 관리자를 조회한다. 채택 헌장은 그 관리자와 문의할 사무실을 채택자가 지정하는 곳이다*);
   - [Subcore 10-B §7](../../../../../../../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7) (*기록 보관 및 열람 권한*); 그리고
-  - [제22장 §12.2](../../../../../../../core_22.000_amendment_ratification.md#122-adoption-document) (22.000 §12.2) (*채택 문서는 채택 행위를 기록하며 별개의 문서다*).
+  - [제21장 §12.2](../../../../../../../core_20.000_amendment_ratification.md#122-adoption-document) (21.000 §12.2) (*채택 문서는 채택 행위를 기록하며 별개의 문서다*).
 - 클러스터 구성요소: 없음. 이 항목은 연속성 영역에서 독립적으로 적용됩니다.
 - 다음 항목과 함께 읽기:
   - [채택 전환 기록](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record),
@@ -63,7 +63,7 @@ AI 지원 번역 초안, 미검토. 영어 원문 `definitions/adoption_and_tran
     - 채택 헌장을 채택, 인증 또는 채택 전환 완료의 증거로 제시하는 것; 또는
     - 사무실이나 역할 연락처 대신 특정 감각 존재의 연락처를 공개하는 것.
   - **부차적 위반:**
-    - [제22장 §12.4 채택 전환 기록 및 채택 헌장](../../../../../../../core_22.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter)의 검토 주기 내 확인되지 않아 채택 헌장이 공개되지 않거나, 찾을 수 없거나, 기능하지 않거나, 오래된 상태인 경우;
+    - [제21장 §12.4 채택 전환 기록 및 채택 헌장](../../../../../../../core_20.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter)의 검토 주기 내 확인되지 않아 채택 헌장이 공개되지 않거나, 찾을 수 없거나, 기능하지 않거나, 오래된 상태인 경우;
     - 지정된 관리자 또는 연락처가 확인 응답 기간 내 답변하지 않는 경우;
     - 항목이 헌장 역할 지도와 모순되는 경우;
     - 부여된 신뢰 수준에 공표된 이유가 없는 경우; 또는

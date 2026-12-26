@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 9903fc88da961ae819b4f796b650031de4a5e93c86a34eca3aef6463a8ac7b65 -->
-<!-- canonical-section-sha256: 1e057d3b133ba74691154e53ba012e2e875fc2d7c4aca5d1ec14f7fe9d0123d1 -->
+<!-- canonical-section-sha256: 716b5656cb9f968f7a98b7f36e54d905993fdaa2d5a001ebf9c34dff5fce1234 -->
 <!-- source-title: Article XXV-B: Refuge from Non-Compliance -->
 <!-- source-anchor: #article-xxv-b-refuge-from-non-compliance -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -43,4 +43,4 @@
   - **第I-A条**（*環境上の前提条件と生態系の完全性*）を狭めてはなりません。
   - 継続居住が生存、尊厳、権利最低基準へのアクセス、操作からの自由を重大に損なう場合、**移動と移転**を消滅させてはなりません。
 
-[XXIV](core_24.000_incorporation.md)
+[XXIV](core_22.000_incorporation.md)

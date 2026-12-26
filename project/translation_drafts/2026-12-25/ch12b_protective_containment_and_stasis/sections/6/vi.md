@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 39d03c3e49583e622b65c3de7cbab8e3177a3470158a464add694c48adfcd592 -->
-<!-- canonical-section-sha256: 574d9761e3a601d9797f8aee03e1b00b8429fef80d920765bafd2c10e07af01f -->
+<!-- source-file-sha256: c51ef4f86c98bb9060653d3b2460c5b0098ecbeebba4b313fc4340640094a5c0 -->
+<!-- canonical-section-sha256: e9a1150c316c7cb0946622b20c1d44bcac46bd0fb19a2035ba9c584d60db8624 -->
 <!-- source-title: 6. Tier 2: Long-Term Protective Stasis (Last Resort) -->
 <!-- source-anchor: #6-tier-2-long-term-protective-stasis-last-resort -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Truy vết</span></strong></summary>
 
 - Nguồn trước: [§5 Bậc 1: Giam giữ đang chạy cách ly giới hạn năng lực](#5-tier-1-capability-bounded-air-gapped-running-custody).
-- Đọc cùng: [Phạm vi Diễn đàn Kỹ thuật](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
+- Đọc cùng: [Phạm vi Diễn đàn Kỹ thuật](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
 
 </details>
 
@@ -22,7 +22,7 @@
 
 **Tĩnh lưu Bảo vệ Dài hạn** là biện pháp ngăn giữ cuối cùng sau xét xử, chỉ được phép khi giam giữ đang chạy cách ly Bậc 1 được xác minh là không an toàn hay không bền vững nếu không gây hại nghiêm trọng cho người khác:
 
-- **Cần xác minh độc lập chung:** chỉ được ra lệnh Tĩnh lưu Bảo vệ Dài hạn sau kết luận đầy đủ về nội dung và **quyết định chung được công bố** của một [Lĩnh vực Diễn đàn Kỹ thuật](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) và nhóm diễn đàn lợi ích chính rằng:
+- **Cần xác minh độc lập chung:** chỉ được ra lệnh Tĩnh lưu Bảo vệ Dài hạn sau kết luận đầy đủ về nội dung và **quyết định chung được công bố** của một [Lĩnh vực Diễn đàn Kỹ thuật](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) và nhóm diễn đàn lợi ích chính rằng:
   - nguy hiểm đã xác minh vẫn còn;
   - giam giữ đang chạy cách ly giới hạn năng lực Bậc 1 không thể ngăn hại nghiêm trọng cho người khác một cách an toàn hoặc không thể duy trì mà không gây hại nghiêm trọng cho chủ thể khác; và
   - không biện pháp ít hạn chế hơn nào bảo vệ người khác.

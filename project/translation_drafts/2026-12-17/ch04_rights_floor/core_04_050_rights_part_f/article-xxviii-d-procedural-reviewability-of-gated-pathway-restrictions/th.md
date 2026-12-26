@@ -1,7 +1,7 @@
 <!--
 locale: th
 source_file_sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5
-source_section_sha256: 2894ce29f6ba1af8559ba2777a3d2e3e457285bc300ee21c3a7fac5dfef4f7ea
+source_section_sha256: 8e5c957801dfd655e8970ccb4c458544ebe6264de6dd3ebe3311b0a4dfca626b
 source_title: Article XXVIII-D: Procedural Reviewability of Gated-Pathway Restrictions
 source_anchor: #article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions
 status: AI-assisted draft; requires human review
@@ -11,7 +11,7 @@ status: AI-assisted draft; requires human review
 <summary><strong><span style="color: #2563eb;">ที่มา</span></strong></summary>
 
 - หลักการต้นทาง: [บทที่สอง §7 เสรีภาพ](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) และ [บทที่สอง §12.1.5 หลักการจำกัดที่แคบที่สุด มีกรอบเวลา และตรวจสอบได้](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)
-- ปลายทาง: [บทที่สิบเอ็ด §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) (*เกณฑ์สมรรถนะและการรับรอง*); [บทที่สิบเจ็ด §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (17.000 §4) (*การคุ้มครองชั่วคราว*)
+- ปลายทาง: [บทที่สิบเอ็ด §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) (*เกณฑ์สมรรถนะและการรับรอง*); [บทที่สิบหก §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection) (16.000 §4) (*การคุ้มครองชั่วคราว*)
 - อ่านร่วมกับ: [บทบัญญัติ XXVIII-C](#article-xxviii-c-standing-forums-and-record-supervision) (*เวทีสถานะและการกำกับดูแลบันทึก*); [บทบัญญัติ XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*การมีส่วนช่วย เกณฑ์สมรรถนะ และคุณสมบัติเส้นทางที่มีด่าน*); [บทบัญญัติ XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*การละเมิดและการล็อกสถานะ*); **บทบัญญัติ XXIX-B** (*ระดับขั้นต่ำของข้อจำกัด*)
 +</details>
 +
@@ -32,7 +32,7 @@ status: AI-assisted draft; requires human review
 +
 +- **ล็อกสถานะหลังยืนยันการละเมิด:** การ [ล็อกสถานะ](definitions/standing.md#defa311-standing-lock) หลังพบการละเมิดที่ยืนยันแล้ว ([บทบัญญัติ XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*การละเมิดและการล็อกสถานะ*));
 +- **เปลี่ยนขีดความสามารถที่ไม่ใช่การลงโทษ:** จำกัดหรือถอนการรับรองสมรรถนะหลังสอบซ้ำไม่ผ่าน หรือมีการเปลี่ยนแปลงขีดความสามารถที่เกี่ยวข้องกับบทบาทซึ่งยืนยันแล้ว โดยไม่มีการกระทำผิด ([บทบัญญัติ XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*การมีส่วนช่วย เกณฑ์สมรรถนะ และคุณสมบัติเส้นทางที่มีด่าน*); [บทที่สิบเอ็ด §3.2 เกณฑ์สมรรถนะและการรับรอง](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances));
-+- **การคุ้มครองชั่วคราวระหว่างพิจารณา:** ข้อจำกัดคุ้มครองชั่วคราวขณะคดียังเปิด ก่อนยืนยันข้อเท็จจริงใด ๆ ([บทที่สิบเจ็ด §4 การคุ้มครองชั่วคราว](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection)); สำหรับการใช้เส้นทางที่มีด่านของผู้มีสำนึกรู้ที่ระบุชื่อ หมายถึง [การพักชั่วคราว](definitions/accountability_and_redress.md#defa-s113-interim-hold) ตาม [บทที่สิบเจ็ด §4 การพักเส้นทางของผู้มีสำนึกรู้ที่ระบุชื่อระหว่างพิจารณา](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
++- **การคุ้มครองชั่วคราวระหว่างพิจารณา:** ข้อจำกัดคุ้มครองชั่วคราวขณะคดียังเปิด ก่อนยืนยันข้อเท็จจริงใด ๆ ([บทที่สิบหก §4 การคุ้มครองชั่วคราว](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection)); สำหรับการใช้เส้นทางที่มีด่านของผู้มีสำนึกรู้ที่ระบุชื่อ หมายถึง [การพักชั่วคราว](definitions/accountability_and_redress.md#defa-s113-interim-hold) ตาม [บทที่สิบหก §4 การพักเส้นทางของผู้มีสำนึกรู้ที่ระบุชื่อระหว่างพิจารณา](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
 +
 +ในทุกกรณี ระบบต้องใช้[**หลักการจำกัดที่แคบที่สุด มีกรอบเวลา และตรวจสอบได้**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) และต้อง:
 +

@@ -1,5 +1,5 @@
 <!-- locale: ru -->
-<!-- source-file-sha256: 05191fd1580d82edb370310a335bc446e87c8d1853dae7940edfd9b80920dc9d -->
+<!-- source-file-sha256: c8a7d090599f4dbe051240c9afcdc288e20fea39798a7ba17d2d68ad88e1f3b6 -->
 <!-- canonical-section-sha256: f32b564c074a73f6fbe1d4134613d28a74c530f5f129ba23bc9ebe603fba003c -->
 <!-- source-title: 5.3 Rights-Floor and Article Inputs -->
 <!-- source-anchor: #53-rights-floor-and-article-inputs -->

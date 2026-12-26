@@ -17,19 +17,19 @@
     - [উপ-অধ্যায় 8-D §3 ফোরামের প্রক্রিয়া](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#3-forum-process) (S8-D §3);
     - [অধ্যায় 6 §3 চার-আসনের সাংবিধানিক শর্ত](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3), [§6 প্রকাশিত আসনবিন্যাস, শূন্যতা ও প্রতিস্থাপন](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution), [§7 আনুপাতিক পরিসর ও একীভূত হোস্টিং](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) এবং [§10 পরবর্তী প্রক্রিয়ার সঙ্গে সম্পর্ক](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes);
   - **ফোরামের নিয়ম:**
-    - [অধ্যায় 17 §3.3 প্রাতিষ্ঠানিক ফোরাম](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (17.000 §3.3);
-    - [অধ্যায় 16 §6 স্থানান্তর, একত্রীকরণ ও নিজ বিচারে নিষেধ](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (21.000 §6) (*ফোরামের মধ্যে নিজবিচার নিষেধের নিয়ম*);
+    - [অধ্যায় 16 §3.3 প্রাতিষ্ঠানিক ফোরাম](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (16.000 §3.3);
+    - [অধ্যায় 15 §6 স্থানান্তর, একত্রীকরণ ও নিজ বিচারে নিষেধ](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (20.000 §6) (*ফোরামের মধ্যে নিজবিচার নিষেধের নিয়ম*);
   - **কর্মের নথি:**
     - [গুরুত্বপূর্ণভাবে বাধ্যতামূলক কাজের নথি](definitions/governance_architecture.md#defa-s34-materially-binding-act-record).
 - পরবর্তী সূত্র:
   - [§4](#4-certification-outcomes);
   - [উপ-অধ্যায় 9-F §3](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record);
   - [উপ-অধ্যায় 9-F §4](subcore_09.060_institutional_alignment_certification_records_recertification.md#4-recertification-and-reopening);
-  - [অধ্যায় 16](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000).
+  - [অধ্যায় 15](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (20.000).
 - একসঙ্গে পড়ুন:
   - [সনদের ভূমিকা মানচিত্র](definitions/systems_institutions_charters.md#defc-s92-charter-role-map);
-  - **CF-16.415** (*পথনির্দেশ, স্থানান্তর, সিদ্ধান্তের প্রশ্ন ও প্রতিনিধিদের আচরণ*);
-  - **CF-16.425** (*সততার সুরক্ষা, দখল প্রতিরোধ ও নিজবিচার নিষেধে সহায়তা*);
+  - **CF-15.415** (*পথনির্দেশ, স্থানান্তর, সিদ্ধান্তের প্রশ্ন ও প্রতিনিধিদের আচরণ*);
+  - **CF-15.425** (*সততার সুরক্ষা, দখল প্রতিরোধ ও নিজবিচার নিষেধে সহায়তা*);
   - [উপ-অধ্যায় 6-A §8 নিজের তদন্ত নয়](subcore_06.010_constitutional_lanes.md#8-no-self-investigation).
 
 </details>

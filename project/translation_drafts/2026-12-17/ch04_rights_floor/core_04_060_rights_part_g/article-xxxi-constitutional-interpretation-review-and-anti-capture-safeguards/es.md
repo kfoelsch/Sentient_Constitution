@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 152e7f0021e04049645c0e52a8daf48992018b1261d1d2ca05f49e030de6218f -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
+<!-- canonical-section-sha256: d1118281e4eef67e51b50e55413d086aecf78aa169c1452b691b1eab53f92d33 -->
 <!-- source-title: Article XXXI: Constitutional Interpretation, Review, and Anti-Capture Safeguards -->
 <!-- source-anchor: #article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
-- **Forum supervision:** [Capítulo Dieciséis](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) — Constitutional Forum-family routing and supervision implement this Article without substituting forum process for the interpretive floors stated here.
+- **Forum supervision:** [Capítulo Quince](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) — Constitutional Forum-family routing and supervision implement this Article without substituting forum process for the interpretive floors stated here.
 - **General anti-capture floor:** [**Article XV-A** (*Non-Capture Structure*)](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure), [**Article XV-B** (*Procedural Integrity and External Review*)](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review), and [**Article XV-C** (*Removal for Cause and Revalidation*)](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) — the independence and anti-capture safeguards for all governance bodies.
 - **Challenge and justice:** Read with **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and [**Article XXIX** (*Justice After Verified Violation*)](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation).
 - **Non-entrenchment:** [**Artículo XXXII-A** (*No atrincheramiento y posibilidad de revisión*)](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) — periodic revalidation under **Article XXXI-D** (*Destitución por causa justificada y no atrincheramiento*) read with non-entrenchment discipline.
@@ -52,7 +52,7 @@
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
 - [Conflict Integrity, Anti-Capture, and Anti-Corruption](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)
-- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal)
+- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal)
 
 </details>
 
@@ -60,7 +60,7 @@
 
 *En términos sencillos: **Artículo XXXI** (*Interpretación, revisión y salvaguardias contra la captura constitucional*) es el foro de quién puede decir qué significa la constitución. Cuando surgen cuestiones constitucionales, la respuesta debe provenir de los foros constitucionales designados, no de quien sea más ruidoso, más poderoso o más conveniente para la institución. Sus decisiones deben estar escritas con razones reales, abiertas a un desafío independiente y protegidas contra la captura por parte de un solo bloque. No pueden ampliar su propio poder, cerrar la revisión o utilizar la "reestructuración" para castigar la disidencia.*
 
-Final **constitucional** La interpretación debe seguir siendo autorizada, limitada, auditable y cuestionable. La autoridad interpretativa se delega a **Constitucional** foros sólo dentro de los límites de este artículo, [Capítulo Dieciséis](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases), y el **Pila de autoridad y jerarquía interna** grupo. Deben permanecer anclados a lo declarado. **constitucional** razones (no necesidad autoafirmada, conveniencia institucional o reclamos de experiencia exclusiva) y nunca deben operar como base para una concentración de poder no revisable.
+Final **constitucional** La interpretación debe seguir siendo autorizada, limitada, auditable y cuestionable. La autoridad interpretativa se delega a **Constitucional** foros sólo dentro de los límites de este artículo, [Capítulo Quince](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases), y el **Pila de autoridad y jerarquía interna** grupo. Deben permanecer anclados a lo declarado. **constitucional** razones (no necesidad autoafirmada, conveniencia institucional o reclamos de experiencia exclusiva) y nunca deben operar como base para una concentración de poder no revisable.
 
 Este artículo establece **pisos constitucionales** para autoridad interpretativa, revisión y salvaguardias anti-captura bajo el [Dos objetivos constitucionales](core_00.000_preamble.md#two-constitutional-aims):
 

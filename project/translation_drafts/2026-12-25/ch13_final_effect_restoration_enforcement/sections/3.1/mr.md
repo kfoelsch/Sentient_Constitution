@@ -43,11 +43,11 @@
 
 **अपवाद व सार्वजनिक प्रदर्शन:**
 
-- **मर्यादित अपवाद:** अलिप्ततेचे नियम व [प्रकरण सतरा §5 वेळेवर निराकरण, महत्त्वाचे स्तर व विलंबविरोधी शिस्त](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) मधील कालमर्यादांनुसार केवळ त्या कार्यवाहीसाठी पुढील कार्यवाह्यांनाच मार्गांमधील नोंदी पाहता येतात:
-  - ताबा किंवा नमुन्याच्या दाव्यांची तपासणी करणारे [सचोटी मंच](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums);
+- **मर्यादित अपवाद:** अलिप्ततेचे नियम व [प्रकरण सोळा §5 वेळेवर निराकरण, महत्त्वाचे स्तर व विलंबविरोधी शिस्त](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) मधील कालमर्यादांनुसार केवळ त्या कार्यवाहीसाठी पुढील कार्यवाह्यांनाच मार्गांमधील नोंदी पाहता येतात:
+  - ताबा किंवा नमुन्याच्या दाव्यांची तपासणी करणारे [सचोटी मंच](core_15.000_forum_families_escalation_timeliness_support.md#35-integrity-forums);
   - [प्रकरण चौदा](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) मधील निर्धारण पुनरावलोकन;
   - [§5.4 चुकवेगिरीविरोध व अंतर्निहित अधिकार तपासणी](#54-anti-evasion-and-look-through-authority) नुसार प्रत्यक्ष नियंत्रणाची तपासणी; आणि
-  - [उपमूल 19-C घरगुती हिंसा व सक्तीचे नियंत्रण](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control) नुसार संरक्षण आदेश, विभक्ती कुलूप किंवा सक्तीच्या नियंत्रणाच्या कार्यवाह्या.
+  - [उपमूल 18-C घरगुती हिंसा व सक्तीचे नियंत्रण](subcore_18.030_domestic_violence_and_coercive_control.md#subcore-18-c-domestic-violence-and-coercive-control) नुसार संरक्षण आदेश, विभक्ती कुलूप किंवा सक्तीच्या नियंत्रणाच्या कार्यवाह्या.
 
-  [उपमूल 19-D हिंसेच्या धोक्यातील व्यक्ती व वाचलेल्यांसाठी संरक्षण](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors) नुसार वाचलेल्या व्यक्तीचे स्थान, संपर्क व संरक्षण कार्यवाहीचे तपशील सीलबंद राहतात. [उपमूल 10-B §6.2 संबंधित स्थान नोंदींचे परस्पर संदर्भ](subcore_10.020_standing_assessment.md#62-related-standing-record-cross-references) मधील संबंधित स्थान नोंदींचे परस्पर संदर्भ राहतात; ते नोंदींचे दुवे आहेत, संमिश्र गुणांकन नव्हे.
+  [उपमूल 18-D हिंसेच्या धोक्यातील व्यक्ती व वाचलेल्यांसाठी संरक्षण](subcore_18.040_violence_risk_and_survivor_safeguards.md#subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors) नुसार वाचलेल्या व्यक्तीचे स्थान, संपर्क व संरक्षण कार्यवाहीचे तपशील सीलबंद राहतात. [उपमूल 10-B §6.2 संबंधित स्थान नोंदींचे परस्पर संदर्भ](subcore_10.020_standing_assessment.md#62-related-standing-record-cross-references) मधील संबंधित स्थान नोंदींचे परस्पर संदर्भ राहतात; ते नोंदींचे दुवे आहेत, संमिश्र गुणांकन नव्हे.
 - **सार्वजनिक LEQU प्रदर्शन:** उल्लंघन अक्ष व योगदान अक्षाचे क्रमांक जीवाचे सर्वसाधारण गुणधर्म म्हणून प्रकाशित होत नाहीत. ते स्थान नोंदीत, मंच कार्यवाहीत, क्रमांक त्या मार्गाचा कायदेशीर इनपुट असेल तेव्हा द्वारपालाला प्रकटीकरणात आणि 5 किंवा अधिक क्रमांकाच्या उल्लंघनासाठी [§3.3 उल्लंघन निष्कर्षांची सार्वजनिक सूचना](#33-public-notice-of-violation-findings) नुसार त्या घटनेच्या सार्वजनिक सूचनेत दिसतात.

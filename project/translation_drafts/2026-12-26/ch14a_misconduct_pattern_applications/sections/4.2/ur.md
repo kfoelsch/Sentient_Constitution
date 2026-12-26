@@ -1,6 +1,6 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: e75a9751a2c33e992150ee1a234b8946c9f859703b2ff7effe81cf19c18ad5cb -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 6efb80b179dd225c5643a78eab554bafb6448645b646d95d814a9328d9c2f60c -->
 <!-- source-title: 4.2 Flooding the Zone and Contest-Pathway Denial -->
 <!-- source-anchor: #42-flooding-the-zone-and-contest-pathway-denial -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,12 +12,12 @@
 <summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
 
 - **ماخذ:**
-  - بالائی متن: [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*معیارات کا مجموعہ*); [سولھواں باب](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*طے شدہ فورم، ابتدائی ترجیحی جانچ، منتقلی اور یکجائی، ناجائز فائدے کی روک تھام اور عبوری تلافی، تعین کے جائزے کو منتقل کیے بغیر عملی جواب*).
+  - بالائی متن: [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*معیارات کا مجموعہ*); [سولھواں باب](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*طے شدہ فورم، ابتدائی ترجیحی جانچ، منتقلی اور یکجائی، ناجائز فائدے کی روک تھام اور عبوری تلافی، تعین کے جائزے کو منتقل کیے بغیر عملی جواب*).
   - زیریں متن: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*خلاف ورزی کے محور کے مقامات 7–9 کا تعین*); [§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd) (*حتمی ACMD جاری کرنے کا خصوصی اختیار*).
 - **رہنمائی اور مطالعہ:**
   - موضوع کی رہنمائی (ساتھ پڑھنا لازم): [باب دوازدہم §4.5 خصوصی پابندیاں](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*اعتراض کے راستے یا معلوماتی دائرے کو بھرنے کے لیے سوال 3 کے مشروط راستے کے تالے کی رہنمائی، صرف عمومی تالے*).
   - ساتھ پڑھیں: [اعتراض پذیری](definitions/accountability_and_redress.md#defa-s17-contestability) اور [شفافیت](definitions/transparency_and_audit.md#defo17-transparency) میں **باب سوم**. جہاں اعتراض کے راستے کا قابل استعمال ہونا اور اشاعت اہم ہوں۔
-  - فورم کے عملی امور: [باب شانزدہم §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) تا [§6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) ابتدائی ترجیحی جانچ، یکجائی اور نمائندہ طریقے کے لیے.
+  - فورم کے عملی امور: [باب پانزدہم §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) تا [§6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) ابتدائی ترجیحی جانچ، یکجائی اور نمائندہ طریقے کے لیے.
 - **الگ نمونہ:**
   - الگ نمونہ: [§4.3](#43-info-sphere-zone-flooding) معلوماتی دائرے کو بھرنے کا احاطہ کرتا ہے.
 

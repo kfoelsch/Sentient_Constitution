@@ -1,6 +1,6 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 207e553efe3f5cc822236b18346d5cf6bbdf52c2368071dd0f6b07a4f9afda60 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 610fb07049793f54a1e416b8bddde527d6f383905233a83d0fb71d7b6e139c0d -->
 <!-- source-title: 6.2.6 Criteria Routing -->
 <!-- source-anchor: #626-criteria-routing -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -20,6 +20,6 @@
 
 [§6.2 प्रवर्तन से इनकार, दमन या अभियोजन न करने का आचरण](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) **नहीं** करता:
 - अनिवार्य अभियोजन का नियम बनाना; या
-- अध्याय सोलह, **CF-16.435** (*स्वतंत्र जाँच सेवा और अभियोजन संबंध*), या अंगीकृत कार्यान्वयन से अभियोजन, जाँच या मंच-संबंधी कार्यों को हटाना।
+- अध्याय पंद्रह, **CF-15.435** (*स्वतंत्र जाँच सेवा और अभियोजन संबंध*), या अंगीकृत कार्यान्वयन से अभियोजन, जाँच या मंच-संबंधी कार्यों को हटाना।
 
 यह इस फ़ाइल के मौजूदा ACMD मानदंडों और उचित प्रक्रिया के सुरक्षा उपायों में नामित प्रतिरूप के मूल्यांकन को भेजता है।

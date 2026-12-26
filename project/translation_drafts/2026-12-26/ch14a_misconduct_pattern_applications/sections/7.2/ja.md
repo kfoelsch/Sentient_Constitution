@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 952c3f71fdd22e38754bf2080912d1ee08d558738884fef1c73b6c5d005fa190 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 742706d910cf45821fa771932f88c7e5b1491b7fd5bcdb0c8193476a1c69b556 -->
 <!-- source-title: 7.2 Infrastructure Denial, Destruction, or Dependency Cutoff Conduct -->
 <!-- source-anchor: #72-infrastructure-denial-destruction-or-dependency-cutoff-conduct -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -24,7 +24,7 @@
       - [第XVII-A条](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline)（*信頼性と信頼に値することの基準*）；
       - [第XVIII条](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification)（*監査、透明性、独立検証*）、および採用された
     - **管理責務：**
-      - **[CS-20.305 — 重要制度の管理](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)**、**[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)**（*制度のライフサイクル*）、**[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery)（*制度分類の仕組み*）と[サブコア8-A — 制度分類](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**のインフラ、依存、信頼性、分類の管理で実質的に関連するもの。
+      - **[CS-19.305 — 重要制度の管理](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)**、**[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)**（*制度のライフサイクル*）、**[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery)（*制度分類の仕組み*）と[サブコア8-A — 制度分類](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**のインフラ、依存、信頼性、分類の管理で実質的に関連するもの。
 - **関連類型と振り分け：**
   - 関連類型：インフラ支配が取り込みや依存の濫用を生む場合は[§7.1](#71-concentration-based-subversion-criteria-interaction)、行為が命令、自動化、技術的執行による場合は[§5.2](#52-unlawful-or-unconstitutional-command-conduct)、その行為への説明責任が抑圧される場合は[§6.2](#62-enforcement-refusal-suppression-or-non-prosecution-conduct)。
   - 主題の振り分け（必須併読）：[第12章 §4.5 特別ロック](core_12.000_violation_consequences.md#45-special-locks)（12.000 §4.5）（*インフラ拒絶または依存遮断のための質問3の制限経路ロックの振り分け — 一般ロックのみ*）。
@@ -227,6 +227,6 @@
 本節は次を**行わない**。
 - 公共事業所有権の一般規則を作ること；
 - すべての排除や安全管理を禁じること；または
-- インフラ運用を第4章、第16章、採用された制度手順、実施法から移すこと。
+- インフラ運用を第4章、第15章、採用された制度手順、実施法から移すこと。
 
 指定された類型の評価を、本ファイルの既存のACMD基準と適正手続の保護措置に付す。

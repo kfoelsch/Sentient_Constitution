@@ -1,6 +1,6 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 53832a1511ba3c8e35f91d1446950ddcb0348ff6795759991992eef84b7cc224 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: dfbae532949e5dae9b75774a8548e0c25c7ca4aa7400e1c81dc2ebc7b6676d48 -->
 <!-- source-title: 5.2 Unlawful or Unconstitutional Command Conduct -->
 <!-- source-anchor: #52-unlawful-or-unconstitutional-command-conduct -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,7 +19,7 @@
   - **பன்னிரண்டாம் அத்தியாயம்:**
     - [பன்னிரண்டாம் அத்தியாயம் §4.4.4](core_12.000_violation_consequences.md#444-collective-accountability) (12.000 §4.4.4) (*கூட்டுப் பொறுப்பேற்பும் உடன்பட்ட பங்கேற்பும்*);
     - [பன்னிரண்டாம் அத்தியாயம் §4.4.3](core_12.000_violation_consequences.md#443-duty-to-resist) (12.000 §4.4.3) (*சட்டவிரோத அல்லது அரசியலமைப்பு எதிர்ப்பு அறிவுறுத்தல்களை எதிர்க்கும் கடமை*).
-- ஒருமைப்பாடு மற்றும் ஆட்சிச் சூழல்: இறுதி பதினான்காம் அத்தியாய வகைப்பாடு முதன்மைப் பங்காக இருக்கையில் ஒருமைப்பாட்டுக் குடும்ப வழிமுறைக்கு [பதினாறாம் அத்தியாயம்](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000), ஆட்சி அதிகாரம், பொறுப்பாண்மை அல்லது பங்கின் செல்லுபடி கணிசமாகத் திரிக்கப்படும்போது [இருபது அத்தியாயம்](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000), சட்டவிரோத அல்லது அரசியலமைப்பு எதிர்ப்பு உத்தரவு பாதுகாக்கப்பட்ட உரிமைகள், எதிர்ப்பு, ஆய்வு அல்லது நிவாரணத்தைப் பாதிக்கையில் உரிமைக் குறைந்தபட்சத்திற்கு [நான்கு அத்தியாயம்](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000).
+- ஒருமைப்பாடு மற்றும் ஆட்சிச் சூழல்: இறுதி பதினான்காம் அத்தியாய வகைப்பாடு முதன்மைப் பங்காக இருக்கையில் ஒருமைப்பாட்டுக் குடும்ப வழிமுறைக்கு [பதினைந்தாம் அத்தியாயம்](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000), ஆட்சி அதிகாரம், பொறுப்பாண்மை அல்லது பங்கின் செல்லுபடி கணிசமாகத் திரிக்கப்படும்போது [இருபது அத்தியாயம்](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000), சட்டவிரோத அல்லது அரசியலமைப்பு எதிர்ப்பு உத்தரவு பாதுகாக்கப்பட்ட உரிமைகள், எதிர்ப்பு, ஆய்வு அல்லது நிவாரணத்தைப் பாதிக்கையில் உரிமைக் குறைந்தபட்சத்திற்கு [நான்கு அத்தியாயம்](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000).
 - இவற்றுடன் படிக்கவும்:
   - **பொறுப்புக்கூறல்:**
     - [பொறுப்புடைமை](definitions/apex_accountability_leg.md#accountability),

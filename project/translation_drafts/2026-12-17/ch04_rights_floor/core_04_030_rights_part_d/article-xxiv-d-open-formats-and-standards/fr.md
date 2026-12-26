@@ -1,6 +1,6 @@
 <!-- locale: fr -->
 <!-- source-file-sha256: 30aaee79b095b24cbd057860d84040a195bccddc41fef8d7cb3a85d30ee36501 -->
-<!-- canonical-section-sha256: b7f81fa4093649afedb1449f73a318b649e120f09691ad4b4ba5bb2f9c4ab0a9 -->
+<!-- canonical-section-sha256: 1214656add031928ceb02b4a24561889a28a36feaf97d0ef1d5a22353ed3e632 -->
 <!-- source-title: Article XXIV-D: Open Formats and Standards -->
 <!-- source-anchor: #article-xxiv-d-open-formats-and-standards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -52,7 +52,7 @@ Le présent Article établit le plancher relatif aux formats ouverts pour les sy
 
   La commodité, les économies de coûts d’exploitation ou l’avantage des acteurs en place ne justifient pas à eux seuls un format fermé. Un format fermé dont l’effet principal est d’empêcher la sortie ou le changement contrevient à l’**Article XXIV-C** (*Règle contre le verrouillage*).
 - **Transition d’adoption :** Un système déjà exploité lorsque le présent sous-article commence à s’appliquer doit divulguer un plan de migration et satisfaire aux obligations d’interopérabilité, de formats internes et de données publiques par défaut dans un délai d’**un an**.
-  - Les adoptants peuvent fixer une autre période de transition d’adoption pour certaines classes de systèmes, avec une justification publiée, par l’incorporation prévue au [Chapitre vingt-quatre](core_24.000_incorporation.md).
+  - Les adoptants peuvent fixer une autre période de transition d’adoption pour certaines classes de systèmes, avec une justification publiée, par l’incorporation prévue au [Chapitre vingt-trois](core_22.000_incorporation.md).
   - Une prolongation n’est possible en circonstances exceptionnelles qu’avec une justification documentée, révisable et limitée dans le temps selon les exigences applicables de justification.
   - L’obligation de sortie n’est pas soumise à la transition d’adoption.
 - **Portée et limites :**

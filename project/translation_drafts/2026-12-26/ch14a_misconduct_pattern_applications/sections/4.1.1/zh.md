@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 15417de324d3f6a69f49a6f81a970bc50b27d0d811f7d649b274f57a91e31cf9 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: edce84461773a66d173b072183870b517c7aa630a495cf4dc38a3b80f29d2e9c -->
 <!-- source-title: 4.1.1 Rights-Floor Waiver Conduct -->
 <!-- source-anchor: #411-rights-floor-waiver-conduct -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -17,4 +17,4 @@
   - 宪法要求的**可审计性**或**可质疑性**；或
   - 实现这些保障所需的**地位**。
 - 条件若使这些保障的使用失效、缩窄或受抑制，且无法以**必要性**和**比例性**证明正当，即属涵盖范围（见**第二章**和**第三章**）。
-- 采纳文件本身不在此范围。**第二十二章**规定其有效性规则。
+- 采纳文件本身不在此范围。**第二十一章**规定其有效性规则。

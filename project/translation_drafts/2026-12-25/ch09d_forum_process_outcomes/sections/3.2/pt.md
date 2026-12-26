@@ -1,6 +1,6 @@
 <!-- locale: pt -->
 <!-- source-file-sha256: 3a256a1039d7152d7e9a5b13341424b4338407bf67b32913c839dfc6b5ac737f -->
-<!-- canonical-section-sha256: 03e0fc8f5a8e3748634bd3b73b936fa2ff44e81d293afdd4b2ebb3ef1fde2c03 -->
+<!-- canonical-section-sha256: 5fe1d164133aec4597fc796d94b7beabd5fa5dc5e71fd5aa5dd962e4d7181c3a -->
 <!-- source-title: 3.2 Forum Roles and Sequence -->
 <!-- source-anchor: #32-forum-roles-and-sequence -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -14,7 +14,7 @@
 A sequência de supervisão de [Subnúcleo 8-D §3.2 Sequência de supervisão](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) e [Subnúcleo 8-D §3.1 Supervisão do fórum e funções dos componentes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) aplica-se com as mudanças expostas integralmente em [Subnúcleo 9-C §4 Funções e sequência dos fóruns](subcore_09.030_institutional_certification_seats_sequence_readiness.md#4-forum-roles-and-sequence). Suas garantias são:
 
 - **Quem lidera e quem é parte:**
-  - **A integridade lidera:** um Fórum de Integridade lidera cada certificação, salvo se o capítulo dezesseis atribuir outra liderança lícita para o interesse principal. O fórum líder nunca ocupa o assento de registro no mesmo ato.
+  - **A integridade lidera:** um Fórum de Integridade lidera cada certificação, salvo se o capítulo quinze atribuir outra liderança lícita para o interesse principal. O fórum líder nunca ocupa o assento de registro no mesmo ato.
   - **A instituição é sempre parte:** é parte necessária de sua própria certificação e os Fóruns Institucionais têm autoridade sobre os componentes de seu mandato, escopo, classe, deveres e conduta relativa ao Piso de Direitos.
 - **Sistemas e vozes:**
   - **Sistemas são encaminhados, não decididos:** uma questão de componente pertencente a um sistema é decidida na certificação desse sistema, nunca na da instituição.

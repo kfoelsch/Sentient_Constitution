@@ -12,7 +12,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Связи</span></strong></summary>
 
-- Предшествующие положения: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [Глава 17 §5.1 — Чрезвычайные меры и бремя продолжения](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [стандартное временное положение](core_02.020_interaction_interpretation.md#default-interim-posture).
+- Предшествующие положения: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [Глава 16 §5.1 — Чрезвычайные меры и бремя продолжения](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [стандартное временное положение](core_02.020_interaction_interpretation.md#default-interim-posture).
 - Последующие положения: процессы реагирования на инциденты, сдерживания, выпуска, продолжения и последующей проверки в назначенных текстах реализации.
 - Читайте вместе с:
   - [Своевременность](definitions/apex_timeliness_leg.md#timeliness-constitutional);

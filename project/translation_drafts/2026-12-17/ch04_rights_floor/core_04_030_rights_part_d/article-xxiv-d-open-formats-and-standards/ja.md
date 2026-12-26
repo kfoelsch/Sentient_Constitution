@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 30aaee79b095b24cbd057860d84040a195bccddc41fef8d7cb3a85d30ee36501 -->
-<!-- canonical-section-sha256: b7f81fa4093649afedb1449f73a318b649e120f09691ad4b4ba5bb2f9c4ab0a9 -->
+<!-- canonical-section-sha256: 1214656add031928ceb02b4a24561889a28a36feaf97d0ef1d5a22353ed3e632 -->
 <!-- source-title: Article XXIV-D: Open Formats and Standards -->
 <!-- source-anchor: #article-xxiv-d-open-formats-and-standards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -54,7 +54,7 @@
 
   利便性、運用者のコスト削減、既存利用の継続だけではクローズド形式を正当化できません。退出や切替えを妨げることを主な効果とするクローズド形式は、**Article XXIV-C**（ロックイン防止規則）に反します。
 - **採用移行：** 本サブ条項が初めて適用される時点ですでに稼働しているシステムは、原則として1年以内に移行計画を開示し、相互運用性、内部形式、公開データに関する義務を満たさなければなりません。
-  - 採用者は、[第24章](core_24.000_incorporation.md)への組み込みを通じ、システム区分ごとに異なる採用移行期間を、公表された正当化とともに定めることができます。
+  - 採用者は、[第23章](core_22.000_incorporation.md)への組み込みを通じ、システム区分ごとに異なる採用移行期間を、公表された正当化とともに定めることができます。
   - 例外的事情がある場合、適用される正当化責任の要件に沿った、文書化され、審査可能で、期限のある正当化によってのみ延長を認められます。
   - 退出の義務は採用移行の対象外です。
 - **適用範囲と限界：**

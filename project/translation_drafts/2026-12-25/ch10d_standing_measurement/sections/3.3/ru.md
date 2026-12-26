@@ -1,5 +1,5 @@
 <!-- locale: ru -->
-<!-- source-file-sha256: ea0ca0b79dfa47394eda875aa282c7e9e457e98ac85f36c69b6e38b8ea17ac8c -->
+<!-- source-file-sha256: b490b6dd860c73c0e127655e13b1c8c8f4dbb6d538b1011ab719b62659459dac -->
 <!-- canonical-section-sha256: c037126a8a10e177b2723b6228145149350ace220fecaa1ffc90a65f7c8be5a0 -->
 <!-- source-title: 3.3 Question 2 Only — Scope and Routing -->
 <!-- source-anchor: #33-question-2-only--scope-and-routing -->

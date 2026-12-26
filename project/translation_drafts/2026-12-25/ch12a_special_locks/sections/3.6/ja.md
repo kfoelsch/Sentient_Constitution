@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 77b0b809e112e26ceb9f823c89818268b3ef9e450f6a0cca8a246be5fd80e108 -->
-<!-- canonical-section-sha256: e5dc73963a552c0d9399340d2437ac07048716f91a780e3bd5540dbefca72adb -->
+<!-- canonical-section-sha256: d71cbe01fb4beff121e2dc5ca29c728471c59695e34626d0f03b8a9e94a68ff2 -->
 <!-- source-title: 3.6 Dissolution Reformation Lock -->
 <!-- source-anchor: #36-dissolution-reformation-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,7 +13,7 @@
 
 **発動条件:** 次のいずれかの最終命令により制限が設定される。
 
-- [副編12-C §9 解散](subcore_12.030_consequence_orders_dissolution.md#9-dissolution)に基づく最終解散命令。**CF-16.445 §6**（*性能閾値と警告*）の解散または解体閾値を超えたフォーラムの終了命令を含む。あるいは
+- [副編12-C §9 解散](subcore_12.030_consequence_orders_dissolution.md#9-dissolution)に基づく最終解散命令。**CF-15.445 §6**（*性能閾値と警告*）の解散または解体閾値を超えたフォーラムの終了命令を含む。あるいは
 - [副編12-C §11 帰結命令下のシステム](subcore_12.030_consequence_orders_dissolution.md#11-systems-under-consequence-orders)に基づくシステムの廃止命令。
 
 **制限の対象**

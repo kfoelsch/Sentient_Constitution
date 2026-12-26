@@ -1,6 +1,6 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: ae29c5a5e9bb8c12ab7935b078fb0bc19fa13319d10420bcfe902367efd4d80a -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: b59435053398b136d9bd085f0c97edce8b109b5b654a61e0aff7cee7a5dc1e8d -->
 <!-- source-title: 3.2.2 Governance-Voting and Stakeholder-Participation Pathways -->
 <!-- source-anchor: #322-governance-voting-and-stakeholder-participation-pathways -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,5 +12,5 @@
 
 दोनों नामित नियंत्रित मार्ग अलग हैं।
 
-- **शासन मतदान** में शासन के मतदान और [अध्याय बीस §6.1 अधिकार और पात्रता](core_20.000_governance.md#61-entitlement-and-eligibility) के अंतर्गत तुलनीय वैधता-तंत्र से बाध्यकारी सामूहिक चुनाव में सहभागिता आती है, जिसमें **आधारभूत संवैधानिक चुनाव** भी है। इसमें पहले से अधिकृत प्रणाली, संस्था या सीमित निर्णय क्षेत्र में हितानुपाती आवाज शामिल **नहीं** है।
+- **शासन मतदान** में शासन के मतदान और [अध्याय उन्नीस §6.1 अधिकार और पात्रता](core_18.000_governance.md#61-entitlement-and-eligibility) के अंतर्गत तुलनीय वैधता-तंत्र से बाध्यकारी सामूहिक चुनाव में सहभागिता आती है, जिसमें **आधारभूत संवैधानिक चुनाव** भी है। इसमें पहले से अधिकृत प्रणाली, संस्था या सीमित निर्णय क्षेत्र में हितानुपाती आवाज शामिल **नहीं** है।
 - **हितधारक सहभागिता** में हितानुपाती मत, बाध्यकारी हितधारक चुनाव और [हितधारक का भार](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) तथा [बाध्यकारी हितधारक चुनाव](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice) के अंतर्गत तुलनीय हितधारक प्रणाली सहभागिता मार्ग आते हैं। यह स्वयं [हितधारक](definitions/collective_choice_and_association.md#defp-s61-stakeholder) की स्थिति नहीं मिटाती, और **शासन मतदान** प्रतिबंध का विकल्प नहीं है।

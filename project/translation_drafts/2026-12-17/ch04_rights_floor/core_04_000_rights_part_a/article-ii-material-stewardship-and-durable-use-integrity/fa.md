@@ -1,6 +1,6 @@
 <!-- locale: fa -->
 <!-- source-file-sha256: 65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc -->
-<!-- canonical-section-sha256: b1f49c0d9a9e37c3e514dc8416b1dd5258aa95123033cbf55a744bf812f6842b -->
+<!-- canonical-section-sha256: a8205c6b03a7de8b98010bf0e8d60f90a0080035c549db75f36f3ed9b1f5947e -->
 <!-- source-title: Article II: Material Stewardship and Durable-Use Integrity -->
 <!-- source-anchor: #article-ii-material-stewardship-and-durable-use-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,4 +34,4 @@
 
 **گواهی:** هرگاه رفتار یک سامانه یا نهاد این ماده را فعال کند، گواهی هم‌ترازی آن را طبق [زیرساختار 8-B §6.7 ارزیابی نگهداشت منابع مادی و استفاده پایدار](subcore_08.020_system_alignment_certification_evaluation.md#67-material-stewardship-and-durable-use-evaluation) ارزیابی می‌کند. گواهی این کف را اعمال می‌کند و آن را محدود نمی‌کند.
 
-**واگذار به متن اجرا:** محصولات مشمول **ماده II** (*نگهداشت مسئولانه منابع مادی و یکپارچگی استفاده پایدار*)، صلاحیت تعمیر و نگهداری، آستانه‌های فعال‌سازی وظایف و ترتیبات امانت و توقف برای محصولات متوقف‌شده به متن اجرایی مصوب طبق [فصل بیست و چهارم](core_24.000_incorporation.md) واگذار می‌شوند.
+**واگذار به متن اجرا:** محصولات مشمول **ماده II** (*نگهداشت مسئولانه منابع مادی و یکپارچگی استفاده پایدار*)، صلاحیت تعمیر و نگهداری، آستانه‌های فعال‌سازی وظایف و ترتیبات امانت و توقف برای محصولات متوقف‌شده به متن اجرایی مصوب طبق [فصل بیست و سوم](core_22.000_incorporation.md) واگذار می‌شوند.

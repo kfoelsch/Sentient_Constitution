@@ -1,4 +1,4 @@
-<!-- Locale: fa | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: 8639437a14e843f23dcc7181888ed34f1baa0f2d9a4a041752c389bafc26bcc6 | Source title: Article XXXI-D: Removal for Cause and Non-Entrenchment | Source anchor: #article-xxxi-d-removal-for-cause-and-non-entrenchment | AI-assisted, unreviewed -->
+<!-- Locale: fa | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: 6af2c749196e71eac9e2629a7b63714cdec155803748d515709ce02b74267aea | Source title: Article XXXI-D: Removal for Cause and Non-Entrenchment | Source anchor: #article-xxxi-d-removal-for-cause-and-non-entrenchment | AI-assisted, unreviewed -->
 
 <a id="article-xxxi-d-removal-for-cause-and-non-entrenchment"></a>
 
@@ -27,6 +27,6 @@
 
 - **برکناری به دلیل موجه و منع بهانه‌تراشی:** اعضا و اعضای پنل **فروم قانون اساسی** فقط طبق حداقل **برکناری به دلیل موجه** در [**ماده XV-C** (*برکناری به دلیل موجه و اعتبارسنجی مجدد*)](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) قابل برکناری‌اند و حداقل **منع بهانه‌تراشی** آن ماده به‌طور کامل درباره آن‌ها اعمال می‌شود. به‌ویژه، نباید از برکناری، بازسازی ساختار یا طراحی مجدد پنل‌ها یا نهادهای **فروم قانون اساسی** برای خنثی‌کردن استقلال، پایان‌دادن به بازبینیِ در جریان، تلافیِ مخالفت تفسیریِ با حسن نیت یا محدودکردن حقوق اعتراض استفاده کرد.
 - **اعتبارسنجی دوره‌ای:** طراحی نهادی **فروم قانون اساسی** — و **نهادهای پذیرنده‌ای** که ترکیب، عملیات و مسیرهای اعتراض آن را اداره می‌کنند — باید طبق برنامه‌های منتشرشده دوباره اعتبارسنجی شود و هرگز نامحدود رها نشود:
-  - **انطباق عملیاتی:** طبق دوره بازبینی طبقه A در [فصل هفدهم §5 دوره بازبینی](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) بررسی می‌شود (فاصله صدور گواهی 3 ماه و ممیزی میان‌دوره‌ای در روز 45)؛
+  - **انطباق عملیاتی:** طبق دوره بازبینی طبقه A در [فصل شانزدهم §5 دوره بازبینی](core_15.000_forum_families_escalation_timeliness_support.md#review-cadence) بررسی می‌شود (فاصله صدور گواهی 3 ماه و ممیزی میان‌دوره‌ای در روز 45)؛
   - **طراحی و روش‌های نهادی:** در هر **فاصله بازبینی روش‌ها** طبق [فصل هفتم §6.4 ممیزی و اعتراض](core_07.000_independent_bodies.md#64-audit-and-challenge) بررسی می‌شود؛ و
   - **اعتبارسنجی و بازبینی سریع‌شده:** هرگاه خطر تسخیر یا شکست حقوق اعتراض به‌طور مادی اثبات شود، طبق [**ماده XXXII-A** (*منع تثبیت و امکان بازنگری*)](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) بی‌درنگ تسریع می‌شود؛ در صورت تأیید، بازنگری طراحی الزامی است.

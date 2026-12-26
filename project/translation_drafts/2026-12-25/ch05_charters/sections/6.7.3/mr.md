@@ -1,6 +1,6 @@
 <!-- locale: mr -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 1eaf951ef48be27056dee64aac2deb37a5692be322f2ab38b5019922efddad78 -->
+<!-- canonical-section-sha256: af05efbf1acde4d68463dd670a129c32313ff135e8497204da1045bad70e7bc8 -->
 <!-- source-title: 6.7.3 If Events Remove the Last Qualified Substitute -->
 <!-- source-anchor: #673-if-events-remove-the-last-qualified-substitute -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,6 +19,6 @@
 
   - **कमाल मर्यादा:** Tier A साठी 7 दिवस, Tier B साठी 14, Tier C साठी 30 आणि Tier L साठी 60 दिवस([§3.6](#36-if-a-system-charter-or-institutional-charter-is-missing) मधील निराकरण-कालखंड).
 
-  - **Tier A आपत्कालीन स्थिती:** जीव किंवा गंभीर अधिकार धोक्यात असलेल्या Tier A आपत्कालीन स्थितीत [17 §5](core_17.000_forum_families_escalation_timeliness_support.md#time-scale-settings) (*काल-मापन स्तर*) मधील संरक्षणात्मक कृतीची 3 दिवसांची मर्यादा ही तपासणी-मुदतीची मूलभूत मर्यादा आहे.
+  - **Tier A आपत्कालीन स्थिती:** जीव किंवा गंभीर अधिकार धोक्यात असलेल्या Tier A आपत्कालीन स्थितीत [17 §5](core_15.000_forum_families_escalation_timeliness_support.md#time-scale-settings) (*काल-मापन स्तर*) मधील संरक्षणात्मक कृतीची 3 दिवसांची मर्यादा ही तपासणी-मुदतीची मूलभूत मर्यादा आहे.
 
   - **गठन-तपासणी पूर्ण होईपर्यंत:** पर्याय एकट्याने कोणतीही बंधनकारक कृती करू शकत नाही.

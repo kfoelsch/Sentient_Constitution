@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
-<!-- canonical-section-sha256: aa44168f67ce69884668670b38d5c1fef782e2902c24190e149baee2b46b84c1 -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
+<!-- canonical-section-sha256: 0b399b11024a3f53005f93a458fd3481d625da55f480081f3a84cb8db7feed62 -->
 <!-- source-title: 3. Four Seats in an Institutional Certification -->
 <!-- source-anchor: #3-four-seats-in-an-institutional-certification -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,7 +25,7 @@
 - **[সূচনা আসন](definitions/governance_architecture.md#defa-s32-initiating-seat):** প্রতিষ্ঠান-এর শাসনকারী কর্তৃপক্ষ।
   - **ভূমিকা:** এটি প্রত্যয়ন চায় বা প্রমাণ দিতে-হওয়া প্রস্তাবক।
   - **শর্তে খোলা প্রত্যয়ন-পর্ব:** প্রধান ফোরাম-এর আদেশে তা খোলে এবং শাসনকারী কর্তৃপক্ষ প্রস্তাবকই থাকে।
-- **[যাচাই বা অনুমোদন আসন](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat):** ফলাফলের জন্য প্রধান ফোরাম এবং নিজ নিজ সিদ্ধান্তের জন্য প্রতিটি অংশের কর্তৃপক্ষ, [উপ-অধ্যায় 9-D §3.2 ফোরামের ভূমিকা ও ক্রম](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) ও ষোড়শ অধ্যায় অনুযায়ী নির্ধারিত।
+- **[যাচাই বা অনুমোদন আসন](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat):** ফলাফলের জন্য প্রধান ফোরাম এবং নিজ নিজ সিদ্ধান্তের জন্য প্রতিটি অংশের কর্তৃপক্ষ, [উপ-অধ্যায় 9-D §3.2 ফোরামের ভূমিকা ও ক্রম](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) ও পঞ্চদশ অধ্যায় অনুযায়ী নির্ধারিত।
   - **আসন নির্ধারণ:** [সনদের ভূমিকা মানচিত্র](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) এই আসন নির্ধারণ করে না।
   - **প্রতিষ্ঠান যা করতে পারে না:** নিজের যাচাইকারী কর্তৃপক্ষকে বেছে, নিয়োগ, নিজের নিয়ন্ত্রণাধীন মাধ্যমে অর্থায়ন, বা অপসারণ করতে পারে না।
   - **কে আসনে থাকতে পারে:** প্রতিষ্ঠান-এ কাজ করে, তার মালিকানাধীন, বা তার কাছে জবাবদিহি করে—এমন কেউ প্রতিষ্ঠান-এর প্রত্যয়নে এ আসনে থাকতে পারে না; আসনে থাকা প্রত্যেকের বিষয়ে ফলাফলের সঙ্গে কোনো স্বার্থ-সংঘাতও থাকা চলবে না।

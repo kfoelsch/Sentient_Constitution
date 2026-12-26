@@ -1,6 +1,6 @@
 <!-- locale: ur -->
 <!-- source-file-sha256: 3040c5f0ddd783ee134dfdb4412189759d9653276fd314579ca0ce9de5eb8b03 -->
-<!-- canonical-section-sha256: 109c90f77e2380ae16344a654068f69b3eac3eea682bb89ba3c6c489dbbef5fd -->
+<!-- canonical-section-sha256: 57bdb30dbe3d1d5fa1330cb41795e63e51c8bfabf3a2e6741ba1b238bddc8042 -->
 <!-- source-title: 4. Remedy-System Durability and Parity -->
 <!-- source-anchor: #4-remedy-system-durability-and-parity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -16,7 +16,7 @@
 
 </details>
 
-<strong><span style="color: #2563eb;">عمل درآمد:</span></strong> [تلافی کے نظام اور ادارہ جاتی داد رسی کی صلاحیت](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+<strong><span style="color: #2563eb;">عمل درآمد:</span></strong> [تلافی کے نظام اور ادارہ جاتی داد رسی کی صلاحیت](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity).
 
 *سادہ الفاظ میں، تلافی کے اداروں کو حقیقی عملہ، مالی وسائل اور آزادی درکار ہے، اور تلافی کو کم از کم لاک اور نفاذ جتنی مالی مدد ملنی چاہیے۔*
 
@@ -48,11 +48,11 @@
 
 ان نظاموں کو نیچے کے معیار پورے کرنے ہیں اور ہر ادارے کا اپنا کردار ہے۔
 
-- **وقت:** [باب ہفدہم §5 بروقت تصفیہ، اہمیت کی سطحیں اور تاخیر مخالف ضابطہ](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) کے تحت سطح وار سنگ میل اور عمل کے مراحل کی مدتیں۔
-- **صلاحیت اور پیمائش:** [تکنیکی فورم کے شعبے](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) کے تحت شائع شدہ صلاحیت، پیمائش اور سنگ میل کے معیار۔ تکنیکی فورم یہ معیار مقرر اور برقرار رکھتے ہیں۔ وہ تلافی کے نظاموں یا اداروں کا انتظامی سلسلہ نہیں ہیں۔
-- **کارکردگی کا جواب دہ کون ہے:** عملے، مالی وسائل، زیر التوا کام، جانشینی اور کارکردگی کی جواب دہی [بنیادی داؤ سے متعلق](core_16.000_forum.md#4-default-venue-and-primary-stakes) کے فورم خاندان کے پاس رہتی ہے۔
-  - عموماً [ادارہ جاتی](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) فورم؛ یا
-  - [دیانت](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) فورم جہاں قبضہ، عمل کی ناکامی یا نظام کی ہم آہنگی کا انہدام بنیادی مسئلہ ہو۔
+- **وقت:** [باب شانزدہم §5 بروقت تصفیہ، اہمیت کی سطحیں اور تاخیر مخالف ضابطہ](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) کے تحت سطح وار سنگ میل اور عمل کے مراحل کی مدتیں۔
+- **صلاحیت اور پیمائش:** [تکنیکی فورم کے شعبے](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) کے تحت شائع شدہ صلاحیت، پیمائش اور سنگ میل کے معیار۔ تکنیکی فورم یہ معیار مقرر اور برقرار رکھتے ہیں۔ وہ تلافی کے نظاموں یا اداروں کا انتظامی سلسلہ نہیں ہیں۔
+- **کارکردگی کا جواب دہ کون ہے:** عملے، مالی وسائل، زیر التوا کام، جانشینی اور کارکردگی کی جواب دہی [بنیادی داؤ سے متعلق](core_15.000_forum.md#4-default-venue-and-primary-stakes) کے فورم خاندان کے پاس رہتی ہے۔
+  - عموماً [ادارہ جاتی](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) فورم؛ یا
+  - [دیانت](core_15.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) فورم جہاں قبضہ، عمل کی ناکامی یا نظام کی ہم آہنگی کا انہدام بنیادی مسئلہ ہو۔
 
 جہاں ان سے قابل پیش گوئی طور پر چیلنج یا تلافی بے اثر ہو، درج ذیل اس قاعدے کی خلاف ورزی ہیں۔
 
@@ -64,7 +64,7 @@
   - ایک ناپائیدار دفتر پر انحصار؛ یا
   - سنگ میل حاصل کرنے میں مسلسل ناکامی۔
 
-**دیانت**، **آئینی** یا **ماحول** کے فورموں کی بنچوں، یا حساسیت کی حیثیت کے فیصلے سننے والی **تکنیکی فورم کے شعبوں** کی بنچوں میں کم تقرری اس دفعہ کے تحت پائیداری کی ناکامی ہے۔ اسے [باب بیستم §3.2.5 فورم کی تقرری میں آزادی کی شرط](core_20.000_governance.md#325-forum-appointment-independence-requirement) کے ساتھ پڑھیں۔
+**دیانت**، **آئینی** یا **ماحول** کے فورموں کی بنچوں، یا حساسیت کی حیثیت کے فیصلے سننے والی **تکنیکی فورم کے شعبوں** کی بنچوں میں کم تقرری اس دفعہ کے تحت پائیداری کی ناکامی ہے۔ اسے [باب انیستم §3.2.5 فورم کی تقرری میں آزادی کی شرط](core_18.000_governance.md#325-forum-appointment-independence-requirement) کے ساتھ پڑھیں۔
 
 <a id="remedy-parity-funding-minimum"></a>
 **تلافی کی برابری کے لیے کم از کم مالی وسائل۔** اختیار کنندہ کے زیر انتظام نظاموں کی ہر قسم کے لیے۔
@@ -74,7 +74,7 @@
   - **عوامی اعداد:** تناسب کو [باب دوازدہم §3.4 تلافی کی برابری اور لاک کی پیشگی شرائط](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) کے انتباہی اعداد کے ساتھ شائع کرنا چاہیے۔
 - **برابری سے انحراف اور انتباہ:**
   - **برابری سے انحراف:** برابری سے ہٹنے والے اختیار کنندہ کو چاہیے کہ
-    - [باب بیستم §5.1 نگہبانی کی ہدایت](core_20.000_governance.md#51-stewardship-direction) کے تحت وجوہ درج کرے؛ اور
+    - [باب انیستم §5.1 نگہبانی کی ہدایت](core_18.000_governance.md#51-stewardship-direction) کے تحت وجوہ درج کرے؛ اور
     - انضمام کے ریکارڈ میں دکھائے کہ تلافی کا آغاز اور بحالی کا جائزہ پھر بھی اپنی سطح کی مقررہ مدتوں میں ہو رہے ہیں۔
   - **برابری اور انتباہ الگ رہتے ہیں:**
     - بجٹ کی برابری [باب دوازدہم §3.4 تلافی کی برابری اور لاک کی پیشگی شرائط](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) کے انتباہ کے فعال ہونے کو معاف نہیں کرتی؛ اور

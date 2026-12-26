@@ -14,7 +14,7 @@
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation)
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)
 - [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
-- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Nineteen §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - [Subcore 10-B](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) · [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) · XXVIII-F
 
 </details>
@@ -43,7 +43,7 @@
 
 Tư cách tham gia thông thường, vai trò tín nhiệm, giám sát, biểu quyết quản trị hoặc tham gia của bên liên quan phải dựa vào quy tắc công bố và bằng chứng hiện tại kiểm tra được, không chỉ dựa vào danh tiếng, quy mô hay uy tín quá khứ. [§](definitions/community_and_fairness.md#defp-i10-ordinary-participation)
 
-- Tham gia thông thường gồm biểu quyết quản trị vẫn mở cho người đáp ứng quy tắc công bố và không có khóa hoạt động. Quy tắc theo Chương Mười, luôn kiểm toán được và cập nhật khi bằng chứng hiện tại đổi. [§6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- Tham gia thông thường gồm biểu quyết quản trị vẫn mở cho người đáp ứng quy tắc công bố và không có khóa hoạt động. Quy tắc theo Chương Mười, luôn kiểm toán được và cập nhật khi bằng chứng hiện tại đổi. [§6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - Đóng góp đã xác minh được ghi riêng như Tính chất Đóng góp chỉ tích cực trên trục Đóng góp theo 10-B §4. Nó có thể hỗ trợ công nhận hay vai trò tín nhiệm, nhưng không xóa, bù trừ, bình quân hóa hay thay thế tổn hại chưa giải quyết. Vai trò giới hạn khi đánh giá lại nằm ở XXVIII-F. [10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) [§](definitions/standing.md#defa34-contribution-nature) [§4.4](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) [XXVIII-F](#article-xxviii-f-violations-and-standing-locks)
 
 Một số vai trò tín nhiệm hoặc rủi ro cần kỹ năng chứng minh theo Chương Mười Một §3.2. [§3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)

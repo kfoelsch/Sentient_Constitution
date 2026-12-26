@@ -1,6 +1,6 @@
 <!-- locale: fr -->
 <!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
-<!-- canonical-section-sha256: 2894ce29f6ba1af8559ba2777a3d2e3e457285bc300ee21c3a7fac5dfef4f7ea -->
+<!-- canonical-section-sha256: 8e5c957801dfd655e8970ccb4c458544ebe6264de6dd3ebe3311b0a4dfca626b -->
 <!-- source-title: Article XXVIII-D: Procedural Reviewability of Gated-Pathway Restrictions -->
 <!-- source-anchor: #article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions -->
 
@@ -9,7 +9,7 @@
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
 - En amont : principes du chapitre deux [§7 Liberté](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) et [§12.1.5 Principe des contraintes les moins restrictives, limitées dans le temps et contrôlables](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
-- En aval : [chapitre onze §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) (*Seuils et habilitations de compétence*) ; [chapitre dix-sept §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (17.000 §4) (*Protection provisoire*).
+- En aval : [chapitre onze §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) (*Seuils et habilitations de compétence*) ; [chapitre seize §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection) (16.000 §4) (*Protection provisoire*).
 - À lire avec : [Article XXVIII-C](#article-xxviii-c-standing-forums-and-record-supervision) (*Forums de statut et supervision des dossiers*) ; [Article XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, seuils de compétence et admissibilité aux parcours à accès conditionnel*) ; [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*Violations et blocages de statut*) ; **Article XXIX-B** (*Seuils minimaux des restrictions*).
 </details>
 
@@ -30,7 +30,7 @@ Les restrictions de statut (blocages de statut) ne résultent que de violations 
 
 - **Blocage de statut après une violation vérifiée :** blocage de [statut](definitions/standing.md#defa311-standing-lock) après constat d’une violation ([Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*Violations et blocages de statut*)) ;
 - **Changement de capacité non disciplinaire :** limitation ou retrait d’une habilitation de compétence après l’échec d’un nouveau test ou la vérification d’un changement de capacité pertinent pour le rôle, sans faute ([Article XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, seuils de compétence et admissibilité aux parcours à accès conditionnel*) ; [chapitre onze §3.2 Seuils et habilitations de compétence](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)) ;
-- **Protection provisoire temporaire :** limites protectrices temporaires tant que l’affaire reste ouverte et qu’aucun fait n’est encore vérifié ([chapitre dix-sept §4 Protection provisoire](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection)) ; pour l’usage d’un parcours à accès conditionnel par un être sentient nommé, cela signifie une [suspension provisoire](definitions/accountability_and_redress.md#defa-s113-interim-hold) au titre du [chapitre dix-sept §4 Suspension provisoire du parcours d’un être sentient nommé](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
+- **Protection provisoire temporaire :** limites protectrices temporaires tant que l’affaire reste ouverte et qu’aucun fait n’est encore vérifié ([chapitre seize §4 Protection provisoire](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection)) ; pour l’usage d’un parcours à accès conditionnel par un être sentient nommé, cela signifie une [suspension provisoire](definitions/accountability_and_redress.md#defa-s113-interim-hold) au titre du [chapitre seize §4 Suspension provisoire du parcours d’un être sentient nommé](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
 
 Dans chaque cas, le système doit appliquer le [**Principe des contraintes les moins restrictives, limitées dans le temps et contrôlables**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) et doit :
 

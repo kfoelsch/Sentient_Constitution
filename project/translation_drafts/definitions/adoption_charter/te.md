@@ -11,7 +11,7 @@
 - దిగువస్థాయి:
   - [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (13.000 §3.1) (*గేట్‌కీపర్ తనిఖీలో రికార్డు సంరక్షకుడిని అడుగుతారు; ఆ సంరక్షకుడు, సంప్రదించాల్సిన కార్యాలయాన్ని స్వీకర్త చార్టర్‌లో పేర్కొంటాడు*);
   - [Subcore 10-B §7](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7) (*రికార్డు సంరక్షణ, తెరవడానికి అధికారం*); మరియు
-  - [Chapter Twenty-Two §12.2](../core_22.000_amendment_ratification.md#122-adoption-document) (22.000 §12.2) (*స్వీకరణ పత్రం స్వీకరణ చర్యను నమోదు చేస్తుంది; అది వేరే పత్రం*).
+  - [Chapter Twenty-One §12.2](../core_20.000_amendment_ratification.md#122-adoption-document) (21.000 §12.2) (*స్వీకరణ పత్రం స్వీకరణ చర్యను నమోదు చేస్తుంది; అది వేరే పత్రం*).
 - క్లస్టర్ భాగం: లేదు. ఈ ఎంట్రీ Continuity బ్యాండ్‌లో స్వతంత్రంగా ఉంటుంది.
 - వీటితో కలిపి చదవండి:
   - [Adoption Transition Record](adoption_and_transition.md#defc-i3-adoption-transition-record),
@@ -63,7 +63,7 @@
     - Adoption Charterను స్వీకరణ, ధృవీకరణ లేదా Adoption Transition పూర్తి అయినదానికి రుజువుగా చూపడం; లేదా
     - కార్యాలయం లేదా పాత్ర సంప్రదింపుకు బదులుగా పేరుతో ఉన్న sentient వ్యక్తి సంప్రదింపు వివరాలు ప్రచురించడం.
   - **ద్వితీయ వైఫల్యం:**
-    - Adoption Charter ప్రచురించకపోవడం, కనుగొనలేకపోవడం, పనిచేయకపోవడం లేదా [Chapter Twenty-Two §12.4 Adoption Transition Record and Adoption Charter](../core_22.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter) సమీక్ష వ్యవధిలో ధృవీకరించకపోవడం వల్ల పాతబడిపోవడం.
+    - Adoption Charter ప్రచురించకపోవడం, కనుగొనలేకపోవడం, పనిచేయకపోవడం లేదా [Chapter Twenty-One §12.4 Adoption Transition Record and Adoption Charter](../core_20.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter) సమీక్ష వ్యవధిలో ధృవీకరించకపోవడం వల్ల పాతబడిపోవడం.
     - పేరున్న సంరక్షకుడు లేదా సంప్రదింపు, తనిఖీ-సమాధాన వ్యవధిలో స్పందించకపోవడం.
     - ఎంట్రీలు Charter Role Mapకు విరుద్ధంగా ఉండడం.
     - ప్రకటించిన నమ్మక స్థాయికి ప్రచురిత కారణాలు లేకపోవడం.

@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 1eaf951ef48be27056dee64aac2deb37a5692be322f2ab38b5019922efddad78 -->
+<!-- canonical-section-sha256: af05efbf1acde4d68463dd670a129c32313ff135e8497204da1045bad70e7bc8 -->
 <!-- source-title: 6.7.3 If Events Remove the Last Qualified Substitute -->
 <!-- source-anchor: #673-if-events-remove-the-last-qualified-substitute -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,6 +19,6 @@
 
   - **최장 기간:** Tier A 7일, Tier B 14일, Tier C 30일, Tier L 60일([§3.6](#36-if-a-system-charter-or-institutional-charter-is-missing) 표의 해결 기간).
 
-  - **티어 A 비상사태:** 생명이나 중대한 권리가 걸린 티어 A 비상사태에서 기본 점검 기간은 3일이며, [17 §5](core_17.000_forum_families_escalation_timeliness_support.md#time-scale-settings)(*시간 척도 설정*)의 보호 조치 한도다.
+  - **티어 A 비상사태:** 생명이나 중대한 권리가 걸린 티어 A 비상사태에서 기본 점검 기간은 3일이며, [17 §5](core_15.000_forum_families_escalation_timeliness_support.md#time-scale-settings)(*시간 척도 설정*)의 보호 조치 한도다.
 
   - **성립 심사 완료 전:** 대체자는 단독으로 구속력 있는 조치를 할 수 없다.

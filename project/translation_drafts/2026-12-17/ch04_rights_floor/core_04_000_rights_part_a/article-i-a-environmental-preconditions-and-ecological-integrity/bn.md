@@ -1,6 +1,6 @@
 <!-- locale: bn -->
 <!-- source-file-sha256: 65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc -->
-<!-- canonical-section-sha256: 86cea456977b81d439c3d8b328e3e5fc3d1fb8c036b2fafd1c45370a93261155 -->
+<!-- canonical-section-sha256: eb6990d4f4e08a0528b30e75aafb519c65edc60fe06ccd71c192e851966e1b70 -->
 <!-- source-title: Article I-A: Environmental Preconditions and Ecological Integrity -->
 <!-- source-anchor: #article-i-a-environmental-preconditions-and-ecological-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -42,7 +42,7 @@
 - **পূর্বশর্ত, সততা ও স্থায়িত্ব:** অধ্যায় পাঁচে **পরিবেশগত পূর্বশর্ত**, **পরিবেশগত সততা** ও **স্থায়িত্ব** এই অনুচ্ছেদের অধীনে কার্যকরী।
   - জীবন-রক্ষাকারী প্রাকৃতিক ব্যবস্থার নিজস্ব সাতত্য ও সততার স্বার্থ আছে। সেই স্বার্থ সংজ্ঞ স্বার্থের পাশে ব্যাখ্যাকে অবহিত করে (বায়ু, পানি, মাটি, জলবায়ু, জীববৈচিত্র্য).
   - যে বস্তুগত ক্ষতি এই অনুচ্ছেদ লঙ্ঘন করে — **পরিবেশগত পূর্বশর্ত**, **পরিবেশগত সততা** ও **স্থায়িত্ব**-এর অধীনে বিচার — তা অনুপালনহীন।
-  - গ্রহণকারীর [অঙ্গীকার নথিতে](core_22.000_amendment_ratification.md#122-adoption-document) বা গ্রহণের পরিসরে অন্তর্ভুক্ত বাস্তবায়ন পাঠ্যে থাকা পরিবেশগত নিয়মও যে ক্ষতি লঙ্ঘন করে, তা অসঙ্গতিপূর্ণ।
+  - গ্রহণকারীর [অঙ্গীকার নথিতে](core_20.000_amendment_ratification.md#122-adoption-document) বা গ্রহণের পরিসরে অন্তর্ভুক্ত বাস্তবায়ন পাঠ্যে থাকা পরিবেশগত নিয়মও যে ক্ষতি লঙ্ঘন করে, তা অসঙ্গতিপূর্ণ।
 
 **জীবিত সত্তা:**
 

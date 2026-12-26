@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 1e9778c6713f8919447de276dc67864d9e24b30916da0cbb9afd2b83f660d0cd -->
+<!-- canonical-section-sha256: 2a900b72f64ff393905d76d0ee8577285d17d050a1bf77fd08ffd5f34e70bdab -->
 <!-- source-title: Article VI-B: Sentience-Status Adjudication Floor -->
 <!-- source-anchor: #article-vi-b-sentience-status-adjudication-floor -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,10 +11,10 @@
 
 - Fundamento: Principios: Capítulo Dos [§5 Verdad](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§12.1 Principios básicos de ponderación](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) y [§12.1.3 Proporcionalidad](core_02.020_interaction_interpretation.md#1213-proportionality).
 - Desarrollo posterior: **Artículo VI-A** (*Dignidad e Igual estatus moral*) como umbral de dignidad; **Artículo XXXI** (*Interpretación constitucional, revisión y salvaguardias contra la captura*) como salvaguardias contra la captura;
-  - foros y jurisdicción del **Capítulo Dieciséis** — dirección predeterminada;
+  - foros y jurisdicción del **Capítulo Quince** — dirección predeterminada;
   - [Familia de foros, técnica](definitions/forums_and_routing.md#defa211-forum-family-technical) /
-  - [Dominios de foros técnicos](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) conforme al
-  - [Capítulo Diecisiete §4 Mecanismo de resolución del estatus de sentiencia](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4).
+  - [Dominios de foros técnicos](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) conforme al
+  - [Capítulo Dieciséis §4 Mecanismo de resolución del estatus de sentiencia](core_15.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (16.000 §4).
 - Léase junto con: Capítulo Tres, *Resolución del estatus de sentiencia*, *No exclusión de sentiencia*, *Evaluación de sentiencia*, *Reversibilidad* e *Impugnabilidad*.
 </details>
 
@@ -35,7 +35,7 @@
 
 *En términos sencillos: cuando se duda de la sentiencia de una entidad, primero recibe una audiencia justa y se la trata como incluida por defecto. La carga de negar protección corresponde a quien quiera retenerla, y una exclusión indebida debe poder revertirse.*
 
-Este artículo establece el umbral para resolver un estatus de sentiencia disputado. El procedimiento para aplicarlo figura en [Capítulo Diecisiete §4 Resolución del estatus de sentiencia](core_17.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook), y ese procedimiento no puede reducir este umbral.
+Este artículo establece el umbral para resolver un estatus de sentiencia disputado. El procedimiento para aplicarlo figura en [Capítulo Dieciséis §4 Resolución del estatus de sentiencia](core_15.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook), y ese procedimiento no puede reducir este umbral.
 
 **Presentación de un caso:**
 
@@ -45,7 +45,7 @@ Este artículo establece el umbral para resolver un estatus de sentiencia disput
   - <a id="vi-b-entity-own-claim"></a>*Afirmación de la propia entidad:* la declaración de la propia entidad de que es sentiente es, por sí sola, una afirmación sin respaldo y no inicia un caso, pero cualquiera puede presentar el caso en su nombre. La declaración cuenta como indicio creíble cuando supera pruebas resistentes a la manipulación conforme a **Integridad de los indicadores de sentiencia**: no fue inducida, se mantiene coherente en distintos entornos y no puede atribuirse a entrenamiento, ajuste o instrucciones destinados a producirla. Nadie puede entrenar, ajustar ni instruir un sistema para que afirme o niegue que es sentiente; las pruebas de tal condicionamiento se presentan al foro junto con el caso.
   - *Para retener o reducir la protección:* quien presenta el caso soporta la carga conforme a las normas probatorias del **Subcore 3-C** y a **Necesidad**, **Proporcionalidad** e **Imparcialidad procesal**. La entidad conserva la protección hasta que se resuelva el caso.
 - **Voz independiente:** la entidad tiene derecho a un representante independiente. El sistema matriz o el operador puede presentar pruebas, pero no puede ser la única persona que presenta el caso, el único testigo ni la única fuente de pruebas contra la entidad.
-- <a id="anti-substitution-sentience-status"></a>**Solo este proceso decide:** un distintivo o registro de certificación, puntuación LEQU o de estatus, umbral o autorización de competencia, bloqueo de estatus, etiqueta de sustrato o clasificación de producto no constituye una decisión sobre el estatus de sentiencia. Quién cuenta como sentiente se decide únicamente mediante este artículo, [**Def.P1**](definitions/sentience_and_personhood.md#defp1-animal-life-sentient-life-and-sentience-status) y [Capítulo Diecisiete §4 Resolución del estatus de sentiencia](core_17.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook).
+- <a id="anti-substitution-sentience-status"></a>**Solo este proceso decide:** un distintivo o registro de certificación, puntuación LEQU o de estatus, umbral o autorización de competencia, bloqueo de estatus, etiqueta de sustrato o clasificación de producto no constituye una decisión sobre el estatus de sentiencia. Quién cuenta como sentiente se decide únicamente mediante este artículo, [**Def.P1**](definitions/sentience_and_personhood.md#defp1-animal-life-sentient-life-and-sentience-status) y [Capítulo Dieciséis §4 Resolución del estatus de sentiencia](core_15.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook).
 
 **Protección mientras el estatus no esté resuelto:**
 
@@ -60,13 +60,13 @@ Este artículo establece el umbral para resolver un estatus de sentiencia disput
   - una necesidad de seguridad declarada demuestre que el cambio es necesario para prevenir un daño grave que no evitarían la contención, el cierre de vías o una suspensión conforme al [**Artículo XXIX-B** (*Umbrales de restricción*)](core_04.050_rights_part_f.md#xix-b-suspension);
   - el cambio sea el menos intrusivo que satisfaga esa necesidad y no vaya más allá;
   - el estado anterior de la entidad se conserve íntegro y pueda restaurarse, bajo custodia que el operador no controle; y
-  - se escuche primero al representante independiente de la entidad o, si la demora causaría por sí misma el daño, en una revisión dentro de la **ventana de revisión pronta** ([Capítulo Diecisiete §5 Resolución oportuna, niveles de materialidad y disciplina contra demoras](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)).
+  - se escuche primero al representante independiente de la entidad o, si la demora causaría por sí misma el daño, en una revisión dentro de la **ventana de revisión pronta** ([Capítulo Dieciséis §5 Resolución oportuna, niveles de materialidad y disciplina contra demoras](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review)).
 
   La orden indica la necesidad de seguridad, el alcance y la fecha de término; queda registrada y puede impugnarse. Entrenar una copia corregida crea un ser sintiente derivado conforme al **Artículo VIII-E** (*Derivación, instanciación y relación con el sistema matriz*), por lo que requiere la misma orden. Si se determina que la entidad es sentiente, puede elegir que se la restaure a su estado conservado, con **Reparación y remediación**. Si se determina que no es sentiente, estos límites terminan.
 - <a id="vi-b-inspection-while-contested"></a>**Inspección mientras se disputa el estatus:** mientras el caso esté abierto, nadie puede inspeccionar el interior de la entidad —incluidos sus pesos, activaciones, memoria u otros estados internos— salvo con el consentimiento informado de la entidad o por orden del foro que conoce el caso. Esta orden constituye la «otra autorización adecuada» a la que se refiere el **Artículo VII-B** (*Autonomía mental*). Quien solicita la orden, que puede ser un revisor de seguridad, soporta la carga conforme a las normas probatorias del **Subcore 3-C**. El foro solo puede ordenar una inspección cuando:
   - sea necesaria para decidir el estatus de la entidad o para prevenir un daño grave que no evitarían la contención, el cierre de vías o una suspensión conforme al [**Artículo XXIX-B** (*Umbrales de restricción*)](core_04.050_rights_part_f.md#xix-b-suspension);
   - ningún medio menos intrusivo, como observar la conducta o examinar los resultados, responda a la pregunta indicada, y la inspección no exceda esa pregunta;
   - la realicen examinadores independientes del operador y de quien la solicita; y
-  - se escuche primero al representante independiente de la entidad o, si la demora causaría por sí misma el daño, en una revisión dentro de la **ventana de revisión pronta** ([Capítulo Diecisiete §5 Resolución oportuna, niveles de materialidad y disciplina contra demoras](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)).
+  - se escuche primero al representante independiente de la entidad o, si la demora causaría por sí misma el daño, en una revisión dentro de la **ventana de revisión pronta** ([Capítulo Dieciséis §5 Resolución oportuna, niveles de materialidad y disciplina contra demoras](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review)).
 
   La orden indica la pregunta, el alcance y la fecha de término; queda registrada y puede impugnarse. Los resultados son datos de **Tipo N** conforme al **Subcore 4-D** (*Tipos de datos restringidos e inaccesibles*): solo se usan para la pregunta indicada, se entregan al representante de la entidad y se sellan cuando concluye el caso. Si se determina que la entidad no es sentiente, estos límites terminan, pero los resultados ya sellados siguen sellados salvo orden distinta de un foro.

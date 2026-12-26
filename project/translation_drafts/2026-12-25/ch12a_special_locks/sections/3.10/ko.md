@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: 77b0b809e112e26ceb9f823c89818268b3ef9e450f6a0cca8a246be5fd80e108 -->
-<!-- canonical-section-sha256: 6b46b352c7c2cb40dd1c24ee227d3eaf77ad81c45e96a51411429b4af445e9db -->
+<!-- canonical-section-sha256: 3751be51ff1d61ca36dc4346efdb3cca6b6e6aafb287cd34e08e9852c7cbef99 -->
 <!-- source-title: 3.10 Creation Lock -->
 <!-- source-anchor: #310-creation-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,7 +34,7 @@
 
 - **시정 조건:**
   - 완전한 봉쇄 자금과 영향을 받은 기존 지성체의 구제가 확보되어 이행 중이다([제13장 §5.1 시정 역량과 자금](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding)).
-  - 구조적 안전 및 거버넌스 결함이 시정되고 독립적인 [기술 포럼 영역](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) 감사로 검증된다. 그리고
+  - 구조적 안전 및 거버넌스 결함이 시정되고 독립적인 [기술 포럼 영역](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) 감사로 검증된다. 그리고
   - 독립 복원 판단이 재발 위험의 실질적 감소를 확인한다.
 - **불가결성으로 해제 불가:** 사과·시간 경과·자본·시장 규모 또는 기술적·경제적 불가결성 주장만으로 이 제한을 해제할 수 없다.
 - **단계별:** 엄격히 한정되고 독립 감사된 시험부터 복원하며 이후 더 넓은 실체화 권한을 재개할 수 있다.

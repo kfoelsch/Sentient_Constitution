@@ -16,7 +16,7 @@
   - [§6 Kepercayaan](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
   - [§7.1 Disiplin Pembatasan](core_02.000_values_principles.md#71-limitation-discipline), and
   - [Bab Dua §12.1.5 Prosedur Benturan Hak](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
-- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)(*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (16.000 §5.1)(*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -44,7 +44,7 @@ Setiap penggunaan kekuatan tunduk pada XXVI-A dan setiap alat otonom pada XXVI-B
 
 Setiap lembaga terkait wajib menerbitkan protokol tanggapan yang disetujui melalui proses independen sebelum dibutuhkan. Protokol harus menentukan fakta yang cukup untuk membuka penyelidikan, tindakan yang diizinkan dan pemberi persetujuan masing-masing, batas waktu dan kapan penyelidikan ditutup, cara memberi tahu dan memungkinkan keberatan terduga, serta pemulihan akses, kedudukan, dan catatan pihak yang dibersihkan. Batasnya harus terbuka. Kerahasiaan dapat menyembunyikan metode tertentu dan operasi berjalan, tetapi aturan yang mengikat tetap terbuka.
 
-- Tanpa tindakan di luar aturan. Tindakan yang tidak diizinkan protokol hanya dapat digunakan sebagai tindakan darurat menurut [Bab Enam §8 dan Bab Tujuh Belas §5.1](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) Tindakan itu harus seminimal mungkin, dapat dibalik jika memungkinkan, segera dicatat dan ditinjau independen, serta berakhir otomatis kecuali disetujui secara independen.
+- Tanpa tindakan di luar aturan. Tindakan yang tidak diizinkan protokol hanya dapat digunakan sebagai tindakan darurat menurut [Bab Enam §8 dan Bab Enam belas §5.1](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) Tindakan itu harus seminimal mungkin, dapat dibalik jika memungkinkan, segera dicatat dan ditinjau independen, serta berakhir otomatis kecuali disetujui secara independen.
 
 - Keadaan darurat tidak menulis ulang aturan. Perubahan protokol memerlukan persetujuan independen yang sama dan hanya berlaku ke depan.
 

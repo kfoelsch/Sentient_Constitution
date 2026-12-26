@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 9903fc88da961ae819b4f796b650031de4a5e93c86a34eca3aef6463a8ac7b65 -->
-<!-- canonical-section-sha256: 3914ec473361ec753529520e013c66cc8e392e67a69b3926c09666e514dbc666 -->
+<!-- canonical-section-sha256: abf8727b38ca354ec26b75f7d6c8132ef2f6255c78788a2b6cadf3222f6a8b22 -->
 <!-- source-title: Article XXV-E: Recognized Sentients and Non-Territorial Participation -->
 <!-- source-anchor: #article-xxv-e-recognized-sentients-and-non-territorial-participation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">追跡情報</span></strong></summary>
 
 - 上流：[第二章§7 自由](core_02.000_values_principles.md#7-freedom-bounded-agency)（2.000 §7）および[第二章§16.4 整合的自己組織化](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization)（2.040 §16.4）。
-- あわせて読む：責任主体ゼロを認めない基準は[第XXV-C条](#article-xxv-c-non-statelessness)（*無国籍化の禁止*）、誰が責任を負うかと暫定継続・制限付き地位は[第XXV-D条](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status)（*承認責任、暫定継続、制限付き地位*）、参政権規則は[第X-B条](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)（*統治参加と投票資格*）および[サブコア20-C 投票資格](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement)、貢献に関する地位と能力認可は[第XXVIII条](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)（*地位および参加状況*）、プライバシーと身元の保護は[サブコア4-A データの種類](subcore_04.010_data_types.md#subcore-4-a-data-types)を参照。
+- あわせて読む：責任主体ゼロを認めない基準は[第XXV-C条](#article-xxv-c-non-statelessness)（*無国籍化の禁止*）、誰が責任を負うかと暫定継続・制限付き地位は[第XXV-D条](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status)（*承認責任、暫定継続、制限付き地位*）、参政権規則は[第X-B条](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)（*統治参加と投票資格*）および[サブコア19-C 投票資格](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement)、貢献に関する地位と能力認可は[第XXVIII条](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)（*地位および参加状況*）、プライバシーと身元の保護は[サブコア4-A データの種類](subcore_04.010_data_types.md#subcore-4-a-data-types)を参照。
 </details>
 
 <details>
@@ -38,7 +38,7 @@
   - 独立フォーラムおよび[救済と是正](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation)を利用する。
 
   物理的国境、他国の市民権、物理的な居住の欠如、基盤を理由に、仮想または非領域的な採用共同体で承認を求め、参加し、貢献するsentientを排除してはならない。
-- **非領域的参加と地域領域の参政権：** 承認は基本的権利最低基準上の地位、貢献経路、非領域的な共同体参加を保障する。採用体制が土地、地域インフラ、物理的居住などの領域も統治する場合、**第X-B条**（*統治参加と投票資格*）および[サブコア20-C 投票資格](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement)に従い、純粋に地域的な投票権または物理的受入れを地域的利害や居住に結び付けられる。ただし承認済みsentientの基本的権利、貢献の評価、非領域的参加を減らしてはならない。
+- **非領域的参加と地域領域の参政権：** 承認は基本的権利最低基準上の地位、貢献経路、非領域的な共同体参加を保障する。採用体制が土地、地域インフラ、物理的居住などの領域も統治する場合、**第X-B条**（*統治参加と投票資格*）および[サブコア19-C 投票資格](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement)に従い、純粋に地域的な投票権または物理的受入れを地域的利害や居住に結び付けられる。ただし承認済みsentientの基本的権利、貢献の評価、非領域的参加を減らしてはならない。
 
 **国境を越える安全と多元性：**
 

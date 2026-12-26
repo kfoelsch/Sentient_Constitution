@@ -37,7 +37,7 @@ Un registre officiel existant peut suffire s’il contient tout cela, sans copie
 
 Registre essentiel : chacun dispose de sauvegardes physiques dans des régions séparées auprès de dépositaires indépendants, pour qu’un sinistre, une saisie, un ordre légal ou une captation ne l’efface pas, tout en respectant secret et accès. [registre essentiel](definitions/forums_and_routing.md#defa24-essential-record)
 
-L’urgence change l’ordre : si l’action précède l’approbation selon le chapitre Six §8 et le chapitre Dix-sept §5.1, le motif, la portée, le début et l’expiration sont enregistrés aussitôt ou dès que physiquement possible. La poursuite exige une approbation indépendante également enregistrée. [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)
+L’urgence change l’ordre : si l’action précède l’approbation selon le chapitre Six §8 et le chapitre Seize §5.1, le motif, la portée, le début et l’expiration sont enregistrés aussitôt ou dès que physiquement possible. La poursuite exige une approbation indépendante également enregistrée. [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)
 
 Le secret limite les personnes voyant certaines parties, sans supprimer le registre ni empêcher son usage pour examen indépendant, contestation, correction ou réparation.
 

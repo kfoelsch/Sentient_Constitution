@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: e6df1413c02762fc595acdaed0e763f48a5f245611b087b2270959fb611122ba -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: fb5a615f1f16810f237b559b8f3e0ab99da90219cddc6c157d5d735cfa2ea81e -->
 <!-- source-title: 6.2.5 Independent Preservation and Review -->
 <!-- source-anchor: #625-independent-preservation-and-review -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -43,4 +43,4 @@ Trong trường hợp đó, vụ việc vẫn phải có thể chuyển cho ngư
 - sự tham gia của bên ngoài; hoặc
 - cơ chế dự phòng chống tự xét xử.
 
-Chương Mười Sáu, **CF-16.435** (*Dịch vụ điều tra độc lập và giao diện truy tố*), cùng việc triển khai đã thông qua nêu cách thực hiện.
+Chương Mười lăm, **CF-15.435** (*Dịch vụ điều tra độc lập và giao diện truy tố*), cùng việc triển khai đã thông qua nêu cách thực hiện.

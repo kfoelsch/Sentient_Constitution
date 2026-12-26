@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">追溯</span></strong></summary>
 
-- 权威归属：[Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#class-repair-window)（17.000 §5）（*按类别确定的修复期限*）。
+- 权威归属：[Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_15.000_forum_families_escalation_timeliness_support.md#class-repair-window)（16.000 §5）（*按类别确定的修复期限*）。
 - 上游依据：[Timeliness](apex_timeliness_leg.md#timeliness-constitutional)（将及时性支柱适用于宪法程序的修复）；**Article XXX-C**（*Timely Resolution and Anti-Delay Floor*）。
 - 集群组成部分：无。
 - 搭配阅读：
@@ -33,11 +33,11 @@
   - **范围外：**
     - 关于事项实质的问题争议，这些争议按该事项的重要性层级处理；
     - 有更具体规则另行设定期限的故障；或者
-    - [Subcore 17-B §3 Stage Targets and Outer Bounds](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) 规定的具体数值；这些数值归其各自主题所有，不属于本条目。
+    - [Subcore 15-B §3 Stage Targets and Outer Bounds](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) 规定的具体数值；这些数值归其各自主题所有，不属于本条目。
   - **依赖项：**
     - [Timely Resolution](accountability_and_redress.md#defa-s121-timely-resolution)
     - [Materiality Tier](materiality_and_scrutiny.md#defc-i27-materiality-tier)
-  - 规则载于 [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#class-repair-window)；本条目仅说明 Chapter Three 中的含义。
+  - 规则载于 [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_15.000_forum_families_escalation_timeliness_support.md#class-repair-window)；本条目仅说明 Chapter Three 中的含义。
 <a id="class-repair-window-a"></a>
 - **测量与评估方式**
   - **主要衡量指标：**[Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness)——检查事项是否按照其重要性和紧迫性所要求的时间推进并作出决定。

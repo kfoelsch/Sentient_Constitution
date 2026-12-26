@@ -1,6 +1,6 @@
 <!-- locale: pt -->
 <!-- source-file-sha256: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 -->
-<!-- canonical-section-sha256: a24e780bd8be26a6f1802d3c1b9e0e19196d26b4d1e6a4731b3a2105552dd8f3 -->
+<!-- canonical-section-sha256: 6a5d4b6cb9fc184905dc69369937e79a89dfff15c7b5628397d5f6334d89e602 -->
 <!-- source-title: Article XXXII-B: Periodic Revalidation and Transparent Change -->
 <!-- source-anchor: #article-xxxii-b-periodic-revalidation-and-transparent-change -->
 
@@ -30,5 +30,5 @@ A evolução dos sistemas constitucionais deve permanecer observável, auditáve
 - **Article XXVI** (*Uso da força, poder militar e sistemas coercivos autônomos*);
 - **Article XXVII** (*Segurança, inteligência, poder encoberto e contraespionagem*); and
 - **Article XXVIII** (*Situação e participação*).
-- **Material-change record:** Mudanças materiais devem ter um registro com razões públicas, efeitos esperados e compatibilidade com os Capítulos Vinte e Um a Vinte e Três, quando aplicável.
-- **Anti-bypass:** Under the [**Constitutional No-Bypass Principle**](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle), Segundo o Princípio Constitucional Antibypass, mudanças não podem contornar os mínimos do Piso de Direitos nem as regras para alterar legalmente a Constituição canalizando mudanças substantivas por mecanismos de emergência, implementação ou custódia. Isso inclui o direito à educação centrada em sencientes e direitos básicos iguais; garantias de igualdade de acesso educacional e não discriminação; e, quando aplicável, regras de emenda e ratificação dos Capítulos Vinte e Um a Vinte e Três.
+- **Material-change record:** Mudanças materiais devem ter um registro com razões públicas, efeitos esperados e compatibilidade com os Capítulos Vinte a Vinte e Três, quando aplicável.
+- **Anti-bypass:** Under the [**Constitutional No-Bypass Principle**](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle), Segundo o Princípio Constitucional Antibypass, mudanças não podem contornar os mínimos do Piso de Direitos nem as regras para alterar legalmente a Constituição canalizando mudanças substantivas por mecanismos de emergência, implementação ou custódia. Isso inclui o direito à educação centrada em sencientes e direitos básicos iguais; garantias de igualdade de acesso educacional e não discriminação; e, quando aplicável, regras de emenda e ratificação dos Capítulos Vinte a Vinte e Três.

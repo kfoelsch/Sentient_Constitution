@@ -11,7 +11,7 @@ AI 支援による翻訳草案、未レビュー。英語原文 `definitions/ado
 - 下流の根拠：
   - [第13章 §3.1 ゲート付き経路の効果の集約禁止](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (13.000 §3.1)（*ゲートキーパーの確認では記録管理者に問い合わせる。採択憲章は採択者がその管理者と問い合わせ先の機関を指定する文書*）。
   - [サブコア10-B §7](../../../../../../../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7)（*記録の保管と開示権限*）。
-  - [第22章 §12.2](../../../../../../../core_22.000_amendment_ratification.md#122-adoption-document) (22.000 §12.2)（*採択文書は採択行為を記録する別の文書*）。
+  - [第21章 §12.2](../../../../../../../core_20.000_amendment_ratification.md#122-adoption-document) (21.000 §12.2)（*採択文書は採択行為を記録する別の文書*）。
 - クラスター構成要素：なし。この項目は継続性分野に単独で属します。
 - 以下と併せて読む：
   - [採択移行記録](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record)、
@@ -63,7 +63,7 @@ AI 支援による翻訳草案、未レビュー。英語原文 `definitions/ado
     - 採択、認証、または採択移行完了の証拠として採択憲章を提示すること。
     - 機関または役割の連絡先の代わりに、特定の感覚ある存在の連絡先情報を公開すること。
   - **副次的な違反:**
-    - [第22章 §12.4 採択移行記録と採択憲章](../../../../../../../core_22.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter)の採択憲章審査間隔内に確認されず、未公開、発見不能、無効、または古い状態となること。
+    - [第21章 §12.4 採択移行記録と採択憲章](../../../../../../../core_20.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter)の採択憲章審査間隔内に確認されず、未公開、発見不能、無効、または古い状態となること。
     - 指定された管理者または連絡先が確認回答期間内に返答しないこと。
     - 記載内容が憲章役割マップと矛盾すること。
     - 与える信頼水準に公開された理由がないこと。

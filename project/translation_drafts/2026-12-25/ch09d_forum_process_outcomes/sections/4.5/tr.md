@@ -1,6 +1,6 @@
 <!-- locale: tr -->
 <!-- source-file-sha256: 3a256a1039d7152d7e9a5b13341424b4338407bf67b32913c839dfc6b5ac737f -->
-<!-- canonical-section-sha256: 95d86e5a6a2f10358bcd523bf5e54cf856546ca4613644238ea725afa3f97fd9 -->
+<!-- canonical-section-sha256: e933fedf65c401a588551424fd26cb2032e4c158648ed4b0000183e1b28b8f45 -->
 <!-- source-title: 4.5 Effects of Denial and Revocation for an Institution -->
 <!-- source-anchor: #45-effects-of-denial-and-revocation-for-an-institution -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,7 +28,7 @@
 
      Askıya alma, kayyım yönetimi, yapısal ayrılma veya feshe yalnızca o forum karar verir. Bu dosya hiçbirini oluşturmaz.
    - **Adı belirtilen duyarlı varlık üzerinde yetkili foruma:** bulgu sahici olmayan görev sahibine veya bir duyarlı varlığın ihlal için kurumu kullanmasına dayanıyorsa lider forum olguları o varlık üzerinde yetkili foruma da gönderir.
-   - **Bir kilide veya Geçici Durdurmaya:** doğrulanmış ihlal bulgusu için mesele [Bölüm On İki §4.5 Özel kilitler](core_12.000_violation_consequences.md#45-special-locks) uyarınca Kurumsal Yetki Statüsü Kilidine gider. Kurumsal durum yalnızca [Geçici durdurma](definitions/accountability_and_redress.md#defa-s113-interim-hold) gerekçelerini karşılıyorsa [Bölüm On Yedi §4 Adı belirtilen duyarlı varlığın yolunda geçici durdurma](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) içindeki süreç kullanılır. Durdurma kurumun değil, o duyarlı varlığın yetkisine dayanır.
+   - **Bir kilide veya Geçici Durdurmaya:** doğrulanmış ihlal bulgusu için mesele [Bölüm On İki §4.5 Özel kilitler](core_12.000_violation_consequences.md#45-special-locks) uyarınca Kurumsal Yetki Statüsü Kilidine gider. Kurumsal durum yalnızca [Geçici durdurma](definitions/accountability_and_redress.md#defa-s113-interim-hold) gerekçelerini karşılıyorsa [Bölüm On altı §4 Adı belirtilen duyarlı varlığın yolunda geçici durdurma](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) içindeki süreç kullanılır. Durdurma kurumun değil, o duyarlı varlığın yetkisine dayanır.
 6. **Statü:** yalnızca [Alt öz 9-F §6 Statü ile ilişki](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing) üzerinden. Bu ilk sertifikasyonun reddi için de geçerlidir. Bulgular diğer sonuçlarla aynı koşullarda [Alt öz 9-F §6.2 Her sertifikasyon sonucu](subcore_09.060_institutional_alignment_certification_records_recertification.md#62-every-certification-outcome) uyarınca girdi sağlayabilir.
 
 Sertifikalandırılmadı durumundaki kurum varlığını, Şartını yayımlamayı, çalışmayı ve Alt öz 8-D §4.4.5 (*Kalıcı yasak değil*) koşullarında yeniden başvurmayı sürdürebilir. Yeni maddi yetki yeniden sertifikasyonla onaylanana dek kullanılamaz ([Alt öz 9-F §4.2.2 Yeni maddi yetki için yeniden sertifikasyon](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority)).

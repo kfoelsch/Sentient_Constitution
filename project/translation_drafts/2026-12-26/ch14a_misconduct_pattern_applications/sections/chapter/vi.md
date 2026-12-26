@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 58ad0dd390c35a7f48584357beee2da372545bfc1829c8aabf43b3a0d17afe79 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: cc2ce7e0e9cfc4ffebaf0ecc5be1eccefb6eef9cba4f690f6198e70fbd1d6315 -->
 <!-- source-title: SUBCORE 14-A: ANTI-CONSTITUTIONAL MISCONDUCT — PATTERN APPLICATIONS AND CRITERIA ROUTING -->
 <!-- source-anchor: #subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@
 > - **Quy tắc chống chuyển vị trí:** Tiểu lõi 14-A không lặp lại tiêu chí ACMD, quy tắc áp dụng hay bảo đảm thủ tục của Chương Mười Bốn. Cơ chế vận hành diễn đàn, hệ thống và thể chế vẫn thuộc các chương phụ trách.
 >
 > **Phía trước:** [Chương Mười bốn](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*tiêu chí xác định và bảo đảm*); bản đối chiếu hai lớp của khóa lộ trình có kiểm soát trong Câu hỏi 3 Tiểu lõi 10-F khi được ghi rõ.
-> **Phía sau:** Tích hợp hiệu lực địa vị của Tiểu lõi 10-F sau ACMD cuối cùng; định tuyến và chứng nhận diễn đàn của Chương Mười Sáu.
+> **Phía sau:** Tích hợp hiệu lực địa vị của Tiểu lõi 10-F sau ACMD cuối cùng; định tuyến và chứng nhận diễn đàn của Chương Mười lăm.
 
 </details>
 

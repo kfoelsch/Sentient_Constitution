@@ -1,6 +1,6 @@
 <!-- locale: ur -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 3b0519cbb7041e3d9c563b5a77afa3ddea70216db869aa6ec3284f12d195e367 -->
+<!-- canonical-section-sha256: 0d40b5d3fff64c01e009b2ba718e8443b86ba563a7a798ced31d37bef8ec58e4 -->
 <!-- source-title: Article VIII-D: Large-Scale Creation -->
 <!-- source-anchor: #article-viii-d-large-scale-creation -->
 <!-- translation-status: AI-assisted, unreviewed -->

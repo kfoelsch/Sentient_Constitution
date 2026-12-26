@@ -34,7 +34,7 @@ El reclutamiento, los despliegues de fuerza de emergencia y la responsabilidad p
   - La obligación no puede basarse en características protegidas ni en sus indicadores materiales.
   - Se protegen la objeción de conciencia, las cosmovisiones comparables y el rechazo por conciencia conforme al artículo XI-A (*Libertad de conciencia, religión y cosmovisión comparable*).
   - La coerción por clase de sustrato, como asignar sintientes sintéticos a funciones de combate solo por su clase, incumple la no exclusión por sentiencia.
-- **Normalización bajo la etiqueta de emergencia:** los marcos de emergencia que normalizan de hecho la fuerza manifiesta incumplen el capítulo 17 §5.1 (*Medidas de emergencia y carga de continuidad*) y la disposición de autorización y proporcionalidad del artículo XXVI-A (*Uso de la fuerza, conflicto armado y límites del poder militar*). Incluyen
+- **Normalización bajo la etiqueta de emergencia:** los marcos de emergencia que normalizan de hecho la fuerza manifiesta incumplen el capítulo 16 §5.1 (*Medidas de emergencia y carga de continuidad*) y la disposición de autorización y proporcionalidad del artículo XXVI-A (*Uso de la fuerza, conflicto armado y límites del poder militar*). Incluyen
   - prórroga indefinida;
   - reautorización rutinaria sin revisión sustantiva;
   - ampliación a conductas no urgentes.

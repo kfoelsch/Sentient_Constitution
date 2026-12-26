@@ -16,7 +16,7 @@
 > - 原则来源要求维持职能独立并指向本章的席位架构。 [2 §17.3](core_02.050_governance_incentive_application.md#173-separation-of-duties)
 > - 它规定章程角色图中的机构席位安排、最低人员配置、九类席位、受委托机构组成及调查分离。 [6-A](subcore_06.010_constitutional_lanes.md#subcore-6-a-seats-and-functional-separation)
 > - 实施文本安排席位并使其运作。可以更严格并增加有限的特别权限类型，不得缩减本章。 [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) · [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries)
-> - 第八章将要求用于系统和机构认证，10-B用于资格记录，第十六章和论坛文本用于论坛程序。可以增加特定主题保障，不得以较弱要求替代。 [10-B §7.1](subcore_10.020_standing_assessment.md#71-separation-of-duties) · [corpus_forum.md](corpus_forum.md)
+> - 第八章将要求用于系统和机构认证，10-B用于资格记录，第十五章和论坛文本用于论坛程序。可以增加特定主题保障，不得以较弱要求替代。 [10-B §7.1](subcore_10.020_standing_assessment.md#71-separation-of-duties) · [corpus_forum.md](corpus_forum.md)
 >
 > 阅读顺序: [§1](#1-purpose-role-and-scope) → [§2](#2-why-the-jobs-are-separated) → [§3](#3-four-seat-constitutional-requirement) → [§4](#4-independence-conflict-and-control-lines) → [§5](#5-wrong-seat-routing) → [§6](#6-published-placement-vacancy-and-substitution) → [§7](#7-proportional-scaling-and-merged-hosting) → [§8](#8-emergency-and-urgent-action) → [§9](#9-act-records-and-attributable-handoffs) → [§10](#10-relationship-to-later-processes)
 
@@ -44,8 +44,8 @@
 - 下游:
   - [8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation);
   - [10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
-  - [16](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases);
-  - [20](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship);
+  - [16](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases);
+  - [20](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship);
 - 参照阅读:
   - [2 §19.3](core_02.050_governance_incentive_application.md#193-misalignment-detection);
   - [可归责行为](definitions/accountability_and_redress.md#defa-s12-attributable-action);

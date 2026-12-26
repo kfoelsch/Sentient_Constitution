@@ -1,6 +1,6 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 49f645030920b11f2b721a885aff1d23f1fb3adb6e56fcbc25ca1f2389e8038b -->
-<!-- canonical-section-sha256: 3db473e6600765c097db93deb06e23fcb8497587d12ad4c544cc5e9d9edb75c5 -->
+<!-- source-file-sha256: b0e50d974aad8a2dca24f0a82fd224d9bcecdc653fed7e81e84ce673043bfbe8 -->
+<!-- canonical-section-sha256: 2554df40a87f4e8a6eae4e04967353d200da97cecf724766ab9a3638e807e029 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -35,7 +35,7 @@
   - [فصل سیزدهم](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) اثر نهایی جایگاه، بازگردانی و اجرا را در بر دارد.
 - سابقهٔ جایگاه واجد شرایط محور تخلف در خانه‌های ۷ تا ۹ به [فصل چهاردهم](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) می‌رود که تنها نام‌گذاری سوءرفتار ضدقانون‌اساسی (ACMD) را تعیین می‌کند.
   - اگر پرونده به خانواده‌ای از حمله‌ها در [زیربخش 14-A §3 کاربرد الگو و مسیرگذاری معیارها](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity) شباهت داشته باشد، این پرونده تنها بر پایهٔ سابقهٔ جایگاه راستی‌آزمایی‌شدهٔ شخص ذی‌شعور تصمیم می‌گیرد که آیا او از مسیر مشروط کنار گذاشته شود. فصل چهاردهم جداگانه دربارهٔ ACMD تصمیم می‌گیرد.
-- مجمع‌های [[فصل شانزدهم](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)] این تصمیم‌ها را نظارت می‌کنند. مجمعی که خطای زنجیره یا واقعیت‌های تازهٔ بااهمیت را راستی‌آزمایی کند می‌تواند سابقهٔ جایگاه را کنار بگذارد یا روزآمدی، اصلاح یا جایگزینی آن را بخواهد ([§3.5 تغییر تنها از راه فصل دهم](#35-changes-come-only-through-chapter-ten)).
+- مجمع‌های [[فصل پانزدهم](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)] این تصمیم‌ها را نظارت می‌کنند. مجمعی که خطای زنجیره یا واقعیت‌های تازهٔ بااهمیت را راستی‌آزمایی کند می‌تواند سابقهٔ جایگاه را کنار بگذارد یا روزآمدی، اصلاح یا جایگزینی آن را بخواهد ([§3.5 تغییر تنها از راه فصل دهم](#35-changes-come-only-through-chapter-ten)).
 
 **دامنه:** این پرونده به این ترتیب کار می‌کند و [§4.4 ترتیب پردازش](#44-processing-order) توالی کامل را تعیین می‌کند:
 

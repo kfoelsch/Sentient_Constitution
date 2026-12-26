@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 7f665ed36c7dac273d11a814461ee7debb2a77c7df98e6e1736f2f6a31491961 -->
-<!-- canonical-section-sha256: cf9d7baed5dc645b4298eba0c8646d838f0a421bf26954ee4db9deca16e40f7a -->
+<!-- source-file-sha256: 6cb8f8dddc6ac7e990564b14b443487af3d736dd69a61c1f05da45344415d567 -->
+<!-- canonical-section-sha256: 529111712a0d4f2a17102e13468d5b4f411f91459ba86d977ca87571399945aa -->
 <!-- source-title: 2. Why Institutional Alignment Certification Exists -->
 <!-- source-anchor: #2-why-institutional-alignment-certification-exists -->
 <!-- translation-status: AI-assisted, unreviewed -->

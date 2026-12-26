@@ -4,8 +4,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
-- متولی معیار: [زیرهستهٔ 19-A §3.1 تصمیم‌گیری دربارهٔ اقدام](../subcore_19.010_special_enforcement.md#enforcement-record) (26.000 §3.1) (*سابقهٔ اجرا*).
-- منبع بالادستی: **مادهٔ XXIX** (*عدالت پس از نقضِ تأییدشده*)؛ [فصل نوزدهم §8 ارجاع به اجرای ویژه](../core_19.000_enforcement.md#8-routing-to-special-enforcement) (19.000 §8).
+- متولی معیار: [زیرهستهٔ 18-A §3.1 تصمیم‌گیری دربارهٔ اقدام](../subcore_18.010_special_enforcement.md#enforcement-record) (26.000 §3.1) (*سابقهٔ اجرا*).
+- منبع بالادستی: **مادهٔ XXIX** (*عدالت پس از نقضِ تأییدشده*)؛ [فصل هجدهم §8 ارجاع به اجرای ویژه](../core_17.000_enforcement.md#8-routing-to-special-enforcement) (18.000 §8).
 - جزء خوشه: ندارد.
 - همراه با این موارد خوانده شود:
   - [سابقهٔ پروندهٔ مجمع](forums_and_routing.md#defa25-forum-case-record)،
@@ -35,10 +35,10 @@
   - **خارج از محدوده:**
     - نتیجه و یافته‌هایی که اجرا می‌شوند؛ تصمیم ماهوی آن‌ها را تعیین می‌کند؛
     - [توقف موقت](accountability_and_redress.md#defa-s112-interim-hold)، که تا زمان راستی‌آزمایی واقعیت‌ها اختیاری را محدود می‌کند؛ و
-    - حداقل‌های هر اقدام که [زیرهستهٔ 19-A](../subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) تعیین می‌کند —
+    - حداقل‌های هر اقدام که [زیرهستهٔ 18-A](../subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement) تعیین می‌کند —
     این موارد جایگاه مستقل خود را دارند، نه این مدخل.
-  - اعتراض باید طبق [فصل شانزدهم §5.5 اعتراض به سوابق معتبر](../core_16.000_forum.md#55-contests-of-standing-records) متوجه سابقهٔ معتبری باشد که اقدام بر آن استوار است، نه سابقهٔ اجرا یا یک اقدام منفرد.
-  - قاعده در [زیرهستهٔ 19-A §3.1 تصمیم‌گیری دربارهٔ اقدام](../subcore_19.010_special_enforcement.md#enforcement-record) آمده است؛ این مدخل فقط معنای فصل سوم را بیان می‌کند.
+  - اعتراض باید طبق [فصل پانزدهم §5.5 اعتراض به سوابق معتبر](../core_15.000_forum.md#55-contests-of-standing-records) متوجه سابقهٔ معتبری باشد که اقدام بر آن استوار است، نه سابقهٔ اجرا یا یک اقدام منفرد.
+  - قاعده در [زیرهستهٔ 18-A §3.1 تصمیم‌گیری دربارهٔ اقدام](../subcore_18.010_special_enforcement.md#enforcement-record) آمده است؛ این مدخل فقط معنای فصل سوم را بیان می‌کند.
 <a id="enforcement-record-a"></a>
 - **روش سنجش و ارزیابی**
   - **سنجهٔ اصلی:** [خانوادهٔ سنجش پاسخ‌گویی](apex_accountability_leg.md#measuring-accountability) — *آیا ساختارهای پاداش، قدرت بازار و الزام به پاسخ‌گویی، تکالیف را واقعی نگه می‌دارند؟*

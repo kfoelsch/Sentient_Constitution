@@ -1,6 +1,6 @@
 <!-- locale: pt -->
 <!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
-<!-- canonical-section-sha256: 2894ce29f6ba1af8559ba2777a3d2e3e457285bc300ee21c3a7fac5dfef4f7ea -->
+<!-- canonical-section-sha256: 8e5c957801dfd655e8970ccb4c458544ebe6264de6dd3ebe3311b0a4dfca626b -->
 <!-- source-title: Article XXVIII-D: Procedural Reviewability of Gated-Pathway Restrictions -->
 <!-- source-anchor: #article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
 - Princípios a montante: [Capítulo Dois §7 Liberdade](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) e [Capítulo Dois §12.1.5 Princípio da Restrição Menos Restritiva, Limitada no Tempo e Revisável](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
-- Desdobramentos: [Capítulo Onze §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) (*Critérios de Competência e Autorizações*); [Capítulo Dezessete §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (17.000 §4) (*Proteção Interina*).
+- Desdobramentos: [Capítulo Onze §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) (*Critérios de Competência e Autorizações*); [Capítulo Dezesseis §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection) (16.000 §4) (*Proteção Interina*).
 - Ler em conjunto com: [Article XXVIII-C](#article-xxviii-c-standing-forums-and-record-supervision) (*Fóruns Permanentes e Supervisão dos Registros*); [Article XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribuição, Critérios de Competência e Elegibilidade para Vias Condicionadas*); [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*Violações e Bloqueios de Status*); **Article XXIX-B** (*Limites Mínimos das Restrições*).
 </details>
 
@@ -31,7 +31,7 @@ Restrições de status (bloqueios de status) só decorrem de violações verific
 
 - **Bloqueio de status após violação verificada:** um [bloqueio de status](definitions/standing.md#defa311-standing-lock) após a constatação verificada de uma violação ([Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*Violações e Bloqueios de Status*));
 - **Alteração de capacidade sem caráter disciplinar:** uma autorização de competência limitada ou retirada após reprovação em novo teste ou alteração verificada da capacidade relevante para a função, sem qualquer conduta indevida ([Article XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribuição, Critérios de Competência e Elegibilidade para Vias Condicionadas*); [Capítulo Onze §3.2 Critérios de Competência e Autorizações](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances));
-- **Proteção interina temporária:** limites protetivos temporários enquanto o caso ainda está aberto e nada foi verificado ([Capítulo Dezessete §4 Proteção Interina](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection)); para o uso de uma via condicionada por um ser senciente identificado, isso significa uma [Retenção Interina](definitions/accountability_and_redress.md#defa-s113-interim-hold) nos termos de [Capítulo Dezessete §4 Retenção Interina na Via de um Ser Senciente Identificado](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
+- **Proteção interina temporária:** limites protetivos temporários enquanto o caso ainda está aberto e nada foi verificado ([Capítulo Dezesseis §4 Proteção Interina](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection)); para o uso de uma via condicionada por um ser senciente identificado, isso significa uma [Retenção Interina](definitions/accountability_and_redress.md#defa-s113-interim-hold) nos termos de [Capítulo Dezesseis §4 Retenção Interina na Via de um Ser Senciente Identificado](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
 
 Em cada caso, o sistema deve aplicar o [**Princípio da Restrição Menos Restritiva, Limitada no Tempo e Revisável**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) e deve:
 

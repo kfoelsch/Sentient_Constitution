@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 7f7c20e3d0ef7347849c5a797811d961187430a08048ea6ee704963ee5717fcd -->
+<!-- canonical-section-sha256: d168860d4e8d4a537b5b61ee8adf25f4e628a2ed47763e4dd818d7cba28af713 -->
 <!-- source-title: Article IX-B: Experiential and Derived Data Rights -->
 <!-- source-anchor: #article-ix-b-experiential-and-derived-data-rights -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -58,4 +58,4 @@
 - **[データの種類](subcore_04.010_data_types.md#subcore-4-a-data-types) / [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*情報の種類と取扱い*)**のデータ分類要件
 - 比例性（**第2章**、*憲法上の衝突解決プロセス*、および採択されたガバナンス実装）
 - データが情報圏に入る場合の、**第IX-C条**（*真実に基づく公開と影響の大きい公開の制限*）に基づく公開の真実性、帰属表示、文脈保持の義務
-- 採択された実装文書および[第24章](core_24.000_incorporation.md)の組み込み規則における監査可能性と説明責任の制約 
+- 採択された実装文書および[第23章](core_22.000_incorporation.md)の組み込み規則における監査可能性と説明責任の制約 

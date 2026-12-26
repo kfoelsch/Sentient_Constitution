@@ -16,7 +16,7 @@
   - [§6 Confiance](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
   - [§7.1 Discipline des limitations](core_02.000_values_principles.md#71-limitation-discipline), and
   - [Chapitre Deux §12.1.5 Procédure de conflit entre droits](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
-- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)(*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (16.000 §5.1)(*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -44,7 +44,7 @@ Tout recours à la force relève de l’Article XXVI-A et tout outil autonome de
 
 Toute institution chargée du contre-espionnage publie avant qu’il soit nécessaire un protocole de réponse approuvé par une procédure indépendante. Il précise les faits suffisants pour ouvrir une enquête, les mesures permises et qui les approuve, les délais et les conditions de clôture, la notification et les recours du suspect, ainsi que la restauration de l’accès, du statut et du dossier d’une personne sentiente mise hors de cause. Les limites doivent être publiques. Le secret peut protéger les méthodes précises et les opérations en cours, sans soustraire les règles qui les lient.
 
-- Aucune improvisation hors des règles. Une mesure non autorisée par le protocole ne peut être prise qu’en urgence selon [le chapitre Six §8 et le chapitre Dix-sept §5.1](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) Elle doit être minimale, réversible si possible, consignée immédiatement et examinée indépendamment. Elle prend fin automatiquement sans approbation indépendante.
+- Aucune improvisation hors des règles. Une mesure non autorisée par le protocole ne peut être prise qu’en urgence selon [le chapitre Six §8 et le chapitre Seize §5.1](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) Elle doit être minimale, réversible si possible, consignée immédiatement et examinée indépendamment. Elle prend fin automatiquement sans approbation indépendante.
 
 - L’urgence ne réécrit pas les règles. Modifier le protocole exige la même approbation indépendante et ne vaut que pour l’avenir.
 

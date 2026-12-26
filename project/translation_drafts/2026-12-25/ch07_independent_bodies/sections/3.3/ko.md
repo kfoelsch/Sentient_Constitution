@@ -12,7 +12,7 @@
 독립 기구의 결정자는 역량 기준을 통과한 감각 있는 존재 중 추첨으로 뽑는다. 선거나 관리의 선택 없이 뽑아 기구를 좌우하려는 사람이 구성원을 고르지 못하게 한다.
 
 - **후보군 진입:**
-  - **역량 기준:** 기구는 각 결정 의석에 대해 [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways)에 따라 역할 기준과 자격 표준을 공개한다
+  - **역량 기준:** 기구는 각 결정 의석에 대해 [19-E §3](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways)에 따라 역할 기준과 자격 표준을 공개한다
     - **통과:** 후보자는 같은 소절이 요구하는 지위 잠금 검사 후 그 의석에 대한 [11 §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)의 표준을 충족한다.
     - **준비만:** 기준은 준비만 검사하며 후원, 명성 또는 [11-A §4.2](subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping)가 금지하는 이유로 배제할 수 없다.
     - **직무별 분야:** 각 독립 기구의 하위 규범은 §3의 표준 역량 항목에 직무별 분야를 명시한다.
@@ -26,7 +26,7 @@
   - **추첨:** 누구나 검증할 수 있는 공개 추첨
     - **진행자:** 선거 사무소는 기구가 인증한 후보군에서 [7-A §7](subcore_07.010_electoral_office.md#7-public-draws)에 따라 추첨하며 후보군을 바꿀 수 없다.
     - **다른 추첨:** 사무소 자체 추첨과 다른 기구에 맡긴 추첨은 하위 규범 7-A §3 또는 해당 문서에 따른다.
-    - **무결성:** 추첨은 [20 §3.1](core_20.000_governance.md#31-mechanism-families-auditability-and-pluralism)의 요건을 충족한다.
+    - **무결성:** 추첨은 [20 §3.1](core_18.000_governance.md#31-mechanism-families-auditability-and-pluralism)의 요건을 충족한다.
     - **방법 사전 공개:** 후보군 마감 전에 방법과 난수 출처를 공개한다.
     - **공개와 반복:** 관찰자가 참석할 수 있고 누구나 다시 실행해 같은 결과를 얻는다.
     - **결과 공개:** 후보군 크기와 결과를 함께 공개한다.
@@ -36,7 +36,7 @@
     - **부족 분야 훈련:** 공공 예비 사무소는 상시 인력 수치 파악으로 부족을 보고 통지를 기다리지 않고 [7-M §5.4](subcore_07.130_public_backup_office.md#54-thin-candidate-pools)에 따라 해당 분야로 훈련을 보낸다.
     - **우회 금지:** 기준을 낮추거나 직접 임명할 수 없다.
     - **임시 충원:** 의석은 [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution)에 따라 보충한다.
-  - **다른 방법:** 지정 문서는 후보군이 너무 작은 경우처럼 추첨으로 의석을 채울 수 없는 이유를 공개할 때만 다른 방법을 쓸 수 있다. [20 §3.2](core_20.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums)에 따른 대체 임명은 공개되고 이의 제기와 순환이 가능하며 다른 모든 요건을 충족한다.
+  - **다른 방법:** 지정 문서는 후보군이 너무 작은 경우처럼 추첨으로 의석을 채울 수 없는 이유를 공개할 때만 다른 방법을 쓸 수 있다. [20 §3.2](core_18.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums)에 따른 대체 임명은 공개되고 이의 제기와 순환이 가능하며 다른 모든 요건을 충족한다.
 - **추첨 후:**
   - **임기:** 고정되고 단계적으로 교체되며 갱신할 수 없다. 전임자는 한 임기가 완전히 지난 뒤 돌아올 수 있다.
   - **공석:** 현재 후보군에서 새 추첨으로 채우며 임명하지 않는다.

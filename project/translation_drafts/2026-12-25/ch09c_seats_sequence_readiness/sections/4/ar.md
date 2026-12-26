@@ -1,6 +1,6 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
-<!-- canonical-section-sha256: 0f71b9dae9481d91684e584f85bc85407172a8bcd34687192e68436783a78c3c -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
+<!-- canonical-section-sha256: 3ba9593b01fb1007dc6478a5516312b7bc9b8406d62311b9819cfac4e7973b57 -->
 <!-- source-title: 4. Forum Roles and Sequence -->
 <!-- source-anchor: #4-forum-roles-and-sequence -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,12 +25,12 @@
 **من يقرر كل جزء:**
 
 - **القيادة:** يقود منتدى **النزاهة** كل جولة اعتماد.
-  - **الاستثناء:** قد يعين الفصل السادس عشر قائداً قانونياً آخر للمصلحة الأساسية.
+  - **الاستثناء:** قد يعين الفصل الخامس عشر قائداً قانونياً آخر للمصلحة الأساسية.
   - **مقعد السجل:** يوجّه المنتدى القائد شاغل مقعد السجل ولا يشغل هو مقعد السجل في الفعل نفسه.
 - **تتولى منتديات المؤسسات المكونات الأساسية:**
   - **طرف لازم:** المؤسسة طرف لازم دائماً في اعتمادها.
   - **ماهية المكون:** المكون جزء من الاعتماد، ويتحقق المنتدى الذي يملك **سلطة المكون** بشأنه من الأدلة والسلطة في ذلك الجزء وفق المعيار الحاكم، ويصدر استنتاجه الخاص ضمن نطاق تلك السلطة. ويكون جزء جولة الاعتماد الذي يتولاه ذلك المنتدى **تقييماً للمكون** ([الفرع 8-D §3.1 إشراف المنتدى وأدوار المكونات](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles)).
-  - **تتولاها منتديات المؤسسات:** تتولى منتديات المؤسسات سلطة المكون فيما يتعلق بالتفويض المؤسسي والنطاق الخاضع للإشراف وفئة المؤسسة والامتثال للواجبات المؤسسية ([الفرع 9-B §4 تقييم اعتماد المؤسسة بأكملها](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation)، البند 8)، ومكون أرضية الحقوق لسلوك المؤسسة نفسها ([الفصل 17 §3.3 منتديات المؤسسات](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums)، [الفرع 8-D §3.1.6 منتديات المؤسسات](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#316-institutional-forums)).
+  - **تتولاها منتديات المؤسسات:** تتولى منتديات المؤسسات سلطة المكون فيما يتعلق بالتفويض المؤسسي والنطاق الخاضع للإشراف وفئة المؤسسة والامتثال للواجبات المؤسسية ([الفرع 9-B §4 تقييم اعتماد المؤسسة بأكملها](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation)، البند 8)، ومكون أرضية الحقوق لسلوك المؤسسة نفسها ([الفصل 16 §3.3 منتديات المؤسسات](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums)، [الفرع 8-D §3.1.6 منتديات المؤسسات](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#316-institutional-forums)).
 - **المكونات الأخرى:**
   - **الأدلة والبيئة:**
     - **المنتديات التقنية:** تقدم معايير الأدلة وأي قياس تحتاج إليه نتائج الحوافز أو النتائج الإجمالية.

@@ -1,5 +1,5 @@
 <!-- locale: ru -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
 <!-- canonical-section-sha256: 5170d46c796f443cfa954849ff47d8c87d21a1960165035fbaf3c95dc7e632e3 -->
 <!-- source-title: Article XXXIII-E: Adoption Transition Authority Limits and Reauthorization -->
 <!-- source-anchor: #article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization -->

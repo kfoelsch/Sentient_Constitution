@@ -1,6 +1,6 @@
 <!-- locale: bn -->
 <!-- source-file-sha256: 77b0b809e112e26ceb9f823c89818268b3ef9e450f6a0cca8a246be5fd80e108 -->
-<!-- canonical-section-sha256: 6b46b352c7c2cb40dd1c24ee227d3eaf77ad81c45e96a51411429b4af445e9db -->
+<!-- canonical-section-sha256: 3751be51ff1d61ca36dc4346efdb3cca6b6e6aafb287cd34e08e9852c7cbef99 -->
 <!-- source-title: 3.10 Creation Lock -->
 <!-- source-anchor: #310-creation-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,7 +34,7 @@
 
 - **সংশোধনী শর্ত:**
   - প্রভাবিত বিদ্যমান সত্তাদের আবদ্ধকরণ ও প্রতিকারের পূর্ণ অর্থায়ন নিশ্চিত ও প্রদান চলমান ([ত্রয়োদশ অধ্যায় §5.1 প্রতিকারের সক্ষমতা ও অর্থায়ন](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding));
-  - কাঠামোগত নিরাপত্তা ও শাসনের ত্রুটি সংশোধিত এবং [প্রযুক্তিগত ফোরামের ক্ষেত্র](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)-এর স্বাধীন নিরীক্ষায় যাচাইকৃত; এবং
+  - কাঠামোগত নিরাপত্তা ও শাসনের ত্রুটি সংশোধিত এবং [প্রযুক্তিগত ফোরামের ক্ষেত্র](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)-এর স্বাধীন নিরীক্ষায় যাচাইকৃত; এবং
   - স্বাধীন পুনর্বহালের অনুসন্ধানে পুনরাবৃত্তির ঝুঁকি গুরুত্বপূর্ণভাবে কমেছে বলে যাচাই।
 - **অপরিহার্যতার দাবিতে ওঠে না:** শুধু ক্ষমা প্রার্থনা, সময়, মূলধন, বাজারের আকার বা প্রযুক্তিগত বা অর্থনৈতিক অপরিহার্যতার দাবি এই বিধিনিষেধ তোলে না।
 - **ধাপে ধাপে:** বিস্তৃত সৃষ্টি কর্তৃত্ব ফেরানোর আগে কঠোরভাবে সীমিত ও স্বাধীনভাবে নিরীক্ষিত পরীক্ষা দিয়ে পুনর্বহাল শুরু হয়।

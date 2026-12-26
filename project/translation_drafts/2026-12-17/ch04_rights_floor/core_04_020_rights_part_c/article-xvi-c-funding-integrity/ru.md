@@ -1,6 +1,6 @@
 <!-- locale: ru -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: 8561d2e947cbe3bf1682a4cd0b346d31d0f256050e7f6d03972c54c63301841d -->
+<!-- canonical-section-sha256: 07291aac78e073cc3e164614b6d074ccab00f01e4ba2f16a6a8cd1fadf1aa969 -->
 <!-- source-title: Article XVI-C: Funding Integrity -->
 <!-- source-anchor: #article-xvi-c-funding-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <summary><strong><span style="color: #2563eb;">Прослеживаемость</span></strong></summary>
 
 - Источники: Принципы, Глава 2 · [§19 Согласование стимулов и захват системы](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [Статья XVI Влияние и антикоррупционные гарантии](#article-xvi-influence-and-anti-corruption-safeguards)
-- Читайте вместе с: [Подядро 4-F §6 Подарки, кажущиеся конфликты и целостность финансирования](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [Глава 13 §5.2 Устойчивость системы возмещения](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) · [Глава 16 §3.2.2 Стимулы и незамещение](core_16.000_forum.md#322-incentives-and-non-substitution)
+- Читайте вместе с: [Подядро 4-F §6 Подарки, кажущиеся конфликты и целостность финансирования](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [Глава 13 §5.2 Устойчивость системы возмещения](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) · [Глава 15 §3.2.2 Стимулы и незамещение](core_15.000_forum.md#322-incentives-and-non-substitution)
 </details>
 
 <br>

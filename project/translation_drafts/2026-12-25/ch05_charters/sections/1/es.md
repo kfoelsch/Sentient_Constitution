@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 609939527533807076d12c451dd3a6bd4e096dc3b72db3d46c891e6650bc75b0 -->
+<!-- canonical-section-sha256: c564312d878ccccf1f060a064feaef06b2747dbfc474be0f7dfd0eee23642ae2 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
 - Aplica los términos Carta de Sistema, Carta Institucional, Mapa de funciones de la Carta, Parte constituida y Parte operadora, definidos en el Capítulo Tres. No los redefine ([3.000](core_03.000_definitions_home.md#chapter-three-foundational-definitions)).
 - El Capítulo Seis §6 exige el Mapa de funciones de la Carta aquí descrito (*Ubicación publicada, vacante y sustitución*).
 - [8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) lee la Carta de Sistema para determinar el alcance y los límites, y [9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) comprueba la declaración de formación de una institución.
-- Subcore 10-B §7 aplica el Mapa de funciones de la Carta a los registros de legitimación, y el Capítulo Veintidós §3.3 conoce las controversias sobre la Carta Institucional.
+- Subcore 10-B §7 aplica el Mapa de funciones de la Carta a los registros de legitimación, y el Capítulo Veintiuno §3.3 conoce las controversias sobre la Carta Institucional.
 - **CI-6.205 §7** (*Diseño institucional, separación de poderes y custodia de la autoridad*) contiene la plantilla completa de campos, la lista de revisión y el procedimiento de formación. Puede ser más estricto y no puede restringir este capítulo.
 
 Tres capítulos forman una sola cadena:
@@ -42,4 +42,4 @@ Otros capítulos establecen las definiciones, reglas de puestos, bloqueos de leg
 - cuando una persona titular no la supera (**§8**);
 - modificación, revisión y desajuste de alcance (**§9**).
 
-El capítulo deja al Capítulo Seis los puestos y la separación de funciones, al Capítulo Tres las definiciones y al Capítulo Veintidós §3.3 las controversias sobre una Carta Institucional.
+El capítulo deja al Capítulo Seis los puestos y la separación de funciones, al Capítulo Tres las definiciones y al Capítulo Veintiuno §3.3 las controversias sobre una Carta Institucional.

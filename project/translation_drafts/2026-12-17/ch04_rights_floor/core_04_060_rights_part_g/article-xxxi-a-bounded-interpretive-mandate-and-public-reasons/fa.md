@@ -1,4 +1,4 @@
-<!-- Locale: fa | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: a3507e5686198f85ed2ddb26dbc8a0748609f718825cc9c1faab71f2d397c597 | Source title: Article XXXI-A: Bounded Interpretive Mandate and Public Reasons | Source anchor: #article-xxxi-a-bounded-interpretive-mandate-and-public-reasons | AI-assisted, unreviewed -->
+<!-- Locale: fa | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: 49f357d9da328008566df77acc661e6ed4215781038b73023d37157fc77c6a06 | Source title: Article XXXI-A: Bounded Interpretive Mandate and Public Reasons | Source anchor: #article-xxxi-a-bounded-interpretive-mandate-and-public-reasons | AI-assisted, unreviewed -->
 
 #### ماده XXXI-A: مأموریت تفسیری محدود و دلایل عمومی
 
@@ -27,7 +27,7 @@
 - **مأموریت محدود:** فوروم‌های **قانون اساسی** فقط درباره مجموعه محدودی از موضوعات می‌توانند تصمیم‌های تفسیری الزام‌آور صادر کنند:
   - دامنه **قانون اساسی**؛
   - سازگاری با کف حقوق؛
-  - اینکه آیا اصلاحیه پیشنهادی حمایت‌های اصلی این قانون اساسی را تضعیف می‌کند (و آزمون ماهوی ۱، اعتبار عدم‌پس‌رفت ماهوی، را طبق [فصل بیست‌ویک §4](core_21.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) مردود می‌کند). این تصمیم پس از بسته‌شدن دوره اظهارنظر عمومی گرفته می‌شود ([فصل بیست‌ودو §3.2](core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (*پیشنهاد، جلسه استماع و مهلت اظهارنظر*));
+  - اینکه آیا اصلاحیه پیشنهادی حمایت‌های اصلی این قانون اساسی را تضعیف می‌کند (و آزمون ماهوی ۱، اعتبار عدم‌پس‌رفت ماهوی، را طبق [فصل بیست‌ویک §4](core_19.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) مردود می‌کند). این تصمیم پس از بسته‌شدن دوره اظهارنظر عمومی گرفته می‌شود ([فصل بیست‌ودو §3.2](core_20.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (*پیشنهاد، جلسه استماع و مهلت اظهارنظر*));
   - حل تعارض‌ها در **فصل‌های یک تا چهارده**، از جمله حقوق بنیادین در **فصل چهار**.
 - **محدودیت‌ها:** فوروم‌های قانون اساسی و هیئت‌های آن‌ها نباید:
   - کنترل نامحدود سیاست‌گذاری را بر عهده بگیرند؛

@@ -1,6 +1,6 @@
 <!-- locale: tr -->
 <!-- source-file-sha256: 2f4538fae925cf5bbde5f2a3dd3737a4fcabbcd8c7afca9ff9c72aec8b62048b -->
-<!-- canonical-section-sha256: b1b0ab9e1e7bdbf10772cc11c2ef545f1be049d6ca1322239a8260d95ecb081a -->
+<!-- canonical-section-sha256: f0c8bf463243ca9cd40787889fc2b8d9d089d4a34b6e73e5a79d3934b396b4eb -->
 <!-- source-title: Article IV-C: Lifelong and Adaptive Learning and Contestability -->
 <!-- source-anchor: #article-iv-c-lifelong-and-adaptive-learning-and-contestability -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -35,7 +35,7 @@ Bu Madde, yaşam boyu öğrenme ve şeffaf, itiraz edilebilir öğrenme sistemle
   - yeniden eğitim;
   - geçiş desteği.
   
-  Bu fırsatlar, dayatılan eskime veya kilitlenme nedeniyle eyleyiciliğin etkisiz kılınmasını önlemelidir. Ayrıca, **Yirminci Bölüm, 7. madde** — *Yetkilendirilmiş Roller, Yetkinlik Geliştirme ve Katkı* uyarınca anayasal açıdan ilgili emanet sorumluluklarına geçiş için eşitlikçi emanet sorumluluğu geliştirme yolları da içermelidir.
+  Bu fırsatlar, dayatılan eskime veya kilitlenme nedeniyle eyleyiciliğin etkisiz kılınmasını önlemelidir. Ayrıca, **On dokuzuncu Bölüm, 7. madde** — *Yetkilendirilmiş Roller, Yetkinlik Geliştirme ve Katkı* uyarınca anayasal açıdan ilgili emanet sorumluluklarına geçiş için eşitlikçi emanet sorumluluğu geliştirme yolları da içermelidir.
 - **Öğrenme sistemlerinde şeffaflık ve itiraz edilebilirlik:** Bir okul, platform veya eğitim sistemi notlar, sıralamalar, öneriler ya da yerleştirme yoluyla bir sentientin geleceğini önemli ölçüde etkileyebiliyorsa, sentientler kararların nasıl verildiğini görebilmeli, kararların denetlenmesini sağlayabilmeli ve yanlış olduklarında kararlara itiraz edebilmelidir.
 
   Bu sistemler, incelenemeyen gizli kuralların arkasına saklanamaz. Ayrıca sentientleri özgürce yapmayacakları seçimlere zorlayamaz veya kandıramaz.

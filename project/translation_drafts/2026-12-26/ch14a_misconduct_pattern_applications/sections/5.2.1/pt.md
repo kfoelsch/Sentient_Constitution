@@ -1,5 +1,5 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
 <!-- canonical-section-sha256: ea47c121b7ee968f0eed24ec7452d24669108f01c6d3d65d3a6e05b90430c692 -->
 <!-- source-title: 5.2.1 Follower and Implementer Accountability -->
 <!-- source-anchor: #521-follower-and-implementer-accountability -->

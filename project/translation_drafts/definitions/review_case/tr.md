@@ -5,7 +5,7 @@ Yapay zekâ destekli, incelenmemiş çeviri taslağı. İngilizce kaynak SHA-256
 <details>
 <summary><strong>İz</strong></summary>
 
-- Sorumlu: [Bölüm On Altı §5.1 Başvurular](../core_16.000_forum.md#51-intakes) (16.000 §5.1); [§5.4 Sertifikasyon Kayıtlarına İtirazlar](../core_16.000_forum.md#54-contests-of-certification-records), [§5.5 Standing Kayıtlarına İtirazlar](../core_16.000_forum.md#55-contests-of-standing-records) ve [§5.6 Kabul Geçiş Kayıtlarına İtirazlar](../core_16.000_forum.md#56-contests-of-adoption-transition-records) ile birlikte okunur.
+- Sorumlu: [Bölüm On beş §5.1 Başvurular](../core_15.000_forum.md#51-intakes) (15.000 §5.1); [§5.4 Sertifikasyon Kayıtlarına İtirazlar](../core_15.000_forum.md#54-contests-of-certification-records), [§5.5 Standing Kayıtlarına İtirazlar](../core_15.000_forum.md#55-contests-of-standing-records) ve [§5.6 Kabul Geçiş Kayıtlarına İtirazlar](../core_15.000_forum.md#56-contests-of-adoption-transition-records) ile birlikte okunur.
 - Birlikte okuyun: [Doğrudan Dava](forums_and_routing.md#defa23-direct-case), [Forum Dava Kaydı](forums_and_routing.md#defa25-forum-case-record), [Standing Kaydı](standing.md#defa312-standing-record), [Kabul Geçiş Kaydı](adoption_and_transition.md#defc-i3-adoption-transition-record), [İtiraz Koltuğu](governance_architecture.md#defa-s31-contest-seat), [İtiraz Edilebilirlik](accountability_and_redress.md#defa-s16-contestability).
 
 </details>

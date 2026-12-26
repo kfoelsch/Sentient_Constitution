@@ -1,5 +1,5 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
 <!-- canonical-section-sha256: ba06d6bd38d987b7f33defc157ed3858b9afe80a4ff6295450ac7e7787300d4f -->
 <!-- source-title: 4.5 Verified-Input Gate -->
 <!-- source-anchor: #45-verified-input-gate -->

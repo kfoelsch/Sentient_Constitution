@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 3040c5f0ddd783ee134dfdb4412189759d9653276fd314579ca0ce9de5eb8b03 -->
-<!-- canonical-section-sha256: 109c90f77e2380ae16344a654068f69b3eac3eea682bb89ba3c6c489dbbef5fd -->
+<!-- canonical-section-sha256: 57bdb30dbe3d1d5fa1330cb41795e63e51c8bfabf3a2e6741ba1b238bddc8042 -->
 <!-- source-title: 4. Remedy-System Durability and Parity -->
 <!-- source-anchor: #4-remedy-system-durability-and-parity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -16,7 +16,7 @@
 
 </details>
 
-<strong><span style="color: #2563eb;">実施：</span></strong> [救済制度と機関の救済能力](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+<strong><span style="color: #2563eb;">実施：</span></strong> [救済制度と機関の救済能力](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity).
 
 *平たく言えば、救済機関には実際の人員、資金、独立性が必要であり、救済にはロックや執行と少なくとも同等の資金を充てなければならない。*
 
@@ -48,11 +48,11 @@
 
 これらの制度は以下の基準を満たさなければならず、各機関にはそれぞれの役割がある。
 
-- **時期：** [第十七章 §5 適時の解決、重要性の段階および遅延防止規律](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)の段階別の節目と処理段階ごとの期限。
-- **能力と測定：** [技術フォーラム分野](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)に基づき公表された能力、測定、節目の基準。技術フォーラムはこれらの基準を定め維持する。救済制度や機関の指揮系統ではない。
-- **実績の責任：** 人員、資金、滞留、後継および実績の説明責任は、[主要な利害](core_16.000_forum.md#4-default-venue-and-primary-stakes) を主とするフォーラム群に残る。
-  - 通常は [制度](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) フォーラム、または
-  - 取り込み、手続の失敗、制度整合の崩壊が主である場合は [公正性](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) フォーラム。
+- **時期：** [第十六章 §5 適時の解決、重要性の段階および遅延防止規律](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)の段階別の節目と処理段階ごとの期限。
+- **能力と測定：** [技術フォーラム分野](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)に基づき公表された能力、測定、節目の基準。技術フォーラムはこれらの基準を定め維持する。救済制度や機関の指揮系統ではない。
+- **実績の責任：** 人員、資金、滞留、後継および実績の説明責任は、[主要な利害](core_15.000_forum.md#4-default-venue-and-primary-stakes) を主とするフォーラム群に残る。
+  - 通常は [制度](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) フォーラム、または
+  - 取り込み、手続の失敗、制度整合の崩壊が主である場合は [公正性](core_15.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) フォーラム。
 
 以下の事項は、異議申立てや救済を予見可能な形で無効にする場合、本規則に違反する。
 
@@ -64,7 +64,7 @@
   - 単一の脆弱な窓口への依存、または
   - 慢性的な節目の未達。
 
-**公正性**、**憲法**または**環境**フォーラムの合議体、あるいは感覚を持つ存在の地位の裁定を扱う**技術フォーラム分野**の合議体の任命不足は、本節の持続性の失敗に当たる。[第二十章 §3.2.5 フォーラム任命の独立性要件](core_20.000_governance.md#325-forum-appointment-independence-requirement) と併せて読む。
+**公正性**、**憲法**または**環境**フォーラムの合議体、あるいは感覚を持つ存在の地位の裁定を扱う**技術フォーラム分野**の合議体の任命不足は、本節の持続性の失敗に当たる。[第十九章 §3.2.5 フォーラム任命の独立性要件](core_18.000_governance.md#325-forum-appointment-independence-requirement) と併せて読む。
 
 <a id="remedy-parity-funding-minimum"></a>
 **救済均衡の最低資金。** 採用者が管理する各制度類型について。
@@ -74,7 +74,7 @@
   - **公表数値：** 比率は [第十二章 §3.4 救済の均衡とロックの前提条件](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) の警戒指標の数値とともに公表しなければならない。
 - **均衡からの逸脱と警戒指標：**
   - **均衡からの逸脱：** 均衡から逸脱する採用者は以下を行わなければならない。
-    - [第二十章 §5.1 管理責任の指針](core_20.000_governance.md#51-stewardship-direction) に従って理由を記録し、
+    - [第十九章 §5.1 管理責任の指針](core_18.000_governance.md#51-stewardship-direction) に従って理由を記録し、
     - 救済開始と回復審査がなお各段階の期限内に収まっていることを統合記録に示す。
   - **均衡と警戒指標は別々に扱う：**
     - 予算の均衡は [第十二章 §3.4 救済の均衡とロックの前提条件](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) の警戒指標の発動を免責せず、

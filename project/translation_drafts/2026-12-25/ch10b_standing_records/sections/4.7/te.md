@@ -1,6 +1,6 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 80f882366e7af8e54a02dc214412e200f01d8361a2a23592b048faf02b530c82 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: a9141b548310f3d3a1717c259f5b89dfd87f1df34169f0b35e520f1e18589fdf -->
 <!-- source-title: 4.7 Forum Boundary -->
 <!-- source-anchor: #47-forum-boundary -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -14,14 +14,14 @@
 
 ఈ విభాగం వేదిక పని స్థితి రికార్డుకు ఎలా చేరుతుందనే ఒక్క ప్రశ్నను నియంత్రిస్తుంది. ఇతర దశలు ఇక్కడ పేర్కొన్న యజమానులకు చెందుతాయి, క్రమం ఇది:
 
-1. వివాదం దాఖలవుతుంది, వేదిక **వేదిక కేసు రికార్డును** ఉంచుతుంది, అది స్థితి రికార్డు కాదు. యజమాని [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests); [§4.7.1 వేదిక కేసు రికార్డు](#471-forum-case-record) కూడా చూడండి.
+1. వివాదం దాఖలవుతుంది, వేదిక **వేదిక కేసు రికార్డును** ఉంచుతుంది, అది స్థితి రికార్డు కాదు. యజమాని [Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests); [§4.7.1 వేదిక కేసు రికార్డు](#471-forum-case-record) కూడా చూడండి.
 2. వేదిక [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) ప్రకారం వాస్తవాలను ధ్రువీకరిస్తుంది.
 3. ధ్రువీకరించిన నిర్ధారణలు ధ్రువీకరించిన ఇన్‌పుట్ ద్వారం దాటుతాయి. యజమాని [§4.5 ధ్రువీకరించిన ఇన్‌పుట్ ద్వారం](#45-verified-input-gate).
 4. ఫోరం కావచ్చిన పేర్కొన్న రికార్డు తెరిచే అధికారి రికార్డును తెరుస్తారు, నవీకరిస్తారు, సరిచేస్తారు లేదా సవాలుపై తప్పు రికార్డును పక్కన పెడతారు. రికార్డులోని విషయాలకు [§6.1 కనీస రికార్డు విషయాలు](#61-minimum-record-contents), ఎవరు పనిచేయవచ్చో [§7 రికార్డు భద్రత, తెరిచే అధికారం](#7-record-custody-and-opening-authority) యజమానులు.
 5. స్థితి రికార్డు ధ్రువీకరించిన వాస్తవాలనే ఉంచుతుంది, ప్రశ్న 2 తరువాత వాటిని కొలుస్తుంది. యజమానులు [§4.6 దశల సరిహద్దు](#46-stage-boundary) మరియు [Subcore 10-D §3 Question 2 — How Good or Bad Was It?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it).
 6. ఏదైనా ఉంటే స్థితి ప్రభావం [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) ప్రకారం వస్తుంది, అది స్థితి ప్రభావాలను నియంత్రిస్తుంది.
 
-[Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) కింద వేదిక సమూహాలు నిర్దిష్ట వివాదాలు స్థితి ప్రక్రియలో సాగడాన్ని **పర్యవేక్షిస్తాయి**. [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) మరియు [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*సకాల పరిష్కారం, ఆలస్యం నిరోధక కనీస పరిమితి*) ప్రకారం వేదికలు ఇవి అందిస్తాయి:
+[Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) కింద వేదిక సమూహాలు నిర్దిష్ట వివాదాలు స్థితి ప్రక్రియలో సాగడాన్ని **పర్యవేక్షిస్తాయి**. [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) మరియు [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*సకాల పరిష్కారం, ఆలస్యం నిరోధక కనీస పరిమితి*) ప్రకారం వేదికలు ఇవి అందిస్తాయి:
 
 - **సవాలు, సమీక్ష:**
   - అందుబాటులో సవాలు;

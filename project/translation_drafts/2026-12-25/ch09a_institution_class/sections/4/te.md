@@ -1,6 +1,6 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 0001dd51af3c357b0519d7ab8810c05abf9dd7ea2016bd9f60feb22237e1f736 -->
-<!-- canonical-section-sha256: c8f416cdfffa156775194419425c8a46a0663a5011e4c07e8d0fef290103af2d -->
+<!-- source-file-sha256: f3344c49915409bdf5b707fb699b18cd45f1fc4891649dc50d2cf7f55a3c4f89 -->
+<!-- canonical-section-sha256: c043da3c4bafdf0913a479d69d62b15a5ff3038a75b0b85aa51b39710ec64bfc -->
 <!-- source-title: 4. The Eight Evaluation Items -->
 <!-- source-anchor: #4-the-eight-evaluation-items -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -75,13 +75,13 @@
        - **CI-6.210** (*పరస్పర విరుద్ధ ప్రయోజనాల సమగ్రత, ఆధీనీకరణ మరియు అవినీతి నిరోధం*) ప్రకారం విరుద్ధ ప్రయోజనాలు, ఆధీనీకరణ, అవినీతి లేకుండా ఉండాలి
        - **CI-4.205** (*పారదర్శకత, భాగస్వామ్యం, అందుబాటులో ఉన్న సవాలు మరియు సేవా మార్గాలు*) ప్రకారం బహిరంగంగా, అందుబాటులో ఉండాలి
        - **CI-4.215** (*వనరుల సంరక్షణ మరియు ప్రోత్సాహక సమగ్రత*) ప్రకారం వనరులను, ప్రోత్సాహకాలను సక్రమంగా ఉపయోగించాలి
-       - **CI-19.210** (*పరిహార వ్యవస్థలు మరియు సంస్థాగత పరిహార సామర్థ్యం*) ప్రకారం హానిని సరిచేయగలగాలి.
+       - **CI-18.210** (*పరిహార వ్యవస్థలు మరియు సంస్థాగత పరిహార సామర్థ్యం*) ప్రకారం హానిని సరిచేయగలగాలి.
      - **సొంత ప్రక్రియలు:** వ్యవస్థ వెలుపల సంస్థ నిర్వహించే ప్రతి ప్రక్రియను దాని పర్యవేక్షణ వర్గానికి [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires) కోరిన విధంగా పర్యవేక్షించి, సంకేతాలను పరిశోధించి సరిచేయాలి. అవసరమైన పర్యవేక్షణ లేకపోవడం లేదా తప్పుగా నివేదించడం నిర్ధారణ అంశం. వ్యవస్థలోని ప్రక్రియను [Subcore 8-B §4.5 Duties for the System's Class](subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class) ప్రకారం ఆ వ్యవస్థ ధ్రువీకరణలో పరీక్షిస్తారు.
      - **ఆడిట్ సమాచార ప్రవాహం:** A, B లేదా C వర్గ సంస్థ [Subcore 7-G §4.2 Automatic Audit Information](subcore_07.070_public_audit_office.md#42-automatic-audit-information) కోరిన పబ్లిక్ ఆడిట్ కార్యాలయానికి స్వయంచాలక సమాచార ప్రవాహాన్ని కొనసాగించాలి. అది సంపూర్ణంగా, వడపోత లేకుండా ఉండాలి.
-     - **సంరక్షణ విధులు:** [§6 Classification as Steward](#6-classification-as-steward) ప్రకారం సంస్థ కీలక వ్యవస్థ సంరక్షకురాలైతే, తన [stewardship level](#7-stewardship-criticality-levels)లో [CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*కీలక వ్యవస్థ సంరక్షణ*) విధులను ఆచరణలో నెరవేర్చాలి. పరీక్షలో సంరక్షకురాలిగా తేలినా తనను అలా పరిగణించకపోవడం నిర్ధారణ అంశం.
+     - **సంరక్షణ విధులు:** [§6 Classification as Steward](#6-classification-as-steward) ప్రకారం సంస్థ కీలక వ్యవస్థ సంరక్షకురాలైతే, తన [stewardship level](#7-stewardship-criticality-levels)లో [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*కీలక వ్యవస్థ సంరక్షణ*) విధులను ఆచరణలో నెరవేర్చాలి. పరీక్షలో సంరక్షకురాలిగా తేలినా తనను అలా పరిగణించకపోవడం నిర్ధారణ అంశం.
    - **పనిచేసే మార్గాలు:**
      - సంస్థాగత పాఠ్యపు విధులకు సంబంధించి పర్యవేక్షణ, జవాబుదారీతనం, భాగస్వామ్యం, సమయపాలన మార్గాలు ఉన్నాయా, వాస్తవంగా ఉపయోగించగలరా, సంస్థ పేర్కొన్న కాలంలో స్పందిస్తాయా అని పరీక్షిస్తారు.
-     - ఆ కాలాలు సంస్థ వర్గపు కనీస స్థాయి కాలపరిమితి కంటే ఎక్కువ కాకూడదు ([Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*సకాల పరిష్కారం మరియు ఆలస్య నిరోధ కనీస స్థాయి*), [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)లో సరిపోలే స్థాయి లక్ష్యాలు). ఎక్కువ సమయాన్ని పేర్కొనడమే నిర్ధారణ అంశం.
+     - ఆ కాలాలు సంస్థ వర్గపు కనీస స్థాయి కాలపరిమితి కంటే ఎక్కువ కాకూడదు ([Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*సకాల పరిష్కారం మరియు ఆలస్య నిరోధ కనీస స్థాయి*), [Subcore 15-B §3 Stage Targets and Outer Bounds](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)లో సరిపోలే స్థాయి లక్ష్యాలు). ఎక్కువ సమయాన్ని పేర్కొనడమే నిర్ధారణ అంశం.
      - కాగితంపై మాత్రమే ఉన్న, అందుకోలేని, సమయానికి స్పందించని మార్గాలు ఒక్కొక్కటీ నిర్ధారణ అంశాలే.
    - విధులు ఆ పాఠ్యాలలోనే ఉంటాయి. వాటిని సూచిస్తారు, పునరుక్తి చేయరు. 3 నుంచి 5 అంశాలలో కనుగొన్న వాస్తవాన్ని ఇక్కడ మళ్లీ నిర్ధారించరు.
 

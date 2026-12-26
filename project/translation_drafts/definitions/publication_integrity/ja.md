@@ -8,7 +8,7 @@ AI 支援による翻訳草案、未レビュー。英語原文 `definitions/acc
 <summary><strong><span style="color: #2563eb;">追跡情報</span></strong></summary>
 
 - 下流の根拠：
-  - [第22章 §6 手続テスト2](../../../../../../../core_22.000_amendment_ratification.md#6-procedural-test-2--procedural-validity-and-publication-integrity) (22.000 §6)（*提案された改正*）および[§3.2 提案、聴聞、コメント期間](../../../../../../../core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (29.000 §3.2)。
+  - [第21章 §6 手続テスト2](../../../../../../../core_20.000_amendment_ratification.md#6-procedural-test-2--procedural-validity-and-publication-integrity) (21.000 §6)（*提案された改正*）および[§3.2 提案、聴聞、コメント期間](../../../../../../../core_20.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (29.000 §3.2)。
   - [サブコア7-B §6 時期、応答、拒否権なし](../../../../../../../subcore_07.020_public_policy_office.md#6-timing-response-and-no-veto)（*決定前に公開される評価*）。
   - 公開応答の後に、提案された[実質的拘束行為](../../../../definitions/governance_architecture.md#defa-s33-materially-binding-act)を決定するその他の手続。
 - 以下と併せて読む：
@@ -31,7 +31,7 @@ AI 支援による翻訳草案、未レビュー。英語原文 `definitions/acc
       - **完全性:** 公開には次を記載します。
         - **提案と変更点:** 提案する正確な文面または条件、提案の範囲、変更する条項または規則。
         - **影響と応答:** 影響を受ける可能性がある者とその影響、予想される効果、応答および異議申立ての経路。
-        - **手続固有の追加事項:** 所管手続が求める追加要素（改正の場合は[第22章 §5 正当化の立証責任と公開の追跡可能性](../../../../../../../core_22.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability)に定める正当化など）。
+        - **手続固有の追加事項:** 所管手続が求める追加要素（改正の場合は[第21章 §5 正当化の立証責任と公開の追跡可能性](../../../../../../../core_20.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability)に定める正当化など）。
       - **具体性:** 影響を受ける読者が自分に何が変わるのか把握し、具体的な異議を述べられるだけの詳細があること。
       - **適時性:** 決定前に、指定された応答期間全体以上の期間を設けて公開します。所管手続が期間を定め、重要度に合わせて調整します。所管手続または[CJS-0.105 §4 応答期間の名称](../../../../../../../corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names)が設定する最低期間を下回ってはなりません。
       - **公式記録経路上での公開:** 決定の根拠となる[公式記録経路](../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity)で公開し、[記録の完全性](../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity)に従って保管します。これにより、提案内容、時期、文言を後から再構成できます。
@@ -41,7 +41,7 @@ AI 支援による翻訳草案、未レビュー。英語原文 `definitions/acc
   - **必要な注意の程度は**行為の重要度に応じます。重要度が低い事項では短い通知と期間を使えます。ただし実質的拘束行為について、どの程度調整しても正確な文面、記録された変更、回答経路を省略できません。
   - **対象外:**
     - **実体的な正しさと決定権限:** 提案が内容面で正しいか、誰が決定できるか、回答をどう評価するかは所管手続が扱います。
-    - **初期の緊急措置:** 緊急措置には独自の規則（[第17章 §5.1 緊急措置と継続の立証責任](../../../../../../../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)）が適用されます。ただし措置を継続または恒久化する決定には公開の完全性が全面的に適用されます。
+    - **初期の緊急措置:** 緊急措置には独自の規則（[第16章 §5.1 緊急措置と継続の立証責任](../../../../../../../core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)）が適用されます。ただし措置を継続または恒久化する決定には公開の完全性が全面的に適用されます。
     - **保護のため非公開とする資料:** プライバシー、安全、またはセキュリティ上の規則により非公開とする資料は、[記録の完全性](../../../../definitions/accountability_and_redress.md#defa-s117-record-integrity)が公式記録の閲覧について定めるとおり、表示する代わりに説明します。
 <a id="publication-integrity-constitutional-a"></a>
 - **測定と評価**

@@ -10,8 +10,8 @@
 <summary><strong><span style="color: #2563eb;">根拠と連関</span></strong></summary>
 
 - 上流：原則：第一章 [§3.1 公正](core_02.000_values_principles.md#31-fairness)、[第一章 §7 自由](core_02.000_values_principles.md#7-freedom-bounded-agency)、[§12.1 中核的なトレードオフ原則](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles)、および[第一章 §12.1.5 権利衝突手続](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test)。
-- 下流への接続: 参加測定ファミリー（*実質的公正、保護特性の代理指標化、格差影響*）；[8-B §6.4](subcore_08.020_system_alignment_certification_evaluation.md#64-nondiscrimination-evaluation)（9.000 §6.4）（*認証が分類、順位付け、価格設定、アクセス制御、負担配分のゲートとなる場合の差別禁止評価*）；[第16章](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)（15.000）のフォーラム、行政、執行の各手続き（*判定および運用上の義務*）。
-- あわせて読む：第五章の[保護特性](definitions/community_and_fairness.md#defp-s33-protected-characteristics)および[言語、文化、遺産](definitions/living_conditions_and_belonging.md#defc-s12-language-culture-and-heritage)；先住民の継続性および領域の継続性に関する問いについては、第五章の[先住民の継続性](definitions/living_conditions_and_belonging.md#defc-s11-indigenous-continuity)（*コミュニティに根ざした権利の床；所管する床は**Article VI-C**（差別の禁止）および**Article I-A**（環境上の前提条件と生態系の完全性）*）を参照する。これらの問いは[Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity)（*生態系の完全性という前提条件*）および[第24章](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge)（*採用主体の管轄規律*）に導かれる。
+- 下流への接続: 参加測定ファミリー（*実質的公正、保護特性の代理指標化、格差影響*）；[8-B §6.4](subcore_08.020_system_alignment_certification_evaluation.md#64-nondiscrimination-evaluation)（9.000 §6.4）（*認証が分類、順位付け、価格設定、アクセス制御、負担配分のゲートとなる場合の差別禁止評価*）；[第15章](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)（15.000）のフォーラム、行政、執行の各手続き（*判定および運用上の義務*）。
+- あわせて読む：第五章の[保護特性](definitions/community_and_fairness.md#defp-s33-protected-characteristics)および[言語、文化、遺産](definitions/living_conditions_and_belonging.md#defc-s12-language-culture-and-heritage)；先住民の継続性および領域の継続性に関する問いについては、第五章の[先住民の継続性](definitions/living_conditions_and_belonging.md#defc-s11-indigenous-continuity)（*コミュニティに根ざした権利の床；所管する床は**Article VI-C**（差別の禁止）および**Article I-A**（環境上の前提条件と生態系の完全性）*）を参照する。これらの問いは[Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity)（*生態系の完全性という前提条件*）および[第23章](core_22.000_incorporation.md#chapter-twenty-three-incorporation-bridge)（*採用主体の管轄規律*）に導かれる。
 
 </details>
 
@@ -56,7 +56,7 @@
   - 権利に影響する誤りまたは害が生じた場合、**Article XVII-A**（*信頼性と信頼に値することの基準*）および**Article XVII-B**（*救済および是正を受ける権利*）に基づく、適時で争訟可能な審査と比例的な救済の対象となること。
 - **個々の決定だけでなく傾向も対象とする：** 負担と便益の分布傾向は、該当する場合、第五章の[実質的公正](definitions/community_and_fairness.md#defp-s35-substantive-fairness)を満たさなければならない。
 - **言語、文化、遺産：** 差別禁止の規則は、言語、文化的帰属、遺産、伝統およびこれらに類する文化的アイデンティティの特性を対象とする。これには、言語の使用、文化的実践、遺産の継承、それらを支えるシステムへの参加が含まれる。効率性、相互運用性、プラットフォーム統合、アクセシビリティ費用または翻訳負担を持ち出すだけでは、必要性と比例性を満たしたことにならない。
-- **先住民族および領域の継続性:** 先住民族の継続性および領域の継続性に関する問いを**第I-A条**（*環境上の前提条件および生態系の完全性*）と[第24章](core_24.000_incorporation.md)に付託することを、採択主体が自国法または拘束力ある外部文書に基づきすでに負っている土地、協議、自由意思による事前の十分な情報に基づく同意の義務を縮小するために用いてはならない。本憲法は歴史的な土地所有を決定せず、それ自体で返還を要求するものでもない。
+- **先住民族および領域の継続性:** 先住民族の継続性および領域の継続性に関する問いを**第I-A条**（*環境上の前提条件および生態系の完全性*）と[第23章](core_22.000_incorporation.md)に付託することを、採択主体が自国法または拘束力ある外部文書に基づきすでに負っている土地、協議、自由意思による事前の十分な情報に基づく同意の義務を縮小するために用いてはならない。本憲法は歴史的な土地所有を決定せず、それ自体で返還を要求するものでもない。
 - **フォーラム、行政機関、執行機関：** フォーラム、行政機関または執行機関が案件を扱う際は、次の各条のうち適用されるものに、その取扱いが従っているか確認しなければならない。
   - **VI** — 第VI条：平等な基本的権利;
   - **X** — 第X章：自己決定、主体性、参加;

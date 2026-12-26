@@ -1,6 +1,6 @@
 <!-- locale: pt -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: d536f59dc86dea30ad075224394aaa84e9ee71f344830b57ab2e6783a7a8d82f -->
+<!-- canonical-section-sha256: f2fabdeda1ec1a676d870447fcea57dd18dd4bce97afd0932a02d6a0359ae4d4 -->
 <!-- source-title: Article VIII-A: Family and Care Relationships -->
 <!-- source-anchor: #article-viii-a-family-and-care-relationships -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
 - Origem: Princípios: [Capítulo Dois §7 Liberdade](core_02.000_values_principles.md#7-freedom-bounded-agency), [§7.1 Disciplina das Limitações](core_02.000_values_principles.md#71-limitation-discipline) e [§5 Verdade](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint).
-- Destino: **VI-A** (*Dignidade e Igual Consideração Moral*); **VIII-B** (*Autonomia Reprodutiva e de Linhagem*); **VIII-E** (*Sencientes derivados e relação com o sistema progenitor*); **VIII-F** (*Sencientes em desenvolvimento, melhor interesse e capacidade gradual*); **VIII-G** (*Não Separação*); **VII-A** (*Autopropriedade do Corpo*); **VII-B** (*Autopropriedade da Mente*); [Capítulo Vinte e Quatro](core_24.000_incorporation.md).
+- Destino: **VI-A** (*Dignidade e Igual Consideração Moral*); **VIII-B** (*Autonomia Reprodutiva e de Linhagem*); **VIII-E** (*Sencientes derivados e relação com o sistema progenitor*); **VIII-F** (*Sencientes em desenvolvimento, melhor interesse e capacidade gradual*); **VIII-G** (*Não Separação*); **VII-A** (*Autopropriedade do Corpo*); **VII-B** (*Autopropriedade da Mente*); [Capítulo Vinte e três](core_22.000_incorporation.md).
 - Leia junto com: [Família, cuidado, autonomia reprodutiva e instanciação](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) (núcleo do grupo temático); **Artigo VIII-E** (*Derivação, Instanciação e Relação com o Sistema de Origem*) para sencientes derivados e limites do sistema de origem; [**Def.P3** *Senciente em Desenvolvimento, Padrão de Melhor Interesse e Capacidade Graduada*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) para o tratamento de sencientes em desenvolvimento; Capítulo Três *Relações Familiares e de Cuidado*; **Artigo VIII-G** (*Não Separação*) para separação de relações de cuidado protegidas.
 
 </details>

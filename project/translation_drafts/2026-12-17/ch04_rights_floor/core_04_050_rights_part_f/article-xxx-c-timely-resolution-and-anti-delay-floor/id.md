@@ -10,7 +10,7 @@
 
 - Landasan: keluarga pengukuran ketepatan waktu (*Penyelesaian Tepat Waktu dan disiplin anti-penundaan sebagai pengukuran konstitusional*); [Bab Satu §8.2 Cara Seluruh Rantai Bekerja Bersama](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2) (*kedudukan, integrasi, dan alur koordinasi forum*).
 - Prinsip: Bab Dua [§9.2 Efisiensi Konstitusional](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency), [Bab Dua §12.3 Meminimalkan Beban yang Dapat Dihindari](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3), dan [Bab Dua §12.1.5 Prosedur Benturan Hak](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
-- Dampak lanjutan: [Bab Tujuh Belas §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5)(*tingkat materialitas, tonggak proses, dan disiplin anti-penundaan*); [Bab Tujuh Belas §5.1 Tindakan Darurat dan Beban Kelanjutan](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)(*batas luar yang sama dengan tenggat baku pemulihan dan gugatan setelah penanggulangan darurat*).
+- Dampak lanjutan: [Bab Enam belas §5](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5)(*tingkat materialitas, tonggak proses, dan disiplin anti-penundaan*); [Bab Enam belas §5.1 Tindakan Darurat dan Beban Kelanjutan](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (16.000 §5.1)(*batas luar yang sama dengan tenggat baku pemulihan dan gugatan setelah penanggulangan darurat*).
 - Pintu masuk pengampu (nonoperatif): kartu langkah berikutnya: [Penundaan](implementation/STEWARD_ENTRY_DOORS.md#delay).
 </details>
 
@@ -26,7 +26,7 @@
 
 </details>
 
-<strong><span style="color: #2563eb;">Implementasi:</span></strong> [Registri Metrik dan Taksonomi Pelaporan](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-5-metric-registry-and-reporting-taxonomy).
+<strong><span style="color: #2563eb;">Implementasi:</span></strong> [Registri Metrik dan Taksonomi Pelaporan](corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-5-metric-registry-and-reporting-taxonomy).
 
 *Singkatnya: penyelesaian masalah konstitusional adalah sistem koordinasi dan pemulihan—cepat, efisien, dan adil—bukan gudang tempat kerugian menumpuk bertahun-tahun. Sengketa material harus bergerak dalam batas waktu melalui penerimaan, verifikasi, pengukuran kedudukan, integrasi, dan pemulihan. Kecepatan bukan alasan untuk melewatkan pemeriksaan fakta, menghukum pihak yang salah, menawarkan perbaikan yang tidak sesuai dengan kerugian, atau menutup gugatan dan banding.*
 
@@ -41,7 +41,7 @@ Pasal ini menetapkan batas minimum anti-penundaan untuk penyelesaian masalah kon
     - menghukum pihak yang salah;
     - menawarkan perbaikan yang tidak sesuai dengan kerugian; atau
     - menutup gugatan dan banding.
-- **Pengawasan forum dan alur proses:** untuk sengketa yang diproses melalui **Bab Empat Belas hingga Dua Puluh Satu**, hal-hal berikut diatur oleh [Bab Tujuh Belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Anti-Penundaan](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), dengan tunduk pada batas minimum tepat waktu, efisien, dan adil dalam Pasal ini:
+- **Pengawasan forum dan alur proses:** untuk sengketa yang diproses melalui **Bab Empat Belas hingga Dua Puluh Satu**, hal-hal berikut diatur oleh [Bab Enam belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Anti-Penundaan](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), dengan tunduk pada batas minimum tepat waktu, efisien, dan adil dalam Pasal ini:
   - klasifikasi tingkat materialitas;
   - tonggak tahap proses;
   - batas luar penyelesaian terpadu;
@@ -49,7 +49,7 @@ Pasal ini menetapkan batas minimum anti-penundaan untuk penyelesaian masalah kon
   - disiplin anti-penundaan.
 
   Contoh penerapan menurut ranah: [vinyet penerapan Bab Empat Belas–Dua Puluh Satu](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes).
-- **Pemulihan pemberitahuan dan hak menggugat setelah keadaan darurat:** jika keadaan darurat menghentikan pemberitahuan biasa atau hak untuk menggugat, keduanya wajib dipulihkan dalam tenggat tingkat yang sama berdasarkan [**Bab Tujuh Belas §5.1 Tindakan Darurat dan Beban Kelanjutan**](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden). Mempertahankan pembatasan setelah tenggat itu memerlukan bukti kebutuhan tertulis sebagaimana diwajibkan bagian tersebut. Pasal ini tidak pernah menciptakan tenggat darurat yang lebih lambat.
+- **Pemulihan pemberitahuan dan hak menggugat setelah keadaan darurat:** jika keadaan darurat menghentikan pemberitahuan biasa atau hak untuk menggugat, keduanya wajib dipulihkan dalam tenggat tingkat yang sama berdasarkan [**Bab Enam belas §5.1 Tindakan Darurat dan Beban Kelanjutan**](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden). Mempertahankan pembatasan setelah tenggat itu memerlukan bukti kebutuhan tertulis sebagaimana diwajibkan bagian tersebut. Pasal ini tidak pernah menciptakan tenggat darurat yang lebih lambat.
 
 ---
 

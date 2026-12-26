@@ -1,6 +1,6 @@
 <!-- locale: th -->
 <!-- source-file-sha256: 3040c5f0ddd783ee134dfdb4412189759d9653276fd314579ca0ce9de5eb8b03 -->
-<!-- canonical-section-sha256: 109c90f77e2380ae16344a654068f69b3eac3eea682bb89ba3c6c489dbbef5fd -->
+<!-- canonical-section-sha256: 57bdb30dbe3d1d5fa1330cb41795e63e51c8bfabf3a2e6741ba1b238bddc8042 -->
 <!-- source-title: 4. Remedy-System Durability and Parity -->
 <!-- source-anchor: #4-remedy-system-durability-and-parity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -16,7 +16,7 @@
 
 </details>
 
-<strong><span style="color: #2563eb;">การดำเนินการ:</span></strong> [ระบบเยียวยาและขีดความสามารถในการชดเชยของสถาบัน](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+<strong><span style="color: #2563eb;">การดำเนินการ:</span></strong> [ระบบเยียวยาและขีดความสามารถในการชดเชยของสถาบัน](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity).
 
 *กล่าวโดยง่าย หน่วยเยียวยาต้องมีคน เงิน และอิสระจริง และการเยียวยาต้องได้รับทุนอย่างน้อยเท่าข้อจำกัดและการบังคับใช้*
 
@@ -48,11 +48,11 @@
 
 ระบบเหล่านั้นต้องผ่านมาตรฐานต่อไปนี้ และแต่ละหน่วยมีบทบาทของตน
 
-- **เวลา:** หมุดหมายแต่ละระดับและช่วงแต่ละขั้นตาม [บทที่สิบเจ็ด §5 การแก้ไขทันเวลา ระดับสาระสำคัญ และวินัยต้านความล่าช้า](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)
-- **ความสามารถและการวัด:** มาตรฐานความสามารถ การวัด และหมุดหมายที่เผยแพร่ตาม [ขอบเขตเวทีเทคนิค](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) เวทีเทคนิคกำหนดและรักษามาตรฐาน ไม่ใช่ลำดับบังคับบัญชาของระบบเยียวยาหรือสถาบัน
-- **ใครรับผิดชอบผลงาน:** ความรับผิดชอบบุคลากร ทุน งานค้าง การสืบทอด และผลงานอยู่กับกลุ่มเวที [ส่วนได้เสียหลัก](core_16.000_forum.md#4-default-venue-and-primary-stakes)
-  - โดยปกติ เวที [สถาบัน](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) หรือ
-  - เวที [ความซื่อตรง](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) เมื่อการครอบงำ ความล้มเหลวของกระบวนการ หรือการพังทลายของความสอดคล้องระบบเป็นหลัก
+- **เวลา:** หมุดหมายแต่ละระดับและช่วงแต่ละขั้นตาม [บทที่สิบหก §5 การแก้ไขทันเวลา ระดับสาระสำคัญ และวินัยต้านความล่าช้า](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)
+- **ความสามารถและการวัด:** มาตรฐานความสามารถ การวัด และหมุดหมายที่เผยแพร่ตาม [ขอบเขตเวทีเทคนิค](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) เวทีเทคนิคกำหนดและรักษามาตรฐาน ไม่ใช่ลำดับบังคับบัญชาของระบบเยียวยาหรือสถาบัน
+- **ใครรับผิดชอบผลงาน:** ความรับผิดชอบบุคลากร ทุน งานค้าง การสืบทอด และผลงานอยู่กับกลุ่มเวที [ส่วนได้เสียหลัก](core_15.000_forum.md#4-default-venue-and-primary-stakes)
+  - โดยปกติ เวที [สถาบัน](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) หรือ
+  - เวที [ความซื่อตรง](core_15.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) เมื่อการครอบงำ ความล้มเหลวของกระบวนการ หรือการพังทลายของความสอดคล้องระบบเป็นหลัก
 
 สิ่งต่อไปนี้ละเมิดกฎเมื่อคาดหมายได้ว่าจะทำให้การโต้แย้งหรือเยียวยาไร้ผล
 
@@ -64,7 +64,7 @@
   - พึ่งสำนักงานเปราะบางแห่งเดียว หรือ
   - พลาดหมุดหมายเรื้อรัง
 
-การแต่งตั้งคณะพิจารณา **ความซื่อตรง** **รัฐธรรมนูญ** หรือ **สิ่งแวดล้อม** น้อยเกินไป หรือคณะ **สาขาเวทีเทคนิค** ที่วินิจฉัยสถานะผู้มีความรู้สึกน้อยเกินไป เป็นความล้มเหลวด้านความยั่งยืนตามส่วนนี้ อ่านร่วมกับ [บทที่ยี่สิบ §3.2.5 ข้อกำหนดความเป็นอิสระในการแต่งตั้งเวที](core_20.000_governance.md#325-forum-appointment-independence-requirement)
+การแต่งตั้งคณะพิจารณา **ความซื่อตรง** **รัฐธรรมนูญ** หรือ **สิ่งแวดล้อม** น้อยเกินไป หรือคณะ **สาขาเวทีเทคนิค** ที่วินิจฉัยสถานะผู้มีความรู้สึกน้อยเกินไป เป็นความล้มเหลวด้านความยั่งยืนตามส่วนนี้ อ่านร่วมกับ [บทที่สิบเก้า §3.2.5 ข้อกำหนดความเป็นอิสระในการแต่งตั้งเวที](core_18.000_governance.md#325-forum-appointment-independence-requirement)
 
 <a id="remedy-parity-funding-minimum"></a>
 **เงินขั้นต่ำเพื่อความเสมอภาคการเยียวยา** สำหรับระบบแต่ละประเภทที่ผู้รับบริหาร
@@ -74,7 +74,7 @@
   - **ตัวเลขสาธารณะ:** ต้องเผยแพร่อัตราส่วนพร้อมตัวเลขสัญญาณเตือนตาม [บทที่สิบสอง §3.4 ความเท่าเทียมการเยียวยาและเงื่อนไขก่อนระงับ](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions)
 - **การเบี่ยงเบนและสัญญาณเตือน:**
   - **การออกจากความเสมอภาค:** ผู้รับที่ออกจากเกณฑ์ต้อง
-    - บันทึกเหตุตาม [บทที่ยี่สิบ §5.1 แนวทางการดูแล](core_20.000_governance.md#51-stewardship-direction) และ
+    - บันทึกเหตุตาม [บทที่สิบเก้า §5.1 แนวทางการดูแล](core_18.000_governance.md#51-stewardship-direction) และ
     - แสดงในบันทึกบูรณาการว่าการเริ่มเยียวยาและทบทวนคืนสถานะยังทันกรอบระดับของตน
   - **ความเสมอภาคและสัญญาณเตือนแยกกัน:**
     - งบเสมอภาคไม่แก้ตัวให้สัญญาณ [บทที่สิบสอง §3.4 ความเท่าเทียมการเยียวยาและเงื่อนไขก่อนระงับ](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) ที่ถูกกระตุ้น และ

@@ -5,12 +5,12 @@
 <!-- source-anchor: #article-xviii-d-duties-to-give-facts -->
 <!-- translation-status: AI-assisted, unreviewed -->
 
-#### 第十八章-D条：提供事实的义务
+#### 第十七章-D条：提供事实的义务
 <details>
 <summary><strong><span style="color: #2563eb;">追踪关系</span></strong></summary>
 
 - 上游原则：第二章原则：[§5 真相](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint)和[§7.1 限制纪律](core_02.000_values_principles.md#71-limitation-discipline)。
-- 上游原则：母条[第十八章](#article-xviii-audit-transparency-and-independent-verification)（*审计、透明与独立核验*）。
+- 上游原则：母条[第十七章](#article-xviii-audit-transparency-and-independent-verification)（*审计、透明与独立核验*）。
 - 应结合阅读：[**第十一章-D条**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence)（*沉默权*），其保护适用于此处每项义务；**第十一章-B条**（*普通表达*）；[第六章§9 行为记录与可归责交接](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)；[子核心7-E 公共风险办公室](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office)。
 </details>
 

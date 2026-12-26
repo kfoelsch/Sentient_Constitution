@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Birlikte okuyun</span></strong></summary>
 
 - [**Article XXX** (*Timely Retrospective Review and Restorative Alignment*)](core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment)
-- [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXIX-B
+- [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXIX-B
 - [**Article XXVIII** (*Standing and Participation Status*)](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)
 - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) · XVII-B
 
@@ -38,7 +38,7 @@
 
 <br>
 
-*Basitçe söylemek gerekirse XXIX. Madde adaletin Hak Tabanıdır. İhlal doğrulandıktan sonra adil süreç ihlali ele alır, düzeltir ve önler, zararı durdurup onarır ve söz konusu öneme göre tekrarı azaltır. Ciddi kısıtlamalar kanıtlanmış güvenlik gereği, süre ve dönüş yolu gerektirir. Adalet tedbiri olarak öldürmeye asla izin verilmez. Uyuşmazlıklar, üst düzeye taşıma, inceleme ve zamanında çözüm XXX. Maddede, acil tedbirler Bölüm on yedi §5.1’dedir.*
+*Basitçe söylemek gerekirse XXIX. Madde adaletin Hak Tabanıdır. İhlal doğrulandıktan sonra adil süreç ihlali ele alır, düzeltir ve önler, zararı durdurup onarır ve söz konusu öneme göre tekrarı azaltır. Ciddi kısıtlamalar kanıtlanmış güvenlik gereği, süre ve dönüş yolu gerektirir. Adalet tedbiri olarak öldürmeye asla izin verilmez. Uyuşmazlıklar, üst düzeye taşıma, inceleme ve zamanında çözüm XXX. Maddede, acil tedbirler Bölüm on altı §5.1’dedir.*
 
 Bu Madde, ihlal doğrulandıktan sonra uygulanan adalet tabanlarını belirler.
 

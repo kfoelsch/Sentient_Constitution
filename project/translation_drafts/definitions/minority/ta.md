@@ -8,7 +8,7 @@ AI உதவியுடன் உருவாக்கிய மொழிபெ
 <summary><strong><span style="color: #2563eb;">தடமறிதல்</span></strong></summary>
 
 - மேல்நிலை மூலம்: கோட்பாடுகள்: [அத்தியாயம் இரண்டு §3.1 நியாயம்](../../../../../../../core_02.000_values_principles.md#31-fairness) (2.000 §3.1), குறிப்பாக [அத்தியாயம் இரண்டு §3.1.2 நன்மைகளும் சுமைகளும்](../../../../../../../core_02.000_values_principles.md#312-benefits-and-burdens) (2.000 §3.1.2).
-- கீழ்நிலை மூலம்: [அத்தியாயம் இருபத்தொன்று §3 பின்னடைவு இல்லாத குறைந்தபட்ச நிலை](../../../../../../../core_21.000_non_regression.md#3-non-regression-floor) (21.000 §3) (*வகுப்புகளுக்கிடையிலான சமரசங்கள்*).
+- கீழ்நிலை மூலம்: [அத்தியாயம் இருபது §3 பின்னடைவு இல்லாத குறைந்தபட்ச நிலை](../../../../../../../core_19.000_non_regression.md#3-non-regression-floor) (20.000 §3) (*வகுப்புகளுக்கிடையிலான சமரசங்கள்*).
 - இவற்றுடன் சேர்த்துப் படிக்கவும்:
   - [பாதுகாக்கப்படும் பண்புகள்](../../../../definitions/community_and_fairness.md#defp-s33-protected-characteristics),
   - [மெய்ப்பொருள் நியாயம்](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness),

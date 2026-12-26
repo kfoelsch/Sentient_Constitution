@@ -1,6 +1,6 @@
 <!-- locale: te -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 988ed146d40d970d221275a2238b67a57e94f971e2008d5f13e666862a54285b -->
+<!-- canonical-section-sha256: 08441915d3a7835772d7217ccbc1e7cfc761a3ddb898438183f2142902d69e64 -->
 <!-- source-title: 9.5 When the Document and the Practice Disagree -->
 <!-- source-anchor: #95-when-the-document-and-the-practice-disagree -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,4 +11,4 @@
 - **దాన్ని మూసివేయడానికి మార్గాలు:** పత్రాన్ని సవరించండి, ప్రాక్టీస్‌ను పరిష్కరించండి (పరిష్కారం), తిరిగి ధృవీకరించండి లేదా పత్రానికి సరిపోయేలా పరిధిని తగ్గించండి.
 - **లెక్కించబడని మార్గాలు:** నిశ్శబ్దంగా పరిధిని విస్తరించడం లేదా కాగితాన్ని అలాగే ఉంచడం.
 - **ధృవీకరణ సమీక్ష:** మెటీరియల్ అసమతుల్యత ఆ సిస్టమ్ లేదా ఇన్‌స్టిట్యూషన్ సర్టిఫికేషన్ యొక్క కొత్త ఫోరమ్ సమీక్షను కూడా సెట్ చేస్తుంది. సమీక్ష తదుపరి షెడ్యూల్ కోసం వేచి ఉండదు. సిస్టమ్ కోసం, చూడండి [ఉపకేంద్రం 8-F §4.2](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers). ఒక సంస్థ కోసం, చూడండి [ఉపకేంద్రం 9-F §4.2](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers). సర్టిఫికేషన్ పేర్కొన్న పరిధిని చదివి వాస్తవ సరిహద్దులతో పోల్చి చూస్తుంది. ఇది పత్రాన్ని తిరిగి వ్రాయదు మరియు ఒక సంస్థాగత ధృవీకరణ దానిని మళ్లీ చేయకుండా ప్రతి చేర్చబడిన సిస్టమ్ సర్టిఫికేషన్ రికార్డ్‌ను ఉదహరిస్తుంది ([ఉపకేంద్రం 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation))
-- **వివాదం ఎక్కడికి వెళుతుంది:** సంస్థాగత ఫోరమ్‌లు సంస్థాగత చార్టర్ పరిధి, సంస్థాగత చార్టర్ సవరణ అధికారం, సంస్థాగత చార్టర్ మరియు ప్రవర్తన మధ్య అసమతుల్యత మరియు చార్టర్డ్ పరిధి వెలుపల కార్యకలాపాల గురించి వివాదాలను వింటాయి ([అధ్యాయం 17 §3.3](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums))
+- **వివాదం ఎక్కడికి వెళుతుంది:** సంస్థాగత ఫోరమ్‌లు సంస్థాగత చార్టర్ పరిధి, సంస్థాగత చార్టర్ సవరణ అధికారం, సంస్థాగత చార్టర్ మరియు ప్రవర్తన మధ్య అసమతుల్యత మరియు చార్టర్డ్ పరిధి వెలుపల కార్యకలాపాల గురించి వివాదాలను వింటాయి ([అధ్యాయం 16 §3.3](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums))

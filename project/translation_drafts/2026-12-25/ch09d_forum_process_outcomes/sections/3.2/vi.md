@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: 3a256a1039d7152d7e9a5b13341424b4338407bf67b32913c839dfc6b5ac737f -->
-<!-- canonical-section-sha256: 03e0fc8f5a8e3748634bd3b73b936fa2ff44e81d293afdd4b2ebb3ef1fde2c03 -->
+<!-- canonical-section-sha256: 5fe1d164133aec4597fc796d94b7beabd5fa5dc5e71fd5aa5dd962e4d7181c3a -->
 <!-- source-title: 3.2 Forum Roles and Sequence -->
 <!-- source-anchor: #32-forum-roles-and-sequence -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -14,7 +14,7 @@
 Trình tự giám sát của [Tiểu lõi 8-D §3.2 Trình tự giám sát](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) và [Tiểu lõi 8-D §3.1 Giám sát của diễn đàn và vai trò thành phần](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) áp dụng với các thay đổi được nêu đầy đủ trong [Tiểu lõi 9-C §4 Vai trò và trình tự của diễn đàn](subcore_09.030_institutional_certification_seats_sequence_readiness.md#4-forum-roles-and-sequence). Các bảo đảm gồm:
 
 - **Ai chủ trì và ai là bên:**
-  - **Liêm chính chủ trì:** một Diễn đàn Liêm chính chủ trì mỗi đợt chứng nhận, trừ khi Chương Mười Sáu chỉ định bên chủ trì hợp pháp khác cho lợi ích chính. Diễn đàn chủ trì không bao giờ giữ vị trí hồ sơ trong cùng hành vi.
+  - **Liêm chính chủ trì:** một Diễn đàn Liêm chính chủ trì mỗi đợt chứng nhận, trừ khi Chương Mười lăm chỉ định bên chủ trì hợp pháp khác cho lợi ích chính. Diễn đàn chủ trì không bao giờ giữ vị trí hồ sơ trong cùng hành vi.
   - **Thể chế luôn là một bên:** thể chế là bên cần thiết trong chứng nhận của mình và các Diễn đàn Thể chế có thẩm quyền thành phần đối với nhiệm vụ, phạm vi, phân loại, nghĩa vụ và hành vi của thể chế liên quan đến Sàn Quyền.
 - **Hệ thống và tiếng nói:**
   - **Hệ thống được chuyển đến nơi xét, không quyết định tại đây:** câu hỏi thành phần thuộc một hệ thống được quyết định trong đợt chứng nhận riêng của hệ thống, không bao giờ trong đợt của thể chế.

@@ -1,6 +1,6 @@
 <!-- locale: te -->
 <!-- source-file-sha256: 3a256a1039d7152d7e9a5b13341424b4338407bf67b32913c839dfc6b5ac737f -->
-<!-- canonical-section-sha256: 03e0fc8f5a8e3748634bd3b73b936fa2ff44e81d293afdd4b2ebb3ef1fde2c03 -->
+<!-- canonical-section-sha256: 5fe1d164133aec4597fc796d94b7beabd5fa5dc5e71fd5aa5dd962e4d7181c3a -->
 <!-- source-title: 3.2 Forum Roles and Sequence -->
 <!-- source-anchor: #32-forum-roles-and-sequence -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -14,7 +14,7 @@
 [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) మరియు [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) పర్యవేక్షణ క్రమం [Subcore 9-C §4 Forum Roles and Sequence](subcore_09.030_institutional_certification_seats_sequence_readiness.md#4-forum-roles-and-sequence)లోని పూర్తి మార్పులతో వర్తిస్తుంది. హామీలు ఇవి.
 
 - **ఎవరు నాయకత్వం వహిస్తారు, ఎవరు పక్షం**
-  - **సమగ్రత నాయకత్వం:** పదహారవ అధ్యాయం ప్రధాన ప్రయోజనానికి వేరొక చట్టబద్ధ నాయకత్వాన్ని కేటాయించకపోతే సమగ్రత ఫోరం ప్రతి ధ్రువీకరణ ప్రక్రియకు నాయకత్వం వహిస్తుంది. అదే చర్యకు రికార్డు స్థానాన్ని వహించదు.
+  - **సమగ్రత నాయకత్వం:** పదిహేనవ అధ్యాయం ప్రధాన ప్రయోజనానికి వేరొక చట్టబద్ధ నాయకత్వాన్ని కేటాయించకపోతే సమగ్రత ఫోరం ప్రతి ధ్రువీకరణ ప్రక్రియకు నాయకత్వం వహిస్తుంది. అదే చర్యకు రికార్డు స్థానాన్ని వహించదు.
   - **సంస్థ ఎల్లప్పుడూ పక్షమే:** తన ధ్రువీకరణకు సంస్థ అవసరమైన పక్షం. సంస్థ ఫోరంలకు దాని ఆదేశం, పరిధి, వర్గం, బాధ్యతలు, హక్కుల కనీస స్థాయి సంబంధిత ప్రవర్తనపై అంశ అధికారం ఉంటుంది.
 - **వ్యవస్థలు, స్వరాలు**
   - **వ్యవస్థ ప్రశ్నలు పంపబడతాయి:** ఒక వ్యవస్థకు చెందిన అంశ ప్రశ్నను ఆ వ్యవస్థ సొంత ధ్రువీకరణ ప్రక్రియలోనే నిర్ణయిస్తారు, సంస్థ ప్రక్రియలో కాదు.

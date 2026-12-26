@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 60c7491a897a97b7bfdc274b8c25e086ab5ccb7522ce3afd34dadf53b21feae5 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: f7393408e3393d210dc9575f56d7a3cfc955af67c53c8843609be3ec356517af -->
 <!-- source-title: 8. Handling a Standing Record -->
 <!-- source-anchor: #8-handling-a-standing-record -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,12 +28,12 @@
   - **이의:**
     - [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) 및
     - [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline)(*지위 기록에 제기된 이의는 제출 전 기록하고 전달함*);
-    - [Chapter Sixteen §5](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)(16.000 §5)(*포럼에 도달한 지위 기록의 분쟁*);
+    - [Chapter Fifteen §5](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)(15.000 §5)(*포럼에 도달한 지위 기록의 분쟁*);
   - **기한과 사본:**
-    - [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)(*보관으로 늘릴 수 없는 등급 기간*) 및
+    - [Chapter Sixteen §5](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)(*보관으로 늘릴 수 없는 등급 기간*) 및
     - [Article XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity)(*상호운용성, 이동성, 탈퇴 무결성*)(*본인 기록 사본에서 생략할 수 있는 것*);
     - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)(*적시 해결과 지연 방지 기준*) 및
-    - [Subcore 17-D §4 Retention Classes and Physical Backup](subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)(*필수 기록과 물리 백업 보관 장소*).
+    - [Subcore 15-D §4 Retention Classes and Physical Backup](subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)(*필수 기록과 물리 백업 보관 장소*).
 - 후속 참조: [Subcore 10-D §3 Question 2 measures only Standing Records entered under §7 and this section](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it), [Subcore 10-F Standing Integration](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)(S10-F)(*질문 3 효과는 귀속된 기록까지 추적 가능*).
 
 </details>

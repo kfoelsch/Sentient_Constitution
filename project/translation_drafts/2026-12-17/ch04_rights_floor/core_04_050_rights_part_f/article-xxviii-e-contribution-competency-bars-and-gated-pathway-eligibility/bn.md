@@ -14,7 +14,7 @@
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation)
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)
 - [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
-- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Nineteen §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - [Subcore 10-B](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) · [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) · XXVIII-F
 
 </details>
@@ -43,7 +43,7 @@
 
 সাধারণ অংশগ্রহণ, আস্থার ভূমিকা, তদারকি, শাসন ভোট বা অংশীজন অংশগ্রহণের যোগ্যতা প্রকাশিত নিয়ম ও বর্তমান যাচাইযোগ্য প্রমাণে ভিত্তি করবে, শুধু সুনাম, আকার বা অতীতের গৌরবে নয়। [§](definitions/community_and_fairness.md#defp-i10-ordinary-participation)
 
-- শাসন ভোটসহ সাধারণ অংশগ্রহণ প্রকাশিত নিয়ম পূরণকারী ও সক্রিয় তালামুক্ত সবার জন্য খোলা থাকে। নিয়ম অধ্যায় দশ মেনে চলে, চলমান নিরীক্ষাযোগ্য থাকে এবং বর্তমান প্রমাণ বদলালে হালনাগাদ হয়। [§6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- শাসন ভোটসহ সাধারণ অংশগ্রহণ প্রকাশিত নিয়ম পূরণকারী ও সক্রিয় তালামুক্ত সবার জন্য খোলা থাকে। নিয়ম অধ্যায় দশ মেনে চলে, চলমান নিরীক্ষাযোগ্য থাকে এবং বর্তমান প্রমাণ বদলালে হালনাগাদ হয়। [§6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - যাচাইকৃত অবদান 10-B §4 অনুযায়ী অবদান অক্ষে কেবল ইতিবাচক অবদানের প্রকৃতি হিসেবে আলাদা নথিভুক্ত হয়। তা অনুমোদন বা আস্থার ভূমিকা সমর্থন করতে পারে, কিন্তু অমীমাংসিত ক্ষতি মোছে, পুষিয়ে দেয়, গড়ে কমায় বা প্রতিস্থাপন করে না। পুনর্মূল্যায়নে সীমিত ভূমিকা XXVIII-F-এ আছে। [10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) [§](definitions/standing.md#defa34-contribution-nature) [§4.4](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) [XXVIII-F](#article-xxviii-f-violations-and-standing-locks)
 
 কিছু আস্থা বা ঝুঁকির ভূমিকায় অধ্যায় এগারো §3.2 অনুযায়ী প্রমাণিত দক্ষতা লাগে। [§3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)

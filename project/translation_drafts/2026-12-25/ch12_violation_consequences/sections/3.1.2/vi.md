@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: 6738cf883371d6e32d325d493bb76158308bcfb077b7f5444a21c8052b05a042 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: 27f81dff128c06538c482f06252acea43b91696dd08adc16957da0ca851c38a2 -->
 <!-- source-title: 3.1.2 Remedy -->
 <!-- source-anchor: #312-remedy -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -26,7 +26,7 @@ Khắc phục còn theo bốn quy tắc:
 - **Ưu tiên:** các bên bị ảnh hưởng và phục hồi thực tế đi trước sửa danh tiếng, tiện lợi tổ chức hay trật tự hành chính thông thường.
 - **Bảo vệ tạm thời:** nếu chờ đợi có thể làm thất bại khắc phục, kéo dài thiệt hại phụ thuộc, phá hủy chứng cứ hay để thiệt hại tiếp diễn, phải xem xét các bước tạm thời hợp pháp và ra lệnh hoặc bác bỏ từng bước trong hồ sơ tư cách.
   - Các bước gồm bảo vệ, bảo toàn, ký quỹ, giữ lại, khôi phục tiếp cận, duy trì dịch vụ hoặc bảo đảm tương đương.
-  - Bảo vệ tạm thời trong khi vụ việc đang diễn ra vẫn theo [Chương Mười bảy §4 Bảo vệ tạm thời](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection).
+  - Bảo vệ tạm thời trong khi vụ việc đang diễn ra vẫn theo [Chương Mười sáu §4 Bảo vệ tạm thời](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection).
 - **Trợ giúp sau đó là hoàn trả:** trợ giúp trước vi phạm không tính vào khắc phục. Trợ giúp đã xác minh do bên có nghĩa vụ thực hiện sau hành vi làm cơ sở cho phát hiện (nếu hành vi tiếp diễn thì sau khi chấm dứt) được tính là hoàn trả trong mức nó sửa chữa, bồi thường, phục hồi hay bù đắp mất mát của các chủ thể và lợi ích bị ảnh hưởng.
   - Hồ sơ tích hợp ghi có trợ giúp vào khắc phục phải làm và nêu mức đã bù.
   - Khoản ghi có giảm phần khắc phục còn nợ. Nó không thay đổi phát hiện vi phạm, mức Chương Mười, nghĩa vụ sửa chữa hay bất kỳ khóa nào.

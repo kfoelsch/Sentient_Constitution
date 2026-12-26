@@ -1,6 +1,6 @@
 <!-- locale: ru -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 6bd41a0bc17aba3c563f3c80fbbaac13c94e7a22930276a1dcfb31751da4aa59 -->
+<!-- canonical-section-sha256: 145cdd9039008e5174d874bb238f52f26344e478e29a820d3991f96a8649daf4 -->
 <!-- source-title: 8. When a Holder Fails the Formation Check -->
 <!-- source-anchor: #8-when-a-holder-fails-the-formation-check -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -30,13 +30,13 @@
   - [§3.6](#36-if-a-system-charter-or-institutional-charter-is-missing);
   - [XIII-A](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) ;
   - [XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) ;
-  - [глава 17 §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) (17.000 §4)
+  - [глава 16 §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) (16.000 §4)
 - Ниже по течению:
   - [9-D §4.5](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#45-effects-of-denial-and-revocation-for-an-institution) (S9-D §4.5);
   - [глава 6 §4](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) (6.000 §4);
   - [12-C](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution);
   - **CJS-3.125 §15** .
-- Чтение с помощью: [Временное удержание](definitions/accountability_and_redress.md#defa-s113-interim-hold); [Заморозка](definitions/accountability_and_redress.md#defa-s112-freeze); [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
+- Чтение с помощью: [Временное удержание](definitions/accountability_and_redress.md#defa-s113-interim-hold); [Заморозка](definitions/accountability_and_redress.md#defa-s112-freeze); [19-E §3](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 </details>
 
 <br>

@@ -1,6 +1,6 @@
 <!-- locale: th -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: 654d625104f48fcc1582863af7b19510bde92053e9c358f00267159696ec3414 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: aa4d14eeda669d6f471cc715306523953a8bd05da0063c1a4e4852d7757adda3 -->
 <!-- source-title: 3.4.1 Opened-Remedy Precondition -->
 <!-- source-anchor: #341-opened-remedy-precondition -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,6 +19,6 @@
   - แหล่งเงิน และ
   - วันเริ่มต้น
 - **ไม่จำเป็น:** การเยียวยาเสร็จสิ้น ต้องมีบันทึกที่เปิดแล้ว
-- **ไม่ครอบคลุม:** มาตรการคุ้มครองชั่วคราวตาม [บทที่สิบเจ็ด §4 การคุ้มครองชั่วคราว](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) รวมถึง [การระงับชั่วคราว](definitions/accountability_and_redress.md#defa-s113-interim-hold) ไม่ต้องมีบันทึกเยียวยาที่เปิดแล้ว เพราะมิใช่ข้อจำกัด
-- <a id="341-special-locks-urgency-bridge"></a>**ข้อจำกัดพิเศษ:** เงื่อนไขนี้ใช้กับข้อจำกัดพิเศษตาม [§4.5 ข้อจำกัดพิเศษ](#45-special-locks) ด้วย หากการรอบันทึกเยียวยาเสี่ยงความเสียหายร้ายแรง อาจใช้ข้อจำกัดพิเศษก่อนได้ แต่ต้องเปิดบันทึกเยียวยาของข้อวินิจฉัยเดียวกันภายใน**ช่วงทบทวนโดยพลัน** ([บทที่สิบเจ็ด §5 การแก้ไขทันเวลา ระดับสาระสำคัญ และวินัยต้านความล่าช้า](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)) มิฉะนั้นข้อจำกัดบกพร่องตามข้อถัดไป คำตัดสินต้องบันทึกความเสียหายที่รอไม่ได้
-- **ข้อจำกัดบกพร่อง:** ข้อจำกัดที่ใช้โดยไม่มีบันทึกเยียวยาที่เปิดแล้วบกพร่อง ต้องแก้หรือจำกัดให้เหลือขอบเขตคุ้มครองชั่วคราวภายในช่วงเวลาตามระดับของ [บทที่สิบเจ็ด §5 การแก้ไขทันเวลา ระดับสาระสำคัญ และวินัยต้านความล่าช้า](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)
+- **ไม่ครอบคลุม:** มาตรการคุ้มครองชั่วคราวตาม [บทที่สิบหก §4 การคุ้มครองชั่วคราว](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection) รวมถึง [การระงับชั่วคราว](definitions/accountability_and_redress.md#defa-s113-interim-hold) ไม่ต้องมีบันทึกเยียวยาที่เปิดแล้ว เพราะมิใช่ข้อจำกัด
+- <a id="341-special-locks-urgency-bridge"></a>**ข้อจำกัดพิเศษ:** เงื่อนไขนี้ใช้กับข้อจำกัดพิเศษตาม [§4.5 ข้อจำกัดพิเศษ](#45-special-locks) ด้วย หากการรอบันทึกเยียวยาเสี่ยงความเสียหายร้ายแรง อาจใช้ข้อจำกัดพิเศษก่อนได้ แต่ต้องเปิดบันทึกเยียวยาของข้อวินิจฉัยเดียวกันภายใน**ช่วงทบทวนโดยพลัน** ([บทที่สิบหก §5 การแก้ไขทันเวลา ระดับสาระสำคัญ และวินัยต้านความล่าช้า](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review)) มิฉะนั้นข้อจำกัดบกพร่องตามข้อถัดไป คำตัดสินต้องบันทึกความเสียหายที่รอไม่ได้
+- **ข้อจำกัดบกพร่อง:** ข้อจำกัดที่ใช้โดยไม่มีบันทึกเยียวยาที่เปิดแล้วบกพร่อง ต้องแก้หรือจำกัดให้เหลือขอบเขตคุ้มครองชั่วคราวภายในช่วงเวลาตามระดับของ [บทที่สิบหก §5 การแก้ไขทันเวลา ระดับสาระสำคัญ และวินัยต้านความล่าช้า](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)

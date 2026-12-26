@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: a65cee7fa5f3886c663598e35f2f2561e5b6ab90cadc4ed5ee58dd8c35b1412f -->
-<!-- canonical-section-sha256: 0879c91b0476429d6f426e21e753ea9db7612e125b0b00e57b4ea59f9a796226 -->
+<!-- source-file-sha256: 9ffb8721f5749e24001a2a2d6a1cfe664ff0c7f0f5e081d97b2040032968904e -->
+<!-- canonical-section-sha256: 96697e184208164cb5dc1f729969b81762c71e07fa63b6ad5e958db96c8dfa11 -->
 <!-- source-title: 4.5 Practice Licenses and Practice Clearances -->
 <!-- source-anchor: #45-practice-licenses-and-practice-clearances -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,14 +19,14 @@
   - **위험 판단(공공위험사무소):**
     - **판단의 근거:**
       - [하위 본문 7-E 공공위험사무소](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office)가 지정 행위군의 위험 판단을 공개했다.
-      - 판단은 [제17장 §3.2 기술 포럼 영역](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)가 **CF-16.440**(*기술 전문 포럼과 전문 회의실*) 아래 유지하는 공통 측정 기준을 적용한다.
+      - 판단은 [제16장 §3.2 기술 포럼 영역](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)가 **CF-15.440**(*기술 전문 포럼과 전문 회의실*) 아래 유지하는 공통 측정 기준을 적용한다.
       - 판단은 [하위 본문 7-D §5 확신 단계](subcore_07.040_public_information_office.md#5-the-confidence-ladder)에 사무소의 확신 수준을 밝힌다.
     - **판단의 내용과 기능:**
       - 판단은 위험을 판단하거나 피할 수 없는 감응 존재의 피해로 이어지는 믿을 만한 인과 경로, 곧 행위에서 피해까지 추적 가능한 경로가 있으며 피해가 얼마나 심각한지 밝힌다.
       - 판단은 각 기재 행위와 실무 수준에 대해 공개, 등록, 보호 명칭, 수용하거나 고용하는 운영 주체의 의무 또는 학습자 감독이 위험에 처한 이들을 보호하는지 평가한다.
       - 판단은 평가이며 그 자체로 아무것도 요구하거나 누구도 제한하지 않는다.
   - **역량과 실무 수준(기술 포럼):**
-    - [제17장 §3.2 기술 포럼 영역](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)에 따른 기술 전문 포럼은 행위에 필요한 역량과 실무 수준을 명시한다.
+    - [제16장 §3.2 기술 포럼 영역](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)에 따른 기술 전문 포럼은 행위에 필요한 역량과 실무 수준을 명시한다.
     - 수술이나 전기 작업처럼 판단이 심각하거나 비가역적인 신체 피해를 보일 때만 면허를 지정한다.
     - 미용의 화학 화상이나 감염, 식품 취급의 식품매개 질환처럼 실제지만 덜 심한 피해에는 승인을 지정한다.
 - **검사와 검토:**
@@ -45,7 +45,7 @@
     - **누락 및 변경된 검토:**
       - **누락된 검토:** 요건은 종료되거나 낮아지거나 자동 갱신되지 않는다([제2장 §15.7 기한 누락 상향 처리](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate)).
         - 요건은 그대로이며 구속되는 감응 존재는 그동안 이의를 제기할 수 있다.
-        - 검토는 [제20장 §8 공적 기능의 연속성과 인계](core_20.000_governance.md#8-continuity-of-public-functions-and-handover)에 따라 명령 없이 즉시 사무소 인계선을 따른다.
+        - 검토는 [제19장 §8 공적 기능의 연속성과 인계](core_18.000_governance.md#8-continuity-of-public-functions-and-handover)에 따라 명령 없이 즉시 사무소 인계선을 따른다.
         - 면허나 승인이 필요한 이를 포함한 영향받는 감응 존재는 누락을 지적할 수 있고 인계 분쟁은 포럼으로 간다.
         - 누락은 공개되고 태만이나 기타 비위가 확인되면 사무소와 책임 있는 역할 보유자에게 지위 결과가 따른다.
       - 피해가 덜 심각하거나 가벼운 조치로 보호할 수 있어 새 판단이 낮으면 요건을 승인 수준이나 없음으로 낮춘다. 높으면 채택 기구는 공개 경로로만 높일 수 있다.

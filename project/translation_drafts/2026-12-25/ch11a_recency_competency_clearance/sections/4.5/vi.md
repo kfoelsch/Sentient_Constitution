@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: a65cee7fa5f3886c663598e35f2f2561e5b6ab90cadc4ed5ee58dd8c35b1412f -->
-<!-- canonical-section-sha256: 0879c91b0476429d6f426e21e753ea9db7612e125b0b00e57b4ea59f9a796226 -->
+<!-- source-file-sha256: 9ffb8721f5749e24001a2a2d6a1cfe664ff0c7f0f5e081d97b2040032968904e -->
+<!-- canonical-section-sha256: 96697e184208164cb5dc1f729969b81762c71e07fa63b6ad5e958db96c8dfa11 -->
 <!-- source-title: 4.5 Practice Licenses and Practice Clearances -->
 <!-- source-anchor: #45-practice-licenses-and-practice-clearances -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,14 +19,14 @@
   - **Kết luận rủi ro (Văn phòng Rủi ro Công):**
     - **Căn cứ kết luận:**
       - [Tiểu lõi 7-E Văn phòng Rủi ro Công](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) đã công bố kết luận rủi ro cho một nhóm hành vi nêu tên.
-      - Kết luận áp dụng tiêu chuẩn đo lường chung do [Chương Mười bảy §3.2 Phạm vi Diễn đàn Kỹ thuật](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) duy trì theo **CF-16.440** (*diễn đàn kỹ thuật chuyên môn và các phòng chuyên môn*).
+      - Kết luận áp dụng tiêu chuẩn đo lường chung do [Chương Mười sáu §3.2 Phạm vi Diễn đàn Kỹ thuật](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) duy trì theo **CF-15.440** (*diễn đàn kỹ thuật chuyên môn và các phòng chuyên môn*).
       - Kết luận nêu mức tin cậy của văn phòng theo [Tiểu lõi 7-D §5 thang độ tin cậy](subcore_07.040_public_information_office.md#5-the-confidence-ladder).
     - **Điều kết luận nêu và thực hiện:**
       - Kết luận nêu hành vi có đường nhân quả đáng tin (đường có thể truy từ hành vi đến tổn hại) gây hại cho thực thể không thể đánh giá hoặc tránh rủi ro, và nêu mức nghiêm trọng.
       - Với từng hành vi và mức hành nghề được liệt kê, kết luận đánh giá liệu công bố, đăng ký, danh hiệu được bảo hộ, nghĩa vụ của Bên Vận hành tiếp nhận hoặc thuê, hay giám sát người học có bảo vệ người gặp rủi ro không.
       - Kết luận là đánh giá, tự nó không yêu cầu gì và không hạn chế ai.
   - **Năng lực và mức hành nghề (diễn đàn kỹ thuật):**
-    - Diễn đàn kỹ thuật chuyên môn theo [Chương Mười bảy §3.2 Phạm vi Diễn đàn Kỹ thuật](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) nêu năng lực hành vi đòi hỏi và mức hành nghề.
+    - Diễn đàn kỹ thuật chuyên môn theo [Chương Mười sáu §3.2 Phạm vi Diễn đàn Kỹ thuật](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) nêu năng lực hành vi đòi hỏi và mức hành nghề.
     - Chỉ nêu giấy phép khi kết luận cho thấy tổn hại thân thể nghiêm trọng hoặc không thể đảo ngược, như phẫu thuật hay công việc điện.
     - Nêu xác nhận khi tổn hại có thật nhưng nhẹ hơn, như bỏng hóa chất hoặc nhiễm trùng trong thẩm mỹ hay bệnh do thực phẩm khi xử lý thực phẩm.
 - **Các phép kiểm và xem xét:**
@@ -45,7 +45,7 @@
     - **Xem xét bị lỡ và thay đổi:**
       - **Lỡ xem xét:** không bao giờ chấm dứt, hạ hay mặc định gia hạn yêu cầu ([Chương Hai §15.7 Chuyển cấp khi lỡ thời hạn](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate))
         - yêu cầu giữ nguyên và mọi thực thể bị ràng buộc có thể tranh chấp trong lúc đó;
-        - việc xem xét chuyển ngay theo tuyến bàn giao của văn phòng theo [Chương Hai mươi §8 Tính liên tục của chức năng công và bàn giao](core_20.000_governance.md#8-continuity-of-public-functions-and-handover), không cần lệnh;
+        - việc xem xét chuyển ngay theo tuyến bàn giao của văn phòng theo [Chương Mười chín §8 Tính liên tục của chức năng công và bàn giao](core_18.000_governance.md#8-continuity-of-public-functions-and-handover), không cần lệnh;
         - mọi thực thể bị ảnh hưởng, kể cả người phải có giấy phép hoặc xác nhận, có thể báo việc lỡ, tranh chấp bàn giao chuyển đến diễn đàn; và
         - việc lỡ được công bố và nếu phát hiện sao nhãng hay sai phạm khác thì hệ quả trạng thái áp dụng cho văn phòng và người giữ vai trò chịu trách nhiệm.
       - Nếu kết luận mới thấp hơn vì tổn hại nhẹ hơn hoặc biện pháp nhẹ nay bảo vệ được người gặp rủi ro, yêu cầu giảm xuống xác nhận hoặc bỏ. Nếu cao hơn, cơ quan chỉ được nâng theo đường công bố.

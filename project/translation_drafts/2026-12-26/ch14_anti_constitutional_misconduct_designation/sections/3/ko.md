@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 1683bc0efd0c50b5c8beb48203d92707d2967e4bc1473a43757530c6dee48c63 -->
+<!-- canonical-section-sha256: c13dfd66d4e71e8d3bcee586a04887863dead8a99e8930dd40479667e8d5415d -->
 <!-- source-title: 3. How Designation Decisions Work — Continuity and Tetrad-Capture Frame -->
 <!-- source-anchor: #3-how-designation-decisions-work--continuity-and-tetrad-capture-frame -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional)(*자발적 공개 책임 표현(반헌법적)*).
 - 유형 적용: [Subcore 14-A — §3](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity)(*명명된 유형을 같은 반헌법적 위법행위 지정 기준에 보냄*).
 - 변경 경로 경계: [§3.2](#32-exclusive-authority-to-issue-a-final-acmd)(*최종 ACMD 발행 전속 권한*).
-- 함께 읽기: [제21장부터 제23장](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity). **후퇴적 기만**과 변경 경로 행위는 **기준 1–4**에 해당할 수 있다(*고의적 기만 의도*; *알면서 허위 작성 또는 억압*; *중대한 후퇴 효과*; *인과적으로 중요한 행위*).
+- 함께 읽기: [제20장부터 제22장](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity). **후퇴적 기만**과 변경 경로 행위는 **기준 1–4**에 해당할 수 있다(*고의적 기만 의도*; *알면서 허위 작성 또는 억압*; *중대한 후퇴 효과*; *인과적으로 중요한 행위*).
 - 사중 요소: **참여**, **감독**, **책임**, **적시성**(광범위한 사중 요소 장악). 주된 목적은 **연속성**(주요), **번영**이다. 보호와 중대성에는 [중대한 이해관계](core_00.000_preamble.md#material-stake)에 따른 비례 조정을 적용한다.
 </details>
 

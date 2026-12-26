@@ -12,7 +12,7 @@
 Les décideurs d’un organisme indépendant sont tirés au sort parmi les êtres qui franchissent le seuil de compétence, sans élection ni choix d’un responsable, pour empêcher quiconque veut le diriger de choisir ses membres.
 
 - **Entrée dans le vivier:**
-  - **Seuil de compétence :** pour chaque siège décisionnel, l’organisme publie critères du rôle et normes de qualification selon [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways)
+  - **Seuil de compétence :** pour chaque siège décisionnel, l’organisme publie critères du rôle et normes de qualification selon [19-E §3](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways)
     - **Franchissement :** le candidat satisfait à [11 §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) pour ce siège après le contrôle de verrouillage du statut requis dans la même sous-section.
     - **Préparation seule :** seul l’état de préparation est testé. Parrainage, prestige ou tout motif interdit par [11-A §4.2](subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping) ne peuvent exclure.
     - **Domaines propres au poste :** chaque sous-noyau indique ces domaines dans l’entrée normalisée du seuil de son §3.
@@ -26,7 +26,7 @@ Les décideurs d’un organisme indépendant sont tirés au sort parmi les être
   - **Tirage :** tirage public que chacun peut vérifier
     - **Responsable :** le Bureau électoral tire dans le vivier certifié par l’organisme selon [7-A §7](subcore_07.010_electoral_office.md#7-public-draws) et ne peut le modifier.
     - **Autres tirages :** le sien et ceux confiés à un autre organisme suivent le sous-noyau 7-A §3 ou le texte concerné.
-    - **Intégrité :** le tirage satisfait à l’exigence de [20 §3.1](core_20.000_governance.md#31-mechanism-families-auditability-and-pluralism).
+    - **Intégrité :** le tirage satisfait à l’exigence de [20 §3.1](core_18.000_governance.md#31-mechanism-families-auditability-and-pluralism).
     - **Méthode publiée d’abord :** méthode et source aléatoire sont publiées avant la clôture du vivier.
     - **Ouvert et répétable :** des observateurs peuvent assister et chacun peut répéter le tirage avec le même résultat.
     - **Résultat publié :** taille du vivier et résultat sont publiés ensemble.
@@ -36,7 +36,7 @@ Les décideurs d’un organisme indépendant sont tirés au sort parmi les être
     - **Formation ciblée :** le Bureau public de réserve voit le manque grâce au suivi permanent des effectifs et dirige la formation vers ces domaines selon [7-M §5.4](subcore_07.130_public_backup_office.md#54-thin-candidate-pools) sans attendre de notification.
     - **Aucun raccourci :** l’organisme ne peut abaisser le seuil ni nommer directement.
     - **Couverture provisoire :** le siège est couvert selon [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution).
-  - **Autres méthodes :** le texte désignateur peut employer une autre méthode seulement s’il publie pourquoi le tirage ne peut pourvoir ce siège, par exemple un vivier qualifié trop petit. La nomination de remplacement selon [20 §3.2](core_20.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) est publiée, contestable et rotative et satisfait aux autres exigences.
+  - **Autres méthodes :** le texte désignateur peut employer une autre méthode seulement s’il publie pourquoi le tirage ne peut pourvoir ce siège, par exemple un vivier qualifié trop petit. La nomination de remplacement selon [20 §3.2](core_18.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) est publiée, contestable et rotative et satisfait aux autres exigences.
 - **Après le tirage:**
   - **Mandats :** fixes, échelonnés et non renouvelables. Un ancien titulaire peut revenir après un mandat entier.
   - **Vacance :** un nouveau tirage dans le vivier actuel la pourvoit, jamais une nomination.

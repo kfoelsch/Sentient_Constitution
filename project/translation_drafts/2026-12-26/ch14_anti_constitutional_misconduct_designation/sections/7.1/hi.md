@@ -1,6 +1,6 @@
 <!-- locale: hi -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: ea8ece1767e340f73e1c0ef118f255fb8cc84da05336960cc1ea026f4a78c029 -->
+<!-- canonical-section-sha256: d2d112f1113a779d20c101ccbc272e575128ea79484f08f313d16e4df71adedc -->
 <!-- source-title: 7.1 Remedy and Correction (Anti-Constitutional) -->
 <!-- source-anchor: #71-remedy-and-correction-anti-constitutional -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@
   - [§7.2](#72-prevention--anti-constitutional-locks) (*रोकथाम — असंवैधानिक लॉक*);
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*स्वैच्छिक सार्वजनिक जवाबदेही अभिव्यक्ति (असंवैधानिक)*);
   - [उपमूल 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) स्थिति प्रभाव और स्थिति लॉक का एकीकरण;
-  - [अध्याय सोलह](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) मंच मार्गनिर्देशन और प्रमाणीकरण।
+  - [अध्याय पंद्रह](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) मंच मार्गनिर्देशन और प्रमाणीकरण।
 - इसके साथ पढ़ें:
   - [अध्याय बारह §3.1](core_12.000_violation_consequences.md#31-remedy-and-correction) (12.000 §3.1)(*उपचार और सुधार*);
   - [अनुच्छेद XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*न्याय का उद्देश्य और दायरा*);
@@ -41,7 +41,7 @@
 
 - **整个 एकीकृत घटना:** उपचार अभिलेख पूरी **एकीकृत घटना** ([§5.1 एकीकृत घटना](#51-unified-incident)) को समेटता है, जिसमें संवैधानिक चुनौती, भागीदारी और उपचार के मार्गों को हानि शामिल है।
 - **दूषित शासन, अभिलेख और निर्णय:** ACMD आचरण से प्रभावित प्रत्येक शासन कृत्य, प्रणाली, अभिलेख या निर्णय के लिए निपटारा बताए कि उसे सुधारा, फिर बनाया, निरस्त या निगरानी में रखा जाता है और क्यों।
-  - संवैधानिक परिवर्तन स्वयं टिकता है या नहीं, यह यहाँ नहीं बल्कि [अध्याय इक्कीस](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) और [अध्याय बाईस](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) के अंतर्गत तय होता है।
+  - संवैधानिक परिवर्तन स्वयं टिकता है या नहीं, यह यहाँ नहीं बल्कि [अध्याय बीस](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) और [अध्याय इक्कीस](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) के अंतर्गत तय होता है।
   - ऐसा संरचनात्मक सुधार **असंवैधानिक विश्वास लॉक** की पुनर्स्थापना शर्त भी है ([अध्याय बारह §4.5.5 असंवैधानिक विश्वास लॉक](core_12.000_violation_consequences.md#455-anti-constitutional-trust-lock))।
 - **परिणाम एकीकरण का कर्तव्य:** हर लागू परिणाम, कारावास, स्थिति प्रभाव, प्रतिबंध, संस्था का विघटन, अवैध संवैधानिक परिवर्तन निरस्त करना, संरचनात्मक सुधार और पीड़ितों को देय उपचार, एक समीक्षायोग्य पैकेज में रखें। उन्हें अलग स्थिति अभिलेखों में न बिखेरें जिन्हें साथ जाँचा न जा सके।
-- **सीमा:** यह खंड मंच संचालन, संस्था विघटन, उपचार संस्था डिजाइन या कार्यान्वयन प्रारूप अध्याय चौदह में नहीं लाता। वे अध्याय चार के अधिकार-न्यूनतम के अधीन [अध्याय सोलह](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) और समाविष्ट मंच, प्रणाली, संस्था तथा संयुक्त संरचना पाठ में रहते हैं।
+- **सीमा:** यह खंड मंच संचालन, संस्था विघटन, उपचार संस्था डिजाइन या कार्यान्वयन प्रारूप अध्याय चौदह में नहीं लाता। वे अध्याय चार के अधिकार-न्यूनतम के अधीन [अध्याय पंद्रह](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) और समाविष्ट मंच, प्रणाली, संस्था तथा संयुक्त संरचना पाठ में रहते हैं।

@@ -1,6 +1,6 @@
 <!-- locale: tr -->
 <!-- source-file-sha256: 65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc -->
-<!-- canonical-section-sha256: b1f49c0d9a9e37c3e514dc8416b1dd5258aa95123033cbf55a744bf812f6842b -->
+<!-- canonical-section-sha256: a8205c6b03a7de8b98010bf0e8d60f90a0080035c549db75f36f3ed9b1f5947e -->
 <!-- source-title: Article II: Material Stewardship and Durable-Use Integrity -->
 <!-- source-anchor: #article-ii-material-stewardship-and-durable-use-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,4 +34,4 @@ Meşru çaba [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad) 
 
 **Sertifikasyon:** bir sistemin veya kurumun davranışı bu maddeyi tetiklediğinde uyum sertifikasyonu bunu [Alt Çekirdek 8-B §6.7 Maddi Yönetim ve Uzun Ömürlü Kullanım Değerlendirmesi](subcore_08.020_system_alignment_certification_evaluation.md#67-material-stewardship-and-durable-use-evaluation) kapsamında değerlendirir. Sertifikasyon bu tabanı uygular, daraltmaz.
 
-**Uygulama metnine bırakılanlar:** **Madde II** (*Maddi Kaynakların Sorumlu Yönetimi ve Uzun Ömürlü Kullanım Bütünlüğü*) kapsamındaki ürünler, onarım ve bakım yeterliliği, görevleri tetikleyen eşikler ve üretimi bırakılan ürünlerin emanet ve kapanış düzenleri [Yirmi Dördüncü Bölüm](core_24.000_incorporation.md) kapsamında benimsenen uygulama metnine bırakılır.
+**Uygulama metnine bırakılanlar:** **Madde II** (*Maddi Kaynakların Sorumlu Yönetimi ve Uzun Ömürlü Kullanım Bütünlüğü*) kapsamındaki ürünler, onarım ve bakım yeterliliği, görevleri tetikleyen eşikler ve üretimi bırakılan ürünlerin emanet ve kapanış düzenleri [Yirmi üçüncü Bölüm](core_22.000_incorporation.md) kapsamında benimsenen uygulama metnine bırakılır.

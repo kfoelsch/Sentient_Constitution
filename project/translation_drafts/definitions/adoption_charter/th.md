@@ -11,7 +11,7 @@
 - แหล่งปลายน้ำ:
   - [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (13.000 §3.1) (*ผู้ตรวจสอบประตูสอบถามผู้ดูแลบันทึก; กฎบัตรนี้ระบุชื่อผู้ดูแลและสำนักงานที่ต้องสอบถาม*);
   - [Subcore 10-B §7](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7) (*การดูแลบันทึกและอำนาจเปิด*); และ
-  - [Chapter Twenty-Two §12.2](../core_22.000_amendment_ratification.md#122-adoption-document) (22.000 §12.2) (*เอกสารรับเป็นภาคีบันทึกการรับเข้าเป็นภาคีและเป็นคนละเอกสาร*).
+  - [Chapter Twenty-One §12.2](../core_20.000_amendment_ratification.md#122-adoption-document) (21.000 §12.2) (*เอกสารรับเป็นภาคีบันทึกการรับเข้าเป็นภาคีและเป็นคนละเอกสาร*).
 - องค์ประกอบของกลุ่ม: ไม่มี รายการนี้เป็นเอกเทศในหมวดความต่อเนื่อง
 - อ่านควบคู่กับ:
   - [Adoption Transition Record](adoption_and_transition.md#defc-i3-adoption-transition-record),
@@ -63,7 +63,7 @@
     - เสนอ Adoption Charter เป็นหลักฐานการรับเป็นภาคี การรับรอง หรือการเสร็จสิ้นของ Adoption Transition; หรือ
     - เผยแพร่รายละเอียดติดต่อของ sentient ที่ระบุตัวบุคคล แทนการติดต่อสำนักงานหรือบทบาท
   - **ความล้มเหลวรอง:**
-    - Adoption Charter ไม่เผยแพร่ ค้นหาไม่ได้ ใช้งานไม่ได้ หรือล้าสมัยเพราะไม่ยืนยันภายในช่วงทบทวนตาม [Chapter Twenty-Two §12.4 Adoption Transition Record and Adoption Charter](../core_22.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter)
+    - Adoption Charter ไม่เผยแพร่ ค้นหาไม่ได้ ใช้งานไม่ได้ หรือล้าสมัยเพราะไม่ยืนยันภายในช่วงทบทวนตาม [Chapter Twenty-One §12.4 Adoption Transition Record and Adoption Charter](../core_20.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter)
     - ผู้ดูแลหรือผู้ติดต่อที่ระบุไม่ตอบภายในช่วงเวลาตอบการตรวจ
     - รายการขัดแย้งกับ Charter Role Map
     - ระดับความไว้วางใจไม่มีเหตุผลที่เผยแพร่

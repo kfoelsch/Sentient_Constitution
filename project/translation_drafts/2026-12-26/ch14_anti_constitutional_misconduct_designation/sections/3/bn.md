@@ -1,6 +1,6 @@
 <!-- locale: bn -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 1683bc0efd0c50b5c8beb48203d92707d2967e4bc1473a43757530c6dee48c63 -->
+<!-- canonical-section-sha256: c13dfd66d4e71e8d3bcee586a04887863dead8a99e8930dd40479667e8d5415d -->
 <!-- source-title: 3. How Designation Decisions Work — Continuity and Tetrad-Capture Frame -->
 <!-- source-anchor: #3-how-designation-decisions-work--continuity-and-tetrad-capture-frame -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*সংবিধানবিরোধী অসদাচরণে স্বেচ্ছামূলক প্রকাশ্য জবাবদিহির অভিব্যক্তি*)।
 - ধরনের প্রয়োগ: [উপমূলপাঠ 14-A — §3](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity) (*নামকৃত ধরন একই সংবিধানবিরোধী অসদাচরণ নির্ধারণের মানদণ্ডে পাঠায়*)।
 - পরিবর্তনপথের সীমা: [§3.2](#32-exclusive-authority-to-issue-a-final-acmd) (*চূড়ান্ত ACMD জারির একচেটিয়া কর্তৃত্ব*)।
-- সঙ্গে পড়ুন: [একবিংশ থেকে ত্রয়োবিংশ অধ্যায়](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) যেখানে **পশ্চাদপসরণমূলক প্রতারণা** ও পরিবর্তনপথের আচরণ **1–4 মানদণ্ডে** পড়তে পারে (*ইচ্ছাকৃত প্রতারণার অভিপ্রায়*, *জ্ঞাতসারে জালিয়াতি বা গোপন*, *গুরুত্বপূর্ণ পশ্চাদপসরণের প্রভাব* এবং *কারণগতভাবে গুরুত্বপূর্ণ আচরণ*)।
+- সঙ্গে পড়ুন: [একবিংশ থেকে দ্বাবিংশ অধ্যায়](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) যেখানে **পশ্চাদপসরণমূলক প্রতারণা** ও পরিবর্তনপথের আচরণ **1–4 মানদণ্ডে** পড়তে পারে (*ইচ্ছাকৃত প্রতারণার অভিপ্রায়*, *জ্ঞাতসারে জালিয়াতি বা গোপন*, *গুরুত্বপূর্ণ পশ্চাদপসরণের প্রভাব* এবং *কারণগতভাবে গুরুত্বপূর্ণ আচরণ*)।
 - চার স্তম্ভ হলো **অংশগ্রহণ**, **তদারকি**, **জবাবদিহি**, **সময়ানুবর্তিতা** (বৃহৎ পরিসরে চার স্তম্ভ দখল)। প্রধান লক্ষ্য **ধারাবাহিকতা** (প্রাথমিক) ও **বিকাশ**। সুরক্ষা ও গুরুতরতার ক্ষেত্রে [বস্তুগত স্বার্থ](core_00.000_preamble.md#material-stake)-এর মাত্রা প্রযোজ্য।
 </details>
 

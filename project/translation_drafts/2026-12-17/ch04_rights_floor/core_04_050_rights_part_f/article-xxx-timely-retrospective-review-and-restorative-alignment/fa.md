@@ -10,9 +10,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">همراه با</span></strong></summary>
 
-- [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) · XXX-C
+- [Chapter Sixteen §5](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) · XXX-C
 - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) · XVII-B
-- [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXX-A
+- [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXX-A
 
 </details>
 
@@ -62,4 +62,4 @@
 - ارجاع به سطح بالاتر؛
 - تناسب مداخله؛
 - مرزهای وضعیت اضطراری؛ و
-- بازه‌های زمانی پیش‌فرض برای هر سطح. [§](definitions/apex_timeliness_leg.md#timeliness-constitutional) [§](core_00.000_preamble.md#constitutional-tetrad) [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) [§](definitions/apex_timeliness_leg.md#timeliness-constitutional) [§](definitions/apex_timeliness_leg.md#timeliness-constitutional-a) [§](definitions/apex_accountability_leg.md#accountability)
+- بازه‌های زمانی پیش‌فرض برای هر سطح. [§](definitions/apex_timeliness_leg.md#timeliness-constitutional) [§](core_00.000_preamble.md#constitutional-tetrad) [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) [§](definitions/apex_timeliness_leg.md#timeliness-constitutional) [§](definitions/apex_timeliness_leg.md#timeliness-constitutional-a) [§](definitions/apex_accountability_leg.md#accountability)

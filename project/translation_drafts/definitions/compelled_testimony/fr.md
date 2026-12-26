@@ -11,7 +11,7 @@
 - Fondement de compétence : [**Article XI-D**](../core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Droit au silence*) et [**Article XVIII-D**](../core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Obligations de fournir des faits*).
 - Dépendances en aval :
   - [Sous-noyau 12-A §3.4 Verrou de qualité pour agir en cas de parjure](../subcore_12.010_special_locks.md#34-perjury-standing-lock) ;
-  - [CF-16.420](../corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*Voies d’appel, de révision secondaire et d’épuisement des recours*).
+  - [CF-15.420](../corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways) (*Voies d’appel, de révision secondaire et d’épuisement des recours*).
 - À lire avec :
   - [Procédure régulière](accountability_and_redress.md#defa-s17-due-process),
   - [Expression](agency_consent_expression.md#defp42-expression), et

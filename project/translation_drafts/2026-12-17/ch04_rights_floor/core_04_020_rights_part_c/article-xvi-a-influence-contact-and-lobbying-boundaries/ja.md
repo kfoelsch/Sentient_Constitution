@@ -17,7 +17,7 @@
 - [条 XVI-D](#article-xvi-d-authentic-voices-and-system-mediated-influence)
 - [条 XVII-E](core_04.030_rights_part_d.md#article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity)
 - [条 XXII](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity)
-- [20 §3.2.4](core_20.000_governance.md#324-selection-funding-boundaries)
+- [20 §3.2.4](core_18.000_governance.md#324-selection-funding-boundaries)
 
 </details>
 
@@ -26,7 +26,7 @@
 
 - [§5](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) · [§19](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture)
 - [条 IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) · [条 X-A](core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) · [条 XIV-B](#article-xiv-b-weighted-participation-and-anti-token-constraints) · [条 XV-A](#article-xv-a-non-capture-structure) · [条 XVII-E](core_04.030_rights_part_d.md#article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity) · [条 XXII](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity)
-- [14-A §4.2](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial) · [14-A §4.3](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [6](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) · [20 §3.2](core_20.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) · [4-F §3](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories) · [4-F §4](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off) · [4-F §5](subcore_04.060_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct)
+- [14-A §4.2](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial) · [14-A §4.3](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [6](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) · [20 §3.2](core_18.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) · [4-F §3](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories) · [4-F §4](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off) · [4-F §5](subcore_04.060_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct)
 - [条 XVI](#article-xvi-influence-and-anti-corruption-safeguards)
 
 - **繁栄：**影響を受ける感知者は、資金、人員、ツールを持たない者も含め、意見を聞いてもらうための実効的で開かれた経路を保ちます。決定は非公開の接触ではなく公開記録に基づきます。
@@ -54,7 +54,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">実施</span></strong></summary>
 
-- [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) · [CJS-3.110](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) · [CF-16.410](corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md#cf-16410-panel-formation-disclosure-recusal-and-lawful-bench-constitution) · [CF-16.425](corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-16425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)
+- [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) · [CJS-3.110](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) · [CF-15.410](corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md#cf-15410-panel-formation-disclosure-recusal-and-lawful-bench-constitution) · [CF-15.425](corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)
 
 </details>
 
@@ -77,5 +77,5 @@
 - **締切期間:** 決定前の七日間の締切期間は、利害関係者は影響接触を行えない。決定前にすべてを公開するためである。接触は記録し、決定の根拠にはできず、公開開示室は Subcore 7-I §6 により完全性の発動事由として送付する。 [7-I §6](subcore_07.090_public_disclosure_office.md#6-reconciliation-and-pattern-flags)
 
 **特別な場合:**
-- **抽選選出の委員:** 抽選選出の委員には最も厳しい基準が適用される。第二十章 §3.1.2 により、公開説明記録を除き案件についての私的接触は禁止される。選挙で選ばれた母集団から抽選する常設議会では、禁止は利害関係者に適用される。権限を与えた共同体の一員は本人として接触でき、Subcore 20-D §6 により公開記録に残す。 [20 §3.1.2](core_20.000_governance.md#312-sortition-integrity-and-anti-capture-use) · [20-D §6](subcore_20.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool)
+- **抽選選出の委員:** 抽選選出の委員には最も厳しい基準が適用される。第十九章 §3.1.2 により、公開説明記録を除き案件についての私的接触は禁止される。選挙で選ばれた母集団から抽選する常設議会では、禁止は利害関係者に適用される。権限を与えた共同体の一員は本人として接触でき、Subcore 18-D §6 により公開記録に残す。 [20 §3.1.2](core_18.000_governance.md#312-sortition-integrity-and-anti-capture-use) · [19-D §6](subcore_19.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool)
 - 利害関係者との後の役割、雇用、契約、利益の協議や受諾は、冷却期間を含め XVI-B に従う。 [条 XVI-B](#article-xvi-b-conflicts-of-interest-gifts-and-benefits)

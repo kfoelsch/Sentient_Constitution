@@ -1,6 +1,6 @@
 <!-- locale: mr -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: 17b54543e9e55b6a17ffd8b074db935bc0fad067f3bba9ea7e1af611a46da1b5 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: cba6a11ebc82e16a594d4356dbead42f8389fb9541974eb369eeb1a406bf31ab -->
 <!-- source-title: 3. Violation, Correction, and Prevention -->
 <!-- source-anchor: #3-violation-correction-and-prevention -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,4 +11,4 @@
 
 हा प्रश्न ३ चा उल्लंघन भाग आहे. [उपप्रकरण 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) ने सत्यापित केलेल्या व [उपप्रकरण 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) ने मोजलेल्या उल्लंघन प्रस्थती नोंदीपासून तो सुरू होतो. निवारण, सुधारणा व प्रतिबंध हे परिणाम केवळ त्या नोंदीवरून ठरतात ([उपप्रकरण 10-F §4.4 प्रक्रिया क्रम](subcore_10.060_standing_integration.md#44-processing-order), पायरी ४). **स्वातंत्र्य:** [§3 योगदानाचे परिणाम](core_11.000_contribution_consequences.md#3-contribution-consequences) मधील योगदान निवारण, सुधारणा, संरक्षण, कुलूप नियुक्ती किंवा ऐच्छिक सार्वजनिक उत्तरदायित्व अभिव्यक्तीसाठी इनपुट नाही. ते कर्तव्य पार पाडण्याची क्षमता दर्शवू शकते, पण कर्तव्य किंवा त्याला आधार देणारी अनिर्णित स्थिती बदलत नाही. एकमेव अपवाद म्हणजे उल्लंघनानंतरची मदत, जी [§3.1.2 भरपाई](#312-remedy) नुसार प्रतिपूर्ती ठरू शकते. आधीची मदत कधीही ठरत नाही.
 
-[सोळावे प्रकरण](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) अंतर्गत मंच कायदेशीर अंमलबजावणी, आव्हान, अंतरिम दिलासा व या निर्णयांची वेळेवर प्रगती यांचे पर्यवेक्षण करतात. सत्यापित प्रस्थती नोंदीवरून निवारण, सुधारणा व प्रतिबंध ठरवण्याचे या प्रकरणाचे कर्तव्य ते बदलत नाहीत. मंचाचे काम नोंदीपर्यंत कसे पोहोचते हे [उपप्रकरण 10-B §4.7 मंचाची सीमा](subcore_10.020_standing_assessment.md#47-forum-boundary) मध्ये आहे.
+[पंधरावे प्रकरण](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) अंतर्गत मंच कायदेशीर अंमलबजावणी, आव्हान, अंतरिम दिलासा व या निर्णयांची वेळेवर प्रगती यांचे पर्यवेक्षण करतात. सत्यापित प्रस्थती नोंदीवरून निवारण, सुधारणा व प्रतिबंध ठरवण्याचे या प्रकरणाचे कर्तव्य ते बदलत नाहीत. मंचाचे काम नोंदीपर्यंत कसे पोहोचते हे [उपप्रकरण 10-B §4.7 मंचाची सीमा](subcore_10.020_standing_assessment.md#47-forum-boundary) मध्ये आहे.

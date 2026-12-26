@@ -8,7 +8,7 @@
 <summary><strong><span style="color: #2563eb;">İz / kaynak bağlantısı</span></strong></summary>
 
 - Üst kaynak: İlkeler: [Chapter Two §3.1 Fairness](../core_02.000_values_principles.md#31-fairness) (2.000 §3.1) — özellikle [Chapter Two §3.1.2 Benefits and Burdens](../core_02.000_values_principles.md#312-benefits-and-burdens) (2.000 §3.1.2).
-- Alt kaynak: [Chapter Twenty-One §3 Non-Regression Floor](../core_21.000_non_regression.md#3-non-regression-floor) (21.000 §3) (*sınıflar arasındaki ödünleşimler*).
+- Alt kaynak: [Chapter Twenty §3 Non-Regression Floor](../core_19.000_non_regression.md#3-non-regression-floor) (20.000 §3) (*sınıflar arasındaki ödünleşimler*).
 - Şunlarla birlikte okuyun:
   - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics),
   - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness),

@@ -1,6 +1,6 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: 0001dd51af3c357b0519d7ab8810c05abf9dd7ea2016bd9f60feb22237e1f736 -->
-<!-- canonical-section-sha256: 7be97f9e2a6518de4b8ce409b5b154b939205c3c8e409aec6c382a822ba635d8 -->
+<!-- source-file-sha256: f3344c49915409bdf5b707fb699b18cd45f1fc4891649dc50d2cf7f55a3c4f89 -->
+<!-- canonical-section-sha256: 7fd47c7ab5be843b2abac64e9f74980656296a16ad22135da6b491b2d083076a -->
 <!-- source-title: 6. Classification as Steward -->
 <!-- source-anchor: #6-classification-as-steward -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -14,14 +14,14 @@
 
 - بالائی حوالہ:
   - **مسودہ اور کردار:**
-    - [CJS-24.105 §8](corpus_joint_structure/cjs_24.105_drafting_contracts.md#cjs-24105-8-two-layer-definition-contract-binding-abstraction--owner-detail) (*مسودہ اور کردار*);
+    - [CJS-23.105 §8](corpus_joint_structure/cjs_23.105_drafting_contracts.md#cjs-23105-8-two-layer-definition-contract-binding-abstraction--owner-detail) (*مسودہ اور کردار*);
     - [CJS-3.105 §0](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-0-cross-band-role-definition-preface-and-standing-competency-bar-and-clearance-interface) (*مسودہ اور کردار*);
     - [اہم نظام کا نگران](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward);
     - [نگرانی کا کردار](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#stewardship-role);
   - **درجات:**
     - [ذیلی باب 8-A §6 انحصار کی اقسام](subcore_08.010_system_classification.md#6-dependency-types-dep-ap);
     - [ذیلی باب 8-A §4 نظام کا درجہ طے کرنا](subcore_08.010_system_classification.md#4-finding-the-system-class).
-- زیریں حوالہ: [§7 نگرانی کی اہمیت کی سطحیں](#7-stewardship-criticality-levels); [نظام کے درجوں سے تعلق](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-13-relationship-to-system-classes).
+- زیریں حوالہ: [§7 نگرانی کی اہمیت کی سطحیں](#7-stewardship-criticality-levels); [نظام کے درجوں سے تعلق](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes).
 - ساتھ پڑھیں:
   - [ذیلی باب 8-A §3.3 بقا کی مدتیں](subcore_08.010_system_classification.md#33-survival-timeframes), [ذیلی باب 8-G §9.1 ناکامی اور لچک](subcore_08.070_duties_by_system_class.md#91-failure-and-resilience)، اور [ذیلی باب 8-G §9.2 تسلسل](subcore_08.070_duties_by_system_class.md#92-continuity);
   - **CJS-3.130 §16** (*درجات*);
@@ -35,7 +35,7 @@
 
 [اہم نظام کا نگران](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward) کا کردار طے کرتا ہے کہ کون نگران ہے۔ یہ حصہ اس کردار کے لیے نظام کی سطح کے امتحانات شامل کرتا ہے۔ فرائض کی سختی [نگرانی کی اہمیت کی سطحیں](#7-stewardship-criticality-levels) میں طے ہوتی ہے۔
 
-امتحانات متاثرہ نظام کا [نظام کی درجہ بندی کا ریکارڈ](definitions/system_certification.md#defc-s83-system-classification-record) استعمال کرتے ہیں، یعنی اس کا **اثر کا درجہ** ([نظام کا درجہ طے کرنا](subcore_08.010_system_classification.md#4-finding-the-system-class)) اور **انحصار کی اقسام** ([انحصار کی اقسام](subcore_08.010_system_classification.md#6-dependency-types-dep-ap))۔ یہ نظام کے درجے کا الگ پیمانہ نہیں بناتے۔ ملکیت اور سلسلے کے قواعد [نظام کے درجوں سے تعلق](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-13-relationship-to-system-classes) میں ہیں۔
+امتحانات متاثرہ نظام کا [نظام کی درجہ بندی کا ریکارڈ](definitions/system_certification.md#defc-s83-system-classification-record) استعمال کرتے ہیں، یعنی اس کا **اثر کا درجہ** ([نظام کا درجہ طے کرنا](subcore_08.010_system_classification.md#4-finding-the-system-class)) اور **انحصار کی اقسام** ([انحصار کی اقسام](subcore_08.010_system_classification.md#6-dependency-types-dep-ap))۔ یہ نظام کے درجے کا الگ پیمانہ نہیں بناتے۔ ملکیت اور سلسلے کے قواعد [نظام کے درجوں سے تعلق](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes) میں ہیں۔
 
 ان میں سے کوئی ایک درست ہو تو تنظیم **اہم نظام کی نگران** ہے:
 
@@ -47,7 +47,7 @@
 
 اس سے نکلنے والے دوسرے قواعد:
 
-- تعلق کا اشارہ پورا نہ کرنے والا درجہ C کا عامل [نظام کے درجے کے مطابق فرائض](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class) کے معمول کے فرائض کے تحت رہتا ہے، اس پر **CS-20.305** (*اہم نظام کی نگرانی*) اضافی طور پر لاگو نہیں ہوتا۔
+- تعلق کا اشارہ پورا نہ کرنے والا درجہ C کا عامل [نظام کے درجے کے مطابق فرائض](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class) کے معمول کے فرائض کے تحت رہتا ہے، اس پر **CS-19.305** (*اہم نظام کی نگرانی*) اضافی طور پر لاگو نہیں ہوتا۔
 - اگر درجہ C کی تہہ کے بغیر درجہ A یا B کا کام ممکن نہ رہے تو [درجہ B](subcore_08.010_system_classification.md#52-class-b-critical-high-dependency-systemically-significant-systems) کے تحت نظام کی دوبارہ درجہ بندی کریں اور درجہ A یا B کا مفروضہ لاگو کریں۔
 - درجہ L اور P بذات خود کسی تنظیم کو نگران نہیں بناتے۔
 

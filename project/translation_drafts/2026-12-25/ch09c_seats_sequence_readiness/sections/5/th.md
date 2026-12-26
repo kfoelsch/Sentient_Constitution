@@ -1,6 +1,6 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
-<!-- canonical-section-sha256: 2123d15a0fa343832e1f4a3f4ddd205a449fccf44818ed5048145dc6fe626621 -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
+<!-- canonical-section-sha256: fb420f450a67379957eec486b1ab53157a083e696a293195de1369bd4d172cd5 -->
 <!-- source-title: 5. Remediation Readiness Factors -->
 <!-- source-anchor: #5-remediation-readiness-factors -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -37,7 +37,7 @@
     - รับผิดชอบระบบใดที่ข้อวินิจฉัยสาเหตุย้อนถึงสถาบัน ([Subcore 9-F §4.5 Cascade from System Certifications](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications))
 - **ความสามารถ:** นอกเหนือจากปัจจัยใน [Subcore 8-D §4.3.2 Capacity](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity) คณะพิจารณาดูว่า
   - สำนักงานที่ต้องดำเนินการมีอำนาจทำเช่นนั้น (**CI-6.205 §3** (*สายอำนาจและการควบคุมการมอบอำนาจ*))
-  - สถาบันมีเงิน บุคลากร และแผนสืบทอดสำหรับงาน (**CI-20.205 §1** (*ข้อกำหนดบุคลากรร่วมและสมรรถนะ*); **CI-19.210** (*ระบบเยียวยาและความสามารถแก้ไขของสถาบัน*))
+  - สถาบันมีเงิน บุคลากร และแผนสืบทอดสำหรับงาน (**CI-19.205 §1** (*ข้อกำหนดบุคลากรร่วมและสมรรถนะ*); **CI-18.210** (*ระบบเยียวยาและความสามารถแก้ไขของสถาบัน*))
   - ผู้ตรวจสอบอิสระทดสอบการแก้ไขได้ด้วยการเข้าถึงและเวลาที่ได้รับจริง ([Subcore 8-D §4.3.2 Capacity](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity), *การตรวจสอบได้*) การแก้ไขที่ไม่มีใครตรวจสอบได้ไม่นับเป็นความสามารถ
 - **ระบบเดียว:** สถาบันที่ดำเนินระบบเดียวพอดีได้รับการตรวจความพร้อมหนึ่งครั้งในการประเมินระบบเดียว การตรวจระบุเหตุปฏิเสธของระบบและสถาบันแยกกันตาม [Subcore 9-D §4.4 Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution)
 

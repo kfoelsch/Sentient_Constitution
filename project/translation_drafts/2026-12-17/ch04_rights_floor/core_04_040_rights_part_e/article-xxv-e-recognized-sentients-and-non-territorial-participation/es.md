@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: 9903fc88da961ae819b4f796b650031de4a5e93c86a34eca3aef6463a8ac7b65 -->
-<!-- canonical-section-sha256: 3914ec473361ec753529520e013c66cc8e392e67a69b3926c09666e514dbc666 -->
+<!-- canonical-section-sha256: abf8727b38ca354ec26b75f7d6c8132ef2f6255c78788a2b6cadf3222f6a8b22 -->
 <!-- source-title: Article XXV-E: Recognized Sentients and Non-Territorial Participation -->
 <!-- source-anchor: #article-xxv-e-recognized-sentients-and-non-territorial-participation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <summary><strong><span style="color: #2563eb;">Rastreo</span></strong></summary>
 
 - Fundamento: Principios: [Capítulo Dos §7 Libertad](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) y [Capítulo Dos §16.4 Autoorganización alineada](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) (2.040 §16.4).
-- Léase junto con: [Artículo XXV-C](#article-xxv-c-non-statelessness) (*No apatridia*) para el umbral contra la ausencia total de régimen; [Artículo XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) (*Responsabilidad de reconocimiento, continuidad provisional y estatus restringido*) sobre reconocimiento primario y de respaldo y estatus restringido; [Artículo X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Participación en la gobernanza y derecho de voto*) y [Subcore 20-C Derecho de voto](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) sobre reglas electorales; [Artículo XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*Estatus y participación*) sobre estatus de contribución y acreditaciones de competencia; [Subcore 4-A Tipos de datos](subcore_04.010_data_types.md#subcore-4-a-data-types) sobre privacidad y protección de identidad.
+- Léase junto con: [Artículo XXV-C](#article-xxv-c-non-statelessness) (*No apatridia*) para el umbral contra la ausencia total de régimen; [Artículo XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) (*Responsabilidad de reconocimiento, continuidad provisional y estatus restringido*) sobre reconocimiento primario y de respaldo y estatus restringido; [Artículo X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Participación en la gobernanza y derecho de voto*) y [Subcore 18-C Derecho de voto](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement) sobre reglas electorales; [Artículo XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*Estatus y participación*) sobre estatus de contribución y acreditaciones de competencia; [Subcore 4-A Tipos de datos](subcore_04.010_data_types.md#subcore-4-a-data-types) sobre privacidad y protección de identidad.
 </details>
 
 <details>
@@ -35,7 +35,7 @@ Un [ser sintiente reconocido](definitions/living_conditions_and_belonging.md#def
   - acceder a foros independientes y a [Reparación y remediación](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation).
 
   Las fronteras físicas, la ciudadanía en otro Estado, la falta de residencia física o el sustrato no pueden utilizarse para impedir que un ser sintiente solicite reconocimiento, participe o contribuya en una comunidad adoptante virtual o no territorial.
-- **Participación no territorial y derecho de voto territorial local:** el reconocimiento garantiza el estatus básico del Umbral de Derechos, vías de contribución y participación comunitaria no territorial. Cuando un régimen adoptante también gobierne territorio físico —como tierras, infraestructura local o residencia física—, podrá vincular el voto puramente territorial local o la acogida física a intereses o residencia locales conforme al **Artículo X-B** (*Participación en la gobernanza y derecho de voto*) y al [Subcore 20-C Derecho de voto](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement), sin reducir los derechos básicos, el crédito de contribución ni la participación no territorial del ser sintiente reconocido.
+- **Participación no territorial y derecho de voto territorial local:** el reconocimiento garantiza el estatus básico del Umbral de Derechos, vías de contribución y participación comunitaria no territorial. Cuando un régimen adoptante también gobierne territorio físico —como tierras, infraestructura local o residencia física—, podrá vincular el voto puramente territorial local o la acogida física a intereses o residencia locales conforme al **Artículo X-B** (*Participación en la gobernanza y derecho de voto*) y al [Subcore 18-C Derecho de voto](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement), sin reducir los derechos básicos, el crédito de contribución ni la participación no territorial del ser sintiente reconocido.
 
 **Seguridad transfronteriza y pluralismo:**
 

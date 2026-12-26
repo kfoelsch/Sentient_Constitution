@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 4feb348564eb886f31a2f1fefa914f04dbb82e06456f8e4e292eb55aa457e3cd -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 0d4773394bb53405cd28cc574b91b20755f482e5d66a64a42356411147085d2e -->
 <!-- source-title: 4.1 Rights-Floor Waivers and Unconstitutional Contract Terms -->
 <!-- source-anchor: #41-rights-floor-waivers-and-unconstitutional-contract-terms -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -17,7 +17,7 @@
   - [Chapitre douze §4.4.3](core_12.000_violation_consequences.md#443-duty-to-resist) (12.000 §4.4.3) (*Devoir de résister aux instructions illicites ou inconstitutionnelles*) pour l’orientation des instructions inconstitutionnelles nommée en [§4.1.2](#412-unconstitutional-contract-term-conduct).
 - En aval : [§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd) (*Autorité exclusive pour rendre une ACMD définitive*) ; [Article XXIX-A : Objectif et portée de la justice](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) pour les voies d’examen que les dispositifs de renonciation ne doivent pas entraver.
 - Orientation thématique (lecture conjointe obligatoire) : [Chapitre Douze §4.5 Verrous spéciaux](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Orientation des verrouillages des voies contrôlées de la Question 3 pour la même famille de faits, verrouillages généraux seulement*).
-- Lire avec : [Chapitre Vingt-Deux](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) (22.000), règles de validité procédurale des documents d’adoption, par contraste avec les clauses ordinaires d’association.
+- Lire avec : [Chapitre Vingt et un](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000), règles de validité procédurale des documents d’adoption, par contraste avec les clauses ordinaires d’association.
 
 </details>
 

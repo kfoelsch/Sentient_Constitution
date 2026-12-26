@@ -13,7 +13,7 @@ Draf terjemahan berbantuan AI, belum ditinjau. Sumber bahasa Inggris `definition
   - [Pasal XXXIII-A](../../../../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Adopsi Bertahap dan Kontinuitas Batas Minimum Hak*);
   - [CS-4.350](../../../../../../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (*Konstitusi dan tata kelola migrasi Transisi Adopsi*);
   - [CI-4.275](../../../../../../../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (*Tata Kelola Transisi Adopsi dan Evolusi Institusi*); dan
-  - [Bab Enam Belas §5.6 Sengketa Catatan Transisi Adopsi](../../../../../../../core_16.000_forum.md#56-contests-of-adoption-transition-records) (16.000 §5.6) (*cara forum memeriksa sengketa atas Catatan Transisi Adopsi*).
+  - [Bab Lima belas §5.6 Sengketa Catatan Transisi Adopsi](../../../../../../../core_15.000_forum.md#56-contests-of-adoption-transition-records) (15.000 §5.6) (*cara forum memeriksa sengketa atas Catatan Transisi Adopsi*).
 - Baca bersama:
   - [Transisi Adopsi](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition),
   - [Piagam Adopsi](../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter),

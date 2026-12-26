@@ -1,5 +1,5 @@
 
-<!-- Translation status: AI-assisted, unreviewed | Source file SHA-256: aedcf58a544b3dbf0a5114f3ba6ee26f590ec6205754e24441a3c43571bdd9f9 | Section SHA-256: 703b8f1e5d5b7eead58c48e78eb7bb5c9dabdd52b53edf6136a8e6fb081fbd9e -->
+<!-- Translation status: AI-assisted, unreviewed | Source file SHA-256: aedcf58a544b3dbf0a5114f3ba6ee26f590ec6205754e24441a3c43571bdd9f9 | Section SHA-256: 54fe0d676b491bd4049f466d4ff88d6135ea79baec401f9c96621e429608ec40 -->
 <!-- Source anchor: #article-xxix-f-prohibition-of-deprivation-of-life-as-a-justice-measure | Source title: Article XXIX-F: Prohibition of Deprivation of Life as a Justice Measure -->
 
 #### المادة XXIX-F: حظر الحرمان من الحياة بوصفه تدبيرًا من تدابير العدالة

@@ -11,7 +11,7 @@
 - مبنای مالکیت: [**ماده XI-D**](../core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*حق سکوت*) و [**ماده XVIII-D**](../core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*تکالیف ارائه واقعیت‌ها*).
 - وابستگی‌های بعدی:
   - [قفل 3.4 هسته فرعی 12-A: قفل سمت برای شهادت دروغ](../subcore_12.010_special_locks.md#34-perjury-standing-lock)؛
-  - [CF-16.420](../corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*مسیرهای تجدیدنظر، بازبینی ثانویه و استیفای راه‌ها*).
+  - [CF-15.420](../corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways) (*مسیرهای تجدیدنظر، بازبینی ثانویه و استیفای راه‌ها*).
 - همراه با این موارد خوانده شود:
   - [دادرسی منصفانه](accountability_and_redress.md#defa-s17-due-process)،
   - [بیان](agency_consent_expression.md#defp42-expression)، و

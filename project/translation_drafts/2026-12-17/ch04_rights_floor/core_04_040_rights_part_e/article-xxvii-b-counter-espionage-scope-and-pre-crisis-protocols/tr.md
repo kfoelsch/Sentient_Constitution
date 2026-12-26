@@ -16,7 +16,7 @@
   - [§6 Güven](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
   - [§7.1 Sınırlama Disiplini](core_02.000_values_principles.md#71-limitation-discipline), and
   - [İkinci Bölüm §12.1.5 Hak Çatışması Usulü](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
-- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)(*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (16.000 §5.1)(*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -44,7 +44,7 @@ Her güç kullanımı XXVI-A, her özerk araç XXVI-B hükümlerine tabidir.
 
 İlgili her kurum ihtiyaç doğmadan önce bağımsız süreçle onaylanmış müdahale protokolünü yayımlar. Protokol soruşturma açmaya yeterli olguları, izin verilen önlemleri ve her birini onaylayanı, süreleri ve kapanış koşullarını, şüpheliye bildirim ve itiraz yollarını, aklanan duyarlı varlığın erişim, statü ve kaydının nasıl geri getirileceğini belirler. Sınırlar kamuya açık olmalıdır. Gizlilik belirli yöntemleri ve süren operasyonları saklayabilir, bağlayıcı kuralları saklayamaz.
 
-- Kurallar dışında doğaçlama yapılamaz. Protokolün izin vermediği önlem yalnızca şu hükümler uyarınca acil önlem olarak kullanılabilir [Altıncı Bölüm §8 ve On Yedinci Bölüm §5.1](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) Önlem gerekli asgari düzeyde ve mümkünse geri alınabilir olmalı, hemen kaydedilmeli ve bağımsız incelenmelidir. Bağımsız onay yoksa kendiliğinden sona erer.
+- Kurallar dışında doğaçlama yapılamaz. Protokolün izin vermediği önlem yalnızca şu hükümler uyarınca acil önlem olarak kullanılabilir [Altıncı Bölüm §8 ve On altıncı Bölüm §5.1](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) Önlem gerekli asgari düzeyde ve mümkünse geri alınabilir olmalı, hemen kaydedilmeli ve bağımsız incelenmelidir. Bağımsız onay yoksa kendiliğinden sona erer.
 
 - Acil durum kuralları yeniden yazmaz. Protokol değişikliği aynı bağımsız onayı gerektirir ve yalnızca ileriye dönük uygulanır.
 

@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
 - XXIV é a contraparte do Piso de Direitos para movimento físico, jurisdicional e entre regimes.
-- Os procedimentos operacionais cabem ao texto de implementação adotado sob o capítulo vinte e quatro. [24](core_24.000_incorporation.md)
+- Os procedimentos operacionais cabem ao texto de implementação adotado sob o capítulo vinte e três. [24](core_22.000_incorporation.md)
 </details>
 
 <details>

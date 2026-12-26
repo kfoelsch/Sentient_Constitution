@@ -1,6 +1,6 @@
 <!-- locale: th -->
 <!-- source-file-sha256: 3a256a1039d7152d7e9a5b13341424b4338407bf67b32913c839dfc6b5ac737f -->
-<!-- canonical-section-sha256: 95d86e5a6a2f10358bcd523bf5e54cf856546ca4613644238ea725afa3f97fd9 -->
+<!-- canonical-section-sha256: e933fedf65c401a588551424fd26cb2032e4c158648ed4b0000183e1b28b8f45 -->
 <!-- source-title: 4.5 Effects of Denial and Revocation for an Institution -->
 <!-- source-anchor: #45-effects-of-denial-and-revocation-for-an-institution -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,7 +28,7 @@
 
 คณะนั้นเท่านั้นตัดสินการพัก การตั้งผู้พิทักษ์ การแยกโครงสร้าง หรือการยุบ ไฟล์นี้ไม่สร้างสิ่งเหล่านี้
    - **ไปคณะที่มีอำนาจเหนือผู้ระบุชื่อ:** เมื่อข้อวินิจฉัยอิงผู้ดำรงตำแหน่งไม่แท้จริงหรือการใช้สถาบันเพื่อฝ่าฝืน คณะผู้นำส่งข้อเท็จจริงไปคณะที่มีอำนาจเหนือผู้นั้นด้วย
-   - **ไปยังการล็อกหรือพักชั่วคราว:** การละเมิดที่ยืนยันแล้วส่งไปล็อกสถานะอำนาจสถาบันตาม [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) หากเข้าเพียงเหตุ [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) ใช้กระบวนการ [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) การพักผูกกับอำนาจของผู้นั้น ไม่ใช่สถาบัน
+   - **ไปยังการล็อกหรือพักชั่วคราว:** การละเมิดที่ยืนยันแล้วส่งไปล็อกสถานะอำนาจสถาบันตาม [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) หากเข้าเพียงเหตุ [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) ใช้กระบวนการ [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) การพักผูกกับอำนาจของผู้นั้น ไม่ใช่สถาบัน
 6. **สถานะ:** ผ่าน [Subcore 9-F §6 Relationship to Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing) เท่านั้น ใช้กับการปฏิเสธรับรองครั้งแรกด้วย ข้อวินิจฉัยอาจเป็นข้อมูลตาม [Subcore 9-F §6.2 Every Certification Outcome](subcore_09.060_institutional_alignment_certification_records_recertification.md#62-every-certification-outcome) เช่นเดียวกับผลอื่น
 
 สถาบันที่ไม่รับรองยังดำรงอยู่ เผยแพร่ธรรมนูญ ดำเนินงานและสมัครใหม่ตามบทหลักย่อย 8-D §4.4.5 (*ไม่ห้ามถาวร*) ได้ แต่ใช้อำนาจสาระสำคัญใหม่ไม่ได้จนการรับรองใหม่อนุมัติ ([Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority))

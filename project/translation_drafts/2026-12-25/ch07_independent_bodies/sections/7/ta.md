@@ -1,6 +1,6 @@
 <!-- locale: ta -->
 <!-- source-file-sha256: 9afd6b9242c04da1b47bbc495a89a8182bc279127cc66e6f36f213d09c10ed8d -->
-<!-- canonical-section-sha256: ba05f58cd66dc6f5cb05d53b0a17d17076d50fc0c9a47b0d8795267614dee36b -->
+<!-- canonical-section-sha256: 4991867b13c111786c9c7a8acd70223486b5707db420684131f5444905c7d36c -->
 <!-- source-title: 7. The Bodies This Constitution Creates -->
 <!-- source-anchor: #7-the-bodies-this-constitution-creates -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,5 +13,5 @@
 
 **அமைப்புகளைச் சேர்த்தல்:**
 
-- **அனைவருக்கும் கட்டாயமான அமைப்பைச் சேர்த்தல்:** [Chapter Twenty-Two](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) படி திருத்தத்தின் வழியாக, இங்கு பதிவு மற்றும் இவ்வத்தியாயத்துடன் துணைக்கூறு கோப்பு சேர்க்கப்படும்.
+- **அனைவருக்கும் கட்டாயமான அமைப்பைச் சேர்த்தல்:** [Chapter Twenty-One](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) படி திருத்தத்தின் வழியாக, இங்கு பதிவு மற்றும் இவ்வத்தியாயத்துடன் துணைக்கூறு கோப்பு சேர்க்கப்படும்.
 - **ஒரு ஏற்றுக்கொள்பவர் தனக்காக உருவாக்கும் அமைப்பு:** சுயாதீன அமைப்பு எனப் பெயரிட்டால் [§3 ஓர் அமைப்பைச் சுயாதீனமாக்குவது எது](#3-what-makes-a-body-independent) ஐப் பின்பற்றும்; அதன் செயல்பாட்டு விதிகள் ஏற்கப்பட்ட நடைமுறை உரையாகும்.

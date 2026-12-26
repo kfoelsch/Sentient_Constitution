@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 0001dd51af3c357b0519d7ab8810c05abf9dd7ea2016bd9f60feb22237e1f736 -->
-<!-- canonical-section-sha256: c8f416cdfffa156775194419425c8a46a0663a5011e4c07e8d0fef290103af2d -->
+<!-- source-file-sha256: f3344c49915409bdf5b707fb699b18cd45f1fc4891649dc50d2cf7f55a3c4f89 -->
+<!-- canonical-section-sha256: c043da3c4bafdf0913a479d69d62b15a5ff3038a75b0b85aa51b39710ec64bfc -->
 <!-- source-title: 4. The Eight Evaluation Items -->
 <!-- source-anchor: #4-the-eight-evaluation-items -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -75,13 +75,13 @@
        - **CI-6.210**(*이해충돌 건전성, 포획 및 부패 방지*)에 따라 이해충돌, 포획, 부패에서 벗어나고
        - **CI-4.205**(*투명성, 참여 및 접근 가능한 이의 제기와 서비스 경로*)에 따라 개방되고 접근 가능하며
        - **CI-4.215**(*자원 관리와 유인 건전성*)에 따라 자원과 유인을 건전하게 사용하고
-       - **CI-19.210**(*구제 체계와 기관의 구제 역량*)에 따라 피해를 바로잡을 수 있어야 한다.
+       - **CI-18.210**(*구제 체계와 기관의 구제 역량*)에 따라 피해를 바로잡을 수 있어야 한다.
      - **자체 절차:** 시스템 밖에서 운영하는 각 절차는 그 모니터링 분류에 대해 [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires)가 요구하는 대로 감시하고 신호를 조사하여 시정해야 한다. 필수 모니터링이 없거나 잘못 보고되면 판단 사항이다. 시스템 내부 절차는 [Subcore 8-B §4.5 Duties for the System's Class](subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class)에 따라 해당 시스템 인증에서 시험한다.
      - **감사 정보 공급:** A, B, C등급 기관은 [Subcore 7-G §4.2 Automatic Audit Information](subcore_07.070_public_audit_office.md#42-automatic-audit-information)가 요구하는 공공감사실 자동 정보 공급을 유지해야 하며 이는 완전하고 필터링되지 않아야 한다.
-     - **수탁 의무:** [§6 Classification as Steward](#6-classification-as-steward)에 따른 핵심 시스템 수탁자인 기관은 해당 [stewardship level](#7-stewardship-criticality-levels)에서 [CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)(*핵심 시스템 수탁 관리*)의 의무를 실제로 이행한다. 수탁 시험을 충족하면서 스스로를 수탁자로 취급하지 않는 기관은 판단 사항이다.
+     - **수탁 의무:** [§6 Classification as Steward](#6-classification-as-steward)에 따른 핵심 시스템 수탁자인 기관은 해당 [stewardship level](#7-stewardship-criticality-levels)에서 [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)(*핵심 시스템 수탁 관리*)의 의무를 실제로 이행한다. 수탁 시험을 충족하면서 스스로를 수탁자로 취급하지 않는 기관은 판단 사항이다.
    - **작동하는 경로:**
      - 기관 문서의 의무에 관해 감독, 책임, 참여 및 적시성 경로가 존재하고 실제로 사용 가능하며 기관이 밝힌 기한 내에 응답하는지 묻는다.
-     - 그 기한은 기관 등급의 최저선 기한([Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)(*적시 해결 및 지연 방지 최저선*)과 [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)의 해당 단계 목표)보다 길 수 없으며 더 긴 기한을 명시하는 것 자체가 판단 사항이다.
+     - 그 기한은 기관 등급의 최저선 기한([Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)(*적시 해결 및 지연 방지 최저선*)과 [Subcore 15-B §3 Stage Targets and Outer Bounds](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)의 해당 단계 목표)보다 길 수 없으며 더 긴 기한을 명시하는 것 자체가 판단 사항이다.
      - 서류상으로만 존재하거나 접근할 수 없거나 제때 응답하지 않는 경로는 각각 판단 사항이다.
    - 의무는 해당 문서에 두고 인용하며 재진술하지 않는다. 항목 3부터 5까지에서 확인한 사실을 이 항목에서 다시 판단하지 않는다.
 

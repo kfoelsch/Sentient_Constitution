@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 7f665ed36c7dac273d11a814461ee7debb2a77c7df98e6e1736f2f6a31491961 -->
-<!-- canonical-section-sha256: 4285e5696d4dcdaa0166c9ed25198a2bffc4ef144666f54c5ce60d768580fc45 -->
+<!-- source-file-sha256: 6cb8f8dddc6ac7e990564b14b443487af3d736dd69a61c1f05da45344415d567 -->
+<!-- canonical-section-sha256: 8f4930a3813b13dce86a5455f668d90e5802d99a9823989786f87c6b9c2a9184 -->
 <!-- source-title: 3.2 Scaling by Class -->
 <!-- source-anchor: #32-scaling-by-class -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -9,7 +9,7 @@
 
 #### 3. 등급별 조정
 
-기관 등급은 [Subcore 8-B §3.2 How system class scales every evaluation](subcore_08.020_system_alignment_certification_evaluation.md#32-how-system-class-scales-every-evaluation)과 같은 방식으로 증거의 깊이, 심사의 독립성, 기본 인증 간격, 기관 인증 기록의 공개를 조정한다. 인증 간격은 [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence)(*심사 주기*)에 있다. 채택 문서는 더 짧은 간격을 정할 수 있고 지적 사항 없는 잠정 재인증의 횟수를 정한다.
+기관 등급은 [Subcore 8-B §3.2 How system class scales every evaluation](subcore_08.020_system_alignment_certification_evaluation.md#32-how-system-class-scales-every-evaluation)과 같은 방식으로 증거의 깊이, 심사의 독립성, 기본 인증 간격, 기관 인증 기록의 공개를 조정한다. 인증 간격은 [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_15.000_forum_families_escalation_timeliness_support.md#review-cadence)(*심사 주기*)에 있다. 채택 문서는 더 짧은 간격을 정할 수 있고 지적 사항 없는 잠정 재인증의 횟수를 정한다.
 
 - **등급 A, B, C:** [§4 Whole-Institution Certification Evaluation](#4-whole-institution-certification-evaluation)의 여덟 항목 모두를 평가하며, 증거와 독립성의 수준은 등급에 비례합니다.
 - **등급 L:** 동일한 여덟 항목을 간소화하여 평가합니다. [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance)가 허용하는 경우 기록을 간소화하고 기본 인증 주기를 늘립니다. 등급 L 절차의 핵심은 실제 관행과 대조한 기관 헌장, 역할 지도, 성립 심사 진술, 인용된 시스템 인증의 최신성입니다. 항목을 생략할 수 없으며, 판단할 사항이 없는 항목도 한 줄로 기재합니다.

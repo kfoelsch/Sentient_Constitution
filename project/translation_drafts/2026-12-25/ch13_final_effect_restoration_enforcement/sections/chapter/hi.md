@@ -1,6 +1,6 @@
 <!-- locale: hi -->
 <!-- source-file-sha256: 4a3e6f7c8aaa6fca7f25228f78a1c47eae1da4619e7437e114749a367da0d0ef -->
-<!-- canonical-section-sha256: b534dc7b0720e62ae7f7b0e74da8440a864f0d4d61518c26163a04eff958a4a1 -->
+<!-- canonical-section-sha256: c0349158959d584597f7aaca0c2dc29d268614237caaac09144298762950b575 -->
 <!-- source-title: CHAPTER THIRTEEN: FINAL STANDING EFFECT, RESTORATION, AND ENFORCEMENT -->
 <!-- source-anchor: #chapter-thirteen-final-standing-effect-restoration-and-enforcement -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
 
 - ऊपर की ओर: [अध्याय ग्यारह](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) (11.000) (*योगदान परिणाम*); [अध्याय बारह](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (12.000) (*उल्लंघन परिणाम और प्रतिबंध*); [उपमूल 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (*निर्णय क्रम*)।
 - यह फ़ाइल: प्रश्न 3 का अंतिम स्थिति प्रभाव, पुनर्स्थापन और पुनर्मूल्यांकन, तथा प्रवर्तन की व्यावहारिकता और प्रतिकार प्रणालियाँ।
-- नीचे की ओर: [अध्याय चौदह](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) (*केवल नामांकन*); [अध्याय सोलह](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*मंच निगरानी*); [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*प्रतिकार प्रणालियाँ और संस्थागत निवारण क्षमता*)।
+- नीचे की ओर: [अध्याय चौदह](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) (*केवल नामांकन*); [अध्याय पंद्रह](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*मंच निगरानी*); [CI-18.210](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity) (*प्रतिकार प्रणालियाँ और संस्थागत निवारण क्षमता*)।
 - कार्य किए गए उदाहरण (कोई नया नियम नहीं): [CJS-14.105 अनुप्रयोग उदाहरण](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §10 प्रश्न 3 मार्ग निर्धारण प्रतिरूप](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns)।
 </details>
 

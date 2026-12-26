@@ -1,6 +1,6 @@
 <!-- locale: zh -->
 <!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
-<!-- canonical-section-sha256: 85a28183cb21c0f1803ad212545c07511ea17fdec4a5b649bf8b31cc8ea36ca4 -->
+<!-- canonical-section-sha256: d666bb4a285daed72fdb42830f3029e4f72dc8dfead34a47657def41dfa5e081 -->
 <!-- source-title: Article XXIII-C: Step-Up to Higher-Obligation Regimes -->
 <!-- source-anchor: #article-xxiii-c-step-up-to-higher-obligation-regimes -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,5 +34,5 @@
 - 升级必须朝着 **第 XIX-A 条**（*生命周期治理与环境隔离*）和 **CS-4.345 §7**（*非实验性系统*）的完整要求推进。
 - 升级期间必须采取与当前风险相称的临时保障措施。
 - 对现实世界影响实质超出沙盒条件的功能，不得继续适用沙盒待遇。
-- 升级必须在与系统类别相符等级的最长期限内完成（A 类 7 天、B 类 14 天、C 类 30 天、L 类 60 天、P 类 90 天），并采用更严格的期限：系统当前类别的期限，或质疑方或法庭提出可信初步证据所支持的更高类别期限（[第十七章 §5 及时解决、重要性等级与反拖延纪律](core_17.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale)（*紧急程度分类与时间尺度*））。
+- 升级必须在与系统类别相符等级的最长期限内完成（A 类 7 天、B 类 14 天、C 类 30 天、L 类 60 天、P 类 90 天），并采用更严格的期限：系统当前类别的期限，或质疑方或法庭提出可信初步证据所支持的更高类别期限（[第十六章 §5 及时解决、重要性等级与反拖延纪律](core_15.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale)（*紧急程度分类与时间尺度*））。
 - 如果系统尚无类别、类别存在争议，或其发展已超出所持类别，升级必须在 **14 天**内完成（B 级最长期限）。

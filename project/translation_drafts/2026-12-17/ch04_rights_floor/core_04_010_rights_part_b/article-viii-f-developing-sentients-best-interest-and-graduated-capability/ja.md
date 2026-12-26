@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: fdeccfc00d89e04a6111797071cefa441ec98e7cd2c558e8cee7bf699789b620 -->
+<!-- canonical-section-sha256: 53f0e526f59631a11ac4140f34cf714ef05467f6afb222fc0f7d6e2f25fd88a2 -->
 <!-- source-title: Article VIII-F: Developing Sentients, Best-Interest, and Graduated Capability -->
 <!-- source-anchor: #article-viii-f-developing-sentients-best-interest-and-graduated-capability -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">追跡関係</span></strong></summary>
 
 - 上流：原則：第一章[§5 真実](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint)、[第一章 §7 自由](core_02.000_values_principles.md#7-freedom-bounded-agency)、[§12.1.3 比例性](core_02.020_interaction_interpretation.md#1213-proportionality)。
-- 下流への接続: **第VI-A条**（*尊厳と等しい道徳的地位*）の尊厳に関する最低基準、**第VII-A条／第VII-B条**（*身体の自己所有*／*精神の自己所有*）の自己所有権および内的状態の境界、**第VIII-A条**（*家族およびケア関係*）の家族およびケア関係、**第VIII-E条**（*非分離*）の非分離、[**第十六章§6.1**](core_20.000_governance.md#61-entitlement-and-eligibility)（16.000 §6.1）の年齢を代理指標とする資格剥奪の禁止。
+- 下流への接続: **第VI-A条**（*尊厳と等しい道徳的地位*）の尊厳に関する最低基準、**第VII-A条／第VII-B条**（*身体の自己所有*／*精神の自己所有*）の自己所有権および内的状態の境界、**第VIII-A条**（*家族およびケア関係*）の家族およびケア関係、**第VIII-E条**（*非分離*）の非分離、[**第十五章§6.1**](core_18.000_governance.md#61-entitlement-and-eligibility)（15.000 §6.1）の年齢を代理指標とする資格剥奪の禁止。
 - 関連して読む：[*Def.P3 発達中の感知者、最善の利益基準、段階的能力*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability)（発達段階、最善の利益、段階的能力の共同適用の中心）；派生や初期インスタンス化のケアが重大に関わる場合は[*派生・発達中の感知者、インスタンス化、ケア権限*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability)；第五章 *発達中の感知者*、*最善の利益基準*、*段階的能力*；関連する条項：初期の感知性判定は**第VI-B条**（*感知性の地位認定の下限*）、家族・ケア関係は**第VIII-A条**、派生・インスタンス化・親システムの限界は**第VIII-C条**、養育者や家族からの分離は**第VIII-E条**、自己所有は**第VII-A条／第VII-B条**（*身体の自己所有*／*心の自己所有*）、内的状態の保護は**第VII-B条**および**CS-2 — 情報の種類と取扱い**を参照。
 
 </details>
@@ -51,10 +51,10 @@
   - 決定は**必要性**、**比例性**、**手続的公正**を満たさなければならない。
 - **統治および権利行使における段階的能力：**発達中の感知者に影響する決定への参加と、自己所有および主体性の権利の独立行使は、第五章の*段階的能力*に基づく実証された能力に応じて調整される。
   - 調整は、暦年齢、インスタンス化の暦上の日付、その他実証できない代理指標に**依拠してはならない**。
-  - これは有権者資格への別個の規則であり、能力の段階付けではない。 [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility).
+  - これは有権者資格への別個の規則であり、能力の段階付けではない。 [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility).
   - この規則は、次の内容を明示的に維持し、それらによっても維持される。
     - **20 §3**（*統治権限の承認と正当性*）（単一の政治体制を義務づけない）。
-    - [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)（最低基準を満たした後、基礎的な憲法上の選択への参加を年齢に基づいて失格としてはならない）。
+    - [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)（最低基準を満たした後、基礎的な憲法上の選択への参加を年齢に基づいて失格としてはならない）。
   - 能力評価は理由を示し、**監査可能性**と**異議申立可能性**に適合しなければならず、参政権を奪う手段にしてはならない。
 **権限の過剰行使と虐待からの保護:**
 
@@ -67,4 +67,4 @@
 
 **他の文書に委ねる事項:**
 
-- **本条の限界:** 本条は発達中のセンティエントに関する権利最低基準を定める。介護者の指定、能力評価の手続き、定期審査の頻度などの運用上の仕組みは、[第24章](core_24.000_incorporation.md)に基づき採択された実施文書に委ねる。
+- **本条の限界:** 本条は発達中のセンティエントに関する権利最低基準を定める。介護者の指定、能力評価の手続き、定期審査の頻度などの運用上の仕組みは、[第23章](core_22.000_incorporation.md)に基づき採択された実施文書に委ねる。

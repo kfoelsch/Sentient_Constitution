@@ -1,6 +1,6 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 0001dd51af3c357b0519d7ab8810c05abf9dd7ea2016bd9f60feb22237e1f736 -->
-<!-- canonical-section-sha256: 7be97f9e2a6518de4b8ce409b5b154b939205c3c8e409aec6c382a822ba635d8 -->
+<!-- source-file-sha256: f3344c49915409bdf5b707fb699b18cd45f1fc4891649dc50d2cf7f55a3c4f89 -->
+<!-- canonical-section-sha256: 7fd47c7ab5be843b2abac64e9f74980656296a16ad22135da6b491b2d083076a -->
 <!-- source-title: 6. Classification as Steward -->
 <!-- source-anchor: #6-classification-as-steward -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,14 +13,14 @@
 
 - ఎగువ సంబంధం:
   - **రచన మరియు పాత్రలు:**
-    - [CJS-24.105 §8](corpus_joint_structure/cjs_24.105_drafting_contracts.md#cjs-24105-8-two-layer-definition-contract-binding-abstraction--owner-detail) (*ద్విస్థాయి నిర్వచన ఒప్పందం (కట్టుబాటు సారాంశం + బాధ్యతదారు వివరాలు)*);
+    - [CJS-23.105 §8](corpus_joint_structure/cjs_23.105_drafting_contracts.md#cjs-23105-8-two-layer-definition-contract-binding-abstraction--owner-detail) (*ద్విస్థాయి నిర్వచన ఒప్పందం (కట్టుబాటు సారాంశం + బాధ్యతదారు వివరాలు)*);
     - [CJS-3.105 §0](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-0-cross-band-role-definition-preface-and-standing-competency-bar-and-clearance-interface) (*పాత్ర నిర్వచన పీఠిక*);
     - [Critical system steward](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward);
     - [Stewardship role](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#stewardship-role);
   - **వర్గాలు:**
     - [Subcore 8-A §6 Dependency Types (Dep-A–P)](subcore_08.010_system_classification.md#6-dependency-types-dep-ap);
     - [Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class).
-- దిగువ సంబంధం: [§7 Stewardship Criticality Levels](#7-stewardship-criticality-levels); [CS-20.305 §13 Relationship to System Classes](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-13-relationship-to-system-classes).
+- దిగువ సంబంధం: [§7 Stewardship Criticality Levels](#7-stewardship-criticality-levels); [CS-19.305 §13 Relationship to System Classes](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes).
 - కలిపి చదవాలి:
   - [Subcore 8-A §3.3 Survival Timeframes](subcore_08.010_system_classification.md#33-survival-timeframes), [Subcore 8-G §9.1 Failure and Resilience](subcore_08.070_duties_by_system_class.md#91-failure-and-resilience) మరియు [Subcore 8-G §9.2 Continuity](subcore_08.070_duties_by_system_class.md#92-continuity);
   - **CJS-3.130 §16** (*ఆధారితత్వ సమగ్రత మరియు వెల్లడికి సంబంధించిన పదాలు*);
@@ -34,7 +34,7 @@
 
 ఎవరు సంరక్షకులో [Critical system steward](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward) పాత్ర నిర్దేశిస్తుంది. ఈ విభాగం ఆ పాత్రను నిర్దిష్టం చేసే వ్యవస్థ స్థాయి పరీక్షలను జోడిస్తుంది. విధులు ఎంత కఠినంగా ఉంటాయో [§7 Stewardship Criticality Levels](#7-stewardship-criticality-levels) నిర్ణయిస్తుంది.
 
-పరీక్షలు ప్రభావిత వ్యవస్థ [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record)లోని **ప్రభావ వర్గాన్ని** ([Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class)), **ఆధారితత్వ రకాలను** ([Subcore 8-A §6 Dependency Types (Dep-A–P)](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)) ఉపయోగిస్తాయి. ఇవి వేరొక వ్యవస్థ వర్గ ప్రమాణాన్ని సృష్టించవు. యాజమాన్యం, శ్రేణి నియమాలు [CS-20.305 §13 Relationship to System Classes](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-13-relationship-to-system-classes)లో ఉన్నాయి.
+పరీక్షలు ప్రభావిత వ్యవస్థ [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record)లోని **ప్రభావ వర్గాన్ని** ([Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class)), **ఆధారితత్వ రకాలను** ([Subcore 8-A §6 Dependency Types (Dep-A–P)](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)) ఉపయోగిస్తాయి. ఇవి వేరొక వ్యవస్థ వర్గ ప్రమాణాన్ని సృష్టించవు. యాజమాన్యం, శ్రేణి నియమాలు [CS-19.305 §13 Relationship to System Classes](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes)లో ఉన్నాయి.
 
 కింది వాటిలో ఏదైనా నిజమైతే సంస్థ **కీలక వ్యవస్థ సంరక్షకురాలు**.
 
@@ -46,7 +46,7 @@
 
 దీనినుంచి వచ్చే ఇతర నియమాలు ఇవి.
 
-- సంబంధ సూచికను నెరవేర్చని C వర్గ నిర్వాహకుడికి [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class)లోని సాధారణ విధులే వర్తిస్తాయి. **CS-20.305** (*కీలక వ్యవస్థ సంరక్షణ*) అదనంగా వర్తించదు.
+- సంబంధ సూచికను నెరవేర్చని C వర్గ నిర్వాహకుడికి [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class)లోని సాధారణ విధులే వర్తిస్తాయి. **CS-19.305** (*కీలక వ్యవస్థ సంరక్షణ*) అదనంగా వర్తించదు.
 - C వర్గ పొర A లేదా B వర్గ విధికి తప్పనిసరి అయితే [Subcore 8-A §5.2 Class B](subcore_08.010_system_classification.md#52-class-b-critical-high-dependency-systemically-significant-systems) ప్రకారం వ్యవస్థను పునర్వర్గీకరించి A లేదా B వర్గ పూర్వధారణను వర్తింపజేయాలి.
 - L, P వర్గాలు మాత్రమే సంస్థను సంరక్షకురాలిని చేయవు.
 

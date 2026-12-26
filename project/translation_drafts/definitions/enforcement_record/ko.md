@@ -5,8 +5,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">추적 정보</span></strong></summary>
 
-- 정식 소관: [하위핵심 19-A §3.1 조치 여부](../subcore_19.010_special_enforcement.md#enforcement-record) (26.000 §3.1) (*집행 기록*).
-- 상위 근거: **제XXIX조** (*검증된 위반 이후의 정의*); [제19장 §8 특별 집행으로 회부](../core_19.000_enforcement.md#8-routing-to-special-enforcement) (19.000 §8).
+- 정식 소관: [하위핵심 18-A §3.1 조치 여부](../subcore_18.010_special_enforcement.md#enforcement-record) (26.000 §3.1) (*집행 기록*).
+- 상위 근거: **제XXIX조** (*검증된 위반 이후의 정의*); [제18장 §8 특별 집행으로 회부](../core_17.000_enforcement.md#8-routing-to-special-enforcement) (18.000 §8).
 - 군집 구성 요소: 없음.
 - 함께 읽을 문서:
   - [포럼 사건 기록](forums_and_routing.md#defa25-forum-case-record),
@@ -36,9 +36,9 @@
   - **범위 밖:**
     - 이행할 결과와 판단은 본안 결정이 정한다;
     - [임시 보류](accountability_and_redress.md#defa-s112-interim-hold)는 사실이 아직 검증 중일 때 권한을 제한한다; 및
-    - 각 조치의 최저 기준은 [하위핵심 19-A](../subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement)가 정한다. 이 사항들은 이 항목이 아니라 각자의 소관에 속한다.
-  - 이의는 집행 기록이나 개별 조치가 아니라 그 근거인 지위 기록을 대상으로 [제16장 §5.5 지위 기록에 대한 이의](../core_16.000_forum.md#55-contests-of-standing-records)에 따라 제기한다.
-  - 규칙은 [하위핵심 19-A §3.1 조치 여부](../subcore_19.010_special_enforcement.md#enforcement-record)에 있다. 이 항목은 제3장의 의미만 다룬다.
+    - 각 조치의 최저 기준은 [하위핵심 18-A](../subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement)가 정한다. 이 사항들은 이 항목이 아니라 각자의 소관에 속한다.
+  - 이의는 집행 기록이나 개별 조치가 아니라 그 근거인 지위 기록을 대상으로 [제15장 §5.5 지위 기록에 대한 이의](../core_15.000_forum.md#55-contests-of-standing-records)에 따라 제기한다.
+  - 규칙은 [하위핵심 18-A §3.1 조치 여부](../subcore_18.010_special_enforcement.md#enforcement-record)에 있다. 이 항목은 제3장의 의미만 다룬다.
 <a id="enforcement-record-a"></a>
 - **측정 및 평가 방법**
   - **주요 측정:** [책무성 측정군](apex_accountability_leg.md#measuring-accountability) — *보상 구조, 시장 지배력, 답변 책임은 의무를 실효성 있게 유지하는가?*

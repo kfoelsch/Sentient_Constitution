@@ -1,6 +1,6 @@
 <!-- locale: hi -->
 <!-- source-file-sha256: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 -->
-<!-- canonical-section-sha256: 1bfcefc4420c9cc513ffe972cb6fcd776cee9f95e5bb6544f0534ad930bbca1f -->
+<!-- canonical-section-sha256: 45a1eafa2febb7d60f34213a8605dd690a7dfb0d8cc0e212781929044c3f4d40 -->
 <!-- source-title: Article XXXII-A: Non-Entrenchment and Revisability -->
 <!-- source-anchor: #article-xxxii-a-non-entrenchment-and-revisability -->
 
@@ -25,8 +25,8 @@
 
 महत्वपूर्ण शासन और आवंटन तंत्रों का प्रकाशित समय-सारिणी के अनुसार पुनः सत्यापन होना चाहिए और जारी रखने या बदलने के ऐसे मानदंड होने चाहिए जो हितधारकों को दिखें; इन्हें अनिश्चितकाल तक नहीं छोड़ा जा सकता:
 
-- **संचालन अनुपालन:** [Chapter Seventeen §5 Review Cadence](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) में वर्गानुसार **समीक्षा चक्र** पर: A के लिए हर 3 महीने, B के लिए 6 महीने, C के लिए 1 वर्ष, L के लिए 2 वर्ष और P के लिए 3 वर्ष में प्रमाणन; हर चक्र के मध्य में लेखा-परीक्षा।
+- **संचालन अनुपालन:** [Chapter Sixteen §5 Review Cadence](core_15.000_forum_families_escalation_timeliness_support.md#review-cadence) में वर्गानुसार **समीक्षा चक्र** पर: A के लिए हर 3 महीने, B के लिए 6 महीने, C के लिए 1 वर्ष, L के लिए 2 वर्ष और P के लिए 3 वर्ष में प्रमाणन; हर चक्र के मध्य में लेखा-परीक्षा।
 - **संस्थागत रूपरेखा और विधियाँ:** स्वतंत्र निकायों की [Chapter Seven §6.4 Audit and Challenge](core_07.000_independent_bodies.md#64-audit-and-challenge) के प्रत्येक **विधि-समीक्षा अंतराल** में समीक्षा होगी।
 - **पारदर्शी निरंतरता मानदंड:** हर तंत्र निरंतरता, संशोधन या प्रतिस्थापन के स्पष्ट, हितधारक-दृश्य मानदंड प्रकाशित करेगा।
 
-**शीघ्र समीक्षा:** कब्ज़े का दबाव, हितधारक बहिष्करण, चुनौती के अधिकार में गिरावट या महत्वपूर्ण कम प्रदर्शन के प्रमाण पर पुनः सत्यापन तेज़ करना अनिवार्य है। समीक्षा के अधीन निकाय न तो त्वरण को नियंत्रित करेगा, न परिणाम को। कोई प्रभावित पक्ष, संरक्षित रिपोर्टकर्ता या [Chapter Two §16.4 Aligned Self-Organization](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) के अंतर्गत स्व-संगठित समूह प्रमाण दे सकता है। **Integrity** मंच परिवार स्थिति का निष्कर्ष, शीघ्र पुनः सत्यापन और निरंतरता या प्रतिस्थापन का निर्णय करेगा; यदि Integrity स्वयं समीक्षा के अधीन हो तो [Chapter Sixteen §6.3 Cross-Forum Anti-Self-Judging Rule](core_16.000_forum.md#63-cross-forum-anti-self-judging-rule) के वैकल्पिक युग्म लागू होंगे। समीक्षा के अधीन निकाय संचालन और प्रदर्शन के अभिलेख देगा और प्रमाण पेश कर सकता है, लेकिन ट्रिगर के निष्कर्ष, पुनः सत्यापन या निर्णय को नियंत्रित नहीं करेगा; [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body) देखें।
+**शीघ्र समीक्षा:** कब्ज़े का दबाव, हितधारक बहिष्करण, चुनौती के अधिकार में गिरावट या महत्वपूर्ण कम प्रदर्शन के प्रमाण पर पुनः सत्यापन तेज़ करना अनिवार्य है। समीक्षा के अधीन निकाय न तो त्वरण को नियंत्रित करेगा, न परिणाम को। कोई प्रभावित पक्ष, संरक्षित रिपोर्टकर्ता या [Chapter Two §16.4 Aligned Self-Organization](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) के अंतर्गत स्व-संगठित समूह प्रमाण दे सकता है। **Integrity** मंच परिवार स्थिति का निष्कर्ष, शीघ्र पुनः सत्यापन और निरंतरता या प्रतिस्थापन का निर्णय करेगा; यदि Integrity स्वयं समीक्षा के अधीन हो तो [Chapter Fifteen §6.3 Cross-Forum Anti-Self-Judging Rule](core_15.000_forum.md#63-cross-forum-anti-self-judging-rule) के वैकल्पिक युग्म लागू होंगे। समीक्षा के अधीन निकाय संचालन और प्रदर्शन के अभिलेख देगा और प्रमाण पेश कर सकता है, लेकिन ट्रिगर के निष्कर्ष, पुनः सत्यापन या निर्णय को नियंत्रित नहीं करेगा; [Chapter Fifteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_15.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body) देखें।

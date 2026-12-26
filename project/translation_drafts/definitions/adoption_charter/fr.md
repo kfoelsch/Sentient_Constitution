@@ -11,7 +11,7 @@ Brouillon de traduction assistée par IA, non révisé. Source anglaise `definit
 - Sources en aval :
   - [Chapitre Treize §3.1 Interdiction d’agréger les effets des voies à accès conditionnel](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (13.000 §3.1) (*le gardien d’accès consulte le dépositaire du dossier ; la Charte d’adoption est l’endroit où l’adoptant nomme ce dépositaire et le bureau à contacter*) ;
   - [Sous-core 10-B §7](../../../../../../../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7) (*garde des dossiers et autorité d’ouverture*) ; et
-  - [Chapitre Vingt-deux §12.2](../../../../../../../core_22.000_amendment_ratification.md#122-adoption-document) (22.000 §12.2) (*le document d’adoption consigne l’acte d’adoption et constitue un document distinct*).
+  - [Chapitre Vingt et un §12.2](../../../../../../../core_20.000_amendment_ratification.md#122-adoption-document) (21.000 §12.2) (*le document d’adoption consigne l’acte d’adoption et constitue un document distinct*).
 - Composante du groupe : aucune. Cette entrée est autonome dans le volet Continuité.
 - À lire avec :
   - [Registre de transition d’adoption](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record),
@@ -63,7 +63,7 @@ Brouillon de traduction assistée par IA, non révisé. Source anglaise `definit
     - présenter une Charte d’adoption comme preuve de l’adoption, de la certification ou de l’achèvement de la Transition d’adoption ; ou
     - publier les coordonnées d’un être sentient nommé au lieu du contact d’un bureau ou d’un rôle.
   - **Défaillance secondaire :**
-    - la Charte d’adoption n’est pas publiée, est introuvable, inactive ou obsolète parce qu’elle n’a pas été confirmée dans l’intervalle d’examen prévu par le [Chapitre Vingt-deux §12.4 Registre de transition d’adoption et Charte d’adoption](../../../../../../../core_22.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter) ;
+    - la Charte d’adoption n’est pas publiée, est introuvable, inactive ou obsolète parce qu’elle n’a pas été confirmée dans l’intervalle d’examen prévu par le [Chapitre Vingt et un §12.4 Registre de transition d’adoption et Charte d’adoption](../../../../../../../core_20.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter) ;
     - le dépositaire ou contact nommé ne répond pas dans le délai de réponse aux vérifications ;
     - les entrées contredisent une Carte des rôles de la charte ;
     - le niveau de confiance accordé n’est pas assorti de motifs publiés ; ou

@@ -1,6 +1,6 @@
 <!-- locale: mr -->
 <!-- source-file-sha256: 77b0b809e112e26ceb9f823c89818268b3ef9e450f6a0cca8a246be5fd80e108 -->
-<!-- canonical-section-sha256: 6b46b352c7c2cb40dd1c24ee227d3eaf77ad81c45e96a51411429b4af445e9db -->
+<!-- canonical-section-sha256: 3751be51ff1d61ca36dc4346efdb3cca6b6e6aafb287cd34e08e9852c7cbef99 -->
 <!-- source-title: 3.10 Creation Lock -->
 <!-- source-anchor: #310-creation-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,7 +34,7 @@
 
 - **सुधारणा अटी:**
   - नियंत्रणासाठी पूर्ण निधी व प्रभावित विद्यमान जीवांचे निवारण निश्चित करून दिले जात आहे ([प्रकरण तेरा §5.1 दुरुस्ती क्षमता व निधी](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding));
-  - सुरक्षितता व शासनातील संरचनात्मक दोष सुधारून स्वतंत्र [तांत्रिक मंच क्षेत्र](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) लेखापरीक्षणाने पडताळले आहेत; आणि
+  - सुरक्षितता व शासनातील संरचनात्मक दोष सुधारून स्वतंत्र [तांत्रिक मंच क्षेत्र](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) लेखापरीक्षणाने पडताळले आहेत; आणि
   - स्वतंत्र पुनर्स्थापना निष्कर्ष पुनरावृत्तीची जोखीम लक्षणीयरीत्या कमी झाल्याचे पडताळतो.
 - **अपरिहार्यता कुलूप उठवत नाही:** माफी, काळ, भांडवल, बाजाराचा आकार किंवा तांत्रिक वा आर्थिक अपरिहार्यतेचे दावे एकटे हे कुलूप उठवत नाहीत.
 - **टप्प्यांनी:** व्यापक साकारीकरण अधिकार सुरू होण्यापूर्वी काटेकोर मर्यादित, स्वतंत्रपणे लेखापरीक्षित चाचण्यांनी पुनर्स्थापना सुरू होते.

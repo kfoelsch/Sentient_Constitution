@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">همراه با</span></strong></summary>
 
 - [**Article XXX** (*Timely Retrospective Review and Restorative Alignment*)](core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment)
-- [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXIX-B
+- [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXIX-B
 - [**Article XXVIII** (*Standing and Participation Status*)](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)
 - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) · XVII-B
 
@@ -38,7 +38,7 @@
 
 <br>
 
-*به زبان ساده، اصل XXIX کف حقوق عدالت است. پس از تأیید نقض، پاسخ فرایندی عادلانه برای رسیدگی به نقض، اصلاح و پیشگیری است که آسیب را متوقف و جبران می‌کند و تکرار آن را به تناسب اهمیت کاهش می‌دهد. محدودیت جدی نیازمند ضرورت اثبات‌شده ایمنی، مهلت و راه بازگشت است و کشتن هرگز اقدام عدالتی نیست. اختلاف‌ها، ارجاع به سطح بالاتر، بازبینی و حل به‌موقع در اصل XXX و اقدامات اضطراری در فصل هفدهم §5.1 آمده‌اند.*
+*به زبان ساده، اصل XXIX کف حقوق عدالت است. پس از تأیید نقض، پاسخ فرایندی عادلانه برای رسیدگی به نقض، اصلاح و پیشگیری است که آسیب را متوقف و جبران می‌کند و تکرار آن را به تناسب اهمیت کاهش می‌دهد. محدودیت جدی نیازمند ضرورت اثبات‌شده ایمنی، مهلت و راه بازگشت است و کشتن هرگز اقدام عدالتی نیست. اختلاف‌ها، ارجاع به سطح بالاتر، بازبینی و حل به‌موقع در اصل XXX و اقدامات اضطراری در فصل شانزدهم §5.1 آمده‌اند.*
 
 این اصل کف‌های عدالت را پس از تأیید نقض تعیین می‌کند.
 

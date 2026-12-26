@@ -1,6 +1,6 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 8afae92e6364054d51cf191363e35329dc8bea3febbda574bdeaac8e0506aa22 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: 7c3cbc71c91ae8746ca2da5713022ae32455015d0f108395c4c073caf763cca3 -->
 <!-- source-title: 6.1.2 Inspectable Attributable Action -->
 <!-- source-anchor: #612-inspectable-attributable-action -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 شواهد اقدامِ قابل انتساب، به شکل زیر با سابقهٔ جایگاه ارتباط دارد:
 
 - **شواهد عمل قابل انتساب:**
-  - برای کارکنان یا عاملانی که مدیریت مسئولانهٔ سامانهٔ حیاتی یا اختیار عملیاتی بااهمیت دارند، شواهد بازسازی‌پذیر عمل قابل انتساب در [CS-20.305 §10 عمل قابل انتساب و بازرسی](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) به‌عنوان قرارداد پیش‌فرض ثبت برای گروه‌های مختلط مشخص شده است.
+  - برای کارکنان یا عاملانی که مدیریت مسئولانهٔ سامانهٔ حیاتی یا اختیار عملیاتی بااهمیت دارند، شواهد بازسازی‌پذیر عمل قابل انتساب در [CS-19.305 §10 عمل قابل انتساب و بازرسی](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) به‌عنوان قرارداد پیش‌فرض ثبت برای گروه‌های مختلط مشخص شده است.
   - این شواهد می‌توانند در این سابقهٔ جایگاه به کار روند.
   - این شواهد جایگزین این سابقهٔ جایگاه نمی‌شوند.
 - **درون‌مایهٔ مدل و حریم خصوصی:**

@@ -43,11 +43,11 @@
 
 **例外与公开展示：**
 
-- **有限例外：** 仅以下程序可依回避规则及[第十七章§5 及时解决、重要性分级与防拖延纪律](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)的时限查看跨途径记录，且仅为该程序：
-  - 审查控制俘获或模式主张的[诚信论坛](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums)；
+- **有限例外：** 仅以下程序可依回避规则及[第十六章§5 及时解决、重要性分级与防拖延纪律](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)的时限查看跨途径记录，且仅为该程序：
+  - 审查控制俘获或模式主张的[诚信论坛](core_15.000_forum_families_escalation_timeliness_support.md#35-integrity-forums)；
   - [第十四章](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)认定审查；
   - [§5.4 防规避与穿透权力](#54-anti-evasion-and-look-through-authority)下的穿透审查；以及
-  - [副编19-C 家庭暴力与强制控制](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control)下的保护令、分离限制或强制控制程序。
+  - [副编18-C 家庭暴力与强制控制](subcore_18.030_domestic_violence_and_coercive_control.md#subcore-18-c-domestic-violence-and-coercive-control)下的保护令、分离限制或强制控制程序。
 
-幸存者位置、联系方式和保护程序详情依[副编19-D 暴力风险者及幸存者保障](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors)继续封存。[副编10-B §6.2 相关地位记录交叉引用](subcore_10.020_standing_assessment.md#62-related-standing-record-cross-references)下关联地位记录间的交叉引用保留，属于记录链接而非合并资料。
+幸存者位置、联系方式和保护程序详情依[副编18-D 暴力风险者及幸存者保障](subcore_18.040_violence_risk_and_survivor_safeguards.md#subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors)继续封存。[副编10-B §6.2 相关地位记录交叉引用](subcore_10.020_standing_assessment.md#62-related-standing-record-cross-references)下关联地位记录间的交叉引用保留，属于记录链接而非合并资料。
 - **公开LEQU展示：** 违规轴和贡献轴档位不作为有感知者的一般属性公布。它们出现于地位记录、论坛程序、档位为该受控途径合法输入时向准入决定者的披露，以及第5档或以上违规依[§3.3 违规认定公示](#33-public-notice-of-violation-findings)发布的事件公示。

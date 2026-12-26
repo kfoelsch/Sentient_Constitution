@@ -1,6 +1,6 @@
 <!-- locale: ru -->
 <!-- source-file-sha256: 9afd6b9242c04da1b47bbc495a89a8182bc279127cc66e6f36f213d09c10ed8d -->
-<!-- canonical-section-sha256: 7220368544a367a3fb7d85066f51511d9185d3effd75543a0925c2ebe80b606d -->
+<!-- canonical-section-sha256: 0f88ed46742ff64c4470c8b143a417e82952a408017989ecdab3ab716c8b3dc4 -->
 <!-- source-title: 6.3 Open Work and Corrections -->
 <!-- source-anchor: #63-open-work-and-corrections -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -9,7 +9,7 @@
 
 *Простыми словами: орган публикует основания работы, открыто исправляет ошибки с сохранением прежней версии и ежегодно показывает, как выдержала проверку прошлая работа.*
 
-Другие могут проверить работу независимого органа, а его ошибки исправляются открыто согласно минимуму для публичных учреждений в [Subcore 20-A §3.2 Public Institutions: Open Basis, Public Reply, and Track Record](subcore_20.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record).
+Другие могут проверить работу независимого органа, а его ошибки исправляются открыто согласно минимуму для публичных учреждений в [Subcore 18-A §3.2 Public Institutions: Open Basis, Public Reply, and Track Record](subcore_19.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record).
 
 - **Основание, ответ и послужной список:**
   - **Публикация с основанием:** каждый результат, вывод, рейтинг или выпуск публикуется со свидетельствами, данными, методами, допущениями и неопределенностью с учетом [§6.1 Обработка информации и частная жизнь](#61-information-handling-and-privacy). К закрытому применяется *Не опубликовано, но проверяемо* в [§6.1 Обработка информации и частная жизнь](#61-information-handling-and-privacy).

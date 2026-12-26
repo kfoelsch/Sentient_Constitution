@@ -1,6 +1,6 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 49f645030920b11f2b721a885aff1d23f1fb3adb6e56fcbc25ca1f2389e8038b -->
-<!-- canonical-section-sha256: 3db473e6600765c097db93deb06e23fcb8497587d12ad4c544cc5e9d9edb75c5 -->
+<!-- source-file-sha256: b0e50d974aad8a2dca24f0a82fd224d9bcecdc653fed7e81e84ce673043bfbe8 -->
+<!-- canonical-section-sha256: 2554df40a87f4e8a6eae4e04967353d200da97cecf724766ab9a3638e807e029 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -35,7 +35,7 @@
   - [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) ว่าด้วยผลสถานะสุดท้าย การคืนสถานะ และการบังคับใช้
 - บันทึกสถานะแกนการละเมิดระดับ 7–9 ที่เข้าเกณฑ์ส่งไป [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) ซึ่งตัดสินเฉพาะการกำหนดการประพฤติมิชอบขัดรัฐธรรมนูญ (ACMD)
   - หากกรณีคล้ายประเภทการโจมตีใน [Subcore 14-A §3 Pattern applications and criteria routing](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity) ไฟล์นี้ตัดสินเพียงว่าจะกันผู้มีความรู้สึกออกจากเส้นทางที่มีเงื่อนไขหรือไม่ตามบันทึกที่ยืนยันแล้ว บทที่สิบสี่ตัดสิน ACMD แยกต่างหาก
-- เวที [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) กำกับคำตัดสินเหล่านี้ เวทีที่ยืนยันข้อผิดพลาดหรือข้อเท็จจริงใหม่ที่มีสาระอาจพักบันทึกหรือให้ปรับปรุง แก้ไข หรือแทนที่ ([§3.5 Changes Come Only through Chapter Ten](#35-changes-come-only-through-chapter-ten))
+- เวที [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) กำกับคำตัดสินเหล่านี้ เวทีที่ยืนยันข้อผิดพลาดหรือข้อเท็จจริงใหม่ที่มีสาระอาจพักบันทึกหรือให้ปรับปรุง แก้ไข หรือแทนที่ ([§3.5 Changes Come Only through Chapter Ten](#35-changes-come-only-through-chapter-ten))
 
 **ขอบเขต:** ไฟล์นี้ทำงานตามลำดับนี้ และ [§4.4 Processing Order](#44-processing-order) กำหนดลำดับทั้งหมด
 

@@ -5,7 +5,7 @@
 <details>
 <summary><strong>추적</strong></summary>
 
-- 담당 규칙: [제16장 §5.1 접수](../core_16.000_forum.md#51-intakes) (16.000 §5.1). [제16장 §4.3 기본 관할지](../core_16.000_forum.md#43-default-venue) (16.000 §4.3, *주된 이해관계에 따른 배정*)와 함께 읽는다.
+- 담당 규칙: [제15장 §5.1 접수](../core_15.000_forum.md#51-intakes) (15.000 §5.1). [제15장 §4.3 기본 관할지](../core_15.000_forum.md#43-default-venue) (15.000 §4.3, *주된 이해관계에 따른 배정*)와 함께 읽는다.
 - 함께 읽을 항목:
   - [심사 사건](forums_and_routing.md#defa215-review-case)
   - [포럼 사건 기록](forums_and_routing.md#defa25-forum-case-record)

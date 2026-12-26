@@ -44,8 +44,8 @@
 - بعد کے:
   - [8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation);
   - [10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
-  - [16](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases);
-  - [20](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship);
+  - [16](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases);
+  - [20](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship);
 - ساتھ پڑھیں:
   - [2 §19.3](core_02.050_governance_incentive_application.md#193-misalignment-detection);
   - [قابل انتساب عمل](definitions/accountability_and_redress.md#defa-s12-attributable-action);

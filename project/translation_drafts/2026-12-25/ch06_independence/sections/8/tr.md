@@ -12,7 +12,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">İzleme</span></strong></summary>
 
-- Önceki dayanaklar: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [Bölüm 17 §5.1 — Acil önlemler ve sürdürme yükü](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [varsayılan geçici yaklaşım](core_02.020_interaction_interpretation.md#default-interim-posture).
+- Önceki dayanaklar: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [Bölüm 16 §5.1 — Acil önlemler ve sürdürme yükü](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [varsayılan geçici yaklaşım](core_02.020_interaction_interpretation.md#default-interim-posture).
 - Sonraki bölümler: belirlenmiş uygulama metinlerindeki olay, sınırlama, yayımlama, devam ve olay sonrası inceleme süreçleri.
 - Birlikte okuyun:
   - [Zamanındalık](definitions/apex_timeliness_leg.md#timeliness-constitutional);

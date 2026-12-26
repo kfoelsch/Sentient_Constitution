@@ -1,6 +1,6 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: 0001dd51af3c357b0519d7ab8810c05abf9dd7ea2016bd9f60feb22237e1f736 -->
-<!-- canonical-section-sha256: c8f416cdfffa156775194419425c8a46a0663a5011e4c07e8d0fef290103af2d -->
+<!-- source-file-sha256: f3344c49915409bdf5b707fb699b18cd45f1fc4891649dc50d2cf7f55a3c4f89 -->
+<!-- canonical-section-sha256: c043da3c4bafdf0913a479d69d62b15a5ff3038a75b0b85aa51b39710ec64bfc -->
 <!-- source-title: 4. The Eight Evaluation Items -->
 <!-- source-anchor: #4-the-eight-evaluation-items -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -75,13 +75,13 @@
        - **CI-6.210** (*हित-संघर्ष की सत्यनिष्ठा, कब्ज़ा-रोध और भ्रष्टाचार-रोध*) के अंतर्गत हित-संघर्ष, कब्ज़े और भ्रष्टाचार से मुक्त रहना चाहिए;
        - **CI-4.205** (*पारदर्शिता, भागीदारी और सुलभ चुनौती तथा सेवा मार्ग*) के अंतर्गत खुला और सुलभ होना चाहिए;
        - **CI-4.215** (*संसाधन संरक्षण और प्रोत्साहन की सत्यनिष्ठा*) के अंतर्गत संसाधनों और प्रोत्साहनों का उचित उपयोग करना चाहिए; और
-       - **CI-19.210** (*उपचार प्रणालियाँ और संस्थागत प्रतिकार क्षमता*) के अंतर्गत हानि का निवारण करने में सक्षम होना चाहिए।
+       - **CI-18.210** (*उपचार प्रणालियाँ और संस्थागत प्रतिकार क्षमता*) के अंतर्गत हानि का निवारण करने में सक्षम होना चाहिए।
      - **उसकी अपनी प्रक्रियाएँ:** प्रणाली के बाहर संस्था की हर प्रक्रिया की निगरानी उसके निगरानी वर्ग के लिए [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires) के अनुसार होती है और उसके संकेतों की जाँच तथा सुधार हुआ है। आवश्यक निगरानी का न होना या गलत रिपोर्ट होना एक निष्कर्ष है। प्रणाली के भीतर की प्रक्रिया को उस प्रणाली के प्रमाणन में [Subcore 8-B §4.5 Duties for the System's Class](subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class) के अंतर्गत जाँचा जाता है।
      - **उसकी लेखापरीक्षा सूचना:** वर्ग A, B या C की संस्था [Subcore 7-G §4.2 Automatic Audit Information](subcore_07.070_public_audit_office.md#42-automatic-audit-information) द्वारा अपेक्षित सार्वजनिक लेखापरीक्षा कार्यालय को स्वचालित सूचना देती है। यह पूर्ण और बिना छँटाई की होनी चाहिए।
-     - **उसके संरक्षक कर्तव्य:** जहाँ संस्था [§6 Classification as Steward](#6-classification-as-steward) के अंतर्गत महत्वपूर्ण प्रणाली संरक्षक है, वहाँ वह अपने [stewardship level](#7-stewardship-criticality-levels) पर व्यवहार में [CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*महत्वपूर्ण प्रणाली संरक्षकता*) के कर्तव्य पूरे करती है। संरक्षक परीक्षण पूरा करने पर स्वयं को संरक्षक न मानना एक निष्कर्ष है।
+     - **उसके संरक्षक कर्तव्य:** जहाँ संस्था [§6 Classification as Steward](#6-classification-as-steward) के अंतर्गत महत्वपूर्ण प्रणाली संरक्षक है, वहाँ वह अपने [stewardship level](#7-stewardship-criticality-levels) पर व्यवहार में [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*महत्वपूर्ण प्रणाली संरक्षकता*) के कर्तव्य पूरे करती है। संरक्षक परीक्षण पूरा करने पर स्वयं को संरक्षक न मानना एक निष्कर्ष है।
    - **काम करने वाले मार्ग:**
      - संस्थागत पाठ के कर्तव्यों के लिए परीक्षण पूछता है कि निगरानी, जवाबदेही, भागीदारी और समयबद्धता के मार्ग मौजूद हैं, वास्तव में इस्तेमाल किए जा सकते हैं और संस्था द्वारा बताए समय में उत्तर देते हैं या नहीं।
-     - ये समय संस्था के वर्ग की न्यूनतम समय सीमा से अधिक नहीं हो सकते ([Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*समयबद्ध समाधान और विलंब-रोधी न्यूनतम*) और [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) के संबंधित स्तर के लक्ष्य)। अधिक समय बताना स्वयं एक निष्कर्ष है।
+     - ये समय संस्था के वर्ग की न्यूनतम समय सीमा से अधिक नहीं हो सकते ([Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*समयबद्ध समाधान और विलंब-रोधी न्यूनतम*) और [Subcore 15-B §3 Stage Targets and Outer Bounds](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) के संबंधित स्तर के लक्ष्य)। अधिक समय बताना स्वयं एक निष्कर्ष है।
      - केवल कागज़ पर मौजूद, पहुँच से बाहर या समय पर उत्तर न देने वाला प्रत्येक मार्ग एक निष्कर्ष है।
    - कर्तव्य उन्हीं पाठों में रहते हैं और उनका संदर्भ दिया जाता है, पुनर्कथन नहीं। मद 3 से 5 में पाया गया तथ्य इस मद में फिर नहीं पाया जाता।
 

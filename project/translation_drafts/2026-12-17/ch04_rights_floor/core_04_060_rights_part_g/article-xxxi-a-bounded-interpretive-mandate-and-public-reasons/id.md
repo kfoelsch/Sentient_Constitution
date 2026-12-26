@@ -1,4 +1,4 @@
-<!-- Locale: id | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: a3507e5686198f85ed2ddb26dbc8a0748609f718825cc9c1faab71f2d397c597 | Source title: Article XXXI-A: Bounded Interpretive Mandate and Public Reasons | Source anchor: #article-xxxi-a-bounded-interpretive-mandate-and-public-reasons | AI-assisted, unreviewed -->
+<!-- Locale: id | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: 49f357d9da328008566df77acc661e6ed4215781038b73023d37157fc77c6a06 | Source title: Article XXXI-A: Bounded Interpretive Mandate and Public Reasons | Source anchor: #article-xxxi-a-bounded-interpretive-mandate-and-public-reasons | AI-assisted, unreviewed -->
 
 #### Pasal XXXI-A: Mandat Penafsiran yang Terbatas dan Alasan Publik
 
@@ -17,7 +17,7 @@ Pasal ini menetapkan mandat terbatas Forum Konstitusional dan batas-batasnya:
 - **Mandat terbatas:** Forum **Konstitusional** hanya boleh mengeluarkan penetapan penafsiran yang mengikat untuk pokok bahasan yang terbatas:
   - lingkup **konstitusional**;
   - kesesuaian dengan Rights Floor;
-  - apakah usulan amendemen melemahkan perlindungan inti Konstitusi ini (gagal dalam Substantive Test 1 berdasarkan [Chapter Twenty-One §4](core_21.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (*Substantive Test 1 — Substantive Non-Regression Validity*)), yang diputuskan setelah masa komentar publik ditutup ([Chapter Twenty-Two §3.2](core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (*Proposal, Hearing, and Comment Window*));
+  - apakah usulan amendemen melemahkan perlindungan inti Konstitusi ini (gagal dalam Substantive Test 1 berdasarkan [Chapter Twenty §4](core_19.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (*Substantive Test 1 — Substantive Non-Regression Validity*)), yang diputuskan setelah masa komentar publik ditutup ([Chapter Twenty-One §3.2](core_20.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (*Proposal, Hearing, and Comment Window*));
   - penyelesaian konflik berdasarkan **Chapters One through Fourteen**, termasuk Foundational Rights dalam **Chapter Four**.
 - **Batas:** Forum Konstitusional dan panelnya tidak boleh:
   - mengambil kendali kebijakan tanpa batas;

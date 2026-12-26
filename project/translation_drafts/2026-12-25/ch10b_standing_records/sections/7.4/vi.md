@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 953f4602ad8071d7ee14d3e55a79bc73ff7d2f61624296cb624cdc062eb9bd8b -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: 4c1789471079723f4af9d58dc67ad2ccc898d0664b7772ffc750cc87ccb126c1 -->
 <!-- source-title: 7.4 No Self-Custody -->
 <!-- source-anchor: #74-no-self-custody -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -17,7 +17,7 @@ Không được làm thẩm quyền mở hay người lưu Hồ sơ:
 
 Ngoài loại trừ đó:
 
-- **Người quản hộ trong chủ thể:** Người thuộc chủ thể và thực hiện Quản hộ Hệ thống Trọng yếu hay thẩm quyền vận hành trọng yếu giữ mọi nghĩa vụ theo [Chương Hai §16.5 Nghĩa vụ Chống lại](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) và [CS-20.305 §10 Hành động Quy thuộc Kiểm tra được](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action): dừng điều kiểm soát, ghi nhật ký, giữ bằng chứng, báo và chuyển cấp. Không việc nào xác minh hay ghi Hồ sơ.
+- **Người quản hộ trong chủ thể:** Người thuộc chủ thể và thực hiện Quản hộ Hệ thống Trọng yếu hay thẩm quyền vận hành trọng yếu giữ mọi nghĩa vụ theo [Chương Hai §16.5 Nghĩa vụ Chống lại](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) và [CS-19.305 §10 Hành động Quy thuộc Kiểm tra được](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action): dừng điều kiểm soát, ghi nhật ký, giữ bằng chứng, báo và chuyển cấp. Không việc nào xác minh hay ghi Hồ sơ.
   - **Xác minh độc lập:** Nếu thẩm quyền thường là chủ thể hay nằm trong tuyến đó, Hồ sơ đến diễn đàn theo **mục 4.7**, dịch vụ điều tra độc lập theo [Tiểu lõi 6-A §9 Không Tự Điều tra](subcore_06.010_constitutional_lanes.md#9-no-self-investigation) hay cơ quan dự phòng định trước có thẩm quyền công bố, bên được Điều lệ hay chỉ định nêu trước.
 - **Mặc định:** Nếu không nêu ai, Thẩm quyền Hồ sơ Dự phòng ([§9.3 Thẩm quyền Hồ sơ Dự phòng](#93-backup-record-authority)) mở và Người Lưu giữ Hồ sơ Dự phòng ([§9.4 Người Lưu giữ Hồ sơ Dự phòng](#94-backup-record-custodian)) lưu.
 - **Không đường nêu tên:** Người quản hộ phải ghi khoảng trống vào nhật ký, không được tự ghi Hồ sơ vì thế.

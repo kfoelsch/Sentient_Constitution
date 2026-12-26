@@ -1,6 +1,6 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: e75a9751a2c33e992150ee1a234b8946c9f859703b2ff7effe81cf19c18ad5cb -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 6efb80b179dd225c5643a78eab554bafb6448645b646d95d814a9328d9c2f60c -->
 <!-- source-title: 4.2 Flooding the Zone and Contest-Pathway Denial -->
 <!-- source-anchor: #42-flooding-the-zone-and-contest-pathway-denial -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,12 +12,12 @@
 <summary><strong><span style="color: #2563eb;">İzleme</span></strong></summary>
 
 - **Kaynaklar:**
-  - Önceki: [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*Ölçütler*); [On Altıncı Bölüm](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*varsayılan merci, kabul ön elemesi, devir ve birleştirme, kötüye kullanımı önleme ve geçici giderim — nitelendirme incelemesini taşımadan işletimsel yanıt*).
+  - Önceki: [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*Ölçütler*); [On beşinci Bölüm](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*varsayılan merci, kabul ön elemesi, devir ve birleştirme, kötüye kullanımı önleme ve geçici giderim — nitelendirme incelemesini taşımadan işletimsel yanıt*).
   - Sonraki: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*İhlal Ekseni 7–9 konumu nitelendirmesi*); [§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd) (*Nihai ACMD Çıkarma Yetkisi*).
 - **Yönlendirme ve okuma:**
   - Konu yönlendirmesi (zorunlu birlikte okuma): [Bölüm On İki §4.5 Özel kısıtlamalar](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*İtiraz yolu veya bilgi alanı boğması için Soru 3 kontrollü yol kilidi yönlendirmesi — yalnız genel kilitler*).
   - İtiraz yollarının kullanılabilirliği ve yayımlama esaslı olduğunda **Üçüncü Bölümde** [İtiraz Edilebilirlik](definitions/accountability_and_redress.md#defa-s17-contestability) ve [Şeffaflık](definitions/transparency_and_audit.md#defo17-transparency) ile okuyun.
-  - Forum işlemleri: kabul ön elemesi, birleştirme ve temsili işlem için [On Altıncı Bölüm §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) ile [§6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) arası.
+  - Forum işlemleri: kabul ön elemesi, birleştirme ve temsili işlem için [On beşinci Bölüm §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) ile [§6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) arası.
 - **Ayrı örüntü:**
   - Ayrı örüntü: [§4.3](#43-info-sphere-zone-flooding) bilgi alanını boğmayı kapsar.
 

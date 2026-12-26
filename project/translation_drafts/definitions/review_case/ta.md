@@ -5,7 +5,7 @@ AI உதவியுடன் தயாரிக்கப்பட்டு, �
 <details>
 <summary><strong>தடமறிதல்</strong></summary>
 
-- பொறுப்பிடம்: [அத்தியாயம் பதினாறு §5.1 வழக்குப் பெறல்கள்](../core_16.000_forum.md#51-intakes); [§5.4 சான்றளிப்புப் பதிவுகளின் மீதான முறையீடுகள்](../core_16.000_forum.md#54-contests-of-certification-records), [§5.5 நிலைப்பாட்டுப் பதிவுகளின் மீதான முறையீடுகள்](../core_16.000_forum.md#55-contests-of-standing-records), [§5.6 ஏற்றுக்கொள்ளல் மாற்றப் பதிவுகளின் மீதான முறையீடுகள்](../core_16.000_forum.md#56-contests-of-adoption-transition-records) ஆகியவற்றுடன் வாசிக்கவும்.
+- பொறுப்பிடம்: [அத்தியாயம் பதினைந்து §5.1 வழக்குப் பெறல்கள்](../core_15.000_forum.md#51-intakes); [§5.4 சான்றளிப்புப் பதிவுகளின் மீதான முறையீடுகள்](../core_15.000_forum.md#54-contests-of-certification-records), [§5.5 நிலைப்பாட்டுப் பதிவுகளின் மீதான முறையீடுகள்](../core_15.000_forum.md#55-contests-of-standing-records), [§5.6 ஏற்றுக்கொள்ளல் மாற்றப் பதிவுகளின் மீதான முறையீடுகள்](../core_15.000_forum.md#56-contests-of-adoption-transition-records) ஆகியவற்றுடன் வாசிக்கவும்.
 - இதனுடன் வாசிக்கவும்:
   - [நேரடி வழக்கு](forums_and_routing.md#defa23-direct-case),
   - [மன்ற வழக்குப் பதிவு](forums_and_routing.md#defa25-forum-case-record),

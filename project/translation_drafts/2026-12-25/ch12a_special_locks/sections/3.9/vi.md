@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: 77b0b809e112e26ceb9f823c89818268b3ef9e450f6a0cca8a246be5fd80e108 -->
-<!-- canonical-section-sha256: a2ee44e8451737d2910f4d8d99cb9abdc02a46051efb96ac08e4245e2c01e64d -->
+<!-- canonical-section-sha256: e86ebe879a9b6ecc556c7ccf6887fd7a6b68eae884e5d209386f8883677a5962 -->
 <!-- source-title: 3.9 Risk Authority Standing Lock -->
 <!-- source-anchor: #39-risk-authority-standing-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -56,7 +56,7 @@ Khóa bắt buộc khi đủ căn cứ và áp dụng cùng điều kiện cho m
 **Thời hạn:**
 
 - **Đặt thời hạn:**
-  - **Thời hạn cơ sở theo loại:** bằng năm lần kỳ chứng nhận của [Chương Mười bảy §5 Giải quyết kịp thời, các cấp trọng yếu và kỷ luật chống trì hoãn](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*Nhịp xem xét*), lấy theo thứ tự loại đảo ngược, nên hệ thống hay thể chế mang rủi ro càng trọng yếu thì thời hạn càng dài. Kỳ ngắn hơn do bên chấp nhận đặt ra không rút ngắn thời hạn:
+  - **Thời hạn cơ sở theo loại:** bằng năm lần kỳ chứng nhận của [Chương Mười sáu §5 Giải quyết kịp thời, các cấp trọng yếu và kỷ luật chống trì hoãn](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*Nhịp xem xét*), lấy theo thứ tự loại đảo ngược, nên hệ thống hay thể chế mang rủi ro càng trọng yếu thì thời hạn càng dài. Kỳ ngắn hơn do bên chấp nhận đặt ra không rút ngắn thời hạn:
     - **Loại A, B và C:**
       - **Loại A:** năm kỳ chứng nhận Loại P;
       - **Loại B:** năm kỳ chứng nhận Loại L;

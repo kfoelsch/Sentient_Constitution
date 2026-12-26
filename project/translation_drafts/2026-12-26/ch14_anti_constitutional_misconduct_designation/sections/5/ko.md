@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 903fe1d652efba2a5972bc582ec50d534b982b0e49315996385d1cde58748c6e -->
+<!-- canonical-section-sha256: c42a4f6887c3f92cfee3415c3954776a70d6dc152d78d039687c044feb90cb3a -->
 <!-- source-title: 5. Criteria Set (for Anti-Constitutional-Misconduct Designation) — Accountability at Constitutional Scale -->
 <!-- source-anchor: #5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
 - 상위 내용: [§3](#3-how-designation-decisions-work--continuity-and-tetrad-capture-frame)(*지정 결정의 작동 방식*).
-- 긴급 권한: [제2장](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role)(2.040)의 긴급 및 필요성 규율, [제17장 §6: 긴급 조치와 지속 입증 책임](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)(17.000 §6)에서 **기준 5**와 **6**(*반란 또는 실질적 무력 전복*, *실효적 무효화*)을 한정된 긴급 권한에 비추어 읽는다.
+- 긴급 권한: [제2장](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role)(2.040)의 긴급 및 필요성 규율, [제16장 §6: 긴급 조치와 지속 입증 책임](core_15.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)(16.000 §6)에서 **기준 5**와 **6**(*반란 또는 실질적 무력 전복*, *실효적 무효화*)을 한정된 긴급 권한에 비추어 읽는다.
 - 하위 지정 결정: [§6](#6-violation-axis-slot-79-anti-constitutional-designation).
 - 하위 보호 및 규율: [§7](#7-due-process-safeguards-remedy-and-prevention).
 - 이 절은 ACMD 기준 집합, 통합 사건 규칙, 수정된 기준 1–4(*고의적 기만 의도*, *알면서 하는 위조 또는 은폐*, *실질적 후퇴 효과*, *인과적으로 중요한 행위*)의 변경 또는 기록 오류에 대한 **선의의 초안 작성 예외**를 다룬다.

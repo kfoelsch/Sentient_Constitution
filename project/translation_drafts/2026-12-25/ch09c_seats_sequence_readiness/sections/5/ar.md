@@ -1,6 +1,6 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
-<!-- canonical-section-sha256: 2123d15a0fa343832e1f4a3f4ddd205a449fccf44818ed5048145dc6fe626621 -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
+<!-- canonical-section-sha256: fb420f450a67379957eec486b1ab53157a083e696a293195de1369bd4d172cd5 -->
 <!-- source-title: 5. Remediation Readiness Factors -->
 <!-- source-anchor: #5-remediation-readiness-factors -->
 <!-- translation-status: AI-assisted, unreviewed -->

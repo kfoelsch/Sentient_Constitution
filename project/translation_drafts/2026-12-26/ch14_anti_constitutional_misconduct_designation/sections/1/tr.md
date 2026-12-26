@@ -1,6 +1,6 @@
 <!-- locale: tr -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 100dbb04de398eb8e959d9ef41ae1e0b1dbd56a4f4158cde908b0b015775ae9e -->
+<!-- canonical-section-sha256: 40ca36cd83f4f7009716cac74ba12afa074b79fcc3e94d0ce5d161b69c017972 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
   - [§6](#6-violation-axis-slot-79-anti-constitutional-designation) (*İhlal Ekseni 7–9 konumu nitelendirmesi*);
   - [§7](#7-due-process-safeguards-remedy-and-prevention) (*Usul Güvenceleri, Giderim ve Önleme*);
   - [Alt Çekirdek 14-A §3 Örüntü uygulamaları ve ölçütlere yönlendirme](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity).
-- Birlikte okuyun: [Birinci Bölüm §8.2 Zincirin bütünü nasıl birleşir](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [Yirmi Birinci ile Yirmi Üçüncü Bölümler](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (*değişiklik yolu davranışı 1–4 ölçütünü ilgilendirebilir* (*Kasıtlı aldatma niyeti*; *Bilerek tahrif veya bastırma*; *Maddi geri alma etkisi*; ve *Nedensel açıdan önemli davranış*)).
+- Birlikte okuyun: [Birinci Bölüm §8.2 Zincirin bütünü nasıl birleşir](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [Yirmi Birinci ile Yirmi Üçüncü Bölümler](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (*değişiklik yolu davranışı 1–4 ölçütünü ilgilendirebilir* (*Kasıtlı aldatma niyeti*; *Bilerek tahrif veya bastırma*; *Maddi geri alma etkisi*; ve *Nedensel açıdan önemli davranış*)).
 - Dörtlünün bileşenleri: **katılım**, **gözetim**, **hesap verebilirlik**, **zamanındalık** (dörtlünün geniş ölçekte ele geçirilmesi). Birincil amaçlar: **Süreklilik**  (birincil), **Serpilme**.
 </details>
 
@@ -43,11 +43,11 @@ Yalnızca iki olası sonuç vardır (**6. kısım**):
 **Rol:** Bu bölümün yeri:
 
 - Doğrulanmış Statü Kaydını ve Onuncu Bölümün konumunu sabit kabul eder (**3.1. kısım**).
-- Nihai ACMD sonrasında [Alt çekirdek 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) Güven Kilidini ve nihai statü etkisini uygular, [Yirminci Bölüm](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) yönetişim meşruiyeti sonuçlarını ekler, [On Altıncı Bölüm](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) ise nihai ACMD temel mesele olduğunda varsayılan lider Dürüstlük olmak üzere vakayı yönlendirir ve forumu belgelendirir.
+- Nihai ACMD sonrasında [Alt çekirdek 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) Güven Kilidini ve nihai statü etkisini uygular, [On dokuzuncu Bölüm](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) yönetişim meşruiyeti sonuçlarını ekler, [On beşinci Bölüm](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) ise nihai ACMD temel mesele olduğunda varsayılan lider Dürüstlük olmak üzere vakayı yönlendirir ve forumu belgelendirir.
 - Buradaki giderim ve önleme kuralları [Dördüncü Bölüm](core_04.000_rights_part_a.md#chapter-four-foundational-rights) içindeki Haklar Tabanı ve Adalet maddeleriyle okunur.
 
 **Bölüm kapsamı:** Bu bölüm yalnızca doğrulanmış bir ihlal İhlal Ekseni 7, 8 veya 9 konumundayken ve ACM maddi olarak ileri sürüldüğünde kullanılır. Karar çerçevesini ve sırasını (**3. kısım**, tam sıra **4. kısımda**), ölçütleri (**5. kısım**), ACMD’nin konuma bağlanmasını (**6. kısım**) ve sonraki usul güvenceleri ile ACM uzmanlaşmalarını (**7. kısım**) kapsar. Şunları bırakır:
 
 - sayısal etki konumunu ve ölçümünü Onuncu Bölüme,
 - adlandırılmış örüntüleri aynı sıraya yönlendiren ve ölçüt eklemeyen [Alt Çekirdek 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) bölümüne ve
-- anayasal bir değişikliğin veya onu oluşturan sürecin geçerliliğini [Yirmi Birinci Bölüm](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) ve [Yirmi İkinci Bölüm](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) bölümlerine bırakır (**3.2. kısım**).
+- anayasal bir değişikliğin veya onu oluşturan sürecin geçerliliğini [Yirminci Bölüm](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) ve [Yirmi birinci Bölüm](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) bölümlerine bırakır (**3.2. kısım**).

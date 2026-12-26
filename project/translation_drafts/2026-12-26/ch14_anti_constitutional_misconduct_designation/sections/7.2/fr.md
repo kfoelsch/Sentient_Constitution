@@ -1,6 +1,6 @@
 <!-- locale: fr -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 692a8420d3842f78fea64495a798fa1e2239617d2b0d72c72707ef1fd7f8fa4f -->
+<!-- canonical-section-sha256: 2ca80fee3615b807756d4a2bc43c81a3ec9246c1cfcc7504ac43b463a9e9e3e5 -->
 <!-- source-title: 7.2 Prevention — Anti-Constitutional Locks -->
 <!-- source-anchor: #72-prevention--anti-constitutional-locks -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -26,7 +26,7 @@
 
 Après qualification définitive selon la **section 6**, les garanties de la **section 7** étant satisfaites :
 
-- **Verrouillage spécial obligatoire :** Le Sous-noyau 10-F doit appliquer le **Verrouillage de confiance anticonstitutionnel** au titre de [Chapitre Douze §4.5 Verrous spéciaux](core_12.000_violation_consequences.md#45-special-locks). Ce chapitre ne répète pas les listes de voies, conditions correctives ou règles de restauration du verrouillage ; elles restent dans les chapitres seize à dix-neuf sur les effets de situation, à partir de cette section.
+- **Verrouillage spécial obligatoire :** Le Sous-noyau 10-F doit appliquer le **Verrouillage de confiance anticonstitutionnel** au titre de [Chapitre Douze §4.5 Verrous spéciaux](core_12.000_violation_consequences.md#45-special-locks). Ce chapitre ne répète pas les listes de voies, conditions correctives ou règles de restauration du verrouillage ; elles restent dans les chapitres quinze à dix-neuf sur les effets de situation, à partir de cette section.
 - **Permanence :** Le Verrouillage de confiance n’est pas permanent et la restauration reste exceptionnelle. Une conduite anticonstitutionnelle généralisée est l’un des deux fondements du verrouillage permanent au titre de [Chapitre Treize §4 Restauration et réévaluation](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment). Lorsqu’une ACMD définitive s’y fonde et qu’un ordre de dissolution met fin à une Partie dotée d’une charte, l’ordre consigne ce fondement et le Verrouillage de reformation après dissolution au titre de [Chapitre Douze §4.5 Verrous spéciaux](core_12.000_violation_consequences.md#45-special-locks) est permanent. Ce chapitre n’ajoute aucun autre verrouillage permanent.
 - **Expression :** Lorsque l’expression propre du sentient a été le moyen du manquement, un verrouillage d’expression au titre de [Chapitre Douze §4.4.8 Verrouillages d’expression](core_12.000_violation_consequences.md#448-expression-locks) peut aussi s’appliquer. Il ne vise jamais ce que protège [§5.5 Exception pour la dissidence et la protestation pacifique](#55-dissent-and-peaceful-protest-carve-out).
 - **Emprisonnement :** [Chapitre Douze §4.4.5 Garanties coercitives ou restrictives de liberté](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards) régit l’emprisonnement, y compris les exigences de l’**Article XXIX-B** (*Planchers de restriction*) et les champs d’application du verrouillage. Pour un manquement anticonstitutionnel vérifié, cette disposition ajoute le déclencheur suivant : les sentients doivent être emprisonnés lorsque cela est nécessaire pour arrêter de nouvelles atteintes constitutionnelles, y compris une conduite fonctionnant comme une insurrection au sein de la population générale.

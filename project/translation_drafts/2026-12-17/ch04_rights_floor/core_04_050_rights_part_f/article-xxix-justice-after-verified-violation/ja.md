@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">併読</span></strong></summary>
 
 - [**Article XXX** (*Timely Retrospective Review and Restorative Alignment*)](core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment)
-- [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXIX-B
+- [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXIX-B
 - [**Article XXVIII** (*Standing and Participation Status*)](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)
 - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) · XVII-B
 
@@ -38,7 +38,7 @@
 
 <br>
 
-*平易に言えば、第XXIX条は司法に関する権利の最低基準である。違反の検証後は、復讐や残虐行為を避け、違反への対応、是正、予防を公正な手続で行い、害を止め、損害を修復し、再発を減らす。措置は利害の重大さに応じる。重大な制限には実証された安全上の必要性、期限、復帰経路が必要であり、司法措置として殺すことは決して許されない。紛争、上申、審査、適時の解決は第XXX条、緊急措置は第十七章§5.1に定める。*
+*平易に言えば、第XXIX条は司法に関する権利の最低基準である。違反の検証後は、復讐や残虐行為を避け、違反への対応、是正、予防を公正な手続で行い、害を止め、損害を修復し、再発を減らす。措置は利害の重大さに応じる。重大な制限には実証された安全上の必要性、期限、復帰経路が必要であり、司法措置として殺すことは決して許されない。紛争、上申、審査、適時の解決は第XXX条、緊急措置は第十六章§5.1に定める。*
 
 本条は違反の検証後に適用される司法の最低基準を定める。
 

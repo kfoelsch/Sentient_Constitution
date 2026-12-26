@@ -7,7 +7,7 @@
 - పై మూలం: [Subcore 7-I §7.1 ప్రధాన ప్రభావకర్త ఎవరు](../../../../../../../subcore_07.090_public_disclosure_office.md#71-who-is-a-major-influencer) (S7-I §7.1), ఇది పరిమితులను నిర్ధారిస్తుంది.
 - దిగువ మూలాలు:
   - [Subcore 7-I §7.2 ప్రధాన ప్రభావకర్త రికార్డు](../../../../../../../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record) (S7-I §7.2); మరియు
-  - [Subcore 17-D §4 నిల్వ తరగతులు మరియు భౌతిక బ్యాకప్](../../../../../../../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup), ఇది ప్రధాన ప్రభావకర్త రికార్డును అత్యవసర రికార్డులలో చేర్చుతుంది.
+  - [Subcore 15-D §4 నిల్వ తరగతులు మరియు భౌతిక బ్యాకప్](../../../../../../../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup), ఇది ప్రధాన ప్రభావకర్త రికార్డును అత్యవసర రికార్డులలో చేర్చుతుంది.
 - సమూహ భాగం: [పాలనా నిర్మాణం, వికేంద్రీకరణ మరియు కేంద్రీకరణ](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - వీటితో చదవాలి:
   - [ఆసక్తిగల పక్షం](../../../../definitions/governance_architecture.md#defa-s46-interested-party),

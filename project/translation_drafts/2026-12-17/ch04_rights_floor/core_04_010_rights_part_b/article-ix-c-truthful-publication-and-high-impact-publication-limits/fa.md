@@ -1,6 +1,6 @@
 <!-- locale: fa -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: d5cfde52f38b965dcc8b763d05e7907dd09dc92eaa504c60d3e7956205a5f41f -->
+<!-- canonical-section-sha256: 5946325f28bfe1fecc1469f28735cf75faa39d371f16851b54c48cccf11ebbc9 -->
 <!-- source-title: Article IX-C: Truthful Publication and High-Impact Publication Limits -->
 <!-- source-anchor: #article-ix-c-truthful-publication-and-high-impact-publication-limits -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -35,7 +35,7 @@
   - انتشار باید با *[حسن نیت](definitions/truth_and_publication.md#defa-i4-good-faith)* در **فصل پنج** منطبق باشد.
   - **تصویر** قابل‌شناسایی—از جمله صدا و بازنماییِ مصنوعی‌ای که به‌طور معتبر به فرد نسبت داده شود—همچنان تابع قواعد پیش‌فرضِ **مادهٔ نهم-الف** (*مالکیت بر تصویر و آوازهٔ خود*) و استثنای **گزارشگریِ واقعی** در آن ماده است.
   - اعمال این آزادی باید یکپارچگیِ معرفتی را حفظ کند؛ از جمله بازنماییِ دقیقِ عدم‌قطعیت، محدودیت‌ها و زمینه.
-  - این امر باید با انتظارات شفافیت و سلامت در متن اجرای پذیرفته‌شده که از طریق [فصل بیست و چهارم](core_24.000_incorporation.md) ادغام شده، سازگار بماند.
+  - این امر باید با انتظارات شفافیت و سلامت در متن اجرای پذیرفته‌شده که از طریق [فصل بیست و سوم](core_22.000_incorporation.md) ادغام شده، سازگار بماند.
   - موجوداتِ دارای احساس می‌توانند مشاهدات، شواهد و تفسیرهای با حسن نیت را به اشتراک بگذارند، مشروط بر آن‌که وضعیت‌های درونیِ استنباط‌شده را به‌عنوان واقعیت عرضه نکنند.
 - **محدودیت‌ها (خوشه‌ای):** انتشار خارج از این آزادی تابع محدودیت‌های زیر است [انتشار و ارتباط پُرتأثیر](definitions/truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · حقیقت و یکپارچگی معرفتی).
   - راست‌گویی و بی‌پروایی؛

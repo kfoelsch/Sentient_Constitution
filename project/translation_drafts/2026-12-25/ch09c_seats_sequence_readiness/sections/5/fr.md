@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
-<!-- canonical-section-sha256: 2123d15a0fa343832e1f4a3f4ddd205a449fccf44818ed5048145dc6fe626621 -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
+<!-- canonical-section-sha256: fb420f450a67379957eec486b1ab53157a083e696a293195de1369bd4d172cd5 -->
 <!-- source-title: 5. Remediation Readiness Factors -->
 <!-- source-anchor: #5-remediation-readiness-factors -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -37,7 +37,7 @@ La [Sous-noyau 8-D §4.3 Préparation à la réparation : volonté et capacité 
     - répondre de tout système dont la cause constatée remonte à l’institution ([Sous-noyau 9-F §4.5 Propagation depuis les certifications des systèmes](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications)).
 - **Capacité :** en plus des facteurs prévus à la [Sous-noyau 8-D §4.3.2 Capacité](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity), les forums examinent si :
   - les fonctions qui doivent agir disposent de l’autorité nécessaire (**CI-6.205 §3** (*Chaîne d’autorité et contrôles de délégation*)) ;
-  - l’institution dispose des fonds, du personnel et du plan de succession nécessaires (**CI-20.205 §1** (*Exigence de compétences et de dotation partagées*) ; **CI-19.210** (*Systèmes de recours et capacité institutionnelle de réparation*)) ; et
+  - l’institution dispose des fonds, du personnel et du plan de succession nécessaires (**CI-19.205 §1** (*Exigence de compétences et de dotation partagées*) ; **CI-18.210** (*Systèmes de recours et capacité institutionnelle de réparation*)) ; et
   - une autorité de vérification indépendante peut examiner la correction, avec l’accès et le temps qui lui sont réellement accordés ([Sous-noyau 8-D §4.3.2 Capacité](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity), *Vérifiabilité*). Une correction que personne ne peut vérifier ne constitue pas une capacité.
 - **Système unique :** une Institution qui exploite exactement un Système fait l’objet d’un seul contrôle d’aptitude, dans l’évaluation du Système unique. Le contrôle énonce séparément ses motifs de refus pour le Système et pour l’Institution, conformément à la [Sous-noyau 9-D §4.4 Refus et révocation pour une institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution).
 

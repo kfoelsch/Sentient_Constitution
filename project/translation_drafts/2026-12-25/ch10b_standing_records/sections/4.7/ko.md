@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 80f882366e7af8e54a02dc214412e200f01d8361a2a23592b048faf02b530c82 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: a9141b548310f3d3a1717c259f5b89dfd87f1df34169f0b35e520f1e18589fdf -->
 <!-- source-title: 4.7 Forum Boundary -->
 <!-- source-anchor: #47-forum-boundary -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -14,14 +14,14 @@
 
 이 절은 포럼의 작업이 지위 기록에 도달하는 방법 한 가지를 관할한다. 나머지 단계는 여기 명시된 관할에 속하며 순서는 다음과 같다.
 
-1. 분쟁이 접수되고 포럼은 지위 기록이 아닌 **포럼 사건 기록**을 보관한다. 관할은 [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)이며 [§4.7.1 포럼 사건 기록](#471-forum-case-record)도 참조한다.
+1. 분쟁이 접수되고 포럼은 지위 기록이 아닌 **포럼 사건 기록**을 보관한다. 관할은 [Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)이며 [§4.7.1 포럼 사건 기록](#471-forum-case-record)도 참조한다.
 2. 포럼은 [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md)에 따라 사실을 검증한다.
 3. 검증 판단은 검증 입력 관문을 통과한다. 관할은 [§4.5 검증 입력 관문](#45-verified-input-gate)이다.
 4. 포럼일 수도 있는 지정 기록 개시 권한자는 기록을 개시, 갱신, 정정하거나 이의에 따라 잘못된 기록을 보류한다. 기록 내용은 [§6.1 최소 기록 내용](#61-minimum-record-contents), 행위 권한은 [§7 기록 보관과 개시 권한](#7-record-custody-and-opening-authority)의 관할이다.
 5. 지위 기록은 검증 사실만 보유하고 질문 2가 이후 측정한다. 관할은 [§4.6 단계 경계](#46-stage-boundary)과 [Subcore 10-D §3 Question 2 — How Good or Bad Was It?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it)이다.
 6. 지위 효과가 있다면 이를 관할하는 [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)에 따라 뒤따른다.
 
-[Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)의 포럼 집단은 구체적 분쟁이 지위 처리를 거치는 과정을 **감독**한다. [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)과 [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)(*적시 해결과 지연 방지 하한*)에 따라 다음을 제공한다.
+[Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)의 포럼 집단은 구체적 분쟁이 지위 처리를 거치는 과정을 **감독**한다. [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)과 [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)(*적시 해결과 지연 방지 하한*)에 따라 다음을 제공한다.
 
 - **이의와 검토:**
   - 접근 가능한 이의 제기.

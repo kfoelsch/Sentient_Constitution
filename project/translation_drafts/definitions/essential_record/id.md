@@ -4,7 +4,7 @@ Status: draf AI, belum ditinjau dan belum diterbitkan. Sumber Inggris `definitio
 
 #### Def.A2.4 Catatan Esensial
 
-**Jejak:** Pemilik: [Bab Enam Belas §5.7 Menyimpan Catatan Perkara Forum](../core_16.000_forum.md#57-keeping-forum-case-records) (16.000 §5.7) dan [Bab Dua Puluh Empat §3.2 Rantai Penguasaan](../core_24.000_incorporation.md#32-custody-chain); baca bersama [Subcore 17-D §4 Kelas Retensi dan Cadangan Fisik](../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup).
+**Jejak:** Pemilik: [Bab Lima belas §5.7 Menyimpan Catatan Perkara Forum](../core_15.000_forum.md#57-keeping-forum-case-records) (15.000 §5.7) dan [Bab Dua puluh tiga §3.2 Rantai Penguasaan](../core_22.000_incorporation.md#32-custody-chain); baca bersama [Subcore 15-D §4 Kelas Retensi dan Cadangan Fisik](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup).
 
 Baca bersama:
 - [Perpustakaan Konstitusional](forums_and_routing.md#defa22-constitutional-library),
@@ -15,9 +15,9 @@ Baca bersama:
 *Dalam istilah sederhana: Catatan Esensial menjaga informasi yang tanpanya tatanan konstitusional tidak dapat dibangun kembali, termasuk catatan adopsi dan penguasaan. Cadangan fisiknya disimpan di lebih dari satu kawasan, sehingga tidak ada satu bencana, penyitaan, atau pengambilalihan yang dapat menghapusnya.*
 
 - **Apa itu**
-  - **Dalam cakupan:** Entri [Catatan Perkara Forum](forums_and_routing.md#defa25-forum-case-record) yang tidak rutin, atau register maupun indeks [Perpustakaan Konstitusional](forums_and_routing.md#defa22-constitutional-library) atau [Arsip Konstitusional](forums_and_routing.md#defa21-constitutional-archive), yang kehilangan datanya tidak dapat dipulihkan oleh tatanan konstitusional, sebagaimana dirinci dalam [Subcore 17-D §4 Kelas Retensi dan Cadangan Fisik](../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup).
+  - **Dalam cakupan:** Entri [Catatan Perkara Forum](forums_and_routing.md#defa25-forum-case-record) yang tidak rutin, atau register maupun indeks [Perpustakaan Konstitusional](forums_and_routing.md#defa22-constitutional-library) atau [Arsip Konstitusional](forums_and_routing.md#defa21-constitutional-archive), yang kehilangan datanya tidak dapat dipulihkan oleh tatanan konstitusional, sebagaimana dirinci dalam [Subcore 15-D §4 Kelas Retensi dan Cadangan Fisik](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup).
     - Setiap [Catatan Benturan Konstitusional](interpretation_and_compliance.md#defi-i3-constitutional-collision-record) juga merupakan Catatan Esensial.
-    - Catatan adopsi dalam rantai adopsi dan catatan penguasaan yang diwajibkan oleh [Bab Dua Puluh Empat §3.2 Rantai Penguasaan](../core_24.000_incorporation.md#32-custody-chain) juga merupakan Catatan Esensial.
+    - Catatan adopsi dalam rantai adopsi dan catatan penguasaan yang diwajibkan oleh [Bab Dua puluh tiga §3.2 Rantai Penguasaan](../core_22.000_incorporation.md#32-custody-chain) juga merupakan Catatan Esensial.
     - [Catatan Tetap](standing.md#defa312-standing-record) pada slot 5 atau lebih tinggi pada salah satu sumbu juga merupakan Catatan Esensial ([Subcore 10-B §8.5 Cadangan Fisik dan Salinan Bersertifikat](../subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)). Cadangan fisiknya disimpan di sedikitnya tiga tempat terpisah di kawasan berbeda, sehingga satu bencana, penyitaan, perintah hukum, atau pengambilalihan tidak dapat menjangkau semua salinan.
     - Catatan setiap [Influencer Utama](governance_architecture.md#defa-s47-major-influencer) juga merupakan Catatan Esensial ([Subcore 7-I §7.2 Catatan Influencer Utama](../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record)).
     - Setiap Catatan Tindakan untuk kewenangan luar biasa menurut [Artikel XXVI-D](../core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) (*Catatan Tindakan untuk Kewenangan Luar Biasa*) juga merupakan Catatan Esensial.

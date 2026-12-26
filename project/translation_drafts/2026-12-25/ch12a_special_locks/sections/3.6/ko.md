@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: 77b0b809e112e26ceb9f823c89818268b3ef9e450f6a0cca8a246be5fd80e108 -->
-<!-- canonical-section-sha256: e5dc73963a552c0d9399340d2437ac07048716f91a780e3bd5540dbefca72adb -->
+<!-- canonical-section-sha256: d71cbe01fb4beff121e2dc5ca29c728471c59695e34626d0f03b8a9e94a68ff2 -->
 <!-- source-title: 3.6 Dissolution Reformation Lock -->
 <!-- source-anchor: #36-dissolution-reformation-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,7 +13,7 @@
 
 **발동 조건:** 다음 두 종류 중 하나의 최종 명령으로 제한이 설정된다.
 
-- [하위 본문 12-C §9 해산](subcore_12.030_consequence_orders_dissolution.md#9-dissolution)에 따른 최종 해산 명령. **CF-16.445 §6**(*성능 임계값과 경보*)의 해산·해체 임계값을 넘은 포럼의 종료 명령도 포함한다. 또는
+- [하위 본문 12-C §9 해산](subcore_12.030_consequence_orders_dissolution.md#9-dissolution)에 따른 최종 해산 명령. **CF-15.445 §6**(*성능 임계값과 경보*)의 해산·해체 임계값을 넘은 포럼의 종료 명령도 포함한다. 또는
 - [하위 본문 12-C §11 결과 명령에 따른 시스템](subcore_12.030_consequence_orders_dissolution.md#11-systems-under-consequence-orders)에 따른 시스템 퇴역 명령.
 
 **제한 대상**

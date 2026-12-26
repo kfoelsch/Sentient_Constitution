@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: b27a86fc531178d4cd0123f00bab898b5505d09382162dd3ea7af0913c936131 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 15869295d3775b173de2718cc24f993ff12980fe6c46dfc9a4e21a22434d9ce8 -->
 <!-- source-title: 5.1 Bribery and Improper Benefit Exchange -->
 <!-- source-anchor: #51-bribery-and-improper-benefit-exchange -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Theo dõi</span></strong></summary>
 
 - Thượng nguồn: [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*Bộ tiêu chí*); [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Xác định vị trí 7–9 Trục Vi phạm*); [§7](core_14.000_misconduct_designation.md#7-due-process-safeguards-remedy-and-prevention) (*Bảo đảm thủ tục công bằng, Khắc phục và Phòng ngừa*).
-- Bối cảnh liêm chính và quản trị: [Chương Mười sáu](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) để định tuyến họ Liêm chính khi xác định cuối cùng của Chương Mười Bốn là vấn đề chính; [Chương Hai Mươi](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000) khi thẩm quyền, lựa chọn hoặc tính chính đáng quản lý bị bóp méo trọng yếu.
+- Bối cảnh liêm chính và quản trị: [Chương Mười lăm](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) để định tuyến họ Liêm chính khi xác định cuối cùng của Chương Mười Bốn là vấn đề chính; [Chương Mười chín](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) khi thẩm quyền, lựa chọn hoặc tính chính đáng quản lý bị bóp méo trọng yếu.
 - Đọc cùng:
   - **Trách nhiệm giải trình và kiểm toán:**
     - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability),
@@ -23,7 +23,7 @@
   - **Công bằng và thao túng:**
     - [Công bằng Thủ tục](definitions/community_and_fairness.md#defp-s31-procedural-fairness), và
     - [Thao túng Hệ thống](definitions/capture_and_resistance.md#defc-s102-system-capture).
-- Bối cảnh triển khai: kiểm soát khả năng kiểm toán chống tham nhũng và ảnh hưởng không chính đáng đã thông qua theo [CJS-3.110 §6 — bảo đảm liêm chính và hoạt động phục hồi](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) và kiểm soát quản trị khuyến khích, quản lý tài trợ theo **[CS-20.305 — Quản lý hệ thống trọng yếu](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)** và **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Phân bổ nguồn lực và Quản lý Tài trợ*) khi liên quan trọng yếu.
+- Bối cảnh triển khai: kiểm soát khả năng kiểm toán chống tham nhũng và ảnh hưởng không chính đáng đã thông qua theo [CJS-3.110 §6 — bảo đảm liêm chính và hoạt động phục hồi](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) và kiểm soát quản trị khuyến khích, quản lý tài trợ theo **[CS-19.305 — Quản lý hệ thống trọng yếu](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)** và **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Phân bổ nguồn lực và Quản lý Tài trợ*) khi liên quan trọng yếu.
 
 </details>
 

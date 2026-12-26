@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 35e2191ab3c4aa03410d3b2bc1dd82de43cda0d881af9ec880fdcbaceac8969a -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: c5df884098c3c1167c2c7aa77e01b10b41b860b65b4d423e922937bbaa0069f5 -->
 <!-- source-title: 6. Verification and Record Requirements -->
 <!-- source-anchor: #6-verification-and-record-requirements -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
     - [§8](#8-handling-a-standing-record) (*manejo de un Registro de Posición*);
   - **Subnúcleo 10-D:**
     - [Subnúcleo 10-D §3 Pregunta 2](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it).
-- Leer junto con: [CF-16.415 §10 Restricted Information Authority](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-10-restricted-information-authority) (*primera instancia para una disputa sobre límites de divulgación según [§6.1](#61-minimum-record-contents)*).
+- Leer junto con: [CF-15.415 §10 Restricted Information Authority](corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-10-restricted-information-authority) (*primera instancia para una disputa sobre límites de divulgación según [§6.1](#61-minimum-record-contents)*).
 
 </details>
 

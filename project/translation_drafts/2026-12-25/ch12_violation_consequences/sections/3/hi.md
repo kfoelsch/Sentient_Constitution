@@ -1,6 +1,6 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: 17b54543e9e55b6a17ffd8b074db935bc0fad067f3bba9ea7e1af611a46da1b5 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: cba6a11ebc82e16a594d4356dbead42f8389fb9541974eb369eeb1a406bf31ab -->
 <!-- source-title: 3. Violation, Correction, and Prevention -->
 <!-- source-anchor: #3-violation-correction-and-prevention -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,4 +11,4 @@
 
 यह खंड प्रश्न 3 का उल्लंघन पक्ष है। यह [उपमूल 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) द्वारा सत्यापित और [उपमूल 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) द्वारा मापे गए उल्लंघन प्रस्थिति अभिलेख से शुरू होता है और केवल उसी से प्रतिकार, सुधार और रोकथाम तय करता है ([उपमूल 10-F §4.4 प्रसंस्करण क्रम](subcore_10.060_standing_integration.md#44-processing-order), चरण 4)। **स्वतंत्रता:** [§3 योगदान के परिणाम](core_11.000_contribution_consequences.md#3-contribution-consequences) का योगदान प्रतिकार, सुधार, सुरक्षा, प्रतिबंध निर्धारण या स्वैच्छिक सार्वजनिक जवाबदेही अभिव्यक्ति का आधार नहीं है। वह दायित्व निभाने की क्षमता दिखा सकता है, पर दायित्व या उसके आधार बनी अनसुलझी स्थिति को बदल नहीं सकता। एक अपवाद उल्लंघन के बाद की सहायता है, जो [§3.1.2 प्रतिकार](#312-remedy) के अंतर्गत लौटाए गए मूल्य के रूप में गिनी जा सकती है। पहले की सहायता कभी नहीं गिनी जाती।
 
-[अध्याय सोलह](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) के अंतर्गत मंच इन निर्णयों के वैध कार्यान्वयन, चुनौती, अंतरिम राहत और समय पर अग्रसरण की निगरानी करते हैं। वे सत्यापित प्रस्थिति अभिलेख से प्रतिकार, सुधार और रोकथाम तय करने के इस अध्याय के कर्तव्य को नहीं लेते। मंच का कार्य स्वयं प्रस्थिति अभिलेख तक कैसे पहुँचता है, यह [उपमूल 10-B §4.7 मंच की सीमा](subcore_10.020_standing_assessment.md#47-forum-boundary) में है।
+[अध्याय पंद्रह](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) के अंतर्गत मंच इन निर्णयों के वैध कार्यान्वयन, चुनौती, अंतरिम राहत और समय पर अग्रसरण की निगरानी करते हैं। वे सत्यापित प्रस्थिति अभिलेख से प्रतिकार, सुधार और रोकथाम तय करने के इस अध्याय के कर्तव्य को नहीं लेते। मंच का कार्य स्वयं प्रस्थिति अभिलेख तक कैसे पहुँचता है, यह [उपमूल 10-B §4.7 मंच की सीमा](subcore_10.020_standing_assessment.md#47-forum-boundary) में है।

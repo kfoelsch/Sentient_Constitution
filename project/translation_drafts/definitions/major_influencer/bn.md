@@ -10,7 +10,7 @@
 - ঊর্ধ্বতন উৎস: [Subcore 7-I §7.1 প্রধান প্রভাবক কে](../../../../../../../subcore_07.090_public_disclosure_office.md#71-who-is-a-major-influencer) (S7-I §7.1), যেখানে সীমামান নির্ধারণ করা হয়েছে।
 - অধস্তন উৎস:
   - [Subcore 7-I §7.2 প্রধান প্রভাবকের নথি](../../../../../../../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record) (S7-I §7.2); এবং
-  - [Subcore 17-D §4 সংরক্ষণ শ্রেণি ও ভৌত ব্যাকআপ](../../../../../../../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup), যেখানে প্রধান প্রভাবকের নথিকে অত্যাবশ্যক নথির তালিকায় রাখা হয়েছে।
+  - [Subcore 15-D §4 সংরক্ষণ শ্রেণি ও ভৌত ব্যাকআপ](../../../../../../../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup), যেখানে প্রধান প্রভাবকের নথিকে অত্যাবশ্যক নথির তালিকায় রাখা হয়েছে।
 - গুচ্ছের অংশ: [শাসনব্যবস্থার স্থাপত্য, বিকেন্দ্রীকরণ ও কেন্দ্রীভবন](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)।
 - সঙ্গে পড়ুন:
   - [স্বার্থসংশ্লিষ্ট পক্ষ](../../../../definitions/governance_architecture.md#defa-s46-interested-party),

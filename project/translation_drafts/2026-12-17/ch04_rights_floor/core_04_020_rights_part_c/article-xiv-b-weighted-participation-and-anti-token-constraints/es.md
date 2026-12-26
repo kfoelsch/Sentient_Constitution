@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: f137d49408b79b7688e3483e8a4a6ea510d1f38833eccd71cc266a65d2303c89 -->
+<!-- canonical-section-sha256: a78db295297c040c126a2465e58e2616fbaa6988d852d7654b5adae0204d51aa -->
 <!-- source-title: Article XIV-B: Weighted Participation and Anti-Token Constraints -->
 <!-- source-anchor: #article-xiv-b-weighted-participation-and-anti-token-constraints -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,7 +34,7 @@ Este Artículo establece el alcance de la ponderación de la participación, sus
 
 - **Alcance:** se aplica junto con **Article X-B** (*Governance Participation and Voting Entitlement*). Las reglas de ponderación de este Artículo:
   - **se aplican** cuando rige **[Stakeholder Weight](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight)**: decisiones que afectan materialmente los derechos *dentro de* las **[Governance](definitions/governance_architecture.md#defa-s43-governance) estructuras, reglas, asignaciones de autoridad y procesos** ya autorizados para el **sistema, institución o ámbito decisorio delimitado pertinente**;
-  - **no** autorizan **ponderar los votos** según el impacto, la dependencia o la participación para una **[Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)** (**Article X-B** (*Governance Participation and Voting Entitlement*); [**20 §6.1 Entitlement and eligibility**](core_20.000_governance.md#61-entitlement-and-eligibility)).
+  - **no** autorizan **ponderar los votos** según el impacto, la dependencia o la participación para una **[Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)** (**Article X-B** (*Governance Participation and Voting Entitlement*); [**20 §6.1 Entitlement and eligibility**](core_18.000_governance.md#61-entitlement-and-eligibility)).
 - **Límites de la participación ponderada:** la ponderación puede tener en cuenta:
   - el impacto;
   - la dependencia;

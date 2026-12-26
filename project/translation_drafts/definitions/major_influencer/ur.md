@@ -7,7 +7,7 @@
 - بالائی ماخذ: [Subcore 7-I §7.1 بڑا اثرانداز کون ہے](../../../../../../../subcore_07.090_public_disclosure_office.md#71-who-is-a-major-influencer) (S7-I §7.1)، جو حدیں مقرر کرتا ہے۔
 - ذیلی ماخذ:
   - [Subcore 7-I §7.2 بڑے اثرانداز کا ریکارڈ](../../../../../../../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record) (S7-I §7.2)؛ اور
-  - [Subcore 17-D §4 محفوظ رکھنے کی اقسام اور مادی بیک اپ](../../../../../../../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)، جو بڑے اثرانداز کے ریکارڈ کو لازمی ریکارڈز میں شمار کرتا ہے۔
+  - [Subcore 15-D §4 محفوظ رکھنے کی اقسام اور مادی بیک اپ](../../../../../../../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)، جو بڑے اثرانداز کے ریکارڈ کو لازمی ریکارڈز میں شمار کرتا ہے۔
 - موضوعاتی گروہ کا جزو: [حکمرانی کا ڈھانچہ، عدم مرکزیت اور ارتکاز](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)۔
 - ساتھ پڑھیں:
   - [دلچسپی رکھنے والا فریق](../../../../definitions/governance_architecture.md#defa-s46-interested-party)،

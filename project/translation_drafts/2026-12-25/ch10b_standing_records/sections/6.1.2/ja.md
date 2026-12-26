@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 8afae92e6364054d51cf191363e35329dc8bea3febbda574bdeaac8e0506aa22 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: 7c3cbc71c91ae8746ca2da5713022ae32455015d0f108395c4c073caf763cca3 -->
 <!-- source-title: 6.1.2 Inspectable Attributable Action -->
 <!-- source-anchor: #612-inspectable-attributable-action -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 帰属行為の証拠と地位記録の関係は次のとおり。
 
 - **帰属行為の証拠：**
-  - 重要システムの管理または実質的運用権限を行使する人員・エージェントについて、再構成可能な帰属行為証拠は混成チームの標準記録契約として[CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action)に定める。
+  - 重要システムの管理または実質的運用権限を行使する人員・エージェントについて、再構成可能な帰属行為証拠は混成チームの標準記録契約として[CS-19.305 §10 inspectable attributable action](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action)に定める。
   - その証拠は本地位記録の入力となり得る。
   - それは本地位記録に代わらない。
 - **モデル内部とプライバシー：**

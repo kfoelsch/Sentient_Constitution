@@ -1,6 +1,6 @@
 <!-- locale: bn -->
 <!-- source-file-sha256: 77b0b809e112e26ceb9f823c89818268b3ef9e450f6a0cca8a246be5fd80e108 -->
-<!-- canonical-section-sha256: 765183c0bda284b5db725b3799f6be2cdef40f45a083a8b591801b366a776071 -->
+<!-- canonical-section-sha256: f3313cff39f0732c2794eeea972f80e7c4f1676c7bfd825508be4ed3a185296d -->
 <!-- source-title: 3. The Ten Special Locks -->
 <!-- source-anchor: #3-the-ten-special-locks -->
 <!-- translation-status: AI-assisted, unreviewed -->

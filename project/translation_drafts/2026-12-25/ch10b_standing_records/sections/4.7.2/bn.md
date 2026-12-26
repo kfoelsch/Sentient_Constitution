@@ -1,5 +1,5 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
 <!-- canonical-section-sha256: d689087490442058a44d82a94618f2ac9438ef3c12b7978cf213dac3158e7ac9 -->
 <!-- source-title: 4.7.2 Forum Findings and the Question 2 Measurement -->
 <!-- source-anchor: #472-forum-findings-and-the-question-2-measurement -->

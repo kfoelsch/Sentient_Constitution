@@ -5,7 +5,7 @@
 <details>
 <summary>Traçabilité</summary>
 
-- Responsable canonique : [Chapitre Dix-Sept §5 Résolution en temps utile, niveaux d’importance matérielle et discipline contre les retards](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
+- Responsable canonique : [Chapitre Seize §5 Résolution en temps utile, niveaux d’importance matérielle et discipline contre les retards](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
 - À lire avec [Fenêtre de niveau](timing_and_urgency.md#defc-i41-tier-window) et [Objectif de réception](timing_and_urgency.md#defc-i24-intake-target).
 
 </details>
@@ -18,7 +18,7 @@
   - **Ce n’est pas un moyen de défense :** le terme ne fixe aucune durée.
 - **Hors champ :** toute fenêtre, tout niveau ou réglage que le terme n’implique pas ; l’examen d’une mesure en vigueur, la réception d’un dossier et la notification lorsque le texte responsable nomme le délai ; ainsi que les comptes rendus d’acte exigés « au moment de l’acte », qui suivent [Chapitre Deux §15.4, Documenter au moment de l’action](../core_02.040_stewardship_capacity_principles.md#154-document-at-action) comme règle de conception des registres, et non comme durée. Ces sujets relèvent de leurs propres dispositions.
 - **Dépend de :** aucun.
-- Le [Chapitre Dix-Sept §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) fixe les niveaux, fenêtres et la discipline contre les retards. Cette entrée précise uniquement le sens au Chapitre Trois.
+- Le [Chapitre Seize §5](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) fixe les niveaux, fenêtres et la discipline contre les retards. Cette entrée précise uniquement le sens au Chapitre Trois.
 <a id="promptly-a"></a>
 - **Comment mesurer et évaluer**
   - **Mesure principale :** [Famille de mesure de la continuité](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family).

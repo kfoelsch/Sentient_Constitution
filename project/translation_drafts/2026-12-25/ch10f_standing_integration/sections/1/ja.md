@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 49f645030920b11f2b721a885aff1d23f1fb3adb6e56fcbc25ca1f2389e8038b -->
-<!-- canonical-section-sha256: 3db473e6600765c097db93deb06e23fcb8497587d12ad4c544cc5e9d9edb75c5 -->
+<!-- source-file-sha256: b0e50d974aad8a2dca24f0a82fd224d9bcecdc653fed7e81e84ce673043bfbe8 -->
+<!-- canonical-section-sha256: 2554df40a87f4e8a6eae4e04967353d200da97cecf724766ab9a3638e807e029 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -35,7 +35,7 @@
   - [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement)は最終地位効果、回復、執行を扱う。
 - 該当する違反軸スロット7～9の地位記録は[Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)へ送られ、同章は反憲法的非行指定（ACMD）のみを決定する。
   - 事案が[Subcore 14-A §3 Pattern applications and criteria routing](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity)の攻撃類型に似る場合、本ファイルは検証済み地位記録に基づき、知覚主体を制限経路から除外するかのみを決める。第14章はACMDを別途決める。
-- [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)のフォーラムは決定を監督する。処理の誤りや重大な新事実を検証したフォーラムは地位記録を取り消し、更新、訂正、差替えを求められる（[§3.5 Changes Come Only through Chapter Ten](#35-changes-come-only-through-chapter-ten)）。
+- [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)のフォーラムは決定を監督する。処理の誤りや重大な新事実を検証したフォーラムは地位記録を取り消し、更新、訂正、差替えを求められる（[§3.5 Changes Come Only through Chapter Ten](#35-changes-come-only-through-chapter-ten)）。
 
 **範囲：** 本ファイルは次の順序で働き、[§4.4 Processing Order](#44-processing-order)が全順序を定める。
 

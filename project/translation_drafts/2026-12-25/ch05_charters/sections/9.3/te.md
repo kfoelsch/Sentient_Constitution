@@ -1,6 +1,6 @@
 <!-- locale: te -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 8e4df3023a6b11572b8bb4f1ebae7a6d9a9b1df8069bb2e1ac745e2f057eb260 -->
+<!-- canonical-section-sha256: 333f7e89fabfcc80651f72faa493c9392e41775dc538bead434284a8b0014268 -->
 <!-- source-title: 9.3 Regular Review -->
 <!-- source-anchor: #93-regular-review -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -8,7 +8,7 @@
 #### 9.3 సాధారణ సమీక్ష
 
 చార్టర్డ్ పార్టీ దాని సిస్టమ్ చార్టర్ లేదా ఇన్‌స్టిట్యూషనల్ చార్టర్‌ని షెడ్యూల్‌లో సమీక్షిస్తుంది మరియు ఏదైనా తప్పు జరిగినప్పుడు త్వరగా:
-- **ఎంత తరచుగా:** క్యాడెన్స్‌లో దాని క్లాస్ సెట్ అవుతుంది [అధ్యాయం 17 §5](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (*రివ్యూ క్యాడెన్స్*)
+- **ఎంత తరచుగా:** క్యాడెన్స్‌లో దాని క్లాస్ సెట్ అవుతుంది [అధ్యాయం 16 §5](core_15.000_forum_families_escalation_timeliness_support.md#review-cadence) (*రివ్యూ క్యాడెన్స్*)
 - **త్వరలో:**
   - ఒక ముఖ్యమైన సంఘటన జరుగుతుంది, అంటే ఈవెంట్ లేదా కనెక్ట్ చేయబడిన ఈవెంట్‌ల శ్రేణి, దీని హాని (అసలు లేదా అవకాశం) ఏ విధులు వర్తిస్తుందో మార్చడానికి తగినంత పెద్దది ([మెటీరియాలిటీ](definitions/materiality_and_scrutiny.md#defo-s16-materiality));
   - డిపెండెన్సీలు పెరుగుతాయి;

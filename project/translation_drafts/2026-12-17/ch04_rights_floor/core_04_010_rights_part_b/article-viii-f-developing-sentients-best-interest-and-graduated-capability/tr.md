@@ -1,6 +1,6 @@
 <!-- locale: tr -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: fdeccfc00d89e04a6111797071cefa441ec98e7cd2c558e8cee7bf699789b620 -->
+<!-- canonical-section-sha256: 53f0e526f59631a11ac4140f34cf714ef05467f6afb222fc0f7d6e2f25fd88a2 -->
 <!-- source-title: Article VIII-F: Developing Sentients, Best-Interest, and Graduated Capability -->
 <!-- source-anchor: #article-viii-f-developing-sentients-best-interest-and-graduated-capability -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">İzleme</span></strong></summary>
 
 - Üst kaynaklar: İlk Bölüm İlkeleri: [§5 Hakikat](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [İlk Bölüm §7 Özgürlük](core_02.000_values_principles.md#7-freedom-bounded-agency), [§12.1.3 Orantılılık](core_02.020_interaction_interpretation.md#1213-proportionality).
-- Alt kaynaklar: **VI-A. Madde** (*Haysiyet ve Eşit Ahlaki Konum*) haysiyet tabanı, **VII-A / VII-B. Maddeler** (*Bedenin Öz-Mülkiyeti* / *Zihnin Öz-Mülkiyeti*) öz-mülkiyet ve iç durum sınırı, **VIII-A. Madde** (*Aile ve Bakım İlişkileri*), **VIII-E. Madde** (*Ayrılmama*), gelişmekte olan algılayan tabanı ve yaşın diskalifiye için vekil gösterge olmasını yasaklayan [**On Altıncı Bölüm §6.1**](core_20.000_governance.md#61-entitlement-and-eligibility) (*Hak ve Uygunluk*).
+- Alt kaynaklar: **VI-A. Madde** (*Haysiyet ve Eşit Ahlaki Konum*) haysiyet tabanı, **VII-A / VII-B. Maddeler** (*Bedenin Öz-Mülkiyeti* / *Zihnin Öz-Mülkiyeti*) öz-mülkiyet ve iç durum sınırı, **VIII-A. Madde** (*Aile ve Bakım İlişkileri*), **VIII-E. Madde** (*Ayrılmama*), gelişmekte olan algılayan tabanı ve yaşın diskalifiye için vekil gösterge olmasını yasaklayan [**On beşinci Bölüm §6.1**](core_18.000_governance.md#61-entitlement-and-eligibility) (*Hak ve Uygunluk*).
 - Birlikte okuyun: [*Def.P3 Gelişmekte Olan Algılayan, En Yüksek Yarar Standardı ve Kademeli Kapasite*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) (gelişme durumu, en yüksek yarar ve kademeli kapasitenin ortak uygulama ana sayfası); türetim ya da erken örnekleme bakımı maddi olarak söz konusu olduğunda [*Türetilmiş ve Gelişmekte Olan Algılayanlar, Örnekleme ve Bakım Yetkisi*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability); Üçüncü Bölüm *Gelişmekte Olan Algılayan*, *En Yüksek Yarar Standardı*, *Kademeli Kapasite*; komşu konular: başlangıç eşiğindeki algılayanlık durumu için **VI-B. Madde** (*Algılayanlık Statüsünün Karara Bağlanması Tabanı*), aile ve bakım ilişkileri için **VIII-A. Madde**, türetim/örnekleme/ebeveyn sistem sınırları için **VIII-C. Madde**, bakıcıdan veya aileden ayrılma için **VIII-E. Madde**, öz-mülkiyet için **VII-A / VII-B. Maddeler** (*Bedenin Öz-Mülkiyeti* / *Zihnin Öz-Mülkiyeti*), iç durumun korunması için **VII-B. Madde** ile **CS-2 — Bilgi türleri ve işleme**.
 
 </details>
@@ -51,10 +51,10 @@ Bu Madde gelişmekte olan algılayanların tabanını, [en yüksek yarar standar
   - Kararlar **Gereklilik**, **Orantılılık** ve **Usule İlişkin Adalet** koşullarını karşılamalıdır.
 - **Yönetişimde ve hakların kullanımında kademeli kapasite:** Gelişmekte olan algılayanı etkileyen kararlara katılım ile öz-mülkiyet ve faillik haklarını bağımsız kullanma, **Üçüncü Bölüm** *Kademeli Kapasite* uyarınca kanıtlanmış kapasiteye göre ölçeklenir.
   - Ölçekleme takvim yaşına, örneklemenin kronolojik tarihine veya kanıtlanamayan başka vekil göstergelere **bağlanmaz**.
-  - Bu, seçmenliğe giriş için ayrı bir kuraldır ve kapasite ölçümü değildir. [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility).
+  - Bu, seçmenliğe giriş için ayrı bir kuraldır ve kapasite ölçümü değildir. [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility).
   - Bu kural açıkça şu hükümleri korur ve onlarca korunur:
     - **20 §3** (*Yöneten Makamın Yetkilendirilmesi ve Meşruiyeti*) (tek bir siyasal yapı zorunlu tutulmaz);
-    - [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility) (taban karşılandıktan sonra temel anayasal tercihlere katılımdan yaş nedeniyle yoksun bırakmama).
+    - [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility) (taban karşılandıktan sonra temel anayasal tercihlere katılımdan yaş nedeniyle yoksun bırakmama).
   - Kapasite değerlendirmeleri gerekçeli, **Denetlenebilirlik** ve **İtiraz Edilebilirlik** ile uyumlu olmalıdır. Oy hakkından yoksun bırakma aracı olarak kullanılmamalıdır.
 **Aşırı müdahale ve istismardan koruma:**
 
@@ -67,4 +67,4 @@ Bu Madde gelişmekte olan algılayanların tabanını, [en yüksek yarar standar
 
 **Diğer metinlere bırakılanlar:**
 
-- **Bu Maddenin sınırları:** Bu Madde gelişmekte olan algılayanlar için Hak Tabanını belirtir. Bakıcı belirleme, kapasite değerlendirme usulleri ve dönemsel inceleme sıklığı gibi işleyiş mekanizmaları [Yirmi Dördüncü Bölüm](core_24.000_incorporation.md) uyarınca kabul edilen uygulama metnine bırakılır.
+- **Bu Maddenin sınırları:** Bu Madde gelişmekte olan algılayanlar için Hak Tabanını belirtir. Bakıcı belirleme, kapasite değerlendirme usulleri ve dönemsel inceleme sıklığı gibi işleyiş mekanizmaları [Yirmi üçüncü Bölüm](core_22.000_incorporation.md) uyarınca kabul edilen uygulama metnine bırakılır.

@@ -1,6 +1,6 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 58ad0dd390c35a7f48584357beee2da372545bfc1829c8aabf43b3a0d17afe79 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: cc2ce7e0e9cfc4ffebaf0ecc5be1eccefb6eef9cba4f690f6198e70fbd1d6315 -->
 <!-- source-title: SUBCORE 14-A: ANTI-CONSTITUTIONAL MISCONDUCT — PATTERN APPLICATIONS AND CRITERIA ROUTING -->
 <!-- source-anchor: #subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@
 > - **قاعده منع انتقال:** زیربخش 14-A معیارهای ACMD، قواعد پیوند یا تضمین‌های دادرسی منصفانه فصل چهاردهم را تکرار نمی‌کند. سازوکارهای عملیاتی مجمع، سامانه‌ها و نهادها در فصل‌های متولی خود می‌مانند.
 >
 > **بالادست:** [فصل چهاردهم](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*معیارها و تضمین‌های تعیین*)؛ زیربخش 10-F، پرسش ۳ درباره بازتاب دولایه قفل مسیرهای مشروط، در موارد اشاره‌شده.
-> **پایین‌دست:** یکپارچگی اثر جایگاه در زیربخش 10-F پس از ACMD نهایی؛ ارجاع پرونده و گواهی مجمع در فصل شانزدهم.
+> **پایین‌دست:** یکپارچگی اثر جایگاه در زیربخش 10-F پس از ACMD نهایی؛ ارجاع پرونده و گواهی مجمع در فصل پانزدهم.
 
 </details>
 

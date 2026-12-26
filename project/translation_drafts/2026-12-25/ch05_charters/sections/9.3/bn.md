@@ -1,6 +1,6 @@
 <!-- locale: bn -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 8e4df3023a6b11572b8bb4f1ebae7a6d9a9b1df8069bb2e1ac745e2f057eb260 -->
+<!-- canonical-section-sha256: 333f7e89fabfcc80651f72faa493c9392e41775dc538bead434284a8b0014268 -->
 <!-- source-title: 9.3 Regular Review -->
 <!-- source-anchor: #93-regular-review -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -8,7 +8,7 @@
 #### 9.3 নিয়মিত পর্যালোচনা
 
 চার্টারভুক্ত পক্ষ সময়সূচি অনুযায়ী তার সিস্টেম চার্টার বা প্রতিষ্ঠানিক চার্টার পর্যালোচনা করে; সমস্যা হলে তার আগেই করে:
-- **কত ঘন ঘন:** শ্রেণি যে cadence নির্ধারণ করে, সেই অনুযায়ী [অধ্যায় 17 §5](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (*পর্যালোচনার cadence*)।
+- **কত ঘন ঘন:** শ্রেণি যে cadence নির্ধারণ করে, সেই অনুযায়ী [অধ্যায় 16 §5](core_15.000_forum_families_escalation_timeliness_support.md#review-cadence) (*পর্যালোচনার cadence*)।
 - **আগে পর্যালোচনার কারণ:**
   - বস্তুগত ঘটনা—অর্থাৎ এমন ঘটনা বা সম্পর্কিত ঘটনাক্রম, যার প্রকৃত বা সম্ভাব্য ক্ষতি প্রযোজ্য কর্তব্য বদলানোর মতো বড় ([বস্তুগততা](definitions/materiality_and_scrutiny.md#defo-s16-materiality));
   - নির্ভরতা বৃদ্ধি;

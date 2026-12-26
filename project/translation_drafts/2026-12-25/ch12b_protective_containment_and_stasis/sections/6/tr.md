@@ -1,6 +1,6 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: 39d03c3e49583e622b65c3de7cbab8e3177a3470158a464add694c48adfcd592 -->
-<!-- canonical-section-sha256: 574d9761e3a601d9797f8aee03e1b00b8429fef80d920765bafd2c10e07af01f -->
+<!-- source-file-sha256: c51ef4f86c98bb9060653d3b2460c5b0098ecbeebba4b313fc4340640094a5c0 -->
+<!-- canonical-section-sha256: e9a1150c316c7cb0946622b20c1d44bcac46bd0fb19a2035ba9c584d60db8624 -->
 <!-- source-title: 6. Tier 2: Long-Term Protective Stasis (Last Resort) -->
 <!-- source-anchor: #6-tier-2-long-term-protective-stasis-last-resort -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">İz</span></strong></summary>
 
 - Önceki dayanak: [§5 Kademe 1: Yetenekleri Sınırlı Hava Boşluklu Çalışır Gözetim](#5-tier-1-capability-bounded-air-gapped-running-custody).
-- Birlikte okuyun: [Teknik Forum Alanları](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
+- Birlikte okuyun: [Teknik Forum Alanları](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
 
 </details>
 
@@ -22,7 +22,7 @@
 
 **Uzun Süreli Koruyucu Staz** esas sonrası son çare sınırlama tedbiridir. Yalnız Kademe 1 hava boşluklu çalışır gözetimin ağır zarar vermeden güvensiz veya sürdürülemez olduğu doğrulandığında yetkilendirilir:
 
-- **Ortak bağımsız doğrulama gerekir:** Uzun Süreli Koruyucu Staz ancak tam esas bulgusu ve bir [Teknik Forum Alanı](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) ile birincil çıkar forum ailesinin şu hususlarda **ortak yayımlanmış kararı** sonrası emredilebilir:
+- **Ortak bağımsız doğrulama gerekir:** Uzun Süreli Koruyucu Staz ancak tam esas bulgusu ve bir [Teknik Forum Alanı](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) ile birincil çıkar forum ailesinin şu hususlarda **ortak yayımlanmış kararı** sonrası emredilebilir:
   - doğrulanmış tehlike sürmektedir;
   - Kademe 1 yetenekleri sınırlı hava boşluklu çalışır gözetim başkalarına ağır zararı güvenle önleyemez veya başka varlıklara ağır zarar vermeden sürdürülemez; ve
   - daha az kısıtlayıcı hiçbir tedbir başkalarını korumaz.

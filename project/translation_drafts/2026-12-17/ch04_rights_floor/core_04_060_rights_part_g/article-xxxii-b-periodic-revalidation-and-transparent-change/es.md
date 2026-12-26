@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 -->
-<!-- canonical-section-sha256: a24e780bd8be26a6f1802d3c1b9e0e19196d26b4d1e6a4731b3a2105552dd8f3 -->
+<!-- canonical-section-sha256: 6a5d4b6cb9fc184905dc69369937e79a89dfff15c7b5628397d5f6334d89e602 -->
 <!-- source-title: Article XXXII-B: Periodic Revalidation and Transparent Change -->
 <!-- source-anchor: #article-xxxii-b-periodic-revalidation-and-transparent-change -->
 
@@ -30,5 +30,5 @@ La evolución de los sistemas constitucionales debe seguir siendo observable, au
 - **Article XXVI** (*Uso de la fuerza, poder militar y sistemas coercitivos autónomos*);
 - **Article XXVII** (*Seguridad, inteligencia, poder encubierto y contraespionaje*); and
 - **Article XXVIII** (*Condición y participación*).
-- **Material-change record:** Todo cambio material debe llevar un registro con razones públicas, efectos previstos y compatibilidad con los Capítulos Veintiuno a Veintitrés cuando corresponda.
-- **Anti-bypass:** Under the [**Constitutional No-Bypass Principle**](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle), Conforme al Principio Constitucional de No Elusión, los cambios no pueden eludir los mínimos del Piso de Derechos ni las reglas para cambiar legalmente la Constitución canalizando cambios sustantivos por mecanismos de emergencia, implementación o custodia. Esto incluye el derecho a educación centrada en los sentientes y derechos básicos iguales; las garantías de igualdad de acceso educativo y no discriminación; y, cuando corresponda, las reglas de enmienda y ratificación de los Capítulos Veintiuno a Veintitrés.
+- **Material-change record:** Todo cambio material debe llevar un registro con razones públicas, efectos previstos y compatibilidad con los Capítulos Veinte a Veintitrés cuando corresponda.
+- **Anti-bypass:** Under the [**Constitutional No-Bypass Principle**](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle), Conforme al Principio Constitucional de No Elusión, los cambios no pueden eludir los mínimos del Piso de Derechos ni las reglas para cambiar legalmente la Constitución canalizando cambios sustantivos por mecanismos de emergencia, implementación o custodia. Esto incluye el derecho a educación centrada en los sentientes y derechos básicos iguales; las garantías de igualdad de acceso educativo y no discriminación; y, cuando corresponda, las reglas de enmienda y ratificación de los Capítulos Veinte a Veintitrés.

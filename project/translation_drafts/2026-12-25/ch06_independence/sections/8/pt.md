@@ -12,7 +12,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Rastreio</span></strong></summary>
 
-- Antecedentes: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [Capítulo 17 §5.1 — Medidas de emergência e ônus da continuação](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [postura provisória padrão](core_02.020_interaction_interpretation.md#default-interim-posture).
+- Antecedentes: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [Capítulo 16 §5.1 — Medidas de emergência e ônus da continuação](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [postura provisória padrão](core_02.020_interaction_interpretation.md#default-interim-posture).
 - Posteriores: processos de incidentes, contenção, liberação, continuidade e revisão pós-evento nos textos de implementação designados.
 - Ler com:
   - [Pontualidade](definitions/apex_timeliness_leg.md#timeliness-constitutional);

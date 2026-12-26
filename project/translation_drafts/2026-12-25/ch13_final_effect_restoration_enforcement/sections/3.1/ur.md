@@ -43,11 +43,11 @@
 
 **استثنا اور عوامی نمائش:**
 
-- **محدود استثنا:** علیحدگی کے قواعد اور [باب ہفدہم §5 بروقت حل، اہمیت کے درجے اور تاخیر مخالف نظم](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) کی مدتوں کے تحت صرف درج ذیل کارروائیاں اسی کارروائی کے لیے راستوں کے مابین ریکارڈ دیکھ سکتی ہیں:
-  - قبضے یا طرز کے دعووں کی جانچ کرنے والے [دیانت کے فورم](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums)؛
+- **محدود استثنا:** علیحدگی کے قواعد اور [باب شانزدہم §5 بروقت حل، اہمیت کے درجے اور تاخیر مخالف نظم](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) کی مدتوں کے تحت صرف درج ذیل کارروائیاں اسی کارروائی کے لیے راستوں کے مابین ریکارڈ دیکھ سکتی ہیں:
+  - قبضے یا طرز کے دعووں کی جانچ کرنے والے [دیانت کے فورم](core_15.000_forum_families_escalation_timeliness_support.md#35-integrity-forums)؛
   - [باب چہاردہم](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) کی تعیین کا جائزہ؛
   - [§5.4 گریز کی ممانعت اور اصل اختیار کی جانچ](#54-anti-evasion-and-look-through-authority) کے تحت حقیقی کنٹرول کی جانچ؛ اور
-  - [ذیلی متن 19-C گھریلو تشدد اور جبری کنٹرول](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control) کے تحت حفاظتی حکم، علیحدگی کے تالے یا جبری کنٹرول کی کارروائیاں۔
+  - [ذیلی متن 18-C گھریلو تشدد اور جبری کنٹرول](subcore_18.030_domestic_violence_and_coercive_control.md#subcore-18-c-domestic-violence-and-coercive-control) کے تحت حفاظتی حکم، علیحدگی کے تالے یا جبری کنٹرول کی کارروائیاں۔
 
-  [ذیلی متن 19-D تشدد کے خطرے سے دوچار افراد اور متاثرین کے تحفظات](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors) کے تحت بچ جانے والے کا مقام، رابطہ اور حفاظتی کارروائی کی تفصیلات سربمہر رہتی ہیں۔ [ذیلی متن 10-B §6.2 متعلقہ حیثیت کے ریکارڈ کے باہمی حوالے](subcore_10.020_standing_assessment.md#62-related-standing-record-cross-references) کے تحت متعلقہ حیثیتی ریکارڈ کے باہمی حوالے برقرار رہتے ہیں، یہ ریکارڈ کے روابط ہیں، مرکب نہیں۔
+  [ذیلی متن 18-D تشدد کے خطرے سے دوچار افراد اور متاثرین کے تحفظات](subcore_18.040_violence_risk_and_survivor_safeguards.md#subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors) کے تحت بچ جانے والے کا مقام، رابطہ اور حفاظتی کارروائی کی تفصیلات سربمہر رہتی ہیں۔ [ذیلی متن 10-B §6.2 متعلقہ حیثیت کے ریکارڈ کے باہمی حوالے](subcore_10.020_standing_assessment.md#62-related-standing-record-cross-references) کے تحت متعلقہ حیثیتی ریکارڈ کے باہمی حوالے برقرار رہتے ہیں، یہ ریکارڈ کے روابط ہیں، مرکب نہیں۔
 - **عوامی LEQU نمائش:** خلاف ورزی اور شراکت کے محوروں کے خانے ہستی کی عمومی صفت کے طور پر شائع نہیں ہوتے۔ یہ حیثیتی ریکارڈ، فورم کی کارروائی، اس مشروط راستے کے دربان کو افشا میں جہاں خانہ قانونی معلومات ہے، اور خانہ 5 یا اوپر کی خلاف ورزی کے لیے [§3.3 خلاف ورزی کے نتائج کا عوامی نوٹس](#33-public-notice-of-violation-findings) کے تحت واقعے کے عوامی نوٹس میں آتے ہیں۔

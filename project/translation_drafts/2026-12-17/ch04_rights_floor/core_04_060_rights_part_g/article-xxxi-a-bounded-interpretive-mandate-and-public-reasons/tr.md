@@ -1,4 +1,4 @@
-<!-- Locale: tr | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: a3507e5686198f85ed2ddb26dbc8a0748609f718825cc9c1faab71f2d397c597 | Source title: Article XXXI-A: Bounded Interpretive Mandate and Public Reasons | Source anchor: #article-xxxi-a-bounded-interpretive-mandate-and-public-reasons | AI-assisted, unreviewed -->
+<!-- Locale: tr | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: 49f357d9da328008566df77acc661e6ed4215781038b73023d37157fc77c6a06 | Source title: Article XXXI-A: Bounded Interpretive Mandate and Public Reasons | Source anchor: #article-xxxi-a-bounded-interpretive-mandate-and-public-reasons | AI-assisted, unreviewed -->
 
 #### Madde XXXI-A: Sınırlandırılmış Yorum Yetkisi ve Kamuya Açık Gerekçeler
 
@@ -27,7 +27,7 @@ Bu Madde, Anayasal Forumların sınırlı görev alanını ve bunun sınırları
 - **Sınırlı görev alanı:** **Anayasal** forumlar yalnızca sınırlı bir konu kümesinde bağlayıcı yorum kararları verebilir:
   - **anayasal** kapsam;
   - Haklar Tabanı ile uyumluluk;
-  - önerilen bir değişikliğin bu Anayasa'nın temel korumalarını zayıflatıp zayıflatmadığı ( [Chapter Twenty-One §4](core_21.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) kapsamındaki Esasa İlişkin Test 1 — Esasa İlişkin Gerilememe Geçerliliği — koşulunu karşılayamaması). Bu karar, kamuoyu görüş dönemi kapandıktan sonra verilir ([Chapter Twenty-Two §3.2](core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (*Öneri, Duruşma ve Görüş Süresi*));
+  - önerilen bir değişikliğin bu Anayasa'nın temel korumalarını zayıflatıp zayıflatmadığı ( [Chapter Twenty §4](core_19.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) kapsamındaki Esasa İlişkin Test 1 — Esasa İlişkin Gerilememe Geçerliliği — koşulunu karşılayamaması). Bu karar, kamuoyu görüş dönemi kapandıktan sonra verilir ([Chapter Twenty-One §3.2](core_20.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (*Öneri, Duruşma ve Görüş Süresi*));
   - **Bölüm Bir ile Bölüm On Dört** arasındaki çatışmaların çözümü; buna **Bölüm Dört** içindeki Temel Haklar da dahildir.
 - **Sınırlar:** Anayasal Forumlar ve panelleri şunları yapmamalıdır:
   - ucu açık politika denetimi üstlenmek;

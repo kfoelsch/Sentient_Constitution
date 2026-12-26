@@ -4,7 +4,7 @@
 
 **추적 정보**
 - 권리의 근거: [**제XI-D조**](../core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*침묵할 권리*) 및 [**제XVIII-D조**](../core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*사실 제공 의무*).
-- 후속 적용: [하위핵 12-A §3.4 위증 당사자적격 잠금](../subcore_12.010_special_locks.md#34-perjury-standing-lock); [CF-16.420](../corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*항소, 2차 심사 및 구제절차 소진 경로*).
+- 후속 적용: [하위핵 12-A §3.4 위증 당사자적격 잠금](../subcore_12.010_special_locks.md#34-perjury-standing-lock); [CF-15.420](../corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways) (*항소, 2차 심사 및 구제절차 소진 경로*).
 - [적법절차](accountability_and_redress.md#defa-s17-due-process), [표현](agency_consent_expression.md#defp42-expression), [상업적 준수](collective_choice_and_association.md#defp-s24-commercial-compliance)와 함께 읽는다.
 
 *쉽게 말해, 의식 있는 존재가 스스로 선택해서 하는 것이 아니라 하도록 요구받는 증언이나 답변이다. 신념이 아니라 사실에 관한 것이므로 강제된 표현이 아니다. 사실 제공 의무가 허용하는 경우에만, 침묵할 권리의 보호 아래 요구할 수 있다.*

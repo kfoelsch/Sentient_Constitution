@@ -1,6 +1,6 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: 39d03c3e49583e622b65c3de7cbab8e3177a3470158a464add694c48adfcd592 -->
-<!-- canonical-section-sha256: 574d9761e3a601d9797f8aee03e1b00b8429fef80d920765bafd2c10e07af01f -->
+<!-- source-file-sha256: c51ef4f86c98bb9060653d3b2460c5b0098ecbeebba4b313fc4340640094a5c0 -->
+<!-- canonical-section-sha256: e9a1150c316c7cb0946622b20c1d44bcac46bd0fb19a2035ba9c584d60db8624 -->
 <!-- source-title: 6. Tier 2: Long-Term Protective Stasis (Last Resort) -->
 <!-- source-anchor: #6-tier-2-long-term-protective-stasis-last-resort -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
 
 - بالائی ماخذ: [§5 درجہ 1: محدود صلاحیت کے ساتھ الگ چلتی تحویل](#5-tier-1-capability-bounded-air-gapped-running-custody)۔
-- ساتھ پڑھیں: [تکنیکی فورم کے شعبے](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)۔
+- ساتھ پڑھیں: [تکنیکی فورم کے شعبے](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)۔
 
 </details>
 
@@ -22,7 +22,7 @@
 
 **طویل مدتی حفاظتی حالت بندی** مکمل سماعت کے بعد آخری حفاظتی تحویل ہے، صرف جب درجہ 1 الگ فعال تحویل دوسروں کو شدید نقصان دیے بغیر غیر محفوظ یا ناقابل دوام تصدیق ہو:
 
-- **مشترکہ آزاد تصدیق لازم ہے:** طویل مدتی حفاظتی حالت بندی صرف مکمل سماعت کے نتیجے اور [تکنیکی فورم کا شعبہ](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) اور بنیادی مفاد والے فورم خاندان کے **مشترکہ شائع شدہ تعین** کے بعد حکم دی جا سکتی ہے کہ
+- **مشترکہ آزاد تصدیق لازم ہے:** طویل مدتی حفاظتی حالت بندی صرف مکمل سماعت کے نتیجے اور [تکنیکی فورم کا شعبہ](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) اور بنیادی مفاد والے فورم خاندان کے **مشترکہ شائع شدہ تعین** کے بعد حکم دی جا سکتی ہے کہ
   - تصدیق شدہ خطرہ اب بھی قائم ہے؛
   - درجہ 1 کی محدود صلاحیت والی الگ فعال تحویل دوسروں کو شدید نقصان سے محفوظ طور پر نہیں بچا سکتی (یا دوسرے حساس وجودوں کو شدید نقصان دیے بغیر جاری نہیں رہ سکتی)؛ اور
   - کوئی کم محدود اقدام دوسروں کی حفاظت نہیں کرتا۔

@@ -1,6 +1,6 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
-<!-- canonical-section-sha256: 0f71b9dae9481d91684e584f85bc85407172a8bcd34687192e68436783a78c3c -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
+<!-- canonical-section-sha256: 3ba9593b01fb1007dc6478a5516312b7bc9b8406d62311b9819cfac4e7973b57 -->
 <!-- source-title: 4. Forum Roles and Sequence -->
 <!-- source-anchor: #4-forum-roles-and-sequence -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,12 +25,12 @@
 **ప్రతి భాగాన్ని నిర్ణయించేవారు**
 
 - **నాయకత్వం:** **సమగ్రత** ఫోరం ప్రతి ధ్రువీకరణ ప్రక్రియకు నాయకత్వం వహిస్తుంది.
-  - **మినహాయింపు:** పదహారవ అధ్యాయం ప్రధాన ప్రయోజనానికి మరో చట్టబద్ధ నాయకత్వాన్ని కేటాయించవచ్చు.
+  - **మినహాయింపు:** పదిహేనవ అధ్యాయం ప్రధాన ప్రయోజనానికి మరో చట్టబద్ధ నాయకత్వాన్ని కేటాయించవచ్చు.
   - **రికార్డు స్థానం:** నాయకత్వ ఫోరం రికార్డు స్థానధారిని నిర్దేశిస్తుంది, అదే చర్యలో ఆ స్థానాన్ని వహించదు.
 - **సంస్థ ఫోరంలు ప్రధాన అంశాలను చూస్తాయి**
   - **అవసరమైన పక్షం:** సంస్థ తన ధ్రువీకరణకు ఎల్లప్పుడూ అవసరమైన పక్షం.
   - **అంశం అంటే:** ధ్రువీకరణలో ఒక భాగం. **అంశపు అధికారం** ఉన్న ఫోరం ఆ భాగపు సాక్ష్యం, అధికారాన్ని పాలక ప్రమాణంతో పరిశీలించి తన పరిధిలో సొంత నిర్ధారణ ఇస్తుంది. ఆ భాగమే **అంశ మూల్యాంకనం** ([Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles)).
-  - **సంస్థ ఫోరంల పరిధి:** సంస్థ ఫోరంలకు సంస్థ ఆదేశం, పర్యవేక్షిత పరిధి, వర్గం, సంస్థ బాధ్యతల అనుసరణ ([Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), అంశం 8), సంస్థ సొంత ప్రవర్తనకు హక్కుల కనీస స్థాయి అంశంపై అధికారం ఉంటుంది ([Chapter Seventeen §3.3 Institutional Forums](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums), [Subcore 8-D §3.1.6 Institutional Forums](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#316-institutional-forums)).
+  - **సంస్థ ఫోరంల పరిధి:** సంస్థ ఫోరంలకు సంస్థ ఆదేశం, పర్యవేక్షిత పరిధి, వర్గం, సంస్థ బాధ్యతల అనుసరణ ([Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), అంశం 8), సంస్థ సొంత ప్రవర్తనకు హక్కుల కనీస స్థాయి అంశంపై అధికారం ఉంటుంది ([Chapter Sixteen §3.3 Institutional Forums](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums), [Subcore 8-D §3.1.6 Institutional Forums](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#316-institutional-forums)).
 - **ఇతర అంశాలు**
   - **సాక్ష్యం మరియు పర్యావరణం**
     - **సాంకేతిక ఫోరంలు:** సాక్ష్య ప్రమాణాలు, ప్రోత్సాహక లేదా సమగ్ర నిర్ధారణలకు అవసరమైన కొలతలు అందిస్తాయి.

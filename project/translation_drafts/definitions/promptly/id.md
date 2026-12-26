@@ -5,7 +5,7 @@ Status: Draf bantuan AI yang belum ditinjau, bukan terjemahan terbitan. Sumber I
 <details>
 <summary>Jejak</summary>
 
-- Pemilik kanonis: [Bab Tujuh Belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Anti-Penundaan](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
+- Pemilik kanonis: [Bab Enam belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Anti-Penundaan](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
 - Komponen klaster: tidak ada.
 - Baca bersama:
   - [Jendela Tingkat](timing_and_urgency.md#defc-i41-tier-window), dan
@@ -25,7 +25,7 @@ Status: Draf bantuan AI yang belum ditinjau, bukan terjemahan terbitan. Sumber I
     - Peninjauan atas tindakan yang sedang berlaku, penerimaan perkara, dan pemberitahuan ketika teks pemilik menyebut jangka waktunya.
     - Kewajiban pencatatan yang meminta Catatan Tindakan “pada saat tindakan dilakukan”. Kewajiban itu mengikuti [Bab Dua §15.4 Dokumentasi pada Saat Tindakan](../core_02.040_stewardship_capacity_principles.md#154-document-at-action) sebagai standar rancangan pencatatan, bukan sebagai durasi. Hal-hal itu berada di tempat masing-masing.
   - **Bergantung pada:** tidak ada.
-  - Tingkat, jangka waktu, dan disiplin anti-penundaan ditetapkan dalam [Bab Tujuh Belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Anti-Penundaan](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). Entri ini hanya menjelaskan makna Bab Tiga.
+  - Tingkat, jangka waktu, dan disiplin anti-penundaan ditetapkan dalam [Bab Enam belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Anti-Penundaan](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). Entri ini hanya menjelaskan makna Bab Tiga.
 
 <a id="promptly-a"></a>
 - **Cara mengukur dan menilai**

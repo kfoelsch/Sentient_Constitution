@@ -9,8 +9,8 @@
 
 Seul **ce chapitre** peut prononcer une qualification définitive de **manquement anticonstitutionnel** pour un constat aux positions 7–9.
 
-- La conduite sous-jacente peut survenir lors d’un **changement constitutionnel** régi par les **Chapitres Vingt et Un à Vingt-Trois**, y compris la **tromperie régressive** couverte par les critères **1–4** (*Intention délibérée de tromper* ; *Falsification ou suppression consciente* ; *Effet substantiel de recul* ; et *Conduite causalement significative*).
-  - **Le Chapitre Vingt et Un** décide si ce changement peut subsister au regard du socle substantiel de non-régression et de prévention du contournement.
-  - **Le Chapitre Vingt-Deux** décide de la validité du processus de modification, des registres, des déclencheurs d’examen et de tout effet provisoire.
+- La conduite sous-jacente peut survenir lors d’un **changement constitutionnel** régi par les **Chapitres Vingt à Vingt-Trois**, y compris la **tromperie régressive** couverte par les critères **1–4** (*Intention délibérée de tromper* ; *Falsification ou suppression consciente* ; *Effet substantiel de recul* ; et *Conduite causalement significative*).
+  - **Le Chapitre Vingt** décide si ce changement peut subsister au regard du socle substantiel de non-régression et de prévention du contournement.
+  - **Le Chapitre Vingt et un** décide de la validité du processus de modification, des registres, des déclencheurs d’examen et de tout effet provisoire.
 - Il peut aussi résulter des **critères 5** ou **6** (*Insurrection ou subversion matérielle par la force* ou *Nullification opératoire*) de la **section 5**, ou d’une autre conduite portant substantiellement atteinte à la **validité**, au **fonctionnement** ou à la gouvernance du **Socle des droits** constitutionnels.
-- Aucun document d’adoption, note de procédure ou organe subsidiaire, ni aucun des **Chapitres Vingt et Un à Vingt-Trois**, ne peut prononcer l’ACMD définitive à la place de **ce chapitre**.
+- Aucun document d’adoption, note de procédure ou organe subsidiaire, ni aucun des **Chapitres Vingt à Vingt-Trois**, ne peut prononcer l’ACMD définitive à la place de **ce chapitre**.

@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: 17b54543e9e55b6a17ffd8b074db935bc0fad067f3bba9ea7e1af611a46da1b5 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: cba6a11ebc82e16a594d4356dbead42f8389fb9541974eb369eeb1a406bf31ab -->
 <!-- source-title: 3. Violation, Correction, and Prevention -->
 <!-- source-anchor: #3-violation-correction-and-prevention -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,4 +11,4 @@
 
 Cette section est le volet violation de la question 3. Elle part d’un registre de statut de violation vérifié par [Sous-noyau 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) et mesuré par [Sous-noyau 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it), et décide des conséquences de la violation (réparation, correction, prévention) à partir de ce seul registre ([Sous-noyau 10-F §4.4 Ordre de traitement](subcore_10.060_standing_integration.md#44-processing-order), étape 4). **Indépendance :** la contribution, traitée au [§3 Conséquences de la contribution](core_11.000_contribution_consequences.md#3-contribution-consequences), n’entre pas dans la réparation, la correction, les garanties, l’attribution des verrouillages ou l’expression publique volontaire de responsabilité. Elle peut montrer la capacité de remplir une obligation, sans modifier celle-ci ni le statut non résolu qui la fonde. Seule l’aide postérieure à la violation peut valoir restitution au titre du [§3.1.2 Réparation](#312-remedy) ; l’aide antérieure ne compte jamais.
 
-Les forums du [Chapitre Seize](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) supervisent l’application licite, la contestation, les mesures provisoires et le traitement rapide de ces décisions. Ils ne remplacent pas le devoir de ce chapitre de décider réparation, correction et prévention à partir du registre vérifié. La manière dont le travail d’un forum atteint le registre lui-même figure au [Sous-noyau 10-B §4.7 Limite du forum](subcore_10.020_standing_assessment.md#47-forum-boundary).
+Les forums du [Chapitre Quinze](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) supervisent l’application licite, la contestation, les mesures provisoires et le traitement rapide de ces décisions. Ils ne remplacent pas le devoir de ce chapitre de décider réparation, correction et prévention à partir du registre vérifié. La manière dont le travail d’un forum atteint le registre lui-même figure au [Sous-noyau 10-B §4.7 Limite du forum](subcore_10.020_standing_assessment.md#47-forum-boundary).

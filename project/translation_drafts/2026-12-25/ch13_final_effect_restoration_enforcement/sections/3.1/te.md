@@ -43,11 +43,11 @@
 
 **మినహాయింపులు, బహిరంగ ప్రదర్శన:**
 
-- **పరిమిత మినహాయింపులు:** పక్కకు తప్పుకునే నియమాలు, [అధ్యాయం పదిహేడు §5 సకాల పరిష్కారం, ప్రాముఖ్యత స్థాయులు, ఆలస్య నిరోధం](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) కాలపరిమితుల కింద కింది విచారణలే ఆ విచారణకే మార్గాల మధ్య రికార్డులను చూడవచ్చు:
-  - స్వాధీనీకరణ లేదా నమూనా వాదనలను పరిశీలించే [సమగ్రత వేదికలు](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums);
+- **పరిమిత మినహాయింపులు:** పక్కకు తప్పుకునే నియమాలు, [అధ్యాయం పదహారు §5 సకాల పరిష్కారం, ప్రాముఖ్యత స్థాయులు, ఆలస్య నిరోధం](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) కాలపరిమితుల కింద కింది విచారణలే ఆ విచారణకే మార్గాల మధ్య రికార్డులను చూడవచ్చు:
+  - స్వాధీనీకరణ లేదా నమూనా వాదనలను పరిశీలించే [సమగ్రత వేదికలు](core_15.000_forum_families_escalation_timeliness_support.md#35-integrity-forums);
   - [అధ్యాయం పద్నాలుగు](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) నిర్ధారణ సమీక్ష;
   - [§5.4 తప్పించుకోవడం నిరోధం, అంతర్గత అధికారం](#54-anti-evasion-and-look-through-authority) కింద వాస్తవ నియంత్రణ పరిశీలన; మరియు
-  - [ఉపమూలం 19-C గృహహింస, బలవంతపు నియంత్రణ](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control) కింద రక్షణ ఉత్తర్వు, విభజన నిర్బంధం లేదా బలవంతపు నియంత్రణ విచారణలు.
+  - [ఉపమూలం 18-C గృహహింస, బలవంతపు నియంత్రణ](subcore_18.030_domestic_violence_and_coercive_control.md#subcore-18-c-domestic-violence-and-coercive-control) కింద రక్షణ ఉత్తర్వు, విభజన నిర్బంధం లేదా బలవంతపు నియంత్రణ విచారణలు.
 
-బాధితురాలు లేదా బాధితుడి స్థానం, సంప్రదింపు, రక్షణ విచారణ వివరాలు [ఉపమూలం 19-D హింస ప్రమాదంలో ఉన్నవారు, ప్రాణాలతో బయటపడినవారి రక్షణ](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors) కింద ముద్రించబడతాయి. [ఉపమూలం 10-B §6.2 సంబంధిత స్థితి రికార్డుల పరస్పర సూచనలు](subcore_10.020_standing_assessment.md#62-related-standing-record-cross-references) కింద అనుసంధానిత స్థితి రికార్డుల పరస్పర సూచనలు ఉంటాయి, అవి రికార్డు లింకులే, సమ్మేళనం కాదు.
+బాధితురాలు లేదా బాధితుడి స్థానం, సంప్రదింపు, రక్షణ విచారణ వివరాలు [ఉపమూలం 18-D హింస ప్రమాదంలో ఉన్నవారు, ప్రాణాలతో బయటపడినవారి రక్షణ](subcore_18.040_violence_risk_and_survivor_safeguards.md#subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors) కింద ముద్రించబడతాయి. [ఉపమూలం 10-B §6.2 సంబంధిత స్థితి రికార్డుల పరస్పర సూచనలు](subcore_10.020_standing_assessment.md#62-related-standing-record-cross-references) కింద అనుసంధానిత స్థితి రికార్డుల పరస్పర సూచనలు ఉంటాయి, అవి రికార్డు లింకులే, సమ్మేళనం కాదు.
 - **బహిరంగ LEQU ప్రదర్శన:** ఉల్లంఘన అక్షం, సహకార అక్షం స్థాయులు జీవి సాధారణ లక్షణంగా ప్రచురించబడవు. అవి స్థితి రికార్డులో, వేదిక విచారణల్లో, ఆ స్థాయి చట్టబద్ధ ఇన్‌పుట్ అయిన మార్గ నిర్ణేతకు వెల్లడిలో, స్థాయి 5 లేదా ఎక్కువ ఉల్లంఘనకు [§3.3 ఉల్లంఘన నిర్ధారణల బహిరంగ ప్రకటన](#33-public-notice-of-violation-findings) కింద సంఘటన ప్రకటనలో కనిపిస్తాయి.

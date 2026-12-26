@@ -1,6 +1,6 @@
 <!-- locale: bn -->
 <!-- source-file-sha256: 3a256a1039d7152d7e9a5b13341424b4338407bf67b32913c839dfc6b5ac737f -->
-<!-- canonical-section-sha256: 95d86e5a6a2f10358bcd523bf5e54cf856546ca4613644238ea725afa3f97fd9 -->
+<!-- canonical-section-sha256: e933fedf65c401a588551424fd26cb2032e4c158648ed4b0000183e1b28b8f45 -->
 <!-- source-title: 4.5 Effects of Denial and Revocation for an Institution -->
 <!-- source-anchor: #45-effects-of-denial-and-revocation-for-an-institution -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,7 +28,7 @@
 
      কেবল সেই ফোরাম স্থগিতকরণ, তত্ত্বাবধায়ক নিয়োগ, কাঠামোগত পৃথকীকরণ বা বিলুপ্তি নির্ধারণ করে। এই ফাইল সেগুলোর কোনোটিই সৃষ্টি করে না।
    - **নির্দিষ্ট সচেতন সত্তার এখতিয়ারের ফোরামে:** প্রত্যয়নের সিদ্ধান্ত অপ্রকৃত পদধারীর ওপর বা লঙ্ঘন ঘটাতে সচেতন সত্তার প্রতিষ্ঠান ব্যবহারের ওপর নির্ভর করলে প্রধান ফোরাম সেই সত্তার এখতিয়ারসম্পন্ন ফোরামেও তথ্য পাঠায়।
-   - **তালা বা অন্তর্বর্তী স্থগিতাদেশে:** যাচাইকৃত লঙ্ঘনের সিদ্ধান্তে বিষয়টি [অধ্যায় 12 §4.5 বিশেষ তালা](core_12.000_violation_consequences.md#45-special-locks)-এর অধীনে প্রাতিষ্ঠানিক কর্তৃত্বের অবস্থান-তালায় যায়। কেবল [অন্তর্বর্তী স্থগিতাদেশ](definitions/accountability_and_redress.md#defa-s113-interim-hold)-এর কারণ পূরণ হলে [অধ্যায় 17 §4 নির্দিষ্ট সচেতন সত্তার পথের অন্তর্বর্তী স্থগিতাদেশ](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)-এর প্রক্রিয়া ব্যবহার হয়। স্থগিতাদেশ সেই সচেতন সত্তার কর্তৃত্বে থাকে, প্রতিষ্ঠানে নয়।
+   - **তালা বা অন্তর্বর্তী স্থগিতাদেশে:** যাচাইকৃত লঙ্ঘনের সিদ্ধান্তে বিষয়টি [অধ্যায় 12 §4.5 বিশেষ তালা](core_12.000_violation_consequences.md#45-special-locks)-এর অধীনে প্রাতিষ্ঠানিক কর্তৃত্বের অবস্থান-তালায় যায়। কেবল [অন্তর্বর্তী স্থগিতাদেশ](definitions/accountability_and_redress.md#defa-s113-interim-hold)-এর কারণ পূরণ হলে [অধ্যায় 16 §4 নির্দিষ্ট সচেতন সত্তার পথের অন্তর্বর্তী স্থগিতাদেশ](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)-এর প্রক্রিয়া ব্যবহার হয়। স্থগিতাদেশ সেই সচেতন সত্তার কর্তৃত্বে থাকে, প্রতিষ্ঠানে নয়।
 6. **অবস্থান:** কেবল [উপ-অধ্যায় 9-F §6 মর্যাদার সঙ্গে সম্পর্ক](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing)-এর মাধ্যমে। প্রথম প্রত্যয়নের অস্বীকৃতির ক্ষেত্রেও এ নিয়ম প্রযোজ্য: তার পেছনের সিদ্ধান্তগুলো [উপ-অধ্যায় 9-F §6.2 প্রত্যেক প্রত্যয়নের ফলাফল](subcore_09.060_institutional_alignment_certification_records_recertification.md#62-every-certification-outcome)-এর অধীনে ইনপুট দিতে পারে, অন্য ফলাফলের মতো একই শর্তে।
 
 অপ্রত্যয়িত প্রতিষ্ঠান থাকতে পারে, তার সনদ প্রকাশ করতে পারে, কাজ চালাতে ও উপ-অধ্যায় 8-D §4.4.5 (*স্থায়ী নিষেধ নয়*)-এর শর্তে আবার আবেদন করতে পারে। পুনঃপ্রত্যয়নে অনুমোদিত না হওয়া পর্যন্ত সে নতুন গুরুত্বপূর্ণ কর্তৃত্ব প্রয়োগ করতে পারে না ([উপ-অধ্যায় 9-F §4.2.2 নতুন গুরুত্বপূর্ণ কর্তৃত্বের পুনঃপ্রত্যয়ন](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority))।

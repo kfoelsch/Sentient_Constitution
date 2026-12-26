@@ -10,7 +10,7 @@
 - المصدر الأعلى: [Subcore 7-I §7.1 من هو المؤثر الرئيسي](../../../../../../../subcore_07.090_public_disclosure_office.md#71-who-is-a-major-influencer) (S7-I §7.1)، وهو الذي يحدد الحدود.
 - المصادر التابعة:
   - [Subcore 7-I §7.2 سجل المؤثر الرئيسي](../../../../../../../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record) (S7-I §7.2)؛ و
-  - [Subcore 17-D §4 فئات الاحتفاظ والنسخ الاحتياطي المادي](../../../../../../../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)، الذي يدرج سجل المؤثر الرئيسي ضمن السجلات الأساسية.
+  - [Subcore 15-D §4 فئات الاحتفاظ والنسخ الاحتياطي المادي](../../../../../../../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)، الذي يدرج سجل المؤثر الرئيسي ضمن السجلات الأساسية.
 - مكوّن المجموعة: [هندسة الحوكمة واللامركزية والتركيز](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - يُقرأ مع:
   - [الطرف ذو المصلحة](../../../../definitions/governance_architecture.md#defa-s46-interested-party)،

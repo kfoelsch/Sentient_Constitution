@@ -1,5 +1,5 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
 <!-- canonical-section-sha256: 4f3c47c18bbb55f0118f5a9f971019fafb8a551af493dea4e6d711195fe9292b -->
 <!-- source-title: 7.10 Who May Hold a Standing-Record Seat -->
 <!-- source-anchor: #710-who-may-hold-a-standing-record-seat -->

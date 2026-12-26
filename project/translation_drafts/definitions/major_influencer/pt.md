@@ -8,7 +8,7 @@ Rascunho de tradução assistida por IA, ainda não revisado. Fonte em inglês: 
 - Origem: [Subcore 7-I §7.1 Quem é um Grande Influenciador](../../../../subcore_07.090_public_disclosure_office.md#71-who-is-a-major-influencer) (S7-I §7.1), que estabelece os limites.
 - Destinos:
   - [Subcore 7-I §7.2 O Registro do Grande Influenciador](../../../../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record) (S7-I §7.2); e
-  - [Subcore 17-D §4 Classes de Retenção e Cópia Física de Segurança](../../../../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup), que inclui o registro do grande influenciador entre os Registros Essenciais.
+  - [Subcore 15-D §4 Classes de Retenção e Cópia Física de Segurança](../../../../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup), que inclui o registro do grande influenciador entre os Registros Essenciais.
 - Componente do agrupamento: [Arquitetura de Governança, Descentralização e Concentração](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Ler com:
   - [Parte Interessada](../../../../definitions/governance_architecture.md#defa-s46-interested-party),

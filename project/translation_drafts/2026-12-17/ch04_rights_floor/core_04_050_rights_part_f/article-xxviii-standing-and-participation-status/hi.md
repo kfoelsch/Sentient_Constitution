@@ -1,6 +1,6 @@
 <!-- locale: hi -->
 <!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
-<!-- canonical-section-sha256: f7e40a7efa6a7c5d849129fd7dd9d2cb868f90cfa8bf915da21bbeaa48895e23 -->
+<!-- canonical-section-sha256: 38380419e2acc79f173148473dc505e09a52c83e2a7f0c7be32a7d4199aab1d1 -->
 <!-- source-title: Article XXVIII: Standing and Participation Status -->
 <!-- source-anchor: #article-xxviii-standing-and-participation-status -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -41,7 +41,7 @@
 [§](core_00.000_preamble.md#two-constitutional-aims)
 
 - समृद्धि। प्राणी वैध, बहुल और लेखापरीक्षण योग्य मार्गों से भूमिका पात्रता रख और चुनौती दे सकते हैं। अभिलेख, प्रभाव और ताले गरिमा, अधिकार-तल या हितधारक स्थिति का स्थान नहीं लेते। मार्ग वर्तमान, प्रत्यक्ष और चुनौती योग्य साक्ष्य पर हों, केवल ब्रांड, आकार या पुराने यश पर नहीं। [P-S6.1](definitions/collective_choice_and_association.md#defp-s61-stakeholder)
-- निरंतरता। पात्रता नियम पुनरीक्षण योग्य, आनुपातिक और सुधार के बाद बहाल करने योग्य रहें। मूल संवैधानिक आवाज से स्थायी वंचना न बनें, सिवाय अध्याय चौदह के संविधान-विरोधी दुराचार निर्धारण और 20 §6.1 में जो पूर्ण प्रतिपूर्ति तक वह आवाज रोकते हैं। [A3.11](definitions/standing.md#defa311-standing-lock) [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- निरंतरता। पात्रता नियम पुनरीक्षण योग्य, आनुपातिक और सुधार के बाद बहाल करने योग्य रहें। मूल संवैधानिक आवाज से स्थायी वंचना न बनें, सिवाय अध्याय चौदह के संविधान-विरोधी दुराचार निर्धारण और 20 §6.1 में जो पूर्ण प्रतिपूर्ति तक वह आवाज रोकते हैं। [A3.11](definitions/standing.md#defa311-standing-lock) [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 
 [§](core_00.000_preamble.md#constitutional-tetrad) · [§](core_00.000_preamble.md#material-stake)
 

@@ -1,6 +1,6 @@
 <!-- locale: id -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 74e14dd30c436d57888250cd8ad1101c3c82d2bc7d6d589148420585a5e12fad -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: e28eabc595fa339fe83357b32d1efeba94d5f0185193448dfd1234f0cd31360e -->
 <!-- source-title: 6.3.4 Criteria Routing -->
 <!-- source-anchor: #634-criteria-routing -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -17,6 +17,6 @@ Penilai menilai pola ini sebagai berikut:
 
 [§6.3 Kegagalan Mengundurkan Diri dari Forum dan Partisipasi Panel Bias](#63-forum-recusal-failure-and-biased-panel-participation) **tidak**:
 - mengubah setiap sengketa pengunduran diri menjadi perkara Tinjauan Pelanggaran Antikonstitusional; atau
-- memindahkan mekanisme pembentukan panel dari **CF-16.410** (*Pembentukan panel, pengungkapan, pengunduran diri, dan susunan majelis yang sah*), **Bab Enam Belas**, atau **Pasal XXXI-C** (*Independensi Forum Konstitusional dan Peninjauan Eksternal*).
+- memindahkan mekanisme pembentukan panel dari **CF-15.410** (*Pembentukan panel, pengungkapan, pengunduran diri, dan susunan majelis yang sah*), **Bab Lima belas**, atau **Pasal XXXI-C** (*Independensi Forum Konstitusional dan Peninjauan Eksternal*).
 
-Ini mengarahkan penilaian pola tersebut ke kriteria ACMD, perlindungan proses hukum, dan pengarahan yang mendahulukan **Integritas** dalam berkas ini dan **Bab Enam Belas**.
+Ini mengarahkan penilaian pola tersebut ke kriteria ACMD, perlindungan proses hukum, dan pengarahan yang mendahulukan **Integritas** dalam berkas ini dan **Bab Lima belas**.

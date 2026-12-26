@@ -5,7 +5,7 @@ Bản dịch có hỗ trợ AI, chưa được rà soát. Nguồn tiếng Anh: `
 <details>
 <summary><strong>Dấu vết</strong></summary>
 
-- Chủ trì: [Chương Mười Sáu §5.1 Tiếp nhận vụ việc](../core_16.000_forum.md#51-intakes); đọc cùng [§5.4 Khiếu nại hồ sơ chứng nhận](../core_16.000_forum.md#54-contests-of-certification-records), [§5.5 Khiếu nại hồ sơ tư cách](../core_16.000_forum.md#55-contests-of-standing-records), và [§5.6 Khiếu nại hồ sơ chuyển tiếp khi tiếp nhận](../core_16.000_forum.md#56-contests-of-adoption-transition-records).
+- Chủ trì: [Chương Mười lăm §5.1 Tiếp nhận vụ việc](../core_15.000_forum.md#51-intakes); đọc cùng [§5.4 Khiếu nại hồ sơ chứng nhận](../core_15.000_forum.md#54-contests-of-certification-records), [§5.5 Khiếu nại hồ sơ tư cách](../core_15.000_forum.md#55-contests-of-standing-records), và [§5.6 Khiếu nại hồ sơ chuyển tiếp khi tiếp nhận](../core_15.000_forum.md#56-contests-of-adoption-transition-records).
 - Đọc cùng:
   - [Vụ việc trực tiếp](forums_and_routing.md#defa23-direct-case),
   - [Hồ sơ vụ việc của diễn đàn](forums_and_routing.md#defa25-forum-case-record),

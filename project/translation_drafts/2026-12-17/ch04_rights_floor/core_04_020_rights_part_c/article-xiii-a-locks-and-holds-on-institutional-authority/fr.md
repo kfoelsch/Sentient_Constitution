@@ -1,6 +1,6 @@
 <!-- locale: fr -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: 873e7a6b7b7c364683f8e3ce4eb64ea201887940c256bc839e3e407656b262c8 -->
+<!-- canonical-section-sha256: fbed5db14cd5b0f3448225e4cd60a0869b2bb791f8f273f44b64b11bd3791105 -->
 <!-- source-title: Article XIII-A: Locks and Holds on Institutional Authority -->
 <!-- source-anchor: #article-xiii-a-locks-and-holds-on-institutional-authority -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
-- [§7](core_02.000_values_principles.md#7-freedom-bounded-agency) · [§7.1](core_02.000_values_principles.md#71-limitation-discipline) · [§7.2](core_02.000_values_principles.md#72-assembly-collective-organization-and-institutional-formation) · [XIII-B](#article-xiii-b-institutional-formation-and-business-creation) · [5 §7](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) · [12 §4.5](core_12.000_violation_consequences.md#45-special-locks) · [12-C §9](subcore_12.030_consequence_orders_dissolution.md#9-dissolution) · [17 §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) · [XIII-B](#article-xiii-b-institutional-formation-and-business-creation) · [5 §4](core_05.000_charters.md#4-the-right-to-form-and-five-narrow-limits)
+- [§7](core_02.000_values_principles.md#7-freedom-bounded-agency) · [§7.1](core_02.000_values_principles.md#71-limitation-discipline) · [§7.2](core_02.000_values_principles.md#72-assembly-collective-organization-and-institutional-formation) · [XIII-B](#article-xiii-b-institutional-formation-and-business-creation) · [5 §7](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) · [12 §4.5](core_12.000_violation_consequences.md#45-special-locks) · [12-C §9](subcore_12.030_consequence_orders_dissolution.md#9-dissolution) · [17 §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) · [XIII-B](#article-xiii-b-institutional-formation-and-business-creation) · [5 §4](core_05.000_charters.md#4-the-right-to-form-and-five-narrow-limits)
 </details>
 
 <details>
@@ -31,7 +31,7 @@ Tout être sensible peut former et gérer institutions et entreprises selon XIII
 - Prendre ou exercer l’autorité sur la voie verrouillée est interdit. Former un successeur seul ou par autrui, notamment financer, concevoir ou diriger sa formation, vaut prise d’autorité.
 - Il prend fin quand le verrou est levé ou réduit et ne dépasse pas sa portée.
 
-- Suspension provisoire : un forum compétent l’ordonne selon chapitre 17 §4 pour la personne nommée si les faits rendent plus probable son écart au but déclaré ou aux contraintes constitutionnelles, ou son intention de tromper ou nuire en formant ou gérant l’entité. [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [17 §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
+- Suspension provisoire : un forum compétent l’ordonne selon chapitre 16 §4 pour la personne nommée si les faits rendent plus probable son écart au but déclaré ou aux contraintes constitutionnelles, ou son intention de tromper ou nuire en formant ou gérant l’entité. [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [17 §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
 - Elle interdit l’autorité nommée dans l’entité concernée ou son transfert à une nouvelle, sans interdire toute formation.
 - Elle prend fin selon cette section et ne constitue ni constat de violation, ni verrou, ni registre ou effet de qualité pour agir.
 

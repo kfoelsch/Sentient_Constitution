@@ -37,7 +37,7 @@ Un registro oficial existente puede servir si contiene todo ello, sin duplicaci�
 
 Registro Esencial: cada registro requerido tiene copias físicas en regiones separadas bajo custodios independientes para impedir que un solo desastre, incautación, orden legal o captura lo borre, respetando los límites de secreto y acceso. [Registro Esencial](definitions/forums_and_routing.md#defa24-essential-record)
 
-Las emergencias cambian el orden: si se actúa antes de aprobar según el Capítulo Seis §8 y el Capítulo Diecisiete §5.1, se registran de inmediato, o tan pronto como sea físicamente posible, motivo, alcance, inicio y vencimiento. Continuar exige aprobación independiente, también registrada. [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)
+Las emergencias cambian el orden: si se actúa antes de aprobar según el Capítulo Seis §8 y el Capítulo Dieciséis §5.1, se registran de inmediato, o tan pronto como sea físicamente posible, motivo, alcance, inicio y vencimiento. Continuar exige aprobación independiente, también registrada. [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)
 
 El secreto limita quién ve partes del registro, sin eliminarlo ni impedir su uso para revisión independiente, impugnación, corrección o reparación.
 

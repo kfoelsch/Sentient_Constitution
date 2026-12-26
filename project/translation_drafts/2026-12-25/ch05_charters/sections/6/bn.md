@@ -29,7 +29,7 @@
   - [8-D §3.1.1](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification) (S8-D §3.1.1);
   - [10-B §7](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7);
   - **CI-6.205 §2** ;
-  - **CI-20.205 §5** ;
+  - **CI-19.205 §5** ;
   - [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries).
 - সঙ্গে পড়ুন: [বস্তুগত নিয়ন্ত্রণ রেখা](definitions/governance_architecture.md#defa-s48-material-control-line); [বৈধতার নথি](definitions/standing.md#defa312-standing-record).
 </details>

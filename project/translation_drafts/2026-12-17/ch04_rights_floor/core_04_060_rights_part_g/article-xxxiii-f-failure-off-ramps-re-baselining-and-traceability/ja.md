@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 3fc3c05525d222cd93772a62ce1efc4746f8ede9bfc0382161df064f4fda70ab -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
+<!-- canonical-section-sha256: 21852316084e15cb2935ad50a09d2d389beaad6316d4e760528c9a5e5622324c -->
 <!-- source-title: Article XXXIII-F: Failure Off-Ramps, Re-Baselining, and Traceability -->
 <!-- source-anchor: #article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability -->
 <!-- translation-status: AI-assisted, unreviewed -->

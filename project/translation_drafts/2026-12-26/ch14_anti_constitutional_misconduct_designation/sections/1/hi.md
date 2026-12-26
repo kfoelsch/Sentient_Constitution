@@ -1,6 +1,6 @@
 <!-- locale: hi -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 100dbb04de398eb8e959d9ef41ae1e0b1dbd56a4f4158cde908b0b015775ae9e -->
+<!-- canonical-section-sha256: 40ca36cd83f4f7009716cac74ba12afa074b79fcc3e94d0ce5d161b69c017972 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
   - [§6](#6-violation-axis-slot-79-anti-constitutional-designation) (*उल्लंघन अक्ष स्तर 7–9 पदनाम*);
   - [§7](#7-due-process-safeguards-remedy-and-prevention) (*उचित प्रक्रिया की सुरक्षा, उपचार और रोकथाम*);
   - [उपमूल 14-A §3 प्रतिरूप अनुप्रयोग और मानदंड मार्गनिर्देशन](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity) (*नामित प्रतिरूप उसी असंवैधानिक कदाचार पदनाम मानदंड में भेजे जाते हैं*)।
-- इसके साथ पढ़ें: [अध्याय एक §8.2 पूरी शृंखला का जुड़ाव](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [अध्याय इक्कीस से तेईस](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (*परिवर्तन-पथ आचरण मानदंड 1–4 से संबंधित हो सकता है* (*जानबूझकर धोखे का आशय*; *जानते हुए मिथ्याकरण या दमन*; *महत्त्वपूर्ण प्रतिगमन प्रभाव*; और *कारणगत रूप से महत्त्वपूर्ण आचरण*))।
+- इसके साथ पढ़ें: [अध्याय एक §8.2 पूरी शृंखला का जुड़ाव](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [अध्याय बीस से तेईस](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (*परिवर्तन-पथ आचरण मानदंड 1–4 से संबंधित हो सकता है* (*जानबूझकर धोखे का आशय*; *जानते हुए मिथ्याकरण या दमन*; *महत्त्वपूर्ण प्रतिगमन प्रभाव*; और *कारणगत रूप से महत्त्वपूर्ण आचरण*))।
 - चतुष्टय के अंग: **भागीदारी**, **निगरानी**, **जवाबदेही**, **समयबद्धता** (व्यापक स्तर पर चतुष्टय पर कब्जा)। प्राथमिक उद्देश्य: **निरंतरता** (प्राथमिक), **समृद्धि**।
 </details>
 
@@ -43,11 +43,11 @@
 **भूमिका:** इस अध्याय का स्थान:
 
 - यह सत्यापित स्थिति अभिलेख और अध्याय दस के स्तर को निश्चित मानता है (**अनुभाग 3.1**)।
-- अंतिम ACMD के बाद [उपमूल 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) विश्वास प्रतिबंध और अंतिम स्थिति प्रभाव लागू करता है, [अध्याय बीस](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) शासन की वैधता के परिणाम जोड़ता है, और [अध्याय सोलह](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) मामले को भेजता तथा मंच को प्रमाणित करता है। जहाँ अंतिम ACMD मुख्य हित है, वहाँ सत्यनिष्ठा सामान्य नेतृत्व करती है।
+- अंतिम ACMD के बाद [उपमूल 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) विश्वास प्रतिबंध और अंतिम स्थिति प्रभाव लागू करता है, [अध्याय उन्नीस](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) शासन की वैधता के परिणाम जोड़ता है, और [अध्याय पंद्रह](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) मामले को भेजता तथा मंच को प्रमाणित करता है। जहाँ अंतिम ACMD मुख्य हित है, वहाँ सत्यनिष्ठा सामान्य नेतृत्व करती है।
 - यहाँ के उपचार और रोकथाम नियम [अध्याय चार](core_04.000_rights_part_a.md#chapter-four-foundational-rights) के अधिकार न्यूनतम और न्याय अनुच्छेदों के साथ पढ़े जाते हैं।
 
 **अध्याय का दायरा:** इसका उपयोग तभी होता है जब सत्यापित उल्लंघन पहले से उल्लंघन अक्ष के स्तर 7, 8 या 9 में हो और ACM का पर्याप्त आधार वाला आरोप हो। इसमें निर्णय ढाँचा और क्रम (**अनुभाग 3**, पूरा क्रम **अनुभाग 4** में), मानदंड (**अनुभाग 5**), स्तर से ACMD का जुड़ाव (**अनुभाग 6**) और उसके बाद उचित प्रक्रिया की सुरक्षा व ACM के विशेष नियम (**अनुभाग 7**) शामिल हैं। यह निम्न बातें अन्यत्र छोड़ता है:
 
 - संख्यात्मक प्रभाव स्तर और उसका मापन अध्याय दस को;
 - नामित प्रतिरूप [उपमूल 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) को, जो प्रत्येक को इसी क्रम में भेजता है और कोई मानदंड नहीं जोड़ता; और
-- संवैधानिक परिवर्तन या उसे बनाने वाली प्रक्रिया की वैधता [अध्याय इक्कीस](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) और [अध्याय बाईस](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) को (**अनुभाग 3.2**)।
+- संवैधानिक परिवर्तन या उसे बनाने वाली प्रक्रिया की वैधता [अध्याय बीस](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) और [अध्याय इक्कीस](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) को (**अनुभाग 3.2**)।

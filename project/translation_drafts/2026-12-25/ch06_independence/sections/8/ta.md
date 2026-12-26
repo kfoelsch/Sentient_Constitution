@@ -12,7 +12,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">தடமறிதல்</span></strong></summary>
 
-- முன்னோடி ஆதாரங்கள்: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [அத்தியாயம் 17 §5.1 — அவசர நடவடிக்கைகளும் தொடர்வதற்கான நிரூபணச் சுமையும்](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [இடைக்கால இயல்புநிலை நிலைப்பாடு](core_02.020_interaction_interpretation.md#default-interim-posture).
+- முன்னோடி ஆதாரங்கள்: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [அத்தியாயம் 16 §5.1 — அவசர நடவடிக்கைகளும் தொடர்வதற்கான நிரூபணச் சுமையும்](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [இடைக்கால இயல்புநிலை நிலைப்பாடு](core_02.020_interaction_interpretation.md#default-interim-posture).
 - கீழ்நிலை: குறிப்பிடப்பட்ட செயலாக்க உரையிலுள்ள சம்பவம், கட்டுப்படுத்தல், வெளியீடு, தொடர்ச்சி, நிகழ்வுக்குப் பிந்தைய மதிப்பாய்வு செயல்முறைகள்.
 - உடன் படிக்கவும்:
   - [காலக்கெடு பொருத்தம்](definitions/apex_timeliness_leg.md#timeliness-constitutional);

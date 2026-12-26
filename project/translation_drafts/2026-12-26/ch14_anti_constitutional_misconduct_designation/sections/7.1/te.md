@@ -1,6 +1,6 @@
 <!-- locale: te -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: ea8ece1767e340f73e1c0ef118f255fb8cc84da05336960cc1ea026f4a78c029 -->
+<!-- canonical-section-sha256: d2d112f1113a779d20c101ccbc272e575128ea79484f08f313d16e4df71adedc -->
 <!-- source-title: 7.1 Remedy and Correction (Anti-Constitutional) -->
 <!-- source-anchor: #71-remedy-and-correction-anti-constitutional -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@
   - [§7.2](#72-prevention--anti-constitutional-locks) (*నివారణ — రాజ్యాంగవిరుద్ధ లాకులు*);
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*స్వచ్ఛంద బహిరంగ జవాబుదారీతన వ్యక్తీకరణ (రాజ్యాంగవిరుద్ధ)*);
   - [ఉపమూలం 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) స్థితి ప్రభావం, స్థితి లాకు ఏకీకరణ;
-  - [పదహారో అధ్యాయం](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) వేదిక మార్గనిర్దేశం, ధృవీకరణ.
+  - [పదిహేనో అధ్యాయం](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) వేదిక మార్గనిర్దేశం, ధృవీకరణ.
 - వీటితో చదవండి:
   - [పన్నెండో అధ్యాయం §3.1](core_12.000_violation_consequences.md#31-remedy-and-correction) (12.000 §3.1)(*పరిహారం, సవరణ*);
   - [అధికరణం XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*న్యాయ లక్ష్యం, పరిధి*);
@@ -41,7 +41,7 @@
 
 - **మొత్తం ఏకీకృత ఘటన:** పరిహార నమోదు మొత్తం **ఏకీకృత ఘటన**ను ([§5.1 ఏకీకృత ఘటన](#51-unified-incident)) కవర్ చేస్తుంది, రాజ్యాంగ సవాలు, భాగస్వామ్యం, పరిహార మార్గాల హానితో సహా.
 - **కలుషిత పాలన, రికార్డులు, నిర్ణయాలు:** ACMD చర్య కలుషితం చేసిన ప్రతి పాలన చర్య, వ్యవస్థ, నమోదు లేదా నిర్ణయాన్ని సరిచేస్తారా, మళ్లీ చేస్తారా, రద్దు చేస్తారా లేదా పర్యవేక్షణలో ఉంచుతారా, ఎందుకో తీర్మానం చెప్పాలి.
-  - రాజ్యాంగ మార్పే నిలుస్తుందా అనేది [ఇరవై ఒకటో అధ్యాయం](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity), [ఇరవై రెండో అధ్యాయం](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) కింద నిర్ణయిస్తారు.
+  - రాజ్యాంగ మార్పే నిలుస్తుందా అనేది [ఇరవై ఒకటో అధ్యాయం](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity), [ఇరవై రెండో అధ్యాయం](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) కింద నిర్ణయిస్తారు.
   - ఇటువంటి నిర్మాణాత్మక సవరణ **రాజ్యాంగవిరుద్ధ విశ్వాస లాకు** పునరుద్ధరణ షరతు కూడా ([పన్నెండో అధ్యాయం §4.5.5 రాజ్యాంగవిరుద్ధ విశ్వాస లాకు](core_12.000_violation_consequences.md#455-anti-constitutional-trust-lock)).
 - **పరిణామాల ఏకీకరణ విధి:** నిర్బంధం, స్థితి ప్రభావాలు, ఆంక్షలు, సంస్థ రద్దు, చట్టవిరుద్ధ రాజ్యాంగ మార్పు రద్దు, నిర్మాణ సవరణలు, బాధితులకు చెల్లించాల్సినవి సహా ప్రతి వర్తించే పరిణామాన్ని ఒక సమీక్షించగల ప్యాకేజీలో ఉంచాలి. కలిపి పరిశీలించలేని వేరు స్థితి నమోదుల్లో చెల్లాచెదురు చేయరాదు.
-- **హద్దు:** ఈ విభాగం వేదిక కార్యకలాపాలు, సంస్థ రద్దు, పరిహార సంస్థ రూపకల్పన, అమలు నమూనాలను పద్నాలుగో అధ్యాయానికి తరలించదు. అవి నాలుగో అధ్యాయం హక్కుల కనీస స్థాయికి లోబడి [పదహారో అధ్యాయం](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) మరియు చేర్చిన వేదిక, వ్యవస్థల, సంస్థల, ఉమ్మడి నిర్మాణ పాఠ్యాల్లో ఉంటాయి.
+- **హద్దు:** ఈ విభాగం వేదిక కార్యకలాపాలు, సంస్థ రద్దు, పరిహార సంస్థ రూపకల్పన, అమలు నమూనాలను పద్నాలుగో అధ్యాయానికి తరలించదు. అవి నాలుగో అధ్యాయం హక్కుల కనీస స్థాయికి లోబడి [పదిహేనో అధ్యాయం](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) మరియు చేర్చిన వేదిక, వ్యవస్థల, సంస్థల, ఉమ్మడి నిర్మాణ పాఠ్యాల్లో ఉంటాయి.

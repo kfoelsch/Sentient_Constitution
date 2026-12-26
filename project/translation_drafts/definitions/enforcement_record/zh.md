@@ -5,8 +5,8 @@ AI 辅助翻译草稿，尚未审阅。英文来源：`definitions/accountabilit
 <details>
 <summary><strong>溯源</strong></summary>
 
-- 规范归属：[子核心 19-A §3.1 是否采取行动](../subcore_19.010_special_enforcement.md#enforcement-record)（26.000 §3.1）（*执行记录*）。
-- 上游依据：**第 XXIX 条**（*已核实违规后的正义*）；[第十九章 §8 转入特别执行](../core_19.000_enforcement.md#8-routing-to-special-enforcement)（19.000 §8）。
+- 规范归属：[子核心 18-A §3.1 是否采取行动](../subcore_18.010_special_enforcement.md#enforcement-record)（26.000 §3.1）（*执行记录*）。
+- 上游依据：**第 XXIX 条**（*已核实违规后的正义*）；[第十八章 §8 转入特别执行](../core_17.000_enforcement.md#8-routing-to-special-enforcement)（18.000 §8）。
 - 集群组成部分：无。
 - 与以下内容一并阅读：
   - [论坛案件记录](forums_and_routing.md#defa25-forum-case-record)，
@@ -36,10 +36,10 @@ AI 辅助翻译草稿，尚未审阅。英文来源：`definitions/accountabilit
   - **范围外：**
     - 该记录所执行的结果和认定，由实体裁决决定；
     - [临时暂停](accountability_and_redress.md#defa-s112-interim-hold)，它在事实仍待核实时限制某项权限；以及
-    - 每项步骤的底线，由[子核心 19-A](../subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement)规定——
+    - 每项步骤的底线，由[子核心 18-A](../subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement)规定——
     这些内容各有其所属条目，不属于本条目。
-  - 对执行提出的异议应依据[第十六章 §5.5 对身份记录的异议](../core_16.000_forum.md#55-contests-of-standing-records)，针对作为依据的身份记录，而不是执行记录或某一单独步骤。
-  - 该规则见[子核心 19-A §3.1 是否采取行动](../subcore_19.010_special_enforcement.md#enforcement-record)；本条目仅说明第三章中的含义。
+  - 对执行提出的异议应依据[第十五章 §5.5 对身份记录的异议](../core_15.000_forum.md#55-contests-of-standing-records)，针对作为依据的身份记录，而不是执行记录或某一单独步骤。
+  - 该规则见[子核心 18-A §3.1 是否采取行动](../subcore_18.010_special_enforcement.md#enforcement-record)；本条目仅说明第三章中的含义。
 <a id="enforcement-record-a"></a>
 - **衡量与评估方式**
   - **主要衡量指标：**[问责衡量体系](apex_accountability_leg.md#measuring-accountability)——*奖励结构、市场权力和问责机制是否让职责切实有效？*

@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 152e7f0021e04049645c0e52a8daf48992018b1261d1d2ca05f49e030de6218f -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
+<!-- canonical-section-sha256: d1118281e4eef67e51b50e55413d086aecf78aa169c1452b691b1eab53f92d33 -->
 <!-- source-title: Article XXXI: Constitutional Interpretation, Review, and Anti-Capture Safeguards -->
 <!-- source-anchor: #article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
-- **Forum supervision:** [第十六章](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) — Constitutional Forum-family routing and supervision implement this Article without substituting forum process for the interpretive floors stated here.
+- **Forum supervision:** [第十五章](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) — Constitutional Forum-family routing and supervision implement this Article without substituting forum process for the interpretive floors stated here.
 - **General anti-capture floor:** [**Article XV-A** (*Non-Capture Structure*)](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure), [**Article XV-B** (*Procedural Integrity and External Review*)](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review), and [**Article XV-C** (*Removal for Cause and Revalidation*)](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) — the independence and anti-capture safeguards for all governance bodies.
 - **Challenge and justice:** Read with **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and [**Article XXIX** (*Justice After Verified Violation*)](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation).
 - **Non-entrenchment:** [**Article XXXII-A**（*固定化の禁止と改定可能性*）](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) — periodic revalidation under **Article XXXI-D** (*Article XXXI-D：正当な理由による解任と固定化の禁止*) read with non-entrenchment discipline.
@@ -52,7 +52,7 @@
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
 - [Conflict Integrity, Anti-Capture, and Anti-Corruption](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)
-- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal)
+- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal)
 
 </details>
 
@@ -60,7 +60,7 @@
 
 *平易に言えば、**第XXXI条**（*憲法解釈、審査、捕獲防止の保護策*）は、憲法の意味を誰が決めるのかについての最低基準です。憲法上の問題が生じたとき、答えを示すのは指定された憲法上のフォーラムでなければならず、声の大きさ、権力の強さ、または機関にとっての都合で決めてはなりません。その判断は実質的な理由とともに文書化され、独立した異議申立てに開かれ、いずれか一つの勢力による捕獲から保護されなければなりません。フォーラムは自らの権限を拡大したり、審査を封じたり、「再編」を使って異論を罰したりできません。*
 
-最終的な**憲法上の**解釈は、権威を保ちつつ、権限の限界を守り、監査可能かつ争訟可能でなければなりません。解釈権限は、本条、[第16章](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)、および**権限の階層と内部序列**の群が定める限界内でのみ、**憲法上の**フォーラムに委任されます。フォーラムは、自己申告の必要性、機関の都合、または専門知識の独占主張ではなく、明示された**憲法上の**理由に根差し続けなければならず、審査不能な権力集中の根拠として機能してはなりません。
+最終的な**憲法上の**解釈は、権威を保ちつつ、権限の限界を守り、監査可能かつ争訟可能でなければなりません。解釈権限は、本条、[第15章](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)、および**権限の階層と内部序列**の群が定める限界内でのみ、**憲法上の**フォーラムに委任されます。フォーラムは、自己申告の必要性、機関の都合、または専門知識の独占主張ではなく、明示された**憲法上の**理由に根差し続けなければならず、審査不能な権力集中の根拠として機能してはなりません。
 
 本条は、[二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims)のもとで、解釈権限、審査、捕獲防止の保護策に関する**憲法上の最低基準**を定めます。
 

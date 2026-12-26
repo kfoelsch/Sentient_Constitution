@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: a10edb3df8581919f4d23d1051f069eac095b81e223f278636ea80f42b881b19 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: b97205db47c29c475f920f0957edd07e7e7a7d8871693a25d2e580d2c232bbcc -->
 <!-- source-title: 8.3 Challenge Received on the Standing Record -->
 <!-- source-anchor: #83-challenge-received-on-the-standing-record -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,12 +19,12 @@
     - **通知。** 通知对象及任何主张者；并且
     - **转送。** 转至记录已公布质疑路径所指定的下列争议席之一：
       - **争议席。** 依 **CI-6.205 §2**（*功能分离与席位配置*）担任争议席的部门；或
-      - **论坛。** 依**第 4.7 节**和[Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)（*地位记录争议*）拥有管辖权的论坛。
-  - **先走公布路径。** 依[Dispute sequencing](core_16.000_forum.md#dispute-sequencing)，沿记录公布的质疑路径是通常的第一步。若该路径本身有争议、缺失、被控制或无法提供所需救济，仍可诉诸有管辖权的论坛。
+      - **论坛。** 依**第 4.7 节**和[Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)（*地位记录争议*）拥有管辖权的论坛。
+  - **先走公布路径。** 依[Dispute sequencing](core_15.000_forum.md#dispute-sequencing)，沿记录公布的质疑路径是通常的第一步。若该路径本身有争议、缺失、被控制或无法提供所需救济，仍可诉诸有管辖权的论坛。
 - **谁决定。**
   - **决定者。** 无论质疑沿公布路径还是送至论坛，保管者和机关均不裁决。由争议席，即担任该席的部门或上述论坛决定。
   - **质疑不是纠正请求。** 质疑不等于纠正请求，也不冻结纠正。质疑者和主张者的叙述均是依*记录者陈述是输入材料*及**第 6.1 节**供核实的输入，并非核实。任何一方均不得以待决质疑为由录入或拒绝录入开启机关已另行核实的版本。
 - **时钟与空缺。**
-  - **时钟。** [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)和[Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)规定的分级时限自收到起算。
+  - **时钟。** [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)和[Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)规定的分级时限自收到起算。
   - **未指定争议席。** 即使未指定听取质疑的部门，也不得丢弃质疑。缺席是系统或机构章程的缺陷，属 **CI-6.205 §6**（*系统和机构章程内容、审查与设立模板*）第 10 栏。将缺陷记入记录，依**第 4.7 节**送监督论坛。因无处转送而关闭质疑构成[Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline)（*可靠性与可信赖性基准*）和**第 5.2 节**（*阻碍问责*）所指的妨碍。
 

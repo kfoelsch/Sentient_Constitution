@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: a65cee7fa5f3886c663598e35f2f2561e5b6ab90cadc4ed5ee58dd8c35b1412f -->
-<!-- canonical-section-sha256: e6da309d0febabed9fb9a64bbd4c8f0a47c7104c4a932a634b027e6e96c249b1 -->
+<!-- source-file-sha256: 9ffb8721f5749e24001a2a2d6a1cfe664ff0c7f0f5e081d97b2040032968904e -->
+<!-- canonical-section-sha256: e37ff99e002a945d07368f4ae8732cd33fb8fc967bb1fd11475ca1d0dba70dec -->
 <!-- source-title: 4.6 Practice License, Practice Clearance, and Joint Professional Practice -->
 <!-- source-anchor: #46-practice-license-practice-clearance-and-joint-professional-practice -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,8 +15,8 @@
   - [第XIII-D条](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances)（*执业许可证与许可*）执业许可证和许可；
   - [§4.5 执业许可证与许可](#45-practice-licenses-and-practice-clearances) 许可证或许可的取得与使用；
   - [第十一章 §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)（11.000 §3.2）能力门槛与许可；
-  - [第十七章 §3.2 技术论坛领域](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)（17.000 §3.2）技术论坛认定；
-  - **CF-16.440**（*技术专门论坛*）；
+  - [第十六章 §3.2 技术论坛领域](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)（16.000 §3.2）技术论坛认定；
+  - **CF-15.440**（*技术专门论坛*）；
   - [第六章 §7](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)（6.000 §7）*共同承担席位*。
  - 合读：[第五章 §3.1 谁须公布](core_05.000_charters.md#31-who-must-publish)（5.000 §3.1）（*企业及类似形式*）、[领域特定重要性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)和[副编9-B §3.2 按等级调整](subcore_09.020_institutional_alignment_certification_evaluation.md#32-scaling-by-class)（S9-B §3.2）。
 </details>
@@ -76,10 +76,10 @@
  - **承办方承担的事项：** 承办方在从业者[实质控制线](definitions/governance_architecture.md#defa-s48-material-control-line)之外承担其行为的验证或授权、记录和质疑席位。从业者保留发起席位。成员退出时，承办方交还其行为记录并移交记录席位，依[第六章 §7 相称规模调整与合并承办](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)（*共同承担席位*、*退出*）办理。
  - **承办方本身也受约束：** 承办方须为L级或以上机构，公布自身机构宪章，关键任职者通过设立检查，在接纳、处分或除名成员时承担四席并设外部独立途径（[第六章 §7 相称规模调整与合并承办](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)，*团体自身行为*）。
  - **承办方无权设定标准：** 列明行为的能力标准来自技术论坛认定。承办方也可发许可或认证，但不得制定标准，现任成员不得控制制定委员会。
- - **技术论坛的决定：** 列明行为所需能力、执业层级及承办方所用检验由技术论坛依[第十七章 §3.2 技术论坛领域](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)和**CF-16.440 §4**（*核心职能*）确定。共享标准在采用范围内约束承办方，仅可通过记录的偏离调整（[副编17-A §4 偏离与差异](subcore_17.010_shared_technical_standards.md#4-departure-and-variance)）。
+ - **技术论坛的决定：** 列明行为所需能力、执业层级及承办方所用检验由技术论坛依[第十六章 §3.2 技术论坛领域](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)和**CF-15.440 §4**（*核心职能*）确定。共享标准在采用范围内约束承办方，仅可通过记录的偏离调整（[副编16-A §4 偏离与差异](subcore_16.010_shared_technical_standards.md#4-departure-and-variance)）。
   - 风险认定由公共风险办公室依[§4.5 执业许可证与许可](#45-practice-licenses-and-practice-clearances)作出，技术论坛不作此认定。
-  - 技术论坛维护标准（**CF-16.440 §9** *共享标准与分散执行*）、审理标准有效性质疑、答复主导论坛转来的承办方要求是否符合标准的技术问题，并由独立于相关承办方的委员会审议（**CF-16.440 §14** *独立性与组成*）。
- - **机构论坛的决定：** 关于承办方行为的争议，如拒绝接纳、处分或除名、会费、封闭式准入或承办方失职，由机构论坛系列主导，在适用时将技术标准用于事实（**CF-16.440 §10** *机构论坛接口*）。技术论坛不认证承办方、不接纳或除名、不定会费、不审理常规争议，也不得作为发证机构（[副编17-A §3 标准设定限制](subcore_17.010_shared_technical_standards.md#3-standard-setting-constraints)）。
+  - 技术论坛维护标准（**CF-15.440 §9** *共享标准与分散执行*）、审理标准有效性质疑、答复主导论坛转来的承办方要求是否符合标准的技术问题，并由独立于相关承办方的委员会审议（**CF-15.440 §14** *独立性与组成*）。
+ - **机构论坛的决定：** 关于承办方行为的争议，如拒绝接纳、处分或除名、会费、封闭式准入或承办方失职，由机构论坛系列主导，在适用时将技术标准用于事实（**CF-15.440 §10** *机构论坛接口*）。技术论坛不认证承办方、不接纳或除名、不定会费、不审理常规争议，也不得作为发证机构（[副编16-A §3 标准设定限制](subcore_16.010_shared_technical_standards.md#3-standard-setting-constraints)）。
 
 *防止控制。* 承办方条款与行为依下列要求核查：
 
@@ -105,7 +105,7 @@
  - **承办方失效：** 承办方解散、失去认证或受收缩命令时，成员默认有九十日**承办方替换期**，可无地位中断地采用其他承办方或直接途径。采用文件可说明理由公布其他期限。
  - **抽样：** 依[副编9-B §3.2 按等级调整](subcore_09.020_institutional_alignment_certification_evaluation.md#32-scaling-by-class)对承办方认证时，按其承担席位抽查成员行为。
 
-**参照实例。** [副编10-B §7.1 职责分离](subcore_10.020_standing_assessment.md#71-separation-of-duties)下地位记录生命周期的请求（席1）→验证（席2）→录入与保管（席3）→质疑（席4）是四个核心席位的实例。[第十七章 §6 紧急措施与持续举证责任](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)的控制计划，即控制（席6）、参与条件（席7）及持续性证明（席2），是限时席位的实例。本目录与任一所管正文不一致时，以正文为准。
+**参照实例。** [副编10-B §7.1 职责分离](subcore_10.020_standing_assessment.md#71-separation-of-duties)下地位记录生命周期的请求（席1）→验证（席2）→录入与保管（席3）→质疑（席4）是四个核心席位的实例。[第十六章 §6 紧急措施与持续举证责任](core_15.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)的控制计划，即控制（席6）、参与条件（席7）及持续性证明（席2），是限时席位的实例。本目录与任一所管正文不一致时，以正文为准。
 
 ---
 

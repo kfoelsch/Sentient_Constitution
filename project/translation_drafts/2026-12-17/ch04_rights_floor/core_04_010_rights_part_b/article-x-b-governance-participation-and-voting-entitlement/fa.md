@@ -1,6 +1,6 @@
 <!-- locale: fa -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 615df6d405441b9e68f7037efb3bbf2db7fd416dba3bd03c4a3bbb32c9a925b7 -->
+<!-- canonical-section-sha256: a898923932c144356064cf378dbceeab69cc5c371ada4db0c865b1be629d2a62 -->
 <!-- source-title: Article X-B: Governance Participation and Voting Entitlement -->
 <!-- source-anchor: #article-x-b-governance-participation-and-voting-entitlement -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 
 - بالادست: اصول: [فصل یکم §۷ آزادی](core_02.000_values_principles.md#7-freedom-bounded-agency)، [فصل یکم §۱۳.۱.۵ رویهٔ تعارضِ حقوق](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test)، و [§۲۰ کاربردِ یکپارچه](core_02.050_governance_incentive_application.md#20-integrated-application).
 
-- [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 </details>
 
 <details>
@@ -30,9 +30,9 @@
 
 این ماده دو موضوع را دربرمی‌گیرد: چه کسی حق رأی دارد و قاعدهٔ برابریِ وزنِ رأی‌ها در تصمیم‌های بنیادین چیست.
 
-- **حق رأی:** فرستندگان حق دارند در **رأی‌گیری حکمرانی** و دیگر **انتخاب‌های جمعی الزام‌آور** که نحوهٔ اعطای اختیار را تعیین می‌کنند، رأی دهند. جزئیات در [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility) آمده است.
+- **حق رأی:** فرستندگان حق دارند در **رأی‌گیری حکمرانی** و دیگر **انتخاب‌های جمعی الزام‌آور** که نحوهٔ اعطای اختیار را تعیین می‌کنند، رأی دهند. جزئیات در [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility) آمده است.
   - **چه کسی می‌تواند رأی دهد:** هرکس معیارهای صلاحیتِ منتشرشده را برآورده کند می‌تواند رأی دهد. تنها استثنا [قفلِ جایگاه](definitions/standing.md#defa311-standing-lock) است که به‌طور مشخص رأی‌گیریِ حکمرانی را منع می‌کند و بر اساس **مادهٔ نوزدهم-الف** (*تخلفات و قفل‌های جایگاه*) و **مادهٔ نوزدهم-ج** (*رأی‌گیری و قفل‌های ویژه*) اعمال می‌شود.
-  - موجود حساس پس از یک سال اقامت پیوسته در جامعه وارد جمع رأی‌دهندگان می‌شود. این مدت صرف‌نظر از سن، بستر یا منشأ برای همه یکسان است و هیچ حق دیگری را به تأخیر نمی‌اندازد. [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility).
+  - موجود حساس پس از یک سال اقامت پیوسته در جامعه وارد جمع رأی‌دهندگان می‌شود. این مدت صرف‌نظر از سن، بستر یا منشأ برای همه یکسان است و هیچ حق دیگری را به تأخیر نمی‌اندازد. [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility).
   - **با اظهارنظرِ ذی‌نفع یکی نیست:** این رأی با اظهارنظرِ ذی‌نفع دربارهٔ ادارهٔ سامانه‌ای که از پیش ایجاد شده جداست؛ موضوعی که در [**مادهٔ دهم-ج**](#article-x-c-stakeholder-role-and-participation-rights) (*حقوقِ نقش و مشارکتِ ذی‌نفع*) آمده است. محدودیتِ یکی، دیگری را محدود نمی‌کند.
   - **قواعد محلی:** فرایندِ ثبت‌شدهٔ هر پذیرنده برای واگذاری اختیار (یعنی [سازوکارِ مستندِ مشروعیت](definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) آن)، و هر معیار اضافیِ تعیین‌شده به‌دست مالکانِ مشخص‌شده، در کنار این حق اعمال می‌شود؛ اما نباید آن را محدود کند.
 - **رأی برابر دربارهٔ مسائل بنیادین:** برخی تصمیم‌ها بنیادها را تعیین می‌کنند — چه کسی اختیار حکمرانی دارد، این اختیار چگونه به‌طور مشروع اعطا می‌شود و دامنه و شرایط پایدار آن چیست. **فصل سوم** این موارد را [انتخاب بنیادین قانون اساسی](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) می‌نامد. برای این تصمیم‌ها **کف برابری سیاسی** اعمال می‌شود:

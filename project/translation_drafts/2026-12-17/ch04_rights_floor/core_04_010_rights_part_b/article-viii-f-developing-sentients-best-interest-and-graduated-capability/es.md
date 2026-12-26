@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: fdeccfc00d89e04a6111797071cefa441ec98e7cd2c558e8cee7bf699789b620 -->
+<!-- canonical-section-sha256: 53f0e526f59631a11ac4140f34cf714ef05467f6afb222fc0f7d6e2f25fd88a2 -->
 <!-- source-title: Article VIII-F: Developing Sentients, Best-Interest, and Graduated Capability -->
 <!-- source-anchor: #article-viii-f-developing-sentients-best-interest-and-graduated-capability -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Trazabilidad</span></strong></summary>
 
 - Origen: Principios: Capítulo Dos [§5 Verdad](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Capítulo Dos §7 Libertad](core_02.000_values_principles.md#7-freedom-bounded-agency), [§12.1.3 Proporcionalidad](core_02.020_interaction_interpretation.md#1213-proportionality).
-- Destino: límite de dignidad del **Artículo VI-A** (*Dignidad y condición moral igual*), autopropiedad y límite del estado interno de los **Artículos VII-A / VII-B** (*Autopropiedad del cuerpo* / *Autopropiedad de la mente*), relaciones familiares y de cuidado del **Artículo VIII-A** (*Relaciones familiares y de cuidado*), no separación del **Artículo VIII-E** (*No separación*), límite para seres sintientes en desarrollo y [**Capítulo Dieciséis §6.1**](core_20.000_governance.md#61-entitlement-and-eligibility) (*Derecho y elegibilidad*), que prohíbe usar la edad como indicador para descalificar.
+- Destino: límite de dignidad del **Artículo VI-A** (*Dignidad y condición moral igual*), autopropiedad y límite del estado interno de los **Artículos VII-A / VII-B** (*Autopropiedad del cuerpo* / *Autopropiedad de la mente*), relaciones familiares y de cuidado del **Artículo VIII-A** (*Relaciones familiares y de cuidado*), no separación del **Artículo VIII-E** (*No separación*), límite para seres sintientes en desarrollo y [**Capítulo Quince §6.1**](core_18.000_governance.md#61-entitlement-and-eligibility) (*Derecho y elegibilidad*), que prohíbe usar la edad como indicador para descalificar.
 - Léase junto con: [*Def.P3 Ser sintiente en desarrollo, estándar del interés superior y capacidad gradual*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) (referencia conjunta sobre condición de desarrollo, interés superior y capacidad gradual); [*Seres sintientes derivados y en desarrollo, instanciación y autoridad de cuidado*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) cuando sean relevantes la derivación o los cuidados de instanciación temprana; Capítulo Tres *Ser sintiente en desarrollo*, *Estándar del interés superior*, *Capacidad gradual*; temas relacionados: **Artículo VI-B** (*Límite de adjudicación del estatus de sintiencia*) para la determinación inicial, **Artículo VIII-A** (*Relaciones familiares y de cuidado*), **Artículo VIII-C** (*Derivación, instanciación y relación con el sistema progenitor*), **Artículo VIII-E** (*No separación*) para separaciones de cuidadores o familiares, **Artículos VII-A / VII-B** (*Autopropiedad del cuerpo* / *Autopropiedad de la mente*) y **Artículo VII-B**, junto con **CS-2 — Tipos y tratamiento de la información**, para la protección del estado interno.
 
 </details>
@@ -51,10 +51,10 @@ Este Artículo establece el límite aplicable a los seres sintientes en desarrol
   - Las decisiones deben satisfacer **Necesidad**, **Proporcionalidad** y **Equidad procesal**.
 - **Capacidad gradual en la gobernanza y el ejercicio de derechos:** La participación en las decisiones que afectan al ser sintiente en desarrollo y el ejercicio independiente de los derechos de autopropiedad y agencia se ajustan a la capacidad demostrada conforme a la *Capacidad gradual* del **Capítulo Tres**.
   - Ese ajuste **no** depende de la edad del calendario, la fecha cronológica de instanciación ni otro indicador indirecto no demostrable.
-  - Es una regla independiente de ingreso al electorado y no una medida de capacidad. [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility).
+  - Es una regla independiente de ingreso al electorado y no una medida de capacidad. [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility).
   - Esta regla preserva expresamente, y es preservada por:
     - **20 §3** (*Autorización y legitimidad de la autoridad gobernante*) (no se impone una única estructura política);
-    - [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility) (no se descalifica por edad de la participación en elecciones constitucionales fundamentales una vez satisfecho el límite).
+    - [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility) (no se descalifica por edad de la participación en elecciones constitucionales fundamentales una vez satisfecho el límite).
   - Las evaluaciones de capacidad deben estar razonadas y ser compatibles con **Auditabilidad** e **Impugnabilidad**. No deben utilizarse para privar del voto.
 **Protección frente a extralimitaciones y abusos:**
 
@@ -67,4 +67,4 @@ Este Artículo establece el límite aplicable a los seres sintientes en desarrol
 
 **Lo que corresponde a otros textos:**
 
-- **Límites de este Artículo:** Este Artículo establece el Piso de Derechos de los seres sintientes en desarrollo. Los mecanismos operativos —designación de cuidadores, procedimientos de evaluación de capacidad y frecuencia de las revisiones periódicas— se dejan al texto de implementación adoptado conforme al [Capítulo Veinticuatro](core_24.000_incorporation.md).
+- **Límites de este Artículo:** Este Artículo establece el Piso de Derechos de los seres sintientes en desarrollo. Los mecanismos operativos —designación de cuidadores, procedimientos de evaluación de capacidad y frecuencia de las revisiones periódicas— se dejan al texto de implementación adoptado conforme al [Capítulo Veintitrés](core_22.000_incorporation.md).

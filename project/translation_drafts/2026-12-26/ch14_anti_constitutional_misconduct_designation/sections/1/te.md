@@ -1,6 +1,6 @@
 <!-- locale: te -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 100dbb04de398eb8e959d9ef41ae1e0b1dbd56a4f4158cde908b0b015775ae9e -->
+<!-- canonical-section-sha256: 40ca36cd83f4f7009716cac74ba12afa074b79fcc3e94d0ce5d161b69c017972 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
   - [§6](#6-violation-axis-slot-79-anti-constitutional-designation) (*ఉల్లంఘన అక్షం 7–9 స్థాయి నిర్ధారణ*);
   - [§7](#7-due-process-safeguards-remedy-and-prevention) (*న్యాయప్రక్రియ రక్షణలు, పరిహారం, నివారణ*);
   - [ఉపమూలం 14-A §3 నమూనాల అనువర్తనాలు, ప్రమాణాల మార్గనిర్దేశం](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity).
-- దీనితో చదవండి: [మొదటి అధ్యాయం §8.2 పూర్తి శ్రేణి ఎలా అనుసంధానమవుతుంది](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [ఇరవై ఒకటి నుంచి ఇరవై మూడు అధ్యాయాలు](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (*మార్పు మార్గ ప్రవర్తన 1–4 ప్రమాణాలను సంబంధింపజేయవచ్చు* (*ఉద్దేశపూర్వక మోసపు ఉద్దేశం*; *తెలిసి వక్రీకరించడం లేదా అణచడం*; *గణనీయ వెనుకడుగు ప్రభావం*; *కారణపరంగా ముఖ్యమైన ప్రవర్తన*)).
+- దీనితో చదవండి: [మొదటి అధ్యాయం §8.2 పూర్తి శ్రేణి ఎలా అనుసంధానమవుతుంది](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [ఇరవై ఒకటి నుంచి ఇరవై మూడు అధ్యాయాలు](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (*మార్పు మార్గ ప్రవర్తన 1–4 ప్రమాణాలను సంబంధింపజేయవచ్చు* (*ఉద్దేశపూర్వక మోసపు ఉద్దేశం*; *తెలిసి వక్రీకరించడం లేదా అణచడం*; *గణనీయ వెనుకడుగు ప్రభావం*; *కారణపరంగా ముఖ్యమైన ప్రవర్తన*)).
 - చతుష్టయ భాగాలు: **పాల్గొనడం**, **పర్యవేక్షణ**, **జవాబుదారీతనం**, **సమయపాలన** (విస్తృతంగా చతుష్టయ స్వాధీనం). ప్రధాన లక్ష్యాలు: **కొనసాగింపు** (ప్రధానం), **వికాసం**.
 </details>
 
@@ -43,11 +43,11 @@
 **పాత్ర:** ఈ అధ్యాయం స్థానం:
 
 - ధృవీకరించిన స్థితి నమోదును, పదో అధ్యాయం స్థాయిని స్థిరంగా స్వీకరిస్తుంది (**విభాగం 3.1**).
-- తుది ACMD తర్వాత [ఉపమూలం 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) విశ్వాస లాక్, తుది స్థితి ప్రభావాన్ని వర్తింపజేస్తుంది, [ఇరవయ్యో అధ్యాయం](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) పాలనా చెల్లుబాటు పరిణామాలను జోడిస్తుంది, [పదహారో అధ్యాయం](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) కేసును పంపి ఫోరమ్‌ను ధృవీకరిస్తుంది. తుది ACMD ప్రధాన అంశమైతే సమగ్రత ఫోరమ్ సాధారణ నాయకత్వం వహిస్తుంది.
+- తుది ACMD తర్వాత [ఉపమూలం 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) విశ్వాస లాక్, తుది స్థితి ప్రభావాన్ని వర్తింపజేస్తుంది, [ఇరవయ్యో అధ్యాయం](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) పాలనా చెల్లుబాటు పరిణామాలను జోడిస్తుంది, [పదిహేనో అధ్యాయం](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) కేసును పంపి ఫోరమ్‌ను ధృవీకరిస్తుంది. తుది ACMD ప్రధాన అంశమైతే సమగ్రత ఫోరమ్ సాధారణ నాయకత్వం వహిస్తుంది.
 - ఇక్కడి పరిహార, నివారణ నియమాలను [నాలుగో అధ్యాయం](core_04.000_rights_part_a.md#chapter-four-foundational-rights)లోని హక్కుల కనీస స్థాయి, న్యాయ అధికరణాలతో కలిపి చదవాలి.
 
 **అధ్యాయ పరిధి:** ధృవీకరించిన ఉల్లంఘన ఇప్పటికే 7, 8 లేదా 9 స్థాయిలో ఉండి ACMను గణనీయంగా ఆరోపించినప్పుడే ఈ అధ్యాయాన్ని వాడతారు. నిర్ణయ చట్రం, దాని క్రమం (**విభాగం 3**, పూర్తి క్రమం **విభాగం 4**), ప్రమాణాలు (**విభాగం 5**), స్థాయికి ACMD అనుసంధానం (**విభాగం 6**), తరువాతి న్యాయప్రక్రియ రక్షణలు, ACM ప్రత్యేక నియమాలు (**విభాగం 7**) ఇందులో ఉన్నాయి. ఇవి ఇతరులకు వదిలివేస్తుంది:
 
 - సంఖ్యాత్మక ప్రభావ స్థాయి, దాని కొలత పదో అధ్యాయానికి;
 - పేరున్న నమూనాలు [ఉపమూలం 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing)కు. అది ప్రతి నమూనాను ఇదే క్రమంలోకి పంపుతుంది, కొత్త ప్రమాణాలను జోడించదు; మరియు
-- రాజ్యాంగ మార్పు లేదా దాన్ని రూపొందించిన ప్రక్రియ చెల్లుబాటు [ఇరవై ఒకటో అధ్యాయం](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity), [ఇరవై రెండో అధ్యాయం](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity)లకు (**విభాగం 3.2**).
+- రాజ్యాంగ మార్పు లేదా దాన్ని రూపొందించిన ప్రక్రియ చెల్లుబాటు [ఇరవై ఒకటో అధ్యాయం](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity), [ఇరవై రెండో అధ్యాయం](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity)లకు (**విభాగం 3.2**).

@@ -1,6 +1,6 @@
 <!-- locale: ru -->
-<!-- source-file-sha256: 49f645030920b11f2b721a885aff1d23f1fb3adb6e56fcbc25ca1f2389e8038b -->
-<!-- canonical-section-sha256: 3db473e6600765c097db93deb06e23fcb8497587d12ad4c544cc5e9d9edb75c5 -->
+<!-- source-file-sha256: b0e50d974aad8a2dca24f0a82fd224d9bcecdc653fed7e81e84ce673043bfbe8 -->
+<!-- canonical-section-sha256: 2554df40a87f4e8a6eae4e04967353d200da97cecf724766ab9a3638e807e029 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -35,7 +35,7 @@
   - [Глава Тринадцать](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) содержит конечный эффект, восстановление и исполнение.
 - Подходящий Реестр статуса оси Нарушения в ячейках 7–9 направляется в [Глава Четырнадцать](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), где решается только вопрос обозначения антиконституционного проступка (ACMD).
   - Если случай похож на семейство атак в [Подкорпус 14-A §3 Применения схем и направление критериев](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity), файл решает лишь вопрос об исключении сознающего существа из закрываемого пути на основании проверенного Реестра статуса. Глава Четырнадцать отдельно решает вопрос ACMD.
-- Форумы [Глава Шестнадцать](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) надзирают за решениями. Форум, подтвердивший ошибку процесса или существенные новые факты, может отложить Реестр статуса или потребовать его обновления, исправления либо замены ([§3.5 Изменения только через Главу Десять](#35-changes-come-only-through-chapter-ten)).
+- Форумы [Глава Пятнадцать](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) надзирают за решениями. Форум, подтвердивший ошибку процесса или существенные новые факты, может отложить Реестр статуса или потребовать его обновления, исправления либо замены ([§3.5 Изменения только через Главу Десять](#35-changes-come-only-through-chapter-ten)).
 
 **Область:** Файл работает в указанном порядке, а [§4.4 Порядок обработки](#44-processing-order) устанавливает полную последовательность:
 

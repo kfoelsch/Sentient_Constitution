@@ -1,6 +1,6 @@
 <!-- locale: mr -->
 <!-- source-file-sha256: 9afd6b9242c04da1b47bbc495a89a8182bc279127cc66e6f36f213d09c10ed8d -->
-<!-- canonical-section-sha256: 7220368544a367a3fb7d85066f51511d9185d3effd75543a0925c2ebe80b606d -->
+<!-- canonical-section-sha256: 0f88ed46742ff64c4470c8b143a417e82952a408017989ecdab3ab716c8b3dc4 -->
 <!-- source-title: 6.3 Open Work and Corrections -->
 <!-- source-anchor: #63-open-work-and-corrections -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -9,7 +9,7 @@
 
 *सोप्या भाषेत: संस्था कामाचा आधार प्रकाशित करते, जुनी आवृत्ती दिसत ठेवून चुका सार्वजनिकरीत्या दुरुस्त करते आणि दरवर्षी मागील काम कसे टिकले ते दाखवते.*
 
-इतरांना स्वतंत्र संस्थेचे काम तपासता येते आणि तिच्या चुका उघडपणे दुरुस्त होतात, [Subcore 20-A §3.2 Public Institutions: Open Basis, Public Reply, and Track Record](subcore_20.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record) मधील सार्वजनिक संस्थांच्या किमान निकषानुसार.
+इतरांना स्वतंत्र संस्थेचे काम तपासता येते आणि तिच्या चुका उघडपणे दुरुस्त होतात, [Subcore 18-A §3.2 Public Institutions: Open Basis, Public Reply, and Track Record](subcore_19.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record) मधील सार्वजनिक संस्थांच्या किमान निकषानुसार.
 
 - **आधार, उत्तर आणि कामाचा इतिहास:**
   - **आधारासह प्रकाशन:** प्रत्येक निष्पत्ती, निष्कर्ष, दर्जा किंवा प्रकाशन त्यामागील पुरावे, माहिती, पद्धती, गृहीतके व अनिश्चिततेसह [§6.1 माहिती हाताळणी आणि गोपनीयता](#61-information-handling-and-privacy) च्या अधीन प्रकाशित होते. सार्वजनिक न करता येणाऱ्या बाबींसाठी [§6.1 माहिती हाताळणी आणि गोपनीयता](#61-information-handling-and-privacy) मधील *रोखलेले पण तपासता येणारे* लागू होते.

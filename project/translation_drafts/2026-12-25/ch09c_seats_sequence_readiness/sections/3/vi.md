@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
-<!-- canonical-section-sha256: aa44168f67ce69884668670b38d5c1fef782e2902c24190e149baee2b46b84c1 -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
+<!-- canonical-section-sha256: 0b399b11024a3f53005f93a458fd3481d625da55f480081f3a84cb8db7feed62 -->
 <!-- source-title: 3. Four Seats in an Institutional Certification -->
 <!-- source-anchor: #3-four-seats-in-an-institutional-certification -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,7 +25,7 @@ Mục này trình bày cách chứng nhận thể chế áp dụng [Chương Sá
 - **[Vị trí khởi xướng](definitions/governance_architecture.md#defa-s32-initiating-seat):** cơ quan quản trị của Tổ chức.
   - **Vai trò:** cơ quan này yêu cầu chứng nhận hoặc là bên đề xuất phải cung cấp bằng chứng.
   - **Đợt chứng nhận mở theo điều kiện kích hoạt:** đợt được mở theo lệnh của diễn đàn chủ trì, và cơ quan quản trị vẫn là bên đề xuất.
-- **[Vị trí xác minh hoặc cho phép](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat):** diễn đàn chủ trì đối với kết quả và mỗi cơ quan có thẩm quyền đối với thành phần đối với nhận định riêng của mình, được phân công theo [Tiểu lõi 9-D §3.2 Vai trò và trình tự của diễn đàn](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) và Chương Mười Sáu.
+- **[Vị trí xác minh hoặc cho phép](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat):** diễn đàn chủ trì đối với kết quả và mỗi cơ quan có thẩm quyền đối với thành phần đối với nhận định riêng của mình, được phân công theo [Tiểu lõi 9-D §3.2 Vai trò và trình tự của diễn đàn](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) và Chương Mười lăm.
   - **Bố trí ghế:** [Bản đồ chức trách của Điều lệ](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) không bố trí ghế này.
   - **Tổ chức không được làm gì:** tự chọn, bổ nhiệm, cấp kinh phí qua một kênh mình kiểm soát hoặc bãi nhiệm cơ quan xác minh của chính mình.
   - **Ai có thể đảm nhiệm:** không người nào làm việc cho Tổ chức, thuộc sở hữu của Tổ chức hoặc chịu sự chỉ đạo của Tổ chức được đảm nhiệm ghế này trong chứng nhận của Tổ chức; người đảm nhiệm ghế cũng không được có lợi ích nào mà kết quả sẽ quyết định.

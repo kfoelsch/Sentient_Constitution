@@ -1,6 +1,6 @@
 <!-- locale: id -->
-<!-- source-file-sha256: a65cee7fa5f3886c663598e35f2f2561e5b6ab90cadc4ed5ee58dd8c35b1412f -->
-<!-- canonical-section-sha256: 08f8de6764b6de611c0915075b96ca79f7511eb5d0ddd40f8ba1edc4016735c2 -->
+<!-- source-file-sha256: 9ffb8721f5749e24001a2a2d6a1cfe664ff0c7f0f5e081d97b2040032968904e -->
+<!-- canonical-section-sha256: 8a00efd001993689990e5eedddf3b5c0644321c27314ea480eb306d9666c5522 -->
 <!-- source-title: 4.3 Continuity, Retesting, and Capacity Change -->
 <!-- source-anchor: #43-continuity-retesting-and-capacity-change -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 
 **Kelanjutan baku.** Setelah izin kompetensi diberikan dan jalur terkait terbuka, izin secara baku tetap berlaku. Ini bukan hak permanen. Pengujian ulang terbit, perubahan material kapasitas terkait peran, kunci kedudukan yang berlaku, atau pemicu lain dalam berkas ini dapat membuka kembali, membatasi, atau menarik izin.
 
-**Pengujian ulang berkala.** Sebagian kompetensi memerlukan pengujian berkala, yang lain tidak. Jalur mana, seberapa sering, dan dengan metode apa ditetapkan oleh standar terbit menurut [Ranah Forum Teknis](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), termasuk forum teknis khusus dalam lingkup sahnya. Standar itu harus proporsional terhadap peran, dapat diperiksa, dan dapat digugat.
+**Pengujian ulang berkala.** Sebagian kompetensi memerlukan pengujian berkala, yang lain tidak. Jalur mana, seberapa sering, dan dengan metode apa ditetapkan oleh standar terbit menurut [Ranah Forum Teknis](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), termasuk forum teknis khusus dalam lingkup sahnya. Standar itu harus proporsional terhadap peran, dapat diperiksa, dan dapat digugat.
 
 **Perubahan kapasitas material.** Izin juga dapat dinilai ulang ketika fakta terverifikasi menunjukkan perubahan material pada kapasitas yang benar-benar diperlukan jalur, misalnya kehilangan gerak atau bahasa setelah strok, atau kondisi kesehatan mental yang mengganggu penilaian yang diperlukan peran. Penilaian ulang harus
 

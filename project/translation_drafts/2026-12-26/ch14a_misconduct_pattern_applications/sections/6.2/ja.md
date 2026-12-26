@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 904a1dfb5380c1ed3781b9f13c9e10cd985bf34498e935047c55eeed103a402a -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 094bf74be1511face584067c8bd038cc6e4a6d5072d0d6def2b3c7240b95d74c -->
 <!-- source-title: 6.2 Enforcement Refusal, Suppression, or Non-Prosecution Conduct -->
 <!-- source-anchor: #62-enforcement-refusal-suppression-or-non-prosecution-conduct -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,7 +19,7 @@
   - **関連する類型：**
     - [§6.1](#61-reward-protection-or-normalization-of-anti-constitutional-conduct)（*反憲法的行為への報奨、保護、正常化*）；
     - [§8](#8-obstruction-of-accountability-criteria-interaction)（*説明責任妨害 — 包括基準の相互作用。本節は執行による説明責任妨害の経路である*）。
-- 審理の場と調査の接点は、廉潔性関連の振り分け、自己審判防止の予備措置、移送、認証について[第16章](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)（16.000）を参照し、**[CF-16.435](corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md#cf-16435-independent-investigative-service-and-prosecution-interface)**（*独立調査機関と訴追の接点*）にも関わる。
+- 審理の場と調査の接点は、廉潔性関連の振り分け、自己審判防止の予備措置、移送、認証について[第15章](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)（15.000）を参照し、**[CF-15.435](corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md#cf-15435-independent-investigative-service-and-prosecution-interface)**（*独立調査機関と訴追の接点*）にも関わる。
 - 併読：
   - **説明責任と監査：**
     - [説明責任](definitions/apex_accountability_leg.md#accountability),

@@ -1,6 +1,6 @@
 <!-- locale: id -->
 <!-- source-file-sha256: 8c3e154823312c855631f419edc4bf06090edd7417539e73ec1bb8fce77bf688 -->
-<!-- canonical-section-sha256: ef11cb9cba819fdfcc30100d7763302cfc905c14e39cf50593f9e945a3462c04 -->
+<!-- canonical-section-sha256: ba87a983a0109a809cda6a0527fdf82db0d644e58db94977f1b1c9877a03ab83 -->
 <!-- source-title: 7. Contraction Order -->
 <!-- source-anchor: #7-contraction-order -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -36,4 +36,4 @@
 **Masa, peninjauan, dan perluasan kembali:**
 
 - Perintah memiliki **masa bawaan 24 bulan** dan ditinjau setidaknya setiap 6 bulan. Ia berakhir lebih awal pada penyelesaian sebab terverifikasi, bukan sekadar selesainya penyusutan. Pembaruan memerlukan temuan baru dan berlangsung tidak lebih dari satu masa perintah, dengan peninjauan sama.
-- Pihak Operasional boleh mengambil lagi kegiatan kapan saja. Itu bukan lisensi. Perluasan kembali memerlukan temuan forum, atas verifikasi independen, bahwa sebab telah selesai, dan kewajiban Kelas L berlaku sejak hari perluasan kembali. Forum memutus permintaan dalam batas luar tingkat perkara. Bila terlambat, perlindungan sementara berlanjut dan pihak dapat membawa permintaan ke forum cadangan menurut [Bab Tujuh Belas §4 Jalur Cadangan menurut Aturan Anti-Mengadili Diri](core_17.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule). Perluasan tanpa temuan itu merupakan pembangkangan menurut [§12 Peninjauan, Keadilan, dan Penegakan](#12-review-fairness-and-enforcement).
+- Pihak Operasional boleh mengambil lagi kegiatan kapan saja. Itu bukan lisensi. Perluasan kembali memerlukan temuan forum, atas verifikasi independen, bahwa sebab telah selesai, dan kewajiban Kelas L berlaku sejak hari perluasan kembali. Forum memutus permintaan dalam batas luar tingkat perkara. Bila terlambat, perlindungan sementara berlanjut dan pihak dapat membawa permintaan ke forum cadangan menurut [Bab Enam belas §4 Jalur Cadangan menurut Aturan Anti-Mengadili Diri](core_15.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule). Perluasan tanpa temuan itu merupakan pembangkangan menurut [§12 Peninjauan, Keadilan, dan Penegakan](#12-review-fairness-and-enforcement).

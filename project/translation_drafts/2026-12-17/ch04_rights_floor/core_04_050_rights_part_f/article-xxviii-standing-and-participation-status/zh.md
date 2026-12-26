@@ -1,6 +1,6 @@
 <!-- locale: zh -->
 <!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
-<!-- canonical-section-sha256: f7e40a7efa6a7c5d849129fd7dd9d2cb868f90cfa8bf915da21bbeaa48895e23 -->
+<!-- canonical-section-sha256: 38380419e2acc79f173148473dc505e09a52c83e2a7f0c7be32a7d4199aab1d1 -->
 <!-- source-title: Article XXVIII: Standing and Participation Status -->
 <!-- source-anchor: #article-xxviii-standing-and-participation-status -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -41,7 +41,7 @@
 [§](core_00.000_preamble.md#two-constitutional-aims)
 
 - 繁荣。有感知者可通过有效、多元、可审计的路径持有和质疑角色资格。记录、效果和锁定不取代尊严、权利底线或利益相关方身份。路径依据当前可观察、可质疑的证据，不仅依据品牌、规模或过往声望。 [P-S6.1](definitions/collective_choice_and_association.md#defp-s61-stakeholder)
-- 延续性。资格纪律须始终可复审、合比例，纠正后可恢复。不得固化为对基础宪法发声权的永久排除，除非第十四章反宪法不当行为认定和20 §6.1明确在完全赔偿前扣留该政治发声权。 [A3.11](definitions/standing.md#defa311-standing-lock) [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- 延续性。资格纪律须始终可复审、合比例，纠正后可恢复。不得固化为对基础宪法发声权的永久排除，除非第十四章反宪法不当行为认定和20 §6.1明确在完全赔偿前扣留该政治发声权。 [A3.11](definitions/standing.md#defa311-standing-lock) [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 
 [§](core_00.000_preamble.md#constitutional-tetrad) · [§](core_00.000_preamble.md#material-stake)
 

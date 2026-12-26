@@ -1,5 +1,5 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 0001dd51af3c357b0519d7ab8810c05abf9dd7ea2016bd9f60feb22237e1f736 -->
+<!-- source-file-sha256: f3344c49915409bdf5b707fb699b18cd45f1fc4891649dc50d2cf7f55a3c4f89 -->
 <!-- canonical-section-sha256: 1553c0d01b68261cc623312f7ce374a0bb3de0d75b3d1b5b464a15327280bdf6 -->
 <!-- source-title: 3. Institution Class Factors -->
 <!-- source-anchor: #3-institution-class-factors -->

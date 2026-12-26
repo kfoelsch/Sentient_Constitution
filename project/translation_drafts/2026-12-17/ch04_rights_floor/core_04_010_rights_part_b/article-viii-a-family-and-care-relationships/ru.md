@@ -1,6 +1,6 @@
 <!-- locale: ru -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: d536f59dc86dea30ad075224394aaa84e9ee71f344830b57ab2e6783a7a8d82f -->
+<!-- canonical-section-sha256: f2fabdeda1ec1a676d870447fcea57dd18dd4bce97afd0932a02d6a0359ae4d4 -->
 <!-- source-title: Article VIII-A: Family and Care Relationships -->
 <!-- source-anchor: #article-viii-a-family-and-care-relationships -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Прослеживаемость</span></strong></summary>
 
 - Основания: принципы [Главы первой §7 Свобода](core_02.000_values_principles.md#7-freedom-bounded-agency), [§7.1 Дисциплина ограничений](core_02.000_values_principles.md#71-limitation-discipline) и [§5 Истина](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint).
-- Последствия: **VI-A** (*Достоинство и равное моральное положение*); **VIII-B** (*Репродуктивная автономия и автономия рода*); **VIII-E** (*Производные чувствующие существа и связь с родительской системой*); **VIII-F** (*Развивающиеся чувствующие существа, наилучшие интересы и постепенное развитие способностей*); **VIII-G** (*Недопущение разлучения*); **VII-A** (*Самопринадлежность тела*); **VII-B** (*Самопринадлежность разума*); [Глава двадцать четвертая](core_24.000_incorporation.md).
+- Последствия: **VI-A** (*Достоинство и равное моральное положение*); **VIII-B** (*Репродуктивная автономия и автономия рода*); **VIII-E** (*Производные чувствующие существа и связь с родительской системой*); **VIII-F** (*Развивающиеся чувствующие существа, наилучшие интересы и постепенное развитие способностей*); **VIII-G** (*Недопущение разлучения*); **VII-A** (*Самопринадлежность тела*); **VII-B** (*Самопринадлежность разума*); [Глава двадцать третья](core_22.000_incorporation.md).
 - Читать совместно с: [Семья, забота, репродуктивная автономия и инстанциация](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) (основная тема); **Статьёй VIII-E** (*Производность, инстанциация и отношения с родительской системой*) о производных сентентах и пределах родительской системы; [**Def.P3** *Развивающийся сентент, стандарт наилучших интересов и постепенная способность*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability); Главой пятой *Семейные отношения и отношения заботы*; **Статьёй VIII-G** (*Недопущение разлучения*) о разлучении с защищёнными отношениями заботы.
 
 </details>

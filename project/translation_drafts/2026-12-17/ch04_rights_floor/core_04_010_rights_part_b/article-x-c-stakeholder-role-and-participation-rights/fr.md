@@ -1,6 +1,6 @@
 <!-- locale: fr -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 855b9613b6f972c34ef0707fe27387015586b224599c5fe9bada8efdc3d0b25a -->
+<!-- canonical-section-sha256: cd946dd5998dc7346552bf02826cb474261e632790b896e7783f680a31c488ed -->
 <!-- source-title: Article X-C: Stakeholder Role and Participation Rights -->
 <!-- source-anchor: #article-x-c-stakeholder-role-and-participation-rights -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -44,9 +44,9 @@
 - **Création de nouvelles institutions et entreprises :** Le droit de créer de nouvelles institutions et entreprises est énoncé à l’[**Article XIII-B**](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Formation d’institutions et création d’entreprises*). Dès qu’une institution ou entreprise créée affecte matériellement autrui, les droits des parties prenantes du présent Article s’y appliquent. [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 - **Éligibilité fondée sur le standing record ou les critères de rôle :** lorsque des critères liés au standing record ou à la [barre de compétence](definitions/standing.md#defa32-competency-bar) affectent le statut de participation ou l’éligibilité à un rôle, le **Participant Standing** s’applique. Les conséquences restrictives passent par un [Standing Lock](definitions/standing.md#defa311-standing-lock) sur les voies d’accès désignées.
   - La mise en œuvre doit préserver l’équité procédurale (Chapitre Trois — *Équité procédurale*) et la résistance à la manipulation.
-  - Un lock du vote de gouvernance au titre de **Article X-B** (*Participation à la gouvernance et droit de vote*) ne limite pas à lui seul la voix d’un stakeholder. Suspendre ou limiter sa participation exige un lock de **participation des stakeholders**, tel que le **Stakeholder-Participation Standing Lock** de [Chapitre Seize §6.5 Locks spéciaux](core_12.000_violation_consequences.md#45-special-locks), lorsque ses conditions sont réunies.
+  - Un lock du vote de gouvernance au titre de **Article X-B** (*Participation à la gouvernance et droit de vote*) ne limite pas à lui seul la voix d’un stakeholder. Suspendre ou limiter sa participation exige un lock de **participation des stakeholders**, tel que le **Stakeholder-Participation Standing Lock** de [Chapitre Quinze §6.5 Locks spéciaux](core_12.000_violation_consequences.md#45-special-locks), lorsque ses conditions sont réunies.
 - **Audit indépendant et contestation :** Les droits d’agir, de statut et de participation des parties prenantes ne peuvent être définis ou restreints uniquement par les systèmes auxquels ils s’appliquent. Ils demeurent soumis à un audit et à une contestation indépendants conformément au texte de mise en œuvre adopté.
 - **Contestation de l’exclusion :** Les mécanismes permettant de contester l’exclusion ou la sous-pondération suivent les **pôles interprétatifs** à l’ouverture du présent chapitre — contestation et réparation ; audit et vérification — ainsi que le texte de mise en œuvre adopté.
-  - La coordination de mise en œuvre entre domaines est intégrée par le [Chapitre Vingt-quatre](core_24.000_incorporation.md) de la Constitution des êtres sentients, notamment.
-    - **CJS-24.110 §3** (Intégrité de la confiance entre mises en œuvre (modèle d’opération conjointe));
+  - La coordination de mise en œuvre entre domaines est intégrée par le [Chapitre Vingt-Trois](core_22.000_incorporation.md) de la Constitution des êtres sentients, notamment.
+    - **CJS-23.110 §3** (Intégrité de la confiance entre mises en œuvre (modèle d’opération conjointe));
     - [CJS-3.105 Bibliothèque des groupes opérationnels](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) → [CJS-3.135 Opérations intégratrices entre voies](corpus_joint_structure/cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23).

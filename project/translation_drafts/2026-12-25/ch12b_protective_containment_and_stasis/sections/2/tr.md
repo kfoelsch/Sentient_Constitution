@@ -1,5 +1,5 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: 39d03c3e49583e622b65c3de7cbab8e3177a3470158a464add694c48adfcd592 -->
+<!-- source-file-sha256: c51ef4f86c98bb9060653d3b2460c5b0098ecbeebba4b313fc4340640094a5c0 -->
 <!-- canonical-section-sha256: ba491a2268840a3f31d28c3c7a0e2946c6d84618c6b22229adc45042276a0b78 -->
 <!-- source-title: 2. Why Protective Containment and Long-Term Stasis Exist -->
 <!-- source-anchor: #2-why-protective-containment-and-long-term-stasis-exist -->

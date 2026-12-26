@@ -13,7 +13,7 @@ Unreviewed draft from Def.A-I1. English source SHA-256 `5c99350c2b9b16cf157c7876
 - 权利底线依据：[**Article XI-D**](../core_04.020_rights_part_c.md#article-xi-d-right-of-silence)（*沉默权*）和 [**Article XVIII-D**](../core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts)（*提供事实的义务*）。
 - 后续适用：
   - [Subcore 12-A §3.4 Perjury Standing Lock](../subcore_12.010_special_locks.md#34-perjury-standing-lock)；
-  - [CF-16.420](../corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways)（*上诉、二级审查和穷尽途径*）。
+  - [CF-15.420](../corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways)（*上诉、二级审查和穷尽途径*）。
 - 与以下内容一并阅读：
   - [Due Process](accountability_and_redress.md#defa-s17-due-process)、
   - [Expression](agency_consent_expression.md#defp42-expression)，以及

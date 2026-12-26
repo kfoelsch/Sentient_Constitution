@@ -5,7 +5,7 @@
 <details>
 <summary>ردیابی</summary>
 
-- مرجع اصلی: [فصل هفدهم §5 حل‌وفصل به‌موقع، سطوح اهمیت مادی و انضباط ضدتأخیر](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
+- مرجع اصلی: [فصل شانزدهم §5 حل‌وفصل به‌موقع، سطوح اهمیت مادی و انضباط ضدتأخیر](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
 - همراه با [بازه سطح](timing_and_urgency.md#defc-i41-tier-window) و [هدف پذیرش](timing_and_urgency.md#defc-i24-intake-target) خوانده شود.
 
 </details>
@@ -18,7 +18,7 @@
   - **دفاع محسوب نمی‌شود:** این واژه مدت ثابتی تعیین نمی‌کند.
 - **خارج از دامنه:** هر بازه، سطح یا تنظیمی که این واژه به آن دلالت ندارد؛ بررسی اقدامِ در حال اجرا، پذیرش و اخطار، هنگامی که متنِ مسئول مهلت را مشخص می‌کند؛ و سوابق اقدام که باید «در زمان انجام اقدام» ثبت شوند و از [فصل دوم §15.4 ثبت هم‌زمان با اقدام](../core_02.040_stewardship_capacity_principles.md#154-document-at-action) به‌عنوان پیش‌فرض طراحی سوابق پیروی می‌کنند، نه به‌عنوان مدت. این موارد جایگاه مستقل خود را دارند.
 - **وابستگی:** ندارد.
-- [فصل هفدهم §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) سطوح، بازه‌ها و انضباط ضدتأخیر را تعیین می‌کند. این مدخل فقط معنای فصل سوم را بیان می‌کند.
+- [فصل شانزدهم §5](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) سطوح، بازه‌ها و انضباط ضدتأخیر را تعیین می‌کند. این مدخل فقط معنای فصل سوم را بیان می‌کند.
 <a id="promptly-a"></a>
 - **چگونه سنجیده و ارزیابی شود**
   - **سنجه اصلی:** [خانواده سنجش تداوم](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family).

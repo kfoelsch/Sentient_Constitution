@@ -1,6 +1,6 @@
 <!-- locale: ru -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: ea8ece1767e340f73e1c0ef118f255fb8cc84da05336960cc1ea026f4a78c029 -->
+<!-- canonical-section-sha256: d2d112f1113a779d20c101ccbc272e575128ea79484f08f313d16e4df71adedc -->
 <!-- source-title: 7.1 Remedy and Correction (Anti-Constitutional) -->
 <!-- source-anchor: #71-remedy-and-correction-anti-constitutional -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@
   - [§7.2](#72-prevention--anti-constitutional-locks) (*Предотвращение — антиконституционные блокировки*);
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*Добровольное публичное выражение подотчетности (антиконституционное)*);
   - [Подъядерный раздел 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) интеграция эффекта и блокировки статуса;
-  - [Глава Шестнадцатая](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000)Маршрутизация и сертификация форума.
+  - [Глава Пятнадцатая](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000)Маршрутизация и сертификация форума.
 - Читать вместе с:
   - [Глава Двенадцать §3.1](core_12.000_violation_consequences.md#31-remedy-and-correction) (12.000 §3.1)(*Возмещение и исправление*);
   - [Статья XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*Цель и сфера правосудия*);
@@ -41,7 +41,7 @@
 
 - **Весь единый инцидент:** Запись о возмещении охватывает весь **единый инцидент** ([§5.1 Единый инцидент](#51-unified-incident)), включая ущерб конституционным путям оспаривания, участия и возмещения.
 - **Скомпрометированные управление, записи и решения:** По каждому акту, системе, записи или решению управления, затронутому проступком ACMD, постановление должно указывать, исправляется ли оно, принимается заново, отменяется или остается под надзором, и почему.
-  - Сохранение конституционного изменения решается по [Глава Двадцать один](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) и [Глава Двадцать два](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity).
+  - Сохранение конституционного изменения решается по [Глава Двадцать](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) и [Глава Двадцать один](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity).
   - Такое структурное исправление также является условием восстановления по **Блокировке антиконституционного доверия** ([Глава Двенадцать §4.5.5 Антиконституционная блокировка доверия](core_12.000_violation_consequences.md#455-anti-constitutional-trust-lock)).
 - **Обязанность объединить последствия:** Включите все применимые последствия — лишение свободы, эффекты статуса, санкции, роспуск учреждения, отмену незаконного конституционного изменения, структурные исправления и причитающееся пострадавшим — в один проверяемый пакет. Не рассеивайте их по отдельным Реестрам статуса, которые нельзя проверить вместе.
-- **Граница:** Раздел не переносит в главу четырнадцатую работу форумов, роспуск учреждений, проектирование органов возмещения или шаблоны реализации. Они остаются в [Глава Шестнадцатая](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) и включенных текстах о форумах, системах, учреждениях и совместных структурах с учетом Минимального уровня прав главы четвертой.
+- **Граница:** Раздел не переносит в главу четырнадцатую работу форумов, роспуск учреждений, проектирование органов возмещения или шаблоны реализации. Они остаются в [Глава Пятнадцатая](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) и включенных текстах о форумах, системах, учреждениях и совместных структурах с учетом Минимального уровня прав главы четвертой.

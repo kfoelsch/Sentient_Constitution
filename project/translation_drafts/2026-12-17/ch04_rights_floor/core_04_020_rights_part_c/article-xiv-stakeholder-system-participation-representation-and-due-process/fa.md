@@ -1,6 +1,6 @@
 <!-- locale: fa -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: d2b1ade9f6042e16fe46f76c165f4e682f6c37174bf75702b603c39d8f08ae3f -->
+<!-- canonical-section-sha256: 8df27c644a0ba4fd6f66ce9220c4a87fceb28dbdd5f97cff461da51846a2732e -->
 <!-- source-title: Article XIV: Stakeholder System Participation, Representation, and Due Process -->
 <!-- source-anchor: #article-xiv-stakeholder-system-participation-representation-and-due-process -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -58,4 +58,4 @@
 - **پاسخ‌گویی:** نهادهای حکمرانی بابت مشارکت صوری، نبود نمایندگی یا نقص دادرسی که عاملیت معنادار را از بین ببرد پاسخگو هستند.
 - **به‌موقع بودن:** از طریق جبران به‌موقع هنگام اعتراض به حقوق مشارکت، نمایندگی یا دادرسی.
 
-**حفظ رأی بنیادین:** لایه حوزه در این ماده جایگزین قواعد وزن برابر در لایه تفویض اختیار نیست. ماده X-B · [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+**حفظ رأی بنیادین:** لایه حوزه در این ماده جایگزین قواعد وزن برابر در لایه تفویض اختیار نیست. ماده X-B · [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)

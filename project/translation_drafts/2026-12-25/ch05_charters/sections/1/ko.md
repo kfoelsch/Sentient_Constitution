@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 609939527533807076d12c451dd3a6bd4e096dc3b72db3d46c891e6650bc75b0 -->
+<!-- canonical-section-sha256: c564312d878ccccf1f060a064feaef06b2747dbfc474be0f7dfd0eee23642ae2 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
 - 제3장이 정의하는 시스템 헌장, 기관 헌장, 헌장 역할 지도, 설립 당사자, 운영 당사자라는 용어를 적용하며 다시 정의하지 않는다 ([3.000](core_03.000_definitions_home.md#chapter-three-foundational-definitions)).
 - 제6장 §6은 여기서 설명하는 헌장 역할 지도를 요구한다 (*공표된 배치, 공석 및 대체*).
 - [8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)는 범위와 경계 판단을 위해 시스템 헌장을 읽고 [9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation)는 기관의 설립 확인 진술을 검증한다.
-- Subcore 10-B §7은 역할 지도를 자격 기록에 적용하고 제22장 §3.3은 기관 헌장 분쟁을 다룬다.
+- Subcore 10-B §7은 역할 지도를 자격 기록에 적용하고 제21장 §3.3은 기관 헌장 분쟁을 다룬다.
 - **CI-6.205 §7** (*기관 설계, 권력 분리 및 권한 보관*)에는 전체 항목 양식, 검토 목록, 설립 절차가 있다. 더 엄격할 수 있으나 이 장을 축소할 수 없다.
 
 세 장은 하나의 연쇄로 작동한다:
@@ -42,4 +42,4 @@
 - 보유자가 확인을 통과하지 못한 경우 (**§8**);
 - 개정, 검토 및 범위 불일치 (**§9**).
 
-직위와 직무 분리는 제6장에, 정의는 제3장에, 기관 헌장 분쟁은 제22장 §3.3에 맡긴다.
+직위와 직무 분리는 제6장에, 정의는 제3장에, 기관 헌장 분쟁은 제21장 §3.3에 맡긴다.

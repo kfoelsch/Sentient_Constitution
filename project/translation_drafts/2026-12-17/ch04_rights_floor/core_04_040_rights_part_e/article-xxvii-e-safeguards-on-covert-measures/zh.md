@@ -33,7 +33,7 @@
 
 - **独立授权：** 侵入性秘密措施及保密调查步骤须事先通过合法独立程序获得授权。若延误将使目的落空，且须立即行动以防止迫近的实质性伤害，则可例外。事后审查须在及时审查期限内开始，证据须保存，未及时重新授权时措施自动失效。紧急行动及每次重新授权均须按 XXVI-D 记入行为记录。
 
-- **禁止规避：** 任何机构不得为规避直接收集或推导信息时适用的宪法限制，而通过外国伙伴、中间人、私人主体或平行国内机构获取、索取、购买、接收、洗白或使用信息。 [及时审查](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) · [证据保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)
+- **禁止规避：** 任何机构不得为规避直接收集或推导信息时适用的宪法限制，而通过外国伙伴、中间人、私人主体或平行国内机构获取、索取、购买、接收、洗白或使用信息。 [及时审查](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review) · [证据保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)
 
 - **内部状态：** 安全和情报职能仅可在与直接访问相同或更严格的宪法限制下推断、重建、模拟或表述受保护的内部状态。行为、预测或分析模型也不得通过间接推断绕过保护。
 

@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 80f882366e7af8e54a02dc214412e200f01d8361a2a23592b048faf02b530c82 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: a9141b548310f3d3a1717c259f5b89dfd87f1df34169f0b35e520f1e18589fdf -->
 <!-- source-title: 4.7 Forum Boundary -->
 <!-- source-anchor: #47-forum-boundary -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -14,14 +14,14 @@
 
 本節が扱う問いは、フォーラムの作業が地位記録にどう届くかである。他の段階はここに示す所管に属し、順序は次のとおり。
 
-1. 紛争が提出され、フォーラムは地位記録ではない**フォーラム事件記録**を保持する。所管は[Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)。[§4.7.1 フォーラム事件記録](#471-forum-case-record)も参照。
+1. 紛争が提出され、フォーラムは地位記録ではない**フォーラム事件記録**を保持する。所管は[Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)。[§4.7.1 フォーラム事件記録](#471-forum-case-record)も参照。
 2. フォーラムは[Subcores 3-A to 3-C](subcore_03.010_definition_structure.md)に基づき事実を検証する。
 3. 検証済み認定は検証済み入力の関門を通る。所管：[§4.5 検証済み入力の関門](#45-verified-input-gate)。
 4. フォーラムであり得る指定開設権限者は、記録を開設、更新、訂正し、または異議により誤った記録を取り置く。記録内容の所管は[§6.1 記録の最低内容](#61-minimum-record-contents)、権限者の所管は[§7 記録保管と開設権限](#7-record-custody-and-opening-authority)。
 5. 地位記録は検証済み事実のみを保持し、問い2が後に測定する。所管：[§4.6 段階の境界](#46-stage-boundary)と[Subcore 10-D §3 Question 2 — How Good or Bad Was It?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it)。
 6. 地位効果があれば、地位効果を所管する[Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)に従って生じる。
 
-[Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)に基づくフォーラム群は具体的紛争が地位処理を進む過程を**監督**する。[Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)と[Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)（*適時解決と遅延防止の下限*）に基づき次を提供する。
+[Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)に基づくフォーラム群は具体的紛争が地位処理を進む過程を**監督**する。[Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)と[Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)（*適時解決と遅延防止の下限*）に基づき次を提供する。
 
 - **異議と審査：**
   - 利用可能な異議申立て。

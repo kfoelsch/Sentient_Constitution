@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 80f882366e7af8e54a02dc214412e200f01d8361a2a23592b048faf02b530c82 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: a9141b548310f3d3a1717c259f5b89dfd87f1df34169f0b35e520f1e18589fdf -->
 <!-- source-title: 4.7 Forum Boundary -->
 <!-- source-anchor: #47-forum-boundary -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -14,14 +14,14 @@
 
 এই বিভাগ একটি প্রশ্নের মূল উৎস, ফোরামের কাজ কীভাবে অবস্থান নথিতে পৌঁছায়। অন্য ধাপগুলোর মূল উৎস এখানে নামযুক্ত এবং শৃঙ্খল এই ক্রমে চলে
 
-1. বিরোধ দায়ের হয় এবং ফোরাম **ফোরাম মামলার নথি** রাখে, যা অবস্থান নথি নয়। মূল উৎস [ষোড়শ অধ্যায় §5 ফোরাম মামলা: গ্রহণ, আসন, নথি ও চ্যালেঞ্জ](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests); [§4.7.1 ফোরাম মামলার নথি](#471-forum-case-record)-ও দেখুন।
+1. বিরোধ দায়ের হয় এবং ফোরাম **ফোরাম মামলার নথি** রাখে, যা অবস্থান নথি নয়। মূল উৎস [পঞ্চদশ অধ্যায় §5 ফোরাম মামলা: গ্রহণ, আসন, নথি ও চ্যালেঞ্জ](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests); [§4.7.1 ফোরাম মামলার নথি](#471-forum-case-record)-ও দেখুন।
 2. ফোরাম [উপমূল 3-A থেকে 3-C](subcore_03.010_definition_structure.md) অনুযায়ী তথ্য যাচাই করে।
 3. যাচাইকৃত সিদ্ধান্ত যাচাইকৃত উপকরণের প্রবেশদ্বার পেরোয়। মূল উৎস [§4.5 যাচাইকৃত উপকরণের প্রবেশদ্বার](#45-verified-input-gate)।
 4. নামযুক্ত নথি খোলার কর্তৃপক্ষ, যা ফোরামও হতে পারে, অবস্থান নথি খোলে, হালনাগাদ বা সংশোধন করে অথবা চ্যালেঞ্জে ভুল নথি সরায়। নথির বিষয়বস্তুর মূল উৎস [§6.1 নথির ন্যূনতম বিষয়বস্তু](#61-minimum-record-contents) এবং কে কাজ করতে পারেন তার উৎস [§7 নথির হেফাজত ও খোলার কর্তৃত্ব](#7-record-custody-and-opening-authority)।
 5. অবস্থান নথি কেবল যাচাইকৃত তথ্য রাখে এবং পরে প্রশ্ন 2 তা মাপে। মূল উৎস [§4.6 পর্যায়ের সীমানা](#46-stage-boundary) ও [উপমূল 10-D §3 প্রশ্ন 2 — কতটা ভালো বা মন্দ ছিল?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it)।
 6. অবস্থান প্রভাব থাকলে তা [উপমূল 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) অনুযায়ী ঘটে, যার মূল বিষয় অবস্থান প্রভাব।
 
-[ষোড়শ অধ্যায়](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) অনুযায়ী ফোরামের ধরনগুলো নির্দিষ্ট বিরোধ অবস্থান প্রক্রিয়ায় কীভাবে চলে তা **তদারক করে**। [সপ্তদশ অধ্যায় §5 সময়মতো নিষ্পত্তি, গুরুত্বের স্তর ও বিলম্বরোধী শৃঙ্খলা](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) ও [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*সময়মতো নিষ্পত্তি ও বিলম্বরোধী ন্যূনতম সুরক্ষা*) অনুযায়ী ফোরাম দেয়
+[পঞ্চদশ অধ্যায়](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) অনুযায়ী ফোরামের ধরনগুলো নির্দিষ্ট বিরোধ অবস্থান প্রক্রিয়ায় কীভাবে চলে তা **তদারক করে**। [ষোড়শ অধ্যায় §5 সময়মতো নিষ্পত্তি, গুরুত্বের স্তর ও বিলম্বরোধী শৃঙ্খলা](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) ও [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*সময়মতো নিষ্পত্তি ও বিলম্বরোধী ন্যূনতম সুরক্ষা*) অনুযায়ী ফোরাম দেয়
 
 - **চ্যালেঞ্জ ও পর্যালোচনা:**
   - সহজলভ্য চ্যালেঞ্জ;

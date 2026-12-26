@@ -1,6 +1,6 @@
 <!-- locale: ar -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: ea8ece1767e340f73e1c0ef118f255fb8cc84da05336960cc1ea026f4a78c029 -->
+<!-- canonical-section-sha256: d2d112f1113a779d20c101ccbc272e575128ea79484f08f313d16e4df71adedc -->
 <!-- source-title: 7.1 Remedy and Correction (Anti-Constitutional) -->
 <!-- source-anchor: #71-remedy-and-correction-anti-constitutional -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@
   - [§7.2](#72-prevention--anti-constitutional-locks) (*الوقاية — الأقفال المضادة للدستور*)؛
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*التعبير العلني الطوعي عن المساءلة المضاد للدستور*)؛
   - [المتن الفرعي 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) لدمج أثر المكانة وأقفالها؛
-  - [الفصل السادس عشر](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) لتوجيه المنتدى واعتماده.
+  - [الفصل الخامس عشر](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) لتوجيه المنتدى واعتماده.
 - يُقرأ مع:
   - [الفصل الثاني عشر §3.1](core_12.000_violation_consequences.md#31-remedy-and-correction) (12.000 §3.1) (*الإنصاف والتصحيح*)؛
   - [المادة XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*هدف العدالة ونطاقها*)؛
@@ -41,7 +41,7 @@
 
 - **الواقعة الموحدة كاملة:** يغطي سجل الإنصاف الواقعة **الموحدة** كلها ([§5.1 الواقعة الموحدة](#51-unified-incident))، بما في ذلك الضرر بمسارات الطعن والمشاركة والإنصاف الدستورية.
 - **الحوكمة والسجلات والقرارات الملوثة:** لكل عمل حوكمة أو نظام أو سجل أو قرار لوثه سلوك ACMD، يجب أن يبين القرار التصرف فيه ما إذا كان يُصحح أو يُعاد أو يُبطل أو يبقى تحت الإشراف ولماذا.
-  - تُحسم صلاحية التغيير الدستوري نفسه بموجب [الفصل الحادي والعشرون](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) و[الفصل الثاني والعشرون](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity)، وليس هنا.
+  - تُحسم صلاحية التغيير الدستوري نفسه بموجب [الفصل العشرون](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) و[الفصل الحادي والعشرون](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity)، وليس هنا.
   - التصحيح البنيوي من هذا النوع شرط استعادة أيضاً بموجب **قفل الثقة المضاد للدستور** ([الفصل الثاني عشر §4.5.5 قفل الثقة المضاد للدستور](core_12.000_violation_consequences.md#455-anti-constitutional-trust-lock)).
 - **واجب دمج العواقب:** ضع كل عاقبة منطبقة، أي السجن وآثار المكانة والجزاءات وحل المؤسسة وإبطال تغيير دستوري غير قانوني والإصلاحات البنيوية وما يستحقه المتضررون، في حزمة واحدة قابلة للمراجعة. لا تفرقها في سجلات مكانة منفصلة لا يمكن فحصها معاً.
-- **الحدود:** لا تنقل هذه المادة عمليات المنتدى أو حل المؤسسات أو تصميم هيئات الإنصاف أو قوالب التنفيذ إلى الفصل الرابع عشر. تبقى في [الفصل السادس عشر](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) والنصوص المدمجة للمنتديات والنظم والمؤسسات والبنية المشتركة، مع خضوعها لحد الحقوق في الفصل الرابع.
+- **الحدود:** لا تنقل هذه المادة عمليات المنتدى أو حل المؤسسات أو تصميم هيئات الإنصاف أو قوالب التنفيذ إلى الفصل الرابع عشر. تبقى في [الفصل الخامس عشر](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) والنصوص المدمجة للمنتديات والنظم والمؤسسات والبنية المشتركة، مع خضوعها لحد الحقوق في الفصل الرابع.

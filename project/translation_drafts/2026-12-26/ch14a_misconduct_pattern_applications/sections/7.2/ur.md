@@ -1,6 +1,6 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 952c3f71fdd22e38754bf2080912d1ee08d558738884fef1c73b6c5d005fa190 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 742706d910cf45821fa771932f88c7e5b1491b7fd5bcdb0c8193476a1c69b556 -->
 <!-- source-title: 7.2 Infrastructure Denial, Destruction, or Dependency Cutoff Conduct -->
 <!-- source-anchor: #72-infrastructure-denial-destruction-or-dependency-cutoff-conduct -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -24,7 +24,7 @@
       - [آرٹیکل XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*بھروسے اور اعتماد کی بنیادی حد*),
       - [آرٹیکل XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*آڈٹ، شفافیت اور آزاد تصدیق*), اور اختیار کردہ
     - **امانت داری:**
-      - **[CS-20.305 — اہم نظام کی امانت داری](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)**, **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*نظام کا دور حیات*), اور **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*نظام کی درجہ بندی کا طریقہ*) اور [ذیلی بنیادی حصہ 8-A — نظام کی درجہ بندی](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** جہاں مادی طور پر متعلق ہوں وہاں بنیادی ڈھانچے، انحصار، بھروسے اور درجہ بندی کے کنٹرول.
+      - **[CS-19.305 — اہم نظام کی امانت داری](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)**, **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*نظام کا دور حیات*), اور **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*نظام کی درجہ بندی کا طریقہ*) اور [ذیلی بنیادی حصہ 8-A — نظام کی درجہ بندی](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** جہاں مادی طور پر متعلق ہوں وہاں بنیادی ڈھانچے، انحصار، بھروسے اور درجہ بندی کے کنٹرول.
 - **متعلقہ نمونے اور سمت بندی:**
   - متعلقہ نمونے: [§7.1](#71-concentration-based-subversion-criteria-interaction) جہاں بنیادی ڈھانچے کا کنٹرول قبضے یا انحصار کے غلط استعمال کا سبب بنے; [§5.2](#52-unlawful-or-unconstitutional-command-conduct) جہاں طرز عمل کا حکم دیا، خودکار بنایا یا تکنیکی طور پر نافذ کیا جائے; [§6.2](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) جہاں بنیادی ڈھانچے کے طرز عمل کی جواب دہی دبائی جائے.
   - موضوع کی سمت بندی (ساتھ پڑھنا لازم): [باب دوازدہم §4.5 خصوصی تالے](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*بنیادی ڈھانچے سے انکار یا انحصار ختم کرنے کے لیے سوال 3 کے محدود راستے کے تالے کی سمت بندی — صرف عمومی تالے*).
@@ -227,6 +227,6 @@
 یہ ذیلی حصہ درج ذیل **نہیں کرتا**:
 - عوامی خدمات کی ملکیت کا عمومی قاعدہ نہیں بناتا؛
 - ہر اخراج یا حفاظتی کنٹرول کو ممنوع نہیں کرتا؛ یا
-- بنیادی ڈھانچے کے کام باب چہارم، باب شانزدہم، اختیار کردہ نظامی ضابطوں یا نفاذ کے قانون سے منتقل نہیں کرتا۔
+- بنیادی ڈھانچے کے کام باب چہارم، باب پانزدہم، اختیار کردہ نظامی ضابطوں یا نفاذ کے قانون سے منتقل نہیں کرتا۔
 
 یہ مذکورہ نمونے کے جائزے کو اس فائل کے موجودہ ACMD معیارات اور منصفانہ عمل کی ضمانتوں کی طرف بھیجتا ہے۔

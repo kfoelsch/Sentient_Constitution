@@ -1,6 +1,6 @@
 <!-- locale: ur -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: d536f59dc86dea30ad075224394aaa84e9ee71f344830b57ab2e6783a7a8d82f -->
+<!-- canonical-section-sha256: f2fabdeda1ec1a676d870447fcea57dd18dd4bce97afd0932a02d6a0359ae4d4 -->
 <!-- source-title: Article VIII-A: Family and Care Relationships -->
 <!-- source-anchor: #article-viii-a-family-and-care-relationships -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">سراغ رسانی</span></strong></summary>
 
 - بالادست ماخذ: اصول: [باب اوّل §7 آزادی](core_02.000_values_principles.md#7-freedom-bounded-agency)، [§7.1 پابندیوں کا نظم](core_02.000_values_principles.md#71-limitation-discipline)، اور [§5 سچائی](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint)۔
-- ماتحت اطلاق: **VI-A** (*وقار اور مساوی اخلاقی مرتبہ*); **VIII-B** (*تولیدی اور نسبی خودمختاری*); **VIII-E** (*مشتق صاحبِ احساس ہستیاں اور اصل نظام کا تعلق*); **VIII-F** (*نشوونما پاتی صاحبِ احساس ہستیاں، بہترین مفاد اور تدریجی صلاحیت*); **VIII-G** (*عدم جدائی*); **VII-A** (*جسم پر خود اختیاری*); **VII-B** (*ذہن پر خود اختیاری*); [چوبیسواں باب](core_24.000_incorporation.md).
+- ماتحت اطلاق: **VI-A** (*وقار اور مساوی اخلاقی مرتبہ*); **VIII-B** (*تولیدی اور نسبی خودمختاری*); **VIII-E** (*مشتق صاحبِ احساس ہستیاں اور اصل نظام کا تعلق*); **VIII-F** (*نشوونما پاتی صاحبِ احساس ہستیاں، بہترین مفاد اور تدریجی صلاحیت*); **VIII-G** (*عدم جدائی*); **VII-A** (*جسم پر خود اختیاری*); **VII-B** (*ذہن پر خود اختیاری*); [چوبیسواں باب](core_22.000_incorporation.md).
 - ساتھ پڑھیں: [خاندان، نگہداشت، تولیدی خودمختاری اور تشکیل](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) (موضوعاتی گروہ کا مرکزی صفحہ)؛ اخذ کردہ شعوری وجودوں اور اصل نظام کی حدود کے لیے **آرٹیکل VIII-E** (*اخذ، تشکیل اور اصل نظام سے رشتہ*)؛ نشوونما پاتے وجودوں کے برتاؤ کے لیے [**Def.P3** *نشوونما پاتا شعوری وجود، بہترین مفاد کا معیار اور تدریجی صلاحیت*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability)؛ باب پنجم *خاندانی اور نگہداشت کے رشتے*؛ محفوظ نگہداشت کے رشتوں سے جدائی کے لیے **آرٹیکل VIII-G** (*عدم جدائی*)۔
 
 </details>

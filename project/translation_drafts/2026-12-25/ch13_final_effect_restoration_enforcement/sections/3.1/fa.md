@@ -43,11 +43,11 @@
 
 **استثناها و نمایش عمومی:**
 
-- **استثناهای محدود:** فقط رسیدگی‌های زیر می‌توانند طبق قواعد کناره‌گیری و مهلت‌های [فصل هفدهم §۵ حل‌وفصل به‌موقع، رده‌های اهمیت و انضباط ضدتأخیر](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) سوابق میان مسیرها را صرفاً برای همان رسیدگی ببینند:
-  - [مجمع‌های سلامت](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) جوڑتوڑ یا طرز کے دعوے جانچنے والے؛
+- **استثناهای محدود:** فقط رسیدگی‌های زیر می‌توانند طبق قواعد کناره‌گیری و مهلت‌های [فصل شانزدهم §۵ حل‌وفصل به‌موقع، رده‌های اهمیت و انضباط ضدتأخیر](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) سوابق میان مسیرها را صرفاً برای همان رسیدگی ببینند:
+  - [مجمع‌های سلامت](core_15.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) جوڑتوڑ یا طرز کے دعوے جانچنے والے؛
   - بازبینی تعیین [فصل چهاردهم](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)؛
   - بررسی کنترل واقعی طبق [§۵.۴ منع گریز و اختیار بررسی ماهیت](#54-anti-evasion-and-look-through-authority)؛ و
-  - رسیدگی‌های دستور حفاظتی، قفل جدایی یا کنترل اجباری طبق [زیربخش 19-C خشونت خانگی و کنترل اجباری](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control).
+  - رسیدگی‌های دستور حفاظتی، قفل جدایی یا کنترل اجباری طبق [زیربخش 18-C خشونت خانگی و کنترل اجباری](subcore_18.030_domestic_violence_and_coercive_control.md#subcore-18-c-domestic-violence-and-coercive-control).
 
-  مکان بازمانده، جزئیات تماس و جزئیات رسیدگی حفاظتی طبق [زیربخش 19-D تدابیر حفاظتی برای در معرض خشونت و بازماندگان](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors) مهروموم می‌ماند. ارجاعات متقابل میان سوابق جایگاه مرتبط طبق [زیربخش 10-B §6.2 ارجاعات متقابل سوابق جایگاه مرتبط](subcore_10.020_standing_assessment.md#62-related-standing-record-cross-references) باقی می‌مانند؛ اینها پیوند سابقه‌اند، نه ترکیب.
+  مکان بازمانده، جزئیات تماس و جزئیات رسیدگی حفاظتی طبق [زیربخش 18-D تدابیر حفاظتی برای در معرض خشونت و بازماندگان](subcore_18.040_violence_risk_and_survivor_safeguards.md#subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors) مهروموم می‌ماند. ارجاعات متقابل میان سوابق جایگاه مرتبط طبق [زیربخش 10-B §6.2 ارجاعات متقابل سوابق جایگاه مرتبط](subcore_10.020_standing_assessment.md#62-related-standing-record-cross-references) باقی می‌مانند؛ اینها پیوند سابقه‌اند، نه ترکیب.
 - **نمایش عمومی LEQU:** خانه‌های محور نقض و محور مشارکت به‌عنوان ویژگی کلی فرد منتشر نمی‌شوند. در سابقه جایگاه، رسیدگی مجمع، افشا به دروازه‌بان مسیر مشروط در صورت مجاز بودن آن خانه به‌عنوان ورودی، و برای نقض خانه 5 یا بالاتر در اطلاع عمومی همان رویداد طبق [§3.3 اطلاع عمومی یافته‌های نقض](#33-public-notice-of-violation-findings) ظاهر می‌شوند.

@@ -5,7 +5,7 @@ Draf terjemahan berbantuan AI, belum ditinjau. Sumber bahasa Inggris: `definitio
 <details>
 <summary><strong>Jejak rujukan</strong></summary>
 
-- Pemilik: [Bab Enam Belas §5.7 Penyimpanan Catatan Perkara Forum](../core_16.000_forum.md#57-keeping-forum-case-records) (16.000 §5.7); baca bersama [Subcore 17-D §5 Perpustakaan Konstitusi dan Arsip Konstitusi](../subcore_17.040_forum_record_retention_custody.md#5-constitutional-library-and-constitutional-archive).
+- Pemilik: [Bab Lima belas §5.7 Penyimpanan Catatan Perkara Forum](../core_15.000_forum.md#57-keeping-forum-case-records) (15.000 §5.7); baca bersama [Subcore 15-D §5 Perpustakaan Konstitusi dan Arsip Konstitusi](../subcore_16.040_forum_record_retention_custody.md#5-constitutional-library-and-constitutional-archive).
 - Baca bersama:
   - [Arsip Konstitusi](../forums_and_routing.md#defa21-constitutional-archive)
   - [Catatan Esensial](../forums_and_routing.md#defa24-essential-record)
@@ -20,7 +20,7 @@ Draf terjemahan berbantuan AI, belum ditinjau. Sumber bahasa Inggris: `definitio
 
 - **Makna**
   - **Termasuk dalam cakupan**
-    - **Mencakup:** Kumpulan terbitan berupa entri [Catatan Perkara Forum](../forums_and_routing.md#defa25-forum-case-record), putusan, catatan beralasan, dan standar bersama yang termasuk kelas akses publik menurut [Subcore 17-D §3 Kelas Akses](../subcore_17.040_forum_record_retention_custody.md#3-access-classes). Perpustakaan juga menyimpan penanda status untuk setiap butir dalam [Arsip Konstitusi](../forums_and_routing.md#defa21-constitutional-archive). Pengelolanya harus independen dari keluarga forum yang membuat entri. Perpustakaan menyimpan salinan cadangan fisik dari entri publik yang tidak rutin.
+    - **Mencakup:** Kumpulan terbitan berupa entri [Catatan Perkara Forum](../forums_and_routing.md#defa25-forum-case-record), putusan, catatan beralasan, dan standar bersama yang termasuk kelas akses publik menurut [Subcore 15-D §3 Kelas Akses](../subcore_16.040_forum_record_retention_custody.md#3-access-classes). Perpustakaan juga menyimpan penanda status untuk setiap butir dalam [Arsip Konstitusi](../forums_and_routing.md#defa21-constitutional-archive). Pengelolanya harus independen dari keluarga forum yang membuat entri. Perpustakaan menyimpan salinan cadangan fisik dari entri publik yang tidak rutin.
     - **Aturan:** Terbitkan Catatan Perkara Forum, putusan, dan bahan bersama dalam kelas akses publik Perpustakaan Konstitusi.
     - **Bukan pembelaan:** Bahan yang disegel tidak menjadi publik hanya karena termasuk dalam suatu perkara.
   - **Di luar cakupan:** [Arsip Konstitusi](../forums_and_routing.md#defa21-constitutional-archive); bahan yang ditahan berdasarkan pembatasan yang sah; penyimpanan [Catatan Kedudukan](../standing.md#defa312-standing-record) menurut [Subcore 10-B §7 Penyimpanan Catatan dan Kewenangan Membuka](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority); serta sistem kerja internal forum.

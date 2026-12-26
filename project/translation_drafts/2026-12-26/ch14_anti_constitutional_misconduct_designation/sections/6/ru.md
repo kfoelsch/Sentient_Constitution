@@ -1,6 +1,6 @@
 <!-- locale: ru -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 7af76ce428e6942775609ea5b79aa7de58378d290c5327b787f17dc8b62ff9c2 -->
+<!-- canonical-section-sha256: 58e05ff00735aeba055b8687eac2186ddcce9b786646a131d5e8691e9bc0e79a -->
 <!-- source-title: 6. Violation Axis Slot 7–9 Anti-Constitutional Designation -->
 <!-- source-anchor: #6-violation-axis-slot-79-anti-constitutional-designation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,7 +28,7 @@
   - [§7.1](#71-remedy-and-correction-anti-constitutional) (*Возмещение и исправление (антиконституционные)*),
   - [§7.2](#72-prevention--anti-constitutional-locks) (*Предотвращение — антиконституционные блокировки*), и
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*Добровольное публичное выражение подотчетности (антиконституционное)*).
-- Последующие форумы: [Глава Шестнадцатая](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) [§4](core_16.000_forum.md#4-default-venue-and-primary-stakes) назначает форум целостности ведущим по умолчанию, когда окончательная квалификация по Глава Четырнадцать является главным предметом. [Глава Семнадцать §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) охватывает сертификацию форума и независимую проверку окончательной ACMD.
+- Последующие форумы: [Глава Пятнадцатая](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) [§4](core_15.000_forum.md#4-default-venue-and-primary-stakes) назначает форум целостности ведущим по умолчанию, когда окончательная квалификация по Глава Четырнадцать является главным предметом. [Глава Шестнадцать §4](core_15.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (16.000 §4) охватывает сертификацию форума и независимую проверку окончательной ACMD.
 - Читать вместе с: [Подъядерный раздел 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) — ее единая пропорциональная шкала LEQU задает фиксированную позицию воздействия, а раздел дает лишь квалификацию; [§3.2](#32-exclusive-authority-to-issue-a-final-acmd) (*Исключительное полномочие выносить окончательную ACMD*).
 </details>
 

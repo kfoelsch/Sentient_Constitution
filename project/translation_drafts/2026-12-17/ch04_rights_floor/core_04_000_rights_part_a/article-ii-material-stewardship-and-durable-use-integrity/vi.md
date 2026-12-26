@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: 65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc -->
-<!-- canonical-section-sha256: b1f49c0d9a9e37c3e514dc8416b1dd5258aa95123033cbf55a744bf812f6842b -->
+<!-- canonical-section-sha256: a8205c6b03a7de8b98010bf0e8d60f90a0080035c549db75f36f3ed9b1f5947e -->
 <!-- source-title: Article II: Material Stewardship and Durable-Use Integrity -->
 <!-- source-anchor: #article-ii-material-stewardship-and-durable-use-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,4 +34,4 @@ Việc theo đuổi chính đáng đi qua [Bộ Tứ Hiến định](core_00.000
 
 **Chứng nhận:** khi hành vi của hệ thống hoặc tổ chức kích hoạt điều này, chứng nhận phù hợp đánh giá theo [Tiểu lõi 8-B §6.7 Đánh giá Quản lý Vật chất và Sử dụng Lâu bền](subcore_08.020_system_alignment_certification_evaluation.md#67-material-stewardship-and-durable-use-evaluation). Chứng nhận áp dụng sàn này và không thu hẹp nó.
 
-**Để văn bản thực thi quyết định:** sản phẩm nào thuộc **Điều II** (*Quản lý Có trách nhiệm Nguồn lực Vật chất và Toàn vẹn Sử dụng Lâu bền*), ai đủ điều kiện sửa và bảo trì, các ngưỡng kích hoạt nghĩa vụ, và sắp xếp ký quỹ, ngừng hoạt động cho sản phẩm ngừng bán được giao cho văn bản thực thi được thông qua theo [Chương Hai mươi bốn](core_24.000_incorporation.md).
+**Để văn bản thực thi quyết định:** sản phẩm nào thuộc **Điều II** (*Quản lý Có trách nhiệm Nguồn lực Vật chất và Toàn vẹn Sử dụng Lâu bền*), ai đủ điều kiện sửa và bảo trì, các ngưỡng kích hoạt nghĩa vụ, và sắp xếp ký quỹ, ngừng hoạt động cho sản phẩm ngừng bán được giao cho văn bản thực thi được thông qua theo [Chương Hai mươi ba](core_22.000_incorporation.md).

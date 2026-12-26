@@ -12,7 +12,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">সূত্র-অনুসরণ</span></strong></summary>
 
-- পূর্বসূত্র: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [অধ্যায় 17 §5.1 — জরুরি ব্যবস্থা ও তা চালিয়ে যাওয়ার যুক্তি](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [ডিফল্ট অন্তর্বর্তী অবস্থান](core_02.020_interaction_interpretation.md#default-interim-posture).
+- পূর্বসূত্র: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [অধ্যায় 16 §5.1 — জরুরি ব্যবস্থা ও তা চালিয়ে যাওয়ার যুক্তি](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [ডিফল্ট অন্তর্বর্তী অবস্থান](core_02.020_interaction_interpretation.md#default-interim-posture).
 - পরবর্তী: নির্দিষ্ট বাস্তবায়ন-পাঠে ঘটনা, নিয়ন্ত্রণ, প্রকাশ, অব্যাহত রাখা ও ঘটনা-পরবর্তী পর্যালোচনা প্রক্রিয়া।
 - সঙ্গে পড়ুন:
   - [সময়ানুবর্তিতা](definitions/apex_timeliness_leg.md#timeliness-constitutional);

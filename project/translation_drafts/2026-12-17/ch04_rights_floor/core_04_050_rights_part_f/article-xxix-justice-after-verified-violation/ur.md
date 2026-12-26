@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">ساتھ پڑھیں</span></strong></summary>
 
 - [**Article XXX** (*Timely Retrospective Review and Restorative Alignment*)](core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment)
-- [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXIX-B
+- [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXIX-B
 - [**Article XXVIII** (*Standing and Participation Status*)](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)
 - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) · XVII-B
 
@@ -38,7 +38,7 @@
 
 <br>
 
-*سادہ الفاظ میں دفعہ XXIX انصاف کے حقوق کی بنیادی حد ہے۔ خلاف ورزی کی تصدیق کے بعد منصفانہ عمل خلاف ورزی کا ازالہ، اصلاح اور روک تھام کرتا ہے، نقصان روکتا اور درست کرتا ہے اور اہمیت کے مطابق تکرار کم کرتا ہے۔ سنگین پابندی کے لیے ثابت شدہ حفاظتی ضرورت، مدت اور واپسی کا راستہ چاہیے۔ انصاف کے اقدام کے طور پر قتل کبھی جائز نہیں۔ تنازعات، اگلی سطح پر بھیجنا، جائزہ اور بروقت حل دفعہ XXX میں اور ہنگامی اقدامات باب سترہ §5.1 میں ہیں۔*
+*سادہ الفاظ میں دفعہ XXIX انصاف کے حقوق کی بنیادی حد ہے۔ خلاف ورزی کی تصدیق کے بعد منصفانہ عمل خلاف ورزی کا ازالہ، اصلاح اور روک تھام کرتا ہے، نقصان روکتا اور درست کرتا ہے اور اہمیت کے مطابق تکرار کم کرتا ہے۔ سنگین پابندی کے لیے ثابت شدہ حفاظتی ضرورت، مدت اور واپسی کا راستہ چاہیے۔ انصاف کے اقدام کے طور پر قتل کبھی جائز نہیں۔ تنازعات، اگلی سطح پر بھیجنا، جائزہ اور بروقت حل دفعہ XXX میں اور ہنگامی اقدامات باب سولہ §5.1 میں ہیں۔*
 
 یہ دفعہ خلاف ورزی کی تصدیق کے بعد لاگو انصاف کی کم از کم حدود مقرر کرتی ہے۔
 

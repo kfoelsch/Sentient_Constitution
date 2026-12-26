@@ -1,6 +1,6 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 4dca3afd761050ffea2421bb227af2218bbed74b453cc5b02317905d4ed42a2c -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: e650765b6644f59f8416e23b1fe2fc8b8ae0cccae3068ff0035bb085e808ec99 -->
 <!-- source-title: 4.2.5 Operational Response -->
 <!-- source-anchor: #425-operational-response -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -9,7 +9,7 @@
 
 ##### عملی جواب
 
-**عملی جواب** بدستور **باب شانزدہم** اور منظور شدہ نفاذ کے تحت ہے۔ اس میں شامل ہیں۔
+**عملی جواب** بدستور **باب پانزدہم** اور منظور شدہ نفاذ کے تحت ہے۔ اس میں شامل ہیں۔
 
 - **رہنمائی اور ترجیحی جانچ:**
   - بنیادی معاملے کے مطابق رہنمائی؛

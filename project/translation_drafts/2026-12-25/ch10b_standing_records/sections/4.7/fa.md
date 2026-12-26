@@ -1,6 +1,6 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 80f882366e7af8e54a02dc214412e200f01d8361a2a23592b048faf02b530c82 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: a9141b548310f3d3a1717c259f5b89dfd87f1df34169f0b35e520f1e18589fdf -->
 <!-- source-title: 4.7 Forum Boundary -->
 <!-- source-anchor: #47-forum-boundary -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -14,14 +14,14 @@
 
 این بخش یک پرسش را در اختیار دارد، اینکه کار مجمع چگونه به سابقهٔ جایگاه می‌رسد. گام‌های دیگر متعلق به صاحبان نام‌برده‌اند و زنجیره به این ترتیب پیش می‌رود:
 
-1. اختلافی ثبت می‌شود و مجمع **سابقهٔ پروندهٔ مجمع** را نگه می‌دارد که سابقهٔ جایگاه نیست. مرجع آن [فصل شانزدهم §5 پرونده‌های مجمع: پذیرش، جایگاه‌ها، سوابق و اعتراض‌ها](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) است، نیز [§4.7.1 سابقهٔ پروندهٔ مجمع](#471-forum-case-record) را ببینید.
+1. اختلافی ثبت می‌شود و مجمع **سابقهٔ پروندهٔ مجمع** را نگه می‌دارد که سابقهٔ جایگاه نیست. مرجع آن [فصل پانزدهم §5 پرونده‌های مجمع: پذیرش، جایگاه‌ها، سوابق و اعتراض‌ها](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) است، نیز [§4.7.1 سابقهٔ پروندهٔ مجمع](#471-forum-case-record) را ببینید.
 2. مجمع واقعیت‌ها را طبق [زیربخش‌های 3-A تا 3-C](subcore_03.010_definition_structure.md) راستی‌آزمایی می‌کند.
 3. یافته‌های تأییدشده از دروازهٔ ورودی تأییدشده می‌گذرند. مرجع آن [§4.5 دروازهٔ ورودی تأییدشده](#45-verified-input-gate) است.
 4. مرجع نام‌بردهٔ گشایش سابقه که می‌تواند مجمع باشد، سابقه را می‌گشاید، به‌روز یا اصلاح می‌کند یا سابقهٔ نادرست را در اعتراض کنار می‌گذارد. [§6.1 حداقل محتوای سابقه](#61-minimum-record-contents) تعیین می‌کند سابقه چه دارد و [§7 نگهداری سابقه و اختیار گشایش](#7-record-custody-and-opening-authority) چه کسی می‌تواند عمل کند.
 5. سابقه تنها واقعیت‌های تأییدشده را نگه می‌دارد و پرسش ۲ بعداً آن‌ها را می‌سنجد. مراجع [§4.6 مرز مراحل](#46-stage-boundary) و [زیربخش 10-D §3 پرسش ۲ — چقدر خوب یا بد بود؟](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it) هستند.
 6. اثر جایگاه، اگر باشد، طبق [زیربخش 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) که صاحب آثار جایگاه است، در پی می‌آید.
 
-خانواده‌های مجمع طبق [فصل شانزدهم](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) بر گذر اختلاف‌های مشخص از مسیر جایگاه **نظارت** می‌کنند. مجمع‌ها طبق [فصل هفدهم §5 حل به‌هنگام، سطوح اهمیت و انضباط ضدتأخیر](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) و [مادهٔ XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*حل به‌هنگام و کف ضدتأخیر*) موارد زیر را فراهم می‌کنند:
+خانواده‌های مجمع طبق [فصل پانزدهم](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) بر گذر اختلاف‌های مشخص از مسیر جایگاه **نظارت** می‌کنند. مجمع‌ها طبق [فصل شانزدهم §5 حل به‌هنگام، سطوح اهمیت و انضباط ضدتأخیر](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) و [مادهٔ XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*حل به‌هنگام و کف ضدتأخیر*) موارد زیر را فراهم می‌کنند:
 
 - **اعتراض و بازبینی:**
   - اعتراض دسترس‌پذیر؛

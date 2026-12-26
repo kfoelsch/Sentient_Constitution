@@ -1,6 +1,6 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 60c7491a897a97b7bfdc274b8c25e086ab5ccb7522ce3afd34dadf53b21feae5 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: f7393408e3393d210dc9575f56d7a3cfc955af67c53c8843609be3ec356517af -->
 <!-- source-title: 8. Handling a Standing Record -->
 <!-- source-anchor: #8-handling-a-standing-record -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,12 +28,12 @@
   - **Contestação:**
     - [Contestabilidade](definitions/accountability_and_redress.md#defa-s17-contestability) and
     - [Artigo XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*contestação do Registro é registrada e encaminhada antes de qualquer protocolo*);
-    - [Capítulo Dezesseis §5](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (16.000 §5) (*contestações de Registros ao chegarem ao fórum*);
+    - [Capítulo Quinze §5](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (15.000 §5) (*contestações de Registros ao chegarem ao fórum*);
   - **Prazos e cópias:**
-    - [Capítulo Dezessete §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*prazos por nível que a custódia não pode estender*) and
+    - [Capítulo Dezesseis §5](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*prazos por nível que a custódia não pode estender*) and
     - [Artigo XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) (*o que uma cópia dos próprios Registros de um senciente pode omitir*);
     - [Artigo XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Resolução oportuna e piso contra atraso*); and
-    - [Subnúcleo 17-D §4 Classes de retenção e backup físico](subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) (*Registros Essenciais e onde ficam seus backups físicos*).
+    - [Subnúcleo 16-D §4 Classes de retenção e backup físico](subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) (*Registros Essenciais e onde ficam seus backups físicos*).
 - Desenvolvimentos posteriores: [Subnúcleo 10-D §3 A Questão 2 mede apenas Registros inseridos sob §7 e esta seção](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it); [Subnúcleo 10-F Integração do status](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*efeitos da Questão 3 remontam a registro atribuído*).
 
 </details>

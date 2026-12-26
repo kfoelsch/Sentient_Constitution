@@ -12,7 +12,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Tracer</span></strong></summary>
 
-- Amont: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [Chapitre 17 §5.1 — Mesures d’urgence et charge de la prolongation](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [posture intérimaire par défaut](core_02.020_interaction_interpretation.md#default-interim-posture).
+- Amont: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [Chapitre 16 §5.1 — Mesures d’urgence et charge de la prolongation](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [posture intérimaire par défaut](core_02.020_interaction_interpretation.md#default-interim-posture).
 - En aval : processus d'incident, de confinement, de libération, de continuation et d'examen post-événement dans le texte de mise en œuvre désigné.
 - À lire avec:
   - [Opportunité](definitions/apex_timeliness_leg.md#timeliness-constitutional);

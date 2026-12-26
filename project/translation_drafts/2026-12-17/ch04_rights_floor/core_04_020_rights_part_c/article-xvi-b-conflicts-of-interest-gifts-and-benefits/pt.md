@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
-- [§19.1.2](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) · [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries)
+- [§19.1.2](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) · [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [19-E §3](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries)
 </details>
 
 <br>
@@ -31,4 +31,4 @@ Benefícios que compram influência: membros, painelistas, autoridades e pessoal
 - Órgãos publicam regras pós-serviço proporcionais ao interesse material. Papel ou benefício ligado a assunto tratado é vedado até o prazo ou liberação independente publicada.
 - O padrão é cinco anos desde a última participação. Pode ser maior, menor só com baixo interesse e razões publicadas. Após Papel Primário público, nenhum Papel Primário privado pago ou não em instituição C ou superior por cinco anos da saída, mesmo sem tratar de assunto dela. Vale o prazo maior e o segundo não pode ser encurtado. [2 §17.9](core_02.050_governance_incentive_application.md#179-private-primary-roles)
 
-Títulos públicos obrigatórios como remuneração de membros de assembleia segundo 18 §10.2 não são conflito em finanças públicas. Outras posses de dívida pública seguem este subartigo. [18 §10.2](core_18.000_assemblies.md#102-the-bond-part)
+Títulos públicos obrigatórios como remuneração de membros de assembleia segundo 18 §10.2 não são conflito em finanças públicas. Outras posses de dívida pública seguem este subartigo. [18 §10.2](core_16.000_assemblies.md#102-the-bond-part)

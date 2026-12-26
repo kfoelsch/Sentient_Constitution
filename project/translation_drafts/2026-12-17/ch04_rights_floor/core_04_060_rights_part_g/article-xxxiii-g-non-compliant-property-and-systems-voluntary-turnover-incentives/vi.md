@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 8107d879e454c9a6626b47dab274e0c04454026281bb43e46ced0b9c65d0da02 -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
+<!-- canonical-section-sha256: 2f794a79d4997b966e0697655d19b4e5284a7440bad4db5d6b31d108e933c945 -->
 <!-- source-title: Article XXXIII-G: Non-Compliant Property and Systems; Voluntary Turnover Incentives -->
 <!-- source-anchor: #article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -42,7 +42,7 @@ Mọi biện pháp tước đoạt hoặc chương trình khuyến khích trong 
 
 - Nguyên tắc Hạn chế Ít nhất, Có Thời hạn và Có thể Xem xét, với **Tính cần thiết** và **Tính tương xứng** có thể chứng minh;
 - thông báo và nêu lý do cùng lúc với biện pháp, hoặc nếu việc trì hoãn là thực sự cần thiết thì khôi phục thông báo/lý do trong thời hạn khôi phục quyền thách thức (Chương 10 Ba §5); đồng thời có lộ trình phản đối khả thi;
-- bảo đảm chống thực thi **phân biệt đối xử**, **ngụy tạo lý do**, hoặc **chọn lọc** theo Điều VI-C, V-B và Công bằng Thực chất. · [Nguyên tắc Ràng buộc Ít hạn chế nhất, Có thời hạn và Có thể xem xét](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) · [17 §5 Giải quyết Kịp thời](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) · [Công bằng Thực chất](definitions/community_and_fairness.md#defp-s35-substantive-fairness)
+- bảo đảm chống thực thi **phân biệt đối xử**, **ngụy tạo lý do**, hoặc **chọn lọc** theo Điều VI-C, V-B và Công bằng Thực chất. · [Nguyên tắc Ràng buộc Ít hạn chế nhất, Có thời hạn và Có thể xem xét](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) · [17 §5 Giải quyết Kịp thời](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) · [Công bằng Thực chất](definitions/community_and_fairness.md#defp-s35-substantive-fairness)
 
 Việc tước đoạt hoặc hạn chế có tác động chính vượt quá khắc phục, hoàn trả, bảo toàn hoặc bảo vệ về sau sẽ kích hoạt Điều XXIX-B (*Các mức sàn hạn chế*).
 

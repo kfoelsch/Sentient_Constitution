@@ -8,7 +8,7 @@
 <summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
 
 - ऊपरी स्रोत: सिद्धांत: [अध्याय दो §3.1 निष्पक्षता](../../../../../../../core_02.000_values_principles.md#31-fairness) (2.000 §3.1), विशेषकर [अध्याय दो §3.1.2 लाभ और भार](../../../../../../../core_02.000_values_principles.md#312-benefits-and-burdens) (2.000 §3.1.2)।
-- निचला स्रोत: [अध्याय इक्कीस §3 गैर-पश्चगमन न्यूनतम सीमा](../../../../../../../core_21.000_non_regression.md#3-non-regression-floor) (21.000 §3) (*वर्गों के बीच अदला-बदली*)।
+- निचला स्रोत: [अध्याय बीस §3 गैर-पश्चगमन न्यूनतम सीमा](../../../../../../../core_19.000_non_regression.md#3-non-regression-floor) (20.000 §3) (*वर्गों के बीच अदला-बदली*)।
 - इनके साथ पढ़ें:
   - [संरक्षित विशेषताएँ](../../../../definitions/community_and_fairness.md#defp-s33-protected-characteristics),
   - [वास्तविक निष्पक्षता](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness),

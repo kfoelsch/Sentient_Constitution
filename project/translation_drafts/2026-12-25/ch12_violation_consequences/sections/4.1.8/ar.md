@@ -1,5 +1,5 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
 <!-- canonical-section-sha256: d3863b4971a092c5ab5c45b07a1b003235e43bdf29bc989c31fc3f55a800a032 -->
 <!-- source-title: 4.1.8 Continuity of Services -->
 <!-- source-anchor: #418-continuity-of-services -->

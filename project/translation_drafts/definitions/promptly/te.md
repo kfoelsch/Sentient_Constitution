@@ -5,7 +5,7 @@
 <details>
 <summary><strong>జాడ</strong></summary>
 
-- ప్రామాణిక అధికారం: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*సకాల పరిష్కారం, ప్రాముఖ్యత స్థాయిలు, ఆలస్య నిరోధక క్రమశిక్షణ*).
+- ప్రామాణిక అధికారం: [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*సకాల పరిష్కారం, ప్రాముఖ్యత స్థాయిలు, ఆలస్య నిరోధక క్రమశిక్షణ*).
 - క్లస్టర్ భాగం: ఏదీ లేదు.
 - వీటితో చదవండి:
   - [Tier Window](../timing_and_urgency.md#defc-i41-tier-window), మరియు
@@ -27,7 +27,7 @@
     - అమలులో ఉన్న కొలమానం సమీక్ష, స్వీకరణ, నోటీసు, వీటికి బాధ్యత వహించే పాఠ్యం వేరే సమయ పరిమితిని పేర్కొంటుంది; లేదా
     - “చర్య జరిగిన సమయంలో” చర్య రికార్డు కోరే రికార్డు బాధ్యతలు. ఇవి రికార్డుల రూపకల్పన ప్రమాణంగా [Chapter Two §15.4 Document at Action](../core_02.040_stewardship_capacity_principles.md#154-document-at-action)ను అనుసరిస్తాయి, కాలవ్యవధిగా కాదు.
   - **ఆధారపడేది:** ఏదీ లేదు.
-  - స్థాయిలు, సమయ పరిమితులు, ఆలస్య నిరోధక క్రమశిక్షణ [Chapter Seventeen §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)లో పేర్కొనబడ్డాయి. ఈ నమోదు Chapter Threeలోని అర్థాన్ని మాత్రమే చెబుతుంది.
+  - స్థాయిలు, సమయ పరిమితులు, ఆలస్య నిరోధక క్రమశిక్షణ [Chapter Sixteen §5](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)లో పేర్కొనబడ్డాయి. ఈ నమోదు Chapter Threeలోని అర్థాన్ని మాత్రమే చెబుతుంది.
 
 <a id="promptly-a"></a>
 - **కొలత మరియు అంచనా**

@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: adca0d876c2ce84575a9e411b08130553e00aeecc761c97186b3814d6b0edb56 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: e8d2ee7292fc4cea95382a56ec08ee98e9460c166f3513efa126ce7c8ff28d4f -->
 <!-- source-title: 4.5.9 Risk Authority Standing Lock -->
 <!-- source-anchor: #459-risk-authority-standing-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,7 +25,7 @@ Les conditions complètes figurent dans [Sous-noyau 12-A — §3.9 Verrou de sta
 
 **Durée et ce qu’il ne vise jamais :**
 
-- **Durée :** proportionnelle au risque mal géré, fixée par la classe de son porteur (cinq fois un intervalle de certification de [Chapitre Dix-sept §5 Résolution rapide, niveaux de matérialité et discipline anti-retard](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), en ordre inverse des classes, donc un risque de classe A prend cinq intervalles de classe P, le plus long), jusqu’au double pour gravité, portée et longueur, au moins la durée de classe C pour préjudice irréversible, et doublée si le manquement continue après notification.
+- **Durée :** proportionnelle au risque mal géré, fixée par la classe de son porteur (cinq fois un intervalle de certification de [Chapitre Seize §5 Résolution rapide, niveaux de matérialité et discipline anti-retard](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), en ordre inverse des classes, donc un risque de classe A prend cinq intervalles de classe P, le plus long), jusqu’au double pour gravité, portée et longueur, au moins la durée de classe C pour préjudice irréversible, et doublée si le manquement continue après notification.
 - **Assouplissement anticipé :** après la moitié du délai de base, une position fermée peut rouvrir par étapes sur constatation indépendante, jamais si le manquement a continué après notification.
 - **Comment il se lève :** après le terme, par étapes et par domaine, lorsque le remède est ouvert, la cause corrigée, la bonne gestion du risque vérifiée à l’échelle réduite et une constatation indépendante montre une réduction matérielle du risque ; jamais par le temps seul.
 - **Jamais pour :** erreur honnête, capacité refusée, risque divulgué et accepté géré avec soin, tempérament ou croyance, exécution d’un choix sans pouvoir refuser, ou signalement du risque.

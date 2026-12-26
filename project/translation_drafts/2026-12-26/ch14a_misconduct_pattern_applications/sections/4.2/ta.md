@@ -1,6 +1,6 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: e75a9751a2c33e992150ee1a234b8946c9f859703b2ff7effe81cf19c18ad5cb -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 6efb80b179dd225c5643a78eab554bafb6448645b646d95d814a9328d9c2f60c -->
 <!-- source-title: 4.2 Flooding the Zone and Contest-Pathway Denial -->
 <!-- source-anchor: #42-flooding-the-zone-and-contest-pathway-denial -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,12 +12,12 @@
 <summary><strong><span style="color: #2563eb;">தடம்</span></strong></summary>
 
 - **மூலங்கள்:**
-  - மேல்நிலை: [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*அளவுகோல் தொகுப்பு*); [பதினாறாம் அத்தியாயம்](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*இயல்புநிலை மன்றம், உள்வரவு முன்னுரிமை, மாற்றம் மற்றும் ஒருங்கிணைப்பு, முறைகேடு தடுப்பு, இடைக்கால நிவாரணம், வகைப்பாட்டு ஆய்வை மாற்றாத செயல்பாட்டுப் பதில்*).
+  - மேல்நிலை: [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*அளவுகோல் தொகுப்பு*); [பதினைந்தாம் அத்தியாயம்](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*இயல்புநிலை மன்றம், உள்வரவு முன்னுரிமை, மாற்றம் மற்றும் ஒருங்கிணைப்பு, முறைகேடு தடுப்பு, இடைக்கால நிவாரணம், வகைப்பாட்டு ஆய்வை மாற்றாத செயல்பாட்டுப் பதில்*).
   - கீழ்நிலை: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*மீறல் அச்சின் இடங்கள் 7–9 வகைப்பாடு*); [§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd) (*இறுதி ACMD வழங்கும் தனிப்பட்ட அதிகாரம்*).
 - **வழிமுறைகளும் வாசிப்பும்:**
   - தலைப்பு வழிமுறை (கூட்டுவாசிப்பு கட்டாயம்): [பன்னிரண்டாம் அத்தியாயம் §4.5 சிறப்புத் தடைகள்](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*எதிர்ப்புப் பாதை அல்லது தகவல் பரப்பு நிரப்புதலுக்கான கேள்வி 3 கட்டுப்பட்ட பாதைப் பூட்டு வழிமுறை, பொதுப் பூட்டுகள் மட்டும்*).
   - இவற்றுடன் படிக்கவும்: [எதிர்ப்புத் திறன்](definitions/accountability_and_redress.md#defa-s17-contestability) மற்றும் [வெளிப்படைத்தன்மை](definitions/transparency_and_audit.md#defo17-transparency) இல் **மூன்றாம் அத்தியாயம்**. எதிர்ப்புப் பாதைப் பயன்பாடும் வெளியீடும் கணிசமான இடங்களில்.
-  - மன்றச் செயல்பாடுகள்: [பதினாறு அத்தியாயம் §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) வரை [§6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) உள்வரவு முன்னுரிமை, ஒருங்கிணைப்பு மற்றும் பிரதிநிதித்துவ அணுகுமுறைக்கு.
+  - மன்றச் செயல்பாடுகள்: [பதினாறு அத்தியாயம் §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) வரை [§6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) உள்வரவு முன்னுரிமை, ஒருங்கிணைப்பு மற்றும் பிரதிநிதித்துவ அணுகுமுறைக்கு.
 - **தனித்த முறை:**
   - தனித்த முறை: [§4.3](#43-info-sphere-zone-flooding) தகவல் பரப்பு நிரப்புதலை உள்ளடக்குகிறது.
 

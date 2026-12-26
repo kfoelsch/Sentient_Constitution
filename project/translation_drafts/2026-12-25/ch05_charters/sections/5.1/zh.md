@@ -1,6 +1,6 @@
 <!-- locale: zh -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 22184d917bd6e7e2f69a6f979b93c6e555f3e59acb87c0a4d3f2a0333457fd9e -->
+<!-- canonical-section-sha256: 1ab80760ff364fb026bd682bc7ac24d4e0ded274651b38bf377762f9b65a0ba4 -->
 <!-- source-title: 5.1 What a System Charter States -->
 <!-- source-anchor: #51-what-a-system-charter-states -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@
 
 3. **范围内活动：**章程方声称拥有的职能、服务、权限和领域。
 
-   - **这是主张，不是授予：**文件陈述章程方已经拥有的权限，不会赋予任何权限。该权限是否正当，包括其是否依据宪法章程，依照20 §3 治理权限的授权与正当性裁定。 [20 §3](core_20.000_governance.md#3-authorization-and-legitimacy-of-governing-authority)
+   - **这是主张，不是授予：**文件陈述章程方已经拥有的权限，不会赋予任何权限。该权限是否正当，包括其是否依据宪法章程，依照20 §3 治理权限的授权与正当性裁定。 [20 §3](core_18.000_governance.md#3-authorization-and-legitimacy-of-governing-authority)
 
 4. **范围外限制：**章程方无权行使且具有实质意义的活动、权限和领域。
 
@@ -23,7 +23,7 @@
 
    - **不得借此选择退出：**不把某个群体列入清单，不会使其脱离范围。章程方对某感知者产生实质影响时，该感知者无论是否被点名都享有所有权利底线保护；若清单比实际依赖关系狭窄，则按实际依赖关系解释。
 
-6. **分类假设：** 所依赖的类别或受托层级，并在适用时通过[章程指针](definitions/systems_institutions_charters.md#defc-s91-charter-pointer)指向**CS-8.305**（系统分类机制）、**8-A**（系统分类）和**CS-20.305**（关键系统受托管理）。
+6. **分类假设：** 所依赖的类别或受托层级，并在适用时通过[章程指针](definitions/systems_institutions_charters.md#defc-s91-charter-pointer)指向**CS-8.305**（系统分类机制）、**8-A**（系统分类）和**CS-19.305**（关键系统受托管理）。
 
 7. **[章程角色图](definitions/systems_institutions_charters.md#defc-s92-charter-role-map)：**章程角色图，或指向构成章程角色图的已发布文件的章程指针（[§6](#6-the-charter-role-map-and-standing-record-custody)）。
 

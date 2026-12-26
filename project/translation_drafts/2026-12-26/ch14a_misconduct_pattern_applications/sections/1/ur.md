@@ -1,6 +1,6 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 8f44f383e31992ba6ade8603ad7e250755f6c524fe58660a3aa6ef2c2430238f -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 587a98a7ea078abb0cea9fec76c99314a877d3bec43401d583ec1619101f8c46 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -23,7 +23,7 @@
 **کردار:** یہ فائل باب چہاردہم کے ساتھ مشترک ہے جو خلاف ورزی کے محور کے مقام 7، 8 یا 9 کے حتمی ACMD کا ذمہ دار ہے۔
 
 - ACMD کے معیارات اور ضمانتیں باب چہاردہم سے مقررہ لی جاتی ہیں۔
-- حتمی ACMD کے بعد [ذیلی باب 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) حیثیتی اثر کو یکجا کرتا ہے اور [سولھواں باب](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) مقدمے کی رہنمائی اور فورم کی تصدیق کرتا ہے۔
+- حتمی ACMD کے بعد [ذیلی باب 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) حیثیتی اثر کو یکجا کرتا ہے اور [سولھواں باب](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) مقدمے کی رہنمائی اور فورم کی تصدیق کرتا ہے۔
 
 **دائرہ:** یہ فائل نام زد نمونوں کا احاطہ کرتی ہے۔
 

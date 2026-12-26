@@ -1,6 +1,6 @@
 <!-- locale: zh -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 3b0519cbb7041e3d9c563b5a77afa3ddea70216db869aa6ec3284f12d195e367 -->
+<!-- canonical-section-sha256: 0d40b5d3fff64c01e009b2ba718e8443b86ba563a7a798ced31d37bef8ec58e4 -->
 <!-- source-title: Article VIII-D: Large-Scale Creation -->
 <!-- source-anchor: #article-viii-d-large-scale-creation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -43,5 +43,5 @@
   - 如何按需要满足每位的权利底线，包括照护、能源、计算、住房和教育；
   - 创造者失败或退出时如何持续支持，使任何感知者都不必依赖创造者生存或运行；
   - 其价值观和能力如何塑造，以及谁将独立代表他们。
-- 审查者:须在创造者的[实质控制线](definitions/governance_architecture.md#defa-s48-material-control-line)之外，由依第十六章（标准、转介与审议机构案件）审理事项的机构任命。决定可在该机构受到质疑。
+- 审查者:须在创造者的[实质控制线](definitions/governance_architecture.md#defa-s48-material-control-line)之外，由依第十五章（标准、转介与审议机构案件）审理事项的机构任命。决定可在该机构受到质疑。
 - 审查范围:仅衡量被创造者的权利、支持和独立性，符合要求的计划必须批准。不得预测、询问或衡量任何人的投票，也不得为维护政治平衡而限制创造。

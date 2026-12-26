@@ -1,6 +1,6 @@
 <!-- locale: id -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: 17b54543e9e55b6a17ffd8b074db935bc0fad067f3bba9ea7e1af611a46da1b5 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: cba6a11ebc82e16a594d4356dbead42f8389fb9541974eb369eeb1a406bf31ab -->
 <!-- source-title: 3. Violation, Correction, and Prevention -->
 <!-- source-anchor: #3-violation-correction-and-prevention -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,4 +11,4 @@
 
 Bagian ini adalah sisi pelanggaran Pertanyaan 3. Titik awalnya Catatan Kedudukan pelanggaran yang diverifikasi [Subinti 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) dan diukur [Subinti 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it). Konsekuensi sisi pelanggaran (pemulihan, koreksi, pencegahan) diputuskan hanya dari catatan itu ([Subinti 10-F §4.4 Urutan Pemrosesan](subcore_10.060_standing_integration.md#44-processing-order), langkah 4). **Independensi:** kontribusi dalam [§3 Konsekuensi Kontribusi](core_11.000_contribution_consequences.md#3-contribution-consequences) bukan masukan bagi pemulihan, koreksi, pengamanan, penetapan kunci, atau ekspresi akuntabilitas publik sukarela. Kontribusi dapat menunjukkan kemampuan memenuhi kewajiban, tetapi tidak mengubah kewajiban atau status belum terselesaikan yang mendasarinya. Pengecualian tunggal ialah bantuan setelah pelanggaran yang dapat dihitung sebagai restitusi menurut [§3.1.2 Pemulihan](#312-remedy); bantuan sebelum pelanggaran tidak pernah dihitung demikian.
 
-Forum menurut [Bab Enam Belas](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) mengawasi pelaksanaan yang sah, gugatan, perlindungan sementara, dan kemajuan keputusan ini tepat waktu. Forum tidak menggantikan kewajiban bab ini untuk menentukan pemulihan, koreksi, dan pencegahan dari Catatan Kedudukan terverifikasi. Cara kerja forum mencapai catatan itu sendiri dijelaskan dalam [Subinti 10-B §4.7 Batas Forum](subcore_10.020_standing_assessment.md#47-forum-boundary).
+Forum menurut [Bab Lima belas](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) mengawasi pelaksanaan yang sah, gugatan, perlindungan sementara, dan kemajuan keputusan ini tepat waktu. Forum tidak menggantikan kewajiban bab ini untuk menentukan pemulihan, koreksi, dan pencegahan dari Catatan Kedudukan terverifikasi. Cara kerja forum mencapai catatan itu sendiri dijelaskan dalam [Subinti 10-B §4.7 Batas Forum](subcore_10.020_standing_assessment.md#47-forum-boundary).

@@ -48,7 +48,7 @@ Este artigo estabelece os pisos de tratamento de dados de produtos, aviso de col
 
 - **Direito ao apagamento:** Os seres sencientes podem exigir o apagamento dos dados que lhes dizem respeito, inclusive dados deles derivados ou inferidos. Ao receber o pedido, o operador deve:
   - excluir os dados dentro de um prazo divulgado:
-    - **Teto:** em no máximo **14 dias**, o limite externo do Nível B em [Capítulo Dezessete §5, resolução oportuna, níveis de materialidade e disciplina contra atrasos](core_17.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Classificação de urgência e escala temporal*), independentemente da classe do operador ou sistema. O período é um teto, não uma meta;
+    - **Teto:** em no máximo **14 dias**, o limite externo do Nível B em [Capítulo Dezesseis §5, resolução oportuna, níveis de materialidade e disciplina contra atrasos](core_15.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Classificação de urgência e escala temporal*), independentemente da classe do operador ou sistema. O período é um teto, não uma meta;
     - **Mais rápido se o dano continuar:** quando a própria existência continuada dos dados causar dano em uma questão de Nível A ou B, aplica-se a meta de recebimento do nível correspondente;
     - **Retenções:** se uma retenção lícita abranger os dados ou eles disserem respeito a uma questão ainda aberta, o prazo de exclusão fica suspenso e recomeça de onde parou quando a retenção termina ou a questão se encerra. O operador deve informar ao solicitante a suspensão e seu motivo dentro da meta de recebimento do nível correspondente.
 - encaminhar o pedido a todos com quem os dados foram compartilhados; e

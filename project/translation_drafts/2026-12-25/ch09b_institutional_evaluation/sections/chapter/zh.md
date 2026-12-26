@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 7f665ed36c7dac273d11a814461ee7debb2a77c7df98e6e1736f2f6a31491961 -->
-<!-- canonical-section-sha256: 55cf26759e806fffb0a0c0e1b9556225f58975b3c4fdc92d22a941059e11b238 -->
+<!-- source-file-sha256: 6cb8f8dddc6ac7e990564b14b443487af3d736dd69a61c1f05da45344415d567 -->
+<!-- canonical-section-sha256: 2e355ae35b0a2cef042c7656acb9e28f866ae3466769ff6e9940595217b1cec3 -->
 <!-- source-title: SUBCORE 9-B: INSTITUTIONAL ALIGNMENT CERTIFICATION — EVALUATION -->
 <!-- source-anchor: #subcore-9-b-institutional-alignment-certification--evaluation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -31,7 +31,7 @@
 > - **宪法主管范围（与第八、九章共同）：** 论坛监督下的对齐认证及相关系统认证记录和机构认证记录。第九章增加机构这一对象，不增加论坛类别、席位或结果用语。
 > - **防止职责转移规则：** 子核心9-B不重述子核心8-B对系统的评估机制、第五章系统和机构章程字段、第六章四席要求、[corpus_institutions](corpus_institutions.md)中的机构义务、第十章地位测量或地位影响。
 >
-> **上游：** [Chapter Five](core_05.000_charters.md#chapter-five-system-and-institutional-charters)章程、[Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)职能独立性、[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)（由[Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes)和[Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing)继续），以及第十六章论坛监督。
+> **上游：** [Chapter Five](core_05.000_charters.md#chapter-five-system-and-institutional-charters)章程、[Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)职能独立性、[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)（由[Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes)和[Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing)继续），以及第十五章论坛监督。
 > **下游：** 第十章的地位记录与经核实输入，以及地位影响。
 
 </details>
@@ -52,12 +52,12 @@
 - 下游:
   - [§1](#1-purpose-role-and-scope) → [Subcore 9-F §6](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing);
   - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (10.020);
-  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000).
+  - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000).
 - 结合阅读:
   - [Institutional Alignment Certification](definitions/institutional_certification.md#defc-i21-institutional-alignment-certification) and
   - [Institutional Certification Record](definitions/institutional_certification.md#defc-i22-institutional-certification-record) (*第三章定义*);
   - **CI-6.205 §6** (*系统和机构章程内容、审查及成立模板*);
-  - **CF-16.425** (*完整性保障、防俘获措施及防止自行裁判的支持*).
+  - **CF-15.425** (*完整性保障、防俘获措施及防止自行裁判的支持*).
 - 实例（不增加规则）: [CS-8.320 §12 Illustrative Institution Walkthroughs](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-12-illustrative-institution-walkthroughs) (*三个虚构机构的适用实例*).
 
 </details>

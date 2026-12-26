@@ -1,5 +1,5 @@
 <!-- locale: id -->
-<!-- source-file-sha256: 49f645030920b11f2b721a885aff1d23f1fb3adb6e56fcbc25ca1f2389e8038b -->
+<!-- source-file-sha256: b0e50d974aad8a2dca24f0a82fd224d9bcecdc653fed7e81e84ce673043bfbe8 -->
 <!-- canonical-section-sha256: ca52b591c3745489abf17079cab62395786407c9f8847c2e447ecbcfc3001fa4 -->
 <!-- source-title: 5.4 What Descriptors and Attachments May Do -->
 <!-- source-anchor: #54-what-descriptors-and-attachments-may-do -->

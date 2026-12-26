@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: 654d625104f48fcc1582863af7b19510bde92053e9c358f00267159696ec3414 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: aa4d14eeda669d6f471cc715306523953a8bd05da0063c1a4e4852d7757adda3 -->
 <!-- source-title: 3.4.1 Opened-Remedy Precondition -->
 <!-- source-anchor: #341-opened-remedy-precondition -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,6 +19,6 @@ Un verrou général de statut selon [§3.2 Prévention — Verrous généraux de
   - la source de financement ; et
   - la date de début.
 - **Non requis :** l’achèvement de la réparation. Un registre de réparation ouvert est requis.
-- **Non couvert :** les mesures de protection provisoire de [Chapitre Dix-sept §4 Protection provisoire](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection), y compris une [Suspension provisoire](definitions/accountability_and_redress.md#defa-s113-interim-hold), qui n’exige aucun registre de réparation ouvert puisqu’elle n’est pas un verrou.
-- <a id="341-special-locks-urgency-bridge"></a>**Verrous spéciaux :** cette condition s’applique aussi aux verrous spéciaux de [§4.5 Verrous spéciaux](#45-special-locks). Si attendre le registre de réparation risque de causer un préjudice grave, un verrou spécial peut être appliqué d’abord, mais le registre de la même constatation vérifiée doit être ouvert dans le **délai de réexamen rapide** ([Chapitre Dix-sept §5 Résolution rapide, niveaux de matérialité et discipline anti-retard](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)). Sinon, le verrou est défectueux selon la disposition suivante. La décision consigne le préjudice qui ne pouvait attendre.
-- **Verrou défectueux :** un verrou appliqué sans dossier de réparation ouvert est défectueux et doit être corrigé ou réduit à la portée de protection provisoire dans le délai du niveau de [Chapitre Dix-sept §5 Résolution rapide, niveaux de matérialité et discipline anti-retard](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
+- **Non couvert :** les mesures de protection provisoire de [Chapitre Seize §4 Protection provisoire](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection), y compris une [Suspension provisoire](definitions/accountability_and_redress.md#defa-s113-interim-hold), qui n’exige aucun registre de réparation ouvert puisqu’elle n’est pas un verrou.
+- <a id="341-special-locks-urgency-bridge"></a>**Verrous spéciaux :** cette condition s’applique aussi aux verrous spéciaux de [§4.5 Verrous spéciaux](#45-special-locks). Si attendre le registre de réparation risque de causer un préjudice grave, un verrou spécial peut être appliqué d’abord, mais le registre de la même constatation vérifiée doit être ouvert dans le **délai de réexamen rapide** ([Chapitre Seize §5 Résolution rapide, niveaux de matérialité et discipline anti-retard](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review)). Sinon, le verrou est défectueux selon la disposition suivante. La décision consigne le préjudice qui ne pouvait attendre.
+- **Verrou défectueux :** un verrou appliqué sans dossier de réparation ouvert est défectueux et doit être corrigé ou réduit à la portée de protection provisoire dans le délai du niveau de [Chapitre Seize §5 Résolution rapide, niveaux de matérialité et discipline anti-retard](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).

@@ -1,5 +1,5 @@
 <!-- locale: ru -->
-<!-- source-file-sha256: 7f665ed36c7dac273d11a814461ee7debb2a77c7df98e6e1736f2f6a31491961 -->
+<!-- source-file-sha256: 6cb8f8dddc6ac7e990564b14b443487af3d736dd69a61c1f05da45344415d567 -->
 <!-- canonical-section-sha256: 9394c9095aa634163fcf222acd06d6183d617ca570878e2bdd1442b0bd48f2e0 -->
 <!-- source-title: 3. Institution Class Evaluation -->
 <!-- source-anchor: #3-institution-class-evaluation -->

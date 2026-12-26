@@ -1,5 +1,5 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: 6d548d329a1f705a2f33831897260896bd62d655c7ba9557921717d1699ab55d -->
+<!-- source-file-sha256: 0584beb20e897e18b90222a0f3681c4e2a0ca1f7d15c8a90312db09272520a5d -->
 <!-- canonical-section-sha256: ff1ade19f1d8d7af4f6ded63bd81d9b805e9a361502f066ca593e0a1dd6b9bd8 -->
 <!-- source-title: 6. Outage Continuity -->
 <!-- source-anchor: #6-outage-continuity -->

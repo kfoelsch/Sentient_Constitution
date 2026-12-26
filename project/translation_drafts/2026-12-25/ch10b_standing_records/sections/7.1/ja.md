@@ -1,5 +1,5 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
 <!-- canonical-section-sha256: 0058165da188c889e5c385e723876a7dccf95583bce7a86aec8cc85396a8c70b -->
 <!-- source-title: 7.1 Separation of Duties -->
 <!-- source-anchor: #71-separation-of-duties -->

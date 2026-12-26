@@ -1,6 +1,6 @@
 <!-- locale: zh -->
 <!-- source-file-sha256: 2f4538fae925cf5bbde5f2a3dd3737a4fcabbcd8c7afca9ff9c72aec8b62048b -->
-<!-- canonical-section-sha256: b1b0ab9e1e7bdbf10772cc11c2ef545f1be049d6ca1322239a8260d95ecb081a -->
+<!-- canonical-section-sha256: f0c8bf463243ca9cd40787889fc2b8d9d089d4a34b6e73e5a79d3934b396b4eb -->
 <!-- source-title: Article IV-C: Lifelong and Adaptive Learning and Contestability -->
 <!-- source-anchor: #article-iv-c-lifelong-and-adaptive-learning-and-contestability -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -35,7 +35,7 @@
   - 再培训；
   - 转型支持。
 
-  这些机会必须防止自主权因强加的过时处境或锁定而被剥夺。机会还必须包括公平的发展途径，使人能够承担具有宪制相关性的受托责任，依照**第二十章第 7 节**——*经授权的角色、能力发展与贡献*。
+  这些机会必须防止自主权因强加的过时处境或锁定而被剥夺。机会还必须包括公平的发展途径，使人能够承担具有宪制相关性的受托责任，依照**第十九章第 7 节**——*经授权的角色、能力发展与贡献*。
 - **学习系统的透明度与可争议性：**当学校、平台或培训系统可能通过成绩、排名、建议或安置实质性地影响某个有感知者的未来时，该有感知者必须能够了解这些决定如何作出、要求核查，并在决定有误时提出异议。
 
   这些系统不得躲在无法审查的秘密规则之后，也不得施压或欺骗有感知者，使其作出并非出于自由意愿的选择。

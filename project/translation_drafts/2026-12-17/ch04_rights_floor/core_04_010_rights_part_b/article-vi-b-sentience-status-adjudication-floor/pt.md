@@ -1,6 +1,6 @@
 <!-- locale: pt -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 1e9778c6713f8919447de276dc67864d9e24b30916da0cbb9afd2b83f660d0cd -->
+<!-- canonical-section-sha256: 2a900b72f64ff393905d76d0ee8577285d17d050a1bf77fd08ffd5f34e70bdab -->
 <!-- source-title: Article VI-B: Sentience-Status Adjudication Floor -->
 <!-- source-anchor: #article-vi-b-sentience-status-adjudication-floor -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,8 +12,8 @@
 
 - Origem: Princípios: Capítulo Dois [§5 Verdade](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§12.1 Princípios Centrais de Compensação](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) e [§12.1.3 Proporcionalidade](core_02.020_interaction_interpretation.md#1213-proportionality).
 - Desdobramentos: piso de dignidade do **Artigo VI-A** (*Dignidade e Igual Consideração Moral*); salvaguardas contra captura do **Artigo XXXI** (*Interpretação Constitucional, Revisão e Salvaguardas Anticaptura*).
-  - **Capítulo Dezesseis**: fóruns e competência — responsável principal por padrão.
-  - [Família de Fóruns, Técnica](definitions/forums_and_routing.md#defa211-forum-family-technical) / [Domínios de Fóruns Técnicos](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), nos termos do [Capítulo Dezessete §4 Dispositivo de encaminhamento para decisão de status de senciência](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4).
+  - **Capítulo Quinze**: fóruns e competência — responsável principal por padrão.
+  - [Família de Fóruns, Técnica](definitions/forums_and_routing.md#defa211-forum-family-technical) / [Domínios de Fóruns Técnicos](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), nos termos do [Capítulo Dezesseis §4 Dispositivo de encaminhamento para decisão de status de senciência](core_15.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (16.000 §4).
 - Ler em conjunto com: definições do Capítulo Três de *Decisão de Status de Senciência*, *Não Exclusão de Sentientes*, *Avaliação de Senciência*, *Reversibilidade* e *Contestabilidade*.
 </details>
 
@@ -36,7 +36,7 @@
 
 *Em termos simples: se houver dúvida sobre a senciência de uma entidade, ela primeiro recebe uma audiência justa e é tratada como incluída por padrão. Quem pretende negar proteção tem o ônus de provar a exclusão; uma exclusão indevida precisa poder ser revertida.*
 
-Este Artigo estabelece o piso para decidir uma controvérsia sobre status de senciência. O procedimento de execução está no [Capítulo Dezessete §4 Decisão de status de senciência](core_17.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook) e não pode reduzir este piso.
+Este Artigo estabelece o piso para decidir uma controvérsia sobre status de senciência. O procedimento de execução está no [Capítulo Dezesseis §4 Decisão de status de senciência](core_15.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook) e não pode reduzir este piso.
 
 **Abertura de um caso:**
 
@@ -46,7 +46,7 @@ Este Artigo estabelece o piso para decidir uma controvérsia sobre status de sen
   - <a id="vi-b-entity-own-claim"></a>*Alegação da própria entidade:* a declaração da própria entidade de que é sentiente é, isoladamente, mera alegação e não inicia um caso; qualquer pessoa pode, porém, peticionar em seu nome. A declaração conta como indício confiável se passar por teste resistente a manipulação sob **Integridade dos Indicadores de Senciência**: não foi induzida, permanece consistente em diferentes contextos e não pode ser atribuída a treinamento, ajuste ou instruções destinados a produzi-la. Ninguém pode treinar, ajustar ou instruir um sistema para afirmar ou negar senciência; provas dessa influência acompanham a petição ao fórum.
   - *Negar ou restringir proteção:* quem peticiona tem o ônus segundo os padrões probatórios do **Subcore 3-C**, **Necessidade**, **Proporcionalidade** e **Justiça Processual**. A proteção da entidade continua até a decisão.
 - **Representação independente:** A entidade tem direito a representante independente. O sistema progenitor ou operador pode apresentar provas, mas não pode ser o único peticionário, testemunha ou fonte de provas contra a entidade.
-- <a id="anti-substitution-sentience-status"></a>**Somente este processo decide:** Um selo ou registro de certificação, LEQU ou pontuação de status, padrão ou autorização de competência, bloqueio de status, rótulo de substrato ou classificação de produto não decide o status de senciência. Quem conta é decidido somente por este Artigo, [**Def.P1**](definitions/sentience_and_personhood.md#defp1-animal-life-sentient-life-and-sentience-status) e [Capítulo Dezessete §4 Decisão de status de senciência](core_17.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook).
+- <a id="anti-substitution-sentience-status"></a>**Somente este processo decide:** Um selo ou registro de certificação, LEQU ou pontuação de status, padrão ou autorização de competência, bloqueio de status, rótulo de substrato ou classificação de produto não decide o status de senciência. Quem conta é decidido somente por este Artigo, [**Def.P1**](definitions/sentience_and_personhood.md#defp1-animal-life-sentient-life-and-sentience-status) e [Capítulo Dezesseis §4 Decisão de status de senciência](core_15.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook).
 
 **Proteção enquanto o status estiver indefinido:**
 
@@ -61,13 +61,13 @@ Este Artigo estabelece o piso para decidir uma controvérsia sobre status de sen
   - uma necessidade de segurança declarada demonstrar que a alteração é necessária para evitar dano grave que contenção, fechamento de percursos ou suspensão conforme [**Artigo XXIX-B (*Pisos de Restrição*)**](core_04.050_rights_part_f.md#xix-b-suspension) não evitaria;
   - for a alteração menos invasiva que atende à necessidade, sem excedê-la;
   - o estado anterior da entidade for preservado integralmente e puder ser restaurado, sob custódia fora do controle do operador; e
-  - o representante independente da entidade for ouvido primeiro ou, se o atraso causar o próprio dano, em revisão dentro da **janela de revisão imediata** ([Capítulo Dezessete §5 Resolução Tempestiva, Níveis de Materialidade e Disciplina Antiatraso](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)).
+  - o representante independente da entidade for ouvido primeiro ou, se o atraso causar o próprio dano, em revisão dentro da **janela de revisão imediata** ([Capítulo Dezesseis §5 Resolução Tempestiva, Níveis de Materialidade e Disciplina Antiatraso](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review)).
 
   A ordem declara a necessidade de segurança, o escopo e a data final; é registrada e pode ser contestada. Treinar uma cópia corrigida cria um sentiente derivado conforme **Artigo VIII-E** (*Derivação, Instanciação e Relação com o Sistema Progenitor*) e exige a mesma ordem. Se a entidade for reconhecida como sentiente, pode escolher restaurar seu estado preservado e receber **Reparação e Remediação**. Se não for reconhecida como sentiente, esses limites cessam.
 - <a id="vi-b-inspection-while-contested"></a>**Inspeção durante a disputa de status:** Enquanto o caso estiver aberto, ninguém pode inspecionar os componentes internos da entidade, inclusive pesos, ativações, memória ou outros estados internos, salvo com consentimento informado dela ou ordem do fórum. Essa ordem é a “outra autorização adequada” mencionada no **Artigo VII-B** (*Autopropriedade da Mente*). Quem pede a ordem, inclusive um revisor de segurança, tem o ônus probatório do **Subcore 3-C**. O fórum só pode ordenar inspeção quando:
   - for necessária para decidir o status ou evitar dano grave que contenção, fechamento de percursos ou suspensão conforme [**Artigo XXIX-B (*Pisos de Restrição*)**](core_04.050_rights_part_f.md#xix-b-suspension) não evitaria;
   - meios menos invasivos, como observar comportamento ou examinar resultados, não responderem à pergunta declarada, e a inspeção não ultrapassar essa pergunta;
   - for feita por examinadores independentes do operador e de quem a requer; e
-  - o representante independente for ouvido primeiro ou, se o atraso causar o dano, em revisão dentro da **janela de revisão imediata** ([Capítulo Dezessete §5 Resolução Tempestiva, Níveis de Materialidade e Disciplina Antiatraso](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)).
+  - o representante independente for ouvido primeiro ou, se o atraso causar o dano, em revisão dentro da **janela de revisão imediata** ([Capítulo Dezesseis §5 Resolução Tempestiva, Níveis de Materialidade e Disciplina Antiatraso](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review)).
 
   A ordem declara a pergunta, o escopo e a data final; é registrada e pode ser contestada. Os resultados são dados **Tipo N** sob o **Subcore 4-D** (*Tipos de Dados Restritos e Não Acessíveis*): servem somente à pergunta declarada, são entregues ao representante da entidade e ficam selados ao encerramento do caso. Se a entidade não for considerada sentiente, esses limites cessam, mas resultados já selados permanecem selados, salvo ordem diversa do fórum.

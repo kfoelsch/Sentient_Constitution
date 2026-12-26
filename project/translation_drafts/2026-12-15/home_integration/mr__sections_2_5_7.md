@@ -232,7 +232,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
 
-- मालकीची किमान मर्यादा: [Chapter Twenty §6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
+- मालकीची किमान मर्यादा: [Chapter Nineteen §6.3](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (19.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
 - यांसह वाचा:
   - [प्रस्तावना §3.2 शासन स्तर शिस्त](../../../../core_00.000_preamble.md#32-governance-layers);
   - [System Charter](../../../../subcore_03.075_band_continuity_3.md#system-charter),
@@ -281,7 +281,7 @@
 हे पुढील गोष्टींची जागा घेत नाही:
 
 - [मूलभूत घटनात्मक निवड](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice);
-- equal-weight authorization rules under **[अध्याय वीस §6.1 हक्क आणि पात्रता](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**; or
+- equal-weight authorization rules under **[अध्याय एकोणीस §6.1 हक्क आणि पात्रता](../../../../core_18.000_governance.md#61-entitlement-and-eligibility)**; or
 - emergency exception controls under [Emergency Pre-Deliberation Action (Binding Collective Choice)](../../../../subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice).
 
 When any of those stakeholder-choice questions is in play, read the cluster members together rather than treating one as enough on its own.
@@ -304,7 +304,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 - [Binding Stakeholder Choice — Decision-Resolution Requirements](../../../../subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process);
 - [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice);
 - [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
-- [अध्याय वीस §6.3 बंधनकारक हितधारक निवडीसाठी निर्णय निराकरण आवश्यकता](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
+- [अध्याय एकोणीस §6.3 बंधनकारक हितधारक निवडीसाठी निर्णय निराकरण आवश्यकता](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
 
 **वळसा रोखणे. भाग म्हणजे विचारविनिमय, प्रतिनिधित्व, भारनिर्धारण, नोंद आणि हक्कांचा संघर्ष. इतर भाग अयशस्वी असताना एक तपासणे अनुपालनभंग आहे. खालीलपैकी कोणतीही बाब स्वतंत्रपणे अनुपालन ठरत नाही**
 
@@ -367,7 +367,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
     - दिखाऊ विचारविनिमय;
     - केवळ शिक्कामोर्तब करणारे पुनरावलोकन; किंवा
     - आवश्यक आक्षेप किंवा कायदेशीर पुनरारंभ रोखणे.
-  - मालकीची किमान मर्यादा: [अध्याय वीस §6.3 बंधनकारक हितधारक निवडीसाठी निर्णय निराकरण आवश्यकता](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - मालकीची किमान मर्यादा: [अध्याय एकोणीस §6.3 बंधनकारक हितधारक निवडीसाठी निर्णय निराकरण आवश्यकता](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 ---
 
@@ -382,7 +382,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
       - [अवलंबित्व](../../../../subcore_03.075_band_continuity_3.md#dependency);
       - **standing**; or
       - समान घटक.
-      या मर्यादा एक व्यक्ती एक मत नियमांची जागा **घेत नाहीत** [मूलभूत घटनात्मक निवड](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice) नियम. पाहा [प्रस्तावना §3.2 शासन स्तर शिस्त](../../../../core_00.000_preamble.md#32-governance-layers) कोणते नियम लागू आहेत हे ठरवण्यासाठी (**[अध्याय वीस §6.1 हक्क आणि पात्रता](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**).
+      या मर्यादा एक व्यक्ती एक मत नियमांची जागा **घेत नाहीत** [मूलभूत घटनात्मक निवड](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice) नियम. पाहा [प्रस्तावना §3.2 शासन स्तर शिस्त](../../../../core_00.000_preamble.md#32-governance-layers) कोणते नियम लागू आहेत हे ठरवण्यासाठी (**[अध्याय एकोणीस §6.1 हक्क आणि पात्रता](../../../../core_18.000_governance.md#61-entitlement-and-eligibility)**).
     - **नियम:** येथील घटकांनुसार आधीच अधिकृत शासनातील प्रतिनिधित्व आणि वजन मर्यादित करा.
     - **बचाव ठरत नाही:** हितधारकांचे वजन अधिकृत क्षेत्राबाहेर अधिकार निर्माण करत नाही.
   - **व्याप्तीबाहेर:**
@@ -404,7 +404,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
     - अप्रकाशित वजन;
     - अनियंत्रित एकघटक वर्चस्व; or
     - यंत्रणेच्या वर्गासाठी नियमित पुनरावलोकन आवश्यक असताना आक्षेप किंवा पुनर्पडताळणी नसणे.
-  - मालकीची किमान मर्यादा: [अध्याय वीस §6.3 बंधनकारक हितधारक निवडीसाठी निर्णय निराकरण आवश्यकता](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - मालकीची किमान मर्यादा: [अध्याय एकोणीस §6.3 बंधनकारक हितधारक निवडीसाठी निर्णय निराकरण आवश्यकता](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 ---
 
@@ -447,5 +447,5 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
   - **प्राथमिक अपयश:**
     - हक्कांवरील परिणाम महत्त्वाचा असताना संघर्षाचे निराकरण कसे केले याचे स्पष्ट लेखी वर्णन न देता बंधनकारक निवड अंतिम करणे; or
     - प्रत्यक्ष हक्क संघर्ष असताना आवश्यक नोंद घटक नसणे.
-  - मालकीची किमान मर्यादा: [अध्याय वीस §6.3 बंधनकारक हितधारक निवडीसाठी निर्णय निराकरण आवश्यकता](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - मालकीची किमान मर्यादा: [अध्याय एकोणीस §6.3 बंधनकारक हितधारक निवडीसाठी निर्णय निराकरण आवश्यकता](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 <!-- ch3-example:end -->

@@ -5,7 +5,7 @@ AI 辅助翻译草稿，未经审校，尚未发布。英文来源为 `definitio
 <details>
 <summary><strong>关联说明</strong></summary>
 
-- 主管条款：[第十六章 §5.1 受理](../core_16.000_forum.md#51-intakes)；并参阅[§5.4 对认证记录的争议](../core_16.000_forum.md#54-contests-of-certification-records)、[§5.5 对资格记录的争议](../core_16.000_forum.md#55-contests-of-standing-records)和[§5.6 对采纳过渡记录的争议](../core_16.000_forum.md#56-contests-of-adoption-transition-records)。
+- 主管条款：[第十五章 §5.1 受理](../core_15.000_forum.md#51-intakes)；并参阅[§5.4 对认证记录的争议](../core_15.000_forum.md#54-contests-of-certification-records)、[§5.5 对资格记录的争议](../core_15.000_forum.md#55-contests-of-standing-records)和[§5.6 对采纳过渡记录的争议](../core_15.000_forum.md#56-contests-of-adoption-transition-records)。
 - 并参阅[直接案件](forums_and_routing.md#defa23-direct-case)、[论坛案件记录](forums_and_routing.md#defa25-forum-case-record)、[资格记录](standing.md#defa312-standing-record)、[采纳过渡记录](adoption_and_transition.md#defc-i3-adoption-transition-record)、[争议席位](governance_architecture.md#defa-s31-contest-seat)和[可争议性](accountability_and_redress.md#defa-s16-contestability)。
 </details>
 

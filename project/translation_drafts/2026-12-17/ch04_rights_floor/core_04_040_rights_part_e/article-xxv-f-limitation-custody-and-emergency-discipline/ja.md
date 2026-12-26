@@ -11,7 +11,7 @@
 <summary><strong>参照関係</strong></summary>
 
 - Upstream: Principles: [§7.1 制限の規律](core_02.000_values_principles.md#71-limitation-discipline) and [§12.1.3 比例性](core_02.020_interaction_interpretation.md#1213-proportionality).
-- Read with: [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIX-B** (*Restriction Floors*), and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIX-B** (*Restriction Floors*), and **Chapter Sixteen §5.1** (*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -36,6 +36,6 @@
 
 - **地位は国境ではない：** XXVIIIの地位、能力障壁、許可、ロックは条件付き経路の資格を規律する。確認されたリスクにより、第十二章§4.1の限界内で特定の場所、ネットワーク、存在から分離できる。記録、効果、地位または分離ロックだけでは移動、移住、避難、可搬性、退出、無国籍防止の権利を制限しない。分離は一般的な追放、避難拒否、無国籍、拘禁、体系的な閉じ込めとなってはならず、個別司法手続を代替しない。ロック単独では収監、拘禁、自由制限を認めない。第十二章§3.2と本条の各要件を満たせば両手続は並行できる。 [分離の限界](core_12.000_violation_consequences.md#415-separation-limits) · [一般的な地位ロック](core_12.000_violation_consequences.md#32-prevention--general-standing-locks)
 
-- **緊急措置：** 第十七章§5.1に従い期限、個別的根拠、比例的審査、復旧を要する。一般的な国境安全保障や収容能力の主張は恒久的制限を正当化しない。必要性と比例性は独立して立証し記録する。
+- **緊急措置：** 第十六章§5.1に従い期限、個別的根拠、比例的審査、復旧を要する。一般的な国境安全保障や収容能力の主張は恒久的制限を正当化しない。必要性と比例性は独立して立証し記録する。
 
 - **間接的拒否の禁止：** 官僚的、行政的、配分上の仕組みは実際の効果で評価する。申立人を疲弊させる遅延、感覚ある存在の非排除に反する資格による排除、同等でないサービスへの誘導は認められない。 [感覚ある存在の非排除](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)

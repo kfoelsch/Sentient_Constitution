@@ -1,6 +1,6 @@
 <!-- locale: tr -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 692a8420d3842f78fea64495a798fa1e2239617d2b0d72c72707ef1fd7f8fa4f -->
+<!-- canonical-section-sha256: 2ca80fee3615b807756d4a2bc43c81a3ec9246c1cfcc7504ac43b463a9e9e3e5 -->
 <!-- source-title: 7.2 Prevention — Anti-Constitutional Locks -->
 <!-- source-anchor: #72-prevention--anti-constitutional-locks -->
 <!-- translation-status: AI-assisted, unreviewed -->

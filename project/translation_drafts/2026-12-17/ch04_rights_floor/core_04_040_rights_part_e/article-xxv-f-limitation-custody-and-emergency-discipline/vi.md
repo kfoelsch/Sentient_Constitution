@@ -11,7 +11,7 @@
 <summary><strong>Liên kết</strong></summary>
 
 - Upstream: Principles: [§7.1 Kỷ luật giới hạn](core_02.000_values_principles.md#71-limitation-discipline) and [§12.1.3 Tính tương xứng](core_02.020_interaction_interpretation.md#1213-proportionality).
-- Read with: [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIX-B** (*Restriction Floors*), and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIX-B** (*Restriction Floors*), and **Chapter Sixteen §5.1** (*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -36,6 +36,6 @@ Giới hạn đi lại, di cư hoặc nơi lánh nạn phải đáp ứng sự c
 
 - **Tư cách không phải biên giới:** Tư cách, rào cản và giấy phép năng lực cùng các khóa theo XXVIII điều chỉnh điều kiện vào lộ trình có kiểm soát. Rủi ro đã xác minh có thể đòi hỏi tách khỏi môi trường, mạng hay thực thể cụ thể theo Chương Mười Hai §4.1. Hồ sơ, hiệu lực, khóa tư cách hoặc tách biệt tự nó không hạn chế đi lại, di cư, lánh nạn, khả năng chuyển dịch, rời đi hay quyền không vô quốc gia. Tách biệt không được thành lưu đày chung, từ chối lánh nạn, vô quốc gia, giam hãm hay khóa hệ thống, hoặc thay thế tư pháp cá nhân. Khóa một mình không cho phép tù, giam hay hạn chế tự do. Hai quá trình có thể song hành khi mỗi bên đáp ứng riêng Chương Mười Hai §3.2 và điều này. [Giới hạn tách biệt](core_12.000_violation_consequences.md#415-separation-limits) · [Khóa tư cách chung](core_12.000_violation_consequences.md#32-prevention--general-standing-locks)
 
-- **Khẩn cấp:** Chương Mười Bảy §5.1 đòi hỏi thời hạn, căn cứ cá nhân, xem xét tương xứng và phục hồi. Lý do chung về an ninh biên giới hay năng lực không biện minh hạn chế lâu dài. Sự cần thiết và tương xứng phải được chứng minh và ghi nhận độc lập.
+- **Khẩn cấp:** Chương Mười sáu §5.1 đòi hỏi thời hạn, căn cứ cá nhân, xem xét tương xứng và phục hồi. Lý do chung về an ninh biên giới hay năng lực không biện minh hạn chế lâu dài. Sự cần thiết và tương xứng phải được chứng minh và ghi nhận độc lập.
 
 - **Cấm từ chối gián tiếp:** Cơ chế hành chính, quan liêu hay phân bổ được đánh giá theo tác động thực tế. Trì hoãn để làm kiệt sức, loại trừ bằng chứng chỉ trái nguyên tắc không loại trừ thực thể có cảm nhận, và chuyển tới dịch vụ không tương đương là không phù hợp. [Không loại trừ thực thể có cảm nhận](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)

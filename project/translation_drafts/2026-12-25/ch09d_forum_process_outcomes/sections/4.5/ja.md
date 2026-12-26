@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 3a256a1039d7152d7e9a5b13341424b4338407bf67b32913c839dfc6b5ac737f -->
-<!-- canonical-section-sha256: 95d86e5a6a2f10358bcd523bf5e54cf856546ca4613644238ea725afa3f97fd9 -->
+<!-- canonical-section-sha256: e933fedf65c401a588551424fd26cb2032e4c158648ed4b0000183e1b28b8f45 -->
 <!-- source-title: 4.5 Effects of Denial and Revocation for an Institution -->
 <!-- source-anchor: #45-effects-of-denial-and-revocation-for-an-institution -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,7 +28,7 @@
 
 停止、管財、構造的分離、解散はその機関のみが決める。本ファイルはこれらを創設しない。
    - **特定の知覚主体を管轄する審議機関へ:** 真正でない役職者や、知覚主体が機関を使って違反したことに基づく場合、主導機関はその主体の管轄機関にも事実を送る。
-   - **ロックまたは暫定保留へ:** 検証された違反は[Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks)の機関権限地位ロックへ送る。[Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold)の事由のみなら[Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)の手続を用いる。保留はその主体の権限に対するもので、機関には及ばない。
+   - **ロックまたは暫定保留へ:** 検証された違反は[Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks)の機関権限地位ロックへ送る。[Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold)の事由のみなら[Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)の手続を用いる。保留はその主体の権限に対するもので、機関には及ばない。
 6. **地位：** [Subcore 9-F §6 Relationship to Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing)を通じる場合に限る。初回認証の拒否にも適用され、その認定は他と同じ条件で[Subcore 9-F §6.2 Every Certification Outcome](subcore_09.060_institutional_alignment_certification_records_recertification.md#62-every-certification-outcome)の入力となり得る。
 
 未認証機関は存続し、機関憲章を公表し、運営し、副編8-D §4.4.5（*永久的禁止ではない*）に従い再申請できる。新たな実質的権限は再認証で承認されるまで行使できない（[Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority)）。

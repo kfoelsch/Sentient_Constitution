@@ -5,7 +5,7 @@
 <details>
 <summary><strong>ট্রেস</strong></summary>
 
-- দায়িত্বপ্রাপ্ত: [অধ্যায় ষোলো §5.1 গ্রহণ](../core_16.000_forum.md#51-intakes) (16.000 §5.1); [অধ্যায় ষোলো §4.3 ডিফল্ট ভেন্যু](../core_16.000_forum.md#43-default-venue) (16.000 §4.3)-এর সঙ্গে পড়ুন (*প্রধান স্বার্থ অনুযায়ী রাউটিং*)।
+- দায়িত্বপ্রাপ্ত: [অধ্যায় পনেরো §5.1 গ্রহণ](../core_15.000_forum.md#51-intakes) (15.000 §5.1); [অধ্যায় পনেরো §4.3 ডিফল্ট ভেন্যু](../core_15.000_forum.md#43-default-venue) (15.000 §4.3)-এর সঙ্গে পড়ুন (*প্রধান স্বার্থ অনুযায়ী রাউটিং*)।
 - সঙ্গে পড়ুন: [পর্যালোচনা মামলা](forums_and_routing.md#defa215-review-case), [ফোরাম মামলা নথি](forums_and_routing.md#defa25-forum-case-record), [প্রধান-স্বার্থ রাউটিং](forums_and_routing.md#defa214-primary-stakes-routing), [এখতিয়ার](forums_and_routing.md#defa212-jurisdiction), [উদ্যোগী আসন](governance_architecture.md#defa-s32-initiating-seat)।
 
 </details>

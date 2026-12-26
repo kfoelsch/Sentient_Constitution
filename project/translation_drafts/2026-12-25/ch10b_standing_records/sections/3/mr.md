@@ -1,6 +1,6 @@
 <!-- locale: mr -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: b35bf56d81a05e181508aa9ef724e83e5d63b30d08574f80e15345cefc903ab1 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: c6254a5fa0ec48aa022df07a8b4501100e1fbb42f99017c6a69c1f9b62da3dd4 -->
 <!-- source-title: 3. The Three Questions -->
 <!-- source-anchor: #3-the-three-questions -->
 <!-- translation-status: AI-assisted, unreviewed -->

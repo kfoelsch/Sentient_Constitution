@@ -11,7 +11,7 @@
 - 下游：
   - [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (13.000 §3.1)（*守门人核查会询问记录保管人；接纳章程应指明该保管人和询问的办公室*）；
   - [Subcore 10-B §7](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7)（*记录保管与开启权限*）；以及
-  - [Chapter Twenty-Two §12.2](../core_22.000_amendment_ratification.md#122-adoption-document) (22.000 §12.2)（*接纳文件记录接纳行为，且是另一份文件*）。
+  - [Chapter Twenty-One §12.2](../core_20.000_amendment_ratification.md#122-adoption-document) (21.000 §12.2)（*接纳文件记录接纳行为，且是另一份文件*）。
 - 集群组成部分：无。本条在 Continuity 领域独立存在。
 - 与以下内容一并阅读：
   - [Adoption Transition Record](adoption_and_transition.md#defc-i3-adoption-transition-record)、
@@ -63,7 +63,7 @@
     - 将 Adoption Charter 当作接纳、认证或 Adoption Transition 已完成的证明；或
     - 用具名 sentient 的联系方式代替办公室或角色联系人并予以发布。
   - **次要失效情形：**
-    - Adoption Charter 未发布、无法找到、失效，或因未在 [Chapter Twenty-Two §12.4 Adoption Transition Record and Adoption Charter](../core_22.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter) 规定的复核周期内确认而过时。
+    - Adoption Charter 未发布、无法找到、失效，或因未在 [Chapter Twenty-One §12.4 Adoption Transition Record and Adoption Charter](../core_20.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter) 规定的复核周期内确认而过时。
     - 指定的保管人或联系人未在核查答复时限内答复。
     - 条目与 Charter Role Map 矛盾。
     - 所给予的信任等级缺少已发布的理由。

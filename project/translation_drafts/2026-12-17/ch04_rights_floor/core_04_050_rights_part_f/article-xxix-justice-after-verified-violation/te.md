@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">కలిపి చదవండి</span></strong></summary>
 
 - [**Article XXX** (*Timely Retrospective Review and Restorative Alignment*)](core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment)
-- [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXIX-B
+- [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXIX-B
 - [**Article XXVIII** (*Standing and Participation Status*)](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)
 - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) · XVII-B
 
@@ -38,7 +38,7 @@
 
 <br>
 
-*సరళంగా చెప్పాలంటే, XXIX అధికరణం న్యాయ హక్కుల కనీస ప్రమాణం. ఉల్లంఘన ధృవీకరించిన తర్వాత న్యాయమైన ప్రక్రియ ఉల్లంఘనను ఎదుర్కొని, సరిదిద్ది, నివారిస్తుంది. అది హానిని ఆపి, నష్టాన్ని సరిచేసి, ప్రాముఖ్యతకు తగినట్లు పునరావృతాన్ని తగ్గిస్తుంది. తీవ్రమైన పరిమితికి నిరూపిత భద్రతా అవసరం, కాలపరిమితి, తిరిగి వచ్చే మార్గం అవసరం. న్యాయ చర్యగా చంపడం ఎన్నటికీ అనుమతించబడదు. వివాదాలు, పైస్థాయికి పంపడం, సమీక్ష, సకాల పరిష్కారం XXX అధికరణంలో, అత్యవసర చర్యలు పదిహేడవ అధ్యాయం §5.1లో ఉన్నాయి.*
+*సరళంగా చెప్పాలంటే, XXIX అధికరణం న్యాయ హక్కుల కనీస ప్రమాణం. ఉల్లంఘన ధృవీకరించిన తర్వాత న్యాయమైన ప్రక్రియ ఉల్లంఘనను ఎదుర్కొని, సరిదిద్ది, నివారిస్తుంది. అది హానిని ఆపి, నష్టాన్ని సరిచేసి, ప్రాముఖ్యతకు తగినట్లు పునరావృతాన్ని తగ్గిస్తుంది. తీవ్రమైన పరిమితికి నిరూపిత భద్రతా అవసరం, కాలపరిమితి, తిరిగి వచ్చే మార్గం అవసరం. న్యాయ చర్యగా చంపడం ఎన్నటికీ అనుమతించబడదు. వివాదాలు, పైస్థాయికి పంపడం, సమీక్ష, సకాల పరిష్కారం XXX అధికరణంలో, అత్యవసర చర్యలు పదహారవ అధ్యాయం §5.1లో ఉన్నాయి.*
 
 ఉల్లంఘన ధృవీకరించబడిన తర్వాత వర్తించే న్యాయ కనీస ప్రమాణాలను ఈ అధికరణం నిర్దేశిస్తుంది.
 

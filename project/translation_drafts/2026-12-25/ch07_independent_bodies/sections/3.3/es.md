@@ -12,7 +12,7 @@
 Los responsables de decidir en un órgano independiente se sortean entre quienes superan el umbral de competencia, sin elección ni selección por funcionarios, para que nadie que quiera dirigirlo elija sus miembros.
 
 - **Entrada al grupo:**
-  - **Umbral de competencia:** para cada puesto decisorio se publican criterios del papel y estándares de cualificación según [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways)
+  - **Umbral de competencia:** para cada puesto decisorio se publican criterios del papel y estándares de cualificación según [19-E §3](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways)
     - **Superar el umbral:** el candidato cumple el estándar de [11 §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) para ese puesto después del control de bloqueo de condición exigido en la misma subsección.
     - **Solo preparación:** se comprueba solo la preparación, sin excluir por patrocinio, prestigio ni nada prohibido por [11-A §4.2](subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping).
     - **Ámbitos del puesto:** cada subnúcleo declara sus ámbitos de competencia en la entrada normalizada de umbral de su §3.
@@ -26,7 +26,7 @@ Los responsables de decidir en un órgano independiente se sortean entre quienes
   - **Sorteo:** sorteo público verificable por cualquiera
     - **Responsable:** la Oficina Electoral sortea desde el grupo certificado por el órgano según [7-A §7](subcore_07.010_electoral_office.md#7-public-draws) y no puede modificarlo.
     - **Otros sorteos:** el propio de la Oficina y los asignados a otro órgano se realizan según Subnúcleo 7-A §3 o el texto correspondiente.
-    - **Integridad:** se cumple el requisito de integridad de [20 §3.1](core_20.000_governance.md#31-mechanism-families-auditability-and-pluralism).
+    - **Integridad:** se cumple el requisito de integridad de [20 §3.1](core_18.000_governance.md#31-mechanism-families-auditability-and-pluralism).
     - **Método publicado antes:** método y fuente aleatoria se publican antes del cierre del grupo.
     - **Abierto y repetible:** los observadores pueden asistir y cualquiera puede repetirlo con igual resultado.
     - **Resultado publicado:** tamaño del grupo y resultado se publican juntos.
@@ -36,7 +36,7 @@ Los responsables de decidir en un órgano independiente se sortean entre quienes
     - **Formación para la carencia:** la Oficina Pública de Respaldo ve el déficit por su visión permanente de cifras de personal y dirige formación a los ámbitos del umbral según [7-M §5.4](subcore_07.130_public_backup_office.md#54-thin-candidate-pools) sin esperar aviso.
     - **Sin atajos:** no se puede rebajar el umbral ni nombrar directamente.
     - **Cobertura provisional:** el puesto se cubre según [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution).
-  - **Otros métodos:** el texto designador solo puede usar otro método si publica por qué el sorteo no puede cubrir el puesto, por ejemplo por un grupo cualificado muy pequeño. El nombramiento alternativo según [20 §3.2](core_20.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) se publica, admite impugnación y rotación, y cumple los demás requisitos.
+  - **Otros métodos:** el texto designador solo puede usar otro método si publica por qué el sorteo no puede cubrir el puesto, por ejemplo por un grupo cualificado muy pequeño. El nombramiento alternativo según [20 §3.2](core_18.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) se publica, admite impugnación y rotación, y cumple los demás requisitos.
 - **Tras el sorteo:**
   - **Mandatos:** fijos, escalonados y no renovables. Un antiguo titular puede volver al grupo tras un mandato completo.
   - **Vacante:** se cubre mediante nuevo sorteo del grupo actual, nunca por nombramiento.

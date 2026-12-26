@@ -1,5 +1,5 @@
 <!-- locale: ru -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
 <!-- canonical-section-sha256: 537a025675ce0ba9144589517adb6fdda10043935cf7d8a04fdeff70be5d3677 -->
 <!-- source-title: Article XXXII: Constitutional Evolution and Non-Entrenchment -->
 <!-- source-anchor: #article-xxxii-constitutional-evolution-and-non-entrenchment -->

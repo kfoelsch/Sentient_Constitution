@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: ad761b73af6f7c802bc039719b4caa991e4315bfa6df62424648c92889908a7e -->
+<!-- canonical-section-sha256: 008023ac72a05d4109be5fed7bced785bf0dffff8f4e08aaa4a5ce022476e299 -->
 <!-- source-title: 5.3 The Six Criteria -->
 <!-- source-anchor: #53-the-six-criteria -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -17,10 +17,10 @@
 - **Tiêu chí 5** và **6** bao gồm cưỡng chiếm thẩm quyền hiến định và khiến quy trình hoặc biện pháp khắc phục hiến định không sử dụng được trên thực tế.
   - 5. **Nổi loạn hoặc phá hoại bằng vũ lực ở mức trọng yếu:**
        - Hành động **trái luật** có tổ chức hoặc trọng yếu, sử dụng **vũ lực**, **cưỡng ép** hoặc **chiếm quyền** để **lật đổ**, **đình chỉ** hoặc **thay thế** thẩm quyền hiến định đang có hiệu lực của Hiến pháp này.
-       - Điều này loại trừ hành vi được biện minh theo **Chương Hai** và **Chương Mười Bảy §6** (*Biện pháp Khẩn cấp và Gánh nặng Tiếp tục*) hoặc thẩm quyền khẩn cấp tương đương bị giới hạn bởi **Sự cần thiết**.
+       - Điều này loại trừ hành vi được biện minh theo **Chương Hai** và **Chương Mười sáu §6** (*Biện pháp Khẩn cấp và Gánh nặng Tiếp tục*) hoặc thẩm quyền khẩn cấp tương đương bị giới hạn bởi **Sự cần thiết**.
   - 6. **Vô hiệu hóa trong thực tế:**
        - Hành vi khiến **quy trình** hiến định hoặc **biện pháp khắc phục** không thể sử dụng trên thực tế.
-       - Điều này loại trừ hành vi được biện minh theo **Chương Hai** và **Chương Mười Bảy §6** (*Biện pháp Khẩn cấp và Gánh nặng Tiếp tục*) hoặc thẩm quyền khẩn cấp tương đương bị giới hạn bởi **Sự cần thiết**.
+       - Điều này loại trừ hành vi được biện minh theo **Chương Hai** và **Chương Mười sáu §6** (*Biện pháp Khẩn cấp và Gánh nặng Tiếp tục*) hoặc thẩm quyền khẩn cấp tương đương bị giới hạn bởi **Sự cần thiết**.
 
 Không tính cùng hành vi cho cả **tiêu chí 5** (*Nổi loạn hoặc phá hoại bằng vũ lực ở mức trọng yếu*) và **tiêu chí 6** (*Vô hiệu hóa trong thực tế*) trừ khi mỗi tiêu chí có bằng chứng độc lập. Hồ sơ Tư cách phải cho thấy, chẳng hạn, các hành vi dùng vũ lực riêng biệt và các cách riêng biệt khiến quy trình hoặc biện pháp khắc phục không dùng được.
 

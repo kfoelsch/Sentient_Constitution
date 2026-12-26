@@ -1,5 +1,5 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 39d03c3e49583e622b65c3de7cbab8e3177a3470158a464add694c48adfcd592 -->
+<!-- source-file-sha256: c51ef4f86c98bb9060653d3b2460c5b0098ecbeebba4b313fc4340640094a5c0 -->
 <!-- canonical-section-sha256: 4172bf49f00dfad3945411277016ac804763d2f6af650b24e0a6d3e982bfced9 -->
 <!-- source-title: SUBCORE 12-B: PROTECTIVE CONTAINMENT, ADJUDICATION SANDBOXES, AND LONG-TERM STASIS -->
 <!-- source-anchor: #subcore-12-b-protective-containment-adjudication-sandboxes-and-long-term-stasis -->

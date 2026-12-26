@@ -11,9 +11,9 @@
     - **Savunma değildir:** Bir belgelendirme konusu varsayılan olarak kendi sınıfıyla aynı kademededir.
   - **Kapsam dışında:**
     - kendi tanımına sahip olan Sistem veya Kurum sınıfının kendisi; ya da
-    - her kademe için sayısal değerler; bunları [Alt Çekirdek 17-B §3 Aşama Hedefleri ve Üst Sınırlar](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) belirtir — bu değerler bu tanımın değil, kendi başlıklarının konusudur.
+    - her kademe için sayısal değerler; bunları [Alt Çekirdek 16-B §3 Aşama Hedefleri ve Üst Sınırlar](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) belirtir — bu değerler bu tanımın değil, kendi başlıklarının konusudur.
   - **Dayandığı tanım:** [Önem Derecesi](materiality_and_scrutiny.md#defo-s16-materiality).
-  - Kademeler [On Yedinci Bölüm §5 Zamanında Çözüm, Önem Derecesi Kademeleri ve Gecikmeyi Önleme Disiplini](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) içinde belirtilir; bu kayıt yalnızca Üçüncü Bölümdeki anlamı verir.
+  - Kademeler [On altıncı Bölüm §5 Zamanında Çözüm, Önem Derecesi Kademeleri ve Gecikmeyi Önleme Disiplini](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) içinde belirtilir; bu kayıt yalnızca Üçüncü Bölümdeki anlamı verir.
 <a id="materiality-tier-a"></a>
 - **Nasıl ölçülür ve değerlendirilir**
   - **Birincil ölçüm:** [Süreklilik ölçüm ailesi](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Canlılar ve sistemler ekolojik olarak, güvenilir biçimde ve arızalar karşısında varlığını sürdürebilir mi?*

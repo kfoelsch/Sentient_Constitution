@@ -1,6 +1,6 @@
 <!-- locale: ru -->
-<!-- source-file-sha256: 49f645030920b11f2b721a885aff1d23f1fb3adb6e56fcbc25ca1f2389e8038b -->
-<!-- canonical-section-sha256: b306ab2bea0ed3f6b138580cfdf0e82951db493b1c7b5f74a9f84b4ac3686f09 -->
+<!-- source-file-sha256: b0e50d974aad8a2dca24f0a82fd224d9bcecdc653fed7e81e84ce673043bfbe8 -->
+<!-- canonical-section-sha256: f8b995ab34ea65fd3ce2492d3f84b96180f7f3a24da124d9715694cb590a96e0 -->
 <!-- source-title: SUBCORE 10-F: STANDING INTEGRATION — QUESTION 3, WHAT FOLLOWS? -->
 <!-- source-anchor: #subcore-10-f-standing-integration--question-3-what-follows -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -30,7 +30,7 @@
   - Этот файл (Подкорпус 10-F): цель и роль Вопроса 3, фиксированные данные, запись интеграции и порядок решения, интеграция дескрипторов и нормализация привязок.
 - **Продолжение и дальнейшие связи:**
   - Продолжается в: [Глава Одиннадцать](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) (*последствия вклада*); [Глава Двенадцать](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (*защита, исправление и блокировки*); [Глава Тринадцать](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) (*конечный эффект, восстановление и реалистичность исполнения*).
-  - Ниже по цепочке: [Глава Четырнадцать](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*только обозначение*); [Глава Шестнадцать](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*надзор форумов*); [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*Системы защиты и институциональная способность возмещения*).
+  - Ниже по цепочке: [Глава Четырнадцать](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*только обозначение*); [Глава Пятнадцать](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*надзор форумов*); [CI-18.210](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity) (*Системы защиты и институциональная способность возмещения*).
 - **Примеры решения:**
   - Примеры решения (без новых правил), в [CJS-14.105 Примеры применения](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes):
     - [CJS-14.105 §10 Схемы направления Вопроса 3](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns); и

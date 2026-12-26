@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: 98d8ee26b96fa0925607c6109c8a1fd87e67d37e6685cd93db6e244364c81778 -->
-<!-- canonical-section-sha256: f84a0cbc6d6ca49cdcdcd18c5b8048f95ea5afd137f25b2f9a4251c1f0f9c7c4 -->
+<!-- canonical-section-sha256: a3cfbef0b6f469bbfecee5bbc33f38a47deda41765c5aa636956c9ec918c55ff -->
 <!-- source-title: 4. Independence, Conflict, and Control Lines -->
 <!-- source-anchor: #4-independence-conflict-and-control-lines -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 
 - 상위 근거: [§3](#3-four-seat-constitutional-requirement); [권한에 비례한 책임성](core_02.050_governance_incentive_application.md#171-governance-as-authorized-structure); [제XXIV조](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*헌법 해석, 검토 및 포획 방지 장치*).
 - 후속 규정: [§5](#5-wrong-seat-routing); [§6](#6-published-placement-vacancy-and-substitution); [§9](#9-act-records-and-attributable-handoffs); 제9장의 인증 구성요소 역할; 제11장의 기록 보관; 제15장 포럼의 자기판단 금지.
-- 함께 보기: [실질 통제선](definitions/governance_architecture.md#defa-s48-material-control-line); 운영상 이해충돌 및 자기판단 방지책은 [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)(*이해충돌 무결성, 포획 방지, 반부패*) 및 [CF-16.425](corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-16425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)(*무결성 보호, 포획 방지 운영, 자기판단 방지 지원*)를 참조한다.
+- 함께 보기: [실질 통제선](definitions/governance_architecture.md#defa-s48-material-control-line); 운영상 이해충돌 및 자기판단 방지책은 [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)(*이해충돌 무결성, 포획 방지, 반부패*) 및 [CF-15.425](corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)(*무결성 보호, 포획 방지 운영, 자기판단 방지 지원*)를 참조한다.
 
 </details>
 

@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 -->
-<!-- canonical-section-sha256: 1bfcefc4420c9cc513ffe972cb6fcd776cee9f95e5bb6544f0534ad930bbca1f -->
+<!-- canonical-section-sha256: 45a1eafa2febb7d60f34213a8605dd690a7dfb0d8cc0e212781929044c3f4d40 -->
 <!-- source-title: Article XXXII-A: Non-Entrenchment and Revisability -->
 <!-- source-anchor: #article-xxxii-a-non-entrenchment-and-revisability -->
 
@@ -25,8 +25,8 @@
 
 重要な統治・配分の仕組みは、公表された日程と、継続または置換に関する利害関係者に見える基準に従って再検証し、無期限に放置してはならない。
 
-- **運用上の遵守：** [Chapter Seventeen §5 Review Cadence](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) のクラス別**審査周期**に従う。Aは3か月ごと、Bは6か月ごと、Cは1年ごと、Lは2年ごと、Pは3年ごとに認証し、各周期の中間で監査する。
+- **運用上の遵守：** [Chapter Sixteen §5 Review Cadence](core_15.000_forum_families_escalation_timeliness_support.md#review-cadence) のクラス別**審査周期**に従う。Aは3か月ごと、Bは6か月ごと、Cは1年ごと、Lは2年ごと、Pは3年ごとに認証し、各周期の中間で監査する。
 - **制度設計と方法：** 独立機関は [Chapter Seven §6.4 Audit and Challenge](core_07.000_independent_bodies.md#64-audit-and-challenge) の各**方法審査間隔**内に審査する。
 - **透明な継続基準：** 各仕組みは、継続、改訂、置換の明確で利害関係者に見える基準を公表する。
 
-**迅速審査：** 取り込み圧力、利害関係者の排除、異議申立ての権利の劣化、または重大な低実績を示す証拠があれば、再検証を迅速化しなければならない。審査対象機関は迅速化の有無や結論を支配してはならない。影響を受ける当事者、保護された通報者、または [Chapter Two §16.4 Aligned Self-Organization](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) に基づく自律的グループは証拠を提出できる。**Integrity**フォーラム群が条件の立証、迅速な再検証、継続または置換の決定を主導する。Integrity自体が審査対象なら、[Chapter Sixteen §6.3 Cross-Forum Anti-Self-Judging Rule](core_16.000_forum.md#63-cross-forum-anti-self-judging-rule) の代替ペアを適用する。審査対象機関は仕組みの運用・実績記録を提出し、証拠を示せるが、発動条件の認定、再検証、決定を支配してはならない。[Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body) も参照。
+**迅速審査：** 取り込み圧力、利害関係者の排除、異議申立ての権利の劣化、または重大な低実績を示す証拠があれば、再検証を迅速化しなければならない。審査対象機関は迅速化の有無や結論を支配してはならない。影響を受ける当事者、保護された通報者、または [Chapter Two §16.4 Aligned Self-Organization](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) に基づく自律的グループは証拠を提出できる。**Integrity**フォーラム群が条件の立証、迅速な再検証、継続または置換の決定を主導する。Integrity自体が審査対象なら、[Chapter Fifteen §6.3 Cross-Forum Anti-Self-Judging Rule](core_15.000_forum.md#63-cross-forum-anti-self-judging-rule) の代替ペアを適用する。審査対象機関は仕組みの運用・実績記録を提出し、証拠を示せるが、発動条件の認定、再検証、決定を支配してはならない。[Chapter Fifteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_15.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body) も参照。

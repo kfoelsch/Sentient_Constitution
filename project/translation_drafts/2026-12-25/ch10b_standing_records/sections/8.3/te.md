@@ -1,6 +1,6 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: a10edb3df8581919f4d23d1051f069eac095b81e223f278636ea80f42b881b19 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: b97205db47c29c475f920f0957edd07e7e7a7d8871693a25d2e580d2c232bbcc -->
 <!-- source-title: 8.3 Challenge Received on the Standing Record -->
 <!-- source-anchor: #83-challenge-received-on-the-standing-record -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,12 +19,12 @@
     - **తెలియజేత:** విషయం, హక్కు కోరేవారెవరైనా ఉంటే వారికి తెలియజేస్తాడు. అలాగే
     - **పంపింపు:** రికార్డు ప్రచురించిన సవాలు మార్గం పేర్కొన్న కింది వివాద స్థానానికి పంపుతాడు.
       - **వివాద స్థానం:** **CI-6.205 §2** (*కార్య విభజన, స్థాన కేటాయింపు*) ప్రకారం వివాద స్థానాన్ని ఉంచే కార్యాలయం; లేదా
-      - **వేదిక:** **విభాగం 4.7**, [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (*స్థితి రికార్డుల వివాదాలు*) ప్రకారం అధికార పరిధి గల వేదిక.
-  - **ప్రచురిత మార్గం ముందు:** [Dispute sequencing](core_16.000_forum.md#dispute-sequencing) ప్రకారం రికార్డు ప్రచురించిన సవాలు మార్గాన్ని అనుసరించడం సాధారణ తొలి దశ. ఆ మార్గమే వివాదాస్పదమైతే, లేకపోతే, స్వాధీనమైతే లేదా అవసరమైన పరిష్కారం ఇవ్వలేకపోతే అధికార పరిధి గల వేదిక అందుబాటులో ఉంటుంది.
+      - **వేదిక:** **విభాగం 4.7**, [Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (*స్థితి రికార్డుల వివాదాలు*) ప్రకారం అధికార పరిధి గల వేదిక.
+  - **ప్రచురిత మార్గం ముందు:** [Dispute sequencing](core_15.000_forum.md#dispute-sequencing) ప్రకారం రికార్డు ప్రచురించిన సవాలు మార్గాన్ని అనుసరించడం సాధారణ తొలి దశ. ఆ మార్గమే వివాదాస్పదమైతే, లేకపోతే, స్వాధీనమైతే లేదా అవసరమైన పరిష్కారం ఇవ్వలేకపోతే అధికార పరిధి గల వేదిక అందుబాటులో ఉంటుంది.
 - **ఎవరు నిర్ణయిస్తారు:**
   - **నిర్ణయించేవారు:** ప్రచురిత మార్గంలోనైనా వేదికకైనా వెళ్లినా సంరక్షకుడు, అధికారం సవాలును నిర్ణయించరు. పైన చెప్పిన వివాద స్థానాన్ని ఉంచే కార్యాలయం లేదా వేదిక నిర్ణయిస్తుంది.
   - **సవాలు సవరణ అభ్యర్థన కాదు:** సవాలు సవరణ అభ్యర్థన కాదు, దానిని నిలిపివేయదు. హక్కు కోరేవారి వివరణలాగే సవాలుదారు వివరణ కూడా *రికార్డర్ల ప్రకటనలు ఇన్‌పుట్‌లు*, **విభాగం 6.1** ప్రకారం ధ్రువీకరణకు ఇన్‌పుట్ మాత్రమే, ధ్రువీకరణ కాదు. పెండింగ్ సవాలును తెరిచే అధికారం వేరుగా ధ్రువీకరించిన సంచికను నమోదు చేయడానికి లేదా నిరాకరించడానికి కారణంగా ఏ పక్షమూ వాడరాదు.
 - **కాలం, ఖాళీలు:**
-  - **కాలం:** [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) ప్రకారం స్థాయి కాలపరిమితులు అందినప్పటి నుండి మొదలవుతాయి.
+  - **కాలం:** [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) ప్రకారం స్థాయి కాలపరిమితులు అందినప్పటి నుండి మొదలవుతాయి.
   - **వివాద స్థానం పేర్కొనకపోతే:** సవాలు వినే కార్యాలయం పేర్కొనకపోయినా సవాలును వదలరాదు. ఖాళీ స్థానం వ్యవస్థ లేదా సంస్థ చార్టర్ లోపం, **CI-6.205 §6** (*చార్టర్ విషయాలు, సమీక్ష, ఏర్పాటు నమూనా*) లోని క్షేత్రం 10. లోపాన్ని రికార్డులో రాసి **విభాగం 4.7** ప్రకారం పర్యవేక్షక వేదికకు సవాలును పంపాలి. పంపేందుకు చోటు లేదని మూసివేయడం [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*విశ్వసనీయత, నమ్మదగినతనం పునాది*), **విభాగం 5.2** (*జవాబుదారీతనానికి ఆటంకం*) కింద అడ్డంకి.
 

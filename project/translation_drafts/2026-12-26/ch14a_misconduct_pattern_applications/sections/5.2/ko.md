@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 53832a1511ba3c8e35f91d1446950ddcb0348ff6795759991992eef84b7cc224 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: dfbae532949e5dae9b75774a8548e0c25c7ca4aa7400e1c81dc2ebc7b6676d48 -->
 <!-- source-title: 5.2 Unlawful or Unconstitutional Command Conduct -->
 <!-- source-anchor: #52-unlawful-or-unconstitutional-command-conduct -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,7 +19,7 @@
   - **제12장:**
     - [제12장 §4.4.4](core_12.000_violation_consequences.md#444-collective-accountability)(12.000 §4.4.4)(*집단 책임과 묵인 참여*);
     - [제12장 §4.4.3](core_12.000_violation_consequences.md#443-duty-to-resist)(12.000 §4.4.3)(*불법 또는 반헌법 지시를 거부할 의무*).
-- 무결성과 통치 맥락: 제14장 최종 지정이 주된 이해관계이면 무결성 계열 배정은 [제16장](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)(16.000), 통치 권한, 관리 또는 역할 정당성이 실질적으로 왜곡되면 [제20장](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship)(20.000), 불법 또는 반헌법 명령이 보호 권리, 이의 제기, 심사 또는 구제에 영향을 주면 [제4장](core_04.000_rights_part_a.md#chapter-four-foundational-rights)(4.000) 권리 최저선이다.
+- 무결성과 통치 맥락: 제14장 최종 지정이 주된 이해관계이면 무결성 계열 배정은 [제15장](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)(15.000), 통치 권한, 관리 또는 역할 정당성이 실질적으로 왜곡되면 [제19장](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship)(19.000), 불법 또는 반헌법 명령이 보호 권리, 이의 제기, 심사 또는 구제에 영향을 주면 [제4장](core_04.000_rights_part_a.md#chapter-four-foundational-rights)(4.000) 권리 최저선이다.
 - 함께 읽기:
   - **책임:**
     - [책임](definitions/apex_accountability_leg.md#accountability),

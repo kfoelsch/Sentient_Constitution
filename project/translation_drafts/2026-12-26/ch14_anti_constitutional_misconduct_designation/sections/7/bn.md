@@ -1,6 +1,6 @@
 <!-- locale: bn -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 0cf9c5e71b579266f3a9a2b72cda61a3b3ebd2a2616fc0d14008472efb4680c4 -->
+<!-- canonical-section-sha256: 4964522c13795926bc98f76b369069feee807be5609e44e9b8ff33faa50b3602 -->
 <!-- source-title: 7. Due-Process Safeguards, Remedy, and Prevention -->
 <!-- source-anchor: #7-due-process-safeguards-remedy-and-prevention -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -23,7 +23,7 @@
   - [উপমূলপাঠ 14-A — §7.2](subcore_14.010_misconduct_pattern_applications.md#72-infrastructure-denial-destruction-or-dependency-cutoff-conduct) (*অবকাঠামা অস্বীকার, ধ্বংস বা নির্ভরতা ছিন্ন করার আচরণ*);
   - [উপমূলপাঠ 14-A — §8](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction) (*জবাবদিহিতে বাধা*)।
 - পরবর্তী সূত্র: [§7.1](#71-remedy-and-correction-anti-constitutional) (*সংবিধানবিরোধী অসদাচরণের প্রতিকার ও সংশোধন*); [§7.2](#72-prevention--anti-constitutional-locks) (*প্রতিরোধ — সংবিধানবিরোধী লক*); [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*সংবিধানবিরোধী অসদাচরণে স্বেচ্ছামূলক প্রকাশ্য জবাবদিহির অভিব্যক্তি*)।
-- ফোরামের শৃঙ্খলা: [ষোড়শ অধ্যায় §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) ও [সপ্তদশ অধ্যায় §4 ঊর্ধ্বতন প্রেরণ ও সিদ্ধান্তের প্রশ্ন](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) সততার ফোরামের সাধারণ নেতৃত্ব, ফোরাম পরিবারের যথাযথ প্রক্রিয়া, স্থানান্তর ও সনদ নিয়ে। **ধারা 7**-কে **চতুর্থ অধ্যায়ের** **অনুচ্ছেদ XXIX** (*যাচাইকৃত লঙ্ঘনের পরে ন্যায়বিচার*)-এর সঙ্গে পড়ুন।
+- ফোরামের শৃঙ্খলা: [পঞ্চদশ অধ্যায় §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) ও [ষোড়শ অধ্যায় §4 ঊর্ধ্বতন প্রেরণ ও সিদ্ধান্তের প্রশ্ন](core_15.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (16.000 §4) সততার ফোরামের সাধারণ নেতৃত্ব, ফোরাম পরিবারের যথাযথ প্রক্রিয়া, স্থানান্তর ও সনদ নিয়ে। **ধারা 7**-কে **চতুর্থ অধ্যায়ের** **অনুচ্ছেদ XXIX** (*যাচাইকৃত লঙ্ঘনের পরে ন্যায়বিচার*)-এর সঙ্গে পড়ুন।
 - সঙ্গে পড়ুন: পর্যালোচনা ও প্রকাশের সুরক্ষার জন্য [অনুচ্ছেদ XXIX-A: ন্যায়বিচারের লক্ষ্য ও পরিসর](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope); প্রকাশের অনুসরণযোগ্যতার মানের জন্য [উপমূল 3-A থেকে 3-C](subcore_03.010_definition_structure.md); প্রতিকার → লক → অভিব্যক্তির সাধারণ নিয়মের জন্য [দ্বাদশ অধ্যায় §3](core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (12.000 §3) (*লঙ্ঘন, সংশোধন ও প্রতিরোধ*), যা এই ধারা বিশেষায়িত করে।
 </details>
 

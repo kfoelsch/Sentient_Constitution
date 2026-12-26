@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 0001dd51af3c357b0519d7ab8810c05abf9dd7ea2016bd9f60feb22237e1f736 -->
-<!-- canonical-section-sha256: c8f416cdfffa156775194419425c8a46a0663a5011e4c07e8d0fef290103af2d -->
+<!-- source-file-sha256: f3344c49915409bdf5b707fb699b18cd45f1fc4891649dc50d2cf7f55a3c4f89 -->
+<!-- canonical-section-sha256: c043da3c4bafdf0913a479d69d62b15a5ff3038a75b0b85aa51b39710ec64bfc -->
 <!-- source-title: 4. The Eight Evaluation Items -->
 <!-- source-anchor: #4-the-eight-evaluation-items -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -75,13 +75,13 @@ Mỗi lần chứng nhận đều đánh giá tám mục này theo [Tiểu lõi 
        - tránh xung đột, sự thâu tóm và tham nhũng theo **CI-6.210** (*Liêm chính trong xung đột, chống thâu tóm và chống tham nhũng*);
        - cởi mở và dễ tiếp cận theo **CI-4.205** (*Minh bạch, tham gia và các tuyến phản đối và dịch vụ dễ tiếp cận*);
        - dùng nguồn lực và động lực đúng đắn theo **CI-4.215** (*Quản thủ nguồn lực và tính liêm chính của động lực*); và
-       - có khả năng khắc phục tổn hại theo **CI-19.210** (*Hệ thống khắc phục và năng lực bồi hoàn của thể chế*).
+       - có khả năng khắc phục tổn hại theo **CI-18.210** (*Hệ thống khắc phục và năng lực bồi hoàn của thể chế*).
      - **Các quy trình riêng:** mỗi quy trình vận hành ngoài mọi hệ thống được giám sát theo hạng giám sát mà [Tiểu lõi 2-A Giám sát Quy trình và Kiểm soát Quy trình Thống kê](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires) yêu cầu, và các tín hiệu của nó đã được điều tra và sửa chữa. Thiếu hoặc báo cáo sai việc giám sát bắt buộc là một phát hiện. Quy trình trong hệ thống được kiểm tra khi chứng nhận hệ thống đó theo [Tiểu lõi 8-B §4.5 Nghĩa vụ theo hạng hệ thống](subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class).
      - **Luồng kiểm toán:** thể chế Hạng A, B hoặc C duy trì luồng tự động đến Văn phòng Kiểm toán Công theo [Tiểu lõi 7-G §4.2 Thông tin Kiểm toán Tự động](subcore_07.070_public_audit_office.md#42-automatic-audit-information), đầy đủ và không qua lọc.
-     - **Nghĩa vụ quản thủ:** khi thể chế là Bên quản thủ Hệ thống Trọng yếu theo [§6 Phân loại là bên quản thủ](#6-classification-as-steward), nó thực hiện trên thực tế các nghĩa vụ của [CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Quản thủ Hệ thống Trọng yếu*) ở [cấp quản thủ](#7-stewardship-criticality-levels) của mình. Thể chế đáp ứng phép kiểm tra quản thủ mà không tự đối xử như vậy là một phát hiện.
+     - **Nghĩa vụ quản thủ:** khi thể chế là Bên quản thủ Hệ thống Trọng yếu theo [§6 Phân loại là bên quản thủ](#6-classification-as-steward), nó thực hiện trên thực tế các nghĩa vụ của [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*Quản thủ Hệ thống Trọng yếu*) ở [cấp quản thủ](#7-stewardship-criticality-levels) của mình. Thể chế đáp ứng phép kiểm tra quản thủ mà không tự đối xử như vậy là một phát hiện.
    - **Các tuyến hoạt động được:**
      - Đối với nghĩa vụ từ văn bản thể chế, phép kiểm tra hỏi liệu các tuyến giám sát, trách nhiệm giải trình, tham gia và kịp thời có tồn tại, dùng được trên thực tế và trả lời trong thời hạn chính thể chế nêu hay không.
-     - Các thời hạn đó không được dài hơn thời hạn sàn của hạng thể chế ([Điều XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Giải quyết Kịp thời và Sàn Chống Trì hoãn*) và mục tiêu của cấp tương ứng trong [Tiểu lõi 17-B §3 Mục tiêu từng giai đoạn và Giới hạn ngoài](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)). Thời hạn được nêu dài hơn tự nó là một phát hiện.
+     - Các thời hạn đó không được dài hơn thời hạn sàn của hạng thể chế ([Điều XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Giải quyết Kịp thời và Sàn Chống Trì hoãn*) và mục tiêu của cấp tương ứng trong [Tiểu lõi 16-B §3 Mục tiêu từng giai đoạn và Giới hạn ngoài](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)). Thời hạn được nêu dài hơn tự nó là một phát hiện.
      - Tuyến chỉ tồn tại trên giấy, tuyến không thể tiếp cận và tuyến không trả lời đúng hạn, mỗi tuyến đều là một phát hiện.
    - Nghĩa vụ vẫn thuộc các văn bản đó và được dẫn chiếu mà không nhắc lại. Sự kiện được phát hiện ở mục 3 đến 5 không được phát hiện lại ở đây.
 

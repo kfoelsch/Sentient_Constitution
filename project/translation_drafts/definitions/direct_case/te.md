@@ -5,7 +5,7 @@
 <details>
 <summary>ఆచరణ మార్గం</summary>
 
-- యజమాని: [అధ్యాయం పదహారు §5.1 స్వీకరణలు](../core_16.000_forum.md#51-intakes); [§4.3 సాధారణ వేదిక](../core_16.000_forum.md#43-default-venue)తో చదవాలి.
+- యజమాని: [అధ్యాయం పదిహేను §5.1 స్వీకరణలు](../core_15.000_forum.md#51-intakes); [§4.3 సాధారణ వేదిక](../core_15.000_forum.md#43-default-venue)తో చదవాలి.
 - వీటితో చదవండి: [సమీక్ష కేసు](forums_and_routing.md#defa215-review-case), [వేదిక కేసు రికార్డు](forums_and_routing.md#defa25-forum-case-record), [ప్రధాన ప్రయోజనాల ఆధారిత మార్గనిర్దేశం](forums_and_routing.md#defa214-primary-stakes-routing), [అధికార పరిధి](forums_and_routing.md#defa212-jurisdiction), [ప్రారంభించే స్థానం](governance_architecture.md#defa-s32-initiating-seat).
 
 </details>

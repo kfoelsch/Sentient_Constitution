@@ -5,9 +5,9 @@ Projet de traduction assistée par IA, non révisé. Source anglaise `definition
 <details>
 <summary><strong>Traçabilité</strong></summary>
 
-- Titulaire canonique : [Chapitre Vingt §8 Continuité des fonctions publiques et passation](../core_20.000_governance.md#8-continuity-of-public-functions-and-handover) (20.000 §8) (*cycle de financement des institutions publiques*).
+- Titulaire canonique : [Chapitre Dix-Neuf §8 Continuité des fonctions publiques et passation](../core_18.000_governance.md#8-continuity-of-public-functions-and-handover) (19.000 §8) (*cycle de financement des institutions publiques*).
 - Composante du groupe : aucune.
-- À lire avec le [Chapitre Sept §3 Ce qui rend un organisme indépendant](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Argent*) et le [Sous-core 20-G](../subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover) (*Passation des fonctions publiques*).
+- À lire avec le [Chapitre Sept §3 Ce qui rend un organisme indépendant](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Argent*) et le [Sous-core 19-G](../subcore_19.070_public_function_handover.md#subcore-19-g-public-function-handover) (*Passation des fonctions publiques*).
 
 </details>
 
@@ -19,7 +19,7 @@ Projet de traduction assistée par IA, non révisé. Source anglaise `definition
   - **Ce n’est pas une défense :** une période comptable arbitraire ne définit pas le cycle de financement de l’adoptant.
 - **Hors du champ :** la date de début de l’exercice budgétaire, fixée par les textes d’application adoptés ; et le montant de tout plancher de financement ou de toute réserve, qui relèvent du Chapitre Sept §3 et des textes adoptés.
 - **Dépend de :** aucun élément.
-- La règle figure au [Chapitre Vingt §8 Continuité des fonctions publiques et passation](../core_20.000_governance.md#8-continuity-of-public-functions-and-handover). Cette entrée énonce uniquement le sens du Chapitre Trois.
+- La règle figure au [Chapitre Dix-Neuf §8 Continuité des fonctions publiques et passation](../core_18.000_governance.md#8-continuity-of-public-functions-and-handover). Cette entrée énonce uniquement le sens du Chapitre Trois.
 
 <a id="funding-cycle-a"></a>
 - **Mesure et évaluation**

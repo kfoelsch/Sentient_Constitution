@@ -1,6 +1,6 @@
 <!-- locale: ta -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 1eaf951ef48be27056dee64aac2deb37a5692be322f2ab38b5019922efddad78 -->
+<!-- canonical-section-sha256: af05efbf1acde4d68463dd670a129c32313ff135e8497204da1045bad70e7bc8 -->
 <!-- source-title: 6.7.3 If Events Remove the Last Qualified Substitute -->
 <!-- source-anchor: #673-if-events-remove-the-last-qualified-substitute -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,6 +19,6 @@
 
   - **அதிகபட்ச காலங்கள்:** A அடுக்குக்கு 7 நாட்கள்; B-க்கு 14; C-க்கு 30; L-க்கு 60. இவை [§3.6](#36-if-a-system-charter-or-institutional-charter-is-missing) அட்டவணையிலுள்ள தீர்வுக் காலங்கள்.
 
-  - **A அடுக்கு அவசரநிலை:** உயிரோ தீவிர உரிமைகளோ ஆபத்தில் உள்ள A அடுக்கு அவசரநிலையில், இயல்புநிலைச் சோதனைக் காலம் 3 நாட்கள். இது [17 §5](core_17.000_forum_families_escalation_timeliness_support.md#time-scale-settings) (*கால அளவுகள்*) வழங்கும் பாதுகாப்புப் படி வரம்பு.
+  - **A அடுக்கு அவசரநிலை:** உயிரோ தீவிர உரிமைகளோ ஆபத்தில் உள்ள A அடுக்கு அவசரநிலையில், இயல்புநிலைச் சோதனைக் காலம் 3 நாட்கள். இது [17 §5](core_15.000_forum_families_escalation_timeliness_support.md#time-scale-settings) (*கால அளவுகள்*) வழங்கும் பாதுகாப்புப் படி வரம்பு.
 
   - **உருவாக்கச் சோதனை முடியும் வரை:** பதிலீட்டாளர் தனியாக எந்தக் கட்டுப்படுத்தும் நடவடிக்கையும் எடுக்க முடியாது.

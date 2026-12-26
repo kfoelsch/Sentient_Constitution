@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">সঙ্গে পড়ুন</span></strong></summary>
 
 - [**Article XXX** (*Timely Retrospective Review and Restorative Alignment*)](core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment)
-- [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXIX-B
+- [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXIX-B
 - [**Article XXVIII** (*Standing and Participation Status*)](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)
 - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) · XVII-B
 
@@ -38,7 +38,7 @@
 
 <br>
 
-*সহজ কথায়, XXIX অনুচ্ছেদ ন্যায়বিচারের অধিকারভিত্তি। লঙ্ঘন যাচাই হলে ন্যায্য প্রক্রিয়ায় লঙ্ঘন মোকাবিলা, সংশোধন ও প্রতিরোধ করতে হবে, যাতে ক্ষতি থামে, মেরামত হয় এবং পুনরাবৃত্তি কমে। ব্যবস্থা ঝুঁকির গুরুত্ব অনুযায়ী হবে। গুরুতর বিধিনিষেধে প্রমাণিত নিরাপত্তার প্রয়োজন, সময়সীমা ও ফেরার পথ চাই, ন্যায়বিচারের নামে কখনো হত্যা নয়। বিরোধ, উচ্চতর পর্যালোচনা ও সময়মতো সমাধান XXX অনুচ্ছেদে এবং জরুরি ব্যবস্থা অধ্যায় সতেরো §5.1-এ আছে।*
+*সহজ কথায়, XXIX অনুচ্ছেদ ন্যায়বিচারের অধিকারভিত্তি। লঙ্ঘন যাচাই হলে ন্যায্য প্রক্রিয়ায় লঙ্ঘন মোকাবিলা, সংশোধন ও প্রতিরোধ করতে হবে, যাতে ক্ষতি থামে, মেরামত হয় এবং পুনরাবৃত্তি কমে। ব্যবস্থা ঝুঁকির গুরুত্ব অনুযায়ী হবে। গুরুতর বিধিনিষেধে প্রমাণিত নিরাপত্তার প্রয়োজন, সময়সীমা ও ফেরার পথ চাই, ন্যায়বিচারের নামে কখনো হত্যা নয়। বিরোধ, উচ্চতর পর্যালোচনা ও সময়মতো সমাধান XXX অনুচ্ছেদে এবং জরুরি ব্যবস্থা অধ্যায় ষোলো §5.1-এ আছে।*
 
 এই অনুচ্ছেদ লঙ্ঘন যাচাই হওয়ার পর প্রযোজ্য ন্যায়বিচারের ন্যূনতম মান নির্ধারণ করে।
 

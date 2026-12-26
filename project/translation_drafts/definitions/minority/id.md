@@ -8,7 +8,7 @@ Draf terjemahan berbantuan AI, belum ditinjau. Sumber bahasa Inggris `definition
 <summary><strong><span style="color: #2563eb;">Jejak sumber</span></strong></summary>
 
 - Sumber hulu: Prinsip: [Bab Dua §3.1 Keadilan](../../../../../../../core_02.000_values_principles.md#31-fairness) (2.000 §3.1), terutama [Bab Dua §3.1.2 Manfaat dan Beban](../../../../../../../core_02.000_values_principles.md#312-benefits-and-burdens) (2.000 §3.1.2).
-- Sumber hilir: [Bab Dua Puluh Satu §3 Batas Minimum Non-Regresi](../../../../../../../core_21.000_non_regression.md#3-non-regression-floor) (21.000 §3) (*pertukaran kepentingan antarkelas*).
+- Sumber hilir: [Bab Dua puluh §3 Batas Minimum Non-Regresi](../../../../../../../core_19.000_non_regression.md#3-non-regression-floor) (20.000 §3) (*pertukaran kepentingan antarkelas*).
 - Baca bersama:
   - [Karakteristik yang Dilindungi](../../../../definitions/community_and_fairness.md#defp-s33-protected-characteristics),
   - [Keadilan Substantif](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness),

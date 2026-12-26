@@ -22,7 +22,7 @@
   - مسیرهای مشابه مشارکت ذی‌نفعان در نظام، نهاد یا حوزه تصمیم محدود متأثر طبق [وزن ذی‌نفع](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) و [انتخاب الزام‌آور ذی‌نفعان](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice).
 - **بذات خود محدود نمی‌کند:**
   - جایگاه [ذی‌نفع](definitions/collective_choice_and_association.md#defp-s61-stakeholder) یا شناسایی اینکه موجود حس‌مند به‌طور اساسی متأثر است؛
-  - مسیر **رأی‌دهی حکمرانی**، **انتخاب بنیادین قانون اساسی** یا انتخاب جمعی الزام‌آور مشابه با سازوکار مشروعیت طبق [فصل بیستم §۶.۱ استحقاق و صلاحیت](core_20.000_governance.md#61-entitlement-and-eligibility)؛
+  - مسیر **رأی‌دهی حکمرانی**، **انتخاب بنیادین قانون اساسی** یا انتخاب جمعی الزام‌آور مشابه با سازوکار مشروعیت طبق [فصل نوزدهم §۶.۱ استحقاق و صلاحیت](core_18.000_governance.md#61-entitlement-and-eligibility)؛
   - حداقل‌های کف حقوق، دسترسی حیاتی بقا یا مسیرهای حسابرسی، اعتراض و جبران الزامی قانون اساسی.
 
 **خطر و منافع حفاظت‌شده:**

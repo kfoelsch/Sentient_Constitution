@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 74e14dd30c436d57888250cd8ad1101c3c82d2bc7d6d589148420585a5e12fad -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: e28eabc595fa339fe83357b32d1efeba94d5f0185193448dfd1234f0cd31360e -->
 <!-- source-title: 6.3.4 Criteria Routing -->
 <!-- source-anchor: #634-criteria-routing -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -17,6 +17,6 @@ Les évaluateurs examinent ces schémas comme suit :
 
 [§6.3 Défaut de récusation du forum et participation à un collège partial](#63-forum-recusal-failure-and-biased-panel-participation) **ne** :
 - transforme tout litige de récusation en affaire d’examen des fautes anticonstitutionnelles ; ni
-- déplace les mécanismes de formation des collèges de **CF-16.410** (*Formation, divulgation, récusation et constitution licite du collège*), du **chapitre seize** ou de l’**article XXXI-C** (*Indépendance du Forum constitutionnel et examen externe*).
+- déplace les mécanismes de formation des collèges de **CF-15.410** (*Formation, divulgation, récusation et constitution licite du collège*), du **chapitre quinze** ou de l’**article XXXI-C** (*Indépendance du Forum constitutionnel et examen externe*).
 
-Il oriente l’évaluation du schéma vers les critères ACMD, les garanties procédurales et l’orientation prioritaire vers l’**Intégrité** de ce fichier et du **chapitre seize**.
+Il oriente l’évaluation du schéma vers les critères ACMD, les garanties procédurales et l’orientation prioritaire vers l’**Intégrité** de ce fichier et du **chapitre quinze**.

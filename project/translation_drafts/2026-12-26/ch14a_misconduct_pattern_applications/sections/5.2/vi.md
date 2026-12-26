@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 53832a1511ba3c8e35f91d1446950ddcb0348ff6795759991992eef84b7cc224 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: dfbae532949e5dae9b75774a8548e0c25c7ca4aa7400e1c81dc2ebc7b6676d48 -->
 <!-- source-title: 5.2 Unlawful or Unconstitutional Command Conduct -->
 <!-- source-anchor: #52-unlawful-or-unconstitutional-command-conduct -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,7 +19,7 @@
   - **Chương Mười Hai:**
     - [Chương Mười Hai §4.4.4](core_12.000_violation_consequences.md#444-collective-accountability) (12.000 §4.4.4) (*Trách nhiệm Giải trình Tập thể và Tham gia Mặc nhiên*);
     - [Chương Mười Hai §4.4.3](core_12.000_violation_consequences.md#443-duty-to-resist) (12.000 §4.4.3) (*Nghĩa vụ chống lại Chỉ dẫn Trái luật hoặc Vi hiến*).
-- Bối cảnh liêm chính và quản trị: [Chương Mười sáu](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) để định tuyến họ Liêm chính khi xác định cuối cùng Chương Mười Bốn là vấn đề chính; [Chương Hai Mươi](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000) khi thẩm quyền, quản lý hay tính chính đáng vai trò bị bóp méo trọng yếu; [Chương Bốn](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Sàn Quyền khi mệnh lệnh trái luật hay vi hiến ảnh hưởng quyền được bảo vệ, phản đối, xem xét hoặc khắc phục.
+- Bối cảnh liêm chính và quản trị: [Chương Mười lăm](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) để định tuyến họ Liêm chính khi xác định cuối cùng Chương Mười Bốn là vấn đề chính; [Chương Mười chín](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) khi thẩm quyền, quản lý hay tính chính đáng vai trò bị bóp méo trọng yếu; [Chương Bốn](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Sàn Quyền khi mệnh lệnh trái luật hay vi hiến ảnh hưởng quyền được bảo vệ, phản đối, xem xét hoặc khắc phục.
 - Đọc cùng:
   - **Trách nhiệm giải trình:**
     - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability),

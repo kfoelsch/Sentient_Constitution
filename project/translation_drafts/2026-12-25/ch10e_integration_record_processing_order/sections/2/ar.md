@@ -1,5 +1,5 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: 6d548d329a1f705a2f33831897260896bd62d655c7ba9557921717d1699ab55d -->
+<!-- source-file-sha256: 0584beb20e897e18b90222a0f3681c4e2a0ca1f7d15c8a90312db09272520a5d -->
 <!-- canonical-section-sha256: 1d36cd642f98cef1cfa436a296ccd3e83f91b03af9209f3a6d32060384cc0a11 -->
 <!-- source-title: 2. Why the Mechanics Are the Same for Every Adopter -->
 <!-- source-anchor: #2-why-the-mechanics-are-the-same-for-every-adopter -->

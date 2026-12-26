@@ -1,6 +1,6 @@
 <!-- locale: fr -->
 <!-- source-file-sha256: 9afd6b9242c04da1b47bbc495a89a8182bc279127cc66e6f36f213d09c10ed8d -->
-<!-- canonical-section-sha256: b928aae95232d0127bdae90b183685e33be0ed26c3f4d7c34bf4c030c618c891 -->
+<!-- canonical-section-sha256: 31b3468f3fa56cec21f13e994d92081a4f5168789915cb1355e7eaedbb5c5be2 -->
 <!-- source-title: 5.1 Capacity Figures and Thresholds -->
 <!-- source-anchor: #51-capacity-figures-and-thresholds -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,6 +22,6 @@ Tout organisme indépendant publie sa capacité de travail selon les conditions 
 - **Ce qu’ils déclenchent :**
   - **Personnel prêté :** l’Office public de remplacement prête des membres de son corps de réserve quand les chiffres approchent le seuil de capacité, selon [la sous-structure 7-M §6.2 Surveillance des effectifs](subcore_07.130_public_backup_office.md#62-watching-staffing) ;
   - **Renfort :** selon [§5 Capacité d’urgence et renfort](#5-emergency-capacity-and-surge), le renfort commence quand les chiffres dépassent le seuil de capacité et cesse quand ils passent sous le seuil d’alerte inférieur ; et
-  - **Transmission :** elle commence selon *Dépasse la capacité* dans [la sous-structure 20-G §4 Début d’une transmission](subcore_20.070_public_function_handover.md#4-starting-a-handover) lorsque ni le personnel prêté ni le renfort ne maintiennent l’organisme sous son seuil.
+  - **Transmission :** elle commence selon *Dépasse la capacité* dans [la sous-structure 19-G §4 Début d’une transmission](subcore_19.070_public_function_handover.md#4-starting-a-handover) lorsque ni le personnel prêté ni le renfort ne maintiennent l’organisme sous son seuil.
 
 La falsification des chiffres de capacité relève de *Contestation et lutte contre la manipulation* à [§5.2 Début et fin d’un renfort](#52-starting-and-ending-a-surge).

@@ -1,6 +1,6 @@
 <!-- locale: pt -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 22184d917bd6e7e2f69a6f979b93c6e555f3e59acb87c0a4d3f2a0333457fd9e -->
+<!-- canonical-section-sha256: 1ab80760ff364fb026bd682bc7ac24d4e0ded274651b38bf377762f9b65a0ba4 -->
 <!-- source-title: 5.1 What a System Charter States -->
 <!-- source-anchor: #51-what-a-system-charter-states -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@ Uma Carta do Sistema declara, em linguagem simples que os sencientes afetados e 
 
 3. **Atividades abrangidas:** as funções, os serviços, as autoridades e os domínios que reivindica.
 
-   - **Uma reivindicação, não uma concessão:** o documento declara a autoridade que a Parte Constituída já detém, sem concedê-la. A legitimidade dessa autoridade, inclusive quando se baseia numa Carta Constitucional, é decidida conforme 20 §3 Autorização e legitimidade da autoridade governante. [20 §3](core_20.000_governance.md#3-authorization-and-legitimacy-of-governing-authority)
+   - **Uma reivindicação, não uma concessão:** o documento declara a autoridade que a Parte Constituída já detém, sem concedê-la. A legitimidade dessa autoridade, inclusive quando se baseia numa Carta Constitucional, é decidida conforme 20 §3 Autorização e legitimidade da autoridade governante. [20 §3](core_18.000_governance.md#3-authorization-and-legitimacy-of-governing-authority)
 
 4. **Limites de escopo:** as atividades, autoridades e áreas materiais que ela não está autorizada a exercer.
 
@@ -23,7 +23,7 @@ Uma Carta do Sistema declara, em linguagem simples que os sencientes afetados e 
 
    - **Não é uma exclusão voluntária:** omitir um grupo desta lista não o retira do escopo. Um senciente que a Parte Constituída afeta materialmente conserva todas as proteções do Piso de Direitos, esteja ou não nomeado no documento; se a lista for mais estreita do que a dependência real, interpreta-se conforme essa dependência.
 
-6. **Premissas de classificação:** A classe ou nível de administração responsável adotado, com um [Ponteiro da Carta](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) para **CS-8.305** (mecanismo de classificação de sistemas), **8-A** (classificação de sistemas) e **CS-20.305** (administração responsável de sistemas críticos), quando aplicáveis.
+6. **Premissas de classificação:** A classe ou nível de administração responsável adotado, com um [Ponteiro da Carta](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) para **CS-8.305** (mecanismo de classificação de sistemas), **8-A** (classificação de sistemas) e **CS-19.305** (administração responsável de sistemas críticos), quando aplicáveis.
 
 7. **[Mapa de Funções da Carta](definitions/systems_institutions_charters.md#defc-s92-charter-role-map):** o Mapa de Funções da Carta ou um Ponteiro da Carta para o documento publicado que contenha esse mapa ([§6](#6-the-charter-role-map-and-standing-record-custody)).
 

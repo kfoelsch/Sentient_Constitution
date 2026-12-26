@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 8107d879e454c9a6626b47dab274e0c04454026281bb43e46ced0b9c65d0da02 -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
+<!-- canonical-section-sha256: 2f794a79d4997b966e0697655d19b4e5284a7440bad4db5d6b31d108e933c945 -->
 <!-- source-title: Article XXXIII-G: Non-Compliant Property and Systems; Voluntary Turnover Incentives -->
 <!-- source-anchor: #article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -41,8 +41,8 @@ Un plan documenté de transition d’adoption au titre de l’Article XXXIII-A (
 Toute privation ou tout programme d’incitation relevant de la transition d’adoption doit respecter les exigences suivantes :
 
 - le principe de contrainte la moins restrictive, limitée dans le temps et révisable, avec une **Nécessité** et une **Proportionnalité** démontrables ;
-- un avis et des motifs explicites fournis avec la mesure ou, si le report est strictement nécessaire, rétablis dans le délai de rétablissement de la contestation (Chapitre 17 §5), ainsi qu’une voie de contestation praticable ;
-- des garanties contre une application **discriminatoire**, **prétextuelle** ou **sélective** au titre des Articles VI-C et V-B et de l’Équité substantielle. · [Contrainte la moins restrictive, limitée dans le temps et révisable](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) · [17 §5 Résolution rapide](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) · [Équité substantielle](definitions/community_and_fairness.md#defp-s35-substantive-fairness)
+- un avis et des motifs explicites fournis avec la mesure ou, si le report est strictement nécessaire, rétablis dans le délai de rétablissement de la contestation (Chapitre 16 §5), ainsi qu’une voie de contestation praticable ;
+- des garanties contre une application **discriminatoire**, **prétextuelle** ou **sélective** au titre des Articles VI-C et V-B et de l’Équité substantielle. · [Contrainte la moins restrictive, limitée dans le temps et révisable](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) · [17 §5 Résolution rapide](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) · [Équité substantielle](definitions/community_and_fairness.md#defp-s35-substantive-fairness)
 
 Une privation ou restriction dont l’effet principal dépasse la correction, la restitution, la préservation ou la protection future déclenche l’Article XXIX-B (*Socles de restriction*).
 

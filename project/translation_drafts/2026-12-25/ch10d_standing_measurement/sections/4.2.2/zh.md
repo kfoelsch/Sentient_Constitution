@@ -1,5 +1,5 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: ea0ca0b79dfa47394eda875aa282c7e9e457e98ac85f36c69b6e38b8ea17ac8c -->
+<!-- source-file-sha256: b490b6dd860c73c0e127655e13b1c8c8f4dbb6d538b1011ab719b62659459dac -->
 <!-- canonical-section-sha256: 774997258706037cfcf9e7cc892211291fefa8319fbed3165aa6f0701135f567 -->
 <!-- source-title: 4.2.2 How the Way a Harm Was Caused Is Recorded -->
 <!-- source-anchor: #422-how-the-way-a-harm-was-caused-is-recorded -->

@@ -22,7 +22,7 @@
   - [이해관계자 가중치](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) 및 [구속력 있는 이해관계자 선택](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice)에 따른 해당 시스템, 기관 또는 한정된 결정 영역 내의 유사한 이해관계자 시스템 참여 경로.
 - **이것만으로 제한되지 않는 것**
   - [이해관계자](definitions/collective_choice_and_association.md#defp-s61-stakeholder) 지위 또는 실질적 영향을 받는다는 인정,
-  - [제20장 §6.1 권리와 적격성](core_20.000_governance.md#61-entitlement-and-eligibility)에 따른 **거버넌스 투표** 경로, **기초 헌법적 선택** 또는 유사 정당성 기제의 구속력 있는 집단 선택,
+  - [제19장 §6.1 권리와 적격성](core_18.000_governance.md#61-entitlement-and-eligibility)에 따른 **거버넌스 투표** 경로, **기초 헌법적 선택** 또는 유사 정당성 기제의 구속력 있는 집단 선택,
   - 권리의 최저선, 생존에 필수적인 접근, 헌법상 필요한 감사·이의제기·구제 경로.
 
 **위험과 보호되는 이익**

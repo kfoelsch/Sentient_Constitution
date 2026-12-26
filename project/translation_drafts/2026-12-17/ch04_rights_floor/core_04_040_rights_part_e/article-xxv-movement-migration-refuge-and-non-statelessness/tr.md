@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">İz</span></strong></summary>
 
 - XXIV fiziksel, yetki alanları ve rejimler arası hareket için Hak Tabanı karşılığıdır.
-- İşletim usulleri Yirmi Dördüncü Bölüm altında benimsenen uygulama metnine bırakılır. [24](core_24.000_incorporation.md)
+- İşletim usulleri Yirmi üçüncü Bölüm altında benimsenen uygulama metnine bırakılır. [24](core_22.000_incorporation.md)
 </details>
 
 <details>

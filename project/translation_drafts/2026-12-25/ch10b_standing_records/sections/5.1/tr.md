@@ -1,5 +1,5 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
 <!-- canonical-section-sha256: 3b44af3a725017d8c0b400ffd7a27684ed6375409c1706035fd3d88d93425d09 -->
 <!-- source-title: 5.1 Contribution Event Types -->
 <!-- source-anchor: #51-contribution-event-types -->

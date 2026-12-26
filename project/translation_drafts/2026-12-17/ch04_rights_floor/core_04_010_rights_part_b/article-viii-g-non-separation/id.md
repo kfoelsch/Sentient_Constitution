@@ -1,6 +1,6 @@
 <!-- locale: id -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: fbb7981ea0db8eed3253de79c38136a9314978ee84f68ca3c558da08a6913b81 -->
+<!-- canonical-section-sha256: cf4d3d788aaceae4854a6898dc04aeb2750772d44f8be50e036cf6b4be97afa9 -->
 <!-- source-title: Article VIII-G: Non-Separation -->
 <!-- source-anchor: #article-viii-g-non-separation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
 - Landasan hulu: Prinsip: [Bab Dua §7.1 Disiplin Pembatasan](core_02.000_values_principles.md#71-limitation-discipline), [§12.1.3 Proporsionalitas](core_02.020_interaction_interpretation.md#1213-proportionality) (reversibilitas dalam ketidakpastian), dan [§12.1.5 Prinsip Pembatasan Paling Tidak Membatasi, Berbatas Waktu, dan Dapat Ditinjau](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
-- Hilir: **VIII-A** (*Hubungan Keluarga dan Pengasuhan*); **VIII-E** (*Sentien turunan dan hubungan sistem induk*); **VIII-F** (*Sentien yang berkembang, kepentingan terbaik, dan kapasitas bertahap*); **XVII-E / XVII-F**; Bab Dua Puluh Satu.
+- Hilir: **VIII-A** (*Hubungan Keluarga dan Pengasuhan*); **VIII-E** (*Sentien turunan dan hubungan sistem induk*); **VIII-F** (*Sentien yang berkembang, kepentingan terbaik, dan kapasitas bertahap*); **XVII-E / XVII-F**; Bab Dua puluh.
 - Baca bersama: [Keluarga, pengasuhan, otonomi reproduktif, dan instansiasi](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) (rujukan kelompok topik); istilah Bab Tiga *Non-Pemisahan*.
 
 </details>
@@ -43,5 +43,5 @@ Pasal ini menetapkan batas minimum non-pemisahan. Pasal ini melindungi hubungan 
   - Pemisahan yang dikemas sebagai penghentian dukungan, purnatugas, pemulihan ke versi sebelumnya, atau konfigurasi ulang operasional juga diatur oleh kesinambungan Lantai Hak **Pasal XVII-E** (*Sistem Otonomi Tinggi dan Integritas Proses yang Dimediasi Alat*) / **Pasal XVII-F** (*Ketahanan dan Batas Dasar Pemulihan Diri*), dan tidak dikecualikan dari Pasal ini.
 - **Beban dan bukti:** pemisahan yang dibingkai sebagai langkah keselamatan atau pengelolaan risiko tetap tunduk pada uji yang sama. Beban pembuktian berada pada pihak yang menghendaki pemisahan dan bukti yang dapat diaudit wajib disediakan.
 - **Peninjauan dan pemulihan:**
-  - Pemisahan yang berlangsung lama atau berkepanjangan wajib menjalani peninjauan berkala menurut **Bab Dua Puluh Satu**.
+  - Pemisahan yang berlangsung lama atau berkepanjangan wajib menjalani peninjauan berkala menurut **Bab Dua puluh**.
   - Pemisahan yang keliru menimbulkan hak atas **Pemulihan dan Perbaikan** berdasarkan **Bab Tiga**.

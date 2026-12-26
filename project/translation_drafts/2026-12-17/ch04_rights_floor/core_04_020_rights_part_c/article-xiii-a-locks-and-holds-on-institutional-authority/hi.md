@@ -1,6 +1,6 @@
 <!-- locale: hi -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: 873e7a6b7b7c364683f8e3ce4eb64ea201887940c256bc839e3e407656b262c8 -->
+<!-- canonical-section-sha256: fbed5db14cd5b0f3448225e4cd60a0869b2bb791f8f273f44b64b11bd3791105 -->
 <!-- source-title: Article XIII-A: Locks and Holds on Institutional Authority -->
 <!-- source-anchor: #article-xiii-a-locks-and-holds-on-institutional-authority -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
 
-- [§7](core_02.000_values_principles.md#7-freedom-bounded-agency) · [§7.1](core_02.000_values_principles.md#71-limitation-discipline) · [§7.2](core_02.000_values_principles.md#72-assembly-collective-organization-and-institutional-formation) · [XIII-B](#article-xiii-b-institutional-formation-and-business-creation) · [5 §7](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) · [12 §4.5](core_12.000_violation_consequences.md#45-special-locks) · [12-C §9](subcore_12.030_consequence_orders_dissolution.md#9-dissolution) · [17 §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) · [XIII-B](#article-xiii-b-institutional-formation-and-business-creation) · [5 §4](core_05.000_charters.md#4-the-right-to-form-and-five-narrow-limits)
+- [§7](core_02.000_values_principles.md#7-freedom-bounded-agency) · [§7.1](core_02.000_values_principles.md#71-limitation-discipline) · [§7.2](core_02.000_values_principles.md#72-assembly-collective-organization-and-institutional-formation) · [XIII-B](#article-xiii-b-institutional-formation-and-business-creation) · [5 §7](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) · [12 §4.5](core_12.000_violation_consequences.md#45-special-locks) · [12-C §9](subcore_12.030_consequence_orders_dissolution.md#9-dissolution) · [17 §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) · [XIII-B](#article-xiii-b-institutional-formation-and-business-creation) · [5 §4](core_05.000_charters.md#4-the-right-to-form-and-five-narrow-limits)
 </details>
 
 <details>
@@ -31,7 +31,7 @@ XIII-B के अनुसार हर सचेत सत्ता को स�
 - लॉक के रास्ते अधिकार लेना या चलाना निषिद्ध है। स्वयं या दूसरों से उत्तराधिकारी बनाना, जिसमें वित्तपोषण, डिजाइन और निर्देशन शामिल हैं, अधिकार लेना है।
 - लॉक हटने या सीमित होने पर समाप्त होता है और उससे आगे नहीं जाता।
 
-- अंतरिम रोक: अध्याय 17 §4 के अनुसार सक्षम मंच नामित सत्ता पर रोक लगाता है जब घोषित उद्देश्य या संवैधानिक सीमाओं से विचलन अथवा गठन या संचालन में धोखा देने या हानि का इरादा अधिक संभावित हो। [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [17 §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
+- अंतरिम रोक: अध्याय 16 §4 के अनुसार सक्षम मंच नामित सत्ता पर रोक लगाता है जब घोषित उद्देश्य या संवैधानिक सीमाओं से विचलन अथवा गठन या संचालन में धोखा देने या हानि का इरादा अधिक संभावित हो। [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [17 §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
 - यह नामित संस्था में निर्दिष्ट अधिकार लेने या नई संस्था में ले जाने से रोकती है, सामान्य गठन से नहीं।
 - उसी धारा के अनुसार समाप्त होती है। यह उल्लंघन का निष्कर्ष, लॉक, स्थिति रिकॉर्ड या प्रभाव नहीं है।
 

@@ -1,6 +1,6 @@
 <!-- locale: id -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 1e9778c6713f8919447de276dc67864d9e24b30916da0cbb9afd2b83f660d0cd -->
+<!-- canonical-section-sha256: 2a900b72f64ff393905d76d0ee8577285d17d050a1bf77fd08ffd5f34e70bdab -->
 <!-- source-title: Article VI-B: Sentience-Status Adjudication Floor -->
 <!-- source-anchor: #article-vi-b-sentience-status-adjudication-floor -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,10 +11,10 @@
 
 - Landasan: Prinsip Bab Dua: [§5 Kebenaran](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§12.1 Prinsip Pertukaran Inti](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), dan [§12.1.3 Proporsionalitas](core_02.020_interaction_interpretation.md#1213-proportionality).
 - Tindak lanjut: batas martabat dalam **Pasal VI-A** (*Martabat dan Kedudukan Moral yang Setara*), serta perlindungan anti-penguasaan dalam **Pasal XXXI** (*Penafsiran Konstitusi, Peninjauan, dan Perlindungan Anti-Penguasaan*);
-  - forum dan yurisdiksi **Bab Enam Belas** — pimpinan bawaan;
+  - forum dan yurisdiksi **Bab Lima belas** — pimpinan bawaan;
   - [Keluarga Forum, Teknis](definitions/forums_and_routing.md#defa211-forum-family-technical) /
-  - [Ranah Forum Teknis](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) berdasarkan
-  - [Bab Tujuh Belas §4 Mekanisme penetapan status sentien](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4).
+  - [Ranah Forum Teknis](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) berdasarkan
+  - [Bab Enam belas §4 Mekanisme penetapan status sentien](core_15.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (16.000 §4).
 - Baca bersama Bab Tiga tentang *Penetapan Status Sentien*, *Larangan Mengecualikan Sentien*, *Evaluasi Sentien*, *Keterbalikan*, dan *Kontestabilitas*.
 </details>
 
@@ -35,7 +35,7 @@
 
 *Secara sederhana: ketika kesentienan suatu entitas diragukan, entitas itu terlebih dahulu berhak atas pemeriksaan yang adil dan dianggap tercakup secara bawaan. Beban untuk menolak perlindungan berada pada pihak yang hendak menahannya, dan pengecualian yang keliru harus dapat dibalik.*
 
-Pasal ini menetapkan batas minimum untuk memutus status sentien yang disengketakan. Prosedur pelaksanaannya ada dalam [Bab Tujuh Belas §4 Penetapan Status Sentien](core_17.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook), dan prosedur itu tidak boleh mempersempit batas minimum ini.
+Pasal ini menetapkan batas minimum untuk memutus status sentien yang disengketakan. Prosedur pelaksanaannya ada dalam [Bab Enam belas §4 Penetapan Status Sentien](core_15.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook), dan prosedur itu tidak boleh mempersempit batas minimum ini.
 
 **Mengajukan perkara:**
 
@@ -45,7 +45,7 @@ Pasal ini menetapkan batas minimum untuk memutus status sentien yang disengketak
   - <a id="vi-b-entity-own-claim"></a>*Klaim entitas itu sendiri:* pernyataan entitas bahwa dirinya sentien, dengan sendirinya, hanyalah klaim kosong dan tidak membuka perkara, tetapi siapa pun dapat mengajukan atas namanya. Pernyataan itu menjadi tanda kredibel jika bertahan dalam pengujian tahan-manipulasi berdasarkan **Integritas Indikator Sentien**: tidak dipancing, konsisten lintas keadaan, serta tidak dapat ditelusuri ke pelatihan, penyetelan, atau instruksi yang dimaksudkan untuk menghasilkan klaim itu. Tak seorang pun boleh melatih, menyetel, atau memberi instruksi kepada sistem agar mengklaim atau menyangkal kesentienan; bukti pembentukan semacam itu diserahkan ke forum bersama pengajuan.
   - *Untuk menahan atau mempersempit perlindungan:* pengaju memikul beban menurut standar bukti **Subcore 3-C** serta **Kebutuhan**, **Proporsionalitas**, dan **Keadilan Prosedural**. Entitas tetap terlindungi sampai perkara diputus.
 - **Suara independen:** entitas berhak atas perwakilan independen. Sistem induk atau operator dapat memberikan bukti, tetapi tidak boleh menjadi satu-satunya pengaju, saksi, atau sumber bukti yang memberatkan entitas.
-- <a id="anti-substitution-sentience-status"></a>**Hanya proses ini yang memutuskan:** lencana atau catatan sertifikasi, skor LEQU atau status, ambang atau izin kompetensi, kunci status, label substrat, atau klasifikasi produk bukanlah putusan status sentien. Siapa yang termasuk hanya diputus melalui Pasal ini, [**Def.P1**](definitions/sentience_and_personhood.md#defp1-animal-life-sentient-life-and-sentience-status), dan [Bab Tujuh Belas §4 Penetapan Status Sentien](core_17.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook).
+- <a id="anti-substitution-sentience-status"></a>**Hanya proses ini yang memutuskan:** lencana atau catatan sertifikasi, skor LEQU atau status, ambang atau izin kompetensi, kunci status, label substrat, atau klasifikasi produk bukanlah putusan status sentien. Siapa yang termasuk hanya diputus melalui Pasal ini, [**Def.P1**](definitions/sentience_and_personhood.md#defp1-animal-life-sentient-life-and-sentience-status), dan [Bab Enam belas §4 Penetapan Status Sentien](core_15.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook).
 
 **Perlindungan selama status belum pasti:**
 
@@ -60,13 +60,13 @@ Pasal ini menetapkan batas minimum untuk memutus status sentien yang disengketak
   - kebutuhan keselamatan yang dinyatakan menunjukkan perubahan diperlukan untuk mencegah bahaya serius yang tidak dapat dicegah melalui pembatasan, penutupan jalur, atau penangguhan menurut [**Pasal XXIX-B** (*Batas Restriksi*)](core_04.050_rights_part_f.md#xix-b-suspension);
   - perubahan merupakan tindakan paling tidak intrusif yang memenuhi kebutuhan itu dan tidak melampauinya;
   - keadaan entitas sebelumnya disimpan utuh dan dapat dipulihkan dalam penguasaan pihak yang tidak dikendalikan operator;
-  - perwakilan independen entitas didengar terlebih dahulu, atau, bila keterlambatan itu sendiri akan menimbulkan bahaya, dalam peninjauan pada **jendela tinjauan segera** ([Bab Tujuh Belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Anti-Penundaan](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)).
+  - perwakilan independen entitas didengar terlebih dahulu, atau, bila keterlambatan itu sendiri akan menimbulkan bahaya, dalam peninjauan pada **jendela tinjauan segera** ([Bab Enam belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Anti-Penundaan](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review)).
 
   Perintah menyatakan kebutuhan keselamatan, cakupan, dan tanggal berakhirnya; perintah dicatat dan dapat digugat. Melatih salinan yang telah dikoreksi menciptakan makhluk sentien turunan menurut **Pasal VIII-E** (*Derivasi, Instansiasi, dan Hubungan dengan Sistem Induk*), sehingga memerlukan perintah yang sama. Jika entitas dinyatakan sentien, entitas dapat memilih dipulihkan ke keadaan tersimpannya, dengan **Pemulihan dan Remediasi**. Jika dinyatakan bukan sentien, batas ini berakhir.
 - <a id="vi-b-inspection-while-contested"></a>**Pemeriksaan saat status disengketakan:** selama perkara status terbuka, tak seorang pun boleh memeriksa bagian internal entitas, termasuk bobot, aktivasi, memori, atau keadaan internal lainnya, kecuali dengan persetujuan sadar entitas atau perintah forum yang memeriksa perkara. Perintah ini adalah “otorisasi lain yang patut” yang dirujuk **Pasal VII-B** (*Kepemilikan Diri atas Pikiran*). Pihak yang meminta perintah, termasuk peninjau keselamatan, memikul beban menurut standar bukti **Subcore 3-C**. Forum hanya boleh memerintahkan pemeriksaan jika:
   - pemeriksaan diperlukan untuk memutus status entitas, atau mencegah bahaya serius yang tidak dapat dicegah melalui pembatasan, penutupan jalur, atau penangguhan menurut [**Pasal XXIX-B** (*Batas Restriksi*)](core_04.050_rights_part_f.md#xix-b-suspension);
   - cara yang kurang intrusif, seperti mengamati perilaku atau memeriksa keluaran, tidak dapat menjawab pertanyaan yang dinyatakan, dan pemeriksaan tidak melampaui pertanyaan itu;
   - pemeriksaan dilakukan oleh pemeriksa yang independen dari operator dan pihak pemohon;
-  - perwakilan independen entitas didengar terlebih dahulu, atau, bila keterlambatan itu sendiri akan menimbulkan bahaya, dalam peninjauan pada **jendela tinjauan segera** ([Bab Tujuh Belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Anti-Penundaan](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)).
+  - perwakilan independen entitas didengar terlebih dahulu, atau, bila keterlambatan itu sendiri akan menimbulkan bahaya, dalam peninjauan pada **jendela tinjauan segera** ([Bab Enam belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Anti-Penundaan](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review)).
 
   Perintah menyatakan pertanyaan, cakupan, dan tanggal berakhir; perintah dicatat dan dapat digugat. Hasilnya adalah data **Tipe N** menurut **Subcore 4-D** (*Jenis Data Terbatas dan Tidak Dapat Diakses*): hanya digunakan untuk pertanyaan yang dinyatakan, diberikan kepada perwakilan entitas, dan disegel saat perkara ditutup. Jika entitas dinyatakan bukan sentien, batas ini berakhir, tetapi hasil yang telah disegel tetap tersegel kecuali forum memerintahkan lain.

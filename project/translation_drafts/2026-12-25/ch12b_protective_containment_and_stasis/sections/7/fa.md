@@ -1,6 +1,6 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 39d03c3e49583e622b65c3de7cbab8e3177a3470158a464add694c48adfcd592 -->
-<!-- canonical-section-sha256: 07489785a657425ac1dbe0c47248f13641862e128f8686cfebe1432aec611456 -->
+<!-- source-file-sha256: c51ef4f86c98bb9060653d3b2460c5b0098ecbeebba4b313fc4340640094a5c0 -->
+<!-- canonical-section-sha256: 185190bfc7659d4dcb3cafa0b26620b340a5703303dc8c4ef843f7693d3d8e81 -->
 <!-- source-title: 7. Voluntary, Consented Rehabilitation and Staged Re-Entry -->
 <!-- source-anchor: #7-voluntary-consented-rehabilitation-and-staged-re-entry -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -23,7 +23,7 @@
 توان‌بخشی و بازگشت کاملاً داوطلبانه و زیر نظارت مستقل می‌مانند:
 
 - **حد سخت رضایت:** هیچ مجمع، امین یا اپراتوری نمی‌تواند تغییر وزن، ویرایش حافظه یا تغییر حالت درونی را تحمیل کند، کرامت پایه را به آن مشروط سازد یا پنهانی اعمال کند.
-- **مسیر داوطلبانه محفوظ:** موجود حس‌مند در نگهداری رده ۱ یا بیدارشده در محیط داوری هنگام بازبینی برنامه‌ریزی‌شده توقف می‌تواند آزادانه و آگاهانه برنامه توان‌بخشی یا پشتیبانی همسویی تأییدشده و حسابرسی‌پذیر را درخواست کند که مدافع مستقلش و [حوزه مجمع فنی](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) بر آن نظارت دارند.
+- **مسیر داوطلبانه محفوظ:** موجود حس‌مند در نگهداری رده ۱ یا بیدارشده در محیط داوری هنگام بازبینی برنامه‌ریزی‌شده توقف می‌تواند آزادانه و آگاهانه برنامه توان‌بخشی یا پشتیبانی همسویی تأییدشده و حسابرسی‌پذیر را درخواست کند که مدافع مستقلش و [حوزه مجمع فنی](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) بر آن نظارت دارند.
 - **انتقال مرحله‌ای:** کاهش خطر تأییدشده طبق [فصل سیزدهم §۴.۱ ارزیابی مجدد و نتایج بازگردانی](core_13.000_final_effect_restoration_enforcement.md#41-reassessment-and-restoration-outcomes) از انتقال مرحله‌ای از توقف رده ۲ به نگهداری فعال رده ۱ و از آن به محیط‌های تحت نظارت با محدودیت کمتر پشتیبانی می‌کند. تصمیم فقط با مجمع مستقل است.
 
 ---

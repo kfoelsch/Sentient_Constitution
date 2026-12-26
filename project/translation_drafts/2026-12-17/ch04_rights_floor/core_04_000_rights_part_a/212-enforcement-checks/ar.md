@@ -1,4 +1,4 @@
-<!-- Locale: ar | Source file SHA: 0fd6188fd59d83e0d84a1b26c8f77d56db1e3e7b3b94d95a1446343eafaa5f0e | Section SHA: 6f01edf25876e324e220dcf4a3e3383ccc8c57b8e0929497d9d45fec6254ee9f | Source title: Enforcement Checks | Source anchor: #212-enforcement-checks | AI-assisted, unreviewed -->
+<!-- Locale: ar | Source file SHA: 0fd6188fd59d83e0d84a1b26c8f77d56db1e3e7b3b94d95a1446343eafaa5f0e | Section SHA: c50689381faf21e668f4a07cd3648eef14e379e65256ef0ebdc4d241164bac2a | Source title: Enforcement Checks | Source anchor: #212-enforcement-checks | AI-assisted, unreviewed -->
 
 <a id="212-enforcement-checks"></a>
 ##### 2.1.2 فحوص الإنفاذ

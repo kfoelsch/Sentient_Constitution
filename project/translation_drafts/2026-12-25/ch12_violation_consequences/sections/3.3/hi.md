@@ -1,5 +1,5 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
 <!-- canonical-section-sha256: 28eb4213a2c0efbf54fcfd609b35b0a3fd785cd78c650d99a2c45b41a00f558e -->
 <!-- source-title: 3.3 Voluntary Public Accountability Expression -->
 <!-- source-anchor: #33-voluntary-public-accountability-expression -->

@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 60c7491a897a97b7bfdc274b8c25e086ab5ccb7522ce3afd34dadf53b21feae5 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: f7393408e3393d210dc9575f56d7a3cfc955af67c53c8843609be3ec356517af -->
 <!-- source-title: 8. Handling a Standing Record -->
 <!-- source-anchor: #8-handling-a-standing-record -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,12 +28,12 @@
   - **Khiếu nại:**
     - [Khả năng Phản đối](definitions/accountability_and_redress.md#defa-s17-contestability) and
     - [Điều XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*khiếu nại Hồ sơ được ghi và chuyển trước mọi đơn*);
-    - [Chương Mười Sáu §5](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (16.000 §5) (*khiếu nại Hồ sơ khi đến diễn đàn*);
+    - [Chương Mười lăm §5](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (15.000 §5) (*khiếu nại Hồ sơ khi đến diễn đàn*);
   - **Thời hạn và bản sao:**
-    - [Chương Mười Bảy §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*thời hạn theo mức mà lưu giữ không được kéo dài*) and
+    - [Chương Mười sáu §5](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*thời hạn theo mức mà lưu giữ không được kéo dài*) and
     - [Điều XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) (*điều bản sao Hồ sơ của chính chủ thể có thể bỏ*);
     - [Điều XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Giải quyết Kịp thời và Sàn Chống Trì hoãn*); and
-    - [Tiểu lõi 17-D §4 Lớp Lưu giữ và Sao lưu Vật lý](subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) (*Hồ sơ Thiết yếu và nơi lưu bản sao vật lý*).
+    - [Tiểu lõi 16-D §4 Lớp Lưu giữ và Sao lưu Vật lý](subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) (*Hồ sơ Thiết yếu và nơi lưu bản sao vật lý*).
 - Liên kết hạ nguồn: [Tiểu lõi 10-D §3 Câu hỏi 2 chỉ đo Hồ sơ được ghi theo §7 và mục này](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it); [Tiểu lõi 10-F Tích hợp Địa vị](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*tác động Câu hỏi 3 truy đến hồ sơ có quy thuộc*).
 
 </details>

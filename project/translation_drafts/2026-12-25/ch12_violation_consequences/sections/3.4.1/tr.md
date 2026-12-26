@@ -1,6 +1,6 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: 654d625104f48fcc1582863af7b19510bde92053e9c358f00267159696ec3414 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: aa4d14eeda669d6f471cc715306523953a8bd05da0063c1a4e4852d7757adda3 -->
 <!-- source-title: 3.4.1 Opened-Remedy Precondition -->
 <!-- source-anchor: #341-opened-remedy-precondition -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,6 +19,6 @@
   - finansman kaynağı; ve
   - başlangıç tarihi.
 - **Gerekli olmayan:** giderimin tamamlanması. Açılmış giderim kaydı gerekir.
-- **Kapsam dışı:** [On Yedinci Bölüm §4 Geçici koruma](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) kapsamındaki geçici koruma tedbirleri, bir kısıtlama olmadığı için açık giderim kaydı gerektirmeyen [Geçici Bekletme](definitions/accountability_and_redress.md#defa-s113-interim-hold) dahil.
-- <a id="341-special-locks-urgency-bridge"></a>**Özel kısıtlamalar:** bu ön koşul [§4.5 Özel kısıtlamalar](#45-special-locks) kapsamındaki özel kısıtlamalar için de geçerlidir. Giderim kaydını beklemek ciddi zarar riski doğuruyorsa özel kısıtlama önce uygulanabilir, ancak aynı doğrulanmış tespit için giderim kaydı **ivedi inceleme süresi** içinde açılmalıdır ([Bölüm On Yedi §5 Zamanında çözüm, maddilik düzeyleri ve gecikme karşıtı disiplin](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)). Açılmazsa kısıtlama sonraki hükme göre kusurludur. Uygulama kararı bekleyemeyecek zararı kaydeder.
-- **Kusurlu kısıtlama:** açık giderim kaydı olmadan uygulanan kısıtlama kusurludur ve [Bölüm On Yedi §5 Zamanında çözüm, maddilik düzeyleri ve gecikme karşıtı disiplin](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) düzey süresi içinde düzeltilmeli veya geçici koruma kapsamına daraltılmalıdır.
+- **Kapsam dışı:** [On altıncı Bölüm §4 Geçici koruma](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection) kapsamındaki geçici koruma tedbirleri, bir kısıtlama olmadığı için açık giderim kaydı gerektirmeyen [Geçici Bekletme](definitions/accountability_and_redress.md#defa-s113-interim-hold) dahil.
+- <a id="341-special-locks-urgency-bridge"></a>**Özel kısıtlamalar:** bu ön koşul [§4.5 Özel kısıtlamalar](#45-special-locks) kapsamındaki özel kısıtlamalar için de geçerlidir. Giderim kaydını beklemek ciddi zarar riski doğuruyorsa özel kısıtlama önce uygulanabilir, ancak aynı doğrulanmış tespit için giderim kaydı **ivedi inceleme süresi** içinde açılmalıdır ([Bölüm On altı §5 Zamanında çözüm, maddilik düzeyleri ve gecikme karşıtı disiplin](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review)). Açılmazsa kısıtlama sonraki hükme göre kusurludur. Uygulama kararı bekleyemeyecek zararı kaydeder.
+- **Kusurlu kısıtlama:** açık giderim kaydı olmadan uygulanan kısıtlama kusurludur ve [Bölüm On altı §5 Zamanında çözüm, maddilik düzeyleri ve gecikme karşıtı disiplin](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) düzey süresi içinde düzeltilmeli veya geçici koruma kapsamına daraltılmalıdır.

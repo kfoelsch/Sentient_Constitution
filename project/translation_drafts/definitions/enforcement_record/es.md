@@ -4,8 +4,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trazabilidad</span></strong></summary>
 
-- Responsable canónico: [Subcore 19-A §3.1 Decidir si se actúa](../subcore_19.010_special_enforcement.md#enforcement-record) (26.000 §3.1) (*Registro de ejecución*).
-- Fuente superior: **Artículo XXIX** (*Justicia tras una infracción verificada*); [Capítulo Diecinueve §8 Remisión a la ejecución especial](../core_19.000_enforcement.md#8-routing-to-special-enforcement) (19.000 §8).
+- Responsable canónico: [Subcore 17-A §3.1 Decidir si se actúa](../subcore_18.010_special_enforcement.md#enforcement-record) (26.000 §3.1) (*Registro de ejecución*).
+- Fuente superior: **Artículo XXIX** (*Justicia tras una infracción verificada*); [Capítulo Dieciocho §8 Remisión a la ejecución especial](../core_17.000_enforcement.md#8-routing-to-special-enforcement) (18.000 §8).
 - Componente del grupo: ninguno.
 - Leer junto con:
   - [Registro del caso del foro](forums_and_routing.md#defa25-forum-case-record),
@@ -35,10 +35,10 @@
   - **Fuera del ámbito:**
     - el resultado y las determinaciones que lleva a cabo, que establece la decisión sobre el fondo;
     - una [Suspensión provisional](accountability_and_redress.md#defa-s112-interim-hold), que limita una autoridad mientras se verifican los hechos; y
-    - los mínimos para cada medida, que establece el [Subcore 19-A](../subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) —
+    - los mínimos para cada medida, que establece el [Subcore 17-A](../subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement) —
     esos asuntos corresponden a sus propios apartados, no a esta entrada.
-  - La impugnación se dirige al Registro de Permanencia en que se basa, conforme al [Capítulo Dieciséis §5.5 Impugnaciones de los Registros de Permanencia](../core_16.000_forum.md#55-contests-of-standing-records), no al Registro de ejecución ni a una medida concreta.
-  - La regla figura en [Subcore 19-A §3.1 Decidir si se actúa](../subcore_19.010_special_enforcement.md#enforcement-record); esta entrada recoge únicamente el significado del Capítulo Tres.
+  - La impugnación se dirige al Registro de Permanencia en que se basa, conforme al [Capítulo Quince §5.5 Impugnaciones de los Registros de Permanencia](../core_15.000_forum.md#55-contests-of-standing-records), no al Registro de ejecución ni a una medida concreta.
+  - La regla figura en [Subcore 17-A §3.1 Decidir si se actúa](../subcore_18.010_special_enforcement.md#enforcement-record); esta entrada recoge únicamente el significado del Capítulo Tres.
 <a id="enforcement-record-a"></a>
 - **Cómo medir y evaluar**
   - **Medida principal:** [Familia de medición de la rendición de cuentas](apex_accountability_leg.md#measuring-accountability) — *¿Las estructuras de incentivos, el poder de mercado y la obligación de responder mantienen vigentes los deberes?*

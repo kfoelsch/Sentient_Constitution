@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 -->
-<!-- canonical-section-sha256: a24e780bd8be26a6f1802d3c1b9e0e19196d26b4d1e6a4731b3a2105552dd8f3 -->
+<!-- canonical-section-sha256: 6a5d4b6cb9fc184905dc69369937e79a89dfff15c7b5628397d5f6334d89e602 -->
 <!-- source-title: Article XXXII-B: Periodic Revalidation and Transparent Change -->
 <!-- source-anchor: #article-xxxii-b-periodic-revalidation-and-transparent-change -->
 
@@ -30,5 +30,5 @@
 - **Article XXVI** (*武力の行使、軍事力、自律的な強制システム*);
 - **Article XXVII** (*安全保障、情報活動、秘密権力、対諜報*); and
 - **Article XXVIII** (*地位と参加*).
-- **Material-change record:** 重要な変更には、公的な理由、予想される影響、該当する場合は第21章から第23章との整合性を記録しなければならない。
-- **Anti-bypass:** Under the [**Constitutional No-Bypass Principle**](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle), 憲法上の迂回禁止原則に従い、変更を利用して権利の最低基準や憲法を適法に変更する規則を回避してはならない。実質的な変更を緊急・実施・管理の仕組みに通すことも禁じる。これには感覚を持つ存在を中心とする教育を受ける権利と平等な基本権、教育機会の平等と差別禁止の保障、該当する場合の第21章から第23章の改正・批准規則が含まれる。
+- **Material-change record:** 重要な変更には、公的な理由、予想される影響、該当する場合は第20章から第22章との整合性を記録しなければならない。
+- **Anti-bypass:** Under the [**Constitutional No-Bypass Principle**](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle), 憲法上の迂回禁止原則に従い、変更を利用して権利の最低基準や憲法を適法に変更する規則を回避してはならない。実質的な変更を緊急・実施・管理の仕組みに通すことも禁じる。これには感覚を持つ存在を中心とする教育を受ける権利と平等な基本権、教育機会の平等と差別禁止の保障、該当する場合の第20章から第22章の改正・批准規則が含まれる。

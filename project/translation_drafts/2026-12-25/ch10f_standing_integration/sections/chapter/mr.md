@@ -1,6 +1,6 @@
 <!-- locale: mr -->
-<!-- source-file-sha256: 49f645030920b11f2b721a885aff1d23f1fb3adb6e56fcbc25ca1f2389e8038b -->
-<!-- canonical-section-sha256: b306ab2bea0ed3f6b138580cfdf0e82951db493b1c7b5f74a9f84b4ac3686f09 -->
+<!-- source-file-sha256: b0e50d974aad8a2dca24f0a82fd224d9bcecdc653fed7e81e84ce673043bfbe8 -->
+<!-- canonical-section-sha256: f8b995ab34ea65fd3ce2492d3f84b96180f7f3a24da124d9715694cb590a96e0 -->
 <!-- source-title: SUBCORE 10-F: STANDING INTEGRATION — QUESTION 3, WHAT FOLLOWS? -->
 <!-- source-anchor: #subcore-10-f-standing-integration--question-3-what-follows -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -30,7 +30,7 @@
   - ही फाइल (उपप्रकरण 10-F): प्रश्न ३ चा उद्देश व भूमिका, निश्चित इनपुट, एकत्रीकरण नोंद व निर्णयक्रम, आणि वर्णक व जोडांचे प्रमाणीकरण.
 - **पुढील व नंतरचे संदर्भ:**
   - पुढे येथे: [प्रकरण अकरावे](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) (*योगदानाचे परिणाम*); [प्रकरण बारावे](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (*निवारण, दुरुस्ती व कुलपे*); [प्रकरण तेरावे](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) (*अंतिम स्थान परिणाम, पुनर्स्थापना व अंमलबजावणीचे वास्तव*).
-  - पुढील संदर्भ: [प्रकरण चौदावे](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*फक्त नामनिर्देशन*); [सोळावे प्रकरण](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*मंचाचे पर्यवेक्षण*); [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*निवारण प्रणाली व संस्थात्मक दादक्षमता*).
+  - पुढील संदर्भ: [प्रकरण चौदावे](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*फक्त नामनिर्देशन*); [पंधरावे प्रकरण](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*मंचाचे पर्यवेक्षण*); [CI-18.210](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity) (*निवारण प्रणाली व संस्थात्मक दादक्षमता*).
 - **उदाहरणे:**
   - उदाहरणे (नवा नियम जोडत नाहीत), यामधील [CJS-14.105 उपयोग उदाहरणे](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes):
     - [CJS-14.105 §10 प्रश्न ३ मार्गनिर्देशन नमुने](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns); आणि

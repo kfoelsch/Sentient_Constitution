@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 58ad0dd390c35a7f48584357beee2da372545bfc1829c8aabf43b3a0d17afe79 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: cc2ce7e0e9cfc4ffebaf0ecc5be1eccefb6eef9cba4f690f6198e70fbd1d6315 -->
 <!-- source-title: SUBCORE 14-A: ANTI-CONSTITUTIONAL MISCONDUCT — PATTERN APPLICATIONS AND CRITERIA ROUTING -->
 <!-- source-anchor: #subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@
 > - **所管移動防止規則：**副中核14-Aは第14章のACMD基準、適用規則、適正手続保障を再掲しない。フォーラム、制度、機関の運用上の仕組みは所管章に残る。
 >
 > **上流：**[第14章](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)（*指定基準と保障*）；記載箇所では副中核10-Fの問い3の制限経路ロックの二層反映。
-> **下流：**最終ACMD後の副中核10-Fの地位効果統合、第16章のフォーラム経路づけと認証。
+> **下流：**最終ACMD後の副中核10-Fの地位効果統合、第15章のフォーラム経路づけと認証。
 
 </details>
 

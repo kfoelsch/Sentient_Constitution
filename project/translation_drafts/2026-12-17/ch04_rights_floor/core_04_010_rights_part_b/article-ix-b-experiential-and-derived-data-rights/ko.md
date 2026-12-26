@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 7f7c20e3d0ef7347849c5a797811d961187430a08048ea6ee704963ee5717fcd -->
+<!-- canonical-section-sha256: d168860d4e8d4a537b5b61ee8adf25f4e628a2ed47763e4dd818d7cba28af713 -->
 <!-- source-title: Article IX-B: Experiential and Derived Data Rights -->
 <!-- source-anchor: #article-ix-b-experiential-and-derived-data-rights -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -60,4 +60,4 @@
 - **[데이터 유형](subcore_04.010_data_types.md#subcore-4-a-data-types) / [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*정보 유형과 처리*)**의 데이터 분류 요건;
 - 비례성 (**제2장**, *헌법 충돌 해결 절차* 및 채택된 거버넌스 시행 규정);
 - 데이터가 정보권에 들어오는 경우 **제IX-C조** (*진실한 출판 및 고영향 출판 제한*)에 따른 출판의 진실성, 귀속, 맥락 보존 의무;
-- 채택된 시행 문서와 [제24장](core_24.000_incorporation.md)의 편입 규칙이 정하는 감사 가능성 및 책무 제약. 
+- 채택된 시행 문서와 [제23장](core_22.000_incorporation.md)의 편입 규칙이 정하는 감사 가능성 및 책무 제약. 

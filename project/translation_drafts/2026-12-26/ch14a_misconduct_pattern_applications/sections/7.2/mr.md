@@ -1,6 +1,6 @@
 <!-- locale: mr -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 952c3f71fdd22e38754bf2080912d1ee08d558738884fef1c73b6c5d005fa190 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 742706d910cf45821fa771932f88c7e5b1491b7fd5bcdb0c8193476a1c69b556 -->
 <!-- source-title: 7.2 Infrastructure Denial, Destruction, or Dependency Cutoff Conduct -->
 <!-- source-anchor: #72-infrastructure-denial-destruction-or-dependency-cutoff-conduct -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -24,7 +24,7 @@
       - [अनुच्छेद XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*विश्वसनीयता व विश्वासार्हतेची मूलरेषा*),
       - [अनुच्छेद XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*लेखापरीक्षण, पारदर्शकता व स्वतंत्र पडताळणी*), आणि स्वीकारलेल्या
     - **विश्वस्तता:**
-      - **[CS-20.305 — अत्यावश्यक प्रणालीची विश्वस्तता](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)**, **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*प्रणाली जीवनचक्र*), आणि **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*प्रणाली वर्गीकरण यंत्रणा*) आणि [उपमूल 8-A — प्रणाली वर्गीकरण](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** ठोस संबंध असेल तेथे पायाभूत सुविधा, अवलंबित्व, विश्वासार्हता व वर्गीकरण नियंत्रणे.
+      - **[CS-19.305 — अत्यावश्यक प्रणालीची विश्वस्तता](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)**, **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*प्रणाली जीवनचक्र*), आणि **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*प्रणाली वर्गीकरण यंत्रणा*) आणि [उपमूल 8-A — प्रणाली वर्गीकरण](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** ठोस संबंध असेल तेथे पायाभूत सुविधा, अवलंबित्व, विश्वासार्हता व वर्गीकरण नियंत्रणे.
 - **संबंधित नमुने व मार्गनिर्देशन:**
   - संबंधित नमुने: [§7.1](#71-concentration-based-subversion-criteria-interaction) जेथे पायाभूत सुविधांवरील नियंत्रणामुळे ताबा किंवा अवलंबित्वाचा गैरवापर होतो; [§5.2](#52-unlawful-or-unconstitutional-command-conduct) जेथे वर्तनाचा आदेश दिला जातो, स्वयंचलित केले जाते किंवा तांत्रिकरीत्या लागू केले जाते; [§6.2](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) जेथे पायाभूत सुविधांशी संबंधित वर्तनाचे उत्तरदायित्व दडपले जाते.
   - विषय मार्गनिर्देशन (सोबत वाचन अनिवार्य): [बारावे प्रकरण §4.5 विशेष कुलपे](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*पायाभूत सुविधा नाकारणे किंवा अवलंबित्व तोडणे यांसाठी प्रश्न 3 चे नियंत्रित मार्ग कुलूप मार्गनिर्देशन — केवळ सामान्य कुलपे*).

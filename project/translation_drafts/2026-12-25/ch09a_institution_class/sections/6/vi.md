@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 0001dd51af3c357b0519d7ab8810c05abf9dd7ea2016bd9f60feb22237e1f736 -->
-<!-- canonical-section-sha256: 7be97f9e2a6518de4b8ce409b5b154b939205c3c8e409aec6c382a822ba635d8 -->
+<!-- source-file-sha256: f3344c49915409bdf5b707fb699b18cd45f1fc4891649dc50d2cf7f55a3c4f89 -->
+<!-- canonical-section-sha256: 7fd47c7ab5be843b2abac64e9f74980656296a16ad22135da6b491b2d083076a -->
 <!-- source-title: 6. Classification as Steward -->
 <!-- source-anchor: #6-classification-as-steward -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,14 +13,14 @@
 
 - Liên kết thượng nguồn:
   - **Soạn thảo và vai trò:**
-    - [CJS-24.105 §8](corpus_joint_structure/cjs_24.105_drafting_contracts.md#cjs-24105-8-two-layer-definition-contract-binding-abstraction--owner-detail) (*Hợp đồng định nghĩa hai lớp (khái quát ràng buộc và chi tiết của bên sở hữu)*);
+    - [CJS-23.105 §8](corpus_joint_structure/cjs_23.105_drafting_contracts.md#cjs-23105-8-two-layer-definition-contract-binding-abstraction--owner-detail) (*Hợp đồng định nghĩa hai lớp (khái quát ràng buộc và chi tiết của bên sở hữu)*);
     - [CJS-3.105 §0](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-0-cross-band-role-definition-preface-and-standing-competency-bar-and-clearance-interface) (*Lời dẫn định nghĩa vai trò*);
     - [Bên quản thủ Hệ thống Trọng yếu](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward);
     - [Vai trò quản thủ](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#stewardship-role);
   - **Các hạng:**
     - [Tiểu lõi 8-A §6 Các loại phụ thuộc](subcore_08.010_system_classification.md#6-dependency-types-dep-ap);
     - [Tiểu lõi 8-A §4 Xác định Hạng Hệ thống](subcore_08.010_system_classification.md#4-finding-the-system-class).
-- Liên kết hạ nguồn: [§7 Các cấp độ trọng yếu của quản thủ](#7-stewardship-criticality-levels); [CS-20.305 §13 Quan hệ với các hạng hệ thống](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-13-relationship-to-system-classes).
+- Liên kết hạ nguồn: [§7 Các cấp độ trọng yếu của quản thủ](#7-stewardship-criticality-levels); [CS-19.305 §13 Quan hệ với các hạng hệ thống](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes).
 - Đọc cùng:
   - [Tiểu lõi 8-A §3.3 Khung thời gian sinh tồn](subcore_08.010_system_classification.md#33-survival-timeframes), [Tiểu lõi 8-G §9.1 Thất bại và khả năng phục hồi](subcore_08.070_duties_by_system_class.md#91-failure-and-resilience), và [Tính liên tục](subcore_08.070_duties_by_system_class.md#92-continuity);
   - **CJS-3.130 §16** (*tính liêm chính và công bố phụ thuộc*);
@@ -34,7 +34,7 @@
 
 Vai trò [Bên quản thủ Hệ thống Trọng yếu](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward) xác định ai được tính là bên quản thủ. Phần này bổ sung các phép kiểm tra cấp hệ thống làm rõ vai trò đó. [§7 Các cấp độ trọng yếu của quản thủ](#7-stewardship-criticality-levels) xác định mức độ đòi hỏi của nghĩa vụ.
 
-Các phép kiểm tra dùng [Hồ sơ Phân loại Hệ thống](definitions/system_certification.md#defc-s83-system-classification-record) của hệ thống bị ảnh hưởng, **hạng tác động** của nó ([Tiểu lõi 8-A §4 Xác định Hạng Hệ thống](subcore_08.010_system_classification.md#4-finding-the-system-class)) và **các loại phụ thuộc** ([Tiểu lõi 8-A §6 Các loại phụ thuộc](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)). Chúng không tạo thang hạng hệ thống riêng. Quy tắc về sở hữu và chuỗi nằm trong [CS-20.305 §13 Quan hệ với các hạng hệ thống](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-13-relationship-to-system-classes).
+Các phép kiểm tra dùng [Hồ sơ Phân loại Hệ thống](definitions/system_certification.md#defc-s83-system-classification-record) của hệ thống bị ảnh hưởng, **hạng tác động** của nó ([Tiểu lõi 8-A §4 Xác định Hạng Hệ thống](subcore_08.010_system_classification.md#4-finding-the-system-class)) và **các loại phụ thuộc** ([Tiểu lõi 8-A §6 Các loại phụ thuộc](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)). Chúng không tạo thang hạng hệ thống riêng. Quy tắc về sở hữu và chuỗi nằm trong [CS-19.305 §13 Quan hệ với các hạng hệ thống](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes).
 
 Một tổ chức là **Bên quản thủ Hệ thống Trọng yếu** nếu bất kỳ điều nào sau đây đúng:
 
@@ -46,7 +46,7 @@ Một tổ chức là **Bên quản thủ Hệ thống Trọng yếu** nếu b�
 
 Các quy tắc khác phát sinh:
 
-- Bên vận hành Hạng C không đáp ứng chỉ báo quan hệ vẫn chịu các nghĩa vụ thông thường của hạng hệ thống trong [Tiểu lõi 8-G Duties Nghĩa vụ theo hạng hệ thống](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class), không có lớp nghĩa vụ bổ sung của **CS-20.305** (*Quản thủ Hệ thống Trọng yếu*).
+- Bên vận hành Hạng C không đáp ứng chỉ báo quan hệ vẫn chịu các nghĩa vụ thông thường của hạng hệ thống trong [Tiểu lõi 8-G Duties Nghĩa vụ theo hạng hệ thống](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class), không có lớp nghĩa vụ bổ sung của **CS-19.305** (*Quản thủ Hệ thống Trọng yếu*).
 - Nếu lớp Hạng C trở nên không thể thiếu đối với chức năng Hạng A hoặc B, hãy phân loại lại hệ thống theo [Tiểu lõi 8-A §5.2 Hạng B](subcore_08.010_system_classification.md#52-class-b-critical-high-dependency-systemically-significant-systems) và áp dụng giả định Hạng A hoặc B.
 - Hạng L và P tự chúng không khiến tổ chức thành bên quản thủ.
 

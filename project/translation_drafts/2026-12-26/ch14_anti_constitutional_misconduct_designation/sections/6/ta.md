@@ -1,6 +1,6 @@
 <!-- locale: ta -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 7af76ce428e6942775609ea5b79aa7de58378d290c5327b787f17dc8b62ff9c2 -->
+<!-- canonical-section-sha256: 58e05ff00735aeba055b8687eac2186ddcce9b786646a131d5e8691e9bc0e79a -->
 <!-- source-title: 6. Violation Axis Slot 7–9 Anti-Constitutional Designation -->
 <!-- source-anchor: #6-violation-axis-slot-79-anti-constitutional-designation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,7 +28,7 @@
   - [§7.1](#71-remedy-and-correction-anti-constitutional) (*நிவாரணமும் திருத்தமும் (அரசியலமைப்புக்கு எதிரானது)*),
   - [§7.2](#72-prevention--anti-constitutional-locks) (*தடுப்பு — அரசியலமைப்புக்கு எதிரான பூட்டுகள்*), மற்றும்
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*தன்னார்வப் பொது பொறுப்புக்கூறல் வெளிப்பாடு (அரசியலமைப்புக்கு எதிரானது)*).
-- அடுத்த மன்றங்கள்: [பதினாறாம் அத்தியாயம்](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) [§4](core_16.000_forum.md#4-default-venue-and-primary-stakes) பதினான்காம் அத்தியாய இறுதி வகைப்பாடு முதன்மைப் பிரச்சினையானால் ஒருமைப்பாட்டுக்கு இயல்புநிலைத் தலைமையை அளிக்கிறது. [பதினேழு அத்தியாயம் §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) இறுதி ACMD க்கான மன்றச் சான்றளிப்பையும் சுயாதீன ஆய்வையும் உள்ளடக்குகிறது.
+- அடுத்த மன்றங்கள்: [பதினைந்தாம் அத்தியாயம்](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) [§4](core_15.000_forum.md#4-default-venue-and-primary-stakes) பதினான்காம் அத்தியாய இறுதி வகைப்பாடு முதன்மைப் பிரச்சினையானால் ஒருமைப்பாட்டுக்கு இயல்புநிலைத் தலைமையை அளிக்கிறது. [பதினேழு அத்தியாயம் §4](core_15.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (16.000 §4) இறுதி ACMD க்கான மன்றச் சான்றளிப்பையும் சுயாதீன ஆய்வையும் உள்ளடக்குகிறது.
 - இவற்றுடன் படிக்கவும்: [துணைப்பிரிவு 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) — அதன் ஒருங்கிணைந்த அளவான LEQU அளவுகோல் நிலையான விளைவு இடத்தை அளிக்கிறது, இப்பகுதி வகைப்பாட்டை மட்டும் அளிக்கிறது; [§3.2](#32-exclusive-authority-to-issue-a-final-acmd) (*இறுதி ACMD வழங்கும் தனிப்பட்ட அதிகாரம்*).
 </details>
 

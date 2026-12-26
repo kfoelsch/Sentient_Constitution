@@ -5,7 +5,7 @@
 <details>
 <summary>추적 정보</summary>
 
-- 정식 관할: [제17장 §5 적시 해결, 중요성 등급 및 지연 방지 규율](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
+- 정식 관할: [제16장 §5 적시 해결, 중요성 등급 및 지연 방지 규율](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
 - 클러스터 구성요소: 없음.
 - 함께 읽기:
   - [등급별 기간](timing_and_urgency.md#defc-i41-tier-window)
@@ -25,7 +25,7 @@
     - 담당 조항이 기간을 명시하는 시행 중 조치의 검토, 접수 및 통지.
     - 행위 기록을 “행위 시점에” 작성하도록 요구하는 기록 의무. 이는 기간이 아니라 기록 설계 기본값으로 [제2장 §15.4 행위 시 문서화](../core_02.040_stewardship_capacity_principles.md#154-document-at-action)를 따릅니다. 이러한 사항은 각자의 규정이 다룹니다.
   - **의존 항목:** 없음.
-  - 등급, 기간 및 지연 방지 규율은 [제17장 §5 적시 해결, 중요성 등급 및 지연 방지 규율](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)에 규정되어 있습니다. 이 항목은 제3장에서의 의미만 설명합니다.
+  - 등급, 기간 및 지연 방지 규율은 [제16장 §5 적시 해결, 중요성 등급 및 지연 방지 규율](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)에 규정되어 있습니다. 이 항목은 제3장에서의 의미만 설명합니다.
 
 <a id="promptly-a"></a>
 - **측정 및 평가**

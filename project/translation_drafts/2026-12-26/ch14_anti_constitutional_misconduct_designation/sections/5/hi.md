@@ -1,6 +1,6 @@
 <!-- locale: hi -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 903fe1d652efba2a5972bc582ec50d534b982b0e49315996385d1cde58748c6e -->
+<!-- canonical-section-sha256: c42a4f6887c3f92cfee3415c3954776a70d6dc152d78d039687c044feb90cb3a -->
 <!-- source-title: 5. Criteria Set (for Anti-Constitutional-Misconduct Designation) — Accountability at Constitutional Scale -->
 <!-- source-anchor: #5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
 
 - ऊपरी पाठ: [§3](#3-how-designation-decisions-work--continuity-and-tetrad-capture-frame) (*पदनाम के निर्णय कैसे होते हैं*)।
-- आपात अधिकार: [अध्याय दो](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) आपात और आवश्यकता अनुशासन; [अध्याय सत्रह §6: आपात उपाय और निरंतरता का भार](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6), जहाँ **मानदंड 5** और **6** (*विद्रोह या बलपूर्वक सारगत विध्वंस* और *प्रभावी निरस्तीकरण*) सीमाबद्ध आपात अधिकार के संदर्भ में पढ़े जाते हैं।
+- आपात अधिकार: [अध्याय दो](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) आपात और आवश्यकता अनुशासन; [अध्याय सोलह §6: आपात उपाय और निरंतरता का भार](core_15.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (16.000 §6), जहाँ **मानदंड 5** और **6** (*विद्रोह या बलपूर्वक सारगत विध्वंस* और *प्रभावी निरस्तीकरण*) सीमाबद्ध आपात अधिकार के संदर्भ में पढ़े जाते हैं।
 - अधोप्रवाह पदनाम निर्णय: [§6](#6-violation-axis-slot-79-anti-constitutional-designation)।
 - अधोप्रवाह सुरक्षा और अनुशासन: [§7](#7-due-process-safeguards-remedy-and-prevention)।
 - यह खंड: ACMD मानदंड समूह, एकीकृत घटना नियम और सुधारी गई मानदंड 1–4 (*जानबूझकर भ्रामक आशय*; *जानते हुए मिथ्याकरण या दमन*; *सारगत प्रतिगमन प्रभाव*; और *कारणात्मक रूप से महत्वपूर्ण आचरण*) की परिवर्तन या अभिलेख संबंधी त्रुटियों के लिए **सद्भावनापूर्ण मसौदा अपवाद**।

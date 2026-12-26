@@ -8,7 +8,7 @@ AI உதவியுடன் செய்யப்பட்ட மொழிப
 - மேல்நிலை: [Subcore 7-I §7.1 முக்கிய செல்வாக்குச் செலுத்துநர் யார்](../../../../subcore_07.090_public_disclosure_office.md#71-who-is-a-major-influencer) (S7-I §7.1); இது வரம்புகளை நிர்ணயிக்கிறது.
 - கீழ்நிலை:
   - [Subcore 7-I §7.2 முக்கிய செல்வாக்குச் செலுத்துநர் பதிவு](../../../../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record) (S7-I §7.2); மற்றும்
-  - [Subcore 17-D §4 தக்கவைப்பு வகைகளும் இயற்பியல் காப்புப்பிரதியும்](../../../../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup); இது முக்கிய செல்வாக்குச் செலுத்துநர் பதிவை அத்தியாவசியப் பதிவுகளில் ஒன்றாகக் குறிப்பிடுகிறது.
+  - [Subcore 15-D §4 தக்கவைப்பு வகைகளும் இயற்பியல் காப்புப்பிரதியும்](../../../../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup); இது முக்கிய செல்வாக்குச் செலுத்துநர் பதிவை அத்தியாவசியப் பதிவுகளில் ஒன்றாகக் குறிப்பிடுகிறது.
 - தொகுதிக் கூறு: [ஆளுகைக் கட்டமைப்பு, பரவலாக்கம் மற்றும் செறிவு](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - இவற்றுடன் வாசிக்கவும்:
   - [ஆர்வமுள்ள தரப்பு](../../../../definitions/governance_architecture.md#defa-s46-interested-party),

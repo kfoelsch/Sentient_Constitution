@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 0001dd51af3c357b0519d7ab8810c05abf9dd7ea2016bd9f60feb22237e1f736 -->
-<!-- canonical-section-sha256: c8f416cdfffa156775194419425c8a46a0663a5011e4c07e8d0fef290103af2d -->
+<!-- source-file-sha256: f3344c49915409bdf5b707fb699b18cd45f1fc4891649dc50d2cf7f55a3c4f89 -->
+<!-- canonical-section-sha256: c043da3c4bafdf0913a479d69d62b15a5ff3038a75b0b85aa51b39710ec64bfc -->
 <!-- source-title: 4. The Eight Evaluation Items -->
 <!-- source-anchor: #4-the-eight-evaluation-items -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -75,13 +75,13 @@ Chaque passage de certification évalue ces huit éléments selon [Sous-noyau 9-
        - rester libre de conflits, de capture et de corruption selon **CI-6.210** (*Intégrité face aux conflits, prévention de la capture et de la corruption*) ;
        - être ouverte et accessible selon **CI-4.205** (*Transparence, participation et voies accessibles de contestation et de service*) ;
        - utiliser correctement ressources et incitations selon **CI-4.215** (*Gestion responsable des ressources et intégrité des incitations*) ; et
-       - pouvoir réparer les préjudices selon **CI-19.210** (*Systèmes de réparation et capacité institutionnelle de recours*).
+       - pouvoir réparer les préjudices selon **CI-18.210** (*Systèmes de réparation et capacité institutionnelle de recours*).
      - **Ses propres processus :** chaque processus exploité hors de tout système est surveillé comme l’exige sa classe de surveillance dans [Sous-noyau 2-A Surveillance des processus et contrôle statistique des processus](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), et ses signaux ont été examinés et corrigés. L’absence ou la présentation erronée de la surveillance requise constitue un constat. Un processus interne à un système est testé dans la certification de celui-ci selon [Sous-noyau 8-B §4.5 Obligations pour la classe du système](subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class).
      - **Son flux d’audit :** une institution de classe A, B ou C maintient le flux automatique vers le Bureau d’audit public exigé par [Sous-noyau 7-G §4.2 Information automatique d’audit](subcore_07.070_public_audit_office.md#42-automatic-audit-information), complet et non filtré.
-     - **Ses obligations de gestion responsable :** lorsqu’elle est responsable de système critique selon [§6 Classification comme responsable de la gestion](#6-classification-as-steward), elle respecte en pratique les obligations de [CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Gestion responsable des systèmes critiques*) à son [niveau de gestion responsable](#7-stewardship-criticality-levels). Une institution qui satisfait au test sans se traiter comme telle constitue un constat.
+     - **Ses obligations de gestion responsable :** lorsqu’elle est responsable de système critique selon [§6 Classification comme responsable de la gestion](#6-classification-as-steward), elle respecte en pratique les obligations de [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*Gestion responsable des systèmes critiques*) à son [niveau de gestion responsable](#7-stewardship-criticality-levels). Une institution qui satisfait au test sans se traiter comme telle constitue un constat.
    - **Voies fonctionnelles :**
      - Pour les obligations des textes institutionnels, le test demande si les voies de supervision, responsabilité, participation et célérité existent, sont réellement utilisables et répondent dans les délais déclarés par l’institution.
-     - Ces délais ne peuvent dépasser le délai plancher de sa classe ([Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Résolution en temps utile et plancher anti-retard*) et les objectifs du niveau correspondant dans [Sous-noyau 17-B §3 Objectifs par étape et limites maximales](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)). Un délai déclaré plus long constitue lui-même un constat.
+     - Ces délais ne peuvent dépasser le délai plancher de sa classe ([Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Résolution en temps utile et plancher anti-retard*) et les objectifs du niveau correspondant dans [Sous-noyau 16-B §3 Objectifs par étape et limites maximales](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)). Un délai déclaré plus long constitue lui-même un constat.
      - Une voie sur papier seulement, une voie inaccessible et une voie sans réponse en temps utile constituent chacune un constat.
    - Les obligations restent dans ces textes et sont citées sans être répétées. Un fait relevé aux éléments 3 à 5 ne l’est pas à nouveau ici.
 

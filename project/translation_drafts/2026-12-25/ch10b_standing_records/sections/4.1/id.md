@@ -1,5 +1,5 @@
 <!-- locale: id -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
 <!-- canonical-section-sha256: 5e0b735bd86049cf20e79097ba00bf9227aef0192bab29099a8daab3c6be87dc -->
 <!-- source-title: 4.1 Standing Records: Kinds and Subjects -->
 <!-- source-anchor: #41-standing-records-kinds-and-subjects -->

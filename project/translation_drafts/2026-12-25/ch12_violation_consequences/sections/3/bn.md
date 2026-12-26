@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: 17b54543e9e55b6a17ffd8b074db935bc0fad067f3bba9ea7e1af611a46da1b5 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: cba6a11ebc82e16a594d4356dbead42f8389fb9541974eb369eeb1a406bf31ab -->
 <!-- source-title: 3. Violation, Correction, and Prevention -->
 <!-- source-anchor: #3-violation-correction-and-prevention -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,4 +11,4 @@
 
 এই বিভাগ প্রশ্ন ৩-এর লঙ্ঘনের দিক। এটি [উপখণ্ড 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) দ্বারা যাচাইকৃত ও [উপখণ্ড 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) দ্বারা পরিমাপ করা লঙ্ঘনের অবস্থান নথি থেকে শুরু করে এবং কেবল সেই নথি থেকে প্রতিকার, সংশোধন ও প্রতিরোধ নির্ধারণ করে ([উপখণ্ড 10-F §4.4 প্রক্রিয়াকরণের ক্রম](subcore_10.060_standing_integration.md#44-processing-order), ধাপ 4)। **স্বাধীনতা:** [§3 অবদানের পরিণতি](core_11.000_contribution_consequences.md#3-contribution-consequences)-এ আলোচিত অবদান প্রতিকার, সংশোধন, সুরক্ষা, বিধিনিষেধ নির্ধারণ বা জবাবদিহির স্বেচ্ছামূলক প্রকাশের ইনপুট নয়। এটি দায় পালনের সামর্থ্য দেখাতে পারে, তবে দায় বা তার ভিত্তি অমীমাংসিত অবস্থা বদলায় না। একমাত্র ব্যতিক্রম লঙ্ঘনের পরের সহায়তা, যা [§3.1.2 প্রতিকার](#312-remedy) অনুযায়ী প্রত্যর্পণ হিসেবে গণ্য হতে পারে। আগের সহায়তা কখনো গণ্য হয় না।
 
-[ষোড়শ অধ্যায়](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) অনুযায়ী ফোরাম বৈধ বাস্তবায়ন, আপত্তি, অন্তর্বর্তী প্রতিকার ও সময়মতো সিদ্ধান্তের অগ্রগতি তত্ত্বাবধান করে। যাচাইকৃত অবস্থান নথি থেকে প্রতিকার, সংশোধন ও প্রতিরোধ নির্ধারণের এই অধ্যায়ের দায় তারা গ্রহণ করে না। ফোরামের কাজ কীভাবে অবস্থান নথিতে পৌঁছায় তা [উপখণ্ড 10-B §4.7 ফোরামের সীমা](subcore_10.020_standing_assessment.md#47-forum-boundary)-এ রয়েছে।
+[পঞ্চদশ অধ্যায়](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) অনুযায়ী ফোরাম বৈধ বাস্তবায়ন, আপত্তি, অন্তর্বর্তী প্রতিকার ও সময়মতো সিদ্ধান্তের অগ্রগতি তত্ত্বাবধান করে। যাচাইকৃত অবস্থান নথি থেকে প্রতিকার, সংশোধন ও প্রতিরোধ নির্ধারণের এই অধ্যায়ের দায় তারা গ্রহণ করে না। ফোরামের কাজ কীভাবে অবস্থান নথিতে পৌঁছায় তা [উপখণ্ড 10-B §4.7 ফোরামের সীমা](subcore_10.020_standing_assessment.md#47-forum-boundary)-এ রয়েছে।

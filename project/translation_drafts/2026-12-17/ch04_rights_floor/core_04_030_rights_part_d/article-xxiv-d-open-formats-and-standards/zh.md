@@ -1,6 +1,6 @@
 <!-- locale: zh -->
 <!-- source-file-sha256: 30aaee79b095b24cbd057860d84040a195bccddc41fef8d7cb3a85d30ee36501 -->
-<!-- canonical-section-sha256: b7f81fa4093649afedb1449f73a318b649e120f09691ad4b4ba5bb2f9c4ab0a9 -->
+<!-- canonical-section-sha256: 1214656add031928ceb02b4a24561889a28a36feaf97d0ef1d5a22353ed3e632 -->
 <!-- source-title: Article XXIV-D: Open Formats and Standards -->
 <!-- source-anchor: #article-xxiv-d-open-formats-and-standards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -38,7 +38,7 @@
 
   便利、运营成本节省或既有地位本身不足以证明封闭格式正当。若封闭格式的主要作用是阻止退出或切换，则违反**第二十四-C条**（反锁定规则）。
 - **采用过渡：** 在本小条首次适用于某系统时，该系统已投入运行的，默认必须披露迁移计划，并在**一年内**满足互操作性、内部格式和公共数据义务。
-  - 采用方可通过[第二十四章](core_24.000_incorporation.md)纳入程序，为不同系统类别设定不同的采用过渡期，并公开说明理由。
+  - 采用方可通过[第二十三章](core_22.000_incorporation.md)纳入程序，为不同系统类别设定不同的采用过渡期，并公开说明理由。
   - 只有在特殊情况下，且依照适用的举证责任要求提供有记录、可审查、有时限的理由，系统才可获准延期。
   - 退出义务不适用采用过渡期。
 - **范围与限制：**

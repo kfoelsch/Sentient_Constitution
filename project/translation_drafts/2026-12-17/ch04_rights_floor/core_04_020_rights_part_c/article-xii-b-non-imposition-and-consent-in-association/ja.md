@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: 6ed22a152fcd4de99fbf6b4c3175eccc788d706f0d8dbb7816f083e563c7f936 -->
+<!-- canonical-section-sha256: 853b6825ecf287c535460ec3c3601acdc3a717d9554144ac9a2282d772f172a6 -->
 <!-- source-title: Article XII-B: Non-Imposition and Consent in Association -->
 <!-- source-anchor: #article-xii-b-non-imposition-and-consent-in-association -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -46,4 +46,4 @@
 
 - **脱退の自由：**感覚能力のある者は、正式か非正式か、書面の条件があるかを問わず、所属するあらゆる結社、集団、共同事業を離れられる。脱退できないよう結社を設立、運営してはならない。脱退に報復、権利喪失、脱退前に公正に負った義務の精算を超える罰を伴わせてはならない。VIII に基づく扶養対象者への義務と引継ぎまでの職務上の義務は続く。結社の脱退がシステムの退出でもある場合は XXIV が適用される。
 
-- **一般条項による権利放棄の禁止：**システム、機関、結社は一般利用規約、ユーザー契約、会員規則などの標準条項で、また利用や加入の代償として権利放棄を要求できない。「同意する」のクリックや加入は権利放棄にならない。自分の労働、データ、肖像などの許諾や共有には第三章の同意に従い、別個の十分な説明に基づく同意が必要である。アクセスや加入条件に組み込めない。権利の最低基準の保護を放棄させる条項は 23 §6.2 により拘束力がなく、下位構造 14-A §4.1 の反憲法的非行となり得る。 [23 §6.2](core_23.000_expansion_supremacy.md#62-preserved-internal-review-pathways) · [下位構造 14-A §4.1](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms)
+- **一般条項による権利放棄の禁止：**システム、機関、結社は一般利用規約、ユーザー契約、会員規則などの標準条項で、また利用や加入の代償として権利放棄を要求できない。「同意する」のクリックや加入は権利放棄にならない。自分の労働、データ、肖像などの許諾や共有には第三章の同意に従い、別個の十分な説明に基づく同意が必要である。アクセスや加入条件に組み込めない。権利の最低基準の保護を放棄させる条項は 23 §6.2 により拘束力がなく、下位構造 14-A §4.1 の反憲法的非行となり得る。 [23 §6.2](core_21.000_expansion_supremacy.md#62-preserved-internal-review-pathways) · [下位構造 14-A §4.1](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms)

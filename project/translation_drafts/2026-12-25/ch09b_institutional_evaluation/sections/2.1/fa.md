@@ -1,5 +1,5 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 7f665ed36c7dac273d11a814461ee7debb2a77c7df98e6e1736f2f6a31491961 -->
+<!-- source-file-sha256: 6cb8f8dddc6ac7e990564b14b443487af3d736dd69a61c1f05da45344415d567 -->
 <!-- canonical-section-sha256: f2aea00e3e8aba91a526ddbaba0d203f680e4a6096e484747236a82d7b8842ca -->
 <!-- source-title: 2.1 Who Is Certified -->
 <!-- source-anchor: #21-who-is-certified -->

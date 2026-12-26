@@ -11,7 +11,7 @@ Borrador de traducción asistida por IA, sin revisar. Fuente inglesa `definition
 - Fuentes descendentes:
   - [Capítulo Trece §3.1 Prohibición de agregar efectos de vías restringidas](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (13.000 §3.1) (*el guardián de acceso consulta al custodio del expediente; la Carta de adopción es donde quien adopta nombra a ese custodio y la oficina a la que consultar*);
   - [Subcore 10-B §7](../../../../../../../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7) (*custodia del expediente y autoridad para abrirlo*); y
-  - [Capítulo Veintidós §12.2](../../../../../../../core_22.000_amendment_ratification.md#122-adoption-document) (22.000 §12.2) (*el documento de adopción registra el acto de adopción y es un documento distinto*).
+  - [Capítulo Veintiuno §12.2](../../../../../../../core_20.000_amendment_ratification.md#122-adoption-document) (21.000 §12.2) (*el documento de adopción registra el acto de adopción y es un documento distinto*).
 - Componente del grupo: ninguno. Esta entrada es independiente en la banda de Continuidad.
 - Leer junto con:
   - [Registro de transición de adopción](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record),
@@ -63,7 +63,7 @@ Borrador de traducción asistida por IA, sin revisar. Fuente inglesa `definition
     - presentar una Carta de adopción como prueba de adopción, certificación o conclusión de la Transición de adopción; o
     - publicar los datos de contacto de un ser sintiente identificado en lugar del contacto de una oficina o función.
   - **Falla secundaria:**
-    - la Carta de adopción no está publicada, no se encuentra, está inactiva o desactualizada porque no se confirmó dentro del intervalo de revisión de la Carta establecido en [Capítulo Veintidós §12.4 Registro de transición de adopción y Carta de adopción](../../../../../../../core_22.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter);
+    - la Carta de adopción no está publicada, no se encuentra, está inactiva o desactualizada porque no se confirmó dentro del intervalo de revisión de la Carta establecido en [Capítulo Veintiuno §12.4 Registro de transición de adopción y Carta de adopción](../../../../../../../core_20.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter);
     - el custodio o contacto nombrado no responde dentro del plazo de respuesta a comprobaciones;
     - las entradas contradicen un Mapa de funciones de la Carta;
     - el nivel de confianza concedido carece de razones publicadas; o

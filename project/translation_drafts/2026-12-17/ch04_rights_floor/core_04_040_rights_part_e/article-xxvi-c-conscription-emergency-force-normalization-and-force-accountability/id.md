@@ -34,7 +34,7 @@ Wajib militer, pengerahan darurat, dan akuntabilitas atas kekuatan terbuka menur
   - Pemaksaan tidak boleh didasarkan pada ciri terlindungi atau proksi materialnya.
   - Keberatan hati nurani, pandangan dunia sebanding, dan penolakan berdasarkan nurani dilindungi sesuai Pasal XI-A (*Kebebasan Hati Nurani, Agama, dan Pandangan Dunia yang Sebanding*).
   - Pemaksaan berdasarkan kelas substrat saja, misalnya menugaskan entitas sintetis ke fungsi tempur hanya karena kelasnya, melanggar prinsip Non-Eksklusi Sentience.
-- **Normalisasi berkedok darurat:** kerangka darurat yang secara nyata menormalkan kekuatan terbuka melanggar disiplin Bab 17 §5.1 (*Langkah darurat dan beban kelanjutan*) dan ketentuan otorisasi serta proporsionalitas Pasal XXVI-A (*Penggunaan kekuatan, konflik bersenjata dan batas kekuasaan militer*). Contohnya
+- **Normalisasi berkedok darurat:** kerangka darurat yang secara nyata menormalkan kekuatan terbuka melanggar disiplin Bab 16 §5.1 (*Langkah darurat dan beban kelanjutan*) dan ketentuan otorisasi serta proporsionalitas Pasal XXVI-A (*Penggunaan kekuatan, konflik bersenjata dan batas kekuasaan militer*). Contohnya
   - perpanjangan tanpa batas;
   - otorisasi ulang rutin tanpa peninjauan substantif;
   - perluasan ke tindakan non-darurat.

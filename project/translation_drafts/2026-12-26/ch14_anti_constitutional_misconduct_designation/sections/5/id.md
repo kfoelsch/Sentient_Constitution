@@ -1,6 +1,6 @@
 <!-- locale: id -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 903fe1d652efba2a5972bc582ec50d534b982b0e49315996385d1cde58748c6e -->
+<!-- canonical-section-sha256: c42a4f6887c3f92cfee3415c3954776a70d6dc152d78d039687c044feb90cb3a -->
 <!-- source-title: 5. Criteria Set (for Anti-Constitutional-Misconduct Designation) — Accountability at Constitutional Scale -->
 <!-- source-anchor: #5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
 - Di tingkat atas: [§3](#3-how-designation-decisions-work--continuity-and-tetrad-capture-frame) (*Bagaimana cara kerja keputusan penunjukan*).
-- Wewenang darurat: [Bab Dua](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) disiplin kedaruratan dan kebutuhan; [Bab Tujuh Belas §6: Langkah Darurat dan Beban Kelanjutan](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6) di mana **kriteria 5** dan **6** (*Insurjensi atau subversi paksa material* dan *Peniadaan operatif*) dibaca terhadap wewenang darurat yang terbatas.
+- Wewenang darurat: [Bab Dua](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) disiplin kedaruratan dan kebutuhan; [Bab Enam belas §6: Langkah Darurat dan Beban Kelanjutan](core_15.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (16.000 §6) di mana **kriteria 5** dan **6** (*Insurjensi atau subversi paksa material* dan *Peniadaan operatif*) dibaca terhadap wewenang darurat yang terbatas.
 - Keputusan penunjukan aliran bawah: [§6](#6-violation-axis-slot-79-anti-constitutional-designation).
 - Langkah-langkah perlindungan dan disiplin di hilir: [§7](#7-due-process-safeguards-remedy-and-prevention).
 - Bagian ini: penetapan kriteria ACMD; aturan insiden terpadu; **penyesuaian dalam penulisan dengan niat baik** untuk perubahan kriteria yang telah diperbaiki 1–4 (*Niat menipu dengan sengaja*; *Pemalsuan atau penutupan yang disadari*; *Efek rollback material*; dan *Perilaku yang signifikan secara kausal*).

@@ -1,6 +1,6 @@
 <!-- locale: te -->
 <!-- source-file-sha256: 9afd6b9242c04da1b47bbc495a89a8182bc279127cc66e6f36f213d09c10ed8d -->
-<!-- canonical-section-sha256: 7220368544a367a3fb7d85066f51511d9185d3effd75543a0925c2ebe80b606d -->
+<!-- canonical-section-sha256: 0f88ed46742ff64c4470c8b143a417e82952a408017989ecdab3ab716c8b3dc4 -->
 <!-- source-title: 6.3 Open Work and Corrections -->
 <!-- source-anchor: #63-open-work-and-corrections -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -9,7 +9,7 @@
 
 *సరళంగా చెప్పాలంటే: సంస్థ తన పని ఆధారాన్ని ప్రచురిస్తుంది, పాత సంచిక కనిపించేలా ఉంచి తప్పులను బహిరంగంగా సరిచేస్తుంది, గత పని ఎలా నిలిచిందో ఏటా చూపిస్తుంది.*
 
-ఇతరులు స్వతంత్ర సంస్థ పనిని తనిఖీ చేయవచ్చు, దాని తప్పులు బహిరంగంగా సరిచేయబడతాయి, [Subcore 20-A §3.2 Public Institutions: Open Basis, Public Reply, and Track Record](subcore_20.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record) లోని ప్రజా సంస్థల కనీస నియమం ప్రకారం.
+ఇతరులు స్వతంత్ర సంస్థ పనిని తనిఖీ చేయవచ్చు, దాని తప్పులు బహిరంగంగా సరిచేయబడతాయి, [Subcore 18-A §3.2 Public Institutions: Open Basis, Public Reply, and Track Record](subcore_19.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record) లోని ప్రజా సంస్థల కనీస నియమం ప్రకారం.
 
 - **ఆధారం, జవాబు, గత పనితీరు:**
   - **ఆధారంతో ప్రచురణ:** ప్రతి ఫలితం, నిర్ధారణ, రేటింగ్ లేదా ప్రచురణ దాని సాక్ష్యాలు, డేటా, పద్ధతులు, ఊహలు, అనిశ్చితితో [§6.1 సమాచార నిర్వహణ మరియు గోప్యత](#61-information-handling-and-privacy) కు లోబడి ప్రచురించబడుతుంది. బహిరంగం చేయలేని వాటికి [§6.1 సమాచార నిర్వహణ మరియు గోప్యత](#61-information-handling-and-privacy) లోని *నిలిపినా తనిఖీ చేయవచ్చు* వర్తిస్తుంది.

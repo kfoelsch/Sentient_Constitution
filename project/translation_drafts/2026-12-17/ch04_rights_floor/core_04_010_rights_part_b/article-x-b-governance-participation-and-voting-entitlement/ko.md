@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 615df6d405441b9e68f7037efb3bbf2db7fd416dba3bd03c4a3bbb32c9a925b7 -->
+<!-- canonical-section-sha256: a898923932c144356064cf378dbceeab69cc5c371ada4db0c865b1be629d2a62 -->
 <!-- source-title: Article X-B: Governance Participation and Voting Entitlement -->
 <!-- source-anchor: #article-x-b-governance-participation-and-voting-entitlement -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,7 +13,7 @@
 
 - 상위 근거: 원칙: [제2장 §7 자유](core_02.000_values_principles.md#7-freedom-bounded-agency), [제2장 §12.1.5 권리 충돌 절차](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test), [§20 통합 적용](core_02.050_governance_incentive_application.md#20-integrated-application).
 
-- [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 </details>
 
 <details>
@@ -32,9 +32,9 @@
 
 이 조항은 두 가지를 다룬다: 누가 투표할 수 있는지와 가장 중요한 질문에 대한 투표를 동등하게 계산하는 규칙.
 
-- **투표권:** 감응자는 **통치 투표** 및 권한 부여 방식을 결정하는 다른 **구속력 있는 집단 선택**에서 투표할 권리가 있다. 자세한 사항은 [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)에 있다.
+- **투표권:** 감응자는 **통치 투표** 및 권한 부여 방식을 결정하는 다른 **구속력 있는 집단 선택**에서 투표할 권리가 있다. 자세한 사항은 [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)에 있다.
   - **투표할 수 있는 사람:** 공개된 자격 기준을 충족하는 누구나 투표할 수 있다. 유일한 예외는 거버넌스 투표를 구체적으로 막는 [지위 잠금](definitions/standing.md#defa311-standing-lock)이며, **제XXVIII-F조** (*위반과 지위 잠금*)와 **제XXVIII-G조** (*투표와 특별 잠금*)에 따라 적용된다.
-  - 감응자는 공동체에서 연속 1년 거주한 뒤 유권자가 된다. 기간은 나이, 기질, 출신에 관계없이 모두에게 같으며 다른 권리를 지연시키지 않는다. [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility).
+  - 감응자는 공동체에서 연속 1년 거주한 뒤 유권자가 된다. 기간은 나이, 기질, 출신에 관계없이 모두에게 같으며 다른 권리를 지연시키지 않는다. [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility).
   - **이해관계자의 발언권과 다름:** 이 투표는 이미 설립된 시스템의 운영 방식에 관한 이해관계자의 발언권과 별개이며 [**제X-C조**](#article-x-c-stakeholder-role-and-participation-rights) (*이해관계자 역할 및 참여 권리*)가 다룬다. 하나에 대한 잠금이 다른 쪽까지 잠그지 않는다.
   - **현지 규칙:** 각 채택자가 권한 부여를 위해 기록한 자체 절차([기록된 정당성 메커니즘](definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism))와 지정된 소유자가 정한 추가 기준은 이 권리와 함께 적용된다. 이들은 권리를 축소할 수 없다.
 - **중대한 사안에서의 동등한 투표:** 일부 결정은 통치 권한자가 누구인지, 그 권한이 어떻게 정당하게 부여되는지, 그 범위와 지속 조건이 무엇인지를 정한다. **제3장**은 이를 [기초 헌법 선택](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)이라 부른다. 이러한 결정에는 **정치적 평등 기준**이 적용된다:

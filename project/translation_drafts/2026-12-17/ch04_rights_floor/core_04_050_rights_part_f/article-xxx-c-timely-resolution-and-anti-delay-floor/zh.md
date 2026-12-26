@@ -12,7 +12,7 @@ status: AI-assisted draft; requires human review
 
 - 上游：及时性衡量系列（*作为宪法衡量的及时解决与反拖延纪律*）；[第一章 §8.2 完整链条如何衔接](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together)（1.000 §8.2）（*资格地位、整合与论坛协调流程*）。
 - 原则：第二章[§9.2 宪法效率](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency)、[§12.3 尽量减少可避免负担](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden)（2.020 §12.3）以及[§12.1.5 权利冲突程序](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test)（2.020 §12.1.5）。
-- 下游：[第十七章 §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)（17.000 §5）（*重要性等级、流程里程碑与反拖延纪律*）；[第十七章 §5.1 紧急措施与继续维持负担](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)（17.000 §5.1）（*紧急控制后与默认恢复-质疑时限相同的外部边界*）。
+- 下游：[第十六章 §5](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)（16.000 §5）（*重要性等级、流程里程碑与反拖延纪律*）；[第十六章 §5.1 紧急措施与继续维持负担](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)（16.000 §5.1）（*紧急控制后与默认恢复-质疑时限相同的外部边界*）。
 - 管理者入口（非操作性）：下一步卡片：[拖延](implementation/STEWARD_ENTRY_DOORS.md#delay)。
 +</details>
 +
@@ -28,7 +28,7 @@ status: AI-assisted draft; requires human review
 +
 +</details>
 +
-+<strong><span style="color: #2563eb;">实施：</span></strong>[指标登记册与报告分类法](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-5-metric-registry-and-reporting-taxonomy)。
++<strong><span style="color: #2563eb;">实施：</span></strong>[指标登记册与报告分类法](corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-5-metric-registry-and-reporting-taxonomy)。
 +
 +*简而言之：宪法问题解决是一套协调与修复体系——快速、高效且公正——不是让伤害搁置多年的仓库。重大争议必须在有界时限内经过受理、核实、资格衡量、整合和补救。快速推进不得成为跳过事实核查、惩罚错误一方、提供与伤害不相称的修复，或切断质疑和上诉的借口。*
 +
@@ -43,15 +43,15 @@ status: AI-assisted draft; requires human review
 +    - 惩罚错误一方；
 +    - 提供与伤害不相称的修复；或
 +    - 剥夺质疑和上诉途径。
-+- **论坛与流程监督：**对于经由**第十四至第二十一章**转交的争议，以下事项由[第十七章 §5 及时解决、重要性等级与反拖延纪律](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)管理，并受本条及时、高效和公正底线约束：
++- **论坛与流程监督：**对于经由**第十四至第二十章**转交的争议，以下事项由[第十六章 §5 及时解决、重要性等级与反拖延纪律](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)管理，并受本条及时、高效和公正底线约束：
 +  - 重要性等级分类；
 +  - 流程阶段里程碑；
 +  - 综合解决的外部时限；
 +  - 超期审查；以及
 +  - 反拖延纪律。
 +
-+  领域示例：[第十四至第二十一章适用示例](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes)。
-+- **紧急情况后恢复通知和质疑权：**紧急情况暂停常规通知或质疑权时，必须在[**第十七章 §5.1 紧急措施与继续维持负担**](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)规定的同一等级期限内恢复两者。超过期限继续维持限制，必须提供该节要求的书面必要性证明。本条绝不设立更慢的紧急时钟。
++  领域示例：[第十四至第二十章适用示例](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes)。
++- **紧急情况后恢复通知和质疑权：**紧急情况暂停常规通知或质疑权时，必须在[**第十六章 §5.1 紧急措施与继续维持负担**](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)规定的同一等级期限内恢复两者。超过期限继续维持限制，必须提供该节要求的书面必要性证明。本条绝不设立更慢的紧急时钟。
 +
 +---
 +

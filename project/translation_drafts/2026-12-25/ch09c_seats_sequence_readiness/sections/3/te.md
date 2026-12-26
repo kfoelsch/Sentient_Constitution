@@ -1,6 +1,6 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
-<!-- canonical-section-sha256: aa44168f67ce69884668670b38d5c1fef782e2902c24190e149baee2b46b84c1 -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
+<!-- canonical-section-sha256: 0b399b11024a3f53005f93a458fd3481d625da55f480081f3a84cb8db7feed62 -->
 <!-- source-title: 3. Four Seats in an Institutional Certification -->
 <!-- source-anchor: #3-four-seats-in-an-institutional-certification -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,7 +25,7 @@
 - **[Initiating Seat](definitions/governance_architecture.md#defa-s32-initiating-seat):** సంస్థ పాలనా అధికారం.
   - **పాత్ర:** ధ్రువీకరణ కోరుతుంది లేదా సాక్ష్యాలు ఇవ్వాల్సిన ప్రతిపాదకంగా ఉంటుంది.
   - **కారణం వల్ల ప్రారంభమైన ధ్రువీకరణ ప్రక్రియ:** నాయకత్వ ఫోరం ఆదేశంతో ప్రారంభమవుతుంది, పాలనా అధికారం ప్రతిపాదకంగానే ఉంటుంది.
-- **[Verify-or-Authorize Seat](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat):** ఫలితానికి నాయకత్వ ఫోరం, తమ నిర్ధారణలకు ప్రతి అంశపు అధికారులు, [Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) మరియు పదహారవ అధ్యాయం ప్రకారం నియమితులవుతారు.
+- **[Verify-or-Authorize Seat](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat):** ఫలితానికి నాయకత్వ ఫోరం, తమ నిర్ధారణలకు ప్రతి అంశపు అధికారులు, [Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) మరియు పదిహేనవ అధ్యాయం ప్రకారం నియమితులవుతారు.
   - **స్థానం కేటాయింపు:** [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) ఈ స్థానాన్ని కేటాయించదు.
   - **సంస్థ చేయలేనివి:** తన ధ్రువీకరణ అధికారిని ఎంచుకోవడం, నియమించడం, తన నియంత్రణలోని మార్గం ద్వారా నిధులివ్వడం లేదా తొలగించడం.
   - **ఎవరు వహించవచ్చు:** సంస్థ కోసం పనిచేసేవారు, దాని యాజమాన్యంలో ఉన్నవారు లేదా దానికి జవాబుదారులు ఈ స్థానాన్ని వహించలేరు. ఫలితం నిర్ణయించే ప్రయోజనం ఎవరికీ ఉండకూడదు.

@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
-<!-- canonical-section-sha256: aa44168f67ce69884668670b38d5c1fef782e2902c24190e149baee2b46b84c1 -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
+<!-- canonical-section-sha256: 0b399b11024a3f53005f93a458fd3481d625da55f480081f3a84cb8db7feed62 -->
 <!-- source-title: 3. Four Seats in an Institutional Certification -->
 <!-- source-anchor: #3-four-seats-in-an-institutional-certification -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,7 +25,7 @@ Esta sección muestra cómo la certificación institucional aplica el [Capítulo
 - **[Puesto de inicio](definitions/governance_architecture.md#defa-s32-initiating-seat):** la autoridad rectora de la Institución.
   - **Función:** solicita certificación o es la proponente que debe aportar las pruebas.
   - **Ciclo de certificación abierto por un desencadenante:** lo abre una orden del foro principal, y la autoridad rectora sigue siendo la proponente.
-- **[Puesto de verificación o autorización](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat):** el foro principal responsable del resultado y cada autoridad componente responsable de su propia conclusión, asignados conforme a [Subnúcleo 9-D §3.2 Funciones y secuencia del foro](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) y al Capítulo Dieciséis.
+- **[Puesto de verificación o autorización](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat):** el foro principal responsable del resultado y cada autoridad componente responsable de su propia conclusión, asignados conforme a [Subnúcleo 9-D §3.2 Funciones y secuencia del foro](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) y al Capítulo Quince.
   - **Ubicación del puesto:** el [Mapa de cargos de la Carta](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) no ubica este puesto.
   - **Lo que no puede hacer la Institución:** elegir, nombrar, financiar mediante un canal que controle ni destituir a su propia autoridad verificadora.
   - **Quién puede ocuparlo:** nadie que trabaje para la Institución, sea de su propiedad o responda ante ella puede ocupar este puesto en su certificación; quien lo ocupe no debe tener ningún interés que determine el resultado.

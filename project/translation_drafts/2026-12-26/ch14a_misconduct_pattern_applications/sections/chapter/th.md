@@ -1,6 +1,6 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 58ad0dd390c35a7f48584357beee2da372545bfc1829c8aabf43b3a0d17afe79 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: cc2ce7e0e9cfc4ffebaf0ecc5be1eccefb6eef9cba4f690f6198e70fbd1d6315 -->
 <!-- source-title: SUBCORE 14-A: ANTI-CONSTITUTIONAL MISCONDUCT — PATTERN APPLICATIONS AND CRITERIA ROUTING -->
 <!-- source-anchor: #subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@
 > - **กฎป้องกันการย้ายเนื้อหา:** แกนย่อย 14-A ไม่กล่าวซ้ำเกณฑ์ ACMD กฎการใช้ หรือการคุ้มครองกระบวนการของบทที่สิบสี่ กลไกดำเนินงานของเวที ระบบ และสถาบันยังอยู่ในบทที่รับผิดชอบ
 >
 > **ต้นทาง:** [บทที่สิบสี่](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*เกณฑ์การกำหนดและการคุ้มครอง*); เมื่อระบุไว้ แกนย่อย 10-F คำถาม 3 สะท้อนข้อจำกัดเส้นทางสองชั้น
-> **ปลายทาง:** การบูรณาการผลสถานะในแกนย่อย 10-F หลัง ACMD ขั้นสุดท้าย การส่งคดีและรับรองเวทีในบทที่สิบหก
+> **ปลายทาง:** การบูรณาการผลสถานะในแกนย่อย 10-F หลัง ACMD ขั้นสุดท้าย การส่งคดีและรับรองเวทีในบทที่สิบห้า
 
 </details>
 

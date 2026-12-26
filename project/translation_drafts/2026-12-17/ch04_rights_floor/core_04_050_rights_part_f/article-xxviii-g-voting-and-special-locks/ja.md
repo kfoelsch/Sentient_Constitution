@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
-<!-- canonical-section-sha256: d6c934517e021eca4d29e18f06adc0147ba1749c64ed4f54ca6be9e1b17638b3 -->
+<!-- canonical-section-sha256: 5ce6bd863f6332c59399b9d0b15490d4dc7b3077623b66ace5f59d4c2803efcb -->
 <!-- source-title: Article XXVIII-G: Voting and Special Locks -->
 <!-- source-anchor: #article-xxviii-g-voting-and-special-locks -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">参照経路</span></strong></summary>
 
 - [Chapter Two §7](core_02.000_values_principles.md#7-freedom-bounded-agency) · [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
-- [Chapter Twelve §4.5](core_12.000_violation_consequences.md#45-special-locks) · [Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- [Chapter Twelve §4.5](core_12.000_violation_consequences.md#45-special-locks) · [Chapter Nineteen §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) · XXVIII-F · X-B
 
 </details>
@@ -33,7 +33,7 @@
 - ロックは指定された経路だけに適用される。統治投票は正当性の仕組みを通じて統治権限を承認する。利害関係者参加は承認済みの制度、機関、領域での加重投票と拘束力ある選択である。一方のロックだけで他方の経路は失われず、後者のロックは利害関係者の地位を消さない。 [§](definitions/collective_choice_and_association.md#defp-s61-stakeholder)
 - 統治権限の承認を制限するには、集団所属ではなく本人の行為について公平な手続で得た検証済み認定が必要である。必要性と比例性を満たし、具体的な行為類型に限定し、実質的な復帰経路を設ける。 [§](definitions/community_and_fairness.md#defp-s31-procedural-fairness)
   - 基本的な憲法選択における政治的発言を長期に排除してはならない。広範な不正行為類型や保護特性またはその実質的な代理指標に沿うロックは不適合である。
-  - 唯一の例外は、最も重大な検証済み攻撃に限る第十四章の反憲法的不正行為の最終指定である。完全な賠償まで基本統治投票を停止する。資格ロックではなく、保障は第二十章§6.1に定める。 [XIV](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) [§6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+  - 唯一の例外は、最も重大な検証済み攻撃に限る第十四章の反憲法的不正行為の最終指定である。完全な賠償まで基本統治投票を停止する。資格ロックではなく、保障は第十九章§6.1に定める。 [XIV](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) [§6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - 特別ロックは憲法・制度の完全性と、他者への非対称な信頼や大きな権限を伴う地位を守る。裁量任せや謝罪、返済、評判、不可欠性による解除は制度の乗っ取りや再発を招き得る。 [§4.5](core_12.000_violation_consequences.md#45-special-locks)
   - 義務的なのは第十二章§4.5の閉じた十種の一覧だけである。各ロックには固有の検証済み認定または最終命令が必要で、告発、誠実な誤り、暫定措置では足りない。
   - 各ロックは閉じる権限や経路と開いたままにする範囲を定める。明記される場合はダミー組織、名義人、承継者にも及ぶ。生存に不可欠なアクセス、通常の証言や防御、個人の賃金や財産、憲法上必要な異議申立てと救済を奪えない。

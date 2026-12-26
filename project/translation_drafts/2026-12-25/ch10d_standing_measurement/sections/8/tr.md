@@ -1,5 +1,5 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: ea0ca0b79dfa47394eda875aa282c7e9e457e98ac85f36c69b6e38b8ea17ac8c -->
+<!-- source-file-sha256: b490b6dd860c73c0e127655e13b1c8c8f4dbb6d538b1011ab719b62659459dac -->
 <!-- canonical-section-sha256: 9ca49a8038abfb0ecb9ea4ba02bf90e5fb097d599954be66c90e88278cbecbbc -->
 <!-- source-title: 8. Unified Proportional LEQU Scale — Contribution and Violation Axes -->
 <!-- source-anchor: #8-unified-proportional-lequ-scale--contribution-and-violation-axes -->

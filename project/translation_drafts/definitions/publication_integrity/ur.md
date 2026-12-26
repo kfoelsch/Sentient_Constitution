@@ -9,7 +9,7 @@
 <summary><strong><span style="color: #2563eb;">سراغ / ماخذ کا تعلق</span></strong></summary>
 
 - زیریں ماخذ:
-  - [Chapter Twenty-Two §6 Procedural Test 2](../core_22.000_amendment_ratification.md#6-procedural-test-2--procedural-validity-and-publication-integrity) (22.000 §6) (*مجوزہ ترمیم*) اور [§3.2 Proposal, Hearing, and Comment Window](../core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (29.000 §3.2)؛
+  - [Chapter Twenty-One §6 Procedural Test 2](../core_20.000_amendment_ratification.md#6-procedural-test-2--procedural-validity-and-publication-integrity) (21.000 §6) (*مجوزہ ترمیم*) اور [§3.2 Proposal, Hearing, and Comment Window](../core_20.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (29.000 §3.2)؛
   - [Subcore 7-B §6 Timing, Response, and No Veto](../subcore_07.020_public_policy_office.md#6-timing-response-and-no-veto) (*فیصلے سے پہلے شائع کردہ جائزہ*)؛ اور
   - کوئی بھی دوسرا عمل جو عوامی جواب کے بعد کسی مجوزہ [materially binding act](governance_architecture.md#defa-s33-materially-binding-act) کا فیصلہ کرے۔
 - ان کے ساتھ پڑھیں:
@@ -32,7 +32,7 @@
       - **مکمل:** اشاعت میں درج ہو:
         - **تجویز اور تبدیلیاں:** مجوزہ عین متن یا شرائط، تجویز کا دائرہ، اور وہ دفعات یا قواعد جنہیں یہ بدلتی ہے؛
         - **اثر اور جواب:** کن کے متاثر ہونے کا امکان ہے اور کیسے، متوقع اثرات، جواب اور اعتراض کا راستہ؛ اور
-        - **عمل سے مخصوص اضافے:** مالک عمل کے مطلوبہ اضافی عناصر (ترمیم کے لیے [Chapter Twenty-Two §5 Burden of Justification and Public Traceability](../core_22.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability) میں بیان کردہ جواز سمیت)۔
+        - **عمل سے مخصوص اضافے:** مالک عمل کے مطلوبہ اضافی عناصر (ترمیم کے لیے [Chapter Twenty-One §5 Burden of Justification and Public Traceability](../core_20.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability) میں بیان کردہ جواز سمیت)۔
       - **واضح و مخصوص:** اتنی تفصیل ہو کہ متاثرہ قاری اپنے لیے تبدیلی سمجھ سکے اور ٹھوس اعتراض اٹھا سکے۔
       - **بروقت:** فیصلے سے پہلے نامزد جواب کی مدت جتنی پیشگی شائع ہو۔ مالک عمل مدت متعین کرے اور اہمیت کے مطابق اسے بڑھائے گھٹائے؛ مدت مالک عمل یا [CJS-0.105 §4 Time-Window Names](../corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names) کی مقرر کردہ کم از کم حد سے کم نہیں ہو سکتی۔
       - **سرکاری ریکارڈ کے راستے پر:** اس [سرکاری ریکارڈ کے راستے](accountability_and_redress.md#defa-s117-record-integrity) پر شائع ہو جس پر فیصلہ قائم ہوگا، اور [Record Integrity](accountability_and_redress.md#defa-s117-record-integrity) کے تحت محفوظ رہے تاکہ بعد میں یہ دوبارہ بنایا جا سکے کہ کیا، کب اور کن الفاظ میں تجویز ہوا تھا۔
@@ -42,7 +42,7 @@
   - مطلوبہ احتیاط عمل کی اہمیت کے مطابق ہو گی۔ کم اہم معاملے میں مختصر اطلاع اور مختصر مدت ہو سکتی ہے۔ کوئی درجہ بندی مادی طور پر پابند عمل کے عین متن، ریکارڈ شدہ تبدیلیوں یا جواب کے راستے کو ختم نہیں کرتی۔
   - **دائرۂ کار سے باہر:**
     - **مضمون اور فیصلہ کرنے کا اختیار:** تجویز اپنے مضمون میں درست ہے یا نہیں، کون فیصلہ کر سکتا ہے، اور جوابات کو کیا وزن ملے — یہ مالک عمل کے دائرے میں رہتے ہیں؛
-    - **ابتدائی ہنگامی اقدامات:** ہنگامی اقدامات کے اپنے قواعد ہیں ([Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden))؛ تاہم انہیں جاری رکھنے یا مستقل کرنے کا ہر فیصلہ اشاعت کی دیانت کے مکمل تقاضوں کے تابع ہے؛ اور
+    - **ابتدائی ہنگامی اقدامات:** ہنگامی اقدامات کے اپنے قواعد ہیں ([Chapter Sixteen §5.1 Emergency Measures and Continuation Burden](../core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden))؛ تاہم انہیں جاری رکھنے یا مستقل کرنے کا ہر فیصلہ اشاعت کی دیانت کے مکمل تقاضوں کے تابع ہے؛ اور
     - **تحفظ کے لیے روکا گیا مواد:** رازداری، سلامتی یا حفاظت کے قواعد کے تحت روکے گئے مواد کو دکھانے کے بجائے بیان کیا جائے، جیسا کہ سرکاری ریکارڈ کے منظر کے لیے [Record Integrity](accountability_and_redress.md#defa-s117-record-integrity) مقرر کرتی ہے۔
 <a id="publication-integrity-constitutional-a"></a>
 - **پیمائش اور جائزے کا طریقہ**

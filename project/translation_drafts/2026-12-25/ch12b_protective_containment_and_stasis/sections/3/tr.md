@@ -1,6 +1,6 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: 39d03c3e49583e622b65c3de7cbab8e3177a3470158a464add694c48adfcd592 -->
-<!-- canonical-section-sha256: ad263489017c84595c406a69bed10ec6a9c5bfc3dd06363caeff7457b11fda9a -->
+<!-- source-file-sha256: c51ef4f86c98bb9060653d3b2460c5b0098ecbeebba4b313fc4340640094a5c0 -->
+<!-- canonical-section-sha256: 010432b76aa363b0eed08d3e0d04d58b13ec5ad12cb5e13fde3daa05730009ac -->
 <!-- source-title: 3. Upstream Operator Liability and Creation Lock -->
 <!-- source-anchor: #3-upstream-operator-liability-and-creation-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->

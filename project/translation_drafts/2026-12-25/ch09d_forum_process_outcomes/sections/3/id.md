@@ -17,19 +17,19 @@
     - [Subinti 8-D §3 Proses Forum](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#3-forum-process) (S8-D §3);
     - [Bab Enam §3 Persyaratan Konstitusional Empat Kursi](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3), [§6 Penempatan Terbit, Kekosongan, dan Penggantian](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution), [§7 Penyesuaian Proporsional dan Penempatan Gabungan](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting), dan [§10 Hubungan dengan Proses Selanjutnya](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes);
   - **Aturan forum:**
-    - [Bab Tujuh Belas §3.3 Forum Institusional](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (17.000 §3.3);
-    - [Bab Enam Belas §6 Pemindahan, konsolidasi, dan pencegahan pengadilan atas diri sendiri](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (21.000 §6) (*aturan lintas forum untuk mencegah pengadilan atas diri sendiri*);
+    - [Bab Enam belas §3.3 Forum Institusional](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (16.000 §3.3);
+    - [Bab Lima belas §6 Pemindahan, konsolidasi, dan pencegahan pengadilan atas diri sendiri](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (20.000 §6) (*aturan lintas forum untuk mencegah pengadilan atas diri sendiri*);
   - **Catatan tindakan:**
     - [Catatan Tindakan yang Mengikat Secara Material](definitions/governance_architecture.md#defa-s34-materially-binding-act-record).
 - Hilir:
   - [§4](#4-certification-outcomes);
   - [Subinti 9-F §3](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record);
   - [Subinti 9-F §4](subcore_09.060_institutional_alignment_certification_records_recertification.md#4-recertification-and-reopening);
-  - [Bab Enam Belas](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000).
+  - [Bab Lima belas](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (20.000).
 - Baca bersama:
   - [Peta Peran Piagam](definitions/systems_institutions_charters.md#defc-s92-charter-role-map);
-  - **CF-16.415** (*Operasi pengalihan jalur, pemindahan, pertanyaan untuk diputuskan, dan perlakuan perwakilan*);
-  - **CF-16.425** (*Perlindungan integritas, operasi antipenguasaan, dan dukungan pencegahan pengadilan atas diri sendiri*);
+  - **CF-15.415** (*Operasi pengalihan jalur, pemindahan, pertanyaan untuk diputuskan, dan perlakuan perwakilan*);
+  - **CF-15.425** (*Perlindungan integritas, operasi antipenguasaan, dan dukungan pencegahan pengadilan atas diri sendiri*);
   - [Subinti 6-A §8 Tanpa Penyelidikan atas Diri Sendiri](subcore_06.010_constitutional_lanes.md#8-no-self-investigation).
 
 </details>

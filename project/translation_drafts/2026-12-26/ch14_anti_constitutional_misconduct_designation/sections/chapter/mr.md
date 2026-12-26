@@ -1,6 +1,6 @@
 <!-- locale: mr -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 232b7ca4d1afea00067bc09d43ba4806e55cad62726a8f9f992fbdfdb0082717 -->
+<!-- canonical-section-sha256: 584786a719f7dc30eeee5205240485c1031e3cdfb92135ba60834f2095681537 -->
 <!-- source-title: CHAPTER FOURTEEN: ANTI-CONSTITUTIONAL MISCONDUCT DESIGNATION -->
 <!-- source-anchor: #chapter-fourteen-anti-constitutional-misconduct-designation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,10 +15,10 @@
 > - **मापनाची सीमा:** एकत्रित प्रमाणबद्ध LEQU मापनपट्टीवर संख्यात्मक परिणामस्थान केवळ प्रकरण दहावे ठरवते. हे प्रकरण ते मापन बदलत किंवा त्याची जागा घेत **नाही**.
 > - **स्थलांतरविरोधी नियम:** प्रकरण चौदावे उपप्रकरण 14-A मधील नमुना सूची, प्रकरण दहाव्यातील स्थान लॉक किंवा प्रकरणे एकविसावे ते तेविसावे यांतील बदलमार्गाच्या वैधतेचे नियम पुन्हा सांगत नाही.
 >
-> **स्थान ७, ८ किंवा ९** वरील संविधानविरोधी गैरवर्तन (ACM) म्हणजे मोठ्या प्रमाणावरील **चतुष्टयाचे नियंत्रण** — [सातत्याचे ध्येय](core_00.000_preamble.md#continuity) हे [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims) अंतर्गत येते. त्यासोबत वाचा. बदलमार्गाच्या वैधतेचे परस्परसंबंध [प्रकरणे एकवीस ते तेवीस](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) मध्ये पुढे येतात आणि न्यायाच्या मर्यादा [प्रकरण चार भाग F](core_04.050_rights_part_f.md) मध्ये राहतात.
+> **स्थान ७, ८ किंवा ९** वरील संविधानविरोधी गैरवर्तन (ACM) म्हणजे मोठ्या प्रमाणावरील **चतुष्टयाचे नियंत्रण** — [सातत्याचे ध्येय](core_00.000_preamble.md#continuity) हे [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims) अंतर्गत येते. त्यासोबत वाचा. बदलमार्गाच्या वैधतेचे परस्परसंबंध [प्रकरणे एकवीस ते तेवीस](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) मध्ये पुढे येतात आणि न्यायाच्या मर्यादा [प्रकरण चार भाग F](core_04.050_rights_part_f.md) मध्ये राहतात.
 >
 > **पूर्वसंदर्भ:** प्रकरण दहाव्यातील स्थान मापन व निर्धारण निर्देश.
-> **उत्तरवर्ती संदर्भ:** [उपप्रकरण 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) (*नमुन्यांचे उपयोग*); अंतिम ACMD नंतर विश्वास लॉक व स्थान परिणाम एकत्रीकरण प्रकरण सोळाव्यात; प्रकरण सोळाव्यात मंच मार्गीकरण; प्रकरण विसाव्यात शासन वैधतेचे परिणाम.
+> **उत्तरवर्ती संदर्भ:** [उपप्रकरण 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) (*नमुन्यांचे उपयोग*); अंतिम ACMD नंतर विश्वास लॉक व स्थान परिणाम एकत्रीकरण प्रकरण पंधराव्यात; प्रकरण पंधराव्यात मंच मार्गीकरण; प्रकरण विसाव्यात शासन वैधतेचे परिणाम.
 
 </details>
 
@@ -35,7 +35,7 @@
 > - **प्रकरण बारावे:** प्रत्येक सत्यापित उल्लंघनासाठी भरपाई व दुरुस्ती, प्रतिबंधक लॉक आणि ऐच्छिक सार्वजनिक उत्तरदायित्व अभिव्यक्ती पुरवते ([§3.1 निवारण व सुधारणा](core_12.000_violation_consequences.md#31-remedy-and-correction), [§3.2 प्रतिबंध — सामान्य स्थानाधिकार कुलपे](core_12.000_violation_consequences.md#32-prevention--general-standing-locks), [§3.3 ऐच्छिक सार्वजनिक उत्तरदायित्व अभिव्यक्ती](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression)). येथील **विभाग 7.1**, **विभाग 7.2** (आवश्यक तेथे कारावासासह) आणि **विभाग 7.3** त्या नियमांवर केवळ ACMD स्तर जोडतात.
 > - **उपप्रकरणे 3-A ते 3-C:** येथील पुराव्यासाठी अभिलेख, अभिरक्षा, मागोवा व पडताळणी शिस्त पुरवतात.
 > - **प्रकरण दुसरे:** आपत्कालीन अधिकार, आवश्यकता, केंद्रीकरण आणि व्यवस्थेवरील ताबा यांशी संबंधित तत्त्वे पुरवते.
-> - **प्रकरण सोळावे:** मंच मार्गीकरण, सचोटी कुटुंबाचे पूर्वनिर्धारित मार्गीकरण, हस्तांतरण आणि प्रमाणन शिस्त पुरवते.
+> - **प्रकरण पंधरावे:** मंच मार्गीकरण, सचोटी कुटुंबाचे पूर्वनिर्धारित मार्गीकरण, हस्तांतरण आणि प्रमाणन शिस्त पुरवते.
 > - **प्रकरण चौथे:** अधिकारांची किमान पातळी, **अनुच्छेद XXIX-B** मधील संयुक्त अटी (*निर्बंधांच्या किमान मर्यादा*), **इतरांच्या संरक्षणासाठी संयम** व समीक्षा शिस्त, **अनुच्छेद XXX-C** मधील भरपाई वेळेची शिस्त (*वेळेत निराकरण व विलंबविरोधी किमान मर्यादा*) आणि **अनुच्छेद XXIX-A** मधील समीक्षा व प्रकाशन हमी (*न्यायाचे उद्दिष्ट व व्याप्ती*) पुरवते.
 > - **प्रकरण विसावे:** प्रकरण चौदाव्याच्या अंतिम निर्धारणाशी संबंधित शासनवैधतेचे परिणाम पुरवते.
 > - **प्रकरणे एकविसावे ते तेविसावे:** बदलमार्गाची वैधता, संदर्भ, प्रक्रिया व अभिरक्षा नियम पुरवतात. ती प्रकरण चौदाव्याचे अंतिम निर्धारण जारी करत नाहीत.
@@ -57,8 +57,8 @@
 - पूर्वसंदर्भ: [उपप्रकरण 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) (*प्रश्न २; स्थान मापन व उल्लंघन अक्षावरील स्थान*).
 - पूर्वनिर्देश: [उपप्रकरण 10-F §4](subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continuity) (S10-F §4) उल्लंघन अक्षावरील ७–९ स्थानांचे पात्र निष्कर्ष फक्त ACMD साठी येथे पाठवतो.
 - ही फाइल: उद्देश व भूमिका, उल्लंघन अक्षावरील ७–९ स्थानांसाठी अंतिम ACMD, निर्णयक्रम, ACMD निकष, योग्य प्रक्रियेच्या हमी आणि प्रकरणे एकविसावे ते तेविसावे यांची ACMD सीमा. नामनिर्दिष्ट नमुन्यांचे मार्गीकरण [उपप्रकरण 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) मध्ये पुढे चालते.
-- उत्तरवर्ती: [उपप्रकरण 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*अंतिम संविधानविरोधी गैरवर्तन निर्धारणानंतर विश्वास लॉक व स्थान परिणाम एकत्रीकरण*); [सोळावे प्रकरण](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*मंच मार्गीकरण व प्रमाणन*); [प्रकरण वीस](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000) (*शासनवैधतेचे परिणाम*).
-- सोबत वाचा: [प्रकरण एक §8.2 संपूर्ण साखळीची जुळणी](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [प्रकरणे एकवीस ते तेवीस](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (*बदलमार्गाचे वर्तन निकष १–४ लागू करू शकते* (*जाणूनबुजून फसवण्याचा हेतू*; *जाणूनबुजून बनावटपणा किंवा दडपशाही*; *महत्त्वपूर्ण मागे नेणारा परिणाम*; आणि *कारणात्मकदृष्ट्या महत्त्वाचे वर्तन*)).
+- उत्तरवर्ती: [उपप्रकरण 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*अंतिम संविधानविरोधी गैरवर्तन निर्धारणानंतर विश्वास लॉक व स्थान परिणाम एकत्रीकरण*); [पंधरावे प्रकरण](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*मंच मार्गीकरण व प्रमाणन*); [प्रकरण एकोणीस](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) (*शासनवैधतेचे परिणाम*).
+- सोबत वाचा: [प्रकरण एक §8.2 संपूर्ण साखळीची जुळणी](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [प्रकरणे एकवीस ते तेवीस](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (*बदलमार्गाचे वर्तन निकष १–४ लागू करू शकते* (*जाणूनबुजून फसवण्याचा हेतू*; *जाणूनबुजून बनावटपणा किंवा दडपशाही*; *महत्त्वपूर्ण मागे नेणारा परिणाम*; आणि *कारणात्मकदृष्ट्या महत्त्वाचे वर्तन*)).
 - कार्यगत उदाहरणे (नियम जोडत नाहीत): [CJS-14.105 उपयोग उदाहरणे](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §5 प्रक्रिया क्षमतेचा अतिरेक व चतुष्टय पोकळ करणारे मंच](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums) आणि [CJS-14.105 §10 प्रश्न ३ मार्गक्रमण नमुने](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 </details>
 

@@ -8,7 +8,7 @@
 <summary><strong><span style="color: #2563eb;">溯源 / 来源关系</span></strong></summary>
 
 - 上游：原则：[Chapter Two §3.1 Fairness](../core_02.000_values_principles.md#31-fairness) (2.000 §3.1) — 尤其是 [Chapter Two §3.1.2 Benefits and Burdens](../core_02.000_values_principles.md#312-benefits-and-burdens) (2.000 §3.1.2)。
-- 下游：[Chapter Twenty-One §3 Non-Regression Floor](../core_21.000_non_regression.md#3-non-regression-floor) (21.000 §3)（*群体之间的权衡*）。
+- 下游：[Chapter Twenty §3 Non-Regression Floor](../core_19.000_non_regression.md#3-non-regression-floor) (20.000 §3)（*群体之间的权衡*）。
 - 与以下内容一并阅读：
   - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics)、
   - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness)、

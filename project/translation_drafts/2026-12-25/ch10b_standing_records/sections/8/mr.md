@@ -1,6 +1,6 @@
 <!-- locale: mr -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 60c7491a897a97b7bfdc274b8c25e086ab5ccb7522ce3afd34dadf53b21feae5 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: f7393408e3393d210dc9575f56d7a3cfc955af67c53c8843609be3ec356517af -->
 <!-- source-title: 8. Handling a Standing Record -->
 <!-- source-anchor: #8-handling-a-standing-record -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,12 +28,12 @@
   - **आव्हान:**
     - [आव्हानयोग्यता](definitions/accountability_and_redress.md#defa-s17-contestability) आणि
     - [अनुच्छेद XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*नोंदीवर उपस्थित आव्हान कोणत्याही अर्जाआधी नोंदवून पाठवले जाते*)
-    - [सोळावे प्रकरण §5](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (16.000 §5) (*मंचाकडे पोहोचलेल्या नोंदींची आव्हाने*)
+    - [पंधरावे प्रकरण §5](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (15.000 §5) (*मंचाकडे पोहोचलेल्या नोंदींची आव्हाने*)
   - **वेळ व प्रती:**
-    - [सतरावे प्रकरण §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*ताब्यामुळे न वाढणारे स्तर कालावधी*) व
+    - [सोळावे प्रकरण §5](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*ताब्यामुळे न वाढणारे स्तर कालावधी*) व
     - [अनुच्छेद XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*आंतरकार्यक्षमता, हस्तांतरणक्षमता व निर्गमन अखंडता*) (*स्वतःच्या नोंदीच्या प्रतीतून काय वगळता येते*)
     - [अनुच्छेद XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*वेळेत निराकरण व विलंबविरोधी किमान मर्यादा*); आणि
-    - [उपप्रकरण 17-D §4 जतन वर्ग व भौतिक पर्याय](subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) (*आवश्यक नोंदी व त्यांचे भौतिक पर्याय कोठे आहेत*)
+    - [उपप्रकरण 15-D §4 जतन वर्ग व भौतिक पर्याय](subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) (*आवश्यक नोंदी व त्यांचे भौतिक पर्याय कोठे आहेत*)
 - पुढील संदर्भ: [उपप्रकरण 10-D §3 प्रश्न २ फक्त §7 व या विभागानुसार नोंदलेल्या नोंदी मोजतो](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it); [उपप्रकरण 10-F स्थान एकत्रीकरण](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*प्रश्न ३ चे परिणाम श्रेय दिलेल्या नोंदीपर्यंत मागोवा घेतात*).
 
 </details>

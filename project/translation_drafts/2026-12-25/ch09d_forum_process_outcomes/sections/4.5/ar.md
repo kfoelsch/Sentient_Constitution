@@ -1,6 +1,6 @@
 <!-- locale: ar -->
 <!-- source-file-sha256: 3a256a1039d7152d7e9a5b13341424b4338407bf67b32913c839dfc6b5ac737f -->
-<!-- canonical-section-sha256: 95d86e5a6a2f10358bcd523bf5e54cf856546ca4613644238ea725afa3f97fd9 -->
+<!-- canonical-section-sha256: e933fedf65c401a588551424fd26cb2032e4c158648ed4b0000183e1b28b8f45 -->
 <!-- source-title: 4.5 Effects of Denial and Revocation for an Institution -->
 <!-- source-anchor: #45-effects-of-denial-and-revocation-for-an-institution -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,7 +28,7 @@
 
      ذلك المحفل وحده يقرر أي تعليق أو حراسة قضائية أو فصل هيكلي أو حل. ولا ينشئ هذا الملف أياً منها.
    - **إلى المحفل المختص بكائن واعٍ مسمى:** إذا استندت نتيجة الاعتماد إلى صاحب منصب غير أصيل، أو إلى استخدام كائن واعٍ للمؤسسة لارتكاب انتهاك، يحيل المحفل القائد الوقائع أيضاً إلى المحفل المختص بذلك الكائن.
-   - **إلى قفل أو تعليق مؤقت:** عند نتيجة مخالفة متحققة يحال الأمر إلى قفل صفة السلطة المؤسسية بموجب [الفصل 12 §4.5 الأقفال الخاصة](core_12.000_violation_consequences.md#45-special-locks). وإذا لم تتحقق في القضية المؤسسية إلا أسباب [التعليق المؤقت](definitions/accountability_and_redress.md#defa-s113-interim-hold) يستخدم إجراء [الفصل 17 §4 تعليق مؤقت لمسار كائن واعٍ مسمى](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). يتعلق التعليق بسلطة ذلك الكائن الواعي ولا يتعلق بالمؤسسة.
+   - **إلى قفل أو تعليق مؤقت:** عند نتيجة مخالفة متحققة يحال الأمر إلى قفل صفة السلطة المؤسسية بموجب [الفصل 12 §4.5 الأقفال الخاصة](core_12.000_violation_consequences.md#45-special-locks). وإذا لم تتحقق في القضية المؤسسية إلا أسباب [التعليق المؤقت](definitions/accountability_and_redress.md#defa-s113-interim-hold) يستخدم إجراء [الفصل 16 §4 تعليق مؤقت لمسار كائن واعٍ مسمى](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). يتعلق التعليق بسلطة ذلك الكائن الواعي ولا يتعلق بالمؤسسة.
 6. **الصفة:** لا تمس إلا عبر [الفرع 9-F §6 العلاقة بالمكانة](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing). وينطبق ذلك أيضاً على رفض الاعتماد الأول؛ فقد توفر الاستنتاجات التي يستند إليها مدخلات بموجب [الفرع 9-F §6.2 كل نتيجة اعتماد](subcore_09.060_institutional_alignment_certification_records_recertification.md#62-every-certification-outcome)، بالشروط نفسها المطبقة على أي نتيجة أخرى.
 
 يجوز للمؤسسة غير المعتمدة أن تستمر في الوجود وتنشر ميثاقها وتعمل وتطلب الاعتماد مجدداً وفق شروط الفرع 8-D §4.4.5 (*ليس منعاً دائماً*). ولا يجوز لها ممارسة سلطة جوهرية جديدة حتى يجيزها اعتماد جديد ([الفرع 9-F §4.2.2 إعادة الاعتماد لسلطة جوهرية جديدة](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority)).

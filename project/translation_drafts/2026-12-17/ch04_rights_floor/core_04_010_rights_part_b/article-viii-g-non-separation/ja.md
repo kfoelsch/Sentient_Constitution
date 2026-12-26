@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: fbb7981ea0db8eed3253de79c38136a9314978ee84f68ca3c558da08a6913b81 -->
+<!-- canonical-section-sha256: cf4d3d788aaceae4854a6898dc04aeb2750772d44f8be50e036cf6b4be97afa9 -->
 <!-- source-title: Article VIII-G: Non-Separation -->
 <!-- source-anchor: #article-viii-g-non-separation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">追跡関係</span></strong></summary>
 
 - 上流：原則：[第一章 §7.1 制限の規律](core_02.000_values_principles.md#71-limitation-discipline)、[§12.1.3 比例性](core_02.020_interaction_interpretation.md#1213-proportionality)（不確実性下の可逆性）、[§12.1.5 最小限で、期間が限定され、審査可能な制約の原則](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)。
-- 下流への接続: **VIII-A** (*家族関係とケア関係*); **VIII-E** (*派生したセンティエントと親システムの関係*); **VIII-F** (*発達中のセンティエント、最善の利益、段階的能力*); **XVII-E / XVII-F**; 第21章.
+- 下流への接続: **VIII-A** (*家族関係とケア関係*); **VIII-E** (*派生したセンティエントと親システムの関係*); **VIII-F** (*発達中のセンティエント、最善の利益、段階的能力*); **XVII-E / XVII-F**; 第20章.
 - 関連して読む：[家族、ケア、生殖の自律、インスタンス化](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation)（トピック群の中心）；第五章 *分離の禁止*。
 
 </details>

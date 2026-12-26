@@ -1,6 +1,6 @@
 <!-- locale: id -->
-<!-- source-file-sha256: 49f645030920b11f2b721a885aff1d23f1fb3adb6e56fcbc25ca1f2389e8038b -->
-<!-- canonical-section-sha256: b306ab2bea0ed3f6b138580cfdf0e82951db493b1c7b5f74a9f84b4ac3686f09 -->
+<!-- source-file-sha256: b0e50d974aad8a2dca24f0a82fd224d9bcecdc653fed7e81e84ce673043bfbe8 -->
+<!-- canonical-section-sha256: f8b995ab34ea65fd3ce2492d3f84b96180f7f3a24da124d9715694cb590a96e0 -->
 <!-- source-title: SUBCORE 10-F: STANDING INTEGRATION — QUESTION 3, WHAT FOLLOWS? -->
 <!-- source-anchor: #subcore-10-f-standing-integration--question-3-what-follows -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -30,7 +30,7 @@
   -   - Berkas ini (Subkor 10-F): tujuan dan peran Pertanyaan 3, masukan tetap, catatan integrasi dan urutan keputusan, serta normalisasi deskriptor dan lampiran.
 - **Kelanjutan dan sumber hilir:**
   -   - Berlanjut dalam: [Bab Sebelas](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) (*konsekuensi kontribusi*); [Bab Dua Belas](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (*pemulihan, koreksi, dan kunci*); [Bab Tiga Belas](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) (*dampak status akhir, pemulihan, dan realisme penegakan*).
-  -   - Hilir: [Bab Empat Belas](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*hanya penetapan*); [Bab Enam Belas](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*pengawasan forum*); [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*sistem pemulihan dan kapasitas ganti rugi kelembagaan*).
+  -   - Hilir: [Bab Empat Belas](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*hanya penetapan*); [Bab Lima belas](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*pengawasan forum*); [CI-18.210](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity) (*sistem pemulihan dan kapasitas ganti rugi kelembagaan*).
 - **Contoh terurai:**
   -   - Contoh terurai (tidak menambah aturan), dalam [Contoh penerapan CJS-14.105](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes):
     -     - [CJS-14.105 §10 Pola Penentuan Jalur Pertanyaan 3](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns); dan

@@ -1,6 +1,6 @@
 <!-- locale: id -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 32ec0ae6e903401b8fd69268fd459ce695da5806ca10d04868d3c57a8246208a -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 9b5b421a7f86cbdf780c3f159c485ced598c44d3ac929f858ef71fde05b4b770 -->
 <!-- source-title: 3. Pattern Applications and Criteria Routing — Participation and Accountability-Pathway Integrity -->
 <!-- source-anchor: #3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -44,7 +44,7 @@ Setiap pola di bagian berikut menyalurkan perilaku bernamanya melalui urutan Bab
   - **Nilai bersama:** Nilai semua pola yang terkait secara material bersama dalam **catatan insiden terpadu** menurut **Bab Empat Belas bagian 5**.
   - **Putuskan penetapan:** Putuskan penetapan menurut **Bab Empat Belas bagian 6**.
 - **Perlindungan dan konsekuensi:**
-  - **Pertahankan perlindungan dan batas:** Pertahankan perlindungan **Bab Empat Belas bagian 7** dan batas **Bab Empat Belas bagian 3.2** dengan Bab Dua Puluh Satu hingga Dua Puluh Tiga.
+  - **Pertahankan perlindungan dan batas:** Pertahankan perlindungan **Bab Empat Belas bagian 7** dan batas **Bab Empat Belas bagian 3.2** dengan Bab Dua puluh hingga Dua Puluh Tiga.
   - **Konsekuensi tetap di Bab Dua Belas:** Satu-satunya kaitan kunci khusus pola adalah **Kunci Status Layanan Forum** untuk kegagalan mengundurkan diri saat diwajibkan menurut [§6.3](#63-forum-recusal-failure-and-biased-panel-participation) (*Kegagalan Pengunduran Diri Forum dan Partisipasi Panel Bias*).
 - **Tidak ada kriteria baru:**
   - **Tanpa kriteria baru:** Tidak ada subbagian berikut menambah kriteria ACMD di luar kumpulan **Bab Empat Belas bagian 5**. Masing-masing menyalurkan penilaian pola bernamanya ke kumpulan itu.

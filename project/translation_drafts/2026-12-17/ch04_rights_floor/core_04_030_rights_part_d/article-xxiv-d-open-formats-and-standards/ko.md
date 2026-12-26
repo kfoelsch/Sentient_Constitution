@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: 30aaee79b095b24cbd057860d84040a195bccddc41fef8d7cb3a85d30ee36501 -->
-<!-- canonical-section-sha256: b7f81fa4093649afedb1449f73a318b649e120f09691ad4b4ba5bb2f9c4ab0a9 -->
+<!-- canonical-section-sha256: 1214656add031928ceb02b4a24561889a28a36feaf97d0ef1d5a22353ed3e632 -->
 <!-- source-title: Article XXIV-D: Open Formats and Standards -->
 <!-- source-anchor: #article-xxiv-d-open-formats-and-standards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -54,7 +54,7 @@
 
   편의, 운영자 비용 절감 또는 기존 지위만으로는 폐쇄형 형식을 정당화할 수 없다. 주된 효과가 이탈 또는 전환을 막는 폐쇄형 형식은  (*종속 고착 금지 규칙*)에 위배된다.
 - **도입 전환:** 이 하위조항이 처음 적용될 때 이미 운영 중인 체계는 이전 계획을 공개하고, 기본적으로 **1년 이내**에 상호 운용성, 내부 형식 및 공개 데이터 의무를 충족해야 한다.
-  - 도입자는 [제24장](core_24.000_incorporation.md) 편입 절차를 통해 체계 유형별로 다른 도입 전환 기간을 정하고 그 근거를 공개할 수 있다.
+  - 도입자는 [제23장](core_22.000_incorporation.md) 편입 절차를 통해 체계 유형별로 다른 도입 전환 기간을 정하고 그 근거를 공개할 수 있다.
   - 예외적 상황에서만 적용 가능한 정당화 부담에 따라 문서화되고, 검토 가능하며, 기한이 정해진 근거를 갖춘 경우 연장을 받을 수 있다.
   - 이탈 의무에는 도입 전환 기간이 적용되지 않는다.
 - **범위와 한계:**

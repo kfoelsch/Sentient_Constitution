@@ -746,7 +746,7 @@ A dependent cluster adds a head before its members. The head says when the clust
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner floor: [باب بیس §6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
+- Owner floor: [باب انیس §6.3](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (19.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
 - Read with:
   - [Preamble §3.2 governance-layer discipline](../../../../core_00.000_preamble.md#32-governance-layers);
   - [سسٹم چارٹر](../../../../subcore_03.075_band_continuity_3.md#system-charter),
@@ -795,7 +795,7 @@ Where admission scope is met, this cluster is the place those rules live togethe
 It does not replace:
 
 - [Foundational Constitutional Choice](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice);
-- equal-weight authorization rules under **[Chapter Twenty §6.1 Entitlement and Eligibility](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**; or
+- equal-weight authorization rules under **[Chapter Nineteen §6.1 Entitlement and Eligibility](../../../../core_18.000_governance.md#61-entitlement-and-eligibility)**; or
 - emergency exception controls under [Emergency Pre-Deliberation Action (Binding Collective Choice)](../../../../subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice).
 
 متعلقہ فریق کے انتخاب کے ان سوالات میں سے کوئی سامنے آئے تو کلسٹر کے تمام ارکان کو ساتھ پڑھیں اور کسی ایک رکن کو کافی نہ سمجھیں۔
@@ -818,7 +818,7 @@ It does not replace:
 - [متعلقہ فریق کا پابند انتخاب — فیصلے کے حل کے تقاضے](../../../../subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process);
 - [متعلقہ فریق کی نمائندگی اور وزن کی حدیں (پابند انتخاب)](../../../../subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice);
 - [متعلقہ فریق کے حقوق کے تصادم کا ریکارڈ (پابند انتخاب)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
-- [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
+- [Chapter Nineteen §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
 
 <!-- Unreviewed localized candidate. -->
 **گریز کی روک تھام۔ حصے مشاورت، نمائندگی، وزن کا تعین، ریکارڈ اور حقوق کا تصادم ہیں۔ باقی حصوں کی ناکامی کے دوران ایک کی جانچ عدم تعمیل ہے۔ درج ذیل میں سے کوئی بھی اکیلا تعمیل نہیں ہے**
@@ -882,7 +882,7 @@ See **Anti-Segmentation Principle**.
     - sham deliberation;
     - rubber-stamp plural review; or
     - foreclosing challenge or lawful reopening where required.
-  - Owner floor: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - Owner floor: [Chapter Nineteen §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 ---
 
@@ -897,7 +897,7 @@ See **Anti-Segmentation Principle**.
       - [Dependency](../../../../subcore_03.075_band_continuity_3.md#dependency);
       - **standing**; or
       - similar factors.
-      These limits do **not** replace one-person-one-vote [Foundational Constitutional Choice](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice) rules. Read [Preamble §3.2 governance-layer discipline](../../../../core_00.000_preamble.md#32-governance-layers) to tell which set of rules applies (**[Chapter Twenty §6.1 Entitlement and Eligibility](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**).
+      These limits do **not** replace one-person-one-vote [Foundational Constitutional Choice](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice) rules. Read [Preamble §3.2 governance-layer discipline](../../../../core_00.000_preamble.md#32-governance-layers) to tell which set of rules applies (**[Chapter Nineteen §6.1 Entitlement and Eligibility](../../../../core_18.000_governance.md#61-entitlement-and-eligibility)**).
     - **Rule:** Limit representation and weighting within already-authorized governance according to the factors listed here.
     - **Not a defense:** Stakeholder weight does not create authority outside the authorized domain.
   - **Out of scope:**
@@ -919,7 +919,7 @@ See **Anti-Segmentation Principle**.
     - unpublished weights;
     - unchecked single-factor dominance; or
     - absent contest or revalidation where periodic review is required for the mechanism class.
-  - Owner floor: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - Owner floor: [Chapter Nineteen §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 ---
 
@@ -962,7 +962,7 @@ See **Anti-Segmentation Principle**.
   - **Primary failure:**
     - a binding stakeholder choice is finalized without a clear written account of how colliding rights were resolved, when those rights effects matter; or
     - the required Stakeholder Rights-Collision Record pieces are missing when a real rights conflict is in play.
-  - Owner floor: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - Owner floor: [Chapter Nineteen §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 <!-- ch3-example:end -->
 
 <br>

@@ -1,6 +1,6 @@
 <!-- locale: te -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 232b7ca4d1afea00067bc09d43ba4806e55cad62726a8f9f992fbdfdb0082717 -->
+<!-- canonical-section-sha256: 584786a719f7dc30eeee5205240485c1031e3cdfb92135ba60834f2095681537 -->
 <!-- source-title: CHAPTER FOURTEEN: ANTI-CONSTITUTIONAL MISCONDUCT DESIGNATION -->
 <!-- source-anchor: #chapter-fourteen-anti-constitutional-misconduct-designation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,10 +15,10 @@
 > - **కొలత పరిమితి:** పదో అధ్యాయం మాత్రమే తన ఏకీకృత అనుపాత LEQU ప్రమాణం ప్రకారం సంఖ్యాత్మక ప్రభావ స్థాయిని నిర్ణయిస్తుంది. ఈ అధ్యాయం ఆ కొలతను **మార్చదు**, దాని స్థానాన్ని భర్తీ చేయదు.
 > - **స్థానమార్పు నిరోధక నియమం:** పద్నాలుగో అధ్యాయం ఉపమూలం 14-A నమూనాల జాబితాలను, పదో అధ్యాయం స్థితి లాకులను లేదా ఇరవై ఒకటి నుంచి ఇరవై మూడు అధ్యాయాల మార్పు మార్గ చెల్లుబాటు నియమాలను పునరుద్ఘాటించదు.
 >
-> **7, 8 లేదా 9 స్థాయిలో** రాజ్యాంగవిరుద్ధ దుష్ప్రవర్తన (ACM) అనేది విస్తృత స్థాయిలో **చతుష్టయాన్ని స్వాధీనం చేసుకోవడం**. [కొనసాగింపు లక్ష్యం](core_00.000_preamble.md#continuity)ను [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims) కింద చదవండి. మార్పు మార్గ చెల్లుబాటు పరస్పర సంబంధాలు [ఇరవై ఒకటి నుంచి ఇరవై మూడు అధ్యాయాలు](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity)లో కొనసాగుతాయి. న్యాయ పరిమితులు [నాలుగో అధ్యాయం భాగం F](core_04.050_rights_part_f.md)లో ఉంటాయి.
+> **7, 8 లేదా 9 స్థాయిలో** రాజ్యాంగవిరుద్ధ దుష్ప్రవర్తన (ACM) అనేది విస్తృత స్థాయిలో **చతుష్టయాన్ని స్వాధీనం చేసుకోవడం**. [కొనసాగింపు లక్ష్యం](core_00.000_preamble.md#continuity)ను [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims) కింద చదవండి. మార్పు మార్గ చెల్లుబాటు పరస్పర సంబంధాలు [ఇరవై ఒకటి నుంచి ఇరవై మూడు అధ్యాయాలు](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity)లో కొనసాగుతాయి. న్యాయ పరిమితులు [నాలుగో అధ్యాయం భాగం F](core_04.050_rights_part_f.md)లో ఉంటాయి.
 >
 > **ఎగువ పాఠ్యం:** పదో అధ్యాయం స్థితి కొలత, పదో అధ్యాయం నిర్ధారణ సూచిక.
-> **దిగువ పాఠ్యం:** [ఉపమూలం 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) (*నమూనాల అనువర్తనాలు*); తుది ACMD తర్వాత లాక్, స్థితి ప్రభావాల ఏకీకరణపై పదహారో అధ్యాయం; పదహారో అధ్యాయం ఫోరమ్ మార్గనిర్దేశం; ఇరవయ్యో అధ్యాయం పాలనా చెల్లుబాటు పరిణామాలు.
+> **దిగువ పాఠ్యం:** [ఉపమూలం 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) (*నమూనాల అనువర్తనాలు*); తుది ACMD తర్వాత లాక్, స్థితి ప్రభావాల ఏకీకరణపై పదిహేనో అధ్యాయం; పదిహేనో అధ్యాయం ఫోరమ్ మార్గనిర్దేశం; ఇరవయ్యో అధ్యాయం పాలనా చెల్లుబాటు పరిణామాలు.
 
 </details>
 
@@ -35,7 +35,7 @@
 > - **పన్నెండో అధ్యాయం:** ప్రతి ధృవీకరించిన ఉల్లంఘనకు పరిహారం, సవరణ, నివారణ లాకులు, స్వచ్ఛంద బహిరంగ జవాబుదారీతన వ్యక్తీకరణను అందిస్తుంది ([§3.1 పరిహారం మరియు సవరణ](core_12.000_violation_consequences.md#31-remedy-and-correction), [§3.2 నివారణ — సాధారణ స్థితి లాకులు](core_12.000_violation_consequences.md#32-prevention--general-standing-locks), [§3.3 స్వచ్ఛంద బహిరంగ జవాబుదారీతన వ్యక్తీకరణ](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression)). ఇక్కడి **విభాగం 7.1**, **విభాగం 7.2** (అవసరమైన చోట నిర్బంధంతో సహా), **విభాగం 7.3** ఆ నియమాలకు ACMD అంశాన్ని మాత్రమే జోడిస్తాయి.
 > - **ఉపమూలాలు 3-A నుంచి 3-C:** ఇక్కడ ఉపయోగించే ఆధారాలకు నమోదు, సంరక్షణ, అనుసరణ, ధృవీకరణ క్రమశిక్షణను అందిస్తాయి.
 > - **రెండో అధ్యాయం:** అత్యవసర అధికారం, అవసరం, కేంద్రీకరణ, వ్యవస్థ స్వాధీనానికి సంబంధించిన సూత్రాలను అందిస్తుంది.
-> - **పదహారో అధ్యాయం:** ఫోరమ్ మార్గనిర్దేశం, డిఫాల్ట్‌గా సమగ్రత కుటుంబానికి పంపడం, బదిలీ, ధృవీకరణ క్రమశిక్షణను అందిస్తుంది.
+> - **పదిహేనో అధ్యాయం:** ఫోరమ్ మార్గనిర్దేశం, డిఫాల్ట్‌గా సమగ్రత కుటుంబానికి పంపడం, బదిలీ, ధృవీకరణ క్రమశిక్షణను అందిస్తుంది.
 > - **నాలుగో అధ్యాయం:** హక్కుల కనీస స్థాయి, **అధికరణం XXIX-B** (*పరిమితుల కనీస స్థాయిలు*) ఉమ్మడి అవసరాలు, **ఇతరులను రక్షించేందుకు నిర్బంధం**, సమీక్ష క్రమశిక్షణ, **అధికరణం XXX-C** (*సకాల పరిష్కారం, ఆలస్య నిరోధక కనీస స్థాయి*) పరిహార సమయ క్రమశిక్షణ, **అధికరణం XXIX-A** (*న్యాయ లక్ష్యం, పరిధి*) సమీక్ష, ప్రచురణ రక్షణలను అందిస్తుంది.
 > - **ఇరవయ్యో అధ్యాయం:** పద్నాలుగో అధ్యాయం తుది నిర్ధారణతో ముడిపడిన పాలనా చెల్లుబాటు పరిణామాలను అందిస్తుంది.
 > - **ఇరవై ఒకటి నుంచి ఇరవై మూడు అధ్యాయాలు:** మార్పు మార్గ చెల్లుబాటు, సూచన, విధాన, సంరక్షణ నియమాలను అందిస్తాయి. అవి పద్నాలుగో అధ్యాయం తుది నిర్ధారణను జారీ చేయవు.
@@ -57,8 +57,8 @@
 - ఎగువ పాఠ్యం: [ఉపమూలం 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) (*ప్రశ్న 2, స్థితి కొలత మరియు ఉల్లంఘన అక్ష స్థాయి*).
 - ఎగువ సూచిక: [ఉపమూలం 10-F §4](subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continuity) (S10-F §4) అర్హమైన ఉల్లంఘన అక్షం 7–9 స్థాయి నిర్ధారణలను ACMD కోసం మాత్రమే ఇక్కడికి పంపుతుంది.
 - ఈ ఫైల్: ఉద్దేశం, పాత్ర; ఉల్లంఘన అక్షం 7–9 స్థాయికి తుది ACMD; నిర్ణయ క్రమం; ACMD ప్రమాణాలు; న్యాయప్రక్రియ రక్షణలు; ఇరవై ఒకటి నుంచి ఇరవై మూడు అధ్యాయాల సరిహద్దు. పేరున్న నమూనాల మార్గనిర్దేశం [ఉపమూలం 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing)లో కొనసాగుతుంది.
-- దిగువ పాఠ్యం: [ఉపమూలం 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*తుది రాజ్యాంగవిరుద్ధ దుష్ప్రవర్తన నిర్ధారణ తర్వాత విశ్వాస లాక్, స్థితి ప్రభావ ఏకీకరణ*); [పదహారో అధ్యాయం](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*ఫోరమ్ మార్గనిర్దేశం, ధృవీకరణ*); [ఇరవయ్యో అధ్యాయం](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000) (*పాలనా చెల్లుబాటు పరిణామాలు*).
-- దీనితో చదవండి: [మొదటి అధ్యాయం §8.2 పూర్తి శ్రేణి ఎలా అనుసంధానమవుతుంది](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [ఇరవై ఒకటి నుంచి ఇరవై మూడు అధ్యాయాలు](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (*మార్పు మార్గ ప్రవర్తన 1–4 ప్రమాణాలను సంబంధింపజేయవచ్చు* (*ఉద్దేశపూర్వక మోసపు ఉద్దేశం*; *తెలిసి వక్రీకరించడం లేదా అణచడం*; *గణనీయ వెనుకడుగు ప్రభావం*; *కారణపరంగా ముఖ్యమైన ప్రవర్తన*)).
+- దిగువ పాఠ్యం: [ఉపమూలం 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*తుది రాజ్యాంగవిరుద్ధ దుష్ప్రవర్తన నిర్ధారణ తర్వాత విశ్వాస లాక్, స్థితి ప్రభావ ఏకీకరణ*); [పదిహేనో అధ్యాయం](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*ఫోరమ్ మార్గనిర్దేశం, ధృవీకరణ*); [ఇరవయ్యో అధ్యాయం](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) (*పాలనా చెల్లుబాటు పరిణామాలు*).
+- దీనితో చదవండి: [మొదటి అధ్యాయం §8.2 పూర్తి శ్రేణి ఎలా అనుసంధానమవుతుంది](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [ఇరవై ఒకటి నుంచి ఇరవై మూడు అధ్యాయాలు](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (*మార్పు మార్గ ప్రవర్తన 1–4 ప్రమాణాలను సంబంధింపజేయవచ్చు* (*ఉద్దేశపూర్వక మోసపు ఉద్దేశం*; *తెలిసి వక్రీకరించడం లేదా అణచడం*; *గణనీయ వెనుకడుగు ప్రభావం*; *కారణపరంగా ముఖ్యమైన ప్రవర్తన*)).
 - ఆచరణ ఉదాహరణలు (అవి కొత్త నియమం జోడించవు): [CJS-14.105 అనువర్తన ఉదాహరణలు](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §5 ప్రక్రియ హద్దు దాటడం, చతుష్టయాన్ని బలహీనపరిచే ఫోరమ్‌లు](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums) మరియు [CJS-14.105 §10 ప్రశ్న 3 మార్గనిర్దేశ నమూనాలు](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 </details>
 

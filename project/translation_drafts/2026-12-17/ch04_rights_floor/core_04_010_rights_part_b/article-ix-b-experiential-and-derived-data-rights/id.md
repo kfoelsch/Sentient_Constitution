@@ -1,6 +1,6 @@
 <!-- locale: id -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 7f7c20e3d0ef7347849c5a797811d961187430a08048ea6ee704963ee5717fcd -->
+<!-- canonical-section-sha256: d168860d4e8d4a537b5b61ee8adf25f4e628a2ed47763e4dd818d7cba28af713 -->
 <!-- source-title: Article IX-B: Experiential and Derived Data Rights -->
 <!-- source-anchor: #article-ix-b-experiential-and-derived-data-rights -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -58,4 +58,4 @@ Setiap penggunaan, penyimpanan, transformasi, dan pengungkapan data tersebut har
 - persyaratan klasifikasi data dalam **[Jenis Data](subcore_04.010_data_types.md#subcore-4-a-data-types) / [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Jenis dan penanganan informasi*)**;
 - proporsionalitas (**Bab Dua**, *Proses Penyelesaian Benturan Konstitusional*; serta implementasi tata kelola yang diadopsi);
 - kewajiban kebenaran publikasi, atribusi, dan pemeliharaan konteks berdasarkan **Pasal IX-C** (*Publikasi yang Benar dan Batas Publikasi Berdampak Tinggi*) apabila data masuk ke ruang informasi;
-- persyaratan auditabilitas dan akuntabilitas dalam teks pelaksanaan yang diadopsi dan aturan penggabungan [Bab Dua Puluh Empat](core_24.000_incorporation.md). 
+- persyaratan auditabilitas dan akuntabilitas dalam teks pelaksanaan yang diadopsi dan aturan penggabungan [Bab Dua puluh tiga](core_22.000_incorporation.md). 

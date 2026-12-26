@@ -1,6 +1,6 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 953f4602ad8071d7ee14d3e55a79bc73ff7d2f61624296cb624cdc062eb9bd8b -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: 4c1789471079723f4af9d58dc67ad2ccc898d0664b7772ffc750cc87ccb126c1 -->
 <!-- source-title: 7.4 No Self-Custody -->
 <!-- source-anchor: #74-no-self-custody -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -17,7 +17,7 @@
 
 इस बहिष्करण से आगे:
 
-- **विषय के भीतर संरक्षक:** विषय के भीतर, अर्थात संबंधित पक्ष, चार्टर दायरे या प्रणाली में कार्यरत, निर्णायक प्रणाली संरक्षण या महत्त्वपूर्ण संचालन अधिकार वाले संरक्षक के [Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) और [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) के सभी कर्तव्य रहते हैं। वह नियंत्रित काम रोकता, पुनर्निर्माण योग्य विवरण दर्ज करता, साक्ष्य बचाता, सूचना देता और आगे भेजता है। इनमें से कोई तथ्य सत्यापन या प्रस्थिति अभिलेख में प्रविष्टि नहीं है।
+- **विषय के भीतर संरक्षक:** विषय के भीतर, अर्थात संबंधित पक्ष, चार्टर दायरे या प्रणाली में कार्यरत, निर्णायक प्रणाली संरक्षण या महत्त्वपूर्ण संचालन अधिकार वाले संरक्षक के [Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) और [CS-19.305 §10 inspectable attributable action](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) के सभी कर्तव्य रहते हैं। वह नियंत्रित काम रोकता, पुनर्निर्माण योग्य विवरण दर्ज करता, साक्ष्य बचाता, सूचना देता और आगे भेजता है। इनमें से कोई तथ्य सत्यापन या प्रस्थिति अभिलेख में प्रविष्टि नहीं है।
   - **स्वतंत्र सत्यापन:** सामान्य खोलने वाला प्राधिकारी स्वयं विषय हो या उसकी नियंत्रण रेखा में हो तो अभिलेख स्वतंत्र सत्यापन को भेजा जाता है। चार्टर या बैकअप नामांकन पहले जिसको नामित करे, वह **खंड 4.7** का मंच, [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation) की स्वतंत्र जाँच सेवा या पूर्वनामित प्रकाशित अधिकार वाला बैकअप निकाय हो सकता है।
 - **डिफ़ॉल्ट:** कोई नामित न हो तो बैकअप अभिलेख प्राधिकारी ([§9.3 बैकअप अभिलेख प्राधिकारी](#93-backup-record-authority)) डिफ़ॉल्ट खोलने वाला प्राधिकारी और बैकअप अभिरक्षक ([§9.4 बैकअप अभिलेख अभिरक्षक](#94-backup-record-custodian)) डिफ़ॉल्ट अभिरक्षक है।
 - **नामित मार्ग नहीं:** ऐसे मार्ग का अभाव संरक्षक को लॉग में दर्ज करना होगा। यह स्वयं अभिलेख दर्ज करने का कारण नहीं है।

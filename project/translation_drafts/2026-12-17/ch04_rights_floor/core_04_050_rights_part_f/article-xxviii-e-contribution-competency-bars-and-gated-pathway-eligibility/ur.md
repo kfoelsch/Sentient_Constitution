@@ -14,7 +14,7 @@
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation)
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)
 - [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
-- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Nineteen §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - [Subcore 10-B](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) · [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) · XXVIII-F
 
 </details>
@@ -43,7 +43,7 @@
 
 عام شرکت، اعتماد کے کردار، نگرانی، حکمرانی ووٹ یا متعلقہ فریق کی شرکت کی اہلیت شائع شدہ قواعد اور موجودہ قابل جانچ شواہد پر ہو، صرف شہرت، حجم یا سابقہ وقار پر نہیں۔ [§](definitions/community_and_fairness.md#defp-i10-ordinary-participation)
 
-- حکمرانی ووٹ سمیت عام شرکت شائع شدہ قواعد پورے کرنے اور فعال لاک نہ رکھنے والوں کے لیے کھلی ہے۔ قواعد باب دس کے مطابق، مسلسل قابل آڈٹ اور موجودہ شواہد کے ساتھ تازہ ہوں۔ [§6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- حکمرانی ووٹ سمیت عام شرکت شائع شدہ قواعد پورے کرنے اور فعال لاک نہ رکھنے والوں کے لیے کھلی ہے۔ قواعد باب دس کے مطابق، مسلسل قابل آڈٹ اور موجودہ شواہد کے ساتھ تازہ ہوں۔ [§6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - تصدیق شدہ خدمات 10-B §4 کے مطابق خدمات کے محور پر صرف مثبت نوعیت کے طور پر الگ درج ہوں۔ وہ منظوری یا اعتماد کے کردار کی مدد کر سکتی ہیں، مگر نامکمل نقصان نہیں مٹاتیں، متوازن نہیں کرتیں، اوسط سے کم نہیں کرتیں اور اس کی جگہ نہیں لیتیں۔ دوبارہ جائزے میں محدود کردار XXVIII-F میں ہے۔ [10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) [§](definitions/standing.md#defa34-contribution-nature) [§4.4](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) [XXVIII-F](#article-xxviii-f-violations-and-standing-locks)
 
 کچھ اعتماد یا خطرے والے کردار باب گیارہ §3.2 کے مطابق ثابت مہارت چاہتے ہیں۔ [§3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)

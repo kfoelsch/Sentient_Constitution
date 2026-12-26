@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 4feb348564eb886f31a2f1fefa914f04dbb82e06456f8e4e292eb55aa457e3cd -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 0d4773394bb53405cd28cc574b91b20755f482e5d66a64a42356411147085d2e -->
 <!-- source-title: 4.1 Rights-Floor Waivers and Unconstitutional Contract Terms -->
 <!-- source-anchor: #41-rights-floor-waivers-and-unconstitutional-contract-terms -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -17,7 +17,7 @@
   - [제12장 §4.4.3](core_12.000_violation_consequences.md#443-duty-to-resist)(12.000 §4.4.3)(*불법 또는 반헌법 지시를 거부할 의무*)는 [§4.1.2](#412-unconstitutional-contract-term-conduct)에 명명된 반헌법 지시 배정을 다룬다.
 - 하위 내용: [§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd)(*최종 ACMD 발행 전속 권한*), 포기 장치가 무력화해서는 안 되는 심사 경로는 [제XXIX-A조: 정의 목적과 범위](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope).
 - 주제 배정(필수 함께 읽기): [제12장 §4.5 특별 제한](core_12.000_violation_consequences.md#45-special-locks)(12.000 §4.5)(*같은 사실군의 질문 3 제한 경로 제한 배정, 일반 제한만*).
-- 함께 읽기: 채택 문서의 절차적 유효성 규칙은 [제22장](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity)(22.000), 일반 결사 조건과 비교한다.
+- 함께 읽기: 채택 문서의 절차적 유효성 규칙은 [제21장](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity)(21.000), 일반 결사 조건과 비교한다.
 
 </details>
 

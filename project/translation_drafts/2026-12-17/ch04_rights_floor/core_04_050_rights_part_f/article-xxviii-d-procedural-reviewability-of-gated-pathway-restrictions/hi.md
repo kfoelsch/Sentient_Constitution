@@ -1,6 +1,6 @@
 <!-- locale: hi -->
 <!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
-<!-- canonical-section-sha256: 2894ce29f6ba1af8559ba2777a3d2e3e457285bc300ee21c3a7fac5dfef4f7ea -->
+<!-- canonical-section-sha256: 8e5c957801dfd655e8970ccb4c458544ebe6264de6dd3ebe3311b0a4dfca626b -->
 <!-- source-title: Article XXVIII-D: Procedural Reviewability of Gated-Pathway Restrictions -->
 <!-- source-anchor: #article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions -->
 
@@ -9,7 +9,7 @@
 <summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
 
 - स्रोत: अध्याय दो के सिद्धांत [§7 स्वतंत्रता](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) और [§12.1.5 न्यूनतम प्रतिबंधकारी, समय-सीमित और समीक्षा-योग्य प्रतिबंध सिद्धांत](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)।
-- आगे: [अध्याय ग्यारह §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) (*योग्यता बाधाएँ और मंजूरियाँ*); [अध्याय सत्रह §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (17.000 §4) (*अंतरिम संरक्षण*)।
+- आगे: [अध्याय ग्यारह §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) (*योग्यता बाधाएँ और मंजूरियाँ*); [अध्याय सोलह §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection) (16.000 §4) (*अंतरिम संरक्षण*)।
 - साथ पढ़ें: [अनुच्छेद XXVIII-C](#article-xxviii-c-standing-forums-and-record-supervision) (*दर्जा मंच और अभिलेख पर्यवेक्षण*); [अनुच्छेद XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*योगदान, योग्यता बाधाएँ और शर्तबद्ध मार्ग पात्रता*); [अनुच्छेद XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*उल्लंघन और दर्जा अवरोध*); **अनुच्छेद XXIX-B** (*प्रतिबंधों की न्यूनतम सीमाएँ*)।
 </details>
 
@@ -30,7 +30,7 @@
 
 - **सत्यापित उल्लंघन के बाद दर्जा अवरोध:** उल्लंघन पाए जाने के बाद [दर्जा अवरोध](definitions/standing.md#defa311-standing-lock) ([अनुच्छेद XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*उल्लंघन और दर्जा अवरोध*));
 - **गैर-अनुशासनात्मक क्षमता परिवर्तन:** पुनःपरीक्षण में असफल होने या भूमिका-संबंधित क्षमता में सत्यापित बदलाव के बाद योग्यता मंजूरी सीमित या वापस लेना, जहाँ कोई दोषपूर्ण आचरण शामिल न हो ([अनुच्छेद XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*योगदान, योग्यता बाधाएँ और शर्तबद्ध मार्ग पात्रता*); [अध्याय ग्यारह §3.2 योग्यता बाधाएँ और मंजूरियाँ](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances));
-- **अस्थायी अंतरिम संरक्षण:** मामला खुला रहने और कुछ भी सत्यापित होने से पहले अस्थायी सुरक्षात्मक सीमाएँ ([अध्याय सत्रह §4 अंतरिम संरक्षण](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection)); किसी नामित चेतन प्राणी द्वारा शर्तबद्ध मार्ग के उपयोग के लिए इसका अर्थ [अंतरिम रोक](definitions/accountability_and_redress.md#defa-s113-interim-hold) है, जो [अध्याय सत्रह §4 नामित चेतन प्राणी के मार्ग पर अंतरिम रोक](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) के अधीन होगी।
+- **अस्थायी अंतरिम संरक्षण:** मामला खुला रहने और कुछ भी सत्यापित होने से पहले अस्थायी सुरक्षात्मक सीमाएँ ([अध्याय सोलह §4 अंतरिम संरक्षण](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection)); किसी नामित चेतन प्राणी द्वारा शर्तबद्ध मार्ग के उपयोग के लिए इसका अर्थ [अंतरिम रोक](definitions/accountability_and_redress.md#defa-s113-interim-hold) है, जो [अध्याय सोलह §4 नामित चेतन प्राणी के मार्ग पर अंतरिम रोक](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) के अधीन होगी।
 
 हर मामले में, प्रणाली को [**न्यूनतम प्रतिबंधकारी, समय-सीमित और समीक्षा-योग्य प्रतिबंध सिद्धांत**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) लागू करना होगा और:
 

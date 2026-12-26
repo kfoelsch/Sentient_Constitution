@@ -16,7 +16,7 @@
 > - సూత్రాల మూలం క్రియాత్మక స్వాతంత్ర్యాన్ని కాపాడాలని కోరుతూ ఇక్కడి స్థాన నిర్మాణాన్ని సూచిస్తుంది. [2 §17.3](core_02.050_governance_incentive_application.md#173-separation-of-duties)
 > - ఇది చార్టర్ పాత్రల పటంలో సంస్థ స్థానాలు, కనీస సిబ్బంది, తొమ్మిది స్థాన రకాలు, అప్పగించిన సంస్థల నిర్మాణం, పరిశోధన విభజనను నిర్దేశిస్తుంది. [6-A](subcore_06.010_constitutional_lanes.md#subcore-6-a-seats-and-functional-separation)
 > - అమలు పాఠాలు స్థానాలను కేటాయించి కార్యరూపం ఇస్తాయి. కఠిన నిబంధనలు, పరిమిత ప్రత్యేక అధికార రకాలు జోడించవచ్చు, అధ్యాయాన్ని కుదించరాదు. [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) · [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries)
-> - ఎనిమిదవ అధ్యాయం వ్యవస్థ, సంస్థ ధ్రువీకరణలో, 10-B చెల్లుబాటు రికార్డుల్లో, పదహారవ అధ్యాయం మరియు ఫోరం పాఠం ఫోరం ప్రక్రియలో వర్తింపజేస్తాయి. అదనపు రక్షణలు జోడించవచ్చు, బలహీన ప్రత్యామ్నాయం కాదు. [10-B §7.1](subcore_10.020_standing_assessment.md#71-separation-of-duties) · [corpus_forum.md](corpus_forum.md)
+> - ఎనిమిదవ అధ్యాయం వ్యవస్థ, సంస్థ ధ్రువీకరణలో, 10-B చెల్లుబాటు రికార్డుల్లో, పదిహేనవ అధ్యాయం మరియు ఫోరం పాఠం ఫోరం ప్రక్రియలో వర్తింపజేస్తాయి. అదనపు రక్షణలు జోడించవచ్చు, బలహీన ప్రత్యామ్నాయం కాదు. [10-B §7.1](subcore_10.020_standing_assessment.md#71-separation-of-duties) · [corpus_forum.md](corpus_forum.md)
 >
 > పఠన క్రమం: [§1](#1-purpose-role-and-scope) → [§2](#2-why-the-jobs-are-separated) → [§3](#3-four-seat-constitutional-requirement) → [§4](#4-independence-conflict-and-control-lines) → [§5](#5-wrong-seat-routing) → [§6](#6-published-placement-vacancy-and-substitution) → [§7](#7-proportional-scaling-and-merged-hosting) → [§8](#8-emergency-and-urgent-action) → [§9](#9-act-records-and-attributable-handoffs) → [§10](#10-relationship-to-later-processes)
 
@@ -44,8 +44,8 @@
 - తరువాత:
   - [8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation);
   - [10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
-  - [16](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases);
-  - [20](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship);
+  - [16](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases);
+  - [20](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship);
 - కలిపి చదవండి:
   - [2 §19.3](core_02.050_governance_incentive_application.md#193-misalignment-detection);
   - [ఆపాదించగల చర్య](definitions/accountability_and_redress.md#defa-s12-attributable-action);

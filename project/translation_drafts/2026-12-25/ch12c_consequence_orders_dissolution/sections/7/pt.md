@@ -1,6 +1,6 @@
 <!-- locale: pt -->
 <!-- source-file-sha256: 8c3e154823312c855631f419edc4bf06090edd7417539e73ec1bb8fce77bf688 -->
-<!-- canonical-section-sha256: ef11cb9cba819fdfcc30100d7763302cfc905c14e39cf50593f9e945a3462c04 -->
+<!-- canonical-section-sha256: ba87a983a0109a809cda6a0527fdf82db0d644e58db94977f1b1c9877a03ab83 -->
 <!-- source-title: 7. Contraction Order -->
 <!-- source-anchor: #7-contraction-order -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -36,4 +36,4 @@
 **Prazo, revisão e reexpansão:**
 
 - A ordem tem **prazo padrão** de 24 meses e revisão ao menos a cada 6 meses. Termina cedo por resolução verificada da causa, não só pela contração concluída. Renovação exige nova constatação e dura no máximo outro prazo igual, com mesma revisão.
-- A Parte Operadora pode retomar a atividade a qualquer tempo. Isso não é licença. Reexpansão exige constatação do fórum, com verificação independente, de que a causa foi resolvida, e deveres de Classe L valem desde o dia da reexpansão. O fórum decide o pedido no limite externo do nível do processo. Se o perder, a proteção provisória continua e a Parte pode ir ao fórum de reserva sob [Capítulo Dezessete §4 Encaminhamento de reserva sob a regra contra autojulgamento](core_17.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule). Reexpandir sem constatação desafia a ordem sob [§12 Revisão, equidade e execução](#12-review-fairness-and-enforcement).
+- A Parte Operadora pode retomar a atividade a qualquer tempo. Isso não é licença. Reexpansão exige constatação do fórum, com verificação independente, de que a causa foi resolvida, e deveres de Classe L valem desde o dia da reexpansão. O fórum decide o pedido no limite externo do nível do processo. Se o perder, a proteção provisória continua e a Parte pode ir ao fórum de reserva sob [Capítulo Dezesseis §4 Encaminhamento de reserva sob a regra contra autojulgamento](core_15.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule). Reexpandir sem constatação desafia a ordem sob [§12 Revisão, equidade e execução](#12-review-fairness-and-enforcement).

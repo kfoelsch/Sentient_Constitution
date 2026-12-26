@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 3b0519cbb7041e3d9c563b5a77afa3ddea70216db869aa6ec3284f12d195e367 -->
+<!-- canonical-section-sha256: 0d40b5d3fff64c01e009b2ba718e8443b86ba563a7a798ced31d37bef8ec58e4 -->
 <!-- source-title: Article VIII-D: Large-Scale Creation -->
 <!-- source-anchor: #article-viii-d-large-scale-creation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -43,5 +43,5 @@
   - cách bảo đảm quyền của từng hữu thể, gồm chăm sóc, năng lượng, tính toán, nhà ở và giáo dục theo nhu cầu;
   - cách tiếp tục hỗ trợ nếu người tạo thất bại hoặc rút lui để không ai phụ thuộc họ để sống hay vận hành;
   - giá trị và năng lực của họ được hình thành thế nào và ai đại diện độc lập.
-- Người rà soát: phải ở ngoài [ranh giới kiểm soát thực chất](definitions/governance_architecture.md#defa-s48-material-control-line) của người tạo và do diễn đàn thụ lý theo Chương Mười Sáu (Tiêu chuẩn, chuyển tuyến và vụ việc diễn đàn) bổ nhiệm. Có thể khiếu nại quyết định tại đó.
+- Người rà soát: phải ở ngoài [ranh giới kiểm soát thực chất](definitions/governance_architecture.md#defa-s48-material-control-line) của người tạo và do diễn đàn thụ lý theo Chương Mười lăm (Tiêu chuẩn, chuyển tuyến và vụ việc diễn đàn) bổ nhiệm. Có thể khiếu nại quyết định tại đó.
 - Phạm vi rà soát: chỉ xét quyền, hỗ trợ và tính độc lập của hữu thể được tạo, và phải chấp thuận kế hoạch đạt yêu cầu. Không được dự đoán, hỏi hay cân nhắc ai sẽ bỏ phiếu thế nào hoặc hạn chế tạo lập để giữ cân bằng chính trị.

@@ -1,6 +1,6 @@
 <!-- locale: id -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: d5cfde52f38b965dcc8b763d05e7907dd09dc92eaa504c60d3e7956205a5f41f -->
+<!-- canonical-section-sha256: 5946325f28bfe1fecc1469f28735cf75faa39d371f16851b54c48cccf11ebbc9 -->
 <!-- source-title: Article IX-C: Truthful Publication and High-Impact Publication Limits -->
 <!-- source-anchor: #article-ix-c-truthful-publication-and-high-impact-publication-limits -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,7 +34,7 @@ Pasal ini menetapkan kebebasan untuk menerbitkan dengan itikad baik beserta bata
   - Publikasi harus memenuhi *[Itikad Baik](definitions/truth_and_publication.md#defa-i4-good-faith)* **Bab Tiga**.
   - **Rupa** yang dapat dikenali dan diidentifikasi — termasuk suara dan penggambaran sintetis yang secara meyakinkan diatribusikan — tetap tunduk pada ketentuan default dan pengecualian **pelaporan faktual** dalam **Pasal IX-A** (*Kepemilikan Diri atas Rupa dan Reputasi*).
   - Pelaksanaan kebebasan ini harus menjaga integritas epistemik, termasuk penggambaran yang akurat atas ketidakpastian, keterbatasan, dan konteks.
-  - Ketentuan tersebut harus tetap konsisten dengan harapan transparansi dan integritas dalam teks pelaksanaan yang diadopsi sebagaimana digabungkan melalui [Bab Dua Puluh Empat](core_24.000_incorporation.md).
+  - Ketentuan tersebut harus tetap konsisten dengan harapan transparansi dan integritas dalam teks pelaksanaan yang diadopsi sebagaimana digabungkan melalui [Bab Dua puluh tiga](core_22.000_incorporation.md).
   - Makhluk sadar boleh membagikan pengamatan, bukti, dan penafsiran dengan itikad baik yang tidak menyajikan keadaan internal hasil inferensi sebagai fakta.
 - **Batas (kelompok):** Publikasi di luar kebebasan ini dibatasi oleh [Publikasi dan Komunikasi Berdampak Tinggi](definitions/truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · Kebenaran dan Integritas Epistemik).
   - kebenaran dan kecerobohan;

@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 60c7491a897a97b7bfdc274b8c25e086ab5ccb7522ce3afd34dadf53b21feae5 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: f7393408e3393d210dc9575f56d7a3cfc955af67c53c8843609be3ec356517af -->
 <!-- source-title: 8. Handling a Standing Record -->
 <!-- source-anchor: #8-handling-a-standing-record -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,12 +28,12 @@
   - **Contestation :**
     - [Contestabilité](definitions/accountability_and_redress.md#defa-s17-contestability) and
     - [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*une contestation du Registre est consignée et acheminée avant tout dépôt*);
-    - [Chapitre Seize §5](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (16.000 §5) (*contestations des Registres une fois au forum*);
+    - [Chapitre Quinze §5](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (15.000 §5) (*contestations des Registres une fois au forum*);
   - **Délais et copies :**
-    - [Chapitre Dix-sept §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*délais par niveau que la garde ne peut prolonger*) and
+    - [Chapitre Seize §5](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*délais par niveau que la garde ne peut prolonger*) and
     - [Article XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) (*ce qu’une copie des propres Registres d’un sentient peut omettre*);
     - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Résolution en temps utile et plancher anti-retard*); and
-    - [Sous-noyau 17-D §4 Classes de conservation et sauvegarde physique](subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) (*Registres essentiels et lieu de leurs sauvegardes physiques*).
+    - [Sous-noyau 16-D §4 Classes de conservation et sauvegarde physique](subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) (*Registres essentiels et lieu de leurs sauvegardes physiques*).
 - En aval: [Sous-noyau 10-D §3 La Question 2 mesure uniquement les Registres inscrits selon §7 et cette section](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it); [Sous-noyau 10-F Intégration du statut](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*les effets de la Question 3 remontent à un registre attribué*).
 
 </details>

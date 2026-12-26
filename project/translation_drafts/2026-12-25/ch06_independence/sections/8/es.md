@@ -12,7 +12,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Rastro</span></strong></summary>
 
-- Antecedentes: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [Capítulo 17 §5.1 — Medidas de emergencia y carga de continuación](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [postura provisional predeterminada](core_02.020_interaction_interpretation.md#default-interim-posture).
+- Antecedentes: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [Capítulo 16 §5.1 — Medidas de emergencia y carga de continuación](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [postura provisional predeterminada](core_02.020_interaction_interpretation.md#default-interim-posture).
 - Consecuencias: procesos de incidentes, contención, liberación, continuación y revisión posterior al evento en el texto de implementación designado.
 - Leer con:
   - [Puntualidad](definitions/apex_timeliness_leg.md#timeliness-constitutional);

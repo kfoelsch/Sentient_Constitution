@@ -5,8 +5,8 @@ Yapay zekâ desteğiyle hazırlanmış, incelenmemiş çeviri taslağı. İngili
 <details>
 <summary><strong>İz</strong></summary>
 
-- Asıl sahibi: [Alt Bölüm 19-A §3.1 Harekete Geçip Geçmeme](../subcore_19.010_special_enforcement.md#enforcement-record) (26.000 §3.1) (*Uygulama Kaydı*).
-- Üst kaynaklar: **Madde XXIX** (*Doğrulanmış İhlalden Sonra Adalet*); [On Dokuzuncu Bölüm §8 Özel Uygulamaya Yönlendirme](../core_19.000_enforcement.md#8-routing-to-special-enforcement) (19.000 §8).
+- Asıl sahibi: [Alt Bölüm 18-A §3.1 Harekete Geçip Geçmeme](../subcore_18.010_special_enforcement.md#enforcement-record) (26.000 §3.1) (*Uygulama Kaydı*).
+- Üst kaynaklar: **Madde XXIX** (*Doğrulanmış İhlalden Sonra Adalet*); [On sekizinci Bölüm §8 Özel Uygulamaya Yönlendirme](../core_17.000_enforcement.md#8-routing-to-special-enforcement) (18.000 §8).
 - Küme bileşeni: yok.
 - Şunlarla birlikte okunur:
   - [Forum Dava Kaydı](forums_and_routing.md#defa25-forum-case-record),
@@ -36,10 +36,10 @@ Yapay zekâ desteğiyle hazırlanmış, incelenmemiş çeviri taslağı. İngili
   - **Kapsam dışında:**
     - yerine getirdiği sonuç ve bulgular; bunları esasa ilişkin karar belirler;
     - olgular hâlâ doğrulanırken bir yetkiyi sınırlayan [Geçici Askı](accountability_and_redress.md#defa-s112-interim-hold); ve
-    - her adımın asgari eşikleri; bunları [Alt Bölüm 19-A](../subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) belirler —
+    - her adımın asgari eşikleri; bunları [Alt Bölüm 18-A](../subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement) belirler —
     bunlar bu kaydın değil, kendi başlıklarının konusudur.
-  - İtiraz, Uygulama Kaydına veya tek bir adıma değil, dayanak Statü Kaydına yöneltilir: [On Altıncı Bölüm §5.5 Statü Kayıtlarına İtirazlar](../core_16.000_forum.md#55-contests-of-standing-records).
-  - Kural [Alt Bölüm 19-A §3.1 Harekete Geçip Geçmeme](../subcore_19.010_special_enforcement.md#enforcement-record) içinde belirtilmiştir; bu kayıt yalnızca Üçüncü Bölümdeki anlamı verir.
+  - İtiraz, Uygulama Kaydına veya tek bir adıma değil, dayanak Statü Kaydına yöneltilir: [On beşinci Bölüm §5.5 Statü Kayıtlarına İtirazlar](../core_15.000_forum.md#55-contests-of-standing-records).
+  - Kural [Alt Bölüm 18-A §3.1 Harekete Geçip Geçmeme](../subcore_18.010_special_enforcement.md#enforcement-record) içinde belirtilmiştir; bu kayıt yalnızca Üçüncü Bölümdeki anlamı verir.
 <a id="enforcement-record-a"></a>
 - **Nasıl ölçülür ve değerlendirilir**
   - **Birincil ölçüm:** [Hesap verebilirlik ölçüm ailesi](apex_accountability_leg.md#measuring-accountability) — *Ödül yapıları, piyasa gücü ve hesap verme yükümlülüğü görevleri gerçek kılıyor mu?*

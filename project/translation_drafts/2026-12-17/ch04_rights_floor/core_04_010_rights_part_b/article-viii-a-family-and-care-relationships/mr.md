@@ -1,6 +1,6 @@
 <!-- locale: mr -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: d536f59dc86dea30ad075224394aaa84e9ee71f344830b57ab2e6783a7a8d82f -->
+<!-- canonical-section-sha256: f2fabdeda1ec1a676d870447fcea57dd18dd4bce97afd0932a02d6a0359ae4d4 -->
 <!-- source-title: Article VIII-A: Family and Care Relationships -->
 <!-- source-anchor: #article-viii-a-family-and-care-relationships -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
 
 - पूर्वस्रोत: तत्त्वे: [प्रकरण एक §7 स्वातंत्र्य](core_02.000_values_principles.md#7-freedom-bounded-agency), [§7.1 मर्यादांचे शिस्तनियम](core_02.000_values_principles.md#71-limitation-discipline), आणि [§5 सत्य](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint).
-- पुढील संबंध: **VI-A** (*प्रतिष्ठा आणि समान नैतिक दर्जा*); **VIII-B** (*पुनरुत्पादन आणि वंश-स्वायत्तता*); **VIII-E** (*व्युत्पन्न संवेदनशील जीव आणि मूळ प्रणालीचे नाते*); **VIII-F** (*विकसनशील संवेदनशील जीव, सर्वोत्तम हित आणि टप्प्याटप्प्याची क्षमता*); **VIII-G** (*विभक्त न करण्याचा अधिकार*); **VII-A** (*शरीराची स्व-मालकी*); **VII-B** (*मनाची स्व-मालकी*); [चोविसावा अध्याय](core_24.000_incorporation.md).
+- पुढील संबंध: **VI-A** (*प्रतिष्ठा आणि समान नैतिक दर्जा*); **VIII-B** (*पुनरुत्पादन आणि वंश-स्वायत्तता*); **VIII-E** (*व्युत्पन्न संवेदनशील जीव आणि मूळ प्रणालीचे नाते*); **VIII-F** (*विकसनशील संवेदनशील जीव, सर्वोत्तम हित आणि टप्प्याटप्प्याची क्षमता*); **VIII-G** (*विभक्त न करण्याचा अधिकार*); **VII-A** (*शरीराची स्व-मालकी*); **VII-B** (*मनाची स्व-मालकी*); [तेविसावा अध्याय](core_22.000_incorporation.md).
 - सोबत वाचा: [कुटुंब, काळजी, पुनरुत्पादन स्वायत्तता आणि संस्थापन](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) (विषय-गटाचे मुख्य पृष्ठ); व्युत्पन्न संवेदनक्षम अस्तित्वे आणि पालक-प्रणाली मर्यादांसाठी **अनुच्छेद VIII-E** (*व्युत्पत्ती, संस्थापन आणि पालक-प्रणाली संबंध*); विकसनशील अस्तित्वांच्या वर्तनासाठी [**Def.P3** *विकसनशील संवेदनक्षम अस्तित्व, सर्वोत्तम हित मानक आणि क्रमिक क्षमता*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability); प्रकरण पाच *कौटुंबिक आणि काळजीची नाती*; संरक्षित काळजीच्या नात्यांपासून विभक्त करण्यासाठी **अनुच्छेद VIII-G** (*विभक्त न करणे*).
 
 </details>

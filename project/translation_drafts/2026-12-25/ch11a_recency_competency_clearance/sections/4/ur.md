@@ -1,6 +1,6 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: a65cee7fa5f3886c663598e35f2f2561e5b6ab90cadc4ed5ee58dd8c35b1412f -->
-<!-- canonical-section-sha256: 98741d0c74a074155f21fe5e4628db0f2ba9a9844fbe2404b5b79441578c94b4 -->
+<!-- source-file-sha256: 9ffb8721f5749e24001a2a2d6a1cfe664ff0c7f0f5e081d97b2040032968904e -->
+<!-- canonical-section-sha256: ab8157f84e8a07e567609cf8a9852912621ab490d427095a5113705f6fccf21c -->
 <!-- source-title: 4. Competency Bars and Clearances in Detail -->
 <!-- source-anchor: #4-competency-bars-and-clearances-in-detail -->
 <!-- translation-status: AI-assisted, unreviewed -->

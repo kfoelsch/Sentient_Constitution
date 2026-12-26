@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 74e14dd30c436d57888250cd8ad1101c3c82d2bc7d6d589148420585a5e12fad -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: e28eabc595fa339fe83357b32d1efeba94d5f0185193448dfd1234f0cd31360e -->
 <!-- source-title: 6.3.4 Criteria Routing -->
 <!-- source-anchor: #634-criteria-routing -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -17,6 +17,6 @@
 
 [§6.3 论坛未回避及偏颇小组参与](#63-forum-recusal-failure-and-biased-panel-participation)**不会**：
 - 将每项回避争议变为反宪法不当行为审查事项；或
-- 将合议庭组建机制从**CF-16.410**（*合议庭组建、披露、回避与合法组成*）、**第十六章**或**第三十一-C条**（*宪法审理场所独立性与外部审查*）中移走。
+- 将合议庭组建机制从**CF-15.410**（*合议庭组建、披露、回避与合法组成*）、**第十五章**或**第三十一-C条**（*宪法审理场所独立性与外部审查*）中移走。
 
-它将所述模式的评估导向本文件及**第十六章**现有的ACMD标准、正当程序保障和**廉正**优先分流。
+它将所述模式的评估导向本文件及**第十五章**现有的ACMD标准、正当程序保障和**廉正**优先分流。

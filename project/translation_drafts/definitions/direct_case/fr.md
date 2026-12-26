@@ -5,7 +5,7 @@
 <details>
 <summary><strong>Trace</strong></summary>
 
-- Responsable : [Chapitre Seize §5.1 Saisines](../core_16.000_forum.md#51-intakes) (16.000 §5.1) ; à lire avec [Chapitre Seize §4.3 Lieu par défaut](../core_16.000_forum.md#43-default-venue) (16.000 §4.3) (*orientation selon l’enjeu principal*).
+- Responsable : [Chapitre Quinze §5.1 Saisines](../core_15.000_forum.md#51-intakes) (15.000 §5.1) ; à lire avec [Chapitre Quinze §4.3 Lieu par défaut](../core_15.000_forum.md#43-default-venue) (15.000 §4.3) (*orientation selon l’enjeu principal*).
 - À lire avec : [Affaire en révision](forums_and_routing.md#defa215-review-case), [Dossier d’affaire du forum](forums_and_routing.md#defa25-forum-case-record), [Orientation selon les enjeux principaux](forums_and_routing.md#defa214-primary-stakes-routing), [Compétence](forums_and_routing.md#defa212-jurisdiction) et [Siège initiateur](governance_architecture.md#defa-s32-initiating-seat).
 
 </details>

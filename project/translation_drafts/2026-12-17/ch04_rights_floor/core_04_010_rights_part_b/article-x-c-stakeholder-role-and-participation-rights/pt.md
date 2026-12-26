@@ -1,6 +1,6 @@
 <!-- locale: pt -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 855b9613b6f972c34ef0707fe27387015586b224599c5fe9bada8efdc3d0b25a -->
+<!-- canonical-section-sha256: cd946dd5998dc7346552bf02826cb474261e632790b896e7783f680a31c488ed -->
 <!-- source-title: Article X-C: Stakeholder Role and Participation Rights -->
 <!-- source-anchor: #article-x-c-stakeholder-role-and-participation-rights -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -47,6 +47,6 @@
   - Um bloqueio de votação de governança nos termos do **Artigo X-B** (*Participação na Governança e Direito de Voto*) não limita, por si só, a voz de uma parte interessada. Suspender ou limitar a participação de uma parte interessada exige um bloqueio de **participação da parte interessada** — como o **Bloqueio de Legitimidade de Participação da Parte Interessada** previsto em [12 §4.5](core_12.000_violation_consequences.md#45-special-locks), quando suas condições forem satisfeitas.
 - **Auditoria e contestação independentes:** Agência, status e direitos de participação das partes interessadas não podem ser definidos ou restringidos exclusivamente pelos sistemas aos quais se aplicam. Permanecem sujeitos a auditoria e contestação independentes nos termos do texto de implementação adotado.
 - **Contestação da exclusão:** Os mecanismos para contestar exclusão ou atribuição de peso insuficiente seguem os **centros interpretativos** na abertura deste capítulo — contestação e reparação; auditoria e verificação — e o texto de implementação adotado.
-  - A coordenação de implementação entre domínios é incorporada pelo [Capítulo Vinte e Quatro](core_24.000_incorporation.md) da Constituição dos Sencientes, incluindo.
-    - **CJS-24.110 §3** (Integridade da confiança entre implementações (modelo de operação conjunta));
+  - A coordenação de implementação entre domínios é incorporada pelo [Capítulo Vinte e três](core_22.000_incorporation.md) da Constituição dos Sencientes, incluindo.
+    - **CJS-23.110 §3** (Integridade da confiança entre implementações (modelo de operação conjunta));
     - [CJS-3.105 Biblioteca de agrupamentos operacionais](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) → [CJS-3.135 Operações integradoras entre vias](corpus_joint_structure/cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23).

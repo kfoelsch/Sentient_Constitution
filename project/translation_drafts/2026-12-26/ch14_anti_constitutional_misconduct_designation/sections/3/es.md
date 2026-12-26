@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 1683bc0efd0c50b5c8beb48203d92707d2967e4bc1473a43757530c6dee48c63 -->
+<!-- canonical-section-sha256: c13dfd66d4e71e8d3bcee586a04887863dead8a99e8930dd40479667e8d5415d -->
 <!-- source-title: 3. How Designation Decisions Work — Continuity and Tetrad-Capture Frame -->
 <!-- source-anchor: #3-how-designation-decisions-work--continuity-and-tetrad-capture-frame -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*Expresión pública voluntaria de rendición de cuentas (anticonstitucional)*).
 - Aplicaciones de patrones: [Subnúcleo 14-A — §3](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity) (*los patrones nombrados se remiten a los mismos criterios de designación de conducta indebida anticonstitucional*).
 - Límite de la vía de cambio: [§3.2](#32-exclusive-authority-to-issue-a-final-acmd) (*Autoridad exclusiva para emitir una ACMD final*).
-- Leer con: [Capítulos Veintiuno a Veintitrés](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) where **engaño regresivo** y la conducta en vías de cambio puede implicar **criterios 1–4** (*Intención engañosa deliberada*; *Falsificación u ocultación consciente*; *Efecto material de retroceso*; y *Conducta causalmente significativa*).
+- Leer con: [Capítulos Veinte a Veintitrés](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) where **engaño regresivo** y la conducta en vías de cambio puede implicar **criterios 1–4** (*Intención engañosa deliberada*; *Falsificación u ocultación consciente*; *Efecto material de retroceso*; y *Conducta causalmente significativa*).
 - Componentes de la tétrada: **participación**, **supervisión**, **rendición de cuentas**, **oportunidad** (captura de la tétrada a escala). Fines principales: **Continuidad**  (principal), **Prosperidad**. [interés material](core_00.000_preamble.md#material-stake) la escala se aplica a las salvaguardias y la gravedad.
 </details>
 

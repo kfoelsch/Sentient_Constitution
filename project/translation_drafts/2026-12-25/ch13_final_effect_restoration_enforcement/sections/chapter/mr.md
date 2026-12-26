@@ -1,6 +1,6 @@
 <!-- locale: mr -->
 <!-- source-file-sha256: 4a3e6f7c8aaa6fca7f25228f78a1c47eae1da4619e7437e114749a367da0d0ef -->
-<!-- canonical-section-sha256: b534dc7b0720e62ae7f7b0e74da8440a864f0d4d61518c26163a04eff958a4a1 -->
+<!-- canonical-section-sha256: c0349158959d584597f7aaca0c2dc29d268614237caaac09144298762950b575 -->
 <!-- source-title: CHAPTER THIRTEEN: FINAL STANDING EFFECT, RESTORATION, AND ENFORCEMENT -->
 <!-- source-anchor: #chapter-thirteen-final-standing-effect-restoration-and-enforcement -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
 
 - वरचा संदर्भ: [प्रकरण अकरा](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) (11.000) (*योगदानाचे परिणाम*); [प्रकरण बारा](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (12.000) (*उल्लंघनाचे परिणाम व कुलपे*); [उपप्रकरण 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (*निर्णयक्रम*).
 - ही फाइल: प्रश्न 3 मधील अंतिम स्थान परिणाम, पुनर्स्थापना व पुनर्मूल्यांकन, आणि अंमलबजावणीतील वास्तव व निवारण व्यवस्था.
-- खालचा संदर्भ: [प्रकरण चौदा](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) (*फक्त निर्धारण*); [सोळावे प्रकरण](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*मंचाचे पर्यवेक्षण*); [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*निवारण व्यवस्था व संस्थात्मक दाद देण्याची क्षमता*).
+- खालचा संदर्भ: [प्रकरण चौदा](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) (*फक्त निर्धारण*); [पंधरावे प्रकरण](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*मंचाचे पर्यवेक्षण*); [CI-18.210](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity) (*निवारण व्यवस्था व संस्थात्मक दाद देण्याची क्षमता*).
 - स्पष्टीकरणार्थ उदाहरणे (नियम जोडत नाहीत): [CJS-14.105 उपयोग उदाहरणे](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §10 प्रश्न ३ मार्गक्रमण नमुने](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 </details>
 

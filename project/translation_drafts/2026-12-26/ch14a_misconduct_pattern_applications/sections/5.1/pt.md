@@ -1,6 +1,6 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: b27a86fc531178d4cd0123f00bab898b5505d09382162dd3ea7af0913c936131 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 15869295d3775b173de2718cc24f993ff12980fe6c46dfc9a4e21a22434d9ce8 -->
 <!-- source-title: 5.1 Bribery and Improper Benefit Exchange -->
 <!-- source-anchor: #51-bribery-and-improper-benefit-exchange -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Rastreamento</span></strong></summary>
 
 - Anterior: [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*Conjunto de critérios*); [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Designação das posições 7–9 do Eixo de Violação*); [§7](core_14.000_misconduct_designation.md#7-due-process-safeguards-remedy-and-prevention) (*Salvaguardas processuais, reparação e prevenção*).
-- Contexto de integridade e governança: [Capítulo Dezesseis](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) para encaminhamento à família de Integridade quando a designação final do Capítulo Quatorze é a questão principal; [Capítulo Vinte](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000) quando autoridade, seleção ou legitimidade da gestão são materialmente distorcidas.
+- Contexto de integridade e governança: [Capítulo Quinze](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) para encaminhamento à família de Integridade quando a designação final do Capítulo Quatorze é a questão principal; [Capítulo Dezenove](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) quando autoridade, seleção ou legitimidade da gestão são materialmente distorcidas.
 - Leia com:
   - **Responsabilização e auditoria:**
     - [Responsabilização](definitions/apex_accountability_leg.md#accountability),
@@ -23,7 +23,7 @@
   - **Equidade e captura:**
     - [Equidade processual](definitions/community_and_fairness.md#defp-s31-procedural-fairness), e
     - [Captura do sistema](definitions/capture_and_resistance.md#defc-s102-system-capture).
-- Contexto de implementação: controles adotados de auditabilidade anticorrupção e influência indevida de [CJS-3.110 §6 — garantia de integridade e operações de resiliência](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) e controles adotados de governança de incentivos e gestão de financiamento de **[CS-20.305 — Gestão de sistemas críticos](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)** e **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Alocação de recursos e gestão de financiamento*) quando materialmente relevantes.
+- Contexto de implementação: controles adotados de auditabilidade anticorrupção e influência indevida de [CJS-3.110 §6 — garantia de integridade e operações de resiliência](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) e controles adotados de governança de incentivos e gestão de financiamento de **[CS-19.305 — Gestão de sistemas críticos](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)** e **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Alocação de recursos e gestão de financiamento*) quando materialmente relevantes.
 
 </details>
 

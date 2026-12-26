@@ -1,6 +1,6 @@
 <!-- locale: ta -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: d536f59dc86dea30ad075224394aaa84e9ee71f344830b57ab2e6783a7a8d82f -->
+<!-- canonical-section-sha256: f2fabdeda1ec1a676d870447fcea57dd18dd4bce97afd0932a02d6a0359ae4d4 -->
 <!-- source-title: Article VIII-A: Family and Care Relationships -->
 <!-- source-anchor: #article-viii-a-family-and-care-relationships -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">தடமறிதல்</span></strong></summary>
 
 - மேல்நிலை: கொள்கைகள்: [அத்தியாயம் ஒன்று §7 சுதந்திரம்](core_02.000_values_principles.md#7-freedom-bounded-agency), [§7.1 வரம்புக் கட்டுப்பாடு](core_02.000_values_principles.md#71-limitation-discipline), மற்றும் [§5 உண்மை](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint).
-- கீழ்நிலை: **VI-A** (*கண்ணியமும் சமமான ஒழுக்க நிலையும்*); **VIII-B** (*இனப்பெருக்க மற்றும் வழித்தோன்றல் தன்னாட்சி*); **VIII-E** (*வழித்தோன்றிய உணர்வுள்ள உயிர்களும் மூல அமைப்பின் உறவும்*); **VIII-F** (*வளரும் உணர்வுள்ள உயிர்கள், சிறந்த நலன் மற்றும் படிப்படியான திறன்*); **VIII-G** (*பிரித்துவிடாமை*); **VII-A** (*உடலின் மீதான சுய உரிமை*); **VII-B** (*மனத்தின் மீதான சுய உரிமை*); [இருபத்துநான்காம் அத்தியாயம்](core_24.000_incorporation.md).
+- கீழ்நிலை: **VI-A** (*கண்ணியமும் சமமான ஒழுக்க நிலையும்*); **VIII-B** (*இனப்பெருக்க மற்றும் வழித்தோன்றல் தன்னாட்சி*); **VIII-E** (*வழித்தோன்றிய உணர்வுள்ள உயிர்களும் மூல அமைப்பின் உறவும்*); **VIII-F** (*வளரும் உணர்வுள்ள உயிர்கள், சிறந்த நலன் மற்றும் படிப்படியான திறன்*); **VIII-G** (*பிரித்துவிடாமை*); **VII-A** (*உடலின் மீதான சுய உரிமை*); **VII-B** (*மனத்தின் மீதான சுய உரிமை*); [இருபத்துநான்காம் அத்தியாயம்](core_22.000_incorporation.md).
 - இதனுடன் வாசிக்க: [குடும்பம், பராமரிப்பு, இனப்பெருக்கத் தன்னாட்சி மற்றும் நிறுவல்](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) (தலைப்புக் குழுவின் முதன்மைப் பகுதி); உருவாக்கப்பட்ட உணர்வுள்ளோர் மற்றும் பெற்றோர் அமைப்பு வரம்புகள் குறித்து **கட்டுரை VIII-E** (*பெறுதல், நிறுவல் மற்றும் பெற்றோர் அமைப்புடனான உறவு*); வளர்ந்து வரும் உணர்வுள்ளோருக்கான அணுகுமுறைக்கு [**Def.P3** *வளர்ந்து வரும் உணர்வுள்ளோர், சிறந்த நலன் தரநிலை மற்றும் படிப்படியான திறன்*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability); அத்தியாயம் ஐந்து *குடும்ப மற்றும் பராமரிப்பு உறவுகள்*; பாதுகாக்கப்பட்ட பராமரிப்பு உறவுகளிலிருந்து பிரிப்பது குறித்து **கட்டுரை VIII-G** (*பிரிக்காமை*).
 
 </details>

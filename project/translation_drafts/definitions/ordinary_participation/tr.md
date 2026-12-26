@@ -15,7 +15,7 @@
   - [Standing Lock](standing.md#defa311-standing-lock),
   - [Stakeholder](collective_choice_and_association.md#defp-s61-stakeholder),
   - [Recognized Sentient](living_conditions_and_belonging.md#defp-s53-recognized-sentient) ve
-  - [Chapter Twenty §6.1](../core_20.000_governance.md#61-entitlement-and-eligibility) (*Hak ve Uygunluk*).
+  - [Chapter Nineteen §6.1](../core_18.000_governance.md#61-entitlement-and-eligibility) (*Hak ve Uygunluk*).
 
 </details>
 
@@ -27,13 +27,13 @@
   - **Kapsam dahilinde:**
     - **Kapsar:** Uygun her sentiente varsayılan olarak açık olan gündelik anayasal ve topluluk katılımı; [Competency Bar](standing.md#defa32-competency-bar), [Competency Clearance](standing.md#defa33-competency-clearance) veya önceki Contribution Standing Record ([Subcore 10-B §4.2](../subcore_10.020_standing_assessment.md#42-silence-is-the-default) (*Sessizlik Varsayılandır*)) gerektirmez. Şunları içerir:
       - genel topluluk yaşamı, kamusal ifade, müzakere, barışçıl toplanma ve muhalefet, gönüllü örgütlenme, gündelik ticaret veya hizmet kullanımı;
-      - yayımlanmış ve evrensel uygunluk kurallarına tabi **yönetişim oylaması** ([Chapter Twenty §6.1](../core_20.000_governance.md#61-entitlement-and-eligibility) (*Hak ve Uygunluk*));
+      - yayımlanmış ve evrensel uygunluk kurallarına tabi **yönetişim oylaması** ([Chapter Nineteen §6.1](../core_18.000_governance.md#61-entitlement-and-eligibility) (*Hak ve Uygunluk*));
       - bir sistemin kararlarından etkilenen taraf olarak **paydaş katılımı** ([Article XIV](../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Sisteme Paydaş Katılımı, Temsil ve Usul Güvenceleri*)); ve
       - bildirim, doğrulama, itiraz, uyuşmazlık çözümü ve giderime olağan erişim — Direct Case açılmadan önceki olağan uyuşmazlık sıralama yolları dahil.
     - **Kural:** Yetkinlik onayı veya önceki katkı statüsü olmaksızın olağan katılımı uygun sentientlere varsayılan olarak açık tutun.
     - **Savunma değildir:** Olağan katılımı güvene duyarlı bir rol olarak yeniden adlandırmak, erişim koşulu koymayı haklı çıkarmaz.
   - **Kısıtlama sınırı:** Olağan katılım Competency Bar, yeterlilik tekeli, toplumsal sıralama veya Standing Record bulunmaması gerekçesiyle kapatılamaz. Yalnızca şu yollarla daraltılabilir veya askıya alınabilir:
-    - doğrulanmış ihlal bulgusuna dayanan yürürlükteki bir [Standing Lock](standing.md#defa311-standing-lock) (ya da [Chapter Twenty §6.1](../core_20.000_governance.md#61-entitlement-and-eligibility) (*Hak ve Uygunluk*) uyarınca temel yönetişim oy hakkının geri alınmasına yönelik, Chapter Fourteen kapsamında kesinleşmiş **anayasa karşıtı suistimal** kararı); veya
+    - doğrulanmış ihlal bulgusuna dayanan yürürlükteki bir [Standing Lock](standing.md#defa311-standing-lock) (ya da [Chapter Nineteen §6.1](../core_18.000_governance.md#61-entitlement-and-eligibility) (*Hak ve Uygunluk*) uyarınca temel yönetişim oy hakkının geri alınmasına yönelik, Chapter Fourteen kapsamında kesinleşmiş **anayasa karşıtı suistimal** kararı); veya
     - [Article XXVIII-D](../core_04.050_rights_part_f.md#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions) (*Geçitli Yol Kısıtlamalarının Usulen İncelenebilirliği*) ve [Article XXIX-B](../core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Kısıtlama Tabanları*) hükümlerine tabi, dar ve süreli bir **Interim Hold** ya da hukuka uygun koruyucu kısıtlama.
     Olağan katılıma ilişkin hiçbir kısıtlama **Article III-A** (*Hayatta Kalma*) için gerekli olanları veya itiraz ve gidere anayasal olarak korunan erişimi kesemez.
   - **Kapsam dışı:**

@@ -6,7 +6,7 @@
 <details>
 <summary><strong>अनुसरण</strong></summary>
 
-- प्रामाणिक स्वामी: [अध्याय सत्रह §5 समयबद्ध समाधान, भौतिकता स्तर और विलंब-रोधी अनुशासन](../core_17.000_forum_families_escalation_timeliness_support.md#class-repair-window) (17.000 §5)।
+- प्रामाणिक स्वामी: [अध्याय सोलह §5 समयबद्ध समाधान, भौतिकता स्तर और विलंब-रोधी अनुशासन](../core_15.000_forum_families_escalation_timeliness_support.md#class-repair-window) (16.000 §5)।
 - उच्चतर आधार: [समयबद्धता](apex_timeliness_leg.md#timeliness-constitutional); **अनुच्छेद XXX-C** (*समयबद्ध समाधान और विलंब-रोधी न्यूनतम मान*)।
 - समूह घटक: कोई नहीं।
 - साथ पढ़ें: [समयबद्ध समाधान](accountability_and_redress.md#defa-s121-timely-resolution), [भौतिकता स्तर](materiality_and_scrutiny.md#defc-i27-materiality-tier), [प्रवेश लक्ष्य](timing_and_urgency.md#defc-i24-intake-target), और [चार्टर भूमिका मानचित्र](systems_institutions_charters.md#defc-s92-charter-role-map)।
@@ -19,9 +19,9 @@
   - **दायरे में:** जिम्मेदार पक्ष की संवैधानिक प्रक्रिया की खराबी पर जवाब और समाधान की दो समय-सीमाएँ। ये उसकी श्रेणी के समान अक्षर वाले स्तर से ली जाएँगी और खराबी की दर्ज सूचना से गिनी जाएँगी। खराबी में आवश्यक पद का खाली होना या काम न कर पाना; आवश्यक Charter Role Map, System Charter या Institutional Charter, प्रकटीकरण या अन्य प्रकाशित दस्तावेज़ का गायब या पुराना होना; अथवा आवश्यक चरण का रुक जाना शामिल है।
   - **नियम:** जिम्मेदार पक्ष की श्रेणी से मेल खाते स्तर का उपयोग करते हुए दर्ज सूचना से जवाब और समाधान की समय-सीमाएँ गिनें।
   - **बचाव नहीं:** दर्ज या निर्दिष्ट समय-सीमा न होना वर्गानुसार सुधार अवधि स्थापित नहीं करता।
-  - **दायरे से बाहर:** मामले के गुण-दोष के विवाद, जो मामले के भौतिकता स्तर के अनुसार चलते हैं; अधिक विशिष्ट नियम वाली खराबी; और समय-सीमाओं के अंक, जो [Subcore 17-B §3 चरण लक्ष्य और बाहरी सीमाएँ](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) में हैं।
+  - **दायरे से बाहर:** मामले के गुण-दोष के विवाद, जो मामले के भौतिकता स्तर के अनुसार चलते हैं; अधिक विशिष्ट नियम वाली खराबी; और समय-सीमाओं के अंक, जो [Subcore 15-B §3 चरण लक्ष्य और बाहरी सीमाएँ](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) में हैं।
   - **निर्भरता:** [समयबद्ध समाधान](accountability_and_redress.md#defa-s121-timely-resolution) और [भौतिकता स्तर](materiality_and_scrutiny.md#defc-i27-materiality-tier)।
-  - नियम [अध्याय सत्रह §5](../core_17.000_forum_families_escalation_timeliness_support.md#class-repair-window) में है; यह प्रविष्टि केवल अध्याय तीन का अर्थ बताती है।
+  - नियम [अध्याय सोलह §5](../core_15.000_forum_families_escalation_timeliness_support.md#class-repair-window) में है; यह प्रविष्टि केवल अध्याय तीन का अर्थ बताती है।
 <a id="class-repair-window-a"></a>
 - **मापन और मूल्यांकन**
   - **प्राथमिक माप:** [समयबद्धता मापन परिवार](apex_timeliness_leg.md#measuring-timeliness) जाँचता है कि मामला अपने महत्व और तात्कालिकता के अनुरूप समय में समाधान की ओर बढ़ता है या नहीं।

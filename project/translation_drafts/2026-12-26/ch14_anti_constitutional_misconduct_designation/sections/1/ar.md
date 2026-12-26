@@ -1,6 +1,6 @@
 <!-- locale: ar -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 100dbb04de398eb8e959d9ef41ae1e0b1dbd56a4f4158cde908b0b015775ae9e -->
+<!-- canonical-section-sha256: 40ca36cd83f4f7009716cac74ba12afa074b79fcc3e94d0ce5d161b69c017972 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
   - [§6](#6-violation-axis-slot-79-anti-constitutional-designation) (*توصيف خانات محور المخالفة 7–9*)؛
   - [§7](#7-due-process-safeguards-remedy-and-prevention) (*ضمانات الإجراءات الواجبة والإنصاف والوقاية*)؛
   - [المتن الفرعي 14-A §3 تطبيقات الأنماط وتوجيه المعايير](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity).
-- يُقرأ مع: [الفصل الأول §8.2 كيف تتصل السلسلة الكاملة](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2)؛ [الفصول الحادي والعشرون إلى الثالث والعشرين](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (*قد يمس سلوك مسار التغيير المعايير 1–4*، وهي *القصد الخادع المتعمد*، و*التزوير أو الإخفاء عن علم*، و*أثر التراجع الجوهري*، و*السلوك ذو الأهمية السببية*).
+- يُقرأ مع: [الفصل الأول §8.2 كيف تتصل السلسلة الكاملة](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2)؛ [الفصول الحادي والعشرون إلى الثالث والعشرين](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (*قد يمس سلوك مسار التغيير المعايير 1–4*، وهي *القصد الخادع المتعمد*، و*التزوير أو الإخفاء عن علم*، و*أثر التراجع الجوهري*، و*السلوك ذو الأهمية السببية*).
 - ركائز الرباعية: **المشاركة** و**الرقابة** و**المساءلة** و**التوقيت** (الاستحواذ على الركائز الأربع على نطاق واسع). الغايتان الرئيسيتان **الاستمرارية** (أساساً) و**الازدهار**.
 </details>
 
@@ -43,11 +43,11 @@
 **الدور:** موضع هذا الفصل:
 
 - يأخذ سجل المكانة المتحقق منه وخانة الفصل العاشر على أنهما ثابتان (**المادة 3.1**).
-- بعد ACMD النهائي، يطبق [المتن الفرعي 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) قفل الثقة وأثر المكانة النهائي، ويربط [الفصل العشرون](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) عواقب شرعية الحوكمة، ويوجه [الفصل السادس عشر](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) القضية ويعتمد المنتدى، وتكون النزاهة القيادة الافتراضية حين يكون ACMD النهائي موضع المصلحة الأساسي.
+- بعد ACMD النهائي، يطبق [المتن الفرعي 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) قفل الثقة وأثر المكانة النهائي، ويربط [الفصل التاسع عشر](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) عواقب شرعية الحوكمة، ويوجه [الفصل الخامس عشر](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) القضية ويعتمد المنتدى، وتكون النزاهة القيادة الافتراضية حين يكون ACMD النهائي موضع المصلحة الأساسي.
 - تُقرأ قواعد الإنصاف والوقاية هنا مع مقالات حد الحقوق والعدالة في [الفصل الرابع](core_04.000_rights_part_a.md#chapter-four-foundational-rights).
 
 **نطاق الفصل:** يستخدم الفصل فقط حين تكون مخالفة متحقق منها في خانة محور المخالفة 7 أو 8 أو 9 بالفعل ويُدعى ACM ادعاءً جوهرياً. يشمل إطار القرار وتسلسله (**المادة 3**، والترتيب الكامل في **المادة 4**)، والمعايير (**المادة 5**)، وإلحاق ACMD بالخانة (**المادة 6**)، وضمانات الإجراءات الواجبة وأحكام ACM الخاصة التالية (**المادة 7**). ويترك:
 
 - خانة الأثر الرقمية وقياسها إلى الفصل العاشر؛
 - الأنماط المسماة إلى [المتن الفرعي 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) الذي يوجه كل منها إلى التسلسل نفسه ولا يضيف معايير؛ و
-- صلاحية تغيير دستوري أو العملية التي أحدثته إلى [الفصل الحادي والعشرون](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) و[الفصل الثاني والعشرون](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) (**المادة 3.2**).
+- صلاحية تغيير دستوري أو العملية التي أحدثته إلى [الفصل العشرون](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) و[الفصل الحادي والعشرون](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (**المادة 3.2**).

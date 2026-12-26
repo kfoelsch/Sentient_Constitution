@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">根拠</span></strong></summary>
 
 - XXIVは物理的、管轄間、体制間の移動に関する権利基準の対応規定である。
-- 運用手続は第24章に基づく採択実施文書に委ねる。 [24](core_24.000_incorporation.md)
+- 運用手続は第23章に基づく採択実施文書に委ねる。 [24](core_22.000_incorporation.md)
 </details>
 
 <details>

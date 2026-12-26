@@ -1,6 +1,6 @@
 <!-- locale: te -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: f137d49408b79b7688e3483e8a4a6ea510d1f38833eccd71cc266a65d2303c89 -->
+<!-- canonical-section-sha256: a78db295297c040c126a2465e58e2616fbaa6988d852d7654b5adae0204d51aa -->
 <!-- source-title: Article XIV-B: Weighted Participation and Anti-Token Constraints -->
 <!-- source-anchor: #article-xiv-b-weighted-participation-and-anti-token-constraints -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,7 +34,7 @@
 
 - **పరిధి:** **ఆర్టికల్ X-B** (*పాలనలో భాగస్వామ్యం మరియు ఓటు అర్హత*)తో పొరలుగా వర్తిస్తుంది. ఈ ఆర్టికల్‌లోని బరువు నియమాలు:
   - సంబంధిత వ్యవస్థ, సంస్థ లేదా పరిమిత నిర్ణయ పరిధికి ఇప్పటికే అధికారం పొందిన **[పాలన](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) నిర్మాణాలు, నియమాలు, అధికార కేటాయింపు, ప్రక్రియల లోపల** హక్కులను భౌతికంగా ప్రభావితం చేసే నిర్ణయాల్లో **[పాలుపంచుకునే పక్షం బరువు](definitions/governance_architecture.md#defa-s43-governance)** పాలనా నియమమైనప్పుడు **వర్తిస్తాయి**;
-  - **ప్రాథమిక రాజ్యాంగ ఎంపిక**కు ప్రభావం, ఆధారపడటం లేదా ఆసక్తికి అనుపాతమైన **ఓட்டు బరువులను** **[అనుమతించవు](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)** (**ఆర్టికల్ X-B** (*పాలనలో భాగస్వామ్యం మరియు ఓటు అర్హత*); [**20 §6.1 అర్హత మరియు అర్హత ప్రమాణాలు**](core_20.000_governance.md#61-entitlement-and-eligibility)).
+  - **ప్రాథమిక రాజ్యాంగ ఎంపిక**కు ప్రభావం, ఆధారపడటం లేదా ఆసక్తికి అనుపాతమైన **ఓட்டు బరువులను** **[అనుమతించవు](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)** (**ఆర్టికల్ X-B** (*పాలనలో భాగస్వామ్యం మరియు ఓటు అర్హత*); [**20 §6.1 అర్హత మరియు అర్హత ప్రమాణాలు**](core_18.000_governance.md#61-entitlement-and-eligibility)).
 - **బరువుతో కూడిన భాగస్వామ్య పరిమితులు:** భాగస్వామ్య బరువు కింది అంశాలను పరిగణించవచ్చు:
   - ప్రభావం;
   - ఆధారపడటం;

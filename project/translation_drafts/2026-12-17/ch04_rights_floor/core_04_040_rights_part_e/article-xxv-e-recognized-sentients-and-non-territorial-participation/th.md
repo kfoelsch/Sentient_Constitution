@@ -1,7 +1,7 @@
 <!--
 locale: th
 source_file_sha256: 9903fc88da961ae819b4f796b650031de4a5e93c86a34eca3aef6463a8ac7b65
-source_section_sha256: 3914ec473361ec753529520e013c66cc8e392e67a69b3926c09666e514dbc666
+source_section_sha256: abf8727b38ca354ec26b75f7d6c8132ef2f6255c78788a2b6cadf3222f6a8b22
 source_title: Article XXV-E: Recognized Sentients and Non-Territorial Participation
 source_anchor: #article-xxv-e-recognized-sentients-and-non-territorial-participation
 status: AI-assisted draft; requires human review
@@ -12,7 +12,7 @@ status: AI-assisted draft; requires human review
 <summary><strong><span style="color: #2563eb;">ที่มา</span></strong></summary>
 
 - หลักการต้นทาง: [บทที่สอง §7 เสรีภาพ](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) และ [บทที่สอง §16.4 การจัดองค์กรตนเองที่สอดคล้อง](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) (2.040 §16.4)
-- อ่านร่วมกับ: [บทบัญญัติ XXV-C](#article-xxv-c-non-statelessness) (*การไม่ไร้รัฐ*) สำหรับหลักประกันขั้นต่ำที่ไม่มีระบอบเป็นศูนย์; [บทบัญญัติ XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) (*ความรับผิดชอบในการรับรอง ความต่อเนื่องชั่วคราว และสถานะจำกัด*) สำหรับการรับรองหลัก/สำรองและสถานะจำกัด; [บทบัญญัติ X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*การมีส่วนร่วมในการปกครองและสิทธิออกเสียง*) และ [ซับคอร์ 20-C สิทธิออกเสียง](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) สำหรับกติกาสิทธิออกเสียง; [บทบัญญัติ XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*สถานะและสถานะการมีส่วนร่วม*) สำหรับสถานะจากการมีส่วนร่วมและการรับรองความสามารถ; [ซับคอร์ 4-A ประเภทข้อมูล](subcore_04.010_data_types.md#subcore-4-a-data-types) สำหรับการคุ้มครองความเป็นส่วนตัวและอัตลักษณ์
+- อ่านร่วมกับ: [บทบัญญัติ XXV-C](#article-xxv-c-non-statelessness) (*การไม่ไร้รัฐ*) สำหรับหลักประกันขั้นต่ำที่ไม่มีระบอบเป็นศูนย์; [บทบัญญัติ XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) (*ความรับผิดชอบในการรับรอง ความต่อเนื่องชั่วคราว และสถานะจำกัด*) สำหรับการรับรองหลัก/สำรองและสถานะจำกัด; [บทบัญญัติ X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*การมีส่วนร่วมในการปกครองและสิทธิออกเสียง*) และ [ซับคอร์ 19-C สิทธิออกเสียง](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement) สำหรับกติกาสิทธิออกเสียง; [บทบัญญัติ XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*สถานะและสถานะการมีส่วนร่วม*) สำหรับสถานะจากการมีส่วนร่วมและการรับรองความสามารถ; [ซับคอร์ 4-A ประเภทข้อมูล](subcore_04.010_data_types.md#subcore-4-a-data-types) สำหรับการคุ้มครองความเป็นส่วนตัวและอัตลักษณ์
 +</details>
 +
 +<details>
@@ -39,7 +39,7 @@ status: AI-assisted draft; requires human review
 +  - เข้าถึงเวทีอิสระและ [การเยียวยาและการฟื้นฟู](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation)
 +
 +  ห้ามใช้พรมแดนทางกายภาพ สัญชาติของรัฐภายนอก การไม่มีถิ่นพำนักทางกายภาพ หรือสื่อรองรับ เป็นเหตุห้ามผู้มีสำนึกรู้ขอการรับรอง เข้าร่วม หรือมีส่วนช่วยในชุมชนผู้รับรองเสมือนจริงหรือไม่ขึ้นกับอาณาเขต
-+- **การมีส่วนร่วมที่ไม่ขึ้นกับอาณาเขตกับสิทธิออกเสียงท้องถิ่นตามอาณาเขต:** การรับรองประกันสถานะตามสิทธิขั้นต่ำ ช่องทางการมีส่วนช่วย และการมีส่วนร่วมในชุมชนที่ไม่ขึ้นกับอาณาเขต หากระบอบผู้รับรองยังปกครองอาณาเขตทางกายภาพด้วย (เช่น ที่ดิน โครงสร้างพื้นฐานท้องถิ่น หรือการพำนักทางกายภาพ) ระบอบนั้นอาจกำหนดให้การออกเสียงเฉพาะเรื่องท้องถิ่นตามอาณาเขตหรือการจัดสถานที่ทางกายภาพขึ้นกับส่วนได้เสียหรือถิ่นพำนักในท้องถิ่นตาม **บทบัญญัติ X-B** (*การมีส่วนร่วมในการปกครองและสิทธิออกเสียง*) และ [ซับคอร์ 20-C สิทธิออกเสียง](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) โดยห้ามลดสิทธิพื้นฐาน เครดิตการมีส่วนร่วม หรือการเข้าร่วมที่ไม่ขึ้นกับอาณาเขตของผู้มีสำนึกรู้ที่ได้รับการรับรอง
++- **การมีส่วนร่วมที่ไม่ขึ้นกับอาณาเขตกับสิทธิออกเสียงท้องถิ่นตามอาณาเขต:** การรับรองประกันสถานะตามสิทธิขั้นต่ำ ช่องทางการมีส่วนช่วย และการมีส่วนร่วมในชุมชนที่ไม่ขึ้นกับอาณาเขต หากระบอบผู้รับรองยังปกครองอาณาเขตทางกายภาพด้วย (เช่น ที่ดิน โครงสร้างพื้นฐานท้องถิ่น หรือการพำนักทางกายภาพ) ระบอบนั้นอาจกำหนดให้การออกเสียงเฉพาะเรื่องท้องถิ่นตามอาณาเขตหรือการจัดสถานที่ทางกายภาพขึ้นกับส่วนได้เสียหรือถิ่นพำนักในท้องถิ่นตาม **บทบัญญัติ X-B** (*การมีส่วนร่วมในการปกครองและสิทธิออกเสียง*) และ [ซับคอร์ 19-C สิทธิออกเสียง](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement) โดยห้ามลดสิทธิพื้นฐาน เครดิตการมีส่วนร่วม หรือการเข้าร่วมที่ไม่ขึ้นกับอาณาเขตของผู้มีสำนึกรู้ที่ได้รับการรับรอง
 +
 +**ความปลอดภัยข้ามพรมแดนและพหุนิยม:**
 +

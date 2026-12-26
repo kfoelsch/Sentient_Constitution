@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
-<!-- canonical-section-sha256: 2894ce29f6ba1af8559ba2777a3d2e3e457285bc300ee21c3a7fac5dfef4f7ea -->
+<!-- canonical-section-sha256: 8e5c957801dfd655e8970ccb4c458544ebe6264de6dd3ebe3311b0a4dfca626b -->
 <!-- source-title: Article XXVIII-D: Procedural Reviewability of Gated-Pathway Restrictions -->
 <!-- source-anchor: #article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <summary><strong><span style="color: #2563eb;">トレース</span></strong></summary>
 
 - 上流原則：[第2章 §7 自由](core_02.000_values_principles.md#7-freedom-bounded-agency)（2.000 §7）および[第2章 §12.1.5 最小制約・期限付き・審査可能な制約の原則](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)。
-- 下流：[第11章 §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)（11.000 §3.2）（*能力基準と資格認定*）；[第17章 §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection)（17.000 §4）（*暫定的保護*）。
+- 下流：[第11章 §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)（11.000 §3.2）（*能力基準と資格認定*）；[第16章 §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection)（16.000 §4）（*暫定的保護*）。
 - 以下と併せて読むこと：[Article XXVIII-C](#article-xxviii-c-standing-forums-and-record-supervision)（*常設審理機関と記録監督*）；[Article XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility)（*貢献、能力基準、ゲート付き経路の適格性*）；[Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks)（*違反と地位ロック*）；**Article XXIX-B**（*制限の最低基準*）。
 </details>
 
@@ -31,7 +31,7 @@
 
 - **確認済み違反後の地位ロック：**違反認定の確認後の[地位ロック](definitions/standing.md#defa311-standing-lock)（[Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks)（*違反と地位ロック*））。
 - **懲戒を伴わない能力変更：**再試験に不合格となった後、または職務に関連する能力の変化が確認された後に、資格認定が制限または撤回される場合で、違法行為が関与しないもの（[Article XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility)（*貢献、能力基準、ゲート付き経路の適格性*）；[第11章 §3.2 能力基準と資格認定](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)）。
-- **一時的な暫定保護：**案件がまだ係属中で、何も確認されていない段階の一時的保護制限（[第17章 §4 暫定的保護](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection)）。特定の知覚存在によるゲート付き経路の利用については、[第17章 §4 特定の知覚存在の経路に対する暫定保留](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)に基づく[暫定保留](definitions/accountability_and_redress.md#defa-s113-interim-hold)を意味する。
+- **一時的な暫定保護：**案件がまだ係属中で、何も確認されていない段階の一時的保護制限（[第16章 §4 暫定的保護](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection)）。特定の知覚存在によるゲート付き経路の利用については、[第16章 §4 特定の知覚存在の経路に対する暫定保留](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)に基づく[暫定保留](definitions/accountability_and_redress.md#defa-s113-interim-hold)を意味する。
 
 いずれの場合も、制度は[**最小制約・期限付き・審査可能な制約の原則**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)を適用し、次を行わなければならない。
 

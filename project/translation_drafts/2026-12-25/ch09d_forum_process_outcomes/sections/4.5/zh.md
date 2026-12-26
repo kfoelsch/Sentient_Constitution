@@ -1,6 +1,6 @@
 <!-- locale: zh -->
 <!-- source-file-sha256: 3a256a1039d7152d7e9a5b13341424b4338407bf67b32913c839dfc6b5ac737f -->
-<!-- canonical-section-sha256: 95d86e5a6a2f10358bcd523bf5e54cf856546ca4613644238ea725afa3f97fd9 -->
+<!-- canonical-section-sha256: e933fedf65c401a588551424fd26cb2032e4c158648ed4b0000183e1b28b8f45 -->
 <!-- source-title: 4.5 Effects of Denial and Revocation for an Institution -->
 <!-- source-anchor: #45-effects-of-denial-and-revocation-for-an-institution -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,7 +28,7 @@
 
 只有该论坛可决定暂停、接管、结构性分离或解散。本文件不创设这些措施。
    - **交管辖具名感知主体的论坛:** 若认定基于不真实任职者或感知主体利用机构实施违规，牵头论坛也将事实转交管辖该主体的论坛。
-   - **交锁定或临时搁置程序:** 经核验的违规事项转至[Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks)规定的机构权力地位锁定程序。若仅满足[Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold)理由，采用[Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)程序。搁置针对该主体的权力，绝不针对机构。
+   - **交锁定或临时搁置程序:** 经核验的违规事项转至[Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks)规定的机构权力地位锁定程序。若仅满足[Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold)理由，采用[Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)程序。搁置针对该主体的权力，绝不针对机构。
 6. **地位：**仅通过[Subcore 9-F §6 Relationship to Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing)适用。首次认证被拒绝亦同，相关认定可依[Subcore 9-F §6.2 Every Certification Outcome](subcore_09.060_institutional_alignment_certification_records_recertification.md#62-every-certification-outcome)按与其他结果相同的条件提供输入。
 
 未认证机构仍可存在、公布机构章程、运营并依子核心8-D §4.4.5（*非永久禁止*）再次申请。新的实质性权力须经再认证批准后才能行使（[Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority)）。

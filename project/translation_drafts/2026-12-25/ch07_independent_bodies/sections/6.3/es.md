@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: 9afd6b9242c04da1b47bbc495a89a8182bc279127cc66e6f36f213d09c10ed8d -->
-<!-- canonical-section-sha256: 7220368544a367a3fb7d85066f51511d9185d3effd75543a0925c2ebe80b606d -->
+<!-- canonical-section-sha256: 0f88ed46742ff64c4470c8b143a417e82952a408017989ecdab3ab716c8b3dc4 -->
 <!-- source-title: 6.3 Open Work and Corrections -->
 <!-- source-anchor: #63-open-work-and-corrections -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -9,7 +9,7 @@
 
 *En términos sencillos: el órgano publica la base de su trabajo, corrige errores en público dejando visible la versión anterior y muestra cada año cómo resistió la comprobación su trabajo pasado.*
 
-Otros pueden verificar el trabajo de un Cuerpo Independiente, y sus errores se corrigen de forma abierta (aplicando el piso público-institucional en [Subnúcleo 20-A §3.2 Instituciones públicas: base abierta, respuesta pública e historial](subcore_20.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record)):
+Otros pueden verificar el trabajo de un Cuerpo Independiente, y sus errores se corrigen de forma abierta (aplicando el piso público-institucional en [Subnúcleo 19-A §3.2 Instituciones públicas: base abierta, respuesta pública e historial](subcore_19.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record)):
 
 - **Base, respuesta y historial:**
   - **Publicado con su base:** cada resultado, hallazgo, calificación o publicación se publica con la evidencia, los datos, los métodos, las suposiciones y la incertidumbre detrás de él, sujeto a [§6.1 Gestión de la información y privacidad](#61-information-handling-and-privacy). *Retenido, pero aún verificable* en [§6.1 Gestión de la información y privacidad](#61-information-handling-and-privacy) se aplica a lo que no puede ser público;

@@ -5,7 +5,7 @@ AI 보조 번역 초안이며 아직 검토되지 않았습니다. 영어 원문
 <details>
 <summary><strong>추적</strong></summary>
 
-- 담당: [제16장 §5.1 접수](../core_16.000_forum.md#51-intakes) (16.000 §5.1). [제16장 §5.4 인증 기록에 대한 이의](../core_16.000_forum.md#54-contests-of-certification-records), [§5.5 지위 기록에 대한 이의](../core_16.000_forum.md#55-contests-of-standing-records), [§5.6 채택 전환 기록에 대한 이의](../core_16.000_forum.md#56-contests-of-adoption-transition-records)와 함께 읽습니다.
+- 담당: [제15장 §5.1 접수](../core_15.000_forum.md#51-intakes) (15.000 §5.1). [제15장 §5.4 인증 기록에 대한 이의](../core_15.000_forum.md#54-contests-of-certification-records), [§5.5 지위 기록에 대한 이의](../core_15.000_forum.md#55-contests-of-standing-records), [§5.6 채택 전환 기록에 대한 이의](../core_15.000_forum.md#56-contests-of-adoption-transition-records)와 함께 읽습니다.
 - 함께 읽기: [직접 사건](forums_and_routing.md#defa23-direct-case), [포럼 사건 기록](forums_and_routing.md#defa25-forum-case-record), [지위 기록](standing.md#defa312-standing-record), [채택 전환 기록](adoption_and_transition.md#defc-i3-adoption-transition-record), [이의 심리석](governance_architecture.md#defa-s31-contest-seat), [다툼 가능성](accountability_and_redress.md#defa-s16-contestability).
 
 </details>

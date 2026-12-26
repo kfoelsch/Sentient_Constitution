@@ -1,6 +1,6 @@
 <!-- locale: ta -->
 <!-- source-file-sha256: a21ef7070b1a46eb48e5e93895cafbffe813b077914593b6b1a5cb8d10877cb5 -->
-<!-- canonical-section-sha256: 3244a72b5b9bf401654d0bdff5f44c750caf253c49978246f213d1a5a16dbe23 -->
+<!-- canonical-section-sha256: 17197047955a767e0bf1b4b32835bc99e0800a2020e809ab4a2c2eafad11e9ca -->
 <!-- source-title: Article XXIV: Interoperability, Portability, and Exit Integrity -->
 <!-- source-anchor: #article-xxiv-interoperability-portability-and-exit-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">தடம்</span></strong></summary>
 
 - XXV உடல், அதிகாரவரம்பு மற்றும் ஆட்சிகளிடையேயான நகர்வுக்கான உரிமை அடித்தள இணைப்பாகும்.
-- செயல்முறைகள் இருபத்துநான்காம் அத்தியாயத்தின் கீழ் ஏற்கப்பட்ட செயலாக்க உரைக்கு விடப்படுகின்றன. [24](core_24.000_incorporation.md)
+- செயல்முறைகள் இருபத்துநான்காம் அத்தியாயத்தின் கீழ் ஏற்கப்பட்ட செயலாக்க உரைக்கு விடப்படுகின்றன. [24](core_22.000_incorporation.md)
 </details>
 
 <details>

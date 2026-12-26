@@ -1,6 +1,6 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 32ec0ae6e903401b8fd69268fd459ce695da5806ca10d04868d3c57a8246208a -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 9b5b421a7f86cbdf780c3f159c485ced598c44d3ac929f858ef71fde05b4b770 -->
 <!-- source-title: 3. Pattern Applications and Criteria Routing — Participation and Accountability-Pathway Integrity -->
 <!-- source-anchor: #3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -44,7 +44,7 @@ Cada padrão nas seções seguintes encaminha a conduta nomeada à sequência ex
   - **Avaliar em conjunto:** Avalie todos os padrões materialmente implicados no **registro de incidente unificado** sob a **seção 5 do Capítulo Quatorze**.
   - **Decidir a designação:** Decida a designação sob a **seção 6 do Capítulo Quatorze**.
 - **Salvaguardas e consequências:**
-  - **Preservar salvaguardas e limite:** Preserve as salvaguardas da **seção 7 do Capítulo Quatorze** e o limite da **seção 3.2 do Capítulo Quatorze** com os Capítulos Vinte e Um a Vinte e Três.
+  - **Preservar salvaguardas e limite:** Preserve as salvaguardas da **seção 7 do Capítulo Quatorze** e o limite da **seção 3.2 do Capítulo Quatorze** com os Capítulos Vinte a Vinte e Três.
   - **As consequências permanecem no Capítulo Doze:** O único vínculo de bloqueio específico é o **Bloqueio de Situação para Serviço em Fórum** por falha de recusa obrigatória sob [§6.3](#63-forum-recusal-failure-and-biased-panel-participation) (*Falha de recusa em fórum e participação de painel tendencioso*).
 - **Nenhum critério novo:**
   - **Nenhum critério novo:** Nenhuma subseção acrescenta critério ACMD ao conjunto da **seção 5 do Capítulo Quatorze**; cada uma encaminha a avaliação de seu padrão a esse conjunto.

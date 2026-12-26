@@ -5,7 +5,7 @@ Borrador de traducción sin revisar. Fuente inglesa: `definitions/forums_and_rou
 <details>
 <summary><strong>Rastro</strong></summary>
 
-- Responsable: [Capítulo Dieciséis §5.1 Admisiones](../core_16.000_forum.md#51-intakes) (16.000 §5.1); léase junto con [Capítulo Dieciséis §4.3 Sede predeterminada](../core_16.000_forum.md#43-default-venue) (16.000 §4.3) (*derivación según el interés principal en juego*).
+- Responsable: [Capítulo Quince §5.1 Admisiones](../core_15.000_forum.md#51-intakes) (15.000 §5.1); léase junto con [Capítulo Quince §4.3 Sede predeterminada](../core_15.000_forum.md#43-default-venue) (15.000 §4.3) (*derivación según el interés principal en juego*).
 - Léase junto con:
   - [Caso de revisión](forums_and_routing.md#defa215-review-case),
   - [Registro del caso del foro](forums_and_routing.md#defa25-forum-case-record),

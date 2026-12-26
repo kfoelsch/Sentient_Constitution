@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: dab9f42128b780349b089b58fd2394234ccbdf9cd0161b6c833f5cc2c2eda4d3 -->
+<!-- canonical-section-sha256: 5730331cd9d0280774eab0d6c1d5a80594998250b588adf566eefcc94340bda8 -->
 <!-- source-title: Article XIV-C: Internal Roles, Accountability, and Due-Process Requirements -->
 <!-- source-anchor: #article-xiv-c-internal-roles-accountability-and-due-process-requirements -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -27,8 +27,8 @@
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
 - [Vías accesibles de transparencia, participación, impugnación y servicio](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways)
-- [Procedure Integrity, Contestability, and Secondary Review](corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md#ci-16205-procedure-integrity-contestability-and-secondary-review)
-- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal)
+- [Procedure Integrity, Contestability, and Secondary Review](corpus_institutions/ci_15.205_procedure_integrity_contestability_secondary_review.md#ci-15205-procedure-integrity-contestability-and-secondary-review)
+- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal)
 
 </details>
 <br>
@@ -48,6 +48,6 @@ Este Artículo establece los niveles mínimos para las funciones internas y el d
   - oportunidad significativa de ser escuchado;
   - plazos de decisión proporcionales al riesgo de daño;
   - estructuras imparciales de decisión cuando corresponda la adjudicación;
-  - Impugnación o revisión secundaria, leída con la secuencia de disputas · [secuencia de disputas](core_16.000_forum.md#dispute-sequencing) (16 §4 · Sede predeterminada e intereses principales).
+  - Impugnación o revisión secundaria, leída con la secuencia de disputas · [secuencia de disputas](core_15.000_forum.md#dispute-sequencing) (16 §4 · Sede predeterminada e intereses principales).
   
   Los resultados deben seguir siendo trazables a los motivos declarados y a pruebas suficientes para respaldar la revisión conforme a 3-A a 3-C.

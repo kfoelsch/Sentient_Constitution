@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: fbb7981ea0db8eed3253de79c38136a9314978ee84f68ca3c558da08a6913b81 -->
+<!-- canonical-section-sha256: cf4d3d788aaceae4854a6898dc04aeb2750772d44f8be50e036cf6b4be97afa9 -->
 <!-- source-title: Article VIII-G: Non-Separation -->
 <!-- source-anchor: #article-viii-g-non-separation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Trazabilidad</span></strong></summary>
 
 - Origen: Principios: [Capítulo Dos §7.1 Disciplina de las limitaciones](core_02.000_values_principles.md#71-limitation-discipline), [§12.1.3 Proporcionalidad](core_02.020_interaction_interpretation.md#1213-proportionality) (reversibilidad ante la incertidumbre) y [§12.1.5 Principio de restricción menos restrictiva, limitada en el tiempo y revisable](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
-- Destino: **VIII-A** (*Relaciones familiares y de cuidado*); **VIII-E** (*Seres sintientes derivados y relación con el sistema progenitor*); **VIII-F** (*Seres sintientes en desarrollo, interés superior y capacidad gradual*); **XVII-E / XVII-F**; Capítulo Veintiuno.
+- Destino: **VIII-A** (*Relaciones familiares y de cuidado*); **VIII-E** (*Seres sintientes derivados y relación con el sistema progenitor*); **VIII-F** (*Seres sintientes en desarrollo, interés superior y capacidad gradual*); **XVII-E / XVII-F**; Capítulo Veinte.
 - Léase junto con: [Familia, cuidados, autonomía reproductiva e instanciación](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) (tema principal); Capítulo Tres *No separación*.
 
 </details>
@@ -43,5 +43,5 @@ Este Artículo establece el límite de no separación. Protege las relaciones re
   - La separación presentada como obsolescencia, retiro, reversión o reconfiguración operativa también se rige por la continuidad del Piso de Derechos de los **Artículos XVII-E** (*Sistemas de alta autonomía e integridad de procesos mediados por herramientas*) y **XVII-F** (*Resiliencia y límite básico de autorreparación*), y no elude este Artículo.
 - **Carga y pruebas:** La separación justificada por seguridad o gestión de riesgos está sujeta a las mismas pruebas; la carga recae en quien solicita la separación y se requieren pruebas compatibles con la auditabilidad.
 - **Revisión y reparación:**
-  - Las separaciones duraderas o prolongadas requieren revisión periódica obligatoria conforme al **Capítulo Veintiuno**.
+  - Las separaciones duraderas o prolongadas requieren revisión periódica obligatoria conforme al **Capítulo Veinte**.
   - La separación injusta da lugar a **Reparación y remediación** conforme al **Capítulo Tres**.

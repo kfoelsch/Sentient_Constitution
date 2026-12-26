@@ -1,6 +1,6 @@
 <!-- locale: id -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 8107d879e454c9a6626b47dab274e0c04454026281bb43e46ced0b9c65d0da02 -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
+<!-- canonical-section-sha256: 2f794a79d4997b966e0697655d19b4e5284a7440bad4db5d6b31d108e933c945 -->
 <!-- source-title: Article XXXIII-G: Non-Compliant Property and Systems; Voluntary Turnover Incentives -->
 <!-- source-anchor: #article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -41,8 +41,8 @@ Rencana Transisi Adopsi terdokumentasi menurut Pasal XXXIII-A (*Adopsi Bertahap 
 Setiap perampasan atau program insentif dalam lingkup Transisi Adopsi wajib memenuhi hal berikut:
 
 - Prinsip Pembatasan Paling Tidak Membatasi, Berbatas Waktu, dan Dapat Ditinjau, dengan **Necessity** dan **Proportionality** yang dapat dibuktikan;
-- pemberitahuan dan alasan yang dinyatakan diberikan bersama tindakan, atau dipulihkan dalam jendela pemulihan hak menggugat jika penundaan benar-benar diperlukan (Bab 17 §5), serta jalur keberatan yang dapat digunakan;
-- perlindungan terhadap penegakan **diskriminatif**, **berdalih**, atau **selektif** menurut Pasal VI-C dan V-B serta Keadilan Substantif. · [Prinsip Pembatasan Paling Ringan, Berbatas Waktu dan Dapat Ditinjau](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) · [17 §5 Penyelesaian Tepat Waktu](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) · [Keadilan Substantif](definitions/community_and_fairness.md#defp-s35-substantive-fairness)
+- pemberitahuan dan alasan yang dinyatakan diberikan bersama tindakan, atau dipulihkan dalam jendela pemulihan hak menggugat jika penundaan benar-benar diperlukan (Bab 16 §5), serta jalur keberatan yang dapat digunakan;
+- perlindungan terhadap penegakan **diskriminatif**, **berdalih**, atau **selektif** menurut Pasal VI-C dan V-B serta Keadilan Substantif. · [Prinsip Pembatasan Paling Ringan, Berbatas Waktu dan Dapat Ditinjau](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) · [17 §5 Penyelesaian Tepat Waktu](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) · [Keadilan Substantif](definitions/community_and_fairness.md#defp-s35-substantive-fairness)
 
 Perampasan atau pembatasan yang dampak utamanya melampaui pemulihan, restitusi, preservasi, atau perlindungan ke depan memicu Pasal XXIX-B (*Batas Pembatasan*).
 

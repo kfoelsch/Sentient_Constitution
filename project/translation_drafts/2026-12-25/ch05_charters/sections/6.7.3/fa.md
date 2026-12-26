@@ -1,6 +1,6 @@
 <!-- locale: fa -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 1eaf951ef48be27056dee64aac2deb37a5692be322f2ab38b5019922efddad78 -->
+<!-- canonical-section-sha256: af05efbf1acde4d68463dd670a129c32313ff135e8497204da1045bad70e7bc8 -->
 <!-- source-title: 6.7.3 If Events Remove the Last Qualified Substitute -->
 <!-- source-anchor: #673-if-events-remove-the-last-qualified-substitute -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,6 +19,6 @@
 
   - **سقف‌ها:** ۷ روز برای ردهٔ A، ۱۴ روز برای B، ۳۰ روز برای C و ۶۰ روز برای L (مهلت‌های حل‌وفصل جدول [§3.6](#36-if-a-system-charter-or-institutional-charter-is-missing)).
 
-  - **اضطرار Tier A:** در اضطرار Tier A که جان یا حقوق جدی در خطر است، مهلت پیش‌فرض بررسی 3 روز است؛ همان حد گام حفاظتی در [17 §5](core_17.000_forum_families_escalation_timeliness_support.md#time-scale-settings) (*تنظیم مقیاس‌های زمانی*).
+  - **اضطرار Tier A:** در اضطرار Tier A که جان یا حقوق جدی در خطر است، مهلت پیش‌فرض بررسی 3 روز است؛ همان حد گام حفاظتی در [17 §5](core_15.000_forum_families_escalation_timeliness_support.md#time-scale-settings) (*تنظیم مقیاس‌های زمانی*).
 
   - **تا پایان کنترل تشکیل:** جانشین نمی‌تواند به‌تنهایی عمل الزام‌آوری انجام دهد.

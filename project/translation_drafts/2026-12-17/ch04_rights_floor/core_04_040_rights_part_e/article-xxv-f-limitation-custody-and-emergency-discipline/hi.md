@@ -11,7 +11,7 @@
 <summary><strong>अनुसरण</strong></summary>
 
 - Upstream: Principles: [§7.1](core_02.000_values_principles.md#71-limitation-discipline) and [§12.1.3 आनुपातिकता](core_02.020_interaction_interpretation.md#1213-proportionality).
-- Read with: [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIX-B** (*Restriction Floors*), and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIX-B** (*Restriction Floors*), and **Chapter Sixteen §5.1** (*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -36,6 +36,6 @@
 
 - **स्थिति सीमा नहीं:** XXVIII में स्थिति, दक्षता बाधाएँ, मंजूरियाँ और लॉक शर्तबद्ध मार्गों की पात्रता नियंत्रित करते हैं। सत्यापित जोखिम पर अध्याय बारह §4.1 की सीमा में विशिष्ट स्थानों, नेटवर्क या प्राणियों से अलगाव संभव है। कोई रिकॉर्ड, प्रभाव या लॉक अकेले आवागमन, प्रवासन, आश्रय, पोर्टेबिलिटी, निकास या राज्यविहीन न होने के अधिकार को सीमित नहीं करता। अलगाव सामान्य निर्वासन, आश्रय-निषेध, राज्यविहीनता, कैद या प्रणालीगत बंधन नहीं बनेगा और व्यक्तिगत न्याय का स्थान नहीं लेगा। अकेला लॉक कारावास या स्वतंत्रता-सीमा अधिकृत नहीं करता। अध्याय बारह §3.2 और इस अनुच्छेद की अलग शर्तों पर दोनों प्रक्रियाएँ साथ चल सकती हैं। [अलगाव की सीमाएँ](core_12.000_violation_consequences.md#415-separation-limits) · [सामान्य स्थिति लॉक](core_12.000_violation_consequences.md#32-prevention--general-standing-locks)
 
-- **आपातकाल:** अध्याय सत्रह §5.1 के अनुसार समय सीमा, व्यक्तिगत आधार, अनुपातिक समीक्षा और बहाली आवश्यक हैं। सीमा-सुरक्षा या क्षमता के सामान्य दावे टिकाऊ प्रतिबंध उचित नहीं ठहराते। आवश्यकता और अनुपातिकता स्वतंत्र रूप से सिद्ध और दर्ज होनी चाहिए।
+- **आपातकाल:** अध्याय सोलह §5.1 के अनुसार समय सीमा, व्यक्तिगत आधार, अनुपातिक समीक्षा और बहाली आवश्यक हैं। सीमा-सुरक्षा या क्षमता के सामान्य दावे टिकाऊ प्रतिबंध उचित नहीं ठहराते। आवश्यकता और अनुपातिकता स्वतंत्र रूप से सिद्ध और दर्ज होनी चाहिए।
 
 - **परोक्ष इनकार निषिद्ध:** प्रशासनिक और आवंटन व्यवस्थाओं का मूल्यांकन वास्तविक प्रभाव से होगा। थकाने वाली देरी, चेतन सत्ताओं के बहिष्कार-निषेध के विरुद्ध प्रमाणपत्र से बहिष्कार और असमान सेवाओं की ओर भेजना अस्वीकार्य है। [चेतन सत्ताओं का गैर-बहिष्कार](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)

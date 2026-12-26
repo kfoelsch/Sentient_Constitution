@@ -1,4 +1,4 @@
-<!-- Locale: ar | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: 8639437a14e843f23dcc7181888ed34f1baa0f2d9a4a041752c389bafc26bcc6 | Source title: Article XXXI-D: Removal for Cause and Non-Entrenchment | Source anchor: #article-xxxi-d-removal-for-cause-and-non-entrenchment | AI-assisted, unreviewed -->
+<!-- Locale: ar | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: 6af2c749196e71eac9e2629a7b63714cdec155803748d515709ce02b74267aea | Source title: Article XXXI-D: Removal for Cause and Non-Entrenchment | Source anchor: #article-xxxi-d-removal-for-cause-and-non-entrenchment | AI-assisted, unreviewed -->
 
 <a id="article-xxxi-d-removal-for-cause-and-non-entrenchment"></a>
 
@@ -27,6 +27,6 @@
 
 - **العزل لسبب مشروع ومنع الذرائع:** لا يجوز عزل أعضاء وأعضاء هيئات **المنتدى الدستوري** إلا وفق حد **العزل لسبب مشروع** الوارد في [**المادة XV-C** (*العزل لسبب مشروع وإعادة التحقق*)](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation)، وينطبق عليهم حد **منع الذرائع** في تلك المادة كاملًا. وعلى وجه الخصوص، يجب ألا يُستخدم عزل هيئات أو مؤسسات **المنتدى الدستوري** أو إعادة هيكلتها أو تصميمها مجددًا لإحباط الاستقلال أو إنهاء مراجعة معلقة أو الانتقام من خلاف تفسيري حسن النية أو تضييق حقوق الطعن.
 - **إعادة التحقق الدورية:** يجب إعادة التحقق من التصميم المؤسسي لـ **المنتدى الدستوري** — ومن المؤسسات المتبنية التي تحكم تكوينه وتشغيله ومسارات الطعن فيه — وفق جداول منشورة، وألا يُترك إلى أجل غير مسمى:
-  - **الامتثال التشغيلي:** يُتحقق منه وفق وتيرة المراجعة للفئة A بموجب [الفصل السابع عشر §5 وتيرة المراجعة](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (فترة تصديق 3 أشهر وتدقيق في منتصفها بعد 45 يومًا)؛
+  - **الامتثال التشغيلي:** يُتحقق منه وفق وتيرة المراجعة للفئة A بموجب [الفصل السادس عشر §5 وتيرة المراجعة](core_15.000_forum_families_escalation_timeliness_support.md#review-cadence) (فترة تصديق 3 أشهر وتدقيق في منتصفها بعد 45 يومًا)؛
   - **التصميم والأساليب المؤسسية:** تُراجع خلال كل **فترة مراجعة للأساليب** بموجب [الفصل السابع §6.4 التدقيق والطعن](core_07.000_independent_bodies.md#64-audit-and-challenge)؛ و
   - **إعادة التحقق والمراجعة المعجّلتان:** تُعجّلان فورًا بموجب [**المادة XXXII-A** (*عدم التحصين وقابلية المراجعة*)](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) كلما ثبت ماديًا وجود خطر استحواذ أو إخفاق في حقوق الطعن، مع إلزامية مراجعة التصميم عند التأكد.

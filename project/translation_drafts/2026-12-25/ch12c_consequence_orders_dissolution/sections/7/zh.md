@@ -1,6 +1,6 @@
 <!-- locale: zh -->
 <!-- source-file-sha256: 8c3e154823312c855631f419edc4bf06090edd7417539e73ec1bb8fce77bf688 -->
-<!-- canonical-section-sha256: ef11cb9cba819fdfcc30100d7763302cfc905c14e39cf50593f9e945a3462c04 -->
+<!-- canonical-section-sha256: ba87a983a0109a809cda6a0527fdf82db0d644e58db94977f1b1c9877a03ab83 -->
 <!-- source-title: 7. Contraction Order -->
 <!-- source-anchor: #7-contraction-order -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -36,4 +36,4 @@
 **期限、审查与再扩张：**
 
 - 默认**命令期限**为24个月，至少每6个月审查一次。原因经核实解决则提前结束，单纯完成缩减不足以结束。续期须有新认定，且在同样审查下不超过一个命令期限。
-- 运营方可随时重新开展活动。这并非许可。再扩张须由论坛依独立核实认定原因已解决，自再扩张日起适用L级义务。论坛须在对应等级最长期限内决定申请。逾期则临时保护继续，运营方可依[第十七章§4 防自行裁判规则下的备用路由](core_17.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule)向备用论坛申请。未经该认定的再扩张构成[§12 审查、公平与执行](#12-review-fairness-and-enforcement)下对命令的违抗。
+- 运营方可随时重新开展活动。这并非许可。再扩张须由论坛依独立核实认定原因已解决，自再扩张日起适用L级义务。论坛须在对应等级最长期限内决定申请。逾期则临时保护继续，运营方可依[第十六章§4 防自行裁判规则下的备用路由](core_15.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule)向备用论坛申请。未经该认定的再扩张构成[§12 审查、公平与执行](#12-review-fairness-and-enforcement)下对命令的违抗。

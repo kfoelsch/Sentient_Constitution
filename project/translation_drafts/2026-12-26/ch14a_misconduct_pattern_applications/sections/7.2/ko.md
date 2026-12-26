@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 952c3f71fdd22e38754bf2080912d1ee08d558738884fef1c73b6c5d005fa190 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 742706d910cf45821fa771932f88c7e5b1491b7fd5bcdb0c8193476a1c69b556 -->
 <!-- source-title: 7.2 Infrastructure Denial, Destruction, or Dependency Cutoff Conduct -->
 <!-- source-anchor: #72-infrastructure-denial-destruction-or-dependency-cutoff-conduct -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -24,7 +24,7 @@
       - [제XVII-A조](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline)(*신뢰성과 신뢰할 만함의 기준선*);
       - [제XVIII조](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification)(*감사, 투명성 및 독립 검증*), 그리고 채택된
     - **관리 책임:**
-      - **[CS-20.305 — 핵심 체계 관리](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)**, **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)**(*체계 수명주기*), **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery)(*체계 분류 기제*) 및 [서브코어 8-A — 체계 분류](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**의 기반시설, 의존, 신뢰성, 분류 통제 중 실질적으로 관련된 것.
+      - **[CS-19.305 — 핵심 체계 관리](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)**, **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)**(*체계 수명주기*), **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery)(*체계 분류 기제*) 및 [서브코어 8-A — 체계 분류](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**의 기반시설, 의존, 신뢰성, 분류 통제 중 실질적으로 관련된 것.
 - **관련 유형과 분류:**
   - 관련 유형: 기반시설 통제가 장악이나 의존 악용을 일으키면 [§7.1](#71-concentration-based-subversion-criteria-interaction), 행위가 명령·자동화·기술적으로 집행되면 [§5.2](#52-unlawful-or-unconstitutional-command-conduct), 기반시설 행위의 책임 규명이 억압되면 [§6.2](#62-enforcement-refusal-suppression-or-non-prosecution-conduct).
   - 주제 분류(필수 병독): [제12장 §4.5 특별 제한](core_12.000_violation_consequences.md#45-special-locks)(12.000 §4.5)(*기반시설 거부 또는 의존 차단에 관한 질문 3의 제한 경로 잠금 분류 — 일반 잠금만*).
@@ -227,6 +227,6 @@
 이 절은 다음을 **하지 않는다**.
 - 공공서비스 소유에 관한 일반 규칙 만들기;
 - 모든 배제나 보안 통제를 금지하기, 또는
-- 기반시설 운영을 제4장, 제16장, 채택된 체계 규약 또는 이행법에서 이전하기.
+- 기반시설 운영을 제4장, 제15장, 채택된 체계 규약 또는 이행법에서 이전하기.
 
 해당 유형의 평가를 이 파일의 기존 ACMD 기준과 적법 절차 보호장치로 분류한다.

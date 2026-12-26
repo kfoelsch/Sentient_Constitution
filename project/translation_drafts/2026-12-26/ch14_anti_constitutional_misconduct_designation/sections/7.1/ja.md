@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: ea8ece1767e340f73e1c0ef118f255fb8cc84da05336960cc1ea026f4a78c029 -->
+<!-- canonical-section-sha256: d2d112f1113a779d20c101ccbc272e575128ea79484f08f313d16e4df71adedc -->
 <!-- source-title: 7.1 Remedy and Correction (Anti-Constitutional) -->
 <!-- source-anchor: #71-remedy-and-correction-anti-constitutional -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@
   - [§7.2](#72-prevention--anti-constitutional-locks) (*予防 — 反憲法的ロック*);
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*自発的な公的説明責任の表明（反憲法的）*);
   - [副中核10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)（S10-F）地位効果と地位ロックの統合；
-  - [第16章](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)（16.000）フォーラム経路づけと認証。
+  - [第15章](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)（15.000）フォーラム経路づけと認証。
 - 併読：
   - [第12章§3.1](core_12.000_violation_consequences.md#31-remedy-and-correction) (12.000 §3.1)(*救済と是正*);
   - [第XXIX-A条](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*正義の目的と範囲*);
@@ -41,7 +41,7 @@
 
 - **統一事案全体：**救済記録は**統一事案**全体（[§5.1 統一事案](#51-unified-incident)）を対象とし、憲法上の異議、参加、救済経路への害も含む。
 - **汚染された統治、記録、決定：**ACMD行為に汚染された各統治行為、制度、記録、決定について、是正、再実施、取消し、監督下での維持のいずれかとその理由を処分に記す。
-  - 憲法変更自体が維持されるかは、本節ではなく[第21章](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity)と[第22章](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity)によって判断する。
+  - 憲法変更自体が維持されるかは、本節ではなく[第20章](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity)と[第21章](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity)によって判断する。
   - この種の構造的是正は**反憲法的信頼ロック**の回復条件でもある（[第12章 §4.5.5 反憲法的信頼ロック](core_12.000_violation_consequences.md#455-anti-constitutional-trust-lock)）。
 - **帰結の統合義務：**拘禁、地位効果、制裁、制度の解散、違法な憲法変更の取消し、構造的修正、被害者への義務を含む全帰結を一つの審査可能なパッケージにまとめる。一緒に確認できない別々の地位記録に分散させない。
-- **境界：**フォーラム運営、制度の解散、救済機関の設計、実施テンプレートを第14章に移さない。それらは第4章の権利最低基準に従い、[第16章](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)および組み込まれたフォーラム、制度、機関、共同構造の文書に残る。
+- **境界：**フォーラム運営、制度の解散、救済機関の設計、実施テンプレートを第14章に移さない。それらは第4章の権利最低基準に従い、[第15章](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)および組み込まれたフォーラム、制度、機関、共同構造の文書に残る。

@@ -1,6 +1,6 @@
 <!-- locale: pt -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: ea8ece1767e340f73e1c0ef118f255fb8cc84da05336960cc1ea026f4a78c029 -->
+<!-- canonical-section-sha256: d2d112f1113a779d20c101ccbc272e575128ea79484f08f313d16e4df71adedc -->
 <!-- source-title: 7.1 Remedy and Correction (Anti-Constitutional) -->
 <!-- source-anchor: #71-remedy-and-correction-anti-constitutional -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@
   - [§7.2](#72-prevention--anti-constitutional-locks) (*Prevenção — bloqueios anticonstitucionais*);
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*Expressão pública voluntária de responsabilização (anticonstitucional)*);
   - [Subnúcleo 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) integração de efeitos e bloqueios de situação;
-  - [Capítulo Dezesseis](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000)encaminhamento e certificação do fórum.
+  - [Capítulo Quinze](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000)encaminhamento e certificação do fórum.
 - Ler com:
   - [Capítulo Doze §3.1](core_12.000_violation_consequences.md#31-remedy-and-correction) (12.000 §3.1)(*Reparação e correção*);
   - [Artigo XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*Objetivo e escopo da justiça*);
@@ -41,7 +41,7 @@ Após a designação final sob a **seção 6**, cumpridas as salvaguardas da **s
 
 - **Incidente unificado inteiro:** O registro de reparação abrange todo o **incidente unificado** ([§5.1 Incidente unificado](#51-unified-incident)), inclusive danos às vias constitucionais de contestação, participação e reparação.
 - **Governança, registros e decisões comprometidos:** Para cada ato, sistema, registro ou decisão de governança afetado pela conduta de ACMD, a decisão deve dizer se é corrigido, refeito, anulado ou mantido sob supervisão, e por quê.
-  - A manutenção de uma mudança constitucional é decidida sob [Capítulo Vinte e Um](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) e [Capítulo Vinte e Dois](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity), não aqui.
+  - A manutenção de uma mudança constitucional é decidida sob [Capítulo Vinte](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) e [Capítulo Vinte e um](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity), não aqui.
   - Essa correção estrutural também é condição de restauração do **Bloqueio de Confiança Anticonstitucional** ([Capítulo Doze §4.5.5 Bloqueio de confiança anticonstitucional](core_12.000_violation_consequences.md#455-anti-constitutional-trust-lock)).
 - **Dever de integração de consequências:** Coloquem toda consequência aplicável — prisão, efeitos de situação, sanções, dissolução institucional, anulação de mudança constitucional ilícita, correções estruturais e o devido aos afetados — em um pacote revisável. Não as dispersem em Registros de Situação separados que ninguém possa verificar juntos.
-- **Limite:** Esta seção não transfere operações de foro, dissolução institucional, desenho de órgãos de reparação ou modelos de implementação ao Capítulo Quatorze. Permanecem em [Capítulo Dezesseis](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) e nos textos incorporados sobre foros, sistemas, instituições e estruturas conjuntas, sujeitos ao Piso de Direitos do Capítulo Quatro.
+- **Limite:** Esta seção não transfere operações de foro, dissolução institucional, desenho de órgãos de reparação ou modelos de implementação ao Capítulo Quatorze. Permanecem em [Capítulo Quinze](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) e nos textos incorporados sobre foros, sistemas, instituições e estruturas conjuntas, sujeitos ao Piso de Direitos do Capítulo Quatro.

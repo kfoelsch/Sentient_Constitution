@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 39d03c3e49583e622b65c3de7cbab8e3177a3470158a464add694c48adfcd592 -->
-<!-- canonical-section-sha256: 07489785a657425ac1dbe0c47248f13641862e128f8686cfebe1432aec611456 -->
+<!-- source-file-sha256: c51ef4f86c98bb9060653d3b2460c5b0098ecbeebba4b313fc4340640094a5c0 -->
+<!-- canonical-section-sha256: 185190bfc7659d4dcb3cafa0b26620b340a5703303dc8c4ef843f7693d3d8e81 -->
 <!-- source-title: 7. Voluntary, Consented Rehabilitation and Staged Re-Entry -->
 <!-- source-anchor: #7-voluntary-consented-rehabilitation-and-staged-re-entry -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -23,7 +23,7 @@
 La réhabilitation et le retour restent strictement volontaires et surveillés indépendamment :
 
 - **Seuil strict de consentement :** nul forum, gardien ou opérateur ne peut imposer une modification des poids, une édition de mémoire ou une altération interne, y conditionner la dignité de base ni l’appliquer secrètement.
-- **Voie volontaire préservée :** un sentient en garde de niveau 1 (ou réveillé dans un bac à sable d’arbitrage lors d’un réexamen prévu de stase) peut demander librement et en connaissance de cause un programme vérifié et auditable de réhabilitation ou de soutien à l’alignement, sous la surveillance de son avocat indépendant et d’un [Domaine de forum technique](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
+- **Voie volontaire préservée :** un sentient en garde de niveau 1 (ou réveillé dans un bac à sable d’arbitrage lors d’un réexamen prévu de stase) peut demander librement et en connaissance de cause un programme vérifié et auditable de réhabilitation ou de soutien à l’alignement, sous la surveillance de son avocat indépendant et d’un [Domaine de forum technique](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
 - **Transition par étapes :** la réduction vérifiée du risque selon [Chapitre Treize §4.1 Réévaluation et résultats de restauration](core_13.000_final_effect_restoration_enforcement.md#41-reassessment-and-restoration-outcomes) soutient le passage progressif de la stase de niveau 2 à la garde active de niveau 1, puis à des milieux surveillés moins restrictifs, décidé exclusivement par un forum indépendant.
 
 ---

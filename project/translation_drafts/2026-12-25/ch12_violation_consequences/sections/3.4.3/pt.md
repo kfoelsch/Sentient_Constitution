@@ -1,5 +1,5 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
 <!-- canonical-section-sha256: bf9e71d97881ef9da5bc638b129a9c93581507ab6e7acdf78866cf1be3ba9d51 -->
 <!-- source-title: 3.4.3 Exemptions from the Tripwire -->
 <!-- source-anchor: #343-exemptions-from-the-tripwire -->

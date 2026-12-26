@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">À lire avec</span></strong></summary>
 
 - [**Article XXX** (*Timely Retrospective Review and Restorative Alignment*)](core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment)
-- [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXIX-B
+- [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXIX-B
 - [**Article XXVIII** (*Standing and Participation Status*)](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)
 - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) · XVII-B
 
@@ -38,7 +38,7 @@
 
 <br>
 
-*En termes simples, l’article XXIX fixe le seuil de droits de la justice. Après vérification d’une violation, un processus équitable de violation, de correction et de prévention arrête le dommage, le répare et réduit sa répétition à proportion de l’enjeu. Toute restriction grave exige une nécessité de sécurité prouvée, un délai et une voie de retour. Tuer ne peut jamais être une mesure de justice. Les différends, l’escalade, le réexamen et la résolution en temps utile relèvent de l’article XXX. Les mesures d’urgence relèvent du chapitre dix-sept §5.1.*
+*En termes simples, l’article XXIX fixe le seuil de droits de la justice. Après vérification d’une violation, un processus équitable de violation, de correction et de prévention arrête le dommage, le répare et réduit sa répétition à proportion de l’enjeu. Toute restriction grave exige une nécessité de sécurité prouvée, un délai et une voie de retour. Tuer ne peut jamais être une mesure de justice. Les différends, l’escalade, le réexamen et la résolution en temps utile relèvent de l’article XXX. Les mesures d’urgence relèvent du chapitre seize §5.1.*
 
 Cet article fixe les seuils de justice applicables après vérification d’une violation.
 

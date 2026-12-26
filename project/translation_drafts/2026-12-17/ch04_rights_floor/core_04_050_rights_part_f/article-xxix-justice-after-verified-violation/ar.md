@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">اقرأ مع</span></strong></summary>
 
 - [**Article XXX** (*Timely Retrospective Review and Restorative Alignment*)](core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment)
-- [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXIX-B
+- [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXIX-B
 - [**Article XXVIII** (*Standing and Participation Status*)](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)
 - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) · XVII-B
 
@@ -38,7 +38,7 @@
 
 <br>
 
-*بعبارات بسيطة، المادة XXIX هي أرضية الحقوق للعدالة. بعد التحقق من الانتهاك تكون الاستجابة عملية عادلة للانتهاك والتصحيح والوقاية، توقف الضرر وتصلحه وتقلل تكراره بما يتناسب مع حجم المصلحة. القيود الخطيرة تحتاج إلى ضرورة سلامة مثبتة ومدة وطريق للعودة، ولا يجوز القتل أبدًا كإجراء عدلي. المنازعات والتصعيد والمراجعة والحل في الوقت المناسب في المادة XXX. وترد تدابير الطوارئ في الفصل السابع عشر §5.1.*
+*بعبارات بسيطة، المادة XXIX هي أرضية الحقوق للعدالة. بعد التحقق من الانتهاك تكون الاستجابة عملية عادلة للانتهاك والتصحيح والوقاية، توقف الضرر وتصلحه وتقلل تكراره بما يتناسب مع حجم المصلحة. القيود الخطيرة تحتاج إلى ضرورة سلامة مثبتة ومدة وطريق للعودة، ولا يجوز القتل أبدًا كإجراء عدلي. المنازعات والتصعيد والمراجعة والحل في الوقت المناسب في المادة XXX. وترد تدابير الطوارئ في الفصل السادس عشر §5.1.*
 
 تحدد هذه المادة الحدود الدنيا للعدالة بعد التحقق من الانتهاك.
 

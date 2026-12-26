@@ -1,6 +1,6 @@
 <!-- locale: bn -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 7af76ce428e6942775609ea5b79aa7de58378d290c5327b787f17dc8b62ff9c2 -->
+<!-- canonical-section-sha256: 58e05ff00735aeba055b8687eac2186ddcce9b786646a131d5e8691e9bc0e79a -->
 <!-- source-title: 6. Violation Axis Slot 7–9 Anti-Constitutional Designation -->
 <!-- source-anchor: #6-violation-axis-slot-79-anti-constitutional-designation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,7 +28,7 @@
   - [§7.1](#71-remedy-and-correction-anti-constitutional) (*সংবিধানবিরোধী অসদাচরণের প্রতিকার ও সংশোধন*),
   - [§7.2](#72-prevention--anti-constitutional-locks) (*প্রতিরোধ — সংবিধানবিরোধী লক*), এবং
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*সংবিধানবিরোধী অসদাচরণে স্বেচ্ছামূলক প্রকাশ্য জবাবদিহির অভিব্যক্তি*)।
-- পরবর্তী ফোরাম: [ষোড়শ অধ্যায়](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) ও [§4](core_16.000_forum.md#4-default-venue-and-primary-stakes) চতুর্দশ অধ্যায়ের চূড়ান্ত নির্ধারণ মুখ্য স্বার্থ হলে সততা ফোরামকে সাধারণত নেতৃত্ব দেয়। [সপ্তদশ অধ্যায় §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) চূড়ান্ত ACMD-এর জন্য ফোরামের সনদ ও স্বাধীন পর্যালোচনা নিয়ে।
+- পরবর্তী ফোরাম: [পঞ্চদশ অধ্যায়](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) ও [§4](core_15.000_forum.md#4-default-venue-and-primary-stakes) চতুর্দশ অধ্যায়ের চূড়ান্ত নির্ধারণ মুখ্য স্বার্থ হলে সততা ফোরামকে সাধারণত নেতৃত্ব দেয়। [ষোড়শ অধ্যায় §4](core_15.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (16.000 §4) চূড়ান্ত ACMD-এর জন্য ফোরামের সনদ ও স্বাধীন পর্যালোচনা নিয়ে।
 - সঙ্গে পড়ুন: [উপখণ্ড 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D)-এর একীভূত আনুপাতিক LEQU স্কেল স্থির প্রভাবের ঘর সরবরাহ করে, আর এই ধারা কেবল নির্ধারণ দেয়। [§3.2](#32-exclusive-authority-to-issue-a-final-acmd) (*চূড়ান্ত ACMD জারির একচেটিয়া কর্তৃত্ব*)।
 </details>
 

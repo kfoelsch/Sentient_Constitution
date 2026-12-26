@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">추적 정보</span></strong></summary>
 
 - XXIV는 물리적·관할·체제 간 이동의 권리 기준에 대응한다.
-- 운영 절차는 제24장에 따라 채택된 시행 문서에 맡긴다. [24](core_24.000_incorporation.md)
+- 운영 절차는 제23장에 따라 채택된 시행 문서에 맡긴다. [24](core_22.000_incorporation.md)
 </details>
 
 <details>

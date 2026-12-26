@@ -17,7 +17,7 @@
 - [अनुच्छेद XVI-D](#article-xvi-d-authentic-voices-and-system-mediated-influence)
 - [अनुच्छेद XVII-E](core_04.030_rights_part_d.md#article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity)
 - [अनुच्छेद XXII](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity)
-- [20 §3.2.4](core_20.000_governance.md#324-selection-funding-boundaries)
+- [20 §3.2.4](core_18.000_governance.md#324-selection-funding-boundaries)
 
 </details>
 
@@ -26,7 +26,7 @@
 
 - [§5](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) · [§19](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture)
 - [अनुच्छेद IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) · [अनुच्छेद X-A](core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) · [अनुच्छेद XIV-B](#article-xiv-b-weighted-participation-and-anti-token-constraints) · [अनुच्छेद XV-A](#article-xv-a-non-capture-structure) · [अनुच्छेद XVII-E](core_04.030_rights_part_d.md#article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity) · [अनुच्छेद XXII](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity)
-- [14-A §4.2](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial) · [14-A §4.3](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [6](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) · [20 §3.2](core_20.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) · [4-F §3](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories) · [4-F §4](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off) · [4-F §5](subcore_04.060_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct)
+- [14-A §4.2](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial) · [14-A §4.3](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [6](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) · [20 §3.2](core_18.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) · [4-F §3](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories) · [4-F §4](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off) · [4-F §5](subcore_04.060_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct)
 - [अनुच्छेद XVI](#article-xvi-influence-and-anti-corruption-safeguards)
 
 - **समृद्धी:** प्रभावित sentients ना ऐकले जाण्याचा खरा आणि खुला मार्ग राहतो—पैसा, कर्मचारी किंवा साधने नसलेल्यांनाही; निर्णय खाजगी प्रवेशाऐवजी खुले अभिलेख पाहून घेतले जातात.
@@ -54,7 +54,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">अंमलबजावणी</span></strong></summary>
 
-- [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) · [CJS-3.110](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) · [CF-16.410](corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md#cf-16410-panel-formation-disclosure-recusal-and-lawful-bench-constitution) · [CF-16.425](corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-16425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)
+- [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) · [CJS-3.110](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) · [CF-15.410](corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md#cf-15410-panel-formation-disclosure-recusal-and-lawful-bench-constitution) · [CF-15.425](corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)
 
 </details>
 
@@ -77,5 +77,5 @@
 - **समाप्ती कालावधी:** निकालापूर्वी सात दिवसांच्या समाप्ती काळात हितसंबंधित पक्ष प्रभाव संपर्क करू शकत नाही, जेणेकरून प्रत्येक संपर्क आधी प्रसिद्ध होईल. संपर्क नोंदवला जातो, निकाल त्यावर आधारता येत नाही आणि कार्यालय Subcore 7-I §6 नुसार अखंडता संकेत म्हणून पाठवते. [7-I §6](subcore_07.090_public_disclosure_office.md#6-reconciliation-and-pattern-flags)
 
 **विशेष बाबी:**
-- **चिठ्ठीद्वारे निवडलेले सदस्य:** चिठ्ठीने निवडलेल्या सदस्यांना सर्वाधिक कठोर स्तर लागू होतो. अध्याय वीस §3.1.2 नुसार खुल्या माहिती नोंदीव्यतिरिक्त खासगी संपर्क निषिद्ध आहे. निवडलेल्या गटातून चिठ्ठीने बनलेल्या स्थायी सभेत बंदी हितसंबंधित पक्षाला लागू होते. अधिकार देणाऱ्या समुदायाचा सदस्य स्वतःच्या नात्याने संपर्क करू शकतो, जो Subcore 20-D §6 नुसार खुल्या नोंदीत येतो. [20 §3.1.2](core_20.000_governance.md#312-sortition-integrity-and-anti-capture-use) · [20-D §6](subcore_20.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool)
+- **चिठ्ठीद्वारे निवडलेले सदस्य:** चिठ्ठीने निवडलेल्या सदस्यांना सर्वाधिक कठोर स्तर लागू होतो. अध्याय एकोणीस §3.1.2 नुसार खुल्या माहिती नोंदीव्यतिरिक्त खासगी संपर्क निषिद्ध आहे. निवडलेल्या गटातून चिठ्ठीने बनलेल्या स्थायी सभेत बंदी हितसंबंधित पक्षाला लागू होते. अधिकार देणाऱ्या समुदायाचा सदस्य स्वतःच्या नात्याने संपर्क करू शकतो, जो Subcore 18-D §6 नुसार खुल्या नोंदीत येतो. [20 §3.1.2](core_18.000_governance.md#312-sortition-integrity-and-anti-capture-use) · [19-D §6](subcore_19.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool)
 - पुढील भूमिका, नोकरी, करार किंवा लाभाबाबत हितसंबंधित पक्षाशी चर्चा किंवा स्वीकार XVI-B व त्याच्या प्रतीक्षाकालानुसार होतो. [अनुच्छेद XVI-B](#article-xvi-b-conflicts-of-interest-gifts-and-benefits)

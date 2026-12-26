@@ -63,4 +63,4 @@
   - **집행의 한계:**
     - 이 공중보건 규칙에 따라 어떤 sentient의 몸에 조치를 시행하려고 물리력을 사용할 수 없다.
     - 노출 제한은 일이나 참여 장소·방법을 바꿀 수 있지만 [**제III조** (*생존과 필수 접근*)](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access)의 생존·의료·노동 보장이나 [**제IV조** (*sentient 중심 교육을 받을 권리*)](core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education)의 교육 보장을 박탈할 수 없다. 필수 서비스는 다른 경로로 계속 이용할 수 있어야 한다.
-    - 격리 또는 검역을 물리력으로 집행하는 것은 [**제17장 §5.1 비상 조치와 지속의 입증책임**](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)의 비상 기준 아래에서만 가능하다.
+    - 격리 또는 검역을 물리력으로 집행하는 것은 [**제16장 §5.1 비상 조치와 지속의 입증책임**](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)의 비상 기준 아래에서만 가능하다.

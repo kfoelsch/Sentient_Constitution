@@ -1,6 +1,6 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: a65cee7fa5f3886c663598e35f2f2561e5b6ab90cadc4ed5ee58dd8c35b1412f -->
-<!-- canonical-section-sha256: e6da309d0febabed9fb9a64bbd4c8f0a47c7104c4a932a634b027e6e96c249b1 -->
+<!-- source-file-sha256: 9ffb8721f5749e24001a2a2d6a1cfe664ff0c7f0f5e081d97b2040032968904e -->
+<!-- canonical-section-sha256: e37ff99e002a945d07368f4ae8732cd33fb8fc967bb1fd11475ca1d0dba70dec -->
 <!-- source-title: 4.6 Practice License, Practice Clearance, and Joint Professional Practice -->
 <!-- source-anchor: #46-practice-license-practice-clearance-and-joint-professional-practice -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,8 +15,8 @@
   - [Madde XIII-D](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Uygulama Lisansları ve Onayları*) uygulama lisansı ve onayı;
   - [§4.5 Uygulama Lisansları ve Onayları](#45-practice-licenses-and-practice-clearances) lisans veya onayın nasıl kazanılıp kullanıldığı;
   - [On Birinci Bölüm §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) yetkinlik eşikleri ve onayları;
-  - [On Yedinci Bölüm §3.2 Teknik Forum Alanları](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (17.000 §3.2) teknik forum bulguları;
-  - **CF-16.440** (*uzman teknik forumlar*);
+  - [On altıncı Bölüm §3.2 Teknik Forum Alanları](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (16.000 §3.2) teknik forum bulguları;
+  - **CF-15.440** (*uzman teknik forumlar*);
   - [Altıncı Bölüm §7](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (6.000 §7) *ortak tutulan koltuklar*.
 - Birlikte oku: [Beşinci Bölüm §3.1 Kim Yayımlamalı](core_05.000_charters.md#31-who-must-publish) (5.000 §3.1) (*İşletmeler ve benzeri biçimler*); [Alana Özgü Önemlilik](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Alt çekirdek 9-B §3.2 Sınıfa Göre Ölçekleme](subcore_09.020_institutional_alignment_certification_evaluation.md#32-scaling-by-class) (S9-B §3.2).
 </details>
@@ -76,10 +76,10 @@
 - **Ev sahibinin taşıdıkları:** uygulayıcının [Maddi Kontrol Hattı](definitions/governance_architecture.md#defa-s48-material-control-line) dışında doğrulama veya yetkilendirme, kayıt ve itiraz koltuklarını taşır. Başlatma koltuğu uygulayıcıda kalır. Üye ayrılınca ev sahibi Eylem Kayıtlarını verir ve [Bölüm Altı §7 Orantılı Ölçekleme ve Birlikte Barındırma](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) uyarınca kayıt koltuğunu devreder (*ortak koltuklar*, *ayrılma*).
 - **Ev sahibi de kapsanır:** L veya üstü Sınıf Kurumdur. Kendi şartını yayımlar, kilit görevlileri kuruluş kontrolünden geçer; üye kabulü, disiplin veya çıkarma için dış bağımsız yolla dört koltuğu üstlenir ([Bölüm Altı §7 Orantılı Ölçekleme ve Birlikte Barındırma](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting), *grubun kendi eylemleri*).
 - **Standartları ev sahibi koymaz:** listelenen eylemde yetkinlik ölçütleri teknik forum bulgusundan gelir. Ev sahibi onay veya sertifika verebilir ancak ölçütleri yazmaz; üyeleri bunları yazan kurulu kontrol edemez.
-- **Teknik forumun kararı:** listelenen eylem için yetkinlik, uygulama düzeyi ve ev sahibinin sınamaları [On Yedinci Bölüm §3.2 Teknik Forum Alanları](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) ve **CF-16.440 §4** (*Temel İşlevler*) uyarınca teknik forumdan gelir. Ortak standartlar benimsenen kapsamda ev sahibini bağlar; yalnızca kayıtlı sapmayla ayrılabilir ([Alt çekirdek 17-A §4 Sapma ve Fark](subcore_17.010_shared_technical_standards.md#4-departure-and-variance)).
+- **Teknik forumun kararı:** listelenen eylem için yetkinlik, uygulama düzeyi ve ev sahibinin sınamaları [On altıncı Bölüm §3.2 Teknik Forum Alanları](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) ve **CF-15.440 §4** (*Temel İşlevler*) uyarınca teknik forumdan gelir. Ortak standartlar benimsenen kapsamda ev sahibini bağlar; yalnızca kayıtlı sapmayla ayrılabilir ([Alt çekirdek 16-A §4 Sapma ve Fark](subcore_16.010_shared_technical_standards.md#4-departure-and-variance)).
   - Risk bulgusu teknik forumdan değil, [§4.5 Uygulama Lisansları ve Onayları](#45-practice-licenses-and-practice-clearances) uyarınca Kamu Risk Ofisinden gelir.
-  - Forum standartları sürdürür (**CF-16.440 §9**, *Ortak Standartlar ve Merkezi Olmayan Uygulama*), geçerliliğe itirazı dinler, ev sahibi gerekliliğinin uygunluğu hakkında öncü forumun teknik sorularını yanıtlar ve ilgili ev sahiplerinden bağımsız kurulda oturur (**CF-16.440 §14**, *Bağımsızlık ve Bileşim*).
-  - **Kurumsal forumların kararı:** kabul reddi, disiplin, çıkarma, aidat, kapalı dükkân uygulaması veya ev sahibinin başarısızlığı gibi uyuşmazlıklar öncü forum olarak Kurumsal Forum ailesine gider. Uygunsa teknik standardı olgulara uygular (**CF-16.440 §10**, *Kurumsal Forum Arayüzü*). Teknik forum ev sahiplerini akredite etmez, üye kabul etmez veya çıkarmaz, aidat koymaz, rutin uyuşmazlıkları dinlemez ve lisans organı olarak kullanılamaz ([Alt çekirdek 17-A §3 Standart Belirleme Kısıtları](subcore_17.010_shared_technical_standards.md#3-standard-setting-constraints)).
+  - Forum standartları sürdürür (**CF-15.440 §9**, *Ortak Standartlar ve Merkezi Olmayan Uygulama*), geçerliliğe itirazı dinler, ev sahibi gerekliliğinin uygunluğu hakkında öncü forumun teknik sorularını yanıtlar ve ilgili ev sahiplerinden bağımsız kurulda oturur (**CF-15.440 §14**, *Bağımsızlık ve Bileşim*).
+  - **Kurumsal forumların kararı:** kabul reddi, disiplin, çıkarma, aidat, kapalı dükkân uygulaması veya ev sahibinin başarısızlığı gibi uyuşmazlıklar öncü forum olarak Kurumsal Forum ailesine gider. Uygunsa teknik standardı olgulara uygular (**CF-15.440 §10**, *Kurumsal Forum Arayüzü*). Teknik forum ev sahiplerini akredite etmez, üye kabul etmez veya çıkarmaz, aidat koymaz, rutin uyuşmazlıkları dinlemez ve lisans organı olarak kullanılamaz ([Alt çekirdek 16-A §3 Standart Belirleme Kısıtları](subcore_16.010_shared_technical_standards.md#3-standard-setting-constraints)).
 
 *Ele geçirmeye karşı güvenceler.* Ev sahibinin koşulları ve davranışı şunlara göre denetlenir:
 
@@ -105,7 +105,7 @@
 - **Ev sahibi başarısızsa:** dağılır, sertifikasını kaybeder veya daralma emri alırsa üyelerin varsayılan doksan günü vardır; statü boşluğu olmadan başka ev sahibi ya da doğrudan yolu seçebilirler. Belge gerekçeyle başka süre yayımlayabilir.
 - **Örnekleme:** [Alt çekirdek 9-B §3.2 Sınıfa Göre Ölçekleme](subcore_09.020_institutional_alignment_certification_evaluation.md#32-scaling-by-class) uyarınca ev sahibinin sertifikasyonu üyelerin eylemlerini taşıdığı koltuklara göre örnekler.
 
-**Referans örneği.** [Alt öz 10-B §7.1 Görevlerin Ayrılması](subcore_10.020_standing_assessment.md#71-separation-of-duties) kapsamındaki Statü Kaydı yaşam döngüsü — talep (koltuk 1) → doğrulama (koltuk 2) → giriş ve saklama (koltuk 3) → itiraz (koltuk 4) — dört çekirdek koltuğun işlenmiş örneğidir. [On Yedinci Bölüm §6 Acil Önlemler ve Devam Yükü](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) kapsamındaki kontrol planı — kontrol (koltuk 6), katılım koşulları (koltuk 7) ve devam gerekçesi (koltuk 2) — süreli koltukların örneğidir. Katalog ile kaynaklardan biri farklıysa kaynak geçerlidir.
+**Referans örneği.** [Alt öz 10-B §7.1 Görevlerin Ayrılması](subcore_10.020_standing_assessment.md#71-separation-of-duties) kapsamındaki Statü Kaydı yaşam döngüsü — talep (koltuk 1) → doğrulama (koltuk 2) → giriş ve saklama (koltuk 3) → itiraz (koltuk 4) — dört çekirdek koltuğun işlenmiş örneğidir. [On altıncı Bölüm §6 Acil Önlemler ve Devam Yükü](core_15.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) kapsamındaki kontrol planı — kontrol (koltuk 6), katılım koşulları (koltuk 7) ve devam gerekçesi (koltuk 2) — süreli koltukların örneğidir. Katalog ile kaynaklardan biri farklıysa kaynak geçerlidir.
 
 ---
 

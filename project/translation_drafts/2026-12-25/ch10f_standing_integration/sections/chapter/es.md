@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 49f645030920b11f2b721a885aff1d23f1fb3adb6e56fcbc25ca1f2389e8038b -->
-<!-- canonical-section-sha256: b306ab2bea0ed3f6b138580cfdf0e82951db493b1c7b5f74a9f84b4ac3686f09 -->
+<!-- source-file-sha256: b0e50d974aad8a2dca24f0a82fd224d9bcecdc653fed7e81e84ce673043bfbe8 -->
+<!-- canonical-section-sha256: f8b995ab34ea65fd3ce2492d3f84b96180f7f3a24da124d9715694cb590a96e0 -->
 <!-- source-title: SUBCORE 10-F: STANDING INTEGRATION — QUESTION 3, WHAT FOLLOWS? -->
 <!-- source-anchor: #subcore-10-f-standing-integration--question-3-what-follows -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -30,7 +30,7 @@
   - Este archivo (Subnúcleo 10-F): propósito y función de la Pregunta 3, entradas fijas, registro de integración y orden de decisión, y normalización de descriptores y vínculos.
 - **Continuación y desarrollos posteriores:**
   - Continúa en: [Capítulo Once](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) (*consecuencias de contribución*); [Capítulo Doce](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (*reparación, corrección y bloqueos*); [Capítulo Trece](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) (*efecto final, restauración y realismo de exigibilidad*).
-  - Desarrollos posteriores: [Capítulo Catorce](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*solo designación*); [Capítulo Dieciséis](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*supervisión de foros*); [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*Sistemas de reparación y capacidad institucional de resarcimiento*).
+  - Desarrollos posteriores: [Capítulo Catorce](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*solo designación*); [Capítulo Quince](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*supervisión de foros*); [CI-18.210](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity) (*Sistemas de reparación y capacidad institucional de resarcimiento*).
 - **Ejemplos resueltos:**
   - Ejemplos resueltos (no añaden reglas), dentro de [CJS-14.105 Viñetas de aplicación](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes):
     - [CJS-14.105 §10 Patrones de derivación de la Pregunta 3](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns); y

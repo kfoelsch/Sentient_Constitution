@@ -1,6 +1,6 @@
 <!-- locale: mr -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 7f7c20e3d0ef7347849c5a797811d961187430a08048ea6ee704963ee5717fcd -->
+<!-- canonical-section-sha256: d168860d4e8d4a537b5b61ee8adf25f4e628a2ed47763e4dd818d7cba28af713 -->
 <!-- source-title: Article IX-B: Experiential and Derived Data Rights -->
 <!-- source-anchor: #article-ix-b-experiential-and-derived-data-rights -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -58,4 +58,4 @@
 - **[डेटाचे प्रकार](subcore_04.010_data_types.md#subcore-4-a-data-types) / [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*माहितीचे प्रकार आणि हाताळणी*)** मधील डेटा-वर्गीकरण आवश्यकता;
 - प्रमाणबद्धता (**अध्याय एक**, *संवैधानिक संघर्ष निराकरण प्रक्रिया*; आणि स्वीकारलेली शासन-अंमलबजावणी);
 - डेटा माहिती-क्षेत्रात प्रवेश करतो तेव्हा **अनुच्छेद IX-C** (*सत्यनिष्ठ प्रकाशन आणि उच्च-प्रभावी प्रकाशन मर्यादा*) अंतर्गत प्रकाशनातील सत्यता, श्रेयांकन आणि संदर्भ जतन करण्याची कर्तव्ये;
-- स्वीकारलेल्या अंमलबजावणी मजकुरातील आणि [चोविसावा अध्याय](core_24.000_incorporation.md) समावेशन नियमांतील लेखापरीक्षणयोग्यता व उत्तरदायित्वाच्या मर्यादा. 
+- स्वीकारलेल्या अंमलबजावणी मजकुरातील आणि [तेविसावा अध्याय](core_22.000_incorporation.md) समावेशन नियमांतील लेखापरीक्षणयोग्यता व उत्तरदायित्वाच्या मर्यादा. 

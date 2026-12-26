@@ -1,6 +1,6 @@
 <!-- locale: id -->
 <!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
-<!-- canonical-section-sha256: f7e40a7efa6a7c5d849129fd7dd9d2cb868f90cfa8bf915da21bbeaa48895e23 -->
+<!-- canonical-section-sha256: 38380419e2acc79f173148473dc505e09a52c83e2a7f0c7be32a7d4199aab1d1 -->
 <!-- source-title: Article XXVIII: Standing and Participation Status -->
 <!-- source-anchor: #article-xxviii-standing-and-participation-status -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -41,7 +41,7 @@
 [§](core_00.000_preamble.md#two-constitutional-aims)
 
 - Berkembang: makhluk sadar dapat memegang dan menantang kelayakan melalui jalur sah, majemuk, dapat diaudit. Catatan, dampak dan kunci tidak mengganti martabat, Lantai Hak atau status pemangku kepentingan. Jalur berdasar bukti kini yang teramati dan dapat digugat, bukan merek, skala atau prestise lama saja. [P-S6.1](definitions/collective_choice_and_association.md#defp-s61-stakeholder)
-- Kontinuitas: disiplin tetap dapat ditinjau, proporsional dan dapat dipulihkan setelah koreksi. Tidak boleh menjadi pengecualian permanen dari suara konstitusional dasar, kecuali penetapan pelanggaran antikonstitusional Bab Empat Belas dan 20 §6.1 yang menahan suara sampai restitusi penuh. [A3.11](definitions/standing.md#defa311-standing-lock) [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- Kontinuitas: disiplin tetap dapat ditinjau, proporsional dan dapat dipulihkan setelah koreksi. Tidak boleh menjadi pengecualian permanen dari suara konstitusional dasar, kecuali penetapan pelanggaran antikonstitusional Bab Empat Belas dan 20 §6.1 yang menahan suara sampai restitusi penuh. [A3.11](definitions/standing.md#defa311-standing-lock) [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 
 [§](core_00.000_preamble.md#constitutional-tetrad) · [§](core_00.000_preamble.md#material-stake)
 

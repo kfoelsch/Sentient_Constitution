@@ -1,6 +1,6 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 58ad0dd390c35a7f48584357beee2da372545bfc1829c8aabf43b3a0d17afe79 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: cc2ce7e0e9cfc4ffebaf0ecc5be1eccefb6eef9cba4f690f6198e70fbd1d6315 -->
 <!-- source-title: SUBCORE 14-A: ANTI-CONSTITUTIONAL MISCONDUCT — PATTERN APPLICATIONS AND CRITERIA ROUTING -->
 <!-- source-anchor: #subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@
 > - **స్థానమార్పు నిరోధక నియమం:** ఉపమూలం 14-A పద్నాలుగో అధ్యాయం ACMD ప్రమాణాలు, వర్తింపు నియమాలు లేదా న్యాయప్రక్రియ రక్షణలను పునరుద్ఘాటించదు. వేదికలు, వ్యవస్థలు, సంస్థల నిర్వహణ విధానాలు వాటి బాధ్యతగల అధ్యాయాల్లో ఉంటాయి.
 >
 > **ఎగువ పాఠ్యం:** [పద్నాలుగో అధ్యాయం](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*నిర్ధారణ ప్రమాణాలు, రక్షణలు*); పేర్కొన్న చోట ఉపమూలం 10-F ప్రశ్న 3 నియంత్రిత మార్గ లాకు ద్విపొర ప్రతిబింబం.
-> **దిగువ పాఠ్యం:** తుది ACMD తరువాత ఉపమూలం 10-F స్థితి ప్రభావ ఏకీకరణ, పదహారో అధ్యాయం వేదిక మార్గనిర్దేశం, ధృవీకరణ.
+> **దిగువ పాఠ్యం:** తుది ACMD తరువాత ఉపమూలం 10-F స్థితి ప్రభావ ఏకీకరణ, పదిహేనో అధ్యాయం వేదిక మార్గనిర్దేశం, ధృవీకరణ.
 
 </details>
 

@@ -5,9 +5,9 @@
 <details>
 <summary><strong>ردیابی</strong></summary>
 
-- مرجع اصلی: [فصل بیستم §8 تداوم کارکردهای عمومی و تحویل مسئولیت](../core_20.000_governance.md#8-continuity-of-public-functions-and-handover) (20.000 §8) (*چرخهٔ تأمین مالی نهادهای عمومی*).
+- مرجع اصلی: [فصل نوزدهم §8 تداوم کارکردهای عمومی و تحویل مسئولیت](../core_18.000_governance.md#8-continuity-of-public-functions-and-handover) (19.000 §8) (*چرخهٔ تأمین مالی نهادهای عمومی*).
 - مؤلفهٔ خوشه: ندارد.
-- همراه با [فصل هفتم §3 چه چیزی یک نهاد را مستقل می‌کند](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*پول*) و [زیربخش 20-G](../subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover) (*تحویل کارکرد عمومی*) خوانده شود.
+- همراه با [فصل هفتم §3 چه چیزی یک نهاد را مستقل می‌کند](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*پول*) و [زیربخش 19-G](../subcore_19.070_public_function_handover.md#subcore-19-g-public-function-handover) (*تحویل کارکرد عمومی*) خوانده شود.
 
 </details>
 
@@ -19,7 +19,7 @@
   - **دفاع محسوب نمی‌شود:** یک دورهٔ حسابداری دلخواه، چرخهٔ تأمین مالی پذیرنده را تعیین نمی‌کند.
 - **خارج از محدوده:** تاریخ آغاز سال مالی که متن اجرایی پذیرفته‌شده تعیین می‌کند؛ و میزان هر کف تأمین مالی یا ذخیره که موضوع فصل هفتم §3 و متن اجرایی پذیرفته‌شده است.
 - **وابسته به:** هیچ‌چیز.
-- قاعده در [فصل بیستم §8 تداوم کارکردهای عمومی و تحویل مسئولیت](../core_20.000_governance.md#8-continuity-of-public-functions-and-handover) آمده است. این مدخل فقط معنای فصل سوم را بیان می‌کند.
+- قاعده در [فصل نوزدهم §8 تداوم کارکردهای عمومی و تحویل مسئولیت](../core_18.000_governance.md#8-continuity-of-public-functions-and-handover) آمده است. این مدخل فقط معنای فصل سوم را بیان می‌کند.
 
 <a id="funding-cycle-a"></a>
 - **سنجش و ارزیابی**

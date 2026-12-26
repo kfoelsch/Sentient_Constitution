@@ -1,6 +1,6 @@
 <!-- locale: ta -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 7f7c20e3d0ef7347849c5a797811d961187430a08048ea6ee704963ee5717fcd -->
+<!-- canonical-section-sha256: d168860d4e8d4a537b5b61ee8adf25f4e628a2ed47763e4dd818d7cba28af713 -->
 <!-- source-title: Article IX-B: Experiential and Derived Data Rights -->
 <!-- source-anchor: #article-ix-b-experiential-and-derived-data-rights -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -58,4 +58,4 @@
 - **[தரவு வகைகள்](subcore_04.010_data_types.md#subcore-4-a-data-types) / [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*தகவல் வகைகளும் கையாளுதலும்*)** உள்ள தரவு வகைப்பாட்டுத் தேவைகள்;
 - விகிதாசாரம் (**அத்தியாயம் ஒன்று**, *அரசியலமைப்பு முரண்பாடுகளைத் தீர்க்கும் நடைமுறை*; மற்றும் ஏற்றுக்கொள்ளப்பட்ட ஆட்சிச் செயலாக்கம்);
 - தரவு தகவல் வெளியை அடையும் இடங்களில் **கட்டுரை IX-C** (*உண்மையான வெளியீடு மற்றும் அதிகத் தாக்கமுள்ள வெளியீட்டு வரம்புகள்*) விதிக்கும் வெளியீட்டு உண்மைத்தன்மை, உரியவருக்குச் சுட்டிக்காட்டுதல் மற்றும் சூழல் பாதுகாப்புக் கடமைகள்;
-- ஏற்றுக்கொள்ளப்பட்ட செயலாக்க உரை மற்றும் [இருபத்துநான்காம் அத்தியாயம்](core_24.000_incorporation.md) இணைப்புவிதிகளில் உள்ள தணிக்கைத்திறன் மற்றும் பொறுப்புக்கூறல் கட்டுப்பாடுகள். 
+- ஏற்றுக்கொள்ளப்பட்ட செயலாக்க உரை மற்றும் [இருபத்துநான்காம் அத்தியாயம்](core_22.000_incorporation.md) இணைப்புவிதிகளில் உள்ள தணிக்கைத்திறன் மற்றும் பொறுப்புக்கூறல் கட்டுப்பாடுகள். 

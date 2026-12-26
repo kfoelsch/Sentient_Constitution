@@ -1,5 +1,5 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 05191fd1580d82edb370310a335bc446e87c8d1853dae7940edfd9b80920dc9d -->
+<!-- source-file-sha256: c8a7d090599f4dbe051240c9afcdc288e20fea39798a7ba17d2d68ad88e1f3b6 -->
 <!-- canonical-section-sha256: 93f91180b00d8564cc32b4166e70b502181e2511818563b6ec95aa18c1251e1f -->
 <!-- source-title: 2. Why the Tables Are the Same for Every Adopter -->
 <!-- source-anchor: #2-why-the-tables-are-the-same-for-every-adopter -->

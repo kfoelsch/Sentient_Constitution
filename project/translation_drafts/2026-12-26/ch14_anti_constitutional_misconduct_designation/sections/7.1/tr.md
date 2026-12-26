@@ -1,6 +1,6 @@
 <!-- locale: tr -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: ea8ece1767e340f73e1c0ef118f255fb8cc84da05336960cc1ea026f4a78c029 -->
+<!-- canonical-section-sha256: d2d112f1113a779d20c101ccbc272e575128ea79484f08f313d16e4df71adedc -->
 <!-- source-title: 7.1 Remedy and Correction (Anti-Constitutional) -->
 <!-- source-anchor: #71-remedy-and-correction-anti-constitutional -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@
   - [§7.2](#72-prevention--anti-constitutional-locks) (*Önleme — Anayasa Karşıtı Kilitler*);
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*Gönüllü Kamusal Hesap Verebilirlik İfadesi (Anayasa Karşıtı)*);
   - [Alt çekirdek 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) statü etkisi ve statü kilidi bütünleştirmesi;
-  - [On Altıncı Bölüm](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000)Forum yönlendirmesi ve belgelendirmesi.
+  - [On beşinci Bölüm](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000)Forum yönlendirmesi ve belgelendirmesi.
 - Birlikte oku:
   - [On İkinci Bölüm §3.1](core_12.000_violation_consequences.md#31-remedy-and-correction) (12.000 §3.1)(*Giderim ve düzeltme*);
   - [XXIX-A Maddesi](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*Adaletin Amacı ve Kapsamı*);
@@ -41,7 +41,7 @@
 
 - **Birleşik olayın tamamı:** Giderim kaydı, anayasal itiraz, katılım ve giderim yollarına verilen zarar dahil **birleşik olayın** tamamını ([§5.1 Birleşik Olay](#51-unified-incident)) kapsar.
 - **Kirlenmiş yönetişim, kayıtlar ve kararlar:** ACMD davranışının etkilediği her yönetişim işlemi, sistemi, kaydı veya kararı için hüküm, bunun düzeltilip düzeltilmediğini, yeniden yapılıp yapılmadığını, iptal edilip edilmediğini ya da gözetim altında tutulup tutulmadığını ve nedenini belirtmelidir.
-  - Bir anayasa değişikliğinin geçerli kalması burada değil, [Yirmi Birinci Bölüm](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) ve [Yirmi İkinci Bölüm](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) uyarınca kararlaştırılır.
+  - Bir anayasa değişikliğinin geçerli kalması burada değil, [Yirminci Bölüm](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) ve [Yirmi birinci Bölüm](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) uyarınca kararlaştırılır.
   - Bu tür yapısal düzeltme, **Anayasa Karşıtı Güven Kilidi** için de bir geri yükleme koşuludur ([On İkinci Bölüm §4.5.5 Anayasa karşıtı güven kilidi](core_12.000_violation_consequences.md#455-anti-constitutional-trust-lock)).
 - **Sonuçları bütünleştirme yükümlülüğü:** Hapis, statü etkileri, yaptırımlar, kurumun feshi, hukuka aykırı anayasa değişikliğinin iptali, yapısal düzeltmeler ve etkilenenlere borçlu olunanlar dahil tüm sonuçları incelenebilir tek pakete koyun. Bunları birlikte denetlenemeyen ayrı Statü Kayıtlarına dağıtmayın.
-- **Sınır:** Bu bölüm forum işleyişini, kurum feshini, giderim organı tasarımını veya uygulama şablonlarını On Dördüncü Bölüme taşımaz. Bunlar Dördüncü Bölümün Haklar Tabanına tabi olarak [On Altıncı Bölüm](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) ve dahil edilen forum, sistem, kurum ve ortak yapı metinlerinde kalır.
+- **Sınır:** Bu bölüm forum işleyişini, kurum feshini, giderim organı tasarımını veya uygulama şablonlarını On Dördüncü Bölüme taşımaz. Bunlar Dördüncü Bölümün Haklar Tabanına tabi olarak [On beşinci Bölüm](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) ve dahil edilen forum, sistem, kurum ve ortak yapı metinlerinde kalır.

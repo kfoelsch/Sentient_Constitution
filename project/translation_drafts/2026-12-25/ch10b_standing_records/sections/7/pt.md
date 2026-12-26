@@ -1,6 +1,6 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 5db5d6afd71815375ea3b1e0aa84709f4d77442a04b82dd11707ed62637ebc76 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: 510c8e147dd75d64fdbf5447182895a0d10263efe0a0dacf13c04936a7b57a07 -->
 <!-- source-title: 7. Record Custody and Opening Authority -->
 <!-- source-anchor: #7-record-custody-and-opening-authority -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -38,10 +38,10 @@
     - [Subnúcleo 6-A §7 Catálogo de assentos — arquétipos de funções e limites operacionais](subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries) — os quatro assentos do registro como tipos 1–4, com regra de assento errado.
   - **Investigação e reserva:**
     - [Subnúcleo 6-A §9 Sem autoinvestigação](subcore_06.010_constitutional_lanes.md#9-no-self-investigation) e
-    - **CF-16.435 §9** (*Registros, encaminhamentos e vias de reserva*) para transferência de constatações verificadas;
-    - [Subnúcleo 16-A — §6 Limites de competência inicial padrão](subcore_16.010_forum_intake_default_venue.md#6-lead-default-limits) (S16-A §7) (*reserva contra autojulgamento*);
+    - **CF-15.435 §9** (*Registros, encaminhamentos e vias de reserva*) para transferência de constatações verificadas;
+    - [Subnúcleo 15-A — §6 Limites de competência inicial padrão](subcore_15.010_forum_intake_default_venue.md#6-lead-default-limits) (S15-A §7) (*reserva contra autojulgamento*);
   - **Custódia:**
-    - [CS-20.305 §10 Ação atribuível inspecionável](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) (*quem autorizou; o log não é o Registro de Status*);
+    - [CS-19.305 §10 Ação atribuível inspecionável](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) (*quem autorizou; o log não é o Registro de Status*);
     - [Capítulo Dois §16.5](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) (2.040 §16.5) (*parar, recusar, documentar, encaminhar*).
 - Depois: [§8](#8-handling-a-standing-record) (*trabalho dos titulares após definir a custódia*); [Subnúcleo 10-D §3 Questão 2 mede só Registros inseridos sob esta seção e §8](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it); [Subnúcleo 10-F Integração do status](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*efeitos da Questão 3 rastreáveis a registro atribuído*).
 

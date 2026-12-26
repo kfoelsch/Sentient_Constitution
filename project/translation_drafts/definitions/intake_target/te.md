@@ -5,7 +5,7 @@ AI సహాయంతో చేసిన, సమీక్షించని అ�
 <details>
 <summary>ట్రేస్</summary>
 
-- ప్రామాణిక యజమాని: [అధ్యాయం పదిహేడు §5 సకాల పరిష్కారం, ప్రాముఖ్యత స్థాయులు, ఆలస్య నిరోధక క్రమశిక్షణ](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). సంఖ్యలు [సబ్‌కోర్ 17-B §3](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)లో ఉన్నాయి.
+- ప్రామాణిక యజమాని: [అధ్యాయం పదహారు §5 సకాల పరిష్కారం, ప్రాముఖ్యత స్థాయులు, ఆలస్య నిరోధక క్రమశిక్షణ](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). సంఖ్యలు [సబ్‌కోర్ 16-B §3](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)లో ఉన్నాయి.
 - సమూహ భాగం: లేదు.
 - [ప్రాముఖ్యత స్థాయి](materiality_and_scrutiny.md#defc-i27-materiality-tier), [స్థాయి కాలపరిమితి](timing_and_urgency.md#defc-i41-tier-window)తో కలిపి చదవాలి.
 
@@ -17,8 +17,8 @@ AI సహాయంతో చేసిన, సమీక్షించని అ�
   - **పరిధి:** విషయానికి కేటాయించిన ప్రాముఖ్యత స్థాయిలో వేదికను చేరుకోవడం, స్వీకరణను నిర్ధారించడం కోసం దశా లక్ష్యం. ఈ గడువులో ఆధారాల సంరక్షణ ప్రారంభమవుతుంది; తగిన స్థాయి స్వీకరణ లక్ష్యానికి మించకుండా **త్వరిత సమీక్ష** మొదలవాలి.
   - **నియమం:** వేదిక ప్రాప్యత, స్వీకరణ నిర్ధారణకు ఆ స్థాయి లక్ష్యాన్ని వర్తింపజేసి, గడువులో ఆధారాల సంరక్షణ ప్రారంభించాలి.
   - **సమర్థన కాదు:** స్వీకరణ లక్ష్యం సమగ్ర పరిష్కార గరిష్ఠ గడువును భర్తీ చేయదు.
-- **పరిధిలో లేనివి:** తర్వాతి దశల లక్ష్యాలు, స్థాయి యొక్క సమగ్ర పరిష్కార గరిష్ఠ గడువు, అలాగే [సబ్‌కోర్ 17-B §3](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) నిర్దేశించే సంఖ్యలు. అవి వాటి స్వంత నిర్వచనాల పరిధిలో ఉంటాయి.
-- **ఆధారపడేది:** [ప్రాముఖ్యత స్థాయి](materiality_and_scrutiny.md#defc-i27-materiality-tier). నియమం [అధ్యాయం పదిహేడు §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)లో ఉంది. ఈ నమోదు అధ్యాయం మూడులోని అర్థాన్ని మాత్రమే చెబుతుంది.
+- **పరిధిలో లేనివి:** తర్వాతి దశల లక్ష్యాలు, స్థాయి యొక్క సమగ్ర పరిష్కార గరిష్ఠ గడువు, అలాగే [సబ్‌కోర్ 16-B §3](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) నిర్దేశించే సంఖ్యలు. అవి వాటి స్వంత నిర్వచనాల పరిధిలో ఉంటాయి.
+- **ఆధారపడేది:** [ప్రాముఖ్యత స్థాయి](materiality_and_scrutiny.md#defc-i27-materiality-tier). నియమం [అధ్యాయం పదహారు §5](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)లో ఉంది. ఈ నమోదు అధ్యాయం మూడులోని అర్థాన్ని మాత్రమే చెబుతుంది.
 <a id="intake-target-a"></a>
 - **కొలత, అంచనా:** [నిరంతరత కొలత కుటుంబం](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family)ను ఉపయోగించాలి. (1) విషయ స్థాయి స్వీకరణ లక్ష్యంలోగా స్వీకరణ నిర్ధారణ, ఆధారాల సంరక్షణ మొదలయ్యాయా, (2) త్వరిత సమీక్ష ఆ లక్ష్యానికి మించకుండా ప్రారంభమైందా అన్నది అంచనా వేయాలి.
 <a id="intake-target-c"></a>

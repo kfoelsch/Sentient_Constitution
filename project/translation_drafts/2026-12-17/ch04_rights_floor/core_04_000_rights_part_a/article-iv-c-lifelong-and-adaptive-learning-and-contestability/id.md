@@ -1,6 +1,6 @@
 <!-- locale: id -->
 <!-- source-file-sha256: 2f4538fae925cf5bbde5f2a3dd3737a4fcabbcd8c7afca9ff9c72aec8b62048b -->
-<!-- canonical-section-sha256: b1b0ab9e1e7bdbf10772cc11c2ef545f1be049d6ca1322239a8260d95ecb081a -->
+<!-- canonical-section-sha256: f0c8bf463243ca9cd40787889fc2b8d9d089d4a34b6e73e5a79d3934b396b4eb -->
 <!-- source-title: Article IV-C: Lifelong and Adaptive Learning and Contestability -->
 <!-- source-anchor: #article-iv-c-lifelong-and-adaptive-learning-and-contestability -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -35,7 +35,7 @@ Artikel ini menetapkan batas minimum untuk pembelajaran sepanjang hayat serta si
   - pelatihan ulang;
   - dukungan transisi.
   
-  Kesempatan tersebut harus mencegah agensi ditiadakan akibat keusangan yang dipaksakan atau penguncian. Kesempatan itu juga harus mencakup jalur pengembangan pengampuan yang setara menuju tanggung jawab pengampuan yang relevan secara konstitusional berdasarkan **Bab Dua Puluh, bagian 7** — *Peran yang Diizinkan, Pengembangan Kompetensi, dan Kontribusi*.
+  Kesempatan tersebut harus mencegah agensi ditiadakan akibat keusangan yang dipaksakan atau penguncian. Kesempatan itu juga harus mencakup jalur pengembangan pengampuan yang setara menuju tanggung jawab pengampuan yang relevan secara konstitusional berdasarkan **Bab Sembilan belas, bagian 7** — *Peran yang Diizinkan, Pengembangan Kompetensi, dan Kontribusi*.
 - **Transparansi dan hak menggugat dalam sistem pembelajaran:** Ketika sekolah, platform, atau sistem pelatihan dapat secara material memengaruhi masa depan seorang sentien — melalui nilai, pemeringkatan, rekomendasi, atau penempatan — para sentien harus dapat melihat bagaimana keputusan itu dibuat, meminta pemeriksaan, dan menggugatnya jika keliru.
 
 Sistem tersebut tidak boleh berlindung di balik aturan rahasia yang tidak dapat ditinjau. Sistem itu juga tidak boleh menekan atau menipu para sentien agar memilih sesuatu yang tidak akan mereka pilih secara bebas.

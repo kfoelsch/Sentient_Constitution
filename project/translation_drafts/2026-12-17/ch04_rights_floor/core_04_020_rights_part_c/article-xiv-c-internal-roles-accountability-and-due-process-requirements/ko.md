@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: dab9f42128b780349b089b58fd2394234ccbdf9cd0161b6c833f5cc2c2eda4d3 -->
+<!-- canonical-section-sha256: 5730331cd9d0280774eab0d6c1d5a80594998250b588adf566eefcc94340bda8 -->
 <!-- source-title: Article XIV-C: Internal Roles, Accountability, and Due-Process Requirements -->
 <!-- source-anchor: #article-xiv-c-internal-roles-accountability-and-due-process-requirements -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -27,8 +27,8 @@
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
 - [투명성, 참여, 접근 가능한 이의 제기 및 서비스 경로](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways)
-- [Procedure Integrity, Contestability, and Secondary Review](corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md#ci-16205-procedure-integrity-contestability-and-secondary-review)
-- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal)
+- [Procedure Integrity, Contestability, and Secondary Review](corpus_institutions/ci_15.205_procedure_integrity_contestability_secondary_review.md#ci-15205-procedure-integrity-contestability-and-secondary-review)
+- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal)
 
 </details>
 <br>
@@ -48,6 +48,6 @@
   - 실질적으로 의견을 진술할 기회;
   - 위해 위험에 비례한 결정 시기;
   - 판정 절차가 적용되는 경우 공정한 의사결정 구조;
-  - 이의 제기 또는 2차 검토. 분쟁 순서와 함께 읽는다 · [분쟁 순서](core_16.000_forum.md#dispute-sequencing) (16 §4 · 기본 심리 장소와 주요 이해관계).
+  - 이의 제기 또는 2차 검토. 분쟁 순서와 함께 읽는다 · [분쟁 순서](core_15.000_forum.md#dispute-sequencing) (16 §4 · 기본 심리 장소와 주요 이해관계).
   
   결과는 명시된 이유와 3-A부터 3-C에 따른 검토를 뒷받침할 충분한 증거까지 추적 가능해야 한다.

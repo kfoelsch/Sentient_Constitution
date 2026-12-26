@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 7f665ed36c7dac273d11a814461ee7debb2a77c7df98e6e1736f2f6a31491961 -->
-<!-- canonical-section-sha256: 9e52d74f5c0bdb774c8c2e01e480452cbdcf2ea66c62bd2130c15b37e42df621 -->
+<!-- source-file-sha256: 6cb8f8dddc6ac7e990564b14b443487af3d736dd69a61c1f05da45344415d567 -->
+<!-- canonical-section-sha256: af83d288c660a7474779dc3bb479c486a57153ba651896d3248b861de0dd8217 -->
 <!-- source-title: 5. Evaluations Where Implicated -->
 <!-- source-anchor: #5-evaluations-where-implicated -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,7 +19,7 @@
   - **CI-6.210** (*Intégrité face aux conflits, prévention de la capture et de la corruption*);
   - **CI-4.205** (*Transparence, participation et voies accessibles de contestation et de service*);
   - **CI-4.215** (*Gestion responsable des ressources et intégrité des incitations*);
-  - **CI-19.210** (*Systèmes de réparation et capacité institutionnelle de recours*).
+  - **CI-18.210** (*Systèmes de réparation et capacité institutionnelle de recours*).
 
 </details>
 
@@ -29,7 +29,7 @@
 - [Transparence, participation et voies accessibles de contestation et de service](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways)
 - [Gestion responsable des ressources et intégrité des incitations](corpus_institutions/ci_04.215_resource_stewardship_incentive_integrity.md#ci-4215-resource-stewardship-and-incentive-integrity)
 - [Intégrité face aux conflits, prévention de la capture et de la corruption](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)
-- [Systèmes de réparation et capacité institutionnelle de recours](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity)
+- [Systèmes de réparation et capacité institutionnelle de recours](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity)
 
 </details>
 <br>

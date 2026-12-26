@@ -1,6 +1,6 @@
 <!-- locale: zh -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: ea8ece1767e340f73e1c0ef118f255fb8cc84da05336960cc1ea026f4a78c029 -->
+<!-- canonical-section-sha256: d2d112f1113a779d20c101ccbc272e575128ea79484f08f313d16e4df71adedc -->
 <!-- source-title: 7.1 Remedy and Correction (Anti-Constitutional) -->
 <!-- source-anchor: #71-remedy-and-correction-anti-constitutional -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@
   - [§7.2](#72-prevention--anti-constitutional-locks) (*预防——反宪法限制*);
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*自愿公开问责表达（反宪法）*);
   - [子核心10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)（S10-F）地位影响与地位限制整合；
-  - [第十六章](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)（16.000）论坛归路与认证。
+  - [第十五章](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)（15.000）论坛归路与认证。
 - 并读：
   - [第十二章§3.1](core_12.000_violation_consequences.md#31-remedy-and-correction) (12.000 §3.1)(*救济与纠正*);
   - [第二十九-A条](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*正义目标与范围*);
@@ -41,7 +41,7 @@
 
 - **整个统一事件：**救济记录覆盖整个**统一事件**（[§5.1 统一事件](#51-unified-incident)），包括对宪法质疑、参与和救济路径的损害。
 - **受污染的治理、记录和决定：**对ACMD行为污染的每项治理行为、系统、记录或决定，处置须说明是否纠正、重作、撤销或监督保留及其理由。
-  - 宪法变更本身是否成立由[第二十一章](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity)和[第二十二章](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity)决定。
+  - 宪法变更本身是否成立由[第二十章](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity)和[第二十一章](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity)决定。
   - 此类结构纠正也是**反宪法信任限制**的恢复条件（[第十二章 §4.5.5 反宪法信任限制](core_12.000_violation_consequences.md#455-anti-constitutional-trust-lock)）。
 - **后果整合义务：**将监禁、地位影响、制裁、解散机构、撤销非法宪法变更、结构修复和对受害者的应尽义务等所有适用后果纳入一个可审查整体。不得分散于无法共同核查的独立地位记录。
-- **边界：**本节不将论坛运作、机构解散、救济机构设计或实施模板移入第十四章。它们仍属[第十六章](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)及纳入的论坛、系统、机构和联合结构文本，并受第四章权利底线约束。
+- **边界：**本节不将论坛运作、机构解散、救济机构设计或实施模板移入第十四章。它们仍属[第十五章](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)及纳入的论坛、系统、机构和联合结构文本，并受第四章权利底线约束。

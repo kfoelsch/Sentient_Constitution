@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 0c1ff0d394dd110732e2a5a0dcfcf96a11ad45acefc6bf2c9f4c0e79efa0763f -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: d955fcdd77d8cf935bafc6978548020f43d6593f6b0b79b2304363bdae3810cc -->
 <!-- source-title: SUBCORE 10-B: STANDING RECORDS — QUESTION 1, WHAT HAPPENED -->
 <!-- source-anchor: #subcore-10-b-standing-records--question-1-what-happened -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -20,7 +20,7 @@
   - 上流：
     - **処理の枠組み：**
       - [material stake](core_00.000_preamble.md#material-stake);
-      - [Chapter One §8 Key Practical Process Pipelines](core_01.000_constitutional_map.md#8-key-practical-process-pipelines)（*第八章から第十六章の連鎖*）。
+      - [Chapter One §8 Key Practical Process Pipelines](core_01.000_constitutional_map.md#8-key-practical-process-pipelines)（*第八章から第十五章の連鎖*）。
     - **原則と定義：**
       - [Chapter Two](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040)（*節の解説に反映された平易な言葉へのアクセスの責務*）；
       - [Chapter Two §15 — Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) (2.040 §15)（*能力に結びつく追跡可能な地位の原則的基礎、信頼、役割、承認*）；
@@ -48,7 +48,7 @@
     - **処理過程とフォーラム：**
       - [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D)（*質問2、LEQU基準、測定次元、経路記述、スロット文法、憲法入力、LEQU尺度、標準貢献尺度、例示、質問3への引継ぎ*）；
       - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)（*指定のみ、質問2の測定は再開しない*）；
-      - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000)（*フォーラム監督と送付*）；
+      - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000)（*フォーラム監督と送付*）；
     - **司法条文：**
       - [Article XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope)（*司法の制約*）；
       - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)（*適時解決*）。

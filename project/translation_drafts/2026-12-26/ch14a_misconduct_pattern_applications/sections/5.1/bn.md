@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: b27a86fc531178d4cd0123f00bab898b5505d09382162dd3ea7af0913c936131 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 15869295d3775b173de2718cc24f993ff12980fe6c46dfc9a4e21a22434d9ce8 -->
 <!-- source-title: 5.1 Bribery and Improper Benefit Exchange -->
 <!-- source-anchor: #51-bribery-and-improper-benefit-exchange -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">অনুসরণ</span></strong></summary>
 
 - পূর্ববর্তী উৎস: [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*মানদণ্ডের সমষ্টি*); [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*লঙ্ঘন অক্ষের 7–9 ঘরের নির্ধারণ*); [§7](core_14.000_misconduct_designation.md#7-due-process-safeguards-remedy-and-prevention) (*যথাযথ প্রক্রিয়ার সুরক্ষা, প্রতিকার ও প্রতিরোধ*)।
-- অখণ্ডতা ও শাসনের প্রেক্ষাপট: চূড়ান্ত চতুর্দশ অধ্যায়ের নির্ধারণ প্রধান বিবেচ্য হলে অখণ্ডতা-শ্রেণির নির্দেশনার জন্য [ষোড়শ অধ্যায়](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000); শাসন কর্তৃত্ব, নির্বাচন বা তত্ত্বাবধানের বৈধতা গুরুত্বপূর্ণভাবে বিকৃত হলে [বিংশ অধ্যায়](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000)।
+- অখণ্ডতা ও শাসনের প্রেক্ষাপট: চূড়ান্ত চতুর্দশ অধ্যায়ের নির্ধারণ প্রধান বিবেচ্য হলে অখণ্ডতা-শ্রেণির নির্দেশনার জন্য [পঞ্চদশ অধ্যায়](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000); শাসন কর্তৃত্ব, নির্বাচন বা তত্ত্বাবধানের বৈধতা গুরুত্বপূর্ণভাবে বিকৃত হলে [ঊনবিংশ অধ্যায়](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000)।
 - সঙ্গে পড়ুন:
   - **জবাবদিহি ও নিরীক্ষা:**
     - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability),
@@ -23,7 +23,7 @@
   - **ন্যায্যতা ও দখল:**
     - [প্রক্রিয়াগত ন্যায্যতা](definitions/community_and_fairness.md#defp-s31-procedural-fairness), and
     - [ব্যবস্থার দখল](definitions/capture_and_resistance.md#defc-s102-system-capture).
-- বাস্তবায়নের প্রেক্ষাপট: প্রাসঙ্গিক ক্ষেত্রে [CJS-3.110 §6 — অখণ্ডতা নিশ্চিতকরণ ও স্থিতিস্থাপকতার কার্যক্রম](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations)-এর গৃহীত দুর্নীতিবিরোধী ও অনুচিত প্রভাব নিরীক্ষাযোগ্যতার নিয়ন্ত্রণ এবং **[CS-20.305 — গুরুত্বপূর্ণ ব্যবস্থার তত্ত্বাবধান](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) ও [CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship) (*সম্পদ বরাদ্দ ও অর্থায়নের তত্ত্বাবধান*)**-এর গৃহীত প্রণোদনা শাসন ও অর্থায়ন তত্ত্বাবধানের নিয়ন্ত্রণ।
+- বাস্তবায়নের প্রেক্ষাপট: প্রাসঙ্গিক ক্ষেত্রে [CJS-3.110 §6 — অখণ্ডতা নিশ্চিতকরণ ও স্থিতিস্থাপকতার কার্যক্রম](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations)-এর গৃহীত দুর্নীতিবিরোধী ও অনুচিত প্রভাব নিরীক্ষাযোগ্যতার নিয়ন্ত্রণ এবং **[CS-19.305 — গুরুত্বপূর্ণ ব্যবস্থার তত্ত্বাবধান](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) ও [CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship) (*সম্পদ বরাদ্দ ও অর্থায়নের তত্ত্বাবধান*)**-এর গৃহীত প্রণোদনা শাসন ও অর্থায়ন তত্ত্বাবধানের নিয়ন্ত্রণ।
 
 </details>
 

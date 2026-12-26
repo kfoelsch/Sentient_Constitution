@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 88e6bcfff7ef145edd821f934e665d551bd132fb87ca80b85c4e5bb2a07c0798 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 76ad255e2641c9f659043dd72cdbb10b8a5217b7947c39bf89342ec2d164dd49 -->
 <!-- source-title: 4.3 Info-Sphere Zone Flooding -->
 <!-- source-anchor: #43-info-sphere-zone-flooding -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -30,7 +30,7 @@
       - **제3장**.
 - **권리와 이행 맥락:**
   - 권리와 검증: **제4장**의 [제XI-B조: 일상 표현](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) 및 [제XVIII조: 감사, 투명성 및 독립 검증](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification). 지정 심사를 옮기지 않고 권리 최저선과 검증 규율을 제공한다.
-  - 이행 맥락: 실질적으로 관련되는 경우 채택된 **[하위핵심 4-A — 데이터 유형](subcore_04.010_data_types.md#subcore-4-a-data-types) 및 [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)(*정보 유형과 취급*)**와 **제24장**의 기관 이행.
+  - 이행 맥락: 실질적으로 관련되는 경우 채택된 **[하위핵심 4-A — 데이터 유형](subcore_04.010_data_types.md#subcore-4-a-data-types) 및 [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)(*정보 유형과 취급*)**와 **제23장**의 기관 이행.
 
 </details>
 
@@ -97,7 +97,7 @@
 - **제4장**에 따른 권리 최저선 이행;
 - **제XVIII조**(*감사, 투명성 및 독립 검증*)의 검증과 감사 가능성 규율;
 - 지정된 경우 **[하위핵심 4-A — 데이터 유형](subcore_04.010_data_types.md#subcore-4-a-data-types) 및 [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)(*정보 유형과 취급*)**의 취급; 그리고
-- **제24장**에 따른 기관 통치.
+- **제23장**에 따른 기관 통치.
 
 이 항은 그러한 행위가 이 파일의 최종 ACMD에 관련될 수 있는 때를 정한다. 운영 규칙을 이 파일로 옮기지 않는다.
 

@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: b97616bc66b64c92b44eee274d093d84c30ce2ca91064c0a5b97794a8a2832f0 -->
+<!-- canonical-section-sha256: 5161d7d65b4478a229c1ca16bc540d2aea632d1807b33dfb32c54865319541f4 -->
 <!-- source-title: 3.6 If a System Charter or Institutional Charter Is Missing -->
 <!-- source-anchor: #36-if-a-system-charter-or-institutional-charter-is-missing -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -18,12 +18,12 @@ L급 이상(또는 새로 그 등급에 오른) 헌장 당사자가 시스템 �
 | C급, Tier C | 역일 4일 | 역일 30일 |
 | L급, Tier L | 역일 8일 | 역일 60일 |
 
-수치는 [Subcore 17-B §3](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)에서 가져오며, 차이가 있으면 그 규정이 우선한다. 등급에 이의를 제기하는 헌장 당사자는 시스템 분류 기록에 기재된 등급과 요청자 또는 포럼이 일응 입증한 등급 중 더 중대한 등급의 티어로 계산되며, 문제가 해결될 때까지 그 티어가 적용된다. 기록된 등급이 없거나 등급이 다투어지는 동안 P등급인 헌장 당사자는 티어 C로 계산된다.
+수치는 [Subcore 15-B §3](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)에서 가져오며, 차이가 있으면 그 규정이 우선한다. 등급에 이의를 제기하는 헌장 당사자는 시스템 분류 기록에 기재된 등급과 요청자 또는 포럼이 일응 입증한 등급 중 더 중대한 등급의 티어로 계산되며, 문제가 해결될 때까지 그 티어가 적용된다. 기록된 등급이 없거나 등급이 다투어지는 동안 P등급인 헌장 당사자는 티어 C로 계산된다.
 
 기간은 다음과 같이 적용한다.
 
-- **응답 기간:** 헌장 당사자는 요청일부터 계산하여 [Subcore 17-B §3](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)에 해당 티어별로 정한 접수 목표인 응답 기간 안에 응답한다. 시스템 헌장 또는 기관 헌장을 공표하거나 공표 예정일을 밝히거나, 이미 공표한 헌장을 안내하거나, [영역별 중요성](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)의 모든 기준 미만이라고 답하고 해당 항목이 요구하는 서면 입증 자료를 제출한다.
-- **해결 기간:** 요청일부터 [Subcore 17-B §3](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)의 해당 Tier 최종 한계 안에, 함께 제출할 성립 심사 선언과 함께 헌장을 제출한다([§7 성립 심사: 직책 보유자의 standing과 진정성](#7-formation-check-office-holder-standing-and-authenticity)). 아직 독립 의석이 없는 헌장 당사자는 해당 절의 규정대로 증거를 붙인 선언으로 제출한다.
+- **응답 기간:** 헌장 당사자는 요청일부터 계산하여 [Subcore 15-B §3](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)에 해당 티어별로 정한 접수 목표인 응답 기간 안에 응답한다. 시스템 헌장 또는 기관 헌장을 공표하거나 공표 예정일을 밝히거나, 이미 공표한 헌장을 안내하거나, [영역별 중요성](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)의 모든 기준 미만이라고 답하고 해당 항목이 요구하는 서면 입증 자료를 제출한다.
+- **해결 기간:** 요청일부터 [Subcore 15-B §3](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)의 해당 Tier 최종 한계 안에, 함께 제출할 성립 심사 선언과 함께 헌장을 제출한다([§7 성립 심사: 직책 보유자의 standing과 진정성](#7-formation-check-office-holder-standing-and-authenticity)). 아직 독립 의석이 없는 헌장 당사자는 해당 절의 규정대로 증거를 붙인 선언으로 제출한다.
 - **경계 아래라고 하는 운영 주체:** 요청은 해당 항목의 *이의 제기 경로*에 따른 분류 이의도 된다.
   - **기간의 진행:** 이의가 계류 중에도 해결 기간은 계속 진행한다.
   - **이의에 따른 연장:** 관할 포럼이 이의가 심리할 가치가 있다고 판단하면 기한을 연장하고, 이의 결정 시 새 해결 기간을 시작한다. 포럼은 해당 Tier의 최종 한계 안에 이의를 결정한다.

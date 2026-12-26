@@ -1,6 +1,6 @@
 <!-- locale: fr -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 7f7c20e3d0ef7347849c5a797811d961187430a08048ea6ee704963ee5717fcd -->
+<!-- canonical-section-sha256: d168860d4e8d4a537b5b61ee8adf25f4e628a2ed47763e4dd818d7cba28af713 -->
 <!-- source-title: Article IX-B: Experiential and Derived Data Rights -->
 <!-- source-anchor: #article-ix-b-experiential-and-derived-data-rights -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -58,4 +58,4 @@ Toute utilisation, conservation, transformation et divulgation de ces données r
 - aux exigences de classification des données de **[Types de données](subcore_04.010_data_types.md#subcore-4-a-data-types) / [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Types et traitement de l’information*)** ;
 - à la proportionnalité (**Chapitre Deux**, *Processus de résolution des conflits constitutionnels* ; et mise en œuvre de gouvernance adoptée) ;
 - aux devoirs de véracité de publication, d’attribution et de préservation du contexte prévus par l’**Article IX-C** (*Publication véridique et limites applicables aux publications à fort impact*) lorsque les données entrent dans l’info-sphère ;
-- les contraintes d’auditabilité et de responsabilité prévues par les textes d’application adoptés et les règles d’incorporation de [Chapitre Vingt-quatre](core_24.000_incorporation.md). 
+- les contraintes d’auditabilité et de responsabilité prévues par les textes d’application adoptés et les règles d’incorporation de [Chapitre Vingt-Trois](core_22.000_incorporation.md). 

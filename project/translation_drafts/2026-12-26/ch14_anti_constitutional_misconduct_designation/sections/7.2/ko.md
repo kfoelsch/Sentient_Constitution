@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 692a8420d3842f78fea64495a798fa1e2239617d2b0d72c72707ef1fd7f8fa4f -->
+<!-- canonical-section-sha256: 2ca80fee3615b807756d4a2bc43c81a3ec9246c1cfcc7504ac43b463a9e9e3e5 -->
 <!-- source-title: 7.2 Prevention — Anti-Constitutional Locks -->
 <!-- source-anchor: #72-prevention--anti-constitutional-locks -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -26,7 +26,7 @@
 
 **제6절** 지정이 확정되고 **제7절** 보호가 충족된 뒤:
 
-- **필수 특별 제한:** 하위핵심 10-F는 [제12장 §4.5 특별 제한](core_12.000_violation_consequences.md#45-special-locks)에 따라 **반헌법적 신뢰 제한**을 부과해야 한다. 이 장은 신뢰 제한 경로 목록, 시정 조건 또는 회복 규칙을 반복하지 않는다. 이는 해당 절부터 제16장부터 제19장까지에 남는다.
+- **필수 특별 제한:** 하위핵심 10-F는 [제12장 §4.5 특별 제한](core_12.000_violation_consequences.md#45-special-locks)에 따라 **반헌법적 신뢰 제한**을 부과해야 한다. 이 장은 신뢰 제한 경로 목록, 시정 조건 또는 회복 규칙을 반복하지 않는다. 이는 해당 절부터 제15장부터 제18장까지에 남는다.
 - **영구성:** 신뢰 제한은 영구적이지 않고 그에 따른 회복은 예외적이다. 광범위한 반헌법 행위는 [제13장 §4 회복과 재평가](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment)의 영구 제한 두 근거 중 하나다. 최종 ACMD가 이에 근거하고 해산 명령이 인가 당사자를 종료하면 명령은 광범위 행위 근거를 기록하고 [제12장 §4.5 특별 제한](core_12.000_violation_consequences.md#45-special-locks)의 해산 재형성 제한은 영구적이다. 이 장은 다른 영구 제한을 추가하거나 규칙을 반복하지 않는다.
 - **표현:** 감각 있는 존재 자신의 표현이 위법행위의 수단이었다면 [제12장 §4.4.8 표현 제한](core_12.000_violation_consequences.md#448-expression-locks)에 따른 표현 제한도 부과할 수 있다. [§5.5 이견과 평화적 시위 예외](#55-dissent-and-peaceful-protest-carve-out)이 보호하는 것에는 미치지 않는다.
 - **구금:** [제12장 §4.4.5 강제 또는 자유 제한 보호](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards)은 **제XXIX-B조**(*제한 최저선*) 요건과 제한 부과 항목을 포함해 구금을 규율한다. 검증된 반헌법적 위법행위에는 추가 헌법 피해를 막기 위해 구금이 필요한 경우 감각 있는 존재를 구금해야 한다는 요건이 더해진다. 일반 인구 내에서 반란처럼 작동하는 행위도 포함된다.

@@ -1,5 +1,5 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: ea0ca0b79dfa47394eda875aa282c7e9e457e98ac85f36c69b6e38b8ea17ac8c -->
+<!-- source-file-sha256: b490b6dd860c73c0e127655e13b1c8c8f4dbb6d538b1011ab719b62659459dac -->
 <!-- canonical-section-sha256: 1c9032171764bae44a618ed0e4364f395d1d4860fa835f97d4393ce428bc9cee -->
 <!-- source-title: 5.2 Violation Route Descriptor Catalog and Measurement Roles -->
 <!-- source-anchor: #52-violation-route-descriptor-catalog-and-measurement-roles -->

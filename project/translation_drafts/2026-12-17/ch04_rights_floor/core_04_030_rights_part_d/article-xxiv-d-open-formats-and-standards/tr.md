@@ -1,6 +1,6 @@
 <!-- locale: tr -->
 <!-- source-file-sha256: 30aaee79b095b24cbd057860d84040a195bccddc41fef8d7cb3a85d30ee36501 -->
-<!-- canonical-section-sha256: b7f81fa4093649afedb1449f73a318b649e120f09691ad4b4ba5bb2f9c4ab0a9 -->
+<!-- canonical-section-sha256: 1214656add031928ceb02b4a24561889a28a36feaf97d0ef1d5a22353ed3e632 -->
 <!-- source-title: Article XXIV-D: Open Formats and Standards -->
 <!-- source-anchor: #article-xxiv-d-open-formats-and-standards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -54,7 +54,7 @@ Bu Madde, sistemler için açık biçimlere ilişkin taban kuralları belirler:
 
   Kolaylık, işletme maliyetini azaltma veya mevcut kullanım tek başına kapalı biçimi haklı çıkarmaz. Temel etkisi çıkışı ya da geçişi engellemek olan kapalı biçim **XXIV-C Maddesini** (*Kilitlenmeyi Önleme Kuralı*) ihlal eder.
 - **Uyum geçişi:** Bu alt madde ilk kez uygulanmaya başladığında zaten faaliyette olan sistem, varsayılan olarak bir geçiş planını açıklamalı ve birlikte çalışabilirlik, dahili biçimler ve kamuya açık verilerle ilgili yükümlülükleri **bir yıl** içinde yerine getirmelidir.
-  - Benimseyenler, yayımlanmış gerekçeyle sistem sınıfları için farklı bir Uyum Geçişi dönemi belirleyebilir; bunun için [Yirmi Dördüncü Bölüm](core_24.000_incorporation.md) kapsamında dahil etme yolunu kullanırlar.
+  - Benimseyenler, yayımlanmış gerekçeyle sistem sınıfları için farklı bir Uyum Geçişi dönemi belirleyebilir; bunun için [Yirmi üçüncü Bölüm](core_22.000_incorporation.md) kapsamında dahil etme yolunu kullanırlar.
   - Olağanüstü koşullarda uzatma, yalnızca geçerli gerekçe yükümlülüklerine uygun belgelenmiş, denetlenebilir ve süreyle sınırlı bir gerekçeyle verilebilir.
   - Çıkış yükümlülüğü Uyum Geçişine tabi değildir.
 - **Kapsam ve sınırlar:**

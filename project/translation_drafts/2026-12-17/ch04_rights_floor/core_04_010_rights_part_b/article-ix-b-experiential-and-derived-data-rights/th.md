@@ -1,6 +1,6 @@
 <!-- locale: th -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 7f7c20e3d0ef7347849c5a797811d961187430a08048ea6ee704963ee5717fcd -->
+<!-- canonical-section-sha256: d168860d4e8d4a537b5b61ee8adf25f4e628a2ed47763e4dd818d7cba28af713 -->
 <!-- source-title: Article IX-B: Experiential and Derived Data Rights -->
 <!-- source-anchor: #article-ix-b-experiential-and-derived-data-rights -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -60,4 +60,4 @@
 - ข้อกำหนดการจัดประเภทข้อมูลใน **[ประเภทข้อมูล](subcore_04.010_data_types.md#subcore-4-a-data-types) / [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*ประเภทและการจัดการสารสนเทศ*)**;
 - หลักความได้สัดส่วน (**บทที่สอง**, *กระบวนการแก้ไขความขัดแย้งทางรัฐธรรมนูญ* และการดำเนินการด้านธรรมาภิบาลที่นำมาใช้);
 - หน้าที่ด้านความถูกต้องของการเผยแพร่ การระบุแหล่งที่มา และการรักษาบริบทตาม **บทความ IX-C** (*การเผยแพร่ข้อเท็จจริงและข้อจำกัดการเผยแพร่ที่มีผลกระทบสูง*) เมื่อข้อมูลเข้าสู่โลกข้อมูลข่าวสาร;
-- ข้อจำกัดด้านความสามารถในการตรวจสอบและความรับผิดชอบในข้อความการดำเนินการที่นำมาใช้ และกฎการผนวกตาม [บทที่ยี่สิบสี่](core_24.000_incorporation.md) 
+- ข้อจำกัดด้านความสามารถในการตรวจสอบและความรับผิดชอบในข้อความการดำเนินการที่นำมาใช้ และกฎการผนวกตาม [บทที่ยี่สิบสาม](core_22.000_incorporation.md) 

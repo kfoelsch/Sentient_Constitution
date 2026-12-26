@@ -1,10 +1,10 @@
 <!-- locale: hi -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 923916542c0e25033a3c8617e32f64d73de251607d074c776024514727767eee -->
+<!-- canonical-section-sha256: 2d1700a2a13041d05d3f3aef2da090c07d7228ba290d3e9e215ceb0524eeaf93 -->
 <!-- source-title: 4.3 Second Limit: A Short Hold on Specific Verified Facts -->
 <!-- source-anchor: #43-second-limit-a-short-hold-on-specific-verified-facts -->
 <!-- translation-status: AI-assisted, unreviewed -->
 
 #### 4.3 दूसरी सीमा: विशिष्ट सत्यापित तथ्यों पर अल्पकालिक रोक
 
-यह सीमा तब लागू होती है जब सक्षम मंच विशिष्ट सत्यापित तथ्यों के आधार पर किसी विशेष [अंतरिम रोक](definitions/accountability_and_redress.md#defa-s113-interim-hold) का आदेश देता है, जो दिखाते हैं कि धारक का चार्टर्ड पक्ष के घोषित उद्देश्य से असंरेखित होना अधिक संभावित है। केवल वही मंच आदेश दे सकता है (../../[अध्याय पंद्रह §4 नामित संज्ञ प्राणी के मार्ग पर अंतरिम रोक](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway))। चार्टर्ड पक्ष अपने आप किसी को पद से रोक नहीं सकता, क्योंकि तब वह अपने ही सदस्य का न्यायाधीश होगा। पूरा आधार [अध्याय पंद्रह §4 नामित संज्ञ प्राणी के मार्ग पर अंतरिम रोक](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) में दिया गया है; यह संक्षिप्त रूप उसका स्थान नहीं लेता। रोक के दौरान संज्ञ प्राणी उस अधिकार को किसी नई संस्था या उद्यम में स्थानांतरित नहीं कर सकता।
+यह सीमा तब लागू होती है जब सक्षम मंच विशिष्ट सत्यापित तथ्यों के आधार पर किसी विशेष [अंतरिम रोक](definitions/accountability_and_redress.md#defa-s113-interim-hold) का आदेश देता है, जो दिखाते हैं कि धारक का चार्टर्ड पक्ष के घोषित उद्देश्य से असंरेखित होना अधिक संभावित है। केवल वही मंच आदेश दे सकता है (../../[अध्याय पंद्रह §4 नामित संज्ञ प्राणी के मार्ग पर अंतरिम रोक](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway))। चार्टर्ड पक्ष अपने आप किसी को पद से रोक नहीं सकता, क्योंकि तब वह अपने ही सदस्य का न्यायाधीश होगा। पूरा आधार [अध्याय पंद्रह §4 नामित संज्ञ प्राणी के मार्ग पर अंतरिम रोक](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) में दिया गया है; यह संक्षिप्त रूप उसका स्थान नहीं लेता। रोक के दौरान संज्ञ प्राणी उस अधिकार को किसी नई संस्था या उद्यम में स्थानांतरित नहीं कर सकता।

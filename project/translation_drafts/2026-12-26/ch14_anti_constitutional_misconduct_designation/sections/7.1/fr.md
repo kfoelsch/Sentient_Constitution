@@ -1,6 +1,6 @@
 <!-- locale: fr -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: ea8ece1767e340f73e1c0ef118f255fb8cc84da05336960cc1ea026f4a78c029 -->
+<!-- canonical-section-sha256: d2d112f1113a779d20c101ccbc272e575128ea79484f08f313d16e4df71adedc -->
 <!-- source-title: 7.1 Remedy and Correction (Anti-Constitutional) -->
 <!-- source-anchor: #71-remedy-and-correction-anti-constitutional -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@
   - [§7.2](#72-prevention--anti-constitutional-locks) (*Prévention — verrouillages anticonstitutionnels*);
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*Expression publique volontaire de responsabilité (anticonstitutionnel)*);
   - [Sous-noyau 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) intégration des effets et verrouillages de situation;
-  - [Chapitre Seize](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000)orientation et certification du forum.
+  - [Chapitre Quinze](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000)orientation et certification du forum.
 - Lire avec :
   - [Chapitre Douze §3.1](core_12.000_violation_consequences.md#31-remedy-and-correction) (12.000 §3.1)(*Réparation et correction*);
   - [Article XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*Objectif et portée de la justice*);
@@ -41,7 +41,7 @@ Après qualification définitive selon la **section 6**, les garanties de la **s
 
 - **Incident unifié entier :** Le dossier de réparation couvre tout l’**incident unifié** ([§5.1 Incident unifié](#51-unified-incident)), y compris les atteintes aux voies constitutionnelles de contestation, de participation et de réparation.
 - **Gouvernance, dossiers et décisions viciés :** Pour chaque acte, système, dossier ou décision de gouvernance vicié par la conduite de l’ACMD, la décision doit indiquer s’il est corrigé, refait, annulé ou maintenu sous supervision, et pourquoi.
-  - Le maintien d’une modification constitutionnelle relève de [Chapitre Vingt et Un](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) et de [Chapitre Vingt-Deux](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity).
+  - Le maintien d’une modification constitutionnelle relève de [Chapitre Vingt](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) et de [Chapitre Vingt et un](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity).
   - Une telle correction structurelle est aussi une condition de restauration du **Verrouillage de confiance anticonstitutionnel** ([Chapitre Douze §4.5.5 Verrouillage de confiance anticonstitutionnelle](core_12.000_violation_consequences.md#455-anti-constitutional-trust-lock)).
 - **Devoir d’intégration des conséquences :** Réunissez toute conséquence applicable — emprisonnement, effets de situation, sanctions, dissolution institutionnelle, annulation d’une modification constitutionnelle illicite, corrections structurelles et réparation due aux personnes touchées — dans un dossier examinable. Ne les dispersez pas dans des Registres de situation séparés impossibles à vérifier ensemble.
-- **Limite :** Cette section ne transfère pas au chapitre quatorze les opérations des forums, la dissolution institutionnelle, la conception des organes de réparation ni les modèles de mise en œuvre. Ils restent dans [Chapitre Seize](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) et les textes incorporés sur les forums, systèmes, institutions et structures conjointes, sous réserve du Plancher des droits du chapitre quatre.
+- **Limite :** Cette section ne transfère pas au chapitre quatorze les opérations des forums, la dissolution institutionnelle, la conception des organes de réparation ni les modèles de mise en œuvre. Ils restent dans [Chapitre Quinze](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) et les textes incorporés sur les forums, systèmes, institutions et structures conjointes, sous réserve du Plancher des droits du chapitre quatre.

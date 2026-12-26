@@ -1,6 +1,6 @@
 <!-- locale: th -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: f137d49408b79b7688e3483e8a4a6ea510d1f38833eccd71cc266a65d2303c89 -->
+<!-- canonical-section-sha256: a78db295297c040c126a2465e58e2616fbaa6988d852d7654b5adae0204d51aa -->
 <!-- source-title: Article XIV-B: Weighted Participation and Anti-Token Constraints -->
 <!-- source-anchor: #article-xiv-b-weighted-participation-and-anti-token-constraints -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,7 +34,7 @@
 
 - **ขอบเขต:** ใช้ควบคู่กับ **บทความ X-B** (*การมีส่วนร่วมในการปกครองและสิทธิในการลงคะแนน*) กฎการถ่วงน้ำหนักในบทความนี้:
   - **ใช้บังคับ** เมื่อ **[น้ำหนักของผู้มีส่วนได้เสีย](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight)** เป็นกฎหลัก — กล่าวคือ การตัดสินใจที่กระทบสิทธิอย่างมีสาระ *ภายใน* **โครงสร้าง กฎ การจัดสรรอำนาจ และกระบวนการ**ด้าน[ธรรมาภิบาล](definitions/governance_architecture.md#defa-s43-governance)ที่ได้รับอนุญาตแล้วสำหรับ **ระบบ สถาบัน หรือขอบเขตการตัดสินใจที่กำหนดไว้ซึ่งเกี่ยวข้อง**;
-  - **ไม่**ให้อำนาจใช้ **น้ำหนักคะแนนเสียง**ที่ได้สัดส่วนกับผลกระทบ การพึ่งพา หรือส่วนได้เสีย สำหรับ[การเลือกทางรัฐธรรมนูญขั้นพื้นฐาน](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) (**บทความ X-B** (*การมีส่วนร่วมในการปกครองและสิทธิในการลงคะแนน*); [**20 §6.1 สิทธิและคุณสมบัติ**](core_20.000_governance.md#61-entitlement-and-eligibility))
+  - **ไม่**ให้อำนาจใช้ **น้ำหนักคะแนนเสียง**ที่ได้สัดส่วนกับผลกระทบ การพึ่งพา หรือส่วนได้เสีย สำหรับ[การเลือกทางรัฐธรรมนูญขั้นพื้นฐาน](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) (**บทความ X-B** (*การมีส่วนร่วมในการปกครองและสิทธิในการลงคะแนน*); [**20 §6.1 สิทธิและคุณสมบัติ**](core_18.000_governance.md#61-entitlement-and-eligibility))
 - **ข้อจำกัดการถ่วงน้ำหนักการมีส่วนร่วม:** การถ่วงน้ำหนักการมีส่วนร่วมอาจคำนึงถึง:
   - ผลกระทบ;
   - การพึ่งพา;

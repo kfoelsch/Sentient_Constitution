@@ -1,6 +1,6 @@
 <!-- locale: pt -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: ad761b73af6f7c802bc039719b4caa991e4315bfa6df62424648c92889908a7e -->
+<!-- canonical-section-sha256: 008023ac72a05d4109be5fed7bced785bf0dffff8f4e08aaa4a5ce022476e299 -->
 <!-- source-title: 5.3 The Six Criteria -->
 <!-- source-anchor: #53-the-six-criteria -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -17,10 +17,10 @@ Avalie juntos todos os critérios que os fatos realmente sustentam no mesmo **re
 - Os **critérios 5** e **6** cobrem a tomada forçada de autoridade constitucional e tornar inutilizáveis na prática o processo constitucional ou os recursos:
   - 5. **Insurreição ou subversão forçada material:**
        - Ação organizada ou material **ilícita** que emprega **força**, **coerção** ou **usurpação** para **derrubar**, **suspender** ou **substituir** a autoridade constitucional operante desta Constituição.
-       - Isso exclui conduta justificada sob o **Capítulo Dois** e o **Capítulo Dezessete §6** (*Medidas de emergência e ônus de continuação*) ou autoridade emergencial equivalente limitada pela **Necessidade**.
+       - Isso exclui conduta justificada sob o **Capítulo Dois** e o **Capítulo Dezesseis §6** (*Medidas de emergência e ônus de continuação*) ou autoridade emergencial equivalente limitada pela **Necessidade**.
   - 6. **Anulação operante:**
        - Conduta que torna o **processo** constitucional ou os **recursos** inutilizáveis na prática.
-       - Isso exclui conduta justificada sob o **Capítulo Dois** e o **Capítulo Dezessete §6** (*Medidas de emergência e ônus de continuação*) ou autoridade emergencial equivalente limitada pela **Necessidade**.
+       - Isso exclui conduta justificada sob o **Capítulo Dois** e o **Capítulo Dezesseis §6** (*Medidas de emergência e ônus de continuação*) ou autoridade emergencial equivalente limitada pela **Necessidade**.
 
 Não contem a mesma conduta como **critério 5** (*Insurreição ou subversão forçada material*) e **critério 6** (*Anulação operante*) sem prova independente para cada um. O Registro de Legitimidade deve mostrar, por exemplo, atos de força separados e meios distintos de inutilizar processos ou recursos.
 

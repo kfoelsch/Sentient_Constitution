@@ -1,6 +1,6 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 152e7f0021e04049645c0e52a8daf48992018b1261d1d2ca05f49e030de6218f -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
+<!-- canonical-section-sha256: d1118281e4eef67e51b50e55413d086aecf78aa169c1452b691b1eab53f92d33 -->
 <!-- source-title: Article XXXI: Constitutional Interpretation, Review, and Anti-Capture Safeguards -->
 <!-- source-anchor: #article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
-- **Forum supervision:** [บทที่สิบหก](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) — Constitutional Forum-family routing and supervision implement this Article without substituting forum process for the interpretive floors stated here.
+- **Forum supervision:** [บทที่สิบห้า](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) — Constitutional Forum-family routing and supervision implement this Article without substituting forum process for the interpretive floors stated here.
 - **General anti-capture floor:** [**Article XV-A** (*Non-Capture Structure*)](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure), [**Article XV-B** (*Procedural Integrity and External Review*)](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review), and [**Article XV-C** (*Removal for Cause and Revalidation*)](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) — the independence and anti-capture safeguards for all governance bodies.
 - **Challenge and justice:** Read with **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and [**Article XXIX** (*ความยุติธรรมหลังการละเมิดที่ตรวจยืนยันแล้ว*)](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation).
 - **Non-entrenchment:** [Article XXXII-A (การห้ามฝังรากอำนาจและการตรวจสอบแก้ไขได้)](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) — periodic revalidation under **Article XXXI-D** (*การถอดถอนด้วยเหตุอันควรและการห้ามฝังรากอำนาจ*) read with non-entrenchment discipline.
@@ -52,7 +52,7 @@
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
 - [Conflict Integrity, Anti-Capture, and Anti-Corruption](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)
-- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal)
+- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal)
 
 </details>
 
@@ -60,7 +60,7 @@
 
 *กล่าวโดยสรุป: **มาตรา XXXI** (*การตีความรัฐธรรมนูญ การทบทวน และมาตรการป้องกันการครอบงำ*) กำหนดว่าใครมีอำนาจบอกความหมายของรัฐธรรมนูญ เมื่อเกิดคำถามตามรัฐธรรมนูญ คำตอบต้องมาจากเวทีตามรัฐธรรมนูญที่กำหนดไว้ — ไม่ใช่จากผู้ที่เสียงดังที่สุด มีอำนาจมากที่สุด หรือเป็นประโยชน์ต่อสถาบันที่สุด คำวินิจฉัยต้องบันทึกเป็นลายลักษณ์อักษรพร้อมเหตุผลที่แท้จริง เปิดให้โต้แย้งโดยอิสระ และได้รับการป้องกันไม่ให้กลุ่มใดกลุ่มหนึ่งเข้าครอบงำ เวทีเหล่านี้จะขยายอำนาจของตนเอง ปิดกั้นการทบทวน หรือใช้ “การปรับโครงสร้าง” เพื่อลงโทษผู้เห็นต่างไม่ได้*
 
-การตีความ **ตามรัฐธรรมนูญ** ขั้นสุดท้ายต้องคงไว้ซึ่งอำนาจ ขอบเขต ความสามารถในการตรวจสอบ และการโต้แย้งได้ อำนาจตีความจะมอบหมายให้เวที **ตามรัฐธรรมนูญ** ได้เฉพาะภายในขอบเขตของมาตรานี้ [บทที่สิบหก](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) และกลุ่ม ลำดับชั้นอำนาจและลำดับภายใน เวทีเหล่านี้ต้องยึดโยงกับเหตุผล **ตามรัฐธรรมนูญ** ที่ระบุไว้อย่างชัดเจน — ไม่ใช่ความจำเป็นที่อ้างเอง ความสะดวกของสถาบัน หรือข้ออ้างว่ามีความเชี่ยวชาญเฉพาะแต่ผู้เดียว และห้ามใช้เป็นฐานในการรวมศูนย์อำนาจที่ตรวจสอบไม่ได้โดยเด็ดขาด
+การตีความ **ตามรัฐธรรมนูญ** ขั้นสุดท้ายต้องคงไว้ซึ่งอำนาจ ขอบเขต ความสามารถในการตรวจสอบ และการโต้แย้งได้ อำนาจตีความจะมอบหมายให้เวที **ตามรัฐธรรมนูญ** ได้เฉพาะภายในขอบเขตของมาตรานี้ [บทที่สิบห้า](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) และกลุ่ม ลำดับชั้นอำนาจและลำดับภายใน เวทีเหล่านี้ต้องยึดโยงกับเหตุผล **ตามรัฐธรรมนูญ** ที่ระบุไว้อย่างชัดเจน — ไม่ใช่ความจำเป็นที่อ้างเอง ความสะดวกของสถาบัน หรือข้ออ้างว่ามีความเชี่ยวชาญเฉพาะแต่ผู้เดียว และห้ามใช้เป็นฐานในการรวมศูนย์อำนาจที่ตรวจสอบไม่ได้โดยเด็ดขาด
 
 มาตรานี้กำหนด **เกณฑ์ขั้นต่ำตามรัฐธรรมนูญ** สำหรับอำนาจตีความ การทบทวน และมาตรการป้องกันการครอบงำ ภายใต้ [เป้าหมายตามรัฐธรรมนูญสองประการ](core_00.000_preamble.md#two-constitutional-aims):
 

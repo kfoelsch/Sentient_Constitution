@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 4feb348564eb886f31a2f1fefa914f04dbb82e06456f8e4e292eb55aa457e3cd -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 0d4773394bb53405cd28cc574b91b20755f482e5d66a64a42356411147085d2e -->
 <!-- source-title: 4.1 Rights-Floor Waivers and Unconstitutional Contract Terms -->
 <!-- source-anchor: #41-rights-floor-waivers-and-unconstitutional-contract-terms -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -17,7 +17,7 @@
   - [Capítulo Doce §4.4.3](core_12.000_violation_consequences.md#443-duty-to-resist) (12.000 §4.4.3) (*Deber de resistir instrucciones ilícitas o inconstitucionales*) para la remisión de instrucciones inconstitucionales identificada en [§4.1.2](#412-unconstitutional-contract-term-conduct).
 - Posterior: [§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd) (*Autoridad exclusiva para emitir una ACMD final*); [Artículo XXIX-A: Objetivo y alcance de la justicia](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) para vías de revisión que los mecanismos de renuncia no deben impedir.
 - Remisión temática (lectura conjunta obligatoria): [Capítulo Doce §4.5 Bloqueos especiales](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Remisión de bloqueos de vías restringidas de la Pregunta 3 para la misma familia de hechos, solo bloqueos generales*).
-- Leer con: [Capítulo Veintidós](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) (22.000), reglas de validez procesal de documentos de adopción, en contraste con términos ordinarios de asociación.
+- Leer con: [Capítulo Veintiuno](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000), reglas de validez procesal de documentos de adopción, en contraste con términos ordinarios de asociación.
 
 </details>
 

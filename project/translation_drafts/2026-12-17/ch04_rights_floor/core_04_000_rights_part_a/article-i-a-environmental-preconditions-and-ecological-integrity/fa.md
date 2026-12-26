@@ -1,6 +1,6 @@
 <!-- locale: fa -->
 <!-- source-file-sha256: 65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc -->
-<!-- canonical-section-sha256: 86cea456977b81d439c3d8b328e3e5fc3d1fb8c036b2fafd1c45370a93261155 -->
+<!-- canonical-section-sha256: eb6990d4f4e08a0528b30e75aafb519c65edc60fe06ccd71c192e851966e1b70 -->
 <!-- source-title: Article I-A: Environmental Preconditions and Ecological Integrity -->
 <!-- source-anchor: #article-i-a-environmental-preconditions-and-ecological-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -42,7 +42,7 @@
 - **پیش‌شرط‌ها، یکپارچگی، و پایداری:** **پیش‌شرط‌های محیطی**، **یکپارچگی بوم‌شناختی**، و **پایداری** در فصل سوم زیر این اصل عملیاتی‌اند.
   - نظام‌های طبیعی پشتیبان حیات منافع پیوستگی و یکپارچگی از آنِ خود دارند. آن منافع تفسیر را در کنار منافع حس‌مندان شکل می‌دهند (هوا، آب، خاک، اقلیم، تنوع زیستی).
   - آسیب مادی که این اصل را نقض کند — داوری‌شده زیر **پیش‌شرط‌های محیطی**، **یکپارچگی بوم‌شناختی**، و **پایداری** — غیرمنطبق است.
-  - آسیبی که الزام‌های محیطی نام‌گذاری‌شده در [سند پذیرش](core_22.000_amendment_ratification.md#122-adoption-document) پذیرنده یا در متن پیاده‌سازی ادغام‌شده درون گسترهٔ پذیرش را نقض کند نیز غیرمنطبق است.
+  - آسیبی که الزام‌های محیطی نام‌گذاری‌شده در [سند پذیرش](core_20.000_amendment_ratification.md#122-adoption-document) پذیرنده یا در متن پیاده‌سازی ادغام‌شده درون گسترهٔ پذیرش را نقض کند نیز غیرمنطبق است.
 
 **موجودات زنده:**
 

@@ -4,7 +4,7 @@
 
 **Связи**
 - Основа прав: [**Статья XI-D**](../core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Право на молчание*) и [**Статья XVIII-D**](../core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Обязанности сообщать факты*).
-- Последующее применение: [Подкорпус 12-A §3.4 Блокировка процессуальной легитимации по лжесвидетельству](../subcore_12.010_special_locks.md#34-perjury-standing-lock); [CF-16.420](../corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*Пути обжалования, вторичного пересмотра и исчерпания средств защиты*).
+- Последующее применение: [Подкорпус 12-A §3.4 Блокировка процессуальной легитимации по лжесвидетельству](../subcore_12.010_special_locks.md#34-perjury-standing-lock); [CF-15.420](../corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways) (*Пути обжалования, вторичного пересмотра и исчерпания средств защиты*).
 - Читать совместно с [Надлежащей правовой процедурой](accountability_and_redress.md#defa-s17-due-process), [Выражением](agency_consent_expression.md#defp42-expression) и [Коммерческим соблюдением](collective_choice_and_association.md#defp-s24-commercial-compliance).
 
 *Проще говоря: это показания или ответы, которые разумное существо обязано дать, а не выбирает давать. Они касаются фактов, а не убеждений, поэтому не являются принудительным выражением мнения. Их можно требовать только в случаях, разрешенных Обязанностями сообщать факты, и только с гарантиями Права на молчание.*

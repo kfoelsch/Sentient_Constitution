@@ -16,7 +16,7 @@
   - [§6](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
   - [§7.1](core_02.000_values_principles.md#71-limitation-discipline), and
   - [अध्याय दो §12.1.5 अधिकार-संघर्ष प्रक्रिया](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
-- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)(*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (16.000 §5.1)(*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -44,7 +44,7 @@
 
 हर संबंधित संस्था आवश्यकता से पहले स्वतंत्र प्रक्रिया से अनुमोदित प्रतिक्रिया प्रोटोकॉल प्रकाशित करेगी। इसमें जाँच खोलने के पर्याप्त तथ्य, अनुमत उपाय और प्रत्येक का अनुमोदक, समयसीमाएँ और जाँच बंद करने की शर्तें, संदिग्ध को सूचना और चुनौती का तरीका तथा दोषमुक्त सजीव की पहुँच, स्थिति और अभिलेख की बहाली का तरीका होगा। सीमाएँ सार्वजनिक होंगी। गोपनीयता विशिष्ट विधियों और चल रहे अभियानों को छिपा सकती है, बाध्यकारी नियमों को नहीं।
 
-- नियमों के बाहर तत्काल उपाय नहीं। प्रोटोकॉल से अस्वीकृत उपाय केवल आपात उपाय के रूप में इसके अनुसार लिया जा सकता है [अध्याय छह §8 और अध्याय सत्रह §5.1](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) यह न्यूनतम आवश्यक, जहाँ संभव हो उलटने योग्य, तत्काल दर्ज और स्वतंत्र रूप से समीक्षित होगा तथा स्वतंत्र अनुमोदन न मिलने पर स्वतः समाप्त होगा।
+- नियमों के बाहर तत्काल उपाय नहीं। प्रोटोकॉल से अस्वीकृत उपाय केवल आपात उपाय के रूप में इसके अनुसार लिया जा सकता है [अध्याय छह §8 और अध्याय सोलह §5.1](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) यह न्यूनतम आवश्यक, जहाँ संभव हो उलटने योग्य, तत्काल दर्ज और स्वतंत्र रूप से समीक्षित होगा तथा स्वतंत्र अनुमोदन न मिलने पर स्वतः समाप्त होगा।
 
 - आपातस्थिति नियम नहीं बदलती। प्रोटोकॉल में बदलाव को वही स्वतंत्र अनुमोदन चाहिए और बदलाव केवल भविष्य पर लागू होगा।
 

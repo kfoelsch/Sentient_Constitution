@@ -1,7 +1,7 @@
 <!--
 locale: te
 source_file_sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5
-source_section_sha256: 2894ce29f6ba1af8559ba2777a3d2e3e457285bc300ee21c3a7fac5dfef4f7ea
+source_section_sha256: 8e5c957801dfd655e8970ccb4c458544ebe6264de6dd3ebe3311b0a4dfca626b
 source_title: Article XXVIII-D: Procedural Reviewability of Gated-Pathway Restrictions
 source_anchor: #article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions
 status: AI-assisted draft; requires human review
@@ -11,7 +11,7 @@ status: AI-assisted draft; requires human review
 <summary><strong><span style="color: #2563eb;">ఆధారాలు</span></strong></summary>
 
 - పైస్థాయి: సూత్రాలు: [అధ్యాయం రెండు §7 స్వేచ్ఛ](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), మరియు [అధ్యాయం రెండు §12.1.5 అతి తక్కువ పరిమితి, కాలపరిమితి, సమీక్షయోగ్య పరిమితి సూత్రం](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
-- దిగువస్థాయి: [అధ్యాయం పదకొండు §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) (*సామర్థ్య అడ్డంకులు మరియు అనుమతులు*); [అధ్యాయం పదిహేడు §4](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (17.000 §4) (*మధ్యంతర రక్షణ*).
+- దిగువస్థాయి: [అధ్యాయం పదకొండు §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) (*సామర్థ్య అడ్డంకులు మరియు అనుమతులు*); [అధ్యాయం పదహారు §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection) (16.000 §4) (*మధ్యంతర రక్షణ*).
 - కలిపి చదవండి: [ఆర్టికల్ XXVIII-C](#article-xxviii-c-standing-forums-and-record-supervision) (*స్థాన నిర్ణయ వేదికలు మరియు రికార్డు పర్యవేక్షణ*); [ఆర్టికల్ XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*సహకారం, సామర్థ్య అడ్డంకులు, పరిమిత మార్గ అర్హత*); [ఆర్టికల్ XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*ఉల్లంఘనలు మరియు స్థాన తాళాలు*); **ఆర్టికల్ XXIX-B** (*ఆంక్షల కనిష్ఠ హద్దులు*).
 +</details>
 +
@@ -32,7 +32,7 @@ status: AI-assisted draft; requires human review
 +
 +- **నిర్ధారిత ఉల్లంఘన తర్వాత స్థాన తాళం:** ఉల్లంఘన నిర్ధారణ తర్వాత [స్థాన తాళం](definitions/standing.md#defa311-standing-lock) ([ఆర్టికల్ XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*ఉల్లంఘనలు మరియు స్థాన తాళాలు*));
 +- **క్రమశిక్షణేతర సామర్థ్య మార్పు:** మళ్లీ పరీక్షలో విఫలమైన తర్వాత లేదా పాత్రకు సంబంధించిన సామర్థ్యంలో నిర్ధారిత మార్పు తర్వాత సామర్థ్య అనుమతిని పరిమితం చేయడం లేదా ఉపసంహరించడం, ఇందులో తప్పు ప్రవర్తన ఉండదు ([ఆర్టికల్ XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*సహకారం, సామర్థ్య అడ్డంకులు, పరిమిత మార్గ అర్హత*); [అధ్యాయం పదకొండు §3.2 సామర్థ్య అడ్డంకులు మరియు అనుమతులు](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances));
-+- **తాత్కాలిక మధ్యంతర రక్షణ:** ఏదీ నిర్ధారించకముందు, కేసు ఇంకా తెరిచి ఉన్నప్పుడు తాత్కాలిక రక్షణ పరిమితులు ([అధ్యాయం పదిహేడు §4 మధ్యంతర రక్షణ](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection)); పేరుపెట్టిన చైతన్య జీవి పరిమిత మార్గాన్ని ఉపయోగించే విషయంలో ఇది [మధ్యంతర నిలుపుదల](definitions/accountability_and_redress.md#defa-s113-interim-hold), [అధ్యాయం పదిహేడు §4 పేరుపెట్టిన చైతన్య జీవి మార్గంపై మధ్యంతర నిలుపుదల](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) కింద ఉంటుంది.
++- **తాత్కాలిక మధ్యంతర రక్షణ:** ఏదీ నిర్ధారించకముందు, కేసు ఇంకా తెరిచి ఉన్నప్పుడు తాత్కాలిక రక్షణ పరిమితులు ([అధ్యాయం పదహారు §4 మధ్యంతర రక్షణ](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection)); పేరుపెట్టిన చైతన్య జీవి పరిమిత మార్గాన్ని ఉపయోగించే విషయంలో ఇది [మధ్యంతర నిలుపుదల](definitions/accountability_and_redress.md#defa-s113-interim-hold), [అధ్యాయం పదహారు §4 పేరుపెట్టిన చైతన్య జీవి మార్గంపై మధ్యంతర నిలుపుదల](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) కింద ఉంటుంది.
 +
 +ప్రతి సందర్భంలో, వ్యవస్థ [**అతి తక్కువ పరిమితి, కాలపరిమితి, సమీక్షయోగ్య పరిమితి సూత్రం**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)ను అమలు చేసి, తప్పనిసరిగా:
 +

@@ -5,9 +5,9 @@
 <details>
 <summary><strong>Jejak</strong></summary>
 
-- Pemilik kanonis: [Bab Dua Puluh §8 Keberlanjutan Fungsi Publik dan Serah Terima](../core_20.000_governance.md#8-continuity-of-public-functions-and-handover) (*siklus pendanaan lembaga publik*).
+- Pemilik kanonis: [Bab Sembilan belas §8 Keberlanjutan Fungsi Publik dan Serah Terima](../core_18.000_governance.md#8-continuity-of-public-functions-and-handover) (*siklus pendanaan lembaga publik*).
 - Komponen klaster: tidak ada.
-- Baca bersama [Bab Tujuh §3 Hal yang Membuat Suatu Badan Independen](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Uang*) dan [Subcore 20-G](../subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover).
+- Baca bersama [Bab Tujuh §3 Hal yang Membuat Suatu Badan Independen](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Uang*) dan [Subcore 18-G](../subcore_19.070_public_function_handover.md#subcore-19-g-public-function-handover).
 
 </details>
 
@@ -19,7 +19,7 @@
   - **Bukan pembelaan:** Periode akuntansi yang ditetapkan sesuka hati tidak menentukan siklus pendanaan pihak pengadopsi.
   - **Di luar cakupan:** tanggal mulai tahun fiskal, yang ditetapkan oleh teks pelaksanaan yang diadopsi; serta jumlah batas minimum pendanaan atau cadangan, yang ditetapkan oleh [Bab Tujuh §3 Hal yang Membuat Suatu Badan Independen](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) dan teks yang diadopsi.
   - **Ketergantungan:** tidak ada.
-  - Aturan ini dinyatakan dalam [Bab Dua Puluh §8 Keberlanjutan Fungsi Publik dan Serah Terima](../core_20.000_governance.md#8-continuity-of-public-functions-and-handover). Entri ini hanya menyatakan makna Bab Tiga.
+  - Aturan ini dinyatakan dalam [Bab Sembilan belas §8 Keberlanjutan Fungsi Publik dan Serah Terima](../core_18.000_governance.md#8-continuity-of-public-functions-and-handover). Entri ini hanya menyatakan makna Bab Tiga.
 
 <a id="funding-cycle-a"></a>
 - **Pengukuran dan penilaian**

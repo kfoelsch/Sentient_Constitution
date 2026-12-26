@@ -1,5 +1,5 @@
 <!-- locale: mr -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
 <!-- canonical-section-sha256: 61877d9054998e9a0cd1217edb8361ced3630b0d57e65873521c6c0724c1662f -->
 <!-- source-title: 7.5 Two Kinds of Standing Record by Subject -->
 <!-- source-anchor: #75-two-kinds-of-standing-record-by-subject -->

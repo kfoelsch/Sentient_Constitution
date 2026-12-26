@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
-<!-- canonical-section-sha256: 0f71b9dae9481d91684e584f85bc85407172a8bcd34687192e68436783a78c3c -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
+<!-- canonical-section-sha256: 3ba9593b01fb1007dc6478a5516312b7bc9b8406d62311b9819cfac4e7973b57 -->
 <!-- source-title: 4. Forum Roles and Sequence -->
 <!-- source-anchor: #4-forum-roles-and-sequence -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,12 +25,12 @@
 **각 부분의 결정자**
 
 - **주도:** **무결성** 심의기구가 각 인증 절차를 주도한다.
-  - **예외:** 제16장은 주요 이해관계에 대해 다른 적법한 주도 기구를 지정할 수 있다.
+  - **예외:** 제15장은 주요 이해관계에 대해 다른 적법한 주도 기구를 지정할 수 있다.
   - **기록 좌석:** 주도 심의기구는 기록 좌석 담당자를 지휘하며 같은 행위에서 그 좌석을 맡지 않는다.
 - **기관 심의기구가 핵심 구성요소를 담당**
   - **필수 당사자:** 기관은 자체 인증의 필수 당사자다.
   - **구성요소란:** 인증의 한 부분으로, **구성요소 권한**을 가진 심의기구가 해당 부분의 증거와 권한을 지배 기준에 비추어 검토하고 권한 내에서 자체 지적 사항을 낸다. 해당 부분이 **구성요소 평가**다([Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles)).
-  - **기관 심의기구 담당:** 기관 심의기구는 기관의 임무, 감독 범위, 기관 등급, 기관 의무 준수([Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), 항목 8), 기관 자체 행위의 권리 최저선 구성요소에 대한 권한을 갖는다([Chapter Seventeen §3.3 Institutional Forums](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums), [Subcore 8-D §3.1.6 Institutional Forums](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#316-institutional-forums)).
+  - **기관 심의기구 담당:** 기관 심의기구는 기관의 임무, 감독 범위, 기관 등급, 기관 의무 준수([Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), 항목 8), 기관 자체 행위의 권리 최저선 구성요소에 대한 권한을 갖는다([Chapter Sixteen §3.3 Institutional Forums](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums), [Subcore 8-D §3.1.6 Institutional Forums](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#316-institutional-forums)).
 - **기타 구성요소**
   - **증거와 환경**
     - **기술 심의기구:** 증거 기준과 유인 또는 종합 지적 사항에 필요한 측정을 제공한다.

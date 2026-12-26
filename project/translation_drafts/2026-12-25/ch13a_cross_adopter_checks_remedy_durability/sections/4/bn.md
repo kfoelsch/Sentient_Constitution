@@ -1,6 +1,6 @@
 <!-- locale: bn -->
 <!-- source-file-sha256: 3040c5f0ddd783ee134dfdb4412189759d9653276fd314579ca0ce9de5eb8b03 -->
-<!-- canonical-section-sha256: 109c90f77e2380ae16344a654068f69b3eac3eea682bb89ba3c6c489dbbef5fd -->
+<!-- canonical-section-sha256: 57bdb30dbe3d1d5fa1330cb41795e63e51c8bfabf3a2e6741ba1b238bddc8042 -->
 <!-- source-title: 4. Remedy-System Durability and Parity -->
 <!-- source-anchor: #4-remedy-system-durability-and-parity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -16,7 +16,7 @@
 
 </details>
 
-<strong><span style="color: #2563eb;">বাস্তবায়ন:</span></strong> [প্রতিকার ব্যবস্থা ও প্রাতিষ্ঠানিক প্রতিকারের সক্ষমতা](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity)।
+<strong><span style="color: #2563eb;">বাস্তবায়ন:</span></strong> [প্রতিকার ব্যবস্থা ও প্রাতিষ্ঠানিক প্রতিকারের সক্ষমতা](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity)।
 
 *সহজ কথায়, প্রতিকার সংস্থার প্রকৃত কর্মী, অর্থ ও স্বাধীনতা দরকার এবং প্রতিকারে লক ও প্রয়োগের অন্তত সমান অর্থায়ন করতে হবে।*
 
@@ -48,11 +48,11 @@
 
 এসব ব্যবস্থাকে নিচের মান পূরণ করতে হবে এবং প্রতিটি সংস্থার নিজস্ব ভূমিকা রয়েছে।
 
-- **সময়:** [সপ্তদশ অধ্যায় §5 সময়মতো নিষ্পত্তি, গুরুত্বের স্তর ও বিলম্ববিরোধী শৃঙ্খলা](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)-এর স্তরভিত্তিক মাইলফলক ও প্রক্রিয়ার ধাপগুলোর সময়সীমা।
-- **সক্ষমতা ও পরিমাপ:** [প্রযুক্তিগত ফোরামের ক্ষেত্রসমূহ](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)-এর অধীনে প্রকাশিত সক্ষমতা, পরিমাপ ও মাইলফলকের মান। প্রযুক্তিগত ফোরাম এসব মান নির্ধারণ ও বজায় রাখে এবং প্রতিকার ব্যবস্থা বা প্রতিষ্ঠানের কমান্ড কাঠামো হিসেবে কাজ করে না।
-- **কর্মদক্ষতার জবাবদিহি:** কর্মীসংস্থান, অর্থায়ন, জট, উত্তরসূরি ও কর্মদক্ষতার জবাবদিহি [প্রধান স্বার্থ](core_16.000_forum.md#4-default-venue-and-primary-stakes) ফোরাম পরিবারের কাছেই থাকে।
-  - সাধারণত [প্রাতিষ্ঠানিক](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) ফোরাম; অথবা
-  - যেখানে দখল, প্রক্রিয়াগত ব্যর্থতা বা ব্যবস্থার সামঞ্জস্যের পতন মুখ্য সেখানে [অখণ্ডতা](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) ফোরাম।
+- **সময়:** [ষোড়শ অধ্যায় §5 সময়মতো নিষ্পত্তি, গুরুত্বের স্তর ও বিলম্ববিরোধী শৃঙ্খলা](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)-এর স্তরভিত্তিক মাইলফলক ও প্রক্রিয়ার ধাপগুলোর সময়সীমা।
+- **সক্ষমতা ও পরিমাপ:** [প্রযুক্তিগত ফোরামের ক্ষেত্রসমূহ](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)-এর অধীনে প্রকাশিত সক্ষমতা, পরিমাপ ও মাইলফলকের মান। প্রযুক্তিগত ফোরাম এসব মান নির্ধারণ ও বজায় রাখে এবং প্রতিকার ব্যবস্থা বা প্রতিষ্ঠানের কমান্ড কাঠামো হিসেবে কাজ করে না।
+- **কর্মদক্ষতার জবাবদিহি:** কর্মীসংস্থান, অর্থায়ন, জট, উত্তরসূরি ও কর্মদক্ষতার জবাবদিহি [প্রধান স্বার্থ](core_15.000_forum.md#4-default-venue-and-primary-stakes) ফোরাম পরিবারের কাছেই থাকে।
+  - সাধারণত [প্রাতিষ্ঠানিক](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) ফোরাম; অথবা
+  - যেখানে দখল, প্রক্রিয়াগত ব্যর্থতা বা ব্যবস্থার সামঞ্জস্যের পতন মুখ্য সেখানে [অখণ্ডতা](core_15.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) ফোরাম।
 
 যেখানে পূর্বানুমানযোগ্যভাবে চ্যালেঞ্জ বা প্রতিকার অকার্যকর করে সেখানে নিচের বিষয়গুলো এই নিয়ম লঙ্ঘন করে।
 
@@ -64,7 +64,7 @@
   - একটি ভঙ্গুর দপ্তরের ওপর নির্ভরতা; অথবা
   - মাইলফলক অর্জনে দীর্ঘস্থায়ী ব্যর্থতা।
 
-**সততা**, **সাংবিধানিক** বা **পরিবেশ** ফোরামের বেঞ্চে কিংবা সত্তার মর্যাদা নির্ধারণের বিচার শোনে এমন **প্রযুক্তিগত ফোরামের ক্ষেত্র** বেঞ্চে অপর্যাপ্ত নিয়োগ এই ধারায় স্থায়িত্বের ব্যর্থতা। এটি [বিংশ অধ্যায় §3.2.5 ফোরাম নিয়োগের স্বাধীনতার শর্ত](core_20.000_governance.md#325-forum-appointment-independence-requirement)-এর সঙ্গে পড়তে হবে।
+**সততা**, **সাংবিধানিক** বা **পরিবেশ** ফোরামের বেঞ্চে কিংবা সত্তার মর্যাদা নির্ধারণের বিচার শোনে এমন **প্রযুক্তিগত ফোরামের ক্ষেত্র** বেঞ্চে অপর্যাপ্ত নিয়োগ এই ধারায় স্থায়িত্বের ব্যর্থতা। এটি [ঊনবিংশ অধ্যায় §3.2.5 ফোরাম নিয়োগের স্বাধীনতার শর্ত](core_18.000_governance.md#325-forum-appointment-independence-requirement)-এর সঙ্গে পড়তে হবে।
 
 <a id="remedy-parity-funding-minimum"></a>
 **প্রতিকার সমতার ন্যূনতম অর্থায়ন।** কোনো গ্রহণকারীর পরিচালিত প্রতিটি শ্রেণির ব্যবস্থার জন্য
@@ -74,7 +74,7 @@
   - **প্রকাশ্য পরিসংখ্যান:** অনুপাতটি [দ্বাদশ অধ্যায় §3.4 প্রতিকারের সমতা ও বিধিনিষেধের পূর্বশর্ত](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions)-এর সতর্কসংকেতের পরিসংখ্যানের সঙ্গে প্রকাশ করতে হবে।
 - **সমতা থেকে বিচ্যুতি ও সতর্কসংকেত:**
   - **সমতা থেকে বিচ্যুতি:** কোনো গ্রহণকারী সমতা থেকে বিচ্যুত হলে তাকে
-    - [বিংশ অধ্যায় §5.1 তত্ত্বাবধান নির্দেশনা](core_20.000_governance.md#51-stewardship-direction) অনুসারে কারণ নথিভুক্ত করতে হবে; এবং
+    - [ঊনবিংশ অধ্যায় §5.1 তত্ত্বাবধান নির্দেশনা](core_18.000_governance.md#51-stewardship-direction) অনুসারে কারণ নথিভুক্ত করতে হবে; এবং
     - একীকরণ নথিতে দেখাতে হবে যে প্রতিকার শুরু ও পুনরুদ্ধার পর্যালোচনা তবুও নিজ নিজ স্তরের সময়সীমা মানছে।
   - **সমতা ও সতর্কসংকেত পৃথক থাকে:**
     - বাজেটের সমতা [দ্বাদশ অধ্যায় §3.4 প্রতিকারের সমতা ও বিধিনিষেধের পূর্বশর্ত](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions)-এর সতর্কসংকেত সক্রিয় হওয়াকে ক্ষমা করে না; এবং

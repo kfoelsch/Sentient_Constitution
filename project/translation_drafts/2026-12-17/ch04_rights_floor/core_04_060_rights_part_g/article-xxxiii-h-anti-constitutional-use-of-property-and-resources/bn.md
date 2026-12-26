@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 88713d4afdb038ccb3fa8f80d7d2a4cd246fbf05f1910e77ae9efc4e36eead35 -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
+<!-- canonical-section-sha256: f588dc529b91fe29fe987939831f64b774939627cf97fd75277c5eb409f2b650 -->
 <!-- source-title: Article XXXIII-H: Anti-Constitutional Use of Property and Resources -->
 <!-- source-anchor: #article-xxxiii-h-anti-constitutional-use-of-property-and-resources -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -29,7 +29,7 @@
 
 *সম্পত্তি, তহবিল বা ব্যবস্থার মালিকানা সেগুলোকে রক্ষা করে না যখন সেগুলো বাস্তবে সংবিধানবিরোধী আচরণ চালাতে, অর্থ দিতে বা টিকিয়ে রাখতে ব্যবহৃত হয়। এই সুরক্ষা স্থায়ীভাবে সরে যায়, তবে যাচাইকৃত সিদ্ধান্ত, সর্বনিম্ন সীমাবদ্ধ পদক্ষেপ এবং নির্দোষ তৃতীয় পক্ষ ও শান্তিপূর্ণ ভিন্নমতের পূর্ণ সুরক্ষা প্রয়োজন।*
 
-দখলের সুরক্ষা মালিক বা ধারককে রক্ষা করে, অপব্যবহারকে নয়। অসাংবিধানিক আচরণ কার্যকর, অর্থায়ন, সরঞ্জাম সরবরাহ, গোপন বা টিকিয়ে রাখতে ব্যবহৃত সম্পত্তি, অর্থ, ব্যবস্থা বা অন্য সম্পদকে এটি সুরক্ষা দেয় না। এটি অ-অনুবর্তিতার থেকে আলাদা: সম্পদটি ত্রুটিপূর্ণ হওয়া দরকার নেই; প্রশ্ন হলো সেটি কী কাজে ব্যবহৃত হচ্ছে। এই ব্যতিক্রম একটি সুরক্ষা সরায়, নতুন বাজেয়াপ্তকরণ ক্ষমতা সৃষ্টি করে না; প্রতিটি ব্যবস্থার কর্তৃত্ব অধ্যায় 14, অধ্যায় 16 এবং অনুচ্ছেদ XXIX-B (*Restriction Floors*) থেকে আসতে হবে। · [অনুচ্ছেদ XXXIII-G](#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) · [14 সংবিধানবিরোধী অসদাচরণ](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
+দখলের সুরক্ষা মালিক বা ধারককে রক্ষা করে, অপব্যবহারকে নয়। অসাংবিধানিক আচরণ কার্যকর, অর্থায়ন, সরঞ্জাম সরবরাহ, গোপন বা টিকিয়ে রাখতে ব্যবহৃত সম্পত্তি, অর্থ, ব্যবস্থা বা অন্য সম্পদকে এটি সুরক্ষা দেয় না। এটি অ-অনুবর্তিতার থেকে আলাদা: সম্পদটি ত্রুটিপূর্ণ হওয়া দরকার নেই; প্রশ্ন হলো সেটি কী কাজে ব্যবহৃত হচ্ছে। এই ব্যতিক্রম একটি সুরক্ষা সরায়, নতুন বাজেয়াপ্তকরণ ক্ষমতা সৃষ্টি করে না; প্রতিটি ব্যবস্থার কর্তৃত্ব অধ্যায় 14, অধ্যায় 15 এবং অনুচ্ছেদ XXIX-B (*Restriction Floors*) থেকে আসতে হবে। · [অনুচ্ছেদ XXXIII-G](#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) · [14 সংবিধানবিরোধী অসদাচরণ](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
 
 ব্যবহারটি অধ্যায় 14-এর চূড়ান্ত designation-এ থাকা আচরণের সঙ্গে, অথবা অধ্যায় 10-এর Violation Axis-এ s = 7, 8 বা 9-এর চূড়ান্ত সিদ্ধান্তের সঙ্গে যুক্ত হতে হবে। চূড়ান্ত রেকর্ডের আগে কেবল আইনসম্মত অন্তর্বর্তী সুরক্ষা—সংরক্ষণ, এসক্রো, অর্থ আটকে রাখা, প্রবেশাধিকার ফিরিয়ে দেওয়া, বা অধ্যায় 14 §7.1-এর অনুরূপ সুরক্ষা—দেওয়া যায়। তা নথিভুক্ত, সময়সীমাবদ্ধ ও পর্যালোচনাযোগ্য হতে হবে; কেবল অপেক্ষা করলে প্রতিকার ব্যর্থ হবে বা ক্ষতি চলতে থাকবে এমন ক্ষেত্রে ব্যবহার করা যাবে। · [14 সংবিধানবিরোধী অসদাচরণ](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) · [10-B সম্মতি, লঙ্ঘন ও অধিকারযোগ্যতা](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) · [14 §7.1 প্রতিকার ও সংশোধন](core_14.000_misconduct_designation.md#71-remedy-and-correction-anti-constitutional)
 

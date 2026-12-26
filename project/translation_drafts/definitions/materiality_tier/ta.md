@@ -5,7 +5,7 @@
 <details>
 <summary><strong>தடமறிதல்</strong></summary>
 
-- நியமிக்கப்பட்ட உரிமையாளர்: [அத்தியாயம் பதினேழு §5 உரிய நேரத் தீர்வு, பொருட்தன்மை நிலைகள் மற்றும் தாமத எதிர்ப்பு ஒழுங்கு](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5); எண்கள் [துணை மையம் 17-B §3 கட்ட இலக்குகள் மற்றும் வெளிப்புற வரம்புகள்](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) இல் உள்ளன.
+- நியமிக்கப்பட்ட உரிமையாளர்: [அத்தியாயம் பதினாறு §5 உரிய நேரத் தீர்வு, பொருட்தன்மை நிலைகள் மற்றும் தாமத எதிர்ப்பு ஒழுங்கு](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5); எண்கள் [துணை மையம் 16-B §3 கட்ட இலக்குகள் மற்றும் வெளிப்புற வரம்புகள்](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) இல் உள்ளன.
 - தொகுப்பு கூறு: இல்லை.
 - இவற்றுடன் படிக்கவும்:
   - [பொருட்தன்மை](materiality_and_scrutiny.md#defo-s16-materiality),
@@ -25,10 +25,10 @@
     - **தற்காப்பாகாது:** சான்றளிப்பு விவகாரத்தின் நிலை அதன் வகுப்புடன் பொருந்துவதாகக் கருதப்படும்.
   - **வரம்புக்கு வெளியே:**
     - தனித்த வரையறையைக் கொண்ட System அல்லது Institution வகுப்பு தானாகவே; அல்லது
-    - ஒவ்வொரு நிலைக்குமான எண்கள்; அவற்றை [துணை மையம் 17-B §3 கட்ட இலக்குகள் மற்றும் வெளிப்புற வரம்புகள்](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) குறிப்பிடுகிறது —
+    - ஒவ்வொரு நிலைக்குமான எண்கள்; அவற்றை [துணை மையம் 16-B §3 கட்ட இலக்குகள் மற்றும் வெளிப்புற வரம்புகள்](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) குறிப்பிடுகிறது —
     அவை இந்தப் பதிவின் கீழ் அல்ல, அவற்றுக்குரிய தனிப்பட்ட வரையறைகளின் கீழ் வருகின்றன.
   - **சார்ந்திருப்பது:** [பொருட்தன்மை](materiality_and_scrutiny.md#defo-s16-materiality).
-  - நிலைகள் [அத்தியாயம் பதினேழு §5 உரிய நேரத் தீர்வு, பொருட்தன்மை நிலைகள் மற்றும் தாமத எதிர்ப்பு ஒழுங்கு](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) இல் குறிப்பிடப்பட்டுள்ளன; இந்தப் பதிவு அத்தியாயம் மூன்றுக்கான பொருளை மட்டும் தருகிறது.
+  - நிலைகள் [அத்தியாயம் பதினாறு §5 உரிய நேரத் தீர்வு, பொருட்தன்மை நிலைகள் மற்றும் தாமத எதிர்ப்பு ஒழுங்கு](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) இல் குறிப்பிடப்பட்டுள்ளன; இந்தப் பதிவு அத்தியாயம் மூன்றுக்கான பொருளை மட்டும் தருகிறது.
 <a id="materiality-tier-a"></a>
 - **அளவிடுதல் மற்றும் மதிப்பிடுதல்**
   - **முதன்மை அளவீடு:** [தொடர்ச்சித்தன்மை அளவீட்டுக் குடும்பம்](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *sentients மற்றும் அமைப்புகள் சூழலியல் ரீதியாகவும், நம்பகமாகவும், தோல்வியின்போதும் நிலைத்திருக்க முடியுமா?*

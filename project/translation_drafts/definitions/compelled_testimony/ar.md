@@ -11,7 +11,7 @@
 - الحد الأدنى للمالك: [**المادة XI-D**](../core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*حق الصمت*) و[**المادة XVIII-D**](../core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*واجبات تقديم الوقائع*).
 - ما يتفرع عنها:
   - [القفل 3.4 من النواة الفرعية 12-A: قفل صفة الوقوف في شهادة الزور](../subcore_12.010_special_locks.md#34-perjury-standing-lock)؛
-  - [CF-16.420](../corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*مسارات الاستئناف والمراجعة الثانوية واستنفاد السبل*).
+  - [CF-15.420](../corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways) (*مسارات الاستئناف والمراجعة الثانوية واستنفاد السبل*).
 - تُقرأ مع:
   - [الإجراءات القانونية الواجبة](accountability_and_redress.md#defa-s17-due-process)،
   - [التعبير](agency_consent_expression.md#defp42-expression)، و

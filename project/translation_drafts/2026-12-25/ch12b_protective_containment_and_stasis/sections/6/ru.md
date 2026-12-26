@@ -1,6 +1,6 @@
 <!-- locale: ru -->
-<!-- source-file-sha256: 39d03c3e49583e622b65c3de7cbab8e3177a3470158a464add694c48adfcd592 -->
-<!-- canonical-section-sha256: 574d9761e3a601d9797f8aee03e1b00b8429fef80d920765bafd2c10e07af01f -->
+<!-- source-file-sha256: c51ef4f86c98bb9060653d3b2460c5b0098ecbeebba4b313fc4340640094a5c0 -->
+<!-- canonical-section-sha256: e9a1150c316c7cb0946622b20c1d44bcac46bd0fb19a2035ba9c584d60db8624 -->
 <!-- source-title: 6. Tier 2: Long-Term Protective Stasis (Last Resort) -->
 <!-- source-anchor: #6-tier-2-long-term-protective-stasis-last-resort -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Связи</span></strong></summary>
 
 - Выше по структуре: [§5 Уровень 1: Работающее изолированное содержание с ограниченными возможностями](#5-tier-1-capability-bounded-air-gapped-running-custody).
-- См. также: [Области технических форумов](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
+- См. также: [Области технических форумов](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
 
 </details>
 
@@ -22,7 +22,7 @@
 
 **Длительный защитный стазис** — крайняя мера после рассмотрения по существу, разрешенная лишь при подтверждении, что работающее изолированное содержание уровня 1 небезопасно или не может поддерживаться без серьезного вреда другим:
 
-- **Требуется совместная независимая проверка:** длительный защитный стазис допустим лишь после полного рассмотрения и **совместного опубликованного решения** [Область технического форума](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) и семейства форумов по основному интересу о том, что:
+- **Требуется совместная независимая проверка:** длительный защитный стазис допустим лишь после полного рассмотрения и **совместного опубликованного решения** [Область технического форума](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) и семейства форумов по основному интересу о том, что:
   - подтвержденная опасность сохраняется;
   - работающее изолированное содержание уровня 1 не может безопасно предотвратить серьезный вред другим или не может поддерживаться без серьезного вреда другим существам; и
   - никакая менее ограничительная мера не защищает других.

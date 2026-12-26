@@ -1,6 +1,6 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 88e6bcfff7ef145edd821f934e665d551bd132fb87ca80b85c4e5bb2a07c0798 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 76ad255e2641c9f659043dd72cdbb10b8a5217b7947c39bf89342ec2d164dd49 -->
 <!-- source-title: 4.3 Info-Sphere Zone Flooding -->
 <!-- source-anchor: #43-info-sphere-zone-flooding -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -30,7 +30,7 @@
       - **Üçüncü Bölüm**.
 - **Haklar ve uygulama bağlamı:**
   - Haklar ve doğrulama: **Dördüncü Bölümde** [XI-B Maddesi: Olağan İfade](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) ve [XVIII Maddesi: Denetim, Şeffaflık ve Bağımsız Doğrulama](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification). Bunlar nitelendirme incelemesini taşımadan Haklar Tabanlarını ve doğrulama kurallarını sağlar.
-  - Uygulama bağlamı: benimsenmiş **[Alt Çekirdek 4-A — Veri Türleri](subcore_04.010_data_types.md#subcore-4-a-data-types) ve [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)** (*Bilgi türleri ve işleme*) ile esaslı biçimde ilgili olduğunda **Yirmi Dördüncü Bölüm** kapsamındaki kurumsal uygulama.
+  - Uygulama bağlamı: benimsenmiş **[Alt Çekirdek 4-A — Veri Türleri](subcore_04.010_data_types.md#subcore-4-a-data-types) ve [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)** (*Bilgi türleri ve işleme*) ile esaslı biçimde ilgili olduğunda **Yirmi üçüncü Bölüm** kapsamındaki kurumsal uygulama.
 
 </details>
 
@@ -97,7 +97,7 @@ Davranış yalnız aşağıdaki esaslı etkilerden birine sahipse kapsamdadır:
 - **Dördüncü Bölüm** uyarınca Haklar Tabanının uygulanması;
 - **XVIII Maddesi** (*Denetim, Şeffaflık ve Bağımsız Doğrulama*) doğrulama ve denetlenebilirlik kuralları;
 - belirtildiği yerde **[Alt Çekirdek 4-A — Veri Türleri](subcore_04.010_data_types.md#subcore-4-a-data-types) ve [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)** kapsamında işlem (*Bilgi türleri ve işleme*); và
-- **Yirmi Dördüncü Bölüm** uyarınca kurumsal yönetişim.
+- **Yirmi üçüncü Bölüm** uyarınca kurumsal yönetişim.
 
 Bu alt bölüm böyle bir davranışın ne zaman bu dosya kapsamında nihai ACMD’ye yol açabileceğini belirtir, işletim kurallarını buraya taşımaz.
 

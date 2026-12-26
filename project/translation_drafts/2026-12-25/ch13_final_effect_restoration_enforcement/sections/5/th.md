@@ -1,6 +1,6 @@
 <!-- locale: th -->
 <!-- source-file-sha256: 4a3e6f7c8aaa6fca7f25228f78a1c47eae1da4619e7437e114749a367da0d0ef -->
-<!-- canonical-section-sha256: 5f7a48f2a109234ee9bea0a703bc49fe210b71c649916d08a3b6559bc5726883 -->
+<!-- canonical-section-sha256: 8e3c7a199633cc3cc929ade56d40a7c2f005f576bdcc35f3eca6014ebd00cbf6 -->
 <!-- source-title: 5. Enforcement Realism and Remedy Systems -->
 <!-- source-anchor: #5-enforcement-realism-and-remedy-systems -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -8,7 +8,7 @@
 <a id="5-enforcement-realism-and-remedy-systems"></a>
 ### 5. ความเป็นจริงในการบังคับใช้และระบบเยียวยา
 
-<strong><span style="color: #2563eb;">การดำเนินการ:</span></strong> [ระบบเยียวยาและขีดความสามารถในการชดเชยของสถาบัน](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+<strong><span style="color: #2563eb;">การดำเนินการ:</span></strong> [ระบบเยียวยาและขีดความสามารถในการชดเชยของสถาบัน](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity).
 
 *กล่าวโดยง่าย ผลสถานะและการเยียวยามีความหมายเมื่อสถาบันจริงดำเนินการได้ ส่วนนี้ใช้หลัก [บทที่สอง §6.1 การแก้ไขและเยียวยา](core_02.000_values_principles.md#61-correction-and-remedy) กับกลไกนั้น กฎบุคลากร เงินทุน งานค้าง และการสืบทอดรายวันอยู่ในระดับสถาบัน*
 
@@ -22,7 +22,7 @@
   - ติดตามการดำเนินการ
   - บังคับใช้มาตรการคุ้มครอง และ
   - ทบทวนข้อจำกัด
-- **อ่านร่วมกับ:** **Article XVII-B** (*สิทธิในการชดเชยและเยียวยา*) และ [บทที่สิบหก](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) เรื่องการกำกับเวที
+- **อ่านร่วมกับ:** **Article XVII-B** (*สิทธิในการชดเชยและเยียวยา*) และ [บทที่สิบห้า](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) เรื่องการกำกับเวที
 
 การบูรณาการสถานะล้มเหลวหากผลอยู่เพียงบนกระดาษ ผู้รับต้องรักษาขีดความสามารถจริงและทันเวลาเพื่อ:
 

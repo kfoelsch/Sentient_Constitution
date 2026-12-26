@@ -1,6 +1,6 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: ae29c5a5e9bb8c12ab7935b078fb0bc19fa13319d10420bcfe902367efd4d80a -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: b59435053398b136d9bd085f0c97edce8b109b5b654a61e0aff7cee7a5dc1e8d -->
 <!-- source-title: 3.2.2 Governance-Voting and Stakeholder-Participation Pathways -->
 <!-- source-anchor: #322-governance-voting-and-stakeholder-participation-pathways -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,5 +12,5 @@
 
 As duas vias sujeitas a controle são distintas:
 
-- **votação de governança** abrange a participação na votação de governança e na escolha coletiva vinculante comparável por mecanismos de legitimidade sob [Capítulo Vinte §6.1 Titularidade e elegibilidade](core_20.000_governance.md#61-entitlement-and-eligibility), incluindo a **Escolha Constitucional Fundacional**. **Não** inclui a voz ponderada pelo interesse em um sistema, instituição ou domínio decisório delimitado já autorizado.
+- **votação de governança** abrange a participação na votação de governança e na escolha coletiva vinculante comparável por mecanismos de legitimidade sob [Capítulo Dezenove §6.1 Titularidade e elegibilidade](core_18.000_governance.md#61-entitlement-and-eligibility), incluindo a **Escolha Constitucional Fundacional**. **Não** inclui a voz ponderada pelo interesse em um sistema, instituição ou domínio decisório delimitado já autorizado.
 - **participação de partes interessadas** abrange voto ponderado pelo interesse, escolha vinculante das partes interessadas e vias comparáveis de participação em sistemas segundo [Peso da parte interessada](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) e [Escolha vinculante das partes interessadas](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice). **Não** apaga a condição de [Parte interessada](definitions/collective_choice_and_association.md#defp-s61-stakeholder) nem substitui um bloqueio de **votação de governança**.

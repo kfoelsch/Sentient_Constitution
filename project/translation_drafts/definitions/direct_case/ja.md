@@ -5,7 +5,7 @@
 <details>
 <summary><strong>トレース</strong></summary>
 
-- 所管: [第16章 §5.1 申立ての受付](../core_16.000_forum.md#51-intakes)（16.000 §5.1）。[第16章 §4.3 既定の管轄](../core_16.000_forum.md#43-default-venue)（16.000 §4.3）（主たる利害による振分け）と併せて読む。
+- 所管: [第15章 §5.1 申立ての受付](../core_15.000_forum.md#51-intakes)（15.000 §5.1）。[第15章 §4.3 既定の管轄](../core_15.000_forum.md#43-default-venue)（15.000 §4.3）（主たる利害による振分け）と併せて読む。
 - 関連項目:
   - [審査事件](forums_and_routing.md#defa215-review-case)
   - [フォーラム事件記録](forums_and_routing.md#defa25-forum-case-record)

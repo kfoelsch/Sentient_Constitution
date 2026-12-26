@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: b27a86fc531178d4cd0123f00bab898b5505d09382162dd3ea7af0913c936131 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 15869295d3775b173de2718cc24f993ff12980fe6c46dfc9a4e21a22434d9ce8 -->
 <!-- source-title: 5.1 Bribery and Improper Benefit Exchange -->
 <!-- source-anchor: #51-bribery-and-improper-benefit-exchange -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
 - 상위 내용: [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale)(*기준 집합*), [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation)(*위반 축 7–9단계 지정*), [§7](core_14.000_misconduct_designation.md#7-due-process-safeguards-remedy-and-prevention)(*적법절차 보호, 구제 및 예방*).
-- 무결성과 통치 맥락: 제14장 최종 지정이 주된 이해관계이면 무결성 계열 배정은 [제16장](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)(16.000), 통치 권한, 선발 또는 관리 정당성이 실질적으로 왜곡되면 [제20장](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship)(20.000).
+- 무결성과 통치 맥락: 제14장 최종 지정이 주된 이해관계이면 무결성 계열 배정은 [제15장](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)(15.000), 통치 권한, 선발 또는 관리 정당성이 실질적으로 왜곡되면 [제19장](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship)(19.000).
 - 함께 읽기:
   - **책임과 감사:**
     - [책임](definitions/apex_accountability_leg.md#accountability),
@@ -23,7 +23,7 @@
   - **공정성과 장악:**
     - [절차적 공정성](definitions/community_and_fairness.md#defp-s31-procedural-fairness), 그리고
     - [체계 장악](definitions/capture_and_resistance.md#defc-s102-system-capture).
-- 이행 맥락: 실질적으로 관련되는 경우 채택된 [CJS-3.110 §6 — 무결성 보장과 회복력 운영](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations)의 부패 및 부당 영향 방지 감사 통제와 채택된 **[CS-20.305 — 핵심 체계 관리](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) 및 [CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)**(*자원 배분과 자금 관리*)의 유인 통치 및 자금 관리 통제.
+- 이행 맥락: 실질적으로 관련되는 경우 채택된 [CJS-3.110 §6 — 무결성 보장과 회복력 운영](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations)의 부패 및 부당 영향 방지 감사 통제와 채택된 **[CS-19.305 — 핵심 체계 관리](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) 및 [CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)**(*자원 배분과 자금 관리*)의 유인 통치 및 자금 관리 통제.
 
 </details>
 

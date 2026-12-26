@@ -12,7 +12,7 @@ status: AI-assisted draft; requires human review
 
 - పైస్థాయి: సకాల పరిష్కారం మరియు ఆలస్య నిరోధ క్రమశిక్షణను రాజ్యాంగ కొలమానంగా చూపే సమయపాలన కొలతల కుటుంబం; [అధ్యాయం ఒకటి §8.2 పూర్తి శృంఖల ఎలా కలుస్తుంది](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2) (*స్థానం, సమగ్రత, వేదికల సమన్వయ మార్గం*).
 - సూత్రాలు: అధ్యాయం రెండు [§9.2 రాజ్యాంగ సామర్థ్యం](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency), [అధ్యాయం రెండు §12.3 నివారించగల భారాన్ని తగ్గించడం](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3), మరియు [అధ్యాయం రెండు §12.1.5 హక్కుల సంఘర్షణ విధానం](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
-- దిగువస్థాయి: [అధ్యాయం పదిహేడు §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5)(*ప్రాముఖ్యత స్థాయులు, మార్గ మైలురాళ్లు, ఆలస్య నిరోధ క్రమశిక్షణ*); [అధ్యాయం పదిహేడు §5.1 అత్యవసర చర్యలు మరియు కొనసాగింపు భారం](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)(*అత్యవసర నిరోధం తర్వాత సాధారణ పునరుద్ధరణ-సవాలు గడువులకే సమానమైన బాహ్య హద్దులు*).
+- దిగువస్థాయి: [అధ్యాయం పదహారు §5](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5)(*ప్రాముఖ్యత స్థాయులు, మార్గ మైలురాళ్లు, ఆలస్య నిరోధ క్రమశిక్షణ*); [అధ్యాయం పదహారు §5.1 అత్యవసర చర్యలు మరియు కొనసాగింపు భారం](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (16.000 §5.1)(*అత్యవసర నిరోధం తర్వాత సాధారణ పునరుద్ధరణ-సవాలు గడువులకే సమానమైన బాహ్య హద్దులు*).
 - నిర్వాహక ద్వారం (నిర్వహణాత్మకము కాదు): తదుపరి చర్య కార్డు: [ఆలస్యం](implementation/STEWARD_ENTRY_DOORS.md#delay).
 +</details>
 +
@@ -28,7 +28,7 @@ status: AI-assisted draft; requires human review
 +
 +</details>
 +
-+<strong><span style="color: #2563eb;">అమలు:</span></strong> [కొలమానాల రిజిస్ట్రీ మరియు నివేదిక వర్గీకరణ](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-5-metric-registry-and-reporting-taxonomy).
++<strong><span style="color: #2563eb;">అమలు:</span></strong> [కొలమానాల రిజిస్ట్రీ మరియు నివేదిక వర్గీకరణ](corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-5-metric-registry-and-reporting-taxonomy).
 +
 +*సరళంగా: రాజ్యాంగ సమస్య పరిష్కారం సమన్వయం, పునరుద్ధరణ వ్యవస్థ—త్వరిత, సమర్థవంత, న్యాయమైనది—హాని సంవత్సరాల పాటు పేరుకునే గోదాము కాదు. ముఖ్యమైన వివాదాలు స్వీకరణ, నిర్ధారణ, స్థానం కొలత, సమగ్రత, పరిహారం దశల గుండా పరిమిత గడియారాలతో ముందుకు సాగాలి. వేగంగా సాగడం వాస్తవాలను తనిఖీ చేయడం మానేయడానికి, తప్పు పక్షాన్ని శిక్షించడానికి, హానికి సరిపోని పరిష్కారం ఇవ్వడానికి, లేదా సవాలు, అప్పీల్‌ను నిలిపివేయడానికి సాకు కాదు.*
 +
@@ -43,7 +43,7 @@ status: AI-assisted draft; requires human review
 +    - తప్పు పక్షాన్ని శిక్షించడం;
 +    - హానికి సరిపోని పరిష్కారం అందించడం; లేదా
 +    - సవాలు, అప్పీల్‌ను నిలిపివేయడం.
-+- **వేదిక మరియు ప్రక్రియ పర్యవేక్షణ:** **అధ్యాయాలు పద్నాలుగు నుండి ఇరవై ఒకటి** గుండా పంపే వివాదాలకు కింది అంశాలను [అధ్యాయం పదిహేడు §5 సకాల పరిష్కారం, ప్రాముఖ్యత స్థాయులు, ఆలస్య నిరోధ క్రమశిక్షణ](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) నియంత్రిస్తుంది; ఈ ఆర్టికల్‌లోని సకాల, సమర్థ, న్యాయ కనిష్ఠ హద్దుకు లోబడి:
++- **వేదిక మరియు ప్రక్రియ పర్యవేక్షణ:** **అధ్యాయాలు పద్నాలుగు నుండి ఇరవై ఒకటి** గుండా పంపే వివాదాలకు కింది అంశాలను [అధ్యాయం పదహారు §5 సకాల పరిష్కారం, ప్రాముఖ్యత స్థాయులు, ఆలస్య నిరోధ క్రమశిక్షణ](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) నియంత్రిస్తుంది; ఈ ఆర్టికల్‌లోని సకాల, సమర్థ, న్యాయ కనిష్ఠ హద్దుకు లోబడి:
 +  - ప్రాముఖ్యత స్థాయి వర్గీకరణ;
 +  - ప్రక్రియ దశ మైలురాళ్లు;
 +  - సమగ్ర పరిష్కార బాహ్య గడువులు;
@@ -51,7 +51,7 @@ status: AI-assisted draft; requires human review
 +  - ఆలస్య నిరోధ క్రమశిక్షణ.
 +
 +  రంగాల వారీ వివరణలు: [అధ్యాయాలు పద్నాలుగు–ఇరవై ఒకటి అనువర్తన ఉదాహరణలు](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes).
-+- **అత్యవసరం తర్వాత నోటీసు, సవాలును పునరుద్ధరించడం:** అత్యవసర పరిస్థితి సాధారణ నోటీసును లేదా సవాలు చేసే హక్కును నిలిపితే, [**అధ్యాయం పదిహేడు §5.1 అత్యవసర చర్యలు మరియు కొనసాగింపు భారం**](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) కింద నిర్ణయించిన అదే స్థాయి గడువుల్లో రెండింటినీ పునరుద్ధరించాలి. ఆ గడువుల తర్వాత ఆంక్ష కొనసాగించాలంటే ఆ విభాగం కోరే లిఖితపూర్వక అవసర నిరూపణ కావాలి. ఈ ఆర్టికల్ అత్యవసర గడియారాన్ని నెమ్మదింపజేయదు.
++- **అత్యవసరం తర్వాత నోటీసు, సవాలును పునరుద్ధరించడం:** అత్యవసర పరిస్థితి సాధారణ నోటీసును లేదా సవాలు చేసే హక్కును నిలిపితే, [**అధ్యాయం పదహారు §5.1 అత్యవసర చర్యలు మరియు కొనసాగింపు భారం**](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) కింద నిర్ణయించిన అదే స్థాయి గడువుల్లో రెండింటినీ పునరుద్ధరించాలి. ఆ గడువుల తర్వాత ఆంక్ష కొనసాగించాలంటే ఆ విభాగం కోరే లిఖితపూర్వక అవసర నిరూపణ కావాలి. ఈ ఆర్టికల్ అత్యవసర గడియారాన్ని నెమ్మదింపజేయదు.
 +
 +---
 +

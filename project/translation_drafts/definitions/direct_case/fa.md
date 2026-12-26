@@ -5,7 +5,7 @@
 <details>
 <summary><strong>ردیابی</strong></summary>
 
-- مالک: [فصل شانزدهم §5.1 دریافت پرونده‌ها](../core_16.000_forum.md#51-intakes) (16.000 §5.1)؛ همراه با [فصل شانزدهم §4.3 مرجع پیش‌فرض](../core_16.000_forum.md#43-default-venue) (16.000 §4.3) خوانده شود (*ارجاع بر پایه موضوع اصلی مورد اختلاف*).
+- مالک: [فصل پانزدهم §5.1 دریافت پرونده‌ها](../core_15.000_forum.md#51-intakes) (15.000 §5.1)؛ همراه با [فصل پانزدهم §4.3 مرجع پیش‌فرض](../core_15.000_forum.md#43-default-venue) (15.000 §4.3) خوانده شود (*ارجاع بر پایه موضوع اصلی مورد اختلاف*).
 - همراه با این موارد خوانده شود: [پرونده بازبینی](forums_and_routing.md#defa215-review-case)، [سابقه پرونده مرجع](forums_and_routing.md#defa25-forum-case-record)، [ارجاع بر پایه موضوع اصلی](forums_and_routing.md#defa214-primary-stakes-routing)، [صلاحیت](forums_and_routing.md#defa212-jurisdiction)، [جایگاه آغازگر](governance_architecture.md#defa-s32-initiating-seat).
 
 </details>

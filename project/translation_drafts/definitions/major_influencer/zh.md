@@ -7,7 +7,7 @@
 - 上游：[Subcore 7-I §7.1 谁是重大影响者](../../../../../../../subcore_07.090_public_disclosure_office.md#71-who-is-a-major-influencer)（S7-I §7.1），规定了门槛。
 - 下游：
   - [Subcore 7-I §7.2 重大影响者记录](../../../../../../../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record)（S7-I §7.2）；以及
-  - [Subcore 17-D §4 保存类别与实体备份](../../../../../../../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)，其中将重大影响者记录列为重要记录。
+  - [Subcore 15-D §4 保存类别与实体备份](../../../../../../../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)，其中将重大影响者记录列为重要记录。
 - 集群组成部分：[治理架构、权力下放与集中](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)。
 - 与以下内容一并阅读：
   - [利益相关方](../../../../definitions/governance_architecture.md#defa-s46-interested-party)、

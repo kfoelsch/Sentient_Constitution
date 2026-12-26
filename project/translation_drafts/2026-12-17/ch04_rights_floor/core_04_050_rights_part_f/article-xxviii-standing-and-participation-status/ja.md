@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
-<!-- canonical-section-sha256: f7e40a7efa6a7c5d849129fd7dd9d2cb868f90cfa8bf915da21bbeaa48895e23 -->
+<!-- canonical-section-sha256: 38380419e2acc79f173148473dc505e09a52c83e2a7f0c7be32a7d4199aab1d1 -->
 <!-- source-title: Article XXVIII: Standing and Participation Status -->
 <!-- source-anchor: #article-xxviii-standing-and-participation-status -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -41,7 +41,7 @@
 [§](core_00.000_preamble.md#two-constitutional-aims)
 
 - 繁栄。主体は有効で多元的かつ監査可能な経路を通じて役割資格を保持し争える。記録、効果、ロックは尊厳、権利の最低保障、利害関係者の地位を代替しない。経路は現在の観察可能で異議申立て可能な証拠に基づき、ブランド、規模、過去の名声だけによらない。 [P-S6.1](definitions/collective_choice_and_association.md#defp-s61-stakeholder)
-- 継続性。資格の規律は再審査可能で、比例的で、是正後は復帰可能である。第十四章の反憲法的不正行為指定と20 §6.1が完全な賠償まで基本的政治発言を留保する場合を除き、基本的な憲法上の発言から永久排除してはならない。 [A3.11](definitions/standing.md#defa311-standing-lock) [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- 継続性。資格の規律は再審査可能で、比例的で、是正後は復帰可能である。第十四章の反憲法的不正行為指定と20 §6.1が完全な賠償まで基本的政治発言を留保する場合を除き、基本的な憲法上の発言から永久排除してはならない。 [A3.11](definitions/standing.md#defa311-standing-lock) [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 
 [§](core_00.000_preamble.md#constitutional-tetrad) · [§](core_00.000_preamble.md#material-stake)
 
@@ -64,7 +64,7 @@
 
 資格だけでIII-Aの生存必須アクセスや憲法が保障する異議申立て・救済を閉じてはならない。記録、効果、ロックだけでは収監、拘禁その他自由制限を許可せず、追放、避難拒否、無国籍化として機能しない。 [XXV](core_04.040_rights_part_e.md#article-xxv-movement-migration-refuge-and-non-statelessness)
 
-下位中核10-Bと10-Fは記録と効果を測定し、システム整合性認証および第十章から第十七章の監督と連動する。本条はそれらが狭めてはならない権利の最低保障の限界を定める。 [10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) [10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) [C-S8.1](definitions/system_certification.md#defc-s81-system-alignment-certification) [10–17](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together)
+下位中核10-Bと10-Fは記録と効果を測定し、システム整合性認証および第十章から第十六章の監督と連動する。本条はそれらが狭めてはならない権利の最低保障の限界を定める。 [10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) [10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) [C-S8.1](definitions/system_certification.md#defc-s81-system-alignment-certification) [10–17](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together)
 
 - [XXVIII-A](#article-xxviii-a-standing-distinction) 資格の区別と仕組みの限界
 - [XXVIII-B](#article-xxviii-b-contestability-and-proportional-restriction-limits) 証拠、異議申立て、比例性の限界

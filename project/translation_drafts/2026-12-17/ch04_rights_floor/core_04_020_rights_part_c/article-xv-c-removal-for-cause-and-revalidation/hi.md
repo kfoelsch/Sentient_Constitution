@@ -1,6 +1,6 @@
 <!-- locale: hi -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: f151efad63545e71954246698f5b8d0f37afc16ded328677e3a8a716fbc2533a -->
+<!-- canonical-section-sha256: 60b445f5df69b120740b07ad6184cf7c69ab693cb416d70ca535de30ffbdd564 -->
 <!-- source-title: Article XV-C: Removal for Cause and Revalidation -->
 <!-- source-anchor: #article-xv-c-removal-for-cause-and-revalidation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,7 +13,7 @@
 - Read with:
   - [Article XXXI-D](core_04.060_rights_part_g.md#article-xxxi-d-removal-for-cause-and-non-entrenchment) (*Removal for Cause and Non-Entrenchment*), its heightened application to **Constitutional** forums;
   - [**अनुच्छेद XXXII-A** (*स्थायी जड़ जमाने पर रोक और संशोधन-योग्यता*)](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*);
-  - [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*).
+  - [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*).
 </details>
 
 <br>
@@ -36,5 +36,5 @@
 
 नियुक्ति प्राधिकारी के सदस्यों को भी नियुक्त करने वाले समान कारणों और समान प्रक्रिया से हटा सकते हैं।
 
-- **अंतरिम रोक:** कारणवश पदच्युति या मंच-सेवा स्थिति-लॉक के निष्कर्ष के लंबित रहते सदस्य पर केवल CF-16.410 §17 (*पैनल सदस्य या पदधारी पर अंतरिम रोक*) और [अध्याय 17 §4 नामित सत्ता के मार्ग पर अंतरिम रोक](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) के अनुसार [अंतरिम रोक](definitions/accountability_and_redress.md#defa-s113-interim-hold) लग सकती है। यह उसकी नियुक्ति प्राधिकारी और अपने मंच परिवार के बाहर से जारी होती है। यह एक मामले से अलग होने से शुरू होती है और उसकी समीक्षा को रद्द या समाप्त नहीं करती।
+- **अंतरिम रोक:** कारणवश पदच्युति या मंच-सेवा स्थिति-लॉक के निष्कर्ष के लंबित रहते सदस्य पर केवल CF-15.410 §17 (*पैनल सदस्य या पदधारी पर अंतरिम रोक*) और [अध्याय 16 §4 नामित सत्ता के मार्ग पर अंतरिम रोक](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) के अनुसार [अंतरिम रोक](definitions/accountability_and_redress.md#defa-s113-interim-hold) लग सकती है। यह उसकी नियुक्ति प्राधिकारी और अपने मंच परिवार के बाहर से जारी होती है। यह एक मामले से अलग होने से शुरू होती है और उसकी समीक्षा को रद्द या समाप्त नहीं करती।
 - **आवधिक पुनः सत्यापन:** संबद्ध निकायों की संस्थागत बनावट, उनकी संरचना, संचालन और चुनौती की व्यवस्था का [अनुच्छेद XXXII-A](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*संस्थागत जड़ता रोकना और पुनरीक्षणीयता*) के तहत पुनः सत्यापन होना चाहिए। कब्ज़े के जोखिम या चुनौती अधिकारों की विफलता के ठोस प्रमाण मिलने पर अपनाने वाली संस्थाएँ बनावट बदलें।

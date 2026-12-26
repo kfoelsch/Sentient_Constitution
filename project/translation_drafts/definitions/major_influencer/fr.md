@@ -10,7 +10,7 @@ Traduction assistée par IA, brouillon non révisé. Source anglaise `definition
 - Source amont : [Subcore 7-I §7.1 Qui est un influenceur majeur](../../../../../../../subcore_07.090_public_disclosure_office.md#71-who-is-a-major-influencer) (S7-I §7.1), qui fixe les seuils.
 - Sources aval :
   - [Subcore 7-I §7.2 Le dossier de l’influenceur majeur](../../../../../../../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record) (S7-I §7.2) ; et
-  - [Subcore 17-D §4 Classes de conservation et sauvegarde physique](../../../../../../../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup), qui classe le dossier de l’influenceur majeur parmi les dossiers essentiels.
+  - [Subcore 15-D §4 Classes de conservation et sauvegarde physique](../../../../../../../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup), qui classe le dossier de l’influenceur majeur parmi les dossiers essentiels.
 - Composante du groupe : [Architecture de gouvernance, décentralisation et concentration](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - À lire avec :
   - [Partie intéressée](../../../../definitions/governance_architecture.md#defa-s46-interested-party),

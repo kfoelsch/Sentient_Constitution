@@ -7,7 +7,7 @@ Unreviewed draft from Def.A2.4, source SHA-256 `0df54c7d7bca8ab04794d6ff358e7395
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- ذمہ دار: [Chapter Sixteen §5.7 Keeping Forum Case Records](../core_16.000_forum.md#57-keeping-forum-case-records) (16.000 §5.7) اور [Chapter Twenty-Four §3.2 Custody Chain](../core_24.000_incorporation.md#32-custody-chain)؛ اسے [Subcore 17-D §4 Retention Classes and Physical Backup](../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) کے ساتھ پڑھیں۔
+- ذمہ دار: [Chapter Fifteen §5.7 Keeping Forum Case Records](../core_15.000_forum.md#57-keeping-forum-case-records) (15.000 §5.7) اور [Chapter Twenty-Three §3.2 Custody Chain](../core_22.000_incorporation.md#32-custody-chain)؛ اسے [Subcore 15-D §4 Retention Classes and Physical Backup](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) کے ساتھ پڑھیں۔
 - ان کے ساتھ پڑھیں:
   - [Constitutional Library](forums_and_routing.md#defa22-constitutional-library)،
   - [Constitutional Archive](forums_and_routing.md#defa21-constitutional-archive)،
@@ -21,9 +21,9 @@ Unreviewed draft from Def.A2.4, source SHA-256 `0df54c7d7bca8ab04794d6ff358e7395
 *سادہ الفاظ میں: لازمی ریکارڈ وہ معلومات محفوظ کرتا ہے جن کے بغیر آئینی نظام دوبارہ قائم نہیں کیا جا سکتا، بشمول منظوری اور تحویل کے ریکارڈ۔ اس کی مادی نقول ایک سے زیادہ خطوں میں رکھی جاتی ہیں تاکہ کوئی ایک آفت، ضبطی یا قبضہ انہیں مٹا نہ سکے۔*
 
 - **یہ کیا ہے**
-  - **دائرۂ کار میں:** [Subcore 17-D §4 Retention Classes and Physical Backup](../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) کی فہرست کے مطابق، [Forum Case Record](forums_and_routing.md#defa25-forum-case-record) کا کوئی غیر معمولی اندراج، یا [Constitutional Library](forums_and_routing.md#defa22-constitutional-library) یا [Constitutional Archive](forums_and_routing.md#defa21-constitutional-archive) کا رجسٹر یا اشاریہ، جس کا نقصان آئینی نظام پورا نہ کر سکے۔
+  - **دائرۂ کار میں:** [Subcore 15-D §4 Retention Classes and Physical Backup](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) کی فہرست کے مطابق، [Forum Case Record](forums_and_routing.md#defa25-forum-case-record) کا کوئی غیر معمولی اندراج، یا [Constitutional Library](forums_and_routing.md#defa22-constitutional-library) یا [Constitutional Archive](forums_and_routing.md#defa21-constitutional-archive) کا رجسٹر یا اشاریہ، جس کا نقصان آئینی نظام پورا نہ کر سکے۔
       - ہر [Constitutional Collision Record](interpretation_and_compliance.md#defi-i3-constitutional-collision-record) بھی لازمی ریکارڈ ہے۔
-      - منظوری کے سلسلے کے منظوری ریکارڈ اور [Chapter Twenty-Four §3.2 Custody Chain](../core_24.000_incorporation.md#32-custody-chain) کے مطلوبہ تحویل ریکارڈ بھی لازمی ریکارڈ ہیں۔
+      - منظوری کے سلسلے کے منظوری ریکارڈ اور [Chapter Twenty-Three §3.2 Custody Chain](../core_22.000_incorporation.md#32-custody-chain) کے مطلوبہ تحویل ریکارڈ بھی لازمی ریکارڈ ہیں۔
       - کسی بھی محور پر درجہ 5 یا اس سے اوپر کا [Standing Record](standing.md#defa312-standing-record) بھی لازمی ریکارڈ ہے ([Subcore 10-B §8.5 Physical Backup and Certified Copies](../subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies))۔ اس کی مادی نقلیں مختلف خطوں کے کم از کم تین الگ مقامات پر رکھی جاتی ہیں، تاکہ کوئی ایک آفت، ضبطی، قانونی حکم یا قبضہ ہر نقل تک نہ پہنچ سکے۔
       - ہر [Major Influencer](governance_architecture.md#defa-s47-major-influencer) کا ریکارڈ بھی لازمی ریکارڈ ہے ([Subcore 7-I §7.2 The Major-Influencer Record](../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record))۔
       - [Article XXVI-D](../core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) کے تحت غیر معمولی اختیارات کے ہر Act Record کو بھی لازمی ریکارڈ سمجھا جائے گا (*Act Records for Exceptional Powers*)۔

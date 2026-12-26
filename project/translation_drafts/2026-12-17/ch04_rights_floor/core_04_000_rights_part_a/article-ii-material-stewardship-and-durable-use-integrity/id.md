@@ -1,6 +1,6 @@
 <!-- locale: id -->
 <!-- source-file-sha256: 65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc -->
-<!-- canonical-section-sha256: b1f49c0d9a9e37c3e514dc8416b1dd5258aa95123033cbf55a744bf812f6842b -->
+<!-- canonical-section-sha256: a8205c6b03a7de8b98010bf0e8d60f90a0080035c549db75f36f3ed9b1f5947e -->
 <!-- source-title: Article II: Material Stewardship and Durable-Use Integrity -->
 <!-- source-anchor: #article-ii-material-stewardship-and-durable-use-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,4 +34,4 @@ Upaya yang sah berlangsung melalui [Tetrad Konstitusional](core_00.000_preamble.
 
 **Sertifikasi:** jika tindakan sistem atau lembaga memicu Pasal ini, sertifikasi keselarasan menilainya menurut [Subinti 8-B §6.7 Evaluasi Pengelolaan Material dan Penggunaan Tahan Lama](subcore_08.020_system_alignment_certification_evaluation.md#67-material-stewardship-and-durable-use-evaluation). Sertifikasi menerapkan batas minimum ini tanpa mempersempitnya.
 
-**Diserahkan kepada teks pelaksanaan:** Produk apa yang dicakup **Pasal II** (*Pengelolaan Material dan Integritas Penggunaan Tahan Lama*), siapa yang memenuhi syarat memperbaiki dan merawat, ambang pemicu kewajiban, serta pengaturan penitipan dan penghentian produk yang dihentikan ditentukan dalam teks pelaksanaan yang diadopsi menurut [Bab Dua Puluh Empat](core_24.000_incorporation.md).
+**Diserahkan kepada teks pelaksanaan:** Produk apa yang dicakup **Pasal II** (*Pengelolaan Material dan Integritas Penggunaan Tahan Lama*), siapa yang memenuhi syarat memperbaiki dan merawat, ambang pemicu kewajiban, serta pengaturan penitipan dan penghentian produk yang dihentikan ditentukan dalam teks pelaksanaan yang diadopsi menurut [Bab Dua puluh tiga](core_22.000_incorporation.md).

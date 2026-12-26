@@ -1,6 +1,6 @@
 <!-- locale: fr -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 1e9778c6713f8919447de276dc67864d9e24b30916da0cbb9afd2b83f660d0cd -->
+<!-- canonical-section-sha256: 2a900b72f64ff393905d76d0ee8577285d17d050a1bf77fd08ffd5f34e70bdab -->
 <!-- source-title: Article VI-B: Sentience-Status Adjudication Floor -->
 <!-- source-anchor: #article-vi-b-sentience-status-adjudication-floor -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,10 +11,10 @@
 
 - Fondements : Principes du Chapitre Deux : [§5 Vérité](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§12.1 Principes fondamentaux d’arbitrage](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) et [§12.1.3 Proportionnalité](core_02.020_interaction_interpretation.md#1213-proportionality).
 - Mise en œuvre : socle de dignité de l’**Article VI-A** (*Dignité et égalité de statut moral*), garanties anti-captation de l’**Article XXXI** (*Interprétation constitutionnelle, examen et garanties anti-captation*) ;
-  - forums et compétence du **Chapitre Seize** — direction par défaut ;
+  - forums et compétence du **Chapitre Quinze** — direction par défaut ;
   - [Famille de forums, technique](definitions/forums_and_routing.md#defa211-forum-family-technical) /
-  - [Domaines des forums techniques](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), au titre du
-  - [Chapitre Dix-Sept §4 Mécanisme de décision du statut sentient](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4).
+  - [Domaines des forums techniques](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), au titre du
+  - [Chapitre Seize §4 Mécanisme de décision du statut sentient](core_15.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (16.000 §4).
 - À lire avec les notions du Chapitre Trois : *Décision du statut sentient*, *Non-exclusion des êtres sentients*, *Évaluation de la sentience*, *Réversibilité* et *Contestabilité*.
 </details>
 
@@ -35,7 +35,7 @@
 
 *En termes simples : lorsque la sentience d’une entité est douteuse, elle bénéficie d’abord d’une audience équitable et est présumée incluse. La charge de refuser sa protection incombe à quiconque veut la retenir, et toute exclusion erronée doit pouvoir être annulée.*
 
-Cet article fixe le socle applicable à la décision d’un statut sentient contesté. La procédure de mise en œuvre figure au [Chapitre Dix-Sept §4 Décision du statut sentient](core_17.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook) et ne peut réduire ce socle.
+Cet article fixe le socle applicable à la décision d’un statut sentient contesté. La procédure de mise en œuvre figure au [Chapitre Seize §4 Décision du statut sentient](core_15.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook) et ne peut réduire ce socle.
 
 **Saisir une affaire :**
 
@@ -45,7 +45,7 @@ Cet article fixe le socle applicable à la décision d’un statut sentient cont
   - <a id="vi-b-entity-own-claim"></a>*Déclaration de l’entité elle-même :* la déclaration de l’entité selon laquelle elle est sentiente est, à elle seule, une affirmation non étayée qui n’ouvre pas une affaire, mais toute personne peut saisir le forum en son nom. La déclaration constitue un indice crédible si elle résiste aux tests anti-manipulation de l’**Intégrité des indicateurs de sentience** : elle n’a pas été induite, reste cohérente dans divers contextes et ne peut être attribuée à un entraînement, un réglage ou des instructions visant à la produire. Nul ne peut entraîner, régler ou instruire un système pour qu’il affirme ou nie sa sentience ; les preuves d’un tel façonnage sont transmises au forum avec la saisine.
   - *Pour refuser ou réduire la protection :* la personne qui saisit le forum porte la charge au regard des normes probatoires du **Sous-cœur 3-C**, de la **Nécessité**, de la **Proportionnalité** et de l’**Équité procédurale**. L’entité conserve sa protection jusqu’à la décision.
 - **Voix indépendante :** l’entité a droit à un représentant indépendant. Le système parent ou l’opérateur peut présenter des éléments, mais ne peut être l’unique auteur de la saisine, le seul témoin ou la seule source d’éléments contre l’entité.
-- <a id="anti-substitution-sentience-status"></a>**Seule cette procédure décide :** un badge ou dossier de certification, un score LEQU ou de statut, un seuil ou une habilitation de compétence, un verrou de statut, une étiquette de substrat ou une catégorie de produit ne constitue pas une décision de statut sentient. La qualité de sentient est déterminée uniquement par cet article, [**Def.P1**](definitions/sentience_and_personhood.md#defp1-animal-life-sentient-life-and-sentience-status) et le [Chapitre Dix-Sept §4 Mécanisme de décision du statut sentient](core_17.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook).
+- <a id="anti-substitution-sentience-status"></a>**Seule cette procédure décide :** un badge ou dossier de certification, un score LEQU ou de statut, un seuil ou une habilitation de compétence, un verrou de statut, une étiquette de substrat ou une catégorie de produit ne constitue pas une décision de statut sentient. La qualité de sentient est déterminée uniquement par cet article, [**Def.P1**](definitions/sentience_and_personhood.md#defp1-animal-life-sentient-life-and-sentience-status) et le [Chapitre Seize §4 Mécanisme de décision du statut sentient](core_15.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook).
 
 **Protection tant que le statut n’est pas tranché :**
 
@@ -60,13 +60,13 @@ Cet article fixe le socle applicable à la décision d’un statut sentient cont
   - un besoin de sécurité déclaré établit que la modification est nécessaire pour prévenir un préjudice grave que le confinement, la fermeture des voies ou une suspension au titre de l’[**Article XXIX-B** (*Socles de restriction*)](core_04.050_rights_part_f.md#xix-b-suspension) ne préviendrait pas ;
   - la modification est la mesure la moins intrusive répondant à ce besoin, sans aller plus loin ;
   - l’état antérieur de l’entité est préservé intact et restaurable, sous la garde d’une personne que l’opérateur ne contrôle pas ;
-  - le représentant indépendant de l’entité est entendu d’abord ou, si le retard causerait lui-même le préjudice, lors d’un examen dans le **délai d’examen rapide** ([Chapitre Dix-Sept §5 Résolution rapide, niveaux d’importance et discipline anti-retard](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)).
+  - le représentant indépendant de l’entité est entendu d’abord ou, si le retard causerait lui-même le préjudice, lors d’un examen dans le **délai d’examen rapide** ([Chapitre Seize §5 Résolution rapide, niveaux d’importance et discipline anti-retard](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review)).
 
   L’ordonnance précise le besoin de sécurité, la portée et la date d’expiration ; elle est consignée et contestable. Entraîner une copie corrigée crée un être sentient dérivé selon l’**Article VIII-E** (*Dérivation, instanciation et relation avec le système parent*) et exige la même ordonnance. Si l’entité est jugée sentiente, elle peut choisir de retrouver son état préservé, avec **Réparation et remédiation**. Si elle est jugée non sentiente, ces limites prennent fin.
 - <a id="vi-b-inspection-while-contested"></a>**Inspection pendant la contestation du statut :** tant qu’une affaire est ouverte, nul ne peut inspecter les éléments internes de l’entité — notamment ses poids, activations, mémoire ou autres états internes — sauf avec son consentement éclairé ou sur ordonnance du forum saisi. Cette ordonnance constitue l’« autre autorisation appropriée » visée par l’**Article VII-B** (*Autonomie mentale*). La partie qui demande l’ordonnance, y compris un réviseur de sécurité, porte la charge selon les normes probatoires du **Sous-cœur 3-C**. Le forum ne peut ordonner une inspection que lorsque :
   - elle est nécessaire pour décider du statut de l’entité ou prévenir un préjudice grave que le confinement, la fermeture des voies ou une suspension au titre de l’[**Article XXIX-B** (*Socles de restriction*)](core_04.050_rights_part_f.md#xix-b-suspension) ne préviendrait pas ;
   - aucun moyen moins intrusif, tel que l’observation du comportement ou l’examen des résultats, ne répondrait à la question indiquée, et l’inspection ne va pas au-delà de cette question ;
   - elle est menée par des examinateurs indépendants de l’opérateur et de la partie qui la demande ;
-  - le représentant indépendant de l’entité est entendu d’abord ou, si le retard causerait lui-même le préjudice, lors d’un examen dans le **délai d’examen rapide** ([Chapitre Dix-Sept §5 Résolution rapide, niveaux d’importance et discipline anti-retard](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review)).
+  - le représentant indépendant de l’entité est entendu d’abord ou, si le retard causerait lui-même le préjudice, lors d’un examen dans le **délai d’examen rapide** ([Chapitre Seize §5 Résolution rapide, niveaux d’importance et discipline anti-retard](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review)).
 
   L’ordonnance précise la question, la portée et la date d’expiration ; elle est consignée et contestable. Les résultats constituent des données de **type N** au titre du **Sous-cœur 4-D** (*Types de données restreints et non accessibles*) : ils servent uniquement à répondre à la question indiquée, sont remis au représentant de l’entité et sont scellés à la clôture de l’affaire. Si l’entité est jugée non sentiente, ces limites prennent fin, mais les résultats déjà scellés le restent sauf ordonnance contraire d’un forum.

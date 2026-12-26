@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 855b9613b6f972c34ef0707fe27387015586b224599c5fe9bada8efdc3d0b25a -->
+<!-- canonical-section-sha256: cd946dd5998dc7346552bf02826cb474261e632790b896e7783f680a31c488ed -->
 <!-- source-title: Article X-C: Stakeholder Role and Participation Rights -->
 <!-- source-anchor: #article-x-c-stakeholder-role-and-participation-rights -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -47,6 +47,6 @@
   - **第X-B条**（*統治への参加と投票権*）に基づく統治投票ロックは、それだけで利害関係者の発言権を制限しません。利害関係者の参加を停止または制限するには、条件を満たす場合、[12 §4.5](core_12.000_violation_consequences.md#45-special-locks)の**利害関係者参加資格ロック**など、**利害関係者参加**のロックが必要です。
 - **独立した監査および異議申立て：** 利害関係者の主体性、地位、参加の権利を、それが適用されるシステムだけで定義または制限してはなりません。これらの権利は、採択された実施文書に基づく独立した監査および異議申立ての対象です。
 - **排除への異議申立て：** 排除または発言権の過小評価に異議を唱える仕組みは、本章冒頭の**解釈ハブ** — 異議申立てと救済、監査と検証 — および採択された実施文書に従います。
-  - 領域横断の実施調整は、センティエント憲法の[第24章](core_24.000_incorporation.md)を通じて組み込まれ、次を含む.
-    - **CJS-24.110 §3** (実施間の信頼の完全性（共同運用モデル）);
+  - 領域横断の実施調整は、センティエント憲法の[第23章](core_22.000_incorporation.md)を通じて組み込まれ、次を含む.
+    - **CJS-23.110 §3** (実施間の信頼の完全性（共同運用モデル）);
     - [CJS-3.105 運用クラスター一覧](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) → [CJS-3.135 経路横断の統合運用](corpus_joint_structure/cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23).

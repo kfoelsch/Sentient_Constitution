@@ -1,4 +1,4 @@
-<!-- Locale: zh | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: a3507e5686198f85ed2ddb26dbc8a0748609f718825cc9c1faab71f2d397c597 | Source title: Article XXXI-A: Bounded Interpretive Mandate and Public Reasons | Source anchor: #article-xxxi-a-bounded-interpretive-mandate-and-public-reasons | AI-assisted, unreviewed -->
+<!-- Locale: zh | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: 49f357d9da328008566df77acc661e6ed4215781038b73023d37157fc77c6a06 | Source title: Article XXXI-A: Bounded Interpretive Mandate and Public Reasons | Source anchor: #article-xxxi-a-bounded-interpretive-mandate-and-public-reasons | AI-assisted, unreviewed -->
 
 #### 第XXXI-A条：有限解释权限与公开理由
 
@@ -11,7 +11,7 @@
 
 *通俗地说：宪法论坛只裁定宪法问题，不能悄然扩大职权范围或关闭质疑渠道。每项有约束力的裁定都必须及时公布，并提供真实理由和相关证据，以便提出质疑。*
 
-宪法论坛只能就有限事项作出有约束力的解释裁定：宪法范围、与权利底线的相容性、拟议修正是否削弱本宪法的核心保护，以及第一章至第十四章（包括第四章基本权利）下的冲突解决。关于修正案的判断须在公开意见期结束后作出，并适用[Chapter Twenty-One §4](core_21.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity)与[Chapter Twenty-Two §3.2](core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window)。
+宪法论坛只能就有限事项作出有约束力的解释裁定：宪法范围、与权利底线的相容性、拟议修正是否削弱本宪法的核心保护，以及第一章至第十四章（包括第四章基本权利）下的冲突解决。关于修正案的判断须在公开意见期结束后作出，并适用[Chapter Twenty §4](core_19.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity)与[Chapter Twenty-One §3.2](core_20.000_amendment_ratification.md#32-proposal-hearing-and-comment-window)。
 
 宪法论坛及其合议庭不得取得无限制的政策控制权或运营指挥权，不得声称可以缩减不可谈判的保护、最终扩大自身管辖权、暂停质疑途径，或取代指定的实施负责人；只有宪法问题本身依照权限层级和内部架构要求作出相应认定时，才可例外。除非宪法问题本身要求认定，论坛不得以宪法解释为由接管实施职责。
 

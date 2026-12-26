@@ -1,6 +1,6 @@
 <!-- locale: id -->
 <!-- source-file-sha256: 30aaee79b095b24cbd057860d84040a195bccddc41fef8d7cb3a85d30ee36501 -->
-<!-- canonical-section-sha256: b7f81fa4093649afedb1449f73a318b649e120f09691ad4b4ba5bb2f9c4ab0a9 -->
+<!-- canonical-section-sha256: 1214656add031928ceb02b4a24561889a28a36feaf97d0ef1d5a22353ed3e632 -->
 <!-- source-title: Article XXIV-D: Open Formats and Standards -->
 <!-- source-anchor: #article-xxiv-d-open-formats-and-standards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -31,7 +31,7 @@ Pasal ini menetapkan batas dasar format terbuka bagi sistem:
 
   Kemudahan, penghematan biaya operator, atau kedudukan pihak lama tidak dengan sendirinya membenarkan format tertutup. Format tertutup yang dampak utamanya menghalangi keluar atau beralih bertentangan dengan **Pasal XXIV-C** (*Aturan Anti-Penguncian*).
 - **Transisi Adopsi:** Sistem yang sudah beroperasi saat subpasal ini pertama kali berlaku harus mengungkapkan rencana migrasi dan memenuhi kewajiban interoperabilitas, format internal, serta data publik dalam **satu tahun** sebagai ketentuan baku.
-  - Para pengadopsi dapat menetapkan masa Transisi Adopsi yang berbeda untuk kelas sistem tertentu, dengan alasan yang dipublikasikan, melalui penggabungan [Bab Dua Puluh Empat](core_24.000_incorporation.md).
+  - Para pengadopsi dapat menetapkan masa Transisi Adopsi yang berbeda untuk kelas sistem tertentu, dengan alasan yang dipublikasikan, melalui penggabungan [Bab Dua puluh tiga](core_22.000_incorporation.md).
   - Perpanjangan dalam keadaan yang meringankan hanya dapat diberikan melalui alasan terdokumentasi, dapat ditinjau, dan berbatas waktu berdasarkan persyaratan pembenaran yang berlaku.
   - Kewajiban keluar tidak tunduk pada Transisi Adopsi.
 - **Cakupan dan batas:**

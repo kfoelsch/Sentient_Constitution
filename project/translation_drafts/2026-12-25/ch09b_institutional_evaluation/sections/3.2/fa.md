@@ -1,6 +1,6 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 7f665ed36c7dac273d11a814461ee7debb2a77c7df98e6e1736f2f6a31491961 -->
-<!-- canonical-section-sha256: 4285e5696d4dcdaa0166c9ed25198a2bffc4ef144666f54c5ce60d768580fc45 -->
+<!-- source-file-sha256: 6cb8f8dddc6ac7e990564b14b443487af3d736dd69a61c1f05da45344415d567 -->
+<!-- canonical-section-sha256: 8f4930a3813b13dce86a5455f668d90e5802d99a9823989786f87c6b9c2a9184 -->
 <!-- source-title: 3.2 Scaling by Class -->
 <!-- source-anchor: #32-scaling-by-class -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -9,7 +9,7 @@
 
 #### 3.2 مقیاس‌بندی بر پایه طبقه
 
-طبقه نهاد همانند [زیربخش 8-B §3.2 چگونگی مقیاس‌بندی هر ارزیابی بر پایهٔ کلاس سیستم](subcore_08.020_system_alignment_certification_evaluation.md#32-how-system-class-scales-every-evaluation) عمق شواهد، استقلال بررسی، فاصله پیش‌فرض گواهی و افشا در سابقه گواهی نهادی را تعیین می‌کند. فاصله‌های گواهی در [فصل 17 §5 حل‌وفصل به‌موقع، سطوح اهمیت و انضباط ضدتأخیر](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (*تناوب بررسی*) آمده‌اند. سند پذیرنده می‌تواند فاصله کوتاه‌تر تعیین کند و شمار گواهی‌های موقت مجدد بدون ایراد را تعیین می‌کند.
+طبقه نهاد همانند [زیربخش 8-B §3.2 چگونگی مقیاس‌بندی هر ارزیابی بر پایهٔ کلاس سیستم](subcore_08.020_system_alignment_certification_evaluation.md#32-how-system-class-scales-every-evaluation) عمق شواهد، استقلال بررسی، فاصله پیش‌فرض گواهی و افشا در سابقه گواهی نهادی را تعیین می‌کند. فاصله‌های گواهی در [فصل 16 §5 حل‌وفصل به‌موقع، سطوح اهمیت و انضباط ضدتأخیر](core_15.000_forum_families_escalation_timeliness_support.md#review-cadence) (*تناوب بررسی*) آمده‌اند. سند پذیرنده می‌تواند فاصله کوتاه‌تر تعیین کند و شمار گواهی‌های موقت مجدد بدون ایراد را تعیین می‌کند.
 
 - **طبقات A، B و C:** هر هشت مورد در [§4 ارزیابی گواهی کل نهاد](#4-whole-institution-certification-evaluation) با شواهد و استقلال متناسب با طبقه.
 - **طبقه L:** همان هشت مورد، ساده‌شده، با سوابق ساده‌تر و فاصله پیش‌فرض بلندتر هرجا [حکمرانی مقیاس‌بندی‌شده برحسب طبقه‌بندی](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) اجازه دهد. هسته بررسی طبقه L منشور نهادی در برابر عمل، نقشه نقش‌ها، بیانیه بررسی تشکیل و به‌روز بودن گواهی سامانه‌های مورد ارجاع است. هیچ موردی حذف نمی‌شود و مورد بی‌یافته در یک خط بیان می‌شود.

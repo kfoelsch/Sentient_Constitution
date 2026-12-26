@@ -1,6 +1,6 @@
 <!-- locale: pt -->
 <!-- source-file-sha256: dfa46f4b26fe27ebe63d0d38e6cc56560a0ed7f7d8c49cdafa02d1c212c4f11b -->
-<!-- canonical-section-sha256: 85a28183cb21c0f1803ad212545c07511ea17fdec4a5b649bf8b31cc8ea36ca4 -->
+<!-- canonical-section-sha256: d666bb4a285daed72fdb42830f3029e4f72dc8dfead34a47657def41dfa5e081 -->
 <!-- source-title: Article XXIII-C: Step-Up to Higher-Obligation Regimes -->
 <!-- source-anchor: #article-xxiii-c-step-up-to-higher-obligation-regimes -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,5 +34,5 @@ Quando aumentam o impacto, a dependência, a irreversibilidade ou a integração
 - A transição deve avançar rumo aos requisitos completos do **Artigo XIX-A** (*Governança do Ciclo de Vida e Separação de Ambientes*) e da **CS-4.345 §7** (*Sistemas Não Experimentais*).
 - Durante a transição, aplicam-se salvaguardas provisórias proporcionais ao risco atual.
 - O tratamento de sandbox não pode continuar para funções cujos efeitos no mundo real excedam materialmente as condições do sandbox.
-- A transição deve ser concluída dentro do limite máximo da faixa correspondente à classe do sistema (7 dias para a Classe A, 14 para B, 30 para C, 60 para L, 90 para P), aplicando-se o prazo mais rigoroso — o da classe atual do sistema ou o de uma classe superior para a qual um contestante ou fórum apresente evidências iniciais críveis ([Capítulo Dezessete §5 Resolução Oportuna, Faixas de Materialidade e Disciplina Contra Atrasos](core_17.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Classificação de urgência e escala de tempo*)).
+- A transição deve ser concluída dentro do limite máximo da faixa correspondente à classe do sistema (7 dias para a Classe A, 14 para B, 30 para C, 60 para L, 90 para P), aplicando-se o prazo mais rigoroso — o da classe atual do sistema ou o de uma classe superior para a qual um contestante ou fórum apresente evidências iniciais críveis ([Capítulo Dezesseis §5 Resolução Oportuna, Faixas de Materialidade e Disciplina Contra Atrasos](core_15.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Classificação de urgência e escala de tempo*)).
 - Se o sistema não tiver classe, se a classe estiver em disputa ou se o sistema tiver ultrapassado a classe atribuída, a transição deve ser concluída em **14 dias** (o limite máximo da Faixa B).

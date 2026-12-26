@@ -5,7 +5,7 @@ Rascunho de tradução não revisado. Fonte inglesa `definitions/forums_and_rout
 <details>
 <summary><strong>Rastro</strong></summary>
 
-- Responsável: [Capítulo Dezesseis §5.7 Guarda dos Registros de Casos dos Fóruns](../core_16.000_forum.md#57-keeping-forum-case-records) (16.000 §5.7). Ler com [Subcore 17-D §5 Biblioteca Constitucional e Arquivo Constitucional](../subcore_17.040_forum_record_retention_custody.md#5-constitutional-library-and-constitutional-archive).
+- Responsável: [Capítulo Quinze §5.7 Guarda dos Registros de Casos dos Fóruns](../core_15.000_forum.md#57-keeping-forum-case-records) (15.000 §5.7). Ler com [Subcore 15-D §5 Biblioteca Constitucional e Arquivo Constitucional](../subcore_16.040_forum_record_retention_custody.md#5-constitutional-library-and-constitutional-archive).
 - Ler com: [Arquivo Constitucional](forums_and_routing.md#defa21-constitutional-archive), [Registro Essencial](forums_and_routing.md#defa24-essential-record), [Registro de Caso do Fórum](forums_and_routing.md#defa25-forum-case-record) e [Auditabilidade](transparency_and_audit.md#defo11-auditability).
 
 </details>
@@ -16,7 +16,7 @@ Rascunho de tradução não revisado. Fonte inglesa `definitions/forums_and_rout
 
 - **O que é**
   - **No escopo**
-    - **Abrange:** A coleção publicada de entradas de [Registros de Caso do Fórum](forums_and_routing.md#defa25-forum-case-record), decisões, registros fundamentados e normas compartilhadas que pertencem à classe de acesso público conforme [Subcore 17-D §3 Classes de Acesso](../subcore_17.040_forum_record_retention_custody.md#3-access-classes). Também mantém um marcador de situação para cada item guardado no [Arquivo Constitucional](forums_and_routing.md#defa21-constitutional-archive). Uma pessoa custodiante independente da família de fóruns que produziu as entradas mantém a biblioteca, que guarda a cópia física das entradas públicas não rotineiras.
+    - **Abrange:** A coleção publicada de entradas de [Registros de Caso do Fórum](forums_and_routing.md#defa25-forum-case-record), decisões, registros fundamentados e normas compartilhadas que pertencem à classe de acesso público conforme [Subcore 15-D §3 Classes de Acesso](../subcore_16.040_forum_record_retention_custody.md#3-access-classes). Também mantém um marcador de situação para cada item guardado no [Arquivo Constitucional](forums_and_routing.md#defa21-constitutional-archive). Uma pessoa custodiante independente da família de fóruns que produziu as entradas mantém a biblioteca, que guarda a cópia física das entradas públicas não rotineiras.
     - **Regra:** Publicar na classe de acesso público da Biblioteca Constitucional os Registros de Caso do Fórum, as decisões e os materiais compartilhados.
     - **Não é defesa:** Material selado não se torna público apenas por pertencer a um caso.
   - **Fora do escopo:** O Arquivo Constitucional; material retido por restrição legal; a custódia do [Registro Permanente](standing.md#defa312-standing-record) conforme [Subcore 10-B §7 Custódia de Registros e Autoridade para Abertura](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority); e os sistemas internos de trabalho do fórum.

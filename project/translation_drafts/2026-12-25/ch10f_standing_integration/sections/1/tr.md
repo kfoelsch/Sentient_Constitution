@@ -1,6 +1,6 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: 49f645030920b11f2b721a885aff1d23f1fb3adb6e56fcbc25ca1f2389e8038b -->
-<!-- canonical-section-sha256: 3db473e6600765c097db93deb06e23fcb8497587d12ad4c544cc5e9d9edb75c5 -->
+<!-- source-file-sha256: b0e50d974aad8a2dca24f0a82fd224d9bcecdc653fed7e81e84ce673043bfbe8 -->
+<!-- canonical-section-sha256: 2554df40a87f4e8a6eae4e04967353d200da97cecf724766ab9a3638e807e029 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -35,7 +35,7 @@
   - [Bölüm On Üç](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) son etkiyi, geri yüklemeyi ve uygulamayı içerir.
 - İhlal Ekseni 7–9 koltuklarındaki uygun Statü Kaydı [Bölüm On Dört](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)’e gider; orada yalnızca Anayasaya Aykırı Davranış tanımı (ACMD) kararlaştırılır.
   - Bir vaka [Alt öz 14-A §3 Örüntü Uygulamaları ve Ölçüt Yönlendirmesi](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity) içindeki bir saldırı ailesine benziyorsa, bu dosya yalnızca doğrulanmış Statü Kaydına dayanarak duyarlı varlığın erişimi kısıtlı bir yoldan dışlanıp dışlanmayacağına karar verir. Bölüm On Dört ACMD’yi ayrı kararlaştırır.
-- [Bölüm On Altı](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) forumları bu kararları denetler. Süreç hatasını veya önemli yeni olguları doğrulayan forum, Statü Kaydını bir yana koyabilir ya da güncellenmesini, düzeltilmesini veya yenisiyle değiştirilmesini isteyebilir ([§3.5 Değişiklik Yalnızca Onuncu Bölümden Gelir](#35-changes-come-only-through-chapter-ten)).
+- [Bölüm On beş](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) forumları bu kararları denetler. Süreç hatasını veya önemli yeni olguları doğrulayan forum, Statü Kaydını bir yana koyabilir ya da güncellenmesini, düzeltilmesini veya yenisiyle değiştirilmesini isteyebilir ([§3.5 Değişiklik Yalnızca Onuncu Bölümden Gelir](#35-changes-come-only-through-chapter-ten)).
 
 **Kapsam:** Bu dosya şu sırayla çalışır ve [§4.4 İşleme Sırası](#44-processing-order) tam diziyi belirler:
 

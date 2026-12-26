@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: a65cee7fa5f3886c663598e35f2f2561e5b6ab90cadc4ed5ee58dd8c35b1412f -->
-<!-- canonical-section-sha256: 0879c91b0476429d6f426e21e753ea9db7612e125b0b00e57b4ea59f9a796226 -->
+<!-- source-file-sha256: 9ffb8721f5749e24001a2a2d6a1cfe664ff0c7f0f5e081d97b2040032968904e -->
+<!-- canonical-section-sha256: 96697e184208164cb5dc1f729969b81762c71e07fa63b6ad5e958db96c8dfa11 -->
 <!-- source-title: 4.5 Practice Licenses and Practice Clearances -->
 <!-- source-anchor: #45-practice-licenses-and-practice-clearances -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,14 +19,14 @@
   - **风险认定（公共风险办公室）：**
     - **认定依据：**
       - [副编7-E 公共风险办公室](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office)已公布指定行为类别的风险认定。
-      - 认定采用[第十七章 §3.2 技术论坛领域](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)在**CF-16.440**（*技术专门论坛与专门委员会*）下维护的共享测量标准。
+      - 认定采用[第十六章 §3.2 技术论坛领域](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)在**CF-15.440**（*技术专门论坛与专门委员会*）下维护的共享测量标准。
       - 认定按[副编7-D §5 置信阶梯](subcore_07.040_public_information_office.md#5-the-confidence-ladder)说明办公室的置信程度。
     - **认定说明与作用：**
       - 认定须说明行为存在通向无法判断或规避风险者所受伤害的可信因果路径，即从行为到伤害可理解、可追踪的路线，并说明伤害严重程度。
       - 认定对每项列明行为和执业层级评估披露、登记、受保护称谓、接纳或雇用的运营方义务或学员监督能否保护风险承担者。
       - 认定是评估，本身不要求任何事项，也不限制任何人。
   - **能力与执业层级（技术论坛）：**
-    - [第十七章 §3.2 技术论坛领域](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)下的技术专门论坛说明行为所需能力并指定执业层级。
+    - [第十六章 §3.2 技术论坛领域](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)下的技术专门论坛说明行为所需能力并指定执业层级。
     - 仅当认定显示严重或不可逆身体伤害时指定许可证，例如手术或电气作业。
     - 对真实但较轻的伤害指定许可，例如美容中的化学灼伤或感染、食品处理中的食源性疾病。
  - **检验与审查：**
@@ -45,7 +45,7 @@
     - **错过及变更审查：**
       - **错过审查：** 要求不因此终止、降低或默认续期（[第二章 §15.7 错过期限须上报](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate)）：
         - 要求维持原状，受其约束者期间可质疑；
-        - 审查立即依[第二十章 §8 公共职能连续性与交接](core_20.000_governance.md#8-continuity-of-public-functions-and-handover)沿办公室交接线转移，无须命令；
+        - 审查立即依[第十九章 §8 公共职能连续性与交接](core_18.000_governance.md#8-continuity-of-public-functions-and-handover)沿办公室交接线转移，无须命令；
         - 受影响者包括须持证或许可者可指出错过，交接争议交论坛；以及
         - 错过审查须公布，发现失职或其他不当行为时办公室及负责人员承担地位后果。
       - 新认定较低时，因伤害较轻或较轻措施现可保护，要求相应降至许可或取消。认定较高时，采用方仅可依公布途径提高要求。

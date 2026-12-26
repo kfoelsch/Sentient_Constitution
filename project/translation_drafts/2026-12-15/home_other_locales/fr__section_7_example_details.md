@@ -12,7 +12,7 @@ Comparez l’acte tel qu’il est présenté à sa substance. Une exigence est c
 
 <!-- §7.2 canonical home and owner floor -->
 
-Le lieu canonique de ce groupe est le sous-noyau 3-O de Participation. Le chapitre vingt §6.3 fixe le minimum de gouvernance de l’exigence composée. [3-O](../../../../subcore_03.090_band_participation.md#subcore-3-o-participation-definitions) · [§6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice)
+Le lieu canonique de ce groupe est le sous-noyau 3-O de Participation. Le chapitre dix-neuf §6.3 fixe le minimum de gouvernance de l’exigence composée. [3-O](../../../../subcore_03.090_band_participation.md#subcore-3-o-participation-definitions) · [§6.3](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice)
 
 <!-- §7.2 Anti-bypass. Current-source candidate, unreviewed. -->
 

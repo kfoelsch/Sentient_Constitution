@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Связи и основания</span></strong></summary>
 
-- [§19.1.2](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) · [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries)
+- [§19.1.2](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) · [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [19-E §3](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries)
 </details>
 
 <br>
@@ -31,4 +31,4 @@
 - Органы публикуют правила после службы соразмерно материальному интересу. Роль или выгода по рассмотренному делу запрещена до конца ожидания или опубликованного независимого разрешения.
 - Обычно пять лет с последнего участия. Можно дольше, короче лишь при низком интересе с опубликованными причинами. После публичной первичной роли нельзя пять лет со дня ухода занимать платную или бесплатную частную первичную роль в учреждении C и выше, даже без рассмотрения его дел. Действует больший срок, второй сокращать нельзя. [2 §17.9](core_02.050_governance_incentive_application.md#179-private-primary-roles)
 
-Публичные облигации, обязательные как оплата членов собрания по 18 §10.2, не конфликт в публичных финансах. Иное владение государственным долгом регулирует эта подстатья. [18 §10.2](core_18.000_assemblies.md#102-the-bond-part)
+Публичные облигации, обязательные как оплата членов собрания по 18 §10.2, не конфликт в публичных финансах. Иное владение государственным долгом регулирует эта подстатья. [18 §10.2](core_16.000_assemblies.md#102-the-bond-part)

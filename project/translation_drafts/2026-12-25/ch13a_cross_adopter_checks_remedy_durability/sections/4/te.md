@@ -1,6 +1,6 @@
 <!-- locale: te -->
 <!-- source-file-sha256: 3040c5f0ddd783ee134dfdb4412189759d9653276fd314579ca0ce9de5eb8b03 -->
-<!-- canonical-section-sha256: 109c90f77e2380ae16344a654068f69b3eac3eea682bb89ba3c6c489dbbef5fd -->
+<!-- canonical-section-sha256: 57bdb30dbe3d1d5fa1330cb41795e63e51c8bfabf3a2e6741ba1b238bddc8042 -->
 <!-- source-title: 4. Remedy-System Durability and Parity -->
 <!-- source-anchor: #4-remedy-system-durability-and-parity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -16,7 +16,7 @@
 
 </details>
 
-<strong><span style="color: #2563eb;">అమలు:</span></strong> [పరిహార వ్యవస్థలు, సంస్థాగత న్యాయ నివారణ సామర్థ్యం](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+<strong><span style="color: #2563eb;">అమలు:</span></strong> [పరిహార వ్యవస్థలు, సంస్థాగత న్యాయ నివారణ సామర్థ్యం](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity).
 
 *సరళంగా చెప్పాలంటే పరిహార సంస్థలకు నిజమైన సిబ్బంది, డబ్బు, స్వతంత్రత అవసరం. లాక్‌లు, అమలుకు ఎంత నిధి ఉంటుందో పరిహారానికీ కనీసం అంత ఉండాలి.*
 
@@ -48,11 +48,11 @@
 
 ఆ వ్యవస్థలు దిగువ ప్రమాణాలను పాటించాలి, ప్రతి సంస్థకు సొంత పాత్ర ఉంది:
 
-- **సమయం:** [అధ్యాయం పదిహేడు §5 సకాల పరిష్కారం, ప్రాముఖ్యత స్థాయులు, ఆలస్య నిరోధం](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) శ్రేణి మైలురాళ్లు, ప్రక్రియ దశల కాలాలు.
-- **సామర్థ్యం, కొలత:** [సాంకేతిక వేదిక పరిధులు](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) కింద ప్రచురిత సామర్థ్య, కొలత, మైలురాయి ప్రమాణాలు. సాంకేతిక వేదికలు వాటిని నిర్ణయించి నిర్వహిస్తాయి, పరిహార వ్యవస్థలు లేదా సంస్థలకు ఆదేశ శ్రేణి కావు.
-- **పనితీరు బాధ్యత:** సిబ్బంది, నిధులు, పెండింగ్, వారసత్వం, పనితీరుకు జవాబుదారీ [ప్రధాన ప్రయోజనాలు](core_16.000_forum.md#4-default-venue-and-primary-stakes) వేదిక కుటుంబానికే ఉంటుంది:
-  - సాధారణంగా [సంస్థాగత](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) వేదికలు; లేదా
-  - స్వాధీనం, ప్రక్రియ వైఫల్యం లేదా వ్యవస్థ సరిపోలిక పతనం ప్రధానమైనప్పుడు [సమగ్రత](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) వేదికలు.
+- **సమయం:** [అధ్యాయం పదహారు §5 సకాల పరిష్కారం, ప్రాముఖ్యత స్థాయులు, ఆలస్య నిరోధం](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) శ్రేణి మైలురాళ్లు, ప్రక్రియ దశల కాలాలు.
+- **సామర్థ్యం, కొలత:** [సాంకేతిక వేదిక పరిధులు](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) కింద ప్రచురిత సామర్థ్య, కొలత, మైలురాయి ప్రమాణాలు. సాంకేతిక వేదికలు వాటిని నిర్ణయించి నిర్వహిస్తాయి, పరిహార వ్యవస్థలు లేదా సంస్థలకు ఆదేశ శ్రేణి కావు.
+- **పనితీరు బాధ్యత:** సిబ్బంది, నిధులు, పెండింగ్, వారసత్వం, పనితీరుకు జవాబుదారీ [ప్రధాన ప్రయోజనాలు](core_15.000_forum.md#4-default-venue-and-primary-stakes) వేదిక కుటుంబానికే ఉంటుంది:
+  - సాధారణంగా [సంస్థాగత](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) వేదికలు; లేదా
+  - స్వాధీనం, ప్రక్రియ వైఫల్యం లేదా వ్యవస్థ సరిపోలిక పతనం ప్రధానమైనప్పుడు [సమగ్రత](core_15.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) వేదికలు.
 
 ఇవి సవాలు లేదా పరిహారాన్ని నిర్వీర్యం చేస్తాయని ముందే ఊహించగలిగితే నియమ ఉల్లంఘన:
 
@@ -64,7 +64,7 @@
   - ఒక బలహీన కార్యాలయంపై ఆధారపడటం; లేదా
   - నిరంతర మైలురాళ్ల వైఫల్యం.
 
-**సమగ్రత**, **రాజ్యాంగ**, **పర్యావరణ** వేదిక బెంచీలు లేదా జీవి స్థితి తీర్పులు వినే **సాంకేతిక వేదిక రంగాల** బెంచీలకు తక్కువ నియామకం ఈ విభాగం కింద దృఢత్వ వైఫల్యం. [అధ్యాయం ఇరవై §3.2.5 వేదిక నియామక స్వతంత్రత అవసరం](core_20.000_governance.md#325-forum-appointment-independence-requirement)తో కలిపి చదవాలి.
+**సమగ్రత**, **రాజ్యాంగ**, **పర్యావరణ** వేదిక బెంచీలు లేదా జీవి స్థితి తీర్పులు వినే **సాంకేతిక వేదిక రంగాల** బెంచీలకు తక్కువ నియామకం ఈ విభాగం కింద దృఢత్వ వైఫల్యం. [అధ్యాయం పంతొమ్మిది §3.2.5 వేదిక నియామక స్వతంత్రత అవసరం](core_18.000_governance.md#325-forum-appointment-independence-requirement)తో కలిపి చదవాలి.
 
 <a id="remedy-parity-funding-minimum"></a>
 **పరిహార సమానత్వ నిధుల కనీసం.** స్వీకర్త నిర్వహించే ప్రతి వ్యవస్థ తరగతికి:
@@ -74,7 +74,7 @@
   - **ప్రజా గణాంకాలు:** నిష్పత్తిని [పన్నెండవ అధ్యాయం §3.4 పరిహార సమానత్వం, నిరోధ ముందస్తు షరతులు](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) హెచ్చరిక గణాంకాలతో ప్రచురించాలి.
 - **సమానత్వ వ్యత్యాసం, హెచ్చరిక:**
   - **సమానత్వం నుంచి వైదొలగడం:** స్వీకర్త తప్పుకుంటే:
-    - [అధ్యాయం ఇరవై §5.1 సంరక్షణ దిశానిర్దేశం](core_20.000_governance.md#51-stewardship-direction) కింద కారణాలు నమోదు చేసి; మరియు
+    - [అధ్యాయం పంతొమ్మిది §5.1 సంరక్షణ దిశానిర్దేశం](core_18.000_governance.md#51-stewardship-direction) కింద కారణాలు నమోదు చేసి; మరియు
     - సమీకరణ రికార్డులో పరిహార ఆరంభం, పునరుద్ధరణ సమీక్ష తమ శ్రేణి గడువులు పాటిస్తున్నాయని చూపాలి.
   - **సమానత్వం, హెచ్చరిక వేరు:**
     - బడ్జెట్ సమానత్వం ప్రేరేపిత [పన్నెండవ అధ్యాయం §3.4 పరిహార సమానత్వం, నిరోధ ముందస్తు షరతులు](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) హెచ్చరికను మన్నించదు; మరియు

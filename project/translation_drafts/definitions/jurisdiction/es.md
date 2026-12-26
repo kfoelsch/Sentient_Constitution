@@ -5,15 +5,15 @@ Borrador de traducción asistida por IA, sin revisar y no publicado. Fuente ingl
 <details>
 <summary><strong>Rastro</strong></summary>
 
-- Responsable: [Capítulo Dieciséis §4](../core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4); leer junto con [Capítulo Dieciséis §6](../core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (16.000 §6) y [Capítulo Diecisiete §4](../core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4).
+- Responsable: [Capítulo Quince §4](../core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4); leer junto con [Capítulo Quince §6](../core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (15.000 §6) y [Capítulo Dieciséis §4](../core_15.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (16.000 §4).
 - Leer junto con:
   - [Enrutamiento según los intereses principales](forums_and_routing.md#defa214-primary-stakes-routing),
   - [Registro de caso del foro](forums_and_routing.md#defa25-forum-case-record),
   - [Adjudicación y resolución de disputas](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution),
   - [Determinación sobre el fondo](accountability_and_redress.md#defa-s113-merits-determination),
   - [Impugnabilidad](accountability_and_redress.md#defa-s16-contestability);
-  - [Capítulo Veinticuatro](../core_24.000_incorporation.md) (24.000) y
-  - [Capítulo Veintitrés](../core_23.000_expansion_supremacy.md) (23.000) (*exigibilidad para adoptantes y autoridad jurídica externa; no se define aquí*).
+  - [Capítulo Veintitrés](../core_22.000_incorporation.md) (23.000) y
+  - [Capítulo Veintidós](../core_21.000_expansion_supremacy.md) (22.000) (*exigibilidad para adoptantes y autoridad jurídica externa; no se define aquí*).
 
 </details>
 
@@ -23,27 +23,27 @@ Borrador de traducción asistida por IA, sin revisar y no publicado. Fuente ingl
 
 - **Qué es**
   - **Dentro del ámbito:**
-    - **Abarca:** La autoridad de un foro o una familia de foros para conocer un asunto y decidirlo, incluidas las órdenes provisionales que acompañan esa decisión, según la asignación del [Capítulo Dieciséis](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) mediante sede predeterminada, enrutamiento por intereses principales, traslado, acumulación, certificación y enrutamiento de respaldo. La jurisdicción:
+    - **Abarca:** La autoridad de un foro o una familia de foros para conocer un asunto y decidirlo, incluidas las órdenes provisionales que acompañan esa decisión, según la asignación del [Capítulo Quince](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) mediante sede predeterminada, enrutamiento por intereses principales, traslado, acumulación, certificación y enrutamiento de respaldo. La jurisdicción:
       - la asignan esta Constitución y las reglas de los foros adoptadas conforme a ella; nunca la declara por sí mismo el foro ni la confiere la presentación, el consentimiento o la elección de foro de una parte;
       - se limita al asunto y a las medidas que cubre la asignación; y
       - es distinta de la pericia, la capacidad y la independencia, que se miden en otros ámbitos. Tener una no crea, elimina ni sustituye otra.
     - **Regla:** Determinar la autoridad de la familia de foros para conocer y decidir el asunto, incluidas las órdenes provisionales aplicables.
     - **No es una defensa:** El título de un caso, por sí solo, no establece la jurisdicción.
-  - Una cuestión que el Capítulo Dieciséis reserva a otra familia de foros, o al Subcore 10-B, Subcore 10-F o Capítulo Catorce, permanece bajo la competencia de su titular. Un foro con jurisdicción sobre el asunto la remite, la envía para que se dicte resolución o suspende el trámite.
+  - Una cuestión que el Capítulo Quince reserva a otra familia de foros, o al Subcore 10-B, Subcore 10-F o Capítulo Catorce, permanece bajo la competencia de su titular. Un foro con jurisdicción sobre el asunto la remite, la envía para que se dicte resolución o suspende el trámite.
   - **Fuera del ámbito:**
     - la pericia, capacidad o independencia de un foro;
     - quién puede presentar o impugnar un asunto;
     - la asignación de expedientes y la programación dentro de una familia;
-    - cuándo esta Constitución es exigible frente a un adoptante o a quien no la haya adoptado ([Capítulo Veinticuatro](../core_24.000_incorporation.md)); y
-    - la autoridad legítima de un sistema jurídico externo o regulador sobre un asunto o un adoptante ([Capítulo Veintitrés](../core_23.000_expansion_supremacy.md)).
+    - cuándo esta Constitución es exigible frente a un adoptante o a quien no la haya adoptado ([Capítulo Veintitrés](../core_22.000_incorporation.md)); y
+    - la autoridad legítima de un sistema jurídico externo o regulador sobre un asunto o un adoptante ([Capítulo Veintidós](../core_21.000_expansion_supremacy.md)).
 <a id="jurisdiction-a"></a>
 - **Cómo medir y evaluar**
   - **Medida principal:** Familias de medición de rendición de cuentas y puntualidad.
 
-    **Evaluación principal:** Para cada asunto, comprobar que el foro puede señalar la asignación del Capítulo Dieciséis que se lo atribuyó: sede predeterminada o ruta por intereses principales, traslado o acumulación, certificación o enrutamiento de respaldo. Comparar el alcance de esa asignación con lo que el foro realmente decidió u ordenó, incluidas las medidas provisionales y cualquier cuestión reservada a otro titular.
+    **Evaluación principal:** Para cada asunto, comprobar que el foro puede señalar la asignación del Capítulo Quince que se lo atribuyó: sede predeterminada o ruta por intereses principales, traslado o acumulación, certificación o enrutamiento de respaldo. Comparar el alcance de esa asignación con lo que el foro realmente decidió u ordenó, incluidas las medidas provisionales y cualquier cuestión reservada a otro titular.
 <a id="jurisdiction-c"></a>
 - **Qué debe cumplirse**
-  - Un foro solo puede conocer y decidir los asuntos que le asigne el Capítulo Dieciséis, y únicamente dentro del alcance de esa asignación. La revisión independiente de respaldo del Capítulo Dieciséis se aplica cuando, de otro modo, un foro juzgaría su propia autoridad.
+  - Un foro solo puede conocer y decidir los asuntos que le asigne el Capítulo Quince, y únicamente dentro del alcance de esa asignación. La revisión independiente de respaldo del Capítulo Quince se aplica cuando, de otro modo, un foro juzgaría su propia autoridad.
   - **Falla principal:** se da cualquiera de estas condiciones:
     - un foro decide u ordena más allá de su asignación;
     - reclama un asunto por el título del caso, el consentimiento de las partes, incentivos de financiación o conveniencia administrativa;

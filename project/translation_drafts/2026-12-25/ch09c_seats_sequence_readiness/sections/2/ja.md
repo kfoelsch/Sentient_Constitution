@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
-<!-- canonical-section-sha256: 2ddbb76f45a225e957fe89c4e6075b34fdf9a7623bc10c1d7bd8b5a444e659d2 -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
+<!-- canonical-section-sha256: 2f7f88839fb224f80abdf250f9dbde13a1cbbe1aa4bb3ae1d1765c7009de3650 -->
 <!-- source-title: 2. Why the Detail Is the Same for Every Adopter -->
 <!-- source-anchor: #2-why-the-detail-is-the-same-for-every-adopter -->
 <!-- translation-status: AI-assisted, unreviewed -->

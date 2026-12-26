@@ -1,6 +1,6 @@
 <!-- locale: fr -->
 <!-- source-file-sha256: 9903fc88da961ae819b4f796b650031de4a5e93c86a34eca3aef6463a8ac7b65 -->
-<!-- canonical-section-sha256: 3914ec473361ec753529520e013c66cc8e392e67a69b3926c09666e514dbc666 -->
+<!-- canonical-section-sha256: abf8727b38ca354ec26b75f7d6c8132ef2f6255c78788a2b6cadf3222f6a8b22 -->
 <!-- source-title: Article XXV-E: Recognized Sentients and Non-Territorial Participation -->
 <!-- source-anchor: #article-xxv-e-recognized-sentients-and-non-territorial-participation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
 - Fondements : Principes : [Chapitre Deux §7 Liberté](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) et [Chapitre Deux §16.4 Auto-organisation alignée](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) (2.040 §16.4).
-- À lire avec : [Article XXV-C](#article-xxv-c-non-statelessness) (*Absence d’apatridie*) pour le socle empêchant l’absence de régime ; [Article XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) (*Responsabilité de reconnaissance, continuité provisoire et statut restreint*) pour la reconnaissance primaire/de secours et le statut restreint ; [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Participation à la gouvernance et droit de vote*) et [Sous-cœur 20-C Droit de vote](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) pour les règles électorales ; [Article XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*Statut et participation*) pour le statut de contribution et les habilitations de compétence ; [Sous-cœur 4-A Types de données](subcore_04.010_data_types.md#subcore-4-a-data-types) pour la vie privée et la protection de l’identité.
+- À lire avec : [Article XXV-C](#article-xxv-c-non-statelessness) (*Absence d’apatridie*) pour le socle empêchant l’absence de régime ; [Article XXV-D](#article-xxv-d-recognition-responsibility-interim-continuity-and-restricted-status) (*Responsabilité de reconnaissance, continuité provisoire et statut restreint*) pour la reconnaissance primaire/de secours et le statut restreint ; [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Participation à la gouvernance et droit de vote*) et [Sous-cœur 19-C Droit de vote](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement) pour les règles électorales ; [Article XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*Statut et participation*) pour le statut de contribution et les habilitations de compétence ; [Sous-cœur 4-A Types de données](subcore_04.010_data_types.md#subcore-4-a-data-types) pour la vie privée et la protection de l’identité.
 </details>
 
 <details>
@@ -35,7 +35,7 @@ Un [être sentient reconnu](definitions/living_conditions_and_belonging.md#defp-
   - accéder à des forums indépendants ainsi qu’à la [Réparation et remédiation](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation).
 
   Les frontières physiques, la citoyenneté d’un État extérieur, l’absence de résidence physique ou le substrat ne peuvent servir à empêcher un être sentient de demander reconnaissance, de participer ou de contribuer à une communauté adoptante virtuelle ou non territoriale.
-- **Participation non territoriale et droit de vote territorial local :** la reconnaissance garantit un statut au titre du Socle des droits, des voies de contribution et une participation communautaire non territoriale. Si un régime adoptant gouverne aussi un territoire physique — terres, infrastructure locale ou résidence physique, par exemple — il peut lier le vote strictement local ou l’accueil physique à un intérêt local ou à la résidence selon l’**Article X-B** (*Participation à la gouvernance et droit de vote*) et le [Sous-cœur 20-C Droit de vote](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement), sans réduire les droits fondamentaux, le crédit de contribution ou la participation non territoriale de l’être sentient reconnu.
+- **Participation non territoriale et droit de vote territorial local :** la reconnaissance garantit un statut au titre du Socle des droits, des voies de contribution et une participation communautaire non territoriale. Si un régime adoptant gouverne aussi un territoire physique — terres, infrastructure locale ou résidence physique, par exemple — il peut lier le vote strictement local ou l’accueil physique à un intérêt local ou à la résidence selon l’**Article X-B** (*Participation à la gouvernance et droit de vote*) et le [Sous-cœur 19-C Droit de vote](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement), sans réduire les droits fondamentaux, le crédit de contribution ou la participation non territoriale de l’être sentient reconnu.
 
 **Sécurité transfrontalière et pluralisme :**
 

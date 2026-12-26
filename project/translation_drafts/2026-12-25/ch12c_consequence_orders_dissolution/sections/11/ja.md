@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 8c3e154823312c855631f419edc4bf06090edd7417539e73ec1bb8fce77bf688 -->
-<!-- canonical-section-sha256: 8fc57f94838f30c7c5fe1f0532688de45a88c506bd69c810eb0bedf149d06583 -->
+<!-- canonical-section-sha256: b42dd461ba7881bc1bbba578d60acaf59fd761076be2cfa5149d3739ae363174 -->
 <!-- source-title: 11. Systems under Consequence Orders -->
 <!-- source-anchor: #11-systems-under-consequence-orders -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -23,7 +23,7 @@
 1. **依存者が先:** システムに依存する人々の移行と可搬性を優先し、退出の完全性と置換時の囲い込み防止を確保する（**Article XXIV**（*相互運用性、可搬性、退出の完全性*）；**CS-4.355 §5**（*置換と再構成の手順*））。
 2. **感覚性の保存:** 事件記録に信頼できる感覚性指標があるか、地位事件が係属中または合理的に予見可能なら、退役は状態保持部品を破壊しない。完全な状態を保存し、削除で利益を得る者から独立した保管者が保持する。
    - 保存自体が記録された安全リスクを生む場合、独立管理下の封印保管を用いる（**CS-4.350 §8**（*採用移行中の保存*）；[Article XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives)の破壊的処分の最低基準）。
-   - 保存は、主たる完全性フォーラムではなく[第17章](core_17.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook)に基づき感覚地位を審理するフォーラムが、システムは感覚主体でないと最終認定し、事件記録に信頼できる指標が残らず、さらに[Article XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives)の破壊的処分基準を満たす命令が続く場合にのみ終わる。
+   - 保存は、主たる完全性フォーラムではなく[第16章](core_15.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook)に基づき感覚地位を審理するフォーラムが、システムは感覚主体でないと最終認定し、事件記録に信頼できる指標が残らず、さらに[Article XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives)の破壊的処分基準を満たす命令が続く場合にのみ終わる。
    - 地位が不確かな間は既定の包含を適用し、システムのクラスに対応するティアの各審査間隔で封印保管を審査し、管理者は削除を選ばない。感覚主体との認定後は本手順で状態を削除しない（第3項）。
 3. **制限条件:** 合成または混成の感覚主体の記憶、価値、状態保持部品を削除、上書き、複製、分岐、変更してはならない。運営の一時停止や停止は停止措置であり、それ自体が自由制限として停止の時計に従い、期限切れを招くためや本人の事件参加を妨げるために使ってはならない（[第XXIX-B条](core_04.050_rights_part_f.md#xix-b-suspension)（*制限の最低基準*）、停止基準）。
 4. **再分類:** 縮小命令で縮小されたシステムは**CS-8.305**（*システム分類機構*）と**Subcore 8-A**（*システム分類*）に基づき再分類する（[副編8-A §8.1 システムのクラスを再評価する時期](subcore_08.010_system_classification.md#81-when-to-reassess-a-systems-class)、[§7.5 システム分類記録の更新](corpus_systems/cs_08.305_system_classification_machinery.md#75-reclassification-and-continuous-update)）。活動の再開は通常の再評価と[§7 縮小命令](#7-contraction-order)の再拡張条件を発動する。

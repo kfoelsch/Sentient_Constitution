@@ -1,6 +1,6 @@
 <!-- locale: ur -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: ea8ece1767e340f73e1c0ef118f255fb8cc84da05336960cc1ea026f4a78c029 -->
+<!-- canonical-section-sha256: d2d112f1113a779d20c101ccbc272e575128ea79484f08f313d16e4df71adedc -->
 <!-- source-title: 7.1 Remedy and Correction (Anti-Constitutional) -->
 <!-- source-anchor: #71-remedy-and-correction-anti-constitutional -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@
   - [§7.2](#72-prevention--anti-constitutional-locks) (*روک تھام — آئین مخالف لاک*);
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*رضاکارانہ عوامی جواب دہی کا اظہار (آئین مخالف)*);
   - [ذیلی باب 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) حیثیتی اثر اور حیثیتی تالے کا انضمام;
-  - [سولھواں باب](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000)فورم کی رہنمائی اور تصدیق.
+  - [سولھواں باب](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000)فورم کی رہنمائی اور تصدیق.
 - ساتھ پڑھیں:
   - [باب دوازدہم §3.1](core_12.000_violation_consequences.md#31-remedy-and-correction) (12.000 §3.1)(*Remedy اور Correction*);
   - [آرٹیکل XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*انصاف کا مقصد اور دائرہ*);
@@ -41,7 +41,7 @@
 
 - **پورا متحد واقعہ:** تلافی کا ریکارڈ پورے **متحد واقعے** ([§5.1 متحد واقعہ](#51-unified-incident)) کا احاطہ کرتا ہے، بشمول آئینی اعتراض، شرکت اور تلافی کے راستوں کو نقصان۔
 - **آلودہ حکمرانی، ریکارڈ اور فیصلے:** ہر حکمرانی کے عمل، نظام، ریکارڈ یا فیصلے کے لیے جسے ACMD کے طرز عمل نے آلودہ کیا، فیصلے میں بتانا ہو گا کہ اسے درست، دوبارہ تشکیل، منسوخ یا زیر نگرانی رکھا جاتا ہے اور کیوں۔
-  - آئینی تبدیلی خود برقرار رہتی ہے یا نہیں، اس کا فیصلہ [باب اکیسویں](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) اور [باب بائیسویں](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) کے تحت ہوتا ہے۔
+  - آئینی تبدیلی خود برقرار رہتی ہے یا نہیں، اس کا فیصلہ [باب بیسویں](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) اور [باب اکیسویں](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) کے تحت ہوتا ہے۔
   - اس نوع کی ساختی اصلاح **آئین مخالف اعتماد کے تالے** کی بحالی کی شرط بھی ہے ([باب دوازدہم §4.5.5 آئین مخالف اعتماد کا لاک](core_12.000_violation_consequences.md#455-anti-constitutional-trust-lock))۔
 - **نتائج یکجا کرنے کا فرض:** قید، حیثیت کے اثرات، پابندیاں، ادارہ تحلیل کرنا، غیر قانونی آئینی تبدیلی منسوخ کرنا، ساختی اصلاح اور متاثرین کو واجب تلافی سمیت ہر قابل اطلاق نتیجہ ایک قابل جائزہ پیکیج میں رکھیں۔ انہیں الگ حیثیتی ریکارڈوں میں نہ بکھیرے جنہیں اکٹھا جانچا نہ جا سکے۔
-- **حد:** یہ حصہ فورم کے کام، ادارہ تحلیل کرنے، تلافی کے ادارے کی تشکیل یا نفاذ کے نمونے باب چہاردہم میں منتقل نہیں کرتا۔ وہ [سولھواں باب](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) اور شامل شدہ فورم، نظام، اداروں اور مشترکہ ساخت کے متن میں باب چہارم کی حقوق کی کم از کم حد کے تابع رہتے ہیں۔
+- **حد:** یہ حصہ فورم کے کام، ادارہ تحلیل کرنے، تلافی کے ادارے کی تشکیل یا نفاذ کے نمونے باب چہاردہم میں منتقل نہیں کرتا۔ وہ [سولھواں باب](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) اور شامل شدہ فورم، نظام، اداروں اور مشترکہ ساخت کے متن میں باب چہارم کی حقوق کی کم از کم حد کے تابع رہتے ہیں۔

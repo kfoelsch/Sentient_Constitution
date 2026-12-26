@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: b97616bc66b64c92b44eee274d093d84c30ce2ca91064c0a5b97794a8a2832f0 -->
+<!-- canonical-section-sha256: 5161d7d65b4478a229c1ca16bc540d2aea632d1807b33dfb32c54865319541f4 -->
 <!-- source-title: 3.6 If a System Charter or Institutional Charter Is Missing -->
 <!-- source-anchor: #36-if-a-system-charter-or-institutional-charter-is-missing -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -18,12 +18,12 @@ Hai cửa sổ chạy từ yêu cầu: cửa sổ phản hồi và cửa sổ gi
 | Loại C, Cấp C | 4 ngày dương lịch | 30 ngày dương lịch |
 | Lớp L, Cấp L | 8 ngày dương lịch | 60 ngày dương lịch |
 
-Các số liệu đến từ [Subcore 17-B §3](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds), điều này chi phối nếu chúng khác nhau. Bên đặc quyền tranh chấp về hạng của mình sẽ được tính ở Cấp của hạng quan trọng hơn mà họ nắm giữ trong Hồ sơ phân loại hệ thống của mình và bất kỳ hạng nào mà người hỏi hoặc diễn đàn hiển thị trên cơ sở sơ bộ, cho đến khi câu hỏi được giải quyết. Bên đặc quyền không có hồ sơ xếp hạng hoặc giữ Hạng P trong khi hạng của nó đang được đề cập, được tính ở Cấp C.
+Các số liệu đến từ [Subcore 15-B §3](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds), điều này chi phối nếu chúng khác nhau. Bên đặc quyền tranh chấp về hạng của mình sẽ được tính ở Cấp của hạng quan trọng hơn mà họ nắm giữ trong Hồ sơ phân loại hệ thống của mình và bất kỳ hạng nào mà người hỏi hoặc diễn đàn hiển thị trên cơ sở sơ bộ, cho đến khi câu hỏi được giải quyết. Bên đặc quyền không có hồ sơ xếp hạng hoặc giữ Hạng P trong khi hạng của nó đang được đề cập, được tính ở Cấp C.
 
 Các cửa sổ hoạt động như thế này:
 
-- **Cửa sổ phản hồi:** Bên được cấp phép phản hồi bên trong cửa sổ phản hồi, đây là mục tiêu tiếp nhận của cấp phù hợp trong [Subcore 17-B §3](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds), được tính từ yêu cầu. Nó xuất bản Điều lệ hệ thống hoặc Điều lệ tổ chức hoặc đưa ra ngày mà nó sẽ xuất bản hoặc chỉ ra ngày mà nó đã xuất bản hoặc trả lời rằng nó nằm dưới mỗi dòng của [Tính trọng yếu của miền cụ thể](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) và đưa ra văn bản cho thấy mục đó yêu cầu.
-- **Cửa sổ độ phân giải:** Điều lệ hệ thống hoặc Điều lệ tổ chức phải nằm trong cửa sổ giải quyết, đây là giới hạn bên ngoài của cấp phù hợp trong [Subcore 17-B §3](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds), được tính từ yêu cầu, với câu lệnh kiểm tra sự hình thành đi kèm với nó ([§7 Kiểm tra đội hình: Vị thế và tính xác thực của người giữ chức vụ](#7-formation-check-office-holder-standing-and-authenticity)). Một Bên được điều lệ không có ghế độc lập vẫn nộp tuyên bố như một tuyên bố kèm theo bằng chứng của mình, như phần đó cung cấp.
+- **Cửa sổ phản hồi:** Bên được cấp phép phản hồi bên trong cửa sổ phản hồi, đây là mục tiêu tiếp nhận của cấp phù hợp trong [Subcore 15-B §3](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds), được tính từ yêu cầu. Nó xuất bản Điều lệ hệ thống hoặc Điều lệ tổ chức hoặc đưa ra ngày mà nó sẽ xuất bản hoặc chỉ ra ngày mà nó đã xuất bản hoặc trả lời rằng nó nằm dưới mỗi dòng của [Tính trọng yếu của miền cụ thể](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) và đưa ra văn bản cho thấy mục đó yêu cầu.
+- **Cửa sổ độ phân giải:** Điều lệ hệ thống hoặc Điều lệ tổ chức phải nằm trong cửa sổ giải quyết, đây là giới hạn bên ngoài của cấp phù hợp trong [Subcore 15-B §3](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds), được tính từ yêu cầu, với câu lệnh kiểm tra sự hình thành đi kèm với nó ([§7 Kiểm tra đội hình: Vị thế và tính xác thực của người giữ chức vụ](#7-formation-check-office-holder-standing-and-authenticity)). Một Bên được điều lệ không có ghế độc lập vẫn nộp tuyên bố như một tuyên bố kèm theo bằng chứng của mình, như phần đó cung cấp.
 - **Bên điều hành cho biết nó nằm dưới dòng:** Yêu cầu sau đó cũng là một thách thức phân loại trên tuyến đường trong mục nhập đó *Lộ trình thử thách*:
   - **Chạy cửa sổ:** Cửa sổ độ phân giải tiếp tục chạy trong khi thử thách đang chờ xử lý.
   - **Phần mở rộng thách thức:** Nếu diễn đàn có thẩm quyền đánh giá thử thách xứng đáng được xem xét thì ngày đến hạn sẽ được kéo dài và thời hạn giải quyết mới sẽ bắt đầu khi thử thách được quyết định. Diễn đàn quyết định thử thách bên trong giới hạn ngoài của cấp phù hợp.

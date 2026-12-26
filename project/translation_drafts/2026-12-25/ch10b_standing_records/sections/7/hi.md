@@ -1,6 +1,6 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 5db5d6afd71815375ea3b1e0aa84709f4d77442a04b82dd11707ed62637ebc76 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: 510c8e147dd75d64fdbf5447182895a0d10263efe0a0dacf13c04936a7b57a07 -->
 <!-- source-title: 7. Record Custody and Opening Authority -->
 <!-- source-anchor: #7-record-custody-and-opening-authority -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -38,10 +38,10 @@
     - [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries) — चार अभिलेख सीटें प्रकार 1–4 और गलत-सीट नियम;
   - **जाँच और बैकअप:**
     - [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation) and
-    - **CF-16.435 §9** (*अभिलेख, संदर्भ और बैकअप मार्ग*) सत्यापित निष्कर्ष हस्तांतरण के लिए;
-    - [Subcore 16-A — §6 Lead-Default Limits](subcore_16.010_forum_intake_default_venue.md#6-lead-default-limits) (S16-A §7) (*स्वयं निर्णय विरोधी बैकअप*);
+    - **CF-15.435 §9** (*अभिलेख, संदर्भ और बैकअप मार्ग*) सत्यापित निष्कर्ष हस्तांतरण के लिए;
+    - [Subcore 15-A — §6 Lead-Default Limits](subcore_15.010_forum_intake_default_venue.md#6-lead-default-limits) (S15-A §7) (*स्वयं निर्णय विरोधी बैकअप*);
   - **संरक्षण:**
-    - [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) (*किसने अधिकृत किया, लॉग प्रस्थिति अभिलेख नहीं*);
+    - [CS-19.305 §10 inspectable attributable action](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) (*किसने अधिकृत किया, लॉग प्रस्थिति अभिलेख नहीं*);
     - [Chapter Two §16.5](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) (2.040 §16.5) (*रोकें, मना करें, दर्ज करें, आगे भेजें*).
 - परवर्ती: [§8](#8-handling-a-standing-record) (*अभिरक्षा तय होने पर धारक अभिलेख का संचालन कैसे करते हैं*); [Subcore 10-D §3 Question 2 measures only Standing Records entered under this section and §8](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it); [Subcore 10-F Standing Integration](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*प्रश्न 3 के प्रभाव आरोपित अभिलेख तक पता लगाने योग्य हैं*).
 

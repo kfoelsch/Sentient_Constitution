@@ -1,6 +1,6 @@
 <!-- locale: bn -->
 <!-- source-file-sha256: 3a256a1039d7152d7e9a5b13341424b4338407bf67b32913c839dfc6b5ac737f -->
-<!-- canonical-section-sha256: 7b051f208bb8ada5f0b86918e1eb8c3b6030b990a1e56f197d1656f8639ae4cf -->
+<!-- canonical-section-sha256: aea884b5185b4e5cd050bb02aaa5e137fe2bf8b9700e8b1125b9b905b64cb879 -->
 <!-- source-title: 4. Certification Outcomes -->
 <!-- source-anchor: #4-certification-outcomes -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -20,13 +20,13 @@
     - [উপ-অধ্যায় 8-B §4.1 শাসন, প্রণোদনা ও আপত্তিযোগ্যতার শৃঙ্খলা](subcore_08.020_system_alignment_certification_evaluation.md#41-governance-incentive-and-contestability-discipline);
   - **গঠন, তালা ও স্থগিতাদেশ:**
     - [অধ্যায় 5 §8 পদধারী গঠন যাচাইয়ে ব্যর্থ হলে](core_05.000_charters.md#8-when-a-holder-fails-the-formation-check) (5.000 §8);
-    - [অধ্যায় 12 §4.5 বিশেষ তালা](core_12.000_violation_consequences.md#45-special-locks) (18.000 §4.5);
-    - [অধ্যায় 17 §4 নির্দিষ্ট সচেতন সত্তার পথের অন্তর্বর্তী স্থগিতাদেশ](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) (17.000 §4).
+    - [অধ্যায় 12 §4.5 বিশেষ তালা](core_12.000_violation_consequences.md#45-special-locks) (17.000 §4.5);
+    - [অধ্যায় 16 §4 নির্দিষ্ট সচেতন সত্তার পথের অন্তর্বর্তী স্থগিতাদেশ](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) (16.000 §4).
 - পরবর্তী সূত্র: [উপ-অধ্যায় 9-F §3](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record); [উপ-অধ্যায় 9-F §4](subcore_09.060_institutional_alignment_certification_records_recertification.md#4-recertification-and-reopening); [উপ-অধ্যায় 9-F §6](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing).
 - একসঙ্গে পড়ুন:
   - [উপ-অধ্যায় 12-C পরিণাম আদেশ ও বিলুপ্তি](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution);
   - **CI-6.205 §3** (*কর্তৃত্বের শৃঙ্খল ও অর্পণ নিয়ন্ত্রণ*);
-  - **CI-20.205 §1** (*যৌথ কর্মী ও দক্ষতার প্রয়োজনীয়তা*);
+  - **CI-19.205 §1** (*যৌথ কর্মী ও দক্ষতার প্রয়োজনীয়তা*);
   - [অনুচ্ছেদ XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*প্রতিষ্ঠান গঠন ও ব্যবসা সৃষ্টি*).
 
 </details>

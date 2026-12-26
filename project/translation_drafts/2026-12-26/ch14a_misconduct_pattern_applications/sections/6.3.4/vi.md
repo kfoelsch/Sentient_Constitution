@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 74e14dd30c436d57888250cd8ad1101c3c82d2bc7d6d589148420585a5e12fad -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: e28eabc595fa339fe83357b32d1efeba94d5f0185193448dfd1234f0cd31360e -->
 <!-- source-title: 6.3.4 Criteria Routing -->
 <!-- source-anchor: #634-criteria-routing -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -17,6 +17,6 @@ Người đánh giá xem xét các mô thức như sau:
 
 [§6.3 Không tự rút khỏi Diễn đàn và Tham gia Hội đồng Thiên vị](#63-forum-recusal-failure-and-biased-panel-participation) **không**:
 - biến mọi tranh chấp rút lui thành vụ Xem xét Sai phạm Phản hiến pháp; hoặc
-- chuyển cơ chế lập hội đồng khỏi **CF-16.410** (*Thành lập, công bố, tự rút và thành phần xét xử hợp pháp*), **Chương Mười Sáu** hoặc **Điều XXXI-C** (*Độc lập của Diễn đàn Hiến định và Xem xét Bên ngoài*).
+- chuyển cơ chế lập hội đồng khỏi **CF-15.410** (*Thành lập, công bố, tự rút và thành phần xét xử hợp pháp*), **Chương Mười lăm** hoặc **Điều XXXI-C** (*Độc lập của Diễn đàn Hiến định và Xem xét Bên ngoài*).
 
-Nó định tuyến việc đánh giá mô thức vào tiêu chí ACMD, bảo đảm thủ tục và định tuyến ưu tiên **Liêm chính** hiện có của tệp này và **Chương Mười Sáu**.
+Nó định tuyến việc đánh giá mô thức vào tiêu chí ACMD, bảo đảm thủ tục và định tuyến ưu tiên **Liêm chính** hiện có của tệp này và **Chương Mười lăm**.

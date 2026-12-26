@@ -1,6 +1,6 @@
 <!-- locale: id -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 692a8420d3842f78fea64495a798fa1e2239617d2b0d72c72707ef1fd7f8fa4f -->
+<!-- canonical-section-sha256: 2ca80fee3615b807756d4a2bc43c81a3ec9246c1cfcc7504ac43b463a9e9e3e5 -->
 <!-- source-title: 7.2 Prevention — Anti-Constitutional Locks -->
 <!-- source-anchor: #72-prevention--anti-constitutional-locks -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -26,7 +26,7 @@
 
 Setelah penunjukan akhir di bawah **bagian 6** dengan **bagian 7** perlindungan terpenuhi:
 
-- **Kunci khusus wajib:** Subinti 10-F harus memasang **Kunci Kepercayaan Antikonstitusional** di bawah [Bab Dua Belas §4.5 Kunci Khusus](core_12.000_violation_consequences.md#45-special-locks). Bab ini tidak mereproduksi daftar jalur Kunci Kepercayaan, kondisi perbaikan, atau aturan pemulihan; hal-hal tersebut tetap berada dalam bab efek tetap, Bab Enam Belas hingga Sembilan Belas, mulai dari bagian tersebut.
+- **Kunci khusus wajib:** Subinti 10-F harus memasang **Kunci Kepercayaan Antikonstitusional** di bawah [Bab Dua Belas §4.5 Kunci Khusus](core_12.000_violation_consequences.md#45-special-locks). Bab ini tidak mereproduksi daftar jalur Kunci Kepercayaan, kondisi perbaikan, atau aturan pemulihan; hal-hal tersebut tetap berada dalam bab efek tetap, Bab Lima belas hingga Sembilan Belas, mulai dari bagian tersebut.
 - **Ketahanan:** Kunci Kepercayaan tidak bersifat permanen, dan pemulihan di bawahnya tetap luar biasa. Perilaku anti-konstitusional yang meluas adalah salah satu dari dua alasan kunci permanen di bawah [Bab Tiga Belas §4 Pemulihan dan Penilaian Ulang](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment). Di mana ACMD akhir didasarkan pada hal tersebut dan perintah pembubaran mengakhiri Partai Terdaftar, perintah tersebut mencatat alasan perilaku meluas dan Kunci Reformasi Pembubaran di bawah [Bab Dua Belas §4.5 Kunci Khusus](core_12.000_violation_consequences.md#45-special-locks) bersifat permanen. Bab ini tidak menambahkan kunci permanen lainnya dan tidak mengulang aturan tersebut.
 - **Ekspresi:** di mana ekspresi makhluk yang sadar itu sendiri merupakan sarana dari perilaku tidak bermoral, sebuah kunci ekspresi di bawah [Bab Dua Belas §4.4.8 Kunci Ekspresi](core_12.000_violation_consequences.md#448-expression-locks) juga dapat terpasang. Itu tidak pernah mencapai apa yang [§5.5 Perlawanan dan Protes Damai Carve-Out](#55-dissent-and-peaceful-protest-carve-out) lindungi.
 - **Penjara:** [Bab Dua Belas §4.4.5 Perlindungan Paksaan atau Pembatasan Kebebasan](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards) mengatur penjara, termasuk persyaratan **Artikel XXIX-B** (*Lantai Pembatasan*) dan bidang penambahan kunci. Untuk perilaku tidak taat konstitusional yang diverifikasi, ini menambahkan pemicu ini: orang yang sadar harus dipenjara ketika penjara diperlukan untuk menghentikan kerusakan konstitusional lebih lanjut, termasuk perilaku yang berfungsi sebagai pemberontakan di dalam populasi umum.

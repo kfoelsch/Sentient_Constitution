@@ -1,4 +1,4 @@
-<!-- Locale: hi | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: a3507e5686198f85ed2ddb26dbc8a0748609f718825cc9c1faab71f2d397c597 | Source title: Article XXXI-A: Bounded Interpretive Mandate and Public Reasons | Source anchor: #article-xxxi-a-bounded-interpretive-mandate-and-public-reasons | AI-assisted, unreviewed -->
+<!-- Locale: hi | Source file SHA: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 | Section SHA: 49f357d9da328008566df77acc661e6ed4215781038b73023d37157fc77c6a06 | Source title: Article XXXI-A: Bounded Interpretive Mandate and Public Reasons | Source anchor: #article-xxxi-a-bounded-interpretive-mandate-and-public-reasons | AI-assisted, unreviewed -->
 
 #### अनुच्छेद XXXI-A: सीमित व्याख्यात्मक अधिदेश और सार्वजनिक कारण
 
@@ -27,7 +27,7 @@
 - **सीमित अधिदेश:** **संवैधानिक** मंच केवल सीमित विषयों पर बाध्यकारी व्याख्यात्मक निर्णय दे सकते हैं:
   - **संवैधानिक** दायरा;
   - अधिकार-आधार के साथ संगतता;
-  - क्या प्रस्तावित संशोधन इस संविधान की मूल सुरक्षा को कमज़ोर करता है (जिससे [अध्याय इक्कीस §4](core_21.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) के अंतर्गत मूल परीक्षण 1 — मूल गैर-प्रतिगमन वैधता — विफल होता है)। यह निर्णय सार्वजनिक टिप्पणी अवधि समाप्त होने के बाद लिया जाएगा ([अध्याय बाईस §3.2](core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (*प्रस्ताव, सुनवाई और टिप्पणी अवधि*));
+  - क्या प्रस्तावित संशोधन इस संविधान की मूल सुरक्षा को कमज़ोर करता है (जिससे [अध्याय बीस §4](core_19.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) के अंतर्गत मूल परीक्षण 1 — मूल गैर-प्रतिगमन वैधता — विफल होता है)। यह निर्णय सार्वजनिक टिप्पणी अवधि समाप्त होने के बाद लिया जाएगा ([अध्याय इक्कीस §3.2](core_20.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (*प्रस्ताव, सुनवाई और टिप्पणी अवधि*));
   - **अध्याय एक से चौदह** के अंतर्गत संघर्षों का समाधान, जिसमें **अध्याय चार** के आधारभूत अधिकार भी शामिल हैं।
 - **सीमाएँ:** संवैधानिक मंच और उनके पैनल निम्न कार्य न करें:
   - असीमित नीति-नियंत्रण अपने हाथ में लेना;

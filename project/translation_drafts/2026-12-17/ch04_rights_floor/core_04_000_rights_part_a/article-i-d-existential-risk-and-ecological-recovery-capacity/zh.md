@@ -11,7 +11,7 @@
 
 - 上游：原则：第二章 [§4 安全](core_02.000_values_principles.md#4-safety-harm-constraint)、[§12.1 核心权衡原则](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles)，以及[§18 系统性评估要求](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement)。
 - 一并阅读：[安全（约束）](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint)、[真理（宪法约束）](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint)、[环境先决条件](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions)、[生态恢复能力](definitions/ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity)、[代际责任](definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility)，以及[存在风险](definitions/safety_resilience_emergency.md#defc-s63-existential-risk)。
-- 下游：**第十七章 §5.1**（《紧急措施与继续负担》） — 凡存在风险或紧急框架被调用之处的反借口与时间限定审查纪律。
+- 下游：**第十六章 §5.1**（《紧急措施与继续负担》） — 凡存在风险或紧急框架被调用之处的反借口与时间限定审查纪律。
 
 </details>
 
@@ -51,7 +51,7 @@
   - 监测能在伤害不可逆之前足够早地发现因果路径并中断，且指定主体同时拥有中断的权限和实际能力。
   责任持续存在，出现新的重大证据、扩展时及与风险相称的间隔内须再次履行。未履行则活动不合规，后果依[不合规认定、违规认定与资格](subcore_03.020_definition_integrity.md#5-non-compliance-findings-violation-findings-and-standing)。本条每项授权、继续或扩展决定均为[具有重大约束力的行为](definitions/governance_architecture.md#defa-s33-materially-binding-act)。其[行为记录](definitions/governance_architecture.md#defa-s34-materially-binding-act-record)须将主体的证明与审查者的评估相连，并公开说明不确定性、假设、证据局限、分歧和重大缺口。
 - 当前利益的限制。当前利益不能证明将未来有感知存在者、生态恢复所必需的系统或维持生命的生态条件不成比例地暴露于文明规模或生存关键伤害是正当的，也不能证明让任何规模的自然生态系统不可逆地丧失其[生态恢复能力](definitions/ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity)是正当的。
-- 指明措施。依据本条申请授权、继续或扩展者须在其[采纳文书](core_22.000_amendment_ratification.md#122-adoption-document)或纳入采纳范围的实施文本中指明具体减量、设限或中断措施，包括作为[环境前提条件](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions)因素的气候系统损害。措施须与风险规模相称。
+- 指明措施。依据本条申请授权、继续或扩展者须在其[采纳文书](core_20.000_amendment_ratification.md#122-adoption-document)或纳入采纳范围的实施文本中指明具体减量、设限或中断措施，包括作为[环境前提条件](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions)因素的气候系统损害。措施须与风险规模相称。
   - 本条不设数值目标。
   - 第I-B条仍只是足迹测量规则，其本身不要求削减。
   - 可信风险路径仍开放时缺少这些措施而继续，属于不合规。
@@ -66,7 +66,7 @@
     - 在各来源间公平分配该份额，优先满足有感知存在者的生存需要。
     - 设定有日期的步骤，每年报告总量，并在证据要求时收紧限值。
   - 限值的使用
-    - 通过损害税、直接规则、许可市场或其组合实施限值。许可市场必须满足[环境许可市场](subcore_18.010_taxation.md#47-environmental-permit-markets)的保障措施。
+    - 通过损害税、直接规则、许可市场或其组合实施限值。许可市场必须满足[环境许可市场](subcore_17.010_taxation.md#47-environmental-permit-markets)的保障措施。
     - 不得许可伤害。处于限值内绝不能使宪法或议会规则禁止的伤害合法化。
     - 此处不设数值。本条要求设立限值，但不规定其数额，以便数额随证据调整。
   - 其他累积危险。对于其他由许多来源共同增加、直至形成通往生存性风险的可信因果路径的危险，同样适用这些规则。

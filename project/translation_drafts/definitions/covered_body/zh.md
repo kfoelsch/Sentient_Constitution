@@ -27,7 +27,7 @@
 
 - **定义**
   - **适用范围内：**
-    - **涵盖：**对他人行使决策、裁判或解释权限，且属于 [Article XV](../core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office)（*Non-Capture and Integrity of Office*）范围的机构：**Chapter Sixteen** 下的每个论坛类别；每个 **Stakeholder System Participation** 机构；以及设计这些机构成员安排、任命、轮换和免去成员的**任命机关**和**采纳机构**。其成员、合议组成员、官员和工作人员均以该机构成员、合议组成员、官员和工作人员的身份受约束。
+    - **涵盖：**对他人行使决策、裁判或解释权限，且属于 [Article XV](../core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office)（*Non-Capture and Integrity of Office*）范围的机构：**Chapter Fifteen** 下的每个论坛类别；每个 **Stakeholder System Participation** 机构；以及设计这些机构成员安排、任命、轮换和免去成员的**任命机关**和**采纳机构**。其成员、合议组成员、官员和工作人员均以该机构成员、合议组成员、官员和工作人员的身份受约束。
     - **规则：**将 [Article XV](../core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office)（*Non-Capture and Integrity of Office*）适用于行使上述涵盖权限的机构。
     - **不构成抗辩：**此类机构之外的公职仍受适用的独立义务约束。
   - **不适用范围：**在适用机构之外担任公职或拥有执法权的 sentient，受 [Article XV-D](../core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship)（*Oath of Office and Stewardship*）和 Chapter Two 约束，而不由本术语涵盖。

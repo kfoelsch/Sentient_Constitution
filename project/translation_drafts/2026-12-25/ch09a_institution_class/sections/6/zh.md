@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 0001dd51af3c357b0519d7ab8810c05abf9dd7ea2016bd9f60feb22237e1f736 -->
-<!-- canonical-section-sha256: 7be97f9e2a6518de4b8ce409b5b154b939205c3c8e409aec6c382a822ba635d8 -->
+<!-- source-file-sha256: f3344c49915409bdf5b707fb699b18cd45f1fc4891649dc50d2cf7f55a3c4f89 -->
+<!-- canonical-section-sha256: 7fd47c7ab5be843b2abac64e9f74980656296a16ad22135da6b491b2d083076a -->
 <!-- source-title: 6. Classification as Steward -->
 <!-- source-anchor: #6-classification-as-steward -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,14 +13,14 @@
 
 - 上游:
   - **起草与角色:**
-    - [CJS-24.105 §8](corpus_joint_structure/cjs_24.105_drafting_contracts.md#cjs-24105-8-two-layer-definition-contract-binding-abstraction--owner-detail) (*双层定义契约（有约束力的抽象定义＋主管详情）*);
+    - [CJS-23.105 §8](corpus_joint_structure/cjs_23.105_drafting_contracts.md#cjs-23105-8-two-layer-definition-contract-binding-abstraction--owner-detail) (*双层定义契约（有约束力的抽象定义＋主管详情）*);
     - [CJS-3.105 §0](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-0-cross-band-role-definition-preface-and-standing-competency-bar-and-clearance-interface) (*角色定义前言*);
     - [Critical system steward](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward);
     - [Stewardship role](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#stewardship-role);
   - **类别:**
     - [Subcore 8-A §6 Dependency Types (Dep-A–P)](subcore_08.010_system_classification.md#6-dependency-types-dep-ap);
     - [Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class).
-- 下游: [§7 Stewardship Criticality Levels](#7-stewardship-criticality-levels); [CS-20.305 §13 Relationship to System Classes](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-13-relationship-to-system-classes).
+- 下游: [§7 Stewardship Criticality Levels](#7-stewardship-criticality-levels); [CS-19.305 §13 Relationship to System Classes](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes).
 - 结合阅读:
   - [Subcore 8-A §3.3 Survival Timeframes](subcore_08.010_system_classification.md#33-survival-timeframes), [Subcore 8-G §9.1 Failure and Resilience](subcore_08.070_duties_by_system_class.md#91-failure-and-resilience) 和 [Subcore 8-G §9.2 Continuity](subcore_08.070_duties_by_system_class.md#92-continuity);
   - **CJS-3.130 §16** (*依赖完整性与披露术语*);
@@ -34,7 +34,7 @@
 
 谁属于管理者由[Critical system steward](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward)的角色规定。本节补充使该角色具体化的系统层级测试。义务严格程度由[§7 Stewardship Criticality Levels](#7-stewardship-criticality-levels)规定。
 
-测试使用受影响系统[System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record)中的**影响类别**（[Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class)）和**依赖类型**（[Subcore 8-A §6 Dependency Types (Dep-A–P)](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)）。这些测试不创建另一套系统类别尺度。所有权和链条规则见[CS-20.305 §13 Relationship to System Classes](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-13-relationship-to-system-classes)。
+测试使用受影响系统[System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record)中的**影响类别**（[Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class)）和**依赖类型**（[Subcore 8-A §6 Dependency Types (Dep-A–P)](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)）。这些测试不创建另一套系统类别尺度。所有权和链条规则见[CS-19.305 §13 Relationship to System Classes](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes)。
 
 组织符合以下任一项，即为**关键系统管理者**。
 
@@ -46,7 +46,7 @@
 
 由此产生的其他规则如下。
 
-- 不满足关系指标的C类运营者仍遵循[Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class)中其系统类别的普通义务，不适用**CS-20.305**（*关键系统管理*）的附加要求。
+- 不满足关系指标的C类运营者仍遵循[Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class)中其系统类别的普通义务，不适用**CS-19.305**（*关键系统管理*）的附加要求。
 - 如果C类层已成为A类或B类功能不可或缺的部分，依[Subcore 8-A §5.2 Class B](subcore_08.010_system_classification.md#52-class-b-critical-high-dependency-systemically-significant-systems)重新分类系统，并适用A类或B类推定。
 - L类和P类本身不使组织成为管理者。
 

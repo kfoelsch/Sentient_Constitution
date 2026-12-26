@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: f137d49408b79b7688e3483e8a4a6ea510d1f38833eccd71cc266a65d2303c89 -->
+<!-- canonical-section-sha256: a78db295297c040c126a2465e58e2616fbaa6988d852d7654b5adae0204d51aa -->
 <!-- source-title: Article XIV-B: Weighted Participation and Anti-Token Constraints -->
 <!-- source-anchor: #article-xiv-b-weighted-participation-and-anti-token-constraints -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,7 +34,7 @@
 
 - **適用範囲：** **Article X-B** (*Governance Participation and Voting Entitlement*) と組み合わせて適用する。本条の重み付け規則は、次のとおりである。
   - **適用される**のは、**[Stakeholder Weight](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight)** が支配的な規則となる場合、すなわち、**関連するシステム、制度または限定された決定領域**について既に承認済みの **[Governance](definitions/governance_architecture.md#defa-s43-governance) の構造、規則、権限配分、手続の内部**で、権利に実質的な影響を及ぼす決定である。
-  - [基礎的憲法選択](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)について、影響、依存、利害に比例する**投票重み**を認めては**ならない**（**第X-B条**（*統治への参加および投票資格*）；[**20 §6.1 権利および適格性**](core_20.000_governance.md#61-entitlement-and-eligibility)）。
+  - [基礎的憲法選択](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)について、影響、依存、利害に比例する**投票重み**を認めては**ならない**（**第X-B条**（*統治への参加および投票資格*）；[**20 §6.1 権利および適格性**](core_18.000_governance.md#61-entitlement-and-eligibility)）。
 - **重み付け参加の制約：**重み付けでは次を考慮できる。
   - 影響。
   - 依存。

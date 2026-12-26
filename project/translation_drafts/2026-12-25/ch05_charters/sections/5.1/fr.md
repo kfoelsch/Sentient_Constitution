@@ -1,6 +1,6 @@
 <!-- locale: fr -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: 22184d917bd6e7e2f69a6f979b93c6e555f3e59acb87c0a4d3f2a0333457fd9e -->
+<!-- canonical-section-sha256: 1ab80760ff364fb026bd682bc7ac24d4e0ded274651b38bf377762f9b65a0ba4 -->
 <!-- source-title: 5.1 What a System Charter States -->
 <!-- source-anchor: #51-what-a-system-charter-states -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@ Une Charte de système énonce, dans une langue claire que les sentients concern
 
 3. **Activités couvertes :** les fonctions, services, pouvoirs et domaines qu’elle revendique.
 
-   - **Une revendication, pas une attribution :** le document énonce l’autorité que le Chartered Party détient déjà ; il ne lui en confère aucune. La légitimité de cette autorité, y compris lorsqu’elle repose sur une Constitutional Charter, est décidée selon 20 §3 Autorisation et légitimité de l’autorité gouvernante. [20 §3](core_20.000_governance.md#3-authorization-and-legitimacy-of-governing-authority)
+   - **Une revendication, pas une attribution :** le document énonce l’autorité que le Chartered Party détient déjà ; il ne lui en confère aucune. La légitimité de cette autorité, y compris lorsqu’elle repose sur une Constitutional Charter, est décidée selon 20 §3 Autorisation et légitimité de l’autorité gouvernante. [20 §3](core_18.000_governance.md#3-authorization-and-legitimacy-of-governing-authority)
 
 4. **Limites hors champ :** les activités, pouvoirs et domaines matériels qu’elle n’est pas autorisée à exercer.
 
@@ -23,7 +23,7 @@ Une Charte de système énonce, dans une langue claire que les sentients concern
 
    - **Aucune exclusion par omission :** omettre un groupe de cette liste ne le fait pas sortir du champ d’application. Tout sentient affecté matériellement par la Partie titulaire d’une charte conserve l’ensemble des protections du socle des droits, qu’il soit ou non nommé dans le document ; une liste plus restreinte que les dépendances réelles s’interprète à la lumière de celles-ci.
 
-6. **Hypothèses de classification :** La classe ou le niveau de gestion responsable retenu, avec un [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) vers **CS-8.305** (mécanismes de classification des systèmes), **8-A** (classification des systèmes) et **CS-20.305** (gestion responsable des systèmes critiques), le cas échéant.
+6. **Hypothèses de classification :** La classe ou le niveau de gestion responsable retenu, avec un [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) vers **CS-8.305** (mécanismes de classification des systèmes), **8-A** (classification des systèmes) et **CS-19.305** (gestion responsable des systèmes critiques), le cas échéant.
 
 7. **[Carte des rôles de la Charte](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) :** la Carte des rôles de la Charte, ou un Renvoi de Charte vers le document publié qui en tient lieu ([§6](#6-the-charter-role-map-and-standing-record-custody)).
 

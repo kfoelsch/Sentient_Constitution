@@ -1,6 +1,6 @@
 <!-- locale: fr -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: d5cfde52f38b965dcc8b763d05e7907dd09dc92eaa504c60d3e7956205a5f41f -->
+<!-- canonical-section-sha256: 5946325f28bfe1fecc1469f28735cf75faa39d371f16851b54c48cccf11ebbc9 -->
 <!-- source-title: Article IX-C: Truthful Publication and High-Impact Publication Limits -->
 <!-- source-anchor: #article-ix-c-truthful-publication-and-high-impact-publication-limits -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,7 +34,7 @@ Le présent Article établit la liberté de publier de bonne foi et ses limites 
   - La publication doit respecter la **[Bonne foi](definitions/truth_and_publication.md#defa-i4-good-faith)** du **Chapitre Trois**.
   - La **ressemblance** identifiable — y compris la voix et toute représentation synthétique attribuée de façon crédible — reste soumise aux règles par défaut de l’**Article IX-A** (*Autopropriété de l’image et de la réputation*) et à l’exception du **compte rendu factuel** qui y figure.
   - L’exercice de cette liberté doit préserver l’intégrité épistémique, notamment par une représentation exacte de l’incertitude, des limites et du contexte.
-  - Il doit rester conforme aux exigences de transparence et d’intégrité des textes d’application adoptés et incorporés selon [Chapitre Vingt-quatre](core_24.000_incorporation.md).
+  - Il doit rester conforme aux exigences de transparence et d’intégrité des textes d’application adoptés et incorporés selon [Chapitre Vingt-Trois](core_22.000_incorporation.md).
   - Les êtres sentients peuvent communiquer des observations, des preuves et des interprétations de bonne foi sans présenter comme des faits des états internes déduits.
 - **Limites (regroupées) :** La publication hors de cette liberté est soumise aux limites suivantes [Publication et communication à fort impact](definitions/truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · Vérité et intégrité épistémique).
   - la véracité et l’imprudence ;

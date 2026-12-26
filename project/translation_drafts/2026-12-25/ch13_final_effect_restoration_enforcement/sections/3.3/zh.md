@@ -1,6 +1,6 @@
 <!-- locale: zh -->
 <!-- source-file-sha256: 4a3e6f7c8aaa6fca7f25228f78a1c47eae1da4619e7437e114749a367da0d0ef -->
-<!-- canonical-section-sha256: 25628e8472ab45796f0fd7bb62e8493b1d783a50d90047954d0f5e14b1cd753e -->
+<!-- canonical-section-sha256: 9889f1ed871e2e54ab821c09f14dc2dfc988d761027c1eb4bd95935133f263ec -->
 <!-- source-title: 3.3 Public Notice of Violation Findings -->
 <!-- source-anchor: #33-public-notice-of-violation-findings -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -17,7 +17,7 @@
 - **公示对象：** 无论主体是有感知者、机构或系统，记录保管人均须就违规轴第**5档或以上**的每项经核实认定发布公示。
   - 第**1至4档**违规认定保密，仅见于地位记录、论坛程序、向受害者的披露及[§3.1 禁止汇总受控途径影响](#31-anti-aggregation-of-gated-pathway-effects)下的准入答复。
   - 各档贡献均保密。贡献者可选择公布自己的贡献记录并撤回选择。任何人不得要求或施压公布，不公布绝非不利事实（[副编10-B §4.2 沉默为默认](subcore_10.020_standing_assessment.md#42-silence-is-the-default)）。
-- **公布时间：** 仅在违规认定终局后，即[第十七章§5 及时解决、重要性分级与防拖延纪律](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)下审查或申诉期届满，或审查结束且维持认定。
+- **公布时间：** 仅在违规认定终局后，即[第十六章§5 及时解决、重要性分级与防拖延纪律](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)下审查或申诉期届满，或审查结束且维持认定。
   - 暂缓、指控或仍在审查的违规认定绝不公布。
   - 若已公布认定后来撤销或纠正，保管人须在同处以同等显著方式公布更正并撤下原文。
 - **公示内容：** 事件或模式、被认定负责的主体、违反的义务、认定内容、该事件的违规轴档位、所令救济及是否落实、所施限制名称及其关闭的受控途径。

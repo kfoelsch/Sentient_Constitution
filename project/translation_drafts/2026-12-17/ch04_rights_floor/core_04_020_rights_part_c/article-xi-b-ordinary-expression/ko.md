@@ -40,11 +40,11 @@
 일반 제한 심사를 통과하지 못한 고영향 또는 안정성 주장은 보호 활동 위축을 정당화하지 못한다.
 
 - 돈은 발언이 아니다. 선출, 결정, 결정 기구에 영향을 주기 위한 돈, 신용, 현물 지원의 제공과 지출은 행위다. 각 존재는 자신의 목소리를 낼 자유가 있지만 증폭에 얼마든지 지출할 권리는 없다.
-  - 선출에 영향을 주는 기부와 지출 제한은 허용되고 기대되며 내용이나 발언자 제한으로 심사하지 않는다. 20 §3.2.4의 상한, 적격 출처, 제삼자 지출과 XVI-B/C의 선물·자금 보호를 포함한다. [20 §3.2.4](core_20.000_governance.md#324-selection-funding-boundaries) · [XVI-B](#article-xvi-b-conflicts-of-interest-gifts-and-benefits) · [XVI-C](#article-xvi-c-funding-integrity)
+  - 선출에 영향을 주는 기부와 지출 제한은 허용되고 기대되며 내용이나 발언자 제한으로 심사하지 않는다. 20 §3.2.4의 상한, 적격 출처, 제삼자 지출과 XVI-B/C의 선물·자금 보호를 포함한다. [20 §3.2.4](core_18.000_governance.md#324-selection-funding-boundaries) · [XVI-B](#article-xvi-b-conflicts-of-interest-gifts-and-benefits) · [XVI-C](#article-xvi-c-funding-integrity)
   - 제한은 관점 중립적이고 모든 후보, 사안, 정당에 같아야 하며 반대를 침묵시켜서는 안 된다. 상한과 공개 의무가 보통 수단을 가진 존재의 참여를 막아서는 안 된다.
 - 표현은 행위의 방패가 아니다. 말, 출판, 설계, 정책이 해악, 괴롭힘과 괴롭힘에 의한 위협, 잔혹, 차별을 실행하면 그 말, 요구, 행위로 판단한다. 개인과 기관에 같은 심사를 적용하며 2 §7.5에 따라 비판은 해악이 아니다. [2 §7.5](core_02.000_values_principles.md#75-expression-and-the-harm-line)
   - 자신의 표현이 검증된 괴롭힘, 학대, 심리 조작, 협박, 사기 등의 위반 수단이었다면 12 §4.4.8에 따라 반복을 잠글 수 있다. 최고 심사를 거쳐 행위로 명명하고 관점이나 주제를 겨냥하지 않는다. 비판, 반대, 평화 시위, 언론, 청원, 증언, 방어, 내부 신고는 제외된다. [12 §4.4.8](core_12.000_violation_consequences.md#448-expression-locks)
 
-XI-B, XI-C, XI-E, XII-A는 헌법 하한이며 플랫폼, 방송, 편집실 규칙 전부는 아니다. 제24장은 허가, 인증, 방송, 조정, 디지털 집회를 규율하며 하한을 줄일 수 없다. [24](core_24.000_incorporation.md)
+XI-B, XI-C, XI-E, XII-A는 헌법 하한이며 플랫폼, 방송, 편집실 규칙 전부는 아니다. 제23장은 허가, 인증, 방송, 조정, 디지털 집회를 규율하며 하한을 줄일 수 없다. [24](core_22.000_incorporation.md)
 
 XII-B의 동의, XIV의 참여, XXII의 정보 청렴, XVIII-A의 감사, XXVII-E의 보호 활동과 충돌할 수 있다. 2 §12.1.5에 따라 어느 하한도 약화하지 않고 해결한다.

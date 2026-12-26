@@ -1,6 +1,6 @@
 <!-- locale: id -->
 <!-- source-file-sha256: 77b0b809e112e26ceb9f823c89818268b3ef9e450f6a0cca8a246be5fd80e108 -->
-<!-- canonical-section-sha256: a2ee44e8451737d2910f4d8d99cb9abdc02a46051efb96ac08e4245e2c01e64d -->
+<!-- canonical-section-sha256: e86ebe879a9b6ecc556c7ccf6887fd7a6b68eae884e5d209386f8883677a5962 -->
 <!-- source-title: 3.9 Risk Authority Standing Lock -->
 <!-- source-anchor: #39-risk-authority-standing-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -56,7 +56,7 @@ Kunci wajib setelah pemicunya terpenuhi dan berlaku dengan syarat sama pada seti
 **Lamanya:**
 
 - **Penetapan masa:**
-  - **Masa dasar mengikuti kelas:** lima kali interval sertifikasi dalam [Bab Tujuh Belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Anti-Penundaan](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*Irama peninjauan*), menurut urutan kelas terbalik, sehingga makin kritis sistem atau lembaga pembawa risiko, makin lama masanya. Interval sertifikasi lebih pendek yang ditetapkan pengadopsi tidak mempersingkatnya:
+  - **Masa dasar mengikuti kelas:** lima kali interval sertifikasi dalam [Bab Enam belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Anti-Penundaan](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*Irama peninjauan*), menurut urutan kelas terbalik, sehingga makin kritis sistem atau lembaga pembawa risiko, makin lama masanya. Interval sertifikasi lebih pendek yang ditetapkan pengadopsi tidak mempersingkatnya:
     - **Kelas A, B, dan C:**
       - **Kelas A:** lima interval sertifikasi Kelas P;
       - **Kelas B:** lima interval sertifikasi Kelas L;

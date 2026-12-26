@@ -1,6 +1,6 @@
 <!-- locale: id -->
 <!-- source-file-sha256: 77b0b809e112e26ceb9f823c89818268b3ef9e450f6a0cca8a246be5fd80e108 -->
-<!-- canonical-section-sha256: 6b46b352c7c2cb40dd1c24ee227d3eaf77ad81c45e96a51411429b4af445e9db -->
+<!-- canonical-section-sha256: 3751be51ff1d61ca36dc4346efdb3cca6b6e6aafb287cd34e08e9852c7cbef99 -->
 <!-- source-title: 3.10 Creation Lock -->
 <!-- source-anchor: #310-creation-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,7 +34,7 @@ Aturan ini mengisi unsur penautan [Bab Dua Belas §4.5.10 Kunci Penciptaan](core
 
 - **Syarat korektif:**
   - pendanaan penuh untuk penahanan dan pemulihan bagi setiap makhluk yang ada dan terdampak telah dijamin dan sedang diberikan ([Bab Tiga Belas §5.1 Kapasitas dan Pendanaan Remediasi](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding));
-  - cacat struktural keselamatan dan tata kelola dikoreksi dan diverifikasi melalui audit independen [Ranah Forum Teknis](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains); dan
+  - cacat struktural keselamatan dan tata kelola dikoreksi dan diverifikasi melalui audit independen [Ranah Forum Teknis](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains); dan
   - temuan pemulihan independen memverifikasi bahwa risiko pengulangan telah berkurang secara berarti.
 - **Ketaktergantikan tidak pernah mencabut:** permintaan maaf, waktu, modal, skala pasar, atau klaim ketaktergantikan teknologi atau ekonomi tidak sendirinya mencabut kunci ini.
 - **Bertahap:** pemulihan berlangsung dalam tahap, dimulai dengan pengujian terbatas ketat dan diaudit independen sebelum wewenang instansiasi lebih luas kembali.

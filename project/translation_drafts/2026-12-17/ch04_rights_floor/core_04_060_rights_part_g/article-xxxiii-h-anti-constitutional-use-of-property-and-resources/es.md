@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 88713d4afdb038ccb3fa8f80d7d2a4cd246fbf05f1910e77ae9efc4e36eead35 -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
+<!-- canonical-section-sha256: f588dc529b91fe29fe987939831f64b774939627cf97fd75277c5eb409f2b650 -->
 <!-- source-title: Article XXXIII-H: Anti-Constitutional Use of Property and Resources -->
 <!-- source-anchor: #article-xxxiii-h-anti-constitutional-use-of-property-and-resources -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -29,7 +29,7 @@
 
 *La propiedad de bienes, fondos o sistemas no los protege cuando se usan realmente para ejecutar, financiar o sostener conductas anticonstitucionales. Esa protección cesa permanentemente, con una determinación verificada, medidas lo menos restrictivas posible y plena protección de terceros inocentes y la disidencia pacífica.*
 
-La protección de la posesión protege a quienes poseen, no el uso indebido. No ampara bienes, fondos, sistemas u otros recursos empleados para ejecutar, financiar, equipar, ocultar o sostener una conducta anticonstitucional. Es un supuesto distinto del incumplimiento: el activo no tiene que ser defectuoso; importa para qué se utiliza. Esta salvedad elimina una protección, pero no crea nuevas facultades de incautación; toda medida debe seguir teniendo fundamento en el Capítulo 14, el Capítulo 16 y el Artículo XXIX-B (*Pisos de Restricción*). · [Artículo XXXIII-G](#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) · [14 Conducta indebida anticonstitucional](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
+La protección de la posesión protege a quienes poseen, no el uso indebido. No ampara bienes, fondos, sistemas u otros recursos empleados para ejecutar, financiar, equipar, ocultar o sostener una conducta anticonstitucional. Es un supuesto distinto del incumplimiento: el activo no tiene que ser defectuoso; importa para qué se utiliza. Esta salvedad elimina una protección, pero no crea nuevas facultades de incautación; toda medida debe seguir teniendo fundamento en el Capítulo 14, el Capítulo 15 y el Artículo XXIX-B (*Pisos de Restricción*). · [Artículo XXXIII-G](#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) · [14 Conducta indebida anticonstitucional](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
 
 El uso debe vincularse con una conducta incluida en una designación final del Capítulo 14 o con una determinación final s = 7, 8 o 9 en el Eje de Infracción del Capítulo 10. Antes de que exista una constancia final, solo se permiten protecciones provisionales lícitas —preservación, depósito en garantía, retención, restablecimiento del acceso u otra salvaguarda comparable conforme al Capítulo 14 §7.1—. Deben constar en el expediente, tener plazo y ser revisables; solo se usan si esperar frustraría el remedio o permitiría que continúe el daño. · [14 Conducta indebida anticonstitucional](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) · [10-B Cumplimiento, infracción y legitimación](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) · [14 §7.1 Reparación y corrección](core_14.000_misconduct_designation.md#71-remedy-and-correction-anti-constitutional)
 

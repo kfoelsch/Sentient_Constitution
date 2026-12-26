@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Ler com</span></strong></summary>
 
 - [**Article XXX** (*Timely Retrospective Review and Restorative Alignment*)](core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment)
-- [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXIX-B
+- [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) · XXIX-B
 - [**Article XXVIII** (*Standing and Participation Status*)](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)
 - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) · XVII-B
 
@@ -38,7 +38,7 @@
 
 <br>
 
-*Em termos simples, o Artigo XXIX é o Piso de Direitos da justiça. Após a verificação de uma violação, um processo justo de violação, correção e prevenção interrompe o dano, repara-o e reduz a recorrência conforme o que está em jogo. Restrições graves exigem necessidade de segurança comprovada, prazo e caminho de retorno. Nunca se pode matar como medida de justiça. Disputas, escalonamento, revisão e resolução oportuna constam do Artigo XXX. Medidas de emergência constam do Capítulo dezessete §5.1.*
+*Em termos simples, o Artigo XXIX é o Piso de Direitos da justiça. Após a verificação de uma violação, um processo justo de violação, correção e prevenção interrompe o dano, repara-o e reduz a recorrência conforme o que está em jogo. Restrições graves exigem necessidade de segurança comprovada, prazo e caminho de retorno. Nunca se pode matar como medida de justiça. Disputas, escalonamento, revisão e resolução oportuna constam do Artigo XXX. Medidas de emergência constam do Capítulo dezesseis §5.1.*
 
 Este Artigo estabelece os pisos de justiça aplicáveis após a verificação de uma violação.
 

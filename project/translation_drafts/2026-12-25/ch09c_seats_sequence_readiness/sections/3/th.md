@@ -1,6 +1,6 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
-<!-- canonical-section-sha256: aa44168f67ce69884668670b38d5c1fef782e2902c24190e149baee2b46b84c1 -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
+<!-- canonical-section-sha256: 0b399b11024a3f53005f93a458fd3481d625da55f480081f3a84cb8db7feed62 -->
 <!-- source-title: 3. Four Seats in an Institutional Certification -->
 <!-- source-anchor: #3-four-seats-in-an-institutional-certification -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,7 +25,7 @@
 - **[Initiating Seat](definitions/governance_architecture.md#defa-s32-initiating-seat):** อำนาจปกครองของสถาบัน
   - **บทบาท:** ขอรับรองหรือเป็นผู้เสนอที่ต้องส่งหลักฐาน
   - **รอบรับรองที่เปิดเมื่อมีเหตุ:** เปิดตามคำสั่งคณะผู้นำ และอำนาจปกครองยังเป็นผู้เสนอ
-- **[Verify-or-Authorize Seat](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat):** คณะผู้นำสำหรับผลลัพธ์และผู้มีอำนาจแต่ละองค์ประกอบสำหรับข้อวินิจฉัยของตน ซึ่งแต่งตั้งตาม [Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) และบทที่สิบหก
+- **[Verify-or-Authorize Seat](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat):** คณะผู้นำสำหรับผลลัพธ์และผู้มีอำนาจแต่ละองค์ประกอบสำหรับข้อวินิจฉัยของตน ซึ่งแต่งตั้งตาม [Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) และบทที่สิบห้า
   - **การจัดที่นั่ง:** [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) ไม่ได้จัดที่นั่งนี้
   - **สิ่งที่สถาบันทำไม่ได้:** เลือก แต่งตั้ง ให้ทุนผ่านช่องทางที่ควบคุม หรือถอดถอนผู้ตรวจสอบของตน
   - **ผู้ที่ครองได้:** ผู้ทำงานให้สถาบัน ผู้ที่สถาบันเป็นเจ้าของ หรือผู้ที่ขึ้นต่อสถาบันครองที่นั่งรับรองนี้ไม่ได้ ผู้ครองทุกคนต้องไม่มีผลประโยชน์ที่ผลลัพธ์จะตัดสิน

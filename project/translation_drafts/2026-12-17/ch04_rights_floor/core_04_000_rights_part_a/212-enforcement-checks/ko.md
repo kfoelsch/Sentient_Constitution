@@ -1,4 +1,4 @@
-<!-- Locale: ko | Source file SHA: 0fd6188fd59d83e0d84a1b26c8f77d56db1e3e7b3b94d95a1446343eafaa5f0e | Section SHA: 6f01edf25876e324e220dcf4a3e3383ccc8c57b8e0929497d9d45fec6254ee9f | Source title: Enforcement Checks | Source anchor: #212-enforcement-checks | AI-assisted, unreviewed -->
+<!-- Locale: ko | Source file SHA: 0fd6188fd59d83e0d84a1b26c8f77d56db1e3e7b3b94d95a1446343eafaa5f0e | Section SHA: c50689381faf21e668f4a07cd3648eef14e379e65256ef0ebdc4d241164bac2a | Source title: Enforcement Checks | Source anchor: #212-enforcement-checks | AI-assisted, unreviewed -->
 
 <a id="212-enforcement-checks"></a>
 ##### 2.1.2 집행 점검
@@ -12,5 +12,5 @@
   - **sentient는 인증 결정에 이의를 제기할 수 있습니다:** 제8장부터 제10장까지는 시스템 인증 기록에 이의를 제기하고, 이해관계자 및 접근성 검토를 요구하고, 감독 순서를 유지하며, 타당하지 않은 정렬 결정에 이의를 제기하는 절차도 제공합니다.
   - **관료주의가 생존 접근을 막아서는 안 됩니다:** **제XXVIII-B조**(*이의 제기 가능성과 비례적 제한의 한계*)는 적격성 제한이 sentient를 생존에 필수적인 보호에서 차단하는 뒷문이 되지 않도록 합니다.
 - **후속 장과 이 장의 관계**
-  - **제8장부터 제21장까지가 실무 절차의 흐름을 이룹니다:** 이 장들은 함께 이의 제기 가능성, 검증된 분류, 포럼 감독, 적시 구제를 위한 핵심 절차를 제공합니다.
+  - **제8장부터 제20장까지가 실무 절차의 흐름을 이룹니다:** 이 장들은 함께 이의 제기 가능성, 검증된 분류, 포럼 감독, 적시 구제를 위한 핵심 절차를 제공합니다.
   - **이 도구들은 제4장을 집행하며, 제4장을 대체하지 않습니다:** Rights Floor를 현실화하는 데 도움을 주지만 이 장의 보호를 축소하거나 우회하거나 이전할 수 없습니다.

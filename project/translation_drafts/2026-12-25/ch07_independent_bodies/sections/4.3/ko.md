@@ -11,7 +11,7 @@
 
 1. **공개:** 자금 제공자는 부족액과 그 원인을 공개한다.
 2. **즉시 보전:** 자금을 마련하는 동안 기관의 업무가 멈추지 않도록 적립금이 즉시 최소액을 지급한다.
-3. **조달:** 통치 당국은 [제17장 §5 적시 해결, 중요도 단계 및 지연 방지 규율](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)의 A단계 최종 기한 안에 부족액을 충당하고 적립금에서 지급한 금액을 채운다. 의회가 제때 조치하지 않으면 공공조세청이 [하위 기본법 7-H §6.1 자금 조달](subcore_07.080_public_tax_office.md#61-raising-the-money)에 따라 예비 조세 조치를 가동하여 충당한다.
+3. **조달:** 통치 당국은 [제16장 §5 적시 해결, 중요도 단계 및 지연 방지 규율](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)의 A단계 최종 기한 안에 부족액을 충당하고 적립금에서 지급한 금액을 채운다. 의회가 제때 조치하지 않으면 공공조세청이 [하위 기본법 7-H §6.1 자금 조달](subcore_07.080_public_tax_office.md#61-raising-the-money)에 따라 예비 조세 조치를 가동하여 충당한다.
 4. **최후의 수단:** 적립금이 0이 되고 예비 조세 일정이 전부 가동되어도 부족할 때만 최소액을 줄인다. 모든 감액은
    - 같은 재원에서 지원받는 모든 기관에 똑같이 적용되는 사전 공개 규칙에 따라 이루어지며 개별적으로 정하지 않는다.
    - 지정 문서가 가장 긴급하다고 명시한 기능을 마지막에 줄인다.

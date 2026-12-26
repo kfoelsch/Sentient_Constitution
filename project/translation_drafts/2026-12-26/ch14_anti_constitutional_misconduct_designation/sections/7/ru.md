@@ -1,6 +1,6 @@
 <!-- locale: ru -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 0cf9c5e71b579266f3a9a2b72cda61a3b3ebd2a2616fc0d14008472efb4680c4 -->
+<!-- canonical-section-sha256: 4964522c13795926bc98f76b369069feee807be5609e44e9b8ff33faa50b3602 -->
 <!-- source-title: 7. Due-Process Safeguards, Remedy, and Prevention -->
 <!-- source-anchor: #7-due-process-safeguards-remedy-and-prevention -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -23,7 +23,7 @@
   - [Подъядерный раздел 14-A — §7.2](subcore_14.010_misconduct_pattern_applications.md#72-infrastructure-denial-destruction-or-dependency-cutoff-conduct) (*Отказ в инфраструктуре, ее разрушение или разрыв зависимости*);
   - [Подъядерный раздел 14-A — §8](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction) (*Воспрепятствование подотчетности*).
 - Далее по цепочке: [§7.1](#71-remedy-and-correction-anti-constitutional) (*Возмещение и исправление (антиконституционные)*); [§7.2](#72-prevention--anti-constitutional-locks) (*Предотвращение — антиконституционные блокировки*); [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*Добровольное публичное выражение подотчетности (антиконституционное)*).
-- Правила форумов: [Глава Шестнадцать §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) и [Глава Семнадцать §4 Передача и вопросы для решения](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) охватывают ведущий по умолчанию форум целостности, применение надлежащей процедуры по семействам форумов, передачу и сертификацию. Раздел 7 следует читать со **статьей XXIX** (*Правосудие после подтвержденного нарушения*) **главы четвертой**.
+- Правила форумов: [Глава Пятнадцать §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) и [Глава Шестнадцать §4 Передача и вопросы для решения](core_15.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (16.000 §4) охватывают ведущий по умолчанию форум целостности, применение надлежащей процедуры по семействам форумов, передачу и сертификацию. Раздел 7 следует читать со **статьей XXIX** (*Правосудие после подтвержденного нарушения*) **главы четвертой**.
 - Читайте вместе с [Статья XXIX-A: Цель и сфера правосудия](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) о гарантиях проверки и публикации; [Подъядерные разделы 3-A–3-C](subcore_03.010_definition_structure.md) о стандартах публикации; [Глава Двенадцать §3](core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (12.000 §3) (*Нарушение, исправление и предотвращение*) об общих правилах возмещения → блокировок → выражения, уточняемых здесь.
 </details>
 

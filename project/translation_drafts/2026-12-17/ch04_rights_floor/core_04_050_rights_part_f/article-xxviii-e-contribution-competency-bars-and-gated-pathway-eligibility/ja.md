@@ -14,7 +14,7 @@
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation)
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)
 - [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
-- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Nineteen §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - [Subcore 10-B](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) · [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) · XXVIII-F
 
 </details>
@@ -43,7 +43,7 @@
 
 通常参加、信頼を要する役割、監督、統治投票、利害関係者参加の資格は、公表規則と現在の検証可能な証拠に基づき、評判、規模、過去の名声だけに基づいてはならない。 [§](definitions/community_and_fairness.md#defp-i10-ordinary-participation)
 
-- 統治投票を含む通常参加は、公表規則を満たし有効なロックがない者に開かれる。規則は第十章に従い、継続的に監査可能で、現在の証拠の変化に応じ更新される。 [§6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- 統治投票を含む通常参加は、公表規則を満たし有効なロックがない者に開かれる。規則は第十章に従い、継続的に監査可能で、現在の証拠の変化に応じ更新される。 [§6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - 検証済み貢献は10-B §4に従い、貢献軸の正の貢献の性質として別に記録する。認定や信頼を要する役割を支援できるが、未解決の害を消去、相殺、平均化、置換できない。再評価での限定的役割はXXVIII-Fに定める。 [10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) [§](definitions/standing.md#defa34-contribution-nature) [§4.4](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) [XXVIII-F](#article-xxviii-f-violations-and-standing-locks)
 
 信頼やリスクを伴う一部の役割には第十一章§3.2に従う実証済み技能が必要である。 [§3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)

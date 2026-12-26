@@ -1,5 +1,5 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
 <!-- canonical-section-sha256: dbf3464a5952f8adec153cefae796923968c630f756e32f5c9f9b33f791a7c56 -->
 <!-- source-title: Article XXXIII: Adoption Transition Governance, Continuity, and Re-Baselining -->
 <!-- source-anchor: #article-xxxiii-adoption-transition-governance-continuity-and-re-baselining -->

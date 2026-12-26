@@ -237,7 +237,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Трассировка</span></strong></summary>
 
-- Минимум владельца: [Chapter Twenty §6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
+- Минимум владельца: [Chapter Nineteen §6.3](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (19.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
 - Читать вместе:
   - [Преамбула §3.2 дисциплина уровней управления](../../../../core_00.000_preamble.md#32-governance-layers);
   - [System Charter](../../../../subcore_03.075_band_continuity_3.md#system-charter),
@@ -286,7 +286,7 @@
 Не заменяет:
 
 - [Основополагающий конституционный выбор](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice);
-- equal-weight authorization rules under **[Глава двадцать §6.1 Право и соответствие требованиям](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**; or
+- equal-weight authorization rules under **[Глава девятнадцать §6.1 Право и соответствие требованиям](../../../../core_18.000_governance.md#61-entitlement-and-eligibility)**; or
 - emergency exception controls under [Emergency Pre-Deliberation Action (Binding Collective Choice)](../../../../subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice).
 
 When any of those stakeholder-choice questions is in play, read the cluster members together rather than treating one as enough on its own.
@@ -309,7 +309,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 - [Binding Stakeholder Choice — Decision-Resolution Requirements](../../../../subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process);
 - [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice);
 - [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
-- [Глава двадцать §6.3 Требования разрешения решений для обязательного выбора](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
+- [Глава девятнадцать §6.3 Требования разрешения решений для обязательного выбора](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
 
 **Предотвращение обхода. Части включают обсуждение, представительство, взвешивание, запись и конфликт прав. Проверка одной части при несоблюдении остальных означает несоблюдение требования. Ни один из следующих случаев сам по себе не означает соблюдения**
 
@@ -372,7 +372,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
     - мнимое обсуждение;
     - формальное одобрение под видом множественной проверки; или
     - блокирование требуемого оспаривания или законного возобновления.
-  - Минимум владельца: [Глава двадцать §6.3 Требования разрешения решений для обязательного выбора](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - Минимум владельца: [Глава девятнадцать §6.3 Требования разрешения решений для обязательного выбора](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 ---
 
@@ -387,7 +387,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
       - [Зависимость](../../../../subcore_03.075_band_continuity_3.md#dependency);
       - **standing**; or
       - подобные факторы.
-      Эти пределы **не** заменяют правило один человек один голос [Основополагающий конституционный выбор](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice) правила. См. [Преамбула §3.2 дисциплина уровней управления](../../../../core_00.000_preamble.md#32-governance-layers) чтобы определить применимые правила (**[Глава двадцать §6.1 Право и соответствие требованиям](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**).
+      Эти пределы **не** заменяют правило один человек один голос [Основополагающий конституционный выбор](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice) правила. См. [Преамбула §3.2 дисциплина уровней управления](../../../../core_00.000_preamble.md#32-governance-layers) чтобы определить применимые правила (**[Глава девятнадцать §6.1 Право и соответствие требованиям](../../../../core_18.000_governance.md#61-entitlement-and-eligibility)**).
     - **Правило:** Ограничивайте представительство и взвешивание в уже разрешенном управлении по указанным здесь факторам.
     - **Не является защитой:** Вес заинтересованной стороны не создает полномочий вне разрешенной области.
   - **Вне сферы действия:**
@@ -409,7 +409,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
     - неопубликованные веса;
     - неконтролируемое доминирование одного фактора; or
     - отсутствие оспаривания или повторной проверки при обязательном периодическом пересмотре.
-  - Минимум владельца: [Глава двадцать §6.3 Требования разрешения решений для обязательного выбора](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - Минимум владельца: [Глава девятнадцать §6.3 Требования разрешения решений для обязательного выбора](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 ---
 
@@ -452,5 +452,5 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
   - **Основное нарушение:**
     - обязательный выбор завершен без ясного письменного описания разрешения конфликта прав, когда последствия для прав существенны; or
     - при реальном конфликте прав отсутствуют требуемые части записи.
-  - Минимум владельца: [Глава двадцать §6.3 Требования разрешения решений для обязательного выбора](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - Минимум владельца: [Глава девятнадцать §6.3 Требования разрешения решений для обязательного выбора](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 <!-- ch3-example:end -->

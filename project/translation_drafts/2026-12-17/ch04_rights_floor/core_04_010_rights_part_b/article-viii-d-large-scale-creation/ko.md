@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 3b0519cbb7041e3d9c563b5a77afa3ddea70216db869aa6ec3284f12d195e367 -->
+<!-- canonical-section-sha256: 0d40b5d3fff64c01e009b2ba718e8443b86ba563a7a798ced31d37bef8ec58e4 -->
 <!-- source-title: Article VIII-D: Large-Scale Creation -->
 <!-- source-anchor: #article-viii-d-large-scale-creation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -45,5 +45,5 @@
   - 돌봄, 에너지, 컴퓨팅, 주거, 교육 등 각자의 필요에 맞게 권리 하한을 충족하는 방법;
   - 창출자가 실패하거나 철수해도 지원을 계속하여 누구도 생존이나 운영을 위해 창출자에게 의존하지 않게 하는 방법;
   - 가치와 역량이 어떻게 형성되고 누가 독립적으로 대표할지.
-- 심사자: 창출자의 [실질 통제선](definitions/governance_architecture.md#defa-s48-material-control-line) 밖에 있어야 하며 제16장(기준, 회부 및 심판 사건)에 따라 사안을 다루는 심판기구가 임명한다. 결정은 그곳에서 다툴 수 있다.
+- 심사자: 창출자의 [실질 통제선](definitions/governance_architecture.md#defa-s48-material-control-line) 밖에 있어야 하며 제15장(기준, 회부 및 심판 사건)에 따라 사안을 다루는 심판기구가 임명한다. 결정은 그곳에서 다툴 수 있다.
 - 심사 범위: 창출된 자의 권리, 지원, 독립성만 고려하며 요건을 충족한 계획은 승인해야 한다. 누구의 투표도 예측하거나 묻거나 평가해서는 안 되며 정치적 균형을 지키려고 창출을 제한해서는 안 된다.

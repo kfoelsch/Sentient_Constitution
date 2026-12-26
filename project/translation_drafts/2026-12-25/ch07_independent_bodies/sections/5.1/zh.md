@@ -1,6 +1,6 @@
 <!-- locale: zh -->
 <!-- source-file-sha256: 9afd6b9242c04da1b47bbc495a89a8182bc279127cc66e6f36f213d09c10ed8d -->
-<!-- canonical-section-sha256: b928aae95232d0127bdae90b183685e33be0ed26c3f4d7c34bf4c030c618c891 -->
+<!-- canonical-section-sha256: 31b3468f3fa56cec21f13e994d92081a4f5168789915cb1355e7eaedbb5c5be2 -->
 <!-- source-title: 5.1 Capacity Figures and Thresholds -->
 <!-- source-anchor: #51-capacity-figures-and-thresholds -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,6 +22,6 @@
 - **触发事项：**
   - **借调人员：**指标接近能力阈值时，公共支援办公室依[第7-M分章第6.2节 人员配置监测](subcore_07.130_public_backup_office.md#62-watching-staffing)借出其储备队成员；
   - **激增：**指标超过能力阈值时依[§5 紧急能力与工作激增](#5-emergency-capacity-and-surge)启动，降至较低警戒阈值以下时结束；以及
-  - **移交：**借调人员和激增均无法使机构保持在能力阈值内时，依[第20-G分章第4节 开始移交](subcore_20.070_public_function_handover.md#4-starting-a-handover)中*超出能力*的规定启动移交。
+  - **移交：**借调人员和激增均无法使机构保持在能力阈值内时，依[第19-G分章第4节 开始移交](subcore_19.070_public_function_handover.md#4-starting-a-handover)中*超出能力*的规定启动移交。
 
 错误陈述能力指标按[§5.2 启动和结束激增](#52-starting-and-ending-a-surge)中*质疑与反操纵*的规定处理。

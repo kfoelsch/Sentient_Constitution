@@ -1,6 +1,6 @@
 <!-- locale: id -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: ebd0ab50089fe75ba7c268ffa29346d38465ad58d94bd38c067ce507b6250745 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: eeba55143466ee12a5dccfb9e55b59e98e416f59568c8187cd532f03f77d4e8f -->
 <!-- source-title: 8. Obstruction of Accountability: Criteria Interaction -->
 <!-- source-anchor: #8-obstruction-of-accountability-criteria-interaction -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -96,7 +96,7 @@ Dua bab lain tetap menjalankan tugasnya:
 Bagian ini **tidak**:
 - mengubah setiap temuan penghalangan menjadi perkara Tinjauan Pelanggaran Antikonstitusional;
 - menyamakan penghalangan akuntabilitas dengan ACMD; atau
-- memindahkan pengukuran kedudukan, kunci biasa, atau pengawasan forum dari Subinti 10-D, Bab Dua Belas, atau Bab Enam Belas.
+- memindahkan pengukuran kedudukan, kunci biasa, atau pengawasan forum dari Subinti 10-D, Bab Dua Belas, atau Bab Lima belas.
 
 Ini mengarahkan penilaian pola umum ke kriteria ACMD dan perlindungan proses hukum yang sudah ada dalam berkas ini.
 
@@ -106,4 +106,4 @@ Ini mengarahkan penilaian pola umum ke kriteria ACMD dan perlindungan proses huk
 
 **Berkas sebelumnya:** [core_14.000_misconduct_designation.md](core_14.000_misconduct_designation.md)
 
-**Berkas berikutnya:** [core_16.000_forum.md](core_16.000_forum.md)
+**Berkas berikutnya:** [core_15.000_forum.md](core_15.000_forum.md)

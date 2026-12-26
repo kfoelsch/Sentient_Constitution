@@ -1,6 +1,6 @@
 <!-- locale: ar -->
 <!-- source-file-sha256: 65c68319bf8167e673af080e3aca0492feef1cf1fe404cabe54c2934917d30fc -->
-<!-- canonical-section-sha256: b1f49c0d9a9e37c3e514dc8416b1dd5258aa95123033cbf55a744bf812f6842b -->
+<!-- canonical-section-sha256: a8205c6b03a7de8b98010bf0e8d60f90a0080035c549db75f36f3ed9b1f5947e -->
 <!-- source-title: Article II: Material Stewardship and Durable-Use Integrity -->
 <!-- source-anchor: #article-ii-material-stewardship-and-durable-use-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,4 +34,4 @@
 
 **التصديق:** عندما يخضع سلوك نظام أو مؤسسة لهذه المادة، يقيّمه تصديق المواءمة بموجب [القاعدة الفرعية 8-B §6.7 تقييم رعاية الموارد المادية والاستخدام المعمر](subcore_08.020_system_alignment_certification_evaluation.md#67-material-stewardship-and-durable-use-evaluation). يطبق التصديق هذا الحد ولا يضيقه.
 
-**ما يترك لنص التنفيذ:** المنتجات التي تشملها **المادة II** (*الرعاية المسؤولة للموارد المادية ونزاهة الاستخدام المستدام*)، ومن يتأهل للإصلاح والصيانة، والعتبات التي تفعل الواجبات، وترتيبات الحفظ والإنهاء للمنتجات المتوقفة، تُترك لنص التنفيذ المعتمد بموجب [الفصل الرابع والعشرون](core_24.000_incorporation.md).
+**ما يترك لنص التنفيذ:** المنتجات التي تشملها **المادة II** (*الرعاية المسؤولة للموارد المادية ونزاهة الاستخدام المستدام*)، ومن يتأهل للإصلاح والصيانة، والعتبات التي تفعل الواجبات، وترتيبات الحفظ والإنهاء للمنتجات المتوقفة، تُترك لنص التنفيذ المعتمد بموجب [الفصل الثالث والعشرون](core_22.000_incorporation.md).

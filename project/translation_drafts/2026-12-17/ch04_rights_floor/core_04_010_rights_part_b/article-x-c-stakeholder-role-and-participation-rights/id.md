@@ -1,6 +1,6 @@
 <!-- locale: id -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 855b9613b6f972c34ef0707fe27387015586b224599c5fe9bada8efdc3d0b25a -->
+<!-- canonical-section-sha256: cd946dd5998dc7346552bf02826cb474261e632790b896e7783f680a31c488ed -->
 <!-- source-title: Article X-C: Stakeholder Role and Participation Rights -->
 <!-- source-anchor: #article-x-c-stakeholder-role-and-participation-rights -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -47,6 +47,6 @@
   - Kunci pemungutan suara pemerintahan berdasarkan **Pasal X-B** (*Partisipasi Pemerintahan dan Hak Memilih*) tidak dengan sendirinya membatasi suara pemangku kepentingan. Penangguhan atau pembatasan partisipasi pemangku kepentingan memerlukan kunci **partisipasi pemangku kepentingan**, seperti **Kunci Standing Partisipasi Pemangku Kepentingan** dalam [Bab Empat Belas §6.5 Kunci khusus](core_12.000_violation_consequences.md#45-special-locks) ketika persyaratannya terpenuhi.
 - **Audit dan gugatan independen:** agensi, status, dan hak partisipasi pemangku kepentingan tidak boleh ditentukan atau dibatasi semata-mata oleh sistem yang menjadi sasaran penerapannya. Hak-hak tersebut tetap tunduk pada audit dan gugatan independen berdasarkan teks implementasi yang diadopsi.
 - **Menggugat pengucilan:** mekanisme untuk menggugat pengucilan atau pemberian bobot yang terlalu rendah mengikuti **simpul-simpul penafsiran** pada pembukaan bab ini — gugatan dan pemulihan; audit dan verifikasi — serta teks implementasi yang diadopsi.
-  - Koordinasi implementasi lintas domain diatur melalui [Bab Dua Puluh Empat](core_24.000_incorporation.md) Konstitusi Sentien, termasuk.
-    - **CJS-24.110 §3** (Integritas kepercayaan lintas implementasi (model operasi bersama));
+  - Koordinasi implementasi lintas domain diatur melalui [Bab Dua puluh tiga](core_22.000_incorporation.md) Konstitusi Sentien, termasuk.
+    - **CJS-23.110 §3** (Integritas kepercayaan lintas implementasi (model operasi bersama));
     - [CJS-3.105 Perpustakaan klaster operasional](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) → [CJS-3.135 Operasi integratif lintas jalur](corpus_joint_structure/cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23).

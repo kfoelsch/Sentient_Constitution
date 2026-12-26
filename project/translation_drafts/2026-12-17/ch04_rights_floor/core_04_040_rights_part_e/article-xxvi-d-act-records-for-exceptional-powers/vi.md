@@ -37,7 +37,7 @@ Hồ sơ chính thức hiện có đủ mọi nội dung có thể dùng, không
 
 Hồ sơ thiết yếu có bản sao vật lý ở các vùng riêng do người giữ độc lập quản lý để một thảm họa, tịch thu, lệnh pháp lý hay chi phối không xóa được, đồng thời giữ giới hạn bí mật và tiếp cận. [Hồ sơ thiết yếu](definitions/forums_and_routing.md#defa24-essential-record)
 
-Khẩn cấp đổi trình tự: khi hành động trước phê duyệt theo Chương Sáu §8 và Chương Mười Bảy §5.1, ghi ngay lý do, phạm vi, thời điểm bắt đầu và hết hạn hoặc ngay khi khả thi về vật chất. Tiếp tục cần phê duyệt độc lập và cũng phải ghi. [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)
+Khẩn cấp đổi trình tự: khi hành động trước phê duyệt theo Chương Sáu §8 và Chương Mười sáu §5.1, ghi ngay lý do, phạm vi, thời điểm bắt đầu và hết hạn hoặc ngay khi khả thi về vật chất. Tiếp tục cần phê duyệt độc lập và cũng phải ghi. [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)
 
 Bí mật chỉ giới hạn người xem một số phần, không xóa hồ sơ hay ngăn sử dụng cho rà soát độc lập, khiếu nại, sửa chữa hoặc khắc phục.
 

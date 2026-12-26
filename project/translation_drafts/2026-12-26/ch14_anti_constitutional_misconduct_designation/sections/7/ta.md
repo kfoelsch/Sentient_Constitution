@@ -1,6 +1,6 @@
 <!-- locale: ta -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 0cf9c5e71b579266f3a9a2b72cda61a3b3ebd2a2616fc0d14008472efb4680c4 -->
+<!-- canonical-section-sha256: 4964522c13795926bc98f76b369069feee807be5609e44e9b8ff33faa50b3602 -->
 <!-- source-title: 7. Due-Process Safeguards, Remedy, and Prevention -->
 <!-- source-anchor: #7-due-process-safeguards-remedy-and-prevention -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -23,7 +23,7 @@
   - [துணைமையம் 14-A — §7.2](subcore_14.010_misconduct_pattern_applications.md#72-infrastructure-denial-destruction-or-dependency-cutoff-conduct) (*உள்கட்டமைப்பு மறுப்பு, அழிப்பு அல்லது சார்பு துண்டிப்பு*);
   - [துணைமையம் 14-A — §8](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction) (*பொறுப்பேற்பைத் தடுத்தல்*).
 - கீழ்நிலை: [§7.1](#71-remedy-and-correction-anti-constitutional) (*நிவாரணமும் திருத்தமும் (அரசியலமைப்புக்கு எதிரானது)*); [§7.2](#72-prevention--anti-constitutional-locks) (*தடுப்பு — அரசியலமைப்புக்கு எதிரான பூட்டுகள்*); [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*தன்னார்வப் பொது பொறுப்புக்கூறல் வெளிப்பாடு (அரசியலமைப்புக்கு எதிரானது)*).
-- மன்ற ஒழுங்கு: [பதினாறு அத்தியாயம் §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) மற்றும் [பதினேழாம் அத்தியாயம் §4 மேல்முறையீடும் தீர்ப்புக்கான கேள்விகளும்](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) இயல்புநிலை ஒருமைப்பாட்டுத் தலைமை, மன்றக் குடும்ப உரிய நடைமுறைப் பயன்பாடு, மாற்றம் மற்றும் சான்றளிப்பை உள்ளடக்குகின்றன. **பிரிவு 7** ஐ **நான்காம் அத்தியாயத்தின்** **உறுப்புரை XXIX** (*சரிபார்க்கப்பட்ட மீறலுக்குப் பிந்தைய நீதி*) உடன் படிக்கவும்.
+- மன்ற ஒழுங்கு: [பதினாறு அத்தியாயம் §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) மற்றும் [பதினாறாம் அத்தியாயம் §4 மேல்முறையீடும் தீர்ப்புக்கான கேள்விகளும்](core_15.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (16.000 §4) இயல்புநிலை ஒருமைப்பாட்டுத் தலைமை, மன்றக் குடும்ப உரிய நடைமுறைப் பயன்பாடு, மாற்றம் மற்றும் சான்றளிப்பை உள்ளடக்குகின்றன. **பிரிவு 7** ஐ **நான்காம் அத்தியாயத்தின்** **உறுப்புரை XXIX** (*சரிபார்க்கப்பட்ட மீறலுக்குப் பிந்தைய நீதி*) உடன் படிக்கவும்.
 - இவற்றுடன் படிக்கவும்: [உறுப்புரை XXIX-A: நீதியின் நோக்கமும் வரம்பும்](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) ஆய்வு மற்றும் வெளியீட்டுப் பாதுகாப்புகளுக்கு; [துணைமையம் 3-A to 3-C](subcore_03.010_definition_structure.md) வெளியீட்டு தரநிலைகளைக் கண்டறிதல்; [பன்னிரண்டு அத்தியாயம் §3](core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (12.000 §3)(*Violation, Correction, மற்றும் Prevention*) இப்பகுதி சிறப்பாக்கும் பொது நிவாரணம் → பூட்டுகள் → வெளிப்பாடு விதிமுறைக்கு.
 </details>
 

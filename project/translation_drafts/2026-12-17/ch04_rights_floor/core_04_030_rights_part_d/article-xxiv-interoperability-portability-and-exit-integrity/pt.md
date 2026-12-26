@@ -1,6 +1,6 @@
 <!-- locale: pt -->
 <!-- source-file-sha256: a21ef7070b1a46eb48e5e93895cafbffe813b077914593b6b1a5cb8d10877cb5 -->
-<!-- canonical-section-sha256: 3244a72b5b9bf401654d0bdff5f44c750caf253c49978246f213d1a5a16dbe23 -->
+<!-- canonical-section-sha256: 17197047955a767e0bf1b4b32835bc99e0800a2020e809ab4a2c2eafad11e9ca -->
 <!-- source-title: Article XXIV: Interoperability, Portability, and Exit Integrity -->
 <!-- source-anchor: #article-xxiv-interoperability-portability-and-exit-integrity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
 - XXV é a contraparte do Piso de Direitos para movimento físico, jurisdicional e entre regimes.
-- Os procedimentos operacionais cabem ao texto de implementação adotado sob o capítulo vinte e quatro. [24](core_24.000_incorporation.md)
+- Os procedimentos operacionais cabem ao texto de implementação adotado sob o capítulo vinte e três. [24](core_22.000_incorporation.md)
 </details>
 
 <details>

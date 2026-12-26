@@ -1,6 +1,6 @@
 <!-- locale: mr -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 100dbb04de398eb8e959d9ef41ae1e0b1dbd56a4f4158cde908b0b015775ae9e -->
+<!-- canonical-section-sha256: 40ca36cd83f4f7009716cac74ba12afa074b79fcc3e94d0ce5d161b69c017972 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
   - [§6](#6-violation-axis-slot-79-anti-constitutional-designation) (*उल्लंघन अक्षावरील ७–९ स्थानांचे निर्धारण*);
   - [§7](#7-due-process-safeguards-remedy-and-prevention) (*योग्य प्रक्रियेच्या हमी, भरपाई व प्रतिबंध*);
   - [उपप्रकरण 14-A §3 नमुन्यांचे उपयोग आणि criteria routing](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity).
-- सोबत वाचा: [प्रकरण एक §8.2 संपूर्ण साखळीची जुळणी](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [प्रकरणे एकवीस ते तेवीस](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (*बदलमार्गाचे वर्तन निकष १–४ लागू करू शकते* (*जाणूनबुजून फसवण्याचा हेतू*; *जाणूनबुजून बनावटपणा किंवा दडपशाही*; *महत्त्वपूर्ण मागे नेणारा परिणाम*; आणि *कारणात्मकदृष्ट्या महत्त्वाचे वर्तन*)).
+- सोबत वाचा: [प्रकरण एक §8.2 संपूर्ण साखळीची जुळणी](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [प्रकरणे एकवीस ते तेवीस](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (*बदलमार्गाचे वर्तन निकष १–४ लागू करू शकते* (*जाणूनबुजून फसवण्याचा हेतू*; *जाणूनबुजून बनावटपणा किंवा दडपशाही*; *महत्त्वपूर्ण मागे नेणारा परिणाम*; आणि *कारणात्मकदृष्ट्या महत्त्वाचे वर्तन*)).
 - चतुष्टयाचे घटक: **सहभाग**, **निरीक्षण**, **उत्तरदायित्व**, **वेळबद्धता** (मोठ्या प्रमाणावर चतुष्टयाचा ताबा). प्रमुख ध्येये: **सातत्य** (प्रमुख), **भरभराट**.
 </details>
 
@@ -43,11 +43,11 @@
 **भूमिका:** या प्रकरणाचे स्थान:
 
 - सत्यापित स्थान अभिलेख व प्रकरण दहाव्याचे स्थान निश्चित मानते (**विभाग 3.1**).
-- अंतिम ACMD नंतर [उपप्रकरण 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) विश्वास लॉक व अंतिम स्थान परिणाम लागू करते, [प्रकरण वीस](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) शासनवैधतेचे परिणाम जोडते आणि [सोळावे प्रकरण](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) प्रकरण मार्गी लावून मंचाचे प्रमाणन करते. अंतिम ACMD हा मुख्य दाव्याचा विषय असल्यास सचोटीचे मंच पूर्वनिर्धारित नेतृत्व करतात.
+- अंतिम ACMD नंतर [उपप्रकरण 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) विश्वास लॉक व अंतिम स्थान परिणाम लागू करते, [प्रकरण एकोणीस](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) शासनवैधतेचे परिणाम जोडते आणि [पंधरावे प्रकरण](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) प्रकरण मार्गी लावून मंचाचे प्रमाणन करते. अंतिम ACMD हा मुख्य दाव्याचा विषय असल्यास सचोटीचे मंच पूर्वनिर्धारित नेतृत्व करतात.
 - येथील भरपाई व प्रतिबंध नियम [प्रकरण चार](core_04.000_rights_part_a.md#chapter-four-foundational-rights) मधील अधिकार किमान पातळी आणि न्याय अनुच्छेदांसह वाचावेत.
 
 **प्रकरणाची व्याप्ती:** सत्यापित उल्लंघन आधीच उल्लंघन अक्षावरील ७, ८ किंवा ९ स्थानात असेल आणि ACM चा महत्त्वपूर्ण आरोप असेल तेव्हाच हे प्रकरण वापरले जाते. यात निर्णय चौकट व क्रम (**विभाग 3**, संपूर्ण क्रम **विभाग 4**), निकष (**विभाग 5**), स्थानाशी ACMD जोडणे (**विभाग 6**) आणि त्यानंतर योग्य प्रक्रियेच्या हमी व ACM विशेषीकरणे (**विभाग 7**) येतात. पुढील बाबी ते इतरत्र सोपवते:
 
 - संख्यात्मक परिणामस्थान व त्याचे मापन प्रकरण दहाव्याकडे,
 - नामनिर्दिष्ट नमुने [उपप्रकरण 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) कडे, जे प्रत्येकाला याच क्रमात पाठवते आणि निकष जोडत नाही, आणि
-- संवैधानिक बदलाची किंवा त्याच्या प्रक्रियेची वैधता [प्रकरण एकवीस](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) व [प्रकरण बावीस](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) कडे (**विभाग 3.2**).
+- संवैधानिक बदलाची किंवा त्याच्या प्रक्रियेची वैधता [प्रकरण वीस](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) व [प्रकरण एकवीस](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) कडे (**विभाग 3.2**).

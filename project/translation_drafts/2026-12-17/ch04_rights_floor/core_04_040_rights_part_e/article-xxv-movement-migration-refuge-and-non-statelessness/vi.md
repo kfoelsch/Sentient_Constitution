@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Truy vết</span></strong></summary>
 
 - XXIV là đối phần Sàn Quyền cho di chuyển vật lý, pháp quyền và giữa chế độ.
-- Thủ tục vận hành thuộc văn bản thực thi được thông qua theo Chương Hai Mươi Bốn. [24](core_24.000_incorporation.md)
+- Thủ tục vận hành thuộc văn bản thực thi được thông qua theo Chương Hai mươi ba. [24](core_22.000_incorporation.md)
 </details>
 
 <details>

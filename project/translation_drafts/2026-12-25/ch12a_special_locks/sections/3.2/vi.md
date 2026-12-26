@@ -22,7 +22,7 @@
   - các lối tham gia tương đương trong hệ thống, thể chế hay phạm vi quyết định bị ảnh hưởng theo [Trọng số bên liên quan](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) và [Lựa chọn ràng buộc của bên liên quan](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice).
 - **Tự nó không giới hạn:**
   - tư cách [Bên liên quan](definitions/collective_choice_and_association.md#defp-s61-stakeholder) hay việc công nhận chủ thể bị ảnh hưởng đáng kể;
-  - lối **bỏ phiếu quản trị**, **Lựa chọn Hiến pháp Nền tảng** hay lựa chọn tập thể ràng buộc tương đương qua cơ chế chính danh theo [Chương Hai mươi §6.1 Quyền và điều kiện](core_20.000_governance.md#61-entitlement-and-eligibility);
+  - lối **bỏ phiếu quản trị**, **Lựa chọn Hiến pháp Nền tảng** hay lựa chọn tập thể ràng buộc tương đương qua cơ chế chính danh theo [Chương Mười chín §6.1 Quyền và điều kiện](core_18.000_governance.md#61-entitlement-and-eligibility);
   - mức sàn Quyền, tiếp cận thiết yếu để sinh tồn hay các lối kiểm toán, tranh nghị và khắc phục bắt buộc theo hiến pháp.
 
 **Rủi ro và lợi ích được bảo vệ:**

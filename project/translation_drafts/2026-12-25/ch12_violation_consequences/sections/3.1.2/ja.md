@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: 6738cf883371d6e32d325d493bb76158308bcfb077b7f5444a21c8052b05a042 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: 27f81dff128c06538c482f06252acea43b91696dd08adc16957da0ca851c38a2 -->
 <!-- source-title: 3.1.2 Remedy -->
 <!-- source-anchor: #312-remedy -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -26,7 +26,7 @@
 - **優先順位：** 評判の回復、制度上の便宜、通常の行政秩序より、影響を受けた者と実際の復元を優先する。
 - **暫定保護：** 待機が救済を妨げ、依存による害を長引かせ、証拠を破壊し、または害を継続させるおそれがあれば、合法な暫定措置を検討し、各措置を地位記録に基づき命令または拒否する。
   - 検討する措置には保護、保存、エスクロー、留保、アクセス回復、サービス継続、同等の保護措置を含む。
-  - 事件係属中の暫定救済は[第17章§4 暫定保護](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection)による。
+  - 事件係属中の暫定救済は[第16章§4 暫定保護](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection)による。
 - **事後援助の返還算入：** 違反前の援助は救済に算入しない。救済義務者が違反認定の基礎となる行為後（継続行為なら停止後）に提供した検証済み援助は、影響を受けた存在と利益の修復、補償、復元、損失補填を行った範囲で原状回復に算入する。
   - 統合記録は援助を救済義務に充当し、その範囲を示す。
   - 算入は残る救済義務を減らす。違反認定、第10章の段階、是正義務、ロックは変えない。

@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
-- [§19.1.2](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) · [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries)
+- [§19.1.2](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) · [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [19-E §3](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries)
 </details>
 
 <br>
@@ -31,4 +31,4 @@ Manfaat pembeli pengaruh: anggota, panelis, pejabat dan staf tidak menerima hadi
 - Badan menerbitkan aturan pascapelayanan sesuai kepentingan material. Peran atau manfaat terkait perkara yang ditangani dilarang sampai masa jeda lewat atau ada izin independen terbit.
 - Baku lima tahun sejak keterlibatan terakhir. Dapat lebih lama, lebih singkat hanya untuk kepentingan rendah dengan alasan terbit. Setelah Peran Utama publik, tiada Peran Utama privat berbayar atau tidak di lembaga C atau lebih selama lima tahun sejak keluar, walau tak menangani perkaranya. Masa lebih lama berlaku dan yang kedua tak dapat dipersingkat. [2 §17.9](core_02.050_governance_incentive_application.md#179-private-primary-roles)
 
-Obligasi publik wajib sebagai gaji anggota majelis menurut 18 §10.2 bukan konflik dalam keuangan publik. Kepemilikan utang negara lainnya tunduk pada subpasal ini. [18 §10.2](core_18.000_assemblies.md#102-the-bond-part)
+Obligasi publik wajib sebagai gaji anggota majelis menurut 18 §10.2 bukan konflik dalam keuangan publik. Kepemilikan utang negara lainnya tunduk pada subpasal ini. [18 §10.2](core_16.000_assemblies.md#102-the-bond-part)

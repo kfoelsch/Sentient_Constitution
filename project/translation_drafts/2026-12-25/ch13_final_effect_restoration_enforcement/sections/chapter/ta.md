@@ -1,6 +1,6 @@
 <!-- locale: ta -->
 <!-- source-file-sha256: 4a3e6f7c8aaa6fca7f25228f78a1c47eae1da4619e7437e114749a367da0d0ef -->
-<!-- canonical-section-sha256: b534dc7b0720e62ae7f7b0e74da8440a864f0d4d61518c26163a04eff958a4a1 -->
+<!-- canonical-section-sha256: c0349158959d584597f7aaca0c2dc29d268614237caaac09144298762950b575 -->
 <!-- source-title: CHAPTER THIRTEEN: FINAL STANDING EFFECT, RESTORATION, AND ENFORCEMENT -->
 <!-- source-anchor: #chapter-thirteen-final-standing-effect-restoration-and-enforcement -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
 
 - மேல்நிலை: [பதினொன்றாம் அத்தியாயம்](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) (11.000) (*பங்களிப்பு விளைவுகள்*); [பன்னிரண்டாம் அத்தியாயம்](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (12.000) (*மீறல் விளைவுகளும் பூட்டுகளும்*); [துணைப்பிரிவு 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (*முடிவு வரிசை*).
 - இக்கோப்பு: கேள்வி 3 இன் இறுதி நிலை விளைவு, மீட்டமைப்பும் மறுமதிப்பீடும், நடைமுறை அமலாக்கமும் நிவாரண அமைப்புகளும்.
-- கீழ்நிலை: [பதினான்காம் அத்தியாயம்](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) (*தீர்மானம் மட்டும்*); [பதினாறாம் அத்தியாயம்](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*மன்ற மேற்பார்வை*); [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*நிவாரண அமைப்புகளும் நிறுவன ஈடுசெய்யும் திறனும்*).
+- கீழ்நிலை: [பதினான்காம் அத்தியாயம்](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) (*தீர்மானம் மட்டும்*); [பதினைந்தாம் அத்தியாயம்](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*மன்ற மேற்பார்வை*); [CI-18.210](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity) (*நிவாரண அமைப்புகளும் நிறுவன ஈடுசெய்யும் திறனும்*).
 - செயல்விளக்க எடுத்துக்காட்டுகள் (புதிய விதி சேர்க்காது): [CJS-14.105 பயன்பாட்டு எடுத்துக்காட்டுகள்](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §10 கேள்வி 3 வழிச்செலுத்தல் முறைகள்](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 </details>
 

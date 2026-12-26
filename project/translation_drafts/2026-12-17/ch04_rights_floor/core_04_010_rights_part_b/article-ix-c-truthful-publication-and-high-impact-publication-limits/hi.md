@@ -1,6 +1,6 @@
 <!-- locale: hi -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: d5cfde52f38b965dcc8b763d05e7907dd09dc92eaa504c60d3e7956205a5f41f -->
+<!-- canonical-section-sha256: 5946325f28bfe1fecc1469f28735cf75faa39d371f16851b54c48cccf11ebbc9 -->
 <!-- source-title: Article IX-C: Truthful Publication and High-Impact Publication Limits -->
 <!-- source-anchor: #article-ix-c-truthful-publication-and-high-impact-publication-limits -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -35,7 +35,7 @@
   - प्रकाशन को अध्याय पाँच की *[सद्भावना](definitions/truth_and_publication.md#defa-i4-good-faith)* की शर्तें पूरी करनी होंगी।
   - पहचान में आने योग्य **छवि** — जिसमें आवाज़ और विश्वसनीय ढंग से किसी से जोड़ा गया कृत्रिम चित्रण शामिल है — **अनुच्छेद IX-A** (*छवि और प्रतिष्ठा का आत्म-स्वामित्व*) के सामान्य नियमों और वहाँ दिए **तथ्यात्मक रिपोर्टिंग** के अपवाद के अधीन रहती है।
   - इस स्वतंत्रता का प्रयोग ज्ञान-संबंधी अखंडता बनाए रखे, जिसमें अनिश्चितता, सीमाओं और संदर्भ का सटीक चित्रण शामिल है।
-  - [चौबीसवाँ अध्याय](core_24.000_incorporation.md) के माध्यम से शामिल दत्तक कार्यान्वयन पाठ में पारदर्शिता और अखंडता की अपेक्षाओं के अनुरूप रहना आवश्यक है।
+  - [चौबीसवाँ अध्याय](core_22.000_incorporation.md) के माध्यम से शामिल दत्तक कार्यान्वयन पाठ में पारदर्शिता और अखंडता की अपेक्षाओं के अनुरूप रहना आवश्यक है।
   - संज्ञ ऐसे अवलोकन, साक्ष्य और सद्भावनापूर्ण व्याख्याएँ साझा कर सकते हैं जिनमें अनुमानित आंतरिक अवस्थाओं को तथ्य के रूप में प्रस्तुत न किया गया हो।
 - **सीमाएँ (समूहबद्ध):** इस स्वतंत्रता से बाहर का प्रकाशन निम्न सीमाओं के अधीन है [प्रकाशन और उच्च-प्रभाव संचार](definitions/truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · सत्य और ज्ञानगत अखंडता).
   - सत्यनिष्ठा और लापरवाही;

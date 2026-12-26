@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 152e7f0021e04049645c0e52a8daf48992018b1261d1d2ca05f49e030de6218f -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
+<!-- canonical-section-sha256: d1118281e4eef67e51b50e55413d086aecf78aa169c1452b691b1eab53f92d33 -->
 <!-- source-title: Article XXXI: Constitutional Interpretation, Review, and Anti-Capture Safeguards -->
 <!-- source-anchor: #article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
-- **Forum supervision:** [Chương Mười Sáu](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) — Constitutional Forum-family routing and supervision implement this Article without substituting forum process for the interpretive floors stated here.
+- **Forum supervision:** [Chương Mười lăm](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) — Constitutional Forum-family routing and supervision implement this Article without substituting forum process for the interpretive floors stated here.
 - **General anti-capture floor:** [**Article XV-A** (*Non-Capture Structure*)](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure), [**Article XV-B** (*Procedural Integrity and External Review*)](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review), and [**Article XV-C** (*Removal for Cause and Revalidation*)](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) — the independence and anti-capture safeguards for all governance bodies.
 - **Challenge and justice:** Read with **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and [**Article XXIX** (*Công lý sau vi phạm đã được xác minh*)](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation).
 - **Non-entrenchment:** [Article XXXII-A (Cấm cố thủ và khả năng xem xét lại)](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) — periodic revalidation under **Article XXXI-D** (*Bãi nhiệm vì lý do chính đáng và cấm cố thủ*) read with non-entrenchment discipline.
@@ -52,7 +52,7 @@
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
 - [Conflict Integrity, Anti-Capture, and Anti-Corruption](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)
-- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal)
+- [Appointment, Competency, Rotation, and Removal](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal)
 
 </details>
 
@@ -60,7 +60,7 @@
 
 *Nói đơn giản: **Điều XXXI** (*Diễn giải hiến pháp, rà soát và các biện pháp bảo vệ chống chiếm quyền*) là mức sàn về ai có quyền giải thích Hiến pháp. Khi phát sinh câu hỏi hiến pháp, câu trả lời phải đến từ các diễn đàn Hiến pháp được chỉ định — không phải từ người nói to nhất, quyền lực nhất hoặc thuận tiện nhất cho thể chế. Phán quyết phải được ghi thành văn bản với lý do thực chất, mở cho phản đối độc lập và được bảo vệ khỏi sự chiếm quyền của bất kỳ khối đơn lẻ nào. Các diễn đàn không được tự mở rộng quyền lực, chặn rà soát hoặc dùng “tái cơ cấu” để trừng phạt bất đồng.*
 
-Việc diễn giải **hiến pháp** cuối cùng phải giữ tính thẩm quyền, giới hạn, có thể kiểm toán và phản đối được. Thẩm quyền diễn giải chỉ được giao cho các diễn đàn **Hiến pháp** trong giới hạn của Điều này, [Chương Mười sáu](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) và nhóm **Thứ bậc thẩm quyền nội bộ**. Các diễn đàn phải bám sát lý do **hiến pháp** đã nêu — không dựa trên nhu cầu tự tuyên bố, sự thuận tiện thể chế hoặc tuyên bố chuyên môn độc quyền — và tuyệt đối không làm cơ sở cho việc tập trung quyền lực không thể rà soát.
+Việc diễn giải **hiến pháp** cuối cùng phải giữ tính thẩm quyền, giới hạn, có thể kiểm toán và phản đối được. Thẩm quyền diễn giải chỉ được giao cho các diễn đàn **Hiến pháp** trong giới hạn của Điều này, [Chương Mười lăm](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) và nhóm **Thứ bậc thẩm quyền nội bộ**. Các diễn đàn phải bám sát lý do **hiến pháp** đã nêu — không dựa trên nhu cầu tự tuyên bố, sự thuận tiện thể chế hoặc tuyên bố chuyên môn độc quyền — và tuyệt đối không làm cơ sở cho việc tập trung quyền lực không thể rà soát.
 
 Điều này quy định **các mức sàn hiến pháp** về thẩm quyền diễn giải, rà soát và các biện pháp bảo vệ chống chiếm quyền theo [Hai mục tiêu hiến pháp](core_00.000_preamble.md#two-constitutional-aims):
 

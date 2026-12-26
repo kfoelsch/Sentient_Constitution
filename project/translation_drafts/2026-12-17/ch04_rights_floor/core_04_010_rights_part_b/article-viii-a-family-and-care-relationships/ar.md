@@ -1,6 +1,6 @@
 <!-- locale: ar -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: d536f59dc86dea30ad075224394aaa84e9ee71f344830b57ab2e6783a7a8d82f -->
+<!-- canonical-section-sha256: f2fabdeda1ec1a676d870447fcea57dd18dd4bce97afd0932a02d6a0359ae4d4 -->
 <!-- source-title: Article VIII-A: Family and Care Relationships -->
 <!-- source-anchor: #article-viii-a-family-and-care-relationships -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">التتبّع</span></strong></summary>
 
 - المنبع: المبادئ: [الفصل الثاني §7 الحرية](core_02.000_values_principles.md#7-freedom-bounded-agency)، [§7.1 انضباط القيود](core_02.000_values_principles.md#71-limitation-discipline)، و[§5 الحقيقة](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint).
-- المصب: **VI-A** (*الكرامة والمكانة الأخلاقية المتساوية*); **VIII-B** (*استقلالية الإنجاب والنسب*); **VIII-E** (*الكائنات الواعية المشتقة والعلاقة بنظام الأصل*); **VIII-F** (*الكائنات الواعية النامية ومعيار المصلحة الفضلى والقدرة المتدرجة*); **VIII-G** (*#### VIII-E. عدم الفصل*); **VII-A** (*ملكية الجسد*); **VII-B** (*ملكية العقل*); [الفصل الرابع والعشرون](core_24.000_incorporation.md).
+- المصب: **VI-A** (*الكرامة والمكانة الأخلاقية المتساوية*); **VIII-B** (*استقلالية الإنجاب والنسب*); **VIII-E** (*الكائنات الواعية المشتقة والعلاقة بنظام الأصل*); **VIII-F** (*الكائنات الواعية النامية ومعيار المصلحة الفضلى والقدرة المتدرجة*); **VIII-G** (*#### VIII-E. عدم الفصل*); **VII-A** (*ملكية الجسد*); **VII-B** (*ملكية العقل*); [الفصل الثالث والعشرون](core_22.000_incorporation.md).
 - يُقرأ مع: [الأسرة والرعاية واستقلال الإنجاب والإنشاء](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) (المحور الجامع للموضوع)؛ **المادة VIII-E** (*الاشتقاق والإنشاء والعلاقة بالنظام الأصل*) للكائنات الواعية المشتقة وحدود النظام الأصل؛ [**Def.P3** *الكائن الواعي النامي ومعيار المصلحة الفضلى والقدرة المتدرجة*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) لمعاملة الكائنات النامية؛ الفصل الثالث *العلاقات الأسرية وعلاقات الرعاية*؛ **المادة VIII-G** (*عدم الفصل*) للفصل عن علاقات الرعاية المحمية.
 
 </details>

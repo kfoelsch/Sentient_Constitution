@@ -1,5 +1,5 @@
 <!-- locale: id -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
 <!-- canonical-section-sha256: 9205ffdf828b949deb8dae052fc20ce94bb91523a2d9f78abfbdd39a540169f2 -->
 <!-- source-title: 6. Denial and Revocation Grounds and the One-System Rule -->
 <!-- source-anchor: #6-denial-and-revocation-grounds-and-the-one-system-rule -->

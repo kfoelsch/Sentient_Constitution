@@ -747,7 +747,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 <details>
 <summary><strong><span style="color: #2563eb;">追跡</span></strong></summary>
 
-- 所管の下限: [第二十章§6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
+- 所管の下限: [第十九章§6.3](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (19.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
 - 併読:
   - [前文 §3.2 統治層の規律](../../../../core_00.000_preamble.md#32-governance-layers);
   - [システム憲章](../../../../subcore_03.075_band_continuity_3.md#system-charter),
@@ -796,7 +796,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 次のものを置き換えません。
 
 - [基礎的憲法選択](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice);
-- equal-weight authorization rules under **[第二十章 §6.1 権利と適格性](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**; or
+- equal-weight authorization rules under **[第十九章 §6.1 権利と適格性](../../../../core_18.000_governance.md#61-entitlement-and-eligibility)**; or
 - emergency exception controls under [Emergency Pre-Deliberation Action (Binding Collective Choice)](../../../../subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice).
 
 これらの利害関係者の選択に関する問題が生じる場合、一つだけで十分とせず、クラスターの構成員を一緒に読む。
@@ -819,7 +819,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [拘束力ある利害関係者の選択 — 決定解決要件](../../../../subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process);
 - [利害関係者の代表と重みの上限（拘束力ある選択）](../../../../subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice);
 - [利害関係者の権利衝突記録（拘束力ある選択）](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
-- [第二十章 §6.3 拘束力のある利害関係者選択の決定解決要件](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
+- [第十九章 §6.3 拘束力のある利害関係者選択の決定解決要件](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
 
 **迂回防止。構成区分は審議、代表、重み付け、記録、権利衝突である。他の区分が要件を満たさないまま一つだけを確認することは不遵守となる。以下のいずれも単独では遵守に当たらない**
 
@@ -882,7 +882,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
     - 形だけの討議、
     - 形式的な複数審査、又は
     - 必要な異議申立てや適法な再開を封じること。
-  - 所管の下限: [第二十章 §6.3 拘束力のある利害関係者選択の決定解決要件](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - 所管の下限: [第十九章 §6.3 拘束力のある利害関係者選択の決定解決要件](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 ---
 
@@ -897,7 +897,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
       - [依存](../../../../subcore_03.075_band_continuity_3.md#dependency);
       - **standing**; or
       - 同様の要因。
-      これらの限界は一人一票の規則を**置き換えない** [基礎的憲法選択](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice) 規則。参照 [前文 §3.2 統治層の規律](../../../../core_00.000_preamble.md#32-governance-layers) 適用規則を判断するため (**[第二十章 §6.1 権利と適格性](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**).
+      これらの限界は一人一票の規則を**置き換えない** [基礎的憲法選択](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice) 規則。参照 [前文 §3.2 統治層の規律](../../../../core_00.000_preamble.md#32-governance-layers) 適用規則を判断するため (**[第十九章 §6.1 権利と適格性](../../../../core_18.000_governance.md#61-entitlement-and-eligibility)**).
     - **規則:** ここに掲げる要因に従い、承認済みの統治内で代表と重み付けを制限します。
     - **抗弁にならないもの:** 利害関係者の重みは承認された領域外の権限を生まない。
   - **対象外:**
@@ -919,7 +919,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
     - 未公表の重み;
     - 抑制されない単一要因の支配; or
     - 当該機構の種類で定期審査が必要なのに異議申立てや再検証がないこと.
-  - 所管の下限: [第二十章 §6.3 拘束力のある利害関係者選択の決定解決要件](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - 所管の下限: [第十九章 §6.3 拘束力のある利害関係者選択の決定解決要件](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 ---
 
@@ -962,7 +962,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
   - **主要な違反:**
     - 権利への影響が重大なとき、衝突する権利の解決方法を明確に文書化せずに拘束力のある選択を確定すること; or
     - 実際の権利衝突があるのに必要な記録要素が欠けていること。
-  - 所管の下限: [第二十章 §6.3 拘束力のある利害関係者選択の決定解決要件](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - 所管の下限: [第十九章 §6.3 拘束力のある利害関係者選択の決定解決要件](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 <!-- ch3-example:end -->
 
 <!-- EN source navigation fallback. -->

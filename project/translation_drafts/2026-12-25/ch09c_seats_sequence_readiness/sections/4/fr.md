@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
-<!-- canonical-section-sha256: 0f71b9dae9481d91684e584f85bc85407172a8bcd34687192e68436783a78c3c -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
+<!-- canonical-section-sha256: 3ba9593b01fb1007dc6478a5516312b7bc9b8406d62311b9819cfac4e7973b57 -->
 <!-- source-title: 4. Forum Roles and Sequence -->
 <!-- source-anchor: #4-forum-roles-and-sequence -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,12 +25,12 @@ L’ordre de supervision de la [Sous-noyau 8-D §3.2 Séquence de supervision](s
 **Qui décide de chaque partie :**
 
 - **Responsable :** un forum d’**intégrité** dirige chaque passage de certification.
-  - **Exception :** le chapitre seize peut attribuer une autre direction licite pour l’enjeu principal.
+  - **Exception :** le chapitre quinze peut attribuer une autre direction licite pour l’enjeu principal.
   - **Siège du dossier :** le forum responsable dirige la personne titulaire du siège du dossier et n’occupe pas ce siège pour le même acte.
 - **Les forums institutionnels détiennent les composantes principales :**
   - **Partie nécessaire :** une Institution est toujours une partie nécessaire à sa propre certification.
   - **Définition d’une composante :** une composante est une partie de la certification ; le forum qui détient l’**autorité de composante** correspondante vérifie les éléments probants et l’autorité concernant cette partie au regard de la norme applicable, puis rend son propre constat dans les limites de cette autorité. Cette partie du passage de certification effectué par le forum constitue une **évaluation de composante** ([Sous-noyau 8-D §3.1 Supervision du forum et rôles des composantes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles)).
-  - **Sous la compétence des forums institutionnels :** les Forums institutionnels détiennent l’autorité composante sur le mandat institutionnel, le champ supervisé, la classe de l’institution, le respect des obligations institutionnelles ([Sous-noyau 9-B §4 Évaluation de certification de l’institution entière](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), élément 8) et le volet Socle de droits relatif à la conduite propre de l’institution ([Chapitre dix-sept §3.3 Forums institutionnels](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums), [Sous-noyau 8-D §3.1.6 Forums institutionnels](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#316-institutional-forums)).
+  - **Sous la compétence des forums institutionnels :** les Forums institutionnels détiennent l’autorité composante sur le mandat institutionnel, le champ supervisé, la classe de l’institution, le respect des obligations institutionnelles ([Sous-noyau 9-B §4 Évaluation de certification de l’institution entière](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), élément 8) et le volet Socle de droits relatif à la conduite propre de l’institution ([Chapitre seize §3.3 Forums institutionnels](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums), [Sous-noyau 8-D §3.1.6 Forums institutionnels](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#316-institutional-forums)).
 - **Autres composantes :**
   - **Preuves et environnement :**
     - **Forums techniques :** fournissent les normes de preuve et toute mesure nécessaire aux constats sur les incitations ou les effets agrégés.

@@ -1,5 +1,5 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
 <!-- canonical-section-sha256: 9b8033db3cba4bec1077ee149dca09aab318251262c20635a2d228e0dfc5ae0f -->
 <!-- source-title: 7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record -->
 <!-- source-anchor: #78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record -->

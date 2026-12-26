@@ -1,6 +1,6 @@
 <!-- locale: te -->
 <!-- source-file-sha256: 3a256a1039d7152d7e9a5b13341424b4338407bf67b32913c839dfc6b5ac737f -->
-<!-- canonical-section-sha256: 95d86e5a6a2f10358bcd523bf5e54cf856546ca4613644238ea725afa3f97fd9 -->
+<!-- canonical-section-sha256: e933fedf65c401a588551424fd26cb2032e4c158648ed4b0000183e1b28b8f45 -->
 <!-- source-title: 4.5 Effects of Denial and Revocation for an Institution -->
 <!-- source-anchor: #45-effects-of-denial-and-revocation-for-an-institution -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,7 +28,7 @@
 
 నిలుపుదల, రిసీవర్ నియామకం, నిర్మాణాత్మక విభజన లేదా రద్దును ఆ ఫోరం మాత్రమే నిర్ణయిస్తుంది. ఈ ఫైలు వాటిని సృష్టించదు.
    - **పేరు పేర్కొన్న జీవిపై అధికారమున్న ఫోరంకు:** నిర్ధారణ ప్రామాణికం కాని పదవీధారి లేదా జీవి సంస్థను ఉపయోగించి ఉల్లంఘన చేయడంపై ఆధారపడితే, నాయకత్వ ఫోరం ఆ జీవిపై అధికారమున్న ఫోరంకూ వాస్తవాలను పంపుతుంది.
-   - **లాక్ లేదా మధ్యంతర నిలుపుదలకు:** ధ్రువీకరించిన ఉల్లంఘన [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) కింద సంస్థ అధికార స్థితి లాక్‌కు వెళుతుంది. [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) కారణాలే ఉంటే [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) ప్రక్రియను అనుసరించాలి. నిలుపుదల ఆ జీవి అధికారానికి మాత్రమే వర్తిస్తుంది, సంస్థకు కాదు.
+   - **లాక్ లేదా మధ్యంతర నిలుపుదలకు:** ధ్రువీకరించిన ఉల్లంఘన [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) కింద సంస్థ అధికార స్థితి లాక్‌కు వెళుతుంది. [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) కారణాలే ఉంటే [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) ప్రక్రియను అనుసరించాలి. నిలుపుదల ఆ జీవి అధికారానికి మాత్రమే వర్తిస్తుంది, సంస్థకు కాదు.
 6. **స్థితి:** [Subcore 9-F §6 Relationship to Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing) ద్వారానే. మొదటి ధ్రువీకరణ తిరస్కరణకూ ఇది వర్తిస్తుంది. దాని నిర్ధారణలు ఇతర ఫలితాల మాదిరిగానే [Subcore 9-F §6.2 Every Certification Outcome](subcore_09.060_institutional_alignment_certification_records_recertification.md#62-every-certification-outcome) కింద ఇన్‌పుట్ కావచ్చు.
 
 ధ్రువీకరణ లేని సంస్థ కొనసాగవచ్చు, సంస్థ చార్టర్ ప్రచురించవచ్చు, నిర్వహించవచ్చు, ఉపమూలం 8-D §4.4.5 (*శాశ్వత నిషేధం కాదు*) ప్రకారం మళ్లీ దరఖాస్తు చేయవచ్చు. పునర్ధ్రువీకరణ అనుమతించే వరకు కొత్త గణనీయ అధికారాన్ని వినియోగించకూడదు ([Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority)).

@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: f137d49408b79b7688e3483e8a4a6ea510d1f38833eccd71cc266a65d2303c89 -->
+<!-- canonical-section-sha256: a78db295297c040c126a2465e58e2616fbaa6988d852d7654b5adae0204d51aa -->
 <!-- source-title: Article XIV-B: Weighted Participation and Anti-Token Constraints -->
 <!-- source-anchor: #article-xiv-b-weighted-participation-and-anti-token-constraints -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,7 +34,7 @@
 
 - **범위:** **제X-B조**(*거버넌스 참여와 투표 자격*)와 함께 적용됩니다. 이 조항의 가중치 규칙은:
   - **[이해관계자 가중치](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight)**가 적용 규칙인 경우에 적용됩니다. 즉, **관련 시스템, 기관 또는 한정된 의사결정 영역**에 이미 권한이 부여된 **[거버넌스](definitions/governance_architecture.md#defa-s43-governance) 구조, 규칙, 권한 배분 및 절차** 안에서 권리에 실질적 영향을 미치는 결정에 적용됩니다.
-  - [**기초 헌법 선택**](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)에 대해 영향·의존·이해관계 비례 **투표 가중치**를 **허용하지 않는다**(**Article X-B** (*통치 참여 및 투표 자격*); [**20 §6.1 권리 및 자격**](core_20.000_governance.md#61-entitlement-and-eligibility)).
+  - [**기초 헌법 선택**](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)에 대해 영향·의존·이해관계 비례 **투표 가중치**를 **허용하지 않는다**(**Article X-B** (*통치 참여 및 투표 자격*); [**20 §6.1 권리 및 자격**](core_18.000_governance.md#61-entitlement-and-eligibility)).
 - **가중 참여의 제약:** 참여 가중치는 다음을 고려할 수 있습니다.
   - 영향;
   - 의존성;

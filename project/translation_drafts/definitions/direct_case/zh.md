@@ -5,7 +5,7 @@
 <details>
 <summary><strong>溯源</strong></summary>
 
-- 主管条款：[第十六章 §5.1 受理](../core_16.000_forum.md#51-intakes)（16.000 §5.1）；与[第十六章 §4.3 默认论坛](../core_16.000_forum.md#43-default-venue)（16.000 §4.3）（按主要利害关系分流）一并阅读。
+- 主管条款：[第十五章 §5.1 受理](../core_15.000_forum.md#51-intakes)（15.000 §5.1）；与[第十五章 §4.3 默认论坛](../core_15.000_forum.md#43-default-venue)（15.000 §4.3）（按主要利害关系分流）一并阅读。
 - 一并阅读：
   - [复审案件](forums_and_routing.md#defa215-review-case)、
   - [论坛案件记录](forums_and_routing.md#defa25-forum-case-record)、

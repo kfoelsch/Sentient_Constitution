@@ -5,7 +5,7 @@
 <details>
 <summary><strong>ที่มา</strong></summary>
 
-- ผู้รับผิดชอบ: [บทที่สิบหก §5.1 การรับเรื่อง](../core_16.000_forum.md#51-intakes); อ่านร่วมกับ [§5.4 การโต้แย้งบันทึกการรับรอง](../core_16.000_forum.md#54-contests-of-certification-records), [§5.5 การโต้แย้งบันทึกสถานะ](../core_16.000_forum.md#55-contests-of-standing-records) และ [§5.6 การโต้แย้งบันทึกการเปลี่ยนผ่านการรับเข้า](../core_16.000_forum.md#56-contests-of-adoption-transition-records)
+- ผู้รับผิดชอบ: [บทที่สิบห้า §5.1 การรับเรื่อง](../core_15.000_forum.md#51-intakes); อ่านร่วมกับ [§5.4 การโต้แย้งบันทึกการรับรอง](../core_15.000_forum.md#54-contests-of-certification-records), [§5.5 การโต้แย้งบันทึกสถานะ](../core_15.000_forum.md#55-contests-of-standing-records) และ [§5.6 การโต้แย้งบันทึกการเปลี่ยนผ่านการรับเข้า](../core_15.000_forum.md#56-contests-of-adoption-transition-records)
 - อ่านร่วมกับ:
   - [คดีโดยตรง](forums_and_routing.md#defa23-direct-case),
   - [บันทึกคดีของคณะพิจารณา](forums_and_routing.md#defa25-forum-case-record),

@@ -12,7 +12,7 @@
 
 <!-- §7.2 canonical home and owner floor -->
 
-اس گروہ کا مستند مقام شرکت کا ذیلی بنیادی حصہ 3-O ہے۔ باب بیس §6.3 مرکب تقاضے کی حکمرانی کی کم از کم حد مقرر کرتا ہے۔ [3-O](../../../../subcore_03.090_band_participation.md#subcore-3-o-participation-definitions) · [§6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice)
+اس گروہ کا مستند مقام شرکت کا ذیلی بنیادی حصہ 3-O ہے۔ باب انیس §6.3 مرکب تقاضے کی حکمرانی کی کم از کم حد مقرر کرتا ہے۔ [3-O](../../../../subcore_03.090_band_participation.md#subcore-3-o-participation-definitions) · [§6.3](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice)
 
 <!-- §7.2 Anti-bypass. Current-source candidate, unreviewed. -->
 

@@ -1,6 +1,6 @@
 <!-- locale: ta -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: ea8ece1767e340f73e1c0ef118f255fb8cc84da05336960cc1ea026f4a78c029 -->
+<!-- canonical-section-sha256: d2d112f1113a779d20c101ccbc272e575128ea79484f08f313d16e4df71adedc -->
 <!-- source-title: 7.1 Remedy and Correction (Anti-Constitutional) -->
 <!-- source-anchor: #71-remedy-and-correction-anti-constitutional -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@
   - [§7.2](#72-prevention--anti-constitutional-locks) (*தடுப்பு — அரசியலமைப்புக்கு எதிரான பூட்டுகள்*);
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*தன்னார்வப் பொது பொறுப்புக்கூறல் வெளிப்பாடு (அரசியலமைப்புக்கு எதிரானது)*);
   - [துணைப்பிரிவு 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) நிலை விளைவு மற்றும் நிலைப் பூட்டு ஒருங்கிணைப்பு;
-  - [பதினாறாம் அத்தியாயம்](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000)மன்ற வழிமுறையும் சான்றளிப்பும்.
+  - [பதினைந்தாம் அத்தியாயம்](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000)மன்ற வழிமுறையும் சான்றளிப்பும்.
 - இவற்றுடன் படிக்கவும்:
   - [பன்னிரண்டு அத்தியாயம் §3.1](core_12.000_violation_consequences.md#31-remedy-and-correction) (12.000 §3.1)(*Remedy மற்றும் Correction*);
   - [உறுப்புரை XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*நீதியின் நோக்கமும் வரம்பும்*);
@@ -41,7 +41,7 @@
 
 - **முழு ஒருங்கிணைந்த நிகழ்வு:** அரசியலமைப்புச் சவால், பங்கேற்பு மற்றும் நிவாரணப் பாதைகளுக்கான தீங்கு உட்பட முழு **ஒருங்கிணைந்த நிகழ்வையும்** ([§5.1 ஒருங்கிணைந்த நிகழ்வு](#51-unified-incident)) நிவாரணப் பதிவு உள்ளடக்கும்.
 - **களங்கமடைந்த ஆட்சி, பதிவுகள் மற்றும் முடிவுகள்:** ACMD நடத்தை களங்கப்படுத்திய ஒவ்வொரு ஆட்சிச் செயல், அமைப்பு, பதிவு அல்லது முடிவும் திருத்தப்படுகிறதா, மீண்டும் செய்யப்படுகிறதா, நீக்கப்படுகிறதா அல்லது கண்காணிப்பில் வைக்கப்படுகிறதா என்பதையும் காரணத்தையும் இறுதி முடிவு கூற வேண்டும்.
-  - அரசியலமைப்பு மாற்றம் செல்லுபடியாகுமா என்பதை [இருபத்தொன்று அத்தியாயம்](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) மற்றும் [இருபத்திரண்டு அத்தியாயம்](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) தீர்மானிக்கின்றன.
+  - அரசியலமைப்பு மாற்றம் செல்லுபடியாகுமா என்பதை [இருபத்தொன்று அத்தியாயம்](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) மற்றும் [இருபத்திரண்டு அத்தியாயம்](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) தீர்மானிக்கின்றன.
   - இத்தகைய கட்டமைப்புத் திருத்தம் **அரசியலமைப்புக்கு எதிரான நம்பிக்கைப் பூட்டு** மீட்பின் நிபந்தனையும் ஆகும் ([பன்னிரண்டு அத்தியாயம் §4.5.5 அரசியலமைப்புக்கு எதிரான நம்பிக்கைப் பூட்டு](core_12.000_violation_consequences.md#455-anti-constitutional-trust-lock)).
 - **விளைவுகளை ஒருங்கிணைக்கும் கடமை:** சிறை, நிலை விளைவுகள், தடைகள், நிறுவனக் கலைப்பு, சட்டவிரோத அரசியலமைப்பு மாற்றத்தை நீக்குதல், கட்டமைப்புத் திருத்தங்கள் மற்றும் பாதிக்கப்பட்டோருக்குக் கிடைக்க வேண்டியவை ஆகிய பொருந்தும் எல்லா விளைவுகளையும் ஒரே ஆய்வுக்குரிய தொகுப்பில் வைக்கவும். ஒன்றாகச் சரிபார்க்க முடியாத தனித்த நிலைப் பதிவுகளில் அவற்றைச் சிதறவிட வேண்டாம்.
-- **எல்லை:** மன்றச் செயல்பாடுகள், நிறுவனக் கலைப்பு, நிவாரண அமைப்பு வடிவமைப்பு அல்லது செயலாக்க வார்ப்புருக்களை இப்பகுதி பதினான்காம் அத்தியாயத்திற்குக் கொண்டுவராது. அவை [பதினாறாம் அத்தியாயம்](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) மற்றும் இணைக்கப்பட்ட மன்ற, அமைப்பு, நிறுவனம், கூட்டமைப்பு உரைகளில் நான்காம் அத்தியாய உரிமைக் குறைந்தபட்சத்திற்கு உட்பட்டு நீடிக்கின்றன.
+- **எல்லை:** மன்றச் செயல்பாடுகள், நிறுவனக் கலைப்பு, நிவாரண அமைப்பு வடிவமைப்பு அல்லது செயலாக்க வார்ப்புருக்களை இப்பகுதி பதினான்காம் அத்தியாயத்திற்குக் கொண்டுவராது. அவை [பதினைந்தாம் அத்தியாயம்](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) மற்றும் இணைக்கப்பட்ட மன்ற, அமைப்பு, நிறுவனம், கூட்டமைப்பு உரைகளில் நான்காம் அத்தியாய உரிமைக் குறைந்தபட்சத்திற்கு உட்பட்டு நீடிக்கின்றன.

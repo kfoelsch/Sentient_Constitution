@@ -1,6 +1,6 @@
 <!-- locale: fr -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 9c56d8bc3e4f10287e5f15a5394d594da2e76fb18034fbbfd5bf180c01311238 -->
+<!-- canonical-section-sha256: 048e5c9bcd3d8bb005c0054be1458ed75aad1eea79f73b30842f30e19baaca8e -->
 <!-- source-title: Article VII-C: Health Crisis and Involuntary-Intervention Floor -->
 <!-- source-anchor: #article-vii-c-health-crisis-and-involuntary-intervention-floor -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -52,7 +52,7 @@ Cet article établit le plancher applicable à toute intervention sans le consen
   - la décision lui revient dès qu’il peut la prendre, et tout ce qui dépasse les soins immédiats de crise attend son consentement.
 - **Lorsque le sentient refuse :** passer outre le refus de soins d’un sentient capable d’exprimer sa décision est une mesure plus grave que d’agir pour celui qui ne peut décider.
   - Cela n’est permis que si nécessaire pour prévenir un préjudice grave et conforme à la **Nécessité** et à la **Proportionnalité**, en plus du plancher ci-dessus.
-  - Le contrôle indépendant prévu ci-dessus doit intervenir rapidement. Le réexamen indépendant doit commencer dans le délai de réexamen rapide de [17 §5](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review), soit 24 heures si la question n’est pas classée.
+  - Le contrôle indépendant prévu ci-dessus doit intervenir rapidement. Le réexamen indépendant doit commencer dans le délai de réexamen rapide de [17 §5](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review), soit 24 heures si la question n’est pas classée.
 - **Rechercher d’abord une cause médicale :** lorsque le comportement ou l’état d’un sentient pourrait provenir d’une crise médicale — par exemple s’il semble ivre, désorienté, agressif ou sans réaction — toute personne qui l’arrête, le détient, le maîtrise ou le place en garde doit :
   - rechercher les causes médicales courantes et traitables, telles qu’une hypoglycémie, un traumatisme crânien, un AVC, une crise convulsive ou une surdose, avant de traiter le comportement comme une faute ;
   - lui fournir rapidement des soins si une cause médicale est constatée ou ne peut être écartée ; et
@@ -69,8 +69,8 @@ Cet article établit le plancher applicable à toute intervention sans le consen
 
 - **Sentients en développement :** si le sentient est encore en développement, la **Norme de l’intérêt supérieur** et la **Capacité graduée** de **l’Article VIII-F** (*Sentients en développement, intérêt supérieur et capacité graduée*) régissent le raisonnement justifiant l’intervention.
   - Les personnes qui en prennent soin, les membres de la famille et les acteurs du système parent sont liés par **l’Article VIII-F** (*Sentients en développement, intérêt supérieur et capacité graduée*), **l’Article VIII-A** (*Relations familiales et de soins*) et **l’Article VIII-G** (*Non-séparation*) ; ils ne peuvent invoquer une crise pour passer outre aux préférences propres du sentient lorsqu’elles peuvent être établies.
-- **Examen et réparation :** les interventions longues ou continues doivent être réexaminées indépendamment à intervalles réguliers par une famille de forums désignée (**Chapitre Seize**).
+- **Examen et réparation :** les interventions longues ou continues doivent être réexaminées indépendamment à intervalles réguliers par une famille de forums désignée (**Chapitre Quinze**).
   - Toute personne ayant subi une intervention injustifiée ou insuffisamment étayée a droit à **Réparation et remédiation**, y compris pour les effets produits pendant l’intervention.
 - **Limites du présent article :** il établit un Plancher des droits pour les interventions involontaires.
-  - Les procédures cliniques et opérationnelles relèvent des textes d’application adoptés sous [Chapitre Vingt-quatre](core_24.000_incorporation.md).
+  - Les procédures cliniques et opérationnelles relèvent des textes d’application adoptés sous [Chapitre Vingt-Trois](core_22.000_incorporation.md).
   - Il n’autorise aucun traitement forcé au-delà de ses propres dispositions ; le droit d’accès aux soins relève de **l’Article III-B** (*Maintien corporel et accès aux soins de santé*).

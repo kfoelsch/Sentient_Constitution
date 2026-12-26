@@ -1,6 +1,6 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 4fe4382b8e3df823451b1d6b917d46eea8d2e08a246139d78a39281a2efe0625 -->
-<!-- canonical-section-sha256: aa44168f67ce69884668670b38d5c1fef782e2902c24190e149baee2b46b84c1 -->
+<!-- source-file-sha256: 08784ef9810201b8b70731acbd192dc6345b6ea44882e4f9e15ff0b42ffc99ff -->
+<!-- canonical-section-sha256: 0b399b11024a3f53005f93a458fd3481d625da55f480081f3a84cb8db7feed62 -->
 <!-- source-title: 3. Four Seats in an Institutional Certification -->
 <!-- source-anchor: #3-four-seats-in-an-institutional-certification -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,7 +25,7 @@
 - **[جایگاه آغازگر](definitions/governance_architecture.md#defa-s32-initiating-seat):** مرجع حاکم نهاد.
   - **نقش:** درخواست گواهی می‌کند یا طرف پیشنهاددهنده‌ای است که باید شواهد ارائه کند.
   - **دوری که با یک محرک گشوده می‌شود:** با دستور مجمع اصلی باز می‌شود و مرجع حاکم همچنان طرف پیشنهاددهنده می‌ماند.
-- **[جایگاه تأیید یا اجازه‌دهی](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat):** مجمع راهبر برای نتیجه و هر صاحب اختیار جزء برای یافته خود، طبق [زیربخش 9-D §3.2 نقش‌ها و توالی مجمع](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) و فصل شانزدهم تعیین می‌شوند.
+- **[جایگاه تأیید یا اجازه‌دهی](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat):** مجمع راهبر برای نتیجه و هر صاحب اختیار جزء برای یافته خود، طبق [زیربخش 9-D §3.2 نقش‌ها و توالی مجمع](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) و فصل پانزدهم تعیین می‌شوند.
   - **جانمایی جایگاه:** [نقشهٔ نقش‌های منشور](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) این جایگاه را تعیین نمی‌کند.
   - **کاری که نهاد نمی‌تواند انجام دهد:** انتخاب یا انتصاب مرجع راستی‌آزمای خود، تأمین مالی آن از مجرایی که کنترل می‌کند، یا برکناری آن.
   - **چه کسی می‌تواند آن را در اختیار داشته باشد:** هیچ‌کس که برای نهاد کار می‌کند، تحت تملک آن است یا به آن پاسخگوست نمی‌تواند این جایگاه را برای گواهی نهاد داشته باشد؛ هر دارندهٔ این جایگاه نیز نباید هیچ نفعی در نتیجه‌ای داشته باشد که گواهی تعیین می‌کند.

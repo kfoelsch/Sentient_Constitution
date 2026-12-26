@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 0cf9c5e71b579266f3a9a2b72cda61a3b3ebd2a2616fc0d14008472efb4680c4 -->
+<!-- canonical-section-sha256: 4964522c13795926bc98f76b369069feee807be5609e44e9b8ff33faa50b3602 -->
 <!-- source-title: 7. Due-Process Safeguards, Remedy, and Prevention -->
 <!-- source-anchor: #7-due-process-safeguards-remedy-and-prevention -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -23,7 +23,7 @@
   - [副中核14-A — §7.2](subcore_14.010_misconduct_pattern_applications.md#72-infrastructure-denial-destruction-or-dependency-cutoff-conduct) (*インフラ拒否、破壊または依存経路遮断行為*);
   - [副中核14-A — §8](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction) (*説明責任の妨害*).
 - 下流： [§7.1](#71-remedy-and-correction-anti-constitutional) (*救済と是正（反憲法的）*); [§7.2](#72-prevention--anti-constitutional-locks) (*予防 — 反憲法的ロック*); [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*自発的な公的説明責任の表明（反憲法的）*).
-- フォーラム規律：[第16章 §4](core_16.000_forum.md#4-default-venue-and-primary-stakes)（16.000 §4）と[第17章§4 上申と裁定事項](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling)（17.000 §4）は、公正性の既定主導、フォーラム群による適正手続の適用、移送、認証を扱う。**第7節**は**第4章**の**第XXIX条**（*検証済み違反後の司法*）と併読する。
+- フォーラム規律：[第15章 §4](core_15.000_forum.md#4-default-venue-and-primary-stakes)（15.000 §4）と[第16章§4 上申と裁定事項](core_15.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling)（16.000 §4）は、公正性の既定主導、フォーラム群による適正手続の適用、移送、認証を扱う。**第7節**は**第4章**の**第XXIX条**（*検証済み違反後の司法*）と併読する。
 - 併読：審査と公表の保障は[第XXIX-A条：正義の目的と範囲](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope)、公表の追跡基準は[副中核3-Aから3-C](subcore_03.010_definition_structure.md)。本節が具体化する一般的な救済 → ロック → 表明の規則は[第12章 §3](core_12.000_violation_consequences.md#3-violation-correction-and-prevention)（12.000 §3）（*違反、是正、予防*）。
 </details>
 

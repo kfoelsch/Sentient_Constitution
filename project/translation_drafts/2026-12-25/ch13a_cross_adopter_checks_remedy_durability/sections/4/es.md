@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: 3040c5f0ddd783ee134dfdb4412189759d9653276fd314579ca0ce9de5eb8b03 -->
-<!-- canonical-section-sha256: 109c90f77e2380ae16344a654068f69b3eac3eea682bb89ba3c6c489dbbef5fd -->
+<!-- canonical-section-sha256: 57bdb30dbe3d1d5fa1330cb41795e63e51c8bfabf3a2e6741ba1b238bddc8042 -->
 <!-- source-title: 4. Remedy-System Durability and Parity -->
 <!-- source-anchor: #4-remedy-system-durability-and-parity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -16,7 +16,7 @@
 
 </details>
 
-<strong><span style="color: #2563eb;">Implementación:</span></strong> [Sistemas de reparación y capacidad institucional de resarcimiento](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
+<strong><span style="color: #2563eb;">Implementación:</span></strong> [Sistemas de reparación y capacidad institucional de resarcimiento](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity).
 
 *En términos sencillos, los órganos de reparación necesitan personal, dinero e independencia reales, y las reparaciones deben financiarse al menos tan bien como los bloqueos y la ejecución.*
 
@@ -48,11 +48,11 @@ La protección infantil, la ejecución ambiental, la administración de prestaci
 
 Esos sistemas deben cumplir las normas siguientes y cada órgano tiene su propio papel:
 
-- **Plazos:** los hitos por nivel y las ventanas de las etapas del proceso de [Capítulo Diecisiete §5 Resolución oportuna, niveles de materialidad y disciplina contra la demora](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
-- **Capacidad y medición:** las normas publicadas de capacidad, medición e hitos conforme a [Ámbitos de los Foros Técnicos](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains). Los foros técnicos fijan y mantienen esas normas, sin constituir la jerarquía de mando de los sistemas o instituciones de reparación.
-- **Quién responde del desempeño:** la rendición de cuentas por personal, financiación, atrasos, sucesión y desempeño corresponde a la familia de foros de [intereses principales](core_16.000_forum.md#4-default-venue-and-primary-stakes):
-  - normalmente los foros [Institucional](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) ; o
-  - los foros de [Integridad](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) cuando predominen la captura, el fallo procesal o el colapso de la alineación del sistema.
+- **Plazos:** los hitos por nivel y las ventanas de las etapas del proceso de [Capítulo Dieciséis §5 Resolución oportuna, niveles de materialidad y disciplina contra la demora](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
+- **Capacidad y medición:** las normas publicadas de capacidad, medición e hitos conforme a [Ámbitos de los Foros Técnicos](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains). Los foros técnicos fijan y mantienen esas normas, sin constituir la jerarquía de mando de los sistemas o instituciones de reparación.
+- **Quién responde del desempeño:** la rendición de cuentas por personal, financiación, atrasos, sucesión y desempeño corresponde a la familia de foros de [intereses principales](core_15.000_forum.md#4-default-venue-and-primary-stakes):
+  - normalmente los foros [Institucional](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) ; o
+  - los foros de [Integridad](core_15.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) cuando predominen la captura, el fallo procesal o el colapso de la alineación del sistema.
 
 Lo siguiente infringe esta regla cuando anula previsiblemente la impugnación o la reparación:
 
@@ -64,7 +64,7 @@ Lo siguiente infringe esta regla cuando anula previsiblemente la impugnación o 
   - dependencia de una sola oficina frágil ; o
   - incumplimiento crónico de hitos.
 
-La falta de nombramientos en los tribunales de los foros de **Integridad**, **Constitucionales** o de **Medio Ambiente**, o en las salas de **Ámbitos de los Foros Técnicos** que conocen decisiones sobre la condición de sintiente, es un fallo de durabilidad conforme a esta sección, leída con [Capítulo Veinte §3.2.5 Requisito de independencia en el nombramiento de foros](core_20.000_governance.md#325-forum-appointment-independence-requirement).
+La falta de nombramientos en los tribunales de los foros de **Integridad**, **Constitucionales** o de **Medio Ambiente**, o en las salas de **Ámbitos de los Foros Técnicos** que conocen decisiones sobre la condición de sintiente, es un fallo de durabilidad conforme a esta sección, leída con [Capítulo Diecinueve §3.2.5 Requisito de independencia en el nombramiento de foros](core_18.000_governance.md#325-forum-appointment-independence-requirement).
 
 <a id="remedy-parity-funding-minimum"></a>
 **Mínimo de financiación de la paridad de reparación.** Para cada clase de sistemas que administra un adoptante:
@@ -74,7 +74,7 @@ La falta de nombramientos en los tribunales de los foros de **Integridad**, **Co
   - **Cifras públicas:** la proporción debe publicarse con las cifras de alerta de [Capítulo Doce §3.4 Paridad de reparación y requisitos previos de los bloqueos](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions).
 - **Desviaciones y señal de alerta:**
   - **Desviación de la paridad:** un adoptante que se aparte de la paridad debe:
-    - registrar las razones conforme a [Capítulo Veinte §5.1 Orientación de la custodia](core_20.000_governance.md#51-stewardship-direction) ; y
+    - registrar las razones conforme a [Capítulo Diecinueve §5.1 Orientación de la custodia](core_18.000_governance.md#51-stewardship-direction) ; y
     - mostrar en el registro de integración que el inicio de la reparación y la revisión de restauración siguen cumpliendo los plazos de sus niveles.
   - **La paridad y la señal de alerta siguen separadas:**
     - la paridad presupuestaria no excusa la activación de la alerta de [Capítulo Doce §3.4 Paridad de reparación y requisitos previos de los bloqueos](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) ; y

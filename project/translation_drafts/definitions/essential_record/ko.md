@@ -4,7 +4,7 @@
 
 #### Def.A2.4 필수 기록
 
-**추적:** 관할 조항은 [제16장 §5.7 포럼 사건 기록의 보존](../core_16.000_forum.md#57-keeping-forum-case-records)(16.000 §5.7) 및 [제24장 §3.2 보관 연쇄](../core_24.000_incorporation.md#32-custody-chain)이다. [하위핵심 17-D §4 보존 등급 및 물리적 백업](../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)과 함께 읽는다.
+**추적:** 관할 조항은 [제15장 §5.7 포럼 사건 기록의 보존](../core_15.000_forum.md#57-keeping-forum-case-records)(15.000 §5.7) 및 [제23장 §3.2 보관 연쇄](../core_22.000_incorporation.md#32-custody-chain)이다. [하위핵심 16-D §4 보존 등급 및 물리적 백업](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)과 함께 읽는다.
 
 함께 읽을 항목:
 - [헌법 도서관](forums_and_routing.md#defa22-constitutional-library),
@@ -15,9 +15,9 @@
 *쉽게 말해, 필수 기록은 채택 및 보관 기록을 포함해 헌정 질서를 재구성하는 데 반드시 필요한 정보를 보존한다. 물리적 백업은 둘 이상의 지역에 보관되어 단일 재난, 압수 또는 장악으로 모두 지워지지 않는다.*
 
 - **무엇인가**
-  - **범위:** [하위핵심 17-D §4 보존 등급 및 물리적 백업](../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)에 열거된 바와 같이, 손실을 헌정 질서가 복구할 수 없는 비정례 [포럼 사건 기록](forums_and_routing.md#defa25-forum-case-record) 항목 또는 [헌법 도서관](forums_and_routing.md#defa22-constitutional-library)이나 [헌법 기록보관소](forums_and_routing.md#defa21-constitutional-archive)의 등록부 또는 색인.
+  - **범위:** [하위핵심 16-D §4 보존 등급 및 물리적 백업](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)에 열거된 바와 같이, 손실을 헌정 질서가 복구할 수 없는 비정례 [포럼 사건 기록](forums_and_routing.md#defa25-forum-case-record) 항목 또는 [헌법 도서관](forums_and_routing.md#defa22-constitutional-library)이나 [헌법 기록보관소](forums_and_routing.md#defa21-constitutional-archive)의 등록부 또는 색인.
     - 모든 [헌법 충돌 기록](interpretation_and_compliance.md#defi-i3-constitutional-collision-record)도 필수 기록이다.
-    - 채택 연쇄의 채택 기록과 [제24장 §3.2 보관 연쇄](../core_24.000_incorporation.md#32-custody-chain)가 요구하는 보관 기록도 필수 기록이다.
+    - 채택 연쇄의 채택 기록과 [제23장 §3.2 보관 연쇄](../core_22.000_incorporation.md#32-custody-chain)가 요구하는 보관 기록도 필수 기록이다.
     - 어느 한 축에서든 슬롯 5 이상인 [상시 기록](standing.md#defa312-standing-record)도 필수 기록이다([하위핵심 10-B §8.5 물리적 백업 및 인증 사본](../subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)). 물리적 백업은 서로 다른 지역의 최소 세 곳에 따로 보관하여 단일 재난, 압수, 법적 명령 또는 장악이 모든 사본에 미치지 못하게 한다.
     - 각 [주요 영향자](governance_architecture.md#defa-s47-major-influencer)의 기록도 필수 기록이다([하위핵심 7-I §7.2 주요 영향자 기록](../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record)).
     - [제XXVI-D조](../core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers)(*예외적 권한에 관한 행위 기록*)에 따른 예외적 권한의 모든 행위 기록도 필수 기록이다.

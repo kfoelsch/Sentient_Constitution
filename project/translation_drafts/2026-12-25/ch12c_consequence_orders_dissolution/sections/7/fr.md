@@ -1,6 +1,6 @@
 <!-- locale: fr -->
 <!-- source-file-sha256: 8c3e154823312c855631f419edc4bf06090edd7417539e73ec1bb8fce77bf688 -->
-<!-- canonical-section-sha256: ef11cb9cba819fdfcc30100d7763302cfc905c14e39cf50593f9e945a3462c04 -->
+<!-- canonical-section-sha256: ba87a983a0109a809cda6a0527fdf82db0d644e58db94977f1b1c9877a03ab83 -->
 <!-- source-title: 7. Contraction Order -->
 <!-- source-anchor: #7-contraction-order -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -36,4 +36,4 @@
 **Durée, réexamen et réexpansion :**
 
 - L’ordre a une **durée par défaut** de 24 mois et est réexaminé au moins tous les 6 mois. Il finit tôt sur résolution vérifiée de la cause, non à la seule contraction achevée. Son renouvellement exige un nouveau constat et dure au plus une durée d’ordre, avec même réexamen.
-- La Partie opératrice peut reprendre l’activité à tout moment. Ce n’est pas une licence. La réexpansion exige un constat du forum, sur vérification indépendante, que la cause est résolue, et les devoirs de classe L s’appliquent dès ce jour. Le forum décide dans la limite externe du niveau de l’affaire. S’il la dépasse, la protection provisoire continue et la Partie peut saisir le forum de secours selon [Chapitre Dix-sept §4 Orientation de secours selon la règle contre l’auto-jugement](core_17.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule). Réétendre sans constat défie l’ordre selon [§12 Réexamen, équité et exécution](#12-review-fairness-and-enforcement).
+- La Partie opératrice peut reprendre l’activité à tout moment. Ce n’est pas une licence. La réexpansion exige un constat du forum, sur vérification indépendante, que la cause est résolue, et les devoirs de classe L s’appliquent dès ce jour. Le forum décide dans la limite externe du niveau de l’affaire. S’il la dépasse, la protection provisoire continue et la Partie peut saisir le forum de secours selon [Chapitre Seize §4 Orientation de secours selon la règle contre l’auto-jugement](core_15.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule). Réétendre sans constat défie l’ordre selon [§12 Réexamen, équité et exécution](#12-review-fairness-and-enforcement).

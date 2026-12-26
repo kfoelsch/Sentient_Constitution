@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 4495b1aad167401e8aa81c3fd5361517b6096f209cf23de700746cf5dd449f38 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 0c882868c4979062002b81bff228386e2b6df2021985c967acf12eb9b4b77293 -->
 <!-- source-title: 5.2.4 Exclusions -->
 <!-- source-anchor: #524-exclusions -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -29,4 +29,4 @@ Para quedar incluido en [§5.2 Órdenes ilícitas o inconstitucionales](#52-unla
 - tuvo uno de los efectos materiales enumerados en [§5.2 Órdenes ilícitas o inconstitucionales](#52-unlawful-or-unconstitutional-command-conduct); y
 - el Registro de Situación sustenta la responsabilidad de un sintiente, función o componente del sistema específico.
 
-Los poderes de emergencia reales son distintos. Se limitan a lo verdaderamente necesario y permanecen bajo el **Capítulo Dos** y el **Capítulo Diecisiete §6** (*Medidas de emergencia y carga de continuación*). Nadie puede usarlos como pretexto para una orden inconstitucional.
+Los poderes de emergencia reales son distintos. Se limitan a lo verdaderamente necesario y permanecen bajo el **Capítulo Dos** y el **Capítulo Dieciséis §6** (*Medidas de emergencia y carga de continuación*). Nadie puede usarlos como pretexto para una orden inconstitucional.

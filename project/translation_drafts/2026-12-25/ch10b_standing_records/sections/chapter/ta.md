@@ -1,6 +1,6 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 0c1ff0d394dd110732e2a5a0dcfcf96a11ad45acefc6bf2c9f4c0e79efa0763f -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: d955fcdd77d8cf935bafc6978548020f43d6593f6b0b79b2304363bdae3810cc -->
 <!-- source-title: SUBCORE 10-B: STANDING RECORDS — QUESTION 1, WHAT HAPPENED -->
 <!-- source-anchor: #subcore-10-b-standing-records--question-1-what-happened -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -48,7 +48,7 @@
     - **செயல்முறையும் மன்றங்களும்:**
       - [துணைப்பிரிவு 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) (*கேள்வி 2, LEQU அடிப்படை, அளவீட்டுப் பரிமாணங்கள், பாதை விளக்கிகள், இட இலக்கணம், அரசியலமைப்பு உள்ளீடுகள், LEQU அளவுகோல், நிலையான பங்களிப்பு அளவுகள், எடுத்துக்காட்டுகள், கேள்வி 3 க்கு ஒப்படைப்பு*);
       - [பதினான்காம் அத்தியாயம்](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*தீர்மானம் மட்டும், கேள்வி 2 அளவீட்டை மீண்டும் திறக்காது*);
-      - [பதினாறாம் அத்தியாயம்](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*மன்ற மேற்பார்வையும் அனுப்புதலும்*);
+      - [பதினைந்தாம் அத்தியாயம்](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*மன்ற மேற்பார்வையும் அனுப்புதலும்*);
     - **நீதி உறுப்புரைகள்:**
       - [உறுப்புரை XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*நீதிக் கட்டுப்பாடுகள்*);
       - [உறுப்புரை XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*காலத்தே தீர்வு*).

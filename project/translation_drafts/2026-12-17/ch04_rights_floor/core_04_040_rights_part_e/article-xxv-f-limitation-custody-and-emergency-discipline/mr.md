@@ -11,7 +11,7 @@
 <summary><strong>संदर्भ</strong></summary>
 
 - Upstream: Principles: [§7.1](core_02.000_values_principles.md#71-limitation-discipline) and [§12.1.3 प्रमाणबद्धता](core_02.020_interaction_interpretation.md#1213-proportionality).
-- Read with: [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIX-B** (*Restriction Floors*), and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIX-B** (*Restriction Floors*), and **Chapter Sixteen §5.1** (*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -36,6 +36,6 @@
 
 - **दर्जा ही सीमा नाही:** XXVIII मधील दर्जा, कौशल्य अडथळे, मंजुरी व कुलपे सशर्त मार्गांची पात्रता नियंत्रित करतात. पडताळलेल्या धोक्यात अध्याय बारा §4.1 नुसार ठरावीक ठिकाणे, जाळे किंवा जीवांपासून विभाजन शक्य आहे. नोंद, परिणाम, दर्जा किंवा विभाजन कुलूप स्वतःहून हालचाल, स्थलांतर, आश्रय, वहनक्षमता, निर्गमन किंवा राज्यहीन न होण्याचा हक्क मर्यादित करत नाही. विभाजन सर्वसाधारण हद्दपारी, आश्रय नकार, राज्यहीनता, बंदिवास किंवा प्रणालीगत अडकवणूक ठरू नये किंवा वैयक्तिक न्यायाची जागा घेऊ नये. कुलूप एकटे कारावास किंवा स्वातंत्र्य मर्यादा मंजूर करत नाही. अध्याय बारा §3.2 व या अनुच्छेदाच्या स्वतंत्र अटी पाळल्यास दोन्ही प्रक्रिया समांतर चालू शकतात. [विभाजनाच्या मर्यादा](core_12.000_violation_consequences.md#415-separation-limits) · [सामान्य दर्जा कुलपे](core_12.000_violation_consequences.md#32-prevention--general-standing-locks)
 
-- **आपत्काल:** अध्याय सतरा §5.1 नुसार कालमर्यादा, वैयक्तिक आधार, प्रमाणबद्ध समीक्षा आणि पुनर्स्थापना आवश्यक आहेत. सीमा सुरक्षा किंवा क्षमतेचे सर्वसाधारण दावे दीर्घ मर्यादांना समर्थन देत नाहीत. आवश्यकता व प्रमाणबद्धता स्वतंत्रपणे सिद्ध करून नोंदवावी.
+- **आपत्काल:** अध्याय सोळा §5.1 नुसार कालमर्यादा, वैयक्तिक आधार, प्रमाणबद्ध समीक्षा आणि पुनर्स्थापना आवश्यक आहेत. सीमा सुरक्षा किंवा क्षमतेचे सर्वसाधारण दावे दीर्घ मर्यादांना समर्थन देत नाहीत. आवश्यकता व प्रमाणबद्धता स्वतंत्रपणे सिद्ध करून नोंदवावी.
 
 - **अप्रत्यक्ष नकार निषिद्ध:** प्रशासकीय व वाटप यंत्रणांचे मूल्यमापन प्रत्यक्ष परिणामाने करावे. दावेदारांना थकवणारा विलंब, संवेदनक्षम जीवांच्या गैरवगळण्याच्या तत्त्वाविरुद्ध प्रमाणपत्राधारित बहिष्कार आणि असमतुल्य सेवांकडे पाठवणे मान्य नाही. [संवेदनक्षम जीवांचे गैरवगळणे](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)

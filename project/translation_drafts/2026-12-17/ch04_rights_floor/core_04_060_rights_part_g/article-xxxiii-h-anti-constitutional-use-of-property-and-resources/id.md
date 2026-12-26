@@ -1,6 +1,6 @@
 <!-- locale: id -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 88713d4afdb038ccb3fa8f80d7d2a4cd246fbf05f1910e77ae9efc4e36eead35 -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
+<!-- canonical-section-sha256: f588dc529b91fe29fe987939831f64b774939627cf97fd75277c5eb409f2b650 -->
 <!-- source-title: Article XXXIII-H: Anti-Constitutional Use of Property and Resources -->
 <!-- source-anchor: #article-xxxiii-h-anti-constitutional-use-of-property-and-resources -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -29,7 +29,7 @@
 
 *Kepemilikan properti, dana, atau sistem tidak melindunginya ketika benar-benar digunakan untuk menjalankan, membiayai, atau mempertahankan tindakan antikonstitusional. Perlindungan itu dihapus permanen dengan temuan terverifikasi, langkah paling tidak membatasi, dan perlindungan penuh bagi pihak tak bersalah serta perbedaan pendapat damai.*
 
-Perlindungan penguasaan melindungi pemegang, bukan penyalahgunaan. Perlindungan itu tidak mencakup properti, dana, sistem, atau sumber daya lain yang digunakan untuk melakukan, membiayai, melengkapi, menyembunyikan, atau mempertahankan tindakan anti-konstitusional. Ini berbeda dari ketidakpatuhan: asetnya tidak harus cacat; yang dinilai adalah tujuan penggunaannya. Kualifikasi ini mencabut suatu perlindungan, bukan menciptakan kewenangan penyitaan baru; setiap tindakan tetap harus memiliki dasar kewenangan menurut Bab 14, Bab 16, dan Pasal XXIX-B (*Batas Pembatasan*). · [Pasal XXXIII-G](#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) · [14 Pelanggaran Antikonstitusional](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
+Perlindungan penguasaan melindungi pemegang, bukan penyalahgunaan. Perlindungan itu tidak mencakup properti, dana, sistem, atau sumber daya lain yang digunakan untuk melakukan, membiayai, melengkapi, menyembunyikan, atau mempertahankan tindakan anti-konstitusional. Ini berbeda dari ketidakpatuhan: asetnya tidak harus cacat; yang dinilai adalah tujuan penggunaannya. Kualifikasi ini mencabut suatu perlindungan, bukan menciptakan kewenangan penyitaan baru; setiap tindakan tetap harus memiliki dasar kewenangan menurut Bab 14, Bab 15, dan Pasal XXIX-B (*Batas Pembatasan*). · [Pasal XXXIII-G](#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) · [14 Pelanggaran Antikonstitusional](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
 
 Penggunaan harus terkait dengan tindakan yang tercakup dalam penetapan final Bab 14 atau temuan final s = 7, 8, atau 9 pada Sumbu Pelanggaran Bab 10. Sebelum catatan final ada, hanya perlindungan sementara yang sah tersedia—preservasi, escrow, penahanan sementara, pemulihan akses, atau perlindungan sebanding menurut Bab 14 §7.1. Perlindungan itu harus tercatat, berbatas waktu, dapat ditinjau, dan hanya digunakan jika menunggu akan menggagalkan pemulihan atau membiarkan kerugian berlanjut. · [14 Pelanggaran Antikonstitusional](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) · [10-B Kepatuhan, Pelanggaran dan Kedudukan](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) · [14 §7.1 Pemulihan dan Koreksi](core_14.000_misconduct_designation.md#71-remedy-and-correction-anti-constitutional)
 

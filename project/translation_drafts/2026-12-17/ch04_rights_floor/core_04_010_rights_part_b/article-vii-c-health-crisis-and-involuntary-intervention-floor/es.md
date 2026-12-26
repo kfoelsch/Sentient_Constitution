@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 9c56d8bc3e4f10287e5f15a5394d594da2e76fb18034fbbfd5bf180c01311238 -->
+<!-- canonical-section-sha256: 048e5c9bcd3d8bb005c0054be1458ed75aad1eea79f73b30842f30e19baaca8e -->
 <!-- source-title: Article VII-C: Health Crisis and Involuntary-Intervention Floor -->
 <!-- source-anchor: #article-vii-c-health-crisis-and-involuntary-intervention-floor -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -52,7 +52,7 @@ Este Artículo establece el piso para toda acción realizada sin el consentimien
   - las decisiones deben volver al senciente tan pronto como pueda tomarlas; cualquier medida que exceda la atención inmediata de la crisis debe esperar su consentimiento.
 - **Cuando el senciente se niega:** anular la negativa a recibir atención de un senciente capaz de expresar su decisión es una medida más grave que actuar por quien no puede decidir.
   - Solo se permite cuando sea necesario para prevenir un daño grave y cumpla con **Necesidad** y **Proporcionalidad**, además del piso anterior.
-  - La revisión independiente mencionada debe realizarse sin demora. La revisión independiente debe comenzar dentro del plazo de revisión pronta de [17 §5](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review), que es de 24 horas si no se ha clasificado el asunto.
+  - La revisión independiente mencionada debe realizarse sin demora. La revisión independiente debe comenzar dentro del plazo de revisión pronta de [17 §5](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review), que es de 24 horas si no se ha clasificado el asunto.
 - **Comprobar primero si existe una causa médica:** cuando la conducta o el estado de un senciente puedan deberse a una crisis de salud —por ejemplo, parece ebrio, confundido, agresivo o no responde—, quien lo detenga, retenga, sujete o ponga bajo custodia debe:
   - comprobar causas médicas comunes y tratables, como hipoglucemia, traumatismo craneal, accidente cerebrovascular, convulsión o sobredosis, antes de tratar la conducta como una infracción;
   - conseguir atención oportuna si se encuentra una causa médica o no puede descartarse; y
@@ -69,8 +69,8 @@ Este Artículo establece el piso para toda acción realizada sin el consentimien
 
 - **Sencientes en desarrollo:** si el senciente aún está desarrollándose, el **Estándar del interés superior** y la **Capacidad gradual** del **Artículo VIII-F** (*Sencientes en desarrollo, interés superior y capacidad gradual*) rigen el razonamiento que sustenta la intervención.
   - Quienes cuidan de ellos, los familiares y los actores del sistema parental están sujetos al **Artículo VIII-F** (*Sencientes en desarrollo, interés superior y capacidad gradual*), al **Artículo VIII-A** (*Relaciones familiares y de cuidado*) y al **Artículo VIII-G** (*No separación*); no pueden usar una crisis para anular las preferencias propias del senciente cuando estas puedan determinarse.
-- **Revisión y reparación:** las intervenciones prolongadas o continuas deben ser revisadas de forma independiente a intervalos regulares por una familia de foros designada (**Capítulo Dieciséis**).
+- **Revisión y reparación:** las intervenciones prolongadas o continuas deben ser revisadas de forma independiente a intervalos regulares por una familia de foros designada (**Capítulo Quince**).
   - Toda persona sometida a una intervención indebida o sin fundamento suficiente tiene derecho a **Resarcimiento y reparación**, incluso por los efectos durante la propia intervención.
 - **Límites de este Artículo:** este Artículo establece un Piso de Derechos para las intervenciones involuntarias.
-  - Los procedimientos clínicos y operativos quedan a cargo de los textos de implementación adoptados conforme al [Capítulo Veinticuatro](core_24.000_incorporation.md).
+  - Los procedimientos clínicos y operativos quedan a cargo de los textos de implementación adoptados conforme al [Capítulo Veintitrés](core_22.000_incorporation.md).
   - Este Artículo no permite tratamientos forzados más allá de sus propios términos; el derecho de acceso a la atención se encuentra en el **Artículo III-B** (*Mantenimiento corporal y acceso a la atención médica*).

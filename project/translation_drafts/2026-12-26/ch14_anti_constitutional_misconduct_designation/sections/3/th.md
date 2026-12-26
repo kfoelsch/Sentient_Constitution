@@ -1,6 +1,6 @@
 <!-- locale: th -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: 1683bc0efd0c50b5c8beb48203d92707d2967e4bc1473a43757530c6dee48c63 -->
+<!-- canonical-section-sha256: c13dfd66d4e71e8d3bcee586a04887863dead8a99e8930dd40479667e8d5415d -->
 <!-- source-title: 3. How Designation Decisions Work — Continuity and Tetrad-Capture Frame -->
 <!-- source-anchor: #3-how-designation-decisions-work--continuity-and-tetrad-capture-frame -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*การแสดงความรับผิดชอบต่อสาธารณะโดยสมัครใจ (ขัดรัฐธรรมนูญ)*)
 - การใช้รูปแบบ: [Subcore 14-A — §3](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity) (*ส่งรูปแบบที่ระบุชื่อเข้าเกณฑ์การกำหนดความประพฤติมิชอบที่ขัดรัฐธรรมนูญเดียวกัน*)
 - ขอบเขตเส้นทางเปลี่ยนแปลง: [§3.2](#32-exclusive-authority-to-issue-a-final-acmd) (*อำนาจแต่ผู้เดียวในการออก ACMD ขั้นสุดท้าย*)
-- อ่านร่วมกับ: [บทที่ยี่สิบเอ็ดถึงยี่สิบสาม](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) เมื่อ**การหลอกลวงเพื่อถอยหลัง**และการกระทำในเส้นทางเปลี่ยนแปลงอาจเกี่ยวกับ**เกณฑ์ 1–4** (*เจตนาหลอกลวงโดยจงใจ* *รู้ว่าปลอมหรือปกปิด* *ผลถดถอยที่มีสาระสำคัญ* และ *การกระทำสำคัญเชิงเหตุผล*)
+- อ่านร่วมกับ: [บทที่ยี่สิบถึงยี่สิบสาม](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) เมื่อ**การหลอกลวงเพื่อถอยหลัง**และการกระทำในเส้นทางเปลี่ยนแปลงอาจเกี่ยวกับ**เกณฑ์ 1–4** (*เจตนาหลอกลวงโดยจงใจ* *รู้ว่าปลอมหรือปกปิด* *ผลถดถอยที่มีสาระสำคัญ* และ *การกระทำสำคัญเชิงเหตุผล*)
 - องค์ประกอบทั้งสี่ ได้แก่ **การมีส่วนร่วม** **การกำกับดูแล** **ความรับผิดชอบ** **ความทันเวลา** (การครอบงำองค์ประกอบทั้งสี่ในวงกว้าง) เป้าหมายหลักคือ **ความต่อเนื่อง** (หลัก) และ **ความเจริญงอกงาม** ใช้การปรับสัดส่วนตาม [ส่วนได้เสียที่มีสาระสำคัญ](core_00.000_preamble.md#material-stake) กับการคุ้มครองและความร้ายแรง
 </details>
 

@@ -14,7 +14,7 @@
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation)
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)
 - [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
-- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Nineteen §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - [Subcore 10-B](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) · [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) · XXVIII-F
 
 </details>
@@ -43,7 +43,7 @@
 
 일반 참여, 신뢰 역할, 감독, 거버넌스 투표 또는 이해관계자 참여의 자격은 공개 규칙과 현재 확인 가능한 증거에 근거해야 한다. 평판, 규모, 과거 명성만으로 정할 수 없다. [§](definitions/community_and_fairness.md#defp-i10-ordinary-participation)
 
-- 거버넌스 투표를 포함한 일반 참여는 공개 규칙을 충족하고 활성 잠금이 없는 누구에게나 열려 있다. 규칙은 제10장을 따르고 지속적으로 감사 가능하며 현재 증거가 바뀌면 갱신되어야 한다. [§6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- 거버넌스 투표를 포함한 일반 참여는 공개 규칙을 충족하고 활성 잠금이 없는 누구에게나 열려 있다. 규칙은 제10장을 따르고 지속적으로 감사 가능하며 현재 증거가 바뀌면 갱신되어야 한다. [§6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - 검증된 기여는 10-B §4에 따라 기여 축에서 긍정적 기여 성격으로 별도 기록한다. 이는 역량 승인이나 신뢰 역할을 지원할 수 있지만 미해결 피해를 지우거나 상쇄, 평균화, 대체하지 않는다. 재평가에서의 제한된 역할은 XXVIII-F에 있다. [10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) [§](definitions/standing.md#defa34-contribution-nature) [§4.4](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) [XXVIII-F](#article-xxviii-f-violations-and-standing-locks)
 
 일부 신뢰 또는 위험 역할에는 제11장 §3.2에 따라 입증된 기술이 필요하다. [§3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)

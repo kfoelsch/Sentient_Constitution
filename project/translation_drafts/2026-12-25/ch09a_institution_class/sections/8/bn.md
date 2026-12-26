@@ -1,5 +1,5 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 0001dd51af3c357b0519d7ab8810c05abf9dd7ea2016bd9f60feb22237e1f736 -->
+<!-- source-file-sha256: f3344c49915409bdf5b707fb699b18cd45f1fc4891649dc50d2cf7f55a3c4f89 -->
 <!-- canonical-section-sha256: 688d579588c1725ad0b7072401e9f92fe0544f2e42d6a8cca99067b8240c6611 -->
 <!-- source-title: 8. Small Businesses: Routine Decisions and Policy-Once Rule -->
 <!-- source-anchor: #8-small-businesses-routine-decisions-and-policy-once-rule -->

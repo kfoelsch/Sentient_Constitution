@@ -1,6 +1,6 @@
 <!-- locale: bn -->
 <!-- source-file-sha256: 4a3e6f7c8aaa6fca7f25228f78a1c47eae1da4619e7437e114749a367da0d0ef -->
-<!-- canonical-section-sha256: 5f7a48f2a109234ee9bea0a703bc49fe210b71c649916d08a3b6559bc5726883 -->
+<!-- canonical-section-sha256: 8e3c7a199633cc3cc929ade56d40a7c2f005f576bdcc35f3eca6014ebd00cbf6 -->
 <!-- source-title: 5. Enforcement Realism and Remedy Systems -->
 <!-- source-anchor: #5-enforcement-realism-and-remedy-systems -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -8,7 +8,7 @@
 <a id="5-enforcement-realism-and-remedy-systems"></a>
 ### 5. প্রয়োগের বাস্তবতা ও প্রতিকার ব্যবস্থা
 
-<strong><span style="color: #2563eb;">বাস্তবায়ন:</span></strong> [প্রতিকার ব্যবস্থা ও প্রাতিষ্ঠানিক প্রতিকারের সক্ষমতা](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity)।
+<strong><span style="color: #2563eb;">বাস্তবায়ন:</span></strong> [প্রতিকার ব্যবস্থা ও প্রাতিষ্ঠানিক প্রতিকারের সক্ষমতা](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity)।
 
 *সহজ ভাষায়, বাস্তব প্রতিষ্ঠান অবস্থানের পরিণতি ও প্রতিকার দিতে পারলেই তা কার্যকর। এই বিভাগ ওই ব্যবস্থায় [দ্বিতীয় অধ্যায় §6.1 সংশোধন ও প্রতিকার](core_02.000_values_principles.md#61-correction-and-remedy) নীতি প্রয়োগ করে। দৈনন্দিন কর্মী, অর্থায়ন, মামলার জট ও উত্তরাধিকারের বিধি প্রতিষ্ঠান স্তরে থাকে।*
 
@@ -22,7 +22,7 @@
   - পরবর্তী বাস্তবায়ন নজরদারি;
   - সুরক্ষা প্রয়োগ; এবং
   - বিধিনিষেধ পর্যালোচনা।
-- **সঙ্গে পড়তে হবে:** **অনুচ্ছেদ XVII-B** (*প্রতিকারের অধিকার*) এবং ফোরাম তত্ত্বাবধানের জন্য [ষোড়শ অধ্যায়](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)।
+- **সঙ্গে পড়তে হবে:** **অনুচ্ছেদ XVII-B** (*প্রতিকারের অধিকার*) এবং ফোরাম তত্ত্বাবধানের জন্য [পঞ্চদশ অধ্যায়](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)।
 
 পরিণতি কাগজে থাকলে অবস্থান সমন্বয় ব্যর্থ হয়। গ্রহণকারীদের সময়মতো বাস্তব সক্ষমতা রাখতে হবে
 

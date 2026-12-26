@@ -1,6 +1,6 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 953f4602ad8071d7ee14d3e55a79bc73ff7d2f61624296cb624cdc062eb9bd8b -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: 4c1789471079723f4af9d58dc67ad2ccc898d0664b7772ffc750cc87ccb126c1 -->
 <!-- source-title: 7.4 No Self-Custody -->
 <!-- source-anchor: #74-no-self-custody -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -17,7 +17,7 @@
 
 Bu dışlamanın ötesinde:
 
-- **Özne içindeki koruyucular:** Öznenin parçası olup Kritik Sistem Koruyuculuğu veya önemli operasyon yetkisi kullanan kişi [Bölüm İki §16.5 Direnme Görevi](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) ve [CS-20.305 §10 İncelenebilir Atfedilebilir Eylem](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) görevlerini korur: kontrol ettiğini durdurur, kaydeder, kanıtı korur, bildirir ve yükseltir. Bunlar olguları doğrulamaz veya Kaydı girmez.
+- **Özne içindeki koruyucular:** Öznenin parçası olup Kritik Sistem Koruyuculuğu veya önemli operasyon yetkisi kullanan kişi [Bölüm İki §16.5 Direnme Görevi](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) ve [CS-19.305 §10 İncelenebilir Atfedilebilir Eylem](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) görevlerini korur: kontrol ettiğini durdurur, kaydeder, kanıtı korur, bildirir ve yükseltir. Bunlar olguları doğrulamaz veya Kaydı girmez.
   - **Bağımsız doğrulama:** Olağan yetkili özneyse veya bu hattaysa Kayıt **bölüm 4.7** uyarınca foruma, [Alt öz 6-A §9 Kendi Kendini Soruşturma Yok](subcore_06.010_constitutional_lanes.md#9-no-self-investigation) uyarınca bağımsız soruşturma hizmetine ya da yayımlanmış yetkili önceden belirlenmiş yedeğe gider; Şartın veya yedek atamanın ilk belirttiği seçilir.
 - **Varsayılanlar:** Kimse belirtilmezse Yedek Kayıt Yetkilisi ([§9.3 Yedek Kayıt Yetkilisi](#93-backup-record-authority)) açar ve Yedek Kayıt Muhafızı ([§9.4 Yedek Kayıt Muhafızı](#94-backup-record-custodian)) tutar.
 - **Adlandırılmış yol yok:** Eksikliği koruyucu günlüğe yazmalıdır, Kaydı kendisi girmek için gerekçe değildir.

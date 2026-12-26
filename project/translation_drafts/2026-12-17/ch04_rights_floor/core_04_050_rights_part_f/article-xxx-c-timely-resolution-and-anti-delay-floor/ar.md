@@ -10,7 +10,7 @@
 
 - المنبع: مجموعة قياس التوقيت (*الحسم في الوقت المناسب وانضباط مكافحة التأخير بوصفهما مقياسًا دستوريًا*)؛ [الفصل الأول §8.2 كيف تتكامل السلسلة الكاملة](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2) (*المكانة والتكامل وتنسيق المنتدى*).
 - المبادئ: الفصل الثاني [§9.2 الكفاءة الدستورية](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency)، [الفصل الثاني §12.3 تقليل العبء الممكن تجنبه](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3)، و[الفصل الثاني §12.1.5 إجراءات تعارض الحقوق](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
-- المصب: [الفصل السابع عشر §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5)(*درجات الأهمية ومحطات المسار وانضباط مكافحة التأخير*)؛ [الفصل السابع عشر §5.1 التدابير الطارئة وعبء الاستمرار](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)(*الحدود الخارجية ذاتها لنوافذ إعادة الوضع والطعن الافتراضية بعد الاحتواء الطارئ*).
+- المصب: [الفصل السادس عشر §5](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5)(*درجات الأهمية ومحطات المسار وانضباط مكافحة التأخير*)؛ [الفصل السادس عشر §5.1 التدابير الطارئة وعبء الاستمرار](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (16.000 §5.1)(*الحدود الخارجية ذاتها لنوافذ إعادة الوضع والطعن الافتراضية بعد الاحتواء الطارئ*).
 - مدخل المشرف (غير تشغيلي): بطاقة الخطوة التالية: [التأخير](implementation/STEWARD_ENTRY_DOORS.md#delay).
 </details>
 
@@ -26,7 +26,7 @@
 
 </details>
 
-<strong><span style="color: #2563eb;">التنفيذ:</span></strong> [سجل المقاييس وتصنيف التقارير](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-5-metric-registry-and-reporting-taxonomy).
+<strong><span style="color: #2563eb;">التنفيذ:</span></strong> [سجل المقاييس وتصنيف التقارير](corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-5-metric-registry-and-reporting-taxonomy).
 
 *بعبارات بسيطة: حل المشكلات الدستورية نظام للتنسيق والاستعادة — سريع وفعّال وعادل — وليس مستودعًا تبقى فيه الأضرار سنوات. يجب أن تتحرك المنازعات الجوهرية وفق مهل محددة عبر الاستقبال والتحقق وقياس المكانة والتكامل والانتصاف. والسرعة ليست مبررًا لتجاوز تدقيق الوقائع أو معاقبة الطرف الخطأ أو تقديم إصلاح لا يلائم الضرر أو قطع الطعن والاستئناف.*
 
@@ -41,7 +41,7 @@
     - معاقبة الطرف الخطأ؛
     - تقديم حل لا يناسب الضرر؛ أو
     - منع الطعن والاستئناف.
-- **الإشراف على المنتدى والمسار:** تخضع الأمور التالية، في المنازعات المحالة عبر **الفصول الرابع عشر إلى الحادي والعشرين**، لـ[الفصل السابع عشر §5 الحسم في الوقت المناسب ودرجات الأهمية وانضباط مكافحة التأخير](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)، مع مراعاة الحد الأدنى للوقت والكفاءة والإنصاف في هذه المادة:
+- **الإشراف على المنتدى والمسار:** تخضع الأمور التالية، في المنازعات المحالة عبر **الفصول الرابع عشر إلى الحادي والعشرين**، لـ[الفصل السادس عشر §5 الحسم في الوقت المناسب ودرجات الأهمية وانضباط مكافحة التأخير](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)، مع مراعاة الحد الأدنى للوقت والكفاءة والإنصاف في هذه المادة:
   - تصنيف درجات الأهمية؛
   - محطات مراحل المسار؛
   - الحدود الزمنية الخارجية للحسم المتكامل؛
@@ -49,7 +49,7 @@
   - انضباط مكافحة التأخير.
 
   أمثلة تطبيقية حسب المجال: [الفصول الرابع عشر–الحادي والعشرون](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes).
-- **استعادة الإخطار والطعن بعد الطوارئ:** عندما توقف حالة طارئة الإخطار المعتاد أو حق الطعن، يجب استعادة كليهما ضمن المهل ذات الدرجة نفسها المحددة بموجب [**الفصل السابع عشر §5.1 التدابير الطارئة وعبء الاستمرار**](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden). ويتطلب استمرار القيد بعد تلك المهل إثبات الضرورة كتابيًا وفق ما يقتضيه ذلك القسم. ولا تنشئ هذه المادة مهلة طوارئ أبطأ.
+- **استعادة الإخطار والطعن بعد الطوارئ:** عندما توقف حالة طارئة الإخطار المعتاد أو حق الطعن، يجب استعادة كليهما ضمن المهل ذات الدرجة نفسها المحددة بموجب [**الفصل السادس عشر §5.1 التدابير الطارئة وعبء الاستمرار**](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden). ويتطلب استمرار القيد بعد تلك المهل إثبات الضرورة كتابيًا وفق ما يقتضيه ذلك القسم. ولا تنشئ هذه المادة مهلة طوارئ أبطأ.
 
 ---
 

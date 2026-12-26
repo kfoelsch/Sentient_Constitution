@@ -16,7 +16,7 @@
   - [§6 اعتماد](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
   - [§7.1](core_02.000_values_principles.md#71-limitation-discipline), and
   - [باب دوم §12.1.5 حقوق کے تصادم کا طریقۂ کار](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
-- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)(*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXVII-A](#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*), which applies in full; [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); and [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (16.000 §5.1)(*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -44,7 +44,7 @@
 
 ہر متعلقہ ادارہ ضرورت سے پہلے آزادانہ منظور شدہ جوابی طریقۂ کار شائع کرے۔ اس میں تفتیش شروع کرنے کے کافی حقائق، مجاز اقدامات اور ہر ایک کی منظوری دینے والا، مدتیں اور اختتام، مشتبہ ہستی کو اطلاع اور اعتراض کا طریقہ، اور بری ہونے والی ہستی کی رسائی، حیثیت اور ریکارڈ کی بحالی درج ہوں۔ حدود علانیہ ہوں۔ رازداری مخصوص طریقے اور جاری کارروائیاں چھپا سکتی ہے مگر پابند قواعد نہیں۔
 
-- قواعد سے باہر فوری تدبیر نہیں۔ غیر مجاز اقدام صرف ہنگامی اقدام کے طور پر ان کے تحت لیا جا سکتا ہے [باب ششم §8 اور باب ہفدہم §5.1](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) یہ کم سے کم ضروری، جہاں ممکن ہو قابل واپسی، فوراً درج اور آزادانہ جائزے کے تابع ہو۔ آزاد منظوری نہ ملے تو خود ختم ہو۔
+- قواعد سے باہر فوری تدبیر نہیں۔ غیر مجاز اقدام صرف ہنگامی اقدام کے طور پر ان کے تحت لیا جا سکتا ہے [باب ششم §8 اور باب شانزدہم §5.1](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) یہ کم سے کم ضروری، جہاں ممکن ہو قابل واپسی، فوراً درج اور آزادانہ جائزے کے تابع ہو۔ آزاد منظوری نہ ملے تو خود ختم ہو۔
 
 - ہنگامی حالت قواعد نہیں بدلتی۔ طریقۂ کار میں تبدیلی کے لیے وہی آزاد منظوری لازم ہے اور تبدیلی صرف آئندہ لاگو ہوگی۔
 

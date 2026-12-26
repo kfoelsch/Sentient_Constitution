@@ -1,6 +1,6 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 207e553efe3f5cc822236b18346d5cf6bbdf52c2368071dd0f6b07a4f9afda60 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 610fb07049793f54a1e416b8bddde527d6f383905233a83d0fb71d7b6e139c0d -->
 <!-- source-title: 6.2.6 Criteria Routing -->
 <!-- source-anchor: #626-criteria-routing -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -20,6 +20,6 @@ Değerlendiriciler bu örüntüleri şöyle değerlendirir:
 
 [§6.2 Uygulamayı Reddetme, Bastırma veya Kovuşturmama Davranışı](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) şunları **yapmaz**:
 - zorunlu kovuşturma kuralı oluşturur; veya
-- On Altıncı Bölüm, **CF-16.435** (*Bağımsız soruşturma hizmeti ve kovuşturma arayüzü*) veya benimsenen uygulamadaki kovuşturma, soruşturma ya da merci arayüzü işlemlerini başka yere taşımaz.
+- On beşinci Bölüm, **CF-15.435** (*Bağımsız soruşturma hizmeti ve kovuşturma arayüzü*) veya benimsenen uygulamadaki kovuşturma, soruşturma ya da merci arayüzü işlemlerini başka yere taşımaz.
 
 Adı geçen örüntünün değerlendirmesini bu dosyanın mevcut ACMD ölçütlerine ve usul güvencelerine yönlendirir.

@@ -1,6 +1,6 @@
 <!-- locale: te -->
 <!-- source-file-sha256: 8ecbaced8db4021d5bc17c0fb8880fa6655976e11300151eb48ddc92a6df58f5 -->
-<!-- canonical-section-sha256: a564850574999669cae180f0f5bb1eb72c15ddc123651b6064f8fefac9d1cadc -->
+<!-- canonical-section-sha256: 0b91c7f38f67c82fd2fd55af522f22375d3abcb95b560977911003cdee8be4ab -->
 <!-- source-title: Article XXIX-B: Restriction Floors -->
 <!-- source-anchor: #article-xxix-b-restriction-floors -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@
 - [Chapter Two §12.1.5](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test)
 - [§13](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override)
 - [Chapter Twelve §4](core_12.000_violation_consequences.md#4-lock-design-and-enforcement) · [§4.4.5](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards) · [Chapter Fourteen §7.2](core_14.000_misconduct_designation.md#72-prevention--anti-constitutional-locks)
-- [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) · [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) · XXX-C
+- [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) · [Chapter Sixteen §4](core_15.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) · XXX-C
 - [Chapter Two §4.1](core_02.000_values_principles.md#41-engaging-risk)
 
 </details>
@@ -78,4 +78,4 @@
     - పేర్కొన్న కారణాలు;
     - ఎస్కలేషన్, సమీక్ష మార్గాలను వాడేందుకు సరిపడ రికార్డు ప్రవేశం.
 
-పైనివాటిని రెండవ అధ్యాయం కింద సంకుచితమైన, సమర్థిత పరిమితులే నియంత్రించగలవు. ఫోరం మార్గనిర్దేశం, ధృవీకరణ పదిహేడవ అధ్యాయం §4 ప్రకారం ఉంటాయి. [Chapter Twelve §4](core_12.000_violation_consequences.md#4-lock-design-and-enforcement) [§](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) [§](core_02.020_interaction_interpretation.md#dignity-principles) [§](core_02.020_interaction_interpretation.md#rights-floor-minimums-principle) [§](core_02.020_interaction_interpretation.md#anti-degrading-process-principle) [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling)
+పైనివాటిని రెండవ అధ్యాయం కింద సంకుచితమైన, సమర్థిత పరిమితులే నియంత్రించగలవు. ఫోరం మార్గనిర్దేశం, ధృవీకరణ పదహారవ అధ్యాయం §4 ప్రకారం ఉంటాయి. [Chapter Twelve §4](core_12.000_violation_consequences.md#4-lock-design-and-enforcement) [§](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) [§](core_02.020_interaction_interpretation.md#dignity-principles) [§](core_02.020_interaction_interpretation.md#rights-floor-minimums-principle) [§](core_02.020_interaction_interpretation.md#anti-degrading-process-principle) [Chapter Sixteen §4](core_15.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling)

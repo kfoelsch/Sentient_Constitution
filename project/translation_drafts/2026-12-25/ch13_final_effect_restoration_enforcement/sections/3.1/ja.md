@@ -43,11 +43,11 @@
 
 **例外と公開表示：**
 
-- **限定的例外：** 忌避規則と[第17章§5 迅速な解決、重要性区分、遅延防止規律](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)の期限に従い、次の手続だけが当該手続のために経路横断記録を閲覧できる：
-  - 捕捉や反復パターンの主張を調べる[完全性フォーラム](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums)、
+- **限定的例外：** 忌避規則と[第16章§5 迅速な解決、重要性区分、遅延防止規律](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)の期限に従い、次の手続だけが当該手続のために経路横断記録を閲覧できる：
+  - 捕捉や反復パターンの主張を調べる[完全性フォーラム](core_15.000_forum_families_escalation_timeliness_support.md#35-integrity-forums)、
   - [第14章](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)の指定審査、
   - [§5.4 回避防止と実質的権限](#54-anti-evasion-and-look-through-authority)に基づく実質支配調査、および
-  - [副編19-C 家庭内暴力と強制的支配](subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control)に基づく保護命令、分離制限、強制的支配の手続。
+  - [副編18-C 家庭内暴力と強制的支配](subcore_18.030_domestic_violence_and_coercive_control.md#subcore-18-c-domestic-violence-and-coercive-control)に基づく保護命令、分離制限、強制的支配の手続。
 
-生存者の所在地、連絡先、保護手続の詳細は[副編19-D 暴力の危険にある者と生存者の保護](subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors)に従い封印する。[副編10-B §6.2 関連地位記録の相互参照](subcore_10.020_standing_assessment.md#62-related-standing-record-cross-references)の関連地位記録間の相互参照は残るが、記録のリンクであって合成記述ではない。
+生存者の所在地、連絡先、保護手続の詳細は[副編18-D 暴力の危険にある者と生存者の保護](subcore_18.040_violence_risk_and_survivor_safeguards.md#subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors)に従い封印する。[副編10-B §6.2 関連地位記録の相互参照](subcore_10.020_standing_assessment.md#62-related-standing-record-cross-references)の関連地位記録間の相互参照は残るが、記録のリンクであって合成記述ではない。
 - **公開LEQU表示：** 違反軸と貢献軸の段階は本人の一般属性として公表しない。地位記録、フォーラム手続、段階が適法な入力となる経路の判断者への開示、および段階5以上の違反について[§3.3 違反認定の公示](#33-public-notice-of-violation-findings)に基づく当該事件の公示に現れる。

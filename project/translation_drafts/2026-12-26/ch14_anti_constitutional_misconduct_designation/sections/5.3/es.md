@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: ad761b73af6f7c802bc039719b4caa991e4315bfa6df62424648c92889908a7e -->
+<!-- canonical-section-sha256: 008023ac72a05d4109be5fed7bced785bf0dffff8f4e08aaa4a5ce022476e299 -->
 <!-- source-title: 5.3 The Six Criteria -->
 <!-- source-anchor: #53-the-six-criteria -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -17,10 +17,10 @@ Evalúe juntos todos los criterios que los hechos realmente sustenten en el mism
 - Los **criterios 5** y **6** cubren la toma forzosa de autoridad constitucional y la inutilización práctica del proceso constitucional o los recursos:
   - 5. **Insurrección o subversión forzosa material:**
        - Acción organizada o material **ilícita** que emplea **fuerza**, **coacción** o **usurpación** para **derrocar**, **suspender** o **reemplazar** la autoridad constitucional operativa de esta Constitución.
-       - Esto excluye la conducta justificada bajo el **Capítulo Dos** y el **Capítulo Diecisiete §6** (*Medidas de emergencia y carga de continuación*) o autoridad de emergencia equivalente limitada por la **Necesidad**.
+       - Esto excluye la conducta justificada bajo el **Capítulo Dos** y el **Capítulo Dieciséis §6** (*Medidas de emergencia y carga de continuación*) o autoridad de emergencia equivalente limitada por la **Necesidad**.
   - 6. **Anulación operativa:**
        - Conducta que vuelve inutilizables en la práctica el **proceso** constitucional o los **recursos**.
-       - Esto excluye la conducta justificada bajo el **Capítulo Dos** y el **Capítulo Diecisiete §6** (*Medidas de emergencia y carga de continuación*) o autoridad de emergencia equivalente limitada por la **Necesidad**.
+       - Esto excluye la conducta justificada bajo el **Capítulo Dos** y el **Capítulo Dieciséis §6** (*Medidas de emergencia y carga de continuación*) o autoridad de emergencia equivalente limitada por la **Necesidad**.
 
 No cuenten la misma conducta como **criterio 5** (*Insurrección o subversión forzosa material*) y **criterio 6** (*Anulación operativa*) salvo que cada uno tenga prueba independiente. El Registro Permanente debe mostrar, por ejemplo, actos de fuerza separados y formas separadas de inutilizar procesos o recursos, sin asignar dos etiquetas a un hecho indiferenciado.
 

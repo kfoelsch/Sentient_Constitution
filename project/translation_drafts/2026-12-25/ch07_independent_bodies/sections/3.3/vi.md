@@ -12,7 +12,7 @@
 Người ra quyết định của cơ quan độc lập được rút thăm trong số những người qua ngưỡng năng lực, không qua bầu cử hay lựa chọn của quan chức, để người muốn điều khiển cơ quan không chọn được thành viên.
 
 - **Vào nhóm:**
-  - **Ngưỡng năng lực:** với mỗi ghế quyết định, cơ quan công bố tiêu chí vai trò và chuẩn trình độ theo [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways)
+  - **Ngưỡng năng lực:** với mỗi ghế quyết định, cơ quan công bố tiêu chí vai trò và chuẩn trình độ theo [19-E §3](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways)
     - **Qua ngưỡng:** ứng viên đạt chuẩn [11 §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) cho ghế sau kiểm tra khóa tình trạng theo yêu cầu cùng tiểu mục.
     - **Chỉ xét sẵn sàng:** chỉ kiểm tra sự sẵn sàng, không loại vì bảo trợ, uy tín hoặc điều [11-A §4.2](subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping) cấm.
     - **Lĩnh vực từng chức vụ:** mỗi tiểu nguồn của cơ quan nêu lĩnh vực năng lực riêng trong mục ngưỡng chuẩn tại §3.
@@ -26,7 +26,7 @@ Người ra quyết định của cơ quan độc lập được rút thăm tron
   - **Rút thăm:** công khai và ai cũng kiểm tra được
     - **Người thực hiện:** Văn phòng Bầu cử rút từ nhóm được cơ quan xác nhận theo [7-A §7](subcore_07.010_electoral_office.md#7-public-draws) và không được đổi nhóm.
     - **Rút thăm khác:** của chính văn phòng hoặc giao cho cơ quan khác theo tiểu nguồn 7-A §3 hay văn bản tương ứng.
-    - **Liêm chính:** rút thăm đáp ứng yêu cầu [20 §3.1](core_20.000_governance.md#31-mechanism-families-auditability-and-pluralism).
+    - **Liêm chính:** rút thăm đáp ứng yêu cầu [20 §3.1](core_18.000_governance.md#31-mechanism-families-auditability-and-pluralism).
     - **Công bố cách trước:** phương pháp và nguồn ngẫu nhiên được công bố trước khi đóng nhóm.
     - **Mở và lặp lại:** quan sát viên được dự và ai cũng có thể chạy lại cùng kết quả.
     - **Công bố kết quả:** quy mô nhóm và kết quả được công bố cùng nhau.
@@ -36,7 +36,7 @@ Người ra quyết định của cơ quan độc lập được rút thăm tron
     - **Đào tạo bù thiếu:** Văn phòng Dự phòng Công thấy thiếu qua theo dõi thường trực số nhân sự và hướng đào tạo vào lĩnh vực đó theo [7-M §5.4](subcore_07.130_public_backup_office.md#54-thin-candidate-pools) mà không đợi thông báo.
     - **Không đường tắt:** không được hạ ngưỡng hay bổ nhiệm trực tiếp.
     - **Tạm đảm nhiệm:** ghế được đảm nhiệm theo [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution).
-  - **Cách khác:** văn bản chỉ định chỉ được dùng cách khác khi công bố vì sao rút thăm không thể lấp ghế, như nhóm đủ chuẩn quá nhỏ. Bổ nhiệm thay thế theo [20 §3.2](core_20.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) phải công bố, có thể khiếu kiện, luân phiên và đạt mọi yêu cầu khác.
+  - **Cách khác:** văn bản chỉ định chỉ được dùng cách khác khi công bố vì sao rút thăm không thể lấp ghế, như nhóm đủ chuẩn quá nhỏ. Bổ nhiệm thay thế theo [20 §3.2](core_18.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) phải công bố, có thể khiếu kiện, luân phiên và đạt mọi yêu cầu khác.
 - **Sau rút thăm:**
   - **Nhiệm kỳ:** cố định, so le và không gia hạn. Người từng giữ ghế có thể trở lại sau một nhiệm kỳ trọn vẹn.
   - **Ghế trống:** lấp bằng lượt rút thăm mới từ nhóm hiện tại, không bổ nhiệm.

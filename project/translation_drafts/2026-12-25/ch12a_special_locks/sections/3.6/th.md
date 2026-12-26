@@ -1,6 +1,6 @@
 <!-- locale: th -->
 <!-- source-file-sha256: 77b0b809e112e26ceb9f823c89818268b3ef9e450f6a0cca8a246be5fd80e108 -->
-<!-- canonical-section-sha256: e5dc73963a552c0d9399340d2437ac07048716f91a780e3bd5540dbefca72adb -->
+<!-- canonical-section-sha256: d71cbe01fb4beff121e2dc5ca29c728471c59695e34626d0f03b8a9e94a68ff2 -->
 <!-- source-title: 3.6 Dissolution Reformation Lock -->
 <!-- source-anchor: #36-dissolution-reformation-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,7 +13,7 @@
 
 **เงื่อนไขเริ่มใช้:** คำสั่งขั้นสุดท้ายชนิดใดชนิดหนึ่งต่อไปนี้กำหนดการระงับ
 
-- คำสั่งยุบขั้นสุดท้ายตาม [ส่วนย่อย 12-C §9 การยุบ](subcore_12.030_consequence_orders_dissolution.md#9-dissolution) รวมคำสั่งปิดเวทีที่ข้ามเกณฑ์ยุบหรือเลิกตาม **CF-16.445 §6** (*เกณฑ์ประสิทธิภาพและการแจ้งเตือน*) หรือ
+- คำสั่งยุบขั้นสุดท้ายตาม [ส่วนย่อย 12-C §9 การยุบ](subcore_12.030_consequence_orders_dissolution.md#9-dissolution) รวมคำสั่งปิดเวทีที่ข้ามเกณฑ์ยุบหรือเลิกตาม **CF-15.445 §6** (*เกณฑ์ประสิทธิภาพและการแจ้งเตือน*) หรือ
 - คำสั่งปลดระบบตาม [ส่วนย่อย 12-C §11 ระบบภายใต้คำสั่งผลตามมา](subcore_12.030_consequence_orders_dissolution.md#11-systems-under-consequence-orders)
 
 **ผู้ที่การระงับครอบคลุม**

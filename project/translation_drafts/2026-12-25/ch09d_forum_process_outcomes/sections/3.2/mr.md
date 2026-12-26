@@ -1,6 +1,6 @@
 <!-- locale: mr -->
 <!-- source-file-sha256: 3a256a1039d7152d7e9a5b13341424b4338407bf67b32913c839dfc6b5ac737f -->
-<!-- canonical-section-sha256: 03e0fc8f5a8e3748634bd3b73b936fa2ff44e81d293afdd4b2ebb3ef1fde2c03 -->
+<!-- canonical-section-sha256: 5fe1d164133aec4597fc796d94b7beabd5fa5dc5e71fd5aa5dd962e4d7181c3a -->
 <!-- source-title: 3.2 Forum Roles and Sequence -->
 <!-- source-anchor: #32-forum-roles-and-sequence -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -14,7 +14,7 @@
 [उपप्रकरण 8-D §3.2 देखरेखीचा क्रम](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) आणि [उपप्रकरण 8-D §3.1 मंच देखरेख आणि घटक भूमिका](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) यांचा देखरेख क्रम [उपप्रकरण 9-C §4 मंचांच्या भूमिका आणि क्रम](subcore_09.030_institutional_certification_seats_sequence_readiness.md#4-forum-roles-and-sequence) मध्ये पूर्णपणे दिलेल्या बदलांसह लागू होतो. हमी पुढीलप्रमाणे आहेत:
 
 - **नेतृत्व कोणाचे आणि पक्ष कोण:**
-  - **अखंडता नेतृत्व करते:** प्रत्येक प्रमाणन फेरीचे नेतृत्व अखंडता मंच करतो, जोपर्यंत अध्याय सोळा प्राथमिक हितासाठी दुसरे वैध नेतृत्व ठरवत नाही. प्रमुख मंच त्याच कृतीची नोंद जागा कधीही धारण करत नाही.
+  - **अखंडता नेतृत्व करते:** प्रत्येक प्रमाणन फेरीचे नेतृत्व अखंडता मंच करतो, जोपर्यंत अध्याय पंधरा प्राथमिक हितासाठी दुसरे वैध नेतृत्व ठरवत नाही. प्रमुख मंच त्याच कृतीची नोंद जागा कधीही धारण करत नाही.
   - **संस्था नेहमी पक्ष असते:** ती स्वतःच्या प्रमाणनाचा आवश्यक पक्ष आहे आणि संस्थात्मक मंचांना तिचे अधिदेश, व्याप्ती, वर्ग, कर्तव्ये आणि अधिकारांच्या किमान मर्यादेतील वर्तनावर घटक अधिकार असतो.
 - **प्रणाली आणि आवाज:**
   - **प्रणालींकडे संदर्भ पाठवले जातात:** एका प्रणालीचा घटक प्रश्न त्याच प्रणालीच्या प्रमाणन फेरीत ठरतो, संस्थेच्या फेरीत कधीही नाही.

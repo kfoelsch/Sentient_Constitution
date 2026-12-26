@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">தடம்</span></strong></summary>
 
-- [§19.1.2](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) · [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries)
+- [§19.1.2](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) · [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [19-E §3](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries)
 </details>
 
 <br>
@@ -31,4 +31,4 @@
 - அமைப்புகள் பொருள்சார் பங்குக்கு ஏற்ற பணிக்குப் பிந்தைய விதிகளை வெளியிடும். கையாண்ட விஷயத்துடன் தொடர்புள்ள பங்கு அல்லது பயன் காத்திருப்புக் காலம் அல்லது வெளியிட்ட சுயாதீன அனுமதிவரை தடை.
 - இயல்பாக கடைசிப் பங்கேற்பிலிருந்து ஐந்து ஆண்டுகள். நீட்டிக்கலாம், குறைந்த பங்கில் மட்டுமே வெளியிட்ட காரணத்துடன் குறைக்கலாம். பொது முதன்மைப் பங்கை விட்டவர் அதன் விஷயத்தைக் கையாளாவிட்டாலும் C அல்லது மேல் தனியார் நிறுவனத்தில் ஊதியத்துடனோ இல்லாமலோ முதன்மைப் பங்கு ஏற்க ஐந்து ஆண்டுகள் காத்திருக்க வேண்டும். நீண்ட காலமே பொருந்தும், இரண்டாவதை குறைக்க முடியாது. [2 §17.9](core_02.050_governance_incentive_application.md#179-private-primary-roles)
 
-18 §10.2 படி சட்டமன்ற உறுப்பினர் ஊதியமாக வைத்திருக்க வேண்டிய பொதுப் பத்திரங்கள் பொது நிதியில் முரண்பாடு அல்ல. பிற அரசுக் கடன் உடைமைகள் இத்துணைப் பிரிவுக்குட்படும். [18 §10.2](core_18.000_assemblies.md#102-the-bond-part)
+18 §10.2 படி சட்டமன்ற உறுப்பினர் ஊதியமாக வைத்திருக்க வேண்டிய பொதுப் பத்திரங்கள் பொது நிதியில் முரண்பாடு அல்ல. பிற அரசுக் கடன் உடைமைகள் இத்துணைப் பிரிவுக்குட்படும். [18 §10.2](core_16.000_assemblies.md#102-the-bond-part)

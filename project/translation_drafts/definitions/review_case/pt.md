@@ -5,7 +5,7 @@ Rascunho de tradução assistida por IA, não revisado. SHA-256 da fonte inglesa
 <details>
 <summary><strong>Rastreio</strong></summary>
 
-- Responsável: [Capítulo Dezesseis §5.1 Entradas](../core_16.000_forum.md#51-intakes) (16.000 §5.1); ler com [Capítulo Dezesseis §5.4 Contestações de Registros de Certificação](../core_16.000_forum.md#54-contests-of-certification-records), [§5.5 Contestações de Registros de Standing](../core_16.000_forum.md#55-contests-of-standing-records) e [§5.6 Contestações de Registros de Transição de Adoção](../core_16.000_forum.md#56-contests-of-adoption-transition-records).
+- Responsável: [Capítulo Quinze §5.1 Entradas](../core_15.000_forum.md#51-intakes) (15.000 §5.1); ler com [Capítulo Quinze §5.4 Contestações de Registros de Certificação](../core_15.000_forum.md#54-contests-of-certification-records), [§5.5 Contestações de Registros de Standing](../core_15.000_forum.md#55-contests-of-standing-records) e [§5.6 Contestações de Registros de Transição de Adoção](../core_15.000_forum.md#56-contests-of-adoption-transition-records).
 - Ler com: [Caso Direto](forums_and_routing.md#defa23-direct-case), [Registro do Caso do Fórum](forums_and_routing.md#defa25-forum-case-record), [Registro de Standing](standing.md#defa312-standing-record), [Registro de Transição de Adoção](adoption_and_transition.md#defc-i3-adoption-transition-record), [Assento de Contestação](governance_architecture.md#defa-s31-contest-seat) e [Contestabilidade](accountability_and_redress.md#defa-s16-contestability).
 
 </details>

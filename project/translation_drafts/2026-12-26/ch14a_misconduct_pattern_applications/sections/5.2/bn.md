@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 53832a1511ba3c8e35f91d1446950ddcb0348ff6795759991992eef84b7cc224 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: dfbae532949e5dae9b75774a8548e0c25c7ca4aa7400e1c81dc2ebc7b6676d48 -->
 <!-- source-title: 5.2 Unlawful or Unconstitutional Command Conduct -->
 <!-- source-anchor: #52-unlawful-or-unconstitutional-command-conduct -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,7 +19,7 @@
   - **দ্বাদশ অধ্যায়:**
     - [দ্বাদশ অধ্যায় §4.4.4](core_12.000_violation_consequences.md#444-collective-accountability) (12.000 §4.4.4) (*সমষ্টিগত জবাবদিহি ও সম্মতিসূচক অংশগ্রহণ*);
     - [দ্বাদশ অধ্যায় §4.4.3](core_12.000_violation_consequences.md#443-duty-to-resist) (12.000 §4.4.3) (*বেআইনি বা অসাংবিধানিক নির্দেশ প্রতিরোধের কর্তব্য*).
-- অখণ্ডতা ও শাসনের প্রেক্ষাপট: চূড়ান্ত চতুর্দশ অধ্যায়ের নির্ধারণ প্রধান বিবেচ্য হলে অখণ্ডতা-শ্রেণির নির্দেশনার জন্য [ষোড়শ অধ্যায়](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000); শাসন কর্তৃত্ব, তত্ত্বাবধান বা ভূমিকার বৈধতা গুরুত্বপূর্ণভাবে বিকৃত হলে [বিংশ অধ্যায়](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000); বেআইনি বা অসাংবিধানিক আদেশের আচরণ সুরক্ষিত অধিকার, আপত্তি, পর্যালোচনা বা প্রতিকারে প্রভাব ফেললে অধিকারের ন্যূনতম সীমার জন্য [চতুর্থ অধ্যায়](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000)।
+- অখণ্ডতা ও শাসনের প্রেক্ষাপট: চূড়ান্ত চতুর্দশ অধ্যায়ের নির্ধারণ প্রধান বিবেচ্য হলে অখণ্ডতা-শ্রেণির নির্দেশনার জন্য [পঞ্চদশ অধ্যায়](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000); শাসন কর্তৃত্ব, তত্ত্বাবধান বা ভূমিকার বৈধতা গুরুত্বপূর্ণভাবে বিকৃত হলে [ঊনবিংশ অধ্যায়](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000); বেআইনি বা অসাংবিধানিক আদেশের আচরণ সুরক্ষিত অধিকার, আপত্তি, পর্যালোচনা বা প্রতিকারে প্রভাব ফেললে অধিকারের ন্যূনতম সীমার জন্য [চতুর্থ অধ্যায়](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000)।
 - সঙ্গে পড়ুন:
   - **জবাবদিহি:**
     - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability),

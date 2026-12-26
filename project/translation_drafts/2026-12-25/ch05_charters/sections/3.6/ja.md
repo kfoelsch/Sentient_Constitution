@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: b97616bc66b64c92b44eee274d093d84c30ce2ca91064c0a5b97794a8a2832f0 -->
+<!-- canonical-section-sha256: 5161d7d65b4478a229c1ca16bc540d2aea632d1807b33dfb32c54865319541f4 -->
 <!-- source-title: 3.6 If a System Charter or Institutional Charter Is Missing -->
 <!-- source-anchor: #36-if-a-system-charter-or-institutional-charter-is-missing -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -18,12 +18,12 @@ L級以上である（または新たにその級となった）憲章主体が�
 | C級、Tier C | 4暦日 | 30暦日 |
 | L級、Tier L | 8暦日 | 60暦日 |
 
-数値は [Subcore 17-B §3](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)に由来し、相違があれば同条が優先する。級に異議を唱える憲章主体は、システム分類記録上の級と、請求者またはフォーラムが一応の立証をもって示す級のうち、より重大な級に対応するTierで数える。級が記録されていない場合、または級が争われている間にP級と記録されている場合はTier Cで扱う。
+数値は [Subcore 15-B §3](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)に由来し、相違があれば同条が優先する。級に異議を唱える憲章主体は、システム分類記録上の級と、請求者またはフォーラムが一応の立証をもって示す級のうち、より重大な級に対応するTierで数える。級が記録されていない場合、または級が争われている間にP級と記録されている場合はTier Cで扱う。
 
 各期間は次のように適用する：
 
-- **応答期間：** 憲章主体は応答期間内に回答する。応答期間とは、[Subcore 17-B §3](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)の該当ティアの受付目標であり、申立日から数える。システム憲章または機関憲章を公開するか公開日を示すか、既に公開したものを指し示すか、[領域別重要性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)の全境界を下回ると回答し、そのための書面による説明を提出する。
-- **解決期間：**請求日から [Subcore 17-B §3](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)の該当Tierの最終上限内に、成立審査声明とともに憲章を提出する（[§7 成立審査：職務保持者の地位と真正性](#7-formation-check-office-holder-standing-and-authenticity)）。独立席がまだない憲章主体は、同節の規定に従い、証拠を添えた宣言として声明を提出する。
+- **応答期間：** 憲章主体は応答期間内に回答する。応答期間とは、[Subcore 15-B §3](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)の該当ティアの受付目標であり、申立日から数える。システム憲章または機関憲章を公開するか公開日を示すか、既に公開したものを指し示すか、[領域別重要性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)の全境界を下回ると回答し、そのための書面による説明を提出する。
+- **解決期間：**請求日から [Subcore 15-B §3](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)の該当Tierの最終上限内に、成立審査声明とともに憲章を提出する（[§7 成立審査：職務保持者の地位と真正性](#7-formation-check-office-holder-standing-and-authenticity)）。独立席がまだない憲章主体は、同節の規定に従い、証拠を添えた宣言として声明を提出する。
 - **基準未満だと主張する運営主体：**請求は、該当する項目の*異議申立て経路*に従う分類異議も兼ねる：
   - **期間の進行：**異議が係属中も解決期間は進行する。
   - **異議による延長：**管轄フォーラムが審査に値すると判断した場合、期限を延長し、異議の決定時から新たな解決期間を開始する。フォーラムは該当Tierの最終上限内に異議を決定する。

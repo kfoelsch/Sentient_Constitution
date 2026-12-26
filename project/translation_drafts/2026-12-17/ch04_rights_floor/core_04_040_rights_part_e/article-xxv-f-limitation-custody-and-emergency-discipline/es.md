@@ -11,7 +11,7 @@
 <summary><strong>Vínculos</strong></summary>
 
 - Upstream: Principles: [§7.1 Disciplina de las limitaciones](core_02.000_values_principles.md#71-limitation-discipline) and [§12.1.3 Proporcionalidad](core_02.020_interaction_interpretation.md#1213-proportionality).
-- Read with: [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIX-B** (*Restriction Floors*), and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).
+- Read with: [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*); **Article XXIX-B** (*Restriction Floors*), and **Chapter Sixteen §5.1** (*Emergency Measures and Continuation Burden*).
 </details>
 
 <details>
@@ -36,6 +36,6 @@ Las restricciones al movimiento, migración o refugio deben cumplir el capítulo
 
 - **La condición no es frontera:** XXVIII regula la elegibilidad para vías condicionadas mediante condición, barreras y habilitaciones de competencia y bloqueos. Ante riesgo verificado cabe separar de entornos, redes o personas específicos dentro del capítulo doce §4.1. Ningún registro, efecto o bloqueo de condición ni separación limita por sí solo movimiento, migración, refugio, portabilidad, salida o no apatridia. La separación no será exilio general, denegación de refugio, apatridia, confinamiento o encierro sistémico, ni sustituirá la justicia individual. Un bloqueo solo nunca autoriza prisión, detención u otra restricción de libertad. Ambos procesos pueden coexistir si cada uno cumple sus requisitos según el capítulo doce §3.2 y este artículo. [Límites de separación](core_12.000_violation_consequences.md#415-separation-limits) · [Bloqueos generales de condición](core_12.000_violation_consequences.md#32-prevention--general-standing-locks)
 
-- **Emergencias:** El capítulo diecisiete §5.1 exige límites temporales, fundamento individual, revisión proporcionada y restauración. Invocar en general seguridad fronteriza o capacidad no justifica restricciones duraderas. Solo subsisten si necesidad y proporcionalidad se demuestran y registran independientemente.
+- **Emergencias:** El capítulo dieciséis §5.1 exige límites temporales, fundamento individual, revisión proporcionada y restauración. Invocar en general seguridad fronteriza o capacidad no justifica restricciones duraderas. Solo subsisten si necesidad y proporcionalidad se demuestran y registran independientemente.
 
 - **Sin denegación indirecta:** Los mecanismos burocráticos, administrativos o de asignación se juzgan por su efecto real. Incumplen las demoras destinadas a agotar, la exclusión por credenciales contraria a la no exclusión de seres sintientes y la derivación a servicios no equivalentes. [No exclusión de seres sintientes](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)

@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 7f665ed36c7dac273d11a814461ee7debb2a77c7df98e6e1736f2f6a31491961 -->
-<!-- canonical-section-sha256: 55cf26759e806fffb0a0c0e1b9556225f58975b3c4fdc92d22a941059e11b238 -->
+<!-- source-file-sha256: 6cb8f8dddc6ac7e990564b14b443487af3d736dd69a61c1f05da45344415d567 -->
+<!-- canonical-section-sha256: 2e355ae35b0a2cef042c7656acb9e28f866ae3466769ff6e9940595217b1cec3 -->
 <!-- source-title: SUBCORE 9-B: INSTITUTIONAL ALIGNMENT CERTIFICATION — EVALUATION -->
 <!-- source-anchor: #subcore-9-b-institutional-alignment-certification--evaluation -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -31,7 +31,7 @@
 > - **헌법상 소관(제8장과 제9장 공동):** 심의기구가 감독하는 정합성 인증과 관련 시스템 및 기관 인증 기록이다. 제9장은 기관을 대상으로 추가한다. 새 심의기구 계열, 좌석 또는 결과 용어를 추가하지 않는다.
 > - **소관 이전 방지 규칙:** 하위 본문 9-B는 시스템에 대한 8-B 평가 방식, 제5장 시스템·기관 헌장 항목, 제6장 네 좌석 요건, [corpus_institutions](corpus_institutions.md)의 기관 의무, 제10장 지위 측정이나 효과를 재진술하지 않는다.
 >
-> **상위 참조:** [Chapter Five](core_05.000_charters.md#chapter-five-system-and-institutional-charters) 헌장, [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) 기능적 독립성, [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)([Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes)와 [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing)가 계속), 제16장 심의 감독.
+> **상위 참조:** [Chapter Five](core_05.000_charters.md#chapter-five-system-and-institutional-charters) 헌장, [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) 기능적 독립성, [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)([Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes)와 [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing)가 계속), 제15장 심의 감독.
 > **하위 참조:** 제10장 지위 기록과 검증된 입력, 제10장 지위 효과.
 
 </details>
@@ -52,12 +52,12 @@
 - 하위 참조:
   - [§1](#1-purpose-role-and-scope) → [Subcore 9-F §6](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing);
   - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (10.020);
-  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000).
+  - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000).
 - 함께 읽기:
   - [Institutional Alignment Certification](definitions/institutional_certification.md#defc-i21-institutional-alignment-certification) and
   - [Institutional Certification Record](definitions/institutional_certification.md#defc-i22-institutional-certification-record) (*제3장의 의미*);
   - **CI-6.205 §6** (*시스템 및 기관 헌장 내용, 검토 및 설립 서식*);
-  - **CF-16.425** (*무결성 보호, 포획 방지 운영 및 자기심판 방지 지원*).
+  - **CF-15.425** (*무결성 보호, 포획 방지 운영 및 자기심판 방지 지원*).
 - 사례(규칙 추가 없음): [CS-8.320 §12 Illustrative Institution Walkthroughs](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-12-illustrative-institution-walkthroughs) (*세 가상 기관에 대한 적용 사례*).
 
 </details>

@@ -1,5 +1,5 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
 <!-- canonical-section-sha256: 30020fe0bf8d3692ad64641f6c883fb3d46fe28fd4f7b0bc013da020ca68841d -->
 <!-- source-title: 4. Blocking Contest, Review, and Verification -->
 <!-- source-anchor: #4-blocking-contest-review-and-verification -->

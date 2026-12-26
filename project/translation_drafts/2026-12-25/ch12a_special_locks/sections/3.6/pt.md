@@ -1,6 +1,6 @@
 <!-- locale: pt -->
 <!-- source-file-sha256: 77b0b809e112e26ceb9f823c89818268b3ef9e450f6a0cca8a246be5fd80e108 -->
-<!-- canonical-section-sha256: e5dc73963a552c0d9399340d2437ac07048716f91a780e3bd5540dbefca72adb -->
+<!-- canonical-section-sha256: d71cbe01fb4beff121e2dc5ca29c728471c59695e34626d0f03b8a9e94a68ff2 -->
 <!-- source-title: 3.6 Dissolution Reformation Lock -->
 <!-- source-anchor: #36-dissolution-reformation-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,7 +13,7 @@
 
 **Gatilho:** o bloqueio é estabelecido por ordem final de qualquer destes tipos:
 
-- ordem final de dissolução sob [Subnúcleo 12-C §9 Dissolução](subcore_12.030_consequence_orders_dissolution.md#9-dissolution), inclusive ordem de encerramento de fórum cujo limiar de dissolução ou desmantelamento sob **CF-16.445 §6** (*Limiares de desempenho e alertas*) foi ultrapassado; ou
+- ordem final de dissolução sob [Subnúcleo 12-C §9 Dissolução](subcore_12.030_consequence_orders_dissolution.md#9-dissolution), inclusive ordem de encerramento de fórum cujo limiar de dissolução ou desmantelamento sob **CF-15.445 §6** (*Limiares de desempenho e alertas*) foi ultrapassado; ou
 - ordem de aposentadoria de um Sistema sob [Subnúcleo 12-C §11 Sistemas sob ordens de consequências](subcore_12.030_consequence_orders_dissolution.md#11-systems-under-consequence-orders).
 
 **A quem se refere o bloqueio:**

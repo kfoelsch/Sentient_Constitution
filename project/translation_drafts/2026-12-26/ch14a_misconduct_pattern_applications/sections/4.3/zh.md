@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 88e6bcfff7ef145edd821f934e665d551bd132fb87ca80b85c4e5bb2a07c0798 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 76ad255e2641c9f659043dd72cdbb10b8a5217b7947c39bf89342ec2d164dd49 -->
 <!-- source-title: 4.3 Info-Sphere Zone Flooding -->
 <!-- source-anchor: #43-info-sphere-zone-flooding -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -30,7 +30,7 @@
       - **第三章**。
 - **权利与实施背景：**
   - 权利与核实：**第四章**的[第XI-B条：普通表达](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression)和[第XVIII条：审计、透明与独立核实](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification)提供权利底线和核实规范，保留认定审查归属。
-  - 实施背景：具有实质相关性时，适用已采纳的**[子核心4-A——数据类型](subcore_04.010_data_types.md#subcore-4-a-data-types)和[CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)（*信息类型与处理*）**及**第二十四章**下的机构实施。
+  - 实施背景：具有实质相关性时，适用已采纳的**[子核心4-A——数据类型](subcore_04.010_data_types.md#subcore-4-a-data-types)和[CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)（*信息类型与处理*）**及**第二十三章**下的机构实施。
 
 </details>
 
@@ -97,7 +97,7 @@
 - **第四章**下的权利底线实施；
 - **第XVIII条**（*审计、透明与独立核实*）的核实和可审计规范；
 - 指定时依**[子核心4-A——数据类型](subcore_04.010_data_types.md#subcore-4-a-data-types)和[CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)（*信息类型与处理*）**处理；以及
-- **第二十四章**下的机构治理。
+- **第二十三章**下的机构治理。
 
 本款说明该行为何时可能涉及本文件下的最终ACMD，不将运行规则转入本文件。
 

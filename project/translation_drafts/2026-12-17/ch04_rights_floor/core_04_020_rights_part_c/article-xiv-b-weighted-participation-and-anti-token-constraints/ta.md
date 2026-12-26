@@ -1,6 +1,6 @@
 <!-- locale: ta -->
 <!-- source-file-sha256: 512f3baabe688a08793bda17fbd00881ff6fd56e7681ad602a7b98aba67e84f7 -->
-<!-- canonical-section-sha256: f137d49408b79b7688e3483e8a4a6ea510d1f38833eccd71cc266a65d2303c89 -->
+<!-- canonical-section-sha256: a78db295297c040c126a2465e58e2616fbaa6988d852d7654b5adae0204d51aa -->
 <!-- source-title: Article XIV-B: Weighted Participation and Anti-Token Constraints -->
 <!-- source-anchor: #article-xiv-b-weighted-participation-and-anti-token-constraints -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,7 +34,7 @@
 
 - **வரம்பு:** **கட்டுரை X-B** (*ஆட்சிப் பங்கேற்பும் வாக்குரிமையும்*) உடன் அடுக்காகப் பொருந்தும். இந்தக் கட்டுரையின் எடை விதிகள்:
   - **[பங்குதாரர் எடை](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight)** ஆளும் விதியாக இருக்கும் இடங்களில் **பொருந்தும்** — தொடர்புடைய அமைப்பு, நிறுவனம் அல்லது வரையறுக்கப்பட்ட முடிவுத் தளத்திற்கு ஏற்கெனவே அங்கீகரிக்கப்பட்ட **[ஆளுகை](definitions/governance_architecture.md#defa-s43-governance) அமைப்புகள், விதிகள், அதிகார ஒதுக்கீடு மற்றும் நடைமுறைகளுக்குள்** உரிமைகளைப் பொருளில் பாதிக்கும் முடிவுகள்;
-  - **அடிப்படை அரசியலமைப்புத் தேர்வுக்காக** தாக்கம், சார்பு அல்லது பங்குக்கு விகிதாசாரமான **வாக்கு எடைகளை** அங்கீகரிக்காது (**[அடிப்படை அரசியலமைப்புத் தேர்வு](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)** (**கட்டுரை X-B** (*ஆட்சிப் பங்கேற்பும் வாக்குரிமையும்*); [**20 §6.1 தகுதியும் தகைமையும்**](core_20.000_governance.md#61-entitlement-and-eligibility))).
+  - **அடிப்படை அரசியலமைப்புத் தேர்வுக்காக** தாக்கம், சார்பு அல்லது பங்குக்கு விகிதாசாரமான **வாக்கு எடைகளை** அங்கீகரிக்காது (**[அடிப்படை அரசியலமைப்புத் தேர்வு](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)** (**கட்டுரை X-B** (*ஆட்சிப் பங்கேற்பும் வாக்குரிமையும்*); [**20 §6.1 தகுதியும் தகைமையும்**](core_18.000_governance.md#61-entitlement-and-eligibility))).
 - **எடையிட்ட பங்கேற்புக் கட்டுப்பாடுகள்:** பங்கேற்பு எடை பின்வருவனவற்றைக் கணக்கில் கொள்ளலாம்:
   - தாக்கம்;
   - சார்பு;

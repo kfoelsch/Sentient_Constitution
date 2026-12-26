@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 8f44f383e31992ba6ade8603ad7e250755f6c524fe58660a3aa6ef2c2430238f -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 587a98a7ea078abb0cea9fec76c99314a877d3bec43401d583ec1619101f8c46 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -23,7 +23,7 @@
 **Función:** Este archivo comparte la titularidad con el Capítulo Catorce, que es titular de la ACMD final para hallazgos en las posiciones 7, 8 o 9 del Eje de Infracción:
 
 - Toma como fijos los criterios y salvaguardias ACMD del Capítulo Catorce.
-- Tras una ACMD final, [Subnúcleo 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) integra el efecto de situación y [Capítulo Dieciséis](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) remite el caso y certifica el foro.
+- Tras una ACMD final, [Subnúcleo 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) integra el efecto de situación y [Capítulo Quince](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) remite el caso y certifica el foro.
 
 **Alcance:** Este archivo cubre los patrones identificados:
 

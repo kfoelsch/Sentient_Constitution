@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 39d03c3e49583e622b65c3de7cbab8e3177a3470158a464add694c48adfcd592 -->
-<!-- canonical-section-sha256: 574d9761e3a601d9797f8aee03e1b00b8429fef80d920765bafd2c10e07af01f -->
+<!-- source-file-sha256: c51ef4f86c98bb9060653d3b2460c5b0098ecbeebba4b313fc4340640094a5c0 -->
+<!-- canonical-section-sha256: e9a1150c316c7cb0946622b20c1d44bcac46bd0fb19a2035ba9c584d60db8624 -->
 <!-- source-title: 6. Tier 2: Long-Term Protective Stasis (Last Resort) -->
 <!-- source-anchor: #6-tier-2-long-term-protective-stasis-last-resort -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">অনুসরণ</span></strong></summary>
 
 - উৎস: [§5 স্তর 1: সক্ষমতা-সীমিত ভৌতভাবে বিচ্ছিন্ন চলমান হেফাজত](#5-tier-1-capability-bounded-air-gapped-running-custody)।
-- সঙ্গে পড়তে হবে: [প্রযুক্তিগত ফোরামের ক্ষেত্রসমূহ](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)।
+- সঙ্গে পড়তে হবে: [প্রযুক্তিগত ফোরামের ক্ষেত্রসমূহ](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)।
 
 </details>
 
@@ -22,7 +22,7 @@
 
 **দীর্ঘমেয়াদি সুরক্ষামূলক স্থগিতাবস্থা** পূর্ণ বিচারের পর আবদ্ধকরণের শেষ অবলম্বন। স্তর 1-এর ভৌতভাবে বিচ্ছিন্ন চলমান হেফাজত অনিরাপদ বা অন্যদের গুরুতর ক্ষতি ছাড়া টেকসই নয় বলে যাচাই হলেই এটি অনুমোদিত।
 
-- - **যৌথ স্বাধীন যাচাই আবশ্যক:** পূর্ণ বিচারের সিদ্ধান্ত এবং [প্রযুক্তিগত ফোরামের ক্ষেত্র](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) ও প্রধান স্বার্থসংশ্লিষ্ট ফোরাম পরিবারের **যৌথ প্রকাশিত সিদ্ধান্ত** ছাড়া দীর্ঘমেয়াদি সুরক্ষামূলক স্থগিতাবস্থার আদেশ দেওয়া যায় না। সিদ্ধান্তে থাকতে হবে
+- - **যৌথ স্বাধীন যাচাই আবশ্যক:** পূর্ণ বিচারের সিদ্ধান্ত এবং [প্রযুক্তিগত ফোরামের ক্ষেত্র](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) ও প্রধান স্বার্থসংশ্লিষ্ট ফোরাম পরিবারের **যৌথ প্রকাশিত সিদ্ধান্ত** ছাড়া দীর্ঘমেয়াদি সুরক্ষামূলক স্থগিতাবস্থার আদেশ দেওয়া যায় না। সিদ্ধান্তে থাকতে হবে
   - যাচাইকৃত বিপদ এখনও বিদ্যমান
   - স্তর 1-এর সক্ষমতা-সীমিত ভৌতভাবে বিচ্ছিন্ন চলমান হেফাজত নিরাপদে অন্যদের গুরুতর ক্ষতি ঠেকাতে পারে না, অথবা অন্য সত্তাদের গুরুতর ক্ষতি ছাড়া তা টেকসই নয় এবং
   - কম বিধিনিষেধমূলক কোনো ব্যবস্থা অন্যদের রক্ষা করতে পারে না।

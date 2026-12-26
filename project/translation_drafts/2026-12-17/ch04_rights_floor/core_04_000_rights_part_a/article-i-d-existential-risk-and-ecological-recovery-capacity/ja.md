@@ -51,7 +51,7 @@
   - 監視により不可逆的な害の前に中断できるほど早く因果経路を検知でき、名指しされた主体が中断の権限と実際の能力を持つこと。
   責任は継続し、新たな重要証拠、拡張、リスクに応じた間隔で再度満たさなければならない。満たさなければ活動は不適合で、結果は [不遵守認定、違反認定および当事者適格](subcore_03.020_definition_integrity.md#5-non-compliance-findings-violation-findings-and-standing) に従う。本条の認可、継続、拡張の各決定は [実質的に拘束する行為](definitions/governance_architecture.md#defa-s33-materially-binding-act) である。その [行為記録](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) は行為者の立証と審査者の評価を結び、不確実性、前提、証拠の限界、意見の相違、重大な不足を明示しなければならない。
 - 現在の利益の限界。現在の利益は、未来の感覚ある存在、回復に不可欠なシステム、生命を支える生態条件を文明規模または生存に重大な害に不均衡にさらすことを正当化しない。いかなる規模の自然生態系も [生態系回復能力](definitions/ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity) の不可逆的喪失にさらしてはならない。
-- 明示する措置。認可、継続、拡張を求める者は [採択文書](core_22.000_amendment_ratification.md#122-adoption-document) または採択範囲に組み込まれた実施文書に、具体的な削減、上限設定、中断措置を記載する。[環境前提条件](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) の要因として気候システムへの害も含む。措置はリスクの規模に見合わなければならない。
+- 明示する措置。認可、継続、拡張を求める者は [採択文書](core_20.000_amendment_ratification.md#122-adoption-document) または採択範囲に組み込まれた実施文書に、具体的な削減、上限設定、中断措置を記載する。[環境前提条件](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) の要因として気候システムへの害も含む。措置はリスクの規模に見合わなければならない。
   - 本条は数値目標を定めない。
   - 第I-B条は足跡の測定規則であり、それだけでは削減を要求しない。
   - 信頼できるリスク経路が開いたままこれらの措置なしに継続することは不適合である。
@@ -66,7 +66,7 @@
     - その取り分を発生源間で公正に分け、有感的存在の生存に必要なものを優先しなければならない。
     - 日付のある段階を設け、毎年総量を報告し、証拠が求める場合は厳しくしなければならない。
   - 限界の利用
-    - 限界は損害税、直接規制、許可市場、またはその組合せで実施する。許可市場は [環境許可市場](subcore_18.010_taxation.md#47-environmental-permit-markets) の保障措置を満たさなければならない。
+    - 限界は損害税、直接規制、許可市場、またはその組合せで実施する。許可市場は [環境許可市場](subcore_17.010_taxation.md#47-environmental-permit-markets) の保障措置を満たさなければならない。
     - 害の許可ではない。限界内であっても、憲法や議会の規則が禁じる害が合法になることはない。
     - ここでは数値を定めない。本条は限界を要求し、その量は証拠に従えるよう定めない。
   - 他の累積する危険。多くの発生源が加わり、存在に関わるリスクへの信頼できる因果経路を生む他の危険にも同じ規則を適用する。

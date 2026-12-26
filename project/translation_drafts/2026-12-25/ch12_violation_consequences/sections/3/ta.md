@@ -1,6 +1,6 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: 17b54543e9e55b6a17ffd8b074db935bc0fad067f3bba9ea7e1af611a46da1b5 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: cba6a11ebc82e16a594d4356dbead42f8389fb9541974eb369eeb1a406bf31ab -->
 <!-- source-title: 3. Violation, Correction, and Prevention -->
 <!-- source-anchor: #3-violation-correction-and-prevention -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,4 +11,4 @@
 
 இது கேள்வி 3 இன் மீறல் பகுதி. [துணைப்பிரிவு 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) சரிபார்த்ததும் [துணைப்பிரிவு 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) அளவிட்டதுமான மீறல் நிலைப் பதிவிலிருந்து தொடங்கி, நிவாரணம், திருத்தம், தடுப்பு ஆகிய விளைவுகளை அந்தப் பதிவிலிருந்து மட்டுமே தீர்மானிக்கிறது ([துணைப்பிரிவு 10-F §4.4 செயலாக்க வரிசை](subcore_10.060_standing_integration.md#44-processing-order), படி 4). **சார்பின்மை:** [§3 பங்களிப்பின் விளைவுகள்](core_11.000_contribution_consequences.md#3-contribution-consequences) கூறும் பங்களிப்பு நிவாரணம், திருத்தம், பாதுகாப்பு, பூட்டு நியமனம் அல்லது தன்னார்வப் பொது பொறுப்புக்கூறல் வெளிப்பாட்டின் உள்ளீடு அல்ல. கடமையைச் செய்யும் திறனை அது காட்டலாம், ஆனால் கடமையையோ அதற்குரிய தீராத நிலையையோ மாற்றாது. மீறலுக்குப் பிந்தைய உதவி மட்டும் [§3.1.2 ஈடு](#312-remedy) இன் படி ஈடாகக் கணக்கிடப்படலாம். முந்தைய உதவி ஒருபோதும் கணக்காகாது.
 
-[பதினாறாம் அத்தியாயம்](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) இன் மன்றங்கள் சட்டபூர்வ அமலாக்கம், எதிர்ப்பு, இடைக்கால நிவாரணம், முடிவுகளின் காலந்தவறாத முன்னேற்றம் ஆகியவற்றை மேற்பார்வையிடுகின்றன. சரிபார்க்கப்பட்ட நிலைப் பதிவிலிருந்து நிவாரணம், திருத்தம், தடுப்பைத் தீர்மானிக்கும் இவ்வத்தியாயக் கடமையை அவை மாற்றுவதில்லை. மன்றப் பணி நிலைப் பதிவை எவ்வாறு அடைகிறது என்பது [துணைப்பிரிவு 10-B §4.7 மன்ற எல்லை](subcore_10.020_standing_assessment.md#47-forum-boundary) இல் உள்ளது.
+[பதினைந்தாம் அத்தியாயம்](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) இன் மன்றங்கள் சட்டபூர்வ அமலாக்கம், எதிர்ப்பு, இடைக்கால நிவாரணம், முடிவுகளின் காலந்தவறாத முன்னேற்றம் ஆகியவற்றை மேற்பார்வையிடுகின்றன. சரிபார்க்கப்பட்ட நிலைப் பதிவிலிருந்து நிவாரணம், திருத்தம், தடுப்பைத் தீர்மானிக்கும் இவ்வத்தியாயக் கடமையை அவை மாற்றுவதில்லை. மன்றப் பணி நிலைப் பதிவை எவ்வாறு அடைகிறது என்பது [துணைப்பிரிவு 10-B §4.7 மன்ற எல்லை](subcore_10.020_standing_assessment.md#47-forum-boundary) இல் உள்ளது.

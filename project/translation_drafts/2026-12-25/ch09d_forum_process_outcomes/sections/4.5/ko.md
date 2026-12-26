@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: 3a256a1039d7152d7e9a5b13341424b4338407bf67b32913c839dfc6b5ac737f -->
-<!-- canonical-section-sha256: 95d86e5a6a2f10358bcd523bf5e54cf856546ca4613644238ea725afa3f97fd9 -->
+<!-- canonical-section-sha256: e933fedf65c401a588551424fd26cb2032e4c158648ed4b0000183e1b28b8f45 -->
 <!-- source-title: 4.5 Effects of Denial and Revocation for an Institution -->
 <!-- source-anchor: #45-effects-of-denial-and-revocation-for-an-institution -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -28,7 +28,7 @@
 
 그 기구만 정지, 관리인 선임, 구조적 분리 또는 해산을 결정한다. 이 파일은 이를 만들지 않는다.
    - **지명된 존재 관할 기구로:** 지적 사항이 진정성 없는 직위자나 존재가 기관을 이용해 위반한 사실에 근거하면 주도 기구는 그 존재를 관할하는 기구에도 사실을 회부한다.
-   - **잠금 또는 잠정 보류로:** 검증된 위반은 [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks)에 따른 기관 권한 지위 잠금으로 보낸다. [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold)의 사유만 충족하면 [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)의 절차를 따른다. 보류는 그 존재의 권한에 적용되며 기관에는 적용되지 않는다.
+   - **잠금 또는 잠정 보류로:** 검증된 위반은 [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks)에 따른 기관 권한 지위 잠금으로 보낸다. [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold)의 사유만 충족하면 [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)의 절차를 따른다. 보류는 그 존재의 권한에 적용되며 기관에는 적용되지 않는다.
 6. **지위:** 오직 [Subcore 9-F §6 Relationship to Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing)을 통해서만 적용된다. 최초 인증 거부에도 동일하며 그 지적 사항은 다른 결과와 같은 조건으로 [Subcore 9-F §6.2 Every Certification Outcome](subcore_09.060_institutional_alignment_certification_records_recertification.md#62-every-certification-outcome)의 입력이 될 수 있다.
 
 미인증 기관은 존속하고 기관 헌장을 공개하며 운영하고 하위 본문 8-D §4.4.5(*영구 금지 아님*)에 따라 재신청할 수 있다. 새로운 실질적 권한은 재인증으로 승인될 때까지 행사할 수 없다([Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority)).

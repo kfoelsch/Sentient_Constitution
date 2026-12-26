@@ -8,7 +8,7 @@
 - Источник: [Subcore 7-I §7.1 Кто является крупным субъектом влияния](../../../../subcore_07.090_public_disclosure_office.md#71-who-is-a-major-influencer) (S7-I §7.1), где устанавливаются пороговые значения.
 - Последующие положения:
   - [Subcore 7-I §7.2 Запись о крупном субъекте влияния](../../../../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record) (S7-I §7.2); и
-  - [Subcore 17-D §4 Классы хранения и физическое резервное копирование](../../../../subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup), где запись о крупном субъекте влияния отнесена к Существенным записям.
+  - [Subcore 15-D §4 Классы хранения и физическое резервное копирование](../../../../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup), где запись о крупном субъекте влияния отнесена к Существенным записям.
 - Компонент кластера: [Архитектура управления, децентрализация и концентрация](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Читать вместе с:
   - [Заинтересованная сторона](../../../../definitions/governance_architecture.md#defa-s46-interested-party),

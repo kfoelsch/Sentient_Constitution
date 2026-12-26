@@ -1,6 +1,6 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: a65cee7fa5f3886c663598e35f2f2561e5b6ab90cadc4ed5ee58dd8c35b1412f -->
-<!-- canonical-section-sha256: 0879c91b0476429d6f426e21e753ea9db7612e125b0b00e57b4ea59f9a796226 -->
+<!-- source-file-sha256: 9ffb8721f5749e24001a2a2d6a1cfe664ff0c7f0f5e081d97b2040032968904e -->
+<!-- canonical-section-sha256: 96697e184208164cb5dc1f729969b81762c71e07fa63b6ad5e958db96c8dfa11 -->
 <!-- source-title: 4.5 Practice Licenses and Practice Clearances -->
 <!-- source-anchor: #45-practice-licenses-and-practice-clearances -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,14 +19,14 @@
   - **Constatação de risco (Gabinete de Risco Público):**
     - **Em que se baseia a constatação:**
       - [Subnúcleo 7-E Gabinete de Risco Público](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) publicou uma constatação de risco para uma família definida de atos.
-      - A constatação aplica as normas compartilhadas de medição mantidas por [Capítulo Dezessete §3.2 Domínios dos fóruns técnicos](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) sob **CF-16.440** (*fóruns técnicos especializados e câmaras especializadas*).
+      - A constatação aplica as normas compartilhadas de medição mantidas por [Capítulo Dezesseis §3.2 Domínios dos fóruns técnicos](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) sob **CF-15.440** (*fóruns técnicos especializados e câmaras especializadas*).
       - A constatação indica a confiança do gabinete segundo [Subnúcleo 7-D §5 escala de confiança](subcore_07.040_public_information_office.md#5-the-confidence-ladder).
     - **O que a constatação diz e faz:**
       - Indica que os atos apresentam um caminho causal plausível (uma rota crível e rastreável do ato ao dano) para o dano a um ser senciente que não pode julgar o risco nem evitá-lo, e informa sua gravidade.
       - Avalia, para cada ato listado e nível de prática, se divulgação, registro, título protegido, dever da parte operadora que acolhe ou emprega, ou supervisão de aprendizes protegeriam os que estão em risco.
       - A constatação é uma avaliação, por si só nada exige nem restringe ninguém.
   - **Competência e nível de prática (fórum técnico):**
-    - Um fórum técnico especializado sob [Capítulo Dezessete §3.2 Domínios dos fóruns técnicos](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) indica a competência exigida pelos atos e nomeia o nível de prática.
+    - Um fórum técnico especializado sob [Capítulo Dezesseis §3.2 Domínios dos fóruns técnicos](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) indica a competência exigida pelos atos e nomeia o nível de prática.
     - Só indica licença quando a constatação mostra dano corporal grave ou irreversível, como em cirurgia ou trabalho elétrico.
     - Indica autorização quando a constatação mostra dano real, porém menor, como queimaduras químicas ou infecção na cosmetologia ou doenças transmitidas por alimentos em seu manuseio.
 - **Os testes e a revisão:**
@@ -45,7 +45,7 @@
     - **Revisões perdidas e alteradas:**
       - **Revisão perdida:** Uma revisão perdida nunca encerra ou reduz o requisito, nem o renova por padrão ([Capítulo Dois §15.7 Escalonamento de prazos perdidos](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate)):
         - o requisito permanece e qualquer ser senciente sujeito a ele pode contestá-lo nesse intervalo;
-        - a revisão passa imediatamente pela linha de transferência do gabinete segundo [Capítulo Vinte §8 Continuidade das funções públicas e transferência](core_20.000_governance.md#8-continuity-of-public-functions-and-handover), sem necessidade de ordem;
+        - a revisão passa imediatamente pela linha de transferência do gabinete segundo [Capítulo Dezenove §8 Continuidade das funções públicas e transferência](core_18.000_governance.md#8-continuity-of-public-functions-and-handover), sem necessidade de ordem;
         - qualquer ser senciente afetado, inclusive quem deve ter a licença ou autorização, pode apontar a omissão, e uma disputa sobre a transferência vai a um fórum, e
         - a omissão é publicada e, constatada negligência ou outra conduta indevida, seguem consequências de posição para o gabinete e os responsáveis.
       - Se a nova constatação for menor porque o dano é menos grave ou uma medida mais leve agora protegeria os que estão em risco, o requisito é reduzido de acordo, a autorização ou a nenhum. Se for maior, a entidade só pode elevá-lo pela via publicada.

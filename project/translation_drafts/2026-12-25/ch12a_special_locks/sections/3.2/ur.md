@@ -22,7 +22,7 @@
   - متاثرہ نظام، ادارے یا محدود فیصلہ سازی میں [مفاد رکھنے والے کا وزن](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) اور [مفاد رکھنے والوں کا پابند انتخاب](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice) کے تحت مماثل شرکت کے راستے۔
 - **بذات خود محدود نہیں کرتی:**
   - [مفاد رکھنے والا](definitions/collective_choice_and_association.md#defp-s61-stakeholder) کی حیثیت یا اس بات کی پہچان کہ حساس وجود مادی طور پر متاثر ہے؛
-  - [باب بیستم §6.1 استحقاق اور اہلیت](core_20.000_governance.md#61-entitlement-and-eligibility) کے تحت **حکمرانی میں ووٹنگ** کا راستہ، **بنیادی آئینی انتخاب** یا جواز کے طریقے سے مماثل پابند اجتماعی انتخاب؛
+  - [باب انیستم §6.1 استحقاق اور اہلیت](core_18.000_governance.md#61-entitlement-and-eligibility) کے تحت **حکمرانی میں ووٹنگ** کا راستہ، **بنیادی آئینی انتخاب** یا جواز کے طریقے سے مماثل پابند اجتماعی انتخاب؛
   - حقوق کی کم از کم حدیں، بقا کے لیے اہم رسائی یا آئین کے لازم حساب جانچ، اعتراض اور تلافی کے راستے۔
 
 **خطرہ اور محفوظ مفادات:**

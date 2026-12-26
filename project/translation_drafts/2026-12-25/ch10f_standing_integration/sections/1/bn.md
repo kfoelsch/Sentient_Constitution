@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 49f645030920b11f2b721a885aff1d23f1fb3adb6e56fcbc25ca1f2389e8038b -->
-<!-- canonical-section-sha256: 3db473e6600765c097db93deb06e23fcb8497587d12ad4c544cc5e9d9edb75c5 -->
+<!-- source-file-sha256: b0e50d974aad8a2dca24f0a82fd224d9bcecdc653fed7e81e84ce673043bfbe8 -->
+<!-- canonical-section-sha256: 2554df40a87f4e8a6eae4e04967353d200da97cecf724766ab9a3638e807e029 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -35,7 +35,7 @@
   - [ত্রয়োদশ অধ্যায়](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) চূড়ান্ত অবস্থান প্রভাব, পুনরুদ্ধার ও প্রয়োগ ধারণ করে।
 - লঙ্ঘন অক্ষের যোগ্য 7–9 স্তরের অবস্থান নথি [চতুর্দশ অধ্যায়](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)-তে যায়, যা শুধু সংবিধানবিরোধী অসদাচরণ নির্ধারণ (ACMD) স্থির করে।
   - কোনো মামলা [উপমূল 14-A §3 ধরনের প্রয়োগ ও মানদণ্ড প্রেরণ](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity)-এর আক্রমণ শ্রেণির মতো হলে এই ফাইল কেবল যাচাইকৃত অবস্থান নথির ভিত্তিতে সত্তাকে শর্তাধীন পথ থেকে বিরত রাখা হবে কি না স্থির করে। চতুর্দশ অধ্যায় পৃথকভাবে ACMD স্থির করে।
-- [ষোড়শ অধ্যায়](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)-এর ফোরামগুলো এই সিদ্ধান্ত তদারক করে। প্রক্রিয়ার ভুল বা গুরুত্বপূর্ণ নতুন তথ্য যাচাই করলে ফোরাম অবস্থান নথি সরিয়ে রাখতে বা হালনাগাদ, সংশোধন বা প্রতিস্থাপনের নির্দেশ দিতে পারে ([§3.5 পরিবর্তন কেবল দশম অধ্যায়ের মাধ্যমে](#35-changes-come-only-through-chapter-ten))।
+- [পঞ্চদশ অধ্যায়](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)-এর ফোরামগুলো এই সিদ্ধান্ত তদারক করে। প্রক্রিয়ার ভুল বা গুরুত্বপূর্ণ নতুন তথ্য যাচাই করলে ফোরাম অবস্থান নথি সরিয়ে রাখতে বা হালনাগাদ, সংশোধন বা প্রতিস্থাপনের নির্দেশ দিতে পারে ([§3.5 পরিবর্তন কেবল দশম অধ্যায়ের মাধ্যমে](#35-changes-come-only-through-chapter-ten))।
 
 **পরিসর:** এই ফাইল এই ক্রমে কাজ করে এবং [§4.4 প্রক্রিয়াকরণের ক্রম](#44-processing-order) পূর্ণ ক্রম নির্ধারণ করে।
 

@@ -1,6 +1,6 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 58ad0dd390c35a7f48584357beee2da372545bfc1829c8aabf43b3a0d17afe79 -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: cc2ce7e0e9cfc4ffebaf0ecc5be1eccefb6eef9cba4f690f6198e70fbd1d6315 -->
 <!-- source-title: SUBCORE 14-A: ANTI-CONSTITUTIONAL MISCONDUCT — PATTERN APPLICATIONS AND CRITERIA ROUTING -->
 <!-- source-anchor: #subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -15,7 +15,7 @@
 > - **स्थानांतरण-रोधी नियम:** उपमूल 14-A अध्याय चौदह के ACMD मानदंड, लागू होने के नियम या उचित प्रक्रिया सुरक्षा नहीं दोहराता। संचालन संबंधी मंच, प्रणालियों और संस्थाओं की यांत्रिकी उनके स्वामी अध्यायों में रहती है।
 >
 > **ऊपरी पाठ:** [अध्याय चौदह](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*पदनाम मानदंड और सुरक्षाएँ*); जहाँ उल्लिखित हो वहाँ उपमूल 10-F प्रश्न 3 के नियंत्रित मार्ग लॉक का दोहरा स्तर प्रतिबिंब।
-> **अधोप्रवाह:** अंतिम ACMD के बाद उपमूल 10-F में स्थिति प्रभाव एकीकरण, अध्याय सोलह में मंच मार्गनिर्देशन और प्रमाणीकरण।
+> **अधोप्रवाह:** अंतिम ACMD के बाद उपमूल 10-F में स्थिति प्रभाव एकीकरण, अध्याय पंद्रह में मंच मार्गनिर्देशन और प्रमाणीकरण।
 
 </details>
 

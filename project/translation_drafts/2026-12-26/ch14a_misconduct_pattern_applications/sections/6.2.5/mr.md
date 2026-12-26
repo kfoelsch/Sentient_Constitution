@@ -1,6 +1,6 @@
 <!-- locale: mr -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: e6df1413c02762fc595acdaed0e763f48a5f245611b087b2270959fb611122ba -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: fb5a615f1f16810f237b559b8f3e0ab99da90219cddc6c157d5d735cfa2ea81e -->
 <!-- source-title: 6.2.5 Independent Preservation and Review -->
 <!-- source-anchor: #625-independent-preservation-and-review -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -43,4 +43,4 @@
 - बाह्य पक्षांचा सहभाग; किंवा
 - स्वन्यायास प्रतिबंध करणारी पर्यायी व्यवस्था.
 
-सोळावे प्रकरण, **CF-16.435** (*स्वतंत्र तपास सेवा व अभियोजन दुवा*) आणि स्वीकारलेली अंमलबजावणी याची पद्धत सांगतात.
+पंधरावे प्रकरण, **CF-15.435** (*स्वतंत्र तपास सेवा व अभियोजन दुवा*) आणि स्वीकारलेली अंमलबजावणी याची पद्धत सांगतात.

@@ -1,6 +1,6 @@
 <!-- locale: id -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 47e988b78087fab60a96580a2a272f1a0229ad776b8a90f8e8f1e2461f5582bc -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: 87e6f3ddab6b2a469bb480f8a1a20402f48d74afc69c9901ef35f68c9f019d52 -->
 <!-- source-title: 6.2.3 Material Links -->
 <!-- source-anchor: #623-material-links -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -18,4 +18,4 @@ Perilaku termasuk dalam cakupan hanya jika terkait secara material dengan satu a
   - penguasaan sistem, ketergantungan karena konflik, pertukaran manfaat korup, tekanan perintah yang tidak patut, atau perlindungan diri institusional;
 - **Hak terhalang dan penyelidikan ditolak:**
   - hak menggugat yang terhalang, koreksi tertunda hingga melampaui pemulihan praktis, penurunan Batas Minimum Hak, pelaporan terlindungi yang terhambat, atau penegakan atau pemulihan yang dilemahkan secara selektif;
-  - penolakan mengaktifkan penyelidikan independen, transfer, penugasan bersama, partisipasi eksternal, atau cadangan antarpenghakiman diri jika Bab Enam Belas, **CF-16.435** (*Antarmuka layanan penyelidikan independen dan penuntutan*), atau pelaksanaan yang diadopsi mewajibkannya.
+  - penolakan mengaktifkan penyelidikan independen, transfer, penugasan bersama, partisipasi eksternal, atau cadangan antarpenghakiman diri jika Bab Lima belas, **CF-15.435** (*Antarmuka layanan penyelidikan independen dan penuntutan*), atau pelaksanaan yang diadopsi mewajibkannya.

@@ -1,6 +1,6 @@
 <!-- locale: fa -->
 <!-- source-file-sha256: d546e92010abc7c4f4348ec9375a6d4fc14f9f632c54494d8b49f5acaf1b76f6 -->
-<!-- canonical-section-sha256: 1bfcefc4420c9cc513ffe972cb6fcd776cee9f95e5bb6544f0534ad930bbca1f -->
+<!-- canonical-section-sha256: 45a1eafa2febb7d60f34213a8605dd690a7dfb0d8cc0e212781929044c3f4d40 -->
 <!-- source-title: Article XXXII-A: Non-Entrenchment and Revisability -->
 <!-- source-anchor: #article-xxxii-a-non-entrenchment-and-revisability -->
 
@@ -25,8 +25,8 @@
 
 سازوکارهای مهم حکمرانی و تخصیص باید طبق برنامه‌های منتشرشده و معیارهای آشکار برای ذی‌نفعان درباره ادامه یا جایگزینی، دوباره اعتبارسنجی شوند و نباید نامحدود رها شوند:
 
-- **انطباق عملیاتی:** طبق **دوره بازبینی** متناسب با رده در [Chapter Seventeen §5 Review Cadence](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence): گواهی هر ۳ ماه برای A، هر ۶ ماه برای B، هر سال برای C، هر دو سال برای L و هر سه سال برای P، با ممیزی در نیمه هر چرخه.
+- **انطباق عملیاتی:** طبق **دوره بازبینی** متناسب با رده در [Chapter Sixteen §5 Review Cadence](core_15.000_forum_families_escalation_timeliness_support.md#review-cadence): گواهی هر ۳ ماه برای A، هر ۶ ماه برای B، هر سال برای C، هر دو سال برای L و هر سه سال برای P، با ممیزی در نیمه هر چرخه.
 - **طراحی نهادی و روش‌ها:** نهادهای مستقل در هر **فاصله بازبینی روش** طبق [Chapter Seven §6.4 Audit and Challenge](core_07.000_independent_bodies.md#64-audit-and-challenge) بازبینی می‌شوند.
 - **معیارهای شفاف ادامه:** هر سازوکار باید معیارهای روشن و قابل مشاهده برای ذی‌نفعان درباره ادامه، اصلاح یا جایگزینی منتشر کند.
 
-**بازبینی سریع:** هرگاه شواهدی از فشار برای تسخیر،طرد ذی‌نفعان، تضعیف حق اعتراض یا عملکرد به‌طور مادی ناکافی نشان دهد، اعتبارسنجی باید سریع شود. نهاد مورد بازبینی نباید کنترل کند که بازبینی تسریع شود یا چگونه پایان یابد. هر طرف متأثر، گزارشگر برخوردار از حمایت، یا گروه خودسازمان‌یافته طبق [Chapter Two §16.4 Aligned Self-Organization](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) می‌تواند مدرک ارائه کند. خانواده انجمن‌های **درستی** احراز وضعیت، بازاعتبارسنجی سریع و تصمیم درباره ادامه یا جایگزینی را هدایت می‌کند؛ اگر خودِ درستی مورد بازبینی باشد، زوج‌های پشتیبان [Chapter Sixteen §6.3 Cross-Forum Anti-Self-Judging Rule](core_16.000_forum.md#63-cross-forum-anti-self-judging-rule) اعمال می‌شود. نهاد مورد بازبینی باید سوابق عملکرد سازوکار را ارائه کند و می‌تواند مدرک بدهد، اما نباید احراز محرک، بازاعتبارسنجی یا تصمیم را کنترل کند؛ بنگرید به [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body).
+**بازبینی سریع:** هرگاه شواهدی از فشار برای تسخیر،طرد ذی‌نفعان، تضعیف حق اعتراض یا عملکرد به‌طور مادی ناکافی نشان دهد، اعتبارسنجی باید سریع شود. نهاد مورد بازبینی نباید کنترل کند که بازبینی تسریع شود یا چگونه پایان یابد. هر طرف متأثر، گزارشگر برخوردار از حمایت، یا گروه خودسازمان‌یافته طبق [Chapter Two §16.4 Aligned Self-Organization](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) می‌تواند مدرک ارائه کند. خانواده انجمن‌های **درستی** احراز وضعیت، بازاعتبارسنجی سریع و تصمیم درباره ادامه یا جایگزینی را هدایت می‌کند؛ اگر خودِ درستی مورد بازبینی باشد، زوج‌های پشتیبان [Chapter Fifteen §6.3 Cross-Forum Anti-Self-Judging Rule](core_15.000_forum.md#63-cross-forum-anti-self-judging-rule) اعمال می‌شود. نهاد مورد بازبینی باید سوابق عملکرد سازوکار را ارائه کند و می‌تواند مدرک بدهد، اما نباید احراز محرک، بازاعتبارسنجی یا تصمیم را کنترل کند؛ بنگرید به [Chapter Fifteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_15.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body).

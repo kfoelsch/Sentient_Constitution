@@ -5,7 +5,7 @@
 <details>
 <summary><strong>履歴</strong></summary>
 
-- 所管：[第十七章 §5 適時解決、重要度階層、遅延防止の規律](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)（17.000 §5）。数値は[サブコア17-B §3 段階目標と外側限界](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)に記載されています。
+- 所管：[第十六章 §5 適時解決、重要度階層、遅延防止の規律](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)（16.000 §5）。数値は[サブコア16-B §3 段階目標と外側限界](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)に記載されています。
 - クラスター構成要素：なし。
 - 次を併せて読むこと：
   - [重要性](materiality_and_scrutiny.md#defo-s16-materiality)、
@@ -25,10 +25,10 @@
     - **抗弁にならないもの：** 認証案件の階層は、推定上、そのクラスと一致します。
   - **対象外：**
     - 固有の定義を持つシステムまたは機関のクラス自体、または
-    - 各階層の数値（[サブコア17-B §3 段階目標と外側限界](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)に規定）—
+    - 各階層の数値（[サブコア16-B §3 段階目標と外側限界](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)に規定）—
     これらはこの項目ではなく、それぞれ固有の定義に属します。
   - **依存先：** [重要性](materiality_and_scrutiny.md#defo-s16-materiality)。
-  - 階層は[第十七章 §5 適時解決、重要度階層、遅延防止の規律](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)に定められています。この項目が示すのは第3章における意味のみです。
+  - 階層は[第十六章 §5 適時解決、重要度階層、遅延防止の規律](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)に定められています。この項目が示すのは第3章における意味のみです。
 <a id="materiality-tier-a"></a>
 - **測定と評価**
   - **主要測定：** [継続性測定体系](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *意識ある存在とシステムは、生態学的に、確実に、そして障害時にも存続できるか。*

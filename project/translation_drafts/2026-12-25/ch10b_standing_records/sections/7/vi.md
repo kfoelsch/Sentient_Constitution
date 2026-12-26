@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 5db5d6afd71815375ea3b1e0aa84709f4d77442a04b82dd11707ed62637ebc76 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: 510c8e147dd75d64fdbf5447182895a0d10263efe0a0dacf13c04936a7b57a07 -->
 <!-- source-title: 7. Record Custody and Opening Authority -->
 <!-- source-anchor: #7-record-custody-and-opening-authority -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -38,10 +38,10 @@
     - [Tiểu lõi 6-A §7 Danh mục Ghế — Kiểu Vai trò và Ranh giới Vận hành](subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries) — bốn ghế hồ sơ là loại 1–4, với quy tắc sai ghế.
   - **Điều tra và dự phòng:**
     - [Tiểu lõi 6-A §9 Không Tự Điều tra](subcore_06.010_constitutional_lanes.md#9-no-self-investigation) và
-    - **CF-16.435 §9** (*Hồ sơ, Chuyển tuyến và Đường Dự phòng*) để chuyển kết luận đã xác minh;
-    - [Tiểu lõi 16-A — §6 Giới hạn Thẩm quyền Ban đầu](subcore_16.010_forum_intake_default_venue.md#6-lead-default-limits) (S16-A §7) (*dự phòng chống tự xét*);
+    - **CF-15.435 §9** (*Hồ sơ, Chuyển tuyến và Đường Dự phòng*) để chuyển kết luận đã xác minh;
+    - [Tiểu lõi 15-A — §6 Giới hạn Thẩm quyền Ban đầu](subcore_15.010_forum_intake_default_venue.md#6-lead-default-limits) (S15-A §7) (*dự phòng chống tự xét*);
   - **Quản hộ:**
-    - [CS-20.305 §10 Hành động Quy thuộc Kiểm tra được](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) (*ai cho phép; nhật ký không là Hồ sơ Địa vị*);
+    - [CS-19.305 §10 Hành động Quy thuộc Kiểm tra được](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) (*ai cho phép; nhật ký không là Hồ sơ Địa vị*);
     - [Chương Hai §16.5](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) (2.040 §16.5) (*dừng, từ chối, ghi, chuyển cấp*).
 - Hạ nguồn: [§8](#8-handling-a-standing-record) (*việc của người giữ sau khi xác định lưu giữ*); [Tiểu lõi 10-D §3 Câu hỏi 2 chỉ đo Hồ sơ được ghi theo mục này và §8](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it); [Tiểu lõi 10-F Tích hợp Địa vị](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*tác động Câu hỏi 3 truy được về hồ sơ quy thuộc*).
 

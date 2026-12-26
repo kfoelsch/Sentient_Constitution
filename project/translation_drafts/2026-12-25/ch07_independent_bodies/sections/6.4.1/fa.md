@@ -1,6 +1,6 @@
 <!-- locale: fa -->
 <!-- source-file-sha256: 9afd6b9242c04da1b47bbc495a89a8182bc279127cc66e6f36f213d09c10ed8d -->
-<!-- canonical-section-sha256: 90393c2035946d8b9673e7710e3815092b085d8bbee875be28459f2c768924c8 -->
+<!-- canonical-section-sha256: 0162257fea0ff8032119025324c20a8ba9cd84349d23371e26d9ae2ce180a843 -->
 <!-- source-title: 6.4.1 Audits -->
 <!-- source-anchor: #641-audits -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -9,6 +9,6 @@
 
 نهاد طبق برنامه رده نهادی‌اش بررسی می‌شود و دو حسابرسی مستقل به آن افزوده می‌شود.
 
-- **طبق برنامه رده:** هر نهاد مستقل طبق تقویم رده خود در [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (*آهنگ بازبینی*) گواهی و حسابرسی می‌شود: گواهی کامل در هر فاصله گواهی و حسابرسی مالی، منابع یا ویژه تا میانه دوره حسابرسی. حسابرسی‌های زیر به برنامه افزوده می‌شوند و جایگزین آن نیستند.
+- **طبق برنامه رده:** هر نهاد مستقل طبق تقویم رده خود در [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_15.000_forum_families_escalation_timeliness_support.md#review-cadence) (*آهنگ بازبینی*) گواهی و حسابرسی می‌شود: گواهی کامل در هر فاصله گواهی و حسابرسی مالی، منابع یا ویژه تا میانه دوره حسابرسی. حسابرسی‌های زیر به برنامه افزوده می‌شوند و جایگزین آن نیستند.
 - **حسابرسی مالی:** حسابرس مالی مستقل بیرون از خط کنترل مادی، حساب‌ها را در هر چرخه تأمین مالی یا تا میانه دوره حسابرسی رده، هرکدام زودتر باشد، بررسی می‌کند؛ در صورت منابع مشترک حسابرسی منابع هم انجام می‌شود. نتایج طبق [Subcore 10-B §9.2 Integrity Registrar](subcore_10.020_standing_assessment.md#92-integrity-registrar) به ثبت‌دار سلامت نهادی می‌رود و منتشر می‌شود.
 - **حسابرسی کار:** بازبین مستقل بیرون از تیم انجام‌دهنده، روش‌ها و اقدامات الزام‌آور ماهوی را در هر فاصله بازبینی روش (پیش‌فرض پنج سال) بررسی می‌کند و یافته‌ها و پاسخ نهاد منتشر می‌شوند.

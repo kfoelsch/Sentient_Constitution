@@ -1,6 +1,6 @@
 <!-- locale: mr -->
-<!-- source-file-sha256: 19dc49f589d943683004e815dd98c4928a98b4b292a69f7b06686db009bc30fa -->
-<!-- canonical-section-sha256: 8107d879e454c9a6626b47dab274e0c04454026281bb43e46ced0b9c65d0da02 -->
+<!-- source-file-sha256: 7302e88eb665d84ca5a8e0b76d4eba5cd4ead2cdd2ae286ead227a514aadb793 -->
+<!-- canonical-section-sha256: 2f794a79d4997b966e0697655d19b4e5284a7440bad4db5d6b31d108e933c945 -->
 <!-- source-title: Article XXXIII-G: Non-Compliant Property and Systems; Voluntary Turnover Incentives -->
 <!-- source-anchor: #article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -41,8 +41,8 @@
 स्वीकार संक्रमण च्या व्याप्तीतील कोणत्याही वंचना किंवा प्रोत्साहन कार्यक्रमाने पुढील अटी पूर्ण केल्या पाहिजेत:
 
 - सिद्ध करता येण्याजोगी **Necessity** आणि **Proportionality** राखून किमान-प्रतिबंधक, कालमर्यादित व पुनरावलोकनयोग्य मर्यादा तत्त्व पाळणे;
-- उपायासोबत सूचना व घोषित कारणे देणे; विलंब काटेकोरपणे आवश्यक असल्यास restore-challenge मुदतीत ती पुन्हा देणे (अध्याय 17 §5); तसेच प्रत्यक्ष वापरता येण्याजोगा आव्हानमार्ग ठेवणे;
-- अनुच्छेद VI-C, V-B आणि Substantive Fairness अंतर्गत **भेदभावपूर्ण**, **बहाण्याच्या**, किंवा **निवडक** अंमलबजावणीविरुद्ध संरक्षण ठेवणे. · [किमान निर्बंध, कालबद्ध आणि पुनरावलोकनयोग्य तत्त्व](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) · [17 §5 वेळेवर निराकरण](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) · [मूलभूत न्याय्यता](definitions/community_and_fairness.md#defp-s35-substantive-fairness)
+- उपायासोबत सूचना व घोषित कारणे देणे; विलंब काटेकोरपणे आवश्यक असल्यास restore-challenge मुदतीत ती पुन्हा देणे (अध्याय 16 §5); तसेच प्रत्यक्ष वापरता येण्याजोगा आव्हानमार्ग ठेवणे;
+- अनुच्छेद VI-C, V-B आणि Substantive Fairness अंतर्गत **भेदभावपूर्ण**, **बहाण्याच्या**, किंवा **निवडक** अंमलबजावणीविरुद्ध संरक्षण ठेवणे. · [किमान निर्बंध, कालबद्ध आणि पुनरावलोकनयोग्य तत्त्व](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) · [17 §5 वेळेवर निराकरण](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) · [मूलभूत न्याय्यता](definitions/community_and_fairness.md#defp-s35-substantive-fairness)
 
 वंचना किंवा निर्बंधाचा मुख्य परिणाम दुरुस्ती, पुनर्स्थापना, जतन किंवा पुढील संरक्षणापेक्षा अधिक असल्यास अनुच्छेद XXIX-B (*Restriction Floors*) लागू होतो.
 

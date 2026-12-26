@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
-<!-- canonical-section-sha256: 74e14dd30c436d57888250cd8ad1101c3c82d2bc7d6d589148420585a5e12fad -->
+<!-- source-file-sha256: cd4cbb3584320a1cd07bc8f03d2c51b76c732d19333979afcfe7b628e6387a60 -->
+<!-- canonical-section-sha256: e28eabc595fa339fe83357b32d1efeba94d5f0185193448dfd1234f0cd31360e -->
 <!-- source-title: 6.3.4 Criteria Routing -->
 <!-- source-anchor: #634-criteria-routing -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -17,6 +17,6 @@
 
 [§6.3 포럼 회피 실패와 편향된 패널 참여](#63-forum-recusal-failure-and-biased-panel-participation)은 다음을 **하지 않는다**.
 - 모든 회피 분쟁을 반헌법적 비위 심사 사안으로 만들기, 또는
-- **CF-16.410**(*패널 구성, 공개, 회피 및 적법한 재판부 구성*), **제16장** 또는 **제XXXI-C조**(*헌법 심의기관의 독립성과 외부 심사*)에서 패널 구성 절차를 이전하기.
+- **CF-15.410**(*패널 구성, 공개, 회피 및 적법한 재판부 구성*), **제15장** 또는 **제XXXI-C조**(*헌법 심의기관의 독립성과 외부 심사*)에서 패널 구성 절차를 이전하기.
 
-해당 유형의 평가를 이 파일과 **제16장**의 기존 ACMD 기준, 적법 절차 보호장치 및 **청렴** 우선 분류로 보낸다.
+해당 유형의 평가를 이 파일과 **제15장**의 기존 ACMD 기준, 적법 절차 보호장치 및 **청렴** 우선 분류로 보낸다.

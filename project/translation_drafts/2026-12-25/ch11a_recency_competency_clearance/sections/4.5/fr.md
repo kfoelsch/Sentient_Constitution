@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: a65cee7fa5f3886c663598e35f2f2561e5b6ab90cadc4ed5ee58dd8c35b1412f -->
-<!-- canonical-section-sha256: 0879c91b0476429d6f426e21e753ea9db7612e125b0b00e57b4ea59f9a796226 -->
+<!-- source-file-sha256: 9ffb8721f5749e24001a2a2d6a1cfe664ff0c7f0f5e081d97b2040032968904e -->
+<!-- canonical-section-sha256: 96697e184208164cb5dc1f729969b81762c71e07fa63b6ad5e958db96c8dfa11 -->
 <!-- source-title: 4.5 Practice Licenses and Practice Clearances -->
 <!-- source-anchor: #45-practice-licenses-and-practice-clearances -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,14 +19,14 @@
   - **Constat de risque (Bureau public des risques) :**
     - **Fondement du constat :**
       - [Sous-noyau 7-E Bureau public des risques](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) a publié un constat de risque pour une famille d’actes nommée.
-      - Le constat applique les normes communes de mesure maintenues par [Chapitre Dix-sept §3.2 Domaines des forums techniques](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) au titre de **CF-16.440** (*forums techniques spécialisés et chambres spécialisées*).
+      - Le constat applique les normes communes de mesure maintenues par [Chapitre Seize §3.2 Domaines des forums techniques](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) au titre de **CF-15.440** (*forums techniques spécialisés et chambres spécialisées*).
       - Le constat indique le degré de confiance du bureau sur [Sous-noyau 7-D §5 échelle de confiance](subcore_07.040_public_information_office.md#5-the-confidence-ladder).
     - **Ce que le constat dit et fait :**
       - Le constat indique que les actes comportent une voie causale crédible (un chemin plausible et traçable de l’acte au préjudice) vers un préjudice pour un être sentient incapable de juger ou d’éviter le risque, et précise sa gravité.
       - Pour chaque acte et niveau de pratique listés, le constat évalue si la divulgation, l’enregistrement, un titre protégé, une obligation de la Partie opérante qui accueille ou emploie, ou la supervision des apprenants protégeraient les personnes à risque.
       - Le constat est une évaluation : seul, il n’exige rien et ne restreint personne.
   - **Compétence et niveau de pratique (forum technique) :**
-    - Un forum technique spécialisé au titre de [Chapitre Dix-sept §3.2 Domaines des forums techniques](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) énonce la compétence requise par les actes et nomme le niveau de pratique.
+    - Un forum technique spécialisé au titre de [Chapitre Seize §3.2 Domaines des forums techniques](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) énonce la compétence requise par les actes et nomme le niveau de pratique.
     - Il ne nomme une licence que si le constat montre un préjudice corporel grave ou irréversible, comme en chirurgie ou dans les travaux électriques.
     - Il nomme une habilitation si le préjudice est réel mais moindre, comme les brûlures chimiques ou infections en cosmétologie ou les maladies alimentaires lors de la manipulation des aliments.
 - **Les tests et l’examen :**
@@ -45,7 +45,7 @@
     - **Examens manqués ou modifiés :**
       - **Examen manqué :** un examen manqué ne termine ni ne réduit jamais l’exigence et ne la renouvelle jamais par défaut ([Chapitre Deux §15.7 Transmission des délais manqués](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate)) :
         - l’exigence reste en l’état et tout être sentient lié par elle peut entre-temps la contester ;
-        - l’examen passe immédiatement dans la ligne de relais du bureau selon [Chapitre Vingt §8 Continuité des fonctions publiques et relais](core_20.000_governance.md#8-continuity-of-public-functions-and-handover), sans ordre nécessaire ;
+        - l’examen passe immédiatement dans la ligne de relais du bureau selon [Chapitre Dix-Neuf §8 Continuité des fonctions publiques et relais](core_18.000_governance.md#8-continuity-of-public-functions-and-handover), sans ordre nécessaire ;
         - tout être sentient concerné, y compris celui qui doit détenir la licence ou habilitation, peut signaler le retard, et tout litige de relais va à un forum ; et
         - le retard est publié et, en cas de négligence ou autre faute constatée, des conséquences de statut s’appliquent au bureau et aux titulaires responsables.
       - Si le nouveau constat est inférieur, parce que le préjudice est moindre ou qu’une mesure plus légère protégerait désormais les personnes à risque, l’exigence est réduite à une habilitation ou supprimée. S’il est supérieur, l’organisme ne peut la relever que par la voie publiée.

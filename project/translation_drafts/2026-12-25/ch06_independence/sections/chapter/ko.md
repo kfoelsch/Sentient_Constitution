@@ -16,7 +16,7 @@
 > - 원칙 출처는 기능적 독립 유지를 요구하고 여기의 자리 구조를 가리킨다. [2 §17.3](core_02.050_governance_incentive_application.md#173-separation-of-duties)
 > - 헌장 역할 지도상 기관 자리 배치, 최소 인력, 아홉 자리 유형, 위임 기관 구성과 조사 분리를 정한다. [6-A](subcore_06.010_constitutional_lanes.md#subcore-6-a-seats-and-functional-separation)
 > - 시행 본문은 자리를 배치하고 운영한다. 더 엄격한 요건과 제한된 특별 권한 유형을 추가할 수 있으나 이 장을 좁힐 수 없다. [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) · [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries)
-> - 제8장은 시스템과 기관 인증에, 10-B는 정당성 기록에, 제16장과 포럼 본문은 포럼 절차에 적용한다. 개별 보호를 추가할 수 있으나 약한 대체는 안 된다. [10-B §7.1](subcore_10.020_standing_assessment.md#71-separation-of-duties) · [corpus_forum.md](corpus_forum.md)
+> - 제8장은 시스템과 기관 인증에, 10-B는 정당성 기록에, 제15장과 포럼 본문은 포럼 절차에 적용한다. 개별 보호를 추가할 수 있으나 약한 대체는 안 된다. [10-B §7.1](subcore_10.020_standing_assessment.md#71-separation-of-duties) · [corpus_forum.md](corpus_forum.md)
 >
 > 읽기 순서: [§1](#1-purpose-role-and-scope) → [§2](#2-why-the-jobs-are-separated) → [§3](#3-four-seat-constitutional-requirement) → [§4](#4-independence-conflict-and-control-lines) → [§5](#5-wrong-seat-routing) → [§6](#6-published-placement-vacancy-and-substitution) → [§7](#7-proportional-scaling-and-merged-hosting) → [§8](#8-emergency-and-urgent-action) → [§9](#9-act-records-and-attributable-handoffs) → [§10](#10-relationship-to-later-processes)
 
@@ -44,8 +44,8 @@
 - 하류:
   - [8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation);
   - [10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
-  - [16](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases);
-  - [20](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship);
+  - [16](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases);
+  - [20](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship);
 - 함께 읽기:
   - [2 §19.3](core_02.050_governance_incentive_application.md#193-misalignment-detection);
   - [귀속 가능한 조치](definitions/accountability_and_redress.md#defa-s12-attributable-action);

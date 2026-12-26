@@ -1,6 +1,6 @@
 <!-- locale: bn -->
 <!-- source-file-sha256: 77b0b809e112e26ceb9f823c89818268b3ef9e450f6a0cca8a246be5fd80e108 -->
-<!-- canonical-section-sha256: e5dc73963a552c0d9399340d2437ac07048716f91a780e3bd5540dbefca72adb -->
+<!-- canonical-section-sha256: d71cbe01fb4beff121e2dc5ca29c728471c59695e34626d0f03b8a9e94a68ff2 -->
 <!-- source-title: 3.6 Dissolution Reformation Lock -->
 <!-- source-anchor: #36-dissolution-reformation-lock -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,7 +13,7 @@
 
 **কারণ:** নিচের দুই ধরনের যেকোনো চূড়ান্ত আদেশে বিধিনিষেধ স্থির হয়
 
-- [উপখণ্ড 12-C §9 বিলুপ্তি](subcore_12.030_consequence_orders_dissolution.md#9-dissolution) অনুযায়ী চূড়ান্ত বিলুপ্তির আদেশ, যার মধ্যে **CF-16.445 §6** (*কর্মসম্পাদনের সীমা ও সতর্কতা*) অনুযায়ী বিলুপ্তি বা বিচ্ছেদের সীমা অতিক্রম করা ফোরামের গুটিয়ে নেওয়ার আদেশ রয়েছে; অথবা
+- [উপখণ্ড 12-C §9 বিলুপ্তি](subcore_12.030_consequence_orders_dissolution.md#9-dissolution) অনুযায়ী চূড়ান্ত বিলুপ্তির আদেশ, যার মধ্যে **CF-15.445 §6** (*কর্মসম্পাদনের সীমা ও সতর্কতা*) অনুযায়ী বিলুপ্তি বা বিচ্ছেদের সীমা অতিক্রম করা ফোরামের গুটিয়ে নেওয়ার আদেশ রয়েছে; অথবা
 - [উপখণ্ড 12-C §11 পরিণতি আদেশের অধীনে ব্যবস্থা](subcore_12.030_consequence_orders_dissolution.md#11-systems-under-consequence-orders) অনুযায়ী ব্যবস্থার অবসরের আদেশ।
 
 **বিধিনিষেধ যাদের বিষয়ে:**

@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 49f645030920b11f2b721a885aff1d23f1fb3adb6e56fcbc25ca1f2389e8038b -->
-<!-- canonical-section-sha256: b306ab2bea0ed3f6b138580cfdf0e82951db493b1c7b5f74a9f84b4ac3686f09 -->
+<!-- source-file-sha256: b0e50d974aad8a2dca24f0a82fd224d9bcecdc653fed7e81e84ce673043bfbe8 -->
+<!-- canonical-section-sha256: f8b995ab34ea65fd3ce2492d3f84b96180f7f3a24da124d9715694cb590a96e0 -->
 <!-- source-title: SUBCORE 10-F: STANDING INTEGRATION — QUESTION 3, WHAT FOLLOWS? -->
 <!-- source-anchor: #subcore-10-f-standing-integration--question-3-what-follows -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -30,7 +30,7 @@
   - এই ফাইল (10-F): প্রশ্ন 3-এর উদ্দেশ্য ও ভূমিকা, স্থির উপকরণ, সমন্বয় নথি ও সিদ্ধান্তের ক্রম এবং নির্দেশক সমন্বয় ও সংযুক্তির স্বাভাবিকীকরণ।
 - **পরবর্তী ও অনুসারী উৎস:**
   - পরবর্তী: [একাদশ অধ্যায়](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) (*অবদানের পরিণতি*); [দ্বাদশ অধ্যায়](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (*প্রতিকার, সংশোধন ও তালা*); [ত্রয়োদশ অধ্যায়](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) (*চূড়ান্ত অবস্থান প্রভাব, পুনরুদ্ধার ও প্রয়োগের বাস্তবতা*)।
-  - পরবর্তী উৎস: [চতুর্দশ অধ্যায়](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*কেবল নির্ধারণ*); [ষোড়শ অধ্যায়](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*ফোরাম তদারকি*); [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*প্রতিকার ব্যবস্থা ও প্রতিষ্ঠানের প্রতিকার ক্ষমতা*)।
+  - পরবর্তী উৎস: [চতুর্দশ অধ্যায়](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*কেবল নির্ধারণ*); [পঞ্চদশ অধ্যায়](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*ফোরাম তদারকি*); [CI-18.210](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity) (*প্রতিকার ব্যবস্থা ও প্রতিষ্ঠানের প্রতিকার ক্ষমতা*)।
 - **কর্মিত উদাহরণ:**
   - কর্মিত উদাহরণ (এগুলো কোনো নিয়ম যোগ করে না), [CJS-14.105 প্রয়োগের সংক্ষিপ্ত উদাহরণ](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes)-এর মধ্যে:
     - [CJS-14.105 §10 প্রশ্ন 3 প্রেরণের ধরন](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns); এবং

@@ -1,6 +1,6 @@
 <!-- locale: id -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: 6738cf883371d6e32d325d493bb76158308bcfb077b7f5444a21c8052b05a042 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: 27f81dff128c06538c482f06252acea43b91696dd08adc16957da0ca851c38a2 -->
 <!-- source-title: 3.1.2 Remedy -->
 <!-- source-anchor: #312-remedy -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -26,7 +26,7 @@ Pemulihan juga mengikuti empat aturan ini:
 - **Prioritas:** dahulukan pihak terdampak dan pemulihan praktis daripada perbaikan reputasi, kenyamanan institusi, atau ketertiban administratif biasa.
 - **Perlindungan sementara:** bila menunggu kemungkinan menggagalkan pemulihan, memperpanjang kerugian ketergantungan, memusnahkan bukti, atau membiarkan kerugian berlanjut, langkah sementara yang sah harus dipertimbangkan dan masing-masing diperintahkan atau ditolak dalam Catatan Kedudukan.
   - Langkah yang dipertimbangkan meliputi perlindungan, pelestarian, penitipan, penahanan dana, pemulihan akses, kelangsungan layanan, atau pengamanan sebanding.
-  - Perlindungan sementara selama perkara berlangsung tetap menurut [Bab Tujuh Belas §4 Perlindungan Sementara](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection).
+  - Perlindungan sementara selama perkara berlangsung tetap menurut [Bab Enam belas §4 Perlindungan Sementara](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection).
 - **Bantuan kemudian sebagai restitusi:** bantuan sebelum pelanggaran tidak dihitung sebagai pemulihan. Bantuan terverifikasi oleh pihak yang berutang pemulihan setelah tindakan yang mendasari temuan pelanggaran (bila berlanjut, setelah berhenti) dihitung sebagai restitusi sejauh memperbaiki, mengganti, memulihkan, atau menutupi kerugian makhluk dan kepentingan terdampak.
   - Catatan integrasi mengkreditkan bantuan terhadap pemulihan terutang dan menyatakan berapa banyak yang ditutupnya.
   - Kredit mengurangi pemulihan yang masih terutang. Temuan pelanggaran, slot Bab Sepuluh, kewajiban koreksi, atau kunci apa pun tidak berubah.

@@ -1,6 +1,6 @@
 <!-- locale: fa -->
 <!-- source-file-sha256: 9afd6b9242c04da1b47bbc495a89a8182bc279127cc66e6f36f213d09c10ed8d -->
-<!-- canonical-section-sha256: b928aae95232d0127bdae90b183685e33be0ed26c3f4d7c34bf4c030c618c891 -->
+<!-- canonical-section-sha256: 31b3468f3fa56cec21f13e994d92081a4f5168789915cb1355e7eaedbb5c5be2 -->
 <!-- source-title: 5.1 Capacity Figures and Thresholds -->
 <!-- source-anchor: #51-capacity-figures-and-thresholds -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,6 +22,6 @@
 - **آنچه آغاز می‌کنند:**
   - **نیروی امانتی:** دفتر پشتیبان عمومی وقتی ارقام به آستانه ظرفیت نزدیک می‌شوند اعضای گروه ذخیره خود را طبق [زیرمبنای 7-M §6.2 پایش نیروی انسانی](subcore_07.130_public_backup_office.md#62-watching-staffing) امانت می‌دهد؛
   - **افزایش کار:** افزایش کار طبق [§5 ظرفیت اضطراری و افزایش کار](#5-emergency-capacity-and-surge) با عبور ارقام از آستانه ظرفیت آغاز و با افت آن‌ها به زیر آستانه هشدار پایین‌تر پایان می‌یابد؛ و
-  - **واگذاری:** واگذاری طبق *بیش از ظرفیت بودن* در [زیرمبنای 20-G §4 آغاز واگذاری](subcore_20.070_public_function_handover.md#4-starting-a-handover) زمانی آغاز می‌شود که نه نیروی امانتی و نه افزایش کار نهاد را در محدوده آستانه ظرفیت نگه ندارد.
+  - **واگذاری:** واگذاری طبق *بیش از ظرفیت بودن* در [زیرمبنای 19-G §4 آغاز واگذاری](subcore_19.070_public_function_handover.md#4-starting-a-handover) زمانی آغاز می‌شود که نه نیروی امانتی و نه افزایش کار نهاد را در محدوده آستانه ظرفیت نگه ندارد.
 
 ارائه نادرست ارقام ظرفیت طبق *اعتراض و مقابله با دستکاری* در [§5.2 آغاز و پایان افزایش کار](#52-starting-and-ending-a-surge) رسیدگی می‌شود.

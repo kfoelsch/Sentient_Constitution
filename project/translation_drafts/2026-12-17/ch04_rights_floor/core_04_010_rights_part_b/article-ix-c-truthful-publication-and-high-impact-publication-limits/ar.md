@@ -1,6 +1,6 @@
 <!-- locale: ar -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: d5cfde52f38b965dcc8b763d05e7907dd09dc92eaa504c60d3e7956205a5f41f -->
+<!-- canonical-section-sha256: 5946325f28bfe1fecc1469f28735cf75faa39d371f16851b54c48cccf11ebbc9 -->
 <!-- source-title: Article IX-C: Truthful Publication and High-Impact Publication Limits -->
 <!-- source-anchor: #article-ix-c-truthful-publication-and-high-impact-publication-limits -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -34,7 +34,7 @@
   - يجب أن يستوفي النشر معيار [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith) في **الفصل الثالث**.
   - تظل **الصورة** القابلة للتعرف على صاحبها — بما في ذلك الصوت والتصوير الاصطناعي المنسوب إليه على نحو موثوق — خاضعة للأحكام الافتراضية في **Article IX-A** (*Self-Ownership of Likeness and Reputation*) ولاستثناء **الإبلاغ الواقعي** الوارد فيه.
   - يجب أن تحافظ ممارسة هذه الحرية على السلامة المعرفية، بما يشمل التمثيل الدقيق لعدم اليقين والقيود والسياق.
-  - يجب أن تظل متسقة مع توقعات الشفافية والنزاهة في نصوص التنفيذ المعتمدة والمُدمجة بموجب [الفصل الرابع والعشرون](core_24.000_incorporation.md).
+  - يجب أن تظل متسقة مع توقعات الشفافية والنزاهة في نصوص التنفيذ المعتمدة والمُدمجة بموجب [الفصل الثالث والعشرون](core_22.000_incorporation.md).
   - يجوز للكائنات الواعية مشاركة الملاحظات والأدلة والتفسيرات حسنة النية ما دامت لا تعرض الحالات الداخلية المستنتجة كأنها حقائق.
 - **الحدود (المجمعة):** يخضع النشر خارج هذه الحرية للقيود التالية [النشر والتواصل عالي التأثير](definitions/truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · الحقيقة والسلامة المعرفية).
   - الصدق والتهور؛

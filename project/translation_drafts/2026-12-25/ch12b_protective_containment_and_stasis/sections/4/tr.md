@@ -1,6 +1,6 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: 39d03c3e49583e622b65c3de7cbab8e3177a3470158a464add694c48adfcd592 -->
-<!-- canonical-section-sha256: 1c3a118ac1ab1ed2221abf5fb2b3980d1173d19685703d618626ac338a198d03 -->
+<!-- source-file-sha256: c51ef4f86c98bb9060653d3b2460c5b0098ecbeebba4b313fc4340640094a5c0 -->
+<!-- canonical-section-sha256: 49c49ee4621d6e3f4b3769d288735ef1eb9b27910385d3775deadd31cb1101e2 -->
 <!-- source-title: 4. Capability-Bounded Adjudication Sandbox -->
 <!-- source-anchor: #4-capability-bounded-adjudication-sandbox -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">İz</span></strong></summary>
 
 - Önceki dayanak: [XXIX-E Maddesi](core_04.050_rights_part_f.md#article-xxix-e-suspension) (*Askıya Alma*).
-- Birlikte okuyun: [Teknik Forum Alanları](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
+- Birlikte okuyun: [Teknik Forum Alanları](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
 
 </details>
 

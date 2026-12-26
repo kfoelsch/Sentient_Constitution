@@ -4,7 +4,7 @@
 
 **தொடர்புகள்**
 - உரிமைகளின் அடித்தளம்: [**கட்டுரை XI-D**](../core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*மௌனமாக இருப்பதற்கான உரிமை*) மற்றும் [**கட்டுரை XVIII-D**](../core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*உண்மைகளை வழங்கும் கடமைகள்*).
-- பின்வரும் பயன்பாடுகள்: [துணைமையம் 12-A §3.4 பொய்சாட்சிக்கான வழக்குநிலைத் தடை](../subcore_12.010_special_locks.md#34-perjury-standing-lock); [CF-16.420](../corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*மேல்முறையீடு, இரண்டாம் நிலை மறுஆய்வு, தீர்வுவழிகளை முடித்தல்*).
+- பின்வரும் பயன்பாடுகள்: [துணைமையம் 12-A §3.4 பொய்சாட்சிக்கான வழக்குநிலைத் தடை](../subcore_12.010_special_locks.md#34-perjury-standing-lock); [CF-15.420](../corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways) (*மேல்முறையீடு, இரண்டாம் நிலை மறுஆய்வு, தீர்வுவழிகளை முடித்தல்*).
 - [உரிய நடைமுறை](accountability_and_redress.md#defa-s17-due-process), [வெளிப்பாடு](agency_consent_expression.md#defp42-expression), [வணிக இணக்கம்](collective_choice_and_association.md#defp-s24-commercial-compliance) ஆகியவற்றுடன் சேர்த்துப் படிக்கவும்.
 
 *எளிய சொற்களில்: உணர்வுள்ள ஒருவர் விரும்பித் தேர்ந்தெடுத்து வழங்காமல், வழங்குமாறு கட்டாயப்படுத்தப்படும் சாட்சியம் அல்லது பதில்கள். இது நம்பிக்கைகள் பற்றியது அல்ல, உண்மைகள் பற்றியது; எனவே கட்டாயப் பேச்சு அல்ல. உண்மைகளை வழங்கும் கடமைகள் அனுமதிக்கும் இடங்களில் மட்டுமே, மௌன உரிமையின் பாதுகாப்புகளுடன் இதைக் கோரலாம்.*

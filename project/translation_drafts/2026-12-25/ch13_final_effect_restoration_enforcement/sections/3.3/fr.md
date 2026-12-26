@@ -1,6 +1,6 @@
 <!-- locale: fr -->
 <!-- source-file-sha256: 4a3e6f7c8aaa6fca7f25228f78a1c47eae1da4619e7437e114749a367da0d0ef -->
-<!-- canonical-section-sha256: 25628e8472ab45796f0fd7bb62e8493b1d783a50d90047954d0f5e14b1cd753e -->
+<!-- canonical-section-sha256: 9889f1ed871e2e54ab821c09f14dc2dfc988d761027c1eb4bd95935133f263ec -->
 <!-- source-title: 3.3 Public Notice of Violation Findings -->
 <!-- source-anchor: #33-public-notice-of-violation-findings -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -17,7 +17,7 @@ Cette sous-section précise ce qui est public, ce qui reste privé et les limite
 - **Lesquels sont publiés :** le dépositaire publie un avis pour chaque violation vérifiée au niveau **5 ou supérieur** de l’axe Violation, que le sujet soit un sentient, une institution ou un système.
   - Les violations des niveaux **1 à 4** sont privées. Elles figurent au registre de statut, dans les procédures du forum, auprès des sentients lésés et dans la réponse au gardien selon [§3.1 Non-agrégation des effets des voies conditionnées](#31-anti-aggregation-of-gated-pathway-effects).
   - La contribution reste privée à tout niveau. Le contributeur peut publier son propre registre et retirer ce choix. Nul ne peut l’exiger ni faire pression ; ne pas publier n’est jamais défavorable ([Sous-noyau 10-B §4.2 Le silence est la règle par défaut](subcore_10.020_standing_assessment.md#42-silence-is-the-default)).
-- **Quand publier :** uniquement lorsque le constat est définitif : le délai de réexamen ou de contestation selon [Chapitre Dix-sept §5 Résolution rapide, niveaux de matérialité et discipline anti-retard](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) est écoulé, ou l’examen s’est terminé en maintenant le constat.
+- **Quand publier :** uniquement lorsque le constat est définitif : le délai de réexamen ou de contestation selon [Chapitre Seize §5 Résolution rapide, niveaux de matérialité et discipline anti-retard](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) est écoulé, ou l’examen s’est terminé en maintenant le constat.
   - Une suspension, une allégation ou un constat encore examiné n’est jamais publié.
   - Si un constat publié est ensuite annulé ou corrigé, le dépositaire publie la correction au même endroit avec la même visibilité et retire l’original.
 - **Contenu de l’avis :** l’événement ou schéma, le sujet déclaré responsable, le devoir violé, le constat, le niveau de l’axe Violation, la réparation ordonnée et sa réalisation, ainsi que le nom de tout verrou et la voie qu’il ferme.

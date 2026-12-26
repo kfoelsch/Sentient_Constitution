@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: 615df6d405441b9e68f7037efb3bbf2db7fd416dba3bd03c4a3bbb32c9a925b7 -->
+<!-- canonical-section-sha256: a898923932c144356064cf378dbceeab69cc5c371ada4db0c865b1be629d2a62 -->
 <!-- source-title: Article X-B: Governance Participation and Voting Entitlement -->
 <!-- source-anchor: #article-x-b-governance-participation-and-voting-entitlement -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 
 - Antecedentes: Principios: [Capítulo Dos §7 Libertad](core_02.000_values_principles.md#7-freedom-bounded-agency), [Capítulo Dos §12.1.5 Procedimiento para conflictos de derechos](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) y [§20 Aplicación integrada](core_02.050_governance_incentive_application.md#20-integrated-application).
 
-- [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 </details>
 
 <details>
@@ -30,9 +30,9 @@
 
 Este Artículo abarca dos cuestiones: quién puede votar y la regla de igualdad de votos en las decisiones más importantes.
 
-- **Derecho de voto:** Los seres sintientes tienen derecho a votar en las **votaciones de gobernanza** y en otras **decisiones colectivas vinculantes** que determinen cómo se confiere la autoridad. Los detalles figuran en [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility).
+- **Derecho de voto:** Los seres sintientes tienen derecho a votar en las **votaciones de gobernanza** y en otras **decisiones colectivas vinculantes** que determinen cómo se confiere la autoridad. Los detalles figuran en [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility).
   - **Quién puede votar:** Puede votar quien cumpla los criterios de elegibilidad publicados. La única excepción es un [bloqueo de legitimación](definitions/standing.md#defa311-standing-lock) que impida específicamente votar en materia de gobernanza, aplicado conforme al **Artículo XXVIII-F** (*Infracciones y bloqueos de legitimación*) y al **Artículo XXVIII-G** (*Votación y bloqueos especiales*).
-  - Un ser sintiente entra en el electorado tras un año continuo de residencia en la comunidad. El plazo es igual para todos, con independencia de edad, sustrato u origen, y no retrasa ningún otro derecho. [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility).
+  - Un ser sintiente entra en el electorado tras un año continuo de residencia en la comunidad. El plazo es igual para todos, con independencia de edad, sustrato u origen, y no retrasa ningún otro derecho. [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility).
   - **No equivale a la voz de una parte interesada:** Este voto es distinto de la voz que tiene una parte interesada sobre la gestión de un sistema ya establecido, regulada por el [**Artículo X-C**](#article-x-c-stakeholder-role-and-participation-rights) (*Derechos de función y participación de las partes interesadas*). El bloqueo de uno no bloquea el otro.
   - **Reglas locales:** El proceso registrado de cada adoptante para conferir autoridad (su [mecanismo de legitimidad documentado](definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism)) y los criterios adicionales fijados por sus titulares designados se aplican junto con este derecho. No pueden restringirlo.
 - **Igualdad de voto en las decisiones más importantes:** Algunas decisiones establecen los fundamentos: quién ejerce la autoridad de gobierno, cómo se confiere legítimamente y cuáles son su alcance y condiciones duraderas. El **Capítulo Tres** las denomina [Elección constitucional fundamental](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice). Para ellas rige un **piso de igualdad política**:

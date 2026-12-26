@@ -8,7 +8,7 @@ Brouillon de traduction assistée par IA, non révisé. Source anglaise `definit
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
 - Source en amont : Principes : [Chapitre Deux §3.1 Équité](../../../../../../../core_02.000_values_principles.md#31-fairness) (2.000 §3.1), en particulier [Chapitre Deux §3.1.2 Avantages et charges](../../../../../../../core_02.000_values_principles.md#312-benefits-and-burdens) (2.000 §3.1.2).
-- Source en aval : [Chapitre Vingt-et-un §3 Plancher de non-régression](../../../../../../../core_21.000_non_regression.md#3-non-regression-floor) (21.000 §3) (*arbitrages entre classes*).
+- Source en aval : [Chapitre Vingt §3 Plancher de non-régression](../../../../../../../core_19.000_non_regression.md#3-non-regression-floor) (20.000 §3) (*arbitrages entre classes*).
 - À lire avec :
   - [Caractéristiques protégées](../../../../definitions/community_and_fairness.md#defp-s33-protected-characteristics),
   - [Équité substantielle](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness),

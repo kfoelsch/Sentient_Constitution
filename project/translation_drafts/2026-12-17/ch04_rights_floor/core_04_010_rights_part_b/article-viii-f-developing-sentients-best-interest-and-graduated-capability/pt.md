@@ -1,6 +1,6 @@
 <!-- locale: pt -->
 <!-- source-file-sha256: c947db79b739477ad72fcef3bc7ff957edd326698798eab3ebbff368b7143f8a -->
-<!-- canonical-section-sha256: fdeccfc00d89e04a6111797071cefa441ec98e7cd2c558e8cee7bf699789b620 -->
+<!-- canonical-section-sha256: 53f0e526f59631a11ac4140f34cf714ef05467f6afb222fc0f7d6e2f25fd88a2 -->
 <!-- source-title: Article VIII-F: Developing Sentients, Best-Interest, and Graduated Capability -->
 <!-- source-anchor: #article-viii-f-developing-sentients-best-interest-and-graduated-capability -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
 - A montante: Princípios: Capítulo Dois [§5 Verdade](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Capítulo Dois §7 Liberdade](core_02.000_values_principles.md#7-freedom-bounded-agency), [§12.1.3 Proporcionalidade](core_02.020_interaction_interpretation.md#1213-proportionality).
-- A jusante: piso de dignidade do **Artigo VI-A** (*Dignidade e Igualdade de Posição Moral*), autopropriedade e limite relativo aos estados internos do **Artigo VII-A / VII-B** (*Autopropriedade do Corpo* / *Autopropriedade da Mente*), relações familiares e de cuidado do **Artigo VIII-A** (*Relações Familiares e de Cuidado*), não separação do **Artigo VIII-E** (*Não Separação*), [**Capítulo Dezesseis §6.1**](core_20.000_governance.md#61-entitlement-and-eligibility) vedação ao uso da idade como indicador substituto para desqualificação.
+- A jusante: piso de dignidade do **Artigo VI-A** (*Dignidade e Igualdade de Posição Moral*), autopropriedade e limite relativo aos estados internos do **Artigo VII-A / VII-B** (*Autopropriedade do Corpo* / *Autopropriedade da Mente*), relações familiares e de cuidado do **Artigo VIII-A** (*Relações Familiares e de Cuidado*), não separação do **Artigo VIII-E** (*Não Separação*), [**Capítulo Quinze §6.1**](core_18.000_governance.md#61-entitlement-and-eligibility) vedação ao uso da idade como indicador substituto para desqualificação.
 - Ler em conjunto com: [*Def.P3 Sentiente em Desenvolvimento, Padrão do Melhor Interesse e Capacidade Gradual*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) (referência conjunta para status de desenvolvimento, melhor interesse e capacidade gradual); [*Sentientes Derivados e em Desenvolvimento, Instanciação e Autoridade de Cuidado*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) quando derivação ou cuidado durante a instanciação inicial forem materialmente relevantes; *Sentiente em Desenvolvimento*, *Padrão do Melhor Interesse* e *Capacidade Gradual*, no Capítulo Três; referências adjacentes: **Artigo VI-B** (*Piso de Adjudicação do Status de Senciência*) para status de senciência no limiar, **Artigo VIII-A** (*Relações Familiares e de Cuidado*) para relações familiares e de cuidado, **Artigo VIII-C** (*Derivação, Instanciação e Relação com o Sistema Progenitor*) para derivação, instanciação e limites do sistema progenitor, **Artigo VIII-E** (*Não Separação*) para separação de cuidadores ou familiares, **Artigo VII-A / VII-B** (*Autopropriedade do Corpo* / *Autopropriedade da Mente*) para autopropriedade, e **Artigo VII-B** junto com **CS-2 — Tipos e tratamento de informações** para proteção dos estados internos.
 
 </details>
@@ -51,10 +51,10 @@ Este Artigo estabelece o piso para sentientes em desenvolvimento, o [padrão do 
   - As decisões devem satisfazer os requisitos de **Necessidade**, **Proporcionalidade** e **Justiça Processual**.
 - **Capacidade gradual na governança e no exercício de direitos:** A participação nas decisões que afetem um sentiente em desenvolvimento e o exercício independente dos direitos de autopropriedade e agência aumentam conforme a capacidade demonstrada, nos termos da *Capacidade Gradual* do **Capítulo Três**.
   - Essa progressão **não** se baseia na idade civil, na data cronológica da instanciação nem em qualquer outro indicador substituto não demonstrável.
-  - Esta é uma regra separada de ingresso no eleitorado e não mede capacidade. [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility).
+  - Esta é uma regra separada de ingresso no eleitorado e não mede capacidade. [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility).
   - Esta regra preserva expressamente, e é preservada por:
     - **20 §3** (*Autorização e Legitimidade da Autoridade Governante*) (não há estrutura política única obrigatória);
-    - [20 §6.1](core_20.000_governance.md#61-entitlement-and-eligibility) (não se pode desqualificar alguém por idade para participar da escolha constitucional fundamental, uma vez satisfeito o piso).
+    - [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility) (não se pode desqualificar alguém por idade para participar da escolha constitucional fundamental, uma vez satisfeito o piso).
   - As avaliações de capacidade devem ser fundamentadas e compatíveis com **Auditabilidade** e **Contestabilidade**. Não podem ser usadas como instrumentos de privação do direito de participação.
 **Proteção contra excessos e abuso:**
 
@@ -67,4 +67,4 @@ Este Artigo estabelece o piso para sentientes em desenvolvimento, o [padrão do 
 
 **O que cabe a outros textos:**
 
-- **Limites deste Artigo:** Este Artigo estabelece o Piso de Direitos para sentientes em desenvolvimento. Os mecanismos operacionais — designação de cuidadores, procedimentos de avaliação de capacidade e periodicidade das revisões — ficam a cargo do texto de implementação adotado nos termos do [Capítulo Vinte e Quatro](core_24.000_incorporation.md).
+- **Limites deste Artigo:** Este Artigo estabelece o Piso de Direitos para sentientes em desenvolvimento. Os mecanismos operacionais — designação de cuidadores, procedimentos de avaliação de capacidade e periodicidade das revisões — ficam a cargo do texto de implementação adotado nos termos do [Capítulo Vinte e três](core_22.000_incorporation.md).

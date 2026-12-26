@@ -5,7 +5,7 @@
 <details>
 <summary><strong>追溯</strong></summary>
 
-- 权威依据：[Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5)。
+- 权威依据：[Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5)。
 - 集群组成部分：无。
 - 结合 [Tier Window](../timing_and_urgency.md#defc-i41-tier-window) 和 [Intake Target](../timing_and_urgency.md#defc-i24-intake-target) 阅读。
 
@@ -25,7 +25,7 @@
     - 对现行措施的审查、受理和通知，这些事项由责任条文本身指定期限；
     - 要求“在行为发生时”制作行为记录的记录义务。该义务遵循[第二章§15.4 行为时记录](../core_02.040_stewardship_capacity_principles.md#154-document-at-action)，作为记录设计默认规则，而非时间期限。
   - **依赖：** 无。
-  - 等级、期限和防止拖延的纪律见[第十七章§5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)。本条仅说明第三章中的含义。
+  - 等级、期限和防止拖延的纪律见[第十六章§5](../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)。本条仅说明第三章中的含义。
 
 <a id="promptly-a"></a>
 - **衡量与评估**

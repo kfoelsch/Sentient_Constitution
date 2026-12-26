@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a -->
-<!-- canonical-section-sha256: 6738cf883371d6e32d325d493bb76158308bcfb077b7f5444a21c8052b05a042 -->
+<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- canonical-section-sha256: 27f81dff128c06538c482f06252acea43b91696dd08adc16957da0ca851c38a2 -->
 <!-- source-title: 3.1.2 Remedy -->
 <!-- source-anchor: #312-remedy -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -26,7 +26,7 @@
 - **优先次序：** 受影响方和实际恢复优先于声誉修复、机构便利或日常行政秩序。
 - **临时保护：** 等待若很可能使救济落空、延长依赖损害、毁坏证据或让损害持续，须考虑合法临时措施，并依据地位记录逐项下令或拒绝。
   - 可考虑保护、保全、托管、扣留、恢复访问、维持服务或相当的保障。
-  - 事项待决期间的临时救济适用[第十七章§4 临时保护](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection)。
+  - 事项待决期间的临时救济适用[第十六章§4 临时保护](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection)。
 - **事后帮助作为返还性补偿：** 违规前的帮助不计入救济。负有救济义务的一方在构成违规认定依据的行为之后（持续行为则在停止之后）提供的经核实帮助，按其修复、赔偿、恢复或弥补受影响主体和利益损失的程度计入返还性补偿。
   - 整合记录将帮助抵入应付救济，并说明抵扣多少。
   - 抵扣减少尚欠救济，但不改变违规认定、第十章档位、纠正义务或任何锁定。

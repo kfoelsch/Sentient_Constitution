@@ -1,6 +1,6 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 39d03c3e49583e622b65c3de7cbab8e3177a3470158a464add694c48adfcd592 -->
-<!-- canonical-section-sha256: 574d9761e3a601d9797f8aee03e1b00b8429fef80d920765bafd2c10e07af01f -->
+<!-- source-file-sha256: c51ef4f86c98bb9060653d3b2460c5b0098ecbeebba4b313fc4340640094a5c0 -->
+<!-- canonical-section-sha256: e9a1150c316c7cb0946622b20c1d44bcac46bd0fb19a2035ba9c584d60db8624 -->
 <!-- source-title: 6. Tier 2: Long-Term Protective Stasis (Last Resort) -->
 <!-- source-anchor: #6-tier-2-long-term-protective-stasis-last-resort -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
 - بالادست: [§۵ رده ۱: نگهداری فعال با جداسازی فیزیکی و توان محدود](#5-tier-1-capability-bounded-air-gapped-running-custody).
-- همراه خوانده شود با: [حوزه‌های مجمع فنی](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
+- همراه خوانده شود با: [حوزه‌های مجمع فنی](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
 
 </details>
 
@@ -22,7 +22,7 @@
 
 **توقف حفاظتی بلندمدت** آخرین راه مهار پس از رسیدگی ماهوی است و فقط وقتی مجاز است که نگهداری فعال جدا از شبکه رده ۱ بدون آسیب شدید به دیگران ناایمن یا ناپایدار تشخیص داده شود:
 
-- **تأیید مستقل مشترک لازم است:** توقف حفاظتی بلندمدت فقط پس از یافته کامل ماهوی و **تصمیم مشترک منتشرشده** از [حوزه مجمع فنی](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) و خانواده مجمع دارای منفعت اصلی قابل دستور است، مبنی بر اینکه:
+- **تأیید مستقل مشترک لازم است:** توقف حفاظتی بلندمدت فقط پس از یافته کامل ماهوی و **تصمیم مشترک منتشرشده** از [حوزه مجمع فنی](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) و خانواده مجمع دارای منفعت اصلی قابل دستور است، مبنی بر اینکه:
   - خطر تأییدشده همچنان برقرار است؛
   - نگهداری فعال جدا از شبکه با توان محدود رده ۱ نمی‌تواند ایمن از آسیب شدید به دیگران جلوگیری کند یا بدون وارد کردن آسیب شدید به موجودات حس‌مند دیگر پایدار بماند؛ و
   - هیچ اقدام کم‌محدودکننده‌ای از دیگران محافظت نمی‌کند.

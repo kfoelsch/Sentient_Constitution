@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 05652f8f707baa893f8f01b5c2cc8a29b64c70b1083397da1412afc5234b03a7 -->
-<!-- canonical-section-sha256: 5db5d6afd71815375ea3b1e0aa84709f4d77442a04b82dd11707ed62637ebc76 -->
+<!-- source-file-sha256: 1a9d5309109de53295d682ad01188bca3edfd43fe4479a32021605f689f0066f -->
+<!-- canonical-section-sha256: 510c8e147dd75d64fdbf5447182895a0d10263efe0a0dacf13c04936a7b57a07 -->
 <!-- source-title: 7. Record Custody and Opening Authority -->
 <!-- source-anchor: #7-record-custody-and-opening-authority -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -38,10 +38,10 @@
     - [উপখণ্ড 6-A §7 আসনের তালিকা — প্রক্রিয়াগত ভূমিকার ধরন ও কার্যকরী সীমানা](subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries) — ভুল আসনের নিয়মসহ চারটি নথি আসন, ধরন 1–4;
   - **তদন্ত ও ব্যাকআপ:**
     - [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation) ও
-    - **CF-16.435 §9** (*নথি, প্রেরণ ও ব্যাকআপ পথ*) যাচাইকৃত ফল হস্তান্তরের জন্য;
-    - [Subcore 16-A — §6 Lead-Default Limits](subcore_16.010_forum_intake_default_venue.md#6-lead-default-limits) (S16-A §7) (*নিজের বিষয়ে বিচারের বিরুদ্ধে ব্যাকআপ*);
+    - **CF-15.435 §9** (*নথি, প্রেরণ ও ব্যাকআপ পথ*) যাচাইকৃত ফল হস্তান্তরের জন্য;
+    - [Subcore 15-A — §6 Lead-Default Limits](subcore_15.010_forum_intake_default_venue.md#6-lead-default-limits) (S15-A §7) (*নিজের বিষয়ে বিচারের বিরুদ্ধে ব্যাকআপ*);
   - **তত্ত্বাবধান:**
-    - [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) (*কে অনুমোদন দিয়েছেন, লগ অবস্থান নথি নয়*);
+    - [CS-19.305 §10 inspectable attributable action](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) (*কে অনুমোদন দিয়েছেন, লগ অবস্থান নথি নয়*);
     - [Chapter Two §16.5](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) (2.040 §16.5) (*থামানো, প্রত্যাখ্যান, নথিভুক্ত ও ঊর্ধ্বতন পর্যায়ে পাঠানো*)।
 - পরবর্তী উৎস: [§8](#8-handling-a-standing-record) (*হেফাজত স্থির হলে হেফাজতকারীদের কাজ*); [Subcore 10-D §3 Question 2 measures only Standing Records entered under this section and §8](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it); [উপমূল 10-F অবস্থান সমন্বয়](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*প্রশ্ন 3-এর ফল দায় চিহ্নিত নথি পর্যন্ত অনুসরণ*)।
 

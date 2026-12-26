@@ -11,7 +11,7 @@
 - زیریں ماخذ:
   - [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (13.000 §3.1) (*گیٹ کی جانچ میں ریکارڈ نگران سے پوچھا جاتا ہے؛ اختیار نامہ نگران اور متعلقہ دفتر کا نام دیتا ہے*)؛
   - [Subcore 10-B §7](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7) (*ریکارڈ کی تحویل اور کھولنے کا اختیار*)؛ اور
-  - [Chapter Twenty-Two §12.2](../core_22.000_amendment_ratification.md#122-adoption-document) (22.000 §12.2) (*قبولیت کی دستاویز قبول کرنے کے عمل کو درج کرتی ہے اور الگ دستاویز ہے*)۔
+  - [Chapter Twenty-One §12.2](../core_20.000_amendment_ratification.md#122-adoption-document) (21.000 §12.2) (*قبولیت کی دستاویز قبول کرنے کے عمل کو درج کرتی ہے اور الگ دستاویز ہے*)۔
 - مجموعے کا جزو: کوئی نہیں۔ یہ اندراج Continuity بینڈ میں تنہا ہے۔
 - ان کے ساتھ پڑھیں:
   - [Adoption Transition Record](adoption_and_transition.md#defc-i3-adoption-transition-record)،
@@ -63,7 +63,7 @@
     - Adoption Charter کو قبولیت، توثیق یا Adoption Transition کی تکمیل کا ثبوت کہنا؛ یا
     - دفتر یا کردار کے رابطے کے بجائے نامزد sentient کی رابطہ تفصیل شائع کرنا۔
   - **ثانوی ناکامی:**
-    - Adoption Charter شائع نہ ہو، تلاش نہ کیا جا سکے، غیر فعال یا پرانا ہو کیونکہ [Chapter Twenty-Two §12.4 Adoption Transition Record and Adoption Charter](../core_22.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter) کے جائزے کے وقفے میں اس کی توثیق نہ ہوئی ہو۔
+    - Adoption Charter شائع نہ ہو، تلاش نہ کیا جا سکے، غیر فعال یا پرانا ہو کیونکہ [Chapter Twenty-One §12.4 Adoption Transition Record and Adoption Charter](../core_20.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter) کے جائزے کے وقفے میں اس کی توثیق نہ ہوئی ہو۔
     - نامزد نگران یا رابطہ جانچ-جواب مدت میں جواب نہ دے۔
     - اندراجات Charter Role Map سے متصادم ہوں۔
     - دی گئی اعتماد کی سطح کی شائع شدہ وجوہ نہ ہوں۔

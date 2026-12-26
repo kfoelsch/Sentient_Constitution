@@ -14,7 +14,7 @@
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation)
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)
 - [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
-- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) · [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Nineteen §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - [Subcore 10-B](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) · [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) · XXVIII-F
 
 </details>
@@ -43,7 +43,7 @@
 
 通常参与、信任角色、监督、治理投票或利益相关方参与的资格须依据公开规则和当前可核查证据，不得仅依据声誉、规模或过往声望。 [§](definitions/community_and_fairness.md#defp-i10-ordinary-participation)
 
-- 通常参与包括治理投票，对符合公开规则且无有效锁定者开放。规则须遵循第十章，持续可审计，并随当前证据变化而更新。 [§6.1](core_20.000_governance.md#61-entitlement-and-eligibility)
+- 通常参与包括治理投票，对符合公开规则且无有效锁定者开放。规则须遵循第十章，持续可审计，并随当前证据变化而更新。 [§6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - 已核实贡献依10-B §4在贡献轴上单独记为仅具正向的贡献性质。它可支持取得许可或信任角色资格，但不得抹去、抵消、平均降低或取代未解决的损害认定。其在重新评估中的有限作用见XXVIII-F。 [10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) [§](definitions/standing.md#defa34-contribution-nature) [§4.4](subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) [XXVIII-F](#article-xxviii-f-violations-and-standing-locks)
 
 部分信任或风险角色依第十一章§3.2要求经证明的技能。 [§3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)

@@ -1,6 +1,6 @@
 <!-- locale: es -->
 <!-- source-file-sha256: 4a3e6f7c8aaa6fca7f25228f78a1c47eae1da4619e7437e114749a367da0d0ef -->
-<!-- canonical-section-sha256: 25628e8472ab45796f0fd7bb62e8493b1d783a50d90047954d0f5e14b1cd753e -->
+<!-- canonical-section-sha256: 9889f1ed871e2e54ab821c09f14dc2dfc988d761027c1eb4bd95935133f263ec -->
 <!-- source-title: 3.3 Public Notice of Violation Findings -->
 <!-- source-anchor: #33-public-notice-of-violation-findings -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -17,7 +17,7 @@ Esta subsección establece qué es público, qué queda privado y cómo se limit
 - **Cuáles se publican:** el custodio publica un aviso por cada infracción verificada de nivel **5 o superior** del Eje de Infracción, sea el sujeto un ser sintiente, institución o sistema.
   - Las infracciones de niveles **1 a 4** son privadas. Figuran en el registro de situación, en procedimientos del foro, ante los seres perjudicados y en la respuesta al controlador conforme a [§3.1 Prohibición de agregar efectos de vías condicionadas](#31-anti-aggregation-of-gated-pathway-effects).
   - La contribución es privada en todo nivel. El contribuyente puede elegir publicar su propio registro y retirar la elección. Nadie puede exigirle o presionarle a publicar, y no publicar nunca es un hecho adverso ([Subnúcleo 10-B §4.2 El silencio es la regla predeterminada](subcore_10.020_standing_assessment.md#42-silence-is-the-default)).
-- **Cuándo se publica:** solo cuando la determinación sea definitiva: haya vencido el plazo para revisarla o impugnarla según [Capítulo Diecisiete §5 Resolución oportuna, tramos de materialidad y disciplina contra demoras](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), o haya terminado la revisión manteniéndola.
+- **Cuándo se publica:** solo cuando la determinación sea definitiva: haya vencido el plazo para revisarla o impugnarla según [Capítulo Dieciséis §5 Resolución oportuna, tramos de materialidad y disciplina contra demoras](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), o haya terminado la revisión manteniéndola.
   - Nunca se publica una suspensión, alegación o determinación aún en revisión.
   - Si una determinación publicada se anula o corrige después, el custodio publica la corrección en el mismo lugar y con igual prominencia y retira la original.
 - **Contenido del aviso:** el suceso o patrón, el sujeto declarado responsable, el deber infringido, lo determinado, el nivel del Eje de Infracción, la reparación ordenada y si se cumplió, y el nombre de todo bloqueo impuesto y la vía que cierra.

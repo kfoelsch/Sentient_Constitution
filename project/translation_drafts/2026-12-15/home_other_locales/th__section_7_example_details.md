@@ -12,7 +12,7 @@
 
 <!-- §7.2 canonical home and owner floor -->
 
-ที่ตั้งหลักของกลุ่มนี้คือบทแกนย่อยการมีส่วนร่วม 3-O บทที่ยี่สิบ §6.3 กำหนดขั้นต่ำการกำกับดูแลของข้อกำหนดประกอบ [3-O](../../../../subcore_03.090_band_participation.md#subcore-3-o-participation-definitions) · [§6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice)
+ที่ตั้งหลักของกลุ่มนี้คือบทแกนย่อยการมีส่วนร่วม 3-O บทที่สิบเก้า §6.3 กำหนดขั้นต่ำการกำกับดูแลของข้อกำหนดประกอบ [3-O](../../../../subcore_03.090_band_participation.md#subcore-3-o-participation-definitions) · [§6.3](../../../../core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice)
 
 <!-- §7.2 Anti-bypass. Current-source candidate, unreviewed. -->
 

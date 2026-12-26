@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">జాడ</span></strong></summary>
 
-- [§19.1.2](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) · [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [20-E §3](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries)
+- [§19.1.2](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) · [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity) · [19-E §3](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries)
 </details>
 
 <br>
@@ -31,4 +31,4 @@
 - సంస్థలు గణనీయ వాటాకు తగిన సేవానంతర నియమాలు ప్రచురించాలి. చూసిన విషయానికి సంబంధించిన పాత్ర లేదా లాభం నిరీక్షణ కాలం లేదా ప్రచురిత స్వతంత్ర అనుమతి వరకు నిషిద్ధం.
 - సాధారణం చివరి భాగస్వామ్యం నుంచి ఐదేళ్లు. పెంచవచ్చు, తక్కువ వాటాకు మాత్రమే కారణాలు ప్రచురించి తగ్గించవచ్చు. ప్రజా ప్రాథమిక పాత్ర వదిలిన తరువాత విషయం చూడకున్నా C లేదా పై ప్రైవేటు సంస్థలో చెల్లింపు ఉన్నా లేకున్నా ప్రాథమిక పాత్రకు ఐదేళ్లు వేచి ఉండాలి. ఎక్కువ కాలమే వర్తిస్తుంది, రెండవదాన్ని తగ్గించరాదు. [2 §17.9](core_02.050_governance_incentive_application.md#179-private-primary-roles)
 
-18 §10.2 ప్రకారం సభ సభ్యుల వేతనానికి తప్పనిసరి ప్రజా బాండ్లు ప్రజా ఆర్థిక విషయాల్లో విరుద్ధత కాదు. ఇతర ప్రభుత్వ రుణ హోల్డింగులకు ఈ ఉపనిబంధన వర్తిస్తుంది. [18 §10.2](core_18.000_assemblies.md#102-the-bond-part)
+18 §10.2 ప్రకారం సభ సభ్యుల వేతనానికి తప్పనిసరి ప్రజా బాండ్లు ప్రజా ఆర్థిక విషయాల్లో విరుద్ధత కాదు. ఇతర ప్రభుత్వ రుణ హోల్డింగులకు ఈ ఉపనిబంధన వర్తిస్తుంది. [18 §10.2](core_16.000_assemblies.md#102-the-bond-part)

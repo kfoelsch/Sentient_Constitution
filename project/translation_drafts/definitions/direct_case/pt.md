@@ -5,7 +5,7 @@ Fonte inglesa: `definitions/forums_and_routing.md`, SHA-256 `ac7eb1f244b3ed4f0e3
 <details>
 <summary><strong>Rastro</strong></summary>
 
-- Responsável: [Capítulo Dezesseis §5.1 Recebimentos](../core_16.000_forum.md#51-intakes) (16.000 §5.1); ler junto com [Capítulo Dezesseis §4.3 Foro Padrão](../core_16.000_forum.md#43-default-venue) (16.000 §4.3) (encaminhamento pela participação principal em jogo).
+- Responsável: [Capítulo Quinze §5.1 Recebimentos](../core_15.000_forum.md#51-intakes) (15.000 §5.1); ler junto com [Capítulo Quinze §4.3 Foro Padrão](../core_15.000_forum.md#43-default-venue) (15.000 §4.3) (encaminhamento pela participação principal em jogo).
 - Ler junto com:
   - [Caso de Revisão](forums_and_routing.md#defa215-review-case),
   - [Registro de Caso do Foro](forums_and_routing.md#defa25-forum-case-record),
