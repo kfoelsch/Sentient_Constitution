@@ -157,7 +157,7 @@ The office reviews force and its worst outcomes:
 The office reviews secret and custodial work:
 
 - **Covert measures:** it reviews every act on the list of [Subcore 19-F §12 Acts Watched Most Closely](subcore_19.060_exceptional_powers_oversight.md#12-acts-watched-most-closely), a published share of other covert measures each funding cycle chosen at random and by risk, and every measure that a forum or the oversight panel refers;
-- **Places of detention:** it may visit any place where a covered body holds sentients, without notice; and
+- **Places of detention and custody:** it conducts routine, unannounced inspections of every prison, detention center, holding cell, and involuntary-care facility against [Article XXIX-D](core_04.050_rights_part_f.md#article-xxix-d-conditions-of-custody-and-restriction) (*Conditions of Custody and Restriction*) and [Article VII-C](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*), holds private unmonitored interviews with detained sentients, and publishes custodial-conditions reports; and
 - **Acting first:** it reviews every measure taken before authorization under Subcore 19-F §6 (*Authorization in Advance*).
 
 <a id="43-complaints"></a>

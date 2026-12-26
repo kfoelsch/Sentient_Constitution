@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-26T16:00:33+00:00",
+  "generated_at": "2026-12-26T16:02:05+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2079,9 +2079,9 @@
       ]
     },
     "subcore_07.270_public_inspection_office.md": {
-      "total_lines": 459,
+      "total_lines": 460,
       "sections": [
-        {"header":"SUBCORE 7-AA: PUBLIC INSPECTION OFFICE","level":1,"line_start":2,"line_end":459,"anchor":"#subcore-7-aa-public-inspection-office"},
+        {"header":"SUBCORE 7-AA: PUBLIC INSPECTION OFFICE","level":1,"line_start":2,"line_end":460,"anchor":"#subcore-7-aa-public-inspection-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":74,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Inspection Office Exists","level":3,"line_start":75,"line_end":107,"anchor":"#2-why-the-public-inspection-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":108,"line_end":129,"anchor":"#3-independence-and-placement"},
@@ -2102,16 +2102,16 @@
         {"header":"7.2.2 How It Is Reviewed","level":5,"line_start":296,"line_end":305,"anchor":"#722-how-it-is-reviewed"},
         {"header":"7.2.3 If It Is Wrong or Ignored","level":5,"line_start":306,"line_end":314,"anchor":"#723-if-it-is-wrong-or-ignored"},
         {"header":"7.3 Which Forum Reviews It","level":4,"line_start":315,"line_end":329,"anchor":"#73-which-forum-reviews-it"},
-        {"header":"8. Working with the Other Offices","level":3,"line_start":330,"line_end":379,"anchor":"#8-working-with-the-other-offices"},
+        {"header":"8. Working with the Other Offices","level":3,"line_start":330,"line_end":380,"anchor":"#8-working-with-the-other-offices"},
         {"header":"8.1 The Automatic Handoff","level":4,"line_start":347,"line_end":358,"anchor":"#81-the-automatic-handoff"},
-        {"header":"8.2 Safety and Risk Offices","level":4,"line_start":359,"line_end":369,"anchor":"#82-safety-and-risk-offices"},
-        {"header":"8.3 Standards, Housing, Audit, and Enforcement","level":4,"line_start":370,"line_end":379,"anchor":"#83-standards-housing-audit-and-enforcement"},
-        {"header":"9. Records, Audit, and Challenge","level":3,"line_start":380,"line_end":407,"anchor":"#9-records-audit-and-challenge"},
-        {"header":"10. Statistical Process Control","level":3,"line_start":408,"line_end":459,"anchor":"#10-statistical-process-control"},
-        {"header":"10.1 Processes It Watches","level":4,"line_start":425,"line_end":434,"anchor":"#101-processes-it-watches"},
-        {"header":"10.2 Capacity","level":4,"line_start":435,"line_end":439,"anchor":"#102-capacity"},
-        {"header":"10.3 Security Incidents","level":4,"line_start":440,"line_end":450,"anchor":"#103-security-incidents"},
-        {"header":"10.4 Learning from Patterns","level":4,"line_start":451,"line_end":459,"anchor":"#104-learning-from-patterns"}
+        {"header":"8.2 Safety and Risk Offices","level":4,"line_start":359,"line_end":370,"anchor":"#82-safety-and-risk-offices"},
+        {"header":"8.3 Standards, Housing, Audit, and Enforcement","level":4,"line_start":371,"line_end":380,"anchor":"#83-standards-housing-audit-and-enforcement"},
+        {"header":"9. Records, Audit, and Challenge","level":3,"line_start":381,"line_end":408,"anchor":"#9-records-audit-and-challenge"},
+        {"header":"10. Statistical Process Control","level":3,"line_start":409,"line_end":460,"anchor":"#10-statistical-process-control"},
+        {"header":"10.1 Processes It Watches","level":4,"line_start":426,"line_end":435,"anchor":"#101-processes-it-watches"},
+        {"header":"10.2 Capacity","level":4,"line_start":436,"line_end":440,"anchor":"#102-capacity"},
+        {"header":"10.3 Security Incidents","level":4,"line_start":441,"line_end":451,"anchor":"#103-security-incidents"},
+        {"header":"10.4 Learning from Patterns","level":4,"line_start":452,"line_end":460,"anchor":"#104-learning-from-patterns"}
       ]
     },
     "subcore_07.280_public_monetary_office.md": {
