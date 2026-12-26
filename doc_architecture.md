@@ -1754,9 +1754,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2511:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md) (base commit `38bc5a907`). Entries retain their original wording.
 
-**Historical moves 2481–2584:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2584_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2584_ARCHIVED_2026-12-26.md) (base commit `768837283`). Entries retain their original wording.
-
-**Two thousand five hundred and eighty-fifth move (Exposure, weather, and disasters in the Public Safety Office, custodian, asked in session, 2026-12-26, changes meaning).** The custodian asked that the entry on excess deaths in emergencies also cover exposure, weather, and natural and sentient-made disasters. [Subcore 7-F §4.2 Harm Whatever the Cause](subcore_07.060_public_safety_office.md#42-harm-whatever-the-cause) now names each. Deaths from cold and exposure among sentients without shelter moved into it from the entry above, and are shown separately. Committed.
+**Historical moves 2481–2585:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2585_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2585_ARCHIVED_2026-12-26.md) (base commit `a7e40a5b9`). Entries retain their original wording.
 
 **Two thousand five hundred and eighty-sixth move (Draft Chapter Seventeen forum families, escalation, timely resolution, and support, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 7, 7.1, 7.2, 7.3, 7.4, 7.5, 7.6 of [Chapter Seventeen forum families, escalation, timely resolution, and support](project/translation_drafts/2026-12-26/ch17_forum_families_escalation_timeliness_support/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Localized link labels and terminology were also refined in earlier drafts. Published translations and rules remain unchanged. Committed.
 
@@ -1863,5 +1861,7 @@ Committed.
 **Two thousand six hundred and thirty-third move (Draft Chapter Twenty governance, custodian, asked in session, 2026-12-26).** Drafted all 33 headings of the current English core in 19 languages. Recorded source and draft hashes in the translation tracker. The drafts remain unreviewed and unpublished. Committed.
 
 **Two thousand six hundred and thirty-fourth move (Draft Subcore 20-A governance disclosure, custodian, asked in session, 2026-12-26).** Drafted all six headings of the current English subcore in 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
+
+**Two thousand six hundred and thirty-fifth move (Create the Public Refuge and Civil Registry Office, Subcore 7-AH, custodian, asked in session, 2026-12-26, changes meaning).** Created [Subcore 7-AH Public Refuge and Civil Registry Office](subcore_07.340_public_refuge_and_civil_registry_office.md#subcore-7-ah-public-refuge-and-civil-registry-office) to administer inbound refuge claims under non-refoulement, issue immediate interim continuity documentation against statelessness, and maintain the neutral civil and sentient registry under Articles XXV-B through XXV-D, VI-B, VIII-C, and VIII-E, kept strictly separate from border policing and outbound diplomacy. Registered Subcore 7-AH in Chapter Seven, README, `tools/architecture/chapter_numbers.json`, `tools/footer_audit.py`, and `tools/owner_line_audit.py`, and updated Prev/Next footers on Subcore 7-AG and Chapter Eight. Committed.
 
 **Next file:** [README.md](README.md)
