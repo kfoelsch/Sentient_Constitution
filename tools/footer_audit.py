@@ -120,6 +120,7 @@ CORE_CHAIN = (
     "subcore_07.330_public_labor_office.md",
     "subcore_07.340_public_refuge_and_civil_registry_office.md",
     "subcore_07.350_public_emergency_management_office.md",
+    "subcore_07.360_public_advocate_office.md",
     "core_08.000_system_alignment_certification_evaluation.md",
     "subcore_08.010_system_classification.md",
     "subcore_08.020_system_alignment_certification_evaluation.md",
