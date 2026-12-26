@@ -49,7 +49,7 @@ Subcore 7-F is the constitutional owner of the **Public Safety Record**, the **p
   - The office works with the other offices without being under any of them ([§8 Working with the Other Offices](#8-working-with-the-other-offices)).
   - The office keeps a public trail of its work and can be audited and challenged ([§9 Records, Audit, and Challenge](#9-records-audit-and-challenge)).
 
-**Fields:** the office covers every industry and field of activity in which work, products, places, systems, or services can injure or kill sentients or harm their health, including every one that is material under [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), and the deaths, violence, abuse, and crime that no single industry carries. [§4 Collecting Safety Data](#4-collecting-safety-data) names the fields in detail, and none may be removed.
+**Fields:** the office covers every industry and field of activity in which work, products, places, systems, or services can injure or kill sentients or harm their health, including every one that is material under [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), the deaths, violence, abuse, and crime that no single industry carries, and harm from combined causes and shared exposures. [§4 Collecting Safety Data](#4-collecting-safety-data) names the fields in detail, and none may be removed.
 
 **Out of scope:** The office counts, protects, and publishes. It does not:
 
@@ -159,7 +159,7 @@ The Public Safety Office is an Independent Body and meets [Chapter Seven §3 Wha
 
 <br>
 
-*In plain terms: the office covers every industry where sentients can be hurt, and deaths, violence, abuse, and crime whatever their cause. It gathers reports of what went wrong, what nearly went wrong, and how things turned out, from the public and from the larger bodies that see them.*
+*In plain terms: the office covers every industry where sentients can be hurt, and deaths, violence, abuse, and crime whatever their cause. It also counts harm that comes from several causes at once, such as intoxication and machinery, or from something in the air that everyone breathes. It gathers reports of what went wrong, what nearly went wrong, and how things turned out, from the public and from the larger bodies that see them.*
 
 The office counts what goes wrong in every field, and records how it knows.
 
@@ -193,35 +193,67 @@ The office also counts deaths and harm that no single industry carries:
 - **Property crime, fraud, and cybercrime:** theft and other property crime, fraud, and cybercrime, whether or not anyone is injured.
 - **Harm by public bodies:** deaths in custody, use of force by enforcers, and deaths and serious harm in public care, which the bodies involved are the worst placed to count.
 
-<a id="43-what-it-collects"></a>
-#### 4.3 What It Collects
+<a id="43-combined-causes-and-shared-exposures"></a>
+#### 4.3 Combined Causes and Shared Exposures
+
+Much harm has no single cause and no single moment when it happened. This subsection says which of it the office counts, and how.
+
+<a id="431-what-is-counted"></a>
+##### 4.3.1 What Is Counted
+
+The office counts harm of these kinds, even where each cause alone seems minor, is lawful, or stays within its own limit:
+
+- **Combined causes:** factors that together make harm more likely or worse, such as:
+  - **Fitness to operate:** intoxication, medication, fatigue, or illness while driving or while using machinery, tools, or a weapon;
+  - **Conditions of the work or place:** heat, cold, darkness, noise, weather, or being alone during a hazardous task;
+  - **Substances together:** alcohol with medicines, chemicals that react with each other, or tobacco smoke on top of wildfire smoke; and
+  - **Failures that line up:** faulty equipment together with poor training, missed maintenance, or too few staff.
+- **Shared exposures:** hazards that reach sentients who did not create them, such as:
+  - **Smoke:** second-hand smoke and vapor, and smoke from wildfires and other burning;
+  - **Indoor air:** poor ventilation, carbon monoxide, radon, mold, fumes, infection that spreads through the air, and low oxygen in confined spaces; and
+  - **Pollution from nearby:** dust, pesticides, or fumes carried from a neighboring place or activity.
+- **Slow harm:** injury or illness that builds up from repeated or long exposure or strain, with no single incident to report.
+
+<a id="432-how-it-is-counted"></a>
+##### 4.3.2 How It Is Counted
+
+The office counts this harm on these terms:
+
+- **Every factor recorded:** the safety record lists each factor known or suspected, and how sure the office is of each. It does not stop at the most obvious one.
+- **No double counting:** harm with several causes is shown under each cause and counted once in the overall total.
+- **Not a finding of fault:** listing a factor does not say who was to blame. One factor, such as a worker's intoxication, never hides another, such as a missing machine guard.
+
+<a id="44-what-it-collects"></a>
+#### 4.4 What It Collects
 
 The office collects these kinds of information:
 
-- **Incidents and injuries:** events in which a sentient was harmed, or a place, product, or system failed in a way that could harm one;
-- **Near misses:** events in which harm was narrowly avoided;
-- **Outcomes:** what happened after work, care, or a product was delivered, including the outcomes of licensed and cleared work for each listed act; and
-- **What was involved:** the field, the kind of act, place, or product, the body that carried it, and whether a practice license or practice clearance applied.
+- **What happened:**
+  - **Incidents and injuries:** events in which a sentient was harmed, or a place, product, or system failed in a way that could harm one;
+  - **Near misses:** events in which harm was narrowly avoided;
+  - **Exposures:** sentients exposed to a hazard strongly or long enough that evidence links it to harm, even before any injury or illness shows; and
+  - **Outcomes:** what happened after work, care, or a product was delivered, including the outcomes of licensed and cleared work for each listed act.
+- **What was involved:** every contributing factor under [§4.3 Combined Causes and Shared Exposures](#43-combined-causes-and-shared-exposures), the field, the kind of act, place, or product, the body that carried it, and whether a practice license or practice clearance applied.
 
-<a id="44-where-its-data-comes-from"></a>
-#### 4.4 Where Its Data Comes From
+<a id="45-where-its-data-comes-from"></a>
+#### 4.5 Where Its Data Comes From
 
 The office draws on these sources:
 
 - **Reports it receives:**
   - **The public:** any sentient may report through the route in [§5 Public Incident Reporting](#5-public-incident-reporting).
   - **Public bodies and larger bodies:** a public body, and a system or Institution of Class C or higher, reports to the office on a published schedule:
-    - **What it reports:** the serious incidents, injuries, and near misses that its own safety records show, in the fields and kinds of harm in [§4.1 Fields It Covers](#41-fields-it-covers) and [§4.2 Harm Whatever the Cause](#42-harm-whatever-the-cause); and
+    - **What it reports:** the serious incidents, injuries, and near misses that its own safety records show, in the fields and kinds of harm in [§4.1 Fields It Covers](#41-fields-it-covers) through [§4.3 Combined Causes and Shared Exposures](#43-combined-causes-and-shared-exposures); and
     - **Missed reports:** a missed report is logged as a defect for that body's certifier.
   - **Issuers of practice licenses and clearances:** each issuer reports, for each listed act, the outcomes its own safety records show, including complaints upheld and licenses or clearances withdrawn.
 - **What it gathers itself:**
   - **Victimization survey:** because most crime and abuse is never reported, the office also runs a regular victimization survey. Its answers are data held for statistics under [Chapter Seven §6.1.3 One-Way Statistics](core_07.000_independent_bodies.md#613-one-way-statistics).
   - **Its own access:** it may obtain other information its duties need under [Chapter Seven §6.2 Access to Information](core_07.000_independent_bodies.md#62-access-to-information).
 
-<a id="45-the-public-safety-record"></a>
-#### 4.5 The Public Safety Record
+<a id="46-the-public-safety-record"></a>
+#### 4.6 The Public Safety Record
 
-The **Public Safety Record** is the collection of all the safety records the office keeps. A **safety record** is the office's entry for one reported incident, injury, near miss, danger, or outcome. Survey answers are kept apart from it. The public sees its totals under [§7 Safety Statistics](#7-safety-statistics), and records that identify a sentient are protected under [§6 Protecting and Sharing Safety Data](#6-protecting-and-sharing-safety-data).
+The **Public Safety Record** is the collection of all the safety records the office keeps. A **safety record** is the office's entry for one reported incident, injury, near miss, danger, exposure, or outcome. Survey answers are kept apart from it. The public sees its totals under [§7 Safety Statistics](#7-safety-statistics), and records that identify a sentient are protected under [§6 Protecting and Sharing Safety Data](#6-protecting-and-sharing-safety-data).
 
 **How it records:** each safety record states its source, whether it has been checked, and how sure the office is, on the confidence ladder of [Subcore 7-D §5 The Confidence Ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder). An unchecked report is never published as an established fact.
 
@@ -240,7 +272,7 @@ The **Public Safety Record** is the collection of all the safety records the off
 
 *In plain terms: anyone can report an injury, a near miss, or a danger, easily and safely, and the office tells them what it did with the report.*
 
-The office runs one public route for reporting incidents, injuries, near misses, and dangers.
+The office runs one public route for reporting incidents, injuries, near misses, dangers, and harmful exposures.
 
 <a id="51-using-the-route"></a>
 #### 5.1 Using the Route
@@ -316,14 +348,22 @@ A safety record that identifies a sentient is released only on these terms:
 
 *In plain terms: the office publishes what the numbers show, field by field, with its methods and how sure it is.*
 
+The office publishes its own statistics and tests the totals of the enforcement offices.
+
+<a id="71-what-is-published"></a>
+#### 7.1 What Is Published
+
 The office publishes safety statistics on these terms:
 
-- **What it publishes:** incident, injury, near-miss, and outcome statistics for each field, and for each listed act of licensed and cleared work, with methods, uncertainty, and corrections.
+- **What it publishes:**
+  - **By field and act:** incident, injury, near-miss, exposure, and outcome statistics for each field, and for each listed act of licensed and cleared work, with methods, uncertainty, and corrections; and
+  - **Combinations shown:** the statistics show which causes and exposures often occur together, and who is most exposed, so that a pattern no single field would notice can be seen.
 - **Who may be named:** published statistics may name public bodies and systems or Institutions of Class C or higher. They never name an individual sentient.
 - **Before naming a body:** the office gives each body it names the draft and a chance to answer within a published time, and publishes the answer with the statistics.
 - **Gaps shown:** where data is missing or weak, the office says so.
 
-**Independent checks of enforcement outcomes:**
+<a id="72-independent-checks-of-enforcement-outcomes"></a>
+#### 7.2 Independent Checks of Enforcement Outcomes
 
 The Public Safety Office checks the aggregate safety results of the Special Enforcement Office and the Domestic Enforcement Office separately under [Subcore 19-A §3.5 Ongoing Evaluation of Special Enforcement](subcore_19.010_special_enforcement.md#35-ongoing-evaluation-of-special-enforcement) and [Subcore 19-C §6 Ongoing Evaluation of Domestic Enforcement](subcore_19.030_domestic_violence_and_coercive_control.md#6-ongoing-evaluation-of-domestic-enforcement).
 
@@ -364,7 +404,7 @@ These two offices rely on the numbers this office publishes:
 These two offices look at some of the same deaths and harm, each for its own purpose:
 
 - **The Public Health Office:**
-  - **Who does what:** the Public Safety Office counts deaths and harm, including from overdose, suicide, and preventable disease. [Subcore 7-Y Public Health Office](subcore_07.250_public_health_office.md#subcore-7-y-public-health-office) watches trends in health and warns of them.
+  - **Who does what:** the Public Safety Office counts deaths and harm, including from overdose, suicide, and preventable disease. [Subcore 7-Y Public Health Office](subcore_07.250_public_health_office.md#subcore-7-y-public-health-office) watches trends in health, including harmful exposures, and warns of them.
   - **What passes between them:** this office gives it adverse-event and incident data in totals. The two watch together for adverse effects of the countermeasures the Public Health Office supplies.
 - **The Exceptional Powers Review Office:** the Public Safety Office counts deaths in custody and uses of force. [Subcore 7-W Exceptional Powers Review Office](subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office) reviews and investigates them. This office does not investigate a case.
 
