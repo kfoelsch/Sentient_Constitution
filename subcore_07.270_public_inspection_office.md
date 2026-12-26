@@ -456,4 +456,4 @@ A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading 
 
 **Previous file:** [subcore_07.260_public_housing_office.md](subcore_07.260_public_housing_office.md)
 
-**Next file:** [core_08.000_system_alignment_certification_evaluation.md](core_08.000_system_alignment_certification_evaluation.md)
+**Next file:** [subcore_07.280_public_monetary_office.md](subcore_07.280_public_monetary_office.md)

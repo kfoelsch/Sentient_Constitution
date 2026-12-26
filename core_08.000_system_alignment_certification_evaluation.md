@@ -76,6 +76,6 @@ Certification findings and system operation may supply facts to Standing Records
 
 ---
 
-**Previous file:** [subcore_07.270_public_inspection_office.md](subcore_07.270_public_inspection_office.md)
+**Previous file:** [subcore_07.280_public_monetary_office.md](subcore_07.280_public_monetary_office.md)
 
 **Next file:** [subcore_08.010_system_classification.md](subcore_08.010_system_classification.md)

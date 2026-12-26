@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2576
+# Archived doc_architecture move history: moves 2481–2577
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -192,3 +192,5 @@ Dated records, archives, and translations keep their wording.
 - **Matching parts:** entries in [Chapter Seven §7.3 The Offices](../core_07.000_independent_bodies.md#73-the-offices) and its chart; healthy-home standards in Subcore 7-S §5.3; pests and carbon dioxide buildup among the exposures Subcore 7-F §4.3.1 counts; working entries in Subcores 7-F, 7-P, 7-R, 7-S, and 7-Y; and a line in Article VII-F that whole-building treatment follows the same entry terms in each home.
 
 Committed.
+
+**Two thousand five hundred and seventy-seventh move (Draft Subcore 17-D forum record retention and custody, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings chapter, 1, 2, 3, 4, 5 of [Subcore 17-D forum record retention and custody](../project/translation_drafts/2026-12-26/ch17d_forum_record_retention_custody/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
