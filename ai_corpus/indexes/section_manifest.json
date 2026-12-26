@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-26T00:47:49+00:00",
+  "generated_at": "2026-12-26T07:26:10+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -904,21 +904,21 @@
       ]
     },
     "core_19.000_enforcement.md": {
-      "total_lines": 284,
+      "total_lines": 283,
       "sections": [
-        {"header":"CHAPTER NINETEEN: ENFORCEMENT","level":1,"line_start":1,"line_end":284,"anchor":null},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":48,"line_end":83,"anchor":null},
-        {"header":"2. Why Enforcement Exists","level":3,"line_start":84,"line_end":107,"anchor":"#2-why-enforcement-exists"},
-        {"header":"3. What Must Be Carried Out, and From When","level":3,"line_start":108,"line_end":125,"anchor":"#3-what-must-be-carried-out-and-from-when"},
-        {"header":"4. Who Carries Out Binding Orders","level":3,"line_start":126,"line_end":171,"anchor":"#4-who-carries-out-binding-orders"},
-        {"header":"4.1 Oath of Office","level":4,"line_start":143,"line_end":151,"anchor":"#41-oath-of-office"},
-        {"header":"4.2 Naming Who Acts","level":4,"line_start":152,"line_end":159,"anchor":"#42-naming-who-acts"},
-        {"header":"4.3 Separation, Public Offices, and Service","level":4,"line_start":160,"line_end":171,"anchor":"#43-separation-public-offices-and-service"},
-        {"header":"5. Time Limits and Missed Deadlines","level":3,"line_start":172,"line_end":185,"anchor":"#5-time-limits-and-missed-deadlines"},
-        {"header":"6. Refusal, Stalling, and Evasion","level":3,"line_start":186,"line_end":201,"anchor":"#6-refusal-stalling-and-evasion"},
-        {"header":"7. Delivered as Found, and No Further","level":3,"line_start":202,"line_end":217,"anchor":"#7-delivered-as-found-and-no-further"},
-        {"header":"8. Routing to Special Enforcement","level":3,"line_start":218,"line_end":241,"anchor":"#8-routing-to-special-enforcement"},
-        {"header":"9. Statistical Process Control in Enforcement","level":3,"line_start":242,"line_end":284,"anchor":"#9-statistical-process-control-in-enforcement"}
+        {"header":"CHAPTER NINETEEN: ENFORCEMENT","level":1,"line_start":1,"line_end":283,"anchor":null},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":47,"line_end":82,"anchor":null},
+        {"header":"2. Why Enforcement Exists","level":3,"line_start":83,"line_end":106,"anchor":"#2-why-enforcement-exists"},
+        {"header":"3. What Must Be Carried Out, and From When","level":3,"line_start":107,"line_end":124,"anchor":"#3-what-must-be-carried-out-and-from-when"},
+        {"header":"4. Who Carries Out Binding Orders","level":3,"line_start":125,"line_end":170,"anchor":"#4-who-carries-out-binding-orders"},
+        {"header":"4.1 Oath of Office","level":4,"line_start":142,"line_end":150,"anchor":"#41-oath-of-office"},
+        {"header":"4.2 Naming Who Acts","level":4,"line_start":151,"line_end":158,"anchor":"#42-naming-who-acts"},
+        {"header":"4.3 Separation, Public Offices, and Service","level":4,"line_start":159,"line_end":170,"anchor":"#43-separation-public-offices-and-service"},
+        {"header":"5. Time Limits and Missed Deadlines","level":3,"line_start":171,"line_end":184,"anchor":"#5-time-limits-and-missed-deadlines"},
+        {"header":"6. Refusal, Stalling, and Evasion","level":3,"line_start":185,"line_end":200,"anchor":"#6-refusal-stalling-and-evasion"},
+        {"header":"7. Delivered as Found, and No Further","level":3,"line_start":201,"line_end":216,"anchor":"#7-delivered-as-found-and-no-further"},
+        {"header":"8. Routing to Special Enforcement","level":3,"line_start":217,"line_end":240,"anchor":"#8-routing-to-special-enforcement"},
+        {"header":"9. Statistical Process Control in Enforcement","level":3,"line_start":241,"line_end":283,"anchor":"#9-statistical-process-control-in-enforcement"}
       ]
     },
     "core_20.000_governance.md": {
@@ -1570,19 +1570,39 @@
       ]
     },
     "subcore_07.060_public_safety_office.md": {
-      "total_lines": 282,
+      "total_lines": 473,
       "sections": [
-        {"header":"SUBCORE 7-F: PUBLIC SAFETY OFFICE","level":1,"line_start":2,"line_end":282,"anchor":"#subcore-7-f-public-safety-office"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":59,"anchor":"#1-purpose-role-and-scope"},
-        {"header":"2. Why the Public Safety Office Exists","level":3,"line_start":60,"line_end":92,"anchor":"#2-why-the-public-safety-office-exists"},
-        {"header":"3. Independence and Placement","level":3,"line_start":93,"line_end":113,"anchor":"#3-independence-and-placement"},
-        {"header":"4. Collecting Safety Data","level":3,"line_start":114,"line_end":157,"anchor":"#4-collecting-safety-data"},
-        {"header":"5. Public Incident Reporting","level":3,"line_start":158,"line_end":169,"anchor":"#5-public-incident-reporting"},
-        {"header":"6. Protecting and Sharing Safety Data","level":3,"line_start":170,"line_end":188,"anchor":"#6-protecting-and-sharing-safety-data"},
-        {"header":"7. Safety Statistics","level":3,"line_start":189,"line_end":207,"anchor":"#7-safety-statistics"},
-        {"header":"8. Working with the Other Offices","level":3,"line_start":208,"line_end":229,"anchor":"#8-working-with-the-other-offices"},
-        {"header":"9. Records, Audit, and Challenge","level":3,"line_start":230,"line_end":246,"anchor":"#9-records-audit-and-challenge"},
-        {"header":"10. Statistical Process Control","level":3,"line_start":247,"line_end":282,"anchor":"#10-statistical-process-control"}
+        {"header":"SUBCORE 7-F: PUBLIC SAFETY OFFICE","level":1,"line_start":2,"line_end":473,"anchor":"#subcore-7-f-public-safety-office"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":72,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why the Public Safety Office Exists","level":3,"line_start":73,"line_end":128,"anchor":"#2-why-the-public-safety-office-exists"},
+        {"header":"2.1 What Goes Wrong without It","level":4,"line_start":90,"line_end":99,"anchor":"#21-what-goes-wrong-without-it"},
+        {"header":"2.2 Why It Stands Apart","level":4,"line_start":100,"line_end":108,"anchor":"#22-why-it-stands-apart"},
+        {"header":"2.3 Constitutional Grounding","level":4,"line_start":109,"line_end":128,"anchor":"#23-constitutional-grounding"},
+        {"header":"3. Independence and Placement","level":3,"line_start":129,"line_end":149,"anchor":"#3-independence-and-placement"},
+        {"header":"4. Collecting Safety Data","level":3,"line_start":150,"line_end":228,"anchor":"#4-collecting-safety-data"},
+        {"header":"4.1 Fields It Covers","level":4,"line_start":167,"line_end":178,"anchor":"#41-fields-it-covers"},
+        {"header":"4.2 Harm Whatever the Cause","level":4,"line_start":179,"line_end":196,"anchor":"#42-harm-whatever-the-cause"},
+        {"header":"4.3 What It Collects","level":4,"line_start":197,"line_end":206,"anchor":"#43-what-it-collects"},
+        {"header":"4.4 Where Its Data Comes From","level":4,"line_start":207,"line_end":221,"anchor":"#44-where-its-data-comes-from"},
+        {"header":"4.5 The Public Safety Record","level":4,"line_start":222,"line_end":228,"anchor":"#45-the-public-safety-record"},
+        {"header":"5. Public Incident Reporting","level":3,"line_start":229,"line_end":263,"anchor":"#5-public-incident-reporting"},
+        {"header":"5.1 Using the Route","level":4,"line_start":246,"line_end":254,"anchor":"#51-using-the-route"},
+        {"header":"5.2 Protecting Those Who Report","level":4,"line_start":255,"line_end":263,"anchor":"#52-protecting-those-who-report"},
+        {"header":"6. Protecting and Sharing Safety Data","level":3,"line_start":264,"line_end":304,"anchor":"#6-protecting-and-sharing-safety-data"},
+        {"header":"6.1 How Reports Are Protected","level":4,"line_start":281,"line_end":289,"anchor":"#61-how-reports-are-protected"},
+        {"header":"6.2 When a Safety Record Identifies a Sentient","level":4,"line_start":290,"line_end":304,"anchor":"#62-when-a-safety-record-identifies-a-sentient"},
+        {"header":"7. Safety Statistics","level":3,"line_start":305,"line_end":333,"anchor":"#7-safety-statistics"},
+        {"header":"8. Working with the Other Offices","level":3,"line_start":334,"line_end":398,"anchor":"#8-working-with-the-other-offices"},
+        {"header":"8.1 Risk and Information Offices","level":4,"line_start":351,"line_end":361,"anchor":"#81-risk-and-information-offices"},
+        {"header":"8.2 Health and Exceptional Powers Review Offices","level":4,"line_start":362,"line_end":371,"anchor":"#82-health-and-exceptional-powers-review-offices"},
+        {"header":"8.3 Root-Cause, Standards, and Remedy Offices","level":4,"line_start":372,"line_end":380,"anchor":"#83-root-cause-standards-and-remedy-offices"},
+        {"header":"8.4 Research Requests","level":4,"line_start":381,"line_end":393,"anchor":"#84-research-requests"},
+        {"header":"8.5 Forums and Certifiers","level":4,"line_start":394,"line_end":398,"anchor":"#85-forums-and-certifiers"},
+        {"header":"9. Records, Audit, and Challenge","level":3,"line_start":399,"line_end":426,"anchor":"#9-records-audit-and-challenge"},
+        {"header":"10. Statistical Process Control","level":3,"line_start":427,"line_end":473,"anchor":"#10-statistical-process-control"},
+        {"header":"10.1 Processes It Watches","level":4,"line_start":443,"line_end":453,"anchor":"#101-processes-it-watches"},
+        {"header":"10.2 Capacity","level":4,"line_start":454,"line_end":458,"anchor":"#102-capacity"},
+        {"header":"10.3 Security Incidents","level":4,"line_start":459,"line_end":473,"anchor":"#103-security-incidents"}
       ]
     },
     "subcore_07.070_public_audit_office.md": {
@@ -1682,9 +1702,9 @@
       ]
     },
     "subcore_07.120_public_remedy_and_restoration_office.md": {
-      "total_lines": 338,
+      "total_lines": 340,
       "sections": [
-        {"header":"SUBCORE 7-L: PUBLIC REMEDY AND RESTORATION OFFICE","level":1,"line_start":2,"line_end":338,"anchor":"#subcore-7-l-public-remedy-and-restoration-office"},
+        {"header":"SUBCORE 7-L: PUBLIC REMEDY AND RESTORATION OFFICE","level":1,"line_start":2,"line_end":340,"anchor":"#subcore-7-l-public-remedy-and-restoration-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":76,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Remedy and Restoration Office Exists","level":3,"line_start":77,"line_end":117,"anchor":"#2-why-the-public-remedy-and-restoration-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":118,"line_end":154,"anchor":"#3-independence-and-placement"},
@@ -1693,9 +1713,9 @@
         {"header":"4. Post-Order Remedy Execution and Restitution Administration","level":3,"line_start":155,"line_end":184,"anchor":"#4-post-order-remedy-execution-and-restitution-administration"},
         {"header":"5. Restoration, Reassessment Intake, and Staged Re-Entry Administration","level":3,"line_start":185,"line_end":219,"anchor":"#5-restoration-reassessment-intake-and-staged-re-entry-administration"},
         {"header":"6. Remedy-Parity Reporting, Backlog Tracking, and Anti-Monopoly Coordination","level":3,"line_start":220,"line_end":249,"anchor":"#6-remedy-parity-reporting-backlog-tracking-and-anti-monopoly-coordination"},
-        {"header":"7. Working with the Other Offices and Forums","level":3,"line_start":250,"line_end":271,"anchor":"#7-working-with-the-other-offices-and-forums"},
-        {"header":"8. Records, Audit, and Challenge","level":3,"line_start":272,"line_end":302,"anchor":"#8-records-audit-and-challenge"},
-        {"header":"9. Statistical Process Control","level":3,"line_start":303,"line_end":338,"anchor":"#9-statistical-process-control"}
+        {"header":"7. Working with the Other Offices and Forums","level":3,"line_start":250,"line_end":273,"anchor":"#7-working-with-the-other-offices-and-forums"},
+        {"header":"8. Records, Audit, and Challenge","level":3,"line_start":274,"line_end":304,"anchor":"#8-records-audit-and-challenge"},
+        {"header":"9. Statistical Process Control","level":3,"line_start":305,"line_end":340,"anchor":"#9-statistical-process-control"}
       ]
     },
     "subcore_07.130_public_backup_office.md": {
