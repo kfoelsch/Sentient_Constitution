@@ -24,7 +24,7 @@
 - 제2장 원칙:
   - [§6.1 시정과 구제](core_02.000_values_principles.md#61-correction-and-remedy);
   - [§5.2 쉬운 언어 접근성(참여와 관리 의무)](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty);
-  - [§12.2.4 Proxy-Divergence Invalidation](core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation);
+  - [§12.2.4 대리 지표 괴리에 따른 무효화](core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation);
 - 제4장 조항:
   - [제XVII-B조](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy)(*피해 구제와 구제의 권리*),
   - [제XXVIII-B조](core_04.050_rights_part_f.md#article-xxviii-b-contestability-and-proportional-restriction-limits)(*이의 제기와 비례적 제한의 한계*),

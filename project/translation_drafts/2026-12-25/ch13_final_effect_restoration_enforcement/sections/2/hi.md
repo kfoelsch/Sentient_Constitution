@@ -24,7 +24,7 @@
 - अध्याय दो के सिद्धांत:
   - [§6.1 सुधार और प्रतिकार](core_02.000_values_principles.md#61-correction-and-remedy);
   - [§5.2 सरल भाषा की सुलभता (भागीदारी और संरक्षण का कर्तव्य)](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty);
-  - [§12.2.4 Proxy-Divergence Invalidation](core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation);
+  - [§12.2.4 प्रॉक्सी विचलन का अमान्यकरण](core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation);
 - अध्याय चार के अनुच्छेद:
   - [अनुच्छेद XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*निवारण और प्रतिकार का अधिकार*);
   - [अनुच्छेद XXVIII-B](core_04.050_rights_part_f.md#article-xxviii-b-contestability-and-proportional-restriction-limits) (*चुनौती देने और आनुपातिक प्रतिबंध की सीमाएँ*);

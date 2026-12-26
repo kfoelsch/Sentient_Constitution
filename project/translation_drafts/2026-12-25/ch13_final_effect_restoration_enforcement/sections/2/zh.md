@@ -24,7 +24,7 @@
 - 第二章原则：
   - [§6.1 纠正与救济](core_02.000_values_principles.md#61-correction-and-remedy);
   - [§5.2 通俗语言可及性（参与和管理义务）](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty);
-  - [§12.2.4 Proxy-Divergence Invalidation](core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation);
+  - [§12.2.4 代理指标偏离导致的无效化](core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation);
 - 第四章条款：
   - [第XVII-B条](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy)（*获得补救与救济的权利*）；
   - [第XXVIII-B条](core_04.050_rights_part_f.md#article-xxviii-b-contestability-and-proportional-restriction-limits)（*可争议性与比例限制界限*）；

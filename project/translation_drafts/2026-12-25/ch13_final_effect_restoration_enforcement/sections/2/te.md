@@ -24,7 +24,7 @@
 - అధ్యాయం రెండు సూత్రాలు:
   - [§6.1 సవరణ, పరిహారం](core_02.000_values_principles.md#61-correction-and-remedy);
   - [§5.2 సరళ భాష అందుబాటు (పాల్గొనడం, సంరక్షణ కర్తవ్యం)](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty);
-  - [§12.2.4 Proxy-Divergence Invalidation](core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation);
+  - [§12.2.4 ప్రత్యామ్నాయ సూచిక వ్యత్యాసం వల్ల చెల్లనిదిగా చేయడం](core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation);
 - అధ్యాయం నాలుగు ఆర్టికళ్లు:
   - [అధికరణం XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*న్యాయ నివారణ, పరిహార హక్కు*);
   - [ఆర్టికల్ XXVIII-B](core_04.050_rights_part_f.md#article-xxviii-b-contestability-and-proportional-restriction-limits) (*సవాలు, అనుపాత నిర్బంధ పరిమితులు*);

@@ -24,7 +24,7 @@
 - 第2章の原則：
   - [§6.1 是正と救済](core_02.000_values_principles.md#61-correction-and-remedy);
   - [§5.2 平易な言語によるアクセス（参加と管理責任）](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty);
-  - [§12.2.4 Proxy-Divergence Invalidation](core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation);
+  - [§12.2.4 代理指標の乖離による無効化](core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation);
 - 第4章の条文：
   - [第XVII-B条](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy)（*救済と補償を受ける権利*）
   - [第XXVIII-B条](core_04.050_rights_part_f.md#article-xxviii-b-contestability-and-proportional-restriction-limits)（*異議申立てと比例的制限の限界*）

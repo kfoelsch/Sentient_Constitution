@@ -24,7 +24,7 @@
 - หลักการบทที่สอง:
   - [§6.1 การแก้ไขและเยียวยา](core_02.000_values_principles.md#61-correction-and-remedy);
   - [§5.2 การเข้าถึงภาษาที่เข้าใจง่าย (หน้าที่การมีส่วนร่วมและดูแล)](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty);
-  - [§12.2.4 Proxy-Divergence Invalidation](core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation);
+  - [§12.2.4 การทำให้เป็นโมฆะจากความเบี่ยงเบนของตัวแทน](core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation);
 - มาตราบทที่สี่:
   - [มาตรา XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*สิทธิในการชดเชยและเยียวยา*)
   - [มาตรา XXVIII-B](core_04.050_rights_part_f.md#article-xxviii-b-contestability-and-proportional-restriction-limits) (*การโต้แย้งและขอบเขตข้อจำกัดที่ได้สัดส่วน*)
