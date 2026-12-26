@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2599
+# Archived doc_architecture move history: moves 2481–2600
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -251,3 +251,5 @@ Committed.
 **Two thousand five hundred and ninety-eighth move (Danger stops reviewed by technical forums, by LEQU risk class, custodian, asked in session, 2026-12-26, changes meaning).** New [Subcore 7-AA §7.3 Which Forum Reviews It](../subcore_07.270_public_inspection_office.md#73-which-forum-reviews-it) sends each danger stop to the technical forum for that kind of danger, in place of "the forum with jurisdiction". The yearly LEQU at risk of the danger itself sets its risk class, on the bands of Subcore 8-A §4.1. The class sets the time for full and repeated review (7, 14, 30, 60, or 90 days, in place of 30 days for all) and the depth of the panel. The first decision stays at three days for every stop, so that a small body stopped by mistake does not wait longer because its danger is small. Matching lines are in Subcore 16-A §7, Chapter Seventeen §3.2, and CF-16.440 §7. Committed.
 
 **Two thousand five hundred and ninety-ninth move (Draft Chapter Eighteen assemblies, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 8.5, 8.6, 8.7, 8.8, 9, 10, 10.1, 10.2, 10.3, 10.4, 11, 11.1, 11.2, 11.3, 12 of [Chapter Eighteen assemblies](../project/translation_drafts/2026-12-26/ch18_assemblies/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand six hundredth move (Draft Subcore 18-A taxation, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings subcore, 1, 2, 3 of [Subcore 18-A taxation](../project/translation_drafts/2026-12-26/ch18a_taxation/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.

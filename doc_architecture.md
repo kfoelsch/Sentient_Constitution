@@ -1754,9 +1754,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2511:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md) (base commit `38bc5a907`). Entries retain their original wording.
 
-**Historical moves 2481–2599:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2599_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2599_ARCHIVED_2026-12-26.md) (base commit `1f2a6ae3`). Entries retain their original wording.
-
-**Two thousand six hundredth move (Draft Subcore 18-A taxation, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings subcore, 1, 2, 3 of [Subcore 18-A taxation](project/translation_drafts/2026-12-26/ch18a_taxation/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+**Historical moves 2481–2600:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2600_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2600_ARCHIVED_2026-12-26.md) (base commit `69e89062c`). Entries retain their original wording.
 
 **Two thousand six hundred and first move (Correct move 2600 ordinal, custodian, asked in session, 2026-12-26).** Corrected the written ordinal in the Subcore 18-A draft entry to match move 2600. The move number and translation content remain unchanged. Committed.
 
@@ -1863,5 +1861,7 @@ Committed.
 **Two thousand six hundred and forty-eighth move (Draft Subcore 20-G public function handover, custodian, asked in session, 2026-12-26).** Drafted all fifteen headings of the current English subcore in 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
 
 **Two thousand six hundred and forty-ninth move (Plain-language rewrite of the related-rules note in Corpus and Authority Stack, custodian, asked in session, 2026-12-26, wording only).** In [Def.I1 Corpus and Authority Stack](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack), replaced the dense paragraph after *Cluster members* with a short *Supporting definition* note on Constitutional Constraint and a four-item *Where to find related rules* list. Every link is kept, and no duty, scope, or cluster membership changes. Committed.
+
+**Two thousand six hundred and fiftieth move (Draft Chapter Twenty-One non-regression, custodian, asked in session, 2026-12-26).** Drafted all eight headings of the current English chapter in 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
 
 **Next file:** [README.md](README.md)

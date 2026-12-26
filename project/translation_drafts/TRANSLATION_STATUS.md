@@ -4,8 +4,8 @@ Generated from current English sources and recorded draft coverage. Refresh with
 
 ## At a glance
 
-- Source files: 133 · Complete 28 · Partial 25 · Recheck 0 · No tracked draft 80
-- Current complete draft units: 16967/52478 (32.3%; heading × language); partial 19, stale 1387, invalid 0, missing 34105, other/duplicate 0
+- Source files: 133 · Complete 29 · Partial 25 · Recheck 0 · No tracked draft 79
+- Current complete draft units: 17119/52478 (32.6%; heading × language); partial 19, stale 1387, invalid 0, missing 33953, other/duplicate 0
 - Files with source or draft reconciliation flags: 21
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -40,7 +40,7 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 18 · Chapter Eighteen: Assemblies | 2 | 2 | 0 | 0 | 0 | 1007/1007 | 0 |
 | 19 · Chapter Nineteen: Enforcement | 8 | 1 | 1 | 0 | 6 | 361/2717 | 0 |
 | 20 · Chapter Twenty: Constitutional Contract, Legitimacy, Authorization, And Stewardship | 8 | 8 | 0 | 0 | 0 | 1786/1786 | 0 |
-| 21 · Chapter Twenty-One: Non-Regression And Substantive Amendment Validity | 2 | 0 | 0 | 0 | 2 | 0/323 | 0 |
+| 21 · Chapter Twenty-One: Non-Regression And Substantive Amendment Validity | 2 | 1 | 0 | 0 | 1 | 152/323 | 0 |
 | 22 · Chapter Twenty-Two: Amendment, Ratification, And Procedural Validity | 1 | 0 | 0 | 0 | 1 | 0/646 | 0 |
 | 23 · Chapter Twenty-Three: Expansion, Supremacy, And External Legal Orders | 1 | 0 | 0 | 0 | 1 | 0/285 | 0 |
 | 24 · Chapter Twenty-Four: Incorporation Bridge | 1 | 0 | 0 | 0 | 1 | 0/266 | 0 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 893 | 1 | 73 | 1795 | 0 |
-| Bengali (bn) | 893 | 1 | 73 | 1795 | 0 |
-| Spanish (es) | 893 | 1 | 73 | 1795 | 0 |
-| Persian (fa) | 893 | 1 | 73 | 1795 | 0 |
-| French (fr) | 893 | 1 | 73 | 1795 | 0 |
-| Hindi (hi) | 893 | 1 | 73 | 1795 | 0 |
-| Indonesian (id) | 893 | 1 | 73 | 1795 | 0 |
-| Japanese (ja) | 893 | 1 | 73 | 1795 | 0 |
-| Korean (ko) | 893 | 1 | 73 | 1795 | 0 |
-| Marathi (mr) | 893 | 1 | 73 | 1795 | 0 |
-| Portuguese (pt) | 893 | 1 | 73 | 1795 | 0 |
-| Russian (ru) | 893 | 1 | 73 | 1795 | 0 |
-| Tamil (ta) | 893 | 1 | 73 | 1795 | 0 |
-| Telugu (te) | 893 | 1 | 73 | 1795 | 0 |
-| Thai (th) | 893 | 1 | 73 | 1795 | 0 |
-| Turkish (tr) | 893 | 1 | 73 | 1795 | 0 |
-| Urdu (ur) | 893 | 1 | 73 | 1795 | 0 |
-| Vietnamese (vi) | 893 | 1 | 73 | 1795 | 0 |
-| Chinese (zh) | 893 | 1 | 73 | 1795 | 0 |
+| Arabic (ar) | 901 | 1 | 73 | 1787 | 0 |
+| Bengali (bn) | 901 | 1 | 73 | 1787 | 0 |
+| Spanish (es) | 901 | 1 | 73 | 1787 | 0 |
+| Persian (fa) | 901 | 1 | 73 | 1787 | 0 |
+| French (fr) | 901 | 1 | 73 | 1787 | 0 |
+| Hindi (hi) | 901 | 1 | 73 | 1787 | 0 |
+| Indonesian (id) | 901 | 1 | 73 | 1787 | 0 |
+| Japanese (ja) | 901 | 1 | 73 | 1787 | 0 |
+| Korean (ko) | 901 | 1 | 73 | 1787 | 0 |
+| Marathi (mr) | 901 | 1 | 73 | 1787 | 0 |
+| Portuguese (pt) | 901 | 1 | 73 | 1787 | 0 |
+| Russian (ru) | 901 | 1 | 73 | 1787 | 0 |
+| Tamil (ta) | 901 | 1 | 73 | 1787 | 0 |
+| Telugu (te) | 901 | 1 | 73 | 1787 | 0 |
+| Thai (th) | 901 | 1 | 73 | 1787 | 0 |
+| Turkish (tr) | 901 | 1 | 73 | 1787 | 0 |
+| Urdu (ur) | 901 | 1 | 73 | 1787 | 0 |
+| Vietnamese (vi) | 901 | 1 | 73 | 1787 | 0 |
+| Chinese (zh) | 901 | 1 | 73 | 1787 | 0 |
 
 ## Published translations and review
 
@@ -353,7 +353,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER TWENTY-ONE: NON-REGRESSION AND SUBSTANTIVE AMENDMENT VALIDITY](../../core_21.000_non_regression.md) | untracked | 0/152 | — |
+| [CHAPTER TWENTY-ONE: NON-REGRESSION AND SUBSTANTIVE AMENDMENT VALIDITY](../../core_21.000_non_regression.md) | complete | 152/152 | [coverage](2026-12-26/ch21_non_regression/coverage.json) |
 | [SUBCORE 21-A: NON-REGRESSION DETERMINATIONS](../../subcore_21.010_non_regression_determinations.md) | untracked | 0/171 | — |
 
 </details>
