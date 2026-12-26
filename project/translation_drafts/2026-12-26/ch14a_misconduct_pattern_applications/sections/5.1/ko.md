@@ -21,7 +21,7 @@
     - [유인 정렬](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment),
     - [감독](definitions/apex_oversight_leg.md#oversight-constitutional),
   - **공정성과 장악:**
-    - [절차 공정성](definitions/community_and_fairness.md#defp-s31-procedural-fairness), 그리고
+    - [절차적 공정성](definitions/community_and_fairness.md#defp-s31-procedural-fairness), 그리고
     - [체계 장악](definitions/capture_and_resistance.md#defc-s102-system-capture).
 - 이행 맥락: 실질적으로 관련되는 경우 채택된 [CJS-3.110 §6 — 무결성 보장과 회복력 운영](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations)의 부패 및 부당 영향 방지 감사 통제와 채택된 **[CS-20.305 — 핵심 체계 관리](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) 및 [CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)**(*자원 배분과 자금 관리*)의 유인 통치 및 자금 관리 통제.
 
@@ -34,7 +34,7 @@
 - [감사 가능성](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
 - [유인 정렬](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
 - [감독](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
-- [절차 공정성](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [절차적 공정성](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
 - [체계 장악](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
 
 </details>

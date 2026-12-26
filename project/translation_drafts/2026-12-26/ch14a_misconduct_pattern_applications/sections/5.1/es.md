@@ -23,7 +23,7 @@
   - **Equidad y captura:**
     - [Equidad procesal](definitions/community_and_fairness.md#defp-s31-procedural-fairness), y
     - [Captura del sistema](definitions/capture_and_resistance.md#defc-s102-system-capture).
-- Contexto de implementación: los controles adoptados de auditabilidad contra corrupción e influencia indebida de [CJS-3.110 §6 — garantía de integridad y operaciones de resiliencia](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) y los controles adoptados de gobernanza de incentivos y custodia de financiación de **[CS-20.305 — custodia de sistemas críticos](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)** y **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Asignación de recursos y custodia de financiación*) cuando sean materialmente pertinentes.
+- Contexto de implementación: los controles adoptados de auditabilidad contra corrupción e influencia indebida de [CJS-3.110 §6 — garantía de integridad y operaciones de resiliencia](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) y los controles adoptados de gobernanza de incentivos y custodia de financiación de **[CS-20.305 — Custodia de sistemas críticos](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)** y **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Asignación de recursos y custodia de financiación*) cuando sean materialmente pertinentes.
 
 </details>
 
@@ -113,5 +113,5 @@ El intercambio de beneficios por sí solo no basta. Debe demostrarse el vínculo
   - **Criterio 3** (*Efecto de reversión material*) — cuando el intercambio produce una reversión material o un desvío estructural equivalente.
   - **Criterio 4** (*Conducta causalmente significativa*) — cuando contribuye materialmente al bloqueo de derechos de impugnación, corrección demorada más allá de la reparación práctica, degradación del Piso de Derechos o debilitamiento selectivo de ejecución o reparación.
   - **Criterio 6** (*Anulación operativa*) — solo cuando la prueba de la **sección 5** y la **sección 7 del Capítulo Catorce** muestra que el proceso o los recursos constitucionales quedaron inutilizables en la práctica.
-- **Not enough alone:**
+- **No basta por sí solo:**
   - El soborno, dar, recibir, solicitar o canalizar por sí solos no bastan para una ACMD final sin demostrar los criterios y el debido proceso requeridos.

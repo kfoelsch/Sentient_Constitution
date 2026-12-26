@@ -30,7 +30,7 @@
     - [Chương Mười Hai §4.5](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Khóa đặc biệt — Địa vị Phục vụ Diễn đàn và Lòng tin Phản hiến pháp*).
   - Đọc cùng: [Chương Ba](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) về định nghĩa được nêu trong từng tiểu mục mô thức; [Tiểu lõi 10-F §1 Mục đích, Vai trò và Phạm vi](subcore_10.060_standing_integration.md#1-purpose-role-and-scope) (S10-F §1) (*liệt kê ví dụ đã giải của Câu hỏi 3, đối chiếu hai lớp cho tổn hại lộ trình có kiểm soát đã xác minh*).
 - **Ví dụ đã giải:**
-  - Ví dụ đã giải (không thêm quy tắc): [CJS-14.105 Minh họa ứng dụng](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §6 Triển khai Không tuân thủ với Chỉ dấu Cảm nhận Đáng tin (Tầng A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-6-non-compliant-deployment-with-a-credible-sentience-indicator-tier-a) và [CJS-14.105 §10 Các mẫu định tuyến Câu hỏi 3](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
+  - Ví dụ đã giải (không thêm quy tắc): [CJS-14.105 Ví dụ Áp dụng](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §6 Triển khai Không Tuân thủ với Chỉ báo Cảm nhận Đáng tin (Mức A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-6-non-compliant-deployment-with-a-credible-sentience-indicator-tier-a) và [CJS-14.105 §10 Mô thức Định tuyến Câu hỏi 3](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 
 </details>
 

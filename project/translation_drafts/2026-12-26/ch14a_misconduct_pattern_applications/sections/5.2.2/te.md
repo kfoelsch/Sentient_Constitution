@@ -15,7 +15,7 @@
   - సమీక్ష, ప్రచురణ, పర్యవేక్షణ వంటి రాజ్యాంగ ప్రక్రియలు వాస్తవంగా ఎలా పనిచేస్తాయి;
 - **కనీస స్థాయిలు, సవాలు:**
   - **నాలుగో అధ్యాయం** హక్కుల కనీస స్థాయి లేదా ఇతర [రాజ్యాంగ పరిమితులు](definitions/corpus_and_authority.md#defi12-constitutional-constraint);
-  - [సవాలు సామర్థ్యం](definitions/accountability_and_redress.md#defa-s17-contestability);
+  - [సవాలు చేయగలగడం](definitions/accountability_and_redress.md#defa-s17-contestability);
 - **పరిహారం, రికార్డులు, బలం:**
   - పరిహార ప్రాప్తి ([పరిహార వ్యవస్థ](definitions/accountability_and_redress.md#remedy-system));
   - [రికార్డు సమగ్రత](definitions/accountability_and_redress.md#defa-s118-record-integrity) లేదా [ఆధారాల పరిరక్షణ](definitions/transparency_and_audit.md#defo13-evidence-preservation); లేదా

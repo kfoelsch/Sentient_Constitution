@@ -25,7 +25,7 @@
     - [जवाबदेही](definitions/apex_accountability_leg.md#accountability),
     - [लेखापरीक्षण-योग्यता](definitions/transparency_and_audit.md#defo11-auditability),
   - **प्रतिवाद और निगरानी:**
-    - [चुनौती-योग्यता](definitions/accountability_and_redress.md#defa-s17-contestability),
+    - [प्रतिवाद की संभावना](definitions/accountability_and_redress.md#defa-s17-contestability),
     - [निगरानी](definitions/apex_oversight_leg.md#oversight-constitutional),
   - **निष्पक्षता और रिपोर्टिंग:**
     - [प्रक्रियागत निष्पक्षता](definitions/community_and_fairness.md#defp-s31-procedural-fairness),
@@ -41,7 +41,7 @@
 
 - [जवाबदेही](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 - [लेखापरीक्षण-योग्यता](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [चुनौती-योग्यता](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [प्रतिवाद की संभावना](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
 - [निगरानी](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
 - [प्रक्रियागत निष्पक्षता](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
 - [संरक्षित रिपोर्टिंग (मुखबिरी)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)

@@ -16,7 +16,7 @@
   - अधोप्रवाह: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*उल्लंघन अक्ष स्तर 7–9 पदनाम*); [§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd) (*अंतिम ACMD जारी करने का विशेष अधिकार*)।
 - मार्गनिर्देशन और पठन:
   - विषय मार्गनिर्देशन (अनिवार्य सहपठन): [अध्याय बारह §4.5 विशेष लॉक](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*चुनौती मार्ग या सूचना क्षेत्र भरने पर प्रश्न 3 नियंत्रित मार्ग लॉक मार्गनिर्देशन, केवल सामान्य लॉक*)।
-  - जहाँ चुनौती मार्ग की उपयोगिता और प्रकाशन सारगत हैं, वहाँ **अध्याय तीन** के [चुनौती-योग्यता](definitions/accountability_and_redress.md#defa-s17-contestability) और [पारदर्शिता](definitions/transparency_and_audit.md#defo17-transparency) के साथ पढ़ें।
+  - जहाँ चुनौती मार्ग की उपयोगिता और प्रकाशन सारगत हैं, वहाँ **अध्याय तीन** के [प्रतिवाद की संभावना](definitions/accountability_and_redress.md#defa-s17-contestability) और [पारदर्शिता](definitions/transparency_and_audit.md#defo17-transparency) के साथ पढ़ें।
   - मंच संचालन: प्रवेश छँटाई, समेकन और प्रतिनिधिक उपचार के लिए [अध्याय सोलह §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) से [§6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) तक।
 - **अलग प्रतिरूप:**
   - अलग प्रतिरूप: [§4.3](#43-info-sphere-zone-flooding) सूचना क्षेत्र भरने को समेटता है।
@@ -26,7 +26,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ (O · M · A · C)</span></strong></summary>
 
-- [चुनौती-योग्यता](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [प्रतिवाद की संभावना](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
 - [प्रक्रियागत निष्पक्षता](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
 
 </details>

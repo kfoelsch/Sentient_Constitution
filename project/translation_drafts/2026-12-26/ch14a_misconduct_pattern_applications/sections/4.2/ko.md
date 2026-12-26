@@ -16,7 +16,7 @@
   - 하위 내용: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation)(*위반 축 7–9단계 지정*), [§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd)(*최종 ACMD 발행 전속 권한*).
 - 배정과 읽기:
   - 주제 배정(필수 함께 읽기): [제12장 §4.5 특별 제한](core_12.000_violation_consequences.md#45-special-locks)(12.000 §4.5)(*이의 경로 또는 정보 영역 범람의 질문 3 제한 경로 제한 배정, 일반 제한만*).
-  - 이의 경로의 사용 가능성과 공표가 중요하면 **제3장**의 [이의 제기 가능성](definitions/accountability_and_redress.md#defa-s17-contestability) 및 [투명성](definitions/transparency_and_audit.md#defo17-transparency)과 함께 읽는다.
+  - 이의 경로의 사용 가능성과 공표가 중요하면 **제3장**의 [다툴 수 있음](definitions/accountability_and_redress.md#defa-s17-contestability) 및 [투명성](definitions/transparency_and_audit.md#defo17-transparency)과 함께 읽는다.
   - 포럼 운영: 접수 분류, 통합, 대표 처리에 관해 [제16장 §4](core_16.000_forum.md#4-default-venue-and-primary-stakes)(16.000 §4)부터 [§6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture)까지.
 - **별도 유형:**
   - 별도 유형: [§4.3](#43-info-sphere-zone-flooding)은 정보 영역 범람을 다룬다.
@@ -26,8 +26,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">정의(O · M · A · C)</span></strong></summary>
 
-- [이의 제기 가능성](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [절차 공정성](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [다툴 수 있음](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [절차적 공정성](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
 
 </details>
 

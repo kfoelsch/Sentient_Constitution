@@ -7,7 +7,7 @@
 
 <a id="623-material-links"></a>
 
-##### 6.2.3 Material Links
+##### 6.2.3 Liens substantiels
 
 La conduite relève du champ uniquement si elle est substantiellement liée à un ou plusieurs des éléments suivants :
 - **Dissimulation et faveur :**

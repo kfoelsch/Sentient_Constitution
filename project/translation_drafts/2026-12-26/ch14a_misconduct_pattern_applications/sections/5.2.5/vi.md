@@ -17,5 +17,5 @@ Người đánh giá xem xét các mô thức như sau:
 - **Force và nullification:**
   - **Tiêu chí 5** (*Nổi loạn hoặc phá hoại bằng vũ lực ở mức trọng yếu*) — khi chỉ thị tổ chức hoặc cho phép một cách trọng yếu việc dùng vũ lực trái luật, cưỡng ép hay chiếm quyền để lật đổ, đình chỉ hoặc thay thế thẩm quyền hiến định đang có hiệu lực.
   - **Tiêu chí 6** (*Vô hiệu hóa trong thực tế*) — chỉ khi chứng minh theo **Chương Mười Bốn mục 5** và **mục 7** cho thấy quy trình hiến định hoặc biện pháp khắc phục không thể dùng trong thực tế.
-- **Not enough alone:**
+- **Tự nó chưa đủ:**
   - Chỉ ban lệnh, tuân lệnh, thứ bậc hay tham gia vai trò không đủ cho ACMD cuối cùng nếu thiếu tiêu chí và chứng minh thủ tục công bằng bắt buộc.

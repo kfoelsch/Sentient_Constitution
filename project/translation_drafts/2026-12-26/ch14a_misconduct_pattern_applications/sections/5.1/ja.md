@@ -22,7 +22,7 @@
     - [監督](definitions/apex_oversight_leg.md#oversight-constitutional)、
   - **公正と捕捉：**
     - [手続的公正](definitions/community_and_fairness.md#defp-s31-procedural-fairness)、および
-    - [制度捕捉](definitions/capture_and_resistance.md#defc-s102-system-capture)。
+    - [制度の取り込み](definitions/capture_and_resistance.md#defc-s102-system-capture)。
 - 実施の文脈：実質的に関係する場合、採択済みの[CJS-3.110 §6 — 公正性保証と強靱性運用](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations)の汚職・不当影響防止の監査可能性統制と、採択済みの**[CS-20.305 — 重要制度の管理](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)および[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)**（*資源配分と資金管理*）の誘因統治・資金管理統制。
 
 </details>
@@ -35,7 +35,7 @@
 - [誘因の整合](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
 - [監督](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
 - [手続的公正](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [制度捕捉](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
+- [制度の取り込み](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
 
 </details>
 

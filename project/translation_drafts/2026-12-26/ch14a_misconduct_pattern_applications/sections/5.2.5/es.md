@@ -17,5 +17,5 @@ Quienes evalúan examinan estos patrones del siguiente modo:
 - **Force y nullification:**
   - **Criterio 5** (*Insurrección o subversión forzosa material*) — cuando la directiva organiza o autoriza materialmente fuerza ilícita, coacción o usurpación para derrocar, suspender o reemplazar la autoridad constitucional operativa.
   - **Criterio 6** (*Anulación operativa*) — solo cuando la acreditación del **capítulo catorce, sección 5** y del **capítulo catorce, sección 7** muestra que el proceso constitucional o las reparaciones quedaron inutilizables en la práctica.
-- **Not enough alone:**
+- **No basta por sí solo:**
   - La emisión de órdenes, obediencia, jerarquía o participación en una función por sí solas no bastan para una ACMD final sin los criterios y la demostración del debido proceso requeridos.

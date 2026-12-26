@@ -16,7 +16,7 @@
   - దిగువ పాఠ్యం: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*ఉల్లంఘన అక్షం 7–9 స్థాయి నిర్ధారణ*); [§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd) (*తుది ACMD జారీ ప్రత్యేక అధికారం*).
 - మార్గనిర్దేశం, పఠనం:
   - అంశ మార్గనిర్దేశం (తప్పనిసరి సహపఠనం): [పన్నెండో అధ్యాయం §4.5 ప్రత్యేక లాకులు](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*సవాలు మార్గం లేదా సమాచార క్షేత్ర ముంపునకు ప్రశ్న 3 నియంత్రిత మార్గ లాకు మార్గనిర్దేశం, సాధారణ లాకులు మాత్రమే*).
-  - సవాలు మార్గ వినియోగం, ప్రచురణ గణనీయమైనప్పుడు **మూడో అధ్యాయం**లో [సవాలు సామర్థ్యం](definitions/accountability_and_redress.md#defa-s17-contestability), [పారదర్శకత](definitions/transparency_and_audit.md#defo17-transparency)తో చదవాలి.
+  - సవాలు మార్గ వినియోగం, ప్రచురణ గణనీయమైనప్పుడు **మూడో అధ్యాయం**లో [సవాలు చేయగలగడం](definitions/accountability_and_redress.md#defa-s17-contestability), [పారదర్శకత](definitions/transparency_and_audit.md#defo17-transparency)తో చదవాలి.
   - వేదిక నిర్వహణ: స్వీకరణ వర్గీకరణ, ఏకీకరణ, ప్రాతినిధ్య చికిత్సకు [పదహారో అధ్యాయం §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) నుంచి [§6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) వరకు.
 - **ప్రత్యేక నమూనా:**
   - ప్రత్యేక నమూనా: [§4.3](#43-info-sphere-zone-flooding) సమాచార క్షేత్ర ముంపును కవర్ చేస్తుంది.
@@ -26,7 +26,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు (O · M · A · C)</span></strong></summary>
 
-- [సవాలు సామర్థ్యం](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [సవాలు చేయగలగడం](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
 - [ప్రక్రియ న్యాయం](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
 
 </details>

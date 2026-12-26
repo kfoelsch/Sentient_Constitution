@@ -23,7 +23,7 @@
   - **انصاف و تصرف:**
     - [انصاف رویه‌ای](definitions/community_and_fairness.md#defp-s31-procedural-fairness), و
     - [تصرف سامانه](definitions/capture_and_resistance.md#defc-s102-system-capture).
-- نفاذ کا سیاق: منظور شدہ [CJS-3.110 §6 — تضمین یکپارچگی و عملیات تاب‌آوری](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) کے انسداد بدعنوانی اور ناجائز اثر کی آڈٹ پذیری کے کنٹرول، اور منظور شدہ **[CS-20.305 — امانت‌داری سامانه حیاتی](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)** اور **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*وسائل کی تخصیص اور مالی نگہداشت*) کے ترغیبی حکمرانی اور مالی نگہداشت کے کنٹرول جہاں اہم ہوں۔
+- زمینه اجرا: کنترل‌های ممیزی‌پذیری مبارزه با فساد و نفوذ ناموجه در [CJS-3.110 §6 — تضمین یکپارچگی و عملیات تاب‌آوری](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) و کنترل‌های پذیرفته‌شده حکمرانی مشوق‌ها و امانت‌داری مالی در **[CS-20.305 — امانت‌داری سامانه حیاتی](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)** و **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*تخصیص منابع و امانت‌داری مالی*)، هرگاه ارتباط اساسی داشته باشند.
 
 </details>
 

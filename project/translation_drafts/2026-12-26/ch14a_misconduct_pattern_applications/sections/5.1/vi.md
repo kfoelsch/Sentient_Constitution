@@ -23,7 +23,7 @@
   - **Công bằng và thao túng:**
     - [Công bằng Thủ tục](definitions/community_and_fairness.md#defp-s31-procedural-fairness), và
     - [Thao túng Hệ thống](definitions/capture_and_resistance.md#defc-s102-system-capture).
-- Bối cảnh triển khai: kiểm soát khả năng kiểm toán chống tham nhũng và ảnh hưởng không chính đáng đã thông qua theo [CJS-3.110 §6 — bảo đảm liêm chính và hoạt động phục hồi](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) và kiểm soát quản trị khuyến khích, quản lý tài trợ theo **[CS-20.305 — quản lý hệ thống trọng yếu](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)** và **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Phân bổ nguồn lực và Quản lý Tài trợ*) khi liên quan trọng yếu.
+- Bối cảnh triển khai: kiểm soát khả năng kiểm toán chống tham nhũng và ảnh hưởng không chính đáng đã thông qua theo [CJS-3.110 §6 — bảo đảm liêm chính và hoạt động phục hồi](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) và kiểm soát quản trị khuyến khích, quản lý tài trợ theo **[CS-20.305 — Quản lý hệ thống trọng yếu](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)** và **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Phân bổ nguồn lực và Quản lý Tài trợ*) khi liên quan trọng yếu.
 
 </details>
 
@@ -113,5 +113,5 @@ Chỉ trao đổi lợi ích là chưa đủ. Phải chứng minh liên hệ tha
   - **Tiêu chí 3** (*Tác động đảo ngược trọng yếu*) — khi trao đổi gây đảo ngược trọng yếu hoặc lách cấu trúc tương đương.
   - **Tiêu chí 4** (*Hành vi có ý nghĩa nhân quả*) — khi nó góp phần trọng yếu vào chặn quyền phản đối, chậm sửa chữa quá khả năng khắc phục thực tế, suy giảm Sàn Quyền hoặc làm yếu có chọn lọc việc thực thi hay khắc phục.
   - **Tiêu chí 6** (*Vô hiệu hóa trong thực tế*) — chỉ khi căn cứ theo **mục 5 và mục 7 Chương Mười Bốn** cho thấy quy trình hay biện pháp khắc phục hiến định trở nên không dùng được trên thực tế.
-- **Not enough alone:**
+- **Tự nó chưa đủ:**
   - Chỉ hối lộ, đưa, nhận, yêu cầu hoặc chuyển tiếp không đủ cho ACMD cuối cùng nếu thiếu chứng minh tiêu chí và thủ tục công bằng bắt buộc.

@@ -7,7 +7,7 @@
 
 <a id="623-material-links"></a>
 
-##### 6.2.3 Material Links
+##### 6.2.3 Esaslı Bağlar
 
 Davranış yalnızca aşağıdakilerden biri veya birkaçıyla esaslı biçimde bağlantılıysa kapsamdadır:
 - **Gizleme ve kayırma:**

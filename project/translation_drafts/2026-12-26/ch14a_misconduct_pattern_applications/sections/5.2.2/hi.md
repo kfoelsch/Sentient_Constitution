@@ -15,7 +15,7 @@
   - संवैधानिक प्रक्रियाएँ, जैसे समीक्षा, प्रकाशन और निगरानी, वास्तव में कैसे काम करती हैं;
 - **न्यूनतम और चुनौती:**
   - **अध्याय चार** का अधिकार-न्यूनतम या अन्य [संवैधानिक बाध्यताएँ](definitions/corpus_and_authority.md#defi12-constitutional-constraint);
-  - [चुनौती-योग्यता](definitions/accountability_and_redress.md#defa-s17-contestability);
+  - [प्रतिवाद की संभावना](definitions/accountability_and_redress.md#defa-s17-contestability);
 - **उपचार, अभिलेख और बल:**
   - उपचार तक पहुँच ([प्रतिकार प्रणाली](definitions/accountability_and_redress.md#remedy-system));
   - [अभिलेख अखंडता](definitions/accountability_and_redress.md#defa-s118-record-integrity) या [साक्ष्य संरक्षण](definitions/transparency_and_audit.md#defo13-evidence-preservation); या

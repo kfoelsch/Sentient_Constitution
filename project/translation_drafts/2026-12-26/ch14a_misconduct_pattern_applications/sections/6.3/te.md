@@ -1,0 +1,49 @@
+<!-- locale: te -->
+<!-- source-file-sha256: 406b6effa1c33fbd13dd5ca769b54478c4af2601aaa6cb636cbda970c1e60889 -->
+<!-- canonical-section-sha256: c3735f6e9c01e31aa3814699c1db32410191bbd703b5e4d8cffbf72891f17d8b -->
+<!-- source-title: 6.3 Forum Recusal Failure and Biased Panel Participation -->
+<!-- source-anchor: #63-forum-recusal-failure-and-biased-panel-participation -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="63-forum-recusal-failure-and-biased-panel-participation"></a>
+
+#### 6.3 వేదికలో తప్పుకోవడంలో వైఫల్యం, పక్షపాత ప్యానెల్ భాగస్వామ్యం
+<details>
+<summary><strong><span style="color: #2563eb;">జాడ</span></strong></summary>
+
+- ఎగువ మూలాలు:
+  - [పన్నెండో అధ్యాయం §4.5](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*వేదిక వెల్లడి లోపం, తప్పుకునే ప్రక్రియపై ప్రభావం*);
+  - [ఆర్టికల్ XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*స్వాధీన నిరోధ నిర్మాణం*), సాధారణ కనీస స్థాయి;
+  - [ఆర్టికల్ XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*రాజ్యాంగ వేదిక తప్పుకోవడం, అమలు మార్గం*), ఆ కనీస స్థాయిని వర్తింపజేస్తుంది;
+  - **CF-16.410** (*ప్యానెల్ ఏర్పాటు, వెల్లడి, తప్పుకోవడం, చట్టబద్ధ పీఠ నిర్మాణం*).
+- వేదిక మార్గం: [పదహారో అధ్యాయం §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) (*సమగ్రత ప్రాథమిక నాయకత్వం*); [16వ అధ్యాయం §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (16.000 §6) (*వేదికల మధ్య స్వీయ తీర్పు నిరోధ నియమం*).
+- కలిపి చదవండి:
+  - [ప్రక్రియ న్యాయం](definitions/community_and_fairness.md#defp-s31-procedural-fairness),
+  - [సవాలు చేయగలగడం](definitions/accountability_and_redress.md#defa-s17-contestability),
+  - [వ్యవస్థ స్వాధీనం](definitions/capture_and_resistance.md#defc-s102-system-capture), and
+  - [వేదిక కుటుంబం, రాజ్యాంగం](definitions/forums_and_routing.md#defa26-forum-family-constitutional).
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">నిర్వచనాలు (O · M · A · C)</span></strong></summary>
+
+- [ప్రక్రియ న్యాయం](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [సవాలు చేయగలగడం](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [వ్యవస్థ స్వాధీనం](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
+- [వేదిక కుటుంబం, రాజ్యాంగం](definitions/forums_and_routing.md#defa26-forum-family-constitutional) · [O](definitions/forums_and_routing.md#defa26-forum-family-constitutional) · [M](definitions/forums_and_routing.md#forum-family-constitutional-a) · [A](definitions/forums_and_routing.md#forum-family-constitutional-a) · [C](definitions/forums_and_routing.md#forum-family-constitutional-c)
+
+</details>
+
+<br>
+
+*సరళంగా చెప్పాలంటే, రాజ్యాంగ ప్యానెల్ న్యాయమూర్తి గణనీయంగా నిష్పాక్షికత కోల్పోయినా కేసులో కొనసాగితే, లేదా సంఘర్షణ స్పష్టమైన తరువాత కూడా తీర్పులిస్తే వేదికనే కలుషితం చేయవచ్చు. ఇలాంటి కేసులు సాధారణంగా **సమగ్రత** వేదికలకు చెందుతాయి, హాని తగినంత తీవ్రమైతే రాజ్యాంగ వ్యతిరేక దుష్ప్రవర్తన కావచ్చు.*
+
+**వేదికలో తప్పుకోవడంలో వైఫల్యం, పక్షపాత ప్యానెల్ భాగస్వామ్యం** [ఉపమూలం 10-B §4.5 ధృవీకరించిన ఇన్‌పుట్ ద్వారం](subcore_10.020_standing_assessment.md#45-verified-input-gate) కింద ధృవీకరించబడి, **సబ్‌కోర్‌లు 3-A నుండి 3-C** ప్రమాణాలకు తగిన ఆధారాలతో, **14వ అధ్యాయం 5వ విభాగం** ప్రమాణాల ప్రకారం అంచనా వేస్తే ఈ ఫైలు పరిధిలో **రాజ్యాంగ వ్యతిరేక దుష్ప్రవర్తన** అవుతుంది.
+
+కింది ఉపవిభాగాలు వీటిని తెలుపుతాయి.
+
+- పరిగణించే చర్యలు ([§6.3.1 పరిధిలోని చర్యలు](#631-covered-conduct));
+- రాజ్యాంగ వేదిక ప్యానెల్‌లను మరింత పరిశీలించడానికి కారణం ([§6.3.2 రాజ్యాంగ వేదిక ప్యానెల్‌లు](#632-constitutional-forum-panels));
+- ఈ కేసులను ఎక్కడ విచారిస్తారు ([§6.3.3 వేదిక మార్గ నిర్ధారణ](#633-forum-routing)); మరియు
+- నమూనాను ఎలా అంచనా వేస్తారు ([§6.3.4 ప్రమాణాల మార్గ నిర్ధారణ](#634-criteria-routing)).

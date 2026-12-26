@@ -7,7 +7,7 @@
 
 <a id="623-material-links"></a>
 
-##### 6.2.3 Material Links
+##### 6.2.3 Liên hệ Trọng yếu
 
 Hành vi chỉ thuộc phạm vi khi có liên hệ trọng yếu với một hoặc nhiều điều sau:
 - **Che giấu và ưu ái:**

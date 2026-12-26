@@ -7,7 +7,7 @@
 
 <a id="623-material-links"></a>
 
-##### 6.2.3 Material Links
+##### 6.2.3 Vínculos materiais
 
 A conduta está abrangida apenas quando materialmente ligada a um ou mais dos seguintes elementos:
 - **Ocultação e favorecimento:**

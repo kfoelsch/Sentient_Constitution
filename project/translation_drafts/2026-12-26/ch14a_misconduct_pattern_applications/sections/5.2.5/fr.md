@@ -17,5 +17,5 @@ Les évaluateurs examinent ces schémas comme suit :
 - **Force et nullification:**
   - **Critère 5** (*Insurrection ou subversion forcée substantielle*) — si la directive organise ou autorise substantiellement force illicite, coercition ou usurpation pour renverser, suspendre ou remplacer l’autorité constitutionnelle effective.
   - **Critère 6** (*Annulation effective*) — seulement si les éléments du **chapitre quatorze, section 5** et du **chapitre quatorze, section 7** montrent que le processus constitutionnel ou les réparations sont devenus inutilisables en pratique.
-- **Not enough alone:**
+- **Ne suffit pas à lui seul :**
   - Émettre un ordre, obéir, être dans une hiérarchie ou participer à un rôle ne suffit pas à une ACMD définitive sans les critères et la preuve des garanties procédurales requis.

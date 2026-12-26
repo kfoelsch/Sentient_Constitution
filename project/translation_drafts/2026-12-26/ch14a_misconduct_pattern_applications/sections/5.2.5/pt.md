@@ -17,5 +17,5 @@ Os avaliadores examinam esses padrões como segue:
 - **Force e nullification:**
   - **Critério 5** (*Insurreição ou subversão forçada material*) — quando a diretriz organiza ou autoriza materialmente força ilícita, coerção ou usurpação para derrubar, suspender ou substituir a autoridade constitucional operante.
   - **Critério 6** (*Anulação operante*) — somente quando a comprovação do **Capítulo Quatorze seção 5** e do **Capítulo Quatorze seção 7** mostra que o processo constitucional ou as reparações se tornaram inutilizáveis na prática.
-- **Not enough alone:**
+- **Não basta por si só:**
   - Emissão de comando, obediência, hierarquia ou participação em papel isoladamente não basta para ACMD final sem os critérios e a demonstração do devido processo exigidos.

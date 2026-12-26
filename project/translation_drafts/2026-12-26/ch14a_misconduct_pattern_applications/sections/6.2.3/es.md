@@ -7,7 +7,7 @@
 
 <a id="623-material-links"></a>
 
-##### 6.2.3 Material Links
+##### 6.2.3 Vínculos materiales
 
 La conducta queda comprendida solo cuando esté materialmente vinculada a uno o más de los siguientes elementos:
 - **Ocultación y favoritismo:**

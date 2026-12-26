@@ -17,5 +17,5 @@ Değerlendiriciler bu örüntüleri şöyle değerlendirir:
 - **Force ve nullification:**
   - **Ölçüt 5** (*Ayaklanma veya esaslı zorla yıkma*) — talimat işler anayasal yetkiyi devirmek, askıya almak veya değiştirmek için hukuka aykırı güç, zorlama ya da yetki gaspını esaslı biçimde örgütlüyor veya yetkilendiriyorsa.
   - **Ölçüt 6** (*İşlevsel hükümsüz kılma*) — yalnızca **On Dördüncü Bölüm 5. kısım** ve **7. kısım** dayanakları anayasal sürecin ya da giderimlerin uygulamada kullanılamaz hale geldiğini gösteriyorsa.
-- **Not enough alone:**
+- **Tek başına yeterli değil:**
   - Emir verme, itaat, hiyerarşi veya rol katılımı tek başına gerekli ölçütler ve usul güvenceleri gösterilmeden nihai ACMD için yeterli değildir.

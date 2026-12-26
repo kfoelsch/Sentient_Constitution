@@ -30,7 +30,7 @@
     - [Capítulo Doze §4.5](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Bloqueios especiais — Situação para Serviço em Fórum e Confiança Anticonstitucional*).
   - Leia com: [Capítulo Três](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) para definições nomeadas em cada subseção de padrões; [Subnúcleo 10-F §1 Finalidade, papel e escopo](subcore_10.060_standing_integration.md#1-purpose-role-and-scope) (S10-F §1) (*lista os exemplos resolvidos da Pergunta 3, o espelho de dupla camada para dano verificado a vias controladas*).
 - **Exemplos resolvidos:**
-  - Exemplos resolvidos (não acrescentam regras): [CJS-14.105 Vinhetas de aplicação](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §6 Implantação não conforme com indicador confiável de senciência (Nível A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-6-non-compliant-deployment-with-a-credible-sentience-indicator-tier-a) e [CJS-14.105 §10 Padrões de encaminhamento da Pergunta 3](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
+  - Exemplos resolvidos (não acrescentam regras): [CJS-14.105 Exemplos de aplicação](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §6 Implantação não conforme com indicador confiável de senciência (nível A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-6-non-compliant-deployment-with-a-credible-sentience-indicator-tier-a) e [CJS-14.105 §10 Padrões de encaminhamento da pergunta 3](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 
 </details>
 

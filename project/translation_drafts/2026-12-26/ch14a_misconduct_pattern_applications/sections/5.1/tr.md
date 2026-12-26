@@ -23,7 +23,7 @@
   - **Adalet ve ele geçirme:**
     - [Usuli Adalet](definitions/community_and_fairness.md#defp-s31-procedural-fairness), ve
     - [Sistemin Ele Geçirilmesi](definitions/capture_and_resistance.md#defc-s102-system-capture).
-- Uygulama bağlamı: esaslı biçimde ilgili olduğunda [CJS-3.110 §6 — bütünlük güvencesi ve dayanıklılık işlemleri](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) kapsamındaki benimsenmiş yolsuzluk ve uygunsuz etki karşıtı denetlenebilirlik kontrolleri ile **[CS-20.305 — kritik sistem gözeticiliği](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)** ve **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Kaynak tahsisi ve finansman gözeticiliği*) kapsamındaki teşvik yönetişimi ve finansman gözeticiliği kontrolleri.
+- Uygulama bağlamı: esaslı biçimde ilgili olduğunda [CJS-3.110 §6 — bütünlük güvencesi ve dayanıklılık işlemleri](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) kapsamındaki benimsenmiş yolsuzluk ve uygunsuz etki karşıtı denetlenebilirlik kontrolleri ile **[CS-20.305 — Kritik sistem gözeticiliği](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)** ve **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Kaynak tahsisi ve finansman gözeticiliği*) kapsamındaki teşvik yönetişimi ve finansman gözeticiliği kontrolleri.
 
 </details>
 
@@ -113,5 +113,5 @@ Yarar değişimi tek başına yeterli değildir. Anayasal çarpıtma, gizleme, e
   - **Ölçüt 3** (*Esaslı geri alma etkisi*) — değişim esaslı geri alma veya eşdeğer yapısal dolanma doğuruyorsa.
   - **Ölçüt 4** (*Nedensel açıdan önemli davranış*) — itiraz haklarının engellenmesine, düzeltmenin pratik giderimi aşacak kadar gecikmesine, Haklar Tabanının aşınmasına veya uygulama ya da giderimin seçici zayıflamasına esaslı katkı sağlıyorsa.
   - **Ölçüt 6** (*İşlevsel hükümsüzleştirme*) — yalnız **On Dördüncü Bölüm bölüm 5 ve 7** dayanakları anayasal süreç veya giderimlerin uygulamada kullanılamaz olduğunu gösteriyorsa.
-- **Not enough alone:**
+- **Tek başına yeterli değil:**
   - Rüşvet, verme, alma, talep veya yönlendirme tek başına gerekli ölçütler ve usul güvenceleri gösterilmeden nihai ACMD için yeterli değildir.

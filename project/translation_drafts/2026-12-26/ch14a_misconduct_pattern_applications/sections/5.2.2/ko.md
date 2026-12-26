@@ -15,7 +15,7 @@
   - 심사, 공표, 감독 등 헌법 절차가 실제 작동하는 방식;
 - **최저선과 이의:**
   - **제4장** 권리 최저선 또는 기타 [헌법적 제약](definitions/corpus_and_authority.md#defi12-constitutional-constraint);
-  - [이의 제기 가능성](definitions/accountability_and_redress.md#defa-s17-contestability);
+  - [다툴 수 있음](definitions/accountability_and_redress.md#defa-s17-contestability);
 - **구제, 기록 및 무력:**
   - 구제 접근([구제 체계](definitions/accountability_and_redress.md#remedy-system));
   - [기록 온전성](definitions/accountability_and_redress.md#defa-s118-record-integrity) 또는 [증거 보존](definitions/transparency_and_audit.md#defo13-evidence-preservation), 또는

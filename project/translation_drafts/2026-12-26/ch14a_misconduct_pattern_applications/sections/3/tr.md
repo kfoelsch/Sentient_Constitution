@@ -30,7 +30,7 @@
     - [On İkinci Bölüm §4.5](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Özel kilitler — Forum Hizmeti Statü Kilidi ve Anayasa Karşıtı Güven Kilidi*).
   - Şunlarla okuyun: her örüntü alt bölümündeki tanımlar için [Üçüncü Bölüm](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000); [Alt Çekirdek 10-F §1 Amaç, Rol ve Kapsam](subcore_10.060_standing_integration.md#1-purpose-role-and-scope) (S10-F §1) (*Soru 3’ün çözümlü örneklerini, doğrulanmış kontrollü yol zararının çift katmanlı yansımasını listeler*).
 - **Çözümlü örnekler:**
-  - Çözümlü örnekler (kural eklemez): [CJS-14.105 Uygulama örnekleri](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §6 Güvenilir Hissedebilirlik Göstergesiyle Uyumsuz Dağıtım (A Düzeyi)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-6-non-compliant-deployment-with-a-credible-sentience-indicator-tier-a) ve [CJS-14.105 §10 Soru 3 Yönlendirme Örüntüleri](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
+  - Çözümlü örnekler (kural eklemez): [CJS-14.105 Uygulama Örnekleri](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §6 Güvenilir Hissedebilirlik Göstergesiyle Uyumsuz Dağıtım (A Düzeyi)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-6-non-compliant-deployment-with-a-credible-sentience-indicator-tier-a) ve [CJS-14.105 §10 Soru 3 Yönlendirme Örüntüleri](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 
 </details>
 

@@ -23,7 +23,7 @@
   - **Équité et capture :**
     - [Équité procédurale](definitions/community_and_fairness.md#defp-s31-procedural-fairness), et
     - [Capture du système](definitions/capture_and_resistance.md#defc-s102-system-capture).
-- Contexte de mise en œuvre : contrôles adoptés d’auditabilité contre la corruption et l’influence indue de [CJS-3.110 §6 — assurance de l’intégrité et opérations de résilience](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) et contrôles adoptés de gouvernance des incitations et du financement de **[CS-20.305 — gestion des systèmes critiques](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)** et **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Allocation des ressources et gestion du financement*) si substantiellement pertinents.
+- Contexte de mise en œuvre : contrôles adoptés d’auditabilité contre la corruption et l’influence indue de [CJS-3.110 §6 — assurance de l’intégrité et opérations de résilience](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) et contrôles adoptés de gouvernance des incitations et du financement de **[CS-20.305 — Gestion des systèmes critiques](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)** et **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Allocation des ressources et gestion du financement*) si substantiellement pertinents.
 
 </details>
 
@@ -113,5 +113,5 @@ L’échange d’avantages seul ne suffit pas. Le lien substantiellement corrupt
   - **Critère 3** (*Effet substantiel de recul*) — si l’échange produit un recul substantiel ou un contournement structurel équivalent.
   - **Critère 4** (*Conduite causalement significative*) — si l’échange contribue substantiellement au blocage des droits de contestation, à la correction retardée au-delà de la réparation pratique, à la dégradation du Plancher des droits ou à l’affaiblissement sélectif de l’exécution ou de la réparation.
   - **Critère 6** (*Annulation opérationnelle*) — seulement si la preuve au titre des **sections 5 et 7 du chapitre quatorze** montre que le processus ou les recours constitutionnels sont devenus inutilisables en pratique.
-- **Not enough alone:**
+- **Ne suffit pas à lui seul :**
   - La corruption, le don, la réception, la sollicitation ou l’acheminement seuls ne suffisent pas à une ACMD définitive sans preuve des critères et garanties procédurales requis.

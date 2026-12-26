@@ -23,7 +23,7 @@
   - **Equidade e captura:**
     - [Equidade processual](definitions/community_and_fairness.md#defp-s31-procedural-fairness), e
     - [Captura do sistema](definitions/capture_and_resistance.md#defc-s102-system-capture).
-- Contexto de implementação: controles adotados de auditabilidade anticorrupção e influência indevida de [CJS-3.110 §6 — garantia de integridade e operações de resiliência](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) e controles adotados de governança de incentivos e gestão de financiamento de **[CS-20.305 — gestão de sistemas críticos](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)** e **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Alocação de recursos e gestão de financiamento*) quando materialmente relevantes.
+- Contexto de implementação: controles adotados de auditabilidade anticorrupção e influência indevida de [CJS-3.110 §6 — garantia de integridade e operações de resiliência](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) e controles adotados de governança de incentivos e gestão de financiamento de **[CS-20.305 — Gestão de sistemas críticos](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)** e **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Alocação de recursos e gestão de financiamento*) quando materialmente relevantes.
 
 </details>
 
@@ -113,5 +113,5 @@ A troca de benefícios por si só não basta. Deve-se comprovar o vínculo mater
   - **Critério 3** (*Efeito de reversão material*) — quando a troca produz reversão material ou desvio estrutural equivalente.
   - **Critério 4** (*Conduta causalmente significativa*) — quando contribui materialmente para bloqueio de direitos de contestação, correção atrasada além da reparação prática, degradação do Piso de Direitos ou execução ou reparação seletivamente enfraquecida.
   - **Critério 6** (*Anulação operante*) — apenas quando a comprovação da **seção 5** e da **seção 7 do Capítulo Quatorze** mostra que o processo ou os recursos constitucionais ficaram inutilizáveis na prática.
-- **Not enough alone:**
+- **Não basta por si só:**
   - Suborno, dar, receber, solicitar ou encaminhar isoladamente não basta para ACMD final sem demonstração dos critérios e devido processo exigidos.

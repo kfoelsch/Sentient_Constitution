@@ -30,7 +30,7 @@
     - [Глава Двенадцать §4.5](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Особые блокировки — статуса для службы на форуме и антиконституционного доверия*).
   - Читайте с [Глава третья](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) для определений, названных в каждом подразделе схем; [Подраздел 10-F §1 Цель, роль и область](subcore_10.060_standing_integration.md#1-purpose-role-and-scope) (S10-F §1) (*перечисляет примеры решения Вопроса 3, двухслойное отражение подтвержденного вреда контролируемым путям*).
 - **Примеры решений:**
-  - Примеры решений (не добавляют правил): [CJS-14.105 Примеры применения](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §6 Несоответствующее развертывание с достоверным признаком чувствительности (уровень A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-6-non-compliant-deployment-with-a-credible-sentience-indicator-tier-a) и [CJS-14.105 §10 Модели направления Вопроса 3](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
+  - Примеры решений (не добавляют правил): [CJS-14.105 Примеры применения](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §6 Несоответствующее развертывание с достоверным признаком чувствительности (уровень A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-6-non-compliant-deployment-with-a-credible-sentience-indicator-tier-a) и [CJS-14.105 §10 Схемы направления по вопросу 3](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 
 </details>
 
