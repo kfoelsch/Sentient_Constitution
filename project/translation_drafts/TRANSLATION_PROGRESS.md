@@ -30,6 +30,8 @@ Subcore 12-C consequence orders and dissolution is fully drafted in [Subcore 12-
 
 Subcore 19-A special enforcement is partially drafted in [Subcore 19-A special enforcement](2026-12-26/ch19a_special_enforcement/README.md). The introduction and §§1, 2, 3.4, 5.1, and 6 have unreviewed drafts in all 19 languages.
 
+Subcore 20-B selection funding is fully drafted in [Subcore 20-B selection funding](2026-12-26/ch20b_selection_funding/README.md). Drafts remain unreviewed and unpublished.
+
 Subcore 20-A governance disclosure is fully drafted in [Subcore 20-A governance disclosure](2026-12-26/ch20a_governance_disclosure/README.md). Drafts remain unreviewed and unpublished.
 
 Chapter Twenty governance is fully drafted in [Chapter Twenty governance](2026-12-26/ch20_governance/README.md). Drafts remain unreviewed and unpublished.
