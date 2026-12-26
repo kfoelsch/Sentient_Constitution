@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2618
+# Archived doc_architecture move history: moves 2481–2619
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -297,3 +297,5 @@ Committed.
 **Two thousand six hundred and seventeenth move (Forum approval listed last among the reasons for a search, custodian, asked in session, 2026-12-26, order only).** In [Article VII-F](../core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*), *A forum's approval in advance* is now the last of the three reasons, so that it leads into the terms of approval that follow. No rule changed. Committed.
 
 **Two thousand six hundred and eighteenth move (Warrant, custodian, asked in session, 2026-12-26, changes meaning).** A forum's approval in advance for a search or seizure is now called a *warrant*. (1) New definition Def.O-I9 *Warrant* in `definitions/privacy_and_information.md`: a written, reasoned, and limited decision of an independent forum, made before the act, for one named search or seizure. It is judged by what it does and not by its name. (2) Article VII-F uses the word throughout, and what may be taken is now tied to the consent or warrant relied on. (3) Article XVIII-E, 7-Z, 7-AA §5.1, and 19-F §6 use it too. Approval for detention, force, and other covert measures, and a forum's order for upkeep work, keep their own names. Committed.
+
+**Two thousand six hundred and nineteenth move (Article VII-F divided into three sub-Articles, custodian, asked in session, 2026-12-26, wording only).** Article VII-F had grown too long for one sub-Article. (1) VII-F keeps the right itself: what is protected, the three reasons, the two safety searches, who is bound, and how it fits with other rules. (2) New Article VII-G (*Warrants and How Searches Are Carried Out*) holds what a warrant requires, how a search is carried out, refusal, and remedy. (3) New Article VII-H (*Entry for Upkeep*) holds entry to protect or maintain property and the rule that upkeep is never a pretext. Rules moved without change; VII-G now also states the independent forum and prior decision that VII-F and Def.O-I9 *Warrant* already require. Citations to VII-F stay valid. Committed.

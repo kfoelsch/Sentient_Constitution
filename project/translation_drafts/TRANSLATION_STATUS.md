@@ -4,8 +4,8 @@ Generated from current English sources and recorded draft coverage. Refresh with
 
 ## At a glance
 
-- Source files: 133 · Complete 30 · Partial 26 · Recheck 0 · No tracked draft 77
-- Current complete draft units: 17917/52478 (34.1%; heading × language); partial 19, stale 1387, invalid 0, missing 33155, other/duplicate 0
+- Source files: 133 · Complete 31 · Partial 26 · Recheck 0 · No tracked draft 76
+- Current complete draft units: 18202/52478 (34.7%; heading × language); partial 19, stale 1387, invalid 0, missing 32870, other/duplicate 0
 - Files with source or draft reconciliation flags: 22
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -42,32 +42,32 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 19 · Chapter Nineteen: Constitutional Contract, Legitimacy, Authorization, And Stewardship | 8 | 8 | 0 | 0 | 0 | 1786/1786 | 0 |
 | 20 · Chapter Twenty: Non-Regression And Substantive Amendment Validity | 2 | 1 | 1 | 0 | 0 | 304/323 | 1 |
 | 21 · Chapter Twenty-One: Amendment, Ratification, And Procedural Validity | 1 | 1 | 0 | 0 | 0 | 646/646 | 0 |
-| 22 · Chapter Twenty-Two: Expansion, Supremacy, And External Legal Orders | 1 | 0 | 0 | 0 | 1 | 0/285 | 0 |
+| 22 · Chapter Twenty-Two: Expansion, Supremacy, And External Legal Orders | 1 | 1 | 0 | 0 | 0 | 285/285 | 0 |
 | 23 · Chapter Twenty-Three: Incorporation Bridge | 1 | 0 | 0 | 0 | 1 | 0/266 | 0 |
 
 ## Languages
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 943 | 1 | 73 | 1745 | 0 |
-| Bengali (bn) | 943 | 1 | 73 | 1745 | 0 |
-| Spanish (es) | 943 | 1 | 73 | 1745 | 0 |
-| Persian (fa) | 943 | 1 | 73 | 1745 | 0 |
-| French (fr) | 943 | 1 | 73 | 1745 | 0 |
-| Hindi (hi) | 943 | 1 | 73 | 1745 | 0 |
-| Indonesian (id) | 943 | 1 | 73 | 1745 | 0 |
-| Japanese (ja) | 943 | 1 | 73 | 1745 | 0 |
-| Korean (ko) | 943 | 1 | 73 | 1745 | 0 |
-| Marathi (mr) | 943 | 1 | 73 | 1745 | 0 |
-| Portuguese (pt) | 943 | 1 | 73 | 1745 | 0 |
-| Russian (ru) | 943 | 1 | 73 | 1745 | 0 |
-| Tamil (ta) | 943 | 1 | 73 | 1745 | 0 |
-| Telugu (te) | 943 | 1 | 73 | 1745 | 0 |
-| Thai (th) | 943 | 1 | 73 | 1745 | 0 |
-| Turkish (tr) | 943 | 1 | 73 | 1745 | 0 |
-| Urdu (ur) | 943 | 1 | 73 | 1745 | 0 |
-| Vietnamese (vi) | 943 | 1 | 73 | 1745 | 0 |
-| Chinese (zh) | 943 | 1 | 73 | 1745 | 0 |
+| Arabic (ar) | 958 | 1 | 73 | 1730 | 0 |
+| Bengali (bn) | 958 | 1 | 73 | 1730 | 0 |
+| Spanish (es) | 958 | 1 | 73 | 1730 | 0 |
+| Persian (fa) | 958 | 1 | 73 | 1730 | 0 |
+| French (fr) | 958 | 1 | 73 | 1730 | 0 |
+| Hindi (hi) | 958 | 1 | 73 | 1730 | 0 |
+| Indonesian (id) | 958 | 1 | 73 | 1730 | 0 |
+| Japanese (ja) | 958 | 1 | 73 | 1730 | 0 |
+| Korean (ko) | 958 | 1 | 73 | 1730 | 0 |
+| Marathi (mr) | 958 | 1 | 73 | 1730 | 0 |
+| Portuguese (pt) | 958 | 1 | 73 | 1730 | 0 |
+| Russian (ru) | 958 | 1 | 73 | 1730 | 0 |
+| Tamil (ta) | 958 | 1 | 73 | 1730 | 0 |
+| Telugu (te) | 958 | 1 | 73 | 1730 | 0 |
+| Thai (th) | 958 | 1 | 73 | 1730 | 0 |
+| Turkish (tr) | 958 | 1 | 73 | 1730 | 0 |
+| Urdu (ur) | 958 | 1 | 73 | 1730 | 0 |
+| Vietnamese (vi) | 958 | 1 | 73 | 1730 | 0 |
+| Chinese (zh) | 958 | 1 | 73 | 1730 | 0 |
 
 ## Published translations and review
 
@@ -370,7 +370,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER TWENTY-TWO: EXPANSION, SUPREMACY, AND EXTERNAL LEGAL ORDERS](../../core_22.000_expansion_supremacy.md) | untracked | 0/285 | — |
+| [CHAPTER TWENTY-TWO: EXPANSION, SUPREMACY, AND EXTERNAL LEGAL ORDERS](../../core_22.000_expansion_supremacy.md) | complete | 285/285 | [coverage](2026-12-26/ch22_expansion_supremacy/coverage.json) |
 
 </details>
 
