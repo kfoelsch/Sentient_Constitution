@@ -1754,9 +1754,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2511:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md) (base commit `38bc5a907`). Entries retain their original wording.
 
-**Historical moves 2481–2574:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2574_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2574_ARCHIVED_2026-12-26.md) (base commit `5707b2e76`). Entries retain their original wording.
-
-**Two thousand five hundred and seventy-fifth move (Draft Subcore 17-C forum continuity, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings chapter, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13 of [Subcore 17-C forum continuity](project/translation_drafts/2026-12-26/ch17c_forum_continuity/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+**Historical moves 2481–2575:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2575_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2575_ARCHIVED_2026-12-26.md) (base commit `a4acc4eeb`). Entries retain their original wording.
 
 **Two thousand five hundred and seventy-sixth move (Public Housing Office created, custodian, asked in session, 2026-12-26, changes meaning).** The custodian asked who should handle systemic pests, radon, and carbon dioxide, where separate treatment costs households far too much. The custodian first chose a program in the Public Health Office, then asked for a housing office inside the Public Standards Office unless it would be better independent. It is independent, because writing standards for homes and paying for the work they judge are kept apart.
 
@@ -1881,5 +1879,7 @@ Committed.
 **Two thousand six hundred and twenty-third move (Custodian sign-off renewed for Chapter Four, Parts A and B, custodian, asked in session, 2026-12-26, sign-off record only).** The custodian signed off on `core_04.000_rights_part_a.md` and `core_04.010_rights_part_b.md`. The renewed sign-off covers both whole files as of move 2621, including new Articles III-G, III-H, VII-G, and VII-H and the revised Article VII-F. Recorded in `tools/architecture/custodian_signoff.json`. Committed.
 
 **Two thousand six hundred and twenty-fourth move (Custodian sign-off renewed for Chapter Four, Part E, custodian, asked in session, 2026-12-26, sign-off record only).** The custodian signed off on `core_04.040_rights_part_e.md`. The renewed sign-off covers the whole file as of move 2616. Recorded in `tools/architecture/custodian_signoff.json`. Committed.
+
+**Two thousand six hundred and twenty-fifth move (Draft Chapter Nineteen enforcement, custodian, asked in session, 2026-12-26).** Drafted all 13 headings of the current English core in 19 languages with subagents. Verified source and draft hashes and link destinations, updated the translation ledger and status report, and left all drafts unreviewed and unpublished. Committed.
 
 **Next file:** [README.md](README.md)

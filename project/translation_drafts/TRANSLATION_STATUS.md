@@ -4,8 +4,8 @@ Generated from current English sources and recorded draft coverage. Refresh with
 
 ## At a glance
 
-- Source files: 122 · Complete 19 · Partial 24 · Recheck 0 · No tracked draft 79
-- Current complete draft units: 14820/48564 (30.5%; heading × language); partial 19, stale 1387, invalid 0, missing 32338, other/duplicate 0
+- Source files: 122 · Complete 20 · Partial 24 · Recheck 0 · No tracked draft 78
+- Current complete draft units: 15067/48564 (31.0%; heading × language); partial 19, stale 1387, invalid 0, missing 32091, other/duplicate 0
 - Files with source or draft reconciliation flags: 21
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -38,7 +38,7 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 16 · Chapter Sixteen: Standards, Routing, And Forum Cases | 3 | 2 | 1 | 0 | 0 | 988/1007 | 1 |
 | 17 · Chapter Seventeen: Forum Families, Escalation, Timely Resolution, And Support | 5 | 2 | 3 | 0 | 0 | 1311/1539 | 3 |
 | 18 · Chapter Eighteen: Assemblies | 2 | 2 | 0 | 0 | 0 | 1007/1007 | 0 |
-| 19 · Chapter Nineteen: Enforcement | 8 | 0 | 0 | 0 | 8 | 0/2717 | 0 |
+| 19 · Chapter Nineteen: Enforcement | 8 | 1 | 0 | 0 | 7 | 247/2717 | 0 |
 | 20 · Chapter Twenty: Constitutional Contract, Legitimacy, Authorization, And Stewardship | 8 | 0 | 0 | 0 | 8 | 0/1786 | 0 |
 | 21 · Chapter Twenty-One: Non-Regression And Substantive Amendment Validity | 2 | 0 | 0 | 0 | 2 | 0/323 | 0 |
 | 22 · Chapter Twenty-Two: Amendment, Ratification, And Procedural Validity | 1 | 0 | 0 | 0 | 1 | 0/646 | 0 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 780 | 1 | 73 | 1702 | 0 |
-| Bengali (bn) | 780 | 1 | 73 | 1702 | 0 |
-| Spanish (es) | 780 | 1 | 73 | 1702 | 0 |
-| Persian (fa) | 780 | 1 | 73 | 1702 | 0 |
-| French (fr) | 780 | 1 | 73 | 1702 | 0 |
-| Hindi (hi) | 780 | 1 | 73 | 1702 | 0 |
-| Indonesian (id) | 780 | 1 | 73 | 1702 | 0 |
-| Japanese (ja) | 780 | 1 | 73 | 1702 | 0 |
-| Korean (ko) | 780 | 1 | 73 | 1702 | 0 |
-| Marathi (mr) | 780 | 1 | 73 | 1702 | 0 |
-| Portuguese (pt) | 780 | 1 | 73 | 1702 | 0 |
-| Russian (ru) | 780 | 1 | 73 | 1702 | 0 |
-| Tamil (ta) | 780 | 1 | 73 | 1702 | 0 |
-| Telugu (te) | 780 | 1 | 73 | 1702 | 0 |
-| Thai (th) | 780 | 1 | 73 | 1702 | 0 |
-| Turkish (tr) | 780 | 1 | 73 | 1702 | 0 |
-| Urdu (ur) | 780 | 1 | 73 | 1702 | 0 |
-| Vietnamese (vi) | 780 | 1 | 73 | 1702 | 0 |
-| Chinese (zh) | 780 | 1 | 73 | 1702 | 0 |
+| Arabic (ar) | 793 | 1 | 73 | 1689 | 0 |
+| Bengali (bn) | 793 | 1 | 73 | 1689 | 0 |
+| Spanish (es) | 793 | 1 | 73 | 1689 | 0 |
+| Persian (fa) | 793 | 1 | 73 | 1689 | 0 |
+| French (fr) | 793 | 1 | 73 | 1689 | 0 |
+| Hindi (hi) | 793 | 1 | 73 | 1689 | 0 |
+| Indonesian (id) | 793 | 1 | 73 | 1689 | 0 |
+| Japanese (ja) | 793 | 1 | 73 | 1689 | 0 |
+| Korean (ko) | 793 | 1 | 73 | 1689 | 0 |
+| Marathi (mr) | 793 | 1 | 73 | 1689 | 0 |
+| Portuguese (pt) | 793 | 1 | 73 | 1689 | 0 |
+| Russian (ru) | 793 | 1 | 73 | 1689 | 0 |
+| Tamil (ta) | 793 | 1 | 73 | 1689 | 0 |
+| Telugu (te) | 793 | 1 | 73 | 1689 | 0 |
+| Thai (th) | 793 | 1 | 73 | 1689 | 0 |
+| Turkish (tr) | 793 | 1 | 73 | 1689 | 0 |
+| Urdu (ur) | 793 | 1 | 73 | 1689 | 0 |
+| Vietnamese (vi) | 793 | 1 | 73 | 1689 | 0 |
+| Chinese (zh) | 793 | 1 | 73 | 1689 | 0 |
 
 ## Published translations and review
 
@@ -312,7 +312,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER NINETEEN: ENFORCEMENT](../../core_19.000_enforcement.md) | untracked | 0/247 | — |
+| [CHAPTER NINETEEN: ENFORCEMENT](../../core_19.000_enforcement.md) | complete | 247/247 | [coverage](2026-12-26/ch19_enforcement/coverage.json) |
 | [SUBCORE 19-A: SPECIAL ENFORCEMENT](../../subcore_19.010_special_enforcement.md) | untracked | 0/437 | — |
 | [SUBCORE 19-B: SPECIAL ENFORCEMENT PROCEDURE](../../subcore_19.020_special_enforcement_procedure.md) | untracked | 0/399 | — |
 | [SUBCORE 19-C: DOMESTIC VIOLENCE AND COERCIVE CONTROL](../../subcore_19.030_domestic_violence_and_coercive_control.md) | untracked | 0/342 | — |
