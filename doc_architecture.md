@@ -1754,9 +1754,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2511:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md) (base commit `38bc5a907`). Entries retain their original wording.
 
-**Historical moves 2481–2546:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2546_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2546_ARCHIVED_2026-12-26.md) (base commit `22ccf18fb`). Entries retain their original wording.
-
-**Two thousand five hundred and forty-seventh move (Draft Subcore 14-A misconduct pattern applications, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 4.2, 4.2.1, 4.2.2, 4.2.3, 4.2.4, 4.2.5, 4.2.6 of [Subcore 14-A misconduct pattern applications](project/translation_drafts/2026-12-26/ch14a_misconduct_pattern_applications/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Also corrected untranslated labels in earlier Chapter 14 drafts and refreshed their recorded hashes. Committed.
+**Historical moves 2481–2547:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2547_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2547_ARCHIVED_2026-12-26.md) (base commit `12e450dba`). Entries retain their original wording.
 
 **Two thousand five hundred and forty-eighth move (Draft Subcore 14-A misconduct pattern applications, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 4.3 of [Subcore 14-A misconduct pattern applications](project/translation_drafts/2026-12-26/ch14a_misconduct_pattern_applications/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
@@ -1890,5 +1888,7 @@ Committed.
 **Two thousand five hundred and ninety-fifth move (Danger stops last until the danger is removed, custodian, asked in session, 2026-12-26, changes meaning).** A danger stop ended after three days unless a forum continued it, so a slow forum could have let a deadly danger restart. [Subcore 7-F §8.5.2 Review and Ending](subcore_07.060_public_safety_office.md#852-review-and-ending) now keeps the stop until the danger is removed or reduced enough. A forum still decides within three days whether the stop is right and still needed, reviews it at least every 30 days while it lasts, and can end it. A late forum no longer ends it. Chapter Seventeen §6.2 states the matching exception to default expiry dates, and Chapter Two §4 and the summaries in 7-F match. Committed.
 
 **Two thousand five hundred and ninety-sixth move (Draft Chapter Eighteen assemblies, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings chapter, 1, 2, 3, 4, 5, 6, 7 of [Chapter Eighteen assemblies](project/translation_drafts/2026-12-26/ch18_assemblies/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and ninety-seventh move (Draft Chapter Eighteen assemblies, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 8, 8.1, 8.2, 8.3, 8.4 of [Chapter Eighteen assemblies](project/translation_drafts/2026-12-26/ch18_assemblies/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Next file:** [README.md](README.md)
