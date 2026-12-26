@@ -1752,11 +1752,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2217–2344:** Archived 2026-12-24 in [archive/DOC_ARCHITECTURE_MOVES_2217-2344_ARCHIVED_2026-12-24.md](archive/DOC_ARCHITECTURE_MOVES_2217-2344_ARCHIVED_2026-12-24.md) (base commit `309c7c3f2`). Entries retain their original wording.
 
-**Historical moves 2296–2499:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2499_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2499_ARCHIVED_2026-12-25.md) (base commit `163d8b4b8`). Entries retain their original wording.
+**Historical moves 2296–2500:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2500_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2500_ARCHIVED_2026-12-25.md) (base commit `53f1da04d`). Entries retain their original wording.
 
 **Historical moves 2481–2489:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2489_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2489_ARCHIVED_2026-12-26.md) (base commit `13e99a471`). Entries retain their original wording.
-
-**Two thousand five hundredth move (Draft Chapter Twelve violation consequences, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 4.5, 4.5.1, 4.5.2, 4.5.3, 4.5.4, 4.5.5 of [Chapter Twelve violation consequences](project/translation_drafts/2026-12-25/ch12_violation_consequences/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand five hundred and first move (Standardize the integrity control map and integrity training in Subcore 4-F, custodian, asked in session, 2026-12-25, relocation and rule change).** The custodian asked whether the control maps and training that Subcore 4-F §3 left to CI-6.210 should be standard and sit in the subcore. They should: the trigger categories are the same for every adopter, CI-6.210 gave the map one line, and it had no training rule for §3 to point to. **Effect on rules:**
 
@@ -1883,5 +1881,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand five hundred and forty-eighth move (Draft Subcore 14-A misconduct pattern applications, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 4.3 of [Subcore 14-A misconduct pattern applications](project/translation_drafts/2026-12-26/ch14a_misconduct_pattern_applications/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand five hundred and forty-ninth move (Draft Subcore 14-A misconduct pattern applications, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 5, 5.1 of [Subcore 14-A misconduct pattern applications](project/translation_drafts/2026-12-26/ch14a_misconduct_pattern_applications/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and fiftieth move (Draft Subcore 14-A misconduct pattern applications, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 5.2, 5.2.1, 5.2.2, 5.2.3, 5.2.4, 5.2.5 of [Subcore 14-A misconduct pattern applications](project/translation_drafts/2026-12-26/ch14a_misconduct_pattern_applications/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Also corrected untranslated labels in earlier Chapter 14 drafts and refreshed their recorded hashes. Committed.
 
 **Next file:** [README.md](README.md)

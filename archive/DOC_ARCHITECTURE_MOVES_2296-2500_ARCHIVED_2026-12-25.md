@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2499
+# Archived doc_architecture move history: moves 2296–2500
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -534,3 +534,5 @@ No corpus text or audit rules changed.
   - **§7, Integrity Forum's own panelist:** the dispute goes to **Institutional** forums first, with **Constitutional** forums as backup, under Chapter Sixteen §6.3.
 
 **Matching edits and cleanup:** Article XVI-A (*Offers and threats*) and Chapter Twenty §3.2.4 (*Enforcement*) now route to Subcore 4-F in place of the implementation corpora. §1 has its Purpose, Role, and Subcore scope labels, floors and Trace links are completed, the funding-log clock has a start day, and the time-window registry names the current owners. Committed.
+
+**Two thousand five hundredth move (Draft Chapter Twelve violation consequences, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 4.5, 4.5.1, 4.5.2, 4.5.3, 4.5.4, 4.5.5 of [Chapter Twelve violation consequences](../project/translation_drafts/2026-12-25/ch12_violation_consequences/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.

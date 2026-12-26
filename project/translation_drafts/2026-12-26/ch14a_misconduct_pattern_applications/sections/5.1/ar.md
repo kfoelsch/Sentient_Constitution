@@ -16,7 +16,7 @@
 - اقرأ مع:
   - **المساءلة والتدقيق:**
     - [المساءلة](definitions/apex_accountability_leg.md#accountability),
-    - [قابلية التدقيق](definitions/transparency_and_audit.md#defo11-auditability), conflict controls,
+    - [قابلية التدقيق](definitions/transparency_and_audit.md#defo11-auditability)، وضوابط تضارب المصالح،
   - **الحوافز والرقابة:**
     - [مواءمة الحوافز](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment),
     - [الرقابة](definitions/apex_oversight_leg.md#oversight-constitutional),
@@ -94,7 +94,7 @@
   - المكافآت المؤجلة أو المنافع بعد القرار؛ أو
   - أي شكل غير مباشر آخر يعادلها وظيفيًا.
 
-**الاستثناءات.** لا يعامل هذا القسم الفرعي ما يلي على أنه رشوة لمجرد انتقال قيمة، إذا كان شفافًا وقانونيًا ومتوافقًا دستوريًا:
+**الاستثناءات.** **لا** يعامل هذا القسم الفرعي ما يلي على أنه رشوة لمجرد انتقال قيمة، إذا كان شفافًا وقانونيًا ومتوافقًا دستوريًا:
 
 - **الأجر والمال العام:**
   - التعويض أو رد النفقات؛

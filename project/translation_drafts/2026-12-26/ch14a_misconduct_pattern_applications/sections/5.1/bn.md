@@ -16,7 +16,7 @@
 - সঙ্গে পড়ুন:
   - **জবাবদিহি ও নিরীক্ষা:**
     - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability),
-    - [নিরীক্ষাযোগ্যতা](definitions/transparency_and_audit.md#defo11-auditability), conflict controls,
+    - [নিরীক্ষাযোগ্যতা](definitions/transparency_and_audit.md#defo11-auditability), স্বার্থসংঘাতের নিয়ন্ত্রণ,
   - **প্রণোদনা ও তদারকি:**
     - [প্রণোদনার সামঞ্জস্য](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment),
     - [তদারকি](definitions/apex_oversight_leg.md#oversight-constitutional),

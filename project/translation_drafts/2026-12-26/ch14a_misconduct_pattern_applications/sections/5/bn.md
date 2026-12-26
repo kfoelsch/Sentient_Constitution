@@ -12,7 +12,7 @@
 - পূর্ববর্তী উৎস: [§3](#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity) (*ধরনের প্রয়োগ ও মানদণ্ড নির্দেশনা*)।
 - উপধারাসমূহ:
   - [§5.1](#51-bribery-and-improper-benefit-exchange);
-  - [§5.2](#52-unlawful-or-unconstitutional-command-conduct) (with §5.2.1 to §5.2.5).
+  - [§5.2](#52-unlawful-or-unconstitutional-command-conduct) (§5.2.1 থেকে §5.2.5 সহ)।
 
 </details>
 

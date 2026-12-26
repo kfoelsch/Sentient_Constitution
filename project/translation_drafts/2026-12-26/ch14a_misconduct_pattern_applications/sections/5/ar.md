@@ -12,7 +12,7 @@
 - المراجع السابقة: [§3](#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity) (*تطبيقات الأنماط وتوجيه المعايير*).
 - الأقسام الفرعية:
   - [§5.1](#51-bribery-and-improper-benefit-exchange);
-  - [§5.2](#52-unlawful-or-unconstitutional-command-conduct) (with §5.2.1 to §5.2.5).
+  - [§5.2](#52-unlawful-or-unconstitutional-command-conduct) (مع §5.2.1 إلى §5.2.5).
 
 </details>
 
