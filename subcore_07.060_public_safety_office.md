@@ -185,7 +185,7 @@ The office counts what goes wrong in every field, and records how it knows.
 
 The office covers the fields of [§1 Purpose, Role, and Scope](#1-purpose-role-and-scope). These are always covered and reported on by name:
 
-- licensed and cleared work, workplaces, and education and training at every age, under [§4.7 Harm in Education and Training](#47-harm-in-education-and-training);
+- licensed and cleared work, workplaces, and education and training at every age, under [§4.6 Harm in Education and Training](#46-harm-in-education-and-training);
 - buildings and fire, and public spaces;
 - food, products, and transport; and
 - health and care services, energy, and systems whose failure can cause physical harm.
@@ -229,7 +229,7 @@ The office counts harm of these kinds, even where each cause alone seems minor, 
   - **Fitness to operate:** intoxication, medication, fatigue, or illness while driving or while using machinery, tools, or a weapon;
   - **Conditions of the work or place:** heat, cold, darkness, noise, weather, or being alone during a hazardous task;
   - **Medicines and substances together:**
-    - **Medicine interactions:** a medicine that becomes harmful, too strong, or too weak when taken with another medicine, a supplement, a food, or alcohol, or with a health condition or pregnancy;
+    - **Medicine interactions:** a medicine that becomes harmful, too strong, or too weak when taken with another medicine, a supplement, alcohol, or a food or drink such as grapefruit juice, or with a health condition or pregnancy;
     - **Birth control that fails:** an unwanted pregnancy after another medicine or supplement stopped birth control from working; and
     - **Other substances:** chemicals that react with each other, or tobacco smoke on top of wildfire smoke; and
   - **Failures that line up:** faulty equipment together with poor training, missed maintenance, or too few staff.
@@ -245,7 +245,7 @@ The office counts harm of these kinds, even where each cause alone seems minor, 
 
 The office counts this harm on these terms:
 
-- **Every factor recorded:** the safety record lists each factor known or suspected, and how sure the office is of each. It does not stop at the most obvious one.
+- **Every factor recorded:** the safety record ([§6.1 The Public Safety Record](#61-the-public-safety-record)) lists each factor known or suspected, and how sure the office is of each. It does not stop at the most obvious one.
 - **No double counting:** harm with several causes is shown under each cause and counted once in the overall total.
 - **Not a finding of fault:** listing a factor does not say who was to blame. One factor, such as a worker's intoxication, never hides another, such as a missing machine guard. For a medicine interaction, the safety record also says whether a warning was given.
 - **Pregnancy kept private:** pregnancies are counted only from what a sentient chooses to report, or from totals that identify no one. A safety record that shows a pregnancy, or how it ended, is never released in a form that identifies the sentient without their consent, and no forum order overrides this.
@@ -277,20 +277,13 @@ The office draws on these sources:
   - **Victimization survey:** because most crime and abuse is never reported, the office also runs a regular victimization survey. Its answers are data held for statistics under [Chapter Seven §6.1.3 One-Way Statistics](core_07.000_independent_bodies.md#613-one-way-statistics).
   - **Its own access:** it may obtain other information its duties need under [Chapter Seven §6.2 Access to Information](core_07.000_independent_bodies.md#62-access-to-information).
 
-<a id="46-the-public-safety-record"></a>
-#### 4.6 The Public Safety Record
-
-The **Public Safety Record** is the collection of all the safety records the office keeps. A **safety record** is the office's entry for one reported incident, injury, near miss, danger, exposure, or outcome. Survey answers are kept apart from it. The public sees its totals under [§7 Safety Statistics](#7-safety-statistics), and records that identify a sentient are protected under [§6 Protecting and Sharing Safety Data](#6-protecting-and-sharing-safety-data).
-
-**How it records:** each safety record states its source, whether it has been checked, and how sure the office is, on the confidence ladder of [Subcore 7-D §5 The Confidence Ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder). An unchecked report is never published as an established fact.
-
-<a id="47-harm-in-education-and-training"></a>
-#### 4.7 Harm in Education and Training
+<a id="46-harm-in-education-and-training"></a>
+#### 4.6 Harm in Education and Training
 
 *In plain terms: a broken arm means something different in a reading class than in firefighter training. The office counts both, and compares each with the risk that kind of learning should carry.*
 
-<a id="471-what-is-counted"></a>
-##### 4.7.1 What Is Counted
+<a id="461-what-is-counted"></a>
+##### 4.6.1 What Is Counted
 
 The office counts harm to learners, teachers, and others in schools, colleges, apprenticeships, sports, on-the-job training, and training for dangerous work, such as:
 
@@ -299,8 +292,8 @@ The office counts harm to learners, teachers, and others in schools, colleges, a
 - **Harm to the mind:** serious psychological harm, self-harm, and suicide linked to the place or method of learning; and
 - **Harm to digital sentients:** harm done to a digital sentient by how it is taught or trained.
 
-<a id="472-weighing-it-against-the-risk"></a>
-##### 4.7.2 Weighing It against the Risk
+<a id="462-weighing-it-against-the-risk"></a>
+##### 4.6.2 Weighing It against the Risk
 
 Harm is counted the same way everywhere, and then compared with the risk that the learning needs to carry:
 
@@ -311,8 +304,8 @@ Harm is counted the same way everywhere, and then compared with the risk that th
 - **Like with like:** rates are given by hours of learning and compared within a group, so that a dangerous course is not made to look careless, and a careless one cannot hide among dangerous ones.
 - **Age and ability count:** the expected risk is set lower for children and other [developing sentients](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability), and for beginners.
 
-<a id="473-what-a-high-risk-group-never-excuses"></a>
-##### 4.7.3 What a High-Risk Group Never Excuses
+<a id="463-what-a-high-risk-group-never-excuses"></a>
+##### 4.6.3 What a High-Risk Group Never Excuses
 
 Expected risk explains a figure. It does not excuse harm:
 
@@ -371,12 +364,19 @@ The office protects those who report in these ways:
 
 <br>
 
-*In plain terms: the office keeps reports that name anyone to itself. Others get totals, and a named safety record leaves the office only under a published rule, to a forum hearing a matter or to the risk office when it cannot do its work without it. Survey answers never leave in a form that names anyone.*
+*In plain terms: the office keeps one record of everything reported to it, and says how sure it is of each entry. It keeps reports that name anyone to itself. Others get totals, and a named safety record leaves the office only under a published rule, to a forum hearing a matter or to the risk office when it cannot do its work without it. Survey answers never leave in a form that names anyone.*
 
 The office holds reports closely and releases them rarely.
 
-<a id="61-how-reports-are-protected"></a>
-#### 6.1 How Reports Are Protected
+<a id="61-the-public-safety-record"></a>
+#### 6.1 The Public Safety Record
+
+The **Public Safety Record** is the collection of all the safety records the office keeps. A **safety record** is the office's entry for one reported incident, injury, near miss, danger, exposure, or outcome. Survey answers are kept apart from it. The public sees its totals under [§7 Safety Statistics](#7-safety-statistics), and records that identify a sentient are protected under the two subsections that follow.
+
+**How it records:** each safety record states its source, whether it has been checked, and how sure the office is, on the confidence ladder of [Subcore 7-D §5 The Confidence Ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder). An unchecked report is never published as an established fact.
+
+<a id="62-how-reports-are-protected"></a>
+#### 6.2 How Reports Are Protected
 
 These rules apply to every report and survey answer:
 
@@ -384,8 +384,8 @@ These rules apply to every report and survey answer:
 - **Totals by default:** the Public Risk Office, forums, certifiers, and other bodies receive data in totals that identify no sentient.
 - **Survey answers never released:** under [Chapter Seven §6.1.3 One-Way Statistics](core_07.000_independent_bodies.md#613-one-way-statistics), what a sentient tells the victimization survey is never released in a form that identifies anyone or used against anyone it identifies, and no forum order overrides this. Only the consent of the sentient concerned allows another use.
 
-<a id="62-when-a-safety-record-identifies-a-sentient"></a>
-#### 6.2 When a Safety Record Identifies a Sentient
+<a id="63-when-a-safety-record-identifies-a-sentient"></a>
+#### 6.3 When a Safety Record Identifies a Sentient
 
 A safety record that identifies a sentient is released only on these terms, and one that shows a pregnancy only as [§4.3.2 How It Is Counted](#432-how-it-is-counted) allows:
 
@@ -641,7 +641,7 @@ Where its data show deaths or serious harm that may be preventable, including cl
 <a id="95-forums-and-certifiers"></a>
 #### 9.5 Forums and Certifiers
 
-Where its safety records show a pattern, this office refers it, in totals, to a forum or to the body that certifies the system or Institution. A forum may receive a named safety record only under [§6.2 When a Safety Record Identifies a Sentient](#62-when-a-safety-record-identifies-a-sentient). A certifier receives totals only.
+Where its safety records show a pattern, this office refers it, in totals, to a forum or to the body that certifies the system or Institution. A forum may receive a named safety record only under [§6.3 When a Safety Record Identifies a Sentient](#63-when-a-safety-record-identifies-a-sentient). A certifier receives totals only.
 
 <a id="10-records-audit-and-challenge"></a>
 ### 10. Records, Audit, and Challenge
