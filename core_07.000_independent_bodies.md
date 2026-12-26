@@ -239,7 +239,8 @@ Each Independent Body is also separate from every other, so that none can bend a
 Each Independent Body applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own processes, on these terms:
 
 - **Its own section:** its governing text has a section that says which processes it watches;
-- **Capacity always watched:** that section always includes its capacity figures under [§5.1 Capacity Figures and Thresholds](#51-capacity-figures-and-thresholds); and
+- **Capacity always watched:** that section always includes its capacity figures under [§5.1 Capacity Figures and Thresholds](#51-capacity-figures-and-thresholds);
+- **Leads to research:** where its data raise a question that it cannot answer, it publishes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research); and
 - **Verified:** the Public Audit Office verifies its monitoring under Subcore 2-A, except the Public Audit Office's own, which an independent auditor verifies.
 
 <a id="37-forum-families"></a>

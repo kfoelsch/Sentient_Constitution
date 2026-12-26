@@ -624,15 +624,11 @@ When the office's charts show harm rising, or not falling as expected, the signa
 <a id="116-research-requests"></a>
 #### 11.6 Research Requests
 
-Where its data show deaths or serious harm that may be preventable, including clusters that may have environmental triggers such as polluted air or water, toxic substances, heat, or noise, the office may publish a **research request**, on these terms:
+The office publishes research requests under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For safety data, these rules also apply:
 
-- **What it holds:** the pattern, the data behind it in totals, why the deaths or harm may be preventable, and the questions research would need to answer;
-- **Where it goes:**
-  - to the Public Risk Office;
-  - to the Public Research Evaluation Office ([Subcore 7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office)), where published claims about the cause need evaluation or replication; and
-  - to the adopter's public research funders, including the basic-research share of the Stewardship Fund under [Subcore 7-C §10 Basic Research](subcore_07.030_public_stewardship_office.md#10-basic-research) where the question is basic;
-- **Answered in public:** each body that receives a request weighs it under its published priority rules and publishes whether it will act and why; and
-- **Data for the research:** researchers on a funded study may receive this office's data in totals that identify no sentient.
+- **When:** the office also publishes one where its data show deaths or serious harm that may be preventable. This includes clusters that may have environmental triggers, such as polluted air or water, toxic substances, heat, or noise.
+- **What it adds:** why the deaths or harm may be preventable.
+- **Also sent to:** the Public Risk Office.
 
 ---
 

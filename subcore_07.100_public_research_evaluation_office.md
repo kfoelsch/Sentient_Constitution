@@ -233,7 +233,7 @@ To fulfill the strong presumption of independent replication and adversarial rev
 
 <br>
 
-*In plain terms: one open, searchable place where anyone can check whether a study has been replicated, contradicted, corrected, or retracted, and where null results and good-faith corrections are never buried.*
+*In plain terms: one open, searchable place where anyone can check whether a study has been replicated, contradicted, corrected, or retracted, and where null results and good-faith corrections are never buried. It also lists open questions that institutions have found in their own data.*
 
 The office maintains a public, machine-readable, prestige-free registry linking scientific and empirical claims to their verification history:
 
@@ -241,6 +241,8 @@ The office maintains a public, machine-readable, prestige-free registry linking 
 - **Open submission without prestige gates:** any sentient or institution may submit a good-faith replication, null result, reanalysis, or correction request without journal-brand or affiliation barriers. The registry clearly distinguishes office-evaluated findings from unrated external submissions, as [Subcore 7-D §5 The Confidence Ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder) requires.
 - **Permanent correction trail:** earlier versions, ratings, and claims remain visible beside later corrections, amendments, and supersessions so the scientific record cannot be quietly altered or erased.
 - **Privacy and safety limits:** the registry respects [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy) and the narrow privacy, biosafety, and security limits of **Article XXII-D** (*Scientific Publication, Review, and Replication Integrity*).
+
+**Open questions:** the registry lists every research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research), joins similar ones, and links each to the studies that take it up and to their results.
 
 <a id="7-working-with-the-other-offices"></a>
 ### 7. Working with the Other Offices

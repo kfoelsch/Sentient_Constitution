@@ -645,8 +645,11 @@ Part of the fund pays for research whose value lies in understanding rather than
 The basic-research share is set and divided as follows:
 
 - At least one-third of the fund is reserved for basic research: open-ended inquiry that seeks understanding rather than a product.
-- The office sets the share of the fund and the broad fields only, and ranks the fields by urgency, drawing on the risks and priorities in the outlook and register. Individual grants are decided on merit by review panels of qualified researchers drawn by lot, and the office may not choose, veto, or steer individual projects or their findings.
+- The office sets the share of the fund and the broad fields only, and ranks the fields by urgency, drawing on the risks and priorities in the outlook and register.
+- Individual grants are decided on merit by review panels of qualified researchers drawn by lot, and the office may not choose, veto, or steer individual projects or their findings.
 - Grants do not depend on any expected commercial or political return.
+
+The office also weighs the open research requests under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research) when it ranks the fields.
 
 <a id="102-unconventional-research"></a>
 

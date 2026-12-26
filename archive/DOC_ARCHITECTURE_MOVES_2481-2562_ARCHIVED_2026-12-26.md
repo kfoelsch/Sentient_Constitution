@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2561
+# Archived doc_architecture move history: moves 2481–2562
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -140,3 +140,14 @@ Dated records, archives, and translations keep their wording.
 **Two thousand five hundred and sixtieth move (Draft Subcore 16-B forum case seats and contest routing, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings chapter, 1, 2, 3, 4, 5, 6, 7, 8, 9 of [Subcore 16-B forum case seats and contest routing](../project/translation_drafts/2026-12-26/ch16b_forum_case_seats_contest_routing/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand five hundred and sixty-first move (Correct Chapter Sixteen Persian draft, custodian, asked in session, 2026-12-26, translation drafts only).** Replaced an Urdu heading with Persian in section 5.2 of the Chapter Sixteen overview and refreshed the draft hash. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and sixty-second move (Subcore 7-F Public Safety Office consistency check, custodian, approved in session, 2026-12-26).** The custodian approved all eight meaning changes and the cleanup from the CONSISTENCY-CHECK-01 report:
+- **No enforcement role:** [Chapter Nineteen §4.3](../core_19.000_enforcement.md#43-separation-public-offices-and-service) and its Trace, and Subcore 7-L §7, no longer say that the office handles coercive compliance. Chapter Nineteen names the Special Enforcement Office, and 7-L refers defaults to the enforcement body named in the binding order.
+- **Privacy rules that agree:** 7-F §1 and §6 now both say that a record identifying a sentient may go only to a forum or the Public Risk Office. The reporter's identity is removed first unless the reporter agrees, and victimization-survey answers are never released, even on a forum's order (Chapter Seven §6.1.3).
+- **Immediate danger (new duty):** §5 connects a reporter who agrees to the protection service of Subcore 19-D §3.1, or to the emergency service that can act where the danger is not violence.
+- **Competency gate (wider):** §3 adds criminology, and violence and abuse.
+- **Other offices:** §8 adds the Health, Exceptional Powers Review, Root-Cause Evaluation, Standards, and Remedy and Restoration offices, and says who counts, who watches trends, and who investigates. Chapter Seven §7.3 adds Health to the office's entry.
+- **Totals only:** §8 says that certifiers and researchers receive totals only.
+- **Accessibility:** §5 states the reporting route's accessibility duty itself, in place of a cite to a rule that Chapter Seven §3 does not hold.
+- **Public Safety Record:** §4.5 describes it.
+- **Layout only:** §§2, 4, 6, 8, and 10 are split into subsections, long lists are grouped, missing Trace blocks are added, and internal cites are linked. Subcore 7-D §1 now cites Chapter Seven §3.5 for the separation rule.
