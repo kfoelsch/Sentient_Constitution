@@ -241,6 +241,12 @@ Each reading leads to one of these responses:
 
 Where no one can find the cause or a fix, the question is published under [§9 Turning Patterns into Research](#9-turning-patterns-into-research).
 
+A material signal in a public institution's results also goes automatically, in totals, to each office that can act on it:
+
+- **To judge the risk:** the [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office), where others may be at risk.
+- **To find the cause:** the [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office), where the institution cannot find it or the problem returns.
+- **To update a standard:** the [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office), where a standard, design, or method may be part of the cause.
+
 **Automatic flow:** a System or Institution of Class A, B, or C also sends its monitoring results to the Public Audit Office as they arise, under [Subcore 7-G §4.2 Automatic Audit Information](subcore_07.070_public_audit_office.md#42-automatic-audit-information).
 
 **When it becomes a forum matter:** monitoring results go to the Integrity Forum that holds the Operating Party's certification under [Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) with each certification and audit. That forum steps in where any of these holds:

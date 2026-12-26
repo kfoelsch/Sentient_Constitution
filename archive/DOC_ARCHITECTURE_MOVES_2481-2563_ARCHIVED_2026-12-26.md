@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2562
+# Archived doc_architecture move history: moves 2481–2563
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -151,3 +151,5 @@ Dated records, archives, and translations keep their wording.
 - **Accessibility:** §5 states the reporting route's accessibility duty itself, in place of a cite to a rule that Chapter Seven §3 does not hold.
 - **Public Safety Record:** §4.5 describes it.
 - **Layout only:** §§2, 4, 6, 8, and 10 are split into subsections, long lists are grouped, missing Trace blocks are added, and internal cites are linked. Subcore 7-D §1 now cites Chapter Seven §3.5 for the separation rule.
+
+**Two thousand five hundred and sixty-third move (Public Safety Office counts combined causes and shared exposures, custodian, asked in session, 2026-12-26).** Wider scope for [Subcore 7-F](../subcore_07.060_public_safety_office.md#43-combined-causes-and-shared-exposures). New §4.3 covers harm from several causes at once (such as intoxication with equipment), shared exposures (second-hand smoke, wildfire smoke, and indoor air and ventilation hazards), and slow harm with no single incident. Each safety record lists every known or suspected factor, harm with several causes is counted once in the overall total, and listing a factor is not a finding of fault. Matching edits: §1 *Fields*, §4.4 (exposures collected), §4.5 (the reports that public bodies and Class C or higher bodies make include §4.3), §4.6, §5, §7 (combinations shown), and §8.2. The former §§4.3 to 4.5 are now §§4.4 to 4.6, and §7 is split into §§7.1 and 7.2 (layout only).

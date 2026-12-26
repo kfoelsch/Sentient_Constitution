@@ -447,6 +447,11 @@ The office also watches these incidents, counting near misses beside incidents:
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
 
+<a id="104-learning-from-patterns"></a>
+#### 10.4 Learning from Patterns
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why some places have far fewer injuries than others like them, and which kinds of inspection prevent the most harm.
+
 ---
 
 **Previous file:** [subcore_07.260_public_housing_office.md](subcore_07.260_public_housing_office.md)

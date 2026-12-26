@@ -430,6 +430,8 @@ Each assembly applies [Subcore 2-A — Process Monitoring and Statistical Proces
 
 **Not a ranking of members:** no measure under this section ranks, rewards, or blames an individual member, and how members vote is never a measure.
 
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For assemblies, questions worth asking include why some duties are met late, and which ways of preparing a decision lead to laws that work as intended.
+
 **Security incidents:** each assembly also watches these incidents, counting near misses beside incidents:
 
 - **Recorded votes:** recorded votes that differ from the votes members cast, and votes recorded for a member who did not cast them, under §5 (*How Assemblies Decide*);

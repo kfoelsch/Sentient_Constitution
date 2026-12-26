@@ -407,6 +407,8 @@ The office watches at least these processes:
 - **Access to the vote:** sentients who could not vote, or faced long waits, unreachable sites, or inaccessible ballots, per election and place.
 - **Counts and draws:** discrepancies found on recount or audit of a count, and irregularities found in a public draw.
 
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why sentients in some places or groups vote less, and which ballot designs lead to the fewest mistakes.
+
 **Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="112-security-incidents-that-could-compromise-the-vote"></a>

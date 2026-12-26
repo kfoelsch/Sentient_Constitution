@@ -269,6 +269,8 @@ Every body named to carry out binding orders under §4 (*Who Carries Out Binding
 - **Protection services:** [Subcore 19-D §6 Statistical Process Control in Protection Services](subcore_19.040_violence_risk_and_survivor_safeguards.md#6-statistical-process-control-in-protection-services); and
 - **Safe contact and data protection:** [Subcore 19-E §12 Statistical Process Control for Safe Contact and Data Protection](subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md#12-statistical-process-control-for-safe-contact-and-data-protection).
 
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For enforcement, questions worth asking include why some kinds of steps lead to injury more often, and which approaches complete an order without force.
+
 **Security incidents:** each such body also watches these incidents, counting near misses beside incidents:
 
 - **Orders:** steps taken on a forged, altered, or expired binding order;

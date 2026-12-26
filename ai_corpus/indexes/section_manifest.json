@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-26T12:20:07+00:00",
+  "generated_at": "2026-12-26T12:21:48+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -879,9 +879,9 @@
       ]
     },
     "core_18.000_assemblies.md": {
-      "total_lines": 445,
+      "total_lines": 447,
       "sections": [
-        {"header":"CHAPTER EIGHTEEN: ASSEMBLIES","level":1,"line_start":2,"line_end":445,"anchor":"#chapter-twenty-three-assemblies"},
+        {"header":"CHAPTER EIGHTEEN: ASSEMBLIES","level":1,"line_start":2,"line_end":447,"anchor":"#chapter-twenty-three-assemblies"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":40,"line_end":60,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Assemblies Exist","level":3,"line_start":61,"line_end":84,"anchor":"#2-why-assemblies-exist"},
         {"header":"3. What Assemblies Decide","level":3,"line_start":85,"line_end":104,"anchor":"#3-what-assemblies-decide"},
@@ -908,13 +908,13 @@
         {"header":"11.1 Conduct of Foreign Policy and Diplomatic Service","level":4,"line_start":381,"line_end":392,"anchor":"#111-conduct-of-foreign-policy-and-diplomatic-service"},
         {"header":"11.2 Treaties and International Agreements","level":4,"line_start":393,"line_end":403,"anchor":"#112-treaties-and-international-agreements"},
         {"header":"11.3 Consular Protection Abroad","level":4,"line_start":404,"line_end":411,"anchor":"#113-consular-protection-abroad"},
-        {"header":"12. Statistical Process Control in Assemblies","level":3,"line_start":412,"line_end":445,"anchor":"#12-statistical-process-control-in-assemblies"}
+        {"header":"12. Statistical Process Control in Assemblies","level":3,"line_start":412,"line_end":447,"anchor":"#12-statistical-process-control-in-assemblies"}
       ]
     },
     "core_19.000_enforcement.md": {
-      "total_lines": 284,
+      "total_lines": 286,
       "sections": [
-        {"header":"CHAPTER NINETEEN: ENFORCEMENT","level":1,"line_start":1,"line_end":284,"anchor":null},
+        {"header":"CHAPTER NINETEEN: ENFORCEMENT","level":1,"line_start":1,"line_end":286,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":47,"line_end":82,"anchor":null},
         {"header":"2. Why Enforcement Exists","level":3,"line_start":83,"line_end":106,"anchor":"#2-why-enforcement-exists"},
         {"header":"3. What Must Be Carried Out, and From When","level":3,"line_start":107,"line_end":124,"anchor":"#3-what-must-be-carried-out-and-from-when"},
@@ -926,7 +926,7 @@
         {"header":"6. Refusal, Stalling, and Evasion","level":3,"line_start":186,"line_end":201,"anchor":"#6-refusal-stalling-and-evasion"},
         {"header":"7. Delivered as Found, and No Further","level":3,"line_start":202,"line_end":217,"anchor":"#7-delivered-as-found-and-no-further"},
         {"header":"8. Routing to Special Enforcement","level":3,"line_start":218,"line_end":241,"anchor":"#8-routing-to-special-enforcement"},
-        {"header":"9. Statistical Process Control in Enforcement","level":3,"line_start":242,"line_end":284,"anchor":"#9-statistical-process-control-in-enforcement"}
+        {"header":"9. Statistical Process Control in Enforcement","level":3,"line_start":242,"line_end":286,"anchor":"#9-statistical-process-control-in-enforcement"}
       ]
     },
     "core_20.000_governance.md": {
@@ -1059,9 +1059,9 @@
       ]
     },
     "subcore_02.010_process_monitoring_statistical_process_control.md": {
-      "total_lines": 360,
+      "total_lines": 366,
       "sections": [
-        {"header":"SUBCORE 2-A: PROCESS MONITORING AND STATISTICAL PROCESS CONTROL","level":1,"line_start":2,"line_end":360,"anchor":"#subcore-2-a-process-monitoring-and-statistical-process-control"},
+        {"header":"SUBCORE 2-A: PROCESS MONITORING AND STATISTICAL PROCESS CONTROL","level":1,"line_start":2,"line_end":366,"anchor":"#subcore-2-a-process-monitoring-and-statistical-process-control"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":20,"line_end":48,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Variation Is Watched","level":3,"line_start":49,"line_end":75,"anchor":"#2-why-variation-is-watched"},
         {"header":"3. Measuring a Process's Risk","level":3,"line_start":76,"line_end":140,"anchor":"#3-measuring-a-processs-risk"},
@@ -1071,13 +1071,13 @@
         {"header":"3.4 How the Assessment Is Used","level":4,"line_start":129,"line_end":140,"anchor":null},
         {"header":"4. Monitoring Class","level":3,"line_start":141,"line_end":165,"anchor":"#4-monitoring-class"},
         {"header":"5. What Each Class Requires","level":3,"line_start":166,"line_end":220,"anchor":"#5-what-each-class-requires"},
-        {"header":"6. Reading the Measures","level":3,"line_start":221,"line_end":255,"anchor":"#6-reading-the-measures"},
-        {"header":"7. Comparable Measures and Guardrails","level":3,"line_start":256,"line_end":291,"anchor":"#7-comparable-measures-and-guardrails"},
-        {"header":"8. Learning and Competence","level":3,"line_start":292,"line_end":311,"anchor":"#8-learning-and-competence"},
-        {"header":"9. Turning Patterns into Research","level":3,"line_start":312,"line_end":360,"anchor":"#9-turning-patterns-into-research"},
-        {"header":"9.1 When a Pattern Calls for Research","level":4,"line_start":328,"line_end":336,"anchor":"#91-when-a-pattern-calls-for-research"},
-        {"header":"9.2 What It Says and Where It Goes","level":4,"line_start":337,"line_end":346,"anchor":"#92-what-it-says-and-where-it-goes"},
-        {"header":"9.3 Using Patterns with Care","level":4,"line_start":347,"line_end":360,"anchor":"#93-using-patterns-with-care"}
+        {"header":"6. Reading the Measures","level":3,"line_start":221,"line_end":261,"anchor":"#6-reading-the-measures"},
+        {"header":"7. Comparable Measures and Guardrails","level":3,"line_start":262,"line_end":297,"anchor":"#7-comparable-measures-and-guardrails"},
+        {"header":"8. Learning and Competence","level":3,"line_start":298,"line_end":317,"anchor":"#8-learning-and-competence"},
+        {"header":"9. Turning Patterns into Research","level":3,"line_start":318,"line_end":366,"anchor":"#9-turning-patterns-into-research"},
+        {"header":"9.1 When a Pattern Calls for Research","level":4,"line_start":334,"line_end":342,"anchor":"#91-when-a-pattern-calls-for-research"},
+        {"header":"9.2 What It Says and Where It Goes","level":4,"line_start":343,"line_end":352,"anchor":"#92-what-it-says-and-where-it-goes"},
+        {"header":"9.3 Using Patterns with Care","level":4,"line_start":353,"line_end":366,"anchor":"#93-using-patterns-with-care"}
       ]
     },
     "subcore_02.020_root_cause_analysis_and_corrective_action.md": {
@@ -1400,9 +1400,9 @@
       ]
     },
     "subcore_07.010_electoral_office.md": {
-      "total_lines": 441,
+      "total_lines": 443,
       "sections": [
-        {"header":"SUBCORE 7-A: ELECTORAL OFFICE","level":1,"line_start":2,"line_end":441,"anchor":"#subcore-7-a-electoral-office"},
+        {"header":"SUBCORE 7-A: ELECTORAL OFFICE","level":1,"line_start":2,"line_end":443,"anchor":"#subcore-7-a-electoral-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":22,"line_end":74,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Electoral Office Exists","level":3,"line_start":75,"line_end":115,"anchor":"#2-why-the-electoral-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":116,"line_end":156,"anchor":"#3-independence-and-placement"},
@@ -1422,15 +1422,15 @@
         {"header":"8. Public Draws","level":3,"line_start":318,"line_end":339,"anchor":"#8-public-draws"},
         {"header":"9. Records, Audit, and Challenge","level":3,"line_start":340,"line_end":368,"anchor":"#9-records-audit-and-challenge"},
         {"header":"10. Proportional Scaling","level":3,"line_start":369,"line_end":385,"anchor":"#10-proportional-scaling"},
-        {"header":"11. Statistical Process Control","level":3,"line_start":386,"line_end":441,"anchor":"#11-statistical-process-control"},
-        {"header":"11.1 Processes It Watches","level":4,"line_start":402,"line_end":412,"anchor":"#111-processes-it-watches"},
-        {"header":"11.2 Security Incidents That Could Compromise the Vote","level":4,"line_start":413,"line_end":441,"anchor":"#112-security-incidents-that-could-compromise-the-vote"}
+        {"header":"11. Statistical Process Control","level":3,"line_start":386,"line_end":443,"anchor":"#11-statistical-process-control"},
+        {"header":"11.1 Processes It Watches","level":4,"line_start":402,"line_end":414,"anchor":"#111-processes-it-watches"},
+        {"header":"11.2 Security Incidents That Could Compromise the Vote","level":4,"line_start":415,"line_end":443,"anchor":"#112-security-incidents-that-could-compromise-the-vote"}
       ]
     },
     "subcore_07.020_public_policy_office.md": {
-      "total_lines": 727,
+      "total_lines": 729,
       "sections": [
-        {"header":"SUBCORE 7-B: PUBLIC POLICY OFFICE — PREDICTING WHAT A POLICY WILL DO","level":1,"line_start":2,"line_end":727,"anchor":"#subcore-7-b-public-policy-office"},
+        {"header":"SUBCORE 7-B: PUBLIC POLICY OFFICE — PREDICTING WHAT A POLICY WILL DO","level":1,"line_start":2,"line_end":729,"anchor":"#subcore-7-b-public-policy-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":23,"line_end":81,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Policy Office Exists","level":3,"line_start":82,"line_end":116,"anchor":"#2-why-the-public-policy-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":117,"line_end":157,"anchor":"#3-independence-and-placement"},
@@ -1471,13 +1471,13 @@
         {"header":"10.6 Advice, Not Command","level":4,"line_start":634,"line_end":638,"anchor":"#106-advice-not-command"},
         {"header":"11. Records, Audit, and Challenge","level":3,"line_start":639,"line_end":669,"anchor":"#11-records-audit-and-challenge"},
         {"header":"12. Proportional Scaling","level":3,"line_start":670,"line_end":691,"anchor":"#12-proportional-scaling"},
-        {"header":"13. Statistical Process Control","level":3,"line_start":692,"line_end":727,"anchor":"#13-statistical-process-control"}
+        {"header":"13. Statistical Process Control","level":3,"line_start":692,"line_end":729,"anchor":"#13-statistical-process-control"}
       ]
     },
     "subcore_07.030_public_stewardship_office.md": {
-      "total_lines": 880,
+      "total_lines": 882,
       "sections": [
-        {"header":"SUBCORE 7-C: PUBLIC STEWARDSHIP OFFICE — LOOKING AHEAD FOR THOSE NOT YET HERE","level":1,"line_start":2,"line_end":880,"anchor":"#subcore-7-c-public-stewardship-office"},
+        {"header":"SUBCORE 7-C: PUBLIC STEWARDSHIP OFFICE — LOOKING AHEAD FOR THOSE NOT YET HERE","level":1,"line_start":2,"line_end":882,"anchor":"#subcore-7-c-public-stewardship-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":23,"line_end":86,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Stewardship Office Exists","level":3,"line_start":87,"line_end":123,"anchor":"#2-why-the-public-stewardship-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":124,"line_end":163,"anchor":"#3-independence-and-placement"},
@@ -1524,13 +1524,13 @@
         {"header":"13. Coordination Without Command","level":3,"line_start":763,"line_end":796,"anchor":"#13-coordination-without-command"},
         {"header":"14. Records, Audit, and Challenge","level":3,"line_start":797,"line_end":824,"anchor":"#14-records-audit-and-challenge"},
         {"header":"15. Proportional Scaling","level":3,"line_start":825,"line_end":846,"anchor":"#15-proportional-scaling"},
-        {"header":"16. Statistical Process Control","level":3,"line_start":847,"line_end":880,"anchor":"#16-statistical-process-control"}
+        {"header":"16. Statistical Process Control","level":3,"line_start":847,"line_end":882,"anchor":"#16-statistical-process-control"}
       ]
     },
     "subcore_07.040_public_information_office.md": {
-      "total_lines": 383,
+      "total_lines": 385,
       "sections": [
-        {"header":"SUBCORE 7-D: PUBLIC INFORMATION OFFICE","level":1,"line_start":2,"line_end":383,"anchor":"#subcore-7-d-public-information-office"},
+        {"header":"SUBCORE 7-D: PUBLIC INFORMATION OFFICE","level":1,"line_start":2,"line_end":385,"anchor":"#subcore-7-d-public-information-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":18,"line_end":73,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Information Office Exists","level":3,"line_start":74,"line_end":107,"anchor":"#2-why-the-public-information-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":108,"line_end":131,"anchor":"#3-independence-and-placement"},
@@ -1545,13 +1545,13 @@
         {"header":"6. Information Handling and Privacy","level":3,"line_start":280,"line_end":298,"anchor":"#6-information-handling-and-privacy"},
         {"header":"7. Office of the Census","level":3,"line_start":299,"line_end":321,"anchor":"#7-office-of-the-census"},
         {"header":"8. Records, Audit, and Challenge","level":3,"line_start":322,"line_end":347,"anchor":"#8-records-audit-and-challenge"},
-        {"header":"9. Statistical Process Control","level":3,"line_start":348,"line_end":383,"anchor":"#9-statistical-process-control"}
+        {"header":"9. Statistical Process Control","level":3,"line_start":348,"line_end":385,"anchor":"#9-statistical-process-control"}
       ]
     },
     "subcore_07.050_public_risk_office.md": {
-      "total_lines": 529,
+      "total_lines": 531,
       "sections": [
-        {"header":"SUBCORE 7-E: PUBLIC RISK OFFICE","level":1,"line_start":2,"line_end":529,"anchor":"#subcore-7-e-public-risk-office"},
+        {"header":"SUBCORE 7-E: PUBLIC RISK OFFICE","level":1,"line_start":2,"line_end":531,"anchor":"#subcore-7-e-public-risk-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":78,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Risk Office Exists","level":3,"line_start":79,"line_end":111,"anchor":"#2-why-the-public-risk-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":112,"line_end":169,"anchor":"#3-independence-and-placement"},
@@ -1579,7 +1579,7 @@
         {"header":"7.2 Policy, Research, Health, and Housing Offices","level":4,"line_start":446,"line_end":454,"anchor":null},
         {"header":"7.3 Standards, Root-Cause, Audit, and Compensation Offices","level":4,"line_start":455,"line_end":464,"anchor":null},
         {"header":"8. Records, Audit, and Challenge","level":3,"line_start":465,"line_end":494,"anchor":"#8-records-audit-and-challenge"},
-        {"header":"9. Statistical Process Control","level":3,"line_start":495,"line_end":529,"anchor":"#9-statistical-process-control"}
+        {"header":"9. Statistical Process Control","level":3,"line_start":495,"line_end":531,"anchor":"#9-statistical-process-control"}
       ]
     },
     "subcore_07.060_public_safety_office.md": {
@@ -1632,9 +1632,9 @@
       ]
     },
     "subcore_07.070_public_audit_office.md": {
-      "total_lines": 366,
+      "total_lines": 368,
       "sections": [
-        {"header":"SUBCORE 7-G: PUBLIC AUDIT OFFICE","level":1,"line_start":2,"line_end":366,"anchor":"#subcore-7-g-public-audit-office"},
+        {"header":"SUBCORE 7-G: PUBLIC AUDIT OFFICE","level":1,"line_start":2,"line_end":368,"anchor":"#subcore-7-g-public-audit-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":71,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Audit Office Exists","level":3,"line_start":72,"line_end":109,"anchor":"#2-why-the-public-audit-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":110,"line_end":139,"anchor":"#3-independence-and-placement"},
@@ -1647,13 +1647,13 @@
         {"header":"7. Publication and Referral","level":3,"line_start":257,"line_end":277,"anchor":"#7-publication-and-referral"},
         {"header":"8. Working with the Other Offices","level":3,"line_start":278,"line_end":299,"anchor":"#8-working-with-the-other-offices"},
         {"header":"9. Records, Audit, and Challenge","level":3,"line_start":300,"line_end":330,"anchor":"#9-records-audit-and-challenge"},
-        {"header":"10. Statistical Process Control","level":3,"line_start":331,"line_end":366,"anchor":"#10-statistical-process-control"}
+        {"header":"10. Statistical Process Control","level":3,"line_start":331,"line_end":368,"anchor":"#10-statistical-process-control"}
       ]
     },
     "subcore_07.080_public_tax_office.md": {
-      "total_lines": 430,
+      "total_lines": 432,
       "sections": [
-        {"header":"SUBCORE 7-H: PUBLIC TAX OFFICE","level":1,"line_start":2,"line_end":430,"anchor":"#subcore-7-h-public-tax-office"},
+        {"header":"SUBCORE 7-H: PUBLIC TAX OFFICE","level":1,"line_start":2,"line_end":432,"anchor":"#subcore-7-h-public-tax-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":69,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Tax Office Exists","level":3,"line_start":70,"line_end":110,"anchor":"#2-why-the-public-tax-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":111,"line_end":132,"anchor":"#3-independence-and-placement"},
@@ -1671,13 +1671,13 @@
         {"header":"8. Pause in an Emergency or Recession","level":3,"line_start":314,"line_end":340,"anchor":"#8-pause-in-an-emergency-or-recession"},
         {"header":"9. Working with the Other Offices","level":3,"line_start":341,"line_end":364,"anchor":"#9-working-with-the-other-offices"},
         {"header":"10. Records, Audit, and Challenge","level":3,"line_start":365,"line_end":393,"anchor":"#10-records-audit-and-challenge"},
-        {"header":"11. Statistical Process Control","level":3,"line_start":394,"line_end":430,"anchor":"#11-statistical-process-control"}
+        {"header":"11. Statistical Process Control","level":3,"line_start":394,"line_end":432,"anchor":"#11-statistical-process-control"}
       ]
     },
     "subcore_07.090_public_disclosure_office.md": {
-      "total_lines": 407,
+      "total_lines": 409,
       "sections": [
-        {"header":"SUBCORE 7-I: PUBLIC DISCLOSURE OFFICE","level":1,"line_start":2,"line_end":407,"anchor":"#subcore-7-i-public-disclosure-office"},
+        {"header":"SUBCORE 7-I: PUBLIC DISCLOSURE OFFICE","level":1,"line_start":2,"line_end":409,"anchor":"#subcore-7-i-public-disclosure-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":76,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Disclosure Office Exists","level":3,"line_start":77,"line_end":115,"anchor":"#2-why-the-public-disclosure-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":116,"line_end":137,"anchor":"#3-independence-and-placement"},
@@ -1690,13 +1690,13 @@
         {"header":"8. Privacy and What It Keeps","level":3,"line_start":297,"line_end":322,"anchor":"#8-privacy-and-what-it-keeps"},
         {"header":"9. Working with the Other Offices","level":3,"line_start":323,"line_end":344,"anchor":"#9-working-with-the-other-offices"},
         {"header":"10. Records, Audit, and Challenge","level":3,"line_start":345,"line_end":373,"anchor":"#10-records-audit-and-challenge"},
-        {"header":"11. Statistical Process Control","level":3,"line_start":374,"line_end":407,"anchor":"#11-statistical-process-control"}
+        {"header":"11. Statistical Process Control","level":3,"line_start":374,"line_end":409,"anchor":"#11-statistical-process-control"}
       ]
     },
     "subcore_07.100_public_research_evaluation_office.md": {
-      "total_lines": 335,
+      "total_lines": 337,
       "sections": [
-        {"header":"SUBCORE 7-J: PUBLIC RESEARCH EVALUATION OFFICE","level":1,"line_start":2,"line_end":335,"anchor":"#subcore-7-j-public-research-evaluation-office"},
+        {"header":"SUBCORE 7-J: PUBLIC RESEARCH EVALUATION OFFICE","level":1,"line_start":2,"line_end":337,"anchor":"#subcore-7-j-public-research-evaluation-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":78,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Research Evaluation Office Exists","level":3,"line_start":79,"line_end":115,"anchor":"#2-why-the-public-research-evaluation-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":116,"line_end":152,"anchor":"#3-independence-and-placement"},
@@ -1707,13 +1707,13 @@
         {"header":"6. Public Registry of Replications, Null Results, and Corrections","level":3,"line_start":224,"line_end":247,"anchor":"#6-public-registry-of-replications-null-results-and-corrections"},
         {"header":"7. Working with the Other Offices","level":3,"line_start":248,"line_end":270,"anchor":"#7-working-with-the-other-offices"},
         {"header":"8. Records, Audit, and Challenge","level":3,"line_start":271,"line_end":302,"anchor":"#8-records-audit-and-challenge"},
-        {"header":"9. Statistical Process Control","level":3,"line_start":303,"line_end":335,"anchor":"#9-statistical-process-control"}
+        {"header":"9. Statistical Process Control","level":3,"line_start":303,"line_end":337,"anchor":"#9-statistical-process-control"}
       ]
     },
     "subcore_07.110_public_creation_and_invention_office.md": {
-      "total_lines": 343,
+      "total_lines": 345,
       "sections": [
-        {"header":"SUBCORE 7-K: PUBLIC CREATION AND INVENTION OFFICE","level":1,"line_start":2,"line_end":343,"anchor":"#subcore-7-k-public-creation-and-invention-office"},
+        {"header":"SUBCORE 7-K: PUBLIC CREATION AND INVENTION OFFICE","level":1,"line_start":2,"line_end":345,"anchor":"#subcore-7-k-public-creation-and-invention-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":79,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Creation and Invention Office Exists","level":3,"line_start":80,"line_end":119,"anchor":"#2-why-the-public-creation-and-invention-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":120,"line_end":157,"anchor":"#3-independence-and-placement"},
@@ -1724,13 +1724,13 @@
         {"header":"6. Open-Licensing Fee Schedules","level":3,"line_start":218,"line_end":249,"anchor":"#6-open-licensing-fee-schedules"},
         {"header":"7. Working with the Other Offices","level":3,"line_start":250,"line_end":272,"anchor":"#7-working-with-the-other-offices"},
         {"header":"8. Records, Audit, and Challenge","level":3,"line_start":273,"line_end":309,"anchor":"#8-records-audit-and-challenge"},
-        {"header":"9. Statistical Process Control","level":3,"line_start":310,"line_end":343,"anchor":"#9-statistical-process-control"}
+        {"header":"9. Statistical Process Control","level":3,"line_start":310,"line_end":345,"anchor":"#9-statistical-process-control"}
       ]
     },
     "subcore_07.120_public_remedy_and_restoration_office.md": {
-      "total_lines": 340,
+      "total_lines": 342,
       "sections": [
-        {"header":"SUBCORE 7-L: PUBLIC REMEDY AND RESTORATION OFFICE","level":1,"line_start":2,"line_end":340,"anchor":"#subcore-7-l-public-remedy-and-restoration-office"},
+        {"header":"SUBCORE 7-L: PUBLIC REMEDY AND RESTORATION OFFICE","level":1,"line_start":2,"line_end":342,"anchor":"#subcore-7-l-public-remedy-and-restoration-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":76,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Remedy and Restoration Office Exists","level":3,"line_start":77,"line_end":117,"anchor":"#2-why-the-public-remedy-and-restoration-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":118,"line_end":154,"anchor":"#3-independence-and-placement"},
@@ -1741,13 +1741,13 @@
         {"header":"6. Remedy-Parity Reporting, Backlog Tracking, and Anti-Monopoly Coordination","level":3,"line_start":220,"line_end":249,"anchor":"#6-remedy-parity-reporting-backlog-tracking-and-anti-monopoly-coordination"},
         {"header":"7. Working with the Other Offices and Forums","level":3,"line_start":250,"line_end":273,"anchor":"#7-working-with-the-other-offices-and-forums"},
         {"header":"8. Records, Audit, and Challenge","level":3,"line_start":274,"line_end":304,"anchor":"#8-records-audit-and-challenge"},
-        {"header":"9. Statistical Process Control","level":3,"line_start":305,"line_end":340,"anchor":"#9-statistical-process-control"}
+        {"header":"9. Statistical Process Control","level":3,"line_start":305,"line_end":342,"anchor":"#9-statistical-process-control"}
       ]
     },
     "subcore_07.130_public_backup_office.md": {
-      "total_lines": 326,
+      "total_lines": 328,
       "sections": [
-        {"header":"SUBCORE 7-M: PUBLIC BACKUP OFFICE","level":1,"line_start":2,"line_end":326,"anchor":"#subcore-7-m-public-backup-office"},
+        {"header":"SUBCORE 7-M: PUBLIC BACKUP OFFICE","level":1,"line_start":2,"line_end":328,"anchor":"#subcore-7-m-public-backup-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":65,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Backup Office Exists","level":3,"line_start":66,"line_end":96,"anchor":"#2-why-the-public-backup-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":97,"line_end":118,"anchor":"#3-independence-and-placement"},
@@ -1763,13 +1763,13 @@
         {"header":"6.3 Watching Handovers","level":4,"line_start":232,"line_end":243,"anchor":"#63-watching-handovers"},
         {"header":"7. Working with Other Bodies","level":3,"line_start":244,"line_end":264,"anchor":"#7-working-with-other-bodies"},
         {"header":"8. Records, Audit, and Challenge","level":3,"line_start":265,"line_end":291,"anchor":"#8-records-audit-and-challenge"},
-        {"header":"9. Statistical Process Control","level":3,"line_start":292,"line_end":326,"anchor":"#9-statistical-process-control"}
+        {"header":"9. Statistical Process Control","level":3,"line_start":292,"line_end":328,"anchor":"#9-statistical-process-control"}
       ]
     },
     "subcore_07.140_public_compensation_office.md": {
-      "total_lines": 302,
+      "total_lines": 304,
       "sections": [
-        {"header":"SUBCORE 7-N: PUBLIC COMPENSATION OFFICE","level":1,"line_start":2,"line_end":302,"anchor":"#subcore-7-n-public-compensation-office"},
+        {"header":"SUBCORE 7-N: PUBLIC COMPENSATION OFFICE","level":1,"line_start":2,"line_end":304,"anchor":"#subcore-7-n-public-compensation-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":71,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Compensation Office Exists","level":3,"line_start":72,"line_end":100,"anchor":"#2-why-the-public-compensation-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":101,"line_end":120,"anchor":"#3-independence-and-placement"},
@@ -1780,13 +1780,13 @@
         {"header":"6. Deferred Rewards","level":3,"line_start":196,"line_end":217,"anchor":"#6-deferred-rewards"},
         {"header":"7. Working with Other Bodies","level":3,"line_start":218,"line_end":239,"anchor":"#7-working-with-other-bodies"},
         {"header":"8. Records, Audit, and Challenge","level":3,"line_start":240,"line_end":266,"anchor":"#8-records-audit-and-challenge"},
-        {"header":"9. Statistical Process Control","level":3,"line_start":267,"line_end":302,"anchor":"#9-statistical-process-control"}
+        {"header":"9. Statistical Process Control","level":3,"line_start":267,"line_end":304,"anchor":"#9-statistical-process-control"}
       ]
     },
     "subcore_07.150_public_consular_and_treaty_office.md": {
-      "total_lines": 276,
+      "total_lines": 278,
       "sections": [
-        {"header":"SUBCORE 7-O: PUBLIC CONSULAR AND TREATY OFFICE","level":1,"line_start":2,"line_end":276,"anchor":"#subcore-7-o-public-consular-and-treaty-office"},
+        {"header":"SUBCORE 7-O: PUBLIC CONSULAR AND TREATY OFFICE","level":1,"line_start":2,"line_end":278,"anchor":"#subcore-7-o-public-consular-and-treaty-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":77,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Consular and Treaty Office Exists","level":3,"line_start":78,"line_end":107,"anchor":"#2-why-the-public-consular-and-treaty-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":108,"line_end":128,"anchor":"#3-independence-and-placement"},
@@ -1795,13 +1795,13 @@
         {"header":"6. Compliance Reporting and Cross-Adopter Liaison","level":3,"line_start":173,"line_end":192,"anchor":"#6-compliance-reporting-and-cross-adopter-liaison"},
         {"header":"7. Working with Other Bodies","level":3,"line_start":193,"line_end":214,"anchor":"#7-working-with-other-bodies"},
         {"header":"8. Records, Audit, and Challenge","level":3,"line_start":215,"line_end":242,"anchor":"#8-records-audit-and-challenge"},
-        {"header":"9. Statistical Process Control","level":3,"line_start":243,"line_end":276,"anchor":"#9-statistical-process-control"}
+        {"header":"9. Statistical Process Control","level":3,"line_start":243,"line_end":278,"anchor":"#9-statistical-process-control"}
       ]
     },
     "subcore_07.160_public_infrastructure_office.md": {
-      "total_lines": 312,
+      "total_lines": 314,
       "sections": [
-        {"header":"SUBCORE 7-P: PUBLIC INFRASTRUCTURE OFFICE","level":1,"line_start":2,"line_end":312,"anchor":"#subcore-7-p-public-infrastructure-office"},
+        {"header":"SUBCORE 7-P: PUBLIC INFRASTRUCTURE OFFICE","level":1,"line_start":2,"line_end":314,"anchor":"#subcore-7-p-public-infrastructure-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":74,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Infrastructure Office Exists","level":3,"line_start":75,"line_end":105,"anchor":"#2-why-the-public-infrastructure-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":106,"line_end":126,"anchor":"#3-independence-and-placement"},
@@ -1813,13 +1813,13 @@
         {"header":"6. Assembly Priorities and Anti-Capture Procurement","level":3,"line_start":197,"line_end":218,"anchor":"#6-assembly-priorities-and-anti-capture-procurement"},
         {"header":"7. Working with Other Bodies","level":3,"line_start":219,"line_end":243,"anchor":"#7-working-with-other-bodies"},
         {"header":"8. Records, Audit, and Challenge","level":3,"line_start":244,"line_end":274,"anchor":"#8-records-audit-and-challenge"},
-        {"header":"9. Statistical Process Control","level":3,"line_start":275,"line_end":312,"anchor":"#9-statistical-process-control"}
+        {"header":"9. Statistical Process Control","level":3,"line_start":275,"line_end":314,"anchor":"#9-statistical-process-control"}
       ]
     },
     "subcore_07.170_public_ecology_office.md": {
-      "total_lines": 315,
+      "total_lines": 317,
       "sections": [
-        {"header":"SUBCORE 7-Q: PUBLIC ECOLOGY OFFICE","level":1,"line_start":2,"line_end":315,"anchor":"#subcore-7-q-public-ecology-office"},
+        {"header":"SUBCORE 7-Q: PUBLIC ECOLOGY OFFICE","level":1,"line_start":2,"line_end":317,"anchor":"#subcore-7-q-public-ecology-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":74,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Ecology Office Exists","level":3,"line_start":75,"line_end":105,"anchor":"#2-why-the-public-ecology-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":106,"line_end":127,"anchor":"#3-independence-and-placement"},
@@ -1833,13 +1833,13 @@
         {"header":"8.1 Risk and Restoration Work","level":4,"line_start":233,"line_end":241,"anchor":null},
         {"header":"8.2 Standards, Checks, and Funding","level":4,"line_start":242,"line_end":250,"anchor":null},
         {"header":"8. Records, Audit, and Challenge","level":3,"line_start":251,"line_end":281,"anchor":"#8-records-audit-and-challenge"},
-        {"header":"9. Statistical Process Control","level":3,"line_start":282,"line_end":315,"anchor":"#9-statistical-process-control"}
+        {"header":"9. Statistical Process Control","level":3,"line_start":282,"line_end":317,"anchor":"#9-statistical-process-control"}
       ]
     },
     "subcore_07.180_public_contracting_office.md": {
-      "total_lines": 299,
+      "total_lines": 301,
       "sections": [
-        {"header":"SUBCORE 7-R: PUBLIC CONTRACTING OFFICE","level":1,"line_start":2,"line_end":299,"anchor":"#subcore-7-r-public-contracting-office"},
+        {"header":"SUBCORE 7-R: PUBLIC CONTRACTING OFFICE","level":1,"line_start":2,"line_end":301,"anchor":"#subcore-7-r-public-contracting-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":72,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Contracting Office Exists","level":3,"line_start":73,"line_end":102,"anchor":"#2-why-the-public-contracting-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":103,"line_end":122,"anchor":"#3-independence-and-placement"},
@@ -1849,13 +1849,13 @@
         {"header":"6. Performance Incentives and Change-Order Discipline","level":3,"line_start":190,"line_end":210,"anchor":"#6-performance-incentives-and-change-order-discipline"},
         {"header":"7. Working with Other Bodies","level":3,"line_start":211,"line_end":234,"anchor":"#7-working-with-other-bodies"},
         {"header":"8. Records, Audit, and Challenge","level":3,"line_start":235,"line_end":265,"anchor":"#8-records-audit-and-challenge"},
-        {"header":"9. Statistical Process Control","level":3,"line_start":266,"line_end":299,"anchor":"#9-statistical-process-control"}
+        {"header":"9. Statistical Process Control","level":3,"line_start":266,"line_end":301,"anchor":"#9-statistical-process-control"}
       ]
     },
     "subcore_07.190_public_standards_office.md": {
-      "total_lines": 312,
+      "total_lines": 314,
       "sections": [
-        {"header":"SUBCORE 7-S: PUBLIC STANDARDS OFFICE","level":1,"line_start":2,"line_end":312,"anchor":"#subcore-7-s-public-standards-office"},
+        {"header":"SUBCORE 7-S: PUBLIC STANDARDS OFFICE","level":1,"line_start":2,"line_end":314,"anchor":"#subcore-7-s-public-standards-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":73,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Standards Office Exists","level":3,"line_start":74,"line_end":104,"anchor":"#2-why-the-public-standards-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":105,"line_end":126,"anchor":"#3-independence-and-placement"},
@@ -1869,13 +1869,13 @@
         {"header":"7.1 What Gets Built and Bought","level":4,"line_start":230,"line_end":237,"anchor":"#71-what-gets-built-and-bought"},
         {"header":"7.2 Safety, Ecology, and Evidence","level":4,"line_start":238,"line_end":246,"anchor":"#72-safety-ecology-and-evidence"},
         {"header":"8. Records, Audit, and Challenge","level":3,"line_start":247,"line_end":278,"anchor":"#8-records-audit-and-challenge"},
-        {"header":"9. Statistical Process Control","level":3,"line_start":279,"line_end":312,"anchor":"#9-statistical-process-control"}
+        {"header":"9. Statistical Process Control","level":3,"line_start":279,"line_end":314,"anchor":"#9-statistical-process-control"}
       ]
     },
     "subcore_07.200_public_root_cause_evaluation_office.md": {
-      "total_lines": 295,
+      "total_lines": 299,
       "sections": [
-        {"header":"SUBCORE 7-T: PUBLIC ROOT-CAUSE EVALUATION OFFICE","level":1,"line_start":2,"line_end":295,"anchor":"#subcore-7-t-public-root-cause-evaluation-office"},
+        {"header":"SUBCORE 7-T: PUBLIC ROOT-CAUSE EVALUATION OFFICE","level":1,"line_start":2,"line_end":299,"anchor":"#subcore-7-t-public-root-cause-evaluation-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":74,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Root-Cause Evaluation Office Exists","level":3,"line_start":75,"line_end":97,"anchor":"#2-why-the-public-root-cause-evaluation-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":98,"line_end":132,"anchor":"#3-independence-and-placement"},
@@ -1884,15 +1884,15 @@
         {"header":"4. The Evaluator Roster","level":3,"line_start":133,"line_end":166,"anchor":"#4-the-evaluator-roster"},
         {"header":"5. Analyses It Leads Itself","level":3,"line_start":167,"line_end":190,"anchor":"#5-analyses-it-leads-itself"},
         {"header":"6. Lessons Across Bodies","level":3,"line_start":191,"line_end":212,"anchor":"#6-lessons-across-bodies"},
-        {"header":"7. Working with Other Bodies","level":3,"line_start":213,"line_end":234,"anchor":"#7-working-with-other-bodies"},
-        {"header":"8. Records, Audit, and Challenge","level":3,"line_start":235,"line_end":260,"anchor":"#8-records-audit-and-challenge"},
-        {"header":"9. Statistical Process Control","level":3,"line_start":261,"line_end":295,"anchor":"#9-statistical-process-control"}
+        {"header":"7. Working with Other Bodies","level":3,"line_start":213,"line_end":236,"anchor":"#7-working-with-other-bodies"},
+        {"header":"8. Records, Audit, and Challenge","level":3,"line_start":237,"line_end":262,"anchor":"#8-records-audit-and-challenge"},
+        {"header":"9. Statistical Process Control","level":3,"line_start":263,"line_end":299,"anchor":"#9-statistical-process-control"}
       ]
     },
     "subcore_07.210_public_reserve_office.md": {
-      "total_lines": 324,
+      "total_lines": 326,
       "sections": [
-        {"header":"SUBCORE 7-U: PUBLIC RESERVE OFFICE","level":1,"line_start":2,"line_end":324,"anchor":"#subcore-7-u-public-reserve-office"},
+        {"header":"SUBCORE 7-U: PUBLIC RESERVE OFFICE","level":1,"line_start":2,"line_end":326,"anchor":"#subcore-7-u-public-reserve-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":77,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Reserve Office Exists","level":3,"line_start":78,"line_end":100,"anchor":"#2-why-the-public-reserve-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":101,"line_end":135,"anchor":"#3-independence-and-placement"},
@@ -1908,13 +1908,13 @@
         {"header":"6. Releasing Funds","level":3,"line_start":216,"line_end":241,"anchor":"#6-releasing-funds"},
         {"header":"7. Working with Other Bodies","level":3,"line_start":242,"line_end":263,"anchor":"#7-working-with-other-bodies"},
         {"header":"8. Records, Audit, and Challenge","level":3,"line_start":264,"line_end":290,"anchor":"#8-records-audit-and-challenge"},
-        {"header":"9. Statistical Process Control","level":3,"line_start":291,"line_end":324,"anchor":"#9-statistical-process-control"}
+        {"header":"9. Statistical Process Control","level":3,"line_start":291,"line_end":326,"anchor":"#9-statistical-process-control"}
       ]
     },
     "subcore_07.220_public_education_office.md": {
-      "total_lines": 331,
+      "total_lines": 333,
       "sections": [
-        {"header":"SUBCORE 7-V: PUBLIC EDUCATION OFFICE","level":1,"line_start":2,"line_end":331,"anchor":"#subcore-7-v-public-education-office"},
+        {"header":"SUBCORE 7-V: PUBLIC EDUCATION OFFICE","level":1,"line_start":2,"line_end":333,"anchor":"#subcore-7-v-public-education-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":73,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Education Office Exists","level":3,"line_start":74,"line_end":97,"anchor":"#2-why-the-public-education-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":98,"line_end":132,"anchor":"#3-independence-and-placement"},
@@ -1931,13 +1931,13 @@
         {"header":"6. The Learner's Record","level":3,"line_start":224,"line_end":245,"anchor":"#6-the-learners-record"},
         {"header":"7. Working with Other Bodies","level":3,"line_start":246,"line_end":270,"anchor":"#7-working-with-other-bodies"},
         {"header":"8. Records, Audit, and Challenge","level":3,"line_start":271,"line_end":297,"anchor":"#8-records-audit-and-challenge"},
-        {"header":"9. Statistical Process Control","level":3,"line_start":298,"line_end":331,"anchor":"#9-statistical-process-control"}
+        {"header":"9. Statistical Process Control","level":3,"line_start":298,"line_end":333,"anchor":"#9-statistical-process-control"}
       ]
     },
     "subcore_07.230_exceptional_powers_review_office.md": {
-      "total_lines": 299,
+      "total_lines": 301,
       "sections": [
-        {"header":"SUBCORE 7-W: EXCEPTIONAL POWERS REVIEW OFFICE","level":1,"line_start":2,"line_end":299,"anchor":"#subcore-7-w-exceptional-powers-review-office"},
+        {"header":"SUBCORE 7-W: EXCEPTIONAL POWERS REVIEW OFFICE","level":1,"line_start":2,"line_end":301,"anchor":"#subcore-7-w-exceptional-powers-review-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":69,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Exceptional Powers Review Office Exists","level":3,"line_start":70,"line_end":94,"anchor":"#2-why-the-exceptional-powers-review-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":95,"line_end":128,"anchor":"#3-independence-and-placement"},
@@ -1951,13 +1951,13 @@
         {"header":"6. Findings and Referral","level":3,"line_start":195,"line_end":216,"anchor":"#6-findings-and-referral"},
         {"header":"7. Working with Other Bodies","level":3,"line_start":217,"line_end":239,"anchor":"#7-working-with-other-bodies"},
         {"header":"8. Records, Audit, and Challenge","level":3,"line_start":240,"line_end":265,"anchor":"#8-records-audit-and-challenge"},
-        {"header":"9. Statistical Process Control","level":3,"line_start":266,"line_end":299,"anchor":"#9-statistical-process-control"}
+        {"header":"9. Statistical Process Control","level":3,"line_start":266,"line_end":301,"anchor":"#9-statistical-process-control"}
       ]
     },
     "subcore_07.240_public_intelligence_office.md": {
-      "total_lines": 304,
+      "total_lines": 306,
       "sections": [
-        {"header":"SUBCORE 7-X: PUBLIC INTELLIGENCE OFFICE","level":1,"line_start":2,"line_end":304,"anchor":"#subcore-7-x-public-intelligence-office"},
+        {"header":"SUBCORE 7-X: PUBLIC INTELLIGENCE OFFICE","level":1,"line_start":2,"line_end":306,"anchor":"#subcore-7-x-public-intelligence-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":71,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Intelligence Office Exists","level":3,"line_start":72,"line_end":94,"anchor":"#2-why-the-public-intelligence-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":95,"line_end":130,"anchor":"#3-independence-and-placement"},
@@ -1971,13 +1971,13 @@
         {"header":"6. Protecting Sentients from Its Reach","level":3,"line_start":199,"line_end":220,"anchor":"#6-protecting-sentients-from-its-reach"},
         {"header":"7. Working with Other Bodies","level":3,"line_start":221,"line_end":244,"anchor":"#7-working-with-other-bodies"},
         {"header":"8. Records, Audit, and Challenge","level":3,"line_start":245,"line_end":270,"anchor":"#8-records-audit-and-challenge"},
-        {"header":"9. Statistical Process Control","level":3,"line_start":271,"line_end":304,"anchor":"#9-statistical-process-control"}
+        {"header":"9. Statistical Process Control","level":3,"line_start":271,"line_end":306,"anchor":"#9-statistical-process-control"}
       ]
     },
     "subcore_07.250_public_health_office.md": {
-      "total_lines": 695,
+      "total_lines": 697,
       "sections": [
-        {"header":"SUBCORE 7-Y: PUBLIC HEALTH OFFICE","level":1,"line_start":2,"line_end":695,"anchor":"#subcore-7-y-public-health-office"},
+        {"header":"SUBCORE 7-Y: PUBLIC HEALTH OFFICE","level":1,"line_start":2,"line_end":697,"anchor":"#subcore-7-y-public-health-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":89,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Health Office Exists","level":3,"line_start":90,"line_end":124,"anchor":"#2-why-the-public-health-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":125,"line_end":159,"anchor":"#3-independence-and-placement"},
@@ -2018,13 +2018,13 @@
         {"header":"10.1 Who It Draws On","level":4,"line_start":597,"line_end":610,"anchor":"#101-who-it-draws-on"},
         {"header":"10.2 Who It Supplies","level":4,"line_start":611,"line_end":623,"anchor":"#102-who-it-supplies"},
         {"header":"11. Records, Audit, and Challenge","level":3,"line_start":624,"line_end":653,"anchor":"#11-records-audit-and-challenge"},
-        {"header":"12. Statistical Process Control","level":3,"line_start":654,"line_end":695,"anchor":"#12-statistical-process-control"}
+        {"header":"12. Statistical Process Control","level":3,"line_start":654,"line_end":697,"anchor":"#12-statistical-process-control"}
       ]
     },
     "subcore_07.260_public_housing_office.md": {
-      "total_lines": 586,
+      "total_lines": 591,
       "sections": [
-        {"header":"SUBCORE 7-Z: PUBLIC HOUSING OFFICE","level":1,"line_start":2,"line_end":586,"anchor":"#subcore-7-z-public-housing-office"},
+        {"header":"SUBCORE 7-Z: PUBLIC HOUSING OFFICE","level":1,"line_start":2,"line_end":591,"anchor":"#subcore-7-z-public-housing-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":80,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Housing Office Exists","level":3,"line_start":81,"line_end":116,"anchor":"#2-why-the-public-housing-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":117,"line_end":151,"anchor":"#3-independence-and-placement"},
@@ -2061,16 +2061,17 @@
         {"header":"8.1 Standards, Safety, and Health","level":4,"line_start":479,"line_end":487,"anchor":"#81-standards-safety-and-health"},
         {"header":"8.2 Building, Buying, Figures, and Emergencies","level":4,"line_start":488,"line_end":497,"anchor":"#82-building-buying-figures-and-emergencies"},
         {"header":"9. Records, Audit, and Challenge","level":3,"line_start":498,"line_end":530,"anchor":"#9-records-audit-and-challenge"},
-        {"header":"10. Statistical Process Control","level":3,"line_start":531,"line_end":586,"anchor":"#10-statistical-process-control"},
+        {"header":"10. Statistical Process Control","level":3,"line_start":531,"line_end":591,"anchor":"#10-statistical-process-control"},
         {"header":"10.1 What It Tracks","level":4,"line_start":547,"line_end":567,"anchor":"#101-what-it-tracks"},
         {"header":"10.2 Capacity","level":4,"line_start":568,"line_end":572,"anchor":"#102-capacity"},
-        {"header":"10.3 Security Incidents","level":4,"line_start":573,"line_end":586,"anchor":"#103-security-incidents"}
+        {"header":"10.3 Security Incidents","level":4,"line_start":573,"line_end":582,"anchor":"#103-security-incidents"},
+        {"header":"10.4 Learning from Patterns","level":4,"line_start":583,"line_end":591,"anchor":"#104-learning-from-patterns"}
       ]
     },
     "subcore_07.270_public_inspection_office.md": {
-      "total_lines": 454,
+      "total_lines": 459,
       "sections": [
-        {"header":"SUBCORE 7-AA: PUBLIC INSPECTION OFFICE","level":1,"line_start":2,"line_end":454,"anchor":"#subcore-7-aa-public-inspection-office"},
+        {"header":"SUBCORE 7-AA: PUBLIC INSPECTION OFFICE","level":1,"line_start":2,"line_end":459,"anchor":"#subcore-7-aa-public-inspection-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":74,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Inspection Office Exists","level":3,"line_start":75,"line_end":107,"anchor":"#2-why-the-public-inspection-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":108,"line_end":129,"anchor":"#3-independence-and-placement"},
@@ -2096,10 +2097,11 @@
         {"header":"8.2 Safety and Risk Offices","level":4,"line_start":359,"line_end":369,"anchor":"#82-safety-and-risk-offices"},
         {"header":"8.3 Standards, Housing, Audit, and Enforcement","level":4,"line_start":370,"line_end":379,"anchor":"#83-standards-housing-audit-and-enforcement"},
         {"header":"9. Records, Audit, and Challenge","level":3,"line_start":380,"line_end":407,"anchor":"#9-records-audit-and-challenge"},
-        {"header":"10. Statistical Process Control","level":3,"line_start":408,"line_end":454,"anchor":"#10-statistical-process-control"},
+        {"header":"10. Statistical Process Control","level":3,"line_start":408,"line_end":459,"anchor":"#10-statistical-process-control"},
         {"header":"10.1 Processes It Watches","level":4,"line_start":425,"line_end":434,"anchor":"#101-processes-it-watches"},
         {"header":"10.2 Capacity","level":4,"line_start":435,"line_end":439,"anchor":"#102-capacity"},
-        {"header":"10.3 Security Incidents","level":4,"line_start":440,"line_end":454,"anchor":"#103-security-incidents"}
+        {"header":"10.3 Security Incidents","level":4,"line_start":440,"line_end":450,"anchor":"#103-security-incidents"},
+        {"header":"10.4 Learning from Patterns","level":4,"line_start":451,"line_end":459,"anchor":"#104-learning-from-patterns"}
       ]
     },
     "subcore_08.010_system_classification.md": {
@@ -2817,14 +2819,14 @@
       ]
     },
     "subcore_17.020_stage_targets_outer_bounds.md": {
-      "total_lines": 176,
+      "total_lines": 178,
       "sections": [
-        {"header":"SUBCORE 17-B: STAGE TARGETS AND OUTER BOUNDS","level":1,"line_start":2,"line_end":176,"anchor":"#subcore-17-b-stage-targets-and-outer-bounds"},
+        {"header":"SUBCORE 17-B: STAGE TARGETS AND OUTER BOUNDS","level":1,"line_start":2,"line_end":178,"anchor":"#subcore-17-b-stage-targets-and-outer-bounds"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":16,"line_end":25,"anchor":null},
         {"header":"2. Why Fixed Clocks Exist","level":3,"line_start":26,"line_end":38,"anchor":null},
         {"header":"3. Stage Targets and Outer Bounds","level":3,"line_start":39,"line_end":115,"anchor":null},
         {"header":"4. Restricted-Evidence Timing","level":3,"line_start":116,"line_end":139,"anchor":null},
-        {"header":"5. Statistical Process Control in Forums","level":3,"line_start":140,"line_end":176,"anchor":"#5-statistical-process-control-in-forums"}
+        {"header":"5. Statistical Process Control in Forums","level":3,"line_start":140,"line_end":178,"anchor":"#5-statistical-process-control-in-forums"}
       ]
     },
     "subcore_17.030_forum_continuity.md": {
