@@ -203,6 +203,7 @@ The **subsections** **below** **follow** **section** **4**’s **default** **ven
 - textbook or curriculum integrity;
 - standards governance;
 - review of a danger stop, under [Subcore 7-AA §7.3 Which Forum Reviews It](subcore_07.270_public_inspection_office.md#73-which-forum-reviews-it);
+- review of a condemned home, and the scientific findings of a viability ruling, under [Subcore 7-Z §7 Homes That Cannot Stay in Use](subcore_07.260_public_housing_office.md#7-homes-that-cannot-stay-in-use);
 - bounded uncertainty-reduction relevant to adjudication or regulation;
 - **Article VI-B** (*Sentience-Status Adjudication Floor*) sentience-status determinations whose primary stake is indicator evaluation, expert evidence, or bounded uncertainty about whether an entity is a **sentient** under **Chapter Three** (*Sentience Status Adjudication*).
 

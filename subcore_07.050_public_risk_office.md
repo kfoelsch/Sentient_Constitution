@@ -443,13 +443,14 @@ These three offices supply outcome data, long-horizon coordination, and safety r
   - **Safety data:** this office uses that office's safety data, in totals unless that office's rules allow more, for its findings and for practice-license and clearance reviews, and may score its past warnings against that office's outcome data.
 - **The Public Inspection Office:** the two offices prepare the yearly safety-inspection program and its random sample together under [Subcore 7-AA §4 Choosing What to Inspect](subcore_07.270_public_inspection_office.md#4-choosing-what-to-inspect). This office supplies its view of where risk is highest, uses the results to correct its ratings, and directs no inspection.
 
-#### 7.2 Policy, Research, and Public Health Offices
+#### 7.2 Policy, Research, Health, and Housing Offices
 
-These three offices exchange proposal inputs, scientific evaluations, and health warnings without directing one another:
+These four offices exchange proposal inputs, scientific evaluations, health warnings, and danger forecasts without directing one another:
 
 - **The Public Policy Office:** where a proposal bears on a risk in the register — or where the Public Policy Office, an assembly, or a governing authority requests a risk analysis — this office provides an open, independent risk finding for that evaluation ([Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do)). It does not replace the Public Policy Office's overall evaluation of the proposal.
 - **The Public Research Evaluation Office:** this office may ask [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) for priority evaluations of scientific claims material to its findings, and may use that office's published ratings and registry, as [Subcore 7-J §7 Working with the Other Offices](subcore_07.100_public_research_evaluation_office.md#7-working-with-the-other-offices) provides. It does not direct that office's methods or findings.
 - **The Public Health Office:** [Subcore 7-Y Public Health Office](subcore_07.250_public_health_office.md#subcore-7-y-public-health-office) notifies this office when it publishes public-health warnings so this office can record cross-domain health risks in the Public Risk Register without duplicating health-specific alerts.
+- **The Public Housing Office:** this office supplies its forecasts of flood, wildfire, and similar dangers for rulings under [Subcore 7-Z §7.2 Ruling on Long-Term Viability](subcore_07.260_public_housing_office.md#72-ruling-on-long-term-viability). It does not make the ruling.
 
 #### 7.3 Standards, Root-Cause, Audit, and Compensation Offices
 

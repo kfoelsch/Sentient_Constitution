@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2557
+# Archived doc_architecture move history: moves 2481–2558
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -132,3 +132,5 @@ Dated records, archives, and translations keep their wording.
 **Two thousand five hundred and fifty-sixth move (Draft Chapter Sixteen forum standards, routing, and cases, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings chapter, 1, 2 of [Chapter Sixteen forum standards, routing, and cases](../project/translation_drafts/2026-12-26/ch16_forum_standards_routing_cases/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand five hundred and fifty-seventh move (Draft Chapter Sixteen forum standards, routing, and cases, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 3, 3.1, 3.2, 3.2.1, 3.2.2, 3.2.3, 4, 4.1, 4.2, 4.2.1, 4.2.2, 4.2.3, 4.2.4, 4.3, 4.4, 4.4.1, 4.4.2 of [Chapter Sixteen forum standards, routing, and cases](../project/translation_drafts/2026-12-26/ch16_forum_standards_routing_cases/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Also refined earlier Chapter 16 trace labels and refreshed draft hashes. Committed.
+
+**Two thousand five hundred and fifty-eighth move (Draft Chapter Sixteen forum standards, routing, and cases, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 5, 5.1, 5.2, 5.3, 5.4, 5.5, 5.6, 5.7, 6, 6.1, 6.2, 6.3, 6.4, 6.5 of [Chapter Sixteen forum standards, routing, and cases](../project/translation_drafts/2026-12-26/ch16_forum_standards_routing_cases/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Also refined earlier Chapter 16 trace labels and refreshed draft hashes. Committed.

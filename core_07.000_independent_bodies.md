@@ -413,6 +413,8 @@ A surge adds qualified staff quickly without lowering the bar or packing the bod
   - **Surge experience counts:** time served in a temporary promotion, and the competence shown in it, is recorded under Chapter Eleven §3.2 (*Competency Bars and Clearances*) and counts toward the ordinary route. Among candidates who meet the same published bar for that role, a sentient whose surge service in it met the published standard is considered first for the next opening. This priority never applies to a decision seat, which is filled only by the body's own draw; and
 - **Forum-specific additions:** for forum families, [Chapter Seventeen §7 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) adds emergency panels and preliminary rulings on top of this floor.
 
+**Contracted work:** an institution that needs outside work at short notice uses standing contracts agreed in advance under [Subcore 7-R §4.1 Standing Contracts](subcore_07.180_public_contracting_office.md#41-standing-contracts).
+
 <a id="55-persistent-surge"></a>
 #### 5.5 Persistent Surge
 
@@ -700,7 +702,7 @@ Every adopter has these offices, grouped as in the chart:
 - **Public Education Office** ([Subcore 7-V](subcore_07.220_public_education_office.md#subcore-7-v-public-education-office)): publishes open learning guidance and gives free, equal competency testing to learners in group settings and to individual, self-paced learners. *Works with:* Stewardship, Information, Research Evaluation, Backup, Standards.
 - **Public Consular and Treaty Office** ([Subcore 7-O](subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office)): gives consular protection and travel credentials on equal rules and keeps the public Treaty and External-Obligations Register. *Works with:* Policy, Disclosure.
 - **Public Remedy and Restoration Office** ([Subcore 7-L](subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office)): tracks ordered remedies and restitution through to delivery, and runs reassessment intake and staged re-entry. *Works with:* Safety, Audit, and the forums whose orders it tracks.
-- **Public Housing Office** ([Subcore 7-Z](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office)): watches housing need and cost, helps every sentient get and keep a home, and treats shared home hazards such as pests, radon, and bad air for a whole building or area. *Works with:* Information, Safety, Inspection, Health, Standards, Contracting, Infrastructure.
+- **Public Housing Office** ([Subcore 7-Z](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office)): watches housing need and cost, helps every sentient get and keep a home, treats shared home hazards such as pests, radon, and bad air for a whole building or area, closes homes that are too dangerous, and rules with a technical forum on where homes can last. *Works with:* Information, Safety, Inspection, Health, Standards, Contracting, Infrastructure.
 
 **Information services:**
 
@@ -722,7 +724,7 @@ Every adopter has these offices, grouped as in the chart:
 
 - **Public Tax Office** ([Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office)): assesses and collects the taxes assemblies enact, forecasts revenue and debt, pays protected commitments first, and runs the fiscal brake. *Works with:* Policy, Stewardship, Infrastructure, Ecology, Reserve, and every body whose floor it pays.
 - **Public Compensation Office** ([Subcore 7-N](subcore_07.140_public_compensation_office.md#subcore-7-n-public-compensation-office)): sets the pay of public roles by published formula and holds deferred outcome rewards. *Works with:* Stewardship, Information, Risk, Backup, Contracting.
-- **Public Contracting Office** ([Subcore 7-R](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office)): runs open public bidding and keeps the public record of each contractor's owners and past performance. *Works with:* Disclosure, Compensation, Infrastructure, Ecology, Standards, Housing.
+- **Public Contracting Office** ([Subcore 7-R](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office)): runs open public bidding, sets up standing contracts for any public institution, and keeps the public record of each contractor's owners and past performance. *Works with:* Disclosure, Compensation, Infrastructure, Ecology, Standards, Housing.
 - **Public Reserve Office** ([Subcore 7-U](subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office)): holds every Independent Body's reserve in its own account and releases funds by rule. *Works with:* Tax, Audit, Backup, and every body whose reserve it holds.
 
 **Technical:**

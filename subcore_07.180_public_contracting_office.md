@@ -47,7 +47,7 @@ Subcore 7-R is the constitutional owner of **open public bidding rules**, the **
 **Scope:** The office:
 
 - **Its work:**
-  - runs the open public bidding platform and enforces fair, non-tailored bid rules (§4 *Open Fair Bidding and Materiality Tiers*);
+  - runs the open public bidding platform and enforces fair, non-tailored bid rules, and sets up standing contracts for any public institution (§4 *Open Fair Bidding and Materiality Tiers*);
   - keeps the public beneficial-ownership and cost-and-quality performance ledger with fair entry for new contractors (§5 *Past-Performance Ledger and New-Entrant Fairness*); and
   - sets standard outcome-based performance incentive templates and change-order discipline (§6 *Performance Incentives and Change-Order Discipline*);
 - **Its bounds:**
@@ -145,6 +145,25 @@ The office runs one open public bidding platform serving all public institutions
     Standby contracts include reserve production capacity for goods an emergency may call for, so that an order under [Chapter Eighteen §8.5 Emergency Production Orders](core_18.000_assemblies.md#85-emergency-production-orders) is rarely needed.
 - **Vendor-concentration caps:** the office monitors market share across public contracts and enforces per-contractor concentration limits consistent with [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) so no single supplier captures essential public supply.
 
+<a id="41-standing-contracts"></a>
+#### 4.1 Standing Contracts
+
+*In plain terms: any public institution can have contractors chosen, and prices agreed, before the work is needed. The contracts are won in the open, end on time, and are never a way around fair bidding.*
+
+A **standing contract** agrees in advance the prices, quality, and response times for work that will be needed again but not on a known date. Any public institution may ask the office to set one up, on these terms:
+
+- **How it is won:**
+  - **Open bidding:** it is bid under the rules of this section. Several institutions may share one contract.
+  - **More than one contractor:** each area has at least two wherever enough qualify, so that work continues if one fails. Orders are divided among them by a rule published before bidding.
+  - **No duty to buy:** it promises no amount of work unless the bid said so.
+- **How it is used and ends:**
+  - **Fast orders:** an institution orders under it without a new bid. Each order is published with its price, contractor, and result.
+  - **Only what was bid:** an order outside the agreed kind of work, price, or total amount goes to open bidding.
+  - **Bid again:** it ends within one [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) and is then bid again. No contract renews itself.
+  - **Ended early:** poor, late, or unsafe work ends it early, and the result goes into the performance ledger.
+
+Emergency standby contracts under *Three materiality tiers* above are one kind of standing contract.
+
 <a id="5-past-performance-ledger-and-new-entrant-fairness"></a>
 ### 5. Past-Performance Ledger and New-Entrant Fairness
 
@@ -206,7 +225,7 @@ The office publishes standard outcome-based contract templates that public bodie
 The office works with other bodies as follows:
 
 - **The Public Infrastructure Office and Public Ecology Office:** runs open bidding, tracks contractor cost-and-quality history, and supplies standard incentive templates for projects funded by [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office) and [Subcore 7-Q Public Ecology Office](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office).
-- **The Public Housing Office:** runs the bidding for homes and home-hazard treatment funded by [Subcore 7-Z Public Housing Office](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office), and records how well each contractor performed.
+- **The Public Housing Office:** runs the bidding for homes and home-hazard treatment arranged by [Subcore 7-Z Public Housing Office](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office), sets up its standing contracts, and records how well each contractor performed.
 - **The Public Disclosure Office:** cross-checks bidder beneficial-ownership filings against lobbying, gift, and influence disclosures maintained by [Subcore 7-I Public Disclosure Office](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office).
 - **The Public Audit Office:** [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) audits unit-cost benchmarks, material change orders, emergency standby awards, and random samples of routine small purchases.
 - **The Public Compensation Office:** aligns public-contract outcome incentive rules against proxy divergence with [Subcore 7-N Public Compensation Office](subcore_07.140_public_compensation_office.md#subcore-7-n-public-compensation-office).

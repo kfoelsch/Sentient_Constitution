@@ -321,7 +321,7 @@ The office handles vaccines and countermeasures under the three subsections belo
 The office buys and holds countermeasures on these terms:
 
 - **What it buys:** vaccines, antivirals, tests, protective equipment, and other countermeasures on its published list;
-- **Open buying:** it buys through the Public Contracting Office, and may join pooled purchasing with other adopters on the same open terms;
+- **Open buying:** it buys through the Public Contracting Office, including by standing contracts under [Subcore 7-R §4.1 Standing Contracts](subcore_07.180_public_contracting_office.md#41-standing-contracts), and may join pooled purchasing with other adopters on the same open terms;
 - **Ready stocks:** it keeps published reserve stocks for the threats its watch shows most likely, rotates them before they expire, and publishes how much it holds; and
 - **Ready supply:** it keeps standby agreements so that supply can grow quickly in an emergency without new contracts.
 
