@@ -37,6 +37,6 @@
 
 ---
 
-**前一文件：** [subcore_17.040_forum_record_retention_custody.md](subcore_17.040_forum_record_retention_custody.md)
+**पिछली फ़ाइल:** [subcore_17.040_forum_record_retention_custody.md](subcore_17.040_forum_record_retention_custody.md)
 
 **अगली फ़ाइल:** [subcore_18.010_taxation.md](subcore_18.010_taxation.md)

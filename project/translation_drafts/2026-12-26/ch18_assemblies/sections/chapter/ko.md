@@ -20,7 +20,7 @@
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">参照</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
 - 상위: [제20장](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship)(20.000)(*통치 권한의 수권과 의원 선출 방식*), [CI-20.205 §8 참조 설계: 계층별 의회](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-8-reference-design-tiered-assemblies)(*지방·지역·전국 계층 설계*).
 - 하위 절:

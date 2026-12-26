@@ -14,7 +14,7 @@
 >
 > - **संलग्न उपमूल फ़ाइल:** [उपमूल 18-A कराधान](subcore_18.010_taxation.md#subcore-18-a-taxation) में §3 की कर शक्ति का मानक विवरण है। इसमें प्रत्येक कर की कसौटियाँ, पसंदीदा और निषिद्ध कर संरचनाएँ, उपयोग की सरलता के दायित्व, प्रवर्तन, करदाताओं के अधिकार, कर नियम बनाने की प्रक्रिया और परिणाम समीक्षा शामिल हैं।
 >
-> **上游：** [core_17.000_forum_families_escalation_timeliness_support.md](core_17.000_forum_families_escalation_timeliness_support.md)（第十七章）
+> **ऊपरी स्रोत:** [core_17.000_forum_families_escalation_timeliness_support.md](core_17.000_forum_families_escalation_timeliness_support.md) (सत्रहवाँ अध्याय)
 > **अगला:** [core_19.000_enforcement.md](core_19.000_enforcement.md)
 
 </details>
