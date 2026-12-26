@@ -1752,11 +1752,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2217–2344:** Archived 2026-12-24 in [archive/DOC_ARCHITECTURE_MOVES_2217-2344_ARCHIVED_2026-12-24.md](archive/DOC_ARCHITECTURE_MOVES_2217-2344_ARCHIVED_2026-12-24.md) (base commit `309c7c3f2`). Entries retain their original wording.
 
-**Historical moves 2296–2510:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2510_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2510_ARCHIVED_2026-12-25.md) (base commit `6d3a06a08`). Entries retain their original wording.
+**Historical moves 2296–2511:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md) (base commit `38bc5a907`). Entries retain their original wording.
 
 **Historical moves 2481–2489:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2489_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2489_ARCHIVED_2026-12-26.md) (base commit `13e99a471`). Entries retain their original wording.
-
-**Two thousand five hundred and eleventh move (Sub-bullets for offers and acceptance of benefit in Subcore 4-F §3.2.1, custodian, asked in session, 2026-12-25, layout only).** In [Subcore 4-F §3.2.1](subcore_04.060_integrity_triggers_enforcement.md#321-money), **Offers or acceptance of benefit** now has one sub-bullet for each Article: Article XVI-A (*Influence-Contact and Lobbying Boundaries*) for offering or giving, and Article XVI-B (*Conflicts of Interest, Gifts, and Benefits*) for accepting. Routing a benefit is named in both. The acts covered are unchanged. Committed.
 
 **Two thousand five hundred and twelfth move (Draft Subcore 12-A special locks, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 3.6 of [Subcore 12-A special locks](project/translation_drafts/2026-12-25/ch12a_special_locks/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
@@ -1874,5 +1872,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand five hundred and fifty-ninth move (Draft Subcore 16-A forum intake and default venue, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings chapter, 1, 2, 3, 4, 5, 6, 7, 8 of [Subcore 16-A forum intake and default venue](project/translation_drafts/2026-12-26/ch16a_forum_intake_default_venue/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand five hundred and sixtieth move (Draft Subcore 16-B forum case seats and contest routing, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings chapter, 1, 2, 3, 4, 5, 6, 7, 8, 9 of [Subcore 16-B forum case seats and contest routing](project/translation_drafts/2026-12-26/ch16b_forum_case_seats_contest_routing/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and sixty-first move (Correct Chapter Sixteen Persian draft, custodian, asked in session, 2026-12-26, translation drafts only).** Replaced an Urdu heading with Persian in section 5.2 of the Chapter Sixteen overview and refreshed the draft hash. Published translations and rules remain unchanged. Committed.
 
 **Next file:** [README.md](README.md)

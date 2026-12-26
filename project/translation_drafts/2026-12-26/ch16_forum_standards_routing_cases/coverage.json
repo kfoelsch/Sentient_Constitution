@@ -2318,7 +2318,7 @@
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "sections/5.2/fa.md",
-          "draft_sha256": "102ae5e560430ce5a8b9e77c929c86dd4d96f5f39dd5db039b93abf9220a3ffa"
+          "draft_sha256": "76954c5ebafb7be4b5e6cd9032f3ad00d03b74ee5e67d0e3b97b1ff7f7b884b1"
         },
         "fr": {
           "status": "drafted_unreviewed",
