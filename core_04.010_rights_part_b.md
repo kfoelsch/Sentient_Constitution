@@ -817,6 +817,7 @@ Entry for upkeep is not a search, and it needs none of the three search grounds.
 - **Planned upkeep:** repairs, safety maintenance, pest control, and similar work need written notice at least the upkeep notice period ahead (by default, 24 hours). The notice states the work, the time, and any chemicals to be used.
   - **The resident's part:** the resident may be present, may ask for another reasonable time, and may ask for a safer method where the work could harm someone living there.
   - **If the resident refuses:** a forum may order needed work. No one forces entry for planned upkeep without that order.
+  - **Whole buildings and areas:** treatment arranged for many homes at once, as under [Subcore 7-Z §6 The Healthy Homes Program](subcore_07.260_public_housing_office.md#6-the-healthy-homes-program), follows the same terms in each home.
 - **Never a search in disguise:**
   - **Only the work:** those who enter go only where the work requires, open or move belongings only as far as it requires, and leave the place secure.
   - **No use as evidence:** they do not look for or record anything else, and do not bring or act for investigators. What they happen to see is not used against the resident, except to protect someone who faces death or serious injury.

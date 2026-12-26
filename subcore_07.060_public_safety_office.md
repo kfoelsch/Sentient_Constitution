@@ -227,7 +227,8 @@ The office counts harm of these kinds, even where each cause alone seems minor, 
   - **Failures that line up:** faulty equipment together with poor training, missed maintenance, or too few staff.
 - **Shared exposures:** hazards that reach sentients who did not create them, such as:
   - **Smoke:** second-hand smoke and vapor, and smoke from wildfires and other burning;
-  - **Indoor air:** poor ventilation, carbon monoxide, radon, mold, fumes, infection that spreads through the air, and low oxygen in confined spaces; and
+  - **Indoor air:** poor ventilation, carbon monoxide, carbon dioxide buildup, radon, mold, fumes, infection that spreads through the air, and low oxygen in confined spaces;
+  - **Pests:** bedbugs, rodents, and other pests that spread between homes or carry disease, and harm from the chemicals used against them; and
   - **Pollution from nearby:** dust, pesticides, or fumes carried from a neighboring place or activity.
 - **Slow harm:** injury or illness that builds up from repeated or long exposure or strain, with no single incident to report.
 
@@ -557,14 +558,16 @@ These two offices rely on the numbers this office publishes:
   - The Public Risk Office's past warnings may be scored against the Public Safety Office's outcome data.
 - **The Public Information Office:** it may use this office's published safety statistics. Neither office passes the other identifiable data.
 
+<a id="92-health-housing-and-exceptional-powers-review-offices"></a>
 <a id="92-health-and-exceptional-powers-review-offices"></a>
-#### 9.2 Health and Exceptional Powers Review Offices
+#### 9.2 Health, Housing, and Exceptional Powers Review Offices
 
-These two offices look at some of the same deaths and harm, each for its own purpose:
+These three offices look at some of the same deaths and harm, each for its own purpose:
 
 - **The Public Health Office:**
   - **Who does what:** the Public Safety Office counts deaths and harm, including from overdose, suicide, and preventable disease. [Subcore 7-Y Public Health Office](subcore_07.250_public_health_office.md#subcore-7-y-public-health-office) watches trends in health, including harmful exposures, and warns of them.
   - **What passes between them:** this office gives it adverse-event and incident data in totals. The two watch together for adverse effects of the countermeasures the Public Health Office supplies.
+- **The Public Housing Office:** this office gives [Subcore 7-Z Public Housing Office](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office) totals on harm and hazards in homes. That office pays for and arranges treatment of a whole building or area. The Public Safety Office may inspect that work as it would any other.
 - **The Exceptional Powers Review Office:** the Public Safety Office counts deaths in custody and uses of force. [Subcore 7-W Exceptional Powers Review Office](subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office) reviews and investigates them. This office does not investigate a case.
 
 <a id="93-root-cause-standards-and-remedy-offices"></a>

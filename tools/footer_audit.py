@@ -110,6 +110,7 @@ CORE_CHAIN = (
     "subcore_07.230_exceptional_powers_review_office.md",
     "subcore_07.240_public_intelligence_office.md",
     "subcore_07.250_public_health_office.md",
+    "subcore_07.260_public_housing_office.md",
     "core_08.000_system_alignment_certification_evaluation.md",
     "subcore_08.010_system_classification.md",
     "subcore_08.020_system_alignment_certification_evaluation.md",
