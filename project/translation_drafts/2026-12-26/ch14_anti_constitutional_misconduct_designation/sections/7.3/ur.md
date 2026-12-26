@@ -31,6 +31,6 @@
 
 *عملی مثالیں (کوئی قاعدہ نہیں بڑھاتیں):* [CJS-14.105 اطلاقی مثالیں](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §5 عملی سلسلے سے تجاوز اور چار اصولوں سے خالی فورم](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums) اور [CJS-14.105 §10 سوال 3 کے راستہ بندی کے نمونے](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 
-**Previous file:** [ذیلی متن 13-A — subcore_13.010_cross_adopter_checks_remedy_durability.md](subcore_13.010_cross_adopter_checks_remedy_durability.md)
+**پچھلی فائل:** [ذیلی متن 13-A — subcore_13.010_cross_adopter_checks_remedy_durability.md](subcore_13.010_cross_adopter_checks_remedy_durability.md)
 
-**Next file:** [ذیلی متن 14-A](subcore_14.010_misconduct_pattern_applications.md)
+**اگلی فائل:** [ذیلی متن 14-A](subcore_14.010_misconduct_pattern_applications.md)

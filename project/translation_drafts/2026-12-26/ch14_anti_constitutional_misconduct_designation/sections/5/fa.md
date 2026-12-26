@@ -10,7 +10,7 @@
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
 - متن بالادست: [§3](#3-how-designation-decisions-work--continuity-and-tetrad-capture-frame) (*چگونگی تصمیم‌های تعیین*).
-- اختیار اضطراری: [فصل دو](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) انضباط اضطرار و ضرورت; [فصل هفدهم §6: اقدامات اضطراری و بار اثبات تداوم](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6)جایی که **criteria 5** و **6** (*Insurrection یا material forcible subversion* و *Operative nullification*) are read against bounded اختیار اضطراری.
+- اختیار اضطراری: [فصل دو](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) انضباط اضطرار و ضرورت; [فصل هفدهم §6: اقدامات اضطراری و بار اثبات تداوم](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6) که در آن **معیارهای ۵** و **۶** (*شورش یا واژگونی قهری مادی* و *بی‌اثر کردن عملی*) در برابر اختیار اضطراری محدود خوانده می‌شوند.
 - تصمیم تعیین در پایین‌دست: [§6](#6-violation-axis-slot-79-anti-constitutional-designation).
 - تضمین‌ها و انضباط بعدی: [§7](#7-due-process-safeguards-remedy-and-prevention).
 - این بخش: مجموعه معیارهای ACMD; قاعده رویداد یکپارچه; **استثنای نگارش با حسن نیت** for معیارهای اصلاح‌شده ۱–۴ (*قصد فریب عمدی*; *جعل یا سرکوب آگاهانه*; *اثر عقب‌گرد مادی*; و *رفتار دارای اهمیت علّی*) خطاهای تغییر یا سابقه.

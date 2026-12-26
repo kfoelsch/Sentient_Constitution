@@ -13,7 +13,7 @@
 
 - پیش رو:
   - [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*معیارات کا مجموعہ*);
-  - [باب چہارم](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Rights Floor;
+  - [باب چہارم](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) حقوق کی کم از کم حد;
   - [باب دوازدہم §4.4.3](core_12.000_violation_consequences.md#443-duty-to-resist) (12.000 §4.4.3) (*غیر قانونی یا آئین مخالف احکامات کی مزاحمت کا فرض*) میں مذکور آئین مخالف ہدایات کی رہنمائی کے لیے [§4.1.2](#412-unconstitutional-contract-term-conduct).
 - زیریں متن: [§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd) (*حتمی ACMD جاری کرنے کا خصوصی اختیار*); [آرٹیکل XXIX-A: انصاف کا مقصد اور دائرہ](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) جائزے کے ان راستوں کے لیے جنہیں دستبرداری کے طریقے ناکام نہ کریں.
 - موضوع کی رہنمائی (ساتھ پڑھنا لازم): [باب دوازدہم §4.5 خصوصی پابندیاں](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*اسی حقائق کے گروہ کے لیے سوال 3 کے مشروط راستے کے تالے کی رہنمائی، صرف عمومی تالے*).

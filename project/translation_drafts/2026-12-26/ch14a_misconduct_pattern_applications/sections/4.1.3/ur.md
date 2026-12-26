@@ -7,7 +7,7 @@
 
 <a id="413-post-employment-mobility-restriction-conduct"></a>
 
-##### 4.1.3 Post-Employment Mobility-Restriction Conduct
+##### 4.1.3 ملازمت کے بعد نقل و حرکت محدود کرنے کا طرز عمل
 
 **ملازمت کے بعد نقل و حرکت محدود کرنے کا طرز عمل** درج ذیل میں سے کوئی ایک ہے۔
 

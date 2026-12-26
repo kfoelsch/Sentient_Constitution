@@ -31,6 +31,6 @@
 
 *نمونه‌های کارشده (قاعده‌ای نمی‌افزایند):* [نمونه‌های کاربردی CJS-14.105](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §5 تجاوز از ظرفیت فرایند و مجامع تهی از چهارگانه](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums) و [CJS-14.105 §10 الگوهای ارجاع پرسش ۳](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 
-**Previous file:** [زیربخش 13-A — subcore_13.010_cross_adopter_checks_remedy_durability.md](subcore_13.010_cross_adopter_checks_remedy_durability.md)
+**پرونده پیشین:** [زیربخش 13-A — subcore_13.010_cross_adopter_checks_remedy_durability.md](subcore_13.010_cross_adopter_checks_remedy_durability.md)
 
-**Next file:** [زیربخش 14-A](subcore_14.010_misconduct_pattern_applications.md)
+**پرونده بعدی:** [زیربخش 14-A](subcore_14.010_misconduct_pattern_applications.md)

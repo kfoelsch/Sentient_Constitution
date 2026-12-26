@@ -18,7 +18,7 @@ Olguların gerçekten desteklediği tüm ölçütleri aynı **birleşik olay kay
   - 5. **Ayaklanma veya esaslı zorla yıkma:**
        - Bu Anayasanın işler anayasal yetkisini **devirmek**, **askıya almak** veya **değiştirmek** için **güç**, **zorlama** veya **yetki gaspı** kullanan örgütlü ya da esaslı **hukuka aykırı** eylem.
        - Bu, **İkinci Bölüm** ve **On Yedinci Bölüm §6** (*Acil Önlemler ve Sürdürme Yükü*) veya **Gereklilik** ile sınırlı eşdeğer acil durum yetkisi kapsamında gerekçelendirilen davranışı dışarıda bırakır.
-  - 6. **Operative nullification:**
+  - 6. **İşlevsel hükümsüzleştirme:**
        - Anayasal **süreci** veya **giderim yollarını** uygulamada kullanılamaz kılan davranış.
        - Bu, **İkinci Bölüm** ve **On Yedinci Bölüm §6** (*Acil Önlemler ve Sürdürme Yükü*) veya **Gereklilik** ile sınırlı eşdeğer acil durum yetkisi kapsamında gerekçelendirilen davranışı dışarıda bırakır.
 

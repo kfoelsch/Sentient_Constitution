@@ -26,11 +26,11 @@
 - **Định tuyến và đọc:**
   - Định tuyến theo chủ đề (bắt buộc đọc cùng):
     - [Chương Mười Hai §3.2](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (12.000 §3.2) (*Phòng ngừa — khóa địa vị chung*);
-    - [Chapter Twelve §4.4](core_12.000_violation_consequences.md#44-special-violation-rules) (12.000 §4.4) (*Quy tắc Vi phạm Đặc biệt*);
+    - [Chương Mười Hai §4.4](core_12.000_violation_consequences.md#44-special-violation-rules) (12.000 §4.4) (*Quy tắc Vi phạm Đặc biệt*);
     - [Chương Mười Hai §4.5](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Khóa đặc biệt — Địa vị Phục vụ Diễn đàn và Lòng tin Phản hiến pháp*).
-  - Đọc cùng: [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) về định nghĩa được nêu trong từng tiểu mục mô thức; [Subcore 10-F §1 Purpose, Role, and Scope](subcore_10.060_standing_integration.md#1-purpose-role-and-scope) (S10-F §1) (*liệt kê ví dụ đã giải của Câu hỏi 3, đối chiếu hai lớp cho tổn hại lộ trình có kiểm soát đã xác minh*).
+  - Đọc cùng: [Chương Ba](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) về định nghĩa được nêu trong từng tiểu mục mô thức; [Tiểu lõi 10-F §1 Mục đích, Vai trò và Phạm vi](subcore_10.060_standing_integration.md#1-purpose-role-and-scope) (S10-F §1) (*liệt kê ví dụ đã giải của Câu hỏi 3, đối chiếu hai lớp cho tổn hại lộ trình có kiểm soát đã xác minh*).
 - **Ví dụ đã giải:**
-  - Ví dụ đã giải (không thêm quy tắc): [CJS-14.105 Minh họa ứng dụng](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §6 Non-Compliant Deployment with a Credible Sentience Indicator (Tier A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-6-non-compliant-deployment-with-a-credible-sentience-indicator-tier-a) và [CJS-14.105 §10 Các mẫu định tuyến Câu hỏi 3](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
+  - Ví dụ đã giải (không thêm quy tắc): [CJS-14.105 Minh họa ứng dụng](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §6 Triển khai Không tuân thủ với Chỉ dấu Cảm nhận Đáng tin (Tầng A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-6-non-compliant-deployment-with-a-credible-sentience-indicator-tier-a) và [CJS-14.105 §10 Các mẫu định tuyến Câu hỏi 3](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 
 </details>
 
@@ -52,9 +52,9 @@ Mỗi mô thức trong các mục dưới đây định tuyến hành vi đượ
 Các mô thức được nhóm theo đối tượng hành vi tấn công:
 
 - **Phản đối và chủ thể có nghĩa vụ:**
-  - [§4 Blocking Contest, Review, and Verification](#4-blocking-contest-review-and-verification): hành vi ngăn các thực thể có cảm nhận sử dụng lộ trình phản đối, xem xét hoặc xác minh qua điều khoản hợp đồng, lượng hồ sơ hay lượng thông tin.
-  - [§5 Corrupting and Commanding Duty-Holders](#5-corrupting-and-commanding-duty-holders): thanh toán hoặc mệnh lệnh thúc đẩy chủ thể có nghĩa vụ bóp méo hay vi phạm nghĩa vụ.
+  - [§4 Chặn Phản đối, Xem xét và Xác minh](#4-blocking-contest-review-and-verification): hành vi ngăn các thực thể có cảm nhận sử dụng lộ trình phản đối, xem xét hoặc xác minh qua điều khoản hợp đồng, lượng hồ sơ hay lượng thông tin.
+  - [§5 Tha hóa và Ra lệnh cho Chủ thể có Nghĩa vụ](#5-corrupting-and-commanding-duty-holders): thanh toán hoặc mệnh lệnh thúc đẩy chủ thể có nghĩa vụ bóp méo hay vi phạm nghĩa vụ.
 - **Thực thi, kiểm soát và cản trở:**
-  - [§6 Shielding Misconduct and Failing to Enforce](#6-shielding-misconduct-and-failing-to-enforce): khen thưởng hay bảo vệ hành vi sai trái, từ chối thực thi chống lại nó hoặc ngồi trong hội đồng bị tổn hại quá mức để xét xử công bằng.
-  - [§7 Structural Control: Concentration and Dependency](#7-structural-control-concentration-and-dependency): kiểm soát của cải, quyền lực, hạ tầng và sự phụ thuộc khiến quy trình hiến định không dùng được.
-  - [§8 Obstruction of Accountability: Criteria Interaction](#8-obstruction-of-accountability-criteria-interaction): mô thức bao quát nêu một số mô thức trên là các cách cản trở.
+  - [§6 Che chắn Hành vi Sai trái và Không Thực thi](#6-shielding-misconduct-and-failing-to-enforce): khen thưởng hay bảo vệ hành vi sai trái, từ chối thực thi chống lại nó hoặc ngồi trong hội đồng bị tổn hại quá mức để xét xử công bằng.
+  - [§7 Kiểm soát Cấu trúc: Tập trung và Phụ thuộc](#7-structural-control-concentration-and-dependency): kiểm soát của cải, quyền lực, hạ tầng và sự phụ thuộc khiến quy trình hiến định không dùng được.
+  - [§8 Cản trở Trách nhiệm Giải trình: Tương tác Tiêu chí](#8-obstruction-of-accountability-criteria-interaction): mô thức bao quát nêu một số mô thức trên là các cách cản trở.

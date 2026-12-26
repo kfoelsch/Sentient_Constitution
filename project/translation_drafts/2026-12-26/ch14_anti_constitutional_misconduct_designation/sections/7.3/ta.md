@@ -31,6 +31,6 @@
 
 *செயல்படுத்திய எடுத்துக்காட்டுகள் (விதி எதையும் சேர்க்கவில்லை):* [CJS-14.105 பயன்பாட்டு எடுத்துக்காட்டுகள்](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §5 செயல்முறை மிகை மற்றும் நான்குறுப்பு வெற்று மன்றங்கள்](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums) மற்றும் [CJS-14.105 §10 கேள்வி 3 வழிச்செலுத்தல் முறைகள்](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 
-**Previous file:** [துணைமையம் 13-A — subcore_13.010_cross_adopter_checks_remedy_durability.md](subcore_13.010_cross_adopter_checks_remedy_durability.md)
+**முந்தைய கோப்பு:** [துணைமையம் 13-A — subcore_13.010_cross_adopter_checks_remedy_durability.md](subcore_13.010_cross_adopter_checks_remedy_durability.md)
 
-**Next file:** [துணைமையம் 14-A](subcore_14.010_misconduct_pattern_applications.md)
+**அடுத்த கோப்பு:** [துணைமையம் 14-A](subcore_14.010_misconduct_pattern_applications.md)

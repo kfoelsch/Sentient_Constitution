@@ -26,11 +26,11 @@
 - **Направление и чтение:**
   - Тематическое направление (обязательное совместное чтение):
     - [Глава Двенадцать §3.2](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (12.000 §3.2) (*Предотвращение — общие блокировки статуса*);
-    - [Chapter Twelve §4.4](core_12.000_violation_consequences.md#44-special-violation-rules) (12.000 §4.4) (*Особые правила нарушений*);
+    - [Глава двенадцатая §4.4](core_12.000_violation_consequences.md#44-special-violation-rules) (12.000 §4.4) (*Особые правила нарушений*);
     - [Глава Двенадцать §4.5](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Особые блокировки — статуса для службы на форуме и антиконституционного доверия*).
-  - Читайте с [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) для определений, названных в каждом подразделе схем; [Subcore 10-F §1 Purpose, Role, and Scope](subcore_10.060_standing_integration.md#1-purpose-role-and-scope) (S10-F §1) (*перечисляет примеры решения Вопроса 3, двухслойное отражение подтвержденного вреда контролируемым путям*).
+  - Читайте с [Глава третья](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) для определений, названных в каждом подразделе схем; [Подраздел 10-F §1 Цель, роль и область](subcore_10.060_standing_integration.md#1-purpose-role-and-scope) (S10-F §1) (*перечисляет примеры решения Вопроса 3, двухслойное отражение подтвержденного вреда контролируемым путям*).
 - **Примеры решений:**
-  - Примеры решений (не добавляют правил): [CJS-14.105 Примеры применения](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §6 Non-Compliant Deployment with a Credible Sentience Indicator (Tier A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-6-non-compliant-deployment-with-a-credible-sentience-indicator-tier-a) и [CJS-14.105 §10 Модели направления Вопроса 3](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
+  - Примеры решений (не добавляют правил): [CJS-14.105 Примеры применения](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §6 Несоответствующее развертывание с достоверным признаком чувствительности (уровень A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-6-non-compliant-deployment-with-a-credible-sentience-indicator-tier-a) и [CJS-14.105 §10 Модели направления Вопроса 3](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 
 </details>
 
@@ -52,9 +52,9 @@
 Схемы сгруппированы по объекту посягательства:
 
 - **Оспаривание и носители обязанностей:**
-  - [§4 Blocking Contest, Review, and Verification](#4-blocking-contest-review-and-verification): поведение, мешающее чувствующим существам пользоваться путями оспаривания, проверки или удостоверения посредством договорных условий, объема подач или информации.
-  - [§5 Corrupting and Commanding Duty-Holders](#5-corrupting-and-commanding-duty-holders): платежи или приказы, побуждающие носителя обязанности исказить или нарушить ее.
+  - [§4 Блокирование оспаривания, проверки и удостоверения](#4-blocking-contest-review-and-verification): поведение, мешающее чувствующим существам пользоваться путями оспаривания, проверки или удостоверения посредством договорных условий, объема подач или информации.
+  - [§5 Коррумпирование носителей обязанностей и распоряжения им](#5-corrupting-and-commanding-duty-holders): платежи или приказы, побуждающие носителя обязанности исказить или нарушить ее.
 - **Исполнение, контроль и воспрепятствование:**
-  - [§6 Shielding Misconduct and Failing to Enforce](#6-shielding-misconduct-and-failing-to-enforce): поощрение или защита проступка, отказ применять меры против него либо участие в коллегии, слишком скомпрометированной для справедливой оценки.
-  - [§7 Structural Control: Concentration and Dependency](#7-structural-control-concentration-and-dependency): контроль над богатством, властью, инфраструктурой и зависимостями, делающий конституционный процесс непригодным.
-  - [§8 Obstruction of Accountability: Criteria Interaction](#8-obstruction-of-accountability-criteria-interaction): общий тип, называющий несколько перечисленных схем способами воспрепятствования.
+  - [§6 Защита проступков и неисполнение требований](#6-shielding-misconduct-and-failing-to-enforce): поощрение или защита проступка, отказ применять меры против него либо участие в коллегии, слишком скомпрометированной для справедливой оценки.
+  - [§7 Структурный контроль: концентрация и зависимость](#7-structural-control-concentration-and-dependency): контроль над богатством, властью, инфраструктурой и зависимостями, делающий конституционный процесс непригодным.
+  - [§8 Воспрепятствование подотчетности: взаимодействие критериев](#8-obstruction-of-accountability-criteria-interaction): общий тип, называющий несколько перечисленных схем способами воспрепятствования.

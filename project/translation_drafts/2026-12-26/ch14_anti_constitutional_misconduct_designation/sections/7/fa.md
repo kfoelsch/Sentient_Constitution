@@ -13,17 +13,17 @@
 
 - متن بالادست: [§6](#6-violation-axis-slot-79-anti-constitutional-designation) (*تعیین جایگاه ۷–۹ محور نقض*); [§5](#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*مجموعه معیارها*), از جمله the **استثنای نگارش با حسن نیت**.
 - کاربرد الگوها:
-  - [زیربخش 14-A — §4.2](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial) (*Flooding the zone*);
-  - [زیربخش 14-A — §4.3](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding) (*Info-Sphere Zone Flooding*);
-  - [زیربخش 14-A — §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (*Bribery و Improper Benefit Exchange*);
-  - [زیربخش 14-A — §5.2](subcore_14.010_misconduct_pattern_applications.md#52-unlawful-or-unconstitutional-command-conduct) (*Unlawful یا Unconstitutional Command Conduct*);
-  - [زیربخش 14-A — §6.1](subcore_14.010_misconduct_pattern_applications.md#61-reward-protection-or-normalization-of-anti-constitutional-conduct) (*Reward, Protection, یا Normalization of Anti-Constitutional Conduct*);
-  - [زیربخش 14-A — §6.2](subcore_14.010_misconduct_pattern_applications.md#62-enforcement-refusal-suppression-or-non-prosecution-conduct) (*Enforcement Refusal, Suppression, یا Non-Prosecution Conduct*);
-  - [زیربخش 14-A — §6.3](subcore_14.010_misconduct_pattern_applications.md#63-forum-recusal-failure-and-biased-panel-participation) (*Forum Recusal Failure و Biased Panel مشارکت*);
-  - [زیربخش 14-A — §7.2](subcore_14.010_misconduct_pattern_applications.md#72-infrastructure-denial-destruction-or-dependency-cutoff-conduct) (*Infrastructure Denial, Destruction, یا Dependency Cutoff Conduct*);
-  - [زیربخش 14-A — §8](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction) (*Obstruction of پاسخ‌گویی*).
+  - [زیربخش 14-A — §4.2](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial) (*اشباع فضا*);
+  - [زیربخش 14-A — §4.3](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding) (*اشباع فضای اطلاعاتی*);
+  - [زیربخش 14-A — §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (*رشوه و مبادله منفعت نامشروع*);
+  - [زیربخش 14-A — §5.2](subcore_14.010_misconduct_pattern_applications.md#52-unlawful-or-unconstitutional-command-conduct) (*رفتار فرمان غیرقانونی یا ضد قانون اساسی*);
+  - [زیربخش 14-A — §6.1](subcore_14.010_misconduct_pattern_applications.md#61-reward-protection-or-normalization-of-anti-constitutional-conduct) (*پاداش، حفاظت یا عادی‌سازی رفتار ضد قانون اساسی*);
+  - [زیربخش 14-A — §6.2](subcore_14.010_misconduct_pattern_applications.md#62-enforcement-refusal-suppression-or-non-prosecution-conduct) (*خودداری از اجرا، سرکوب یا عدم پیگرد*);
+  - [زیربخش 14-A — §6.3](subcore_14.010_misconduct_pattern_applications.md#63-forum-recusal-failure-and-biased-panel-participation) (*عدم کناره‌گیری در مجمع و مشارکت هیئت جانبدار*);
+  - [زیربخش 14-A — §7.2](subcore_14.010_misconduct_pattern_applications.md#72-infrastructure-denial-destruction-or-dependency-cutoff-conduct) (*انکار، تخریب زیرساخت یا قطع وابستگی*);
+  - [زیربخش 14-A — §8](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction) (*مانع‌تراشی در پاسخ‌گویی*).
 - پایین‌دست: [§7.1](#71-remedy-and-correction-anti-constitutional) (*جبران و اصلاح (ضد قانون اساسی)*); [§7.2](#72-prevention--anti-constitutional-locks) (*پیشگیری — قفل‌های ضد قانون اساسی*); [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*بیان داوطلبانه پاسخ‌گویی عمومی (ضد قانون اساسی)*).
-- انضباط مجمع: [فصل شانزدهم §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4)و [فصل هفدهم §۴ ارجاع بالاتر و پرسش‌های رأی](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) cover default Integrity lead, forum-family application of due process, transfer, و certification. Read **section 7** with **Article XXIX** (*Justice After Verified Violation*) in **Chapter Four**.
+- انضباط مجمع: [فصل شانزدهم §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) و [فصل هفدهم §۴ ارجاع بالاتر و پرسش‌های رأی](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) رهبری پیش‌فرض یکپارچگی، اعمال دادرسی منصفانه در خانواده مجمع، انتقال و گواهی را پوشش می‌دهند. **بخش ۷** را با **ماده XXIX** (*عدالت پس از نقض تأییدشده*) در **فصل چهارم** بخوانید.
 - همراه بخوانید: [ماده XXIX-A: هدف و دامنه عدالت](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) برای تضمین‌های بازبینی و انتشار; [زیربخش 3-A to 3-C](subcore_03.010_definition_structure.md) ردیابی معیارهای انتشار; [فصل دوازدهم §3](core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (12.000 §3)(*Violation, Correction, و Prevention*) برای قواعد عمومی جبران، سپس قفل‌ها و بیان که این بخش تخصصی می‌کند.
 </details>
 
@@ -37,7 +37,7 @@
 
 - [§7.1 جبران و اصلاح (ضد قانون اساسی)](#71-remedy-and-correction-anti-constitutional);
 - [§7.2 پیشگیری — قفل‌های ضد قانون اساسی](#72-prevention--anti-constitutional-locks); و
-- [§7.3 بیان داوطلبانه پاسخ‌گویی عمومی (ضد قانون اساسی)](#73-voluntary-public-accountability-expression-anti-constitutional) جایی که restorative pathways use public acknowledgment یا apology.
+- [§7.3 بیان داوطلبانه پاسخ‌گویی عمومی (ضد قانون اساسی)](#73-voluntary-public-accountability-expression-anti-constitutional) جایی که مسیرهای ترمیمی از اذعان یا عذرخواهی عمومی استفاده می‌کنند.
 
 هر مسیر با نهایی شدن ACMD آغاز می‌شود و از همان سابقه تأییدشده جایگاه استفاده می‌کند. هیچ مسیری جای دیگری را نمی‌گیرد. ترمیم قفل را لغو نمی‌کند، قفل ترمیم را لغو نمی‌کند و بیان داوطلبانه جای هیچ‌یک را نمی‌گیرد ([فصل دوازدهم §3.1.4 جبران و اصلاح با هم](core_12.000_violation_consequences.md#314-remedy-and-correction-together) و [فصل دوازدهم §3.3 بیان داوطلبانه پاسخ‌گویی عمومی](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression)). این فصل هیچ قاعده ترتیبی فصل دوازدهم، از جمله پیش‌شرط گشایش جبران برای قفل‌های عمومی جایگاه ([فصل دوازدهم §3.4.1 پیش‌شرط گشایش جبران](core_12.000_violation_consequences.md#341-opened-remedy-precondition))، را تغییر نمی‌دهد.
 

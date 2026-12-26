@@ -13,7 +13,7 @@
 
 - पूर्वसंदर्भ:
   - [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*निकषसंच*);
-  - [प्रकरण चार](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Rights Floor;
+  - [प्रकरण चार](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) अधिकार किमान पातळी;
   - [बारावे प्रकरण §4.4.3](core_12.000_violation_consequences.md#443-duty-to-resist) (12.000 §4.4.3) (*बेकायदा किंवा संविधानविरोधी निर्देशांना विरोध करण्याचे कर्तव्य*) यात नमूद संविधानविरोधी निर्देश मार्गीकरणासाठी [§4.1.2](#412-unconstitutional-contract-term-conduct).
 - उत्तरवर्ती: [§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd) (*अंतिम ACMD जारी करण्याचा एकमेव अधिकार*); [अनुच्छेद XXIX-A: न्यायाचे उद्दिष्ट व व्याप्ती](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) त्याग साधनांनी निष्फळ न करावयाच्या समीक्षा मार्गांसाठी.
 - विषय मार्गीकरण (सोबत वाचन अनिवार्य): [प्रकरण बारा §4.5 विशेष कुलपे](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*त्याच तथ्यसमूहासाठी प्रश्न ३ प्रवेशमार्ग कुलूप मार्गीकरण, फक्त सर्वसाधारण कुलपे*).

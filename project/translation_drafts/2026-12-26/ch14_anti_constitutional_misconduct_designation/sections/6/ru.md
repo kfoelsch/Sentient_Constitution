@@ -26,7 +26,7 @@
 - Последующие источники:
   - [§7](#7-due-process-safeguards-remedy-and-prevention) (*Процессуальные гарантии, возмещение и предотвращение*),
   - [§7.1](#71-remedy-and-correction-anti-constitutional) (*Возмещение и исправление (антиконституционные)*),
-  - [§7.2](#72-prevention--anti-constitutional-locks) (*Предотвращение — антиконституционные блокировки*), and
+  - [§7.2](#72-prevention--anti-constitutional-locks) (*Предотвращение — антиконституционные блокировки*), и
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*Добровольное публичное выражение подотчетности (антиконституционное)*).
 - Последующие форумы: [Глава Шестнадцатая](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) [§4](core_16.000_forum.md#4-default-venue-and-primary-stakes) назначает форум целостности ведущим по умолчанию, когда окончательная квалификация по Глава Четырнадцать является главным предметом. [Глава Семнадцать §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) охватывает сертификацию форума и независимую проверку окончательной ACMD.
 - Читать вместе с: [Подъядерный раздел 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) — ее единая пропорциональная шкала LEQU задает фиксированную позицию воздействия, а раздел дает лишь квалификацию; [§3.2](#32-exclusive-authority-to-issue-a-final-acmd) (*Исключительное полномочие выносить окончательную ACMD*).

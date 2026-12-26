@@ -10,27 +10,27 @@
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
 - Di tingkat atas: [§3](#3-how-designation-decisions-work--continuity-and-tetrad-capture-frame) (*Bagaimana cara kerja keputusan penunjukan*).
-- Otoritas darurat: [Bab Dua](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) disiplin darurat dan kebutuhan; [Bab Tujuh Belas §6: Langkah Darurat dan Beban Kelanjutan](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6)di mana **kriteria 5** dan **6** (*Insurksi atau subversi paksa material* dan *Nullifikasi Operatif*) dibaca melawan otoritas darurat yang terbatas.
+- Wewenang darurat: [Bab Dua](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) disiplin kedaruratan dan kebutuhan; [Bab Tujuh Belas §6: Langkah Darurat dan Beban Kelanjutan](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6) di mana **kriteria 5** dan **6** (*Insurjensi atau subversi paksa material* dan *Peniadaan operatif*) dibaca terhadap wewenang darurat yang terbatas.
 - Keputusan penunjukan aliran bawah: [§6](#6-violation-axis-slot-79-anti-constitutional-designation).
 - Langkah-langkah perlindungan dan disiplin di hilir: [§7](#7-due-process-safeguards-remedy-and-prevention).
 - Bagian ini: penetapan kriteria ACMD; aturan insiden terpadu; **penyesuaian dalam penulisan dengan niat baik** untuk perubahan kriteria yang telah diperbaiki 1–4 (*Niat menipu dengan sengaja*; *Pemalsuan atau penutupan yang disadari*; *Efek rollback material*; dan *Perilaku yang signifikan secara kausal*).
 - Aplikasi pola aliran bawah dan routing kriteria:
-  - [Subcore 14-A — §3](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity), termasuk
-  - [Subcore 14-A — §4](subcore_14.010_misconduct_pattern_applications.md#4-blocking-contest-review-and-verification), termasuk
-  - [Subcore 14-A — §4.1](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms);
-  - [Subcore 14-A — §4.2](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial);
-  - [Subcore 14-A — §4.3](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding);
-  - [Subcore 14-A — §5](subcore_14.010_misconduct_pattern_applications.md#5-corrupting-and-commanding-duty-holders), termasuk
-  - [Subcore 14-A — §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange);
-  - [Subcore 14-A — §5.2](subcore_14.010_misconduct_pattern_applications.md#52-unlawful-or-unconstitutional-command-conduct);
-  - [Subcore 14-A — §6](subcore_14.010_misconduct_pattern_applications.md#6-shielding-misconduct-and-failing-to-enforce), termasuk
-  - [Subcore 14-A — §6.1](subcore_14.010_misconduct_pattern_applications.md#61-reward-protection-or-normalization-of-anti-constitutional-conduct);
-  - [Subcore 14-A — §6.2](subcore_14.010_misconduct_pattern_applications.md#62-enforcement-refusal-suppression-or-non-prosecution-conduct);
-  - [Subcore 14-A — §6.3](subcore_14.010_misconduct_pattern_applications.md#63-forum-recusal-failure-and-biased-panel-participation);
-  - [Subcore 14-A — §7](subcore_14.010_misconduct_pattern_applications.md#7-structural-control-concentration-and-dependency), termasuk
-  - [Subcore 14-A — §7.1](subcore_14.010_misconduct_pattern_applications.md#71-concentration-based-subversion-criteria-interaction);
-  - [Subcore 14-A — §7.2](subcore_14.010_misconduct_pattern_applications.md#72-infrastructure-denial-destruction-or-dependency-cutoff-conduct);
-  - [Subcore 14-A — §8](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction).
+  - [Subinti 14-A — §3](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity), termasuk
+  - [Subinti 14-A — §4](subcore_14.010_misconduct_pattern_applications.md#4-blocking-contest-review-and-verification), termasuk
+  - [Subinti 14-A — §4.1](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms);
+  - [Subinti 14-A — §4.2](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial);
+  - [Subinti 14-A — §4.3](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding);
+  - [Subinti 14-A — §5](subcore_14.010_misconduct_pattern_applications.md#5-corrupting-and-commanding-duty-holders), termasuk
+  - [Subinti 14-A — §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange);
+  - [Subinti 14-A — §5.2](subcore_14.010_misconduct_pattern_applications.md#52-unlawful-or-unconstitutional-command-conduct);
+  - [Subinti 14-A — §6](subcore_14.010_misconduct_pattern_applications.md#6-shielding-misconduct-and-failing-to-enforce), termasuk
+  - [Subinti 14-A — §6.1](subcore_14.010_misconduct_pattern_applications.md#61-reward-protection-or-normalization-of-anti-constitutional-conduct);
+  - [Subinti 14-A — §6.2](subcore_14.010_misconduct_pattern_applications.md#62-enforcement-refusal-suppression-or-non-prosecution-conduct);
+  - [Subinti 14-A — §6.3](subcore_14.010_misconduct_pattern_applications.md#63-forum-recusal-failure-and-biased-panel-participation);
+  - [Subinti 14-A — §7](subcore_14.010_misconduct_pattern_applications.md#7-structural-control-concentration-and-dependency), termasuk
+  - [Subinti 14-A — §7.1](subcore_14.010_misconduct_pattern_applications.md#71-concentration-based-subversion-criteria-interaction);
+  - [Subinti 14-A — §7.2](subcore_14.010_misconduct_pattern_applications.md#72-infrastructure-denial-destruction-or-dependency-cutoff-conduct);
+  - [Subinti 14-A — §8](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction).
 - Baca dengan: [Subcore 3-A hingga 3-C](subcore_03.010_definition_structure.md) untuk harapan pencatatan, kepemilikan, dan verifikasi yang terkait dengan **kriteria 1–4** (*Tujuan menipu dengan sengaja*; *Pemalsuan atau penutupan yang disadari*; *Efek pembatalan material*; dan *Perilaku yang signifikan secara kausal*); [§3.2](#32-exclusive-authority-to-issue-a-final-acmd) (*Otoritas Eksklusif untuk Mengeluarkan ACMD Akhir*).
 </details>
 

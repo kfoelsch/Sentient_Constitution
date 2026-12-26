@@ -26,11 +26,11 @@
 - **Orientation et lecture :**
   - Orientation thématique (lecture conjointe obligatoire) :
     - [Chapitre Douze §3.2](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (12.000 §3.2) (*Prévention — verrouillages généraux de situation*) ;
-    - [Chapter Twelve §4.4](core_12.000_violation_consequences.md#44-special-violation-rules) (12.000 §4.4) (*Règles spéciales de violation*) ;
+    - [Chapitre douze §4.4](core_12.000_violation_consequences.md#44-special-violation-rules) (12.000 §4.4) (*Règles spéciales de violation*) ;
     - [Chapitre Douze §4.5](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Verrouillages spéciaux — situation pour le service en forum et confiance anticonstitutionnelle*).
-  - Lire avec : [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) pour les définitions nommées dans chaque sous-section ; [Subcore 10-F §1 Purpose, Role, and Scope](subcore_10.060_standing_integration.md#1-purpose-role-and-scope) (S10-F §1) (*énumère les exemples résolus de la Question 3, miroir à double couche des atteintes vérifiées aux voies contrôlées*).
+  - Lire avec : [Chapitre trois](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) pour les définitions nommées dans chaque sous-section ; [Sous-noyau 10-F §1 But, rôle et portée](subcore_10.060_standing_integration.md#1-purpose-role-and-scope) (S10-F §1) (*énumère les exemples résolus de la Question 3, miroir à double couche des atteintes vérifiées aux voies contrôlées*).
 - **Exemples résolus :**
-  - Exemples résolus (sans règle nouvelle) : [CJS-14.105 Vignettes d’application](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) : [CJS-14.105 §6 Non-Compliant Deployment with a Credible Sentience Indicator (Tier A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-6-non-compliant-deployment-with-a-credible-sentience-indicator-tier-a) et [CJS-14.105 §10 Schémas d’orientation de la Question 3](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
+  - Exemples résolus (sans règle nouvelle) : [CJS-14.105 Vignettes d’application](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) : [CJS-14.105 §6 Déploiement non conforme avec indicateur crédible de sentience (niveau A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-6-non-compliant-deployment-with-a-credible-sentience-indicator-tier-a) et [CJS-14.105 §10 Schémas d’orientation de la Question 3](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 
 </details>
 
@@ -52,9 +52,9 @@ Chaque schéma des sections suivantes oriente la conduite nommée vers la séque
 Les schémas sont regroupés selon ce que la conduite attaque :
 
 - **Contestation et titulaires de devoirs :**
-  - [§4 Blocking Contest, Review, and Verification](#4-blocking-contest-review-and-verification) : conduite empêchant les sentients d’utiliser les voies de contestation, d’examen ou de vérification, par des clauses contractuelles, le volume des dépôts ou celui de l’information.
-  - [§5 Corrupting and Commanding Duty-Holders](#5-corrupting-and-commanding-duty-holders) : paiements ou ordres poussant un titulaire de devoirs à déformer ou enfreindre un devoir.
+  - [§4 Blocage de la contestation, de l’examen et de la vérification](#4-blocking-contest-review-and-verification) : conduite empêchant les sentients d’utiliser les voies de contestation, d’examen ou de vérification, par des clauses contractuelles, le volume des dépôts ou celui de l’information.
+  - [§5 Corruption et commandement des titulaires de devoirs](#5-corrupting-and-commanding-duty-holders) : paiements ou ordres poussant un titulaire de devoirs à déformer ou enfreindre un devoir.
 - **Exécution, contrôle et entrave :**
-  - [§6 Shielding Misconduct and Failing to Enforce](#6-shielding-misconduct-and-failing-to-enforce) : récompenser ou protéger le manquement, refuser d’agir contre lui ou siéger dans un panel trop compromis pour le juger équitablement.
-  - [§7 Structural Control: Concentration and Dependency](#7-structural-control-concentration-and-dependency) : contrôle de la richesse, du pouvoir, des infrastructures et des dépendances rendant le processus constitutionnel inutilisable.
-  - [§8 Obstruction of Accountability: Criteria Interaction](#8-obstruction-of-accountability-criteria-interaction) : schéma général nommant plusieurs des précédents comme modes d’entrave.
+  - [§6 Protection des manquements et défaut d’exécution](#6-shielding-misconduct-and-failing-to-enforce) : récompenser ou protéger le manquement, refuser d’agir contre lui ou siéger dans un panel trop compromis pour le juger équitablement.
+  - [§7 Contrôle structurel : concentration et dépendance](#7-structural-control-concentration-and-dependency) : contrôle de la richesse, du pouvoir, des infrastructures et des dépendances rendant le processus constitutionnel inutilisable.
+  - [§8 Entrave à la responsabilité : interaction des critères](#8-obstruction-of-accountability-criteria-interaction) : schéma général nommant plusieurs des précédents comme modes d’entrave.

@@ -26,11 +26,11 @@
 - **Remisión y lectura:**
   - Remisión temática (lectura conjunta obligatoria):
     - [Capítulo Doce §3.2](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (12.000 §3.2) (*Prevención — bloqueos generales de situación*);
-    - [Chapter Twelve §4.4](core_12.000_violation_consequences.md#44-special-violation-rules) (12.000 §4.4) (*Reglas especiales de infracción*);
+    - [Capítulo Doce §4.4](core_12.000_violation_consequences.md#44-special-violation-rules) (12.000 §4.4) (*Reglas especiales de infracción*);
     - [Capítulo Doce §4.5](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Bloqueos especiales — Bloqueo de Situación para el Servicio en Foros y Bloqueo de Confianza Anticonstitucional*).
-  - Leer con: [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) para las definiciones nombradas en cada subsección de patrones; [Subcore 10-F §1 Purpose, Role, and Scope](subcore_10.060_standing_integration.md#1-purpose-role-and-scope) (S10-F §1) (*enumera los ejemplos resueltos de la Pregunta 3, el reflejo de doble capa para el daño verificado a vías restringidas*).
+  - Leer con: [Capítulo Tres](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) para las definiciones nombradas en cada subsección de patrones; [Subnúcleo 10-F §1 Propósito, función y alcance](subcore_10.060_standing_integration.md#1-purpose-role-and-scope) (S10-F §1) (*enumera los ejemplos resueltos de la Pregunta 3, el reflejo de doble capa para el daño verificado a vías restringidas*).
 - **Ejemplos resueltos:**
-  - Ejemplos resueltos (no añaden reglas): [CJS-14.105 Viñetas de aplicación](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §6 Non-Compliant Deployment with a Credible Sentience Indicator (Tier A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-6-non-compliant-deployment-with-a-credible-sentience-indicator-tier-a) y [CJS-14.105 §10 Patrones de remisión de la Pregunta 3](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
+  - Ejemplos resueltos (no añaden reglas): [CJS-14.105 Viñetas de aplicación](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §6 Despliegue no conforme con indicador creíble de sensibilidad (Nivel A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-6-non-compliant-deployment-with-a-credible-sentience-indicator-tier-a) y [CJS-14.105 §10 Patrones de remisión de la Pregunta 3](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 
 </details>
 
@@ -52,9 +52,9 @@ Cada patrón de las secciones siguientes remite la conducta identificada a la se
 Los patrones se agrupan según aquello que ataca la conducta:
 
 - **Impugnación y titulares de deberes:**
-  - [§4 Blocking Contest, Review, and Verification](#4-blocking-contest-review-and-verification): conducta que impide a los sintientes usar vías de impugnación, revisión o verificación, mediante términos contractuales, volumen de escritos o volumen de información.
-  - [§5 Corrupting and Commanding Duty-Holders](#5-corrupting-and-commanding-duty-holders): pagos u órdenes que empujan a un titular de deberes a distorsionar o quebrantar un deber.
+  - [§4 Bloqueo de la impugnación, revisión y verificación](#4-blocking-contest-review-and-verification): conducta que impide a los sintientes usar vías de impugnación, revisión o verificación, mediante términos contractuales, volumen de escritos o volumen de información.
+  - [§5 Corrupción y dirección de titulares de deberes](#5-corrupting-and-commanding-duty-holders): pagos u órdenes que empujan a un titular de deberes a distorsionar o quebrantar un deber.
 - **Ejecución, control y obstrucción:**
-  - [§6 Shielding Misconduct and Failing to Enforce](#6-shielding-misconduct-and-failing-to-enforce): recompensar o proteger la conducta indebida, negarse a actuar contra ella o integrar un panel demasiado comprometido para juzgarla con justicia.
-  - [§7 Structural Control: Concentration and Dependency](#7-structural-control-concentration-and-dependency): control sobre riqueza, poder, infraestructura y dependencias que vuelve inutilizable el proceso constitucional.
-  - [§8 Obstruction of Accountability: Criteria Interaction](#8-obstruction-of-accountability-criteria-interaction): el patrón general que identifica varios de los anteriores como formas de obstrucción.
+  - [§6 Protección de la conducta indebida y falta de ejecución](#6-shielding-misconduct-and-failing-to-enforce): recompensar o proteger la conducta indebida, negarse a actuar contra ella o integrar un panel demasiado comprometido para juzgarla con justicia.
+  - [§7 Control estructural: concentración y dependencia](#7-structural-control-concentration-and-dependency): control sobre riqueza, poder, infraestructura y dependencias que vuelve inutilizable el proceso constitucional.
+  - [§8 Obstrucción de la rendición de cuentas: interacción de criterios](#8-obstruction-of-accountability-criteria-interaction): el patrón general que identifica varios de los anteriores como formas de obstrucción.

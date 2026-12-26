@@ -18,7 +18,7 @@
   - 5. **Insurrection ou subversion forcée substantielle :**
        - Action organisée ou substantielle **illicite** utilisant la **force**, la **coercition** ou l’**usurpation** pour **renverser**, **suspendre** ou **remplacer** l’autorité constitutionnelle effective de cette Constitution.
        - Cela exclut les conduites justifiées au titre du **chapitre deux** et du **chapitre dix-sept §6** (*Mesures d’urgence et charge de continuation*) ou d’une autorité d’urgence équivalente limitée par la **Nécessité**.
-  - 6. **Operative nullification:**
+  - 6. **Annulation opérationnelle:**
        - Conduite qui rend le **processus** constitutionnel ou les **recours** inutilisables en pratique.
        - Cela exclut les conduites justifiées au titre du **chapitre deux** et du **chapitre dix-sept §6** (*Mesures d’urgence et charge de continuation*) ou d’une autorité d’urgence équivalente limitée par la **Nécessité**.
 

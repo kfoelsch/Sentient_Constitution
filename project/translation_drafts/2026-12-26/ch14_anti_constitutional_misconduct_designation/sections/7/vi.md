@@ -36,7 +36,7 @@ Không được ban hành **xác định cuối cùng về hành vi sai trái ph
 Sau xác định cuối cùng theo **mục 6** khi các bảo đảm này được đáp ứng, áp dụng ba phần theo các hướng song song. Thứ tự chỉ là thứ tự trình bày. Không hướng nào phải hoàn thành trước khi hướng khác bắt đầu.
 
 - [§7.1 Khắc phục và sửa chữa (phản hiến pháp)](#71-remedy-and-correction-anti-constitutional);
-- [§7.2 Phòng ngừa — khóa phản hiến pháp](#72-prevention--anti-constitutional-locks); and
+- [§7.2 Phòng ngừa — khóa phản hiến pháp](#72-prevention--anti-constitutional-locks); và
 - [§7.3 Biểu đạt trách nhiệm giải trình công khai tự nguyện (phản hiến pháp)](#73-voluntary-public-accountability-expression-anti-constitutional) khi các hướng phục hồi sử dụng thừa nhận công khai hoặc lời xin lỗi.
 
 Mỗi hướng bắt đầu khi ACMD là cuối cùng và dựa trên cùng Hồ sơ Địa vị đã xác minh. Không hướng nào thay thế hướng khác: khắc phục không hủy khóa, khóa không hủy khắc phục, và biểu đạt tự nguyện không thay thế cả hai ([Chương Mười Hai §3.1.4 Khắc phục và sửa chữa cùng nhau](core_12.000_violation_consequences.md#314-remedy-and-correction-together) và [Chương Mười Hai §3.3 Biểu đạt trách nhiệm giải trình công khai tự nguyện](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression)). Chương này không thay đổi quy tắc thứ tự nào của Chương Mười Hai, kể cả Điều kiện Tiên quyết về Biện pháp Khắc phục đã Mở đối với các khóa địa vị chung ([Chương Mười Hai §3.4.1 Điều kiện tiên quyết về khắc phục đã mở](core_12.000_violation_consequences.md#341-opened-remedy-precondition)).

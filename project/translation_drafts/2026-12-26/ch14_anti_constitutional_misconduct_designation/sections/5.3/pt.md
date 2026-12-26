@@ -18,7 +18,7 @@ Avalie juntos todos os critérios que os fatos realmente sustentam no mesmo **re
   - 5. **Insurreição ou subversão forçada material:**
        - Ação organizada ou material **ilícita** que emprega **força**, **coerção** ou **usurpação** para **derrubar**, **suspender** ou **substituir** a autoridade constitucional operante desta Constituição.
        - Isso exclui conduta justificada sob o **Capítulo Dois** e o **Capítulo Dezessete §6** (*Medidas de emergência e ônus de continuação*) ou autoridade emergencial equivalente limitada pela **Necessidade**.
-  - 6. **Operative nullification:**
+  - 6. **Anulação operante:**
        - Conduta que torna o **processo** constitucional ou os **recursos** inutilizáveis na prática.
        - Isso exclui conduta justificada sob o **Capítulo Dois** e o **Capítulo Dezessete §6** (*Medidas de emergência e ônus de continuação*) ou autoridade emergencial equivalente limitada pela **Necessidade**.
 

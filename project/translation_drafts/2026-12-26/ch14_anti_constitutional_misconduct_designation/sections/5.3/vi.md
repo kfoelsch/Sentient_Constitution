@@ -18,7 +18,7 @@
   - 5. **Nổi loạn hoặc phá hoại bằng vũ lực ở mức trọng yếu:**
        - Hành động **trái luật** có tổ chức hoặc trọng yếu, sử dụng **vũ lực**, **cưỡng ép** hoặc **chiếm quyền** để **lật đổ**, **đình chỉ** hoặc **thay thế** thẩm quyền hiến định đang có hiệu lực của Hiến pháp này.
        - Điều này loại trừ hành vi được biện minh theo **Chương Hai** và **Chương Mười Bảy §6** (*Biện pháp Khẩn cấp và Gánh nặng Tiếp tục*) hoặc thẩm quyền khẩn cấp tương đương bị giới hạn bởi **Sự cần thiết**.
-  - 6. **Operative nullification:**
+  - 6. **Vô hiệu hóa trong thực tế:**
        - Hành vi khiến **quy trình** hiến định hoặc **biện pháp khắc phục** không thể sử dụng trên thực tế.
        - Điều này loại trừ hành vi được biện minh theo **Chương Hai** và **Chương Mười Bảy §6** (*Biện pháp Khẩn cấp và Gánh nặng Tiếp tục*) hoặc thẩm quyền khẩn cấp tương đương bị giới hạn bởi **Sự cần thiết**.
 

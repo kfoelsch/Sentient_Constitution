@@ -26,7 +26,7 @@
 - Sonraki kaynaklar:
   - [§7](#7-due-process-safeguards-remedy-and-prevention) (*Usul Güvenceleri, Giderim ve Önleme*),
   - [§7.1](#71-remedy-and-correction-anti-constitutional) (*Giderim ve Düzeltme (Anayasa Karşıtı)*),
-  - [§7.2](#72-prevention--anti-constitutional-locks) (*Önleme — Anayasa Karşıtı Kilitler*), and
+  - [§7.2](#72-prevention--anti-constitutional-locks) (*Önleme — Anayasa Karşıtı Kilitler*), ve
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*Gönüllü Kamusal Hesap Verebilirlik İfadesi (Anayasa Karşıtı)*).
 - Sonraki forumlar: [On Altıncı Bölüm](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) [§4](core_16.000_forum.md#4-default-venue-and-primary-stakes) nihai nitelendirme bakımından öncelikli olduğunda varsayılan liderliği Bütünlüğe verir ve On Dördüncü Bölüm temel mesele olduğunda. [On Yedinci Bölüm §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) nihai ACMD için forum sertifikasyonu ve bağımsız incelemeyi kapsar.
 - Birlikte okuyun: [Alt çekirdek 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) — birleşik orantılı LEQU ölçeği sabit etki konumunu sağlar, bu bölüm yalnız nitelendirme sağlar; [§3.2](#32-exclusive-authority-to-issue-a-final-acmd) (*Nihai ACMD Verme Yetkisi Yalnızca Bu Bölüme Aittir*).

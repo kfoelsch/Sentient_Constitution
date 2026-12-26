@@ -26,7 +26,7 @@
 - En aval :
   - [§7](#7-due-process-safeguards-remedy-and-prevention) (*Garanties procédurales, réparation et prévention*),
   - [§7.1](#71-remedy-and-correction-anti-constitutional) (*Réparation et correction (anticonstitutionnel)*),
-  - [§7.2](#72-prevention--anti-constitutional-locks) (*Prévention — verrouillages anticonstitutionnels*), and
+  - [§7.2](#72-prevention--anti-constitutional-locks) (*Prévention — verrouillages anticonstitutionnels*), et
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*Expression publique volontaire de responsabilité (anticonstitutionnel)*).
 - Forums en aval : [Chapitre Seize](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) [§4](core_16.000_forum.md#4-default-venue-and-primary-stakes) attribue par défaut la direction à l’Intégrité lorsque la qualification définitive du Chapitre Quatorze constitue l’enjeu principal. [Chapitre Dix-Sept §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) couvre la certification des forums et l’examen indépendant de l’ACMD définitive.
 - À lire avec : [Sous-noyau 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) — son échelle LEQU proportionnelle unifiée fournit la position d’impact fixe, cette section ne fournissant que la qualification; [§3.2](#32-exclusive-authority-to-issue-a-final-acmd) (*Compétence exclusive pour prononcer une ACMD définitive*).

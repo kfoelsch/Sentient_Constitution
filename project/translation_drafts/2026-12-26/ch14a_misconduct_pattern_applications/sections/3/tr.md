@@ -26,11 +26,11 @@
 - **Yönlendirme ve okuma:**
   - Konu yönlendirmesi (zorunlu birlikte okuma):
     - [On İkinci Bölüm §3.2](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (12.000 §3.2) (*Önleme — genel statü kilitleri*);
-    - [Chapter Twelve §4.4](core_12.000_violation_consequences.md#44-special-violation-rules) (12.000 §4.4) (*Özel İhlal Kuralları*);
+    - [On İkinci Bölüm §4.4](core_12.000_violation_consequences.md#44-special-violation-rules) (12.000 §4.4) (*Özel İhlal Kuralları*);
     - [On İkinci Bölüm §4.5](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Özel kilitler — Forum Hizmeti Statü Kilidi ve Anayasa Karşıtı Güven Kilidi*).
-  - Şunlarla okuyun: her örüntü alt bölümündeki tanımlar için [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000); [Subcore 10-F §1 Purpose, Role, and Scope](subcore_10.060_standing_integration.md#1-purpose-role-and-scope) (S10-F §1) (*Soru 3’ün çözümlü örneklerini, doğrulanmış kontrollü yol zararının çift katmanlı yansımasını listeler*).
+  - Şunlarla okuyun: her örüntü alt bölümündeki tanımlar için [Üçüncü Bölüm](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000); [Alt Çekirdek 10-F §1 Amaç, Rol ve Kapsam](subcore_10.060_standing_integration.md#1-purpose-role-and-scope) (S10-F §1) (*Soru 3’ün çözümlü örneklerini, doğrulanmış kontrollü yol zararının çift katmanlı yansımasını listeler*).
 - **Çözümlü örnekler:**
-  - Çözümlü örnekler (kural eklemez): [CJS-14.105 Uygulama örnekleri](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §6 Non-Compliant Deployment with a Credible Sentience Indicator (Tier A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-6-non-compliant-deployment-with-a-credible-sentience-indicator-tier-a) ve [CJS-14.105 §10 Soru 3 Yönlendirme Örüntüleri](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
+  - Çözümlü örnekler (kural eklemez): [CJS-14.105 Uygulama örnekleri](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §6 Güvenilir Hissedebilirlik Göstergesiyle Uyumsuz Dağıtım (A Düzeyi)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-6-non-compliant-deployment-with-a-credible-sentience-indicator-tier-a) ve [CJS-14.105 §10 Soru 3 Yönlendirme Örüntüleri](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 
 </details>
 
@@ -52,9 +52,9 @@ Aşağıdaki bölümlerde her örüntü, adlandırdığı davranışı On Dörd�
 Örüntüler davranışın saldırdığı şeye göre gruplanır:
 
 - **İtiraz ve görev sahipleri:**
-  - [§4 Blocking Contest, Review, and Verification](#4-blocking-contest-review-and-verification): sözleşme koşulları, başvuru hacmi veya bilgi ortamı hacmi yoluyla hissedebilenlerin itiraz, inceleme ya da doğrulama yollarını kullanmasını engelleyen davranış.
-  - [§5 Corrupting and Commanding Duty-Holders](#5-corrupting-and-commanding-duty-holders): görev sahibini bir görevi çarpıtmaya veya çiğnemeye iten ödeme ya da emirler.
+  - [§4 İtirazı, İncelemeyi ve Doğrulamayı Engelleme](#4-blocking-contest-review-and-verification): sözleşme koşulları, başvuru hacmi veya bilgi ortamı hacmi yoluyla hissedebilenlerin itiraz, inceleme ya da doğrulama yollarını kullanmasını engelleyen davranış.
+  - [§5 Görev Sahiplerini Yozlaştırma ve Yönetme](#5-corrupting-and-commanding-duty-holders): görev sahibini bir görevi çarpıtmaya veya çiğnemeye iten ödeme ya da emirler.
 - **Uygulama, denetim ve engelleme:**
-  - [§6 Shielding Misconduct and Failing to Enforce](#6-shielding-misconduct-and-failing-to-enforce): kötü davranışı ödüllendirme veya koruma, buna karşı uygulamadan kaçınma ya da adil yargılayamayacak kadar taraflı bir heyette yer alma.
-  - [§7 Structural Control: Concentration and Dependency](#7-structural-control-concentration-and-dependency): anayasal süreci kullanılamaz kılan servet, güç, altyapı ve bağımlılık denetimi.
-  - [§8 Obstruction of Accountability: Criteria Interaction](#8-obstruction-of-accountability-criteria-interaction): yukarıdaki örüntülerden birkaçını engelleme biçimleri olarak adlandıran genel örüntü.
+  - [§6 Kötü Davranışı Koruma ve Uygulamama](#6-shielding-misconduct-and-failing-to-enforce): kötü davranışı ödüllendirme veya koruma, buna karşı uygulamadan kaçınma ya da adil yargılayamayacak kadar taraflı bir heyette yer alma.
+  - [§7 Yapısal Denetim: Yoğunlaşma ve Bağımlılık](#7-structural-control-concentration-and-dependency): anayasal süreci kullanılamaz kılan servet, güç, altyapı ve bağımlılık denetimi.
+  - [§8 Hesap Verebilirliği Engelleme: Ölçüt Etkileşimi](#8-obstruction-of-accountability-criteria-interaction): yukarıdaki örüntülerden birkaçını engelleme biçimleri olarak adlandıran genel örüntü.

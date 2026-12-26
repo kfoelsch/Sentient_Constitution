@@ -36,7 +36,7 @@ Bu bölüm kapsamında bağımsız inceleme, itiraz edilebilir bildirim ve gerek
 **Bölüm 6** uyarınca nihai nitelendirme yapılıp bu güvenceler sağlandığında üç kısmı paralel yollar olarak uygulayın. Sıraları yalnız sunum sırasıdır. Birinin başlaması için ötekinin bitmesi gerekmez:
 
 - [§7.1 Giderim ve Düzeltme (Anayasa Karşıtı)](#71-remedy-and-correction-anti-constitutional);
-- [§7.2 Önleme — Anayasa Karşıtı Kilitler](#72-prevention--anti-constitutional-locks); and
+- [§7.2 Önleme — Anayasa Karşıtı Kilitler](#72-prevention--anti-constitutional-locks); ve
 - [§7.3 Gönüllü Kamusal Hesap Verebilirlik İfadesi (Anayasa Karşıtı)](#73-voluntary-public-accountability-expression-anti-constitutional) onarıcı yolların kamusal kabul veya özür kullandığı yerde.
 
 Her yol ACMD kesinleştiğinde başlar ve aynı doğrulanmış Statü Kaydını kullanır. Hiçbiri diğerinin yerini almaz: giderim kilidi, kilit giderimi iptal etmez ve gönüllü ifade ikisinin de yerini tutmaz ([On İkinci Bölüm §3.1.4 Birlikte giderim ve düzeltme](core_12.000_violation_consequences.md#314-remedy-and-correction-together) ve [On İkinci Bölüm §3.3 Gönüllü kamusal hesap verebilirlik ifadesi](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression)). Bu bölüm, genel statü kilitleri için Açılmış Giderim Önkoşulu dahil On İkinci Bölümün hiçbir sıralama kuralını değiştirmez ([On İkinci Bölüm §3.4.1 Başlatılmış giderim önkoşulu](core_12.000_violation_consequences.md#341-opened-remedy-precondition)).

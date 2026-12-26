@@ -31,6 +31,6 @@
 
 *कार्यगत उदाहरणे (नियम जोडत नाहीत):* [CJS-14.105 उपयोग उदाहरणे](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §5 प्रक्रिया क्षमतेचा अतिरेक व चतुष्टय पोकळ करणारे मंच](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums) आणि [CJS-14.105 §10 प्रश्न ३ मार्गक्रमण नमुने](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 
-**Previous file:** [उपप्रकरण 13-A — subcore_13.010_cross_adopter_checks_remedy_durability.md](subcore_13.010_cross_adopter_checks_remedy_durability.md)
+**मागील फाइल:** [उपप्रकरण 13-A — subcore_13.010_cross_adopter_checks_remedy_durability.md](subcore_13.010_cross_adopter_checks_remedy_durability.md)
 
-**Next file:** [उपप्रकरण 14-A](subcore_14.010_misconduct_pattern_applications.md)
+**पुढील फाइल:** [उपप्रकरण 14-A](subcore_14.010_misconduct_pattern_applications.md)

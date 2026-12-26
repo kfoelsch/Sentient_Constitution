@@ -12,24 +12,24 @@
 
 - Di tingkat atas: [§5](#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*Kriteria ditetapkan*).
 - Interaksi kriteria:
-  - [Subcore 14-A — §4.1](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms);
-  - [Subcore 14-A — §4.2](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial);
-  - [Subcore 14-A — §4.3](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding);
-  - [Subcore 14-A — §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange);
-  - [Subcore 14-A — §5.2](subcore_14.010_misconduct_pattern_applications.md#52-unlawful-or-unconstitutional-command-conduct);
-  - [Subcore 14-A — §6.1](subcore_14.010_misconduct_pattern_applications.md#61-reward-protection-or-normalization-of-anti-constitutional-conduct);
-  - [Subcore 14-A — §6.2](subcore_14.010_misconduct_pattern_applications.md#62-enforcement-refusal-suppression-or-non-prosecution-conduct);
-  - [Subcore 14-A — §6.3](subcore_14.010_misconduct_pattern_applications.md#63-forum-recusal-failure-and-biased-panel-participation);
-  - [Subcore 14-A — §7.1](subcore_14.010_misconduct_pattern_applications.md#71-concentration-based-subversion-criteria-interaction);
-  - [Subcore 14-A — §7.2](subcore_14.010_misconduct_pattern_applications.md#72-infrastructure-denial-destruction-or-dependency-cutoff-conduct);
-  - [Subcore 14-A — §8](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction).
+  - [Subinti 14-A — §4.1](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms);
+  - [Subinti 14-A — §4.2](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial);
+  - [Subinti 14-A — §4.3](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding);
+  - [Subinti 14-A — §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange);
+  - [Subinti 14-A — §5.2](subcore_14.010_misconduct_pattern_applications.md#52-unlawful-or-unconstitutional-command-conduct);
+  - [Subinti 14-A — §6.1](subcore_14.010_misconduct_pattern_applications.md#61-reward-protection-or-normalization-of-anti-constitutional-conduct);
+  - [Subinti 14-A — §6.2](subcore_14.010_misconduct_pattern_applications.md#62-enforcement-refusal-suppression-or-non-prosecution-conduct);
+  - [Subinti 14-A — §6.3](subcore_14.010_misconduct_pattern_applications.md#63-forum-recusal-failure-and-biased-panel-participation);
+  - [Subinti 14-A — §7.1](subcore_14.010_misconduct_pattern_applications.md#71-concentration-based-subversion-criteria-interaction);
+  - [Subinti 14-A — §7.2](subcore_14.010_misconduct_pattern_applications.md#72-infrastructure-denial-destruction-or-dependency-cutoff-conduct);
+  - [Subinti 14-A — §8](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction).
 - Jalur hilir:
   - [§7](#7-due-process-safeguards-remedy-and-prevention) (*Perlindungan Proses Hukum, Perbaikan, dan Pencegahan*),
   - [§7.1](#71-remedy-and-correction-anti-constitutional) (*Perbaikan dan Koreksi (Anti-Konstitusional)*),
   - [§7.2](#72-prevention--anti-constitutional-locks) (*Pencegahan — Kunci Anti-Konstitusional*), dan
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*Ekspresi Akuntabilitas Publik Sukarela (Anti-Konstitusional)*).
-- Forum hilir: [Bab Empat Belas](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) [§4](core_16.000_forum.md#4-default-venue-and-primary-stakes) memberikan panduan default Integritas di mana penunjukan Bab Empat Belas akhir adalah stake utama. [Bab Tujuh Belas §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) mencakup sertifikasi forum dan tinjauan independen untuk ACMD akhir.
-- Baca dengan: [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) — skala LEQU proporsional terpadu-nya menyediakan slot dampak tetap, sementara bagian ini hanya menyediakan penunjukan; [§3.2](#32-exclusive-authority-to-issue-a-final-acmd) (*Otoritas Eksklusif untuk Menetapkan ACMD Akhir*).
+- Forum hilir: [Bab Enam Belas](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) [§4](core_16.000_forum.md#4-default-venue-and-primary-stakes) memberikan panduan default Integritas di mana penunjukan Bab Empat Belas akhir adalah stake utama. [Bab Tujuh Belas §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) mencakup sertifikasi forum dan tinjauan independen untuk ACMD akhir.
+- Baca dengan: [Subinti 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) — skala LEQU proporsional terpadu-nya menyediakan slot dampak tetap, sementara bagian ini hanya menyediakan penunjukan; [§3.2](#32-exclusive-authority-to-issue-a-final-acmd) (*Otoritas Eksklusif untuk Menetapkan ACMD Akhir*).
 </details>
 
 <br>

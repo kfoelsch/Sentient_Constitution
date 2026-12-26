@@ -15,7 +15,7 @@
   - [§7](#7-due-process-safeguards-remedy-and-prevention) (*Perlindungan Proses Hukum, Perbaikan, dan Pencegahan*);
   - [§7.1](#71-remedy-and-correction-anti-constitutional) (*Perbaikan dan Koreksi (Anti-Konstitusional)*);
   - [§7.2](#72-prevention--anti-constitutional-locks) (*Pencegahan — Kunci Anti-Konstitusional*).
-- Menurun: [Subcore 14-A — §3](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity) (*Aplikasi pola dan routing kriteria*).
+- Menurun: [Subinti 14-A — §3](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity) (*Aplikasi pola dan routing kriteria*).
 - Baca dengan: [Bab Dua Belas §3.3](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression) (12.000 §3.3)(*Ekspresi Akuntabilitas Publik Sukarela*); [Artikel XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*persyaratan bersama*); [Artikel XXX-B](core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) (*prosedur tumpang tindih hak dan penyelarasan pemulihan*).
 </details>
 
@@ -31,6 +31,6 @@
 
 *Contoh yang telah dikerjakan (mereka tidak menambahkan aturan):* [CJS-14.105 Vignette Aplikasi](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §5 Overrun Pipeline dan Forum Tetrad-Hollow](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums) dan [CJS-14.105 §10 Pola Rute Pertanyaan 3](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 
-**Berkas sebelumnya:** [Subcore 13-A — subcore_13.010_cross_adopter_checks_remedy_durability.md](subcore_13.010_cross_adopter_checks_remedy_durability.md)
+**Berkas sebelumnya:** [Subinti 13-A — subcore_13.010_cross_adopter_checks_remedy_durability.md](subcore_13.010_cross_adopter_checks_remedy_durability.md)
 
-**Berkas berikutnya:** [Subcore 14-A](subcore_14.010_misconduct_pattern_applications.md)
+**Berkas berikutnya:** [Subinti 14-A](subcore_14.010_misconduct_pattern_applications.md)

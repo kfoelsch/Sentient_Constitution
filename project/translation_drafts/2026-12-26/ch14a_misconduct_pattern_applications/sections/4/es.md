@@ -21,7 +21,7 @@
 
 *En términos sencillos, estos tres patrones impiden a los sintientes usar sus vías para impugnar, auditar y comprobar la verdad. Uno lo hace mediante cláusulas contractuales que pretenden renunciar a esas vías, otro sepultando los foros y las mesas de impugnación bajo escritos, y otro ahogando el entorno informativo compartido. Se agrupan aquí porque cada uno impide la impugnación práctica.*
 
-Ba subsecciones siguientes aplican la secuencia existente del Capítulo Catorce a la conducta que bloquea la impugnación, revisión o verificación:
+Las subsecciones siguientes aplican la secuencia existente del Capítulo Catorce a la conducta que bloquea la impugnación, revisión o verificación:
 
 - [§4.1 Renuncias al Piso de Derechos y términos contractuales inconstitucionales](#41-rights-floor-waivers-and-unconstitutional-contract-terms): mecanismos documentales que pretenden renunciar a derechos, vías de revisión o situación;
 - [§4.2 Saturación del espacio y denegación de vías de impugnación](#42-flooding-the-zone-and-contest-pathway-denial): volumen que satura foros y mesas de impugnación;

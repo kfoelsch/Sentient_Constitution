@@ -14,7 +14,7 @@
 - Jalur hilir:
   - [§7.2](#72-prevention--anti-constitutional-locks) (*Pencegahan — Kunci Anti-Konstitusional*);
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*Ekspresi Akuntabilitas Publik Sukarela (Anti-Konstitusional)*);
-  - [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) integrasi efek berdiri dan kunci berdiri;
+  - [Subinti 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) integrasi efek berdiri dan kunci berdiri;
   - [Bab Enam Belas](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000)routing dan sertifikasi forum.
 - Baca dengan:
   - [Bab Dua Belas §3.1](core_12.000_violation_consequences.md#31-remedy-and-correction) (12.000 §3.1)(*Perbaikan dan Koreksi*);
@@ -42,6 +42,6 @@ Setelah penunjukan akhir berdasarkan **bagian 6** dengan **bagian 7** perlindung
 - **Insiden terpadu keseluruhan:** Catatan perbaikan mencakup seluruh **insiden terpadu** ([§5.1 Insiden Terpadu](#51-unified-incident)), termasuk kerugian terhadap tantangan konstitusional, partisipasi, dan jalur perbaikan.
 - **Tata kelola, catatan, dan keputusan yang tercemar:** Untuk setiap tindakan tata kelola, sistem, catatan, atau keputusan yang dilakukan oleh ACMD yang tercemar, keputusan tersebut harus menyatakan apakah telah diperbaiki, dibuat ulang, dihapus, atau disimpan di bawah pengawasan, dan mengapa.
   - Apakah perubahan konstitusional itu sendiri sah ditentukan di bawah [Bab Dua Puluh Satu](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) dan [Bab Dua Puluh Dua](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity), bukan di sini.
-  - Perbaikan struktural jenis ini juga merupakan kondisi pemulihan dari **Anti-Constitutional Trust Lock** ([Bab Dua Belas §4.5.5 Anti-Constitutional Trust Lock](core_12.000_violation_consequences.md#455-anti-constitutional-trust-lock)).
+  - Perbaikan struktural jenis ini juga merupakan kondisi pemulihan dari **Kunci Kepercayaan Antikonstitusional** ([Bab Dua Belas §4.5.5 Kunci Kepercayaan Antikonstitusional](core_12.000_violation_consequences.md#455-anti-constitutional-trust-lock)).
 - **Tugas integrasi konsekuensi:** Masukkan setiap konsekuensi yang berlaku — penjara, efek permanen, sanksi, pembubaran suatu institusi, menggagalkan perubahan konstitusional yang tidak sah, perbaikan struktural, dan apa yang harus dibayarkan kepada mereka yang terluka — ke dalam satu paket yang dapat ditinjau. Jangan membagikannya secara terpisah ke dalam Catatan Permanen terpisah yang tidak dapat diperiksa bersama oleh siapa pun.
 - **Batasan:** Bagian ini tidak memindahkan operasi forum, pembubaran institusional, desain perbaikan-organisasi, atau templat implementasi ke Bab Empat Belas. Yang tetap berada di [Bab Enam Belas](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) dan teks struktur bersama forum, sistem, institusi, dan yang terintegrasi, tunduk pada Lantai Hak Bab Empat.

@@ -26,11 +26,11 @@
 - **Encaminhamento e leitura:**
   - Encaminhamento temático (leitura conjunta obrigatória):
     - [Capítulo Doze §3.2](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (12.000 §3.2) (*Prevenção — bloqueios gerais de situação*);
-    - [Chapter Twelve §4.4](core_12.000_violation_consequences.md#44-special-violation-rules) (12.000 §4.4) (*Regras especiais de violação*);
+    - [Capítulo Doze §4.4](core_12.000_violation_consequences.md#44-special-violation-rules) (12.000 §4.4) (*Regras especiais de violação*);
     - [Capítulo Doze §4.5](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Bloqueios especiais — Situação para Serviço em Fórum e Confiança Anticonstitucional*).
-  - Leia com: [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) para definições nomeadas em cada subseção de padrões; [Subcore 10-F §1 Purpose, Role, and Scope](subcore_10.060_standing_integration.md#1-purpose-role-and-scope) (S10-F §1) (*lista os exemplos resolvidos da Pergunta 3, o espelho de dupla camada para dano verificado a vias controladas*).
+  - Leia com: [Capítulo Três](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) para definições nomeadas em cada subseção de padrões; [Subnúcleo 10-F §1 Finalidade, papel e escopo](subcore_10.060_standing_integration.md#1-purpose-role-and-scope) (S10-F §1) (*lista os exemplos resolvidos da Pergunta 3, o espelho de dupla camada para dano verificado a vias controladas*).
 - **Exemplos resolvidos:**
-  - Exemplos resolvidos (não acrescentam regras): [CJS-14.105 Vinhetas de aplicação](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §6 Non-Compliant Deployment with a Credible Sentience Indicator (Tier A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-6-non-compliant-deployment-with-a-credible-sentience-indicator-tier-a) e [CJS-14.105 §10 Padrões de encaminhamento da Pergunta 3](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
+  - Exemplos resolvidos (não acrescentam regras): [CJS-14.105 Vinhetas de aplicação](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §6 Implantação não conforme com indicador confiável de senciência (Nível A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-6-non-compliant-deployment-with-a-credible-sentience-indicator-tier-a) e [CJS-14.105 §10 Padrões de encaminhamento da Pergunta 3](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 
 </details>
 
@@ -52,9 +52,9 @@ Cada padrão nas seções seguintes encaminha a conduta nomeada à sequência ex
 Os padrões são agrupados pelo que a conduta ataca:
 
 - **Contestação e titulares de deveres:**
-  - [§4 Blocking Contest, Review, and Verification](#4-blocking-contest-review-and-verification): conduta que impede sencientes de usar vias de contestação, revisão ou verificação, por termos contratuais, volume de petições ou volume de informação.
-  - [§5 Corrupting and Commanding Duty-Holders](#5-corrupting-and-commanding-duty-holders): pagamento ou ordens que levam um titular de deveres a distorcer ou violar um dever.
+  - [§4 Bloqueio de contestação, revisão e verificação](#4-blocking-contest-review-and-verification): conduta que impede sencientes de usar vias de contestação, revisão ou verificação, por termos contratuais, volume de petições ou volume de informação.
+  - [§5 Corrupção e comando de titulares de deveres](#5-corrupting-and-commanding-duty-holders): pagamento ou ordens que levam um titular de deveres a distorcer ou violar um dever.
 - **Execução, controle e obstrução:**
-  - [§6 Shielding Misconduct and Failing to Enforce](#6-shielding-misconduct-and-failing-to-enforce): recompensar ou proteger a conduta indevida, deixar de executá-la contra ela ou integrar painel comprometido demais para julgá-la com justiça.
-  - [§7 Structural Control: Concentration and Dependency](#7-structural-control-concentration-and-dependency): controle de riqueza, poder, infraestrutura e dependências que torna inutilizável o processo constitucional.
-  - [§8 Obstruction of Accountability: Criteria Interaction](#8-obstruction-of-accountability-criteria-interaction): o padrão abrangente que nomeia vários dos anteriores como formas de obstrução.
+  - [§6 Proteção de conduta indevida e falha de execução](#6-shielding-misconduct-and-failing-to-enforce): recompensar ou proteger a conduta indevida, deixar de executá-la contra ela ou integrar painel comprometido demais para julgá-la com justiça.
+  - [§7 Controle estrutural: concentração e dependência](#7-structural-control-concentration-and-dependency): controle de riqueza, poder, infraestrutura e dependências que torna inutilizável o processo constitucional.
+  - [§8 Obstrução de responsabilização: interação de critérios](#8-obstruction-of-accountability-criteria-interaction): o padrão abrangente que nomeia vários dos anteriores como formas de obstrução.

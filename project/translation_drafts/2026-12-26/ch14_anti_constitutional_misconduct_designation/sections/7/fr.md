@@ -36,7 +36,7 @@ Aucune **qualification définitive de manquement anticonstitutionnel** au titre 
 Après qualification définitive selon la **section 6**, ces garanties étant satisfaites, appliquez ces trois parties comme voies parallèles. Leur ordre est celui de la présentation. Aucune ne doit s’achever avant qu’une autre commence :
 
 - [§7.1 Réparation et correction (anticonstitutionnel)](#71-remedy-and-correction-anti-constitutional);
-- [§7.2 Prévention — verrouillages anticonstitutionnels](#72-prevention--anti-constitutional-locks); and
+- [§7.2 Prévention — verrouillages anticonstitutionnels](#72-prevention--anti-constitutional-locks); et
 - [§7.3 Expression publique volontaire de responsabilité (anticonstitutionnel)](#73-voluntary-public-accountability-expression-anti-constitutional) lorsque les voies réparatrices utilisent la reconnaissance publique ou les excuses.
 
 Chaque voie commence lorsque l’ACMD est définitive et repose sur le même Registre de situation vérifié. Aucune ne remplace une autre : la réparation n’annule pas un verrouillage, un verrouillage n’annule pas la réparation et l’expression volontaire ne remplace aucun des deux ([Chapitre Douze §3.1.4 Réparation et correction conjointes](core_12.000_violation_consequences.md#314-remedy-and-correction-together) et [Chapitre Douze §3.3 Expression publique volontaire de responsabilité](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression)). Ce chapitre ne modifie aucune règle d’ordre du chapitre douze, y compris la condition préalable de recours ouvert pour les verrouillages généraux de situation ([Chapitre Douze §3.4.1 Condition préalable de réparation ouverte](core_12.000_violation_consequences.md#341-opened-remedy-precondition)).

@@ -13,17 +13,17 @@
 
 - மேல்நிலை: [§6](#6-violation-axis-slot-79-anti-constitutional-designation) (*மீறல் அச்சின் இடங்கள் 7–9 வகைப்பாடு*); [§5](#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*அளவுகோல் தொகுப்பு*), உட்பட the **நல்லெண்ண வரைவு விலக்கு**.
 - முறைப் பயன்பாடுகள்:
-  - [துணைமையம் 14-A — §4.2](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial) (*Flooding the zone*);
-  - [துணைமையம் 14-A — §4.3](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding) (*Info-Sphere Zone Flooding*);
-  - [துணைமையம் 14-A — §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (*Bribery மற்றும் Improper Benefit Exchange*);
-  - [துணைமையம் 14-A — §5.2](subcore_14.010_misconduct_pattern_applications.md#52-unlawful-or-unconstitutional-command-conduct) (*Unlawful அல்லது Unconstitutional Command Conduct*);
-  - [துணைமையம் 14-A — §6.1](subcore_14.010_misconduct_pattern_applications.md#61-reward-protection-or-normalization-of-anti-constitutional-conduct) (*Reward, Protection, அல்லது Normalization of Anti-Constitutional Conduct*);
-  - [துணைமையம் 14-A — §6.2](subcore_14.010_misconduct_pattern_applications.md#62-enforcement-refusal-suppression-or-non-prosecution-conduct) (*Enforcement Refusal, Suppression, அல்லது Non-Prosecution Conduct*);
-  - [துணைமையம் 14-A — §6.3](subcore_14.010_misconduct_pattern_applications.md#63-forum-recusal-failure-and-biased-panel-participation) (*Forum Recusal Failure மற்றும் Biased Panel பங்கேற்பு*);
-  - [துணைமையம் 14-A — §7.2](subcore_14.010_misconduct_pattern_applications.md#72-infrastructure-denial-destruction-or-dependency-cutoff-conduct) (*Infrastructure Denial, Destruction, அல்லது Dependency Cutoff Conduct*);
-  - [துணைமையம் 14-A — §8](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction) (*Obstruction of பொறுப்புக்கூறல்*).
+  - [துணைமையம் 14-A — §4.2](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial) (*பகுதியை நிரப்புதல்*);
+  - [துணைமையம் 14-A — §4.3](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding) (*தகவல் பரப்பு நிரப்புதல்*);
+  - [துணைமையம் 14-A — §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (*இலஞ்சமும் முறையற்ற பயன் பரிமாற்றமும்*);
+  - [துணைமையம் 14-A — §5.2](subcore_14.010_misconduct_pattern_applications.md#52-unlawful-or-unconstitutional-command-conduct) (*சட்டவிரோத அல்லது அரசியலமைப்பு எதிர்ப்பு உத்தரவு நடத்தை*);
+  - [துணைமையம் 14-A — §6.1](subcore_14.010_misconduct_pattern_applications.md#61-reward-protection-or-normalization-of-anti-constitutional-conduct) (*அரசியலமைப்பு எதிர்ப்பு நடத்தைக்கு வெகுமதி, பாதுகாப்பு அல்லது இயல்பாக்கம்*);
+  - [துணைமையம் 14-A — §6.2](subcore_14.010_misconduct_pattern_applications.md#62-enforcement-refusal-suppression-or-non-prosecution-conduct) (*அமலாக்க மறுப்பு, மறைத்தல் அல்லது வழக்குத் தொடராமை*);
+  - [துணைமையம் 14-A — §6.3](subcore_14.010_misconduct_pattern_applications.md#63-forum-recusal-failure-and-biased-panel-participation) (*மன்ற விலகல் தவறும் சார்புள்ள குழுப் பங்கேற்பும்*);
+  - [துணைமையம் 14-A — §7.2](subcore_14.010_misconduct_pattern_applications.md#72-infrastructure-denial-destruction-or-dependency-cutoff-conduct) (*உள்கட்டமைப்பு மறுப்பு, அழிப்பு அல்லது சார்பு துண்டிப்பு*);
+  - [துணைமையம் 14-A — §8](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction) (*பொறுப்பேற்பைத் தடுத்தல்*).
 - கீழ்நிலை: [§7.1](#71-remedy-and-correction-anti-constitutional) (*நிவாரணமும் திருத்தமும் (அரசியலமைப்புக்கு எதிரானது)*); [§7.2](#72-prevention--anti-constitutional-locks) (*தடுப்பு — அரசியலமைப்புக்கு எதிரான பூட்டுகள்*); [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*தன்னார்வப் பொது பொறுப்புக்கூறல் வெளிப்பாடு (அரசியலமைப்புக்கு எதிரானது)*).
-- மன்ற ஒழுங்கு: [பதினாறு அத்தியாயம் §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4)மற்றும் [பதினேழாம் அத்தியாயம் §4 மேல்முறையீடும் தீர்ப்புக்கான கேள்விகளும்](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) cover default Integrity lead, forum-family application of due process, transfer, மற்றும் certification. Read **section 7** with **Article XXIX** (*Justice After Verified Violation*) in **Chapter Four**.
+- மன்ற ஒழுங்கு: [பதினாறு அத்தியாயம் §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) மற்றும் [பதினேழாம் அத்தியாயம் §4 மேல்முறையீடும் தீர்ப்புக்கான கேள்விகளும்](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) இயல்புநிலை ஒருமைப்பாட்டுத் தலைமை, மன்றக் குடும்ப உரிய நடைமுறைப் பயன்பாடு, மாற்றம் மற்றும் சான்றளிப்பை உள்ளடக்குகின்றன. **பிரிவு 7** ஐ **நான்காம் அத்தியாயத்தின்** **உறுப்புரை XXIX** (*சரிபார்க்கப்பட்ட மீறலுக்குப் பிந்தைய நீதி*) உடன் படிக்கவும்.
 - இவற்றுடன் படிக்கவும்: [உறுப்புரை XXIX-A: நீதியின் நோக்கமும் வரம்பும்](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) ஆய்வு மற்றும் வெளியீட்டுப் பாதுகாப்புகளுக்கு; [துணைமையம் 3-A to 3-C](subcore_03.010_definition_structure.md) வெளியீட்டு தரநிலைகளைக் கண்டறிதல்; [பன்னிரண்டு அத்தியாயம் §3](core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (12.000 §3)(*Violation, Correction, மற்றும் Prevention*) இப்பகுதி சிறப்பாக்கும் பொது நிவாரணம் → பூட்டுகள் → வெளிப்பாடு விதிமுறைக்கு.
 </details>
 
@@ -37,7 +37,7 @@
 
 - [§7.1 நிவாரணமும் திருத்தமும் (அரசியலமைப்புக்கு எதிரானது)](#71-remedy-and-correction-anti-constitutional);
 - [§7.2 தடுப்பு — அரசியலமைப்புக்கு எதிரான பூட்டுகள்](#72-prevention--anti-constitutional-locks); மற்றும்
-- [§7.3 தன்னார்வப் பொது பொறுப்புக்கூறல் வெளிப்பாடு (அரசியலமைப்புக்கு எதிரானது)](#73-voluntary-public-accountability-expression-anti-constitutional) இங்கு restorative pathways use public acknowledgment அல்லது apology.
+- [§7.3 தன்னார்வப் பொது பொறுப்புக்கூறல் வெளிப்பாடு (அரசியலமைப்புக்கு எதிரானது)](#73-voluntary-public-accountability-expression-anti-constitutional) மீட்புப் பாதைகள் பொதுஒப்புதல் அல்லது மன்னிப்பைப் பயன்படுத்தும் இடங்களில்.
 
 ACMD இறுதியானதும் ஒவ்வொரு பாதையும் தொடங்கி அதே சரிபார்க்கப்பட்ட நிலைப் பதிவிலிருந்து செயல்படும். எதுவும் மற்றொன்றின் இடத்தை எடுக்காது. சீரமைப்பு பூட்டை ரத்துசெய்யாது, பூட்டு சீரமைப்பை ரத்துசெய்யாது, தன்னார்வ வெளிப்பாடு இரண்டிற்கும் மாற்றாகாது ([பன்னிரண்டு அத்தியாயம் §3.1.4 நிவாரணமும் திருத்தமும் ஒன்றாக](core_12.000_violation_consequences.md#314-remedy-and-correction-together) மற்றும் [பன்னிரண்டு அத்தியாயம் §3.3 தன்னார்வப் பொது பொறுப்புக்கூறல் வெளிப்பாடு](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression)). பொதுநிலைப் பூட்டுகளுக்கான திறக்கப்பட்ட நிவாரண முன்நிபந்தனை ([பன்னிரண்டு அத்தியாயம் §3.4.1 நிவாரணம் தொடங்கியிருப்பதற்கான முன்நிபந்தனை](core_12.000_violation_consequences.md#341-opened-remedy-precondition)) உட்பட பன்னிரண்டாம் அத்தியாயத்தின் வரிசை விதி எதையும் இது மாற்றாது.
 

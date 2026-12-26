@@ -13,11 +13,11 @@
 
 - بالادست:
   - [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*مجموعه معیارها*);
-  - [فصل چهارم](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Rights Floor;
+  - [فصل چهارم](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) کف حقوق;
   - [فصل دوازدهم §4.4.3](core_12.000_violation_consequences.md#443-duty-to-resist) (12.000 §4.4.3) (*وظیفه مقاومت در برابر دستورهای غیرقانونی یا ضد قانون اساسی*) برای ارجاع دستور ضد قانون اساسی نام‌برده در [§4.1.2](#412-unconstitutional-contract-term-conduct).
 - پایین‌دست: [§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd) (*اختیار انحصاری صدور ACMD نهایی*); [ماده XXIX-A: هدف و دامنه عدالت](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) برای مسیرهای بازبینی که ابزارهای اسقاط نباید آن‌ها را خنثی کنند.
 - ارجاع موضوعی (مطالعه همراه الزامی): [فصل دوازدهم §۴.۵ قفل‌های ویژه](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*ارجاع قفل مسیر مشروط پرسش ۳ برای همان خانواده واقعیت، فقط قفل‌های عمومی*).
-- همراه بخوانید: [فصل بیست‌ودوم](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) (22.000) اسناد تصویب کے لیے قواعد اعتبار فرایندی (در مقایسه با شروط عادی انجمن).
+- همراه بخوانید: [فصل بیست‌ودوم](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) (22.000) قواعد اعتبار فرایندی اسناد تصویب (در مقایسه با شروط عادی انجمن).
 
 </details>
 

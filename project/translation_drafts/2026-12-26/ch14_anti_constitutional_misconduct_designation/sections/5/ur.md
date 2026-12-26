@@ -10,7 +10,7 @@
 <summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
 
 - بالائی متن: [§3](#3-how-designation-decisions-work--continuity-and-tetrad-capture-frame) (*تعین کے فیصلوں کا طریقہ*).
-- ہنگامی اختیار: [باب دو](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) ہنگامی حالت اور ضرورت کا نظم; [باب ہفدہم §6: ہنگامی اقدامات اور تسلسل کا بار](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6)جہاں **criteria 5** اور **6** (*Insurrection یا material forcible subversion* اور *Operative nullification*) are read against bounded ہنگامی اختیار.
+- ہنگامی اختیار: [باب دو](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) ہنگامی حالت اور ضرورت کا نظم; [باب ہفدہم §6: ہنگامی اقدامات اور تسلسل کا بار](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6) جہاں **معیار 5** اور **6** (*بغاوت یا اہم جبری تخریب* اور *عملاً بے اثر کرنا*) محدود ہنگامی اختیار کے لحاظ سے پڑھے جاتے ہیں۔
 - اگلا تعین کا فیصلہ: [§6](#6-violation-axis-slot-79-anti-constitutional-designation).
 - اگلی ضمانتیں اور نظم: [§7](#7-due-process-safeguards-remedy-and-prevention).
 - یہ حصہ: ACMD معیارات کا مجموعہ; متحد واقعے کا قاعدہ; **نیک نیتی سے مسودہ نویسی کا استثنا** for درست کردہ معیارات 1–4 (*دانستہ دھوکے کا ارادہ*; *جان بوجھ کر جعل سازی یا دبانا*; *مادی پسپائی کا اثر*; اور *علّی طور پر اہم طرز عمل*) تبدیلی یا ریکارڈ کی غلطیاں.

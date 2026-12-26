@@ -26,7 +26,7 @@
 - Posteriores:
   - [§7](#7-due-process-safeguards-remedy-and-prevention) (*Salvaguardias procesales, reparación y prevención*),
   - [§7.1](#71-remedy-and-correction-anti-constitutional) (*Reparación y corrección (anticonstitucional)*),
-  - [§7.2](#72-prevention--anti-constitutional-locks) (*Prevención — bloqueos anticonstitucionales*), and
+  - [§7.2](#72-prevention--anti-constitutional-locks) (*Prevención — bloqueos anticonstitucionales*), y
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*Expresión pública voluntaria de rendición de cuentas (anticonstitucional)*).
 - Foros posteriores: [Capítulo Dieciséis](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) [§4](core_16.000_forum.md#4-default-venue-and-primary-stakes) asigna a Integridad la dirección predeterminada cuando la designación final de Capítulo Catorce es la cuestión principal. [Capítulo Diecisiete §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) cubre la certificación de foros y la revisión independiente para la ACMD final.
 - Leer con: [Subnúcleo 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) — su escala LEQU proporcional unificada aporta la posición fija de impacto y esta sección solo aporta la designación; [§3.2](#32-exclusive-authority-to-issue-a-final-acmd) (*Autoridad exclusiva para emitir una ACMD final*).

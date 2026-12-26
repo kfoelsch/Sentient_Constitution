@@ -10,7 +10,7 @@
 <summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
 - पूर्वसंदर्भ: [§3](#3-how-designation-decisions-work--continuity-and-tetrad-capture-frame) (*निर्धारण निर्णय कसे होतात*).
-- आपत्कालीन अधिकार: [प्रकरण दोन](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) आपत्काल व आवश्यकतेची शिस्त; [प्रकरण सतरा §6: आपत्कालीन उपाय व सातत्याचा पुरावाभार](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6)जेथे **criteria 5** आणि **6** (*Insurrection किंवा material forcible subversion* आणि *Operative nullification*) are read against bounded आपत्कालीन अधिकार.
+- आपत्कालीन अधिकार: [प्रकरण दोन](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) आपत्काल व आवश्यकतेची शिस्त; [प्रकरण सतरा §6: आपत्कालीन उपाय व सातत्याचा पुरावाभार](core_17.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (17.000 §6) येथे **निकष ५** व **६** (*बंड किंवा महत्त्वपूर्ण बळजबरीचे उलथवणे* व *प्रत्यक्ष निष्प्रभ करणे*) मर्यादित आपत्कालीन अधिकाराच्या संदर्भात वाचले जातात.
 - पुढील दर्जा निर्णय: [§6](#6-violation-axis-slot-79-anti-constitutional-designation).
 - पुढील हमी व शिस्त: [§7](#7-due-process-safeguards-remedy-and-prevention).
 - हा विभाग: ACMD निकष संच; एकत्रित घटना नियम; **प्रामाणिक मसुदा लेखनाचा अपवाद** for दुरुस्त केलेले निकष १–४ (*जाणूनबुजून फसवण्याचा हेतू*; *जाणूनबुजून बनावटपणा किंवा दडपशाही*; *महत्त्वपूर्ण मागे नेणारा परिणाम*; आणि *कारणात्मकदृष्ट्या महत्त्वाचे वर्तन*) बदल किंवा अभिलेखातील चुका.

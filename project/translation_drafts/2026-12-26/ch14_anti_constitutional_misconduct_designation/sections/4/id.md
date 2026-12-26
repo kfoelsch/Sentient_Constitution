@@ -14,7 +14,7 @@
   - [§5](#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*Kriteria ditetapkan*);
   - [§6](#6-violation-axis-slot-79-anti-constitutional-designation) (*Penunjukan slot 7–9 Sumbu Pelanggaran*);
   - [§7](#7-due-process-safeguards-remedy-and-prevention) (*Perlindungan Proses Hukum, Perbaikan, dan Pencegahan*);
-  - [Subcore 14-A §3 Aplikasi pola dan kriteria routing](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity).
+  - [Subinti 14-A §3 Aplikasi pola dan kriteria routing](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity).
 - Kaki tetrad: **partisipasi**, **pengawasan**, **kewajiban**, **ketepatan waktu** (pengambilan tetrad pada skala besar). Tujuan utama: **Kontinuitas** (utama), **Pertumbuhan**.
 </details>
 
@@ -34,7 +34,7 @@ Buat ACMD akhir dalam urutan ini:
    - Terapkan **bagian 7** perlindungan proses peradilan sebelum menganggap ACMD sebagai final.
    - Terapkan perbaikan dan koreksi ACM **bagian 7.1**.
    - Terapkan **bagian 7.2** kunci pencegahan ACM (termasuk penjara jika diperlukan).
-   - Serahkan ACMD akhir kepada Bab Sepuluh untuk integrasi Trust Lock dan efek berdiri.
+   - Serahkan ACMD akhir kepada Bab Sepuluh untuk integrasi Kunci Kepercayaan dan efek kedudukan.
 4. **Tambahkan ekspresi pemulihan dan pola bernama**
    - Terapkan **bagian 7.3** di mana jalur pemulihan menggunakan ekspresi akuntabilitas publik sukarela.
    - Gunakan pola yang bernama dalam **Bagian Subcore 14-A, bagian 3 hingga 6** hanya sebagai aplikasi dari urutan yang sama ini.

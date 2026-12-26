@@ -13,7 +13,7 @@
 
 - Hulu:
   - [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*Kumpulan kriteria*);
-  - [Bab Empat](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Rights Floor;
+  - [Bab Empat](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Lantai Hak;
   - [Bab Dua Belas §4.4.3](core_12.000_violation_consequences.md#443-duty-to-resist) (12.000 §4.4.3) (*Kewajiban Menolak Instruksi Melawan Hukum atau Inkonstitusional*) untuk penyaluran instruksi inkonstitusional yang disebut dalam [§4.1.2](#412-unconstitutional-contract-term-conduct).
 - Hilir: [§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd) (*Wewenang Eksklusif Menerbitkan ACMD Final*); [Pasal XXIX-A: Tujuan dan Lingkup Keadilan](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) untuk jalur tinjauan yang tidak boleh digagalkan perangkat pelepasan.
 - Penyaluran topik (bacaan pendamping wajib): [Bab Dua Belas §4.5 Kunci Khusus](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*penyaluran kunci jalur terbatas Pertanyaan 3 untuk keluarga fakta yang sama, hanya kunci umum*).

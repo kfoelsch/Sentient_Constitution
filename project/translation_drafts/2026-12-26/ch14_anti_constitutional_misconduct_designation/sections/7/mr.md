@@ -13,17 +13,17 @@
 
 - पूर्वसंदर्भ: [§6](#6-violation-axis-slot-79-anti-constitutional-designation) (*उल्लंघन अक्षावरील स्थान ७–९ दर्जा*); [§5](#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*निकषसंच*), यासह the **प्रामाणिक मसुदा लेखनाचा अपवाद**.
 - नमुन्यांचे उपयोग:
-  - [उपप्रकरण 14-A — §4.2](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial) (*Flooding the zone*);
-  - [उपप्रकरण 14-A — §4.3](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding) (*Info-Sphere Zone Flooding*);
-  - [उपप्रकरण 14-A — §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (*Bribery आणि Improper Benefit Exchange*);
-  - [उपप्रकरण 14-A — §5.2](subcore_14.010_misconduct_pattern_applications.md#52-unlawful-or-unconstitutional-command-conduct) (*Unlawful किंवा Unconstitutional Command Conduct*);
-  - [उपप्रकरण 14-A — §6.1](subcore_14.010_misconduct_pattern_applications.md#61-reward-protection-or-normalization-of-anti-constitutional-conduct) (*Reward, Protection, किंवा Normalization of Anti-Constitutional Conduct*);
-  - [उपप्रकरण 14-A — §6.2](subcore_14.010_misconduct_pattern_applications.md#62-enforcement-refusal-suppression-or-non-prosecution-conduct) (*Enforcement Refusal, Suppression, किंवा Non-Prosecution Conduct*);
-  - [उपप्रकरण 14-A — §6.3](subcore_14.010_misconduct_pattern_applications.md#63-forum-recusal-failure-and-biased-panel-participation) (*Forum Recusal Failure आणि Biased Panel सहभाग*);
-  - [उपप्रकरण 14-A — §7.2](subcore_14.010_misconduct_pattern_applications.md#72-infrastructure-denial-destruction-or-dependency-cutoff-conduct) (*Infrastructure Denial, Destruction, किंवा Dependency Cutoff Conduct*);
-  - [उपप्रकरण 14-A — §8](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction) (*Obstruction of उत्तरदायित्व*).
+  - [उपप्रकरण 14-A — §4.2](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial) (*क्षेत्र भरून टाकणे*);
+  - [उपप्रकरण 14-A — §4.3](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding) (*माहिती क्षेत्र भरून टाकणे*);
+  - [उपप्रकरण 14-A — §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (*लाच व अनुचित लाभांची देवाणघेवाण*);
+  - [उपप्रकरण 14-A — §5.2](subcore_14.010_misconduct_pattern_applications.md#52-unlawful-or-unconstitutional-command-conduct) (*बेकायदा किंवा संविधानविरोधी आदेश वर्तन*);
+  - [उपप्रकरण 14-A — §6.1](subcore_14.010_misconduct_pattern_applications.md#61-reward-protection-or-normalization-of-anti-constitutional-conduct) (*संविधानविरोधी वर्तनास बक्षीस, संरक्षण किंवा सामान्यीकरण*);
+  - [उपप्रकरण 14-A — §6.2](subcore_14.010_misconduct_pattern_applications.md#62-enforcement-refusal-suppression-or-non-prosecution-conduct) (*अंमलबजावणी नाकारणे, दडपणे किंवा खटला न चालवणे*);
+  - [उपप्रकरण 14-A — §6.3](subcore_14.010_misconduct_pattern_applications.md#63-forum-recusal-failure-and-biased-panel-participation) (*मंचातील अलिप्तता अपयश व पक्षपाती मंडळ सहभाग*);
+  - [उपप्रकरण 14-A — §7.2](subcore_14.010_misconduct_pattern_applications.md#72-infrastructure-denial-destruction-or-dependency-cutoff-conduct) (*पायाभूत सुविधा नाकारणे, नाश किंवा अवलंबित्व तोडणे*);
+  - [उपप्रकरण 14-A — §8](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction) (*उत्तरदायित्वात अडथळा*).
 - उत्तरवर्ती: [§7.1](#71-remedy-and-correction-anti-constitutional) (*भरपाई व दुरुस्ती (संविधानविरोधी)*); [§7.2](#72-prevention--anti-constitutional-locks) (*प्रतिबंध — संविधानविरोधी लॉक*); [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*ऐच्छिक सार्वजनिक उत्तरदायित्व अभिव्यक्ती (संविधानविरोधी)*).
-- मंच शिस्त: [प्रकरण सोळा §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4)आणि [प्रकरण सतरा §4 पुढील स्तरावर संदर्भ व निर्णयासाठी प्रश्न](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) cover default Integrity lead, forum-family application of due process, transfer, आणि certification. Read **section 7** with **Article XXIX** (*Justice After Verified Violation*) in **Chapter Four**.
+- मंच शिस्त: [प्रकरण सोळा §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) व [प्रकरण सतरा §4 पुढील स्तरावर संदर्भ व निर्णयासाठी प्रश्न](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) मूलभूत अखंडता नेतृत्व, मंच कुटुंबातील योग्य प्रक्रिया, हस्तांतरण व प्रमाणन समाविष्ट करतात. **विभाग ७** हा **चौथ्या प्रकरणातील** **अनुच्छेद XXIX** (*सत्यापित उल्लंघनानंतर न्याय*) सोबत वाचा.
 - सोबत वाचा: [अनुच्छेद XXIX-A: न्यायाचे उद्दिष्ट व व्याप्ती](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) समीक्षा व प्रकाशन हमींसाठी; [उपप्रकरण 3-A to 3-C](subcore_03.010_definition_structure.md) प्रकाशनासाठी मानके शोधणे; [प्रकरण बारा §3](core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (12.000 §3)(*Violation, Correction, आणि Prevention*) या विभागाने विशेष केलेल्या सर्वसाधारण भरपाई → कुलपे → अभिव्यक्ती नियमांसाठी.
 </details>
 
@@ -37,7 +37,7 @@
 
 - [§7.1 भरपाई व दुरुस्ती (संविधानविरोधी)](#71-remedy-and-correction-anti-constitutional);
 - [§7.2 प्रतिबंध — संविधानविरोधी लॉक](#72-prevention--anti-constitutional-locks); आणि
-- [§7.3 ऐच्छिक सार्वजनिक उत्तरदायित्व अभिव्यक्ती (संविधानविरोधी)](#73-voluntary-public-accountability-expression-anti-constitutional) जेथे restorative pathways use public acknowledgment किंवा apology.
+- [§7.3 ऐच्छिक सार्वजनिक उत्तरदायित्व अभिव्यक्ती (संविधानविरोधी)](#73-voluntary-public-accountability-expression-anti-constitutional) जेथे पुनर्स्थापन मार्ग सार्वजनिक कबुली किंवा माफी वापरतात.
 
 ACMD अंतिम झाल्यावर प्रत्येक मार्ग सुरू होतो आणि त्याच सत्यापित स्थान अभिलेखावर चालतो. कोणताही मार्ग दुसऱ्याची जागा घेत नाही. दुरुस्तीने कुलूप रद्द होत नाही, कुलपाने दुरुस्ती रद्द होत नाही आणि ऐच्छिक अभिव्यक्ती दोन्हींपैकी कोणाचीही जागा घेत नाही ([प्रकरण बारा §3.1.4 भरपाई व दुरुस्ती एकत्र](core_12.000_violation_consequences.md#314-remedy-and-correction-together) आणि [प्रकरण बारा §3.3 ऐच्छिक सार्वजनिक उत्तरदायित्व अभिव्यक्ती](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression)). स्थानाच्या सर्वसाधारण कुलपांसाठी भरपाई उघडण्याची पूर्वअट ([प्रकरण बारा §3.4.1 भरपाई खुली असण्याची पूर्वअट](core_12.000_violation_consequences.md#341-opened-remedy-precondition)) यासह बाराव्या प्रकरणाचा कोणताही क्रम नियम हे प्रकरण बदलत नाही.
 

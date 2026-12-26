@@ -36,7 +36,7 @@ No puede emitirse ninguna **designación de conducta indebida anticonstitucional
 Tras la designación final bajo la **sección 6** con estas salvaguardias satisfechas, aplíquense las tres partes como vías paralelas. Su orden es solo el de presentación. Ninguna debe terminar antes de que empiece otra:
 
 - [§7.1 Reparación y corrección (anticonstitucional)](#71-remedy-and-correction-anti-constitutional);
-- [§7.2 Prevención — bloqueos anticonstitucionales](#72-prevention--anti-constitutional-locks); and
+- [§7.2 Prevención — bloqueos anticonstitucionales](#72-prevention--anti-constitutional-locks); y
 - [§7.3 Expresión pública voluntaria de rendición de cuentas (anticonstitucional)](#73-voluntary-public-accountability-expression-anti-constitutional) donde las vías restaurativas usan reconocimiento público o disculpas.
 
 Cada vía comienza cuando la ACMD es final y trabaja sobre el mismo Registro de Situación verificado. Ninguna sustituye a otra: la reparación no cancela un bloqueo, un bloqueo no cancela la reparación y la expresión voluntaria no sustituye a ninguna ([Capítulo Doce §3.1.4 Reparación y corrección conjuntas](core_12.000_violation_consequences.md#314-remedy-and-correction-together) y [Capítulo Doce §3.3 Expresión pública voluntaria de rendición de cuentas](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression)). Este capítulo no cambia ninguna regla de orden del Capítulo Doce, incluida la Condición Previa de Reparación Abierta para bloqueos generales de situación ([Capítulo Doce §3.4.1 Requisito previo de reparación iniciada](core_12.000_violation_consequences.md#341-opened-remedy-precondition)).

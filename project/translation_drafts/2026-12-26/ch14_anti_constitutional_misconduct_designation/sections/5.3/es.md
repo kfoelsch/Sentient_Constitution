@@ -18,7 +18,7 @@ Evalúe juntos todos los criterios que los hechos realmente sustenten en el mism
   - 5. **Insurrección o subversión forzosa material:**
        - Acción organizada o material **ilícita** que emplea **fuerza**, **coacción** o **usurpación** para **derrocar**, **suspender** o **reemplazar** la autoridad constitucional operativa de esta Constitución.
        - Esto excluye la conducta justificada bajo el **Capítulo Dos** y el **Capítulo Diecisiete §6** (*Medidas de emergencia y carga de continuación*) o autoridad de emergencia equivalente limitada por la **Necesidad**.
-  - 6. **Operative nullification:**
+  - 6. **Anulación operativa:**
        - Conducta que vuelve inutilizables en la práctica el **proceso** constitucional o los **recursos**.
        - Esto excluye la conducta justificada bajo el **Capítulo Dos** y el **Capítulo Diecisiete §6** (*Medidas de emergencia y carga de continuación*) o autoridad de emergencia equivalente limitada por la **Necesidad**.
 
