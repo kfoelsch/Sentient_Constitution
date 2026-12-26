@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2579
+# Archived doc_architecture move history: moves 2481–2580
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -204,3 +204,5 @@ Committed.
 - **Records:** Article XXVIII-H and Chapter Thirteen §3.1 (*Anti-Aggregation of Gated-Pathway Effects*) now let such a case see the linked final findings, and nothing more.
 
 Committed.
+
+**Two thousand five hundred and eightieth move (Draft Chapter Seventeen forum families, escalation, timely resolution, and support, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings backup-routing-under-the-anti-self-judging-rule, sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook, referral-distinguished-from-expansion, chapter-ten-designation-and-independent-review of [Chapter Seventeen forum families, escalation, timely resolution, and support](../project/translation_drafts/2026-12-26/ch17_forum_families_escalation_timeliness_support/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
