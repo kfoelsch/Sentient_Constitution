@@ -1752,11 +1752,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2217–2344:** Archived 2026-12-24 in [archive/DOC_ARCHITECTURE_MOVES_2217-2344_ARCHIVED_2026-12-24.md](archive/DOC_ARCHITECTURE_MOVES_2217-2344_ARCHIVED_2026-12-24.md) (base commit `309c7c3f2`). Entries retain their original wording.
 
-**Historical moves 2296–2490:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2490_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2490_ARCHIVED_2026-12-25.md) (base commit `a293a6991`). Entries retain their original wording.
+**Historical moves 2296–2491:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2491_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2491_ARCHIVED_2026-12-25.md) (base commit `286036cd6`). Entries retain their original wording.
 
 **Historical moves 2481–2489:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2489_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2489_ARCHIVED_2026-12-26.md) (base commit `13e99a471`). Entries retain their original wording.
-
-**Two thousand four hundred and ninety-first move (Require the full sign-off table after each sign-off, custodian, asked in session, 2026-12-25, rule change).** SIGN-OFF-MERGE-01 already asked for the custodian sign-off status after the merge but did not say what it holds. It now requires the full table that `make custodian-signoff-audit` prints, by layer with the total, in place of a one-line summary. The merge note in [AGENTS.md](AGENTS.md) matches. No corpus text changed.
 
 **Two thousand four hundred and ninety-second move (Draft Chapter Twelve violation consequences, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings chapter, 1, 2, 3, 3.1, 3.1.1, 3.1.2, 3.1.3, 3.1.4 of [Chapter Twelve violation consequences](project/translation_drafts/2026-12-25/ch12_violation_consequences/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
@@ -1905,5 +1903,7 @@ No corpus text or audit rules changed.
 - **Layout:** [Subcore 4-F §5](subcore_04.060_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct) now has §5.1 *Referral*, §5.2 *Named Floors*, and §5.3 *Map from Trigger Category to Misconduct Pattern*. Its rules are unchanged. Committed.
 
 **Two thousand five hundred and fortieth move (Draft Chapter Fourteen anti-constitutional misconduct designation, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings chapter, 1, 2 of [Chapter Fourteen anti-constitutional misconduct designation](project/translation_drafts/2026-12-26/ch14_anti_constitutional_misconduct_designation/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and forty-first move (Draft Chapter Fourteen anti-constitutional misconduct designation, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 3, 3.1, 3.2, 4 of [Chapter Fourteen anti-constitutional misconduct designation](project/translation_drafts/2026-12-26/ch14_anti_constitutional_misconduct_designation/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Next file:** [README.md](README.md)

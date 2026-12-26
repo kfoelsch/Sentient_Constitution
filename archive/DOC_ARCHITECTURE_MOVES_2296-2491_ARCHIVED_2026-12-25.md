@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2490
+# Archived doc_architecture move history: moves 2296–2491
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -494,3 +494,5 @@ No limit was dropped. Committed.
 **Two thousand four hundred and eighty-fourth move (Draft Subcore 11-A recency and competency clearance, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 4.6 of [Subcore 11-A recency and competency clearance](../project/translation_drafts/2026-12-25/ch11a_recency_competency_clearance/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Also corrected Hindi overview text and localized cross-reference captions in the draft batches. Published translations and rules remain unchanged. Committed.
 
 **Two thousand four hundred and ninetieth move (Custodian sign-off for definitions/community_and_fairness.md, custodian decision, 2026-12-25, sign-off only).** The custodian signed off on [definitions/community_and_fairness.md](../definitions/community_and_fairness.md), covering the whole file as of move 2489, including moves 2476-2478 and 2485-2489. Recorded in `tools/architecture/custodian_signoff.json` under SIGN-OFF-MERGE-01. No rule changed.
+
+**Two thousand four hundred and ninety-first move (Require the full sign-off table after each sign-off, custodian, asked in session, 2026-12-25, rule change).** SIGN-OFF-MERGE-01 already asked for the custodian sign-off status after the merge but did not say what it holds. It now requires the full table that `make custodian-signoff-audit` prints, by layer with the total, in place of a one-line summary. The merge note in [AGENTS.md](../AGENTS.md) matches. No corpus text changed.
