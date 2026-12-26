@@ -31,4 +31,4 @@ Cơ sở:
   - [Điều XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*quyền được bồi hoàn và khắc phục*);
   - [Điều XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*nền tảng giải quyết kịp thời và chống trì hoãn*);
   - [Điều XXXI-B](core_04.060_rights_part_g.md#article-xxxi-b-challenge-rights-and-independent-review) (*quyền khiếu nại và rà soát độc lập*);
-  - [Điều XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence và External Review*).
+  - [Điều XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*Độc lập Diễn đàn Hiến định và Rà soát Bên ngoài*).

@@ -5,7 +5,7 @@
 <!-- source-anchor: #chapter-sixteen-standards-routing-and-forum-cases -->
 <!-- translation-status: AI-assisted, unreviewed -->
 
-# 第16章：基準、振り分け、審理の場の事件
+# # 第16章：基準、振り分け、審理の場の事件
 <details>
 <summary><strong><span style="color: #2563eb;">本文の位置づけ（非運用）：ファイル構造と読解規則</span></strong></summary>
 
@@ -50,10 +50,10 @@
   - [第4章G部](core_04.060_rights_part_g.md) (4.060) (*異議、監査、正義条文との接点*).
 - 小節：
   - [§1](#1-purpose-role-and-scope);
-  - [~](#3-forum-family-supervision-and-standards);
-  - [~](#4-default-venue-and-primary-stakes);
-  - [~](#5-forum-cases-intakes-seats-records-and-contests);
-  - [~](#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture).
+  - [§3](#3-forum-family-supervision-and-standards);
+  - [§4](#4-default-venue-and-primary-stakes);
+  - [§5](#5-forum-cases-intakes-seats-records-and-contests);
+  - [§6](#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture).
 - **姉妹章：** [第17章](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support)（17.000）（*審理の場の類型の定義、上申、適時の解決、審理支援*）。
 - **併読：** [第1章§8.2 全体の連鎖のつながり](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together)（1.000 §8.2）。
 - 下流：

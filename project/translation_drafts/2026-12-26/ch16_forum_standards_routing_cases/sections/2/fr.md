@@ -31,4 +31,4 @@ Fondements :
   - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*droit à réparation et à un recours*);
   - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*socle de résolution en temps utile et de lutte contre les retards*);
   - [Article XXXI-B](core_04.060_rights_part_g.md#article-xxxi-b-challenge-rights-and-independent-review) (*droits de contestation et examen indépendant*);
-  - [Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence et External Review*).
+  - [Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*Indépendance du forum constitutionnel et examen externe*).

@@ -31,4 +31,4 @@ Dayanaklar:
   - [Madde XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*telafi ve giderim hakkı*);
   - [Madde XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*zamanında çözüm ve gecikmeyi önleme tabanı*);
   - [Madde XXXI-B](core_04.060_rights_part_g.md#article-xxxi-b-challenge-rights-and-independent-review) (*itiraz hakları ve bağımsız inceleme*);
-  - [Madde XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence ve External Review*).
+  - [Madde XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*Anayasal Merci Bağımsızlığı ve Dış İnceleme*).

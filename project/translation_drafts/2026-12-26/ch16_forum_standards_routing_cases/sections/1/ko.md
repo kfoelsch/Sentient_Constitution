@@ -21,19 +21,19 @@
   - [제3장](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) (*본문 위치 항목에서 서브코어 3-A~3-C와 함께 읽는 정의*);
   - [제4장](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) (*이 장이 함께 적용하는 기본권 최저선*).
 - 하위 항목:
-  - [~](#3-forum-family-supervision-and-standards) (*인증 및 상시 기록 경로의 심의기관 계열 감독, 책임 규명, 독립성과 유인 기준*);
-  - [~](#4-default-venue-and-primary-stakes) (*분쟁 순서, 주된 쟁점 기본 관할, 접수 선별, 혼합 쟁점, 비대칭, 다툴 수 있는 임계값 접근, 선의의 성격 규정과 조작 방지*);
-  - [~](#5-forum-cases-intakes-seats-records-and-contests) (*접수, 사건 패널 자리, 기관 사건 기록, 인증 기록, 상시 기록, 채택 전환 기록과 다툼*);
-  - [~](#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (*이송과 자기 심판 방지*);
+  - [§3](#3-forum-family-supervision-and-standards) (*인증 및 상시 기록 경로의 심의기관 계열 감독, 책임 규명, 독립성과 유인 기준*);
+  - [§4](#4-default-venue-and-primary-stakes) (*분쟁 순서, 주된 쟁점 기본 관할, 접수 선별, 혼합 쟁점, 비대칭, 다툴 수 있는 임계값 접근, 선의의 성격 규정과 조작 방지*);
+  - [§5](#5-forum-cases-intakes-seats-records-and-contests) (*접수, 사건 패널 자리, 기관 사건 기록, 인증 기록, 상시 기록, 채택 전환 기록과 다툼*);
+  - [§6](#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (*이송과 자기 심판 방지*);
   - [제17장 §3](core_17.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication) (17.000 §3) (*심의기관 계열 정의, 심판부, 공통 기준 및 잠정 운영법*);
   - [제17장 §3.3](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (17.000 §3.3) (*분쟁 순서의 기관 계열 적용으로서 내부 절차 경계*);
   - [제17장 §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) (*상향 회부, 인증 및 임시 보호*);
   - [제17장 §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*중대성 등급, 절차 이정표 및 지연 방지 규율*);
   - [제17장 §8](core_17.000_forum_families_escalation_timeliness_support.md#8-forum-support-before-during-and-after-review--oversight-architecture) (17.000 §8) (*심사 전·중·후 기관 지원*).
-- 사원칙의 요소는 **참여**, **감독**, **책임 규명**, **적시성**이다(상시 판단은 기록을 열거나 갱신·수정할 수 있고 **CF-16.445**(*심의기관 성과, 적체 요건, 공표 적시성 및 접근성*)가 단계별 기간을 시행한다). 주요 목표는 **번영**과 **연속성**이다. [중대한 이해관계](core_00.000_preamble.md#material-stake)의 비례성이 분류와 접근 부담에 적용된다.
+- 사원칙의 요소는 **참여**, **감독**, **책임 규명**, **적시성**이다(상시 판단은 기록을 열거나 갱신·수정할 수 있고 **CF-16.445**(*심의기관 성과, 적체 요건, 적시 공개 및 접근성*)가 단계별 기간을 시행한다). 주요 목표는 **번영**과 **연속성**이다. [중대한 이해관계](core_00.000_preamble.md#material-stake)의 비례성이 분류와 접근 부담에 적용된다.
 - 함께 읽을 항목:
   - [제1장 §5](core_01.000_constitutional_map.md#5-key-governance-processes)(1.000 §5) 및
-  - [~](core_00.000_preamble.md#32-governance-layers) (*절차 경로와 통치 층위 규율*);
+  - [§3.2](core_00.000_preamble.md#32-governance-layers) (*절차 경로와 통치 층위 규율*);
   - [제XIV조: 이해관계자 체계 참여, 대표 및 적법 절차](core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process);
   - **CF-16.420 §4.2** (*긴급, 절차 소진 및 시기 규칙*);
   - [CI-16.205](corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md#ci-16205-procedure-integrity-contestability-and-secondary-review)(*절차 청렴성, 다툼 가능성 및 이차 심사*)와 [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)(*이해충돌 청렴성, 장악 방지 및 부패 방지*)는 다툼, 이차 심사, 청렴성 감시를 위한 것으로 배정된 기관 관할을 대체하지 않는다;

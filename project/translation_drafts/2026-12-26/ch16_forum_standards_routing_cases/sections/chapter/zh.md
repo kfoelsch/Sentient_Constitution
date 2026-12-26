@@ -5,7 +5,7 @@
 <!-- source-anchor: #chapter-sixteen-standards-routing-and-forum-cases -->
 <!-- translation-status: AI-assisted, unreviewed -->
 
-# 第十六章：标准、分流与审理场所案件
+# # 第十六章：标准、分流与审理场所案件
 <details>
 <summary><strong><span style="color: #2563eb;">文本位置（非操作性）：文件结构与阅读规则</span></strong></summary>
 
@@ -50,10 +50,10 @@
   - [第四章G部分](core_04.060_rights_part_g.md) (4.060) (*质疑、审计与正义条款关联*).
 - 小节：
   - [§1](#1-purpose-role-and-scope);
-  - [~](#3-forum-family-supervision-and-standards);
-  - [~](#4-default-venue-and-primary-stakes);
-  - [~](#5-forum-cases-intakes-seats-records-and-contests);
-  - [~](#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture).
+  - [§3](#3-forum-family-supervision-and-standards);
+  - [§4](#4-default-venue-and-primary-stakes);
+  - [§5](#5-forum-cases-intakes-seats-records-and-contests);
+  - [§6](#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture).
 - **配套章节：** [第十七章](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support)（17.000）（*场所类别定义、提级、及时解决与场所支持*）。
 - **参照：** [第1章§8.2 完整链条如何衔接](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together)（1.000 §8.2）。
 - 下游：

@@ -27,8 +27,8 @@
   - [§17.3 విధుల విభజన](core_02.050_governance_incentive_application.md#173-separation-of-duties);
   - [§12.1.5 కనిష్ఠ పరిమితి, కాలబద్ధత, సమీక్షయోగ్యత సూత్రం](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle);
 - నాలుగో అధ్యాయం ఆర్టికళ్లు:
-  - [అధికరణం XIV-C](core_04.020_rights_part_c.md#article-xiv-c-internal-roles-accountability-and-due-process-requirements) (*అంతర్గత పాత్రలు, జవాబుదారీతనం, తగిన ప్రక్రియ అవసరాలు*);
-  - [అధికరణం XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*నివారణ, పరిహార హక్కు*);
-  - [అధికరణం XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*సకాల పరిష్కారం, ఆలస్య నిరోధ కనీస స్థాయి*);
+  - [అధికరణం XIV-C](core_04.020_rights_part_c.md#article-xiv-c-internal-roles-accountability-and-due-process-requirements) (*అంతర్గత పాత్రలు, జవాబుదారీతనం, సముచిత ప్రక్రియ అవసరాలు*);
+  - [అధికరణం XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*సవరణ, పరిహార హక్కు*);
+  - [అధికరణం XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*సకాల పరిష్కారం, ఆలస్య నిరోధ కనీస ప్రమాణం*);
   - [అధికరణం XXXI-B](core_04.060_rights_part_g.md#article-xxxi-b-challenge-rights-and-independent-review) (*సవాలు హక్కులు, స్వతంత్ర సమీక్ష*);
   - [అధికరణం XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*రాజ్యాంగ వేదిక స్వాతంత్ర్యం, బాహ్య సమీక్ష*).

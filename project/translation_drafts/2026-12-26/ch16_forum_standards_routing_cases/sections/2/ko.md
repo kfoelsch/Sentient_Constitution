@@ -27,8 +27,8 @@
   - [§17.3 직무 분리](core_02.050_governance_incentive_application.md#173-separation-of-duties);
   - [§12.1.5 최소 제한, 기한 설정 및 심사 가능한 제약 원칙](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle);
 - 제4장 조문:
-  - [제XIV-C조](core_04.020_rights_part_c.md#article-xiv-c-internal-roles-accountability-and-due-process-requirements)(*내부 역할, 책임 규명 및 적법 절차 요건*);
+  - [제XIV-C조](core_04.020_rights_part_c.md#article-xiv-c-internal-roles-accountability-and-due-process-requirements)(*내부 역할, 책임성 및 적법절차 요건*);
   - [제XVII-B조](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy)(*시정과 구제의 권리*);
   - [제XXX-C조](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)(*적시 해결과 지연 방지 최저선*);
-  - [제XXXI-B조](core_04.060_rights_part_g.md#article-xxxi-b-challenge-rights-and-independent-review)(*이의 권리와 독립 심사*);
+  - [제XXXI-B조](core_04.060_rights_part_g.md#article-xxxi-b-challenge-rights-and-independent-review)(*이의 제기 권리와 독립 심사*);
   - [제XXXI-C조](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review)(*헌법 심의기관 독립성과 외부 심사*).

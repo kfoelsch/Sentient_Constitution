@@ -27,8 +27,8 @@
   - [§17.3 การแยกหน้าที่](core_02.050_governance_incentive_application.md#173-separation-of-duties);
   - [§12.1.5 หลักข้อจำกัดที่น้อยที่สุด มีกรอบเวลา และทบทวนได้](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle);
 - มาตราบทที่สี่
-  - [มาตรา XIV-C](core_04.020_rights_part_c.md#article-xiv-c-internal-roles-accountability-and-due-process-requirements) (*บทบาทภายใน ความรับผิด และข้อกำหนดกระบวนการที่ชอบ*);
-  - [มาตรา XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*สิทธิได้รับการแก้ไขและเยียวยา*);
-  - [มาตรา XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*การแก้ไขทันเวลาและพื้นฐานต้านความล่าช้า*);
-  - [มาตรา XXXI-B](core_04.060_rights_part_g.md#article-xxxi-b-challenge-rights-and-independent-review) (*สิทธิคัดค้านและการทบทวนอิสระ*);
+  - [มาตรา XIV-C](core_04.020_rights_part_c.md#article-xiv-c-internal-roles-accountability-and-due-process-requirements) (*บทบาทภายใน ความรับผิดชอบ และข้อกำหนดกระบวนการที่ชอบ*);
+  - [มาตรา XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*สิทธิในการแก้ไขและเยียวยา*);
+  - [มาตรา XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*เกณฑ์พื้นฐานการแก้ไขทันเวลาและป้องกันความล่าช้า*);
+  - [มาตรา XXXI-B](core_04.060_rights_part_g.md#article-xxxi-b-challenge-rights-and-independent-review) (*สิทธิโต้แย้งและการทบทวนอิสระ*);
   - [มาตรา XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*ความเป็นอิสระของเวทีรัฐธรรมนูญและการทบทวนภายนอก*)

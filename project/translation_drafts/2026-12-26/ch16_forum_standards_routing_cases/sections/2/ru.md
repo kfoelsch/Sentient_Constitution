@@ -31,4 +31,4 @@
   - [Статья XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*право на возмещение и средство защиты*);
   - [Статья XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*минимум своевременного разрешения и противодействия задержкам*);
   - [Статья XXXI-B](core_04.060_rights_part_g.md#article-xxxi-b-challenge-rights-and-independent-review) (*право на оспаривание и независимое рассмотрение*);
-  - [Статья XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence и External Review*).
+  - [Статья XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*Независимость конституционного форума и внешнее рассмотрение*).

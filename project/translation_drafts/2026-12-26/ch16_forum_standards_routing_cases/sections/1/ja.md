@@ -21,10 +21,10 @@
   - [第3章](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) (*本文所在欄で副中核3-Aから3-Cと併読する定義*);
   - [第4章](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) (*本章が併せて適用する基本的権利の最低水準*).
 - 下流：
-  - [~](#3-forum-family-supervision-and-standards) (*認証と常設記録経路の類型監督、説明責任、独立性、誘因の基準*);
-  - [~](#4-default-venue-and-primary-stakes) (*争いの順序、主要争点による原則的審理場所、受付選別、混合争点、非対称性、異議可能な閾値アクセス、誠実な性質付けと操作防止*);
-  - [~](#5-forum-cases-intakes-seats-records-and-contests) (*受付、事件の合議席、事件記録、認証記録、常設記録、採用移行記録、異議*);
-  - [~](#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (*移送と自己審判防止*);
+  - [§3](#3-forum-family-supervision-and-standards) (*認証と常設記録経路の類型監督、説明責任、独立性、誘因の基準*);
+  - [§4](#4-default-venue-and-primary-stakes) (*争いの順序、主要争点による原則的審理場所、受付選別、混合争点、非対称性、異議可能な閾値アクセス、誠実な性質付けと操作防止*);
+  - [§5](#5-forum-cases-intakes-seats-records-and-contests) (*受付、事件の合議席、事件記録、認証記録、常設記録、採用移行記録、異議*);
+  - [§6](#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (*移送と自己審判防止*);
   - [第17章§3](core_17.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication) (17.000 §3) (*審理の場の類型の定義、部門、共通基準、暫定運用法*);
   - [第17章§3.3](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (17.000 §3.3) (*争いの順序を制度類型に適用する際の内部手続の境界*);
   - [第17章§4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) (*上申、認証、暫定保護*);
@@ -33,7 +33,7 @@
 - 四要素は**参加**、**監督**、**説明責任**、**適時性**である（常設記録の認定は記録を開設、更新、訂正でき、**CF-16.445**（*審理の場の実績、滞留要件、公表の適時性とアクセス*）が段階別期間を実施する）。主な目標は**繁栄**と**継続性**である。[重大な利害](core_00.000_preamble.md#material-stake)による比例性は振り分けとアクセス負担に適用される。
 - 併読：
   - [第1章§5](core_01.000_constitutional_map.md#5-key-governance-processes)（1.000 §5）および
-  - [~](core_00.000_preamble.md#32-governance-layers) (*手続経路と統治層の規律*);
+  - [§3.2](core_00.000_preamble.md#32-governance-layers) (*手続経路と統治層の規律*);
   - [第XIV条：利害関係者の制度参加、代表、適正手続](core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process);
   - **CF-16.420 §4.2** (*緊急、手続尽用、時期の規則*);
   - [CI-16.205](corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md#ci-16205-procedure-integrity-contestability-and-secondary-review)（*手続の廉潔性、異議可能性、二次審査*）と[CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)（*利益相反の廉潔性、取り込み防止、腐敗防止*）は異議、二次審査、廉潔性監視に関わり、割り当てられた審理管轄に代わらない；

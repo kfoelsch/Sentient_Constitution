@@ -21,10 +21,10 @@
   - [第3章](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) (*语料位置栏中与子核心3-A至3-C合读的定义*);
   - [第4章](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) (*本章共同适用的基本权利底线*).
 - 下游：
-  - [~](#3-forum-family-supervision-and-standards) (*认证与常设流程的场所类别监督、问责、独立和激励标准*);
-  - [~](#4-default-venue-and-primary-stakes) (*争议排序、主要争点默认场所、受理筛选、混合争点、不对称、可质疑的阈值准入、善意定性与防操弄*);
-  - [~](#5-forum-cases-intakes-seats-records-and-contests) (*受理、案件合议席位、场所案件记录、认证记录、常设记录、采纳过渡记录与质疑*);
-  - [~](#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (*移交与防止自审*);
+  - [§3](#3-forum-family-supervision-and-standards) (*认证与常设流程的场所类别监督、问责、独立和激励标准*);
+  - [§4](#4-default-venue-and-primary-stakes) (*争议排序、主要争点默认场所、受理筛选、混合争点、不对称、可质疑的阈值准入、善意定性与防操弄*);
+  - [§5](#5-forum-cases-intakes-seats-records-and-contests) (*受理、案件合议席位、场所案件记录、认证记录、常设记录、采纳过渡记录与质疑*);
+  - [§6](#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (*移交与防止自审*);
   - [第17章§3](core_17.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication) (17.000 §3) (*场所类别定义、审理庭、共同标准及临时运行法*);
   - [第17章§3.3](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (17.000 §3.3) (*机构类别应用争议排序时的内部程序界限*);
   - [第17章§4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) (*提级、认证与临时保护*);
@@ -33,7 +33,7 @@
 - 四要素包括**参与**、**监督**、**问责**、**及时性**（常设认定可开启、更新或纠正记录；**CF-16.445**（*场所绩效、积压要求、发布及时性与可及性*）实施各级时限）。主要目标为**繁荣**与**连续性**。与[重大利害](core_00.000_preamble.md#material-stake)相称的要求适用于分流和准入负担。
 - 参照：
   - [第1章§5](core_01.000_constitutional_map.md#5-key-governance-processes)（1.000 §5）和
-  - [~](core_00.000_preamble.md#32-governance-layers) (*程序路径与治理层级规则*);
+  - [§3.2](core_00.000_preamble.md#32-governance-layers) (*程序路径与治理层级规则*);
   - [第十四条：利益相关方系统参与、代表与正当程序](core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process);
   - **CF-16.420 §4.2** (*紧急、用尽与时限规则*);
   - [CI-16.205](corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md#ci-16205-procedure-integrity-contestability-and-secondary-review)（*程序廉正、可质疑性与二次审查*）和[CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)（*利益冲突廉正、防俘获与反腐败*）用于质疑、二次审查及廉正监督，不取代指定场所管辖；

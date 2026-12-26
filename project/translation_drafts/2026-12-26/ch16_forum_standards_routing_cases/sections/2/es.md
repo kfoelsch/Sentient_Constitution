@@ -31,4 +31,4 @@ Se fundamenta en:
   - [Artículo XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*derecho a la reparación y al recurso*);
   - [Artículo XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*mínimo de resolución oportuna y prevención de demoras*);
   - [Artículo XXXI-B](core_04.060_rights_part_g.md#article-xxxi-b-challenge-rights-and-independent-review) (*derechos de impugnación y revisión independiente*);
-  - [Artículo XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence y External Review*).
+  - [Artículo XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*Independencia del foro constitucional y revisión externa*).

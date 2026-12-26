@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2506
+# Archived doc_architecture move history: moves 2296–2507
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -552,3 +552,10 @@ No corpus text or audit rules changed.
 **Two thousand five hundred and fifth move (Draft Subcore 12-A special locks, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 3.2 of [Subcore 12-A special locks](../project/translation_drafts/2026-12-25/ch12a_special_locks/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand five hundred and sixth move (Draft Subcore 12-A special locks, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 3.3 of [Subcore 12-A special locks](../project/translation_drafts/2026-12-25/ch12a_special_locks/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and seventh move (Put references first in the Subcore 4-F category lists and extend CITE-FIRST-01, custodian, asked in session, 2026-12-25, layout and audit).** The custodian noted that the list in [Subcore 4-F §3.1.2](../subcore_04.060_integrity_triggers_enforcement.md#312-capture-of-process) gave each reference after its description, and that the list audit had not caught it.
+
+- **Cause:** CITE-FIRST-01 read only items that open with a lowercase description. An item that opens with a bold label was skipped, as was an item that closes with several cites or a note on its cite.
+- **Audit:** `tools/cite_title_in_link_audit.py` now checks all three, in the whole binding corpus, with four new tests, and `--fix` repairs them.
+- **Text:** the 17 items in Subcore 4-F §3.1 and §3.2 now read label, reference, then description. No wording or rule changed.
+- **Backlog:** 143 older items in other files are held in the shrink-only baseline, which goes from 158 to 301 entries. Committed.

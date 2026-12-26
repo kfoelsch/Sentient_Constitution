@@ -27,8 +27,8 @@
   - [§17.3 कर्तव्यों का पृथक्करण](core_02.050_governance_incentive_application.md#173-separation-of-duties);
   - [§12.1.5 न्यूनतम प्रतिबंधात्मक, समयबद्ध और समीक्षायोग्य बाधा का सिद्धांत](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle);
 - अध्याय चार के अनुच्छेद:
-  - [अनुच्छेद XIV-C](core_04.020_rights_part_c.md#article-xiv-c-internal-roles-accountability-and-due-process-requirements) (*आंतरिक भूमिकाएँ, जवाबदेही और उचित प्रक्रिया आवश्यकताएँ*);
+  - [अनुच्छेद XIV-C](core_04.020_rights_part_c.md#article-xiv-c-internal-roles-accountability-and-due-process-requirements) (*आंतरिक भूमिकाएँ, जवाबदेही और उचित प्रक्रिया की आवश्यकताएँ*);
   - [अनुच्छेद XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*निवारण और उपचार का अधिकार*);
-  - [अनुच्छेद XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*समय पर समाधान और विलंब-रोधी न्यूनतम*);
-  - [अनुच्छेद XXXI-B](core_04.060_rights_part_g.md#article-xxxi-b-challenge-rights-and-independent-review) (*चुनौती अधिकार और स्वतंत्र समीक्षा*);
+  - [अनुच्छेद XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*समय पर समाधान और विलंब-रोधी न्यूनतम मानक*);
+  - [अनुच्छेद XXXI-B](core_04.060_rights_part_g.md#article-xxxi-b-challenge-rights-and-independent-review) (*चुनौती के अधिकार और स्वतंत्र समीक्षा*);
   - [अनुच्छेद XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*संवैधानिक मंच की स्वतंत्रता और बाहरी समीक्षा*);
