@@ -1752,7 +1752,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2296:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2296_ARCHIVED_2026-12-25.md) (base commit `cfb26ccb1`). Entries retain their original wording.
 
-**Two thousand four hundred and eighty-first move (Draft Subcore 11-A recency and competency clearance, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings chapter, 1, 2, 3 of [Subcore 11-A recency and competency clearance](project/translation_drafts/2026-12-25/ch11a_recency_competency_clearance/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+**Historical moves 2481–2481:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2481_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2481_ARCHIVED_2026-12-26.md) (base commit `43fc11b81`). Entries retain their original wording.
 
 **Two thousand four hundred and eighty-second move (Draft Subcore 11-A recency and competency clearance, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 4, 4.1, 4.2, 4.3, 4.4 of [Subcore 11-A recency and competency clearance](project/translation_drafts/2026-12-25/ch11a_recency_competency_clearance/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
@@ -1896,5 +1896,11 @@ No corpus text or audit rules changed.
 **Two thousand five hundred and twenty-ninth move (Draft Chapter Thirteen final effect restoration and enforcement, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 4, 4.1, 4.2, 4.3 of [Chapter Thirteen final effect restoration and enforcement](project/translation_drafts/2026-12-25/ch13_final_effect_restoration_enforcement/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand five hundred and thirtieth move (Draft Chapter Thirteen final effect restoration and enforcement, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 5, 5.1, 5.2, 5.3, 5.4, 5.5 of [Chapter Thirteen final effect restoration and enforcement](project/translation_drafts/2026-12-25/ch13_final_effect_restoration_enforcement/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and thirty-first move (Gift threshold set by the adopter, custodian, directed in session, 2026-12-25, changes rules).** [Subcore 4-F §6.2 Gift Threshold](subcore_04.060_integrity_triggers_enforcement.md#62-gift-threshold) let "the adopting institution" set the gift threshold and the nominal value. The custodian directed that the threshold be set at adopter level, with the median sentient's daily wage as the suggested figure.
+
+- **One threshold:** the adopter publishes one gift threshold, and one nominal value for the gift register, for all its covered bodies. No covered body or other institution sets its own.
+- **Suggested figure:** the median sentient's daily wage across the adopter, which is also the default until the adopter publishes a threshold. It was the median local daily wage.
+- **Matched text:** [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) says the same. Committed.
 
 **Next file:** [README.md](README.md)

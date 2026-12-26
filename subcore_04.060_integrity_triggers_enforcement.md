@@ -474,13 +474,13 @@ Entries are made within the 30-day **gift-register entry window**, counted from 
 
 #### 6.2 Gift Threshold
 
-*In plain terms: each institution publishes the value above which a gift may not be accepted, even from someone with no matter before the body, and small gifts from one source are added together.*
+*In plain terms: the adopter sets one value for all its decision-making bodies, and a gift above it may not be accepted, even from someone with no matter before the body. No body sets its own limit. Small gifts from one source are added together.*
 
-The adopting institution publishes a gift threshold in its own currency and reviews it at least once in each three-year **gift-threshold review period**.
+The adopter publishes one gift threshold for all its covered bodies, in its own currency, and reviews it at least once in each three-year **gift-threshold review period**. No covered body or other institution sets its own.
 
-- **Default:** until a threshold is published, it is the median local daily wage.
+- **Suggested threshold:** the median sentient's daily wage across the adopter. It applies as the default until the adopter publishes a threshold.
 - **Adding up:** benefits from one source, and from sources acting together or through intermediaries, are added up over the twelve-month **gift-aggregation period** set by [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
-- **Nominal value:** the adopting institution also publishes a nominal value below which no register entry is needed. It must be well below the gift threshold.
+- **Nominal value:** the adopter also publishes one nominal value for all its covered bodies, below which no register entry is needed. It must be well below the gift threshold.
 
 <a id="63-what-is-not-a-gift"></a>
 

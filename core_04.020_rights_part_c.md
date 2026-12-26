@@ -1709,7 +1709,7 @@ The rules below apply that floor where impartiality is most often doubted:
 **Benefits that could buy influence:** Members, panelists, officers, and staff of covered bodies must not accept gifts, hospitality, travel, loans on non-commercial terms, or other benefits that could reasonably be seen as given to influence them:
 
 - **From an interested party:** nothing of value from an [**interested party**](definitions/governance_architecture.md#defa-s46-interested-party) with a pending or foreseeable matter before them, except refreshments or materials offered on equal terms to every participant;
-- **From anyone else:** nothing whose value, added up from one source over the twelve-month **gift-aggregation period**, exceeds the published **gift threshold**. Until an adopter publishes its threshold, the default is the median local daily wage;
+- **From anyone else:** nothing whose value, added up from one source over the twelve-month **gift-aggregation period**, exceeds the **gift threshold** the adopter publishes for all its covered bodies. Until it publishes one, the default is the median sentient's daily wage across the adopter;
 - **Handling:** a benefit that may not be accepted is declined, returned, or surrendered to the public, and the fact is recorded; and
 - **Register:** every accepted benefit above a nominal value is entered in the public gift register of [Subcore 4-F §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity).
 
