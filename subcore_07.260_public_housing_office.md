@@ -57,7 +57,7 @@ Subcore 7-Z is the constitutional owner of **the public watch over housing need,
 
 **Out of scope:** Apart from the two powers in §7 (*Homes That Cannot Stay in Use*), the office measures, funds, arranges, and advises. It does not:
 
-- **Command residents:** evict or move anyone, enter a home without the consent or order that [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*) requires, or make help depend on how a sentient lives;
+- **Command residents:** evict or move anyone, enter a home without the consent, warrant, or order that [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*) requires, or make help depend on how a sentient lives;
 - **Command others:** set rents, take property from an owner who will not sell, fine, license, or sanction anyone. Limits on rents and other duties of owners belong to assemblies, and suspected wrongdoing goes to the forums; or
 - **Take on another role:**
   - **Own or run homes:** act as a landlord or builder, or favor a provider;

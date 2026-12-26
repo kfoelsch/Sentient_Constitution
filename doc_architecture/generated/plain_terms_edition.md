@@ -1508,7 +1508,7 @@ adults who voluntarily buy or sell sexual services are not criminals, but exploi
 
 ##### Article VII-F: Freedom from Unreasonable Search and Seizure
 
-your home, your belongings, your devices, and your messages are yours. No one may enter, search, or take them unless you freely agree, a forum has approved it first for a specific reason, or someone is about to be badly hurt. Those who look after a building may come in to stop damage such as a gas leak or a burst pipe, or, with notice, for upkeep such as repairs and pest control, but not to look through your things, and never as an excuse to bully or harass you. Saying no is never held against you. What is taken by breaking these rules cannot be used against you. Institutions do not have this shield for their own workplaces and operations, which may be inspected.
+your home, your belongings, your devices, and your messages are yours. No one may enter, search, or take them unless you freely agree, a forum has first given a warrant for it, or someone is about to be badly hurt. Those who look after a building may come in to stop damage such as a gas leak or a burst pipe, or, with notice, for upkeep such as repairs and pest control, but not to look through your things, and never as an excuse to bully or harass you. Saying no is never held against you. What is taken by breaking these rules cannot be used against you. Institutions do not have this shield for their own workplaces and operations, which may be inspected.
 
 [Source](../../core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure)
 

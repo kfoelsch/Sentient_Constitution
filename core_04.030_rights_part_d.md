@@ -790,7 +790,7 @@ This sub-Article draws the line between the protection of sentients in [**Articl
 **What may be inspected:**
 
 - **No shield for operations:** institutions, [Operating Parties](definitions/materiality_and_scrutiny.md#defo-i7-operating-party), and systems hold no right to refuse a lawful inspection of the places where they work, their equipment, products, and systems, and their records of operation.
-- **No suspicion needed:** an inspection needs no consent, no forum's approval, and no sign of a violation. It may come without notice.
+- **No suspicion needed:** an inspection needs no consent, no [warrant](definitions/privacy_and_information.md#defo-i9-warrant), and no sign of a violation. It may come without notice.
 
 **What makes an inspection lawful:**
 

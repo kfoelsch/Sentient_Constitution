@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** Term → one-sentence gloss → source. This is a locator, not a second dictionary. Where a gloss and the source differ, the source binds. Official meaning lives on the named Chapter Three home (and Preamble named terms where listed in the start list).
 
-Coverage: **0** of **349** registry terms carry a source gloss.
+Coverage: **0** of **350** registry terms carry a source gloss.
 
 ## Start here
 
@@ -379,6 +379,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Violation Nature | *(no plain-terms gloss in source)* | [Source](../../definitions/standing.md#defa317-violation-nature) |
 | Volitional Integrity | *(no plain-terms gloss in source)* | [Source](../../definitions/agency_consent_expression.md#defp45-volitional-integrity) |
 | Voluntary Discontinuation | *(no plain-terms gloss in source)* | [Source](../../definitions/system_certification.md#defc-i43-voluntary-discontinuation) |
+| Warrant | *(no plain-terms gloss in source)* | [Source](../../definitions/privacy_and_information.md#defo-i9-warrant) |
 | Weapons of Mass Harm | *(no plain-terms gloss in source)* | [Source](../../definitions/force_and_coercion.md#defa46-weapons-of-mass-harm) |
 | Wellbeing | *(no plain-terms gloss in source)* | [Source](../../definitions/safety_resilience_emergency.md#defc-s69-wellbeing) |
 | Youth Seat | *(no plain-terms gloss in source)* | [Source](../../definitions/development_family_care.md#defp34-youth-seat) |

@@ -2,10 +2,10 @@
 
 Auto-generated. Do not edit by hand.
 
-Generated: 2026-12-26T12:35:22+00:00
+Generated: 2026-12-26T12:40:10+00:00
 
 Grouped by Preamble measurement category. **Approved** terms must carry guidepost O/M/A/C measurement and assessment tiers per [doc_architecture.md](../../doc_architecture.md) MEAS-DEF-01.
-Approved progress: **348/348** terms pass tier audit.
+Approved progress: **349/349** terms pass tier audit.
 
 
 ## 3.2 Flourishing
@@ -256,6 +256,7 @@ Approved progress: **348/348** terms pass tier audit.
 | Trustworthiness | approved | full | constituent | `definitions/stewardship_and_trust.md` | yes | pass |
 | Truth (Constitutional Constraint) | approved | full | constituent | `definitions/truth_and_publication.md` | yes | pass |
 | Verifiability | approved | primary_secondary_tertiary | cluster_member | `definitions/transparency_and_audit.md` | yes | pass |
+| Warrant | approved | primary_only | independent | `definitions/privacy_and_information.md` | yes | pass |
 
 ## 3.6 Accountability
 

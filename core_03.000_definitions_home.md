@@ -282,7 +282,7 @@ The letter after `Def.` identifies the band. An apex ID ends in `^`. Within each
 |---|---|
 | [Adoption and transition](definitions/adoption_and_transition.md) | Def.O-I1, Def.O-I2 |
 | [Materiality and scrutiny](definitions/materiality_and_scrutiny.md) | Def.O-I3, Def.O-I4, Def.O-I5, Def.O-I6, Def.O-I7, Def.O-S1 |
-| [Privacy and information](definitions/privacy_and_information.md) | Def.O-I8 |
+| [Privacy and information](definitions/privacy_and_information.md) | Def.O-I8, Def.O-I9 |
 | [Transparency and audit](definitions/transparency_and_audit.md) | Def.O1 |
 | [Truth and publication](definitions/truth_and_publication.md) | Def.O2 |
 
@@ -665,6 +665,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Violation Nature](definitions/standing.md#defa317-violation-nature)
 - [Volitional Integrity](definitions/agency_consent_expression.md#defp45-volitional-integrity)
 - [Voluntary Discontinuation](definitions/system_certification.md#defc-i43-voluntary-discontinuation)
+- [Warrant](definitions/privacy_and_information.md#defo-i9-warrant)
 - [Weapons of Mass Harm](definitions/force_and_coercion.md#defa46-weapons-of-mass-harm)
 - [Wellbeing](definitions/safety_resilience_emergency.md#defc-s69-wellbeing)
 - [Youth Seat](definitions/development_family_care.md#defp34-youth-seat)

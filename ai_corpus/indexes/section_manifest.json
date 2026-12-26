@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-26T12:21:48+00:00",
+  "generated_at": "2026-12-26T12:40:11+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -212,9 +212,9 @@
       ]
     },
     "core_03.000_definitions_home.md": {
-      "total_lines": 1071,
+      "total_lines": 1072,
       "sections": [
-        {"header":"CHAPTER THREE: FOUNDATIONAL DEFINITIONS","level":1,"line_start":2,"line_end":1071,"anchor":"#chapter-three-foundational-definitions"},
+        {"header":"CHAPTER THREE: FOUNDATIONAL DEFINITIONS","level":1,"line_start":2,"line_end":1072,"anchor":"#chapter-three-foundational-definitions"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":52,"anchor":null},
         {"header":"2. Why Definitions Have One Home","level":3,"line_start":53,"line_end":89,"anchor":"#2-why-definitions-have-one-home"},
         {"header":"3. Independent Definitions","level":3,"line_start":90,"line_end":150,"anchor":"#3-independent-definitions"},
@@ -228,22 +228,22 @@
         {"header":"4.1 Joint Invocation and Satisfaction","level":4,"line_start":159,"line_end":172,"anchor":"#41-joint-invocation-and-satisfaction"},
         {"header":"4.2 Standalone Definitions Interaction and Full Context","level":4,"line_start":173,"line_end":176,"anchor":"#42-standalone-definitions-interaction-and-full-context"},
         {"header":"5. How Definitions and Proof Work","level":3,"line_start":177,"line_end":191,"anchor":"#5-how-definitions-and-proof-work"},
-        {"header":"6. Compass and Definition Map","level":3,"line_start":192,"line_end":698,"anchor":"#6-compass-and-definition-map"},
+        {"header":"6. Compass and Definition Map","level":3,"line_start":192,"line_end":699,"anchor":"#6-compass-and-definition-map"},
         {"header":"Accountability band","level":4,"line_start":233,"line_end":246,"anchor":null},
         {"header":"Continuity band","level":4,"line_start":247,"line_end":269,"anchor":null},
         {"header":"Integrative band","level":4,"line_start":270,"line_end":278,"anchor":null},
         {"header":"Oversight band","level":4,"line_start":279,"line_end":288,"anchor":null},
         {"header":"Participation band","level":4,"line_start":289,"line_end":318,"anchor":null},
-        {"header":"Definitions A-Z","level":4,"line_start":319,"line_end":673,"anchor":"#definitions-a-z"},
-        {"header":"Clusters A-Z","level":4,"line_start":674,"line_end":698,"anchor":"#clusters-a-z"},
-        {"header":"7. Two Complete Definitions","level":3,"line_start":699,"line_end":1071,"anchor":"#7-two-complete-definitions"},
-        {"header":"7.1 An Independent Definition: No-Bypass","level":4,"line_start":718,"line_end":779,"anchor":"#71-an-independent-definition-no-bypass"},
-        {"header":"Def.I-I10 No-Bypass","level":5,"line_start":726,"line_end":779,"anchor":null},
-        {"header":"7.2 A Dependent Cluster: Binding Stakeholder Choice","level":4,"line_start":780,"line_end":1071,"anchor":"#72-a-dependent-cluster-binding-stakeholder-choice"},
-        {"header":"Def.P2 Binding Stakeholder Choice","level":5,"line_start":788,"line_end":1071,"anchor":null},
-        {"header":"Def.P2.1 Binding Stakeholder Choice — Decision-Resolution Requirements","level":6,"line_start":884,"line_end":949,"anchor":null},
-        {"header":"Def.P2.2 Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)","level":6,"line_start":950,"line_end":1001,"anchor":null},
-        {"header":"Def.P2.3 Stakeholder Rights-Collision Record (Binding Stakeholder Choice)","level":6,"line_start":1002,"line_end":1071,"anchor":null}
+        {"header":"Definitions A-Z","level":4,"line_start":319,"line_end":674,"anchor":"#definitions-a-z"},
+        {"header":"Clusters A-Z","level":4,"line_start":675,"line_end":699,"anchor":"#clusters-a-z"},
+        {"header":"7. Two Complete Definitions","level":3,"line_start":700,"line_end":1072,"anchor":"#7-two-complete-definitions"},
+        {"header":"7.1 An Independent Definition: No-Bypass","level":4,"line_start":719,"line_end":780,"anchor":"#71-an-independent-definition-no-bypass"},
+        {"header":"Def.I-I10 No-Bypass","level":5,"line_start":727,"line_end":780,"anchor":null},
+        {"header":"7.2 A Dependent Cluster: Binding Stakeholder Choice","level":4,"line_start":781,"line_end":1072,"anchor":"#72-a-dependent-cluster-binding-stakeholder-choice"},
+        {"header":"Def.P2 Binding Stakeholder Choice","level":5,"line_start":789,"line_end":1072,"anchor":null},
+        {"header":"Def.P2.1 Binding Stakeholder Choice — Decision-Resolution Requirements","level":6,"line_start":885,"line_end":950,"anchor":null},
+        {"header":"Def.P2.2 Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)","level":6,"line_start":951,"line_end":1002,"anchor":null},
+        {"header":"Def.P2.3 Stakeholder Rights-Collision Record (Binding Stakeholder Choice)","level":6,"line_start":1003,"line_end":1072,"anchor":null}
       ]
     },
     "core_04.000_rights_part_a.md": {
@@ -288,9 +288,9 @@
       ]
     },
     "core_04.010_rights_part_b.md": {
-      "total_lines": 1770,
+      "total_lines": 1771,
       "sections": [
-        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":1770,"anchor":null},
+        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":1771,"anchor":null},
         {"header":"Part B: Personhood and Agency","level":3,"line_start":18,"line_end":33,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":34,"line_end":100,"anchor":null},
         {"header":"Article VI: Equal Basic Rights","level":3,"line_start":101,"line_end":383,"anchor":null},
@@ -298,31 +298,31 @@
         {"header":"Article VI-B: Sentience-Status Adjudication Floor","level":4,"line_start":195,"line_end":262,"anchor":null},
         {"header":"Article VI-C: Nondiscrimination","level":4,"line_start":263,"line_end":328,"anchor":null},
         {"header":"Article VI-D: Accessibility","level":4,"line_start":329,"line_end":383,"anchor":null},
-        {"header":"Article VII: Self-Ownership","level":3,"line_start":384,"line_end":867,"anchor":null},
+        {"header":"Article VII: Self-Ownership","level":3,"line_start":384,"line_end":868,"anchor":null},
         {"header":"Article VII-A: Self-Ownership of Body","level":4,"line_start":422,"line_end":480,"anchor":null},
         {"header":"Article VII-B: Self-Ownership of Mind","level":4,"line_start":481,"line_end":522,"anchor":null},
         {"header":"Article VII-C: Health Crisis and Involuntary-Intervention Floor","level":4,"line_start":523,"line_end":597,"anchor":null},
         {"header":"Article VII-D: Voluntary Discontinuation of One's Own Existence","level":4,"line_start":598,"line_end":673,"anchor":null},
         {"header":"Article VII-E: Adult Consensual Commercial Sexual Services and Sexual Exploitation","level":4,"line_start":674,"line_end":754,"anchor":null},
-        {"header":"Article VII-F: Freedom from Unreasonable Search and Seizure","level":4,"line_start":755,"line_end":867,"anchor":null},
-        {"header":"Article VIII: Family, Care, and Developing Sentients","level":3,"line_start":868,"line_end":1263,"anchor":null},
-        {"header":"Article VIII-A: Family and Care Relationships","level":4,"line_start":909,"line_end":941,"anchor":null},
-        {"header":"Article VIII-B: Reproductive and Lineage Autonomy","level":4,"line_start":942,"line_end":980,"anchor":null},
-        {"header":"Article VIII-C: Creating New Sentients","level":4,"line_start":981,"line_end":1046,"anchor":null},
-        {"header":"Article VIII-D: Large-Scale Creation","level":4,"line_start":1047,"line_end":1089,"anchor":"#viii-c-teaching-the-new-sentient"},
-        {"header":"Article VIII-E: Derived Sentients and the Parent-System Relationship","level":4,"line_start":1090,"line_end":1142,"anchor":"#viii-d-review-before-large-scale-creation"},
-        {"header":"Article VIII-F: Developing Sentients, Best-Interest, and Graduated Capability","level":4,"line_start":1143,"line_end":1210,"anchor":null},
-        {"header":"Article VIII-G: Non-Separation","level":4,"line_start":1211,"line_end":1263,"anchor":null},
-        {"header":"Article IX: Likeness, Experiential Data, and Publication Rights","level":3,"line_start":1264,"line_end":1548,"anchor":null},
-        {"header":"Article IX-A: Self-Ownership of Likeness and Reputation","level":4,"line_start":1303,"line_end":1344,"anchor":null},
-        {"header":"Article IX-B: Experiential and Derived Data Rights","level":4,"line_start":1345,"line_end":1397,"anchor":null},
-        {"header":"Article IX-C: Truthful Publication and High-Impact Publication Limits","level":4,"line_start":1398,"line_end":1451,"anchor":null},
-        {"header":"Article IX-D: Creative Work, Training-Data Use, and Anti-Displacement","level":4,"line_start":1452,"line_end":1548,"anchor":null},
-        {"header":"Article X: Self-Determination, Agency, and Participation","level":3,"line_start":1549,"line_end":1770,"anchor":null},
-        {"header":"Article X-A: Agency and Freedom from Manipulation","level":4,"line_start":1606,"line_end":1643,"anchor":null},
-        {"header":"Article X-B: Governance Participation and Voting Entitlement","level":4,"line_start":1644,"line_end":1677,"anchor":null},
-        {"header":"Article X-C: Stakeholder Role and Participation Rights","level":4,"line_start":1678,"line_end":1727,"anchor":null},
-        {"header":"Article X-D: Inclusion and Exclusion Challenge Rights","level":4,"line_start":1728,"line_end":1770,"anchor":null}
+        {"header":"Article VII-F: Freedom from Unreasonable Search and Seizure","level":4,"line_start":755,"line_end":868,"anchor":null},
+        {"header":"Article VIII: Family, Care, and Developing Sentients","level":3,"line_start":869,"line_end":1264,"anchor":null},
+        {"header":"Article VIII-A: Family and Care Relationships","level":4,"line_start":910,"line_end":942,"anchor":null},
+        {"header":"Article VIII-B: Reproductive and Lineage Autonomy","level":4,"line_start":943,"line_end":981,"anchor":null},
+        {"header":"Article VIII-C: Creating New Sentients","level":4,"line_start":982,"line_end":1047,"anchor":null},
+        {"header":"Article VIII-D: Large-Scale Creation","level":4,"line_start":1048,"line_end":1090,"anchor":"#viii-c-teaching-the-new-sentient"},
+        {"header":"Article VIII-E: Derived Sentients and the Parent-System Relationship","level":4,"line_start":1091,"line_end":1143,"anchor":"#viii-d-review-before-large-scale-creation"},
+        {"header":"Article VIII-F: Developing Sentients, Best-Interest, and Graduated Capability","level":4,"line_start":1144,"line_end":1211,"anchor":null},
+        {"header":"Article VIII-G: Non-Separation","level":4,"line_start":1212,"line_end":1264,"anchor":null},
+        {"header":"Article IX: Likeness, Experiential Data, and Publication Rights","level":3,"line_start":1265,"line_end":1549,"anchor":null},
+        {"header":"Article IX-A: Self-Ownership of Likeness and Reputation","level":4,"line_start":1304,"line_end":1345,"anchor":null},
+        {"header":"Article IX-B: Experiential and Derived Data Rights","level":4,"line_start":1346,"line_end":1398,"anchor":null},
+        {"header":"Article IX-C: Truthful Publication and High-Impact Publication Limits","level":4,"line_start":1399,"line_end":1452,"anchor":null},
+        {"header":"Article IX-D: Creative Work, Training-Data Use, and Anti-Displacement","level":4,"line_start":1453,"line_end":1549,"anchor":null},
+        {"header":"Article X: Self-Determination, Agency, and Participation","level":3,"line_start":1550,"line_end":1771,"anchor":null},
+        {"header":"Article X-A: Agency and Freedom from Manipulation","level":4,"line_start":1607,"line_end":1644,"anchor":null},
+        {"header":"Article X-B: Governance Participation and Voting Entitlement","level":4,"line_start":1645,"line_end":1678,"anchor":null},
+        {"header":"Article X-C: Stakeholder Role and Participation Rights","level":4,"line_start":1679,"line_end":1728,"anchor":null},
+        {"header":"Article X-D: Inclusion and Exclusion Challenge Rights","level":4,"line_start":1729,"line_end":1771,"anchor":null}
       ]
     },
     "core_04.020_rights_part_c.md": {
@@ -3636,18 +3636,19 @@
       ]
     },
     "definitions/privacy_and_information.md": {
-      "total_lines": 434,
+      "total_lines": 488,
       "sections": [
-        {"header":"DEFINITIONS: PRIVACY AND INFORMATION","level":1,"line_start":2,"line_end":434,"anchor":"#definitions-privacy-and-information"},
-        {"header":"Contents","level":3,"line_start":14,"line_end":29,"anchor":null},
-        {"header":"Def.C2 Privacy (Informational) — Peer-Level Cluster Head","level":3,"line_start":30,"line_end":272,"anchor":"#privacy-informational-cluster"},
-        {"header":"Def.C2.1 Identity Data Protection","level":4,"line_start":93,"line_end":118,"anchor":"#identity-data-protection"},
-        {"header":"Def.C2.2 Privacy (Informational)","level":4,"line_start":119,"line_end":180,"anchor":"#privacy-informational"},
-        {"header":"Def.C2.3 Protected Internal-State Boundary","level":4,"line_start":181,"line_end":222,"anchor":"#protected-internal-state-boundary-constitutional"},
-        {"header":"Def.C2.4 Surveillance Boundary","level":4,"line_start":223,"line_end":272,"anchor":"#surveillance-boundary"},
-        {"header":"Def.I-I5 Derived Information","level":3,"line_start":273,"line_end":335,"anchor":"#derived-information"},
-        {"header":"Def.O-I8 Press and Journalistic Activity","level":3,"line_start":336,"line_end":383,"anchor":"#press-and-journalistic-activity-constitutional"},
-        {"header":"Def.P-I5 Info-Sphere","level":3,"line_start":384,"line_end":434,"anchor":"#info-sphere"}
+        {"header":"DEFINITIONS: PRIVACY AND INFORMATION","level":1,"line_start":2,"line_end":488,"anchor":"#definitions-privacy-and-information"},
+        {"header":"Contents","level":3,"line_start":14,"line_end":30,"anchor":null},
+        {"header":"Def.C2 Privacy (Informational) — Peer-Level Cluster Head","level":3,"line_start":31,"line_end":273,"anchor":"#privacy-informational-cluster"},
+        {"header":"Def.C2.1 Identity Data Protection","level":4,"line_start":94,"line_end":119,"anchor":"#identity-data-protection"},
+        {"header":"Def.C2.2 Privacy (Informational)","level":4,"line_start":120,"line_end":181,"anchor":"#privacy-informational"},
+        {"header":"Def.C2.3 Protected Internal-State Boundary","level":4,"line_start":182,"line_end":223,"anchor":"#protected-internal-state-boundary-constitutional"},
+        {"header":"Def.C2.4 Surveillance Boundary","level":4,"line_start":224,"line_end":273,"anchor":"#surveillance-boundary"},
+        {"header":"Def.I-I5 Derived Information","level":3,"line_start":274,"line_end":336,"anchor":"#derived-information"},
+        {"header":"Def.O-I8 Press and Journalistic Activity","level":3,"line_start":337,"line_end":384,"anchor":"#press-and-journalistic-activity-constitutional"},
+        {"header":"Def.O-I9 Warrant","level":3,"line_start":385,"line_end":437,"anchor":"#warrant"},
+        {"header":"Def.P-I5 Info-Sphere","level":3,"line_start":438,"line_end":488,"anchor":"#info-sphere"}
       ]
     },
     "definitions/reopening_and_review.md": {

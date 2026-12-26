@@ -202,7 +202,7 @@ An inspector may enter an institution's workplace to look for danger under [Arti
 Entry depends on the kind of place:
 
 - **Workplaces and public places:** an inspector may enter at reasonable times, with or without notice, and at any time on a credible report of immediate danger.
-- **Homes:** an inspector enters a home only for one of the three reasons in [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*): consent, a forum's approval in advance, or an immediate danger of death or serious injury. Work done in a home does not open the home.
+- **Homes:** an inspector enters a home only for one of the three reasons in [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*): consent, an immediate danger of death or serious injury, or a [warrant](definitions/privacy_and_information.md#defo-i9-warrant). Work done in a home does not open the home.
 
 <a id="52-how-an-inspector-acts"></a>
 #### 5.2 How an Inspector Acts
