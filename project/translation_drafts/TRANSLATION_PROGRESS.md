@@ -24,6 +24,8 @@ Subcore 12-C consequence orders and dissolution is fully drafted in [Subcore 12-
 
 Chapter Seventeen forum families, escalation, timely resolution, and support is partially drafted in [Chapter Seventeen forum families, escalation, timely resolution, and support](2026-12-26/ch17_forum_families_escalation_timeliness_support/README.md).
 
+Subcore 17-A shared technical standards is fully drafted in [Subcore 17-A shared technical standards](2026-12-26/ch17a_shared_technical_standards/README.md).
+
 Subcore 16-B forum case seats and contest routing is fully drafted in [Subcore 16-B forum case seats and contest routing](2026-12-26/ch16b_forum_case_seats_contest_routing/README.md).
 
 Subcore 16-A forum intake and default venue is fully drafted in [Subcore 16-A forum intake and default venue](2026-12-26/ch16a_forum_intake_default_venue/README.md).

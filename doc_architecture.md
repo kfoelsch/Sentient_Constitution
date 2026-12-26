@@ -1754,9 +1754,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2511:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md) (base commit `38bc5a907`). Entries retain their original wording.
 
-**Historical moves 2481–2519:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2519_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2519_ARCHIVED_2026-12-26.md) (base commit `bc0f12954`). Entries retain their original wording.
-
-**Two thousand five hundred and twentieth move (Draft Subcore 12-C consequence orders and dissolution, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings chapter, 1, 2, 3, 4, 5 of [Subcore 12-C consequence orders and dissolution](project/translation_drafts/2026-12-25/ch12c_consequence_orders_dissolution/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+**Historical moves 2481–2520:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2520_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2520_ARCHIVED_2026-12-26.md) (base commit `04051ab79`). Entries retain their original wording.
 
 **Two thousand five hundred and twenty-first move (Draft Subcore 12-C consequence orders and dissolution, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 6, 7 of [Subcore 12-C consequence orders and dissolution](project/translation_drafts/2026-12-25/ch12c_consequence_orders_dissolution/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
@@ -1883,5 +1881,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand five hundred and sixty-eighth move (Draft Chapter Seventeen forum families, escalation, timely resolution, and support, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings chapter, 1, 2, 3, 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7 of [Chapter Seventeen forum families, escalation, timely resolution, and support](project/translation_drafts/2026-12-26/ch17_forum_families_escalation_timeliness_support/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand five hundred and sixty-ninth move (Draft Chapter Seventeen forum families, escalation, timely resolution, and support, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 4, ways-a-matter-moves-between-forums, family-to-family-escalation of [Chapter Seventeen forum families, escalation, timely resolution, and support](project/translation_drafts/2026-12-26/ch17_forum_families_escalation_timeliness_support/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Corrected untranslated linked labels and trace captions in the earlier draft checkpoint. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and seventieth move (Draft Subcore 17-A shared technical standards, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings chapter, 1, 2, 3, 4, 5, 6 of [Subcore 17-A shared technical standards](project/translation_drafts/2026-12-26/ch17a_shared_technical_standards/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Next file:** [README.md](README.md)
