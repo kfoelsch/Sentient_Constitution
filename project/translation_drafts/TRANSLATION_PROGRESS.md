@@ -30,6 +30,8 @@ Subcore 12-C consequence orders and dissolution is fully drafted in [Subcore 12-
 
 Subcore 19-A special enforcement is partially drafted in [Subcore 19-A special enforcement](2026-12-26/ch19a_special_enforcement/README.md). The introduction and §§1, 2, 3.4, 5.1, and 6 have unreviewed drafts in all 19 languages.
 
+Subcore 20-F binding collective choice is fully drafted in [Subcore 20-F binding collective choice](2026-12-26/ch20f_binding_collective_choice/README.md). Drafts remain unreviewed and unpublished.
+
 Subcore 20-E role holders and interpretive bodies is fully drafted in [Subcore 20-E role holders and interpretive bodies](2026-12-26/ch20e_role_holders_interpretive_bodies/README.md). Drafts remain unreviewed and unpublished.
 
 Subcore 20-D sortition integrity is fully drafted in [Subcore 20-D sortition integrity](2026-12-26/ch20d_sortition_integrity/README.md). Drafts remain unreviewed and unpublished.

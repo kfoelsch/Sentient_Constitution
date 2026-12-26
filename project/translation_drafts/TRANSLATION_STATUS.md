@@ -4,8 +4,8 @@ Generated from current English sources and recorded draft coverage. Refresh with
 
 ## At a glance
 
-- Source files: 133 · Complete 26 · Partial 25 · Recheck 0 · No tracked draft 82
-- Current complete draft units: 16549/52478 (31.5%; heading × language); partial 19, stale 1387, invalid 0, missing 34523, other/duplicate 0
+- Source files: 133 · Complete 27 · Partial 25 · Recheck 0 · No tracked draft 81
+- Current complete draft units: 16682/52478 (31.8%; heading × language); partial 19, stale 1387, invalid 0, missing 34390, other/duplicate 0
 - Files with source or draft reconciliation flags: 21
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -39,7 +39,7 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 17 · Chapter Seventeen: Forum Families, Escalation, Timely Resolution, And Support | 5 | 2 | 3 | 0 | 0 | 1311/1539 | 3 |
 | 18 · Chapter Eighteen: Assemblies | 2 | 2 | 0 | 0 | 0 | 1007/1007 | 0 |
 | 19 · Chapter Nineteen: Enforcement | 8 | 1 | 1 | 0 | 6 | 361/2717 | 0 |
-| 20 · Chapter Twenty: Constitutional Contract, Legitimacy, Authorization, And Stewardship | 8 | 6 | 0 | 0 | 2 | 1368/1786 | 0 |
+| 20 · Chapter Twenty: Constitutional Contract, Legitimacy, Authorization, And Stewardship | 8 | 7 | 0 | 0 | 1 | 1501/1786 | 0 |
 | 21 · Chapter Twenty-One: Non-Regression And Substantive Amendment Validity | 2 | 0 | 0 | 0 | 2 | 0/323 | 0 |
 | 22 · Chapter Twenty-Two: Amendment, Ratification, And Procedural Validity | 1 | 0 | 0 | 0 | 1 | 0/646 | 0 |
 | 23 · Chapter Twenty-Three: Expansion, Supremacy, And External Legal Orders | 1 | 0 | 0 | 0 | 1 | 0/285 | 0 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 871 | 1 | 73 | 1817 | 0 |
-| Bengali (bn) | 871 | 1 | 73 | 1817 | 0 |
-| Spanish (es) | 871 | 1 | 73 | 1817 | 0 |
-| Persian (fa) | 871 | 1 | 73 | 1817 | 0 |
-| French (fr) | 871 | 1 | 73 | 1817 | 0 |
-| Hindi (hi) | 871 | 1 | 73 | 1817 | 0 |
-| Indonesian (id) | 871 | 1 | 73 | 1817 | 0 |
-| Japanese (ja) | 871 | 1 | 73 | 1817 | 0 |
-| Korean (ko) | 871 | 1 | 73 | 1817 | 0 |
-| Marathi (mr) | 871 | 1 | 73 | 1817 | 0 |
-| Portuguese (pt) | 871 | 1 | 73 | 1817 | 0 |
-| Russian (ru) | 871 | 1 | 73 | 1817 | 0 |
-| Tamil (ta) | 871 | 1 | 73 | 1817 | 0 |
-| Telugu (te) | 871 | 1 | 73 | 1817 | 0 |
-| Thai (th) | 871 | 1 | 73 | 1817 | 0 |
-| Turkish (tr) | 871 | 1 | 73 | 1817 | 0 |
-| Urdu (ur) | 871 | 1 | 73 | 1817 | 0 |
-| Vietnamese (vi) | 871 | 1 | 73 | 1817 | 0 |
-| Chinese (zh) | 871 | 1 | 73 | 1817 | 0 |
+| Arabic (ar) | 878 | 1 | 73 | 1810 | 0 |
+| Bengali (bn) | 878 | 1 | 73 | 1810 | 0 |
+| Spanish (es) | 878 | 1 | 73 | 1810 | 0 |
+| Persian (fa) | 878 | 1 | 73 | 1810 | 0 |
+| French (fr) | 878 | 1 | 73 | 1810 | 0 |
+| Hindi (hi) | 878 | 1 | 73 | 1810 | 0 |
+| Indonesian (id) | 878 | 1 | 73 | 1810 | 0 |
+| Japanese (ja) | 878 | 1 | 73 | 1810 | 0 |
+| Korean (ko) | 878 | 1 | 73 | 1810 | 0 |
+| Marathi (mr) | 878 | 1 | 73 | 1810 | 0 |
+| Portuguese (pt) | 878 | 1 | 73 | 1810 | 0 |
+| Russian (ru) | 878 | 1 | 73 | 1810 | 0 |
+| Tamil (ta) | 878 | 1 | 73 | 1810 | 0 |
+| Telugu (te) | 878 | 1 | 73 | 1810 | 0 |
+| Thai (th) | 878 | 1 | 73 | 1810 | 0 |
+| Turkish (tr) | 878 | 1 | 73 | 1810 | 0 |
+| Urdu (ur) | 878 | 1 | 73 | 1810 | 0 |
+| Vietnamese (vi) | 878 | 1 | 73 | 1810 | 0 |
+| Chinese (zh) | 878 | 1 | 73 | 1810 | 0 |
 
 ## Published translations and review
 
@@ -344,7 +344,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | [SUBCORE 20-C: VOTING ENTITLEMENT](../../subcore_20.030_voting_entitlement.md) | complete | 209/209 | [coverage](2026-12-26/ch20c_voting_entitlement/coverage.json) |
 | [SUBCORE 20-D: SORTITION INTEGRITY](../../subcore_20.040_sortition_integrity.md) | complete | 133/133 | [coverage](2026-12-26/ch20d_sortition_integrity/coverage.json) |
 | [SUBCORE 20-E: ROLE HOLDERS AND INTERPRETIVE BODIES](../../subcore_20.050_role_holders_interpretive_bodies.md) | complete | 114/114 | [coverage](2026-12-26/ch20e_role_holders_interpretive_bodies/coverage.json) |
-| [SUBCORE 20-F: BINDING COLLECTIVE CHOICE](../../subcore_20.060_binding_collective_choice.md) | untracked | 0/133 | — |
+| [SUBCORE 20-F: BINDING COLLECTIVE CHOICE](../../subcore_20.060_binding_collective_choice.md) | complete | 133/133 | [coverage](2026-12-26/ch20f_binding_collective_choice/coverage.json) |
 | [SUBCORE 20-G: PUBLIC FUNCTION HANDOVER](../../subcore_20.070_public_function_handover.md) | untracked | 0/285 | — |
 
 </details>

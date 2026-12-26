@@ -1,0 +1,33 @@
+<!-- locale: es -->
+<!-- source-file-sha256: 6e18d07605233cde0b1c35820ce3c4d4b378942d3db1e33ed8c3c30df5dddcd2 -->
+<!-- canonical-section-sha256: 692ee477d63d9316b22f6b520c786212fc3f28e5bd46e72f7ccea0f8d14ad133 -->
+<!-- source-title: 4. Decision-Resolution Requirements for Binding Stakeholder Choice -->
+<!-- source-anchor: #4-decision-resolution-requirements-for-binding-stakeholder-choice -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="4-decision-resolution-requirements-for-binding-stakeholder-choice"></a>
+### 4. Requisitos de resolución de decisiones para la elección vinculante de las partes interesadas
+<details>
+<summary><strong><span style="color: #2563eb;">Trazabilidad</span></strong></summary>
+
+- Referencia anterior: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+- Leer con: [Def.P2 Binding Stakeholder Choice](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice).
+
+</details>
+
+<br>
+
+*En términos sencillos: las decisiones colectivas importantes necesitan un proceso real. Primero se escucha a los afectados, se publica la ponderación, se tratan abiertamente los conflictos de derechos, las emergencias son limitadas y temporales y cabe reabrir si la realidad diverge del plan.*
+
+Cuando un desacuerdo material exige una **elección vinculante de las partes interesadas** dentro de un sistema, institución o dominio delimitado ya autorizado, el proceso debe cumplir las siguientes definiciones del Capítulo Tres, donde residen la especificación operativa y la descomposición O/M/A/C.
+
+- **Secuencia estructurada, deliberación local primero, evaluación plural, reapertura:** [Binding Stakeholder Choice — Decision-Resolution Requirements](definitions/collective_choice_and_association.md#binding-collective-choice-decision-resolution-process).
+- **Representación y límites de peso:** [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](definitions/collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice), también citado en [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility).
+- **Conflictos de derechos:** [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](definitions/collective_choice_and_association.md#defp23-stakeholder-rights-collision-record-binding-stakeholder-choice), leído con **Artículo XXX-B** (*Procedimiento de conflicto de derechos y alineación restaurativa*) y [Chapter Two §12.1.5 Constitutional Collision Record](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test).
+- **Excepción de emergencia:** [Emergency Pre-Deliberation Action (Binding Collective Choice)](definitions/safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice), leído con:
+  - [Stakeholder Emergency and Contingency](definitions/safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency),
+  - [Constitutional Emergency and Contingency](definitions/safety_resilience_emergency.md#defc-s51-constitutional-emergency-and-contingency) cuando se trata de autorización de autoridad gobernante,
+  - [Emergency and Contingency](definitions/safety_resilience_emergency.md#defc-s52-emergency-and-contingency) y
+  - **Capítulo Diecisiete §6** (*Medidas de emergencia y carga de continuación*).
+
+<a id="5-charter-pointer-rule"></a>

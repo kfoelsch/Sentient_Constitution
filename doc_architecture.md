@@ -1754,9 +1754,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2511:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md) (base commit `38bc5a907`). Entries retain their original wording.
 
-**Historical moves 2481–2596:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2596_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2596_ARCHIVED_2026-12-26.md) (base commit `eec895a79`). Entries retain their original wording.
-
-**Two thousand five hundred and ninety-seventh move (Draft Chapter Eighteen assemblies, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 8, 8.1, 8.2, 8.3, 8.4 of [Chapter Eighteen assemblies](project/translation_drafts/2026-12-26/ch18_assemblies/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+**Historical moves 2481–2597:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2597_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2597_ARCHIVED_2026-12-26.md) (base commit `3e8f2db2b`). Entries retain their original wording.
 
 **Two thousand five hundred and ninety-eighth move (Danger stops reviewed by technical forums, by LEQU risk class, custodian, asked in session, 2026-12-26, changes meaning).** New [Subcore 7-AA §7.3 Which Forum Reviews It](subcore_07.270_public_inspection_office.md#73-which-forum-reviews-it) sends each danger stop to the technical forum for that kind of danger, in place of "the forum with jurisdiction". The yearly LEQU at risk of the danger itself sets its risk class, on the bands of Subcore 8-A §4.1. The class sets the time for full and repeated review (7, 14, 30, 60, or 90 days, in place of 30 days for all) and the depth of the panel. The first decision stays at three days for every stop, so that a small body stopped by mistake does not wait longer because its danger is small. Matching lines are in Subcore 16-A §7, Chapter Seventeen §3.2, and CF-16.440 §7. Committed.
 
@@ -1863,5 +1861,7 @@ Committed.
 **Two thousand six hundred and forty-fifth move (Draft Subcore 20-E role holders and interpretive bodies, custodian, asked in session, 2026-12-26).** Drafted all six headings of the current English subcore in 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
 
 **Two thousand six hundred and forty-sixth move (Subcore 7 Named parties, symmetric Works-with links, and consistency tracker update, custodian, asked in session, 2026-12-26, changes meaning).** Added standardized **Named parties** entries under Chapter Seven §3.1 to the ten Subcore 7 offices that omitted them (`7-B`, `7-D`, `7-E`, `7-F`, `7-G`, `7-I`, `7-M`, `7-N`, `7-W`, and `7-AA`), symmetrized all `Works with:` links across all thirty-eight offices in [Chapter Seven §7.3 The Offices](core_07.000_independent_bodies.md#73-the-offices), added Subcores `7-O` through `7-AL` to `project/reviews/subcore_consistency_tracker.md`, and removed the five previously signed-off modified files (`subcore_07.020`, `subcore_07.040`, `subcore_07.050`, `subcore_07.060`, and `subcore_07.140`) from `tools/architecture/custodian_signoff.json`. Committed.
+
+**Two thousand six hundred and forty-seventh move (Draft Subcore 20-F binding collective choice, custodian, asked in session, 2026-12-26).** Drafted all seven headings of the current English subcore in 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
 
 **Next file:** [README.md](README.md)
