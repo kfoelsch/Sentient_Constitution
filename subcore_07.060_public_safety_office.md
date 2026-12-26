@@ -228,7 +228,10 @@ The office counts harm of these kinds, even where each cause alone seems minor, 
 - **Combined causes:** factors that together make harm more likely or worse, such as:
   - **Fitness to operate:** intoxication, medication, fatigue, or illness while driving or while using machinery, tools, or a weapon;
   - **Conditions of the work or place:** heat, cold, darkness, noise, weather, or being alone during a hazardous task;
-  - **Substances together:** alcohol with medicines, chemicals that react with each other, or tobacco smoke on top of wildfire smoke; and
+  - **Medicines and substances together:**
+    - **Medicine interactions:** a medicine that becomes harmful, too strong, or too weak when taken with another medicine, a supplement, a food, or alcohol, or with a health condition or pregnancy;
+    - **Birth control that fails:** an unwanted pregnancy after another medicine or supplement stopped birth control from working; and
+    - **Other substances:** chemicals that react with each other, or tobacco smoke on top of wildfire smoke; and
   - **Failures that line up:** faulty equipment together with poor training, missed maintenance, or too few staff.
 - **Shared exposures:** hazards that reach sentients who did not create them, such as:
   - **Smoke:** second-hand smoke and vapor, and smoke from wildfires and other burning;
@@ -244,7 +247,8 @@ The office counts this harm on these terms:
 
 - **Every factor recorded:** the safety record lists each factor known or suspected, and how sure the office is of each. It does not stop at the most obvious one.
 - **No double counting:** harm with several causes is shown under each cause and counted once in the overall total.
-- **Not a finding of fault:** listing a factor does not say who was to blame. One factor, such as a worker's intoxication, never hides another, such as a missing machine guard.
+- **Not a finding of fault:** listing a factor does not say who was to blame. One factor, such as a worker's intoxication, never hides another, such as a missing machine guard. For a medicine interaction, the safety record also says whether a warning was given.
+- **Pregnancy kept private:** pregnancies are counted only from what a sentient chooses to report, or from totals that identify no one. A safety record that shows a pregnancy, or how it ended, is never released in a form that identifies the sentient without their consent, and no forum order overrides this.
 
 <a id="44-what-it-collects"></a>
 #### 4.4 What It Collects
@@ -383,7 +387,7 @@ These rules apply to every report and survey answer:
 <a id="62-when-a-safety-record-identifies-a-sentient"></a>
 #### 6.2 When a Safety Record Identifies a Sentient
 
-A safety record that identifies a sentient is released only on these terms:
+A safety record that identifies a sentient is released only on these terms, and one that shows a pregnancy only as [§4.3.2 How It Is Counted](#432-how-it-is-counted) allows:
 
 - **Release:**
   - **Who may receive it:** the office may release the safety record only under a published rule that states the purpose. The only permitted recipients are:
