@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2531
+# Archived doc_architecture move history: moves 2481–2532
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -75,3 +75,5 @@ Dated records, archives, and translations keep their wording.
 - **One threshold:** the adopter publishes one gift threshold, and one nominal value for the gift register, for all its covered bodies. No covered body or other institution sets its own.
 - **Suggested figure:** the median sentient's daily wage across the adopter, which is also the default until the adopter publishes a threshold. It was the median local daily wage.
 - **Matched text:** [Article XVI-B](../core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) says the same. Committed.
+
+**Two thousand five hundred and thirty-second move (Reasons for a higher gift threshold, custodian, agreed in session, 2026-12-25, changes rules).** Under [Subcore 4-F §6.2 Gift Threshold](../subcore_04.060_integrity_triggers_enforcement.md#62-gift-threshold), an adopter that sets a gift threshold above the suggested figure, the median sentient's daily wage, now publishes its reasons with it, and again at each review that keeps it higher. Committed.
