@@ -22,12 +22,12 @@ Estas reglas fijan la frecuencia de revisión y qué cuenta como demora:
   - **Intervalo provisional:** Un sistema o Institución con certificación provisional usa un intervalo menor fijado por el foro y consignado en el Registro de Caso de Foro. Su auditoría sigue situada en el punto medio del intervalo vigente.
   - **Clase P:** La frecuencia se aplica a un órgano de Clase P solo si publica una Carta de Sistema o Institucional.
   - **Pisos, no techos:** Un documento adoptado puede fijar intervalos menores, nunca mayores. No se altera la reapertura por causa conforme a [Subnúcleo 8-F §4.2 Causas de reapertura](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers), y las fechas de certificación y auditoría siguientes se cuentan desde la última certificación completada.
-  - **Destino de resultados:** Los resultados de auditoría van al foro que los hace cumplir y al registrador de Integridad conforme a [Subcore 10-B §9.2 Integrity Registrar](subcore_10.020_standing_assessment.md#92-integrity-registrar).
+  - **Destino de resultados:** Los resultados de auditoría van al foro que los hace cumplir y al registrador de Integridad conforme a [Subnúcleo 10-B §9.2 Registrador de Integridad](subcore_10.020_standing_assessment.md#92-integrity-registrar).
 - **Piso contra demoras:** Lo siguiente incumple las normas cuando anula previsiblemente derechos, reparaciones o protección oportuna:
   - acumulación diseñada, falta crónica de fondos o admisión inaccesible que impida el acceso práctico al **Artículo XVII-B** (*Derecho a reparación y remedio*);
   - regímenes de demora diseñados para agotar a los reclamantes;
   - demora autogenerada, capas procesales, elección oportunista de foro o fragmentación de registros usadas para prolongar la resolución sin justificación por hitos;
-  - tratar alegaciones como datos de legitimación verificados para ganar tiempo ([Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate));
+  - tratar alegaciones como datos de legitimación verificados para ganar tiempo ([Subnúcleo 10-B §4.5 Control de entradas verificadas](subcore_10.020_standing_assessment.md#45-verified-input-gate));
   - tratar el carácter restringido de pruebas o la disputa sobre acceso a información restringida como razón para una columna más lenta, plazo mayor o continuación (las pruebas restringidas no ralentizan el plazo);
   - [Captura de vías de resolución](definitions/capture_and_resistance.md#capture-of-resolution-pathways) mediante demora, opacidad o sesgo de quien resuelve;
   - tratar un objetivo de volumen, cierre o expediente alcanzado como resolución oportuna mientras continúa el daño objeto del asunto;

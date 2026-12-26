@@ -18,4 +18,4 @@ Uma medida é revista prontamente, termina por padrão e só continua mediante p
 - **Sem normalização:** Medidas de emergência não devem se tornar governança permanente sem:
   - justificativa conforme ao **Capítulo Dois** (**Necessidade** e **Proporcionalidade**);
   - **reautorização independente documentada**;
-  - procedimento de emenda do [Chapter Twenty-Two](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) quando a permanência alteraria esta Constituição, e incorporação do [Capítulo Vinte e Quatro](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) quando vincularia pela primeira vez texto de implementação ao corpus adotado.
+  - procedimento de emenda do [Capítulo Vinte e Dois](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) quando a permanência alteraria esta Constituição, e incorporação do [Capítulo Vinte e Quatro](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) quando vincularia pela primeira vez texto de implementação ao corpus adotado.

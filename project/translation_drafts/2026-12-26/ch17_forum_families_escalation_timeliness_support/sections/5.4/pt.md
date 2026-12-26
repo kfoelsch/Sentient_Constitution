@@ -22,12 +22,12 @@ Estas regras definem a frequência de revisão e o que conta como atraso:
   - **Intervalo provisório:** Um sistema ou Instituição com certificação provisória segue intervalo menor fixado pelo foro e registrado no Registro de Caso de Foro. A auditoria ainda cai no ponto médio do intervalo vigente.
   - **Classe P:** A frequência aplica-se a órgão de Classe P apenas quando publica uma Carta de Sistema ou Institucional.
   - **Pisos, não tetos:** Documento adotado pode fixar intervalos menores, nunca maiores. A reabertura por causa sob [Subnúcleo 8-F §4.2 Gatilhos de reabertura](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) não é afetada, e as próximas datas de certificação e auditoria contam da última certificação concluída.
-  - **Destino dos resultados:** Os resultados da auditoria vão ao foro que os aplica e ao registrador de Integridade sob [Subcore 10-B §9.2 Integrity Registrar](subcore_10.020_standing_assessment.md#92-integrity-registrar).
+  - **Destino dos resultados:** Os resultados da auditoria vão ao foro que os aplica e ao registrador de Integridade sob [Subnúcleo 10-B §9.2 Registrador de Integridade](subcore_10.020_standing_assessment.md#92-integrity-registrar).
 - **Piso contra atrasos:** O seguinte é não conforme quando previsivelmente anula direitos, reparações ou proteção oportuna:
   - acúmulo planejado, subfinanciamento crônico ou entrada inacessível que impeça acesso prático ao **Artigo XVII-B** (*Direito à Reparação e ao Remédio*);
   - regimes de atraso concebidos para esgotar requerentes;
   - atraso autocriado, camadas processuais, escolha oportunista de foro ou fragmentação de registros para prolongar resolução sem justificativa por marcos;
-  - tratar alegações como dados de legitimidade verificados para ganhar tempo ([Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate));
+  - tratar alegações como dados de legitimidade verificados para ganhar tempo ([Subnúcleo 10-B §4.5 Controle de Entradas Verificadas](subcore_10.020_standing_assessment.md#45-verified-input-gate));
   - tratar prova restrita ou disputa de acesso como razão para coluna mais lenta, prazo maior ou continuação (prova restrita não desacelera o prazo);
   - [Captura de vias de resolução](definitions/capture_and_resistance.md#capture-of-resolution-pathways) por atraso, opacidade ou viés do julgador;
   - tratar meta de volume, encerramento ou processo alcançada como resolução oportuna enquanto o dano continua;

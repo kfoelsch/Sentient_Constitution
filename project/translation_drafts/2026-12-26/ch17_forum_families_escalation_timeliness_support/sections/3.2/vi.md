@@ -20,7 +20,7 @@
 - toàn vẹn sách giáo khoa hoặc chương trình;
 - quản trị chuẩn;
 - giảm bất định có giới hạn liên quan phân xử hoặc quy định;
- - quyết định địa vị cảm thụ theo **Điều VI-B** (*Sàn phân xử địa vị cảm thụ*) khi lợi hại chính là đánh giá chỉ báo, bằng chứng chuyên gia hoặc bất định có giới hạn về việc một thực thể có phải **chủ thể cảm thụ** theo **Chương Ba** (*Phân xử địa vị cảm thụ*) hay không.
+- quyết định địa vị cảm thụ theo **Điều VI-B** (*Sàn phân xử địa vị cảm thụ*) khi lợi hại chính là đánh giá chỉ báo, bằng chứng chuyên gia hoặc bất định có giới hạn về việc một thực thể có phải **chủ thể cảm thụ** theo **Chương Ba** (*Phân xử địa vị cảm thụ*) hay không.
 
 **Lưu giữ tiêu chuẩn.** **Lĩnh vực Diễn đàn Kỹ thuật** duy trì các chuẩn có thể xem xét để vận hành các loại đo lường của [Lời nói đầu §2 Tổng quan đo lường](core_00.000_preamble.md#2-measurements-overview) và định nghĩa của [Chương Ba](core_03.000_definitions_home.md#chapter-three-foundational-definitions), gồm chuẩn đánh giá sự thẳng hàng của hệ thống, trong phạm vi hợp pháp:
 - phương pháp đo;
@@ -29,7 +29,7 @@
 - đặc tả kỹ thuật;
 - ngưỡng bằng chứng;
 - chuẩn theo miền.
- - Họ có thể trả lời câu hỏi kỹ thuật cần phán quyết cho **Hồ sơ Chứng nhận Hệ thống hoặc Thể chế**.
+- Họ có thể trả lời câu hỏi kỹ thuật cần phán quyết cho **Hồ sơ Chứng nhận Hệ thống hoặc Thể chế**.
 - Chúng **không** ban xác định thẳng hàng hiến pháp chính thức cuối hay xác nhận đang chạy trừ khi điều khoản khác độc lập gán lợi hại chính đó cho chúng.
 
 <a id="62-shared-standards-and-anti-displacement"></a>

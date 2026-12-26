@@ -22,12 +22,12 @@ Bu kurallar incelemenin sıklığını ve neyin gecikme sayıldığını belirle
   - **Geçici aralık:** Geçici belgelendirmeli sistem veya Kurum, mercinin belirleyip Merci Dava Kaydına yazdığı daha kısa aralığı kullanır. Denetim yine yürürlükteki aralığın ortasındadır.
   - **P Sınıfı:** Sıklık, P Sınıfı organa yalnız Sistem veya Kurum Şartı yayımladığında uygulanır.
   - **Tabanlar, tavanlar değil:** Kabul edilen belge daha kısa aralıklar koyabilir, daha uzun koyamaz. [8-F Alt Çekirdek §4.2 Yeniden Açma Nedenleri](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) uyarınca gerekçeyle yeniden açma etkilenmez ve sonraki belgelendirme ile denetim tarihleri son tamamlanan belgelendirmeden hesaplanır.
-  - **Sonuçların yeri:** Denetim sonuçları bunları uygulayan mercie ve [Subcore 10-B §9.2 Integrity Registrar](subcore_10.020_standing_assessment.md#92-integrity-registrar) uyarınca Bütünlük sicil görevlisine gider.
+  - **Sonuçların yeri:** Denetim sonuçları bunları uygulayan mercie ve [Alt çekirdek 10-B §9.2 Bütünlük Sicil Görevlisi](subcore_10.020_standing_assessment.md#92-integrity-registrar) uyarınca Bütünlük sicil görevlisine gider.
 - **Gecikme Karşıtı Taban:** Aşağıdakiler hakları, giderimi veya zamanında korumayı öngörülebilir biçimde etkisiz kıldığında uyumsuzdur:
   - **Madde XVII-B** (*Giderim ve Çözüm Hakkı*) kapsamındaki fiili erişimi engelleyen tasarlanmış yığılma, kronik finansman eksikliği veya erişilemez giriş;
   - başvuranları tüketmek için tasarlanan gecikme düzenleri;
   - aşamalarla gerekçelendirilmeden çözümü uzatmak için kullanılan öz kaynaklı gecikme, usul katmanları, merci arayışı veya kayıt parçalama;
-  - zaman kazanmak için iddiaları doğrulanmış ehliyet girdisi saymak ([Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate));
+  - zaman kazanmak için iddiaları doğrulanmış ehliyet girdisi saymak ([Alt çekirdek 10-B §4.5 Doğrulanmış Girdi Eşiği](subcore_10.020_standing_assessment.md#45-verified-input-gate));
   - kısıtlı kanıtı veya erişim uyuşmazlığını daha yavaş sütun, uzun süre ya da sürdürme gerekçesi saymak (kısıtlı kanıt süreyi yavaşlatmaz);
   - gecikme, kapalılık veya karar verici yanlılığıyla [Çözüm yollarının ele geçirilmesi](definitions/capture_and_resistance.md#capture-of-resolution-pathways);
   - zararın sürdüğü sırada karşılanan iş hacmi, kapanış veya dosya hedefini zamanında çözüm saymak;

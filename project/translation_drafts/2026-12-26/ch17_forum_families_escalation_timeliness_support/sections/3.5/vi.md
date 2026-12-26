@@ -19,7 +19,7 @@
 - toàn vẹn thủ tục và quản trị liên quan.
 - Gồm lỗi toàn vẹn theo **mẫu** hoặc **hệ thống** giữa các thể chế khi đo ô tác động ở **Chương Mười**, ACMD tương ứng ở **Chương Mười bốn** cho hồ sơ ô 7–9 hoặc thi hành **Sàn Quyền** phụ thuộc kết luận đó.
 - Cũng gồm **chứng nhận chính thức về sự phù hợp hiến pháp** hoặc **xác nhận sự phù hợp liên tục** cho hệ thống và thể chế, và việc chỉ định theo **Chương Mười bốn** là lợi hại **chính**, theo **Chương Mười sáu mục 3**.
-- Cũng gồm **năng lực** của thể chế công, gồm khiếu nại thiếu năng lực theo [Chương Mười Sáu §6.5 Thiếu Năng lực được Xem xét Ngoài Cơ quan Thiếu Nguồn lực](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body) và việc chuyển giao kéo dài các chức năng công theo [Chương Hai Mươi §8 Tính liên tục của Chức năng Công và Bàn giao](core_20.000_governance.md#8-continuity-of-public-functions-and-handover).
+- Cũng gồm **năng lực** của thể chế công, gồm khiếu nại thiếu năng lực theo [Chương Mười Sáu §6.5 Sự cố Năng lực được Xét ngoài Cơ quan Thiếu nguồn lực](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body) và việc chuyển giao kéo dài các chức năng công theo [Chương Hai Mươi §8 Duy trì Chức năng Công và Bàn giao](core_20.000_governance.md#8-continuity-of-public-functions-and-handover).
 
 **Việc minh họa.** Họ này gồm tranh về:
 - toàn vẹn chức, quy trình, hoặc đường tranh biện;

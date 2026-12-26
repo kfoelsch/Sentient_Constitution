@@ -19,7 +19,7 @@
 - l’intégrité de procédure et de gouvernance connexe.
 - Cela inclut les défaillances d'intégrité **récurrentes** ou **systémiques** entre institutions lorsque la mesure de la case d'impact du **chapitre dix**, l'ACMD correspondante du **chapitre quatorze** pour un dossier des cases 7–9 ou l'application du **socle des droits** dépend de cette décision.
 - Cela inclut aussi la **certification officielle d'alignement constitutionnel** ou la **validation continue de l'alignement** des systèmes et institutions, et une désignation du **chapitre quatorze** comme enjeu **primaire**, selon le **chapitre seize, section 3**.
-- Cela inclut aussi la **capacité** des institutions publiques : demandes pour défaut de capacité selon [Chapitre seize §6.5 La défaillance de capacité est examinée hors de l’organisme privé de ressources](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body) et transferts chroniques de fonctions publiques selon [Chapitre vingt §8 Continuité des fonctions publiques et passation](core_20.000_governance.md#8-continuity-of-public-functions-and-handover).
+- Cela inclut aussi la **capacité** des institutions publiques : demandes pour défaut de capacité selon [Chapitre Seize §6.5 La défaillance de capacité est examinée hors de l’organe privé de ressources](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body) et transferts chroniques de fonctions publiques selon [Chapitre Vingt §8 Continuité des fonctions publiques et passation](core_20.000_governance.md#8-continuity-of-public-functions-and-handover).
 
 **Affaires illustratives.** Cette famille inclut les contestations portant sur :
 - l’intégrité de la charge, du processus, ou des voies de contestation ;

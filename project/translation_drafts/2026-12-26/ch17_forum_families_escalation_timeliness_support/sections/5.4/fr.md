@@ -22,12 +22,12 @@ Ces règles fixent la fréquence des examens et ce qui compte comme retard :
   - **Intervalle provisoire :** Un système ou une Institution à certification provisoire suit un intervalle plus court fixé par le forum et consigné au dossier d’affaire. Son audit reste au milieu de l’intervalle en vigueur.
   - **Classe P :** La fréquence ne s’applique à un organe de classe P que s’il publie une Charte du système ou institutionnelle.
   - **Socles, non plafonds :** Un document adopté peut fixer des intervalles plus courts, jamais plus longs. La réouverture pour cause selon [Sous-noyau 8-F §4.2 Motifs de réouverture](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) reste inchangée, et les dates suivantes de certification et d’audit partent de la dernière certification achevée.
-  - **Destination des résultats :** Les résultats d’audit vont au forum qui les applique et au registraire d’Intégrité selon [Subcore 10-B §9.2 Integrity Registrar](subcore_10.020_standing_assessment.md#92-integrity-registrar).
+  - **Destination des résultats :** Les résultats d’audit vont au forum qui les applique et au registraire d’Intégrité selon [Sous-noyau 10-B §9.2 Registraire d’intégrité](subcore_10.020_standing_assessment.md#92-integrity-registrar).
 - **Socle contre les retards :** Les pratiques suivantes sont non conformes lorsqu’elles annulent de façon prévisible les droits, recours ou protections en temps utile :
   - arriéré organisé, sous-financement chronique ou accueil inaccessible empêchant l’accès pratique à l’**Article XVII-B** (*Droit à réparation et recours*) ;
   - régimes de retard conçus pour épuiser les demandeurs ;
   - retard créé par soi-même, empilement procédural, choix opportuniste de forum ou fragmentation des dossiers servant à prolonger la résolution sans justification par étapes ;
-  - traiter les allégations comme des données de qualité vérifiées pour gagner du temps ([Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate)) ;
+  - traiter les allégations comme des données de qualité vérifiées pour gagner du temps ([Sous-noyau 10-B §4.5 Filtre des données vérifiées](subcore_10.020_standing_assessment.md#45-verified-input-gate)) ;
   - traiter les preuves restreintes ou un litige d’accès comme motif de colonne plus lente, de délai plus long ou de poursuite (les preuves restreintes ne ralentissent pas le délai) ;
   - [Capture des voies de résolution](definitions/capture_and_resistance.md#capture-of-resolution-pathways) par retard, opacité ou biais du décideur ;
   - tenir un objectif de débit, clôture ou rôle atteint pour une résolution en temps utile alors que le préjudice continue ;

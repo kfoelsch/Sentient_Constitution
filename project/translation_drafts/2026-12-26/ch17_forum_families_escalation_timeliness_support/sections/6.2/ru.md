@@ -18,4 +18,4 @@
 - **Без нормализации:** Чрезвычайные меры не должны становиться постоянным управлением без:
   - обоснования по **Главе второй** (**Необходимость** и **Соразмерность**);
   - **документированного независимого повторного разрешения**;
-  - процедуры поправки по [Chapter Twenty-Two](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity), если постоянство изменило бы Конституцию, и включения по [Глава Двадцать четыре](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge), если оно впервые придало бы обязательность тексту реализации в принятом корпусе.
+  - процедуры поправки по [Глава двадцать вторая](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity), если постоянство изменило бы Конституцию, и включения по [Глава Двадцать четыре](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge), если оно впервые придало бы обязательность тексту реализации в принятом корпусе.

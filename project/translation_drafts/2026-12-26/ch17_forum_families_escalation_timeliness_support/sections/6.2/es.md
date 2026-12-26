@@ -18,4 +18,4 @@ Una medida se revisa pronto, termina por defecto y solo continúa con prueba:
 - **Sin normalización:** Las medidas de emergencia no deben convertirse en gobernanza permanente sin:
   - justificación conforme al **Capítulo Dos** (**Necesidad** y **Proporcionalidad**);
   - **nueva autorización independiente documentada**;
-  - [Chapter Twenty-Two](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) procedimiento de enmienda cuando la permanencia modificaría esta Constitución, y [Capítulo Veinticuatro](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) incorporación cuando vincularía por primera vez texto de implementación al corpus adoptado.
+  - [Capítulo Veintidós](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) procedimiento de enmienda cuando la permanencia modificaría esta Constitución, y [Capítulo Veinticuatro](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) incorporación cuando vincularía por primera vez texto de implementación al corpus adoptado.

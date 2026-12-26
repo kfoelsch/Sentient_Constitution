@@ -22,12 +22,12 @@ Các quy tắc này xác định tần suất rà soát và điều gì được
   - **Khoảng tạm thời:** Hệ thống hay Thể chế có chứng nhận tạm thời dùng khoảng ngắn hơn do diễn đàn đặt và ghi trong Hồ sơ Vụ việc. Kiểm toán vẫn ở giữa khoảng đang có hiệu lực.
   - **Lớp P:** Chu kỳ chỉ áp dụng cho cơ quan Lớp P khi cơ quan công bố Hiến chương Hệ thống hoặc Thể chế.
   - **Sàn, không phải trần:** Văn bản đã thông qua có thể đặt khoảng ngắn hơn, không bao giờ dài hơn. Việc mở lại có căn cứ theo [Tiểu lõi 8-F §4.2 Căn cứ mở lại](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) không bị ảnh hưởng, và ngày chứng nhận, kiểm toán tiếp theo tính từ lần chứng nhận hoàn tất gần nhất.
-  - **Nơi nhận kết quả:** Kết quả kiểm toán đến diễn đàn thực thi và người đăng ký Liêm chính theo [Subcore 10-B §9.2 Integrity Registrar](subcore_10.020_standing_assessment.md#92-integrity-registrar).
+  - **Nơi nhận kết quả:** Kết quả kiểm toán đến diễn đàn thực thi và người đăng ký Liêm chính theo [Tiểu lõi 10-B §9.2 Người Đăng ký Liêm chính](subcore_10.020_standing_assessment.md#92-integrity-registrar).
 - **Sàn Chống trì hoãn:** Những điều sau không tuân thủ khi có thể dự liệu là vô hiệu hóa quyền, khắc phục hoặc bảo vệ kịp thời:
   - tồn đọng có chủ ý, thiếu kinh phí kinh niên hoặc tiếp nhận không thể tiếp cận làm mất tiếp cận thực tế theo **Điều XVII-B** (*Quyền Khắc phục và Biện pháp khắc phục*);
   - chế độ trì hoãn nhằm làm bên yêu cầu kiệt sức;
   - tự tạo trì hoãn, chồng lớp thủ tục, chọn diễn đàn có lợi hoặc phân mảnh hồ sơ để kéo dài giải quyết mà không có lý do theo mốc;
-  - coi cáo buộc là đầu vào tư cách đã xác minh để kéo dài thời gian ([Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate));
+  - coi cáo buộc là đầu vào tư cách đã xác minh để kéo dài thời gian ([Tiểu lõi 10-B §4.5 Cửa Kiểm tra Đầu vào Đã xác minh](subcore_10.020_standing_assessment.md#45-verified-input-gate));
   - coi trạng thái chứng cứ bị hạn chế hoặc tranh chấp tiếp cận là lý do dùng cột chậm hơn, thời hạn dài hơn hay tiếp tục (chứng cứ hạn chế không làm chậm thời hạn);
   - [Chiếm đường dẫn giải quyết](definitions/capture_and_resistance.md#capture-of-resolution-pathways) qua trì hoãn, thiếu minh bạch hoặc thiên kiến của người giải quyết;
   - coi mục tiêu lưu lượng, đóng hoặc xử lý hồ sơ đã đạt là giải quyết kịp thời trong khi thiệt hại vẫn tiếp diễn;

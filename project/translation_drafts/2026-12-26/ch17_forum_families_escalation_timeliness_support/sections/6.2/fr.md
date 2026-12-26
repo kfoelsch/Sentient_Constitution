@@ -18,4 +18,4 @@ Une mesure est examinée rapidement, prend fin par défaut et ne se poursuit que
 - **Sans normalisation :** Les mesures d’urgence ne doivent pas devenir une gouvernance permanente sans :
   - justification conforme au **Chapitre Deux** (**Nécessité** et **Proportionnalité**) ;
   - **réautorisation indépendante documentée** ;
-  - procédure d’amendement de [Chapter Twenty-Two](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) si la permanence modifierait cette Constitution, et incorporation de [Chapitre Vingt-Quatre](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) si elle rendait nouvellement contraignant un texte de mise en œuvre dans le corpus adopté.
+  - procédure d’amendement de [Chapitre Vingt-deux](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) si la permanence modifierait cette Constitution, et incorporation de [Chapitre Vingt-Quatre](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) si elle rendait nouvellement contraignant un texte de mise en œuvre dans le corpus adopté.

@@ -18,4 +18,4 @@ Biện pháp được rà soát nhanh, mặc định kết thúc và chỉ tiế
 - **Không bình thường hóa:** Biện pháp khẩn cấp không được trở thành quản trị thường trực nếu thiếu:
   - lý do phù hợp **Chương Hai** (**Tính cần thiết** và **Tính tương xứng**);
   - **tái cho phép độc lập có hồ sơ**;
-  - thủ tục sửa đổi của [Chapter Twenty-Two](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) khi tính thường trực sẽ sửa Hiến pháp này, và việc đưa vào theo [Chương Hai Mươi Bốn](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) khi sẽ ràng buộc mới văn bản thực hiện trong bộ văn bản đã thông qua.
+  - thủ tục sửa đổi của [Chương Hai Mươi Hai](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) khi tính thường trực sẽ sửa Hiến pháp này, và việc đưa vào theo [Chương Hai Mươi Bốn](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) khi sẽ ràng buộc mới văn bản thực hiện trong bộ văn bản đã thông qua.

@@ -19,7 +19,7 @@
 - integridade correlata de procedimento e de governança.
 - Isso inclui falha de integridade de **padrão** ou **sistêmica** entre instituições quando a medição da faixa de impacto do **Capítulo Dez**, a ACMD correspondente do **Capítulo Catorze** para registro das faixas 7–9 ou a aplicação do **Piso de Direitos** depende dessa determinação.
 - Inclui também a **certificação oficial de alinhamento constitucional** ou a **validação contínua de alinhamento** de sistemas e instituições, e designação do **Capítulo Catorze** como questão **primária**, conforme o **Capítulo Dezesseis seção 3**.
-- Inclui também a **capacidade** das instituições públicas: alegações de falha de capacidade conforme [Capítulo Dezesseis §6.5 A falha de capacidade é examinada fora do órgão privado de recursos](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body) e transferências crônicas de funções públicas conforme [Capítulo Vinte §8 Continuidade das funções públicas e transferência](core_20.000_governance.md#8-continuity-of-public-functions-and-handover).
+- Inclui também a **capacidade** das instituições públicas: alegações de falha de capacidade conforme [Capítulo Dezesseis §6.5 A Falha de Capacidade É Ouvida Fora do Órgão Privado de Recursos](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body) e transferências crônicas de funções públicas conforme [Capítulo Vinte §8 Continuidade de Funções Públicas e Transferência](core_20.000_governance.md#8-continuity-of-public-functions-and-handover).
 
 **Matérias ilustrativas.** Esta família inclui impugnações sobre:
 - integridade de ofício, processo ou via de impugnação;

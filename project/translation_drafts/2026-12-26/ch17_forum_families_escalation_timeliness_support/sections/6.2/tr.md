@@ -18,4 +18,4 @@
 - **Olağanlaştırma yok:** Acil önlemler şunlar olmadan kalıcı yönetime dönüşmemelidir:
   - **Bölüm İki** ile uyumlu gerekçe (**Gereklilik** ve **Orantılılık**);
   - **belgeli bağımsız yeniden yetkilendirme**;
-  - Kalıcılık Anayasayı değiştirecekse [Chapter Twenty-Two](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) değişiklik usulü ve uygulama metnini kabul edilmiş külliyatta yeni bağlayıcı kılacaksa [Yirmi Dördüncü Bölüm](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) dahil etme işlemi.
+  - Kalıcılık Anayasayı değiştirecekse [Bölüm Yirmi İki](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) değişiklik usulü ve uygulama metnini kabul edilmiş külliyatta yeni bağlayıcı kılacaksa [Yirmi Dördüncü Bölüm](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) dahil etme işlemi.
