@@ -591,26 +591,55 @@ The rules are as follows:
 
 *In plain terms: members and panelists say what ties and stakes they have, and bodies and interested parties file what influence was sought. The Public Audit Office checks some of these at random, and checks others when there is a stated reason to. An Integrity Forum decides what happens if something was hidden.*
 
-The Public Audit Office audits the disclosures that members and panelists of covered bodies make under [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), as [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies). For an appointing authority or adopting institution, the audits reach only the members and officers who take part in seating, rotating, or removing members. The audits work as follows:
+The Public Audit Office audits the disclosures that members and panelists of covered bodies make under [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), as [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies). For an appointing authority or adopting institution, the audits reach only the members and officers who take part in seating, rotating, or removing members.
 
-- **How audits are chosen:**
-  - **Random audits:** each year the office draws disclosures by lot, at a published rate that rises with the body's material stake. Every covered body has disclosures audited at least once between its external reviews under [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*).
-  - **Pinpointed audits:** only on a stated trigger of a published kind, such as:
-    - one of the integrity trigger categories of [§3 Integrity Trigger Categories](#3-integrity-trigger-categories);
-    - a pattern in the gift register or the funding-change log;
-    - a report from any sentient that states its basis; or
-    - a referral from a forum.
+<a id="81-how-audits-are-chosen"></a>
 
-    A pinpointed audit is never opened without a stated basis, and never to retaliate, under the anti-pretext floor of [Article XV-C](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*). The office publishes the trigger that started the audit when it publishes the result.
-- **What is checked:**
-  - **What is verified:** whether a disclosure matches the facts, against the gift register, the funding-change log, and the documents the audit needs. The office obtains only what that needs and keeps identifiable data under [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy).
-  - **Reconciliation audits:** the office also audits whether the influence filings of covered bodies and the declarations of interested parties match the facts:
-    - **by lot:** a sample drawn each year, at a published rate that rises with material stake;
-    - **pinpointed:** on a mismatch or pattern flag referred by the Public Disclosure Office under [Subcore 7-I §6 Reconciliation and Pattern Flags](subcore_07.090_public_disclosure_office.md#6-reconciliation-and-pattern-flags); and
-    - **checking the checker:** the same audits check the Public Disclosure Office's reconciliations.
-- **Who does the work, and what follows:**
-  - **Fieldwork:** the office may give the fieldwork to qualified auditors drawn by lot from every sentient who holds a competency clearance for auditing, leaving out anyone with a conflict in the body audited.
-  - **Outcome:** the office publishes each result and refers an undisclosed conflict to an **Integrity** forum under [§7 Recusal Failures and Review Routing](#7-recusal-failures-and-review-routing). The forum decides recusal and its consequences. The office decides nothing and sanctions no one.
+#### 8.1 How Audits Are Chosen
+
+*In plain terms: some audits are drawn by lot, and the rest need a stated reason.*
+
+Audits are chosen in two ways:
+
+- **Random audits:** each year the office draws disclosures by lot, at a published rate that rises with the body's material stake. Every covered body has disclosures audited at least once between its external reviews under [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*).
+- **Pinpointed audits:** only on a stated trigger of a published kind, such as:
+  - one of the integrity trigger categories of [§3 Integrity Trigger Categories](#3-integrity-trigger-categories);
+  - a pattern in the gift register or the funding-change log;
+  - a report from any sentient that states its basis; or
+  - a referral from a forum.
+
+  A pinpointed audit is never opened without a stated basis, and never to retaliate, under the anti-pretext floor of [Article XV-C](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*). The office publishes the trigger that started the audit when it publishes the result.
+
+<a id="82-what-is-checked"></a>
+
+#### 8.2 What Is Checked
+
+*In plain terms: the office compares what someone disclosed with the facts, and looks only at what it needs.*
+
+Each audit checks whether a disclosure matches the facts, against the gift register, the funding-change log, and the documents the audit needs. The office obtains only what that needs and keeps identifiable data under [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy).
+
+<a id="83-reconciliation-audits"></a>
+
+#### 8.3 Reconciliation Audits
+
+*In plain terms: the office also checks the filings about who tried to influence whom, and the office that compares them.*
+
+The office also audits whether the influence filings of covered bodies and the declarations of interested parties match the facts:
+
+- **by lot:** a sample drawn each year, at a published rate that rises with material stake;
+- **pinpointed:** on a mismatch or pattern flag referred by the Public Disclosure Office under [Subcore 7-I §6 Reconciliation and Pattern Flags](subcore_07.090_public_disclosure_office.md#6-reconciliation-and-pattern-flags); and
+- **checking the checker:** the same audits check the Public Disclosure Office's reconciliations.
+
+<a id="84-who-does-the-work-and-what-follows"></a>
+
+#### 8.4 Who Does the Work, and What Follows
+
+*In plain terms: trained auditors can do the legwork, the results are public, and a forum decides what happens next.*
+
+Audits are carried out and acted on as follows:
+
+- **Fieldwork:** the office may give the fieldwork to qualified auditors drawn by lot from every sentient who holds a competency clearance for auditing, leaving out anyone with a conflict in the body audited.
+- **Outcome:** the office publishes each result and refers an undisclosed conflict to an **Integrity** forum under [§7 Recusal Failures and Review Routing](#7-recusal-failures-and-review-routing). The forum decides recusal and its consequences. The office decides nothing and sanctions no one.
 
 ---
 
