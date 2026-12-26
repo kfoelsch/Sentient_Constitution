@@ -280,7 +280,14 @@ When any of those questions is in play, read the cluster members together rather
 - [Corpus](corpus_and_authority.md#defi13-corpus); and
 - [Authority Stack and Internal Hierarchy](corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
 
-[Constitutional Constraint](corpus_and_authority.md#defi12-constitutional-constraint) lives in this section as a supporting definition read with the cluster; it is not an additional joint-invocation member unless independently required. The positive owner register of which chapter owns which substantive domain lives in the [Chapter One — constitutional owner register](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (sections 6–11). Owner non-relocation and supremacy effect are stated under [Authority Stack and Internal Hierarchy](corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy). Practical enforceability of binding claims routes under [Auditability](transparency_and_audit.md#defo11-auditability) and [Contestability](accountability_and_redress.md#defa-s17-contestability). Governance-layer anti-substitution (Constitutional Contract vs Stakeholder System Participation) lives under [Preamble §3.2 Governance Layers](../core_00.000_preamble.md#32-governance-layers) and [Constitutional Contract Layer](corpus_and_authority.md#defi-i4-constitutional-contract-layer).
+**Supporting definition.** [Constitutional Constraint](corpus_and_authority.md#defi12-constitutional-constraint) explains what counts as a binding limit under this Constitution. It appears in this section to help you read the two members above, but it is not a member itself. You need to apply it together with them only when something else about the matter calls for it.
+
+**Where to find related rules.** Some closely related questions are answered elsewhere:
+
+- **which chapter is in charge of which topic:** the [Chapter One Constitutional Map](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (sections 6–11), also called the owner register;
+- **why one chapter may not take over another chapter's topic, and which source wins in a conflict:** [Authority Stack and Internal Hierarchy](corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy);
+- **how binding duties are checked and enforced in practice:** [Auditability](transparency_and_audit.md#defo11-auditability) and [Contestability](accountability_and_redress.md#defa-s17-contestability); and
+- **why having a say inside a system is not the same as deciding who may govern, and cannot replace it:** [Preamble §3.2 Governance Layers](../core_00.000_preamble.md#32-governance-layers) and [Constitutional Contract Layer](corpus_and_authority.md#defi-i4-constitutional-contract-layer).
 
 **Anti-bypass.** A question about which text binds may not be broken into separate pieces so that no one answers it as a whole. The pieces include how a text is labeled, what a process record says, which edition is displayed, and how an explanatory note reads it. Breaking the question up this way is non-compliant where it:
 

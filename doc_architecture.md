@@ -1754,9 +1754,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2511:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md) (base commit `38bc5a907`). Entries retain their original wording.
 
-**Historical moves 2481–2598:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2598_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2598_ARCHIVED_2026-12-26.md) (base commit `4c1ef230a`). Entries retain their original wording.
-
-**Two thousand five hundred and ninety-ninth move (Draft Chapter Eighteen assemblies, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 8.5, 8.6, 8.7, 8.8, 9, 10, 10.1, 10.2, 10.3, 10.4, 11, 11.1, 11.2, 11.3, 12 of [Chapter Eighteen assemblies](project/translation_drafts/2026-12-26/ch18_assemblies/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+**Historical moves 2481–2599:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2599_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2599_ARCHIVED_2026-12-26.md) (base commit `1f2a6ae3`). Entries retain their original wording.
 
 **Two thousand six hundredth move (Draft Subcore 18-A taxation, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings subcore, 1, 2, 3 of [Subcore 18-A taxation](project/translation_drafts/2026-12-26/ch18a_taxation/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
@@ -1863,5 +1861,7 @@ Committed.
 **Two thousand six hundred and forty-seventh move (Draft Subcore 20-F binding collective choice, custodian, asked in session, 2026-12-26).** Drafted all seven headings of the current English subcore in 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
 
 **Two thousand six hundred and forty-eighth move (Draft Subcore 20-G public function handover, custodian, asked in session, 2026-12-26).** Drafted all fifteen headings of the current English subcore in 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
+
+**Two thousand six hundred and forty-ninth move (Plain-language rewrite of the related-rules note in Corpus and Authority Stack, custodian, asked in session, 2026-12-26, wording only).** In [Def.I1 Corpus and Authority Stack](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack), replaced the dense paragraph after *Cluster members* with a short *Supporting definition* note on Constitutional Constraint and a four-item *Where to find related rules* list. Every link is kept, and no duty, scope, or cluster membership changes. Committed.
 
 **Next file:** [README.md](README.md)
