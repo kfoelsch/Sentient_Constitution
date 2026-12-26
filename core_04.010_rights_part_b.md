@@ -888,7 +888,7 @@ A [Warrant](definitions/privacy_and_information.md#defo-i9-warrant) is given onl
 
 <br>
 
-*In plain terms: those who look after a building may come in to stop damage such as a gas leak or a burst pipe, or, with notice, for upkeep such as repairs and pest control. They may not look through your things, and may never use upkeep as an excuse to bully or harass you.*
+*In plain terms: those who look after a building may come in to stop damage such as a gas leak or a burst pipe, or, with notice, for upkeep such as repairs and pest control. You are told about planned work well ahead, unless a hazard cannot wait or you agree to less. They may not look through your things, and may never use upkeep as an excuse to bully or harass you.*
 
 Entry for upkeep is not a search, and it needs none of the three reasons in **Article VII-F** (*Freedom from Unreasonable Search and Seizure*). It is allowed only on the terms of this sub-Article.
 
@@ -898,10 +898,16 @@ Entry for upkeep is not a search, and it needs none of the three reasons in **Ar
 - **Urgent damage:** they may enter at once where damage is happening or about to happen and waiting to reach the resident would make it worse.
   - **Examples:** a gas leak, a burst pipe, a fire risk, or running water during a freeze so that pipes do not burst.
   - **Telling the resident:** they try to reach the resident first unless that would let the damage grow. Before leaving, they give or leave the resident a written note of what was done and why.
-- **Planned upkeep:** repairs, safety maintenance, pest control, and similar work need written notice at least the upkeep notice period ahead (by default, 24 hours). The notice states the work, the time, and any chemicals to be used.
-  - **The resident's part:** the resident may be present, may ask for another reasonable time, and may ask for a safer method where the work could harm someone living there.
-  - **If the resident refuses:** a forum may order needed work. No one forces entry for planned upkeep without that order.
+- **Planned upkeep:** repairs, safety maintenance, pest control, and similar work need written notice at least the upkeep notice period ahead (by default, one week).
+  - **What the notice says:** the work, the time, and any potentially hazardous materials that will be used or disturbed, such as pesticides, solvents, or lead dust. It explains what they could do to those who live there, including animals, and how to stay safe.
+  - **Active hazards:** where a hazard could harm someone or spread before the usual notice runs out, the notice may be shorter, but only by as much as the hazard requires. It says why, and is still given at least the active-hazard notice period ahead (by default, 24 hours). Anything that cannot wait that long is urgent damage.
+  - **The resident may waive it:** a resident may agree in writing to shorter notice, or to none, for a particular job, and may change their mind until the work starts. The waiver is never a term of a lease or a condition of getting repairs. It does not cover other residents or the facts about hazardous materials.
   - **Whole buildings and areas:** treatment arranged for many homes at once, as under [Subcore 7-Z §6 The Healthy Homes Program](subcore_07.260_public_housing_office.md#6-the-healthy-homes-program), follows the same terms in each home.
+- **What the resident may do:**
+  - **Take part:** the resident may be present, may ask for another reasonable time, and may ask for a safer method where the work could harm someone living there.
+  - **Refuse:** if the resident refuses, a forum may order needed work. No one forces entry for planned upkeep without that order.
+
+Where the damage or the work makes the home unlivable, the owner houses the residents under [**Article III-G**](core_04.000_rights_part_a.md#article-iii-g-displacement-from-home) (*Displacement from Home*).
 
 **Never a search in disguise:**
 

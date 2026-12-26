@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Twenty-Three](../../core_23.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **542** of **881** headings carry a gloss (62%).
+Coverage: **543** of **882** headings carry a gloss (62%).
 
 ## Contents
 
@@ -19,7 +19,7 @@ Coverage: **542** of **881** headings carry a gloss (62%).
 - [CHAPTER 02, PART E: STEWARDSHIP AND THE STEWARD ROLE](#chapter-02-part-e-stewardship-and-the-steward-role) — `core_02.040_stewardship_capacity_principles.md` (19/20 glossed)
 - [CHAPTER 02, PART F: GOVERNANCE, INCENTIVE ALIGNMENT, AND INTEGRATED APPLICATION](#chapter-02-part-f-governance-incentive-alignment-and-integrated-application) — `core_02.050_governance_incentive_application.md` (23/30 glossed)
 - [CHAPTER THREE: FOUNDATIONAL DEFINITIONS](#chapter-three-foundational-definitions) — `core_03.000_definitions_home.md` (18/28 glossed)
-- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.000_rights_part_a.md` (29/36 glossed)
+- [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.000_rights_part_a.md` (30/37 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.010_rights_part_b.md` (33/35 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.020_rights_part_c.md` (30/32 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.030_rights_part_d.md` (42/44 glossed)
@@ -1212,7 +1212,7 @@ when a binding stakeholder choice turns on a material conflict among rights or s
 
 ## CHAPTER FOUR: FOUNDATIONAL RIGHTS
 
-Source file: [`core_04.000_rights_part_a.md`](../../core_04.000_rights_part_a.md) · 29/36 headings glossed
+Source file: [`core_04.000_rights_part_a.md`](../../core_04.000_rights_part_a.md) · 30/37 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -1382,6 +1382,12 @@ what sentients eat, drink, take, or use on their bodies must be safe, and anyone
 
 [Source](../../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information)
 
+##### Article III-G: Displacement from Home
+
+if your home becomes unlivable, whoever owns it must house you somewhere suitable, starting the same day, at no extra cost to you. If they do not, a public office does it and sends them the bill. You may return when the home is safe again, on the same terms. No one may let a home fall apart to get rid of you.
+
+[Source](../../core_04.000_rights_part_a.md#article-iii-g-displacement-from-home)
+
 #### Article IV: Right to Sentient-Centered Education
 
 **Article IV** (*Right to Sentient-Centered Education*) is the education Rights Floor — no one can be shut out of education, and everyone needs practical paths to learn, retrain, and challenge high-stakes learning systems, not credential theater that leaves them unable to steer their own lives or use shared systems competently.
@@ -1520,7 +1526,7 @@ a warrant must rest on checked facts, and must say exactly where, what, who, and
 
 ##### Article VII-H: Entry for Upkeep
 
-those who look after a building may come in to stop damage such as a gas leak or a burst pipe, or, with notice, for upkeep such as repairs and pest control. They may not look through your things, and may never use upkeep as an excuse to bully or harass you.
+those who look after a building may come in to stop damage such as a gas leak or a burst pipe, or, with notice, for upkeep such as repairs and pest control. You are told about planned work well ahead, unless a hazard cannot wait or you agree to less. They may not look through your things, and may never use upkeep as an excuse to bully or harass you.
 
 [Source](../../core_04.010_rights_part_b.md#article-vii-h-entry-for-upkeep)
 

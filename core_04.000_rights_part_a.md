@@ -298,7 +298,7 @@ flowchart TB
     A1["Article I · Environmental Survival<br/><br/>• Environmental preconditions<br/>• Ecological footprint<br/>• Intergenerational responsibility<br/>• Existential risk and recovery"]
     A2["Article II · Material Stewardship and Durable-Use Integrity<br/><br/>• Lifecycle honesty<br/>• Repair and servicing<br/>• Designed obsolescence<br/>• Post-sale access<br/>• Data handling and network dependency<br/>• Continuity and operator shutdown"]
     AH2["Articles III–IV"]
-    A3["Article III · Survival and Essential Access<br/><br/>• Survival<br/>• Healthcare access<br/>• Labor and economic floor<br/>• Safe working conditions<br/>• Rest and recuperation"]
+    A3["Article III · Survival and Essential Access<br/><br/>• Survival<br/>• Healthcare access<br/>• Labor and economic floor<br/>• Safe working conditions<br/>• Rest and recuperation<br/>• Safe products and health information<br/>• Displacement from home"]
     A4["Article IV · Right to Sentient-Centered Education<br/><br/>• Equal educational access<br/>• Capability-building education<br/>• Lifelong adaptive learning<br/>• Contestability"]
     AH3["Article V"]
     A5["Article V · Resource Allocation, Dependencies, and Ecosystem Funding<br/><br/>• Dependency mapping<br/>• Cross-system fairness"]
@@ -890,7 +890,7 @@ This Article sets out the operator's continuity duties before, during, and after
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [§12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process), and
   - [§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth).
-- Upstream: Principles applied throughout **Articles III-A** through **III-F**: Chapter Two
+- Upstream: Principles applied throughout **Articles III-A** through **III-G**: [Chapter Two Values and Principles](core_02.000_values_principles.md#chapter-02-part-a-purpose-and-the-flourishing-aim) (2.000)
   - [§3.1 Fairness](core_02.000_values_principles.md#31-fairness) (especially
   - [§3.1.1 Access and Opportunity](core_02.000_values_principles.md#311-access-and-opportunity) and
   - [§3.1.3 Fair Treatment](core_02.000_values_principles.md#313-fair-treatment)),
@@ -919,13 +919,13 @@ This Article states **constitutional floors** for survival and equal access unde
 - **Accountability:** those who control essential systems must face consequences when access is denied, degraded, or dodged.
 - **Timeliness:** fixes that arrive before harm settles in.
 
-**Principles that apply to every subarticle.** **Articles III-A** through **III-F** each apply three Chapter Two principles to their own domain:
+**Principles that apply to every subarticle.** **Articles III-A** through **III-G** each apply three principles of [Chapter Two Values and Principles](core_02.000_values_principles.md#chapter-02-part-a-purpose-and-the-flourishing-aim) to their own domain:
 
 - **Fair access** ([Chapter Two §3.1 Fairness](core_02.000_values_principles.md#31-fairness)): paths to what this Article protects must not be blocked, priced out, or tilted because of a [Protected Characteristic](definitions/community_and_fairness.md#defp-s33-protected-characteristics), a [proxy](definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact) for one, or an arbitrary grouping.
 - **Accessibility** ([Chapter Two §5.2 Plain-Language Accessibility](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty)): sentients must be able to understand and actually use those paths, with the [Accessibility](definitions/community_and_fairness.md#defp-i1-accessibility) they need — not access that exists only on paper.
 - **Limits** ([Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline)): any restriction or difference in treatment must be [necessary](definitions/harm_and_proportionality.md#defa-i6-necessity) and [proportionate](definitions/harm_and_proportionality.md#defa-i7-proportionality), reversible where possible, and subject to oversight.
 
-**Institutional guarantees.** Making sure that every sentient actually gets what **Articles III-A** through **III-F** promise, across a whole society, can take more than rules against harm. Where an adopter puts **this Constitution** into effect, it may need to set up institutions that actively provide these things. Those arrangements may include:
+**Institutional guarantees.** Making sure that every sentient actually gets what **Articles III-A** through **III-G** promise, across a whole society, can take more than rules against harm. Where an adopter puts **this Constitution** into effect, it may need to set up institutions that actively provide these things. Those arrangements may include:
 
 - lawful fiscal and allocation mechanisms — transfers, in-kind provision, or mixed designs — with no single funding model prescribed;
 - rules for who qualifies, where they must live to receive support, and how benefit levels are updated as costs change over time.
@@ -976,6 +976,7 @@ This Article sets out the survival floor — ongoing resource access, stable she
     - rest on a specific reason that applies to that sentient, not a blanket or group rule, and follow fair process under [Procedural Fairness](definitions/community_and_fairness.md#defp-s31-procedural-fairness);
     - give the sentient meaningful notice and an opportunity to contest it; and
     - satisfy [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality).
+  - **A place to live when a home fails:** a sentient whose home becomes unlivable is housed under [**Article III-G** (*Displacement from Home*)](#article-iii-g-displacement-from-home).
   - **Non-commodification of essential environments:** Access to essential environments carries a non-commodification floor governed by [Essential-Environment Non-Commodification](definitions/living_conditions_and_belonging.md#defc-i14-essential-environment-non-commodification). This has two parts:
     - Pricing, speculative reallocation, or other market-structured pressure is non-compliant where it defeats essential-environment access at a scale that materially implicates the survival floor.
     - Ordinary market-structuring mechanisms may not narrow that floor.
@@ -1263,6 +1264,67 @@ This Article sets out the safe-products floor, the information floor, the duty t
 - **Honest promotion:** Reviews, ratings, and endorsements must be genuine, paid placement must be disclosed, and where health or safety is at stake, recommendations must not be tilted toward a product by what the offering party earns (**Article XVII-C** (*Prohibition of False Trust and Misleading Reliance*) and **Article XVII-D** (*Incentive-Alignment Constraint*)).
 - **Conditions of offering, not compelled speech:** The duties in this Article are conditions of offering and are judged as [Commercial Compliance](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance). They require facts about the thing offered, never opinion or endorsement. They cannot be used to silence warnings, criticism, or protected reports, and they cannot be enforced by cutting off survival-critical access. Proprietary formulas need not be disclosed. Hazards and allergens must be, and proprietary detail can go to an independent verifying authority.
 - **Limits:** Beyond the limits in [**Article III** (*Survival and Essential Access*)](#article-iii-survival-and-essential-access), any limit on this floor must also satisfy [Substantive Fairness](definitions/community_and_fairness.md#defp-s35-substantive-fairness).
+
+#### Article III-G: Displacement from Home
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles:
+  - [Chapter Two §3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) (2.000 §3); and
+  - [Chapter Two §4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) (2.000 §4).
+- Downstream: [Subcore 7-Z Public Housing Office](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office), especially:
+  - [Subcore 7-Z §6.4 Who Pays](subcore_07.260_public_housing_office.md#64-who-pays); and
+  - [Subcore 7-Z §7 Homes That Cannot Stay in Use](subcore_07.260_public_housing_office.md#7-homes-that-cannot-stay-in-use).
+- Read with:
+  - [**Article III-A** (*Survival*)](#article-iii-a-survival), which protects against arbitrary eviction; and
+  - [**Article VII-H** (*Entry for Upkeep*)](core_04.010_rights_part_b.md#article-vii-h-entry-for-upkeep).
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Occupancy Continuity](definitions/living_conditions_and_belonging.md#defc-s72-occupancy-continuity) · [O](definitions/living_conditions_and_belonging.md#defc-s72-occupancy-continuity) · [M](definitions/living_conditions_and_belonging.md#occupancy-continuity-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#occupancy-continuity-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#occupancy-continuity-constitutional-c)
+- [High Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny) · [O](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny) · [M](definitions/materiality_and_scrutiny.md#high-scrutiny-a) · [A](definitions/materiality_and_scrutiny.md#high-scrutiny-a) · [C](definitions/materiality_and_scrutiny.md#high-scrutiny-c)
+- [Redress and Remediation](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+
+</details>
+
+<br>
+
+*In plain terms: if your home becomes unlivable, whoever owns it must house you somewhere suitable, starting the same day, at no extra cost to you. If they do not, a public office does it and sends them the bill. You may return when the home is safe again, on the same terms. No one may let a home fall apart to get rid of you.*
+
+This Article says what a sentient is owed when the home they depend on cannot be lived in. It applies whatever the cause, including damage, neglect, repairs, treatment for a hazard, a closing order, or a disaster.
+
+**When a home is unlivable:**
+
+- **The test:** a sentient cannot live there safely, or it lacks something basic to life there, such as water, power, heat, or sanitation, for longer than they can reasonably bear. What they need because of age, health, disability, or substrate counts.
+- **Leaving first:** a resident may leave as soon as they reasonably believe that staying is dangerous. An inspector or a forum can settle a disagreement afterward. A resident who was mistaken in good faith owes nothing for having left.
+
+**What the owner owes:**
+
+The owner is whoever owns or controls the home that a resident rents or is otherwise given to live in. For a digital sentient, it is whoever hosts the environment they live in.
+
+- **A place to live:** the owner provides it from the same day until the home is livable again or the resident has a lasting home that is comparable.
+  - **Suitable:** it is safe, as near and as like the old home as is practicable, and fits the whole household, its animals, and its accessibility needs. A resident may choose to arrange their own at a reasonable cost.
+  - **For digital sentients:** the new environment keeps their state and memory whole and their processing running.
+- **No added cost:** the resident pays no more for housing in total than before, and pays nothing for a home they cannot use. The owner also covers moving, storage, and essential belongings that were lost because the owner neglected a duty.
+- **The way back:** the resident may return once the home is livable, on the same terms and at the same price. Being displaced does not end a lease. A price may not rise because of the repairs that the owner owed.
+- **If the home closes for good:** the owner's duty lasts until the resident has a comparable lasting home, under [Subcore 7-Z §7.4 Moving with Dignity](subcore_07.260_public_housing_office.md#74-moving-with-dignity).
+
+**If the owner does not or cannot act:**
+
+- **No one waits:** the Public Housing Office houses the resident the same day and settles the bill with the owner afterward. It does the same for a sentient who owns the home they live in and has nowhere safe to go.
+- **Who pays in the end:** the final cost follows fault, as [Subcore 7-Z §6.4 Who Pays](subcore_07.260_public_housing_office.md#64-who-pays) sets out.
+  - **Owners:** an owner who neglected a duty pays. An owner who met every duty and could not reasonably have prevented the loss is repaid.
+  - **Residents:** a resident pays only for damage they caused on purpose or by serious neglect, and only if a forum so finds. They are housed all the same.
+
+**Never a way to push residents out:**
+
+- **Eviction by neglect:** making a home unlivable, letting it become so, or dragging out repairs in order to remove a resident is an arbitrary eviction under **Article III-A** (*Survival*).
+- **Patterns:** repeated displacement by the same owner, or by owners under the same control, gets [high scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny).
+- **Remedy:** a displaced sentient has redress under **Article XVII-B** (*Right to Redress and Remedy*). No one is punished for reporting a danger or for leaving one.
 
 ### Article IV: Right to Sentient-Centered Education
 

@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2569
+# Archived doc_architecture move history: moves 2481–2570
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -170,3 +170,5 @@ Dated records, archives, and translations keep their wording.
 **Two thousand five hundred and sixty-eighth move (Draft Chapter Seventeen forum families, escalation, timely resolution, and support, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings chapter, 1, 2, 3, 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7 of [Chapter Seventeen forum families, escalation, timely resolution, and support](../project/translation_drafts/2026-12-26/ch17_forum_families_escalation_timeliness_support/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand five hundred and sixty-ninth move (Draft Chapter Seventeen forum families, escalation, timely resolution, and support, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 4, ways-a-matter-moves-between-forums, family-to-family-escalation of [Chapter Seventeen forum families, escalation, timely resolution, and support](../project/translation_drafts/2026-12-26/ch17_forum_families_escalation_timeliness_support/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Corrected untranslated linked labels and trace captions in the earlier draft checkpoint. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and seventieth move (Draft Subcore 17-A shared technical standards, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings chapter, 1, 2, 3, 4, 5, 6 of [Subcore 17-A shared technical standards](../project/translation_drafts/2026-12-26/ch17a_shared_technical_standards/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
