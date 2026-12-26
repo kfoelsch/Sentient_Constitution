@@ -62,7 +62,9 @@ Subcore 7-F is the constitutional owner of the **Public Safety Record**, the **p
 - **Restrict or punish:** inspect, lock, halt, suspend, restrict, license, refuse a license, fine, order, or punish anyone. A safety record or a statistic binds no one;
 - **Rank individuals:** rank or score individual sentients;
 - **Judge cases or risk:** decide whether a violation took place, which is for a forum, or assess or warn of risk, which is for the Public Risk Office. A safety record is neither a violation finding nor a risk finding; or
-- **Do another office's work:** set technical standards, or produce the general official statistics.
+- **Do another office's work:**
+  - set technical standards, which is for the Public Standards Office; or
+  - produce official statistics on subjects other than safety, such as the census, or measure how well the Constitution's principles work in practice. Those are for the Public Information Office. The safety statistics in [§7 Safety Statistics](#7-safety-statistics) are this office's own work.
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 

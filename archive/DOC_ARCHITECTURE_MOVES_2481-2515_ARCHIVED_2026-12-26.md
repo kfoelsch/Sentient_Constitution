@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2514
+# Archived doc_architecture move history: moves 2481–2515
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -27,3 +27,5 @@ Dated records, archives, and translations keep their wording.
 **Two thousand five hundred and thirteenth move (Say what selection-funding circumvention means in Subcore 4-F §3.2.1, custodian, asked in session, 2026-12-25, wording).** In [Subcore 4-F §3.2.1](../subcore_04.060_integrity_triggers_enforcement.md#321-money), **Selection-funding circumvention** was described only as getting around the selection-funding boundaries. It now says what the boundaries limit and gives three examples, all from [Chapter Twenty §3.2.4 Selection-Funding Boundaries](../core_20.000_governance.md#324-selection-funding-boundaries). It also names breaking the limits, because that section already makes every violation of them an integrity trigger. No new duty. Committed.
 
 **Two thousand five hundred and fourteenth move (Draft Subcore 12-A special locks, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 3.7 of [Subcore 12-A special locks](../project/translation_drafts/2026-12-25/ch12a_special_locks/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and fifteenth move (Draft Subcore 12-A special locks, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 3.8 of [Subcore 12-A special locks](../project/translation_drafts/2026-12-25/ch12a_special_locks/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
