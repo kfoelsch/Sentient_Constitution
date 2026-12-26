@@ -3064,7 +3064,7 @@ a small community may share or borrow such a body, but none of these protections
 
 #### 4. Protected Funding
 
-whoever pays a body could steer it, so its funding floor is set by a published formula for each yearly funding cycle (the adopter's fiscal year). A change to the formula takes effect only in the next cycle. One reserve, of at least one cycle's floor and built up to three by default, keeps the body paid in a shortfall while the payer raises the money, by standby taxes if the assembly does not act, and also pays for surges in its work, down to its minimum. The floor is cut during a cycle only as a last resort, under a rule published in advance that applies to every funded body alike. The Public Reserve Office holds every body's reserve, out of reach of whoever pays it.
+whoever pays a body could steer it, so its funding floor is set by a published formula for each yearly funding cycle (the adopter's fiscal year). A change to the formula takes effect only in the next cycle. One reserve covers everything the body spends, its own costs and its programs alike. It holds at least one cycle's spending and is built up to three by default. It keeps the body and its programs paid in a shortfall while the payer raises the money, by standby taxes if the assembly does not act. It also pays for surges in its work and for years when a program costs more than planned, down to its minimum. The floor is cut during a cycle only as a last resort, under a rule published in advance that applies to every funded body alike. The Public Reserve Office holds every body's reserve, out of reach of whoever pays it.
 
 [Source](../../core_07.000_independent_bodies.md#4-protected-funding)
 

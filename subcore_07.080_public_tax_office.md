@@ -199,11 +199,10 @@ The office pays revenue into the governing authority's accounts under the enacte
 
 1. **Survival:** payments that keep sentients at the [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) floor.
 2. **Protected floors:** the protected funding floors of Independent Bodies, and the scheduled contributions and refills of their reserves, under [Chapter Seven §4 Protected Funding](core_07.000_independent_bodies.md#4-protected-funding), and the funding of forums.
-3. **Emergency capacity:** these four commitments:
+3. **Emergency capacity:** these three commitments:
    - the surge funding that [Chapter Seven §5 Emergency Capacity and Surge](core_07.000_independent_bodies.md#5-emergency-capacity-and-surge) calls for once a body's reserve is at its minimum;
-   - the reserves of [Chapter Seventeen §7 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), including the funding a spent reserve calls for (*Reserve spent*);
-   - the scheduled contributions to and refills of each tier's emergency response reserve under [Chapter Eighteen §8.6 Unlocking Reserve Funding](core_18.000_assemblies.md#86-unlocking-reserve-funding); and
-   - the scheduled contributions to and refills of the Housing Hazard Reserve under [Subcore 7-Z §6.5 Money Kept Ready](subcore_07.260_public_housing_office.md#65-money-kept-ready).
+   - the reserves of [Chapter Seventeen §7 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), including the funding a spent reserve calls for (*Reserve spent*); and
+   - the scheduled contributions to and refills of each tier's emergency response reserve under [Chapter Eighteen §8.6 Unlocking Reserve Funding](core_18.000_assemblies.md#86-unlocking-reserve-funding).
 4. **Debt service:** interest and repayment due on public debt.
 5. **Everything else,** reduced in equal proportion unless the assembly enacts another order.
 

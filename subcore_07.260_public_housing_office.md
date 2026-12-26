@@ -336,15 +336,10 @@ These protections hold however the cost is divided:
 <a id="65-money-kept-ready"></a>
 #### 6.5 Money Kept Ready
 
-The office must always be able to pay on the day it is needed. It has a **Housing Hazard Reserve**, separate from the reserve that keeps the office itself running:
+The office must be able to pay on the day it is needed. Its reserve under [Chapter Seven §4.2 The Reserve](core_07.000_independent_bodies.md#42-the-reserve) covers its programs as well as its running costs, on these terms:
 
-- **What it pays for:**
-  - treatment that the office advances money for, and any part of the cost it owes, under [§6.4 Who Pays](#64-who-pays); and
-  - moves, new homes, and purchases under [§7 Homes That Cannot Stay in Use](#7-homes-that-cannot-stay-in-use).
-- **How it is kept:**
-  - **Size:** enough for the expected cost of that work for at least as many years as the emergency reserve minimum in [Chapter Eighteen §8.6 Unlocking Reserve Funding](core_18.000_assemblies.md#86-unlocking-reserve-funding) sets, counting rare and severe years. The Public Audit Office verifies the estimate. The assembly may set a higher minimum, never a lower one.
-  - **Filling:** equal monthly contributions on a published schedule. Money that owners and others repay goes back into it.
-  - **Safety:** the [Subcore 7-U Public Reserve Office](subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office) holds it under *Keeping it safe* in [Chapter Seven §4.2 The Reserve](core_07.000_independent_bodies.md#42-the-reserve). It pays for nothing else.
+- **What counts:** its full yearly spending includes homes, help, treatment that it advances money for or owes a part of under [§6.4 Who Pays](#64-who-pays), and moves and purchases under [§7 Homes That Cannot Stay in Use](#7-homes-that-cannot-stay-in-use).
+- **Paid back:** what owners and others repay goes back into the reserve until it is at its target.
 - **If it runs low:** the office warns the assembly before the reserve falls below its minimum. Urgent work continues, and the governing authority covers the shortfall.
 
 <a id="66-standing-contracts"></a>
@@ -526,7 +521,7 @@ For this office:
   - **Its work:**
     - **Reports:** its yearly housing reports, with the data and methods behind them;
     - **Money:** what it funded, for whom in totals, at what price, and by which rule;
-    - **Healthy homes:** action levels, response times, methods and chemicals used, results, costs recovered, and the balance of the Housing Hazard Reserve;
+    - **Healthy homes:** action levels, response times, methods and chemicals used, results, costs recovered, and the balance of its reserve;
     - **Closed homes and rulings:** condemning orders in totals, and every viability ruling with its map, evidence, and forum findings; and
   - **Pressure:** every recorded request to change a figure, a finding, a funding choice, or an allocation.
 - **Homes stay private:** nothing published identifies a resident or a treated home. Data that could is **Type I** (*Personal Data*) under [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications).

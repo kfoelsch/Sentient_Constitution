@@ -290,7 +290,7 @@ These protections apply without reduction:
 <a id="4-protected-funding"></a>
 ### 4. Protected Funding
 
-*In plain terms: whoever pays a body could steer it, so its funding floor is set by a published formula for each yearly funding cycle (the adopter's fiscal year). A change to the formula takes effect only in the next cycle. One reserve, of at least one cycle's floor and built up to three by default, keeps the body paid in a shortfall while the payer raises the money, by standby taxes if the assembly does not act, and also pays for surges in its work, down to its minimum. The floor is cut during a cycle only as a last resort, under a rule published in advance that applies to every funded body alike. The Public Reserve Office holds every body's reserve, out of reach of whoever pays it.*
+*In plain terms: whoever pays a body could steer it, so its funding floor is set by a published formula for each yearly funding cycle (the adopter's fiscal year). A change to the formula takes effect only in the next cycle. One reserve covers everything the body spends, its own costs and its programs alike. It holds at least one cycle's spending and is built up to three by default. It keeps the body and its programs paid in a shortfall while the payer raises the money, by standby taxes if the assembly does not act. It also pays for surges in its work and for years when a program costs more than planned, down to its minimum. The floor is cut during a cycle only as a last resort, under a rule published in advance that applies to every funded body alike. The Public Reserve Office holds every body's reserve, out of reach of whoever pays it.*
 
 Every Independent Body named under [§3 What Makes a Body Independent](#3-what-makes-a-body-independent) meets the three subsections below, in addition to the rest of the standard requirements. Its funding is adequate to its duties and is protected so that whoever pays it cannot steer it.
 
@@ -310,12 +310,12 @@ The floor is set on its own track, apart from those the body checks:
 <a id="42-the-reserve"></a>
 #### 4.2 The Reserve
 
-The body holds one reserve, which buffers it against the fiscal failures of whoever pays it and pays for surges in its work:
+The body holds one reserve, which buffers it against the fiscal failures of whoever pays it and pays for surges in its work. It is measured against the body's **full yearly spending**, which is all that the body spends in a [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) on its own costs and on the programs it runs or funds. Money that the body only collects, holds, or passes on for others does not count.
 
 - **How much:**
-  - **Minimum:** the reserve holds at least the body's floor for one [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle). Once the reserve has first reached its minimum, a reserve below it is a shortfall in the body's funding;
-  - **Target:** the published target is, by default, the body's floor for three funding cycles. A designating text may set a higher target, never a lower one; and
-  - **At target:** once the reserve reaches its target, scheduled contributions stop. They resume only to restore the reserve after a draw, or to bring it up to a higher target when the floor rises, and returns earned on the reserve stay in it.
+  - **Minimum:** the reserve holds at least the body's full yearly spending for one funding cycle. Once the reserve has first reached its minimum, a reserve below it is a shortfall in the body's funding;
+  - **Target:** the published target is, by default, the body's full yearly spending for three funding cycles, counting rare and severe years in what its programs are expected to cost. A separate program reserve that a designating text sets up counts toward it. A designating text may set a higher target, never a lower one; and
+  - **At target:** once the reserve reaches its target, scheduled contributions stop. They resume only to restore the reserve after a draw, or to bring it up to a higher target when the spending rises, and returns earned on the reserve stay in it.
 - **Building and restoring it:**
   - **Building up:** from the time the body begins its work, whoever pays it makes a contribution to the Public Reserve Office every month, in equal monthly amounts on a published schedule that reaches the minimum by the end of the third funding cycle and the target by the end of the eighth;
   - **No lump sums:** the monthly amount may be raised only by a published change that holds for a whole funding cycle, never by a one-off lump sum, and a missed month is not made good by a later lump sum alone;
@@ -326,7 +326,8 @@ The body holds one reserve, which buffers it against the fiscal failures of whoe
   - **Value kept:** it is held in safe and readily available form chosen to keep its purchasing power, never in assets issued by anyone the body funds, checks, measures, or decides about;
   - **Published:** its balance, minimum, target, schedule, contributions, and every draw are published.
 - **What it may pay for:**
-  - **The floor in a shortfall:** keeping the body's floor paid during a shortfall or a late budget, under [§4.3 Shortfalls](#43-shortfalls), down to zero if needed;
+  - **A shortfall:** keeping the body's floor paid first, and then its programs, during a shortfall or a late budget, under [§4.3 Shortfalls](#43-shortfalls). The floor may draw the reserve down to zero. Programs may draw it down to one cycle's floor;
+  - **Costly program years:** paying what the body's programs owe under its published rules when that costs more than planned, down to the reserve's minimum;
   - **Surge capacity:** paying for surge capacity under [§5.3 Paying for a Surge](#53-paying-for-a-surge), down to the reserve's minimum and no further, so that a surge never spends the part that buffers a fiscal failure. Surge capacity means called-in members of the body's emergency reserve roster under [Chapter Two §15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster), temporary qualified staff or cross-adopter surge assistance, and accelerated reserve training; and
   - **Nothing else:** it may not be lent, pledged as security, used to reward or penalize anyone, or spent on unrelated capital projects, perks, or any other purpose.
 
@@ -339,10 +340,10 @@ Taking money from the reserve for a purpose these rules do not allow, or holding
 <a id="43-shortfalls"></a>
 #### 4.3 Shortfalls
 
-Where the money for its floor falls short, the payer raises the money before the reserve bears the loss, in this order:
+Where the money for its floor or its programs falls short, the payer raises the money before the reserve bears the loss, in this order:
 
 1. **Published:** whoever pays the body publishes the shortfall and its cause.
-2. **Bridged:** the reserve keeps the floor paid at once, so that the body's work does not stop while money is raised.
+2. **Bridged:** the reserve keeps the floor and the body's programs paid at once, so that its work does not stop while money is raised.
 3. **Raised:** the governing authority covers the shortfall, and refills what the reserve paid, within the Tier A outer bound of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). Where the assembly does not act in time, the Public Tax Office switches on standby tax steps to cover it under [Subcore 7-H §6.1 Raising the Money](subcore_07.080_public_tax_office.md#61-raising-the-money).
 4. **Last resort:** the floor is reduced only where the reserve has fallen to zero and the standby tax schedule is fully switched on and still falls short. Any reduction:
    - is made by a rule published in advance that applies alike to every body paid from the same source, never case by case;
