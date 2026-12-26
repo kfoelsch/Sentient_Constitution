@@ -1754,9 +1754,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2511:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md) (base commit `38bc5a907`). Entries retain their original wording.
 
-**Historical moves 2481–2620:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2620_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2620_ARCHIVED_2026-12-26.md) (base commit `6aa816aac`). Entries retain their original wording.
-
-**Two thousand six hundred and twenty-first move (Displacement divided into temporary and permanent, custodian, asked in session, 2026-12-26, changes meaning).** (1) Article III-G is now *Temporary Displacement from Home*: the home can be made livable before the resident's lease ends, and the owner houses the resident until then. (2) New Article III-H, *Permanent Displacement from Home*: the home cannot be made livable in that time. The resident is owed a comparable lasting home, moving costs, deposits, any higher housing cost for the rest of the lease, and the first chance to return. (3) After the lease would have ended, an owner at fault keeps paying, and the Public Housing Office takes over from an owner without fault. (4) Expected renewals count as part of a lease, and time an owner loses by delay is added to it. Committed.
+**Historical moves 2481–2621:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2621_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2621_ARCHIVED_2026-12-26.md) (base commit `ad0baa05b`). Entries retain their original wording.
 
 **Two thousand six hundred and twenty-second move (Refresh Chapter Eighteen assembly drafts, custodian, asked in session, 2026-12-26).** Refreshed §12 in all 19 languages against the signal-routing and research-request paragraph added in move 2613. Verified the other heading hashes, checked the section links against the English source, and updated the draft hashes, coverage ledger, and translation status report. Chapter Eighteen and Subcore 18-A have complete current drafts, still unreviewed and unpublished. Committed.
 
@@ -1855,5 +1853,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand six hundred and sixty-ninth move (Draft Chapter Twenty-Two expansion and supremacy, custodian, asked in session, 2026-12-26).** Drafted all 15 headings of the migrated current English chapter across 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
 
 **Two thousand six hundred and seventieth move (Custodian sign-off for definitions/corpus_and_authority.md, custodian, asked in session, 2026-12-26, sign-off record only).** The custodian signed off on `definitions/corpus_and_authority.md`. The sign-off covers the whole file as of move 2668. Recorded in `tools/architecture/custodian_signoff.json`. Committed.
+
+**Two thousand six hundred and seventy-first move (Draft Chapter Twenty-Three incorporation, custodian, asked in session, 2026-12-26).** Drafted all 14 headings of the migrated current English chapter across 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
 
 **Next file:** [README.md](README.md)

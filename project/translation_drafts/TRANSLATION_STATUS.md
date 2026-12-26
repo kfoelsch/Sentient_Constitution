@@ -4,8 +4,8 @@ Generated from current English sources and recorded draft coverage. Refresh with
 
 ## At a glance
 
-- Source files: 133 · Complete 31 · Partial 26 · Recheck 0 · No tracked draft 76
-- Current complete draft units: 18202/52478 (34.7%; heading × language); partial 19, stale 1387, invalid 0, missing 32870, other/duplicate 0
+- Source files: 133 · Complete 32 · Partial 26 · Recheck 0 · No tracked draft 75
+- Current complete draft units: 18468/52478 (35.2%; heading × language); partial 19, stale 1387, invalid 0, missing 32604, other/duplicate 0
 - Files with source or draft reconciliation flags: 22
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -43,31 +43,31 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 20 · Chapter Twenty: Non-Regression And Substantive Amendment Validity | 2 | 1 | 1 | 0 | 0 | 304/323 | 1 |
 | 21 · Chapter Twenty-One: Amendment, Ratification, And Procedural Validity | 1 | 1 | 0 | 0 | 0 | 646/646 | 0 |
 | 22 · Chapter Twenty-Two: Expansion, Supremacy, And External Legal Orders | 1 | 1 | 0 | 0 | 0 | 285/285 | 0 |
-| 23 · Chapter Twenty-Three: Incorporation Bridge | 1 | 0 | 0 | 0 | 1 | 0/266 | 0 |
+| 23 · Chapter Twenty-Three: Incorporation Bridge | 1 | 1 | 0 | 0 | 0 | 266/266 | 0 |
 
 ## Languages
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 958 | 1 | 73 | 1730 | 0 |
-| Bengali (bn) | 958 | 1 | 73 | 1730 | 0 |
-| Spanish (es) | 958 | 1 | 73 | 1730 | 0 |
-| Persian (fa) | 958 | 1 | 73 | 1730 | 0 |
-| French (fr) | 958 | 1 | 73 | 1730 | 0 |
-| Hindi (hi) | 958 | 1 | 73 | 1730 | 0 |
-| Indonesian (id) | 958 | 1 | 73 | 1730 | 0 |
-| Japanese (ja) | 958 | 1 | 73 | 1730 | 0 |
-| Korean (ko) | 958 | 1 | 73 | 1730 | 0 |
-| Marathi (mr) | 958 | 1 | 73 | 1730 | 0 |
-| Portuguese (pt) | 958 | 1 | 73 | 1730 | 0 |
-| Russian (ru) | 958 | 1 | 73 | 1730 | 0 |
-| Tamil (ta) | 958 | 1 | 73 | 1730 | 0 |
-| Telugu (te) | 958 | 1 | 73 | 1730 | 0 |
-| Thai (th) | 958 | 1 | 73 | 1730 | 0 |
-| Turkish (tr) | 958 | 1 | 73 | 1730 | 0 |
-| Urdu (ur) | 958 | 1 | 73 | 1730 | 0 |
-| Vietnamese (vi) | 958 | 1 | 73 | 1730 | 0 |
-| Chinese (zh) | 958 | 1 | 73 | 1730 | 0 |
+| Arabic (ar) | 972 | 1 | 73 | 1716 | 0 |
+| Bengali (bn) | 972 | 1 | 73 | 1716 | 0 |
+| Spanish (es) | 972 | 1 | 73 | 1716 | 0 |
+| Persian (fa) | 972 | 1 | 73 | 1716 | 0 |
+| French (fr) | 972 | 1 | 73 | 1716 | 0 |
+| Hindi (hi) | 972 | 1 | 73 | 1716 | 0 |
+| Indonesian (id) | 972 | 1 | 73 | 1716 | 0 |
+| Japanese (ja) | 972 | 1 | 73 | 1716 | 0 |
+| Korean (ko) | 972 | 1 | 73 | 1716 | 0 |
+| Marathi (mr) | 972 | 1 | 73 | 1716 | 0 |
+| Portuguese (pt) | 972 | 1 | 73 | 1716 | 0 |
+| Russian (ru) | 972 | 1 | 73 | 1716 | 0 |
+| Tamil (ta) | 972 | 1 | 73 | 1716 | 0 |
+| Telugu (te) | 972 | 1 | 73 | 1716 | 0 |
+| Thai (th) | 972 | 1 | 73 | 1716 | 0 |
+| Turkish (tr) | 972 | 1 | 73 | 1716 | 0 |
+| Urdu (ur) | 972 | 1 | 73 | 1716 | 0 |
+| Vietnamese (vi) | 972 | 1 | 73 | 1716 | 0 |
+| Chinese (zh) | 972 | 1 | 73 | 1716 | 0 |
 
 ## Published translations and review
 
@@ -378,6 +378,6 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER TWENTY-THREE: INCORPORATION BRIDGE](../../core_23.000_incorporation.md) | untracked | 0/266 | — |
+| [CHAPTER TWENTY-THREE: INCORPORATION BRIDGE](../../core_23.000_incorporation.md) | complete | 266/266 | [coverage](2026-12-26/ch23_incorporation/coverage.json) |
 
 </details>

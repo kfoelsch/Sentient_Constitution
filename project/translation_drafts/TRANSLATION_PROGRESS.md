@@ -32,6 +32,8 @@ Subcore 19-A special enforcement is partially drafted in [Subcore 19-A special e
 
 Subcore 20-A non-regression determinations is fully drafted in [Subcore 20-A non-regression determinations](2026-12-26/ch20a_non_regression_determinations/README.md). Drafts remain unreviewed and unpublished.
 
+Chapter Twenty-Three incorporation is fully drafted in [Chapter Twenty-Three incorporation](2026-12-26/ch23_incorporation/README.md). Drafts remain unreviewed and unpublished.
+
 Chapter Twenty-Two expansion and supremacy is fully drafted in [Chapter Twenty-Two expansion and supremacy](2026-12-26/ch22_expansion_supremacy/README.md). Drafts remain unreviewed and unpublished.
 
 Chapter Twenty-One amendment and ratification is fully drafted in [Chapter Twenty-One amendment and ratification](2026-12-26/ch21_amendment_ratification/README.md). Drafts remain unreviewed and unpublished.
@@ -270,6 +272,26 @@ would require locating and checking an earlier draft and its links.
 Estimated source reading and drafting scope is 3,328 English words per
 locale across 19 locales, plus link and fidelity review. Drafts remain
 unreviewed and unpublished.
+
+## Chapter Twenty-Three incorporation evaluation (2026-12-26)
+
+Current source: `core_23.000_incorporation.md`, SHA-256
+`ebe4795d3e60fed7aca82171e45228c7127e4348c9a50b940f0e6eaac78b7d17`.
+Before migration, `core_24.000_incorporation.md` at
+`5ab805561` had SHA-256
+`5022c02abb29d15e08dd566b1123a1adf4fd331d47f7ce792c6dddd764ef9b97`.
+Both have 2,685 words. A line comparison matches 245 of 275 lines.
+The 30 differing lines include renumbered cross-references and navigation
+wording. No coverage record for the former incorporation source was found.
+The historical Chapter Twenty-Three expansion drafts now cover Chapter
+Twenty-Two.
+
+Choose fresh drafting against the current source, selectively reusing
+aligned terminology and shared passages. Full remapping would require
+locating and checking an earlier translation and its links. Estimated
+source reading and drafting scope is 2,685 English words per locale across
+19 locales, plus link and fidelity review. Drafts remain unreviewed and
+unpublished.
 
 ## Required evaluation for each source
 
