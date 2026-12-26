@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:40:10+00:00",
+  "generated_at": "2026-12-26T12:43:32+00:00",
   "source": "ai_corpus/indexes/definition_registry.json",
   "overrides": "tools/architecture/hierarchy_overrides.json",
   "entry_count": 351,
@@ -2418,7 +2418,7 @@
       "term": "Info-Sphere",
       "canonical_file": "definitions/privacy_and_information.md",
       "anchor": "#info-sphere",
-      "line_start": 438,
+      "line_start": 440,
       "definition_class": "independent",
       "tetrad_leg": "Participation",
       "primary_aim": "cross-cutting",

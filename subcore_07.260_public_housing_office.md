@@ -57,7 +57,7 @@ Subcore 7-Z is the constitutional owner of **the public watch over housing need,
 
 **Out of scope:** Apart from the two powers in §7 (*Homes That Cannot Stay in Use*), the office measures, funds, arranges, and advises. It does not:
 
-- **Command residents:** evict or move anyone, enter a home without the consent, warrant, or order that [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*) requires, or make help depend on how a sentient lives;
+- **Command residents:** evict or move anyone, enter a home except as [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*) or **Article VII-H** (*Entry for Upkeep*) allows, or make help depend on how a sentient lives;
 - **Command others:** set rents, take property from an owner who will not sell, fine, license, or sanction anyone. Limits on rents and other duties of owners belong to assemblies, and suspected wrongdoing goes to the forums; or
 - **Take on another role:**
   - **Own or run homes:** act as a landlord or builder, or favor a provider;
@@ -240,7 +240,7 @@ The office funds homes that others build, buy, repair, or run, on these terms:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Two §4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) (2.000 §4).
-- Read with: [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*).
+- Read with: [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*) and [Article VII-H](core_04.010_rights_part_b.md#article-vii-h-entry-for-upkeep) (*Entry for Upkeep*).
 
 </details>
 
@@ -280,7 +280,7 @@ It chooses where to act first by a published rule that weighs the harm, how fast
 Treatment is done by qualified workers, on these terms:
 
 - **Entry:**
-  - **The usual rule:** every entry follows **Article VII** (*Self-Ownership*)-F (*Entry to protect or maintain property*), including written notice of the work, the time, and any chemicals. A plan for a whole building or area adds no power to enter.
+  - **The usual rule:** every entry follows [Article VII-H](core_04.010_rights_part_b.md#article-vii-h-entry-for-upkeep) (*Entry for Upkeep*), including written notice of the work, the time, and any chemicals. A plan for a whole building or area adds no power to enter.
   - **If a resident refuses:** the office first looks for a method or time the resident accepts. If the hazard would still spread, it may ask a forum for an order.
 - **The safest method that works:** prevention, sealing, heat, traps, and better airflow come before chemicals. Pest control causes no needless suffering and protects other species.
 - **Care for residents:** where a home cannot be used during the work, the office funds a suitable place to stay, help with preparing the home, and replacement of essential belongings that must be destroyed.

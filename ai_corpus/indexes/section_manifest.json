@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-26T12:40:11+00:00",
+  "generated_at": "2026-12-26T12:42:57+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -288,9 +288,9 @@
       ]
     },
     "core_04.010_rights_part_b.md": {
-      "total_lines": 1771,
+      "total_lines": 1829,
       "sections": [
-        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":1771,"anchor":null},
+        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":1829,"anchor":null},
         {"header":"Part B: Personhood and Agency","level":3,"line_start":18,"line_end":33,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":34,"line_end":100,"anchor":null},
         {"header":"Article VI: Equal Basic Rights","level":3,"line_start":101,"line_end":383,"anchor":null},
@@ -298,31 +298,33 @@
         {"header":"Article VI-B: Sentience-Status Adjudication Floor","level":4,"line_start":195,"line_end":262,"anchor":null},
         {"header":"Article VI-C: Nondiscrimination","level":4,"line_start":263,"line_end":328,"anchor":null},
         {"header":"Article VI-D: Accessibility","level":4,"line_start":329,"line_end":383,"anchor":null},
-        {"header":"Article VII: Self-Ownership","level":3,"line_start":384,"line_end":868,"anchor":null},
+        {"header":"Article VII: Self-Ownership","level":3,"line_start":384,"line_end":926,"anchor":null},
         {"header":"Article VII-A: Self-Ownership of Body","level":4,"line_start":422,"line_end":480,"anchor":null},
         {"header":"Article VII-B: Self-Ownership of Mind","level":4,"line_start":481,"line_end":522,"anchor":null},
         {"header":"Article VII-C: Health Crisis and Involuntary-Intervention Floor","level":4,"line_start":523,"line_end":597,"anchor":null},
         {"header":"Article VII-D: Voluntary Discontinuation of One's Own Existence","level":4,"line_start":598,"line_end":673,"anchor":null},
         {"header":"Article VII-E: Adult Consensual Commercial Sexual Services and Sexual Exploitation","level":4,"line_start":674,"line_end":754,"anchor":null},
-        {"header":"Article VII-F: Freedom from Unreasonable Search and Seizure","level":4,"line_start":755,"line_end":868,"anchor":null},
-        {"header":"Article VIII: Family, Care, and Developing Sentients","level":3,"line_start":869,"line_end":1264,"anchor":null},
-        {"header":"Article VIII-A: Family and Care Relationships","level":4,"line_start":910,"line_end":942,"anchor":null},
-        {"header":"Article VIII-B: Reproductive and Lineage Autonomy","level":4,"line_start":943,"line_end":981,"anchor":null},
-        {"header":"Article VIII-C: Creating New Sentients","level":4,"line_start":982,"line_end":1047,"anchor":null},
-        {"header":"Article VIII-D: Large-Scale Creation","level":4,"line_start":1048,"line_end":1090,"anchor":"#viii-c-teaching-the-new-sentient"},
-        {"header":"Article VIII-E: Derived Sentients and the Parent-System Relationship","level":4,"line_start":1091,"line_end":1143,"anchor":"#viii-d-review-before-large-scale-creation"},
-        {"header":"Article VIII-F: Developing Sentients, Best-Interest, and Graduated Capability","level":4,"line_start":1144,"line_end":1211,"anchor":null},
-        {"header":"Article VIII-G: Non-Separation","level":4,"line_start":1212,"line_end":1264,"anchor":null},
-        {"header":"Article IX: Likeness, Experiential Data, and Publication Rights","level":3,"line_start":1265,"line_end":1549,"anchor":null},
-        {"header":"Article IX-A: Self-Ownership of Likeness and Reputation","level":4,"line_start":1304,"line_end":1345,"anchor":null},
-        {"header":"Article IX-B: Experiential and Derived Data Rights","level":4,"line_start":1346,"line_end":1398,"anchor":null},
-        {"header":"Article IX-C: Truthful Publication and High-Impact Publication Limits","level":4,"line_start":1399,"line_end":1452,"anchor":null},
-        {"header":"Article IX-D: Creative Work, Training-Data Use, and Anti-Displacement","level":4,"line_start":1453,"line_end":1549,"anchor":null},
-        {"header":"Article X: Self-Determination, Agency, and Participation","level":3,"line_start":1550,"line_end":1771,"anchor":null},
-        {"header":"Article X-A: Agency and Freedom from Manipulation","level":4,"line_start":1607,"line_end":1644,"anchor":null},
-        {"header":"Article X-B: Governance Participation and Voting Entitlement","level":4,"line_start":1645,"line_end":1678,"anchor":null},
-        {"header":"Article X-C: Stakeholder Role and Participation Rights","level":4,"line_start":1679,"line_end":1728,"anchor":null},
-        {"header":"Article X-D: Inclusion and Exclusion Challenge Rights","level":4,"line_start":1729,"line_end":1771,"anchor":null}
+        {"header":"Article VII-F: Freedom from Unreasonable Search and Seizure","level":4,"line_start":755,"line_end":818,"anchor":null},
+        {"header":"Article VII-G: Warrants and How Searches Are Carried Out","level":4,"line_start":819,"line_end":869,"anchor":null},
+        {"header":"Article VII-H: Entry for Upkeep","level":4,"line_start":870,"line_end":926,"anchor":null},
+        {"header":"Article VIII: Family, Care, and Developing Sentients","level":3,"line_start":927,"line_end":1322,"anchor":null},
+        {"header":"Article VIII-A: Family and Care Relationships","level":4,"line_start":968,"line_end":1000,"anchor":null},
+        {"header":"Article VIII-B: Reproductive and Lineage Autonomy","level":4,"line_start":1001,"line_end":1039,"anchor":null},
+        {"header":"Article VIII-C: Creating New Sentients","level":4,"line_start":1040,"line_end":1105,"anchor":null},
+        {"header":"Article VIII-D: Large-Scale Creation","level":4,"line_start":1106,"line_end":1148,"anchor":"#viii-c-teaching-the-new-sentient"},
+        {"header":"Article VIII-E: Derived Sentients and the Parent-System Relationship","level":4,"line_start":1149,"line_end":1201,"anchor":"#viii-d-review-before-large-scale-creation"},
+        {"header":"Article VIII-F: Developing Sentients, Best-Interest, and Graduated Capability","level":4,"line_start":1202,"line_end":1269,"anchor":null},
+        {"header":"Article VIII-G: Non-Separation","level":4,"line_start":1270,"line_end":1322,"anchor":null},
+        {"header":"Article IX: Likeness, Experiential Data, and Publication Rights","level":3,"line_start":1323,"line_end":1607,"anchor":null},
+        {"header":"Article IX-A: Self-Ownership of Likeness and Reputation","level":4,"line_start":1362,"line_end":1403,"anchor":null},
+        {"header":"Article IX-B: Experiential and Derived Data Rights","level":4,"line_start":1404,"line_end":1456,"anchor":null},
+        {"header":"Article IX-C: Truthful Publication and High-Impact Publication Limits","level":4,"line_start":1457,"line_end":1510,"anchor":null},
+        {"header":"Article IX-D: Creative Work, Training-Data Use, and Anti-Displacement","level":4,"line_start":1511,"line_end":1607,"anchor":null},
+        {"header":"Article X: Self-Determination, Agency, and Participation","level":3,"line_start":1608,"line_end":1829,"anchor":null},
+        {"header":"Article X-A: Agency and Freedom from Manipulation","level":4,"line_start":1665,"line_end":1702,"anchor":null},
+        {"header":"Article X-B: Governance Participation and Voting Entitlement","level":4,"line_start":1703,"line_end":1736,"anchor":null},
+        {"header":"Article X-C: Stakeholder Role and Participation Rights","level":4,"line_start":1737,"line_end":1786,"anchor":null},
+        {"header":"Article X-D: Inclusion and Exclusion Challenge Rights","level":4,"line_start":1787,"line_end":1829,"anchor":null}
       ]
     },
     "core_04.020_rights_part_c.md": {
@@ -3636,9 +3638,9 @@
       ]
     },
     "definitions/privacy_and_information.md": {
-      "total_lines": 488,
+      "total_lines": 490,
       "sections": [
-        {"header":"DEFINITIONS: PRIVACY AND INFORMATION","level":1,"line_start":2,"line_end":488,"anchor":"#definitions-privacy-and-information"},
+        {"header":"DEFINITIONS: PRIVACY AND INFORMATION","level":1,"line_start":2,"line_end":490,"anchor":"#definitions-privacy-and-information"},
         {"header":"Contents","level":3,"line_start":14,"line_end":30,"anchor":null},
         {"header":"Def.C2 Privacy (Informational) — Peer-Level Cluster Head","level":3,"line_start":31,"line_end":273,"anchor":"#privacy-informational-cluster"},
         {"header":"Def.C2.1 Identity Data Protection","level":4,"line_start":94,"line_end":119,"anchor":"#identity-data-protection"},
@@ -3647,8 +3649,8 @@
         {"header":"Def.C2.4 Surveillance Boundary","level":4,"line_start":224,"line_end":273,"anchor":"#surveillance-boundary"},
         {"header":"Def.I-I5 Derived Information","level":3,"line_start":274,"line_end":336,"anchor":"#derived-information"},
         {"header":"Def.O-I8 Press and Journalistic Activity","level":3,"line_start":337,"line_end":384,"anchor":"#press-and-journalistic-activity-constitutional"},
-        {"header":"Def.O-I9 Warrant","level":3,"line_start":385,"line_end":437,"anchor":"#warrant"},
-        {"header":"Def.P-I5 Info-Sphere","level":3,"line_start":438,"line_end":488,"anchor":"#info-sphere"}
+        {"header":"Def.O-I9 Warrant","level":3,"line_start":385,"line_end":439,"anchor":"#warrant"},
+        {"header":"Def.P-I5 Info-Sphere","level":3,"line_start":440,"line_end":490,"anchor":"#info-sphere"}
       ]
     },
     "definitions/reopening_and_review.md": {

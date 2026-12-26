@@ -73,7 +73,7 @@ flowchart TB
     %% links set the layout: ~~~ puts a node one level down, and ~~~~ two, which opens the gap between rows.
     BH1["Articles VI–VII"]
     B1["Article VI · Equal Basic Rights<br/><br/>• Dignity and equal standing<br/>• Sentience-status adjudication<br/>• Nondiscrimination<br/>• Accessibility"]
-    B2["Article VII · Self-Ownership<br/><br/>• Self-ownership of body<br/>• Self-ownership of mind<br/>• Health crisis and involuntary intervention<br/>• Voluntary discontinuation of one's own existence<br/>• Commercial sexual services and sexual exploitation<br/>• Freedom from unreasonable search and seizure"]
+    B2["Article VII · Self-Ownership<br/><br/>• Self-ownership of body<br/>• Self-ownership of mind<br/>• Health crisis and involuntary intervention<br/>• Voluntary discontinuation of one's own existence<br/>• Commercial sexual services and sexual exploitation<br/>• Freedom from unreasonable search and seizure<br/>• Warrants and how searches are carried out<br/>• Entry for upkeep"]
     BH2["Articles VIII–IX"]
     B3["Article VIII · Family, Care, and Developing Sentients<br/><br/>• Family and care relationships<br/>• Reproductive and lineage autonomy<br/>• Creating new sentients<br/>• Large-scale creation<br/>• Derived sentients and parent-system limits<br/>• Developing sentients and best interest<br/>• Non-separation"]
     B4["Article IX · Likeness, Experiential Data, and Publication Rights<br/><br/>• Likeness and reputation<br/>• Experiential and derived data<br/>• Truthful and high-impact publication<br/>• Creative work and training data"]
@@ -774,19 +774,16 @@ This Article sets out the decriminalization floor for adult consensual sexual se
 - [Consent](definitions/agency_consent_expression.md#defp-s12-consent) · [O](definitions/agency_consent_expression.md#defp-s12-consent) · [M](definitions/agency_consent_expression.md#consent-constitutional-a) · [A](definitions/agency_consent_expression.md#consent-constitutional-a) · [C](definitions/agency_consent_expression.md#consent-constitutional-c)
 - [Privacy (Informational)](definitions/privacy_and_information.md#defc22-privacy-informational) · [O](definitions/privacy_and_information.md#defc22-privacy-informational) · [M](definitions/privacy_and_information.md#privacy-informational-a) · [A](definitions/privacy_and_information.md#privacy-informational-a) · [C](definitions/privacy_and_information.md#privacy-informational-c)
 - [Surveillance Boundary](definitions/privacy_and_information.md#defc24-surveillance-boundary) · [O](definitions/privacy_and_information.md#defc24-surveillance-boundary) · [M](definitions/privacy_and_information.md#surveillance-boundary-a) · [A](definitions/privacy_and_information.md#surveillance-boundary-a) · [C](definitions/privacy_and_information.md#surveillance-boundary-c)
-- [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
-- [Due Process](definitions/accountability_and_redress.md#defa-s18-due-process) · [O](definitions/accountability_and_redress.md#defa-s18-due-process) · [M](definitions/accountability_and_redress.md#due-process-constitutional-a) · [A](definitions/accountability_and_redress.md#due-process-constitutional-a) · [C](definitions/accountability_and_redress.md#due-process-constitutional-c)
-- [Harassment and Bullying](definitions/harm_and_proportionality.md#defa14-harassment-and-bullying) · [O](definitions/harm_and_proportionality.md#defa14-harassment-and-bullying) · [M](definitions/harm_and_proportionality.md#harassment-and-bullying-a) · [A](definitions/harm_and_proportionality.md#harassment-and-bullying-a) · [C](definitions/harm_and_proportionality.md#harassment-and-bullying-c)
-- [High Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny) · [O](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny) · [M](definitions/materiality_and_scrutiny.md#high-scrutiny-a) · [A](definitions/materiality_and_scrutiny.md#high-scrutiny-a) · [C](definitions/materiality_and_scrutiny.md#high-scrutiny-c)
 
 </details>
 
 <br>
 
-*In plain terms: your home, your belongings, your devices, and your messages are yours. No one may enter, search, or take them unless you freely agree, a forum has first given a warrant for it, or someone is about to be badly hurt. Those who look after a building may come in to stop damage such as a gas leak or a burst pipe, or, with notice, for upkeep such as repairs and pest control, but not to look through your things, and never as an excuse to bully or harass you. Saying no is never held against you. What is taken by breaking these rules cannot be used against you. Institutions do not have this shield for their own workplaces and operations, which may be inspected.*
+*In plain terms: your home, your belongings, your devices, and your messages are yours. No one may enter, search, or take them unless you freely agree, a forum has first given a warrant for it, or someone is about to be badly hurt. Saying no is never held against you. Institutions do not have this shield for their own workplaces and operations, which may be inspected.*
 
 This Article is a boundary on every power in this Constitution. A rule that lets anyone enter, search, inspect, collect, or take something is read within it, whatever the purpose and whoever acts.
+
+[**Article VII-G**](#article-vii-g-warrants-and-how-searches-are-carried-out) (*Warrants and How Searches Are Carried Out*) says what a warrant must contain, how a search is carried out, and what follows an unlawful one.
 
 **What is protected:**
 
@@ -799,17 +796,103 @@ This Article is a boundary on every power in this Constitution. A rule that lets
 - **Only for one of three reasons:** no one may search or take anything unless one of these three reasons applies. The only exceptions are the two limited safety searches described below:
   - **Consent:** the sentient freely gives informed [Consent](definitions/agency_consent_expression.md#defp-s12-consent), and may limit or withdraw it at any time. Consent is not free when it is the price of housing, work, care, or another essential. One resident's consent does not open another resident's private space or belongings.
   - **Immediate danger:** a sentient faces death or serious injury unless someone acts before a forum could. The search or seizure goes no further than ending the danger. Independent review begins inside the Tier A [prompt-review window](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review), which is 24 hours. The risk of losing evidence is not by itself immediate danger.
-  - **A warrant:** an independent forum has approved it in advance, in a [Warrant](definitions/privacy_and_information.md#defo-i9-warrant) that meets the terms below.
-- **What a warrant requires:**
-  - **Specific facts:** verified facts give good reason to believe that a named thing or sentient connected to a violation or a danger will be found in a named place. A rumor, a risk score, a group the sentient belongs to, or protected activity is never enough.
-  - **Narrow terms:** the warrant names the place, who or what may be looked for or taken, who may act, and when it expires. Less intrusive means would not work. No warrant is open-ended or covers a whole group or area.
+  - **A warrant:** an independent forum has approved it in advance, in a [Warrant](definitions/privacy_and_information.md#defo-i9-warrant) that meets **Article VII-G** (*Warrants and How Searches Are Carried Out*).
 - **Two limited safety searches:** neither may be used to look for evidence, and each goes no further than finding weapons or other means of serious harm:
   - **Lawful detention:** a sentient who is lawfully detained may be searched for them; and
   - **Entry to a secured place:** visitors may be screened for them where the danger is documented and the rule is published and the same for everyone. A sentient may turn back instead.
 
-**Entry to protect or maintain property:**
+**Who is bound, and who is protected:**
 
-Entry for upkeep is not a search, and it needs none of the three reasons above. It is allowed only on the terms here and in the next group:
+- **Everyone is bound:** every public body, institution, system, and sentient, including enforcement, defense, and intelligence bodies, landlords, employers, and platforms. No one may buy, request, or accept from anyone else what this Article bars them from taking directly.
+- **Sentients are protected:** the right belongs to individual sentients. An institution's workplaces, systems, and records of operation are open to inspection under [**Article XVIII-E**](core_04.030_rights_part_d.md#article-xviii-e-inspection-of-institutions-and-systems) (*Inspection of Institutions and Systems*). That sub-Article never opens a home or a sentient's own belongings.
+- **Developing sentients:** the right is theirs too. A carer's ordinary care is judged under **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*), not as a search.
+
+**How this Article fits with other rules:**
+
+- **Taking to carry out a binding order:** freezing or seizing money and assets to repair harm also follows [Subcore 19-A §4 Money, Assets, and Seizure](subcore_19.010_special_enforcement.md#4-money-assets-and-seizure), including the protected minimum. The binding order serves as the warrant for the assets it names. It does not allow entry to a home unless it says so.
+- **What is not a search or seizure:**
+  - **Required disclosures:** giving a fact or filing that **Article XVIII-D** (*Duties to Give Facts*) requires is not a search. An order to hand over a sentient's private papers, messages, or devices is, and needs one of the three reasons for a search.
+  - **Holding a sentient:** detention is not a seizure under this Article. It must meet **Article XXIX-B** (*Restriction Floors*).
+  - **Entry for upkeep:** entering a home to prevent damage or do repairs is not a search. It is allowed only on the terms of [**Article VII-H**](#article-vii-h-entry-for-upkeep) (*Entry for Upkeep*).
+- **No emergency suspends it:** an emergency declaration adds no new reason to the three above, and does not widen entry for upkeep.
+
+#### Article VII-G: Warrants and How Searches Are Carried Out
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) (2.000 §7.1), through [**Article VII-F**](#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*).
+- Downstream:
+  - [Subcore 19-B §3.3 Seizure, Third Parties, and Return](subcore_19.020_special_enforcement_procedure.md#33-seizure-third-parties-and-return); and
+  - [Subcore 19-F §6 Authorization in Advance](subcore_19.060_exceptional_powers_oversight.md#6-authorization-in-advance).
+- Read with: **Article XVII-B** (*Right to Redress and Remedy*).
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Warrant](definitions/privacy_and_information.md#defo-i9-warrant) · [O](definitions/privacy_and_information.md#defo-i9-warrant) · [M](definitions/privacy_and_information.md#warrant-a) · [A](definitions/privacy_and_information.md#warrant-a) · [C](definitions/privacy_and_information.md#warrant-c)
+- [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
+- [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [Due Process](definitions/accountability_and_redress.md#defa-s18-due-process) · [O](definitions/accountability_and_redress.md#defa-s18-due-process) · [M](definitions/accountability_and_redress.md#due-process-constitutional-a) · [A](definitions/accountability_and_redress.md#due-process-constitutional-a) · [C](definitions/accountability_and_redress.md#due-process-constitutional-c)
+
+</details>
+
+<br>
+
+*In plain terms: a warrant must rest on checked facts, and must say exactly where, what, who, and until when. Those who search must show it, take only what it covers, and give you a list. You may refuse or ask to see the warrant without being punished for it. What is taken by breaking these rules cannot be used against you.*
+
+This sub-Article sets the terms for every search or seizure that **Article VII-F** (*Freedom from Unreasonable Search and Seizure*) allows.
+
+**What a warrant requires:**
+
+A [Warrant](definitions/privacy_and_information.md#defo-i9-warrant) is given only on these terms:
+
+- **An independent forum:** the forum is separate from the body that asks, and decides before the search or seizure happens.
+- **Specific facts:** verified facts give good reason to believe that a named thing or sentient connected to a violation or a danger will be found in a named place. A rumor, a risk score, a group the sentient belongs to, or protected activity is never enough.
+- **Narrow terms:** the warrant names the place, who or what may be looked for or taken, who may act, and when it expires. Less intrusive means would not work. No warrant is open-ended or covers a whole group or area.
+
+**How a search or seizure is carried out:**
+
+- **Openly and with care:** those who act say who they are, show the warrant if they rely on one, and cause no more intrusion, damage, or fear than the task needs. Only covert measures that **Article XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*) allows may delay notice, and they still need a warrant.
+- **What is taken:**
+  - **Limited and listed:** only what the consent or warrant covers, or the danger requires, is taken. The sentient gets a written list at once and may challenge the taking before a forum. Private information outside those limits is not read, copied, or kept.
+  - **Returned:** everything is given back when the reason ends. The one exception is a means of harm that [Subcore 19-B §3.3 Seizure, Third Parties, and Return](subcore_19.020_special_enforcement_procedure.md#33-seizure-third-parties-and-return) never returns to the sentient who used it.
+- **Recorded:** the reason for the search, what it covered, and its result go into a [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record).
+
+**Refusal and remedy:**
+
+- **No penalty for refusing:** saying no, or asking to see the warrant, is never evidence of a violation, a reason for a search, or obstruction.
+- **What an unlawful search finds:** nothing obtained by breaking this sub-Article or **Article VII-F** (*Freedom from Unreasonable Search and Seizure*), and nothing found through it, may be used against the sentient whose protection was broken. It is returned, or deleted where it is a copy, once it is no longer needed for that sentient's own defense or remedy or to hold those responsible to account.
+- **Remedy:** the sentient has redress under **Article XVII-B** (*Right to Redress and Remedy*), and those who ordered or carried out the search or seizure answer for it.
+
+#### Article VII-H: Entry for Upkeep
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: Principles: [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) (2.000 §7.1), through [**Article VII-F**](#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*).
+- Downstream: [Subcore 7-Z §6 The Healthy Homes Program](subcore_07.260_public_housing_office.md#6-the-healthy-homes-program).
+- Read with: [**Article VII-G**](#article-vii-g-warrants-and-how-searches-are-carried-out) (*Warrants and How Searches Are Carried Out*).
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Harassment and Bullying](definitions/harm_and_proportionality.md#defa14-harassment-and-bullying) · [O](definitions/harm_and_proportionality.md#defa14-harassment-and-bullying) · [M](definitions/harm_and_proportionality.md#harassment-and-bullying-a) · [A](definitions/harm_and_proportionality.md#harassment-and-bullying-a) · [C](definitions/harm_and_proportionality.md#harassment-and-bullying-c)
+- [High Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny) · [O](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny) · [M](definitions/materiality_and_scrutiny.md#high-scrutiny-a) · [A](definitions/materiality_and_scrutiny.md#high-scrutiny-a) · [C](definitions/materiality_and_scrutiny.md#high-scrutiny-c)
+
+</details>
+
+<br>
+
+*In plain terms: those who look after a building may come in to stop damage such as a gas leak or a burst pipe, or, with notice, for upkeep such as repairs and pest control. They may not look through your things, and may never use upkeep as an excuse to bully or harass you.*
+
+Entry for upkeep is not a search, and it needs none of the three reasons in **Article VII-F** (*Freedom from Unreasonable Search and Seizure*). It is allowed only on the terms of this sub-Article.
+
+**When entry is allowed:**
 
 - **Who and why:** those responsible for the upkeep of a place, its utilities, or a neighboring place may enter, or send a qualified worker, to prevent or repair damage or to keep the place safe and livable. For a digital sentient, this covers upkeep of the system that hosts its private operating environment.
 - **Urgent damage:** they may enter at once where damage is happening or about to happen and waiting to reach the resident would make it worse.
@@ -819,10 +902,12 @@ Entry for upkeep is not a search, and it needs none of the three reasons above. 
   - **The resident's part:** the resident may be present, may ask for another reasonable time, and may ask for a safer method where the work could harm someone living there.
   - **If the resident refuses:** a forum may order needed work. No one forces entry for planned upkeep without that order.
   - **Whole buildings and areas:** treatment arranged for many homes at once, as under [Subcore 7-Z §6 The Healthy Homes Program](subcore_07.260_public_housing_office.md#6-the-healthy-homes-program), follows the same terms in each home.
-- **Never a search in disguise:**
-  - **Only the work:** those who enter go only where the work requires, open or move belongings only as far as it requires, and leave the place secure.
-  - **No use as evidence:** they do not look for or record anything else, and do not bring or act for investigators. What they happen to see is not used against the resident, except to protect someone who faces death or serious injury.
-  - **Consequence:** an entry that breaks these terms is an unlawful search under this Article.
+
+**Never a search in disguise:**
+
+- **Only the work:** those who enter go only where the work requires, open or move belongings only as far as it requires, and leave the place secure.
+- **No use as evidence:** they do not look for or record anything else, and do not bring or act for investigators. What they happen to see is not used against the resident, except to protect someone who faces death or serious injury.
+- **Consequence:** an entry that breaks these terms is an unlawful search under **Article VII-F** (*Freedom from Unreasonable Search and Seizure*). The limits and remedies in **Article VII-G** (*Warrants and How Searches Are Carried Out*) then apply.
 
 **Upkeep is never a pretext for bullying or harassment:**
 
@@ -838,33 +923,6 @@ Upkeep may not be used for [Harassment and Bullying](definitions/harm_and_propor
   - **Seen as a whole:** the forum looks at all the entries together, including those affecting other residents or places under the same or related control. That each entry had an excuse of its own does not answer the pattern.
   - **Until it is answered:** the forum may limit further entries to urgent damage while it reviews the pattern.
 - **What a forum may do:** on a resident's request, it may stop further entries except for urgent damage, require a different worker or a witness of the resident's choice, order needed work done, and grant redress under **Article XVII-B** (*Right to Redress and Remedy*). A resident is never punished or evicted for asking.
-
-**How a search or seizure is carried out:**
-
-- **Openly and with care:** those who act say who they are, show the warrant if they rely on one, and cause no more intrusion, damage, or fear than the task needs. Only covert measures that **Article XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*) allows may delay notice, and they still need a warrant under this Article.
-- **What is taken:**
-  - **Limited and listed:** only what the consent or warrant covers, or the danger requires, is taken. The sentient gets a written list at once and may challenge the taking before a forum. Private information outside those limits is not read, copied, or kept.
-  - **Returned:** everything is given back when the reason ends. The one exception is a means of harm that [Subcore 19-B §3.3 Seizure, Third Parties, and Return](subcore_19.020_special_enforcement_procedure.md#33-seizure-third-parties-and-return) never returns to the sentient who used it.
-- **Recorded:** the reason for the search, what it covered, and its result go into a [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record).
-
-**Refusal and remedy:**
-
-- **No penalty for refusing:** saying no, or asking to see the warrant, is never evidence of a violation, a reason for a search, or obstruction.
-- **What an unlawful search finds:** nothing obtained by breaking this Article, and nothing found through it, may be used against the sentient whose protection was broken. It is returned, or deleted where it is a copy, once it is no longer needed for that sentient's own defense or remedy or to hold those responsible to account.
-- **Remedy:** the sentient has redress under **Article XVII-B** (*Right to Redress and Remedy*), and those who ordered or carried out the search or seizure answer for it.
-
-**Who is bound, and who is protected:**
-
-- **Everyone is bound:** every public body, institution, system, and sentient, including enforcement, defense, and intelligence bodies, landlords, employers, and platforms. No one may buy, request, or accept from anyone else what this Article bars them from taking directly.
-- **Sentients are protected:** the right belongs to individual sentients. An institution's workplaces, systems, and records of operation are open to inspection under [**Article XVIII-E**](core_04.030_rights_part_d.md#article-xviii-e-inspection-of-institutions-and-systems) (*Inspection of Institutions and Systems*). That sub-Article never opens a home or a sentient's own belongings.
-- **Developing sentients:** the right is theirs too. A carer's ordinary care is judged under **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*), not as a search.
-
-**How this Article fits with other rules:**
-
-- **Taking to carry out a binding order:** freezing or seizing money and assets to repair harm also follows [Subcore 19-A §4 Money, Assets, and Seizure](subcore_19.010_special_enforcement.md#4-money-assets-and-seizure), including the protected minimum. The binding order serves as the warrant for the assets it names. It does not allow entry to a home unless it says so.
-- **Required disclosures:** giving a fact or filing that **Article XVIII-D** (*Duties to Give Facts*) requires is not a search. An order to hand over a sentient's private papers, messages, or devices is, and needs one of the three reasons for a search.
-- **Holding a sentient:** detention is not a seizure under this Article. It must meet **Article XXIX-B** (*Restriction Floors*).
-- **No emergency suspends it:** an emergency declaration adds no new reason to the three above, and does not widen entry for upkeep.
 
 ### Article VIII: Family, Care, and Developing Sentients
 

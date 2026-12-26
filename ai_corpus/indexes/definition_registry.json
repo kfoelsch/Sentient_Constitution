@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/definition_registry.schema.json",
-  "generated_at": "2026-12-26T12:40:10+00:00",
+  "generated_at": "2026-12-26T12:43:32+00:00",
   "source": "authoritative Chapter Three core files and Chapter Two principle-layer anchors (preamble + Part A)",
   "definition_count": 350,
   "definitions": [
@@ -161,7 +161,7 @@
     {"term":"Independence","source_file":"definitions/governance_architecture.md","anchor":"#independent","line_start":778,"line_end":843,"category":"semi_independent","cluster_membership":null},
     {"term":"Indigenous Continuity","source_file":"definitions/living_conditions_and_belonging.md","anchor":"#indigenous-continuity-constitutional","line_start":103,"line_end":192,"category":"semi_independent","cluster_membership":null},
     {"term":"Influence Pathway","source_file":"definitions/standing.md","anchor":"#influence-pathway","line_start":415,"line_end":472,"category":"dependent_cluster","cluster_membership":{"cluster":"Def.A3 Standing State, Contribution, and Violation","cluster_file":"definitions/standing.md","line":88}},
-    {"term":"Info-Sphere","source_file":"definitions/privacy_and_information.md","anchor":"#info-sphere","line_start":438,"line_end":488,"category":"independent","cluster_membership":null},
+    {"term":"Info-Sphere","source_file":"definitions/privacy_and_information.md","anchor":"#info-sphere","line_start":440,"line_end":490,"category":"independent","cluster_membership":null},
     {"term":"Initiating Seat","source_file":"definitions/governance_architecture.md","anchor":"#initiating-seat","line_start":133,"line_end":183,"category":"semi_independent","cluster_membership":null},
     {"term":"Innovation Reward and Anti-Enclosure","source_file":"definitions/markets_incentives_innovation.md","anchor":"#innovation-reward-and-anti-enclosure","line_start":523,"line_end":612,"category":"independent","cluster_membership":null},
     {"term":"Insider Advantage","source_file":"definitions/markets_incentives_innovation.md","anchor":"#insider-advantage","line_start":422,"line_end":472,"category":"semi_independent","cluster_membership":null},
@@ -350,7 +350,7 @@
     {"term":"Violation Nature","source_file":"definitions/standing.md","anchor":"#violation-nature-chapter-six","line_start":1143,"line_end":1220,"category":"dependent_cluster","cluster_membership":{"cluster":"Def.A3 Standing State, Contribution, and Violation","cluster_file":"definitions/standing.md","line":77}},
     {"term":"Volitional Integrity","source_file":"definitions/agency_consent_expression.md","anchor":"#volitional-integrity","line_start":818,"line_end":884,"category":"dependent_cluster","cluster_membership":{"cluster":"Def.P4 Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity","cluster_file":"definitions/agency_consent_expression.md","line":488}},
     {"term":"Voluntary Discontinuation","source_file":"definitions/system_certification.md","anchor":"#voluntary-discontinuation-constitutional","line_start":638,"line_end":698,"category":"independent","cluster_membership":null},
-    {"term":"Warrant","source_file":"definitions/privacy_and_information.md","anchor":"#warrant","line_start":385,"line_end":437,"category":"independent","cluster_membership":null},
+    {"term":"Warrant","source_file":"definitions/privacy_and_information.md","anchor":"#warrant","line_start":385,"line_end":439,"category":"independent","cluster_membership":null},
     {"term":"Weapons of Mass Harm","source_file":"definitions/force_and_coercion.md","anchor":"#weapons-of-mass-harm-constitutional","line_start":473,"line_end":547,"category":"dependent_cluster","cluster_membership":{"cluster":"Def.A4 Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm","cluster_file":"definitions/force_and_coercion.md","line":65}},
     {"term":"Wellbeing","source_file":"definitions/safety_resilience_emergency.md","anchor":"#wellbeing","line_start":1038,"line_end":1132,"category":"semi_independent","cluster_membership":null},
     {"term":"Youth Seat","source_file":"definitions/development_family_care.md","anchor":"#youth-seat-constitutional","line_start":649,"line_end":710,"category":"dependent_cluster","cluster_membership":{"cluster":"Def.P3 Developing Sentient, Best-Interest Standard, and Graduated Capability","cluster_file":"definitions/development_family_care.md","line":467}}

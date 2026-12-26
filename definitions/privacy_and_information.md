@@ -387,7 +387,9 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: [Article VII-F](../core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*), which sets when a warrant is needed and what it takes to get one.
+- Downstream:
+  - [Article VII-F](../core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*): when a warrant is needed; and
+  - [Article VII-G](../core_04.010_rights_part_b.md#article-vii-g-warrants-and-how-searches-are-carried-out) (*Warrants and How Searches Are Carried Out*): what it takes to get one, and how it is carried out.
 - Read with:
   - [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational);
   - [Surveillance Boundary](privacy_and_information.md#defc24-surveillance-boundary);
@@ -411,7 +413,7 @@ See **Anti-Segmentation Principle**.
   - **Depends on:** [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality).
   - **Out of scope:** this entry does not govern:
     - an inspection of an institution, which needs no warrant;
-    - a forum's order for upkeep work in a home, which allows the work and never a search; or
+    - a forum's order for upkeep work in a home under **Article VII-H** (*Entry for Upkeep*), which allows the work and never a search; or
     - approval to detain a sentient, to use force, or to use a covert measure that is not a search, each of which has its own rules.
 <a id="warrant-a"></a>
 - **How to measure and assess**
