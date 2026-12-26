@@ -20,9 +20,9 @@
 - **mérito** **ecológico** comparável.
 - Isso inclui falhas ecológicas de **padrão** ou **sistêmicas** quando a medição do **Capítulo Dez**, a aplicação do Piso de Direitos do **Capítulo Quatro** ou o **Capítulo Três** (*Integridade Ecológica*, *Precondições Ambientais*) dependem dessa determinação.
 
-**Quem pode ser parte.** Qualquer um pode ser parte de um caso ecológico, não apenas sistemas. Um Fórum de Ambiente também deve participar da revisão de qualquer sistema cujo alinhamento afete materialmente o ambiente, como exige [§3.5 Integrity Forums](#35-integrity-forums).
+**Quem pode ser parte.** Qualquer um pode ser parte de um caso ecológico, não apenas sistemas. Um Fórum de Ambiente também deve participar da revisão de qualquer sistema cujo alinhamento afete materialmente o ambiente, como exige [§3.5 Foros de Integridade](#35-integrity-forums).
 
-**Petição representativa.** Um representante publicado — comunidade afetada, titular de continuidade indígena ou guardião designado — pode abrir caso cuja questão primária seja [Natural Systems Standing](definitions/sentience_and_personhood.md#defp-i8-natural-systems-standing) ou integridade ecológica, no interesse próprio do sistema de suporte à vida. Isso não torna o sistema senciente. O texto de implementação indicado cobre nomeação, impedimento e publicação dos representantes.
+**Petição representativa.** Um representante publicado — comunidade afetada, titular de continuidade indígena ou guardião designado — pode abrir caso cuja questão primária seja [Legitimidade dos sistemas naturais](definitions/sentience_and_personhood.md#defp-i8-natural-systems-standing) ou integridade ecológica, no interesse próprio do sistema de suporte à vida. Isso não torna o sistema senciente. O texto de implementação indicado cobre nomeação, impedimento e publicação dos representantes.
 
 **Matérias ilustrativas.** Esta família inclui impugnações sobre:
 - linhas de base e violações da integridade ecológica ou das precondições ambientais;

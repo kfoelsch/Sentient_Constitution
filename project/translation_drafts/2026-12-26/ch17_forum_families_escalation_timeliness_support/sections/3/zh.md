@@ -9,7 +9,7 @@
 
 ### 3. 场所类别定义——通过裁判实现问责
 <details>
-<summary><strong><span style="color: #2563eb;">溯源</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">追溯</span></strong></summary>
 
 - 上游： [第十六章第1节](core_16.000_forum.md#1-purpose-role-and-scope) (16.000 §1) (*目的、作用与本章范围*); [第十六章第4节](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) (*默认场所表、主要争点测试、受理分流、混合争点与可争议的门槛准入*); [第十六章第6节](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (16.000 §6) (*移送、合并与防止自审*).
 - 下游： [§4](#4-escalation-and-questions-for-ruling) (*类别间升级、运作与宪制争点合并时的认证、协调裁定与一般原则*); [§5](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*重大性分级与防拖延纪律*); [§8](#8-forum-support-before-during-and-after-review--oversight-architecture) (*复核前、期间与之后的场所支持*).

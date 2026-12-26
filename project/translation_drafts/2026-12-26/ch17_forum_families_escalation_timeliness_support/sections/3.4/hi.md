@@ -9,7 +9,7 @@
 
 #### 3.4 पर्यावरण मंच
 
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [Routing Operations, Transfer, Questions for Ruling, and Representative Treatment](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment).
+<strong><span style="color: #2563eb;">कार्यान्वयन:</span></strong> [मार्ग संचालन, स्थानांतरण, निर्णय के प्रश्न और प्रतिनिधित्व संबंधी व्यवहार](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment).
 
 **प्राथमिक दाँव।** **पर्यावरण मंच** विवाद सुनते हैं जिनका **प्राथमिक** दाँव हो:
 - **पारिस्थितिक अखंडता**;

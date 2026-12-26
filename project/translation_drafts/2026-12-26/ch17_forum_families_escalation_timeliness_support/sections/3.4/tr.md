@@ -20,9 +20,9 @@
 - karşılaştırılabilir **ekolojik** **esas**.
 - **Onuncu Bölüm** ölçümü, **Dördüncü Bölüm** Hak Tabanı uygulaması ya da **Üçüncü Bölüm** (*Ekolojik Bütünlük*, *Çevresel Önkoşullar*) bu tespite bağlıysa **örüntülü** veya **sistemik** ekolojik arızalar da dahildir.
 
-**Kim taraf olabilir.** Sistemler dışında herkes ekolojik bir davada taraf olabilir. Hizalaması çevreyi önemli ölçüde etkileyen her sistemin incelenmesine bir Çevre Forumu da katılmalıdır; [§3.5 Integrity Forums](#35-integrity-forums) bunu gerektirir.
+**Kim taraf olabilir.** Sistemler dışında herkes ekolojik bir davada taraf olabilir. Hizalaması çevreyi önemli ölçüde etkileyen her sistemin incelenmesine bir Çevre Forumu da katılmalıdır; [§3.5 Bütünlük Mercileri](#35-integrity-forums) bunu gerektirir.
 
-**Temsil yoluyla başvuru.** Yayımlanmış bir temsilci — etkilenen topluluk, yerli süreklilik sahibi veya atanmış koruyucu — birincil payı [Natural Systems Standing](definitions/sentience_and_personhood.md#defp-i8-natural-systems-standing) ya da ekolojik bütünlük olan davayı yaşamı destekleyen sistemin kendi çıkarına açabilir. Bu, sistemi duyarlı yapmaz. Belirtilen uygulama metni temsilcilerin atanmasını, çekilmesini ve yayımlanmasını kapsar.
+**Temsil yoluyla başvuru.** Yayımlanmış bir temsilci — etkilenen topluluk, yerli süreklilik sahibi veya atanmış koruyucu — birincil payı [Doğal Sistemlerin Dava Ehliyeti](definitions/sentience_and_personhood.md#defp-i8-natural-systems-standing) ya da ekolojik bütünlük olan davayı yaşamı destekleyen sistemin kendi çıkarına açabilir. Bu, sistemi duyarlı yapmaz. Belirtilen uygulama metni temsilcilerin atanmasını, çekilmesini ve yayımlanmasını kapsar.
 
 **Örnek meseleler.** Bu aile şunlar üzerindeki itirazları içerir:
 - ekolojik bütünlük veya çevresel önkoşul temel düzeyleri ve ihlalleri;

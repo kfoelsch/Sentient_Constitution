@@ -9,7 +9,7 @@
 
 #### 3.4 环境场所
 
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [Routing Operations, Transfer, Questions for Ruling, and Representative Treatment](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment).
+<strong><span style="color: #2563eb;">实施：</span></strong> [分流运作、移送、提请裁定的问题与代表处理](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)。
 
 **首要利害。****环境评议所**审理其**首要**利害为下列者的争议：
 - **生态完整性**；

@@ -29,6 +29,6 @@
   - [§14.1 రాజ్యాంగ దాటవేత నిరోధ సూత్రం](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle);
   - [§15.6 సాధారణ గడువు](core_02.040_stewardship_capacity_principles.md#156-default-window);
 - 4వ అధ్యాయ అధికరణాలు:
-  - [అధికరణం XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*నివారణ, పరిహార హక్కు*);
+  - [XVII-B అధికరణం](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*నివారణ, పరిహార హక్కు*);
   - [అధికరణం XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*సకాల పరిష్కారం, ఆలస్య నిరోధ కనీస స్థాయి*);
   - [అధికరణం XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*రాజ్యాంగ వేదిక స్వాతంత్ర్యం, బాహ్య సమీక్ష*).

@@ -9,7 +9,7 @@
 
 #### 3.4 เวทีสิ่งแวดล้อม
 
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [Routing Operations, Transfer, Questions for Ruling, and Representative Treatment](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment).
+<strong><span style="color: #2563eb;">การดำเนินงาน:</span></strong> [การจัดส่ง การโอน คำถามเพื่อวินิจฉัย และการจัดการตัวแทน](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment).
 
 **ส่วนได้เสียหลัก.** **เวทีสิ่งแวดล้อม** ฟังข้อพิพาทที่ส่วนได้เสีย **หลัก** คือ:
 - **ความครบถ้วนทางนิเวศ**;

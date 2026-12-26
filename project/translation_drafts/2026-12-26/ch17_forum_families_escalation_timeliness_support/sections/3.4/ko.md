@@ -9,7 +9,7 @@
 
 #### 3.4 환경 포럼
 
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [Routing Operations, Transfer, Questions for Ruling, and Representative Treatment](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment).
+<strong><span style="color: #2563eb;">이행:</span></strong> [분류 운영, 이송, 판단 요청 및 대리인 처리](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment).
 
 **일차 이해관계.** **환경 포럼**은 **일차** 이해관계가 다음인 분쟁을 듣습니다:
 - **생태 완전성**;

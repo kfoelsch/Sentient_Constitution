@@ -9,7 +9,7 @@
 
 ### 3. นิยามกลุ่มเวที — ความรับผิดผ่านการวินิจฉัย
 <details>
-<summary><strong><span style="color: #2563eb;">ตามรอย</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">การติดตาม</span></strong></summary>
 
 - ต้นทาง: [บทที่สิบหก §1](core_16.000_forum.md#1-purpose-role-and-scope) (16.000 §1) (*วัตถุประสงค์ บทบาท และขอบเขตบท*); [บทที่สิบหก §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) (*ตารางเวทีปริยาย การทดสอบประเด็นหลัก การคัดกรองรับเรื่อง ประเด็นผสม และการเข้าถึงเกณฑ์ที่โต้แย้งได้*); [บทที่สิบหก §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (16.000 §6) (*การโอน การรวมเรื่อง และการป้องกันการตัดสินเรื่องตนเอง*).
 - ปลายทาง: [§4](#4-escalation-and-questions-for-ruling) (*การยกระดับระหว่างกลุ่ม การรับรองเมื่อประเด็นปฏิบัติการและรัฐธรรมนูญรวมกัน คำวินิจฉัยความสอดคล้องและหลักทั่วไป*); [§5](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*ระดับความสำคัญและวินัยป้องกันความล่าช้า*); [§8](#8-forum-support-before-during-and-after-review--oversight-architecture) (*การสนับสนุนเวทีก่อน ระหว่าง และหลังการทบทวน*).

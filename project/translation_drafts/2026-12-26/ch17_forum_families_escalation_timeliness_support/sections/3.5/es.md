@@ -19,7 +19,7 @@
 - procedimiento relacionado e integridad de gobernanza.
 - Esto incluye fallas de integridad de **patrón** o **sistémicas** entre instituciones cuando la medición de casilla de impacto del **Capítulo Diez**, la ACMD correspondiente del **Capítulo Catorce** para un registro de casilla 7–9 o la ejecución del **Piso de Derechos** depende de esa determinación.
 - También incluye la **certificación oficial de alineación constitucional** o la **validación continua de alineación** para sistemas e instituciones, y una designación del **Capítulo Catorce** como enjuego **primario**, según el **Capítulo Dieciséis sección 3**.
-- También incluye la **capacidad** de las instituciones públicas: reclamaciones por falta de capacidad según [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body) y traspasos crónicos de funciones públicas según [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover).
+- También incluye la **capacidad** de las instituciones públicas: reclamaciones por falta de capacidad según [Capítulo Dieciséis §6.5 La falta de capacidad se examina fuera del cuerpo privado de recursos](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body) y traspasos crónicos de funciones públicas según [Capítulo Veinte §8 Continuidad de las funciones públicas y traspaso](core_20.000_governance.md#8-continuity-of-public-functions-and-handover).
 
 **Asuntos ilustrativos.** Esta familia incluye controversias sobre:
 - integridad del oficio, del proceso o de las vías de impugnación;

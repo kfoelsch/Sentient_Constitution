@@ -9,7 +9,7 @@
 
 #### 3.4 環境フォーラム
 
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [Routing Operations, Transfer, Questions for Ruling, and Representative Treatment](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment).
+<strong><span style="color: #2563eb;">実施：</span></strong> [振分け運用、移送、裁定のための質問、代表者の取扱い](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)。
 
 **第一次利害。** **環境フォーラム**は、**第一次**利害が次である紛争を聴く：
 - **生態的誠実性**；

@@ -19,7 +19,7 @@
 - ilgili usul ve yönetişim bütünlüğü.
 - **Onuncu Bölüm** etki yuvası ölçümü, 7–9 yuvalı kayıt için **On Dördüncü Bölüm** ACMD'si ya da **Haklar Tabanı** uygulaması bu tespite bağlıysa kurumlar arası **örüntülü** veya **sistemik** bütünlük arızaları da dahildir.
 - Sistem ve kurumların resmî **anayasal hizalama belgelendirmesi** ya da **süregelen hizalama doğrulaması** ve **On Dördüncü Bölüm** nitelemesinin **birincil** pay olması da **On Altıncı Bölüm 3. kesit** uyarınca dahildir.
-- Kamu kurumlarının **kapasitesi** de dahildir: [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body) uyarınca kapasite arızası iddiaları ve [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover) uyarınca kamu işlevlerinin kronik devri.
+- Kamu kurumlarının **kapasitesi** de dahildir: [On Altıncı Bölüm §6.5 Kapasite Eksikliği Kaynakları Kısıtlanan Organın Dışında Dinlenir](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body) uyarınca kapasite arızası iddiaları ve [Yirminci Bölüm §8 Kamu İşlevlerinin Sürekliliği ve Devir](core_20.000_governance.md#8-continuity-of-public-functions-and-handover) uyarınca kamu işlevlerinin kronik devri.
 
 **Örnek meseleler.** Bu aile şunlar üzerindeki itirazları içerir:
 - makam, süreç ya da itiraz-yolu bütünlüğü;

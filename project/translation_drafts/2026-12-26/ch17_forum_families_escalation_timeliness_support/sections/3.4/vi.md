@@ -20,9 +20,9 @@
 - **nội dung** **sinh thái** tương đương.
 - Gồm sự cố sinh thái theo **mẫu** hoặc **hệ thống** khi đo lường ở **Chương Mười**, thi hành Sàn Quyền ở **Chương Bốn** hoặc **Chương Ba** (*Toàn vẹn Sinh thái*, *Điều kiện Tiên quyết Môi trường*) phụ thuộc kết luận đó.
 
-**Ai có thể là bên.** Bất kỳ ai cũng có thể là bên trong vụ việc sinh thái, kể cả ngoài các hệ thống. Diễn đàn Môi trường cũng phải tham gia xem xét mọi hệ thống có sự phù hợp ảnh hưởng đáng kể đến môi trường, như [§3.5 Integrity Forums](#35-integrity-forums) yêu cầu.
+**Ai có thể là bên.** Bất kỳ ai cũng có thể là bên trong vụ việc sinh thái, kể cả ngoài các hệ thống. Diễn đàn Môi trường cũng phải tham gia xem xét mọi hệ thống có sự phù hợp ảnh hưởng đáng kể đến môi trường, như [§3.5 Diễn đàn Liêm chính](#35-integrity-forums) yêu cầu.
 
-**Nộp qua đại diện.** Đại diện được công bố — cộng đồng bị ảnh hưởng, chủ thể nắm giữ tính liên tục bản địa hoặc người bảo hộ được chỉ định — có thể mở vụ việc có lợi hại chính là [Natural Systems Standing](definitions/sentience_and_personhood.md#defp-i8-natural-systems-standing) hoặc toàn vẹn sinh thái vì lợi ích của chính hệ thống duy trì sự sống. Điều này không làm hệ thống thành chủ thể cảm thụ. Văn bản triển khai nêu cho tiểu mục này quy định việc bổ nhiệm, rút lui do xung đột và công bố đại diện.
+**Nộp qua đại diện.** Đại diện được công bố — cộng đồng bị ảnh hưởng, chủ thể nắm giữ tính liên tục bản địa hoặc người bảo hộ được chỉ định — có thể mở vụ việc có lợi hại chính là [Tư cách của Hệ thống Tự nhiên](definitions/sentience_and_personhood.md#defp-i8-natural-systems-standing) hoặc toàn vẹn sinh thái vì lợi ích của chính hệ thống duy trì sự sống. Điều này không làm hệ thống thành chủ thể cảm thụ. Văn bản triển khai nêu cho tiểu mục này quy định việc bổ nhiệm, rút lui do xung đột và công bố đại diện.
 
 **Việc minh họa.** Họ này gồm tranh về:
 - đường cơ sở và vi phạm toàn vẹn sinh thái hoặc điều kiện tiên quyết môi trường;

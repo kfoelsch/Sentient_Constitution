@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2518
+# Archived doc_architecture move history: moves 2481–2519
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -40,3 +40,5 @@ Dated records, archives, and translations keep their wording.
 **Two thousand five hundred and seventeenth move (Draft Subcore 12-A special locks, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 3.9, 3.10 of [Subcore 12-A special locks](../project/translation_drafts/2026-12-25/ch12a_special_locks/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand five hundred and eighteenth move (Draft Subcore 12-B protective containment and stasis, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings chapter, 1, 2, 3, 4, 5, 6, 7 of [Subcore 12-B protective containment and stasis](../project/translation_drafts/2026-12-25/ch12b_protective_containment_and_stasis/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and nineteenth move (Integrity training follows the control map's Class L limit, custodian, asked in session, 2026-12-25, changes rules).** [Subcore 4-F §3.4 Integrity Training](../subcore_04.060_integrity_triggers_enforcement.md#34-integrity-training) now applies to every institution of Class L or higher and every covered body of any class, the same limit move 2516 gave the integrity control map in §3.3. Class P institutions are excused from both. The scope list, the §3 lead-in, and CI-6.210 (*Conflict integrity, anti-capture, and anti-corruption*) say the same. Committed.

@@ -29,6 +29,6 @@
   - [§14.1 宪法禁止绕过原则](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle)；
   - [§15.6 默认期限](core_02.040_stewardship_capacity_principles.md#156-default-window)；
 - 第四章条款：
-  - [第XVII-B条](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy)（*纠正与救济权*）；
+  - [第十七-B条](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy)（*纠正与救济权*）；
   - [第XXX-C条](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)（*及时解决与防延误底线*）；
   - [第XXXI-C条](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review)（*宪法场所独立与外部复核*）。

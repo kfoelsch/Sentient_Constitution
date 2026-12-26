@@ -9,7 +9,7 @@
 
 ### 3. వేదిక కుటుంబాల నిర్వచనాలు — తీర్పు ద్వారా జవాబుదారీతనం
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">అనుసరణ</span></strong></summary>
 
 - ఎగువ మూలం: [16వ అధ్యాయం §1](core_16.000_forum.md#1-purpose-role-and-scope) (16.000 §1) (*ఉద్దేశం, పాత్ర, అధ్యాయ పరిధి*); [16వ అధ్యాయం §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) (*సాధారణ వేదిక పట్టిక, ప్రధాన అంశం పరీక్ష, స్వీకరణ వర్గీకరణ, మిశ్రమ అంశాలు, సవాలు చేయగల ప్రవేశ పరిమితి*); [16వ అధ్యాయం §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (16.000 §6) (*బదిలీ, ఏకీకరణ, స్వీయ తీర్పు నిరోధం*).
 - దిగువ మూలం: [§4](#4-escalation-and-questions-for-ruling) (*కుటుంబాల మధ్య పైస్థాయికి పంపడం, నిర్వహణ మరియు రాజ్యాంగ అంశాలు కలిసినప్పుడు ధృవీకరణ, సమన్వయ తీర్పులు మరియు సాధారణ సిద్ధాంతం*); [§5](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*ప్రాముఖ్యత స్థాయులు, ఆలస్య నిరోధక క్రమశిక్షణ*); [§8](#8-forum-support-before-during-and-after-review--oversight-architecture) (*సమీక్షకు ముందు, సమయంలో, తరువాత వేదిక సహాయం*).

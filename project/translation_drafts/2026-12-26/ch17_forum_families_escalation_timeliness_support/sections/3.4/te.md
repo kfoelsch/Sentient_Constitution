@@ -9,7 +9,7 @@
 
 #### 3.4 పర్యావరణ వేదికలు
 
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [Routing Operations, Transfer, Questions for Ruling, and Representative Treatment](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment).
+<strong><span style="color: #2563eb;">అమలు:</span></strong> [మార్గ నిర్వహణ, బదిలీ, నిర్ణయ ప్రశ్నలు, ప్రతినిధి వ్యవహారం](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment).
 
 **ప్రధాన అంశాలు.** **పర్యావరణ వేదికలు** కింది అంశాలు **ప్రధానంగా** ఉన్న వివాదాలను విచారిస్తాయి:
 - **పర్యావరణ వ్యవస్థ సమగ్రత**;

@@ -9,7 +9,7 @@
 
 ### 3. मंच परिवारों की परिभाषाएँ — न्यायनिर्णय से जवाबदेही
 <details>
-<summary><strong><span style="color: #2563eb;">अनुरेख</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">अनुरेखण</span></strong></summary>
 
 - पूर्ववर्ती: [अध्याय सोलह §1](core_16.000_forum.md#1-purpose-role-and-scope) (16.000 §1) (*उद्देश्य, भूमिका और अध्याय का दायरा*); [अध्याय सोलह §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) (*सामान्य अधिकार-क्षेत्र तालिका, प्राथमिक हित की कसौटी, प्रारंभिक छँटाई, मिश्रित हित और प्रवेश सीमा को चुनौती देने की सुविधा*); [अध्याय सोलह §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (16.000 §6) (*स्थानांतरण, समेकन और स्वयं निर्णय के विरुद्ध नियम*).
 - आगामी संदर्भ: [§4](#4-escalation-and-questions-for-ruling) (*परिवारों के बीच उच्चतर प्रेषण; संचालन और संवैधानिक हित मिलने पर प्रमाणन; संरेखण निर्णय और सामान्य सिद्धांत*); [§5](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*महत्त्व के स्तर और विलंब-रोधी अनुशासन*); [§8](#8-forum-support-before-during-and-after-review--oversight-architecture) (*समीक्षा से पहले, उसके दौरान और बाद में मंच सहायता*).
