@@ -236,7 +236,7 @@ The office counts harm of these kinds, even where each cause alone seems minor, 
 - **Shared exposures:** hazards that reach sentients who did not create them, such as:
   - **Smoke:** second-hand smoke and vapor, and smoke from wildfires and other burning;
   - **Indoor air:** poor ventilation, carbon monoxide, carbon dioxide buildup, radon, mold, fumes, infection that spreads through the air, and low oxygen in confined spaces;
-  - **Pests:** bedbugs, rodents, and other pests that spread between homes or carry disease, and harm from the chemicals used against them; and
+  - **Pests:** bedbugs, cockroaches, mosquitoes, flies, rodents, and other pests that spread between homes or carry disease, and harm from the chemicals used against them; and
   - **Pollution from nearby:** dust, pesticides, or fumes carried from a neighboring place or activity.
 - **Slow harm:** injury or illness that builds up from repeated or long exposure or strain, with no single incident to report.
 

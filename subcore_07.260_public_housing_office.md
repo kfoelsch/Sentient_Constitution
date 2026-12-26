@@ -254,7 +254,7 @@ The Healthy Homes Program treats shared home hazards under the four subsections 
 
 The program covers hazards in homes and in the buildings that hold them, such as:
 
-- **Pests:** bedbugs, cockroaches, rodents, termites, and insects that carry disease;
+- **Pests:** bedbugs, cockroaches, mosquitoes, flies, rodents, termites, and other pests that spread between homes or carry disease, along with the standing water and waste nearby where they breed;
 - **Gases:** radon, carbon monoxide, and carbon dioxide that builds up where fresh air is short;
 - **Air and damp:** poor ventilation, mold, and smoke that moves between homes; and
 - **Building materials:** lead, asbestos, and similar materials that harm those who live with them.

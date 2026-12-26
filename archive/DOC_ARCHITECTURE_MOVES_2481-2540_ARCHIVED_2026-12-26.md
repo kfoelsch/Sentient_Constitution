@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2481–2539
+# Archived doc_architecture move history: moves 2481–2540
 
 Archived on 2026-12-26 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -96,3 +96,5 @@ Dated records, archives, and translations keep their wording.
 - **Procedure:** CONSISTENCY-CHECK-01 now starts from `SECTION_SPLIT_FOCUS=<file> make section-split-audit-list`, which lists older cases too, and adds a reading step: each sub-bullet must complete the line above it.
 - **Baseline:** restarted once for the wider rule, from 71 to 223 entries, and shrink-only again from here.
 - **Layout:** [Subcore 4-F §5](../subcore_04.060_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct) now has §5.1 *Referral*, §5.2 *Named Floors*, and §5.3 *Map from Trigger Category to Misconduct Pattern*. Its rules are unchanged. Committed.
+
+**Two thousand five hundred and fortieth move (Draft Chapter Fourteen anti-constitutional misconduct designation, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings chapter, 1, 2 of [Chapter Fourteen anti-constitutional misconduct designation](../project/translation_drafts/2026-12-26/ch14_anti_constitutional_misconduct_designation/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
