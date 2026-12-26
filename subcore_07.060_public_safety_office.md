@@ -474,7 +474,7 @@ The Public Safety Office checks the aggregate safety results of the Special Enfo
 
 <br>
 
-*In plain terms: someone has to go and look before sentients get hurt. Inspectors visit the riskiest places most often and others by random draw, and publish what they find. They can stop something that could kill or badly hurt someone at any moment, but only that thing, and only until it is safe again. A forum reviews every stop within days and can end one that is wrong.*
+*In plain terms: someone has to go and look before sentients get hurt. Inspectors visit the riskiest places most often and others by random draw, and publish what they find. They can stop something that could kill or badly hurt someone at any moment, but only that thing, and only until it is safe again. A technical forum that knows that kind of danger reviews every stop within days, and can end one that is wrong.*
 
 The office inspects for safety in the fields and kinds of harm in [§4 Collecting Safety Data](#4-collecting-safety-data), on the terms below.
 
@@ -591,12 +591,29 @@ A danger stop lasts until the danger is gone. A forum, and never the office, dec
   - **Lifted part by part:** as each part is made safe, the stop is lifted for that part. The office accepts any fix that works, including a temporary one.
   - **Checked at once:** when the responsible party says that the danger is removed, the office inspects within the Tier A prompt-review window (24 hours at most) and lifts the stop if that is so. If it does not inspect in that time, the forum may lift the stop.
 - **Review:**
-  - **Sent to a forum at once:** the office sends the stop, its reasons, and its evidence to the forum with jurisdiction as soon as it takes effect. Independent review begins within the Tier A [prompt-review window](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review), which is 24 hours.
-  - **Decided within three days:** the forum decides within three days (Tier A, at the Emergency setting of [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)) whether the stop was right and still needed. The office must show that the danger is real and that nothing less would keep sentients safe.
-  - **A late forum does not end it:** if the forum misses that time, the stop stays and the matter goes at once to a backup under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
-  - **Reviewed while it lasts:** the forum reviews a continuing stop at least every 30 days (Tier C outer bound).
-- **If it was wrong:** anyone affected may challenge the stop from the moment it takes effect. Where the forum finds that it was wrong or is no longer needed, it ends the stop, and the office may not issue a new one for the same danger on the same facts. For a wrong stop, it also orders a remedy under [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*).
+  - **Sent to a forum at once:** the office sends the stop, its reasons, its evidence, and its risk class to the technical forum of [§8.5.3 Which Forum Reviews It](#853-which-forum-reviews-it) as soon as it takes effect.
+  - **First decision, the same for every stop:** review begins within the Tier A [prompt-review window](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review), which is 24 hours. Within three days (Tier A, at the Emergency setting of [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)) the forum decides whether the stop may stand for now. The office must show that the danger is real and that nothing less would keep sentients safe.
+  - **Full review, by risk class:** the forum then decides fully, and reviews the stop again while it lasts, within the time its risk class sets in §8.5.3 (*Which Forum Reviews It*).
+  - **A late forum does not end it:** if the forum misses a time, the stop stays and the matter goes at once to a backup under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
+- **If it was wrong:**
+  - **Challenge:** anyone affected may challenge the stop from the moment it takes effect. Where the forum finds that it was wrong or is no longer needed, it ends the stop, and the office may not issue a new one for the same danger on the same facts.
+  - **Remedy:** a sentient or body harmed by a wrong stop is owed a remedy under [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*).
 - **If it is ignored:** the office asks the forum for an emergency order, which an enforcement body carries out under [Chapter Nineteen Enforcement](core_19.000_enforcement.md#chapter-nineteen-enforcement). Inspectors use no force.
+
+<a id="853-which-forum-reviews-it"></a>
+##### 8.5.3 Which Forum Reviews It
+
+The kind of danger decides which forum reviews a stop, and the size of the danger decides how much review it gets:
+
+- **The related technical forum:**
+  - **By kind of danger:** the [technical forum](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) for that field reviews it, such as engineering for a machine, a building, or a gas leak, and medicine for a medicine or a harmful exposure. Where a danger crosses fields, the forum for the main danger leads and asks the others.
+  - **What it decides:** whether the danger is real, whether the stop covers no more than it must, and whether a fix is enough.
+  - **What goes elsewhere:** a dispute about rights, duties, or a remedy goes to the forum that [Subcore 16-A §5 Default Venue Table](subcore_16.010_forum_intake_default_venue.md#5-default-venue-table) names. It never delays the technical review.
+- **The risk class of the danger:**
+  - **How it is set:** the office estimates the yearly [Subcore 10-D LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk) if the danger were left as it is, and applies the bands of [Subcore 8-A §4.1 Risk Line](subcore_08.010_system_classification.md#41-risk-line). It measures this one danger, not the class of the system or Institution where it was found.
+  - **When unsure:** the higher class applies. The estimate never delays a stop, and the forum may correct it.
+  - **Time for each full review:** at most 7 days for Class A, 14 for Class B, 30 for Class C, 60 for Class L, and 90 for Class P, the outer bounds of the tiers with the same letters in [Chapter Seventeen §5.2 Stages and Outer Bounds](core_17.000_forum_families_escalation_timeliness_support.md#52-stages-and-outer-bounds).
+  - **Depth:** the higher the class, the larger the panel and the fuller the evidence, under the forum's published rules. Every panel is independent, whatever the class.
 
 <a id="9-working-with-the-other-offices"></a>
 ### 9. Working with the Other Offices

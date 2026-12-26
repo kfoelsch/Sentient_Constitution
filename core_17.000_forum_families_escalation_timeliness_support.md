@@ -202,6 +202,7 @@ The **subsections** **below** **follow** **section** **4**’s **default** **ven
 - advice to an Institutional Forum on the privacy and security of record custody, key handling, and audit when an adopter sets a level of trust ([Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust));
 - textbook or curriculum integrity;
 - standards governance;
+- review of a danger stop, under [Subcore 7-F §8.5.3 Which Forum Reviews It](subcore_07.060_public_safety_office.md#853-which-forum-reviews-it);
 - bounded uncertainty-reduction relevant to adjudication or regulation;
 - **Article VI-B** (*Sentience-Status Adjudication Floor*) sentience-status determinations whose primary stake is indicator evaluation, expert evidence, or bounded uncertainty about whether an entity is a **sentient** under **Chapter Three** (*Sentience Status Adjudication*).
 
