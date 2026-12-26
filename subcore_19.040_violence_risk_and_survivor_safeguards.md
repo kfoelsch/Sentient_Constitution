@@ -192,7 +192,7 @@ These limits protect everyone involved:
 - **The past is not proof:** each new act must be proven on its own evidence. An earlier violation may help show a link, a purpose, or a risk, but never by itself that the new act happened.
 - **Only final violation findings:** accusations, dropped cases, and overturned violation findings do not count as earlier violations. Older ones weigh less where the sentient has since repaired the harm.
 - **Reasons must be shown:** targeting is proven by evidence of why the sentient was chosen. It is not assumed because the two differ, and an opinion, belief, or disagreement alone is not abuse.
-- **Institutions that repeat it:** where a public body or institution defends a repeated pattern of its own acts as legitimate, a forum reviews that defense under [high scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny).
+- **Institutions that repeat it:** where a public body or institution defends a repeated pattern of its own acts as legitimate, a forum reviews that defense under [high scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny). A proven pattern also lowers the bar for dissolving it, under [Subcore 12-C §9.2 A Lower Bar Where Abuse Is Proven](subcore_12.030_consequence_orders_dissolution.md#92-a-lower-bar-where-abuse-is-proven).
 
 <a id="6-statistical-process-control-in-protection-services"></a>
 ### 6. Statistical Process Control in Protection Services

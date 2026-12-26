@@ -1754,9 +1754,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2511:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md) (base commit `38bc5a907`). Entries retain their original wording.
 
-**Historical moves 2481–2533:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2533_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2533_ARCHIVED_2026-12-26.md) (base commit `8d5cd800c`). Entries retain their original wording.
-
-**Two thousand five hundred and thirty-fourth move (Draft Subcore 13-A cross-adopter checks and remedy durability, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 4 of [Subcore 13-A cross-adopter checks and remedy durability](project/translation_drafts/2026-12-25/ch13a_cross_adopter_checks_remedy_durability/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Normalized list indentation in 13 Subcore 13-A drafts. Localized or corrected 21 overview captions found in review. Published translations and rules remain unchanged. Committed.
+**Historical moves 2481–2534:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2534_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2534_ARCHIVED_2026-12-26.md) (base commit `07bbb1b01`). Entries retain their original wording.
 
 **Two thousand five hundred and thirty-fifth move (Sub-bullets of integrity-first routing in Subcore 4-F §7, custodian, asked in session, 2026-12-25, layout only).** In [Subcore 4-F §7](subcore_04.060_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing), the sub-bullets under **Integrity-first routing** were two references that did not follow from their lead-in. They are now the two kinds of dispute the rule covers, and the Chapter Sixteen references follow in one sentence. The rule is unchanged. Committed.
 
@@ -1888,5 +1886,14 @@ Committed.
 **Two thousand five hundred and eighty-second move (Draft Chapter Seventeen forum families, escalation, timely resolution, and support, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 5.2, 5.3, 5.4 of [Chapter Seventeen forum families, escalation, timely resolution, and support](project/translation_drafts/2026-12-26/ch17_forum_families_escalation_timeliness_support/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
 
 **Two thousand five hundred and eighty-third move (Draft Chapter Seventeen forum families, escalation, timely resolution, and support, custodian, asked in session, 2026-12-26, translation drafts only).** Added headings 6, 6.1, 6.2 of [Chapter Seventeen forum families, escalation, timely resolution, and support](project/translation_drafts/2026-12-26/ch17_forum_families_escalation_timeliness_support/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand five hundred and eighty-fourth move (Lower bar for dissolving an institution with a proven pattern of abuse, custodian, asked in session, 2026-12-26, changes meaning).** The custodian approved high scrutiny for an institution's own repeated pattern and asked for a lower bar for dissolution in that case.
+
+- **[Subcore 12-C §3 Opening a Consequence Matter](subcore_12.030_consequence_orders_dissolution.md#3-opening-a-consequence-matter):** new item 9 opens a matter on a final violation finding of a pattern of abuse or repeated targeted attacks attributable to the Chartered Party.
+- **[Subcore 12-C §9.2 A Lower Bar Where Abuse Is Proven](subcore_12.030_consequence_orders_dissolution.md#92-a-lower-bar-where-abuse-is-proven):** new; §9 is now in four subsections. The lighter rungs count as having failed where the abuse outlasts one correction order, or where the leaders directed it, hid it, or punished those who reported it. Notice, hearing, two keys, and continuity transfer are unchanged. A body this Constitution requires is rebuilt under an independent successor instead.
+- **Link:** Subcore 19-D §5.2.3 points to the lower bar.
+- **Clearer counting:** at the custodian's request, Subcore 7-F §4.2 lists patterns of abuse and targeted attacks as two entries that each say what is counted.
+
+Committed.
 
 **Next file:** [README.md](README.md)
