@@ -19,10 +19,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">అనుసరణ</span></strong></summary>
 
- - ఎగువ: [అధ్యాయం పదకొండు](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) (11.000) (*సహకార ఫలితాలు*); [పన్నెండవ అధ్యాయం](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (12.000) (*ఉల్లంఘన ఫలితాలు, నిర్బంధాలు*); [ఉపమూలం 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (*నిర్ణయ క్రమం*).
- - ఈ ఫైలు: ప్రశ్న 3 తుది స్థితి ప్రభావం, పునరుద్ధరణ, పునర్మూల్యాంకనం, అమలు వాస్తవికత, పరిహార వ్యవస్థలు.
- - దిగువ: [అధ్యాయం పద్నాలుగు](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) (*నిర్ధారణ మాత్రమే*); [అధ్యాయం పదహారు](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*వేదిక పర్యవేక్షణ*); [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*పరిహార వ్యవస్థలు, సంస్థాగత న్యాయ నివారణ సామర్థ్యం*).
- - అనువర్తన ఉదాహరణలు (కొత్త నియమం కాదు): [CJS-14.105 అనువర్తన ఉదాహరణలు](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §10 ప్రశ్న 3 మార్గ నమూనాలు](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
+- ఎగువ: [అధ్యాయం పదకొండు](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) (11.000) (*సహకార ఫలితాలు*); [పన్నెండవ అధ్యాయం](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (12.000) (*ఉల్లంఘన ఫలితాలు, నిర్బంధాలు*); [ఉపమూలం 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (*నిర్ణయ క్రమం*).
+- ఈ ఫైలు: ప్రశ్న 3 తుది స్థితి ప్రభావం, పునరుద్ధరణ, పునర్మూల్యాంకనం, అమలు వాస్తవికత, పరిహార వ్యవస్థలు.
+- దిగువ: [అధ్యాయం పద్నాలుగు](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) (*నిర్ధారణ మాత్రమే*); [అధ్యాయం పదహారు](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*వేదిక పర్యవేక్షణ*); [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*పరిహార వ్యవస్థలు, సంస్థాగత న్యాయ నివారణ సామర్థ్యం*).
+- అనువర్తన ఉదాహరణలు (కొత్త నియమం కాదు): [CJS-14.105 అనువర్తన ఉదాహరణలు](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §10 ప్రశ్న 3 మార్గ నమూనాలు](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 </details>
 
 <br>

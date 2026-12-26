@@ -14,7 +14,7 @@
 
 本章后果只有在实际机构能够执行时才有效。这将[第二章 §6.1 纠正与救济](core_02.000_values_principles.md#61-correction-and-remedy)应用于地位影响及相关补救。
 
- - **救济系统的含义：** [救济系统](definitions/accountability_and_redress.md#remedy-system)是持久、可运作的能力。必须能够
+- **救济系统的含义：** [救济系统](definitions/accountability_and_redress.md#remedy-system)是持久、可运作的能力。必须能够
   - 允许有感知者质疑地位影响并受理案件；
   - 保存记录与证据；
   - 复核案件；
@@ -22,7 +22,7 @@
   - 监测后续履行；
   - 执行保障；并
   - 复核锁定。
- - **参读：** **Article XVII-B**（*获得补救与救济的权利*），以及关于论坛监督的[第十六章](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)。
+- **参读：** **Article XVII-B**（*获得补救与救济的权利*），以及关于论坛监督的[第十六章](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)。
 
 若后果仅停留在纸面，地位整合即告失败。采用者须及时保持以下实际能力
 

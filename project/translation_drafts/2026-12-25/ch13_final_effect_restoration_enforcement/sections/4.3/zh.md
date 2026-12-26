@@ -12,9 +12,9 @@
 
 依[§3.1 近时性与现时性](core_11.000_contribution_consequences.md#31-recency-and-currentness)，贡献的时效有半衰期；违规记录也须有休止状态，否则已解决的认定会无限期跟随有感知者，成为[副编10-B §4.1 地位记录的种类和主体](subcore_10.020_standing_assessment.md#41-standing-records-kinds-and-subjects)所禁止的永久地位。恢复完成且无锁定、救济或纠正义务未结时，违规记录退出有效整合。
 
- - **1**、**2**、**3**档认定在恢复完成后归档。
- - **4**、**5**、**6**档认定在公布的期限后归档，期限不得超过[§3.1 近时性与现时性](core_11.000_contribution_consequences.md#31-recency-and-currentness)的贡献半衰期。
- - **7**、**8**、**9**档认定无限期保持有效，受[§4.5 特别限制](core_12.000_violation_consequences.md#45-special-locks)恢复规则及第十四章约束。
+- **1**、**2**、**3**档认定在恢复完成后归档。
+- **4**、**5**、**6**档认定在公布的期限后归档，期限不得超过[§3.1 近时性与现时性](core_11.000_contribution_consequences.md#31-recency-and-currentness)的贡献半衰期。
+- **7**、**8**、**9**档认定无限期保持有效，受[§4.5 特别限制](core_12.000_violation_consequences.md#45-special-locks)恢复规则及第十四章约束。
 
 [§3.3 违规认定公示](#33-public-notice-of-violation-findings)下的公开公告在其违规地位记录归档时撤下。
 

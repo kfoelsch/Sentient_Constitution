@@ -19,10 +19,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">การติดตาม</span></strong></summary>
 
- - ต้นทาง: [บทที่สิบเอ็ด](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) (11.000) (*ผลการมีส่วนร่วม*); [บทที่สิบสอง](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (12.000) (*ผลการละเมิดและข้อจำกัด*); [ส่วนย่อย 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (*ลำดับตัดสิน*)
- - ไฟล์นี้: ผลสถานะสุดท้ายของคำถาม 3 การฟื้นคืนและประเมินใหม่ ความเป็นจริงในการบังคับใช้และระบบเยียวยา
- - 下游：[บทที่สิบสี่](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) (*การระบุเท่านั้น*); [บทที่สิบหก](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*การกำกับเวที*); [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*ระบบเยียวยาและขีดความสามารถของสถาบันในการชดเชย*)
- - ตัวอย่างการใช้ (ไม่เพิ่มกฎ): [CJS-14.105 ตัวอย่างประยุกต์](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §10 รูปแบบส่งต่อคำถาม 3](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns)
+- ต้นทาง: [บทที่สิบเอ็ด](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) (11.000) (*ผลการมีส่วนร่วม*); [บทที่สิบสอง](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (12.000) (*ผลการละเมิดและข้อจำกัด*); [ส่วนย่อย 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (*ลำดับตัดสิน*)
+- ไฟล์นี้: ผลสถานะสุดท้ายของคำถาม 3 การฟื้นคืนและประเมินใหม่ ความเป็นจริงในการบังคับใช้และระบบเยียวยา
+- 下游：[บทที่สิบสี่](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) (*การระบุเท่านั้น*); [บทที่สิบหก](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*การกำกับเวที*); [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*ระบบเยียวยาและขีดความสามารถของสถาบันในการชดเชย*)
+- ตัวอย่างการใช้ (ไม่เพิ่มกฎ): [CJS-14.105 ตัวอย่างประยุกต์](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §10 รูปแบบส่งต่อคำถาม 3](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns)
 </details>
 
 <br>

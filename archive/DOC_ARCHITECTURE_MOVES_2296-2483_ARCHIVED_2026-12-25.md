@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2296–2480
+# Archived doc_architecture move history: moves 2296–2483
 
 Archived on 2026-12-25 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -486,3 +486,7 @@ No limit was dropped. Committed.
 **Two thousand four hundred and seventy-ninth move (Sync the checkout right after every push, custodian, asked in session, 2026-12-25, rule change).** The custodian wants to see every change immediately. GIT-LOCAL-SYNC-01 point 13 and step 8 of [AGENTS.md](../AGENTS.md) no longer let a session leave the sync to the 15-minute background sync when `_sync/last_sync.json` shows a recent run. A session now syncs the checkout itself right after every push and before it reports, with a bundle when the computer cannot reach GitHub. The background sync stays as a backup. The registry row and the note in `tools/sync_local.py` match.
 
 **Two thousand four hundred and eightieth move (Draft Chapter Eleven contribution consequences, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings chapter, 1, 2, 3, 3.1, 3.2 of [Chapter Eleven contribution consequences](../project/translation_drafts/2026-12-25/ch11_contribution_consequences/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand four hundred and eighty-second move (Draft Subcore 11-A recency and competency clearance, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 4, 4.1, 4.2, 4.3, 4.4 of [Subcore 11-A recency and competency clearance](../project/translation_drafts/2026-12-25/ch11a_recency_competency_clearance/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.
+
+**Two thousand four hundred and eighty-third move (Draft Subcore 11-A recency and competency clearance, custodian, asked in session, 2026-12-25, translation drafts only).** Added headings 4.5 of [Subcore 11-A recency and competency clearance](../project/translation_drafts/2026-12-25/ch11a_recency_competency_clearance/README.md) in all 19 locales. The tracker records source and draft hashes and remaining coverage. Published translations and rules remain unchanged. Committed.

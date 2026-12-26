@@ -19,10 +19,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
- - 상위: [제11장](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences)(11.000)(*기여 결과*), [제12장](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks)(12.000)(*위반 결과와 제한*), [하위 본문 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)(*결정 순서*).
- - 이 파일: 질문 3의 최종 지위 효과, 회복과 재평가, 집행 실효성과 구제 체계.
- - 하위: [제14장](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)(14.000)(*지정만*), [제16장](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)(16.000)(*포럼 감독*), [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity)(*구제 체계와 기관의 구제 역량*).
- - 적용 사례(규칙 추가 없음): [CJS-14.105 적용 사례](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §10 질문 3 경로 패턴](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
+- 상위: [제11장](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences)(11.000)(*기여 결과*), [제12장](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks)(12.000)(*위반 결과와 제한*), [하위 본문 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)(*결정 순서*).
+- 이 파일: 질문 3의 최종 지위 효과, 회복과 재평가, 집행 실효성과 구제 체계.
+- 하위: [제14장](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)(14.000)(*지정만*), [제16장](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)(16.000)(*포럼 감독*), [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity)(*구제 체계와 기관의 구제 역량*).
+- 적용 사례(규칙 추가 없음): [CJS-14.105 적용 사례](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §10 질문 3 경로 패턴](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 </details>
 
 <br>

@@ -20,4 +20,4 @@
 
 **이전 파일:** [subcore_12.030_consequence_orders_dissolution.md](subcore_12.030_consequence_orders_dissolution.md)
 
-**Next file:** [subcore_13.010_cross_adopter_checks_remedy_durability.md](subcore_13.010_cross_adopter_checks_remedy_durability.md)
+**다음 파일:** [subcore_13.010_cross_adopter_checks_remedy_durability.md](subcore_13.010_cross_adopter_checks_remedy_durability.md)

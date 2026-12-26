@@ -19,10 +19,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">参照追跡</span></strong></summary>
 
- - 上流：[第11章](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences)（11.000）（*貢献結果*）、[第12章](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks)（12.000）（*違反結果と制限*）、[副編10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)（*決定順序*）。
- - 本ファイル：問い3の最終地位効果、回復と再評価、執行の実効性と救済制度。
- - 下流：[第14章](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)（14.000）（*指定のみ*）、[第16章](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)（16.000）（*フォーラム監督*）、[CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity)（*救済制度と機関の救済能力*）。
- - 適用例（規則を追加しない）：[CJS-14.105 適用例](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes)：[CJS-14.105 §10 質問3の振分けパターン](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns)。
+- 上流：[第11章](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences)（11.000）（*貢献結果*）、[第12章](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks)（12.000）（*違反結果と制限*）、[副編10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)（*決定順序*）。
+- 本ファイル：問い3の最終地位効果、回復と再評価、執行の実効性と救済制度。
+- 下流：[第14章](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)（14.000）（*指定のみ*）、[第16章](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases)（16.000）（*フォーラム監督*）、[CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity)（*救済制度と機関の救済能力*）。
+- 適用例（規則を追加しない）：[CJS-14.105 適用例](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes)：[CJS-14.105 §10 質問3の振分けパターン](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns)。
 </details>
 
 <br>
