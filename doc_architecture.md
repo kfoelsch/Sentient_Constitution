@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2724:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2724_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2724_ARCHIVED_2026-12-27.md) (base commit `9b00944b4f`). Entries retain their original wording.
-
-**Two thousand seven hundred and twenty-fifth move (Continue Subcore 8-A classification drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§5.4–5.6 in all 19 languages. Preserved source links and updated coverage and draft hashes. Drafts remain unpublished. Committed.
+**Historical moves 2626–2725:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2725_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2725_ARCHIVED_2026-12-27.md) (base commit `03f0e52fc`). Entries retain their original wording.
 
 **Two thousand seven hundred and twenty-sixth move (Tier 3 section_split: clear Subcores 2-A, 2-B, and 3-C to 0, 141 → 130, custodian, asked in session, 2026-12-27, layout only).** Split all 11 remaining `SECTION-SPLIT-01` entries across Chapter Two and Chapter Three subcores into numbered subsections with lead-in prose (`subcore_02.010_process_monitoring_statistical_process_control.md` §3.3 → §§3.3.1–3.3.3, §5 → §§5.1–5.6, §6 → §§6.1–6.3, §7 → §§7.1–7.4; `subcore_02.020_root_cause_analysis_and_corrective_action.md` §4 → §§4.1–4.3, §6 → §§6.1–6.2, §7 → §§7.1–7.5, §8 → §§8.1–8.5; and `subcore_03.030_burden_traceability_verification.md` §5 → §§5.1–5.3, §6 → §§6.1–6.3, §7 → §§7.1–7.4), clearing 100% of Chapter Two and Chapter Three subcores to **0** in `SECTION-SPLIT-01`. Shrank `tools/architecture/baselines/section_split.json` (141 → 130) and `tools/architecture/baselines/structure_density.json` (1667 → 1665), and refreshed AI corpus indexes. `make lexical-vocabulary-audit`, `make corpus-markdown-audit`, `make in-paragraph-link-audit`, and `make audit-report` pass (193/193). Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand seven hundred and seventy-third move (Draft Subcore 7-A electoral office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4, 5 in all 19 languages. Compared these sections with the signed baseline at move 1992; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
 **Two thousand seven hundred and seventy-fourth move (Draft Subcore 7-B public policy office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§2, 4 in all 19 languages. Compared these sections with the signed baseline at move 2007; layout-only splits in move 2745 were checked against that baseline. Updated coverage hashes and the translation tracker. Committed.
+
+**Two thousand seven hundred and seventy-fifth move (State the problems Subcore 17-B fixes, custodian decision, 2026-12-27, wording only).** Subcore 17-B §2 now opens by naming the three budget problems it exists to fix, and pairs each with its fix. No rule changes. Committed.
 
 **Next file:** [README.md](README.md)

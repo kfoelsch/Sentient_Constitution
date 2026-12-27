@@ -72,13 +72,16 @@ Subcore 17-B is the constitutional owner of **how much the public spends, and wh
 
 *In plain terms: governments tend to spend freely when times are good and cut back when times are bad, which makes both worse. These rules turn that around, and they do it in advance, so that no one has to find the nerve in the middle of a slump.*
 
-Three patterns come back again and again in public budgets:
+This Subcore exists to fix three problems that public budgets run into again and again:
 
-- **Backward timing:** revenue is high in a boom, so new projects start when workers and materials are scarce and dear. Revenue falls in a slump, so projects stop just when sentients need the work.
-- **Unexplained growth or shrinking:** the public part of the economy grows or shrinks by many small choices, and no one ever has to say why.
-- **Late answers:** a budget written after a slump begins often arrives when the slump is nearly over.
+- **Spending at the wrong time:** revenue is high in a boom, so new projects start when workers and materials are scarce and expensive. Revenue falls in a slump, so projects stop just when sentients need the work.
+  - **The fix:** spending that can wait moves against the economy, following the cycle gauge, and the stabilization reserve saves in good years for bad ones.
+- **Growth or shrinking that no one explains:** the public part of the economy changes through many small choices, and no one ever has to say why.
+  - **The fix:** the spending range, which the assembly must answer for in public when spending leaves it.
+- **Help that comes too late:** a budget written after a slump begins often arrives when the slump is nearly over.
+  - **The fix:** rules and projects agreed in advance, which start without a new vote.
 
-A range that must be answered for makes someone explain. Groups and a gauge agreed in advance deal with timing and delay. Evidence on how much extra spending helps in a slump is mixed, so these rules rely most on what works fastest: help that rises with need, and work that is ready to start.
+Evidence on how much extra spending helps in a slump is mixed. These rules therefore rely most on what works fastest: help that rises with need, and work that is ready to start.
 
 **Grounded in:**
 

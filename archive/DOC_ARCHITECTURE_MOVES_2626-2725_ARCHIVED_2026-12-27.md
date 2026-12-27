@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2724
+# Archived doc_architecture move history: moves 2626–2725
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -208,3 +208,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand seven hundred and twenty-third move (Draft Subcore 8-A Class A–C tests, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4.2, 5 and 5.1–5.3 in all 19 languages. Preserved source links and updated coverage and draft hashes. Drafts remain unpublished. Committed.
 
 **Two thousand seven hundred and twenty-fourth move (Tier 3 section_split: clear final 12 core_02.* entries — 100% of core_* files now at 0, 153 → 141, custodian, asked in session, 2026-12-27, layout only).** Split all 12 remaining `core_02.*` `SECTION-SPLIT-01` entries into numbered subsections with lead-in prose (`core_02.000_values_principles.md` §4.1 → §§4.1.1–4.1.5; `core_02.010_values_principles_continuity_aim.md` §8 → §§8.1–8.2 and §11.4 → §§11.4.1–11.4.3; `core_02.040_stewardship_capacity_principles.md` §15.2 → §§15.2.1–15.2.3, §15.4 → §§15.4.1–15.4.5, §15.6 → §§15.6.1–15.6.3, §15.7 → §§15.7.1–15.7.6, §15.8 → §§15.8.1–15.8.4, §16.3 → §§16.3.1–16.3.3, and §16.4 → §§16.4.1–16.4.6; and `core_02.050_governance_incentive_application.md` §17.8 → §§17.8.1–17.8.4 and §17.9 → §§17.9.1–17.9.5), bringing every `core_*` file across the entire Constitution to **0** in `SECTION-SPLIT-01`, and resolving all 15 touched `structure_density` items cleanly. Shrank `tools/architecture/baselines/section_split.json` (153 → 141) and `tools/architecture/baselines/structure_density.json` (1682 → 1667), and refreshed AI corpus indexes. `make lexical-vocabulary-audit`, `make corpus-markdown-audit`, and `make audit-report` pass (193/193). Committed.
+
+**Two thousand seven hundred and twenty-fifth move (Continue Subcore 8-A classification drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§5.4–5.6 in all 19 languages. Preserved source links and updated coverage and draft hashes. Drafts remain unpublished. Committed.
