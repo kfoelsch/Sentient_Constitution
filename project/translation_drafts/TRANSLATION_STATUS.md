@@ -5,7 +5,7 @@ Generated from current English sources and recorded draft coverage. Refresh with
 ## At a glance
 
 - Source files: 136 · Complete 0 · Partial 82 · Recheck 5 · No tracked draft 49
-- Current complete draft units: 14573/65208 (22.3%; heading × language); partial 304, stale 11134, invalid 0, missing 39197, other/duplicate 0
+- Current complete draft units: 14592/65208 (22.4%; heading × language); partial 304, stale 11134, invalid 0, missing 39178, other/duplicate 0
 - Files with source or draft reconciliation flags: 61
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -22,7 +22,7 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 00 · Preamble / Foundational Requirements | 1 | 0 | 0 | 0 | 1 | 0/228 | 0 |
 | 01 · Chapter One: Constitutional Map | 1 | 0 | 0 | 0 | 1 | 0/399 | 0 |
-| 02 · Chapter 02, Part A: Purpose And The Flourishing Aim | 8 | 0 | 2 | 0 | 6 | 114/4674 | 0 |
+| 02 · Chapter 02, Part A: Purpose And The Flourishing Aim | 8 | 0 | 2 | 0 | 6 | 133/4674 | 0 |
 | 03 · Chapter Three: Foundational Definitions | 4 | 0 | 2 | 0 | 2 | 171/1520 | 0 |
 | 04 · Chapter Four: Foundational Rights | 15 | 0 | 12 | 2 | 1 | 1862/8892 | 8 |
 | 05 · Chapter Five: System And Institutional Charters | 1 | 0 | 1 | 0 | 0 | 874/1292 | 1 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 767 | 16 | 586 | 2063 | 0 |
-| Bengali (bn) | 767 | 16 | 586 | 2063 | 0 |
-| Spanish (es) | 767 | 16 | 586 | 2063 | 0 |
-| Persian (fa) | 767 | 16 | 586 | 2063 | 0 |
-| French (fr) | 767 | 16 | 586 | 2063 | 0 |
-| Hindi (hi) | 767 | 16 | 586 | 2063 | 0 |
-| Indonesian (id) | 767 | 16 | 586 | 2063 | 0 |
-| Japanese (ja) | 767 | 16 | 586 | 2063 | 0 |
-| Korean (ko) | 767 | 16 | 586 | 2063 | 0 |
-| Marathi (mr) | 767 | 16 | 586 | 2063 | 0 |
-| Portuguese (pt) | 767 | 16 | 586 | 2063 | 0 |
-| Russian (ru) | 767 | 16 | 586 | 2063 | 0 |
-| Tamil (ta) | 767 | 16 | 586 | 2063 | 0 |
-| Telugu (te) | 767 | 16 | 586 | 2063 | 0 |
-| Thai (th) | 767 | 16 | 586 | 2063 | 0 |
-| Turkish (tr) | 767 | 16 | 586 | 2063 | 0 |
-| Urdu (ur) | 767 | 16 | 586 | 2063 | 0 |
-| Vietnamese (vi) | 767 | 16 | 586 | 2063 | 0 |
-| Chinese (zh) | 767 | 16 | 586 | 2063 | 0 |
+| Arabic (ar) | 768 | 16 | 586 | 2062 | 0 |
+| Bengali (bn) | 768 | 16 | 586 | 2062 | 0 |
+| Spanish (es) | 768 | 16 | 586 | 2062 | 0 |
+| Persian (fa) | 768 | 16 | 586 | 2062 | 0 |
+| French (fr) | 768 | 16 | 586 | 2062 | 0 |
+| Hindi (hi) | 768 | 16 | 586 | 2062 | 0 |
+| Indonesian (id) | 768 | 16 | 586 | 2062 | 0 |
+| Japanese (ja) | 768 | 16 | 586 | 2062 | 0 |
+| Korean (ko) | 768 | 16 | 586 | 2062 | 0 |
+| Marathi (mr) | 768 | 16 | 586 | 2062 | 0 |
+| Portuguese (pt) | 768 | 16 | 586 | 2062 | 0 |
+| Russian (ru) | 768 | 16 | 586 | 2062 | 0 |
+| Tamil (ta) | 768 | 16 | 586 | 2062 | 0 |
+| Telugu (te) | 768 | 16 | 586 | 2062 | 0 |
+| Thai (th) | 768 | 16 | 586 | 2062 | 0 |
+| Turkish (tr) | 768 | 16 | 586 | 2062 | 0 |
+| Urdu (ur) | 768 | 16 | 586 | 2062 | 0 |
+| Vietnamese (vi) | 768 | 16 | 586 | 2062 | 0 |
+| Chinese (zh) | 768 | 16 | 586 | 2062 | 0 |
 
 ## Published translations and review
 
@@ -108,7 +108,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | [CHAPTER 02, PART E: STEWARDSHIP AND THE STEWARD ROLE](../../core_02.040_stewardship_capacity_principles.md) | untracked | 0/950 | — |
 | [CHAPTER 02, PART F: GOVERNANCE, INCENTIVE ALIGNMENT, AND INTEGRATED APPLICATION](../../core_02.050_governance_incentive_application.md) | untracked | 0/741 | — |
 | [SUBCORE 2-A: PROCESS MONITORING AND STATISTICAL PROCESS CONTROL](../../subcore_02.010_process_monitoring_statistical_process_control.md) | partial | 19/627 | [coverage](2026-12-27/ch02a_process_monitoring_statistical_process_control/coverage.json) |
-| [SUBCORE 2-B: ROOT-CAUSE ANALYSIS AND CORRECTIVE ACTION](../../subcore_02.020_root_cause_analysis_and_corrective_action.md) | partial | 95/532 | [coverage](2026-12-27/ch02b_root_cause_analysis_and_corrective_action/coverage.json) |
+| [SUBCORE 2-B: ROOT-CAUSE ANALYSIS AND CORRECTIVE ACTION](../../subcore_02.020_root_cause_analysis_and_corrective_action.md) | partial | 114/532 | [coverage](2026-12-27/ch02b_root_cause_analysis_and_corrective_action/coverage.json) |
 
 </details>
 

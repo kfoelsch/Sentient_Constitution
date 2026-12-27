@@ -715,7 +715,7 @@ Subcore 7-Q public ecology office is partially drafted in [Subcore 7-Q public ec
 
 Subcore 2-A process monitoring and statistical process control is partially drafted in [Subcore 2-A process monitoring and statistical process control](2026-12-27/ch02a_process_monitoring_statistical_process_control/README.md). Sections 2 have unreviewed drafts in all 19 languages. Other headings remain pending.
 
-Subcore 2-B root cause analysis and corrective action is partially drafted in [Subcore 2-B root cause analysis and corrective action](2026-12-27/ch02b_root_cause_analysis_and_corrective_action/README.md). Sections 1, 2, 9, 10, 11 have unreviewed drafts in all 19 languages. Other headings remain pending.
+Subcore 2-B root cause analysis and corrective action is partially drafted in [Subcore 2-B root cause analysis and corrective action](2026-12-27/ch02b_root_cause_analysis_and_corrective_action/README.md). Sections 1, 2, 5, 9, 10, 11 have unreviewed drafts in all 19 languages. Other headings remain pending.
 
 Subcore 4-B data governance, Type O baseline, and sentient control is partially drafted in [Subcore 4-B data governance, Type O baseline, and sentient control](2026-12-27/ch04b_data_governance_and_control/README.md). Sections 1, 2 have unreviewed drafts in all 19 languages. Other headings remain pending.
 
